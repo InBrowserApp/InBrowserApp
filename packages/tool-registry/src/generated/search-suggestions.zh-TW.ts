@@ -6749,6 +6749,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "生產節拍計算機",
+    slug: "takt-time-calculator",
+  },
+  {
+    category: "math",
     name: "線上計數器",
     slug: "tally-counter",
   },

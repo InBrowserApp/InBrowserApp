@@ -124110,6 +124110,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "takt-time-calculator",
+    language: "ar",
+  },
+  {
+    slug: "takt-time-calculator",
+    language: "de",
+  },
+  {
+    slug: "takt-time-calculator",
+    language: "en",
+  },
+  {
+    slug: "takt-time-calculator",
+    language: "es",
+  },
+  {
+    slug: "takt-time-calculator",
+    language: "fr",
+  },
+  {
+    slug: "takt-time-calculator",
+    language: "he",
+  },
+  {
+    slug: "takt-time-calculator",
+    language: "hi",
+  },
+  {
+    slug: "takt-time-calculator",
+    language: "id",
+  },
+  {
+    slug: "takt-time-calculator",
+    language: "it",
+  },
+  {
+    slug: "takt-time-calculator",
+    language: "ja",
+  },
+  {
+    slug: "takt-time-calculator",
+    language: "ko",
+  },
+  {
+    slug: "takt-time-calculator",
+    language: "ms",
+  },
+  {
+    slug: "takt-time-calculator",
+    language: "nl",
+  },
+  {
+    slug: "takt-time-calculator",
+    language: "no",
+  },
+  {
+    slug: "takt-time-calculator",
+    language: "pl",
+  },
+  {
+    slug: "takt-time-calculator",
+    language: "pt",
+  },
+  {
+    slug: "takt-time-calculator",
+    language: "ru",
+  },
+  {
+    slug: "takt-time-calculator",
+    language: "sv",
+  },
+  {
+    slug: "takt-time-calculator",
+    language: "th",
+  },
+  {
+    slug: "takt-time-calculator",
+    language: "tr",
+  },
+  {
+    slug: "takt-time-calculator",
+    language: "vi",
+  },
+  {
+    slug: "takt-time-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "takt-time-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "tally-counter",
     language: "ar",
   },

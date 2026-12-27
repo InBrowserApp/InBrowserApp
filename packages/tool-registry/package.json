@@ -1356,6 +1356,7 @@
     "@tool/swim-pace-calculator": "workspace:*",
     "@tool/symbol-picker": "workspace:*",
     "@tool/syntax-tree-generator": "workspace:*",
+    "@tool/takt-time-calculator": "workspace:*",
     "@tool/tally-counter": "workspace:*",
     "@tool/tank-volume-calculator": "workspace:*",
     "@tool/tap-drill-size-calculator": "workspace:*",

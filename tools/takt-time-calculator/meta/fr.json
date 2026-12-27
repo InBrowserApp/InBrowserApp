@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de temps takt",
+  "description": "Calculez le temps takt et les objectifs de production horaire à partir de la durée du poste, des pauses et de la demande. Comparez le temps de cycle réel pour connaître la capacité et le manque éventuel."
+}

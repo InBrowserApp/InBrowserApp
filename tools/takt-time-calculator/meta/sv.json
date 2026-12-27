@@ -1,0 +1,4 @@
+{
+  "name": "Takttidskalkylator",
+  "description": "Beräkna takttid och produktionsmål per timme utifrån skiftlängd, raster och kundbehov. Jämför faktisk cykeltid för att se kapacitet och eventuell brist."
+}

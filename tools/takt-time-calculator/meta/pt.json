@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de tempo takt",
+  "description": "Calcule o tempo takt e as metas de produção por hora a partir da duração do turno, das pausas e da demanda. Compare o tempo de ciclo real para conhecer a capacidade e a eventual falta de unidades."
+}

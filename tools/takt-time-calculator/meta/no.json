@@ -1,0 +1,4 @@
+{
+  "name": "Takttidskalkulator",
+  "description": "Beregn takttid og produksjonsmål per time ut fra skiftlengde, pauser og kundebehov. Sammenlign faktisk syklustid for å se kapasitet og eventuell mangel."
+}
