@@ -663,6 +663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bend-allowance-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator Bisban Serong Sambung",
+    slug: "bias-binding-calculator",
+  },
+  {
     category: "text",
     name: "Konverter Format Referensi",
     slug: "bibliography-converter",

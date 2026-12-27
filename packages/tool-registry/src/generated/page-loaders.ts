@@ -179,6 +179,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "belt-length-calculator": () => import("@tool/belt-length-calculator/page"),
   "bend-allowance-calculator": () =>
     import("@tool/bend-allowance-calculator/page"),
+  "bias-binding-calculator": () => import("@tool/bias-binding-calculator/page"),
   "bibliography-converter": () => import("@tool/bibliography-converter/page"),
   "bibtex-to-csv-converter": () => import("@tool/bibtex-to-csv-converter/page"),
   "bic-swift-validator": () => import("@tool/bic-swift-validator/page"),

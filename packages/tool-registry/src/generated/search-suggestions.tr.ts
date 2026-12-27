@@ -663,6 +663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bend-allowance-calculator",
   },
   {
+    category: "math",
+    name: "Kesintisiz verev biye hesaplayıcı",
+    slug: "bias-binding-calculator",
+  },
+  {
     category: "text",
     name: "Kaynakça Dönüştürücüsü",
     slug: "bibliography-converter",

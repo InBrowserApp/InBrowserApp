@@ -663,6 +663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bend-allowance-calculator",
   },
   {
+    category: "math",
+    name: "מחשבון סרט אלכסון רציף",
+    slug: "bias-binding-calculator",
+  },
+  {
     category: "text",
     name: "ממיר רשומות ביבליוגרפיות",
     slug: "bibliography-converter",

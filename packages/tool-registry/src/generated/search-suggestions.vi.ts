@@ -663,6 +663,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bend-allowance-calculator",
   },
   {
+    category: "math",
+    name: "Công cụ tính dây viền xéo liên tục",
+    slug: "bias-binding-calculator",
+  },
+  {
     category: "text",
     name: "Trình chuyển đổi tài liệu tham khảo",
     slug: "bibliography-converter",

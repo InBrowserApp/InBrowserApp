@@ -17869,6 +17869,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "bias-binding-calculator",
+    category: "math",
+    icon: "scissors",
+    tags: [
+      "continuous bias binding calculator",
+      "bias tape",
+      "fabric square",
+      "sewing",
+      "piping",
+      "bias strip",
+      "quilt binding",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة شريط التحييز المتصل",
+        description:
+          "احسب مربع القماش اللازم لطول من شريط التحييز أو قدّر طول الشريط من قصاصة قماش. اضبط عرض القص وبدل الخياطة والهدر بالبوصة أو السنتيمتر.",
+      },
+      de: {
+        name: "Endlos-Schrägband-Rechner",
+        description:
+          "Berechne das Stoffquadrat für eine Länge Schrägband oder den Ertrag eines Stoffrests. Schnittbreite, Nahtzugabe und Verschnitt in Zoll oder cm einstellen.",
+      },
+      en: {
+        name: "Continuous Bias Binding Calculator",
+        description:
+          "Find the fabric square for a length of bias tape or estimate how much binding a remnant will make. Adjust cut width, seam allowance and waste in inches or cm.",
+      },
+      es: {
+        name: "Calculadora de bies continuo",
+        description:
+          "Calcula el cuadrado de tela necesario o la cantidad de bies que puede salir de un retal. Ajusta el ancho de corte, el margen de costura y el desperdicio en pulgadas o cm.",
+      },
+      fr: {
+        name: "Calculateur de biais continu",
+        description:
+          "Calculez le carré de tissu nécessaire ou la longueur de biais obtenue avec une chute. Réglez la largeur de coupe, la marge de couture et les pertes en pouces ou en cm.",
+      },
+      he: {
+        name: "מחשבון סרט אלכסון רציף",
+        description:
+          "חשבו את ריבוע הבד הדרוש לאורך סרט אלכסון או העריכו כמה סרט אפשר להכין משארית. התאימו את רוחב הגזירה, קצבת התפר והפחת באינצ׳ים או בס״מ.",
+      },
+      hi: {
+        name: "लगातार बायस बाइंडिंग कैलकुलेटर",
+        description:
+          "ज़रूरी बायस टेप की लंबाई के लिए कपड़े के वर्ग का आकार जानें या बचे कपड़े से बनने वाले टेप का अनुमान लगाएं। कटाई की चौड़ाई, सिलाई की गुंजाइश और बर्बादी इंच या cm में बदलें।",
+      },
+      id: {
+        name: "Kalkulator Bisban Serong Sambung",
+        description:
+          "Hitung ukuran kain persegi untuk panjang bisban yang dibutuhkan atau perkirakan hasil dari sisa kain. Sesuaikan lebar potong, kampuh, dan sisa pemotongan dalam inci atau cm.",
+      },
+      it: {
+        name: "Calcolatore dello sbieco continuo",
+        description:
+          "Calcola il quadrato di stoffa necessario o la quantità di sbieco ricavabile da un ritaglio. Regola larghezza di taglio, margine di cucitura e scarto in pollici o cm.",
+      },
+      ja: {
+        name: "連続バイアステープ計算機",
+        description:
+          "必要なバイアステープの長さから布の正方形の寸法を求めたり、残り布から取れる長さを見積もったりできます。裁断幅、縫い代、ロスをインチまたは cm で調整できます。",
+      },
+      ko: {
+        name: "연속 바이어스 테이프 계산기",
+        description:
+          "필요한 바이어스 테이프 길이로 정사각형 원단 크기를 구하거나 자투리 원단에서 나오는 길이를 추정합니다. 재단 폭, 시접과 손실을 인치 또는 cm로 조정할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator pita serong berterusan",
+        description:
+          "Cari saiz kain persegi untuk panjang pita serong yang diperlukan atau anggarkan panjang pita daripada lebihan kain. Laraskan lebar potongan, basi jahitan dan lebihan potongan dalam inci atau cm.",
+      },
+      nl: {
+        name: "Rekenhulp voor doorlopend biaisband",
+        description:
+          "Bereken het benodigde stofvierkant of de opbrengst van een restje. Pas knipbreedte, naadtoeslag en snijverlies aan in inches of cm.",
+      },
+      no: {
+        name: "Kalkulator for sammenhengende skråbånd",
+        description:
+          "Beregn stoffkvadratet til en lengde skråbånd eller hvor mye bånd en stoffrest gir. Juster klippebredde, sømmonn og svinn i tommer eller cm.",
+      },
+      pl: {
+        name: "Kalkulator ciągłej lamówki ze skosu",
+        description:
+          "Oblicz kwadrat tkaniny potrzebny na określoną długość lamówki ze skosu albo oszacuj długość lamówki z resztki. Ustaw szerokość cięcia, zapas na szew i odpad w calach lub centymetrach.",
+      },
+      pt: {
+        name: "Calculadora de viés contínuo",
+        description:
+          "Calcule o quadrado de tecido necessário ou o comprimento de viés obtido de um retalho. Ajuste a largura de corte, a margem de costura e o desperdício em polegadas ou cm.",
+      },
+      ru: {
+        name: "Калькулятор непрерывной косой бейки",
+        description:
+          "Рассчитайте квадрат ткани для нужной длины косой бейки или оцените выход из остатка ткани. Укажите ширину раскроя, припуск на шов и отходы в дюймах или сантиметрах.",
+      },
+      sv: {
+        name: "Kalkylator för sammanhängande snedslå",
+        description:
+          "Beräkna tygkvadraten för en längd snedslå eller hur mycket en tygrest ger. Justera klippbredd, sömsmån och spill i tum eller cm.",
+      },
+      th: {
+        name: "เครื่องคำนวณผ้ากุ๊นเฉลียงแบบต่อเนื่อง",
+        description:
+          "คำนวณขนาดผ้าสี่เหลี่ยมสำหรับความยาวผ้ากุ๊นที่ต้องการ หรือประมาณความยาวที่ได้จากเศษผ้า ปรับความกว้างตัด ระยะเผื่อตะเข็บ และเศษจากการตัดเป็นนิ้วหรือเซนติเมตรได้",
+      },
+      tr: {
+        name: "Kesintisiz verev biye hesaplayıcı",
+        description:
+          "İstenen uzunlukta verev biye için kumaş karesini hesaplayın veya bir kumaş parçasından çıkacak biye uzunluğunu tahmin edin. Kesim genişliğini, dikiş payını ve fireyi inç veya cm cinsinden ayarlayın.",
+      },
+      vi: {
+        name: "Công cụ tính dây viền xéo liên tục",
+        description:
+          "Tính kích thước vải vuông theo chiều dài dây viền cần dùng hoặc ước tính lượng dây từ vải thừa. Điều chỉnh chiều rộng cắt, đường may và hao hụt theo inch hoặc cm.",
+      },
+      "zh-CN": {
+        name: "连续斜裁包边条计算器",
+        description:
+          "根据所需包边条长度计算方形布料的尺寸，或估算余布能制作的包边条长度。可调整裁剪宽度、缝份和损耗，单位为英寸或厘米。",
+      },
+      "zh-TW": {
+        name: "連續斜裁包邊條計算機",
+        description:
+          "根據所需包邊條長度計算方形布料的尺寸，或估算剩布能製作的包邊條長度。可調整裁剪寬度、縫份和損耗，單位為英吋或公分。",
+      },
+    },
+    relatedTools: [
+      "quilt-binding-calculator",
+      "circle-skirt-calculator",
+      "quilt-backing-calculator",
+      "curtain-fabric-calculator",
+    ],
+  },
+  {
     slug: "bibliography-converter",
     category: "text",
     icon: "book-open",
@@ -231643,6 +231780,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "linear-cut-list-optimizer",
       "cad-measurement",
       "cone-template-generator",
+    ],
+  },
+  "bias-binding-calculator": {
+    slug: "bias-binding-calculator",
+    category: "math",
+    icon: "scissors",
+    tags: [
+      "continuous bias binding calculator",
+      "bias tape",
+      "fabric square",
+      "sewing",
+      "piping",
+      "bias strip",
+      "quilt binding",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة شريط التحييز المتصل",
+        description:
+          "احسب مربع القماش اللازم لطول من شريط التحييز أو قدّر طول الشريط من قصاصة قماش. اضبط عرض القص وبدل الخياطة والهدر بالبوصة أو السنتيمتر.",
+      },
+      de: {
+        name: "Endlos-Schrägband-Rechner",
+        description:
+          "Berechne das Stoffquadrat für eine Länge Schrägband oder den Ertrag eines Stoffrests. Schnittbreite, Nahtzugabe und Verschnitt in Zoll oder cm einstellen.",
+      },
+      en: {
+        name: "Continuous Bias Binding Calculator",
+        description:
+          "Find the fabric square for a length of bias tape or estimate how much binding a remnant will make. Adjust cut width, seam allowance and waste in inches or cm.",
+      },
+      es: {
+        name: "Calculadora de bies continuo",
+        description:
+          "Calcula el cuadrado de tela necesario o la cantidad de bies que puede salir de un retal. Ajusta el ancho de corte, el margen de costura y el desperdicio en pulgadas o cm.",
+      },
+      fr: {
+        name: "Calculateur de biais continu",
+        description:
+          "Calculez le carré de tissu nécessaire ou la longueur de biais obtenue avec une chute. Réglez la largeur de coupe, la marge de couture et les pertes en pouces ou en cm.",
+      },
+      he: {
+        name: "מחשבון סרט אלכסון רציף",
+        description:
+          "חשבו את ריבוע הבד הדרוש לאורך סרט אלכסון או העריכו כמה סרט אפשר להכין משארית. התאימו את רוחב הגזירה, קצבת התפר והפחת באינצ׳ים או בס״מ.",
+      },
+      hi: {
+        name: "लगातार बायस बाइंडिंग कैलकुलेटर",
+        description:
+          "ज़रूरी बायस टेप की लंबाई के लिए कपड़े के वर्ग का आकार जानें या बचे कपड़े से बनने वाले टेप का अनुमान लगाएं। कटाई की चौड़ाई, सिलाई की गुंजाइश और बर्बादी इंच या cm में बदलें।",
+      },
+      id: {
+        name: "Kalkulator Bisban Serong Sambung",
+        description:
+          "Hitung ukuran kain persegi untuk panjang bisban yang dibutuhkan atau perkirakan hasil dari sisa kain. Sesuaikan lebar potong, kampuh, dan sisa pemotongan dalam inci atau cm.",
+      },
+      it: {
+        name: "Calcolatore dello sbieco continuo",
+        description:
+          "Calcola il quadrato di stoffa necessario o la quantità di sbieco ricavabile da un ritaglio. Regola larghezza di taglio, margine di cucitura e scarto in pollici o cm.",
+      },
+      ja: {
+        name: "連続バイアステープ計算機",
+        description:
+          "必要なバイアステープの長さから布の正方形の寸法を求めたり、残り布から取れる長さを見積もったりできます。裁断幅、縫い代、ロスをインチまたは cm で調整できます。",
+      },
+      ko: {
+        name: "연속 바이어스 테이프 계산기",
+        description:
+          "필요한 바이어스 테이프 길이로 정사각형 원단 크기를 구하거나 자투리 원단에서 나오는 길이를 추정합니다. 재단 폭, 시접과 손실을 인치 또는 cm로 조정할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator pita serong berterusan",
+        description:
+          "Cari saiz kain persegi untuk panjang pita serong yang diperlukan atau anggarkan panjang pita daripada lebihan kain. Laraskan lebar potongan, basi jahitan dan lebihan potongan dalam inci atau cm.",
+      },
+      nl: {
+        name: "Rekenhulp voor doorlopend biaisband",
+        description:
+          "Bereken het benodigde stofvierkant of de opbrengst van een restje. Pas knipbreedte, naadtoeslag en snijverlies aan in inches of cm.",
+      },
+      no: {
+        name: "Kalkulator for sammenhengende skråbånd",
+        description:
+          "Beregn stoffkvadratet til en lengde skråbånd eller hvor mye bånd en stoffrest gir. Juster klippebredde, sømmonn og svinn i tommer eller cm.",
+      },
+      pl: {
+        name: "Kalkulator ciągłej lamówki ze skosu",
+        description:
+          "Oblicz kwadrat tkaniny potrzebny na określoną długość lamówki ze skosu albo oszacuj długość lamówki z resztki. Ustaw szerokość cięcia, zapas na szew i odpad w calach lub centymetrach.",
+      },
+      pt: {
+        name: "Calculadora de viés contínuo",
+        description:
+          "Calcule o quadrado de tecido necessário ou o comprimento de viés obtido de um retalho. Ajuste a largura de corte, a margem de costura e o desperdício em polegadas ou cm.",
+      },
+      ru: {
+        name: "Калькулятор непрерывной косой бейки",
+        description:
+          "Рассчитайте квадрат ткани для нужной длины косой бейки или оцените выход из остатка ткани. Укажите ширину раскроя, припуск на шов и отходы в дюймах или сантиметрах.",
+      },
+      sv: {
+        name: "Kalkylator för sammanhängande snedslå",
+        description:
+          "Beräkna tygkvadraten för en längd snedslå eller hur mycket en tygrest ger. Justera klippbredd, sömsmån och spill i tum eller cm.",
+      },
+      th: {
+        name: "เครื่องคำนวณผ้ากุ๊นเฉลียงแบบต่อเนื่อง",
+        description:
+          "คำนวณขนาดผ้าสี่เหลี่ยมสำหรับความยาวผ้ากุ๊นที่ต้องการ หรือประมาณความยาวที่ได้จากเศษผ้า ปรับความกว้างตัด ระยะเผื่อตะเข็บ และเศษจากการตัดเป็นนิ้วหรือเซนติเมตรได้",
+      },
+      tr: {
+        name: "Kesintisiz verev biye hesaplayıcı",
+        description:
+          "İstenen uzunlukta verev biye için kumaş karesini hesaplayın veya bir kumaş parçasından çıkacak biye uzunluğunu tahmin edin. Kesim genişliğini, dikiş payını ve fireyi inç veya cm cinsinden ayarlayın.",
+      },
+      vi: {
+        name: "Công cụ tính dây viền xéo liên tục",
+        description:
+          "Tính kích thước vải vuông theo chiều dài dây viền cần dùng hoặc ước tính lượng dây từ vải thừa. Điều chỉnh chiều rộng cắt, đường may và hao hụt theo inch hoặc cm.",
+      },
+      "zh-CN": {
+        name: "连续斜裁包边条计算器",
+        description:
+          "根据所需包边条长度计算方形布料的尺寸，或估算余布能制作的包边条长度。可调整裁剪宽度、缝份和损耗，单位为英寸或厘米。",
+      },
+      "zh-TW": {
+        name: "連續斜裁包邊條計算機",
+        description:
+          "根據所需包邊條長度計算方形布料的尺寸，或估算剩布能製作的包邊條長度。可調整裁剪寬度、縫份和損耗，單位為英吋或公分。",
+      },
+    },
+    relatedTools: [
+      "quilt-binding-calculator",
+      "circle-skirt-calculator",
+      "quilt-backing-calculator",
+      "curtain-fabric-calculator",
     ],
   },
   "bibliography-converter": {
