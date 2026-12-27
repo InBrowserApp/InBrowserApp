@@ -308,6 +308,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "area-calculator",
   },
   {
+    category: "science",
+    name: "Calculadora del momento de inercia de área",
+    slug: "area-moment-of-inertia-calculator",
+  },
+  {
     category: "crypto",
     name: "Generador de hashes Argon2 para contraseñas",
     slug: "argon2-hash-password",

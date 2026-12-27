@@ -308,6 +308,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "area-calculator",
   },
   {
+    category: "science",
+    name: "מחשבון מומנט אינרציה של שטח",
+    slug: "area-moment-of-inertia-calculator",
+  },
+  {
     category: "crypto",
     name: "גיבוב סיסמה עם Argon2",
     slug: "argon2-hash-password",

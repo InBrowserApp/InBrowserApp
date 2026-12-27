@@ -87,6 +87,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/aquarium-water-change-calculator/page"),
   "archive-viewer": () => import("@tool/archive-viewer/page"),
   "area-calculator": () => import("@tool/area-calculator/page"),
+  "area-moment-of-inertia-calculator": () =>
+    import("@tool/area-moment-of-inertia-calculator/page"),
   "argon2-hash-password": () => import("@tool/argon2-hash-password/page"),
   "argon2-hash-password-verifier": () =>
     import("@tool/argon2-hash-password-verifier/page"),

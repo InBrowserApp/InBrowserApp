@@ -5614,6 +5614,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "area-moment-of-inertia-calculator",
+    language: "ar",
+  },
+  {
+    slug: "area-moment-of-inertia-calculator",
+    language: "de",
+  },
+  {
+    slug: "area-moment-of-inertia-calculator",
+    language: "en",
+  },
+  {
+    slug: "area-moment-of-inertia-calculator",
+    language: "es",
+  },
+  {
+    slug: "area-moment-of-inertia-calculator",
+    language: "fr",
+  },
+  {
+    slug: "area-moment-of-inertia-calculator",
+    language: "he",
+  },
+  {
+    slug: "area-moment-of-inertia-calculator",
+    language: "hi",
+  },
+  {
+    slug: "area-moment-of-inertia-calculator",
+    language: "id",
+  },
+  {
+    slug: "area-moment-of-inertia-calculator",
+    language: "it",
+  },
+  {
+    slug: "area-moment-of-inertia-calculator",
+    language: "ja",
+  },
+  {
+    slug: "area-moment-of-inertia-calculator",
+    language: "ko",
+  },
+  {
+    slug: "area-moment-of-inertia-calculator",
+    language: "ms",
+  },
+  {
+    slug: "area-moment-of-inertia-calculator",
+    language: "nl",
+  },
+  {
+    slug: "area-moment-of-inertia-calculator",
+    language: "no",
+  },
+  {
+    slug: "area-moment-of-inertia-calculator",
+    language: "pl",
+  },
+  {
+    slug: "area-moment-of-inertia-calculator",
+    language: "pt",
+  },
+  {
+    slug: "area-moment-of-inertia-calculator",
+    language: "ru",
+  },
+  {
+    slug: "area-moment-of-inertia-calculator",
+    language: "sv",
+  },
+  {
+    slug: "area-moment-of-inertia-calculator",
+    language: "th",
+  },
+  {
+    slug: "area-moment-of-inertia-calculator",
+    language: "tr",
+  },
+  {
+    slug: "area-moment-of-inertia-calculator",
+    language: "vi",
+  },
+  {
+    slug: "area-moment-of-inertia-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "area-moment-of-inertia-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "argon2-hash-password",
     language: "ar",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de moment quadratique",
+  "description": "Calculez les moments quadratiques (Ix et Iy), les modules de flexion élastiques et les aires des rectangles, tubes, disques et profilés en I. Vérifiez les deux axes sur un schéma interactif."
+}

@@ -308,6 +308,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "area-calculator",
   },
   {
+    category: "science",
+    name: "क्षेत्रफल का द्वितीय आघूर्ण कैलकुलेटर",
+    slug: "area-moment-of-inertia-calculator",
+  },
+  {
     category: "crypto",
     name: "Argon2 पासवर्ड हैश जनरेटर",
     slug: "argon2-hash-password",
