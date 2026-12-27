@@ -5618,6 +5618,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rowing-pace-calculator",
   },
   {
+    category: "science",
+    name: "RPM to Speed Calculator",
+    slug: "rpm-to-speed-calculator",
+  },
+  {
     category: "time",
     name: "RRULE Tester",
     slug: "rrule-tester",

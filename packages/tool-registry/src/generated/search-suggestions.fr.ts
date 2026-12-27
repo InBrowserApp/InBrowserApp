@@ -5618,6 +5618,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rowing-pace-calculator",
   },
   {
+    category: "science",
+    name: "Calculateur de vitesse selon le régime moteur",
+    slug: "rpm-to-speed-calculator",
+  },
+  {
     category: "time",
     name: "Testeur de RRULE",
     slug: "rrule-tester",

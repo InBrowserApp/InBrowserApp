@@ -146287,6 +146287,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "rpm-to-speed-calculator",
+    category: "science",
+    icon: "gauge",
+    tags: [
+      "RPM to speed calculator",
+      "RPM to MPH",
+      "MPH to RPM",
+      "speed by gear",
+      "cruising RPM",
+      "final drive ratio",
+      "transmission gearing",
+      "tire circumference",
+      "km/h",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة السرعة من دورات المحرك",
+        description:
+          "قارن سرعة المركبة بالكيلومتر أو الميل في الساعة عند دورات محرك محددة، أو احسب دورات المحرك عند السير لكل غيار من مقاس الإطار ونسب التروس ونسبة التخفيض النهائي.",
+      },
+      de: {
+        name: "Drehzahl-Geschwindigkeitsrechner",
+        description:
+          "Vergleiche Geschwindigkeit in km/h und mph bei einer Motordrehzahl oder berechne die Reisedrehzahl je Gang aus Reifengröße, Gangübersetzungen und Achsübersetzung.",
+      },
+      en: {
+        name: "RPM to Speed Calculator",
+        description:
+          "Compare road speed in mph and km/h at a given engine RPM, or calculate cruising RPM in each gear from tire size, gear ratios and final drive.",
+      },
+      es: {
+        name: "Calculadora de velocidad según RPM",
+        description:
+          "Compara la velocidad en km/h y mph a unas RPM dadas o calcula las RPM de crucero en cada marcha a partir de los neumáticos y las relaciones de transmisión.",
+      },
+      fr: {
+        name: "Calculateur de vitesse selon le régime moteur",
+        description:
+          "Comparez la vitesse en km/h et en mph à un régime donné, ou calculez le régime à vitesse constante pour chaque rapport selon les pneus et la transmission.",
+      },
+      he: {
+        name: "מחשבון מהירות לפי סל״ד",
+        description:
+          "השוו מהירות נסיעה בקמ״ש ובמייל לשעה בסל״ד מנוע נתון, או חשבו סל״ד שיוט בכל הילוך לפי מידת הצמיג, יחסי ההעברה וההעברה הסופית.",
+      },
+      hi: {
+        name: "RPM से गति कैलकुलेटर",
+        description:
+          "दिए गए इंजन RPM पर km/h और mph में गति की तुलना करें, या टायर साइज़, गियर अनुपात और अंतिम ड्राइव से हर गियर में इंजन RPM निकालें।",
+      },
+      id: {
+        name: "Kalkulator RPM dan Kecepatan",
+        description:
+          "Bandingkan kecepatan pada RPM mesin tertentu atau hitung RPM jelajah di setiap gigi dari ukuran ban, rasio gigi, dan rasio gardan.",
+      },
+      it: {
+        name: "Calcolatore velocità da giri motore",
+        description:
+          "Confronta la velocità in km/h e mph a un dato regime o calcola i giri di crociera per ogni marcia da pneumatici e rapporti di trasmissione.",
+      },
+      ja: {
+        name: "エンジン回転数・車速計算機",
+        description:
+          "タイヤサイズ、各ギア比、最終減速比から、指定回転数での車速や各ギアでの巡航回転数を計算します。",
+      },
+      ko: {
+        name: "엔진 회전수·속도 계산기",
+        description:
+          "타이어 크기, 각 단의 기어비와 최종 감속비로 지정한 엔진 회전수의 속도 또는 각 단의 순항 회전수를 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator RPM dan Kelajuan",
+        description:
+          "Bandingkan kelajuan pada RPM enjin tertentu atau kira RPM pelayaran setiap gear berdasarkan saiz tayar, nisbah gear dan nisbah pacuan akhir.",
+      },
+      nl: {
+        name: "Snelheid uit toerental berekenen",
+        description:
+          "Vergelijk de snelheid in km/h en mph bij een motortoerental of bereken het kruistoerental per versnelling met bandenmaat en overbrengingen.",
+      },
+      no: {
+        name: "Kalkulator for fart fra turtall",
+        description:
+          "Sammenlign fart i km/t og mph ved et gitt motorturtall, eller beregn turtall i hvert gir fra dekkdimensjon, girutveksling og sluttdrev.",
+      },
+      pl: {
+        name: "Kalkulator prędkości z obrotów",
+        description:
+          "Porównaj prędkość w km/h i mph przy danych obrotach silnika lub oblicz obroty na każdym biegu z rozmiaru opon i przełożeń skrzyni oraz przekładni głównej.",
+      },
+      pt: {
+        name: "Calculadora de velocidade por RPM",
+        description:
+          "Compare a velocidade em km/h e mph em uma rotação dada ou calcule as RPM de cruzeiro em cada marcha usando pneus e relações de transmissão.",
+      },
+      ru: {
+        name: "Калькулятор скорости по оборотам",
+        description:
+          "Сравните скорость в км/ч и милях/ч при заданных оборотах двигателя или рассчитайте обороты на каждой передаче по размеру шин, передаточным числам и главной передаче.",
+      },
+      sv: {
+        name: "Beräkna hastighet från varvtal",
+        description:
+          "Jämför hastighet i km/h och mph vid ett motorvarvtal eller beräkna marschvarvtalet per växel utifrån däckstorlek och utväxlingar.",
+      },
+      th: {
+        name: "เครื่องคำนวณรอบเครื่องยนต์และความเร็ว",
+        description:
+          "เปรียบเทียบความเร็วที่รอบเครื่องยนต์กำหนด หรือคำนวณรอบเดินทางแต่ละเกียร์จากขนาดยาง อัตราทดเกียร์ และอัตราทดเฟืองท้าย",
+      },
+      tr: {
+        name: "Devirden Hız Hesaplama",
+        description:
+          "Motor devrine göre hızı km/sa ve mil/sa cinsinden karşılaştırın veya lastik ölçüsü, vites ve son dişli oranlarından her vitesteki seyir devrini hesaplayın.",
+      },
+      vi: {
+        name: "Công cụ tính vòng tua và tốc độ",
+        description:
+          "So sánh tốc độ tại vòng tua động cơ đã cho hoặc tính vòng tua hành trình ở từng số từ kích thước lốp, tỷ số truyền và tỷ số truyền cuối.",
+      },
+      "zh-CN": {
+        name: "转速与车速计算器",
+        description:
+          "根据轮胎尺寸、各挡传动比和主减速比，比较指定发动机转速下的车速，或计算各挡巡航转速。",
+      },
+      "zh-TW": {
+        name: "轉速與車速計算機",
+        description:
+          "根據輪胎尺寸、各檔傳動比和終傳比，比較指定引擎轉速下的車速，或計算各檔巡航轉速。",
+      },
+    },
+  },
+  {
     slug: "rrule-tester",
     category: "time",
     icon: "calendar-days",

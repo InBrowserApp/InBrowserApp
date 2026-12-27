@@ -1,0 +1,4 @@
+{
+  "name": "RPM to Speed Calculator",
+  "description": "Compare road speed in mph and km/h at a given engine RPM, or calculate cruising RPM in each gear from tire size, gear ratios and final drive."
+}

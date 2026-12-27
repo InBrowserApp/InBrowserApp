@@ -103318,6 +103318,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "rpm-to-speed-calculator",
+    language: "ar",
+  },
+  {
+    slug: "rpm-to-speed-calculator",
+    language: "de",
+  },
+  {
+    slug: "rpm-to-speed-calculator",
+    language: "en",
+  },
+  {
+    slug: "rpm-to-speed-calculator",
+    language: "es",
+  },
+  {
+    slug: "rpm-to-speed-calculator",
+    language: "fr",
+  },
+  {
+    slug: "rpm-to-speed-calculator",
+    language: "he",
+  },
+  {
+    slug: "rpm-to-speed-calculator",
+    language: "hi",
+  },
+  {
+    slug: "rpm-to-speed-calculator",
+    language: "id",
+  },
+  {
+    slug: "rpm-to-speed-calculator",
+    language: "it",
+  },
+  {
+    slug: "rpm-to-speed-calculator",
+    language: "ja",
+  },
+  {
+    slug: "rpm-to-speed-calculator",
+    language: "ko",
+  },
+  {
+    slug: "rpm-to-speed-calculator",
+    language: "ms",
+  },
+  {
+    slug: "rpm-to-speed-calculator",
+    language: "nl",
+  },
+  {
+    slug: "rpm-to-speed-calculator",
+    language: "no",
+  },
+  {
+    slug: "rpm-to-speed-calculator",
+    language: "pl",
+  },
+  {
+    slug: "rpm-to-speed-calculator",
+    language: "pt",
+  },
+  {
+    slug: "rpm-to-speed-calculator",
+    language: "ru",
+  },
+  {
+    slug: "rpm-to-speed-calculator",
+    language: "sv",
+  },
+  {
+    slug: "rpm-to-speed-calculator",
+    language: "th",
+  },
+  {
+    slug: "rpm-to-speed-calculator",
+    language: "tr",
+  },
+  {
+    slug: "rpm-to-speed-calculator",
+    language: "vi",
+  },
+  {
+    slug: "rpm-to-speed-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "rpm-to-speed-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "rrule-tester",
     language: "ar",
   },

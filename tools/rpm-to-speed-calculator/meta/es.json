@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de velocidad según RPM",
+  "description": "Compara la velocidad en km/h y mph a unas RPM dadas o calcula las RPM de crucero en cada marcha a partir de los neumáticos y las relaciones de transmisión."
+}
