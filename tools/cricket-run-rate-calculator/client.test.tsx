@@ -87,3 +87,15 @@ test("switches formats, copies the chase and recovers from invalid input", async
   fill(m.target, "")
   expect(screen.getByText("154")).toBeDefined()
 })
+test("clear retains the selected allocation but removes invalid limits", () => {
+  render(<Calculator lang="en" messages={m} />)
+  const limit = screen.getByLabelText<HTMLInputElement>(m.limit)
+  for (const value of ["50", "17", "1000", "0"]) {
+    fireEvent.change(limit, { target: { value } })
+    fireEvent.click(screen.getByRole("button", { name: m.clear }))
+    expect(limit.value).toBe(
+      ["50", "17"].includes(value) ? value : example.limit
+    )
+    expect(screen.queryByRole("alert")).toBeNull()
+  }
+})

@@ -121,7 +121,12 @@ export default function CricketRunRateCalculator({
             className={button}
             variant="ghost"
             onClick={() =>
-              set({ runs: "", overs: "", limit: input.limit, target: "" })
+              set({
+                runs: "",
+                overs: "",
+                limit: errors.limit ? example.limit : input.limit,
+                target: "",
+              })
             }
           >
             {m.clear}
