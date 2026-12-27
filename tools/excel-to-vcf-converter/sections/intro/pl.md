@@ -2,7 +2,7 @@
 
 Otwórz skoroszyt XLSX lub XLS i wybierz arkusz. Umieść każdą osobę w osobnym wierszu. Konwerter odczytuje niepuste wiersze wybranego widocznego arkusza, także te ukryte lub odfiltrowane. Przed otwarciem pliku usuń wiersze, które chcesz pominąć. Przetwarzanie odbywa się w przeglądarce.
 
-Jeśli pierwszy wiersz zawiera nagłówki, pozostaw odpowiednią opcję włączoną. Sprawdź sugerowane kolumny i dopasuj własne nagłówki. Litery kolumn pozwalają odróżnić powtarzające się nazwy. W przypadku listy bez nagłówków wyłącz opcję, aby uwzględnić pierwszy kontakt.
+Jeśli pierwszy wiersz zawiera nagłówki, włącz odpowiednią opcję. Sprawdź sugerowane kolumny i dopasuj własne nagłówki. Litery kolumn pozwalają odróżnić powtarzające się nazwy. W przypadku listy bez nagłówków wyłącz opcję, aby uwzględnić pierwszy kontakt.
 
 ## Sprawdź nazwy i numery telefonów
 

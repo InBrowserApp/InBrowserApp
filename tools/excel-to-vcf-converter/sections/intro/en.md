@@ -2,7 +2,7 @@
 
 Open an XLSX or XLS workbook and choose a worksheet. Use one row per person. The converter reads nonempty rows on the selected visible sheet, including filtered or hidden rows. Remove rows you want to exclude before opening the file. Processing stays in your browser.
 
-If the first row contains labels, keep the header option on. Check the suggested columns and match any custom headings. The column letters distinguish repeated labels. For a list without headings, turn the option off to include the first contact.
+If the first row contains labels, make sure the header option is on. Check the suggested columns and match any custom headings. The column letters distinguish repeated labels. For a list without headings, turn the option off to include the first contact.
 
 ## Check the names and phone numbers
 

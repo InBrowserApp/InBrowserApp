@@ -2,7 +2,7 @@
 
 Ouvrez un classeur XLSX ou XLS et choisissez une feuille. Utilisez une ligne par personne. Le convertisseur lit les lignes non vides de la feuille visible sélectionnée, y compris les lignes filtrées ou masquées. Supprimez les lignes à exclure avant d’ouvrir le fichier. Le traitement reste dans votre navigateur.
 
-Si la première ligne contient des libellés, laissez l’option d’en-tête activée. Vérifiez les colonnes proposées et associez les en-têtes personnalisés. Les lettres des colonnes distinguent les libellés répétés. Pour une liste sans en-têtes, désactivez l’option afin d’inclure le premier contact.
+Si la première ligne contient des libellés, activez l’option d’en-tête. Vérifiez les colonnes proposées et associez les en-têtes personnalisés. Les lettres des colonnes distinguent les libellés répétés. Pour une liste sans en-têtes, désactivez l’option afin d’inclure le premier contact.
 
 ## Vérifier les noms et les numéros
 

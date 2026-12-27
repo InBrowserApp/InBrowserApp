@@ -2,7 +2,7 @@
 
 Buka buku kerja XLSX atau XLS dan pilih lembaran kerja. Gunakan satu baris bagi setiap orang. Penukar membaca baris yang tidak kosong pada lembaran kelihatan yang dipilih, termasuk baris yang ditapis atau disembunyikan. Buang baris yang tidak mahu disertakan sebelum membuka fail. Pemprosesan berlaku dalam pelayar anda.
 
-Jika baris pertama mengandungi nama lajur, biarkan pilihan baris pertama dihidupkan. Semak lajur yang dicadangkan dan padankan tajuk tersuai. Huruf lajur membezakan tajuk yang berulang. Bagi senarai tanpa tajuk, matikan pilihan itu supaya kenalan pertama disertakan.
+Jika baris pertama mengandungi nama lajur, hidupkan pilihan baris pertama. Semak lajur yang dicadangkan dan padankan tajuk tersuai. Huruf lajur membezakan tajuk yang berulang. Bagi senarai tanpa tajuk, matikan pilihan itu supaya kenalan pertama disertakan.
 
 ## Semak nama dan nombor telefon
 

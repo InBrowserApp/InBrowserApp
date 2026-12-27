@@ -2,7 +2,7 @@
 
 Åpne en XLSX- eller XLS-arbeidsbok og velg et regneark. Bruk én rad per person. Konvertereren leser rader med innhold i det valgte synlige arket, også filtrerte eller skjulte rader. Fjern rader du vil utelate før du åpner filen. Behandlingen skjer i nettleseren.
 
-Hvis første rad inneholder etiketter, lar du overskriftsvalget være på. Kontroller de foreslåtte kolonnene og koble til egendefinerte overskrifter. Kolonnebokstavene skiller like etiketter fra hverandre. For en liste uten overskrifter slår du av valget for å ta med den første kontakten.
+Hvis første rad inneholder etiketter, slår du på overskriftsvalget. Kontroller de foreslåtte kolonnene og koble til egendefinerte overskrifter. Kolonnebokstavene skiller like etiketter fra hverandre. For en liste uten overskrifter slår du av valget for å ta med den første kontakten.
 
 ## Kontroller navn og telefonnumre
 

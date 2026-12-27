@@ -2,7 +2,7 @@
 
 Öffnen Sie eine XLSX- oder XLS-Arbeitsmappe und wählen Sie ein Arbeitsblatt. Verwenden Sie eine Zeile pro Person. Der Konverter liest nicht leere Zeilen auf dem ausgewählten sichtbaren Blatt, auch gefilterte oder ausgeblendete Zeilen. Entfernen Sie unerwünschte Zeilen vor dem Öffnen der Datei. Die Verarbeitung erfolgt im Browser.
 
-Wenn die erste Zeile Beschriftungen enthält, lassen Sie die Kopfzeilenoption eingeschaltet. Prüfen Sie die vorgeschlagenen Spalten und ordnen Sie eigene Überschriften zu. Die Spaltenbuchstaben unterscheiden wiederholte Beschriftungen. Schalten Sie die Option bei einer Liste ohne Überschriften aus, um den ersten Kontakt einzubeziehen.
+Wenn die erste Zeile Beschriftungen enthält, aktivieren Sie die Kopfzeilenoption. Prüfen Sie die vorgeschlagenen Spalten und ordnen Sie eigene Überschriften zu. Die Spaltenbuchstaben unterscheiden wiederholte Beschriftungen. Schalten Sie die Option bei einer Liste ohne Überschriften aus, um den ersten Kontakt einzubeziehen.
 
 ## Namen und Telefonnummern prüfen
 

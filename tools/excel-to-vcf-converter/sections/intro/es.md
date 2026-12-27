@@ -2,7 +2,7 @@
 
 Abre un libro XLSX o XLS y elige una hoja. Usa una fila por persona. El convertidor lee las filas no vacías de la hoja visible seleccionada, incluidas las filtradas u ocultas. Elimina las filas que quieras excluir antes de abrir el archivo. El procesamiento se realiza en tu navegador.
 
-Si la primera fila contiene etiquetas, deja activada la opción de encabezado. Revisa las columnas sugeridas y asigna los encabezados personalizados. Las letras de columna distinguen las etiquetas repetidas. Si la lista no tiene encabezados, desactiva la opción para incluir el primer contacto.
+Si la primera fila contiene etiquetas, activa la opción de encabezado. Revisa las columnas sugeridas y asigna los encabezados personalizados. Las letras de columna distinguen las etiquetas repetidas. Si la lista no tiene encabezados, desactiva la opción para incluir el primer contacto.
 
 ## Comprobar nombres y números de teléfono
 

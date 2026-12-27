@@ -2,7 +2,7 @@
 
 Buka buku kerja XLSX atau XLS dan pilih lembar kerja. Gunakan satu baris per orang. Konverter membaca baris yang tidak kosong pada lembar terlihat yang dipilih, termasuk baris yang difilter atau disembunyikan. Hapus baris yang tidak ingin disertakan sebelum membuka file. Pemrosesan berlangsung di browser Anda.
 
-Jika baris pertama berisi nama kolom, biarkan opsi baris pertama aktif. Periksa kolom yang disarankan dan cocokkan judul khusus. Huruf kolom membedakan judul yang berulang. Untuk daftar tanpa judul, matikan opsi tersebut agar kontak pertama ikut disertakan.
+Jika baris pertama berisi nama kolom, aktifkan opsi baris pertama. Periksa kolom yang disarankan dan cocokkan judul khusus. Huruf kolom membedakan judul yang berulang. Untuk daftar tanpa judul, matikan opsi tersebut agar kontak pertama ikut disertakan.
 
 ## Periksa nama dan nomor telepon
 

@@ -2,7 +2,7 @@
 
 Abra um livro XLSX ou XLS e escolha uma folha. Use uma linha por pessoa. O conversor lê as linhas não vazias da folha visível selecionada, incluindo linhas filtradas ou ocultas. Remova as linhas a excluir antes de abrir o ficheiro. O processamento decorre no navegador.
 
-Se a primeira linha contiver etiquetas, mantenha a opção de cabeçalho ativa. Verifique as colunas sugeridas e associe os cabeçalhos personalizados. As letras das colunas distinguem etiquetas repetidas. Para uma lista sem cabeçalhos, desative a opção para incluir o primeiro contacto.
+Se a primeira linha contiver etiquetas, ative a opção de cabeçalho. Verifique as colunas sugeridas e associe os cabeçalhos personalizados. As letras das colunas distinguem etiquetas repetidas. Para uma lista sem cabeçalhos, desative a opção para incluir o primeiro contacto.
 
 ## Verificar nomes e números de telefone
 

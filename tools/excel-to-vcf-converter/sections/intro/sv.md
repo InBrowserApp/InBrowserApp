@@ -2,7 +2,7 @@
 
 Öppna en XLSX- eller XLS-arbetsbok och välj ett kalkylblad. Använd en rad per person. Konverteraren läser rader med innehåll på det valda synliga bladet, även filtrerade eller dolda rader. Ta bort rader som du vill utesluta innan du öppnar filen. Bearbetningen sker i webbläsaren.
 
-Om första raden innehåller etiketter låter du rubrikalternativet vara på. Kontrollera de föreslagna kolumnerna och koppla egna rubriker. Kolumnbokstäverna skiljer upprepade etiketter åt. För en lista utan rubriker stänger du av alternativet så att den första kontakten tas med.
+Om första raden innehåller etiketter aktiverar du rubrikalternativet. Kontrollera de föreslagna kolumnerna och koppla egna rubriker. Kolumnbokstäverna skiljer upprepade etiketter åt. För en lista utan rubriker stänger du av alternativet så att den första kontakten tas med.
 
 ## Kontrollera namn och telefonnummer
 

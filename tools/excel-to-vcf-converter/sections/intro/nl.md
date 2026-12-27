@@ -2,7 +2,7 @@
 
 Open een XLSX- of XLS-werkmap en kies een werkblad. Gebruik één rij per persoon. De converter leest niet-lege rijen op het geselecteerde zichtbare blad, ook gefilterde of verborgen rijen. Verwijder rijen die je wilt uitsluiten voordat je het bestand opent. De verwerking gebeurt in je browser.
 
-Laat de kopregeloptie aan als de eerste rij labels bevat. Controleer de voorgestelde kolommen en koppel aangepaste kolomkoppen. Kolomletters maken onderscheid tussen herhaalde labels. Zet de optie uit bij een lijst zonder koppen om het eerste contact mee te nemen.
+Zet de kopregeloptie aan als de eerste rij labels bevat. Controleer de voorgestelde kolommen en koppel aangepaste kolomkoppen. Kolomletters maken onderscheid tussen herhaalde labels. Zet de optie uit bij een lijst zonder koppen om het eerste contact mee te nemen.
 
 ## Namen en telefoonnummers controleren
 

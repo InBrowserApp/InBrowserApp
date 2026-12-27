@@ -2,7 +2,7 @@
 
 Bir XLSX veya XLS çalışma kitabı açın ve çalışma sayfası seçin. Her kişi için bir satır kullanın. Dönüştürücü, seçilen görünür sayfadaki boş olmayan satırları, filtrelenmiş veya gizlenmiş satırlar dahil, okur. Dosyayı açmadan önce hariç tutmak istediğiniz satırları kaldırın. İşlem tarayıcınızda gerçekleşir.
 
-İlk satırda başlıklar varsa başlık seçeneğini açık bırakın. Önerilen sütunları kontrol edin ve özel başlıkları eşleştirin. Sütun harfleri, tekrarlanan başlıkları ayırt eder. Başlıksız bir listede ilk kişiyi dahil etmek için seçeneği kapatın.
+İlk satırda başlıklar varsa başlık seçeneğini etkinleştirin. Önerilen sütunları kontrol edin ve özel başlıkları eşleştirin. Sütun harfleri, tekrarlanan başlıkları ayırt eder. Başlıksız bir listede ilk kişiyi dahil etmek için seçeneği kapatın.
 
 ## Adları ve telefon numaralarını kontrol edin
 

@@ -2,7 +2,7 @@
 
 Mở sổ làm việc XLSX hoặc XLS và chọn một trang tính. Mỗi người dùng một hàng. Công cụ đọc các hàng không trống trên trang tính đang hiện được chọn, bao gồm cả hàng đã lọc hoặc ẩn. Hãy xóa những hàng không muốn đưa vào trước khi mở tệp. Việc xử lý diễn ra trong trình duyệt.
 
-Nếu hàng đầu chứa tên cột, hãy giữ tùy chọn hàng đầu được bật. Kiểm tra các cột được đề xuất và ghép những tiêu đề tùy chỉnh. Chữ cái của cột giúp phân biệt các tiêu đề trùng nhau. Nếu danh sách không có tiêu đề, hãy tắt tùy chọn để đưa cả liên hệ đầu tiên vào.
+Nếu hàng đầu chứa tên cột, hãy bật tùy chọn hàng đầu. Kiểm tra các cột được đề xuất và ghép những tiêu đề tùy chỉnh. Chữ cái của cột giúp phân biệt các tiêu đề trùng nhau. Nếu danh sách không có tiêu đề, hãy tắt tùy chọn để đưa cả liên hệ đầu tiên vào.
 
 ## Kiểm tra tên và số điện thoại
 

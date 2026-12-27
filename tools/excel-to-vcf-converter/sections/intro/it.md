@@ -2,7 +2,7 @@
 
 Apri una cartella di lavoro XLSX o XLS e scegli un foglio. Usa una riga per persona. Il convertitore legge le righe non vuote del foglio visibile selezionato, comprese quelle filtrate o nascoste. Rimuovi le righe da escludere prima di aprire il file. L’elaborazione avviene nel browser.
 
-Se la prima riga contiene etichette, lascia attiva l’opzione per l’intestazione. Controlla le colonne suggerite e associa le intestazioni personalizzate. Le lettere delle colonne distinguono le etichette ripetute. Per un elenco senza intestazioni, disattiva l’opzione per includere il primo contatto.
+Se la prima riga contiene etichette, attiva l’opzione per l’intestazione. Controlla le colonne suggerite e associa le intestazioni personalizzate. Le lettere delle colonne distinguono le etichette ripetute. Per un elenco senza intestazioni, disattiva l’opzione per includere il primo contatto.
 
 ## Controllare nomi e numeri di telefono
 
