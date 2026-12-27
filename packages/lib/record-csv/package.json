@@ -10,7 +10,9 @@
     "./preview": "./src/preview.ts",
     ".": "./src/index.ts",
     "./record-endings": "./src/record-endings.ts",
+    "./records": "./src/records.ts",
     "./ris": "./src/ris.ts",
+    "./separators": "./src/separators.ts",
     "./table": "./src/table.ts"
   },
   "dependencies": {

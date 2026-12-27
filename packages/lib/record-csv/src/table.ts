@@ -3,7 +3,7 @@ import Papa from "papaparse"
 import { normalizeCsvRecordEndings } from "./record-endings"
 import type { CsvLinebreak } from "./record-endings"
 
-const delimiters = [",", "\t", ";", "|"]
+import { delimiters } from "./separators"
 
 type Encoding = "utf-8" | "utf-16le" | "utf-16be"
 
@@ -68,11 +68,14 @@ function detectDelimiter(body: string) {
   )
   // Respect quoted field boundaries before scoring punctuation such as decimal commas.
   if (quotedDelimiter) return quotedDelimiter
+  // Papa counts leading blank lines toward the preview limit. Skip them
+  // only for detection so the parsed table retains its original row positions.
+  const sample = text.replace(/^[\r\n]+/, "")
   let detected = ","
   let best = 0
   let bestWidth = 1
   for (const delimiter of delimiters) {
-    const { data } = Papa.parse<string[]>(text, {
+    const { data } = Papa.parse<string[]>(sample, {
       delimiter,
       newline: linebreak,
       preview: 20,

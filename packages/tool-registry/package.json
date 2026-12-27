@@ -328,6 +328,7 @@
     "@tool/csv-to-gpx-converter": "workspace:*",
     "@tool/csv-to-html-table-converter": "workspace:*",
     "@tool/csv-to-json-converter": "workspace:*",
+    "@tool/csv-to-jsonl-converter": "workspace:*",
     "@tool/csv-to-kml-converter": "workspace:*",
     "@tool/csv-to-latex-table-converter": "workspace:*",
     "@tool/csv-to-ofx-converter": "workspace:*",

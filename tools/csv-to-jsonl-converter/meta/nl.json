@@ -1,0 +1,4 @@
+{
+  "name": "CSV naar JSONL converteren",
+  "description": "Converteer CSV of TSV naar JSON Lines (NDJSON) in je browser. Bewaar ID’s als tekst of herken JSON-waarden, bekijk één object per rij en download een .jsonl-bestand."
+}

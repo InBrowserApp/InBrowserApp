@@ -1,0 +1,4 @@
+{
+  "name": "Trình chuyển đổi CSV sang JSONL",
+  "description": "Chuyển CSV hoặc TSV sang JSON Lines (NDJSON) trong trình duyệt. Giữ ID dưới dạng văn bản hoặc nhận diện giá trị JSON, xem trước đối tượng của từng hàng và tải tệp .jsonl."
+}
