@@ -1,0 +1,16 @@
+{
+  "title": "구매 주문서",
+  "documentDetails": "주문 정보",
+  "number": "주문 번호",
+  "issueDate": "주문일",
+  "dueDate": "요청 납품일",
+  "seller": "공급업체",
+  "customer": "구매자",
+  "shipTo": "배송지",
+  "notes": "조건 및 지시사항 (선택 사항)",
+  "notesHeading": "조건 및 지시사항",
+  "amountDue": "주문 총액",
+  "preview": "구매 주문서 미리보기",
+  "readyHint": "인쇄하려면 주문 번호, 주문일, 공급업체, 구매자와 완성된 품목 한 개 이상을 입력하세요.",
+  "deliveryError": "주문일과 같거나 그 이후의 납품일을 선택하세요."
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Inköpsorder",
+  "documentDetails": "Orderuppgifter",
+  "number": "Inköpsordernummer",
+  "issueDate": "Orderdatum",
+  "dueDate": "Önskat leveransdatum",
+  "seller": "Leverantör",
+  "customer": "Köpare",
+  "shipTo": "Leveransadress",
+  "notes": "Villkor och instruktioner (valfritt)",
+  "notesHeading": "Villkor och instruktioner",
+  "amountDue": "Ordersumma",
+  "preview": "Förhandsvisning av inköpsorder",
+  "readyHint": "Ange ordernummer, orderdatum, leverantör, köpare och minst en fullständig rad för att skriva ut.",
+  "deliveryError": "Välj ett leveransdatum som är samma dag som eller efter orderdatumet."
+}

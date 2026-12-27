@@ -104882,6 +104882,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "purchase-order-generator",
+    language: "ar",
+  },
+  {
+    slug: "purchase-order-generator",
+    language: "de",
+  },
+  {
+    slug: "purchase-order-generator",
+    language: "en",
+  },
+  {
+    slug: "purchase-order-generator",
+    language: "es",
+  },
+  {
+    slug: "purchase-order-generator",
+    language: "fr",
+  },
+  {
+    slug: "purchase-order-generator",
+    language: "he",
+  },
+  {
+    slug: "purchase-order-generator",
+    language: "hi",
+  },
+  {
+    slug: "purchase-order-generator",
+    language: "id",
+  },
+  {
+    slug: "purchase-order-generator",
+    language: "it",
+  },
+  {
+    slug: "purchase-order-generator",
+    language: "ja",
+  },
+  {
+    slug: "purchase-order-generator",
+    language: "ko",
+  },
+  {
+    slug: "purchase-order-generator",
+    language: "ms",
+  },
+  {
+    slug: "purchase-order-generator",
+    language: "nl",
+  },
+  {
+    slug: "purchase-order-generator",
+    language: "no",
+  },
+  {
+    slug: "purchase-order-generator",
+    language: "pl",
+  },
+  {
+    slug: "purchase-order-generator",
+    language: "pt",
+  },
+  {
+    slug: "purchase-order-generator",
+    language: "ru",
+  },
+  {
+    slug: "purchase-order-generator",
+    language: "sv",
+  },
+  {
+    slug: "purchase-order-generator",
+    language: "th",
+  },
+  {
+    slug: "purchase-order-generator",
+    language: "tr",
+  },
+  {
+    slug: "purchase-order-generator",
+    language: "vi",
+  },
+  {
+    slug: "purchase-order-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "purchase-order-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "px-rem-em-converter",
     language: "ar",
   },

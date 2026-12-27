@@ -1,0 +1,16 @@
+{
+  "title": "Pesanan belian",
+  "documentDetails": "Butiran pesanan",
+  "number": "Nombor pesanan belian",
+  "issueDate": "Tarikh pesanan",
+  "dueDate": "Tarikh penghantaran yang diminta",
+  "seller": "Pembekal",
+  "customer": "Pembeli",
+  "shipTo": "Alamat penghantaran",
+  "notes": "Terma dan arahan (pilihan)",
+  "notesHeading": "Terma dan arahan",
+  "amountDue": "Jumlah pesanan",
+  "preview": "Pratonton pesanan belian",
+  "readyHint": "Untuk mencetak, masukkan nombor pesanan, tarikh pesanan, pembekal, pembeli dan sekurang-kurangnya satu item lengkap.",
+  "deliveryError": "Pilih tarikh penghantaran pada atau selepas tarikh pesanan."
+}

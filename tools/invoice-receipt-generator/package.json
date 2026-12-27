@@ -5,7 +5,9 @@
   "type": "module",
   "exports": {
     "./manifest": "./manifest.ts",
-    "./page": "./index.astro"
+    "./page": "./index.astro",
+    "./editor": "./client.tsx",
+    "./messages": "./messages.ts"
   },
   "dependencies": {
     "@workspace/calendar-date": "workspace:*",

@@ -1,0 +1,4 @@
+{
+  "name": "Générateur de bons de commande",
+  "description": "Créez un bon de commande avec les coordonnées du fournisseur, les instructions de livraison, les prix et la taxe. Vérifiez l’aperçu, puis imprimez le bon ou enregistrez-le en PDF dans le navigateur."
+}

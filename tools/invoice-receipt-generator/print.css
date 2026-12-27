@@ -50,3 +50,43 @@
     padding-block: 1.2mm;
   }
 }
+
+@media screen {
+  .invoice-paper {
+    container-type: inline-size;
+  }
+
+  @container (width < 26rem) {
+    .invoice-lines,
+    .invoice-lines tbody {
+      display: block;
+    }
+
+    .invoice-lines thead {
+      position: absolute;
+      clip-path: inset(50%);
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+    }
+
+    .invoice-lines tbody tr {
+      display: grid;
+      gap: 0.25rem;
+      padding-block: 0.75rem;
+    }
+
+    .invoice-lines tbody td {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.1rem 0.75rem;
+      padding: 0;
+    }
+
+    .invoice-lines td[data-label]::before {
+      content: attr(data-label);
+      color: var(--muted-foreground);
+    }
+  }
+}

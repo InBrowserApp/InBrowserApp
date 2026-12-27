@@ -1,0 +1,4 @@
+{
+  "name": "Bestellung erstellen",
+  "description": "Erstelle eine Bestellung mit Lieferantendaten, Lieferhinweisen, Artikelpreisen und Steuer. Prüfe die Vorschau und drucke die Bestellung oder speichere sie im Browser als PDF."
+}

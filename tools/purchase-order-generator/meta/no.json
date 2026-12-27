@@ -1,0 +1,4 @@
+{
+  "name": "Lag innkjøpsordre",
+  "description": "Lag en innkjøpsordre med leverandøropplysninger, leveringsinstruksjoner, varepriser og avgift. Se gjennom ordren og skriv ut eller lagre den som PDF i nettleseren."
+}

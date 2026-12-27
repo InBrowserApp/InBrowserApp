@@ -1,0 +1,16 @@
+{
+  "title": "Innkjøpsordre",
+  "documentDetails": "Ordreopplysninger",
+  "number": "Innkjøpsordrenummer",
+  "issueDate": "Ordredato",
+  "dueDate": "Ønsket leveringsdato",
+  "seller": "Leverandør",
+  "customer": "Kjøper",
+  "shipTo": "Leveringsadresse",
+  "notes": "Vilkår og instruksjoner (valgfritt)",
+  "notesHeading": "Vilkår og instruksjoner",
+  "amountDue": "Ordretotal",
+  "preview": "Forhåndsvisning av innkjøpsordre",
+  "readyHint": "Oppgi ordrenummer, ordredato, leverandør, kjøper og minst én fullstendig varelinje for å skrive ut.",
+  "deliveryError": "Velg en leveringsdato som er på eller etter ordredatoen."
+}

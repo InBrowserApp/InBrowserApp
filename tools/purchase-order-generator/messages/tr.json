@@ -1,0 +1,16 @@
+{
+  "title": "Satın alma siparişi",
+  "documentDetails": "Sipariş bilgileri",
+  "number": "Sipariş numarası",
+  "issueDate": "Sipariş tarihi",
+  "dueDate": "İstenen teslim tarihi",
+  "seller": "Tedarikçi",
+  "customer": "Alıcı",
+  "shipTo": "Teslimat adresi",
+  "notes": "Koşullar ve talimatlar (isteğe bağlı)",
+  "notesHeading": "Koşullar ve talimatlar",
+  "amountDue": "Sipariş toplamı",
+  "preview": "Satın alma siparişi önizlemesi",
+  "readyHint": "Yazdırmak için sipariş numarasını, tarihini, tedarikçi ve alıcı bilgilerini ve en az bir kalemi eksiksiz girin.",
+  "deliveryError": "Sipariş tarihiyle aynı gün veya daha sonraki bir teslim tarihi seçin."
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Orden de compra",
+  "documentDetails": "Datos del pedido",
+  "number": "Número de orden de compra",
+  "issueDate": "Fecha del pedido",
+  "dueDate": "Fecha de entrega solicitada",
+  "seller": "Proveedor",
+  "customer": "Comprador",
+  "shipTo": "Dirección de entrega",
+  "notes": "Condiciones e instrucciones (opcional)",
+  "notesHeading": "Condiciones e instrucciones",
+  "amountDue": "Total del pedido",
+  "preview": "Vista previa de la orden de compra",
+  "readyHint": "Para imprimir, introduce el número y la fecha de la orden, el proveedor, el comprador y al menos un concepto completo.",
+  "deliveryError": "Elige una fecha de entrega igual o posterior a la fecha del pedido."
+}

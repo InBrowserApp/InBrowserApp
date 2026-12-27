@@ -15,6 +15,7 @@ export type DocumentPreview = {
   detail: string
   seller: string
   customer: string
+  destination?: { label: string; value: string }
   notes: string
   lines: {
     id: number
@@ -143,6 +144,17 @@ export function DocumentPaper({
             </dd>
           </div>
         )}
+        {preview.destination && (
+          <div className="col-span-full">
+            <dt className="font-medium">{preview.destination.label}</dt>
+            <dd
+              dir="auto"
+              className="mt-1 [overflow-wrap:anywhere] whitespace-pre-wrap"
+            >
+              {preview.destination.value}
+            </dd>
+          </div>
+        )}
       </dl>
 
       <table className="invoice-lines w-full table-fixed text-sm [overflow-wrap:anywhere]">
@@ -169,13 +181,22 @@ export function DocumentPaper({
                 <td className="py-2 pe-1" dir="auto">
                   {line.description}
                 </td>
-                <td className="py-2 pe-1 text-end tabular-nums">
+                <td
+                  className="py-2 pe-1 text-end tabular-nums"
+                  data-label={messages.quantity}
+                >
                   <bdi>{line.quantity}</bdi>
                 </td>
-                <td className="py-2 pe-1 text-end tabular-nums">
+                <td
+                  className="py-2 pe-1 text-end tabular-nums"
+                  data-label={messages.unitPrice}
+                >
                   <bdi>{line.unitPrice}</bdi>
                 </td>
-                <td className="py-2 text-end tabular-nums">
+                <td
+                  className="py-2 text-end tabular-nums"
+                  data-label={messages.lineTotal}
+                >
                   <bdi>{line.amount}</bdi>
                 </td>
               </tr>
@@ -204,7 +225,7 @@ export function DocumentPaper({
             className="flex items-baseline justify-between gap-3 last:border-t last:pt-2 last:font-semibold"
           >
             <dt>{label}</dt>
-            <dd className="min-w-0 text-end [overflow-wrap:anywhere]">
+            <dd className="max-w-[60%] shrink-0 text-end [overflow-wrap:anywhere]">
               <bdi>{amount ?? "—"}</bdi>
             </dd>
           </div>

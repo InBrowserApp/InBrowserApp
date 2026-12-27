@@ -1,0 +1,16 @@
+{
+  "title": "発注書",
+  "documentDetails": "注文情報",
+  "number": "発注番号",
+  "issueDate": "発注日",
+  "dueDate": "希望納品日",
+  "seller": "仕入先",
+  "customer": "発注者",
+  "shipTo": "納品先",
+  "notes": "条件と指示（任意）",
+  "notesHeading": "条件と指示",
+  "amountDue": "注文合計",
+  "preview": "発注書のプレビュー",
+  "readyHint": "印刷するには、発注番号、発注日、仕入先、発注者と、すべての項目を入力した明細を1行以上追加してください。",
+  "deliveryError": "発注日以降の納品日を選択してください。"
+}

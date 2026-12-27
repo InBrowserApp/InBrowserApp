@@ -1,0 +1,4 @@
+{
+  "name": "Inkooporder maken",
+  "description": "Maak een inkooporder met leveranciersgegevens, leveringsinstructies, artikelprijzen en belasting. Bekijk de order en druk deze af of sla deze in de browser op als pdf."
+}

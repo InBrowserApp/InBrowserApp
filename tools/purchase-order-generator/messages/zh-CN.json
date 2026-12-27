@@ -1,0 +1,16 @@
+{
+  "title": "采购订单",
+  "documentDetails": "订单详情",
+  "number": "采购订单号",
+  "issueDate": "订单日期",
+  "dueDate": "要求交货日期",
+  "seller": "供应商",
+  "customer": "采购方",
+  "shipTo": "收货地址",
+  "notes": "条款和说明（可选）",
+  "notesHeading": "条款和说明",
+  "amountDue": "订单总额",
+  "preview": "采购订单预览",
+  "readyHint": "打印前，请填写采购订单号、订单日期、供应商、采购方和至少一个完整的商品项目。",
+  "deliveryError": "请选择订单日期当天或之后的交货日期。"
+}

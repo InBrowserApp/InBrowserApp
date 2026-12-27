@@ -31,6 +31,7 @@ export function DocumentDetailsEditor({
   invoice,
   validCurrency,
   dateErrors,
+  dueDateError,
   messages,
   onChange,
   onDateInput,
@@ -38,6 +39,7 @@ export function DocumentDetailsEditor({
   draft: Details
   invoice: boolean
   validCurrency: boolean
+  dueDateError?: string
   dateErrors: Partial<Record<DateField, boolean>>
   messages: Messages
   onChange: (key: keyof Details, value: string) => void
@@ -59,7 +61,9 @@ export function DocumentDetailsEditor({
             key === "issueDate" || key === "paymentDate" || key === "dueDate"
           const error =
             isDate && dateErrors[key]
-              ? messages.invalidDate
+              ? key === "dueDate" && dueDateError
+                ? dueDateError
+                : messages.invalidDate
               : key === "currency" && !validCurrency
                 ? messages.currencyError
                 : undefined

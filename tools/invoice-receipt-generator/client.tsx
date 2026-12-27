@@ -30,9 +30,11 @@ const modes = ["invoice", "receipt"] as const
 function InvoiceReceiptGenerator({
   lang,
   messages,
+  order,
 }: {
   lang: string
   messages: Messages
+  order?: { shipTo: string; deliveryError: string }
 }) {
   const id = useId()
   const countFormat = new Intl.NumberFormat(lang, { useGrouping: false })
@@ -43,6 +45,7 @@ function InvoiceReceiptGenerator({
   const [mode, setMode] = useState<DocumentMode>("invoice")
   const [draft, setDraft] = useState({
     ...initialDetails,
+    shipTo: "",
     taxRate: "",
     notes: "",
   })
@@ -78,10 +81,12 @@ function InvoiceReceiptGenerator({
   const dateKey = invoice ? "issueDate" : "paymentDate"
   const date = parseISODateInput(draft[dateKey])
   const dueDate = parseISODateInput(draft.dueDate)
+  const earlyDelivery = Boolean(order && date && dueDate && dueDate < date)
   const dateErrors = {
     [dateKey]: Boolean(badDates[dateKey] || (draft[dateKey] && !date)),
     dueDate:
-      invoice && Boolean(badDates.dueDate || (draft.dueDate && !dueDate)),
+      invoice &&
+      Boolean(earlyDelivery || badDates.dueDate || (draft.dueDate && !dueDate)),
   }
   const currency = draft.currency.trim().toUpperCase()
   const validCurrency = /^[A-Z]{3}$/.test(currency)
@@ -116,6 +121,10 @@ function InvoiceReceiptGenerator({
       : draft.paymentMethod.trim(),
     seller: draft.seller.trim(),
     customer: draft.customer.trim(),
+    destination:
+      order && draft.shipTo.trim()
+        ? { label: order.shipTo, value: draft.shipTo.trim() }
+        : undefined,
     notes: draft.notes.trim(),
     ...amounts,
   }
@@ -124,37 +133,40 @@ function InvoiceReceiptGenerator({
   return (
     <div className="grid items-start gap-5 lg:grid-cols-2">
       <section className="grid min-w-0 gap-5 rounded-xl border bg-card p-4 sm:p-5">
-        <fieldset className="min-w-0">
-          <legend className="mb-2 text-sm font-medium">
-            {messages.documentType}
-          </legend>
-          <div className="flex flex-wrap gap-2">
-            {modes.map((option) => (
-              <label
-                key={option}
-                className="flex min-h-11 min-w-0 cursor-pointer items-center gap-2 rounded-lg border border-input px-2.5 py-2 text-sm leading-snug has-checked:border-foreground/40 has-checked:bg-muted/60"
-              >
-                <input
-                  type="radio"
-                  name={id + "-mode"}
-                  checked={mode === option}
-                  className="size-4 shrink-0 accent-foreground"
-                  onChange={() => {
-                    setMode(option)
-                    setBadDates({})
-                  }}
-                />
-                {messages[option]}
-              </label>
-            ))}
-          </div>
-        </fieldset>
+        {!order && (
+          <fieldset className="min-w-0">
+            <legend className="mb-2 text-sm font-medium">
+              {messages.documentType}
+            </legend>
+            <div className="flex flex-wrap gap-2">
+              {modes.map((option) => (
+                <label
+                  key={option}
+                  className="flex min-h-11 min-w-0 cursor-pointer items-center gap-2 rounded-lg border border-input px-2.5 py-2 text-sm leading-snug has-checked:border-foreground/40 has-checked:bg-muted/60"
+                >
+                  <input
+                    type="radio"
+                    name={id + "-mode"}
+                    checked={mode === option}
+                    className="size-4 shrink-0 accent-foreground"
+                    onChange={() => {
+                      setMode(option)
+                      setBadDates({})
+                    }}
+                  />
+                  {messages[option]}
+                </label>
+              ))}
+            </div>
+          </fieldset>
+        )}
 
         <DocumentDetailsEditor
           draft={draft}
           invoice={invoice}
           validCurrency={validCurrency}
           dateErrors={dateErrors}
+          dueDateError={earlyDelivery ? order?.deliveryError : undefined}
           messages={messages}
           onChange={updateDraft}
           onDateInput={(field, badInput) => {
@@ -166,6 +178,18 @@ function InvoiceReceiptGenerator({
           }}
         />
 
+        {order && (
+          <div className="grid gap-2">
+            <Label htmlFor={id + "-ship"}>{order.shipTo}</Label>
+            <Textarea
+              dir="auto"
+              rows={2}
+              id={id + "-ship"}
+              value={draft.shipTo}
+              onChange={(e) => updateDraft("shipTo", e.target.value)}
+            />
+          </div>
+        )}
         <div className="grid gap-3">
           <h2 className="font-heading text-lg font-semibold">
             {messages.lineItems}
@@ -255,7 +279,7 @@ function InvoiceReceiptGenerator({
           </h2>
           <Button
             type="button"
-            className="h-11"
+            className="h-auto min-h-11 max-w-full whitespace-normal"
             disabled={!canPrint}
             onClick={() => window.print()}
           >

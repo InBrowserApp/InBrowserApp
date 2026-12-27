@@ -1,0 +1,4 @@
+{
+  "name": "Gerador de pedidos de compra",
+  "description": "Crie um pedido de compra com dados do fornecedor, instruções de entrega, preços e imposto. Confira a prévia e imprima ou salve em PDF no navegador."
+}

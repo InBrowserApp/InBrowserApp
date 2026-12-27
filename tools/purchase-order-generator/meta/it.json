@@ -1,0 +1,4 @@
+{
+  "name": "Generatore di ordini di acquisto",
+  "description": "Crea un ordine di acquisto con dati del fornitore, istruzioni di consegna, prezzi e imposta. Controlla l’anteprima, poi stampa o salva come PDF nel browser."
+}
