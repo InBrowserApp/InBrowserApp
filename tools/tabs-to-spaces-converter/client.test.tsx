@@ -1,3 +1,4 @@
+import { renderToString } from "react-dom/server"
 import { cleanup, fireEvent, render, screen } from "@testing-library/react"
 import { afterEach, expect, test, vi } from "vitest"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
@@ -69,4 +70,20 @@ test("switches direction and scope, downloads real tabs, and recovers from overs
   click(m.clear)
   click(m.example)
   expect(output.value).toContain("\t\tlog()")
+})
+
+test("keeps pasted code, direction and width selected before hydration", () => {
+  const view = <Converter lang="en" messages={m} />
+  const container = document.body.appendChild(document.createElement("div"))
+  container.innerHTML = renderToString(view)
+  const edit = (label: string, value: string) =>
+    fireEvent.change(screen.getByLabelText(label), { target: { value } })
+  edit(m.direction, "compress")
+  edit(m.width, "2")
+  edit(m.source, "    test")
+  render(view, { container, hydrate: true })
+  const output = screen.getByLabelText(m.result) as HTMLTextAreaElement
+  expect(output.value).toBe("\t\ttest")
+  edit(m.width, "4")
+  expect(output.value).toBe("\ttest")
 })

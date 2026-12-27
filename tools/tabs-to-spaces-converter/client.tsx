@@ -1,4 +1,4 @@
-import { useCallback, useId, useRef, useState } from "react"
+import { useLayoutEffect, useId, useRef, useState } from "react"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Card, CardContent } from "@workspace/ui/components/ui/card"
@@ -10,6 +10,7 @@ import { convert, inputLimit } from "./core/tabs"
 import type english from "./messages/en.json"
 
 export type Messages = typeof english
+const example = "if (ready) {\n\tstart()\n\tif (debug) {\n\t\tlog()\n\t}\n}"
 const editor =
   "field-sizing-fixed font-mono h-40 resize-y md:h-60 md:text-base whitespace-pre overflow-auto"
 const header = "flex flex-wrap items-center justify-between gap-2"
@@ -26,14 +27,25 @@ export default function TabsToSpacesConverter({
   const id = useId()
   const source = useRef<HTMLTextAreaElement>(null)
   const [text, setText] = useState("")
-  const readInput = useCallback((node: HTMLTextAreaElement | null) => {
-    source.current = node
-    // Preserve text pasted before hydration.
-    if (node) setText(node.value)
-  }, [])
+  const direction = useRef<HTMLSelectElement>(null)
+  const tabWidth = useRef<HTMLSelectElement>(null)
   const [width, setWidth] = useState(4)
   const [leading, setLeading] = useState(true)
   const [expand, setExpand] = useState(true)
+  // Read changes made to native controls before hydration.
+  useLayoutEffect(() => {
+    setText(source.current!.value)
+    setWidth(Number(tabWidth.current!.value))
+    setExpand(direction.current!.value === "expand")
+  }, [])
+
+  const editorProps = {
+    dir: text ? "ltr" : "auto",
+    style: { tabSize: width },
+    wrap: "off",
+    spellCheck: false,
+    className: editor,
+  }
   const tooLong = text.length > inputLimit
   const { output: result, count } = convert(
     tooLong ? "" : text,
@@ -52,6 +64,7 @@ export default function TabsToSpacesConverter({
             {m.direction}
             <select
               className={select}
+              ref={direction}
               value={expand ? "expand" : "compress"}
               onChange={(e) => setExpand(e.target.value === "expand")}
             >
@@ -63,6 +76,7 @@ export default function TabsToSpacesConverter({
             {m.width}
             <select
               className={select + " w-full min-w-20"}
+              ref={tabWidth}
               value={width}
               onChange={(e) => setWidth(Number(e.target.value))}
             >
@@ -91,11 +105,12 @@ export default function TabsToSpacesConverter({
               size="sm"
               className={action}
               onClick={() => {
-                const tab = expand ? "\t" : " ".repeat(width)
                 setText(
                   text
                     ? ""
-                    : `if (ready) {\n${tab}start()\n${tab}if (debug) {\n${tab}${tab}log()\n${tab}}\n}`
+                    : expand
+                      ? example
+                      : example.replaceAll("\t", " ".repeat(width))
                 )
                 source.current!.focus()
               }}
@@ -106,14 +121,10 @@ export default function TabsToSpacesConverter({
           </div>
           <Textarea
             id={id}
-            ref={readInput}
+            ref={source}
             value={text}
-            dir={text ? "ltr" : "auto"}
-            style={{ tabSize: width }}
-            wrap="off"
-            spellCheck={false}
+            {...editorProps}
             placeholder={m.paste}
-            className={editor}
             onChange={(e) => setText(e.target.value)}
             aria-invalid={tooLong}
             aria-describedby={tooLong ? id + "error" : undefined}
@@ -146,13 +157,9 @@ export default function TabsToSpacesConverter({
           <Textarea
             id={id + "result"}
             value={result}
-            dir={text ? "ltr" : "auto"}
-            style={{ tabSize: width }}
-            wrap="off"
-            spellCheck={false}
+            {...editorProps}
             readOnly
             placeholder={text ? undefined : m.preview}
-            className={editor}
           />
           <div className={header}>
             <p role="status" className="text-sm text-muted-foreground">
