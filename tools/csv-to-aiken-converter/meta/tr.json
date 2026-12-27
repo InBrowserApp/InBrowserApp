@@ -1,0 +1,4 @@
+{
+  "name": "CSV’den Aiken’a Dönüştürücü",
+  "description": "CSV veya hesap tablosu sorularını Moodle Aiken formatına dönüştürün, cevapları kontrol edin ve yerel olarak UTF-8 TXT dosyası indirin."
+}

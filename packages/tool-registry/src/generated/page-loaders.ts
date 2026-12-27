@@ -423,6 +423,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "csv-excel-to-sqlite": () => import("@tool/csv-excel-to-sqlite/page"),
   "csv-random-sampler": () => import("@tool/csv-random-sampler/page"),
   "csv-splitter": () => import("@tool/csv-splitter/page"),
+  "csv-to-aiken-converter": () => import("@tool/csv-to-aiken-converter/page"),
   "csv-to-gpx-converter": () => import("@tool/csv-to-gpx-converter/page"),
   "csv-to-html-table-converter": () =>
     import("@tool/csv-to-html-table-converter/page"),

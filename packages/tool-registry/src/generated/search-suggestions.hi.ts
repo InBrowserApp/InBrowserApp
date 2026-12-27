@@ -1568,6 +1568,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-splitter",
   },
   {
+    category: "spreadsheet",
+    name: "CSV से Aiken कनवर्टर",
+    slug: "csv-to-aiken-converter",
+  },
+  {
     category: "geo",
     name: "CSV से GPX कन्वर्टर",
     slug: "csv-to-gpx-converter",

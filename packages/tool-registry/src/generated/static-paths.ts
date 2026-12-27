@@ -28798,6 +28798,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "csv-to-aiken-converter",
+    language: "ar",
+  },
+  {
+    slug: "csv-to-aiken-converter",
+    language: "de",
+  },
+  {
+    slug: "csv-to-aiken-converter",
+    language: "en",
+  },
+  {
+    slug: "csv-to-aiken-converter",
+    language: "es",
+  },
+  {
+    slug: "csv-to-aiken-converter",
+    language: "fr",
+  },
+  {
+    slug: "csv-to-aiken-converter",
+    language: "he",
+  },
+  {
+    slug: "csv-to-aiken-converter",
+    language: "hi",
+  },
+  {
+    slug: "csv-to-aiken-converter",
+    language: "id",
+  },
+  {
+    slug: "csv-to-aiken-converter",
+    language: "it",
+  },
+  {
+    slug: "csv-to-aiken-converter",
+    language: "ja",
+  },
+  {
+    slug: "csv-to-aiken-converter",
+    language: "ko",
+  },
+  {
+    slug: "csv-to-aiken-converter",
+    language: "ms",
+  },
+  {
+    slug: "csv-to-aiken-converter",
+    language: "nl",
+  },
+  {
+    slug: "csv-to-aiken-converter",
+    language: "no",
+  },
+  {
+    slug: "csv-to-aiken-converter",
+    language: "pl",
+  },
+  {
+    slug: "csv-to-aiken-converter",
+    language: "pt",
+  },
+  {
+    slug: "csv-to-aiken-converter",
+    language: "ru",
+  },
+  {
+    slug: "csv-to-aiken-converter",
+    language: "sv",
+  },
+  {
+    slug: "csv-to-aiken-converter",
+    language: "th",
+  },
+  {
+    slug: "csv-to-aiken-converter",
+    language: "tr",
+  },
+  {
+    slug: "csv-to-aiken-converter",
+    language: "vi",
+  },
+  {
+    slug: "csv-to-aiken-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "csv-to-aiken-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "csv-to-gpx-converter",
     language: "ar",
   },

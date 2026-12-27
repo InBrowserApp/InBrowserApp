@@ -1,0 +1,4 @@
+{
+  "name": "CSV-zu-Aiken-Konverter",
+  "description": "CSV- oder Tabellenfragen in das Moodle-Aiken-Format umwandeln, Lösungsschlüssel prüfen und eine UTF-8-TXT-Datei lokal herunterladen."
+}
