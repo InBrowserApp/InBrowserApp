@@ -1,0 +1,14 @@
+{
+  "hint": "Ange varje resultat i den enhet som står på ditt provsvar.",
+  "total": "Totalkolesterol",
+  "ldl": "LDL-kolesterol",
+  "hdl": "HDL-kolesterol",
+  "tg": "Triglycerider",
+  "example": "Prova ett exempel",
+  "clear": "Rensa",
+  "error": "Ange ett tal från 0 till 99999 med högst fyra decimaler.",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "copyFailed": "Kunde inte kopiera",
+  "note": "Kontrollera raden innan du anger ett värde. Triglycerider använder en annan omräkningsfaktor."
+}

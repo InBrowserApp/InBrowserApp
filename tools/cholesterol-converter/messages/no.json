@@ -1,0 +1,14 @@
+{
+  "hint": "Skriv inn hvert resultat i enheten som står på prøvesvaret.",
+  "total": "Totalkolesterol",
+  "ldl": "LDL-kolesterol",
+  "hdl": "HDL-kolesterol",
+  "tg": "Triglyserider",
+  "example": "Prøv et eksempel",
+  "clear": "Tøm",
+  "error": "Skriv inn et tall fra 0 til 99999 med opptil fire desimaler.",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "copyFailed": "Kunne ikke kopiere",
+  "note": "Kontroller raden før du skriver inn en verdi. Triglyserider bruker en annen omregningsfaktor."
+}

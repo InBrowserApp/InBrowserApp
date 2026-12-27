@@ -1,0 +1,14 @@
+{
+  "hint": "Masukkan setiap hasil sesuai satuan pada laporan laboratorium Anda.",
+  "total": "Kolesterol total",
+  "ldl": "Kolesterol LDL",
+  "hdl": "Kolesterol HDL",
+  "tg": "Trigliserida",
+  "example": "Coba contoh",
+  "clear": "Hapus",
+  "error": "Masukkan angka dari 0 sampai 99999 dengan maksimal empat angka desimal.",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin",
+  "note": "Periksa baris sebelum memasukkan nilai. Trigliserida menggunakan faktor konversi yang berbeda."
+}

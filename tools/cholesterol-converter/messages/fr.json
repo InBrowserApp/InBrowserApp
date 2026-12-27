@@ -1,0 +1,14 @@
+{
+  "hint": "Saisissez chaque résultat dans l’unité indiquée sur votre compte rendu de laboratoire.",
+  "total": "Cholestérol total",
+  "ldl": "Cholestérol LDL",
+  "hdl": "Cholestérol HDL",
+  "tg": "Triglycérides",
+  "example": "Essayer un exemple",
+  "clear": "Effacer",
+  "error": "Saisissez un nombre de 0 à 99999 avec au maximum quatre décimales.",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "copyFailed": "Échec de la copie",
+  "note": "Vérifiez la ligne avant de saisir une valeur. Les triglycérides utilisent un facteur de conversion différent."
+}

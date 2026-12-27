@@ -1,0 +1,14 @@
+{
+  "hint": "Voer elk resultaat in met de eenheid op je laboratoriumuitslag.",
+  "total": "Totaal cholesterol",
+  "ldl": "LDL-cholesterol",
+  "hdl": "HDL-cholesterol",
+  "tg": "Triglyceriden",
+  "example": "Voorbeeld proberen",
+  "clear": "Wissen",
+  "error": "Voer een getal van 0 tot en met 99999 in met maximaal vier decimalen.",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "copyFailed": "Kopiëren mislukt",
+  "note": "Controleer de rij voordat je een waarde invoert. Triglyceriden gebruiken een andere omrekenfactor."
+}
