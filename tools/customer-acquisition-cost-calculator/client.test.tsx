@@ -53,6 +53,13 @@ test("copies results, clears stale optional values and reloads the example", asy
     fireEvent.click(screen.getByRole("button", { name }))
   const edit = (label: string, value: string) =>
     fireEvent.change(screen.getByLabelText(label), { target: { value } })
+  screen.getByText(m.prompt)
+  edit(m.spend, "10000")
+  edit(m.customers, "50")
+  click(m.copy)
+  await vi.waitFor(() => expect(copy).toHaveBeenCalledWith(m.cac + " · 200.00"))
+  click(m.clear)
+  click(m.example)
   click(m.copy)
   await vi.waitFor(() =>
     expect(copy).toHaveBeenCalledWith(

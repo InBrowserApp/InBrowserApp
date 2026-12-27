@@ -18,7 +18,7 @@ export default function AcquisitionCostCalculator({
   const id = useId()
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
-  const [input, setInput] = useState(example)
+  const [input, setInput] = useState(blank)
   const filled = Object.values(input).some(Boolean)
   const { errors, cac, profit, months } = calculate(input, lang)
   const details = profit
@@ -102,7 +102,6 @@ export default function AcquisitionCostCalculator({
           {cac && (
             <ToolCopyButton
               key={copy}
-              disabled={!ready}
               value={copy}
               copyLabel={m.copy}
               copiedLabel={m.copied}
