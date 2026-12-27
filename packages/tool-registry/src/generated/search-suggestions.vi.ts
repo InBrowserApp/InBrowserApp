@@ -978,6 +978,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "capo-chord-transposer",
   },
   {
+    category: "science",
+    name: "Máy tính lượng khí thải CO₂ của ô tô",
+    slug: "car-co2-emissions-calculator",
+  },
+  {
     category: "finance",
     name: "Công cụ tính tiền thuê ô tô hằng tháng",
     slug: "car-lease-calculator",

@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur des émissions de CO₂ en voiture",
+  "description": "Estimez le CO₂ émis à l’échappement pour un trajet en voiture et par personne. Utilisez la distance et la consommation d’essence ou de diesel, ou indiquez le taux de CO₂ du véhicule en g/km ou g/mi."
+}

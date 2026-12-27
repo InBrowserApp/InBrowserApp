@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna bilens CO₂-utsläpp",
+  "description": "Uppskatta CO₂ från avgasröret för en bilresa och per person. Använd sträcka och bensin- eller dieselförbrukning eller ange bilens CO₂-värde i g/km eller g/mi."
+}

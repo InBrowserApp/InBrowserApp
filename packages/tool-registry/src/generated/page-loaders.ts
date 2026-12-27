@@ -261,6 +261,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "capacitor-code-calculator": () =>
     import("@tool/capacitor-code-calculator/page"),
   "capo-chord-transposer": () => import("@tool/capo-chord-transposer/page"),
+  "car-co2-emissions-calculator": () =>
+    import("@tool/car-co2-emissions-calculator/page"),
   "car-lease-calculator": () => import("@tool/car-lease-calculator/page"),
   "case-converter": () => import("@tool/case-converter/page"),
   "cash-conversion-cycle-calculator": () =>

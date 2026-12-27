@@ -978,6 +978,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "capo-chord-transposer",
   },
   {
+    category: "science",
+    name: "Beregn bilens CO₂-utslipp",
+    slug: "car-co2-emissions-calculator",
+  },
+  {
     category: "finance",
     name: "Billeasingkalkulator",
     slug: "car-lease-calculator",

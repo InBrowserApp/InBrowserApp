@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de emissões de CO₂ do carro",
+  "description": "Estime o CO₂ emitido pelo escape numa viagem de carro e por pessoa. Use a distância e o consumo de gasolina ou gasóleo, ou introduza o valor de CO₂ do veículo em g/km ou g/mi."
+}

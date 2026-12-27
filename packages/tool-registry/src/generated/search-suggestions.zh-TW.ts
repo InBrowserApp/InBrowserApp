@@ -978,6 +978,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "capo-chord-transposer",
   },
   {
+    category: "science",
+    name: "汽車 CO₂ 排放計算機",
+    slug: "car-co2-emissions-calculator",
+  },
+  {
     category: "finance",
     name: "汽車租賃月付金計算機",
     slug: "car-lease-calculator",
