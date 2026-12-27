@@ -919,6 +919,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Máy tính chu kỳ chuyển đổi tiền mặt",
+    slug: "cash-conversion-cycle-calculator",
+  },
+  {
+    category: "finance",
     name: "Công cụ đếm tiền mặt",
     slug: "cash-counter",
   },

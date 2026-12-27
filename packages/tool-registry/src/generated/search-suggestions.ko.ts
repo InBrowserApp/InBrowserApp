@@ -919,6 +919,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "현금전환주기 계산기",
+    slug: "cash-conversion-cycle-calculator",
+  },
+  {
+    category: "finance",
     name: "현금 계산기",
     slug: "cash-counter",
   },

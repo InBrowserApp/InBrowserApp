@@ -919,6 +919,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator cyklu konwersji gotówki",
+    slug: "cash-conversion-cycle-calculator",
+  },
+  {
+    category: "finance",
     name: "Licznik gotówki",
     slug: "cash-counter",
   },

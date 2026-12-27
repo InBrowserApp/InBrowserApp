@@ -919,6 +919,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator Siklus Konversi Kas",
+    slug: "cash-conversion-cycle-calculator",
+  },
+  {
+    category: "finance",
     name: "Penghitung Uang Tunai",
     slug: "cash-counter",
   },

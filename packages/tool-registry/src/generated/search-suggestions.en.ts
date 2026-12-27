@@ -919,6 +919,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Cash Conversion Cycle Calculator",
+    slug: "cash-conversion-cycle-calculator",
+  },
+  {
+    category: "finance",
     name: "Cash Counter",
     slug: "cash-counter",
   },

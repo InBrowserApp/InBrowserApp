@@ -919,6 +919,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Nakit Dönüşüm Döngüsü Hesaplayıcı",
+    slug: "cash-conversion-cycle-calculator",
+  },
+  {
+    category: "finance",
     name: "Nakit Sayma Hesaplayıcı",
     slug: "cash-counter",
   },

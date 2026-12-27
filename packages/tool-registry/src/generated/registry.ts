@@ -24726,6 +24726,147 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["text-statistics", "text-line-sorter"],
   },
   {
+    slug: "cash-conversion-cycle-calculator",
+    category: "finance",
+    icon: "calendar-clock",
+    tags: [
+      "cash conversion cycle",
+      "CCC",
+      "cash to cash cycle",
+      "working capital",
+      "operating cycle",
+      "days inventory outstanding",
+      "days sales outstanding",
+      "days payable outstanding",
+      "DIO",
+      "DSO",
+      "DPO",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة دورة تحويل النقد",
+        description:
+          "احسب دورة تحويل النقد ودورة التشغيل من الأيام أو الأرقام المالية، واعرف أثر المخزون والتحصيل والدفع على التدفق النقدي.",
+      },
+      de: {
+        name: "Cash Conversion Cycle berechnen",
+        description:
+          "Berechne Cash Conversion Cycle (CCC) und operativen Zyklus aus Tagen oder Finanzdaten. Sieh, wie Lagerbestand, Kundenzahlungen und Lieferantenzahlungen den Cashflow beeinflussen.",
+      },
+      en: {
+        name: "Cash Conversion Cycle Calculator",
+        description:
+          "Calculate your cash conversion cycle (CCC) and operating cycle from days or financial statements. See how stock, customer collections and supplier payments affect cash flow.",
+      },
+      es: {
+        name: "Calculadora del ciclo de conversión de efectivo",
+        description:
+          "Calcula el ciclo de conversión de efectivo y el ciclo operativo a partir de días o datos financieros. Descubre cómo influyen el inventario, los cobros y los pagos en el flujo de caja.",
+      },
+      fr: {
+        name: "Calculateur du cycle de conversion de trésorerie",
+        description:
+          "Calculez le cycle de conversion de trésorerie et le cycle d’exploitation à partir de jours ou de données financières. Voyez l’effet des stocks, des encaissements et des paiements sur la trésorerie.",
+      },
+      he: {
+        name: "מחשבון מחזור המרת מזומנים",
+        description:
+          "חשבו מחזור המרת מזומנים ומחזור תפעולי לפי ימים או נתונים כספיים וראו את השפעת המלאי, הגבייה והתשלומים.",
+      },
+      hi: {
+        name: "नकद रूपांतरण चक्र कैलकुलेटर",
+        description:
+          "दिनों या वित्तीय आँकड़ों से नकद रूपांतरण और परिचालन चक्र निकालें तथा इन्वेंटरी, वसूली और भुगतान का असर देखें।",
+      },
+      id: {
+        name: "Kalkulator Siklus Konversi Kas",
+        description:
+          "Hitung siklus konversi kas dan siklus operasi dari hari atau angka keuangan. Lihat dampak persediaan, penagihan dan pembayaran.",
+      },
+      it: {
+        name: "Calcolatore del ciclo di conversione del contante",
+        description:
+          "Calcola il ciclo di conversione del contante e il ciclo operativo da giorni o dati finanziari. Scopri come scorte, incassi e pagamenti influiscono sulla liquidità.",
+      },
+      ja: {
+        name: "キャッシュ・コンバージョン・サイクル計算機",
+        description:
+          "日数または財務数値からキャッシュ・コンバージョン・サイクル（CCC）と営業循環期間を計算。在庫、売掛金の回収、仕入先への支払いが資金繰りに与える影響を確認できます。",
+      },
+      ko: {
+        name: "현금전환주기 계산기",
+        description:
+          "일수 또는 재무 수치로 현금전환주기(CCC)와 영업주기를 계산하고 재고, 고객 대금 회수와 공급업체 지급이 현금흐름에 미치는 영향을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Kitaran Penukaran Tunai",
+        description:
+          "Kira kitaran penukaran tunai dan kitaran operasi daripada hari atau angka kewangan serta lihat kesan inventori, kutipan dan bayaran.",
+      },
+      nl: {
+        name: "Cash conversion cycle berekenen",
+        description:
+          "Bereken de cash conversion cycle (CCC) en operationele cyclus op basis van dagen of financiële gegevens. Bekijk het effect van voorraad, klantontvangsten en leveranciersbetalingen op de kasstroom.",
+      },
+      no: {
+        name: "Kontantomløpssyklus-kalkulator",
+        description:
+          "Beregn kontantomløpssyklus (CCC) og driftssyklus fra dager eller regnskapstall. Se hvordan lager, kundeinnbetalinger og leverandørbetalinger påvirker kontantstrømmen.",
+      },
+      pl: {
+        name: "Kalkulator cyklu konwersji gotówki",
+        description:
+          "Oblicz cykl konwersji gotówki (CCC) i cykl operacyjny z dni lub danych finansowych. Zobacz wpływ zapasów, wpłat klientów i płatności dostawcom na przepływy pieniężne.",
+      },
+      pt: {
+        name: "Calculadora do ciclo de conversão de caixa",
+        description:
+          "Calcule o ciclo de conversão de caixa e o ciclo operacional com dias ou dados financeiros. Veja como estoques, recebimentos e pagamentos afetam o fluxo de caixa.",
+      },
+      ru: {
+        name: "Калькулятор денежного цикла",
+        description:
+          "Рассчитайте цикл конверсии денежных средств (CCC) и операционный цикл по дням или финансовым данным. Узнайте влияние запасов, оплаты клиентов и платежей поставщикам на денежный поток.",
+      },
+      sv: {
+        name: "Kassacykel-kalkylator",
+        description:
+          "Beräkna kassacykel (CCC) och rörelsecykel från dagar eller finansiella uppgifter. Se hur lager, kundinbetalningar och leverantörsbetalningar påverkar kassaflödet.",
+      },
+      th: {
+        name: "เครื่องคำนวณวงจรเงินสด",
+        description:
+          "คำนวณวงจรเงินสด (CCC) และวงจรดำเนินงานจากจำนวนวันหรือตัวเลขการเงิน ดูผลของสินค้าคงเหลือ การเก็บเงินลูกค้า และการจ่ายผู้ขายต่อกระแสเงินสด",
+      },
+      tr: {
+        name: "Nakit Dönüşüm Döngüsü Hesaplayıcı",
+        description:
+          "Gün sayıları veya finansal verilerle nakit dönüşüm döngüsünü ve faaliyet döngüsünü hesaplayın. Stok, müşteri tahsilatları ve tedarikçi ödemelerinin nakit akışına etkisini görün.",
+      },
+      vi: {
+        name: "Máy tính chu kỳ chuyển đổi tiền mặt",
+        description:
+          "Tính chu kỳ chuyển đổi tiền mặt (CCC) và chu kỳ hoạt động từ số ngày hoặc số liệu tài chính. Xem hàng tồn kho, thu tiền khách hàng và thanh toán nhà cung cấp ảnh hưởng đến dòng tiền.",
+      },
+      "zh-CN": {
+        name: "现金转换周期计算器",
+        description:
+          "根据天数或财务数据计算现金转换周期（CCC）和营业周期，了解存货、客户回款与供应商账期如何影响现金流。",
+      },
+      "zh-TW": {
+        name: "現金循環週期計算機",
+        description:
+          "根據天數或財務資料計算現金循環週期（CCC）和營業週期，了解存貨、客戶收款與供應商付款如何影響現金流。",
+      },
+    },
+    relatedTools: [
+      "inventory-turnover-calculator",
+      "cash-runway-calculator",
+      "reorder-point-calculator",
+      "gross-margin-markup-calculator",
+    ],
+  },
+  {
     slug: "cash-counter",
     category: "finance",
     icon: "coins",
@@ -214103,6 +214244,147 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["text-cleanup"],
     relatedTools: ["text-statistics", "text-line-sorter"],
+  },
+  "cash-conversion-cycle-calculator": {
+    slug: "cash-conversion-cycle-calculator",
+    category: "finance",
+    icon: "calendar-clock",
+    tags: [
+      "cash conversion cycle",
+      "CCC",
+      "cash to cash cycle",
+      "working capital",
+      "operating cycle",
+      "days inventory outstanding",
+      "days sales outstanding",
+      "days payable outstanding",
+      "DIO",
+      "DSO",
+      "DPO",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة دورة تحويل النقد",
+        description:
+          "احسب دورة تحويل النقد ودورة التشغيل من الأيام أو الأرقام المالية، واعرف أثر المخزون والتحصيل والدفع على التدفق النقدي.",
+      },
+      de: {
+        name: "Cash Conversion Cycle berechnen",
+        description:
+          "Berechne Cash Conversion Cycle (CCC) und operativen Zyklus aus Tagen oder Finanzdaten. Sieh, wie Lagerbestand, Kundenzahlungen und Lieferantenzahlungen den Cashflow beeinflussen.",
+      },
+      en: {
+        name: "Cash Conversion Cycle Calculator",
+        description:
+          "Calculate your cash conversion cycle (CCC) and operating cycle from days or financial statements. See how stock, customer collections and supplier payments affect cash flow.",
+      },
+      es: {
+        name: "Calculadora del ciclo de conversión de efectivo",
+        description:
+          "Calcula el ciclo de conversión de efectivo y el ciclo operativo a partir de días o datos financieros. Descubre cómo influyen el inventario, los cobros y los pagos en el flujo de caja.",
+      },
+      fr: {
+        name: "Calculateur du cycle de conversion de trésorerie",
+        description:
+          "Calculez le cycle de conversion de trésorerie et le cycle d’exploitation à partir de jours ou de données financières. Voyez l’effet des stocks, des encaissements et des paiements sur la trésorerie.",
+      },
+      he: {
+        name: "מחשבון מחזור המרת מזומנים",
+        description:
+          "חשבו מחזור המרת מזומנים ומחזור תפעולי לפי ימים או נתונים כספיים וראו את השפעת המלאי, הגבייה והתשלומים.",
+      },
+      hi: {
+        name: "नकद रूपांतरण चक्र कैलकुलेटर",
+        description:
+          "दिनों या वित्तीय आँकड़ों से नकद रूपांतरण और परिचालन चक्र निकालें तथा इन्वेंटरी, वसूली और भुगतान का असर देखें।",
+      },
+      id: {
+        name: "Kalkulator Siklus Konversi Kas",
+        description:
+          "Hitung siklus konversi kas dan siklus operasi dari hari atau angka keuangan. Lihat dampak persediaan, penagihan dan pembayaran.",
+      },
+      it: {
+        name: "Calcolatore del ciclo di conversione del contante",
+        description:
+          "Calcola il ciclo di conversione del contante e il ciclo operativo da giorni o dati finanziari. Scopri come scorte, incassi e pagamenti influiscono sulla liquidità.",
+      },
+      ja: {
+        name: "キャッシュ・コンバージョン・サイクル計算機",
+        description:
+          "日数または財務数値からキャッシュ・コンバージョン・サイクル（CCC）と営業循環期間を計算。在庫、売掛金の回収、仕入先への支払いが資金繰りに与える影響を確認できます。",
+      },
+      ko: {
+        name: "현금전환주기 계산기",
+        description:
+          "일수 또는 재무 수치로 현금전환주기(CCC)와 영업주기를 계산하고 재고, 고객 대금 회수와 공급업체 지급이 현금흐름에 미치는 영향을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Kitaran Penukaran Tunai",
+        description:
+          "Kira kitaran penukaran tunai dan kitaran operasi daripada hari atau angka kewangan serta lihat kesan inventori, kutipan dan bayaran.",
+      },
+      nl: {
+        name: "Cash conversion cycle berekenen",
+        description:
+          "Bereken de cash conversion cycle (CCC) en operationele cyclus op basis van dagen of financiële gegevens. Bekijk het effect van voorraad, klantontvangsten en leveranciersbetalingen op de kasstroom.",
+      },
+      no: {
+        name: "Kontantomløpssyklus-kalkulator",
+        description:
+          "Beregn kontantomløpssyklus (CCC) og driftssyklus fra dager eller regnskapstall. Se hvordan lager, kundeinnbetalinger og leverandørbetalinger påvirker kontantstrømmen.",
+      },
+      pl: {
+        name: "Kalkulator cyklu konwersji gotówki",
+        description:
+          "Oblicz cykl konwersji gotówki (CCC) i cykl operacyjny z dni lub danych finansowych. Zobacz wpływ zapasów, wpłat klientów i płatności dostawcom na przepływy pieniężne.",
+      },
+      pt: {
+        name: "Calculadora do ciclo de conversão de caixa",
+        description:
+          "Calcule o ciclo de conversão de caixa e o ciclo operacional com dias ou dados financeiros. Veja como estoques, recebimentos e pagamentos afetam o fluxo de caixa.",
+      },
+      ru: {
+        name: "Калькулятор денежного цикла",
+        description:
+          "Рассчитайте цикл конверсии денежных средств (CCC) и операционный цикл по дням или финансовым данным. Узнайте влияние запасов, оплаты клиентов и платежей поставщикам на денежный поток.",
+      },
+      sv: {
+        name: "Kassacykel-kalkylator",
+        description:
+          "Beräkna kassacykel (CCC) och rörelsecykel från dagar eller finansiella uppgifter. Se hur lager, kundinbetalningar och leverantörsbetalningar påverkar kassaflödet.",
+      },
+      th: {
+        name: "เครื่องคำนวณวงจรเงินสด",
+        description:
+          "คำนวณวงจรเงินสด (CCC) และวงจรดำเนินงานจากจำนวนวันหรือตัวเลขการเงิน ดูผลของสินค้าคงเหลือ การเก็บเงินลูกค้า และการจ่ายผู้ขายต่อกระแสเงินสด",
+      },
+      tr: {
+        name: "Nakit Dönüşüm Döngüsü Hesaplayıcı",
+        description:
+          "Gün sayıları veya finansal verilerle nakit dönüşüm döngüsünü ve faaliyet döngüsünü hesaplayın. Stok, müşteri tahsilatları ve tedarikçi ödemelerinin nakit akışına etkisini görün.",
+      },
+      vi: {
+        name: "Máy tính chu kỳ chuyển đổi tiền mặt",
+        description:
+          "Tính chu kỳ chuyển đổi tiền mặt (CCC) và chu kỳ hoạt động từ số ngày hoặc số liệu tài chính. Xem hàng tồn kho, thu tiền khách hàng và thanh toán nhà cung cấp ảnh hưởng đến dòng tiền.",
+      },
+      "zh-CN": {
+        name: "现金转换周期计算器",
+        description:
+          "根据天数或财务数据计算现金转换周期（CCC）和营业周期，了解存货、客户回款与供应商账期如何影响现金流。",
+      },
+      "zh-TW": {
+        name: "現金循環週期計算機",
+        description:
+          "根據天數或財務資料計算現金循環週期（CCC）和營業週期，了解存貨、客戶收款與供應商付款如何影響現金流。",
+      },
+    },
+    relatedTools: [
+      "inventory-turnover-calculator",
+      "cash-runway-calculator",
+      "reorder-point-calculator",
+      "gross-margin-markup-calculator",
+    ],
   },
   "cash-counter": {
     slug: "cash-counter",

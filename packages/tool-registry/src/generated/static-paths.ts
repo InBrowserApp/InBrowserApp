@@ -16838,6 +16838,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "cash-conversion-cycle-calculator",
+    language: "ar",
+  },
+  {
+    slug: "cash-conversion-cycle-calculator",
+    language: "de",
+  },
+  {
+    slug: "cash-conversion-cycle-calculator",
+    language: "en",
+  },
+  {
+    slug: "cash-conversion-cycle-calculator",
+    language: "es",
+  },
+  {
+    slug: "cash-conversion-cycle-calculator",
+    language: "fr",
+  },
+  {
+    slug: "cash-conversion-cycle-calculator",
+    language: "he",
+  },
+  {
+    slug: "cash-conversion-cycle-calculator",
+    language: "hi",
+  },
+  {
+    slug: "cash-conversion-cycle-calculator",
+    language: "id",
+  },
+  {
+    slug: "cash-conversion-cycle-calculator",
+    language: "it",
+  },
+  {
+    slug: "cash-conversion-cycle-calculator",
+    language: "ja",
+  },
+  {
+    slug: "cash-conversion-cycle-calculator",
+    language: "ko",
+  },
+  {
+    slug: "cash-conversion-cycle-calculator",
+    language: "ms",
+  },
+  {
+    slug: "cash-conversion-cycle-calculator",
+    language: "nl",
+  },
+  {
+    slug: "cash-conversion-cycle-calculator",
+    language: "no",
+  },
+  {
+    slug: "cash-conversion-cycle-calculator",
+    language: "pl",
+  },
+  {
+    slug: "cash-conversion-cycle-calculator",
+    language: "pt",
+  },
+  {
+    slug: "cash-conversion-cycle-calculator",
+    language: "ru",
+  },
+  {
+    slug: "cash-conversion-cycle-calculator",
+    language: "sv",
+  },
+  {
+    slug: "cash-conversion-cycle-calculator",
+    language: "th",
+  },
+  {
+    slug: "cash-conversion-cycle-calculator",
+    language: "tr",
+  },
+  {
+    slug: "cash-conversion-cycle-calculator",
+    language: "vi",
+  },
+  {
+    slug: "cash-conversion-cycle-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "cash-conversion-cycle-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "cash-counter",
     language: "ar",
   },
