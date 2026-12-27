@@ -5963,6 +5963,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "roof-pitch-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator Kayap Bumbung",
+    slug: "roof-shingle-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Perancang Susun Atur Bilik",
     slug: "room-layout-planner",

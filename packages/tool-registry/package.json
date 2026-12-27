@@ -1199,6 +1199,7 @@
     "@tool/roll-length-calculator": "workspace:*",
     "@tool/roman-numeral-converter": "workspace:*",
     "@tool/roof-pitch-calculator": "workspace:*",
+    "@tool/roof-shingle-calculator": "workspace:*",
     "@tool/room-layout-planner": "workspace:*",
     "@tool/room-lighting-calculator": "workspace:*",
     "@tool/room-mode-calculator": "workspace:*",

@@ -1541,6 +1541,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "roll-length-calculator": () => import("@tool/roll-length-calculator/page"),
   "roman-numeral-converter": () => import("@tool/roman-numeral-converter/page"),
   "roof-pitch-calculator": () => import("@tool/roof-pitch-calculator/page"),
+  "roof-shingle-calculator": () => import("@tool/roof-shingle-calculator/page"),
   "room-layout-planner": () => import("@tool/room-layout-planner/page"),
   "room-lighting-calculator": () =>
     import("@tool/room-lighting-calculator/page"),

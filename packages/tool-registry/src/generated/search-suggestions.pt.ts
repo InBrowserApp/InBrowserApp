@@ -5963,6 +5963,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "roof-pitch-calculator",
   },
   {
+    category: "math",
+    name: "Calculadora de telhas asfálticas",
+    slug: "roof-shingle-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Planejador de layout de cômodos",
     slug: "room-layout-planner",

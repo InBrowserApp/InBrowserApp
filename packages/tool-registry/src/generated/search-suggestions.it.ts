@@ -5963,6 +5963,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "roof-pitch-calculator",
   },
   {
+    category: "math",
+    name: "Calcolatore di tegole bituminose",
+    slug: "roof-shingle-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Planner per la disposizione dei mobili",
     slug: "room-layout-planner",

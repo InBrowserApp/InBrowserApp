@@ -109666,6 +109666,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "roof-shingle-calculator",
+    language: "ar",
+  },
+  {
+    slug: "roof-shingle-calculator",
+    language: "de",
+  },
+  {
+    slug: "roof-shingle-calculator",
+    language: "en",
+  },
+  {
+    slug: "roof-shingle-calculator",
+    language: "es",
+  },
+  {
+    slug: "roof-shingle-calculator",
+    language: "fr",
+  },
+  {
+    slug: "roof-shingle-calculator",
+    language: "he",
+  },
+  {
+    slug: "roof-shingle-calculator",
+    language: "hi",
+  },
+  {
+    slug: "roof-shingle-calculator",
+    language: "id",
+  },
+  {
+    slug: "roof-shingle-calculator",
+    language: "it",
+  },
+  {
+    slug: "roof-shingle-calculator",
+    language: "ja",
+  },
+  {
+    slug: "roof-shingle-calculator",
+    language: "ko",
+  },
+  {
+    slug: "roof-shingle-calculator",
+    language: "ms",
+  },
+  {
+    slug: "roof-shingle-calculator",
+    language: "nl",
+  },
+  {
+    slug: "roof-shingle-calculator",
+    language: "no",
+  },
+  {
+    slug: "roof-shingle-calculator",
+    language: "pl",
+  },
+  {
+    slug: "roof-shingle-calculator",
+    language: "pt",
+  },
+  {
+    slug: "roof-shingle-calculator",
+    language: "ru",
+  },
+  {
+    slug: "roof-shingle-calculator",
+    language: "sv",
+  },
+  {
+    slug: "roof-shingle-calculator",
+    language: "th",
+  },
+  {
+    slug: "roof-shingle-calculator",
+    language: "tr",
+  },
+  {
+    slug: "roof-shingle-calculator",
+    language: "vi",
+  },
+  {
+    slug: "roof-shingle-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "roof-shingle-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "room-layout-planner",
     language: "ar",
   },
