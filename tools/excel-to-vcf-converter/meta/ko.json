@@ -1,0 +1,4 @@
+{
+  "name": "Excel VCF 변환기",
+  "description": "Excel 연락처를 vCard 파일로 변환합니다. XLSX 또는 XLS 시트를 선택하고 열을 이름, 전화번호, 이메일에 연결한 다음 브라우저에서 미리 보고 VCF 파일 하나를 다운로드하세요."
+}

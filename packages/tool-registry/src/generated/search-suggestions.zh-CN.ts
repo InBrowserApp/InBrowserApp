@@ -2389,6 +2389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Excel 转 VCF 联系人文件",
+    slug: "excel-to-vcf-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "Excel 工作簿拆分器",
     slug: "excel-workbook-splitter",
   },

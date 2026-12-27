@@ -2389,6 +2389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Конвертер Excel в VCF",
+    slug: "excel-to-vcf-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "Разделение книги Excel по листам",
     slug: "excel-workbook-splitter",
   },

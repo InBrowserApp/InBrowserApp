@@ -1,0 +1,4 @@
+{
+  "name": "Excel to VCF Converter",
+  "description": "Convert Excel contacts to a vCard file. Choose an XLSX or XLS sheet, match columns to names, phones and emails, then preview and download one VCF locally."
+}

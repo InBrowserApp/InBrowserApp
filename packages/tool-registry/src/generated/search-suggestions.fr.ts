@@ -2389,6 +2389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Convertisseur Excel en VCF",
+    slug: "excel-to-vcf-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "Diviser un classeur Excel par feuille",
     slug: "excel-workbook-splitter",
   },

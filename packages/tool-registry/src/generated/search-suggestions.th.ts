@@ -2389,6 +2389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "ตัวแปลง Excel เป็น VCF",
+    slug: "excel-to-vcf-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "แยกชีต Excel เป็นไฟล์",
     slug: "excel-workbook-splitter",
   },

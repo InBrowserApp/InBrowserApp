@@ -43886,6 +43886,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "excel-to-vcf-converter",
+    language: "ar",
+  },
+  {
+    slug: "excel-to-vcf-converter",
+    language: "de",
+  },
+  {
+    slug: "excel-to-vcf-converter",
+    language: "en",
+  },
+  {
+    slug: "excel-to-vcf-converter",
+    language: "es",
+  },
+  {
+    slug: "excel-to-vcf-converter",
+    language: "fr",
+  },
+  {
+    slug: "excel-to-vcf-converter",
+    language: "he",
+  },
+  {
+    slug: "excel-to-vcf-converter",
+    language: "hi",
+  },
+  {
+    slug: "excel-to-vcf-converter",
+    language: "id",
+  },
+  {
+    slug: "excel-to-vcf-converter",
+    language: "it",
+  },
+  {
+    slug: "excel-to-vcf-converter",
+    language: "ja",
+  },
+  {
+    slug: "excel-to-vcf-converter",
+    language: "ko",
+  },
+  {
+    slug: "excel-to-vcf-converter",
+    language: "ms",
+  },
+  {
+    slug: "excel-to-vcf-converter",
+    language: "nl",
+  },
+  {
+    slug: "excel-to-vcf-converter",
+    language: "no",
+  },
+  {
+    slug: "excel-to-vcf-converter",
+    language: "pl",
+  },
+  {
+    slug: "excel-to-vcf-converter",
+    language: "pt",
+  },
+  {
+    slug: "excel-to-vcf-converter",
+    language: "ru",
+  },
+  {
+    slug: "excel-to-vcf-converter",
+    language: "sv",
+  },
+  {
+    slug: "excel-to-vcf-converter",
+    language: "th",
+  },
+  {
+    slug: "excel-to-vcf-converter",
+    language: "tr",
+  },
+  {
+    slug: "excel-to-vcf-converter",
+    language: "vi",
+  },
+  {
+    slug: "excel-to-vcf-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "excel-to-vcf-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "excel-workbook-splitter",
     language: "ar",
   },

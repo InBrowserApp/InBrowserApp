@@ -1,0 +1,4 @@
+{
+  "name": "Excel’den VCF’ye Dönüştürücü",
+  "description": "Excel kişilerini vCard dosyasına dönüştürün. Bir XLSX veya XLS çalışma sayfası seçin, sütunları adlar, telefonlar ve e-postalarla eşleştirin; ardından tek bir VCF dosyasını önizleyip cihazınıza indirin."
+}

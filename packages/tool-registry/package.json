@@ -484,6 +484,7 @@
     "@tool/excel-formula-extractor": "workspace:*",
     "@tool/excel-hyperlink-extractor": "workspace:*",
     "@tool/excel-to-ofx-converter": "workspace:*",
+    "@tool/excel-to-vcf-converter": "workspace:*",
     "@tool/excel-workbook-splitter": "workspace:*",
     "@tool/exif-to-csv-converter": "workspace:*",
     "@tool/exif-viewer": "workspace:*",
