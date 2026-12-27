@@ -33,7 +33,7 @@ ${link}</DL><p>${link}<a href="https://example.com" add_date="999999999999"></a>
     "2024-01-01T00:00:00Z",
   ])
   expect(await data.file.text()).toContain(
-    `http://example.org/,"'=2+3",Work/Sub,`
+    `http://example.org/,'=2+3,Work/Sub,`
   )
 })
 test("ignores non-web and credential-bearing links; rejects unreadable and excessive input", async () => {
@@ -91,4 +91,31 @@ test("shows an error when a worker cannot start", () => {
   render(<Client lang="en" messages={m} />)
   fireEvent.click(screen.getByText(m.example))
   expect(screen.getByText(m.error)).toBeTruthy()
+})
+
+test("protects alternate separators and hidden formula prefixes without rewriting URLs", async () => {
+  const r = await convert(
+    file(
+      `<dl><dt><h3>\u200B=folder</h3><dl><dt><a href="https://example.org/">Report;=1+1;Q1\t+2\n@hidden</a><dt><a href="https://example.org/;=1">unsafe</a></dl></dl>`
+    )
+  )
+  if ("error" in r) throw Error(r.error)
+  expect(r.skipped).toBe(1)
+  const text = await r.file.text()
+  expect(text).toContain("Report;'=1+1;Q1\t'+2\n'@hidden")
+  expect(text).toContain("'\u200B=folder")
+})
+test("loads deeply wrapped bookmark labels without recursive calls", async () => {
+  const r = await convert(
+    file(
+      '<dl><dt><a href="https://example.org/">' +
+        "<span>".repeat(2000) +
+        "name" +
+        "</span>".repeat(2000) +
+        "</a></dl>"
+    )
+  )
+  expect(r).toMatchObject({
+    preview: [["https://example.org/", "name", "", ""]],
+  })
 })

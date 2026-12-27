@@ -17,26 +17,32 @@ const large = { error: "large" } as const
 function attr(node: Nodes.Element, name: string) {
   return node.attrs.find((a) => a.name === name)?.value ?? ""
 }
-function label(node: Nodes.Element): string {
-  return node.childNodes
-    .map((n) =>
-      tree.isTextNode(n)
-        ? n.value
-        : tree.isElementNode(n) &&
-            !["script", "style", "template"].includes(n.tagName)
-          ? label(n)
-          : ""
-    )
-    .join("")
+const ignored = new Set(["script", "style", "template", "noscript"])
+function label(node: Nodes.Element) {
+  const stack = [...node.childNodes].reverse()
+  const text: string[] = []
+  while (stack.length) {
+    const child = stack.pop()!
+    if (tree.isTextNode(child)) text.push(child.value)
+    else if (tree.isElementNode(child) && !ignored.has(child.tagName)) {
+      for (let i = child.childNodes.length - 1; i >= 0; i--)
+        stack.push(child.childNodes[i]!)
+    }
+  }
+  return text.join("").trim()
+}
+// Some spreadsheets infer a semicolon or tab separator even for comma CSVs.
+function guard(value: string) {
+  return value.replace(
+    /(^|[;\t\r\n])(?=[\p{Default_Ignorable_Code_Point}\p{Zs}]*[=+@\-＝＋＠－])/gu,
+    "$1'"
+  )
 }
 function added(value: string) {
-  if (
-    !/^\d{1,12}$/.test(value) ||
-    Number(value) <= 0 ||
-    Number(value) > 253402300799
-  )
+  const seconds = Number(value)
+  if (!/^\d{1,12}$/.test(value) || seconds <= 0 || seconds > 253402300799)
     return ""
-  return new Date(Number(value) * 1000).toISOString().replace(".000Z", "Z")
+  return new Date(seconds * 1000).toISOString().replace(".000Z", "Z")
 }
 function webAddress(value: string) {
   if (!/^https?:\/\/[^/\s]/i.test(value) || /[\p{Cc}\\]/u.test(value))
@@ -73,7 +79,7 @@ export async function convert(file: File): Promise<Result> {
       if (
         !tree.isElementNode(node) ||
         node.namespaceURI !== html.NS.HTML ||
-        ["script", "style", "template", "noscript"].includes(node.tagName)
+        ignored.has(node.tagName)
       )
         continue
       if (node.tagName === "dl") {
@@ -83,14 +89,14 @@ export async function convert(file: File): Promise<Result> {
         if (scope) scope.pending = ""
         if (!visit(node, depth + 1, { path, pending: "" })) return false
       } else if (scope && node.tagName === "h3") {
-        scope.pending = label(node).trim()
+        scope.pending = label(node)
       } else if (scope && node.tagName === "a") {
         const url = attr(node, "href").trim()
-        if (!webAddress(url)) {
+        if (!webAddress(url) || guard(url) !== url) {
           skipped++
           continue
         }
-        const title = label(node).trim()
+        const title = label(node)
         remaining -= url.length + title.length + scope.path.length + 32
         if (remaining < 0) return false
         rows.push([url, title, scope.path, added(attr(node, "add_date"))])
@@ -102,8 +108,12 @@ export async function convert(file: File): Promise<Result> {
   if (!rows.length) return { error: "empty" }
   const csv = writeCsv(
     ["URL", "Title", "Folder", "AddedUTC"],
-    rows,
-    /^[\s\p{Cc}]*[=+@\-＝＋＠－]/u
+    rows.map(([url, title, path, date]) => [
+      url,
+      guard(title),
+      guard(path),
+      date,
+    ])
   )
   return {
     preview: rows.slice(0, 50),

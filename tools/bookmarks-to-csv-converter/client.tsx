@@ -52,6 +52,7 @@ export default function BookmarksToCsv({
     )
   }
   const data = result && "preview" in result ? result : undefined
+  const headers = ["URL", m.title, m.folder, m.added]
   const num = new Intl.NumberFormat(lang).format
   return (
     <div className="grid min-w-0 grid-cols-1 gap-4">
@@ -113,10 +114,10 @@ export default function BookmarksToCsv({
           {data && (
             <>
               <div className="max-h-96 overflow-auto rounded-lg border">
-                <table className="w-full min-w-[38rem] table-fixed text-start text-sm">
-                  <thead className="sticky top-0 bg-muted">
+                <table className="w-full table-fixed text-start text-sm">
+                  <thead className="sticky top-0 bg-muted max-sm:sr-only">
                     <tr>
-                      {["URL", m.title, m.folder, m.added].map((h) => (
+                      {headers.map((h) => (
                         <th
                           key={h}
                           scope="col"
@@ -129,11 +130,26 @@ export default function BookmarksToCsv({
                   </thead>
                   <tbody className="divide-y">
                     {data.preview.map((row, i) => (
-                      <tr key={i}>
+                      <tr
+                        key={i}
+                        className="max-sm:grid max-sm:gap-1 max-sm:p-3"
+                      >
                         {row.map((cell, j) => (
-                          <td key={j} className="p-2 align-top">
-                            <bdi className="line-clamp-3" title={cell}>
-                              {cell || "—"}
+                          <td
+                            key={j}
+                            className="min-w-0 align-top [overflow-wrap:anywhere] sm:p-2"
+                          >
+                            <span
+                              aria-hidden="true"
+                              className="text-xs text-muted-foreground sm:hidden"
+                            >
+                              {headers[j]}
+                            </span>
+                            <bdi
+                              className="line-clamp-3"
+                              title={cell.slice(0, 512)}
+                            >
+                              {cell.slice(0, 512) || "—"}
                             </bdi>
                           </td>
                         ))}
