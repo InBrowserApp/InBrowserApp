@@ -38642,6 +38642,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "engine-compression-ratio-calculator",
+    language: "ar",
+  },
+  {
+    slug: "engine-compression-ratio-calculator",
+    language: "de",
+  },
+  {
+    slug: "engine-compression-ratio-calculator",
+    language: "en",
+  },
+  {
+    slug: "engine-compression-ratio-calculator",
+    language: "es",
+  },
+  {
+    slug: "engine-compression-ratio-calculator",
+    language: "fr",
+  },
+  {
+    slug: "engine-compression-ratio-calculator",
+    language: "he",
+  },
+  {
+    slug: "engine-compression-ratio-calculator",
+    language: "hi",
+  },
+  {
+    slug: "engine-compression-ratio-calculator",
+    language: "id",
+  },
+  {
+    slug: "engine-compression-ratio-calculator",
+    language: "it",
+  },
+  {
+    slug: "engine-compression-ratio-calculator",
+    language: "ja",
+  },
+  {
+    slug: "engine-compression-ratio-calculator",
+    language: "ko",
+  },
+  {
+    slug: "engine-compression-ratio-calculator",
+    language: "ms",
+  },
+  {
+    slug: "engine-compression-ratio-calculator",
+    language: "nl",
+  },
+  {
+    slug: "engine-compression-ratio-calculator",
+    language: "no",
+  },
+  {
+    slug: "engine-compression-ratio-calculator",
+    language: "pl",
+  },
+  {
+    slug: "engine-compression-ratio-calculator",
+    language: "pt",
+  },
+  {
+    slug: "engine-compression-ratio-calculator",
+    language: "ru",
+  },
+  {
+    slug: "engine-compression-ratio-calculator",
+    language: "sv",
+  },
+  {
+    slug: "engine-compression-ratio-calculator",
+    language: "th",
+  },
+  {
+    slug: "engine-compression-ratio-calculator",
+    language: "tr",
+  },
+  {
+    slug: "engine-compression-ratio-calculator",
+    language: "vi",
+  },
+  {
+    slug: "engine-compression-ratio-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "engine-compression-ratio-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "engine-displacement-calculator",
     language: "ar",
   },

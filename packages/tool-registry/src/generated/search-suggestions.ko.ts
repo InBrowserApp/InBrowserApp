@@ -2104,6 +2104,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "엔진 압축비 계산기",
+    slug: "engine-compression-ratio-calculator",
+  },
+  {
+    category: "science",
     name: "엔진 배기량 계산기",
     slug: "engine-displacement-calculator",
   },

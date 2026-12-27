@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore rapporto di compressione",
+  "description": "Calcola il rapporto di compressione statico da alesaggio, corsa, volume della camera, guarnizione di testa, distanza dal piano e cavità o duomo del pistone. Confronta componenti in mm o pollici."
+}

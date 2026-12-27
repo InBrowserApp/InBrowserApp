@@ -2104,6 +2104,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Calcul du rapport volumétrique moteur",
+    slug: "engine-compression-ratio-calculator",
+  },
+  {
+    category: "science",
     name: "Calculateur de cylindrée moteur",
     slug: "engine-displacement-calculator",
   },

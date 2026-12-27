@@ -2104,6 +2104,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Kalkulator Rasio Kompresi Mesin",
+    slug: "engine-compression-ratio-calculator",
+  },
+  {
+    category: "science",
     name: "Kalkulator Kapasitas Mesin",
     slug: "engine-displacement-calculator",
   },

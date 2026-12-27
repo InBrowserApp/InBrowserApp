@@ -2104,6 +2104,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "エンジン圧縮比計算機",
+    slug: "engine-compression-ratio-calculator",
+  },
+  {
+    category: "science",
     name: "エンジン排気量計算ツール",
     slug: "engine-displacement-calculator",
   },

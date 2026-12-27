@@ -2104,6 +2104,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Công cụ tính tỷ số nén động cơ",
+    slug: "engine-compression-ratio-calculator",
+  },
+  {
+    category: "science",
     name: "Công cụ tính dung tích động cơ",
     slug: "engine-displacement-calculator",
   },

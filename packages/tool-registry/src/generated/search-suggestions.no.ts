@@ -2104,6 +2104,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Beregn motorens kompresjonsforhold",
+    slug: "engine-compression-ratio-calculator",
+  },
+  {
+    category: "science",
     name: "Kalkulator for motorens slagvolum",
     slug: "engine-displacement-calculator",
   },

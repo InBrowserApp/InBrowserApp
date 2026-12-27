@@ -2104,6 +2104,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Beräkna motorns kompressionsförhållande",
+    slug: "engine-compression-ratio-calculator",
+  },
+  {
+    category: "science",
     name: "Kalkylator för motorvolym",
     slug: "engine-displacement-calculator",
   },

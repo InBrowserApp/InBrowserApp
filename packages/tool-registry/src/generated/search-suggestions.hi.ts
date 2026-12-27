@@ -2104,6 +2104,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "इंजन संपीड़न अनुपात कैलकुलेटर",
+    slug: "engine-compression-ratio-calculator",
+  },
+  {
+    category: "science",
     name: "इंजन डिस्प्लेसमेंट कैलकुलेटर",
     slug: "engine-displacement-calculator",
   },

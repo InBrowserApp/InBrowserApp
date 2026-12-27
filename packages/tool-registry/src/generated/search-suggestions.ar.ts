@@ -2104,6 +2104,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "حاسبة نسبة انضغاط المحرك",
+    slug: "engine-compression-ratio-calculator",
+  },
+  {
+    category: "science",
     name: "حاسبة سعة المحرك",
     slug: "engine-displacement-calculator",
   },
