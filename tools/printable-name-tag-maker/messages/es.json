@@ -1,0 +1,23 @@
+{
+  "event": "Nombre del evento (opcional)",
+  "eventExample": "Día de la comunidad",
+  "list": "Asistentes",
+  "hint": "Un nombre por línea. Añade una organización y un cargo con | o pega hasta tres columnas de una hoja de cálculo sin encabezados.",
+  "sample": "Maya Chen | Estudio Roble | Ponente\nSam Rivera | Biblioteca municipal | Voluntario\nJordan Lee",
+  "example": "Probar un ejemplo",
+  "clear": "Borrar lista",
+  "paper": "Papel y tamaño de identificación",
+  "a4": "A4 · 90 × 60 mm",
+  "letter": "US Letter · 4 × 3 in",
+  "blanks": "Identificaciones vacías adicionales",
+  "count": "Hoja {index} de {total}",
+  "previous": "Hoja anterior",
+  "next": "Hoja siguiente",
+  "print": "Imprimir o guardar como PDF",
+  "instructions": "Imprime al 100 % sin márgenes ni encabezados o pies de página. Recorta por las líneas.",
+  "empty": "Una lista vacía produce una hoja completa de identificaciones para rellenar a mano.",
+  "limit": "Usa hasta 240 personas y 50.000 caracteres por lote.",
+  "invalid": "Revisa la línea {line}. Empieza con un nombre y usa hasta tres campos, sin saltos de línea dentro de las celdas.",
+  "long": "Acorta el nombre, la organización o el cargo de la línea {line} para que quepa en la identificación.",
+  "eventLong": "Acorta el nombre del evento para que quepa en la identificación."
+}

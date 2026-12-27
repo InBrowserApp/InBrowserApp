@@ -5378,6 +5378,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-monthly-calendar",
   },
   {
+    category: "document",
+    name: "Создание бейджей для печати",
+    slug: "printable-name-tag-maker",
+  },
+  {
     category: "pdf",
     name: "Транспортир для печати",
     slug: "printable-protractor",

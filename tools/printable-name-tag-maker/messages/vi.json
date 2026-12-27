@@ -1,0 +1,23 @@
+{
+  "event": "Tên sự kiện (không bắt buộc)",
+  "eventExample": "Ngày cộng đồng",
+  "list": "Người tham dự",
+  "hint": "Mỗi dòng một tên. Thêm tổ chức và vai trò bằng dấu | hoặc dán tối đa ba cột bảng tính không có hàng tiêu đề.",
+  "sample": "Maya Chen | Studio Sồi | Diễn giả\nSam Rivera | Thư viện thành phố | Tình nguyện viên\nJordan Lee",
+  "example": "Dùng ví dụ",
+  "clear": "Xóa danh sách",
+  "paper": "Khổ giấy và kích thước thẻ",
+  "a4": "A4 · 90 × 60 mm",
+  "letter": "US Letter · 4 × 3 in",
+  "blanks": "Thẻ trống bổ sung",
+  "count": "Tờ {index} trên {total}",
+  "previous": "Tờ trước",
+  "next": "Tờ tiếp theo",
+  "print": "In hoặc lưu thành PDF",
+  "instructions": "In ở tỷ lệ 100%, không có lề, đầu trang và chân trang. Cắt theo đường kẻ.",
+  "empty": "Danh sách trống tạo một tờ thẻ trống để viết tay.",
+  "limit": "Mỗi lần tối đa 240 người và 50.000 ký tự.",
+  "invalid": "Kiểm tra dòng {line}. Bắt đầu bằng tên, dùng tối đa ba trường và không xuống dòng trong ô.",
+  "long": "Rút ngắn tên, tổ chức hoặc vai trò ở dòng {line} để vừa thẻ.",
+  "eventLong": "Rút ngắn tên sự kiện để vừa thẻ."
+}

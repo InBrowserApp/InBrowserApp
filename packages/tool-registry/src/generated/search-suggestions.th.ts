@@ -5378,6 +5378,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-monthly-calendar",
   },
   {
+    category: "document",
+    name: "เครื่องมือทำป้ายชื่อสำหรับพิมพ์",
+    slug: "printable-name-tag-maker",
+  },
+  {
     category: "pdf",
     name: "แบบไม้โปรแทรกเตอร์สำหรับพิมพ์",
     slug: "printable-protractor",

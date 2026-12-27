@@ -5378,6 +5378,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-monthly-calendar",
   },
   {
+    category: "document",
+    name: "Crear identificaciones para imprimir",
+    slug: "printable-name-tag-maker",
+  },
+  {
     category: "pdf",
     name: "Transportador de ángulos para imprimir",
     slug: "printable-protractor",

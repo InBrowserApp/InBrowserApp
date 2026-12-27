@@ -140106,6 +140106,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "printable-name-tag-maker",
+    category: "document",
+    secondaryCategories: ["pdf"],
+    icon: "contact-round",
+    tags: [
+      "name tags",
+      "name badges",
+      "conference",
+      "event",
+      "badge inserts",
+      "printable template",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "أداة إنشاء بطاقات أسماء للطباعة",
+        description:
+          "الصق قائمة أسماء لإنشاء بطاقات للفعاليات تتضمن المؤسسات والأدوار. اطبع ثماني بطاقات على A4 أو ستًا على US Letter، وأضف بطاقات فارغة أو احفظها بصيغة PDF.",
+      },
+      de: {
+        name: "Namensschilder zum Ausdrucken erstellen",
+        description:
+          "Füge eine Namensliste ein und erstelle Veranstaltungsschilder mit Organisationen und Rollen. Drucke acht Schilder auf A4 oder sechs auf US Letter, ergänze leere Schilder oder speichere als PDF.",
+      },
+      en: {
+        name: "Printable Name Tag Maker",
+        description:
+          "Paste a list of names to make event badges with organizations and roles. Print eight name tags on A4 or six on US Letter, add blanks or save as PDF.",
+      },
+      es: {
+        name: "Crear identificaciones para imprimir",
+        description:
+          "Pega una lista de nombres para crear identificaciones con organizaciones y cargos. Imprime ocho en A4 o seis en US Letter, añade identificaciones vacías o guarda como PDF.",
+      },
+      fr: {
+        name: "Créer des badges nominatifs à imprimer",
+        description:
+          "Collez une liste de noms pour créer des badges avec les organisations et les rôles. Imprimez huit badges sur A4 ou six sur US Letter, ajoutez des badges vierges ou enregistrez en PDF.",
+      },
+      he: {
+        name: "יצירת תגי שם להדפסה",
+        description:
+          "הדביקו רשימת שמות ליצירת תגי אירוע עם ארגונים ותפקידים. הדפיסו שמונה תגים על A4 או שישה על US Letter, הוסיפו תגים ריקים או שמרו כקובץ PDF.",
+      },
+      hi: {
+        name: "प्रिंट करने योग्य नाम टैग मेकर",
+        description:
+          "नामों की सूची पेस्ट करके संगठन और भूमिका वाले इवेंट बैज बनाएँ। A4 पर आठ या US Letter पर छह नाम टैग प्रिंट करें, खाली टैग जोड़ें या PDF में सेव करें।",
+      },
+      id: {
+        name: "Pembuat Tanda Nama Siap Cetak",
+        description:
+          "Tempel daftar nama untuk membuat tanda nama acara dengan organisasi dan peran. Cetak delapan tanda pada A4 atau enam pada US Letter, tambahkan tanda kosong, atau simpan sebagai PDF.",
+      },
+      it: {
+        name: "Creare badge nominativi da stampare",
+        description:
+          "Incolla un elenco di nomi per creare badge con organizzazioni e ruoli. Stampa otto badge su A4 o sei su US Letter, aggiungi badge vuoti o salva in PDF.",
+      },
+      ja: {
+        name: "印刷用名札メーカー",
+        description:
+          "名前のリストから所属や役割を入れたイベント用名札を作成します。A4 に8枚、US Letter に6枚を印刷でき、空欄の追加や PDF 保存もできます。",
+      },
+      ko: {
+        name: "인쇄용 이름표 만들기",
+        description:
+          "이름 목록을 붙여 넣어 소속과 역할이 담긴 행사 이름표를 만드세요. A4에는 8개, US Letter에는 6개를 인쇄하고 빈 이름표를 추가하거나 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Pembuat Tanda Nama untuk Dicetak",
+        description:
+          "Tampal senarai nama untuk membuat tanda nama acara dengan organisasi dan peranan. Cetak lapan tanda nama pada A4 atau enam pada US Letter, tambah tanda kosong atau simpan sebagai PDF.",
+      },
+      nl: {
+        name: "Naamkaartjes maken om af te drukken",
+        description:
+          "Plak een namenlijst om naambadges met organisaties en functies te maken. Druk acht kaartjes op A4 of zes op US Letter af, voeg lege kaartjes toe of sla op als PDF.",
+      },
+      no: {
+        name: "Lag navneskilt til utskrift",
+        description:
+          "Lim inn en navneliste for å lage navneskilt med organisasjoner og roller. Skriv ut åtte skilt på A4 eller seks på US Letter, legg til tomme skilt eller lagre som PDF.",
+      },
+      pl: {
+        name: "Kreator identyfikatorów do druku",
+        description:
+          "Wklej listę nazwisk, aby utworzyć identyfikatory z nazwami organizacji i rolami. Wydrukuj osiem identyfikatorów na A4 lub sześć na US Letter, dodaj puste albo zapisz jako PDF.",
+      },
+      pt: {
+        name: "Criar crachás para imprimir",
+        description:
+          "Cole uma lista de nomes para criar crachás com organizações e funções. Imprima oito crachás em A4 ou seis em US Letter, adicione crachás em branco ou salve em PDF.",
+      },
+      ru: {
+        name: "Создание бейджей для печати",
+        description:
+          "Вставьте список имён, чтобы создать бейджи для мероприятия с организациями и ролями. Напечатайте восемь бейджей на A4 или шесть на US Letter, добавьте пустые или сохраните в PDF.",
+      },
+      sv: {
+        name: "Skapa namnskyltar att skriva ut",
+        description:
+          "Klistra in en namnlista för att skapa namnskyltar med organisationer och roller. Skriv ut åtta skyltar på A4 eller sex på US Letter, lägg till tomma skyltar eller spara som PDF.",
+      },
+      th: {
+        name: "เครื่องมือทำป้ายชื่อสำหรับพิมพ์",
+        description:
+          "วางรายชื่อเพื่อทำป้ายชื่อในงานพร้อมองค์กรและบทบาท พิมพ์ได้แปดป้ายบน A4 หรือหกป้ายบน US Letter เพิ่มป้ายว่างหรือบันทึกเป็น PDF ได้",
+      },
+      tr: {
+        name: "Yazdırılabilir İsimlik Oluşturucu",
+        description:
+          "Kurum ve görev bilgilerini içeren etkinlik isimlikleri oluşturmak için isim listesini yapıştırın. A4 üzerine sekiz, US Letter üzerine altı isimlik yazdırın, boş isimlik ekleyin veya PDF olarak kaydedin.",
+      },
+      vi: {
+        name: "Công cụ tạo thẻ tên để in",
+        description:
+          "Dán danh sách tên để tạo thẻ sự kiện có tổ chức và vai trò. In tám thẻ trên giấy A4 hoặc sáu thẻ trên US Letter, thêm thẻ trống hoặc lưu thành PDF.",
+      },
+      "zh-CN": {
+        name: "可打印姓名牌制作工具",
+        description:
+          "粘贴姓名列表，制作带有单位和职务的活动胸牌。在 A4 纸上打印八张或在美式 Letter 纸上打印六张，可添加空白牌或保存为 PDF。",
+      },
+      "zh-TW": {
+        name: "可列印姓名牌製作工具",
+        description:
+          "貼上姓名清單，製作附有機構與職務的活動名牌。在 A4 紙上列印八張或在美式 Letter 紙上列印六張，可加入空白牌或儲存為 PDF。",
+      },
+    },
+  },
+  {
     slug: "printable-protractor",
     category: "pdf",
     secondaryCategories: ["math"],

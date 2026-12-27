@@ -5378,6 +5378,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-monthly-calendar",
   },
   {
+    category: "document",
+    name: "Namensschilder zum Ausdrucken erstellen",
+    slug: "printable-name-tag-maker",
+  },
+  {
     category: "pdf",
     name: "Winkelmesser zum Ausdrucken",
     slug: "printable-protractor",

@@ -1,0 +1,23 @@
+{
+  "event": "Event name (optional)",
+  "eventExample": "Community Day",
+  "list": "Attendees",
+  "hint": "One name per line. Add an organization and role with | or paste up to three spreadsheet columns without headers.",
+  "sample": "Maya Chen | Oak Studio | Speaker\nSam Rivera | City Library | Volunteer\nJordan Lee",
+  "example": "Try an example",
+  "clear": "Clear list",
+  "paper": "Paper and tag size",
+  "a4": "A4 · 90 × 60 mm",
+  "letter": "US Letter · 4 × 3 in",
+  "blanks": "Extra blank tags",
+  "count": "Sheet {index} of {total}",
+  "previous": "Previous sheet",
+  "next": "Next sheet",
+  "print": "Print or save as PDF",
+  "instructions": "Print at 100% with no margins or headers and footers. Cut along the lines.",
+  "empty": "An empty list gives you a full sheet of blank tags to fill in by hand.",
+  "limit": "Use up to 240 people and 50,000 characters per batch.",
+  "invalid": "Check line {line}. Start with a name and use up to three fields, with no line breaks inside cells.",
+  "long": "Shorten the name, organization or role on line {line} to fit the tag.",
+  "eventLong": "Shorten the event name to fit the tag."
+}

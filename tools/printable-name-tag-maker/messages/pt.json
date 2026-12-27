@@ -1,0 +1,23 @@
+{
+  "event": "Nome do evento (opcional)",
+  "eventExample": "Dia da comunidade",
+  "list": "Participantes",
+  "hint": "Um nome por linha. Adicione uma organização e uma função com | ou cole até três colunas de uma planilha sem cabeçalhos.",
+  "sample": "Maya Chen | Estúdio Carvalho | Palestrante\nSam Rivera | Biblioteca municipal | Voluntário\nJordan Lee",
+  "example": "Experimentar um exemplo",
+  "clear": "Limpar lista",
+  "paper": "Papel e tamanho do crachá",
+  "a4": "A4 · 90 × 60 mm",
+  "letter": "US Letter · 4 × 3 in",
+  "blanks": "Crachás extras em branco",
+  "count": "Folha {index} de {total}",
+  "previous": "Folha anterior",
+  "next": "Próxima folha",
+  "print": "Imprimir ou salvar em PDF",
+  "instructions": "Imprima a 100% sem margens nem cabeçalhos e rodapés. Recorte pelas linhas.",
+  "empty": "Uma lista vazia gera uma folha inteira de crachás em branco para preencher à mão.",
+  "limit": "Use até 240 pessoas e 50.000 caracteres por lote.",
+  "invalid": "Verifique a linha {line}. Comece com um nome e use até três campos, sem quebras de linha nas células.",
+  "long": "Encurte o nome, a organização ou a função na linha {line} para caber no crachá.",
+  "eventLong": "Encurte o nome do evento para caber no crachá."
+}

@@ -1,0 +1,23 @@
+{
+  "event": "Nome evento (facoltativo)",
+  "eventExample": "Giornata della comunità",
+  "list": "Partecipanti",
+  "hint": "Un nome per riga. Aggiungi organizzazione e ruolo con | oppure incolla fino a tre colonne di un foglio di calcolo senza intestazioni.",
+  "sample": "Maya Chen | Studio Quercia | Relatrice\nSam Rivera | Biblioteca comunale | Volontario\nJordan Lee",
+  "example": "Prova un esempio",
+  "clear": "Svuota elenco",
+  "paper": "Carta e dimensioni del badge",
+  "a4": "A4 · 90 × 60 mm",
+  "letter": "US Letter · 4 × 3 in",
+  "blanks": "Badge vuoti aggiuntivi",
+  "count": "Foglio {index} di {total}",
+  "previous": "Foglio precedente",
+  "next": "Foglio successivo",
+  "print": "Stampa o salva come PDF",
+  "instructions": "Stampa al 100% senza margini né intestazioni e piè di pagina. Taglia lungo le linee.",
+  "empty": "Un elenco vuoto produce un intero foglio di badge vuoti da compilare a mano.",
+  "limit": "Usa fino a 240 persone e 50.000 caratteri per gruppo.",
+  "invalid": "Controlla la riga {line}. Inizia con un nome e usa fino a tre campi, senza interruzioni di riga nelle celle.",
+  "long": "Accorcia il nome, l’organizzazione o il ruolo nella riga {line} per farlo entrare nel badge.",
+  "eventLong": "Accorcia il nome dell’evento per farlo entrare nel badge."
+}

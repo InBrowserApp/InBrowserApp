@@ -5378,6 +5378,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-monthly-calendar",
   },
   {
+    category: "document",
+    name: "Yazdırılabilir İsimlik Oluşturucu",
+    slug: "printable-name-tag-maker",
+  },
+  {
     category: "pdf",
     name: "Yazdırılabilir açıölçer (iletki)",
     slug: "printable-protractor",

@@ -5378,6 +5378,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-monthly-calendar",
   },
   {
+    category: "document",
+    name: "יצירת תגי שם להדפסה",
+    slug: "printable-name-tag-maker",
+  },
+  {
     category: "pdf",
     name: "מד זווית להדפסה",
     slug: "printable-protractor",

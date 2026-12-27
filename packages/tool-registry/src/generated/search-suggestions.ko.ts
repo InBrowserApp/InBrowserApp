@@ -5378,6 +5378,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-monthly-calendar",
   },
   {
+    category: "document",
+    name: "인쇄용 이름표 만들기",
+    slug: "printable-name-tag-maker",
+  },
+  {
     category: "pdf",
     name: "인쇄용 각도기 도안",
     slug: "printable-protractor",

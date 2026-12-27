@@ -1,0 +1,99 @@
+.nt-sheet {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 25%;
+  aspect-ratio: 3/4;
+  background: white;
+  color: #142538;
+  print-color-adjust: exact;
+}
+.nt-sheet[data-paper="letter"] {
+  aspect-ratio: 8/9;
+  grid-auto-rows: calc(100% / 3);
+}
+.nt-tag {
+  container-type: inline-size;
+  display: grid;
+  grid-template-rows: 24% 54% 22%;
+  place-items: center;
+  overflow: hidden;
+  outline: 1px solid #aaa;
+  font:
+    bold 1rem/1.3 Arial,
+    sans-serif;
+  white-space: pre;
+  text-align: center;
+}
+.nt-tag > bdi {
+  color: #09665e;
+}
+.nt-tag > bdi:first-child {
+  width: 87%;
+  min-height: 1cqw;
+  padding-bottom: 2cqw;
+  border-bottom: 1cqw solid;
+}
+.nt-tag > div {
+  display: grid;
+  gap: 1cqw;
+}
+.nt-tag span {
+  width: 75cqw;
+  border-bottom: 0.4cqw solid #91a1af;
+  margin-top: 13cqw;
+}
+.nt-tag > bdi:last-child:not(:empty) {
+  border: 0.45cqw solid;
+  border-radius: 2cqw;
+  padding: 0.5cqw 3cqw;
+}
+.nt-print {
+  display: none;
+}
+@media print {
+  @page nt-a4 {
+    size: A4 portrait;
+    margin: 0;
+  }
+  @page nt-letter {
+    size: letter portrait;
+    margin: 0;
+  }
+  body:has(> .nt-print) {
+    display: block !important;
+    margin: 0 !important;
+    background: white !important;
+  }
+  body:has(> .nt-print) > :not(.nt-print) {
+    display: none !important;
+  }
+  .nt-print {
+    display: block;
+    page: nt-a4;
+  }
+  .nt-print[data-paper="letter"] {
+    page: nt-letter;
+  }
+  .nt-print > div {
+    padding-top: 28.5mm;
+    break-inside: avoid;
+  }
+  .nt-print[data-paper="letter"] > div {
+    padding-top: 1in;
+  }
+  .nt-print > div + div {
+    break-before: page;
+  }
+  .nt-sheet {
+    width: 180mm;
+    height: 240mm;
+    margin-inline: auto;
+  }
+  .nt-sheet[data-paper="letter"] {
+    width: 8in;
+    height: 9in;
+  }
+  .nt-tag {
+    outline: 0.2mm solid #777;
+  }
+}

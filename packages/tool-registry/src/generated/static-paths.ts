@@ -98902,6 +98902,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "printable-name-tag-maker",
+    language: "ar",
+  },
+  {
+    slug: "printable-name-tag-maker",
+    language: "de",
+  },
+  {
+    slug: "printable-name-tag-maker",
+    language: "en",
+  },
+  {
+    slug: "printable-name-tag-maker",
+    language: "es",
+  },
+  {
+    slug: "printable-name-tag-maker",
+    language: "fr",
+  },
+  {
+    slug: "printable-name-tag-maker",
+    language: "he",
+  },
+  {
+    slug: "printable-name-tag-maker",
+    language: "hi",
+  },
+  {
+    slug: "printable-name-tag-maker",
+    language: "id",
+  },
+  {
+    slug: "printable-name-tag-maker",
+    language: "it",
+  },
+  {
+    slug: "printable-name-tag-maker",
+    language: "ja",
+  },
+  {
+    slug: "printable-name-tag-maker",
+    language: "ko",
+  },
+  {
+    slug: "printable-name-tag-maker",
+    language: "ms",
+  },
+  {
+    slug: "printable-name-tag-maker",
+    language: "nl",
+  },
+  {
+    slug: "printable-name-tag-maker",
+    language: "no",
+  },
+  {
+    slug: "printable-name-tag-maker",
+    language: "pl",
+  },
+  {
+    slug: "printable-name-tag-maker",
+    language: "pt",
+  },
+  {
+    slug: "printable-name-tag-maker",
+    language: "ru",
+  },
+  {
+    slug: "printable-name-tag-maker",
+    language: "sv",
+  },
+  {
+    slug: "printable-name-tag-maker",
+    language: "th",
+  },
+  {
+    slug: "printable-name-tag-maker",
+    language: "tr",
+  },
+  {
+    slug: "printable-name-tag-maker",
+    language: "vi",
+  },
+  {
+    slug: "printable-name-tag-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "printable-name-tag-maker",
+    language: "zh-TW",
+  },
+  {
     slug: "printable-protractor",
     language: "ar",
   },

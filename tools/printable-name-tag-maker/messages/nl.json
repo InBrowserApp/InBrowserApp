@@ -1,0 +1,23 @@
+{
+  "event": "Naam van evenement (optioneel)",
+  "eventExample": "Buurtfeest",
+  "list": "Deelnemers",
+  "hint": "Eén naam per regel. Voeg met | een organisatie en functie toe of plak maximaal drie spreadsheetkolommen zonder kopteksten.",
+  "sample": "Maya Chen | Studio Eik | Spreker\nSam Rivera | Stadsbibliotheek | Vrijwilliger\nJordan Lee",
+  "example": "Voorbeeld proberen",
+  "clear": "Lijst wissen",
+  "paper": "Papier en formaat",
+  "a4": "A4 · 90 × 60 mm",
+  "letter": "US Letter · 4 × 3 in",
+  "blanks": "Extra lege naamkaartjes",
+  "count": "Vel {index} van {total}",
+  "previous": "Vorig vel",
+  "next": "Volgend vel",
+  "print": "Afdrukken of opslaan als PDF",
+  "instructions": "Druk af op 100% zonder marges en kop- of voetteksten. Knip langs de lijnen.",
+  "empty": "Een lege lijst levert een volledig vel lege kaartjes op om met de hand in te vullen.",
+  "limit": "Gebruik maximaal 240 personen en 50.000 tekens per batch.",
+  "invalid": "Controleer regel {line}. Begin met een naam en gebruik maximaal drie velden zonder regeleinden binnen cellen.",
+  "long": "Maak de naam, organisatie of functie op regel {line} korter zodat deze op het kaartje past.",
+  "eventLong": "Maak de naam van het evenement korter zodat deze op het kaartje past."
+}

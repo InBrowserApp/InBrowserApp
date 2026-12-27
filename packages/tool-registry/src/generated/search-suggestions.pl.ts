@@ -5378,6 +5378,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-monthly-calendar",
   },
   {
+    category: "document",
+    name: "Kreator identyfikatorów do druku",
+    slug: "printable-name-tag-maker",
+  },
+  {
     category: "pdf",
     name: "Kątomierz do wydruku",
     slug: "printable-protractor",

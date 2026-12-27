@@ -1,0 +1,23 @@
+{
+  "event": "Nama acara (pilihan)",
+  "eventExample": "Hari Komuniti",
+  "list": "Peserta",
+  "hint": "Satu nama setiap baris. Tambahkan organisasi dan peranan dengan | atau tampal hingga tiga lajur hamparan tanpa pengepala.",
+  "sample": "Maya Chen | Studio Oak | Penceramah\nSam Rivera | Perpustakaan Bandar | Sukarelawan\nJordan Lee",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan senarai",
+  "paper": "Saiz kertas dan tanda nama",
+  "a4": "A4 · 90 × 60 mm",
+  "letter": "US Letter · 4 × 3 inci",
+  "blanks": "Tanda nama kosong tambahan",
+  "count": "Helaian {index} daripada {total}",
+  "previous": "Helaian sebelumnya",
+  "next": "Helaian seterusnya",
+  "print": "Cetak atau simpan sebagai PDF",
+  "instructions": "Cetak pada skala 100% tanpa jidar, pengepala atau pengaki. Potong sepanjang garisan.",
+  "empty": "Senarai kosong menghasilkan satu helaian penuh tanda nama kosong untuk diisi dengan tangan.",
+  "limit": "Gunakan hingga 240 orang dan 50,000 aksara bagi setiap kumpulan.",
+  "invalid": "Semak baris {line}. Mulakan dengan nama dan gunakan hingga tiga medan tanpa pemisah baris dalam sel.",
+  "long": "Pendekkan nama, organisasi atau peranan pada baris {line} supaya muat pada tanda nama.",
+  "eventLong": "Pendekkan nama acara supaya muat pada tanda nama."
+}

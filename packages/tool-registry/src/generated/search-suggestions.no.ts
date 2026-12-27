@@ -5378,6 +5378,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-monthly-calendar",
   },
   {
+    category: "document",
+    name: "Lag navneskilt til utskrift",
+    slug: "printable-name-tag-maker",
+  },
+  {
     category: "pdf",
     name: "Gradskive til utskrift",
     slug: "printable-protractor",

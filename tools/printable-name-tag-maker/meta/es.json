@@ -1,0 +1,4 @@
+{
+  "name": "Crear identificaciones para imprimir",
+  "description": "Pega una lista de nombres para crear identificaciones con organizaciones y cargos. Imprime ocho en A4 o seis en US Letter, añade identificaciones vacías o guarda como PDF."
+}

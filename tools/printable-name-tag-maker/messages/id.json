@@ -1,0 +1,23 @@
+{
+  "event": "Nama acara (opsional)",
+  "eventExample": "Hari Komunitas",
+  "list": "Peserta",
+  "hint": "Satu nama per baris. Tambahkan organisasi dan peran dengan | atau tempel hingga tiga kolom spreadsheet tanpa judul.",
+  "sample": "Maya Chen | Studio Oak | Pembicara\nSam Rivera | Perpustakaan Kota | Relawan\nJordan Lee",
+  "example": "Coba contoh",
+  "clear": "Hapus daftar",
+  "paper": "Ukuran kertas dan tanda nama",
+  "a4": "A4 · 90 × 60 mm",
+  "letter": "US Letter · 4 × 3 in",
+  "blanks": "Tanda nama kosong tambahan",
+  "count": "Lembar {index} dari {total}",
+  "previous": "Lembar sebelumnya",
+  "next": "Lembar berikutnya",
+  "print": "Cetak atau simpan sebagai PDF",
+  "instructions": "Cetak pada skala 100% tanpa margin, kepala halaman, atau kaki halaman. Potong mengikuti garis.",
+  "empty": "Daftar kosong menghasilkan satu lembar tanda nama kosong untuk diisi dengan tangan.",
+  "limit": "Gunakan maksimal 240 orang dan 50.000 karakter per batch.",
+  "invalid": "Periksa baris {line}. Mulai dengan nama dan gunakan maksimal tiga bidang tanpa baris baru di dalam sel.",
+  "long": "Persingkat nama, organisasi, atau peran pada baris {line} agar muat pada tanda nama.",
+  "eventLong": "Persingkat nama acara agar muat pada tanda nama."
+}

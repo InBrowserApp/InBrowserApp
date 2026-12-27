@@ -5378,6 +5378,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-monthly-calendar",
   },
   {
+    category: "document",
+    name: "प्रिंट करने योग्य नाम टैग मेकर",
+    slug: "printable-name-tag-maker",
+  },
+  {
     category: "pdf",
     name: "प्रिंट करने योग्य चाँदा (कोणमापक)",
     slug: "printable-protractor",

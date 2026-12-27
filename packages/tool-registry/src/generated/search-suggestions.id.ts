@@ -5378,6 +5378,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-monthly-calendar",
   },
   {
+    category: "document",
+    name: "Pembuat Tanda Nama Siap Cetak",
+    slug: "printable-name-tag-maker",
+  },
+  {
     category: "pdf",
     name: "Templat Busur Derajat Siap Cetak",
     slug: "printable-protractor",

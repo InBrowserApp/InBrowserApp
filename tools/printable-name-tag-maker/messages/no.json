@@ -1,0 +1,23 @@
+{
+  "event": "Navn på arrangementet (valgfritt)",
+  "eventExample": "Fellesskapsdagen",
+  "list": "Deltakere",
+  "hint": "Ett navn per linje. Legg til organisasjon og rolle med | eller lim inn opptil tre regnearkkolonner uten overskrifter.",
+  "sample": "Maya Chen | Eikestudio | Foredragsholder\nSam Rivera | Bybiblioteket | Frivillig\nJordan Lee",
+  "example": "Prøv et eksempel",
+  "clear": "Tøm listen",
+  "paper": "Papir og skiltstørrelse",
+  "a4": "A4 · 90 × 60 mm",
+  "letter": "US Letter · 4 × 3 in",
+  "blanks": "Ekstra tomme skilt",
+  "count": "Ark {index} av {total}",
+  "previous": "Forrige ark",
+  "next": "Neste ark",
+  "print": "Skriv ut eller lagre som PDF",
+  "instructions": "Skriv ut i 100 % uten marger, topptekst og bunntekst. Klipp langs linjene.",
+  "empty": "En tom liste gir et helt ark med tomme skilt som kan fylles ut for hånd.",
+  "limit": "Bruk opptil 240 personer og 50 000 tegn per omgang.",
+  "invalid": "Kontroller linje {line}. Begynn med et navn og bruk opptil tre felt uten linjeskift i cellene.",
+  "long": "Forkort navnet, organisasjonen eller rollen på linje {line} slik at teksten får plass på skiltet.",
+  "eventLong": "Forkort navnet på arrangementet slik at det får plass på skiltet."
+}
