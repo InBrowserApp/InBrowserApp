@@ -949,6 +949,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator Pulangan Tunai atas Tunai",
+    slug: "cash-on-cash-return-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator Cash Runway dan Burn Rate",
     slug: "cash-runway-calculator",
   },

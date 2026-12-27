@@ -949,6 +949,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "현금 투자 수익률 계산기",
+    slug: "cash-on-cash-return-calculator",
+  },
+  {
+    category: "finance",
     name: "런웨이·번레이트 계산기",
     slug: "cash-runway-calculator",
   },

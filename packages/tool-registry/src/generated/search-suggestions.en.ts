@@ -949,6 +949,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Cash-on-Cash Return Calculator",
+    slug: "cash-on-cash-return-calculator",
+  },
+  {
+    category: "finance",
     name: "Cash Runway Calculator",
     slug: "cash-runway-calculator",
   },

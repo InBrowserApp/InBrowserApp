@@ -949,6 +949,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator zwrotu z zainwestowanej gotówki",
+    slug: "cash-on-cash-return-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator runway i burn rate",
     slug: "cash-runway-calculator",
   },

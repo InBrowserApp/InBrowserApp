@@ -17390,6 +17390,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "cash-on-cash-return-calculator",
+    language: "ar",
+  },
+  {
+    slug: "cash-on-cash-return-calculator",
+    language: "de",
+  },
+  {
+    slug: "cash-on-cash-return-calculator",
+    language: "en",
+  },
+  {
+    slug: "cash-on-cash-return-calculator",
+    language: "es",
+  },
+  {
+    slug: "cash-on-cash-return-calculator",
+    language: "fr",
+  },
+  {
+    slug: "cash-on-cash-return-calculator",
+    language: "he",
+  },
+  {
+    slug: "cash-on-cash-return-calculator",
+    language: "hi",
+  },
+  {
+    slug: "cash-on-cash-return-calculator",
+    language: "id",
+  },
+  {
+    slug: "cash-on-cash-return-calculator",
+    language: "it",
+  },
+  {
+    slug: "cash-on-cash-return-calculator",
+    language: "ja",
+  },
+  {
+    slug: "cash-on-cash-return-calculator",
+    language: "ko",
+  },
+  {
+    slug: "cash-on-cash-return-calculator",
+    language: "ms",
+  },
+  {
+    slug: "cash-on-cash-return-calculator",
+    language: "nl",
+  },
+  {
+    slug: "cash-on-cash-return-calculator",
+    language: "no",
+  },
+  {
+    slug: "cash-on-cash-return-calculator",
+    language: "pl",
+  },
+  {
+    slug: "cash-on-cash-return-calculator",
+    language: "pt",
+  },
+  {
+    slug: "cash-on-cash-return-calculator",
+    language: "ru",
+  },
+  {
+    slug: "cash-on-cash-return-calculator",
+    language: "sv",
+  },
+  {
+    slug: "cash-on-cash-return-calculator",
+    language: "th",
+  },
+  {
+    slug: "cash-on-cash-return-calculator",
+    language: "tr",
+  },
+  {
+    slug: "cash-on-cash-return-calculator",
+    language: "vi",
+  },
+  {
+    slug: "cash-on-cash-return-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "cash-on-cash-return-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "cash-runway-calculator",
     language: "ar",
   },

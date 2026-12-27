@@ -949,6 +949,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Công cụ tính tỷ suất sinh lời trên vốn tiền mặt",
+    slug: "cash-on-cash-return-calculator",
+  },
+  {
+    category: "finance",
     name: "Máy tính Cash Runway và Burn Rate",
     slug: "cash-runway-calculator",
   },

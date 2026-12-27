@@ -949,6 +949,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Cash-on-Cash-Rendite berechnen",
+    slug: "cash-on-cash-return-calculator",
+  },
+  {
+    category: "finance",
     name: "Rechner für Cash Runway und Burn Rate",
     slug: "cash-runway-calculator",
   },

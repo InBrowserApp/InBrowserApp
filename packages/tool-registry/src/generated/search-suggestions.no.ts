@@ -949,6 +949,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Cash-on-cash-avkastning ved utleie",
+    slug: "cash-on-cash-return-calculator",
+  },
+  {
+    category: "finance",
     name: "Beregn runway og burn rate",
     slug: "cash-runway-calculator",
   },

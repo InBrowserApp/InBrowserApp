@@ -949,6 +949,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Rendement op eigen inbreng berekenen",
+    slug: "cash-on-cash-return-calculator",
+  },
+  {
+    category: "finance",
     name: "Runway en burn rate berekenen",
     slug: "cash-runway-calculator",
   },

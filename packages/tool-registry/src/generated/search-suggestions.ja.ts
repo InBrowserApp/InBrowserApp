@@ -949,6 +949,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "キャッシュ・オン・キャッシュ利回り計算機",
+    slug: "cash-on-cash-return-calculator",
+  },
+  {
+    category: "finance",
     name: "ランウェイ・バーンレート計算機",
     slug: "cash-runway-calculator",
   },

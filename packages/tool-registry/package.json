@@ -196,6 +196,7 @@
     "@tool/case-converter": "workspace:*",
     "@tool/cash-conversion-cycle-calculator": "workspace:*",
     "@tool/cash-counter": "workspace:*",
+    "@tool/cash-on-cash-return-calculator": "workspace:*",
     "@tool/cash-runway-calculator": "workspace:*",
     "@tool/cb7-reader": "workspace:*",
     "@tool/cb7-to-pdf-converter": "workspace:*",
