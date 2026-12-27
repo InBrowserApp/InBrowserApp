@@ -2963,6 +2963,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "heat-index-calculator",
   },
   {
+    category: "diagram",
+    name: "히트맵 만들기",
+    slug: "heatmap-maker",
+  },
+  {
     category: "developer",
     name: "16진수 편집기",
     slug: "hex-editor",

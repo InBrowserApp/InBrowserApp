@@ -54466,6 +54466,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "heatmap-maker",
+    language: "ar",
+  },
+  {
+    slug: "heatmap-maker",
+    language: "de",
+  },
+  {
+    slug: "heatmap-maker",
+    language: "en",
+  },
+  {
+    slug: "heatmap-maker",
+    language: "es",
+  },
+  {
+    slug: "heatmap-maker",
+    language: "fr",
+  },
+  {
+    slug: "heatmap-maker",
+    language: "he",
+  },
+  {
+    slug: "heatmap-maker",
+    language: "hi",
+  },
+  {
+    slug: "heatmap-maker",
+    language: "id",
+  },
+  {
+    slug: "heatmap-maker",
+    language: "it",
+  },
+  {
+    slug: "heatmap-maker",
+    language: "ja",
+  },
+  {
+    slug: "heatmap-maker",
+    language: "ko",
+  },
+  {
+    slug: "heatmap-maker",
+    language: "ms",
+  },
+  {
+    slug: "heatmap-maker",
+    language: "nl",
+  },
+  {
+    slug: "heatmap-maker",
+    language: "no",
+  },
+  {
+    slug: "heatmap-maker",
+    language: "pl",
+  },
+  {
+    slug: "heatmap-maker",
+    language: "pt",
+  },
+  {
+    slug: "heatmap-maker",
+    language: "ru",
+  },
+  {
+    slug: "heatmap-maker",
+    language: "sv",
+  },
+  {
+    slug: "heatmap-maker",
+    language: "th",
+  },
+  {
+    slug: "heatmap-maker",
+    language: "tr",
+  },
+  {
+    slug: "heatmap-maker",
+    language: "vi",
+  },
+  {
+    slug: "heatmap-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "heatmap-maker",
+    language: "zh-TW",
+  },
+  {
     slug: "hex-editor",
     language: "ar",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Heatmap maken",
+  "description": "Maak een heatmap van een spreadsheet of CSV-bestand. Vergelijk de hele tabel, elke rij of elke kolom of kies nul als middelpunt van de kleurschaal. Download als PNG of SVG."
+}

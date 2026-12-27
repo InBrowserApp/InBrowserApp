@@ -1,0 +1,4 @@
+{
+  "name": "Lag varmekart",
+  "description": "Lag et varmekart fra et regneark eller en CSV-fil. Sammenlign hele tabellen, hver rad eller hver kolonne, eller bruk null som midtpunkt på fargeskalaen. Last ned som PNG eller SVG."
+}

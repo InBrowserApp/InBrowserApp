@@ -2963,6 +2963,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "heat-index-calculator",
   },
   {
+    category: "diagram",
+    name: "Skapa värmekarta",
+    slug: "heatmap-maker",
+  },
+  {
     category: "developer",
     name: "Hexredigerare",
     slug: "hex-editor",

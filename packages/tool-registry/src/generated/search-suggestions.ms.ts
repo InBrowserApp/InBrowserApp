@@ -2963,6 +2963,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "heat-index-calculator",
   },
   {
+    category: "diagram",
+    name: "Penjana Peta Haba",
+    slug: "heatmap-maker",
+  },
+  {
     category: "developer",
     name: "Penyunting Heksadesimal",
     slug: "hex-editor",

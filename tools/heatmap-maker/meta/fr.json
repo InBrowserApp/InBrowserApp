@@ -1,0 +1,4 @@
+{
+  "name": "Créer une carte de chaleur",
+  "description": "Transformez un tableau ou un CSV en carte de chaleur. Comparez les valeurs du tableau, par ligne ou par colonne, ou centrez l’échelle sur zéro. Téléchargez le résultat en PNG ou SVG."
+}

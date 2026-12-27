@@ -79850,6 +79850,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "heatmap-maker",
+    category: "diagram",
+    secondaryCategories: ["spreadsheet", "math"],
+    icon: "grid-3x3",
+    tags: [
+      "heatmap maker",
+      "heat map generator",
+      "matrix heatmap",
+      "color scale",
+      "conditional formatting",
+      "data visualization",
+      "spreadsheet",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء خريطة حرارية",
+        description:
+          "حوّل بيانات جدول إلكتروني أو CSV إلى خريطة حرارية. قارن القيم في الجدول كله أو حسب الصف أو العمود، أو اجعل الصفر في وسط المقياس. نزّل الخريطة بصيغة PNG أو SVG.",
+      },
+      de: {
+        name: "Heatmap erstellen",
+        description:
+          "Erstelle eine Heatmap aus einer Tabelle oder CSV-Datei. Vergleiche Werte in der ganzen Tabelle, zeilen- oder spaltenweise oder mit Null als Farbmitte. Als PNG oder SVG herunterladen.",
+      },
+      en: {
+        name: "Heatmap Maker",
+        description:
+          "Turn a spreadsheet or CSV into a heatmap. Compare values across the table, by row or by column, or center the colors on zero. Download a PNG or SVG.",
+      },
+      es: {
+        name: "Generador de mapas de calor",
+        description:
+          "Convierte una hoja de cálculo o un CSV en un mapa de calor. Compara toda la tabla, cada fila o cada columna, o centra la escala en cero. Descarga el mapa en PNG o SVG.",
+      },
+      fr: {
+        name: "Créer une carte de chaleur",
+        description:
+          "Transformez un tableau ou un CSV en carte de chaleur. Comparez les valeurs du tableau, par ligne ou par colonne, ou centrez l’échelle sur zéro. Téléchargez le résultat en PNG ou SVG.",
+      },
+      he: {
+        name: "מחולל מפות חום",
+        description:
+          "צרו מפת חום מגיליון אלקטרוני או מנתוני CSV. השוו ערכים בכל הטבלה, בכל שורה או בכל עמודה, או מקמו את האפס במרכז הסולם. הורידו קובץ PNG או SVG.",
+      },
+      hi: {
+        name: "हीटमैप मेकर",
+        description:
+          "स्प्रेडशीट या CSV से हीटमैप बनाएँ। पूरी तालिका, हर पंक्ति या हर कॉलम में मानों की तुलना करें या शून्य को रंग पैमाने के बीच में रखें। PNG या SVG डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Heatmap",
+        description:
+          "Ubah spreadsheet atau CSV menjadi peta panas. Bandingkan nilai di seluruh tabel, per baris, atau per kolom, atau gunakan nol sebagai titik tengah skala warna. Unduh PNG atau SVG.",
+      },
+      it: {
+        name: "Generatore di mappe di calore",
+        description:
+          "Trasforma un foglio di calcolo o un CSV in una mappa di calore. Confronta i valori dell’intera tabella, per riga o per colonna, oppure centra la scala sullo zero. Scarica in PNG o SVG.",
+      },
+      ja: {
+        name: "ヒートマップ作成ツール",
+        description:
+          "表計算ソフトやCSVのデータをヒートマップに変換。表全体、行ごと、列ごとに値を色分けしたり、0を中心に配色したりできます。PNGやSVGでダウンロードできます。",
+      },
+      ko: {
+        name: "히트맵 만들기",
+        description:
+          "스프레드시트나 CSV 데이터를 히트맵으로 변환하세요. 표 전체, 행별, 열별로 값을 비교하거나 0을 중심으로 색을 지정하고 PNG 또는 SVG로 내려받을 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Peta Haba",
+        description:
+          "Tukar data hamparan atau CSV kepada peta haba. Bandingkan nilai seluruh jadual, mengikut baris atau mengikut lajur. Jadikan sifar titik tengah skala warna dan muat turun PNG atau SVG.",
+      },
+      nl: {
+        name: "Heatmap maken",
+        description:
+          "Maak een heatmap van een spreadsheet of CSV-bestand. Vergelijk de hele tabel, elke rij of elke kolom of kies nul als middelpunt van de kleurschaal. Download als PNG of SVG.",
+      },
+      no: {
+        name: "Lag varmekart",
+        description:
+          "Lag et varmekart fra et regneark eller en CSV-fil. Sammenlign hele tabellen, hver rad eller hver kolonne, eller bruk null som midtpunkt på fargeskalaen. Last ned som PNG eller SVG.",
+      },
+      pl: {
+        name: "Generator map cieplnych",
+        description:
+          "Utwórz mapę cieplną z arkusza lub danych CSV. Porównuj wartości w całej tabeli, wierszami lub kolumnami albo ustaw zero na środku skali. Pobierz PNG lub SVG.",
+      },
+      pt: {
+        name: "Gerador de mapa de calor",
+        description:
+          "Transforme uma planilha ou um CSV em mapa de calor. Compare a tabela inteira, cada linha ou cada coluna, ou centralize a escala no zero. Baixe em PNG ou SVG.",
+      },
+      ru: {
+        name: "Генератор тепловых карт",
+        description:
+          "Создайте тепловую карту из электронной таблицы или CSV. Сравнивайте значения по всей таблице, строкам или столбцам либо поместите ноль в центр шкалы. Скачайте PNG или SVG.",
+      },
+      sv: {
+        name: "Skapa värmekarta",
+        description:
+          "Skapa en värmekarta från ett kalkylblad eller en CSV-fil. Jämför hela tabellen, varje rad eller varje kolumn eller välj noll som färgskalans mittpunkt. Ladda ner som PNG eller SVG.",
+      },
+      th: {
+        name: "เครื่องมือสร้างแผนที่ความร้อน",
+        description:
+          "แปลงข้อมูลจากสเปรดชีตหรือ CSV เป็นแผนที่ความร้อน เปรียบเทียบค่าทั้งตาราง แยกตามแถวหรือคอลัมน์ หรือกำหนดให้ศูนย์เป็นค่ากลางของแถบสี แล้วดาวน์โหลด PNG หรือ SVG",
+      },
+      tr: {
+        name: "Isı Haritası Oluşturucu",
+        description:
+          "Elektronik tablo veya CSV verilerinden ısı haritası oluşturun. Tüm tabloyu, satırları veya sütunları karşılaştırın ya da sıfırı ölçeğin ortasına alın. PNG veya SVG indirin.",
+      },
+      vi: {
+        name: "Tạo bản đồ nhiệt",
+        description:
+          "Chuyển dữ liệu bảng tính hoặc CSV thành bản đồ nhiệt. So sánh các giá trị trong toàn bảng, theo hàng hoặc theo cột, hay lấy 0 làm tâm thang màu. Tải PNG hoặc SVG.",
+      },
+      "zh-CN": {
+        name: "热力图生成器",
+        description:
+          "将电子表格或 CSV 数据转成热力图。用统一色阶比较整张表，按行或按列分别着色，也可将色阶中心设为零。支持下载 PNG 或 SVG。",
+      },
+      "zh-TW": {
+        name: "熱圖產生器",
+        description:
+          "將試算表或 CSV 資料轉成熱圖。用同一色階比較整張表，也可逐列、逐欄套用色階，或以零為色階中心。支援下載 PNG 或 SVG。",
+      },
+    },
+    relatedGroups: ["data-statistics"],
+    relatedTools: [
+      "pivot-table-generator",
+      "correlation-matrix-calculator",
+      "bubble-chart-maker",
+      "csv-transposer",
+    ],
+  },
+  {
     slug: "hex-editor",
     category: "developer",
     icon: "binary",
@@ -283230,6 +283369,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "dew-point-calculator",
       "wind-chill-calculator",
       "unit-converter",
+    ],
+  },
+  "heatmap-maker": {
+    slug: "heatmap-maker",
+    category: "diagram",
+    secondaryCategories: ["spreadsheet", "math"],
+    icon: "grid-3x3",
+    tags: [
+      "heatmap maker",
+      "heat map generator",
+      "matrix heatmap",
+      "color scale",
+      "conditional formatting",
+      "data visualization",
+      "spreadsheet",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء خريطة حرارية",
+        description:
+          "حوّل بيانات جدول إلكتروني أو CSV إلى خريطة حرارية. قارن القيم في الجدول كله أو حسب الصف أو العمود، أو اجعل الصفر في وسط المقياس. نزّل الخريطة بصيغة PNG أو SVG.",
+      },
+      de: {
+        name: "Heatmap erstellen",
+        description:
+          "Erstelle eine Heatmap aus einer Tabelle oder CSV-Datei. Vergleiche Werte in der ganzen Tabelle, zeilen- oder spaltenweise oder mit Null als Farbmitte. Als PNG oder SVG herunterladen.",
+      },
+      en: {
+        name: "Heatmap Maker",
+        description:
+          "Turn a spreadsheet or CSV into a heatmap. Compare values across the table, by row or by column, or center the colors on zero. Download a PNG or SVG.",
+      },
+      es: {
+        name: "Generador de mapas de calor",
+        description:
+          "Convierte una hoja de cálculo o un CSV en un mapa de calor. Compara toda la tabla, cada fila o cada columna, o centra la escala en cero. Descarga el mapa en PNG o SVG.",
+      },
+      fr: {
+        name: "Créer une carte de chaleur",
+        description:
+          "Transformez un tableau ou un CSV en carte de chaleur. Comparez les valeurs du tableau, par ligne ou par colonne, ou centrez l’échelle sur zéro. Téléchargez le résultat en PNG ou SVG.",
+      },
+      he: {
+        name: "מחולל מפות חום",
+        description:
+          "צרו מפת חום מגיליון אלקטרוני או מנתוני CSV. השוו ערכים בכל הטבלה, בכל שורה או בכל עמודה, או מקמו את האפס במרכז הסולם. הורידו קובץ PNG או SVG.",
+      },
+      hi: {
+        name: "हीटमैप मेकर",
+        description:
+          "स्प्रेडशीट या CSV से हीटमैप बनाएँ। पूरी तालिका, हर पंक्ति या हर कॉलम में मानों की तुलना करें या शून्य को रंग पैमाने के बीच में रखें। PNG या SVG डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Heatmap",
+        description:
+          "Ubah spreadsheet atau CSV menjadi peta panas. Bandingkan nilai di seluruh tabel, per baris, atau per kolom, atau gunakan nol sebagai titik tengah skala warna. Unduh PNG atau SVG.",
+      },
+      it: {
+        name: "Generatore di mappe di calore",
+        description:
+          "Trasforma un foglio di calcolo o un CSV in una mappa di calore. Confronta i valori dell’intera tabella, per riga o per colonna, oppure centra la scala sullo zero. Scarica in PNG o SVG.",
+      },
+      ja: {
+        name: "ヒートマップ作成ツール",
+        description:
+          "表計算ソフトやCSVのデータをヒートマップに変換。表全体、行ごと、列ごとに値を色分けしたり、0を中心に配色したりできます。PNGやSVGでダウンロードできます。",
+      },
+      ko: {
+        name: "히트맵 만들기",
+        description:
+          "스프레드시트나 CSV 데이터를 히트맵으로 변환하세요. 표 전체, 행별, 열별로 값을 비교하거나 0을 중심으로 색을 지정하고 PNG 또는 SVG로 내려받을 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Peta Haba",
+        description:
+          "Tukar data hamparan atau CSV kepada peta haba. Bandingkan nilai seluruh jadual, mengikut baris atau mengikut lajur. Jadikan sifar titik tengah skala warna dan muat turun PNG atau SVG.",
+      },
+      nl: {
+        name: "Heatmap maken",
+        description:
+          "Maak een heatmap van een spreadsheet of CSV-bestand. Vergelijk de hele tabel, elke rij of elke kolom of kies nul als middelpunt van de kleurschaal. Download als PNG of SVG.",
+      },
+      no: {
+        name: "Lag varmekart",
+        description:
+          "Lag et varmekart fra et regneark eller en CSV-fil. Sammenlign hele tabellen, hver rad eller hver kolonne, eller bruk null som midtpunkt på fargeskalaen. Last ned som PNG eller SVG.",
+      },
+      pl: {
+        name: "Generator map cieplnych",
+        description:
+          "Utwórz mapę cieplną z arkusza lub danych CSV. Porównuj wartości w całej tabeli, wierszami lub kolumnami albo ustaw zero na środku skali. Pobierz PNG lub SVG.",
+      },
+      pt: {
+        name: "Gerador de mapa de calor",
+        description:
+          "Transforme uma planilha ou um CSV em mapa de calor. Compare a tabela inteira, cada linha ou cada coluna, ou centralize a escala no zero. Baixe em PNG ou SVG.",
+      },
+      ru: {
+        name: "Генератор тепловых карт",
+        description:
+          "Создайте тепловую карту из электронной таблицы или CSV. Сравнивайте значения по всей таблице, строкам или столбцам либо поместите ноль в центр шкалы. Скачайте PNG или SVG.",
+      },
+      sv: {
+        name: "Skapa värmekarta",
+        description:
+          "Skapa en värmekarta från ett kalkylblad eller en CSV-fil. Jämför hela tabellen, varje rad eller varje kolumn eller välj noll som färgskalans mittpunkt. Ladda ner som PNG eller SVG.",
+      },
+      th: {
+        name: "เครื่องมือสร้างแผนที่ความร้อน",
+        description:
+          "แปลงข้อมูลจากสเปรดชีตหรือ CSV เป็นแผนที่ความร้อน เปรียบเทียบค่าทั้งตาราง แยกตามแถวหรือคอลัมน์ หรือกำหนดให้ศูนย์เป็นค่ากลางของแถบสี แล้วดาวน์โหลด PNG หรือ SVG",
+      },
+      tr: {
+        name: "Isı Haritası Oluşturucu",
+        description:
+          "Elektronik tablo veya CSV verilerinden ısı haritası oluşturun. Tüm tabloyu, satırları veya sütunları karşılaştırın ya da sıfırı ölçeğin ortasına alın. PNG veya SVG indirin.",
+      },
+      vi: {
+        name: "Tạo bản đồ nhiệt",
+        description:
+          "Chuyển dữ liệu bảng tính hoặc CSV thành bản đồ nhiệt. So sánh các giá trị trong toàn bảng, theo hàng hoặc theo cột, hay lấy 0 làm tâm thang màu. Tải PNG hoặc SVG.",
+      },
+      "zh-CN": {
+        name: "热力图生成器",
+        description:
+          "将电子表格或 CSV 数据转成热力图。用统一色阶比较整张表，按行或按列分别着色，也可将色阶中心设为零。支持下载 PNG 或 SVG。",
+      },
+      "zh-TW": {
+        name: "熱圖產生器",
+        description:
+          "將試算表或 CSV 資料轉成熱圖。用同一色階比較整張表，也可逐列、逐欄套用色階，或以零為色階中心。支援下載 PNG 或 SVG。",
+      },
+    },
+    relatedGroups: ["data-statistics"],
+    relatedTools: [
+      "pivot-table-generator",
+      "correlation-matrix-calculator",
+      "bubble-chart-maker",
+      "csv-transposer",
     ],
   },
   "hex-editor": {
