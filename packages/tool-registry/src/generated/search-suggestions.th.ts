@@ -7393,6 +7393,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "verify-pdf-signatures",
   },
   {
+    category: "games",
+    name: "เครื่องคำนวณกระโดดแนวดิ่ง",
+    slug: "vertical-jump-calculator",
+  },
+  {
     category: "video",
     name: "ลบหรือเปลี่ยนเสียงวิดีโอ",
     slug: "video-audio-editor",

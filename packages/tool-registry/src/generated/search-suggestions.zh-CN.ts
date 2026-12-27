@@ -7393,6 +7393,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "verify-pdf-signatures",
   },
   {
+    category: "games",
+    name: "垂直弹跳高度计算器",
+    slug: "vertical-jump-calculator",
+  },
+  {
     category: "video",
     name: "移除或替换视频音频",
     slug: "video-audio-editor",

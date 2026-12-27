@@ -1,0 +1,4 @@
+{
+  "name": "Vertical Jump Calculator",
+  "description": "Estimate vertical jump height in cm and inches from video frame numbers, flight time or reach marks. See how one frame changes the estimate."
+}

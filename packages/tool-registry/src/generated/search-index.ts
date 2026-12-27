@@ -192809,6 +192809,141 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "vertical-jump-calculator",
+    category: "games",
+    secondaryCategories: ["science"],
+    icon: "ruler",
+    tags: [
+      "vertical jump",
+      "vertical leap",
+      "jump height",
+      "flight time",
+      "hang time",
+      "standing reach",
+      "jump reach",
+      "video frames",
+      "basketball",
+      "volleyball",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة القفز العمودي",
+        description:
+          "قدّر ارتفاع القفز العمودي بالسنتيمتر والبوصة من إطارات الفيديو أو زمن الطيران أو علامات الوصول. تعرّف على أثر إطار واحد في التقدير.",
+      },
+      de: {
+        name: "Sprunghöhe berechnen",
+        description:
+          "Schätze die vertikale Sprunghöhe in cm und Zoll aus Videobildern, Flugzeit oder Reichweitenmarken. Sieh, wie ein Bild die Schätzung verändert.",
+      },
+      en: {
+        name: "Vertical Jump Calculator",
+        description:
+          "Estimate vertical jump height in cm and inches from video frame numbers, flight time or reach marks. See how one frame changes the estimate.",
+      },
+      es: {
+        name: "Calculadora de salto vertical",
+        description:
+          "Estima la altura del salto vertical en cm y pulgadas mediante fotogramas de vídeo, tiempo de vuelo o marcas de alcance. Comprueba el efecto de un fotograma.",
+      },
+      fr: {
+        name: "Calculateur de saut vertical",
+        description:
+          "Estimez la hauteur du saut vertical en cm et en pouces à partir des images vidéo, du temps de vol ou des marques de portée. Voyez l’effet d’une image.",
+      },
+      he: {
+        name: "מחשבון קפיצה אנכית",
+        description:
+          "הערכת גובה קפיצה אנכית בס״מ ובאינצ׳ים לפי מספרי פריימים, זמן מעוף או סימוני הגעה. ראו כיצד פריים אחד משנה את ההערכה.",
+      },
+      hi: {
+        name: "ऊर्ध्वाधर छलांग कैलकुलेटर",
+        description:
+          "वीडियो फ़्रेम नंबर, हवा में समय या पहुंच के निशान से ऊर्ध्वाधर छलांग की ऊंचाई सेमी और इंच में अनुमानित करें। देखें एक फ़्रेम से अनुमान कैसे बदलता है।",
+      },
+      id: {
+        name: "Kalkulator Lompatan Vertikal",
+        description:
+          "Perkirakan tinggi lompatan vertikal dalam cm dan inci dari nomor frame video, waktu melayang, atau tanda jangkauan. Lihat pengaruh satu frame pada perkiraan.",
+      },
+      it: {
+        name: "Calcolatore del salto verticale",
+        description:
+          "Stima l’altezza del salto verticale in cm e pollici da fotogrammi video, tempo di volo o segni di raggiungimento. Scopri l’effetto di un fotogramma.",
+      },
+      ja: {
+        name: "垂直跳び計算機",
+        description:
+          "動画のフレーム番号、滞空時間、到達点から垂直跳びの高さをcmとインチで推定し、1フレームの差による影響を確認できます。",
+      },
+      ko: {
+        name: "수직 점프 계산기",
+        description:
+          "영상 프레임 번호, 비행 시간 또는 도달 높이로 수직 점프 높이를 cm와 인치로 추정하고 한 프레임의 영향을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Lompatan Menegak",
+        description:
+          "Anggarkan ketinggian lompatan menegak dalam cm dan inci daripada nombor bingkai video, masa di udara atau tanda jangkauan. Lihat kesan satu bingkai pada anggaran.",
+      },
+      nl: {
+        name: "Verticale sprong berekenen",
+        description:
+          "Schat de verticale spronghoogte in cm en inches uit videoframes, vliegtijd of reikmarkeringen. Bekijk hoe één frame de schatting verandert.",
+      },
+      no: {
+        name: "Vertikalhopp-kalkulator",
+        description:
+          "Anslå vertikal hopphøyde i cm og tommer fra videobilder, svevetid eller rekkeviddemerker. Se hvordan ett bilde endrer anslaget.",
+      },
+      pl: {
+        name: "Kalkulator wyskoku pionowego",
+        description:
+          "Oszacuj wysokość wyskoku w cm i calach z klatek wideo, czasu lotu lub zasięgu. Sprawdź wpływ jednej klatki na wynik.",
+      },
+      pt: {
+        name: "Calculadora de salto vertical",
+        description:
+          "Estime a altura do salto vertical em cm e polegadas por quadros de vídeo, tempo de voo ou marcas de alcance. Veja o efeito de um quadro.",
+      },
+      ru: {
+        name: "Калькулятор вертикального прыжка",
+        description:
+          "Оцените высоту прыжка в см и дюймах по кадрам видео, времени полёта или отметкам досягаемости. Узнайте влияние одного кадра на оценку.",
+      },
+      sv: {
+        name: "Vertikalhopp-kalkylator",
+        description:
+          "Uppskatta vertikal hopphöjd i cm och tum från videobildrutor, flygtid eller räckhöjdsmärken. Se hur en bildruta ändrar uppskattningen.",
+      },
+      th: {
+        name: "เครื่องคำนวณกระโดดแนวดิ่ง",
+        description:
+          "ประมาณความสูงกระโดดแนวดิ่งเป็นเซนติเมตรและนิ้วจากหมายเลขเฟรมวิดีโอ เวลาอยู่กลางอากาศ หรือจุดเอื้อม พร้อมดูผลของความคลาดเคลื่อนหนึ่งเฟรม",
+      },
+      tr: {
+        name: "Dikey Sıçrama Hesaplayıcı",
+        description:
+          "Video kareleri, havada kalma süresi veya erişim işaretlerinden dikey sıçrama yüksekliğini cm ve inç olarak tahmin edin. Bir karenin etkisini görün.",
+      },
+      vi: {
+        name: "Máy tính bật nhảy thẳng đứng",
+        description:
+          "Ước tính chiều cao bật nhảy theo cm và inch từ số khung hình video, thời gian bay hoặc dấu tầm với. Xem một khung hình làm thay đổi kết quả thế nào.",
+      },
+      "zh-CN": {
+        name: "垂直弹跳高度计算器",
+        description:
+          "用起跳和落地帧号、腾空时间或摸高差计算纵跳高度。结果同时显示厘米和英寸，还可查看相差一帧对估算高度的影响。",
+      },
+      "zh-TW": {
+        name: "垂直跳躍高度計算機",
+        description:
+          "利用影片影格編號、滯空時間或摸高差計算垂直跳躍高度。結果同時顯示公分和英吋，也能查看相差一個影格對估算高度的影響。",
+      },
+    },
+  },
+  {
     slug: "video-audio-editor",
     category: "video",
     icon: "volume-x",

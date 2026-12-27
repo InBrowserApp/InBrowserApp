@@ -7393,6 +7393,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "verify-pdf-signatures",
   },
   {
+    category: "games",
+    name: "Sprunghöhe berechnen",
+    slug: "vertical-jump-calculator",
+  },
+  {
     category: "video",
     name: "Videoton entfernen oder ersetzen",
     slug: "video-audio-editor",

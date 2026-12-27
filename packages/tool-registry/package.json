@@ -1485,6 +1485,7 @@
     "@tool/vector-calculator": "workspace:*",
     "@tool/venn-diagram-maker": "workspace:*",
     "@tool/verify-pdf-signatures": "workspace:*",
+    "@tool/vertical-jump-calculator": "workspace:*",
     "@tool/video-audio-editor": "workspace:*",
     "@tool/video-audio-extractor": "workspace:*",
     "@tool/video-bitrate-calculator": "workspace:*",
