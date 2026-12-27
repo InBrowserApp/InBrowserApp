@@ -1,0 +1,20 @@
+{
+  "inputs": "Dados financeiros",
+  "hint": "Use a mesma moeda e escala em todos os valores.",
+  "operating": "Fluxo de caixa operacional",
+  "capex": "Despesas de capital (CapEx)",
+  "spending": "Insira o gasto como 30, -30 ou (30). Em todos os casos, 30 é subtraído.",
+  "revenue": "Receita (opcional)",
+  "market": "Valor de mercado (opcional)",
+  "invalid": "Insira até 15 dígitos sem separadores de milhar.",
+  "positive": "Insira um valor positivo ou deixe o campo em branco.",
+  "results": "Fluxo de caixa livre",
+  "margin": "Margem de FCF",
+  "yield": "Rendimento do FCF",
+  "empty": "Insira o fluxo de caixa operacional e as despesas de capital.",
+  "clear": "Limpar",
+  "example": "Carregar exemplo",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

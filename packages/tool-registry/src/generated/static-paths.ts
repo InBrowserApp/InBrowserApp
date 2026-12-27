@@ -37722,6 +37722,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "drill-bit-size-converter",
+    language: "ar",
+  },
+  {
+    slug: "drill-bit-size-converter",
+    language: "de",
+  },
+  {
+    slug: "drill-bit-size-converter",
+    language: "en",
+  },
+  {
+    slug: "drill-bit-size-converter",
+    language: "es",
+  },
+  {
+    slug: "drill-bit-size-converter",
+    language: "fr",
+  },
+  {
+    slug: "drill-bit-size-converter",
+    language: "he",
+  },
+  {
+    slug: "drill-bit-size-converter",
+    language: "hi",
+  },
+  {
+    slug: "drill-bit-size-converter",
+    language: "id",
+  },
+  {
+    slug: "drill-bit-size-converter",
+    language: "it",
+  },
+  {
+    slug: "drill-bit-size-converter",
+    language: "ja",
+  },
+  {
+    slug: "drill-bit-size-converter",
+    language: "ko",
+  },
+  {
+    slug: "drill-bit-size-converter",
+    language: "ms",
+  },
+  {
+    slug: "drill-bit-size-converter",
+    language: "nl",
+  },
+  {
+    slug: "drill-bit-size-converter",
+    language: "no",
+  },
+  {
+    slug: "drill-bit-size-converter",
+    language: "pl",
+  },
+  {
+    slug: "drill-bit-size-converter",
+    language: "pt",
+  },
+  {
+    slug: "drill-bit-size-converter",
+    language: "ru",
+  },
+  {
+    slug: "drill-bit-size-converter",
+    language: "sv",
+  },
+  {
+    slug: "drill-bit-size-converter",
+    language: "th",
+  },
+  {
+    slug: "drill-bit-size-converter",
+    language: "tr",
+  },
+  {
+    slug: "drill-bit-size-converter",
+    language: "vi",
+  },
+  {
+    slug: "drill-bit-size-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "drill-bit-size-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "drip-irrigation-calculator",
     language: "ar",
   },
@@ -48391,6 +48483,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "fraction-calculator",
+    language: "zh-TW",
+  },
+  {
+    slug: "free-cash-flow-calculator",
+    language: "ar",
+  },
+  {
+    slug: "free-cash-flow-calculator",
+    language: "de",
+  },
+  {
+    slug: "free-cash-flow-calculator",
+    language: "en",
+  },
+  {
+    slug: "free-cash-flow-calculator",
+    language: "es",
+  },
+  {
+    slug: "free-cash-flow-calculator",
+    language: "fr",
+  },
+  {
+    slug: "free-cash-flow-calculator",
+    language: "he",
+  },
+  {
+    slug: "free-cash-flow-calculator",
+    language: "hi",
+  },
+  {
+    slug: "free-cash-flow-calculator",
+    language: "id",
+  },
+  {
+    slug: "free-cash-flow-calculator",
+    language: "it",
+  },
+  {
+    slug: "free-cash-flow-calculator",
+    language: "ja",
+  },
+  {
+    slug: "free-cash-flow-calculator",
+    language: "ko",
+  },
+  {
+    slug: "free-cash-flow-calculator",
+    language: "ms",
+  },
+  {
+    slug: "free-cash-flow-calculator",
+    language: "nl",
+  },
+  {
+    slug: "free-cash-flow-calculator",
+    language: "no",
+  },
+  {
+    slug: "free-cash-flow-calculator",
+    language: "pl",
+  },
+  {
+    slug: "free-cash-flow-calculator",
+    language: "pt",
+  },
+  {
+    slug: "free-cash-flow-calculator",
+    language: "ru",
+  },
+  {
+    slug: "free-cash-flow-calculator",
+    language: "sv",
+  },
+  {
+    slug: "free-cash-flow-calculator",
+    language: "th",
+  },
+  {
+    slug: "free-cash-flow-calculator",
+    language: "tr",
+  },
+  {
+    slug: "free-cash-flow-calculator",
+    language: "vi",
+  },
+  {
+    slug: "free-cash-flow-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "free-cash-flow-calculator",
     language: "zh-TW",
   },
   {
@@ -90622,6 +90806,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "open-channel-flow-calculator",
+    language: "ar",
+  },
+  {
+    slug: "open-channel-flow-calculator",
+    language: "de",
+  },
+  {
+    slug: "open-channel-flow-calculator",
+    language: "en",
+  },
+  {
+    slug: "open-channel-flow-calculator",
+    language: "es",
+  },
+  {
+    slug: "open-channel-flow-calculator",
+    language: "fr",
+  },
+  {
+    slug: "open-channel-flow-calculator",
+    language: "he",
+  },
+  {
+    slug: "open-channel-flow-calculator",
+    language: "hi",
+  },
+  {
+    slug: "open-channel-flow-calculator",
+    language: "id",
+  },
+  {
+    slug: "open-channel-flow-calculator",
+    language: "it",
+  },
+  {
+    slug: "open-channel-flow-calculator",
+    language: "ja",
+  },
+  {
+    slug: "open-channel-flow-calculator",
+    language: "ko",
+  },
+  {
+    slug: "open-channel-flow-calculator",
+    language: "ms",
+  },
+  {
+    slug: "open-channel-flow-calculator",
+    language: "nl",
+  },
+  {
+    slug: "open-channel-flow-calculator",
+    language: "no",
+  },
+  {
+    slug: "open-channel-flow-calculator",
+    language: "pl",
+  },
+  {
+    slug: "open-channel-flow-calculator",
+    language: "pt",
+  },
+  {
+    slug: "open-channel-flow-calculator",
+    language: "ru",
+  },
+  {
+    slug: "open-channel-flow-calculator",
+    language: "sv",
+  },
+  {
+    slug: "open-channel-flow-calculator",
+    language: "th",
+  },
+  {
+    slug: "open-channel-flow-calculator",
+    language: "tr",
+  },
+  {
+    slug: "open-channel-flow-calculator",
+    language: "vi",
+  },
+  {
+    slug: "open-channel-flow-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "open-channel-flow-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "openapi-diff",
     language: "ar",
   },
@@ -104238,6 +104514,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "pto-maximizer",
+    language: "ar",
+  },
+  {
+    slug: "pto-maximizer",
+    language: "de",
+  },
+  {
+    slug: "pto-maximizer",
+    language: "en",
+  },
+  {
+    slug: "pto-maximizer",
+    language: "es",
+  },
+  {
+    slug: "pto-maximizer",
+    language: "fr",
+  },
+  {
+    slug: "pto-maximizer",
+    language: "he",
+  },
+  {
+    slug: "pto-maximizer",
+    language: "hi",
+  },
+  {
+    slug: "pto-maximizer",
+    language: "id",
+  },
+  {
+    slug: "pto-maximizer",
+    language: "it",
+  },
+  {
+    slug: "pto-maximizer",
+    language: "ja",
+  },
+  {
+    slug: "pto-maximizer",
+    language: "ko",
+  },
+  {
+    slug: "pto-maximizer",
+    language: "ms",
+  },
+  {
+    slug: "pto-maximizer",
+    language: "nl",
+  },
+  {
+    slug: "pto-maximizer",
+    language: "no",
+  },
+  {
+    slug: "pto-maximizer",
+    language: "pl",
+  },
+  {
+    slug: "pto-maximizer",
+    language: "pt",
+  },
+  {
+    slug: "pto-maximizer",
+    language: "ru",
+  },
+  {
+    slug: "pto-maximizer",
+    language: "sv",
+  },
+  {
+    slug: "pto-maximizer",
+    language: "th",
+  },
+  {
+    slug: "pto-maximizer",
+    language: "tr",
+  },
+  {
+    slug: "pto-maximizer",
+    language: "vi",
+  },
+  {
+    slug: "pto-maximizer",
+    language: "zh-CN",
+  },
+  {
+    slug: "pto-maximizer",
+    language: "zh-TW",
+  },
+  {
     slug: "px-rem-em-converter",
     language: "ar",
   },
@@ -107731,6 +108099,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "reaction-time-test",
+    language: "zh-TW",
+  },
+  {
+    slug: "readability-checker",
+    language: "ar",
+  },
+  {
+    slug: "readability-checker",
+    language: "de",
+  },
+  {
+    slug: "readability-checker",
+    language: "en",
+  },
+  {
+    slug: "readability-checker",
+    language: "es",
+  },
+  {
+    slug: "readability-checker",
+    language: "fr",
+  },
+  {
+    slug: "readability-checker",
+    language: "he",
+  },
+  {
+    slug: "readability-checker",
+    language: "hi",
+  },
+  {
+    slug: "readability-checker",
+    language: "id",
+  },
+  {
+    slug: "readability-checker",
+    language: "it",
+  },
+  {
+    slug: "readability-checker",
+    language: "ja",
+  },
+  {
+    slug: "readability-checker",
+    language: "ko",
+  },
+  {
+    slug: "readability-checker",
+    language: "ms",
+  },
+  {
+    slug: "readability-checker",
+    language: "nl",
+  },
+  {
+    slug: "readability-checker",
+    language: "no",
+  },
+  {
+    slug: "readability-checker",
+    language: "pl",
+  },
+  {
+    slug: "readability-checker",
+    language: "pt",
+  },
+  {
+    slug: "readability-checker",
+    language: "ru",
+  },
+  {
+    slug: "readability-checker",
+    language: "sv",
+  },
+  {
+    slug: "readability-checker",
+    language: "th",
+  },
+  {
+    slug: "readability-checker",
+    language: "tr",
+  },
+  {
+    slug: "readability-checker",
+    language: "vi",
+  },
+  {
+    slug: "readability-checker",
+    language: "zh-CN",
+  },
+  {
+    slug: "readability-checker",
     language: "zh-TW",
   },
   {
@@ -126315,6 +126775,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "syntax-tree-generator",
+    language: "zh-TW",
+  },
+  {
+    slug: "tabs-to-spaces-converter",
+    language: "ar",
+  },
+  {
+    slug: "tabs-to-spaces-converter",
+    language: "de",
+  },
+  {
+    slug: "tabs-to-spaces-converter",
+    language: "en",
+  },
+  {
+    slug: "tabs-to-spaces-converter",
+    language: "es",
+  },
+  {
+    slug: "tabs-to-spaces-converter",
+    language: "fr",
+  },
+  {
+    slug: "tabs-to-spaces-converter",
+    language: "he",
+  },
+  {
+    slug: "tabs-to-spaces-converter",
+    language: "hi",
+  },
+  {
+    slug: "tabs-to-spaces-converter",
+    language: "id",
+  },
+  {
+    slug: "tabs-to-spaces-converter",
+    language: "it",
+  },
+  {
+    slug: "tabs-to-spaces-converter",
+    language: "ja",
+  },
+  {
+    slug: "tabs-to-spaces-converter",
+    language: "ko",
+  },
+  {
+    slug: "tabs-to-spaces-converter",
+    language: "ms",
+  },
+  {
+    slug: "tabs-to-spaces-converter",
+    language: "nl",
+  },
+  {
+    slug: "tabs-to-spaces-converter",
+    language: "no",
+  },
+  {
+    slug: "tabs-to-spaces-converter",
+    language: "pl",
+  },
+  {
+    slug: "tabs-to-spaces-converter",
+    language: "pt",
+  },
+  {
+    slug: "tabs-to-spaces-converter",
+    language: "ru",
+  },
+  {
+    slug: "tabs-to-spaces-converter",
+    language: "sv",
+  },
+  {
+    slug: "tabs-to-spaces-converter",
+    language: "th",
+  },
+  {
+    slug: "tabs-to-spaces-converter",
+    language: "tr",
+  },
+  {
+    slug: "tabs-to-spaces-converter",
+    language: "vi",
+  },
+  {
+    slug: "tabs-to-spaces-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "tabs-to-spaces-converter",
     language: "zh-TW",
   },
   {

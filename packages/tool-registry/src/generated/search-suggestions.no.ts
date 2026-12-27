@@ -2053,6 +2053,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "download-time-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Omregner for borstørrelser",
+    slug: "drill-bit-size-converter",
+  },
+  {
     category: "math",
     name: "Kalkulator for dryppvanning",
     slug: "drip-irrigation-calculator",
@@ -2631,6 +2636,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Brøkkalkulator",
     slug: "fraction-calculator",
+  },
+  {
+    category: "finance",
+    name: "Beregn fri kontantstrøm",
+    slug: "free-cash-flow-calculator",
   },
   {
     category: "finance",
@@ -4928,6 +4938,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "op-amp-gain-calculator",
   },
   {
+    category: "science",
+    name: "Beregning av strømning i åpne kanaler",
+    slug: "open-channel-flow-calculator",
+  },
+  {
     category: "developer",
     name: "Sammenligning av OpenAPI-spesifikasjoner",
     slug: "openapi-diff",
@@ -5668,6 +5683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pto-accrual-calculator",
   },
   {
+    category: "time",
+    name: "Planlegg ferie og inneklemte dager",
+    slug: "pto-maximizer",
+  },
+  {
     category: "web",
     name: "Omregner for PX, REM og EM",
     slug: "px-rem-em-converter",
@@ -5856,6 +5876,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "games",
     name: "Reaksjonstidstest",
     slug: "reaction-time-test",
+  },
+  {
+    category: "text",
+    name: "Lesbarhetssjekk for engelsk",
+    slug: "readability-checker",
   },
   {
     category: "time",
@@ -6866,6 +6891,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "Generator for syntakstrær",
     slug: "syntax-tree-generator",
+  },
+  {
+    category: "text",
+    name: "Gjør om tabulatorer til mellomrom",
+    slug: "tabs-to-spaces-converter",
   },
   {
     category: "math",

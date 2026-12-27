@@ -2053,6 +2053,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "download-time-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Konverter Ukuran Mata Bor",
+    slug: "drill-bit-size-converter",
+  },
+  {
     category: "math",
     name: "Kalkulator Irigasi Tetes",
     slug: "drip-irrigation-calculator",
@@ -2631,6 +2636,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Kalkulator Pecahan",
     slug: "fraction-calculator",
+  },
+  {
+    category: "finance",
+    name: "Kalkulator Arus Kas Bebas",
+    slug: "free-cash-flow-calculator",
   },
   {
     category: "finance",
@@ -4928,6 +4938,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "op-amp-gain-calculator",
   },
   {
+    category: "science",
+    name: "Kalkulator Aliran Saluran Terbuka",
+    slug: "open-channel-flow-calculator",
+  },
+  {
     category: "developer",
     name: "Pembanding OpenAPI",
     slug: "openapi-diff",
@@ -5668,6 +5683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pto-accrual-calculator",
   },
   {
+    category: "time",
+    name: "Kalkulator Cuti untuk Libur Panjang",
+    slug: "pto-maximizer",
+  },
+  {
     category: "web",
     name: "Konverter px, rem, dan em",
     slug: "px-rem-em-converter",
@@ -5856,6 +5876,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "games",
     name: "Tes Waktu Reaksi",
     slug: "reaction-time-test",
+  },
+  {
+    category: "text",
+    name: "Pemeriksa Keterbacaan Bahasa Inggris",
+    slug: "readability-checker",
   },
   {
     category: "time",
@@ -6866,6 +6891,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "Pembuat Diagram Pohon Sintaksis",
     slug: "syntax-tree-generator",
+  },
+  {
+    category: "text",
+    name: "Konverter Tab ke Spasi",
+    slug: "tabs-to-spaces-converter",
   },
   {
     category: "math",

@@ -2053,6 +2053,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "download-time-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Конвертер размеров свёрл",
+    slug: "drill-bit-size-converter",
+  },
+  {
     category: "math",
     name: "Калькулятор капельного полива",
     slug: "drip-irrigation-calculator",
@@ -2631,6 +2636,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Калькулятор дробей",
     slug: "fraction-calculator",
+  },
+  {
+    category: "finance",
+    name: "Калькулятор свободного денежного потока",
+    slug: "free-cash-flow-calculator",
   },
   {
     category: "finance",
@@ -4928,6 +4938,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "op-amp-gain-calculator",
   },
   {
+    category: "science",
+    name: "Калькулятор потока в открытом русле",
+    slug: "open-channel-flow-calculator",
+  },
+  {
     category: "developer",
     name: "Сравнение спецификаций OpenAPI",
     slug: "openapi-diff",
@@ -5668,6 +5683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pto-accrual-calculator",
   },
   {
+    category: "time",
+    name: "Планировщик отпуска и длинных выходных",
+    slug: "pto-maximizer",
+  },
+  {
     category: "web",
     name: "Конвертер PX, REM и EM",
     slug: "px-rem-em-converter",
@@ -5856,6 +5876,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "games",
     name: "Тест скорости реакции",
     slug: "reaction-time-test",
+  },
+  {
+    category: "text",
+    name: "Проверка читаемости английского текста",
+    slug: "readability-checker",
   },
   {
     category: "time",
@@ -6866,6 +6891,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "Генератор синтаксических деревьев",
     slug: "syntax-tree-generator",
+  },
+  {
+    category: "text",
+    name: "Замена табуляции пробелами",
+    slug: "tabs-to-spaces-converter",
   },
   {
     category: "math",

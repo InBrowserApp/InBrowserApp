@@ -2053,6 +2053,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "download-time-calculator",
   },
   {
+    category: "3d-cad",
+    name: "ドリル径変換",
+    slug: "drill-bit-size-converter",
+  },
+  {
     category: "math",
     name: "点滴灌漑計算ツール",
     slug: "drip-irrigation-calculator",
@@ -2631,6 +2636,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "分数計算機",
     slug: "fraction-calculator",
+  },
+  {
+    category: "finance",
+    name: "フリーキャッシュフロー計算機",
+    slug: "free-cash-flow-calculator",
   },
   {
     category: "finance",
@@ -4928,6 +4938,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "op-amp-gain-calculator",
   },
   {
+    category: "science",
+    name: "開水路流量計算機",
+    slug: "open-channel-flow-calculator",
+  },
+  {
     category: "developer",
     name: "OpenAPI 差分比較",
     slug: "openapi-diff",
@@ -5668,6 +5683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pto-accrual-calculator",
   },
   {
+    category: "time",
+    name: "有給休暇で連休を作る計算ツール",
+    slug: "pto-maximizer",
+  },
+  {
     category: "web",
     name: "px・rem・em 換算ツール",
     slug: "px-rem-em-converter",
@@ -5856,6 +5876,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "games",
     name: "反応速度テスト",
     slug: "reaction-time-test",
+  },
+  {
+    category: "text",
+    name: "英語の読みやすさチェッカー",
+    slug: "readability-checker",
   },
   {
     category: "time",
@@ -6866,6 +6891,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "構文木ジェネレーター",
     slug: "syntax-tree-generator",
+  },
+  {
+    category: "text",
+    name: "タブ・スペース変換ツール",
+    slug: "tabs-to-spaces-converter",
   },
   {
     category: "math",

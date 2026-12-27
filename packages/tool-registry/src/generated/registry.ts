@@ -55426,6 +55426,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "drill-bit-size-converter",
+    category: "3d-cad",
+    secondaryCategories: ["science"],
+    icon: "drill",
+    tags: [
+      "drill bit size chart",
+      "drill size converter",
+      "number drills",
+      "letter drills",
+      "fractional inches",
+      "metric drill bits",
+      "drill diameter",
+      "machining",
+    ],
+    locales: {
+      ar: {
+        name: "محول مقاسات لقم الثقب",
+        description:
+          "حوّل مقاسات لقم الثقب بين المليمترات والبوصات العشرية والكسور والأرقام والحروف الأمريكية. قارن أقرب المقاسات وفروق الأقطار.",
+      },
+      de: {
+        name: "Bohrergrößen umrechnen",
+        description:
+          "Bohrergrößen zwischen Millimetern, Dezimalzoll, Brüchen sowie US-Nummern und -Buchstaben umrechnen. Finde die nächsten Größen und vergleiche die Durchmesserunterschiede.",
+      },
+      en: {
+        name: "Drill Bit Size Converter",
+        description:
+          "Convert drill bit sizes between millimeters, decimal inches, fractions, US numbers and letters. Find the closest bits in each set and compare diameter differences.",
+      },
+      es: {
+        name: "Conversor de tamaños de brocas",
+        description:
+          "Convierte tamaños de brocas entre milímetros, pulgadas decimales, fracciones y designaciones estadounidenses por número o letra. Encuentra las medidas más cercanas y compara sus diámetros.",
+      },
+      fr: {
+        name: "Convertisseur de tailles de forets",
+        description:
+          "Convertissez les tailles de forets entre millimètres, pouces décimaux, fractions et désignations américaines par numéro ou lettre. Comparez les diamètres des forets les plus proches.",
+      },
+      he: {
+        name: "ממיר מידות מקדחים",
+        description:
+          "המרת מידות מקדחים בין מילימטרים, אינץ׳ עשרוני, שברים, מספרים ואותיות אמריקאיים. השוואת המידות הקרובות והפרשי הקוטר.",
+      },
+      hi: {
+        name: "ड्रिल बिट आकार परिवर्तक",
+        description:
+          "ड्रिल बिट के आकार को मिलीमीटर, दशमलव इंच, भिन्न और अमेरिकी नंबर व अक्षरों के बीच बदलें। निकटतम आकार और व्यास का अंतर देखें।",
+      },
+      id: {
+        name: "Konverter Ukuran Mata Bor",
+        description:
+          "Konversi ukuran mata bor antara milimeter, inci desimal, pecahan, serta nomor dan huruf AS. Temukan ukuran terdekat dan bandingkan selisih diameternya.",
+      },
+      it: {
+        name: "Convertitore misure punte da trapano",
+        description:
+          "Converti le misure delle punte tra millimetri, pollici decimali, frazioni e designazioni americane a numero o lettera. Trova le misure più vicine e confronta le differenze di diametro.",
+      },
+      ja: {
+        name: "ドリル径変換",
+        description:
+          "ミリ、インチの小数・分数、米国式の番号・文字ドリル径を換算し、各系列で最も近いサイズと直径差を確認できます。",
+      },
+      ko: {
+        name: "드릴 비트 크기 변환기",
+        description:
+          "밀리미터, 소수 및 분수 인치, 미국식 번호와 문자 드릴 크기를 변환하고 각 계열의 가까운 크기와 지름 차이를 비교합니다.",
+      },
+      ms: {
+        name: "Penukar Saiz Mata Gerudi",
+        description:
+          "Tukar saiz mata gerudi antara milimeter, inci perpuluhan, pecahan serta nombor dan huruf AS. Cari saiz terdekat dan bandingkan perbezaan diameter.",
+      },
+      nl: {
+        name: "Boormaten omrekenen",
+        description:
+          "Reken boormaten om tussen millimeters, decimale inches, breuken en Amerikaanse nummers en letters. Vind de dichtstbijzijnde maten en vergelijk de diameterverschillen.",
+      },
+      no: {
+        name: "Omregner for borstørrelser",
+        description:
+          "Regn om borstørrelser mellom millimeter, desimaltommer, brøker og amerikanske nummer og bokstaver. Sammenlign nærmeste størrelser og forskjeller i diameter.",
+      },
+      pl: {
+        name: "Konwerter rozmiarów wierteł",
+        description:
+          "Przeliczaj rozmiary wierteł między milimetrami, calami dziesiętnymi i ułamkowymi oraz amerykańskimi numerami i literami. Porównuj najbliższe rozmiary i różnice średnic.",
+      },
+      pt: {
+        name: "Conversor de tamanhos de brocas",
+        description:
+          "Converta tamanhos de brocas entre milímetros, polegadas decimais, frações e designações americanas por número ou letra. Encontre as medidas mais próximas e compare as diferenças de diâmetro.",
+      },
+      ru: {
+        name: "Конвертер размеров свёрл",
+        description:
+          "Переводите размеры свёрл между миллиметрами, десятичными и дробными дюймами, американскими номерами и буквами. Сравнивайте ближайшие размеры и разницу диаметров.",
+      },
+      sv: {
+        name: "Omvandlare för borrstorlekar",
+        description:
+          "Omvandla borrstorlekar mellan millimeter, decimaltum, bråk samt amerikanska nummer och bokstäver. Hitta närmaste storlek och jämför diameterskillnader.",
+      },
+      th: {
+        name: "ตัวแปลงขนาดดอกสว่าน",
+        description:
+          "แปลงขนาดดอกสว่านระหว่างมิลลิเมตร นิ้วทศนิยม นิ้วเศษส่วน และเบอร์หรือตัวอักษรแบบอเมริกัน พร้อมเปรียบเทียบขนาดที่ใกล้เคียง",
+      },
+      tr: {
+        name: "Matkap Ucu Ölçüsü Dönüştürücü",
+        description:
+          "Matkap ucu ölçülerini milimetre, ondalık inç, kesir, ABD numara ve harf ölçüleri arasında dönüştürün. En yakın ölçüleri ve çap farklarını karşılaştırın.",
+      },
+      vi: {
+        name: "Công cụ đổi kích thước mũi khoan",
+        description:
+          "Chuyển đổi kích thước mũi khoan theo milimét, inch thập phân, phân số và số hoặc chữ cái kiểu Mỹ. Tìm cỡ gần nhất và so sánh chênh lệch đường kính.",
+      },
+      "zh-CN": {
+        name: "钻头尺寸转换器",
+        description:
+          "在毫米、十进制英寸、分数英寸和美制数字、字母钻头规格之间转换，查找各组最接近的钻头并比较直径差。",
+      },
+      "zh-TW": {
+        name: "鑽頭尺寸換算器",
+        description:
+          "換算毫米、十進位英吋、分數英吋與美制數字及字母鑽頭規格，找出各組最接近的鑽頭並比較直徑差。",
+      },
+    },
+    relatedTools: [
+      "tap-drill-size-calculator",
+      "bolt-circle-calculator",
+      "milling-speeds-and-feeds-calculator",
+      "unit-converter",
+    ],
+  },
+  {
     slug: "drip-irrigation-calculator",
     category: "math",
     icon: "sprout",
@@ -71027,6 +71166,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedGroups: ["numeric-calculations"],
+  },
+  {
+    slug: "free-cash-flow-calculator",
+    category: "finance",
+    icon: "banknote",
+    tags: [
+      "free cash flow",
+      "FCF",
+      "operating cash flow",
+      "capital expenditures",
+      "CapEx",
+      "FCF margin",
+      "FCF yield",
+      "cash flow statement",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة التدفق النقدي الحر",
+        description:
+          "احسب التدفق النقدي الحر من التدفق النقدي التشغيلي والنفقات الرأسمالية. أضف الإيرادات أو القيمة السوقية لحساب هامش التدفق النقدي الحر أو عائده.",
+      },
+      de: {
+        name: "Free Cashflow berechnen",
+        description:
+          "Berechne den freien Cashflow (FCF) aus operativem Cashflow und Investitionsausgaben. Ergänze Umsatz oder Marktkapitalisierung für FCF-Marge oder -Rendite.",
+      },
+      en: {
+        name: "Free Cash Flow Calculator",
+        description:
+          "Calculate free cash flow (FCF) from operating cash flow and capital expenditures. Add revenue or market cap to find FCF margin or yield.",
+      },
+      es: {
+        name: "Calculadora de flujo de caja libre",
+        description:
+          "Calcula el flujo de caja libre (FCF) a partir del flujo operativo y la inversión en capital. Añade ingresos o capitalización bursátil para obtener el margen o la rentabilidad del FCF.",
+      },
+      fr: {
+        name: "Calculateur de flux de trésorerie disponible",
+        description:
+          "Calculez le flux de trésorerie disponible (FCF) à partir des flux d’exploitation et des dépenses d’investissement. Ajoutez le chiffre d’affaires ou la capitalisation boursière pour obtenir la marge ou le rendement du FCF.",
+      },
+      he: {
+        name: "מחשבון תזרים מזומנים חופשי",
+        description:
+          "חישוב תזרים מזומנים חופשי מתזרים מפעילות שוטפת והוצאות הוניות. הוסיפו הכנסות או שווי שוק לחישוב שיעור התזרים או תשואתו.",
+      },
+      hi: {
+        name: "मुक्त नकदी प्रवाह कैलकुलेटर",
+        description:
+          "परिचालन नकदी प्रवाह और पूंजीगत व्यय से मुक्त नकदी प्रवाह (FCF) निकालें। FCF मार्जिन या यील्ड के लिए राजस्व या बाजार पूंजीकरण जोड़ें।",
+      },
+      id: {
+        name: "Kalkulator Arus Kas Bebas",
+        description:
+          "Hitung arus kas bebas (FCF) dari arus kas operasi dan belanja modal. Tambahkan pendapatan atau kapitalisasi pasar untuk mencari margin atau imbal hasil FCF.",
+      },
+      it: {
+        name: "Calcolatore del flusso di cassa libero",
+        description:
+          "Calcola il flusso di cassa libero (FCF) dal flusso operativo e dalle spese in conto capitale. Aggiungi ricavi o capitalizzazione di mercato per ottenere margine o rendimento del FCF.",
+      },
+      ja: {
+        name: "フリーキャッシュフロー計算機",
+        description:
+          "営業キャッシュフローと設備投資からフリーキャッシュフロー（FCF）を計算。売上高や時価総額を追加してFCFマージンや利回りも求められます。",
+      },
+      ko: {
+        name: "잉여현금흐름 계산기",
+        description:
+          "영업현금흐름과 자본적 지출로 잉여현금흐름(FCF)을 계산하세요. 매출액이나 시가총액을 추가해 FCF 마진과 수익률도 구할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Aliran Tunai Bebas",
+        description:
+          "Kira aliran tunai bebas (FCF) daripada aliran tunai pengoperasian dan perbelanjaan modal. Tambah hasil atau permodalan pasaran untuk mencari margin atau hasil FCF.",
+      },
+      nl: {
+        name: "Vrije kasstroom berekenen",
+        description:
+          "Bereken vrije kasstroom (FCF) uit operationele kasstroom en investeringsuitgaven. Voeg omzet of beurswaarde toe voor FCF-marge of -rendement.",
+      },
+      no: {
+        name: "Beregn fri kontantstrøm",
+        description:
+          "Beregn fri kontantstrøm (FCF) fra operasjonell kontantstrøm og investeringer. Legg til omsetning eller markedsverdi for FCF-margin eller -avkastning.",
+      },
+      pl: {
+        name: "Kalkulator wolnych przepływów",
+        description:
+          "Oblicz wolne przepływy pieniężne (FCF) z operacyjnych przepływów i nakładów inwestycyjnych. Dodaj przychody lub kapitalizację, aby poznać marżę lub stopę FCF.",
+      },
+      pt: {
+        name: "Calculadora de fluxo de caixa livre",
+        description:
+          "Calcule o fluxo de caixa livre (FCF) a partir do fluxo operacional e das despesas de capital. Adicione receita ou valor de mercado para obter a margem ou o rendimento do FCF.",
+      },
+      ru: {
+        name: "Калькулятор свободного денежного потока",
+        description:
+          "Рассчитайте свободный денежный поток (FCF) по операционному потоку и капитальным затратам. Добавьте выручку или капитализацию для маржи или доходности FCF.",
+      },
+      sv: {
+        name: "Beräkna fritt kassaflöde",
+        description:
+          "Beräkna fritt kassaflöde (FCF) från operativt kassaflöde och investeringar. Lägg till omsättning eller börsvärde för FCF-marginal eller -avkastning.",
+      },
+      th: {
+        name: "เครื่องคำนวณกระแสเงินสดอิสระ",
+        description:
+          "คำนวณกระแสเงินสดอิสระ (FCF) จากกระแสเงินสดดำเนินงานและรายจ่ายลงทุน เพิ่มรายได้หรือมูลค่าตามราคาตลาดเพื่อหาอัตรากำไรหรือผลตอบแทน FCF",
+      },
+      tr: {
+        name: "Serbest Nakit Akışı Hesaplayıcı",
+        description:
+          "Faaliyet nakit akışı ve sermaye harcamalarından serbest nakit akışını (FCF) hesaplayın. FCF marjını veya getirisini bulmak için hasılat ya da piyasa değerini ekleyin.",
+      },
+      vi: {
+        name: "Máy tính dòng tiền tự do",
+        description:
+          "Tính dòng tiền tự do (FCF) từ dòng tiền hoạt động kinh doanh và chi tiêu vốn. Thêm doanh thu hoặc vốn hóa để tính biên FCF hoặc tỷ suất FCF.",
+      },
+      "zh-CN": {
+        name: "自由现金流计算器",
+        description:
+          "根据经营现金流和资本支出计算自由现金流（FCF）。输入营业收入或市值，还可计算自由现金流利润率或收益率。",
+      },
+      "zh-TW": {
+        name: "自由現金流計算機",
+        description:
+          "根據營運現金流和資本支出計算自由現金流（FCF）。輸入營收或市值，還可計算自由現金流利潤率或殖利率。",
+      },
+    },
+    relatedTools: [
+      "pe-ratio-calculator",
+      "dividend-yield-calculator",
+      "cash-conversion-cycle-calculator",
+      "debt-to-equity-ratio-calculator",
+    ],
   },
   {
     slug: "freelance-rate-calculator",
@@ -132534,6 +132811,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedGroups: ["analog-circuits"],
   },
   {
+    slug: "open-channel-flow-calculator",
+    category: "science",
+    icon: "droplets",
+    tags: [
+      "open channel flow calculator",
+      "Manning equation",
+      "normal depth",
+      "discharge",
+      "ditch",
+      "trapezoidal channel",
+      "hydraulic radius",
+      "wetted perimeter",
+      "roughness",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تدفق القنوات المفتوحة",
+        description:
+          "استخدم معادلة مانينغ لحساب التصريف أو العمق المنتظم في القنوات المستطيلة وشبه المنحرفة والمثلثة. تحقق من السرعة والمحيط المبتل ونصف القطر الهيدروليكي.",
+      },
+      de: {
+        name: "Abflussrechner für offene Gerinne",
+        description:
+          "Berechne mit der Manning-Gleichung den Abfluss oder die Normalwassertiefe in rechteckigen, trapezförmigen und dreieckigen Gerinnen. Prüfe Geschwindigkeit, benetzten Umfang und hydraulischen Radius.",
+      },
+      en: {
+        name: "Open Channel Flow Calculator",
+        description:
+          "Use Manning’s equation to calculate discharge or normal depth in rectangular, trapezoidal and triangular channels. Check velocity, wetted perimeter and hydraulic radius.",
+      },
+      es: {
+        name: "Calculadora de flujo en canales abiertos",
+        description:
+          "Calcula el caudal o el calado normal en canales rectangulares, trapezoidales y triangulares con la ecuación de Manning. Consulta la velocidad, el perímetro mojado y el radio hidráulico.",
+      },
+      fr: {
+        name: "Calculateur de débit en canal ouvert",
+        description:
+          "Calculez le débit ou la hauteur normale dans des canaux rectangulaires, trapézoïdaux et triangulaires avec la formule de Manning. Consultez la vitesse, le périmètre mouillé et le rayon hydraulique.",
+      },
+      he: {
+        name: "מחשבון זרימה בתעלה פתוחה",
+        description:
+          "חשבו את הספיקה או את העומק הנורמלי בתעלות מלבניות, טרפזיות ומשולשות בעזרת נוסחת מאנינג. בדקו את המהירות, ההיקף הרטוב והרדיוס ההידראולי.",
+      },
+      hi: {
+        name: "खुली नहर प्रवाह कैलकुलेटर",
+        description:
+          "मैनिंग समीकरण से आयताकार, समलंबाकार और त्रिकोणीय नहरों का प्रवाह या सामान्य गहराई निकालें। वेग, भीगा परिमाप और हाइड्रोलिक त्रिज्या देखें।",
+      },
+      id: {
+        name: "Kalkulator Aliran Saluran Terbuka",
+        description:
+          "Gunakan persamaan Manning untuk menghitung debit atau kedalaman normal pada saluran persegi panjang, trapesium, dan segitiga. Periksa kecepatan, keliling basah, dan jari-jari hidraulis.",
+      },
+      it: {
+        name: "Calcolatore di portata nei canali aperti",
+        description:
+          "Calcola la portata o il tirante normale in canali rettangolari, trapezoidali e triangolari con la formula di Manning. Controlla velocità, perimetro bagnato e raggio idraulico.",
+      },
+      ja: {
+        name: "開水路流量計算機",
+        description:
+          "マニング式を使って、矩形、台形、三角形水路の流量または等流水深を計算します。流速、潤辺、径深も確認できます。",
+      },
+      ko: {
+        name: "개수로 유량 계산기",
+        description:
+          "매닝 공식을 사용해 직사각형, 사다리꼴, 삼각형 수로의 유량 또는 등류 수심을 계산합니다. 유속, 윤변, 동수반경도 확인합니다.",
+      },
+      ms: {
+        name: "Kalkulator Aliran Saluran Terbuka",
+        description:
+          "Gunakan persamaan Manning untuk mengira kadar aliran atau kedalaman normal dalam saluran segi empat tepat, trapezium dan segi tiga. Semak halaju, perimeter basah dan jejari hidraulik.",
+      },
+      nl: {
+        name: "Rekentool voor stroming in open kanalen",
+        description:
+          "Bereken met de formule van Manning het debiet of de normale waterdiepte in rechthoekige, trapeziumvormige en driehoekige kanalen. Bekijk de snelheid, natte omtrek en hydraulische straal.",
+      },
+      no: {
+        name: "Beregning av strømning i åpne kanaler",
+        description:
+          "Beregn vannføring eller normaldybde i rektangulære, trapesformede og trekantede kanaler med Mannings formel. Se hastighet, våt omkrets og hydraulisk radius.",
+      },
+      pl: {
+        name: "Kalkulator przepływu w korycie otwartym",
+        description:
+          "Oblicz natężenie przepływu lub głębokość normalną w korycie prostokątnym, trapezowym albo trójkątnym ze wzoru Manninga. Sprawdź prędkość, obwód zwilżony i promień hydrauliczny.",
+      },
+      pt: {
+        name: "Calculadora de escoamento em canais abertos",
+        description:
+          "Calcule a vazão ou a profundidade normal em canais retangulares, trapezoidais e triangulares com a equação de Manning. Confira a velocidade, o perímetro molhado e o raio hidráulico.",
+      },
+      ru: {
+        name: "Калькулятор потока в открытом русле",
+        description:
+          "Рассчитайте расход или нормальную глубину по формуле Маннинга для прямоугольного, трапецеидального или треугольного русла. Проверьте скорость, смоченный периметр и гидравлический радиус.",
+      },
+      sv: {
+        name: "Beräkning av flöde i öppna kanaler",
+        description:
+          "Beräkna flöde eller normaldjup i rektangulära, trapetsformade och triangulära kanaler med Mannings formel. Se hastighet, våt perimeter och hydraulisk radie.",
+      },
+      th: {
+        name: "เครื่องคำนวณการไหลในทางน้ำเปิด",
+        description:
+          "ใช้สมการแมนนิงคำนวณอัตราการไหลหรือความลึกปกติในทางน้ำหน้าตัดสี่เหลี่ยมคางหมู สี่เหลี่ยมผืนผ้า และสามเหลี่ยม พร้อมดูความเร็ว เส้นรอบเปียก และรัศมีชลศาสตร์",
+      },
+      tr: {
+        name: "Açık Kanal Akışı Hesaplayıcı",
+        description:
+          "Manning denklemiyle dikdörtgen, yamuk ve üçgen kanallarda debiyi veya normal derinliği hesaplayın. Hızı, ıslak çevreyi ve hidrolik yarıçapı kontrol edin.",
+      },
+      vi: {
+        name: "Máy tính dòng chảy kênh hở",
+        description:
+          "Dùng phương trình Manning để tính lưu lượng hoặc độ sâu dòng đều trong kênh hình chữ nhật, hình thang và hình tam giác. Xem vận tốc, chu vi ướt và bán kính thủy lực.",
+      },
+      "zh-CN": {
+        name: "明渠流量计算器",
+        description:
+          "使用曼宁公式计算矩形、梯形和三角形渠道的流量或正常水深，并查看流速、湿周和水力半径。",
+      },
+      "zh-TW": {
+        name: "明渠流量計算器",
+        description:
+          "使用曼寧公式計算矩形、梯形和三角形渠道的流量或正常水深，並查看流速、濕周和水力半徑。",
+      },
+    },
+    relatedTools: [
+      "slope-calculator",
+      "pipe-flow-rate-calculator",
+      "unit-converter",
+    ],
+  },
+  {
     slug: "openapi-diff",
     category: "developer",
     icon: "split",
@@ -152568,6 +152983,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "pto-maximizer",
+    category: "time",
+    icon: "calendar-days",
+    tags: [
+      "PTO maximizer",
+      "vacation day optimizer",
+      "annual leave planner",
+      "maximize annual leave",
+      "longest break",
+      "long weekend",
+      "bridge days",
+      "holidays",
+    ],
+    locales: {
+      ar: {
+        name: "مخطط الإجازة السنوية",
+        description:
+          "اعرف متى تطلب إجازة لتحصل على أطول عطلة متصلة برصيدك المتاح. حدّد أيام العمل وسجّل العطلات والمناوبات الإضافية ثم انسخ التواريخ التي تحتاجها لطلب الإجازة.",
+      },
+      de: {
+        name: "Brückentage und Urlaub optimal planen",
+        description:
+          "Finde die längste Auszeit mit deinen Urlaubstagen. Lege Arbeitstage fest, markiere Feiertage oder Zusatzschichten und kopiere die Daten für den Urlaubsantrag.",
+      },
+      en: {
+        name: "PTO Maximizer",
+        description:
+          "Find the longest break you can take with your vacation days. Set your workweek, mark holidays or extra shifts and copy the exact dates to request off.",
+      },
+      es: {
+        name: "Planificador de vacaciones y puentes",
+        description:
+          "Encuentra el descanso más largo con tus días de vacaciones. Define tu semana laboral, marca festivos o turnos extra y copia las fechas que debes pedir.",
+      },
+      fr: {
+        name: "Optimiser ses congés et faire le pont",
+        description:
+          "Trouvez la plus longue pause possible avec vos congés. Indiquez vos jours de travail, marquez les jours fériés et les services en plus et copiez les dates à poser.",
+      },
+      he: {
+        name: "מחשבון לתכנון חופשה רצופה",
+        description:
+          "מצאו מתי לקחת ימי חופשה כדי ליהנות מהחופשה הרצופה הארוכה ביותר. בחרו ימי עבודה, סמנו חגים ומשמרות נוספות והעתיקו את התאריכים לבקשת החופשה.",
+      },
+      hi: {
+        name: "लंबी छुट्टी का प्लानर",
+        description:
+          "बची हुई छुट्टियों से पता करें कि आप लगातार कितने दिन की छुट्टी ले सकते हैं। काम के दिन चुनें, त्योहारों की छुट्टियाँ या अतिरिक्त शिफ़्ट दर्ज करें और जिन तारीखों की छुट्टी लेनी है उन्हें कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Cuti untuk Libur Panjang",
+        description:
+          "Cari libur terpanjang dengan jatah cuti Anda. Atur hari kerja, tandai hari libur atau sif tambahan, lalu salin tanggal yang perlu diajukan untuk cuti.",
+      },
+      it: {
+        name: "Pianificatore di ferie e ponti",
+        description:
+          "Trova il periodo di riposo più lungo con le ferie disponibili. Imposta i giorni lavorativi, segna festività e turni extra e copia le date da richiedere.",
+      },
+      ja: {
+        name: "有給休暇で連休を作る計算ツール",
+        description:
+          "有休を使って最も長く休める期間を検索。普段の出勤曜日を選び、祝日や臨時出勤日をカレンダーに反映して、有休を申請する日付をコピーできます。",
+      },
+      ko: {
+        name: "연차로 최장 연휴 찾기",
+        description:
+          "남은 연차로 가장 길게 쉴 수 있는 기간을 계산하세요. 평소 근무 요일을 고르고 달력에 공휴일과 추가 근무일을 표시한 뒤 연차를 신청할 날짜를 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Cuti Panjang",
+        description:
+          "Cari tempoh rehat paling panjang dengan baki cuti tahunan anda. Tetapkan hari bekerja, tandakan cuti umum atau syif tambahan dan salin tarikh cuti yang perlu dipohon.",
+      },
+      nl: {
+        name: "Vakantiedagen slim plannen",
+        description:
+          "Ontdek hoe lang je achter elkaar vrij kunt zijn. Stel je werkweek in, markeer feestdagen en extra diensten en kopieer de dagen die je vrij moet vragen.",
+      },
+      no: {
+        name: "Planlegg ferie og inneklemte dager",
+        description:
+          "Finn den lengste sammenhengende friperioden med feriedagene dine. Velg arbeidsdager, marker helligdager og ekstravakter og kopier datoene du må søke fri for.",
+      },
+      pl: {
+        name: "Planer urlopu i długich weekendów",
+        description:
+          "Sprawdź, kiedy wziąć urlop, by mieć jak najwięcej dni wolnych z rzędu. Ustaw dni pracy, zaznacz święta i dodatkowe zmiany, a następnie skopiuj daty do wniosku urlopowego.",
+      },
+      pt: {
+        name: "Planejador de férias e feriados prolongados",
+        description:
+          "Encontre a folga mais longa com seus dias de férias. Defina a semana de trabalho, marque feriados e turnos extras e copie as datas que precisa solicitar.",
+      },
+      ru: {
+        name: "Планировщик отпуска и длинных выходных",
+        description:
+          "Узнайте, когда взять отпуск, чтобы отдыхать как можно дольше подряд. Выберите рабочие дни, отметьте праздники и дополнительные смены и скопируйте даты для заявления.",
+      },
+      sv: {
+        name: "Planera semester och klämdagar",
+        description:
+          "Hitta den längsta sammanhängande ledigheten med dina semesterdagar. Välj arbetsdagar, markera röda dagar och extrapass och kopiera datumen att söka ledigt för.",
+      },
+      th: {
+        name: "เครื่องมือวางแผนลาหยุดยาว",
+        description:
+          "หาช่วงหยุดติดต่อกันนานที่สุดด้วยวันลาที่มี กำหนดวันทำงานประจำ ระบุวันหยุดหรือกะพิเศษ แล้วคัดลอกวันที่ต้องยื่นลา",
+      },
+      tr: {
+        name: "Yıllık izin planlayıcı",
+        description:
+          "Yıllık izninizle kesintisiz en uzun tatili ne zaman yapabileceğinizi bulun. Çalışma günlerini seçin, resmî tatilleri ve ek vardiyaları işaretleyip izin alacağınız tarihleri kopyalayın.",
+      },
+      vi: {
+        name: "Tính lịch nghỉ phép dài nhất",
+        description:
+          "Tìm kỳ nghỉ liên tục dài nhất với số ngày phép hiện có. Chọn ngày làm việc trong tuần, đánh dấu ngày nghỉ lễ hoặc ca làm thêm rồi sao chép các ngày cần xin nghỉ.",
+      },
+      "zh-CN": {
+        name: "年假拼假计算器",
+        description:
+          "用手头的年假拼出一次最长连休。设置每周工作日，在日历上标记放假和补班日期，一键复制需要请假的具体日期。",
+      },
+      "zh-TW": {
+        name: "特休連假計算機",
+        description:
+          "算出手上的特休最多能連休幾天。設定每週上班日，在行事曆標記放假與補班日期，複製需要請假的日期清單。",
+      },
+    },
+    relatedGroups: ["date-calculations"],
+    relatedTools: [
+      "pto-accrual-calculator",
+      "business-days-calculator",
+      "printable-yearly-calendar",
+      "rotating-shift-schedule-generator",
+    ],
+  },
+  {
     slug: "px-rem-em-converter",
     category: "web",
     icon: "ruler",
@@ -157670,6 +158224,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
     relatedGroups: ["input-device-tests"],
     relatedTools: ["mouse-tester", "keyboard-tester", "refresh-rate-test"],
+  },
+  {
+    slug: "readability-checker",
+    category: "text",
+    icon: "book-open",
+    tags: [
+      "readability checker",
+      "Flesch reading ease",
+      "Flesch-Kincaid grade level",
+      "reading level",
+      "syllable count",
+      "English text",
+      "long sentences",
+    ],
+    locales: {
+      ar: {
+        name: "مدقق قابلية قراءة النص الإنجليزي",
+        description:
+          "تحقق من سهولة القراءة وفق فليش والمستوى الدراسي وفق فليش–كينكيد للنص الإنجليزي. اعثر على الجمل الطويلة للمراجعة ولاحظ أثر التعديلات في الدرجات.",
+      },
+      de: {
+        name: "Prüfung der Lesbarkeit englischer Texte",
+        description:
+          "Prüfen Sie Flesch Reading Ease und Flesch–Kincaid Grade Level für englische Texte. Finden Sie lange Sätze und sehen Sie, wie Änderungen die Werte beeinflussen.",
+      },
+      en: {
+        name: "English Readability Checker",
+        description:
+          "Check Flesch Reading Ease and Flesch–Kincaid Grade Level for English text. Find long sentences to revise and see how edits change your scores.",
+      },
+      es: {
+        name: "Comprobador de legibilidad en inglés",
+        description:
+          "Comprueba Flesch Reading Ease y Flesch–Kincaid Grade Level para textos en inglés. Encuentra frases largas y observa cómo los cambios afectan a las puntuaciones.",
+      },
+      fr: {
+        name: "Vérificateur de lisibilité en anglais",
+        description:
+          "Vérifiez les scores Flesch Reading Ease et Flesch–Kincaid Grade Level de vos textes anglais. Repérez les phrases longues et mesurez l’effet de vos modifications.",
+      },
+      he: {
+        name: "בודק קריאות באנגלית",
+        description:
+          "בדיקת קלות הקריאה לפי פלש ורמת הכיתה לפי פלש–קינקייד לטקסט באנגלית. איתור משפטים ארוכים לעריכה ובדיקת השפעת השינויים על הציונים.",
+      },
+      hi: {
+        name: "अंग्रेज़ी पठनीयता जाँचक",
+        description:
+          "अंग्रेज़ी पाठ के लिए Flesch Reading Ease और Flesch–Kincaid Grade Level जाँचें। सुधार के लिए लंबे वाक्य खोजें और अंकों पर बदलावों का असर देखें।",
+      },
+      id: {
+        name: "Pemeriksa Keterbacaan Bahasa Inggris",
+        description:
+          "Periksa Flesch Reading Ease dan tingkat kelas Flesch–Kincaid untuk teks bahasa Inggris. Temukan kalimat panjang untuk direvisi dan lihat perubahan skor setelah diedit.",
+      },
+      it: {
+        name: "Verifica della leggibilità in inglese",
+        description:
+          "Controlla Flesch Reading Ease e Flesch–Kincaid Grade Level per testi inglesi. Trova le frasi lunghe e osserva come le modifiche cambiano i punteggi.",
+      },
+      ja: {
+        name: "英語の読みやすさチェッカー",
+        description:
+          "英語の文章の Flesch Reading Ease と Flesch–Kincaid Grade Level を確認します。長い文を見直し、編集によるスコアの変化を確認できます。",
+      },
+      ko: {
+        name: "영어 가독성 검사기",
+        description:
+          "영어 텍스트의 Flesch 읽기 용이성과 Flesch–Kincaid 학년 수준을 확인하세요. 고칠 긴 문장을 찾고 수정에 따른 점수 변화를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Penyemak Kebolehbacaan Bahasa Inggeris",
+        description:
+          "Semak Flesch Reading Ease dan tahap gred Flesch–Kincaid bagi teks bahasa Inggeris. Cari ayat panjang untuk disemak dan lihat perubahan skor selepas suntingan.",
+      },
+      nl: {
+        name: "Leesbaarheid van Engelse tekst controleren",
+        description:
+          "Controleer Flesch Reading Ease en Flesch–Kincaid Grade Level voor Engelse tekst. Zoek lange zinnen en zie hoe wijzigingen de scores beïnvloeden.",
+      },
+      no: {
+        name: "Lesbarhetssjekk for engelsk",
+        description:
+          "Sjekk Flesch Reading Ease og Flesch–Kincaid Grade Level for engelsk tekst. Finn lange setninger og se hvordan endringer påvirker resultatene.",
+      },
+      pl: {
+        name: "Analizator czytelności tekstu angielskiego",
+        description:
+          "Sprawdź wskaźnik Flesch Reading Ease i poziom klasy Flesch–Kincaid dla tekstu angielskiego. Znajdź długie zdania do poprawy i zobacz wpływ zmian na wyniki.",
+      },
+      pt: {
+        name: "Verificador de legibilidade em inglês",
+        description:
+          "Verifique Flesch Reading Ease e Flesch–Kincaid Grade Level em textos em inglês. Encontre frases longas e veja como as alterações afetam as pontuações.",
+      },
+      ru: {
+        name: "Проверка читаемости английского текста",
+        description:
+          "Проверьте лёгкость чтения по Флешу и уровень класса по Флешу–Кинкейду для английского текста. Найдите длинные предложения для правки и оцените влияние изменений.",
+      },
+      sv: {
+        name: "Läsbarhetskontroll för engelska",
+        description:
+          "Kontrollera Flesch Reading Ease och Flesch–Kincaid Grade Level för engelsk text. Hitta långa meningar och se hur ändringar påverkar resultaten.",
+      },
+      th: {
+        name: "เครื่องมือตรวจสอบความอ่านง่ายภาษาอังกฤษ",
+        description:
+          "ตรวจสอบคะแนน Flesch Reading Ease และระดับชั้น Flesch–Kincaid สำหรับข้อความภาษาอังกฤษ ค้นหาประโยคยาวเพื่อแก้ไขและดูคะแนนที่เปลี่ยนไป",
+      },
+      tr: {
+        name: "İngilizce Okunabilirlik Denetleyicisi",
+        description:
+          "İngilizce metnin Flesch Okuma Kolaylığı ve Flesch–Kincaid sınıf düzeyini kontrol edin. Düzenlenecek uzun cümleleri bulun ve değişikliklerin puanları nasıl etkilediğini görün.",
+      },
+      vi: {
+        name: "Công cụ kiểm tra khả năng đọc hiểu tiếng Anh",
+        description:
+          "Kiểm tra điểm Flesch Reading Ease và cấp lớp Flesch–Kincaid cho văn bản tiếng Anh. Tìm câu dài cần sửa và xem điểm thay đổi khi chỉnh sửa.",
+      },
+      "zh-CN": {
+        name: "英文可读性检查器",
+        description:
+          "粘贴英文文本，计算 Flesch 阅读易度和 Flesch–Kincaid 阅读年级。点击长句定位原文，修改后实时查看分数变化。",
+      },
+      "zh-TW": {
+        name: "英文可讀性檢查器",
+        description:
+          "貼上英文文章，計算 Flesch 閱讀易度與 Flesch–Kincaid 年級程度。點選長句即可回到原文，修改後即時查看分數變化。",
+      },
+    },
+    relatedGroups: ["text-analysis"],
+    relatedTools: [
+      "text-statistics",
+      "phrase-frequency-counter",
+      "reading-speed-test",
+    ],
   },
   {
     slug: "reading-plan-calculator",
@@ -184997,6 +185688,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedGroups: ["linguistics-diagrams", "text-diagram-preview"],
+  },
+  {
+    slug: "tabs-to-spaces-converter",
+    category: "text",
+    secondaryCategories: ["developer"],
+    icon: "indent-increase",
+    tags: [
+      "tabs to spaces",
+      "spaces to tabs",
+      "indentation converter",
+      "tab width",
+      "expand tabs",
+      "tab stops",
+      "convert indentation",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل علامات الجدولة إلى مسافات",
+        description:
+          "حوّل علامات الجدولة إلى مسافات أو العكس في الكود والنص العادي. حدّد عرض الجدولة واختر تعديل المسافة البادئة فقط أو السطر بأكمله، ثم انسخ النتيجة أو نزّلها.",
+      },
+      de: {
+        name: "Tabulatoren in Leerzeichen umwandeln",
+        description:
+          "Wandle Tabs in Leerzeichen um oder umgekehrt. Lege die Tabulatorbreite fest, ändere nur Einrückungen oder ganze Zeilen und kopiere oder speichere das Ergebnis.",
+      },
+      en: {
+        name: "Tabs to Spaces Converter",
+        description:
+          "Convert tabs to spaces or spaces to tabs in code and plain text. Choose a tab width, change indentation only or process every line, then copy or download the result.",
+      },
+      es: {
+        name: "Convertir tabulaciones en espacios",
+        description:
+          "Convierte tabulaciones en espacios o al revés en código y texto plano. Elige el ancho de tabulación y cambia solo la sangría o toda la línea. Copia o descarga el resultado.",
+      },
+      fr: {
+        name: "Convertir les tabulations en espaces",
+        description:
+          "Remplacez les tabulations par des espaces ou inversement dans du code ou du texte brut. Réglez la largeur, modifiez l’indentation ou les lignes entières et copiez ou téléchargez le résultat.",
+      },
+      he: {
+        name: "המרת טאבים לרווחים",
+        description:
+          "המירו טאבים לרווחים או להפך בקוד ובטקסט פשוט. הגדירו את רוחב הטאב, בחרו אם לשנות רק את ההזחה או את כל השורה והעתיקו או הורידו את התוצאה.",
+      },
+      hi: {
+        name: "टैब और स्पेस कनवर्टर",
+        description:
+          "कोड और सादे टेक्स्ट में टैब को स्पेस या स्पेस को टैब में बदलें। टैब की चौड़ाई चुनें, सिर्फ़ इंडेंटेशन या पूरी लाइन बदलें और नतीजा कॉपी या डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter Tab ke Spasi",
+        description:
+          "Ubah tab menjadi spasi atau sebaliknya dalam kode dan teks biasa. Atur lebar tab dan ubah hanya indentasi atau seluruh baris, lalu salin atau unduh hasilnya.",
+      },
+      it: {
+        name: "Convertire tabulazioni in spazi",
+        description:
+          "Converti le tabulazioni in spazi o viceversa nel codice e nel testo semplice. Imposta la larghezza e modifica solo i rientri o le righe intere. Copia o scarica il risultato.",
+      },
+      ja: {
+        name: "タブ・スペース変換ツール",
+        description:
+          "コードやプレーンテキストのタブをスペースに、スペースをタブに変換。タブ幅を指定し、行頭のインデントだけ、または行全体を変換してコピーやダウンロードができます。",
+      },
+      ko: {
+        name: "탭과 공백 변환기",
+        description:
+          "코드와 일반 텍스트에서 탭을 공백으로, 공백을 탭으로 변환하세요. 탭 너비를 설정하고 들여쓰기만 또는 줄 전체를 변환한 뒤 결과를 복사하거나 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar Tab kepada Ruang",
+        description:
+          "Tukar tab kepada ruang atau sebaliknya dalam kod dan teks biasa. Tetapkan lebar tab, ubah inden sahaja atau seluruh baris, kemudian salin atau muat turun hasilnya.",
+      },
+      nl: {
+        name: "Tabs naar spaties omzetten",
+        description:
+          "Zet tabs om in spaties of andersom in code en platte tekst. Kies de tabbreedte, wijzig alleen de inspringing of de hele regel en kopieer of download het resultaat.",
+      },
+      no: {
+        name: "Gjør om tabulatorer til mellomrom",
+        description:
+          "Bytt tabulatorer til mellomrom eller omvendt i kode og ren tekst. Velg tabulatorbredde, endre bare innrykk eller hele linjer og kopier eller last ned resultatet.",
+      },
+      pl: {
+        name: "Zamiana tabulatorów na spacje",
+        description:
+          "Zamień tabulatory na spacje lub odwrotnie w kodzie i zwykłym tekście. Ustaw szerokość tabulacji, zmień same wcięcia lub całe wiersze i skopiuj lub pobierz wynik.",
+      },
+      pt: {
+        name: "Converter tabulações em espaços",
+        description:
+          "Converta tabulações em espaços ou vice-versa em código e texto simples. Defina a largura da tabulação e altere só o recuo ou a linha inteira. Copie ou baixe o resultado.",
+      },
+      ru: {
+        name: "Замена табуляции пробелами",
+        description:
+          "Замените табуляцию пробелами или наоборот в коде и обычном тексте. Задайте ширину табуляции, измените только отступы или строки целиком и скопируйте или скачайте результат.",
+      },
+      sv: {
+        name: "Omvandla tabbar till mellanslag",
+        description:
+          "Byt tabbar mot mellanslag eller tvärtom i kod och vanlig text. Välj tabulatorbredd, ändra bara indrag eller hela rader och kopiera eller ladda ner resultatet.",
+      },
+      th: {
+        name: "แปลงแท็บเป็นช่องว่าง",
+        description:
+          "แปลงแท็บเป็นช่องว่างหรือแปลงกลับในโค้ดและข้อความธรรมดา กำหนดความกว้างแท็บ เลือกเปลี่ยนเฉพาะระยะเยื้องหรือทั้งบรรทัด แล้วคัดลอกหรือดาวน์โหลดผลลัพธ์",
+      },
+      tr: {
+        name: "Sekmeleri Boşluğa Dönüştürme",
+        description:
+          "Kodda ve düz metinde sekmeleri boşluklara veya boşlukları sekmelere dönüştürün. Sekme genişliğini seçin, yalnızca girintiyi veya tüm satırı değiştirip sonucu kopyalayın ya da indirin.",
+      },
+      vi: {
+        name: "Chuyển tab thành dấu cách",
+        description:
+          "Đổi tab thành dấu cách hoặc ngược lại trong mã và văn bản thuần túy. Chọn độ rộng tab, chỉ đổi phần thụt lề hoặc cả dòng rồi sao chép hoặc tải kết quả.",
+      },
+      "zh-CN": {
+        name: "制表符与空格转换器",
+        description:
+          "将代码或纯文本中的 Tab 制表符转为空格，也可将空格转回制表符。自定义制表符宽度，选择仅转换行首缩进或处理整行，再复制结果或下载 TXT 文件。",
+      },
+      "zh-TW": {
+        name: "Tab 與空格轉換器",
+        description:
+          "將程式碼或純文字中的定位字元（Tab）轉成空格，也能將空格轉回 Tab。設定 Tab 寬度，選擇僅轉換行首縮排或處理整行，再複製結果或下載 TXT 檔。",
+      },
+    },
+    relatedGroups: ["text-cleanup"],
+    relatedTools: [
+      "remove-extra-spaces",
+      "unicode-invisible-character-checker",
+      "text-diff",
+      "text-wrapper",
+    ],
   },
   {
     slug: "takt-time-calculator",
@@ -266986,6 +267816,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "file-splitter-joiner",
     ],
   },
+  "drill-bit-size-converter": {
+    slug: "drill-bit-size-converter",
+    category: "3d-cad",
+    secondaryCategories: ["science"],
+    icon: "drill",
+    tags: [
+      "drill bit size chart",
+      "drill size converter",
+      "number drills",
+      "letter drills",
+      "fractional inches",
+      "metric drill bits",
+      "drill diameter",
+      "machining",
+    ],
+    locales: {
+      ar: {
+        name: "محول مقاسات لقم الثقب",
+        description:
+          "حوّل مقاسات لقم الثقب بين المليمترات والبوصات العشرية والكسور والأرقام والحروف الأمريكية. قارن أقرب المقاسات وفروق الأقطار.",
+      },
+      de: {
+        name: "Bohrergrößen umrechnen",
+        description:
+          "Bohrergrößen zwischen Millimetern, Dezimalzoll, Brüchen sowie US-Nummern und -Buchstaben umrechnen. Finde die nächsten Größen und vergleiche die Durchmesserunterschiede.",
+      },
+      en: {
+        name: "Drill Bit Size Converter",
+        description:
+          "Convert drill bit sizes between millimeters, decimal inches, fractions, US numbers and letters. Find the closest bits in each set and compare diameter differences.",
+      },
+      es: {
+        name: "Conversor de tamaños de brocas",
+        description:
+          "Convierte tamaños de brocas entre milímetros, pulgadas decimales, fracciones y designaciones estadounidenses por número o letra. Encuentra las medidas más cercanas y compara sus diámetros.",
+      },
+      fr: {
+        name: "Convertisseur de tailles de forets",
+        description:
+          "Convertissez les tailles de forets entre millimètres, pouces décimaux, fractions et désignations américaines par numéro ou lettre. Comparez les diamètres des forets les plus proches.",
+      },
+      he: {
+        name: "ממיר מידות מקדחים",
+        description:
+          "המרת מידות מקדחים בין מילימטרים, אינץ׳ עשרוני, שברים, מספרים ואותיות אמריקאיים. השוואת המידות הקרובות והפרשי הקוטר.",
+      },
+      hi: {
+        name: "ड्रिल बिट आकार परिवर्तक",
+        description:
+          "ड्रिल बिट के आकार को मिलीमीटर, दशमलव इंच, भिन्न और अमेरिकी नंबर व अक्षरों के बीच बदलें। निकटतम आकार और व्यास का अंतर देखें।",
+      },
+      id: {
+        name: "Konverter Ukuran Mata Bor",
+        description:
+          "Konversi ukuran mata bor antara milimeter, inci desimal, pecahan, serta nomor dan huruf AS. Temukan ukuran terdekat dan bandingkan selisih diameternya.",
+      },
+      it: {
+        name: "Convertitore misure punte da trapano",
+        description:
+          "Converti le misure delle punte tra millimetri, pollici decimali, frazioni e designazioni americane a numero o lettera. Trova le misure più vicine e confronta le differenze di diametro.",
+      },
+      ja: {
+        name: "ドリル径変換",
+        description:
+          "ミリ、インチの小数・分数、米国式の番号・文字ドリル径を換算し、各系列で最も近いサイズと直径差を確認できます。",
+      },
+      ko: {
+        name: "드릴 비트 크기 변환기",
+        description:
+          "밀리미터, 소수 및 분수 인치, 미국식 번호와 문자 드릴 크기를 변환하고 각 계열의 가까운 크기와 지름 차이를 비교합니다.",
+      },
+      ms: {
+        name: "Penukar Saiz Mata Gerudi",
+        description:
+          "Tukar saiz mata gerudi antara milimeter, inci perpuluhan, pecahan serta nombor dan huruf AS. Cari saiz terdekat dan bandingkan perbezaan diameter.",
+      },
+      nl: {
+        name: "Boormaten omrekenen",
+        description:
+          "Reken boormaten om tussen millimeters, decimale inches, breuken en Amerikaanse nummers en letters. Vind de dichtstbijzijnde maten en vergelijk de diameterverschillen.",
+      },
+      no: {
+        name: "Omregner for borstørrelser",
+        description:
+          "Regn om borstørrelser mellom millimeter, desimaltommer, brøker og amerikanske nummer og bokstaver. Sammenlign nærmeste størrelser og forskjeller i diameter.",
+      },
+      pl: {
+        name: "Konwerter rozmiarów wierteł",
+        description:
+          "Przeliczaj rozmiary wierteł między milimetrami, calami dziesiętnymi i ułamkowymi oraz amerykańskimi numerami i literami. Porównuj najbliższe rozmiary i różnice średnic.",
+      },
+      pt: {
+        name: "Conversor de tamanhos de brocas",
+        description:
+          "Converta tamanhos de brocas entre milímetros, polegadas decimais, frações e designações americanas por número ou letra. Encontre as medidas mais próximas e compare as diferenças de diâmetro.",
+      },
+      ru: {
+        name: "Конвертер размеров свёрл",
+        description:
+          "Переводите размеры свёрл между миллиметрами, десятичными и дробными дюймами, американскими номерами и буквами. Сравнивайте ближайшие размеры и разницу диаметров.",
+      },
+      sv: {
+        name: "Omvandlare för borrstorlekar",
+        description:
+          "Omvandla borrstorlekar mellan millimeter, decimaltum, bråk samt amerikanska nummer och bokstäver. Hitta närmaste storlek och jämför diameterskillnader.",
+      },
+      th: {
+        name: "ตัวแปลงขนาดดอกสว่าน",
+        description:
+          "แปลงขนาดดอกสว่านระหว่างมิลลิเมตร นิ้วทศนิยม นิ้วเศษส่วน และเบอร์หรือตัวอักษรแบบอเมริกัน พร้อมเปรียบเทียบขนาดที่ใกล้เคียง",
+      },
+      tr: {
+        name: "Matkap Ucu Ölçüsü Dönüştürücü",
+        description:
+          "Matkap ucu ölçülerini milimetre, ondalık inç, kesir, ABD numara ve harf ölçüleri arasında dönüştürün. En yakın ölçüleri ve çap farklarını karşılaştırın.",
+      },
+      vi: {
+        name: "Công cụ đổi kích thước mũi khoan",
+        description:
+          "Chuyển đổi kích thước mũi khoan theo milimét, inch thập phân, phân số và số hoặc chữ cái kiểu Mỹ. Tìm cỡ gần nhất và so sánh chênh lệch đường kính.",
+      },
+      "zh-CN": {
+        name: "钻头尺寸转换器",
+        description:
+          "在毫米、十进制英寸、分数英寸和美制数字、字母钻头规格之间转换，查找各组最接近的钻头并比较直径差。",
+      },
+      "zh-TW": {
+        name: "鑽頭尺寸換算器",
+        description:
+          "換算毫米、十進位英吋、分數英吋與美制數字及字母鑽頭規格，找出各組最接近的鑽頭並比較直徑差。",
+      },
+    },
+    relatedTools: [
+      "tap-drill-size-calculator",
+      "bolt-circle-calculator",
+      "milling-speeds-and-feeds-calculator",
+      "unit-converter",
+    ],
+  },
   "drip-irrigation-calculator": {
     slug: "drip-irrigation-calculator",
     category: "math",
@@ -282588,6 +283557,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["numeric-calculations"],
+  },
+  "free-cash-flow-calculator": {
+    slug: "free-cash-flow-calculator",
+    category: "finance",
+    icon: "banknote",
+    tags: [
+      "free cash flow",
+      "FCF",
+      "operating cash flow",
+      "capital expenditures",
+      "CapEx",
+      "FCF margin",
+      "FCF yield",
+      "cash flow statement",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة التدفق النقدي الحر",
+        description:
+          "احسب التدفق النقدي الحر من التدفق النقدي التشغيلي والنفقات الرأسمالية. أضف الإيرادات أو القيمة السوقية لحساب هامش التدفق النقدي الحر أو عائده.",
+      },
+      de: {
+        name: "Free Cashflow berechnen",
+        description:
+          "Berechne den freien Cashflow (FCF) aus operativem Cashflow und Investitionsausgaben. Ergänze Umsatz oder Marktkapitalisierung für FCF-Marge oder -Rendite.",
+      },
+      en: {
+        name: "Free Cash Flow Calculator",
+        description:
+          "Calculate free cash flow (FCF) from operating cash flow and capital expenditures. Add revenue or market cap to find FCF margin or yield.",
+      },
+      es: {
+        name: "Calculadora de flujo de caja libre",
+        description:
+          "Calcula el flujo de caja libre (FCF) a partir del flujo operativo y la inversión en capital. Añade ingresos o capitalización bursátil para obtener el margen o la rentabilidad del FCF.",
+      },
+      fr: {
+        name: "Calculateur de flux de trésorerie disponible",
+        description:
+          "Calculez le flux de trésorerie disponible (FCF) à partir des flux d’exploitation et des dépenses d’investissement. Ajoutez le chiffre d’affaires ou la capitalisation boursière pour obtenir la marge ou le rendement du FCF.",
+      },
+      he: {
+        name: "מחשבון תזרים מזומנים חופשי",
+        description:
+          "חישוב תזרים מזומנים חופשי מתזרים מפעילות שוטפת והוצאות הוניות. הוסיפו הכנסות או שווי שוק לחישוב שיעור התזרים או תשואתו.",
+      },
+      hi: {
+        name: "मुक्त नकदी प्रवाह कैलकुलेटर",
+        description:
+          "परिचालन नकदी प्रवाह और पूंजीगत व्यय से मुक्त नकदी प्रवाह (FCF) निकालें। FCF मार्जिन या यील्ड के लिए राजस्व या बाजार पूंजीकरण जोड़ें।",
+      },
+      id: {
+        name: "Kalkulator Arus Kas Bebas",
+        description:
+          "Hitung arus kas bebas (FCF) dari arus kas operasi dan belanja modal. Tambahkan pendapatan atau kapitalisasi pasar untuk mencari margin atau imbal hasil FCF.",
+      },
+      it: {
+        name: "Calcolatore del flusso di cassa libero",
+        description:
+          "Calcola il flusso di cassa libero (FCF) dal flusso operativo e dalle spese in conto capitale. Aggiungi ricavi o capitalizzazione di mercato per ottenere margine o rendimento del FCF.",
+      },
+      ja: {
+        name: "フリーキャッシュフロー計算機",
+        description:
+          "営業キャッシュフローと設備投資からフリーキャッシュフロー（FCF）を計算。売上高や時価総額を追加してFCFマージンや利回りも求められます。",
+      },
+      ko: {
+        name: "잉여현금흐름 계산기",
+        description:
+          "영업현금흐름과 자본적 지출로 잉여현금흐름(FCF)을 계산하세요. 매출액이나 시가총액을 추가해 FCF 마진과 수익률도 구할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Aliran Tunai Bebas",
+        description:
+          "Kira aliran tunai bebas (FCF) daripada aliran tunai pengoperasian dan perbelanjaan modal. Tambah hasil atau permodalan pasaran untuk mencari margin atau hasil FCF.",
+      },
+      nl: {
+        name: "Vrije kasstroom berekenen",
+        description:
+          "Bereken vrije kasstroom (FCF) uit operationele kasstroom en investeringsuitgaven. Voeg omzet of beurswaarde toe voor FCF-marge of -rendement.",
+      },
+      no: {
+        name: "Beregn fri kontantstrøm",
+        description:
+          "Beregn fri kontantstrøm (FCF) fra operasjonell kontantstrøm og investeringer. Legg til omsetning eller markedsverdi for FCF-margin eller -avkastning.",
+      },
+      pl: {
+        name: "Kalkulator wolnych przepływów",
+        description:
+          "Oblicz wolne przepływy pieniężne (FCF) z operacyjnych przepływów i nakładów inwestycyjnych. Dodaj przychody lub kapitalizację, aby poznać marżę lub stopę FCF.",
+      },
+      pt: {
+        name: "Calculadora de fluxo de caixa livre",
+        description:
+          "Calcule o fluxo de caixa livre (FCF) a partir do fluxo operacional e das despesas de capital. Adicione receita ou valor de mercado para obter a margem ou o rendimento do FCF.",
+      },
+      ru: {
+        name: "Калькулятор свободного денежного потока",
+        description:
+          "Рассчитайте свободный денежный поток (FCF) по операционному потоку и капитальным затратам. Добавьте выручку или капитализацию для маржи или доходности FCF.",
+      },
+      sv: {
+        name: "Beräkna fritt kassaflöde",
+        description:
+          "Beräkna fritt kassaflöde (FCF) från operativt kassaflöde och investeringar. Lägg till omsättning eller börsvärde för FCF-marginal eller -avkastning.",
+      },
+      th: {
+        name: "เครื่องคำนวณกระแสเงินสดอิสระ",
+        description:
+          "คำนวณกระแสเงินสดอิสระ (FCF) จากกระแสเงินสดดำเนินงานและรายจ่ายลงทุน เพิ่มรายได้หรือมูลค่าตามราคาตลาดเพื่อหาอัตรากำไรหรือผลตอบแทน FCF",
+      },
+      tr: {
+        name: "Serbest Nakit Akışı Hesaplayıcı",
+        description:
+          "Faaliyet nakit akışı ve sermaye harcamalarından serbest nakit akışını (FCF) hesaplayın. FCF marjını veya getirisini bulmak için hasılat ya da piyasa değerini ekleyin.",
+      },
+      vi: {
+        name: "Máy tính dòng tiền tự do",
+        description:
+          "Tính dòng tiền tự do (FCF) từ dòng tiền hoạt động kinh doanh và chi tiêu vốn. Thêm doanh thu hoặc vốn hóa để tính biên FCF hoặc tỷ suất FCF.",
+      },
+      "zh-CN": {
+        name: "自由现金流计算器",
+        description:
+          "根据经营现金流和资本支出计算自由现金流（FCF）。输入营业收入或市值，还可计算自由现金流利润率或收益率。",
+      },
+      "zh-TW": {
+        name: "自由現金流計算機",
+        description:
+          "根據營運現金流和資本支出計算自由現金流（FCF）。輸入營收或市值，還可計算自由現金流利潤率或殖利率。",
+      },
+    },
+    relatedTools: [
+      "pe-ratio-calculator",
+      "dividend-yield-calculator",
+      "cash-conversion-cycle-calculator",
+      "debt-to-equity-ratio-calculator",
+    ],
   },
   "freelance-rate-calculator": {
     slug: "freelance-rate-calculator",
@@ -344094,6 +345201,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["analog-circuits"],
   },
+  "open-channel-flow-calculator": {
+    slug: "open-channel-flow-calculator",
+    category: "science",
+    icon: "droplets",
+    tags: [
+      "open channel flow calculator",
+      "Manning equation",
+      "normal depth",
+      "discharge",
+      "ditch",
+      "trapezoidal channel",
+      "hydraulic radius",
+      "wetted perimeter",
+      "roughness",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تدفق القنوات المفتوحة",
+        description:
+          "استخدم معادلة مانينغ لحساب التصريف أو العمق المنتظم في القنوات المستطيلة وشبه المنحرفة والمثلثة. تحقق من السرعة والمحيط المبتل ونصف القطر الهيدروليكي.",
+      },
+      de: {
+        name: "Abflussrechner für offene Gerinne",
+        description:
+          "Berechne mit der Manning-Gleichung den Abfluss oder die Normalwassertiefe in rechteckigen, trapezförmigen und dreieckigen Gerinnen. Prüfe Geschwindigkeit, benetzten Umfang und hydraulischen Radius.",
+      },
+      en: {
+        name: "Open Channel Flow Calculator",
+        description:
+          "Use Manning’s equation to calculate discharge or normal depth in rectangular, trapezoidal and triangular channels. Check velocity, wetted perimeter and hydraulic radius.",
+      },
+      es: {
+        name: "Calculadora de flujo en canales abiertos",
+        description:
+          "Calcula el caudal o el calado normal en canales rectangulares, trapezoidales y triangulares con la ecuación de Manning. Consulta la velocidad, el perímetro mojado y el radio hidráulico.",
+      },
+      fr: {
+        name: "Calculateur de débit en canal ouvert",
+        description:
+          "Calculez le débit ou la hauteur normale dans des canaux rectangulaires, trapézoïdaux et triangulaires avec la formule de Manning. Consultez la vitesse, le périmètre mouillé et le rayon hydraulique.",
+      },
+      he: {
+        name: "מחשבון זרימה בתעלה פתוחה",
+        description:
+          "חשבו את הספיקה או את העומק הנורמלי בתעלות מלבניות, טרפזיות ומשולשות בעזרת נוסחת מאנינג. בדקו את המהירות, ההיקף הרטוב והרדיוס ההידראולי.",
+      },
+      hi: {
+        name: "खुली नहर प्रवाह कैलकुलेटर",
+        description:
+          "मैनिंग समीकरण से आयताकार, समलंबाकार और त्रिकोणीय नहरों का प्रवाह या सामान्य गहराई निकालें। वेग, भीगा परिमाप और हाइड्रोलिक त्रिज्या देखें।",
+      },
+      id: {
+        name: "Kalkulator Aliran Saluran Terbuka",
+        description:
+          "Gunakan persamaan Manning untuk menghitung debit atau kedalaman normal pada saluran persegi panjang, trapesium, dan segitiga. Periksa kecepatan, keliling basah, dan jari-jari hidraulis.",
+      },
+      it: {
+        name: "Calcolatore di portata nei canali aperti",
+        description:
+          "Calcola la portata o il tirante normale in canali rettangolari, trapezoidali e triangolari con la formula di Manning. Controlla velocità, perimetro bagnato e raggio idraulico.",
+      },
+      ja: {
+        name: "開水路流量計算機",
+        description:
+          "マニング式を使って、矩形、台形、三角形水路の流量または等流水深を計算します。流速、潤辺、径深も確認できます。",
+      },
+      ko: {
+        name: "개수로 유량 계산기",
+        description:
+          "매닝 공식을 사용해 직사각형, 사다리꼴, 삼각형 수로의 유량 또는 등류 수심을 계산합니다. 유속, 윤변, 동수반경도 확인합니다.",
+      },
+      ms: {
+        name: "Kalkulator Aliran Saluran Terbuka",
+        description:
+          "Gunakan persamaan Manning untuk mengira kadar aliran atau kedalaman normal dalam saluran segi empat tepat, trapezium dan segi tiga. Semak halaju, perimeter basah dan jejari hidraulik.",
+      },
+      nl: {
+        name: "Rekentool voor stroming in open kanalen",
+        description:
+          "Bereken met de formule van Manning het debiet of de normale waterdiepte in rechthoekige, trapeziumvormige en driehoekige kanalen. Bekijk de snelheid, natte omtrek en hydraulische straal.",
+      },
+      no: {
+        name: "Beregning av strømning i åpne kanaler",
+        description:
+          "Beregn vannføring eller normaldybde i rektangulære, trapesformede og trekantede kanaler med Mannings formel. Se hastighet, våt omkrets og hydraulisk radius.",
+      },
+      pl: {
+        name: "Kalkulator przepływu w korycie otwartym",
+        description:
+          "Oblicz natężenie przepływu lub głębokość normalną w korycie prostokątnym, trapezowym albo trójkątnym ze wzoru Manninga. Sprawdź prędkość, obwód zwilżony i promień hydrauliczny.",
+      },
+      pt: {
+        name: "Calculadora de escoamento em canais abertos",
+        description:
+          "Calcule a vazão ou a profundidade normal em canais retangulares, trapezoidais e triangulares com a equação de Manning. Confira a velocidade, o perímetro molhado e o raio hidráulico.",
+      },
+      ru: {
+        name: "Калькулятор потока в открытом русле",
+        description:
+          "Рассчитайте расход или нормальную глубину по формуле Маннинга для прямоугольного, трапецеидального или треугольного русла. Проверьте скорость, смоченный периметр и гидравлический радиус.",
+      },
+      sv: {
+        name: "Beräkning av flöde i öppna kanaler",
+        description:
+          "Beräkna flöde eller normaldjup i rektangulära, trapetsformade och triangulära kanaler med Mannings formel. Se hastighet, våt perimeter och hydraulisk radie.",
+      },
+      th: {
+        name: "เครื่องคำนวณการไหลในทางน้ำเปิด",
+        description:
+          "ใช้สมการแมนนิงคำนวณอัตราการไหลหรือความลึกปกติในทางน้ำหน้าตัดสี่เหลี่ยมคางหมู สี่เหลี่ยมผืนผ้า และสามเหลี่ยม พร้อมดูความเร็ว เส้นรอบเปียก และรัศมีชลศาสตร์",
+      },
+      tr: {
+        name: "Açık Kanal Akışı Hesaplayıcı",
+        description:
+          "Manning denklemiyle dikdörtgen, yamuk ve üçgen kanallarda debiyi veya normal derinliği hesaplayın. Hızı, ıslak çevreyi ve hidrolik yarıçapı kontrol edin.",
+      },
+      vi: {
+        name: "Máy tính dòng chảy kênh hở",
+        description:
+          "Dùng phương trình Manning để tính lưu lượng hoặc độ sâu dòng đều trong kênh hình chữ nhật, hình thang và hình tam giác. Xem vận tốc, chu vi ướt và bán kính thủy lực.",
+      },
+      "zh-CN": {
+        name: "明渠流量计算器",
+        description:
+          "使用曼宁公式计算矩形、梯形和三角形渠道的流量或正常水深，并查看流速、湿周和水力半径。",
+      },
+      "zh-TW": {
+        name: "明渠流量計算器",
+        description:
+          "使用曼寧公式計算矩形、梯形和三角形渠道的流量或正常水深，並查看流速、濕周和水力半徑。",
+      },
+    },
+    relatedTools: [
+      "slope-calculator",
+      "pipe-flow-rate-calculator",
+      "unit-converter",
+    ],
+  },
   "openapi-diff": {
     slug: "openapi-diff",
     category: "developer",
@@ -364128,6 +365373,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "time-adder",
     ],
   },
+  "pto-maximizer": {
+    slug: "pto-maximizer",
+    category: "time",
+    icon: "calendar-days",
+    tags: [
+      "PTO maximizer",
+      "vacation day optimizer",
+      "annual leave planner",
+      "maximize annual leave",
+      "longest break",
+      "long weekend",
+      "bridge days",
+      "holidays",
+    ],
+    locales: {
+      ar: {
+        name: "مخطط الإجازة السنوية",
+        description:
+          "اعرف متى تطلب إجازة لتحصل على أطول عطلة متصلة برصيدك المتاح. حدّد أيام العمل وسجّل العطلات والمناوبات الإضافية ثم انسخ التواريخ التي تحتاجها لطلب الإجازة.",
+      },
+      de: {
+        name: "Brückentage und Urlaub optimal planen",
+        description:
+          "Finde die längste Auszeit mit deinen Urlaubstagen. Lege Arbeitstage fest, markiere Feiertage oder Zusatzschichten und kopiere die Daten für den Urlaubsantrag.",
+      },
+      en: {
+        name: "PTO Maximizer",
+        description:
+          "Find the longest break you can take with your vacation days. Set your workweek, mark holidays or extra shifts and copy the exact dates to request off.",
+      },
+      es: {
+        name: "Planificador de vacaciones y puentes",
+        description:
+          "Encuentra el descanso más largo con tus días de vacaciones. Define tu semana laboral, marca festivos o turnos extra y copia las fechas que debes pedir.",
+      },
+      fr: {
+        name: "Optimiser ses congés et faire le pont",
+        description:
+          "Trouvez la plus longue pause possible avec vos congés. Indiquez vos jours de travail, marquez les jours fériés et les services en plus et copiez les dates à poser.",
+      },
+      he: {
+        name: "מחשבון לתכנון חופשה רצופה",
+        description:
+          "מצאו מתי לקחת ימי חופשה כדי ליהנות מהחופשה הרצופה הארוכה ביותר. בחרו ימי עבודה, סמנו חגים ומשמרות נוספות והעתיקו את התאריכים לבקשת החופשה.",
+      },
+      hi: {
+        name: "लंबी छुट्टी का प्लानर",
+        description:
+          "बची हुई छुट्टियों से पता करें कि आप लगातार कितने दिन की छुट्टी ले सकते हैं। काम के दिन चुनें, त्योहारों की छुट्टियाँ या अतिरिक्त शिफ़्ट दर्ज करें और जिन तारीखों की छुट्टी लेनी है उन्हें कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Cuti untuk Libur Panjang",
+        description:
+          "Cari libur terpanjang dengan jatah cuti Anda. Atur hari kerja, tandai hari libur atau sif tambahan, lalu salin tanggal yang perlu diajukan untuk cuti.",
+      },
+      it: {
+        name: "Pianificatore di ferie e ponti",
+        description:
+          "Trova il periodo di riposo più lungo con le ferie disponibili. Imposta i giorni lavorativi, segna festività e turni extra e copia le date da richiedere.",
+      },
+      ja: {
+        name: "有給休暇で連休を作る計算ツール",
+        description:
+          "有休を使って最も長く休める期間を検索。普段の出勤曜日を選び、祝日や臨時出勤日をカレンダーに反映して、有休を申請する日付をコピーできます。",
+      },
+      ko: {
+        name: "연차로 최장 연휴 찾기",
+        description:
+          "남은 연차로 가장 길게 쉴 수 있는 기간을 계산하세요. 평소 근무 요일을 고르고 달력에 공휴일과 추가 근무일을 표시한 뒤 연차를 신청할 날짜를 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Cuti Panjang",
+        description:
+          "Cari tempoh rehat paling panjang dengan baki cuti tahunan anda. Tetapkan hari bekerja, tandakan cuti umum atau syif tambahan dan salin tarikh cuti yang perlu dipohon.",
+      },
+      nl: {
+        name: "Vakantiedagen slim plannen",
+        description:
+          "Ontdek hoe lang je achter elkaar vrij kunt zijn. Stel je werkweek in, markeer feestdagen en extra diensten en kopieer de dagen die je vrij moet vragen.",
+      },
+      no: {
+        name: "Planlegg ferie og inneklemte dager",
+        description:
+          "Finn den lengste sammenhengende friperioden med feriedagene dine. Velg arbeidsdager, marker helligdager og ekstravakter og kopier datoene du må søke fri for.",
+      },
+      pl: {
+        name: "Planer urlopu i długich weekendów",
+        description:
+          "Sprawdź, kiedy wziąć urlop, by mieć jak najwięcej dni wolnych z rzędu. Ustaw dni pracy, zaznacz święta i dodatkowe zmiany, a następnie skopiuj daty do wniosku urlopowego.",
+      },
+      pt: {
+        name: "Planejador de férias e feriados prolongados",
+        description:
+          "Encontre a folga mais longa com seus dias de férias. Defina a semana de trabalho, marque feriados e turnos extras e copie as datas que precisa solicitar.",
+      },
+      ru: {
+        name: "Планировщик отпуска и длинных выходных",
+        description:
+          "Узнайте, когда взять отпуск, чтобы отдыхать как можно дольше подряд. Выберите рабочие дни, отметьте праздники и дополнительные смены и скопируйте даты для заявления.",
+      },
+      sv: {
+        name: "Planera semester och klämdagar",
+        description:
+          "Hitta den längsta sammanhängande ledigheten med dina semesterdagar. Välj arbetsdagar, markera röda dagar och extrapass och kopiera datumen att söka ledigt för.",
+      },
+      th: {
+        name: "เครื่องมือวางแผนลาหยุดยาว",
+        description:
+          "หาช่วงหยุดติดต่อกันนานที่สุดด้วยวันลาที่มี กำหนดวันทำงานประจำ ระบุวันหยุดหรือกะพิเศษ แล้วคัดลอกวันที่ต้องยื่นลา",
+      },
+      tr: {
+        name: "Yıllık izin planlayıcı",
+        description:
+          "Yıllık izninizle kesintisiz en uzun tatili ne zaman yapabileceğinizi bulun. Çalışma günlerini seçin, resmî tatilleri ve ek vardiyaları işaretleyip izin alacağınız tarihleri kopyalayın.",
+      },
+      vi: {
+        name: "Tính lịch nghỉ phép dài nhất",
+        description:
+          "Tìm kỳ nghỉ liên tục dài nhất với số ngày phép hiện có. Chọn ngày làm việc trong tuần, đánh dấu ngày nghỉ lễ hoặc ca làm thêm rồi sao chép các ngày cần xin nghỉ.",
+      },
+      "zh-CN": {
+        name: "年假拼假计算器",
+        description:
+          "用手头的年假拼出一次最长连休。设置每周工作日，在日历上标记放假和补班日期，一键复制需要请假的具体日期。",
+      },
+      "zh-TW": {
+        name: "特休連假計算機",
+        description:
+          "算出手上的特休最多能連休幾天。設定每週上班日，在行事曆標記放假與補班日期，複製需要請假的日期清單。",
+      },
+    },
+    relatedGroups: ["date-calculations"],
+    relatedTools: [
+      "pto-accrual-calculator",
+      "business-days-calculator",
+      "printable-yearly-calendar",
+      "rotating-shift-schedule-generator",
+    ],
+  },
   "px-rem-em-converter": {
     slug: "px-rem-em-converter",
     category: "web",
@@ -369231,6 +370615,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["input-device-tests"],
     relatedTools: ["mouse-tester", "keyboard-tester", "refresh-rate-test"],
+  },
+  "readability-checker": {
+    slug: "readability-checker",
+    category: "text",
+    icon: "book-open",
+    tags: [
+      "readability checker",
+      "Flesch reading ease",
+      "Flesch-Kincaid grade level",
+      "reading level",
+      "syllable count",
+      "English text",
+      "long sentences",
+    ],
+    locales: {
+      ar: {
+        name: "مدقق قابلية قراءة النص الإنجليزي",
+        description:
+          "تحقق من سهولة القراءة وفق فليش والمستوى الدراسي وفق فليش–كينكيد للنص الإنجليزي. اعثر على الجمل الطويلة للمراجعة ولاحظ أثر التعديلات في الدرجات.",
+      },
+      de: {
+        name: "Prüfung der Lesbarkeit englischer Texte",
+        description:
+          "Prüfen Sie Flesch Reading Ease und Flesch–Kincaid Grade Level für englische Texte. Finden Sie lange Sätze und sehen Sie, wie Änderungen die Werte beeinflussen.",
+      },
+      en: {
+        name: "English Readability Checker",
+        description:
+          "Check Flesch Reading Ease and Flesch–Kincaid Grade Level for English text. Find long sentences to revise and see how edits change your scores.",
+      },
+      es: {
+        name: "Comprobador de legibilidad en inglés",
+        description:
+          "Comprueba Flesch Reading Ease y Flesch–Kincaid Grade Level para textos en inglés. Encuentra frases largas y observa cómo los cambios afectan a las puntuaciones.",
+      },
+      fr: {
+        name: "Vérificateur de lisibilité en anglais",
+        description:
+          "Vérifiez les scores Flesch Reading Ease et Flesch–Kincaid Grade Level de vos textes anglais. Repérez les phrases longues et mesurez l’effet de vos modifications.",
+      },
+      he: {
+        name: "בודק קריאות באנגלית",
+        description:
+          "בדיקת קלות הקריאה לפי פלש ורמת הכיתה לפי פלש–קינקייד לטקסט באנגלית. איתור משפטים ארוכים לעריכה ובדיקת השפעת השינויים על הציונים.",
+      },
+      hi: {
+        name: "अंग्रेज़ी पठनीयता जाँचक",
+        description:
+          "अंग्रेज़ी पाठ के लिए Flesch Reading Ease और Flesch–Kincaid Grade Level जाँचें। सुधार के लिए लंबे वाक्य खोजें और अंकों पर बदलावों का असर देखें।",
+      },
+      id: {
+        name: "Pemeriksa Keterbacaan Bahasa Inggris",
+        description:
+          "Periksa Flesch Reading Ease dan tingkat kelas Flesch–Kincaid untuk teks bahasa Inggris. Temukan kalimat panjang untuk direvisi dan lihat perubahan skor setelah diedit.",
+      },
+      it: {
+        name: "Verifica della leggibilità in inglese",
+        description:
+          "Controlla Flesch Reading Ease e Flesch–Kincaid Grade Level per testi inglesi. Trova le frasi lunghe e osserva come le modifiche cambiano i punteggi.",
+      },
+      ja: {
+        name: "英語の読みやすさチェッカー",
+        description:
+          "英語の文章の Flesch Reading Ease と Flesch–Kincaid Grade Level を確認します。長い文を見直し、編集によるスコアの変化を確認できます。",
+      },
+      ko: {
+        name: "영어 가독성 검사기",
+        description:
+          "영어 텍스트의 Flesch 읽기 용이성과 Flesch–Kincaid 학년 수준을 확인하세요. 고칠 긴 문장을 찾고 수정에 따른 점수 변화를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Penyemak Kebolehbacaan Bahasa Inggeris",
+        description:
+          "Semak Flesch Reading Ease dan tahap gred Flesch–Kincaid bagi teks bahasa Inggeris. Cari ayat panjang untuk disemak dan lihat perubahan skor selepas suntingan.",
+      },
+      nl: {
+        name: "Leesbaarheid van Engelse tekst controleren",
+        description:
+          "Controleer Flesch Reading Ease en Flesch–Kincaid Grade Level voor Engelse tekst. Zoek lange zinnen en zie hoe wijzigingen de scores beïnvloeden.",
+      },
+      no: {
+        name: "Lesbarhetssjekk for engelsk",
+        description:
+          "Sjekk Flesch Reading Ease og Flesch–Kincaid Grade Level for engelsk tekst. Finn lange setninger og se hvordan endringer påvirker resultatene.",
+      },
+      pl: {
+        name: "Analizator czytelności tekstu angielskiego",
+        description:
+          "Sprawdź wskaźnik Flesch Reading Ease i poziom klasy Flesch–Kincaid dla tekstu angielskiego. Znajdź długie zdania do poprawy i zobacz wpływ zmian na wyniki.",
+      },
+      pt: {
+        name: "Verificador de legibilidade em inglês",
+        description:
+          "Verifique Flesch Reading Ease e Flesch–Kincaid Grade Level em textos em inglês. Encontre frases longas e veja como as alterações afetam as pontuações.",
+      },
+      ru: {
+        name: "Проверка читаемости английского текста",
+        description:
+          "Проверьте лёгкость чтения по Флешу и уровень класса по Флешу–Кинкейду для английского текста. Найдите длинные предложения для правки и оцените влияние изменений.",
+      },
+      sv: {
+        name: "Läsbarhetskontroll för engelska",
+        description:
+          "Kontrollera Flesch Reading Ease och Flesch–Kincaid Grade Level för engelsk text. Hitta långa meningar och se hur ändringar påverkar resultaten.",
+      },
+      th: {
+        name: "เครื่องมือตรวจสอบความอ่านง่ายภาษาอังกฤษ",
+        description:
+          "ตรวจสอบคะแนน Flesch Reading Ease และระดับชั้น Flesch–Kincaid สำหรับข้อความภาษาอังกฤษ ค้นหาประโยคยาวเพื่อแก้ไขและดูคะแนนที่เปลี่ยนไป",
+      },
+      tr: {
+        name: "İngilizce Okunabilirlik Denetleyicisi",
+        description:
+          "İngilizce metnin Flesch Okuma Kolaylığı ve Flesch–Kincaid sınıf düzeyini kontrol edin. Düzenlenecek uzun cümleleri bulun ve değişikliklerin puanları nasıl etkilediğini görün.",
+      },
+      vi: {
+        name: "Công cụ kiểm tra khả năng đọc hiểu tiếng Anh",
+        description:
+          "Kiểm tra điểm Flesch Reading Ease và cấp lớp Flesch–Kincaid cho văn bản tiếng Anh. Tìm câu dài cần sửa và xem điểm thay đổi khi chỉnh sửa.",
+      },
+      "zh-CN": {
+        name: "英文可读性检查器",
+        description:
+          "粘贴英文文本，计算 Flesch 阅读易度和 Flesch–Kincaid 阅读年级。点击长句定位原文，修改后实时查看分数变化。",
+      },
+      "zh-TW": {
+        name: "英文可讀性檢查器",
+        description:
+          "貼上英文文章，計算 Flesch 閱讀易度與 Flesch–Kincaid 年級程度。點選長句即可回到原文，修改後即時查看分數變化。",
+      },
+    },
+    relatedGroups: ["text-analysis"],
+    relatedTools: [
+      "text-statistics",
+      "phrase-frequency-counter",
+      "reading-speed-test",
+    ],
   },
   "reading-plan-calculator": {
     slug: "reading-plan-calculator",
@@ -396558,6 +398079,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["linguistics-diagrams", "text-diagram-preview"],
+  },
+  "tabs-to-spaces-converter": {
+    slug: "tabs-to-spaces-converter",
+    category: "text",
+    secondaryCategories: ["developer"],
+    icon: "indent-increase",
+    tags: [
+      "tabs to spaces",
+      "spaces to tabs",
+      "indentation converter",
+      "tab width",
+      "expand tabs",
+      "tab stops",
+      "convert indentation",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل علامات الجدولة إلى مسافات",
+        description:
+          "حوّل علامات الجدولة إلى مسافات أو العكس في الكود والنص العادي. حدّد عرض الجدولة واختر تعديل المسافة البادئة فقط أو السطر بأكمله، ثم انسخ النتيجة أو نزّلها.",
+      },
+      de: {
+        name: "Tabulatoren in Leerzeichen umwandeln",
+        description:
+          "Wandle Tabs in Leerzeichen um oder umgekehrt. Lege die Tabulatorbreite fest, ändere nur Einrückungen oder ganze Zeilen und kopiere oder speichere das Ergebnis.",
+      },
+      en: {
+        name: "Tabs to Spaces Converter",
+        description:
+          "Convert tabs to spaces or spaces to tabs in code and plain text. Choose a tab width, change indentation only or process every line, then copy or download the result.",
+      },
+      es: {
+        name: "Convertir tabulaciones en espacios",
+        description:
+          "Convierte tabulaciones en espacios o al revés en código y texto plano. Elige el ancho de tabulación y cambia solo la sangría o toda la línea. Copia o descarga el resultado.",
+      },
+      fr: {
+        name: "Convertir les tabulations en espaces",
+        description:
+          "Remplacez les tabulations par des espaces ou inversement dans du code ou du texte brut. Réglez la largeur, modifiez l’indentation ou les lignes entières et copiez ou téléchargez le résultat.",
+      },
+      he: {
+        name: "המרת טאבים לרווחים",
+        description:
+          "המירו טאבים לרווחים או להפך בקוד ובטקסט פשוט. הגדירו את רוחב הטאב, בחרו אם לשנות רק את ההזחה או את כל השורה והעתיקו או הורידו את התוצאה.",
+      },
+      hi: {
+        name: "टैब और स्पेस कनवर्टर",
+        description:
+          "कोड और सादे टेक्स्ट में टैब को स्पेस या स्पेस को टैब में बदलें। टैब की चौड़ाई चुनें, सिर्फ़ इंडेंटेशन या पूरी लाइन बदलें और नतीजा कॉपी या डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter Tab ke Spasi",
+        description:
+          "Ubah tab menjadi spasi atau sebaliknya dalam kode dan teks biasa. Atur lebar tab dan ubah hanya indentasi atau seluruh baris, lalu salin atau unduh hasilnya.",
+      },
+      it: {
+        name: "Convertire tabulazioni in spazi",
+        description:
+          "Converti le tabulazioni in spazi o viceversa nel codice e nel testo semplice. Imposta la larghezza e modifica solo i rientri o le righe intere. Copia o scarica il risultato.",
+      },
+      ja: {
+        name: "タブ・スペース変換ツール",
+        description:
+          "コードやプレーンテキストのタブをスペースに、スペースをタブに変換。タブ幅を指定し、行頭のインデントだけ、または行全体を変換してコピーやダウンロードができます。",
+      },
+      ko: {
+        name: "탭과 공백 변환기",
+        description:
+          "코드와 일반 텍스트에서 탭을 공백으로, 공백을 탭으로 변환하세요. 탭 너비를 설정하고 들여쓰기만 또는 줄 전체를 변환한 뒤 결과를 복사하거나 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar Tab kepada Ruang",
+        description:
+          "Tukar tab kepada ruang atau sebaliknya dalam kod dan teks biasa. Tetapkan lebar tab, ubah inden sahaja atau seluruh baris, kemudian salin atau muat turun hasilnya.",
+      },
+      nl: {
+        name: "Tabs naar spaties omzetten",
+        description:
+          "Zet tabs om in spaties of andersom in code en platte tekst. Kies de tabbreedte, wijzig alleen de inspringing of de hele regel en kopieer of download het resultaat.",
+      },
+      no: {
+        name: "Gjør om tabulatorer til mellomrom",
+        description:
+          "Bytt tabulatorer til mellomrom eller omvendt i kode og ren tekst. Velg tabulatorbredde, endre bare innrykk eller hele linjer og kopier eller last ned resultatet.",
+      },
+      pl: {
+        name: "Zamiana tabulatorów na spacje",
+        description:
+          "Zamień tabulatory na spacje lub odwrotnie w kodzie i zwykłym tekście. Ustaw szerokość tabulacji, zmień same wcięcia lub całe wiersze i skopiuj lub pobierz wynik.",
+      },
+      pt: {
+        name: "Converter tabulações em espaços",
+        description:
+          "Converta tabulações em espaços ou vice-versa em código e texto simples. Defina a largura da tabulação e altere só o recuo ou a linha inteira. Copie ou baixe o resultado.",
+      },
+      ru: {
+        name: "Замена табуляции пробелами",
+        description:
+          "Замените табуляцию пробелами или наоборот в коде и обычном тексте. Задайте ширину табуляции, измените только отступы или строки целиком и скопируйте или скачайте результат.",
+      },
+      sv: {
+        name: "Omvandla tabbar till mellanslag",
+        description:
+          "Byt tabbar mot mellanslag eller tvärtom i kod och vanlig text. Välj tabulatorbredd, ändra bara indrag eller hela rader och kopiera eller ladda ner resultatet.",
+      },
+      th: {
+        name: "แปลงแท็บเป็นช่องว่าง",
+        description:
+          "แปลงแท็บเป็นช่องว่างหรือแปลงกลับในโค้ดและข้อความธรรมดา กำหนดความกว้างแท็บ เลือกเปลี่ยนเฉพาะระยะเยื้องหรือทั้งบรรทัด แล้วคัดลอกหรือดาวน์โหลดผลลัพธ์",
+      },
+      tr: {
+        name: "Sekmeleri Boşluğa Dönüştürme",
+        description:
+          "Kodda ve düz metinde sekmeleri boşluklara veya boşlukları sekmelere dönüştürün. Sekme genişliğini seçin, yalnızca girintiyi veya tüm satırı değiştirip sonucu kopyalayın ya da indirin.",
+      },
+      vi: {
+        name: "Chuyển tab thành dấu cách",
+        description:
+          "Đổi tab thành dấu cách hoặc ngược lại trong mã và văn bản thuần túy. Chọn độ rộng tab, chỉ đổi phần thụt lề hoặc cả dòng rồi sao chép hoặc tải kết quả.",
+      },
+      "zh-CN": {
+        name: "制表符与空格转换器",
+        description:
+          "将代码或纯文本中的 Tab 制表符转为空格，也可将空格转回制表符。自定义制表符宽度，选择仅转换行首缩进或处理整行，再复制结果或下载 TXT 文件。",
+      },
+      "zh-TW": {
+        name: "Tab 與空格轉換器",
+        description:
+          "將程式碼或純文字中的定位字元（Tab）轉成空格，也能將空格轉回 Tab。設定 Tab 寬度，選擇僅轉換行首縮排或處理整行，再複製結果或下載 TXT 檔。",
+      },
+    },
+    relatedGroups: ["text-cleanup"],
+    relatedTools: [
+      "remove-extra-spaces",
+      "unicode-invisible-character-checker",
+      "text-diff",
+      "text-wrapper",
+    ],
   },
   "takt-time-calculator": {
     slug: "takt-time-calculator",

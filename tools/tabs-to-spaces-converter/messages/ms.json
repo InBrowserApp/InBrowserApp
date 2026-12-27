@@ -1,0 +1,21 @@
+{
+  "source": "Teks asal",
+  "paste": "Tampal kod atau teks biasa",
+  "result": "Teks selepas penukaran",
+  "preview": "Hasil akan dipaparkan di sini",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "direction": "Penukaran",
+  "expand": "Tab kepada ruang",
+  "compress": "Ruang kepada tab",
+  "width": "Lebar tab",
+  "leading": "Inden sahaja",
+  "unchanged": "Tiada perubahan dengan tetapan ini.",
+  "removed": "Tab digantikan: {count}",
+  "added": "Tab ditambah: {count}",
+  "copy": "Salin",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "download": "Muat turun TXT",
+  "limit": "Gunakan maksimum 100,000 unit kod UTF-16. Sesetengah emoji menggunakan dua unit."
+}

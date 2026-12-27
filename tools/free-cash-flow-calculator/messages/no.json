@@ -1,0 +1,20 @@
+{
+  "inputs": "Regnskapstall",
+  "hint": "Bruk samme valuta og skala gjennomgående.",
+  "operating": "Kontantstrøm fra driften",
+  "capex": "Investeringsutgifter (CapEx)",
+  "spending": "Skriv utgiften som 30, -30 eller (30). I alle tre tilfeller trekkes 30 fra.",
+  "revenue": "Omsetning (valgfritt)",
+  "market": "Markedsverdi (valgfritt)",
+  "invalid": "Skriv inn opptil 15 sifre uten tusenskilletegn.",
+  "positive": "Skriv inn et positivt beløp eller la feltet stå tomt.",
+  "results": "Fri kontantstrøm",
+  "margin": "FCF-margin",
+  "yield": "FCF-avkastning",
+  "empty": "Skriv inn kontantstrøm fra driften og investeringsutgifter.",
+  "clear": "Tøm",
+  "example": "Last inn eksempel",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

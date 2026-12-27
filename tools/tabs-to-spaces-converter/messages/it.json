@@ -1,0 +1,21 @@
+{
+  "source": "Testo originale",
+  "paste": "Incolla codice o testo semplice",
+  "result": "Testo convertito",
+  "preview": "Il risultato apparirà qui",
+  "example": "Prova un esempio",
+  "clear": "Cancella",
+  "direction": "Conversione",
+  "expand": "Da tabulazioni a spazi",
+  "compress": "Da spazi a tabulazioni",
+  "width": "Larghezza tabulazione",
+  "leading": "Solo rientri",
+  "unchanged": "Nessuna modifica con queste impostazioni.",
+  "removed": "Tabulazioni sostituite: {count}",
+  "added": "Tabulazioni aggiunte: {count}",
+  "copy": "Copia",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita",
+  "download": "Scarica TXT",
+  "limit": "Usa al massimo 100.000 unità di codice UTF-16. Alcune emoji occupano due unità."
+}

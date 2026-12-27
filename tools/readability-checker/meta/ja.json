@@ -1,0 +1,4 @@
+{
+  "name": "英語の読みやすさチェッカー",
+  "description": "英語の文章の Flesch Reading Ease と Flesch–Kincaid Grade Level を確認します。長い文を見直し、編集によるスコアの変化を確認できます。"
+}

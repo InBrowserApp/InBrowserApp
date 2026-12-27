@@ -2053,6 +2053,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "download-time-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Boormaten omrekenen",
+    slug: "drill-bit-size-converter",
+  },
+  {
     category: "math",
     name: "Druppelirrigatie berekenen",
     slug: "drip-irrigation-calculator",
@@ -2631,6 +2636,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Breukencalculator",
     slug: "fraction-calculator",
+  },
+  {
+    category: "finance",
+    name: "Vrije kasstroom berekenen",
+    slug: "free-cash-flow-calculator",
   },
   {
     category: "finance",
@@ -4928,6 +4938,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "op-amp-gain-calculator",
   },
   {
+    category: "science",
+    name: "Rekentool voor stroming in open kanalen",
+    slug: "open-channel-flow-calculator",
+  },
+  {
     category: "developer",
     name: "OpenAPI-vergelijker",
     slug: "openapi-diff",
@@ -5668,6 +5683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pto-accrual-calculator",
   },
   {
+    category: "time",
+    name: "Vakantiedagen slim plannen",
+    slug: "pto-maximizer",
+  },
+  {
     category: "web",
     name: "Converter voor PX, REM en EM",
     slug: "px-rem-em-converter",
@@ -5856,6 +5876,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "games",
     name: "Reactietijdtest",
     slug: "reaction-time-test",
+  },
+  {
+    category: "text",
+    name: "Leesbaarheid van Engelse tekst controleren",
+    slug: "readability-checker",
   },
   {
     category: "time",
@@ -6866,6 +6891,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "Generator voor syntactische bomen",
     slug: "syntax-tree-generator",
+  },
+  {
+    category: "text",
+    name: "Tabs naar spaties omzetten",
+    slug: "tabs-to-spaces-converter",
   },
   {
     category: "math",

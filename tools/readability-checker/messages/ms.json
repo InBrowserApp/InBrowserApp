@@ -1,0 +1,23 @@
+{
+  "input": "Teks bahasa Inggeris",
+  "placeholder": "Tampal perenggan atau muatkan contoh…",
+  "example": "Muatkan contoh",
+  "clear": "Kosongkan",
+  "results": "Skor kebolehbacaan",
+  "empty": "Tambahkan prosa bahasa Inggeris untuk menganggarkan tahap bacaan.",
+  "invalid": "Masukkan ayat bahasa Inggeris dengan perkataan yang ditulis dalam abjad Latin.",
+  "limit": "Gunakan tidak lebih daripada 50,000 aksara. Seluruh teks anda telah dikekalkan.",
+  "unsupported": "Gunakan pelayar yang menyokong Intl.Segmenter untuk mengenal pasti ayat.",
+  "ease": "Flesch Reading Ease",
+  "grade": "Tahap gred Flesch–Kincaid",
+  "guide": "Semakin tinggi skor kemudahan, semakin mudah dibaca. Gred 8 menunjukkan tahap bacaan gred lapan di AS.",
+  "short": "Petikan pendek boleh menghasilkan skor yang tidak stabil. Cuba sekurang-kurangnya 100 perkataan.",
+  "words": "Perkataan",
+  "sentences": "Ayat",
+  "syllables": "Anggaran suku kata",
+  "review": "Ayat panjang",
+  "jump": "Pilih ayat untuk menyerlahkannya dalam penyunting. Sehingga tiga ayat terpanjang yang melebihi 20 perkataan dipaparkan.",
+  "copy": "Salin skor",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

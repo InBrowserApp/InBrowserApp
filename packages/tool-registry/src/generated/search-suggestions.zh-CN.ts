@@ -2053,6 +2053,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "download-time-calculator",
   },
   {
+    category: "3d-cad",
+    name: "钻头尺寸转换器",
+    slug: "drill-bit-size-converter",
+  },
+  {
     category: "math",
     name: "滴灌计算器",
     slug: "drip-irrigation-calculator",
@@ -2631,6 +2636,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "分数计算器",
     slug: "fraction-calculator",
+  },
+  {
+    category: "finance",
+    name: "自由现金流计算器",
+    slug: "free-cash-flow-calculator",
   },
   {
     category: "finance",
@@ -4928,6 +4938,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "op-amp-gain-calculator",
   },
   {
+    category: "science",
+    name: "明渠流量计算器",
+    slug: "open-channel-flow-calculator",
+  },
+  {
     category: "developer",
     name: "OpenAPI 变更对比",
     slug: "openapi-diff",
@@ -5668,6 +5683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pto-accrual-calculator",
   },
   {
+    category: "time",
+    name: "年假拼假计算器",
+    slug: "pto-maximizer",
+  },
+  {
     category: "web",
     name: "px、rem、em 单位转换器",
     slug: "px-rem-em-converter",
@@ -5856,6 +5876,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "games",
     name: "反应速度测试",
     slug: "reaction-time-test",
+  },
+  {
+    category: "text",
+    name: "英文可读性检查器",
+    slug: "readability-checker",
   },
   {
     category: "time",
@@ -6866,6 +6891,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "句法树生成器",
     slug: "syntax-tree-generator",
+  },
+  {
+    category: "text",
+    name: "制表符与空格转换器",
+    slug: "tabs-to-spaces-converter",
   },
   {
     category: "math",

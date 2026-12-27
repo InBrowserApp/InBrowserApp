@@ -1,0 +1,20 @@
+{
+  "input": "Cỡ hoặc đường kính mũi khoan",
+  "hint": "Số không có đơn vị là milimét. Dùng in cho inch thập phân. Phân số tính bằng inch.",
+  "examples": "Ví dụ",
+  "clear": "Xóa",
+  "error": "Nhập đường kính lớn hơn 0 và không quá 25,4 mm (1 in), số từ #80 đến #1 hoặc chữ cái A–Z. Dùng tối đa sáu chữ số thập phân.",
+  "empty": "Nhập kích thước hoặc chọn ví dụ.",
+  "diameter": "Đường kính danh nghĩa",
+  "matches": "Mũi khoan gần nhất",
+  "metric": "Hệ mét",
+  "fraction": "Inch phân số",
+  "number": "Mũi khoan đánh số",
+  "letter": "Mũi khoan chữ cái",
+  "nearest": "Gần nhất",
+  "exact": "Trùng khớp",
+  "note": "Chênh lệch tính bằng milimét. Dấu cộng là lớn hơn, dấu trừ là nhỏ hơn. Kiểm tra dung sai trước khi thay mũi khoan.",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép"
+}

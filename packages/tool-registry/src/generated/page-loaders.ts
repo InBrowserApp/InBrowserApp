@@ -557,6 +557,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/doubles-rotation-generator/page"),
   "download-time-calculator": () =>
     import("@tool/download-time-calculator/page"),
+  "drill-bit-size-converter": () =>
+    import("@tool/drill-bit-size-converter/page"),
   "drip-irrigation-calculator": () =>
     import("@tool/drip-irrigation-calculator/page"),
   "drum-machine": () => import("@tool/drum-machine/page"),
@@ -702,6 +704,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "fourier-waveform-synthesizer": () =>
     import("@tool/fourier-waveform-synthesizer/page"),
   "fraction-calculator": () => import("@tool/fraction-calculator/page"),
+  "free-cash-flow-calculator": () =>
+    import("@tool/free-cash-flow-calculator/page"),
   "freelance-rate-calculator": () =>
     import("@tool/freelance-rate-calculator/page"),
   "fret-calculator": () => import("@tool/fret-calculator/page"),
@@ -1276,6 +1280,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "online-to-do-list": () => import("@tool/online-to-do-list/page"),
   "online-whiteboard": () => import("@tool/online-whiteboard/page"),
   "op-amp-gain-calculator": () => import("@tool/op-amp-gain-calculator/page"),
+  "open-channel-flow-calculator": () =>
+    import("@tool/open-channel-flow-calculator/page"),
   "openapi-diff": () => import("@tool/openapi-diff/page"),
   "openapi-to-typescript-converter": () =>
     import("@tool/openapi-to-typescript-converter/page"),
@@ -1472,6 +1478,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "pst-to-mbox-converter": () => import("@tool/pst-to-mbox-converter/page"),
   "pst-viewer": () => import("@tool/pst-viewer/page"),
   "pto-accrual-calculator": () => import("@tool/pto-accrual-calculator/page"),
+  "pto-maximizer": () => import("@tool/pto-maximizer/page"),
   "px-rem-em-converter": () => import("@tool/px-rem-em-converter/page"),
   "qif-to-csv-converter": () => import("@tool/qif-to-csv-converter/page"),
   "qq-plot-maker": () => import("@tool/qq-plot-maker/page"),
@@ -1519,6 +1526,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/rc-time-constant-calculator/page"),
   "reactance-calculator": () => import("@tool/reactance-calculator/page"),
   "reaction-time-test": () => import("@tool/reaction-time-test/page"),
+  "readability-checker": () => import("@tool/readability-checker/page"),
   "reading-plan-calculator": () => import("@tool/reading-plan-calculator/page"),
   "reading-speed-test": () => import("@tool/reading-speed-test/page"),
   "rebar-calculator": () => import("@tool/rebar-calculator/page"),
@@ -1789,6 +1797,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "swim-pace-calculator": () => import("@tool/swim-pace-calculator/page"),
   "symbol-picker": () => import("@tool/symbol-picker/page"),
   "syntax-tree-generator": () => import("@tool/syntax-tree-generator/page"),
+  "tabs-to-spaces-converter": () =>
+    import("@tool/tabs-to-spaces-converter/page"),
   "takt-time-calculator": () => import("@tool/takt-time-calculator/page"),
   "tally-counter": () => import("@tool/tally-counter/page"),
   "tank-volume-calculator": () => import("@tool/tank-volume-calculator/page"),

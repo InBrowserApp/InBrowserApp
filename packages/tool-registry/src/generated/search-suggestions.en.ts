@@ -2053,6 +2053,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "download-time-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Drill Bit Size Converter",
+    slug: "drill-bit-size-converter",
+  },
+  {
     category: "math",
     name: "Drip Irrigation Calculator",
     slug: "drip-irrigation-calculator",
@@ -2631,6 +2636,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Fraction Calculator",
     slug: "fraction-calculator",
+  },
+  {
+    category: "finance",
+    name: "Free Cash Flow Calculator",
+    slug: "free-cash-flow-calculator",
   },
   {
     category: "finance",
@@ -4928,6 +4938,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "op-amp-gain-calculator",
   },
   {
+    category: "science",
+    name: "Open Channel Flow Calculator",
+    slug: "open-channel-flow-calculator",
+  },
+  {
     category: "developer",
     name: "OpenAPI Diff",
     slug: "openapi-diff",
@@ -5668,6 +5683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pto-accrual-calculator",
   },
   {
+    category: "time",
+    name: "PTO Maximizer",
+    slug: "pto-maximizer",
+  },
+  {
     category: "web",
     name: "PX, REM and EM Converter",
     slug: "px-rem-em-converter",
@@ -5856,6 +5876,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "games",
     name: "Reaction Time Test",
     slug: "reaction-time-test",
+  },
+  {
+    category: "text",
+    name: "English Readability Checker",
+    slug: "readability-checker",
   },
   {
     category: "time",
@@ -6866,6 +6891,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "Syntax Tree Generator",
     slug: "syntax-tree-generator",
+  },
+  {
+    category: "text",
+    name: "Tabs to Spaces Converter",
+    slug: "tabs-to-spaces-converter",
   },
   {
     category: "math",

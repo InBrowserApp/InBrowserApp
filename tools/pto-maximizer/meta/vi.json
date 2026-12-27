@@ -1,0 +1,4 @@
+{
+  "name": "Tính lịch nghỉ phép dài nhất",
+  "description": "Tìm kỳ nghỉ liên tục dài nhất với số ngày phép hiện có. Chọn ngày làm việc trong tuần, đánh dấu ngày nghỉ lễ hoặc ca làm thêm rồi sao chép các ngày cần xin nghỉ."
+}

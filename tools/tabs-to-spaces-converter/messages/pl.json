@@ -1,0 +1,21 @@
+{
+  "source": "Tekst źródłowy",
+  "paste": "Wklej kod lub zwykły tekst",
+  "result": "Tekst po zamianie",
+  "preview": "Tutaj pojawi się wynik",
+  "example": "Wypróbuj przykład",
+  "clear": "Wyczyść",
+  "direction": "Kierunek zamiany",
+  "expand": "Tabulatory na spacje",
+  "compress": "Spacje na tabulatory",
+  "width": "Szerokość tabulacji",
+  "leading": "Tylko wcięcia",
+  "unchanged": "Przy tych ustawieniach nic się nie zmienia.",
+  "removed": "Zamienione tabulatory: {count}",
+  "added": "Dodane tabulatory: {count}",
+  "copy": "Kopiuj",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "download": "Pobierz TXT",
+  "limit": "Limit wynosi 100 000 jednostek kodowych UTF-16. Niektóre emoji zajmują dwie jednostki."
+}

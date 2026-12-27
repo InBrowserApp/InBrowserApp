@@ -1,0 +1,21 @@
+{
+  "source": "Teks asli",
+  "paste": "Tempel kode atau teks biasa",
+  "result": "Teks hasil konversi",
+  "preview": "Hasil akan muncul di sini",
+  "example": "Coba contoh",
+  "clear": "Hapus",
+  "direction": "Konversi",
+  "expand": "Tab ke spasi",
+  "compress": "Spasi ke tab",
+  "width": "Lebar tab",
+  "leading": "Hanya indentasi",
+  "unchanged": "Tidak ada perubahan dengan pengaturan ini.",
+  "removed": "Tab yang diganti: {count}",
+  "added": "Tab yang ditambahkan: {count}",
+  "copy": "Salin",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "download": "Unduh TXT",
+  "limit": "Gunakan maksimal 100.000 unit kode UTF-16. Beberapa emoji memakai dua unit."
+}

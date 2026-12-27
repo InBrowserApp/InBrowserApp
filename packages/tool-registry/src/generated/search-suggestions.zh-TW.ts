@@ -2053,6 +2053,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "download-time-calculator",
   },
   {
+    category: "3d-cad",
+    name: "鑽頭尺寸換算器",
+    slug: "drill-bit-size-converter",
+  },
+  {
     category: "math",
     name: "滴灌計算機",
     slug: "drip-irrigation-calculator",
@@ -2631,6 +2636,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "分數計算機",
     slug: "fraction-calculator",
+  },
+  {
+    category: "finance",
+    name: "自由現金流計算機",
+    slug: "free-cash-flow-calculator",
   },
   {
     category: "finance",
@@ -4928,6 +4938,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "op-amp-gain-calculator",
   },
   {
+    category: "science",
+    name: "明渠流量計算器",
+    slug: "open-channel-flow-calculator",
+  },
+  {
     category: "developer",
     name: "OpenAPI 變更比較",
     slug: "openapi-diff",
@@ -5668,6 +5683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pto-accrual-calculator",
   },
   {
+    category: "time",
+    name: "特休連假計算機",
+    slug: "pto-maximizer",
+  },
+  {
     category: "web",
     name: "PX、REM 與 EM 單位換算器",
     slug: "px-rem-em-converter",
@@ -5856,6 +5876,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "games",
     name: "反應速度測試",
     slug: "reaction-time-test",
+  },
+  {
+    category: "text",
+    name: "英文可讀性檢查器",
+    slug: "readability-checker",
   },
   {
     category: "time",
@@ -6866,6 +6891,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "句法樹產生器",
     slug: "syntax-tree-generator",
+  },
+  {
+    category: "text",
+    name: "Tab 與空格轉換器",
+    slug: "tabs-to-spaces-converter",
   },
   {
     category: "math",

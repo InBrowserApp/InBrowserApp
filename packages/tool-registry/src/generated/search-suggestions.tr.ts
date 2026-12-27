@@ -2053,6 +2053,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "download-time-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Matkap Ucu Ölçüsü Dönüştürücü",
+    slug: "drill-bit-size-converter",
+  },
+  {
     category: "math",
     name: "Damla Sulama Hesaplayıcı",
     slug: "drip-irrigation-calculator",
@@ -2631,6 +2636,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Kesir Hesaplayıcı",
     slug: "fraction-calculator",
+  },
+  {
+    category: "finance",
+    name: "Serbest Nakit Akışı Hesaplayıcı",
+    slug: "free-cash-flow-calculator",
   },
   {
     category: "finance",
@@ -4928,6 +4938,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "op-amp-gain-calculator",
   },
   {
+    category: "science",
+    name: "Açık Kanal Akışı Hesaplayıcı",
+    slug: "open-channel-flow-calculator",
+  },
+  {
     category: "developer",
     name: "OpenAPI Belirtim Karşılaştırıcısı",
     slug: "openapi-diff",
@@ -5668,6 +5683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pto-accrual-calculator",
   },
   {
+    category: "time",
+    name: "Yıllık izin planlayıcı",
+    slug: "pto-maximizer",
+  },
+  {
     category: "web",
     name: "PX, REM ve EM Dönüştürücüsü",
     slug: "px-rem-em-converter",
@@ -5856,6 +5876,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "games",
     name: "Tepki Süresi Testi",
     slug: "reaction-time-test",
+  },
+  {
+    category: "text",
+    name: "İngilizce Okunabilirlik Denetleyicisi",
+    slug: "readability-checker",
   },
   {
     category: "time",
@@ -6866,6 +6891,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "Sözdizim Ağacı Oluşturucu",
     slug: "syntax-tree-generator",
+  },
+  {
+    category: "text",
+    name: "Sekmeleri Boşluğa Dönüştürme",
+    slug: "tabs-to-spaces-converter",
   },
   {
     category: "math",

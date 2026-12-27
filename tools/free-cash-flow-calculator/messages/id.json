@@ -1,0 +1,20 @@
+{
+  "inputs": "Angka keuangan",
+  "hint": "Gunakan mata uang dan skala yang sama untuk semua angka.",
+  "operating": "Arus kas operasi",
+  "capex": "Belanja modal (CapEx)",
+  "spending": "Masukkan belanja sebagai 30, -30 atau (30). Masing-masing mengurangi 30.",
+  "revenue": "Pendapatan (opsional)",
+  "market": "Kapitalisasi pasar (opsional)",
+  "invalid": "Masukkan hingga 15 digit tanpa pemisah ribuan.",
+  "positive": "Masukkan jumlah positif atau kosongkan kolom ini.",
+  "results": "Arus kas bebas",
+  "margin": "Margin FCF",
+  "yield": "Imbal hasil FCF",
+  "empty": "Masukkan arus kas operasi dan belanja modal.",
+  "clear": "Hapus",
+  "example": "Muat contoh",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

@@ -1,0 +1,23 @@
+{
+  "input": "Tekst angielski",
+  "placeholder": "Wklej akapit lub wczytaj przykład…",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść",
+  "results": "Wyniki czytelności",
+  "empty": "Dodaj tekst angielski, aby oszacować poziom jego czytelności.",
+  "invalid": "Wpisz angielskie zdania ze słowami zapisanymi alfabetem łacińskim.",
+  "limit": "Użyj maksymalnie 50 000 znaków. Cały tekst został zachowany.",
+  "unsupported": "Użyj przeglądarki obsługującej Intl.Segmenter, aby rozpoznawać zdania.",
+  "ease": "Łatwość czytania Flescha",
+  "grade": "Poziom klasy Flescha–Kincaida",
+  "guide": "Wyższy wynik oznacza łatwiejszy tekst. Poziom 8 odpowiada ósmej klasie szkoły w USA.",
+  "short": "Wyniki krótkich fragmentów mogą być niestabilne. Użyj co najmniej 100 słów.",
+  "words": "Słowa",
+  "sentences": "Zdania",
+  "syllables": "Szacowana liczba sylab",
+  "review": "Długie zdania",
+  "jump": "Wybierz zdanie, aby zaznaczyć je w edytorze. Wyświetlane są maksymalnie trzy najdłuższe zdania liczące ponad 20 słów.",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

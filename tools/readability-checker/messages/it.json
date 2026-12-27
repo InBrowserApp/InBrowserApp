@@ -1,0 +1,23 @@
+{
+  "input": "Testo inglese",
+  "placeholder": "Incolla un paragrafo o carica l’esempio…",
+  "example": "Carica esempio",
+  "clear": "Cancella",
+  "results": "Punteggi di leggibilità",
+  "empty": "Aggiungi un testo in inglese per stimarne il livello di lettura.",
+  "invalid": "Inserisci frasi inglesi con parole scritte nell’alfabeto latino.",
+  "limit": "Usa al massimo 50.000 caratteri. Il testo è stato conservato per intero.",
+  "unsupported": "Usa un browser che supporti Intl.Segmenter per individuare le frasi.",
+  "ease": "Flesch Reading Ease",
+  "grade": "Flesch–Kincaid Grade Level",
+  "guide": "Un punteggio di facilità più alto indica una lettura più semplice. Il livello 8 corrisponde all’ottavo anno scolastico negli Stati Uniti.",
+  "short": "I testi brevi possono dare punteggi instabili. Prova con almeno 100 parole.",
+  "words": "Parole",
+  "sentences": "Frasi",
+  "syllables": "Sillabe stimate",
+  "review": "Frasi lunghe",
+  "jump": "Seleziona una frase per evidenziarla nell’editor. Sono mostrate fino a tre delle frasi più lunghe con oltre 20 parole.",
+  "copy": "Copia punteggi",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

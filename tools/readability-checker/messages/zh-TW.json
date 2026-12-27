@@ -1,0 +1,23 @@
+{
+  "input": "英文內容",
+  "placeholder": "貼上段落或載入範例…",
+  "example": "載入範例",
+  "clear": "清除",
+  "results": "可讀性分數",
+  "empty": "輸入英語文章以估算閱讀程度。",
+  "invalid": "請輸入含有英文單字的句子。",
+  "limit": "請勿超過 50,000 個字元。文字已完整保留。",
+  "unsupported": "請使用支援 Intl.Segmenter 的瀏覽器來辨識句子。",
+  "ease": "Flesch 閱讀易度",
+  "grade": "Flesch–Kincaid 年級程度",
+  "guide": "易度分數越高，閱讀越容易。年級為 8 表示美國八年級閱讀程度。",
+  "short": "短文章的分數可能不穩定，建議至少輸入 100 個單字。",
+  "words": "單字",
+  "sentences": "句子",
+  "syllables": "估計音節數",
+  "review": "長句",
+  "jump": "點選長句即可在原文中反白顯示。這裡只列出超過 20 個單字的句子，依長度列出前 3 句。",
+  "copy": "複製分數",
+  "copied": "已複製",
+  "failed": "複製失敗"
+}

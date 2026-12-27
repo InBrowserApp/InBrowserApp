@@ -2053,6 +2053,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "download-time-calculator",
   },
   {
+    category: "3d-cad",
+    name: "ड्रिल बिट आकार परिवर्तक",
+    slug: "drill-bit-size-converter",
+  },
+  {
     category: "math",
     name: "ड्रिप सिंचाई कैलकुलेटर",
     slug: "drip-irrigation-calculator",
@@ -2631,6 +2636,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "भिन्न कैलकुलेटर",
     slug: "fraction-calculator",
+  },
+  {
+    category: "finance",
+    name: "मुक्त नकदी प्रवाह कैलकुलेटर",
+    slug: "free-cash-flow-calculator",
   },
   {
     category: "finance",
@@ -4928,6 +4938,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "op-amp-gain-calculator",
   },
   {
+    category: "science",
+    name: "खुली नहर प्रवाह कैलकुलेटर",
+    slug: "open-channel-flow-calculator",
+  },
+  {
     category: "developer",
     name: "OpenAPI डिफ़ टूल",
     slug: "openapi-diff",
@@ -5668,6 +5683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pto-accrual-calculator",
   },
   {
+    category: "time",
+    name: "लंबी छुट्टी का प्लानर",
+    slug: "pto-maximizer",
+  },
+  {
     category: "web",
     name: "px, rem और em कन्वर्टर",
     slug: "px-rem-em-converter",
@@ -5856,6 +5876,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "games",
     name: "रिएक्शन टाइम टेस्ट",
     slug: "reaction-time-test",
+  },
+  {
+    category: "text",
+    name: "अंग्रेज़ी पठनीयता जाँचक",
+    slug: "readability-checker",
   },
   {
     category: "time",
@@ -6866,6 +6891,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "वाक्यविन्यास वृक्ष जनरेटर",
     slug: "syntax-tree-generator",
+  },
+  {
+    category: "text",
+    name: "टैब और स्पेस कनवर्टर",
+    slug: "tabs-to-spaces-converter",
   },
   {
     category: "math",

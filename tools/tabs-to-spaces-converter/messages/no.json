@@ -1,0 +1,21 @@
+{
+  "source": "Opprinnelig tekst",
+  "paste": "Lim inn kode eller ren tekst",
+  "result": "Konvertert tekst",
+  "preview": "Resultatet vises her",
+  "example": "Prøv et eksempel",
+  "clear": "Tøm",
+  "direction": "Konvertering",
+  "expand": "Tabulatorer til mellomrom",
+  "compress": "Mellomrom til tabulatorer",
+  "width": "Tabulatorbredde",
+  "leading": "Bare innrykk",
+  "unchanged": "Ingen endringer med disse innstillingene.",
+  "removed": "Erstattede tabulatorer: {count}",
+  "added": "Nye tabulatorer: {count}",
+  "copy": "Kopier",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes",
+  "download": "Last ned TXT",
+  "limit": "Bruk maksimalt 100 000 UTF-16-kodeenheter. Enkelte emojier bruker to enheter."
+}

@@ -1,0 +1,20 @@
+{
+  "input": "Borrstorlek eller diameter",
+  "hint": "Tal utan enhet är millimeter. Använd in för decimaltum. Bråk anges i tum.",
+  "examples": "Exempel",
+  "clear": "Rensa",
+  "error": "Ange en diameter större än 0 och högst 25,4 mm (1 in), ett nummer från #80 till #1 eller en bokstav från A till Z. Använd högst sex decimaler.",
+  "empty": "Ange en storlek eller välj ett exempel.",
+  "diameter": "Nominell diameter",
+  "matches": "Närliggande borrstorlekar",
+  "metric": "Metriska",
+  "fraction": "Tum i bråkform",
+  "number": "Nummerborr",
+  "letter": "Bokstavsborr",
+  "nearest": "Närmast",
+  "exact": "Exakt",
+  "note": "Skillnaderna anges i millimeter. Plus betyder större och minus mindre. Kontrollera toleransen innan du byter borr.",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

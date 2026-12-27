@@ -2053,6 +2053,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "download-time-calculator",
   },
   {
+    category: "3d-cad",
+    name: "ตัวแปลงขนาดดอกสว่าน",
+    slug: "drill-bit-size-converter",
+  },
+  {
     category: "math",
     name: "เครื่องคำนวณน้ำหยด",
     slug: "drip-irrigation-calculator",
@@ -2631,6 +2636,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "เครื่องคำนวณเศษส่วน",
     slug: "fraction-calculator",
+  },
+  {
+    category: "finance",
+    name: "เครื่องคำนวณกระแสเงินสดอิสระ",
+    slug: "free-cash-flow-calculator",
   },
   {
     category: "finance",
@@ -4928,6 +4938,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "op-amp-gain-calculator",
   },
   {
+    category: "science",
+    name: "เครื่องคำนวณการไหลในทางน้ำเปิด",
+    slug: "open-channel-flow-calculator",
+  },
+  {
     category: "developer",
     name: "เครื่องมือเปรียบเทียบ OpenAPI",
     slug: "openapi-diff",
@@ -5668,6 +5683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pto-accrual-calculator",
   },
   {
+    category: "time",
+    name: "เครื่องมือวางแผนลาหยุดยาว",
+    slug: "pto-maximizer",
+  },
+  {
     category: "web",
     name: "ตัวแปลงหน่วย PX, REM และ EM",
     slug: "px-rem-em-converter",
@@ -5856,6 +5876,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "games",
     name: "แบบทดสอบเวลาตอบสนอง",
     slug: "reaction-time-test",
+  },
+  {
+    category: "text",
+    name: "เครื่องมือตรวจสอบความอ่านง่ายภาษาอังกฤษ",
+    slug: "readability-checker",
   },
   {
     category: "time",
@@ -6866,6 +6891,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "เครื่องมือวาดแผนภูมิต้นไม้ทางวากยสัมพันธ์",
     slug: "syntax-tree-generator",
+  },
+  {
+    category: "text",
+    name: "แปลงแท็บเป็นช่องว่าง",
+    slug: "tabs-to-spaces-converter",
   },
   {
     category: "math",

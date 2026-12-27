@@ -2053,6 +2053,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "download-time-calculator",
   },
   {
+    category: "3d-cad",
+    name: "محول مقاسات لقم الثقب",
+    slug: "drill-bit-size-converter",
+  },
+  {
     category: "math",
     name: "حاسبة الري بالتنقيط",
     slug: "drip-irrigation-calculator",
@@ -2631,6 +2636,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "حاسبة الكسور",
     slug: "fraction-calculator",
+  },
+  {
+    category: "finance",
+    name: "حاسبة التدفق النقدي الحر",
+    slug: "free-cash-flow-calculator",
   },
   {
     category: "finance",
@@ -4928,6 +4938,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "op-amp-gain-calculator",
   },
   {
+    category: "science",
+    name: "حاسبة تدفق القنوات المفتوحة",
+    slug: "open-channel-flow-calculator",
+  },
+  {
     category: "developer",
     name: "مقارنة مواصفات OpenAPI",
     slug: "openapi-diff",
@@ -5668,6 +5683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pto-accrual-calculator",
   },
   {
+    category: "time",
+    name: "مخطط الإجازة السنوية",
+    slug: "pto-maximizer",
+  },
+  {
     category: "web",
     name: "محوّل وحدات PX وREM وEM",
     slug: "px-rem-em-converter",
@@ -5856,6 +5876,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "games",
     name: "اختبار وقت رد الفعل",
     slug: "reaction-time-test",
+  },
+  {
+    category: "text",
+    name: "مدقق قابلية قراءة النص الإنجليزي",
+    slug: "readability-checker",
   },
   {
     category: "time",
@@ -6866,6 +6891,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "مولّد أشجار التركيب النحوي",
     slug: "syntax-tree-generator",
+  },
+  {
+    category: "text",
+    name: "تحويل علامات الجدولة إلى مسافات",
+    slug: "tabs-to-spaces-converter",
   },
   {
     category: "math",

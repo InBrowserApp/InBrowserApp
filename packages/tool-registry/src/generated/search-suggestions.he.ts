@@ -2053,6 +2053,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "download-time-calculator",
   },
   {
+    category: "3d-cad",
+    name: "ממיר מידות מקדחים",
+    slug: "drill-bit-size-converter",
+  },
+  {
     category: "math",
     name: "מחשבון השקיה בטפטוף",
     slug: "drip-irrigation-calculator",
@@ -2631,6 +2636,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "מחשבון שברים",
     slug: "fraction-calculator",
+  },
+  {
+    category: "finance",
+    name: "מחשבון תזרים מזומנים חופשי",
+    slug: "free-cash-flow-calculator",
   },
   {
     category: "finance",
@@ -4928,6 +4938,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "op-amp-gain-calculator",
   },
   {
+    category: "science",
+    name: "מחשבון זרימה בתעלה פתוחה",
+    slug: "open-channel-flow-calculator",
+  },
+  {
     category: "developer",
     name: "השוואת מפרטי OpenAPI",
     slug: "openapi-diff",
@@ -5668,6 +5683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pto-accrual-calculator",
   },
   {
+    category: "time",
+    name: "מחשבון לתכנון חופשה רצופה",
+    slug: "pto-maximizer",
+  },
+  {
     category: "web",
     name: "ממיר יחידות ⁦PX⁩, ⁦REM⁩ ו־⁦EM⁩",
     slug: "px-rem-em-converter",
@@ -5856,6 +5876,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "games",
     name: "מבחן זמן תגובה",
     slug: "reaction-time-test",
+  },
+  {
+    category: "text",
+    name: "בודק קריאות באנגלית",
+    slug: "readability-checker",
   },
   {
     category: "time",
@@ -6866,6 +6891,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "מחולל עצים תחביריים",
     slug: "syntax-tree-generator",
+  },
+  {
+    category: "text",
+    name: "המרת טאבים לרווחים",
+    slug: "tabs-to-spaces-converter",
   },
   {
     category: "math",

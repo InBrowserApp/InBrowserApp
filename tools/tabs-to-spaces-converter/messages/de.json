@@ -1,0 +1,21 @@
+{
+  "source": "Ausgangstext",
+  "paste": "Code oder Klartext einfügen",
+  "result": "Umgewandelter Text",
+  "preview": "Hier erscheint das Ergebnis",
+  "example": "Beispiel ausprobieren",
+  "clear": "Leeren",
+  "direction": "Umwandlung",
+  "expand": "Tabs in Leerzeichen",
+  "compress": "Leerzeichen in Tabs",
+  "width": "Tabulatorbreite",
+  "leading": "Nur Einrückung",
+  "unchanged": "Mit diesen Einstellungen ändert sich nichts.",
+  "removed": "Ersetzte Tabs: {count}",
+  "added": "Eingefügte Tabs: {count}",
+  "copy": "Kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "download": "TXT herunterladen",
+  "limit": "Verwende höchstens 100.000 UTF-16-Codeeinheiten. Manche Emojis belegen zwei Einheiten."
+}

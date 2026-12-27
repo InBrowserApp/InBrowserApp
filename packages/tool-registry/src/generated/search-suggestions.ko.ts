@@ -2053,6 +2053,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "download-time-calculator",
   },
   {
+    category: "3d-cad",
+    name: "드릴 비트 크기 변환기",
+    slug: "drill-bit-size-converter",
+  },
+  {
     category: "math",
     name: "점적 관수 계산기",
     slug: "drip-irrigation-calculator",
@@ -2631,6 +2636,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "분수 계산기",
     slug: "fraction-calculator",
+  },
+  {
+    category: "finance",
+    name: "잉여현금흐름 계산기",
+    slug: "free-cash-flow-calculator",
   },
   {
     category: "finance",
@@ -4928,6 +4938,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "op-amp-gain-calculator",
   },
   {
+    category: "science",
+    name: "개수로 유량 계산기",
+    slug: "open-channel-flow-calculator",
+  },
+  {
     category: "developer",
     name: "OpenAPI 변경 사항 비교",
     slug: "openapi-diff",
@@ -5668,6 +5683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pto-accrual-calculator",
   },
   {
+    category: "time",
+    name: "연차로 최장 연휴 찾기",
+    slug: "pto-maximizer",
+  },
+  {
     category: "web",
     name: "px, rem, em 단위 변환기",
     slug: "px-rem-em-converter",
@@ -5856,6 +5876,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "games",
     name: "반응 속도 테스트",
     slug: "reaction-time-test",
+  },
+  {
+    category: "text",
+    name: "영어 가독성 검사기",
+    slug: "readability-checker",
   },
   {
     category: "time",
@@ -6866,6 +6891,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "통사 수형도 생성기",
     slug: "syntax-tree-generator",
+  },
+  {
+    category: "text",
+    name: "탭과 공백 변환기",
+    slug: "tabs-to-spaces-converter",
   },
   {
     category: "math",

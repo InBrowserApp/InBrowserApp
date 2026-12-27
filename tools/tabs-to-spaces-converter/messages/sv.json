@@ -1,0 +1,21 @@
+{
+  "source": "Ursprunglig text",
+  "paste": "Klistra in kod eller vanlig text",
+  "result": "Omvandlad text",
+  "preview": "Resultatet visas här",
+  "example": "Prova ett exempel",
+  "clear": "Rensa",
+  "direction": "Omvandling",
+  "expand": "Tabbar till mellanslag",
+  "compress": "Mellanslag till tabbar",
+  "width": "Tabulatorbredd",
+  "leading": "Endast indrag",
+  "unchanged": "Inga ändringar med de här inställningarna.",
+  "removed": "Ersatta tabbar: {count}",
+  "added": "Tillagda tabbar: {count}",
+  "copy": "Kopiera",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades",
+  "download": "Ladda ner TXT",
+  "limit": "Använd högst 100 000 UTF-16-kodenheter. Vissa emojier tar upp två enheter."
+}

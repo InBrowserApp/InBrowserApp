@@ -2053,6 +2053,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "download-time-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Convertitore misure punte da trapano",
+    slug: "drill-bit-size-converter",
+  },
+  {
     category: "math",
     name: "Calcolatore irrigazione a goccia",
     slug: "drip-irrigation-calculator",
@@ -2631,6 +2636,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Calcolatrice per frazioni",
     slug: "fraction-calculator",
+  },
+  {
+    category: "finance",
+    name: "Calcolatore del flusso di cassa libero",
+    slug: "free-cash-flow-calculator",
   },
   {
     category: "finance",
@@ -4928,6 +4938,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "op-amp-gain-calculator",
   },
   {
+    category: "science",
+    name: "Calcolatore di portata nei canali aperti",
+    slug: "open-channel-flow-calculator",
+  },
+  {
     category: "developer",
     name: "Confronto di specifiche OpenAPI",
     slug: "openapi-diff",
@@ -5668,6 +5683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pto-accrual-calculator",
   },
   {
+    category: "time",
+    name: "Pianificatore di ferie e ponti",
+    slug: "pto-maximizer",
+  },
+  {
     category: "web",
     name: "Convertitore di PX, REM ed EM",
     slug: "px-rem-em-converter",
@@ -5856,6 +5876,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "games",
     name: "Test dei tempi di reazione",
     slug: "reaction-time-test",
+  },
+  {
+    category: "text",
+    name: "Verifica della leggibilità in inglese",
+    slug: "readability-checker",
   },
   {
     category: "time",
@@ -6866,6 +6891,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "Generatore di alberi sintattici",
     slug: "syntax-tree-generator",
+  },
+  {
+    category: "text",
+    name: "Convertire tabulazioni in spazi",
+    slug: "tabs-to-spaces-converter",
   },
   {
     category: "math",

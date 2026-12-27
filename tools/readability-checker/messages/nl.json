@@ -1,0 +1,23 @@
+{
+  "input": "Engelse tekst",
+  "placeholder": "Plak een alinea of laad het voorbeeld…",
+  "example": "Voorbeeld laden",
+  "clear": "Wissen",
+  "results": "Leesbaarheidsscores",
+  "empty": "Voeg Engels proza toe om het leesniveau te schatten.",
+  "invalid": "Voer Engelse zinnen in met woorden in het Latijnse alfabet.",
+  "limit": "Gebruik maximaal 50.000 tekens. Je tekst is volledig bewaard.",
+  "unsupported": "Gebruik een browser die Intl.Segmenter ondersteunt om zinnen te herkennen.",
+  "ease": "Flesch Reading Ease",
+  "grade": "Flesch–Kincaid Grade Level",
+  "guide": "Een hogere leesbaarheidsscore betekent makkelijker lezen. Niveau 8 komt overeen met het achtste schooljaar in de VS.",
+  "short": "Korte teksten kunnen onstabiele scores opleveren. Probeer minstens 100 woorden.",
+  "words": "Woorden",
+  "sentences": "Zinnen",
+  "syllables": "Geschatte lettergrepen",
+  "review": "Lange zinnen",
+  "jump": "Selecteer een zin om die in de editor te markeren. Er worden maximaal drie van de langste zinnen met meer dan 20 woorden getoond.",
+  "copy": "Scores kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

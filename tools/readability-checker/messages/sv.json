@@ -1,0 +1,23 @@
+{
+  "input": "Engelsk text",
+  "placeholder": "Klistra in ett stycke eller läs in exemplet…",
+  "example": "Läs in exempel",
+  "clear": "Rensa",
+  "results": "Läsbarhetsresultat",
+  "empty": "Lägg till engelsk löptext för att uppskatta läsnivån.",
+  "invalid": "Ange engelska meningar med ord skrivna med det latinska alfabetet.",
+  "limit": "Använd högst 50 000 tecken. Hela texten har bevarats.",
+  "unsupported": "Använd en webbläsare som stöder Intl.Segmenter för att identifiera meningar.",
+  "ease": "Flesch Reading Ease",
+  "grade": "Flesch–Kincaid Grade Level",
+  "guide": "Ett högre lättlästhetsvärde betyder lättare läsning. Nivå 8 motsvarar åttonde skolåret i USA.",
+  "short": "Korta texter kan ge instabila resultat. Prova med minst 100 ord.",
+  "words": "Ord",
+  "sentences": "Meningar",
+  "syllables": "Uppskattade stavelser",
+  "review": "Långa meningar",
+  "jump": "Välj en mening för att markera den i textfältet. Upp till tre av de längsta meningarna med fler än 20 ord visas.",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

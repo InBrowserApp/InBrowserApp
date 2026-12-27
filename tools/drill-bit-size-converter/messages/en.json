@@ -1,0 +1,20 @@
+{
+  "input": "Drill size or diameter",
+  "hint": "Bare numbers are millimeters. Use in for decimal inches. Fractions are in inches.",
+  "examples": "Examples",
+  "clear": "Clear",
+  "error": "Enter a diameter above 0 and up to 25.4 mm (1 in), a number from #80 to #1 or a letter A–Z. Use up to six decimal places.",
+  "empty": "Enter a size or choose an example.",
+  "diameter": "Nominal diameter",
+  "matches": "Nearby drill bits",
+  "metric": "Metric",
+  "fraction": "Fractional inches",
+  "number": "Number drills",
+  "letter": "Letter drills",
+  "nearest": "Closest",
+  "exact": "Exact",
+  "note": "Differences are in millimeters. A plus means larger, a minus means smaller. Check the tolerance before substituting a bit.",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

@@ -1,0 +1,23 @@
+{
+  "input": "Engelsk tekst",
+  "placeholder": "Lim inn et avsnitt eller last inn eksemplet…",
+  "example": "Last inn eksempel",
+  "clear": "Tøm",
+  "results": "Lesbarhetsresultater",
+  "empty": "Legg til engelsk prosa for å anslå lesenivået.",
+  "invalid": "Skriv inn engelske setninger med ord i det latinske alfabetet.",
+  "limit": "Bruk høyst 50 000 tegn. Hele teksten er bevart.",
+  "unsupported": "Bruk en nettleser som støtter Intl.Segmenter for å finne setninger.",
+  "ease": "Flesch Reading Ease",
+  "grade": "Flesch–Kincaid Grade Level",
+  "guide": "En høyere lesbarhetsverdi betyr lettere lesning. Nivå 8 tilsvarer åttende skoleår i USA.",
+  "short": "Korte tekster kan gi ustabile resultater. Prøv med minst 100 ord.",
+  "words": "Ord",
+  "sentences": "Setninger",
+  "syllables": "Anslåtte stavelser",
+  "review": "Lange setninger",
+  "jump": "Velg en setning for å markere den i tekstfeltet. Opptil tre av de lengste setningene med over 20 ord vises.",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

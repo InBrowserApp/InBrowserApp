@@ -2053,6 +2053,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "download-time-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Công cụ đổi kích thước mũi khoan",
+    slug: "drill-bit-size-converter",
+  },
+  {
     category: "math",
     name: "Công cụ tính tưới nhỏ giọt",
     slug: "drip-irrigation-calculator",
@@ -2631,6 +2636,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Máy tính phân số",
     slug: "fraction-calculator",
+  },
+  {
+    category: "finance",
+    name: "Máy tính dòng tiền tự do",
+    slug: "free-cash-flow-calculator",
   },
   {
     category: "finance",
@@ -4928,6 +4938,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "op-amp-gain-calculator",
   },
   {
+    category: "science",
+    name: "Máy tính dòng chảy kênh hở",
+    slug: "open-channel-flow-calculator",
+  },
+  {
     category: "developer",
     name: "So sánh thay đổi OpenAPI",
     slug: "openapi-diff",
@@ -5668,6 +5683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pto-accrual-calculator",
   },
   {
+    category: "time",
+    name: "Tính lịch nghỉ phép dài nhất",
+    slug: "pto-maximizer",
+  },
+  {
     category: "web",
     name: "Công cụ chuyển đổi px, rem và em",
     slug: "px-rem-em-converter",
@@ -5856,6 +5876,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "games",
     name: "Kiểm tra thời gian phản xạ",
     slug: "reaction-time-test",
+  },
+  {
+    category: "text",
+    name: "Công cụ kiểm tra khả năng đọc hiểu tiếng Anh",
+    slug: "readability-checker",
   },
   {
     category: "time",
@@ -6866,6 +6891,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "Công cụ vẽ cây cú pháp",
     slug: "syntax-tree-generator",
+  },
+  {
+    category: "text",
+    name: "Chuyển tab thành dấu cách",
+    slug: "tabs-to-spaces-converter",
   },
   {
     category: "math",
