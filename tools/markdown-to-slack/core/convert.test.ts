@@ -23,6 +23,13 @@ test.each([
   ["\\* &amp; `&amp;`", "* &amp; `&amp;amp;`"],
   ["~~~js\na < b\n~~~", "```\na &lt; b\n```"],
   ["x|y\n---|---\n`a`|[b](/p)", "```\nx\ty\na\tb\n```"],
+  [
+    "| Image | Page |\n|---|---|\n|![](https://a.org/p.png)|[](https://a.org/?a=1&b=2)|",
+    "```\nImage\tPage\nhttps://a.org/p.png\thttps://a.org/?a=1&amp;b=2\n```",
+  ],
+  ["[User](https://name:secret@example.org/path)", "User"],
+  ["<https://name:secret@example.org/path>", "https://example.org/path"],
+  ["![](https://user@example.org/img)", "https://example.org/img"],
   ["---", "———"],
   ["[ref]: https://a.org", ""],
 ])("converts %s", (input, expected) => expect(convert(input)).toBe(expected))

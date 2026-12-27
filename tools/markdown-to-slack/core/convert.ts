@@ -102,12 +102,25 @@ export function convert(source: string) {
         const label = auto
           ? escapeText(token.text)
           : render(token.tokens, "", "plain")
-        if (mode === "plain") return label
+        if (mode === "plain" && label && !auto) return label
         remaining -= token.href.length
         if (remaining < 0) throw new RangeError("Expanded links too long")
         const url = auto ? token.href : decodeHTMLStrict(token.href)
-        if (!/^(?:https?:\/\/|mailto:)[^\s]/i.test(url) || !URL.canParse(url))
+        if (!/^(?:https?:\/\/|mailto:)[^\s]/i.test(url))
           return label || escapeText(url)
+        let target: URL
+        try {
+          target = new URL(url)
+        } catch {
+          return label || escapeText(url)
+        }
+        // Don't copy credentials hidden in a Markdown destination into a notification.
+        if (target.username || target.password) {
+          if (!auto && label) return label
+          target.username = target.password = ""
+          return escapeText(target.href)
+        }
+        if (mode === "plain") return label || escapeText(url)
         const href = escapeText(url.replace(/[\s|<>]/g, encodeURIComponent))
         if (!label || label === href || href === "mailto:" + label)
           return "<" + href + ">"

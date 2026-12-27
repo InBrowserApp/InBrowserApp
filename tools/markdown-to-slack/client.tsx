@@ -6,6 +6,7 @@ import {
   useRef,
   useState,
 } from "react"
+import { flushSync } from "react-dom"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Checkbox } from "@workspace/ui/components/ui/checkbox"
@@ -114,8 +115,9 @@ export default function MarkdownToSlack({
             size="sm"
             className={action}
             onClick={() => {
-              edit(source ? "" : m.sample)
+              flushSync(() => edit(source ? "" : m.sample))
               area.current?.focus()
+              if (!source) area.current?.select()
             }}
           >
             <Action data-icon="inline-start" />

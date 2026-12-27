@@ -61,6 +61,8 @@ test("switches between the message and a single section without reparsing", asyn
     .mockResolvedValue(undefined)
   render(<MarkdownToSlack lang="en" messages={m} />)
   fireEvent.click(button(m.example))
+  expect(field(m.input).selectionStart).toBe(0)
+  expect(field(m.input).selectionEnd).toBe(m.sample.length)
   ;(await nextWorker()).finish()
   const text =
     "*Trip plan*\n\nMeet *Friday* at the <https://example.org/map|museum>.\n\n☑ Book tickets\n☐ Pack lunch"
