@@ -17,7 +17,7 @@
   "empty": "Wpisz pomiar, aby zobaczyć równoważne odczyty.",
   "invalid": "Wpisz liczbę dziesiętną w podanym zakresie.",
   "vswrError": "Wpisz stosunek nie mniejszy niż 1.",
-  "dbError": "Użyj wartości bezwzględnej najwyżej 400 dB i sprawdź znak.",
+  "dbError": "Użyj wartości bezwzględnej najwyżej 480 dB i sprawdź znak.",
   "reset": "Resetuj",
   "copy": "Kopiuj wyniki",
   "copied": "Skopiowano",

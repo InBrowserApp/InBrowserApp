@@ -5,7 +5,7 @@ export const sources = ["vswr", "loss", "s11", "gamma", "power"] as const
 export type Source = (typeof sources)[number]
 export type Reading = Source | "mismatch"
 
-// At 400 dB return loss, the reflected power fraction is 1e-40.
+// At 480 dB return loss, the reflected power fraction is 1e-48.
 // Keep enough precision to subtract it from one before taking the log.
 const D = Decimal.clone({ precision: 56 })
 const one = new D(1)
@@ -29,7 +29,7 @@ export function convert(source: Source, raw: string, lang: string) {
     case "s11":
     case "loss": {
       const loss = source === "loss" ? n : n.neg()
-      if (loss.lt(0) || loss.gt(400)) return "dbError"
+      if (loss.lt(0) || loss.gt(480)) return "dbError"
       r = D.pow(10, loss.div(-20))
       break
     }

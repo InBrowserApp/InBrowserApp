@@ -17,7 +17,7 @@
   "empty": "Nhập giá trị đo để xem các giá trị tương đương.",
   "invalid": "Nhập số thập phân trong phạm vi chỉ định.",
   "vswrError": "Nhập tỷ số ít nhất bằng 1.",
-  "dbError": "Dùng độ lớn tối đa 400 dB và kiểm tra dấu.",
+  "dbError": "Dùng độ lớn tối đa 480 dB và kiểm tra dấu.",
   "reset": "Đặt lại",
   "copy": "Sao chép kết quả",
   "copied": "Đã sao chép",

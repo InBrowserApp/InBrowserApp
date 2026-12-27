@@ -17,7 +17,7 @@
   "empty": "Gib einen Messwert für die entsprechenden Werte ein.",
   "invalid": "Gib eine Dezimalzahl im angegebenen Bereich ein.",
   "vswrError": "Gib ein Verhältnis von mindestens 1 ein.",
-  "dbError": "Verwende höchstens 400 dB Betrag und prüfe das Vorzeichen.",
+  "dbError": "Verwende höchstens 480 dB Betrag und prüfe das Vorzeichen.",
   "reset": "Zurücksetzen",
   "copy": "Ergebnisse kopieren",
   "copied": "Kopiert",

@@ -17,7 +17,7 @@
   "empty": "Introduce una medición para ver valores equivalentes.",
   "invalid": "Introduce un número decimal dentro del intervalo indicado.",
   "vswrError": "Introduce una relación de al menos 1.",
-  "dbError": "Usa un módulo de hasta 400 dB y comprueba el signo.",
+  "dbError": "Usa un módulo de hasta 480 dB y comprueba el signo.",
   "reset": "Restablecer",
   "copy": "Copiar resultados",
   "copied": "Copiado",

@@ -17,7 +17,7 @@
   "empty": "Masukkan pengukuran untuk melihat pembacaan setara.",
   "invalid": "Masukkan bilangan desimal dalam rentang yang ditunjukkan.",
   "vswrError": "Masukkan rasio minimal 1.",
-  "dbError": "Gunakan magnitudo maksimal 400 dB dan periksa tandanya.",
+  "dbError": "Gunakan magnitudo maksimal 480 dB dan periksa tandanya.",
   "reset": "Atur ulang",
   "copy": "Salin hasil",
   "copied": "Tersalin",

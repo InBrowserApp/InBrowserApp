@@ -17,7 +17,7 @@
   "empty": "Enter a measurement to see the equivalent readings.",
   "invalid": "Enter a decimal number within the indicated range.",
   "vswrError": "Enter a ratio of at least 1.",
-  "dbError": "Use a magnitude of at most 400 dB and check the sign.",
+  "dbError": "Use a magnitude of at most 480 dB and check the sign.",
   "reset": "Reset",
   "copy": "Copy results",
   "copied": "Copied",

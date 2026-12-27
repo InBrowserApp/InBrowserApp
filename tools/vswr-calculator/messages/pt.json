@@ -17,7 +17,7 @@
   "empty": "Informe uma medição para ver os valores equivalentes.",
   "invalid": "Informe um número decimal dentro da faixa indicada.",
   "vswrError": "Informe uma relação de pelo menos 1.",
-  "dbError": "Use módulo de até 400 dB e confira o sinal.",
+  "dbError": "Use módulo de até 480 dB e confira o sinal.",
   "reset": "Redefinir",
   "copy": "Copiar resultados",
   "copied": "Copiado",

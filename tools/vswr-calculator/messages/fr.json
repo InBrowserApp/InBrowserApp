@@ -17,7 +17,7 @@
   "empty": "Saisissez une mesure pour voir les valeurs équivalentes.",
   "invalid": "Saisissez un nombre décimal dans la plage indiquée.",
   "vswrError": "Saisissez un rapport d’au moins 1.",
-  "dbError": "Utilisez un module d’au plus 400 dB et vérifiez le signe.",
+  "dbError": "Utilisez un module d’au plus 480 dB et vérifiez le signe.",
   "reset": "Réinitialiser",
   "copy": "Copier les résultats",
   "copied": "Copié",

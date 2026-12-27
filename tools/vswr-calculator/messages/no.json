@@ -17,7 +17,7 @@
   "empty": "Oppgi en måling for å se tilsvarende verdier.",
   "invalid": "Oppgi et desimaltall innenfor området.",
   "vswrError": "Oppgi et forhold på minst 1.",
-  "dbError": "Bruk en størrelse på høyst 400 dB og sjekk fortegnet.",
+  "dbError": "Bruk en størrelse på høyst 480 dB og sjekk fortegnet.",
   "reset": "Tilbakestill",
   "copy": "Kopier resultater",
   "copied": "Kopiert",

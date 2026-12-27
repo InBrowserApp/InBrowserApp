@@ -32,8 +32,11 @@ test("distinguishes perfect match from total reflection without negative zero", 
   expect(format(full.loss, "en", "loss")).toBe("0")
 })
 test("keeps extreme finite values separate from endpoints", () => {
-  const small = match("loss", "400")
-  expect(format(small.mismatch, "en", "mismatch")).toBe("4.34294E-40")
+  const tiny = match("gamma", "0.0000000000000000000001")
+  expect(tiny.loss.toString()).toBe("440")
+  expect(match("loss", tiny.loss.toString()).gamma.eq(tiny.gamma)).toBe(true)
+  const small = match("loss", "480")
+  expect(format(small.mismatch, "en", "mismatch")).toBe("4.34294E-48")
   expect(format(small.vswr, "en", "vswr")).toBe("> 1")
   const high = match("gamma", "0.99999999999999999999")
   expect(format(high.power, "en", "power")).toBe("< 100")
@@ -49,7 +52,7 @@ test("rejects invalid ranges and ambiguous syntax", () => {
     ["vswr", "2".repeat(25)],
     ["loss", "-1"],
     ["s11", "20"],
-    ["s11", "-401"],
+    ["s11", "-481"],
     ["gamma", "-1"],
     ["gamma", "1.1"],
     ["power", "101"],

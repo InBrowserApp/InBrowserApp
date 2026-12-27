@@ -17,7 +17,7 @@
   "empty": "Vul een meting in om equivalente waarden te zien.",
   "invalid": "Vul een decimaal getal binnen het aangegeven bereik in.",
   "vswrError": "Vul een verhouding van minimaal 1 in.",
-  "dbError": "Gebruik een grootte van maximaal 400 dB en controleer het teken.",
+  "dbError": "Gebruik een grootte van maximaal 480 dB en controleer het teken.",
   "reset": "Resetten",
   "copy": "Resultaten kopiëren",
   "copied": "Gekopieerd",

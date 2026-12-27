@@ -3,13 +3,7 @@ import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { RotateCcw } from "@workspace/ui/icons"
-import {
-  convert,
-  format,
-  sources,
-  type Source,
-  type Reading,
-} from "./core/match"
+import { convert, format, sources, type Source } from "./core/match"
 import type en from "./messages/en.json"
 
 export type Messages = typeof en
@@ -21,14 +15,7 @@ const units = {
   power: " %",
   mismatch: " dB",
 }
-const readings: Reading[] = [
-  "vswr",
-  "loss",
-  "s11",
-  "gamma",
-  "power",
-  "mismatch",
-]
+const readings = [...sources, "mismatch"] as const
 const initial = { vswr: "2", loss: "", s11: "", power: "", gamma: "" }
 export default function VswrCalculator({
   lang,
@@ -54,7 +41,13 @@ export default function VswrCalculator({
   const limit =
     typeof result === "object" &&
     (result.gamma.eq(0) ? m.perfect : result.gamma.eq(1) ? m.total : null)
-  const summary = rows.map((row) => m[row.key] + "\t" + row.value).join("\n")
+  const rtl = lang === "ar" || lang === "he"
+  const summary = rows
+    .map(
+      ({ key, value }) =>
+        m[key] + "\t" + (rtl ? "\u2066" + value + "\u2069" : value)
+    )
+    .join("\n")
   return (
     <div className="grid min-w-0 items-start gap-4 [overflow-wrap:anywhere] lg:grid-cols-[2fr_3fr]">
       <fieldset
@@ -84,6 +77,7 @@ export default function VswrCalculator({
           </label>
           <div className="relative" dir="ltr">
             <Input
+              required
               id={id + "value"}
               dir="ltr"
               autoComplete="off"

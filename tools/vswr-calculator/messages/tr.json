@@ -17,7 +17,7 @@
   "empty": "Eşdeğer ölçümleri görmek için bir ölçüm girin.",
   "invalid": "Belirtilen aralıkta ondalık bir sayı girin.",
   "vswrError": "En az 1 olan bir oran girin.",
-  "dbError": "En fazla 400 dB büyüklük kullanın ve işareti kontrol edin.",
+  "dbError": "En fazla 480 dB büyüklük kullanın ve işareti kontrol edin.",
   "reset": "Sıfırla",
   "copy": "Sonuçları kopyala",
   "copied": "Kopyalandı",

@@ -17,7 +17,7 @@
   "empty": "Inserisci una misura per vedere i valori equivalenti.",
   "invalid": "Inserisci un numero decimale nell’intervallo indicato.",
   "vswrError": "Inserisci un rapporto di almeno 1.",
-  "dbError": "Usa un modulo massimo di 400 dB e controlla il segno.",
+  "dbError": "Usa un modulo massimo di 480 dB e controlla il segno.",
   "reset": "Reimposta",
   "copy": "Copia risultati",
   "copied": "Copiato",
