@@ -1,0 +1,4 @@
+{
+  "name": "Friedman Testi Hesaplayıcı",
+  "description": "Friedman testiyle üç veya daha fazla ilişkili örneklemi karşılaştırın. Tekrarlı ölçümleri yapıştırarak bağ düzeltmeli Q, yaklaşık p değeri, Kendall W ve sıra ortalamalarını bulun."
+}

@@ -69928,6 +69928,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "friedman-test-calculator",
+    category: "math",
+    icon: "chart-no-axes-column-increasing",
+    tags: [
+      "Friedman test",
+      "Friedman ANOVA",
+      "repeated measures",
+      "matched samples",
+      "Kendall's W",
+      "mean rank",
+      "tie correction",
+      "p-value",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة اختبار فريدمان",
+        description:
+          "قارن ثلاث عينات مترابطة أو أكثر باختبار فريدمان. الصق القياسات المتكررة للحصول على Q المصححة للتعادل، وقيمة p تقريبية، ومعامل كندال W ومتوسطات الرتب.",
+      },
+      de: {
+        name: "Friedman-Test-Rechner",
+        description:
+          "Vergleichen Sie drei oder mehr verbundene Stichproben mit dem Friedman-Test. Fügen Sie wiederholte Messungen ein, um bindungskorrigiertes Q, einen approximativen p-Wert, Kendalls W und mittlere Ränge zu erhalten.",
+      },
+      en: {
+        name: "Friedman Test Calculator",
+        description:
+          "Compare three or more related samples with the Friedman test. Paste repeated measurements to get tie-corrected Q, an approximate p-value, Kendall’s W and mean ranks.",
+      },
+      es: {
+        name: "Calculadora de la prueba de Friedman",
+        description:
+          "Compara tres o más muestras relacionadas con la prueba de Friedman. Pega mediciones repetidas para obtener Q corregida por empates, un valor p aproximado, W de Kendall y rangos medios.",
+      },
+      fr: {
+        name: "Calculateur du test de Friedman",
+        description:
+          "Comparez trois échantillons appariés ou plus avec le test de Friedman. Collez des mesures répétées pour obtenir Q corrigé des ex æquo, une valeur p approximative, le W de Kendall et les rangs moyens.",
+      },
+      he: {
+        name: "מחשבון מבחן פרידמן",
+        description:
+          "השוואת שלושה מדגמים קשורים או יותר באמצעות מבחן פרידמן. הדביקו מדידות חוזרות לקבלת Q מתוקן לקשרים, ערך p מקורב, W של קנדל וממוצעי דירוגים.",
+      },
+      hi: {
+        name: "फ्रीडमैन परीक्षण कैलकुलेटर",
+        description:
+          "फ्रीडमैन परीक्षण से तीन या अधिक संबंधित नमूनों की तुलना करें। बार-बार लिए गए माप चिपकाकर बराबर मानों के लिए संशोधित Q, अनुमानित p-मान, केंडल का W और औसत रैंक पाएँ।",
+      },
+      id: {
+        name: "Kalkulator Uji Friedman",
+        description:
+          "Bandingkan tiga atau lebih sampel berhubungan dengan uji Friedman. Tempel pengukuran berulang untuk memperoleh Q terkoreksi nilai sama, nilai p pendekatan, W Kendall, dan peringkat rata-rata.",
+      },
+      it: {
+        name: "Calcolatore del test di Friedman",
+        description:
+          "Confronta tre o più campioni appaiati con il test di Friedman. Incolla misure ripetute per ottenere Q corretto per i pari merito, un valore p approssimato, W di Kendall e ranghi medi.",
+      },
+      ja: {
+        name: "フリードマン検定計算機",
+        description:
+          "3つ以上の対応のある標本をフリードマン検定で比較します。反復測定値を貼り付けると、同順位を補正したQ、近似p値、ケンドールの一致係数W、平均順位を求めます。",
+      },
+      ko: {
+        name: "프리드먼 검정 계산기",
+        description:
+          "프리드먼 검정으로 대응되는 세 개 이상의 표본을 비교합니다. 반복 측정값을 붙여 넣으면 동순위를 보정한 Q, 근사 p값, 켄달의 일치계수 W와 평균 순위를 구합니다.",
+      },
+      ms: {
+        name: "Kalkulator Ujian Friedman",
+        description:
+          "Bandingkan tiga atau lebih sampel berkaitan dengan ujian Friedman. Tampal ukuran berulang untuk mendapatkan Q yang dibetulkan bagi nilai sama, nilai p anggaran, W Kendall dan min pangkat.",
+      },
+      nl: {
+        name: "Friedmantoets-calculator",
+        description:
+          "Vergelijk drie of meer afhankelijke steekproeven met de Friedmantoets. Plak herhaalde metingen voor Q met correctie voor gelijke waarden, een benaderde p-waarde, Kendalls W en gemiddelde rangen.",
+      },
+      no: {
+        name: "Kalkulator for Friedmans test",
+        description:
+          "Sammenlign tre eller flere relaterte utvalg med Friedmans test. Lim inn gjentatte målinger for å få Q korrigert for like verdier, en tilnærmet p-verdi, Kendalls W og gjennomsnittlige ranger.",
+      },
+      pl: {
+        name: "Kalkulator testu Friedmana",
+        description:
+          "Porównaj co najmniej trzy próby zależne testem Friedmana. Wklej powtarzane pomiary, aby uzyskać Q z korektą na rangi wiązane, przybliżoną wartość p, W Kendalla i średnie rangi.",
+      },
+      pt: {
+        name: "Calculadora do teste de Friedman",
+        description:
+          "Compare três ou mais amostras relacionadas com o teste de Friedman. Cole medições repetidas para obter Q corrigido para empates, um valor p aproximado, W de Kendall e postos médios.",
+      },
+      ru: {
+        name: "Калькулятор критерия Фридмана",
+        description:
+          "Сравните три или более связанных выборок с помощью критерия Фридмана. Вставьте повторные измерения, чтобы получить Q с поправкой на связанные ранги, приближённое p-значение, W Кендалла и средние ранги.",
+      },
+      sv: {
+        name: "Kalkylator för Friedmans test",
+        description:
+          "Jämför tre eller fler beroende stickprov med Friedmans test. Klistra in upprepade mätningar för att få Q korrigerat för lika värden, ett approximativt p-värde, Kendalls W och medelranger.",
+      },
+      th: {
+        name: "เครื่องคำนวณการทดสอบฟรีดแมน",
+        description:
+          "เปรียบเทียบกลุ่มตัวอย่างที่สัมพันธ์กันตั้งแต่สามกลุ่มด้วยการทดสอบฟรีดแมน วางข้อมูลวัดซ้ำเพื่อหาค่า Q ที่ปรับอันดับซ้ำ ค่า p โดยประมาณ ค่า W ของเคนดัลล์ และอันดับเฉลี่ย",
+      },
+      tr: {
+        name: "Friedman Testi Hesaplayıcı",
+        description:
+          "Friedman testiyle üç veya daha fazla ilişkili örneklemi karşılaştırın. Tekrarlı ölçümleri yapıştırarak bağ düzeltmeli Q, yaklaşık p değeri, Kendall W ve sıra ortalamalarını bulun.",
+      },
+      vi: {
+        name: "Máy tính kiểm định Friedman",
+        description:
+          "So sánh từ ba mẫu liên quan trở lên bằng kiểm định Friedman. Dán các phép đo lặp lại để nhận Q hiệu chỉnh hạng bằng nhau, giá trị p xấp xỉ, W của Kendall và hạng trung bình.",
+      },
+      "zh-CN": {
+        name: "Friedman 检验计算器",
+        description:
+          "使用 Friedman 检验比较三个或更多相关样本。粘贴重复测量数据，获取经并列秩校正的 Q、近似 p 值、Kendall 协调系数 W 和平均秩。",
+      },
+      "zh-TW": {
+        name: "Friedman 檢定計算機",
+        description:
+          "使用 Friedman 檢定比較三個以上的相關樣本。貼上重複測量資料，取得經同秩校正的 Q、近似 p 值、Kendall 一致性係數 W 及平均秩。",
+      },
+    },
+    relatedGroups: ["data-statistics"],
+    relatedTools: [
+      "wilcoxon-signed-rank-test-calculator",
+      "kruskal-wallis-test-calculator",
+      "paired-t-test-calculator",
+    ],
+  },
+  {
     slug: "fuel-cost-calculator",
     category: "finance",
     icon: "fuel",
@@ -277603,6 +277741,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "note-frequency-calculator",
       "guitar-scale-finder",
       "unit-converter",
+    ],
+  },
+  "friedman-test-calculator": {
+    slug: "friedman-test-calculator",
+    category: "math",
+    icon: "chart-no-axes-column-increasing",
+    tags: [
+      "Friedman test",
+      "Friedman ANOVA",
+      "repeated measures",
+      "matched samples",
+      "Kendall's W",
+      "mean rank",
+      "tie correction",
+      "p-value",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة اختبار فريدمان",
+        description:
+          "قارن ثلاث عينات مترابطة أو أكثر باختبار فريدمان. الصق القياسات المتكررة للحصول على Q المصححة للتعادل، وقيمة p تقريبية، ومعامل كندال W ومتوسطات الرتب.",
+      },
+      de: {
+        name: "Friedman-Test-Rechner",
+        description:
+          "Vergleichen Sie drei oder mehr verbundene Stichproben mit dem Friedman-Test. Fügen Sie wiederholte Messungen ein, um bindungskorrigiertes Q, einen approximativen p-Wert, Kendalls W und mittlere Ränge zu erhalten.",
+      },
+      en: {
+        name: "Friedman Test Calculator",
+        description:
+          "Compare three or more related samples with the Friedman test. Paste repeated measurements to get tie-corrected Q, an approximate p-value, Kendall’s W and mean ranks.",
+      },
+      es: {
+        name: "Calculadora de la prueba de Friedman",
+        description:
+          "Compara tres o más muestras relacionadas con la prueba de Friedman. Pega mediciones repetidas para obtener Q corregida por empates, un valor p aproximado, W de Kendall y rangos medios.",
+      },
+      fr: {
+        name: "Calculateur du test de Friedman",
+        description:
+          "Comparez trois échantillons appariés ou plus avec le test de Friedman. Collez des mesures répétées pour obtenir Q corrigé des ex æquo, une valeur p approximative, le W de Kendall et les rangs moyens.",
+      },
+      he: {
+        name: "מחשבון מבחן פרידמן",
+        description:
+          "השוואת שלושה מדגמים קשורים או יותר באמצעות מבחן פרידמן. הדביקו מדידות חוזרות לקבלת Q מתוקן לקשרים, ערך p מקורב, W של קנדל וממוצעי דירוגים.",
+      },
+      hi: {
+        name: "फ्रीडमैन परीक्षण कैलकुलेटर",
+        description:
+          "फ्रीडमैन परीक्षण से तीन या अधिक संबंधित नमूनों की तुलना करें। बार-बार लिए गए माप चिपकाकर बराबर मानों के लिए संशोधित Q, अनुमानित p-मान, केंडल का W और औसत रैंक पाएँ।",
+      },
+      id: {
+        name: "Kalkulator Uji Friedman",
+        description:
+          "Bandingkan tiga atau lebih sampel berhubungan dengan uji Friedman. Tempel pengukuran berulang untuk memperoleh Q terkoreksi nilai sama, nilai p pendekatan, W Kendall, dan peringkat rata-rata.",
+      },
+      it: {
+        name: "Calcolatore del test di Friedman",
+        description:
+          "Confronta tre o più campioni appaiati con il test di Friedman. Incolla misure ripetute per ottenere Q corretto per i pari merito, un valore p approssimato, W di Kendall e ranghi medi.",
+      },
+      ja: {
+        name: "フリードマン検定計算機",
+        description:
+          "3つ以上の対応のある標本をフリードマン検定で比較します。反復測定値を貼り付けると、同順位を補正したQ、近似p値、ケンドールの一致係数W、平均順位を求めます。",
+      },
+      ko: {
+        name: "프리드먼 검정 계산기",
+        description:
+          "프리드먼 검정으로 대응되는 세 개 이상의 표본을 비교합니다. 반복 측정값을 붙여 넣으면 동순위를 보정한 Q, 근사 p값, 켄달의 일치계수 W와 평균 순위를 구합니다.",
+      },
+      ms: {
+        name: "Kalkulator Ujian Friedman",
+        description:
+          "Bandingkan tiga atau lebih sampel berkaitan dengan ujian Friedman. Tampal ukuran berulang untuk mendapatkan Q yang dibetulkan bagi nilai sama, nilai p anggaran, W Kendall dan min pangkat.",
+      },
+      nl: {
+        name: "Friedmantoets-calculator",
+        description:
+          "Vergelijk drie of meer afhankelijke steekproeven met de Friedmantoets. Plak herhaalde metingen voor Q met correctie voor gelijke waarden, een benaderde p-waarde, Kendalls W en gemiddelde rangen.",
+      },
+      no: {
+        name: "Kalkulator for Friedmans test",
+        description:
+          "Sammenlign tre eller flere relaterte utvalg med Friedmans test. Lim inn gjentatte målinger for å få Q korrigert for like verdier, en tilnærmet p-verdi, Kendalls W og gjennomsnittlige ranger.",
+      },
+      pl: {
+        name: "Kalkulator testu Friedmana",
+        description:
+          "Porównaj co najmniej trzy próby zależne testem Friedmana. Wklej powtarzane pomiary, aby uzyskać Q z korektą na rangi wiązane, przybliżoną wartość p, W Kendalla i średnie rangi.",
+      },
+      pt: {
+        name: "Calculadora do teste de Friedman",
+        description:
+          "Compare três ou mais amostras relacionadas com o teste de Friedman. Cole medições repetidas para obter Q corrigido para empates, um valor p aproximado, W de Kendall e postos médios.",
+      },
+      ru: {
+        name: "Калькулятор критерия Фридмана",
+        description:
+          "Сравните три или более связанных выборок с помощью критерия Фридмана. Вставьте повторные измерения, чтобы получить Q с поправкой на связанные ранги, приближённое p-значение, W Кендалла и средние ранги.",
+      },
+      sv: {
+        name: "Kalkylator för Friedmans test",
+        description:
+          "Jämför tre eller fler beroende stickprov med Friedmans test. Klistra in upprepade mätningar för att få Q korrigerat för lika värden, ett approximativt p-värde, Kendalls W och medelranger.",
+      },
+      th: {
+        name: "เครื่องคำนวณการทดสอบฟรีดแมน",
+        description:
+          "เปรียบเทียบกลุ่มตัวอย่างที่สัมพันธ์กันตั้งแต่สามกลุ่มด้วยการทดสอบฟรีดแมน วางข้อมูลวัดซ้ำเพื่อหาค่า Q ที่ปรับอันดับซ้ำ ค่า p โดยประมาณ ค่า W ของเคนดัลล์ และอันดับเฉลี่ย",
+      },
+      tr: {
+        name: "Friedman Testi Hesaplayıcı",
+        description:
+          "Friedman testiyle üç veya daha fazla ilişkili örneklemi karşılaştırın. Tekrarlı ölçümleri yapıştırarak bağ düzeltmeli Q, yaklaşık p değeri, Kendall W ve sıra ortalamalarını bulun.",
+      },
+      vi: {
+        name: "Máy tính kiểm định Friedman",
+        description:
+          "So sánh từ ba mẫu liên quan trở lên bằng kiểm định Friedman. Dán các phép đo lặp lại để nhận Q hiệu chỉnh hạng bằng nhau, giá trị p xấp xỉ, W của Kendall và hạng trung bình.",
+      },
+      "zh-CN": {
+        name: "Friedman 检验计算器",
+        description:
+          "使用 Friedman 检验比较三个或更多相关样本。粘贴重复测量数据，获取经并列秩校正的 Q、近似 p 值、Kendall 协调系数 W 和平均秩。",
+      },
+      "zh-TW": {
+        name: "Friedman 檢定計算機",
+        description:
+          "使用 Friedman 檢定比較三個以上的相關樣本。貼上重複測量資料，取得經同秩校正的 Q、近似 p 值、Kendall 一致性係數 W 及平均秩。",
+      },
+    },
+    relatedGroups: ["data-statistics"],
+    relatedTools: [
+      "wilcoxon-signed-rank-test-calculator",
+      "kruskal-wallis-test-calculator",
+      "paired-t-test-calculator",
     ],
   },
   "fuel-cost-calculator": {

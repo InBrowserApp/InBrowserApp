@@ -2593,6 +2593,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fret-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator Uji Friedman",
+    slug: "friedman-test-calculator",
+  },
+  {
     category: "finance",
     name: "Kalkulator Biaya BBM",
     slug: "fuel-cost-calculator",

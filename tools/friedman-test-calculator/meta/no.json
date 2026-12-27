@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator for Friedmans test",
+  "description": "Sammenlign tre eller flere relaterte utvalg med Friedmans test. Lim inn gjentatte målinger for å få Q korrigert for like verdier, en tilnærmet p-verdi, Kendalls W og gjennomsnittlige ranger."
+}

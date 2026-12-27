@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur du test de Friedman",
+  "description": "Comparez trois échantillons appariés ou plus avec le test de Friedman. Collez des mesures répétées pour obtenir Q corrigé des ex æquo, une valeur p approximative, le W de Kendall et les rangs moyens."
+}

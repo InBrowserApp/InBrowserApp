@@ -47658,6 +47658,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "friedman-test-calculator",
+    language: "ar",
+  },
+  {
+    slug: "friedman-test-calculator",
+    language: "de",
+  },
+  {
+    slug: "friedman-test-calculator",
+    language: "en",
+  },
+  {
+    slug: "friedman-test-calculator",
+    language: "es",
+  },
+  {
+    slug: "friedman-test-calculator",
+    language: "fr",
+  },
+  {
+    slug: "friedman-test-calculator",
+    language: "he",
+  },
+  {
+    slug: "friedman-test-calculator",
+    language: "hi",
+  },
+  {
+    slug: "friedman-test-calculator",
+    language: "id",
+  },
+  {
+    slug: "friedman-test-calculator",
+    language: "it",
+  },
+  {
+    slug: "friedman-test-calculator",
+    language: "ja",
+  },
+  {
+    slug: "friedman-test-calculator",
+    language: "ko",
+  },
+  {
+    slug: "friedman-test-calculator",
+    language: "ms",
+  },
+  {
+    slug: "friedman-test-calculator",
+    language: "nl",
+  },
+  {
+    slug: "friedman-test-calculator",
+    language: "no",
+  },
+  {
+    slug: "friedman-test-calculator",
+    language: "pl",
+  },
+  {
+    slug: "friedman-test-calculator",
+    language: "pt",
+  },
+  {
+    slug: "friedman-test-calculator",
+    language: "ru",
+  },
+  {
+    slug: "friedman-test-calculator",
+    language: "sv",
+  },
+  {
+    slug: "friedman-test-calculator",
+    language: "th",
+  },
+  {
+    slug: "friedman-test-calculator",
+    language: "tr",
+  },
+  {
+    slug: "friedman-test-calculator",
+    language: "vi",
+  },
+  {
+    slug: "friedman-test-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "friedman-test-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "fuel-cost-calculator",
     language: "ar",
   },

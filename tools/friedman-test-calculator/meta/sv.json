@@ -1,0 +1,4 @@
+{
+  "name": "Kalkylator för Friedmans test",
+  "description": "Jämför tre eller fler beroende stickprov med Friedmans test. Klistra in upprepade mätningar för att få Q korrigerat för lika värden, ett approximativt p-värde, Kendalls W och medelranger."
+}

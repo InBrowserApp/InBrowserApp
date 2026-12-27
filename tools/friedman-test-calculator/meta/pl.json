@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator testu Friedmana",
+  "description": "Porównaj co najmniej trzy próby zależne testem Friedmana. Wklej powtarzane pomiary, aby uzyskać Q z korektą na rangi wiązane, przybliżoną wartość p, W Kendalla i średnie rangi."
+}
