@@ -1,0 +1,4 @@
+{
+  "name": "Treemap erstellen",
+  "description": "Erstelle eine Treemap aus Tabellendaten. Vergleiche Einträge anhand ihrer Fläche, prüfe Gruppensummen und Prozentanteile und lade das Diagramm als PNG oder SVG herunter."
+}

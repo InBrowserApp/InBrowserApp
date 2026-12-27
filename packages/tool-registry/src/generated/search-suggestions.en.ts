@@ -7158,6 +7158,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "treadmill-elevation-gain-calculator",
   },
   {
+    category: "diagram",
+    name: "Treemap Maker",
+    slug: "treemap-maker",
+  },
+  {
     category: "math",
     name: "Triangle Calculator",
     slug: "triangle-calculator",

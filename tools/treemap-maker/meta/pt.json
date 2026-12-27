@@ -1,0 +1,4 @@
+{
+  "name": "Gerador de mapa de árvore",
+  "description": "Cole dados de uma planilha para criar um mapa de árvore. Compare as áreas, confira os totais por grupo e as porcentagens e baixe o gráfico em PNG ou SVG."
+}

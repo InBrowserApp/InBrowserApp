@@ -1,0 +1,4 @@
+{
+  "name": "Generador de mapas de árbol",
+  "description": "Crea un mapa de árbol con datos de una hoja de cálculo. Compara áreas, consulta totales por grupo y porcentajes y descarga el gráfico en PNG o SVG."
+}

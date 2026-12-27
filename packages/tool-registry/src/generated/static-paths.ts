@@ -131654,6 +131654,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "treemap-maker",
+    language: "ar",
+  },
+  {
+    slug: "treemap-maker",
+    language: "de",
+  },
+  {
+    slug: "treemap-maker",
+    language: "en",
+  },
+  {
+    slug: "treemap-maker",
+    language: "es",
+  },
+  {
+    slug: "treemap-maker",
+    language: "fr",
+  },
+  {
+    slug: "treemap-maker",
+    language: "he",
+  },
+  {
+    slug: "treemap-maker",
+    language: "hi",
+  },
+  {
+    slug: "treemap-maker",
+    language: "id",
+  },
+  {
+    slug: "treemap-maker",
+    language: "it",
+  },
+  {
+    slug: "treemap-maker",
+    language: "ja",
+  },
+  {
+    slug: "treemap-maker",
+    language: "ko",
+  },
+  {
+    slug: "treemap-maker",
+    language: "ms",
+  },
+  {
+    slug: "treemap-maker",
+    language: "nl",
+  },
+  {
+    slug: "treemap-maker",
+    language: "no",
+  },
+  {
+    slug: "treemap-maker",
+    language: "pl",
+  },
+  {
+    slug: "treemap-maker",
+    language: "pt",
+  },
+  {
+    slug: "treemap-maker",
+    language: "ru",
+  },
+  {
+    slug: "treemap-maker",
+    language: "sv",
+  },
+  {
+    slug: "treemap-maker",
+    language: "th",
+  },
+  {
+    slug: "treemap-maker",
+    language: "tr",
+  },
+  {
+    slug: "treemap-maker",
+    language: "vi",
+  },
+  {
+    slug: "treemap-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "treemap-maker",
+    language: "zh-TW",
+  },
+  {
     slug: "triangle-calculator",
     language: "ar",
   },

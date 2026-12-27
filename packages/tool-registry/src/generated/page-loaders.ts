@@ -1864,6 +1864,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/transparent-image-trimmer/page"),
   "treadmill-elevation-gain-calculator": () =>
     import("@tool/treadmill-elevation-gain-calculator/page"),
+  "treemap-maker": () => import("@tool/treemap-maker/page"),
   "triangle-calculator": () => import("@tool/triangle-calculator/page"),
   "triathlon-time-calculator": () =>
     import("@tool/triathlon-time-calculator/page"),

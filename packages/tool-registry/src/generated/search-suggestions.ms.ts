@@ -7158,6 +7158,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "treadmill-elevation-gain-calculator",
   },
   {
+    category: "diagram",
+    name: "Pembuat Carta Peta Pokok (Treemap)",
+    slug: "treemap-maker",
+  },
+  {
     category: "math",
     name: "Kalkulator Segi Tiga",
     slug: "triangle-calculator",

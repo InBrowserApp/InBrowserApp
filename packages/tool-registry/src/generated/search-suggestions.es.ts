@@ -7158,6 +7158,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "treadmill-elevation-gain-calculator",
   },
   {
+    category: "diagram",
+    name: "Generador de mapas de árbol",
+    slug: "treemap-maker",
+  },
+  {
     category: "math",
     name: "Calculadora de triángulos",
     slug: "triangle-calculator",
