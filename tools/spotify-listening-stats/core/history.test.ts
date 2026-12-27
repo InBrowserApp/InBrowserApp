@@ -113,6 +113,18 @@ it("opens only matching music history entries from an account archive", async ()
   expect(data.periods.get("2025")!.plays).toBe(4)
   expect(await analyze([input, file([])])).toBe("invalid")
 })
+it("rejects music files that resolve to the same archive path", async () => {
+  const zip = await createZip(
+    [
+      { path: "StreamingHistory_music_0.json", file: file([basic]) },
+      { path: "./StreamingHistory_music_0.json", file: file([full]) },
+    ],
+    0,
+    new AbortController().signal,
+    () => {}
+  )
+  expect(await analyze([new File([zip], "mydata.zip")])).toBe("invalid")
+})
 it("limits bytes before reading and bounds the total record count", async () => {
   function sized(size: number) {
     const fake = file([])

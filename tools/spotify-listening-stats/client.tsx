@@ -153,14 +153,13 @@ function Report({
   const lists = [
     {
       heading: m.topArtists,
-      items: stats.topArtists.map(([name, ms]) => ({ name, ms })),
+      items: stats.topArtists,
     },
     {
       heading: m.topTracks,
-      items: stats.topTracks.map((t) => ({
-        name: t.title + " — " + t.artist,
-        ms: t.time,
-      })),
+      items: stats.topTracks.map(
+        (t) => [t.title + " — " + t.artist, t.time] as const
+      ),
     },
   ]
   function copy() {
@@ -171,8 +170,7 @@ function Report({
       ...lists.flatMap(({ heading, items }) => [
         heading,
         ...items.map(
-          ({ name, ms }, i) =>
-            number(i + 1) + ". " + name + " · " + duration(ms)
+          ([name, ms], i) => number(i + 1) + ". " + name + " · " + duration(ms)
         ),
       ]),
       trendHeading,
@@ -242,7 +240,7 @@ function Report({
           <section key={heading} className={panel}>
             <h2 className="text-base font-semibold">{heading}</h2>
             <ol className="grid gap-3">
-              {items.map(({ name, ms }, i) => (
+              {items.map(([name, ms], i) => (
                 <li
                   key={i}
                   className="grid grid-cols-[auto_1fr_auto] gap-3 tabular-nums"

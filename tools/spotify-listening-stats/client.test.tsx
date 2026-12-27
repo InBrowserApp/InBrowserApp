@@ -54,6 +54,9 @@ it("loads an example and copies the selected year, then clears", async () => {
   await screen.findByText(m.copied)
   expect(copy).toHaveBeenLastCalledWith(expect.stringContaining("10 min"))
   click(m.clear)
+  expect(document.activeElement).toBe(
+    screen.getByRole("button", { name: m.chooseFile })
+  )
   expect(screen.queryByText(m.months)).toBeNull()
 })
 it("cancels prior imports, handles failures and includes short plays", async () => {

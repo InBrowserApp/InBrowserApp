@@ -82,11 +82,19 @@ export async function analyze(files: File[]): Promise<Result> {
   if (!zipped && !files.every((f) => /\.json$/i.test(f.name))) return "invalid"
   const zip = zipped ? await openZipArchive(files[0]!) : undefined
   try {
-    const sources = zip
-      ? zip.entries
-          .filter((e) => e.kind === "file" && historyFile.test(e.path))
-          .map((e) => ({ size: e.size, read: () => zip.readEntry(e.path) }))
-      : files.map((file) => ({ size: file.size, read: () => file }))
+    const sources = []
+    if (zip) {
+      const paths = new Set<string>()
+      for (const { path, kind, size } of zip.entries) {
+        if (kind !== "file" || !historyFile.test(path)) continue
+        if (paths.has(path)) return "invalid"
+        paths.add(path)
+        sources.push({ size, read: () => zip.readEntry(path) })
+      }
+    } else {
+      for (const file of files)
+        sources.push({ size: file.size, read: () => file })
+    }
     const mib = 1024 * 1024
     if (
       sources.some((f) => f.size > 32 * mib) ||
@@ -98,9 +106,8 @@ export async function analyze(files: File[]): Promise<Result> {
     let skipped = 0
     const decoder = new TextDecoder("utf-8", { fatal: true })
     for (const source of sources) {
-      const rows: unknown = JSON.parse(
-        decoder.decode(await (await source.read()).arrayBuffer())
-      )
+      const blob = await source.read()
+      const rows: unknown = JSON.parse(decoder.decode(await blob.arrayBuffer()))
       if (!Array.isArray(rows)) return "invalid"
       if (all.plays + skipped + rows.length > 500000) return "large"
       for (const row of rows) {
