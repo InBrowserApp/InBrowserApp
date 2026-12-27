@@ -1,0 +1,4 @@
+{
+  "name": "JSON to Python Dictionary",
+  "description": "Convert JSON to a Python dict or list with True, False and None. Preserve large integer IDs and nested data. Copy the literal or download a .py file."
+}

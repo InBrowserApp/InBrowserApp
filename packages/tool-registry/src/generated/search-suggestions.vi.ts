@@ -3449,6 +3449,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "Chuyển JSON sang từ điển Python",
+    slug: "json-to-python-dict",
+  },
+  {
+    category: "json",
     name: "Chuyển JSON thành Rust Struct",
     slug: "json-to-rust",
   },

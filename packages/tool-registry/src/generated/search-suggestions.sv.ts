@@ -3449,6 +3449,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSON till Python-ordbok",
+    slug: "json-to-python-dict",
+  },
+  {
+    category: "json",
     name: "JSON till Rust-strukturer",
     slug: "json-to-rust",
   },

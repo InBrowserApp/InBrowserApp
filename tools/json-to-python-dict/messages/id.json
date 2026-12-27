@@ -1,0 +1,20 @@
+{
+  "input": "Masukan JSON",
+  "inputHint": "Tempel objek atau array JSON",
+  "openFile": "Buka JSON",
+  "example": "Muat contoh",
+  "clear": "Hapus",
+  "output": "dict atau list Python",
+  "empty": "Tempel JSON atau muat contoh untuk melihat pratinjau kode Python.",
+  "copy": "Salin kode",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin",
+  "download": "Unduh .py",
+  "hint": "Salin nilainya langsung. Berkas yang diunduh menetapkan nilai tersebut ke data.",
+  "invalidJson": "Periksa sintaks JSON dan escape Unicode. Hapus kunci duplikat.",
+  "root": "Gunakan objek atau array JSON sebagai nilai terluar.",
+  "number": "Gunakan bilangan bulat hingga 4.300 digit dan nilai dalam rentang float Python. Apit pengenal yang lebih panjang dengan tanda kutip.",
+  "large": "Gunakan JSON UTF-8 hingga 256 KiB, 32 tingkat, dan 20.000 entri.",
+  "reading": "Membaca berkas…",
+  "fileError": "Berkas ini tidak dapat dibaca. Pilih berkas JSON UTF-8."
+}

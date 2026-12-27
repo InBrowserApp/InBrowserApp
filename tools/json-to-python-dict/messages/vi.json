@@ -1,0 +1,20 @@
+{
+  "input": "Đầu vào JSON",
+  "inputHint": "Dán đối tượng hoặc mảng JSON",
+  "openFile": "Mở JSON",
+  "example": "Tải ví dụ",
+  "clear": "Xóa",
+  "output": "dict hoặc list Python",
+  "empty": "Dán JSON hoặc tải ví dụ để xem trước mã Python.",
+  "copy": "Sao chép mã",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại",
+  "download": "Tải xuống .py",
+  "hint": "Sao chép trực tiếp giá trị. Tệp tải xuống gán giá trị đó cho data.",
+  "invalidJson": "Kiểm tra cú pháp JSON và chuỗi thoát Unicode. Xóa các khóa trùng lặp.",
+  "root": "Dùng đối tượng hoặc mảng JSON làm giá trị ngoài cùng.",
+  "number": "Dùng số nguyên tối đa 4.300 chữ số và giá trị trong phạm vi float của Python. Đặt mã định danh dài hơn trong dấu ngoặc kép.",
+  "large": "Dùng JSON UTF-8 tối đa 256 KiB, 32 cấp và 20.000 mục.",
+  "reading": "Đang đọc tệp…",
+  "fileError": "Không thể đọc tệp này. Hãy chọn tệp JSON UTF-8."
+}

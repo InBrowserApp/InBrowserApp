@@ -63390,6 +63390,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "json-to-python-dict",
+    language: "ar",
+  },
+  {
+    slug: "json-to-python-dict",
+    language: "de",
+  },
+  {
+    slug: "json-to-python-dict",
+    language: "en",
+  },
+  {
+    slug: "json-to-python-dict",
+    language: "es",
+  },
+  {
+    slug: "json-to-python-dict",
+    language: "fr",
+  },
+  {
+    slug: "json-to-python-dict",
+    language: "he",
+  },
+  {
+    slug: "json-to-python-dict",
+    language: "hi",
+  },
+  {
+    slug: "json-to-python-dict",
+    language: "id",
+  },
+  {
+    slug: "json-to-python-dict",
+    language: "it",
+  },
+  {
+    slug: "json-to-python-dict",
+    language: "ja",
+  },
+  {
+    slug: "json-to-python-dict",
+    language: "ko",
+  },
+  {
+    slug: "json-to-python-dict",
+    language: "ms",
+  },
+  {
+    slug: "json-to-python-dict",
+    language: "nl",
+  },
+  {
+    slug: "json-to-python-dict",
+    language: "no",
+  },
+  {
+    slug: "json-to-python-dict",
+    language: "pl",
+  },
+  {
+    slug: "json-to-python-dict",
+    language: "pt",
+  },
+  {
+    slug: "json-to-python-dict",
+    language: "ru",
+  },
+  {
+    slug: "json-to-python-dict",
+    language: "sv",
+  },
+  {
+    slug: "json-to-python-dict",
+    language: "th",
+  },
+  {
+    slug: "json-to-python-dict",
+    language: "tr",
+  },
+  {
+    slug: "json-to-python-dict",
+    language: "vi",
+  },
+  {
+    slug: "json-to-python-dict",
+    language: "zh-CN",
+  },
+  {
+    slug: "json-to-python-dict",
+    language: "zh-TW",
+  },
+  {
     slug: "json-to-rust",
     language: "ar",
   },

@@ -1,0 +1,20 @@
+{
+  "input": "JSON 輸入",
+  "inputHint": "貼上 JSON 物件或陣列",
+  "openFile": "開啟 JSON",
+  "example": "載入範例",
+  "clear": "清除",
+  "output": "Python dict 或 list",
+  "empty": "貼上 JSON 或載入範例以預覽 Python 程式碼。",
+  "copy": "複製程式碼",
+  "copied": "已複製",
+  "failed": "複製失敗",
+  "download": "下載 .py",
+  "hint": "直接複製值。下載的檔案會將它指定給 data。",
+  "invalidJson": "檢查 JSON 語法及 Unicode 跳脫字元，並移除重複的鍵。",
+  "root": "最外層值必須是 JSON 物件或陣列。",
+  "number": "整數最多 4,300 位，數值須在 Python float 範圍內。較長的識別碼請加上引號。",
+  "large": "JSON 須為 UTF-8 編碼，最多 256 KiB、32 層及 20,000 個項目。",
+  "reading": "正在讀取檔案…",
+  "fileError": "無法讀取此檔案。請選擇 UTF-8 編碼的 JSON 檔案。"
+}

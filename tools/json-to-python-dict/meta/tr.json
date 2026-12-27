@@ -1,0 +1,4 @@
+{
+  "name": "JSON’dan Python sözlüğüne",
+  "description": "JSON verisini True, False ve None içeren bir Python dict veya list değerine dönüştürün. Büyük tam sayı kimliklerini ve iç içe verileri koruyun. Literali kopyalayın veya .py dosyası indirin."
+}

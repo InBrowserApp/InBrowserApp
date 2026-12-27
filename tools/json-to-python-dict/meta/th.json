@@ -1,0 +1,4 @@
+{
+  "name": "แปลง JSON เป็นพจนานุกรม Python",
+  "description": "แปลง JSON เป็น dict หรือ list ของ Python พร้อม True, False และ None โดยคง ID จำนวนเต็มขนาดใหญ่และข้อมูลซ้อนกัน คัดลอก literal หรือดาวน์โหลดไฟล์ .py"
+}

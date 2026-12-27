@@ -1,0 +1,4 @@
+{
+  "name": "JSON na słownik Pythona",
+  "description": "Konwertuj JSON na słownik lub listę Pythona z wartościami True, False i None. Zachowaj duże identyfikatory całkowite i zagnieżdżone dane. Skopiuj literał lub pobierz plik .py."
+}

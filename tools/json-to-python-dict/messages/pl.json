@@ -1,0 +1,20 @@
+{
+  "input": "Dane JSON",
+  "inputHint": "Wklej obiekt lub tablicę JSON",
+  "openFile": "Otwórz JSON",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść",
+  "output": "Słownik lub lista Pythona",
+  "empty": "Wklej JSON lub wczytaj przykład, aby zobaczyć kod Pythona.",
+  "copy": "Kopiuj kod",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "download": "Pobierz .py",
+  "hint": "Skopiuj wartość bezpośrednio. Pobrany plik przypisuje ją do zmiennej data.",
+  "invalidJson": "Sprawdź składnię JSON i sekwencje ucieczki Unicode. Usuń zduplikowane klucze.",
+  "root": "Użyj obiektu lub tablicy JSON jako wartości najwyższego poziomu.",
+  "number": "Użyj liczb całkowitych do 4 300 cyfr i wartości z zakresu typu float Pythona. Dłuższe identyfikatory ujmij w cudzysłów.",
+  "large": "Użyj maksymalnie 256 KiB danych JSON w UTF-8, 32 poziomów i 20 000 elementów.",
+  "reading": "Odczytywanie pliku…",
+  "fileError": "Nie udało się odczytać pliku. Wybierz plik JSON w kodowaniu UTF-8."
+}

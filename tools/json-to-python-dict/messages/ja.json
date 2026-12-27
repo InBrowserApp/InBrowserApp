@@ -1,0 +1,20 @@
+{
+  "input": "JSON 入力",
+  "inputHint": "JSON オブジェクトまたは配列を貼り付け",
+  "openFile": "JSON を開く",
+  "example": "例を読み込む",
+  "clear": "クリア",
+  "output": "Python の dict または list",
+  "empty": "JSON を貼り付けるか例を読み込むと、Python コードをプレビューできます。",
+  "copy": "コードをコピー",
+  "copied": "コピーしました",
+  "failed": "コピーに失敗しました",
+  "download": ".py をダウンロード",
+  "hint": "値をそのままコピーできます。ダウンロードしたファイルでは data に値が代入されます。",
+  "invalidJson": "JSON の構文と Unicode エスケープを確認し、重複するキーを削除してください。",
+  "root": "最上位の値には JSON オブジェクトまたは配列を使用してください。",
+  "number": "整数は最大 4,300 桁、数値は Python の float の範囲内にしてください。長い識別子は引用符で囲んでください。",
+  "large": "UTF-8 の JSON は最大 256 KiB、32 階層、20,000 項目です。",
+  "reading": "ファイルを読み込み中…",
+  "fileError": "ファイルを読み込めませんでした。UTF-8 の JSON ファイルを選択してください。"
+}

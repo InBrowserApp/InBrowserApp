@@ -1,0 +1,4 @@
+{
+  "name": "JSON till Python-ordbok",
+  "description": "Konvertera JSON till en Python-dict eller lista med True, False och None. Bevara stora heltals-ID:n och nästlade data. Kopiera literalen eller ladda ner en .py-fil."
+}

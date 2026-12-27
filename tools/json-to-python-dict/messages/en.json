@@ -1,0 +1,20 @@
+{
+  "input": "JSON input",
+  "inputHint": "Paste a JSON object or array",
+  "openFile": "Open JSON",
+  "example": "Load example",
+  "clear": "Clear",
+  "output": "Python dict or list",
+  "empty": "Paste JSON or load the example to preview Python code.",
+  "copy": "Copy code",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "download": "Download .py",
+  "hint": "Copy the value directly. The downloaded file assigns it to data.",
+  "invalidJson": "Check the JSON syntax and Unicode escapes. Remove any duplicate keys.",
+  "root": "Use a JSON object or array as the outermost value.",
+  "number": "Use integers of up to 4,300 digits and values within the Python float range. Quote longer identifiers.",
+  "large": "Use up to 256 KiB of UTF-8 JSON, 32 levels and 20,000 entries.",
+  "reading": "Reading file…",
+  "fileError": "Could not read this file. Choose a UTF-8 JSON file."
+}

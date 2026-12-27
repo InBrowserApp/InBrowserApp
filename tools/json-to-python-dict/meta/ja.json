@@ -1,0 +1,4 @@
+{
+  "name": "JSON を Python 辞書に変換",
+  "description": "JSON を True、False、None を含む Python の dict または list に変換します。大きな整数 ID とネストされたデータを保持し、リテラルをコピーするか .py ファイルをダウンロードできます。"
+}
