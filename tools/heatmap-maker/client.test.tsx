@@ -66,6 +66,37 @@ test("handles decimal commas, headers, directive and missing values", () => {
     grid: [[12000, 34000]],
   })
 })
+
+test("preserves missing observations in a single column", () => {
+  expect(analyze("1\n\n3\n", "en", bare)).toMatchObject({
+    grid: [[10000], [null], [30000]],
+    vertical: ["1", "2", "3"],
+  })
+  expect(
+    analyze("Value\r\n\r\n0\r\n", "en", { ...bare, columns: true })
+  ).toMatchObject({
+    grid: [[null], [0]],
+    horizontal: ["Value"],
+  })
+  expect(analyze("sep=;\n\n", "en", named).kind).toBe("empty")
+})
+test("resolves ambiguous punctuation using the entire grid", () => {
+  expect(analyze("City,Sales;2025\nA,12\nB,34", "en", named)).toMatchObject({
+    grid: [[120000], [340000]],
+    horizontal: ["Sales;2025"],
+  })
+  expect(
+    analyze("Price, €;Mass, kg\n1,2;3,4\n2,4;5,6", "de", {
+      ...bare,
+      columns: true,
+    })
+  ).toMatchObject({
+    grid: [
+      [12000, 34000],
+      [24000, 56000],
+    ],
+  })
+})
 test("rejects malformed grids and retains input positions", () => {
   for (const text of ["", "sep=;\n\n", ";;"])
     expect(analyze(text, "en", bare).kind).toBe("empty")

@@ -36,18 +36,27 @@ export function analyze(
   try {
     let separator = delimiters[delimiter]
     if (!separator && !/^\uFEFF?sep=/i.test(text)) {
-      // Prefer spreadsheet tabs and semicolons over decimal commas.
-      const first = text
-        .split(/[\r\n]/)
-        .find((line) => line.trim())!
-        .replace(/"[^"]*"/g, "")
-      if (first.includes("\t")) separator = "\t"
-      else if (first.includes(";")) separator = ";"
+      // Prefer tabs and semicolons over decimal commas only if all
+      // records agree. A separator in a header can be part of its name.
+      const lines = text
+        .replace(/"[^"]*"/g, "x")
+        .split(/[\r\n]+/)
+        .filter(Boolean)
+      separator =
+        ["\t", ";"].find((sep) => {
+          const width = lines[0]!.split(sep).length
+          return (
+            width > 1 && lines.every((line) => line.split(sep).length === width)
+          )
+        }) ?? ""
     }
     const csv = parseCsv(text, "", "utf-8", separator || undefined)
+    // A blank record is a missing cell in a single-column spreadsheet.
+    const single = !rows && csv.rows.every((cells) => cells.length === 1)
     const start = csv.format.directive ? 2 : 1
     for (const [i, cells] of csv.rows.entries()) {
-      if (!csv.blankRows?.has(i)) records.push({ cells, row: i + start })
+      if (single || !csv.blankRows?.has(i))
+        records.push({ cells, row: i + start })
     }
   } catch {
     return { kind: "format" } as const
@@ -98,15 +107,15 @@ export function analyze(
     }
     grid.push(values)
   }
-  const data = grid.flat().filter((v) => v !== null)
-  if (!data.length) return empty
+  const range = limits(grid.flat())
+  if (!range) return empty
   return {
     kind: "valid",
     grid,
     horizontal,
     vertical,
-    low: Math.min(...data),
-    high: Math.max(...data),
+    low: range[0],
+    high: range[1],
     corner,
   } as const
 }
@@ -114,6 +123,7 @@ export type Grid = Extract<ReturnType<typeof analyze>, { kind: "valid" }>
 
 function limits(values: Value[]) {
   const nums = values.filter((v) => v !== null)
+  if (!nums.length) return undefined
   return [Math.min(...nums), Math.max(...nums)] as const
 }
 

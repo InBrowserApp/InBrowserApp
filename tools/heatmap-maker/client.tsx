@@ -1,4 +1,3 @@
-import { Values } from "./table"
 import { useEffect, useId, useMemo, useRef, useState } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Label } from "@workspace/ui/components/ui/label"
@@ -23,9 +22,11 @@ import {
   type Options,
 } from "./core/grid"
 import { Plot } from "./chart"
+import { Values } from "./table"
 import type english from "./messages/en.json"
 export type Messages = typeof english
 
+const defaultOptions: Options = { columns: true, rows: true, delimiter: "auto" }
 const card =
   "grid min-w-0 content-start gap-3 rounded-xl border bg-card p-4 sm:p-5"
 
@@ -41,11 +42,7 @@ export default function HeatmapMaker({
   const svg = useRef<SVGSVGElement>(null)
   const example = m.sampleHeader + "\n" + sampleRows
   const [text, setText] = useState(example)
-  const [options, setOptions] = useState<Options>({
-    columns: true,
-    rows: true,
-    delimiter: "auto",
-  })
+  const [options, setOptions] = useState(defaultOptions)
   const [mode, setMode] = useState<Mode>("global")
   const [show, setShow] = useState(true)
   const [title, setTitle] = useState("")
@@ -98,7 +95,7 @@ export default function HeatmapMaker({
             onClick={() => {
               edit(empty ? example : "")
               if (empty) {
-                setOptions({ columns: true, rows: true, delimiter: "auto" })
+                setOptions(defaultOptions)
                 setTitle("")
                 setMode("global")
                 setShow(true)

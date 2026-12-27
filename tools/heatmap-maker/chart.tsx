@@ -44,16 +44,7 @@ function Missing({
     <g>
       <rect x={x} y={y} width={width} height={height} rx={3} fill="#edf0f3" />
       <path
-        d={
-          "M" +
-          (x + 3) +
-          " " +
-          (y + height - 3) +
-          " L" +
-          (x + width - 3) +
-          " " +
-          (y + 3)
-        }
+        d={`M${x + 3} ${y + height - 3} L${x + width - 3} ${y + 3}`}
         stroke="#6b7986"
         strokeWidth={2}
       />
