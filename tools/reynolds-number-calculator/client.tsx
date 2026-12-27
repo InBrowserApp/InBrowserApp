@@ -29,7 +29,8 @@ export default function ReynoldsNumberCalculator({
   const id = useId()
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
-  const [pipe, setPipe] = useState(true)
+  const [geometry, setGeometry] = useState<"pipe" | "general">("pipe")
+  const pipe = geometry === "pipe"
   const [fluid, setFluid] = useState<Fluid>("water")
   const [input, setInput] = useState(example)
   const [selected, setSelected] = useState(defaults)
@@ -40,9 +41,10 @@ export default function ReynoldsNumberCalculator({
   const iso = (v: string) =>
     lang === "ar" || lang === "he" ? "\u2066" + v + "\u2069" : v
   const fields = activeFields(fluid)
+  const re = result ? (pipe ? result.pipePrefix : "") + result.re : "—"
   const copy = result
     ? [
-        pipe ? m.pipe : m.general,
+        m[geometry],
         ...fields.map(
           (k) => label(k) + " · " + iso(input[k].trim() + " " + selected[k])
         ),
@@ -51,7 +53,7 @@ export default function ReynoldsNumberCalculator({
           ? []
           : [m.kinematic + " · " + iso(result.nu)]),
         iso(formula),
-        m.re + " · " + iso(result.re),
+        m.re + " · " + iso(re),
         ...(pipe ? [m.regime + " · " + m[result.regime]] : []),
       ].join("\n")
     : ""
@@ -71,7 +73,9 @@ export default function ReynoldsNumberCalculator({
             inputMode="decimal"
             value={input[k]}
             aria-invalid={error}
-            aria-describedby={error ? id + k + "error" : undefined}
+            aria-describedby={
+              id + k + "unit" + (error ? " " + id + k + "error" : "")
+            }
             onChange={(e) =>
               setInput({
                 ...input,
@@ -79,6 +83,9 @@ export default function ReynoldsNumberCalculator({
               })
             }
           />
+          <span id={id + k + "unit"} hidden>
+            {selected[k]}
+          </span>
           <select
             className={selectClass + " w-28 shrink-0"}
             dir="ltr"
@@ -116,9 +123,9 @@ export default function ReynoldsNumberCalculator({
               key={k}
               size="sm"
               className={action}
-              variant={pipe === (k === "pipe") ? "default" : "outline"}
-              aria-pressed={pipe === (k === "pipe")}
-              onClick={() => setPipe(k === "pipe")}
+              variant={geometry === k ? "default" : "outline"}
+              aria-pressed={geometry === k}
+              onClick={() => setGeometry(k)}
             >
               {m[k]}
             </Button>
@@ -150,7 +157,7 @@ export default function ReynoldsNumberCalculator({
             setInput(example)
             setSelected(defaults)
             setFluid("water")
-            setPipe(true)
+            setGeometry("pipe")
           }}
         >
           {m.reset}
@@ -160,7 +167,7 @@ export default function ReynoldsNumberCalculator({
         <div className="grid gap-1" role="status" aria-atomic="true">
           <h2 className="text-sm font-medium">{m.re}</h2>
           <p className="justify-self-start text-3xl font-semibold" dir="ltr">
-            {result?.re ?? "—"}
+            {re}
           </p>
           {pipe && result && (
             <p className="text-sm">

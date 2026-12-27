@@ -28,11 +28,13 @@ function flow(
 }
 test("uses room temperature water and air viscosities", () => {
   expect(flow({}, "water").result).toEqual({
+    pipePrefix: "",
     re: "24,900.398",
     regime: "turbulent",
     nu: "1.004 cSt",
   })
   expect(flow({}, "air").result).toEqual({
+    pipePrefix: "",
     re: "1,655.6291",
     regime: "laminar",
     nu: "15.1 cSt",
@@ -42,11 +44,13 @@ test("classifies before rounding and includes both transition boundaries", () =>
   for (const length of ["2.3", "4"])
     expect(flow({ length }).result?.regime).toBe("transition")
   expect(flow({ length: "2.299999999" }).result).toMatchObject({
-    re: "<2,300",
+    pipePrefix: "<",
+    re: "2,300",
     regime: "laminar",
   })
   expect(flow({ length: "4.000000001" }).result).toMatchObject({
-    re: ">4,000",
+    pipePrefix: ">",
+    re: "4,000",
     regime: "turbulent",
   })
   expect(flow({ speed: "-0" }).result).toMatchObject({
@@ -99,6 +103,10 @@ test("resets measurements, hides pipe guidance and copies the selected inputs", 
   set(m.fluid, "dynamic")
   set(m.density, "0")
   screen.getByText(m.positive)
+  screen.getByRole("textbox", {
+    name: m.density,
+    description: "kg/m³ " + m.positive,
+  })
   expect(
     screen.getByRole<HTMLButtonElement>("button", { name: m.copy }).disabled
   ).toBe(true)
@@ -109,6 +117,7 @@ test("resets measurements, hides pipe guidance and copies the selected inputs", 
   screen.getByText(m.nonnegative)
   set(m.mean, "1")
   set(m.unit.replace("{field}", m.diameter), "in")
+  screen.getByRole("textbox", { name: m.diameter, description: "in" })
   fireEvent.click(screen.getByText(m.general))
   screen.getByLabelText(m.speed)
   screen.getByLabelText(m.length)
@@ -139,6 +148,22 @@ test("accepts scientific viscosity values and formats extremes without overflow"
   expect(
     flow({ kinematic: "1.004e-6" }, "kinematic", { kinematic: "m²/s" }).result
   ).toEqual(flow({}, "water").result)
+  expect(
+    flow({ kinematic: "1e−6" }, "kinematic", { kinematic: "m²/s" }, "de").result
+  ).toEqual(flow({}, "kinematic", {}, "de").result)
   expect(flow({ speed: "1e300", length: "1e200" }).result?.re).toBe("1E503")
   expect(flow({ speed: "1e-300", length: "1e-200" }).result?.re).toBe("1E-497")
+})
+
+test("reserves rounded boundary hints for pipe flow", () => {
+  render(<Client lang="en" messages={m} />)
+  fireEvent.change(screen.getByLabelText(m.fluid), {
+    target: { value: "kinematic" },
+  })
+  fireEvent.change(screen.getByLabelText(m.diameter), {
+    target: { value: "2.299999999" },
+  })
+  screen.getByText("<2,300")
+  fireEvent.click(screen.getByText(m.general))
+  screen.getByText("2,300")
 })

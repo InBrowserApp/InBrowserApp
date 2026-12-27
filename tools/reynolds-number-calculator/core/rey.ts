@@ -37,8 +37,7 @@ function regime(re: Decimal): "still" | "laminar" | "transition" | "turbulent" {
   if (re.lt(2300)) return "laminar"
   return re.lte(4000) ? "transition" : "turbulent"
 }
-function format(n: Decimal, lang: string) {
-  const value = n.toSignificantDigits(8)
+function format(value: Decimal, lang: string) {
   // Scale before converting to a JS number, even if the ratio exceeds its range.
   const scientific = value.e < -4 || value.e >= 10
   const mantissa = scientific ? value.div(new D(10).pow(value.e)) : value
@@ -62,7 +61,9 @@ export function calculate(
     const parsed =
       raw.length <= 20
         ? parseDecimalText(
-            raw.replace(/[０-９．，＋－]/g, (c) => c.normalize("NFKC")),
+            raw
+              .replaceAll("−", "-")
+              .replace(/[０-９．，＋－]/g, (c) => c.normalize("NFKC")),
             lang,
             { allowGrouping: false }
           )
@@ -94,9 +95,10 @@ export function calculate(
   return {
     invalid,
     result: {
-      re: prefix + format(re, lang),
+      re: format(rounded, lang),
+      pipePrefix: prefix,
       regime: regime(re),
-      nu: format(nu.times(1e6), lang) + " cSt",
+      nu: format(nu.times(1e6).toSignificantDigits(8), lang) + " cSt",
     },
   }
 }
