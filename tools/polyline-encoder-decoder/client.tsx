@@ -29,7 +29,8 @@ export default function PolylineConverter({
   const output = result?.output ?? ""
   const error = result?.error
   function update(text: string) {
-    setInputs(text ? { ...inputs, [mode]: text } : { encode: "", decode: "" })
+    // Only edits invalidate the other draft. Toggling alone must not round the source.
+    setInputs({ encode: "", decode: "", [mode]: text })
   }
   return (
     <fieldset
@@ -47,7 +48,8 @@ export default function PolylineConverter({
               variant={mode === k ? "default" : "ghost"}
               onClick={() => {
                 if (k !== mode) {
-                  if (output) setInputs({ ...inputs, [k]: output })
+                  if (output && !inputs[k])
+                    setInputs({ ...inputs, [k]: output })
                   setMode(k)
                 }
               }}
@@ -60,7 +62,10 @@ export default function PolylineConverter({
           {m.precision}
           <select
             value={precision}
-            onChange={(e) => setPrecision(Number(e.target.value))}
+            onChange={(e) => {
+              setPrecision(Number(e.target.value))
+              if (value) update(value)
+            }}
             className="h-11 rounded-lg border border-input bg-background px-3 text-base dark:scheme-dark"
           >
             <option value={5}>5</option>

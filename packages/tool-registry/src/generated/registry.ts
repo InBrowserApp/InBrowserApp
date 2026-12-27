@@ -131578,9 +131578,9 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "Dekoduj polilinię Google Maps do współrzędnych geograficznych lub zakoduj listę współrzędnych. Podejrzyj trasę offline z dokładnością do 5 lub 6 miejsc po przecinku (polyline6).",
       },
       pt: {
-        name: "Codificador e descodificador de polilinhas",
+        name: "Codificador e decodificador de polilinhas",
         description:
-          "Descodifique uma polilinha do Google Maps em latitude e longitude ou codifique uma lista de coordenadas. Pré-visualize o percurso offline com 5 ou 6 casas decimais (polyline6).",
+          "Decodifique uma polilinha do Google Maps em latitude e longitude ou codifique uma lista de coordenadas. Visualize a rota offline com 5 ou 6 casas decimais (polyline6).",
       },
       ru: {
         name: "Кодировщик и декодировщик полилиний",
@@ -320538,9 +320538,9 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "Dekoduj polilinię Google Maps do współrzędnych geograficznych lub zakoduj listę współrzędnych. Podejrzyj trasę offline z dokładnością do 5 lub 6 miejsc po przecinku (polyline6).",
       },
       pt: {
-        name: "Codificador e descodificador de polilinhas",
+        name: "Codificador e decodificador de polilinhas",
         description:
-          "Descodifique uma polilinha do Google Maps em latitude e longitude ou codifique uma lista de coordenadas. Pré-visualize o percurso offline com 5 ou 6 casas decimais (polyline6).",
+          "Decodifique uma polilinha do Google Maps em latitude e longitude ou codifique uma lista de coordenadas. Visualize a rota offline com 5 ou 6 casas decimais (polyline6).",
       },
       ru: {
         name: "Кодировщик и декодировщик полилиний",

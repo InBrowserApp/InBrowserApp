@@ -4904,7 +4904,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
-    name: "Codificador e descodificador de polilinhas",
+    name: "Codificador e decodificador de polilinhas",
     slug: "polyline-encoder-decoder",
   },
   {

@@ -70,39 +70,30 @@ export function convert(raw: string, mode: Mode, precision: number) {
   return { output, points }
 }
 
-// Split the preview at the date line instead of drawing across the whole world.
+// Keep adjacent longitudes together across the date line, for display only.
 export function route(points: Position[]): Feature[] {
-  const first = points[0]!,
-    last = points.at(-1)!
+  let previous = points[0]![0]
+  const coordinates = points.map(([lon, lat]): Position => {
+    previous = lon + 360 * Math.round((previous - lon) / 360)
+    return [previous, lat]
+  })
+  const first = coordinates[0]!
   const features: Feature[] = [
     {
       type: "Feature",
       properties: {},
       geometry: {
         type: "MultiPoint",
-        coordinates: points.length === 1 ? [first] : [first, last],
+        coordinates:
+          coordinates.length === 1 ? [first] : [first, coordinates.at(-1)!],
       },
     },
   ]
-  if (points.length === 1) return features
-  const lines: Position[][] = [[first]]
-  for (let i = 1; i < points.length; i++) {
-    const [x, y] = points[i - 1]!,
-      next = points[i]!
-    const jump = next[0] - x
-    if (Math.abs(jump) > 180) {
-      const edge = x > 0 ? 180 : -180
-      const dx = jump + 2 * edge
-      const latitude = dx ? y + ((next[1] - y) * (edge - x)) / dx : y
-      lines.at(-1)!.push([edge, latitude])
-      lines.push([[-edge, latitude]])
-    }
-    lines.at(-1)!.push(next)
-  }
-  features.push({
-    type: "Feature",
-    properties: {},
-    geometry: { type: "MultiLineString", coordinates: lines },
-  })
+  if (coordinates.length > 1)
+    features.push({
+      type: "Feature",
+      properties: {},
+      geometry: { type: "LineString", coordinates },
+    })
   return features
 }

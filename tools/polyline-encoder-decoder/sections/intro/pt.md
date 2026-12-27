@@ -1,8 +1,8 @@
-## Como descodificar um percurso
+## Como decodificar uma rota
 
-Escolha **Descodificar** e cole a polilinha codificada obtida numa resposta de cálculo de percurso. Copie as coordenadas resultantes ou verifique a forma no mapa offline. Cada linha começa pela latitude e depois a longitude. O GeoJSON usa a ordem inversa. Se já tiver um percurso GeoJSON, abra-o no [visualizador de GeoJSON](../geojson-viewer/).
+Escolha **Decodificar** e cole a polilinha codificada obtida em uma resposta de cálculo de rotas. Copie as coordenadas resultantes ou confira a forma no mapa offline. Cada linha começa com a latitude, seguida da longitude. O GeoJSON usa a ordem inversa. Se você já tiver uma rota GeoJSON, abra-a no [visualizador de GeoJSON](../geojson-viewer/).
 
-Por exemplo, o [exemplo do Google Maps](https://developers.google.com/maps/documentation/utilities/polylinealgorithm?hl=pt) com cinco casas decimais é descodificado em três pontos:
+O [exemplo do Google Maps](https://developers.google.com/maps/documentation/utilities/polylinealgorithm?hl=pt-br) com cinco casas decimais é decodificado em três pontos:
 
 ```text
 38.5, -120.2
@@ -10,16 +10,16 @@ Por exemplo, o [exemplo do Google Maps](https://developers.google.com/maps/docum
 43.252, -126.453
 ```
 
-Para fazer o inverso, escolha **Codificar** e introduza um par por linha. Separe os valores com uma vírgula ou use um ponto e vírgula com vírgulas decimais, como em `38,5; -120,2`. As linhas vazias são ignoradas. A ordem dos pontos importa.
+Para fazer o inverso, escolha **Codificar** e insira um par por linha. Separe os valores com uma vírgula ou use ponto e vírgula com vírgulas decimais, como em `38,5; -120,2`. Linhas vazias são ignoradas. A ordem dos pontos importa.
 
-## Que precisão devo escolher?
+## Qual precisão devo escolher?
 
-Use **5** para o formato padrão de polilinha codificada do Google e **6** para `polyline6` de serviços como o OSRM. A cadeia não guarda esta definição. Uma precisão errada pode produzir coordenadas válidas dez vezes menores ou maiores. Verifique um ponto conhecido antes de usar o resultado.
+Use **5** para o formato padrão de polilinha codificada do Google e **6** para `polyline6` de serviços como o OSRM. A string não armazena essa configuração. Uma precisão incorreta pode produzir coordenadas válidas dez vezes menores ou maiores. Confira um ponto conhecido antes de usar o resultado.
 
-A codificação arredonda as coordenadas à precisão escolhida e guarda as alterações entre pontos. A descodificação não consegue recuperar os algarismos perdidos no arredondamento. O mapa liga os pontos sem procurar estradas nem enviar coordenadas para um servidor de mapas.
+A codificação arredonda as coordenadas para a precisão escolhida e armazena as alterações entre pontos. A decodificação não recupera os algarismos perdidos no arredondamento. O mapa conecta os pontos sem consultar estradas nem enviar coordenadas a um servidor de mapas.
 
-## Porque falha a descodificação de uma polilinha?
+## Por que a decodificação de uma polilinha falha?
 
-Numa cadeia JSON, uma barra invertida aparece como `\\`. Analise primeiro o JSON e cole o valor real com uma única barra invertida por cada par escapado. Não inclua aspas nem um valor codificado para URL. Esta ferramenta processa polilinhas bidimensionais no formato Google, não HERE Flexible Polyline.
+Em uma string JSON, uma barra invertida aparece como `\\`. Primeiro interprete o JSON e cole o valor real com uma única barra invertida para cada par escapado. Não inclua aspas nem um valor codificado para URL. Esta ferramenta processa polilinhas bidimensionais no formato Google, não HERE Flexible Polyline.
 
 Para um trajeto GPX, adicione cabeçalhos de latitude e longitude e use o [conversor de CSV para GPX](../csv-to-gpx-converter/).
