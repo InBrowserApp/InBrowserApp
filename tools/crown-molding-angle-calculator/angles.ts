@@ -54,7 +54,8 @@ export function calculate(input: Input, lang: string) {
   if (Object.keys(errors).length) return { errors }
 
   // With the crown nested, a square cut is zero and the two ends share the turn.
-  const nested = Math.abs(180 - corner) / 2
+  // Subtract in hundredths so mirrored corners round identically at half steps.
+  const nested = Math.abs(18000 - Math.round(corner * 100)) / 200
   const turn = nested * rad
   const tilt = spring * rad
   // Rotating the cut plane into the flat stock frame splits its transverse

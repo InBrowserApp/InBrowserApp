@@ -135,3 +135,12 @@ test("copies both methods with their reference angles and can retry a failed cop
   edit(m.corner + " (°)", "180")
   expect(screen.getByRole("alert").textContent).toBe(m.badCorner)
 })
+
+test("rounds mirrored corners identically at half-hundredth degree boundaries", () => {
+  const fmt = new Intl.NumberFormat("en", { maximumFractionDigits: 2 }).format
+  for (const corner of ["89.99", "270.01"]) {
+    const nested = read({ corner }).result!.nested
+    expect(nested).toBe(45.005)
+    expect(degrees(nested, fmt)).toBe("45.01°")
+  }
+})

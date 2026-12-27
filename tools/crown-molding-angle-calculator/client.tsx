@@ -55,26 +55,21 @@ function Readings({
   return (
     <section className={card}>
       <div className="grid grid-cols-2 gap-x-3 gap-y-1 text-center text-sm">
-        <figure className="row-span-3 grid grid-rows-subgrid">
-          <figcaption className="flex flex-wrap items-center justify-center gap-x-2">
-            <span>{m.top}</span>
-            <strong className="text-lg">
-              <bdi dir="ltr">{angle(corner)}</bdi>
-            </strong>
-          </figcaption>
-          <Corner angle={corner} label={reading(kind, corner)} />
-          <span className="font-medium">{kind}</span>
-        </figure>
-        <figure className="row-span-3 grid grid-rows-subgrid">
-          <figcaption className="flex flex-wrap items-center justify-center gap-x-2">
-            <span>{m.section}</span>
-            <strong className="text-lg">
-              <bdi dir="ltr">{angle(spring)}</bdi>
-            </strong>
-          </figcaption>
-          <Profile angle={spring} label={reading(m.spring, spring)} />
-          <span className="font-medium">{m.spring}</span>
-        </figure>
+        {[
+          { View: Corner, caption: m.top, value: corner, label: kind },
+          { View: Profile, caption: m.section, value: spring, label: m.spring },
+        ].map(({ View, caption, value, label }) => (
+          <figure key={caption} className="row-span-3 grid grid-rows-subgrid">
+            <figcaption className="flex flex-wrap items-center justify-center gap-x-2">
+              <span>{caption}</span>
+              <strong className="text-lg">
+                <bdi dir="ltr">{angle(value)}</bdi>
+              </strong>
+            </figcaption>
+            <View angle={value} label={reading(label, value)} />
+            <span className="font-medium">{label}</span>
+          </figure>
+        ))}
       </div>
       <p className="text-sm text-muted-foreground">
         {m.joint} {edge}

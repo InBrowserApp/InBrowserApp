@@ -2,26 +2,15 @@ import { rad } from "./angles"
 
 export function Corner({ angle, label }: { angle: number; label: string }) {
   const half = (angle * rad) / 2
+  const sin = Math.sin(half)
+  const cos = Math.cos(half)
+  const dx = 78 * cos,
+    dy = 78 * sin
+  const large = angle > 180 ? 1 : 0
   function arc(r: number) {
-    const x = 96 + r * Math.cos(half)
-    const dy = r * Math.sin(half)
-    return (
-      "M96 84 L" +
-      x +
-      " " +
-      (84 - dy) +
-      " A" +
-      r +
-      " " +
-      r +
-      " 0 " +
-      (angle > 180 ? 1 : 0) +
-      " 1 " +
-      x +
-      " " +
-      (84 + dy) +
-      " Z"
-    )
+    const x = 96 + r * cos
+    const rise = r * sin
+    return `M96 84 L${x} ${84 - rise} A${r} ${r} 0 ${large} 1 ${x} ${84 + rise} Z`
   }
   return (
     <svg
@@ -39,16 +28,7 @@ export function Corner({ angle, label }: { angle: number; label: string }) {
         strokeWidth={1.5}
       />
       <path
-        d={
-          "M96 84l" +
-          78 * Math.cos(half) +
-          " " +
-          -78 * Math.sin(half) +
-          " M96 84l" +
-          78 * Math.cos(half) +
-          " " +
-          78 * Math.sin(half)
-        }
+        d={`M96 84l${dx} ${-dy} M96 84l${dx} ${dy}`}
         stroke="currentColor"
         strokeWidth={4}
         strokeLinecap="round"
@@ -77,27 +57,9 @@ export function Profile({ angle, label }: { angle: number; label: string }) {
       aria-label={label}
       className="mx-auto w-full max-w-52"
     >
+      <path d={`M27 20 H${x} L27 ${y} Z`} fill="#1477c0" fillOpacity={0.14} />
       <path
-        d={"M27 20 H" + x + " L27 " + y + " Z"}
-        fill="#1477c0"
-        fillOpacity={0.14}
-      />
-      <path
-        d={
-          "M27 " +
-          y +
-          "v-" +
-          r +
-          " A" +
-          r +
-          " " +
-          r +
-          " 0 0 1 " +
-          (27 + r * sin) +
-          " " +
-          (y - r * cos) +
-          " Z"
-        }
+        d={`M27 ${y}v-${r} A${r} ${r} 0 0 1 ${27 + r * sin} ${y - r * cos} Z`}
         stroke="#328ece"
         strokeWidth={1.5}
         fill="#2691dd"
