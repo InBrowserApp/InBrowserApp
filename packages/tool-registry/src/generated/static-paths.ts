@@ -5430,6 +5430,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "arc-radius-calculator",
+    language: "ar",
+  },
+  {
+    slug: "arc-radius-calculator",
+    language: "de",
+  },
+  {
+    slug: "arc-radius-calculator",
+    language: "en",
+  },
+  {
+    slug: "arc-radius-calculator",
+    language: "es",
+  },
+  {
+    slug: "arc-radius-calculator",
+    language: "fr",
+  },
+  {
+    slug: "arc-radius-calculator",
+    language: "he",
+  },
+  {
+    slug: "arc-radius-calculator",
+    language: "hi",
+  },
+  {
+    slug: "arc-radius-calculator",
+    language: "id",
+  },
+  {
+    slug: "arc-radius-calculator",
+    language: "it",
+  },
+  {
+    slug: "arc-radius-calculator",
+    language: "ja",
+  },
+  {
+    slug: "arc-radius-calculator",
+    language: "ko",
+  },
+  {
+    slug: "arc-radius-calculator",
+    language: "ms",
+  },
+  {
+    slug: "arc-radius-calculator",
+    language: "nl",
+  },
+  {
+    slug: "arc-radius-calculator",
+    language: "no",
+  },
+  {
+    slug: "arc-radius-calculator",
+    language: "pl",
+  },
+  {
+    slug: "arc-radius-calculator",
+    language: "pt",
+  },
+  {
+    slug: "arc-radius-calculator",
+    language: "ru",
+  },
+  {
+    slug: "arc-radius-calculator",
+    language: "sv",
+  },
+  {
+    slug: "arc-radius-calculator",
+    language: "th",
+  },
+  {
+    slug: "arc-radius-calculator",
+    language: "tr",
+  },
+  {
+    slug: "arc-radius-calculator",
+    language: "vi",
+  },
+  {
+    slug: "arc-radius-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "arc-radius-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "archive-viewer",
     language: "ar",
   },

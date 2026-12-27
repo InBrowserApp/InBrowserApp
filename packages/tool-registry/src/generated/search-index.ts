@@ -7702,6 +7702,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "arc-radius-calculator",
+    category: "math",
+    icon: "radius",
+    tags: [
+      "arc radius calculator",
+      "radius from chord and height",
+      "sagitta",
+      "circular segment area",
+      "arc length",
+      "central angle",
+      "arch rise",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نصف قطر القوس",
+        description:
+          "احسب نصف قطر قوس دائري من طول وتره وارتفاعه. اعرض طول القوس والقطر والزاوية المركزية ومساحة القطعة للقوس الأصغر أو الأكبر.",
+      },
+      de: {
+        name: "Kreisbogenradius berechnen",
+        description:
+          "Berechne den Radius eines Kreisbogens aus Sehnenlänge und Höhe (Pfeilhöhe). Sieh Bogenlänge, Durchmesser, Mittelpunktswinkel und Segmentfläche für kleinere oder größere Kreisbögen.",
+      },
+      en: {
+        name: "Arc Radius Calculator",
+        description:
+          "Find a circular arc’s radius from its chord length and height (sagitta). See the arc length, diameter, central angle and segment area for minor or major arcs.",
+      },
+      es: {
+        name: "Calculadora del radio de un arco",
+        description:
+          "Calcula el radio de un arco circular a partir de la longitud de la cuerda y la altura o flecha. Consulta la longitud del arco, el diámetro, el ángulo central y el área del segmento para arcos menores o mayores.",
+      },
+      fr: {
+        name: "Calculateur de rayon d’arc",
+        description:
+          "Calculez le rayon d’un arc de cercle à partir de la longueur de sa corde et de sa hauteur, ou flèche. Obtenez la longueur de l’arc, le diamètre, l’angle au centre et l’aire du segment pour un petit ou un grand arc.",
+      },
+      he: {
+        name: "מחשבון רדיוס קשת",
+        description:
+          "חשבו רדיוס של קשת מעגלית לפי אורך המיתר וגובה הקשת. הציגו את אורך הקשת, הקוטר, הזווית המרכזית ושטח המקטע לקשת קטנה או גדולה.",
+      },
+      hi: {
+        name: "चाप की त्रिज्या कैलकुलेटर",
+        description:
+          "जीवा की लंबाई और चाप की ऊँचाई से वृत्तीय चाप की त्रिज्या निकालें। लघु या दीर्घ चाप की लंबाई, व्यास, केंद्रीय कोण और वृत्तखंड का क्षेत्रफल देखें।",
+      },
+      id: {
+        name: "Kalkulator Jari-jari Busur",
+        description:
+          "Hitung jari-jari busur lingkaran dari panjang tali busur dan tinggi busur. Lihat panjang busur, diameter, sudut pusat, dan luas tembereng untuk busur kecil atau besar.",
+      },
+      it: {
+        name: "Calcolatore del raggio di un arco",
+        description:
+          "Calcola il raggio di un arco di circonferenza dalla lunghezza della corda e dall’altezza o freccia. Visualizza lunghezza dell’arco, diametro, angolo al centro e area del segmento per archi minori o maggiori.",
+      },
+      ja: {
+        name: "円弧半径計算機",
+        description:
+          "弦の長さと矢高から円弧の半径を求めます。小弧と大弧の弧長、直径、中心角、弓形の面積を確認できます。",
+      },
+      ko: {
+        name: "원호 반지름 계산기",
+        description:
+          "현의 길이와 원호의 높이로 반지름을 구합니다. 작은 호와 큰 호의 호의 길이, 지름, 중심각, 활꼴 넓이를 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Jejari Lengkok",
+        description:
+          "Cari jejari lengkok bulatan daripada panjang perentas dan tinggi lengkok. Lihat panjang lengkok, diameter, sudut pusat dan luas tembereng bagi lengkok kecil atau besar.",
+      },
+      nl: {
+        name: "Straal van een cirkelboog berekenen",
+        description:
+          "Bereken de straal van een cirkelboog uit de koordelengte en de hoogte of pijl. Bekijk de booglengte, diameter, middelpuntshoek en oppervlakte van het segment voor kleine en grote bogen.",
+      },
+      no: {
+        name: "Beregn radiusen til en sirkelbue",
+        description:
+          "Beregn radiusen til en sirkelbue ut fra kordelengden og buehøyden. Se buelengde, diameter, sentralvinkel og segmentareal for mindre og større buer.",
+      },
+      pl: {
+        name: "Kalkulator promienia łuku",
+        description:
+          "Oblicz promień łuku kołowego na podstawie długości cięciwy i strzałki łuku. Zobacz długość łuku, średnicę, kąt środkowy i pole odcinka koła dla łuku mniejszego lub większego.",
+      },
+      pt: {
+        name: "Calculadora do raio de um arco",
+        description:
+          "Calcule o raio de um arco de circunferência a partir do comprimento da corda e da altura ou flecha. Veja o comprimento do arco, o diâmetro, o ângulo central e a área do segmento para arcos menores ou maiores.",
+      },
+      ru: {
+        name: "Калькулятор радиуса дуги",
+        description:
+          "Найдите радиус круговой дуги по длине хорды и стреле подъёма. Узнайте длину дуги, диаметр, центральный угол и площадь сегмента для меньшей или большей дуги.",
+      },
+      sv: {
+        name: "Beräkna radien för en cirkelbåge",
+        description:
+          "Beräkna radien för en cirkelbåge utifrån kordans längd och båghöjden. Se båglängd, diameter, medelpunktsvinkel och segmentarea för mindre och större bågar.",
+      },
+      th: {
+        name: "เครื่องคำนวณรัศมีส่วนโค้ง",
+        description:
+          "หารัศมีส่วนโค้งของวงกลมจากความยาวคอร์ดและความสูงส่วนโค้ง พร้อมดูความยาวส่วนโค้ง เส้นผ่านศูนย์กลาง มุมที่จุดศูนย์กลาง และพื้นที่ส่วนของวงกลมสำหรับส่วนโค้งสั้นหรือยาว",
+      },
+      tr: {
+        name: "Yay Yarıçapı Hesaplayıcı",
+        description:
+          "Dairesel bir yayın yarıçapını kiriş uzunluğu ve ok yüksekliğinden bulun. Küçük veya büyük yay için yay uzunluğunu, çapı, merkez açıyı ve daire parçasının alanını görün.",
+      },
+      vi: {
+        name: "Công cụ tính bán kính cung tròn",
+        description:
+          "Tính bán kính cung tròn từ độ dài dây cung và chiều cao cung. Xem độ dài cung, đường kính, góc ở tâm và diện tích hình viên phân cho cung nhỏ hoặc cung lớn.",
+      },
+      "zh-CN": {
+        name: "圆弧半径计算器",
+        description:
+          "根据弦长和弓高计算圆弧半径。查看劣弧或优弧的弧长、直径、圆心角和弓形面积。",
+      },
+      "zh-TW": {
+        name: "圓弧半徑計算器",
+        description:
+          "根據弦長和弓高計算圓弧半徑。查看小弧或大弧的弧長、直徑、圓心角及弓形面積。",
+      },
+    },
+  },
+  {
     slug: "archive-viewer",
     category: "developer",
     icon: "archive",

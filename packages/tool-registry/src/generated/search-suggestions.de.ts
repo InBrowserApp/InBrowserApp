@@ -298,6 +298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aquarium-water-change-calculator",
   },
   {
+    category: "math",
+    name: "Kreisbogenradius berechnen",
+    slug: "arc-radius-calculator",
+  },
+  {
     category: "developer",
     name: "Archivbetrachter",
     slug: "archive-viewer",

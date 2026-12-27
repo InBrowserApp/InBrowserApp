@@ -298,6 +298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aquarium-water-change-calculator",
   },
   {
+    category: "math",
+    name: "Beräkna radien för en cirkelbåge",
+    slug: "arc-radius-calculator",
+  },
+  {
     category: "developer",
     name: "Arkivvisare",
     slug: "archive-viewer",

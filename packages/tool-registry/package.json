@@ -66,6 +66,7 @@
     "@tool/apple-health-to-csv-converter": "workspace:*",
     "@tool/apy-calculator": "workspace:*",
     "@tool/aquarium-water-change-calculator": "workspace:*",
+    "@tool/arc-radius-calculator": "workspace:*",
     "@tool/archive-viewer": "workspace:*",
     "@tool/area-calculator": "workspace:*",
     "@tool/area-moment-of-inertia-calculator": "workspace:*",
