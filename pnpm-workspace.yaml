@@ -9,6 +9,7 @@ packages:
 # in the relevant package.json. Tool-local runtime deps belong here too —
 # the catalog is the version registry, not just a "shared deps" list.
 catalog:
+  syllable: 5.0.1
   "@coderline/alphatab": 1.9.0
   "@coderline/alphatab-vite": 1.9.0
   ag-psd: 34.2.6

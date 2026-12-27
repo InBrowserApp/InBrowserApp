@@ -5823,6 +5823,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "reaction-time-test",
   },
   {
+    category: "text",
+    name: "英文可讀性檢查器",
+    slug: "readability-checker",
+  },
+  {
     category: "time",
     name: "閱讀計畫計算機",
     slug: "reading-plan-calculator",

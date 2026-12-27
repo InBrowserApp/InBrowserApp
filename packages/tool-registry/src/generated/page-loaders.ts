@@ -1509,6 +1509,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/rc-time-constant-calculator/page"),
   "reactance-calculator": () => import("@tool/reactance-calculator/page"),
   "reaction-time-test": () => import("@tool/reaction-time-test/page"),
+  "readability-checker": () => import("@tool/readability-checker/page"),
   "reading-plan-calculator": () => import("@tool/reading-plan-calculator/page"),
   "reading-speed-test": () => import("@tool/reading-speed-test/page"),
   "rebar-calculator": () => import("@tool/rebar-calculator/page"),

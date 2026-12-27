@@ -1171,6 +1171,7 @@
     "@tool/rc-time-constant-calculator": "workspace:*",
     "@tool/reactance-calculator": "workspace:*",
     "@tool/reaction-time-test": "workspace:*",
+    "@tool/readability-checker": "workspace:*",
     "@tool/reading-plan-calculator": "workspace:*",
     "@tool/reading-speed-test": "workspace:*",
     "@tool/rebar-calculator": "workspace:*",

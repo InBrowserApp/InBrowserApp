@@ -1,0 +1,23 @@
+{
+  "input": "Văn bản tiếng Anh",
+  "placeholder": "Dán một đoạn hoặc tải ví dụ…",
+  "example": "Tải ví dụ",
+  "clear": "Xóa",
+  "results": "Điểm khả năng đọc",
+  "empty": "Thêm văn xuôi tiếng Anh để ước tính trình độ đọc.",
+  "invalid": "Nhập câu tiếng Anh có các từ viết bằng chữ cái Latinh.",
+  "limit": "Nhập tối đa 50.000 ký tự. Toàn bộ văn bản của bạn đã được giữ lại.",
+  "unsupported": "Dùng trình duyệt hỗ trợ Intl.Segmenter để xác định câu.",
+  "ease": "Flesch Reading Ease",
+  "grade": "Cấp lớp Flesch–Kincaid",
+  "guide": "Điểm dễ đọc càng cao thì văn bản càng dễ đọc. Cấp lớp 8 tương ứng với trình độ đọc lớp 8 tại Mỹ.",
+  "short": "Đoạn ngắn có thể cho điểm không ổn định. Hãy thử ít nhất 100 từ.",
+  "words": "Từ",
+  "sentences": "Câu",
+  "syllables": "Số âm tiết ước tính",
+  "review": "Câu dài",
+  "jump": "Chọn câu để làm nổi bật trong trình chỉnh sửa. Hiển thị tối đa ba câu dài nhất có trên 20 từ.",
+  "copy": "Sao chép điểm",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

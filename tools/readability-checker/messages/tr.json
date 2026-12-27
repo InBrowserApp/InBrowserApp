@@ -1,0 +1,23 @@
+{
+  "input": "İngilizce metin",
+  "placeholder": "Bir paragraf yapıştırın veya örneği yükleyin…",
+  "example": "Örneği yükle",
+  "clear": "Temizle",
+  "results": "Okunabilirlik puanları",
+  "empty": "Okuma düzeyini tahmin etmek için İngilizce bir metin ekleyin.",
+  "invalid": "Latin alfabesiyle yazılmış sözcüklerden oluşan İngilizce cümleler girin.",
+  "limit": "En fazla 50.000 karakter kullanın. Metninizin tamamı korundu.",
+  "unsupported": "Cümleleri belirlemek için Intl.Segmenter destekleyen bir tarayıcı kullanın.",
+  "ease": "Flesch Okuma Kolaylığı",
+  "grade": "Flesch–Kincaid Sınıf Düzeyi",
+  "guide": "Yüksek kolaylık puanı, metnin daha kolay okunduğunu gösterir. 8. düzey, ABD’de sekizinci sınıf okuma düzeyini belirtir.",
+  "short": "Kısa metinlerde puanlar değişken olabilir. En az 100 sözcük deneyin.",
+  "words": "Sözcükler",
+  "sentences": "Cümleler",
+  "syllables": "Tahmini heceler",
+  "review": "Uzun cümleler",
+  "jump": "Düzenleyicide vurgulamak için bir cümle seçin. 20 sözcükten uzun en fazla üç cümle gösterilir.",
+  "copy": "Puanları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

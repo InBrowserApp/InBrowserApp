@@ -151811,6 +151811,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "readability-checker",
+    category: "text",
+    icon: "book-open",
+    tags: [
+      "readability checker",
+      "Flesch reading ease",
+      "Flesch-Kincaid grade level",
+      "reading level",
+      "syllable count",
+      "English text",
+      "long sentences",
+    ],
+    locales: {
+      ar: {
+        name: "مدقق قابلية قراءة النص الإنجليزي",
+        description:
+          "تحقق من سهولة القراءة وفق فليش والمستوى الدراسي وفق فليش–كينكيد للنص الإنجليزي. اعثر على الجمل الطويلة للمراجعة ولاحظ أثر التعديلات في الدرجات.",
+      },
+      de: {
+        name: "Prüfung der Lesbarkeit englischer Texte",
+        description:
+          "Prüfen Sie Flesch Reading Ease und Flesch–Kincaid Grade Level für englische Texte. Finden Sie lange Sätze und sehen Sie, wie Änderungen die Werte beeinflussen.",
+      },
+      en: {
+        name: "English Readability Checker",
+        description:
+          "Check Flesch Reading Ease and Flesch–Kincaid Grade Level for English text. Find long sentences to revise and see how edits change your scores.",
+      },
+      es: {
+        name: "Comprobador de legibilidad en inglés",
+        description:
+          "Comprueba Flesch Reading Ease y Flesch–Kincaid Grade Level para textos en inglés. Encuentra frases largas y observa cómo los cambios afectan a las puntuaciones.",
+      },
+      fr: {
+        name: "Vérificateur de lisibilité en anglais",
+        description:
+          "Vérifiez les scores Flesch Reading Ease et Flesch–Kincaid Grade Level de vos textes anglais. Repérez les phrases longues et mesurez l’effet de vos modifications.",
+      },
+      he: {
+        name: "בודק קריאות באנגלית",
+        description:
+          "בדיקת קלות הקריאה לפי פלש ורמת הכיתה לפי פלש–קינקייד לטקסט באנגלית. איתור משפטים ארוכים לעריכה ובדיקת השפעת השינויים על הציונים.",
+      },
+      hi: {
+        name: "अंग्रेज़ी पठनीयता जाँचक",
+        description:
+          "अंग्रेज़ी पाठ के लिए Flesch Reading Ease और Flesch–Kincaid Grade Level जाँचें। सुधार के लिए लंबे वाक्य खोजें और अंकों पर बदलावों का असर देखें।",
+      },
+      id: {
+        name: "Pemeriksa Keterbacaan Bahasa Inggris",
+        description:
+          "Periksa Flesch Reading Ease dan tingkat kelas Flesch–Kincaid untuk teks bahasa Inggris. Temukan kalimat panjang untuk direvisi dan lihat perubahan skor setelah diedit.",
+      },
+      it: {
+        name: "Verifica della leggibilità in inglese",
+        description:
+          "Controlla Flesch Reading Ease e Flesch–Kincaid Grade Level per testi inglesi. Trova le frasi lunghe e osserva come le modifiche cambiano i punteggi.",
+      },
+      ja: {
+        name: "英語の読みやすさチェッカー",
+        description:
+          "英語の文章の Flesch Reading Ease と Flesch–Kincaid Grade Level を確認します。長い文を見直し、編集によるスコアの変化を確認できます。",
+      },
+      ko: {
+        name: "영어 가독성 검사기",
+        description:
+          "영어 텍스트의 Flesch 읽기 용이성과 Flesch–Kincaid 학년 수준을 확인하세요. 고칠 긴 문장을 찾고 수정에 따른 점수 변화를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Penyemak Kebolehbacaan Bahasa Inggeris",
+        description:
+          "Semak Flesch Reading Ease dan tahap gred Flesch–Kincaid bagi teks bahasa Inggeris. Cari ayat panjang untuk disemak dan lihat perubahan skor selepas suntingan.",
+      },
+      nl: {
+        name: "Leesbaarheid van Engelse tekst controleren",
+        description:
+          "Controleer Flesch Reading Ease en Flesch–Kincaid Grade Level voor Engelse tekst. Zoek lange zinnen en zie hoe wijzigingen de scores beïnvloeden.",
+      },
+      no: {
+        name: "Lesbarhetssjekk for engelsk",
+        description:
+          "Sjekk Flesch Reading Ease og Flesch–Kincaid Grade Level for engelsk tekst. Finn lange setninger og se hvordan endringer påvirker resultatene.",
+      },
+      pl: {
+        name: "Analizator czytelności tekstu angielskiego",
+        description:
+          "Sprawdź wskaźnik Flesch Reading Ease i poziom klasy Flesch–Kincaid dla tekstu angielskiego. Znajdź długie zdania do poprawy i zobacz wpływ zmian na wyniki.",
+      },
+      pt: {
+        name: "Verificador de legibilidade em inglês",
+        description:
+          "Verifique Flesch Reading Ease e Flesch–Kincaid Grade Level em textos em inglês. Encontre frases longas e veja como as alterações afetam as pontuações.",
+      },
+      ru: {
+        name: "Проверка читаемости английского текста",
+        description:
+          "Проверьте лёгкость чтения по Флешу и уровень класса по Флешу–Кинкейду для английского текста. Найдите длинные предложения для правки и оцените влияние изменений.",
+      },
+      sv: {
+        name: "Läsbarhetskontroll för engelska",
+        description:
+          "Kontrollera Flesch Reading Ease och Flesch–Kincaid Grade Level för engelsk text. Hitta långa meningar och se hur ändringar påverkar resultaten.",
+      },
+      th: {
+        name: "เครื่องมือตรวจสอบความอ่านง่ายภาษาอังกฤษ",
+        description:
+          "ตรวจสอบคะแนน Flesch Reading Ease และระดับชั้น Flesch–Kincaid สำหรับข้อความภาษาอังกฤษ ค้นหาประโยคยาวเพื่อแก้ไขและดูคะแนนที่เปลี่ยนไป",
+      },
+      tr: {
+        name: "İngilizce Okunabilirlik Denetleyicisi",
+        description:
+          "İngilizce metnin Flesch Okuma Kolaylığı ve Flesch–Kincaid sınıf düzeyini kontrol edin. Düzenlenecek uzun cümleleri bulun ve değişikliklerin puanları nasıl etkilediğini görün.",
+      },
+      vi: {
+        name: "Công cụ kiểm tra khả năng đọc hiểu tiếng Anh",
+        description:
+          "Kiểm tra điểm Flesch Reading Ease và cấp lớp Flesch–Kincaid cho văn bản tiếng Anh. Tìm câu dài cần sửa và xem điểm thay đổi khi chỉnh sửa.",
+      },
+      "zh-CN": {
+        name: "英文可读性检查器",
+        description:
+          "粘贴英文文本，计算 Flesch 阅读易度和 Flesch–Kincaid 阅读年级。点击长句定位原文，修改后实时查看分数变化。",
+      },
+      "zh-TW": {
+        name: "英文可讀性檢查器",
+        description:
+          "貼上英文文章，計算 Flesch 閱讀易度與 Flesch–Kincaid 年級程度。點選長句即可回到原文，修改後即時查看分數變化。",
+      },
+    },
+  },
+  {
     slug: "reading-plan-calculator",
     category: "time",
     icon: "bookmark",

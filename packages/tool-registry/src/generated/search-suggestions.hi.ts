@@ -5823,6 +5823,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "reaction-time-test",
   },
   {
+    category: "text",
+    name: "अंग्रेज़ी पठनीयता जाँचक",
+    slug: "readability-checker",
+  },
+  {
     category: "time",
     name: "किताब पढ़ने का शेड्यूल कैलकुलेटर",
     slug: "reading-plan-calculator",

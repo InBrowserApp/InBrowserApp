@@ -5823,6 +5823,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "reaction-time-test",
   },
   {
+    category: "text",
+    name: "Pemeriksa Keterbacaan Bahasa Inggris",
+    slug: "readability-checker",
+  },
+  {
     category: "time",
     name: "Kalkulator Jadwal Membaca",
     slug: "reading-plan-calculator",

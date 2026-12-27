@@ -5823,6 +5823,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "reaction-time-test",
   },
   {
+    category: "text",
+    name: "Công cụ kiểm tra khả năng đọc hiểu tiếng Anh",
+    slug: "readability-checker",
+  },
+  {
     category: "time",
     name: "Công cụ lập kế hoạch đọc sách",
     slug: "reading-plan-calculator",
