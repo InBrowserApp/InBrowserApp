@@ -26,7 +26,11 @@ test("solves all three ways with the same stored energy", () => {
     ["rate", "2"],
     ["distance", "15"],
   ] as const) {
-    expect(solve(target)).toEqual({ result, energy: "0.225 J", errors: {} })
+    expect(solve(target)).toMatchObject({
+      result,
+      energy: "0.225 J",
+      errors: {},
+    })
   }
   expect(solve("rate", {}, { rate: "N/m" }).result).toBe("2000")
 })
@@ -110,4 +114,42 @@ test("isolates quantities when copying RTL results", async () => {
   expect(writeText).toHaveBeenCalledWith(
     expect.stringContaining("\u206630 N\u2069")
   )
+})
+
+test("keeps the unrounded solution when switching targets", () => {
+  render(<Client lang="en" messages={m} />)
+  edit(m.solve, "distance")
+  expect(screen.queryByText(m.hint)).toBeNull()
+  edit(m.force, "1")
+  edit(m.rate, "3")
+  screen.getByText("0.3333333333")
+  edit(m.solve, "force")
+  screen.getByText("1")
+  edit(m.rate, "1e200")
+  edit(m.distance, "1e300")
+  screen.getByText("1e500")
+  edit(m.solve, "distance")
+  screen.getByText("1e300")
+})
+test("keeps the prior stiffness when zero deflection cannot determine it", () => {
+  render(<Client lang="en" messages={m} />)
+  edit(m.rate, "8")
+  edit(m.distance, "0")
+  edit(m.solve, "rate")
+  screen.getByRole("alert")
+  expect(
+    screen.getByLabelText<HTMLSelectElement>("Unit for Spring constant")
+      .disabled
+  ).toBe(true)
+  edit(m.solve, "force")
+  expect(screen.getByLabelText<HTMLInputElement>(m.rate).value).toBe("8")
+  screen.getByText("0 J")
+})
+test("does not revive hidden example values on incomplete measurements", () => {
+  render(<Client lang="en" messages={m} />)
+  edit("Unit for Deflection", "cm")
+  screen.getByText("300")
+  edit(m.distance, "")
+  edit(m.solve, "rate")
+  expect(screen.getByLabelText<HTMLInputElement>(m.force).value).toBe("")
 })

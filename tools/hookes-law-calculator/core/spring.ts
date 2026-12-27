@@ -25,7 +25,9 @@ export const formula = {
   distance: "x = F / k",
 }
 
-function format(n: Decimal, lang: string) {
+export type Inputs = Record<Field, string | Decimal>
+export function format(n: Decimal | string, lang: string) {
+  if (typeof n === "string") return n
   const rounded = n.toSignificantDigits(10)
   const scientific = rounded.e < -5 || rounded.e >= 10
   const value = scientific ? rounded.div(new D(10).pow(rounded.e)) : rounded
@@ -37,9 +39,24 @@ function format(n: Decimal, lang: string) {
   )
 }
 
+function read(value: string, lang: string) {
+  const raw = value.trim()
+
+  const parsed =
+    raw.length <= 20
+      ? parseDecimalText(
+          raw
+            .replaceAll("−", "-")
+            .replace(/[０-９．，＋－]/g, (c) => c.normalize("NFKC")),
+          lang,
+          { allowGrouping: false }
+        )
+      : null
+  return parsed?.kind === "valid" ? new D(parsed.value) : null
+}
 export function calculate(
   target: Field,
-  input: Values,
+  input: Inputs,
   selected: Values,
   lang: string
 ) {
@@ -47,19 +64,9 @@ export function calculate(
   const known: Partial<Record<Field, Decimal>> = {}
   for (const key of fields) {
     if (key === target) continue
-    const raw = input[key].trim()
-    if (!raw) continue
-    const parsed =
-      raw.length <= 20
-        ? parseDecimalText(
-            raw
-              .replaceAll("−", "-")
-              .replace(/[０-９．，＋－]/g, (c) => c.normalize("NFKC")),
-            lang,
-            { allowGrouping: false }
-          )
-        : null
-    const n = parsed?.kind === "valid" ? new D(parsed.value) : null
+    const value = input[key]
+    if (typeof value === "string" && !value.trim()) continue
+    const n = typeof value === "string" ? read(value, lang) : value
     if (!n || n.lt(0) || (key === "rate" && n.isZero()))
       errors[key] = key === "rate" ? "positive" : "nonnegative"
     else if (target === "rate" && n.isZero()) errors[key] = "zero"
@@ -74,9 +81,11 @@ export function calculate(
       : target === "distance"
         ? distance
         : force.div(distance)
+  const exact = value.div(units[target][selected[target]]!)
   return {
     errors,
-    result: format(value.div(units[target][selected[target]]!), lang),
+    exact,
+    result: format(exact, lang),
     energy: format(force.times(distance).div(2), lang) + " J",
   }
 }

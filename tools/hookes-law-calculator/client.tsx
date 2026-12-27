@@ -11,6 +11,8 @@ import {
   formula,
   units,
   type Field,
+  type Inputs,
+  format,
 } from "./core/spring"
 import type english from "./messages/en.json"
 export type Messages = typeof english
@@ -31,17 +33,23 @@ export default function HookesLawCalculator({
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const [target, setTarget] = useState<Field>("force")
-  const [input, setInput] = useState(example)
+  const [input, setInput] = useState<Inputs>({ ...example, force: "" })
   const [selected, setSelected] = useState(defaults)
   const known = fields.filter((k) => k !== target)
-  const empty = known.every((k) => !input[k].trim())
-  const { errors, result, energy } = calculate(target, input, selected, lang)
+  const display = (k: Field) => format(input[k], lang)
+  const empty = known.every((k) => !display(k).trim())
+  const { errors, result, energy, exact } = calculate(
+    target,
+    input,
+    selected,
+    lang
+  )
   const iso = (v: string) =>
     lang === "ar" || lang === "he" ? "\u2066" + v + "\u2069" : v
   const copy = result
     ? [
         ...known.map(
-          (k) => m[k] + " · " + iso(input[k].trim() + " " + selected[k])
+          (k) => m[k] + " · " + iso(display(k).trim() + " " + selected[k])
         ),
         iso(formula[target]),
         m[target] + " · " + iso(result + " " + selected[target]),
@@ -53,11 +61,14 @@ export default function HookesLawCalculator({
     return (
       <select
         className={selectClass + " w-28 shrink-0"}
-        disabled={!ready}
+        disabled={!ready || (k === target && !result)}
         dir="ltr"
         aria-label={m.unit.replace("{field}", m[k])}
         value={selected[k]}
-        onChange={(e) => setSelected({ ...selected, [k]: e.target.value })}
+        onChange={(e) => {
+          if (k === target) setInput({ ...input, [target]: "" })
+          setSelected({ ...selected, [k]: e.target.value })
+        }}
       >
         {Object.keys(units[k]).map((u) => (
           <option key={u}>{u}</option>
@@ -77,7 +88,7 @@ export default function HookesLawCalculator({
               className={action}
               onClick={() => {
                 if (empty) {
-                  setInput(example)
+                  setInput({ ...example, [target]: "" })
                   setSelected(defaults)
                 } else setInput({ force: "", rate: "", distance: "" })
                 document.getElementById(id + known[0])?.focus()
@@ -92,7 +103,7 @@ export default function HookesLawCalculator({
             value={target}
             id={id}
             onChange={(e) => {
-              setInput({ ...input, [target]: result ?? "" })
+              if (exact) setInput({ ...input, [target]: exact })
               setTarget(e.target.value as Field)
             }}
           >
@@ -113,10 +124,14 @@ export default function HookesLawCalculator({
                 inputMode="decimal"
                 autoComplete="off"
                 className="h-11 min-w-0 flex-1 tabular-nums md:text-base"
-                value={input[k]}
+                value={display(k)}
                 aria-invalid={!!errors[k]}
                 aria-describedby={
-                  id + k + "unit" + (errors[k] ? " " + id + errors[k] : "")
+                  id +
+                  k +
+                  "unit" +
+                  (k === "distance" ? " " + id + "hint" : "") +
+                  (errors[k] ? " " + id + errors[k] : "")
                 }
                 onChange={(e) =>
                   setInput({
@@ -130,6 +145,11 @@ export default function HookesLawCalculator({
               </span>
               {unit(k)}
             </div>
+            {k === "distance" && (
+              <p id={id + "hint"} className="text-sm text-muted-foreground">
+                {m.hint}
+              </p>
+            )}
           </div>
         ))}
         {[...new Set(Object.values(errors))].map((key) => (
@@ -142,7 +162,6 @@ export default function HookesLawCalculator({
             {m[key]}
           </p>
         ))}
-        <p className="text-sm text-muted-foreground">{m.hint}</p>
       </fieldset>
       <section className={panel + " bg-muted/30 tabular-nums"}>
         <div className="grid min-w-0 gap-2" role="status" aria-atomic="true">
