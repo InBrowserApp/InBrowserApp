@@ -853,6 +853,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "browser-media-codec-test",
   },
   {
+    category: "diagram",
+    name: "거품형 차트 만들기",
+    slug: "bubble-chart-maker",
+  },
+  {
     category: "image",
     name: "바코드·QR 코드 라벨 일괄 만들기",
     slug: "bulk-barcode-label-generator",

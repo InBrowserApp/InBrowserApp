@@ -15642,6 +15642,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "bubble-chart-maker",
+    language: "ar",
+  },
+  {
+    slug: "bubble-chart-maker",
+    language: "de",
+  },
+  {
+    slug: "bubble-chart-maker",
+    language: "en",
+  },
+  {
+    slug: "bubble-chart-maker",
+    language: "es",
+  },
+  {
+    slug: "bubble-chart-maker",
+    language: "fr",
+  },
+  {
+    slug: "bubble-chart-maker",
+    language: "he",
+  },
+  {
+    slug: "bubble-chart-maker",
+    language: "hi",
+  },
+  {
+    slug: "bubble-chart-maker",
+    language: "id",
+  },
+  {
+    slug: "bubble-chart-maker",
+    language: "it",
+  },
+  {
+    slug: "bubble-chart-maker",
+    language: "ja",
+  },
+  {
+    slug: "bubble-chart-maker",
+    language: "ko",
+  },
+  {
+    slug: "bubble-chart-maker",
+    language: "ms",
+  },
+  {
+    slug: "bubble-chart-maker",
+    language: "nl",
+  },
+  {
+    slug: "bubble-chart-maker",
+    language: "no",
+  },
+  {
+    slug: "bubble-chart-maker",
+    language: "pl",
+  },
+  {
+    slug: "bubble-chart-maker",
+    language: "pt",
+  },
+  {
+    slug: "bubble-chart-maker",
+    language: "ru",
+  },
+  {
+    slug: "bubble-chart-maker",
+    language: "sv",
+  },
+  {
+    slug: "bubble-chart-maker",
+    language: "th",
+  },
+  {
+    slug: "bubble-chart-maker",
+    language: "tr",
+  },
+  {
+    slug: "bubble-chart-maker",
+    language: "vi",
+  },
+  {
+    slug: "bubble-chart-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "bubble-chart-maker",
+    language: "zh-TW",
+  },
+  {
     slug: "bulk-barcode-label-generator",
     language: "ar",
   },

@@ -853,6 +853,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "browser-media-codec-test",
   },
   {
+    category: "diagram",
+    name: "إنشاء مخطط فقاعي",
+    slug: "bubble-chart-maker",
+  },
+  {
     category: "image",
     name: "إنشاء ملصقات الباركود ورموز QR دفعة واحدة",
     slug: "bulk-barcode-label-generator",

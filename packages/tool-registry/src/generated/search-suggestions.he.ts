@@ -853,6 +853,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "browser-media-codec-test",
   },
   {
+    category: "diagram",
+    name: "יצירת תרשים בועות",
+    slug: "bubble-chart-maker",
+  },
+  {
     category: "image",
     name: "יצירת מדבקות ברקוד ו־QR בכמות גדולה",
     slug: "bulk-barcode-label-generator",

@@ -1,0 +1,4 @@
+{
+  "name": "Bubble Chart Maker",
+  "description": "Paste three numeric columns to plot X, Y and bubble area. Highlight overlapping points, adjust bubble size and download a PNG or SVG with a size legend."
+}

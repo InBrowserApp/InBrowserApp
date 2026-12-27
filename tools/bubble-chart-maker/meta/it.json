@@ -1,0 +1,4 @@
+{
+  "name": "Generatore di grafici a bolle",
+  "description": "Incolla tre colonne numeriche per X, Y e l’area delle bolle. Evidenzia le bolle sovrapposte, regolane le dimensioni e scarica il grafico con legenda in PNG o SVG."
+}

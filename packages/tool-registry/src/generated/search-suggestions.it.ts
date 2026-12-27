@@ -853,6 +853,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "browser-media-codec-test",
   },
   {
+    category: "diagram",
+    name: "Generatore di grafici a bolle",
+    slug: "bubble-chart-maker",
+  },
+  {
     category: "image",
     name: "Etichette con codici a barre e QR in serie",
     slug: "bulk-barcode-label-generator",

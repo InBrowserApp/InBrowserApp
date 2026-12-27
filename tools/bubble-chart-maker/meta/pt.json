@@ -1,0 +1,4 @@
+{
+  "name": "Gerador de gráfico de bolhas",
+  "description": "Cole três colunas numéricas para X, Y e a área das bolhas. Destaque bolhas sobrepostas, ajuste o tamanho e baixe o gráfico com legenda de tamanhos em PNG ou SVG."
+}

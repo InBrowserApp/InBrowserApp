@@ -853,6 +853,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "browser-media-codec-test",
   },
   {
+    category: "diagram",
+    name: "Pembuat Diagram Gelembung",
+    slug: "bubble-chart-maker",
+  },
+  {
     category: "image",
     name: "Buat Label Kode Batang dan QR Sekaligus",
     slug: "bulk-barcode-label-generator",

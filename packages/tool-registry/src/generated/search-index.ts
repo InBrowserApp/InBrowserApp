@@ -22264,6 +22264,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "bubble-chart-maker",
+    category: "diagram",
+    secondaryCategories: ["math", "spreadsheet"],
+    icon: "chart-scatter",
+    tags: [
+      "bubble chart maker",
+      "bubble plot",
+      "bubble graph generator",
+      "proportional circles",
+      "XY chart",
+      "three variables",
+      "spreadsheet",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء مخطط فقاعي",
+        description:
+          "الصق ثلاثة أعمدة رقمية لتحديد X وY ومساحة الفقاعة. أبرز النقاط المتداخلة وعدّل حجم الفقاعات، ثم نزّل المخطط مع مفتاح الأحجام بصيغة PNG أو SVG.",
+      },
+      de: {
+        name: "Blasendiagramm erstellen",
+        description:
+          "Füge drei Zahlenspalten für X, Y und Blasenfläche ein. Hebe überlappende Blasen hervor, passe ihre Größe an und lade das Diagramm mit Größenlegende als PNG oder SVG herunter.",
+      },
+      en: {
+        name: "Bubble Chart Maker",
+        description:
+          "Paste three numeric columns to plot X, Y and bubble area. Highlight overlapping points, adjust bubble size and download a PNG or SVG with a size legend.",
+      },
+      es: {
+        name: "Generador de gráficos de burbujas",
+        description:
+          "Pega tres columnas numéricas para X, Y y el área de las burbujas. Destaca las que se superponen, ajusta el tamaño y descarga el gráfico con leyenda de tamaños en PNG o SVG.",
+      },
+      fr: {
+        name: "Créer un graphique à bulles",
+        description:
+          "Collez trois colonnes de nombres pour X, Y et l’aire des bulles. Ajustez leur taille, mettez en évidence les bulles superposées et téléchargez le graphique avec sa légende en PNG ou SVG.",
+      },
+      he: {
+        name: "יצירת תרשים בועות",
+        description:
+          "הדביקו שלוש עמודות מספריות לקביעת X,‏ Y ושטח הבועה. הדגישו נקודות חופפות, שנו את גודל הבועות והורידו תרשים עם מקרא גדלים בקובץ PNG או SVG.",
+      },
+      hi: {
+        name: "बबल चार्ट मेकर",
+        description:
+          "X, Y और बबल के क्षेत्रफल के लिए संख्याओं के तीन कॉलम पेस्ट करें। एक-दूसरे पर आए बिंदु हाइलाइट करें, बबल का आकार बदलें और आकार की कुंजी के साथ PNG या SVG डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Diagram Gelembung",
+        description:
+          "Tempel tiga kolom angka untuk memetakan posisi X, Y, dan luas gelembung. Sorot titik yang bertumpuk, atur ukuran gelembung, lalu unduh PNG atau SVG beserta legenda ukuran.",
+      },
+      it: {
+        name: "Generatore di grafici a bolle",
+        description:
+          "Incolla tre colonne numeriche per X, Y e l’area delle bolle. Evidenzia le bolle sovrapposte, regolane le dimensioni e scarica il grafico con legenda in PNG o SVG.",
+      },
+      ja: {
+        name: "バブルチャート作成ツール",
+        description:
+          "3列の数値を貼り付けて、X座標、Y座標、円の面積でデータを表示。重なる点の強調やバブルのサイズ調整ができ、サイズの凡例付きでPNGやSVGをダウンロードできます。",
+      },
+      ko: {
+        name: "거품형 차트 만들기",
+        description:
+          "숫자 세 열을 붙여넣어 X 좌표, Y 좌표와 거품 면적으로 데이터를 표현하세요. 겹친 점을 강조하고 거품 크기를 조절한 뒤 크기 범례가 포함된 PNG나 SVG로 내려받을 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Carta Gelembung",
+        description:
+          "Tampal tiga lajur nombor untuk memplot X, Y dan luas gelembung. Serlahkan titik yang bertindih, laraskan saiz gelembung dan muat turun PNG atau SVG berserta petunjuk saiz.",
+      },
+      nl: {
+        name: "Bubbeldiagram maken",
+        description:
+          "Plak drie kolommen met getallen voor X, Y en de oppervlakte van de bubbels. Markeer overlappende bubbels, pas de grootte aan en download het diagram met legenda als PNG of SVG.",
+      },
+      no: {
+        name: "Lag boblediagram",
+        description:
+          "Lim inn tre tallkolonner for X, Y og bobleareal. Fremhev overlappende bobler, juster størrelsen og last ned diagrammet som PNG eller SVG med størrelsesforklaring.",
+      },
+      pl: {
+        name: "Generator wykresów bąbelkowych",
+        description:
+          "Wklej trzy kolumny liczb określające X, Y i pole bąbelka. Wyróżnij nakładające się punkty, zmień rozmiar bąbelków i pobierz PNG lub SVG z legendą rozmiarów.",
+      },
+      pt: {
+        name: "Gerador de gráfico de bolhas",
+        description:
+          "Cole três colunas numéricas para X, Y e a área das bolhas. Destaque bolhas sobrepostas, ajuste o tamanho e baixe o gráfico com legenda de tamanhos em PNG ou SVG.",
+      },
+      ru: {
+        name: "Построение пузырьковой диаграммы",
+        description:
+          "Вставьте три столбца чисел для X, Y и площади пузырька. Выделите перекрывающиеся точки, настройте размер пузырьков и скачайте PNG или SVG с легендой размеров.",
+      },
+      sv: {
+        name: "Skapa bubbeldiagram",
+        description:
+          "Klistra in tre kolumner med tal för X, Y och bubblornas area. Markera överlappande bubblor, justera storleken och ladda ner diagrammet med storleksförklaring som PNG eller SVG.",
+      },
+      th: {
+        name: "เครื่องมือสร้างแผนภูมิฟองอากาศ",
+        description:
+          "วางตัวเลขสามคอลัมน์เพื่อแสดงข้อมูลด้วยพิกัด X, Y และพื้นที่ฟอง ไฮไลต์จุดที่ซ้อนกัน ปรับขนาดฟอง แล้วดาวน์โหลด PNG หรือ SVG พร้อมคำอธิบายขนาดฟอง",
+      },
+      tr: {
+        name: "Kabarcık grafiği oluşturucu",
+        description:
+          "X, Y ve kabarcık alanı için üç sayı sütunu yapıştırın. Çakışan noktaları vurgulayın, kabarcık boyutunu ayarlayın ve boyut göstergeli grafiği PNG veya SVG olarak indirin.",
+      },
+      vi: {
+        name: "Vẽ biểu đồ bong bóng",
+        description:
+          "Dán ba cột số để thể hiện dữ liệu bằng tọa độ X, Y và diện tích bong bóng. Làm nổi bật các điểm chồng lên nhau, chỉnh kích thước và tải PNG hoặc SVG có chú giải kích thước.",
+      },
+      "zh-CN": {
+        name: "气泡图生成器",
+        description:
+          "粘贴三列数值，用 X、Y 坐标和气泡面积展示三个变量。可突出显示重叠的数据点，调整气泡大小，下载带大小图例的 PNG 或 SVG。",
+      },
+      "zh-TW": {
+        name: "泡泡圖產生器",
+        description:
+          "貼上三欄數值，以 X、Y 座標和泡泡面積呈現三個變數。可醒目標示重疊的資料點、調整泡泡大小，並下載含大小圖例的 PNG 或 SVG。",
+      },
+    },
+  },
+  {
     slug: "bulk-barcode-label-generator",
     category: "image",
     icon: "barcode",
