@@ -1,0 +1,20 @@
+{
+  "title": "Pengaturan QIF",
+  "bank": "Rekening bank",
+  "cash": "Tunai",
+  "payee": "Penerima",
+  "memo": "Memo",
+  "category": "Kategori",
+  "inputDate": "Urutan tanggal CSV",
+  "outputDate": "Format tanggal QIF",
+  "first": "Transaksi QIF pertama",
+  "download": "Unduh QIF",
+  "invalid": "Perbaiki baris yang dilewati sebelum mengunduh. Periksa kolom tanggal dan jumlah, atau edit CSV dan buka kembali.",
+  "width": "Beberapa baris transaksi memiliki jumlah bidang yang berbeda dari header. Periksa pemisah dan apit bidang yang berisi koma dengan tanda kutip.",
+  "duplicate": "Pilih kolom yang berbeda untuk setiap bidang.",
+  "reserved": "Kategori berisi simbol transfer atau kelas QIF. Hapus tanda kurung siku, garis miring, dan garis tegak, atau atur Kategori ke Tidak ada.",
+  "limit": "Gunakan file hingga 8 MiB dengan maksimal 50.000 baris data.",
+  "rows": "Baris yang perlu diperbaiki ({count})",
+  "split": "Kolom uang keluar dan masuk",
+  "both": "Pilih kolom uang keluar dan uang masuk. Jika hanya ada satu kolom, beralihlah ke tata letak jumlah tunggal."
+}

@@ -7,6 +7,7 @@ import { findHeader, sampleRows, tableFor } from "./core/data"
 import type { ReadSource, Source } from "./core/data"
 import { Field, Select } from "./fields"
 import { MappingEditor } from "./mapping-editor"
+import type { StatementAdapter } from "./preview"
 import type { Settings } from "./mapping-editor"
 
 type LoadedSource = Source & { request: number }
@@ -16,11 +17,13 @@ export default function Workspace({
   messages: m,
   variant,
   read,
+  adapter,
 }: {
   lang: string
   messages: Messages
   variant: Variant
   read: ReadSource
+  adapter?: StatementAdapter
 }) {
   const input = useRef<HTMLInputElement>(null)
   const sequence = useRef(0)
@@ -155,6 +158,7 @@ export default function Workspace({
           <StatementEditor
             key={source.request}
             source={source}
+            adapter={adapter}
             excel={excel}
             lang={lang}
             m={m}
@@ -166,6 +170,7 @@ export default function Workspace({
 }
 
 type EditorProps = {
+  adapter?: StatementAdapter
   source: Source
   excel: boolean
   lang: string
@@ -197,7 +202,7 @@ const defaultSettings: Settings = {
   balance: "",
 }
 
-function StatementEditor({ source, excel, lang, m }: EditorProps) {
+function StatementEditor({ source, excel, lang, m, adapter }: EditorProps) {
   const [{ sheetIndex, header }, setSelection] = useState(() =>
     firstSheet(source.sheets)
   )
@@ -210,6 +215,10 @@ function StatementEditor({ source, excel, lang, m }: EditorProps) {
       ? next
       : null
   }, [rows, header])
+  const error = useMemo(
+    () => table && adapter?.validate(table),
+    [table, adapter]
+  )
   return (
     <div className="overflow-hidden rounded-xl border bg-card">
       <div className="grid gap-3 border-b p-4 sm:grid-cols-2 sm:p-5">
@@ -256,10 +265,15 @@ function StatementEditor({ source, excel, lang, m }: EditorProps) {
           />
         </Field>
       </div>
-      {table ? (
+      {error ? (
+        <p role="alert" className="p-5 text-sm text-destructive">
+          {error}
+        </p>
+      ) : table ? (
         <MappingEditor
           key={sheetIndex + ":" + header}
           name={source.name}
+          adapter={adapter}
           lang={lang}
           m={m}
           date1904={date1904}

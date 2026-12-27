@@ -1,0 +1,20 @@
+{
+  "title": "Paramètres QIF",
+  "bank": "Compte bancaire",
+  "cash": "Espèces",
+  "payee": "Bénéficiaire",
+  "memo": "Mémo",
+  "category": "Catégorie",
+  "inputDate": "Ordre des dates CSV",
+  "outputDate": "Format des dates QIF",
+  "first": "Première opération QIF",
+  "download": "Télécharger le QIF",
+  "invalid": "Corrigez les lignes ignorées avant le téléchargement. Vérifiez les colonnes de date et de montant, ou modifiez le CSV puis rouvrez-le.",
+  "width": "Certaines lignes d’opération ont un nombre de champs différent de l’en-tête. Vérifiez le séparateur et placez entre guillemets les champs contenant des virgules.",
+  "duplicate": "Choisissez une colonne différente pour chaque champ.",
+  "reserved": "Des catégories contiennent des symboles QIF de transfert ou de classe. Supprimez les crochets, barres obliques et barres verticales, ou réglez Catégorie sur Aucune.",
+  "limit": "Utilisez un fichier de 8 Mio maximum contenant au plus 50 000 lignes de données.",
+  "rows": "Lignes à corriger ({count})",
+  "split": "Débit et crédit séparés",
+  "both": "Choisissez les colonnes des sorties et des entrées. Pour une seule colonne, choisissez une colonne de montants unique."
+}

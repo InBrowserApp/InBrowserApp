@@ -1,0 +1,20 @@
+{
+  "title": "QIF-inställningar",
+  "bank": "Bankkonto",
+  "cash": "Kontanter",
+  "payee": "Betalningsmottagare",
+  "memo": "Minnesanteckning",
+  "category": "Kategori",
+  "inputDate": "Datumordning i CSV",
+  "outputDate": "Datumformat i QIF",
+  "first": "Första QIF-transaktionen",
+  "download": "Ladda ned QIF",
+  "invalid": "Rätta de överhoppade raderna före nedladdning. Kontrollera datum- och beloppskolumnerna eller redigera CSV-filen och öppna den igen.",
+  "width": "Vissa transaktionsrader har ett annat antal fält än rubrikraden. Kontrollera avgränsaren och sätt citattecken runt fält som innehåller kommatecken.",
+  "duplicate": "Välj olika kolumner för varje fält.",
+  "reserved": "Kategorier innehåller QIF-symboler för överföring eller klass. Ta bort hakparenteser, snedstreck och lodräta streck eller välj Ingen för Kategori.",
+  "limit": "Använd en fil på högst 8 MiB med högst 50 000 datarader.",
+  "rows": "Rader att rätta ({count})",
+  "split": "Kolumner för uttag och insättningar",
+  "both": "Välj både kolumnen för uttag och kolumnen för insättningar. Om du bara har en kolumn, byt till en beloppskolumn."
+}

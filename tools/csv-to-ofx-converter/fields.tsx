@@ -44,3 +44,33 @@ export function OptionalInput({
     </Field>
   )
 }
+
+export function ColumnSelect({
+  label,
+  headers,
+  placeholder,
+  value,
+  onChange,
+}: {
+  label: string
+  headers: string[]
+  placeholder: string
+  value: number
+  onChange: (index: number) => void
+}) {
+  return (
+    <Field label={label}>
+      <Select
+        value={value}
+        onChange={(event) => onChange(Number(event.target.value))}
+      >
+        <option value={-1}>{placeholder}</option>
+        {headers.map((name, i) => (
+          <option key={i} value={i}>
+            {name || "#" + (i + 1)}
+          </option>
+        ))}
+      </Select>
+    </Field>
+  )
+}

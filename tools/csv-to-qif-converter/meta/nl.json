@@ -1,0 +1,4 @@
+{
+  "name": "CSV-naar-QIF-converter",
+  "description": "Zet CSV-bestanden van bank of creditcard lokaal om naar QIF. Koppel kolommen, controleer af- en bijschrijvingen, kies de datumnotatie en bekijk het QIF-bestand vooraf."
+}

@@ -41715,6 +41715,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "csv-to-qif-converter",
+    category: "spreadsheet",
+    secondaryCategories: ["finance"],
+    icon: "landmark",
+    tags: [
+      "CSV to QIF",
+      "bank statement",
+      "Quicken Interchange Format",
+      "GnuCash",
+      "Money Manager",
+      "bank transactions",
+      "TSV to QIF",
+      "credit card",
+    ],
+    locales: {
+      ar: {
+        name: "محول CSV إلى QIF",
+        description:
+          "حوّل ملفات CSV البنكية أو ملفات بطاقات الائتمان إلى QIF محليًا. طابق الأعمدة، وتحقق من الإيداعات والسحوبات، واختر تنسيق التاريخ وعاين QIF قبل التنزيل.",
+      },
+      de: {
+        name: "CSV-zu-QIF-Konverter",
+        description:
+          "Bank- oder Kreditkarten-CSV lokal in QIF umwandeln. Spalten zuordnen, Ein- und Ausgänge prüfen, Datumsformat wählen und QIF vor dem Download ansehen.",
+      },
+      en: {
+        name: "CSV to QIF Converter",
+        description:
+          "Convert bank or credit card CSV files to QIF locally. Match columns, check deposits and withdrawals, choose the date format and preview the QIF before download.",
+      },
+      es: {
+        name: "Conversor de CSV a QIF",
+        description:
+          "Convierte archivos CSV bancarios o de tarjeta a QIF localmente. Asigna columnas, revisa cargos y abonos, elige el formato de fecha y previsualiza el QIF.",
+      },
+      fr: {
+        name: "Convertisseur CSV en QIF",
+        description:
+          "Convertissez localement des fichiers CSV bancaires ou de carte de crédit en QIF. Associez les colonnes, vérifiez les entrées et sorties, choisissez le format de date et prévisualisez le QIF.",
+      },
+      he: {
+        name: "ממיר CSV ל-QIF",
+        description:
+          "המרת קובצי CSV של בנק או כרטיס אשראי ל-QIF באופן מקומי. התאימו עמודות, בדקו הפקדות ומשיכות, בחרו פורמט תאריך וצפו ב-QIF לפני ההורדה.",
+      },
+      hi: {
+        name: "CSV से QIF कन्वर्टर",
+        description:
+          "बैंक या क्रेडिट कार्ड की CSV फ़ाइल को अपने डिवाइस पर QIF में बदलें। कॉलम मिलाएँ, जमा और निकासी जाँचें, तारीख का फ़ॉर्मैट चुनें और डाउनलोड से पहले QIF देखें।",
+      },
+      id: {
+        name: "Konverter CSV ke QIF",
+        description:
+          "Konversi CSV bank atau kartu kredit menjadi QIF secara lokal. Cocokkan kolom, periksa uang masuk dan keluar, pilih format tanggal, lalu pratinjau sebelum mengunduh.",
+      },
+      it: {
+        name: "Convertitore da CSV a QIF",
+        description:
+          "Converti localmente file CSV bancari o della carta di credito in QIF. Abbina le colonne, controlla entrate e uscite, scegli il formato della data e visualizza il QIF prima di scaricarlo.",
+      },
+      ja: {
+        name: "CSVからQIFへの変換",
+        description:
+          "銀行やクレジットカードのCSVをローカルでQIFに変換します。列を対応付け、入出金と日付形式を確認し、ダウンロード前にプレビューできます。",
+      },
+      ko: {
+        name: "CSV를 QIF로 변환",
+        description:
+          "은행 또는 신용카드 CSV를 기기에서 QIF로 변환합니다. 열을 연결하고 입출금과 날짜 형식을 확인한 뒤 다운로드 전에 미리 봅니다.",
+      },
+      ms: {
+        name: "Penukar CSV kepada QIF",
+        description:
+          "Tukar CSV bank atau kad kredit kepada QIF secara setempat. Padankan lajur, semak wang masuk dan keluar, pilih format tarikh dan pratonton sebelum muat turun.",
+      },
+      nl: {
+        name: "CSV-naar-QIF-converter",
+        description:
+          "Zet CSV-bestanden van bank of creditcard lokaal om naar QIF. Koppel kolommen, controleer af- en bijschrijvingen, kies de datumnotatie en bekijk het QIF-bestand vooraf.",
+      },
+      no: {
+        name: "CSV til QIF-konverterer",
+        description:
+          "Konverter CSV-filer fra bank eller kredittkort til QIF lokalt. Koble kolonner, kontroller innskudd og uttak, velg datoformat og forhåndsvis før nedlasting.",
+      },
+      pl: {
+        name: "Konwerter CSV na QIF",
+        description:
+          "Konwertuj pliki CSV z banku lub karty kredytowej na QIF lokalnie. Dopasuj kolumny, sprawdź wpłaty i wypłaty, wybierz format daty i obejrzyj podgląd przed pobraniem.",
+      },
+      pt: {
+        name: "Conversor de CSV para QIF",
+        description:
+          "Converta arquivos CSV bancários ou de cartão de crédito para QIF localmente. Associe colunas, confira entradas e saídas, escolha o formato de data e veja a prévia do QIF.",
+      },
+      ru: {
+        name: "Конвертер CSV в QIF",
+        description:
+          "Преобразуйте банковские CSV-файлы и выписки по кредитной карте в QIF локально. Сопоставьте столбцы, проверьте поступления и списания, выберите формат даты и просмотрите QIF перед скачиванием.",
+      },
+      sv: {
+        name: "Konvertera CSV till QIF",
+        description:
+          "Konvertera CSV-filer från bank eller kreditkort till QIF lokalt. Matcha kolumner, granska uttag och insättningar, välj datumformat och förhandsgranska QIF-filen.",
+      },
+      th: {
+        name: "แปลง CSV เป็น QIF",
+        description:
+          "แปลง CSV จากธนาคารหรือบัตรเครดิตเป็น QIF บนอุปกรณ์ จับคู่คอลัมน์ ตรวจสอบเงินเข้าและออก เลือกรูปแบบวันที่ และดูตัวอย่างก่อนดาวน์โหลด",
+      },
+      tr: {
+        name: "CSV’den QIF’e Dönüştürücü",
+        description:
+          "Banka veya kredi kartı CSV dosyalarını yerel olarak QIF biçimine dönüştürün. Sütunları eşleştirin, para giriş ve çıkışlarını kontrol edin, tarih biçimini seçin ve indirmeden önce QIF dosyasını önizleyin.",
+      },
+      vi: {
+        name: "Chuyển CSV sang QIF",
+        description:
+          "Chuyển CSV ngân hàng hoặc thẻ tín dụng sang QIF ngay trên thiết bị. Ghép cột, kiểm tra tiền vào và tiền ra, chọn định dạng ngày và xem trước trước khi tải xuống.",
+      },
+      "zh-CN": {
+        name: "CSV 转 QIF 转换器",
+        description:
+          "在本地将银行或信用卡 CSV 转换为 QIF。匹配列、核对收入和支出、选择日期格式，并在下载前预览。",
+      },
+      "zh-TW": {
+        name: "CSV 轉 QIF 轉換器",
+        description:
+          "在本機將銀行或信用卡 CSV 轉換為 QIF。對應欄位、核對收入和支出、選擇日期格式，並在下載前預覽。",
+      },
+    },
+  },
+  {
     slug: "csv-to-sql-insert-converter",
     category: "spreadsheet",
     secondaryCategories: ["developer"],

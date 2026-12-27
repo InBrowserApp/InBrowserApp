@@ -1,0 +1,4 @@
+{
+  "name": "Konvertera CSV till QIF",
+  "description": "Konvertera CSV-filer från bank eller kreditkort till QIF lokalt. Matcha kolumner, granska uttag och insättningar, välj datumformat och förhandsgranska QIF-filen."
+}

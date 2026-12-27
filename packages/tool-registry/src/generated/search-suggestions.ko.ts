@@ -1599,6 +1599,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "CSV를 QIF로 변환",
+    slug: "csv-to-qif-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "CSV를 SQL INSERT로 변환",
     slug: "csv-to-sql-insert-converter",
   },

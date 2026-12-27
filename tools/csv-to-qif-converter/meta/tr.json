@@ -1,0 +1,4 @@
+{
+  "name": "CSV’den QIF’e Dönüştürücü",
+  "description": "Banka veya kredi kartı CSV dosyalarını yerel olarak QIF biçimine dönüştürün. Sütunları eşleştirin, para giriş ve çıkışlarını kontrol edin, tarih biçimini seçin ve indirmeden önce QIF dosyasını önizleyin."
+}

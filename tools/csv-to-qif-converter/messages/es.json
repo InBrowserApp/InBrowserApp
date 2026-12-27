@@ -1,0 +1,20 @@
+{
+  "title": "Opciones de QIF",
+  "bank": "Cuenta bancaria",
+  "cash": "Efectivo",
+  "payee": "Beneficiario",
+  "memo": "Nota",
+  "category": "Categoría",
+  "inputDate": "Orden de fecha del CSV",
+  "outputDate": "Formato de fecha del QIF",
+  "first": "Primer movimiento QIF",
+  "download": "Descargar QIF",
+  "invalid": "Corrige las filas omitidas antes de descargar. Comprueba las columnas de fecha e importe, o edita el CSV y vuelve a abrirlo.",
+  "width": "Algunas filas tienen un número de campos distinto al encabezado. Comprueba el separador y encierra entre comillas los campos que contienen comas.",
+  "duplicate": "Elige una columna distinta para cada campo.",
+  "reserved": "Las categorías contienen símbolos QIF de transferencia o clase. Elimina corchetes, barras y barras verticales, o selecciona Ninguna en Categoría.",
+  "limit": "Usa un archivo de hasta 8 MiB y 50.000 filas de datos.",
+  "rows": "Filas que corregir ({count})",
+  "split": "Columnas de cargos y abonos",
+  "both": "Elige tanto la columna de salidas como la de entradas. Si solo tienes una columna, cambia a una columna de importes."
+}

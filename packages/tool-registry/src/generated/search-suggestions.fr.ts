@@ -1599,6 +1599,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Convertisseur CSV en QIF",
+    slug: "csv-to-qif-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "Convertir du CSV en SQL INSERT",
     slug: "csv-to-sql-insert-converter",
   },

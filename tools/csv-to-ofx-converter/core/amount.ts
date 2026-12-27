@@ -7,11 +7,13 @@ function amountParts(cell: Cell) {
   const value = String(cell ?? "")
     .trim()
     .normalize("NFKC")
-    .replace(/\p{Sc}/gu, "")
     .replace(/[−–]/g, "-")
+    // Keep symbols inside the digits invalid. Removing one could turn 12$50 into 1250.
+    .replace(/^([(+\s-]*)\p{Sc}/u, "$1")
+    .replace(/\p{Sc}([\s)+-]*(?:CR|DR)?)$/iu, "$1")
     .trim()
   const match =
-    /^(?<open>\()?\s*(?<prefix>[+-])?\s*(?<number>\d[\d.,'’\s]*|[,.]\d[\d.,'’\s]*)\s*(?<suffix>[+-]|CR|DR)?\s*(?<close>\))?$/i.exec(
+    /^(?<open>\()?(?<prefix>[+-])?\s*(?<number>[.,]?\d(?:[\d.,'’\s]*[\d.,'’])?)\s*(?:(?<suffix>[+-]|CR|DR)\s*)?(?<close>\))?$/i.exec(
       value
     )?.groups
   if (

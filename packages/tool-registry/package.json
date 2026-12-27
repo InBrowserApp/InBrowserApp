@@ -326,6 +326,7 @@
     "@tool/csv-to-latex-table-converter": "workspace:*",
     "@tool/csv-to-ofx-converter": "workspace:*",
     "@tool/csv-to-parquet-converter": "workspace:*",
+    "@tool/csv-to-qif-converter": "workspace:*",
     "@tool/csv-to-sql-insert-converter": "workspace:*",
     "@tool/csv-to-text-template": "workspace:*",
     "@tool/csv-to-xlsx-converter": "workspace:*",

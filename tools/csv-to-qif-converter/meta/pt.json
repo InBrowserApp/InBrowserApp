@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de CSV para QIF",
+  "description": "Converta arquivos CSV bancários ou de cartão de crédito para QIF localmente. Associe colunas, confira entradas e saídas, escolha o formato de data e veja a prévia do QIF."
+}

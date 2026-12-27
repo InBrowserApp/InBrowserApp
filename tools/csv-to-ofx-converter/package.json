@@ -9,6 +9,10 @@
     "./statement": "./statement.astro",
     "./workspace": "./workspace.tsx",
     "./copy": "./copy.ts",
+    "./csv": "./core/csv.ts",
+    "./amount": "./core/amount.ts",
+    "./fields": "./fields.tsx",
+    "./preview": "./preview.tsx",
     "./data": "./core/data.ts"
   },
   "dependencies": {

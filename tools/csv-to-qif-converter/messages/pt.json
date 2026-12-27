@@ -1,0 +1,20 @@
+{
+  "title": "Configurações de QIF",
+  "bank": "Conta bancária",
+  "cash": "Dinheiro",
+  "payee": "Beneficiário",
+  "memo": "Nota",
+  "category": "Categoria",
+  "inputDate": "Ordem da data no CSV",
+  "outputDate": "Formato da data no QIF",
+  "first": "Primeira transação QIF",
+  "download": "Baixar QIF",
+  "invalid": "Corrija as linhas ignoradas antes de baixar. Confira as colunas de data e valor ou edite o CSV e abra-o novamente.",
+  "width": "Algumas linhas de transações têm um número de campos diferente do cabeçalho. Confira o separador e coloque entre aspas os campos com vírgulas.",
+  "duplicate": "Escolha uma coluna diferente para cada campo.",
+  "reserved": "As categorias contêm símbolos QIF de transferência ou classe. Remova colchetes, barras e barras verticais ou defina Categoria como Nenhuma.",
+  "limit": "Use um arquivo de até 8 MiB e 50.000 linhas de dados.",
+  "rows": "Linhas a corrigir ({count})",
+  "split": "Colunas de débitos e créditos",
+  "both": "Escolha as colunas de saídas e entradas. Para usar apenas uma coluna, mude para a opção de coluna única de valores."
+}

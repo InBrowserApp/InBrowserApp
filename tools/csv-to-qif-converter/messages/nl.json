@@ -1,0 +1,20 @@
+{
+  "title": "QIF-instellingen",
+  "bank": "Bankrekening",
+  "cash": "Contant geld",
+  "payee": "Begunstigde",
+  "memo": "Notitie",
+  "category": "Categorie",
+  "inputDate": "Datumvolgorde in CSV",
+  "outputDate": "Datumnotatie in QIF",
+  "first": "Eerste QIF-transactie",
+  "download": "QIF downloaden",
+  "invalid": "Corrigeer de overgeslagen rijen voordat je downloadt. Controleer de datum- en bedragkolommen of bewerk de CSV en open die opnieuw.",
+  "width": "Sommige transactierijen hebben een ander aantal velden dan de koprij. Controleer het scheidingsteken en zet velden met komma’s tussen aanhalingstekens.",
+  "duplicate": "Kies voor elk veld een andere kolom.",
+  "reserved": "Categorieën bevatten QIF-symbolen voor overboekingen of klassen. Verwijder vierkante haken, schuine en verticale strepen of stel Categorie in op Geen.",
+  "limit": "Gebruik een bestand van maximaal 8 MiB met hoogstens 50.000 gegevensrijen.",
+  "rows": "Te corrigeren rijen ({count})",
+  "split": "Kolommen voor af- en bijschrijvingen",
+  "both": "Kies zowel de kolom voor afschrijvingen als die voor bijschrijvingen. Schakel voor één kolom over naar één bedragkolom."
+}

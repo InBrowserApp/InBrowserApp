@@ -1,0 +1,20 @@
+{
+  "title": "QIF-innstillinger",
+  "bank": "Bankkonto",
+  "cash": "Kontanter",
+  "payee": "Betalingsmottaker",
+  "memo": "Merknad",
+  "category": "Kategori",
+  "inputDate": "Datorekkefølge i CSV",
+  "outputDate": "Datoformat i QIF",
+  "first": "Første QIF-transaksjon",
+  "download": "Last ned QIF",
+  "invalid": "Rett opp de utelatte radene før nedlasting. Kontroller dato- og beløpskolonnene, eller rediger CSV-filen og åpne den på nytt.",
+  "width": "Noen transaksjonsrader har et annet antall felt enn overskriftsraden. Kontroller skilletegnet og sett felt med komma i anførselstegn.",
+  "duplicate": "Velg en egen kolonne for hvert felt.",
+  "reserved": "Kategoriene inneholder QIF-symboler for overføring eller klasse. Fjern hakeparenteser, skråstreker og loddrette streker, eller sett kategori til Ingen.",
+  "limit": "Bruk en fil på høyst 8 MiB og 50 000 datarader.",
+  "rows": "Rader som må rettes ({count})",
+  "split": "Kolonner for uttak og innskudd",
+  "both": "Velg både kolonnen for penger ut og kolonnen for penger inn. Bytt til oppsettet med én beløpskolonne hvis du bare har én kolonne."
+}
