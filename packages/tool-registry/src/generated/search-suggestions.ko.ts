@@ -6108,6 +6108,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scatter-plot-maker",
   },
   {
+    category: "time",
+    name: "솅겐 지역 체류일 계산기(90일/180일)",
+    slug: "schengen-calculator",
+  },
+  {
     category: "math",
     name: "온라인 공학용 계산기",
     slug: "scientific-calculator",

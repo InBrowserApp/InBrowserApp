@@ -6108,6 +6108,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scatter-plot-maker",
   },
   {
+    category: "time",
+    name: "Kalkulator Tempoh Tinggal Schengen 90/180 Hari",
+    slug: "schengen-calculator",
+  },
+  {
     category: "math",
     name: "Kalkulator Saintifik",
     slug: "scientific-calculator",

@@ -6108,6 +6108,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scatter-plot-maker",
   },
   {
+    category: "time",
+    name: "מחשבון ימי שהייה בשנגן 90/180",
+    slug: "schengen-calculator",
+  },
+  {
     category: "math",
     name: "מחשבון מדעי",
     slug: "scientific-calculator",

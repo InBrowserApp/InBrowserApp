@@ -1576,6 +1576,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "sbom-license-report": () => import("@tool/sbom-license-report/page"),
   "scale-calculator": () => import("@tool/scale-calculator/page"),
   "scatter-plot-maker": () => import("@tool/scatter-plot-maker/page"),
+  "schengen-calculator": () => import("@tool/schengen-calculator/page"),
   "scientific-calculator": () => import("@tool/scientific-calculator/page"),
   "scientific-figure-panel-maker": () =>
     import("@tool/scientific-figure-panel-maker/page"),

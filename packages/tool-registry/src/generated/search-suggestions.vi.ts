@@ -6108,6 +6108,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scatter-plot-maker",
   },
   {
+    category: "time",
+    name: "Tính số ngày lưu trú Schengen 90/180",
+    slug: "schengen-calculator",
+  },
+  {
     category: "math",
     name: "Máy tính khoa học trực tuyến",
     slug: "scientific-calculator",

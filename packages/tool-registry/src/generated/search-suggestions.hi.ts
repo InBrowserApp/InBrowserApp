@@ -6108,6 +6108,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scatter-plot-maker",
   },
   {
+    category: "time",
+    name: "शेंगेन 90/180 दिन कैलकुलेटर",
+    slug: "schengen-calculator",
+  },
+  {
     category: "math",
     name: "वैज्ञानिक कैलकुलेटर",
     slug: "scientific-calculator",
