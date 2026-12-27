@@ -5873,6 +5873,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "secret-santa-generator",
   },
   {
+    category: "time",
+    name: "เครื่องคำนวณวันเพาะเมล็ด",
+    slug: "seed-starting-calculator",
+  },
+  {
     category: "math",
     name: "เครื่องคำนวณลำดับเลขคณิตและเรขาคณิต",
     slug: "sequence-calculator",

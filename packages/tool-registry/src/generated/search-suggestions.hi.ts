@@ -5873,6 +5873,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "secret-santa-generator",
   },
   {
+    category: "time",
+    name: "बीज बोने का समय जानें",
+    slug: "seed-starting-calculator",
+  },
+  {
     category: "math",
     name: "समांतर और गुणोत्तर अनुक्रम कैलकुलेटर",
     slug: "sequence-calculator",

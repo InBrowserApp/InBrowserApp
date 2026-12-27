@@ -157824,6 +157824,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "seed-starting-calculator",
+    category: "time",
+    icon: "sprout",
+    tags: [
+      "seed starting calculator",
+      "when to start seeds indoors",
+      "last frost date",
+      "planting calendar",
+      "sowing dates",
+      "transplant seedlings",
+      "hardening off",
+      "seed starting schedule",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة موعد زراعة البذور في المنزل",
+        description:
+          "حدّد موعد زراعة البذور في المنزل وتقسية الشتلات ونقلها إلى الخارج بناءً على تاريخ آخر صقيع أو موعد الغرس، واحفظ المواعيد في تقويمك.",
+      },
+      de: {
+        name: "Aussaatrechner für die Voranzucht",
+        description:
+          "Plane Aussaat im Haus, Abhärten und Auspflanzen anhand des letzten Frosts oder deines Pflanztermins. Übernimm die Termine in deinen Kalender.",
+      },
+      en: {
+        name: "Seed Starting Calculator",
+        description:
+          "Find when to start seeds indoors, harden off seedlings and transplant outdoors. Use your last frost date or planting date and save the schedule to your calendar.",
+      },
+      es: {
+        name: "Calendario de siembra en interior",
+        description:
+          "Calcula cuándo sembrar en interior, aclimatar las plantas y trasplantarlas según la última helada o la fecha de trasplante. Guarda las fechas en tu calendario.",
+      },
+      fr: {
+        name: "Calendrier des semis en intérieur",
+        description:
+          "Planifiez les semis en intérieur, l’endurcissement et la plantation selon la dernière gelée ou la date de plantation. Ajoutez les dates à votre agenda.",
+      },
+      he: {
+        name: "מחשבון מועדי זריעה בבית",
+        description:
+          "חשבו מתי לזרוע בבית, מתי להתחיל להרגיל את השתילים לתנאי חוץ ומתי לשתול בגינה לפי מועד הקרה האחרונה או תאריך השתילה. שמרו את המועדים ביומן.",
+      },
+      hi: {
+        name: "बीज बोने का समय जानें",
+        description:
+          "आखिरी पाले या रोपाई की तारीख से पता करें कि घर के अंदर बीज कब बोएँ, पौध को बाहर के मौसम की आदत कब डालें और बाहर रोपाई कब करें। पूरा कार्यक्रम कैलेंडर में सहेजें।",
+      },
+      id: {
+        name: "Kalkulator Waktu Semai Benih",
+        description:
+          "Tentukan kapan menyemai benih di dalam ruangan, membiasakan bibit dengan kondisi luar, dan pindah tanam berdasarkan tanggal embun beku terakhir atau tanggal tanam. Simpan jadwal ke kalender.",
+      },
+      it: {
+        name: "Calendario di semina in casa",
+        description:
+          "Calcola quando seminare in casa, acclimatare le piantine e trapiantarle in base all’ultima gelata o alla data di trapianto. Salva le date nel calendario.",
+      },
+      ja: {
+        name: "種まき時期計算ツール",
+        description:
+          "終霜の予想日や植え付け予定日から、室内での種まき、苗を外気に慣らし始める日、屋外への植え付け日を計算。育苗スケジュールをカレンダーに保存できます。",
+      },
+      ko: {
+        name: "파종 시기 계산기",
+        description:
+          "예상 마지막 서리일이나 예정된 아주심기 날짜를 기준으로 실내 파종일, 모종 순화 시작일, 노지 아주심기 날짜를 계산하고 달력에 저장하세요.",
+      },
+      ms: {
+        name: "Kalkulator Waktu Menyemai Benih",
+        description:
+          "Tentukan bila perlu menyemai benih di dalam rumah, menyesuaikan anak benih dengan persekitaran luar dan memindahkannya berdasarkan tarikh fros terakhir atau tarikh menanam. Simpan jadual dalam kalendar.",
+      },
+      nl: {
+        name: "Zaaikalender voor binnen",
+        description:
+          "Bereken wanneer je binnen kunt voorzaaien, zaailingen kunt afharden en buiten kunt uitplanten. Gebruik de laatste nachtvorst of plantdatum en bewaar de planning.",
+      },
+      no: {
+        name: "Såkalender for forkultivering",
+        description:
+          "Beregn når du skal så inne, herde småplantene og plante ut. Ta utgangspunkt i siste frost eller planlagt utplanting og lagre datoene i kalenderen.",
+      },
+      pl: {
+        name: "Kalkulator terminu siewu na rozsadę",
+        description:
+          "Sprawdź, kiedy wysiać nasiona w domu, zacząć hartować rozsadę i wysadzić ją do gruntu. Podaj datę ostatniego przymrozku lub sadzenia i zapisz plan w kalendarzu.",
+      },
+      pt: {
+        name: "Calendário de semeadura e transplante",
+        description:
+          "Calcule quando semear em ambiente interno, aclimatar as mudas e transplantar com base na última geada ou na data de transplante. Salve as datas na agenda.",
+      },
+      ru: {
+        name: "Калькулятор сроков посева на рассаду",
+        description:
+          "Узнайте, когда сеять семена дома, начинать закаливание рассады и высаживать её в открытый грунт. Укажите дату последних заморозков или высадки и сохраните график в календаре.",
+      },
+      sv: {
+        name: "Såkalender för förodling",
+        description:
+          "Räkna ut när du ska så inomhus, avhärda plantorna och plantera ut dem. Utgå från sista frosten eller utplanteringsdatumet och spara datumen i kalendern.",
+      },
+      th: {
+        name: "เครื่องคำนวณวันเพาะเมล็ด",
+        description:
+          "คำนวณวันเพาะเมล็ดในร่ม วันเริ่มปรับสภาพต้นกล้า และวันย้ายปลูกกลางแจ้งจากวันที่คาดว่าจะเกิดน้ำค้างแข็งครั้งสุดท้ายหรือวันย้ายปลูกที่วางไว้ แล้วบันทึกลงปฏิทิน",
+      },
+      tr: {
+        name: "Tohum ekim zamanı hesaplama",
+        description:
+          "Son don veya fide dikim tarihine göre iç mekânda ne zaman tohum ekeceğinizi, fideleri dış ortama ne zaman alıştırıp dikeceğinizi hesaplayın ve takviminize kaydedin.",
+      },
+      vi: {
+        name: "Tính lịch gieo hạt",
+        description:
+          "Tính ngày gieo hạt trong nhà, bắt đầu cho cây con làm quen với môi trường ngoài trời và trồng ra đất dựa trên ngày sương muối cuối cùng hoặc ngày dự định trồng. Lưu lịch vào thiết bị.",
+      },
+      "zh-CN": {
+        name: "播种育苗时间计算器",
+        description:
+          "根据当地终霜日期或计划移栽日期，推算室内播种、开始炼苗和露地移栽的时间，并将育苗日程保存到日历。",
+      },
+      "zh-TW": {
+        name: "播種育苗時間計算機",
+        description:
+          "依當地終霜日期或預計移植日，推算室內播種、開始煉苗和戶外定植的時間，並將育苗時程加入行事曆。",
+      },
+    },
+    relatedGroups: ["date-calculations"],
+    relatedTools: [
+      "plant-spacing-calculator",
+      "soil-calculator",
+      "dli-calculator",
+      "printable-monthly-calendar",
+    ],
+  },
+  {
     slug: "sequence-calculator",
     category: "math",
     icon: "list-ordered",
@@ -354821,6 +354960,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "random-name-picker",
       "random-team-generator",
       "list-randomizer",
+    ],
+  },
+  "seed-starting-calculator": {
+    slug: "seed-starting-calculator",
+    category: "time",
+    icon: "sprout",
+    tags: [
+      "seed starting calculator",
+      "when to start seeds indoors",
+      "last frost date",
+      "planting calendar",
+      "sowing dates",
+      "transplant seedlings",
+      "hardening off",
+      "seed starting schedule",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة موعد زراعة البذور في المنزل",
+        description:
+          "حدّد موعد زراعة البذور في المنزل وتقسية الشتلات ونقلها إلى الخارج بناءً على تاريخ آخر صقيع أو موعد الغرس، واحفظ المواعيد في تقويمك.",
+      },
+      de: {
+        name: "Aussaatrechner für die Voranzucht",
+        description:
+          "Plane Aussaat im Haus, Abhärten und Auspflanzen anhand des letzten Frosts oder deines Pflanztermins. Übernimm die Termine in deinen Kalender.",
+      },
+      en: {
+        name: "Seed Starting Calculator",
+        description:
+          "Find when to start seeds indoors, harden off seedlings and transplant outdoors. Use your last frost date or planting date and save the schedule to your calendar.",
+      },
+      es: {
+        name: "Calendario de siembra en interior",
+        description:
+          "Calcula cuándo sembrar en interior, aclimatar las plantas y trasplantarlas según la última helada o la fecha de trasplante. Guarda las fechas en tu calendario.",
+      },
+      fr: {
+        name: "Calendrier des semis en intérieur",
+        description:
+          "Planifiez les semis en intérieur, l’endurcissement et la plantation selon la dernière gelée ou la date de plantation. Ajoutez les dates à votre agenda.",
+      },
+      he: {
+        name: "מחשבון מועדי זריעה בבית",
+        description:
+          "חשבו מתי לזרוע בבית, מתי להתחיל להרגיל את השתילים לתנאי חוץ ומתי לשתול בגינה לפי מועד הקרה האחרונה או תאריך השתילה. שמרו את המועדים ביומן.",
+      },
+      hi: {
+        name: "बीज बोने का समय जानें",
+        description:
+          "आखिरी पाले या रोपाई की तारीख से पता करें कि घर के अंदर बीज कब बोएँ, पौध को बाहर के मौसम की आदत कब डालें और बाहर रोपाई कब करें। पूरा कार्यक्रम कैलेंडर में सहेजें।",
+      },
+      id: {
+        name: "Kalkulator Waktu Semai Benih",
+        description:
+          "Tentukan kapan menyemai benih di dalam ruangan, membiasakan bibit dengan kondisi luar, dan pindah tanam berdasarkan tanggal embun beku terakhir atau tanggal tanam. Simpan jadwal ke kalender.",
+      },
+      it: {
+        name: "Calendario di semina in casa",
+        description:
+          "Calcola quando seminare in casa, acclimatare le piantine e trapiantarle in base all’ultima gelata o alla data di trapianto. Salva le date nel calendario.",
+      },
+      ja: {
+        name: "種まき時期計算ツール",
+        description:
+          "終霜の予想日や植え付け予定日から、室内での種まき、苗を外気に慣らし始める日、屋外への植え付け日を計算。育苗スケジュールをカレンダーに保存できます。",
+      },
+      ko: {
+        name: "파종 시기 계산기",
+        description:
+          "예상 마지막 서리일이나 예정된 아주심기 날짜를 기준으로 실내 파종일, 모종 순화 시작일, 노지 아주심기 날짜를 계산하고 달력에 저장하세요.",
+      },
+      ms: {
+        name: "Kalkulator Waktu Menyemai Benih",
+        description:
+          "Tentukan bila perlu menyemai benih di dalam rumah, menyesuaikan anak benih dengan persekitaran luar dan memindahkannya berdasarkan tarikh fros terakhir atau tarikh menanam. Simpan jadual dalam kalendar.",
+      },
+      nl: {
+        name: "Zaaikalender voor binnen",
+        description:
+          "Bereken wanneer je binnen kunt voorzaaien, zaailingen kunt afharden en buiten kunt uitplanten. Gebruik de laatste nachtvorst of plantdatum en bewaar de planning.",
+      },
+      no: {
+        name: "Såkalender for forkultivering",
+        description:
+          "Beregn når du skal så inne, herde småplantene og plante ut. Ta utgangspunkt i siste frost eller planlagt utplanting og lagre datoene i kalenderen.",
+      },
+      pl: {
+        name: "Kalkulator terminu siewu na rozsadę",
+        description:
+          "Sprawdź, kiedy wysiać nasiona w domu, zacząć hartować rozsadę i wysadzić ją do gruntu. Podaj datę ostatniego przymrozku lub sadzenia i zapisz plan w kalendarzu.",
+      },
+      pt: {
+        name: "Calendário de semeadura e transplante",
+        description:
+          "Calcule quando semear em ambiente interno, aclimatar as mudas e transplantar com base na última geada ou na data de transplante. Salve as datas na agenda.",
+      },
+      ru: {
+        name: "Калькулятор сроков посева на рассаду",
+        description:
+          "Узнайте, когда сеять семена дома, начинать закаливание рассады и высаживать её в открытый грунт. Укажите дату последних заморозков или высадки и сохраните график в календаре.",
+      },
+      sv: {
+        name: "Såkalender för förodling",
+        description:
+          "Räkna ut när du ska så inomhus, avhärda plantorna och plantera ut dem. Utgå från sista frosten eller utplanteringsdatumet och spara datumen i kalendern.",
+      },
+      th: {
+        name: "เครื่องคำนวณวันเพาะเมล็ด",
+        description:
+          "คำนวณวันเพาะเมล็ดในร่ม วันเริ่มปรับสภาพต้นกล้า และวันย้ายปลูกกลางแจ้งจากวันที่คาดว่าจะเกิดน้ำค้างแข็งครั้งสุดท้ายหรือวันย้ายปลูกที่วางไว้ แล้วบันทึกลงปฏิทิน",
+      },
+      tr: {
+        name: "Tohum ekim zamanı hesaplama",
+        description:
+          "Son don veya fide dikim tarihine göre iç mekânda ne zaman tohum ekeceğinizi, fideleri dış ortama ne zaman alıştırıp dikeceğinizi hesaplayın ve takviminize kaydedin.",
+      },
+      vi: {
+        name: "Tính lịch gieo hạt",
+        description:
+          "Tính ngày gieo hạt trong nhà, bắt đầu cho cây con làm quen với môi trường ngoài trời và trồng ra đất dựa trên ngày sương muối cuối cùng hoặc ngày dự định trồng. Lưu lịch vào thiết bị.",
+      },
+      "zh-CN": {
+        name: "播种育苗时间计算器",
+        description:
+          "根据当地终霜日期或计划移栽日期，推算室内播种、开始炼苗和露地移栽的时间，并将育苗日程保存到日历。",
+      },
+      "zh-TW": {
+        name: "播種育苗時間計算機",
+        description:
+          "依當地終霜日期或預計移植日，推算室內播種、開始煉苗和戶外定植的時間，並將育苗時程加入行事曆。",
+      },
+    },
+    relatedGroups: ["date-calculations"],
+    relatedTools: [
+      "plant-spacing-calculator",
+      "soil-calculator",
+      "dli-calculator",
+      "printable-monthly-calendar",
     ],
   },
   "sequence-calculator": {

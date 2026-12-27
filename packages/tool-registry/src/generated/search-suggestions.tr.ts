@@ -5873,6 +5873,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "secret-santa-generator",
   },
   {
+    category: "time",
+    name: "Tohum ekim zamanı hesaplama",
+    slug: "seed-starting-calculator",
+  },
+  {
     category: "math",
     name: "Aritmetik ve Geometrik Dizi Hesaplayıcı",
     slug: "sequence-calculator",

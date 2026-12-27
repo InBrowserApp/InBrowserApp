@@ -5873,6 +5873,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "secret-santa-generator",
   },
   {
+    category: "time",
+    name: "Tính lịch gieo hạt",
+    slug: "seed-starting-calculator",
+  },
+  {
     category: "math",
     name: "Máy tính cấp số cộng và cấp số nhân",
     slug: "sequence-calculator",

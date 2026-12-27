@@ -108010,6 +108010,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "seed-starting-calculator",
+    language: "ar",
+  },
+  {
+    slug: "seed-starting-calculator",
+    language: "de",
+  },
+  {
+    slug: "seed-starting-calculator",
+    language: "en",
+  },
+  {
+    slug: "seed-starting-calculator",
+    language: "es",
+  },
+  {
+    slug: "seed-starting-calculator",
+    language: "fr",
+  },
+  {
+    slug: "seed-starting-calculator",
+    language: "he",
+  },
+  {
+    slug: "seed-starting-calculator",
+    language: "hi",
+  },
+  {
+    slug: "seed-starting-calculator",
+    language: "id",
+  },
+  {
+    slug: "seed-starting-calculator",
+    language: "it",
+  },
+  {
+    slug: "seed-starting-calculator",
+    language: "ja",
+  },
+  {
+    slug: "seed-starting-calculator",
+    language: "ko",
+  },
+  {
+    slug: "seed-starting-calculator",
+    language: "ms",
+  },
+  {
+    slug: "seed-starting-calculator",
+    language: "nl",
+  },
+  {
+    slug: "seed-starting-calculator",
+    language: "no",
+  },
+  {
+    slug: "seed-starting-calculator",
+    language: "pl",
+  },
+  {
+    slug: "seed-starting-calculator",
+    language: "pt",
+  },
+  {
+    slug: "seed-starting-calculator",
+    language: "ru",
+  },
+  {
+    slug: "seed-starting-calculator",
+    language: "sv",
+  },
+  {
+    slug: "seed-starting-calculator",
+    language: "th",
+  },
+  {
+    slug: "seed-starting-calculator",
+    language: "tr",
+  },
+  {
+    slug: "seed-starting-calculator",
+    language: "vi",
+  },
+  {
+    slug: "seed-starting-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "seed-starting-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "sequence-calculator",
     language: "ar",
   },
