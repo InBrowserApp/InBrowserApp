@@ -1,0 +1,17 @@
+{
+  "denominators": "Denominadores",
+  "hint": "Siempre se incluye una tira entera.",
+  "common": "Fracciones habituales",
+  "all": "Seleccionar todo",
+  "labels": "Mostrar fracciones",
+  "color": "Usar color",
+  "paper": "Tamaño del papel",
+  "letter": "US Letter",
+  "download": "Descargar PDF",
+  "failed": "No se pudo crear el PDF. Inténtalo de nuevo.",
+  "preview": "Vista previa de las tiras",
+  "scale": "Imprime al 100 % para obtener tiras de 18 cm.",
+  "empty": "Elige al menos un denominador.",
+  "row": "{n} partes iguales",
+  "whole": "Un entero"
+}

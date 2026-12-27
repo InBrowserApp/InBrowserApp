@@ -94026,6 +94026,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "printable-fraction-strips",
+    language: "ar",
+  },
+  {
+    slug: "printable-fraction-strips",
+    language: "de",
+  },
+  {
+    slug: "printable-fraction-strips",
+    language: "en",
+  },
+  {
+    slug: "printable-fraction-strips",
+    language: "es",
+  },
+  {
+    slug: "printable-fraction-strips",
+    language: "fr",
+  },
+  {
+    slug: "printable-fraction-strips",
+    language: "he",
+  },
+  {
+    slug: "printable-fraction-strips",
+    language: "hi",
+  },
+  {
+    slug: "printable-fraction-strips",
+    language: "id",
+  },
+  {
+    slug: "printable-fraction-strips",
+    language: "it",
+  },
+  {
+    slug: "printable-fraction-strips",
+    language: "ja",
+  },
+  {
+    slug: "printable-fraction-strips",
+    language: "ko",
+  },
+  {
+    slug: "printable-fraction-strips",
+    language: "ms",
+  },
+  {
+    slug: "printable-fraction-strips",
+    language: "nl",
+  },
+  {
+    slug: "printable-fraction-strips",
+    language: "no",
+  },
+  {
+    slug: "printable-fraction-strips",
+    language: "pl",
+  },
+  {
+    slug: "printable-fraction-strips",
+    language: "pt",
+  },
+  {
+    slug: "printable-fraction-strips",
+    language: "ru",
+  },
+  {
+    slug: "printable-fraction-strips",
+    language: "sv",
+  },
+  {
+    slug: "printable-fraction-strips",
+    language: "th",
+  },
+  {
+    slug: "printable-fraction-strips",
+    language: "tr",
+  },
+  {
+    slug: "printable-fraction-strips",
+    language: "vi",
+  },
+  {
+    slug: "printable-fraction-strips",
+    language: "zh-CN",
+  },
+  {
+    slug: "printable-fraction-strips",
+    language: "zh-TW",
+  },
+  {
     slug: "printable-monthly-calendar",
     language: "ar",
   },

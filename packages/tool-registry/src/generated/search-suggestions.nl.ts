@@ -5113,6 +5113,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-flashcard-maker",
   },
   {
+    category: "math",
+    name: "Breukenstroken om af te drukken",
+    slug: "printable-fraction-strips",
+  },
+  {
     category: "time",
     name: "Maandkalender om af te drukken",
     slug: "printable-monthly-calendar",

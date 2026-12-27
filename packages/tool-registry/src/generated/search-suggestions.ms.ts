@@ -5113,6 +5113,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-flashcard-maker",
   },
   {
+    category: "math",
+    name: "Jalur Pecahan untuk Dicetak",
+    slug: "printable-fraction-strips",
+  },
+  {
     category: "time",
     name: "Kalendar Bulanan Boleh Cetak",
     slug: "printable-monthly-calendar",

@@ -5113,6 +5113,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-flashcard-maker",
   },
   {
+    category: "math",
+    name: "شرائط الكسور القابلة للطباعة",
+    slug: "printable-fraction-strips",
+  },
+  {
     category: "time",
     name: "تقويم شهري للطباعة",
     slug: "printable-monthly-calendar",

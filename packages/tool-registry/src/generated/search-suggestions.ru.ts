@@ -5113,6 +5113,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-flashcard-maker",
   },
   {
+    category: "math",
+    name: "Дробные полоски для печати",
+    slug: "printable-fraction-strips",
+  },
+  {
     category: "time",
     name: "Месячный календарь для печати",
     slug: "printable-monthly-calendar",

@@ -1029,6 +1029,7 @@
     "@tool/prime-factorization-calculator": "workspace:*",
     "@tool/print-size-calculator": "workspace:*",
     "@tool/printable-flashcard-maker": "workspace:*",
+    "@tool/printable-fraction-strips": "workspace:*",
     "@tool/printable-monthly-calendar": "workspace:*",
     "@tool/printable-protractor": "workspace:*",
     "@tool/printable-tape-measure": "workspace:*",

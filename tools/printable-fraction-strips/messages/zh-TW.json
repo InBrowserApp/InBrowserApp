@@ -1,0 +1,17 @@
+{
+  "denominators": "分母",
+  "hint": "一定會包含一條完整的分數條。",
+  "common": "常用分數",
+  "all": "全選",
+  "labels": "顯示分數",
+  "color": "使用彩色",
+  "paper": "紙張大小",
+  "letter": "美式 Letter",
+  "download": "下載 PDF",
+  "failed": "無法產生 PDF，請再試一次。",
+  "preview": "分數條預覽",
+  "scale": "以 100% 列印，分數條長度為 18 公分。",
+  "empty": "請至少選擇一個分母。",
+  "row": "{n} 等份",
+  "whole": "一個整體"
+}

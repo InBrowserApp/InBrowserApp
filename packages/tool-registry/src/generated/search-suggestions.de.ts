@@ -5113,6 +5113,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-flashcard-maker",
   },
   {
+    category: "math",
+    name: "Bruchstreifen zum Ausdrucken",
+    slug: "printable-fraction-strips",
+  },
+  {
     category: "time",
     name: "Monatskalender zum Ausdrucken",
     slug: "printable-monthly-calendar",

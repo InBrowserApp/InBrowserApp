@@ -1,0 +1,17 @@
+{
+  "denominators": "Mẫu số",
+  "hint": "Luôn có một thanh biểu thị một đơn vị.",
+  "common": "Phân số thường dùng",
+  "all": "Chọn tất cả",
+  "labels": "Hiện phân số",
+  "color": "Dùng màu",
+  "paper": "Khổ giấy",
+  "letter": "US Letter",
+  "download": "Tải PDF",
+  "failed": "Không thể tạo PDF. Vui lòng thử lại.",
+  "preview": "Xem trước thanh phân số",
+  "scale": "In ở mức 100% để thanh dài 18 cm.",
+  "empty": "Chọn ít nhất một mẫu số.",
+  "row": "{n} phần bằng nhau",
+  "whole": "Một đơn vị"
+}

@@ -5113,6 +5113,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-flashcard-maker",
   },
   {
+    category: "math",
+    name: "רצועות שברים להדפסה",
+    slug: "printable-fraction-strips",
+  },
+  {
     category: "time",
     name: "לוח שנה חודשי להדפסה",
     slug: "printable-monthly-calendar",

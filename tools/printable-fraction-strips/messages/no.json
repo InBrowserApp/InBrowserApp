@@ -1,0 +1,17 @@
+{
+  "denominators": "Nevnere",
+  "hint": "En hel strimmel er alltid med.",
+  "common": "Vanlige brøker",
+  "all": "Velg alle",
+  "labels": "Vis brøker",
+  "color": "Bruk farger",
+  "paper": "Papirstørrelse",
+  "letter": "US Letter",
+  "download": "Last ned PDF",
+  "failed": "Kunne ikke opprette PDF-filen. Prøv igjen.",
+  "preview": "Forhåndsvisning av strimler",
+  "scale": "Skriv ut i 100 % for strimler på 18 cm.",
+  "empty": "Velg minst én nevner.",
+  "row": "{n} like store deler",
+  "whole": "En hel"
+}

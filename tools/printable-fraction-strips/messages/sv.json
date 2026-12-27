@@ -1,0 +1,17 @@
+{
+  "denominators": "Nämnare",
+  "hint": "En hel remsa ingår alltid.",
+  "common": "Vanliga bråk",
+  "all": "Välj alla",
+  "labels": "Visa bråk",
+  "color": "Använd färg",
+  "paper": "Pappersstorlek",
+  "letter": "US Letter",
+  "download": "Ladda ner PDF",
+  "failed": "Det gick inte att skapa PDF-filen. Försök igen.",
+  "preview": "Förhandsvisning av remsor",
+  "scale": "Skriv ut i 100 % för 18 cm långa remsor.",
+  "empty": "Välj minst en nämnare.",
+  "row": "{n} lika stora delar",
+  "whole": "En hel"
+}
