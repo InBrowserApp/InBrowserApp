@@ -31,6 +31,6 @@
   "center": "置中",
   "right": "靠右",
   "rules": "使用 booktabs 橫線",
-  "requires": "請將這一行加到文件前言區",
+  "requires": "請將這一行加到文件的導言區",
   "reading": "正在讀取檔案…"
 }

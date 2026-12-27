@@ -16,8 +16,9 @@ function escapeCell(text: string) {
   const escaped = text
     .replace(/[\p{Cc}\u2028\u2029]+/gu, " ")
     .replace(/[\\&%$#_{}^~|<>"]/g, (c) => symbols[c] ?? "\\" + c)
-    // Keep repeated hyphens and quotes from turning into TeX ligatures.
+    // Prevent TeX ligatures, including inverted punctuation before a backtick.
     .replace(/([-`'])(?=\1)/g, "$1{}")
+    .replace(/([!?])(?=`)/g, "$1{}")
   // LaTeX reads [length] and * after a row break as arguments to \\.
   return /^ *(?:\[|\*)/.test(escaped) ? "{}" + escaped : escaped
 }

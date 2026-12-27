@@ -1,4 +1,5 @@
-import { useCallback, useId, useMemo, useState } from "react"
+import { useCallback, useId, useMemo, useRef, useState } from "react"
+import { flushSync } from "react-dom"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import {
   ToolOpenTextFile,
@@ -14,6 +15,8 @@ import type Messages from "./messages/en.json"
 
 const panel =
   "grid min-w-0 grid-cols-1 content-start gap-4 rounded-xl border bg-card p-4 sm:p-5"
+const selectClass =
+  "h-11 w-full min-w-0 rounded-lg border border-input bg-background px-2 text-base font-normal dark:scheme-dark"
 const actions =
   "flex flex-wrap items-center gap-2 [&_button]:h-auto [&_button]:min-h-10 [&_button]:max-w-full [&_button]:whitespace-normal"
 
@@ -38,7 +41,9 @@ export default function CsvToLatexTable({
     "reading" | "large" | "fileError" | null
   >(null)
   const task = useTextFileImport(decode)
+  const input = useRef<HTMLTextAreaElement | null>(null)
   const syncEarlyPaste = useCallback((node: HTMLTextAreaElement | null) => {
+    input.current = node
     if (node?.value) setSource(node.value)
   }, [])
   function edit(text: string) {
@@ -102,13 +107,17 @@ export default function CsvToLatexTable({
               variant="ghost"
               size="sm"
               onClick={() => {
-                edit(
-                  clear
-                    ? ""
-                    : `${m.name},${m.price}\n${m.tea},$2\n${m.coffee},$3`
-                )
-                setOptions(defaults)
-                setDelimiter("")
+                flushSync(() => {
+                  setOptions(defaults)
+                  setDelimiter("")
+                  edit(
+                    clear
+                      ? ""
+                      : `${m.name},${m.price}\n${m.tea},$2\n${m.coffee},$3`
+                  )
+                })
+                input.current?.focus()
+                if (!clear) input.current?.select()
               }}
             >
               {clear ? <Eraser /> : <Sparkles />}
@@ -141,7 +150,7 @@ export default function CsvToLatexTable({
           <label className="grid min-w-0 content-end gap-1.5 text-sm font-medium">
             {m.delimiter}
             <select
-              className="h-11 w-full min-w-0 rounded-lg border border-input bg-background px-2 text-base font-normal dark:scheme-dark"
+              className={selectClass}
               value={delimiter}
               onChange={(e) => setDelimiter(e.target.value)}
             >
@@ -155,7 +164,7 @@ export default function CsvToLatexTable({
           <label className="grid min-w-0 content-end gap-1.5 text-sm font-medium">
             {m.align}
             <select
-              className="h-11 w-full min-w-0 rounded-lg border border-input bg-background px-2 text-base font-normal dark:scheme-dark"
+              className={selectClass}
               value={options.align}
               onChange={(e) =>
                 setOptions({ ...options, align: e.target.value })

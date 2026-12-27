@@ -31,6 +31,6 @@
   "center": "Centrerad",
   "right": "Höger",
   "rules": "Använd linjer från booktabs",
-  "requires": "Lägg till raden i dokumentets ingress",
+  "requires": "Lägg till raden i dokumentets preambel",
   "reading": "Läser fil…"
 }

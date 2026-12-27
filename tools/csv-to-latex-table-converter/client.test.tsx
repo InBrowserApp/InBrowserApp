@@ -66,6 +66,12 @@ test("updates the fragment, copies and downloads it, clears stale output", async
   vi.stubGlobal("navigator", { clipboard: { writeText } })
   render(<Converter lang="en" messages={m} />)
   click(m.example)
+  const input = screen.getByLabelText<HTMLTextAreaElement>(m.input)
+  expect(document.activeElement).toBe(input)
+  expect([input.selectionStart, input.selectionEnd]).toEqual([
+    0,
+    input.value.length,
+  ])
   expect(code()).toContain("\\textbf{Item}")
   edit(m.align, "c")
   fireEvent.click(screen.getByLabelText(m.rules))
@@ -84,6 +90,7 @@ test("updates the fragment, copies and downloads it, clears stale output", async
   expect(code()).toBe("")
   expect(button(m.download).hasAttribute("disabled")).toBe(true)
   click(m.clear)
+  expect(document.activeElement).toBe(input)
   expect(screen.getByLabelText(m.align)).toHaveProperty("value", "l")
   edit(m.input, 'A,"')
   screen.getByText(m.invalid)
@@ -116,7 +123,9 @@ test("keeps pasted rows when hydration finishes and alignment changes", () => {
   expect(code()).toContain("Gold & \\texttt{\\char34}hello\\texttt{\\char34}")
 })
 
-test("keeps repeated quotation marks distinct", () => {
+test("keeps adjacent punctuation distinct", () => {
+  expect(format([["a!`b"]], defaults)).toContain("a!{}`b")
+  expect(format([["c?`d"]], defaults)).toContain("c?{}`d")
   expect(format([["3''", "``code``"]], defaults)).toContain("3'{}'")
   expect(format([["``code``"]], defaults)).toContain("`{}`code`{}`")
 })

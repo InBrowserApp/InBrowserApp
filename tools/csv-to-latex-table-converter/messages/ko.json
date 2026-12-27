@@ -31,6 +31,6 @@
   "center": "가운데",
   "right": "오른쪽",
   "rules": "booktabs 가로선 사용",
-  "requires": "문서 서두에 이 줄을 추가하세요",
+  "requires": "프리앰블에 이 줄을 추가하세요",
   "reading": "파일 읽는 중…"
 }
