@@ -3533,6 +3533,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kubernetes-yaml-validator",
   },
   {
+    category: "finance",
+    name: "进口到仓成本计算器",
+    slug: "landed-cost-calculator",
+  },
+  {
     category: "geo",
     name: "LAS 和 LAZ 点云抽稀工具",
     slug: "las-laz-point-cloud-thinner",

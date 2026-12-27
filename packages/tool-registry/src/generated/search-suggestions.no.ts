@@ -3533,6 +3533,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kubernetes-yaml-validator",
   },
   {
+    category: "finance",
+    name: "Beregn inntakskost per enhet",
+    slug: "landed-cost-calculator",
+  },
+  {
     category: "geo",
     name: "Tynn ut LAS- og LAZ-punktskyer",
     slug: "las-laz-point-cloud-thinner",

@@ -1,0 +1,4 @@
+{
+  "name": "Einstandspreis pro Stück berechnen",
+  "description": "Berechne die Einstandskosten der Lieferung und je verkaufbarem Stück. Berücksichtige Fracht, Versicherung, Zoll und beschädigte oder fehlende Ware."
+}

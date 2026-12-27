@@ -3533,6 +3533,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kubernetes-yaml-validator",
   },
   {
+    category: "finance",
+    name: "İthalat Maliyeti Hesaplama",
+    slug: "landed-cost-calculator",
+  },
+  {
     category: "geo",
     name: "LAS ve LAZ Nokta Bulutu Seyreltici",
     slug: "las-laz-point-cloud-thinner",

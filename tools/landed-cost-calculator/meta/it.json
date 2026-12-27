@@ -1,0 +1,4 @@
+{
+  "name": "Calcolo del costo a destino",
+  "description": "Calcola il costo a destino della spedizione e di ogni unità vendibile. Includi trasporto, assicurazione, dazi e perdite per articoli danneggiati o mancanti."
+}

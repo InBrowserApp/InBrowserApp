@@ -3533,6 +3533,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kubernetes-yaml-validator",
   },
   {
+    category: "finance",
+    name: "लैंडेड कॉस्ट कैलकुलेटर",
+    slug: "landed-cost-calculator",
+  },
+  {
     category: "geo",
     name: "LAS और LAZ पॉइंट क्लाउड के बिंदु घटाएँ",
     slug: "las-laz-point-cloud-thinner",

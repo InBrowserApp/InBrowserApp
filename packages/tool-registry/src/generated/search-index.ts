@@ -91861,6 +91861,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "landed-cost-calculator",
+    category: "finance",
+    icon: "box",
+    tags: [
+      "landed cost calculator",
+      "import costs",
+      "freight",
+      "customs duties",
+      "shipping insurance",
+      "cost per unit",
+      "inventory losses",
+      "supplier quote",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تكلفة الاستيراد",
+        description:
+          "احسب تكلفة الشحنة حتى وصولها إلى المستودع وتكلفة كل وحدة قابلة للبيع. أضف مصاريف الشحن والتأمين والرسوم الجمركية واحتسب أثر التالف والمفقود.",
+      },
+      de: {
+        name: "Einstandspreis pro Stück berechnen",
+        description:
+          "Berechne die Einstandskosten der Lieferung und je verkaufbarem Stück. Berücksichtige Fracht, Versicherung, Zoll und beschädigte oder fehlende Ware.",
+      },
+      en: {
+        name: "Landed Cost Calculator",
+        description:
+          "Calculate landed cost per unit and for the whole shipment. Include freight, insurance, duties and losses to see how much each sellable item costs.",
+      },
+      es: {
+        name: "Calculadora de coste en destino",
+        description:
+          "Calcula el coste en destino del envío y de cada unidad vendible. Incluye transporte, seguro, aranceles y pérdidas por artículos dañados o faltantes.",
+      },
+      fr: {
+        name: "Calcul du coût de revient à destination",
+        description:
+          "Calculez le coût total à destination et le coût par unité vendable en tenant compte du transport, de l’assurance, des droits de douane et des pertes.",
+      },
+      he: {
+        name: "מחשבון עלויות יבוא",
+        description:
+          "חשבו כמה עולה המשלוח כולו עד למחסן וכמה עולה כל יחידה שאפשר למכור. כללו הובלה, ביטוח ומכס והביאו בחשבון יחידות פגומות או חסרות.",
+      },
+      hi: {
+        name: "लैंडेड कॉस्ट कैलकुलेटर",
+        description:
+          "माल को गोदाम तक पहुँचाने की कुल लागत और बेचने लायक हर यूनिट की लागत निकालें। भाड़ा, बीमा, सीमा शुल्क और खराब या गायब माल का असर देखें।",
+      },
+      id: {
+        name: "Kalkulator Landed Cost",
+        description:
+          "Hitung total biaya barang sampai di gudang dan biaya per unit yang bisa dijual. Masukkan ongkos angkut, asuransi, bea masuk, dan jumlah barang rusak atau hilang.",
+      },
+      it: {
+        name: "Calcolo del costo a destino",
+        description:
+          "Calcola il costo a destino della spedizione e di ogni unità vendibile. Includi trasporto, assicurazione, dazi e perdite per articoli danneggiati o mancanti.",
+      },
+      ja: {
+        name: "輸入原価計算機",
+        description:
+          "運賃、保険料、関税、破損や不足分を含めて、倉庫までの輸入原価の総額と販売可能な商品1個あたりの原価を計算します。",
+      },
+      ko: {
+        name: "수입 원가 계산기",
+        description:
+          "운임, 보험료, 관세와 파손·분실 수량을 반영해 창고 입고까지의 수입 원가 합계와 판매 가능한 상품 한 개당 원가를 계산하세요.",
+      },
+      ms: {
+        name: "Kalkulator Kos Barang ke Gudang",
+        description:
+          "Kira jumlah kos barang hingga ke gudang dan kos setiap unit yang boleh dijual. Ambil kira tambang, insurans, duti serta barang rosak atau hilang.",
+      },
+      nl: {
+        name: "Kostprijs per stuk berekenen",
+        description:
+          "Bereken de totale kostprijs bij aankomst en de kosten per verkoopbaar stuk. Tel vracht, verzekering, invoerrechten en verlies door schade of tekorten mee.",
+      },
+      no: {
+        name: "Beregn inntakskost per enhet",
+        description:
+          "Beregn samlet kostnad frem til lageret og kostnad per salgbar enhet. Ta med frakt, forsikring, toll og tap på grunn av skadede eller manglende varer.",
+      },
+      pl: {
+        name: "Kalkulator kosztów importu",
+        description:
+          "Oblicz koszt zakupu z dostawą do magazynu dla całej partii i jednej sztuki. Uwzględnij transport, ubezpieczenie, cło i straty w transporcie.",
+      },
+      pt: {
+        name: "Calculadora de custo de importação",
+        description:
+          "Calcule o custo total até o destino e por unidade disponível para venda. Inclua frete, seguro, tributos e perdas por itens danificados ou em falta.",
+      },
+      ru: {
+        name: "Калькулятор себестоимости с доставкой",
+        description:
+          "Рассчитайте себестоимость партии и единицы товара на складе. Учтите перевозку, страхование, пошлины и потери, чтобы узнать затраты на каждую пригодную для продажи единицу.",
+      },
+      sv: {
+        name: "Beräkna inköpskostnad per vara",
+        description:
+          "Beräkna den totala kostnaden fram till lagret och per säljbar enhet. Ta med frakt, försäkring, tull och förluster på grund av skadade eller saknade varor.",
+      },
+      th: {
+        name: "คำนวณต้นทุนสินค้าถึงคลัง",
+        description:
+          "คำนวณต้นทุนรวมจนสินค้าถึงคลังและต้นทุนต่อหน่วยที่ขายได้ รวมค่าขนส่ง ประกันภัย อากร และผลจากสินค้าชำรุดหรือสูญหาย",
+      },
+      tr: {
+        name: "İthalat Maliyeti Hesaplama",
+        description:
+          "Depoya kadar toplam ithalat maliyetini ve satılabilir ürün başına maliyeti hesaplayın. Navlun, sigorta, gümrük vergileri ve kayıpları hesaba katın.",
+      },
+      vi: {
+        name: "Tính giá vốn hàng nhập kho",
+        description:
+          "Tính tổng chi phí đưa hàng về kho và giá vốn mỗi sản phẩm bán được. Cộng cước vận chuyển, bảo hiểm, thuế nhập khẩu và tính cả hàng hỏng hoặc thất lạc.",
+      },
+      "zh-CN": {
+        name: "进口到仓成本计算器",
+        description:
+          "计算整批货物的到仓总成本和每件可售商品的实际成本。计入运费、保险费、关税和货损，查看单位成本比采购价高多少。",
+      },
+      "zh-TW": {
+        name: "進口到倉成本計算機",
+        description:
+          "試算整批貨物的到倉總成本和每件可售商品的實際成本。計入運費、保險費、關稅及貨損，查看單位成本比進貨價高多少。",
+      },
+    },
+  },
+  {
     slug: "las-laz-point-cloud-thinner",
     category: "geo",
     secondaryCategories: ["3d-cad"],

@@ -64954,6 +64954,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "landed-cost-calculator",
+    language: "ar",
+  },
+  {
+    slug: "landed-cost-calculator",
+    language: "de",
+  },
+  {
+    slug: "landed-cost-calculator",
+    language: "en",
+  },
+  {
+    slug: "landed-cost-calculator",
+    language: "es",
+  },
+  {
+    slug: "landed-cost-calculator",
+    language: "fr",
+  },
+  {
+    slug: "landed-cost-calculator",
+    language: "he",
+  },
+  {
+    slug: "landed-cost-calculator",
+    language: "hi",
+  },
+  {
+    slug: "landed-cost-calculator",
+    language: "id",
+  },
+  {
+    slug: "landed-cost-calculator",
+    language: "it",
+  },
+  {
+    slug: "landed-cost-calculator",
+    language: "ja",
+  },
+  {
+    slug: "landed-cost-calculator",
+    language: "ko",
+  },
+  {
+    slug: "landed-cost-calculator",
+    language: "ms",
+  },
+  {
+    slug: "landed-cost-calculator",
+    language: "nl",
+  },
+  {
+    slug: "landed-cost-calculator",
+    language: "no",
+  },
+  {
+    slug: "landed-cost-calculator",
+    language: "pl",
+  },
+  {
+    slug: "landed-cost-calculator",
+    language: "pt",
+  },
+  {
+    slug: "landed-cost-calculator",
+    language: "ru",
+  },
+  {
+    slug: "landed-cost-calculator",
+    language: "sv",
+  },
+  {
+    slug: "landed-cost-calculator",
+    language: "th",
+  },
+  {
+    slug: "landed-cost-calculator",
+    language: "tr",
+  },
+  {
+    slug: "landed-cost-calculator",
+    language: "vi",
+  },
+  {
+    slug: "landed-cost-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "landed-cost-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "las-laz-point-cloud-thinner",
     language: "ar",
   },

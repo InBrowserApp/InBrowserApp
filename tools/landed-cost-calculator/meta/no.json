@@ -1,0 +1,4 @@
+{
+  "name": "Beregn inntakskost per enhet",
+  "description": "Beregn samlet kostnad frem til lageret og kostnad per salgbar enhet. Ta med frakt, forsikring, toll og tap på grunn av skadede eller manglende varer."
+}
