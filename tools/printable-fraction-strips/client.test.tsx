@@ -6,7 +6,7 @@ import {
   waitFor,
 } from "@testing-library/react"
 import { afterEach, it, expect, vi } from "vitest"
-import { PDFDocument, PageSizes } from "pdf-lib"
+import { PDFDocument, PrintScaling, PageSizes } from "pdf-lib"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { strips, defaults, common, denominators } from "./core/strips"
 import { createPdf } from "./core/pdf"
@@ -39,6 +39,9 @@ it("exports a single vector page with the selected dimensions", async () => {
     })
     const doc = await PDFDocument.load(await createPdf(wall, paper, "分数条"))
     expect(doc.getPageCount()).toBe(1)
+    expect(doc.catalog.getOrCreateViewerPreferences().getPrintScaling()).toBe(
+      PrintScaling.None
+    )
     expect(doc.getTitle()).toBe("分数条")
     const { width, height } = doc.getPage(0).getSize()
     expect([width, height]).toEqual(PageSizes[paper])
@@ -69,8 +72,11 @@ it("switches presets, blocks an empty selection and recovers from a failed downl
   vi.mocked(downloadBlob).mockImplementationOnce(() => {
     throw new Error("Failed")
   })
+  const button = screen.getByRole("button", { name: m.download })
+  button.focus()
   click(m.download)
   expect(await screen.findByText(m.failed)).toBeTruthy()
+  expect(document.activeElement).toBe(button)
   click(m.download)
   await waitFor(() => expect(downloadBlob).toHaveBeenCalledTimes(2))
   expect(downloadBlob).toHaveBeenCalledWith(

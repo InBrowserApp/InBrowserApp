@@ -8,7 +8,7 @@
   "paper": "Pappersstorlek",
   "letter": "US Letter",
   "download": "Ladda ner PDF",
-  "failed": "Det gick inte att skapa PDF-filen. Försök igen.",
+  "failed": "Det gick inte att skapa PDF-filen. Ladda om sidan och försök igen.",
   "preview": "Förhandsvisning av remsor",
   "scale": "Skriv ut i 100 % för 18 cm långa remsor.",
   "empty": "Välj minst en nämnare.",

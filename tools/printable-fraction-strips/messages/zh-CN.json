@@ -8,7 +8,7 @@
   "paper": "纸张大小",
   "letter": "美式 Letter",
   "download": "下载 PDF",
-  "failed": "无法生成 PDF，请重试。",
+  "failed": "无法生成 PDF。请刷新页面后重试。",
   "preview": "分数条预览",
   "scale": "以 100% 打印，分数条长度为 18 厘米。",
   "empty": "请至少选择一个分母。",

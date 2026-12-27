@@ -8,7 +8,7 @@
   "paper": "Paper size",
   "letter": "US Letter",
   "download": "Download PDF",
-  "failed": "Couldn’t create the PDF. Try again.",
+  "failed": "Couldn’t create the PDF. Reload the page and try again.",
   "preview": "Strip preview",
   "scale": "Print at 100% for strips 18 cm long.",
   "empty": "Choose at least one denominator.",

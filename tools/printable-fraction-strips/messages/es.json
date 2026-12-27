@@ -8,7 +8,7 @@
   "paper": "Tamaño del papel",
   "letter": "US Letter",
   "download": "Descargar PDF",
-  "failed": "No se pudo crear el PDF. Inténtalo de nuevo.",
+  "failed": "No se pudo crear el PDF. Recarga la página y vuelve a intentarlo.",
   "preview": "Vista previa de las tiras",
   "scale": "Imprime al 100 % para obtener tiras de 18 cm.",
   "empty": "Elige al menos un denominador.",

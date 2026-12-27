@@ -8,7 +8,7 @@
   "paper": "Papierformaat",
   "letter": "US Letter",
   "download": "Pdf downloaden",
-  "failed": "De pdf kon niet worden gemaakt. Probeer het opnieuw.",
+  "failed": "De pdf kon niet worden gemaakt. Vernieuw de pagina en probeer het opnieuw.",
   "preview": "Voorbeeld van de stroken",
   "scale": "Druk af op 100% voor stroken van 18 cm lang.",
   "empty": "Kies ten minste één noemer.",

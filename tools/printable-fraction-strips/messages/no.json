@@ -8,7 +8,7 @@
   "paper": "Papirstørrelse",
   "letter": "US Letter",
   "download": "Last ned PDF",
-  "failed": "Kunne ikke opprette PDF-filen. Prøv igjen.",
+  "failed": "Kunne ikke opprette PDF-filen. Last inn siden på nytt og prøv igjen.",
   "preview": "Forhåndsvisning av strimler",
   "scale": "Skriv ut i 100 % for strimler på 18 cm.",
   "empty": "Velg minst én nevner.",

@@ -8,7 +8,7 @@
   "paper": "Format du papier",
   "letter": "US Letter",
   "download": "Télécharger le PDF",
-  "failed": "Impossible de créer le PDF. Réessayez.",
+  "failed": "Impossible de créer le PDF. Rechargez la page et réessayez.",
   "preview": "Aperçu des bandes",
   "scale": "Imprimez à 100 % pour obtenir des bandes de 18 cm.",
   "empty": "Choisissez au moins un dénominateur.",

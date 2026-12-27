@@ -8,7 +8,7 @@
   "paper": "Format papieru",
   "letter": "US Letter",
   "download": "Pobierz PDF",
-  "failed": "Nie udało się utworzyć pliku PDF. Spróbuj ponownie.",
+  "failed": "Nie udało się utworzyć pliku PDF. Odśwież stronę i spróbuj ponownie.",
   "preview": "Podgląd pasków",
   "scale": "Drukuj w skali 100%, aby paski miały długość 18 cm.",
   "empty": "Wybierz co najmniej jeden mianownik.",

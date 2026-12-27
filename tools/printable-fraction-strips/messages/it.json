@@ -8,7 +8,7 @@
   "paper": "Formato carta",
   "letter": "US Letter",
   "download": "Scarica PDF",
-  "failed": "Impossibile creare il PDF. Riprova.",
+  "failed": "Impossibile creare il PDF. Ricarica la pagina e riprova.",
   "preview": "Anteprima delle strisce",
   "scale": "Stampa al 100% per ottenere strisce lunghe 18 cm.",
   "empty": "Scegli almeno un denominatore.",

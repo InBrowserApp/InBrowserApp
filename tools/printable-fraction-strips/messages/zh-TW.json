@@ -8,7 +8,7 @@
   "paper": "紙張大小",
   "letter": "美式 Letter",
   "download": "下載 PDF",
-  "failed": "無法產生 PDF，請再試一次。",
+  "failed": "無法產生 PDF。請重新載入頁面後再試一次。",
   "preview": "分數條預覽",
   "scale": "以 100% 列印，分數條長度為 18 公分。",
   "empty": "請至少選擇一個分母。",
