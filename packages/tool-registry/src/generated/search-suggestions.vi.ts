@@ -5254,6 +5254,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Công cụ tính tổn thất áp suất đường ống",
+    slug: "pipe-pressure-drop-calculator",
+  },
+  {
+    category: "science",
     name: "Công cụ tính thể tích ống",
     slug: "pipe-volume-calculator",
   },

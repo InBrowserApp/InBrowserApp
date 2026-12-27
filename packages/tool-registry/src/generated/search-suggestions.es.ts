@@ -5254,6 +5254,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Calculadora de caída de presión en tuberías",
+    slug: "pipe-pressure-drop-calculator",
+  },
+  {
+    category: "science",
     name: "Calculadora de volumen de tubería",
     slug: "pipe-volume-calculator",
   },

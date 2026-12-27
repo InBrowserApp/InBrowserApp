@@ -5254,6 +5254,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Kalkulator Penurunan Tekanan Paip",
+    slug: "pipe-pressure-drop-calculator",
+  },
+  {
+    category: "science",
     name: "Kalkulator Isi Padu Paip",
     slug: "pipe-volume-calculator",
   },

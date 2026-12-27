@@ -5254,6 +5254,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "पाइप दबाव गिरावट कैलकुलेटर",
+    slug: "pipe-pressure-drop-calculator",
+  },
+  {
+    category: "science",
     name: "पाइप आयतन कैलकुलेटर",
     slug: "pipe-volume-calculator",
   },

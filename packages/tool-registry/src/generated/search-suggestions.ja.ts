@@ -5254,6 +5254,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "配管圧力損失計算機",
+    slug: "pipe-pressure-drop-calculator",
+  },
+  {
+    category: "science",
     name: "配管容量計算機",
     slug: "pipe-volume-calculator",
   },

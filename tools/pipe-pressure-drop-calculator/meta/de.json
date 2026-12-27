@@ -1,0 +1,4 @@
+{
+  "name": "Druckverlust in Rohrleitungen berechnen",
+  "description": "Druckverlust und Verlusthöhe nach Darcy-Weisbach aus Volumenstrom, Innendurchmesser, Rohrlänge und Rauheit berechnen. Ergebnisse in kPa, bar und psi."
+}

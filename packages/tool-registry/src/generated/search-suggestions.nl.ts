@@ -5254,6 +5254,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Drukverlies in leidingen berekenen",
+    slug: "pipe-pressure-drop-calculator",
+  },
+  {
+    category: "science",
     name: "Leidinginhoud berekenen",
     slug: "pipe-volume-calculator",
   },

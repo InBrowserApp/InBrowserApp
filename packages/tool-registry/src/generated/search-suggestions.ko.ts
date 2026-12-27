@@ -5254,6 +5254,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "배관 압력 손실 계산기",
+    slug: "pipe-pressure-drop-calculator",
+  },
+  {
+    category: "science",
     name: "배관 용량 계산기",
     slug: "pipe-volume-calculator",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "배관 압력 손실 계산기",
+  "description": "Darcy–Weisbach 식으로 직관의 압력 강하와 수두 손실을 계산합니다."
+}

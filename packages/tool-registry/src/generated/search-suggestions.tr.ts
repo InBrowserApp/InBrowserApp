@@ -5254,6 +5254,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Boru Basınç Kaybı Hesaplayıcı",
+    slug: "pipe-pressure-drop-calculator",
+  },
+  {
+    category: "science",
     name: "Boru Hacmi Hesaplayıcı",
     slug: "pipe-volume-calculator",
   },
