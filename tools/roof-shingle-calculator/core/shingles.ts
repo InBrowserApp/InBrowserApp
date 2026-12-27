@@ -63,11 +63,17 @@ export function calculate(
   const area = read("area")
   const waste = read("waste")
   const coverage = read(basis)
-  const starter = read("starter")
-  const cap = read("cap")
-  const starterPack = starter && read("starterPack")
-  const capPack = cap && read("capPack")
-  const missing = !!((starter && !starterPack) || (cap && !capPack))
+  let missing = false
+  function run(key: "starter" | "cap") {
+    const length = read(key)
+    if (!length) return
+    const packKey = `${key}Pack` as const
+    const pack = read(packKey)
+    if (!pack && !errors[packKey]) missing = true
+    return pack?.gt(0) ? length.div(pack).ceil() : undefined
+  }
+  const strips = run("starter")
+  const caps = run("cap")
   if (Object.keys(errors).length || !area || !waste || !coverage || missing)
     return { errors, missing }
   const target = area.mul(waste.plus(100)).div(100)
@@ -82,8 +88,8 @@ export function calculate(
       target,
       squares,
       field,
-      strips: starter?.div(starterPack!).ceil(),
-      caps: cap?.div(capPack!).ceil(),
+      strips,
+      caps,
     },
   }
 }

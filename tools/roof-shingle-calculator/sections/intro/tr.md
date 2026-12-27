@@ -9,7 +9,7 @@ Kesimler ve artıklar için bir pay seçin. Örnekte %10 kullanılır. Dere veya
 
 ## Hesaplama örneği
 
-1.500 ft² bir çatıda %10 fireyle 1.650 ft² veya 16,5 çatı karesi kaplama gerekir. Kare başına üç paketle `16.5 × 3 = 49.5` olur; çatı yüzeyi için **50 paket** alın.
+1.500 ft² bir çatıda %10 fireyle 1.650 ft² veya 16,5 çatı karesi kaplama gerekir. Kare başına üç paketle `16,5 × 3 = 49,5` olur; çatı yüzeyi için **50 paket** alın.
 
 ## Başlangıç şeritleri ve mahya kaplamaları
 

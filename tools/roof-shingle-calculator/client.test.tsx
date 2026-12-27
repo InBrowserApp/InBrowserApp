@@ -94,7 +94,13 @@ test("keeps independent unit inputs, switches coverage and restores an example",
     })
   const order = () =>
     Array.from(container.querySelectorAll("dd"), (node) => node.textContent)
-  expect(order().slice(0, 3)).toEqual(["50", "2", "2"])
+  expect(order()).toEqual(["50", "1,650 ft²", "16.5"])
+  expect(
+    screen.getByLabelText("Hips and ridges · Length per bundle (ft)")
+  ).toBeTruthy()
+  expect(
+    screen.getByLabelText("Starter strip length · Length per bundle (ft)")
+  ).toBeTruthy()
   change("area", "100")
   change("waste", "0")
   fireEvent.click(screen.getByText(m.perPack))
@@ -104,20 +110,19 @@ test("keeps independent unit inputs, switches coverage and restores an example",
   expect(order()[0]).toBe("50")
   fireEvent.change(screen.getByRole("combobox"), { target: { value: "ft" } })
   expect(order()[0]).toBe("4")
-  change("capPack", "")
+  change("cap", "48")
   expect(screen.getByText(m.missing)).toBeTruthy()
+  change("capPack", "abc")
+  expect(screen.queryByText(m.missing)).toBeNull()
+  expect(screen.queryByText(m.empty)).toBeNull()
   change("capPack", "-1")
   expect(screen.getByRole("alert").textContent).toBe(m.positive)
   fireEvent.click(screen.getByText(m.clear))
   expect(screen.getByText(m.empty)).toBeTruthy()
   fireEvent.click(screen.getByText(m.example))
-  expect(order()[0]).toBe("52")
+  expect(order().slice(0, 3)).toEqual(["52", "2", "2"])
 })
 test("displays only field shingles for a roof without accessory runs in RTL", () => {
   const { container } = render(<Tool lang="ar" messages={m} />)
-  for (const key of ["starter", "cap"])
-    fireEvent.change(container.querySelector('[name="' + key + '"]')!, {
-      target: { value: "" },
-    })
   expect(container.querySelectorAll("dd")).toHaveLength(3)
 })

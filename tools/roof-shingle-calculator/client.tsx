@@ -43,9 +43,10 @@ export default function RoofShingleCalculator({
       ])
     ) as Inputs
   }
+  const noRuns = { starter: "", starterPack: "", cap: "", capPack: "" }
   const [plans, setPlans] = useState(() => ({
-    ft: preset("ft"),
-    m: preset("m"),
+    ft: { ...preset("ft"), ...noRuns },
+    m: { ...preset("m"), ...noRuns },
   }))
   const input = plans[unit]
   const { result, errors, missing } = calculate(input, unit, basis, lang)
@@ -93,6 +94,7 @@ export default function RoofShingleCalculator({
     return (
       <div className="grid min-w-0 gap-1.5">
         <label className="text-sm font-medium" htmlFor={id + key}>
+          {context && <span className="sr-only">{context} · </span>}
           {label}{" "}
           {suffix && (
             <bdi dir="ltr" className="text-muted-foreground">
@@ -101,7 +103,6 @@ export default function RoofShingleCalculator({
           )}
         </label>
         <Input
-          aria-label={context ? context + " · " + label : undefined}
           name={key}
           id={id + key}
           dir="ltr"
@@ -238,9 +239,11 @@ export default function RoofShingleCalculator({
               ))}
             </dl>
           ) : (
-            <p className="text-sm text-muted-foreground">
-              {missing ? m.missing : m.empty}
-            </p>
+            !Object.keys(errors).length && (
+              <p className="text-sm text-muted-foreground">
+                {missing ? m.missing : m.empty}
+              </p>
+            )
           )}
         </div>
         <p className="text-sm text-muted-foreground">{m.note}</p>

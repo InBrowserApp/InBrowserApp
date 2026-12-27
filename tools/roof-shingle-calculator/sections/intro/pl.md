@@ -9,7 +9,7 @@ Wybierz zapas na cięcia i odpady. W przykładzie wynosi on 10%. Dachy z koszami
 
 ## Przykład obliczenia
 
-Dach o powierzchni 1 500 ft² z zapasem 10% wymaga pokrycia 1 650 ft², czyli 16,5 kwadratu dekarskiego. Przy trzech paczkach na kwadrat `16.5 × 3 = 49.5`, więc kup **50 paczek** na połacie.
+Dach o powierzchni 1 500 ft² z zapasem 10% wymaga pokrycia 1 650 ft², czyli 16,5 kwadratu dekarskiego. Przy trzech paczkach na kwadrat `16,5 × 3 = 49,5`, więc kup **50 paczek** na połacie.
 
 ## Pasy startowe i gonty kalenicowe
 

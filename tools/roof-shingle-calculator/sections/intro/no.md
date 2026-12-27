@@ -9,7 +9,7 @@ Velg et tillegg for kapping og avkapp. Eksemplet bruker 10 %. Tak med kilrenner 
 
 ## Eksempel
 
-Et tak på 1 500 ft² med 10 % svinn trenger dekning for 1 650 ft², eller 16,5 takkvadrater. Med tre pakker per kvadrat blir `16.5 × 3 = 49.5`, så kjøp **50 pakker** til takflaten.
+Et tak på 1 500 ft² med 10 % svinn trenger dekning for 1 650 ft², eller 16,5 takkvadrater. Med tre pakker per kvadrat blir `16,5 × 3 = 49,5`, så kjøp **50 pakker** til takflaten.
 
 ## Startstriper og møneshingel
 
