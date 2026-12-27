@@ -1,0 +1,20 @@
+{
+  "source": "已知条件",
+  "horizontal": "水平 FOV",
+  "vertical": "垂直 FOV",
+  "monitor": "屏幕尺寸与视距",
+  "angle": "视场角",
+  "diagonal": "屏幕对角线（英寸）",
+  "distance": "眼睛到屏幕的距离",
+  "unit": "距离单位",
+  "ratio": "宽高比或分辨率",
+  "width": "宽度",
+  "height": "高度",
+  "reset": "重置",
+  "angleError": "请输入大于 0° 且小于 180° 的角度。",
+  "lengthError": "请输入大于 0 的测量值。",
+  "ratioError": "宽度和高度都必须是正整数。",
+  "empty": "填写完整后即可查看两个角度。",
+  "hint": "请确认游戏使用哪种视场角。超宽屏请填写实际分辨率。",
+  "screenHint": "适用于单台平面显示器。请测量眼睛到屏幕中心的直线距离。"
+}

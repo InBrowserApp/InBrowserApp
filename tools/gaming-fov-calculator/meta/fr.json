@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de FOV pour les jeux vidéo",
+  "description": "Convertissez le champ de vision horizontal et vertical pour tout format d’image ou calculez le FOV en simulation automobile selon la taille de l’écran plat et le recul."
+}

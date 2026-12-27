@@ -64504,6 +64504,148 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedGroups: ["input-device-tests"],
   },
   {
+    slug: "gaming-fov-calculator",
+    category: "games",
+    secondaryCategories: ["device"],
+    icon: "gamepad-2",
+    tags: [
+      "FOV calculator",
+      "field of view",
+      "horizontal FOV",
+      "vertical FOV",
+      "hFOV",
+      "vFOV",
+      "sim racing",
+      "ultrawide",
+      "aspect ratio",
+      "gaming monitor",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مجال الرؤية للألعاب (FOV)",
+        description:
+          "حوّل بين مجال الرؤية الأفقي والعمودي لأي نسبة عرض إلى ارتفاع، أو احسب زاوية الرؤية لمحاكاة السباقات من مقاس شاشة مسطحة والمسافة إليها.",
+      },
+      de: {
+        name: "FOV-Rechner für Spiele",
+        description:
+          "Rechne das horizontale und vertikale Sichtfeld (FOV) für jedes Seitenverhältnis um oder berechne das Simracing-FOV aus der Größe eines flachen Monitors und dem Sitzabstand.",
+      },
+      en: {
+        name: "Gaming FOV Calculator",
+        description:
+          "Convert horizontal and vertical field of view (FOV) for any aspect ratio, or calculate sim racing FOV from a flat monitor’s size and viewing distance.",
+      },
+      es: {
+        name: "Calculadora de FOV para juegos",
+        description:
+          "Convierte el campo de visión horizontal y vertical para cualquier relación de aspecto o calcula el FOV para sim racing con el tamaño de tu monitor plano y la distancia a la pantalla.",
+      },
+      fr: {
+        name: "Calculateur de FOV pour les jeux vidéo",
+        description:
+          "Convertissez le champ de vision horizontal et vertical pour tout format d’image ou calculez le FOV en simulation automobile selon la taille de l’écran plat et le recul.",
+      },
+      he: {
+        name: "מחשבון שדה ראייה למשחקים (FOV)",
+        description:
+          "המירו בין שדה ראייה אופקי לאנכי בכל יחס רוחב וגובה, או חשבו את זווית הראייה בסימולטור מרוצים לפי גודל המסך השטוח והמרחק ממנו.",
+      },
+      hi: {
+        name: "गेमिंग FOV कैलकुलेटर",
+        description:
+          "किसी भी आस्पेक्ट रेशियो के लिए क्षैतिज और लंबवत FOV बदलकर देखें। सिम रेसिंग के लिए फ़्लैट मॉनिटर के आकार और आँखों से उसकी दूरी से व्यू एंगल निकालें।",
+      },
+      id: {
+        name: "Kalkulator FOV Game",
+        description:
+          "Konversi sudut pandang horizontal dan vertikal untuk rasio aspek apa pun, atau hitung FOV sim racing dari ukuran monitor datar dan jarak mata ke layar.",
+      },
+      it: {
+        name: "Calcolatore FOV per videogiochi",
+        description:
+          "Converti il campo visivo orizzontale e verticale per qualsiasi rapporto d’aspetto o calcola il FOV per il sim racing in base a dimensioni e distanza del monitor piatto.",
+      },
+      ja: {
+        name: "ゲーム用FOV計算ツール",
+        description:
+          "任意のアスペクト比で水平視野角と垂直視野角（FOV）を相互変換。平面モニターのサイズと目から画面までの距離から、レースシム用のFOVも計算できます。",
+      },
+      ko: {
+        name: "게임 FOV 계산기",
+        description:
+          "화면비에 따라 수평 시야각과 수직 시야각(FOV)을 변환하세요. 평면 모니터 크기와 눈에서 화면까지의 거리로 심 레이싱용 시야각도 계산할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator FOV Permainan Video",
+        description:
+          "Tukar antara medan penglihatan mendatar dan menegak untuk sebarang nisbah aspek atau kira FOV simulasi perlumbaan daripada saiz monitor rata dan jarak mata ke skrin.",
+      },
+      nl: {
+        name: "FOV-calculator voor games",
+        description:
+          "Reken het horizontale en verticale gezichtsveld om voor elke beeldverhouding of bereken je FOV voor simracen met de grootte van je platte monitor en de kijkafstand.",
+      },
+      no: {
+        name: "FOV-kalkulator for spill",
+        description:
+          "Regn om mellom horisontalt og vertikalt synsfelt for alle bildeformater, eller beregn FOV for simracing ut fra størrelsen på en flat skjerm og avstanden til den.",
+      },
+      pl: {
+        name: "Kalkulator FOV do gier",
+        description:
+          "Przelicz poziome i pionowe pole widzenia dla dowolnych proporcji obrazu lub oblicz FOV do simracingu na podstawie rozmiaru płaskiego monitora i odległości od ekranu.",
+      },
+      pt: {
+        name: "Calculadora de FOV para jogos",
+        description:
+          "Converta o campo de visão horizontal e vertical em qualquer proporção de tela ou calcule o FOV para simuladores de corrida pelo tamanho do monitor plano e pela distância até a tela.",
+      },
+      ru: {
+        name: "Калькулятор FOV для игр",
+        description:
+          "Переведите горизонтальный угол обзора в вертикальный и обратно при любом соотношении сторон или рассчитайте FOV для автосимулятора по размеру плоского экрана и расстоянию до него.",
+      },
+      sv: {
+        name: "FOV-kalkylator för spel",
+        description:
+          "Räkna om mellan horisontellt och vertikalt synfält för valfritt bildförhållande eller beräkna FOV för simracing utifrån den platta skärmens storlek och tittavståndet.",
+      },
+      th: {
+        name: "เครื่องคำนวณ FOV สำหรับเกม",
+        description:
+          "แปลงมุมมองแนวนอนและแนวตั้งได้ทุกอัตราส่วนภาพ หรือคำนวณ FOV สำหรับเกมจำลองการแข่งรถจากขนาดจอแบนและระยะจากดวงตาถึงหน้าจอ",
+      },
+      tr: {
+        name: "Oyunlar için FOV Hesaplayıcı",
+        description:
+          "Her en boy oranında yatay ve dikey görüş açılarını birbirine dönüştürün veya düz monitörün boyutu ve izleme mesafesiyle yarış simülasyonu için FOV hesaplayın.",
+      },
+      vi: {
+        name: "Công cụ tính FOV cho game",
+        description:
+          "Chuyển đổi góc nhìn ngang và dọc theo mọi tỷ lệ khung hình hoặc tính FOV cho game mô phỏng đua xe từ kích thước màn hình phẳng và khoảng cách từ mắt đến màn hình.",
+      },
+      "zh-CN": {
+        name: "游戏 FOV 视场角计算器",
+        description:
+          "按任意画面宽高比换算水平和垂直视场角（FOV），也可根据平面显示器尺寸和眼睛到屏幕的距离，计算模拟赛车的视场角。",
+      },
+      "zh-TW": {
+        name: "遊戲 FOV 視角計算機",
+        description:
+          "依任意畫面比例換算水平與垂直視角（FOV），也能根據平面螢幕尺寸和眼睛到螢幕的距離，計算模擬賽車的視角。",
+      },
+    },
+    relatedGroups: ["display-tests"],
+    relatedTools: [
+      "edpi-calculator",
+      "screen-size-ppi-calculator",
+      "aspect-ratio-calculator",
+      "tv-size-distance-calculator",
+    ],
+  },
+  {
     slug: "gantt-chart-maker",
     category: "diagram",
     secondaryCategories: ["spreadsheet"],
@@ -254020,6 +254162,148 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["input-device-tests"],
+  },
+  "gaming-fov-calculator": {
+    slug: "gaming-fov-calculator",
+    category: "games",
+    secondaryCategories: ["device"],
+    icon: "gamepad-2",
+    tags: [
+      "FOV calculator",
+      "field of view",
+      "horizontal FOV",
+      "vertical FOV",
+      "hFOV",
+      "vFOV",
+      "sim racing",
+      "ultrawide",
+      "aspect ratio",
+      "gaming monitor",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مجال الرؤية للألعاب (FOV)",
+        description:
+          "حوّل بين مجال الرؤية الأفقي والعمودي لأي نسبة عرض إلى ارتفاع، أو احسب زاوية الرؤية لمحاكاة السباقات من مقاس شاشة مسطحة والمسافة إليها.",
+      },
+      de: {
+        name: "FOV-Rechner für Spiele",
+        description:
+          "Rechne das horizontale und vertikale Sichtfeld (FOV) für jedes Seitenverhältnis um oder berechne das Simracing-FOV aus der Größe eines flachen Monitors und dem Sitzabstand.",
+      },
+      en: {
+        name: "Gaming FOV Calculator",
+        description:
+          "Convert horizontal and vertical field of view (FOV) for any aspect ratio, or calculate sim racing FOV from a flat monitor’s size and viewing distance.",
+      },
+      es: {
+        name: "Calculadora de FOV para juegos",
+        description:
+          "Convierte el campo de visión horizontal y vertical para cualquier relación de aspecto o calcula el FOV para sim racing con el tamaño de tu monitor plano y la distancia a la pantalla.",
+      },
+      fr: {
+        name: "Calculateur de FOV pour les jeux vidéo",
+        description:
+          "Convertissez le champ de vision horizontal et vertical pour tout format d’image ou calculez le FOV en simulation automobile selon la taille de l’écran plat et le recul.",
+      },
+      he: {
+        name: "מחשבון שדה ראייה למשחקים (FOV)",
+        description:
+          "המירו בין שדה ראייה אופקי לאנכי בכל יחס רוחב וגובה, או חשבו את זווית הראייה בסימולטור מרוצים לפי גודל המסך השטוח והמרחק ממנו.",
+      },
+      hi: {
+        name: "गेमिंग FOV कैलकुलेटर",
+        description:
+          "किसी भी आस्पेक्ट रेशियो के लिए क्षैतिज और लंबवत FOV बदलकर देखें। सिम रेसिंग के लिए फ़्लैट मॉनिटर के आकार और आँखों से उसकी दूरी से व्यू एंगल निकालें।",
+      },
+      id: {
+        name: "Kalkulator FOV Game",
+        description:
+          "Konversi sudut pandang horizontal dan vertikal untuk rasio aspek apa pun, atau hitung FOV sim racing dari ukuran monitor datar dan jarak mata ke layar.",
+      },
+      it: {
+        name: "Calcolatore FOV per videogiochi",
+        description:
+          "Converti il campo visivo orizzontale e verticale per qualsiasi rapporto d’aspetto o calcola il FOV per il sim racing in base a dimensioni e distanza del monitor piatto.",
+      },
+      ja: {
+        name: "ゲーム用FOV計算ツール",
+        description:
+          "任意のアスペクト比で水平視野角と垂直視野角（FOV）を相互変換。平面モニターのサイズと目から画面までの距離から、レースシム用のFOVも計算できます。",
+      },
+      ko: {
+        name: "게임 FOV 계산기",
+        description:
+          "화면비에 따라 수평 시야각과 수직 시야각(FOV)을 변환하세요. 평면 모니터 크기와 눈에서 화면까지의 거리로 심 레이싱용 시야각도 계산할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator FOV Permainan Video",
+        description:
+          "Tukar antara medan penglihatan mendatar dan menegak untuk sebarang nisbah aspek atau kira FOV simulasi perlumbaan daripada saiz monitor rata dan jarak mata ke skrin.",
+      },
+      nl: {
+        name: "FOV-calculator voor games",
+        description:
+          "Reken het horizontale en verticale gezichtsveld om voor elke beeldverhouding of bereken je FOV voor simracen met de grootte van je platte monitor en de kijkafstand.",
+      },
+      no: {
+        name: "FOV-kalkulator for spill",
+        description:
+          "Regn om mellom horisontalt og vertikalt synsfelt for alle bildeformater, eller beregn FOV for simracing ut fra størrelsen på en flat skjerm og avstanden til den.",
+      },
+      pl: {
+        name: "Kalkulator FOV do gier",
+        description:
+          "Przelicz poziome i pionowe pole widzenia dla dowolnych proporcji obrazu lub oblicz FOV do simracingu na podstawie rozmiaru płaskiego monitora i odległości od ekranu.",
+      },
+      pt: {
+        name: "Calculadora de FOV para jogos",
+        description:
+          "Converta o campo de visão horizontal e vertical em qualquer proporção de tela ou calcule o FOV para simuladores de corrida pelo tamanho do monitor plano e pela distância até a tela.",
+      },
+      ru: {
+        name: "Калькулятор FOV для игр",
+        description:
+          "Переведите горизонтальный угол обзора в вертикальный и обратно при любом соотношении сторон или рассчитайте FOV для автосимулятора по размеру плоского экрана и расстоянию до него.",
+      },
+      sv: {
+        name: "FOV-kalkylator för spel",
+        description:
+          "Räkna om mellan horisontellt och vertikalt synfält för valfritt bildförhållande eller beräkna FOV för simracing utifrån den platta skärmens storlek och tittavståndet.",
+      },
+      th: {
+        name: "เครื่องคำนวณ FOV สำหรับเกม",
+        description:
+          "แปลงมุมมองแนวนอนและแนวตั้งได้ทุกอัตราส่วนภาพ หรือคำนวณ FOV สำหรับเกมจำลองการแข่งรถจากขนาดจอแบนและระยะจากดวงตาถึงหน้าจอ",
+      },
+      tr: {
+        name: "Oyunlar için FOV Hesaplayıcı",
+        description:
+          "Her en boy oranında yatay ve dikey görüş açılarını birbirine dönüştürün veya düz monitörün boyutu ve izleme mesafesiyle yarış simülasyonu için FOV hesaplayın.",
+      },
+      vi: {
+        name: "Công cụ tính FOV cho game",
+        description:
+          "Chuyển đổi góc nhìn ngang và dọc theo mọi tỷ lệ khung hình hoặc tính FOV cho game mô phỏng đua xe từ kích thước màn hình phẳng và khoảng cách từ mắt đến màn hình.",
+      },
+      "zh-CN": {
+        name: "游戏 FOV 视场角计算器",
+        description:
+          "按任意画面宽高比换算水平和垂直视场角（FOV），也可根据平面显示器尺寸和眼睛到屏幕的距离，计算模拟赛车的视场角。",
+      },
+      "zh-TW": {
+        name: "遊戲 FOV 視角計算機",
+        description:
+          "依任意畫面比例換算水平與垂直視角（FOV），也能根據平面螢幕尺寸和眼睛到螢幕的距離，計算模擬賽車的視角。",
+      },
+    },
+    relatedGroups: ["display-tests"],
+    relatedTools: [
+      "edpi-calculator",
+      "screen-size-ppi-calculator",
+      "aspect-ratio-calculator",
+      "tv-size-distance-calculator",
+    ],
   },
   "gantt-chart-maker": {
     slug: "gantt-chart-maker",

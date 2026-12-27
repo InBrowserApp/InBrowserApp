@@ -1,0 +1,20 @@
+{
+  "source": "Donnée de départ",
+  "horizontal": "FOV horizontal",
+  "vertical": "FOV vertical",
+  "monitor": "Taille et recul",
+  "angle": "Champ de vision",
+  "diagonal": "Diagonale de l’écran (pouces)",
+  "distance": "Distance entre les yeux et l’écran",
+  "unit": "Unité de distance",
+  "ratio": "Format d’image ou résolution",
+  "width": "Largeur",
+  "height": "Hauteur",
+  "reset": "Réinitialiser",
+  "angleError": "Saisissez un angle supérieur à 0° et inférieur à 180°.",
+  "lengthError": "Saisissez une mesure supérieure à zéro.",
+  "ratioError": "Utilisez des entiers strictement positifs pour la largeur et la hauteur.",
+  "empty": "Complétez les champs pour voir les deux angles.",
+  "hint": "Vérifiez quel angle utilise le jeu. Pour un écran ultralarge, saisissez sa résolution réelle.",
+  "screenHint": "Mesurez en ligne droite la distance entre vos yeux et le centre d’un seul écran plat."
+}

@@ -1,0 +1,20 @@
+{
+  "source": "Start with",
+  "horizontal": "Horizontal FOV",
+  "vertical": "Vertical FOV",
+  "monitor": "Monitor size and distance",
+  "angle": "Field of view",
+  "diagonal": "Screen diagonal (inches)",
+  "distance": "Eye-to-screen distance",
+  "unit": "Distance unit",
+  "ratio": "Aspect ratio or resolution",
+  "width": "Width",
+  "height": "Height",
+  "reset": "Reset",
+  "angleError": "Enter an angle greater than 0° and less than 180°.",
+  "lengthError": "Enter a positive measurement.",
+  "ratioError": "Use positive whole numbers for width and height.",
+  "empty": "Complete the inputs to see both angles.",
+  "hint": "Check which angle your game uses. For an ultrawide screen, enter the actual resolution.",
+  "screenHint": "Measure straight from your eyes to the center of a single flat screen."
+}

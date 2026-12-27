@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de FOV para jogos",
+  "description": "Converta o campo de visão horizontal e vertical em qualquer proporção de tela ou calcule o FOV para simuladores de corrida pelo tamanho do monitor plano e pela distância até a tela."
+}

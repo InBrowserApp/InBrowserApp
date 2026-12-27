@@ -1,0 +1,20 @@
+{
+  "source": "Parti da",
+  "horizontal": "FOV orizzontale",
+  "vertical": "FOV verticale",
+  "monitor": "Dimensioni e distanza",
+  "angle": "Campo visivo",
+  "diagonal": "Diagonale dello schermo (pollici)",
+  "distance": "Distanza occhi-schermo",
+  "unit": "Unità di distanza",
+  "ratio": "Rapporto d’aspetto o risoluzione",
+  "width": "Larghezza",
+  "height": "Altezza",
+  "reset": "Ripristina",
+  "angleError": "Inserisci un angolo maggiore di 0° e minore di 180°.",
+  "lengthError": "Inserisci una misura maggiore di zero.",
+  "ratioError": "Usa numeri interi positivi per larghezza e altezza.",
+  "empty": "Completa i campi per vedere entrambi gli angoli.",
+  "hint": "Verifica quale angolo usa il gioco. Per uno schermo ultrawide inserisci la risoluzione effettiva.",
+  "screenHint": "Misura in linea retta la distanza dagli occhi al centro di un singolo schermo piatto."
+}

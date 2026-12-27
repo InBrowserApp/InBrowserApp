@@ -486,6 +486,7 @@
     "@tool/funnel-chart-maker": "workspace:*",
     "@tool/fuse-bead-pattern-maker": "workspace:*",
     "@tool/gamepad-tester": "workspace:*",
+    "@tool/gaming-fov-calculator": "workspace:*",
     "@tool/gantt-chart-maker": "workspace:*",
     "@tool/gcd-lcm-calculator": "workspace:*",
     "@tool/gcode-comparison": "workspace:*",

@@ -44070,6 +44070,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "gaming-fov-calculator",
+    language: "ar",
+  },
+  {
+    slug: "gaming-fov-calculator",
+    language: "de",
+  },
+  {
+    slug: "gaming-fov-calculator",
+    language: "en",
+  },
+  {
+    slug: "gaming-fov-calculator",
+    language: "es",
+  },
+  {
+    slug: "gaming-fov-calculator",
+    language: "fr",
+  },
+  {
+    slug: "gaming-fov-calculator",
+    language: "he",
+  },
+  {
+    slug: "gaming-fov-calculator",
+    language: "hi",
+  },
+  {
+    slug: "gaming-fov-calculator",
+    language: "id",
+  },
+  {
+    slug: "gaming-fov-calculator",
+    language: "it",
+  },
+  {
+    slug: "gaming-fov-calculator",
+    language: "ja",
+  },
+  {
+    slug: "gaming-fov-calculator",
+    language: "ko",
+  },
+  {
+    slug: "gaming-fov-calculator",
+    language: "ms",
+  },
+  {
+    slug: "gaming-fov-calculator",
+    language: "nl",
+  },
+  {
+    slug: "gaming-fov-calculator",
+    language: "no",
+  },
+  {
+    slug: "gaming-fov-calculator",
+    language: "pl",
+  },
+  {
+    slug: "gaming-fov-calculator",
+    language: "pt",
+  },
+  {
+    slug: "gaming-fov-calculator",
+    language: "ru",
+  },
+  {
+    slug: "gaming-fov-calculator",
+    language: "sv",
+  },
+  {
+    slug: "gaming-fov-calculator",
+    language: "th",
+  },
+  {
+    slug: "gaming-fov-calculator",
+    language: "tr",
+  },
+  {
+    slug: "gaming-fov-calculator",
+    language: "vi",
+  },
+  {
+    slug: "gaming-fov-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "gaming-fov-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "gantt-chart-maker",
     language: "ar",
   },

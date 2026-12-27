@@ -1,0 +1,20 @@
+{
+  "source": "Ausgangswert",
+  "horizontal": "Horizontales FOV",
+  "vertical": "Vertikales FOV",
+  "monitor": "Monitorgröße und Abstand",
+  "angle": "Sichtfeld",
+  "diagonal": "Bildschirmdiagonale (Zoll)",
+  "distance": "Abstand zum Bildschirm",
+  "unit": "Abstandseinheit",
+  "ratio": "Seitenverhältnis oder Auflösung",
+  "width": "Breite",
+  "height": "Höhe",
+  "reset": "Zurücksetzen",
+  "angleError": "Gib einen Winkel größer als 0° und kleiner als 180° ein.",
+  "lengthError": "Gib einen Messwert größer als null ein.",
+  "ratioError": "Gib für Breite und Höhe positive ganze Zahlen ein.",
+  "empty": "Ergänze die Angaben, um beide Winkel zu sehen.",
+  "hint": "Prüfe, welchen Winkel dein Spiel verwendet. Gib bei Ultrawide-Monitoren die tatsächliche Auflösung ein.",
+  "screenHint": "Miss den geraden Abstand von deinen Augen zur Mitte eines einzelnen flachen Bildschirms."
+}
