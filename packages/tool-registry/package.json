@@ -63,6 +63,7 @@
     "@tool/apng-to-animated-webp-converter": "workspace:*",
     "@tool/apng-to-gif-converter": "workspace:*",
     "@tool/app-icon-generator": "workspace:*",
+    "@tool/apple-health-to-csv-converter": "workspace:*",
     "@tool/apy-calculator": "workspace:*",
     "@tool/aquarium-water-change-calculator": "workspace:*",
     "@tool/archive-viewer": "workspace:*",

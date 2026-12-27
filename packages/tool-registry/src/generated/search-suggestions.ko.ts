@@ -283,6 +283,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "app-icon-generator",
   },
   {
+    category: "spreadsheet",
+    name: "Apple 건강 데이터 CSV 변환기",
+    slug: "apple-health-to-csv-converter",
+  },
+  {
     category: "finance",
     name: "APY 계산기",
     slug: "apy-calculator",

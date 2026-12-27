@@ -7307,6 +7307,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "apple-health-to-csv-converter",
+    category: "spreadsheet",
+    icon: "activity",
+    tags: [
+      "Apple Health to CSV",
+      "export.xml",
+      "HealthKit",
+      "iPhone health data",
+      "Apple Watch",
+      "steps",
+      "heart rate",
+      "Excel",
+    ],
+    locales: {
+      ar: {
+        name: "محول Apple Health إلى CSV",
+        description:
+          "حوّل export.xml من Apple Health إلى CSV في المتصفح. نزّل كل السجلات أو اختر نوعًا واحدًا كالخطوات أو معدل القلب. تبقى بياناتك على جهازك.",
+      },
+      de: {
+        name: "Apple Health in CSV umwandeln",
+        description:
+          "Wandle export.xml aus Apple Health lokal in CSV um. Lade alle Einträge oder nur einen Datentyp wie Schritte oder Herzfrequenz herunter. Deine Daten bleiben auf dem Gerät.",
+      },
+      en: {
+        name: "Apple Health to CSV Converter",
+        description:
+          "Convert Apple Health export.xml to CSV in your browser. Download all records or choose one type such as steps or heart rate. Your health data stays on your device.",
+      },
+      es: {
+        name: "Salud de Apple a CSV",
+        description:
+          "Convierte export.xml de Salud de Apple a CSV en el navegador. Descarga todos los registros o elige un tipo como pasos o frecuencia cardíaca. Los datos de salud permanecen en tu dispositivo.",
+      },
+      fr: {
+        name: "Convertisseur Apple Santé en CSV",
+        description:
+          "Convertissez le fichier export.xml d’Apple Santé en CSV dans votre navigateur. Exportez toutes les données ou un seul type, comme les pas ou la fréquence cardiaque.",
+      },
+      he: {
+        name: "ממיר Apple Health ל-CSV",
+        description:
+          "המרת export.xml של Apple Health ל-CSV בדפדפן. הורידו את כל הרשומות או בחרו סוג אחד כגון צעדים או דופק. נתוני הבריאות נשארים במכשיר.",
+      },
+      hi: {
+        name: "Apple Health से CSV कन्वर्टर",
+        description:
+          "Apple Health export.xml को ब्राउज़र में CSV में बदलें। सभी रिकॉर्ड डाउनलोड करें या कदम अथवा हृदय गति जैसा एक प्रकार चुनें। स्वास्थ्य डेटा डिवाइस पर रहता है।",
+      },
+      id: {
+        name: "Konverter Apple Health ke CSV",
+        description:
+          "Ubah export.xml Apple Health menjadi CSV di browser. Unduh semua catatan atau pilih satu jenis seperti langkah atau detak jantung.",
+      },
+      it: {
+        name: "Salute di Apple in CSV",
+        description:
+          "Converti export.xml di Salute di Apple in CSV nel browser. Scarica tutti i record o scegli un tipo, come passi o frequenza cardiaca. I dati sanitari rimangono sul dispositivo.",
+      },
+      ja: {
+        name: "AppleヘルスケアをCSVに変換",
+        description:
+          "Appleヘルスケアのexport.xmlをブラウザー内でCSVに変換。全記録または歩数・心拍数などの種類を選んで保存できます。",
+      },
+      ko: {
+        name: "Apple 건강 데이터 CSV 변환기",
+        description:
+          "Apple 건강 export.xml을 브라우저에서 CSV로 변환하고 모든 기록 또는 걸음 수·심박수 같은 한 유형을 다운로드합니다.",
+      },
+      ms: {
+        name: "Penukar Apple Health kepada CSV",
+        description:
+          "Tukarkan export.xml Apple Health kepada CSV dalam pelayar. Muat turun semua rekod atau pilih satu jenis seperti langkah atau kadar denyutan jantung.",
+      },
+      nl: {
+        name: "Apple Gezondheid naar CSV",
+        description:
+          "Converteer export.xml van Apple Gezondheid naar CSV in je browser. Download alle records of kies één type zoals stappen of hartslag. Je gezondheidsgegevens blijven op je apparaat.",
+      },
+      no: {
+        name: "Konverter Apple Helse til CSV",
+        description:
+          "Konverter Apple Helse export.xml til CSV i nettleseren. Last ned alle poster eller velg én type som skritt eller puls.",
+      },
+      pl: {
+        name: "Konwerter Apple Health na CSV",
+        description:
+          "Przekształć export.xml Apple Health w CSV w przeglądarce. Pobierz wszystkie rekordy lub jeden typ, np. kroki albo tętno. Dane pozostają na urządzeniu.",
+      },
+      pt: {
+        name: "Saúde da Apple para CSV",
+        description:
+          "Converta export.xml do Saúde da Apple em CSV no navegador. Baixe todos os registros ou escolha um tipo, como passos ou frequência cardíaca. Seus dados de saúde permanecem no dispositivo.",
+      },
+      ru: {
+        name: "Конвертер Apple Health в CSV",
+        description:
+          "Преобразуйте export.xml из Apple Health в CSV в браузере. Скачайте все записи или выберите тип, например шаги или пульс. Данные остаются на устройстве.",
+      },
+      sv: {
+        name: "Konvertera Apple Hälsa till CSV",
+        description:
+          "Konvertera Apple Hälsas export.xml till CSV i webbläsaren. Ladda ner alla poster eller välj en typ som steg eller puls.",
+      },
+      th: {
+        name: "แปลงข้อมูลสุขภาพ Apple เป็น CSV",
+        description:
+          "แปลง export.xml จากแอปสุขภาพ Apple เป็น CSV ในเบราว์เซอร์ เลือกทุกระเบียนหรือประเภทเดียว เช่น จำนวนก้าวหรืออัตราการเต้นหัวใจ",
+      },
+      tr: {
+        name: "Apple Health’i CSV’ye Dönüştür",
+        description:
+          "Apple Health export.xml dosyasını tarayıcınızda CSV’ye dönüştürün. Tüm kayıtları indirin veya adım ya da kalp atış hızı gibi bir tür seçin. Veriler cihazınızda kalır.",
+      },
+      vi: {
+        name: "Chuyển dữ liệu Apple Health sang CSV",
+        description:
+          "Chuyển export.xml của Apple Health sang CSV trong trình duyệt, tải mọi bản ghi hoặc chọn một loại như số bước hay nhịp tim.",
+      },
+      "zh-CN": {
+        name: "Apple 健康数据转 CSV",
+        description:
+          "在浏览器本地将 Apple 健康导出的 export.xml 转为 CSV。可以下载全部记录，也可以只导出步数或心率等单项数据，无需上传健康信息。",
+      },
+      "zh-TW": {
+        name: "Apple 健康資料轉 CSV",
+        description:
+          "在瀏覽器中將 Apple 健康 export.xml 轉成 CSV，可下載所有紀錄或選擇步數、心率等單一類型。",
+      },
+    },
+  },
+  {
     slug: "apy-calculator",
     category: "finance",
     icon: "badge-percent",

@@ -283,6 +283,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "app-icon-generator",
   },
   {
+    category: "spreadsheet",
+    name: "Apple Health से CSV कन्वर्टर",
+    slug: "apple-health-to-csv-converter",
+  },
+  {
     category: "finance",
     name: "APY कैलकुलेटर",
     slug: "apy-calculator",

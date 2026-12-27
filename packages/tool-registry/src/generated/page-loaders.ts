@@ -80,6 +80,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/apng-to-animated-webp-converter/page"),
   "apng-to-gif-converter": () => import("@tool/apng-to-gif-converter/page"),
   "app-icon-generator": () => import("@tool/app-icon-generator/page"),
+  "apple-health-to-csv-converter": () =>
+    import("@tool/apple-health-to-csv-converter/page"),
   "apy-calculator": () => import("@tool/apy-calculator/page"),
   "aquarium-water-change-calculator": () =>
     import("@tool/aquarium-water-change-calculator/page"),

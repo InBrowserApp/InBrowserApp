@@ -1,0 +1,23 @@
+{
+  "chooseFile": "选择 export.xml",
+  "changeFile": "更换文件",
+  "dropHint": "解压 Apple 健康导出的文件，将 export.xml 拖到这里",
+  "privacy": "健康数据仅在当前浏览器中处理。",
+  "example": "试用示例数据",
+  "clear": "清空",
+  "download": "下载 CSV",
+  "busy": "正在读取记录，大文件可能需要几分钟。",
+  "error": "无法读取文件，请尝试使用本地保存的 export.xml。",
+  "large": "请选择大小不超过 2 GiB、记录类型不超过 1000 种的文件。",
+  "invalid": "请选择完整的 UTF-8 编码 Apple 健康 export.xml 文件。不支持临床文档 export_cda.xml。",
+  "zip": "请先解压 ZIP 文件，再选择 Apple 健康导出文件夹中的 export.xml。",
+  "empty": "未找到健康记录。体能训练和活动摘要不属于测量记录。",
+  "total": "记录数",
+  "preview": "仅预览前 10 行，CSV 包含所选的全部记录。",
+  "date": "开始时间",
+  "source": "来源",
+  "value": "数值和单位",
+  "type": "记录类型",
+  "all": "全部类型",
+  "note": "每条记录占一行，不同来源的记录可能重叠。不含体能训练和活动摘要。"
+}

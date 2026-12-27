@@ -5154,6 +5154,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "apple-health-to-csv-converter",
+    language: "ar",
+  },
+  {
+    slug: "apple-health-to-csv-converter",
+    language: "de",
+  },
+  {
+    slug: "apple-health-to-csv-converter",
+    language: "en",
+  },
+  {
+    slug: "apple-health-to-csv-converter",
+    language: "es",
+  },
+  {
+    slug: "apple-health-to-csv-converter",
+    language: "fr",
+  },
+  {
+    slug: "apple-health-to-csv-converter",
+    language: "he",
+  },
+  {
+    slug: "apple-health-to-csv-converter",
+    language: "hi",
+  },
+  {
+    slug: "apple-health-to-csv-converter",
+    language: "id",
+  },
+  {
+    slug: "apple-health-to-csv-converter",
+    language: "it",
+  },
+  {
+    slug: "apple-health-to-csv-converter",
+    language: "ja",
+  },
+  {
+    slug: "apple-health-to-csv-converter",
+    language: "ko",
+  },
+  {
+    slug: "apple-health-to-csv-converter",
+    language: "ms",
+  },
+  {
+    slug: "apple-health-to-csv-converter",
+    language: "nl",
+  },
+  {
+    slug: "apple-health-to-csv-converter",
+    language: "no",
+  },
+  {
+    slug: "apple-health-to-csv-converter",
+    language: "pl",
+  },
+  {
+    slug: "apple-health-to-csv-converter",
+    language: "pt",
+  },
+  {
+    slug: "apple-health-to-csv-converter",
+    language: "ru",
+  },
+  {
+    slug: "apple-health-to-csv-converter",
+    language: "sv",
+  },
+  {
+    slug: "apple-health-to-csv-converter",
+    language: "th",
+  },
+  {
+    slug: "apple-health-to-csv-converter",
+    language: "tr",
+  },
+  {
+    slug: "apple-health-to-csv-converter",
+    language: "vi",
+  },
+  {
+    slug: "apple-health-to-csv-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "apple-health-to-csv-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "apy-calculator",
     language: "ar",
   },
