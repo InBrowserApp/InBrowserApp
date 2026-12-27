@@ -104,68 +104,68 @@ export default function BayesTheoremCalculator({
         </Button>
       </fieldset>
       <section className={panel + " bg-muted/30 tabular-nums"}>
-        <div role="status" aria-atomic="false" className="grid min-w-0 gap-4">
-          {data ? (
-            <>
-              <dl className="grid gap-4">
-                <div className="grid gap-1">
-                  <dt className="text-sm font-medium">{m.posterior}</dt>
-                  <dd
-                    className="justify-self-start text-3xl font-semibold"
-                    dir="ltr"
-                  >
-                    {data.posterior}
-                  </dd>
-                </div>
-                <div className="flex flex-wrap items-baseline justify-between gap-2">
-                  <dt className="text-sm text-muted-foreground">
-                    {m.positive}
-                  </dt>
-                  <dd dir="ltr">{data.positive}</dd>
-                </div>
-              </dl>
-              <div className="grid gap-3 border-t pt-4">
-                <p className="text-sm font-medium">{m.expected}</p>
-                <div
-                  aria-hidden="true"
-                  className="h-3 overflow-hidden rounded-full bg-amber-500"
-                >
-                  <div
-                    className="h-full bg-teal-600 dark:bg-teal-400"
-                    style={{ width: data.share * 100 + "%" }}
-                  />
-                </div>
-                <dl className="grid gap-2">
-                  {counts.map((k) => (
-                    <div
-                      key={k}
-                      className="flex flex-wrap items-baseline justify-between gap-2"
-                    >
-                      <dt className="flex items-center gap-2 text-sm">
-                        <span
-                          className={
-                            "size-2.5 shrink-0 rounded-full " +
-                            (k === "trueCount"
-                              ? "bg-teal-600 dark:bg-teal-400"
-                              : "bg-amber-500")
-                          }
-                        />
-                        {m[k]}
-                      </dt>
-                      <dd dir="ltr" className="font-medium">
-                        {data[k]}
-                      </dd>
-                    </div>
-                  ))}
-                </dl>
-              </div>
-            </>
+        <div role="status" aria-atomic="true">
+          {data || errors.length ? (
+            <dl className="grid gap-1">
+              <dt className="text-sm font-medium">{m.posterior}</dt>
+              <dd
+                className="justify-self-start text-3xl font-semibold"
+                dir="ltr"
+              >
+                {data?.posterior ?? "—"}
+              </dd>
+            </dl>
           ) : (
             <p className="text-sm text-muted-foreground">
               {result === "impossible" ? m.impossible : m.prompt}
             </p>
           )}
         </div>
+        {data && (
+          <>
+            <dl>
+              <div className="flex flex-wrap items-baseline justify-between gap-2">
+                <dt className="text-sm text-muted-foreground">{m.positive}</dt>
+                <dd dir="ltr">{data.positive}</dd>
+              </div>
+            </dl>
+            <div className="grid gap-3 border-t pt-4">
+              <p className="text-sm font-medium">{m.expected}</p>
+              <div
+                aria-hidden="true"
+                className="h-3 overflow-hidden rounded-full bg-amber-500"
+              >
+                <div
+                  className="h-full bg-teal-600 dark:bg-teal-400"
+                  style={{ width: data.share * 100 + "%" }}
+                />
+              </div>
+              <dl className="grid gap-2">
+                {counts.map((k) => (
+                  <div
+                    key={k}
+                    className="flex flex-wrap items-baseline justify-between gap-2"
+                  >
+                    <dt className="flex items-center gap-2 text-sm">
+                      <span
+                        className={
+                          "size-2.5 shrink-0 rounded-full " +
+                          (k === "trueCount"
+                            ? "bg-teal-600 dark:bg-teal-400"
+                            : "bg-amber-500")
+                        }
+                      />
+                      {m[k]}
+                    </dt>
+                    <dd dir="ltr" className="font-medium">
+                      {data[k]}
+                    </dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
+          </>
+        )}
         <ToolCopyButton
           key={copy}
           value={copy}

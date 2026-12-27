@@ -1,6 +1,8 @@
 import { parseDecimalText } from "@workspace/localized-number"
 import { Decimal } from "decimal.js"
 
+// Keep the division precise until rounding for display.
+const D = Decimal.clone({ precision: 40 })
 export const fields = ["prior", "hit", "falseAlarm"] as const
 type Field = (typeof fields)[number]
 export type Values = Record<Field, string>
@@ -20,7 +22,7 @@ export function calculate(input: Values, lang: string) {
           )
         : null
     if (parsed?.kind === "valid" && !/\.\d{7}/.test(parsed.value)) {
-      const n = new Decimal(parsed.value)
+      const n = new D(parsed.value)
       if (n.gte(0) && n.lte(100)) return n.abs()
     }
     errors.push(key)
@@ -32,7 +34,7 @@ export function calculate(input: Values, lang: string) {
   if (!prior || !hit || !falseAlarm) return { errors, result: null }
   // Multiplying two percentages gives expected counts per 10,000.
   const yes = prior.times(hit)
-  const no = new Decimal(100).minus(prior).times(falseAlarm)
+  const no = new D(100).minus(prior).times(falseAlarm)
   const total = yes.plus(no)
   if (total.isZero()) return { errors, result: "impossible" as const }
   const share = yes.div(total)
@@ -45,9 +47,11 @@ export function calculate(input: Values, lang: string) {
     const places = probability ? 6 : 4
     const max = probability ? 1 : 10000
     const formatter = probability ? percent : number
-    const step = probability ? 0.000001 : 0.0001
-    if (n.gt(0) && n.lt(step)) return "<" + formatter.format(step)
-    if (n.lt(max) && n.gt(max - step)) return ">" + formatter.format(max - step)
+    const step = new D(10).pow(-places)
+    const upper = new D(max).minus(step)
+    if (n.gt(0) && n.lt(step)) return "<" + formatter.format(step.toNumber())
+    if (n.lt(max) && n.gt(upper))
+      return ">" + formatter.format(upper.toNumber())
     return formatter.format(n.toDecimalPlaces(places).toNumber())
   }
   return {

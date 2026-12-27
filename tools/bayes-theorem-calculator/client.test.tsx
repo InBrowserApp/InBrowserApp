@@ -86,7 +86,7 @@ test("copies, explains impossible results, clears and restores", async () => {
   expect(writeText).toHaveBeenCalledWith(expect.stringContaining("15.3846%"))
   change(m.prior, "101")
   screen.getByText(m.error)
-  screen.getByText(m.prompt)
+  expect(screen.queryByText(m.prompt)).toBeNull()
   expect(screen.queryByText("15.3846%")).toBeNull()
   change(m.prior, "100")
   change(m.hit, "0")
@@ -109,4 +109,16 @@ test("isolates copied probabilities in RTL", async () => {
   expect(writeText).toHaveBeenCalledWith(
     expect.stringContaining("\u206615.3846%\u2069")
   )
+})
+test("rounds once when a posterior is just below a half step", () => {
+  expect(
+    run({ prior: "99.999991", hit: "1.580566", falseAlarm: "96.590667" }).result
+  ).toMatchObject({ posterior: "99.9994%" })
+})
+test("keeps exact display thresholds inclusive", () => {
+  for (const prior of ["0.0001", "99.9999"]) {
+    expect(run({ prior, hit: "100", falseAlarm: "100" }).result).toMatchObject({
+      posterior: prior + "%",
+    })
+  }
 })
