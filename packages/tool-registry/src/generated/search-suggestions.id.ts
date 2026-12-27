@@ -6698,6 +6698,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sql-in-clause-generator",
   },
   {
+    category: "spreadsheet",
+    name: "Konverter SQL INSERT ke CSV",
+    slug: "sql-insert-to-csv-converter",
+  },
+  {
     category: "developer",
     name: "Ekspor SQLite ke SQL",
     slug: "sqlite-to-sql",

@@ -1,0 +1,4 @@
+{
+  "name": "SQL INSERT’ten CSV’ye Dönüştürücü",
+  "description": "Veritabanı çalıştırmadan SQL INSERT ifadelerini CSV’ye dönüştürün. Birden çok satır yapıştırın veya .sql dosyası açın, sütunları önizleyin ve CSV’yi yerel olarak indirin."
+}

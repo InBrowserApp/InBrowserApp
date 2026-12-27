@@ -1,0 +1,4 @@
+{
+  "name": "Convertisseur SQL INSERT en CSV",
+  "description": "Convertissez des instructions SQL INSERT en CSV sans exécuter de base de données. Collez plusieurs lignes ou ouvrez un fichier SQL et téléchargez le CSV localement."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Penukar SQL INSERT kepada CSV",
+  "description": "Tukar pernyataan SQL INSERT kepada CSV tanpa menjalankan pangkalan data. Tampal beberapa baris atau buka fail .sql, pratonton lajur dan muat turun CSV terus daripada pelayar."
+}
