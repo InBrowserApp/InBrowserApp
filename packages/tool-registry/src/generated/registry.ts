@@ -131489,6 +131489,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "polyline-encoder-decoder",
+    category: "geo",
+    icon: "route",
+    tags: [
+      "encoded polyline",
+      "polyline6",
+      "polyline decoder",
+      "Google Maps",
+      "OSRM",
+      "route",
+      "latitude longitude",
+    ],
+    locales: {
+      ar: {
+        name: "ترميز الخطوط المتعددة وفك ترميزها",
+        description:
+          "فك ترميز خط متعدد من خرائط Google إلى خط العرض وخط الطول أو ترميز قائمة إحداثيات. عاين المسار دون اتصال بدقة 5 أو 6 منازل عشرية (polyline6).",
+      },
+      de: {
+        name: "Polyline kodieren und dekodieren",
+        description:
+          "Eine Google-Maps-Polyline in Breiten- und Längengrade dekodieren oder Koordinaten kodieren. Route offline mit 5 oder 6 Dezimalstellen (polyline6) ansehen.",
+      },
+      en: {
+        name: "Polyline Encoder & Decoder",
+        description:
+          "Decode a Google Maps polyline to latitude and longitude or encode a list of coordinates. Preview the route offline with 5 or 6 decimal places (polyline6).",
+      },
+      es: {
+        name: "Codificador y decodificador de polilíneas",
+        description:
+          "Decodifica una polilínea de Google Maps en latitud y longitud o codifica una lista de coordenadas. Previsualiza la ruta sin conexión con 5 o 6 decimales (polyline6).",
+      },
+      fr: {
+        name: "Encodeur et décodeur de polylignes",
+        description:
+          "Décodez une polyligne Google Maps en latitude et longitude ou encodez des coordonnées. Prévisualisez le parcours hors ligne avec 5 ou 6 décimales (polyline6).",
+      },
+      he: {
+        name: "קידוד ופענוח קווים מרובי מקטעים",
+        description:
+          "פענוח קו מרובה מקטעים של Google Maps לקווי רוחב ואורך או קידוד רשימת קואורדינטות. ניתן להציג את המסלול ללא חיבור לרשת בדיוק של 5 או 6 ספרות אחרי הנקודה (polyline6).",
+      },
+      hi: {
+        name: "पॉलीलाइन एनकोडर और डिकोडर",
+        description:
+          "Google Maps की पॉलीलाइन को अक्षांश और देशांतर में डिकोड करें या निर्देशांकों की सूची एनकोड करें। 5 या 6 दशमलव स्थानों (polyline6) के साथ ऑफ़लाइन मार्ग देखें।",
+      },
+      id: {
+        name: "Encoder dan Decoder Polyline",
+        description:
+          "Dekode polyline Google Maps menjadi lintang dan bujur atau enkode daftar koordinat. Pratinjau rute secara offline dengan 5 atau 6 angka desimal (polyline6).",
+      },
+      it: {
+        name: "Codificatore e decodificatore di polilinee",
+        description:
+          "Decodifica una polilinea di Google Maps in latitudine e longitudine o codifica un elenco di coordinate. Visualizza il percorso offline con 5 o 6 cifre decimali (polyline6).",
+      },
+      ja: {
+        name: "ポリラインのエンコード・デコード",
+        description:
+          "Google マップのポリラインを緯度・経度にデコードしたり、座標の一覧をエンコードしたりできます。小数点以下 5 桁または 6 桁（polyline6）でルートをオフライン表示します。",
+      },
+      ko: {
+        name: "폴리라인 인코더 및 디코더",
+        description:
+          "Google 지도 폴리라인을 위도와 경도로 디코딩하거나 좌표 목록을 인코딩합니다. 소수점 5자리 또는 6자리(polyline6)로 경로를 오프라인에서 미리 볼 수 있습니다.",
+      },
+      ms: {
+        name: "Pengekod dan Penyahkod Polyline",
+        description:
+          "Nyahkod polyline Google Maps kepada latitud dan longitud atau kodkan senarai koordinat. Pratonton laluan di luar talian dengan 5 atau 6 tempat perpuluhan (polyline6).",
+      },
+      nl: {
+        name: "Polyline-codering en -decodering",
+        description:
+          "Decodeer een Google Maps-polyline naar breedte- en lengtegraad of codeer een lijst met coördinaten. Bekijk de route offline met 5 of 6 decimalen (polyline6).",
+      },
+      no: {
+        name: "Koding og dekoding av polylinjer",
+        description:
+          "Dekod en Google Maps-polylinje til breddegrad og lengdegrad eller kod en liste med koordinater. Forhåndsvis ruten frakoblet med 5 eller 6 desimaler (polyline6).",
+      },
+      pl: {
+        name: "Kodowanie i dekodowanie polilinii",
+        description:
+          "Dekoduj polilinię Google Maps do współrzędnych geograficznych lub zakoduj listę współrzędnych. Podejrzyj trasę offline z dokładnością do 5 lub 6 miejsc po przecinku (polyline6).",
+      },
+      pt: {
+        name: "Codificador e descodificador de polilinhas",
+        description:
+          "Descodifique uma polilinha do Google Maps em latitude e longitude ou codifique uma lista de coordenadas. Pré-visualize o percurso offline com 5 ou 6 casas decimais (polyline6).",
+      },
+      ru: {
+        name: "Кодировщик и декодировщик полилиний",
+        description:
+          "Декодируйте полилинию Google Maps в широту и долготу или закодируйте список координат. Просматривайте маршрут без интернета с точностью 5 или 6 знаков после запятой (polyline6).",
+      },
+      sv: {
+        name: "Kodare och avkodare för polylinjer",
+        description:
+          "Avkoda en Google Maps-polylinje till latitud och longitud eller koda en lista med koordinater. Förhandsgranska rutten offline med 5 eller 6 decimaler (polyline6).",
+      },
+      th: {
+        name: "ตัวเข้ารหัสและถอดรหัส Polyline",
+        description:
+          "ถอดรหัส Polyline ของ Google Maps เป็นละติจูดและลองจิจูด หรือเข้ารหัสรายการพิกัด ดูตัวอย่างเส้นทางแบบออฟไลน์ด้วยทศนิยม 5 หรือ 6 ตำแหน่ง (polyline6)",
+      },
+      tr: {
+        name: "Çoklu Çizgi Kodlayıcı ve Kod Çözücü",
+        description:
+          "Bir Google Maps çoklu çizgisini enlem ve boylama dönüştürün veya koordinat listesini kodlayın. Rotayı 5 ya da 6 ondalık basamakla (polyline6) çevrimdışı önizleyin.",
+      },
+      vi: {
+        name: "Mã hóa và giải mã đường đa tuyến",
+        description:
+          "Giải mã đường đa tuyến Google Maps thành vĩ độ và kinh độ hoặc mã hóa danh sách tọa độ. Xem trước tuyến đường ngoại tuyến với 5 hoặc 6 chữ số thập phân (polyline6).",
+      },
+      "zh-CN": {
+        name: "多段线编码与解码",
+        description:
+          "将 Google 地图多段线解码为经纬度，或将坐标列表编码为多段线。离线预览路线，支持 5 位或 6 位小数（polyline6）。",
+      },
+      "zh-TW": {
+        name: "折線編碼與解碼",
+        description:
+          "將 Google 地圖折線解碼為經緯度，或將座標清單編碼為折線。離線預覽路線，支援 5 位或 6 位小數（polyline6）。",
+      },
+    },
+    relatedGroups: ["coordinate-conversion"],
+    relatedTools: [
+      "geojson-viewer",
+      "csv-to-gpx-converter",
+      "latitude-longitude-distance-calculator",
+    ],
+  },
+  {
     slug: "pomodoro-timer",
     category: "time",
     icon: "timer",
@@ -320309,6 +320446,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "geojson-viewer",
       "epsg-coordinate-transformer",
       "shapefile-geojson-converter",
+    ],
+  },
+  "polyline-encoder-decoder": {
+    slug: "polyline-encoder-decoder",
+    category: "geo",
+    icon: "route",
+    tags: [
+      "encoded polyline",
+      "polyline6",
+      "polyline decoder",
+      "Google Maps",
+      "OSRM",
+      "route",
+      "latitude longitude",
+    ],
+    locales: {
+      ar: {
+        name: "ترميز الخطوط المتعددة وفك ترميزها",
+        description:
+          "فك ترميز خط متعدد من خرائط Google إلى خط العرض وخط الطول أو ترميز قائمة إحداثيات. عاين المسار دون اتصال بدقة 5 أو 6 منازل عشرية (polyline6).",
+      },
+      de: {
+        name: "Polyline kodieren und dekodieren",
+        description:
+          "Eine Google-Maps-Polyline in Breiten- und Längengrade dekodieren oder Koordinaten kodieren. Route offline mit 5 oder 6 Dezimalstellen (polyline6) ansehen.",
+      },
+      en: {
+        name: "Polyline Encoder & Decoder",
+        description:
+          "Decode a Google Maps polyline to latitude and longitude or encode a list of coordinates. Preview the route offline with 5 or 6 decimal places (polyline6).",
+      },
+      es: {
+        name: "Codificador y decodificador de polilíneas",
+        description:
+          "Decodifica una polilínea de Google Maps en latitud y longitud o codifica una lista de coordenadas. Previsualiza la ruta sin conexión con 5 o 6 decimales (polyline6).",
+      },
+      fr: {
+        name: "Encodeur et décodeur de polylignes",
+        description:
+          "Décodez une polyligne Google Maps en latitude et longitude ou encodez des coordonnées. Prévisualisez le parcours hors ligne avec 5 ou 6 décimales (polyline6).",
+      },
+      he: {
+        name: "קידוד ופענוח קווים מרובי מקטעים",
+        description:
+          "פענוח קו מרובה מקטעים של Google Maps לקווי רוחב ואורך או קידוד רשימת קואורדינטות. ניתן להציג את המסלול ללא חיבור לרשת בדיוק של 5 או 6 ספרות אחרי הנקודה (polyline6).",
+      },
+      hi: {
+        name: "पॉलीलाइन एनकोडर और डिकोडर",
+        description:
+          "Google Maps की पॉलीलाइन को अक्षांश और देशांतर में डिकोड करें या निर्देशांकों की सूची एनकोड करें। 5 या 6 दशमलव स्थानों (polyline6) के साथ ऑफ़लाइन मार्ग देखें।",
+      },
+      id: {
+        name: "Encoder dan Decoder Polyline",
+        description:
+          "Dekode polyline Google Maps menjadi lintang dan bujur atau enkode daftar koordinat. Pratinjau rute secara offline dengan 5 atau 6 angka desimal (polyline6).",
+      },
+      it: {
+        name: "Codificatore e decodificatore di polilinee",
+        description:
+          "Decodifica una polilinea di Google Maps in latitudine e longitudine o codifica un elenco di coordinate. Visualizza il percorso offline con 5 o 6 cifre decimali (polyline6).",
+      },
+      ja: {
+        name: "ポリラインのエンコード・デコード",
+        description:
+          "Google マップのポリラインを緯度・経度にデコードしたり、座標の一覧をエンコードしたりできます。小数点以下 5 桁または 6 桁（polyline6）でルートをオフライン表示します。",
+      },
+      ko: {
+        name: "폴리라인 인코더 및 디코더",
+        description:
+          "Google 지도 폴리라인을 위도와 경도로 디코딩하거나 좌표 목록을 인코딩합니다. 소수점 5자리 또는 6자리(polyline6)로 경로를 오프라인에서 미리 볼 수 있습니다.",
+      },
+      ms: {
+        name: "Pengekod dan Penyahkod Polyline",
+        description:
+          "Nyahkod polyline Google Maps kepada latitud dan longitud atau kodkan senarai koordinat. Pratonton laluan di luar talian dengan 5 atau 6 tempat perpuluhan (polyline6).",
+      },
+      nl: {
+        name: "Polyline-codering en -decodering",
+        description:
+          "Decodeer een Google Maps-polyline naar breedte- en lengtegraad of codeer een lijst met coördinaten. Bekijk de route offline met 5 of 6 decimalen (polyline6).",
+      },
+      no: {
+        name: "Koding og dekoding av polylinjer",
+        description:
+          "Dekod en Google Maps-polylinje til breddegrad og lengdegrad eller kod en liste med koordinater. Forhåndsvis ruten frakoblet med 5 eller 6 desimaler (polyline6).",
+      },
+      pl: {
+        name: "Kodowanie i dekodowanie polilinii",
+        description:
+          "Dekoduj polilinię Google Maps do współrzędnych geograficznych lub zakoduj listę współrzędnych. Podejrzyj trasę offline z dokładnością do 5 lub 6 miejsc po przecinku (polyline6).",
+      },
+      pt: {
+        name: "Codificador e descodificador de polilinhas",
+        description:
+          "Descodifique uma polilinha do Google Maps em latitude e longitude ou codifique uma lista de coordenadas. Pré-visualize o percurso offline com 5 ou 6 casas decimais (polyline6).",
+      },
+      ru: {
+        name: "Кодировщик и декодировщик полилиний",
+        description:
+          "Декодируйте полилинию Google Maps в широту и долготу или закодируйте список координат. Просматривайте маршрут без интернета с точностью 5 или 6 знаков после запятой (polyline6).",
+      },
+      sv: {
+        name: "Kodare och avkodare för polylinjer",
+        description:
+          "Avkoda en Google Maps-polylinje till latitud och longitud eller koda en lista med koordinater. Förhandsgranska rutten offline med 5 eller 6 decimaler (polyline6).",
+      },
+      th: {
+        name: "ตัวเข้ารหัสและถอดรหัส Polyline",
+        description:
+          "ถอดรหัส Polyline ของ Google Maps เป็นละติจูดและลองจิจูด หรือเข้ารหัสรายการพิกัด ดูตัวอย่างเส้นทางแบบออฟไลน์ด้วยทศนิยม 5 หรือ 6 ตำแหน่ง (polyline6)",
+      },
+      tr: {
+        name: "Çoklu Çizgi Kodlayıcı ve Kod Çözücü",
+        description:
+          "Bir Google Maps çoklu çizgisini enlem ve boylama dönüştürün veya koordinat listesini kodlayın. Rotayı 5 ya da 6 ondalık basamakla (polyline6) çevrimdışı önizleyin.",
+      },
+      vi: {
+        name: "Mã hóa và giải mã đường đa tuyến",
+        description:
+          "Giải mã đường đa tuyến Google Maps thành vĩ độ và kinh độ hoặc mã hóa danh sách tọa độ. Xem trước tuyến đường ngoại tuyến với 5 hoặc 6 chữ số thập phân (polyline6).",
+      },
+      "zh-CN": {
+        name: "多段线编码与解码",
+        description:
+          "将 Google 地图多段线解码为经纬度，或将坐标列表编码为多段线。离线预览路线，支持 5 位或 6 位小数（polyline6）。",
+      },
+      "zh-TW": {
+        name: "折線編碼與解碼",
+        description:
+          "將 Google 地圖折線解碼為經緯度，或將座標清單編碼為折線。離線預覽路線，支援 5 位或 6 位小數（polyline6）。",
+      },
+    },
+    relatedGroups: ["coordinate-conversion"],
+    relatedTools: [
+      "geojson-viewer",
+      "csv-to-gpx-converter",
+      "latitude-longitude-distance-calculator",
     ],
   },
   "pomodoro-timer": {

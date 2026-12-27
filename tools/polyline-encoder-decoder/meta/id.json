@@ -1,0 +1,4 @@
+{
+  "name": "Encoder dan Decoder Polyline",
+  "description": "Dekode polyline Google Maps menjadi lintang dan bujur atau enkode daftar koordinat. Pratinjau rute secara offline dengan 5 atau 6 angka desimal (polyline6)."
+}

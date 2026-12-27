@@ -1,0 +1,4 @@
+{
+  "name": "Codificador y decodificador de polilíneas",
+  "description": "Decodifica una polilínea de Google Maps en latitud y longitud o codifica una lista de coordenadas. Previsualiza la ruta sin conexión con 5 o 6 decimales (polyline6)."
+}

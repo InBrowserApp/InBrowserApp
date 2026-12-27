@@ -1,0 +1,4 @@
+{
+  "name": "Koding og dekoding av polylinjer",
+  "description": "Dekod en Google Maps-polylinje til breddegrad og lengdegrad eller kod en liste med koordinater. Forhåndsvis ruten frakoblet med 5 eller 6 desimaler (polyline6)."
+}

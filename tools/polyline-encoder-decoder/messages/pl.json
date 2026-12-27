@@ -1,0 +1,22 @@
+{
+  "decode": "Dekoduj",
+  "encode": "Koduj",
+  "precision": "Miejsca po przecinku",
+  "code": "Zakodowana polilinia",
+  "coords": "Szerokość, długość geograficzna",
+  "paste": "Wklej polilinię bez cudzysłowów.",
+  "rows": "Jedna para w wierszu, najpierw szerokość.",
+  "example": "Wypróbuj przykład",
+  "clear": "Wyczyść",
+  "invalid": "Sprawdź, czy polilinia nie zawiera brakujących znaków lub dodatkowych znaków ucieczki, i sprawdź dokładność.",
+  "line": "Wiersz {n}: podaj szerokość od −90 do 90 i długość od −180 do 180, na przykład 38.5, -120.2.",
+  "limit": "Użyj najwyżej 10,000 punktów i 500,000 znaków.",
+  "points": "Punkty",
+  "copy": "Kopiuj wynik",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "map": "Podgląd trasy offline",
+  "fit": "Dopasuj widok do trasy",
+  "zoomIn": "Powiększ",
+  "zoomOut": "Pomniejsz"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Polyline kodieren und dekodieren",
+  "description": "Eine Google-Maps-Polyline in Breiten- und Längengrade dekodieren oder Koordinaten kodieren. Route offline mit 5 oder 6 Dezimalstellen (polyline6) ansehen."
+}

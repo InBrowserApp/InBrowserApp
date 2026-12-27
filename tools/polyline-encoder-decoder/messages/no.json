@@ -1,0 +1,22 @@
+{
+  "decode": "Dekod",
+  "encode": "Kod",
+  "precision": "Desimaler",
+  "code": "Kodet polylinje",
+  "coords": "Breddegrad, lengdegrad",
+  "paste": "Lim inn den rå polylinjen uten anførselstegn.",
+  "rows": "Ett par per linje, breddegrad først.",
+  "example": "Prøv et eksempel",
+  "clear": "Tøm",
+  "invalid": "Sjekk om polylinjen mangler tegn eller har ekstra escape-sekvenser, og kontroller presisjonen.",
+  "line": "Linje {n}: angi breddegrad fra −90 til 90 og lengdegrad fra −180 til 180, for eksempel 38.5, -120.2.",
+  "limit": "Bruk høyst 10 000 punkter og 500 000 tegn.",
+  "points": "Punkter",
+  "copy": "Kopier resultat",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes",
+  "map": "Forhåndsvisning av rute uten nett",
+  "fit": "Tilpass til ruten",
+  "zoomIn": "Zoom inn",
+  "zoomOut": "Zoom ut"
+}

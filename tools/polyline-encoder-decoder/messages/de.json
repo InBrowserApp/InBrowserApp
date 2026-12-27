@@ -1,0 +1,22 @@
+{
+  "decode": "Dekodieren",
+  "encode": "Kodieren",
+  "precision": "Dezimalstellen",
+  "code": "Kodierte Polyline",
+  "coords": "Breitengrad, Längengrad",
+  "paste": "Die Polyline ohne Anführungszeichen einfügen.",
+  "rows": "Ein Koordinatenpaar pro Zeile, Breitengrad zuerst.",
+  "example": "Beispiel ausprobieren",
+  "clear": "Löschen",
+  "invalid": "Polyline auf fehlende Zeichen oder zusätzliche Escape-Zeichen prüfen und die Genauigkeit kontrollieren.",
+  "line": "Zeile {n}: Breitengrad von −90 bis 90 und Längengrad von −180 bis 180 eingeben, zum Beispiel 38.5, -120.2.",
+  "limit": "Maximal 10.000 Punkte und 500.000 Zeichen verwenden.",
+  "points": "Punkte",
+  "copy": "Ergebnis kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "map": "Offline-Routenvorschau",
+  "fit": "Route einpassen",
+  "zoomIn": "Vergrößern",
+  "zoomOut": "Verkleinern"
+}

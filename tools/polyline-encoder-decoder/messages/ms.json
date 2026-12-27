@@ -1,0 +1,22 @@
+{
+  "decode": "Nyahkod",
+  "encode": "Kodkan",
+  "precision": "Tempat perpuluhan",
+  "code": "Polyline yang dikodkan",
+  "coords": "Latitud, longitud",
+  "paste": "Tampal polyline asal tanpa tanda petikan.",
+  "rows": "Satu pasangan setiap baris, latitud dahulu.",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "invalid": "Periksa jika polyline mempunyai aksara yang hilang atau aksara lepas tambahan, dan semak kejituannya.",
+  "line": "Baris {n}: masukkan latitud dari −90 hingga 90 dan longitud dari −180 hingga 180, contohnya 38.5, -120.2.",
+  "limit": "Gunakan paling banyak 10,000 titik dan 500,000 aksara.",
+  "points": "Titik",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "map": "Pratonton laluan luar talian",
+  "fit": "Paparkan seluruh laluan",
+  "zoomIn": "Zum masuk",
+  "zoomOut": "Zum keluar"
+}

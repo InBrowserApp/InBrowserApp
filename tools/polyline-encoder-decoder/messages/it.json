@@ -1,0 +1,22 @@
+{
+  "decode": "Decodifica",
+  "encode": "Codifica",
+  "precision": "Cifre decimali",
+  "code": "Polilinea codificata",
+  "coords": "Latitudine, longitudine",
+  "paste": "Incolla la polilinea senza virgolette.",
+  "rows": "Una coppia per riga, prima la latitudine.",
+  "example": "Prova un esempio",
+  "clear": "Cancella",
+  "invalid": "Controlla che nella polilinea non manchino caratteri o ci siano escape aggiuntivi e verifica la precisione.",
+  "line": "Riga {n}: inserisci una latitudine da −90 a 90 e una longitudine da −180 a 180, ad esempio 38.5, -120.2.",
+  "limit": "Usa al massimo 10.000 punti e 500.000 caratteri.",
+  "points": "Punti",
+  "copy": "Copia risultato",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita",
+  "map": "Anteprima del percorso offline",
+  "fit": "Adatta al percorso",
+  "zoomIn": "Zoom avanti",
+  "zoomOut": "Zoom indietro"
+}
