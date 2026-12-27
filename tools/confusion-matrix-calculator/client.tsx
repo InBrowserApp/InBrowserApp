@@ -78,21 +78,9 @@ export default function ConfusionMatrixCalculator({
       </td>
     )
   }
-  const pct = new Intl.NumberFormat(lang, {
-    style: "percent",
-    maximumFractionDigits: 2,
-  })
-  function format(k: (typeof scores)[number], v: number | null) {
-    if (v === null) return "—"
-    if (k === "total") return v.toLocaleString(lang)
-    if (v > 0 && v < 0.0001) return "< " + pct.format(0.0001)
-    if (v < 1 && v > 0.9999) return "> " + pct.format(0.9999)
-    // Remove floating-point noise at half-way percentage values.
-    return pct.format(Number(v.toPrecision(15)))
-  }
   const rows =
     result && !badPaste
-      ? scores.map((k) => ({ key: k, value: format(k, result[k]) }))
+      ? scores.map((k) => ({ key: k, value: result[k] ?? "—" }))
       : []
   const undefinedScore = rows.some((r) => r.value === "—")
   const line = (name: string, value: string) =>
@@ -106,6 +94,7 @@ export default function ConfusionMatrixCalculator({
         ...(undefinedScore ? [m.undefined] : []),
       ].join("\n")
     : ""
+  const incomplete = error === "empty" && !badPaste
   const issue = badPaste ? m.shape : error ? m[error] : null
   return (
     <fieldset
@@ -173,9 +162,9 @@ export default function ConfusionMatrixCalculator({
         {issue && (
           <p
             id={id}
-            role={error === "empty" && !badPaste ? "status" : "alert"}
+            role={incomplete ? "status" : "alert"}
             className={
-              error === "empty" && !badPaste
+              incomplete
                 ? "text-sm text-muted-foreground"
                 : "text-sm text-destructive"
             }

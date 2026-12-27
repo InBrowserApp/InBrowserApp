@@ -26,25 +26,36 @@ export function pasteTable(text: string): Counts | null {
     return null
   return { tn: first[0]!, fp: first[1]!, fn: second[0]!, tp: second[1]! }
 }
-function divide(n: number, d: number) {
-  return d ? n / d : null
-}
-export function metrics(tn: number, fp: number, fn: number, tp: number) {
-  const total = tn + fp + fn + tp
-  const recall = divide(tp, tp + fn)
-  const specificity = divide(tn, tn + fp)
+
+function metrics(tn: bigint, fp: bigint, fn: bigint, tp: bigint, lang: string) {
+  const pct = new Intl.NumberFormat(lang, {
+    style: "percent",
+    maximumFractionDigits: 2,
+  })
+  function percent(n: bigint, d: bigint) {
+    if (!d) return null
+    // Round in hundredths of a percent before converting to floating point.
+    const scaled = n * 10000n
+    if (n > 0n && scaled < d) return "< " + pct.format(0.0001)
+    if (n < d && scaled > 9999n * d) return "> " + pct.format(0.9999)
+    return pct.format(Number((scaled + d / 2n) / d) / 10000)
+  }
+  const positives = tp + fn
+  const negatives = tn + fp
+  const total = positives + negatives
   return {
-    total,
-    accuracy: (tp + tn) / total,
-    precision: divide(tp, tp + fp),
-    recall,
-    f1: divide(2 * tp, 2 * tp + fp + fn),
-    specificity,
-    fpr: divide(fp, tn + fp),
-    balanced:
-      recall === null || specificity === null
-        ? null
-        : (recall + specificity) / 2,
+    total: total.toLocaleString(lang),
+    accuracy: percent(tp + tn, total),
+    precision: percent(tp, tp + fp),
+    recall: percent(tp, positives),
+    f1: percent(2n * tp, 2n * tp + fp + fn),
+    specificity: percent(tn, negatives),
+    fpr: percent(fp, negatives),
+    // Average recall and specificity without rounding either one first.
+    balanced: percent(
+      tp * negatives + tn * positives,
+      2n * positives * negatives
+    ),
   }
 }
 export function calculate(input: Counts, lang: string) {
@@ -54,7 +65,7 @@ export function calculate(input: Counts, lang: string) {
     if (!text) return
     if (/^\p{Nd}+$/u.test(text) && text.length <= 24) {
       const p = parseDecimalText(text, lang)
-      if (p.kind === "valid" && Number(p.value) < 1e12) return Number(p.value)
+      if (p.kind === "valid" && Number(p.value) < 1e12) return BigInt(p.value)
     }
     invalid.push(k)
     return undefined
@@ -72,5 +83,5 @@ export function calculate(input: Counts, lang: string) {
   )
     return { invalid, error: "empty" } as const
   if (!(tn + fp + fn + tp)) return { invalid, error: "zero" } as const
-  return { invalid, result: metrics(tn, fp, fn, tp) } as const
+  return { invalid, result: metrics(tn, fp, fn, tp, lang) } as const
 }

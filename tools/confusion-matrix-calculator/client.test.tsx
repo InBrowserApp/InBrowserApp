@@ -1,6 +1,6 @@
 import { cleanup, fireEvent, render, screen } from "@testing-library/react"
 import { afterEach, expect, test, vi } from "vitest"
-import { calculate, metrics, pasteTable } from "./core/matrix"
+import { calculate, pasteTable } from "./core/matrix"
 import Calculator from "./client"
 import m from "./messages/en.json"
 
@@ -16,15 +16,15 @@ test("reads actual rows and predicted columns from a spreadsheet or CSV", () => 
     expect(pasteTable(s)).toBeNull()
   const r = calculate(expected, "en").result!
   expect(r).toMatchObject({
-    accuracy: 0.85,
-    recall: 0.8,
-    specificity: 0.9,
-    precision: 8 / 9,
-    fpr: 0.1,
-    total: 200,
-    f1: 16 / 19,
+    accuracy: "85%",
+    recall: "80%",
+    specificity: "90%",
+    precision: "88.89%",
+    fpr: "10%",
+    total: "200",
+    f1: "84.21%",
+    balanced: "85%",
   })
-  expect(r.balanced).toBeCloseTo(0.85)
 })
 test("accepts printed NumPy matrices and nested lists without guessing the shape", () => {
   const expected = { tn: "123", fp: "0", fn: "5", tp: "60" }
@@ -40,25 +40,26 @@ test("accepts printed NumPy matrices and nested lists without guessing the shape
 })
 
 test("distinguishes zero from an undefined denominator", () => {
-  expect(metrics(50, 0, 0, 0)).toMatchObject({
-    accuracy: 1,
+  const scores = (text: string) => calculate(pasteTable(text)!, "en").result
+  expect(scores("50,0\n0,0")).toMatchObject({
+    accuracy: "100%",
     precision: null,
     recall: null,
     f1: null,
     balanced: null,
   })
-  expect(metrics(0, 0, 5, 0)).toMatchObject({
-    recall: 0,
+  expect(scores("0,0\n5,0")).toMatchObject({
+    recall: "0%",
     precision: null,
-    f1: 0,
+    f1: "0%",
     specificity: null,
     balanced: null,
   })
-  expect(metrics(90, 0, 10, 0)).toMatchObject({
+  expect(scores("90,0\n10,0")).toMatchObject({
     precision: null,
-    recall: 0,
-    f1: 0,
-    balanced: 0.5,
+    recall: "0%",
+    f1: "0%",
+    balanced: "50%",
   })
 })
 test("validates integer counts and handles localized digits", () => {
@@ -68,7 +69,7 @@ test("validates integer counts and handles localized digits", () => {
     expect(calculate({ ...zeros, tn }, "en").invalid).toEqual(["tn"])
   expect(calculate({ ...zeros, fn: " " }, "en").error).toBe("empty")
   expect(calculate({ ...zeros, tn: "１２", fp: "٢" }, "ar").result!.total).toBe(
-    14
+    (14).toLocaleString("ar")
   )
 })
 test("edits, pastes, recovers, copies and restores the example", () => {
@@ -122,6 +123,15 @@ test("allows single-cell paste and rounds balanced accuracy at ties", () => {
   const paste = (value: string) =>
     fireEvent.paste(first, { clipboardData: { getData: () => value } })
   expect(paste("5\r\n")).toBe(true)
+  paste("500050005001,499950005000\n0,0")
+  expect(screen.getByText(m.accuracy).nextElementSibling?.textContent).toBe(
+    "50%"
+  )
+  // (1/6000 + 1/30000) / 2 is exactly 0.01%.
+  paste("1,5999\n29999,1")
+  expect(screen.getByText(m.balanced).nextElementSibling?.textContent).toBe(
+    "0.01%"
+  )
   paste("1,4\n39,41")
   screen.getByText("35.63%")
   paste("1,79\n34,46")
