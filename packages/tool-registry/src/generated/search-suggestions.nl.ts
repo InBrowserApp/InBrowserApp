@@ -5254,6 +5254,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Achterkantstof voor een quilt berekenen",
+    slug: "quilt-backing-calculator",
+  },
+  {
+    category: "math",
     name: "Quiltbiescalculator",
     slug: "quilt-binding-calculator",
   },

@@ -1057,6 +1057,7 @@
     "@tool/qr-code-generator": "workspace:*",
     "@tool/qr-code-reader": "workspace:*",
     "@tool/quadratic-equation-solver": "workspace:*",
+    "@tool/quilt-backing-calculator": "workspace:*",
     "@tool/quilt-binding-calculator": "workspace:*",
     "@tool/quilt-layout-designer": "workspace:*",
     "@tool/quote-image-maker": "workspace:*",

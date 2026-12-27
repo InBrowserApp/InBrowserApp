@@ -5254,6 +5254,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "حاسبة قماش ظهر اللحاف",
+    slug: "quilt-backing-calculator",
+  },
+  {
+    category: "math",
     name: "حاسبة شريط حافة اللحاف",
     slug: "quilt-binding-calculator",
   },

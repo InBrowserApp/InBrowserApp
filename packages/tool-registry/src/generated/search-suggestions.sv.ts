@@ -5254,6 +5254,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Beräkna baksidestyg till en quilt",
+    slug: "quilt-backing-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkylator för kantband till quilt",
     slug: "quilt-binding-calculator",
   },

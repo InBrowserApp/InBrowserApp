@@ -5254,6 +5254,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Stoffbedarf für die Quiltrückseite berechnen",
+    slug: "quilt-backing-calculator",
+  },
+  {
+    category: "math",
     name: "Quilt-Einfassungsrechner",
     slug: "quilt-binding-calculator",
   },

@@ -5254,6 +5254,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Tính vải mặt sau chăn chần",
+    slug: "quilt-backing-calculator",
+  },
+  {
+    category: "math",
     name: "Công cụ tính viền chăn chần",
     slug: "quilt-binding-calculator",
   },

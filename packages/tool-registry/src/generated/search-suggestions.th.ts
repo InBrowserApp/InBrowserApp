@@ -5254,6 +5254,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "เครื่องคำนวณผ้าด้านหลังควิลต์",
+    slug: "quilt-backing-calculator",
+  },
+  {
+    category: "math",
     name: "เครื่องคำนวณผ้ากุ๊นควิลต์",
     slug: "quilt-binding-calculator",
   },

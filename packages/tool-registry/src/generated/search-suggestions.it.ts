@@ -5254,6 +5254,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calcolo del tessuto per il retro del quilt",
+    slug: "quilt-backing-calculator",
+  },
+  {
+    category: "math",
     name: "Calcolatore del bordino di rifinitura per quilt",
     slug: "quilt-binding-calculator",
   },

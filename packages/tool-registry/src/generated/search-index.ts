@@ -136769,6 +136769,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "quilt-backing-calculator",
+    category: "math",
+    icon: "scissors",
+    tags: [
+      "quilt backing calculator",
+      "backing yardage",
+      "patchwork",
+      "fabric panels",
+      "width of fabric",
+      "WOF",
+      "seam allowance",
+      "wide back",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة قماش ظهر اللحاف",
+        description:
+          "قارن بين وصل قطع قماش ظهر اللحاف رأسيًا وأفقيًا. احصل على خطة للقص وكمية القماش مع احتساب بدلات الخياطة والزيادة على الجوانب الأربعة.",
+      },
+      de: {
+        name: "Stoffbedarf für die Quiltrückseite berechnen",
+        description:
+          "Vergleiche senkrechte und waagerechte Stoffbahnen für die Quiltrückseite. Berechne den Stoffbedarf und erstelle einen Zuschnittplan mit Nahtzugaben und Überstand an allen vier Seiten.",
+      },
+      en: {
+        name: "Quilt Backing Calculator",
+        description:
+          "Compare vertical and horizontal quilt backing layouts. Get a cutting plan and fabric yardage with seam allowances and extra backing on all four sides.",
+      },
+      es: {
+        name: "Calculadora de tela para la trasera de un quilt",
+        description:
+          "Compara paños verticales y horizontales para la trasera de un quilt. Obtén el plan de corte y la cantidad de tela con márgenes de costura y sobrante en los cuatro lados.",
+      },
+      fr: {
+        name: "Calcul du métrage pour le dos d’un quilt",
+        description:
+          "Comparez les lés verticaux et horizontaux pour le dos d’un quilt. Obtenez un plan de coupe et le métrage nécessaire avec les marges de couture et le débord sur les quatre côtés.",
+      },
+      he: {
+        name: "מחשבון בד לגב שמיכת טלאים",
+        description:
+          "השוו בין חיבור אנכי לאופקי של חלקי גב השמיכה. קבלו תוכנית גזירה וכמות בד לרכישה, כולל קצבאות תפר ותוספת מכל ארבעת הצדדים.",
+      },
+      hi: {
+        name: "क्विल्ट बैकिंग कैलकुलेटर",
+        description:
+          "रज़ाई की पिछली परत के लिए कपड़े को लंबाई या चौड़ाई में जोड़ने की तुलना करें। सिलाई और चारों ओर के अतिरिक्त कपड़े समेत कटाई का प्लान और कुल कपड़ा जानें।",
+      },
+      id: {
+        name: "Kalkulator Kain Belakang Quilt",
+        description:
+          "Bandingkan sambungan vertikal dan horizontal untuk kain belakang quilt. Hitung ukuran potongan dan panjang kain yang perlu dibeli, termasuk kampuh dan tambahan di keempat sisi.",
+      },
+      it: {
+        name: "Calcolo del tessuto per il retro del quilt",
+        description:
+          "Confronta i teli verticali e orizzontali per il retro del quilt. Ottieni il piano di taglio e il metraggio con i margini di cucitura e l’eccedenza sui quattro lati.",
+      },
+      ja: {
+        name: "キルトの裏布用尺計算ツール",
+        description:
+          "キルトの裏布を縦にはぐ場合と横にはぐ場合の用尺を比較。縫い代と四辺の余裕分を含めて、裁ち方と購入する生地の長さを計算します。",
+      },
+      ko: {
+        name: "퀼트 뒷감 소요량 계산기",
+        description:
+          "퀼트 뒷감의 이음선을 세로로 낼 때와 가로로 낼 때의 원단 소요량을 비교하세요. 시접과 네 변의 여유분을 반영한 재단 방법과 구매 길이를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Kain Belakang Kuilt",
+        description:
+          "Bandingkan sambungan menegak dan melintang untuk kain belakang kuilt. Dapatkan pelan potongan dan panjang kain yang perlu dibeli termasuk basi kelim serta lebihan di keempat-empat sisi.",
+      },
+      nl: {
+        name: "Achterkantstof voor een quilt berekenen",
+        description:
+          "Vergelijk verticale en horizontale banen voor de achterkant van je quilt. Bereken de benodigde stof en maak een snijplan met naadtoeslagen en extra stof aan alle vier de kanten.",
+      },
+      no: {
+        name: "Beregn bakstykkestoff til quilt",
+        description:
+          "Sammenlign stående og liggende stoffbaner til bakstykket på en quilt. Få en skjæreplan og beregn stoffmengden med sømmonn og ekstra stoff på alle fire sider.",
+      },
+      pl: {
+        name: "Kalkulator tkaniny na spód quiltu",
+        description:
+          "Porównaj pionowy i poziomy układ tkaniny na spód quiltu. Sprawdź plan krojenia i ilość materiału z zapasami na szwy oraz naddatkiem z czterech stron.",
+      },
+      pt: {
+        name: "Calculadora de tecido para o forro do quilt",
+        description:
+          "Compare painéis verticais e horizontais para o forro do quilt. Obtenha o plano de corte e a metragem de tecido com margens de costura e sobra nos quatro lados.",
+      },
+      ru: {
+        name: "Калькулятор ткани на изнанку квилта",
+        description:
+          "Сравните вертикальный и горизонтальный раскрой ткани для изнанки квилта. Получите схему раскроя и метраж с припусками на швы и запасом с четырёх сторон.",
+      },
+      sv: {
+        name: "Beräkna baksidestyg till en quilt",
+        description:
+          "Jämför stående och liggande våder till quiltens baksida. Få en skärplan och beräkna tygåtgången med sömsmåner och extra tyg på alla fyra sidor.",
+      },
+      th: {
+        name: "เครื่องคำนวณผ้าด้านหลังควิลต์",
+        description:
+          "เปรียบเทียบการต่อผ้าด้านหลังควิลต์ตามแนวตั้งและแนวนอน ดูแผนการตัดและความยาวผ้าที่ต้องซื้อ รวมค่าเผื่อตะเข็บและผ้าส่วนเกินทั้งสี่ด้าน",
+      },
+      tr: {
+        name: "Kırkyama yorgan için arka kumaş hesaplama",
+        description:
+          "Yorganın arka yüzü için dikey ve yatay yerleşimleri karşılaştırın. Dikiş payları ve dört kenardaki fazlalık dâhil kesim planını ve kumaş metrajını bulun.",
+      },
+      vi: {
+        name: "Tính vải mặt sau chăn chần",
+        description:
+          "So sánh cách ghép vải dọc và ngang cho mặt sau chăn chần. Tính số tấm cần cắt và chiều dài vải cần mua, gồm cả phần chừa đường may và phần dư ở bốn cạnh.",
+      },
+      "zh-CN": {
+        name: "拼布被背布用量计算器",
+        description:
+          "比较拼布被背布纵向和横向拼接的用布量。根据被面尺寸、缝份和四边预留量，计算整幅裁片数量、每片长度及购布长度。",
+      },
+      "zh-TW": {
+        name: "拼布被背布用量計算機",
+        description:
+          "比較拼布被背布直向與橫向拼接的用布量。依被面尺寸、縫份和四邊預留量，算出全幅裁片數、每片長度及購布長度。",
+      },
+    },
+  },
+  {
     slug: "quilt-binding-calculator",
     category: "math",
     icon: "scissors",

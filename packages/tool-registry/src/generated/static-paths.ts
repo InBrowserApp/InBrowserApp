@@ -96602,6 +96602,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "quilt-backing-calculator",
+    language: "ar",
+  },
+  {
+    slug: "quilt-backing-calculator",
+    language: "de",
+  },
+  {
+    slug: "quilt-backing-calculator",
+    language: "en",
+  },
+  {
+    slug: "quilt-backing-calculator",
+    language: "es",
+  },
+  {
+    slug: "quilt-backing-calculator",
+    language: "fr",
+  },
+  {
+    slug: "quilt-backing-calculator",
+    language: "he",
+  },
+  {
+    slug: "quilt-backing-calculator",
+    language: "hi",
+  },
+  {
+    slug: "quilt-backing-calculator",
+    language: "id",
+  },
+  {
+    slug: "quilt-backing-calculator",
+    language: "it",
+  },
+  {
+    slug: "quilt-backing-calculator",
+    language: "ja",
+  },
+  {
+    slug: "quilt-backing-calculator",
+    language: "ko",
+  },
+  {
+    slug: "quilt-backing-calculator",
+    language: "ms",
+  },
+  {
+    slug: "quilt-backing-calculator",
+    language: "nl",
+  },
+  {
+    slug: "quilt-backing-calculator",
+    language: "no",
+  },
+  {
+    slug: "quilt-backing-calculator",
+    language: "pl",
+  },
+  {
+    slug: "quilt-backing-calculator",
+    language: "pt",
+  },
+  {
+    slug: "quilt-backing-calculator",
+    language: "ru",
+  },
+  {
+    slug: "quilt-backing-calculator",
+    language: "sv",
+  },
+  {
+    slug: "quilt-backing-calculator",
+    language: "th",
+  },
+  {
+    slug: "quilt-backing-calculator",
+    language: "tr",
+  },
+  {
+    slug: "quilt-backing-calculator",
+    language: "vi",
+  },
+  {
+    slug: "quilt-backing-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "quilt-backing-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "quilt-binding-calculator",
     language: "ar",
   },

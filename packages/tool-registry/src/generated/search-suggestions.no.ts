@@ -5254,6 +5254,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Beregn bakstykkestoff til quilt",
+    slug: "quilt-backing-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator for lukkekant til quilt",
     slug: "quilt-binding-calculator",
   },

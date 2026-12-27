@@ -5254,6 +5254,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator Kain Belakang Quilt",
+    slug: "quilt-backing-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator Bisban Quilt",
     slug: "quilt-binding-calculator",
   },

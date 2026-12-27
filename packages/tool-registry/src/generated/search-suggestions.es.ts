@@ -5254,6 +5254,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calculadora de tela para la trasera de un quilt",
+    slug: "quilt-backing-calculator",
+  },
+  {
+    category: "math",
     name: "Calculadora de ribete para quilts",
     slug: "quilt-binding-calculator",
   },
