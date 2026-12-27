@@ -1,0 +1,4 @@
+{
+  "name": "GPX-tijdstempels maken",
+  "description": "Voeg tijdstempels toe aan een GPX-track vanaf een UTC-starttijd en gemiddelde snelheid of duur. Bekijk de geschatte eindtijd en download lokaal een getimede GPX-kopie."
+}

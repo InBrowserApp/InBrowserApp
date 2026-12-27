@@ -52166,6 +52166,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "gpx-timestamp-generator",
+    language: "ar",
+  },
+  {
+    slug: "gpx-timestamp-generator",
+    language: "de",
+  },
+  {
+    slug: "gpx-timestamp-generator",
+    language: "en",
+  },
+  {
+    slug: "gpx-timestamp-generator",
+    language: "es",
+  },
+  {
+    slug: "gpx-timestamp-generator",
+    language: "fr",
+  },
+  {
+    slug: "gpx-timestamp-generator",
+    language: "he",
+  },
+  {
+    slug: "gpx-timestamp-generator",
+    language: "hi",
+  },
+  {
+    slug: "gpx-timestamp-generator",
+    language: "id",
+  },
+  {
+    slug: "gpx-timestamp-generator",
+    language: "it",
+  },
+  {
+    slug: "gpx-timestamp-generator",
+    language: "ja",
+  },
+  {
+    slug: "gpx-timestamp-generator",
+    language: "ko",
+  },
+  {
+    slug: "gpx-timestamp-generator",
+    language: "ms",
+  },
+  {
+    slug: "gpx-timestamp-generator",
+    language: "nl",
+  },
+  {
+    slug: "gpx-timestamp-generator",
+    language: "no",
+  },
+  {
+    slug: "gpx-timestamp-generator",
+    language: "pl",
+  },
+  {
+    slug: "gpx-timestamp-generator",
+    language: "pt",
+  },
+  {
+    slug: "gpx-timestamp-generator",
+    language: "ru",
+  },
+  {
+    slug: "gpx-timestamp-generator",
+    language: "sv",
+  },
+  {
+    slug: "gpx-timestamp-generator",
+    language: "th",
+  },
+  {
+    slug: "gpx-timestamp-generator",
+    language: "tr",
+  },
+  {
+    slug: "gpx-timestamp-generator",
+    language: "vi",
+  },
+  {
+    slug: "gpx-timestamp-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "gpx-timestamp-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "gpx-to-csv-converter",
     language: "ar",
   },

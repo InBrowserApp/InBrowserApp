@@ -2839,6 +2839,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "GPX-tijdstempels maken",
+    slug: "gpx-timestamp-generator",
+  },
+  {
+    category: "geo",
     name: "Converter van GPX naar CSV",
     slug: "gpx-to-csv-converter",
   },

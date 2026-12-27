@@ -2839,6 +2839,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Pembuat Cap Waktu GPX",
+    slug: "gpx-timestamp-generator",
+  },
+  {
+    category: "geo",
     name: "Konverter GPX ke CSV",
     slug: "gpx-to-csv-converter",
   },

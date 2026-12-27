@@ -2839,6 +2839,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "مولّد الطوابع الزمنية لـ GPX",
+    slug: "gpx-timestamp-generator",
+  },
+  {
+    category: "geo",
     name: "محوّل GPX إلى CSV",
     slug: "gpx-to-csv-converter",
   },

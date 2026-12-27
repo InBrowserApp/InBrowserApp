@@ -2839,6 +2839,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "GPX 타임스탬프 생성기",
+    slug: "gpx-timestamp-generator",
+  },
+  {
+    category: "geo",
     name: "GPX를 CSV로 변환",
     slug: "gpx-to-csv-converter",
   },

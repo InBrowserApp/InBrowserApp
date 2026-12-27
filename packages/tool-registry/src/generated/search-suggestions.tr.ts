@@ -2839,6 +2839,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "GPX Zaman Damgası Oluşturucu",
+    slug: "gpx-timestamp-generator",
+  },
+  {
+    category: "geo",
     name: "GPX’ten CSV’ye Dönüştürücü",
     slug: "gpx-to-csv-converter",
   },

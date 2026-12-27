@@ -2839,6 +2839,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Công cụ tạo dấu thời gian GPX",
+    slug: "gpx-timestamp-generator",
+  },
+  {
+    category: "geo",
     name: "Trình chuyển đổi GPX sang CSV",
     slug: "gpx-to-csv-converter",
   },

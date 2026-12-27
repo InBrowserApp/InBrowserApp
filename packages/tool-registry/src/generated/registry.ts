@@ -76507,6 +76507,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["gpx-viewer", "gpx-to-csv-converter", "gpx-track-trimmer"],
   },
   {
+    slug: "gpx-timestamp-generator",
+    category: "geo",
+    secondaryCategories: ["time"],
+    icon: "calendar-clock",
+    tags: [
+      "add timestamps to GPX",
+      "GPX timestamp generator",
+      "GPS track",
+      "GPX time",
+      "track replay",
+      "average speed",
+      "track duration",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد الطوابع الزمنية لـ GPX",
+        description:
+          "أضف طوابع زمنية إلى مسار GPX من وقت بدء بتوقيت UTC وسرعة متوسطة أو مدة. عاين وقت الانتهاء المقدّر ونزّل نسخة محليًا.",
+      },
+      de: {
+        name: "GPX-Zeitstempel erzeugen",
+        description:
+          "Füge einem GPX-Track Zeitstempel aus einer UTC-Startzeit und Durchschnittsgeschwindigkeit oder Dauer hinzu. Prüfe die geschätzte Ankunft und lade lokal eine GPX-Kopie mit Zeiten herunter.",
+      },
+      en: {
+        name: "GPX Timestamp Generator",
+        description:
+          "Add timestamps to a GPX track from a UTC start time and average speed or duration. Preview the estimated finish and download a timed GPX copy locally.",
+      },
+      es: {
+        name: "Generador de marcas de tiempo GPX",
+        description:
+          "Añade marcas de tiempo a un trayecto GPX a partir de una hora de inicio UTC y una velocidad media o duración. Consulta la llegada estimada y descarga una copia local.",
+      },
+      fr: {
+        name: "Générateur d’horodatages GPX",
+        description:
+          "Ajoutez des horodatages à une trace GPX à partir d’un départ UTC et d’une vitesse moyenne ou durée. Prévisualisez l’arrivée estimée et téléchargez une copie horodatée localement.",
+      },
+      he: {
+        name: "מחולל חותמות זמן ל-GPX",
+        description:
+          "הוספת חותמות זמן למסלול GPX לפי שעת התחלה ב-UTC ומהירות ממוצעת או משך. הציגו את זמן הסיום המשוער והורידו עותק מתוזמן מקומית.",
+      },
+      hi: {
+        name: "GPX टाइमस्टैम्प जनरेटर",
+        description:
+          "UTC प्रारंभ समय और औसत गति या अवधि से GPX ट्रैक में टाइमस्टैम्प जोड़ें। अनुमानित समाप्ति देखें और समय वाली GPX कॉपी स्थानीय रूप से डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Cap Waktu GPX",
+        description:
+          "Tambahkan cap waktu ke jejak GPX dari waktu mulai UTC dan kecepatan rata-rata atau durasi. Pratinjau perkiraan selesai dan unduh salinan GPX bertanda waktu secara lokal.",
+      },
+      it: {
+        name: "Generatore di orari GPX",
+        description:
+          "Aggiungi orari a una traccia GPX da un inizio UTC e una velocità media o durata. Controlla l’arrivo stimato e scarica una copia con orari in locale.",
+      },
+      ja: {
+        name: "GPXタイムスタンプ生成ツール",
+        description:
+          "UTCの開始時刻と平均速度または所要時間からGPXトラックに時刻を追加。推定終了時刻を確認し、時刻付きGPXを端末にダウンロードできます。",
+      },
+      ko: {
+        name: "GPX 타임스탬프 생성기",
+        description:
+          "UTC 시작 시간과 평균 속도 또는 소요 시간으로 GPX 트랙에 시각을 추가하세요. 예상 종료 시간을 확인하고 시간 정보가 있는 GPX 사본을 기기에 다운로드합니다.",
+      },
+      ms: {
+        name: "Penjana Cap Masa GPX",
+        description:
+          "Tambahkan cap masa pada trek GPX daripada masa mula UTC dan kelajuan purata atau tempoh. Pratonton anggaran tamat dan muat turun salinan GPX bermasa secara setempat.",
+      },
+      nl: {
+        name: "GPX-tijdstempels maken",
+        description:
+          "Voeg tijdstempels toe aan een GPX-track vanaf een UTC-starttijd en gemiddelde snelheid of duur. Bekijk de geschatte eindtijd en download lokaal een getimede GPX-kopie.",
+      },
+      no: {
+        name: "Lag tidsstempler for GPX",
+        description:
+          "Legg til tidsstempler i et GPX-spor fra starttid i UTC og gjennomsnittsfart eller varighet. Se anslått sluttid og last ned en tidsatt GPX-kopi lokalt.",
+      },
+      pl: {
+        name: "Generator znaczników czasu GPX",
+        description:
+          "Dodaj znaczniki czasu do śladu GPX na podstawie startu UTC i średniej prędkości lub czasu trwania. Sprawdź szacowany koniec i pobierz lokalnie kopię GPX z czasem.",
+      },
+      pt: {
+        name: "Gerador de horários GPX",
+        description:
+          "Adicione horários a uma trilha GPX a partir de um início em UTC e velocidade média ou duração. Veja a chegada estimada e baixe uma cópia com horários localmente.",
+      },
+      ru: {
+        name: "Генератор времени GPX",
+        description:
+          "Добавьте временные метки в трек GPX по времени начала UTC и средней скорости или длительности. Проверьте расчётный финиш и скачайте копию GPX со временем локально.",
+      },
+      sv: {
+        name: "Skapa tidsstämplar för GPX",
+        description:
+          "Lägg till tidsstämplar i ett GPX-spår från starttid i UTC och medelhastighet eller varaktighet. Förhandsgranska uppskattat slut och ladda ner en tidsatt GPX-kopia lokalt.",
+      },
+      th: {
+        name: "เครื่องสร้างเวลาสำหรับ GPX",
+        description:
+          "เพิ่มเวลาให้แทร็ก GPX จากเวลาเริ่ม UTC และความเร็วเฉลี่ยหรือระยะเวลา ดูเวลาสิ้นสุดโดยประมาณและดาวน์โหลดสำเนา GPX ที่มีเวลาลงอุปกรณ์",
+      },
+      tr: {
+        name: "GPX Zaman Damgası Oluşturucu",
+        description:
+          "UTC başlangıç zamanı ve ortalama hız veya süreden GPX izine zaman damgaları ekleyin. Tahmini bitişi görün ve zamanlı bir GPX kopyasını yerel olarak indirin.",
+      },
+      vi: {
+        name: "Công cụ tạo dấu thời gian GPX",
+        description:
+          "Thêm dấu thời gian vào vệt đường GPX từ giờ bắt đầu UTC và tốc độ trung bình hoặc thời lượng. Xem trước giờ kết thúc ước tính và tải bản GPX có thời gian về máy.",
+      },
+      "zh-CN": {
+        name: "GPX 时间戳生成器",
+        description:
+          "根据 UTC 开始时间和平均速度或时长为 GPX 轨迹添加时间戳。预览预计结束时间，并在本地下载带时间的 GPX 副本。",
+      },
+      "zh-TW": {
+        name: "GPX 時間戳記產生器",
+        description:
+          "根據 UTC 開始時間和平均速度或時長為 GPX 軌跡新增時間戳記。預覽預計結束時間，並在本機下載附時間的 GPX 副本。",
+      },
+    },
+    relatedGroups: ["gpx-track-editing"],
+    relatedTools: [
+      "gpx-time-shifter",
+      "gpx-viewer",
+      "gpx-track-trimmer",
+      "gpx-to-csv-converter",
+    ],
+  },
+  {
     slug: "gpx-to-csv-converter",
     category: "geo",
     secondaryCategories: ["spreadsheet"],
@@ -285157,6 +285296,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["gpx-track-editing"],
     relatedTools: ["gpx-viewer", "gpx-to-csv-converter", "gpx-track-trimmer"],
+  },
+  "gpx-timestamp-generator": {
+    slug: "gpx-timestamp-generator",
+    category: "geo",
+    secondaryCategories: ["time"],
+    icon: "calendar-clock",
+    tags: [
+      "add timestamps to GPX",
+      "GPX timestamp generator",
+      "GPS track",
+      "GPX time",
+      "track replay",
+      "average speed",
+      "track duration",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد الطوابع الزمنية لـ GPX",
+        description:
+          "أضف طوابع زمنية إلى مسار GPX من وقت بدء بتوقيت UTC وسرعة متوسطة أو مدة. عاين وقت الانتهاء المقدّر ونزّل نسخة محليًا.",
+      },
+      de: {
+        name: "GPX-Zeitstempel erzeugen",
+        description:
+          "Füge einem GPX-Track Zeitstempel aus einer UTC-Startzeit und Durchschnittsgeschwindigkeit oder Dauer hinzu. Prüfe die geschätzte Ankunft und lade lokal eine GPX-Kopie mit Zeiten herunter.",
+      },
+      en: {
+        name: "GPX Timestamp Generator",
+        description:
+          "Add timestamps to a GPX track from a UTC start time and average speed or duration. Preview the estimated finish and download a timed GPX copy locally.",
+      },
+      es: {
+        name: "Generador de marcas de tiempo GPX",
+        description:
+          "Añade marcas de tiempo a un trayecto GPX a partir de una hora de inicio UTC y una velocidad media o duración. Consulta la llegada estimada y descarga una copia local.",
+      },
+      fr: {
+        name: "Générateur d’horodatages GPX",
+        description:
+          "Ajoutez des horodatages à une trace GPX à partir d’un départ UTC et d’une vitesse moyenne ou durée. Prévisualisez l’arrivée estimée et téléchargez une copie horodatée localement.",
+      },
+      he: {
+        name: "מחולל חותמות זמן ל-GPX",
+        description:
+          "הוספת חותמות זמן למסלול GPX לפי שעת התחלה ב-UTC ומהירות ממוצעת או משך. הציגו את זמן הסיום המשוער והורידו עותק מתוזמן מקומית.",
+      },
+      hi: {
+        name: "GPX टाइमस्टैम्प जनरेटर",
+        description:
+          "UTC प्रारंभ समय और औसत गति या अवधि से GPX ट्रैक में टाइमस्टैम्प जोड़ें। अनुमानित समाप्ति देखें और समय वाली GPX कॉपी स्थानीय रूप से डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Cap Waktu GPX",
+        description:
+          "Tambahkan cap waktu ke jejak GPX dari waktu mulai UTC dan kecepatan rata-rata atau durasi. Pratinjau perkiraan selesai dan unduh salinan GPX bertanda waktu secara lokal.",
+      },
+      it: {
+        name: "Generatore di orari GPX",
+        description:
+          "Aggiungi orari a una traccia GPX da un inizio UTC e una velocità media o durata. Controlla l’arrivo stimato e scarica una copia con orari in locale.",
+      },
+      ja: {
+        name: "GPXタイムスタンプ生成ツール",
+        description:
+          "UTCの開始時刻と平均速度または所要時間からGPXトラックに時刻を追加。推定終了時刻を確認し、時刻付きGPXを端末にダウンロードできます。",
+      },
+      ko: {
+        name: "GPX 타임스탬프 생성기",
+        description:
+          "UTC 시작 시간과 평균 속도 또는 소요 시간으로 GPX 트랙에 시각을 추가하세요. 예상 종료 시간을 확인하고 시간 정보가 있는 GPX 사본을 기기에 다운로드합니다.",
+      },
+      ms: {
+        name: "Penjana Cap Masa GPX",
+        description:
+          "Tambahkan cap masa pada trek GPX daripada masa mula UTC dan kelajuan purata atau tempoh. Pratonton anggaran tamat dan muat turun salinan GPX bermasa secara setempat.",
+      },
+      nl: {
+        name: "GPX-tijdstempels maken",
+        description:
+          "Voeg tijdstempels toe aan een GPX-track vanaf een UTC-starttijd en gemiddelde snelheid of duur. Bekijk de geschatte eindtijd en download lokaal een getimede GPX-kopie.",
+      },
+      no: {
+        name: "Lag tidsstempler for GPX",
+        description:
+          "Legg til tidsstempler i et GPX-spor fra starttid i UTC og gjennomsnittsfart eller varighet. Se anslått sluttid og last ned en tidsatt GPX-kopi lokalt.",
+      },
+      pl: {
+        name: "Generator znaczników czasu GPX",
+        description:
+          "Dodaj znaczniki czasu do śladu GPX na podstawie startu UTC i średniej prędkości lub czasu trwania. Sprawdź szacowany koniec i pobierz lokalnie kopię GPX z czasem.",
+      },
+      pt: {
+        name: "Gerador de horários GPX",
+        description:
+          "Adicione horários a uma trilha GPX a partir de um início em UTC e velocidade média ou duração. Veja a chegada estimada e baixe uma cópia com horários localmente.",
+      },
+      ru: {
+        name: "Генератор времени GPX",
+        description:
+          "Добавьте временные метки в трек GPX по времени начала UTC и средней скорости или длительности. Проверьте расчётный финиш и скачайте копию GPX со временем локально.",
+      },
+      sv: {
+        name: "Skapa tidsstämplar för GPX",
+        description:
+          "Lägg till tidsstämplar i ett GPX-spår från starttid i UTC och medelhastighet eller varaktighet. Förhandsgranska uppskattat slut och ladda ner en tidsatt GPX-kopia lokalt.",
+      },
+      th: {
+        name: "เครื่องสร้างเวลาสำหรับ GPX",
+        description:
+          "เพิ่มเวลาให้แทร็ก GPX จากเวลาเริ่ม UTC และความเร็วเฉลี่ยหรือระยะเวลา ดูเวลาสิ้นสุดโดยประมาณและดาวน์โหลดสำเนา GPX ที่มีเวลาลงอุปกรณ์",
+      },
+      tr: {
+        name: "GPX Zaman Damgası Oluşturucu",
+        description:
+          "UTC başlangıç zamanı ve ortalama hız veya süreden GPX izine zaman damgaları ekleyin. Tahmini bitişi görün ve zamanlı bir GPX kopyasını yerel olarak indirin.",
+      },
+      vi: {
+        name: "Công cụ tạo dấu thời gian GPX",
+        description:
+          "Thêm dấu thời gian vào vệt đường GPX từ giờ bắt đầu UTC và tốc độ trung bình hoặc thời lượng. Xem trước giờ kết thúc ước tính và tải bản GPX có thời gian về máy.",
+      },
+      "zh-CN": {
+        name: "GPX 时间戳生成器",
+        description:
+          "根据 UTC 开始时间和平均速度或时长为 GPX 轨迹添加时间戳。预览预计结束时间，并在本地下载带时间的 GPX 副本。",
+      },
+      "zh-TW": {
+        name: "GPX 時間戳記產生器",
+        description:
+          "根據 UTC 開始時間和平均速度或時長為 GPX 軌跡新增時間戳記。預覽預計結束時間，並在本機下載附時間的 GPX 副本。",
+      },
+    },
+    relatedGroups: ["gpx-track-editing"],
+    relatedTools: [
+      "gpx-time-shifter",
+      "gpx-viewer",
+      "gpx-track-trimmer",
+      "gpx-to-csv-converter",
+    ],
   },
   "gpx-to-csv-converter": {
     slug: "gpx-to-csv-converter",

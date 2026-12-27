@@ -2839,6 +2839,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "GPX टाइमस्टैम्प जनरेटर",
+    slug: "gpx-timestamp-generator",
+  },
+  {
+    category: "geo",
     name: "GPX से CSV कन्वर्टर",
     slug: "gpx-to-csv-converter",
   },
