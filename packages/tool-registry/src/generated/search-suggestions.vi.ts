@@ -4848,6 +4848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pizza-dough-calculator",
   },
   {
+    category: "math",
+    name: "Tính số bánh pizza cần đặt",
+    slug: "pizza-party-calculator",
+  },
+  {
     category: "document",
     name: "Tạo thẻ tên bàn tiệc để in",
     slug: "place-card-maker",

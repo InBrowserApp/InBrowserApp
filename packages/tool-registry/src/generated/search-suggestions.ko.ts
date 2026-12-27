@@ -4848,6 +4848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pizza-dough-calculator",
   },
   {
+    category: "math",
+    name: "피자 주문 수량 계산기",
+    slug: "pizza-party-calculator",
+  },
+  {
     category: "document",
     name: "인쇄용 네임카드 만들기",
     slug: "place-card-maker",

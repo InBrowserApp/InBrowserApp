@@ -89150,6 +89150,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "pizza-party-calculator",
+    language: "ar",
+  },
+  {
+    slug: "pizza-party-calculator",
+    language: "de",
+  },
+  {
+    slug: "pizza-party-calculator",
+    language: "en",
+  },
+  {
+    slug: "pizza-party-calculator",
+    language: "es",
+  },
+  {
+    slug: "pizza-party-calculator",
+    language: "fr",
+  },
+  {
+    slug: "pizza-party-calculator",
+    language: "he",
+  },
+  {
+    slug: "pizza-party-calculator",
+    language: "hi",
+  },
+  {
+    slug: "pizza-party-calculator",
+    language: "id",
+  },
+  {
+    slug: "pizza-party-calculator",
+    language: "it",
+  },
+  {
+    slug: "pizza-party-calculator",
+    language: "ja",
+  },
+  {
+    slug: "pizza-party-calculator",
+    language: "ko",
+  },
+  {
+    slug: "pizza-party-calculator",
+    language: "ms",
+  },
+  {
+    slug: "pizza-party-calculator",
+    language: "nl",
+  },
+  {
+    slug: "pizza-party-calculator",
+    language: "no",
+  },
+  {
+    slug: "pizza-party-calculator",
+    language: "pl",
+  },
+  {
+    slug: "pizza-party-calculator",
+    language: "pt",
+  },
+  {
+    slug: "pizza-party-calculator",
+    language: "ru",
+  },
+  {
+    slug: "pizza-party-calculator",
+    language: "sv",
+  },
+  {
+    slug: "pizza-party-calculator",
+    language: "th",
+  },
+  {
+    slug: "pizza-party-calculator",
+    language: "tr",
+  },
+  {
+    slug: "pizza-party-calculator",
+    language: "vi",
+  },
+  {
+    slug: "pizza-party-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "pizza-party-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "place-card-maker",
     language: "ar",
   },

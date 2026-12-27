@@ -4848,6 +4848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pizza-dough-calculator",
   },
   {
+    category: "math",
+    name: "حاسبة كمية البيتزا للحفلات",
+    slug: "pizza-party-calculator",
+  },
+  {
     category: "document",
     name: "صانع بطاقات أماكن الجلوس للطباعة",
     slug: "place-card-maker",
