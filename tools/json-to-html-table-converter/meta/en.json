@@ -1,0 +1,4 @@
+{
+  "name": "JSON to HTML Table Converter",
+  "description": "Turn a JSON array into an HTML table. Expand nested fields, preview rows, copy the table code or download an HTML file. Your data stays in your browser."
+}

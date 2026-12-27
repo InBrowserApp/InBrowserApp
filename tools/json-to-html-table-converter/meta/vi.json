@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển JSON sang bảng HTML",
+  "description": "Chuyển mảng JSON thành bảng HTML. Mở rộng trường lồng nhau, xem trước các hàng, sao chép mã bảng hoặc tải tệp HTML. Dữ liệu được giữ trong trình duyệt."
+}

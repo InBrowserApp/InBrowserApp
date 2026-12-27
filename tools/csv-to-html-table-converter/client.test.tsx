@@ -6,7 +6,8 @@ import {
   waitFor,
 } from "@testing-library/react"
 import { afterEach, test, expect, vi } from "vitest"
-import { defaults, documentHtml, format, limit, parse } from "./core/htable"
+import { defaults, documentHtml, format } from "./core/htable"
+import { limit, parse } from "@workspace/record-csv/grid"
 import Converter from "./client"
 import m from "./messages/en.json"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"

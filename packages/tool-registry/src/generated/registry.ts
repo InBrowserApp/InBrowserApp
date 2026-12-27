@@ -96792,6 +96792,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "json-to-html-table-converter",
+    category: "json",
+    secondaryCategories: ["web"],
+    icon: "table-2",
+    tags: [
+      "JSON to HTML",
+      "JSON array to table",
+      "HTML table generator",
+      "nested JSON",
+      "API response",
+      "JSON table viewer",
+    ],
+    locales: {
+      ar: {
+        name: "محول JSON إلى جدول HTML",
+        description:
+          "حوّل مصفوفة JSON إلى جدول HTML. وسّع الحقول المتداخلة وعاين الصفوف وانسخ رمز الجدول أو نزّل ملف HTML. تبقى بياناتك في متصفحك.",
+      },
+      de: {
+        name: "JSON in HTML-Tabelle umwandeln",
+        description:
+          "Wandeln Sie ein JSON-Array im Browser in eine HTML-Tabelle um. Prüfen Sie die Vorschau, kopieren Sie den Code oder laden Sie die HTML-Datei herunter.",
+      },
+      en: {
+        name: "JSON to HTML Table Converter",
+        description:
+          "Turn a JSON array into an HTML table. Expand nested fields, preview rows, copy the table code or download an HTML file. Your data stays in your browser.",
+      },
+      es: {
+        name: "Convertidor de JSON a tabla HTML",
+        description:
+          "Convierte un array JSON en una tabla HTML en tu navegador. Expande campos anidados, revisa la vista previa y copia el código o descarga el archivo HTML.",
+      },
+      fr: {
+        name: "Convertisseur JSON en tableau HTML",
+        description:
+          "Transformez un tableau JSON en tableau HTML dans votre navigateur. Vérifiez l’aperçu, copiez le code ou téléchargez le fichier HTML.",
+      },
+      he: {
+        name: "ממיר JSON לטבלת HTML",
+        description:
+          "המירו מערך JSON לטבלת HTML. הרחיבו שדות מקוננים, צפו בשורות, העתיקו את קוד הטבלה או הורידו קובץ HTML. הנתונים נשארים בדפדפן שלכם.",
+      },
+      hi: {
+        name: "JSON से HTML टेबल कन्वर्टर",
+        description:
+          "JSON ऐरे को HTML टेबल में बदलें। नेस्टेड फ़ील्ड खोलें, पंक्तियों का प्रीव्यू देखें, टेबल कोड कॉपी करें या HTML फ़ाइल डाउनलोड करें। आपका डेटा आपके ब्राउज़र में रहता है।",
+      },
+      id: {
+        name: "Konverter JSON ke Tabel HTML",
+        description:
+          "Ubah array JSON menjadi tabel HTML. Uraikan bidang bersarang, pratinjau baris, salin kode tabel, atau unduh file HTML. Data tetap berada di browser.",
+      },
+      it: {
+        name: "Convertitore da JSON a tabella HTML",
+        description:
+          "Converti un array JSON in una tabella HTML. Espandi i campi annidati, visualizza le righe, copia il codice o scarica un file HTML. I dati restano nel browser.",
+      },
+      ja: {
+        name: "JSON から HTML テーブルへの変換",
+        description:
+          "JSON の配列を HTML テーブルに変換します。ネストされたフィールドの展開、行のプレビュー、表のコードのコピー、HTML ファイルのダウンロードができます。データはブラウザー内にとどまります。",
+      },
+      ko: {
+        name: "JSON을 HTML 표로 변환",
+        description:
+          "JSON 배열을 HTML 표로 변환합니다. 중첩 필드를 펼치고 행을 미리 보며 표 코드를 복사하거나 HTML 파일을 다운로드하세요. 데이터는 브라우저에 남습니다.",
+      },
+      ms: {
+        name: "Penukar JSON kepada Jadual HTML",
+        description:
+          "Tukar tatasusunan JSON kepada jadual HTML. Pecahkan medan bersarang, pratonton baris, salin kod jadual atau muat turun fail HTML. Data kekal dalam pelayar anda.",
+      },
+      nl: {
+        name: "JSON naar HTML-tabel omzetten",
+        description:
+          "Zet een JSON-array in je browser om in een HTML-tabel. Vouw geneste velden uit, bekijk het voorbeeld en kopieer de code of download het HTML-bestand.",
+      },
+      no: {
+        name: "Konverter JSON til HTML-tabell",
+        description:
+          "Gjør en JSON-array om til en HTML-tabell. Utvid nestede felt, forhåndsvis rader, kopier koden eller last ned en HTML-fil. Dataene blir i nettleseren.",
+      },
+      pl: {
+        name: "Konwerter JSON na tabelę HTML",
+        description:
+          "Zamień tablicę JSON na tabelę HTML. Rozwiń zagnieżdżone pola, sprawdź podgląd wierszy, skopiuj kod tabeli lub pobierz plik HTML. Dane pozostają w przeglądarce.",
+      },
+      pt: {
+        name: "Conversor de JSON para tabela HTML",
+        description:
+          "Transforme um array JSON em uma tabela HTML. Expanda campos aninhados, veja as linhas, copie o código ou baixe um arquivo HTML. Seus dados permanecem no navegador.",
+      },
+      ru: {
+        name: "Конвертер JSON в таблицу HTML",
+        description:
+          "Преобразуйте массив JSON в таблицу HTML. Разверните вложенные поля, просмотрите строки, скопируйте код таблицы или скачайте файл HTML. Данные остаются в браузере.",
+      },
+      sv: {
+        name: "Konvertera JSON till HTML-tabell",
+        description:
+          "Omvandla en JSON-array till en HTML-tabell i webbläsaren. Visa kapslade fält i egna kolumner, kopiera koden eller ladda ner en HTML-fil.",
+      },
+      th: {
+        name: "ตัวแปลง JSON เป็นตาราง HTML",
+        description:
+          "แปลงอาร์เรย์ JSON เป็นตาราง HTML แยกฟิลด์ที่ซ้อนกัน ดูตัวอย่างแถว คัดลอกโค้ดตาราง หรือดาวน์โหลดไฟล์ HTML ข้อมูลจะอยู่ในเบราว์เซอร์ของคุณ",
+      },
+      tr: {
+        name: "JSON’dan HTML Tablosuna Dönüştürücü",
+        description:
+          "JSON dizisini tarayıcınızda HTML tablosuna dönüştürün. İç içe alanları genişletin, tabloyu önizleyin, kodu kopyalayın veya HTML dosyasını indirin.",
+      },
+      vi: {
+        name: "Chuyển JSON sang bảng HTML",
+        description:
+          "Chuyển mảng JSON thành bảng HTML. Mở rộng trường lồng nhau, xem trước các hàng, sao chép mã bảng hoặc tải tệp HTML. Dữ liệu được giữ trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "JSON 转 HTML 表格",
+        description:
+          "将 JSON 数组转换为 HTML 表格。展开嵌套字段、预览数据、复制表格代码或下载 HTML 文件。数据始终留在浏览器中。",
+      },
+      "zh-TW": {
+        name: "JSON 轉 HTML 表格",
+        description:
+          "將 JSON 陣列轉換為 HTML 表格。展開巢狀欄位、預覽資料列、複製表格程式碼或下載 HTML 檔案。資料會留在瀏覽器中。",
+      },
+    },
+    relatedTools: [
+      "json-formatter",
+      "json-to-markdown-table-converter",
+      "csv-to-html-table-converter",
+      "html-viewer",
+    ],
+  },
+  {
     slug: "json-to-java",
     category: "json",
     icon: "braces",
@@ -301281,6 +301418,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "json-to-typescript-zod",
       "json-schema-generator",
       "json-formatter",
+    ],
+  },
+  "json-to-html-table-converter": {
+    slug: "json-to-html-table-converter",
+    category: "json",
+    secondaryCategories: ["web"],
+    icon: "table-2",
+    tags: [
+      "JSON to HTML",
+      "JSON array to table",
+      "HTML table generator",
+      "nested JSON",
+      "API response",
+      "JSON table viewer",
+    ],
+    locales: {
+      ar: {
+        name: "محول JSON إلى جدول HTML",
+        description:
+          "حوّل مصفوفة JSON إلى جدول HTML. وسّع الحقول المتداخلة وعاين الصفوف وانسخ رمز الجدول أو نزّل ملف HTML. تبقى بياناتك في متصفحك.",
+      },
+      de: {
+        name: "JSON in HTML-Tabelle umwandeln",
+        description:
+          "Wandeln Sie ein JSON-Array im Browser in eine HTML-Tabelle um. Prüfen Sie die Vorschau, kopieren Sie den Code oder laden Sie die HTML-Datei herunter.",
+      },
+      en: {
+        name: "JSON to HTML Table Converter",
+        description:
+          "Turn a JSON array into an HTML table. Expand nested fields, preview rows, copy the table code or download an HTML file. Your data stays in your browser.",
+      },
+      es: {
+        name: "Convertidor de JSON a tabla HTML",
+        description:
+          "Convierte un array JSON en una tabla HTML en tu navegador. Expande campos anidados, revisa la vista previa y copia el código o descarga el archivo HTML.",
+      },
+      fr: {
+        name: "Convertisseur JSON en tableau HTML",
+        description:
+          "Transformez un tableau JSON en tableau HTML dans votre navigateur. Vérifiez l’aperçu, copiez le code ou téléchargez le fichier HTML.",
+      },
+      he: {
+        name: "ממיר JSON לטבלת HTML",
+        description:
+          "המירו מערך JSON לטבלת HTML. הרחיבו שדות מקוננים, צפו בשורות, העתיקו את קוד הטבלה או הורידו קובץ HTML. הנתונים נשארים בדפדפן שלכם.",
+      },
+      hi: {
+        name: "JSON से HTML टेबल कन्वर्टर",
+        description:
+          "JSON ऐरे को HTML टेबल में बदलें। नेस्टेड फ़ील्ड खोलें, पंक्तियों का प्रीव्यू देखें, टेबल कोड कॉपी करें या HTML फ़ाइल डाउनलोड करें। आपका डेटा आपके ब्राउज़र में रहता है।",
+      },
+      id: {
+        name: "Konverter JSON ke Tabel HTML",
+        description:
+          "Ubah array JSON menjadi tabel HTML. Uraikan bidang bersarang, pratinjau baris, salin kode tabel, atau unduh file HTML. Data tetap berada di browser.",
+      },
+      it: {
+        name: "Convertitore da JSON a tabella HTML",
+        description:
+          "Converti un array JSON in una tabella HTML. Espandi i campi annidati, visualizza le righe, copia il codice o scarica un file HTML. I dati restano nel browser.",
+      },
+      ja: {
+        name: "JSON から HTML テーブルへの変換",
+        description:
+          "JSON の配列を HTML テーブルに変換します。ネストされたフィールドの展開、行のプレビュー、表のコードのコピー、HTML ファイルのダウンロードができます。データはブラウザー内にとどまります。",
+      },
+      ko: {
+        name: "JSON을 HTML 표로 변환",
+        description:
+          "JSON 배열을 HTML 표로 변환합니다. 중첩 필드를 펼치고 행을 미리 보며 표 코드를 복사하거나 HTML 파일을 다운로드하세요. 데이터는 브라우저에 남습니다.",
+      },
+      ms: {
+        name: "Penukar JSON kepada Jadual HTML",
+        description:
+          "Tukar tatasusunan JSON kepada jadual HTML. Pecahkan medan bersarang, pratonton baris, salin kod jadual atau muat turun fail HTML. Data kekal dalam pelayar anda.",
+      },
+      nl: {
+        name: "JSON naar HTML-tabel omzetten",
+        description:
+          "Zet een JSON-array in je browser om in een HTML-tabel. Vouw geneste velden uit, bekijk het voorbeeld en kopieer de code of download het HTML-bestand.",
+      },
+      no: {
+        name: "Konverter JSON til HTML-tabell",
+        description:
+          "Gjør en JSON-array om til en HTML-tabell. Utvid nestede felt, forhåndsvis rader, kopier koden eller last ned en HTML-fil. Dataene blir i nettleseren.",
+      },
+      pl: {
+        name: "Konwerter JSON na tabelę HTML",
+        description:
+          "Zamień tablicę JSON na tabelę HTML. Rozwiń zagnieżdżone pola, sprawdź podgląd wierszy, skopiuj kod tabeli lub pobierz plik HTML. Dane pozostają w przeglądarce.",
+      },
+      pt: {
+        name: "Conversor de JSON para tabela HTML",
+        description:
+          "Transforme um array JSON em uma tabela HTML. Expanda campos aninhados, veja as linhas, copie o código ou baixe um arquivo HTML. Seus dados permanecem no navegador.",
+      },
+      ru: {
+        name: "Конвертер JSON в таблицу HTML",
+        description:
+          "Преобразуйте массив JSON в таблицу HTML. Разверните вложенные поля, просмотрите строки, скопируйте код таблицы или скачайте файл HTML. Данные остаются в браузере.",
+      },
+      sv: {
+        name: "Konvertera JSON till HTML-tabell",
+        description:
+          "Omvandla en JSON-array till en HTML-tabell i webbläsaren. Visa kapslade fält i egna kolumner, kopiera koden eller ladda ner en HTML-fil.",
+      },
+      th: {
+        name: "ตัวแปลง JSON เป็นตาราง HTML",
+        description:
+          "แปลงอาร์เรย์ JSON เป็นตาราง HTML แยกฟิลด์ที่ซ้อนกัน ดูตัวอย่างแถว คัดลอกโค้ดตาราง หรือดาวน์โหลดไฟล์ HTML ข้อมูลจะอยู่ในเบราว์เซอร์ของคุณ",
+      },
+      tr: {
+        name: "JSON’dan HTML Tablosuna Dönüştürücü",
+        description:
+          "JSON dizisini tarayıcınızda HTML tablosuna dönüştürün. İç içe alanları genişletin, tabloyu önizleyin, kodu kopyalayın veya HTML dosyasını indirin.",
+      },
+      vi: {
+        name: "Chuyển JSON sang bảng HTML",
+        description:
+          "Chuyển mảng JSON thành bảng HTML. Mở rộng trường lồng nhau, xem trước các hàng, sao chép mã bảng hoặc tải tệp HTML. Dữ liệu được giữ trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "JSON 转 HTML 表格",
+        description:
+          "将 JSON 数组转换为 HTML 表格。展开嵌套字段、预览数据、复制表格代码或下载 HTML 文件。数据始终留在浏览器中。",
+      },
+      "zh-TW": {
+        name: "JSON 轉 HTML 表格",
+        description:
+          "將 JSON 陣列轉換為 HTML 表格。展開巢狀欄位、預覽資料列、複製表格程式碼或下載 HTML 檔案。資料會留在瀏覽器中。",
+      },
+    },
+    relatedTools: [
+      "json-formatter",
+      "json-to-markdown-table-converter",
+      "csv-to-html-table-converter",
+      "html-viewer",
     ],
   },
   "json-to-java": {

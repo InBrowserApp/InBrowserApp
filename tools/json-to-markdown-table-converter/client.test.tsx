@@ -2,7 +2,8 @@ import { cleanup, fireEvent, render, screen } from "@testing-library/react"
 import { afterEach, expect, test, vi } from "vitest"
 import { marked } from "marked"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
-import { convert, limit } from "./core/convert"
+import { markdown } from "./core/markdown"
+import { parseRecords, limit } from "./core/convert"
 import Tool from "./client"
 import m from "./messages/en.json"
 vi.mock("@workspace/ui/lib/download-blob", () => ({ downloadBlob: vi.fn() }))
@@ -10,20 +11,21 @@ afterEach(cleanup)
 test("aligns sparse fields and preserves JSON tokens, null and large numbers", () => {
   const source =
     '[{"id":90071992547409931234,"a.b":0,"a":{"b":2.40},"x":null},{"x":false,"__proto__":["y"]}]'
-  const result = convert(source, true)!
+  const result = parseRecords(source, true)!
   expect(result.header).toEqual(["id", "a\\.b", "a.b", "x", "__proto__"])
   expect(result.rows).toEqual([
     ["90071992547409931234", "0", "2.40", "null", ""],
     ["", "", "", "false", '["y"]'],
   ])
-  expect(convert(source, false)?.rows?.[0]?.[2]).toBe('{"b":2.40}')
+  expect(parseRecords(source, false)?.rows?.[0]?.[2]).toBe('{"b":2.40}')
 })
 test("renders literal punctuation and line breaks without injecting HTML", () => {
   const text = '<img src="x"> **strong** &lt; [label](url) `code` A|B \\|'
-  const md = convert(
+  const data = parseRecords(
     JSON.stringify([{ "a|b": text, c: "first\r\nsecond" }]),
     true
-  )!.markdown!
+  )!
+  const md = markdown(data.header!, data.rows!)
   const page = new DOMParser().parseFromString(
     marked.parse(md, { async: false }),
     "text/html"
@@ -36,14 +38,16 @@ test("renders literal punctuation and line breaks without injecting HTML", () =>
 })
 test("bounds input bytes, columns and the expanded grid", () => {
   for (const input of ["[]", "[1]", "{}", "[{},null]"])
-    expect(convert(input, true)?.error).toBe("invalidRecords")
-  expect(convert("[{}]", true)?.error).toBe("noColumns")
-  expect(convert("é".repeat(limit / 2 + 1), true)?.error).toBe("large")
+    expect(parseRecords(input, true)?.error).toBe("invalidRecords")
+  expect(parseRecords("[{}]", true)?.error).toBe("noColumns")
+  expect(parseRecords("é".repeat(limit / 2 + 1), true)?.error).toBe("large")
   const many = Array.from({ length: 51 }, (_, i) => ({ [i]: 1 }))
   expect(
-    convert(JSON.stringify([Object.assign({}, ...many)]), true)?.error
+    parseRecords(JSON.stringify([Object.assign({}, ...many)]), true)?.error
   ).toBe("large")
-  expect(convert(JSON.stringify(many.slice(0, 45)), true)?.error).toBe("large")
+  expect(parseRecords(JSON.stringify(many.slice(0, 45)), true)?.error).toBe(
+    "large"
+  )
 })
 const click = (name: string) =>
   fireEvent.click(screen.getByRole("button", { name }))
@@ -88,7 +92,8 @@ test("does not leave stale exports on file errors or replace pasted data with a 
 test("renders URLs literally even inside compact JSON", () => {
   const url = "https://www.example.org/a_b?a=1&b=2"
   const nested = { site: "www.example.org/a_b?a=1&b=2" }
-  const md = convert(JSON.stringify([{ url, nested }]), false)!.markdown!
+  const data = parseRecords(JSON.stringify([{ url, nested }]), false)!
+  const md = markdown(data.header!, data.rows!)
   const page = new DOMParser().parseFromString(
     marked.parse(md, { async: false }),
     "text/html"
@@ -98,7 +103,8 @@ test("renders URLs literally even inside compact JSON", () => {
   ).toEqual([url, JSON.stringify(nested)])
 })
 test("keeps boundary spaces in cell text", () => {
-  const md = convert('[{"key":"  A  "}]', true)!.markdown!
+  const data = parseRecords('[{"key":"  A  "}]', true)!
+  const md = markdown(data.header!, data.rows!)
   const page = new DOMParser().parseFromString(
     marked.parse(md, { async: false }),
     "text/html"

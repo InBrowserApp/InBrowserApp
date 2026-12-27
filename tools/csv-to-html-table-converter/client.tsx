@@ -9,16 +9,8 @@ import { Input } from "@workspace/ui/components/ui/input"
 import { Textarea } from "@workspace/ui/components/ui/textarea"
 import { Download, Eraser, Sparkles } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
-import {
-  defaults,
-  documentHtml,
-  format,
-  limit,
-  overLimit,
-  previewRows,
-  parse,
-  separators,
-} from "./core/htable"
+import { defaults, documentHtml, format, previewRows } from "./core/htable"
+import { limit, overLimit, parse, separators } from "@workspace/record-csv/grid"
 import { Preview } from "./preview"
 import type Messages from "./messages/en.json"
 

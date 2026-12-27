@@ -1,0 +1,4 @@
+{
+  "name": "Convertidor de JSON a tabla HTML",
+  "description": "Convierte un array JSON en una tabla HTML en tu navegador. Expande campos anidados, revisa la vista previa y copia el código o descarga el archivo HTML."
+}

@@ -727,6 +727,7 @@
     "@tool/json-to-dart": "workspace:*",
     "@tool/json-to-excel-converter": "workspace:*",
     "@tool/json-to-go-struct": "workspace:*",
+    "@tool/json-to-html-table-converter": "workspace:*",
     "@tool/json-to-java": "workspace:*",
     "@tool/json-to-kotlin": "workspace:*",
     "@tool/json-to-markdown-table-converter": "workspace:*",

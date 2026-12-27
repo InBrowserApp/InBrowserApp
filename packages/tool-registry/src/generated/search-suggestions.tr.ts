@@ -3604,6 +3604,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSON’dan HTML Tablosuna Dönüştürücü",
+    slug: "json-to-html-table-converter",
+  },
+  {
+    category: "json",
     name: "JSON’dan Java POJO’ya Dönüştürücü",
     slug: "json-to-java",
   },

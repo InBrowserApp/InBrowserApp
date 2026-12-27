@@ -925,6 +925,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "json-to-dart": () => import("@tool/json-to-dart/page"),
   "json-to-excel-converter": () => import("@tool/json-to-excel-converter/page"),
   "json-to-go-struct": () => import("@tool/json-to-go-struct/page"),
+  "json-to-html-table-converter": () =>
+    import("@tool/json-to-html-table-converter/page"),
   "json-to-java": () => import("@tool/json-to-java/page"),
   "json-to-kotlin": () => import("@tool/json-to-kotlin/page"),
   "json-to-markdown-table-converter": () =>

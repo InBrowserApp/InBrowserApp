@@ -1,5 +1,3 @@
-export { limit, overLimit, parse, separators } from "@workspace/record-csv/grid"
-
 export const previewRows = 10
 export const defaults = { caption: "", columnHeaders: true, rowHeaders: false }
 export type Options = typeof defaults
@@ -53,6 +51,7 @@ export function documentHtml(table: string, caption: string, lang: string) {
     '<meta charset="utf-8">',
     '<meta name="viewport" content="width=device-width, initial-scale=1">',
     "<title>" + escape(caption || "CSV") + "</title>",
+    "<style>table{border-collapse:collapse}th,td{padding:.4em .65em;border:1px solid #aaa;white-space:pre-wrap;overflow-wrap:anywhere;unicode-bidi:plaintext;text-align:start}</style>",
     "</head>",
     "<body>",
     table,

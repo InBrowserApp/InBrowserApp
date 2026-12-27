@@ -3604,6 +3604,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "ตัวแปลง JSON เป็นตาราง HTML",
+    slug: "json-to-html-table-converter",
+  },
+  {
+    category: "json",
     name: "แปลง JSON เป็น Java POJO",
     slug: "json-to-java",
   },
