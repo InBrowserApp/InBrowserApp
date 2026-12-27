@@ -1,0 +1,4 @@
+{
+  "name": "Stickprovsräknare för A/B-tester",
+  "description": "Planera ett A/B-test för två konverteringsgrader. Uppskatta besökare per variant, total stickprovsstorlek och antal dagar med vald statistisk styrka och signifikansnivå."
+}

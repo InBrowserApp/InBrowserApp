@@ -64,6 +64,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "A/Bテストのサンプルサイズ計算",
+    slug: "ab-test-sample-size-calculator",
+  },
+  {
+    category: "math",
     name: "A/Bテスト有意差計算",
     slug: "ab-test-significance-calculator",
   },

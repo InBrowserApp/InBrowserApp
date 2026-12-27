@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Ukuran Sampel Uji A/B",
+  "description": "Rencanakan uji A/B untuk dua tingkat konversi. Perkirakan pengunjung per varian, ukuran sampel total, dan jumlah hari berdasarkan kuasa uji dan tingkat signifikansi yang dipilih."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Steekproefcalculator voor A/B-tests",
+  "description": "Plan een A/B-test voor twee conversiepercentages. Schat bezoekers per variant, de totale steekproef en het aantal dagen bij het gekozen onderscheidingsvermogen en significantieniveau."
+}

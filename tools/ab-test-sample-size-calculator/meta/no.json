@@ -1,0 +1,4 @@
+{
+  "name": "Utvalgsstørrelseskalkulator for A/B-tester",
+  "description": "Planlegg en A/B-test for to konverteringsrater. Beregn antall besøkende per variant, samlet utvalgsstørrelse og antall dager med valgt statistisk styrke og signifikansnivå."
+}

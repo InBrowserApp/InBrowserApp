@@ -64,6 +64,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator Ukuran Sampel Uji A/B",
+    slug: "ab-test-sample-size-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator Signifikansi Uji A/B",
     slug: "ab-test-significance-calculator",
   },

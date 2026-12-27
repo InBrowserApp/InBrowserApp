@@ -64,6 +64,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Công cụ tính cỡ mẫu kiểm thử A/B",
+    slug: "ab-test-sample-size-calculator",
+  },
+  {
+    category: "math",
     name: "Máy tính ý nghĩa thống kê A/B",
     slug: "ab-test-significance-calculator",
   },

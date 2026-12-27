@@ -19,6 +19,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "3mf-viewer": () => import("@tool/3mf-viewer/page"),
   "555-timer-calculator": () => import("@tool/555-timer-calculator/page"),
   "7z-to-zip-converter": () => import("@tool/7z-to-zip-converter/page"),
+  "ab-test-sample-size-calculator": () =>
+    import("@tool/ab-test-sample-size-calculator/page"),
   "ab-test-significance-calculator": () =>
     import("@tool/ab-test-significance-calculator/page"),
   "aba-routing-number-validator": () =>

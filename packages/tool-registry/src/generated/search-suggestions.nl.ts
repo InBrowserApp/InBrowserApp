@@ -64,6 +64,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Steekproefcalculator voor A/B-tests",
+    slug: "ab-test-sample-size-calculator",
+  },
+  {
+    category: "math",
     name: "Significantie van een A/B-test",
     slug: "ab-test-significance-calculator",
   },

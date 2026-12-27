@@ -64,6 +64,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "A/B परीक्षण के लिए नमूना आकार कैलकुलेटर",
+    slug: "ab-test-sample-size-calculator",
+  },
+  {
+    category: "math",
     name: "A/B टेस्ट सांख्यिकीय महत्व कैलकुलेटर",
     slug: "ab-test-significance-calculator",
   },

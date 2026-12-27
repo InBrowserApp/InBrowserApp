@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore della dimensione del campione per test A/B",
+  "description": "Pianifica un test A/B per due tassi di conversione. Stima visitatori per variante, campione totale e giorni di traffico in base alla potenza e al livello di significatività scelti."
+}
