@@ -1,6 +1,6 @@
 ## Fotoğraf karakalem çizime nasıl dönüştürülür?
 
-Hareketsiz bir fotoğraf seçin, sayfaya bırakın veya örneği deneyin. Karakalem çizim otomatik olarak görünür. Gölgelerin ve dış çizgilerin derinliğini değiştirmek için **Kalem koyuluğu** ayarını kullanın. Sonucu **Orijinal** ile karşılaştırın ve ince ayrıntıları **Gerçek boyut** görünümünde kontrol edin. Ekranda orijinal görünse bile indirme işlemi çizimi kaydeder.
+Hareketsiz bir fotoğraf seçin, kesik çizgili kutuya bırakın veya örneği deneyin. Karakalem çizim otomatik olarak görünür. Gölgelerin ve dış çizgilerin derinliğini değiştirmek için **Kalem koyuluğu** ayarını kullanın. Sonucu **Orijinal** ile karşılaştırın ve ince ayrıntıları **Gerçek boyut** görünümünde kontrol edin. Ekranda orijinal görünse bile indirme işlemi çizimi kaydeder.
 
 Portre için yumuşak yan ışık ve sade bir arka planla başlayın. Cilt dokusu veya saç çok karmaşık görünüyorsa koyuluğu azaltın. Binalarda pencere çerçevelerini ve çatı kenarlarını belirginleştirmek için artırın. Üzerinden geçilecek açık renkli bir kılavuz için düşük ayar kullanın.
 

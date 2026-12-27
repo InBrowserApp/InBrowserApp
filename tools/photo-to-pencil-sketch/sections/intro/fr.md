@@ -1,6 +1,6 @@
 ## Transformer une photo en dessin au crayon
 
-Choisissez une photo, déposez-la sur la page ou essayez l’exemple. Le dessin apparaît automatiquement. Réglez **Intensité du crayon** pour modifier la profondeur des ombres et des contours. Comparez avec **Original** et examinez les détails à **Taille réelle**. Le téléchargement enregistre le dessin même lorsque l’original est affiché.
+Choisissez une photo, déposez-la dans le cadre en pointillés ou essayez l’exemple. Le dessin apparaît automatiquement. Réglez **Intensité du crayon** pour modifier la profondeur des ombres et des contours. Comparez avec **Original** et examinez les détails à **Taille réelle**. Le téléchargement enregistre le dessin même lorsque l’original est affiché.
 
 Pour un portrait, privilégiez une lumière latérale douce et un fond uni. Réduisez l’intensité si la peau ou les cheveux semblent trop chargés. Pour un bâtiment, augmentez-la pour faire ressortir les fenêtres et les bords du toit. Choisissez une valeur faible pour obtenir un modèle clair à décalquer.
 

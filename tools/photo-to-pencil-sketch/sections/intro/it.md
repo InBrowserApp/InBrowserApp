@@ -1,6 +1,6 @@
 ## Come trasformare una foto in un disegno a matita
 
-Scegli una foto, trascinala sulla pagina o prova l’esempio. Il disegno appare automaticamente. Regola **Intensità della matita** per modificare la profondità di ombre e contorni. Confronta il risultato con **Originale** e controlla i dettagli a **Dimensioni reali**. Il download salva il disegno anche quando è visualizzato l’originale.
+Scegli una foto, trascinala nel riquadro tratteggiato o prova l’esempio. Il disegno appare automaticamente. Regola **Intensità della matita** per modificare la profondità di ombre e contorni. Confronta il risultato con **Originale** e controlla i dettagli a **Dimensioni reali**. Il download salva il disegno anche quando è visualizzato l’originale.
 
 Per un ritratto, parti da una luce laterale morbida e uno sfondo semplice. Riduci l’intensità se pelle o capelli appaiono troppo elaborati. Per un edificio, aumentala per evidenziare finestre e bordi del tetto. Usa un valore basso per ottenere una traccia chiara da ricalcare.
 

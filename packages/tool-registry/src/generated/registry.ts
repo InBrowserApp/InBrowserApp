@@ -131276,7 +131276,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       de: {
         name: "Foto in Bleistiftzeichnung",
         description:
-          "Verwandle ein Foto in eine schwarz-weiße Bleistiftzeichnung. Passe die Linienstärke an, vergleiche das Ergebnis mit dem Original und lade ein PNG in voller Größe im Browser herunter.",
+          "Verwandle ein Foto in eine schwarz-weiße Bleistiftzeichnung. Stelle ein, wie dunkel die Linien sein sollen, vergleiche das Ergebnis mit dem Original und lade ein PNG in voller Größe im Browser herunter.",
       },
       en: {
         name: "Photo to Pencil Sketch",
@@ -131341,7 +131341,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       pl: {
         name: "Zdjęcie w szkic ołówkiem",
         description:
-          "Zamień zdjęcie w czarno-biały szkic ołówkiem. Dostosuj ciemność linii, porównaj z oryginałem i pobierz PNG w pełnym rozmiarze w przeglądarce.",
+          "Zamień zdjęcie w czarno-biały szkic ołówkiem. Dostosuj intensywność linii, porównaj z oryginałem i pobierz PNG w pełnym rozmiarze w przeglądarce.",
       },
       pt: {
         name: "Foto para desenho a lápis",
@@ -131351,7 +131351,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       ru: {
         name: "Фото в карандашный рисунок",
         description:
-          "Превратите фото в чёрно-белый карандашный рисунок. Настройте темноту линий, сравните с оригиналом и скачайте PNG в полном размере прямо в браузере.",
+          "Превратите фото в чёрно-белый карандашный рисунок. Настройте насыщенность линий, сравните с оригиналом и скачайте PNG в полном размере прямо в браузере.",
       },
       sv: {
         name: "Foto till blyertsskiss",
@@ -325230,7 +325230,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       de: {
         name: "Foto in Bleistiftzeichnung",
         description:
-          "Verwandle ein Foto in eine schwarz-weiße Bleistiftzeichnung. Passe die Linienstärke an, vergleiche das Ergebnis mit dem Original und lade ein PNG in voller Größe im Browser herunter.",
+          "Verwandle ein Foto in eine schwarz-weiße Bleistiftzeichnung. Stelle ein, wie dunkel die Linien sein sollen, vergleiche das Ergebnis mit dem Original und lade ein PNG in voller Größe im Browser herunter.",
       },
       en: {
         name: "Photo to Pencil Sketch",
@@ -325295,7 +325295,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       pl: {
         name: "Zdjęcie w szkic ołówkiem",
         description:
-          "Zamień zdjęcie w czarno-biały szkic ołówkiem. Dostosuj ciemność linii, porównaj z oryginałem i pobierz PNG w pełnym rozmiarze w przeglądarce.",
+          "Zamień zdjęcie w czarno-biały szkic ołówkiem. Dostosuj intensywność linii, porównaj z oryginałem i pobierz PNG w pełnym rozmiarze w przeglądarce.",
       },
       pt: {
         name: "Foto para desenho a lápis",
@@ -325305,7 +325305,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       ru: {
         name: "Фото в карандашный рисунок",
         description:
-          "Превратите фото в чёрно-белый карандашный рисунок. Настройте темноту линий, сравните с оригиналом и скачайте PNG в полном размере прямо в браузере.",
+          "Превратите фото в чёрно-белый карандашный рисунок. Настройте насыщенность линий, сравните с оригиналом и скачайте PNG в полном размере прямо в браузере.",
       },
       sv: {
         name: "Foto till blyertsskiss",

@@ -7,7 +7,7 @@
   "sampleName": "Apollo 11",
   "loading": "Leyendo imagen…",
   "failed": "Elige un PNG, JPEG o WebP estático de hasta 12 megapíxeles y 8192 píxeles por lado. Los archivos pueden tener hasta 64 MiB.",
-  "amount": "Oscuridad del lápiz",
+  "amount": "Intensidad del trazo",
   "original": "Original",
   "actual": "Tamaño real",
   "fit": "Ajustar a la vista",
@@ -16,6 +16,6 @@
   "download": "Descargar PNG",
   "saving": "Preparando PNG…",
   "saveError": "No se pudo crear la imagen. Prueba con un archivo más pequeño.",
-  "hint": "Aumenta la oscuridad para obtener líneas más marcadas. Redúcela si las texturas finas se ven granuladas.",
+  "hint": "Aumenta la intensidad para obtener líneas más marcadas. Redúcela si las texturas finas se ven granuladas.",
   "processed": "Dibujo"
 }

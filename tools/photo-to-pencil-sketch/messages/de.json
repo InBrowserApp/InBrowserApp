@@ -7,7 +7,7 @@
   "sampleName": "Apollo 11",
   "loading": "Bild wird gelesen…",
   "failed": "Wähle ein PNG-, JPEG- oder WebP-Einzelbild mit höchstens 12 Megapixeln und 8192 Pixeln pro Seite. Dateien dürfen bis zu 64 MiB groß sein.",
-  "amount": "Bleistiftdunkelheit",
+  "amount": "Strichintensität",
   "original": "Original",
   "actual": "Tatsächliche Größe",
   "fit": "An Ansicht anpassen",
@@ -16,6 +16,6 @@
   "download": "PNG herunterladen",
   "saving": "PNG wird vorbereitet…",
   "saveError": "Bild konnte nicht erstellt werden. Versuche eine kleinere Datei.",
-  "hint": "Erhöhe die Dunkelheit für kräftigere Linien. Verringere sie, wenn feine Strukturen körnig wirken.",
+  "hint": "Erhöhe die Intensität für kräftigere Linien. Verringere sie, wenn feine Strukturen körnig wirken.",
   "processed": "Zeichnung"
 }

@@ -71,11 +71,14 @@ test("opens a photo, adjusts pencil darkness and resets", async () => {
   })
   const slider = await screen.findByRole("slider", { name: m.amount })
   expect(slider.getAttribute("aria-valuetext")).toBe("60%")
-  fireEvent.change(slider, { target: { value: "10" } })
   await waitFor(() => expect(put).toHaveBeenCalled())
-  const rendered = put.mock.lastCall![0] as ImageData
-  expect(rendered.data[0]).toBeGreaterThan(rendered.data[4]!)
-  expect(rendered.data[1]).toBe(rendered.data[0])
+  const pixels = () => (put.mock.lastCall![0] as ImageData).data
+  const initial = pixels().slice()
+  expect(initial[0]).toBeGreaterThan(initial[4]!)
+  expect(initial[1]).toBe(initial[0])
+  fireEvent.change(slider, { target: { value: "10" } })
+  await waitFor(() => expect(pixels()[4]).toBeGreaterThan(initial[4]!))
   fireEvent.click(screen.getByText(m.reset))
   expect(slider).toHaveProperty("value", "60")
+  await waitFor(() => expect(pixels()).toEqual(initial))
 })

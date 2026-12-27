@@ -1,6 +1,6 @@
 ## Como transformar uma foto em desenho a lápis
 
-Escolha uma foto, arraste-a para a página ou experimente o exemplo. O desenho aparece automaticamente. Ajuste **Intensidade do lápis** para mudar a profundidade das sombras e dos contornos. Compare com **Original** e confira os detalhes em **Tamanho real**. O download salva o desenho mesmo quando o original está na tela.
+Escolha uma foto, arraste-a para a área tracejada ou experimente o exemplo. O desenho aparece automaticamente. Ajuste **Intensidade do lápis** para mudar a profundidade das sombras e dos contornos. Compare com **Original** e confira os detalhes em **Tamanho real**. O download salva o desenho mesmo quando o original está na tela.
 
 Para um retrato, comece com luz lateral suave e fundo simples. Reduza a intensidade se a pele ou o cabelo parecerem muito carregados. Em um prédio, aumente-a para destacar janelas e bordas do telhado. Use um valor baixo para criar uma guia clara para decalque.
 

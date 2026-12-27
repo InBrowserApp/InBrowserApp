@@ -1,6 +1,6 @@
 ## Så gör du om ett foto till en blyertsskiss
 
-Välj ett foto, släpp det på sidan eller prova exemplet. Skissen visas automatiskt. Justera **Blyertsstreckens mörkhet** för att ändra djupet i skuggor och konturer. Jämför med **Original** och granska detaljer i **Faktisk storlek**. Nedladdningen sparar skissen även när originalet visas.
+Välj ett foto, släpp det i den streckade rutan eller prova exemplet. Skissen visas automatiskt. Justera **Linjeintensitet** för att ändra djupet i skuggor och konturer. Jämför med **Original** och granska detaljer i **Faktisk storlek**. Nedladdningen sparar skissen även när originalet visas.
 
 För ett porträtt kan du börja med mjukt sidoljus och en enkel bakgrund. Minska mörkheten om hud eller hår ser för detaljerat ut. För en byggnad kan du öka den för att framhäva fönster och takkanter. Använd en låg inställning för en ljus mall att kalkera.
 

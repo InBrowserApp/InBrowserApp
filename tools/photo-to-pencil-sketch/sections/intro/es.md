@@ -1,6 +1,6 @@
 ## Cómo convertir una foto en un dibujo a lápiz
 
-Elige una foto, arrástrala a la página o prueba el ejemplo. El dibujo aparece automáticamente. Ajusta **Oscuridad del lápiz** para cambiar la profundidad de sombras y contornos. Compáralo con **Original** y revisa los detalles en **Tamaño real**. La descarga guarda el dibujo incluso si se muestra el original.
+Elige una foto, arrástrala al recuadro de líneas discontinuas o prueba el ejemplo. El dibujo aparece automáticamente. Ajusta **Intensidad del trazo** para cambiar la profundidad de sombras y contornos. Compáralo con **Original** y revisa los detalles en **Tamaño real**. La descarga guarda el dibujo incluso si se muestra el original.
 
 Para un retrato, empieza con luz lateral suave y un fondo sencillo. Reduce la oscuridad si la textura de la piel o el pelo se ve demasiado recargada. En un edificio, auméntala para resaltar ventanas y bordes del tejado. Usa un valor bajo para crear una guía clara de calco.
 

@@ -7,7 +7,7 @@
   "sampleName": "Apollo 11",
   "loading": "Afbeelding lezen…",
   "failed": "Kies een stilstaande PNG, JPEG of WebP van maximaal 12 megapixels en 8192 pixels per zijde. Bestanden mogen maximaal 64 MiB zijn.",
-  "amount": "Donkerte van het potlood",
+  "amount": "Lijnintensiteit",
   "original": "Origineel",
   "actual": "Ware grootte",
   "fit": "Passend weergeven",
@@ -16,6 +16,6 @@
   "download": "PNG downloaden",
   "saving": "PNG voorbereiden…",
   "saveError": "Afbeelding maken mislukt. Probeer een kleiner bestand.",
-  "hint": "Verhoog de donkerte voor krachtigere lijnen. Verlaag deze als fijne structuren korrelig lijken.",
+  "hint": "Verhoog de intensiteit voor krachtigere lijnen. Verlaag deze als fijne structuren korrelig lijken.",
   "processed": "Tekening"
 }

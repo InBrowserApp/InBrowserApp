@@ -1,6 +1,6 @@
 ## Een foto omzetten naar een potloodtekening
 
-Kies een foto, sleep deze naar de pagina of probeer het voorbeeld. De tekening verschijnt automatisch. Pas **Donkerte van het potlood** aan om schaduwen en contouren dieper te maken. Vergelijk het resultaat met **Origineel** en bekijk details op **Ware grootte**. De download slaat de tekening op, ook als het origineel wordt getoond.
+Kies een foto, sleep deze naar het vak met de stippellijn of probeer het voorbeeld. De tekening verschijnt automatisch. Pas **Lijnintensiteit** aan om schaduwen en contouren dieper te maken. Vergelijk het resultaat met **Origineel** en bekijk details op **Ware grootte**. De download slaat de tekening op, ook als het origineel wordt getoond.
 
 Begin bij een portret met zacht zijlicht en een rustige achtergrond. Verlaag de donkerte als huid of haar te druk oogt. Verhoog deze bij een gebouw om kozijnen en dakranden te benadrukken. Gebruik een lage instelling voor een lichte overtrekmal.
 

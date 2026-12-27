@@ -1,6 +1,6 @@
 ## How to turn a photo into a pencil sketch
 
-Choose a still photo, drop it on the page or try the sample. The pencil sketch appears automatically. Adjust **Pencil darkness** to change the depth of the shadows and outlines. Compare the result with **Original** and check fine detail at **Actual size**. Download saves the sketch even when the original is on screen.
+Choose a still photo, drop it in the dashed box or try the sample. The pencil sketch appears automatically. Adjust **Pencil darkness** to change the depth of the shadows and outlines. Compare the result with **Original** and check fine detail at **Actual size**. Download saves the sketch even when the original is on screen.
 
 For a portrait, start with soft side lighting and a plain background. Lower the darkness if skin texture or hair looks too busy. For a building, increase it to bring out window frames and roof edges. To make a pale tracing guide, use a low setting.
 

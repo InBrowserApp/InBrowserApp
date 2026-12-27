@@ -1,8 +1,8 @@
 ## Jak zamienić zdjęcie w szkic ołówkiem
 
-Wybierz nieruchome zdjęcie, upuść je na stronie lub wypróbuj przykład. Szkic pojawi się automatycznie. Ustaw **Ciemność ołówka**, aby zmienić głębię cieni i konturów. Porównaj wynik z **Oryginałem** i sprawdź szczegóły w **Rzeczywistym rozmiarze**. Pobierany jest szkic, nawet gdy na ekranie widać oryginał.
+Wybierz zdjęcie, przeciągnij je do pola z przerywaną ramką lub wypróbuj przykład. Szkic pojawi się automatycznie. Ustaw **Intensywność kreski**, aby zmienić głębię cieni i konturów. Porównaj wynik z **Oryginałem** i sprawdź szczegóły w **Rzeczywistym rozmiarze**. Pobierany jest szkic, nawet gdy na ekranie widać oryginał.
 
-W przypadku portretu zacznij od miękkiego światła bocznego i prostego tła. Zmniejsz ciemność, jeśli faktura skóry lub włosy wyglądają na zbyt szczegółowe. Przy zdjęciu budynku zwiększ ją, aby uwydatnić ramy okien i krawędzie dachu. Niskie ustawienie pozwoli uzyskać jasny wzór do odrysowania.
+W przypadku portretu zacznij od miękkiego światła bocznego i prostego tła. Zmniejsz intensywność, jeśli faktura skóry lub włosy wyglądają na zbyt szczegółowe. Przy zdjęciu budynku zwiększ ją, aby uwydatnić ramy okien i krawędzie dachu. Niskie ustawienie pozwoli uzyskać jasny wzór do odrysowania.
 
 ## Jak działa efekt ołówka?
 

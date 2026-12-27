@@ -1,6 +1,6 @@
 ## Slik gjør du et bilde om til en blyantskisse
 
-Velg et bilde, slipp det på siden eller prøv eksempelet. Skissen vises automatisk. Juster **Blyantstrekkenes mørkhet** for å endre dybden i skygger og konturer. Sammenlign med **Original** og se på detaljer i **Faktisk størrelse**. Nedlastingen lagrer skissen selv når originalen vises.
+Velg et bilde, slipp det i det stiplede feltet eller prøv eksempelet. Skissen vises automatisk. Juster **Linjeintensitet** for å endre dybden i skygger og konturer. Sammenlign med **Original** og se på detaljer i **Faktisk størrelse**. Nedlastingen lagrer skissen selv når originalen vises.
 
 For et portrett kan du starte med mykt sidelys og en enkel bakgrunn. Senk mørkheten hvis hud eller hår ser for detaljert ut. For en bygning kan du øke den for å fremheve vinduer og takkanter. Bruk en lav innstilling for en lys mal til å tegne etter.
 

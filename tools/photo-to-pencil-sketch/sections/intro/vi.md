@@ -1,6 +1,6 @@
 ## Cách chuyển ảnh thành tranh phác họa bút chì
 
-Chọn một ảnh tĩnh, thả ảnh vào trang hoặc thử ảnh mẫu. Bản phác họa bút chì sẽ tự xuất hiện. Điều chỉnh **Độ đậm bút chì** để thay đổi độ đậm của bóng và đường viền. So sánh với **Ảnh gốc** và kiểm tra chi tiết ở **Kích thước thực**. Ngay cả khi ảnh gốc đang hiển thị, tệp tải xuống vẫn là bản phác họa.
+Chọn một ảnh tĩnh, thả ảnh vào khung nét đứt hoặc thử ảnh mẫu. Bản phác họa bút chì sẽ tự xuất hiện. Điều chỉnh **Độ đậm bút chì** để thay đổi độ đậm của bóng và đường viền. So sánh với **Ảnh gốc** và kiểm tra chi tiết ở **Kích thước thực**. Ngay cả khi ảnh gốc đang hiển thị, tệp tải xuống vẫn là bản phác họa.
 
 Với ảnh chân dung, hãy bắt đầu bằng ánh sáng xiên dịu và nền đơn giản. Giảm độ đậm nếu kết cấu da hoặc tóc trông quá rối. Với ảnh kiến trúc, tăng độ đậm để làm nổi bật khung cửa sổ và mép mái. Dùng mức thấp để tạo bản hướng dẫn đồ nét nhạt.
 

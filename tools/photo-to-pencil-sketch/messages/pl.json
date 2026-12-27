@@ -7,7 +7,7 @@
   "sampleName": "Apollo 11",
   "loading": "Odczytywanie obrazu…",
   "failed": "Wybierz nieruchomy PNG, JPEG lub WebP do 12 megapikseli i 8192 pikseli na bok. Plik może mieć do 64 MiB.",
-  "amount": "Ciemność ołówka",
+  "amount": "Intensywność kreski",
   "original": "Oryginał",
   "actual": "Rzeczywisty rozmiar",
   "fit": "Dopasuj do widoku",
@@ -16,6 +16,6 @@
   "download": "Pobierz PNG",
   "saving": "Przygotowywanie PNG…",
   "saveError": "Nie udało się utworzyć obrazu. Spróbuj mniejszego pliku.",
-  "hint": "Zwiększ ciemność, aby uzyskać wyraźniejsze linie. Zmniejsz ją, jeśli drobne tekstury wyglądają na ziarniste.",
+  "hint": "Zwiększ intensywność, aby uzyskać wyraźniejsze linie. Zmniejsz ją, jeśli drobne tekstury wyglądają na ziarniste.",
   "processed": "Szkic"
 }

@@ -1,6 +1,6 @@
 ## Cara menukar foto kepada lakaran pensel
 
-Pilih foto pegun, lepaskannya pada halaman atau cuba contoh. Lakaran pensel akan muncul secara automatik. Laraskan **Kepekatan pensel** untuk mengubah kepekatan bayang dan garis luar. Bandingkan dengan **Asal** dan periksa butiran pada **Saiz sebenar**. Muat turun menyimpan lakaran walaupun gambar asal sedang dipaparkan.
+Pilih foto pegun, lepaskannya dalam kotak bergaris putus-putus atau cuba contoh. Lakaran pensel akan muncul secara automatik. Laraskan **Kepekatan pensel** untuk mengubah kepekatan bayang dan garis luar. Bandingkan dengan **Asal** dan periksa butiran pada **Saiz sebenar**. Muat turun menyimpan lakaran walaupun gambar asal sedang dipaparkan.
 
 Untuk potret, mulakan dengan cahaya sisi yang lembut dan latar yang ringkas. Kurangkan kepekatan jika tekstur kulit atau rambut kelihatan terlalu sibuk. Untuk bangunan, tingkatkan kepekatan bagi menyerlahkan bingkai tingkap dan tepi bumbung. Gunakan tetapan rendah untuk menghasilkan panduan surih yang pudar.
 

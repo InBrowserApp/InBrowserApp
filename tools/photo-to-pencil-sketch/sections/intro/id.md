@@ -1,6 +1,6 @@
 ## Cara mengubah foto menjadi sketsa pensil
 
-Pilih foto diam, letakkan di halaman, atau coba contoh. Sketsa pensil akan muncul secara otomatis. Atur **Kepekatan pensil** untuk mengubah kedalaman bayangan dan garis luar. Bandingkan dengan **Asli** dan periksa detail pada **Ukuran sebenarnya**. Unduhan tetap menyimpan sketsa meskipun gambar asli sedang ditampilkan.
+Pilih foto diam, seret ke kotak bergaris putus-putus, atau coba contoh. Sketsa pensil akan muncul secara otomatis. Atur **Kepekatan pensil** untuk mengubah kedalaman bayangan dan garis luar. Bandingkan dengan **Asli** dan periksa detail pada **Ukuran sebenarnya**. Unduhan tetap menyimpan sketsa meskipun gambar asli sedang ditampilkan.
 
 Untuk potret, mulailah dengan cahaya samping yang lembut dan latar sederhana. Kurangi kepekatan jika tekstur kulit atau rambut tampak terlalu ramai. Untuk bangunan, tingkatkan kepekatan agar bingkai jendela dan tepi atap lebih terlihat. Gunakan pengaturan rendah untuk membuat panduan menjiplak yang samar.
 
