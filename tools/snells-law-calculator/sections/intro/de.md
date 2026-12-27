@@ -1,6 +1,6 @@
 ## Brechungswinkel bestimmen
 
-Wähle das Medium, durch das das Licht zuerst läuft, und das auf der anderen Seite der Grenzfläche. Du kannst beide Brechungsindizes auch direkt eingeben. Die Vorgaben nähern sichtbares Licht an. Verwende im Labor die Indizes deiner Materialien bei der gemessenen Wellenlänge.
+Wähle das Medium, durch das das Licht zuerst läuft, und das auf der anderen Seite der Grenzfläche. Du kannst beide Brechungsindizes auch direkt eingeben. Die voreingestellten Brechungsindizes sind Näherungswerte für sichtbares Licht. Verwende im Labor die Indizes deiner Materialien bei der gemessenen Wellenlänge.
 
 Miss den Einfallswinkel **vom Lot**, der Senkrechten zur Oberfläche. Bildet ein Strahl mit der Oberfläche 60°, gib 30° ein. Ein senkrecht einfallender Strahl hat 0° Einfallswinkel und läuft ohne Richtungsänderung weiter.
 

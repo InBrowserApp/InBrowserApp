@@ -31,16 +31,21 @@ export default function SnellsLawCalculator({
   const [input, setInput] = useState(defaults)
   const calculation = calculate(input, lang)
   const { result, errors } = calculation
-  const angleText = (n: number) => fmt(n) + "°"
+  // A displayed critical angle must round-trip within the grazing tolerance.
+  const precise = new Intl.NumberFormat(lang, {
+    useGrouping: false,
+    maximumSignificantDigits: 15,
+  }).format
+  const angleText = (n: number) => (n > 89.999999 ? precise(n) : fmt(n)) + "°"
   const output =
     result?.refraction === undefined ? m.tir : angleText(result.refraction)
   const threshold =
-    result?.critical === undefined ? m.none : angleText(result.critical)
+    result?.critical === undefined ? m.none : precise(result.critical) + "°"
   const copy = result
     ? [
         [m.n1, input.n1],
         [m.n2, input.n2],
-        [m.angle, angleText(result.angle)],
+        [m.angle, precise(result.angle) + "°"],
         [m.refraction, output],
         [m.critical, threshold],
       ]
@@ -148,23 +153,23 @@ export default function SnellsLawCalculator({
       </fieldset>
       <section className={panel + " bg-muted/30"}>
         <div aria-live="polite" aria-atomic="true">
-          {result ? (
+          {result || Object.keys(errors).length ? (
             <>
               <dl className="grid gap-3 tabular-nums">
                 <div className="flex flex-wrap items-center justify-between gap-2 border-b pb-3">
                   <dt className="text-sm font-medium">{m.refraction}</dt>
                   <dd className="text-xl font-semibold">
-                    <bdi>{output}</bdi>
+                    <bdi>{result ? output : "—"}</bdi>
                   </dd>
                 </div>
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <dt className="text-sm font-medium">{m.critical}</dt>
                   <dd className="text-sm">
-                    <bdi>{threshold}</bdi>
+                    <bdi>{result ? threshold : "—"}</bdi>
                   </dd>
                 </div>
               </dl>
-              {result.refraction === 90 && (
+              {result?.refraction === 90 && (
                 <p className="mt-3 text-sm">{m.grazing}</p>
               )}
             </>
@@ -173,7 +178,7 @@ export default function SnellsLawCalculator({
           )}
         </div>
         {result && <Diagram {...result} />}
-        <p className="text-sm text-muted-foreground">{m.hint}</p>
+        {result && <p className="text-sm text-muted-foreground">{m.hint}</p>}
         <ToolCopyButton
           key={copy}
           className={action + " justify-self-start"}

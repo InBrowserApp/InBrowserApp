@@ -29,7 +29,7 @@ export function calculate(input: Inputs, lang: string) {
       )
       if (parsed.kind === "empty") return
       if (parsed.kind === "valid") {
-        const n = Number(parsed.value)
+        const n = Number(parsed.value) + 0 // Normalize negative zero.
         if (key === "angle" ? n >= 0 && n < 90 : n >= 1 && n <= 10) return n
       }
     }

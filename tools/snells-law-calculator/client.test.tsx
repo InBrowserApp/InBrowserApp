@@ -40,7 +40,7 @@ test("swap, change preset and edit custom index", () => {
   screen.getByText("19.471221°")
   screen.getByText(m.none)
   fireEvent.click(screen.getByText(m.swap))
-  screen.getByText("41.810315°")
+  screen.getByText(/^41[.]81031489/)
   change(m.from, "water")
   expect((screen.getByLabelText(m.n1) as HTMLInputElement).value).toBe("1.333")
   change(m.from, "custom")
@@ -53,6 +53,7 @@ test("swap, change preset and edit custom index", () => {
   screen.getByText(m.tir)
   change(m.angle + " (°)", "90")
   screen.getByText(m.invalidAngle)
+  expect(screen.queryByText(m.empty)).toBeNull()
   change(m.n2, "0")
   screen.getByText(m.invalidIndex)
   fireEvent.click(screen.getByText(m.reset))
@@ -67,4 +68,20 @@ test.each(["en", "he"])("copies inputs and output in %s", async (lang) => {
   expect(writeText.mock.calls[0]![0]).toContain(
     lang === "he" ? "\u206819.471221°\u2069" : "19.471221°"
   )
+})
+
+test("displayed critical angles round-trip for every denser preset", () => {
+  render(<Client lang="de" messages={m} />)
+  change(m.to, "air")
+  for (const medium of ["water", "glass", "diamond"]) {
+    change(m.from, medium)
+    const shown = screen.getByText(m.critical).nextElementSibling!.textContent!
+    change(m.angle + " (°)", shown.slice(0, -1))
+    screen.getByText(m.grazing)
+  }
+  change(m.from, "air")
+  change(m.angle + " (°)", "89,9999999")
+  screen.getByText("89,9999999°")
+  change(m.angle + " (°)", "-0")
+  screen.getByText("0°")
 })
