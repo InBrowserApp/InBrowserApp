@@ -102,7 +102,9 @@ function parse(text: string) {
         continue
       }
       // BibTeX keys may contain DOI punctuation and URL query parameters.
-      const key = token(/[^\s,{}"]+/y)
+      const key = token(
+        close === "}" ? /[^\s,{}"]+/y : /(?:[^\s,{}"()]|\([^\s,{}"()]*\))+/y
+      )
       skip()
       if (text[i] !== close) requireToken(",")
       const row = [key, type]

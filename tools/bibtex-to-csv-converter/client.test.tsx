@@ -39,9 +39,18 @@ test("keeps DOI keys and reads parentheses in string and preamble values", async
 @misc{${doi},title=prefix,custom/id={001}}
 @article(${doi},title="Another")
 @misc{abc=123, title={Third}}
-@misc{empty}`
+@misc{empty}
+@misc(empty)
+@misc(doi(2002))`
   )
-  expect(preview.map(([key]) => key)).toEqual([doi, doi, "abc=123", "empty"])
+  expect(preview.map(([key]) => key)).toEqual([
+    doi,
+    doi,
+    "abc=123",
+    "empty",
+    "empty",
+    "doi(2002)",
+  ])
   expect(csv).toContain("custom/id")
   expect(csv).toContain(",misc,prefix,001")
 })
