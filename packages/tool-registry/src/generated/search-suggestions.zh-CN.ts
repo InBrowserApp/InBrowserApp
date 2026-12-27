@@ -4913,6 +4913,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pallet-calculator",
   },
   {
+    category: "document",
+    name: "纸张尺寸比较",
+    slug: "paper-size-comparison",
+  },
+  {
     category: "math",
     name: "纸张重量计算器",
     slug: "paper-weight-calculator",

@@ -1,0 +1,13 @@
+{
+  "original": "Originalsida",
+  "target": "Målpapper",
+  "swap": "Byt storlekar",
+  "scale": "Utskriftsskala",
+  "scaled": "Skalad sida",
+  "compare": "Jämför",
+  "preview": "Förhandsvisa",
+  "hint": "Förutsätter kantlös utskrift. Avrunda nedåt om skrivaren bara tar hela procent.",
+  "copy": "Kopiera",
+  "copied": "Kopierat",
+  "failed": "Kopiering misslyckades"
+}

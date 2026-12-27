@@ -1,0 +1,13 @@
+{
+  "original": "Pagina originale",
+  "target": "Carta di destinazione",
+  "swap": "Inverti formati",
+  "scale": "Scala di stampa",
+  "scaled": "Pagina ridimensionata",
+  "compare": "Confronta",
+  "preview": "Anteprima",
+  "hint": "Si presume la stampa senza bordi. Arrotonda per difetto se sono accettate solo percentuali intere.",
+  "copy": "Copia",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

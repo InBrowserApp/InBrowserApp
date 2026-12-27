@@ -4913,6 +4913,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pallet-calculator",
   },
   {
+    category: "document",
+    name: "Comparar tamaños de papel",
+    slug: "paper-size-comparison",
+  },
+  {
     category: "math",
     name: "Calculadora de peso del papel",
     slug: "paper-weight-calculator",

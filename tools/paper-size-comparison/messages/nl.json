@@ -1,0 +1,13 @@
+{
+  "original": "Originele pagina",
+  "target": "Doelpapier",
+  "swap": "Formaten wisselen",
+  "scale": "Afdrukschaal",
+  "scaled": "Geschaalde pagina",
+  "compare": "Vergelijken",
+  "preview": "Voorbeeld",
+  "hint": "Gaat uit van randloos afdrukken. Rond naar beneden af bij alleen hele percentages.",
+  "copy": "Kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

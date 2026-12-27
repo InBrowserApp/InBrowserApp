@@ -128019,6 +128019,141 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "paper-size-comparison",
+    category: "document",
+    secondaryCategories: ["math"],
+    icon: "ratio",
+    tags: [
+      "paper size comparison",
+      "A4 vs Letter",
+      "A3 to A4",
+      "A5",
+      "ISO 216",
+      "JIS B5",
+      "Legal",
+      "Tabloid",
+      "print scaling",
+      "photocopy percentage",
+    ],
+    locales: {
+      ar: {
+        name: "مقارنة مقاسات الورق",
+        description:
+          "قارن مقاسات A4 وUS Letter وLegal وA3 وغيرها بمقياس موحد. اطّلع على الأبعاد بالمليمتر والبوصة ونسبة الطباعة اللازمة لاحتواء الصفحة على الورقة.",
+      },
+      de: {
+        name: "Papierformate vergleichen",
+        description:
+          "A4, US Letter, Legal, A3 und weitere Papierformate maßstabsgetreu vergleichen. Maße in Millimetern und Zoll sowie den passenden Druckmaßstab anzeigen.",
+      },
+      en: {
+        name: "Paper Size Comparison",
+        description:
+          "Compare A4, US Letter, Legal, A3 and other paper sizes to scale. See dimensions in millimeters and inches and find the print percentage that fits one sheet onto another.",
+      },
+      es: {
+        name: "Comparar tamaños de papel",
+        description:
+          "Compara a escala A4, US Letter, Legal, A3 y otros tamaños. Consulta las medidas en milímetros y pulgadas y el porcentaje de impresión necesario.",
+      },
+      fr: {
+        name: "Comparaison des formats de papier",
+        description:
+          "Comparez à l’échelle les formats A4, US Letter, Legal, A3 et autres. Consultez les dimensions en millimètres et en pouces et le pourcentage d’impression adapté.",
+      },
+      he: {
+        name: "השוואת גדלי נייר",
+        description:
+          "השוו את A4, US Letter, Legal, A3 וגדלי נייר נוספים בקנה מידה אחיד. ראו מידות במילימטרים ובאינצ׳ים ואת אחוז ההדפסה להתאמת דף לגיליון.",
+      },
+      hi: {
+        name: "कागज़ के आकार की तुलना",
+        description:
+          "A4, US Letter, Legal, A3 और दूसरे कागज़ के आकार एक ही स्केल पर तुलना करें। मिलीमीटर और इंच में माप तथा एक पेज को दूसरे कागज़ पर फिट करने का प्रिंट प्रतिशत देखें।",
+      },
+      id: {
+        name: "Perbandingan Ukuran Kertas",
+        description:
+          "Bandingkan A4, US Letter, Legal, A3, dan ukuran lain sesuai skala. Lihat dimensi dalam milimeter dan inci serta persentase cetak agar muat.",
+      },
+      it: {
+        name: "Confronto formati carta",
+        description:
+          "Confronta in scala A4, US Letter, Legal, A3 e altri formati. Visualizza le dimensioni in millimetri e pollici e la percentuale di stampa adatta.",
+      },
+      ja: {
+        name: "用紙サイズの比較",
+        description:
+          "A4、米国 Letter、Legal、A3 などの用紙を同じ縮尺で比較。ミリとインチの寸法や、用紙に収める印刷倍率を確認できます。",
+      },
+      ko: {
+        name: "용지 크기 비교",
+        description:
+          "A4, 미국 Letter, Legal, A3 등의 용지를 같은 축척으로 비교하고 밀리미터와 인치 치수 및 맞춤 인쇄 배율을 확인하세요.",
+      },
+      ms: {
+        name: "Perbandingan Saiz Kertas",
+        description:
+          "Bandingkan A4, US Letter, Legal, A3 dan saiz kertas lain mengikut skala. Lihat dimensi dalam milimeter dan inci serta peratus cetakan yang muat.",
+      },
+      nl: {
+        name: "Papierformaten vergelijken",
+        description:
+          "Vergelijk A4, US Letter, Legal, A3 en andere papierformaten op schaal. Bekijk afmetingen in millimeters en inches en het passende afdrukpercentage.",
+      },
+      no: {
+        name: "Sammenlign papirstørrelser",
+        description:
+          "Sammenlign A4, US Letter, Legal, A3 og andre papirstørrelser i målestokk. Se mål i millimeter og tommer og utskriftsprosenten som får ett ark til å passe på et annet.",
+      },
+      pl: {
+        name: "Porównanie formatów papieru",
+        description:
+          "Porównaj w skali A4, US Letter, Legal, A3 i inne formaty. Sprawdź wymiary w milimetrach i calach oraz skalę wydruku dopasowującą stronę do arkusza.",
+      },
+      pt: {
+        name: "Comparar tamanhos de papel",
+        description:
+          "Compare em escala A4, US Letter, Legal, A3 e outros tamanhos. Veja as dimensões em milímetros e polegadas e a porcentagem de impressão adequada.",
+      },
+      ru: {
+        name: "Сравнение форматов бумаги",
+        description:
+          "Сравните форматы A4, US Letter, Legal, A3 и другие в масштабе. Узнайте размеры в миллиметрах и дюймах и масштаб печати для размещения страницы на листе.",
+      },
+      sv: {
+        name: "Jämför pappersstorlekar",
+        description:
+          "Jämför A4, US Letter, Legal, A3 och andra pappersstorlekar skalenligt. Se mått i millimeter och tum samt utskriftsprocenten som får ett ark att passa på ett annat.",
+      },
+      th: {
+        name: "เปรียบเทียบขนาดกระดาษ",
+        description:
+          "เปรียบเทียบกระดาษ A4, US Letter, Legal, A3 และขนาดอื่นตามสัดส่วน ดูขนาดเป็นมิลลิเมตรและนิ้ว พร้อมเปอร์เซ็นต์พิมพ์ให้พอดี",
+      },
+      tr: {
+        name: "Kağıt Boyutu Karşılaştırma",
+        description:
+          "A4, US Letter, Legal, A3 ve diğer kağıt boyutlarını aynı ölçekte karşılaştırın. Milimetre ve inç cinsinden ölçüleri ve sayfayı kağıda sığdıran baskı yüzdesini görün.",
+      },
+      vi: {
+        name: "So sánh khổ giấy",
+        description:
+          "So sánh theo tỷ lệ các khổ A4, US Letter, Legal, A3 và nhiều khổ khác. Xem kích thước theo milimét, inch và tỷ lệ in vừa giấy.",
+      },
+      "zh-CN": {
+        name: "纸张尺寸比较",
+        description:
+          "按比例比较 A4、美式 Letter、Legal、A3 等纸张，查看毫米和英寸尺寸以及适合目标纸张的打印比例。",
+      },
+      "zh-TW": {
+        name: "紙張尺寸比較",
+        description:
+          "依比例比較 A4、美式 Letter、Legal、A3 等紙張，查看毫米與英吋尺寸及適合目標紙張的列印比例。",
+      },
+    },
+  },
+  {
     slug: "paper-weight-calculator",
     category: "math",
     secondaryCategories: ["document"],

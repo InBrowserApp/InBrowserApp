@@ -1,0 +1,13 @@
+{
+  "original": "Page d’origine",
+  "target": "Papier cible",
+  "swap": "Inverser",
+  "scale": "Échelle d’impression",
+  "scaled": "Page redimensionnée",
+  "compare": "Comparer",
+  "preview": "Aperçu",
+  "hint": "Impression sans marges supposée. Arrondissez à l’entier inférieur si nécessaire.",
+  "copy": "Copier",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}
