@@ -7078,6 +7078,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "white-noise-generator",
   },
   {
+    category: "math",
+    name: "Wilcoxon Signed-Rank Test Calculator",
+    slug: "wilcoxon-signed-rank-test-calculator",
+  },
+  {
     category: "science",
     name: "Wind Chill Calculator",
     slug: "wind-chill-calculator",

@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora do teste de postos sinalizados de Wilcoxon",
+  "description": "Cole dados emparelhados de antes e depois para calcular a estatística de Wilcoxon, as somas dos postos positivos e negativos e um valor p bilateral."
+}

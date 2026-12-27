@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator testu Wilcoxona dla par obserwacji",
+  "description": "Wklej sparowane dane przed i po pomiarze, aby obliczyć statystykę testu Wilcoxona, sumy rang dodatnich i ujemnych oraz dwustronną wartość p."
+}

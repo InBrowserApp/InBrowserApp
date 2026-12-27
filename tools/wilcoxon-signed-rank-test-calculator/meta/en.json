@@ -1,0 +1,4 @@
+{
+  "name": "Wilcoxon Signed-Rank Test Calculator",
+  "description": "Paste paired before and after data to calculate the Wilcoxon signed-rank statistic, positive and negative rank sums and a two-sided p-value."
+}

@@ -4,7 +4,8 @@
   "private": true,
   "type": "module",
   "exports": {
-    ".": "./src/parse.ts"
+    ".": "./src/parse.ts",
+    "./pairs": "./src/pairs.ts"
   },
   "devDependencies": {
     "vitest": "catalog:"

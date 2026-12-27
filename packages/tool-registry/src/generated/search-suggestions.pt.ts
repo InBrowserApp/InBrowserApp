@@ -7078,6 +7078,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "white-noise-generator",
   },
   {
+    category: "math",
+    name: "Calculadora do teste de postos sinalizados de Wilcoxon",
+    slug: "wilcoxon-signed-rank-test-calculator",
+  },
+  {
     category: "science",
     name: "Calculadora de sensação térmica pelo vento",
     slug: "wind-chill-calculator",

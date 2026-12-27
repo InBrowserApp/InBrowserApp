@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del test dei ranghi con segno di Wilcoxon",
+  "description": "Incolla dati appaiati prima e dopo per calcolare la statistica di Wilcoxon, le somme dei ranghi positivi e negativi e un valore p bilaterale."
+}

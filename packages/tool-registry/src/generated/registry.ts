@@ -190220,6 +190220,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "wilcoxon-signed-rank-test-calculator",
+    category: "math",
+    icon: "chart-bar",
+    tags: [
+      "Wilcoxon signed-rank test",
+      "paired samples",
+      "matched pairs",
+      "before and after",
+      "nonparametric test",
+      "p-value",
+      "positive and negative ranks",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة اختبار ويلكوكسون للرتب الموقعة",
+        description:
+          "الصق بيانات مترابطة قبل القياس وبعده لحساب إحصائية ويلكوكسون للرتب الموقعة ومجموع الرتب الموجبة والسالبة والقيمة الاحتمالية ثنائية الطرف.",
+      },
+      de: {
+        name: "Wilcoxon-Vorzeichen-Rang-Test-Rechner",
+        description:
+          "Fügen Sie gepaarte Vorher-Nachher-Daten ein, um die Teststatistik, positive und negative Rangsummen und einen zweiseitigen p-Wert zu berechnen.",
+      },
+      en: {
+        name: "Wilcoxon Signed-Rank Test Calculator",
+        description:
+          "Paste paired before and after data to calculate the Wilcoxon signed-rank statistic, positive and negative rank sums and a two-sided p-value.",
+      },
+      es: {
+        name: "Calculadora de la prueba de rangos con signo de Wilcoxon",
+        description:
+          "Pega datos emparejados de antes y después para calcular el estadístico de Wilcoxon, las sumas de rangos positivos y negativos y un valor p bilateral.",
+      },
+      fr: {
+        name: "Calculateur du test des rangs signés de Wilcoxon",
+        description:
+          "Collez des données appariées avant et après pour calculer la statistique de Wilcoxon, les sommes des rangs positifs et négatifs et une valeur p bilatérale.",
+      },
+      he: {
+        name: "מחשבון מבחן וילקוקסון לסימנים ולדרגות",
+        description:
+          "הדביקו נתונים מזווגים מלפני ואחרי כדי לחשב את סטטיסטי מבחן וילקוקסון, סכומי הדרגות החיוביות והשליליות וערך p דו־צדדי.",
+      },
+      hi: {
+        name: "विल्कॉक्सन चिह्नित-रैंक परीक्षण कैलकुलेटर",
+        description:
+          "पहले और बाद के युग्मित डेटा चिपकाकर विल्कॉक्सन चिह्नित-रैंक सांख्यिकी, धनात्मक और ऋणात्मक रैंकों के योग और द्विपक्षीय p-मान की गणना करें।",
+      },
+      id: {
+        name: "Kalkulator Uji Peringkat Bertanda Wilcoxon",
+        description:
+          "Tempel data sebelum dan sesudah yang berpasangan untuk menghitung statistik peringkat bertanda Wilcoxon, jumlah peringkat positif dan negatif, serta nilai p dua sisi.",
+      },
+      it: {
+        name: "Calcolatore del test dei ranghi con segno di Wilcoxon",
+        description:
+          "Incolla dati appaiati prima e dopo per calcolare la statistica di Wilcoxon, le somme dei ranghi positivi e negativi e un valore p bilaterale.",
+      },
+      ja: {
+        name: "Wilcoxonの符号付順位検定計算機",
+        description:
+          "対応する前後のデータを貼り付け、Wilcoxonの符号付順位統計量、正負の順位和、両側p値を計算します。",
+      },
+      ko: {
+        name: "Wilcoxon 부호순위 검정 계산기",
+        description:
+          "대응되는 전후 데이터를 붙여 넣어 Wilcoxon 부호순위 통계량, 양과 음의 순위 합, 양측 p값을 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Ujian Pangkat Bertanda Wilcoxon",
+        description:
+          "Tampal data sebelum dan selepas berpasangan untuk mengira statistik pangkat bertanda Wilcoxon, jumlah pangkat positif dan negatif serta nilai p dua hala.",
+      },
+      nl: {
+        name: "Wilcoxon-rangtekentoets berekenen",
+        description:
+          "Plak gepaarde voor- en nametingen om de Wilcoxon-toetsingsgrootheid, positieve en negatieve rangsommen en een tweezijdige p-waarde te berekenen.",
+      },
+      no: {
+        name: "Kalkulator for Wilcoxons fortegnede rangtest",
+        description:
+          "Lim inn parede før- og ettermålinger for å beregne Wilcoxon-statistikken, positive og negative rangsummer og en tosidig p-verdi.",
+      },
+      pl: {
+        name: "Kalkulator testu Wilcoxona dla par obserwacji",
+        description:
+          "Wklej sparowane dane przed i po pomiarze, aby obliczyć statystykę testu Wilcoxona, sumy rang dodatnich i ujemnych oraz dwustronną wartość p.",
+      },
+      pt: {
+        name: "Calculadora do teste de postos sinalizados de Wilcoxon",
+        description:
+          "Cole dados emparelhados de antes e depois para calcular a estatística de Wilcoxon, as somas dos postos positivos e negativos e um valor p bilateral.",
+      },
+      ru: {
+        name: "Калькулятор критерия знаковых рангов Уилкоксона",
+        description:
+          "Вставьте парные данные до и после измерения, чтобы рассчитать статистику критерия Уилкоксона, суммы положительных и отрицательных рангов и двустороннее p-значение.",
+      },
+      sv: {
+        name: "Kalkylator för Wilcoxons teckenrangtest",
+        description:
+          "Klistra in parade före- och eftermätningar för att beräkna Wilcoxon-statistikan, positiva och negativa rangsummor och ett tvåsidigt p-värde.",
+      },
+      th: {
+        name: "เครื่องคำนวณการทดสอบอันดับเครื่องหมายวิลคอกซัน",
+        description:
+          "วางข้อมูลก่อนและหลังแบบจับคู่เพื่อคำนวณสถิติอันดับเครื่องหมายวิลคอกซัน ผลรวมอันดับบวกและลบ และค่า p แบบสองด้าน",
+      },
+      tr: {
+        name: "Wilcoxon İşaretli Sıralar Testi Hesaplayıcı",
+        description:
+          "Wilcoxon işaretli sıralar istatistiğini, pozitif ve negatif sıra toplamlarını ve iki yönlü p değerini hesaplamak için eşleştirilmiş önce ve sonra verilerini yapıştırın.",
+      },
+      vi: {
+        name: "Máy tính kiểm định dấu hạng Wilcoxon",
+        description:
+          "Dán dữ liệu trước và sau theo cặp để tính thống kê dấu hạng Wilcoxon, tổng hạng dương, tổng hạng âm và giá trị p hai phía.",
+      },
+      "zh-CN": {
+        name: "Wilcoxon 符号秩检验计算器",
+        description:
+          "粘贴配对的前后数据，计算 Wilcoxon 符号秩统计量、正负秩和及双侧 p 值。",
+      },
+      "zh-TW": {
+        name: "Wilcoxon 符號等級檢定計算機",
+        description:
+          "貼上成對的前後資料，計算 Wilcoxon 符號等級統計量、正負等級和及雙尾 p 值。",
+      },
+    },
+    relatedGroups: ["data-statistics"],
+    relatedTools: [
+      "paired-t-test-calculator",
+      "mann-whitney-u-test-calculator",
+      "standard-deviation-percentile-calculator",
+    ],
+  },
+  {
     slug: "wind-chill-calculator",
     category: "science",
     icon: "wind",
@@ -385693,6 +385830,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "pomodoro-timer",
       "timer",
       "audio-spectrum-analyzer",
+    ],
+  },
+  "wilcoxon-signed-rank-test-calculator": {
+    slug: "wilcoxon-signed-rank-test-calculator",
+    category: "math",
+    icon: "chart-bar",
+    tags: [
+      "Wilcoxon signed-rank test",
+      "paired samples",
+      "matched pairs",
+      "before and after",
+      "nonparametric test",
+      "p-value",
+      "positive and negative ranks",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة اختبار ويلكوكسون للرتب الموقعة",
+        description:
+          "الصق بيانات مترابطة قبل القياس وبعده لحساب إحصائية ويلكوكسون للرتب الموقعة ومجموع الرتب الموجبة والسالبة والقيمة الاحتمالية ثنائية الطرف.",
+      },
+      de: {
+        name: "Wilcoxon-Vorzeichen-Rang-Test-Rechner",
+        description:
+          "Fügen Sie gepaarte Vorher-Nachher-Daten ein, um die Teststatistik, positive und negative Rangsummen und einen zweiseitigen p-Wert zu berechnen.",
+      },
+      en: {
+        name: "Wilcoxon Signed-Rank Test Calculator",
+        description:
+          "Paste paired before and after data to calculate the Wilcoxon signed-rank statistic, positive and negative rank sums and a two-sided p-value.",
+      },
+      es: {
+        name: "Calculadora de la prueba de rangos con signo de Wilcoxon",
+        description:
+          "Pega datos emparejados de antes y después para calcular el estadístico de Wilcoxon, las sumas de rangos positivos y negativos y un valor p bilateral.",
+      },
+      fr: {
+        name: "Calculateur du test des rangs signés de Wilcoxon",
+        description:
+          "Collez des données appariées avant et après pour calculer la statistique de Wilcoxon, les sommes des rangs positifs et négatifs et une valeur p bilatérale.",
+      },
+      he: {
+        name: "מחשבון מבחן וילקוקסון לסימנים ולדרגות",
+        description:
+          "הדביקו נתונים מזווגים מלפני ואחרי כדי לחשב את סטטיסטי מבחן וילקוקסון, סכומי הדרגות החיוביות והשליליות וערך p דו־צדדי.",
+      },
+      hi: {
+        name: "विल्कॉक्सन चिह्नित-रैंक परीक्षण कैलकुलेटर",
+        description:
+          "पहले और बाद के युग्मित डेटा चिपकाकर विल्कॉक्सन चिह्नित-रैंक सांख्यिकी, धनात्मक और ऋणात्मक रैंकों के योग और द्विपक्षीय p-मान की गणना करें।",
+      },
+      id: {
+        name: "Kalkulator Uji Peringkat Bertanda Wilcoxon",
+        description:
+          "Tempel data sebelum dan sesudah yang berpasangan untuk menghitung statistik peringkat bertanda Wilcoxon, jumlah peringkat positif dan negatif, serta nilai p dua sisi.",
+      },
+      it: {
+        name: "Calcolatore del test dei ranghi con segno di Wilcoxon",
+        description:
+          "Incolla dati appaiati prima e dopo per calcolare la statistica di Wilcoxon, le somme dei ranghi positivi e negativi e un valore p bilaterale.",
+      },
+      ja: {
+        name: "Wilcoxonの符号付順位検定計算機",
+        description:
+          "対応する前後のデータを貼り付け、Wilcoxonの符号付順位統計量、正負の順位和、両側p値を計算します。",
+      },
+      ko: {
+        name: "Wilcoxon 부호순위 검정 계산기",
+        description:
+          "대응되는 전후 데이터를 붙여 넣어 Wilcoxon 부호순위 통계량, 양과 음의 순위 합, 양측 p값을 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Ujian Pangkat Bertanda Wilcoxon",
+        description:
+          "Tampal data sebelum dan selepas berpasangan untuk mengira statistik pangkat bertanda Wilcoxon, jumlah pangkat positif dan negatif serta nilai p dua hala.",
+      },
+      nl: {
+        name: "Wilcoxon-rangtekentoets berekenen",
+        description:
+          "Plak gepaarde voor- en nametingen om de Wilcoxon-toetsingsgrootheid, positieve en negatieve rangsommen en een tweezijdige p-waarde te berekenen.",
+      },
+      no: {
+        name: "Kalkulator for Wilcoxons fortegnede rangtest",
+        description:
+          "Lim inn parede før- og ettermålinger for å beregne Wilcoxon-statistikken, positive og negative rangsummer og en tosidig p-verdi.",
+      },
+      pl: {
+        name: "Kalkulator testu Wilcoxona dla par obserwacji",
+        description:
+          "Wklej sparowane dane przed i po pomiarze, aby obliczyć statystykę testu Wilcoxona, sumy rang dodatnich i ujemnych oraz dwustronną wartość p.",
+      },
+      pt: {
+        name: "Calculadora do teste de postos sinalizados de Wilcoxon",
+        description:
+          "Cole dados emparelhados de antes e depois para calcular a estatística de Wilcoxon, as somas dos postos positivos e negativos e um valor p bilateral.",
+      },
+      ru: {
+        name: "Калькулятор критерия знаковых рангов Уилкоксона",
+        description:
+          "Вставьте парные данные до и после измерения, чтобы рассчитать статистику критерия Уилкоксона, суммы положительных и отрицательных рангов и двустороннее p-значение.",
+      },
+      sv: {
+        name: "Kalkylator för Wilcoxons teckenrangtest",
+        description:
+          "Klistra in parade före- och eftermätningar för att beräkna Wilcoxon-statistikan, positiva och negativa rangsummor och ett tvåsidigt p-värde.",
+      },
+      th: {
+        name: "เครื่องคำนวณการทดสอบอันดับเครื่องหมายวิลคอกซัน",
+        description:
+          "วางข้อมูลก่อนและหลังแบบจับคู่เพื่อคำนวณสถิติอันดับเครื่องหมายวิลคอกซัน ผลรวมอันดับบวกและลบ และค่า p แบบสองด้าน",
+      },
+      tr: {
+        name: "Wilcoxon İşaretli Sıralar Testi Hesaplayıcı",
+        description:
+          "Wilcoxon işaretli sıralar istatistiğini, pozitif ve negatif sıra toplamlarını ve iki yönlü p değerini hesaplamak için eşleştirilmiş önce ve sonra verilerini yapıştırın.",
+      },
+      vi: {
+        name: "Máy tính kiểm định dấu hạng Wilcoxon",
+        description:
+          "Dán dữ liệu trước và sau theo cặp để tính thống kê dấu hạng Wilcoxon, tổng hạng dương, tổng hạng âm và giá trị p hai phía.",
+      },
+      "zh-CN": {
+        name: "Wilcoxon 符号秩检验计算器",
+        description:
+          "粘贴配对的前后数据，计算 Wilcoxon 符号秩统计量、正负秩和及双侧 p 值。",
+      },
+      "zh-TW": {
+        name: "Wilcoxon 符號等級檢定計算機",
+        description:
+          "貼上成對的前後資料，計算 Wilcoxon 符號等級統計量、正負等級和及雙尾 p 值。",
+      },
+    },
+    relatedGroups: ["data-statistics"],
+    relatedTools: [
+      "paired-t-test-calculator",
+      "mann-whitney-u-test-calculator",
+      "standard-deviation-percentile-calculator",
     ],
   },
   "wind-chill-calculator": {

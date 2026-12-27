@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Uji Peringkat Bertanda Wilcoxon",
+  "description": "Tempel data sebelum dan sesudah yang berpasangan untuk menghitung statistik peringkat bertanda Wilcoxon, jumlah peringkat positif dan negatif, serta nilai p dua sisi."
+}

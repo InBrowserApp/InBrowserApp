@@ -1,0 +1,4 @@
+{
+  "name": "Wilcoxon 符号秩检验计算器",
+  "description": "粘贴配对的前后数据，计算 Wilcoxon 符号秩统计量、正负秩和及双侧 p 值。"
+}
