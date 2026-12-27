@@ -5933,6 +5933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "roof-pitch-calculator",
   },
   {
+    category: "math",
+    name: "Máy tính tấm lợp bitum",
+    slug: "roof-shingle-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Công cụ bố trí nội thất phòng",
     slug: "room-layout-planner",

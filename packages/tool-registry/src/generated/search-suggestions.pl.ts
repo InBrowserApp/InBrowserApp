@@ -5933,6 +5933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "roof-pitch-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator gontu bitumicznego",
+    slug: "roof-shingle-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Planer układu pokoju",
     slug: "room-layout-planner",

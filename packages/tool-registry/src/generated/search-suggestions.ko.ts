@@ -5933,6 +5933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "roof-pitch-calculator",
   },
   {
+    category: "math",
+    name: "지붕 슁글 계산기",
+    slug: "roof-shingle-calculator",
+  },
+  {
     category: "3d-cad",
     name: "방 배치 플래너",
     slug: "room-layout-planner",

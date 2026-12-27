@@ -5933,6 +5933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "roof-pitch-calculator",
   },
   {
+    category: "math",
+    name: "Calculateur de bardeaux de toiture",
+    slug: "roof-shingle-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Plan d’aménagement de pièce",
     slug: "room-layout-planner",

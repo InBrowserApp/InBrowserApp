@@ -5933,6 +5933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "roof-pitch-calculator",
   },
   {
+    category: "math",
+    name: "Dakshinglecalculator",
+    slug: "roof-shingle-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Kamerindeling planner",
     slug: "room-layout-planner",

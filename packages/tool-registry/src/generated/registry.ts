@@ -159630,6 +159630,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "roof-shingle-calculator",
+    category: "math",
+    secondaryCategories: ["3d-cad"],
+    icon: "house",
+    tags: [
+      "roof shingle calculator",
+      "asphalt shingles",
+      "roofing squares",
+      "shingle bundles",
+      "starter strips",
+      "hip and ridge caps",
+      "roofing materials",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة ألواح السقف الإسفلتية",
+        description:
+          "قدّر عدد حزم ألواح السقف الإسفلتية من مساحة السقف والهدر وتغطية المنتج. احسب مربعات التسقيف وحزم شرائط البداية وأغطية الأركان والحواف كلًا على حدة.",
+      },
+      de: {
+        name: "Dachschindel-Rechner",
+        description:
+          "Schätze Pakete mit Bitumenschindeln anhand von Dachfläche, Verschnitt und Deckfläche. Berechne Starterstreifen und First- und Gratschindeln separat.",
+      },
+      en: {
+        name: "Roof Shingle Calculator",
+        description:
+          "Estimate asphalt shingle bundles from roof area, waste and product coverage. Calculate roofing squares, starter strips and hip and ridge cap bundles separately.",
+      },
+      es: {
+        name: "Calculadora de tejas asfálticas",
+        description:
+          "Estima paquetes de tejas asfálticas según el área del tejado, el desperdicio y la cobertura del producto. Calcula por separado las tiras de inicio y las tejas de cumbrera y limatesa.",
+      },
+      fr: {
+        name: "Calculateur de bardeaux de toiture",
+        description:
+          "Estimez les paquets de bardeaux bitumés selon la surface du toit, les pertes et la couverture du produit. Calculez séparément les bandes de départ et les bardeaux de faîtage et d’arêtier.",
+      },
+      he: {
+        name: "מחשבון רעפי אספלט לגג",
+        description:
+          "אמדו חבילות רעפי אספלט לפי שטח הגג, פחת וכיסוי המוצר. חשבו בנפרד ריבועי קירוי וחבילות פסי התחלה וכיסויי רכסים.",
+      },
+      hi: {
+        name: "रूफ शिंगल कैलकुलेटर",
+        description:
+          "छत के क्षेत्रफल, अतिरिक्त सामग्री और उत्पाद की कवरेज से डामर शिंगल के बंडलों का अनुमान लगाएँ। रूफिंग स्क्वायर, स्टार्टर स्ट्रिप और रिज कैप के बंडल अलग से गिनें।",
+      },
+      id: {
+        name: "Kalkulator Sirap Atap",
+        description:
+          "Perkirakan jumlah bundel sirap aspal berdasarkan luas atap, susut, dan daya tutup produk. Hitung square atap, bundel sirap awal, serta penutup jurai dan bubungan secara terpisah.",
+      },
+      it: {
+        name: "Calcolatore di tegole bituminose",
+        description:
+          "Stima i pacchi di tegole bituminose in base alla superficie del tetto, allo sfrido e alla copertura del prodotto. Calcola separatamente strisce di partenza e tegole per colmi e displuvi.",
+      },
+      ja: {
+        name: "屋根シングル材計算機",
+        description:
+          "屋根面積、ロス率、製品の施工面積からアスファルトシングルの必要束数を見積もります。屋根のスクエア数、スターター材と棟包み材の束数も別々に計算します。",
+      },
+      ko: {
+        name: "지붕 슁글 계산기",
+        description:
+          "지붕 면적, 손실률과 제품 시공 면적을 바탕으로 아스팔트 슁글 묶음 수를 추정합니다. 루핑 스퀘어, 스타터와 용마루·추녀마루 덮개도 따로 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Kayap Bumbung",
+        description:
+          "Anggarkan bilangan berkas kayap asfalt berdasarkan luas bumbung, pembaziran dan liputan produk. Kira square bumbung, jalur permulaan dan penutup rabung secara berasingan.",
+      },
+      nl: {
+        name: "Dakshinglecalculator",
+        description:
+          "Schat het aantal pakken bitumenshingles op basis van dakoppervlak, snijverlies en dekking. Bereken startstroken en nok- en hoekkeperstukken afzonderlijk.",
+      },
+      no: {
+        name: "Kalkulator for takshingel",
+        description:
+          "Beregn antall pakker asfaltshingel ut fra takareal, svinn og produktets dekning. Beregn amerikanske takkvadrater, startstriper og møne- og valmshingel separat.",
+      },
+      pl: {
+        name: "Kalkulator gontu bitumicznego",
+        description:
+          "Oszacuj liczbę paczek gontu z powierzchni dachu, zapasu i wydajności produktu. Osobno oblicz kwadraty dekarskie, pasy startowe i gonty kalenicowe.",
+      },
+      pt: {
+        name: "Calculadora de telhas asfálticas",
+        description:
+          "Estime pacotes de telhas asfálticas pela área do telhado, desperdício e cobertura do produto. Calcule separadamente as faixas de arranque e as telhas de cumeeira e espigão.",
+      },
+      ru: {
+        name: "Калькулятор гибкой черепицы",
+        description:
+          "Оцените число упаковок битумной черепицы по площади крыши, запасу и покрытию продукта. Отдельно рассчитайте кровельные квадраты, стартовые полосы и коньково-карнизную черепицу.",
+      },
+      sv: {
+        name: "Takshingelkalkylator",
+        description:
+          "Beräkna antal paket asfaltshingel utifrån takyta, spill och produktens täckning. Beräkna startremsor och nock- och valmtäckning separat.",
+      },
+      th: {
+        name: "เครื่องคำนวณแผ่นหลังคาชิงเกิล",
+        description:
+          "ประมาณจำนวนห่อแผ่นหลังคาแอสฟัลต์ชิงเกิลจากพื้นที่หลังคา อัตราเผื่อเสีย และพื้นที่ครอบคลุมของผลิตภัณฑ์ พร้อมคำนวณสแควร์หลังคา แผ่นเริ่มต้น และแผ่นครอบสันแยกกัน",
+      },
+      tr: {
+        name: "Çatı Shingle Hesaplayıcı",
+        description:
+          "Çatı alanı, fire ve ürünün kaplama alanından asfalt shingle paketlerini tahmin edin. Çatı karelerini, başlangıç şeritlerini ve mahya paketlerini ayrı hesaplayın.",
+      },
+      vi: {
+        name: "Máy tính tấm lợp bitum",
+        description:
+          "Ước tính số bó tấm lợp bitum từ diện tích mái, hao hụt và độ phủ sản phẩm. Tính riêng số square, bó tấm lợp khởi đầu và tấm úp nóc, úp hông.",
+      },
+      "zh-CN": {
+        name: "沥青瓦用量计算器",
+        description:
+          "根据屋面实际坡面面积、损耗率和包装标注的铺设面积，估算主瓦采购包数。按檐口和屋脊长度分别计算起始瓦、脊瓦用量，支持公制和英制。",
+      },
+      "zh-TW": {
+        name: "瀝青瓦用量計算機",
+        description:
+          "輸入屋頂斜面面積、損耗率和包裝標示的鋪設面積，估算主瓦採購包數。另依屋簷及屋脊長度計算起始瓦和脊瓦用量，支援公制與英制。",
+      },
+    },
+    relatedGroups: ["construction-materials"],
+    relatedTools: [
+      "roof-pitch-calculator",
+      "area-calculator",
+      "siding-calculator",
+      "unit-converter",
+    ],
+  },
+  {
     slug: "room-layout-planner",
     category: "3d-cad",
     secondaryCategories: ["diagram"],
@@ -364950,6 +365089,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "right-triangle-calculator",
       "area-calculator",
       "board-foot-calculator",
+      "unit-converter",
+    ],
+  },
+  "roof-shingle-calculator": {
+    slug: "roof-shingle-calculator",
+    category: "math",
+    secondaryCategories: ["3d-cad"],
+    icon: "house",
+    tags: [
+      "roof shingle calculator",
+      "asphalt shingles",
+      "roofing squares",
+      "shingle bundles",
+      "starter strips",
+      "hip and ridge caps",
+      "roofing materials",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة ألواح السقف الإسفلتية",
+        description:
+          "قدّر عدد حزم ألواح السقف الإسفلتية من مساحة السقف والهدر وتغطية المنتج. احسب مربعات التسقيف وحزم شرائط البداية وأغطية الأركان والحواف كلًا على حدة.",
+      },
+      de: {
+        name: "Dachschindel-Rechner",
+        description:
+          "Schätze Pakete mit Bitumenschindeln anhand von Dachfläche, Verschnitt und Deckfläche. Berechne Starterstreifen und First- und Gratschindeln separat.",
+      },
+      en: {
+        name: "Roof Shingle Calculator",
+        description:
+          "Estimate asphalt shingle bundles from roof area, waste and product coverage. Calculate roofing squares, starter strips and hip and ridge cap bundles separately.",
+      },
+      es: {
+        name: "Calculadora de tejas asfálticas",
+        description:
+          "Estima paquetes de tejas asfálticas según el área del tejado, el desperdicio y la cobertura del producto. Calcula por separado las tiras de inicio y las tejas de cumbrera y limatesa.",
+      },
+      fr: {
+        name: "Calculateur de bardeaux de toiture",
+        description:
+          "Estimez les paquets de bardeaux bitumés selon la surface du toit, les pertes et la couverture du produit. Calculez séparément les bandes de départ et les bardeaux de faîtage et d’arêtier.",
+      },
+      he: {
+        name: "מחשבון רעפי אספלט לגג",
+        description:
+          "אמדו חבילות רעפי אספלט לפי שטח הגג, פחת וכיסוי המוצר. חשבו בנפרד ריבועי קירוי וחבילות פסי התחלה וכיסויי רכסים.",
+      },
+      hi: {
+        name: "रूफ शिंगल कैलकुलेटर",
+        description:
+          "छत के क्षेत्रफल, अतिरिक्त सामग्री और उत्पाद की कवरेज से डामर शिंगल के बंडलों का अनुमान लगाएँ। रूफिंग स्क्वायर, स्टार्टर स्ट्रिप और रिज कैप के बंडल अलग से गिनें।",
+      },
+      id: {
+        name: "Kalkulator Sirap Atap",
+        description:
+          "Perkirakan jumlah bundel sirap aspal berdasarkan luas atap, susut, dan daya tutup produk. Hitung square atap, bundel sirap awal, serta penutup jurai dan bubungan secara terpisah.",
+      },
+      it: {
+        name: "Calcolatore di tegole bituminose",
+        description:
+          "Stima i pacchi di tegole bituminose in base alla superficie del tetto, allo sfrido e alla copertura del prodotto. Calcola separatamente strisce di partenza e tegole per colmi e displuvi.",
+      },
+      ja: {
+        name: "屋根シングル材計算機",
+        description:
+          "屋根面積、ロス率、製品の施工面積からアスファルトシングルの必要束数を見積もります。屋根のスクエア数、スターター材と棟包み材の束数も別々に計算します。",
+      },
+      ko: {
+        name: "지붕 슁글 계산기",
+        description:
+          "지붕 면적, 손실률과 제품 시공 면적을 바탕으로 아스팔트 슁글 묶음 수를 추정합니다. 루핑 스퀘어, 스타터와 용마루·추녀마루 덮개도 따로 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Kayap Bumbung",
+        description:
+          "Anggarkan bilangan berkas kayap asfalt berdasarkan luas bumbung, pembaziran dan liputan produk. Kira square bumbung, jalur permulaan dan penutup rabung secara berasingan.",
+      },
+      nl: {
+        name: "Dakshinglecalculator",
+        description:
+          "Schat het aantal pakken bitumenshingles op basis van dakoppervlak, snijverlies en dekking. Bereken startstroken en nok- en hoekkeperstukken afzonderlijk.",
+      },
+      no: {
+        name: "Kalkulator for takshingel",
+        description:
+          "Beregn antall pakker asfaltshingel ut fra takareal, svinn og produktets dekning. Beregn amerikanske takkvadrater, startstriper og møne- og valmshingel separat.",
+      },
+      pl: {
+        name: "Kalkulator gontu bitumicznego",
+        description:
+          "Oszacuj liczbę paczek gontu z powierzchni dachu, zapasu i wydajności produktu. Osobno oblicz kwadraty dekarskie, pasy startowe i gonty kalenicowe.",
+      },
+      pt: {
+        name: "Calculadora de telhas asfálticas",
+        description:
+          "Estime pacotes de telhas asfálticas pela área do telhado, desperdício e cobertura do produto. Calcule separadamente as faixas de arranque e as telhas de cumeeira e espigão.",
+      },
+      ru: {
+        name: "Калькулятор гибкой черепицы",
+        description:
+          "Оцените число упаковок битумной черепицы по площади крыши, запасу и покрытию продукта. Отдельно рассчитайте кровельные квадраты, стартовые полосы и коньково-карнизную черепицу.",
+      },
+      sv: {
+        name: "Takshingelkalkylator",
+        description:
+          "Beräkna antal paket asfaltshingel utifrån takyta, spill och produktens täckning. Beräkna startremsor och nock- och valmtäckning separat.",
+      },
+      th: {
+        name: "เครื่องคำนวณแผ่นหลังคาชิงเกิล",
+        description:
+          "ประมาณจำนวนห่อแผ่นหลังคาแอสฟัลต์ชิงเกิลจากพื้นที่หลังคา อัตราเผื่อเสีย และพื้นที่ครอบคลุมของผลิตภัณฑ์ พร้อมคำนวณสแควร์หลังคา แผ่นเริ่มต้น และแผ่นครอบสันแยกกัน",
+      },
+      tr: {
+        name: "Çatı Shingle Hesaplayıcı",
+        description:
+          "Çatı alanı, fire ve ürünün kaplama alanından asfalt shingle paketlerini tahmin edin. Çatı karelerini, başlangıç şeritlerini ve mahya paketlerini ayrı hesaplayın.",
+      },
+      vi: {
+        name: "Máy tính tấm lợp bitum",
+        description:
+          "Ước tính số bó tấm lợp bitum từ diện tích mái, hao hụt và độ phủ sản phẩm. Tính riêng số square, bó tấm lợp khởi đầu và tấm úp nóc, úp hông.",
+      },
+      "zh-CN": {
+        name: "沥青瓦用量计算器",
+        description:
+          "根据屋面实际坡面面积、损耗率和包装标注的铺设面积，估算主瓦采购包数。按檐口和屋脊长度分别计算起始瓦、脊瓦用量，支持公制和英制。",
+      },
+      "zh-TW": {
+        name: "瀝青瓦用量計算機",
+        description:
+          "輸入屋頂斜面面積、損耗率和包裝標示的鋪設面積，估算主瓦採購包數。另依屋簷及屋脊長度計算起始瓦和脊瓦用量，支援公制與英制。",
+      },
+    },
+    relatedGroups: ["construction-materials"],
+    relatedTools: [
+      "roof-pitch-calculator",
+      "area-calculator",
+      "siding-calculator",
       "unit-converter",
     ],
   },
