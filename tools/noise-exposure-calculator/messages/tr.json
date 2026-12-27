@@ -1,0 +1,23 @@
+{
+  "hint": "Bir güne ait ayrı dönemleri girin. Yalnızca 80 ile 140 dBA arasındaki düzeyleri ekleyin.",
+  "period": "Dönem {n}",
+  "level": "Düzey (dBA)",
+  "hours": "Saat",
+  "minutes": "Dakika",
+  "remove": "{n}. dönemi kaldır",
+  "add": "Dönem ekle",
+  "clear": "Temizle",
+  "example": "Örnek dene",
+  "levelError": "80 ile 140 dBA arasında bir ses düzeyi girin.",
+  "timeError": "Tam saat (0–24) ve dakika (0–59) girin; toplam süre en az bir dakika olmalı.",
+  "dayError": "Toplam süre 24 saati aşamaz.",
+  "dose": "Günlük gürültü dozu",
+  "partial": "Doz",
+  "average": "8 saatlik zaman ağırlıklı ortalama",
+  "duration": "Kaydedilen süre (s:dd)",
+  "basis": "NIOSH · 8 saat için 85 dBA · 3 dB değişim oranı",
+  "note": "%100, önerilen günlük sınırdır. Daha düşük dozlar da risk taşır. Bu tahmin ani tepe düzeylerini değerlendiremez veya mevzuata uygunluğu belirleyemez.",
+  "copy": "Özeti kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Kopyalanamadı"
+}

@@ -1100,6 +1100,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "nft-metadata-viewer": () => import("@tool/nft-metadata-viewer/page"),
   "nifti-viewer": () => import("@tool/nifti-viewer/page"),
   "nmea-to-gpx-converter": () => import("@tool/nmea-to-gpx-converter/page"),
+  "noise-exposure-calculator": () =>
+    import("@tool/noise-exposure-calculator/page"),
   "normal-map-generator": () => import("@tool/normal-map-generator/page"),
   "note-frequency-calculator": () =>
     import("@tool/note-frequency-calculator/page"),

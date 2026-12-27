@@ -1,0 +1,23 @@
+{
+  "hint": "Voer afzonderlijke perioden van één dag in. Neem alleen niveaus van 80 tot 140 dBA mee.",
+  "period": "Periode {n}",
+  "level": "Niveau (dBA)",
+  "hours": "Uren",
+  "minutes": "Minuten",
+  "remove": "Periode {n} verwijderen",
+  "add": "Periode toevoegen",
+  "clear": "Wissen",
+  "example": "Voorbeeld proberen",
+  "levelError": "Voer een geluidsniveau van 80 tot 140 dBA in.",
+  "timeError": "Gebruik hele uren (0–24) en minuten (0–59), samen ten minste één minuut.",
+  "dayError": "De totale duur mag niet langer zijn dan 24 uur.",
+  "dose": "Dagelijkse geluidsdosis",
+  "partial": "Dosis",
+  "average": "Tijdgewogen gemiddelde over 8 uur",
+  "duration": "Geregistreerde tijd (h:mm)",
+  "basis": "NIOSH · 85 dBA gedurende 8 uur · 3 dB-uitwisselingsfactor",
+  "note": "100% is de aanbevolen dagelijkse grens. Ook lagere doses brengen risico’s mee. Deze schatting kan plotselinge pieken niet beoordelen en niet aantonen of aan voorschriften wordt voldaan.",
+  "copy": "Samenvatting kopiëren",
+  "copied": "Gekopieerd",
+  "copyFailed": "Kopiëren mislukt"
+}

@@ -1,0 +1,23 @@
+{
+  "hint": "Wprowadź osobne okresy z jednego dnia. Uwzględnij tylko poziomy od 80 do 140 dBA.",
+  "period": "Okres {n}",
+  "level": "Poziom (dBA)",
+  "hours": "Godziny",
+  "minutes": "Minuty",
+  "remove": "Usuń okres {n}",
+  "add": "Dodaj okres",
+  "clear": "Wyczyść",
+  "example": "Wypróbuj przykład",
+  "levelError": "Wprowadź poziom dźwięku od 80 do 140 dBA.",
+  "timeError": "Podaj pełne godziny (0–24) i minuty (0–59), łącznie co najmniej jedną minutę.",
+  "dayError": "Łączny czas nie może przekraczać 24 godzin.",
+  "dose": "Dzienna dawka hałasu",
+  "partial": "Dawka",
+  "average": "Średni poziom ważony czasem dla 8 godzin",
+  "duration": "Uwzględniony czas (g:mm)",
+  "basis": "NIOSH · 85 dBA przez 8 godzin · współczynnik wymiany 3 dB",
+  "note": "100% to zalecany limit dzienny. Niższe dawki również wiążą się z ryzykiem. To oszacowanie nie ocenia nagłych wartości szczytowych ani nie potwierdza zgodności z przepisami.",
+  "copy": "Kopiuj podsumowanie",
+  "copied": "Skopiowano",
+  "copyFailed": "Nie udało się skopiować"
+}

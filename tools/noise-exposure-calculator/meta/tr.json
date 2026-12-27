@@ -1,0 +1,4 @@
+{
+  "name": "Gürültü Maruziyeti Hesaplayıcı",
+  "description": "dBA düzeyleri ve sürelerinden günlük gürültü dozunu ve 8 saatlik zaman ağırlıklı ortalamayı hesaplayın. NIOSH 3 dB kuralına göre her dönemin katkısını görün."
+}

@@ -1,0 +1,23 @@
+{
+  "hint": "Masukkan setiap periode dalam satu hari secara terpisah. Sertakan hanya tingkat 80 hingga 140 dBA.",
+  "period": "Periode {n}",
+  "level": "Tingkat (dBA)",
+  "hours": "Jam",
+  "minutes": "Menit",
+  "remove": "Hapus periode {n}",
+  "add": "Tambah periode",
+  "clear": "Hapus semua",
+  "example": "Coba contoh",
+  "levelError": "Masukkan tingkat suara antara 80 dan 140 dBA.",
+  "timeError": "Masukkan jam (0–24) dan menit (0–59) dalam bilangan bulat, dengan total setidaknya satu menit.",
+  "dayError": "Total durasi tidak boleh melebihi 24 jam.",
+  "dose": "Dosis kebisingan harian",
+  "partial": "Dosis",
+  "average": "Rata-rata tertimbang waktu 8 jam",
+  "duration": "Waktu tercatat (jam:menit)",
+  "basis": "NIOSH · 85 dBA selama 8 jam · nilai tukar 3 dB",
+  "note": "100% adalah batas harian yang direkomendasikan. Dosis yang lebih rendah tetap berisiko. Perkiraan ini tidak dapat menilai puncak mendadak atau memastikan kepatuhan.",
+  "copy": "Salin ringkasan",
+  "copied": "Disalin",
+  "copyFailed": "Tidak dapat menyalin"
+}

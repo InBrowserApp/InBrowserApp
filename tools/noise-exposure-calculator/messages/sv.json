@@ -1,0 +1,23 @@
+{
+  "hint": "Ange separata perioder under en dag. Ta bara med nivåer från 80 till 140 dBA.",
+  "period": "Period {n}",
+  "level": "Nivå (dBA)",
+  "hours": "Timmar",
+  "minutes": "Minuter",
+  "remove": "Ta bort period {n}",
+  "add": "Lägg till period",
+  "clear": "Rensa",
+  "example": "Prova ett exempel",
+  "levelError": "Ange en ljudnivå från 80 till 140 dBA.",
+  "timeError": "Ange hela timmar (0–24) och minuter (0–59), sammanlagt minst en minut.",
+  "dayError": "Den totala tiden får inte överstiga 24 timmar.",
+  "dose": "Daglig bullerdos",
+  "partial": "Dos",
+  "average": "Tidsvägt medelvärde för 8 timmar",
+  "duration": "Registrerad tid (h:mm)",
+  "basis": "NIOSH · 85 dBA i 8 timmar · 3 dB utbytesfaktor",
+  "note": "100 % är den rekommenderade dagliga gränsen. Även lägre doser innebär risker. Uppskattningen kan inte bedöma plötsliga toppar eller fastställa om regler följs.",
+  "copy": "Kopiera sammanfattning",
+  "copied": "Kopierat",
+  "copyFailed": "Kunde inte kopiera"
+}

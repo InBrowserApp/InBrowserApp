@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator for støyeksponering",
+  "description": "Beregn daglig støydose og tidsvektet gjennomsnitt over 8 timer ut fra nivåer i dBA og varighet. Se bidraget fra hver periode etter NIOSHs 3 dB-regel."
+}

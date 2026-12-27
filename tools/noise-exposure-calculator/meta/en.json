@@ -1,0 +1,4 @@
+{
+  "name": "Noise Exposure Calculator",
+  "description": "Estimate daily noise dose and the 8-hour time-weighted average from dBA levels and durations. See how each period contributes using the NIOSH 3 dB rule."
+}

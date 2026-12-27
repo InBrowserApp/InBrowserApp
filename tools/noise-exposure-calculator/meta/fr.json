@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur d’exposition au bruit",
+  "description": "Estimez la dose quotidienne de bruit et la moyenne pondérée sur 8 heures à partir des niveaux en dBA et des durées. Visualisez la contribution de chaque période selon la règle des 3 dB du NIOSH."
+}

@@ -1,0 +1,23 @@
+{
+  "hint": "Legg inn separate perioder fra én dag. Ta bare med nivåer fra 80 til 140 dBA.",
+  "period": "Periode {n}",
+  "level": "Nivå (dBA)",
+  "hours": "Timer",
+  "minutes": "Minutter",
+  "remove": "Fjern periode {n}",
+  "add": "Legg til periode",
+  "clear": "Tøm",
+  "example": "Prøv et eksempel",
+  "levelError": "Angi et lydnivå fra 80 til 140 dBA.",
+  "timeError": "Bruk hele timer (0–24) og minutter (0–59), til sammen minst ett minutt.",
+  "dayError": "Den totale varigheten kan ikke overstige 24 timer.",
+  "dose": "Daglig støydose",
+  "partial": "Dose",
+  "average": "Tidsvektet gjennomsnitt over 8 timer",
+  "duration": "Registrert tid (h:mm)",
+  "basis": "NIOSH · 85 dBA i 8 timer · 3 dB utvekslingsfaktor",
+  "note": "100 % er anbefalt daglig grense. Lavere doser innebærer også risiko. Dette anslaget kan ikke vurdere plutselige topper eller fastslå om kravene er oppfylt.",
+  "copy": "Kopier sammendrag",
+  "copied": "Kopiert",
+  "copyFailed": "Kunne ikke kopiere"
+}

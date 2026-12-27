@@ -1,0 +1,4 @@
+{
+  "name": "Rekentool voor blootstelling aan lawaai",
+  "description": "Schat de dagelijkse geluidsdosis en het tijdgewogen gemiddelde over 8 uur op basis van niveaus in dBA en tijdsduur. Bekijk de bijdrage van elke periode volgens de 3 dB-regel van NIOSH."
+}

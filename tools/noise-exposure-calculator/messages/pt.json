@@ -1,0 +1,23 @@
+{
+  "hint": "Introduza os períodos separados de um dia. Inclua apenas níveis de 80 a 140 dBA.",
+  "period": "Período {n}",
+  "level": "Nível (dBA)",
+  "hours": "Horas",
+  "minutes": "Minutos",
+  "remove": "Remover período {n}",
+  "add": "Adicionar período",
+  "clear": "Limpar",
+  "example": "Experimentar um exemplo",
+  "levelError": "Introduza um nível sonoro de 80 a 140 dBA.",
+  "timeError": "Use horas inteiras (0–24) e minutos inteiros (0–59), num total de pelo menos um minuto.",
+  "dayError": "A duração total não pode exceder 24 horas.",
+  "dose": "Dose diária de ruído",
+  "partial": "Dose",
+  "average": "Média ponderada de 8 horas",
+  "duration": "Tempo registado (h:mm)",
+  "basis": "NIOSH · 85 dBA durante 8 horas · taxa de troca de 3 dB",
+  "note": "100% é o limite diário recomendado. Doses inferiores também apresentam riscos. Esta estimativa não permite avaliar picos súbitos nem determinar a conformidade regulamentar.",
+  "copy": "Copiar resumo",
+  "copied": "Copiado",
+  "copyFailed": "Não foi possível copiar"
+}

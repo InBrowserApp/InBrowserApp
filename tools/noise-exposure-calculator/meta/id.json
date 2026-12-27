@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Paparan Kebisingan",
+  "description": "Perkirakan dosis kebisingan harian dan rata-rata tertimbang waktu 8 jam dari tingkat dBA dan durasi. Lihat kontribusi setiap periode dengan aturan 3 dB NIOSH."
+}

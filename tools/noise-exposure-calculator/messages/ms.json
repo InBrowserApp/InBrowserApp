@@ -1,0 +1,23 @@
+{
+  "hint": "Masukkan setiap tempoh dalam satu hari secara berasingan. Masukkan aras 80 hingga 140 dBA sahaja.",
+  "period": "Tempoh {n}",
+  "level": "Aras (dBA)",
+  "hours": "Jam",
+  "minutes": "Minit",
+  "remove": "Buang tempoh {n}",
+  "add": "Tambah tempoh",
+  "clear": "Kosongkan",
+  "example": "Cuba contoh",
+  "levelError": "Masukkan aras bunyi antara 80 hingga 140 dBA.",
+  "timeError": "Masukkan jam (0–24) dan minit (0–59) sebagai nombor bulat, dengan jumlah sekurang-kurangnya satu minit.",
+  "dayError": "Jumlah tempoh tidak boleh melebihi 24 jam.",
+  "dose": "Dos bunyi bising harian",
+  "partial": "Dos",
+  "average": "Purata berpemberat masa 8 jam",
+  "duration": "Masa direkodkan (jam:minit)",
+  "basis": "NIOSH · 85 dBA selama 8 jam · kadar pertukaran 3 dB",
+  "note": "100% ialah had harian yang disyorkan. Dos yang lebih rendah masih berisiko. Anggaran ini tidak dapat menilai puncak mendadak atau menentukan pematuhan.",
+  "copy": "Salin ringkasan",
+  "copied": "Disalin",
+  "copyFailed": "Tidak dapat menyalin"
+}

@@ -1,0 +1,23 @@
+{
+  "hint": "Nhập riêng các khoảng trong một ngày. Chỉ tính mức từ 80 đến 140 dBA.",
+  "period": "Khoảng {n}",
+  "level": "Mức (dBA)",
+  "hours": "Giờ",
+  "minutes": "Phút",
+  "remove": "Xóa khoảng {n}",
+  "add": "Thêm khoảng",
+  "clear": "Xóa hết",
+  "example": "Thử ví dụ",
+  "levelError": "Nhập mức âm thanh từ 80 đến 140 dBA.",
+  "timeError": "Nhập số nguyên giờ (0–24) và phút (0–59), tổng ít nhất một phút.",
+  "dayError": "Tổng thời gian không được vượt quá 24 giờ.",
+  "dose": "Liều tiếng ồn hằng ngày",
+  "partial": "Liều",
+  "average": "Trung bình theo thời gian 8 giờ",
+  "duration": "Thời gian ghi nhận (giờ:phút)",
+  "basis": "NIOSH · 85 dBA trong 8 giờ · hệ số trao đổi 3 dB",
+  "note": "100% là giới hạn hằng ngày được khuyến nghị. Liều thấp hơn vẫn có rủi ro. Ước tính này không đánh giá được đỉnh âm đột ngột hoặc xác định việc tuân thủ.",
+  "copy": "Sao chép tóm tắt",
+  "copied": "Đã sao chép",
+  "copyFailed": "Không thể sao chép"
+}

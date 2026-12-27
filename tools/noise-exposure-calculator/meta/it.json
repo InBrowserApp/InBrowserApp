@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore dell’esposizione al rumore",
+  "description": "Stima la dose giornaliera di rumore e la media ponderata su 8 ore dai livelli in dBA e dalle durate. Visualizza il contributo di ogni periodo secondo la regola dei 3 dB del NIOSH."
+}

@@ -4298,6 +4298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nmea-to-gpx-converter",
   },
   {
+    category: "audio",
+    name: "噪音暴露計算機",
+    slug: "noise-exposure-calculator",
+  },
+  {
     category: "image",
     name: "法線貼圖產生器",
     slug: "normal-map-generator",

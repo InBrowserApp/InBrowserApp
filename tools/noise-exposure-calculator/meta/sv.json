@@ -1,0 +1,4 @@
+{
+  "name": "Kalkylator för bullerexponering",
+  "description": "Beräkna daglig bullerdos och tidsvägt medelvärde för 8 timmar utifrån nivåer i dBA och tidslängder. Se hur varje period bidrar enligt NIOSH:s 3 dB-regel."
+}

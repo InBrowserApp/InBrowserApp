@@ -111807,6 +111807,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "noise-exposure-calculator",
+    category: "audio",
+    secondaryCategories: ["science"],
+    icon: "ear",
+    tags: [
+      "noise exposure calculator",
+      "daily noise dose",
+      "occupational noise",
+      "time-weighted average",
+      "TWA",
+      "NIOSH",
+      "dBA",
+      "3 dB exchange rate",
+      "hearing protection",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة التعرض للضوضاء",
+        description:
+          "قدّر جرعة الضوضاء اليومية والمتوسط المرجح زمنياً على مدى 8 ساعات من مستويات الصوت بالديسيبل A ومدد التعرض، وتعرّف على مساهمة كل فترة وفق قاعدة NIOSH البالغة 3 ديسيبل.",
+      },
+      de: {
+        name: "Lärmexpositionsrechner",
+        description:
+          "Schätzen Sie die tägliche Lärmdosis und den zeitgewichteten 8-Stunden-Mittelwert anhand von dBA-Pegeln und Expositionszeiten. Sehen Sie, wie jeder Zeitraum nach der 3-dB-Regel des NIOSH beiträgt.",
+      },
+      en: {
+        name: "Noise Exposure Calculator",
+        description:
+          "Estimate daily noise dose and the 8-hour time-weighted average from dBA levels and durations. See how each period contributes using the NIOSH 3 dB rule.",
+      },
+      es: {
+        name: "Calculadora de exposición al ruido",
+        description:
+          "Calcula la dosis diaria de ruido y el promedio ponderado de 8 horas a partir de niveles en dBA y duraciones. Consulta la contribución de cada periodo según la regla de 3 dB de NIOSH.",
+      },
+      fr: {
+        name: "Calculateur d’exposition au bruit",
+        description:
+          "Estimez la dose quotidienne de bruit et la moyenne pondérée sur 8 heures à partir des niveaux en dBA et des durées. Visualisez la contribution de chaque période selon la règle des 3 dB du NIOSH.",
+      },
+      he: {
+        name: "מחשבון חשיפה לרעש",
+        description:
+          "הערכת מנת הרעש היומית והממוצע המשוקלל בזמן ל־8 שעות לפי רמות רעש ב־dBA ומשך החשיפה, ופירוט התרומה של כל פרק לפי כלל 3 הדציבלים של NIOSH.",
+      },
+      hi: {
+        name: "शोर जोखिम कैलकुलेटर",
+        description:
+          "dBA स्तर और अवधि से दैनिक शोर खुराक और 8 घंटे का समय-भारित औसत जानें। NIOSH के 3 dB नियम के अनुसार हर अवधि का योगदान देखें।",
+      },
+      id: {
+        name: "Kalkulator Paparan Kebisingan",
+        description:
+          "Perkirakan dosis kebisingan harian dan rata-rata tertimbang waktu 8 jam dari tingkat dBA dan durasi. Lihat kontribusi setiap periode dengan aturan 3 dB NIOSH.",
+      },
+      it: {
+        name: "Calcolatore dell’esposizione al rumore",
+        description:
+          "Stima la dose giornaliera di rumore e la media ponderata su 8 ore dai livelli in dBA e dalle durate. Visualizza il contributo di ogni periodo secondo la regola dei 3 dB del NIOSH.",
+      },
+      ja: {
+        name: "騒音ばく露計算機",
+        description:
+          "dBA の騒音レベルと時間から、1日の騒音ばく露量と8時間の時間加重平均を推定します。NIOSH の 3 dB ルールに基づき各時間帯の寄与を確認できます。",
+      },
+      ko: {
+        name: "소음 노출 계산기",
+        description:
+          "dBA 소음 수준과 지속 시간으로 하루 소음 노출량과 8시간 시간가중평균을 추정합니다. NIOSH 3 dB 규칙으로 각 구간의 기여도를 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Pendedahan Bunyi Bising",
+        description:
+          "Anggarkan dos bunyi bising harian dan purata berpemberat masa 8 jam daripada aras dBA dan tempoh. Lihat sumbangan setiap tempoh menggunakan peraturan 3 dB NIOSH.",
+      },
+      nl: {
+        name: "Rekentool voor blootstelling aan lawaai",
+        description:
+          "Schat de dagelijkse geluidsdosis en het tijdgewogen gemiddelde over 8 uur op basis van niveaus in dBA en tijdsduur. Bekijk de bijdrage van elke periode volgens de 3 dB-regel van NIOSH.",
+      },
+      no: {
+        name: "Kalkulator for støyeksponering",
+        description:
+          "Beregn daglig støydose og tidsvektet gjennomsnitt over 8 timer ut fra nivåer i dBA og varighet. Se bidraget fra hver periode etter NIOSHs 3 dB-regel.",
+      },
+      pl: {
+        name: "Kalkulator narażenia na hałas",
+        description:
+          "Oszacuj dzienną dawkę hałasu i średni poziom ważony czasem dla 8 godzin na podstawie poziomów dBA i czasu trwania. Sprawdź wkład każdego okresu według zasady 3 dB NIOSH.",
+      },
+      pt: {
+        name: "Calculadora de exposição ao ruído",
+        description:
+          "Estime a dose diária de ruído e a média ponderada de 8 horas a partir dos níveis em dBA e das durações. Veja a contribuição de cada período segundo a regra de 3 dB do NIOSH.",
+      },
+      ru: {
+        name: "Калькулятор воздействия шума",
+        description:
+          "Оцените суточную дозу шума и средневзвешенный за 8 часов уровень по значениям в dBA и длительности. Узнайте вклад каждого периода по правилу 3 дБ NIOSH.",
+      },
+      sv: {
+        name: "Kalkylator för bullerexponering",
+        description:
+          "Beräkna daglig bullerdos och tidsvägt medelvärde för 8 timmar utifrån nivåer i dBA och tidslängder. Se hur varje period bidrar enligt NIOSH:s 3 dB-regel.",
+      },
+      th: {
+        name: "เครื่องคำนวณการสัมผัสเสียงดัง",
+        description:
+          "ประมาณปริมาณเสียงสะสมรายวันและค่าเฉลี่ยถ่วงน้ำหนักตามเวลา 8 ชั่วโมงจากระดับเสียง dBA และระยะเวลา พร้อมดูสัดส่วนของแต่ละช่วงตามกฎ 3 dB ของ NIOSH",
+      },
+      tr: {
+        name: "Gürültü Maruziyeti Hesaplayıcı",
+        description:
+          "dBA düzeyleri ve sürelerinden günlük gürültü dozunu ve 8 saatlik zaman ağırlıklı ortalamayı hesaplayın. NIOSH 3 dB kuralına göre her dönemin katkısını görün.",
+      },
+      vi: {
+        name: "Máy tính mức phơi nhiễm tiếng ồn",
+        description:
+          "Ước tính liều tiếng ồn hằng ngày và mức trung bình theo thời gian 8 giờ từ mức dBA và thời gian tiếp xúc. Xem đóng góp của từng khoảng theo quy tắc 3 dB của NIOSH.",
+      },
+      "zh-CN": {
+        name: "噪声暴露计算器",
+        description:
+          "根据 dBA 声级和持续时间估算每日噪声剂量及 8 小时时间加权平均声级。使用 NIOSH 的 3 dB 规则查看各时段的贡献。",
+      },
+      "zh-TW": {
+        name: "噪音暴露計算機",
+        description:
+          "根據 dBA 音量與持續時間估算每日噪音劑量及 8 小時時間加權平均音量，並以 NIOSH 3 dB 規則查看各時段的貢獻。",
+      },
+    },
+  },
+  {
     slug: "normal-map-generator",
     category: "image",
     secondaryCategories: ["3d-cad"],
