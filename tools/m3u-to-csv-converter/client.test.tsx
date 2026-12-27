@@ -47,9 +47,13 @@ test("persists EXTGRP until a reset or per-entry group", async () => {
   expect(rows.map((r) => r[2])).toEqual(["Radio", "Radio", "", "Sport", ""])
 })
 test("protects formula cells and alternate delimiters", async () => {
-  const { rows, protected: guarded } = await read(
-    "#EXTINF:1,=1+2\n@file\nfolder;=3"
-  )
+  const {
+    rows,
+    preview,
+    protected: guarded,
+  } = await read("#EXTINF:1,=1+2\n@file\nfolder;=3")
+  expect(preview[0]?.slice(0, 2)).toEqual(["=1+2", "@file"])
+  expect(preview[1]?.[1]).toBe("folder;=3")
   expect(rows[0]?.slice(0, 2)).toEqual(["'=1+2", "'@file"])
   expect(rows[1]?.[1]).toBe("folder;'=3")
   expect(guarded).toBe(true)
@@ -103,6 +107,9 @@ test("exports all rows and removes stale results when replaced", async () => {
   const { container } = render(<Client lang="en" messages={m} />)
   fireEvent.click(screen.getByText(m.example))
   await screen.findByText(m.sampleTrack)
+  expect(document.activeElement).toBe(
+    screen.getByRole("button", { name: m.changeFile })
+  )
   const load = (s: string) =>
     fireEvent.change(container.querySelector("input")!, {
       target: { files: [file(s)] },

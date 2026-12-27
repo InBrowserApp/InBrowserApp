@@ -2,6 +2,7 @@ import { useRef, useState } from "react"
 import { FileDropPicker } from "@workspace/ui/components/tool/file-drop-picker"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Download, Eraser } from "@workspace/ui/icons"
+import { fitDownloadName } from "@workspace/ui/lib/fit-download-name"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { useWorkerTask } from "@workspace/ui/lib/use-worker-task"
 import type { Result } from "./core/playlist"
@@ -36,6 +37,7 @@ Music/walk.flac
 #EXTINF:-1 tvg-id="news.1" group-title="${m.sampleGroup}",${m.sampleChannel}
 https://example.org/live.m3u8
 Music/field.wav`
+    button.current?.focus()
     open(new File([sample], "playlist.m3u8"))
   }
   const data = result && "preview" in result ? result : undefined
@@ -94,7 +96,9 @@ Music/field.wav`
                   onClick={() =>
                     downloadBlob(
                       data.file,
-                      name.replace(/\.(m3u8?|txt)$/i, "") + ".csv"
+                      fitDownloadName(
+                        name.replace(/\.(m3u8?|txt)$/i, "") + ".csv"
+                      )
                     )
                   }
                 >
