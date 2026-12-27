@@ -157191,6 +157191,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "rent-vs-buy-calculator",
+    category: "finance",
+    icon: "house",
+    tags: [
+      "rent vs buy calculator",
+      "rent or buy a home",
+      "renting vs buying",
+      "rent vs mortgage",
+      "break even year",
+      "down payment",
+      "home appreciation",
+      "closing costs",
+      "opportunity cost",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مقارنة الإيجار وشراء المنزل",
+        description:
+          "قارن بين استئجار منزل وشرائه حسب مدة سكنك المتوقعة. اعرف النفقات الشهرية وقيمة الأصول المقدّرة بعد البيع وأول سنة يتفوّق الشراء في نهايتها.",
+      },
+      de: {
+        name: "Mieten oder kaufen? Vergleichsrechner",
+        description:
+          "Vergleiche die monatlichen Wohnkosten und das geschätzte Vermögen nach dem Verkauf. Sieh, in welchem Jahr sich der Kauf erstmals lohnt.",
+      },
+      en: {
+        name: "Rent vs. Buy Calculator",
+        description:
+          "Compare renting and buying a home over your planned stay. See monthly costs, estimated assets after a sale and the first year buying comes out ahead.",
+      },
+      es: {
+        name: "Calculadora de alquiler o compra de vivienda",
+        description:
+          "Compara cuánto pagarías al mes y qué patrimonio tendrías tras vender la vivienda. Averigua en qué año comprar supera por primera vez a alquilar.",
+      },
+      fr: {
+        name: "Acheter ou louer ? Simulateur immobilier",
+        description:
+          "Comparez les dépenses mensuelles et le patrimoine estimé après revente selon la durée d’occupation. Voyez en quelle année l’achat prend l’avantage.",
+      },
+      he: {
+        name: "מחשבון שכירות מול רכישת דירה",
+        description:
+          "השוו בין שכירות לקניית דירה לפי משך המגורים המתוכנן. בדקו את ההוצאות החודשיות, את שווי הנכסים אחרי מכירה ובסוף איזו שנה הרכישה משתלמת יותר לראשונה.",
+      },
+      hi: {
+        name: "घर किराए पर लें या खरीदें? तुलना कैलकुलेटर",
+        description:
+          "जितने साल आप घर में रहने वाले हैं, उस हिसाब से दोनों विकल्पों का मासिक खर्च और घर बेचने के बाद बचने वाली संपत्ति की तुलना करें। देखें कि किस साल खरीदने पर पहली बार ज़्यादा रकम बचती है।",
+      },
+      id: {
+        name: "Kalkulator Sewa atau Beli Rumah",
+        description:
+          "Bandingkan pengeluaran bulanan dan perkiraan aset setelah rumah dijual sesuai lama tinggal. Lihat kapan aset pembeli pertama kali melebihi aset penyewa.",
+      },
+      it: {
+        name: "Affitto o acquisto? Calcola cosa conviene",
+        description:
+          "Confronta le spese mensili e il patrimonio stimato dopo la vendita in base a quanti anni resterai nella casa. Scopri quando l’acquisto passa in vantaggio.",
+      },
+      ja: {
+        name: "賃貸・購入比較シミュレーション",
+        description:
+          "住む年数に合わせて、賃貸と持ち家の毎月の負担と売却後の資産額を比較。購入した場合の資産額が初めて賃貸を上回る年もわかります。",
+      },
+      ko: {
+        name: "월세 vs 매매 비교 계산기",
+        description:
+          "거주 예정 기간에 따라 월세와 매매의 월 지출과 집을 판 뒤 남는 자산을 비교하세요. 매매 쪽 자산이 처음으로 더 많아지는 해도 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Sewa atau Beli Rumah",
+        description:
+          "Bandingkan perbelanjaan bulanan dan anggaran aset selepas rumah dijual mengikut tempoh menetap. Lihat tahun pertama aset pembeli melebihi aset penyewa.",
+      },
+      nl: {
+        name: "Huren of kopen? Bereken het verschil",
+        description:
+          "Vergelijk de maandlasten en het geschatte vermogen na verkoop voor je geplande woonduur. Bekijk in welk jaar kopen voor het eerst voordeliger uitpakt.",
+      },
+      no: {
+        name: "Eie eller leie bolig? Beregn forskjellen",
+        description:
+          "Sammenlign månedlige boutgifter og anslå hva du sitter igjen med etter salg. Se hvilket år det for første gang lønner seg å kjøpe.",
+      },
+      pl: {
+        name: "Wynajem czy kupno mieszkania? Kalkulator",
+        description:
+          "Porównaj najem i zakup mieszkania na planowany okres zamieszkania. Sprawdź miesięczne wydatki, szacowany majątek po sprzedaży i rok, w którym zakup po raz pierwszy daje przewagę.",
+      },
+      pt: {
+        name: "Simulador de aluguel ou compra de imóvel",
+        description:
+          "Compare os gastos mensais e o patrimônio estimado após a venda pelo tempo que pretende morar no imóvel. Veja em que ano a compra leva vantagem pela primeira vez.",
+      },
+      ru: {
+        name: "Калькулятор аренды и покупки жилья",
+        description:
+          "Что выгоднее — снимать или купить жильё? Сравните расходы за месяц и сумму, которая останется после продажи. Узнайте, в каком году покупка впервые окажется выгоднее.",
+      },
+      sv: {
+        name: "Hyra eller köpa bostad? Räkna på skillnaden",
+        description:
+          "Jämför månadsutgifterna och beräkna hur mycket du har kvar efter en försäljning. Se vilket år det för första gången lönar sig att köpa.",
+      },
+      th: {
+        name: "เครื่องคำนวณเปรียบเทียบเช่าหรือซื้อบ้าน",
+        description:
+          "เปรียบเทียบค่าใช้จ่ายรายเดือนและทรัพย์สินที่คาดว่าจะเหลือหลังขายบ้านตามระยะเวลาที่วางแผนจะอยู่ ดูว่าปีไหนผู้ซื้อเริ่มมีทรัพย์สินมากกว่าผู้เช่า",
+      },
+      tr: {
+        name: "Ev almak mı, kiralamak mı? Maliyet hesaplama",
+        description:
+          "Oturacağınız süreye göre kiralama ve ev satın alma seçeneklerini karşılaştırın. Aylık giderleri, satış sonrası tahmini birikimi ve satın almanın ilk kez öne geçtiği yılı görün.",
+      },
+      vi: {
+        name: "Công cụ so sánh thuê và mua nhà",
+        description:
+          "So sánh chi phí hằng tháng và tài sản ước tính sau khi bán nhà theo thời gian dự định ở. Xem năm đầu tiên người mua có nhiều tài sản hơn người thuê.",
+      },
+      "zh-CN": {
+        name: "租房买房对比计算器",
+        description:
+          "打算住几年？对比租房和买房的每月开销、卖房后双方的预计资产，看看买房在哪一年首次占优。",
+      },
+      "zh-TW": {
+        name: "租屋買房比較試算",
+        description:
+          "依預計居住年數，比較租屋和買房每月的支出，以及賣屋後雙方的預估資產，看看哪一年底買房首次較有利。",
+      },
+    },
+  },
+  {
     slug: "rental-yield-calculator",
     category: "finance",
     icon: "building-2",

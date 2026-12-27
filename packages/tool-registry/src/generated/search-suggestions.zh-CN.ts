@@ -6029,6 +6029,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "租房买房对比计算器",
+    slug: "rent-vs-buy-calculator",
+  },
+  {
+    category: "finance",
     name: "租金回报率计算器",
     slug: "rental-yield-calculator",
   },

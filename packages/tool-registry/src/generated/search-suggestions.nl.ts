@@ -6029,6 +6029,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Huren of kopen? Bereken het verschil",
+    slug: "rent-vs-buy-calculator",
+  },
+  {
+    category: "finance",
     name: "Huurrendement berekenen",
     slug: "rental-yield-calculator",
   },

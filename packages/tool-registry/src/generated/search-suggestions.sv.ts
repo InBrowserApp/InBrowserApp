@@ -6029,6 +6029,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Hyra eller köpa bostad? Räkna på skillnaden",
+    slug: "rent-vs-buy-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkylator för hyresavkastning",
     slug: "rental-yield-calculator",
   },

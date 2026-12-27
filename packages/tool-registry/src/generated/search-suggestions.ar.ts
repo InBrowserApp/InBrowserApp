@@ -6029,6 +6029,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "حاسبة مقارنة الإيجار وشراء المنزل",
+    slug: "rent-vs-buy-calculator",
+  },
+  {
+    category: "finance",
     name: "حاسبة العائد الإيجاري",
     slug: "rental-yield-calculator",
   },

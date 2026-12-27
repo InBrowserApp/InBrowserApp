@@ -6029,6 +6029,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Công cụ so sánh thuê và mua nhà",
+    slug: "rent-vs-buy-calculator",
+  },
+  {
+    category: "finance",
     name: "Máy tính tỷ suất lợi nhuận cho thuê",
     slug: "rental-yield-calculator",
   },

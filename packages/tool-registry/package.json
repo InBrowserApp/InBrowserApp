@@ -1212,6 +1212,7 @@
     "@tool/remove-powerpoint-notes": "workspace:*",
     "@tool/rename-photos-by-date": "workspace:*",
     "@tool/rent-affordability-calculator": "workspace:*",
+    "@tool/rent-vs-buy-calculator": "workspace:*",
     "@tool/rental-yield-calculator": "workspace:*",
     "@tool/reorder-point-calculator": "workspace:*",
     "@tool/resistor-color-code-calculator": "workspace:*",

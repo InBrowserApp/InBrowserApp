@@ -6029,6 +6029,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Ev almak mı, kiralamak mı? Maliyet hesaplama",
+    slug: "rent-vs-buy-calculator",
+  },
+  {
+    category: "finance",
     name: "Kira Getirisi Hesaplama",
     slug: "rental-yield-calculator",
   },

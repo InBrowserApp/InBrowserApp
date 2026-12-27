@@ -6029,6 +6029,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "เครื่องคำนวณเปรียบเทียบเช่าหรือซื้อบ้าน",
+    slug: "rent-vs-buy-calculator",
+  },
+  {
+    category: "finance",
     name: "เครื่องคำนวณผลตอบแทนค่าเช่า",
     slug: "rental-yield-calculator",
   },

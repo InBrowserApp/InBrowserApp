@@ -6029,6 +6029,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Eie eller leie bolig? Beregn forskjellen",
+    slug: "rent-vs-buy-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator for utleieavkastning",
     slug: "rental-yield-calculator",
   },

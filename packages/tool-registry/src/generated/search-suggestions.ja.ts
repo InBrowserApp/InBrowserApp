@@ -6029,6 +6029,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "賃貸・購入比較シミュレーション",
+    slug: "rent-vs-buy-calculator",
+  },
+  {
+    category: "finance",
     name: "不動産賃貸利回り計算",
     slug: "rental-yield-calculator",
   },
