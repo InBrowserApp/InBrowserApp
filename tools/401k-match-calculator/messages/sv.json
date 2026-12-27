@@ -24,7 +24,7 @@
   "empty": "Ange lön, insättningsgrad och villkor för arbetsgivarbidraget.",
   "badPay": "Ange ett positivt belopp under en miljard dollar med högst två decimaler.",
   "badRate": "Ange 0 till 100 med högst två decimaler.",
-  "badMatch": "Ange en grad över 0 och högst 1 000 % med högst två decimaler.",
+  "badMatch": "Ange en grad över 0 och högst 1000 % med högst två decimaler.",
   "badBand": "Ange en andel över 0 och högst 100 med högst två decimaler.",
   "tooWide": "De två löneandelarna får inte tillsammans överstiga 100 %.",
   "copy": "Kopiera resultat",

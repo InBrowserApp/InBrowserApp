@@ -5,7 +5,7 @@ import { Input } from "@workspace/ui/components/ui/input"
 import { Label } from "@workspace/ui/components/ui/label"
 import { BookOpen, Eraser } from "@workspace/ui/icons"
 import {
-  baseFields,
+  activeFields,
   secondFields,
   calculate,
   example,
@@ -48,7 +48,7 @@ export default function MatchCalculator({
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const [input, setInput] = useState(example)
-  const fields = input.tiered ? [...baseFields, ...secondFields] : baseFields
+  const fields = activeFields(input.tiered)
   const blank = fields.every((k) => !input[k].trim())
   const { errors, result } = calculate(input, lang)
   const dollars = new Intl.NumberFormat(lang, {
@@ -178,7 +178,7 @@ export default function MatchCalculator({
           />
         </div>
         <p role="status" className="sr-only">
-          {stats.length > 0 && line(...stats[0]!)}
+          {stats[0] && line(...stats[0])}
         </p>
         {result ? (
           <dl className="divide-y tabular-nums">

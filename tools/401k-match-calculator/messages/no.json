@@ -24,7 +24,7 @@
   "empty": "Oppgi lønn, innbetalingssats og vilkår for arbeidsgiverbidrag.",
   "badPay": "Oppgi et positivt beløp under én milliard dollar med høyst to desimaler.",
   "badRate": "Oppgi 0 til 100 med høyst to desimaler.",
-  "badMatch": "Oppgi en sats over 0 og opptil 1 000 % med høyst to desimaler.",
+  "badMatch": "Oppgi en sats over 0 og opptil 1000 % med høyst to desimaler.",
   "badBand": "Oppgi en prosentandel over 0 og opptil 100 med høyst to desimaler.",
   "tooWide": "De to lønnsandelene kan ikke overstige 100 % til sammen.",
   "copy": "Kopier resultater",

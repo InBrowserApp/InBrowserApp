@@ -93,3 +93,10 @@ it("rejects unsupported percentages and incomplete active tiers without leaking 
     expect(estimate(input)).toEqual({ errors: {} })
   expect(estimate({ next: "-1", match2: "x" })).toEqual(estimate({}))
 })
+it("accepts pay grouped with local spaces without treating fractions as thousands", () => {
+  for (const pay of ["60 000", "60\u202f000", "60\u00a0000"])
+    expect(estimate({ pay }, "fr").result).toEqual(estimate({}).result)
+  for (const pay of ["6 00", "60 000", "0,125"])
+    expect(estimate({ pay }, "en").errors.pay).toBe("badPay")
+  expect(estimate({ match: "1000" }, "de").result?.employer).toBe(24000)
+})

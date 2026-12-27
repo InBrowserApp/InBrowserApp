@@ -24,7 +24,7 @@
   "empty": "Vul uw loon, inlegpercentage en matchvoorwaarden in.",
   "badPay": "Vul een positief bedrag onder 1 miljard dollar in met maximaal twee decimalen.",
   "badRate": "Vul 0 tot en met 100 in met maximaal twee decimalen.",
-  "badMatch": "Vul een percentage boven 0 tot en met 1.000% in met maximaal twee decimalen.",
+  "badMatch": "Vul een percentage boven 0 tot en met 1000% in met maximaal twee decimalen.",
   "badBand": "Vul een percentage boven 0 tot en met 100 in met maximaal twee decimalen.",
   "tooWide": "De twee loonpercentages mogen samen niet meer dan 100% zijn.",
   "copy": "Resultaten kopiëren",

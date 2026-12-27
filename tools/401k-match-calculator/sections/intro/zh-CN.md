@@ -14,4 +14,4 @@
 
 此估算假设整个时段的缴款比例不变。如果计划逐次发薪配比，而你提前达到年度上限，可能错过之后的配比。有些计划会在年终进行补足调整（true-up）。请查看计划的资格、薪酬上限、四舍五入和归属规则。归属规则决定离职时你可以保留多少雇主缴款。
 
-估算不包括税费、投资回报、IRS 年度限额，也不包括雇主无条件提供的缴款。参见 [IRS 配比缴款示例](https://www.irs.gov/retirement-plans/matching-contributions-help-you-save-more-for-retirement)。如需进一步规划，可将总储蓄输入[复利计算器](../compound-interest-calculator/)，或用[退休计算器](../retirement-calculator/)检查目标。
+估算不包括税费、投资回报、IRS 年度限额，也不包括雇主无条件提供的缴款。参见 [IRS 配比缴款示例](https://www.irs.gov/retirement-plans/matching-contributions-help-you-save-more-for-retirement)。如需进一步规划，先将合计缴款换算为月均金额：例如每年 $3,600 ÷ 12 = 每月 $300，再输入[复利计算器](../compound-interest-calculator/)，或用[退休计算器](../retirement-calculator/)检查目标。

@@ -24,7 +24,7 @@
   "empty": "Masukkan gaji, kadar caruman dan syarat padanan.",
   "badPay": "Masukkan jumlah melebihi 0 dan kurang daripada $1 bilion, hingga dua tempat perpuluhan.",
   "badRate": "Masukkan 0 hingga 100, hingga dua tempat perpuluhan.",
-  "badMatch": "Masukkan kadar melebihi 0 hingga 1,000%, hingga dua tempat perpuluhan.",
+  "badMatch": "Masukkan kadar melebihi 0 hingga 1000%, hingga dua tempat perpuluhan.",
   "badBand": "Masukkan peratusan melebihi 0 hingga 100, hingga dua tempat perpuluhan.",
   "tooWide": "Jumlah kedua-dua peratus gaji tidak boleh melebihi 100%.",
   "copy": "Salin hasil",

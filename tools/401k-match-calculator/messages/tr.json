@@ -24,7 +24,7 @@
   "empty": "Maaşınızı, katkı oranınızı ve eşleştirme koşullarını girin.",
   "badPay": "Bir milyar dolardan küçük pozitif bir tutarı en fazla iki ondalık basamakla girin.",
   "badRate": "0 ile 100 arasında bir sayıyı en fazla iki ondalık basamakla girin.",
-  "badMatch": "0’dan büyük ve en fazla %1.000 olan bir oranı en fazla iki ondalık basamakla girin.",
+  "badMatch": "0’dan büyük ve en fazla %1000 olan bir oranı en fazla iki ondalık basamakla girin.",
   "badBand": "0’dan büyük ve en fazla 100 olan bir yüzdeyi en fazla iki ondalık basamakla girin.",
   "tooWide": "Maaşın iki yüzdesinin toplamı %100’ü aşamaz.",
   "copy": "Sonuçları kopyala",

@@ -24,7 +24,7 @@
   "empty": "Masukkan gaji, persentase kontribusi, dan ketentuan padanan.",
   "badPay": "Masukkan jumlah di atas 0 dan di bawah $1 miliar, maksimal dua angka desimal.",
   "badRate": "Masukkan 0 hingga 100, maksimal dua angka desimal.",
-  "badMatch": "Masukkan tingkat di atas 0 hingga 1.000%, maksimal dua angka desimal.",
+  "badMatch": "Masukkan tingkat di atas 0 hingga 1000%, maksimal dua angka desimal.",
   "badBand": "Masukkan persentase di atas 0 hingga 100, maksimal dua angka desimal.",
   "tooWide": "Jumlah kedua persentase gaji tidak boleh melebihi 100%.",
   "copy": "Salin hasil",

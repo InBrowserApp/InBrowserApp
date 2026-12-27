@@ -24,7 +24,7 @@
   "empty": "Informe salário, taxa de contribuição e condições da contrapartida.",
   "badPay": "Informe um valor positivo abaixo de 1 bilhão de dólares, com até duas casas decimais.",
   "badRate": "Informe um valor de 0 a 100 com até duas casas decimais.",
-  "badMatch": "Informe uma taxa acima de 0 e até 1.000%, com até duas casas decimais.",
+  "badMatch": "Informe uma taxa acima de 0 e até 1000%, com até duas casas decimais.",
   "badBand": "Informe uma porcentagem acima de 0 e até 100, com até duas casas decimais.",
   "tooWide": "As duas porcentagens do salário não podem somar mais de 100%.",
   "copy": "Copiar resultados",

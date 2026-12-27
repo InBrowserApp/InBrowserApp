@@ -1344,7 +1344,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       en: {
         name: "401(k) Match Calculator",
         description:
-          "Estimate your employer’s 401(k) match per paycheck or year. Compare one or two matching tiers and see how much more to contribute for the full match.",
+          "Estimate your employer’s 401(k) match per paycheck or year. Model a one- or two-tier match and see how much more to contribute for the full match.",
       },
       es: {
         name: "Calculadora de aportación patronal al 401(k)",

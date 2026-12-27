@@ -14,4 +14,4 @@
 
 この試算は期間中の拠出率が一定と仮定しています。給与ごとにマッチングするプランで年間上限に早く達すると、その後のマッチングを逃すことがあります。年末に差額を調整する true-up を行うプランもあります。加入資格、報酬上限、端数処理、退職時に雇用主の拠出をどれだけ保持できるかを決める権利確定の規則を確認してください。
 
-税金、運用益、IRS の年間上限、自身の拠出に関係なく行われる拠出は含みません。[IRS のマッチング拠出例](https://www.irs.gov/retirement-plans/matching-contributions-help-you-save-more-for-retirement)も参照してください。さらに計画するには、合計貯蓄額を[複利計算機](../compound-interest-calculator/)に入力するか、[退職計算機](../retirement-calculator/)で目標を確認できます。
+税金、運用益、IRS の年間上限、自身の拠出に関係なく行われる拠出は含みません。[IRS のマッチング拠出例](https://www.irs.gov/retirement-plans/matching-contributions-help-you-save-more-for-retirement)も参照してください。さらに計画するには、合計拠出額を月平均に換算してから（例えば年間 $3,600 ÷ 12 = 月 $300）、[複利計算機](../compound-interest-calculator/)に入力するか、[退職計算機](../retirement-calculator/)で目標を確認できます。

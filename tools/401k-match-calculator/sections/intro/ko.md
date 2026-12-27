@@ -14,4 +14,4 @@
 
 이 계산은 기간 내내 납입률이 일정하다고 가정합니다. 급여 지급마다 매칭하는 플랜에서 연간 한도에 일찍 도달하면 이후 매칭을 놓칠 수 있습니다. 일부 플랜은 연말에 차액을 정산합니다(true-up). 자격, 보수 한도, 반올림과 권리 확정 규칙을 확인하세요. 권리 확정은 퇴사할 때 고용주 납입액 중 얼마를 보유할 수 있는지 결정합니다.
 
-세금, 투자 수익, IRS 연간 한도와 본인 납입 여부와 관계없는 고용주 납입액은 제외합니다. [IRS 매칭 납입 예시](https://www.irs.gov/retirement-plans/matching-contributions-help-you-save-more-for-retirement)를 참고하세요. 더 계획하려면 합산 저축액을 [복리 계산기](../compound-interest-calculator/)에 입력하거나 [은퇴 계산기](../retirement-calculator/)로 목표를 확인하세요.
+세금, 투자 수익, IRS 연간 한도와 본인 납입 여부와 관계없는 고용주 납입액은 제외합니다. [IRS 매칭 납입 예시](https://www.irs.gov/retirement-plans/matching-contributions-help-you-save-more-for-retirement)를 참고하세요. 더 계획하려면 합산 납입액을 월평균으로 환산한 뒤(예: 연 $3,600 ÷ 12 = 월 $300) [복리 계산기](../compound-interest-calculator/)에 입력하거나 [은퇴 계산기](../retirement-calculator/)로 목표를 확인하세요.

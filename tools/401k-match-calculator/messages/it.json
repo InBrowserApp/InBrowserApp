@@ -24,7 +24,7 @@
   "empty": "Inserisci retribuzione, aliquota e condizioni di abbinamento.",
   "badPay": "Inserisci un importo positivo inferiore a un miliardo di dollari, con al massimo due decimali.",
   "badRate": "Inserisci un valore da 0 a 100 con al massimo due decimali.",
-  "badMatch": "Inserisci un’aliquota superiore a 0 e fino a 1.000%, con al massimo due decimali.",
+  "badMatch": "Inserisci un’aliquota superiore a 0 e fino a 1000%, con al massimo due decimali.",
   "badBand": "Inserisci una percentuale superiore a 0 e fino a 100, con al massimo due decimali.",
   "tooWide": "La somma delle due percentuali di retribuzione non può superare il 100%.",
   "copy": "Copia risultati",

@@ -24,7 +24,7 @@
   "empty": "Saisissez votre salaire, votre taux de cotisation et les conditions de contribution.",
   "badPay": "Saisissez un montant positif inférieur à un milliard de dollars, avec deux décimales au maximum.",
   "badRate": "Saisissez une valeur de 0 à 100 avec deux décimales au maximum.",
-  "badMatch": "Saisissez un taux supérieur à 0 et inférieur ou égal à 1 000 %, avec deux décimales au maximum.",
+  "badMatch": "Saisissez un taux supérieur à 0 et inférieur ou égal à 1000 %, avec deux décimales au maximum.",
   "badBand": "Saisissez un pourcentage supérieur à 0 et inférieur ou égal à 100, avec deux décimales au maximum.",
   "tooWide": "La somme des deux pourcentages du salaire ne peut dépasser 100 %.",
   "copy": "Copier les résultats",

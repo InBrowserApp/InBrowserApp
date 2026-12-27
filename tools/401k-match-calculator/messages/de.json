@@ -24,7 +24,7 @@
   "empty": "Geben Sie Gehalt, Beitragssatz und Zuschussbedingungen ein.",
   "badPay": "Geben Sie einen positiven Betrag unter 1 Milliarde USD mit höchstens zwei Dezimalstellen ein.",
   "badRate": "Geben Sie 0 bis 100 mit höchstens zwei Dezimalstellen ein.",
-  "badMatch": "Geben Sie einen Satz über 0 bis 1.000 % mit höchstens zwei Dezimalstellen ein.",
+  "badMatch": "Geben Sie einen Satz über 0 bis 1000 % mit höchstens zwei Dezimalstellen ein.",
   "badBand": "Geben Sie einen Prozentsatz über 0 bis 100 mit höchstens zwei Dezimalstellen ein.",
   "tooWide": "Die beiden Gehaltsanteile dürfen zusammen höchstens 100 % betragen.",
   "copy": "Ergebnisse kopieren",

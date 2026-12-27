@@ -24,7 +24,7 @@
   "empty": "Podaj wynagrodzenie, stopę składki i warunki dopłaty.",
   "badPay": "Podaj dodatnią kwotę poniżej miliarda dolarów, z maksymalnie dwoma miejscami po przecinku.",
   "badRate": "Podaj liczbę od 0 do 100, z maksymalnie dwoma miejscami po przecinku.",
-  "badMatch": "Podaj stawkę większą od 0 i nie większą niż 1 000%, z maksymalnie dwoma miejscami po przecinku.",
+  "badMatch": "Podaj stawkę większą od 0 i nie większą niż 1000%, z maksymalnie dwoma miejscami po przecinku.",
   "badBand": "Podaj wartość większą od 0 i nie większą niż 100, z maksymalnie dwoma miejscami po przecinku.",
   "tooWide": "Suma obu części wynagrodzenia nie może przekraczać 100%.",
   "copy": "Kopiuj wyniki",

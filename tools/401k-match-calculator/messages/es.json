@@ -24,7 +24,7 @@
   "empty": "Introduce tu salario, tasa de aportación y condiciones de contrapartida.",
   "badPay": "Introduce un importe positivo inferior a mil millones de dólares, con hasta dos decimales.",
   "badRate": "Introduce un valor entre 0 y 100 con hasta dos decimales.",
-  "badMatch": "Introduce una tasa superior a 0 y de hasta 1.000 %, con hasta dos decimales.",
+  "badMatch": "Introduce una tasa superior a 0 y de hasta 1000 %, con hasta dos decimales.",
   "badBand": "Introduce un porcentaje superior a 0 y de hasta 100, con hasta dos decimales.",
   "tooWide": "Los dos porcentajes del salario no pueden sumar más del 100 %.",
   "copy": "Copiar resultados",

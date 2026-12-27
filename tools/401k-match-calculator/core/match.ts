@@ -1,8 +1,11 @@
 import { parseDecimalText } from "@workspace/localized-number"
 import Decimal from "decimal.js"
 
-export const baseFields = ["pay", "rate", "match", "first"] as const
+const baseFields = ["pay", "rate", "match", "first"] as const
 export const secondFields = ["match2", "next"] as const
+export function activeFields(tiered: boolean) {
+  return tiered ? [...baseFields, ...secondFields] : baseFields
+}
 type Field = (typeof baseFields)[number] | (typeof secondFields)[number]
 export type Entries = Record<Field, string> & { tiered: boolean }
 export const example: Entries = {
@@ -27,15 +30,21 @@ type ErrorKey = (typeof rules)[Field] | "tooWide"
 export function calculate(input: Entries, lang: string) {
   const errors: Partial<Record<Field, ErrorKey>> = {}
   const values: Partial<Record<Field, Decimal>> = {}
-  for (const key of input.tiered
-    ? [...baseFields, ...secondFields]
-    : baseFields) {
-    const raw = input[key].trim()
+  for (const key of activeFields(input.tiered)) {
+    let raw = input[key].trim()
     if (!raw) continue
+    if (key === "pay" && /\s/.test(raw)) {
+      const group = new Intl.NumberFormat(lang)
+        .formatToParts(12345)
+        .find((part) => part.type === "group")!.value
+      if (!group.trim()) raw = raw.replace(/[ \u00a0\u202f]/g, group)
+    }
     const parsed =
       raw.length > 24
         ? null
-        : parseDecimalText(raw, lang, { allowGrouping: key === "pay" })
+        : parseDecimalText(raw, lang, {
+            allowGrouping: key === "pay" && !/^\+?[0٠०๐]/u.test(raw),
+          })
     const value =
       parsed?.kind === "valid" && /^\+?\d+(?:\.\d{0,2})?$/.test(parsed.value)
         ? new Decimal(parsed.value)
@@ -60,12 +69,13 @@ export function calculate(input: Entries, lang: string) {
 
   const threshold = first.plus(next ?? 0)
   const employerAt = (percent: Decimal) => {
-    const tier1 = Decimal.min(percent, first).times(match)
-    const tier2 = Decimal.max(
-      0,
-      Decimal.min(percent, threshold).minus(first)
-    ).times(match2 ?? 0)
-    return pay.times(tier1.plus(tier2)).div(10000).toDecimalPlaces(2)
+    const eligible = Decimal.min(percent, threshold)
+    const firstSlice = Decimal.min(eligible, first)
+    const secondSlice = eligible.minus(firstSlice)
+    const weighted = firstSlice
+      .times(match)
+      .plus(secondSlice.times(match2 ?? 0))
+    return pay.times(weighted).div(10000).toDecimalPlaces(2)
   }
   const employee = pay.times(rate).div(100).toDecimalPlaces(2)
   const employer = employerAt(rate)

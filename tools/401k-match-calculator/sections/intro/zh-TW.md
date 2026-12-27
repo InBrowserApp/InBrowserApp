@@ -14,4 +14,4 @@
 
 此估算假設整個期間的提撥比例不變。若計畫按每次發薪配比，而你提前達到年度上限，可能錯過之後的配比。有些計畫會在年終補足差額（true-up）。請查看計畫的資格、薪酬上限、四捨五入及歸屬規則；歸屬規則決定離職時可保留多少雇主提撥。
 
-估算不包括稅費、投資報酬、IRS 年度上限，也不包括不取決於個人提撥的雇主提撥。參見 [IRS 配比提撥範例](https://www.irs.gov/retirement-plans/matching-contributions-help-you-save-more-for-retirement)。如需進一步規劃，可將總儲蓄輸入[複利計算機](../compound-interest-calculator/)，或用[退休計算機](../retirement-calculator/)檢查目標。
+估算不包括稅費、投資報酬、IRS 年度上限，也不包括不取決於個人提撥的雇主提撥。參見 [IRS 配比提撥範例](https://www.irs.gov/retirement-plans/matching-contributions-help-you-save-more-for-retirement)。如需進一步規劃，先將合計提撥換算為月平均金額：例如每年 $3,600 ÷ 12 = 每月 $300，再輸入[複利計算機](../compound-interest-calculator/)，或用[退休計算機](../retirement-calculator/)檢查目標。
