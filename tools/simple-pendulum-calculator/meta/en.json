@@ -1,0 +1,4 @@
+{
+  "name": "Simple Pendulum Calculator",
+  "description": "Find pendulum period, frequency or length. Adjust gravity and the release angle to compare the full swing time with the small-angle approximation."
+}

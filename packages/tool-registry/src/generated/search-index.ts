@@ -163257,6 +163257,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "simple-pendulum-calculator",
+    category: "science",
+    icon: "timer",
+    tags: [
+      "simple pendulum",
+      "pendulum length",
+      "period of oscillation",
+      "pendulum frequency",
+      "gravity",
+      "small angle approximation",
+      "amplitude",
+      "physics",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة البندول البسيط",
+        description:
+          "احسب زمن دورة البندول أو تردده أو طوله. عدّل الجاذبية وزاوية الإطلاق لمقارنة زمن الدورة الكاملة بتقريب الزاوية الصغيرة.",
+      },
+      de: {
+        name: "Fadenpendel berechnen",
+        description:
+          "Berechne Schwingungsdauer, Frequenz oder Länge eines Pendels. Ändere Schwerebeschleunigung und Auslenkwinkel und vergleiche die volle Schwingungsdauer mit der Kleinwinkelnäherung.",
+      },
+      en: {
+        name: "Simple Pendulum Calculator",
+        description:
+          "Find pendulum period, frequency or length. Adjust gravity and the release angle to compare the full swing time with the small-angle approximation.",
+      },
+      es: {
+        name: "Calculadora de péndulo simple",
+        description:
+          "Calcula el periodo, la frecuencia o la longitud de un péndulo. Ajusta la gravedad y el ángulo de liberación para comparar el tiempo de oscilación completo con la aproximación de ángulo pequeño.",
+      },
+      fr: {
+        name: "Calculateur de pendule simple",
+        description:
+          "Calculez la période, la fréquence ou la longueur d’un pendule. Ajustez la gravité et l’angle de lâcher pour comparer la durée d’oscillation complète à l’approximation des petits angles.",
+      },
+      he: {
+        name: "מחשבון מטוטלת פשוטה",
+        description:
+          "חישוב זמן מחזור, תדירות או אורך מטוטלת. אפשר לשנות את הכבידה וזווית השחרור כדי להשוות את זמן המחזור המלא לקירוב הזווית הקטנה.",
+      },
+      hi: {
+        name: "सरल लोलक कैलकुलेटर",
+        description:
+          "लोलक का आवर्त काल, आवृत्ति या लंबाई निकालें। गुरुत्व और छोड़ने का कोण बदलकर पूरे दोलन के समय की तुलना छोटे कोण के सन्निकटन से करें।",
+      },
+      id: {
+        name: "Kalkulator Bandul Sederhana",
+        description:
+          "Hitung periode, frekuensi, atau panjang bandul. Ubah gravitasi dan sudut pelepasan untuk membandingkan waktu satu ayunan penuh dengan pendekatan sudut kecil.",
+      },
+      it: {
+        name: "Calcolatore del pendolo semplice",
+        description:
+          "Calcola periodo, frequenza o lunghezza di un pendolo. Regola la gravità e l’angolo di rilascio per confrontare il tempo di oscillazione completo con l’approssimazione per piccoli angoli.",
+      },
+      ja: {
+        name: "単振り子計算機",
+        description:
+          "単振り子の周期、振動数、長さを求めます。重力加速度と初期角度を調整し、完全な往復時間と微小角近似を比較できます。",
+      },
+      ko: {
+        name: "단진자 계산기",
+        description:
+          "단진자의 주기, 진동수 또는 길이를 구하세요. 중력가속도와 놓는 각도를 조정해 전체 왕복 시간과 작은 각도 근삿값을 비교합니다.",
+      },
+      ms: {
+        name: "Kalkulator Bandul Ringkas",
+        description:
+          "Cari tempoh, frekuensi atau panjang bandul. Laraskan graviti dan sudut pelepasan untuk membandingkan masa satu ayunan penuh dengan penghampiran sudut kecil.",
+      },
+      nl: {
+        name: "Slinger calculator",
+        description:
+          "Bereken de slingertijd, frequentie of lengte van een slinger. Pas zwaartekracht en loslaathoek aan en vergelijk de volledige slingertijd met de kleine-hoekbenadering.",
+      },
+      no: {
+        name: "Enkel pendel-kalkulator",
+        description:
+          "Finn en pendels periode, frekvens eller lengde. Juster tyngdeakselerasjon og utslagsvinkel og sammenlign full svingetid med småvinkeltilnærmingen.",
+      },
+      pl: {
+        name: "Kalkulator wahadła matematycznego",
+        description:
+          "Oblicz okres, częstotliwość lub długość wahadła. Zmień przyspieszenie grawitacyjne i kąt wychylenia, aby porównać pełny czas drgania z przybliżeniem małych kątów.",
+      },
+      pt: {
+        name: "Calculadora de pêndulo simples",
+        description:
+          "Calcule o período, a frequência ou o comprimento de um pêndulo. Ajuste a gravidade e o ângulo de soltura para comparar o tempo de oscilação completo com a aproximação de pequenos ângulos.",
+      },
+      ru: {
+        name: "Калькулятор математического маятника",
+        description:
+          "Найдите период, частоту или длину маятника. Изменяйте ускорение свободного падения и угол отклонения, сравнивая полный период с приближением малых углов.",
+      },
+      sv: {
+        name: "Enkel pendel-kalkylator",
+        description:
+          "Beräkna en pendels period, frekvens eller längd. Justera tyngdacceleration och utslagsvinkel och jämför hela svängtiden med småvinkelapproximationen.",
+      },
+      th: {
+        name: "เครื่องคำนวณลูกตุ้มอย่างง่าย",
+        description:
+          "หาคาบ ความถี่ หรือความยาวลูกตุ้ม ปรับความเร่งโน้มถ่วงและมุมปล่อยเพื่อเปรียบเทียบเวลาครบรอบกับค่าประมาณมุมเล็ก",
+      },
+      tr: {
+        name: "Basit Sarkaç Hesaplayıcı",
+        description:
+          "Sarkacın periyodunu, frekansını veya uzunluğunu hesaplayın. Tam salınım süresini küçük açı yaklaşımıyla karşılaştırmak için yerçekimini ve bırakma açısını ayarlayın.",
+      },
+      vi: {
+        name: "Máy tính con lắc đơn",
+        description:
+          "Tìm chu kỳ, tần số hoặc chiều dài con lắc. Điều chỉnh gia tốc trọng trường và góc thả để so sánh thời gian dao động toàn phần với phép gần đúng góc nhỏ.",
+      },
+      "zh-CN": {
+        name: "单摆计算器",
+        description:
+          "计算单摆周期、频率或摆长。调整重力加速度和释放角度，比较完整摆动周期与小角度近似值。",
+      },
+      "zh-TW": {
+        name: "單擺計算機",
+        description:
+          "計算單擺週期、頻率或擺長。調整重力加速度和釋放角度，比較完整擺動週期與小角度近似值。",
+      },
+    },
+  },
+  {
     slug: "siphash-128-2-4-hash-text-or-file",
     category: "crypto",
     icon: "lock",

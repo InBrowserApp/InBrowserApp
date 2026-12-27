@@ -1,0 +1,20 @@
+{
+  "known": "Bekannter Wert",
+  "length": "Pendellänge",
+  "period": "Schwingungsdauer",
+  "frequency": "Frequenz",
+  "unit": "Längeneinheit",
+  "gravity": "Schwerebeschleunigung",
+  "angle": "Auslenkwinkel",
+  "hint": "Miss von der nach unten gerichteten Senkrechten. Leer lassen für die Kleinwinkelnäherung.",
+  "half": "Halbe Schwingungsdauer",
+  "increase": "Zunahme gegenüber kleinen Winkeln",
+  "positive": "Gib eine positive Zahl ohne Gruppierungstrennzeichen ein.",
+  "range": "Gib einen Winkel von 0° bis 90° ein.",
+  "limit": "Verwende weniger extreme Werte, damit das Ergebnis im Bereich bleibt.",
+  "empty": "Gib den bekannten Wert und die Schwerebeschleunigung ein.",
+  "reset": "Zurücksetzen",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

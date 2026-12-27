@@ -6263,6 +6263,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "simple-interest-calculator",
   },
   {
+    category: "science",
+    name: "Калькулятор математического маятника",
+    slug: "simple-pendulum-calculator",
+  },
+  {
     category: "crypto",
     name: "Хеш SipHash-128-2-4 для текста или файла",
     slug: "siphash-128-2-4-hash-text-or-file",

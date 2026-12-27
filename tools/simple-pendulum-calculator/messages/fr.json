@@ -1,0 +1,20 @@
+{
+  "known": "Valeur connue",
+  "length": "Longueur du pendule",
+  "period": "Période",
+  "frequency": "Fréquence",
+  "unit": "Unité de longueur",
+  "gravity": "Accélération de la pesanteur",
+  "angle": "Angle de lâcher",
+  "hint": "Mesurez depuis la verticale descendante. Laissez vide pour l’approximation des petits angles.",
+  "half": "Demi-période",
+  "increase": "Augmentation de période par rapport aux petits angles",
+  "positive": "Saisissez un nombre positif sans séparateur de milliers.",
+  "range": "Saisissez un angle de 0° à 90°.",
+  "limit": "Utilisez des valeurs moins extrêmes pour garder le résultat dans la plage.",
+  "empty": "Saisissez la valeur connue et la pesanteur.",
+  "reset": "Réinitialiser",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

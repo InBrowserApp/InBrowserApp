@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de pêndulo simples",
+  "description": "Calcule o período, a frequência ou o comprimento de um pêndulo. Ajuste a gravidade e o ângulo de soltura para comparar o tempo de oscilação completo com a aproximação de pequenos ângulos."
+}

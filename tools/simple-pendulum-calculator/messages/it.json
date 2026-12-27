@@ -1,0 +1,20 @@
+{
+  "known": "Valore noto",
+  "length": "Lunghezza del pendolo",
+  "period": "Periodo",
+  "frequency": "Frequenza",
+  "unit": "Unità di lunghezza",
+  "gravity": "Accelerazione di gravità",
+  "angle": "Angolo di rilascio",
+  "hint": "Misura dalla verticale verso il basso. Lascia vuoto per l’approssimazione per piccoli angoli.",
+  "half": "Semiperiodo",
+  "increase": "Aumento del periodo rispetto ai piccoli angoli",
+  "positive": "Inserisci un numero positivo senza separatori delle migliaia.",
+  "range": "Inserisci un angolo da 0° a 90°.",
+  "limit": "Usa valori meno estremi per mantenere il risultato nell’intervallo.",
+  "empty": "Inserisci il valore noto e la gravità.",
+  "reset": "Ripristina",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

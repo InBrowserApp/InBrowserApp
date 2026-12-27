@@ -1,0 +1,20 @@
+{
+  "known": "Giá trị đã biết",
+  "length": "Chiều dài con lắc",
+  "period": "Chu kỳ",
+  "frequency": "Tần số",
+  "unit": "Đơn vị chiều dài",
+  "gravity": "Gia tốc trọng trường",
+  "angle": "Góc thả",
+  "hint": "Đo từ phương thẳng đứng hướng xuống. Để trống để dùng phép gần đúng góc nhỏ.",
+  "half": "Nửa chu kỳ",
+  "increase": "Mức tăng chu kỳ so với góc nhỏ",
+  "positive": "Nhập số dương không có dấu phân cách hàng nghìn.",
+  "range": "Nhập góc từ 0° đến 90°.",
+  "limit": "Dùng các giá trị bớt cực đoan để kết quả nằm trong phạm vi.",
+  "empty": "Nhập giá trị đã biết và gia tốc trọng trường.",
+  "reset": "Đặt lại",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

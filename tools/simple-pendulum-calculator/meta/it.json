@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del pendolo semplice",
+  "description": "Calcola periodo, frequenza o lunghezza di un pendolo. Regola la gravità e l’angolo di rilascio per confrontare il tempo di oscillazione completo con l’approssimazione per piccoli angoli."
+}

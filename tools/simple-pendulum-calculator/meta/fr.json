@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de pendule simple",
+  "description": "Calculez la période, la fréquence ou la longueur d’un pendule. Ajustez la gravité et l’angle de lâcher pour comparer la durée d’oscillation complète à l’approximation des petits angles."
+}

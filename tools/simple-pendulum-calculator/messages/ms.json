@@ -1,0 +1,20 @@
+{
+  "known": "Nilai diketahui",
+  "length": "Panjang bandul",
+  "period": "Tempoh",
+  "frequency": "Frekuensi",
+  "unit": "Unit panjang",
+  "gravity": "Pecutan graviti",
+  "angle": "Sudut pelepasan",
+  "hint": "Ukur dari arah menegak ke bawah. Biarkan kosong untuk penghampiran sudut kecil.",
+  "half": "Separuh tempoh",
+  "increase": "Pertambahan tempoh berbanding sudut kecil",
+  "positive": "Masukkan nombor positif tanpa pemisah kumpulan digit.",
+  "range": "Masukkan sudut dari 0° hingga 90°.",
+  "limit": "Gunakan nilai yang kurang ekstrem supaya hasil kekal dalam julat.",
+  "empty": "Masukkan nilai diketahui dan graviti.",
+  "reset": "Set semula",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

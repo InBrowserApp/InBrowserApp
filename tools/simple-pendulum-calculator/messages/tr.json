@@ -1,0 +1,20 @@
+{
+  "known": "Bilinen değer",
+  "length": "Sarkaç uzunluğu",
+  "period": "Periyot",
+  "frequency": "Frekans",
+  "unit": "Uzunluk birimi",
+  "gravity": "Yerçekimi ivmesi",
+  "angle": "Bırakma açısı",
+  "hint": "Aşağı yönlü düşeyden ölçün. Küçük açı yaklaşımı için boş bırakın.",
+  "half": "Yarım periyot",
+  "increase": "Küçük açılara göre periyot artışı",
+  "positive": "Binlik ayırıcı olmadan pozitif bir sayı girin.",
+  "range": "0° ile 90° arasında bir açı girin.",
+  "limit": "Sonucu aralıkta tutmak için daha az uç değerler kullanın.",
+  "empty": "Bilinen değeri ve yerçekimini girin.",
+  "reset": "Sıfırla",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

@@ -1,0 +1,20 @@
+{
+  "known": "Known value",
+  "length": "Pendulum length",
+  "period": "Period",
+  "frequency": "Frequency",
+  "unit": "Length unit",
+  "gravity": "Gravitational acceleration",
+  "angle": "Release angle",
+  "hint": "Measure from the downward vertical. Leave blank for the small-angle approximation.",
+  "half": "Half-period",
+  "increase": "Period increase vs. small angles",
+  "positive": "Enter a positive number without grouping separators.",
+  "range": "Enter an angle from 0° to 90°.",
+  "limit": "Use less extreme values to keep the result in range.",
+  "empty": "Enter the known value and gravity.",
+  "reset": "Reset",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

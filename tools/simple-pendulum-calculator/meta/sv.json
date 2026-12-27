@@ -1,0 +1,4 @@
+{
+  "name": "Enkel pendel-kalkylator",
+  "description": "Beräkna en pendels period, frekvens eller längd. Justera tyngdacceleration och utslagsvinkel och jämför hela svängtiden med småvinkelapproximationen."
+}
