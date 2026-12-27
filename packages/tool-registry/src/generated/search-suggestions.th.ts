@@ -5863,6 +5863,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "saml-response-viewer",
   },
   {
+    category: "audio",
+    name: "เครื่องแปลงแซมเปิลเป็นมิลลิวินาที",
+    slug: "samples-to-ms-converter",
+  },
+  {
     category: "diagram",
     name: "เครื่องมือสร้างแผนภาพ Sankey",
     slug: "sankey-diagram-maker",

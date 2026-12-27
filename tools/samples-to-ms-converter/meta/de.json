@@ -1,0 +1,4 @@
+{
+  "name": "Samples in Millisekunden umrechnen",
+  "description": "Wandle Audio-Samples bei Abtastraten von 1 bis 1.000.000 Hz in Millisekunden und zurück um. Ermittle die nächste ganze Samplezahl und vergleiche Pufferdauern."
+}

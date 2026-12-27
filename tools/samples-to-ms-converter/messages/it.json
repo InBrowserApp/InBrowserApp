@@ -1,0 +1,18 @@
+{
+  "rate": "Frequenza di campionamento (Hz)",
+  "input": "Converti da",
+  "samples": "Campioni",
+  "ms": "Millisecondi",
+  "nearest": "Numero intero di campioni più vicino",
+  "actual": "Durata dopo l’arrotondamento",
+  "buffers": "Durata del buffer",
+  "note": "Un buffer alla frequenza scelta. La latenza totale dipende anche da interfaccia, driver e plug-in.",
+  "rateError": "Inserisci un intero da 1 a 1.000.000 Hz.",
+  "samplesError": "Inserisci un intero non negativo con al massimo 12 cifre.",
+  "msError": "Inserisci zero o più con al massimo 9 cifre prima della virgola e 6 dopo.",
+  "empty": "Inserisci frequenza e valore da convertire.",
+  "reset": "Reimposta",
+  "copy": "Copia",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

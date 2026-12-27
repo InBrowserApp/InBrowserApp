@@ -5863,6 +5863,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "saml-response-viewer",
   },
   {
+    category: "audio",
+    name: "Penukar Sampel kepada Milisaat",
+    slug: "samples-to-ms-converter",
+  },
+  {
     category: "diagram",
     name: "Pembuat Rajah Sankey",
     slug: "sankey-diagram-maker",

@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de muestras a milisegundos",
+  "description": "Convierte muestras de audio a ms y viceversa con frecuencias de 1 a 1.000.000 Hz. Calcula el número entero más cercano y compara duraciones de búfer."
+}

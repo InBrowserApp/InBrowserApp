@@ -5863,6 +5863,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "saml-response-viewer",
   },
   {
+    category: "audio",
+    name: "サンプル数とミリ秒の変換ツール",
+    slug: "samples-to-ms-converter",
+  },
+  {
     category: "diagram",
     name: "サンキーダイアグラム作成ツール",
     slug: "sankey-diagram-maker",

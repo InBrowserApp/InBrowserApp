@@ -5863,6 +5863,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "saml-response-viewer",
   },
   {
+    category: "audio",
+    name: "Công cụ đổi mẫu sang mili giây",
+    slug: "samples-to-ms-converter",
+  },
+  {
     category: "diagram",
     name: "Tạo sơ đồ Sankey",
     slug: "sankey-diagram-maker",

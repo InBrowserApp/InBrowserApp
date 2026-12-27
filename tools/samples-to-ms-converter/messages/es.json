@@ -1,0 +1,18 @@
+{
+  "rate": "Frecuencia de muestreo (Hz)",
+  "input": "Convertir desde",
+  "samples": "Muestras",
+  "ms": "Milisegundos",
+  "nearest": "Número entero de muestras más cercano",
+  "actual": "Duración tras redondear",
+  "buffers": "Duración del búfer",
+  "note": "Un búfer a la frecuencia elegida. La latencia total también depende de la interfaz, el controlador y los complementos.",
+  "rateError": "Introduce un entero de 1 a 1.000.000 Hz.",
+  "samplesError": "Introduce un entero no negativo de hasta 12 dígitos.",
+  "msError": "Introduce cero o más con hasta 9 dígitos enteros y 6 decimales.",
+  "empty": "Introduce una frecuencia de muestreo y un valor.",
+  "reset": "Restablecer",
+  "copy": "Copiar",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

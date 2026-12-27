@@ -1,0 +1,18 @@
+{
+  "rate": "Fréquence d’échantillonnage (Hz)",
+  "input": "Convertir depuis",
+  "samples": "Échantillons",
+  "ms": "Millisecondes",
+  "nearest": "Nombre entier d’échantillons le plus proche",
+  "actual": "Durée après arrondi",
+  "buffers": "Durée du tampon",
+  "note": "Un tampon à la fréquence choisie. La latence totale dépend aussi de l’interface, du pilote et des plug-ins.",
+  "rateError": "Saisissez un entier de 1 à 1 000 000 Hz.",
+  "samplesError": "Saisissez un entier positif ou nul de 12 chiffres au maximum.",
+  "msError": "Saisissez zéro ou plus avec au maximum 9 chiffres avant la virgule et 6 après.",
+  "empty": "Saisissez une fréquence et une valeur à convertir.",
+  "reset": "Réinitialiser",
+  "copy": "Copier",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

@@ -157592,6 +157592,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "samples-to-ms-converter",
+    category: "audio",
+    secondaryCategories: ["music"],
+    icon: "audio-lines",
+    tags: [
+      "samples to milliseconds",
+      "ms to samples",
+      "audio buffer size",
+      "sample rate",
+      "audio latency calculator",
+      "plugin delay",
+      "sample frames",
+      "DAW",
+    ],
+    locales: {
+      ar: {
+        name: "محول العينات إلى مللي ثانية",
+        description:
+          "حوّل عينات الصوت إلى مللي ثانية والعكس عند أي معدل عينات من 1 إلى 1,000,000 Hz وقارن مدد المخازن الصوتية.",
+      },
+      de: {
+        name: "Samples in Millisekunden umrechnen",
+        description:
+          "Wandle Audio-Samples bei Abtastraten von 1 bis 1.000.000 Hz in Millisekunden und zurück um. Ermittle die nächste ganze Samplezahl und vergleiche Pufferdauern.",
+      },
+      en: {
+        name: "Samples to Milliseconds Converter",
+        description:
+          "Convert audio samples to ms and back at any sample rate from 1 to 1,000,000 Hz. Find the nearest whole sample and compare audio buffer durations.",
+      },
+      es: {
+        name: "Conversor de muestras a milisegundos",
+        description:
+          "Convierte muestras de audio a ms y viceversa con frecuencias de 1 a 1.000.000 Hz. Calcula el número entero más cercano y compara duraciones de búfer.",
+      },
+      fr: {
+        name: "Convertisseur d’échantillons en millisecondes",
+        description:
+          "Convertissez les échantillons audio en ms et inversement à une fréquence de 1 à 1 000 000 Hz. Trouvez le nombre entier le plus proche et comparez les durées de tampon.",
+      },
+      he: {
+        name: "ממיר דגימות למילישניות",
+        description:
+          "המירו דגימות שמע למילישניות ולהפך לפי קצב דגימה מ־1 עד 1,000,000 Hz והשוו משכי מאגר שמע.",
+      },
+      hi: {
+        name: "सैंपल से मिलीसेकंड कन्वर्टर",
+        description:
+          "1 से 1,000,000 Hz तक किसी भी सैंपल दर पर ऑडियो सैंपल और मिलीसेकंड बदलें और बफ़र अवधि की तुलना करें।",
+      },
+      id: {
+        name: "Konverter Sampel ke Milidetik",
+        description:
+          "Konversi sampel audio ke ms dan sebaliknya pada laju sampel 1 hingga 1.000.000 Hz. Bandingkan durasi buffer audio.",
+      },
+      it: {
+        name: "Convertitore campioni in millisecondi",
+        description:
+          "Converti campioni audio in ms e viceversa con frequenze da 1 a 1.000.000 Hz. Trova il numero intero più vicino e confronta la durata dei buffer.",
+      },
+      ja: {
+        name: "サンプル数とミリ秒の変換ツール",
+        description:
+          "1〜1,000,000 Hzの任意のサンプルレートで、音声のサンプル数とミリ秒を相互に変換します。最も近い整数のサンプル数を求め、バッファーの時間を比較できます。",
+      },
+      ko: {
+        name: "샘플과 밀리초 변환기",
+        description:
+          "1~1,000,000 Hz의 샘플 레이트에서 오디오 샘플과 밀리초를 서로 변환합니다. 가장 가까운 정수 샘플 수를 찾고 오디오 버퍼 길이를 비교하세요.",
+      },
+      ms: {
+        name: "Penukar Sampel kepada Milisaat",
+        description:
+          "Tukar sampel audio kepada ms dan sebaliknya pada kadar sampel 1 hingga 1,000,000 Hz. Bandingkan tempoh penimbal audio.",
+      },
+      nl: {
+        name: "Samples naar milliseconden omrekenen",
+        description:
+          "Reken audiosamples om naar ms en terug bij samplefrequenties van 1 tot 1.000.000 Hz. Bepaal het dichtstbijzijnde hele aantal en vergelijk bufferduren.",
+      },
+      no: {
+        name: "Konverter samplinger til millisekunder",
+        description:
+          "Konverter lydsamplinger til ms og tilbake ved samplingsfrekvenser fra 1 til 1 000 000 Hz. Finn nærmeste hele antall og sammenlign buffervarigheter.",
+      },
+      pl: {
+        name: "Konwerter próbek na milisekundy",
+        description:
+          "Przeliczaj próbki audio na milisekundy i odwrotnie przy częstotliwości próbkowania od 1 do 1 000 000 Hz. Znajdź najbliższą całkowitą liczbę próbek i porównaj czas trwania buforów.",
+      },
+      pt: {
+        name: "Conversor de amostras para milissegundos",
+        description:
+          "Converta amostras de áudio em ms e vice-versa com taxas de 1 a 1.000.000 Hz. Encontre o número inteiro mais próximo e compare durações de buffer.",
+      },
+      ru: {
+        name: "Конвертер сэмплов в миллисекунды",
+        description:
+          "Переводите аудиосэмплы в миллисекунды и обратно при частоте дискретизации от 1 до 1 000 000 Hz. Находите ближайшее целое число сэмплов и сравнивайте длительность буферов.",
+      },
+      sv: {
+        name: "Omvandla samplingar till millisekunder",
+        description:
+          "Omvandla ljudsamplingar till ms och tillbaka vid samplingsfrekvenser från 1 till 1 000 000 Hz. Hitta närmaste heltal och jämför bufferttider.",
+      },
+      th: {
+        name: "เครื่องแปลงแซมเปิลเป็นมิลลิวินาที",
+        description:
+          "แปลงจำนวนแซมเปิลเสียงเป็นมิลลิวินาทีและย้อนกลับที่อัตรา 1 ถึง 1,000,000 Hz พร้อมเปรียบเทียบระยะเวลาบัฟเฟอร์",
+      },
+      tr: {
+        name: "Örnekten Milisaniyeye Dönüştürücü",
+        description:
+          "1 ile 1.000.000 Hz arasındaki örnekleme hızlarında ses örneklerini milisaniyeye ve tersine dönüştürün. En yakın tam örnek sayısını bulun ve ses arabelleği sürelerini karşılaştırın.",
+      },
+      vi: {
+        name: "Công cụ đổi mẫu sang mili giây",
+        description:
+          "Chuyển mẫu âm thanh sang ms và ngược lại ở tần số lấy mẫu từ 1 đến 1.000.000 Hz. So sánh thời lượng bộ đệm.",
+      },
+      "zh-CN": {
+        name: "音频采样点与毫秒转换器",
+        description:
+          "按项目采样率将音频采样点数换算成毫秒，或从毫秒反推最接近的整数采样点数。比较不同缓冲区大小对应的时长，检查插件延迟和剪辑偏移量。",
+      },
+      "zh-TW": {
+        name: "取樣數與毫秒轉換器",
+        description:
+          "在 1 至 1,000,000 Hz 的任意取樣率下雙向轉換音訊取樣數和毫秒。找出最接近的整數取樣數並比較音訊緩衝區時長。",
+      },
+    },
+    relatedTools: [
+      "bpm-to-ms-calculator",
+      "audio-file-size-calculator",
+      "audio-trimmer-merger",
+    ],
+  },
+  {
     slug: "sankey-diagram-maker",
     category: "diagram",
     secondaryCategories: ["spreadsheet"],
@@ -357085,6 +357223,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "jwt-decoder-verifier",
       "base64-encoder-decoder",
       "xml-to-json-converter",
+    ],
+  },
+  "samples-to-ms-converter": {
+    slug: "samples-to-ms-converter",
+    category: "audio",
+    secondaryCategories: ["music"],
+    icon: "audio-lines",
+    tags: [
+      "samples to milliseconds",
+      "ms to samples",
+      "audio buffer size",
+      "sample rate",
+      "audio latency calculator",
+      "plugin delay",
+      "sample frames",
+      "DAW",
+    ],
+    locales: {
+      ar: {
+        name: "محول العينات إلى مللي ثانية",
+        description:
+          "حوّل عينات الصوت إلى مللي ثانية والعكس عند أي معدل عينات من 1 إلى 1,000,000 Hz وقارن مدد المخازن الصوتية.",
+      },
+      de: {
+        name: "Samples in Millisekunden umrechnen",
+        description:
+          "Wandle Audio-Samples bei Abtastraten von 1 bis 1.000.000 Hz in Millisekunden und zurück um. Ermittle die nächste ganze Samplezahl und vergleiche Pufferdauern.",
+      },
+      en: {
+        name: "Samples to Milliseconds Converter",
+        description:
+          "Convert audio samples to ms and back at any sample rate from 1 to 1,000,000 Hz. Find the nearest whole sample and compare audio buffer durations.",
+      },
+      es: {
+        name: "Conversor de muestras a milisegundos",
+        description:
+          "Convierte muestras de audio a ms y viceversa con frecuencias de 1 a 1.000.000 Hz. Calcula el número entero más cercano y compara duraciones de búfer.",
+      },
+      fr: {
+        name: "Convertisseur d’échantillons en millisecondes",
+        description:
+          "Convertissez les échantillons audio en ms et inversement à une fréquence de 1 à 1 000 000 Hz. Trouvez le nombre entier le plus proche et comparez les durées de tampon.",
+      },
+      he: {
+        name: "ממיר דגימות למילישניות",
+        description:
+          "המירו דגימות שמע למילישניות ולהפך לפי קצב דגימה מ־1 עד 1,000,000 Hz והשוו משכי מאגר שמע.",
+      },
+      hi: {
+        name: "सैंपल से मिलीसेकंड कन्वर्टर",
+        description:
+          "1 से 1,000,000 Hz तक किसी भी सैंपल दर पर ऑडियो सैंपल और मिलीसेकंड बदलें और बफ़र अवधि की तुलना करें।",
+      },
+      id: {
+        name: "Konverter Sampel ke Milidetik",
+        description:
+          "Konversi sampel audio ke ms dan sebaliknya pada laju sampel 1 hingga 1.000.000 Hz. Bandingkan durasi buffer audio.",
+      },
+      it: {
+        name: "Convertitore campioni in millisecondi",
+        description:
+          "Converti campioni audio in ms e viceversa con frequenze da 1 a 1.000.000 Hz. Trova il numero intero più vicino e confronta la durata dei buffer.",
+      },
+      ja: {
+        name: "サンプル数とミリ秒の変換ツール",
+        description:
+          "1〜1,000,000 Hzの任意のサンプルレートで、音声のサンプル数とミリ秒を相互に変換します。最も近い整数のサンプル数を求め、バッファーの時間を比較できます。",
+      },
+      ko: {
+        name: "샘플과 밀리초 변환기",
+        description:
+          "1~1,000,000 Hz의 샘플 레이트에서 오디오 샘플과 밀리초를 서로 변환합니다. 가장 가까운 정수 샘플 수를 찾고 오디오 버퍼 길이를 비교하세요.",
+      },
+      ms: {
+        name: "Penukar Sampel kepada Milisaat",
+        description:
+          "Tukar sampel audio kepada ms dan sebaliknya pada kadar sampel 1 hingga 1,000,000 Hz. Bandingkan tempoh penimbal audio.",
+      },
+      nl: {
+        name: "Samples naar milliseconden omrekenen",
+        description:
+          "Reken audiosamples om naar ms en terug bij samplefrequenties van 1 tot 1.000.000 Hz. Bepaal het dichtstbijzijnde hele aantal en vergelijk bufferduren.",
+      },
+      no: {
+        name: "Konverter samplinger til millisekunder",
+        description:
+          "Konverter lydsamplinger til ms og tilbake ved samplingsfrekvenser fra 1 til 1 000 000 Hz. Finn nærmeste hele antall og sammenlign buffervarigheter.",
+      },
+      pl: {
+        name: "Konwerter próbek na milisekundy",
+        description:
+          "Przeliczaj próbki audio na milisekundy i odwrotnie przy częstotliwości próbkowania od 1 do 1 000 000 Hz. Znajdź najbliższą całkowitą liczbę próbek i porównaj czas trwania buforów.",
+      },
+      pt: {
+        name: "Conversor de amostras para milissegundos",
+        description:
+          "Converta amostras de áudio em ms e vice-versa com taxas de 1 a 1.000.000 Hz. Encontre o número inteiro mais próximo e compare durações de buffer.",
+      },
+      ru: {
+        name: "Конвертер сэмплов в миллисекунды",
+        description:
+          "Переводите аудиосэмплы в миллисекунды и обратно при частоте дискретизации от 1 до 1 000 000 Hz. Находите ближайшее целое число сэмплов и сравнивайте длительность буферов.",
+      },
+      sv: {
+        name: "Omvandla samplingar till millisekunder",
+        description:
+          "Omvandla ljudsamplingar till ms och tillbaka vid samplingsfrekvenser från 1 till 1 000 000 Hz. Hitta närmaste heltal och jämför bufferttider.",
+      },
+      th: {
+        name: "เครื่องแปลงแซมเปิลเป็นมิลลิวินาที",
+        description:
+          "แปลงจำนวนแซมเปิลเสียงเป็นมิลลิวินาทีและย้อนกลับที่อัตรา 1 ถึง 1,000,000 Hz พร้อมเปรียบเทียบระยะเวลาบัฟเฟอร์",
+      },
+      tr: {
+        name: "Örnekten Milisaniyeye Dönüştürücü",
+        description:
+          "1 ile 1.000.000 Hz arasındaki örnekleme hızlarında ses örneklerini milisaniyeye ve tersine dönüştürün. En yakın tam örnek sayısını bulun ve ses arabelleği sürelerini karşılaştırın.",
+      },
+      vi: {
+        name: "Công cụ đổi mẫu sang mili giây",
+        description:
+          "Chuyển mẫu âm thanh sang ms và ngược lại ở tần số lấy mẫu từ 1 đến 1.000.000 Hz. So sánh thời lượng bộ đệm.",
+      },
+      "zh-CN": {
+        name: "音频采样点与毫秒转换器",
+        description:
+          "按项目采样率将音频采样点数换算成毫秒，或从毫秒反推最接近的整数采样点数。比较不同缓冲区大小对应的时长，检查插件延迟和剪辑偏移量。",
+      },
+      "zh-TW": {
+        name: "取樣數與毫秒轉換器",
+        description:
+          "在 1 至 1,000,000 Hz 的任意取樣率下雙向轉換音訊取樣數和毫秒。找出最接近的整數取樣數並比較音訊緩衝區時長。",
+      },
+    },
+    relatedTools: [
+      "bpm-to-ms-calculator",
+      "audio-file-size-calculator",
+      "audio-trimmer-merger",
     ],
   },
   "sankey-diagram-maker": {

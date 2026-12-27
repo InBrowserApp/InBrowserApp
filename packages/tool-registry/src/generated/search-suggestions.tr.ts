@@ -5863,6 +5863,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "saml-response-viewer",
   },
   {
+    category: "audio",
+    name: "Örnekten Milisaniyeye Dönüştürücü",
+    slug: "samples-to-ms-converter",
+  },
+  {
     category: "diagram",
     name: "Sankey Diyagramı Oluşturucu",
     slug: "sankey-diagram-maker",

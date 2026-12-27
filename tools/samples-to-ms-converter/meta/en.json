@@ -1,0 +1,4 @@
+{
+  "name": "Samples to Milliseconds Converter",
+  "description": "Convert audio samples to ms and back at any sample rate from 1 to 1,000,000 Hz. Find the nearest whole sample and compare audio buffer durations."
+}

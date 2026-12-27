@@ -5863,6 +5863,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "saml-response-viewer",
   },
   {
+    category: "audio",
+    name: "샘플과 밀리초 변환기",
+    slug: "samples-to-ms-converter",
+  },
+  {
     category: "diagram",
     name: "생키 다이어그램 만들기",
     slug: "sankey-diagram-maker",
