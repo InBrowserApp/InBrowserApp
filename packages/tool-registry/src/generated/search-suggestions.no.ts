@@ -7208,6 +7208,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "water-heating-time-calculator",
   },
   {
+    category: "math",
+    name: "Beregn vanntap ved lekkasje",
+    slug: "water-leak-calculator",
+  },
+  {
     category: "diagram",
     name: "Lag et fossefalldiagram",
     slug: "waterfall-chart-maker",

@@ -193869,6 +193869,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "water-leak-calculator",
+    category: "math",
+    icon: "droplets",
+    tags: [
+      "water leak",
+      "dripping faucet",
+      "leaky tap",
+      "drip calculator",
+      "water waste",
+      "leak cost",
+      "water bill",
+      "US gallons",
+      "liters",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تسرب المياه",
+        description:
+          "قدّر كمية المياه المهدورة من صنبور يقطر أو تسرب مستمر خلال يوم و30 يومًا وسنة. عدّ القطرات أو قِس الماء ثم تحقق من التكلفة وفق تعرفة المياه لديك.",
+      },
+      de: {
+        name: "Wasserverlust-Rechner",
+        description:
+          "Schätze den Wasserverlust durch einen tropfenden Wasserhahn oder ein Leck pro Tag, 30 Tage und Jahr. Zähle Tropfen oder miss das Wasser und berechne die Kosten mit deinem Tarif.",
+      },
+      en: {
+        name: "Water Leak Calculator",
+        description:
+          "Estimate how much water a dripping faucet or steady leak wastes per day, 30 days and year. Count drips or measure the water, then check the cost at your rate.",
+      },
+      es: {
+        name: "Calculadora de fugas de agua",
+        description:
+          "Calcula el agua que pierde un grifo que gotea o una fuga al día, en 30 días y al año. Cuenta las gotas o mide el agua y calcula el coste con tu tarifa.",
+      },
+      fr: {
+        name: "Calculateur de fuite d’eau",
+        description:
+          "Estimez l’eau perdue par un robinet qui goutte ou une fuite par jour, sur 30 jours et par an. Comptez les gouttes ou mesurez l’eau, puis calculez le coût selon votre tarif.",
+      },
+      he: {
+        name: "מחשבון דליפת מים",
+        description:
+          "חשבו כמה מים אובדים מברז מטפטף או מדליפה רציפה ביום, ב־⁦30⁩ ימים ובשנה. ספרו טיפות או מדדו את המים ובדקו את העלות לפי התעריף שלכם.",
+      },
+      hi: {
+        name: "पानी के रिसाव का कैलकुलेटर",
+        description:
+          "टपकते नल या लगातार रिसाव से एक दिन, 30 दिन और साल भर में बर्बाद पानी और अपनी दर पर उसकी लागत का अनुमान लगाएं।",
+      },
+      id: {
+        name: "Kalkulator Kebocoran Air",
+        description:
+          "Perkirakan air yang terbuang dari keran menetes atau kebocoran terus-menerus per hari, 30 hari, dan tahun, serta biayanya sesuai tarif Anda.",
+      },
+      it: {
+        name: "Calcolatore delle perdite d’acqua",
+        description:
+          "Stima l’acqua persa da un rubinetto che gocciola o da una perdita al giorno, in 30 giorni e in un anno. Conta le gocce o misura l’acqua e calcola il costo con la tua tariffa.",
+      },
+      ja: {
+        name: "水漏れ計算機",
+        description:
+          "蛇口の水滴や流れ続ける水漏れによる1日、30日、1年の水の損失量と水道料金を見積もります。",
+      },
+      ko: {
+        name: "누수 계산기",
+        description:
+          "수도꼭지에서 떨어지는 물이나 지속적인 누수로 하루, 30일, 1년 동안 낭비되는 물과 수도 요금을 추정합니다.",
+      },
+      ms: {
+        name: "Kalkulator Kebocoran Air",
+        description:
+          "Anggarkan air yang terbuang akibat paip menitis atau kebocoran berterusan dalam sehari, 30 hari dan setahun. Kira titisan atau sukat air, kemudian semak kos mengikut tarif anda.",
+      },
+      nl: {
+        name: "Waterlekcalculator",
+        description:
+          "Bereken hoeveel water een druppelende kraan of een lek verspilt per dag, 30 dagen en jaar. Tel druppels of meet het water en bereken de kosten met je tarief.",
+      },
+      no: {
+        name: "Beregn vanntap ved lekkasje",
+        description:
+          "Finn ut hvor mye vann som går tapt fra en dryppende kran på én dag, 30 dager og ett år. Tell dråper eller mål vannmengden og beregn kostnaden.",
+      },
+      pl: {
+        name: "Kalkulator wycieku wody",
+        description:
+          "Oszacuj, ile wody marnuje kapiący kran lub stały wyciek w ciągu dnia, 30 dni i roku. Policz krople lub zmierz wodę i sprawdź koszt według swojej taryfy.",
+      },
+      pt: {
+        name: "Calculadora de fugas de água",
+        description:
+          "Estime a água desperdiçada por uma torneira a pingar ou uma fuga por dia, em 30 dias e por ano. Conte as gotas ou meça a água e calcule o custo com a sua tarifa.",
+      },
+      ru: {
+        name: "Калькулятор утечки воды",
+        description:
+          "Оцените, сколько воды теряется из капающего крана или при постоянной утечке за день, 30 дней и год. Посчитайте капли или измерьте воду и узнайте стоимость по своему тарифу.",
+      },
+      sv: {
+        name: "Beräkna vattenläckage",
+        description:
+          "Uppskatta hur mycket vatten en droppande kran eller en läcka slösar per dag, 30 dagar och år. Räkna droppar eller mät vattnet och beräkna kostnaden med ditt pris.",
+      },
+      th: {
+        name: "เครื่องคำนวณน้ำรั่ว",
+        description:
+          "ประมาณปริมาณน้ำที่สูญเสียจากก๊อกน้ำหยดหรือน้ำรั่วต่อเนื่องในหนึ่งวัน 30 วัน และหนึ่งปี พร้อมคำนวณค่าใช้จ่ายตามอัตราค่าน้ำ",
+      },
+      tr: {
+        name: "Su Kaçağı Hesaplayıcı",
+        description:
+          "Damlayan musluğun veya sürekli bir kaçağın bir günde, 30 günde ve yılda ne kadar su harcadığını hesaplayın. Damlaları sayın veya suyu ölçün ve tarifenize göre maliyeti görün.",
+      },
+      vi: {
+        name: "Máy tính nước rò rỉ",
+        description:
+          "Ước tính lượng nước thất thoát từ vòi nhỏ giọt hoặc dòng rò liên tục theo ngày, 30 ngày và năm, cùng chi phí theo giá nước của bạn.",
+      },
+      "zh-CN": {
+        name: "漏水量计算器",
+        description:
+          "水龙头滴水一天浪费多少水？输入水滴数量或量杯接水量和计时时长，估算每天、30 天和一年的漏水量及水费。",
+      },
+      "zh-TW": {
+        name: "漏水量計算機",
+        description:
+          "估算水龍頭滴水或持續漏水每天、30天和一年的損失。計算水滴或測量水量，再依水價估算費用。",
+      },
+    },
+    relatedTools: [
+      "timer",
+      "tally-counter",
+      "unit-converter",
+      "drip-irrigation-calculator",
+    ],
+  },
+  {
     slug: "waterfall-chart-maker",
     category: "diagram",
     secondaryCategories: ["spreadsheet"],
@@ -395440,6 +395579,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "specific-heat-calculator",
       "electricity-cost-calculator",
       "tank-volume-calculator",
+    ],
+  },
+  "water-leak-calculator": {
+    slug: "water-leak-calculator",
+    category: "math",
+    icon: "droplets",
+    tags: [
+      "water leak",
+      "dripping faucet",
+      "leaky tap",
+      "drip calculator",
+      "water waste",
+      "leak cost",
+      "water bill",
+      "US gallons",
+      "liters",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تسرب المياه",
+        description:
+          "قدّر كمية المياه المهدورة من صنبور يقطر أو تسرب مستمر خلال يوم و30 يومًا وسنة. عدّ القطرات أو قِس الماء ثم تحقق من التكلفة وفق تعرفة المياه لديك.",
+      },
+      de: {
+        name: "Wasserverlust-Rechner",
+        description:
+          "Schätze den Wasserverlust durch einen tropfenden Wasserhahn oder ein Leck pro Tag, 30 Tage und Jahr. Zähle Tropfen oder miss das Wasser und berechne die Kosten mit deinem Tarif.",
+      },
+      en: {
+        name: "Water Leak Calculator",
+        description:
+          "Estimate how much water a dripping faucet or steady leak wastes per day, 30 days and year. Count drips or measure the water, then check the cost at your rate.",
+      },
+      es: {
+        name: "Calculadora de fugas de agua",
+        description:
+          "Calcula el agua que pierde un grifo que gotea o una fuga al día, en 30 días y al año. Cuenta las gotas o mide el agua y calcula el coste con tu tarifa.",
+      },
+      fr: {
+        name: "Calculateur de fuite d’eau",
+        description:
+          "Estimez l’eau perdue par un robinet qui goutte ou une fuite par jour, sur 30 jours et par an. Comptez les gouttes ou mesurez l’eau, puis calculez le coût selon votre tarif.",
+      },
+      he: {
+        name: "מחשבון דליפת מים",
+        description:
+          "חשבו כמה מים אובדים מברז מטפטף או מדליפה רציפה ביום, ב־⁦30⁩ ימים ובשנה. ספרו טיפות או מדדו את המים ובדקו את העלות לפי התעריף שלכם.",
+      },
+      hi: {
+        name: "पानी के रिसाव का कैलकुलेटर",
+        description:
+          "टपकते नल या लगातार रिसाव से एक दिन, 30 दिन और साल भर में बर्बाद पानी और अपनी दर पर उसकी लागत का अनुमान लगाएं।",
+      },
+      id: {
+        name: "Kalkulator Kebocoran Air",
+        description:
+          "Perkirakan air yang terbuang dari keran menetes atau kebocoran terus-menerus per hari, 30 hari, dan tahun, serta biayanya sesuai tarif Anda.",
+      },
+      it: {
+        name: "Calcolatore delle perdite d’acqua",
+        description:
+          "Stima l’acqua persa da un rubinetto che gocciola o da una perdita al giorno, in 30 giorni e in un anno. Conta le gocce o misura l’acqua e calcola il costo con la tua tariffa.",
+      },
+      ja: {
+        name: "水漏れ計算機",
+        description:
+          "蛇口の水滴や流れ続ける水漏れによる1日、30日、1年の水の損失量と水道料金を見積もります。",
+      },
+      ko: {
+        name: "누수 계산기",
+        description:
+          "수도꼭지에서 떨어지는 물이나 지속적인 누수로 하루, 30일, 1년 동안 낭비되는 물과 수도 요금을 추정합니다.",
+      },
+      ms: {
+        name: "Kalkulator Kebocoran Air",
+        description:
+          "Anggarkan air yang terbuang akibat paip menitis atau kebocoran berterusan dalam sehari, 30 hari dan setahun. Kira titisan atau sukat air, kemudian semak kos mengikut tarif anda.",
+      },
+      nl: {
+        name: "Waterlekcalculator",
+        description:
+          "Bereken hoeveel water een druppelende kraan of een lek verspilt per dag, 30 dagen en jaar. Tel druppels of meet het water en bereken de kosten met je tarief.",
+      },
+      no: {
+        name: "Beregn vanntap ved lekkasje",
+        description:
+          "Finn ut hvor mye vann som går tapt fra en dryppende kran på én dag, 30 dager og ett år. Tell dråper eller mål vannmengden og beregn kostnaden.",
+      },
+      pl: {
+        name: "Kalkulator wycieku wody",
+        description:
+          "Oszacuj, ile wody marnuje kapiący kran lub stały wyciek w ciągu dnia, 30 dni i roku. Policz krople lub zmierz wodę i sprawdź koszt według swojej taryfy.",
+      },
+      pt: {
+        name: "Calculadora de fugas de água",
+        description:
+          "Estime a água desperdiçada por uma torneira a pingar ou uma fuga por dia, em 30 dias e por ano. Conte as gotas ou meça a água e calcule o custo com a sua tarifa.",
+      },
+      ru: {
+        name: "Калькулятор утечки воды",
+        description:
+          "Оцените, сколько воды теряется из капающего крана или при постоянной утечке за день, 30 дней и год. Посчитайте капли или измерьте воду и узнайте стоимость по своему тарифу.",
+      },
+      sv: {
+        name: "Beräkna vattenläckage",
+        description:
+          "Uppskatta hur mycket vatten en droppande kran eller en läcka slösar per dag, 30 dagar och år. Räkna droppar eller mät vattnet och beräkna kostnaden med ditt pris.",
+      },
+      th: {
+        name: "เครื่องคำนวณน้ำรั่ว",
+        description:
+          "ประมาณปริมาณน้ำที่สูญเสียจากก๊อกน้ำหยดหรือน้ำรั่วต่อเนื่องในหนึ่งวัน 30 วัน และหนึ่งปี พร้อมคำนวณค่าใช้จ่ายตามอัตราค่าน้ำ",
+      },
+      tr: {
+        name: "Su Kaçağı Hesaplayıcı",
+        description:
+          "Damlayan musluğun veya sürekli bir kaçağın bir günde, 30 günde ve yılda ne kadar su harcadığını hesaplayın. Damlaları sayın veya suyu ölçün ve tarifenize göre maliyeti görün.",
+      },
+      vi: {
+        name: "Máy tính nước rò rỉ",
+        description:
+          "Ước tính lượng nước thất thoát từ vòi nhỏ giọt hoặc dòng rò liên tục theo ngày, 30 ngày và năm, cùng chi phí theo giá nước của bạn.",
+      },
+      "zh-CN": {
+        name: "漏水量计算器",
+        description:
+          "水龙头滴水一天浪费多少水？输入水滴数量或量杯接水量和计时时长，估算每天、30 天和一年的漏水量及水费。",
+      },
+      "zh-TW": {
+        name: "漏水量計算機",
+        description:
+          "估算水龍頭滴水或持續漏水每天、30天和一年的損失。計算水滴或測量水量，再依水價估算費用。",
+      },
+    },
+    relatedTools: [
+      "timer",
+      "tally-counter",
+      "unit-converter",
+      "drip-irrigation-calculator",
     ],
   },
   "waterfall-chart-maker": {

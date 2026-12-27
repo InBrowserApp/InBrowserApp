@@ -7208,6 +7208,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "water-heating-time-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator Kebocoran Air",
+    slug: "water-leak-calculator",
+  },
+  {
     category: "diagram",
     name: "Pembuat Diagram Waterfall",
     slug: "waterfall-chart-maker",

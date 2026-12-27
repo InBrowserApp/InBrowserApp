@@ -7208,6 +7208,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "water-heating-time-calculator",
   },
   {
+    category: "math",
+    name: "حاسبة تسرب المياه",
+    slug: "water-leak-calculator",
+  },
+  {
     category: "diagram",
     name: "إنشاء مخطط انحداري (مخطط الشلال)",
     slug: "waterfall-chart-maker",

@@ -132574,6 +132574,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "water-leak-calculator",
+    language: "ar",
+  },
+  {
+    slug: "water-leak-calculator",
+    language: "de",
+  },
+  {
+    slug: "water-leak-calculator",
+    language: "en",
+  },
+  {
+    slug: "water-leak-calculator",
+    language: "es",
+  },
+  {
+    slug: "water-leak-calculator",
+    language: "fr",
+  },
+  {
+    slug: "water-leak-calculator",
+    language: "he",
+  },
+  {
+    slug: "water-leak-calculator",
+    language: "hi",
+  },
+  {
+    slug: "water-leak-calculator",
+    language: "id",
+  },
+  {
+    slug: "water-leak-calculator",
+    language: "it",
+  },
+  {
+    slug: "water-leak-calculator",
+    language: "ja",
+  },
+  {
+    slug: "water-leak-calculator",
+    language: "ko",
+  },
+  {
+    slug: "water-leak-calculator",
+    language: "ms",
+  },
+  {
+    slug: "water-leak-calculator",
+    language: "nl",
+  },
+  {
+    slug: "water-leak-calculator",
+    language: "no",
+  },
+  {
+    slug: "water-leak-calculator",
+    language: "pl",
+  },
+  {
+    slug: "water-leak-calculator",
+    language: "pt",
+  },
+  {
+    slug: "water-leak-calculator",
+    language: "ru",
+  },
+  {
+    slug: "water-leak-calculator",
+    language: "sv",
+  },
+  {
+    slug: "water-leak-calculator",
+    language: "th",
+  },
+  {
+    slug: "water-leak-calculator",
+    language: "tr",
+  },
+  {
+    slug: "water-leak-calculator",
+    language: "vi",
+  },
+  {
+    slug: "water-leak-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "water-leak-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "waterfall-chart-maker",
     language: "ar",
   },

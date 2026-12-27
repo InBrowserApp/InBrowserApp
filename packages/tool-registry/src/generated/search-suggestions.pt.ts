@@ -7208,6 +7208,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "water-heating-time-calculator",
   },
   {
+    category: "math",
+    name: "Calculadora de fugas de água",
+    slug: "water-leak-calculator",
+  },
+  {
     category: "diagram",
     name: "Gerador de gráfico de cascata",
     slug: "waterfall-chart-maker",

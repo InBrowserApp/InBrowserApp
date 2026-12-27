@@ -7208,6 +7208,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "water-heating-time-calculator",
   },
   {
+    category: "math",
+    name: "पानी के रिसाव का कैलकुलेटर",
+    slug: "water-leak-calculator",
+  },
+  {
     category: "diagram",
     name: "वॉटरफ़ॉल चार्ट मेकर",
     slug: "waterfall-chart-maker",
