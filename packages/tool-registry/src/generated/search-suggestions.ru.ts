@@ -5254,6 +5254,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Развёртки геометрических тел для печати",
+    slug: "printable-3d-shape-nets",
+  },
+  {
+    category: "pdf",
     name: "Шаблоны кругов для печати",
     slug: "printable-circle-templates",
   },

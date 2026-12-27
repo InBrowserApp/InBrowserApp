@@ -5254,6 +5254,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "印刷用の立体展開図作成ツール",
+    slug: "printable-3d-shape-nets",
+  },
+  {
+    category: "pdf",
     name: "印刷用の円形型紙作成ツール",
     slug: "printable-circle-templates",
   },

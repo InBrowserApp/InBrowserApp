@@ -5254,6 +5254,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Körpernetze zum Ausdrucken",
+    slug: "printable-3d-shape-nets",
+  },
+  {
+    category: "pdf",
     name: "Kreisvorlagen zum Ausdrucken",
     slug: "printable-circle-templates",
   },

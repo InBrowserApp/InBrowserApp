@@ -5254,6 +5254,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Siatki brył do wydruku",
+    slug: "printable-3d-shape-nets",
+  },
+  {
+    category: "pdf",
     name: "Szablony kół do wydruku",
     slug: "printable-circle-templates",
   },

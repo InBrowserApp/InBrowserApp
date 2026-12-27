@@ -5254,6 +5254,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Patrons de solides à imprimer",
+    slug: "printable-3d-shape-nets",
+  },
+  {
+    category: "pdf",
     name: "Gabarits de cercles à imprimer",
     slug: "printable-circle-templates",
   },

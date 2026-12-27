@@ -5254,6 +5254,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Planificações de sólidos geométricos para imprimir",
+    slug: "printable-3d-shape-nets",
+  },
+  {
+    category: "pdf",
     name: "Moldes de círculos para imprimir",
     slug: "printable-circle-templates",
   },

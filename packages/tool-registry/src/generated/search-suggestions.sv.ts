@@ -5254,6 +5254,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Vikmallar för geometriska kroppar att skriva ut",
+    slug: "printable-3d-shape-nets",
+  },
+  {
+    category: "pdf",
     name: "Cirkelmallar att skriva ut",
     slug: "printable-circle-templates",
   },

@@ -5254,6 +5254,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "可打印立体图形展开图",
+    slug: "printable-3d-shape-nets",
+  },
+  {
+    category: "pdf",
     name: "可打印圆形模板",
     slug: "printable-circle-templates",
   },

@@ -5254,6 +5254,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Brettemaler for romfigurer til utskrift",
+    slug: "printable-3d-shape-nets",
+  },
+  {
+    category: "pdf",
     name: "Sirkelmaler til utskrift",
     slug: "printable-circle-templates",
   },

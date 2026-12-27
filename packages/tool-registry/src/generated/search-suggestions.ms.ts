@@ -5254,6 +5254,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "Bentangan Bentuk 3D untuk Dicetak",
+    slug: "printable-3d-shape-nets",
+  },
+  {
+    category: "pdf",
     name: "Templat Bulatan Boleh Cetak",
     slug: "printable-circle-templates",
   },

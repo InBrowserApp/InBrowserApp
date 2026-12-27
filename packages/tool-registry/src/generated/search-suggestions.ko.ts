@@ -5254,6 +5254,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
+    name: "인쇄용 입체도형 전개도 만들기",
+    slug: "printable-3d-shape-nets",
+  },
+  {
+    category: "pdf",
     name: "인쇄용 원형 도안 만들기",
     slug: "printable-circle-templates",
   },

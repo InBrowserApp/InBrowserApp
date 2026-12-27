@@ -1057,6 +1057,7 @@
     "@tool/prettier-code-formatter": "workspace:*",
     "@tool/prime-factorization-calculator": "workspace:*",
     "@tool/print-size-calculator": "workspace:*",
+    "@tool/printable-3d-shape-nets": "workspace:*",
     "@tool/printable-circle-templates": "workspace:*",
     "@tool/printable-flashcard-maker": "workspace:*",
     "@tool/printable-fraction-strips": "workspace:*",
