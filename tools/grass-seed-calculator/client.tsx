@@ -29,16 +29,15 @@ export default function GrassSeedCalculator({
   const [units, setUnits] = useState<Units>("metric")
   const [method, setMethod] = useState<Method>("rate")
   const [defaults] = useState(() => {
-    const number = (x: number) => x.toLocaleString(lang)
-    return {
-      ...examples,
-      us: {
-        ...examples.us,
-        bag: number(2.4),
-        freshRate: number(7.5),
-        overRate: number(2.5),
-      },
-    }
+    const formatter = new Intl.NumberFormat(lang, { useGrouping: false })
+    const localize = (input: Inputs) =>
+      Object.fromEntries(
+        Object.entries(input).map(([key, value]) => [
+          key,
+          formatter.format(Number(value)),
+        ])
+      ) as Inputs
+    return { metric: localize(examples.metric), us: localize(examples.us) }
   })
   const [values, setValues] = useState(defaults)
   const input = values[units]
@@ -50,20 +49,26 @@ export default function GrassSeedCalculator({
   const mass = metric ? "kg" : "lb"
   const area = metric ? "m²" : "ft²"
   const rate = metric ? "g/m²" : "lb / 1000 ft²"
-  function format(value: Decimal) {
-    const digits =
-      value.gt(0) && value.lt(0.001)
-        ? { maximumSignificantDigits: 3 }
-        : { maximumFractionDigits: 4 }
-    return new Intl.NumberFormat(lang, digits).format(
-      value.toFixed() as `${number}`
-    )
+  const formatter = new Intl.NumberFormat(lang, {
+    maximumSignificantDigits: 10,
+  })
+  const format = (value: Decimal) =>
+    formatter.format(value.toFixed() as `${number}`)
+  function weight(value: Decimal) {
+    const rounded = value.toSignificantDigits(10)
+    let prefix = ""
+    if (!value.eq(rounded)) {
+      prefix = "≈ "
+      if (result && rounded.mod(result.bag).isZero()) {
+        prefix = value.gt(rounded) ? "> " : "< "
+      }
+    }
+    return prefix + format(rounded) + " " + mass
   }
-  const weight = (value: Decimal) => format(value) + " " + mass
   const rows = result
     ? ([
         ["total", weight(result.total)],
-        ["bags", format(result.bags)],
+        ["bags", BigInt(result.bags.toFixed()).toLocaleString(lang)],
         ["fresh", weight(result.fresh)],
         ["over", weight(result.over)],
         ["left", weight(result.left)],

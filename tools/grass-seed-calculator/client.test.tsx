@@ -20,3 +20,19 @@ test("changes label format, remembers unit-specific entries and resets the curre
   fireEvent.click(screen.getByText(m.reset))
   screen.getByRole("status")
 })
+test("distinguishes a small overage from one full bag", () => {
+  const { container } = render(<Client lang="en" messages={m} />)
+  const fill = (key: string, value: string) =>
+    fireEvent.change(container.querySelector('[name="' + key + '"]')!, {
+      target: { value },
+    })
+  fill("over", "")
+  fill("freshRate", "20")
+  fill("fresh", "100.001")
+  screen.getByText("1.99998 kg")
+  expect(container.querySelector("strong")?.textContent).toBe("2.00002 kg")
+  fill("freshRate", "0.01")
+  fill("fresh", "200000.000001")
+  expect(container.querySelector("strong")?.textContent).toBe("> 2 kg")
+  screen.getByText("< 2 kg")
+})

@@ -78,3 +78,20 @@ test("rejects missing inputs and malformed quantities", () => {
     calculate({ ...examples.metric, fresh: "", over: "" }, "rate", "en").result
   ).toBeUndefined()
 })
+test("validates digit grouping using the label locale", () => {
+  for (const [lang, fresh] of [
+    ["en", "1,000"],
+    ["de", "1.000"],
+  ] as const) {
+    expect(
+      calculate(
+        { ...examples.metric, fresh },
+        "rate",
+        lang
+      ).result?.fresh.toString()
+    ).toBe("30")
+  }
+  expect(
+    calculate({ ...examples.metric, fresh: "1,00" }, "rate", "en").invalid.fresh
+  ).toBe(true)
+})

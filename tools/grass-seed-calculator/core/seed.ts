@@ -30,7 +30,7 @@ function read(raw: string, lang: string) {
   const text = raw.trim().replace(/[０-９．，]/g, (c) => c.normalize("NFKC"))
   if (!text) return undefined
   if (text.length > 24 || /e/i.test(text)) return null
-  const parsed = parseDecimalText(text, lang, { allowGrouping: false })
+  const parsed = parseDecimalText(text, lang)
   if (parsed.kind !== "valid") return null
   const value = new D(parsed.value)
   return value.gt(0) && value.lt(1e9) && value.dp() <= 6 ? value : null
@@ -72,6 +72,7 @@ export function calculate(input: Inputs, method: Method, lang: string) {
   return {
     invalid,
     result: {
+      bag,
       fresh: newSeed.div(denominator),
       over: extraSeed.div(denominator),
       total: sum.div(denominator),
