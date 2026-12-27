@@ -1,4 +1,4 @@
-import { useEffect, useState, type KeyboardEvent } from "react"
+import { useEffect, useId, useState, type KeyboardEvent } from "react"
 import { createPortal } from "react-dom"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Printer, Shuffle } from "@workspace/ui/icons"
@@ -6,6 +6,7 @@ import type english from "./messages/en.json"
 import "./chart.css"
 
 export type Messages = typeof english
+const allNumbers = Array.from({ length: 121 }, (_, i) => i)
 const ranges = [100, 99, 120]
 const factors = Array.from({ length: 11 }, (_, i) => i + 2)
 const control =
@@ -51,6 +52,7 @@ export default function PrintableHundredsChart({
   lang: string
   messages: Messages
 }) {
+  const multipleId = useId()
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const [end, setEnd] = useState(100)
@@ -59,9 +61,7 @@ export default function PrintableHundredsChart({
   const [active, setActive] = useState(0)
   const [paper, setPaper] = useState("A4")
   const [answers, setAnswers] = useState(false)
-  const numbers = Array.from({ length: end === 120 ? 120 : 100 }, (_, i) =>
-    end === 99 ? i : i + 1
-  )
+  const numbers = allNumbers.slice(end === 99 ? 0 : 1, end + 1)
   const count = numbers.filter((n) => hidden.has(n)).length
   function toggle(n: number) {
     const next = new Set(hidden)
@@ -91,6 +91,7 @@ export default function PrintableHundredsChart({
             <tr key={r}>
               {numbers.slice(r * 10, r * 10 + 10).map((n, c) => {
                 const blank = hidden.has(n)
+                const value = blank ? null : n
                 const index = r * 10 + c
                 const mark = factor !== 0 && n % factor === 0
                 return (
@@ -101,6 +102,9 @@ export default function PrintableHundredsChart({
                         tabIndex={active === index ? 0 : -1}
                         onFocus={() => setActive(index)}
                         onKeyDown={(e) => move(e, r, c)}
+                        aria-describedby={
+                          mark && !blank ? multipleId : undefined
+                        }
                         aria-label={
                           blank
                             ? m.reveal
@@ -110,14 +114,12 @@ export default function PrintableHundredsChart({
                         }
                         onClick={() => toggle(n)}
                       >
-                        {blank ? null : n}
+                        {value}
                       </button>
-                    ) : blank ? (
-                      key ? (
-                        <strong>{n}</strong>
-                      ) : null
+                    ) : key && blank ? (
+                      <strong>{n}</strong>
                     ) : (
-                      n
+                      value
                     )}
                   </td>
                 )
@@ -179,7 +181,7 @@ export default function PrintableHundredsChart({
           <Button
             variant="outline"
             className={action}
-            onClick={() => setHidden(new Set(numbers))}
+            onClick={() => setHidden(new Set(allNumbers))}
           >
             {m.blank}
           </Button>
@@ -194,6 +196,9 @@ export default function PrintableHundredsChart({
         <p className="text-sm text-muted-foreground">{m.hint}</p>
       </div>
       <div className="grid min-w-0 gap-2 md:col-start-2 md:row-span-2 md:row-start-1">
+        <span hidden id={multipleId}>
+          {m.multiple.replace("{n}", String(factor))}
+        </span>
         <div className="overflow-hidden rounded-lg border">
           {chart("screen")}
         </div>

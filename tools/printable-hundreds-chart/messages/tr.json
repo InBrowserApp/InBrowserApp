@@ -1,6 +1,7 @@
 {
   "range": "Sayı aralığı",
   "multiples": "Katları vurgulanacak sayı",
+  "multiple": "{n} sayısının katı",
   "none": "Yok",
   "random": "Rastgele 20 sayı gizle",
   "blank": "Tümünü gizle",

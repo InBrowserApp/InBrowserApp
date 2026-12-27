@@ -1,6 +1,7 @@
 {
   "range": "Number range",
   "multiples": "Highlight multiples of",
+  "multiple": "Multiple of {n}",
   "none": "None",
   "random": "Hide 20 at random",
   "blank": "Hide all",

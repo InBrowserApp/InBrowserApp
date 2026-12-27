@@ -1,6 +1,7 @@
 {
   "range": "Zahlenraum",
-  "multiples": "Vielfache markieren von",
+  "multiples": "Vielfache von",
+  "multiple": "Vielfaches von {n}",
   "none": "Keine",
   "random": "20 zufällige Zahlen ausblenden",
   "blank": "Alle ausblenden",

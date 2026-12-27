@@ -1,6 +1,7 @@
 {
   "range": "Rentang angka",
   "multiples": "Tandai kelipatan dari",
+  "multiple": "Kelipatan {n}",
   "none": "Tidak ada",
   "random": "Sembunyikan 20 angka acak",
   "blank": "Sembunyikan semua",

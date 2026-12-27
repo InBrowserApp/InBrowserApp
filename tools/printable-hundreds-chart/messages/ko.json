@@ -1,6 +1,7 @@
 {
   "range": "수의 범위",
   "multiples": "배수를 표시할 수",
+  "multiple": "{n}의 배수",
   "none": "없음",
   "random": "무작위로 20개 숨기기",
   "blank": "모두 숨기기",

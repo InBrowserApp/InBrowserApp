@@ -1,6 +1,7 @@
 {
   "range": "Phạm vi số",
   "multiples": "Đánh dấu bội của",
+  "multiple": "Bội của {n}",
   "none": "Không đánh dấu",
   "random": "Ẩn ngẫu nhiên 20 số",
   "blank": "Ẩn tất cả",

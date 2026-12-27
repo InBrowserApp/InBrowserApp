@@ -1,6 +1,7 @@
 {
   "range": "Getallenbereik",
   "multiples": "Markeer veelvouden van",
+  "multiple": "Veelvoud van {n}",
   "none": "Geen",
   "random": "Verberg 20 willekeurige getallen",
   "blank": "Alles verbergen",

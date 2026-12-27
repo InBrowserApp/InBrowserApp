@@ -1,6 +1,7 @@
 {
   "range": "Talområde",
   "multiples": "Markera multiplar av",
+  "multiple": "Multipel av {n}",
   "none": "Inga",
   "random": "Dölj 20 slumpvalda tal",
   "blank": "Dölj alla",

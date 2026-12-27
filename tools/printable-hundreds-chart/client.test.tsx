@@ -61,6 +61,13 @@ test("zero is a multiple and blank squares have an accessible location without g
     document.querySelectorAll('.hundreds-grid td[data-multiple="true"]')
   ).toHaveLength(20)
   expect(cells[0]!.parentElement?.dataset.multiple).toBe("true")
+  expect(
+    document.getElementById(cells[35]!.getAttribute("aria-describedby")!)
+      ?.textContent
+  ).toBe("Multiple of 5")
+  fireEvent.click(cells[35]!)
+  expect(cells[35]!.hasAttribute("aria-describedby")).toBe(false)
+  fireEvent.click(cells[35]!)
   fireEvent.click(cells[36]!)
   expect(cells[36]!.textContent).toBe("")
   expect(cells[36]!.getAttribute("aria-label")).toBe(
@@ -75,9 +82,11 @@ test("zero is a multiple and blank squares have an accessible location without g
 test("prints exactly the edited blanks with their matching answers and removes the key on restore", () => {
   vi.stubGlobal("print", vi.fn())
   render(view)
+  click(m.blank)
+  change(m.range, "99")
+  expect(grid()[0]!.textContent).toBe("")
   change(m.range, "120")
   change(m.paper, "Letter")
-  click(m.blank)
   expect(grid().filter((c) => !c.textContent)).toHaveLength(120)
   fireEvent.click(grid()[119]!)
   fireEvent.click(screen.getByRole("checkbox"))

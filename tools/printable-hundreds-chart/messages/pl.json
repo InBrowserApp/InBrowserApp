@@ -1,6 +1,7 @@
 {
   "range": "Zakres liczb",
   "multiples": "Zaznacz wielokrotności liczby",
+  "multiple": "Wielokrotność liczby {n}",
   "none": "Brak",
   "random": "Ukryj 20 losowych liczb",
   "blank": "Ukryj wszystkie",

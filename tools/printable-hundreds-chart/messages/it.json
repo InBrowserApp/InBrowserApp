@@ -1,6 +1,7 @@
 {
   "range": "Intervallo di numeri",
   "multiples": "Evidenzia i multipli di",
+  "multiple": "Multiplo di {n}",
   "none": "Nessuno",
   "random": "Nascondi 20 numeri a caso",
   "blank": "Nascondi tutto",

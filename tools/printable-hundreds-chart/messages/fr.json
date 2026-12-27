@@ -1,6 +1,7 @@
 {
   "range": "Plage de nombres",
   "multiples": "Surligner les multiples de",
+  "multiple": "Multiple de {n}",
   "none": "Aucun",
   "random": "Masquer 20 nombres au hasard",
   "blank": "Tout masquer",

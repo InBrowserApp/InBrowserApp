@@ -1,6 +1,7 @@
 {
   "range": "Intervalo numérico",
   "multiples": "Destacar múltiplos de",
+  "multiple": "Múltiplo de {n}",
   "none": "Nenhum",
   "random": "Ocultar 20 ao acaso",
   "blank": "Ocultar todos",

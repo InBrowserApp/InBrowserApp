@@ -1,6 +1,7 @@
 {
   "range": "Rango de números",
   "multiples": "Resaltar múltiplos de",
+  "multiple": "Múltiplo de {n}",
   "none": "Ninguno",
   "random": "Ocultar 20 al azar",
   "blank": "Ocultar todo",

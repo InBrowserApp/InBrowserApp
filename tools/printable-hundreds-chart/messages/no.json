@@ -1,6 +1,7 @@
 {
   "range": "Tallområde",
   "multiples": "Marker multipler av",
+  "multiple": "Multiplum av {n}",
   "none": "Ingen",
   "random": "Skjul 20 tilfeldige tall",
   "blank": "Skjul alle",

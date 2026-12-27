@@ -1,6 +1,7 @@
 {
   "range": "數字範圍",
   "multiples": "標示哪個數的倍數",
+  "multiple": "{n} 的倍數",
   "none": "不標示",
   "random": "隨機隱藏 20 個數",
   "blank": "全部隱藏",

@@ -1,6 +1,7 @@
 {
   "range": "Julat nombor",
   "multiples": "Tandakan gandaan bagi",
+  "multiple": "Gandaan {n}",
   "none": "Tiada",
   "random": "Sembunyikan 20 nombor secara rawak",
   "blank": "Sembunyikan semua",
