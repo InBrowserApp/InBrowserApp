@@ -1643,6 +1643,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cycling-power-zone-calculator",
   },
   {
+    category: "math",
+    name: "מחשבון TSS לרכיבה",
+    slug: "cycling-tss-calculator",
+  },
+  {
     category: "games",
     name: "מונה נקודות לדארטס",
     slug: "darts-scorer",

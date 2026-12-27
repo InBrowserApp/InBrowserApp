@@ -1,0 +1,4 @@
+{
+  "name": "TSS-calculator voor fietsen",
+  "description": "Bereken Training Stress Score (TSS) en Intensity Factor (IF) uit genormaliseerd vermogen, FTP en ritduur. Vul waarden in of importeer lokaal een FIT-rit."
+}

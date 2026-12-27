@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator kolarskiego TSS",
+  "description": "Oblicz wskaźnik obciążenia treningowego (TSS) i współczynnik intensywności (IF) na podstawie mocy znormalizowanej, FTP i czasu jazdy. Wpisz wartości lub zaimportuj plik FIT lokalnie."
+}

@@ -1643,6 +1643,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "cycling-power-zone-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator kolarskiego TSS",
+    slug: "cycling-tss-calculator",
+  },
+  {
     category: "games",
     name: "Licznik punktów darta",
     slug: "darts-scorer",

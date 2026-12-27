@@ -42862,6 +42862,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "cycling-tss-calculator",
+    category: "math",
+    icon: "bike",
+    tags: [
+      "cycling TSS calculator",
+      "training stress score",
+      "cycling training load",
+      "intensity factor",
+      "normalized power",
+      "FTP",
+      "Garmin FIT",
+      "bike training",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة TSS لركوب الدراجات",
+        description:
+          "احسب درجة إجهاد التدريب (TSS) ومعامل الشدة (IF) من القدرة المعيارية وFTP ومدة الركوب. أدخل القيم أو استورد رحلة FIT محليًا.",
+      },
+      de: {
+        name: "Radsport-TSS-Rechner",
+        description:
+          "Berechnen Sie Training Stress Score (TSS) und Intensity Factor (IF) aus normalisierter Leistung, FTP und Fahrtdauer. Werte eingeben oder eine FIT-Fahrt lokal importieren.",
+      },
+      en: {
+        name: "Cycling TSS Calculator",
+        description:
+          "Calculate cycling Training Stress Score (TSS) and Intensity Factor (IF) from normalized power, FTP and ride duration. Enter values or import a FIT ride locally.",
+      },
+      es: {
+        name: "Calculadora de TSS para ciclismo",
+        description:
+          "Calcula el Training Stress Score (TSS) y el Intensity Factor (IF) a partir de la potencia normalizada, el FTP y la duración. Introduce los valores o importa una salida FIT localmente.",
+      },
+      fr: {
+        name: "Calculateur de TSS cycliste",
+        description:
+          "Calculez le Training Stress Score (TSS) et l’Intensity Factor (IF) à partir de la puissance normalisée, de la FTP et de la durée. Saisissez les valeurs ou importez une sortie FIT localement.",
+      },
+      he: {
+        name: "מחשבון TSS לרכיבה",
+        description:
+          "חשבו את ציון עומס האימון (TSS) ואת מקדם העצימות (IF) לפי הספק מנורמל, FTP ומשך הרכיבה. הזינו ערכים או ייבאו רכיבת FIT מקומית.",
+      },
+      hi: {
+        name: "साइकिलिंग TSS कैलकुलेटर",
+        description:
+          "नॉर्मलाइज़्ड पावर, FTP और राइड की अवधि से ट्रेनिंग स्ट्रेस स्कोर (TSS) और इंटेंसिटी फ़ैक्टर (IF) निकालें। मान डालें या FIT राइड स्थानीय रूप से इंपोर्ट करें।",
+      },
+      id: {
+        name: "Kalkulator TSS Bersepeda",
+        description:
+          "Hitung Training Stress Score (TSS) dan Intensity Factor (IF) dari daya ternormalisasi, FTP, dan durasi bersepeda. Masukkan nilai atau impor aktivitas FIT secara lokal.",
+      },
+      it: {
+        name: "Calcolatore TSS per ciclismo",
+        description:
+          "Calcola Training Stress Score (TSS) e Intensity Factor (IF) da potenza normalizzata, FTP e durata. Inserisci i valori o importa localmente un’uscita FIT.",
+      },
+      ja: {
+        name: "サイクリング TSS 計算機",
+        description:
+          "正規化パワー、FTP、走行時間からトレーニングストレススコア（TSS）と強度係数（IF）を計算します。値の入力や FIT ファイルのローカル読み込みに対応。",
+      },
+      ko: {
+        name: "사이클링 TSS 계산기",
+        description:
+          "정규화 파워, FTP, 라이딩 시간으로 훈련 스트레스 점수(TSS)와 강도 계수(IF)를 계산합니다. 값을 입력하거나 FIT 기록을 로컬로 가져오세요.",
+      },
+      ms: {
+        name: "Kalkulator TSS Berbasikal",
+        description:
+          "Kira Skor Tekanan Latihan (TSS) dan Faktor Intensiti (IF) daripada kuasa ternormal, FTP dan tempoh kayuhan. Masukkan nilai atau import kayuhan FIT secara setempat.",
+      },
+      nl: {
+        name: "TSS-calculator voor fietsen",
+        description:
+          "Bereken Training Stress Score (TSS) en Intensity Factor (IF) uit genormaliseerd vermogen, FTP en ritduur. Vul waarden in of importeer lokaal een FIT-rit.",
+      },
+      no: {
+        name: "TSS-kalkulator for sykling",
+        description:
+          "Beregn Training Stress Score (TSS) og intensitetsfaktor (IF) fra normalisert effekt, FTP og sykkelturens varighet. Skriv inn verdier eller importer en FIT-tur lokalt.",
+      },
+      pl: {
+        name: "Kalkulator kolarskiego TSS",
+        description:
+          "Oblicz wskaźnik obciążenia treningowego (TSS) i współczynnik intensywności (IF) na podstawie mocy znormalizowanej, FTP i czasu jazdy. Wpisz wartości lub zaimportuj plik FIT lokalnie.",
+      },
+      pt: {
+        name: "Calculadora de TSS para ciclismo",
+        description:
+          "Calcule o Training Stress Score (TSS) e o Intensity Factor (IF) a partir da potência normalizada, FTP e duração. Informe os valores ou importe um percurso FIT localmente.",
+      },
+      ru: {
+        name: "Калькулятор TSS для велоспорта",
+        description:
+          "Рассчитайте показатель тренировочного стресса (TSS) и коэффициент интенсивности (IF) по нормализованной мощности, FTP и длительности поездки. Введите значения или импортируйте FIT локально.",
+      },
+      sv: {
+        name: "TSS-kalkylator för cykling",
+        description:
+          "Beräkna Training Stress Score (TSS) och Intensity Factor (IF) utifrån normaliserad effekt, FTP och passets längd. Ange värden eller importera ett FIT-pass lokalt.",
+      },
+      th: {
+        name: "เครื่องคำนวณ TSS สำหรับปั่นจักรยาน",
+        description:
+          "คำนวณคะแนนความเครียดจากการฝึก (TSS) และตัวคูณความเข้มข้น (IF) จากกำลังนอร์มัลไลซ์ FTP และเวลาปั่น ป้อนค่าหรือนำเข้าไฟล์ FIT ในเครื่อง",
+      },
+      tr: {
+        name: "Bisiklet TSS Hesaplayıcı",
+        description:
+          "Normalize güç, FTP ve sürüş süresinden Antrenman Stres Puanı (TSS) ve Yoğunluk Faktörünü (IF) hesaplayın. Değerleri girin veya bir FIT sürüşünü yerel olarak içe aktarın.",
+      },
+      vi: {
+        name: "Công cụ tính TSS đạp xe",
+        description:
+          "Tính điểm căng thẳng tập luyện (TSS) và hệ số cường độ (IF) từ công suất chuẩn hóa, FTP và thời gian đạp xe. Nhập số liệu hoặc nhập tệp FIT ngay trên thiết bị.",
+      },
+      "zh-CN": {
+        name: "骑行 TSS 计算器",
+        description:
+          "根据标准化功率、FTP 和骑行时长计算训练压力分数（TSS）及强度因子（IF）。可输入数值或在本地导入 FIT 骑行记录。",
+      },
+      "zh-TW": {
+        name: "自行車 TSS 計算器",
+        description:
+          "根據標準化功率、FTP 與騎乘時間計算訓練壓力分數（TSS）和強度因子（IF）。可輸入數值或在本機匯入 FIT 騎乘紀錄。",
+      },
+    },
+  },
+  {
     slug: "darts-scorer",
     category: "games",
     icon: "goal",

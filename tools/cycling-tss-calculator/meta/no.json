@@ -1,0 +1,4 @@
+{
+  "name": "TSS-kalkulator for sykling",
+  "description": "Beregn Training Stress Score (TSS) og intensitetsfaktor (IF) fra normalisert effekt, FTP og sykkelturens varighet. Skriv inn verdier eller importer en FIT-tur lokalt."
+}
