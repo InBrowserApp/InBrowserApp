@@ -49958,6 +49958,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "goodreads-reading-stats",
+    language: "ar",
+  },
+  {
+    slug: "goodreads-reading-stats",
+    language: "de",
+  },
+  {
+    slug: "goodreads-reading-stats",
+    language: "en",
+  },
+  {
+    slug: "goodreads-reading-stats",
+    language: "es",
+  },
+  {
+    slug: "goodreads-reading-stats",
+    language: "fr",
+  },
+  {
+    slug: "goodreads-reading-stats",
+    language: "he",
+  },
+  {
+    slug: "goodreads-reading-stats",
+    language: "hi",
+  },
+  {
+    slug: "goodreads-reading-stats",
+    language: "id",
+  },
+  {
+    slug: "goodreads-reading-stats",
+    language: "it",
+  },
+  {
+    slug: "goodreads-reading-stats",
+    language: "ja",
+  },
+  {
+    slug: "goodreads-reading-stats",
+    language: "ko",
+  },
+  {
+    slug: "goodreads-reading-stats",
+    language: "ms",
+  },
+  {
+    slug: "goodreads-reading-stats",
+    language: "nl",
+  },
+  {
+    slug: "goodreads-reading-stats",
+    language: "no",
+  },
+  {
+    slug: "goodreads-reading-stats",
+    language: "pl",
+  },
+  {
+    slug: "goodreads-reading-stats",
+    language: "pt",
+  },
+  {
+    slug: "goodreads-reading-stats",
+    language: "ru",
+  },
+  {
+    slug: "goodreads-reading-stats",
+    language: "sv",
+  },
+  {
+    slug: "goodreads-reading-stats",
+    language: "th",
+  },
+  {
+    slug: "goodreads-reading-stats",
+    language: "tr",
+  },
+  {
+    slug: "goodreads-reading-stats",
+    language: "vi",
+  },
+  {
+    slug: "goodreads-reading-stats",
+    language: "zh-CN",
+  },
+  {
+    slug: "goodreads-reading-stats",
+    language: "zh-TW",
+  },
+  {
     slug: "google-shopping-feed-validator",
     language: "ar",
   },

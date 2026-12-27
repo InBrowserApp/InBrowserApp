@@ -1,0 +1,4 @@
+{
+  "name": "Lesestatistikk for Goodreads",
+  "description": "Åpne CSV-eksporten fra Goodreads for å se leste bøker etter år og måned, totalt sidetall, gjennomsnittlig vurdering og mest leste forfattere. Biblioteket blir i nettleseren."
+}

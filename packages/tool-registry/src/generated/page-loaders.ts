@@ -709,6 +709,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "gltf-to-glb-converter": () => import("@tool/gltf-to-glb-converter/page"),
   "gltf-viewer": () => import("@tool/gltf-viewer/page"),
   "go-sgf-editor": () => import("@tool/go-sgf-editor/page"),
+  "goodreads-reading-stats": () => import("@tool/goodreads-reading-stats/page"),
   "google-shopping-feed-validator": () =>
     import("@tool/google-shopping-feed-validator/page"),
   "gpa-calculator": () => import("@tool/gpa-calculator/page"),
