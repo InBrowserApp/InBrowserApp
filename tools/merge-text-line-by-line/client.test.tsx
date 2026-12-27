@@ -26,7 +26,11 @@ test("pairs by line number, preserving blanks, duplicates and spaces", () => {
 })
 test("bounds rows and separator expansion without returning partial results", () => {
   expect(merge("x\n".repeat(100000), "b", "-".repeat(32)).first).toBe(100000)
+  const stars = "🚀".repeat(32)
+  expect(merge("a", "b", stars).text).toBe("a" + stars + "b")
+  expect(merge("a".repeat(999999) + "🚀", "b", "").limit).toBe(false)
   for (const result of [
+    merge("a", "b", stars + "🚀"),
     merge("x\n".repeat(100001), "b", ""),
     merge("c", "x".repeat(1000001), ""),
     merge("c", "d", "-".repeat(33)),

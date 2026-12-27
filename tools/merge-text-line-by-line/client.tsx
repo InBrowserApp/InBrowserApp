@@ -9,8 +9,12 @@ import { merge } from "./merge"
 import type english from "./messages/en.json"
 
 export type Messages = typeof english
-const blank = { first: "", second: "", mode: "space", custom: "" }
-const sample = {
+const separators = { space: " ", tab: "\t", none: "", custom: "" }
+type Mode = keyof typeof separators
+const modes = Object.keys(separators) as Mode[]
+type InputState = { first: string; second: string; mode: Mode; custom: string }
+const blank: InputState = { first: "", second: "", mode: "space", custom: "" }
+const sample: InputState = {
   first: "A01\nA02\nA03",
   second: "Blue\n\nRed",
   mode: "custom",
@@ -18,6 +22,18 @@ const sample = {
 }
 const button = "min-h-11 h-auto whitespace-normal max-w-full"
 const editor = "field-sizing-fixed resize-y font-mono md:text-base h-32 sm:h-44"
+
+function replaceLargeSelection(e: React.ClipboardEvent<HTMLTextAreaElement>) {
+  const field = e.currentTarget
+  const { selectionStart, selectionEnd } = field
+  // Chromium deletes large selections line by line during native paste.
+  if (selectionEnd - selectionStart <= 100_000) return
+  const pasted = e.clipboardData.getData("text/plain")
+  if (!pasted) return
+  e.preventDefault()
+  field.setRangeText(pasted, selectionStart, selectionEnd, "end")
+  return field.value
+}
 
 export default function MergeTextLineByLine({
   messages: m,
@@ -31,11 +47,10 @@ export default function MergeTextLineByLine({
   useEffect(() => setReady(true), [])
   const [input, setInput] = useState(blank)
   const { first, second, mode, custom } = input
-  const separators = { space: " ", tab: "\t", none: "", custom }
   const result = merge(
     first,
     second,
-    separators[mode as keyof typeof separators]
+    mode === "custom" ? custom : separators[mode]
   )
   const { limit, text } = result
   const preview = text.slice(0, 20000).replace(/[\uD800-\uDBFF]$/, "")
@@ -81,15 +96,8 @@ export default function MergeTextLineByLine({
               className={editor}
               value={input[k]}
               onPaste={(e) => {
-                const field = e.currentTarget
-                const { selectionStart, selectionEnd } = field
-                // Chromium deletes large selections line by line during native paste.
-                if (selectionEnd - selectionStart <= 100_000) return
-                const pasted = e.clipboardData.getData("text/plain")
-                if (!pasted) return
-                e.preventDefault()
-                field.setRangeText(pasted, selectionStart, selectionEnd, "end")
-                setInput({ ...input, [k]: field.value })
+                const value = replaceLargeSelection(e)
+                if (value !== undefined) setInput({ ...input, [k]: value })
               }}
               onChange={(e) => setInput({ ...input, [k]: e.target.value })}
             />
@@ -102,9 +110,11 @@ export default function MergeTextLineByLine({
           <select
             className="h-11 min-w-0 rounded-lg border border-input bg-background px-2 text-base font-normal dark:scheme-dark"
             value={mode}
-            onChange={(e) => setInput({ ...input, mode: e.target.value })}
+            onChange={(e) =>
+              setInput({ ...input, mode: e.target.value as Mode })
+            }
           >
-            {(["space", "tab", "none", "custom"] as const).map((k) => (
+            {modes.map((k) => (
               <option key={k} value={k}>
                 {m[k]}
               </option>
