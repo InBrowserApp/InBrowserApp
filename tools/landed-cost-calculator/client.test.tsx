@@ -90,3 +90,22 @@ test("copies the calculation and hides stale output after invalid input or clear
   click(m.clear)
   expect(screen.getByText(m.prompt)).toBeDefined()
 })
+
+test("retains freight in low unit costs on screen and in the copied summary", async () => {
+  const writeText = vi.fn()
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<Calculator lang="en" messages={m} />)
+  for (const [label, value] of [
+    [m.quantity, "100000"],
+    [m.price, "0.001"],
+    [m.freight, "4"],
+  ] as const) {
+    fireEvent.change(screen.getByLabelText(label), { target: { value } })
+  }
+  fireEvent.click(screen.getByRole("button", { name: m.copy }))
+  await screen.findByText(m.copied)
+  for (const amount of ["0.00104", "4%", "104"]) {
+    expect(screen.getByText(amount)).toBeDefined()
+    expect(writeText).toHaveBeenCalledWith(expect.stringContaining(amount))
+  }
+})

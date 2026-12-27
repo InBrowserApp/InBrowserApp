@@ -72,10 +72,8 @@ export default function LandedCostCalculator({
   function format(n: Decimal, percent = false) {
     return new Intl.NumberFormat(lang, {
       style: percent ? "percent" : "decimal",
-      maximumFractionDigits: Math.max(
-        percent ? 2 : 4,
-        (percent ? -1 : 1) - n.e
-      ),
+      // Keep small import charges visible even for low-value components.
+      maximumFractionDigits: Math.max(4, 5 - n.e) - (percent ? 2 : 0),
     }).format(n.toString() as `${number}`)
   }
   const rows: [string, string][] = []
