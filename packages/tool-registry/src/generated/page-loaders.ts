@@ -1581,6 +1581,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "telling-time-worksheet-generator": () =>
     import("@tool/telling-time-worksheet-generator/page"),
   "tennis-scoreboard": () => import("@tool/tennis-scoreboard/page"),
+  "ternary-plot-maker": () => import("@tool/ternary-plot-maker/page"),
   "test-email-address-generator": () =>
     import("@tool/test-email-address-generator/page"),
   "test-grade-calculator": () => import("@tool/test-grade-calculator/page"),

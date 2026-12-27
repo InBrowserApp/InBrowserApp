@@ -160983,6 +160983,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "ternary-plot-maker",
+    category: "diagram",
+    secondaryCategories: ["math", "spreadsheet"],
+    icon: "triangle",
+    tags: [
+      "ternary plot maker",
+      "ternary diagram",
+      "triangle graph",
+      "triangular plot",
+      "three-component mixture",
+      "compositional data",
+      "barycentric coordinates",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء مخطط ثلاثي المكوّنات",
+        description:
+          "ارسم تركيب مخاليط من ثلاثة مكوّنات على مخطط مثلثي. الصق الكميات أو النسب المئوية وتتبّع نسب كل عيّنة، ثم نزّل الرسم بصيغة PNG أو SVG أو البيانات بصيغة CSV.",
+      },
+      de: {
+        name: "Dreiecksdiagramm erstellen",
+        description:
+          "Stelle Mischungen aus drei Komponenten im Dreiecksdiagramm dar. Füge Mengen oder Prozentwerte ein, lies die Anteile ab und lade die Grafik als PNG oder SVG oder die Daten als CSV herunter.",
+      },
+      en: {
+        name: "Ternary Plot Maker",
+        description:
+          "Plot three-component mixtures on a ternary diagram. Paste amounts or percentages, trace a sample’s proportions and export a PNG, SVG or CSV file.",
+      },
+      es: {
+        name: "Crear un diagrama ternario",
+        description:
+          "Representa mezclas de tres componentes en un diagrama ternario. Pega cantidades o porcentajes, consulta las proporciones y descarga el gráfico en PNG o SVG o los datos en CSV.",
+      },
+      fr: {
+        name: "Créer un diagramme ternaire",
+        description:
+          "Représentez des mélanges à trois composants dans un diagramme ternaire. Collez des quantités ou des pourcentages, lisez les proportions et exportez le graphique en PNG ou SVG et les données en CSV.",
+      },
+      he: {
+        name: "יצירת תרשים משולש לשלושה רכיבים",
+        description:
+          "הציגו תערובות של שלושה רכיבים בתרשים משולש. הדביקו כמויות או אחוזים, בדקו את היחסים בכל דגימה והורידו את התרשים כקובץ PNG או SVG או את הנתונים בקובץ CSV.",
+      },
+      hi: {
+        name: "टर्नरी प्लॉट मेकर",
+        description:
+          "तीन घटकों वाले मिश्रणों का त्रिकोणीय आरेख बनाएँ। मात्राएँ या प्रतिशत पेस्ट करें, हर नमूने में घटकों के अनुपात देखें और चार्ट PNG या SVG में या डेटा CSV में डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Diagram Terner",
+        description:
+          "Tempel jumlah atau persentase tiga komponen untuk membuat diagram terner. Baca proporsi tiap sampel dengan garis bantu, lalu unduh grafik PNG atau SVG atau data CSV.",
+      },
+      it: {
+        name: "Crea un diagramma ternario",
+        description:
+          "Rappresenta miscele di tre componenti in un diagramma ternario. Incolla quantità o percentuali, leggi le proporzioni e scarica il grafico in PNG o SVG oppure i dati in CSV.",
+      },
+      ja: {
+        name: "三角グラフ作成ツール",
+        description:
+          "3成分の量や百分率を貼り付けて三角グラフを作成。試料を選ぶと補助線で組成比を確認できます。グラフはPNG・SVG、データはCSVでダウンロードできます。",
+      },
+      ko: {
+        name: "삼원도 만들기",
+        description:
+          "세 성분의 양이나 백분율을 붙여넣어 삼원도를 그리세요. 시료를 선택해 보조선으로 조성비를 확인하고 그래프는 PNG나 SVG로, 데이터는 CSV로 내려받을 수 있습니다.",
+      },
+      ms: {
+        name: "Pembuat Rajah Ternari",
+        description:
+          "Tampal kuantiti atau peratusan tiga komponen untuk memplot rajah ternari. Semak perkadaran setiap sampel dengan garis bantu dan muat turun rajah dalam format PNG atau SVG atau data dalam format CSV.",
+      },
+      nl: {
+        name: "Driehoeksdiagram maken",
+        description:
+          "Zet mengsels van drie componenten uit in een driehoeksdiagram. Plak hoeveelheden of percentages, lees de verhoudingen af en download het diagram als PNG of SVG of de gegevens als CSV.",
+      },
+      no: {
+        name: "Lag et ternært diagram",
+        description:
+          "Vis blandinger av tre komponenter i et trekantdiagram. Lim inn mengder eller prosenter, les av andelene og last ned diagrammet som PNG eller SVG eller dataene som CSV.",
+      },
+      pl: {
+        name: "Kreator wykresów trójkątnych",
+        description:
+          "Przedstaw skład mieszanin trójskładnikowych na wykresie trójkątnym. Wklej ilości lub procenty, odczytaj udziały i pobierz wykres w PNG lub SVG albo dane w CSV.",
+      },
+      pt: {
+        name: "Criar diagrama ternário",
+        description:
+          "Represente misturas de três componentes em um diagrama ternário. Cole quantidades ou porcentagens, confira as proporções e baixe o gráfico em PNG ou SVG ou os dados em CSV.",
+      },
+      ru: {
+        name: "Построение тройной диаграммы онлайн",
+        description:
+          "Постройте треугольную диаграмму состава трёхкомпонентной смеси по количествам или процентам. Проверьте доли и скачайте график в PNG или SVG либо данные в CSV.",
+      },
+      sv: {
+        name: "Skapa ett ternärt diagram",
+        description:
+          "Visa blandningar av tre komponenter i ett triangeldiagram. Klistra in mängder eller procenttal, läs av andelarna och ladda ner diagrammet som PNG eller SVG eller data som CSV.",
+      },
+      th: {
+        name: "เครื่องมือสร้างแผนภาพสามเหลี่ยม",
+        description:
+          "วางปริมาณหรือร้อยละขององค์ประกอบทั้งสามเพื่อวาดแผนภาพสามเหลี่ยม อ่านสัดส่วนของแต่ละตัวอย่างตามเส้นช่วยอ่านค่า แล้วดาวน์โหลดกราฟเป็น PNG หรือ SVG หรือข้อมูลเป็น CSV",
+      },
+      tr: {
+        name: "Üçgen diyagram oluşturucu",
+        description:
+          "Üç bileşenli karışımları üçgen diyagramda gösterin. Miktarları veya yüzdeleri yapıştırın, bileşen paylarını okuyun ve grafiği PNG ya da SVG, verileri CSV olarak indirin.",
+      },
+      vi: {
+        name: "Tạo biểu đồ tam giác",
+        description:
+          "Dán lượng hoặc tỷ lệ phần trăm của ba thành phần để vẽ biểu đồ tam giác. Xem tỷ lệ của từng mẫu theo đường dóng, tải biểu đồ PNG, SVG hoặc dữ liệu CSV.",
+      },
+      "zh-CN": {
+        name: "三元图生成器",
+        description:
+          "粘贴三种组分的用量或百分比，绘制三元图。选择样品，通过辅助线读取各组分占比。可下载 PNG、SVG 图像或导出 CSV 数据。",
+      },
+      "zh-TW": {
+        name: "三元圖產生器",
+        description:
+          "貼上三種成分的用量或百分比，繪製三元圖。選取樣品，沿輔助線讀取各成分占比，並下載 PNG、SVG 圖檔或匯出 CSV 資料。",
+      },
+    },
+  },
+  {
     slug: "test-email-address-generator",
     category: "random",
     icon: "mails",

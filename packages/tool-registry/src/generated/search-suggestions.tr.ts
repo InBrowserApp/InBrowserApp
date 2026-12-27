@@ -6183,6 +6183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tennis-scoreboard",
   },
   {
+    category: "diagram",
+    name: "Üçgen diyagram oluşturucu",
+    slug: "ternary-plot-maker",
+  },
+  {
     category: "random",
     name: "Test E-posta Adresi Oluşturucu",
     slug: "test-email-address-generator",
