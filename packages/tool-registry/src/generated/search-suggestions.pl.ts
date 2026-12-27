@@ -2263,6 +2263,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "eoq-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator żywicy epoksydowej",
+    slug: "epoxy-resin-calculator",
+  },
+  {
     category: "geo",
     name: "Transformacja współrzędnych EPSG",
     slug: "epsg-coordinate-transformer",

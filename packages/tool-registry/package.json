@@ -459,6 +459,7 @@
     "@tool/env-diff": "workspace:*",
     "@tool/envelope-printer": "workspace:*",
     "@tool/eoq-calculator": "workspace:*",
+    "@tool/epoxy-resin-calculator": "workspace:*",
     "@tool/epsg-coordinate-transformer": "workspace:*",
     "@tool/epub-metadata-editor": "workspace:*",
     "@tool/epub-reader": "workspace:*",

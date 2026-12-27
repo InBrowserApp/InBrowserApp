@@ -2263,6 +2263,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "eoq-calculator",
   },
   {
+    category: "math",
+    name: "एपॉक्सी रेज़िन कैलकुलेटर",
+    slug: "epoxy-resin-calculator",
+  },
+  {
     category: "geo",
     name: "EPSG निर्देशांक कन्वर्टर",
     slug: "epsg-coordinate-transformer",

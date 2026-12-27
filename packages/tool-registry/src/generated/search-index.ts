@@ -59124,6 +59124,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "epoxy-resin-calculator",
+    category: "math",
+    secondaryCategories: ["3d-cad"],
+    icon: "paint-bucket",
+    tags: [
+      "epoxy calculator",
+      "resin calculator",
+      "resin and hardener",
+      "epoxy mix ratio",
+      "casting volume",
+      "resin mold",
+      "tabletop coating",
+      "two part epoxy",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة راتنج الإيبوكسي",
+        description:
+          "قدّر كمية الإيبوكسي لصبّة مستطيلة أو دائرية مع إضافة هامش للهدر. احسب كمية الراتنج والمصلّب من إجمالي حجم الخليط أو وزنه.",
+      },
+      de: {
+        name: "Epoxidharz-Rechner",
+        description:
+          "Schätze Epoxidharz für rechteckige oder runde Güsse, berücksichtige Überschuss und berechne Harz und Härter. Teile eine bekannte Mischung nach Gewicht oder Volumen auf.",
+      },
+      en: {
+        name: "Epoxy Resin Calculator",
+        description:
+          "Estimate epoxy for a rectangular or round pour, allow for waste and calculate resin and hardener amounts. Split a known batch by weight or volume.",
+      },
+      es: {
+        name: "Calculadora de resina epoxi",
+        description:
+          "Estima la resina para un vertido rectangular o redondo, añade margen para pérdidas y calcula resina y endurecedor. Divide una mezcla conocida por peso o volumen.",
+      },
+      fr: {
+        name: "Calculateur de résine époxy",
+        description:
+          "Estimez la résine pour une coulée rectangulaire ou ronde, prévoyez un surplus et calculez résine et durcisseur. Répartissez un mélange connu en poids ou en volume.",
+      },
+      he: {
+        name: "מחשבון שרף אפוקסי",
+        description:
+          "העריכו כמה אפוקסי דרוש ליציקה מלבנית או עגולה, כולל תוספת לפחת. חשבו את כמויות השרף והמקשה לפי הנפח או המשקל הכולל של התערובת.",
+      },
+      hi: {
+        name: "एपॉक्सी रेज़िन कैलकुलेटर",
+        description:
+          "आयताकार या गोल ढलाई के लिए एपॉक्सी की मात्रा का अनुमान लगाएँ और बर्बादी के लिए अतिरिक्त मात्रा जोड़ें। कुल वज़न या आयतन से रेज़िन और हार्डनर की मात्रा निकालें।",
+      },
+      id: {
+        name: "Kalkulator Resin Epoksi",
+        description:
+          "Perkirakan kebutuhan epoksi untuk cetakan persegi panjang atau lingkaran, termasuk cadangan untuk bahan yang terbuang. Hitung jumlah resin dan pengeras dari berat atau volume total campuran.",
+      },
+      it: {
+        name: "Calcolatore resina epossidica",
+        description:
+          "Stima la resina per una colata rettangolare o tonda, considera uno scarto e calcola resina e indurente. Dividi una miscela nota per peso o volume.",
+      },
+      ja: {
+        name: "エポキシ樹脂計算ツール",
+        description:
+          "長方形または円形に注ぐエポキシ樹脂の量を推定し、ロスを見込んで主剤と硬化剤の量を計算します。既知の混合量を重量または体積で分けることもできます。",
+      },
+      ko: {
+        name: "에폭시 수지 계산기",
+        description:
+          "직사각형 또는 원형 타설에 필요한 에폭시를 추정하고 손실분을 포함해 수지와 경화제 양을 계산합니다. 알려진 배치량을 무게 또는 부피로 나눌 수도 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Resin Epoksi",
+        description:
+          "Anggarkan jumlah epoksi untuk tuangan segi empat tepat atau bulat, termasuk lebihan bagi menampung pembaziran. Kira kuantiti resin dan pengeras berdasarkan jumlah berat atau isi padu.",
+      },
+      nl: {
+        name: "Epoxyhars berekenen",
+        description:
+          "Schat epoxy voor een rechthoekige of ronde gieting, reken extra voor verlies en bereken hars en harder. Verdeel een bekende hoeveelheid op gewicht of volume.",
+      },
+      no: {
+        name: "Epoksykalkulator",
+        description:
+          "Beregn anslått epoksy for en rektangulær eller rund støp, legg til svinn og beregn harpiks og herder. Fordel en kjent blanding etter vekt eller volum.",
+      },
+      pl: {
+        name: "Kalkulator żywicy epoksydowej",
+        description:
+          "Oszacuj ilość żywicy epoksydowej do prostokątnej lub okrągłej formy, uwzględnij straty i oblicz ilości żywicy i utwardzacza. Podziel znaną porcję według masy lub objętości.",
+      },
+      pt: {
+        name: "Calculadora de resina epóxi",
+        description:
+          "Estime a resina para uma aplicação retangular ou redonda, acrescente margem para perdas e calcule resina e endurecedor. Divida uma mistura conhecida por peso ou volume.",
+      },
+      ru: {
+        name: "Калькулятор эпоксидной смолы",
+        description:
+          "Оцените количество эпоксидной смолы для прямоугольной или круглой заливки, учтите потери и рассчитайте смолу и отвердитель. Разделите известную порцию по весу или объёму.",
+      },
+      sv: {
+        name: "Kalkylator för epoxiharts",
+        description:
+          "Uppskatta epoxi för en rektangulär eller rund gjutning, lägg till spill och beräkna harts och härdare. Fördela en känd sats efter vikt eller volym.",
+      },
+      th: {
+        name: "เครื่องคำนวณอีพ็อกซี่เรซิน",
+        description:
+          "ประมาณปริมาณอีพ็อกซี่สำหรับงานเทรูปสี่เหลี่ยมผืนผ้าหรือวงกลม พร้อมเผื่อส่วนที่สูญเสีย คำนวณปริมาณเรซินและสารทำให้แข็งจากน้ำหนักหรือปริมาตรรวมของส่วนผสม",
+      },
+      tr: {
+        name: "Epoksi Reçine Hesaplayıcı",
+        description:
+          "Dikdörtgen veya yuvarlak döküm için epoksi miktarını tahmin edin, fire payı ekleyin ve reçine ile sertleştirici miktarlarını hesaplayın. Bilinen bir karışımı ağırlık veya hacme göre bölün.",
+      },
+      vi: {
+        name: "Máy tính lượng nhựa epoxy",
+        description:
+          "Ước tính lượng epoxy cần đổ cho hình chữ nhật hoặc hình tròn, kể cả phần hao hụt. Tính lượng nhựa và chất đóng rắn theo tổng khối lượng hoặc thể tích hỗn hợp.",
+      },
+      "zh-CN": {
+        name: "环氧树脂计算器",
+        description:
+          "估算矩形或圆形浇注所需的环氧树脂，预留损耗并计算树脂和固化剂用量。也可按重量或体积分配已知总量。",
+      },
+      "zh-TW": {
+        name: "環氧樹脂計算機",
+        description:
+          "估算矩形或圓形澆注所需的環氧樹脂，預留損耗並計算樹脂和硬化劑用量。也可依重量或體積分配已知總量。",
+      },
+    },
+  },
+  {
     slug: "epsg-coordinate-transformer",
     category: "geo",
     icon: "globe",
