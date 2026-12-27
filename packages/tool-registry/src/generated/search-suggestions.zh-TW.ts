@@ -6158,6 +6158,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scatter-plot-maker",
   },
   {
+    category: "time",
+    name: "申根區 90/180 天停留計算機",
+    slug: "schengen-calculator",
+  },
+  {
     category: "math",
     name: "線上科學計算機",
     slug: "scientific-calculator",

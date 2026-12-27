@@ -6158,6 +6158,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scatter-plot-maker",
   },
   {
+    category: "time",
+    name: "เครื่องคำนวณวันพำนักเชงเกน 90/180 วัน",
+    slug: "schengen-calculator",
+  },
+  {
     category: "math",
     name: "เครื่องคิดเลขวิทยาศาสตร์ออนไลน์",
     slug: "scientific-calculator",

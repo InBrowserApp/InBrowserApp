@@ -113254,6 +113254,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "schengen-calculator",
+    language: "ar",
+  },
+  {
+    slug: "schengen-calculator",
+    language: "de",
+  },
+  {
+    slug: "schengen-calculator",
+    language: "en",
+  },
+  {
+    slug: "schengen-calculator",
+    language: "es",
+  },
+  {
+    slug: "schengen-calculator",
+    language: "fr",
+  },
+  {
+    slug: "schengen-calculator",
+    language: "he",
+  },
+  {
+    slug: "schengen-calculator",
+    language: "hi",
+  },
+  {
+    slug: "schengen-calculator",
+    language: "id",
+  },
+  {
+    slug: "schengen-calculator",
+    language: "it",
+  },
+  {
+    slug: "schengen-calculator",
+    language: "ja",
+  },
+  {
+    slug: "schengen-calculator",
+    language: "ko",
+  },
+  {
+    slug: "schengen-calculator",
+    language: "ms",
+  },
+  {
+    slug: "schengen-calculator",
+    language: "nl",
+  },
+  {
+    slug: "schengen-calculator",
+    language: "no",
+  },
+  {
+    slug: "schengen-calculator",
+    language: "pl",
+  },
+  {
+    slug: "schengen-calculator",
+    language: "pt",
+  },
+  {
+    slug: "schengen-calculator",
+    language: "ru",
+  },
+  {
+    slug: "schengen-calculator",
+    language: "sv",
+  },
+  {
+    slug: "schengen-calculator",
+    language: "th",
+  },
+  {
+    slug: "schengen-calculator",
+    language: "tr",
+  },
+  {
+    slug: "schengen-calculator",
+    language: "vi",
+  },
+  {
+    slug: "schengen-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "schengen-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "scientific-calculator",
     language: "ar",
   },

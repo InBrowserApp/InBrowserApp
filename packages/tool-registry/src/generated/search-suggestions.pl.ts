@@ -6158,6 +6158,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scatter-plot-maker",
   },
   {
+    category: "time",
+    name: "Kalkulator pobytu w strefie Schengen 90/180",
+    slug: "schengen-calculator",
+  },
+  {
     category: "math",
     name: "Kalkulator naukowy",
     slug: "scientific-calculator",

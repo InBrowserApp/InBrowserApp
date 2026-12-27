@@ -6158,6 +6158,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scatter-plot-maker",
   },
   {
+    category: "time",
+    name: "Schengenkalkylator för 90/180-dagarsregeln",
+    slug: "schengen-calculator",
+  },
+  {
     category: "math",
     name: "Funktionsräknare",
     slug: "scientific-calculator",

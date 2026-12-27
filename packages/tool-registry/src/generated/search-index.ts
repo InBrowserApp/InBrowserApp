@@ -160567,6 +160567,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "schengen-calculator",
+    category: "time",
+    icon: "globe",
+    tags: [
+      "Schengen calculator",
+      "90/180 day rule",
+      "Schengen days remaining",
+      "short stay calculator",
+      "visa calculator",
+      "90 days in 180",
+      "Schengen travel planner",
+      "entry and exit dates",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة أيام الإقامة في شنغن 90/180",
+        description:
+          "أدخل إقاماتك السابقة في منطقة شنغن وتاريخ الدخول المخطط له. احسب أقصى مدة إقامة وتحقّق من تاريخ المغادرة أو ابحث عن موعد لرحلة أطول وفق قاعدة 90/180.",
+      },
+      de: {
+        name: "Schengen-Rechner für die 90/180-Tage-Regel",
+        description:
+          "Berechne aus früheren Aufenthalten und der geplanten Einreise die maximale Aufenthaltsdauer im Schengen-Raum. Prüfe deine Ausreise oder einen späteren Reisetermin.",
+      },
+      en: {
+        name: "Schengen 90/180 Day Calculator",
+        description:
+          "Enter previous Schengen stays and a planned entry date to find your maximum stay, check an exit date or see when a longer trip would fit the 90/180 rule.",
+      },
+      es: {
+        name: "Calculadora Schengen de 90/180 días",
+        description:
+          "Calcula la estancia máxima en el espacio Schengen según tus viajes anteriores y la entrada prevista. Comprueba la fecha de salida o busca otra fecha de entrada.",
+      },
+      fr: {
+        name: "Calculateur Schengen 90/180 jours",
+        description:
+          "Estimez la durée maximale de votre séjour dans l’espace Schengen à partir de vos séjours précédents. Vérifiez une date de sortie ou cherchez une autre date d’entrée.",
+      },
+      he: {
+        name: "מחשבון ימי שהייה בשנגן 90/180",
+        description:
+          "הזינו שהיות קודמות באזור שנגן ותאריך כניסה מתוכנן. חשבו את משך השהייה המרבי, בדקו את תאריך היציאה או מצאו מועד לנסיעה ארוכה יותר לפי כלל 90/180.",
+      },
+      hi: {
+        name: "शेंगेन 90/180 दिन कैलकुलेटर",
+        description:
+          "शेंगेन क्षेत्र की पिछली यात्राएँ और अगली प्रवेश तारीख भरें। लगातार ठहरने की अधिकतम अवधि का अनुमान लगाएँ, वापसी की तारीख जाँचें या 90/180 दिन के नियम के अनुसार लंबी यात्रा की तारीख चुनें।",
+      },
+      id: {
+        name: "Kalkulator Masa Tinggal Schengen 90/180 Hari",
+        description:
+          "Masukkan riwayat kunjungan ke Kawasan Schengen dan rencana tanggal masuk untuk memperkirakan lama tinggal maksimum, memeriksa tanggal keluar, atau mencari waktu perjalanan yang sesuai aturan 90/180 hari.",
+      },
+      it: {
+        name: "Calcolatore Schengen 90/180 giorni",
+        description:
+          "Stima la durata massima del soggiorno nello spazio Schengen in base ai viaggi precedenti. Verifica la data di uscita o trova una data di ingresso alternativa.",
+      },
+      ja: {
+        name: "シェンゲン協定の滞在日数計算ツール（90日／180日）",
+        description:
+          "シェンゲン圏での過去の滞在と入域予定日から、連続滞在できる最長日数を試算。出域予定日や、180日間に90日以内のルールに収まる別の日程を確認できます。",
+      },
+      ko: {
+        name: "솅겐 지역 체류일 계산기(90일/180일)",
+        description:
+          "솅겐 지역의 이전 체류 기록과 입국 예정일을 입력해 최대 연속 체류일을 추정하세요. 출국 예정일을 확인하거나 180일 중 90일 규정에 맞게 여행을 미룰 날짜를 찾을 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Tempoh Tinggal Schengen 90/180 Hari",
+        description:
+          "Masukkan lawatan terdahulu ke Kawasan Schengen dan tarikh masuk yang dirancang untuk menganggarkan tempoh tinggal maksimum, menyemak tarikh keluar atau mencari tarikh yang mematuhi peraturan 90/180 hari.",
+      },
+      nl: {
+        name: "Schengencalculator voor de 90/180-dagenregel",
+        description:
+          "Bereken je maximale verblijf in het Schengengebied met eerdere reisdata en je geplande inreisdatum. Controleer je vertrek of zoek een latere inreisdatum.",
+      },
+      no: {
+        name: "Schengen-kalkulator for 90/180-dagersregelen",
+        description:
+          "Beregn hvor lenge du kan bli i Schengenområdet ut fra tidligere besøk og planlagt innreise. Sjekk utreisedatoen eller finn en senere dato for innreise.",
+      },
+      pl: {
+        name: "Kalkulator pobytu w strefie Schengen 90/180",
+        description:
+          "Podaj poprzednie pobyty w strefie Schengen i planowaną datę wjazdu. Oblicz maksymalny czas pobytu, sprawdź datę wyjazdu lub znajdź termin dłuższej podróży w limicie 90/180.",
+      },
+      pt: {
+        name: "Calculadora Schengen de 90/180 dias",
+        description:
+          "Estime a duração máxima da estadia no Espaço Schengen com base nas viagens anteriores. Confira a data de saída ou encontre outra data de entrada.",
+      },
+      ru: {
+        name: "Калькулятор дней в Шенгене 90/180",
+        description:
+          "Введите даты прошлых поездок в Шенгенскую зону и планируемого въезда. Рассчитайте максимальный срок пребывания, проверьте дату выезда или найдите дату для более долгой поездки.",
+      },
+      sv: {
+        name: "Schengenkalkylator för 90/180-dagarsregeln",
+        description:
+          "Beräkna hur länge du kan stanna i Schengenområdet utifrån tidigare besök och planerad inresa. Kontrollera utresedatumet eller hitta ett senare inresedatum.",
+      },
+      th: {
+        name: "เครื่องคำนวณวันพำนักเชงเกน 90/180 วัน",
+        description:
+          "กรอกประวัติการพำนักในเขตเชงเกนและวันเข้าที่วางแผนไว้ เพื่อประมาณจำนวนวันที่อยู่ต่อเนื่องได้สูงสุด ตรวจวันออก หรือหาวันเริ่มทริปที่ยาวขึ้นโดยไม่เกินเกณฑ์ 90/180 วัน",
+      },
+      tr: {
+        name: "Schengen 90/180 gün hesaplama",
+        description:
+          "Önceki Schengen seyahatlerinizi ve planladığınız giriş tarihini girin. Azami kalış süresini hesaplayın, çıkış tarihinizi kontrol edin veya daha uzun bir seyahate uygun tarih bulun.",
+      },
+      vi: {
+        name: "Tính số ngày lưu trú Schengen 90/180",
+        description:
+          "Nhập các lần lưu trú trước tại khối Schengen và ngày dự kiến nhập cảnh để ước tính thời gian lưu trú tối đa, kiểm tra ngày xuất cảnh hoặc tìm lịch đi phù hợp với quy tắc 90/180 ngày.",
+      },
+      "zh-CN": {
+        name: "申根区 90/180 天停留计算器",
+        description:
+          "输入以往在申根区停留的日期和计划入境日，估算最长连续停留天数，核对离境日，或查看推迟到哪天入境才能让较长的行程符合 90/180 天规则。",
+      },
+      "zh-TW": {
+        name: "申根區 90/180 天停留計算機",
+        description:
+          "輸入過去在申根區停留的日期和預計入境日，估算最長連續停留天數、確認離境日，或查看延到哪天入境才能讓較長的行程符合 90/180 天規定。",
+      },
+    },
+  },
+  {
     slug: "scientific-calculator",
     category: "math",
     secondaryCategories: ["science"],

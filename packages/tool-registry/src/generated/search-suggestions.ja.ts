@@ -6158,6 +6158,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scatter-plot-maker",
   },
   {
+    category: "time",
+    name: "シェンゲン協定の滞在日数計算ツール（90日／180日）",
+    slug: "schengen-calculator",
+  },
+  {
     category: "math",
     name: "オンライン関数電卓",
     slug: "scientific-calculator",
