@@ -28,7 +28,7 @@ const Intro = resolveLocale<AstroComponentFactory>(
 ---
 
 <ToolPageShell title={meta.name} description={meta.description} className="[overflow-wrap:anywhere]">
-  <PurchaseOrderGenerator client:load lang={lang} messages={messages} common={documentMessages(lang)} />
+  <PurchaseOrderGenerator client:load lang={lang} messages={messages} common={await documentMessages(lang)} />
   <ToolArticle>
     <Intro />
   </ToolArticle>

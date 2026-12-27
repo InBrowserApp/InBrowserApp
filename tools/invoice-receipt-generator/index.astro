@@ -16,7 +16,7 @@ const meta = resolveLocale<ToolMeta>(
   import.meta.glob("./meta/*.json", { eager: true, import: "default" }),
   lang
 )!
-const messages = documentMessages(lang)
+const messages = await documentMessages(lang)
 const Intro = resolveLocale<AstroComponentFactory>(
   import.meta.glob("./sections/intro/*.md", { eager: true, import: "default" }),
   lang

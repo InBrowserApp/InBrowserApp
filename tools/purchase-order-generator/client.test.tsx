@@ -14,7 +14,7 @@ afterEach(() => {
   cleanup()
   vi.unstubAllGlobals()
 })
-const common = documentMessages("en")
+const common = await documentMessages("en")
 const printButton = () =>
   screen.getByRole<HTMLButtonElement>("button", { name: common.print })
 const change = (name: string, value: string) =>
