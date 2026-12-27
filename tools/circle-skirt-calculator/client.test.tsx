@@ -112,3 +112,18 @@ test("copies a cutting note, recovers from errors and restores the example", asy
   click(m.example)
   expect(screen.getByText("21.92 cm")).toBeDefined()
 })
+
+test("pasted direction overrides cannot reverse the displayed or copied waist", async () => {
+  const writeText = vi.fn()
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<Calculator lang="en" messages={m} />)
+  const waist = screen.getByLabelText<HTMLInputElement>(/Finished waist/)
+  fireEvent.change(waist, { target: { value: "\u202e27\u202c" } })
+  expect(waist.value).toBe("27")
+  expect(screen.getByText("7.59 cm")).toBeDefined()
+  fireEvent.click(screen.getByRole("button", { name: m.copy }))
+  await screen.findByText(m.copied)
+  expect(writeText).toHaveBeenCalledWith(
+    expect.stringContaining("Finished waist circumference · 27 cm")
+  )
+})

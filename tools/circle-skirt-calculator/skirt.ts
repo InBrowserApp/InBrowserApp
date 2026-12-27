@@ -63,20 +63,12 @@ export function calculate(
     hem = read("hem")
   const angle = (degrees[style] * Math.PI) / 180
   const radius = waist && waist / angle
-  if (radius && seam !== undefined && seam >= radius) errors.seam = "tooLarge"
-  if (
-    !radius ||
-    !length ||
-    seam === undefined ||
-    hem === undefined ||
-    errors.seam
-  )
-    return {
-      display,
-      errors,
-      seamLimit:
-        errors.seam === "tooLarge" && radius ? radius / factor : undefined,
-    }
+  if (radius && seam !== undefined && seam >= radius) {
+    errors.seam = "tooLarge"
+    return { display, errors, seamLimit: radius / factor }
+  }
+  if (!radius || !length || seam === undefined || hem === undefined)
+    return { display, errors }
   const finished = radius + length
   return {
     display,

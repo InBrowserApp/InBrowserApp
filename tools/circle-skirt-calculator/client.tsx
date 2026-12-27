@@ -134,7 +134,13 @@ export default function CircleSkirtCalculator({
                   className="h-11 tabular-nums md:text-base"
                   onFocus={(e) => e.currentTarget.select()}
                   onChange={(e) =>
-                    setInput({ ...input, [k]: { text: e.target.value, unit } })
+                    setInput({
+                      ...input,
+                      [k]: {
+                        text: e.target.value.replace(/\p{Bidi_Control}/gu, ""),
+                        unit,
+                      },
+                    })
                   }
                   aria-invalid={!!error}
                   aria-describedby={id + (error ? k + "err" : "hint")}
@@ -147,13 +153,10 @@ export default function CircleSkirtCalculator({
                   >
                     {m[error]}
                     {error === "tooLarge" && seamLimit && (
-                      <>
+                      <bdi dir="ltr">
                         {" "}
-                        {m.radius} ≈{" "}
-                        <bdi dir="ltr">
-                          {format(seamLimit, lang)} {unit}
-                        </bdi>
-                      </>
+                        (≈ {format(seamLimit, lang)} {unit})
+                      </bdi>
                     )}
                   </p>
                 )}
