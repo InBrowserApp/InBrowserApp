@@ -114,7 +114,7 @@ export default function Mt940ToCsv({
                         <th
                           key={h}
                           scope="col"
-                          className="p-2 text-start font-medium sm:first:w-[19%] sm:last:w-1/5"
+                          className="p-2 text-start font-medium sm:first:w-[19%] sm:last:w-1/5 sm:last:text-end"
                         >
                           {h}
                         </th>
@@ -130,7 +130,7 @@ export default function Mt940ToCsv({
                         {row.map((cell, j) => (
                           <td
                             key={j}
-                            className="min-w-0 align-top [overflow-wrap:anywhere] sm:p-2"
+                            className="min-w-0 align-top [overflow-wrap:anywhere] tabular-nums sm:p-2 sm:last:text-end"
                           >
                             <span
                               aria-hidden="true"
@@ -149,7 +149,7 @@ export default function Mt940ToCsv({
                 </table>
               </div>
 
-              {data.total > 10 && (
+              {data.total > data.preview.length && (
                 <p className="text-sm text-muted-foreground">{m.preview}</p>
               )}
             </>

@@ -40,12 +40,25 @@ test("keeps accounts separate, handles reversals, exact decimals and spreadsheet
   expect(csv).toContain("-3.845,EUR,RC,NTRF,//ABC")
   expect(csv).toContain(`002,240229,,-12.00,USD,D,NTRF,"'@note"`)
 })
+test("resets the continuation field when the next entry has no details", async () => {
+  const r = await convert(
+    file(start + entry + ":61:240229D3,00FTRFNOTE\nsecond line\n" + end)
+  )
+  if ("error" in r) throw Error(r.error)
+  expect(r.preview.map((row) => row[2])).toEqual([
+    "Supplies",
+    "NOTE second line",
+  ])
+})
 test("refuses partial results, invalid dates, conflicting currencies and oversized statements", async () => {
   for (const bad of [
     start,
     entry,
     end,
     start + start,
+    journal + "\n:20:NEXT",
+    journal.replace("5,30NTRF", "12E3NTRF"),
+    start + entry + ":61 240229C20,00NTRF\n" + end,
     start + end.replace("EUR", "USD"),
     start + start.slice(start.indexOf(":60F:")),
     start + entry + end + "\n" + start,

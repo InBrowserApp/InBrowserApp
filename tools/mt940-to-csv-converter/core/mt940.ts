@@ -31,22 +31,26 @@ function validDate(text: string) {
 
 const balance = /^[CD](\d{6})([A-Z]{3})\d{1,15}(?:,\d{0,14})?$/
 const booking =
-  /^(\d{6})(\d{4}| {4})?(R?[CD])[A-Z]?(\d{1,15})(?:,(\d{0,14}))?([A-Z][A-Z0-9]{3})(.*)$/s
+  /^(\d{6})(\d{4}| {4})?(R?[CD])[A-Z]?(\d{1,15})(?:,(\d{0,14}))?([NFS][A-Z0-9]{3})(.*)$/s
 
 function parse(text: string) {
   const rows: Entry[] = []
   let account = ""
   let currency = ""
   let current: Entry | undefined
-  let details = false
+  let target: "reference" | "details" = "reference"
+  let started = false
   for (const [line] of text.matchAll(/[^\r\n]+/g)) {
     const field = /^:(\d{2}[A-Z]?):(.*)$/s.exec(line.trim())
     const tag = field?.[1]
     const value = field?.[2]?.trim() ?? ""
+    if (tag !== "61" && line.trimStart().startsWith(":61")) return "invalid"
     if (tag === "20") {
-      if (account) return "invalid"
+      if (started) return "invalid"
+      started = true
     } else if (tag === "25") {
       if (account || !value || value.length > 64) return "invalid"
+      started = true
       account = value
     } else if (
       tag === "60F" ||
@@ -61,6 +65,7 @@ function parse(text: string) {
         currency = match[2]!
       } else {
         if (currency !== match[2]) return "invalid"
+        started = false
         account = currency = ""
         current = undefined
       }
@@ -88,15 +93,14 @@ function parse(text: string) {
         details: "",
       }
       rows.push(current)
-      details = false
+      target = "reference"
     } else if (current) {
-      if (tag === "86") details = true
-      const key = details ? "details" : "reference"
+      if (tag === "86") target = "details"
       const part = tag === "86" ? value : line.trim()
-      if (part) current[key] += (current[key] ? " " : "") + part
+      if (part) current[target] += (current[target] ? " " : "") + part
     }
   }
-  if (account) return "invalid"
+  if (started) return "invalid"
   return rows.length ? rows : "empty"
 }
 
