@@ -85,7 +85,7 @@
     }
 
     .invoice-lines td[data-label]::before {
-      content: attr(data-label);
+      content: attr(data-label) / "";
       color: var(--muted-foreground);
     }
   }

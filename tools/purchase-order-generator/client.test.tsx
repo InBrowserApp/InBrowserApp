@@ -63,6 +63,7 @@ test("prints only the buyer’s order, including delivery instructions and round
     "Jun 5, 2026",
     "Studio B\nLoading dock 4",
     "Net 30",
+    "Tax (5%)",
     "126.00",
   ])
     expect(paper()?.textContent).toContain(value)
@@ -87,4 +88,27 @@ test("retains the quoted unit price when display formatting would lose precision
   order()
   change(common.unitPrice, "0.123456789012345678901")
   expect(paper()?.textContent).toContain("0.123456789012345678901")
+})
+
+test("blocks unknown currency codes before formatting and recovers with a recognized currency", () => {
+  order()
+  change(common.currency, "JYP")
+  expect(screen.getByText(m.currencyError)).toBeTruthy()
+  expect(paper()).toBeNull()
+  change(common.currency, "jpy")
+  expect(paper()?.textContent).toContain("JPY")
+  expect(printButton().disabled).toBe(false)
+})
+test("an unfinished order date blocks printing until the browser accepts it", () => {
+  order()
+  const date = screen.getByLabelText<HTMLInputElement>(m.issueDate)
+  const validity = vi
+    .spyOn(date, "validity", "get")
+    .mockReturnValue({ ...date.validity, badInput: true })
+  fireEvent.input(date)
+  expect(screen.getByText(common.invalidDate)).toBeTruthy()
+  expect(paper()).toBeNull()
+  validity.mockRestore()
+  fireEvent.input(date)
+  expect(printButton().disabled).toBe(false)
 })

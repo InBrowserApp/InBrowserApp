@@ -12,5 +12,6 @@
   "amountDue": "Total do pedido",
   "preview": "Prévia do pedido de compra",
   "readyHint": "Para imprimir, informe o número e a data do pedido, o fornecedor, o comprador e pelo menos um item completo.",
-  "deliveryError": "Escolha uma data de entrega igual ou posterior à data do pedido."
+  "deliveryError": "Escolha uma data de entrega igual ou posterior à data do pedido.",
+  "currencyError": "Insira um código de moeda válido, como BRL ou EUR."
 }

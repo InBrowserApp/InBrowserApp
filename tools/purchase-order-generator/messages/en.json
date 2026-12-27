@@ -12,5 +12,6 @@
   "amountDue": "Order total",
   "preview": "Purchase order preview",
   "readyHint": "To print, enter the PO number, order date, supplier, buyer and at least one complete item.",
-  "deliveryError": "Choose a delivery date on or after the order date."
+  "deliveryError": "Choose a delivery date on or after the order date.",
+  "currencyError": "Enter a supported currency code such as USD or EUR."
 }

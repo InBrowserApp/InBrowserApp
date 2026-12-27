@@ -15,6 +15,7 @@ export type DocumentPreview = {
   detail: string
   seller: string
   customer: string
+  taxPercent?: string
   destination?: { label: string; value: string }
   notes: string
   lines: {
@@ -41,8 +42,9 @@ export function formatInvoiceAmounts(
   lines: readonly InvoiceLine[],
   taxRate: Decimal,
   currency: string,
-  lang: string
-): Pick<DocumentPreview, "lines" | "amounts"> {
+  lang: string,
+  showTaxRate: boolean
+): Pick<DocumentPreview, "lines" | "amounts" | "taxPercent"> {
   const places =
     new Intl.NumberFormat(lang, {
       style: "currency",
@@ -60,6 +62,10 @@ export function formatInvoiceAmounts(
   const totals = totalLines(lines, taxRate, places)
 
   return {
+    taxPercent:
+      showTaxRate && taxRate.gt(0)
+        ? formatExact(quantity, taxRate) + "%"
+        : undefined,
     lines: totals.lines.map((line) => ({
       id: line.id,
       description: line.description,
@@ -214,17 +220,29 @@ export function DocumentPaper({
       <dl className="invoice-totals ms-auto grid w-full max-w-72 gap-2 text-sm">
         {[
           { label: messages.subtotal, amount: preview.amounts?.subtotal },
-          { label: messages.tax, amount: preview.amounts?.tax },
+          {
+            label: messages.tax,
+            rate: preview.taxPercent,
+            amount: preview.amounts?.tax,
+          },
           {
             label: invoice ? messages.amountDue : messages.amountPaid,
             amount: preview.amounts?.total,
           },
-        ].map(({ label, amount }) => (
+        ].map(({ label, amount, rate }) => (
           <div
             key={label}
             className="flex items-baseline justify-between gap-3 last:border-t last:pt-2 last:font-semibold"
           >
-            <dt>{label}</dt>
+            <dt>
+              {label}
+              {rate && (
+                <>
+                  {" "}
+                  <bdi dir="ltr">({rate})</bdi>
+                </>
+              )}
+            </dt>
             <dd className="max-w-[60%] shrink-0 text-end [overflow-wrap:anywhere]">
               <bdi>{amount ?? "—"}</bdi>
             </dd>

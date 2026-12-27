@@ -12,5 +12,6 @@
   "amountDue": "Tổng đơn hàng",
   "preview": "Xem trước đơn đặt hàng",
   "readyHint": "Để in, hãy nhập số đơn, ngày đặt hàng, nhà cung cấp, người mua và ít nhất một mặt hàng đầy đủ thông tin.",
-  "deliveryError": "Chọn ngày giao hàng trùng hoặc sau ngày đặt hàng."
+  "deliveryError": "Chọn ngày giao hàng trùng hoặc sau ngày đặt hàng.",
+  "currencyError": "Nhập mã tiền tệ được hỗ trợ, chẳng hạn như VND hoặc USD."
 }

@@ -12,5 +12,6 @@
   "amountDue": "Ordretotal",
   "preview": "Forhåndsvisning av innkjøpsordre",
   "readyHint": "Oppgi ordrenummer, ordredato, leverandør, kjøper og minst én fullstendig varelinje for å skrive ut.",
-  "deliveryError": "Velg en leveringsdato som er på eller etter ordredatoen."
+  "deliveryError": "Velg en leveringsdato som er på eller etter ordredatoen.",
+  "currencyError": "Skriv inn en støttet valutakode, for eksempel NOK eller USD."
 }

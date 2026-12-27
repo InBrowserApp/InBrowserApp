@@ -12,5 +12,6 @@
   "amountDue": "訂單總額",
   "preview": "採購訂單預覽",
   "readyHint": "列印前，請填寫採購訂單號碼、訂單日期、供應商、採購方及至少一個完整項目。",
-  "deliveryError": "請選擇訂單日期當天或之後的交貨日期。"
+  "deliveryError": "請選擇訂單日期當天或之後的交貨日期。",
+  "currencyError": "請輸入支援的幣別代碼，例如 TWD 或 USD。"
 }

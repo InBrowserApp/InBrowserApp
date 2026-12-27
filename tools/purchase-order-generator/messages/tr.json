@@ -12,5 +12,6 @@
   "amountDue": "Sipariş toplamı",
   "preview": "Satın alma siparişi önizlemesi",
   "readyHint": "Yazdırmak için sipariş numarasını, tarihini, tedarikçi ve alıcı bilgilerini ve en az bir kalemi eksiksiz girin.",
-  "deliveryError": "Sipariş tarihiyle aynı gün veya daha sonraki bir teslim tarihi seçin."
+  "deliveryError": "Sipariş tarihiyle aynı gün veya daha sonraki bir teslim tarihi seçin.",
+  "currencyError": "TRY veya USD gibi desteklenen bir para birimi kodu girin."
 }

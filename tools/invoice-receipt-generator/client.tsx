@@ -26,6 +26,7 @@ import "./print.css"
 
 export type { Messages } from "./document-preview"
 
+const currencyCodes = new Set(Intl.supportedValuesOf("currency"))
 const modes = ["invoice", "receipt"] as const
 function InvoiceReceiptGenerator({
   lang,
@@ -45,7 +46,6 @@ function InvoiceReceiptGenerator({
   const [mode, setMode] = useState<DocumentMode>("invoice")
   const [draft, setDraft] = useState({
     ...initialDetails,
-    shipTo: "",
     taxRate: "",
     notes: "",
   })
@@ -81,15 +81,17 @@ function InvoiceReceiptGenerator({
   const dateKey = invoice ? "issueDate" : "paymentDate"
   const date = parseISODateInput(draft[dateKey])
   const dueDate = parseISODateInput(draft.dueDate)
-  const earlyDelivery = Boolean(order && date && dueDate && dueDate < date)
-  const dateErrors = {
-    [dateKey]: Boolean(badDates[dateKey] || (draft[dateKey] && !date)),
-    dueDate:
-      invoice &&
-      Boolean(earlyDelivery || badDates.dueDate || (draft.dueDate && !dueDate)),
-  }
+  const dateErrors: Partial<Record<DateField, string>> = {}
+  if (badDates[dateKey] || (draft[dateKey] && !date))
+    dateErrors[dateKey] = messages.invalidDate
+  if (invoice && (badDates.dueDate || (draft.dueDate && !dueDate)))
+    dateErrors.dueDate = messages.invalidDate
+  if (order && date && dueDate && dueDate < date)
+    dateErrors.dueDate = order.deliveryError
   const currency = draft.currency.trim().toUpperCase()
-  const validCurrency = /^[A-Z]{3}$/.test(currency)
+  const validCurrency = order
+    ? currencyCodes.has(currency)
+    : /^[A-Z]{3}$/.test(currency)
   const taxRate = draft.taxRate.trim() ? parseAmount(draft.taxRate, lang) : zero
   const validTax = taxRate?.gte(0)
   const prepared = items.map((item) => ({ item, ...readLine(item, lang) }))
@@ -97,7 +99,7 @@ function InvoiceReceiptGenerator({
   const lines = prepared.flatMap(({ line }) => (line ? [line] : []))
   const amounts =
     validCurrency && validTax && taxRate && lines.length
-      ? formatInvoiceAmounts(lines, taxRate, currency, lang)
+      ? formatInvoiceAmounts(lines, taxRate, currency, lang, Boolean(order))
       : { lines: [], amounts: null }
   const ready = Boolean(
     amounts.amounts &&
@@ -163,10 +165,10 @@ function InvoiceReceiptGenerator({
 
         <DocumentDetailsEditor
           draft={draft}
+          shipTo={order?.shipTo}
           invoice={invoice}
           validCurrency={validCurrency}
           dateErrors={dateErrors}
-          dueDateError={earlyDelivery ? order?.deliveryError : undefined}
           messages={messages}
           onChange={updateDraft}
           onDateInput={(field, badInput) => {
@@ -178,18 +180,6 @@ function InvoiceReceiptGenerator({
           }}
         />
 
-        {order && (
-          <div className="grid gap-2">
-            <Label htmlFor={id + "-ship"}>{order.shipTo}</Label>
-            <Textarea
-              dir="auto"
-              rows={2}
-              id={id + "-ship"}
-              value={draft.shipTo}
-              onChange={(e) => updateDraft("shipTo", e.target.value)}
-            />
-          </div>
-        )}
         <div className="grid gap-3">
           <h2 className="font-heading text-lg font-semibold">
             {messages.lineItems}

@@ -12,5 +12,6 @@
   "amountDue": "Totale ordine",
   "preview": "Anteprima ordine di acquisto",
   "readyHint": "Per stampare, inserisci numero e data dell’ordine, fornitore, acquirente e almeno una voce completa.",
-  "deliveryError": "Scegli una data di consegna uguale o successiva alla data dell’ordine."
+  "deliveryError": "Scegli una data di consegna uguale o successiva alla data dell’ordine.",
+  "currencyError": "Inserisci un codice valuta supportato, come EUR o USD."
 }

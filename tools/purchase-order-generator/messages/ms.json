@@ -12,5 +12,6 @@
   "amountDue": "Jumlah pesanan",
   "preview": "Pratonton pesanan belian",
   "readyHint": "Untuk mencetak, masukkan nombor pesanan, tarikh pesanan, pembekal, pembeli dan sekurang-kurangnya satu item lengkap.",
-  "deliveryError": "Pilih tarikh penghantaran pada atau selepas tarikh pesanan."
+  "deliveryError": "Pilih tarikh penghantaran pada atau selepas tarikh pesanan.",
+  "currencyError": "Masukkan kod mata wang yang disokong seperti MYR atau USD."
 }

@@ -12,5 +12,6 @@
   "amountDue": "Gesamtbetrag der Bestellung",
   "preview": "Vorschau der Bestellung",
   "readyHint": "Gib zum Drucken Bestellungsnummer, Bestelldatum, Lieferant, Käufer und mindestens eine vollständige Position ein.",
-  "deliveryError": "Wähle ein Lieferdatum am oder nach dem Bestelldatum."
+  "deliveryError": "Wähle ein Lieferdatum am oder nach dem Bestelldatum.",
+  "currencyError": "Gib einen unterstützten Währungscode wie EUR oder USD ein."
 }
