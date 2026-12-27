@@ -23850,6 +23850,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "cabinet-door-size-calculator",
+    category: "math",
+    secondaryCategories: ["3d-cad"],
+    icon: "columns-2",
+    tags: [
+      "cabinet door size calculator",
+      "cabinet door overlay",
+      "inset doors",
+      "cupboard doors",
+      "double doors",
+      "center gap",
+      "woodworking",
+      "replacement doors",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مقاس باب الخزانة",
+        description:
+          "احسب عرض وارتفاع أبواب الخزانة المفردة أو المزدوجة من مقاس الفتحة. اضبط التراكب والخلوص والفجوة الوسطى بالبوصة أو المليمتر.",
+      },
+      de: {
+        name: "Schranktür-Maßrechner",
+        description:
+          "Berechne Breite und Höhe von einer oder zwei Schranktüren anhand der Öffnung. Passe Auflage, Einbauluft und Mittelspalt in Zoll oder Millimetern an.",
+      },
+      en: {
+        name: "Cabinet Door Size Calculator",
+        description:
+          "Calculate the finished width and height of single or double cabinet doors from the opening. Adjust overlay, inset clearance and center gap in inches or millimeters.",
+      },
+      es: {
+        name: "Calculadora de medidas de puertas de armario",
+        description:
+          "Calcula la anchura y la altura finales de una o dos puertas a partir del hueco. Ajusta el solape, la holgura interior y la separación central en pulgadas o milímetros.",
+      },
+      fr: {
+        name: "Calculateur de dimensions de portes de placard",
+        description:
+          "Calculez la largeur et la hauteur finies d’une ou deux portes à partir de l’ouverture. Ajustez le recouvrement, le jeu d’encastrement et le jeu central en pouces ou en millimètres.",
+      },
+      he: {
+        name: "מחשבון מידות לדלת ארון",
+        description:
+          "חשבו את הרוחב והגובה הסופיים של דלת ארון אחת או שתיים לפי מידות הפתח. אפשר לכוון חפיפה, מרווח היקפי ומרווח מרכזי באינצ׳ים או במילימטרים.",
+      },
+      hi: {
+        name: "कैबिनेट दरवाज़े का आकार कैलकुलेटर",
+        description:
+          "खुली जगह से एक या दो कैबिनेट दरवाज़ों की तैयार चौड़ाई और ऊँचाई निकालें। ओवरले, अंदर लगे दरवाज़े की निकासी और बीच का अंतर इंच या मिलीमीटर में बदलें।",
+      },
+      id: {
+        name: "Kalkulator Ukuran Pintu Kabinet",
+        description:
+          "Hitung lebar dan tinggi akhir pintu kabinet tunggal atau ganda dari bukaan. Atur tumpang tindih, celah pintu dalam, dan celah tengah dalam inci atau milimeter.",
+      },
+      it: {
+        name: "Calcolatore misure ante per mobili",
+        description:
+          "Calcola larghezza e altezza finite di una o due ante a partire dall’apertura. Regola sormonto, gioco per ante a filo e spazio centrale in pollici o millimetri.",
+      },
+      ja: {
+        name: "キャビネット扉寸法計算機",
+        description:
+          "開口部から片開きまたは両開き扉の仕上がり幅と高さを計算します。かぶせ量、インセットの隙間、中央の隙間をインチまたはミリメートルで調整できます。",
+      },
+      ko: {
+        name: "캐비닛 도어 크기 계산기",
+        description:
+          "개구부를 기준으로 한짝 또는 두짝 도어의 완성 너비와 높이를 계산합니다. 덮임, 인셋 여유 및 가운데 틈을 인치나 밀리미터로 조정하세요.",
+      },
+      ms: {
+        name: "Kalkulator Saiz Pintu Kabinet",
+        description:
+          "Kira lebar dan tinggi siap bagi satu atau dua pintu kabinet berdasarkan bukaan. Laraskan tindihan, ruang tepi dan jurang tengah dalam milimeter atau inci.",
+      },
+      nl: {
+        name: "Rekenhulp voor kastdeurafmetingen",
+        description:
+          "Bereken de uiteindelijke breedte en hoogte van één of twee kastdeuren op basis van de opening. Pas de opleg, speling en middenvoeg aan in inches of millimeters.",
+      },
+      no: {
+        name: "Kalkulator for skapdørmål",
+        description:
+          "Beregn ferdig bredde og høyde for én eller to skapdører ut fra åpningen. Juster overlegg, klaring og midtspalte i tommer eller millimeter.",
+      },
+      pl: {
+        name: "Kalkulator wymiarów drzwiczek szafki",
+        description:
+          "Oblicz gotową szerokość i wysokość jednych lub dwojga drzwiczek na podstawie wymiarów otworu. Ustaw nakładanie, luz obwodowy i szczelinę środkową w milimetrach lub calach.",
+      },
+      pt: {
+        name: "Calculadora de medidas de portas de armário",
+        description:
+          "Calcule a largura e a altura finais de uma ou duas portas a partir da abertura. Ajuste a sobreposição, a folga de encaixe e a folga central em polegadas ou milímetros.",
+      },
+      ru: {
+        name: "Калькулятор размеров дверцы шкафа",
+        description:
+          "Рассчитайте готовые ширину и высоту одной или двух дверец по размеру проёма. Задайте наложение, зазоры по краям и между дверцами в миллиметрах или дюймах.",
+      },
+      sv: {
+        name: "Kalkylator för skåpluckors mått",
+        description:
+          "Beräkna färdig bredd och höjd för en eller två skåpluckor utifrån öppningen. Justera överlapp, frigång och mittspringa i tum eller millimeter.",
+      },
+      th: {
+        name: "เครื่องคำนวณขนาดบานตู้",
+        description:
+          "คำนวณความกว้างและความสูงสำเร็จของบานตู้เดี่ยวหรือบานคู่จากช่องเปิด ปรับระยะทับ ระยะเผื่อบานใน และร่องกลางเป็นนิ้วหรือมิลลิเมตร",
+      },
+      tr: {
+        name: "Dolap Kapağı Ölçüsü Hesaplayıcı",
+        description:
+          "Açıklık ölçüsünden tek veya çift dolap kapağının bitmiş genişliğini ve yüksekliğini hesaplayın. Bindirme, kenar boşluğu ve orta boşluğu milimetre veya inç olarak ayarlayın.",
+      },
+      vi: {
+        name: "Công cụ tính kích thước cánh tủ",
+        description:
+          "Tính chiều rộng và chiều cao hoàn thiện của một hoặc hai cánh tủ từ kích thước ô mở. Điều chỉnh độ phủ, khe hở cánh lọt và khe giữa bằng inch hoặc milimét.",
+      },
+      "zh-CN": {
+        name: "橱柜门尺寸计算器",
+        description:
+          "根据柜体开口计算单扇或双扇柜门的成品宽度和高度。可用英寸或毫米调整盖边、内嵌间隙和中缝。",
+      },
+      "zh-TW": {
+        name: "櫥櫃門尺寸計算機",
+        description:
+          "根據櫃體開口計算單扇或雙扇櫃門的成品寬度與高度。可用英吋或毫米調整覆蓋量、嵌入間隙及中央門縫。",
+      },
+    },
+  },
+  {
     slug: "cad-measurement",
     category: "3d-cad",
     secondaryCategories: ["diagram"],

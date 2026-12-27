@@ -913,6 +913,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bvh-viewer",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณขนาดบานตู้",
+    slug: "cabinet-door-size-calculator",
+  },
+  {
     category: "3d-cad",
     name: "วัดแบบเขียน CAD 2 มิติ",
     slug: "cad-measurement",

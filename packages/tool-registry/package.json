@@ -189,6 +189,7 @@
     "@tool/business-days-calculator": "workspace:*",
     "@tool/business-hours-calculator": "workspace:*",
     "@tool/bvh-viewer": "workspace:*",
+    "@tool/cabinet-door-size-calculator": "workspace:*",
     "@tool/cad-measurement": "workspace:*",
     "@tool/caffeine-half-life-calculator": "workspace:*",
     "@tool/cagr-calculator": "workspace:*",

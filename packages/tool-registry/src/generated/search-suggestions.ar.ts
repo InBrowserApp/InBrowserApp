@@ -913,6 +913,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bvh-viewer",
   },
   {
+    category: "math",
+    name: "حاسبة مقاس باب الخزانة",
+    slug: "cabinet-door-size-calculator",
+  },
+  {
     category: "3d-cad",
     name: "القياس في رسومات CAD ثنائية الأبعاد",
     slug: "cad-measurement",
