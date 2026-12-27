@@ -4989,6 +4989,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "モバイルバッテリー充電回数計算機",
+    slug: "power-bank-calculator",
+  },
+  {
+    category: "science",
     name: "力率計算機",
     slug: "power-factor-calculator",
   },

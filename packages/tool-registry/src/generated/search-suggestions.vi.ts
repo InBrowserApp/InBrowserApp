@@ -4989,6 +4989,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Pin dự phòng sạc được mấy lần?",
+    slug: "power-bank-calculator",
+  },
+  {
+    category: "science",
     name: "Công cụ tính hệ số công suất",
     slug: "power-factor-calculator",
   },

@@ -4989,6 +4989,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "מחשבון קיבולת סוללת גיבוי",
+    slug: "power-bank-calculator",
+  },
+  {
+    category: "science",
     name: "מחשבון מקדם הספק",
     slug: "power-factor-calculator",
   },

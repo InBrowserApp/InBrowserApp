@@ -4989,6 +4989,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "คำนวณจำนวนครั้งที่พาวเวอร์แบงก์ชาร์จได้",
+    slug: "power-bank-calculator",
+  },
+  {
+    category: "science",
     name: "เครื่องคำนวณตัวประกอบกำลังไฟฟ้า",
     slug: "power-factor-calculator",
   },

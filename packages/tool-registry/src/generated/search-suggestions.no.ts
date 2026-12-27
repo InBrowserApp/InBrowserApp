@@ -4989,6 +4989,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Powerbank-kalkulator",
+    slug: "power-bank-calculator",
+  },
+  {
+    category: "science",
     name: "Beregn effektfaktor",
     slug: "power-factor-calculator",
   },

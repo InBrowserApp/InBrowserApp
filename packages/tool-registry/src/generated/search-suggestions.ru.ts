@@ -4989,6 +4989,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Калькулятор ёмкости пауэрбанка",
+    slug: "power-bank-calculator",
+  },
+  {
+    category: "science",
     name: "Калькулятор коэффициента мощности",
     slug: "power-factor-calculator",
   },

@@ -4989,6 +4989,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Powerbank Kapasite Hesaplama",
+    slug: "power-bank-calculator",
+  },
+  {
+    category: "science",
     name: "Güç Faktörü Hesaplama",
     slug: "power-factor-calculator",
   },

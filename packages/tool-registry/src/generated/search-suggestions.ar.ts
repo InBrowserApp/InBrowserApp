@@ -4989,6 +4989,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "حاسبة سعة الباور بانك",
+    slug: "power-bank-calculator",
+  },
+  {
+    category: "science",
     name: "حاسبة معامل القدرة",
     slug: "power-factor-calculator",
   },

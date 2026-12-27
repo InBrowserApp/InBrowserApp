@@ -4989,6 +4989,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "充电宝充电次数计算器",
+    slug: "power-bank-calculator",
+  },
+  {
+    category: "science",
     name: "功率因数计算器",
     slug: "power-factor-calculator",
   },

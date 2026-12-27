@@ -4989,6 +4989,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Powerbank-kalkylator",
+    slug: "power-bank-calculator",
+  },
+  {
+    category: "science",
     name: "Beräkna effektfaktor",
     slug: "power-factor-calculator",
   },
