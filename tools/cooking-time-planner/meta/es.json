@@ -1,0 +1,4 @@
+{
+  "name": "Planificador de tiempos de cocina",
+  "description": "Calcula cuándo preparar, cocinar y dejar reposar cada plato a partir de la hora de servir. Detecta tareas que coinciden e imprime el horario de toda la comida."
+}

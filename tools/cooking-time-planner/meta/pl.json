@@ -1,0 +1,4 @@
+{
+  "name": "Planer gotowania",
+  "description": "Podaj godzinę podania posiłku i oblicz, kiedy zacząć przygotowanie każdej potrawy. Sprawdź, które etapy się pokrywają, i wydrukuj plan gotowania krok po kroku."
+}

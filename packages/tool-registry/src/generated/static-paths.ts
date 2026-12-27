@@ -25302,6 +25302,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "cooking-time-planner",
+    language: "ar",
+  },
+  {
+    slug: "cooking-time-planner",
+    language: "de",
+  },
+  {
+    slug: "cooking-time-planner",
+    language: "en",
+  },
+  {
+    slug: "cooking-time-planner",
+    language: "es",
+  },
+  {
+    slug: "cooking-time-planner",
+    language: "fr",
+  },
+  {
+    slug: "cooking-time-planner",
+    language: "he",
+  },
+  {
+    slug: "cooking-time-planner",
+    language: "hi",
+  },
+  {
+    slug: "cooking-time-planner",
+    language: "id",
+  },
+  {
+    slug: "cooking-time-planner",
+    language: "it",
+  },
+  {
+    slug: "cooking-time-planner",
+    language: "ja",
+  },
+  {
+    slug: "cooking-time-planner",
+    language: "ko",
+  },
+  {
+    slug: "cooking-time-planner",
+    language: "ms",
+  },
+  {
+    slug: "cooking-time-planner",
+    language: "nl",
+  },
+  {
+    slug: "cooking-time-planner",
+    language: "no",
+  },
+  {
+    slug: "cooking-time-planner",
+    language: "pl",
+  },
+  {
+    slug: "cooking-time-planner",
+    language: "pt",
+  },
+  {
+    slug: "cooking-time-planner",
+    language: "ru",
+  },
+  {
+    slug: "cooking-time-planner",
+    language: "sv",
+  },
+  {
+    slug: "cooking-time-planner",
+    language: "th",
+  },
+  {
+    slug: "cooking-time-planner",
+    language: "tr",
+  },
+  {
+    slug: "cooking-time-planner",
+    language: "vi",
+  },
+  {
+    slug: "cooking-time-planner",
+    language: "zh-CN",
+  },
+  {
+    slug: "cooking-time-planner",
+    language: "zh-TW",
+  },
+  {
     slug: "cooper-test-calculator",
     language: "ar",
   },
