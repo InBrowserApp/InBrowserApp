@@ -12,6 +12,7 @@ const panel =
   "grid min-w-0 content-start gap-4 rounded-xl border bg-card p-4 sm:p-5"
 const bar = "flex flex-wrap items-center justify-between gap-2"
 const action = "h-auto min-h-10 max-w-full whitespace-normal"
+type Draft = Ride & { exampleFtp?: boolean }
 type Status = Exclude<ImportResult, object> | "loading" | "loaded"
 export default function CyclingTssCalculator({
   lang,
@@ -22,14 +23,14 @@ export default function CyclingTssCalculator({
 }) {
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
-  const [ride, setRide] = useState(blank)
+  const [ride, setRide] = useState<Draft>(blank)
   const [status, setStatus] = useState<Status>()
   const id = useId()
   const { run, cancel } = useWorkerTask<File, ImportResult>(
     () =>
       new Worker(new URL("./worker.ts", import.meta.url), { type: "module" })
   )
-  function reset(next: Ride) {
+  function reset(next: Draft) {
     cancel()
     setStatus(undefined)
     setRide(next)
@@ -47,7 +48,7 @@ export default function CyclingTssCalculator({
         const format = new Intl.NumberFormat(lang, { useGrouping: false })
           .format
         setRide((current) => ({
-          ftp: current === example ? "" : current.ftp,
+          ftp: current.exampleFtp ? "" : current.ftp,
           np: format(watts),
           hours: format(Math.floor(ms / 3600000)),
           minutes: format(Math.floor(ms / 60000) % 60),
@@ -60,7 +61,7 @@ export default function CyclingTssCalculator({
   }
   const { invalid, result } = calculate(ride, lang)
   const failed = status && status !== "loaded" && status !== "loading"
-  const score = !failed && status !== "loading" ? result : undefined
+  const score = !status || status === "loaded" ? result : undefined
   const keys = ["tss", "intensity", "perHour", "duration"] as const
   const copy = score
     ? [
@@ -93,7 +94,16 @@ export default function CyclingTssCalculator({
           aria-describedby={bad ? id + (power ? "power" : "time") : undefined}
           placeholder={power ? undefined : "0"}
           value={ride[key]}
-          onChange={(e) => reset({ ...ride, [key]: e.target.value })}
+          onChange={(e) => {
+            const value = e.target.value
+            if (key === "ftp") {
+              setRide((current) => ({
+                ...current,
+                ftp: value,
+                exampleFtp: false,
+              }))
+            } else reset({ ...ride, [key]: value })
+          }}
         />
       </label>
     )
@@ -107,12 +117,14 @@ export default function CyclingTssCalculator({
             variant="ghost"
             size="sm"
             className={action}
-            onClick={() => reset(hasInput ? blank : example)}
+            onClick={() =>
+              reset(hasInput ? blank : { ...example, exampleFtp: true })
+            }
           >
             {hasInput ? m.clear : m.example}
           </Button>
         </div>
-        <div className="grid min-w-0 grid-cols-2 items-end gap-3">
+        <div className="grid min-w-0 grid-cols-[repeat(auto-fit,minmax(min(100%,9rem),1fr))] items-end gap-3">
           {field("ftp")}
           {field("np")}
         </div>
@@ -158,7 +170,7 @@ export default function CyclingTssCalculator({
           </bdi>
           {score ? (
             <dl className="grid gap-3 border-t pt-4">
-              {(["intensity", "perHour", "duration"] as const).map((k) => (
+              {keys.slice(1).map((k) => (
                 <div key={k} className={bar}>
                   <dt className="text-sm text-muted-foreground">{m[k]}</dt>
                   <dd className="font-medium tabular-nums">
