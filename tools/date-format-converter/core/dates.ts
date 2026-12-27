@@ -17,17 +17,15 @@ export const formats = [
 export type Order = (typeof orders)[number]
 export type Format = (typeof formats)[number]
 
-export function exceedsLimit(text: string) {
-  if (text.length > 200000) return true
+export function splitRows(text: string) {
+  if (text.length > 200000) return null
   const lines = text.split(/\r\n?|\n/)
-  return lines.length > 10000 + (lines.at(-1) === "" ? 1 : 0)
+  return lines.length > 10000 + (lines.at(-1) === "" ? 1 : 0) ? null : lines
 }
 
-function parse(
-  row: string,
-  order: Order
-): Date | "invalid" | "ambiguous" | "compact" {
-  const text = row
+export function normalizeInput(value: string) {
+  return value
+    .replace(/\p{Bidi_Control}/gu, "")
     .replace(/[０-９／．－]/g, (c) => c.normalize("NFKC"))
     .replace(/[٠-٩۰-۹०-९๐-๙]/g, (c) =>
       String(
@@ -35,6 +33,12 @@ function parse(
           (c <= "٩" ? 0x660 : c <= "۹" ? 0x6f0 : c <= "९" ? 0x966 : 0xe50)
       )
     )
+}
+
+function parse(
+  text: string,
+  order: Order
+): Date | "invalid" | "ambiguous" | "compact" {
   let a: string, b: string, c: string
   if (/^\d{8}$/.test(text)) {
     if (order === "auto") return "compact"
@@ -70,7 +74,8 @@ export function convert(
   format: Format,
   lang: string
 ) {
-  if (exceedsLimit(text)) return { error: "limit" as const }
+  const rows = splitRows(text)
+  if (!rows) return { error: "limit" as const }
   const long =
     format === "long"
       ? new Intl.DateTimeFormat(lang, {
@@ -81,13 +86,13 @@ export function convert(
       : null
   const output: string[] = []
   let count = 0
-  for (const line of text.split(/\r\n?|\n/)) {
+  for (const line of rows) {
     const row = line.trim()
     if (!row) {
       output.push("")
       continue
     }
-    const date = parse(row, order)
+    const date = parse(normalizeInput(row), order)
     if (typeof date === "string")
       return { error: date, line: output.length + 1 }
     count++

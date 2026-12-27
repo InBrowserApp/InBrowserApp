@@ -136,3 +136,24 @@ test("restores a selected example and outputs localized long dates", () => {
   expect(output.value).toContain("February 29, 2024")
   expect(output.dir).toBe("auto")
 })
+test("changes only an untouched sample and keeps local digits in visual order", () => {
+  const { input, output, change } = setup()
+  const choose = (value: string) =>
+    fireEvent.change(screen.getByRole("combobox", { name: m.order }), {
+      target: { value },
+    })
+  choose("mdy")
+  expect(input.value).toContain("02/29/2024")
+  choose("ymd")
+  expect(input.value).toContain("2024-02-29")
+  fireEvent.change(input, {
+    target: { value: "\u200f٢٠٢٤-٠٢-٢٩", selectionStart: 8 },
+  })
+  expect(input.value).toBe("2024-02-29")
+  expect(input.selectionStart).toBe(7)
+  expect(output.value).toBe("2024-02-29")
+  change("2024-03-05")
+  choose("mdy")
+  expect(input.value).toBe("2024-03-05")
+  screen.getByRole("alert")
+})

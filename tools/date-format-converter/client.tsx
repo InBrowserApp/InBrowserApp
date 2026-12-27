@@ -8,7 +8,8 @@ import { BookOpen, Download, Eraser } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import {
   convert,
-  exceedsLimit,
+  splitRows,
+  normalizeInput,
   formats,
   orders,
   type Order,
@@ -42,9 +43,10 @@ export default function DateFormatConverter({
   const target = useRef<HTMLTextAreaElement>(null)
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
-  const [input, setInput] = useState(sample)
+  const [draft, setDraft] = useState<string | null>(null)
   const [order, setOrder] = useState<Order>("auto")
   const example = examples[order]
+  const input = draft ?? example
   const [format, setFormat] = useState<Format>("YYYY-MM-DD")
   const [rejected, setRejected] = useState(false)
   const result = convert(input, order, format, lang)
@@ -91,7 +93,7 @@ export default function DateFormatConverter({
               onClick={() => {
                 flushSync(() => {
                   setRejected(false)
-                  setInput(empty ? example : "")
+                  setDraft(empty ? null : "")
                 })
                 source.current?.focus()
               }}
@@ -114,14 +116,14 @@ export default function DateFormatConverter({
               aria-invalid={!!error}
               aria-describedby={id + "hint" + (error ? " " + id + "error" : "")}
               onFocus={(e) => {
-                if (input === example) e.currentTarget.select()
+                if (draft === null) e.currentTarget.select()
               }}
               onScroll={(e) => {
                 target.current!.scrollTop = e.currentTarget.scrollTop
               }}
               onPaste={(e) => {
                 const { selectionStart, selectionEnd } = e.currentTarget
-                const over = exceedsLimit(
+                const over = !splitRows(
                   input.slice(0, selectionStart) +
                     e.clipboardData.getData("text/plain") +
                     input.slice(selectionEnd)
@@ -131,7 +133,17 @@ export default function DateFormatConverter({
               }}
               onChange={(e) => {
                 setRejected(false)
-                setInput(e.target.value.replace(/\p{Bidi_Control}/gu, ""))
+                const field = e.currentTarget
+                const text = normalizeInput(field.value)
+                if (text !== field.value) {
+                  // Keep the caret after the inserted digit even in the middle of a date.
+                  const caret = normalizeInput(
+                    field.value.slice(0, field.selectionStart)
+                  ).length
+                  field.value = text
+                  field.setSelectionRange(caret, caret)
+                }
+                setDraft(text)
               }}
             />
             {error && (
