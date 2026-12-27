@@ -5374,6 +5374,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "अतिरिक्त स्पेस हटाएँ",
+    slug: "remove-extra-spaces",
+  },
+  {
+    category: "text",
     name: "लाइन ब्रेक हटाएँ",
     slug: "remove-line-breaks",
   },

@@ -5374,6 +5374,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Xóa khoảng trắng thừa",
+    slug: "remove-extra-spaces",
+  },
+  {
+    category: "text",
     name: "Xóa dấu ngắt dòng",
     slug: "remove-line-breaks",
   },

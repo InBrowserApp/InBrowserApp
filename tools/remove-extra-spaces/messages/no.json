@@ -1,0 +1,21 @@
+{
+  "source": "Opprinnelig tekst",
+  "paste": "Lim inn tekst eller rader fra et regneark",
+  "sample": "  Detaljer    om bestillingen  \n\n  Grønn   te  \t  200\u00a0g  \n  Svart   te  \t  100\u00a0g  ",
+  "example": "Eksempel",
+  "clear": "Tøm",
+  "collapse": "Erstatt flere mellomrom på rad med ett",
+  "trim": "Fjern mellomrom først og sist på hver linje eller i hver celle",
+  "nbsp": "Erstatt harde mellomrom",
+  "tabs": "Gjør tabulatorer om til mellomrom",
+  "result": "Renset tekst",
+  "preview": "Den rensede teksten vises her",
+  "unchanged": "Ingen endringer med disse innstillingene.",
+  "removed": "Fjernede mellomrom: {count}",
+  "replaced": "Mellomrommene er oppdatert.",
+  "copy": "Kopier",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke kopiere",
+  "download": "Last ned TXT",
+  "limit": "Bruk høyst 100 000 UTF-16-kodeenheter. Noen emojier bruker flere enheter."
+}

@@ -5374,6 +5374,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Fazla Boşlukları Silme",
+    slug: "remove-extra-spaces",
+  },
+  {
+    category: "text",
     name: "Satır Sonlarını Kaldırma",
     slug: "remove-line-breaks",
   },

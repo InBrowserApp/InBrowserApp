@@ -1,0 +1,21 @@
+{
+  "source": "Tekst źródłowy",
+  "paste": "Wklej tekst lub wiersze z arkusza",
+  "sample": "  Szczegóły    zamówienia  \n\n  Zielona   herbata  \t  200\u00a0g  \n  Czarna   herbata  \t  100\u00a0g  ",
+  "example": "Przykład",
+  "clear": "Wyczyść",
+  "collapse": "Zastąp kolejne spacje jedną",
+  "trim": "Usuń spacje z początku i końca wierszy lub komórek",
+  "nbsp": "Zamień spacje nierozdzielające",
+  "tabs": "Zamień tabulatory na spacje",
+  "result": "Oczyszczony tekst",
+  "preview": "Tutaj pojawi się oczyszczony tekst",
+  "unchanged": "Przy tych ustawieniach tekst się nie zmienia.",
+  "removed": "Usunięte spacje: {count}",
+  "replaced": "Zmieniono odstępy.",
+  "copy": "Kopiuj",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "download": "Pobierz TXT",
+  "limit": "Limit to 100 000 jednostek kodowych UTF-16. Niektóre emoji zajmują kilka jednostek."
+}

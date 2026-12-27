@@ -1,0 +1,4 @@
+{
+  "name": "Remove Extra Spaces",
+  "description": "Remove double spaces and trim each line of text or spreadsheet cell. Replace nonbreaking spaces and keep line breaks, blank rows and tabs intact."
+}

@@ -1,0 +1,21 @@
+{
+  "source": "Teks asli",
+  "paste": "Tempel teks atau baris dari spreadsheet",
+  "sample": "  Rincian    pesanan  \n\n  Teh   hijau  \t  200\u00a0g  \n  Teh   hitam  \t  100\u00a0g  ",
+  "example": "Coba contoh",
+  "clear": "Kosongkan",
+  "collapse": "Gabungkan spasi berurutan menjadi satu",
+  "trim": "Hapus spasi di awal dan akhir setiap baris atau sel",
+  "nbsp": "Ganti spasi tak terputus",
+  "tabs": "Ubah tab menjadi spasi",
+  "result": "Teks yang dibersihkan",
+  "preview": "Hasil pembersihan teks akan muncul di sini",
+  "unchanged": "Tidak ada perubahan dengan pengaturan ini.",
+  "removed": "Spasi yang dihapus: {count}",
+  "replaced": "Spasi diperbarui.",
+  "copy": "Salin",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "download": "Unduh TXT",
+  "limit": "Gunakan maksimal 100.000 unit kode UTF-16. Beberapa emoji menggunakan lebih dari satu unit."
+}

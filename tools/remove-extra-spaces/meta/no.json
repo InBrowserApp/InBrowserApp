@@ -1,0 +1,4 @@
+{
+  "name": "Fjern ekstra mellomrom",
+  "description": "Fjern doble mellomrom og mellomrom først og sist på hver linje eller i hver celle. Erstatt harde mellomrom og behold linjeskift, tomme rader og tabulatorer."
+}

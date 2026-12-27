@@ -1,0 +1,4 @@
+{
+  "name": "Hapus Spasi Berlebih",
+  "description": "Hapus spasi ganda serta spasi di awal dan akhir baris atau sel. Ganti spasi tak terputus tanpa menghilangkan pergantian baris, baris kosong, atau tab."
+}

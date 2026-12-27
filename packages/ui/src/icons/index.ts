@@ -234,6 +234,7 @@ export {
   Signature,
   SkipBack,
   SkipForward,
+  Space,
   Sparkles,
   Spade,
   Split,

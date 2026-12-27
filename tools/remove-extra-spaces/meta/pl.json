@@ -1,0 +1,4 @@
+{
+  "name": "Usuwanie zbędnych spacji",
+  "description": "Usuń podwójne spacje oraz spacje na początku i końcu każdego wiersza lub komórki. Zamień spacje nierozdzielające, zachowując podziały wierszy, puste wiersze i tabulatory."
+}

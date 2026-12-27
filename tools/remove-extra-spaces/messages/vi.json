@@ -1,0 +1,21 @@
+{
+  "source": "Văn bản gốc",
+  "paste": "Dán văn bản hoặc các hàng từ bảng tính",
+  "sample": "  Chi tiết    đơn hàng  \n\n  Trà   xanh  \t  200\u00a0g  \n  Trà   đen  \t  100\u00a0g  ",
+  "example": "Thử ví dụ",
+  "clear": "Xóa nội dung",
+  "collapse": "Gộp các khoảng trắng liên tiếp thành một",
+  "trim": "Xóa khoảng trắng ở đầu và cuối mỗi dòng hoặc ô",
+  "nbsp": "Thay khoảng trắng không ngắt",
+  "tabs": "Đổi ký tự tab thành khoảng trắng",
+  "result": "Văn bản đã xử lý",
+  "preview": "Văn bản sau khi xử lý sẽ hiện ở đây",
+  "unchanged": "Không có thay đổi với các tùy chọn này.",
+  "removed": "Số khoảng trắng đã xóa: {count}",
+  "replaced": "Đã điều chỉnh khoảng trắng.",
+  "copy": "Sao chép",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép",
+  "download": "Tải TXT",
+  "limit": "Nhập tối đa 100.000 đơn vị mã UTF-16. Một số biểu tượng cảm xúc chiếm nhiều đơn vị."
+}

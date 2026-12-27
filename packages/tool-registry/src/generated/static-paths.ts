@@ -98810,6 +98810,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "remove-extra-spaces",
+    language: "ar",
+  },
+  {
+    slug: "remove-extra-spaces",
+    language: "de",
+  },
+  {
+    slug: "remove-extra-spaces",
+    language: "en",
+  },
+  {
+    slug: "remove-extra-spaces",
+    language: "es",
+  },
+  {
+    slug: "remove-extra-spaces",
+    language: "fr",
+  },
+  {
+    slug: "remove-extra-spaces",
+    language: "he",
+  },
+  {
+    slug: "remove-extra-spaces",
+    language: "hi",
+  },
+  {
+    slug: "remove-extra-spaces",
+    language: "id",
+  },
+  {
+    slug: "remove-extra-spaces",
+    language: "it",
+  },
+  {
+    slug: "remove-extra-spaces",
+    language: "ja",
+  },
+  {
+    slug: "remove-extra-spaces",
+    language: "ko",
+  },
+  {
+    slug: "remove-extra-spaces",
+    language: "ms",
+  },
+  {
+    slug: "remove-extra-spaces",
+    language: "nl",
+  },
+  {
+    slug: "remove-extra-spaces",
+    language: "no",
+  },
+  {
+    slug: "remove-extra-spaces",
+    language: "pl",
+  },
+  {
+    slug: "remove-extra-spaces",
+    language: "pt",
+  },
+  {
+    slug: "remove-extra-spaces",
+    language: "ru",
+  },
+  {
+    slug: "remove-extra-spaces",
+    language: "sv",
+  },
+  {
+    slug: "remove-extra-spaces",
+    language: "th",
+  },
+  {
+    slug: "remove-extra-spaces",
+    language: "tr",
+  },
+  {
+    slug: "remove-extra-spaces",
+    language: "vi",
+  },
+  {
+    slug: "remove-extra-spaces",
+    language: "zh-CN",
+  },
+  {
+    slug: "remove-extra-spaces",
+    language: "zh-TW",
+  },
+  {
     slug: "remove-line-breaks",
     language: "ar",
   },

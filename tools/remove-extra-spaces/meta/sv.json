@@ -1,0 +1,4 @@
+{
+  "name": "Ta bort extra mellanslag",
+  "description": "Ta bort dubbla mellanslag och mellanslag i början och slutet av varje rad eller cell. Ersätt hårda mellanslag och behåll radbrytningar, tomma rader och tabbar."
+}

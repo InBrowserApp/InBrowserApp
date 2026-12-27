@@ -5374,6 +5374,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Rimuovi spazi in eccesso",
+    slug: "remove-extra-spaces",
+  },
+  {
+    category: "text",
     name: "Rimuovi le interruzioni di riga",
     slug: "remove-line-breaks",
   },

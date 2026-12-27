@@ -5374,6 +5374,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "إزالة المسافات الزائدة",
+    slug: "remove-extra-spaces",
+  },
+  {
+    category: "text",
     name: "إزالة فواصل الأسطر",
     slug: "remove-line-breaks",
   },

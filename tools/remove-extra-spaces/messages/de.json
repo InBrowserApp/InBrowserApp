@@ -1,0 +1,21 @@
+{
+  "source": "Ausgangstext",
+  "paste": "Text oder Tabellenzeilen einfügen",
+  "sample": "  Details    zur Bestellung  \n\n  Grüner   Tee  \t  200\u00a0g  \n  Schwarzer   Tee  \t  100\u00a0g  ",
+  "example": "Beispiel",
+  "clear": "Leeren",
+  "collapse": "Mehrere Leerzeichen zu einem zusammenfassen",
+  "trim": "Leerzeichen am Zeilen- oder Zellanfang und -ende entfernen",
+  "nbsp": "Geschützte Leerzeichen ersetzen",
+  "tabs": "Tabulatoren in Leerzeichen umwandeln",
+  "result": "Bereinigter Text",
+  "preview": "Hier erscheint der bereinigte Text",
+  "unchanged": "Mit diesen Einstellungen ändert sich nichts.",
+  "removed": "Entfernte Leerzeichen: {count}",
+  "replaced": "Abstände angepasst.",
+  "copy": "Kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "download": "TXT herunterladen",
+  "limit": "Maximal 100.000 UTF-16-Codeeinheiten. Manche Emojis belegen mehrere Einheiten."
+}

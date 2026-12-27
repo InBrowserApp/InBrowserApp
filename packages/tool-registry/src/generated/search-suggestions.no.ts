@@ -5374,6 +5374,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Fjern ekstra mellomrom",
+    slug: "remove-extra-spaces",
+  },
+  {
+    category: "text",
     name: "Fjern linjeskift",
     slug: "remove-line-breaks",
   },

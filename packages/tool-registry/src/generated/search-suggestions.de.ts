@@ -5374,6 +5374,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Überflüssige Leerzeichen entfernen",
+    slug: "remove-extra-spaces",
+  },
+  {
+    category: "text",
     name: "Zeilenumbrüche entfernen",
     slug: "remove-line-breaks",
   },

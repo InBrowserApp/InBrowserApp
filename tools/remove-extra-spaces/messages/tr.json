@@ -1,0 +1,21 @@
+{
+  "source": "Özgün metin",
+  "paste": "Metin veya elektronik tablo satırlarını yapıştırın",
+  "sample": "  Sipariş    ayrıntıları  \n\n  Yeşil   çay  \t  200\u00a0g  \n  Siyah   çay  \t  100\u00a0g  ",
+  "example": "Örneği dene",
+  "clear": "Temizle",
+  "collapse": "Art arda gelen boşlukları teke indir",
+  "trim": "Satır ve hücrelerin başındaki ve sonundaki boşlukları sil",
+  "nbsp": "Bölünemez boşlukları değiştir",
+  "tabs": "Sekmeleri boşluğa dönüştür",
+  "result": "Temizlenmiş metin",
+  "preview": "Temizlenmiş metin burada görünecek",
+  "unchanged": "Bu ayarlarla değişiklik olmadı.",
+  "removed": "Silinen boşluk sayısı: {count}",
+  "replaced": "Boşluklar güncellendi.",
+  "copy": "Kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı",
+  "download": "TXT indir",
+  "limit": "En fazla 100.000 UTF-16 kod birimi girin. Bazı emojiler birden çok birim kullanır."
+}

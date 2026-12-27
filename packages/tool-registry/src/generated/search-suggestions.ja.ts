@@ -5374,6 +5374,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "余分なスペースを削除",
+    slug: "remove-extra-spaces",
+  },
+  {
+    category: "text",
     name: "改行削除ツール",
     slug: "remove-line-breaks",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Supprimer les espaces en trop",
+  "description": "Supprimez les doubles espaces et les espaces en début et fin de ligne ou de cellule. Remplacez les espaces insécables sans perdre les sauts de ligne, lignes vides et tabulations."
+}

@@ -139861,6 +139861,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "remove-extra-spaces",
+    category: "text",
+    secondaryCategories: ["spreadsheet"],
+    icon: "space",
+    tags: [
+      "remove extra spaces",
+      "trim whitespace",
+      "remove double spaces",
+      "nonbreaking spaces",
+      "tabs to spaces",
+      "trim lines",
+      "Excel TRIM",
+      "collapse spaces",
+    ],
+    locales: {
+      ar: {
+        name: "إزالة المسافات الزائدة",
+        description:
+          "أزل المسافات المكررة والمسافات في طرفي كل سطر أو خلية. استبدل المسافات غير القابلة للفصل واحتفظ بفواصل الأسطر والصفوف الفارغة وعلامات الجدولة.",
+      },
+      de: {
+        name: "Überflüssige Leerzeichen entfernen",
+        description:
+          "Entferne doppelte Leerzeichen und Leerzeichen am Anfang und Ende jeder Zeile oder Zelle. Ersetze geschützte Leerzeichen und behalte Umbrüche, Leerzeilen und Tabulatoren bei.",
+      },
+      en: {
+        name: "Remove Extra Spaces",
+        description:
+          "Remove double spaces and trim each line of text or spreadsheet cell. Replace nonbreaking spaces and keep line breaks, blank rows and tabs intact.",
+      },
+      es: {
+        name: "Eliminar espacios extra",
+        description:
+          "Elimina espacios dobles y recorta los extremos de cada línea o celda. Sustituye espacios de no separación y conserva saltos de línea, filas vacías y tabulaciones.",
+      },
+      fr: {
+        name: "Supprimer les espaces en trop",
+        description:
+          "Supprimez les doubles espaces et les espaces en début et fin de ligne ou de cellule. Remplacez les espaces insécables sans perdre les sauts de ligne, lignes vides et tabulations.",
+      },
+      he: {
+        name: "הסרת רווחים מיותרים",
+        description:
+          "הסירו רווחים כפולים ורווחים בתחילת ובסוף כל שורה או תא. החליפו רווחים קשיחים תוך שמירה על מעברי שורה, שורות ריקות וטאבים.",
+      },
+      hi: {
+        name: "अतिरिक्त स्पेस हटाएँ",
+        description:
+          "हर लाइन या सेल के शुरू और अंत के स्पेस हटाएँ और कई स्पेस को एक करें। नॉन-ब्रेकिंग स्पेस बदलें और लाइन ब्रेक, खाली पंक्तियाँ और टैब बनाए रखें।",
+      },
+      id: {
+        name: "Hapus Spasi Berlebih",
+        description:
+          "Hapus spasi ganda serta spasi di awal dan akhir baris atau sel. Ganti spasi tak terputus tanpa menghilangkan pergantian baris, baris kosong, atau tab.",
+      },
+      it: {
+        name: "Rimuovi spazi in eccesso",
+        description:
+          "Elimina gli spazi doppi e quelli all’inizio e alla fine di ogni riga o cella. Sostituisci gli spazi unificatori mantenendo gli a capo, le righe vuote e le tabulazioni.",
+      },
+      ja: {
+        name: "余分なスペースを削除",
+        description:
+          "連続するスペースを1つにまとめ、各行や表計算のセルの前後にある空白を削除。改行、空行、タブを残したまま、改行しないスペースも置換できます。",
+      },
+      ko: {
+        name: "불필요한 공백 제거",
+        description:
+          "연속된 공백을 하나로 줄이고 각 줄이나 셀의 앞뒤 공백을 제거하세요. 줄바꿈, 빈 행, 탭은 유지하면서 줄 바꿈 방지 공백을 바꿀 수 있습니다.",
+      },
+      ms: {
+        name: "Buang Ruang Berlebihan",
+        description:
+          "Buang ruang berganda serta ruang di awal dan akhir setiap baris atau sel. Gantikan ruang tanpa putus sambil mengekalkan pemisah baris, baris kosong dan tab.",
+      },
+      nl: {
+        name: "Overbodige spaties verwijderen",
+        description:
+          "Verwijder dubbele spaties en spaties aan het begin en einde van elke regel of cel. Vervang vaste spaties en behoud regeleinden, lege rijen en tabs.",
+      },
+      no: {
+        name: "Fjern ekstra mellomrom",
+        description:
+          "Fjern doble mellomrom og mellomrom først og sist på hver linje eller i hver celle. Erstatt harde mellomrom og behold linjeskift, tomme rader og tabulatorer.",
+      },
+      pl: {
+        name: "Usuwanie zbędnych spacji",
+        description:
+          "Usuń podwójne spacje oraz spacje na początku i końcu każdego wiersza lub komórki. Zamień spacje nierozdzielające, zachowując podziały wierszy, puste wiersze i tabulatory.",
+      },
+      pt: {
+        name: "Remover espaços extras",
+        description:
+          "Remova espaços duplos e espaços no início e no fim de cada linha ou célula. Substitua espaços não separáveis e preserve quebras de linha, linhas vazias e tabulações.",
+      },
+      ru: {
+        name: "Удаление лишних пробелов",
+        description:
+          "Уберите двойные пробелы и пробелы по краям каждой строки или ячейки. Замените неразрывные пробелы, сохранив переносы строк, пустые строки и табуляцию.",
+      },
+      sv: {
+        name: "Ta bort extra mellanslag",
+        description:
+          "Ta bort dubbla mellanslag och mellanslag i början och slutet av varje rad eller cell. Ersätt hårda mellanslag och behåll radbrytningar, tomma rader och tabbar.",
+      },
+      th: {
+        name: "ลบช่องว่างส่วนเกิน",
+        description:
+          "ลบช่องว่างซ้ำและช่องว่างหัวท้ายแต่ละบรรทัดหรือเซลล์ แทนที่ช่องว่างแบบไม่ตัดบรรทัด โดยคงการขึ้นบรรทัดใหม่ แถวว่าง และแท็บไว้",
+      },
+      tr: {
+        name: "Fazla Boşlukları Silme",
+        description:
+          "Çift boşlukları ve her satırın veya hücrenin başındaki ve sonundaki boşlukları silin. Satır sonlarını, boş satırları ve sekmeleri koruyarak bölünemez boşlukları değiştirin.",
+      },
+      vi: {
+        name: "Xóa khoảng trắng thừa",
+        description:
+          "Xóa khoảng trắng lặp và khoảng trắng ở đầu, cuối mỗi dòng hoặc ô. Thay khoảng trắng không ngắt mà vẫn giữ dấu xuống dòng, hàng trống và ký tự tab.",
+      },
+      "zh-CN": {
+        name: "去除多余空格",
+        description:
+          "将连续空格合并为一个，去除每行文本或表格单元格首尾的空格。可替换不间断空格，同时保留换行符、空行和制表符。",
+      },
+      "zh-TW": {
+        name: "移除多餘空白",
+        description:
+          "將連續空格合併成一個，移除每行文字或試算表儲存格前後的空白。可取代不分行空白，並保留換行符號、空白列與定位字元。",
+      },
+    },
+  },
+  {
     slug: "remove-line-breaks",
     category: "text",
     icon: "text-wrap",

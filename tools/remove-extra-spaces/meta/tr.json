@@ -1,0 +1,4 @@
+{
+  "name": "Fazla Boşlukları Silme",
+  "description": "Çift boşlukları ve her satırın veya hücrenin başındaki ve sonundaki boşlukları silin. Satır sonlarını, boş satırları ve sekmeleri koruyarak bölünemez boşlukları değiştirin."
+}

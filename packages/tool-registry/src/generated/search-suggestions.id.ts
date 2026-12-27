@@ -5374,6 +5374,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Hapus Spasi Berlebih",
+    slug: "remove-extra-spaces",
+  },
+  {
+    category: "text",
     name: "Hapus Pemisah Baris",
     slug: "remove-line-breaks",
   },

@@ -1,0 +1,21 @@
+{
+  "source": "Oorspronkelijke tekst",
+  "paste": "Plak tekst of rijen uit een spreadsheet",
+  "sample": "  Gegevens    van de bestelling  \n\n  Groene   thee  \t  200\u00a0g  \n  Zwarte   thee  \t  100\u00a0g  ",
+  "example": "Voorbeeld",
+  "clear": "Wissen",
+  "collapse": "Vervang opeenvolgende spaties door één spatie",
+  "trim": "Verwijder spaties aan het begin en einde van elke regel of cel",
+  "nbsp": "Vervang vaste spaties",
+  "tabs": "Zet tabs om in spaties",
+  "result": "Opgeschoonde tekst",
+  "preview": "Hier verschijnt de opgeschoonde tekst",
+  "unchanged": "Geen wijzigingen met deze instellingen.",
+  "removed": "Verwijderde spaties: {count}",
+  "replaced": "Spatiëring aangepast.",
+  "copy": "Kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "download": "TXT downloaden",
+  "limit": "Gebruik maximaal 100.000 UTF-16-code-eenheden. Sommige emoji nemen meerdere eenheden in."
+}
