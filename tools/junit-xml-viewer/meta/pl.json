@@ -1,0 +1,4 @@
+{
+  "name": "Przeglądarka JUnit XML",
+  "description": "Otwórz raport testów JUnit XML lokalnie. Filtruj niepowodzenia, błędy i pominięte testy, wyszukuj według zestawu lub klasy i kopiuj komunikaty oraz ślady stosu."
+}

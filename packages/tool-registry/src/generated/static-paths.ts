@@ -69738,6 +69738,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "junit-xml-viewer",
+    language: "ar",
+  },
+  {
+    slug: "junit-xml-viewer",
+    language: "de",
+  },
+  {
+    slug: "junit-xml-viewer",
+    language: "en",
+  },
+  {
+    slug: "junit-xml-viewer",
+    language: "es",
+  },
+  {
+    slug: "junit-xml-viewer",
+    language: "fr",
+  },
+  {
+    slug: "junit-xml-viewer",
+    language: "he",
+  },
+  {
+    slug: "junit-xml-viewer",
+    language: "hi",
+  },
+  {
+    slug: "junit-xml-viewer",
+    language: "id",
+  },
+  {
+    slug: "junit-xml-viewer",
+    language: "it",
+  },
+  {
+    slug: "junit-xml-viewer",
+    language: "ja",
+  },
+  {
+    slug: "junit-xml-viewer",
+    language: "ko",
+  },
+  {
+    slug: "junit-xml-viewer",
+    language: "ms",
+  },
+  {
+    slug: "junit-xml-viewer",
+    language: "nl",
+  },
+  {
+    slug: "junit-xml-viewer",
+    language: "no",
+  },
+  {
+    slug: "junit-xml-viewer",
+    language: "pl",
+  },
+  {
+    slug: "junit-xml-viewer",
+    language: "pt",
+  },
+  {
+    slug: "junit-xml-viewer",
+    language: "ru",
+  },
+  {
+    slug: "junit-xml-viewer",
+    language: "sv",
+  },
+  {
+    slug: "junit-xml-viewer",
+    language: "th",
+  },
+  {
+    slug: "junit-xml-viewer",
+    language: "tr",
+  },
+  {
+    slug: "junit-xml-viewer",
+    language: "vi",
+  },
+  {
+    slug: "junit-xml-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "junit-xml-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "jwk-pem-converter",
     language: "ar",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "JUnit XML-visning",
+  "description": "Åpne en JUnit XML-testrapport lokalt, filtrer mislykkede, feilaktige og hoppede tester og se detaljer."
+}

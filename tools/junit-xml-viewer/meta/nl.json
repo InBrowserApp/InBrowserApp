@@ -1,0 +1,4 @@
+{
+  "name": "JUnit XML-viewer",
+  "description": "Open lokaal een JUnit XML-testrapport. Filter mislukkingen, fouten en overgeslagen tests, zoek op suite of klasse en kopieer foutmeldingen en stacktraces."
+}

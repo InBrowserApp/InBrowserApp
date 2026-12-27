@@ -1,0 +1,4 @@
+{
+  "name": "JUnit XML 檢視器",
+  "description": "在本機開啟 JUnit XML 測試報告，篩選失敗、錯誤及略過的測試，並查看詳細資訊。"
+}

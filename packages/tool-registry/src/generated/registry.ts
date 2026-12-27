@@ -101966,6 +101966,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["jmespath-tester", "json-formatter"],
   },
   {
+    slug: "junit-xml-viewer",
+    category: "developer",
+    icon: "list-todo",
+    tags: [
+      "JUnit XML viewer",
+      "test report",
+      "test results",
+      "CI",
+      "pytest",
+      "Maven Surefire",
+      "Gradle",
+      "JUnit report",
+      "stack trace",
+    ],
+    locales: {
+      ar: {
+        name: "عارض JUnit XML",
+        description:
+          "افتح تقرير اختبار JUnit XML محليًا. صفِّ حالات الفشل والأخطاء والاختبارات المتخطاة، وابحث حسب المجموعة أو الفئة وانسخ الرسائل وتتبع المكدس.",
+      },
+      de: {
+        name: "JUnit-XML-Bericht anzeigen",
+        description:
+          "JUnit-XML-Testberichte lokal öffnen, nach Fehlern oder übersprungenen Tests filtern, Testsuiten und Klassen suchen und Stacktraces kopieren.",
+      },
+      en: {
+        name: "JUnit XML Viewer",
+        description:
+          "Open a JUnit XML test report locally. Filter failures, errors and skipped tests, search by suite or class, and copy failure messages and stack traces.",
+      },
+      es: {
+        name: "Visor de JUnit XML",
+        description:
+          "Abre un informe de pruebas JUnit XML localmente. Filtra fallos, errores y pruebas omitidas, busca por suite o clase y copia mensajes y trazas de pila.",
+      },
+      fr: {
+        name: "Visionneuse de rapports JUnit XML",
+        description:
+          "Ouvrez un rapport de tests JUnit XML en local. Filtrez les échecs, erreurs et tests ignorés, recherchez une suite ou une classe et copiez les traces de pile.",
+      },
+      he: {
+        name: "מציג JUnit XML",
+        description:
+          "פתיחת דוח בדיקות JUnit XML מקומית. סננו כישלונות, שגיאות ובדיקות שדולגו, חפשו לפי חבילה או מחלקה והעתיקו הודעות ועקבות מחסנית.",
+      },
+      hi: {
+        name: "JUnit XML व्यूअर",
+        description:
+          "JUnit XML परीक्षण रिपोर्ट स्थानीय रूप से खोलें। विफलता, त्रुटि और छोड़े परीक्षण फ़िल्टर करें, सूट या वर्ग से खोजें और संदेश व स्टैक ट्रेस कॉपी करें।",
+      },
+      id: {
+        name: "Penampil JUnit XML",
+        description:
+          "Buka laporan pengujian JUnit XML secara lokal, filter kegagalan, kesalahan dan tes yang dilewati, lalu lihat detailnya.",
+      },
+      it: {
+        name: "Visualizzatore JUnit XML",
+        description:
+          "Apri localmente un report di test JUnit XML. Filtra test non riusciti, errori e test ignorati, cerca per suite o classe e copia messaggi e tracce dello stack.",
+      },
+      ja: {
+        name: "JUnit XMLビューアー",
+        description:
+          "JUnit XMLテストレポートをローカルで開き、失敗・エラー・スキップを絞り込み、詳細を確認できます。",
+      },
+      ko: {
+        name: "JUnit XML 뷰어",
+        description:
+          "JUnit XML 테스트 보고서를 로컬에서 열고 실패, 오류, 건너뛴 테스트를 필터링하며 세부 정보를 확인합니다.",
+      },
+      ms: {
+        name: "Pemapar JUnit XML",
+        description:
+          "Buka laporan ujian JUnit XML secara setempat, tapis kegagalan, ralat dan ujian yang dilangkau serta lihat butiran.",
+      },
+      nl: {
+        name: "JUnit XML-viewer",
+        description:
+          "Open lokaal een JUnit XML-testrapport. Filter mislukkingen, fouten en overgeslagen tests, zoek op suite of klasse en kopieer foutmeldingen en stacktraces.",
+      },
+      no: {
+        name: "JUnit XML-visning",
+        description:
+          "Åpne en JUnit XML-testrapport lokalt, filtrer mislykkede, feilaktige og hoppede tester og se detaljer.",
+      },
+      pl: {
+        name: "Przeglądarka JUnit XML",
+        description:
+          "Otwórz raport testów JUnit XML lokalnie. Filtruj niepowodzenia, błędy i pominięte testy, wyszukuj według zestawu lub klasy i kopiuj komunikaty oraz ślady stosu.",
+      },
+      pt: {
+        name: "Visualizador JUnit XML",
+        description:
+          "Abra localmente um relatório de testes JUnit XML. Filtre falhas, erros e testes ignorados, pesquise por suíte ou classe e copie mensagens e rastreamentos de pilha.",
+      },
+      ru: {
+        name: "Просмотрщик JUnit XML",
+        description:
+          "Откройте отчёт тестов JUnit XML локально. Фильтруйте неудачные, ошибочные и пропущенные тесты, ищите по набору или классу и копируйте сообщения и трассировки стека.",
+      },
+      sv: {
+        name: "JUnit XML-visare",
+        description:
+          "Öppna en JUnit XML-testrapport lokalt, filtrera misslyckade, felaktiga och överhoppade tester och granska detaljer.",
+      },
+      th: {
+        name: "โปรแกรมดู JUnit XML",
+        description:
+          "เปิดรายงานทดสอบ JUnit XML ในเครื่อง กรองการทดสอบที่ล้มเหลว ผิดพลาด หรือข้าม และดูรายละเอียด",
+      },
+      tr: {
+        name: "JUnit XML Görüntüleyici",
+        description:
+          "JUnit XML test raporunu yerel olarak açın. Başarısız, hatalı ve atlanan testleri filtreleyin, takım veya sınıfa göre arayın ve mesajları ve yığın izlerini kopyalayın.",
+      },
+      vi: {
+        name: "Trình xem JUnit XML",
+        description:
+          "Mở báo cáo kiểm thử JUnit XML trên máy, lọc kiểm thử thất bại, lỗi và bỏ qua, rồi xem chi tiết.",
+      },
+      "zh-CN": {
+        name: "JUnit XML 测试报告查看器",
+        description:
+          "在浏览器本地打开 JUnit XML 测试报告。筛选失败、出错和跳过的用例，按测试套件或类名搜索，查看并复制失败信息和堆栈跟踪。",
+      },
+      "zh-TW": {
+        name: "JUnit XML 檢視器",
+        description:
+          "在本機開啟 JUnit XML 測試報告，篩選失敗、錯誤及略過的測試，並查看詳細資訊。",
+      },
+    },
+    relatedTools: [
+      "text-log-viewer",
+      "xml-to-json-converter",
+      "github-actions-workflow-validator",
+    ],
+  },
+  {
     slug: "jwk-pem-converter",
     category: "web",
     secondaryCategories: ["crypto"],
@@ -313114,6 +313252,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["json-inspection", "json-query"],
     relatedTools: ["jmespath-tester", "json-formatter"],
+  },
+  "junit-xml-viewer": {
+    slug: "junit-xml-viewer",
+    category: "developer",
+    icon: "list-todo",
+    tags: [
+      "JUnit XML viewer",
+      "test report",
+      "test results",
+      "CI",
+      "pytest",
+      "Maven Surefire",
+      "Gradle",
+      "JUnit report",
+      "stack trace",
+    ],
+    locales: {
+      ar: {
+        name: "عارض JUnit XML",
+        description:
+          "افتح تقرير اختبار JUnit XML محليًا. صفِّ حالات الفشل والأخطاء والاختبارات المتخطاة، وابحث حسب المجموعة أو الفئة وانسخ الرسائل وتتبع المكدس.",
+      },
+      de: {
+        name: "JUnit-XML-Bericht anzeigen",
+        description:
+          "JUnit-XML-Testberichte lokal öffnen, nach Fehlern oder übersprungenen Tests filtern, Testsuiten und Klassen suchen und Stacktraces kopieren.",
+      },
+      en: {
+        name: "JUnit XML Viewer",
+        description:
+          "Open a JUnit XML test report locally. Filter failures, errors and skipped tests, search by suite or class, and copy failure messages and stack traces.",
+      },
+      es: {
+        name: "Visor de JUnit XML",
+        description:
+          "Abre un informe de pruebas JUnit XML localmente. Filtra fallos, errores y pruebas omitidas, busca por suite o clase y copia mensajes y trazas de pila.",
+      },
+      fr: {
+        name: "Visionneuse de rapports JUnit XML",
+        description:
+          "Ouvrez un rapport de tests JUnit XML en local. Filtrez les échecs, erreurs et tests ignorés, recherchez une suite ou une classe et copiez les traces de pile.",
+      },
+      he: {
+        name: "מציג JUnit XML",
+        description:
+          "פתיחת דוח בדיקות JUnit XML מקומית. סננו כישלונות, שגיאות ובדיקות שדולגו, חפשו לפי חבילה או מחלקה והעתיקו הודעות ועקבות מחסנית.",
+      },
+      hi: {
+        name: "JUnit XML व्यूअर",
+        description:
+          "JUnit XML परीक्षण रिपोर्ट स्थानीय रूप से खोलें। विफलता, त्रुटि और छोड़े परीक्षण फ़िल्टर करें, सूट या वर्ग से खोजें और संदेश व स्टैक ट्रेस कॉपी करें।",
+      },
+      id: {
+        name: "Penampil JUnit XML",
+        description:
+          "Buka laporan pengujian JUnit XML secara lokal, filter kegagalan, kesalahan dan tes yang dilewati, lalu lihat detailnya.",
+      },
+      it: {
+        name: "Visualizzatore JUnit XML",
+        description:
+          "Apri localmente un report di test JUnit XML. Filtra test non riusciti, errori e test ignorati, cerca per suite o classe e copia messaggi e tracce dello stack.",
+      },
+      ja: {
+        name: "JUnit XMLビューアー",
+        description:
+          "JUnit XMLテストレポートをローカルで開き、失敗・エラー・スキップを絞り込み、詳細を確認できます。",
+      },
+      ko: {
+        name: "JUnit XML 뷰어",
+        description:
+          "JUnit XML 테스트 보고서를 로컬에서 열고 실패, 오류, 건너뛴 테스트를 필터링하며 세부 정보를 확인합니다.",
+      },
+      ms: {
+        name: "Pemapar JUnit XML",
+        description:
+          "Buka laporan ujian JUnit XML secara setempat, tapis kegagalan, ralat dan ujian yang dilangkau serta lihat butiran.",
+      },
+      nl: {
+        name: "JUnit XML-viewer",
+        description:
+          "Open lokaal een JUnit XML-testrapport. Filter mislukkingen, fouten en overgeslagen tests, zoek op suite of klasse en kopieer foutmeldingen en stacktraces.",
+      },
+      no: {
+        name: "JUnit XML-visning",
+        description:
+          "Åpne en JUnit XML-testrapport lokalt, filtrer mislykkede, feilaktige og hoppede tester og se detaljer.",
+      },
+      pl: {
+        name: "Przeglądarka JUnit XML",
+        description:
+          "Otwórz raport testów JUnit XML lokalnie. Filtruj niepowodzenia, błędy i pominięte testy, wyszukuj według zestawu lub klasy i kopiuj komunikaty oraz ślady stosu.",
+      },
+      pt: {
+        name: "Visualizador JUnit XML",
+        description:
+          "Abra localmente um relatório de testes JUnit XML. Filtre falhas, erros e testes ignorados, pesquise por suíte ou classe e copie mensagens e rastreamentos de pilha.",
+      },
+      ru: {
+        name: "Просмотрщик JUnit XML",
+        description:
+          "Откройте отчёт тестов JUnit XML локально. Фильтруйте неудачные, ошибочные и пропущенные тесты, ищите по набору или классу и копируйте сообщения и трассировки стека.",
+      },
+      sv: {
+        name: "JUnit XML-visare",
+        description:
+          "Öppna en JUnit XML-testrapport lokalt, filtrera misslyckade, felaktiga och överhoppade tester och granska detaljer.",
+      },
+      th: {
+        name: "โปรแกรมดู JUnit XML",
+        description:
+          "เปิดรายงานทดสอบ JUnit XML ในเครื่อง กรองการทดสอบที่ล้มเหลว ผิดพลาด หรือข้าม และดูรายละเอียด",
+      },
+      tr: {
+        name: "JUnit XML Görüntüleyici",
+        description:
+          "JUnit XML test raporunu yerel olarak açın. Başarısız, hatalı ve atlanan testleri filtreleyin, takım veya sınıfa göre arayın ve mesajları ve yığın izlerini kopyalayın.",
+      },
+      vi: {
+        name: "Trình xem JUnit XML",
+        description:
+          "Mở báo cáo kiểm thử JUnit XML trên máy, lọc kiểm thử thất bại, lỗi và bỏ qua, rồi xem chi tiết.",
+      },
+      "zh-CN": {
+        name: "JUnit XML 测试报告查看器",
+        description:
+          "在浏览器本地打开 JUnit XML 测试报告。筛选失败、出错和跳过的用例，按测试套件或类名搜索，查看并复制失败信息和堆栈跟踪。",
+      },
+      "zh-TW": {
+        name: "JUnit XML 檢視器",
+        description:
+          "在本機開啟 JUnit XML 測試報告，篩選失敗、錯誤及略過的測試，並查看詳細資訊。",
+      },
+    },
+    relatedTools: [
+      "text-log-viewer",
+      "xml-to-json-converter",
+      "github-actions-workflow-validator",
+    ],
   },
   "jwk-pem-converter": {
     slug: "jwk-pem-converter",

@@ -765,6 +765,7 @@
     "@tool/jsonl-to-csv-converter": "workspace:*",
     "@tool/jsonl-viewer": "workspace:*",
     "@tool/jsonpath-tester": "workspace:*",
+    "@tool/junit-xml-viewer": "workspace:*",
     "@tool/jwk-pem-converter": "workspace:*",
     "@tool/jwt-decoder-verifier": "workspace:*",
     "@tool/jwt-signer": "workspace:*",
