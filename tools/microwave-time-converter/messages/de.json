@@ -15,7 +15,6 @@
   "invalid": "Gib ganze Zahlen von 0 bis 9999 ein.",
   "watts": "Gib eine ganze Zahl von 1 bis 9999 W ein.",
   "zero": "Gib mindestens eine Sekunde Erwärmungszeit ein.",
-  "swap": "Wattzahlen tauschen",
   "clear": "Leeren",
   "example": "Beispiel laden",
   "copy": "Ergebnis kopieren",

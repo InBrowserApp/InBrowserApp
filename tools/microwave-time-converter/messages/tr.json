@@ -15,7 +15,6 @@
   "invalid": "0 ile 9999 arasında tam sayılar kullanın.",
   "watts": "1 ile 9999 W arasında bir tam sayı girin.",
   "zero": "En az bir saniyelik ısıtma süresi girin.",
-  "swap": "Güçleri değiştir",
   "clear": "Temizle",
   "example": "Örnek yükle",
   "copy": "Sonucu kopyala",

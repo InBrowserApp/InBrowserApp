@@ -15,7 +15,6 @@
   "invalid": "Use whole numbers from 0 to 9999.",
   "watts": "Enter a whole number from 1 to 9999 W.",
   "zero": "Enter at least one second of heating time.",
-  "swap": "Swap wattages",
   "clear": "Clear",
   "example": "Load example",
   "copy": "Copy result",

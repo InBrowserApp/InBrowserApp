@@ -15,7 +15,6 @@
   "invalid": "Usa números enteros entre 0 y 9999.",
   "watts": "Introduce un número entero entre 1 y 9999 W.",
   "zero": "Introduce al menos un segundo de calentamiento.",
-  "swap": "Intercambiar potencias",
   "clear": "Borrar",
   "example": "Cargar ejemplo",
   "copy": "Copiar resultado",

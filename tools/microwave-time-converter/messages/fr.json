@@ -15,7 +15,6 @@
   "invalid": "Utilisez des nombres entiers de 0 à 9999.",
   "watts": "Saisissez un nombre entier de 1 à 9999 W.",
   "zero": "Saisissez au moins une seconde de chauffe.",
-  "swap": "Inverser les puissances",
   "clear": "Effacer",
   "example": "Charger un exemple",
   "copy": "Copier le résultat",

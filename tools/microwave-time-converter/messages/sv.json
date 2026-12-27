@@ -15,7 +15,6 @@
   "invalid": "Använd heltal från 0 till 9999.",
   "watts": "Ange ett heltal från 1 till 9999 W.",
   "zero": "Ange minst en sekunds uppvärmningstid.",
-  "swap": "Byt plats på watttalen",
   "clear": "Rensa",
   "example": "Ladda exempel",
   "copy": "Kopiera resultat",

@@ -2,12 +2,12 @@ import { useEffect, useId, useState } from "react"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
-import { ArrowLeftRight, Eraser, BookOpen } from "@workspace/ui/icons"
+import { Eraser, BookOpen } from "@workspace/ui/icons"
 import { calculate, type Inputs } from "./core/time"
 import type english from "./messages/en.json"
 export type Messages = typeof english
 
-const example = { minutes: "3", seconds: "00", package: "800", oven: "1000" }
+const example = { minutes: "3", seconds: "", package: "800", oven: "1000" }
 const blank = { minutes: "", seconds: "", package: "", oven: "" }
 const panel =
   "grid min-w-0 grid-cols-1 content-start gap-4 rounded-xl border bg-card p-4 sm:p-5"
@@ -105,19 +105,8 @@ export default function MicrowaveTimeConverter({
               {m.zero}
             </p>
           )}
-          <div className="grid min-w-0 grid-cols-[1fr_auto_1fr] gap-x-2 gap-y-1.5">
+          <div className="grid grid-cols-2 gap-x-3 gap-y-1.5">
             {field("package")}
-            <Button
-              className="col-start-2 row-start-2 size-11"
-              variant="outline"
-              aria-label={m.swap}
-              title={m.swap}
-              onClick={() =>
-                setInput({ ...input, package: input.oven, oven: input.package })
-              }
-            >
-              <ArrowLeftRight />
-            </Button>
             {field("oven")}
           </div>
           <p className="text-sm text-muted-foreground">{m.hint}</p>

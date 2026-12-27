@@ -43,7 +43,7 @@ test("reads local integer digits and distinguishes incomplete input from errors"
   expect(estimate({ minutes: "", seconds: "0" }).zero).toBe(true)
   expect(estimate({ minutes: "0" }).zero).toBe(true)
 })
-test("swaps only wattages, recovers from invalid inputs and clears results", () => {
+test("accepts seconds alone, recovers from invalid inputs and clears results", () => {
   const { container } = render(<Tool lang="en" messages={m} />)
   const change = (key: string, value: string) =>
     fireEvent.change(container.querySelector('[name="' + key + '"]')!, {
@@ -51,16 +51,18 @@ test("swaps only wattages, recovers from invalid inputs and clears results", () 
     })
   const status = () => screen.getByRole("status").textContent
   expect(status()).toContain("2:24")
-  fireEvent.click(screen.getByRole("button", { name: m.swap }))
-  expect(status()).toContain("3:45")
+  change("minutes", "")
+  expect(screen.queryByRole("alert")).toBeNull()
+  change("seconds", "90")
+  expect(status()).toContain("1:12")
   change("oven", "0")
   expect(screen.getByRole("alert").textContent).toBe(m.watts)
   expect(screen.queryByText(m.chart)).toBeNull()
   change("oven", "500")
-  change("minutes", "0")
+  change("seconds", "0")
   expect(screen.getByRole("alert").textContent).toBe(m.zero)
   change("seconds", "90")
-  expect(status()).toContain("3:00")
+  expect(status()).toContain("2:24")
   fireEvent.click(screen.getByText(m.clear))
   expect(status()).toBe(m.empty)
   fireEvent.click(screen.getByText(m.example))
