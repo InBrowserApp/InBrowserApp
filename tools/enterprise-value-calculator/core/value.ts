@@ -62,7 +62,9 @@ export function calculate(input: typeof blank, lang: string) {
   function format(n: Decimal, ratio = false) {
     const small = !n.isZero() && n.abs().lt(0.0001)
     return new Intl.NumberFormat(lang, {
-      maximumSignificantDigits: ratio ? 6 : 18,
+      ...(ratio
+        ? { maximumSignificantDigits: 6 }
+        : { maximumFractionDigits: 15 }),
       notation: small ? "scientific" : "standard",
     }).format(n.toFixed() as `${number}`)
   }

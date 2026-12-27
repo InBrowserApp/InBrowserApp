@@ -1,4 +1,4 @@
 {
   "name": "Máy tính giá trị doanh nghiệp",
-  "description": "Tính giá trị doanh nghiệp (EV) và nợ ròng từ vốn hóa, nợ và tiền mặt. Thêm vốn ưu đãi, lợi ích không kiểm soát và EBITDA để tính EV/EBITDA."
+  "description": "Tính giá trị doanh nghiệp (EV) và nợ ròng từ vốn hóa, nợ và tiền mặt. Nhập EBITDA hằng năm để tính hệ số EV/EBITDA."
 }

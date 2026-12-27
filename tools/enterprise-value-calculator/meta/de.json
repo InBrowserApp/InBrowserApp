@@ -1,4 +1,4 @@
 {
   "name": "Enterprise Value berechnen",
-  "description": "Berechne Unternehmenswert (EV) und Nettoschulden aus Marktkapitalisierung, Schulden und liquiden Mitteln. Ergänze Vorzugskapital und Minderheitsanteile sowie EBITDA für EV/EBITDA."
+  "description": "Berechne Unternehmenswert (EV) und Nettoschulden aus Marktkapitalisierung, Schulden und liquiden Mitteln. Gib das jährliche EBITDA ein, um das Verhältnis EV/EBITDA zu ermitteln."
 }

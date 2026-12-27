@@ -63,6 +63,15 @@ test.each(["en", "he"])(
       fireEvent.change(screen.getByLabelText(label), { target: { value } })
     const click = (name: string) =>
       fireEvent.click(screen.getByRole("button", { name }))
+    screen.getByText(m.empty)
+    edit(m.market, "800")
+    edit(m.debt, "250")
+    edit(m.cash, "100")
+    screen.getByText("950")
+    screen.getByText("150")
+    expect(screen.queryByText(m.ratio)).toBeNull()
+    click(m.clear)
+    click(m.example)
     screen.getByText("8×")
     edit(m.ebitda, "0")
     screen.getByText(m.zero)
@@ -86,3 +95,19 @@ test.each(["en", "he"])(
     screen.getByText("8×")
   }
 )
+
+test("does not drop small cash adjustments from a large valuation", () => {
+  expect(
+    calculate(
+      {
+        ...example,
+        market: "999999999999999",
+        debt: "0",
+        cash: "0.0001",
+        preferred: "",
+        minority: "",
+      },
+      "en"
+    ).result?.ev
+  ).toBe("999,999,999,999,998.9999")
+})

@@ -60192,47 +60192,47 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       ar: {
         name: "حاسبة قيمة المنشأة",
         description:
-          "احسب قيمة المنشأة وصافي الدين من القيمة السوقية والديون والنقد. أضف حقوق الأسهم الممتازة والحصص غير المسيطرة وEBITDA لحساب المضاعف.",
+          "احسب قيمة المنشأة وصافي الدين من القيمة السوقية والديون والنقد. أدخل الأرباح السنوية قبل الفوائد والضرائب والإهلاك والاستهلاك لحساب مضاعف EV/EBITDA.",
       },
       de: {
         name: "Enterprise Value berechnen",
         description:
-          "Berechne Unternehmenswert (EV) und Nettoschulden aus Marktkapitalisierung, Schulden und liquiden Mitteln. Ergänze Vorzugskapital und Minderheitsanteile sowie EBITDA für EV/EBITDA.",
+          "Berechne Unternehmenswert (EV) und Nettoschulden aus Marktkapitalisierung, Schulden und liquiden Mitteln. Gib das jährliche EBITDA ein, um das Verhältnis EV/EBITDA zu ermitteln.",
       },
       en: {
         name: "Enterprise Value Calculator",
         description:
-          "Calculate enterprise value (EV) and net debt from market cap, debt and cash. Include preferred equity and minority interest, then add EBITDA to find EV/EBITDA.",
+          "Calculate enterprise value (EV) and net debt from market cap, debt and cash. Enter annual EBITDA to see the EV/EBITDA multiple.",
       },
       es: {
         name: "Calculadora del valor de empresa",
         description:
-          "Calcula el valor de empresa (EV) y la deuda neta a partir de la capitalización, la deuda y el efectivo. Incluye acciones preferentes e intereses minoritarios y añade EBITDA para obtener EV/EBITDA.",
+          "Calcula el valor de empresa (EV) y la deuda neta a partir de la capitalización, la deuda y el efectivo. Introduce el EBITDA anual para calcular el múltiplo EV/EBITDA.",
       },
       fr: {
         name: "Calculateur de valeur d’entreprise",
         description:
-          "Calculez la valeur d’entreprise (EV) et la dette nette à partir de la capitalisation, de la dette et de la trésorerie. Ajoutez les actions préférentielles, les intérêts minoritaires et l’EBITDA pour obtenir EV/EBITDA.",
+          "Calculez la valeur d’entreprise (EV) et la dette nette à partir de la capitalisation, de la dette et de la trésorerie. Saisissez l’EBITDA annuel pour obtenir le multiple EV/EBITDA.",
       },
       he: {
         name: "מחשבון שווי פעילות",
         description:
-          "חישוב שווי פעילות וחוב נטו משווי שוק, חוב ומזומן. הוסיפו מניות בכורה וזכויות שאינן מקנות שליטה ו-EBITDA לחישוב המכפיל.",
+          "חישוב שווי פעילות וחוב נטו משווי שוק, חוב ומזומן. הזינו EBITDA שנתי לחישוב המכפיל EV/EBITDA.",
       },
       hi: {
         name: "एंटरप्राइज वैल्यू कैलकुलेटर",
         description:
-          "बाजार पूंजीकरण, ऋण और नकदी से एंटरप्राइज वैल्यू और शुद्ध ऋण निकालें। वरीयता इक्विटी, गैर-नियंत्रक हित और EBITDA जोड़कर EV/EBITDA निकालें।",
+          "बाजार पूंजीकरण, ऋण और नकदी से एंटरप्राइज वैल्यू और शुद्ध ऋण निकालें। EV/EBITDA अनुपात निकालने के लिए वार्षिक EBITDA दर्ज करें।",
       },
       id: {
         name: "Kalkulator Nilai Perusahaan",
         description:
-          "Hitung nilai perusahaan (EV) dan utang bersih dari kapitalisasi pasar, utang, dan kas. Sertakan ekuitas preferen dan kepentingan nonpengendali, lalu tambahkan EBITDA untuk EV/EBITDA.",
+          "Hitung nilai perusahaan (EV) dan utang bersih dari kapitalisasi pasar, utang, dan kas. Masukkan EBITDA tahunan untuk menghitung rasio EV/EBITDA.",
       },
       it: {
         name: "Calcolatore dell’enterprise value",
         description:
-          "Calcola enterprise value (EV) e debito netto da capitalizzazione, debito e liquidità. Includi capitale privilegiato e interessi di minoranza, poi aggiungi l’EBITDA per ottenere EV/EBITDA.",
+          "Calcola enterprise value (EV) e debito netto da capitalizzazione, debito e liquidità. Inserisci l’EBITDA annuo per ottenere il multiplo EV/EBITDA.",
       },
       ja: {
         name: "企業価値計算機",
@@ -60247,42 +60247,42 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       ms: {
         name: "Kalkulator Nilai Perusahaan",
         description:
-          "Kira nilai perusahaan (EV) dan hutang bersih daripada permodalan pasaran, hutang dan tunai. Sertakan ekuiti keutamaan dan kepentingan bukan kawalan, kemudian tambah EBITDA untuk EV/EBITDA.",
+          "Kira nilai perusahaan (EV) dan hutang bersih daripada permodalan pasaran, hutang dan tunai. Masukkan EBITDA tahunan untuk mengira nisbah EV/EBITDA.",
       },
       nl: {
         name: "Ondernemingswaarde berekenen",
         description:
-          "Bereken ondernemingswaarde (EV) en nettoschuld uit beurswaarde, schuld en kasmiddelen. Voeg preferent eigen vermogen, minderheidsbelangen en EBITDA toe voor EV/EBITDA.",
+          "Bereken ondernemingswaarde (EV) en nettoschuld uit beurswaarde, schuld en kasmiddelen. Vul de jaarlijkse EBITDA in voor de verhouding EV/EBITDA.",
       },
       no: {
         name: "Beregn selskapsverdi",
         description:
-          "Beregn selskapsverdi (EV) og netto gjeld fra markedsverdi, gjeld og kontanter. Legg til preferansekapital, minoritetsinteresser og EBITDA for EV/EBITDA.",
+          "Beregn selskapsverdi (EV) og netto gjeld fra markedsverdi, gjeld og kontanter. Oppgi årlig EBITDA for å beregne forholdet EV/EBITDA.",
       },
       pl: {
         name: "Kalkulator wartości przedsiębiorstwa",
         description:
-          "Oblicz wartość przedsiębiorstwa (EV) i dług netto z kapitalizacji, długu i gotówki. Dodaj kapitał uprzywilejowany, udziały mniejszości oraz EBITDA dla EV/EBITDA.",
+          "Oblicz wartość przedsiębiorstwa (EV) i dług netto z kapitalizacji, długu i gotówki. Podaj roczną EBITDA, aby obliczyć wskaźnik EV/EBITDA.",
       },
       pt: {
         name: "Calculadora de valor da empresa",
         description:
-          "Calcule o valor da empresa (EV) e a dívida líquida com valor de mercado, dívida e caixa. Inclua ações preferenciais e participação de não controladores e adicione EBITDA para obter EV/EBITDA.",
+          "Calcule o valor da empresa (EV) e a dívida líquida com valor de mercado, dívida e caixa. Informe o EBITDA anual para calcular o múltiplo EV/EBITDA.",
       },
       ru: {
         name: "Калькулятор стоимости предприятия",
         description:
-          "Рассчитайте стоимость предприятия (EV) и чистый долг по капитализации, долгу и денежным средствам. Добавьте привилегированный капитал, неконтролирующие доли и EBITDA для EV/EBITDA.",
+          "Рассчитайте стоимость предприятия (EV) и чистый долг по капитализации, долгу и денежным средствам. Укажите годовую EBITDA для расчёта мультипликатора EV/EBITDA.",
       },
       sv: {
         name: "Beräkna företagsvärde",
         description:
-          "Beräkna företagsvärde (EV) och nettoskuld från börsvärde, skuld och kassa. Lägg till preferenskapital, minoritetsintressen och EBITDA för EV/EBITDA.",
+          "Beräkna företagsvärde (EV) och nettoskuld från börsvärde, skuld och kassa. Ange årlig EBITDA för att beräkna nyckeltalet EV/EBITDA.",
       },
       th: {
         name: "เครื่องคำนวณมูลค่ากิจการ",
         description:
-          "คำนวณมูลค่ากิจการ (EV) และหนี้สุทธิจากมูลค่าตลาด หนี้ และเงินสด รวมส่วนของหุ้นบุริมสิทธิและส่วนได้เสียที่ไม่มีอำนาจควบคุม แล้วเพิ่ม EBITDA เพื่อหา EV/EBITDA",
+          "คำนวณมูลค่ากิจการ (EV) และหนี้สุทธิจากมูลค่าตลาด หนี้ และเงินสด รวมส่วนของหุ้นบุริมสิทธิและส่วนได้เสียที่ไม่มีอำนาจควบคุม แล้วกรอก EBITDA รายปี เพื่อหา EV/EBITDA",
       },
       tr: {
         name: "Firma Değeri Hesaplayıcı",
@@ -60292,7 +60292,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       vi: {
         name: "Máy tính giá trị doanh nghiệp",
         description:
-          "Tính giá trị doanh nghiệp (EV) và nợ ròng từ vốn hóa, nợ và tiền mặt. Thêm vốn ưu đãi, lợi ích không kiểm soát và EBITDA để tính EV/EBITDA.",
+          "Tính giá trị doanh nghiệp (EV) và nợ ròng từ vốn hóa, nợ và tiền mặt. Nhập EBITDA hằng năm để tính hệ số EV/EBITDA.",
       },
       "zh-CN": {
         name: "企业价值计算器",

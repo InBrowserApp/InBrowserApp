@@ -1,4 +1,4 @@
 {
   "name": "Kalkulator wartości przedsiębiorstwa",
-  "description": "Oblicz wartość przedsiębiorstwa (EV) i dług netto z kapitalizacji, długu i gotówki. Dodaj kapitał uprzywilejowany, udziały mniejszości oraz EBITDA dla EV/EBITDA."
+  "description": "Oblicz wartość przedsiębiorstwa (EV) i dług netto z kapitalizacji, długu i gotówki. Podaj roczną EBITDA, aby obliczyć wskaźnik EV/EBITDA."
 }

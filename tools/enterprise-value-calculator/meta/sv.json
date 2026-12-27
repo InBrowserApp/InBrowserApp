@@ -1,4 +1,4 @@
 {
   "name": "Beräkna företagsvärde",
-  "description": "Beräkna företagsvärde (EV) och nettoskuld från börsvärde, skuld och kassa. Lägg till preferenskapital, minoritetsintressen och EBITDA för EV/EBITDA."
+  "description": "Beräkna företagsvärde (EV) och nettoskuld från börsvärde, skuld och kassa. Ange årlig EBITDA för att beräkna nyckeltalet EV/EBITDA."
 }

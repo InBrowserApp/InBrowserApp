@@ -1,4 +1,4 @@
 {
   "name": "Kalkulator Nilai Perusahaan",
-  "description": "Kira nilai perusahaan (EV) dan hutang bersih daripada permodalan pasaran, hutang dan tunai. Sertakan ekuiti keutamaan dan kepentingan bukan kawalan, kemudian tambah EBITDA untuk EV/EBITDA."
+  "description": "Kira nilai perusahaan (EV) dan hutang bersih daripada permodalan pasaran, hutang dan tunai. Masukkan EBITDA tahunan untuk mengira nisbah EV/EBITDA."
 }

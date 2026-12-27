@@ -1,4 +1,4 @@
 {
   "name": "Calculadora del valor de empresa",
-  "description": "Calcula el valor de empresa (EV) y la deuda neta a partir de la capitalización, la deuda y el efectivo. Incluye acciones preferentes e intereses minoritarios y añade EBITDA para obtener EV/EBITDA."
+  "description": "Calcula el valor de empresa (EV) y la deuda neta a partir de la capitalización, la deuda y el efectivo. Introduce el EBITDA anual para calcular el múltiplo EV/EBITDA."
 }

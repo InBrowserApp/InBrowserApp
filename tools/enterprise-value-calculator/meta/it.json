@@ -1,4 +1,4 @@
 {
   "name": "Calcolatore dell’enterprise value",
-  "description": "Calcola enterprise value (EV) e debito netto da capitalizzazione, debito e liquidità. Includi capitale privilegiato e interessi di minoranza, poi aggiungi l’EBITDA per ottenere EV/EBITDA."
+  "description": "Calcola enterprise value (EV) e debito netto da capitalizzazione, debito e liquidità. Inserisci l’EBITDA annuo per ottenere il multiplo EV/EBITDA."
 }

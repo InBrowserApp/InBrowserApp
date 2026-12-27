@@ -23,7 +23,7 @@ export default function EnterpriseValueCalculator({
   const id = useId()
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
-  const [input, setInput] = useState(example)
+  const [input, setInput] = useState(blank)
   const empty = Object.values(input).every((v) => !v.trim())
   const { result, errors } = calculate(input, lang)
   const isolate = (s: string) =>
