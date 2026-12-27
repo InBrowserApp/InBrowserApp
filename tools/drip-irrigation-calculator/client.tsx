@@ -41,6 +41,8 @@ export default function DripIrrigationCalculator({
   const given = target === "minutes" ? "water" : "minutes"
   const format = new Intl.NumberFormat(lang, { maximumSignificantDigits: 12 })
     .format
+  const duration = new Intl.NumberFormat(lang, { maximumFractionDigits: 2 })
+    .format
   const unit = {
     water,
     minutes: "min",
@@ -56,7 +58,10 @@ export default function DripIrrigationCalculator({
   const rows = result
     ? keys.map((key) => ({
         key,
-        value: (format(result[key]) + " " + unit[key]).trim(),
+        value:
+          key === "minutes" && result.minutes >= 0.01
+            ? duration(result.minutes) + " min"
+            : (format(result[key]) + " " + unit[key]).trim(),
       }))
     : []
   const copy = rows

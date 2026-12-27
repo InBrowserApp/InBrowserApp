@@ -11,6 +11,11 @@ test("keeps unit-specific inputs, updates both ways and suppresses stale output"
   const copy = () =>
     screen.getByRole("button", { name: m.copy }) as HTMLButtonElement
   screen.getByText("45 min")
+  change(screen.getByLabelText(/^Flow per emitter/), "10.5")
+  screen.getByText("8.57 min")
+  change(screen.getByLabelText(/^Flow per emitter/), "10000")
+  screen.getByText("0.009 min")
+  fireEvent.click(screen.getByText(m.reset))
   change(screen.getByLabelText(m.plants), "1.5")
   screen.getByText(m.whole)
   expect(screen.queryByText("45 min")).toBeNull()

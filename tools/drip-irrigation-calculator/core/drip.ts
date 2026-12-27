@@ -1,4 +1,4 @@
-import { parseDecimalText } from "@workspace/localized-number"
+import { parseNumber } from "@workspace/localized-number"
 
 export type Target = "minutes" | "water"
 export type Inputs = Record<Target | "rate" | "emitters" | "plants", string>
@@ -6,17 +6,18 @@ export type Inputs = Record<Target | "rate" | "emitters" | "plants", string>
 export function calculate(input: Inputs, target: Target, lang: string) {
   const invalid: Partial<Record<keyof Inputs, boolean>> = {}
   function read(key: keyof Inputs) {
-    const text = input[key].trim().normalize("NFKC")
-    const parsed = parseDecimalText(text, lang)
-    const value = parsed.kind === "valid" ? Number(parsed.value) : 0
+    const text = input[key].trim()
+    if (!text) return 0
+    const parsed =
+      text.length <= 16 && !/e/i.test(text)
+        ? parseNumber(
+            text.replace(/[０-９．，]/g, (c) => c.normalize("NFKC")),
+            lang
+          )
+        : null
+    const value = parsed?.kind === "valid" ? parsed.value : 0
     const count = key === "plants" || key === "emitters"
-    if (
-      value > 0 &&
-      value <= 1e6 &&
-      text.length <= 16 &&
-      !/e/i.test(text) &&
-      (!count || Number.isInteger(value))
-    )
+    if (value > 0 && value <= 1e6 && (!count || Number.isInteger(value)))
       return value
     invalid[key] = true
     return 0

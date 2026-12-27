@@ -37,12 +37,12 @@ test("checks timer settings and ignores the hidden field", () => {
 test("rejects nonpositive or malformed amounts and fractional or excessive counts", () => {
   for (const key of ["rate", "water", "emitters", "plants"] as const)
     for (const raw of [
-      "",
       "x",
       "0",
       "-1",
       "1000001",
       "1e3",
+      "1²",
       "00000000000000002",
       ...(key === "emitters" || key === "plants" ? ["1.2"] : []),
     ]) {
@@ -54,4 +54,16 @@ test("rejects nonpositive or malformed amounts and fractional or excessive count
       expect(invalid[key]).toBe(true)
       expect(result).toBeUndefined()
     }
+})
+
+test("retains local grouping and waits for an empty field", () => {
+  for (const lang of ["fr", "ru"]) {
+    const plants = (10000).toLocaleString(lang)
+    expect(
+      calculate({ ...inputs, plants }, "minutes", lang).result?.total
+    ).toBe(30000)
+  }
+  expect(calculate({ ...inputs, plants: "" }, "minutes", "en")).toEqual({
+    invalid: {},
+  })
 })
