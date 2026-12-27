@@ -70,7 +70,7 @@ export default function PizzaPartyCalculator({
       maximumFractionDigits: average ? Math.max(2, 1 - n.e) : 12,
     }).format(n.toString() as `${number}`)
   }
-  const rows: [string, string][] = []
+  const rows: [keyof Messages, string][] = []
   if (result) {
     for (const key of [
       "people",
@@ -81,14 +81,20 @@ export default function PizzaPartyCalculator({
       "average",
     ] as const) {
       const n = result[key]
-      if (n) rows.push([m[key], format(n, key === "average")])
+      if (n) rows.push([key, format(n, key === "average")])
     }
   }
   const copy = result
-    ? [[m.pizzas, format(result.pizzas)], [m.cut, input.cut.trim()], ...rows]
+    ? (
+        [
+          ["pizzas", format(result.pizzas)],
+          ["cut", input.cut.trim()],
+          ...rows,
+        ] as const
+      )
         .map(
           ([k, v]) =>
-            k +
+            m[k] +
             ": " +
             (lang === "ar" || lang === "he" ? "\u2066" + v + "\u2069" : v)
         )
@@ -157,22 +163,22 @@ export default function PizzaPartyCalculator({
                       key={k}
                       className={
                         "flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1" +
-                        (k === m.total ? " border-t pt-3" : "")
+                        (k === "total" ? " border-t pt-3" : "")
                       }
                     >
                       <dt className="text-sm text-muted-foreground">
-                        {(k === m.needed || k === m.spare) && (
+                        {(k === "needed" || k === "spare") && (
                           <span
                             aria-hidden="true"
                             className={
                               "me-2 inline-block size-2.5 rounded-full " +
-                              (k === m.needed
+                              (k === "needed"
                                 ? "bg-orange-600 dark:bg-orange-400"
                                 : "bg-slate-300 dark:bg-slate-600")
                             }
                           />
                         )}
-                        {k}
+                        {m[k]}
                       </dt>
                       <dd className="text-lg font-medium">
                         <bdi>{v}</bdi>
