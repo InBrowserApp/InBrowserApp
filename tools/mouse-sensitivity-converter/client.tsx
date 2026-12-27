@@ -29,20 +29,21 @@ export default function MouseSensitivityConverter({
     dpi: "800",
     target: "",
     distance: "",
+    desired: "",
   }
   const [input, set] = useState(example)
   const measured = input.source === "measured"
   const { errors, travel, settings } = calculate(input, lang)
-  function field(key: Field, label = m[key]) {
+  function field(key: Field) {
     const invalid = errors.has(key)
     return (
       <div className="grid min-w-0 gap-1.5">
         <label className="text-sm font-medium" htmlFor={id + key}>
-          {label}
+          {m[key]}
         </label>
         <Input
           id={id + key}
-          dir="ltr"
+          dir={input[key] ? "ltr" : undefined}
           autoComplete="off"
           className="h-11 tabular-nums md:text-base"
           inputMode="decimal"
@@ -80,9 +81,14 @@ export default function MouseSensitivityConverter({
           <select
             className="h-11 w-full min-w-0 rounded-md border border-input bg-background px-2 text-base font-normal dark:scheme-dark"
             value={input.source}
-            onChange={(e) =>
-              set({ ...input, source: e.target.value as Source })
-            }
+            onChange={(e) => {
+              const source = e.target.value as Source
+              const desired =
+                source === "measured" && !input.desired
+                  ? input.target.trim() || input.dpi
+                  : input.desired
+              set({ ...input, source, desired })
+            }}
           >
             {Object.keys(yaw).map((game) => (
               <option key={game}>{game}</option>
@@ -91,7 +97,7 @@ export default function MouseSensitivityConverter({
           </select>
         </label>
         {field(measured ? "distance" : "sensitivity")}
-        {field("dpi", measured ? m.desired : m.dpi)}
+        {field(measured ? "desired" : "dpi")}
         {!measured && field("target")}
         <Button
           variant="outline"
@@ -102,18 +108,21 @@ export default function MouseSensitivityConverter({
           {m.reset}
         </Button>
       </fieldset>
-      <section
-        aria-live="polite"
-        className="grid min-w-0 gap-3 rounded-xl border bg-muted/30 p-4 sm:p-5"
-      >
-        {travel && settings ? (
-          <>
-            <div>
+      <section className="grid min-w-0 gap-3 rounded-xl border bg-muted/30 p-4 sm:p-5">
+        <div aria-live="polite">
+          {travel ? (
+            <>
               <h2 className="text-sm text-muted-foreground">{m.travel}</h2>
               <strong className="text-2xl tabular-nums">
                 <bdi dir="ltr">{travel} cm</bdi>
               </strong>
-            </div>
+            </>
+          ) : (
+            <p>{m.missing}</p>
+          )}
+        </div>
+        {settings && (
+          <>
             <h2 className="font-semibold">{m.results}</h2>
             <dl className="divide-y">
               {settings.map(({ game, display, copy }) => (
@@ -142,8 +151,6 @@ export default function MouseSensitivityConverter({
               ))}
             </dl>
           </>
-        ) : (
-          <p>{m.missing}</p>
         )}
         <p className="text-sm text-muted-foreground">{m.hint}</p>
       </section>

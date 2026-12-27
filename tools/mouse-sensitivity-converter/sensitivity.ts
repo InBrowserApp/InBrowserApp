@@ -10,7 +10,7 @@ export const yaw = {
   "Team Fortress 2": "0.022",
 }
 export type Source = keyof typeof yaw | "measured"
-export type Field = "sensitivity" | "distance" | "dpi" | "target"
+export type Field = "sensitivity" | "distance" | "dpi" | "target" | "desired"
 export type Inputs = Record<Field, string> & { source: Source }
 const turn = new Decimal(360).mul("2.54")
 
@@ -19,7 +19,9 @@ export function calculate(input: Inputs, lang: string) {
   function read(key: Field) {
     const raw = input[key].trim()
     if (!raw) return
-    const options = { allowGrouping: key === "dpi" || key === "target" }
+    const options = {
+      allowGrouping: key !== "sensitivity" && key !== "distance",
+    }
     if (raw.length <= 32 && !/[eE]/.test(raw)) {
       let parsed = parseDecimalText(raw, lang, options)
       // Game settings also use decimal points on comma-decimal systems.
@@ -38,16 +40,25 @@ export function calculate(input: Inputs, lang: string) {
     return undefined
   }
   const { source } = input
-  const dpi = read("dpi")
-  const target =
-    source === "measured" || !input.target.trim() ? dpi : read("target")
-  const speed =
-    source === "measured" ? undefined : read("sensitivity")?.mul(yaw[source])
-  const perInch = speed && dpi && speed.mul(dpi)
-  const cm =
-    source === "measured" ? read("distance") : perInch && turn.div(perInch)
-  if (!target || !cm) return { errors }
-  const factor = (perInch ?? turn.div(cm)).div(target)
+  let cm: Decimal | undefined
+  let target: Decimal | undefined
+  let perInch: Decimal | undefined
+  if (source === "measured") {
+    cm = read("distance")
+    target = read("desired")
+    perInch = cm && turn.div(cm)
+  } else {
+    const dpi = read("dpi")
+    const sensitivity = read("sensitivity")
+    target = input.target.trim() ? read("target") : dpi
+    perInch = dpi && sensitivity && dpi.mul(sensitivity).mul(yaw[source])
+    cm = perInch && turn.div(perInch)
+  }
+  const travel = cm
+    ?.toNumber()
+    .toLocaleString(lang, { useGrouping: false, maximumSignificantDigits: 4 })
+  if (!target || !perInch) return { errors, travel }
+  const factor = perInch.div(target)
   const format = new Intl.NumberFormat(lang, {
     useGrouping: false,
     maximumSignificantDigits: 10,
@@ -58,10 +69,7 @@ export function calculate(input: Inputs, lang: string) {
   }
   return {
     errors,
-    travel: cm.toNumber().toLocaleString(lang, {
-      useGrouping: false,
-      maximumSignificantDigits: 4,
-    }),
+    travel,
     settings: Object.entries(yaw).map(([game, angle]) => ({
       game,
       ...value(factor.div(angle)),

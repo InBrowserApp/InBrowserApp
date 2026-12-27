@@ -16,6 +16,7 @@ const run = (patch: Partial<Inputs> = {}, lang = "en") =>
       dpi: "800",
       target: "",
       distance: "",
+      desired: "800",
       ...patch,
     },
     lang
@@ -82,8 +83,22 @@ test("copies a setting, removes invalid results, switches modes and resets", asy
   edit(m.source, "measured")
   edit(m.distance, "25,4")
   screen.getByText("25,4 cm")
+  screen.getByDisplayValue("1600")
   edit(m.desired, "")
-  screen.getByText(m.missing)
+  screen.getByText("25,4 cm")
+  expect(screen.queryByText(m.results)).toBeNull()
+  edit(m.desired, "1200")
+  edit(m.source, "VALORANT")
+  screen.getByDisplayValue("800")
+  edit(m.sensitivity, "0.33")
+  edit(m.target, "-1")
+  screen.getByText("49,48 cm")
+  expect(screen.queryByText(m.results)).toBeNull()
+  edit(m.source, "measured")
+  screen.getByDisplayValue("1200")
   fireEvent.click(screen.getByRole("button", { name: m.reset }))
+  edit(m.source, "measured")
+  screen.getByDisplayValue("800")
+  edit(m.source, "VALORANT")
   screen.getByText("49,48 cm")
 })
