@@ -35,7 +35,8 @@ export default function VerticalJumpCalculator({
   const [input, setInput] = useState(initial)
   const { result: r, errors, limit } = calculate(method, input, lang)
   function fmt(n: number, digits = 2) {
-    return n.toLocaleString(
+    // Remove binary conversion noise at decimal ties before display rounding.
+    return Number(n.toPrecision(12)).toLocaleString(
       lang,
       n > 0 && n < 0.01
         ? { maximumSignificantDigits: 3 }

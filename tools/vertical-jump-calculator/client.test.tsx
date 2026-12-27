@@ -128,3 +128,16 @@ test("keeps reach precision and leaves unfinished fields editable", () => {
   )
   expect(screen.getByLabelText(m.jump + " (cm)")).toHaveProperty("value", "254")
 })
+
+test("rounds 34.925 cm consistently after switching units", () => {
+  render(<Client lang="en" messages={m} />)
+  change(m.method, "reach")
+  change(m.unit, "in")
+  change(m.standing + " (in)", "90")
+  change(m.jump + " (in)", "103.75")
+  screen.getByText("34.93 cm · 13.75 in")
+  change(m.unit, "cm")
+  screen.getByText("34.93 cm · 13.75 in")
+  change(m.unit, "in")
+  screen.getByText("34.93 cm · 13.75 in")
+})
