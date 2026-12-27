@@ -9,8 +9,8 @@ Dùng số đo của **một xi lanh**. Với chiều dài tính bằng mm, th�
 ## Số đo nào cộng hoặc trừ thể tích?
 
 - Bắt đầu với thể tích buồng cháy đo ở nắp máy. Cộng thể tích gioăng từ đường kính lỗ gioăng và độ dày **khi đã nén**.
-- Piston dưới mặt thân tại ĐCT cộng thêm một thể tích hình trụ; piston nhô lên trừ thể tích đó. Đo từ mặt phẳng tham chiếu của piston, không tính đỉnh lồi hay lõm.
-- Nhập thể tích **thuần** của đỉnh piston theo cc dưới dạng số dương. Đỉnh lõm hoặc hốc tránh xupáp thêm không gian; đỉnh lồi chiếm không gian. Kiểm tra quy ước dấu của nhà cung cấp trước khi chọn hình dạng.
+- Piston dưới mặt thân tại ĐCT cộng thêm một thể tích hình trụ. Piston nhô lên trừ thể tích đó. Đo từ mặt phẳng tham chiếu của piston, không tính đỉnh lồi hay lõm.
+- Nhập thể tích **thuần** của đỉnh piston theo cc dưới dạng số dương. Đỉnh lõm hoặc hốc tránh xupáp thêm không gian. Đỉnh lồi chiếm không gian. Kiểm tra quy ước dấu của nhà cung cấp trước khi chọn hình dạng.
 
 ## Ví dụ đường kính và hành trình 86 mm
 

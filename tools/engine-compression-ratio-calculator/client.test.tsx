@@ -78,3 +78,28 @@ test("isolates signed volumes in right-to-left clipboard text", async () => {
     vi.unstubAllGlobals()
   }
 })
+
+test("allows a flat head with the chamber in the piston bowl", () => {
+  const v = initial("en", true)
+  v.chamber.text = "0"
+  v.crown.text = "25"
+  expect(
+    calculate(v, "mm", "dish", "below", "en").result!.ratio.toFixed(2)
+  ).toBe("16.56")
+  v.chamber.text = "-1"
+  expect(calculate(v, "mm", "dish", "below", "en").errors.chamber).toBe(
+    "nonnegative"
+  )
+})
+test("cancels gasket volume exactly against piston protrusion", () => {
+  const v = initial("en", true)
+  v.bore.text = "51"
+  v.gasket.text = "56.1"
+  v.deck.text = "1.21"
+  v.crown.text = "45"
+  expect(calculate(v, "mm", "dome", "above", "en").invalid).toBe(true)
+  v.deck.text = "1.20999"
+  expect(
+    calculate(v, "mm", "dome", "above", "en").result!.clearance.gt(0)
+  ).toBe(true)
+})

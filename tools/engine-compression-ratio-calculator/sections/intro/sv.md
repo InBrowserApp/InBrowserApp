@@ -10,7 +10,7 @@ Använd mått för **en cylinder**. Slagvolymen i cc är π × borrning² × sla
 
 - Börja med den uppmätta volymen i topplockets förbränningsrum. Lägg till packningsvolymen utifrån håldiametern och den **komprimerade** tjockleken.
 - En kolv under blockplanet vid ÖD lägger till ett cylindriskt gasutrymme. En kolv som sticker upp drar ifrån det. Mät från kolvens plana referensyta utan kupol eller försänkning.
-- Ange kolvtoppens **netto**volym i cc som ett positivt värde. Försänkning eller ventilurtag lägger till utrymme; en kupol tar bort utrymme. Kontrollera leverantörens teckenkonvention innan du väljer form.
+- Ange kolvtoppens **netto**volym i cc som ett positivt värde. Försänkning eller ventilurtag lägger till utrymme. En kupol tar bort utrymme. Kontrollera leverantörens teckenkonvention innan du väljer form.
 
 ## Exempel med 86 mm borrning och slaglängd
 

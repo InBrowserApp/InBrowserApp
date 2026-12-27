@@ -9,8 +9,8 @@ Gunakan ukuran bagi **satu silinder**. Isipadu lejang dalam cc ialah π × gerek
 ## Ukuran manakah menambah atau menolak isipadu?
 
 - Mulakan dengan isipadu kebuk pembakaran yang diukur pada kepala silinder. Tambah isipadu gasket menggunakan diameter lubang dan ketebalan **termampat**.
-- Omboh di bawah dek pada TMA menambah ruang berbentuk silinder; omboh yang terjulur menolaknya. Ukur dari permukaan rujukan rata omboh tanpa kubah atau lekuk.
-- Masukkan isipadu **bersih** mahkota omboh dalam cc sebagai magnitud positif. Lekuk atau ruang injap menambah ruang; kubah mengurangkannya. Semak konvensyen tanda pembekal sebelum memilih bentuk.
+- Omboh di bawah dek pada TMA menambah ruang berbentuk silinder. Omboh yang terjulur menolaknya. Ukur dari permukaan rujukan rata omboh tanpa kubah atau lekuk.
+- Masukkan isipadu **bersih** mahkota omboh dalam cc sebagai magnitud positif. Lekuk atau ruang injap menambah ruang. Kubah mengurangkannya. Semak konvensyen tanda pembekal sebelum memilih bentuk.
 
 ## Contoh gerek dan lejang 86 mm
 

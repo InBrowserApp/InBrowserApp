@@ -47,7 +47,7 @@ export function calculate(
     display[k] = text
     const raw = text.trim().replace(/[０-９．，]/g, (c) => c.normalize("NFKC"))
     if (!raw) return
-    const zero = k === "deck" || k === "crown"
+    const zero = k === "deck" || isVolume(k)
     const parsed =
       raw.length <= 16 && !/e/i.test(raw)
         ? parseDecimalText(lang === "ar" ? raw.replace(".", "٫") : raw, lang, {
@@ -81,17 +81,28 @@ export function calculate(
     deck = read("deck")
   if (!bore || !stroke || !gasket || !thickness || !chamber || !piston || !deck)
     return { display, errors }
-  const area = bore.pow(2).times(piOver4000)
-  const swept = area.times(stroke)
-  const seal = gasket.pow(2).times(piOver4000).times(thickness)
-  const offset = area.times(deck).times(position === "above" ? -1 : 1)
+  const boreSquared = bore.pow(2)
+  const swept = boreSquared.times(stroke).times(piOver4000)
+  const gasketTerm = gasket.pow(2).times(thickness)
+  const deckTerm = boreSquared.times(deck).times(position === "above" ? -1 : 1)
   const crown = shape === "dome" ? piston.neg() : piston
-  const clearance = chamber.plus(crown).plus(seal).plus(offset)
+  // Equal gasket and protrusion terms must cancel before rounding with π.
+  const clearance = chamber
+    .plus(crown)
+    .plus(gasketTerm.plus(deckTerm).times(piOver4000))
   if (clearance.lte(0)) return { display, errors, invalid: true }
   const ratio = swept.div(clearance).plus(1)
   return {
     display,
     errors,
-    result: { ratio, swept, chamber, seal, crown, offset, clearance },
+    result: {
+      ratio,
+      swept,
+      chamber,
+      seal: gasketTerm.times(piOver4000),
+      crown,
+      offset: deckTerm.times(piOver4000),
+      clearance,
+    },
   }
 }

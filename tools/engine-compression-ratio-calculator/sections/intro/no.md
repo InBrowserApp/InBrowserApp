@@ -10,7 +10,7 @@ Bruk mål for **én sylinder**. Slagvolumet i cc er π × boring² × slaglengde
 
 - Start med målt forbrenningskammervolum i topplokket. Legg til pakningsvolumet ut fra hulldiameteren og **komprimert** tykkelse.
 - Et stempel under blokkplanet ved ØD legger til et sylindrisk gassrom. Et utstikkende stempel trekker det fra. Mål fra stempelets flate referanseflate uten kuppel eller fordypning.
-- Skriv inn **netto** volum i stempeltoppen i cc som en positiv størrelse. Fordypning eller ventilutsparinger legger til plass; en kuppel tar plass. Kontroller leverandørens fortegnskonvensjon før du velger form.
+- Skriv inn **netto** volum i stempeltoppen i cc som en positiv størrelse. Fordypning eller ventilutsparinger legger til plass. En kuppel tar plass. Kontroller leverandørens fortegnskonvensjon før du velger form.
 
 ## Eksempel med 86 mm boring og slaglengde
 

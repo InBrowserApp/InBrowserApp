@@ -10,7 +10,7 @@ Use medidas de **um cilindro**. O volume deslocado em cc é π × diâmetro² ×
 
 - Comece com o volume medido da câmara de combustão no cabeçote. Adicione o volume da junta usando o diâmetro da abertura e a espessura **comprimida**.
 - Um pistão abaixo do plano do bloco no PMS adiciona um cilindro de espaço para gás. Um pistão saliente o subtrai. Meça a partir da superfície plana de referência do pistão, excluindo o domo ou a cavidade.
-- Insira o volume **líquido** da cabeça do pistão em cc como magnitude positiva. Cavidade ou alívios de válvula adicionam espaço; um domo o retira. Verifique a convenção de sinais do fornecedor antes de escolher o formato.
+- Insira o volume **líquido** da cabeça do pistão em cc como magnitude positiva. Cavidade ou alívios de válvula adicionam espaço. Um domo o retira. Verifique a convenção de sinais do fornecedor antes de escolher o formato.
 
 ## Exemplo com diâmetro e curso de 86 mm
 

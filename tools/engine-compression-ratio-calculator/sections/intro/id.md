@@ -9,8 +9,8 @@ Gunakan pengukuran untuk **satu silinder**. Volume langkah dalam cc adalah π ×
 ## Pengukuran mana yang menambah atau mengurangi volume?
 
 - Mulai dari volume ruang bakar yang diukur pada kepala silinder. Tambahkan volume gasket berdasarkan diameter lubang dan ketebalan **terkompresi**.
-- Piston di bawah deck pada TMA menambah ruang berbentuk silinder; piston yang menonjol menguranginya. Ukur dari permukaan acuan datar piston tanpa kubah atau cekungan.
-- Masukkan volume **bersih** mahkota piston dalam cc sebagai besaran positif. Cekungan atau ceruk katup menambah ruang; kubah menguranginya. Periksa konvensi tanda pemasok sebelum memilih bentuk.
+- Piston di bawah deck pada TMA menambah ruang berbentuk silinder. Piston yang menonjol menguranginya. Ukur dari permukaan acuan datar piston tanpa kubah atau cekungan.
+- Masukkan volume **bersih** mahkota piston dalam cc sebagai besaran positif. Cekungan atau ceruk katup menambah ruang. Kubah menguranginya. Periksa konvensi tanda pemasok sebelum memilih bentuk.
 
 ## Contoh bore dan langkah 86 mm
 

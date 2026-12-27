@@ -10,7 +10,7 @@ Gebruik metingen van **één cilinder**. Het slagvolume in cc is π × boring² 
 
 - Begin met het gemeten volume van de verbrandingskamer in de cilinderkop. Tel het pakkingvolume op met de diameter van de pakkingopening en de **samengedrukte** dikte.
 - Een zuiger onder het blokvlak bij BDP voegt een cilindervormige gasruimte toe. Een uitstekende zuiger trekt die af. Meet vanaf het vlakke referentieoppervlak van de zuiger, zonder koepel of uitsparing.
-- Voer het **netto** zuigerkopvolume in cc in als positieve grootte. Een uitsparing of klepuitsparingen voegen ruimte toe; een koepel neemt ruimte weg. Controleer de tekenconventie van de leverancier voordat je de vorm kiest.
+- Voer het **netto** zuigerkopvolume in cc in als positieve grootte. Een uitsparing of klepuitsparingen voegen ruimte toe. Een koepel neemt ruimte weg. Controleer de tekenconventie van de leverancier voordat je de vorm kiest.
 
 ## Voorbeeld met boring en slag van 86 mm
 
