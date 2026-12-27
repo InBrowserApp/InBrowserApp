@@ -1,3 +1,4 @@
+import { MIN_ISO_DATE, MAX_ISO_DATE } from "@workspace/calendar-date"
 import { useEffect, useId, useState } from "react"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
@@ -7,6 +8,7 @@ import { Download, RotateCcw } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import {
   defaults,
+  initial,
   filtered,
   formats,
   generate,
@@ -27,20 +29,10 @@ export default function DateListGenerator({
   messages: Messages
 }) {
   const id = useId()
-  const [inputs, setInputs] = useState<Options>({
-    start: "",
-    end: "",
-    repeat: "day",
-    format: formats[0],
-    step: "1",
-    names: false,
-  })
-  const [ready, setReady] = useState(false)
-  useEffect(() => {
-    setInputs(defaults(new Date()))
-    setReady(true)
-  }, [])
-  const data = ready ? generate(inputs, lang) : undefined
+  const [options, setOptions] = useState<Options>()
+  useEffect(() => setOptions(defaults(new Date())), [])
+  const inputs = options ?? initial
+  const data = options && generate(options, lang)
   const error = typeof data === "string" ? data : undefined
   const result = typeof data === "object" ? data : undefined
   const truncated = result && result.count > previewLimit
@@ -54,19 +46,19 @@ export default function DateListGenerator({
           className="h-11 md:text-base dark:scheme-dark"
           dir="ltr"
           type="date"
-          min="0001-01-01"
-          max="9999-12-31"
+          min={MIN_ISO_DATE}
+          max={MAX_ISO_DATE}
           value={inputs[key]}
           aria-invalid={invalid}
           aria-describedby={invalid ? id + "error" : undefined}
-          onChange={(e) => setInputs({ ...inputs, [key]: e.target.value })}
+          onChange={(e) => setOptions({ ...inputs, [key]: e.target.value })}
         />
       </label>
     )
   }
   return (
     <fieldset
-      disabled={!ready}
+      disabled={!options}
       className="grid min-w-0 gap-5 rounded-xl border p-4 [overflow-wrap:anywhere] sm:p-5 md:grid-cols-2"
     >
       <div className="grid min-w-0 content-start gap-3">
@@ -81,7 +73,7 @@ export default function DateListGenerator({
               className={select}
               value={inputs.repeat}
               onChange={(e) =>
-                setInputs({
+                setOptions({
                   ...inputs,
                   repeat: e.target.value as Options["repeat"],
                 })
@@ -103,7 +95,9 @@ export default function DateListGenerator({
                 inputMode="numeric"
                 autoComplete="off"
                 value={inputs.step}
-                onChange={(e) => setInputs({ ...inputs, step: e.target.value })}
+                onChange={(e) =>
+                  setOptions({ ...inputs, step: e.target.value })
+                }
                 aria-invalid={error === "badStep"}
                 aria-describedby={
                   error === "badStep" ? id + "error" : undefined
@@ -136,7 +130,7 @@ export default function DateListGenerator({
             className={select}
             value={inputs.format}
             onChange={(e) =>
-              setInputs({
+              setOptions({
                 ...inputs,
                 format: e.target.value as Options["format"],
               })
@@ -155,7 +149,7 @@ export default function DateListGenerator({
               type="checkbox"
               checked={inputs.names}
               onChange={(e) =>
-                setInputs({ ...inputs, names: e.target.checked })
+                setOptions({ ...inputs, names: e.target.checked })
               }
             />
             {m.names}
@@ -163,7 +157,7 @@ export default function DateListGenerator({
           <Button
             variant="ghost"
             className={action}
-            onClick={() => setInputs(defaults(new Date()))}
+            onClick={() => setOptions(defaults(new Date()))}
           >
             <RotateCcw />
             {m.reset}
