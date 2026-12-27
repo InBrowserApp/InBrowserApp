@@ -29,14 +29,15 @@ export default function MacAddressFormatter({
   const [format, setFormat] = useState<Format>("colon")
   const [lower, setLower] = useState(false)
   const [blocked, setBlocked] = useState(false)
-  const result = convert(input, format, lower)
-  const error =
-    blocked || result.limit
-      ? m.limit
-      : result.invalid
-        ? m.invalid.replace("{line}", result.invalid.toLocaleString(lang))
-        : ""
-  const output = blocked ? "" : (result.text ?? "")
+  const result: ReturnType<typeof convert> = blocked
+    ? { limit: true }
+    : convert(input, format, lower)
+  const error = result.limit
+    ? m.limit
+    : result.invalid
+      ? m.invalid.replace("{line}", result.invalid.toLocaleString(lang))
+      : ""
+  const output = result.text ?? ""
   function update(value: string) {
     setBlocked(false)
     setInput(value)
@@ -119,7 +120,7 @@ export default function MacAddressFormatter({
                 <span role="alert" className="text-destructive">
                   {error}
                 </span>
-                {!blocked && result.invalid && (
+                {result.invalid && (
                   <Button
                     variant="link"
                     className={action + " px-0"}

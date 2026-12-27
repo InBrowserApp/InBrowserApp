@@ -10,7 +10,7 @@
   "count": "Adresy: {count}",
   "invalid": "Wiersz {line} wymaga pełnego adresu MAC. Sprawdź 12 cyfr szesnastkowych i separatory.",
   "locate": "Wybierz wiersz",
-  "limit": "Maksymalnie 5,000 adresów i 100,000 znaków w jednej partii.",
+  "limit": "Maksymalnie 5 000 adresów i 100 000 znaków w jednej partii.",
   "copy": "Kopiuj",
   "copied": "Skopiowano",
   "failed": "Nie udało się skopiować",

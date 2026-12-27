@@ -15,6 +15,6 @@ Zmiana separatorów lub wielkości liter nie zmienia żadnego z 48 bitów. Zera 
 
 ## Dlaczego wiersz jest nieprawidłowy?
 
-Użyj cyfr `0–9` i liter `A–F` lub `a–f`. Sprawdź, czy nie brakuje zer, nie zmieszano separatorów i nie dodano kolumn. Prefiks producenta ani identyfikator 64-bitowy nie jest pełnym 48-bitowym adresem. Przed eksportem wybierz pierwszy nieprawidłowy wiersz i popraw go. Jedna partia może zawierać do 5,000 adresów i 100,000 znaków.
+Użyj cyfr `0–9` i liter `A–F` lub `a–f`. Sprawdź, czy nie brakuje zer, nie zmieszano separatorów i nie dodano kolumn. Prefiks producenta ani identyfikator 64-bitowy nie jest pełnym 48-bitowym adresem. Przed eksportem wybierz pierwszy nieprawidłowy wiersz i popraw go. Jedna partia może zawierać do 5 000 adresów i 100 000 znaków.
 
 Narzędzie sprawdza tylko składnię. Nie potwierdza własności urządzenia ani nie zmienia ustawień sieci. Aby sprawdzić zarejestrowany prefiks, użyj [wyszukiwarki adresów MAC](../mac-address-lookup/).

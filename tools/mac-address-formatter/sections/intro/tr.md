@@ -15,6 +15,6 @@ Ayraçları veya harflerin büyüklüğünü değiştirmek 48 bitin hiçbirini d
 
 ## Bir satır neden geçersiz olur?
 
-`0–9` rakamlarını ve `A–F` veya `a–f` harflerini kullanın. Eksik sıfırları, karışık ayraçları veya fazladan sütunları kontrol edin. Üretici öneki veya 64 bitlik bir tanımlayıcı, 48 bitlik tam bir adres değildir. Dışa aktarmadan önce ilk geçersiz satırı seçip düzeltin. Her seferinde en fazla 5,000 adres ve 100,000 karakter kullanılabilir.
+`0–9` rakamlarını ve `A–F` veya `a–f` harflerini kullanın. Eksik sıfırları, karışık ayraçları veya fazladan sütunları kontrol edin. Üretici öneki veya 64 bitlik bir tanımlayıcı, 48 bitlik tam bir adres değildir. Dışa aktarmadan önce ilk geçersiz satırı seçip düzeltin. Her seferinde en fazla 5.000 adres ve 100.000 karakter kullanılabilir.
 
 Araç yalnızca sözdizimini kontrol eder. Cihazın sahipliğini doğrulamaz veya ağ ayarlarını değiştirmez. Kayıtlı bir öneki kontrol etmek için [MAC adresi sorgulama](../mac-address-lookup/) aracını kullanın.

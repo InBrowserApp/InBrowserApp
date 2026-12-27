@@ -10,7 +10,7 @@
   "count": "Adres: {count}",
   "invalid": "{line}. satırda tam bir MAC adresi gerekli. 12 onaltılık basamağı ve ayraçları kontrol edin.",
   "locate": "Satırı seç",
-  "limit": "Her seferinde en fazla 5,000 adres ve 100,000 karakter kullanın.",
+  "limit": "Her seferinde en fazla 5.000 adres ve 100.000 karakter kullanın.",
   "copy": "Kopyala",
   "copied": "Kopyalandı",
   "failed": "Kopyalanamadı",
