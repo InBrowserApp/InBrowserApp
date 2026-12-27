@@ -45,6 +45,16 @@ export function Results({
     useGrouping: false,
     maximumFractionDigits: 4,
   }).format
+  function sampleLabel(letter: "A" | "B", name: string) {
+    return (
+      <>
+        <bdi className="max-sm:sr-only">{name}</bdi>
+        <span aria-hidden className="sm:hidden">
+          {letter}
+        </span>
+      </>
+    )
+  }
   const title = b ? m.comparison : m.plot
   const formula = key.stem + " | " + key.leaf + " = " + format(key.value)
   const notes = [b && m.read, rows.includes(null) && m.gap].filter(Boolean)
@@ -103,9 +113,9 @@ export function Results({
               {b && (
                 <th
                   scope="col"
-                  className="p-2 text-right font-medium max-[350px]:px-1 max-[350px]:text-xs"
+                  className="p-2 text-right font-medium max-sm:px-1"
                 >
-                  <bdi>{m.b}</bdi>
+                  {sampleLabel("B", m.b)}
                 </th>
               )}
               <th
@@ -118,11 +128,8 @@ export function Results({
               >
                 <bdi>{m.stem}</bdi>
               </th>
-              <th
-                scope="col"
-                className="p-2 text-left font-medium max-[350px]:px-1 max-[350px]:text-xs"
-              >
-                <bdi>{b ? m.a : m.leaves}</bdi>
+              <th scope="col" className="p-2 text-left font-medium max-sm:px-1">
+                {b ? sampleLabel("A", m.a) : <bdi>{m.leaves}</bdi>}
               </th>
             </tr>
           </thead>
