@@ -91,3 +91,27 @@ test("edits, pastes, recovers, copies and restores the example", () => {
   screen.getByText("< 0.01%")
   expect(screen.getAllByText("> 99.99%").length).toBeGreaterThan(1)
 })
+
+test("preserves empty cells and rejects mixed delimiters and extra columns", () => {
+  expect(pasteTable("1\t2\n3,400\t\r\n")).toEqual({
+    tn: "1",
+    fp: "2",
+    fn: "3,400",
+    tp: "",
+  })
+  expect(pasteTable("1\t2\n3,4")).toBeNull()
+  expect(pasteTable("1\t2\n3\t4\t")).toBeNull()
+})
+test("allows single-cell paste and rounds balanced accuracy at ties", () => {
+  render(<Calculator lang="en" messages={m} />)
+  const first = screen.getByLabelText("True negatives (TN)")
+  const paste = (value: string) =>
+    fireEvent.paste(first, { clipboardData: { getData: () => value } })
+  expect(paste("5\r\n")).toBe(true)
+  paste("1,4\n39,41")
+  screen.getByText("35.63%")
+  paste("1,79\n34,46")
+  expect(screen.getByText(m.balanced).nextElementSibling?.textContent).toBe(
+    "29.38%"
+  )
+})

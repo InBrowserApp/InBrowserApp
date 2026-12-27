@@ -4,13 +4,14 @@ export type Field = (typeof fields)[number]
 export type Counts = Record<Field, string>
 
 export function pasteTable(text: string): Counts | null {
-  const rows = text.trimEnd().split(/\r?\n/, 3)
-  if (rows.length !== 2) return null
+  const rows = text.replace(/(?:\r\n?|\n)$/, "").split(/\r\n?|\n/, 3)
+  const separator = text.includes("\t") ? "\t" : ","
   const [first, second] = rows.map((row) =>
-    row.split(row.includes("\t") ? "\t" : ",", 3).map((cell) => cell.trim())
+    row.split(separator, 3).map((cell) => cell.trim())
   )
-  if (first!.length !== 2 || second!.length !== 2) return null
-  return { tn: first![0]!, fp: first![1]!, fn: second![0]!, tp: second![1]! }
+  if (rows.length !== 2 || first?.length !== 2 || second?.length !== 2)
+    return null
+  return { tn: first[0]!, fp: first[1]!, fn: second[0]!, tp: second[1]! }
 }
 function divide(n: number, d: number) {
   return d ? n / d : null

@@ -66,7 +66,7 @@ export default function ConfusionMatrixCalculator({
             onFocus={(e) => e.currentTarget.select()}
             onPaste={(e) => {
               const text = e.clipboardData.getData("text")
-              if (!/[\n\r\t,]/.test(text)) return
+              if (!text.includes("\t") && !/[\n\r,]/.test(text.trim())) return
               e.preventDefault()
               const table = pasteTable(text)
               if (table) update(table)
@@ -86,7 +86,8 @@ export default function ConfusionMatrixCalculator({
     if (k === "total") return v.toLocaleString(lang)
     if (v > 0 && v < 0.0001) return "< " + pct.format(0.0001)
     if (v < 1 && v > 0.9999) return "> " + pct.format(0.9999)
-    return pct.format(v)
+    // Remove floating-point noise at half-way percentage values.
+    return pct.format(Number(v.toPrecision(15)))
   }
   const rows =
     result && !badPaste
