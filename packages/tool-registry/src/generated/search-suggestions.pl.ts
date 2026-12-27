@@ -4923,6 +4923,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "op-amp-gain-calculator",
   },
   {
+    category: "science",
+    name: "Kalkulator przepływu w korycie otwartym",
+    slug: "open-channel-flow-calculator",
+  },
+  {
     category: "developer",
     name: "Porównanie specyfikacji OpenAPI",
     slug: "openapi-diff",

@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore di portata nei canali aperti",
+  "description": "Calcola la portata o il tirante normale in canali rettangolari, trapezoidali e triangolari con la formula di Manning. Controlla velocità, perimetro bagnato e raggio idraulico."
+}

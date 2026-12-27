@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de escoamento em canais abertos",
+  "description": "Calcule a vazão ou a profundidade normal em canais retangulares, trapezoidais e triangulares com a equação de Manning. Confira a velocidade, o perímetro molhado e o raio hidráulico."
+}

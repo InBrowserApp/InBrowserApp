@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Aliran Saluran Terbuka",
+  "description": "Gunakan persamaan Manning untuk menghitung debit atau kedalaman normal pada saluran persegi panjang, trapesium, dan segitiga. Periksa kecepatan, keliling basah, dan jari-jari hidraulis."
+}

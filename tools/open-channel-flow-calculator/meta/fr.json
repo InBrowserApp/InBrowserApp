@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de débit en canal ouvert",
+  "description": "Calculez le débit ou la hauteur normale dans des canaux rectangulaires, trapézoïdaux et triangulaires avec la formule de Manning. Consultez la vitesse, le périmètre mouillé et le rayon hydraulique."
+}

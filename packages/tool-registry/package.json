@@ -991,6 +991,7 @@
     "@tool/online-to-do-list": "workspace:*",
     "@tool/online-whiteboard": "workspace:*",
     "@tool/op-amp-gain-calculator": "workspace:*",
+    "@tool/open-channel-flow-calculator": "workspace:*",
     "@tool/openapi-diff": "workspace:*",
     "@tool/openapi-to-typescript-converter": "workspace:*",
     "@tool/openapi-viewer": "workspace:*",

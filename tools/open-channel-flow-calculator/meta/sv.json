@@ -1,0 +1,4 @@
+{
+  "name": "Beräkning av flöde i öppna kanaler",
+  "description": "Beräkna flöde eller normaldjup i rektangulära, trapetsformade och triangulära kanaler med Mannings formel. Se hastighet, våt perimeter och hydraulisk radie."
+}

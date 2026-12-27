@@ -128293,6 +128293,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "open-channel-flow-calculator",
+    category: "science",
+    icon: "droplets",
+    tags: [
+      "open channel flow calculator",
+      "Manning equation",
+      "normal depth",
+      "discharge",
+      "ditch",
+      "trapezoidal channel",
+      "hydraulic radius",
+      "wetted perimeter",
+      "roughness",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تدفق القنوات المفتوحة",
+        description:
+          "استخدم معادلة مانينغ لحساب التصريف أو العمق المنتظم في القنوات المستطيلة وشبه المنحرفة والمثلثة. تحقق من السرعة والمحيط المبتل ونصف القطر الهيدروليكي.",
+      },
+      de: {
+        name: "Abflussrechner für offene Gerinne",
+        description:
+          "Berechne mit der Manning-Gleichung den Abfluss oder die Normalwassertiefe in rechteckigen, trapezförmigen und dreieckigen Gerinnen. Prüfe Geschwindigkeit, benetzten Umfang und hydraulischen Radius.",
+      },
+      en: {
+        name: "Open Channel Flow Calculator",
+        description:
+          "Use Manning’s equation to calculate discharge or normal depth in rectangular, trapezoidal and triangular channels. Check velocity, wetted perimeter and hydraulic radius.",
+      },
+      es: {
+        name: "Calculadora de flujo en canales abiertos",
+        description:
+          "Calcula el caudal o el calado normal en canales rectangulares, trapezoidales y triangulares con la ecuación de Manning. Consulta la velocidad, el perímetro mojado y el radio hidráulico.",
+      },
+      fr: {
+        name: "Calculateur de débit en canal ouvert",
+        description:
+          "Calculez le débit ou la hauteur normale dans des canaux rectangulaires, trapézoïdaux et triangulaires avec la formule de Manning. Consultez la vitesse, le périmètre mouillé et le rayon hydraulique.",
+      },
+      he: {
+        name: "מחשבון זרימה בתעלה פתוחה",
+        description:
+          "חשבו את הספיקה או את העומק הנורמלי בתעלות מלבניות, טרפזיות ומשולשות בעזרת נוסחת מאנינג. בדקו את המהירות, ההיקף הרטוב והרדיוס ההידראולי.",
+      },
+      hi: {
+        name: "खुली नहर प्रवाह कैलकुलेटर",
+        description:
+          "मैनिंग समीकरण से आयताकार, समलंबाकार और त्रिकोणीय नहरों का प्रवाह या सामान्य गहराई निकालें। वेग, भीगा परिमाप और हाइड्रोलिक त्रिज्या देखें।",
+      },
+      id: {
+        name: "Kalkulator Aliran Saluran Terbuka",
+        description:
+          "Gunakan persamaan Manning untuk menghitung debit atau kedalaman normal pada saluran persegi panjang, trapesium, dan segitiga. Periksa kecepatan, keliling basah, dan jari-jari hidraulis.",
+      },
+      it: {
+        name: "Calcolatore di portata nei canali aperti",
+        description:
+          "Calcola la portata o il tirante normale in canali rettangolari, trapezoidali e triangolari con la formula di Manning. Controlla velocità, perimetro bagnato e raggio idraulico.",
+      },
+      ja: {
+        name: "開水路流量計算機",
+        description:
+          "マニング式を使って、矩形、台形、三角形水路の流量または等流水深を計算します。流速、潤辺、径深も確認できます。",
+      },
+      ko: {
+        name: "개수로 유량 계산기",
+        description:
+          "매닝 공식을 사용해 직사각형, 사다리꼴, 삼각형 수로의 유량 또는 등류 수심을 계산합니다. 유속, 윤변, 동수반경도 확인합니다.",
+      },
+      ms: {
+        name: "Kalkulator Aliran Saluran Terbuka",
+        description:
+          "Gunakan persamaan Manning untuk mengira kadar aliran atau kedalaman normal dalam saluran segi empat tepat, trapezium dan segi tiga. Semak halaju, perimeter basah dan jejari hidraulik.",
+      },
+      nl: {
+        name: "Rekentool voor stroming in open kanalen",
+        description:
+          "Bereken met de formule van Manning het debiet of de normale waterdiepte in rechthoekige, trapeziumvormige en driehoekige kanalen. Bekijk de snelheid, natte omtrek en hydraulische straal.",
+      },
+      no: {
+        name: "Beregning av strømning i åpne kanaler",
+        description:
+          "Beregn vannføring eller normaldybde i rektangulære, trapesformede og trekantede kanaler med Mannings formel. Se hastighet, våt omkrets og hydraulisk radius.",
+      },
+      pl: {
+        name: "Kalkulator przepływu w korycie otwartym",
+        description:
+          "Oblicz natężenie przepływu lub głębokość normalną w korycie prostokątnym, trapezowym albo trójkątnym ze wzoru Manninga. Sprawdź prędkość, obwód zwilżony i promień hydrauliczny.",
+      },
+      pt: {
+        name: "Calculadora de escoamento em canais abertos",
+        description:
+          "Calcule a vazão ou a profundidade normal em canais retangulares, trapezoidais e triangulares com a equação de Manning. Confira a velocidade, o perímetro molhado e o raio hidráulico.",
+      },
+      ru: {
+        name: "Калькулятор потока в открытом русле",
+        description:
+          "Рассчитайте расход или нормальную глубину по формуле Маннинга для прямоугольного, трапецеидального или треугольного русла. Проверьте скорость, смоченный периметр и гидравлический радиус.",
+      },
+      sv: {
+        name: "Beräkning av flöde i öppna kanaler",
+        description:
+          "Beräkna flöde eller normaldjup i rektangulära, trapetsformade och triangulära kanaler med Mannings formel. Se hastighet, våt perimeter och hydraulisk radie.",
+      },
+      th: {
+        name: "เครื่องคำนวณการไหลในทางน้ำเปิด",
+        description:
+          "ใช้สมการแมนนิงคำนวณอัตราการไหลหรือความลึกปกติในทางน้ำหน้าตัดสี่เหลี่ยมคางหมู สี่เหลี่ยมผืนผ้า และสามเหลี่ยม พร้อมดูความเร็ว เส้นรอบเปียก และรัศมีชลศาสตร์",
+      },
+      tr: {
+        name: "Açık Kanal Akışı Hesaplayıcı",
+        description:
+          "Manning denklemiyle dikdörtgen, yamuk ve üçgen kanallarda debiyi veya normal derinliği hesaplayın. Hızı, ıslak çevreyi ve hidrolik yarıçapı kontrol edin.",
+      },
+      vi: {
+        name: "Máy tính dòng chảy kênh hở",
+        description:
+          "Dùng phương trình Manning để tính lưu lượng hoặc độ sâu dòng đều trong kênh hình chữ nhật, hình thang và hình tam giác. Xem vận tốc, chu vi ướt và bán kính thủy lực.",
+      },
+      "zh-CN": {
+        name: "明渠流量计算器",
+        description:
+          "使用曼宁公式计算矩形、梯形和三角形渠道的流量或正常水深，并查看流速、湿周和水力半径。",
+      },
+      "zh-TW": {
+        name: "明渠流量計算器",
+        description:
+          "使用曼寧公式計算矩形、梯形和三角形渠道的流量或正常水深，並查看流速、濕周和水力半徑。",
+      },
+    },
+  },
+  {
     slug: "openapi-diff",
     category: "developer",
     icon: "split",

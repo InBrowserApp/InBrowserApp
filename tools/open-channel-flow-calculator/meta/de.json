@@ -1,0 +1,4 @@
+{
+  "name": "Abflussrechner für offene Gerinne",
+  "description": "Berechne mit der Manning-Gleichung den Abfluss oder die Normalwassertiefe in rechteckigen, trapezförmigen und dreieckigen Gerinnen. Prüfe Geschwindigkeit, benetzten Umfang und hydraulischen Radius."
+}

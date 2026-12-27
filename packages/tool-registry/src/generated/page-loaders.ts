@@ -1275,6 +1275,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "online-to-do-list": () => import("@tool/online-to-do-list/page"),
   "online-whiteboard": () => import("@tool/online-whiteboard/page"),
   "op-amp-gain-calculator": () => import("@tool/op-amp-gain-calculator/page"),
+  "open-channel-flow-calculator": () =>
+    import("@tool/open-channel-flow-calculator/page"),
   "openapi-diff": () => import("@tool/openapi-diff/page"),
   "openapi-to-typescript-converter": () =>
     import("@tool/openapi-to-typescript-converter/page"),
