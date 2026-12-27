@@ -162,9 +162,10 @@ test("does not swallow adjacent records when macros contain parentheses", async 
   expect(csv).toContain("C,misc,C,,")
 })
 
-test("accepts the same macro names in declarations and values", async () => {
+test("accepts ampersands in macro declarations, values and custom fields", async () => {
   const { csv } = await read(
-    '@string{C++ = "C++ Journal"}\n@misc{k,journal=C++}'
+    '@string{A&A = "Astronomy and Astrophysics"}\n@misc{k,journal=A&A,custom&field={note}}'
   )
-  expect(csv).toContain("k,misc,C++")
+  expect(csv).toContain("journal,custom&field")
+  expect(csv).toContain("k,misc,A&A,note")
 })

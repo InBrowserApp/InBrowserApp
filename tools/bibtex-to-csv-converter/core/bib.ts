@@ -109,7 +109,7 @@ function parse(text: string) {
       if (text[i] !== close) requireToken(",")
       const row = [key, type]
       while (!take(close)) {
-        let name = token(/[\w.:+/?-]+/y).toLowerCase()
+        let name = token(/[\w.:+/?&-]+/y).toLowerCase()
         // Keep source fields distinct from both metadata columns.
         if (
           name === "citation_key" ||
