@@ -3798,6 +3798,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "list-randomizer",
   },
   {
+    category: "text",
+    name: "Tạo biểu thức chính quy từ danh sách",
+    slug: "list-to-regex",
+  },
+  {
     category: "3d-cad",
     name: "Tạo lithophane từ ảnh",
     slug: "lithophane-maker",

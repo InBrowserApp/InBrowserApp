@@ -1,0 +1,21 @@
+{
+  "input": "Lijst",
+  "paste": "Plak één waarde per regel",
+  "output": "Reguliere expressie",
+  "empty": "Voer een lijst in of laad het voorbeeld om een patroon te maken.",
+  "example": "Voorbeeld laden",
+  "clear": "Wissen",
+  "mode": "Overeenkomst",
+  "exact": "Volledige waarde",
+  "contains": "Bevat",
+  "starts": "Begint met",
+  "ends": "Eindigt op",
+  "trim": "Spaties rond elke waarde verwijderen",
+  "count": "Unieke waarden: {count}",
+  "length": "Patroonlengte: {length}",
+  "limit": "Gebruik een kortere lijst. De invoerlimiet is 100.000 UTF-16-code-eenheden.",
+  "copy": "Regex kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "rejected": "Plakken geannuleerd. De lijst is niet gewijzigd."
+}

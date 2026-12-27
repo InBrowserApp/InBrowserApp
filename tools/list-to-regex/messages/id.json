@@ -1,0 +1,21 @@
+{
+  "input": "Daftar",
+  "paste": "Tempel satu nilai per baris",
+  "output": "Ekspresi reguler",
+  "empty": "Masukkan daftar atau muat contoh untuk membuat pola.",
+  "example": "Muat contoh",
+  "clear": "Hapus",
+  "mode": "Pencocokan",
+  "exact": "Nilai utuh",
+  "contains": "Mengandung",
+  "starts": "Diawali dengan",
+  "ends": "Diakhiri dengan",
+  "trim": "Hapus spasi di sekitar setiap nilai",
+  "count": "Nilai unik: {count}",
+  "length": "Panjang pola: {length}",
+  "limit": "Gunakan daftar yang lebih pendek. Batas input adalah 100.000 unit kode UTF-16.",
+  "copy": "Salin regex",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin",
+  "rejected": "Penempelan dibatalkan. Daftar tidak berubah."
+}

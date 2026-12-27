@@ -3798,6 +3798,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "list-randomizer",
   },
   {
+    category: "text",
+    name: "Pembuat Regex dari Daftar",
+    slug: "list-to-regex",
+  },
+  {
     category: "3d-cad",
     name: "Pembuat Lithophane dari Foto",
     slug: "lithophane-maker",

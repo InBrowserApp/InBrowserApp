@@ -1,0 +1,21 @@
+{
+  "input": "Lista",
+  "paste": "Cole um valor por linha",
+  "output": "Expressão regular",
+  "empty": "Insira uma lista ou carregue o exemplo para gerar um padrão.",
+  "example": "Carregar exemplo",
+  "clear": "Limpar",
+  "mode": "Correspondência",
+  "exact": "Valor inteiro",
+  "contains": "Contém",
+  "starts": "Começa com",
+  "ends": "Termina com",
+  "trim": "Remover espaços ao redor de cada valor",
+  "count": "Valores únicos: {count}",
+  "length": "Comprimento do padrão: {length}",
+  "limit": "Use uma lista menor. O limite de entrada é de 100.000 unidades de código UTF-16.",
+  "copy": "Copiar regex",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar",
+  "rejected": "Colagem cancelada. A lista não foi alterada."
+}

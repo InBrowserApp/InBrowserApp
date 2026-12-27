@@ -1,0 +1,21 @@
+{
+  "input": "List",
+  "paste": "Paste one value per line",
+  "output": "Regular expression",
+  "empty": "Enter a list or load the example to generate a pattern.",
+  "example": "Load example",
+  "clear": "Clear",
+  "mode": "Match",
+  "exact": "Entire value",
+  "contains": "Contains",
+  "starts": "Starts with",
+  "ends": "Ends with",
+  "trim": "Trim spaces around each value",
+  "count": "Unique values: {count}",
+  "length": "Pattern length: {length}",
+  "limit": "Use a shorter list. The input limit is 100,000 UTF-16 code units.",
+  "copy": "Copy regex",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "rejected": "Paste canceled. The list is unchanged."
+}

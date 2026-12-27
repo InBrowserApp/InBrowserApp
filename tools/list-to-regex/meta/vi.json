@@ -1,0 +1,4 @@
+{
+  "name": "Tạo biểu thức chính quy từ danh sách",
+  "description": "Chuyển danh sách từ, URL hoặc ID thành một biểu thức chính quy. Thoát ký tự đặc biệt, xóa mục trùng và khớp toàn bộ giá trị, chuỗi con, tiền tố hoặc hậu tố."
+}

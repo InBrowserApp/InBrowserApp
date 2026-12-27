@@ -1,0 +1,21 @@
+{
+  "input": "Lista",
+  "paste": "Klistra in ett värde per rad",
+  "output": "Reguljärt uttryck",
+  "empty": "Ange en lista eller ladda exemplet för att skapa ett mönster.",
+  "example": "Ladda exempel",
+  "clear": "Rensa",
+  "mode": "Matchning",
+  "exact": "Hela värdet",
+  "contains": "Innehåller",
+  "starts": "Börjar med",
+  "ends": "Slutar med",
+  "trim": "Ta bort blanksteg runt varje värde",
+  "count": "Unika värden: {count}",
+  "length": "Mönsterlängd: {length}",
+  "limit": "Använd en kortare lista. Indata är begränsade till 100 000 UTF-16-kodenheter.",
+  "copy": "Kopiera regex",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades",
+  "rejected": "Inklistringen avbröts. Listan är oförändrad."
+}

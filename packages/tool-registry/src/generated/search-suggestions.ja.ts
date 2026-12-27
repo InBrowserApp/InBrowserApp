@@ -3798,6 +3798,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "list-randomizer",
   },
   {
+    category: "text",
+    name: "リストから正規表現を生成",
+    slug: "list-to-regex",
+  },
+  {
     category: "3d-cad",
     name: "リトフェイン作成",
     slug: "lithophane-maker",

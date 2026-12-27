@@ -69830,6 +69830,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "list-to-regex",
+    language: "ar",
+  },
+  {
+    slug: "list-to-regex",
+    language: "de",
+  },
+  {
+    slug: "list-to-regex",
+    language: "en",
+  },
+  {
+    slug: "list-to-regex",
+    language: "es",
+  },
+  {
+    slug: "list-to-regex",
+    language: "fr",
+  },
+  {
+    slug: "list-to-regex",
+    language: "he",
+  },
+  {
+    slug: "list-to-regex",
+    language: "hi",
+  },
+  {
+    slug: "list-to-regex",
+    language: "id",
+  },
+  {
+    slug: "list-to-regex",
+    language: "it",
+  },
+  {
+    slug: "list-to-regex",
+    language: "ja",
+  },
+  {
+    slug: "list-to-regex",
+    language: "ko",
+  },
+  {
+    slug: "list-to-regex",
+    language: "ms",
+  },
+  {
+    slug: "list-to-regex",
+    language: "nl",
+  },
+  {
+    slug: "list-to-regex",
+    language: "no",
+  },
+  {
+    slug: "list-to-regex",
+    language: "pl",
+  },
+  {
+    slug: "list-to-regex",
+    language: "pt",
+  },
+  {
+    slug: "list-to-regex",
+    language: "ru",
+  },
+  {
+    slug: "list-to-regex",
+    language: "sv",
+  },
+  {
+    slug: "list-to-regex",
+    language: "th",
+  },
+  {
+    slug: "list-to-regex",
+    language: "tr",
+  },
+  {
+    slug: "list-to-regex",
+    language: "vi",
+  },
+  {
+    slug: "list-to-regex",
+    language: "zh-CN",
+  },
+  {
+    slug: "list-to-regex",
+    language: "zh-TW",
+  },
+  {
     slug: "lithophane-maker",
     language: "ar",
   },

@@ -3798,6 +3798,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "list-randomizer",
   },
   {
+    category: "text",
+    name: "Lag et regulært uttrykk fra en liste",
+    slug: "list-to-regex",
+  },
+  {
     category: "3d-cad",
     name: "Lag en litofan fra et bilde",
     slug: "lithophane-maker",

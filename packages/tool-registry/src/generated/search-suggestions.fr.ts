@@ -3798,6 +3798,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "list-randomizer",
   },
   {
+    category: "text",
+    name: "Générateur de regex à partir d’une liste",
+    slug: "list-to-regex",
+  },
+  {
     category: "3d-cad",
     name: "Générateur de lithophanie",
     slug: "lithophane-maker",

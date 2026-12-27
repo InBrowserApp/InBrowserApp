@@ -1,0 +1,21 @@
+{
+  "input": "Danh sách",
+  "paste": "Dán mỗi giá trị trên một dòng",
+  "output": "Biểu thức chính quy",
+  "empty": "Nhập danh sách hoặc tải ví dụ để tạo mẫu.",
+  "example": "Tải ví dụ",
+  "clear": "Xóa",
+  "mode": "Kiểu khớp",
+  "exact": "Toàn bộ giá trị",
+  "contains": "Chứa",
+  "starts": "Bắt đầu bằng",
+  "ends": "Kết thúc bằng",
+  "trim": "Bỏ khoảng trắng quanh mỗi giá trị",
+  "count": "Giá trị duy nhất: {count}",
+  "length": "Độ dài mẫu: {length}",
+  "limit": "Hãy dùng danh sách ngắn hơn. Giới hạn đầu vào là 100.000 đơn vị mã UTF-16.",
+  "copy": "Sao chép regex",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại",
+  "rejected": "Đã hủy thao tác dán. Danh sách không thay đổi."
+}

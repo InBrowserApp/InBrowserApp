@@ -1,0 +1,4 @@
+{
+  "name": "Générateur de regex à partir d’une liste",
+  "description": "Créez une expression régulière à partir de mots, d’URL ou d’identifiants. Les doublons sont supprimés et les caractères spéciaux échappés."
+}

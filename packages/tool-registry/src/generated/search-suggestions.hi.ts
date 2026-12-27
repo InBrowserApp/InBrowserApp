@@ -3798,6 +3798,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "list-randomizer",
   },
   {
+    category: "text",
+    name: "सूची से रेगुलर एक्सप्रेशन जनरेटर",
+    slug: "list-to-regex",
+  },
+  {
     category: "3d-cad",
     name: "फ़ोटो से लिथोफ़ेन बनाने का टूल",
     slug: "lithophane-maker",

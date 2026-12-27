@@ -972,6 +972,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/list-combination-generator/page"),
   "list-comparer": () => import("@tool/list-comparer/page"),
   "list-randomizer": () => import("@tool/list-randomizer/page"),
+  "list-to-regex": () => import("@tool/list-to-regex/page"),
   "lithophane-maker": () => import("@tool/lithophane-maker/page"),
   "loading-meter-calculator": () =>
     import("@tool/loading-meter-calculator/page"),

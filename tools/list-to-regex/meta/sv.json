@@ -1,0 +1,4 @@
+{
+  "name": "Skapa ett reguljärt uttryck från en lista",
+  "description": "Skapa ett reguljärt uttryck från ord, webbadresser eller ID:n. Matcha hela värdet, en del av texten, början eller slutet."
+}

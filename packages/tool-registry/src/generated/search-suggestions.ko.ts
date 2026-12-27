@@ -3798,6 +3798,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "list-randomizer",
   },
   {
+    category: "text",
+    name: "목록을 정규 표현식으로 변환",
+    slug: "list-to-regex",
+  },
+  {
     category: "3d-cad",
     name: "리소페인 만들기",
     slug: "lithophane-maker",

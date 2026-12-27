@@ -1,0 +1,4 @@
+{
+  "name": "Regex maken van een lijst",
+  "description": "Zet woorden, URL’s of ID’s om in één reguliere expressie. Dubbele regels verdwijnen en speciale tekens worden automatisch geëscapet."
+}

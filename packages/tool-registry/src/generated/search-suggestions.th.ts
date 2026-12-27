@@ -3798,6 +3798,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "list-randomizer",
   },
   {
+    category: "text",
+    name: "สร้างนิพจน์ปรกติจากรายการ",
+    slug: "list-to-regex",
+  },
+  {
     category: "3d-cad",
     name: "สร้างลิโทเฟนจากรูปถ่าย",
     slug: "lithophane-maker",

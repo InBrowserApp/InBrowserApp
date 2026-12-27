@@ -1,0 +1,21 @@
+{
+  "input": "Liste",
+  "paste": "Collez une valeur par ligne",
+  "output": "Expression régulière",
+  "empty": "Saisissez une liste ou chargez l’exemple pour générer un motif.",
+  "example": "Charger l’exemple",
+  "clear": "Effacer",
+  "mode": "Correspondance",
+  "exact": "Valeur entière",
+  "contains": "Contient",
+  "starts": "Commence par",
+  "ends": "Se termine par",
+  "trim": "Supprimer les espaces autour de chaque valeur",
+  "count": "Valeurs uniques : {count}",
+  "length": "Longueur du motif : {length}",
+  "limit": "Utilisez une liste plus courte. La saisie est limitée à 100 000 unités de code UTF-16.",
+  "copy": "Copier la regex",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "rejected": "Collage annulé. La liste reste inchangée."
+}
