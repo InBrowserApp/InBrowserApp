@@ -38,7 +38,7 @@ export default function McNemarTestCalculator({
         [m.after, percent.format((a + c) / total)],
         [m.total, show(total)],
       ],
-      note: exact ? m.orientation : m.unchanged,
+      note: exact ? undefined : m.unchanged,
     }
   }
   return (

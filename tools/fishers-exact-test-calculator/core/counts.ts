@@ -10,11 +10,10 @@ export function parseCounts(cells: string[]) {
   const values = cells.map(count)
   const invalid = values.findIndex(Number.isNaN)
   if (invalid >= 0) return { error: "invalid", invalid } as const
-  if (values.some((n) => n !== null && n > 10000))
+  if (values.reduce<number>((sum, n) => sum + (n ?? 0), 0) > 10000)
     return { error: "limit" } as const
   const [a, b, c, d] = values
   if (a == null || b == null || c == null || d == null) return {}
-  if (a + b + c + d > 10000) return { error: "limit" } as const
   return { counts: [a, b, c, d] as const }
 }
 

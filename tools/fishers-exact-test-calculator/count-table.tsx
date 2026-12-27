@@ -1,4 +1,10 @@
-import { useCallback, useId, useRef, useState } from "react"
+import {
+  type ClipboardEvent,
+  useCallback,
+  useId,
+  useRef,
+  useState,
+} from "react"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
@@ -68,6 +74,14 @@ export function CountTable({
   function update(values: string[]) {
     setBadPaste(false)
     setCells(values)
+  }
+  function handlePaste(e: ClipboardEvent<HTMLInputElement>) {
+    const text = e.clipboardData.getData("text/plain")
+    if (!/[\n\r\t]/.test(text.replace(/(?:\r\n?|\n)$/, ""))) return
+    e.preventDefault()
+    const pasted = range(text)
+    if (pasted) update(pasted)
+    else setBadPaste(true)
   }
   const copy = stats.length
     ? [
@@ -155,17 +169,7 @@ export function CountTable({
                             cells.map((v, j) => (i === j ? e.target.value : v))
                           )
                         }
-                        onPaste={(e) => {
-                          const text = e.clipboardData.getData("text/plain")
-                          if (
-                            !/[\n\r\t]/.test(text.replace(/(?:\r\n?|\n)$/, ""))
-                          )
-                            return
-                          e.preventDefault()
-                          const pasted = range(text)
-                          if (pasted) update(pasted)
-                          else setBadPaste(true)
-                        }}
+                        onPaste={handlePaste}
                       />
                     </td>
                   )
@@ -202,6 +206,7 @@ export function CountTable({
               {stats.map(([label, value]) => (
                 <div
                   key={label}
+                  aria-atomic="true"
                   className="grid grid-cols-[1fr_auto] items-baseline gap-x-3 py-2 first:pt-0"
                 >
                   <dt className="text-sm">{label}</dt>
