@@ -15,6 +15,10 @@ test("uses the limiting side and rounds down at exact percent boundaries", () =>
   expect(sizes["ISO B5"]).toEqual([176, 250])
   expect(sizes["JIS B5"]).toEqual([182, 257])
 })
+test("preserves half-way millimeter values for display rounding", () => {
+  expect(fit(sizes.A4, sizes["ISO B4"]).scaled[0]).toBe(249.585)
+  expect(fit(sizes.A1, sizes.A8).scaled[0]).toBe(51.975)
+})
 test("every scale fits and another hundredth of a percent would overflow", () => {
   for (const a of Object.values(sizes)) {
     for (const b of Object.values(sizes)) {

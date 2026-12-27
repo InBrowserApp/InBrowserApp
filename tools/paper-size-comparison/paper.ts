@@ -39,9 +39,12 @@ export function fit(original: Dimensions, target: Dimensions) {
   // Divide integer tenths of a millimeter before rounding down to 0.01%.
   const limit = (side: number, available: number) =>
     Math.floor((Math.round(available * 10) * 10000) / Math.round(side * 10))
-  const factor =
-    Math.min(limit(original[0], target[0]), limit(original[1], target[1])) /
-    10000
-  const scaled: Dimensions = [original[0] * factor, original[1] * factor]
-  return { factor, scaled }
+  const scale = Math.min(
+    limit(original[0], target[0]),
+    limit(original[1], target[1])
+  )
+  // Multiply before dividing so ties such as 249.585 mm round correctly for display.
+  const resize = (side: number) => (Math.round(side * 10) * scale) / 100000
+  const scaled: Dimensions = [resize(original[0]), resize(original[1])]
+  return { factor: scale / 10000, scaled }
 }

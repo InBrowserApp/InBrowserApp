@@ -2,7 +2,7 @@
 
 A4 meet `210 × 297 mm`. US Letter meet `8,5 × 11 inch`, precies `215,9 × 279,4 mm`. Letter is 5,9 mm breder en 17,6 mm korter. Bij het afdrukken van A4 op Letter beperkt de hoogte de schaal tot 94,07%. Andersom begrenst de breedte die tot 97,26%.
 
-Kies de originele pagina en het doelpapier. Vergelijk de staande omtrekken op dezelfde schaal en bekijk de verkleinde pagina midden op het doelvel. De afbeelding toont relatieve afmetingen; de werkelijke grootte op het scherm hangt van het scherm af.
+Kies de originele pagina en het doelpapier. Vergelijk de staande omtrekken op dezelfde schaal en bekijk de geschaalde pagina midden op het doelvel. De afbeelding toont relatieve afmetingen; de werkelijke grootte op het scherm hangt van het scherm af.
 
 ## Het afdrukpercentage berekenen
 
