@@ -29902,6 +29902,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "cycling-tss-calculator",
+    language: "ar",
+  },
+  {
+    slug: "cycling-tss-calculator",
+    language: "de",
+  },
+  {
+    slug: "cycling-tss-calculator",
+    language: "en",
+  },
+  {
+    slug: "cycling-tss-calculator",
+    language: "es",
+  },
+  {
+    slug: "cycling-tss-calculator",
+    language: "fr",
+  },
+  {
+    slug: "cycling-tss-calculator",
+    language: "he",
+  },
+  {
+    slug: "cycling-tss-calculator",
+    language: "hi",
+  },
+  {
+    slug: "cycling-tss-calculator",
+    language: "id",
+  },
+  {
+    slug: "cycling-tss-calculator",
+    language: "it",
+  },
+  {
+    slug: "cycling-tss-calculator",
+    language: "ja",
+  },
+  {
+    slug: "cycling-tss-calculator",
+    language: "ko",
+  },
+  {
+    slug: "cycling-tss-calculator",
+    language: "ms",
+  },
+  {
+    slug: "cycling-tss-calculator",
+    language: "nl",
+  },
+  {
+    slug: "cycling-tss-calculator",
+    language: "no",
+  },
+  {
+    slug: "cycling-tss-calculator",
+    language: "pl",
+  },
+  {
+    slug: "cycling-tss-calculator",
+    language: "pt",
+  },
+  {
+    slug: "cycling-tss-calculator",
+    language: "ru",
+  },
+  {
+    slug: "cycling-tss-calculator",
+    language: "sv",
+  },
+  {
+    slug: "cycling-tss-calculator",
+    language: "th",
+  },
+  {
+    slug: "cycling-tss-calculator",
+    language: "tr",
+  },
+  {
+    slug: "cycling-tss-calculator",
+    language: "vi",
+  },
+  {
+    slug: "cycling-tss-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "cycling-tss-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "darts-scorer",
     language: "ar",
   },

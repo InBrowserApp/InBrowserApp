@@ -1,0 +1,4 @@
+{
+  "name": "TSS-kalkylator för cykling",
+  "description": "Beräkna Training Stress Score (TSS) och Intensity Factor (IF) utifrån normaliserad effekt, FTP och passets längd. Ange värden eller importera ett FIT-pass lokalt."
+}

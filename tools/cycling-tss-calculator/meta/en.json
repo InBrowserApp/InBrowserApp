@@ -1,0 +1,4 @@
+{
+  "name": "Cycling TSS Calculator",
+  "description": "Calculate cycling Training Stress Score (TSS) and Intensity Factor (IF) from normalized power, FTP and ride duration. Enter values or import a FIT ride locally."
+}

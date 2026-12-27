@@ -1,0 +1,4 @@
+{
+  "name": "Radsport-TSS-Rechner",
+  "description": "Berechnen Sie Training Stress Score (TSS) und Intensity Factor (IF) aus normalisierter Leistung, FTP und Fahrtdauer. Werte eingeben oder eine FIT-Fahrt lokal importieren."
+}

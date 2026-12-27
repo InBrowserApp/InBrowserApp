@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de TSS cycliste",
+  "description": "Calculez le Training Stress Score (TSS) et l’Intensity Factor (IF) à partir de la puissance normalisée, de la FTP et de la durée. Saisissez les valeurs ou importez une sortie FIT localement."
+}

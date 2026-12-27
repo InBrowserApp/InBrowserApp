@@ -1,0 +1,4 @@
+{
+  "name": "Bisiklet TSS Hesaplayıcı",
+  "description": "Normalize güç, FTP ve sürüş süresinden Antrenman Stres Puanı (TSS) ve Yoğunluk Faktörünü (IF) hesaplayın. Değerleri girin veya bir FIT sürüşünü yerel olarak içe aktarın."
+}

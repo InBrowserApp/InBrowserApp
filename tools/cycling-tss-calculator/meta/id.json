@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator TSS Bersepeda",
+  "description": "Hitung Training Stress Score (TSS) dan Intensity Factor (IF) dari daya ternormalisasi, FTP, dan durasi bersepeda. Masukkan nilai atau impor aktivitas FIT secara lokal."
+}
