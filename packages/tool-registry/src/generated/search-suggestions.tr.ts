@@ -5778,6 +5778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quilt-layout-designer",
   },
   {
+    category: "math",
+    name: "Kırkyama Ara Şerit Hesaplayıcı",
+    slug: "quilt-sashing-calculator",
+  },
+  {
     category: "image",
     name: "Alıntı Görseli Oluşturucu",
     slug: "quote-image-maker",

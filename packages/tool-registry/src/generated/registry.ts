@@ -155579,6 +155579,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedGroups: ["craft-pattern-design"],
   },
   {
+    slug: "quilt-sashing-calculator",
+    category: "math",
+    icon: "scissors",
+    tags: [
+      "quilt sashing calculator",
+      "cornerstones",
+      "patchwork",
+      "quilt blocks",
+      "fabric yardage",
+      "width of fabric",
+      "WOF",
+      "seam allowance",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الشرائط الفاصلة بين وحدات اللحاف",
+        description:
+          "احسب كمية القماش للشرائط الفاصلة ومربعات التقاطع في اللحاف المرقّع. عاين التوزيع والمقاس النهائي ونزّل قائمة القص شاملة بدلات الخياطة.",
+      },
+      de: {
+        name: "Zwischenstreifen für Quilts berechnen",
+        description:
+          "Berechne den Stoffbedarf für Zwischenstreifen und Eckquadrate im Quilt. Prüfe die Anordnung und die fertige Größe und lade die Zuschnittliste mit Nahtzugaben herunter.",
+      },
+      en: {
+        name: "Quilt Sashing Calculator",
+        description:
+          "Calculate fabric for quilt sashing and cornerstones. Preview the layout, check the finished quilt size and download a cutting list with seam allowances.",
+      },
+      es: {
+        name: "Calculadora de tiras de separación para quilts",
+        description:
+          "Calcula la tela para las tiras de separación y los cuadrados de unión. Revisa el diseño y el tamaño final del quilt y descarga la lista de cortes con márgenes de costura.",
+      },
+      fr: {
+        name: "Calculateur de bandes intermédiaires pour quilt",
+        description:
+          "Calculez le métrage des bandes intermédiaires et des carrés de jonction. Vérifiez le plan et les dimensions finies du quilt, puis téléchargez la liste de coupe, marges comprises.",
+      },
+      he: {
+        name: "מחשבון רצועות הפרדה לשמיכת טלאים",
+        description:
+          "חשבו כמה בד צריך לרצועות ההפרדה בין הבלוקים ולריבועים במפגשים. בדקו את הפריסה ואת מידות השמיכה המוכנה והורידו רשימת גזירה הכוללת קצבאות תפר.",
+      },
+      hi: {
+        name: "क्विल्ट सैशिंग कैलकुलेटर",
+        description:
+          "क्विल्ट के ब्लॉक के बीच की पट्टियों और उनके मिलान पर लगने वाले चौकोर टुकड़ों के लिए कपड़ा निकालें। लेआउट और तैयार माप देखें। सिलाई के मार्जिन समेत कटाई की सूची डाउनलोड करें।",
+      },
+      id: {
+        name: "Kalkulator Sashing Quilt",
+        description:
+          "Hitung kebutuhan kain untuk strip pemisah blok quilt dan kotak di persilangannya. Lihat tata letak, periksa ukuran jadi, lalu unduh daftar potong lengkap dengan kampuh.",
+      },
+      it: {
+        name: "Calcolatore delle strisce di separazione per quilt",
+        description:
+          "Calcola il tessuto per le strisce di separazione e i quadrati di raccordo. Controlla lo schema e le dimensioni finite del quilt e scarica la lista di taglio con i margini di cucitura.",
+      },
+      ja: {
+        name: "キルトのラティス用尺計算",
+        description:
+          "パッチワークのブロックをつなぐラティスと交点の正方形に必要な用尺を計算。配置と仕上がり寸法を確認し、縫い代込みの裁断表をダウンロードできます。",
+      },
+      ko: {
+        name: "퀼트 새싱 원단 계산기",
+        description:
+          "퀼트 블록 사이에 넣는 새싱과 교차점의 코너스톤에 필요한 원단을 계산하세요. 배치와 완성 크기를 확인하고 시접이 포함된 재단표를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Jalur Pemisah Kuilt",
+        description:
+          "Kira keperluan kain untuk jalur pemisah blok kuilt dan petak di persilangan. Lihat susun atur, semak saiz siap dan muat turun senarai potongan termasuk basi kelim.",
+      },
+      nl: {
+        name: "Tussenstroken voor een quilt berekenen",
+        description:
+          "Bereken hoeveel stof je nodig hebt voor tussenstroken en hoekblokjes. Bekijk de indeling en de afgewerkte maat van je quilt en download de snijlijst inclusief naadtoeslag.",
+      },
+      no: {
+        name: "Beregn mellomremser til quilt",
+        description:
+          "Beregn stoffbehovet til mellomremser og hjørneruter. Se hvordan quilten blir, sjekk ferdige mål og last ned en skjæreliste med sømmonn.",
+      },
+      pl: {
+        name: "Kalkulator pasków między blokami quiltu",
+        description:
+          "Oblicz ilość tkaniny na paski rozdzielające bloki patchworkowe i kwadraty na ich skrzyżowaniach. Sprawdź układ i gotowe wymiary quiltu. Pobierz listę krojenia z zapasami na szwy.",
+      },
+      pt: {
+        name: "Calculadora de faixas entre blocos de patchwork",
+        description:
+          "Calcule o tecido para as faixas entre blocos e os quadrados de união. Confira o desenho e o tamanho final do quilt e baixe a lista de cortes com margens de costura.",
+      },
+      ru: {
+        name: "Калькулятор разделительных полос для квилта",
+        description:
+          "Рассчитайте расход ткани на полосы между блоками квилта и квадраты на их пересечениях. Проверьте схему и готовый размер, скачайте список деталей с припусками на швы.",
+      },
+      sv: {
+        name: "Beräkna mellanremsor till en quilt",
+        description:
+          "Beräkna tygåtgången för mellanremsor och hörnrutor. Granska placeringen, kontrollera quiltens färdiga mått och ladda ner en skärlista med sömsmån.",
+      },
+      th: {
+        name: "เครื่องคำนวณผ้าคั่นบล็อกควิลต์",
+        description:
+          "คำนวณผ้าที่ใช้ทำแถบคั่นบล็อกและสี่เหลี่ยมจัตุรัสตรงจุดตัด ดูแบบและขนาดควิลต์สำเร็จ พร้อมดาวน์โหลดรายการตัดที่รวมเผื่อตะเข็บแล้ว",
+      },
+      tr: {
+        name: "Kırkyama Ara Şerit Hesaplayıcı",
+        description:
+          "Kırkyama blokları arasındaki şeritler ve kesişim kareleri için gereken kumaşı hesaplayın. Yerleşimi ve bitmiş ölçüleri kontrol edin, dikiş paylı kesim listesini indirin.",
+      },
+      vi: {
+        name: "Công cụ tính vải may dải ngăn khối chăn ghép",
+        description:
+          "Tính lượng vải may dải ngăn giữa các khối và ô vuông tại giao điểm. Xem bố cục, kiểm tra kích thước chăn thành phẩm và tải bảng cắt đã tính phần chừa may.",
+      },
+      "zh-CN": {
+        name: "拼布被间隔条用量计算器",
+        description:
+          "计算拼布被间隔条和交点小方块的用布量。预览拼块布局，核对成品尺寸，下载已含缝份的裁剪清单。",
+      },
+      "zh-TW": {
+        name: "拼布被間隔條用量計算器",
+        description:
+          "試算拼布被間隔條和交叉處小方塊的用布量。預覽布塊配置、確認完成尺寸，並下載含縫份的裁切清單。",
+      },
+    },
+    relatedTools: [
+      "quilt-layout-designer",
+      "quilt-border-calculator",
+      "quilt-backing-calculator",
+      "quilt-binding-calculator",
+    ],
+  },
+  {
     slug: "quote-image-maker",
     category: "image",
     secondaryCategories: ["text"],
@@ -369631,6 +369769,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["craft-pattern-design"],
+  },
+  "quilt-sashing-calculator": {
+    slug: "quilt-sashing-calculator",
+    category: "math",
+    icon: "scissors",
+    tags: [
+      "quilt sashing calculator",
+      "cornerstones",
+      "patchwork",
+      "quilt blocks",
+      "fabric yardage",
+      "width of fabric",
+      "WOF",
+      "seam allowance",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الشرائط الفاصلة بين وحدات اللحاف",
+        description:
+          "احسب كمية القماش للشرائط الفاصلة ومربعات التقاطع في اللحاف المرقّع. عاين التوزيع والمقاس النهائي ونزّل قائمة القص شاملة بدلات الخياطة.",
+      },
+      de: {
+        name: "Zwischenstreifen für Quilts berechnen",
+        description:
+          "Berechne den Stoffbedarf für Zwischenstreifen und Eckquadrate im Quilt. Prüfe die Anordnung und die fertige Größe und lade die Zuschnittliste mit Nahtzugaben herunter.",
+      },
+      en: {
+        name: "Quilt Sashing Calculator",
+        description:
+          "Calculate fabric for quilt sashing and cornerstones. Preview the layout, check the finished quilt size and download a cutting list with seam allowances.",
+      },
+      es: {
+        name: "Calculadora de tiras de separación para quilts",
+        description:
+          "Calcula la tela para las tiras de separación y los cuadrados de unión. Revisa el diseño y el tamaño final del quilt y descarga la lista de cortes con márgenes de costura.",
+      },
+      fr: {
+        name: "Calculateur de bandes intermédiaires pour quilt",
+        description:
+          "Calculez le métrage des bandes intermédiaires et des carrés de jonction. Vérifiez le plan et les dimensions finies du quilt, puis téléchargez la liste de coupe, marges comprises.",
+      },
+      he: {
+        name: "מחשבון רצועות הפרדה לשמיכת טלאים",
+        description:
+          "חשבו כמה בד צריך לרצועות ההפרדה בין הבלוקים ולריבועים במפגשים. בדקו את הפריסה ואת מידות השמיכה המוכנה והורידו רשימת גזירה הכוללת קצבאות תפר.",
+      },
+      hi: {
+        name: "क्विल्ट सैशिंग कैलकुलेटर",
+        description:
+          "क्विल्ट के ब्लॉक के बीच की पट्टियों और उनके मिलान पर लगने वाले चौकोर टुकड़ों के लिए कपड़ा निकालें। लेआउट और तैयार माप देखें। सिलाई के मार्जिन समेत कटाई की सूची डाउनलोड करें।",
+      },
+      id: {
+        name: "Kalkulator Sashing Quilt",
+        description:
+          "Hitung kebutuhan kain untuk strip pemisah blok quilt dan kotak di persilangannya. Lihat tata letak, periksa ukuran jadi, lalu unduh daftar potong lengkap dengan kampuh.",
+      },
+      it: {
+        name: "Calcolatore delle strisce di separazione per quilt",
+        description:
+          "Calcola il tessuto per le strisce di separazione e i quadrati di raccordo. Controlla lo schema e le dimensioni finite del quilt e scarica la lista di taglio con i margini di cucitura.",
+      },
+      ja: {
+        name: "キルトのラティス用尺計算",
+        description:
+          "パッチワークのブロックをつなぐラティスと交点の正方形に必要な用尺を計算。配置と仕上がり寸法を確認し、縫い代込みの裁断表をダウンロードできます。",
+      },
+      ko: {
+        name: "퀼트 새싱 원단 계산기",
+        description:
+          "퀼트 블록 사이에 넣는 새싱과 교차점의 코너스톤에 필요한 원단을 계산하세요. 배치와 완성 크기를 확인하고 시접이 포함된 재단표를 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Jalur Pemisah Kuilt",
+        description:
+          "Kira keperluan kain untuk jalur pemisah blok kuilt dan petak di persilangan. Lihat susun atur, semak saiz siap dan muat turun senarai potongan termasuk basi kelim.",
+      },
+      nl: {
+        name: "Tussenstroken voor een quilt berekenen",
+        description:
+          "Bereken hoeveel stof je nodig hebt voor tussenstroken en hoekblokjes. Bekijk de indeling en de afgewerkte maat van je quilt en download de snijlijst inclusief naadtoeslag.",
+      },
+      no: {
+        name: "Beregn mellomremser til quilt",
+        description:
+          "Beregn stoffbehovet til mellomremser og hjørneruter. Se hvordan quilten blir, sjekk ferdige mål og last ned en skjæreliste med sømmonn.",
+      },
+      pl: {
+        name: "Kalkulator pasków między blokami quiltu",
+        description:
+          "Oblicz ilość tkaniny na paski rozdzielające bloki patchworkowe i kwadraty na ich skrzyżowaniach. Sprawdź układ i gotowe wymiary quiltu. Pobierz listę krojenia z zapasami na szwy.",
+      },
+      pt: {
+        name: "Calculadora de faixas entre blocos de patchwork",
+        description:
+          "Calcule o tecido para as faixas entre blocos e os quadrados de união. Confira o desenho e o tamanho final do quilt e baixe a lista de cortes com margens de costura.",
+      },
+      ru: {
+        name: "Калькулятор разделительных полос для квилта",
+        description:
+          "Рассчитайте расход ткани на полосы между блоками квилта и квадраты на их пересечениях. Проверьте схему и готовый размер, скачайте список деталей с припусками на швы.",
+      },
+      sv: {
+        name: "Beräkna mellanremsor till en quilt",
+        description:
+          "Beräkna tygåtgången för mellanremsor och hörnrutor. Granska placeringen, kontrollera quiltens färdiga mått och ladda ner en skärlista med sömsmån.",
+      },
+      th: {
+        name: "เครื่องคำนวณผ้าคั่นบล็อกควิลต์",
+        description:
+          "คำนวณผ้าที่ใช้ทำแถบคั่นบล็อกและสี่เหลี่ยมจัตุรัสตรงจุดตัด ดูแบบและขนาดควิลต์สำเร็จ พร้อมดาวน์โหลดรายการตัดที่รวมเผื่อตะเข็บแล้ว",
+      },
+      tr: {
+        name: "Kırkyama Ara Şerit Hesaplayıcı",
+        description:
+          "Kırkyama blokları arasındaki şeritler ve kesişim kareleri için gereken kumaşı hesaplayın. Yerleşimi ve bitmiş ölçüleri kontrol edin, dikiş paylı kesim listesini indirin.",
+      },
+      vi: {
+        name: "Công cụ tính vải may dải ngăn khối chăn ghép",
+        description:
+          "Tính lượng vải may dải ngăn giữa các khối và ô vuông tại giao điểm. Xem bố cục, kiểm tra kích thước chăn thành phẩm và tải bảng cắt đã tính phần chừa may.",
+      },
+      "zh-CN": {
+        name: "拼布被间隔条用量计算器",
+        description:
+          "计算拼布被间隔条和交点小方块的用布量。预览拼块布局，核对成品尺寸，下载已含缝份的裁剪清单。",
+      },
+      "zh-TW": {
+        name: "拼布被間隔條用量計算器",
+        description:
+          "試算拼布被間隔條和交叉處小方塊的用布量。預覽布塊配置、確認完成尺寸，並下載含縫份的裁切清單。",
+      },
+    },
+    relatedTools: [
+      "quilt-layout-designer",
+      "quilt-border-calculator",
+      "quilt-backing-calculator",
+      "quilt-binding-calculator",
+    ],
   },
   "quote-image-maker": {
     slug: "quote-image-maker",

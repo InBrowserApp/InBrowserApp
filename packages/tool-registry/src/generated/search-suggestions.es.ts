@@ -5778,6 +5778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quilt-layout-designer",
   },
   {
+    category: "math",
+    name: "Calculadora de tiras de separación para quilts",
+    slug: "quilt-sashing-calculator",
+  },
+  {
     category: "image",
     name: "Creador de imágenes con frases",
     slug: "quote-image-maker",

@@ -5778,6 +5778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quilt-layout-designer",
   },
   {
+    category: "math",
+    name: "מחשבון רצועות הפרדה לשמיכת טלאים",
+    slug: "quilt-sashing-calculator",
+  },
+  {
     category: "image",
     name: "יצירת תמונת ציטוט",
     slug: "quote-image-maker",

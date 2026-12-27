@@ -5778,6 +5778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quilt-layout-designer",
   },
   {
+    category: "math",
+    name: "Kalkulator pasków między blokami quiltu",
+    slug: "quilt-sashing-calculator",
+  },
+  {
     category: "image",
     name: "Kreator obrazów z cytatami",
     slug: "quote-image-maker",

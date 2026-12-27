@@ -5778,6 +5778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quilt-layout-designer",
   },
   {
+    category: "math",
+    name: "Công cụ tính vải may dải ngăn khối chăn ghép",
+    slug: "quilt-sashing-calculator",
+  },
+  {
     category: "image",
     name: "Tạo ảnh trích dẫn",
     slug: "quote-image-maker",

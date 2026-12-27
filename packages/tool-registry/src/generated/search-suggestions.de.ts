@@ -5778,6 +5778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quilt-layout-designer",
   },
   {
+    category: "math",
+    name: "Zwischenstreifen für Quilts berechnen",
+    slug: "quilt-sashing-calculator",
+  },
+  {
     category: "image",
     name: "Zitatbild erstellen",
     slug: "quote-image-maker",
