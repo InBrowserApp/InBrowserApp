@@ -5128,6 +5128,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-flashcard-maker",
   },
   {
+    category: "math",
+    name: "Bandes de fractions à imprimer",
+    slug: "printable-fraction-strips",
+  },
+  {
     category: "time",
     name: "Calendrier mensuel à imprimer",
     slug: "printable-monthly-calendar",

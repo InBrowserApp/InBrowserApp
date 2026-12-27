@@ -1,0 +1,17 @@
+{
+  "denominators": "Penyebut",
+  "hint": "Jalur satu keseluruhan sentiasa disertakan.",
+  "common": "Pecahan lazim",
+  "all": "Pilih semua",
+  "labels": "Paparkan pecahan",
+  "color": "Gunakan warna",
+  "paper": "Saiz kertas",
+  "letter": "US Letter",
+  "download": "Muat turun PDF",
+  "failed": "PDF tidak dapat dihasilkan. Muat semula halaman dan cuba lagi.",
+  "preview": "Pratonton jalur",
+  "scale": "Cetak pada 100% untuk jalur sepanjang 18 cm.",
+  "empty": "Pilih sekurang-kurangnya satu penyebut.",
+  "row": "{n} bahagian sama besar",
+  "whole": "Satu keseluruhan"
+}

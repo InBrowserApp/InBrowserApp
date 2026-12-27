@@ -1,0 +1,17 @@
+{
+  "denominators": "Nenner",
+  "hint": "Ein Ganzes ist immer enthalten.",
+  "common": "Häufige Brüche",
+  "all": "Alle auswählen",
+  "labels": "Brüche anzeigen",
+  "color": "Farbe verwenden",
+  "paper": "Papierformat",
+  "letter": "US Letter",
+  "download": "PDF herunterladen",
+  "failed": "Das PDF konnte nicht erstellt werden. Lade die Seite neu und versuche es erneut.",
+  "preview": "Streifenvorschau",
+  "scale": "Für 18 cm lange Streifen bei 100 % drucken.",
+  "empty": "Wähle mindestens einen Nenner.",
+  "row": "{n} gleich große Teile",
+  "whole": "Ein Ganzes"
+}

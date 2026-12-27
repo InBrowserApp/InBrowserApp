@@ -1,0 +1,17 @@
+{
+  "denominators": "Penyebut",
+  "hint": "Batang satu utuh selalu disertakan.",
+  "common": "Pecahan umum",
+  "all": "Pilih semua",
+  "labels": "Tampilkan pecahan",
+  "color": "Gunakan warna",
+  "paper": "Ukuran kertas",
+  "letter": "US Letter",
+  "download": "Unduh PDF",
+  "failed": "PDF tidak dapat dibuat. Muat ulang halaman ini lalu coba lagi.",
+  "preview": "Pratinjau batang",
+  "scale": "Cetak pada 100% agar panjang batang 18 cm.",
+  "empty": "Pilih setidaknya satu penyebut.",
+  "row": "{n} bagian sama besar",
+  "whole": "Satu utuh"
+}

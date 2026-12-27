@@ -5128,6 +5128,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-flashcard-maker",
   },
   {
+    category: "math",
+    name: "Strisce di frazioni da stampare",
+    slug: "printable-fraction-strips",
+  },
+  {
     category: "time",
     name: "Calendario mensile da stampare",
     slug: "printable-monthly-calendar",

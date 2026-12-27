@@ -137634,6 +137634,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "printable-fraction-strips",
+    category: "math",
+    secondaryCategories: ["pdf"],
+    icon: "table-2",
+    tags: [
+      "printable fraction strips",
+      "fraction wall",
+      "fraction bars",
+      "fraction tiles",
+      "equivalent fractions",
+      "unit fractions",
+      "blank fraction strips",
+      "fraction chart",
+      "math manipulatives",
+    ],
+    locales: {
+      ar: {
+        name: "شرائط الكسور القابلة للطباعة",
+        description:
+          "أنشئ حائط كسور أو شرائط قابلة للقص من الأنصاف إلى أجزاء من اثني عشر. اختر شرائط بالألوان أو بالأبيض والأسود، مع الكسور أو بدونها، ثم نزّل ملف PDF بحجم A4 أو US Letter.",
+      },
+      de: {
+        name: "Bruchstreifen zum Ausdrucken",
+        description:
+          "Erstelle eine Bruchwand oder Bruchstreifen zum Ausschneiden, von Hälften bis Zwölfteln. Wähle beschriftete oder unbeschriftete Streifen in Farbe oder Schwarz-Weiß und lade ein PDF in A4 oder US Letter herunter.",
+      },
+      en: {
+        name: "Printable Fraction Strips",
+        description:
+          "Make a fraction wall or cut-out fraction bars from halves to twelfths. Choose labeled or blank strips in color or black and white, then download an A4 or US Letter PDF.",
+      },
+      es: {
+        name: "Tiras de fracciones para imprimir",
+        description:
+          "Crea un muro de fracciones o tiras recortables, desde medios hasta doceavos. Elige tiras con o sin fracciones, en color o blanco y negro, y descarga un PDF en A4 o US Letter.",
+      },
+      fr: {
+        name: "Bandes de fractions à imprimer",
+        description:
+          "Créez un mur de fractions ou des bandes à découper, des demis aux douzièmes. Choisissez des bandes avec ou sans fractions, en couleur ou en noir et blanc, puis téléchargez un PDF A4 ou US Letter.",
+      },
+      he: {
+        name: "רצועות שברים להדפסה",
+        description:
+          "יוצרים קיר שברים או רצועות לגזירה, מחצאים ועד חלקי שנים עשר. בוחרים רצועות עם שברים או ריקות, בצבע או בשחור־לבן, ומורידים PDF בגודל A4 או US Letter.",
+      },
+      hi: {
+        name: "प्रिंट करने योग्य भिन्न पट्टियाँ",
+        description:
+          "आधे से लेकर बारहवें हिस्से तक की भिन्न दीवार या काटने योग्य पट्टियाँ बनाएँ। भिन्न लिखी हुई या खाली, रंगीन या श्वेत-श्याम पट्टियाँ चुनें और A4 या US Letter PDF डाउनलोड करें।",
+      },
+      id: {
+        name: "Potongan Pecahan Siap Cetak",
+        description:
+          "Buat dinding pecahan atau potongan batang pecahan dari setengah hingga seperdua belas. Pilih batang berlabel atau kosong, berwarna atau hitam putih, lalu unduh PDF A4 atau US Letter.",
+      },
+      it: {
+        name: "Strisce di frazioni da stampare",
+        description:
+          "Crea un muro delle frazioni o strisce da ritagliare, dai mezzi ai dodicesimi. Scegli strisce con o senza frazioni, a colori o in bianco e nero, e scarica un PDF A4 o US Letter.",
+      },
+      ja: {
+        name: "印刷できる分数ストリップ",
+        description:
+          "2分の1から12分の1までの分数の壁や、切り取って使える分数ストリップを作成します。分数の表示、カラーか白黒かを選び、A4またはUS LetterのPDFをダウンロードできます。",
+      },
+      ko: {
+        name: "인쇄용 분수 막대",
+        description:
+          "2등분부터 12등분까지 분수 벽이나 오려 쓰는 분수 막대를 만드세요. 분수 표시 여부와 컬러 또는 흑백을 선택한 뒤 A4 또는 US Letter PDF를 다운로드하세요.",
+      },
+      ms: {
+        name: "Jalur Pecahan untuk Dicetak",
+        description:
+          "Hasilkan dinding pecahan atau jalur pecahan untuk dipotong, daripada separuh hingga satu per dua belas. Pilih jalur berlabel atau kosong, berwarna atau hitam putih, kemudian muat turun PDF A4 atau US Letter.",
+      },
+      nl: {
+        name: "Breukenstroken om af te drukken",
+        description:
+          "Maak een breukenmuur of stroken om uit te knippen, van helften tot twaalfden. Kies stroken met of zonder breuken, in kleur of zwart-wit, en download een pdf op A4 of US Letter.",
+      },
+      no: {
+        name: "Brøkstrimler til utskrift",
+        description:
+          "Lag en brøkvegg eller brøkstrimler til å klippe ut, fra halvdeler til tolvdeler. Velg strimler med eller uten brøker, i farger eller svart-hvitt, og last ned en PDF i A4 eller US Letter.",
+      },
+      pl: {
+        name: "Paski ułamkowe do wydruku",
+        description:
+          "Utwórz ścianę ułamków lub paski do wycięcia: od połówek do dwunastych części. Wybierz paski z podpisami lub bez, kolorowe albo czarno-białe, a następnie pobierz PDF w formacie A4 lub US Letter.",
+      },
+      pt: {
+        name: "Tiras de frações para imprimir",
+        description:
+          "Crie um mural de frações ou tiras para recortar, de metades a doze avos. Escolha tiras com ou sem frações, coloridas ou em preto e branco, e descarregue um PDF A4 ou US Letter.",
+      },
+      ru: {
+        name: "Дробные полоски для печати",
+        description:
+          "Создайте стену дробей или полоски для вырезания: от половин до двенадцатых долей. Выберите цветные или чёрно-белые полоски с подписями или без них и скачайте PDF формата A4 или US Letter.",
+      },
+      sv: {
+        name: "Bråkremsor att skriva ut",
+        description:
+          "Skapa en bråkvägg eller bråkremsor att klippa ut, från halvor till tolftedelar. Välj remsor med eller utan bråk, i färg eller svartvitt, och ladda ner en PDF i A4 eller US Letter.",
+      },
+      th: {
+        name: "แถบเศษส่วนสำหรับพิมพ์",
+        description:
+          "สร้างกำแพงเศษส่วนหรือแถบเศษส่วนสำหรับตัด ตั้งแต่หนึ่งส่วนสองถึงหนึ่งส่วนสิบสอง เลือกแถบที่มีตัวเลขหรือเว้นว่าง แบบสีหรือขาวดำ แล้วดาวน์โหลด PDF ขนาด A4 หรือ US Letter",
+      },
+      tr: {
+        name: "Yazdırılabilir Kesir Şeritleri",
+        description:
+          "Yarımlardan on ikide birliklere kadar kesir duvarı veya kesilebilir kesir şeritleri oluşturun. Etiketli ya da boş, renkli veya siyah beyaz şeritler seçip A4 ya da US Letter PDF indirin.",
+      },
+      vi: {
+        name: "Thanh phân số để in",
+        description:
+          "Tạo bảng phân số hoặc các thanh phân số để cắt từ phần hai đến phần mười hai. Chọn thanh có nhãn hoặc để trống, in màu hoặc đen trắng, rồi tải PDF khổ A4 hoặc US Letter.",
+      },
+      "zh-CN": {
+        name: "可打印分数条",
+        description:
+          "制作从二分之一到十二分之一的分数墙或可裁剪分数条。选择带标注或空白、彩色或黑白的分数条，然后下载 A4 或美式 Letter 纸张的 PDF。",
+      },
+      "zh-TW": {
+        name: "可列印分數條",
+        description:
+          "製作從二分之一到十二分之一的分數牆或可裁剪分數條。選擇有標示或空白、彩色或黑白的分數條，再下載 A4 或美式 Letter 紙張的 PDF。",
+      },
+    },
+    relatedTools: [
+      "fraction-calculator",
+      "number-line-generator",
+      "math-worksheet-generator",
+    ],
+  },
+  {
     slug: "printable-monthly-calendar",
     category: "time",
     secondaryCategories: ["pdf"],
@@ -331308,6 +331447,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "kana-flashcard-generator",
       "math-worksheet-generator",
       "word-search-maker",
+    ],
+  },
+  "printable-fraction-strips": {
+    slug: "printable-fraction-strips",
+    category: "math",
+    secondaryCategories: ["pdf"],
+    icon: "table-2",
+    tags: [
+      "printable fraction strips",
+      "fraction wall",
+      "fraction bars",
+      "fraction tiles",
+      "equivalent fractions",
+      "unit fractions",
+      "blank fraction strips",
+      "fraction chart",
+      "math manipulatives",
+    ],
+    locales: {
+      ar: {
+        name: "شرائط الكسور القابلة للطباعة",
+        description:
+          "أنشئ حائط كسور أو شرائط قابلة للقص من الأنصاف إلى أجزاء من اثني عشر. اختر شرائط بالألوان أو بالأبيض والأسود، مع الكسور أو بدونها، ثم نزّل ملف PDF بحجم A4 أو US Letter.",
+      },
+      de: {
+        name: "Bruchstreifen zum Ausdrucken",
+        description:
+          "Erstelle eine Bruchwand oder Bruchstreifen zum Ausschneiden, von Hälften bis Zwölfteln. Wähle beschriftete oder unbeschriftete Streifen in Farbe oder Schwarz-Weiß und lade ein PDF in A4 oder US Letter herunter.",
+      },
+      en: {
+        name: "Printable Fraction Strips",
+        description:
+          "Make a fraction wall or cut-out fraction bars from halves to twelfths. Choose labeled or blank strips in color or black and white, then download an A4 or US Letter PDF.",
+      },
+      es: {
+        name: "Tiras de fracciones para imprimir",
+        description:
+          "Crea un muro de fracciones o tiras recortables, desde medios hasta doceavos. Elige tiras con o sin fracciones, en color o blanco y negro, y descarga un PDF en A4 o US Letter.",
+      },
+      fr: {
+        name: "Bandes de fractions à imprimer",
+        description:
+          "Créez un mur de fractions ou des bandes à découper, des demis aux douzièmes. Choisissez des bandes avec ou sans fractions, en couleur ou en noir et blanc, puis téléchargez un PDF A4 ou US Letter.",
+      },
+      he: {
+        name: "רצועות שברים להדפסה",
+        description:
+          "יוצרים קיר שברים או רצועות לגזירה, מחצאים ועד חלקי שנים עשר. בוחרים רצועות עם שברים או ריקות, בצבע או בשחור־לבן, ומורידים PDF בגודל A4 או US Letter.",
+      },
+      hi: {
+        name: "प्रिंट करने योग्य भिन्न पट्टियाँ",
+        description:
+          "आधे से लेकर बारहवें हिस्से तक की भिन्न दीवार या काटने योग्य पट्टियाँ बनाएँ। भिन्न लिखी हुई या खाली, रंगीन या श्वेत-श्याम पट्टियाँ चुनें और A4 या US Letter PDF डाउनलोड करें।",
+      },
+      id: {
+        name: "Potongan Pecahan Siap Cetak",
+        description:
+          "Buat dinding pecahan atau potongan batang pecahan dari setengah hingga seperdua belas. Pilih batang berlabel atau kosong, berwarna atau hitam putih, lalu unduh PDF A4 atau US Letter.",
+      },
+      it: {
+        name: "Strisce di frazioni da stampare",
+        description:
+          "Crea un muro delle frazioni o strisce da ritagliare, dai mezzi ai dodicesimi. Scegli strisce con o senza frazioni, a colori o in bianco e nero, e scarica un PDF A4 o US Letter.",
+      },
+      ja: {
+        name: "印刷できる分数ストリップ",
+        description:
+          "2分の1から12分の1までの分数の壁や、切り取って使える分数ストリップを作成します。分数の表示、カラーか白黒かを選び、A4またはUS LetterのPDFをダウンロードできます。",
+      },
+      ko: {
+        name: "인쇄용 분수 막대",
+        description:
+          "2등분부터 12등분까지 분수 벽이나 오려 쓰는 분수 막대를 만드세요. 분수 표시 여부와 컬러 또는 흑백을 선택한 뒤 A4 또는 US Letter PDF를 다운로드하세요.",
+      },
+      ms: {
+        name: "Jalur Pecahan untuk Dicetak",
+        description:
+          "Hasilkan dinding pecahan atau jalur pecahan untuk dipotong, daripada separuh hingga satu per dua belas. Pilih jalur berlabel atau kosong, berwarna atau hitam putih, kemudian muat turun PDF A4 atau US Letter.",
+      },
+      nl: {
+        name: "Breukenstroken om af te drukken",
+        description:
+          "Maak een breukenmuur of stroken om uit te knippen, van helften tot twaalfden. Kies stroken met of zonder breuken, in kleur of zwart-wit, en download een pdf op A4 of US Letter.",
+      },
+      no: {
+        name: "Brøkstrimler til utskrift",
+        description:
+          "Lag en brøkvegg eller brøkstrimler til å klippe ut, fra halvdeler til tolvdeler. Velg strimler med eller uten brøker, i farger eller svart-hvitt, og last ned en PDF i A4 eller US Letter.",
+      },
+      pl: {
+        name: "Paski ułamkowe do wydruku",
+        description:
+          "Utwórz ścianę ułamków lub paski do wycięcia: od połówek do dwunastych części. Wybierz paski z podpisami lub bez, kolorowe albo czarno-białe, a następnie pobierz PDF w formacie A4 lub US Letter.",
+      },
+      pt: {
+        name: "Tiras de frações para imprimir",
+        description:
+          "Crie um mural de frações ou tiras para recortar, de metades a doze avos. Escolha tiras com ou sem frações, coloridas ou em preto e branco, e descarregue um PDF A4 ou US Letter.",
+      },
+      ru: {
+        name: "Дробные полоски для печати",
+        description:
+          "Создайте стену дробей или полоски для вырезания: от половин до двенадцатых долей. Выберите цветные или чёрно-белые полоски с подписями или без них и скачайте PDF формата A4 или US Letter.",
+      },
+      sv: {
+        name: "Bråkremsor att skriva ut",
+        description:
+          "Skapa en bråkvägg eller bråkremsor att klippa ut, från halvor till tolftedelar. Välj remsor med eller utan bråk, i färg eller svartvitt, och ladda ner en PDF i A4 eller US Letter.",
+      },
+      th: {
+        name: "แถบเศษส่วนสำหรับพิมพ์",
+        description:
+          "สร้างกำแพงเศษส่วนหรือแถบเศษส่วนสำหรับตัด ตั้งแต่หนึ่งส่วนสองถึงหนึ่งส่วนสิบสอง เลือกแถบที่มีตัวเลขหรือเว้นว่าง แบบสีหรือขาวดำ แล้วดาวน์โหลด PDF ขนาด A4 หรือ US Letter",
+      },
+      tr: {
+        name: "Yazdırılabilir Kesir Şeritleri",
+        description:
+          "Yarımlardan on ikide birliklere kadar kesir duvarı veya kesilebilir kesir şeritleri oluşturun. Etiketli ya da boş, renkli veya siyah beyaz şeritler seçip A4 ya da US Letter PDF indirin.",
+      },
+      vi: {
+        name: "Thanh phân số để in",
+        description:
+          "Tạo bảng phân số hoặc các thanh phân số để cắt từ phần hai đến phần mười hai. Chọn thanh có nhãn hoặc để trống, in màu hoặc đen trắng, rồi tải PDF khổ A4 hoặc US Letter.",
+      },
+      "zh-CN": {
+        name: "可打印分数条",
+        description:
+          "制作从二分之一到十二分之一的分数墙或可裁剪分数条。选择带标注或空白、彩色或黑白的分数条，然后下载 A4 或美式 Letter 纸张的 PDF。",
+      },
+      "zh-TW": {
+        name: "可列印分數條",
+        description:
+          "製作從二分之一到十二分之一的分數牆或可裁剪分數條。選擇有標示或空白、彩色或黑白的分數條，再下載 A4 或美式 Letter 紙張的 PDF。",
+      },
+    },
+    relatedTools: [
+      "fraction-calculator",
+      "number-line-generator",
+      "math-worksheet-generator",
     ],
   },
   "printable-monthly-calendar": {

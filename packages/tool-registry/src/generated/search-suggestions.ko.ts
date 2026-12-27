@@ -5128,6 +5128,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-flashcard-maker",
   },
   {
+    category: "math",
+    name: "인쇄용 분수 막대",
+    slug: "printable-fraction-strips",
+  },
+  {
     category: "time",
     name: "인쇄용 월간 달력",
     slug: "printable-monthly-calendar",

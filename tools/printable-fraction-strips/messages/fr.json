@@ -1,0 +1,17 @@
+{
+  "denominators": "Dénominateurs",
+  "hint": "Une bande entière est toujours incluse.",
+  "common": "Fractions courantes",
+  "all": "Tout sélectionner",
+  "labels": "Afficher les fractions",
+  "color": "Utiliser la couleur",
+  "paper": "Format du papier",
+  "letter": "US Letter",
+  "download": "Télécharger le PDF",
+  "failed": "Impossible de créer le PDF. Rechargez la page et réessayez.",
+  "preview": "Aperçu des bandes",
+  "scale": "Imprimez à 100 % pour obtenir des bandes de 18 cm.",
+  "empty": "Choisissez au moins un dénominateur.",
+  "row": "{n} parts égales",
+  "whole": "Un entier"
+}

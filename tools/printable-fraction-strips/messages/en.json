@@ -1,0 +1,17 @@
+{
+  "denominators": "Denominators",
+  "hint": "A whole strip is always included.",
+  "common": "Common fractions",
+  "all": "Select all",
+  "labels": "Show fractions",
+  "color": "Use color",
+  "paper": "Paper size",
+  "letter": "US Letter",
+  "download": "Download PDF",
+  "failed": "Couldn’t create the PDF. Reload the page and try again.",
+  "preview": "Strip preview",
+  "scale": "Print at 100% for strips 18 cm long.",
+  "empty": "Choose at least one denominator.",
+  "row": "{n} equal parts",
+  "whole": "One whole"
+}

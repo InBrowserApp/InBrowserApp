@@ -1,0 +1,17 @@
+{
+  "denominators": "Denominatori",
+  "hint": "È sempre inclusa una striscia intera.",
+  "common": "Frazioni comuni",
+  "all": "Seleziona tutto",
+  "labels": "Mostra le frazioni",
+  "color": "Usa i colori",
+  "paper": "Formato carta",
+  "letter": "US Letter",
+  "download": "Scarica PDF",
+  "failed": "Impossibile creare il PDF. Ricarica la pagina e riprova.",
+  "preview": "Anteprima delle strisce",
+  "scale": "Stampa al 100% per ottenere strisce lunghe 18 cm.",
+  "empty": "Scegli almeno un denominatore.",
+  "row": "{n} parti uguali",
+  "whole": "Un intero"
+}

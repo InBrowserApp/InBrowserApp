@@ -5128,6 +5128,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-flashcard-maker",
   },
   {
+    category: "math",
+    name: "Brøkstrimler til utskrift",
+    slug: "printable-fraction-strips",
+  },
+  {
     category: "time",
     name: "Månedskalender til utskrift",
     slug: "printable-monthly-calendar",

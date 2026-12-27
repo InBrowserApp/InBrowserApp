@@ -1,0 +1,17 @@
+{
+  "denominators": "Noemers",
+  "hint": "Een hele strook is altijd inbegrepen.",
+  "common": "Veelgebruikte breuken",
+  "all": "Alles selecteren",
+  "labels": "Breuken tonen",
+  "color": "Kleur gebruiken",
+  "paper": "Papierformaat",
+  "letter": "US Letter",
+  "download": "Pdf downloaden",
+  "failed": "De pdf kon niet worden gemaakt. Vernieuw de pagina en probeer het opnieuw.",
+  "preview": "Voorbeeld van de stroken",
+  "scale": "Druk af op 100% voor stroken van 18 cm lang.",
+  "empty": "Kies ten minste één noemer.",
+  "row": "{n} gelijke delen",
+  "whole": "Eén geheel"
+}

@@ -1,0 +1,17 @@
+{
+  "denominators": "Paydalar",
+  "hint": "Bir bütünü gösteren şerit her zaman eklenir.",
+  "common": "Yaygın kesirler",
+  "all": "Tümünü seç",
+  "labels": "Kesirleri göster",
+  "color": "Renk kullan",
+  "paper": "Kâğıt boyutu",
+  "letter": "US Letter",
+  "download": "PDF indir",
+  "failed": "PDF oluşturulamadı. Sayfayı yenileyip tekrar deneyin.",
+  "preview": "Şerit önizlemesi",
+  "scale": "18 cm uzunluğunda şeritler için %100 ölçekte yazdırın.",
+  "empty": "En az bir payda seçin.",
+  "row": "Eşit parça sayısı: {n}",
+  "whole": "Bir bütün"
+}

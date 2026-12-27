@@ -5128,6 +5128,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-flashcard-maker",
   },
   {
+    category: "math",
+    name: "Thanh phân số để in",
+    slug: "printable-fraction-strips",
+  },
+  {
     category: "time",
     name: "Lịch tháng có thể in",
     slug: "printable-monthly-calendar",

@@ -1,0 +1,17 @@
+{
+  "denominators": "Mianowniki",
+  "hint": "Pasek całości jest zawsze uwzględniony.",
+  "common": "Popularne ułamki",
+  "all": "Zaznacz wszystkie",
+  "labels": "Pokaż ułamki",
+  "color": "Użyj kolorów",
+  "paper": "Format papieru",
+  "letter": "US Letter",
+  "download": "Pobierz PDF",
+  "failed": "Nie udało się utworzyć pliku PDF. Odśwież stronę i spróbuj ponownie.",
+  "preview": "Podgląd pasków",
+  "scale": "Drukuj w skali 100%, aby paski miały długość 18 cm.",
+  "empty": "Wybierz co najmniej jeden mianownik.",
+  "row": "Liczba równych części: {n}",
+  "whole": "Jedna całość"
+}
