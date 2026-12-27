@@ -41,6 +41,23 @@ it("uses the triglyceride factor in both directions and respects local decimals"
   })
 })
 
+it("rounds once at a half step in the second decimal place for each factor", () => {
+  const cases = [
+    ["total", "249.9999", "6.46"],
+    ["total", "250", "6.47"],
+    ["total", "250.0001", "6.47"],
+    ["tg", "499.9999", "5.64"],
+    ["tg", "500", "5.65"],
+    ["tg", "500.0001", "5.65"],
+  ] as const
+  for (const [test, raw, expected] of cases) {
+    expect(convertValue(test, raw)).toEqual({
+      "mg/dL": raw,
+      "mmol/L": expected,
+    })
+  }
+})
+
 it("distinguishes blank, zero and nonzero results and rejects ambiguous input", () => {
   expect(convertValue("total", " ")).toBeUndefined()
   expect(convertValue("tg", "0")).toEqual({ "mg/dL": "0", "mmol/L": "0" })
