@@ -2628,6 +2628,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fuel-economy-calculator",
   },
   {
+    category: "science",
+    name: "Kalkulator for injektorstørrelse",
+    slug: "fuel-injector-size-calculator",
+  },
+  {
     category: "diagram",
     name: "Lag et traktdiagram",
     slug: "funnel-chart-maker",

@@ -2628,6 +2628,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fuel-economy-calculator",
   },
   {
+    category: "science",
+    name: "מחשבון גודל מזרקי דלק",
+    slug: "fuel-injector-size-calculator",
+  },
+  {
     category: "diagram",
     name: "יצירת תרשים משפך המרות",
     slug: "funnel-chart-maker",

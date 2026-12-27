@@ -2628,6 +2628,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fuel-economy-calculator",
   },
   {
+    category: "science",
+    name: "연료 인젝터 용량 계산기",
+    slug: "fuel-injector-size-calculator",
+  },
+  {
     category: "diagram",
     name: "퍼널 차트 만들기",
     slug: "funnel-chart-maker",

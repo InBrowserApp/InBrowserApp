@@ -532,6 +532,7 @@
     "@tool/friedman-test-calculator": "workspace:*",
     "@tool/fuel-cost-calculator": "workspace:*",
     "@tool/fuel-economy-calculator": "workspace:*",
+    "@tool/fuel-injector-size-calculator": "workspace:*",
     "@tool/funnel-chart-maker": "workspace:*",
     "@tool/fuse-bead-pattern-maker": "workspace:*",
     "@tool/gamepad-tester": "workspace:*",

@@ -2628,6 +2628,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fuel-economy-calculator",
   },
   {
+    category: "science",
+    name: "Калькулятор производительности форсунок",
+    slug: "fuel-injector-size-calculator",
+  },
+  {
     category: "diagram",
     name: "Создание воронки конверсии онлайн",
     slug: "funnel-chart-maker",

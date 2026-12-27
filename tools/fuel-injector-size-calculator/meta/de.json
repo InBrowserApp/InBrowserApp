@@ -1,0 +1,4 @@
+{
+  "name": "Einspritzdüsen-Größe berechnen",
+  "description": "Schätze den Durchfluss von Saugrohreinspritzdüsen in cc/min und lb/h aus Motorleistung, BSFC und Tastgrad. Gib eine Düsenleistung für die geschätzte Kurbelwellenleistung ein."
+}

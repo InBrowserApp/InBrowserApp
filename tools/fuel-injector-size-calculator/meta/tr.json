@@ -1,0 +1,4 @@
+{
+  "name": "Yakıt Enjektörü Debisi Hesaplayıcı",
+  "description": "Motor gücü, BSFC ve görev döngüsünden port enjektörü debisini cc/min ve lb/h olarak tahmin edin. Krank mili gücünü hp ve kW olarak tahmin etmek için enjektör değerini girin."
+}

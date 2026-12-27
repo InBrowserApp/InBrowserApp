@@ -48302,6 +48302,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "fuel-injector-size-calculator",
+    language: "ar",
+  },
+  {
+    slug: "fuel-injector-size-calculator",
+    language: "de",
+  },
+  {
+    slug: "fuel-injector-size-calculator",
+    language: "en",
+  },
+  {
+    slug: "fuel-injector-size-calculator",
+    language: "es",
+  },
+  {
+    slug: "fuel-injector-size-calculator",
+    language: "fr",
+  },
+  {
+    slug: "fuel-injector-size-calculator",
+    language: "he",
+  },
+  {
+    slug: "fuel-injector-size-calculator",
+    language: "hi",
+  },
+  {
+    slug: "fuel-injector-size-calculator",
+    language: "id",
+  },
+  {
+    slug: "fuel-injector-size-calculator",
+    language: "it",
+  },
+  {
+    slug: "fuel-injector-size-calculator",
+    language: "ja",
+  },
+  {
+    slug: "fuel-injector-size-calculator",
+    language: "ko",
+  },
+  {
+    slug: "fuel-injector-size-calculator",
+    language: "ms",
+  },
+  {
+    slug: "fuel-injector-size-calculator",
+    language: "nl",
+  },
+  {
+    slug: "fuel-injector-size-calculator",
+    language: "no",
+  },
+  {
+    slug: "fuel-injector-size-calculator",
+    language: "pl",
+  },
+  {
+    slug: "fuel-injector-size-calculator",
+    language: "pt",
+  },
+  {
+    slug: "fuel-injector-size-calculator",
+    language: "ru",
+  },
+  {
+    slug: "fuel-injector-size-calculator",
+    language: "sv",
+  },
+  {
+    slug: "fuel-injector-size-calculator",
+    language: "th",
+  },
+  {
+    slug: "fuel-injector-size-calculator",
+    language: "tr",
+  },
+  {
+    slug: "fuel-injector-size-calculator",
+    language: "vi",
+  },
+  {
+    slug: "fuel-injector-size-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "fuel-injector-size-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "funnel-chart-maker",
     language: "ar",
   },

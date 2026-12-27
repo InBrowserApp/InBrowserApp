@@ -2628,6 +2628,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fuel-economy-calculator",
   },
   {
+    category: "science",
+    name: "เครื่องคำนวณขนาดหัวฉีดน้ำมัน",
+    slug: "fuel-injector-size-calculator",
+  },
+  {
     category: "diagram",
     name: "เครื่องมือสร้างแผนภูมิกรวย",
     slug: "funnel-chart-maker",

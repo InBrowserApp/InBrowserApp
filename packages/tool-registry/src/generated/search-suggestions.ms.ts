@@ -2628,6 +2628,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fuel-economy-calculator",
   },
   {
+    category: "science",
+    name: "Kalkulator Saiz Injektor Bahan Api",
+    slug: "fuel-injector-size-calculator",
+  },
+  {
     category: "diagram",
     name: "Pembuat Carta Corong",
     slug: "funnel-chart-maker",
