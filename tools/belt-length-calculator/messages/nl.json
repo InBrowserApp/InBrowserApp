@@ -1,0 +1,21 @@
+{
+  "solve": "Berekenen",
+  "length": "Riemlengte",
+  "distance": "Hartafstand",
+  "unit": "Eenheid",
+  "a": "Steekdiameter A",
+  "b": "Steekdiameter B",
+  "hint": "Gebruik steekmaten voor een open riem zonder spanrol.",
+  "span": "Recht riemdeel",
+  "wrapA": "Omspannen hoek A",
+  "wrapB": "Omspannen hoek B",
+  "example": "Voorbeeld laden",
+  "clear": "Wissen",
+  "positive": "Voer een positief getal zonder scheidingsteken voor duizendtallen in.",
+  "overlap": "De hartafstand moet groter zijn dan de helft van de som van de diameters.",
+  "short": "Deze riem is te kort om de riemschijven uit elkaar te houden.",
+  "empty": "Voer beide diameters en de bekende maat in om het riemverloop te zien.",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

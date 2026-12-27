@@ -11226,6 +11226,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "belt-length-calculator",
+    language: "ar",
+  },
+  {
+    slug: "belt-length-calculator",
+    language: "de",
+  },
+  {
+    slug: "belt-length-calculator",
+    language: "en",
+  },
+  {
+    slug: "belt-length-calculator",
+    language: "es",
+  },
+  {
+    slug: "belt-length-calculator",
+    language: "fr",
+  },
+  {
+    slug: "belt-length-calculator",
+    language: "he",
+  },
+  {
+    slug: "belt-length-calculator",
+    language: "hi",
+  },
+  {
+    slug: "belt-length-calculator",
+    language: "id",
+  },
+  {
+    slug: "belt-length-calculator",
+    language: "it",
+  },
+  {
+    slug: "belt-length-calculator",
+    language: "ja",
+  },
+  {
+    slug: "belt-length-calculator",
+    language: "ko",
+  },
+  {
+    slug: "belt-length-calculator",
+    language: "ms",
+  },
+  {
+    slug: "belt-length-calculator",
+    language: "nl",
+  },
+  {
+    slug: "belt-length-calculator",
+    language: "no",
+  },
+  {
+    slug: "belt-length-calculator",
+    language: "pl",
+  },
+  {
+    slug: "belt-length-calculator",
+    language: "pt",
+  },
+  {
+    slug: "belt-length-calculator",
+    language: "ru",
+  },
+  {
+    slug: "belt-length-calculator",
+    language: "sv",
+  },
+  {
+    slug: "belt-length-calculator",
+    language: "th",
+  },
+  {
+    slug: "belt-length-calculator",
+    language: "tr",
+  },
+  {
+    slug: "belt-length-calculator",
+    language: "vi",
+  },
+  {
+    slug: "belt-length-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "belt-length-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "bend-allowance-calculator",
     language: "ar",
   },
@@ -12879,6 +12971,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "blank-guitar-diagrams",
+    language: "zh-TW",
+  },
+  {
+    slug: "blood-sugar-converter",
+    language: "ar",
+  },
+  {
+    slug: "blood-sugar-converter",
+    language: "de",
+  },
+  {
+    slug: "blood-sugar-converter",
+    language: "en",
+  },
+  {
+    slug: "blood-sugar-converter",
+    language: "es",
+  },
+  {
+    slug: "blood-sugar-converter",
+    language: "fr",
+  },
+  {
+    slug: "blood-sugar-converter",
+    language: "he",
+  },
+  {
+    slug: "blood-sugar-converter",
+    language: "hi",
+  },
+  {
+    slug: "blood-sugar-converter",
+    language: "id",
+  },
+  {
+    slug: "blood-sugar-converter",
+    language: "it",
+  },
+  {
+    slug: "blood-sugar-converter",
+    language: "ja",
+  },
+  {
+    slug: "blood-sugar-converter",
+    language: "ko",
+  },
+  {
+    slug: "blood-sugar-converter",
+    language: "ms",
+  },
+  {
+    slug: "blood-sugar-converter",
+    language: "nl",
+  },
+  {
+    slug: "blood-sugar-converter",
+    language: "no",
+  },
+  {
+    slug: "blood-sugar-converter",
+    language: "pl",
+  },
+  {
+    slug: "blood-sugar-converter",
+    language: "pt",
+  },
+  {
+    slug: "blood-sugar-converter",
+    language: "ru",
+  },
+  {
+    slug: "blood-sugar-converter",
+    language: "sv",
+  },
+  {
+    slug: "blood-sugar-converter",
+    language: "th",
+  },
+  {
+    slug: "blood-sugar-converter",
+    language: "tr",
+  },
+  {
+    slug: "blood-sugar-converter",
+    language: "vi",
+  },
+  {
+    slug: "blood-sugar-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "blood-sugar-converter",
     language: "zh-TW",
   },
   {
@@ -17203,6 +17387,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "cash-counter",
+    language: "zh-TW",
+  },
+  {
+    slug: "cash-on-cash-return-calculator",
+    language: "ar",
+  },
+  {
+    slug: "cash-on-cash-return-calculator",
+    language: "de",
+  },
+  {
+    slug: "cash-on-cash-return-calculator",
+    language: "en",
+  },
+  {
+    slug: "cash-on-cash-return-calculator",
+    language: "es",
+  },
+  {
+    slug: "cash-on-cash-return-calculator",
+    language: "fr",
+  },
+  {
+    slug: "cash-on-cash-return-calculator",
+    language: "he",
+  },
+  {
+    slug: "cash-on-cash-return-calculator",
+    language: "hi",
+  },
+  {
+    slug: "cash-on-cash-return-calculator",
+    language: "id",
+  },
+  {
+    slug: "cash-on-cash-return-calculator",
+    language: "it",
+  },
+  {
+    slug: "cash-on-cash-return-calculator",
+    language: "ja",
+  },
+  {
+    slug: "cash-on-cash-return-calculator",
+    language: "ko",
+  },
+  {
+    slug: "cash-on-cash-return-calculator",
+    language: "ms",
+  },
+  {
+    slug: "cash-on-cash-return-calculator",
+    language: "nl",
+  },
+  {
+    slug: "cash-on-cash-return-calculator",
+    language: "no",
+  },
+  {
+    slug: "cash-on-cash-return-calculator",
+    language: "pl",
+  },
+  {
+    slug: "cash-on-cash-return-calculator",
+    language: "pt",
+  },
+  {
+    slug: "cash-on-cash-return-calculator",
+    language: "ru",
+  },
+  {
+    slug: "cash-on-cash-return-calculator",
+    language: "sv",
+  },
+  {
+    slug: "cash-on-cash-return-calculator",
+    language: "th",
+  },
+  {
+    slug: "cash-on-cash-return-calculator",
+    language: "tr",
+  },
+  {
+    slug: "cash-on-cash-return-calculator",
+    language: "vi",
+  },
+  {
+    slug: "cash-on-cash-return-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "cash-on-cash-return-calculator",
     language: "zh-TW",
   },
   {
@@ -98810,6 +99086,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "remove-emojis",
+    language: "ar",
+  },
+  {
+    slug: "remove-emojis",
+    language: "de",
+  },
+  {
+    slug: "remove-emojis",
+    language: "en",
+  },
+  {
+    slug: "remove-emojis",
+    language: "es",
+  },
+  {
+    slug: "remove-emojis",
+    language: "fr",
+  },
+  {
+    slug: "remove-emojis",
+    language: "he",
+  },
+  {
+    slug: "remove-emojis",
+    language: "hi",
+  },
+  {
+    slug: "remove-emojis",
+    language: "id",
+  },
+  {
+    slug: "remove-emojis",
+    language: "it",
+  },
+  {
+    slug: "remove-emojis",
+    language: "ja",
+  },
+  {
+    slug: "remove-emojis",
+    language: "ko",
+  },
+  {
+    slug: "remove-emojis",
+    language: "ms",
+  },
+  {
+    slug: "remove-emojis",
+    language: "nl",
+  },
+  {
+    slug: "remove-emojis",
+    language: "no",
+  },
+  {
+    slug: "remove-emojis",
+    language: "pl",
+  },
+  {
+    slug: "remove-emojis",
+    language: "pt",
+  },
+  {
+    slug: "remove-emojis",
+    language: "ru",
+  },
+  {
+    slug: "remove-emojis",
+    language: "sv",
+  },
+  {
+    slug: "remove-emojis",
+    language: "th",
+  },
+  {
+    slug: "remove-emojis",
+    language: "tr",
+  },
+  {
+    slug: "remove-emojis",
+    language: "vi",
+  },
+  {
+    slug: "remove-emojis",
+    language: "zh-CN",
+  },
+  {
+    slug: "remove-emojis",
+    language: "zh-TW",
+  },
+  {
     slug: "remove-extra-spaces",
     language: "ar",
   },
@@ -127511,6 +127879,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "wind-chill-calculator",
+    language: "zh-TW",
+  },
+  {
+    slug: "wind-rose-generator",
+    language: "ar",
+  },
+  {
+    slug: "wind-rose-generator",
+    language: "de",
+  },
+  {
+    slug: "wind-rose-generator",
+    language: "en",
+  },
+  {
+    slug: "wind-rose-generator",
+    language: "es",
+  },
+  {
+    slug: "wind-rose-generator",
+    language: "fr",
+  },
+  {
+    slug: "wind-rose-generator",
+    language: "he",
+  },
+  {
+    slug: "wind-rose-generator",
+    language: "hi",
+  },
+  {
+    slug: "wind-rose-generator",
+    language: "id",
+  },
+  {
+    slug: "wind-rose-generator",
+    language: "it",
+  },
+  {
+    slug: "wind-rose-generator",
+    language: "ja",
+  },
+  {
+    slug: "wind-rose-generator",
+    language: "ko",
+  },
+  {
+    slug: "wind-rose-generator",
+    language: "ms",
+  },
+  {
+    slug: "wind-rose-generator",
+    language: "nl",
+  },
+  {
+    slug: "wind-rose-generator",
+    language: "no",
+  },
+  {
+    slug: "wind-rose-generator",
+    language: "pl",
+  },
+  {
+    slug: "wind-rose-generator",
+    language: "pt",
+  },
+  {
+    slug: "wind-rose-generator",
+    language: "ru",
+  },
+  {
+    slug: "wind-rose-generator",
+    language: "sv",
+  },
+  {
+    slug: "wind-rose-generator",
+    language: "th",
+  },
+  {
+    slug: "wind-rose-generator",
+    language: "tr",
+  },
+  {
+    slug: "wind-rose-generator",
+    language: "vi",
+  },
+  {
+    slug: "wind-rose-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "wind-rose-generator",
     language: "zh-TW",
   },
   {

@@ -1,0 +1,21 @@
+{
+  "solve": "Beregn",
+  "length": "Remlengde",
+  "distance": "Akselavstand",
+  "unit": "Enhet",
+  "a": "Delingsdiameter A",
+  "b": "Delingsdiameter B",
+  "hint": "Bruk delingsmål for en åpen rem uten strammerull.",
+  "span": "Rett remstrekk",
+  "wrapA": "Omslutningsvinkel A",
+  "wrapB": "Omslutningsvinkel B",
+  "example": "Last eksempel",
+  "clear": "Tøm",
+  "positive": "Skriv inn et positivt tall uten tusenskilletegn.",
+  "overlap": "Akselavstanden må være større enn halvparten av summen av diametrene.",
+  "short": "Remmen er for kort til å holde remskivene fra hverandre.",
+  "empty": "Skriv inn begge diametrene og det kjente målet for å se remmens bane.",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

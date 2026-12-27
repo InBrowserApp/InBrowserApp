@@ -613,6 +613,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bcrypt-hash-password-verifier",
   },
   {
+    category: "science",
+    name: "बेल्ट लंबाई कैलकुलेटर",
+    slug: "belt-length-calculator",
+  },
+  {
     category: "3d-cad",
     name: "बेंड अलाउंस कैलकुलेटर",
     slug: "bend-allowance-calculator",
@@ -701,6 +706,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "music",
     name: "गिटार के खाली कॉर्ड और फ़्रेटबोर्ड डायग्राम",
     slug: "blank-guitar-diagrams",
+  },
+  {
+    category: "science",
+    name: "ब्लड शुगर कन्वर्टर",
+    slug: "blood-sugar-converter",
   },
   {
     category: "developer",
@@ -936,6 +946,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "नकद गणना कैलकुलेटर",
     slug: "cash-counter",
+  },
+  {
+    category: "finance",
+    name: "नकद निवेश पर रिटर्न कैलकुलेटर",
+    slug: "cash-on-cash-return-calculator",
   },
   {
     category: "finance",
@@ -5374,6 +5389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "टेक्स्ट से इमोजी हटाएँ",
+    slug: "remove-emojis",
+  },
+  {
+    category: "text",
     name: "अतिरिक्त स्पेस हटाएँ",
     slug: "remove-extra-spaces",
   },
@@ -6931,6 +6951,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "विंड चिल कैलकुलेटर",
     slug: "wind-chill-calculator",
+  },
+  {
+    category: "diagram",
+    name: "विंड रोज़ चार्ट मेकर",
+    slug: "wind-rose-generator",
   },
   {
     category: "geo",

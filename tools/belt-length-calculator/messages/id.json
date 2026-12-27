@@ -1,0 +1,21 @@
+{
+  "solve": "Hitung",
+  "length": "Panjang sabuk",
+  "distance": "Jarak pusat",
+  "unit": "Satuan",
+  "a": "Diameter pitch A",
+  "b": "Diameter pitch B",
+  "hint": "Gunakan dimensi pitch untuk sabuk terbuka tanpa puli penegang.",
+  "span": "Bagian lurus",
+  "wrapA": "Sudut lilit A",
+  "wrapB": "Sudut lilit B",
+  "example": "Muat contoh",
+  "clear": "Hapus",
+  "positive": "Masukkan angka positif tanpa pemisah ribuan.",
+  "overlap": "Jarak pusat harus lebih besar dari setengah jumlah diameter.",
+  "short": "Sabuk ini terlalu pendek untuk memisahkan puli.",
+  "empty": "Masukkan kedua diameter dan dimensi yang diketahui untuk melihat jalur sabuk.",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

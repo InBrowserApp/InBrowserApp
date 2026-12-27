@@ -613,6 +613,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bcrypt-hash-password-verifier",
   },
   {
+    category: "science",
+    name: "Калькулятор длины ремня",
+    slug: "belt-length-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Калькулятор припуска на гибку",
     slug: "bend-allowance-calculator",
@@ -701,6 +706,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "music",
     name: "Пустые схемы аккордов и грифа гитары",
     slug: "blank-guitar-diagrams",
+  },
+  {
+    category: "science",
+    name: "Конвертер сахара в крови",
+    slug: "blood-sugar-converter",
   },
   {
     category: "developer",
@@ -936,6 +946,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "Калькулятор наличных",
     slug: "cash-counter",
+  },
+  {
+    category: "finance",
+    name: "Калькулятор доходности аренды на вложенные деньги",
+    slug: "cash-on-cash-return-calculator",
   },
   {
     category: "finance",
@@ -5374,6 +5389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Удалить эмодзи из текста",
+    slug: "remove-emojis",
+  },
+  {
+    category: "text",
     name: "Удаление лишних пробелов",
     slug: "remove-extra-spaces",
   },
@@ -6931,6 +6951,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Калькулятор ветро-холодового индекса",
     slug: "wind-chill-calculator",
+  },
+  {
+    category: "diagram",
+    name: "Построение розы ветров онлайн",
+    slug: "wind-rose-generator",
   },
   {
     category: "geo",

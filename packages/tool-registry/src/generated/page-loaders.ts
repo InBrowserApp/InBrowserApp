@@ -162,6 +162,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "bcrypt-hash-password": () => import("@tool/bcrypt-hash-password/page"),
   "bcrypt-hash-password-verifier": () =>
     import("@tool/bcrypt-hash-password-verifier/page"),
+  "belt-length-calculator": () => import("@tool/belt-length-calculator/page"),
   "bend-allowance-calculator": () =>
     import("@tool/bend-allowance-calculator/page"),
   "bibliography-converter": () => import("@tool/bibliography-converter/page"),
@@ -188,6 +189,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "blake3-hash-text-or-file": () =>
     import("@tool/blake3-hash-text-or-file/page"),
   "blank-guitar-diagrams": () => import("@tool/blank-guitar-diagrams/page"),
+  "blood-sugar-converter": () => import("@tool/blood-sugar-converter/page"),
   "bluetooth-le-explorer": () => import("@tool/bluetooth-le-explorer/page"),
   "blur-image": () => import("@tool/blur-image/page"),
   "bmi-calculator": () => import("@tool/bmi-calculator/page"),
@@ -248,6 +250,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "cash-conversion-cycle-calculator": () =>
     import("@tool/cash-conversion-cycle-calculator/page"),
   "cash-counter": () => import("@tool/cash-counter/page"),
+  "cash-on-cash-return-calculator": () =>
+    import("@tool/cash-on-cash-return-calculator/page"),
   "cash-runway-calculator": () => import("@tool/cash-runway-calculator/page"),
   "cb7-reader": () => import("@tool/cb7-reader/page"),
   "cb7-to-pdf-converter": () => import("@tool/cb7-to-pdf-converter/page"),
@@ -1368,6 +1372,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "remaining-filament-calculator": () =>
     import("@tool/remaining-filament-calculator/page"),
   "remove-accents": () => import("@tool/remove-accents/page"),
+  "remove-emojis": () => import("@tool/remove-emojis/page"),
   "remove-extra-spaces": () => import("@tool/remove-extra-spaces/page"),
   "remove-line-breaks": () => import("@tool/remove-line-breaks/page"),
   "remove-pdf-annotations": () => import("@tool/remove-pdf-annotations/page"),
@@ -1767,6 +1772,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "white-balance": () => import("@tool/white-balance/page"),
   "white-noise-generator": () => import("@tool/white-noise-generator/page"),
   "wind-chill-calculator": () => import("@tool/wind-chill-calculator/page"),
+  "wind-rose-generator": () => import("@tool/wind-rose-generator/page"),
   "wkt-geojson-converter": () => import("@tool/wkt-geojson-converter/page"),
   "word-cloud-generator": () => import("@tool/word-cloud-generator/page"),
   "word-comment-extractor": () => import("@tool/word-comment-extractor/page"),

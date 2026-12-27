@@ -613,6 +613,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bcrypt-hash-password-verifier",
   },
   {
+    category: "science",
+    name: "מחשבון אורך רצועה",
+    slug: "belt-length-calculator",
+  },
+  {
     category: "3d-cad",
     name: "מחשבון תוספת כיפוף",
     slug: "bend-allowance-calculator",
@@ -701,6 +706,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "music",
     name: "תרשימי אקורדים וצוואר גיטרה ריקים להדפסה",
     slug: "blank-guitar-diagrams",
+  },
+  {
+    category: "science",
+    name: "מחשבון להמרת סוכר בדם",
+    slug: "blood-sugar-converter",
   },
   {
     category: "developer",
@@ -936,6 +946,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "מחשבון ספירת מזומנים",
     slug: "cash-counter",
+  },
+  {
+    category: "finance",
+    name: "מחשבון תשואה על מזומן מושקע",
+    slug: "cash-on-cash-return-calculator",
   },
   {
     category: "finance",
@@ -5374,6 +5389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "הסרת אמוג׳י מטקסט",
+    slug: "remove-emojis",
+  },
+  {
+    category: "text",
     name: "הסרת רווחים מיותרים",
     slug: "remove-extra-spaces",
   },
@@ -6931,6 +6951,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "מחשבון עומס קור מרוח",
     slug: "wind-chill-calculator",
+  },
+  {
+    category: "diagram",
+    name: "יצירת שושנת רוחות",
+    slug: "wind-rose-generator",
   },
   {
     category: "geo",

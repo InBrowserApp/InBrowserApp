@@ -613,6 +613,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bcrypt-hash-password-verifier",
   },
   {
+    category: "science",
+    name: "Kayış Uzunluğu Hesaplayıcı",
+    slug: "belt-length-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Büküm Payı Hesaplayıcı",
     slug: "bend-allowance-calculator",
@@ -701,6 +706,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "music",
     name: "Boş gitar akor ve klavye şemaları",
     slug: "blank-guitar-diagrams",
+  },
+  {
+    category: "science",
+    name: "Kan Şekeri Çevirici",
+    slug: "blood-sugar-converter",
   },
   {
     category: "developer",
@@ -936,6 +946,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "Nakit Sayma Hesaplayıcı",
     slug: "cash-counter",
+  },
+  {
+    category: "finance",
+    name: "Nakit Yatırım Getirisi Hesaplayıcı",
+    slug: "cash-on-cash-return-calculator",
   },
   {
     category: "finance",
@@ -5374,6 +5389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Metinden Emoji Kaldır",
+    slug: "remove-emojis",
+  },
+  {
+    category: "text",
     name: "Fazla Boşlukları Silme",
     slug: "remove-extra-spaces",
   },
@@ -6931,6 +6951,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Rüzgâr Soğuğu Hesaplayıcı",
     slug: "wind-chill-calculator",
+  },
+  {
+    category: "diagram",
+    name: "Rüzgâr gülü oluşturucu",
+    slug: "wind-rose-generator",
   },
   {
     category: "geo",

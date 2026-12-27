@@ -613,6 +613,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bcrypt-hash-password-verifier",
   },
   {
+    category: "science",
+    name: "حاسبة طول السير",
+    slug: "belt-length-calculator",
+  },
+  {
     category: "3d-cad",
     name: "حاسبة سماح الثني",
     slug: "bend-allowance-calculator",
@@ -701,6 +706,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "music",
     name: "مخططات فارغة لكوردات الغيتار ولوحة الأصابع",
     slug: "blank-guitar-diagrams",
+  },
+  {
+    category: "science",
+    name: "محول سكر الدم",
+    slug: "blood-sugar-converter",
   },
   {
     category: "developer",
@@ -936,6 +946,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "حاسبة عدّ النقود",
     slug: "cash-counter",
+  },
+  {
+    category: "finance",
+    name: "حاسبة العائد على النقد المستثمر",
+    slug: "cash-on-cash-return-calculator",
   },
   {
     category: "finance",
@@ -5374,6 +5389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "إزالة الإيموجي من النص",
+    slug: "remove-emojis",
+  },
+  {
+    category: "text",
     name: "إزالة المسافات الزائدة",
     slug: "remove-extra-spaces",
   },
@@ -6931,6 +6951,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "حاسبة برودة الرياح",
     slug: "wind-chill-calculator",
+  },
+  {
+    category: "diagram",
+    name: "إنشاء وردة الرياح",
+    slug: "wind-rose-generator",
   },
   {
     category: "geo",

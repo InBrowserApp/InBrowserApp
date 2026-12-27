@@ -613,6 +613,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bcrypt-hash-password-verifier",
   },
   {
+    category: "science",
+    name: "벨트 길이 계산기",
+    slug: "belt-length-calculator",
+  },
+  {
     category: "3d-cad",
     name: "굽힘 여유 계산기",
     slug: "bend-allowance-calculator",
@@ -701,6 +706,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "music",
     name: "빈 기타 코드표와 지판 그림",
     slug: "blank-guitar-diagrams",
+  },
+  {
+    category: "science",
+    name: "혈당 단위 변환기",
+    slug: "blood-sugar-converter",
   },
   {
     category: "developer",
@@ -936,6 +946,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "현금 계산기",
     slug: "cash-counter",
+  },
+  {
+    category: "finance",
+    name: "현금 투자 수익률 계산기",
+    slug: "cash-on-cash-return-calculator",
   },
   {
     category: "finance",
@@ -5374,6 +5389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "텍스트에서 이모지 제거",
+    slug: "remove-emojis",
+  },
+  {
+    category: "text",
     name: "불필요한 공백 제거",
     slug: "remove-extra-spaces",
   },
@@ -6931,6 +6951,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "바람 냉각 지수 계산기",
     slug: "wind-chill-calculator",
+  },
+  {
+    category: "diagram",
+    name: "바람장미 그리기",
+    slug: "wind-rose-generator",
   },
   {
     category: "geo",

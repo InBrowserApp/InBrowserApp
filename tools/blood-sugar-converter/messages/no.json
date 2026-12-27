@@ -1,0 +1,11 @@
+{
+  "hint": "Skriv inn blodsukkerverdien i et valgfritt felt.",
+  "example": "Prøv et eksempel",
+  "clear": "Tøm",
+  "error": "Skriv inn et tall fra {min} til {max} {unit}.",
+  "copy": "Kopier alle verdiene",
+  "copied": "Kopiert",
+  "copyFailed": "Kunne ikke kopiere",
+  "note": "Kun for glukose. Kontroller enheten på måleren eller laboratoriesvaret.",
+  "formatError": "Skriv bare inn tallet, for eksempel {example}."
+}

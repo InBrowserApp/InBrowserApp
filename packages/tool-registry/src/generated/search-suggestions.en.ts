@@ -613,6 +613,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bcrypt-hash-password-verifier",
   },
   {
+    category: "science",
+    name: "Belt Length Calculator",
+    slug: "belt-length-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Bend Allowance Calculator",
     slug: "bend-allowance-calculator",
@@ -701,6 +706,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "music",
     name: "Blank Guitar Chord & Fretboard Diagrams",
     slug: "blank-guitar-diagrams",
+  },
+  {
+    category: "science",
+    name: "Blood Sugar Converter",
+    slug: "blood-sugar-converter",
   },
   {
     category: "developer",
@@ -936,6 +946,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "Cash Counter",
     slug: "cash-counter",
+  },
+  {
+    category: "finance",
+    name: "Cash-on-Cash Return Calculator",
+    slug: "cash-on-cash-return-calculator",
   },
   {
     category: "finance",
@@ -5374,6 +5389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Remove Emojis from Text",
+    slug: "remove-emojis",
+  },
+  {
+    category: "text",
     name: "Remove Extra Spaces",
     slug: "remove-extra-spaces",
   },
@@ -6931,6 +6951,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Wind Chill Calculator",
     slug: "wind-chill-calculator",
+  },
+  {
+    category: "diagram",
+    name: "Wind Rose Generator",
+    slug: "wind-rose-generator",
   },
   {
     category: "geo",

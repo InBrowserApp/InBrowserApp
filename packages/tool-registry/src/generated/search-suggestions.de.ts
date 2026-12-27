@@ -613,6 +613,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bcrypt-hash-password-verifier",
   },
   {
+    category: "science",
+    name: "Riemenlängenrechner",
+    slug: "belt-length-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Biegezugabenrechner",
     slug: "bend-allowance-calculator",
@@ -701,6 +706,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "music",
     name: "Leere Akkord- und Griffbrettdiagramme für Gitarre",
     slug: "blank-guitar-diagrams",
+  },
+  {
+    category: "science",
+    name: "Blutzucker umrechnen",
+    slug: "blood-sugar-converter",
   },
   {
     category: "developer",
@@ -936,6 +946,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "Bargeldzähler",
     slug: "cash-counter",
+  },
+  {
+    category: "finance",
+    name: "Cash-on-Cash-Rendite berechnen",
+    slug: "cash-on-cash-return-calculator",
   },
   {
     category: "finance",
@@ -5374,6 +5389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Emojis aus Text entfernen",
+    slug: "remove-emojis",
+  },
+  {
+    category: "text",
     name: "Überflüssige Leerzeichen entfernen",
     slug: "remove-extra-spaces",
   },
@@ -6931,6 +6951,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Windchill-Rechner",
     slug: "wind-chill-calculator",
+  },
+  {
+    category: "diagram",
+    name: "Windrose erstellen",
+    slug: "wind-rose-generator",
   },
   {
     category: "geo",

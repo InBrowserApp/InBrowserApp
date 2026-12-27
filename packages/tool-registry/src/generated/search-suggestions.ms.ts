@@ -613,6 +613,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bcrypt-hash-password-verifier",
   },
   {
+    category: "science",
+    name: "Kalkulator Panjang Tali Sawat",
+    slug: "belt-length-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Kalkulator Elaun Bengkok",
     slug: "bend-allowance-calculator",
@@ -701,6 +706,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "music",
     name: "Rajah Kord dan Papan Fret Gitar Kosong",
     slug: "blank-guitar-diagrams",
+  },
+  {
+    category: "science",
+    name: "Penukar gula dalam darah",
+    slug: "blood-sugar-converter",
   },
   {
     category: "developer",
@@ -936,6 +946,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "Pengira Wang Tunai",
     slug: "cash-counter",
+  },
+  {
+    category: "finance",
+    name: "Kalkulator Pulangan Tunai atas Tunai",
+    slug: "cash-on-cash-return-calculator",
   },
   {
     category: "finance",
@@ -5374,6 +5389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Buang Emoji daripada Teks",
+    slug: "remove-emojis",
+  },
+  {
+    category: "text",
     name: "Buang Ruang Berlebihan",
     slug: "remove-extra-spaces",
   },
@@ -6931,6 +6951,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Kalkulator Kesejukan Angin",
     slug: "wind-chill-calculator",
+  },
+  {
+    category: "diagram",
+    name: "Pembuat Mawar Angin",
+    slug: "wind-rose-generator",
   },
   {
     category: "geo",

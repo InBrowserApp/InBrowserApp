@@ -613,6 +613,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bcrypt-hash-password-verifier",
   },
   {
+    category: "science",
+    name: "Riemlengtecalculator",
+    slug: "belt-length-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Buigtoeslagcalculator",
     slug: "bend-allowance-calculator",
@@ -701,6 +706,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "music",
     name: "Lege akkoord- en halsdiagrammen voor gitaar",
     slug: "blank-guitar-diagrams",
+  },
+  {
+    category: "science",
+    name: "Bloedsuiker omrekenen",
+    slug: "blood-sugar-converter",
   },
   {
     category: "developer",
@@ -936,6 +946,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "Geldteller",
     slug: "cash-counter",
+  },
+  {
+    category: "finance",
+    name: "Rendement op eigen inbreng berekenen",
+    slug: "cash-on-cash-return-calculator",
   },
   {
     category: "finance",
@@ -5374,6 +5389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Emoji’s uit tekst verwijderen",
+    slug: "remove-emojis",
+  },
+  {
+    category: "text",
     name: "Overbodige spaties verwijderen",
     slug: "remove-extra-spaces",
   },
@@ -6931,6 +6951,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Gevoelstemperatuur door wind berekenen",
     slug: "wind-chill-calculator",
+  },
+  {
+    category: "diagram",
+    name: "Windroos maken",
+    slug: "wind-rose-generator",
   },
   {
     category: "geo",

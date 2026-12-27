@@ -613,6 +613,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bcrypt-hash-password-verifier",
   },
   {
+    category: "science",
+    name: "ベルト長計算機",
+    slug: "belt-length-calculator",
+  },
+  {
     category: "3d-cad",
     name: "曲げ展開長さ計算機",
     slug: "bend-allowance-calculator",
@@ -701,6 +706,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "music",
     name: "ギター用の白紙コード表・指板図",
     slug: "blank-guitar-diagrams",
+  },
+  {
+    category: "science",
+    name: "血糖値換算",
+    slug: "blood-sugar-converter",
   },
   {
     category: "developer",
@@ -936,6 +946,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "現金計算機",
     slug: "cash-counter",
+  },
+  {
+    category: "finance",
+    name: "キャッシュ・オン・キャッシュ利回り計算機",
+    slug: "cash-on-cash-return-calculator",
   },
   {
     category: "finance",
@@ -5374,6 +5389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "テキストから絵文字を削除",
+    slug: "remove-emojis",
+  },
+  {
+    category: "text",
     name: "余分なスペースを削除",
     slug: "remove-extra-spaces",
   },
@@ -6931,6 +6951,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "風冷指数計算機",
     slug: "wind-chill-calculator",
+  },
+  {
+    category: "diagram",
+    name: "風配図作成ツール",
+    slug: "wind-rose-generator",
   },
   {
     category: "geo",

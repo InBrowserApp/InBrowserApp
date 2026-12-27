@@ -1,0 +1,4 @@
+{
+  "name": "Blood Sugar Converter",
+  "description": "Convert blood glucose readings between mg/dL, mmol/L and g/L. Enter a meter or lab result in any unit and copy all three values with their units."
+}

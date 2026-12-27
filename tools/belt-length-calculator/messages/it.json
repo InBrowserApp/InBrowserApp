@@ -1,0 +1,21 @@
+{
+  "solve": "Calcola",
+  "length": "Lunghezza cinghia",
+  "distance": "Interasse",
+  "unit": "Unità",
+  "a": "Diametro primitivo A",
+  "b": "Diametro primitivo B",
+  "hint": "Usa le dimensioni primitive per una cinghia aperta senza tenditore.",
+  "span": "Tratto rettilineo",
+  "wrapA": "Angolo di avvolgimento A",
+  "wrapB": "Angolo di avvolgimento B",
+  "example": "Carica esempio",
+  "clear": "Cancella",
+  "positive": "Inserisci un numero positivo senza separatori delle migliaia.",
+  "overlap": "L’interasse deve superare la metà della somma dei diametri.",
+  "short": "Questa cinghia è troppo corta per mantenere separate le pulegge.",
+  "empty": "Inserisci entrambi i diametri e la dimensione nota per vedere il percorso della cinghia.",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

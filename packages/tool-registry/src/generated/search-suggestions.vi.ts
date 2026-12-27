@@ -613,6 +613,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bcrypt-hash-password-verifier",
   },
   {
+    category: "science",
+    name: "Công cụ tính chiều dài dây đai",
+    slug: "belt-length-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Máy tính lượng dư uốn",
     slug: "bend-allowance-calculator",
@@ -701,6 +706,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "music",
     name: "Mẫu sơ đồ hợp âm và cần đàn guitar để trống",
     slug: "blank-guitar-diagrams",
+  },
+  {
+    category: "science",
+    name: "Chuyển đổi đơn vị đường huyết",
+    slug: "blood-sugar-converter",
   },
   {
     category: "developer",
@@ -936,6 +946,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "Công cụ đếm tiền mặt",
     slug: "cash-counter",
+  },
+  {
+    category: "finance",
+    name: "Công cụ tính tỷ suất sinh lời trên vốn tiền mặt",
+    slug: "cash-on-cash-return-calculator",
   },
   {
     category: "finance",
@@ -5374,6 +5389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Xóa emoji khỏi văn bản",
+    slug: "remove-emojis",
+  },
+  {
+    category: "text",
     name: "Xóa khoảng trắng thừa",
     slug: "remove-extra-spaces",
   },
@@ -6931,6 +6951,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Công cụ tính độ lạnh do gió",
     slug: "wind-chill-calculator",
+  },
+  {
+    category: "diagram",
+    name: "Vẽ biểu đồ hoa gió",
+    slug: "wind-rose-generator",
   },
   {
     category: "geo",

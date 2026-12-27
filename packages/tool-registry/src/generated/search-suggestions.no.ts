@@ -613,6 +613,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bcrypt-hash-password-verifier",
   },
   {
+    category: "science",
+    name: "Remlengdekalkulator",
+    slug: "belt-length-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Kalkulator for bøyetillegg",
     slug: "bend-allowance-calculator",
@@ -701,6 +706,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "music",
     name: "Tomme grepdiagrammer og gripebrett for gitar",
     slug: "blank-guitar-diagrams",
+  },
+  {
+    category: "science",
+    name: "Blodsukkeromregner",
+    slug: "blood-sugar-converter",
   },
   {
     category: "developer",
@@ -936,6 +946,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "Kontantteller",
     slug: "cash-counter",
+  },
+  {
+    category: "finance",
+    name: "Cash-on-cash-avkastning ved utleie",
+    slug: "cash-on-cash-return-calculator",
   },
   {
     category: "finance",
@@ -5374,6 +5389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Fjern emojier fra tekst",
+    slug: "remove-emojis",
+  },
+  {
+    category: "text",
     name: "Fjern ekstra mellomrom",
     slug: "remove-extra-spaces",
   },
@@ -6931,6 +6951,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Beregn vindavkjøling",
     slug: "wind-chill-calculator",
+  },
+  {
+    category: "diagram",
+    name: "Lag en vindrose",
+    slug: "wind-rose-generator",
   },
   {
     category: "geo",

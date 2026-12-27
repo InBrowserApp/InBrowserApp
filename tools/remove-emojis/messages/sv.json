@@ -1,0 +1,15 @@
+{
+  "source": "Originaltext",
+  "paste": "Klistra in ett meddelande, en bildtext eller en lista…",
+  "example": "Ladda exempel",
+  "sample": "Kaffe☕️paus 👩🏽‍💻\nResa🇯🇵2026 ✈️\n© Studio #42",
+  "clear": "Rensa",
+  "space": "Infoga ett mellanslag mellan ord som skiljs åt av emojier",
+  "result": "Text utan emojier",
+  "empty": "Den rensade texten visas här",
+  "unchanged": "Inga emojier hittades.",
+  "removed": "Texten innehöll bara emojier eller blanksteg.",
+  "copy": "Kopiera text",
+  "copied": "Kopierad",
+  "failed": "Kopieringen misslyckades"
+}

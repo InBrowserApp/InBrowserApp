@@ -1,0 +1,4 @@
+{
+  "name": "Windroos maken",
+  "description": "Maak een windroos met metingen van windrichting en windsnelheid. Verdeel de metingen over 8 of 16 sectoren, tel windstiltes en exporteer de grafiek of de frequentietabel als CSV."
+}

@@ -1,0 +1,21 @@
+{
+  "solve": "Beräkna",
+  "length": "Remlängd",
+  "distance": "Axelavstånd",
+  "unit": "Enhet",
+  "a": "Delningsdiameter A",
+  "b": "Delningsdiameter B",
+  "hint": "Använd delningsmått för en öppen rem utan spännrulle.",
+  "span": "Rak remsträcka",
+  "wrapA": "Omslutningsvinkel A",
+  "wrapB": "Omslutningsvinkel B",
+  "example": "Ladda exempel",
+  "clear": "Rensa",
+  "positive": "Ange ett positivt tal utan tusentalsavgränsare.",
+  "overlap": "Axelavståndet måste vara större än halva summan av diametrarna.",
+  "short": "Remmen är för kort för att hålla remskivorna åtskilda.",
+  "empty": "Ange båda diametrarna och det kända måttet för att se remmens bana.",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

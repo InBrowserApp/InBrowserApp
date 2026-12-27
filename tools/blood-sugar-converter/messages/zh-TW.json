@@ -1,0 +1,11 @@
+{
+  "hint": "在任一欄位輸入血糖值。",
+  "example": "試用範例",
+  "clear": "清除",
+  "error": "請輸入 {min} 到 {max} {unit} 之間的數字。",
+  "copy": "複製所有數值",
+  "copied": "已複製",
+  "copyFailed": "無法複製",
+  "note": "僅適用於葡萄糖。請確認血糖機或檢驗報告上的單位。",
+  "formatError": "請只輸入數字，例如 {example}。"
+}

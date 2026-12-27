@@ -16487,6 +16487,142 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["bcrypt-hash-password", "password-strength-checker"],
   },
   {
+    slug: "belt-length-calculator",
+    category: "science",
+    icon: "cog",
+    tags: [
+      "belt length calculator",
+      "pulley center distance",
+      "timing belt",
+      "V-belt",
+      "pitch diameter",
+      "wrap angle",
+      "belt drive",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة طول السير",
+        description:
+          "احسب طول السير لبكرتين أو المسافة بين المحورين لسير قياسي. اعرض زوايا الالتفاف والأجزاء المستقيمة في رسم بمقياس.",
+      },
+      de: {
+        name: "Riemenlängenrechner",
+        description:
+          "Berechnen Sie die Riemenlänge für zwei Riemenscheiben oder den Achsabstand für einen Standardriemen. Eine maßstäbliche Zeichnung zeigt Umschlingungswinkel und freie Trumlängen.",
+      },
+      en: {
+        name: "Belt Length Calculator",
+        description:
+          "Find the belt length for two pulleys or calculate shaft spacing for a standard belt. See wrap angles and straight spans in a scaled diagram.",
+      },
+      es: {
+        name: "Calculadora de longitud de correa",
+        description:
+          "Calcula la longitud de la correa para dos poleas o la distancia entre ejes para una correa estándar. Consulta los ángulos de contacto y los tramos rectos en un diagrama a escala.",
+      },
+      fr: {
+        name: "Calculateur de longueur de courroie",
+        description:
+          "Calculez la longueur de courroie pour deux poulies ou l’entraxe pour une courroie standard. Visualisez les angles d’enroulement et les brins droits sur un schéma à l’échelle.",
+      },
+      he: {
+        name: "מחשבון אורך רצועה",
+        description:
+          "חשבו את אורך הרצועה לשתי גלגלות או את המרחק בין הצירים לרצועה תקנית. הציגו זוויות חביקה וקטעים ישרים בתרשים בקנה מידה.",
+      },
+      hi: {
+        name: "बेल्ट लंबाई कैलकुलेटर",
+        description:
+          "दो पुलियों के लिए बेल्ट की लंबाई या मानक बेल्ट के लिए शाफ्ट की दूरी निकालें। पैमाने वाले आरेख में संपर्क कोण और सीधे हिस्से देखें।",
+      },
+      id: {
+        name: "Kalkulator Panjang Sabuk",
+        description:
+          "Hitung panjang sabuk untuk dua puli atau jarak poros untuk sabuk standar. Lihat sudut lilit dan bagian lurus pada diagram berskala.",
+      },
+      it: {
+        name: "Calcolatore lunghezza cinghia",
+        description:
+          "Calcola la lunghezza della cinghia per due pulegge o l’interasse per una cinghia standard. Visualizza gli angoli di avvolgimento e i tratti rettilinei in un diagramma in scala.",
+      },
+      ja: {
+        name: "ベルト長計算機",
+        description:
+          "2つのプーリーからベルト長を求めるか、規格ベルトから軸間距離を計算します。縮尺図で巻き付け角と直線部分を確認できます。",
+      },
+      ko: {
+        name: "벨트 길이 계산기",
+        description:
+          "두 풀리의 벨트 길이 또는 규격 벨트에 맞는 축간 거리를 계산합니다. 축척 도면에서 감김각과 직선 구간을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Panjang Tali Sawat",
+        description:
+          "Kira panjang tali sawat untuk dua takal atau jarak aci bagi tali sawat standard. Lihat sudut lilitan dan bahagian lurus dalam rajah berskala.",
+      },
+      nl: {
+        name: "Riemlengtecalculator",
+        description:
+          "Bereken de riemlengte voor twee riemschijven of de hartafstand voor een standaardriem. Bekijk omspannen hoeken en rechte riemdelen in een tekening op schaal.",
+      },
+      no: {
+        name: "Remlengdekalkulator",
+        description:
+          "Beregn remlengden for to remskiver eller akselavstanden for en standardrem. Se omslutningsvinkler og rette remstrekk i en tegning i målestokk.",
+      },
+      pl: {
+        name: "Kalkulator długości pasa",
+        description:
+          "Oblicz długość pasa dla dwóch kół pasowych lub rozstaw wałów dla pasa standardowego. Zobacz kąty opasania i odcinki proste na rysunku w skali.",
+      },
+      pt: {
+        name: "Calculadora de comprimento de correia",
+        description:
+          "Calcule o comprimento da correia para duas polias ou a distância entre eixos para uma correia padrão. Veja os ângulos de contacto e os trechos retos num diagrama à escala.",
+      },
+      ru: {
+        name: "Калькулятор длины ремня",
+        description:
+          "Рассчитайте длину ремня для двух шкивов или расстояние между валами для стандартного ремня. Углы обхвата и прямые участки показаны на масштабной схеме.",
+      },
+      sv: {
+        name: "Remlängdsräknare",
+        description:
+          "Beräkna remlängden för två remskivor eller axelavståndet för en standardrem. Se omslutningsvinklar och raka remsträckor i ett skalenligt diagram.",
+      },
+      th: {
+        name: "เครื่องคำนวณความยาวสายพาน",
+        description:
+          "คำนวณความยาวสายพานสำหรับพูลเลย์สองตัว หรือหาระยะห่างเพลาสำหรับสายพานมาตรฐาน ดูมุมโอบและช่วงตรงในแผนภาพตามสัดส่วน",
+      },
+      tr: {
+        name: "Kayış Uzunluğu Hesaplayıcı",
+        description:
+          "İki kasnak için kayış uzunluğunu veya standart bir kayış için mil aralığını hesaplayın. Sarma açılarını ve düz kayış kollarını ölçekli çizimde görün.",
+      },
+      vi: {
+        name: "Công cụ tính chiều dài dây đai",
+        description:
+          "Tính chiều dài dây đai cho hai puli hoặc khoảng cách trục cho dây đai tiêu chuẩn. Xem góc ôm và đoạn thẳng trên sơ đồ theo tỷ lệ.",
+      },
+      "zh-CN": {
+        name: "皮带长度计算器",
+        description:
+          "根据两个带轮计算皮带长度，或根据标准皮带计算轴间距。在比例图中查看包角和直线段。",
+      },
+      "zh-TW": {
+        name: "皮帶長度計算器",
+        description:
+          "根據兩個皮帶輪計算皮帶長度，或根據標準皮帶計算軸間距。在比例圖中查看包角和直線段。",
+      },
+    },
+    relatedTools: [
+      "gear-ratio-calculator",
+      "unit-converter",
+      "ratio-calculator",
+    ],
+  },
+  {
     slug: "bend-allowance-calculator",
     category: "3d-cad",
     secondaryCategories: ["science"],
@@ -18875,6 +19011,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       "guitar-scale-finder",
       "staff-paper-generator",
       "guitar-tab-editor",
+    ],
+  },
+  {
+    slug: "blood-sugar-converter",
+    category: "science",
+    secondaryCategories: ["math"],
+    icon: "droplets",
+    tags: [
+      "blood sugar converter",
+      "blood glucose",
+      "mg/dL to mmol/L",
+      "mmol/L to mg/dL",
+      "glucose meter",
+      "g/L",
+      "glucose concentration",
+    ],
+    locales: {
+      ar: {
+        name: "محول سكر الدم",
+        description:
+          "حوّل قراءات سكر الدم بين mg/dL وmmol/L وg/L. أدخل نتيجة جهاز القياس أو المختبر بأي وحدة وانسخ القيم الثلاث مع وحداتها.",
+      },
+      de: {
+        name: "Blutzucker umrechnen",
+        description:
+          "Blutzuckerwerte zwischen mg/dL, mmol/L und g/L umrechnen. Geben Sie einen Mess- oder Laborwert in einer beliebigen Einheit ein und kopieren Sie alle drei Werte mit Einheiten.",
+      },
+      en: {
+        name: "Blood Sugar Converter",
+        description:
+          "Convert blood glucose readings between mg/dL, mmol/L and g/L. Enter a meter or lab result in any unit and copy all three values with their units.",
+      },
+      es: {
+        name: "Convertidor de glucosa en sangre",
+        description:
+          "Convierte valores de glucosa en sangre entre mg/dL, mmol/L y g/L. Introduce un resultado del medidor o del laboratorio en cualquier unidad y copia los tres valores con sus unidades.",
+      },
+      fr: {
+        name: "Convertisseur de glycémie",
+        description:
+          "Convertissez les valeurs de glycémie entre mg/dL, mmol/L et g/L. Saisissez un résultat de lecteur ou de laboratoire dans une unité et copiez les trois valeurs avec leurs unités.",
+      },
+      he: {
+        name: "מחשבון להמרת סוכר בדם",
+        description:
+          "המרת ערכי גלוקוז בדם בין mg/dL, mmol/L ו-g/L. הזינו תוצאה ממד סוכר או ממעבדה בכל יחידה והעתיקו את שלושת הערכים עם היחידות.",
+      },
+      hi: {
+        name: "ब्लड शुगर कन्वर्टर",
+        description:
+          "रक्त ग्लूकोज़ की रीडिंग को mg/dL, mmol/L और g/L के बीच बदलें। मीटर या लैब का परिणाम किसी भी इकाई में दर्ज करें और तीनों मान उनकी इकाइयों सहित कॉपी करें।",
+      },
+      id: {
+        name: "Konversi gula darah",
+        description:
+          "Konversi hasil glukosa darah antara mg/dL, mmol/L, dan g/L. Masukkan hasil dari alat ukur atau laboratorium dan salin ketiga nilai beserta satuannya.",
+      },
+      it: {
+        name: "Convertitore glicemia",
+        description:
+          "Converti i valori della glicemia tra mg/dL, mmol/L e g/L. Inserisci un risultato del glucometro o di laboratorio in una qualsiasi unità e copia tutti e tre i valori con le rispettive unità.",
+      },
+      ja: {
+        name: "血糖値換算",
+        description:
+          "血糖値を mg/dL、mmol/L、g/L の間で換算します。血糖測定器や検査結果の数値を入力し、3つの値を単位付きでコピーできます。",
+      },
+      ko: {
+        name: "혈당 단위 변환기",
+        description:
+          "혈당 수치를 mg/dL, mmol/L, g/L 사이에서 변환합니다. 혈당 측정기나 검사 결과의 수치를 입력하고 세 값을 단위와 함께 복사하세요.",
+      },
+      ms: {
+        name: "Penukar gula dalam darah",
+        description:
+          "Tukar bacaan glukosa darah antara mg/dL, mmol/L dan g/L. Masukkan keputusan meter atau makmal dan salin ketiga-tiga nilai bersama unitnya.",
+      },
+      nl: {
+        name: "Bloedsuiker omrekenen",
+        description:
+          "Reken bloedglucosewaarden om tussen mg/dL, mmol/L en g/L. Voer een meter- of laboratoriumuitslag in een willekeurige eenheid in en kopieer alle drie de waarden met hun eenheden.",
+      },
+      no: {
+        name: "Blodsukkeromregner",
+        description:
+          "Regn om blodsukkerverdier mellom mg/dL, mmol/L og g/L. Skriv inn et resultat fra måler eller laboratorium i en valgfri enhet og kopier alle tre verdiene med enheter.",
+      },
+      pl: {
+        name: "Przelicznik cukru we krwi",
+        description:
+          "Przeliczaj wyniki glukozy we krwi między mg/dL, mmol/L i g/L. Wpisz wynik z glukometru lub laboratorium w dowolnej jednostce i skopiuj wszystkie trzy wartości z jednostkami.",
+      },
+      pt: {
+        name: "Conversor de glicemia",
+        description:
+          "Converta valores de glicemia entre mg/dL, mmol/L e g/L. Introduza um resultado do medidor ou do laboratório em qualquer unidade e copie os três valores com as respetivas unidades.",
+      },
+      ru: {
+        name: "Конвертер сахара в крови",
+        description:
+          "Переводите показатели глюкозы крови между mg/dL, mmol/L и g/L. Введите результат глюкометра или лаборатории в любой единице и скопируйте все три значения с единицами.",
+      },
+      sv: {
+        name: "Omvandla blodsocker",
+        description:
+          "Omvandla blodsockervärden mellan mg/dL, mmol/L och g/L. Ange ett värde från en mätare eller ett provsvar i valfri enhet och kopiera alla tre värden med enheter.",
+      },
+      th: {
+        name: "แปลงหน่วยน้ำตาลในเลือด",
+        description:
+          "แปลงค่าน้ำตาลในเลือดระหว่าง mg/dL, mmol/L และ g/L ป้อนค่าจากเครื่องตรวจหรือผลแล็บ แล้วคัดลอกทั้งสามค่าพร้อมหน่วย",
+      },
+      tr: {
+        name: "Kan Şekeri Çevirici",
+        description:
+          "Kan şekeri ölçümlerini mg/dL, mmol/L ve g/L arasında dönüştürün. Ölçüm cihazı veya laboratuvar sonucunu herhangi bir birimde girin ve üç değeri birimleriyle birlikte kopyalayın.",
+      },
+      vi: {
+        name: "Chuyển đổi đơn vị đường huyết",
+        description:
+          "Chuyển đổi chỉ số đường huyết giữa mg/dL, mmol/L và g/L. Nhập kết quả từ máy đo hoặc xét nghiệm và sao chép cả ba giá trị kèm đơn vị.",
+      },
+      "zh-CN": {
+        name: "血糖单位换算",
+        description:
+          "在 mg/dL、mmol/L 和 g/L 之间换算血糖值。输入血糖仪或实验室报告中的数值，复制带单位的三个结果。",
+      },
+      "zh-TW": {
+        name: "血糖單位換算",
+        description:
+          "在 mg/dL、mmol/L 和 g/L 之間換算血糖值。輸入血糖機或檢驗報告中的數值，複製附有單位的三個結果。",
+      },
+    },
+    relatedTools: [
+      "hba1c-converter",
+      "unit-converter",
+      "solution-concentration-calculator",
     ],
   },
   {
@@ -25280,6 +25553,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       "monthly-budget-calculator",
       "bill-splitter",
       "invoice-receipt-generator",
+    ],
+  },
+  {
+    slug: "cash-on-cash-return-calculator",
+    category: "finance",
+    icon: "house",
+    tags: [
+      "cash on cash return",
+      "CoC return",
+      "rental property",
+      "cash flow",
+      "real estate investment",
+      "target rent",
+      "cash invested",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة العائد على النقد المستثمر",
+        description:
+          "احسب العائد السنوي لعقار مؤجر بعد الشغور والمصروفات وأقساط القرض، والإيجار الشهري اللازم للعائد المستهدف.",
+      },
+      de: {
+        name: "Cash-on-Cash-Rendite berechnen",
+        description:
+          "Berechne die jährliche Cash-on-Cash-Rendite einer vermieteten Immobilie nach Leerstand, Kosten und Kreditraten. Ermittle die Monatsmiete für deine Zielrendite.",
+      },
+      en: {
+        name: "Cash-on-Cash Return Calculator",
+        description:
+          "Calculate annual cash-on-cash return for a rental property after vacancy, expenses and loan payments. Find the monthly rent needed for your target return.",
+      },
+      es: {
+        name: "Calculadora de rentabilidad sobre efectivo",
+        description:
+          "Calcula la rentabilidad anual sobre efectivo de un inmueble en alquiler tras desocupación, gastos y cuotas del préstamo. Averigua el alquiler mensual necesario para tu objetivo.",
+      },
+      fr: {
+        name: "Rendement cash-on-cash en immobilier",
+        description:
+          "Calculez le rendement annuel des liquidités investies dans un bien locatif après vacance, charges et crédit. Trouvez le loyer mensuel nécessaire pour atteindre votre objectif.",
+      },
+      he: {
+        name: "מחשבון תשואה על מזומן מושקע",
+        description:
+          "חשבו תשואה שנתית על מזומן מושקע בנכס להשכרה לאחר תקופות ריקות, הוצאות ותשלומי הלוואה, ואת שכר הדירה הנדרש ליעד.",
+      },
+      hi: {
+        name: "नकद निवेश पर रिटर्न कैलकुलेटर",
+        description:
+          "खाली रहने, खर्च और ऋण भुगतान के बाद किराये की संपत्ति पर वार्षिक नकद रिटर्न और लक्ष्य के लिए आवश्यक मासिक किराया निकालें।",
+      },
+      id: {
+        name: "Kalkulator Imbal Hasil Tunai Properti",
+        description:
+          "Hitung imbal hasil tunai sebelum pajak setelah kekosongan, biaya dan cicilan, serta sewa bulanan untuk target Anda.",
+      },
+      it: {
+        name: "Calcolo del rendimento cash-on-cash",
+        description:
+          "Calcola il rendimento annuo cash-on-cash di un immobile in affitto dopo sfitto, spese e rate del prestito. Trova l’affitto mensile necessario per il tuo obiettivo.",
+      },
+      ja: {
+        name: "キャッシュ・オン・キャッシュ利回り計算機",
+        description:
+          "空室、経費、ローン返済後の税引前キャッシュフローから現金投資利回りを計算し、目標利回りに必要な家賃を求めます。",
+      },
+      ko: {
+        name: "현금 투자 수익률 계산기",
+        description:
+          "공실, 운영비와 대출 상환 후 임대 부동산의 세전 현금 수익률과 목표 수익률에 필요한 월 임대료를 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Pulangan Tunai atas Tunai",
+        description:
+          "Kira pulangan tunai sebelum cukai bagi hartanah sewa selepas kekosongan, perbelanjaan dan bayaran pinjaman, serta sewa untuk sasaran.",
+      },
+      nl: {
+        name: "Rendement op eigen inbreng berekenen",
+        description:
+          "Bereken het jaarlijkse cash-on-cashrendement van een verhuurde woning na leegstand, kosten en leningbetalingen. Vind de maandhuur die nodig is voor je doel.",
+      },
+      no: {
+        name: "Cash-on-cash-avkastning ved utleie",
+        description:
+          "Beregn årlig cash-on-cash-avkastning for en utleieeiendom etter ledighet, kostnader og lånebetalinger. Finn månedsleien som trengs for målet ditt.",
+      },
+      pl: {
+        name: "Kalkulator zwrotu z zainwestowanej gotówki",
+        description:
+          "Oblicz roczny zwrot gotówkowy z najmu po pustostanie, kosztach i ratach oraz czynsz potrzebny do osiągnięcia celu.",
+      },
+      pt: {
+        name: "Calculadora de retorno cash-on-cash",
+        description:
+          "Calcule o retorno anual cash-on-cash de um imóvel alugado após vacância, despesas e parcelas do empréstimo. Descubra o aluguel mensal necessário para sua meta.",
+      },
+      ru: {
+        name: "Калькулятор доходности аренды на вложенные деньги",
+        description:
+          "Рассчитайте годовую доходность вложенных средств от аренды после простоя, расходов и платежей по кредиту и аренду для целевой доходности.",
+      },
+      sv: {
+        name: "Cash-on-cash-avkastning vid uthyrning",
+        description:
+          "Beräkna årlig cash-on-cash-avkastning för en uthyrningsfastighet efter vakans, kostnader och lånebetalningar. Hitta månadshyran som krävs för ditt mål.",
+      },
+      th: {
+        name: "เครื่องคำนวณผลตอบแทนเงินสดจากค่าเช่า",
+        description:
+          "คำนวณผลตอบแทนเงินสดก่อนภาษีหลังหักห้องว่าง ค่าใช้จ่าย และค่างวด พร้อมหาค่าเช่าที่ต้องการสำหรับเป้าหมาย",
+      },
+      tr: {
+        name: "Nakit Yatırım Getirisi Hesaplayıcı",
+        description:
+          "Kiralık mülkün boşluk, gider ve kredi ödemeleri sonrası yıllık nakit yatırım getirisini ve hedef getiri için gereken kirayı hesaplayın.",
+      },
+      vi: {
+        name: "Công cụ tính tỷ suất sinh lời trên vốn tiền mặt",
+        description:
+          "Tính tỷ suất sinh lời tiền mặt trước thuế của bất động sản cho thuê sau tỷ lệ trống, chi phí và khoản vay; tìm tiền thuê để đạt mục tiêu.",
+      },
+      "zh-CN": {
+        name: "出租房现金回报率计算器",
+        description:
+          "扣除空置损失、运营费用和每月还贷额，计算出租房的税前年现金回报率（Cash-on-Cash Return）、月现金流和达到目标回报率所需的最低月租。",
+      },
+      "zh-TW": {
+        name: "出租房現金投資報酬率計算機",
+        description:
+          "計算出租物業扣除空置、營運費用及貸款後的稅前現金投資報酬率，並估算目標報酬所需月租。",
+      },
+    },
+    relatedTools: [
+      "rental-yield-calculator",
+      "dscr-calculator",
+      "mortgage-calculator",
+      "roi-calculator",
     ],
   },
   {
@@ -144192,6 +144602,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "remove-emojis",
+    category: "text",
+    icon: "eraser",
+    tags: [
+      "remove emojis",
+      "emoji remover",
+      "strip emoji",
+      "clean text",
+      "Unicode",
+      "emoji sequences",
+    ],
+    locales: {
+      ar: {
+        name: "إزالة الإيموجي من النص",
+        description:
+          "الصق النص لإزالة الإيموجي، بما في ذلك الأعلام والعائلات والأشخاص بمختلف ألوان البشرة. انسخ النتيجة مع الاحتفاظ بالرموز العادية وفواصل الأسطر.",
+      },
+      de: {
+        name: "Emojis aus Text entfernen",
+        description:
+          "Entferne Emojis wie Flaggen, Familien und Personen mit verschiedenen Hauttönen aus deinem Text. Kopiere das Ergebnis mit allen normalen Zeichen und Zeilenumbrüchen.",
+      },
+      en: {
+        name: "Remove Emojis from Text",
+        description:
+          "Paste text to remove emojis, including flags, families and people with different skin tones. Copy the result with ordinary symbols and line breaks intact.",
+      },
+      es: {
+        name: "Eliminar emojis del texto",
+        description:
+          "Pega el texto para eliminar emojis de banderas, familias y personas con distintos tonos de piel. Copia el resultado sin perder los símbolos comunes ni los saltos de línea.",
+      },
+      fr: {
+        name: "Supprimer les émojis d’un texte",
+        description:
+          "Supprimez les émojis de votre texte, y compris les drapeaux, les familles et les personnages de différentes couleurs de peau. Les symboles usuels et les retours à la ligne sont préservés.",
+      },
+      he: {
+        name: "הסרת אמוג׳י מטקסט",
+        description:
+          "הדביקו טקסט להסרת אמוג׳י כמו דגלים, משפחות ואנשים בגוני עור שונים. העתיקו את התוצאה תוך שמירה על סמלים רגילים ומעברי שורה.",
+      },
+      hi: {
+        name: "टेक्स्ट से इमोजी हटाएँ",
+        description:
+          "टेक्स्ट पेस्ट करके झंडों, परिवारों और अलग-अलग त्वचा के रंग वाले लोगों के इमोजी हटाएँ। सामान्य चिह्न और लाइन ब्रेक जस के तस रखते हुए नतीजा कॉपी करें।",
+      },
+      id: {
+        name: "Hapus Emoji dari Teks",
+        description:
+          "Tempel teks untuk menghapus emoji bendera, keluarga, dan orang dengan berbagai warna kulit. Salin hasilnya tanpa mengubah simbol biasa dan pergantian baris.",
+      },
+      it: {
+        name: "Rimuovere le emoji dal testo",
+        description:
+          "Incolla il testo per rimuovere emoji come bandiere, famiglie e persone con diverse tonalità di pelle. Copia il risultato mantenendo i simboli comuni e le interruzioni di riga.",
+      },
+      ja: {
+        name: "テキストから絵文字を削除",
+        description:
+          "文章を貼り付けるだけで、国旗や家族、肌の色を指定した人物などの絵文字を削除できます。通常の記号や改行を残したまま、結果をコピーできます。",
+      },
+      ko: {
+        name: "텍스트에서 이모지 제거",
+        description:
+          "텍스트를 붙여 넣으면 국기, 가족, 다양한 피부색의 인물 이모지를 제거합니다. 일반 기호와 줄바꿈은 그대로 유지되며 결과를 바로 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Buang Emoji daripada Teks",
+        description:
+          "Tampal teks untuk membuang emoji seperti bendera, keluarga dan orang dengan pelbagai tona kulit. Salin hasilnya tanpa mengubah simbol biasa dan pemisah baris.",
+      },
+      nl: {
+        name: "Emoji’s uit tekst verwijderen",
+        description:
+          "Verwijder emoji’s zoals vlaggen, gezinnen en personen met verschillende huidskleuren uit je tekst. Kopieer het resultaat met behoud van gewone symbolen en regeleinden.",
+      },
+      no: {
+        name: "Fjern emojier fra tekst",
+        description:
+          "Lim inn tekst for å fjerne emojier som flagg, familier og personer med ulike hudtoner. Kopier resultatet med vanlige symboler og linjeskift i behold.",
+      },
+      pl: {
+        name: "Usuń emoji z tekstu",
+        description:
+          "Wklej tekst, aby usunąć emoji, w tym flagi, rodziny i postacie o różnych odcieniach skóry. Skopiuj wynik z zachowaniem zwykłych symboli i podziałów wierszy.",
+      },
+      pt: {
+        name: "Remover emojis do texto",
+        description:
+          "Cole o texto para remover emojis de bandeiras, famílias e pessoas com diferentes tons de pele. Copie o resultado preservando os símbolos comuns e as quebras de linha.",
+      },
+      ru: {
+        name: "Удалить эмодзи из текста",
+        description:
+          "Вставьте текст, чтобы удалить эмодзи, в том числе флаги, семьи и людей с разными оттенками кожи. Скопируйте результат с сохранением обычных символов и переносов строк.",
+      },
+      sv: {
+        name: "Ta bort emojier från text",
+        description:
+          "Klistra in text för att ta bort emojier som flaggor, familjer och personer med olika hudtoner. Kopiera resultatet med vanliga symboler och radbrytningar kvar.",
+      },
+      th: {
+        name: "ลบอีโมจิออกจากข้อความ",
+        description:
+          "วางข้อความเพื่อลบอีโมจิ เช่น ธง ครอบครัว และคนที่มีสีผิวต่างกัน แล้วคัดลอกผลลัพธ์ได้ทันที โดยยังคงสัญลักษณ์ทั่วไปและการขึ้นบรรทัดใหม่ไว้",
+      },
+      tr: {
+        name: "Metinden Emoji Kaldır",
+        description:
+          "Bayrak, aile ve farklı ten renklerindeki insan emojilerini kaldırmak için metni yapıştırın. Normal simgeleri ve satır sonlarını koruyarak sonucu kopyalayın.",
+      },
+      vi: {
+        name: "Xóa emoji khỏi văn bản",
+        description:
+          "Dán văn bản để xóa emoji như cờ, gia đình và hình người với các màu da khác nhau. Sao chép kết quả mà vẫn giữ nguyên ký hiệu thông thường và dấu xuống dòng.",
+      },
+      "zh-CN": {
+        name: "从文本中移除表情符号",
+        description:
+          "粘贴聊天记录、商品标题或社交媒体文案，自动移除 Emoji 表情。支持国旗、家庭和不同肤色的人物表情，保留普通符号和换行。",
+      },
+      "zh-TW": {
+        name: "從文字移除表情符號",
+        description:
+          "貼上聊天記錄、商品標題或社群貼文，移除國旗、家庭和不同膚色的人物等 Emoji 表情符號。保留一般符號與換行，可直接複製結果。",
+      },
+    },
+    relatedGroups: ["text-cleanup"],
+    relatedTools: [
+      "emoji-picker",
+      "unicode-invisible-character-checker",
+      "remove-accents",
+      "text-diff",
+    ],
+  },
+  {
     slug: "remove-extra-spaces",
     category: "text",
     secondaryCategories: ["spreadsheet"],
@@ -186205,6 +186752,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["dew-point-calculator", "unit-converter"],
   },
   {
+    slug: "wind-rose-generator",
+    category: "diagram",
+    secondaryCategories: ["science", "spreadsheet"],
+    icon: "wind",
+    tags: [
+      "wind rose generator",
+      "wind rose diagram",
+      "windrose plot",
+      "wind direction frequency",
+      "wind speed distribution",
+      "wind sectors",
+      "meteorology",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء وردة الرياح",
+        description:
+          "ارسم وردة الرياح من قياسات الاتجاه والسرعة. وزّع الرصدات على 8 أو 16 قطاعًا واحسب حالات السكون، ثم نزّل الرسم أو جدول التكرارات بصيغة CSV.",
+      },
+      de: {
+        name: "Windrose erstellen",
+        description:
+          "Erstelle eine Windrose aus Windrichtungen und Windgeschwindigkeiten. Gruppiere die Messungen in 8 oder 16 Sektoren, erfasse Windstille und exportiere die Grafik oder die Häufigkeitstabelle als CSV.",
+      },
+      en: {
+        name: "Wind Rose Generator",
+        description:
+          "Plot wind direction and speed from weather observations. Group readings into 8 or 16 sectors, count calms and export a wind rose or CSV frequency table.",
+      },
+      es: {
+        name: "Crear una rosa de los vientos",
+        description:
+          "Genera una rosa de los vientos con datos de dirección y velocidad. Agrupa las observaciones en 8 o 16 sectores, cuenta las calmas y exporta el gráfico o la tabla de frecuencias en CSV.",
+      },
+      fr: {
+        name: "Créer une rose des vents",
+        description:
+          "Tracez une rose des vents à partir des directions et vitesses observées. Regroupez les relevés en 8 ou 16 secteurs, comptez les calmes et exportez le graphique ou le tableau des fréquences au format CSV.",
+      },
+      he: {
+        name: "יצירת שושנת רוחות",
+        description:
+          "צרו שושנת רוחות מנתוני כיוון הרוח ומהירותה. חלקו את התצפיות ל־8 או ל־16 גזרות, ספרו מצבי שקט והורידו את התרשים או טבלת שכיחויות בקובץ CSV.",
+      },
+      hi: {
+        name: "विंड रोज़ चार्ट मेकर",
+        description:
+          "हवा की दिशा और गति के आँकड़ों से पवन गुलाब बनाएँ। 8 या 16 दिशा खंड चुनें, शांत हवा के प्रेक्षण गिनें और चार्ट या आवृत्ति तालिका डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Mawar Angin",
+        description:
+          "Buat diagram mawar angin (wind rose) dari data arah dan kecepatan angin. Kelompokkan ke dalam 8 atau 16 sektor, hitung kejadian angin tenang, lalu unduh grafik atau tabel frekuensi CSV.",
+      },
+      it: {
+        name: "Crea una rosa dei venti",
+        description:
+          "Traccia una rosa dei venti dai dati di direzione e velocità. Raggruppa le osservazioni in 8 o 16 settori, conta le calme ed esporta il grafico o la tabella delle frequenze in CSV.",
+      },
+      ja: {
+        name: "風配図作成ツール",
+        description:
+          "風向と風速の観測データから風配図を作成。8方位または16方位で風速階級別の回数と静穏の回数を集計し、グラフや風向別出現頻度表（CSV）をダウンロードできます。",
+      },
+      ko: {
+        name: "바람장미 그리기",
+        description:
+          "풍향과 풍속 관측 자료로 바람장미(풍배도)를 그리세요. 8방위 또는 16방위로 나누어 풍속 구간별 횟수와 정온 횟수를 집계하고 그래프 이미지나 풍향별 빈도표 CSV 파일을 내려받을 수 있습니다.",
+      },
+      ms: {
+        name: "Pembuat Mawar Angin",
+        description:
+          "Plot arah dan kelajuan angin daripada data cuaca. Bahagikan bacaan kepada 8 atau 16 sektor, kira kejadian angin tenang dan muat turun mawar angin atau jadual kekerapan CSV.",
+      },
+      nl: {
+        name: "Windroos maken",
+        description:
+          "Maak een windroos met metingen van windrichting en windsnelheid. Verdeel de metingen over 8 of 16 sectoren, tel windstiltes en exporteer de grafiek of de frequentietabel als CSV.",
+      },
+      no: {
+        name: "Lag en vindrose",
+        description:
+          "Lag en vindrose fra målinger av vindretning og vindhastighet. Fordel målingene på 8 eller 16 sektorer, tell målinger med vindstille og last ned diagrammet eller en frekvenstabell i CSV-format.",
+      },
+      pl: {
+        name: "Generator róży wiatrów",
+        description:
+          "Utwórz różę wiatrów z pomiarów kierunku i prędkości wiatru. Wybierz 8 lub 16 sektorów, policz cisze i pobierz wykres lub tabelę częstości w formacie CSV.",
+      },
+      pt: {
+        name: "Gerador de rosa dos ventos",
+        description:
+          "Crie uma rosa dos ventos com dados de direção e velocidade. Agrupe as observações em 8 ou 16 setores, conte os registros de calmaria e exporte o gráfico ou a tabela de frequências em CSV.",
+      },
+      ru: {
+        name: "Построение розы ветров онлайн",
+        description:
+          "Постройте розу ветров по данным о направлении и скорости ветра. Выберите 8 или 16 секторов, подсчитайте штили и скачайте график или таблицу повторяемости в CSV.",
+      },
+      sv: {
+        name: "Skapa en vindros",
+        description:
+          "Skapa en vindros från mätningar av vindriktning och vindhastighet. Gruppera mätningarna i 8 eller 16 sektorer, räkna vindstilla tillfällen och exportera diagrammet eller en frekvenstabell i CSV-format.",
+      },
+      th: {
+        name: "เครื่องมือสร้างผังลม",
+        description:
+          "สร้างผังลมจากข้อมูลตรวจวัดทิศทางและความเร็วลม แบ่งเป็น 8 หรือ 16 ทิศ นับจำนวนครั้งที่ลมสงบ แล้วดาวน์โหลดแผนภาพกุหลาบลมหรือตารางความถี่แบบ CSV",
+      },
+      tr: {
+        name: "Rüzgâr gülü oluşturucu",
+        description:
+          "Rüzgâr yönü ve hız ölçümlerinden rüzgâr gülü oluşturun. 8 veya 16 yön dilimi seçin, sakin gözlemleri sayın ve grafiği ya da CSV frekans tablosunu indirin.",
+      },
+      vi: {
+        name: "Vẽ biểu đồ hoa gió",
+        description:
+          "Vẽ hoa gió từ số liệu quan trắc hướng và tốc độ gió. Chia thành 8 hoặc 16 hướng, đếm số lần lặng gió và tải biểu đồ hoặc bảng tần suất dạng CSV.",
+      },
+      "zh-CN": {
+        name: "风玫瑰图生成器",
+        description:
+          "根据气象观测数据绘制风向风速玫瑰图。按 8 或 16 个方位统计风向频率和各风速档的次数，计入静风，下载图表或 CSV 频率表。",
+      },
+      "zh-TW": {
+        name: "風花圖產生器",
+        description:
+          "用風向與風速觀測資料繪製風花圖（風玫瑰圖）。依 8 或 16 個方位統計各風速級距的次數及靜風次數，下載圖表或 CSV 風向頻率表。",
+      },
+    },
+    relatedGroups: ["data-statistics"],
+    relatedTools: [
+      "crosswind-calculator",
+      "histogram-maker",
+      "radar-chart-maker",
+      "unit-converter",
+    ],
+  },
+  {
     slug: "wkt-geojson-converter",
     category: "geo",
     secondaryCategories: ["json"],
@@ -207673,6 +208359,142 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     relatedGroups: ["bcrypt-password-hashing"],
     relatedTools: ["bcrypt-hash-password", "password-strength-checker"],
   },
+  "belt-length-calculator": {
+    slug: "belt-length-calculator",
+    category: "science",
+    icon: "cog",
+    tags: [
+      "belt length calculator",
+      "pulley center distance",
+      "timing belt",
+      "V-belt",
+      "pitch diameter",
+      "wrap angle",
+      "belt drive",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة طول السير",
+        description:
+          "احسب طول السير لبكرتين أو المسافة بين المحورين لسير قياسي. اعرض زوايا الالتفاف والأجزاء المستقيمة في رسم بمقياس.",
+      },
+      de: {
+        name: "Riemenlängenrechner",
+        description:
+          "Berechnen Sie die Riemenlänge für zwei Riemenscheiben oder den Achsabstand für einen Standardriemen. Eine maßstäbliche Zeichnung zeigt Umschlingungswinkel und freie Trumlängen.",
+      },
+      en: {
+        name: "Belt Length Calculator",
+        description:
+          "Find the belt length for two pulleys or calculate shaft spacing for a standard belt. See wrap angles and straight spans in a scaled diagram.",
+      },
+      es: {
+        name: "Calculadora de longitud de correa",
+        description:
+          "Calcula la longitud de la correa para dos poleas o la distancia entre ejes para una correa estándar. Consulta los ángulos de contacto y los tramos rectos en un diagrama a escala.",
+      },
+      fr: {
+        name: "Calculateur de longueur de courroie",
+        description:
+          "Calculez la longueur de courroie pour deux poulies ou l’entraxe pour une courroie standard. Visualisez les angles d’enroulement et les brins droits sur un schéma à l’échelle.",
+      },
+      he: {
+        name: "מחשבון אורך רצועה",
+        description:
+          "חשבו את אורך הרצועה לשתי גלגלות או את המרחק בין הצירים לרצועה תקנית. הציגו זוויות חביקה וקטעים ישרים בתרשים בקנה מידה.",
+      },
+      hi: {
+        name: "बेल्ट लंबाई कैलकुलेटर",
+        description:
+          "दो पुलियों के लिए बेल्ट की लंबाई या मानक बेल्ट के लिए शाफ्ट की दूरी निकालें। पैमाने वाले आरेख में संपर्क कोण और सीधे हिस्से देखें।",
+      },
+      id: {
+        name: "Kalkulator Panjang Sabuk",
+        description:
+          "Hitung panjang sabuk untuk dua puli atau jarak poros untuk sabuk standar. Lihat sudut lilit dan bagian lurus pada diagram berskala.",
+      },
+      it: {
+        name: "Calcolatore lunghezza cinghia",
+        description:
+          "Calcola la lunghezza della cinghia per due pulegge o l’interasse per una cinghia standard. Visualizza gli angoli di avvolgimento e i tratti rettilinei in un diagramma in scala.",
+      },
+      ja: {
+        name: "ベルト長計算機",
+        description:
+          "2つのプーリーからベルト長を求めるか、規格ベルトから軸間距離を計算します。縮尺図で巻き付け角と直線部分を確認できます。",
+      },
+      ko: {
+        name: "벨트 길이 계산기",
+        description:
+          "두 풀리의 벨트 길이 또는 규격 벨트에 맞는 축간 거리를 계산합니다. 축척 도면에서 감김각과 직선 구간을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Panjang Tali Sawat",
+        description:
+          "Kira panjang tali sawat untuk dua takal atau jarak aci bagi tali sawat standard. Lihat sudut lilitan dan bahagian lurus dalam rajah berskala.",
+      },
+      nl: {
+        name: "Riemlengtecalculator",
+        description:
+          "Bereken de riemlengte voor twee riemschijven of de hartafstand voor een standaardriem. Bekijk omspannen hoeken en rechte riemdelen in een tekening op schaal.",
+      },
+      no: {
+        name: "Remlengdekalkulator",
+        description:
+          "Beregn remlengden for to remskiver eller akselavstanden for en standardrem. Se omslutningsvinkler og rette remstrekk i en tegning i målestokk.",
+      },
+      pl: {
+        name: "Kalkulator długości pasa",
+        description:
+          "Oblicz długość pasa dla dwóch kół pasowych lub rozstaw wałów dla pasa standardowego. Zobacz kąty opasania i odcinki proste na rysunku w skali.",
+      },
+      pt: {
+        name: "Calculadora de comprimento de correia",
+        description:
+          "Calcule o comprimento da correia para duas polias ou a distância entre eixos para uma correia padrão. Veja os ângulos de contacto e os trechos retos num diagrama à escala.",
+      },
+      ru: {
+        name: "Калькулятор длины ремня",
+        description:
+          "Рассчитайте длину ремня для двух шкивов или расстояние между валами для стандартного ремня. Углы обхвата и прямые участки показаны на масштабной схеме.",
+      },
+      sv: {
+        name: "Remlängdsräknare",
+        description:
+          "Beräkna remlängden för två remskivor eller axelavståndet för en standardrem. Se omslutningsvinklar och raka remsträckor i ett skalenligt diagram.",
+      },
+      th: {
+        name: "เครื่องคำนวณความยาวสายพาน",
+        description:
+          "คำนวณความยาวสายพานสำหรับพูลเลย์สองตัว หรือหาระยะห่างเพลาสำหรับสายพานมาตรฐาน ดูมุมโอบและช่วงตรงในแผนภาพตามสัดส่วน",
+      },
+      tr: {
+        name: "Kayış Uzunluğu Hesaplayıcı",
+        description:
+          "İki kasnak için kayış uzunluğunu veya standart bir kayış için mil aralığını hesaplayın. Sarma açılarını ve düz kayış kollarını ölçekli çizimde görün.",
+      },
+      vi: {
+        name: "Công cụ tính chiều dài dây đai",
+        description:
+          "Tính chiều dài dây đai cho hai puli hoặc khoảng cách trục cho dây đai tiêu chuẩn. Xem góc ôm và đoạn thẳng trên sơ đồ theo tỷ lệ.",
+      },
+      "zh-CN": {
+        name: "皮带长度计算器",
+        description:
+          "根据两个带轮计算皮带长度，或根据标准皮带计算轴间距。在比例图中查看包角和直线段。",
+      },
+      "zh-TW": {
+        name: "皮帶長度計算器",
+        description:
+          "根據兩個皮帶輪計算皮帶長度，或根據標準皮帶計算軸間距。在比例圖中查看包角和直線段。",
+      },
+    },
+    relatedTools: [
+      "gear-ratio-calculator",
+      "unit-converter",
+      "ratio-calculator",
+    ],
+  },
   "bend-allowance-calculator": {
     slug: "bend-allowance-calculator",
     category: "3d-cad",
@@ -210062,6 +210884,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "guitar-scale-finder",
       "staff-paper-generator",
       "guitar-tab-editor",
+    ],
+  },
+  "blood-sugar-converter": {
+    slug: "blood-sugar-converter",
+    category: "science",
+    secondaryCategories: ["math"],
+    icon: "droplets",
+    tags: [
+      "blood sugar converter",
+      "blood glucose",
+      "mg/dL to mmol/L",
+      "mmol/L to mg/dL",
+      "glucose meter",
+      "g/L",
+      "glucose concentration",
+    ],
+    locales: {
+      ar: {
+        name: "محول سكر الدم",
+        description:
+          "حوّل قراءات سكر الدم بين mg/dL وmmol/L وg/L. أدخل نتيجة جهاز القياس أو المختبر بأي وحدة وانسخ القيم الثلاث مع وحداتها.",
+      },
+      de: {
+        name: "Blutzucker umrechnen",
+        description:
+          "Blutzuckerwerte zwischen mg/dL, mmol/L und g/L umrechnen. Geben Sie einen Mess- oder Laborwert in einer beliebigen Einheit ein und kopieren Sie alle drei Werte mit Einheiten.",
+      },
+      en: {
+        name: "Blood Sugar Converter",
+        description:
+          "Convert blood glucose readings between mg/dL, mmol/L and g/L. Enter a meter or lab result in any unit and copy all three values with their units.",
+      },
+      es: {
+        name: "Convertidor de glucosa en sangre",
+        description:
+          "Convierte valores de glucosa en sangre entre mg/dL, mmol/L y g/L. Introduce un resultado del medidor o del laboratorio en cualquier unidad y copia los tres valores con sus unidades.",
+      },
+      fr: {
+        name: "Convertisseur de glycémie",
+        description:
+          "Convertissez les valeurs de glycémie entre mg/dL, mmol/L et g/L. Saisissez un résultat de lecteur ou de laboratoire dans une unité et copiez les trois valeurs avec leurs unités.",
+      },
+      he: {
+        name: "מחשבון להמרת סוכר בדם",
+        description:
+          "המרת ערכי גלוקוז בדם בין mg/dL, mmol/L ו-g/L. הזינו תוצאה ממד סוכר או ממעבדה בכל יחידה והעתיקו את שלושת הערכים עם היחידות.",
+      },
+      hi: {
+        name: "ब्लड शुगर कन्वर्टर",
+        description:
+          "रक्त ग्लूकोज़ की रीडिंग को mg/dL, mmol/L और g/L के बीच बदलें। मीटर या लैब का परिणाम किसी भी इकाई में दर्ज करें और तीनों मान उनकी इकाइयों सहित कॉपी करें।",
+      },
+      id: {
+        name: "Konversi gula darah",
+        description:
+          "Konversi hasil glukosa darah antara mg/dL, mmol/L, dan g/L. Masukkan hasil dari alat ukur atau laboratorium dan salin ketiga nilai beserta satuannya.",
+      },
+      it: {
+        name: "Convertitore glicemia",
+        description:
+          "Converti i valori della glicemia tra mg/dL, mmol/L e g/L. Inserisci un risultato del glucometro o di laboratorio in una qualsiasi unità e copia tutti e tre i valori con le rispettive unità.",
+      },
+      ja: {
+        name: "血糖値換算",
+        description:
+          "血糖値を mg/dL、mmol/L、g/L の間で換算します。血糖測定器や検査結果の数値を入力し、3つの値を単位付きでコピーできます。",
+      },
+      ko: {
+        name: "혈당 단위 변환기",
+        description:
+          "혈당 수치를 mg/dL, mmol/L, g/L 사이에서 변환합니다. 혈당 측정기나 검사 결과의 수치를 입력하고 세 값을 단위와 함께 복사하세요.",
+      },
+      ms: {
+        name: "Penukar gula dalam darah",
+        description:
+          "Tukar bacaan glukosa darah antara mg/dL, mmol/L dan g/L. Masukkan keputusan meter atau makmal dan salin ketiga-tiga nilai bersama unitnya.",
+      },
+      nl: {
+        name: "Bloedsuiker omrekenen",
+        description:
+          "Reken bloedglucosewaarden om tussen mg/dL, mmol/L en g/L. Voer een meter- of laboratoriumuitslag in een willekeurige eenheid in en kopieer alle drie de waarden met hun eenheden.",
+      },
+      no: {
+        name: "Blodsukkeromregner",
+        description:
+          "Regn om blodsukkerverdier mellom mg/dL, mmol/L og g/L. Skriv inn et resultat fra måler eller laboratorium i en valgfri enhet og kopier alle tre verdiene med enheter.",
+      },
+      pl: {
+        name: "Przelicznik cukru we krwi",
+        description:
+          "Przeliczaj wyniki glukozy we krwi między mg/dL, mmol/L i g/L. Wpisz wynik z glukometru lub laboratorium w dowolnej jednostce i skopiuj wszystkie trzy wartości z jednostkami.",
+      },
+      pt: {
+        name: "Conversor de glicemia",
+        description:
+          "Converta valores de glicemia entre mg/dL, mmol/L e g/L. Introduza um resultado do medidor ou do laboratório em qualquer unidade e copie os três valores com as respetivas unidades.",
+      },
+      ru: {
+        name: "Конвертер сахара в крови",
+        description:
+          "Переводите показатели глюкозы крови между mg/dL, mmol/L и g/L. Введите результат глюкометра или лаборатории в любой единице и скопируйте все три значения с единицами.",
+      },
+      sv: {
+        name: "Omvandla blodsocker",
+        description:
+          "Omvandla blodsockervärden mellan mg/dL, mmol/L och g/L. Ange ett värde från en mätare eller ett provsvar i valfri enhet och kopiera alla tre värden med enheter.",
+      },
+      th: {
+        name: "แปลงหน่วยน้ำตาลในเลือด",
+        description:
+          "แปลงค่าน้ำตาลในเลือดระหว่าง mg/dL, mmol/L และ g/L ป้อนค่าจากเครื่องตรวจหรือผลแล็บ แล้วคัดลอกทั้งสามค่าพร้อมหน่วย",
+      },
+      tr: {
+        name: "Kan Şekeri Çevirici",
+        description:
+          "Kan şekeri ölçümlerini mg/dL, mmol/L ve g/L arasında dönüştürün. Ölçüm cihazı veya laboratuvar sonucunu herhangi bir birimde girin ve üç değeri birimleriyle birlikte kopyalayın.",
+      },
+      vi: {
+        name: "Chuyển đổi đơn vị đường huyết",
+        description:
+          "Chuyển đổi chỉ số đường huyết giữa mg/dL, mmol/L và g/L. Nhập kết quả từ máy đo hoặc xét nghiệm và sao chép cả ba giá trị kèm đơn vị.",
+      },
+      "zh-CN": {
+        name: "血糖单位换算",
+        description:
+          "在 mg/dL、mmol/L 和 g/L 之间换算血糖值。输入血糖仪或实验室报告中的数值，复制带单位的三个结果。",
+      },
+      "zh-TW": {
+        name: "血糖單位換算",
+        description:
+          "在 mg/dL、mmol/L 和 g/L 之間換算血糖值。輸入血糖機或檢驗報告中的數值，複製附有單位的三個結果。",
+      },
+    },
+    relatedTools: [
+      "hba1c-converter",
+      "unit-converter",
+      "solution-concentration-calculator",
     ],
   },
   "bluetooth-le-explorer": {
@@ -216467,6 +217426,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "monthly-budget-calculator",
       "bill-splitter",
       "invoice-receipt-generator",
+    ],
+  },
+  "cash-on-cash-return-calculator": {
+    slug: "cash-on-cash-return-calculator",
+    category: "finance",
+    icon: "house",
+    tags: [
+      "cash on cash return",
+      "CoC return",
+      "rental property",
+      "cash flow",
+      "real estate investment",
+      "target rent",
+      "cash invested",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة العائد على النقد المستثمر",
+        description:
+          "احسب العائد السنوي لعقار مؤجر بعد الشغور والمصروفات وأقساط القرض، والإيجار الشهري اللازم للعائد المستهدف.",
+      },
+      de: {
+        name: "Cash-on-Cash-Rendite berechnen",
+        description:
+          "Berechne die jährliche Cash-on-Cash-Rendite einer vermieteten Immobilie nach Leerstand, Kosten und Kreditraten. Ermittle die Monatsmiete für deine Zielrendite.",
+      },
+      en: {
+        name: "Cash-on-Cash Return Calculator",
+        description:
+          "Calculate annual cash-on-cash return for a rental property after vacancy, expenses and loan payments. Find the monthly rent needed for your target return.",
+      },
+      es: {
+        name: "Calculadora de rentabilidad sobre efectivo",
+        description:
+          "Calcula la rentabilidad anual sobre efectivo de un inmueble en alquiler tras desocupación, gastos y cuotas del préstamo. Averigua el alquiler mensual necesario para tu objetivo.",
+      },
+      fr: {
+        name: "Rendement cash-on-cash en immobilier",
+        description:
+          "Calculez le rendement annuel des liquidités investies dans un bien locatif après vacance, charges et crédit. Trouvez le loyer mensuel nécessaire pour atteindre votre objectif.",
+      },
+      he: {
+        name: "מחשבון תשואה על מזומן מושקע",
+        description:
+          "חשבו תשואה שנתית על מזומן מושקע בנכס להשכרה לאחר תקופות ריקות, הוצאות ותשלומי הלוואה, ואת שכר הדירה הנדרש ליעד.",
+      },
+      hi: {
+        name: "नकद निवेश पर रिटर्न कैलकुलेटर",
+        description:
+          "खाली रहने, खर्च और ऋण भुगतान के बाद किराये की संपत्ति पर वार्षिक नकद रिटर्न और लक्ष्य के लिए आवश्यक मासिक किराया निकालें।",
+      },
+      id: {
+        name: "Kalkulator Imbal Hasil Tunai Properti",
+        description:
+          "Hitung imbal hasil tunai sebelum pajak setelah kekosongan, biaya dan cicilan, serta sewa bulanan untuk target Anda.",
+      },
+      it: {
+        name: "Calcolo del rendimento cash-on-cash",
+        description:
+          "Calcola il rendimento annuo cash-on-cash di un immobile in affitto dopo sfitto, spese e rate del prestito. Trova l’affitto mensile necessario per il tuo obiettivo.",
+      },
+      ja: {
+        name: "キャッシュ・オン・キャッシュ利回り計算機",
+        description:
+          "空室、経費、ローン返済後の税引前キャッシュフローから現金投資利回りを計算し、目標利回りに必要な家賃を求めます。",
+      },
+      ko: {
+        name: "현금 투자 수익률 계산기",
+        description:
+          "공실, 운영비와 대출 상환 후 임대 부동산의 세전 현금 수익률과 목표 수익률에 필요한 월 임대료를 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Pulangan Tunai atas Tunai",
+        description:
+          "Kira pulangan tunai sebelum cukai bagi hartanah sewa selepas kekosongan, perbelanjaan dan bayaran pinjaman, serta sewa untuk sasaran.",
+      },
+      nl: {
+        name: "Rendement op eigen inbreng berekenen",
+        description:
+          "Bereken het jaarlijkse cash-on-cashrendement van een verhuurde woning na leegstand, kosten en leningbetalingen. Vind de maandhuur die nodig is voor je doel.",
+      },
+      no: {
+        name: "Cash-on-cash-avkastning ved utleie",
+        description:
+          "Beregn årlig cash-on-cash-avkastning for en utleieeiendom etter ledighet, kostnader og lånebetalinger. Finn månedsleien som trengs for målet ditt.",
+      },
+      pl: {
+        name: "Kalkulator zwrotu z zainwestowanej gotówki",
+        description:
+          "Oblicz roczny zwrot gotówkowy z najmu po pustostanie, kosztach i ratach oraz czynsz potrzebny do osiągnięcia celu.",
+      },
+      pt: {
+        name: "Calculadora de retorno cash-on-cash",
+        description:
+          "Calcule o retorno anual cash-on-cash de um imóvel alugado após vacância, despesas e parcelas do empréstimo. Descubra o aluguel mensal necessário para sua meta.",
+      },
+      ru: {
+        name: "Калькулятор доходности аренды на вложенные деньги",
+        description:
+          "Рассчитайте годовую доходность вложенных средств от аренды после простоя, расходов и платежей по кредиту и аренду для целевой доходности.",
+      },
+      sv: {
+        name: "Cash-on-cash-avkastning vid uthyrning",
+        description:
+          "Beräkna årlig cash-on-cash-avkastning för en uthyrningsfastighet efter vakans, kostnader och lånebetalningar. Hitta månadshyran som krävs för ditt mål.",
+      },
+      th: {
+        name: "เครื่องคำนวณผลตอบแทนเงินสดจากค่าเช่า",
+        description:
+          "คำนวณผลตอบแทนเงินสดก่อนภาษีหลังหักห้องว่าง ค่าใช้จ่าย และค่างวด พร้อมหาค่าเช่าที่ต้องการสำหรับเป้าหมาย",
+      },
+      tr: {
+        name: "Nakit Yatırım Getirisi Hesaplayıcı",
+        description:
+          "Kiralık mülkün boşluk, gider ve kredi ödemeleri sonrası yıllık nakit yatırım getirisini ve hedef getiri için gereken kirayı hesaplayın.",
+      },
+      vi: {
+        name: "Công cụ tính tỷ suất sinh lời trên vốn tiền mặt",
+        description:
+          "Tính tỷ suất sinh lời tiền mặt trước thuế của bất động sản cho thuê sau tỷ lệ trống, chi phí và khoản vay; tìm tiền thuê để đạt mục tiêu.",
+      },
+      "zh-CN": {
+        name: "出租房现金回报率计算器",
+        description:
+          "扣除空置损失、运营费用和每月还贷额，计算出租房的税前年现金回报率（Cash-on-Cash Return）、月现金流和达到目标回报率所需的最低月租。",
+      },
+      "zh-TW": {
+        name: "出租房現金投資報酬率計算機",
+        description:
+          "計算出租物業扣除空置、營運費用及貸款後的稅前現金投資報酬率，並估算目標報酬所需月租。",
+      },
+    },
+    relatedTools: [
+      "rental-yield-calculator",
+      "dscr-calculator",
+      "mortgage-calculator",
+      "roi-calculator",
     ],
   },
   "cash-runway-calculator": {
@@ -335378,6 +336474,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "text-diff",
     ],
   },
+  "remove-emojis": {
+    slug: "remove-emojis",
+    category: "text",
+    icon: "eraser",
+    tags: [
+      "remove emojis",
+      "emoji remover",
+      "strip emoji",
+      "clean text",
+      "Unicode",
+      "emoji sequences",
+    ],
+    locales: {
+      ar: {
+        name: "إزالة الإيموجي من النص",
+        description:
+          "الصق النص لإزالة الإيموجي، بما في ذلك الأعلام والعائلات والأشخاص بمختلف ألوان البشرة. انسخ النتيجة مع الاحتفاظ بالرموز العادية وفواصل الأسطر.",
+      },
+      de: {
+        name: "Emojis aus Text entfernen",
+        description:
+          "Entferne Emojis wie Flaggen, Familien und Personen mit verschiedenen Hauttönen aus deinem Text. Kopiere das Ergebnis mit allen normalen Zeichen und Zeilenumbrüchen.",
+      },
+      en: {
+        name: "Remove Emojis from Text",
+        description:
+          "Paste text to remove emojis, including flags, families and people with different skin tones. Copy the result with ordinary symbols and line breaks intact.",
+      },
+      es: {
+        name: "Eliminar emojis del texto",
+        description:
+          "Pega el texto para eliminar emojis de banderas, familias y personas con distintos tonos de piel. Copia el resultado sin perder los símbolos comunes ni los saltos de línea.",
+      },
+      fr: {
+        name: "Supprimer les émojis d’un texte",
+        description:
+          "Supprimez les émojis de votre texte, y compris les drapeaux, les familles et les personnages de différentes couleurs de peau. Les symboles usuels et les retours à la ligne sont préservés.",
+      },
+      he: {
+        name: "הסרת אמוג׳י מטקסט",
+        description:
+          "הדביקו טקסט להסרת אמוג׳י כמו דגלים, משפחות ואנשים בגוני עור שונים. העתיקו את התוצאה תוך שמירה על סמלים רגילים ומעברי שורה.",
+      },
+      hi: {
+        name: "टेक्स्ट से इमोजी हटाएँ",
+        description:
+          "टेक्स्ट पेस्ट करके झंडों, परिवारों और अलग-अलग त्वचा के रंग वाले लोगों के इमोजी हटाएँ। सामान्य चिह्न और लाइन ब्रेक जस के तस रखते हुए नतीजा कॉपी करें।",
+      },
+      id: {
+        name: "Hapus Emoji dari Teks",
+        description:
+          "Tempel teks untuk menghapus emoji bendera, keluarga, dan orang dengan berbagai warna kulit. Salin hasilnya tanpa mengubah simbol biasa dan pergantian baris.",
+      },
+      it: {
+        name: "Rimuovere le emoji dal testo",
+        description:
+          "Incolla il testo per rimuovere emoji come bandiere, famiglie e persone con diverse tonalità di pelle. Copia il risultato mantenendo i simboli comuni e le interruzioni di riga.",
+      },
+      ja: {
+        name: "テキストから絵文字を削除",
+        description:
+          "文章を貼り付けるだけで、国旗や家族、肌の色を指定した人物などの絵文字を削除できます。通常の記号や改行を残したまま、結果をコピーできます。",
+      },
+      ko: {
+        name: "텍스트에서 이모지 제거",
+        description:
+          "텍스트를 붙여 넣으면 국기, 가족, 다양한 피부색의 인물 이모지를 제거합니다. 일반 기호와 줄바꿈은 그대로 유지되며 결과를 바로 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Buang Emoji daripada Teks",
+        description:
+          "Tampal teks untuk membuang emoji seperti bendera, keluarga dan orang dengan pelbagai tona kulit. Salin hasilnya tanpa mengubah simbol biasa dan pemisah baris.",
+      },
+      nl: {
+        name: "Emoji’s uit tekst verwijderen",
+        description:
+          "Verwijder emoji’s zoals vlaggen, gezinnen en personen met verschillende huidskleuren uit je tekst. Kopieer het resultaat met behoud van gewone symbolen en regeleinden.",
+      },
+      no: {
+        name: "Fjern emojier fra tekst",
+        description:
+          "Lim inn tekst for å fjerne emojier som flagg, familier og personer med ulike hudtoner. Kopier resultatet med vanlige symboler og linjeskift i behold.",
+      },
+      pl: {
+        name: "Usuń emoji z tekstu",
+        description:
+          "Wklej tekst, aby usunąć emoji, w tym flagi, rodziny i postacie o różnych odcieniach skóry. Skopiuj wynik z zachowaniem zwykłych symboli i podziałów wierszy.",
+      },
+      pt: {
+        name: "Remover emojis do texto",
+        description:
+          "Cole o texto para remover emojis de bandeiras, famílias e pessoas com diferentes tons de pele. Copie o resultado preservando os símbolos comuns e as quebras de linha.",
+      },
+      ru: {
+        name: "Удалить эмодзи из текста",
+        description:
+          "Вставьте текст, чтобы удалить эмодзи, в том числе флаги, семьи и людей с разными оттенками кожи. Скопируйте результат с сохранением обычных символов и переносов строк.",
+      },
+      sv: {
+        name: "Ta bort emojier från text",
+        description:
+          "Klistra in text för att ta bort emojier som flaggor, familjer och personer med olika hudtoner. Kopiera resultatet med vanliga symboler och radbrytningar kvar.",
+      },
+      th: {
+        name: "ลบอีโมจิออกจากข้อความ",
+        description:
+          "วางข้อความเพื่อลบอีโมจิ เช่น ธง ครอบครัว และคนที่มีสีผิวต่างกัน แล้วคัดลอกผลลัพธ์ได้ทันที โดยยังคงสัญลักษณ์ทั่วไปและการขึ้นบรรทัดใหม่ไว้",
+      },
+      tr: {
+        name: "Metinden Emoji Kaldır",
+        description:
+          "Bayrak, aile ve farklı ten renklerindeki insan emojilerini kaldırmak için metni yapıştırın. Normal simgeleri ve satır sonlarını koruyarak sonucu kopyalayın.",
+      },
+      vi: {
+        name: "Xóa emoji khỏi văn bản",
+        description:
+          "Dán văn bản để xóa emoji như cờ, gia đình và hình người với các màu da khác nhau. Sao chép kết quả mà vẫn giữ nguyên ký hiệu thông thường và dấu xuống dòng.",
+      },
+      "zh-CN": {
+        name: "从文本中移除表情符号",
+        description:
+          "粘贴聊天记录、商品标题或社交媒体文案，自动移除 Emoji 表情。支持国旗、家庭和不同肤色的人物表情，保留普通符号和换行。",
+      },
+      "zh-TW": {
+        name: "從文字移除表情符號",
+        description:
+          "貼上聊天記錄、商品標題或社群貼文，移除國旗、家庭和不同膚色的人物等 Emoji 表情符號。保留一般符號與換行，可直接複製結果。",
+      },
+    },
+    relatedGroups: ["text-cleanup"],
+    relatedTools: [
+      "emoji-picker",
+      "unicode-invisible-character-checker",
+      "remove-accents",
+      "text-diff",
+    ],
+  },
   "remove-extra-spaces": {
     slug: "remove-extra-spaces",
     category: "text",
@@ -377390,6 +378623,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedTools: ["dew-point-calculator", "unit-converter"],
+  },
+  "wind-rose-generator": {
+    slug: "wind-rose-generator",
+    category: "diagram",
+    secondaryCategories: ["science", "spreadsheet"],
+    icon: "wind",
+    tags: [
+      "wind rose generator",
+      "wind rose diagram",
+      "windrose plot",
+      "wind direction frequency",
+      "wind speed distribution",
+      "wind sectors",
+      "meteorology",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء وردة الرياح",
+        description:
+          "ارسم وردة الرياح من قياسات الاتجاه والسرعة. وزّع الرصدات على 8 أو 16 قطاعًا واحسب حالات السكون، ثم نزّل الرسم أو جدول التكرارات بصيغة CSV.",
+      },
+      de: {
+        name: "Windrose erstellen",
+        description:
+          "Erstelle eine Windrose aus Windrichtungen und Windgeschwindigkeiten. Gruppiere die Messungen in 8 oder 16 Sektoren, erfasse Windstille und exportiere die Grafik oder die Häufigkeitstabelle als CSV.",
+      },
+      en: {
+        name: "Wind Rose Generator",
+        description:
+          "Plot wind direction and speed from weather observations. Group readings into 8 or 16 sectors, count calms and export a wind rose or CSV frequency table.",
+      },
+      es: {
+        name: "Crear una rosa de los vientos",
+        description:
+          "Genera una rosa de los vientos con datos de dirección y velocidad. Agrupa las observaciones en 8 o 16 sectores, cuenta las calmas y exporta el gráfico o la tabla de frecuencias en CSV.",
+      },
+      fr: {
+        name: "Créer une rose des vents",
+        description:
+          "Tracez une rose des vents à partir des directions et vitesses observées. Regroupez les relevés en 8 ou 16 secteurs, comptez les calmes et exportez le graphique ou le tableau des fréquences au format CSV.",
+      },
+      he: {
+        name: "יצירת שושנת רוחות",
+        description:
+          "צרו שושנת רוחות מנתוני כיוון הרוח ומהירותה. חלקו את התצפיות ל־8 או ל־16 גזרות, ספרו מצבי שקט והורידו את התרשים או טבלת שכיחויות בקובץ CSV.",
+      },
+      hi: {
+        name: "विंड रोज़ चार्ट मेकर",
+        description:
+          "हवा की दिशा और गति के आँकड़ों से पवन गुलाब बनाएँ। 8 या 16 दिशा खंड चुनें, शांत हवा के प्रेक्षण गिनें और चार्ट या आवृत्ति तालिका डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Mawar Angin",
+        description:
+          "Buat diagram mawar angin (wind rose) dari data arah dan kecepatan angin. Kelompokkan ke dalam 8 atau 16 sektor, hitung kejadian angin tenang, lalu unduh grafik atau tabel frekuensi CSV.",
+      },
+      it: {
+        name: "Crea una rosa dei venti",
+        description:
+          "Traccia una rosa dei venti dai dati di direzione e velocità. Raggruppa le osservazioni in 8 o 16 settori, conta le calme ed esporta il grafico o la tabella delle frequenze in CSV.",
+      },
+      ja: {
+        name: "風配図作成ツール",
+        description:
+          "風向と風速の観測データから風配図を作成。8方位または16方位で風速階級別の回数と静穏の回数を集計し、グラフや風向別出現頻度表（CSV）をダウンロードできます。",
+      },
+      ko: {
+        name: "바람장미 그리기",
+        description:
+          "풍향과 풍속 관측 자료로 바람장미(풍배도)를 그리세요. 8방위 또는 16방위로 나누어 풍속 구간별 횟수와 정온 횟수를 집계하고 그래프 이미지나 풍향별 빈도표 CSV 파일을 내려받을 수 있습니다.",
+      },
+      ms: {
+        name: "Pembuat Mawar Angin",
+        description:
+          "Plot arah dan kelajuan angin daripada data cuaca. Bahagikan bacaan kepada 8 atau 16 sektor, kira kejadian angin tenang dan muat turun mawar angin atau jadual kekerapan CSV.",
+      },
+      nl: {
+        name: "Windroos maken",
+        description:
+          "Maak een windroos met metingen van windrichting en windsnelheid. Verdeel de metingen over 8 of 16 sectoren, tel windstiltes en exporteer de grafiek of de frequentietabel als CSV.",
+      },
+      no: {
+        name: "Lag en vindrose",
+        description:
+          "Lag en vindrose fra målinger av vindretning og vindhastighet. Fordel målingene på 8 eller 16 sektorer, tell målinger med vindstille og last ned diagrammet eller en frekvenstabell i CSV-format.",
+      },
+      pl: {
+        name: "Generator róży wiatrów",
+        description:
+          "Utwórz różę wiatrów z pomiarów kierunku i prędkości wiatru. Wybierz 8 lub 16 sektorów, policz cisze i pobierz wykres lub tabelę częstości w formacie CSV.",
+      },
+      pt: {
+        name: "Gerador de rosa dos ventos",
+        description:
+          "Crie uma rosa dos ventos com dados de direção e velocidade. Agrupe as observações em 8 ou 16 setores, conte os registros de calmaria e exporte o gráfico ou a tabela de frequências em CSV.",
+      },
+      ru: {
+        name: "Построение розы ветров онлайн",
+        description:
+          "Постройте розу ветров по данным о направлении и скорости ветра. Выберите 8 или 16 секторов, подсчитайте штили и скачайте график или таблицу повторяемости в CSV.",
+      },
+      sv: {
+        name: "Skapa en vindros",
+        description:
+          "Skapa en vindros från mätningar av vindriktning och vindhastighet. Gruppera mätningarna i 8 eller 16 sektorer, räkna vindstilla tillfällen och exportera diagrammet eller en frekvenstabell i CSV-format.",
+      },
+      th: {
+        name: "เครื่องมือสร้างผังลม",
+        description:
+          "สร้างผังลมจากข้อมูลตรวจวัดทิศทางและความเร็วลม แบ่งเป็น 8 หรือ 16 ทิศ นับจำนวนครั้งที่ลมสงบ แล้วดาวน์โหลดแผนภาพกุหลาบลมหรือตารางความถี่แบบ CSV",
+      },
+      tr: {
+        name: "Rüzgâr gülü oluşturucu",
+        description:
+          "Rüzgâr yönü ve hız ölçümlerinden rüzgâr gülü oluşturun. 8 veya 16 yön dilimi seçin, sakin gözlemleri sayın ve grafiği ya da CSV frekans tablosunu indirin.",
+      },
+      vi: {
+        name: "Vẽ biểu đồ hoa gió",
+        description:
+          "Vẽ hoa gió từ số liệu quan trắc hướng và tốc độ gió. Chia thành 8 hoặc 16 hướng, đếm số lần lặng gió và tải biểu đồ hoặc bảng tần suất dạng CSV.",
+      },
+      "zh-CN": {
+        name: "风玫瑰图生成器",
+        description:
+          "根据气象观测数据绘制风向风速玫瑰图。按 8 或 16 个方位统计风向频率和各风速档的次数，计入静风，下载图表或 CSV 频率表。",
+      },
+      "zh-TW": {
+        name: "風花圖產生器",
+        description:
+          "用風向與風速觀測資料繪製風花圖（風玫瑰圖）。依 8 或 16 個方位統計各風速級距的次數及靜風次數，下載圖表或 CSV 風向頻率表。",
+      },
+    },
+    relatedGroups: ["data-statistics"],
+    relatedTools: [
+      "crosswind-calculator",
+      "histogram-maker",
+      "radar-chart-maker",
+      "unit-converter",
+    ],
   },
   "wkt-geojson-converter": {
     slug: "wkt-geojson-converter",

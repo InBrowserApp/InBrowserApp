@@ -1,0 +1,4 @@
+{
+  "name": "Lag en vindrose",
+  "description": "Lag en vindrose fra målinger av vindretning og vindhastighet. Fordel målingene på 8 eller 16 sektorer, tell målinger med vindstille og last ned diagrammet eller en frekvenstabell i CSV-format."
+}

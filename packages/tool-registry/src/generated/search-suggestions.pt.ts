@@ -613,6 +613,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bcrypt-hash-password-verifier",
   },
   {
+    category: "science",
+    name: "Calculadora de comprimento de correia",
+    slug: "belt-length-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Calculadora de desenvolvimento de dobra",
     slug: "bend-allowance-calculator",
@@ -701,6 +706,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "music",
     name: "Diagramas em branco de acordes e braço do violão",
     slug: "blank-guitar-diagrams",
+  },
+  {
+    category: "science",
+    name: "Conversor de glicemia",
+    slug: "blood-sugar-converter",
   },
   {
     category: "developer",
@@ -936,6 +946,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "Contador de dinheiro",
     slug: "cash-counter",
+  },
+  {
+    category: "finance",
+    name: "Calculadora de retorno cash-on-cash",
+    slug: "cash-on-cash-return-calculator",
   },
   {
     category: "finance",
@@ -5374,6 +5389,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Remover emojis do texto",
+    slug: "remove-emojis",
+  },
+  {
+    category: "text",
     name: "Remover espaços extras",
     slug: "remove-extra-spaces",
   },
@@ -6931,6 +6951,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Calculadora de sensação térmica pelo vento",
     slug: "wind-chill-calculator",
+  },
+  {
+    category: "diagram",
+    name: "Gerador de rosa dos ventos",
+    slug: "wind-rose-generator",
   },
   {
     category: "geo",

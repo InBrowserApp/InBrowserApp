@@ -1,0 +1,15 @@
+{
+  "source": "Oorspronkelijke tekst",
+  "paste": "Plak een bericht, bijschrift of lijst…",
+  "example": "Voorbeeld laden",
+  "sample": "Koffie☕️pauze 👩🏽‍💻\nReis🇯🇵2026 ✈️\n© Studio #42",
+  "clear": "Wissen",
+  "space": "Een spatie invoegen tussen woorden die door emoji’s zijn gescheiden",
+  "result": "Tekst zonder emoji’s",
+  "empty": "De opgeschoonde tekst verschijnt hier",
+  "unchanged": "Geen emoji’s gevonden.",
+  "removed": "Er waren alleen emoji’s of witruimte aanwezig.",
+  "copy": "Tekst kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

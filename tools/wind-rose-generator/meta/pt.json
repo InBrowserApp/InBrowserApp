@@ -1,0 +1,4 @@
+{
+  "name": "Gerador de rosa dos ventos",
+  "description": "Crie uma rosa dos ventos com dados de direção e velocidade. Agrupe as observações em 8 ou 16 setores, conte os registros de calmaria e exporte o gráfico ou a tabela de frequências em CSV."
+}
