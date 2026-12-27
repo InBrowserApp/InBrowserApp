@@ -1,0 +1,22 @@
+{
+  "radius": "Radio",
+  "speed": "Velocidad o régimen de giro",
+  "mass": "Masa (opcional)",
+  "radiusUnit": "Unidad del radio",
+  "speedUnit": "Unidad de velocidad o giro",
+  "massUnit": "Unidad de masa",
+  "force": "Fuerza centrípeta",
+  "acceleration": "Aceleración centrípeta",
+  "linear": "Velocidad tangencial",
+  "angular": "Velocidad angular",
+  "rpm": "Régimen de giro",
+  "period": "Tiempo por vuelta",
+  "addMass": "Introduce la masa para calcular la fuerza.",
+  "positive": "Introduce un número positivo sin separadores de miles.",
+  "limit": "Usa valores menos extremos para mantener el resultado dentro del rango.",
+  "empty": "Introduce el radio y la velocidad o el régimen de giro.",
+  "reset": "Restablecer",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

@@ -1,0 +1,22 @@
+{
+  "radius": "半徑",
+  "speed": "線速度或轉速",
+  "mass": "質量（選填）",
+  "radiusUnit": "半徑單位",
+  "speedUnit": "線速度或轉速單位",
+  "massUnit": "質量單位",
+  "force": "向心力",
+  "acceleration": "向心加速度",
+  "linear": "切向速度",
+  "angular": "角速度",
+  "rpm": "轉速",
+  "period": "旋轉週期",
+  "addMass": "輸入質量即可計算向心力。",
+  "positive": "請輸入不含千分位符號的正數。",
+  "limit": "結果超出計算範圍，請調整輸入值。",
+  "empty": "請輸入半徑和線速度或轉速。",
+  "reset": "重設",
+  "copy": "複製結果",
+  "copied": "已複製",
+  "failed": "複製失敗"
+}

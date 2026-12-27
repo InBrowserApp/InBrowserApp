@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de força centrípeta",
+  "description": "Calcule força e aceleração centrípetas pelo raio e velocidade ou rpm. Veja a carga em g e o tempo por volta, mesmo sem massa."
+}

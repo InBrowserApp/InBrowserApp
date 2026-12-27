@@ -1,0 +1,22 @@
+{
+  "radius": "Yarıçap",
+  "speed": "Hız veya dönme hızı",
+  "mass": "Kütle (isteğe bağlı)",
+  "radiusUnit": "Yarıçap birimi",
+  "speedUnit": "Hız veya dönme hızı birimi",
+  "massUnit": "Kütle birimi",
+  "force": "Merkezcil kuvvet",
+  "acceleration": "Merkezcil ivme",
+  "linear": "Teğetsel hız",
+  "angular": "Açısal hız",
+  "rpm": "Dönme hızı",
+  "period": "Tur başına süre",
+  "addMass": "Kuvveti hesaplamak için kütleyi girin.",
+  "positive": "Binlik ayırıcı olmadan pozitif bir sayı girin.",
+  "limit": "Sonucu aralıkta tutmak için daha az uç değerler kullanın.",
+  "empty": "Yarıçapı ve hızı veya dönme hızını girin.",
+  "reset": "Sıfırla",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

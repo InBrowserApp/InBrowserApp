@@ -19506,6 +19506,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "centripetal-force-calculator",
+    language: "ar",
+  },
+  {
+    slug: "centripetal-force-calculator",
+    language: "de",
+  },
+  {
+    slug: "centripetal-force-calculator",
+    language: "en",
+  },
+  {
+    slug: "centripetal-force-calculator",
+    language: "es",
+  },
+  {
+    slug: "centripetal-force-calculator",
+    language: "fr",
+  },
+  {
+    slug: "centripetal-force-calculator",
+    language: "he",
+  },
+  {
+    slug: "centripetal-force-calculator",
+    language: "hi",
+  },
+  {
+    slug: "centripetal-force-calculator",
+    language: "id",
+  },
+  {
+    slug: "centripetal-force-calculator",
+    language: "it",
+  },
+  {
+    slug: "centripetal-force-calculator",
+    language: "ja",
+  },
+  {
+    slug: "centripetal-force-calculator",
+    language: "ko",
+  },
+  {
+    slug: "centripetal-force-calculator",
+    language: "ms",
+  },
+  {
+    slug: "centripetal-force-calculator",
+    language: "nl",
+  },
+  {
+    slug: "centripetal-force-calculator",
+    language: "no",
+  },
+  {
+    slug: "centripetal-force-calculator",
+    language: "pl",
+  },
+  {
+    slug: "centripetal-force-calculator",
+    language: "pt",
+  },
+  {
+    slug: "centripetal-force-calculator",
+    language: "ru",
+  },
+  {
+    slug: "centripetal-force-calculator",
+    language: "sv",
+  },
+  {
+    slug: "centripetal-force-calculator",
+    language: "th",
+  },
+  {
+    slug: "centripetal-force-calculator",
+    language: "tr",
+  },
+  {
+    slug: "centripetal-force-calculator",
+    language: "vi",
+  },
+  {
+    slug: "centripetal-force-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "centripetal-force-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "certificate-public-key-parser",
     language: "ar",
   },

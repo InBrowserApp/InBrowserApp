@@ -1063,6 +1063,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "center-of-mass-calculator",
   },
   {
+    category: "science",
+    name: "Máy tính lực hướng tâm",
+    slug: "centripetal-force-calculator",
+  },
+  {
     category: "network",
     name: "Trình phân tích chứng chỉ X.509 & khóa công khai",
     slug: "certificate-public-key-parser",

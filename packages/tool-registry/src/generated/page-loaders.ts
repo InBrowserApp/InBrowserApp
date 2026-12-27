@@ -281,6 +281,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "cctv-storage-calculator": () => import("@tool/cctv-storage-calculator/page"),
   "center-of-mass-calculator": () =>
     import("@tool/center-of-mass-calculator/page"),
+  "centripetal-force-calculator": () =>
+    import("@tool/centripetal-force-calculator/page"),
   "certificate-public-key-parser": () =>
     import("@tool/certificate-public-key-parser/page"),
   "chatgpt-to-markdown": () => import("@tool/chatgpt-to-markdown/page"),

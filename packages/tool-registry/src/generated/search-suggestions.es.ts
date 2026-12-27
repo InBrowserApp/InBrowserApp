@@ -1063,6 +1063,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "center-of-mass-calculator",
   },
   {
+    category: "science",
+    name: "Calculadora de fuerza centrípeta",
+    slug: "centripetal-force-calculator",
+  },
+  {
     category: "network",
     name: "Analizador de certificados X.509 y claves públicas",
     slug: "certificate-public-key-parser",
