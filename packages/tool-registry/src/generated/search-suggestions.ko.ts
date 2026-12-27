@@ -1174,6 +1174,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "커피 추출 수율 계산기",
+    slug: "coffee-extraction-yield-calculator",
+  },
+  {
+    category: "math",
     name: "커피 대 물 비율 계산기",
     slug: "coffee-to-water-ratio-calculator",
   },

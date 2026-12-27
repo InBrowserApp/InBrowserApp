@@ -1174,6 +1174,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "מחשבון אחוז מיצוי קפה",
+    slug: "coffee-extraction-yield-calculator",
+  },
+  {
+    category: "math",
     name: "מחשבון יחס קפה למים",
     slug: "coffee-to-water-ratio-calculator",
   },

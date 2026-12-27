@@ -1,0 +1,22 @@
+{
+  "solve": "Berekenen",
+  "yield": "Extractierendement",
+  "targetTds": "Gewenste TDS",
+  "dose": "Dosis droge koffie",
+  "mass": "Gewicht gezette koffie",
+  "hint": "Weeg de koffie in de kop na het zetten. Tel de kop niet mee.",
+  "tds": "Gemeten TDS",
+  "target": "Gewenst extractierendement",
+  "weightError": "Vul een gewicht groter dan nul in gram in.",
+  "percentError": "Vul een percentage van 0 tot 100 in.",
+  "impossible": "Opgeloste stoffen zouden de droge dosis of het drankgewicht overschrijden. Controleer beide gewichten en het percentage.",
+  "solids": "Opgeloste stoffen",
+  "note": "Voor espresso en filterkoffie. Volledige onderdompeling vereist een andere berekening.",
+  "empty": "Vul beide gewichten en het percentage in.",
+  "espresso": "Espressovoorbeeld",
+  "filter": "Filterkoffievoorbeeld",
+  "clear": "Wissen",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

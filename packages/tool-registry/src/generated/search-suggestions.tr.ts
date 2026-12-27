@@ -1174,6 +1174,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kahve Ekstraksiyon Verimi Hesaplayıcı",
+    slug: "coffee-extraction-yield-calculator",
+  },
+  {
+    category: "math",
     name: "Kahve Su Oranı Hesaplama",
     slug: "coffee-to-water-ratio-calculator",
   },

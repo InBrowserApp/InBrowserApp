@@ -1,0 +1,22 @@
+{
+  "solve": "Beregn",
+  "yield": "Ekstraksjonsutbytte",
+  "targetTds": "Ønsket TDS",
+  "dose": "Dose tørt kaffe",
+  "mass": "Vekt av brygget kaffe",
+  "hint": "Vei kaffen i koppen etter brygging. Ikke ta med koppen.",
+  "tds": "Målt TDS",
+  "target": "Ønsket ekstraksjonsutbytte",
+  "weightError": "Oppgi en vekt større enn null i gram.",
+  "percentError": "Oppgi en prosent fra 0 til 100.",
+  "impossible": "Oppløste stoffer ville overstige tørrdosen eller drikkens vekt. Sjekk begge vektene og prosenttallet.",
+  "solids": "Oppløste stoffer",
+  "note": "For espresso og filterkaffe. Full nedsenking krever en annen beregning.",
+  "empty": "Oppgi begge vektene og prosenttallet.",
+  "espresso": "Espressoeksempel",
+  "filter": "Filterkaffeeksempel",
+  "clear": "Tøm",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

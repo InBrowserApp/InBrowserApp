@@ -1,0 +1,22 @@
+{
+  "solve": "Calcular",
+  "yield": "Rendimiento de extracción",
+  "targetTds": "TDS objetivo",
+  "dose": "Dosis de café seco",
+  "mass": "Peso del café preparado",
+  "hint": "Pesa el café en la taza después de prepararlo. Excluye la taza.",
+  "tds": "TDS medido",
+  "target": "Rendimiento de extracción objetivo",
+  "weightError": "Introduce un peso mayor que cero en gramos.",
+  "percentError": "Introduce un porcentaje entre 0 y 100.",
+  "impossible": "Los sólidos disueltos superarían la dosis seca o el peso de la bebida. Comprueba ambos pesos y el porcentaje.",
+  "solids": "Sólidos disueltos",
+  "note": "Para espresso y café de filtro. La inmersión completa requiere otro cálculo.",
+  "empty": "Introduce ambos pesos y el porcentaje.",
+  "espresso": "Ejemplo de espresso",
+  "filter": "Ejemplo de café de filtro",
+  "clear": "Borrar",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

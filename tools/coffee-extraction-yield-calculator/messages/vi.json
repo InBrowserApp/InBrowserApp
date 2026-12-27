@@ -1,0 +1,22 @@
+{
+  "solve": "Tính",
+  "yield": "Tỷ lệ chiết xuất",
+  "targetTds": "TDS mục tiêu",
+  "dose": "Lượng cà phê khô",
+  "mass": "Khối lượng cà phê đã pha",
+  "hint": "Cân cà phê trong tách sau khi pha, không tính tách.",
+  "tds": "TDS đo được",
+  "target": "Tỷ lệ chiết xuất mục tiêu",
+  "weightError": "Nhập khối lượng lớn hơn 0 tính bằng gam.",
+  "percentError": "Nhập tỷ lệ từ 0 đến 100.",
+  "impossible": "Chất hòa tan vượt lượng cà phê khô hoặc khối lượng đồ uống. Kiểm tra hai khối lượng và tỷ lệ.",
+  "solids": "Chất rắn hòa tan",
+  "note": "Dành cho espresso và cà phê lọc. Pha ngâm hoàn toàn cần phép tính khác.",
+  "empty": "Nhập cả hai khối lượng và tỷ lệ.",
+  "espresso": "Ví dụ espresso",
+  "filter": "Ví dụ cà phê lọc",
+  "clear": "Xóa",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

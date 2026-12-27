@@ -1,0 +1,22 @@
+{
+  "solve": "Calculer",
+  "yield": "Taux d’extraction",
+  "targetTds": "TDS cible",
+  "dose": "Dose de café moulu sec",
+  "mass": "Poids du café en tasse",
+  "hint": "Pesez le café après extraction en déduisant le poids de la tasse.",
+  "tds": "TDS mesuré",
+  "target": "Taux d’extraction visé",
+  "weightError": "Saisissez un poids en grammes supérieur à zéro.",
+  "percentError": "Saisissez un pourcentage de 0 à 100.",
+  "impossible": "La masse de solides dissous dépasserait celle de la mouture ou de la boisson. Vérifiez les deux poids et le pourcentage.",
+  "solids": "Solides dissous",
+  "note": "Pour l’espresso et le café filtre. L’immersion complète nécessite un autre calcul.",
+  "empty": "Saisissez les deux poids et le pourcentage.",
+  "espresso": "Exemple d’espresso",
+  "filter": "Exemple de café filtre",
+  "clear": "Effacer",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

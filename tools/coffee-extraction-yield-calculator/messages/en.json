@@ -1,0 +1,22 @@
+{
+  "solve": "Calculate",
+  "yield": "Extraction yield",
+  "targetTds": "Target TDS",
+  "dose": "Dry coffee dose",
+  "mass": "Brewed coffee weight",
+  "hint": "Weigh the coffee in the cup after brewing. Exclude the cup itself.",
+  "tds": "Measured TDS",
+  "target": "Target extraction yield",
+  "weightError": "Enter a weight greater than zero in grams.",
+  "percentError": "Enter a percentage from 0 to 100.",
+  "impossible": "Dissolved solids would exceed the dry dose or drink weight. Check both weights and the percentage.",
+  "solids": "Dissolved solids",
+  "note": "For espresso and filter coffee. Full immersion requires a different calculation.",
+  "empty": "Enter both weights and the percentage.",
+  "espresso": "Espresso example",
+  "filter": "Filter coffee example",
+  "clear": "Clear",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

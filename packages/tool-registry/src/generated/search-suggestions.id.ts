@@ -1174,6 +1174,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator Hasil Ekstraksi Kopi",
+    slug: "coffee-extraction-yield-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator Rasio Kopi dan Air",
     slug: "coffee-to-water-ratio-calculator",
   },

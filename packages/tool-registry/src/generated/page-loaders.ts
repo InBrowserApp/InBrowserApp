@@ -311,6 +311,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "code-minifier": () => import("@tool/code-minifier/page"),
   "code-screenshot-generator": () =>
     import("@tool/code-screenshot-generator/page"),
+  "coffee-extraction-yield-calculator": () =>
+    import("@tool/coffee-extraction-yield-calculator/page"),
   "coffee-to-water-ratio-calculator": () =>
     import("@tool/coffee-to-water-ratio-calculator/page"),
   "color-blindness-simulator": () =>

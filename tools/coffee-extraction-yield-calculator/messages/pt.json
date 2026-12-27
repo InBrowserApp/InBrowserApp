@@ -1,0 +1,22 @@
+{
+  "solve": "Calcular",
+  "yield": "Rendimento de extração",
+  "targetTds": "TDS desejado",
+  "dose": "Dose de café seco",
+  "mass": "Peso do café preparado",
+  "hint": "Pese o café na xícara após o preparo. Exclua a xícara.",
+  "tds": "TDS medido",
+  "target": "Rendimento de extração desejado",
+  "weightError": "Informe um peso maior que zero em gramas.",
+  "percentError": "Informe uma porcentagem de 0 a 100.",
+  "impossible": "Os sólidos dissolvidos excederiam a dose seca ou o peso da bebida. Confira os pesos e a porcentagem.",
+  "solids": "Sólidos dissolvidos",
+  "note": "Para espresso e café filtrado. Imersão total exige outro cálculo.",
+  "empty": "Informe os dois pesos e a porcentagem.",
+  "espresso": "Exemplo de espresso",
+  "filter": "Exemplo de café filtrado",
+  "clear": "Limpar",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}
