@@ -1,0 +1,14 @@
+{
+  "hint": "Enter each result in the unit shown on your lab report.",
+  "total": "Total cholesterol",
+  "ldl": "LDL cholesterol",
+  "hdl": "HDL cholesterol",
+  "tg": "Triglycerides",
+  "example": "Try an example",
+  "clear": "Clear",
+  "error": "Enter a number from 0 to 99999 with up to four decimal places.",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "copyFailed": "Couldn’t copy",
+  "note": "Check the row before entering a value. Triglycerides use a different conversion factor."
+}
