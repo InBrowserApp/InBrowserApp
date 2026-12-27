@@ -384,6 +384,7 @@
     "@tool/domain-extractor": "workspace:*",
     "@tool/doppler-effect-calculator": "workspace:*",
     "@tool/dots-calculator": "workspace:*",
+    "@tool/doubles-rotation-generator": "workspace:*",
     "@tool/download-time-calculator": "workspace:*",
     "@tool/drip-irrigation-calculator": "workspace:*",
     "@tool/drum-machine": "workspace:*",

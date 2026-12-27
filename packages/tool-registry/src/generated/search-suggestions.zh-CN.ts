@@ -1888,6 +1888,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dots-calculator",
   },
   {
+    category: "games",
+    name: "双打轮换赛程生成器",
+    slug: "doubles-rotation-generator",
+  },
+  {
     category: "network",
     name: "下载时间计算器",
     slug: "download-time-calculator",

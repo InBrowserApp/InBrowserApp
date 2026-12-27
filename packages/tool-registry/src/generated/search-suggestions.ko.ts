@@ -1888,6 +1888,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dots-calculator",
   },
   {
+    category: "games",
+    name: "복식 로테이션 대진표 생성기",
+    slug: "doubles-rotation-generator",
+  },
+  {
     category: "network",
     name: "다운로드 시간 계산기",
     slug: "download-time-calculator",

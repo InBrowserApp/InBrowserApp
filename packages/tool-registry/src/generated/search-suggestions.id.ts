@@ -1888,6 +1888,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dots-calculator",
   },
   {
+    category: "games",
+    name: "Pembuat Jadwal Rotasi Ganda",
+    slug: "doubles-rotation-generator",
+  },
+  {
     category: "network",
     name: "Kalkulator Waktu Unduh",
     slug: "download-time-calculator",
