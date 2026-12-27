@@ -5819,6 +5819,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Veiligheidsvoorraad calculator",
+    slug: "safety-stock-calculator",
+  },
+  {
+    category: "finance",
     name: "Commissie berekenen",
     slug: "sales-commission-calculator",
   },

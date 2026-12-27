@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de stock de sécurité",
+  "description": "Estimez le stock de sécurité selon les maxima de demande et de délai ou un taux de service par cycle cible. Affiche la réserve et le point de commande en unités entières."
+}

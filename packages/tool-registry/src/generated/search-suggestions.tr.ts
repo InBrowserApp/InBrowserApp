@@ -5819,6 +5819,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Emniyet Stoku Hesaplayıcı",
+    slug: "safety-stock-calculator",
+  },
+  {
+    category: "finance",
     name: "Satış Komisyonu Hesaplayıcı",
     slug: "sales-commission-calculator",
   },

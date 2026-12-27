@@ -1170,6 +1170,7 @@
     "@tool/running-pace-calculator": "workspace:*",
     "@tool/s3-file-manager": "workspace:*",
     "@tool/safetensors-viewer": "workspace:*",
+    "@tool/safety-stock-calculator": "workspace:*",
     "@tool/sales-commission-calculator": "workspace:*",
     "@tool/sales-tax-calculator": "workspace:*",
     "@tool/saml-response-viewer": "workspace:*",

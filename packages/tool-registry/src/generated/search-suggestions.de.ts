@@ -5819,6 +5819,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Sicherheitsbestand-Rechner",
+    slug: "safety-stock-calculator",
+  },
+  {
+    category: "finance",
     name: "Provision berechnen",
     slug: "sales-commission-calculator",
   },

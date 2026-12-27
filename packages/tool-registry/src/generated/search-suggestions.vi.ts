@@ -5819,6 +5819,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Máy tính tồn kho an toàn",
+    slug: "safety-stock-calculator",
+  },
+  {
+    category: "finance",
     name: "Công cụ tính hoa hồng bán hàng",
     slug: "sales-commission-calculator",
   },

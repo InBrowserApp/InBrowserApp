@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Stok Pengaman",
+  "description": "Perkirakan stok pengaman dari permintaan dan waktu tunggu maksimum atau target tingkat layanan siklus. Lihat cadangan dalam unit bulat dan titik pemesanan ulang."
+}

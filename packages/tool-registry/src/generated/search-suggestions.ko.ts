@@ -5819,6 +5819,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "안전 재고 계산기",
+    slug: "safety-stock-calculator",
+  },
+  {
+    category: "finance",
     name: "판매 수수료 계산기",
     slug: "sales-commission-calculator",
   },

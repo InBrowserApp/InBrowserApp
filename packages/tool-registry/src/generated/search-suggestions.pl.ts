@@ -5819,6 +5819,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator zapasu bezpieczeństwa",
+    slug: "safety-stock-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator prowizji od sprzedaży",
     slug: "sales-commission-calculator",
   },

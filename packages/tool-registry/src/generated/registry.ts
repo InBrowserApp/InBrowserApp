@@ -156352,6 +156352,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "safety-stock-calculator",
+    category: "finance",
+    icon: "layers",
+    tags: [
+      "safety stock",
+      "buffer stock",
+      "inventory",
+      "lead time",
+      "demand variability",
+      "service level",
+      "reorder point",
+      "stockout",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مخزون الأمان",
+        description:
+          "قدّر مخزون الأمان من أقصى طلب ومدة توريد أو من مستوى خدمة مستهدف للدورة. اعرض المخزون ونقطة إعادة الطلب بوحدات صحيحة.",
+      },
+      de: {
+        name: "Sicherheitsbestand-Rechner",
+        description:
+          "Sicherheitsbestand aus Höchstbedarf und Lieferzeit oder einem angestrebten Zyklus-Servicegrad berechnen. Zeigt Reserve und Meldebestand in ganzen Einheiten.",
+      },
+      en: {
+        name: "Safety Stock Calculator",
+        description:
+          "Estimate safety stock from peak demand and lead time or a target cycle service level. See the reserve in whole units and the resulting reorder point.",
+      },
+      es: {
+        name: "Calculadora de stock de seguridad",
+        description:
+          "Calcula el stock de seguridad a partir de los máximos de demanda y plazo o de un nivel de servicio por ciclo objetivo. Muestra la reserva y el punto de pedido en unidades enteras.",
+      },
+      fr: {
+        name: "Calculateur de stock de sécurité",
+        description:
+          "Estimez le stock de sécurité selon les maxima de demande et de délai ou un taux de service par cycle cible. Affiche la réserve et le point de commande en unités entières.",
+      },
+      he: {
+        name: "מחשבון מלאי ביטחון",
+        description:
+          "העריכו מלאי ביטחון לפי ביקוש וזמן אספקה מרביים או לפי רמת שירות יעד למחזור. הציגו את המלאי ואת נקודת ההזמנה מחדש ביחידות שלמות.",
+      },
+      hi: {
+        name: "सुरक्षा स्टॉक कैलकुलेटर",
+        description:
+          "अधिकतम मांग और आपूर्ति समय या लक्षित चक्र सेवा स्तर से सुरक्षा स्टॉक का अनुमान लगाएं। पूर्ण इकाइयों में रिज़र्व और रीऑर्डर पॉइंट देखें।",
+      },
+      id: {
+        name: "Kalkulator Stok Pengaman",
+        description:
+          "Perkirakan stok pengaman dari permintaan dan waktu tunggu maksimum atau target tingkat layanan siklus. Lihat cadangan dalam unit bulat dan titik pemesanan ulang.",
+      },
+      it: {
+        name: "Calcolatore delle scorte di sicurezza",
+        description:
+          "Stima le scorte di sicurezza dai massimi di domanda e tempo di consegna o da un livello di servizio per ciclo desiderato. Mostra la riserva e il punto di riordino in unità intere.",
+      },
+      ja: {
+        name: "安全在庫計算機",
+        description:
+          "最大需要とリードタイム、または目標サイクルサービス水準から安全在庫を見積もり、整数の在庫数と発注点を表示します。",
+      },
+      ko: {
+        name: "안전 재고 계산기",
+        description:
+          "최대 수요와 리드 타임 또는 목표 사이클 서비스 수준으로 안전 재고를 추정하고 정수 단위 재고와 재주문점을 확인합니다.",
+      },
+      ms: {
+        name: "Kalkulator Stok Keselamatan",
+        description:
+          "Anggarkan stok keselamatan daripada permintaan dan masa menunggu maksimum atau sasaran tahap perkhidmatan kitaran. Lihat rizab dalam unit bulat dan titik pesanan semula.",
+      },
+      nl: {
+        name: "Veiligheidsvoorraad calculator",
+        description:
+          "Bereken de veiligheidsvoorraad op basis van maximale vraag en levertijd of een gewenst serviceniveau per cyclus. Bekijk de reserve en het bestelpunt in hele eenheden.",
+      },
+      no: {
+        name: "Beregn sikkerhetslager",
+        description:
+          "Beregn sikkerhetslager ut fra maksimal etterspørsel og ledetid eller ønsket syklusservicenivå. Se reserve og bestillingspunkt i hele enheter.",
+      },
+      pl: {
+        name: "Kalkulator zapasu bezpieczeństwa",
+        description:
+          "Oszacuj zapas bezpieczeństwa na podstawie maksymalnego popytu i czasu dostawy lub docelowego poziomu obsługi cyklu. Zobacz zapas i punkt ponownego zamówienia w pełnych jednostkach.",
+      },
+      pt: {
+        name: "Calculadora de estoque de segurança",
+        description:
+          "Estime o estoque de segurança pelos máximos de demanda e prazo ou por um nível de serviço por ciclo desejado. Veja a reserva e o ponto de pedido em unidades inteiras.",
+      },
+      ru: {
+        name: "Калькулятор страхового запаса",
+        description:
+          "Оцените страховой запас по максимальному спросу и сроку поставки или целевому уровню обслуживания цикла. Узнайте запас и точку заказа в целых единицах.",
+      },
+      sv: {
+        name: "Beräkna säkerhetslager",
+        description:
+          "Beräkna säkerhetslager utifrån maximal efterfrågan och ledtid eller önskad cykelservicenivå. Se reserv och beställningspunkt i hela enheter.",
+      },
+      th: {
+        name: "เครื่องคำนวณสต็อกปลอดภัย",
+        description:
+          "ประมาณสต็อกปลอดภัยจากอุปสงค์และระยะเวลารอสูงสุด หรือระดับบริการต่อรอบเป้าหมาย พร้อมดูจำนวนเต็มและจุดสั่งซื้อใหม่",
+      },
+      tr: {
+        name: "Emniyet Stoku Hesaplayıcı",
+        description:
+          "En yüksek talep ve tedarik süresinden veya hedef çevrim hizmet düzeyinden emniyet stokunu tahmin edin. Rezervi ve yeniden sipariş noktasını tam birimlerle görün.",
+      },
+      vi: {
+        name: "Máy tính tồn kho an toàn",
+        description:
+          "Ước tính tồn kho an toàn từ nhu cầu và thời gian chờ tối đa hoặc mức dịch vụ chu kỳ mục tiêu. Xem lượng dự trữ theo đơn vị nguyên và điểm đặt hàng lại.",
+      },
+      "zh-CN": {
+        name: "安全库存计算器",
+        description:
+          "根据最大需求和提前期或目标周期服务水平估算安全库存，查看以整数表示的库存储备和再订货点。",
+      },
+      "zh-TW": {
+        name: "安全庫存計算機",
+        description:
+          "根據最大需求與前置時間或目標週期服務水準估算安全庫存，查看整數庫存量與再訂購點。",
+      },
+    },
+    relatedTools: [
+      "reorder-point-calculator",
+      "eoq-calculator",
+      "inventory-turnover-calculator",
+      "standard-deviation-percentile-calculator",
+    ],
+  },
+  {
     slug: "sales-commission-calculator",
     category: "finance",
     icon: "badge-percent",
@@ -355013,6 +355151,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "file-type-detector",
       "hex-editor",
       "file-checksum-verifier",
+    ],
+  },
+  "safety-stock-calculator": {
+    slug: "safety-stock-calculator",
+    category: "finance",
+    icon: "layers",
+    tags: [
+      "safety stock",
+      "buffer stock",
+      "inventory",
+      "lead time",
+      "demand variability",
+      "service level",
+      "reorder point",
+      "stockout",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مخزون الأمان",
+        description:
+          "قدّر مخزون الأمان من أقصى طلب ومدة توريد أو من مستوى خدمة مستهدف للدورة. اعرض المخزون ونقطة إعادة الطلب بوحدات صحيحة.",
+      },
+      de: {
+        name: "Sicherheitsbestand-Rechner",
+        description:
+          "Sicherheitsbestand aus Höchstbedarf und Lieferzeit oder einem angestrebten Zyklus-Servicegrad berechnen. Zeigt Reserve und Meldebestand in ganzen Einheiten.",
+      },
+      en: {
+        name: "Safety Stock Calculator",
+        description:
+          "Estimate safety stock from peak demand and lead time or a target cycle service level. See the reserve in whole units and the resulting reorder point.",
+      },
+      es: {
+        name: "Calculadora de stock de seguridad",
+        description:
+          "Calcula el stock de seguridad a partir de los máximos de demanda y plazo o de un nivel de servicio por ciclo objetivo. Muestra la reserva y el punto de pedido en unidades enteras.",
+      },
+      fr: {
+        name: "Calculateur de stock de sécurité",
+        description:
+          "Estimez le stock de sécurité selon les maxima de demande et de délai ou un taux de service par cycle cible. Affiche la réserve et le point de commande en unités entières.",
+      },
+      he: {
+        name: "מחשבון מלאי ביטחון",
+        description:
+          "העריכו מלאי ביטחון לפי ביקוש וזמן אספקה מרביים או לפי רמת שירות יעד למחזור. הציגו את המלאי ואת נקודת ההזמנה מחדש ביחידות שלמות.",
+      },
+      hi: {
+        name: "सुरक्षा स्टॉक कैलकुलेटर",
+        description:
+          "अधिकतम मांग और आपूर्ति समय या लक्षित चक्र सेवा स्तर से सुरक्षा स्टॉक का अनुमान लगाएं। पूर्ण इकाइयों में रिज़र्व और रीऑर्डर पॉइंट देखें।",
+      },
+      id: {
+        name: "Kalkulator Stok Pengaman",
+        description:
+          "Perkirakan stok pengaman dari permintaan dan waktu tunggu maksimum atau target tingkat layanan siklus. Lihat cadangan dalam unit bulat dan titik pemesanan ulang.",
+      },
+      it: {
+        name: "Calcolatore delle scorte di sicurezza",
+        description:
+          "Stima le scorte di sicurezza dai massimi di domanda e tempo di consegna o da un livello di servizio per ciclo desiderato. Mostra la riserva e il punto di riordino in unità intere.",
+      },
+      ja: {
+        name: "安全在庫計算機",
+        description:
+          "最大需要とリードタイム、または目標サイクルサービス水準から安全在庫を見積もり、整数の在庫数と発注点を表示します。",
+      },
+      ko: {
+        name: "안전 재고 계산기",
+        description:
+          "최대 수요와 리드 타임 또는 목표 사이클 서비스 수준으로 안전 재고를 추정하고 정수 단위 재고와 재주문점을 확인합니다.",
+      },
+      ms: {
+        name: "Kalkulator Stok Keselamatan",
+        description:
+          "Anggarkan stok keselamatan daripada permintaan dan masa menunggu maksimum atau sasaran tahap perkhidmatan kitaran. Lihat rizab dalam unit bulat dan titik pesanan semula.",
+      },
+      nl: {
+        name: "Veiligheidsvoorraad calculator",
+        description:
+          "Bereken de veiligheidsvoorraad op basis van maximale vraag en levertijd of een gewenst serviceniveau per cyclus. Bekijk de reserve en het bestelpunt in hele eenheden.",
+      },
+      no: {
+        name: "Beregn sikkerhetslager",
+        description:
+          "Beregn sikkerhetslager ut fra maksimal etterspørsel og ledetid eller ønsket syklusservicenivå. Se reserve og bestillingspunkt i hele enheter.",
+      },
+      pl: {
+        name: "Kalkulator zapasu bezpieczeństwa",
+        description:
+          "Oszacuj zapas bezpieczeństwa na podstawie maksymalnego popytu i czasu dostawy lub docelowego poziomu obsługi cyklu. Zobacz zapas i punkt ponownego zamówienia w pełnych jednostkach.",
+      },
+      pt: {
+        name: "Calculadora de estoque de segurança",
+        description:
+          "Estime o estoque de segurança pelos máximos de demanda e prazo ou por um nível de serviço por ciclo desejado. Veja a reserva e o ponto de pedido em unidades inteiras.",
+      },
+      ru: {
+        name: "Калькулятор страхового запаса",
+        description:
+          "Оцените страховой запас по максимальному спросу и сроку поставки или целевому уровню обслуживания цикла. Узнайте запас и точку заказа в целых единицах.",
+      },
+      sv: {
+        name: "Beräkna säkerhetslager",
+        description:
+          "Beräkna säkerhetslager utifrån maximal efterfrågan och ledtid eller önskad cykelservicenivå. Se reserv och beställningspunkt i hela enheter.",
+      },
+      th: {
+        name: "เครื่องคำนวณสต็อกปลอดภัย",
+        description:
+          "ประมาณสต็อกปลอดภัยจากอุปสงค์และระยะเวลารอสูงสุด หรือระดับบริการต่อรอบเป้าหมาย พร้อมดูจำนวนเต็มและจุดสั่งซื้อใหม่",
+      },
+      tr: {
+        name: "Emniyet Stoku Hesaplayıcı",
+        description:
+          "En yüksek talep ve tedarik süresinden veya hedef çevrim hizmet düzeyinden emniyet stokunu tahmin edin. Rezervi ve yeniden sipariş noktasını tam birimlerle görün.",
+      },
+      vi: {
+        name: "Máy tính tồn kho an toàn",
+        description:
+          "Ước tính tồn kho an toàn từ nhu cầu và thời gian chờ tối đa hoặc mức dịch vụ chu kỳ mục tiêu. Xem lượng dự trữ theo đơn vị nguyên và điểm đặt hàng lại.",
+      },
+      "zh-CN": {
+        name: "安全库存计算器",
+        description:
+          "根据最大需求和提前期或目标周期服务水平估算安全库存，查看以整数表示的库存储备和再订货点。",
+      },
+      "zh-TW": {
+        name: "安全庫存計算機",
+        description:
+          "根據最大需求與前置時間或目標週期服務水準估算安全庫存，查看整數庫存量與再訂購點。",
+      },
+    },
+    relatedTools: [
+      "reorder-point-calculator",
+      "eoq-calculator",
+      "inventory-turnover-calculator",
+      "standard-deviation-percentile-calculator",
     ],
   },
   "sales-commission-calculator": {

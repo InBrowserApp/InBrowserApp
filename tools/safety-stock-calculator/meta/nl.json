@@ -1,0 +1,4 @@
+{
+  "name": "Veiligheidsvoorraad calculator",
+  "description": "Bereken de veiligheidsvoorraad op basis van maximale vraag en levertijd of een gewenst serviceniveau per cyclus. Bekijk de reserve en het bestelpunt in hele eenheden."
+}

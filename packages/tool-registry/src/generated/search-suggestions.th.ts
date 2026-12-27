@@ -5819,6 +5819,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "เครื่องคำนวณสต็อกปลอดภัย",
+    slug: "safety-stock-calculator",
+  },
+  {
+    category: "finance",
     name: "เครื่องคำนวณค่าคอมมิชชันจากยอดขาย",
     slug: "sales-commission-calculator",
   },

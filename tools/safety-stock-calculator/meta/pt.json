@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de estoque de segurança",
+  "description": "Estime o estoque de segurança pelos máximos de demanda e prazo ou por um nível de serviço por ciclo desejado. Veja a reserva e o ponto de pedido em unidades inteiras."
+}
