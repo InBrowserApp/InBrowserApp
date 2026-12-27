@@ -19,6 +19,22 @@ it("applies both Flesch formulas without clamping the scale", () => {
   expect(analyze("Go!")!.grade).toBeLessThan(0)
   expect(analyze("Go!")!.ease).toBeGreaterThan(100)
 })
+it("bounds spelling work for long unbroken strings", () => {
+  expect(analyze("x".repeat(50000))!.syllables).toBe(1)
+  expect(analyze("bai".repeat(1000))!.syllables).toBe(1000)
+})
+it("shortens long previews without shortening the editor selection", () => {
+  render(<Tool lang="en" messages={m} />)
+  const editor = screen.getByRole<HTMLTextAreaElement>("textbox")
+  const value = "One " + "word ".repeat(100) + "end."
+  fireEvent.change(editor, { target: { value } })
+  const choice = screen.getByRole("button", { name: /One word/ })
+  expect(choice.textContent!.length).toBeLessThan(200)
+  fireEvent.click(choice)
+  expect(editor.value.slice(editor.selectionStart, editor.selectionEnd)).toBe(
+    value
+  )
+})
 it("counts contractions as one word and ignores standalone numbers and punctuation", () => {
   expect(analyze("123.\nCan't stop. It's high-tech!")).toMatchObject({
     words: 5,

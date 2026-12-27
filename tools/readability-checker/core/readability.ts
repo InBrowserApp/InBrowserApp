@@ -18,7 +18,11 @@ export function analyze(text: string) {
       const key = token.toLowerCase()
       let count = cache.get(key)
       if (count === undefined) {
-        count = Math.max(1, syllable(key))
+        // The spelling rules can take quadratic time on long consonant runs.
+        count =
+          key.length > 100
+            ? key.match(/[aeiouy]+/g)?.length || 1
+            : Math.max(1, syllable(key))
         cache.set(key, count)
       }
       syllables += count

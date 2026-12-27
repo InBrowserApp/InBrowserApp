@@ -30,13 +30,11 @@ export default function ReadabilityChecker({
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const oversized = text.length > 50000
-  const data = useMemo(
-    () => (!oversized && text.trim() ? analyze(text) : null),
-    [oversized, text]
-  )
+  const hasText = !oversized && text.trim().length > 0
+  const data = useMemo(() => (hasText ? analyze(text) : null), [hasText, text])
   if (ready && typeof Intl.Segmenter !== "function")
     return <p role="alert">{m.unsupported}</p>
-  const error = oversized ? m.limit : text.trim() && !data ? m.invalid : ""
+  const error = oversized ? m.limit : hasText && !data ? m.invalid : ""
   const number = new Intl.NumberFormat(lang, { maximumFractionDigits: 1 })
     .format
   const rows = data
@@ -102,7 +100,6 @@ export default function ReadabilityChecker({
           <ToolCopyButton
             key={summary}
             value={summary}
-            disabled={!data}
             className={action}
             copyLabel={m.copy}
             copiedLabel={m.copied}
@@ -166,7 +163,7 @@ export default function ReadabilityChecker({
                   dir="ltr"
                   className="mt-1 line-clamp-2 text-left"
                 >
-                  {line.text}
+                  {line.text.replace(/^(.{160}).+/su, "$1…")}
                 </span>
               </button>
             ))}
