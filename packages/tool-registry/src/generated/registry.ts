@@ -87039,6 +87039,140 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "hydrometer-temperature-correction",
+    category: "science",
+    icon: "thermometer",
+    tags: [
+      "hydrometer temperature correction",
+      "specific gravity calculator",
+      "SG adjustment",
+      "wort",
+      "homebrewing",
+      "hydrometer calibration",
+      "beer",
+      "original gravity",
+      "final gravity",
+    ],
+    locales: {
+      ar: {
+        name: "تصحيح حرارة مقياس الكثافة",
+        description:
+          "صحح قراءة مقياس كثافة التخمير حسب حرارة العينة ودرجة معايرة الجهاز بالدرجة المئوية أو الفهرنهايتية، ثم انسخ الكثافة النسبية المعدلة لحساب الكحول.",
+      },
+      de: {
+        name: "Temperaturkorrektur für Bierspindeln",
+        description:
+          "Korrigieren Sie die Dichtemessung einer Bierspindel anhand von Proben- und Kalibriertemperatur in °C oder °F. Kopieren Sie den korrigierten Wert für die ABV-Berechnung.",
+      },
+      en: {
+        name: "Hydrometer Temperature Correction Calculator",
+        description:
+          "Correct a brewing hydrometer reading for the sample temperature and your instrument’s calibration in °C or °F. Copy the adjusted specific gravity for an ABV calculation.",
+      },
+      es: {
+        name: "Corrección de temperatura del densímetro",
+        description:
+          "Corrige la lectura del densímetro de cerveza según la temperatura de la muestra y la de calibración en °C o °F. Copia la densidad corregida para calcular el ABV.",
+      },
+      fr: {
+        name: "Correction de température du densimètre",
+        description:
+          "Corrigez la lecture de votre densimètre de brassage selon la température de l’échantillon et celle de calibration en °C ou °F. Copiez la densité corrigée pour calculer le taux d’alcool.",
+      },
+      he: {
+        name: "תיקון טמפרטורה להידרומטר",
+        description:
+          "תקנו קריאת הידרומטר לבישול לפי טמפרטורת הדגימה וכיול המכשיר ב־°C או ב־°F והעתיקו את הצפיפות המתוקנת לחישוב אלכוהול.",
+      },
+      hi: {
+        name: "हाइड्रोमीटर तापमान सुधार",
+        description:
+          "नमूने के तापमान और उपकरण के °C या °F कैलिब्रेशन के अनुसार ब्रूइंग हाइड्रोमीटर रीडिंग सुधारें। अल्कोहल गणना के लिए सुधारा विशिष्ट गुरुत्व कॉपी करें।",
+      },
+      id: {
+        name: "Koreksi Suhu Hidrometer",
+        description:
+          "Koreksi pembacaan hidrometer pembuatan bir berdasarkan suhu sampel dan suhu kalibrasi dalam °C atau °F. Salin berat jenis terkoreksi untuk menghitung ABV.",
+      },
+      it: {
+        name: "Correzione temperatura del densimetro",
+        description:
+          "Correggi la lettura del densimetro per birra in base alla temperatura del campione e a quella di calibrazione in °C o °F. Copia la densità corretta per calcolare l’ABV.",
+      },
+      ja: {
+        name: "比重計の温度補正",
+        description:
+          "試料温度と比重計の校正温度を摂氏または華氏で指定して醸造用比重計の値を補正し、アルコール度数の計算に使えます。",
+      },
+      ko: {
+        name: "비중계 온도 보정",
+        description:
+          "시료 온도와 기기의 섭씨 또는 화씨 교정 온도로 양조용 비중계 값을 보정하고 알코올 도수 계산에 사용할 수 있습니다.",
+      },
+      ms: {
+        name: "Pembetulan Suhu Hidrometer",
+        description:
+          "Betulkan bacaan hidrometer pembancuhan mengikut suhu sampel dan suhu penentukuran dalam °C atau °F. Salin graviti tentu yang dibetulkan untuk mengira ABV.",
+      },
+      nl: {
+        name: "Temperatuurcorrectie voor hydrometers",
+        description:
+          "Corrigeer een hydrometermeting bij het brouwen op basis van de monster- en kalibratietemperatuur in °C of °F. Kopieer de gecorrigeerde dichtheid voor de alcoholberekening.",
+      },
+      no: {
+        name: "Korriger SG for temperatur",
+        description:
+          "Korriger hydrometeravlesningen for prøvens temperatur og instrumentets kalibrering i °C eller °F. Kopier justert densitet til alkoholberegningen.",
+      },
+      pl: {
+        name: "Korekta temperatury areometru",
+        description:
+          "Skoryguj odczyt areometru piwowarskiego według temperatury próbki i kalibracji w °C lub °F. Skopiuj wynik do obliczenia zawartości alkoholu.",
+      },
+      pt: {
+        name: "Correção de temperatura do densímetro",
+        description:
+          "Corrija a leitura do densímetro de cerveja conforme a temperatura da amostra e a calibração em °C ou °F. Copie a densidade corrigida para calcular o teor alcoólico.",
+      },
+      ru: {
+        name: "Поправка ареометра на температуру",
+        description:
+          "Скорректируйте показание пивоваренного ареометра по температуре пробы и калибровки в °C или °F. Скопируйте плотность для расчёта алкоголя.",
+      },
+      sv: {
+        name: "Korrigera SG för temperatur",
+        description:
+          "Korrigera hydrometerns mätvärde vid bryggning utifrån provets och instrumentets kalibreringstemperatur i °C eller °F. Kopiera korrigerad densitet för att beräkna alkoholhalten.",
+      },
+      th: {
+        name: "ปรับแก้อุณหภูมิไฮโดรมิเตอร์",
+        description:
+          "ปรับค่าไฮโดรมิเตอร์สำหรับการหมักตามอุณหภูมิตัวอย่างและอุณหภูมิสอบเทียบในหน่วย °C หรือ °F แล้วคัดลอกค่าความถ่วงจำเพาะไปคำนวณ ABV",
+      },
+      tr: {
+        name: "Hidrometre sıcaklık düzeltme",
+        description:
+          "Bira hidrometresi okumasını numune sıcaklığına ve cihazın °C veya °F cinsinden kalibrasyonuna göre düzeltin. Düzeltilmiş yoğunluğu alkol hesabı için kopyalayın.",
+      },
+      vi: {
+        name: "Hiệu chỉnh nhiệt độ tỷ trọng kế",
+        description:
+          "Hiệu chỉnh số đo tỷ trọng kế nấu bia theo nhiệt độ mẫu và nhiệt độ hiệu chuẩn bằng °C hoặc °F. Sao chép tỷ trọng đã hiệu chỉnh để tính ABV.",
+      },
+      "zh-CN": {
+        name: "比重计温度校正计算器",
+        description:
+          "输入酿酒比重计读数、样品温度和仪器校准温度，计算校正后的比重和变化量。支持摄氏度与华氏度，可复制结果用于估算酒精度。",
+      },
+      "zh-TW": {
+        name: "比重計溫度修正計算機",
+        description:
+          "輸入釀酒比重計讀數、樣品溫度和儀器校正溫度，計算修正後的比重與變化量。支援攝氏與華氏，可複製結果用於估算酒精濃度。",
+      },
+    },
+    relatedTools: ["abv-calculator", "density-calculator", "unit-converter"],
+  },
+  {
     slug: "hydrostatic-pressure-calculator",
     category: "science",
     icon: "gauge",
@@ -299294,6 +299428,140 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "pipe-flow-rate-calculator",
       "unit-converter",
     ],
+  },
+  "hydrometer-temperature-correction": {
+    slug: "hydrometer-temperature-correction",
+    category: "science",
+    icon: "thermometer",
+    tags: [
+      "hydrometer temperature correction",
+      "specific gravity calculator",
+      "SG adjustment",
+      "wort",
+      "homebrewing",
+      "hydrometer calibration",
+      "beer",
+      "original gravity",
+      "final gravity",
+    ],
+    locales: {
+      ar: {
+        name: "تصحيح حرارة مقياس الكثافة",
+        description:
+          "صحح قراءة مقياس كثافة التخمير حسب حرارة العينة ودرجة معايرة الجهاز بالدرجة المئوية أو الفهرنهايتية، ثم انسخ الكثافة النسبية المعدلة لحساب الكحول.",
+      },
+      de: {
+        name: "Temperaturkorrektur für Bierspindeln",
+        description:
+          "Korrigieren Sie die Dichtemessung einer Bierspindel anhand von Proben- und Kalibriertemperatur in °C oder °F. Kopieren Sie den korrigierten Wert für die ABV-Berechnung.",
+      },
+      en: {
+        name: "Hydrometer Temperature Correction Calculator",
+        description:
+          "Correct a brewing hydrometer reading for the sample temperature and your instrument’s calibration in °C or °F. Copy the adjusted specific gravity for an ABV calculation.",
+      },
+      es: {
+        name: "Corrección de temperatura del densímetro",
+        description:
+          "Corrige la lectura del densímetro de cerveza según la temperatura de la muestra y la de calibración en °C o °F. Copia la densidad corregida para calcular el ABV.",
+      },
+      fr: {
+        name: "Correction de température du densimètre",
+        description:
+          "Corrigez la lecture de votre densimètre de brassage selon la température de l’échantillon et celle de calibration en °C ou °F. Copiez la densité corrigée pour calculer le taux d’alcool.",
+      },
+      he: {
+        name: "תיקון טמפרטורה להידרומטר",
+        description:
+          "תקנו קריאת הידרומטר לבישול לפי טמפרטורת הדגימה וכיול המכשיר ב־°C או ב־°F והעתיקו את הצפיפות המתוקנת לחישוב אלכוהול.",
+      },
+      hi: {
+        name: "हाइड्रोमीटर तापमान सुधार",
+        description:
+          "नमूने के तापमान और उपकरण के °C या °F कैलिब्रेशन के अनुसार ब्रूइंग हाइड्रोमीटर रीडिंग सुधारें। अल्कोहल गणना के लिए सुधारा विशिष्ट गुरुत्व कॉपी करें।",
+      },
+      id: {
+        name: "Koreksi Suhu Hidrometer",
+        description:
+          "Koreksi pembacaan hidrometer pembuatan bir berdasarkan suhu sampel dan suhu kalibrasi dalam °C atau °F. Salin berat jenis terkoreksi untuk menghitung ABV.",
+      },
+      it: {
+        name: "Correzione temperatura del densimetro",
+        description:
+          "Correggi la lettura del densimetro per birra in base alla temperatura del campione e a quella di calibrazione in °C o °F. Copia la densità corretta per calcolare l’ABV.",
+      },
+      ja: {
+        name: "比重計の温度補正",
+        description:
+          "試料温度と比重計の校正温度を摂氏または華氏で指定して醸造用比重計の値を補正し、アルコール度数の計算に使えます。",
+      },
+      ko: {
+        name: "비중계 온도 보정",
+        description:
+          "시료 온도와 기기의 섭씨 또는 화씨 교정 온도로 양조용 비중계 값을 보정하고 알코올 도수 계산에 사용할 수 있습니다.",
+      },
+      ms: {
+        name: "Pembetulan Suhu Hidrometer",
+        description:
+          "Betulkan bacaan hidrometer pembancuhan mengikut suhu sampel dan suhu penentukuran dalam °C atau °F. Salin graviti tentu yang dibetulkan untuk mengira ABV.",
+      },
+      nl: {
+        name: "Temperatuurcorrectie voor hydrometers",
+        description:
+          "Corrigeer een hydrometermeting bij het brouwen op basis van de monster- en kalibratietemperatuur in °C of °F. Kopieer de gecorrigeerde dichtheid voor de alcoholberekening.",
+      },
+      no: {
+        name: "Korriger SG for temperatur",
+        description:
+          "Korriger hydrometeravlesningen for prøvens temperatur og instrumentets kalibrering i °C eller °F. Kopier justert densitet til alkoholberegningen.",
+      },
+      pl: {
+        name: "Korekta temperatury areometru",
+        description:
+          "Skoryguj odczyt areometru piwowarskiego według temperatury próbki i kalibracji w °C lub °F. Skopiuj wynik do obliczenia zawartości alkoholu.",
+      },
+      pt: {
+        name: "Correção de temperatura do densímetro",
+        description:
+          "Corrija a leitura do densímetro de cerveja conforme a temperatura da amostra e a calibração em °C ou °F. Copie a densidade corrigida para calcular o teor alcoólico.",
+      },
+      ru: {
+        name: "Поправка ареометра на температуру",
+        description:
+          "Скорректируйте показание пивоваренного ареометра по температуре пробы и калибровки в °C или °F. Скопируйте плотность для расчёта алкоголя.",
+      },
+      sv: {
+        name: "Korrigera SG för temperatur",
+        description:
+          "Korrigera hydrometerns mätvärde vid bryggning utifrån provets och instrumentets kalibreringstemperatur i °C eller °F. Kopiera korrigerad densitet för att beräkna alkoholhalten.",
+      },
+      th: {
+        name: "ปรับแก้อุณหภูมิไฮโดรมิเตอร์",
+        description:
+          "ปรับค่าไฮโดรมิเตอร์สำหรับการหมักตามอุณหภูมิตัวอย่างและอุณหภูมิสอบเทียบในหน่วย °C หรือ °F แล้วคัดลอกค่าความถ่วงจำเพาะไปคำนวณ ABV",
+      },
+      tr: {
+        name: "Hidrometre sıcaklık düzeltme",
+        description:
+          "Bira hidrometresi okumasını numune sıcaklığına ve cihazın °C veya °F cinsinden kalibrasyonuna göre düzeltin. Düzeltilmiş yoğunluğu alkol hesabı için kopyalayın.",
+      },
+      vi: {
+        name: "Hiệu chỉnh nhiệt độ tỷ trọng kế",
+        description:
+          "Hiệu chỉnh số đo tỷ trọng kế nấu bia theo nhiệt độ mẫu và nhiệt độ hiệu chuẩn bằng °C hoặc °F. Sao chép tỷ trọng đã hiệu chỉnh để tính ABV.",
+      },
+      "zh-CN": {
+        name: "比重计温度校正计算器",
+        description:
+          "输入酿酒比重计读数、样品温度和仪器校准温度，计算校正后的比重和变化量。支持摄氏度与华氏度，可复制结果用于估算酒精度。",
+      },
+      "zh-TW": {
+        name: "比重計溫度修正計算機",
+        description:
+          "輸入釀酒比重計讀數、樣品溫度和儀器校正溫度，計算修正後的比重與變化量。支援攝氏與華氏，可複製結果用於估算酒精濃度。",
+      },
+    },
+    relatedTools: ["abv-calculator", "density-calculator", "unit-converter"],
   },
   "hydrostatic-pressure-calculator": {
     slug: "hydrostatic-pressure-calculator",

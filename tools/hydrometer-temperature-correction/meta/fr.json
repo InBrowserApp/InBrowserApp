@@ -1,0 +1,4 @@
+{
+  "name": "Correction de température du densimètre",
+  "description": "Corrigez la lecture de votre densimètre de brassage selon la température de l’échantillon et celle de calibration en °C ou °F. Copiez la densité corrigée pour calculer le taux d’alcool."
+}

@@ -130,6 +130,7 @@ export {
   FileText,
   Film,
   FlaskConical,
+  Thermometer,
   Flashlight,
   FlashlightOff,
   Folder,

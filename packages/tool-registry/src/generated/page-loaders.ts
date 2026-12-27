@@ -848,6 +848,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "hwp-viewer": () => import("@tool/hwp-viewer/page"),
   "hydraulic-cylinder-force-calculator": () =>
     import("@tool/hydraulic-cylinder-force-calculator/page"),
+  "hydrometer-temperature-correction": () =>
+    import("@tool/hydrometer-temperature-correction/page"),
   "hydrostatic-pressure-calculator": () =>
     import("@tool/hydrostatic-pressure-calculator/page"),
   "iban-validator": () => import("@tool/iban-validator/page"),

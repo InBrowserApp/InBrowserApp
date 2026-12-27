@@ -3229,6 +3229,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Korekta temperatury areometru",
+    slug: "hydrometer-temperature-correction",
+  },
+  {
+    category: "science",
     name: "Kalkulator ciśnienia hydrostatycznego",
     slug: "hydrostatic-pressure-calculator",
   },

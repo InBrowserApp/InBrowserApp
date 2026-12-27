@@ -3229,6 +3229,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "비중계 온도 보정",
+    slug: "hydrometer-temperature-correction",
+  },
+  {
+    category: "science",
     name: "정수압 계산기",
     slug: "hydrostatic-pressure-calculator",
   },

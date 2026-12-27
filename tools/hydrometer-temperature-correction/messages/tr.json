@@ -1,0 +1,19 @@
+{
+  "readings": "Hidrometre okumaları",
+  "gravity": "Ölçülen bağıl yoğunluk",
+  "hint": "1,050 veya 1050 girin. En fazla dört ondalık basamak kullanın.",
+  "sample": "Numune sıcaklığı",
+  "calibration": "Kalibrasyon sıcaklığı",
+  "presets": "Yaygın kalibrasyon sıcaklıkları",
+  "unit": "Sıcaklık birimi",
+  "gravityError": "0,900 ile 1,300 arasında en fazla dört ondalık basamaklı bir yoğunluk girin.",
+  "tempError": "{min} ile {max} arasında bir sıcaklık girin.",
+  "result": "Düzeltilmiş bağıl yoğunluk",
+  "change": "Bağıl yoğunluk değişimi",
+  "empty": "Okumayı ve iki sıcaklığı girin.",
+  "note": "Daha güvenilir bir okuma için numuneyi hidrometrede belirtilen kalibrasyon sıcaklığına yaklaştırın.",
+  "copy": "Düzeltilmiş SG değerini kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız",
+  "reset": "Sıfırla"
+}

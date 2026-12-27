@@ -3229,6 +3229,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Korriger SG for temperatur",
+    slug: "hydrometer-temperature-correction",
+  },
+  {
+    category: "science",
     name: "Kalkulator for hydrostatisk trykk",
     slug: "hydrostatic-pressure-calculator",
   },

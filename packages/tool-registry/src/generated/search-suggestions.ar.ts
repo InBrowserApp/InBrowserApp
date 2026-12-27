@@ -3229,6 +3229,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "تصحيح حرارة مقياس الكثافة",
+    slug: "hydrometer-temperature-correction",
+  },
+  {
+    category: "science",
     name: "حاسبة الضغط الهيدروستاتيكي",
     slug: "hydrostatic-pressure-calculator",
   },

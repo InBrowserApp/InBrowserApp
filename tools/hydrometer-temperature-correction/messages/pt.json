@@ -1,0 +1,19 @@
+{
+  "readings": "Leituras do densímetro",
+  "gravity": "Densidade relativa medida",
+  "hint": "Informe 1,050 ou 1050 com até quatro casas decimais.",
+  "sample": "Temperatura da amostra",
+  "calibration": "Temperatura de calibração",
+  "presets": "Temperaturas comuns de calibração",
+  "unit": "Unidade de temperatura",
+  "gravityError": "Informe uma densidade relativa entre 0,900 e 1,300 com até quatro casas decimais.",
+  "tempError": "Informe uma temperatura entre {min} e {max}.",
+  "result": "Densidade relativa corrigida",
+  "change": "Variação da densidade relativa",
+  "empty": "Informe uma leitura e as duas temperaturas.",
+  "note": "Para uma leitura mais confiável, aproxime a temperatura da amostra da calibração indicada no densímetro.",
+  "copy": "Copiar densidade corrigida",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar",
+  "reset": "Redefinir"
+}

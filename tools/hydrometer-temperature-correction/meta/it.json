@@ -1,0 +1,4 @@
+{
+  "name": "Correzione temperatura del densimetro",
+  "description": "Correggi la lettura del densimetro per birra in base alla temperatura del campione e a quella di calibrazione in °C o °F. Copia la densità corretta per calcolare l’ABV."
+}

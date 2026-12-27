@@ -1,0 +1,19 @@
+{
+  "readings": "Hydrometervärden",
+  "gravity": "Uppmätt relativ densitet",
+  "hint": "Ange 1,050 eller 1050 med högst fyra decimaler.",
+  "sample": "Provets temperatur",
+  "calibration": "Kalibreringstemperatur",
+  "presets": "Vanliga kalibreringstemperaturer",
+  "unit": "Temperaturenhet",
+  "gravityError": "Ange en relativ densitet från 0,900 till 1,300 med högst fyra decimaler.",
+  "tempError": "Ange en temperatur från {min} till {max}.",
+  "result": "Korrigerad relativ densitet",
+  "change": "Ändring i relativ densitet",
+  "empty": "Ange ett mätvärde och båda temperaturerna.",
+  "note": "För en säkrare avläsning, låt provet komma nära kalibreringstemperaturen som anges på hydrometern.",
+  "copy": "Kopiera korrigerat SG",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades",
+  "reset": "Återställ"
+}

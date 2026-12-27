@@ -1,0 +1,4 @@
+{
+  "name": "Temperaturkorrektur für Bierspindeln",
+  "description": "Korrigieren Sie die Dichtemessung einer Bierspindel anhand von Proben- und Kalibriertemperatur in °C oder °F. Kopieren Sie den korrigierten Wert für die ABV-Berechnung."
+}

@@ -3229,6 +3229,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Temperaturkorrektur für Bierspindeln",
+    slug: "hydrometer-temperature-correction",
+  },
+  {
+    category: "science",
     name: "Rechner für hydrostatischen Druck",
     slug: "hydrostatic-pressure-calculator",
   },

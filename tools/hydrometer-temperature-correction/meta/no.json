@@ -1,0 +1,4 @@
+{
+  "name": "Korriger SG for temperatur",
+  "description": "Korriger hydrometeravlesningen for prøvens temperatur og instrumentets kalibrering i °C eller °F. Kopier justert densitet til alkoholberegningen."
+}

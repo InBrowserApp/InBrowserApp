@@ -1,0 +1,4 @@
+{
+  "name": "Corrección de temperatura del densímetro",
+  "description": "Corrige la lectura del densímetro de cerveza según la temperatura de la muestra y la de calibración en °C o °F. Copia la densidad corregida para calcular el ABV."
+}

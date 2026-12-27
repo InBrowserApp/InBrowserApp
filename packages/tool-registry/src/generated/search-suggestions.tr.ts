@@ -3229,6 +3229,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Hidrometre sıcaklık düzeltme",
+    slug: "hydrometer-temperature-correction",
+  },
+  {
+    category: "science",
     name: "Hidrostatik Basınç Hesaplayıcı",
     slug: "hydrostatic-pressure-calculator",
   },

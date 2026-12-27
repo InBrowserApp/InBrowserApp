@@ -3229,6 +3229,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "हाइड्रोमीटर तापमान सुधार",
+    slug: "hydrometer-temperature-correction",
+  },
+  {
+    category: "science",
     name: "द्रवस्थैतिक दबाव कैलकुलेटर",
     slug: "hydrostatic-pressure-calculator",
   },

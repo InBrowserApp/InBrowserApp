@@ -1,0 +1,19 @@
+{
+  "readings": "Hydrometer readings",
+  "gravity": "Measured specific gravity",
+  "hint": "Enter 1.050 or 1050. Use up to four decimal places.",
+  "sample": "Sample temperature",
+  "calibration": "Calibration temperature",
+  "presets": "Common calibration temperatures",
+  "unit": "Temperature unit",
+  "gravityError": "Enter a specific gravity from 0.900 to 1.300 with up to four decimal places.",
+  "tempError": "Enter a temperature from {min} to {max}.",
+  "result": "Corrected specific gravity",
+  "change": "Change in specific gravity",
+  "empty": "Enter a reading and both temperatures.",
+  "note": "For a more reliable reading, bring the sample close to the calibration temperature marked on the hydrometer.",
+  "copy": "Copy corrected SG",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "reset": "Reset"
+}

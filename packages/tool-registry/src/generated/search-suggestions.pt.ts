@@ -3229,6 +3229,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Correção de temperatura do densímetro",
+    slug: "hydrometer-temperature-correction",
+  },
+  {
+    category: "science",
     name: "Calculadora de pressão hidrostática",
     slug: "hydrostatic-pressure-calculator",
   },

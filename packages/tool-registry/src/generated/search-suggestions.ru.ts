@@ -3229,6 +3229,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Поправка ареометра на температуру",
+    slug: "hydrometer-temperature-correction",
+  },
+  {
+    category: "science",
     name: "Калькулятор гидростатического давления",
     slug: "hydrostatic-pressure-calculator",
   },

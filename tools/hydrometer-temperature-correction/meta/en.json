@@ -1,0 +1,4 @@
+{
+  "name": "Hydrometer Temperature Correction Calculator",
+  "description": "Correct a brewing hydrometer reading for the sample temperature and your instrument’s calibration in °C or °F. Copy the adjusted specific gravity for an ABV calculation."
+}

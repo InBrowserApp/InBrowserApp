@@ -3229,6 +3229,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "比重计温度校正计算器",
+    slug: "hydrometer-temperature-correction",
+  },
+  {
+    category: "science",
     name: "静水压力计算器",
     slug: "hydrostatic-pressure-calculator",
   },

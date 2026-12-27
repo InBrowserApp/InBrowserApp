@@ -1,0 +1,19 @@
+{
+  "readings": "Hydrometermetingen",
+  "gravity": "Gemeten soortelijk gewicht",
+  "hint": "Vul 1,050 of 1050 in met maximaal vier decimalen.",
+  "sample": "Monstertemperatuur",
+  "calibration": "Kalibratietemperatuur",
+  "presets": "Gebruikelijke kalibratietemperaturen",
+  "unit": "Temperatuureenheid",
+  "gravityError": "Vul een soortelijk gewicht van 0,900 tot 1,300 in met maximaal vier decimalen.",
+  "tempError": "Vul een temperatuur van {min} tot {max} in.",
+  "result": "Gecorrigeerd soortelijk gewicht",
+  "change": "Verandering in soortelijk gewicht",
+  "empty": "Vul een meting en beide temperaturen in.",
+  "note": "Breng het monster voor een betrouwbaardere meting dicht bij de kalibratietemperatuur op de hydrometer.",
+  "copy": "Gecorrigeerd SG kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "reset": "Resetten"
+}

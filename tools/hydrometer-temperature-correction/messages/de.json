@@ -1,0 +1,19 @@
+{
+  "readings": "Messwerte der Bierspindel",
+  "gravity": "Gemessene relative Dichte",
+  "hint": "Geben Sie 1,050 oder 1050 mit höchstens vier Nachkommastellen ein.",
+  "sample": "Probentemperatur",
+  "calibration": "Kalibriertemperatur",
+  "presets": "Übliche Kalibriertemperaturen",
+  "unit": "Temperatureinheit",
+  "gravityError": "Geben Sie eine relative Dichte von 0,900 bis 1,300 mit höchstens vier Nachkommastellen ein.",
+  "tempError": "Geben Sie eine Temperatur von {min} bis {max} ein.",
+  "result": "Korrigierte relative Dichte",
+  "change": "Änderung der relativen Dichte",
+  "empty": "Geben Sie einen Messwert und beide Temperaturen ein.",
+  "note": "Für eine zuverlässigere Messung bringen Sie die Probe nahe an die auf der Spindel angegebene Kalibriertemperatur.",
+  "copy": "Korrigierten SG-Wert kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "reset": "Zurücksetzen"
+}

@@ -652,6 +652,7 @@
     "@tool/hwp-to-pdf-converter": "workspace:*",
     "@tool/hwp-viewer": "workspace:*",
     "@tool/hydraulic-cylinder-force-calculator": "workspace:*",
+    "@tool/hydrometer-temperature-correction": "workspace:*",
     "@tool/hydrostatic-pressure-calculator": "workspace:*",
     "@tool/iban-validator": "workspace:*",
     "@tool/ical-event-generator": "workspace:*",
