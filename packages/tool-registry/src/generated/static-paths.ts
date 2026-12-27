@@ -64862,6 +64862,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "isometric-paper-generator",
+    language: "ar",
+  },
+  {
+    slug: "isometric-paper-generator",
+    language: "de",
+  },
+  {
+    slug: "isometric-paper-generator",
+    language: "en",
+  },
+  {
+    slug: "isometric-paper-generator",
+    language: "es",
+  },
+  {
+    slug: "isometric-paper-generator",
+    language: "fr",
+  },
+  {
+    slug: "isometric-paper-generator",
+    language: "he",
+  },
+  {
+    slug: "isometric-paper-generator",
+    language: "hi",
+  },
+  {
+    slug: "isometric-paper-generator",
+    language: "id",
+  },
+  {
+    slug: "isometric-paper-generator",
+    language: "it",
+  },
+  {
+    slug: "isometric-paper-generator",
+    language: "ja",
+  },
+  {
+    slug: "isometric-paper-generator",
+    language: "ko",
+  },
+  {
+    slug: "isometric-paper-generator",
+    language: "ms",
+  },
+  {
+    slug: "isometric-paper-generator",
+    language: "nl",
+  },
+  {
+    slug: "isometric-paper-generator",
+    language: "no",
+  },
+  {
+    slug: "isometric-paper-generator",
+    language: "pl",
+  },
+  {
+    slug: "isometric-paper-generator",
+    language: "pt",
+  },
+  {
+    slug: "isometric-paper-generator",
+    language: "ru",
+  },
+  {
+    slug: "isometric-paper-generator",
+    language: "sv",
+  },
+  {
+    slug: "isometric-paper-generator",
+    language: "th",
+  },
+  {
+    slug: "isometric-paper-generator",
+    language: "tr",
+  },
+  {
+    slug: "isometric-paper-generator",
+    language: "vi",
+  },
+  {
+    slug: "isometric-paper-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "isometric-paper-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "isz-to-iso-converter",
     language: "ar",
   },

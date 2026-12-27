@@ -3528,6 +3528,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "iso-week-number-calculator",
   },
   {
+    category: "pdf",
+    name: "Generatore di carta isometrica",
+    slug: "isometric-paper-generator",
+  },
+  {
     category: "developer",
     name: "Convertitore da ISZ a ISO",
     slug: "isz-to-iso-converter",

@@ -3528,6 +3528,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "iso-week-number-calculator",
   },
   {
+    category: "pdf",
+    name: "등각 모눈종이 만들기",
+    slug: "isometric-paper-generator",
+  },
+  {
     category: "developer",
     name: "ISZ에서 ISO로 변환",
     slug: "isz-to-iso-converter",
