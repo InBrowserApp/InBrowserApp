@@ -1,0 +1,22 @@
+{
+  "radius": "Radie",
+  "speed": "Hastighet eller varvtal",
+  "mass": "Massa (valfritt)",
+  "radiusUnit": "Radieenhet",
+  "speedUnit": "Enhet för hastighet eller varvtal",
+  "massUnit": "Massenhet",
+  "force": "Centripetalkraft",
+  "acceleration": "Centripetalacceleration",
+  "linear": "Tangentiell hastighet",
+  "angular": "Vinkelhastighet",
+  "rpm": "Varvtal",
+  "period": "Tid per varv",
+  "addMass": "Ange massa för att beräkna kraften.",
+  "positive": "Ange ett positivt tal utan grupperingsavgränsare.",
+  "limit": "Använd mindre extrema värden för att hålla resultatet inom intervallet.",
+  "empty": "Ange radie och hastighet eller varvtal.",
+  "reset": "Återställ",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

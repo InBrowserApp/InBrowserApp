@@ -1,0 +1,22 @@
+{
+  "radius": "Jejari",
+  "speed": "Kelajuan atau kadar putaran",
+  "mass": "Jisim (pilihan)",
+  "radiusUnit": "Unit jejari",
+  "speedUnit": "Unit kelajuan atau kadar putaran",
+  "massUnit": "Unit jisim",
+  "force": "Daya memusat",
+  "acceleration": "Pecutan memusat",
+  "linear": "Kelajuan tangen",
+  "angular": "Halaju sudut",
+  "rpm": "Kadar putaran",
+  "period": "Masa setiap putaran",
+  "addMass": "Masukkan jisim untuk mengira daya.",
+  "positive": "Masukkan nombor positif tanpa pemisah kumpulan digit.",
+  "limit": "Gunakan nilai yang kurang ekstrem supaya hasil kekal dalam julat.",
+  "empty": "Masukkan jejari dan kelajuan atau kadar putaran.",
+  "reset": "Set semula",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

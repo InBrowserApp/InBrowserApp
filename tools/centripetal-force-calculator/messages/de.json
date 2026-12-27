@@ -1,0 +1,22 @@
+{
+  "radius": "Radius",
+  "speed": "Geschwindigkeit oder Drehzahl",
+  "mass": "Masse (optional)",
+  "radiusUnit": "Radiuseinheit",
+  "speedUnit": "Einheit für Geschwindigkeit oder Drehzahl",
+  "massUnit": "Masseneinheit",
+  "force": "Zentripetalkraft",
+  "acceleration": "Zentripetalbeschleunigung",
+  "linear": "Tangentialgeschwindigkeit",
+  "angular": "Winkelgeschwindigkeit",
+  "rpm": "Drehzahl",
+  "period": "Zeit pro Umdrehung",
+  "addMass": "Gib die Masse ein, um die Kraft zu berechnen.",
+  "positive": "Gib eine positive Zahl ohne Gruppierungstrennzeichen ein.",
+  "limit": "Verwende weniger extreme Werte, damit das Ergebnis im Bereich bleibt.",
+  "empty": "Gib Radius und Geschwindigkeit oder Drehzahl ein.",
+  "reset": "Zurücksetzen",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

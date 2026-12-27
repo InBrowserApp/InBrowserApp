@@ -1,0 +1,22 @@
+{
+  "radius": "Bán kính",
+  "speed": "Tốc độ hoặc tốc độ quay",
+  "mass": "Khối lượng (không bắt buộc)",
+  "radiusUnit": "Đơn vị bán kính",
+  "speedUnit": "Đơn vị tốc độ hoặc tốc độ quay",
+  "massUnit": "Đơn vị khối lượng",
+  "force": "Lực hướng tâm",
+  "acceleration": "Gia tốc hướng tâm",
+  "linear": "Tốc độ tiếp tuyến",
+  "angular": "Tốc độ góc",
+  "rpm": "Tốc độ quay",
+  "period": "Thời gian mỗi vòng",
+  "addMass": "Nhập khối lượng để tính lực.",
+  "positive": "Nhập số dương không có dấu phân cách hàng nghìn.",
+  "limit": "Dùng giá trị bớt cực đoan để kết quả nằm trong phạm vi.",
+  "empty": "Nhập bán kính và tốc độ hoặc tốc độ quay.",
+  "reset": "Đặt lại",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

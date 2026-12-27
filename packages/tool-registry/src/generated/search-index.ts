@@ -28144,6 +28144,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "centripetal-force-calculator",
+    category: "science",
+    icon: "rotate-cw",
+    tags: [
+      "centripetal force",
+      "centripetal acceleration",
+      "circular motion",
+      "angular velocity",
+      "tangential speed",
+      "rpm",
+      "period",
+      "physics",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة القوة الجاذبة المركزية",
+        description:
+          "احسب القوة والتسارع المركزيين من نصف القطر والسرعة أو معدل الدوران. اعرض حمل g وزمن الدورة حتى دون إدخال الكتلة.",
+      },
+      de: {
+        name: "Zentripetalkraft berechnen",
+        description:
+          "Berechne Zentripetalkraft und -beschleunigung aus Radius und Geschwindigkeit oder Drehzahl. Sieh g-Belastung und Umlaufzeit auch ohne Masse.",
+      },
+      en: {
+        name: "Centripetal Force Calculator",
+        description:
+          "Find centripetal force and acceleration from radius and speed or RPM. See g-load and time per revolution, even without mass.",
+      },
+      es: {
+        name: "Calculadora de fuerza centrípeta",
+        description:
+          "Calcula la fuerza y aceleración centrípetas a partir del radio y la velocidad o rpm. Consulta la carga en g y el tiempo por vuelta, incluso sin masa.",
+      },
+      fr: {
+        name: "Calculateur de force centripète",
+        description:
+          "Calculez la force et l’accélération centripètes à partir du rayon et de la vitesse linéaire ou de rotation (rpm). Sans masse, obtenez l’accélération en g et la période.",
+      },
+      he: {
+        name: "מחשבון כוח צנטריפטלי",
+        description:
+          "חישוב כוח ותאוצה צנטריפטליים לפי רדיוס ומהירות או קצב סיבוב. הצגת עומס g וזמן לסיבוב גם ללא מסה.",
+      },
+      hi: {
+        name: "अभिकेंद्रीय बल कैलकुलेटर",
+        description:
+          "त्रिज्या और गति या घूर्णन दर से अभिकेंद्रीय बल और त्वरण निकालें। द्रव्यमान के बिना भी g-लोड और प्रति चक्कर समय देखें।",
+      },
+      id: {
+        name: "Kalkulator Gaya Sentripetal",
+        description:
+          "Hitung gaya dan percepatan sentripetal dari jari-jari dan kecepatan atau laju putaran. Lihat beban g dan waktu per putaran meski tanpa massa.",
+      },
+      it: {
+        name: "Calcolatore della forza centripeta",
+        description:
+          "Calcola forza e accelerazione centripete da raggio e velocità o rpm. Visualizza il carico in g e il tempo per giro anche senza massa.",
+      },
+      ja: {
+        name: "向心力計算機",
+        description:
+          "半径と速さまたは回転数から向心力と向心加速度を求めます。質量なしでもg荷重と1回転の時間を確認できます。",
+      },
+      ko: {
+        name: "구심력 계산기",
+        description:
+          "반지름과 속력 또는 회전수로 구심력과 구심가속도를 구하세요. 질량 없이도 중력가속도 배수와 한 바퀴 시간을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Daya Memusat",
+        description:
+          "Kira daya dan pecutan memusat daripada jejari dan kelajuan atau kadar putaran. Lihat beban g dan masa setiap putaran walaupun tanpa jisim.",
+      },
+      nl: {
+        name: "Middelpuntzoekende kracht berekenen",
+        description:
+          "Bereken middelpuntzoekende kracht en versnelling uit straal en snelheid of toerental. Bekijk g-belasting en omlooptijd, ook zonder massa.",
+      },
+      no: {
+        name: "Sentripetalkraft-kalkulator",
+        description:
+          "Finn sentripetalkraft og akselerasjon fra radius og fart eller turtall. Se g-belastning og omløpstid også uten masse.",
+      },
+      pl: {
+        name: "Kalkulator siły dośrodkowej",
+        description:
+          "Oblicz siłę i przyspieszenie dośrodkowe z promienia i prędkości lub obrotów. Zobacz przeciążenie i czas obrotu także bez masy.",
+      },
+      pt: {
+        name: "Calculadora de força centrípeta",
+        description:
+          "Calcule força e aceleração centrípetas pelo raio e velocidade ou rpm. Veja a carga em g e o tempo por volta, mesmo sem massa.",
+      },
+      ru: {
+        name: "Калькулятор центростремительной силы",
+        description:
+          "Рассчитайте центростремительную силу и ускорение по радиусу и скорости или оборотам. Узнайте перегрузку и время оборота даже без массы.",
+      },
+      sv: {
+        name: "Centripetalkraft-kalkylator",
+        description:
+          "Beräkna centripetalkraft och acceleration från radie och hastighet eller varvtal. Se g-belastning och varvtid även utan massa.",
+      },
+      th: {
+        name: "เครื่องคำนวณแรงสู่ศูนย์กลาง",
+        description:
+          "หาแรงและความเร่งสู่ศูนย์กลางจากรัศมีและความเร็วหรืออัตราการหมุน ดูค่าเทียบแรงโน้มถ่วงและเวลาต่อรอบได้แม้ไม่ระบุมวล",
+      },
+      tr: {
+        name: "Merkezcil Kuvvet Hesaplayıcı",
+        description:
+          "Yarıçap ve hız veya rpm ile merkezcil kuvveti ve ivmeyi bulun. Kütle olmadan da g yükünü ve tur başına süreyi görün.",
+      },
+      vi: {
+        name: "Máy tính lực hướng tâm",
+        description:
+          "Tìm lực và gia tốc hướng tâm từ bán kính và tốc độ hoặc tốc độ quay. Xem gia tốc theo g và thời gian mỗi vòng ngay cả khi không nhập khối lượng.",
+      },
+      "zh-CN": {
+        name: "向心力计算器",
+        description:
+          "根据半径和线速度或转速计算向心力与向心加速度。不填质量也能查看加速度相当于多少个 g，以及转一圈所需的时间。",
+      },
+      "zh-TW": {
+        name: "向心力計算機",
+        description:
+          "根據半徑和線速度或轉速計算向心力與向心加速度。無須輸入質量也可查看 g 值和旋轉週期。",
+      },
+    },
+  },
+  {
     slug: "certificate-public-key-parser",
     category: "network",
     secondaryCategories: ["crypto"],

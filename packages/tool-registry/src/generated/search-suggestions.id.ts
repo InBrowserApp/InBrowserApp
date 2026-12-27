@@ -1078,6 +1078,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "center-of-mass-calculator",
   },
   {
+    category: "science",
+    name: "Kalkulator Gaya Sentripetal",
+    slug: "centripetal-force-calculator",
+  },
+  {
     category: "network",
     name: "Parser Sertifikat X.509 & Kunci Publik",
     slug: "certificate-public-key-parser",

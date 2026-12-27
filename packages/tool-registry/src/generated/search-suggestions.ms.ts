@@ -1078,6 +1078,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "center-of-mass-calculator",
   },
   {
+    category: "science",
+    name: "Kalkulator Daya Memusat",
+    slug: "centripetal-force-calculator",
+  },
+  {
     category: "network",
     name: "Penghurai Sijil X.509 & Kunci Awam",
     slug: "certificate-public-key-parser",

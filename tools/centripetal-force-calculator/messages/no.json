@@ -1,0 +1,22 @@
+{
+  "radius": "Radius",
+  "speed": "Fart eller turtall",
+  "mass": "Masse (valgfritt)",
+  "radiusUnit": "Radiussenhet",
+  "speedUnit": "Enhet for fart eller turtall",
+  "massUnit": "Masseenhet",
+  "force": "Sentripetalkraft",
+  "acceleration": "Sentripetalakselerasjon",
+  "linear": "Tangentiell fart",
+  "angular": "Vinkelhastighet",
+  "rpm": "Turtall",
+  "period": "Tid per omdreining",
+  "addMass": "Skriv inn masse for å beregne kraft.",
+  "positive": "Skriv inn et positivt tall uten grupperingsskilletegn.",
+  "limit": "Bruk mindre ekstreme verdier for å holde resultatet innenfor området.",
+  "empty": "Skriv inn radius og fart eller turtall.",
+  "reset": "Tilbakestill",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

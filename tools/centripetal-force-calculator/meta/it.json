@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore della forza centripeta",
+  "description": "Calcola forza e accelerazione centripete da raggio e velocità o rpm. Visualizza il carico in g e il tempo per giro anche senza massa."
+}

@@ -1,0 +1,22 @@
+{
+  "radius": "Promień",
+  "speed": "Prędkość lub obroty",
+  "mass": "Masa (opcjonalnie)",
+  "radiusUnit": "Jednostka promienia",
+  "speedUnit": "Jednostka prędkości lub obrotów",
+  "massUnit": "Jednostka masy",
+  "force": "Siła dośrodkowa",
+  "acceleration": "Przyspieszenie dośrodkowe",
+  "linear": "Prędkość styczna",
+  "angular": "Prędkość kątowa",
+  "rpm": "Prędkość obrotowa",
+  "period": "Czas obrotu",
+  "addMass": "Wpisz masę, aby obliczyć siłę.",
+  "positive": "Wpisz dodatnią liczbę bez separatorów grupowania.",
+  "limit": "Użyj mniej skrajnych wartości, aby wynik mieścił się w zakresie.",
+  "empty": "Wpisz promień i prędkość lub obroty.",
+  "reset": "Resetuj",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się"
+}

@@ -1,0 +1,22 @@
+{
+  "radius": "Jari-jari",
+  "speed": "Kecepatan atau laju putaran",
+  "mass": "Massa (opsional)",
+  "radiusUnit": "Satuan jari-jari",
+  "speedUnit": "Satuan kecepatan atau laju putaran",
+  "massUnit": "Satuan massa",
+  "force": "Gaya sentripetal",
+  "acceleration": "Percepatan sentripetal",
+  "linear": "Kecepatan tangensial",
+  "angular": "Kecepatan sudut",
+  "rpm": "Laju putaran",
+  "period": "Waktu per putaran",
+  "addMass": "Masukkan massa untuk menghitung gaya.",
+  "positive": "Masukkan angka positif tanpa pemisah kelompok digit.",
+  "limit": "Gunakan nilai yang tidak terlalu ekstrem agar hasil tetap dalam rentang.",
+  "empty": "Masukkan jari-jari dan kecepatan atau laju putaran.",
+  "reset": "Reset",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

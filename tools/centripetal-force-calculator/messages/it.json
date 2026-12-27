@@ -1,0 +1,22 @@
+{
+  "radius": "Raggio",
+  "speed": "Velocità o regime di rotazione",
+  "mass": "Massa (facoltativa)",
+  "radiusUnit": "Unità del raggio",
+  "speedUnit": "Unità di velocità o rotazione",
+  "massUnit": "Unità di massa",
+  "force": "Forza centripeta",
+  "acceleration": "Accelerazione centripeta",
+  "linear": "Velocità tangenziale",
+  "angular": "Velocità angolare",
+  "rpm": "Regime di rotazione",
+  "period": "Tempo per giro",
+  "addMass": "Inserisci la massa per calcolare la forza.",
+  "positive": "Inserisci un numero positivo senza separatori delle migliaia.",
+  "limit": "Usa valori meno estremi per mantenere il risultato nell’intervallo.",
+  "empty": "Inserisci raggio e velocità o regime di rotazione.",
+  "reset": "Ripristina",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

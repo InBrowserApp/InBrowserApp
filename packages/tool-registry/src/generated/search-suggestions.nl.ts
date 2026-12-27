@@ -1078,6 +1078,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "center-of-mass-calculator",
   },
   {
+    category: "science",
+    name: "Middelpuntzoekende kracht berekenen",
+    slug: "centripetal-force-calculator",
+  },
+  {
     category: "network",
     name: "Parser voor X.509-certificaten en openbare sleutels",
     slug: "certificate-public-key-parser",

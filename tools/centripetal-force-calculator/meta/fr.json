@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de force centripète",
+  "description": "Calculez la force et l’accélération centripètes à partir du rayon et de la vitesse linéaire ou de rotation (rpm). Sans masse, obtenez l’accélération en g et la période."
+}

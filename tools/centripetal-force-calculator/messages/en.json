@@ -1,0 +1,22 @@
+{
+  "radius": "Radius",
+  "speed": "Speed or rotation rate",
+  "mass": "Mass (optional)",
+  "radiusUnit": "Radius unit",
+  "speedUnit": "Speed or rotation rate unit",
+  "massUnit": "Mass unit",
+  "force": "Centripetal force",
+  "acceleration": "Centripetal acceleration",
+  "linear": "Tangential speed",
+  "angular": "Angular speed",
+  "rpm": "Rotation rate",
+  "period": "Time per revolution",
+  "addMass": "Enter mass to calculate force.",
+  "positive": "Enter a positive number without grouping separators.",
+  "limit": "Use less extreme values to keep the result in range.",
+  "empty": "Enter a radius and speed or rotation rate.",
+  "reset": "Reset",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

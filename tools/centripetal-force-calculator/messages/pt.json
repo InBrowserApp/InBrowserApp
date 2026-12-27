@@ -1,0 +1,22 @@
+{
+  "radius": "Raio",
+  "speed": "Velocidade ou rotação",
+  "mass": "Massa (opcional)",
+  "radiusUnit": "Unidade do raio",
+  "speedUnit": "Unidade de velocidade ou rotação",
+  "massUnit": "Unidade de massa",
+  "force": "Força centrípeta",
+  "acceleration": "Aceleração centrípeta",
+  "linear": "Velocidade tangencial",
+  "angular": "Velocidade angular",
+  "rpm": "Rotação",
+  "period": "Tempo por volta",
+  "addMass": "Insira a massa para calcular a força.",
+  "positive": "Insira um número positivo sem separadores de milhar.",
+  "limit": "Use valores menos extremos para manter o resultado no intervalo.",
+  "empty": "Insira raio e velocidade ou rotação.",
+  "reset": "Redefinir",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

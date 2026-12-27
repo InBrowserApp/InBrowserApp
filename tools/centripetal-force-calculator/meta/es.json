@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de fuerza centrípeta",
+  "description": "Calcula la fuerza y aceleración centrípetas a partir del radio y la velocidad o rpm. Consulta la carga en g y el tiempo por vuelta, incluso sin masa."
+}
