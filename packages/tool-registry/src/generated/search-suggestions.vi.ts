@@ -3708,6 +3708,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kra-viewer",
   },
   {
+    category: "math",
+    name: "Máy tính kiểm định Kruskal–Wallis",
+    slug: "kruskal-wallis-test-calculator",
+  },
+  {
     category: "developer",
     name: "Trình tạo KSUID",
     slug: "ksuid-generator",

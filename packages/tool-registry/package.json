@@ -748,6 +748,7 @@
     "@tool/knitting-increase-decrease-calculator": "workspace:*",
     "@tool/korean-romanization": "workspace:*",
     "@tool/kra-viewer": "workspace:*",
+    "@tool/kruskal-wallis-test-calculator": "workspace:*",
     "@tool/ksuid-generator": "workspace:*",
     "@tool/kubernetes-yaml-validator": "workspace:*",
     "@tool/landed-cost-calculator": "workspace:*",

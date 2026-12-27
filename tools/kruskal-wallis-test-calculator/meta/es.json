@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de la prueba de Kruskal–Wallis",
+  "description": "Pega muestras independientes para calcular el estadístico H corregido por empates, los grados de libertad, el valor p aproximado y el rango medio de cada grupo."
+}

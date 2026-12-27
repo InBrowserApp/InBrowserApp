@@ -1,0 +1,4 @@
+{
+  "name": "Kruskal–Wallis-toetscalculator",
+  "description": "Vergelijk onafhankelijke groepen. Bereken H met correctie voor gelijke waarden, vrijheidsgraden, de benaderde p-waarde en de gemiddelde rang per groep."
+}

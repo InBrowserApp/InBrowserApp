@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur du test de Kruskal–Wallis",
+  "description": "Comparez des groupes indépendants. Calculez H avec correction des ex æquo, les degrés de liberté, la valeur p approchée et le rang moyen par groupe."
+}

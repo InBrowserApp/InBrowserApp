@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora do teste de Kruskal–Wallis",
+  "description": "Cole amostras independentes para calcular a estatística H corrigida para empates, os graus de liberdade, o valor p aproximado e o posto médio de cada grupo."
+}

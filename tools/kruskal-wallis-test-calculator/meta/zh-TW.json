@@ -1,0 +1,4 @@
+{
+  "name": "Kruskal–Wallis 檢定計算器",
+  "description": "貼上獨立樣本，計算經同秩校正的 Kruskal–Wallis H 統計量、自由度、近似 p 值及各組平均秩。"
+}

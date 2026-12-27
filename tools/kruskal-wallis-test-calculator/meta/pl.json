@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator testu Kruskala–Wallisa",
+  "description": "Porównaj niezależne próby. Oblicz statystykę H z poprawką na rangi wiązane, stopnie swobody, przybliżoną wartość p i średnią rangę w każdej grupie."
+}

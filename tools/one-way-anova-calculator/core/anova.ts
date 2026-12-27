@@ -1,4 +1,4 @@
-import { parseDecimalText } from "@workspace/localized-number"
+import { parseColumns } from "@workspace/localized-number/columns"
 import { Decimal } from "decimal.js"
 import { pf } from "lib-r-math.js"
 
@@ -6,47 +6,21 @@ export const example = "1\t3\t5\n2\t4\t6\n3\t5\t7"
 
 // Preserve the full range of 32-character decimals in sums and squared sums.
 const D = Decimal.clone({ precision: 150 })
-const delimiter = /[\t;；؛]/
-function read(cell: string, lang: string) {
-  const raw = cell
-    .replace("−", "-")
-    .replace(/[０-９．，＋－]/g, (c) => c.normalize("NFKC"))
-  if (/[eE]/.test(raw)) return null
-  const parsed = parseDecimalText(raw, lang, { allowGrouping: false })
-  return parsed.kind === "valid" ? new D(parsed.value) : null
-}
-
 export function analyze(text: string, lang: string) {
-  if (text.length > 256000) return { error: "limit" } as const
-  const groups: { count: number; sum: Decimal; squares: Decimal }[] = []
-  let n = 0
-  for (const [row, line] of text.split(/\r\n?|\n/).entries()) {
-    if (!line.trim()) continue
-    // Tabs retain interior gaps in columns copied from a spreadsheet.
-    const cells = delimiter.test(line)
-      ? line.split(delimiter, 21)
-      : line.trim().split(/[ 　]+/, 21)
-    if (cells.length > 20) return { error: "limit" } as const
-    for (const [column, cell] of cells.entries()) {
-      const group = (groups[column] ??= {
-        count: 0,
-        sum: new D(0),
-        squares: new D(0),
-      })
-      const raw = cell.trim()
-      if (!raw) continue
-      if (raw.length > 32 || ++n > 10000) return { error: "limit" } as const
-      const x = read(raw, lang)
-      if (!x)
-        return { error: "invalid", row: row + 1, column: column + 1 } as const
-      group.count++
-      group.sum = group.sum.plus(x)
-      group.squares = group.squares.plus(x.times(x))
+  const data = parseColumns(text, lang)
+  if (data.error) return data
+  const { n } = data
+  const groups = data.columns.map((column) => {
+    let sum = new D(0),
+      squares = new D(0)
+    for (const value of column) {
+      const x = new D(value)
+      sum = sum.plus(x)
+      squares = squares.plus(x.times(x))
     }
-  }
-  if (!n) return { error: "empty" } as const
+    return { count: column.length, sum, squares }
+  })
   const k = groups.length
-  if (k < 2 || groups.some((g) => g.count < 2)) return { error: "few" } as const
   const total = groups.reduce((acc, g) => acc.plus(g.sum), new D(0))
   let within = 0,
     between = 0

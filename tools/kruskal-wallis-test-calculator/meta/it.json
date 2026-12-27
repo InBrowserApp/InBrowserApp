@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del test di Kruskal–Wallis",
+  "description": "Confronta campioni indipendenti. Calcola H con correzione per i pari merito, gradi di libertà, valore p approssimato e rango medio per gruppo."
+}
