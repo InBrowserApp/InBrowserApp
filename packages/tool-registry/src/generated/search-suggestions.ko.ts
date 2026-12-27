@@ -2163,6 +2163,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "e-invoice-viewer",
   },
   {
+    category: "finance",
+    name: "EBITDA 계산기",
+    slug: "ebitda-calculator",
+  },
+  {
     category: "ebook",
     name: "전자책 TXT / HTML 변환기",
     slug: "ebook-text-html-export",

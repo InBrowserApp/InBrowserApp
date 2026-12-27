@@ -1,0 +1,21 @@
+{
+  "start": "Utgå från",
+  "net": "Nettoresultat",
+  "ebit": "EBIT",
+  "interest": "Nettoräntekostnad",
+  "tax": "Inkomstskattekostnad",
+  "da": "Avskrivningar på materiella och immateriella tillgångar",
+  "revenue": "Omsättning (valfritt)",
+  "hint": "Använd samma period, valuta och skala. Ange 0 för kostnader som inte gäller.",
+  "signs": "Ange negativa belopp för förlust, nettoränteintäkt eller skatteförmån.",
+  "invalid": "Ange högst 15 siffror utan tusentalsavgränsare.",
+  "nonnegative": "Ange noll eller en positiv kostnad.",
+  "positive": "Ange positiv omsättning eller lämna fältet tomt.",
+  "margin": "EBITDA-marginal",
+  "empty": "Fyll i de obligatoriska beloppen för att se beräkningen.",
+  "clear": "Rensa",
+  "example": "Ladda exempel",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

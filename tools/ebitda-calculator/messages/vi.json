@@ -1,0 +1,21 @@
+{
+  "start": "Bắt đầu từ",
+  "net": "Lợi nhuận sau thuế",
+  "ebit": "EBIT",
+  "interest": "Chi phí lãi vay thuần",
+  "tax": "Chi phí thuế thu nhập",
+  "da": "Khấu hao và phân bổ (D&A)",
+  "revenue": "Doanh thu (không bắt buộc)",
+  "hint": "Dùng cùng kỳ, loại tiền và đơn vị. Nhập 0 cho khoản chi phí không phát sinh.",
+  "signs": "Nhập số âm cho khoản lỗ ròng, thu nhập lãi thuần hoặc lợi ích thuế thu nhập.",
+  "invalid": "Nhập tối đa 15 chữ số, không dùng dấu phân cách hàng nghìn.",
+  "nonnegative": "Nhập chi phí bằng 0 hoặc số dương.",
+  "positive": "Nhập doanh thu dương hoặc để trống.",
+  "margin": "Biên EBITDA",
+  "empty": "Điền các số liệu bắt buộc để xem kết quả.",
+  "clear": "Xóa",
+  "example": "Tải ví dụ",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

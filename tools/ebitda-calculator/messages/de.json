@@ -1,0 +1,21 @@
+{
+  "start": "Ausgangspunkt",
+  "net": "Jahresüberschuss",
+  "ebit": "EBIT",
+  "interest": "Nettozinsaufwand",
+  "tax": "Ertragsteueraufwand",
+  "da": "Abschreibungen auf Sachanlagen und immaterielle Vermögenswerte",
+  "revenue": "Umsatz (optional)",
+  "hint": "Verwenden Sie denselben Zeitraum, dieselbe Währung und dieselbe Größenordnung. Geben Sie 0 für nicht anfallende Aufwendungen ein.",
+  "signs": "Geben Sie einen Verlust, Nettozinsertrag oder Steuerertrag als negative Zahl ein.",
+  "invalid": "Geben Sie höchstens 15 Ziffern ohne Tausendertrennzeichen ein.",
+  "nonnegative": "Geben Sie null oder einen positiven Aufwand ein.",
+  "positive": "Geben Sie einen positiven Umsatz ein oder lassen Sie das Feld leer.",
+  "margin": "EBITDA-Marge",
+  "empty": "Füllen Sie die Pflichtfelder aus, um die Berechnung zu sehen.",
+  "clear": "Löschen",
+  "example": "Beispiel laden",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

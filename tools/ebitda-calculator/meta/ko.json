@@ -1,0 +1,4 @@
+{
+  "name": "EBITDA 계산기",
+  "description": "당기순이익 또는 EBIT로 EBITDA와 EBITDA 마진을 계산하고 순이자, 법인세, 감가상각 및 무형자산상각의 영향을 확인합니다."
+}

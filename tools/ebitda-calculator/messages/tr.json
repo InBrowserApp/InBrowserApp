@@ -1,0 +1,21 @@
+{
+  "start": "Başlangıç değeri",
+  "net": "Net kâr",
+  "ebit": "EBIT",
+  "interest": "Net faiz gideri",
+  "tax": "Gelir vergisi gideri",
+  "da": "Amortisman ve itfa payları (D&A)",
+  "revenue": "Hasılat (isteğe bağlı)",
+  "hint": "Aynı dönemi, para birimini ve ölçeği kullanın. Geçerli olmayan giderler için 0 girin.",
+  "signs": "Zarar, net faiz geliri veya vergi avantajı için negatif tutar girin.",
+  "invalid": "Binlik ayırıcı kullanmadan en fazla 15 rakam girin.",
+  "nonnegative": "Sıfır veya pozitif gider girin.",
+  "positive": "Pozitif hasılat girin veya boş bırakın.",
+  "margin": "FAVÖK marjı",
+  "empty": "Hesaplamayı görmek için gerekli tutarları doldurun.",
+  "clear": "Temizle",
+  "example": "Örnek yükle",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}

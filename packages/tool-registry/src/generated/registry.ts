@@ -58415,6 +58415,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "ebitda-calculator",
+    category: "finance",
+    icon: "chart-no-axes-column-increasing",
+    tags: [
+      "EBITDA margin",
+      "EBIT",
+      "net income",
+      "earnings before interest taxes depreciation and amortization",
+      "profitability",
+      "D&A",
+      "income statement",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة EBITDA",
+        description:
+          "احسب EBITDA وهامش EBITDA من صافي الربح أو EBIT. تعرّف على أثر صافي مصروف الفائدة وضرائب الدخل والإهلاك والإطفاء في النتيجة.",
+      },
+      de: {
+        name: "EBITDA-Rechner",
+        description:
+          "Berechnen Sie EBITDA und EBITDA-Marge aus Jahresüberschuss oder EBIT. Sehen Sie, wie Nettozinsaufwand, Ertragsteuern und Abschreibungen das Ergebnis beeinflussen.",
+      },
+      en: {
+        name: "EBITDA Calculator",
+        description:
+          "Calculate EBITDA and EBITDA margin from net income or EBIT. See how net interest, income taxes, depreciation and amortization affect the result.",
+      },
+      es: {
+        name: "Calculadora de EBITDA",
+        description:
+          "Calcula el EBITDA y su margen a partir del beneficio neto o el EBIT. Comprueba el efecto de los intereses netos, los impuestos y las amortizaciones.",
+      },
+      fr: {
+        name: "Calculateur d’EBITDA",
+        description:
+          "Calculez l’EBITDA et sa marge à partir du résultat net ou de l’EBIT. Découvrez l’effet des intérêts nets, des impôts et des amortissements.",
+      },
+      he: {
+        name: "מחשבון EBITDA",
+        description:
+          "חשבו EBITDA ושיעור EBITDA מתוך הרווח הנקי או EBIT. בדקו כיצד הוצאות ריבית נטו, מסים, פחת והפחתות משפיעים על התוצאה.",
+      },
+      hi: {
+        name: "EBITDA कैलकुलेटर",
+        description:
+          "शुद्ध आय या EBIT से EBITDA और EBITDA मार्जिन की गणना करें। देखें कि शुद्ध ब्याज खर्च, आयकर, मूल्यह्रास और परिशोधन परिणाम को कैसे प्रभावित करते हैं।",
+      },
+      id: {
+        name: "Kalkulator EBITDA",
+        description:
+          "Hitung EBITDA dan margin EBITDA dari laba bersih atau EBIT. Lihat pengaruh beban bunga neto, pajak penghasilan, depresiasi, dan amortisasi.",
+      },
+      it: {
+        name: "Calcolatore EBITDA",
+        description:
+          "Calcola EBITDA e margine EBITDA a partire dall’utile netto o dall’EBIT. Scopri l’effetto di interessi netti, imposte e ammortamenti.",
+      },
+      ja: {
+        name: "EBITDA計算機",
+        description:
+          "当期純利益またはEBITからEBITDAとEBITDAマージンを計算。純支払利息、法人税、減価償却費の影響を確認できます。",
+      },
+      ko: {
+        name: "EBITDA 계산기",
+        description:
+          "당기순이익 또는 EBIT로 EBITDA와 EBITDA 마진을 계산하고 순이자, 법인세, 감가상각 및 무형자산상각의 영향을 확인합니다.",
+      },
+      ms: {
+        name: "Kalkulator EBITDA",
+        description:
+          "Kira EBITDA dan margin EBITDA daripada pendapatan bersih atau EBIT. Lihat kesan faedah bersih, cukai pendapatan, susut nilai dan pelunasan.",
+      },
+      nl: {
+        name: "EBITDA-calculator",
+        description:
+          "Bereken EBITDA en de EBITDA-marge op basis van nettowinst of EBIT. Bekijk het effect van netto rentelasten, winstbelasting en afschrijvingen.",
+      },
+      no: {
+        name: "EBITDA-kalkulator",
+        description:
+          "Beregn EBITDA og EBITDA-margin fra nettoresultat eller EBIT. Se hvordan netto rentekostnader, inntektsskatt og avskrivninger påvirker resultatet.",
+      },
+      pl: {
+        name: "Kalkulator EBITDA",
+        description:
+          "Oblicz EBITDA i marżę EBITDA na podstawie zysku netto lub EBIT. Sprawdź wpływ odsetek netto, podatku dochodowego i amortyzacji na wynik.",
+      },
+      pt: {
+        name: "Calculadora de EBITDA",
+        description:
+          "Calcule o EBITDA e a margem EBITDA a partir do resultado líquido ou do EBIT. Veja o efeito dos juros líquidos, impostos e depreciações e amortizações.",
+      },
+      ru: {
+        name: "Калькулятор EBITDA",
+        description:
+          "Рассчитайте EBITDA и рентабельность EBITDA по чистой прибыли или EBIT. Узнайте, как чистые процентные расходы, налог на прибыль и амортизация влияют на результат.",
+      },
+      sv: {
+        name: "EBITDA-kalkylator",
+        description:
+          "Beräkna EBITDA och EBITDA-marginal från nettoresultat eller EBIT. Se hur nettoräntekostnader, inkomstskatt och avskrivningar påverkar resultatet.",
+      },
+      th: {
+        name: "เครื่องคำนวณ EBITDA",
+        description:
+          "คำนวณ EBITDA และอัตรากำไร EBITDA จากกำไรสุทธิหรือ EBIT พร้อมดูผลของดอกเบี้ยสุทธิ ภาษี ค่าเสื่อมราคาและค่าตัดจำหน่าย",
+      },
+      tr: {
+        name: "FAVÖK Hesaplama",
+        description:
+          "Net kâr veya EBIT üzerinden FAVÖK ve FAVÖK marjını hesaplayın. Net faiz gideri, gelir vergisi, amortisman ve itfa paylarının sonucu nasıl etkilediğini görün.",
+      },
+      vi: {
+        name: "Công cụ tính EBITDA",
+        description:
+          "Tính EBITDA và biên EBITDA từ lợi nhuận sau thuế hoặc EBIT. Xem ảnh hưởng của lãi vay thuần, thuế thu nhập, khấu hao và phân bổ.",
+      },
+      "zh-CN": {
+        name: "EBITDA 计算器",
+        description:
+          "根据净利润或 EBIT 计算 EBITDA 和 EBITDA 利润率，了解净利息、所得税、折旧和摊销对结果的影响。",
+      },
+      "zh-TW": {
+        name: "EBITDA 計算機",
+        description:
+          "根據淨利或 EBIT 計算 EBITDA 和 EBITDA 利潤率，了解淨利息、所得稅、折舊及攤銷對結果的影響。",
+      },
+    },
+    relatedTools: [
+      "free-cash-flow-calculator",
+      "gross-margin-markup-calculator",
+      "depreciation-calculator",
+      "pe-ratio-calculator",
+    ],
+  },
+  {
     slug: "ebook-text-html-export",
     category: "ebook",
     icon: "book-open",
@@ -272466,6 +272603,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "ofd-invoice-extractor",
       "pdf-viewer",
       "extract-pdf-attachments",
+    ],
+  },
+  "ebitda-calculator": {
+    slug: "ebitda-calculator",
+    category: "finance",
+    icon: "chart-no-axes-column-increasing",
+    tags: [
+      "EBITDA margin",
+      "EBIT",
+      "net income",
+      "earnings before interest taxes depreciation and amortization",
+      "profitability",
+      "D&A",
+      "income statement",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة EBITDA",
+        description:
+          "احسب EBITDA وهامش EBITDA من صافي الربح أو EBIT. تعرّف على أثر صافي مصروف الفائدة وضرائب الدخل والإهلاك والإطفاء في النتيجة.",
+      },
+      de: {
+        name: "EBITDA-Rechner",
+        description:
+          "Berechnen Sie EBITDA und EBITDA-Marge aus Jahresüberschuss oder EBIT. Sehen Sie, wie Nettozinsaufwand, Ertragsteuern und Abschreibungen das Ergebnis beeinflussen.",
+      },
+      en: {
+        name: "EBITDA Calculator",
+        description:
+          "Calculate EBITDA and EBITDA margin from net income or EBIT. See how net interest, income taxes, depreciation and amortization affect the result.",
+      },
+      es: {
+        name: "Calculadora de EBITDA",
+        description:
+          "Calcula el EBITDA y su margen a partir del beneficio neto o el EBIT. Comprueba el efecto de los intereses netos, los impuestos y las amortizaciones.",
+      },
+      fr: {
+        name: "Calculateur d’EBITDA",
+        description:
+          "Calculez l’EBITDA et sa marge à partir du résultat net ou de l’EBIT. Découvrez l’effet des intérêts nets, des impôts et des amortissements.",
+      },
+      he: {
+        name: "מחשבון EBITDA",
+        description:
+          "חשבו EBITDA ושיעור EBITDA מתוך הרווח הנקי או EBIT. בדקו כיצד הוצאות ריבית נטו, מסים, פחת והפחתות משפיעים על התוצאה.",
+      },
+      hi: {
+        name: "EBITDA कैलकुलेटर",
+        description:
+          "शुद्ध आय या EBIT से EBITDA और EBITDA मार्जिन की गणना करें। देखें कि शुद्ध ब्याज खर्च, आयकर, मूल्यह्रास और परिशोधन परिणाम को कैसे प्रभावित करते हैं।",
+      },
+      id: {
+        name: "Kalkulator EBITDA",
+        description:
+          "Hitung EBITDA dan margin EBITDA dari laba bersih atau EBIT. Lihat pengaruh beban bunga neto, pajak penghasilan, depresiasi, dan amortisasi.",
+      },
+      it: {
+        name: "Calcolatore EBITDA",
+        description:
+          "Calcola EBITDA e margine EBITDA a partire dall’utile netto o dall’EBIT. Scopri l’effetto di interessi netti, imposte e ammortamenti.",
+      },
+      ja: {
+        name: "EBITDA計算機",
+        description:
+          "当期純利益またはEBITからEBITDAとEBITDAマージンを計算。純支払利息、法人税、減価償却費の影響を確認できます。",
+      },
+      ko: {
+        name: "EBITDA 계산기",
+        description:
+          "당기순이익 또는 EBIT로 EBITDA와 EBITDA 마진을 계산하고 순이자, 법인세, 감가상각 및 무형자산상각의 영향을 확인합니다.",
+      },
+      ms: {
+        name: "Kalkulator EBITDA",
+        description:
+          "Kira EBITDA dan margin EBITDA daripada pendapatan bersih atau EBIT. Lihat kesan faedah bersih, cukai pendapatan, susut nilai dan pelunasan.",
+      },
+      nl: {
+        name: "EBITDA-calculator",
+        description:
+          "Bereken EBITDA en de EBITDA-marge op basis van nettowinst of EBIT. Bekijk het effect van netto rentelasten, winstbelasting en afschrijvingen.",
+      },
+      no: {
+        name: "EBITDA-kalkulator",
+        description:
+          "Beregn EBITDA og EBITDA-margin fra nettoresultat eller EBIT. Se hvordan netto rentekostnader, inntektsskatt og avskrivninger påvirker resultatet.",
+      },
+      pl: {
+        name: "Kalkulator EBITDA",
+        description:
+          "Oblicz EBITDA i marżę EBITDA na podstawie zysku netto lub EBIT. Sprawdź wpływ odsetek netto, podatku dochodowego i amortyzacji na wynik.",
+      },
+      pt: {
+        name: "Calculadora de EBITDA",
+        description:
+          "Calcule o EBITDA e a margem EBITDA a partir do resultado líquido ou do EBIT. Veja o efeito dos juros líquidos, impostos e depreciações e amortizações.",
+      },
+      ru: {
+        name: "Калькулятор EBITDA",
+        description:
+          "Рассчитайте EBITDA и рентабельность EBITDA по чистой прибыли или EBIT. Узнайте, как чистые процентные расходы, налог на прибыль и амортизация влияют на результат.",
+      },
+      sv: {
+        name: "EBITDA-kalkylator",
+        description:
+          "Beräkna EBITDA och EBITDA-marginal från nettoresultat eller EBIT. Se hur nettoräntekostnader, inkomstskatt och avskrivningar påverkar resultatet.",
+      },
+      th: {
+        name: "เครื่องคำนวณ EBITDA",
+        description:
+          "คำนวณ EBITDA และอัตรากำไร EBITDA จากกำไรสุทธิหรือ EBIT พร้อมดูผลของดอกเบี้ยสุทธิ ภาษี ค่าเสื่อมราคาและค่าตัดจำหน่าย",
+      },
+      tr: {
+        name: "FAVÖK Hesaplama",
+        description:
+          "Net kâr veya EBIT üzerinden FAVÖK ve FAVÖK marjını hesaplayın. Net faiz gideri, gelir vergisi, amortisman ve itfa paylarının sonucu nasıl etkilediğini görün.",
+      },
+      vi: {
+        name: "Công cụ tính EBITDA",
+        description:
+          "Tính EBITDA và biên EBITDA từ lợi nhuận sau thuế hoặc EBIT. Xem ảnh hưởng của lãi vay thuần, thuế thu nhập, khấu hao và phân bổ.",
+      },
+      "zh-CN": {
+        name: "EBITDA 计算器",
+        description:
+          "根据净利润或 EBIT 计算 EBITDA 和 EBITDA 利润率，了解净利息、所得税、折旧和摊销对结果的影响。",
+      },
+      "zh-TW": {
+        name: "EBITDA 計算機",
+        description:
+          "根據淨利或 EBIT 計算 EBITDA 和 EBITDA 利潤率，了解淨利息、所得稅、折舊及攤銷對結果的影響。",
+      },
+    },
+    relatedTools: [
+      "free-cash-flow-calculator",
+      "gross-margin-markup-calculator",
+      "depreciation-calculator",
+      "pe-ratio-calculator",
     ],
   },
   "ebook-text-html-export": {

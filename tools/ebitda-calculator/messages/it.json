@@ -1,0 +1,21 @@
+{
+  "start": "Parti da",
+  "net": "Utile netto",
+  "ebit": "EBIT",
+  "interest": "Oneri finanziari netti per interessi",
+  "tax": "Imposte sul reddito",
+  "da": "Ammortamenti di attività materiali e immateriali",
+  "revenue": "Ricavi (facoltativo)",
+  "hint": "Usa lo stesso periodo, la stessa valuta e la stessa scala. Inserisci 0 per ogni costo non applicabile.",
+  "signs": "Inserisci valori negativi per una perdita, interessi attivi netti o un beneficio fiscale.",
+  "invalid": "Inserisci al massimo 15 cifre senza separatori delle migliaia.",
+  "nonnegative": "Inserisci un costo pari a zero o positivo.",
+  "positive": "Inserisci ricavi positivi o lascia il campo vuoto.",
+  "margin": "Margine EBITDA",
+  "empty": "Compila gli importi obbligatori per vedere il calcolo.",
+  "clear": "Cancella",
+  "example": "Carica esempio",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

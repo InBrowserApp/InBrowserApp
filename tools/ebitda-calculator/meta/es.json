@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de EBITDA",
+  "description": "Calcula el EBITDA y su margen a partir del beneficio neto o el EBIT. Comprueba el efecto de los intereses netos, los impuestos y las amortizaciones."
+}

@@ -582,6 +582,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "dxf-viewer": () => import("@tool/dxf-viewer/page"),
   "dynamic-geometry": () => import("@tool/dynamic-geometry/page"),
   "e-invoice-viewer": () => import("@tool/e-invoice-viewer/page"),
+  "ebitda-calculator": () => import("@tool/ebitda-calculator/page"),
   "ebook-text-html-export": () => import("@tool/ebook-text-html-export/page"),
   "edit-list-to-csv": () => import("@tool/edit-list-to-csv/page"),
   "edpi-calculator": () => import("@tool/edpi-calculator/page"),

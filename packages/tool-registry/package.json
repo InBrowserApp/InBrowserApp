@@ -439,6 +439,7 @@
     "@tool/dxf-viewer": "workspace:*",
     "@tool/dynamic-geometry": "workspace:*",
     "@tool/e-invoice-viewer": "workspace:*",
+    "@tool/ebitda-calculator": "workspace:*",
     "@tool/ebook-text-html-export": "workspace:*",
     "@tool/edit-list-to-csv": "workspace:*",
     "@tool/edpi-calculator": "workspace:*",
