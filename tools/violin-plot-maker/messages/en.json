@@ -1,6 +1,7 @@
 {
   "data": "Sample data",
   "hint": "Paste one group per column. Use tabs or semicolons between groups. Leave missing values blank.",
+  "csvHint": "The data is shown as one group. If commas separate columns in your CSV, choose Comma as the separator.",
   "names": "First row contains group names",
   "delimiter": "Separator",
   "auto": "Automatic",

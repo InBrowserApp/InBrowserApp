@@ -1,6 +1,7 @@
 {
   "data": "Dati dei campioni",
   "hint": "Incolla un gruppo per colonna. Separa i gruppi con tabulazioni o punti e virgola. Lascia vuote le celle senza dati.",
+  "csvHint": "I dati sono mostrati come un unico gruppo. Se le colonne del CSV sono separate da virgole, scegli «Virgola» come separatore.",
   "names": "La prima riga contiene i nomi dei gruppi",
   "delimiter": "Separatore",
   "auto": "Automatico",

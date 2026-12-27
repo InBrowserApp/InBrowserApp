@@ -1,6 +1,7 @@
 {
   "data": "Datos de las muestras",
   "hint": "Pega un grupo por columna. Separa los grupos con tabulaciones o puntos y coma. Deja vacías las celdas sin datos.",
+  "csvHint": "Los datos se muestran como un solo grupo. Si las columnas del CSV están separadas por comas, elige «Coma» como separador.",
   "names": "La primera fila contiene los nombres de los grupos",
   "delimiter": "Separador",
   "auto": "Automático",

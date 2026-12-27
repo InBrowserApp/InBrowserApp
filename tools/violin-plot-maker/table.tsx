@@ -1,4 +1,4 @@
-import type { Group } from "./core/plot"
+import { SCALE, type Group } from "./core/plot"
 import type { Messages } from "./client"
 
 const stats = [
@@ -33,7 +33,7 @@ export function Values({
   function value(g: Group, k: (typeof stats)[number]) {
     if (k === "count") return number(g.count)
     if (k === "bandwidth")
-      return g.base ? bandwidth((g.base * factor) / 10000) : "—"
+      return g.base ? bandwidth((g.base * factor) / SCALE) : "—"
     return format(g[k])
   }
   return (

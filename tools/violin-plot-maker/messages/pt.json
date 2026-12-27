@@ -1,6 +1,7 @@
 {
   "data": "Dados das amostras",
   "hint": "Cole um grupo por coluna. Separe os grupos com tabulação ou ponto e vírgula. Deixe as células sem dados em branco.",
+  "csvHint": "Os dados aparecem em um único grupo. Se as colunas do CSV estiverem separadas por vírgulas, escolha “Vírgula” como separador.",
   "names": "A primeira linha contém os nomes dos grupos",
   "delimiter": "Separador",
   "auto": "Automático",

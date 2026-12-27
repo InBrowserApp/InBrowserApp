@@ -13,7 +13,14 @@ import {
 import { chartPng, chartSvg } from "@workspace/ui/lib/chart-export"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { Input } from "@workspace/ui/components/ui/input"
-import { analyze, label, sample, delimiters, type Options } from "./core/plot"
+import {
+  analyze,
+  label,
+  sample,
+  SCALE,
+  delimiters,
+  type Options,
+} from "./core/plot"
 import { Plot } from "./chart"
 import { Values } from "./table"
 import type english from "./messages/en.json"
@@ -53,7 +60,7 @@ export default function ViolinPlotMaker({
     useGrouping: false,
     maximumFractionDigits: 6,
   }).format
-  const format = (value: number) => number(value / 10000)
+  const format = (value: number) => number(value / SCALE)
   const invalid = result.kind !== "valid" && result.kind !== "empty"
   const empty = !text.trim()
   const zoomLabel = zoomed ? m.zoomOut : m.zoomIn
@@ -115,6 +122,17 @@ export default function ViolinPlotMaker({
         />
         <p id={id + "hint"} className="text-sm text-muted-foreground">
           {m.hint}
+          {result.kind === "valid" &&
+            result.groups.length === 1 &&
+            options.delimiter === "auto" &&
+            text.includes(",") && (
+              <span
+                role="status"
+                className="mt-2 block font-medium text-foreground"
+              >
+                {m.csvHint}
+              </span>
+            )}
         </p>
         {result.kind !== "valid" && (
           <p

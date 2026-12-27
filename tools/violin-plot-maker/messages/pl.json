@@ -1,6 +1,7 @@
 {
   "data": "Dane z prób",
   "hint": "Wklej każdą grupę w osobnej kolumnie. Oddziel kolumny tabulatorami lub średnikami. Brakujące wartości pozostaw puste.",
+  "csvHint": "Dane są wyświetlane jako jedna grupa. Jeśli kolumny w pliku CSV są rozdzielone przecinkami, wybierz separator „Przecinek”.",
   "names": "Pierwszy wiersz zawiera nazwy grup",
   "delimiter": "Separator",
   "auto": "Automatyczny",

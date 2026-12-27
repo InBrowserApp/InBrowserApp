@@ -1,6 +1,7 @@
 {
   "data": "Stichprobendaten",
   "hint": "Füge jede Gruppe in eine eigene Spalte ein. Trenne Gruppen mit Tabulatoren oder Semikolons. Lass Zellen für fehlende Werte leer.",
+  "csvHint": "Die Daten werden als eine Gruppe angezeigt. Wenn Kommas die Spalten deiner CSV-Datei trennen, wähle „Komma“ als Trennzeichen.",
   "names": "Erste Zeile enthält Gruppennamen",
   "delimiter": "Trennzeichen",
   "auto": "Automatisch",

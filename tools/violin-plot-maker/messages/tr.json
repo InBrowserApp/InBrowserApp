@@ -1,6 +1,7 @@
 {
   "data": "Örneklem verileri",
   "hint": "Her grubu ayrı bir sütuna yapıştırın. Grupları sekmeyle veya noktalı virgülle ayırın. Eksik değerleri boş bırakın.",
+  "csvHint": "Veriler tek bir grup olarak gösteriliyor. CSV dosyanızdaki sütunlar virgülle ayrılmışsa ayırıcı olarak “Virgül” seçin.",
   "names": "İlk satır grup adlarını içeriyor",
   "delimiter": "Ayırıcı",
   "auto": "Otomatik",

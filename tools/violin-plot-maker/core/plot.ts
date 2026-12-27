@@ -1,6 +1,7 @@
 import { parseCsv } from "@workspace/record-csv/table"
 import { parseDecimalText } from "@workspace/localized-number"
 
+export const SCALE = 10_000
 export const delimiters = { auto: "", tab: "\t", semi: ";", comma: "," }
 export type Options = { names: boolean; delimiter: keyof typeof delimiters }
 
@@ -84,7 +85,7 @@ export function analyze(
       )
         return { kind: "invalid", row, column: i + 1 } as const
       // Integer ten-thousandths preserve small differences at large offsets.
-      columns[i]!.push(Math.round(Number(parsed.value) * 10000) || 0)
+      columns[i]!.push(Math.round(Number(parsed.value) * SCALE) || 0)
     }
   }
   if (columns.some((col) => !col.length)) return empty
@@ -111,6 +112,7 @@ function summarize(name: string, values: number[]) {
   return {
     name,
     values,
+    offsets,
     count,
     min,
     max,
@@ -123,13 +125,12 @@ function summarize(name: string, values: number[]) {
 
 export type Group = ReturnType<typeof summarize>
 export function density(group: Group, factor: number) {
-  const { min, max, values, base } = group
+  const { min, max, offsets, base } = group
   const bandwidth = base * factor
   if (!bandwidth) return []
   // Sample narrow kernels more closely even when an outlier extends the range.
   const span = max - min
   const steps = Math.max(128, Math.ceil((8 * span) / bandwidth))
-  const offsets = values.map((v) => v - min)
   const curve = Array.from({ length: steps + 1 }, (_, i) => {
     const x = (i * span) / steps
     let sum = 0

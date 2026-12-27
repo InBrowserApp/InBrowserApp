@@ -1,6 +1,7 @@
 {
   "data": "Data sampel",
   "hint": "Tampal satu kumpulan setiap lajur. Asingkan kumpulan dengan tab atau koma bertitik. Biarkan sel tanpa data kosong.",
+  "csvHint": "Data dipaparkan sebagai satu kumpulan. Jika lajur dalam fail CSV dipisahkan dengan koma, pilih “Koma” sebagai pemisah.",
   "names": "Baris pertama mengandungi nama kumpulan",
   "delimiter": "Pemisah",
   "auto": "Automatik",

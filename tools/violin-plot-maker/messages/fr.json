@@ -1,6 +1,7 @@
 {
   "data": "Données des échantillons",
   "hint": "Collez un groupe par colonne. Séparez les groupes par des tabulations ou des points-virgules. Laissez vides les cellules sans valeur.",
+  "csvHint": "Les données apparaissent dans un seul groupe. Si les colonnes du CSV sont séparées par des virgules, choisissez « Virgule » comme séparateur.",
   "names": "La première ligne contient les noms des groupes",
   "delimiter": "Séparateur",
   "auto": "Automatique",

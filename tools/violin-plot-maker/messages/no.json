@@ -1,6 +1,7 @@
 {
   "data": "Utvalgsdata",
   "hint": "Lim inn én gruppe per kolonne. Skill gruppene med tabulator eller semikolon. La celler med manglende verdier stå tomme.",
+  "csvHint": "Dataene vises som én gruppe. Hvis kolonnene i CSV-filen er skilt med komma, velger du «Komma» som skilletegn.",
   "names": "Første rad inneholder gruppenavn",
   "delimiter": "Skilletegn",
   "auto": "Automatisk",

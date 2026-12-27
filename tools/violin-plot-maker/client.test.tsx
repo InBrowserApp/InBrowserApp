@@ -160,3 +160,19 @@ test("recovers after a failed download", async () => {
   click(m.svg)
   expect(downloadBlob).toHaveBeenCalledWith(expect.any(Blob), "violin-plot.svg")
 })
+
+test("clarifies decimal commas before an explicit CSV separator change", () => {
+  render(<Plotter messages={m} lang="de" />)
+  toggle(m.names)
+  edit("A,B\n1,2\n3,4")
+  expect(screen.getByRole("status").textContent).toBe(m.csvHint)
+  expect(screen.getByRole("table").textContent).toContain("1,2")
+  expect(screen.getByRole("img").querySelectorAll("path")).toHaveLength(1)
+  fireEvent.change(screen.getByRole("combobox"), { target: { value: "comma" } })
+  expect(screen.queryByRole("status")).toBeNull()
+  expect(screen.getByRole("img").querySelectorAll("path")).toHaveLength(2)
+  expect(screen.getAllByRole("rowheader").map((e) => e.textContent)).toEqual([
+    "A",
+    "B",
+  ])
+})

@@ -1,6 +1,7 @@
 {
   "data": "Data sampel",
   "hint": "Tempel satu kelompok per kolom. Pisahkan kelompok dengan tab atau titik koma. Biarkan sel tanpa data tetap kosong.",
+  "csvHint": "Data ditampilkan sebagai satu kelompok. Jika kolom dalam CSV dipisahkan dengan koma, pilih “Koma” sebagai pemisah.",
   "names": "Baris pertama berisi nama kelompok",
   "delimiter": "Pemisah",
   "auto": "Otomatis",

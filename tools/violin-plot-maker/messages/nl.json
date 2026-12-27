@@ -1,6 +1,7 @@
 {
   "data": "Steekproefgegevens",
   "hint": "Plak één groep per kolom. Scheid groepen met tabs of puntkomma’s. Laat cellen voor ontbrekende waarden leeg.",
+  "csvHint": "De gegevens worden als één groep weergegeven. Als de kolommen in je CSV-bestand door komma’s zijn gescheiden, kies je ‘Komma’ als scheidingsteken.",
   "names": "Eerste rij bevat groepsnamen",
   "delimiter": "Scheidingsteken",
   "auto": "Automatisch",

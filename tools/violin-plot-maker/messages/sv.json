@@ -1,6 +1,7 @@
 {
   "data": "Stickprovsdata",
   "hint": "Klistra in en grupp per kolumn. Avgränsa grupperna med tabb eller semikolon. Lämna celler med saknade värden tomma.",
+  "csvHint": "Alla data visas som en enda grupp. Om kolumnerna i CSV-filen är avgränsade med kommatecken väljer du ”Komma” som avgränsare.",
   "names": "Första raden innehåller gruppnamn",
   "delimiter": "Avgränsare",
   "auto": "Automatisk",

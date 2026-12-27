@@ -1,6 +1,7 @@
 {
   "data": "Dữ liệu mẫu",
   "hint": "Dán mỗi nhóm vào một cột. Phân cách các nhóm bằng tab hoặc dấu chấm phẩy. Để trống ô thiếu dữ liệu.",
+  "csvHint": "Dữ liệu đang hiển thị thành một nhóm. Nếu tệp CSV dùng dấu phẩy để phân cách các cột, hãy chọn “Dấu phẩy” làm dấu phân cách.",
   "names": "Hàng đầu chứa tên nhóm",
   "delimiter": "Dấu phân cách",
   "auto": "Tự động",
