@@ -1,0 +1,23 @@
+{
+  "shape": "Duct shape",
+  "rect": "Rectangular",
+  "round": "Round",
+  "solve": "Calculate",
+  "flow": "Airflow",
+  "speed": "Average air velocity",
+  "width": "Inside width",
+  "height": "Inside height",
+  "diameter": "Inside diameter",
+  "unit": "Unit for {field}",
+  "area": "Clear cross-sectional area",
+  "hint": "Measure the opening inside any duct lining.",
+  "sizing": "Check pressure losses and available sizes separately.",
+  "empty": "Enter the known values to see the result.",
+  "invalid": "Enter nonnegative numbers up to 20 characters without thousands separators. Dimensions must be positive.",
+  "positive": "Airflow and velocity must both be positive to calculate a dimension.",
+  "copy": "Copy result",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "clear": "Clear",
+  "example": "Load example"
+}

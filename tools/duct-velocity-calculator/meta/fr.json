@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de vitesse d’air en gaine",
+  "description": "Calculez la vitesse moyenne de l’air à partir du débit en m³/h ou CFM et de la section de la gaine. Trouvez aussi le débit, la hauteur ou le diamètre."
+}

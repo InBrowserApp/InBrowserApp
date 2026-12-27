@@ -1,0 +1,23 @@
+{
+  "shape": "Forme de la gaine",
+  "rect": "Rectangulaire",
+  "round": "Ronde",
+  "solve": "Calculer",
+  "flow": "Débit d’air",
+  "speed": "Vitesse moyenne de l’air",
+  "width": "Largeur intérieure",
+  "height": "Hauteur intérieure",
+  "diameter": "Diamètre intérieur",
+  "unit": "Unité pour {field}",
+  "area": "Section libre",
+  "hint": "Mesurez l’ouverture à l’intérieur de tout revêtement de la gaine.",
+  "sizing": "Vérifiez séparément les pertes de charge et les tailles disponibles.",
+  "empty": "Saisissez les valeurs connues pour afficher le résultat.",
+  "invalid": "Saisissez des nombres positifs ou nuls de 20 caractères maximum, sans séparateur de milliers. Les dimensions doivent être positives.",
+  "positive": "Le débit et la vitesse doivent être positifs pour calculer une dimension.",
+  "copy": "Copier le résultat",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "clear": "Effacer",
+  "example": "Charger un exemple"
+}

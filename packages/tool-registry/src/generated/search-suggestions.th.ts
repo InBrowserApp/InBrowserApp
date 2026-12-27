@@ -1853,6 +1853,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dscr-calculator",
   },
   {
+    category: "science",
+    name: "เครื่องคำนวณความเร็วลมในท่อลม",
+    slug: "duct-velocity-calculator",
+  },
+  {
     category: "developer",
     name: "ค้นหาไฟล์ซ้ำ",
     slug: "duplicate-file-finder",

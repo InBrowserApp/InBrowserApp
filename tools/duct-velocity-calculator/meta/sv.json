@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna lufthastighet i ventilationskanaler",
+  "description": "Beräkna lufthastigheten utifrån luftflödet i m³/h eller CFM och kanalens tvärsnittsarea. Du kan också räkna ut flöde, höjd eller diameter."
+}

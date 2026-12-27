@@ -48327,6 +48327,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "duct-velocity-calculator",
+    category: "science",
+    icon: "wind",
+    tags: [
+      "duct velocity calculator",
+      "airflow calculator",
+      "CFM to FPM",
+      "HVAC duct sizing",
+      "round duct",
+      "rectangular duct",
+      "air speed",
+      "ventilation",
+      "m³/h",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة سرعة الهواء في مجرى الهواء",
+        description:
+          "احسب سرعة الهواء أو تدفقه في مجاري الهواء الدائرية والمستطيلة، وحوّل الوحدات أو احسب الأبعاد لسرعة مستهدفة.",
+      },
+      de: {
+        name: "Luftgeschwindigkeit im Kanal berechnen",
+        description:
+          "Berechnen Sie Luftgeschwindigkeit, Volumenstrom oder Innenmaße für runde und rechteckige Lüftungskanäle mit Angaben in m³/h oder CFM.",
+      },
+      en: {
+        name: "Duct Velocity Calculator",
+        description:
+          "Use duct dimensions and airflow in CFM or m³/h to find average air velocity in ft/min and m/s. Solve for flow or size in round and rectangular ducts.",
+      },
+      es: {
+        name: "Calculadora de velocidad del aire en conductos",
+        description:
+          "Calcula la velocidad del aire a partir del caudal en m³/h o CFM y la sección del conducto. También puedes hallar el caudal, la altura o el diámetro.",
+      },
+      fr: {
+        name: "Calculateur de vitesse d’air en gaine",
+        description:
+          "Calculez la vitesse moyenne de l’air à partir du débit en m³/h ou CFM et de la section de la gaine. Trouvez aussi le débit, la hauteur ou le diamètre.",
+      },
+      he: {
+        name: "מחשבון מהירות אוויר בתעלה",
+        description:
+          "חישוב מהירות האוויר או ספיקתו בתעלות עגולות ומלבניות, המרת יחידות ומציאת מידות לפי מהירות יעד.",
+      },
+      hi: {
+        name: "डक्ट में वायु वेग कैलकुलेटर",
+        description:
+          "गोल और आयताकार डक्ट में वायु वेग या प्रवाह की गणना करें, इकाइयाँ बदलें और लक्षित वेग के लिए डक्ट के आयाम निकालें।",
+      },
+      id: {
+        name: "Kalkulator Kecepatan Udara dalam Saluran",
+        description:
+          "Hitung kecepatan udara dari debit dalam m³/h atau CFM dan luas penampang saluran. Cari juga debit, tinggi atau diameter saluran udara.",
+      },
+      it: {
+        name: "Calcolatore della velocità dell’aria nei condotti",
+        description:
+          "Calcola la velocità media dell’aria dalla portata in m³/h o CFM e dalla sezione del condotto. Ricava anche la portata, l’altezza o il diametro.",
+      },
+      ja: {
+        name: "ダクト風速計算機",
+        description:
+          "風量（m³/h・CFM）と丸ダクト・角ダクトの内寸から平均風速を計算します。風量やダクトの内径、高さも逆算できます。",
+      },
+      ko: {
+        name: "덕트 풍속 계산기",
+        description:
+          "풍량(m³/h 또는 CFM)과 원형 또는 사각 덕트의 내부 치수로 평균 풍속을 계산합니다. 풍량이나 덕트의 내경, 높이도 구할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Halaju Udara dalam Salur",
+        description:
+          "Kira halaju udara berdasarkan kadar aliran dalam m³/h atau CFM dan luas keratan rentas salur. Cari juga kadar aliran, tinggi atau diameter salur.",
+      },
+      nl: {
+        name: "Luchtsnelheid in kanalen berekenen",
+        description:
+          "Bereken de luchtsnelheid uit het luchtdebiet in m³/h of CFM en de kanaaldoorsnede. Bepaal ook het debiet, de hoogte of de diameter.",
+      },
+      no: {
+        name: "Kalkulator for lufthastighet i kanal",
+        description:
+          "Beregn lufthastighet eller luftmengde i runde og rektangulære kanaler, konverter enheter og finn kanalmål for ønsket hastighet.",
+      },
+      pl: {
+        name: "Kalkulator prędkości powietrza w kanale",
+        description:
+          "Oblicz prędkość lub przepływ powietrza w kanałach okrągłych i prostokątnych, przelicz jednostki i dobierz wymiary dla zadanej prędkości.",
+      },
+      pt: {
+        name: "Calculadora de velocidade do ar em dutos",
+        description:
+          "Calcule a velocidade do ar pela vazão em m³/h ou CFM e pela área da seção do duto. Encontre também a vazão, a altura ou o diâmetro.",
+      },
+      ru: {
+        name: "Калькулятор скорости воздуха в воздуховоде",
+        description:
+          "Рассчитайте скорость или расход воздуха в круглых и прямоугольных воздуховодах, преобразуйте единицы и подберите размеры по заданной скорости.",
+      },
+      sv: {
+        name: "Beräkna lufthastighet i ventilationskanaler",
+        description:
+          "Beräkna lufthastigheten utifrån luftflödet i m³/h eller CFM och kanalens tvärsnittsarea. Du kan också räkna ut flöde, höjd eller diameter.",
+      },
+      th: {
+        name: "เครื่องคำนวณความเร็วลมในท่อลม",
+        description:
+          "คำนวณความเร็วลมจากอัตราการไหลในหน่วย m³/h หรือ CFM และพื้นที่หน้าตัดของท่อลม หาค่าอัตราการไหล ความสูง หรือเส้นผ่านศูนย์กลางของท่อได้ด้วย",
+      },
+      tr: {
+        name: "Kanal Hava Hızı Hesaplayıcı",
+        description:
+          "Yuvarlak ve dikdörtgen kanallarda hava hızını veya debisini hesaplayın, birimleri dönüştürün ve hedef hıza göre kanal boyutlarını bulun.",
+      },
+      vi: {
+        name: "Công cụ tính vận tốc gió trong ống gió",
+        description:
+          "Tính vận tốc gió từ lưu lượng theo m³/h hoặc CFM và diện tích tiết diện ống gió. Có thể tính cả lưu lượng, chiều cao hoặc đường kính ống.",
+      },
+      "zh-CN": {
+        name: "风管风速计算器",
+        description:
+          "输入风量和圆形或矩形风管的内部尺寸，计算平均风速。支持 m³/h、CFM、m/s 和 ft/min，也可反算风量、内径或高度。",
+      },
+      "zh-TW": {
+        name: "風管風速計算機",
+        description:
+          "輸入風量和圓形或矩形風管的內部尺寸，計算平均風速。支援 m³/h、CFM、m/s 和 ft/min，也能反推風量、內徑或高度。",
+      },
+    },
+  },
+  {
     slug: "duplicate-file-finder",
     category: "developer",
     icon: "layers",

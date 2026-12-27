@@ -1,0 +1,23 @@
+{
+  "shape": "Bentuk salur",
+  "rect": "Segi empat tepat",
+  "round": "Bulat",
+  "solve": "Kira",
+  "flow": "Kadar aliran udara",
+  "speed": "Halaju udara purata",
+  "width": "Lebar dalaman",
+  "height": "Tinggi dalaman",
+  "diameter": "Diameter dalaman",
+  "unit": "Unit bagi {field}",
+  "area": "Luas keratan rentas bersih",
+  "hint": "Ukur bukaan di sebelah dalam lapisan salur.",
+  "sizing": "Semak kehilangan tekanan dan saiz yang tersedia secara berasingan.",
+  "empty": "Masukkan nilai yang diketahui untuk melihat hasil.",
+  "invalid": "Masukkan nombor bukan negatif sehingga 20 aksara tanpa pemisah ribu. Dimensi mesti positif.",
+  "positive": "Kadar aliran udara dan halaju mesti positif untuk mengira dimensi.",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "clear": "Kosongkan",
+  "example": "Muatkan contoh"
+}

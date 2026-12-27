@@ -1853,6 +1853,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dscr-calculator",
   },
   {
+    category: "science",
+    name: "Kanal Hava Hızı Hesaplayıcı",
+    slug: "duct-velocity-calculator",
+  },
+  {
     category: "developer",
     name: "Yinelenen Dosya Bulucu",
     slug: "duplicate-file-finder",

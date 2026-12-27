@@ -1,0 +1,23 @@
+{
+  "shape": "Bentuk saluran udara",
+  "rect": "Persegi panjang",
+  "round": "Bulat",
+  "solve": "Hitung",
+  "flow": "Debit udara",
+  "speed": "Kecepatan udara rata-rata",
+  "width": "Lebar bagian dalam",
+  "height": "Tinggi bagian dalam",
+  "diameter": "Diameter bagian dalam",
+  "unit": "Satuan untuk {field}",
+  "area": "Luas penampang bersih",
+  "hint": "Ukur bukaan di dalam lapisan saluran udara.",
+  "sizing": "Periksa kehilangan tekanan dan ukuran yang tersedia secara terpisah.",
+  "empty": "Masukkan nilai yang diketahui untuk melihat hasil.",
+  "invalid": "Masukkan angka tidak negatif hingga 20 karakter tanpa pemisah ribuan. Dimensi harus positif.",
+  "positive": "Debit udara dan kecepatan harus positif untuk menghitung dimensi.",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin",
+  "clear": "Hapus",
+  "example": "Muat contoh"
+}

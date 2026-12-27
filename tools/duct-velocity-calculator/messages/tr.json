@@ -1,0 +1,23 @@
+{
+  "shape": "Kanal şekli",
+  "rect": "Dikdörtgen",
+  "round": "Yuvarlak",
+  "solve": "Hesapla",
+  "flow": "Hava debisi",
+  "speed": "Ortalama hava hızı",
+  "width": "İç genişlik",
+  "height": "İç yükseklik",
+  "diameter": "İç çap",
+  "unit": "{field} birimi",
+  "area": "Net kesit alanı",
+  "hint": "Açıklığı kanalın iç kaplaması dahilinde ölçün.",
+  "sizing": "Basınç kayıplarını ve mevcut ölçüleri ayrıca kontrol edin.",
+  "empty": "Sonucu görmek için bilinen değerleri girin.",
+  "invalid": "Binlik ayırıcı olmadan en fazla 20 karakterli, negatif olmayan sayılar girin. Boyutlar pozitif olmalıdır.",
+  "positive": "Bir boyutu hesaplamak için hava debisi ve hız pozitif olmalıdır.",
+  "copy": "Sonucu kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız",
+  "clear": "Temizle",
+  "example": "Örnek yükle"
+}
