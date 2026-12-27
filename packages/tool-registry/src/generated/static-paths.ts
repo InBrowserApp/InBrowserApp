@@ -50418,6 +50418,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "gpx-track-simplifier",
+    language: "ar",
+  },
+  {
+    slug: "gpx-track-simplifier",
+    language: "de",
+  },
+  {
+    slug: "gpx-track-simplifier",
+    language: "en",
+  },
+  {
+    slug: "gpx-track-simplifier",
+    language: "es",
+  },
+  {
+    slug: "gpx-track-simplifier",
+    language: "fr",
+  },
+  {
+    slug: "gpx-track-simplifier",
+    language: "he",
+  },
+  {
+    slug: "gpx-track-simplifier",
+    language: "hi",
+  },
+  {
+    slug: "gpx-track-simplifier",
+    language: "id",
+  },
+  {
+    slug: "gpx-track-simplifier",
+    language: "it",
+  },
+  {
+    slug: "gpx-track-simplifier",
+    language: "ja",
+  },
+  {
+    slug: "gpx-track-simplifier",
+    language: "ko",
+  },
+  {
+    slug: "gpx-track-simplifier",
+    language: "ms",
+  },
+  {
+    slug: "gpx-track-simplifier",
+    language: "nl",
+  },
+  {
+    slug: "gpx-track-simplifier",
+    language: "no",
+  },
+  {
+    slug: "gpx-track-simplifier",
+    language: "pl",
+  },
+  {
+    slug: "gpx-track-simplifier",
+    language: "pt",
+  },
+  {
+    slug: "gpx-track-simplifier",
+    language: "ru",
+  },
+  {
+    slug: "gpx-track-simplifier",
+    language: "sv",
+  },
+  {
+    slug: "gpx-track-simplifier",
+    language: "th",
+  },
+  {
+    slug: "gpx-track-simplifier",
+    language: "tr",
+  },
+  {
+    slug: "gpx-track-simplifier",
+    language: "vi",
+  },
+  {
+    slug: "gpx-track-simplifier",
+    language: "zh-CN",
+  },
+  {
+    slug: "gpx-track-simplifier",
+    language: "zh-TW",
+  },
+  {
     slug: "gpx-track-trimmer",
     language: "ar",
   },

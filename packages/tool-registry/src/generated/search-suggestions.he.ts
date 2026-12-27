@@ -2744,6 +2744,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "פישוט מסלולי GPX",
+    slug: "gpx-track-simplifier",
+  },
+  {
+    category: "geo",
     name: "חיתוך מסלולי GPX והגנה על הפרטיות",
     slug: "gpx-track-trimmer",
   },

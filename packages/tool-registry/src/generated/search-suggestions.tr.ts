@@ -2744,6 +2744,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "GPX İz Sadeleştirici",
+    slug: "gpx-track-simplifier",
+  },
+  {
+    category: "geo",
     name: "GPX İzi Kırpma ve Gizlilik",
     slug: "gpx-track-trimmer",
   },

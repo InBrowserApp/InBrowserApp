@@ -2744,6 +2744,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Förenkla GPX-spår",
+    slug: "gpx-track-simplifier",
+  },
+  {
+    category: "geo",
     name: "Korta GPX-spår och skydda din integritet",
     slug: "gpx-track-trimmer",
   },

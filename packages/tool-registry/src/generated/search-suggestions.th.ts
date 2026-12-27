@@ -2744,6 +2744,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "เครื่องลดจุดแทร็ก GPX",
+    slug: "gpx-track-simplifier",
+  },
+  {
+    category: "geo",
     name: "ตัดแทร็ก GPX และปกป้องความเป็นส่วนตัว",
     slug: "gpx-track-trimmer",
   },

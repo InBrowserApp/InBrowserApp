@@ -2744,6 +2744,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "GPXトラック簡略化ツール",
+    slug: "gpx-track-simplifier",
+  },
+  {
+    category: "geo",
     name: "GPXトラックのトリミングとプライバシー保護",
     slug: "gpx-track-trimmer",
   },

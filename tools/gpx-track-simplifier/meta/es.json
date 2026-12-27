@@ -1,0 +1,4 @@
+{
+  "name": "Simplificador de trayectos GPX",
+  "description": "Reduce los puntos de un trayecto GPX al límite de tu dispositivo GPS. Compara distancia y forma en un mapa sin conexión y descarga un GPX más pequeño sin subirlo."
+}
