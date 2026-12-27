@@ -7,8 +7,11 @@ export type Unit = keyof typeof units
 
 export function calculate(input: Values, unit: Unit, lang: string) {
   const errors: Partial<Record<keyof Values, "nonnegative" | "positive">> = {}
-  const values = fields.map((key) => {
-    const number = parseNumber(input[key], lang)
+  function read(key: keyof Values) {
+    const raw = input[key].replace(/[０-９．，＋－]/g, (c) =>
+      c.normalize("NFKC")
+    )
+    const number = parseNumber(raw, lang)
     if (number.kind === "empty") return
     const reaction = key === "reaction"
     if (
@@ -19,9 +22,11 @@ export function calculate(input: Values, unit: Unit, lang: string) {
       errors[key] = reaction ? "nonnegative" : "positive"
       return
     }
-    return number.value
-  })
-  const [speed, t, a] = values
+    return number.value || 0
+  }
+  const speed = read("speed")
+  const t = read("reaction")
+  const a = read("deceleration")
   if (!speed || t === undefined || !a) return { errors }
   const v = speed * units[unit]
   const thinking = v * t

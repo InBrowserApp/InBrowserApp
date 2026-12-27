@@ -10,6 +10,7 @@ const panel =
   "grid min-w-0 content-start gap-4 rounded-xl border bg-card p-4 sm:p-5"
 const action = "h-auto min-h-11 whitespace-normal"
 const row = "flex flex-wrap items-center justify-between gap-2"
+const detailKeys = ["thinking", "braking", "time"] as const
 const colors = {
   thinking: "bg-sky-600 dark:bg-sky-400",
   braking: "bg-amber-500 dark:bg-amber-400",
@@ -37,8 +38,12 @@ export default function StoppingDistanceCalculator({
   const empty = fields.every((k) => !input[k].trim())
   const { result, errors, range } = calculate(input, unit, lang)
   const suffix = { speed: unit, reaction: "s", deceleration: "m/s²" }
+  const scientific = new Intl.NumberFormat(lang, {
+    notation: "scientific",
+    maximumSignificantDigits: 3,
+  }).format
   const number = (n: number) =>
-    n >= 1e9 || (n > 0 && n < 0.01) ? n.toExponential(2) : format(n)
+    n >= 1e9 || (n > 0 && n < 0.01) ? scientific(n) : format(n)
   const distance = (n: number) =>
     number(n) + " m · " + number(n / 0.3048) + " ft"
   const output = result && {
@@ -47,12 +52,15 @@ export default function StoppingDistanceCalculator({
     braking: distance(result.braking),
     time: number(result.time) + " s",
   }
+  const isolate = (s: string) =>
+    lang === "ar" || lang === "he" ? "\u2066" + s + "\u2069" : s
   const copy = output
     ? [
-        ...fields.map((k) => m[k] + " · " + input[k].trim() + " " + suffix[k]),
-        ...(["total", "thinking", "braking", "time"] as const).map(
-          (k) => m[k] + " · " + output[k]
+        ...fields.map(
+          (k) => m[k] + " · " + isolate(input[k].trim() + " " + suffix[k])
         ),
+        m.total + " · " + isolate(output.total),
+        ...detailKeys.map((k) => m[k] + " · " + isolate(output[k])),
         m.note,
       ].join("\n")
     : ""
@@ -100,14 +108,28 @@ export default function StoppingDistanceCalculator({
                   onChange={(e) => setInput({ ...input, [k]: e.target.value })}
                   aria-invalid={!!error}
                   aria-describedby={
-                    error
+                    id +
+                    k +
+                    "unit " +
+                    (error
                       ? id + k + "err"
                       : k === "deceleration"
                         ? id + "hint"
-                        : undefined
+                        : "")
                   }
                 />
-                {k === "speed" ? (
+                <span
+                  id={id + k + "unit"}
+                  dir="ltr"
+                  className={
+                    k === "speed"
+                      ? "sr-only"
+                      : "w-24 shrink-0 px-3 text-muted-foreground"
+                  }
+                >
+                  {suffix[k]}
+                </span>
+                {k === "speed" && (
                   <select
                     dir="ltr"
                     className="h-11 w-24 shrink-0 rounded-lg border border-input bg-background px-2 dark:scheme-dark"
@@ -119,13 +141,6 @@ export default function StoppingDistanceCalculator({
                       <option key={u}>{u}</option>
                     ))}
                   </select>
-                ) : (
-                  <span
-                    dir="ltr"
-                    className="w-24 shrink-0 px-3 text-muted-foreground"
-                  >
-                    {suffix[k]}
-                  </span>
                 )}
               </div>
               {error ? (
@@ -175,12 +190,12 @@ export default function StoppingDistanceCalculator({
                 <div
                   className={colors.thinking}
                   style={{
-                    width: (100 * result.thinking) / result.total + "%",
+                    width: (result.thinking / result.total) * 100 + "%",
                   }}
                 />
               </div>
               <dl className="grid gap-3">
-                {(["thinking", "braking", "time"] as const).map((k) => (
+                {detailKeys.map((k) => (
                   <div key={k} className={row}>
                     <dt className="flex items-center gap-2 text-sm">
                       {k !== "time" && (
@@ -201,7 +216,7 @@ export default function StoppingDistanceCalculator({
             </>
           ) : (
             <p className={range ? "text-destructive" : "text-muted-foreground"}>
-              {range ? m.range : m.empty}
+              {range ? m.range : Object.keys(errors).length ? "—" : m.empty}
             </p>
           )}
         </div>
