@@ -1,4 +1,4 @@
-import { useEffect, useId, useRef, useState } from "react"
+import { useEffect, useId, useMemo, useState } from "react"
 import { Input } from "@workspace/ui/components/ui/input"
 import { Textarea } from "@workspace/ui/components/ui/textarea"
 import { Button } from "@workspace/ui/components/ui/button"
@@ -6,6 +6,7 @@ import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { BookOpen, Eraser } from "@workspace/ui/icons"
 import {
   calculate,
+  observations,
   examples,
   formatResult,
   type Alternative,
@@ -44,11 +45,14 @@ export default function OneSampleTTestCalculator({
   const id = useId()
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
-  const first = useRef<HTMLInputElement | HTMLTextAreaElement | null>(null)
+  const raw = useMemo(
+    () => observations(samples.raw.data, lang),
+    [samples.raw.data, lang]
+  )
   const sample = samples[mode]
   const empty = Object.values(sample).every((s) => !s.trim())
   const { errors, row, precision, result } = calculate(
-    sample,
+    "data" in sample ? { data: raw, target: sample.target } : sample,
     alternative,
     lang
   )
@@ -82,7 +86,10 @@ export default function OneSampleTTestCalculator({
                 ...samples,
                 [mode]: empty ? examples[mode] : blank[mode],
               })
-              first.current?.focus()
+              if (!empty)
+                document
+                  .getElementById(id + (mode === "raw" ? "data" : "n"))
+                  ?.focus()
             }}
           >
             {empty ? <BookOpen /> : <Eraser />}
@@ -106,19 +113,13 @@ export default function OneSampleTTestCalculator({
             </Button>
           ))}
         </div>
-        {Object.entries(sample).map(([key, value], i) => {
+        {Object.entries(sample).map(([key, value]) => {
           const k = key as keyof typeof errors
           const err = errors[k]
           const props = {
             id: id + k,
             dir: "ltr",
             value,
-            ref:
-              i === 0
-                ? (e: HTMLTextAreaElement | HTMLInputElement | null) => {
-                    first.current = e
-                  }
-                : undefined,
             spellCheck: false,
             "aria-invalid": !!err,
             "aria-describedby": err
@@ -233,11 +234,9 @@ export default function OneSampleTTestCalculator({
             <p role="alert" className="text-sm text-destructive">
               {m.precision}
             </p>
-          ) : (
-            <p className="text-sm text-muted-foreground">
-              {Object.keys(errors).length ? "—" : m.empty}
-            </p>
-          )}
+          ) : empty ? (
+            <p className="text-sm text-muted-foreground">{m.empty}</p>
+          ) : null}
         </div>
       </section>
     </div>

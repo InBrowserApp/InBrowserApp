@@ -7,22 +7,28 @@ export const examples = {
   summary: { n: "8", mean: "32", sd: "2", target: "30" },
 }
 export type Alternative = "two" | "less" | "greater"
-type Sample = (typeof examples)[keyof typeof examples]
+type Sample =
+  | typeof examples.summary
+  | { data: ReturnType<typeof observations>; target: string }
 type Field = "data" | "target" | "n" | "mean" | "sd"
 
 // Keep sums and squares exact for up to 10,000 decimal inputs of 32 characters.
 const D = Decimal.clone({ precision: 150 })
 
-function observations(data: string, lang: string) {
+function readNumber(raw: string, lang: string) {
+  return raw.length <= 32 ? readCell(raw, lang) : null
+}
+
+export function observations(data: string, lang: string) {
   if (data.length > 256000) return { error: "limit" } as const
   let sum = new D(0)
   let squares = new D(0)
   let n = 0
   for (const [index, line] of data.split(/\r\n?|\n/).entries()) {
-    for (const token of line.split(/[\s;；؛]+/u)) {
+    for (const token of line.trim().split(/[ \t　;；؛]+/u)) {
       if (!token) continue
       if (++n > 10000) return { error: "limit" } as const
-      const value = token.length <= 32 ? readCell(token, lang) : null
+      const value = readNumber(token, lang)
       if (value === null) return { error: "invalid", row: index + 1 } as const
       const x = new D(value)
       sum = sum.plus(x)
@@ -60,7 +66,7 @@ export function calculate(
   function field(key: Exclude<Field, "data">, text: string) {
     const raw = text.trim()
     if (!raw) return
-    const value = raw.length <= 32 ? readCell(raw, lang) : null
+    const value = readNumber(raw, lang)
     if (key === "n") {
       if (value && /^\+?\d+$/.test(value) && +value >= 2 && +value <= 1000000)
         return value
@@ -75,7 +81,7 @@ export function calculate(
   const target = field("target", input.target)
   function sample() {
     if ("data" in input) {
-      const parsed = observations(input.data, lang)
+      const parsed = input.data
       if (!parsed.error) return parsed
       if (parsed.error !== "empty") errors.data = parsed.error
       row = parsed.row
@@ -137,7 +143,9 @@ export function formatResult(
     })
   // Keep rounding from moving the mean or a confidence limit across the target.
   function relative(x: number) {
-    const rounded = Number(x.toPrecision(r.digits))
+    const rounded = new D(x)
+      .toSignificantDigits(r.digits, Decimal.ROUND_HALF_UP)
+      .toNumber()
     return fmt(
       x,
       Math.sign(rounded - r.target) === Math.sign(x - r.target) ? r.digits : 17
