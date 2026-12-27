@@ -6543,6 +6543,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tip-calculator",
   },
   {
+    category: "finance",
+    name: "Calculateur de partage des pourboires",
+    slug: "tip-pool-calculator",
+  },
+  {
     category: "math",
     name: "Calculateur de dimensions de pneus",
     slug: "tire-size-calculator",

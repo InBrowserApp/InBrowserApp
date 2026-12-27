@@ -170443,6 +170443,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "tip-pool-calculator",
+    category: "finance",
+    icon: "coins",
+    tags: [
+      "tip pooling",
+      "tip sharing",
+      "tip distribution",
+      "split tips by hours",
+      "tip points",
+      "restaurant tips",
+      "tip jar",
+      "staff gratuities",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة توزيع الإكراميات",
+        description:
+          "وزّع الإكراميات المشتركة حسب ساعات العمل ونقاط الأدوار الاختيارية. أدخل مدة كل وردية، وتحقق من نصيب كل شخص وانسخ تفصيلاً يطابق المجموع.",
+      },
+      de: {
+        name: "Trinkgeld-Pool-Rechner",
+        description:
+          "Verteile gemeinsames Trinkgeld nach Arbeitsstunden und optionalen Rollenpunkten. Gib die Schichtdauer ein, prüfe die Auszahlungen und kopiere die Abrechnung.",
+      },
+      en: {
+        name: "Tip Pool Calculator",
+        description:
+          "Split pooled tips by hours worked and optional role points. Enter each shift duration, check individual payouts and copy a breakdown that adds up to the total.",
+      },
+      es: {
+        name: "Calculadora de reparto de propinas",
+        description:
+          "Reparte las propinas comunes según las horas trabajadas y puntos por puesto opcionales. Comprueba los pagos y copia el desglose.",
+      },
+      fr: {
+        name: "Calculateur de partage des pourboires",
+        description:
+          "Répartissez les pourboires communs selon les heures travaillées et, au besoin, les points par rôle. Vérifiez les montants et copiez le détail.",
+      },
+      he: {
+        name: "מחשבון חלוקת טיפים",
+        description:
+          "חלוקת טיפים משותפים לפי שעות עבודה ונקודות תפקיד אופציונליות. מזינים את משך כל משמרת, בודקים את התשלום לכל אדם ומעתיקים פירוט שסכומו תואם לסך הכול.",
+      },
+      hi: {
+        name: "टिप पूल कैलकुलेटर",
+        description:
+          "साझा टिप को काम के घंटों और वैकल्पिक भूमिका अंकों के आधार पर बाँटें। हर शिफ्ट की अवधि दर्ज करें, प्रत्येक व्यक्ति की राशि जाँचें और कुल से मेल खाने वाला विवरण कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Pembagian Tip",
+        description:
+          "Bagi tip yang terkumpul berdasarkan jam kerja dan poin peran opsional. Masukkan durasi setiap sif, periksa jumlah yang diterima tiap orang, dan salin rincian yang sesuai dengan total.",
+      },
+      it: {
+        name: "Calcolatore per la divisione delle mance",
+        description:
+          "Dividi le mance comuni in base alle ore lavorate e agli eventuali punti per ruolo. Controlla i pagamenti e copia il dettaglio.",
+      },
+      ja: {
+        name: "チップ分配計算機",
+        description:
+          "集めたチップを勤務時間と任意の役割ポイントに応じて分配します。各シフトの時間を入力し、支払額を確認して合計が一致する明細をコピーできます。",
+      },
+      ko: {
+        name: "팁 공동 분배 계산기",
+        description:
+          "근무 시간과 선택적인 역할별 포인트에 따라 모은 팁을 나눕니다. 각 교대 근무 시간을 입력하고 개인별 지급액을 확인한 뒤 합계가 맞는 내역을 복사하세요.",
+      },
+      ms: {
+        name: "Kalkulator Pembahagian Tip",
+        description:
+          "Bahagikan tip yang dikumpulkan mengikut jam bekerja dan mata peranan pilihan. Masukkan tempoh setiap syif, semak bayaran individu dan salin perincian yang berjumlah sama dengan jumlah tip.",
+      },
+      nl: {
+        name: "Fooienpotcalculator",
+        description:
+          "Verdeel de fooienpot op basis van gewerkte uren en eventuele functiepunten. Controleer de uitbetalingen en kopieer de uitsplitsing.",
+      },
+      no: {
+        name: "Fordeling av tips",
+        description:
+          "Fordel felles tips etter arbeidede timer og valgfrie rollepoeng. Kontroller utbetalingene og kopier fordelingen.",
+      },
+      pl: {
+        name: "Kalkulator podziału napiwków",
+        description:
+          "Podziel wspólne napiwki według przepracowanych godzin i opcjonalnych punktów za rolę. Wpisz czas każdej zmiany, sprawdź wypłaty i skopiuj zestawienie zgodne z łączną kwotą.",
+      },
+      pt: {
+        name: "Calculadora de divisão de gorjetas",
+        description:
+          "Divida as gorjetas comuns pelas horas trabalhadas e por pontos opcionais por função. Confira os pagamentos e copie o detalhamento.",
+      },
+      ru: {
+        name: "Калькулятор распределения чаевых",
+        description:
+          "Распределяйте общие чаевые по отработанным часам и при необходимости с учётом баллов роли. Укажите длительность смены каждого участника, проверьте выплаты и скопируйте расчёт, сумма которого совпадает с общей.",
+      },
+      sv: {
+        name: "Fördela dricks",
+        description:
+          "Fördela gemensam dricks efter arbetade timmar och valfria rollpoäng. Kontrollera utbetalningarna och kopiera fördelningen.",
+      },
+      th: {
+        name: "เครื่องคำนวณแบ่งทิป",
+        description:
+          "แบ่งทิปที่รวมกันตามชั่วโมงทำงานและคะแนนตามหน้าที่ที่เลือกใช้ ป้อนระยะเวลากะ ตรวจสอบยอดของแต่ละคน และคัดลอกรายละเอียดที่รวมกันตรงกับยอดทั้งหมด",
+      },
+      tr: {
+        name: "Bahşiş Havuzu Hesaplayıcı",
+        description:
+          "Ortak bahşişleri çalışılan saatlere ve isteğe bağlı görev puanlarına göre paylaştırın. Her vardiyanın süresini girin, kişi başına ödemeleri kontrol edin ve toplamla eşleşen dökümü kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ chia tiền tip",
+        description:
+          "Chia tiền tip chung theo giờ làm và điểm theo vai trò tùy chọn. Nhập thời gian từng ca, kiểm tra số tiền mỗi người nhận và sao chép bảng phân chia khớp với tổng tiền.",
+      },
+      "zh-CN": {
+        name: "小费分配计算器",
+        description:
+          "按工作时长和可选的岗位积分分配汇总小费。输入每人的班次时长，查看分配金额并复制总额一致的明细。",
+      },
+      "zh-TW": {
+        name: "小費分配計算機",
+        description:
+          "依工作時數及選用的職位點數分配統籌小費。輸入每人的班次時長，查看分配金額並複製加總相符的明細。",
+      },
+    },
+  },
+  {
     slug: "tire-size-calculator",
     category: "math",
     icon: "car",

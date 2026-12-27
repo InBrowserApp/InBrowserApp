@@ -6543,6 +6543,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tip-calculator",
   },
   {
+    category: "finance",
+    name: "팁 공동 분배 계산기",
+    slug: "tip-pool-calculator",
+  },
+  {
     category: "math",
     name: "타이어 크기 계산기",
     slug: "tire-size-calculator",

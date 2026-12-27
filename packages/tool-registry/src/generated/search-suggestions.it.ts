@@ -6543,6 +6543,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tip-calculator",
   },
   {
+    category: "finance",
+    name: "Calcolatore per la divisione delle mance",
+    slug: "tip-pool-calculator",
+  },
+  {
     category: "math",
     name: "Calcolatore misure pneumatici",
     slug: "tire-size-calculator",

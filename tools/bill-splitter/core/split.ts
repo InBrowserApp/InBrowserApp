@@ -1,6 +1,6 @@
 const localizedDigits = "٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹०१२३४५६७८९๐๑๒๓๔๕๖๗๘๙"
 
-function normalizeNumber(value: string) {
+export function normalizeNumber(value: string) {
   return value
     .trim()
     .normalize("NFKC")
@@ -27,7 +27,7 @@ export function parsePeople(value: string) {
 const sum = (amounts: bigint[]) =>
   amounts.reduce((total, amount) => total + amount, 0n)
 
-function apportion(total: bigint, weights: bigint[]) {
+export function apportion(total: bigint, weights: bigint[]) {
   const denominator = sum(weights)
   const portions = weights.map((weight, index) => {
     const numerator = total * weight

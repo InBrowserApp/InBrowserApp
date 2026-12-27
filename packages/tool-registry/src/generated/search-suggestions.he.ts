@@ -6543,6 +6543,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tip-calculator",
   },
   {
+    category: "finance",
+    name: "מחשבון חלוקת טיפים",
+    slug: "tip-pool-calculator",
+  },
+  {
     category: "math",
     name: "מחשבון מידות צמיגים",
     slug: "tire-size-calculator",
