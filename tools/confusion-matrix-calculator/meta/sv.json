@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna förväxlingsmatris",
+  "description": "Ange TN, FP, FN och TP för att beräkna andel rätt, precision, sensitivitet, F1-värde och specificitet vid binär klassificering. Kopiera antal och mått."
+}

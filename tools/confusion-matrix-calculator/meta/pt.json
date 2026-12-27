@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de matriz de confusão",
+  "description": "Informe TN, FP, FN e TP para calcular acurácia, precisão, recall, pontuação F1 e especificidade na classificação binária. Copie as contagens e métricas."
+}

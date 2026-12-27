@@ -1318,6 +1318,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "confidence-interval-calculator",
   },
   {
+    category: "math",
+    name: "Calculateur de matrice de confusion",
+    slug: "confusion-matrix-calculator",
+  },
+  {
     category: "web",
     name: "Analyseur de Cookies",
     slug: "cookie-parser",

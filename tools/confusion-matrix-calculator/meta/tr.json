@@ -1,0 +1,4 @@
+{
+  "name": "Karışıklık Matrisi Hesaplayıcı",
+  "description": "İkili sınıflandırma için TN, FP, FN ve TP sayılarını girerek doğruluk, kesinlik, duyarlılık, F1 skoru ve özgüllük değerlerini hesaplayın. Sayıları ve sonuçları kopyalayın."
+}

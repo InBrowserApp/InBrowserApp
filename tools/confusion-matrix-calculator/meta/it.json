@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore della matrice di confusione",
+  "description": "Calcola accuratezza, precisione, richiamo, punteggio F1 e specificità di un classificatore binario da TN, FP, FN e TP. Copia conteggi e metriche."
+}

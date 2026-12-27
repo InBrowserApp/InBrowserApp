@@ -24198,6 +24198,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "confusion-matrix-calculator",
+    language: "ar",
+  },
+  {
+    slug: "confusion-matrix-calculator",
+    language: "de",
+  },
+  {
+    slug: "confusion-matrix-calculator",
+    language: "en",
+  },
+  {
+    slug: "confusion-matrix-calculator",
+    language: "es",
+  },
+  {
+    slug: "confusion-matrix-calculator",
+    language: "fr",
+  },
+  {
+    slug: "confusion-matrix-calculator",
+    language: "he",
+  },
+  {
+    slug: "confusion-matrix-calculator",
+    language: "hi",
+  },
+  {
+    slug: "confusion-matrix-calculator",
+    language: "id",
+  },
+  {
+    slug: "confusion-matrix-calculator",
+    language: "it",
+  },
+  {
+    slug: "confusion-matrix-calculator",
+    language: "ja",
+  },
+  {
+    slug: "confusion-matrix-calculator",
+    language: "ko",
+  },
+  {
+    slug: "confusion-matrix-calculator",
+    language: "ms",
+  },
+  {
+    slug: "confusion-matrix-calculator",
+    language: "nl",
+  },
+  {
+    slug: "confusion-matrix-calculator",
+    language: "no",
+  },
+  {
+    slug: "confusion-matrix-calculator",
+    language: "pl",
+  },
+  {
+    slug: "confusion-matrix-calculator",
+    language: "pt",
+  },
+  {
+    slug: "confusion-matrix-calculator",
+    language: "ru",
+  },
+  {
+    slug: "confusion-matrix-calculator",
+    language: "sv",
+  },
+  {
+    slug: "confusion-matrix-calculator",
+    language: "th",
+  },
+  {
+    slug: "confusion-matrix-calculator",
+    language: "tr",
+  },
+  {
+    slug: "confusion-matrix-calculator",
+    language: "vi",
+  },
+  {
+    slug: "confusion-matrix-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "confusion-matrix-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "cookie-parser",
     language: "ar",
   },

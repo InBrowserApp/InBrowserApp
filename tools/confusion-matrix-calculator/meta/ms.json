@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Matriks Kekeliruan",
+  "description": "Masukkan TN, FP, FN dan TP untuk mengira ketepatan keseluruhan, kejituan, sensitiviti, skor F1 dan kekhususan bagi pengelasan binari. Salin bilangan kes dan metrik."
+}

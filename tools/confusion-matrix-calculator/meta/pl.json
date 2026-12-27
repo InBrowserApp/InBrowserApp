@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator macierzy pomyłek",
+  "description": "Podaj TN, FP, FN i TP, aby obliczyć dokładność, precyzję, czułość, miarę F1 i swoistość klasyfikacji binarnej. Skopiuj liczebności i wyniki."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Confusiematrix berekenen",
+  "description": "Bereken met TN, FP, FN en TP de nauwkeurigheid, precisie, recall, F1-score en specificiteit van een binaire classificatie. Kopieer de aantallen en scores."
+}
