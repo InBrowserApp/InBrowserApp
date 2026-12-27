@@ -5,6 +5,7 @@
   "type": "module",
   "exports": {
     ".": "./src/parse.ts",
+    "./columns": "./src/columns.ts",
     "./pairs": "./src/pairs.ts"
   },
   "devDependencies": {

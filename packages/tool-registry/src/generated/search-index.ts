@@ -97166,6 +97166,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "kruskal-wallis-test-calculator",
+    category: "math",
+    icon: "chart-no-axes-column-increasing",
+    tags: [
+      "Kruskal-Wallis test",
+      "Kruskal Wallis H test",
+      "rank sum test",
+      "nonparametric ANOVA",
+      "independent samples",
+      "mean rank",
+      "tie correction",
+      "p-value",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة اختبار كروسكال–واليس",
+        description:
+          "الصق عينات مستقلة لحساب إحصائية H لاختبار كروسكال–واليس مع تصحيح القيم المتساوية، ودرجات الحرية، والقيمة الاحتمالية التقريبية ومتوسط الرتب لكل مجموعة.",
+      },
+      de: {
+        name: "Kruskal–Wallis-Test-Rechner",
+        description:
+          "Unabhängige Stichproben einfügen und die bindungskorrigierte H-Statistik, Freiheitsgrade, den approximativen p-Wert und den mittleren Rang je Gruppe berechnen.",
+      },
+      en: {
+        name: "Kruskal–Wallis Test Calculator",
+        description:
+          "Paste independent samples to calculate the Kruskal–Wallis H statistic with tie correction, degrees of freedom, approximate p-value and mean rank for each group.",
+      },
+      es: {
+        name: "Calculadora de la prueba de Kruskal–Wallis",
+        description:
+          "Pega muestras independientes para calcular el estadístico H corregido por empates, los grados de libertad, el valor p aproximado y el rango medio de cada grupo.",
+      },
+      fr: {
+        name: "Calculateur du test de Kruskal–Wallis",
+        description:
+          "Comparez des groupes indépendants. Calculez H avec correction des ex æquo, les degrés de liberté, la valeur p approchée et le rang moyen par groupe.",
+      },
+      he: {
+        name: "מחשבון מבחן קרוסקל–ווליס",
+        description:
+          "הדביקו מדגמים בלתי תלויים לחישוב סטטיסטי H של קרוסקל–ווליס עם תיקון לערכים זהים, דרגות חופש, ערך p מקורב וממוצע הדרגות בכל קבוצה.",
+      },
+      hi: {
+        name: "क्रुस्कल–वालिस परीक्षण कैलकुलेटर",
+        description:
+          "स्वतंत्र नमूने पेस्ट करके बराबर मानों के सुधार सहित क्रुस्कल–वालिस H सांख्यिकी, स्वतंत्रता की डिग्री, अनुमानित p-मूल्य और हर समूह की औसत रैंक निकालें।",
+      },
+      id: {
+        name: "Kalkulator Uji Kruskal–Wallis",
+        description:
+          "Bandingkan sampel independen. Hitung H dengan koreksi peringkat sama, derajat kebebasan, perkiraan nilai p, dan peringkat rata-rata tiap kelompok.",
+      },
+      it: {
+        name: "Calcolatore del test di Kruskal–Wallis",
+        description:
+          "Confronta campioni indipendenti. Calcola H con correzione per i pari merito, gradi di libertà, valore p approssimato e rango medio per gruppo.",
+      },
+      ja: {
+        name: "クラスカル・ウォリス検定計算機",
+        description:
+          "独立標本を貼り付け、同順位を補正したクラスカル・ウォリス検定のH統計量、自由度、近似p値、各群の平均順位を計算します。",
+      },
+      ko: {
+        name: "크루스칼–왈리스 검정 계산기",
+        description:
+          "독립 표본을 붙여 넣어 동순위를 보정한 크루스칼–왈리스 H 통계량, 자유도, 근사 p값과 각 집단의 평균 순위를 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Ujian Kruskal–Wallis",
+        description:
+          "Bandingkan sampel bebas. Kira statistik H dengan pembetulan pangkat terikat, darjah kebebasan, nilai p anggaran dan min pangkat setiap kumpulan.",
+      },
+      nl: {
+        name: "Kruskal–Wallis-toetscalculator",
+        description:
+          "Vergelijk onafhankelijke groepen. Bereken H met correctie voor gelijke waarden, vrijheidsgraden, de benaderde p-waarde en de gemiddelde rang per groep.",
+      },
+      no: {
+        name: "Kruskal–Wallis-testkalkulator",
+        description:
+          "Sammenlign uavhengige utvalg. Beregn H korrigert for like verdier, frihetsgrader, tilnærmet p-verdi og gjennomsnittlig rang per gruppe.",
+      },
+      pl: {
+        name: "Kalkulator testu Kruskala–Wallisa",
+        description:
+          "Porównaj niezależne próby. Oblicz statystykę H z poprawką na rangi wiązane, stopnie swobody, przybliżoną wartość p i średnią rangę w każdej grupie.",
+      },
+      pt: {
+        name: "Calculadora do teste de Kruskal–Wallis",
+        description:
+          "Cole amostras independentes para calcular a estatística H corrigida para empates, os graus de liberdade, o valor p aproximado e o posto médio de cada grupo.",
+      },
+      ru: {
+        name: "Калькулятор критерия Краскела — Уоллиса",
+        description:
+          "Сравните независимые выборки. Рассчитайте H с поправкой на совпадающие ранги, число степеней свободы, приближённое p-значение и средние ранги групп.",
+      },
+      sv: {
+        name: "Kruskal–Wallis-testkalkylator",
+        description:
+          "Klistra in oberoende stickprov för att beräkna H-statistikan med korrigering för lika värden, frihetsgrader, ungefärligt p-värde och medelrang för varje grupp.",
+      },
+      th: {
+        name: "เครื่องคำนวณการทดสอบครัสคัล–วอลลิส",
+        description:
+          "วางตัวอย่างอิสระเพื่อคำนวณสถิติ H ของครัสคัล–วอลลิสที่ปรับอันดับเสมอ องศาอิสระ ค่า p โดยประมาณ และอันดับเฉลี่ยของแต่ละกลุ่ม",
+      },
+      tr: {
+        name: "Kruskal–Wallis Testi Hesaplayıcı",
+        description:
+          "Bağımsız grupları karşılaştırın. Eşit sıralara göre düzeltilmiş H istatistiğini, serbestlik derecesini, yaklaşık p değerini ve sıra ortalamalarını hesaplayın.",
+      },
+      vi: {
+        name: "Máy tính kiểm định Kruskal–Wallis",
+        description:
+          "Dán các mẫu độc lập để tính thống kê H Kruskal–Wallis có hiệu chỉnh hạng đồng hạng, bậc tự do, giá trị p xấp xỉ và hạng trung bình của từng nhóm.",
+      },
+      "zh-CN": {
+        name: "Kruskal–Wallis 检验计算器",
+        description:
+          "粘贴独立样本，计算经并列秩校正的 Kruskal–Wallis H 统计量、自由度、近似 p 值及各组平均秩。",
+      },
+      "zh-TW": {
+        name: "Kruskal–Wallis 檢定計算器",
+        description:
+          "貼上獨立樣本，計算經同秩校正的 Kruskal–Wallis H 統計量、自由度、近似 p 值及各組平均秩。",
+      },
+    },
+  },
+  {
     slug: "ksuid-generator",
     category: "developer",
     icon: "lock",

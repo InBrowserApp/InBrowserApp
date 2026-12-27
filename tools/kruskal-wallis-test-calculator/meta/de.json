@@ -1,0 +1,4 @@
+{
+  "name": "Kruskal–Wallis-Test-Rechner",
+  "description": "Unabhängige Stichproben einfügen und die bindungskorrigierte H-Statistik, Freiheitsgrade, den approximativen p-Wert und den mittleren Rang je Gruppe berechnen."
+}

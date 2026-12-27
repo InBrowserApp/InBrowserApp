@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Uji Kruskal–Wallis",
+  "description": "Bandingkan sampel independen. Hitung H dengan koreksi peringkat sama, derajat kebebasan, perkiraan nilai p, dan peringkat rata-rata tiap kelompok."
+}

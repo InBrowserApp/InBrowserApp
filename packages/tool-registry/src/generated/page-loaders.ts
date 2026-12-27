@@ -954,6 +954,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/knitting-increase-decrease-calculator/page"),
   "korean-romanization": () => import("@tool/korean-romanization/page"),
   "kra-viewer": () => import("@tool/kra-viewer/page"),
+  "kruskal-wallis-test-calculator": () =>
+    import("@tool/kruskal-wallis-test-calculator/page"),
   "ksuid-generator": () => import("@tool/ksuid-generator/page"),
   "kubernetes-yaml-validator": () =>
     import("@tool/kubernetes-yaml-validator/page"),

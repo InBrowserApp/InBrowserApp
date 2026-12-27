@@ -1,4 +1,4 @@
-import { expect, it } from "vitest"
+import { assert, expect, it } from "vitest"
 import { analyze, example } from "./anova"
 
 it("reproduces the worked example with the right tail of F(2, 6)", () => {
@@ -63,10 +63,12 @@ it("caps rows by total observations and bounds field and input sizes", () => {
 
 it("uses the same rounding for equal means and preserves their order for close groups", () => {
   const equal = analyze("0\t0\n0\t0\n0\t0.5\n0\n0\n1", "en")
+  assert(!equal.error)
   expect(equal.f).toBe(0)
-  expect(equal.summary![0]!.mean).toBe(equal.summary![1]!.mean)
+  expect(equal.summary[0]!.mean).toBe(equal.summary[1]!.mean)
   const close = analyze("0\t0\n0\t0\n1\t0.999999999999999", "en")
-  expect(Number(close.summary![0]!.mean)).toBeGreaterThan(
-    Number(close.summary![1]!.mean)
+  assert(!close.error)
+  expect(Number(close.summary[0]!.mean)).toBeGreaterThan(
+    Number(close.summary[1]!.mean)
   )
 })

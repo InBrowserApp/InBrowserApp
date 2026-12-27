@@ -1,0 +1,4 @@
+{
+  "name": "Kruskal–Wallis-testkalkulator",
+  "description": "Sammenlign uavhengige utvalg. Beregn H korrigert for like verdier, frihetsgrader, tilnærmet p-verdi og gjennomsnittlig rang per gruppe."
+}

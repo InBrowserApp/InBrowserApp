@@ -68634,6 +68634,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "kruskal-wallis-test-calculator",
+    language: "ar",
+  },
+  {
+    slug: "kruskal-wallis-test-calculator",
+    language: "de",
+  },
+  {
+    slug: "kruskal-wallis-test-calculator",
+    language: "en",
+  },
+  {
+    slug: "kruskal-wallis-test-calculator",
+    language: "es",
+  },
+  {
+    slug: "kruskal-wallis-test-calculator",
+    language: "fr",
+  },
+  {
+    slug: "kruskal-wallis-test-calculator",
+    language: "he",
+  },
+  {
+    slug: "kruskal-wallis-test-calculator",
+    language: "hi",
+  },
+  {
+    slug: "kruskal-wallis-test-calculator",
+    language: "id",
+  },
+  {
+    slug: "kruskal-wallis-test-calculator",
+    language: "it",
+  },
+  {
+    slug: "kruskal-wallis-test-calculator",
+    language: "ja",
+  },
+  {
+    slug: "kruskal-wallis-test-calculator",
+    language: "ko",
+  },
+  {
+    slug: "kruskal-wallis-test-calculator",
+    language: "ms",
+  },
+  {
+    slug: "kruskal-wallis-test-calculator",
+    language: "nl",
+  },
+  {
+    slug: "kruskal-wallis-test-calculator",
+    language: "no",
+  },
+  {
+    slug: "kruskal-wallis-test-calculator",
+    language: "pl",
+  },
+  {
+    slug: "kruskal-wallis-test-calculator",
+    language: "pt",
+  },
+  {
+    slug: "kruskal-wallis-test-calculator",
+    language: "ru",
+  },
+  {
+    slug: "kruskal-wallis-test-calculator",
+    language: "sv",
+  },
+  {
+    slug: "kruskal-wallis-test-calculator",
+    language: "th",
+  },
+  {
+    slug: "kruskal-wallis-test-calculator",
+    language: "tr",
+  },
+  {
+    slug: "kruskal-wallis-test-calculator",
+    language: "vi",
+  },
+  {
+    slug: "kruskal-wallis-test-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "kruskal-wallis-test-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "ksuid-generator",
     language: "ar",
   },

@@ -3733,6 +3733,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "kra-viewer",
   },
   {
+    category: "math",
+    name: "Kalkulator Ujian Kruskal–Wallis",
+    slug: "kruskal-wallis-test-calculator",
+  },
+  {
     category: "developer",
     name: "Penjana KSUID",
     slug: "ksuid-generator",

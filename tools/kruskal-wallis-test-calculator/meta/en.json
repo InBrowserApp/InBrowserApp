@@ -1,0 +1,4 @@
+{
+  "name": "Kruskal–Wallis Test Calculator",
+  "description": "Paste independent samples to calculate the Kruskal–Wallis H statistic with tie correction, degrees of freedom, approximate p-value and mean rank for each group."
+}

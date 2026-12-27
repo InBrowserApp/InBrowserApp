@@ -1,0 +1,4 @@
+{
+  "name": "Kruskal–Wallis-testkalkylator",
+  "description": "Klistra in oberoende stickprov för att beräkna H-statistikan med korrigering för lika värden, frihetsgrader, ungefärligt p-värde och medelrang för varje grupp."
+}
