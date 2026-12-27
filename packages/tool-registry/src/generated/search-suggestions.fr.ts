@@ -5543,6 +5543,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-fraction-strips",
   },
   {
+    category: "math",
+    name: "Tableau des nombres de 1 à 100 à imprimer",
+    slug: "printable-hundreds-chart",
+  },
+  {
     category: "time",
     name: "Calendrier mensuel à imprimer",
     slug: "printable-monthly-calendar",

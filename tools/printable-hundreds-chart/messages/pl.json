@@ -1,0 +1,19 @@
+{
+  "range": "Zakres liczb",
+  "multiples": "Zaznacz wielokrotności liczby",
+  "multiple": "Wielokrotność liczby {n}",
+  "none": "Brak",
+  "random": "Ukryj 20 losowych liczb",
+  "blank": "Ukryj wszystkie",
+  "show": "Pokaż wszystkie",
+  "hint": "Wybierz pole, aby ukryć lub pokazać liczbę. Poruszaj się klawiszami strzałek.",
+  "count": "Puste pola",
+  "hide": "Ukryj liczbę {n}",
+  "reveal": "Pokaż liczbę w wierszu {row} i kolumnie {col}",
+  "paper": "Format papieru",
+  "letter": "US Letter",
+  "include": "Drukuj odpowiedzi na drugiej stronie",
+  "print": "Drukuj / Zapisz jako PDF",
+  "title": "Tablica liczb",
+  "key": "Klucz odpowiedzi"
+}

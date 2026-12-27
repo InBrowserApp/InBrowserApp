@@ -1,0 +1,19 @@
+{
+  "range": "Plage de nombres",
+  "multiples": "Surligner les multiples de",
+  "multiple": "Multiple de {n}",
+  "none": "Aucun",
+  "random": "Masquer 20 nombres au hasard",
+  "blank": "Tout masquer",
+  "show": "Tout afficher",
+  "hint": "Sélectionnez une case pour masquer ou afficher son nombre. Déplacez-vous avec les flèches du clavier.",
+  "count": "Cases vides",
+  "hide": "Masquer {n}",
+  "reveal": "Afficher le nombre à la ligne {row}, colonne {col}",
+  "paper": "Format du papier",
+  "letter": "Lettre US",
+  "include": "Imprimer le corrigé sur une deuxième page",
+  "print": "Imprimer / Enregistrer au format PDF",
+  "title": "Tableau des nombres",
+  "key": "Corrigé"
+}

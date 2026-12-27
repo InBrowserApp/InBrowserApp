@@ -1,0 +1,96 @@
+.hundreds-grid,
+.hundreds-sheet {
+  width: 100%;
+  table-layout: fixed;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+.hundreds-grid {
+  border-collapse: separate;
+  border-spacing: 0;
+  --grid-line: color-mix(in srgb, var(--foreground) 47%, var(--background));
+  font-size: clamp(13px, 3.5vw, 18px);
+}
+.hundreds-grid td {
+  padding: 0;
+}
+.hundreds-grid td + td {
+  border-left: 1px solid var(--grid-line);
+}
+.hundreds-grid tr + tr td {
+  border-top: 1px solid var(--grid-line);
+}
+.hundreds-grid button {
+  width: 100%;
+  height: clamp(36px, min(10vw, 5.4svh), 55px);
+  display: block;
+  cursor: pointer;
+}
+.hundreds-grid button:empty {
+  background: var(--muted);
+}
+.hundreds-grid td[data-multiple="true"] button:not(:empty) {
+  background: var(--primary);
+  color: var(--primary-foreground);
+  font-weight: 700;
+}
+.hundreds-grid button:hover,
+.hundreds-grid button:focus-visible {
+  outline: 3px solid var(--color-sky-500);
+  outline-offset: -3px;
+}
+.hundreds-pages {
+  display: none;
+}
+@media print {
+  @page hundreds-a4 {
+    size: A4 portrait;
+    margin: 12mm;
+  }
+  @page hundreds-letter {
+    size: letter portrait;
+    margin: 12mm;
+  }
+  body:has(> .hundreds-pages) {
+    display: block !important;
+    margin: 0 !important;
+    background: white !important;
+  }
+  body:has(> .hundreds-pages) > :not(.hundreds-pages) {
+    display: none !important;
+  }
+  .hundreds-pages {
+    display: block;
+    page: hundreds-a4;
+    background: white;
+    color: #111;
+  }
+  .hundreds-pages[data-size="Letter"] {
+    page: hundreds-letter;
+  }
+  .hundreds-sheet {
+    border-collapse: collapse;
+    break-inside: avoid;
+    font-size: 16pt;
+  }
+  .hundreds-sheet + .hundreds-sheet {
+    break-before: page;
+  }
+  .hundreds-sheet caption {
+    font-size: 18pt;
+    font-weight: 600;
+    padding: 4mm 0 7mm;
+  }
+  .hundreds-sheet td {
+    border: 1px solid #777;
+    padding: 0;
+    height: 18mm;
+  }
+  .hundreds-sheet td[data-multiple="true"] {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .hundreds-sheet strong {
+    font-weight: 800;
+  }
+}

@@ -5543,6 +5543,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-fraction-strips",
   },
   {
+    category: "math",
+    name: "Hundertertafel zum Ausdrucken",
+    slug: "printable-hundreds-chart",
+  },
+  {
     category: "time",
     name: "Monatskalender zum Ausdrucken",
     slug: "printable-monthly-calendar",

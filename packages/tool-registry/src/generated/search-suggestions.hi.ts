@@ -5543,6 +5543,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-fraction-strips",
   },
   {
+    category: "math",
+    name: "1 से 100 तक गिनती का प्रिंट करने योग्य चार्ट",
+    slug: "printable-hundreds-chart",
+  },
+  {
     category: "time",
     name: "प्रिंट करने योग्य मासिक कैलेंडर",
     slug: "printable-monthly-calendar",

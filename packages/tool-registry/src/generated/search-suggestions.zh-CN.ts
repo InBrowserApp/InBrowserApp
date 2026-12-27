@@ -5543,6 +5543,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-fraction-strips",
   },
   {
+    category: "math",
+    name: "可打印的百数表",
+    slug: "printable-hundreds-chart",
+  },
+  {
     category: "time",
     name: "可打印月历",
     slug: "printable-monthly-calendar",

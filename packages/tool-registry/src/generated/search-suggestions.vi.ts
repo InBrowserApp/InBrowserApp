@@ -5543,6 +5543,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-fraction-strips",
   },
   {
+    category: "math",
+    name: "Bảng các số từ 1 đến 100 để in",
+    slug: "printable-hundreds-chart",
+  },
+  {
     category: "time",
     name: "Lịch tháng có thể in",
     slug: "printable-monthly-calendar",

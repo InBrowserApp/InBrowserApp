@@ -5543,6 +5543,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-fraction-strips",
   },
   {
+    category: "math",
+    name: "Honderdveld om af te drukken",
+    slug: "printable-hundreds-chart",
+  },
+  {
     category: "time",
     name: "Maandkalender om af te drukken",
     slug: "printable-monthly-calendar",

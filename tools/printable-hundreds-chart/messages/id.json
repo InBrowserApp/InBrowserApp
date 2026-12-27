@@ -1,0 +1,19 @@
+{
+  "range": "Rentang angka",
+  "multiples": "Tandai kelipatan dari",
+  "multiple": "Kelipatan {n}",
+  "none": "Tidak ada",
+  "random": "Sembunyikan 20 angka acak",
+  "blank": "Sembunyikan semua",
+  "show": "Tampilkan semua",
+  "hint": "Pilih kotak untuk menyembunyikan atau menampilkan angkanya. Gunakan tombol panah untuk berpindah.",
+  "count": "Kotak kosong",
+  "hide": "Sembunyikan {n}",
+  "reveal": "Tampilkan angka di baris {row}, kolom {col}",
+  "paper": "Ukuran kertas",
+  "letter": "US Letter",
+  "include": "Cetak kunci jawaban di halaman kedua",
+  "print": "Cetak / Simpan sebagai PDF",
+  "title": "Tabel angka",
+  "key": "Kunci jawaban"
+}
