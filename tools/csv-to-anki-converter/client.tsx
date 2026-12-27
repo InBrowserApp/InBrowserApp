@@ -126,7 +126,25 @@ export default function CsvToAnkiConverter({
           spellCheck={false}
           placeholder={m.sample}
           value={source}
-          onChange={(e) => edit(e.target.value, fileName)}
+          onPaste={(e) => {
+            const { selectionStart, selectionEnd } = e.currentTarget
+            if (
+              selectionStart === 0 &&
+              selectionEnd === source.length &&
+              source
+            ) {
+              const value = e.clipboardData.getData("text/plain")
+              if (!value) return
+              e.preventDefault()
+              setHeader(false)
+              edit(value.replace(/\r\n?/g, "\n"))
+            }
+          }}
+          onChange={(e) => {
+            const value = e.target.value
+            if (!value) setHeader(false)
+            edit(value, value ? fileName : "")
+          }}
           aria-invalid={!!error}
           aria-describedby={id + "hint"}
         />

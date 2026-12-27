@@ -144,3 +144,33 @@ test("honors file delimiters and ignores other punctuation", () => {
   ])
   expect(parseCards("A\tB\tC,D", false)?.error).toBe("pair")
 })
+test("replacing a whole file resets its delimiter and header", async () => {
+  const { container } = render(<Tool lang="en" messages={m} />)
+  const input = screen.getByLabelText(m.input) as HTMLTextAreaElement
+  const file = {
+    name: "list.csv",
+    size: 10,
+    arrayBuffer: async () => new TextEncoder().encode("X,Y\r\nA,B").buffer,
+  }
+  fireEvent.change(container.querySelector("input")!, {
+    target: { files: [file] },
+  })
+  await screen.findByText("X")
+  const header = screen.getByRole("checkbox") as HTMLInputElement
+  fireEvent.click(header)
+  input.setSelectionRange(1, 2)
+  const paste = () =>
+    fireEvent.paste(input, {
+      clipboardData: { getData: () => "Paris, France\tEurope" },
+    })
+  paste()
+  expect(header.checked).toBe(true)
+  input.select()
+  paste()
+  expect(header.checked).toBe(false)
+  screen.getByText("Paris, France")
+  screen.getByText("Europe")
+  fireEvent.click(header)
+  fireEvent.change(input, { target: { value: "" } })
+  expect(header.checked).toBe(false)
+})
