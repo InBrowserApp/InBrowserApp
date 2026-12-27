@@ -1,0 +1,4 @@
+{
+  "name": "Ternary Plot Maker",
+  "description": "Plot three-component mixtures on a ternary diagram. Paste amounts or percentages, trace a sample’s proportions and export a PNG, SVG or CSV file."
+}

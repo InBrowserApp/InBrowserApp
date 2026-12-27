@@ -112978,6 +112978,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "ternary-plot-maker",
+    language: "ar",
+  },
+  {
+    slug: "ternary-plot-maker",
+    language: "de",
+  },
+  {
+    slug: "ternary-plot-maker",
+    language: "en",
+  },
+  {
+    slug: "ternary-plot-maker",
+    language: "es",
+  },
+  {
+    slug: "ternary-plot-maker",
+    language: "fr",
+  },
+  {
+    slug: "ternary-plot-maker",
+    language: "he",
+  },
+  {
+    slug: "ternary-plot-maker",
+    language: "hi",
+  },
+  {
+    slug: "ternary-plot-maker",
+    language: "id",
+  },
+  {
+    slug: "ternary-plot-maker",
+    language: "it",
+  },
+  {
+    slug: "ternary-plot-maker",
+    language: "ja",
+  },
+  {
+    slug: "ternary-plot-maker",
+    language: "ko",
+  },
+  {
+    slug: "ternary-plot-maker",
+    language: "ms",
+  },
+  {
+    slug: "ternary-plot-maker",
+    language: "nl",
+  },
+  {
+    slug: "ternary-plot-maker",
+    language: "no",
+  },
+  {
+    slug: "ternary-plot-maker",
+    language: "pl",
+  },
+  {
+    slug: "ternary-plot-maker",
+    language: "pt",
+  },
+  {
+    slug: "ternary-plot-maker",
+    language: "ru",
+  },
+  {
+    slug: "ternary-plot-maker",
+    language: "sv",
+  },
+  {
+    slug: "ternary-plot-maker",
+    language: "th",
+  },
+  {
+    slug: "ternary-plot-maker",
+    language: "tr",
+  },
+  {
+    slug: "ternary-plot-maker",
+    language: "vi",
+  },
+  {
+    slug: "ternary-plot-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "ternary-plot-maker",
+    language: "zh-TW",
+  },
+  {
     slug: "test-email-address-generator",
     language: "ar",
   },

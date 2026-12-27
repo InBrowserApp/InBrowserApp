@@ -6143,6 +6143,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tennis-scoreboard",
   },
   {
+    category: "diagram",
+    name: "Tạo biểu đồ tam giác",
+    slug: "ternary-plot-maker",
+  },
+  {
     category: "random",
     name: "Trình tạo địa chỉ email kiểm thử",
     slug: "test-email-address-generator",
