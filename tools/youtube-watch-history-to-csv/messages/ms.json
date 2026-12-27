@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Pilih sejarah tontonan",
+  "changeFile": "Tukar fail",
+  "dropHint": "Lepaskan HTML atau JSON sejarah tontonan YouTube di sini",
+  "privacy": "Sejarah anda kekal dalam pelayar ini. Tiada video atau lakaran kecil dimuatkan.",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "download": "Muat turun CSV",
+  "busy": "Membaca sejarah tontonan…",
+  "error": "Fail tidak dapat dibaca. Pilih fail HTML atau JSON UTF-8 yang telah diekstrak.",
+  "large": "Pilih fail sehingga 64 MiB dengan maksimum 250,000 entri.",
+  "empty": "Tiada pautan video ditemui. Pilih sejarah tontonan YouTube daripada Google Takeout.",
+  "total": "Baris",
+  "skipped": "Dilangkau",
+  "preview": "Pratonton sehingga 10 baris. Entri tanpa pautan video yang dikenal pasti dilangkau.",
+  "time": "Tarikh dan masa tontonan",
+  "title": "Video atau aktiviti",
+  "channel": "Saluran",
+  "sampleOne": "Berjalan di bandar",
+  "sampleTwo": "Cara melukis latar langit"
+}

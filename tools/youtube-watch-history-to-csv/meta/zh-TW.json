@@ -1,0 +1,4 @@
+{
+  "name": "YouTube 觀看記錄轉 CSV",
+  "description": "將 Google Takeout 匯出的 YouTube 觀看記錄 HTML 或 JSON 轉換為適用於 Excel 的 CSV。觀看日期、影片連結和頻道均在瀏覽器中處理。"
+}

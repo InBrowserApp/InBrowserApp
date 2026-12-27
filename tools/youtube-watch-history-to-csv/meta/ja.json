@@ -1,0 +1,4 @@
+{
+  "name": "YouTube再生履歴をCSVに変換",
+  "description": "Google TakeoutのYouTube再生履歴HTMLまたはJSONをExcel向けCSVに変換。視聴日時、動画リンク、チャンネルをブラウザー内で処理します。"
+}

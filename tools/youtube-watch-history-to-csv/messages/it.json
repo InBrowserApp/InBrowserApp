@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Scegli cronologia",
+  "changeFile": "Cambia file",
+  "dropHint": "Trascina qui la cronologia YouTube HTML o JSON",
+  "privacy": "La cronologia resta nel browser. Non vengono caricati video o miniature.",
+  "example": "Prova un esempio",
+  "clear": "Cancella",
+  "download": "Scarica CSV",
+  "busy": "Lettura cronologia…",
+  "error": "Impossibile leggere il file. Scegli il file HTML o JSON estratto in UTF-8.",
+  "large": "Scegli un file fino a 64 MiB con massimo 250.000 voci.",
+  "empty": "Nessun link video trovato. Scegli la cronologia YouTube di Google Takeout.",
+  "total": "Righe",
+  "skipped": "Saltate",
+  "preview": "Anteprima di massimo 10 righe. Le voci senza link video riconosciuto vengono saltate.",
+  "time": "Data e ora di visualizzazione",
+  "title": "Video o attività",
+  "channel": "Canale",
+  "sampleOne": "Una passeggiata in città",
+  "sampleTwo": "Come disegnare uno skyline"
+}

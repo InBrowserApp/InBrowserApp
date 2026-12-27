@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Chọn nhật ký xem",
+  "changeFile": "Đổi tệp",
+  "dropHint": "Thả tệp HTML hoặc JSON nhật ký xem YouTube vào đây",
+  "privacy": "Lịch sử vẫn ở trong trình duyệt này. Không tải video hoặc hình thu nhỏ.",
+  "example": "Thử ví dụ",
+  "clear": "Xóa",
+  "download": "Tải CSV",
+  "busy": "Đang đọc nhật ký xem…",
+  "error": "Không thể đọc tệp. Hãy chọn tệp HTML hoặc JSON UTF-8 đã giải nén.",
+  "large": "Chọn tệp tối đa 64 MiB với không quá 250.000 mục.",
+  "empty": "Không tìm thấy liên kết video. Hãy chọn nhật ký xem YouTube từ Google Takeout.",
+  "total": "Số hàng",
+  "skipped": "Đã bỏ qua",
+  "preview": "Xem trước tối đa 10 hàng. Các mục không có liên kết video được nhận diện sẽ bị bỏ qua.",
+  "time": "Ngày và giờ xem",
+  "title": "Video hoặc hoạt động",
+  "channel": "Kênh",
+  "sampleOne": "Dạo quanh thành phố",
+  "sampleTwo": "Cách vẽ đường chân trời thành phố"
+}

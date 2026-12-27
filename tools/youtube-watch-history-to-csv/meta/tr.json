@@ -1,0 +1,4 @@
+{
+  "name": "YouTube İzleme Geçmişini CSV’ye Dönüştür",
+  "description": "Google Takeout YouTube izleme geçmişini HTML veya JSON’dan Excel için CSV’ye dönüştürün. İzleme tarihlerini, video bağlantılarını ve kanalları tarayıcınızda koruyun."
+}

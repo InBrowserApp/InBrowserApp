@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Wiedergabeverlauf auswählen",
+  "changeFile": "Datei wechseln",
+  "dropHint": "YouTube-Wiedergabeverlauf als HTML oder JSON hier ablegen",
+  "privacy": "Dein Verlauf bleibt im Browser. Es werden keine Videos oder Vorschaubilder geladen.",
+  "example": "Beispiel ausprobieren",
+  "clear": "Leeren",
+  "download": "CSV herunterladen",
+  "busy": "Wiedergabeverlauf wird gelesen…",
+  "error": "Datei konnte nicht gelesen werden. Wähle die entpackte UTF-8-HTML- oder JSON-Datei.",
+  "large": "Wähle eine Datei bis 64 MiB mit höchstens 250.000 Einträgen.",
+  "empty": "Keine Videolinks gefunden. Wähle den YouTube-Wiedergabeverlauf aus Google Takeout.",
+  "total": "Zeilen",
+  "skipped": "Übersprungen",
+  "preview": "Vorschau von bis zu 10 Zeilen. Einträge ohne erkannten Videolink werden übersprungen.",
+  "time": "Wiedergabezeit",
+  "title": "Video oder Aktivität",
+  "channel": "Kanal",
+  "sampleOne": "Ein Spaziergang durch die Stadt",
+  "sampleTwo": "So zeichnest du eine Skyline"
+}

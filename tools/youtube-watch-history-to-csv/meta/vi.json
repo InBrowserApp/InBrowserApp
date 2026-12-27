@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển nhật ký xem YouTube sang CSV",
+  "description": "Chuyển nhật ký xem YouTube dạng HTML hoặc JSON từ Google Takeout sang CSV cho Excel. Xử lý ngày xem, liên kết video và kênh trong trình duyệt."
+}

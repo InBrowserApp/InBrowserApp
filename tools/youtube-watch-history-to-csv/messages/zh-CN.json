@@ -1,0 +1,21 @@
+{
+  "chooseFile": "选择观看记录",
+  "changeFile": "更换文件",
+  "dropHint": "将 YouTube 观看记录 HTML 或 JSON 拖放到这里",
+  "privacy": "记录保留在此浏览器中，不会加载视频或缩略图。",
+  "example": "试用示例",
+  "clear": "清除",
+  "download": "下载 CSV",
+  "busy": "正在读取观看记录…",
+  "error": "无法读取此文件，请选择解压后的 UTF-8 HTML 或 JSON 文件。",
+  "large": "请选择不超过 64 MiB、最多 250,000 条记录的文件。",
+  "empty": "未找到视频链接，请选择 Google Takeout 导出的 YouTube 观看记录。",
+  "total": "行数",
+  "skipped": "已跳过",
+  "preview": "最多预览 10 行。没有可识别视频链接的条目会被跳过。",
+  "time": "观看日期和时间",
+  "title": "视频或活动",
+  "channel": "频道",
+  "sampleOne": "漫步城市",
+  "sampleTwo": "如何画城市天际线"
+}

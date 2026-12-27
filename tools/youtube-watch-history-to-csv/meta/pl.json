@@ -1,0 +1,4 @@
+{
+  "name": "Historia oglądania YouTube do CSV",
+  "description": "Konwertuj historię oglądania YouTube z pliku HTML lub JSON Google Takeout do CSV dla Excela. Zachowaj daty, linki filmów i kanały w przeglądarce."
+}

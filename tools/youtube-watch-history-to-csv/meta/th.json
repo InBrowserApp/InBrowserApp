@@ -1,0 +1,4 @@
+{
+  "name": "แปลงประวัติการดู YouTube เป็น CSV",
+  "description": "แปลงประวัติการดู YouTube จาก HTML หรือ JSON ของ Google Takeout เป็น CSV สำหรับ Excel โดยเก็บวันที่ดู ลิงก์วิดีโอ และช่องไว้ในเบราว์เซอร์"
+}

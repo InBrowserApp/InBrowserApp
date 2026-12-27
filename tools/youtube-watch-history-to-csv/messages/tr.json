@@ -1,0 +1,21 @@
+{
+  "chooseFile": "İzleme geçmişini seç",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": "YouTube izleme geçmişi HTML veya JSON dosyasını buraya bırakın",
+  "privacy": "Geçmişiniz bu tarayıcıda kalır. Video veya küçük resim yüklenmez.",
+  "example": "Örneği dene",
+  "clear": "Temizle",
+  "download": "CSV indir",
+  "busy": "İzleme geçmişi okunuyor…",
+  "error": "Dosya okunamadı. Arşivden çıkarılmış UTF-8 HTML veya JSON dosyasını seçin.",
+  "large": "En fazla 64 MiB ve 250.000 kayıt içeren bir dosya seçin.",
+  "empty": "Video bağlantısı bulunamadı. Google Takeout YouTube izleme geçmişini seçin.",
+  "total": "Satır",
+  "skipped": "Atlanan",
+  "preview": "En fazla 10 satır önizlenir. Tanınan video bağlantısı olmayan kayıtlar atlanır.",
+  "time": "İzleme tarihi ve saati",
+  "title": "Video veya etkinlik",
+  "channel": "Kanal",
+  "sampleOne": "Şehirde bir yürüyüş",
+  "sampleTwo": "Şehir silüeti nasıl çizilir"
+}

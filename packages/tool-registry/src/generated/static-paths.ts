@@ -145454,6 +145454,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "youtube-watch-history-to-csv",
+    language: "ar",
+  },
+  {
+    slug: "youtube-watch-history-to-csv",
+    language: "de",
+  },
+  {
+    slug: "youtube-watch-history-to-csv",
+    language: "en",
+  },
+  {
+    slug: "youtube-watch-history-to-csv",
+    language: "es",
+  },
+  {
+    slug: "youtube-watch-history-to-csv",
+    language: "fr",
+  },
+  {
+    slug: "youtube-watch-history-to-csv",
+    language: "he",
+  },
+  {
+    slug: "youtube-watch-history-to-csv",
+    language: "hi",
+  },
+  {
+    slug: "youtube-watch-history-to-csv",
+    language: "id",
+  },
+  {
+    slug: "youtube-watch-history-to-csv",
+    language: "it",
+  },
+  {
+    slug: "youtube-watch-history-to-csv",
+    language: "ja",
+  },
+  {
+    slug: "youtube-watch-history-to-csv",
+    language: "ko",
+  },
+  {
+    slug: "youtube-watch-history-to-csv",
+    language: "ms",
+  },
+  {
+    slug: "youtube-watch-history-to-csv",
+    language: "nl",
+  },
+  {
+    slug: "youtube-watch-history-to-csv",
+    language: "no",
+  },
+  {
+    slug: "youtube-watch-history-to-csv",
+    language: "pl",
+  },
+  {
+    slug: "youtube-watch-history-to-csv",
+    language: "pt",
+  },
+  {
+    slug: "youtube-watch-history-to-csv",
+    language: "ru",
+  },
+  {
+    slug: "youtube-watch-history-to-csv",
+    language: "sv",
+  },
+  {
+    slug: "youtube-watch-history-to-csv",
+    language: "th",
+  },
+  {
+    slug: "youtube-watch-history-to-csv",
+    language: "tr",
+  },
+  {
+    slug: "youtube-watch-history-to-csv",
+    language: "vi",
+  },
+  {
+    slug: "youtube-watch-history-to-csv",
+    language: "zh-CN",
+  },
+  {
+    slug: "youtube-watch-history-to-csv",
+    language: "zh-TW",
+  },
+  {
     slug: "z-score-calculator",
     language: "ar",
   },

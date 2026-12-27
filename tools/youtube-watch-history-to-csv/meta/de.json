@@ -1,0 +1,4 @@
+{
+  "name": "YouTube-Wiedergabeverlauf in CSV",
+  "description": "Wandle den YouTube-Wiedergabeverlauf aus Google Takeout als HTML oder JSON in CSV für Excel um. Bewahre Wiedergabezeiten, Videolinks und Kanäle im Browser auf."
+}

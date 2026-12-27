@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Elegir historial",
+  "changeFile": "Cambiar archivo",
+  "dropHint": "Arrastra aquí el historial de YouTube en HTML o JSON",
+  "privacy": "Tu historial permanece en este navegador. No se cargan vídeos ni miniaturas.",
+  "example": "Probar un ejemplo",
+  "clear": "Borrar",
+  "download": "Descargar CSV",
+  "busy": "Leyendo historial…",
+  "error": "No se pudo leer el archivo. Elige el HTML o JSON extraído en UTF-8.",
+  "large": "Elige un archivo de hasta 64 MiB y 250.000 entradas.",
+  "empty": "No se encontraron enlaces de vídeo. Elige el historial de YouTube de Google Takeout.",
+  "total": "Filas",
+  "skipped": "Omitidas",
+  "preview": "Vista previa de hasta 10 filas. Se omiten las entradas sin enlace de vídeo reconocido.",
+  "time": "Fecha y hora de reproducción",
+  "title": "Vídeo o actividad",
+  "channel": "Canal",
+  "sampleOne": "Un paseo por la ciudad",
+  "sampleTwo": "Cómo dibujar un perfil urbano"
+}

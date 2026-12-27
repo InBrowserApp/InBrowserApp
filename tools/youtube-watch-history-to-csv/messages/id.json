@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Pilih histori tontonan",
+  "changeFile": "Ganti berkas",
+  "dropHint": "Letakkan HTML atau JSON histori tontonan YouTube di sini",
+  "privacy": "Histori tetap di browser ini. Tidak ada video atau thumbnail yang dimuat.",
+  "example": "Coba contoh",
+  "clear": "Hapus",
+  "download": "Unduh CSV",
+  "busy": "Membaca histori tontonan…",
+  "error": "Berkas tidak dapat dibaca. Pilih berkas HTML atau JSON UTF-8 yang telah diekstrak.",
+  "large": "Pilih berkas hingga 64 MiB dengan maksimal 250.000 entri.",
+  "empty": "Tautan video tidak ditemukan. Pilih histori tontonan YouTube dari Google Takeout.",
+  "total": "Baris",
+  "skipped": "Dilewati",
+  "preview": "Pratinjau hingga 10 baris. Entri tanpa tautan video yang dikenali dilewati.",
+  "time": "Tanggal dan waktu menonton",
+  "title": "Video atau aktivitas",
+  "channel": "Channel",
+  "sampleOne": "Jalan-jalan di kota",
+  "sampleTwo": "Cara menggambar cakrawala kota"
+}

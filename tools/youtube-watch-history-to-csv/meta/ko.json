@@ -1,0 +1,4 @@
+{
+  "name": "YouTube 시청 기록을 CSV로 변환",
+  "description": "Google Takeout의 YouTube 시청 기록 HTML 또는 JSON을 Excel용 CSV로 변환하세요. 시청 날짜, 동영상 링크와 채널을 브라우저에서 처리합니다."
+}

@@ -206324,6 +206324,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "youtube-watch-history-to-csv",
+    category: "web",
+    secondaryCategories: ["spreadsheet"],
+    icon: "video",
+    tags: [
+      "YouTube watch history",
+      "Google Takeout",
+      "watch-history.html",
+      "watch-history.json",
+      "YouTube Music",
+      "video ID",
+      "channel",
+      "CSV",
+      "Excel",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل سجل مشاهدة YouTube إلى CSV",
+        description:
+          "حوّل سجل مشاهدة YouTube من ملف Google Takeout بتنسيق HTML أو JSON إلى CSV لـ Excel. احتفظ بتواريخ المشاهدة وروابط الفيديو والقنوات في متصفحك.",
+      },
+      de: {
+        name: "YouTube-Wiedergabeverlauf in CSV",
+        description:
+          "Wandle den YouTube-Wiedergabeverlauf aus Google Takeout als HTML oder JSON in CSV für Excel um. Bewahre Wiedergabezeiten, Videolinks und Kanäle im Browser auf.",
+      },
+      en: {
+        name: "YouTube Watch History to CSV",
+        description:
+          "Convert YouTube watch history from Google Takeout HTML or JSON to CSV for Excel. Keep watch dates, video links and channels in your browser.",
+      },
+      es: {
+        name: "Historial de YouTube a CSV",
+        description:
+          "Convierte el historial de reproducciones de YouTube de Google Takeout en HTML o JSON a CSV para Excel. Conserva fechas, enlaces y canales en tu navegador.",
+      },
+      fr: {
+        name: "Historique YouTube en CSV",
+        description:
+          "Convertissez l’historique des vidéos regardées YouTube de Google Takeout en HTML ou JSON en CSV pour Excel. Conservez dates, liens et chaînes dans votre navigateur.",
+      },
+      he: {
+        name: "המרת היסטוריית צפייה ב-YouTube ל-CSV",
+        description:
+          "המרת היסטוריית צפייה ב-YouTube מקובץ Google Takeout מסוג HTML או JSON ל-CSV עבור Excel, תוך שמירת תאריכי צפייה, קישורי סרטונים וערוצים בדפדפן.",
+      },
+      hi: {
+        name: "YouTube देखने का इतिहास CSV में बदलें",
+        description:
+          "Google Takeout के HTML या JSON से YouTube देखने का इतिहास Excel के लिए CSV में बदलें। देखने की तारीखें, वीडियो लिंक और चैनल ब्राउज़र में रखें।",
+      },
+      id: {
+        name: "Histori Tontonan YouTube ke CSV",
+        description:
+          "Konversi histori tontonan YouTube dari HTML atau JSON Google Takeout ke CSV untuk Excel. Simpan tanggal tontonan, tautan video, dan channel di browser.",
+      },
+      it: {
+        name: "Cronologia YouTube in CSV",
+        description:
+          "Converti la cronologia delle visualizzazioni YouTube di Google Takeout da HTML o JSON a CSV per Excel. Mantieni date, link e canali nel browser.",
+      },
+      ja: {
+        name: "YouTube再生履歴をCSVに変換",
+        description:
+          "Google TakeoutのYouTube再生履歴HTMLまたはJSONをExcel向けCSVに変換。視聴日時、動画リンク、チャンネルをブラウザー内で処理します。",
+      },
+      ko: {
+        name: "YouTube 시청 기록을 CSV로 변환",
+        description:
+          "Google Takeout의 YouTube 시청 기록 HTML 또는 JSON을 Excel용 CSV로 변환하세요. 시청 날짜, 동영상 링크와 채널을 브라우저에서 처리합니다.",
+      },
+      ms: {
+        name: "Sejarah Tontonan YouTube ke CSV",
+        description:
+          "Tukar sejarah tontonan YouTube daripada HTML atau JSON Google Takeout kepada CSV untuk Excel. Kekalkan tarikh tontonan, pautan video dan saluran dalam pelayar.",
+      },
+      nl: {
+        name: "YouTube-kijkgeschiedenis naar CSV",
+        description:
+          "Converteer YouTube-kijkgeschiedenis uit Google Takeout HTML of JSON naar CSV voor Excel. Bewaar kijktijden, videolinks en kanalen in je browser.",
+      },
+      no: {
+        name: "YouTube-seerlogg til CSV",
+        description:
+          "Konverter YouTube-seerlogg fra Google Takeout HTML eller JSON til CSV for Excel. Behold visningstider, videolenker og kanaler i nettleseren.",
+      },
+      pl: {
+        name: "Historia oglądania YouTube do CSV",
+        description:
+          "Konwertuj historię oglądania YouTube z pliku HTML lub JSON Google Takeout do CSV dla Excela. Zachowaj daty, linki filmów i kanały w przeglądarce.",
+      },
+      pt: {
+        name: "Histórico do YouTube para CSV",
+        description:
+          "Converta o histórico de exibição do YouTube do Google Takeout em HTML ou JSON para CSV no Excel. Mantenha datas, links e canais no navegador.",
+      },
+      ru: {
+        name: "История просмотров YouTube в CSV",
+        description:
+          "Преобразуйте историю просмотров YouTube из HTML или JSON Google Takeout в CSV для Excel. Сохраняйте даты просмотров, ссылки и каналы в браузере.",
+      },
+      sv: {
+        name: "YouTube-visningshistorik till CSV",
+        description:
+          "Konvertera YouTube-visningshistorik från Google Takeout HTML eller JSON till CSV för Excel. Behåll visningstider, videolänkar och kanaler i webbläsaren.",
+      },
+      th: {
+        name: "แปลงประวัติการดู YouTube เป็น CSV",
+        description:
+          "แปลงประวัติการดู YouTube จาก HTML หรือ JSON ของ Google Takeout เป็น CSV สำหรับ Excel โดยเก็บวันที่ดู ลิงก์วิดีโอ และช่องไว้ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "YouTube İzleme Geçmişini CSV’ye Dönüştür",
+        description:
+          "Google Takeout YouTube izleme geçmişini HTML veya JSON’dan Excel için CSV’ye dönüştürün. İzleme tarihlerini, video bağlantılarını ve kanalları tarayıcınızda koruyun.",
+      },
+      vi: {
+        name: "Chuyển nhật ký xem YouTube sang CSV",
+        description:
+          "Chuyển nhật ký xem YouTube dạng HTML hoặc JSON từ Google Takeout sang CSV cho Excel. Xử lý ngày xem, liên kết video và kênh trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "YouTube 观看记录转 CSV",
+        description:
+          "将 Google Takeout 导出的 YouTube 观看记录 HTML 或 JSON 转换为适用于 Excel 的 CSV。观看日期、视频链接和频道均在浏览器中处理。",
+      },
+      "zh-TW": {
+        name: "YouTube 觀看記錄轉 CSV",
+        description:
+          "將 Google Takeout 匯出的 YouTube 觀看記錄 HTML 或 JSON 轉換為適用於 Excel 的 CSV。觀看日期、影片連結和頻道均在瀏覽器中處理。",
+      },
+    },
+  },
+  {
     slug: "z-score-calculator",
     category: "math",
     icon: "chart-spline",
