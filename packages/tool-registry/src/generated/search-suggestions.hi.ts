@@ -5759,6 +5759,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "ROE और ROA कैलकुलेटर",
+    slug: "roe-roa-calculator",
+  },
+  {
+    category: "finance",
     name: "निवेश पर रिटर्न (ROI) कैलकुलेटर",
     slug: "roi-calculator",
   },

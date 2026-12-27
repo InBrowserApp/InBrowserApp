@@ -5759,6 +5759,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator ROE dan ROA",
+    slug: "roe-roa-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator Pulangan Pelaburan (ROI)",
     slug: "roi-calculator",
   },

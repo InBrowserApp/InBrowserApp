@@ -5759,6 +5759,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "ROE en ROA berekenen",
+    slug: "roe-roa-calculator",
+  },
+  {
+    category: "finance",
     name: "Rendement op investering (ROI) berekenen",
     slug: "roi-calculator",
   },

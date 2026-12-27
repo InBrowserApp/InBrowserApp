@@ -5759,6 +5759,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "ROE och ROA-kalkylator",
+    slug: "roe-roa-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkylator för avkastning på investering (ROI)",
     slug: "roi-calculator",
   },

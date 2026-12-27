@@ -5759,6 +5759,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "ROE ve ROA Hesaplayıcı",
+    slug: "roe-roa-calculator",
+  },
+  {
+    category: "finance",
     name: "Yatırım Getirisi (ROI) Hesaplama",
     slug: "roi-calculator",
   },

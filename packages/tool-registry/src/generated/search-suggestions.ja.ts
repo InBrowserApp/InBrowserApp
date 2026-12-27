@@ -5759,6 +5759,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "ROE・ROA計算機",
+    slug: "roe-roa-calculator",
+  },
+  {
+    category: "finance",
     name: "投資利益率（ROI）計算ツール",
     slug: "roi-calculator",
   },

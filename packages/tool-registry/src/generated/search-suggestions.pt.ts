@@ -5759,6 +5759,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calculadora de ROE e ROA",
+    slug: "roe-roa-calculator",
+  },
+  {
+    category: "finance",
     name: "Calculadora de retorno sobre o investimento (ROI)",
     slug: "roi-calculator",
   },

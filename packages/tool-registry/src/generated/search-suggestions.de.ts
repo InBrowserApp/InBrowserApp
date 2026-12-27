@@ -5759,6 +5759,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "ROE und ROA berechnen",
+    slug: "roe-roa-calculator",
+  },
+  {
+    category: "finance",
     name: "ROI-Rechner für die Kapitalrendite",
     slug: "roi-calculator",
   },

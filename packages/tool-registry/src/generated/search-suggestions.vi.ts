@@ -5759,6 +5759,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Máy tính ROE và ROA",
+    slug: "roe-roa-calculator",
+  },
+  {
+    category: "finance",
     name: "Máy tính lợi tức đầu tư (ROI)",
     slug: "roi-calculator",
   },

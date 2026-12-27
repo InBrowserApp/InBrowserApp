@@ -1158,6 +1158,7 @@
     "@tool/roas-calculator": "workspace:*",
     "@tool/robots-txt-generator": "workspace:*",
     "@tool/robots-txt-tester": "workspace:*",
+    "@tool/roe-roa-calculator": "workspace:*",
     "@tool/roi-calculator": "workspace:*",
     "@tool/roll-length-calculator": "workspace:*",
     "@tool/roman-numeral-converter": "workspace:*",

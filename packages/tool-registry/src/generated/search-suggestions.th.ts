@@ -5759,6 +5759,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "เครื่องคำนวณ ROE และ ROA",
+    slug: "roe-roa-calculator",
+  },
+  {
+    category: "finance",
     name: "เครื่องคำนวณผลตอบแทนจากการลงทุน (ROI)",
     slug: "roi-calculator",
   },
