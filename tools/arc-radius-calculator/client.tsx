@@ -16,17 +16,15 @@ function Diagram({
   chord,
   height,
   radius,
-}: {
-  chord: number
-  height: number
-  radius: number
-}) {
-  const major = height > chord / 2
+  kind,
+}: NonNullable<ReturnType<typeof calculate>>) {
+  const major = kind === "major"
   const scale = Math.min(272 / (major ? radius * 2 : chord), 132 / height)
   const x = (chord * scale) / 2
   const h = height * scale
   const r = radius * scale
-  const y = 78 + h / 2
+  const frame = Math.max(h, 72)
+  const y = 12 + (frame + h) / 2
   // Browsers lose precision on very large SVG radii. Below one pixel,
   // a quadratic through the same midpoint keeps the arc visible.
   const curve = h < 1 ? `Q0 ${y - 2 * h}` : `A${r} ${r} 0 ${major ? 1 : 0} 1`
@@ -34,7 +32,7 @@ function Diagram({
     <svg
       aria-hidden="true"
       direction="ltr"
-      viewBox="-160 0 320 188"
+      viewBox={`-160 0 320 ${frame + 56}`}
       className="mx-auto w-full max-w-sm text-sm"
     >
       <path
@@ -47,7 +45,7 @@ function Diagram({
       <g fill="currentColor">
         <circle cx={-x} cy={y} r="3" />
         <circle cx={x} cy={y} r="3" />
-        <text x="6" y={h < 36 ? y - h - 6 : 82}>
+        <text x="6" y={h < 36 ? y - h - 6 : y - h / 2 + 4}>
           h
         </text>
         <text textAnchor="middle" y={y + 19}>
@@ -80,23 +78,24 @@ export default function ArcRadiusCalculator({
       notation: value < 1e-6 || value >= 1e12 ? "scientific" : "standard",
     })
   }
-  const rows =
-    result &&
-    ([
-      [m.radius, format(result.radius) + " " + unit],
-      [m.diameter, format(result.diameter) + " " + unit],
-      [m.length, format(result.length) + " " + unit],
-      [m.angle, format(result.angle) + "°"],
-      [m.area, format(result.area) + " " + unit + "²"],
-    ] as const)
+  const radius = result ? format(result.radius) + " " + unit : ""
+  const details = result
+    ? ([
+        [m.diameter, format(result.diameter) + " " + unit],
+        [m.length, format(result.length) + " " + unit],
+        [m.angle, format(result.angle) + "°"],
+        [m.area, format(result.area) + " " + unit + "²"],
+      ] as const)
+    : []
   const line = (label: string, value: string) =>
     label + " · \u2066" + value + "\u2069"
   const copy =
-    rows &&
+    result &&
     [
       line(m.chord, input.chord.trim() + " " + unit),
       line(m.height, input.height.trim() + " " + unit),
-      ...rows.map(([label, value]) => line(label, value)),
+      line(m.radius, radius),
+      ...details.map(([label, value]) => line(label, value)),
     ].join("\n")
   function field(key: keyof typeof example, value: number | null) {
     const bad = value !== null && !(value > 0)
@@ -202,23 +201,19 @@ export default function ArcRadiusCalculator({
           )}
         </div>
         <div role="status" className="grid gap-3">
-          {rows && result ? (
+          {result ? (
             <>
               <bdi dir="ltr" className="text-3xl font-semibold tabular-nums">
-                {rows[0][1]}
+                {radius}
               </bdi>
               <figure>
                 <Diagram {...result} />
                 <figcaption className="text-center text-sm text-muted-foreground">
-                  {result.height === result.chord / 2
-                    ? m.half
-                    : result.height > result.chord / 2
-                      ? m.major
-                      : m.minor}
+                  {m[result.kind]}
                 </figcaption>
               </figure>
               <dl>
-                {rows.slice(1).map(([label, value]) => (
+                {details.map(([label, value]) => (
                   <div
                     className="flex flex-wrap justify-between gap-x-2 border-t py-2.5"
                     key={label}

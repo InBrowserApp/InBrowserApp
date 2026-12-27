@@ -39,3 +39,12 @@ it("reads localized decimals without guessing grouped numbers", () => {
   expect(read("1,200", "en")).toBeNaN()
   expect(read(" ", "en")).toBeNull()
 })
+
+it("avoids overflowing squared dimensions when the area is representable", () => {
+  for (const width of [1, 2]) {
+    const height = width === 1 ? 1 : 0.001
+    const small = calculate(width, height)!
+    const large = calculate(width * 1e154, height * 1e154)!
+    expect(large.area / 1e308).toBeCloseTo(small.area, 12)
+  }
+})

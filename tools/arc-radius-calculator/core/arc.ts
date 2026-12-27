@@ -10,6 +10,7 @@ export function read(text: string, lang: string) {
 export function calculate(chord: number, height: number) {
   if (!(chord > 0 && height > 0)) return null
   const half = chord / 2
+  const kind = height === half ? "half" : height > half ? "major" : "minor"
   const radius = ((half / height) * half + height) / 2
   const theta = 4 * Math.atan2(height, half)
   const length = radius * theta
@@ -18,13 +19,14 @@ export function calculate(chord: number, height: number) {
   const square = theta * theta
   const area =
     theta < 0.1
-      ? ((length ** 2 * theta) / 12) *
+      ? length *
+        (length * (theta / 12)) *
         (1 - (square / 20) * (1 - (square / 42) * (1 - square / 72)))
-      : (radius ** 2 * (theta - Math.sin(theta))) / 2
+      : radius * (radius * ((theta - Math.sin(theta)) / 2))
   const diameter = 2 * radius
   if (
     ![diameter, length, angle, area].every((n) => Number.isFinite(n) && n > 0)
   )
     return null
-  return { chord, height, radius, diameter, length, angle, area }
+  return { kind, chord, height, radius, diameter, length, angle, area } as const
 }

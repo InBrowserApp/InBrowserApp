@@ -7768,7 +7768,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       ko: {
         name: "원호 반지름 계산기",
         description:
-          "현의 길이와 원호의 높이로 반지름을 구합니다. 작은 호와 큰 호의 호의 길이, 지름, 중심각, 활꼴 넓이를 확인하세요.",
+          "현의 길이와 원호의 높이로 반지름을 구합니다. 작은 호와 큰 호의 길이, 지름, 중심각, 활꼴 넓이를 확인하세요.",
       },
       ms: {
         name: "Kalkulator Jejari Lengkok",
