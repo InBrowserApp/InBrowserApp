@@ -7464,6 +7464,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "מחשבון פריסת פסי קיר דקורטיביים",
+    slug: "wall-paneling-calculator",
+  },
+  {
+    category: "math",
     name: "מחשבון ניצבים לקיר",
     slug: "wall-stud-calculator",
   },

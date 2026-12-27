@@ -7464,6 +7464,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator Jarak Panel Dinding",
+    slug: "wall-paneling-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator Stud Dinding",
     slug: "wall-stud-calculator",
   },

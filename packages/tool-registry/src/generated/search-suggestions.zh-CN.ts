@@ -7464,6 +7464,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "墙面装饰线条分格计算器",
+    slug: "wall-paneling-calculator",
+  },
+  {
+    category: "math",
     name: "墙体立柱用量计算器",
     slug: "wall-stud-calculator",
   },

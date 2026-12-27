@@ -7464,6 +7464,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "เครื่องคำนวณระยะคิ้วบัวผนัง",
+    slug: "wall-paneling-calculator",
+  },
+  {
+    category: "math",
     name: "เครื่องคำนวณจำนวนเสาโครงผนัง",
     slug: "wall-stud-calculator",
   },

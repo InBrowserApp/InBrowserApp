@@ -7464,6 +7464,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Beräkna bröstpanel med lister",
+    slug: "wall-paneling-calculator",
+  },
+  {
+    category: "math",
     name: "Regelkalkylator för vägg",
     slug: "wall-stud-calculator",
   },

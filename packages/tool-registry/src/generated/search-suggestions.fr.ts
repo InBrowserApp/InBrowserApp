@@ -7464,6 +7464,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calculateur de soubassement mural en moulures",
+    slug: "wall-paneling-calculator",
+  },
+  {
+    category: "math",
     name: "Calculateur de montants de cloison",
     slug: "wall-stud-calculator",
   },

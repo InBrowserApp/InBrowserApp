@@ -1928,6 +1928,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "wacc-calculator": () => import("@tool/wacc-calculator/page"),
   "waist-to-height-ratio-calculator": () =>
     import("@tool/waist-to-height-ratio-calculator/page"),
+  "wall-paneling-calculator": () =>
+    import("@tool/wall-paneling-calculator/page"),
   "wall-stud-calculator": () => import("@tool/wall-stud-calculator/page"),
   "wallpaper-calculator": () => import("@tool/wallpaper-calculator/page"),
   "warc-viewer": () => import("@tool/warc-viewer/page"),

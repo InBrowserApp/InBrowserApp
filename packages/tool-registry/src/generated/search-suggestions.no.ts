@@ -7464,6 +7464,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Beregn brystpanel med lister",
+    slug: "wall-paneling-calculator",
+  },
+  {
+    category: "math",
     name: "Stenderkalkulator for vegg",
     slug: "wall-stud-calculator",
   },

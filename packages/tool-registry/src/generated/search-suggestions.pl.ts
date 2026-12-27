@@ -7464,6 +7464,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator rozstawu listew ściennych",
+    slug: "wall-paneling-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator słupków ściany",
     slug: "wall-stud-calculator",
   },

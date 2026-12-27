@@ -7464,6 +7464,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "웨인스코팅 몰딩 간격 계산기",
+    slug: "wall-paneling-calculator",
+  },
+  {
+    category: "math",
     name: "벽 스터드 수량 계산기",
     slug: "wall-stud-calculator",
   },

@@ -7464,6 +7464,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Wandvertäfelung berechnen",
+    slug: "wall-paneling-calculator",
+  },
+  {
+    category: "math",
     name: "Ständerwerk-Rechner",
     slug: "wall-stud-calculator",
   },
