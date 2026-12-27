@@ -1163,6 +1163,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chromatic-tuner",
   },
   {
+    category: "web",
+    name: "Chuyển lịch sử Chrome sang CSV",
+    slug: "chrome-history-to-csv-converter",
+  },
+  {
     category: "network",
     name: "Trình xem NetLog Chrome",
     slug: "chrome-netlog-viewer",

@@ -1,0 +1,22 @@
+{
+  "chooseFile": "選擇瀏覽紀錄 JSON",
+  "changeFile": "更換檔案",
+  "dropHint": "將 Chrome 瀏覽紀錄 JSON 拖放至此",
+  "privacy": "瀏覽紀錄留在此瀏覽器中，不會開啟網頁。",
+  "example": "試用範例",
+  "clear": "清除",
+  "download": "下載 CSV",
+  "busy": "正在讀取瀏覽紀錄…",
+  "error": "無法讀取檔案，請選擇解壓縮後的 UTF-8 JSON。",
+  "large": "請選擇不超過 50 MiB、最多 250,000 筆瀏覽的檔案。",
+  "invalid": "請選擇含 Browser History 陣列的 Chrome 匯出檔；每筆瀏覽都需要網址和有效的 time_usec。",
+  "empty": "此 Chrome 瀏覽紀錄匯出檔沒有瀏覽項目。",
+  "total": "瀏覽次數",
+  "sites": "不重複主機名稱",
+  "preview": "最多預覽 10 筆；CSV 包含所有瀏覽及可能揭露私人搜尋的完整網址。",
+  "time": "瀏覽時間（UTC）",
+  "host": "主機名稱",
+  "title": "網頁標題",
+  "sampleArticle": "城市公園地圖",
+  "sampleBook": "圖書館開放時間"
+}

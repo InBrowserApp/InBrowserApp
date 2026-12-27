@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Velg logg-JSON",
+  "changeFile": "Bytt fil",
+  "dropHint": "Slipp Chrome-loggens JSON her",
+  "privacy": "Loggen blir i denne nettleseren. Ingen sider åpnes.",
+  "example": "Prøv et eksempel",
+  "clear": "Tøm",
+  "download": "Last ned CSV",
+  "busy": "Leser besøk…",
+  "error": "Kunne ikke lese filen. Velg den utpakkede UTF-8-JSON-filen.",
+  "large": "Velg en fil på høyst 50 MiB med høyst 250 000 besøk.",
+  "invalid": "Velg en Chrome-eksport med en Browser History-tabell. Hvert besøk trenger en URL og et gyldig time_usec-tidsstempel.",
+  "empty": "Denne Chrome-loggen inneholder ingen besøk.",
+  "total": "Besøk",
+  "sites": "Unike vertsnavn",
+  "preview": "Forhåndsviser opptil 10 besøk. CSV-filen inneholder alle besøk og fullstendige URL-er som kan avsløre private søk.",
+  "time": "Besøkt (UTC)",
+  "host": "Vertsnavn",
+  "title": "Sidetittel",
+  "sampleArticle": "Byparkkart",
+  "sampleBook": "Bibliotekets åpningstider"
+}

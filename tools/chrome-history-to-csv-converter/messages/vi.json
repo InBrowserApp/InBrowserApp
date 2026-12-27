@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Chọn JSON lịch sử",
+  "changeFile": "Đổi tệp",
+  "dropHint": "Thả JSON lịch sử Chrome vào đây",
+  "privacy": "Lịch sử chỉ nằm trong trình duyệt này. Không mở trang nào.",
+  "example": "Dùng ví dụ",
+  "clear": "Xóa",
+  "download": "Tải CSV",
+  "busy": "Đang đọc lượt truy cập…",
+  "error": "Không thể đọc tệp. Hãy chọn JSON UTF-8 đã giải nén.",
+  "large": "Chọn tệp tối đa 50 MiB và 250.000 lượt truy cập.",
+  "invalid": "Chọn bản xuất Chrome có mảng Browser History. Mỗi lượt cần URL và time_usec hợp lệ.",
+  "empty": "Bản xuất lịch sử Chrome không có lượt truy cập.",
+  "total": "Lượt truy cập",
+  "sites": "Tên máy chủ duy nhất",
+  "preview": "Xem trước tối đa 10 lượt. CSV gồm mọi lượt và URL đầy đủ có thể tiết lộ tìm kiếm riêng tư.",
+  "time": "Thời gian truy cập (UTC)",
+  "host": "Tên máy chủ",
+  "title": "Tiêu đề trang",
+  "sampleArticle": "Bản đồ công viên thành phố",
+  "sampleBook": "Giờ mở cửa thư viện"
+}

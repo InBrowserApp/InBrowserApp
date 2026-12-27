@@ -1,0 +1,4 @@
+{
+  "name": "Penukar Sejarah Chrome kepada CSV",
+  "description": "Tukarkan JSON sejarah Chrome daripada Google Takeout kepada CSV dengan masa UTC, nama hos, tajuk dan URL penuh setiap lawatan."
+}

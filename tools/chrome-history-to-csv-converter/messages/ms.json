@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Pilih JSON sejarah",
+  "changeFile": "Tukar fail",
+  "dropHint": "Lepaskan JSON sejarah Chrome di sini",
+  "privacy": "Sejarah kekal dalam pelayar ini. Tiada halaman dibuka.",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "download": "Muat turun CSV",
+  "busy": "Membaca lawatan…",
+  "error": "Fail tidak dapat dibaca. Pilih JSON UTF-8 yang telah diekstrak.",
+  "large": "Pilih fail sehingga 50 MiB dengan maksimum 250,000 lawatan.",
+  "invalid": "Pilih eksport Chrome dengan tatasusunan Browser History. Setiap lawatan memerlukan URL dan time_usec yang sah.",
+  "empty": "Eksport sejarah Chrome ini tiada lawatan.",
+  "total": "Lawatan",
+  "sites": "Nama hos unik",
+  "preview": "Pratonton sehingga 10 lawatan. CSV mengandungi semua lawatan dan URL penuh yang boleh mendedahkan carian peribadi.",
+  "time": "Dilawati (UTC)",
+  "host": "Nama hos",
+  "title": "Tajuk halaman",
+  "sampleArticle": "Peta taman bandar",
+  "sampleBook": "Waktu buka perpustakaan"
+}

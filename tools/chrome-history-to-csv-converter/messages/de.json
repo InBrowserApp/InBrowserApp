@@ -1,0 +1,22 @@
+{
+  "chooseFile": "JSON-Datei mit Verlauf auswählen",
+  "changeFile": "Datei wechseln",
+  "dropHint": "Chrome-Verlauf als JSON hier ablegen",
+  "privacy": "Der Verlauf bleibt im Browser. Es werden keine Seiten aufgerufen.",
+  "example": "Beispiel ausprobieren",
+  "clear": "Leeren",
+  "download": "CSV herunterladen",
+  "busy": "Besuche werden eingelesen…",
+  "error": "Datei nicht lesbar. Wählen Sie die entpackte JSON-Datei in UTF-8 aus.",
+  "large": "Wählen Sie eine Datei mit höchstens 50 MiB und 250.000 Besuchen aus.",
+  "invalid": "Wählen Sie einen Chrome-Export mit dem Array Browser History. Jeder Besuch benötigt eine URL und einen gültigen Zeitstempel in time_usec.",
+  "empty": "Dieser Chrome-Export enthält keine Besuche.",
+  "total": "Besuche",
+  "sites": "Verschiedene Hostnamen",
+  "preview": "Vorschau mit bis zu 10 Besuchen. Die CSV enthält alle Besuche mit vollständigen URLs, die private Suchanfragen verraten können.",
+  "time": "Besuchszeit (UTC)",
+  "host": "Hostname",
+  "title": "Seitentitel",
+  "sampleArticle": "Stadtplan mit Parks",
+  "sampleBook": "Öffnungszeiten der Bibliothek"
+}

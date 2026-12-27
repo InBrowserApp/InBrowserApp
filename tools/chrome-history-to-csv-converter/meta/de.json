@@ -1,0 +1,4 @@
+{
+  "name": "Chrome-Verlauf in CSV umwandeln",
+  "description": "Den Chrome-Verlauf aus Google Takeout lokal von JSON in CSV für Excel umwandeln. Jeder Besuch enthält UTC-Zeit, Hostnamen, Seitentitel und vollständige URL."
+}

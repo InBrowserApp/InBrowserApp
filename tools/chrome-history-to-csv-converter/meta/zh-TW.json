@@ -1,0 +1,4 @@
+{
+  "name": "Chrome 瀏覽紀錄轉 CSV",
+  "description": "將 Google Takeout 的 Chrome 瀏覽紀錄 JSON 轉成 CSV，保留每次瀏覽的 UTC 時間、主機名稱、標題與完整網址。"
+}

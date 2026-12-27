@@ -1,0 +1,4 @@
+{
+  "name": "แปลงประวัติ Chrome เป็น CSV",
+  "description": "แปลง JSON ประวัติ Chrome จาก Google Takeout เป็น CSV โดยเก็บเวลา UTC ชื่อโฮสต์ ชื่อหน้า และ URL เต็มของแต่ละครั้ง"
+}
