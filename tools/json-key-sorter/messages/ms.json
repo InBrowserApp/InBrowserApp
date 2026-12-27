@@ -3,7 +3,6 @@
   "output": "JSON yang diisih",
   "ascending": "Menaik",
   "descending": "Menurun",
-  "hint": "Mengisih kunci dalam setiap objek. Unsur tatasusunan kekal dalam susunan asal.",
   "openFile": "Buka fail",
   "reading": "Sedang membaca fail…",
   "fileError": "Fail tidak dapat dibaca. Pilih fail JSON UTF-8.",

@@ -3,7 +3,6 @@
   "output": "JSON terurut",
   "ascending": "Menaik",
   "descending": "Menurun",
-  "hint": "Mengurutkan kunci di setiap objek. Elemen array tetap dalam urutan semula.",
   "openFile": "Buka file",
   "reading": "Membaca file…",
   "fileError": "File tidak dapat dibaca. Pilih file JSON UTF-8.",

@@ -3,7 +3,6 @@
   "output": "Posortowany JSON",
   "ascending": "Rosnąco",
   "descending": "Malejąco",
-  "hint": "Sortuje klucze w każdym obiekcie. Elementy tablic pozostają w pierwotnej kolejności.",
   "openFile": "Otwórz plik",
   "reading": "Odczytywanie pliku…",
   "fileError": "Nie można odczytać pliku. Wybierz plik JSON w UTF-8.",

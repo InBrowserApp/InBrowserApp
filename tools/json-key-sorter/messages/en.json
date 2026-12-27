@@ -3,7 +3,6 @@
   "output": "Sorted JSON",
   "ascending": "Ascending",
   "descending": "Descending",
-  "hint": "Sorts keys in every object. Array elements stay in their original order.",
   "openFile": "Open file",
   "reading": "Reading file…",
   "fileError": "Could not read the file. Choose a UTF-8 JSON file.",

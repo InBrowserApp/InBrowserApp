@@ -67,12 +67,14 @@ export default function JsonKeySorter({ messages: m }: { messages: Messages }) {
             key={String(mode)}
             variant={descending === mode ? "default" : "outline"}
             aria-pressed={descending === mode}
-            onClick={() => setDescending(mode)}
+            onClick={() => {
+              if (status !== "reading") setStatus(undefined)
+              setDescending(mode)
+            }}
           >
             {mode ? m.descending : m.ascending}
           </Button>
         ))}
-        <p className="text-sm text-muted-foreground">{m.hint}</p>
       </div>
       <div className="grid min-w-0 items-start gap-4 [overflow-wrap:anywhere] lg:grid-cols-2">
         <div className={panel}>
@@ -110,7 +112,7 @@ export default function JsonKeySorter({ messages: m }: { messages: Messages }) {
             placeholder={'{"z": 2, "a": 1}'}
             autoCapitalize="off"
             autoCorrect="off"
-            aria-invalid={!!issue && issue !== "reading"}
+            aria-invalid={!!error}
             aria-describedby={issue ? id + "error" : undefined}
             className={editor}
           />

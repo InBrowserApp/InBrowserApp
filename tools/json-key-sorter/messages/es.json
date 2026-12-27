@@ -3,7 +3,6 @@
   "output": "JSON ordenado",
   "ascending": "Ascendente",
   "descending": "Descendente",
-  "hint": "Ordena las claves de cada objeto. Los elementos de las matrices mantienen su orden original.",
   "openFile": "Abrir archivo",
   "reading": "Leyendo archivo…",
   "fileError": "No se pudo leer el archivo. Elige un archivo JSON UTF-8.",

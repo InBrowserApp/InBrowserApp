@@ -3,7 +3,6 @@
   "output": "JSON ordinato",
   "ascending": "Crescente",
   "descending": "Decrescente",
-  "hint": "Ordina le chiavi di ogni oggetto. Gli elementi degli array mantengono l’ordine originale.",
   "openFile": "Apri file",
   "reading": "Lettura file…",
   "fileError": "Impossibile leggere il file. Scegli un file JSON UTF-8.",

@@ -3,7 +3,6 @@
   "output": "排序後的 JSON",
   "ascending": "遞增",
   "descending": "遞減",
-  "hint": "排序每個物件的鍵。陣列元素維持原有順序。",
   "openFile": "開啟檔案",
   "reading": "正在讀取檔案…",
   "fileError": "無法讀取檔案。請選擇 UTF-8 JSON 檔案。",

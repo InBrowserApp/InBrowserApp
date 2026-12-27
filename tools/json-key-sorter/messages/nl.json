@@ -3,7 +3,6 @@
   "output": "Gesorteerde JSON",
   "ascending": "Oplopend",
   "descending": "Aflopend",
-  "hint": "Sorteert sleutels in elk object. Array-elementen behouden hun oorspronkelijke volgorde.",
   "openFile": "Bestand openen",
   "reading": "Bestand lezen…",
   "fileError": "Bestand kon niet worden gelezen. Kies een UTF-8 JSON-bestand.",

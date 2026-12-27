@@ -3,7 +3,6 @@
   "output": "排序后的 JSON",
   "ascending": "升序",
   "descending": "降序",
-  "hint": "排序每个对象的键。数组元素保持原有顺序。",
   "openFile": "打开文件",
   "reading": "正在读取文件…",
   "fileError": "无法读取文件。请选择 UTF-8 JSON 文件。",

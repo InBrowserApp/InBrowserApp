@@ -3,7 +3,6 @@
   "output": "Sıralanmış JSON",
   "ascending": "Artan",
   "descending": "Azalan",
-  "hint": "Her nesnedeki anahtarları sıralar. Dizi öğeleri özgün sıralarında kalır.",
   "openFile": "Dosya aç",
   "reading": "Dosya okunuyor…",
   "fileError": "Dosya okunamadı. UTF-8 kodlu bir JSON dosyası seçin.",

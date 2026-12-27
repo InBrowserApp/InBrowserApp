@@ -3,7 +3,6 @@
   "output": "JSON trié",
   "ascending": "Croissant",
   "descending": "Décroissant",
-  "hint": "Trie les clés de chaque objet. Les éléments des tableaux conservent leur ordre initial.",
   "openFile": "Ouvrir un fichier",
   "reading": "Lecture du fichier…",
   "fileError": "Impossible de lire le fichier. Choisissez un fichier JSON en UTF-8.",

@@ -89,7 +89,16 @@ test("cancels pending imports and prevents stale downloads", async () => {
   ).toBe(true)
   open(new File([new Uint8Array([255])], "bad.json"))
   await screen.findByText(m.fileError)
+  expect(screen.getByLabelText(m.input).getAttribute("aria-invalid")).toBe(
+    "false"
+  )
+  click(m.ascending)
+  expect(screen.getByLabelText<HTMLTextAreaElement>(m.output).value).toBe(
+    '{\n  "x": 1\n}'
+  )
   open(new File(["[]"], "c.json"))
+  click(m.descending)
+  screen.getByText(m.reading)
   fireEvent.change(screen.getByLabelText(m.input), {
     target: { value: '{"a":2}' },
   })

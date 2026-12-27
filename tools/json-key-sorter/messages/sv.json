@@ -3,7 +3,6 @@
   "output": "Sorterad JSON",
   "ascending": "Stigande",
   "descending": "Fallande",
-  "hint": "Sorterar nycklar i varje objekt. Arrayelementen behåller sin ursprungliga ordning.",
   "openFile": "Öppna fil",
   "reading": "Läser fil…",
   "fileError": "Filen kunde inte läsas. Välj en JSON-fil i UTF-8.",
