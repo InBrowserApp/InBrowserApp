@@ -3573,6 +3573,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "knitting-gauge-calculator",
   },
   {
+    category: "math",
+    name: "Calculadora de aumentos y disminuciones de punto",
+    slug: "knitting-increase-decrease-calculator",
+  },
+  {
     category: "text",
     name: "Conversor de coreano a letras latinas",
     slug: "korean-romanization",

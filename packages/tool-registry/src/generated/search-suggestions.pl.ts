@@ -3573,6 +3573,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "knitting-gauge-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator dodawania i odejmowania oczek",
+    slug: "knitting-increase-decrease-calculator",
+  },
+  {
     category: "text",
     name: "Konwerter koreańskiego na alfabet łaciński",
     slug: "korean-romanization",

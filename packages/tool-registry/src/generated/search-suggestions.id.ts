@@ -3573,6 +3573,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "knitting-gauge-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator Tambah dan Kurang Tusuk Rajut",
+    slug: "knitting-increase-decrease-calculator",
+  },
+  {
     category: "text",
     name: "Konverter Romanisasi Bahasa Korea",
     slug: "korean-romanization",

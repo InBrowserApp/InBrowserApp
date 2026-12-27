@@ -3573,6 +3573,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "knitting-gauge-calculator",
   },
   {
+    category: "math",
+    name: "Calcolo di aumenti e diminuzioni ai ferri",
+    slug: "knitting-increase-decrease-calculator",
+  },
+  {
     category: "text",
     name: "Convertitore dal coreano all’alfabeto latino",
     slug: "korean-romanization",

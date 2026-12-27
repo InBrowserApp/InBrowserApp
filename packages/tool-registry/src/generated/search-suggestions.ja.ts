@@ -3573,6 +3573,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "knitting-gauge-calculator",
   },
   {
+    category: "math",
+    name: "棒針編みの増し目・減らし目計算機",
+    slug: "knitting-increase-decrease-calculator",
+  },
+  {
     category: "text",
     name: "韓国語ローマ字変換",
     slug: "korean-romanization",

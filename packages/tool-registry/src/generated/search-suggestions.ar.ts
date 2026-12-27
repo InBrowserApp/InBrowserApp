@@ -3573,6 +3573,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "knitting-gauge-calculator",
   },
   {
+    category: "math",
+    name: "حاسبة زيادة غرز التريكو وتنقيصها",
+    slug: "knitting-increase-decrease-calculator",
+  },
+  {
     category: "text",
     name: "محوّل الكورية إلى الحروف اللاتينية",
     slug: "korean-romanization",

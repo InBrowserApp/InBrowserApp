@@ -95808,6 +95808,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "knitting-increase-decrease-calculator",
+    category: "math",
+    icon: "spool",
+    tags: [
+      "knitting increase calculator",
+      "knitting decrease calculator",
+      "increase evenly",
+      "decrease evenly",
+      "stitch spacing",
+      "KFB",
+      "K2tog",
+      "knitting in the round",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة زيادة غرز التريكو وتنقيصها",
+        description:
+          "وزّع الزيادات أو التنقيصات بالتساوي على صف واحد أو دورة واحدة. أدخل عدد الغرز في البداية والعدد المطلوب لتحصل على تعليمات الحياكة خطوة بخطوة.",
+      },
+      de: {
+        name: "Zu- und Abnahmen beim Stricken berechnen",
+        description:
+          "Verteile Zu- oder Abnahmen gleichmäßig auf eine Reihe oder Runde. Gib Anfangs- und Zielmaschenzahl ein und folge der Strickanleitung Schritt für Schritt.",
+      },
+      en: {
+        name: "Knitting Increase and Decrease Calculator",
+        description:
+          "Space increases or decreases evenly across a row or round. Enter your starting and target stitch counts to get a knitting pattern and follow it step by step.",
+      },
+      es: {
+        name: "Calculadora de aumentos y disminuciones de punto",
+        description:
+          "Reparte los aumentos o las disminuciones de manera uniforme en una pasada o vuelta. Indica los puntos iniciales y finales y sigue las instrucciones paso a paso.",
+      },
+      fr: {
+        name: "Calculateur d’augmentations et de diminutions au tricot",
+        description:
+          "Répartissez les augmentations ou diminutions sur un rang ou un tour. Indiquez les nombres de mailles de départ et d’arrivée et suivez les étapes du tricot.",
+      },
+      he: {
+        name: "מחשבון הוספה והפחתה של עיניים בסריגה",
+        description:
+          "פזרו הוספות או הפחתות של עיניים במרווחים שווים לאורך שורה או סיבוב. הזינו את מספר העיניים ההתחלתי והרצוי וקבלו הוראות סריגה שלב אחר שלב.",
+      },
+      hi: {
+        name: "फंदे बढ़ाने और घटाने का कैलकुलेटर",
+        description:
+          "एक पंक्ति या राउंड में बराबर अंतर पर फंदे बढ़ाएँ या घटाएँ। शुरुआत और अंत में कितने फंदे चाहिए, यह भरें और बुनाई के निर्देश एक-एक कदम करके देखें।",
+      },
+      id: {
+        name: "Kalkulator Tambah dan Kurang Tusuk Rajut",
+        description:
+          "Atur penambahan atau pengurangan tusuk secara merata dalam satu baris atau putaran. Masukkan jumlah tusuk awal dan target untuk mendapatkan pola yang bisa diikuti langkah demi langkah.",
+      },
+      it: {
+        name: "Calcolo di aumenti e diminuzioni ai ferri",
+        description:
+          "Distribuisci aumenti o diminuzioni in modo uniforme su un ferro o un giro. Inserisci le maglie iniziali e finali e segui le istruzioni passo dopo passo.",
+      },
+      ja: {
+        name: "棒針編みの増し目・減らし目計算機",
+        description:
+          "現在の目数と目標の目数から、1段または1周に増し目や減らし目を均等に配置します。編み方を一覧で確認し、手順を一つずつ追って編めます。",
+      },
+      ko: {
+        name: "대바늘 코늘림·코줄임 계산기",
+        description:
+          "시작 코 수와 목표 코 수를 입력하면 한 단이나 한 바퀴에 코늘림과 코줄임을 고르게 배치합니다. 전체 도안을 보거나 단계별로 따라 뜰 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Tambah dan Kurang Mata Kait",
+        description:
+          "Agihkan penambahan atau pengurangan mata secara sekata dalam satu baris atau pusingan. Masukkan bilangan mata awal dan sasaran untuk mendapatkan arahan langkah demi langkah.",
+      },
+      nl: {
+        name: "Meerderingen en minderingen berekenen",
+        description:
+          "Verdeel meerderingen of minderingen gelijkmatig over een naald of toer. Vul het begin- en eindaantal steken in en volg de brei-instructies stap voor stap.",
+      },
+      no: {
+        name: "Beregn økninger og fellinger i strikketøyet",
+        description:
+          "Fordel økninger eller fellinger jevnt over en pinne eller omgang. Oppgi hvor mange masker du har og hvor mange du ønsker, og følg oppskriften steg for steg.",
+      },
+      pl: {
+        name: "Kalkulator dodawania i odejmowania oczek",
+        description:
+          "Rozłóż równomiernie dodawanie lub odejmowanie oczek w rzędzie albo okrążeniu. Podaj początkową i docelową liczbę oczek, aby uzyskać instrukcję krok po kroku.",
+      },
+      pt: {
+        name: "Calculadora de aumentos e diminuições no tricô",
+        description:
+          "Distribua aumentos ou diminuições por igual em uma carreira ou volta. Informe o número inicial e final de pontos e siga as instruções passo a passo.",
+      },
+      ru: {
+        name: "Калькулятор прибавок и убавок петель",
+        description:
+          "Равномерно распределите прибавки или убавки в прямом или круговом ряду. Введите исходное и нужное число петель, чтобы получить пошаговую инструкцию для вязания спицами.",
+      },
+      sv: {
+        name: "Beräkna ökningar och minskningar i stickning",
+        description:
+          "Fördela ökningar eller minskningar jämnt över ett varv. Ange hur många maskor du har och hur många du vill ha och följ stickbeskrivningen steg för steg.",
+      },
+      th: {
+        name: "คำนวณเพิ่มลดห่วงนิตติ้ง",
+        description:
+          "กระจายจุดเพิ่มหรือลดห่วงให้สม่ำเสมอในหนึ่งแถวหรือหนึ่งรอบ กรอกจำนวนห่วงเริ่มต้นและเป้าหมายเพื่อดูแพตเทิร์นและถักตามทีละขั้น",
+      },
+      tr: {
+        name: "İlmek artırma ve eksiltme hesaplayıcı",
+        description:
+          "İlmek artırma veya eksiltmelerini bir sıraya ya da tura eşit aralıklarla dağıtın. Başlangıç ve hedef ilmek sayılarını girerek adım adım örgü tarifini alın.",
+      },
+      vi: {
+        name: "Tính tăng giảm mũi đan",
+        description:
+          "Chia đều các vị trí tăng hoặc giảm mũi trên một hàng hoặc vòng đan. Nhập số mũi ban đầu và số mũi mong muốn để xem hướng dẫn và đan theo từng bước.",
+      },
+      "zh-CN": {
+        name: "棒针均匀加减针计算器",
+        description:
+          "输入当前针数和目标针数，计算如何在一行或一圈里均匀加针或减针。查看完整的棒针编织说明，也可以一步步跟着织。",
+      },
+      "zh-TW": {
+        name: "棒針平均加減針計算機",
+        description:
+          "輸入目前針數和目標針數，算出如何在一排或一圈內平均加針或減針。可查看完整織法，也能逐步跟著織。",
+      },
+    },
+    relatedTools: [
+      "knitting-gauge-calculator",
+      "knitting-crochet-chart-maker",
+      "yarn-calculator",
+    ],
+  },
+  {
     slug: "korean-romanization",
     category: "text",
     icon: "languages",
@@ -287815,6 +287952,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "knitting-crochet-chart-maker",
       "feet-and-inches-calculator",
       "unit-converter",
+    ],
+  },
+  "knitting-increase-decrease-calculator": {
+    slug: "knitting-increase-decrease-calculator",
+    category: "math",
+    icon: "spool",
+    tags: [
+      "knitting increase calculator",
+      "knitting decrease calculator",
+      "increase evenly",
+      "decrease evenly",
+      "stitch spacing",
+      "KFB",
+      "K2tog",
+      "knitting in the round",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة زيادة غرز التريكو وتنقيصها",
+        description:
+          "وزّع الزيادات أو التنقيصات بالتساوي على صف واحد أو دورة واحدة. أدخل عدد الغرز في البداية والعدد المطلوب لتحصل على تعليمات الحياكة خطوة بخطوة.",
+      },
+      de: {
+        name: "Zu- und Abnahmen beim Stricken berechnen",
+        description:
+          "Verteile Zu- oder Abnahmen gleichmäßig auf eine Reihe oder Runde. Gib Anfangs- und Zielmaschenzahl ein und folge der Strickanleitung Schritt für Schritt.",
+      },
+      en: {
+        name: "Knitting Increase and Decrease Calculator",
+        description:
+          "Space increases or decreases evenly across a row or round. Enter your starting and target stitch counts to get a knitting pattern and follow it step by step.",
+      },
+      es: {
+        name: "Calculadora de aumentos y disminuciones de punto",
+        description:
+          "Reparte los aumentos o las disminuciones de manera uniforme en una pasada o vuelta. Indica los puntos iniciales y finales y sigue las instrucciones paso a paso.",
+      },
+      fr: {
+        name: "Calculateur d’augmentations et de diminutions au tricot",
+        description:
+          "Répartissez les augmentations ou diminutions sur un rang ou un tour. Indiquez les nombres de mailles de départ et d’arrivée et suivez les étapes du tricot.",
+      },
+      he: {
+        name: "מחשבון הוספה והפחתה של עיניים בסריגה",
+        description:
+          "פזרו הוספות או הפחתות של עיניים במרווחים שווים לאורך שורה או סיבוב. הזינו את מספר העיניים ההתחלתי והרצוי וקבלו הוראות סריגה שלב אחר שלב.",
+      },
+      hi: {
+        name: "फंदे बढ़ाने और घटाने का कैलकुलेटर",
+        description:
+          "एक पंक्ति या राउंड में बराबर अंतर पर फंदे बढ़ाएँ या घटाएँ। शुरुआत और अंत में कितने फंदे चाहिए, यह भरें और बुनाई के निर्देश एक-एक कदम करके देखें।",
+      },
+      id: {
+        name: "Kalkulator Tambah dan Kurang Tusuk Rajut",
+        description:
+          "Atur penambahan atau pengurangan tusuk secara merata dalam satu baris atau putaran. Masukkan jumlah tusuk awal dan target untuk mendapatkan pola yang bisa diikuti langkah demi langkah.",
+      },
+      it: {
+        name: "Calcolo di aumenti e diminuzioni ai ferri",
+        description:
+          "Distribuisci aumenti o diminuzioni in modo uniforme su un ferro o un giro. Inserisci le maglie iniziali e finali e segui le istruzioni passo dopo passo.",
+      },
+      ja: {
+        name: "棒針編みの増し目・減らし目計算機",
+        description:
+          "現在の目数と目標の目数から、1段または1周に増し目や減らし目を均等に配置します。編み方を一覧で確認し、手順を一つずつ追って編めます。",
+      },
+      ko: {
+        name: "대바늘 코늘림·코줄임 계산기",
+        description:
+          "시작 코 수와 목표 코 수를 입력하면 한 단이나 한 바퀴에 코늘림과 코줄임을 고르게 배치합니다. 전체 도안을 보거나 단계별로 따라 뜰 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Tambah dan Kurang Mata Kait",
+        description:
+          "Agihkan penambahan atau pengurangan mata secara sekata dalam satu baris atau pusingan. Masukkan bilangan mata awal dan sasaran untuk mendapatkan arahan langkah demi langkah.",
+      },
+      nl: {
+        name: "Meerderingen en minderingen berekenen",
+        description:
+          "Verdeel meerderingen of minderingen gelijkmatig over een naald of toer. Vul het begin- en eindaantal steken in en volg de brei-instructies stap voor stap.",
+      },
+      no: {
+        name: "Beregn økninger og fellinger i strikketøyet",
+        description:
+          "Fordel økninger eller fellinger jevnt over en pinne eller omgang. Oppgi hvor mange masker du har og hvor mange du ønsker, og følg oppskriften steg for steg.",
+      },
+      pl: {
+        name: "Kalkulator dodawania i odejmowania oczek",
+        description:
+          "Rozłóż równomiernie dodawanie lub odejmowanie oczek w rzędzie albo okrążeniu. Podaj początkową i docelową liczbę oczek, aby uzyskać instrukcję krok po kroku.",
+      },
+      pt: {
+        name: "Calculadora de aumentos e diminuições no tricô",
+        description:
+          "Distribua aumentos ou diminuições por igual em uma carreira ou volta. Informe o número inicial e final de pontos e siga as instruções passo a passo.",
+      },
+      ru: {
+        name: "Калькулятор прибавок и убавок петель",
+        description:
+          "Равномерно распределите прибавки или убавки в прямом или круговом ряду. Введите исходное и нужное число петель, чтобы получить пошаговую инструкцию для вязания спицами.",
+      },
+      sv: {
+        name: "Beräkna ökningar och minskningar i stickning",
+        description:
+          "Fördela ökningar eller minskningar jämnt över ett varv. Ange hur många maskor du har och hur många du vill ha och följ stickbeskrivningen steg för steg.",
+      },
+      th: {
+        name: "คำนวณเพิ่มลดห่วงนิตติ้ง",
+        description:
+          "กระจายจุดเพิ่มหรือลดห่วงให้สม่ำเสมอในหนึ่งแถวหรือหนึ่งรอบ กรอกจำนวนห่วงเริ่มต้นและเป้าหมายเพื่อดูแพตเทิร์นและถักตามทีละขั้น",
+      },
+      tr: {
+        name: "İlmek artırma ve eksiltme hesaplayıcı",
+        description:
+          "İlmek artırma veya eksiltmelerini bir sıraya ya da tura eşit aralıklarla dağıtın. Başlangıç ve hedef ilmek sayılarını girerek adım adım örgü tarifini alın.",
+      },
+      vi: {
+        name: "Tính tăng giảm mũi đan",
+        description:
+          "Chia đều các vị trí tăng hoặc giảm mũi trên một hàng hoặc vòng đan. Nhập số mũi ban đầu và số mũi mong muốn để xem hướng dẫn và đan theo từng bước.",
+      },
+      "zh-CN": {
+        name: "棒针均匀加减针计算器",
+        description:
+          "输入当前针数和目标针数，计算如何在一行或一圈里均匀加针或减针。查看完整的棒针编织说明，也可以一步步跟着织。",
+      },
+      "zh-TW": {
+        name: "棒針平均加減針計算機",
+        description:
+          "輸入目前針數和目標針數，算出如何在一排或一圈內平均加針或減針。可查看完整織法，也能逐步跟著織。",
+      },
+    },
+    relatedTools: [
+      "knitting-gauge-calculator",
+      "knitting-crochet-chart-maker",
+      "yarn-calculator",
     ],
   },
   "korean-romanization": {

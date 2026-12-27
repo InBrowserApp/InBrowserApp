@@ -3573,6 +3573,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "knitting-gauge-calculator",
   },
   {
+    category: "math",
+    name: "İlmek artırma ve eksiltme hesaplayıcı",
+    slug: "knitting-increase-decrease-calculator",
+  },
+  {
     category: "text",
     name: "Koreceyi Latin Harflerine Dönüştürme",
     slug: "korean-romanization",

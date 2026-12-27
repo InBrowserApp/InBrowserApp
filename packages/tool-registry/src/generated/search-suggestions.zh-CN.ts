@@ -3573,6 +3573,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "knitting-gauge-calculator",
   },
   {
+    category: "math",
+    name: "棒针均匀加减针计算器",
+    slug: "knitting-increase-decrease-calculator",
+  },
+  {
     category: "text",
     name: "韩文罗马字转换器",
     slug: "korean-romanization",

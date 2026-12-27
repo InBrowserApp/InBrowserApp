@@ -3573,6 +3573,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "knitting-gauge-calculator",
   },
   {
+    category: "math",
+    name: "Beregn økninger og fellinger i strikketøyet",
+    slug: "knitting-increase-decrease-calculator",
+  },
+  {
     category: "text",
     name: "Konverter koreansk til latinske bokstaver",
     slug: "korean-romanization",

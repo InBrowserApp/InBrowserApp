@@ -3573,6 +3573,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "knitting-gauge-calculator",
   },
   {
+    category: "math",
+    name: "מחשבון הוספה והפחתה של עיניים בסריגה",
+    slug: "knitting-increase-decrease-calculator",
+  },
+  {
     category: "text",
     name: "ממיר מקוריאנית לאותיות לטיניות",
     slug: "korean-romanization",
