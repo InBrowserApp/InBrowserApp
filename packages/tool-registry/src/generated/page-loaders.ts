@@ -338,6 +338,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "confidence-interval-calculator": () =>
     import("@tool/confidence-interval-calculator/page"),
   "cookie-parser": () => import("@tool/cookie-parser/page"),
+  "cooper-test-calculator": () => import("@tool/cooper-test-calculator/page"),
   "coordinate-plane-generator": () =>
     import("@tool/coordinate-plane-generator/page"),
   "correlation-matrix-calculator": () =>

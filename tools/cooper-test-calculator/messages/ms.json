@@ -1,0 +1,22 @@
+{
+  "test": "Larian Cooper 12 minit",
+  "distance": "Jarak",
+  "track": "Trek 400 m",
+  "total": "Jarak dalam 12 minit",
+  "unit": "Unit jarak",
+  "laps": "Pusingan lengkap",
+  "extra": "Meter tambahan",
+  "lapError": "Masukkan bilangan pusingan sebagai nombor bulat bermula dari sifar.",
+  "extraError": "Masukkan jarak dari 0 hingga kurang daripada 400 m.",
+  "range": "Semak jarak dan unit. Masukkan 505 hingga 5,000 m atau nilai yang setara.",
+  "reset": "Set semula contoh",
+  "estimate": "Anggaran VO₂ maksimum",
+  "empty": "Masukkan jarak yang ditempuh dalam 12 minit.",
+  "paceKm": "Rentak setiap kilometer",
+  "paceMi": "Rentak setiap batu",
+  "lapTime": "Purata masa sepusingan 400 m",
+  "note": "Ujian lapangan ini menganggarkan kecergasan aerobik. Hasil bergantung pada tahap usaha dan keadaan larian.",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

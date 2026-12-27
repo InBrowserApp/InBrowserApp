@@ -1,0 +1,22 @@
+{
+  "test": "Cooper-test: 12 minutters løp",
+  "distance": "Distanse",
+  "track": "400-metersbane",
+  "total": "Distanse på 12 minutter",
+  "unit": "Distanseenhet",
+  "laps": "Hele runder",
+  "extra": "Ekstra meter",
+  "lapError": "Skriv inn et helt antall runder fra null og oppover.",
+  "extraError": "Skriv inn en distanse fra 0 til under 400 m.",
+  "range": "Kontroller distansen og enheten. Skriv inn 505 til 5 000 m eller tilsvarende.",
+  "reset": "Tilbakestill eksempel",
+  "estimate": "Beregnet VO₂ maks",
+  "empty": "Skriv inn distansen du løp på 12 minutter.",
+  "paceKm": "Tempo per kilometer",
+  "paceMi": "Tempo per mile",
+  "lapTime": "Gjennomsnittlig 400-metersrunde",
+  "note": "Denne felttesten anslår aerob kapasitet. Resultatet avhenger av innsats og løpeforhold.",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

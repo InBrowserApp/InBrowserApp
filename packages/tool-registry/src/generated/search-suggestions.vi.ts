@@ -1279,6 +1279,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Công cụ tính bài kiểm tra Cooper",
+    slug: "cooper-test-calculator",
+  },
+  {
+    category: "math",
     name: "Công cụ tạo mặt phẳng tọa độ",
     slug: "coordinate-plane-generator",
   },

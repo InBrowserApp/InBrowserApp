@@ -1279,6 +1279,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "حاسبة اختبار كوبر",
+    slug: "cooper-test-calculator",
+  },
+  {
+    category: "math",
     name: "منشئ المستوى الإحداثي",
     slug: "coordinate-plane-generator",
   },

@@ -1279,6 +1279,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calculateur du test de Cooper",
+    slug: "cooper-test-calculator",
+  },
+  {
+    category: "math",
     name: "Générateur de repère cartésien",
     slug: "coordinate-plane-generator",
   },

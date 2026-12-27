@@ -23462,6 +23462,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "cooper-test-calculator",
+    language: "ar",
+  },
+  {
+    slug: "cooper-test-calculator",
+    language: "de",
+  },
+  {
+    slug: "cooper-test-calculator",
+    language: "en",
+  },
+  {
+    slug: "cooper-test-calculator",
+    language: "es",
+  },
+  {
+    slug: "cooper-test-calculator",
+    language: "fr",
+  },
+  {
+    slug: "cooper-test-calculator",
+    language: "he",
+  },
+  {
+    slug: "cooper-test-calculator",
+    language: "hi",
+  },
+  {
+    slug: "cooper-test-calculator",
+    language: "id",
+  },
+  {
+    slug: "cooper-test-calculator",
+    language: "it",
+  },
+  {
+    slug: "cooper-test-calculator",
+    language: "ja",
+  },
+  {
+    slug: "cooper-test-calculator",
+    language: "ko",
+  },
+  {
+    slug: "cooper-test-calculator",
+    language: "ms",
+  },
+  {
+    slug: "cooper-test-calculator",
+    language: "nl",
+  },
+  {
+    slug: "cooper-test-calculator",
+    language: "no",
+  },
+  {
+    slug: "cooper-test-calculator",
+    language: "pl",
+  },
+  {
+    slug: "cooper-test-calculator",
+    language: "pt",
+  },
+  {
+    slug: "cooper-test-calculator",
+    language: "ru",
+  },
+  {
+    slug: "cooper-test-calculator",
+    language: "sv",
+  },
+  {
+    slug: "cooper-test-calculator",
+    language: "th",
+  },
+  {
+    slug: "cooper-test-calculator",
+    language: "tr",
+  },
+  {
+    slug: "cooper-test-calculator",
+    language: "vi",
+  },
+  {
+    slug: "cooper-test-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "cooper-test-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "coordinate-plane-generator",
     language: "ar",
   },

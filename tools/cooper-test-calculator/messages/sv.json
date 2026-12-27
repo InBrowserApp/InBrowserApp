@@ -1,0 +1,22 @@
+{
+  "test": "Coopers test: 12 minuters löpning",
+  "distance": "Distans",
+  "track": "400-metersbana",
+  "total": "Distans på 12 minuter",
+  "unit": "Distansenhet",
+  "laps": "Hela varv",
+  "extra": "Extra meter",
+  "lapError": "Ange ett helt antal varv från noll och uppåt.",
+  "extraError": "Ange en distans från 0 till under 400 m.",
+  "range": "Kontrollera distansen och enheten. Ange 505 till 5 000 m eller motsvarande.",
+  "reset": "Återställ exempel",
+  "estimate": "Uppskattat VO₂ max",
+  "empty": "Ange distansen du sprang på 12 minuter.",
+  "paceKm": "Tempo per kilometer",
+  "paceMi": "Tempo per mile",
+  "lapTime": "Genomsnittligt 400-metersvarv",
+  "note": "Det här fälttestet uppskattar aerob kapacitet. Resultatet beror på ansträngningen och löpförhållandena.",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

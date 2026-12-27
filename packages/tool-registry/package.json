@@ -262,6 +262,7 @@
     "@tool/cone-template-generator": "workspace:*",
     "@tool/confidence-interval-calculator": "workspace:*",
     "@tool/cookie-parser": "workspace:*",
+    "@tool/cooper-test-calculator": "workspace:*",
     "@tool/coordinate-plane-generator": "workspace:*",
     "@tool/correlation-matrix-calculator": "workspace:*",
     "@tool/countdown-to-date": "workspace:*",
