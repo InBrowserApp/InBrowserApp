@@ -109,5 +109,27 @@ test("changes method without injecting hidden example inputs and copies the targ
   click(m.clear)
   screen.getByText(m.prompt)
   click(m.example)
+  screen.getByText("75")
+  change(m.method, "peak")
+  expect(screen.getByLabelText(m.maxLead)).toHaveProperty("value", "7")
+  click(m.clear)
+  change(m.method, "service")
+  expect(screen.getByLabelText(m.sdDaily)).toHaveProperty("value", "8")
+  click(m.clear)
+  change(m.target, "1")
+  click(m.example)
   screen.getByText("400")
+})
+
+test("only visible fields determine when the example is available", () => {
+  render(<Calculator lang="en" messages={m} />)
+  fireEvent.change(screen.getByLabelText(m.maxLead), {
+    target: { value: "11" },
+  })
+  fireEvent.change(screen.getByLabelText(m.method), {
+    target: { value: "service" },
+  })
+  fireEvent.change(screen.getByLabelText(m.target), { target: { value: "6" } })
+  fireEvent.click(screen.getByRole("button", { name: m.example }))
+  screen.getByText("75")
 })

@@ -15,8 +15,11 @@ const empty: Inputs = {
   sdDaily: "",
   sdLead: "",
 }
-const sample = {
-  ...empty,
+const sample: Inputs = {
+  maxDaily: "60",
+  maxLead: "12",
+  sdDaily: "8",
+  sdLead: "",
   daily: "40",
   lead: "9",
 }
@@ -42,7 +45,10 @@ export default function SafetyStockCalculator({
     style: "percent",
     maximumFractionDigits: 1,
   })
-  const filled = Object.values(inputs).some(Boolean)
+  const demandKey = service ? "sdDaily" : "maxDaily"
+  const leadKey = service ? "sdLead" : "maxLead"
+  const filled =
+    inputs.daily || inputs.lead || inputs[demandKey] || inputs[leadKey]
   const { errors, result } = calculate(inputs, method, level, lang)
   const rows = result
     ? [
@@ -113,8 +119,8 @@ export default function SafetyStockCalculator({
         </label>
         {field("daily")}
         {field("lead")}
-        {field(service ? "sdDaily" : "maxDaily")}
-        {field(service ? "sdLead" : "maxLead")}
+        {field(demandKey)}
+        {field(leadKey)}
         {service && (
           <label className="grid min-w-0 gap-1.5 text-sm font-medium">
             {m.target}
@@ -138,14 +144,14 @@ export default function SafetyStockCalculator({
           className={action + " justify-self-start"}
           variant="outline"
           onClick={() => {
-            setInputs(
-              filled
-                ? empty
-                : service
-                  ? { ...sample, sdDaily: "8" }
-                  : { ...sample, maxDaily: "60", maxLead: "12" }
-            )
-            setLevel(1)
+            const next = filled ? empty : sample
+            setInputs({
+              ...inputs,
+              daily: next.daily,
+              lead: next.lead,
+              [demandKey]: next[demandKey],
+              [leadKey]: next[leadKey],
+            })
             document.getElementById(id + "daily")?.focus()
           }}
         >

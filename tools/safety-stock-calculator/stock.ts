@@ -25,7 +25,6 @@ export function calculate(
   level: number,
   lang: string
 ) {
-  const locale = lang === "th" ? "th-u-nu-thai" : lang
   const format = new Intl.NumberFormat(lang, { maximumFractionDigits: 6 })
   const group = format
     .formatToParts(100000)
@@ -38,7 +37,7 @@ export function calculate(
     const input = inputs[key]
     const parsed = parseDecimalText(
       group.trim() ? input : input.replace(/[ \u00a0\u202f]/g, group),
-      locale
+      lang
     )
     if (parsed.kind === "empty") return key === "sdLead" ? new D(0) : undefined
     const sd = key === "sdDaily" || key === "sdLead"
@@ -70,23 +69,24 @@ export function calculate(
   )
     return { errors }
   const expected = daily.times(lead)
-  const z = new D(levels[level]![1])
-  const worst = demandInput.times(leadInput)
+  const detail = service
+    ? new D(levels[level]![1])
+    : demandInput.times(leadInput)
   const reserve = (
     service
       ? lead
           .times(demandInput.pow(2))
           .plus(daily.times(leadInput).pow(2))
           .sqrt()
-          .times(z)
-      : worst.minus(expected)
+          .times(detail)
+      : detail.minus(expected)
   ).ceil()
   return {
     errors,
     result: {
       reserve: display(reserve),
       expected: display(expected),
-      detail: display(service ? z : worst),
+      detail: display(detail),
       point: display(reserve.plus(expected).ceil()),
     },
   }
