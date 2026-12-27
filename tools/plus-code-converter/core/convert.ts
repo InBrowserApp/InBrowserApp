@@ -3,7 +3,7 @@ import { classify, decode, encode, recover } from "./olc"
 
 const decimal = new Intl.NumberFormat("en", {
   useGrouping: false,
-  maximumFractionDigits: 15,
+  maximumFractionDigits: 17,
 })
 function pair(lat: number, lon: number) {
   return decimal.format(lat) + ", " + decimal.format(lon)

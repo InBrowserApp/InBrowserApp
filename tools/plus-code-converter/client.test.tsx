@@ -36,9 +36,17 @@ test("round-trips cells along grid boundaries at every supported precision", () 
     }
   expect(encode(90, 1, 10)).toBe("CFX3X2X2+X2")
 })
+test("keeps the southwest corner in the same cell when copied at maximum precision", () => {
+  const code = "6CGW2X2X+2X55555"
+  const result = convert(code, undefined, "")
+  if (!result || typeof result === "string") throw Error("Missing coordinates")
+  expect(convert(result.southwest, 15, "")).toMatchObject({ code })
+  expect(decode(encode(11.549999999999999, 0, 6)).north).toBe(11.55)
+})
 test("restores the closest prefix across boundaries, including the antimeridian", () => {
   expect(recover("2GGG+GG", 46.976, 8.526)).toBe("8FVC2GGG+GG")
   expect(recover("2222+22", 89.6, 0)).toBe("CFX22222+22")
+  expect(recover("2222+22", 0, 180)).toBe("62G22222+22")
   const code = encode(0, -179.9999, 10)
   expect(recover(code.slice(4), 0, 179.9999)).toBe(code)
   const other = encode(0, 179.9999, 10)
@@ -50,6 +58,7 @@ test("rejects bad coordinates, impossible prefixes, misplaced padding and malfor
   expect(convert("91,10", 10, "")).toBe("invalidPoint")
   for (const v of [
     "G+",
+    "849VGJQF+VX7QR3JU",
     "+",
     "8FWC2345+G",
     "WC2300+",
@@ -76,6 +85,9 @@ test("only shows a recovered location with a valid reference point", () => {
   screen.getByText(m.invalidPoint)
   fireEvent.change(ref, { target: { value: "47,8" } })
   screen.getByText("8FVC2222+22")
+  fireEvent.change(field, { target: { value: "" } })
+  fireEvent.change(field, { target: { value: "２２２２＋２２" } })
+  expect(screen.getByLabelText(m.reference)).toHaveProperty("value", "")
   fireEvent.click(screen.getByText(m.clear))
   expect(screen.queryByLabelText(m.reference)).toBeNull()
 })

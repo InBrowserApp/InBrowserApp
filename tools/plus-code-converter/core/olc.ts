@@ -5,15 +5,19 @@ const latScale = 25000000
 const lonScale = 8192000
 export const lengths = [2, 4, 6, 8, 10, 11, 12, 13, 14, 15]
 
+// Compare in degrees because multiplication can round a point up to the next boundary.
+function gridIndex(value: number, scale: number) {
+  const scaled = value * scale
+  const nearest = Math.round(scaled)
+  return nearest / scale > value ? nearest - 1 : nearest
+}
+
 export function encode(lat: number, lon: number, length: number) {
-  // Snap floating-point noise at exact grid boundaries before taking the floor.
   const y = Math.min(
     180 * latScale - 1,
-    Math.max(0, Math.floor(Number((lat * latScale).toFixed(6))) + 90 * latScale)
+    Math.max(0, gridIndex(lat, latScale) + 90 * latScale)
   )
-  const x =
-    (Math.floor(Number((lon * lonScale).toFixed(6))) + 180 * lonScale) %
-    (360 * lonScale)
+  const x = (gridIndex(lon, lonScale) + 180 * lonScale) % (360 * lonScale)
   const east = x < 0 ? x + 360 * lonScale : x
   let digits = ""
   for (let step = 20; digits.length < Math.min(length, 10); step /= 20) {
@@ -39,13 +43,9 @@ export function classify(code: string) {
   )
     return null
   const digits = code.replace("+", "")
-  const unpadded = digits.replace(/0+$/, "")
+  const unpadded = digits.length === 8 ? digits.replace(/0+$/, "") : digits
   if (!/^[23456789CFGHJMPQRVWX]+$/.test(unpadded)) return null
-  if (
-    unpadded !== digits &&
-    (split !== 8 || digits.length !== 8 || unpadded.length % 2)
-  )
-    return null
+  if (unpadded !== digits && (split !== 8 || unpadded.length % 2)) return null
   if (split < 8) return "short"
   return alphabet.indexOf(code[0]!) < 9 && alphabet.indexOf(code[1]!) < 18
     ? "full"
@@ -53,7 +53,7 @@ export function classify(code: string) {
 }
 
 export function decode(code: string) {
-  const digits = code.replace("+", "").replace(/0+$/, "").slice(0, 15)
+  const digits = code.replace("+", "").slice(0, 15).replace(/0+$/, "")
   let y = -90 * latScale,
     x = -180 * lonScale
   let height = 400 * latScale,
@@ -94,6 +94,9 @@ export function recover(code: string, lat: number, lon: number) {
     value +
     (Math.abs(ref - value) > step / 2 ? Math.sign(ref - value) * step : 0)
   const y = shift(center.lat, lat)
-  const x = shift(center.lon, lon)
-  return encode(Math.abs(y) > 90 ? center.lat : y, x, candidate.length - 1)
+  const x = shift(center.lon, lon === 180 ? -180 : lon)
+  return (
+    encode(Math.abs(y) > 90 ? center.lat : y, x, missing).slice(0, missing) +
+    code
+  )
 }

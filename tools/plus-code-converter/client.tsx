@@ -26,7 +26,10 @@ export default function PlusCodeConverter({
   const [reference, setReference] = useState("")
   const encode = mode === "encode"
   const value = inputs[mode]
-  const update = (next: string) => setInputs({ ...inputs, [mode]: next })
+  const update = (next: string) => {
+    setInputs({ ...inputs, [mode]: next })
+    if (!encode && !next.trim()) setReference("")
+  }
   const output = convert(value, encode ? length : undefined, reference)
   const error =
     output === "invalidPoint" || output === "invalidCode" ? m[output] : null
@@ -59,9 +62,7 @@ export default function PlusCodeConverter({
             dir="ltr"
             className="h-11 md:text-base"
             value={value}
-            onChange={(e) =>
-              update(encode ? normalizePair(e.target.value) : e.target.value)
-            }
+            onChange={(e) => update(normalizePair(e.target.value))}
             autoCapitalize="off"
             autoComplete="off"
             spellCheck={false}
@@ -126,8 +127,7 @@ export default function PlusCodeConverter({
           variant="outline"
           onClick={() => {
             update(value ? "" : example[mode])
-            if (!encode) setReference("")
-            else if (!value) setLength(10)
+            if (encode && !value) setLength(10)
           }}
         >
           {value ? m.clear : m.example}
