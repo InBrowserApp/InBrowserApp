@@ -3,6 +3,7 @@ import { writeCsv } from "@workspace/record-csv"
 
 export const example =
   "350;2\n0;4\n10;6\n360;2\n45;3\n55;2\n90;1\n100;4\n135;2\n180;4\n200;7\n225;5\n250;2\n260;3\n270;4\n280;7\n285;6\n315;2\n;0\n;0"
+export const ringCount = 5
 export const defaults = ["1", "3", "6"]
 
 const compass = "N NNE NE ENE E ESE SE SSE S SSW SW WSW W WNW NW NNW".split(" ")
@@ -30,9 +31,7 @@ export function summarize(
   sectors: number,
   limits: string[]
 ) {
-  const calmBelow = reading(limits[0]!, lang, 9999)
-  const middle = reading(limits[1]!, lang, 9999)
-  const high = reading(limits[2]!, lang, 9999)
+  const [calmBelow, middle, high] = limits.map((v) => reading(v, lang, 9999))
   if (
     calmBelow === undefined ||
     middle === undefined ||
@@ -75,8 +74,10 @@ export function summarize(
   }
   if (!count) return { kind: "empty" } as const
   const max = Math.max(...rows.map((row) => row.count))
-  // Five concentric rings with a whole percentage point step.
-  const step = max ? Math.ceil((max * 20) / count) : 20
+  // Use whole percentage points between rings.
+  const step = max
+    ? Math.ceil((max * 100) / (count * ringCount))
+    : 100 / ringCount
   const format = new Intl.NumberFormat(lang, { useGrouping: false })
   const [a, b, c] = [calmBelow, middle, high].map((v) =>
     format.format(v / 1000)

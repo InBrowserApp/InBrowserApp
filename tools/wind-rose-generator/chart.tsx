@@ -1,5 +1,5 @@
 import { useLayoutEffect, useRef, type Ref } from "react"
-import { frequency, type Rose } from "./core/wind"
+import { frequency, ringCount, type Rose } from "./core/wind"
 import type { Messages } from "./client"
 
 const width = 700
@@ -54,9 +54,10 @@ function point(degrees: number, r: number) {
 function segment(degrees: number, half: number, start: number, end: number) {
   const a = degrees - half,
     b = degrees + half
+  const origin = point(a, start)
   return [
     "M",
-    ...point(a, start),
+    ...origin,
     "L",
     ...point(a, end),
     "A",
@@ -74,7 +75,7 @@ function segment(degrees: number, half: number, start: number, end: number) {
     0,
     0,
     0,
-    ...point(a, start),
+    ...origin,
     "Z",
   ].join(" ")
 }
@@ -120,15 +121,17 @@ export function Plot({
       >
         <rect width={width} height={height} fill="white" />
         <Caption x={cx} y={35} text={heading} max={652} />
+        <circle cx={cx} cy={cy} r={inner} fill="#f1f5f9" stroke="#94a3b8" />
         {rows.map((row) => {
-          const [x, y] = point(row.degrees, inner + ring * 5)
+          const [x1, y1] = point(row.degrees, inner)
+          const [x, y] = point(row.degrees, inner + ring * ringCount)
           const [tx, ty] = point(row.degrees, 260)
           let cumulative = 0
           return (
             <g key={row.name}>
               <line
-                x1={cx}
-                y1={cy}
+                x1={x1}
+                y1={y1}
                 x2={x}
                 y2={y}
                 stroke="#b6c4d6"
@@ -139,10 +142,13 @@ export function Plot({
                 if (!n) return null
                 const start = radius(cumulative)
                 cumulative += n
+                const end = radius(cumulative)
+                // Give subpixel bands a hairline without moving their measured endpoints.
                 return (
                   <path
                     key={i}
-                    d={segment(row.degrees, size, start, radius(cumulative))}
+                    d={segment(row.degrees, size, start, end)}
+                    stroke={end - start < 1 ? colors[i] : undefined}
                     fill={colors[i]}
                   >
                     <title>
@@ -160,7 +166,7 @@ export function Plot({
             </g>
           )
         })}
-        {[1, 2, 3, 4, 5].map((i) => (
+        {Array.from({ length: ringCount }, (_, index) => index + 1).map((i) => (
           <circle
             key={i}
             cx={cx}
@@ -169,10 +175,11 @@ export function Plot({
             fill="none"
             stroke="#94a3b8"
             strokeWidth={1.3}
-            strokeDasharray={i === 5 ? undefined : "6 4"}
+            strokeOpacity={0.7}
+            pointerEvents="none"
+            strokeDasharray={i === ringCount ? undefined : "6 4"}
           />
         ))}
-        <circle cx={cx} cy={cy} r={inner} fill="#f1f5f9" stroke="#94a3b8" />
         <Caption x={cx} y={cy - 9} max={92} text={m.calm} />
         <Caption x={cx} y={cy + 27} max={88} text={percent(calm, count)} />
         <Caption

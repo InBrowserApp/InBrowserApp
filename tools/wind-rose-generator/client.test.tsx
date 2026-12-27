@@ -109,3 +109,16 @@ test("exports a labeled plot and frequency table including calms after retry", a
   expect(rows[9]).toEqual(["Calm (v < 1 m/s)", "", "", "", "", "2", "10"])
   expect(rows[10]).toEqual(["Total", "", "7", "7", "4", "20", "100"])
 })
+
+test("draws rare winds above the calm disk at their actual radial lengths", () => {
+  const img = renderPlot()
+  edit("0;1\n".repeat(399) + "90;6")
+  const east = img.querySelectorAll("path")[1]!
+  expect(east.textContent).toContain("0.25%")
+  expect(Number(east.getAttribute("d")!.split(" ")[7])).toBeCloseTo(54.425, 6)
+  expect(east.getAttribute("stroke")).toBe(east.getAttribute("fill"))
+  const disk = img.querySelector("circle[fill='#f1f5f9']")!
+  expect(
+    disk.compareDocumentPosition(east) & Node.DOCUMENT_POSITION_FOLLOWING
+  ).toBeTruthy()
+})
