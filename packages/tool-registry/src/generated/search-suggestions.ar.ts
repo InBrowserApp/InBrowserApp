@@ -2614,6 +2614,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "حاسبة التدفق النقدي الحر",
+    slug: "free-cash-flow-calculator",
+  },
+  {
+    category: "finance",
     name: "حاسبة أجر المستقل",
     slug: "freelance-rate-calculator",
   },

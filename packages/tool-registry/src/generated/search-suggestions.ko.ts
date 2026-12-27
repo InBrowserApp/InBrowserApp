@@ -2614,6 +2614,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "잉여현금흐름 계산기",
+    slug: "free-cash-flow-calculator",
+  },
+  {
+    category: "finance",
     name: "프리랜서 단가 계산기",
     slug: "freelance-rate-calculator",
   },

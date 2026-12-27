@@ -1,0 +1,20 @@
+{
+  "inputs": "Dati finanziari",
+  "hint": "Usa la stessa valuta e scala per tutti gli importi.",
+  "operating": "Flusso di cassa operativo",
+  "capex": "Spese in conto capitale (CapEx)",
+  "spending": "Inserisci la spesa come 30, -30 o (30). In ogni caso vengono sottratti 30.",
+  "revenue": "Ricavi (facoltativo)",
+  "market": "Capitalizzazione di mercato (facoltativo)",
+  "invalid": "Inserisci fino a 15 cifre senza separatori delle migliaia.",
+  "positive": "Inserisci un importo positivo o lascia vuoto il campo.",
+  "results": "Flusso di cassa libero",
+  "margin": "Margine FCF",
+  "yield": "Rendimento FCF",
+  "empty": "Inserisci il flusso di cassa operativo e le spese in conto capitale.",
+  "clear": "Cancella",
+  "example": "Carica esempio",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

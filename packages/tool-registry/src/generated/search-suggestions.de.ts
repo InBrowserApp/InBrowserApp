@@ -2614,6 +2614,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Free Cashflow berechnen",
+    slug: "free-cash-flow-calculator",
+  },
+  {
+    category: "finance",
     name: "Stundensatz-Rechner für Freelancer",
     slug: "freelance-rate-calculator",
   },

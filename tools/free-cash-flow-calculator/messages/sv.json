@@ -1,0 +1,20 @@
+{
+  "inputs": "Finansiella uppgifter",
+  "hint": "Använd samma valuta och skala genomgående.",
+  "operating": "Operativt kassaflöde",
+  "capex": "Investeringsutgifter (CapEx)",
+  "spending": "Ange utgiften som 30, -30 eller (30). I samtliga fall dras 30 av.",
+  "revenue": "Omsättning (valfritt)",
+  "market": "Börsvärde (valfritt)",
+  "invalid": "Ange högst 15 siffror utan tusentalsavgränsare.",
+  "positive": "Ange ett positivt belopp eller lämna fältet tomt.",
+  "results": "Fritt kassaflöde",
+  "margin": "FCF-marginal",
+  "yield": "FCF-avkastning",
+  "empty": "Ange operativt kassaflöde och investeringsutgifter.",
+  "clear": "Rensa",
+  "example": "Ladda exempel",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

@@ -2614,6 +2614,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Vrije kasstroom berekenen",
+    slug: "free-cash-flow-calculator",
+  },
+  {
+    category: "finance",
     name: "Uurtarief berekenen voor freelancers",
     slug: "freelance-rate-calculator",
   },

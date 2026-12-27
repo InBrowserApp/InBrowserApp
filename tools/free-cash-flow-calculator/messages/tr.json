@@ -1,0 +1,20 @@
+{
+  "inputs": "Finansal veriler",
+  "hint": "Tüm tutarlarda aynı para birimini ve ölçeği kullanın.",
+  "operating": "Faaliyet nakit akışı",
+  "capex": "Sermaye harcamaları (CapEx)",
+  "spending": "Harcamayı 30, -30 veya (30) olarak girin. Her biri 30 düşer.",
+  "revenue": "Hasılat (isteğe bağlı)",
+  "market": "Piyasa değeri (isteğe bağlı)",
+  "invalid": "Binlik ayırıcı olmadan en fazla 15 basamak girin.",
+  "positive": "Pozitif bir tutar girin veya alanı boş bırakın.",
+  "results": "Serbest nakit akışı",
+  "margin": "FCF marjı",
+  "yield": "FCF getirisi",
+  "empty": "Faaliyet nakit akışını ve sermaye harcamalarını girin.",
+  "clear": "Temizle",
+  "example": "Örneği yükle",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

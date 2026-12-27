@@ -2614,6 +2614,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Máy tính dòng tiền tự do",
+    slug: "free-cash-flow-calculator",
+  },
+  {
+    category: "finance",
     name: "Công cụ tính giá dịch vụ freelancer",
     slug: "freelance-rate-calculator",
   },

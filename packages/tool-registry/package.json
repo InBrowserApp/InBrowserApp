@@ -529,6 +529,7 @@
     "@tool/force-calculator": "workspace:*",
     "@tool/fourier-waveform-synthesizer": "workspace:*",
     "@tool/fraction-calculator": "workspace:*",
+    "@tool/free-cash-flow-calculator": "workspace:*",
     "@tool/freelance-rate-calculator": "workspace:*",
     "@tool/fret-calculator": "workspace:*",
     "@tool/friedman-test-calculator": "workspace:*",

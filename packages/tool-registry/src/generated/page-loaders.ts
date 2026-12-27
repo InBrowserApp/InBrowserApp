@@ -697,6 +697,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "fourier-waveform-synthesizer": () =>
     import("@tool/fourier-waveform-synthesizer/page"),
   "fraction-calculator": () => import("@tool/fraction-calculator/page"),
+  "free-cash-flow-calculator": () =>
+    import("@tool/free-cash-flow-calculator/page"),
   "freelance-rate-calculator": () =>
     import("@tool/freelance-rate-calculator/page"),
   "fret-calculator": () => import("@tool/fret-calculator/page"),

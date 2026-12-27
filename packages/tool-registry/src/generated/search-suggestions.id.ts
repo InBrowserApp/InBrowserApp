@@ -2614,6 +2614,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator Arus Kas Bebas",
+    slug: "free-cash-flow-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator Tarif Freelancer",
     slug: "freelance-rate-calculator",
   },

@@ -2614,6 +2614,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calculateur de flux de trésorerie disponible",
+    slug: "free-cash-flow-calculator",
+  },
+  {
+    category: "finance",
     name: "Calculateur de tarif freelance",
     slug: "freelance-rate-calculator",
   },

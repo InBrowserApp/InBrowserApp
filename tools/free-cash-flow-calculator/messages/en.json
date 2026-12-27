@@ -1,0 +1,20 @@
+{
+  "inputs": "Financial figures",
+  "hint": "Use the same currency and scale throughout.",
+  "operating": "Operating cash flow",
+  "capex": "Capital expenditures (CapEx)",
+  "spending": "Enter spending as 30, -30 or (30). Each deducts 30.",
+  "revenue": "Revenue (optional)",
+  "market": "Market capitalization (optional)",
+  "invalid": "Enter up to 15 digits without thousands separators.",
+  "positive": "Enter a positive amount or leave this field blank.",
+  "results": "Free cash flow",
+  "margin": "FCF margin",
+  "yield": "FCF yield",
+  "empty": "Enter operating cash flow and capital expenditures.",
+  "clear": "Clear",
+  "example": "Load example",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

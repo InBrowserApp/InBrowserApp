@@ -1,0 +1,20 @@
+{
+  "inputs": "Số liệu tài chính",
+  "hint": "Dùng cùng loại tiền và đơn vị cho tất cả số liệu.",
+  "operating": "Dòng tiền hoạt động kinh doanh",
+  "capex": "Chi tiêu vốn (CapEx)",
+  "spending": "Nhập chi tiêu là 30, -30 hoặc (30). Cả ba đều trừ 30.",
+  "revenue": "Doanh thu (không bắt buộc)",
+  "market": "Vốn hóa thị trường (không bắt buộc)",
+  "invalid": "Nhập tối đa 15 chữ số, không có dấu phân cách hàng nghìn.",
+  "positive": "Nhập số tiền dương hoặc để trống.",
+  "results": "Dòng tiền tự do",
+  "margin": "Biên FCF",
+  "yield": "Tỷ suất FCF",
+  "empty": "Nhập dòng tiền hoạt động kinh doanh và chi tiêu vốn.",
+  "clear": "Xóa",
+  "example": "Tải ví dụ",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}
