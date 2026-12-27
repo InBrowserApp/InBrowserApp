@@ -14,7 +14,7 @@ El porcentaje describe la altura de rosca que deja el taladrado respecto a un pe
 - **M8 × 1,25** al 75% da unos 6,782 mm. Una broca de 6,8 mm da aproximadamente un 74%.
 - **1/4-20 UNC** al 75% da unas 0,2013 pulgadas. Una broca n.º 7 mide 0,2010 pulgadas.
 
-Restar un paso al diámetro nominal es una estimación rápida para una altura de rosca de aproximadamente el 77%. La tabla compara brocas cercanas en incrementos de 0,05 / 0,1 / 0,25 mm o por número, letra y fracción de pulgada. Un agujero mayor deja menos rosca y suele reducir el par de roscado.
+Restar un paso al diámetro nominal es una estimación rápida para una altura de rosca de aproximadamente el 77%. La tabla usa incrementos de 0,05 mm para diámetros inferiores a 3 mm, de 0,1 mm entre 3 y 14 mm y de 0,25 mm por encima de 14 mm. Las brocas en pulgadas se identifican por número, letra o fracción. Un agujero mayor deja menos rosca y suele reducir el par de roscado.
 
 ## Comprobar el macho y el material
 

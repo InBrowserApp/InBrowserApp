@@ -14,7 +14,7 @@ Der Prozentsatz beschreibt die nach dem Bohren verbleibende Gewindehöhe im Verh
 - **M8 × 1,25** bei 75% ergibt etwa 6,782 mm. Ein 6,8-mm-Bohrer ergibt etwa 74%.
 - **1/4-20 UNC** bei 75% ergibt etwa 0,2013 Zoll. Ein Bohrer Nr. 7 misst 0,2010 Zoll.
 
-Nenndurchmesser minus eine Steigung ist eine schnelle Näherung für etwa 77% Gewindehöhe. Die Tabelle vergleicht nahe Bohrer in 0,05-, 0,1- oder 0,25-mm-Schritten oder nach Nummer, Buchstabe und Zollbruch. Ein größeres Loch lässt weniger Gewinde stehen und verringert meist das Drehmoment beim Gewindeschneiden.
+Nenndurchmesser minus eine Steigung ist eine schnelle Näherung für etwa 77% Gewindehöhe. Bei metrischen Bohrern beträgt die Abstufung unter 3 mm jeweils 0,05 mm, von 3 bis 14 mm jeweils 0,1 mm und darüber 0,25 mm. Zollbohrer sind mit Nummern, Buchstaben oder Zollbrüchen angegeben. Ein größeres Loch lässt weniger Gewinde stehen und verringert meist das Drehmoment beim Gewindeschneiden.
 
 ## Gewindebohrer und Werkstoff prüfen
 

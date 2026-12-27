@@ -14,7 +14,7 @@ Het percentage beschrijft de draadhoogte die na het boren overblijft ten opzicht
 - **M8 × 1,25** bij 75% geeft ongeveer 6,782 mm. Een boor van 6,8 mm geeft ongeveer 74%.
 - **1/4-20 UNC** bij 75% geeft ongeveer 0,2013 inch. Een boor nr. 7 meet 0,2010 inch.
 
-Eén spoed aftrekken van de nominale diameter is een snelle schatting voor ongeveer 77% draadhoogte. De tabel vergelijkt nabijgelegen boren in stappen van 0,05 / 0,1 / 0,25 mm of op nummer, letter en inchbreuk. Een groter gat laat minder draad over en verlaagt doorgaans het tapmoment.
+Eén spoed aftrekken van de nominale diameter is een snelle schatting voor ongeveer 77% draadhoogte. Bij metrische boren is de stapgrootte onder 3 mm gelijk aan 0,05 mm, van 3 tot en met 14 mm aan 0,1 mm en daarboven aan 0,25 mm. Inchmaten staan als nummer, letter of breuk in de tabel. Een groter gat laat minder draad over en verlaagt doorgaans het tapmoment.
 
 ## Controleer de tap en het materiaal
 

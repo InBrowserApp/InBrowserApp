@@ -14,7 +14,7 @@ Yüzde, delme sonrasında kalan diş yüksekliğini kabul edilen tam diş profil
 - **M8 × 1,25** için %75 değeri yaklaşık 6,782 mm verir. 6,8 mm matkap yaklaşık %74 verir.
 - **1/4-20 UNC** için %75 değeri yaklaşık 0,2013 inç verir. #7 matkabın çapı 0,2010 inçtir.
 
-Anma çapından bir adım çıkarmak yaklaşık %77 diş yüksekliği için hızlı bir tahmindir. Tablo yakın matkapları 0,05 / 0,1 / 0,25 mm aralıklarla veya numara, harf ve kesirli inç ölçüsüne göre karşılaştırır. Daha büyük delik daha az diş bırakır ve genellikle kılavuz çekme torkunu azaltır.
+Anma çapından bir adım çıkarmak yaklaşık %77 diş yüksekliği için hızlı bir tahmindir. Metrik matkap çapları 3 mm altında 0,05 mm, 3 ile 14 mm arasında 0,1 mm ve 14 mm üzerinde 0,25 mm aralıklarla listelenir. İnç ölçüleri numara, harf veya kesirle gösterilir. Daha büyük delik daha az diş bırakır ve genellikle kılavuz çekme torkunu azaltır.
 
 ## Kılavuzu ve malzemeyi kontrol edin
 

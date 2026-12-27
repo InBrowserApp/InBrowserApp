@@ -14,7 +14,7 @@ Tỷ lệ này biểu thị chiều cao ren còn lại sau khi khoan so với bi
 - **M8 × 1,25** ở mức 75% cho khoảng 6,782 mm. Mũi khoan 6,8 mm cho khoảng 74%.
 - **1/4-20 UNC** ở mức 75% cho khoảng 0,2013 inch. Mũi khoan #7 có đường kính 0,2010 inch.
 
-Lấy đường kính danh nghĩa trừ một bước ren cho ước tính nhanh tương ứng với chiều cao ren khoảng 77%. Bảng so sánh các mũi khoan gần nhất theo bước 0,05 / 0,1 / 0,25 mm hoặc theo cỡ inch dạng số, chữ và phân số. Lỗ lớn hơn để lại ít ren hơn và thường giảm mô men taro.
+Lấy đường kính danh nghĩa trừ một bước ren cho ước tính nhanh tương ứng với chiều cao ren khoảng 77%. Bảng liệt kê đường kính mũi khoan theo bước 0,05 mm khi dưới 3 mm, 0,1 mm từ 3 đến 14 mm và 0,25 mm khi trên 14 mm. Mũi khoan hệ inch được ghi bằng số, chữ cái hoặc phân số. Lỗ lớn hơn để lại ít ren hơn và thường giảm mô men taro.
 
 ## Kiểm tra taro và vật liệu
 

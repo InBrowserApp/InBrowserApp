@@ -14,7 +14,7 @@ Le pourcentage décrit la hauteur de filet laissée par le perçage par rapport 
 - **M8 × 1,25** à 75% donne environ 6,782 mm. Un foret de 6,8 mm donne environ 74%.
 - **1/4-20 UNC** à 75% donne environ 0,2013 pouce. Un foret n° 7 mesure 0,2010 pouce.
 
-Soustraire un pas du diamètre nominal donne une estimation rapide pour une hauteur de filet d’environ 77%. Le tableau compare les forets proches par incréments de 0,05 / 0,1 / 0,25 mm ou selon leur numéro, leur lettre et leur fraction de pouce. Un trou plus grand laisse moins de filet et réduit généralement le couple de taraudage.
+Soustraire un pas du diamètre nominal donne une estimation rapide pour une hauteur de filet d’environ 77%. Le pas entre deux diamètres de foret est de 0,05 mm en dessous de 3 mm, de 0,1 mm entre 3 et 14 mm et de 0,25 mm au-delà de 14 mm. Les forets en pouces sont désignés par un numéro, une lettre ou une fraction. Un trou plus grand laisse moins de filet et réduit généralement le couple de taraudage.
 
 ## Vérifier le taraud et le matériau
 

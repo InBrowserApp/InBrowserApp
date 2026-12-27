@@ -14,7 +14,7 @@ O percentual descreve a altura da rosca deixada pela furação em relação a um
 - **M8 × 1,25** a 75% resulta em cerca de 6,782 mm. Uma broca de 6,8 mm resulta em cerca de 74%.
 - **1/4-20 UNC** a 75% resulta em cerca de 0,2013 polegada. Uma broca nº 7 mede 0,2010 polegada.
 
-Subtrair um passo do diâmetro nominal é uma estimativa rápida para cerca de 77% de altura de rosca. A tabela compara brocas próximas em incrementos de 0,05 / 0,1 / 0,25 mm ou por número, letra e fração de polegada. Um furo maior deixa menos rosca e geralmente reduz o torque de roscamento.
+Subtrair um passo do diâmetro nominal é uma estimativa rápida para cerca de 77% de altura de rosca. A tabela usa incrementos de 0,05 mm para diâmetros abaixo de 3 mm, de 0,1 mm entre 3 e 14 mm e de 0,25 mm acima de 14 mm. As brocas em polegadas são indicadas por número, letra ou fração. Um furo maior deixa menos rosca e geralmente reduz o torque de roscamento.
 
 ## Verificar o macho e o material
 
