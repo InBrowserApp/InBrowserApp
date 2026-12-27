@@ -3568,6 +3568,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "intel-hex-to-bin",
   },
   {
+    category: "finance",
+    name: "Rentedekkingsgraad berekenen",
+    slug: "interest-coverage-ratio-calculator",
+  },
+  {
     category: "pdf",
     name: "PDF-pagina’s om en om samenvoegen",
     slug: "interleave-pdf-pages",

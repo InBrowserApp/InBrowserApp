@@ -3568,6 +3568,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "intel-hex-to-bin",
   },
   {
+    category: "finance",
+    name: "Zinsdeckungsgrad berechnen",
+    slug: "interest-coverage-ratio-calculator",
+  },
+  {
     category: "pdf",
     name: "PDF-Seiten abwechselnd zusammenfügen",
     slug: "interleave-pdf-pages",

@@ -3568,6 +3568,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "intel-hex-to-bin",
   },
   {
+    category: "finance",
+    name: "ब्याज कवरेज अनुपात कैलकुलेटर",
+    slug: "interest-coverage-ratio-calculator",
+  },
+  {
     category: "pdf",
     name: "PDF पेज बारी-बारी जोड़ें",
     slug: "interleave-pdf-pages",

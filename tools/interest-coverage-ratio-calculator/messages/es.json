@@ -1,0 +1,22 @@
+{
+  "inputs": "Cuenta de resultados",
+  "ebit": "Beneficio antes de intereses e impuestos (EBIT)",
+  "interest": "Gastos por intereses",
+  "target": "Cobertura objetivo (×, opcional)",
+  "hint": "Usa el mismo periodo, moneda y escala. Introduce los intereses como gasto positivo y usa signo menos para una pérdida.",
+  "invalid": "Introduce hasta 15 dígitos sin separadores de miles.",
+  "positive": "Introduce un valor mayor que cero.",
+  "zero": "Sin gastos por intereses, la relación no está definida.",
+  "results": "Cobertura de intereses",
+  "ratio": "Cobertura de intereses en veces",
+  "required": "EBIT necesario para el objetivo",
+  "surplus": "EBIT por encima del objetivo",
+  "shortfall": "Déficit de EBIT",
+  "met": "El EBIT cumple exactamente el objetivo.",
+  "empty": "Introduce el EBIT y los gastos por intereses.",
+  "clear": "Borrar",
+  "example": "Cargar ejemplo",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

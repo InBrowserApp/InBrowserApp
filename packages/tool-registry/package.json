@@ -720,6 +720,7 @@
     "@tool/inclined-plane-calculator": "workspace:*",
     "@tool/inflation-calculator": "workspace:*",
     "@tool/intel-hex-to-bin": "workspace:*",
+    "@tool/interest-coverage-ratio-calculator": "workspace:*",
     "@tool/interleave-pdf-pages": "workspace:*",
     "@tool/interval-ear-training": "workspace:*",
     "@tool/interval-timer": "workspace:*",

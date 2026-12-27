@@ -96145,6 +96145,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "interest-coverage-ratio-calculator",
+    category: "finance",
+    icon: "scale",
+    tags: [
+      "interest coverage ratio",
+      "times interest earned",
+      "EBIT",
+      "interest expense",
+      "ICR",
+      "TIE ratio",
+      "solvency",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نسبة تغطية الفوائد",
+        description:
+          "احسب نسبة تغطية الفوائد من الأرباح قبل الفوائد والضرائب ومصروف الفائدة. احسب الأرباح المطلوبة للهدف والفائض أو العجز.",
+      },
+      de: {
+        name: "Zinsdeckungsgrad berechnen",
+        description:
+          "Berechne den Zinsdeckungsgrad aus EBIT und Zinsaufwand. Sieh das für einen Zielwert erforderliche EBIT sowie Überschuss oder Fehlbetrag.",
+      },
+      en: {
+        name: "Interest Coverage Ratio Calculator",
+        description:
+          "Calculate times interest earned from EBIT and interest expense. Check how much EBIT you need for a target coverage ratio and see the surplus or shortfall.",
+      },
+      es: {
+        name: "Calculadora de cobertura de intereses",
+        description:
+          "Calcula la cobertura de intereses a partir del EBIT y los gastos por intereses. Consulta el EBIT necesario para un objetivo y el excedente o déficit.",
+      },
+      fr: {
+        name: "Calculateur de couverture des intérêts",
+        description:
+          "Calculez la couverture des intérêts à partir de l’EBIT et des charges d’intérêts. Déterminez l’EBIT nécessaire à un objectif et l’excédent ou le manque.",
+      },
+      he: {
+        name: "מחשבון יחס כיסוי ריבית",
+        description:
+          "חישוב כיסוי ריבית לפי רווח לפני ריבית ומס והוצאות ריבית. בדקו את הרווח הנדרש ליעד ואת העודף או החסר.",
+      },
+      hi: {
+        name: "ब्याज कवरेज अनुपात कैलकुलेटर",
+        description:
+          "EBIT और ब्याज व्यय से ब्याज कवरेज निकालें। लक्ष्य अनुपात के लिए जरूरी EBIT और अधिशेष या कमी देखें।",
+      },
+      id: {
+        name: "Kalkulator Rasio Cakupan Bunga",
+        description:
+          "Hitung cakupan bunga dari EBIT dan beban bunga. Lihat EBIT yang dibutuhkan untuk target serta kelebihan atau kekurangannya.",
+      },
+      it: {
+        name: "Calcolatore della copertura degli interessi",
+        description:
+          "Calcola la copertura degli interessi da EBIT e oneri finanziari. Scopri l’EBIT necessario per un obiettivo e l’eccedenza o il deficit.",
+      },
+      ja: {
+        name: "インタレスト・カバレッジ・レシオ計算機",
+        description:
+          "EBITと支払利息から利息の支払余力を計算し、目標倍率に必要なEBITと余剰額または不足額を確認します。",
+      },
+      ko: {
+        name: "이자보상배율 계산기",
+        description:
+          "EBIT와 이자비용으로 이자보상배율을 계산하고 목표 배율에 필요한 EBIT와 초과액 또는 부족액을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Nisbah Liputan Faedah",
+        description:
+          "Kira liputan faedah daripada EBIT dan belanja faedah. Semak EBIT yang diperlukan untuk sasaran serta lebihan atau kekurangan.",
+      },
+      nl: {
+        name: "Rentedekkingsgraad berekenen",
+        description:
+          "Bereken de rentedekkingsgraad uit EBIT en rentelasten. Bekijk hoeveel EBIT nodig is voor een doel en het overschot of tekort.",
+      },
+      no: {
+        name: "Rentedekningsgrad-kalkulator",
+        description:
+          "Beregn rentedekningsgrad fra EBIT og rentekostnad. Se hvor mye EBIT som trengs for et mål, samt overskudd eller underskudd.",
+      },
+      pl: {
+        name: "Kalkulator pokrycia odsetek",
+        description:
+          "Oblicz wskaźnik pokrycia odsetek z EBIT i kosztów odsetkowych. Sprawdź wymagany EBIT dla celu oraz nadwyżkę lub niedobór.",
+      },
+      pt: {
+        name: "Calculadora de cobertura de juros",
+        description:
+          "Calcule a cobertura de juros a partir do EBIT e das despesas com juros. Veja o EBIT necessário para uma meta e o excedente ou déficit.",
+      },
+      ru: {
+        name: "Калькулятор покрытия процентов",
+        description:
+          "Рассчитайте коэффициент покрытия процентов по EBIT и процентным расходам. Узнайте EBIT для целевого покрытия и избыток или недостаток.",
+      },
+      sv: {
+        name: "Räntetäckningsgrad-kalkylator",
+        description:
+          "Beräkna räntetäckningsgrad från EBIT och räntekostnad. Se vilket EBIT som krävs för ett mål samt överskott eller underskott.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราส่วนความสามารถในการจ่ายดอกเบี้ย",
+        description:
+          "คำนวณอัตราความสามารถในการจ่ายดอกเบี้ยจาก EBIT และดอกเบี้ยจ่าย พร้อมดู EBIT ที่ต้องใช้ตามเป้าหมายและส่วนเกินหรือส่วนขาด",
+      },
+      tr: {
+        name: "Faiz Karşılama Oranı Hesaplayıcı",
+        description:
+          "FAVÖK değil, faiz ve vergi öncesi kâr (FVÖK) ve faiz giderinden faiz karşılama oranını hesaplayın. Hedef için gereken FVÖK’ü ve fazlayı veya açığı görün.",
+      },
+      vi: {
+        name: "Máy tính khả năng thanh toán lãi vay",
+        description:
+          "Tính hệ số thanh toán lãi vay từ EBIT và chi phí lãi vay. Xem EBIT cần để đạt mục tiêu và phần vượt hoặc thiếu hụt.",
+      },
+      "zh-CN": {
+        name: "利息保障倍数计算器",
+        description:
+          "根据息税前利润和利息费用计算利息保障倍数，查看达到目标倍数所需的利润及盈余或缺口。",
+      },
+      "zh-TW": {
+        name: "利息保障倍數計算機",
+        description:
+          "根據息稅前利潤和利息費用計算利息保障倍數，查看達到目標倍數所需的利潤及盈餘或缺口。",
+      },
+    },
+    relatedTools: [
+      "ebitda-calculator",
+      "debt-to-equity-ratio-calculator",
+      "dscr-calculator",
+      "current-ratio-calculator",
+    ],
+  },
+  {
     slug: "interleave-pdf-pages",
     category: "pdf",
     icon: "merge",
@@ -313242,6 +313379,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "hex-editor",
       "binary-file-comparison",
       "file-checksum-verifier",
+    ],
+  },
+  "interest-coverage-ratio-calculator": {
+    slug: "interest-coverage-ratio-calculator",
+    category: "finance",
+    icon: "scale",
+    tags: [
+      "interest coverage ratio",
+      "times interest earned",
+      "EBIT",
+      "interest expense",
+      "ICR",
+      "TIE ratio",
+      "solvency",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نسبة تغطية الفوائد",
+        description:
+          "احسب نسبة تغطية الفوائد من الأرباح قبل الفوائد والضرائب ومصروف الفائدة. احسب الأرباح المطلوبة للهدف والفائض أو العجز.",
+      },
+      de: {
+        name: "Zinsdeckungsgrad berechnen",
+        description:
+          "Berechne den Zinsdeckungsgrad aus EBIT und Zinsaufwand. Sieh das für einen Zielwert erforderliche EBIT sowie Überschuss oder Fehlbetrag.",
+      },
+      en: {
+        name: "Interest Coverage Ratio Calculator",
+        description:
+          "Calculate times interest earned from EBIT and interest expense. Check how much EBIT you need for a target coverage ratio and see the surplus or shortfall.",
+      },
+      es: {
+        name: "Calculadora de cobertura de intereses",
+        description:
+          "Calcula la cobertura de intereses a partir del EBIT y los gastos por intereses. Consulta el EBIT necesario para un objetivo y el excedente o déficit.",
+      },
+      fr: {
+        name: "Calculateur de couverture des intérêts",
+        description:
+          "Calculez la couverture des intérêts à partir de l’EBIT et des charges d’intérêts. Déterminez l’EBIT nécessaire à un objectif et l’excédent ou le manque.",
+      },
+      he: {
+        name: "מחשבון יחס כיסוי ריבית",
+        description:
+          "חישוב כיסוי ריבית לפי רווח לפני ריבית ומס והוצאות ריבית. בדקו את הרווח הנדרש ליעד ואת העודף או החסר.",
+      },
+      hi: {
+        name: "ब्याज कवरेज अनुपात कैलकुलेटर",
+        description:
+          "EBIT और ब्याज व्यय से ब्याज कवरेज निकालें। लक्ष्य अनुपात के लिए जरूरी EBIT और अधिशेष या कमी देखें।",
+      },
+      id: {
+        name: "Kalkulator Rasio Cakupan Bunga",
+        description:
+          "Hitung cakupan bunga dari EBIT dan beban bunga. Lihat EBIT yang dibutuhkan untuk target serta kelebihan atau kekurangannya.",
+      },
+      it: {
+        name: "Calcolatore della copertura degli interessi",
+        description:
+          "Calcola la copertura degli interessi da EBIT e oneri finanziari. Scopri l’EBIT necessario per un obiettivo e l’eccedenza o il deficit.",
+      },
+      ja: {
+        name: "インタレスト・カバレッジ・レシオ計算機",
+        description:
+          "EBITと支払利息から利息の支払余力を計算し、目標倍率に必要なEBITと余剰額または不足額を確認します。",
+      },
+      ko: {
+        name: "이자보상배율 계산기",
+        description:
+          "EBIT와 이자비용으로 이자보상배율을 계산하고 목표 배율에 필요한 EBIT와 초과액 또는 부족액을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Nisbah Liputan Faedah",
+        description:
+          "Kira liputan faedah daripada EBIT dan belanja faedah. Semak EBIT yang diperlukan untuk sasaran serta lebihan atau kekurangan.",
+      },
+      nl: {
+        name: "Rentedekkingsgraad berekenen",
+        description:
+          "Bereken de rentedekkingsgraad uit EBIT en rentelasten. Bekijk hoeveel EBIT nodig is voor een doel en het overschot of tekort.",
+      },
+      no: {
+        name: "Rentedekningsgrad-kalkulator",
+        description:
+          "Beregn rentedekningsgrad fra EBIT og rentekostnad. Se hvor mye EBIT som trengs for et mål, samt overskudd eller underskudd.",
+      },
+      pl: {
+        name: "Kalkulator pokrycia odsetek",
+        description:
+          "Oblicz wskaźnik pokrycia odsetek z EBIT i kosztów odsetkowych. Sprawdź wymagany EBIT dla celu oraz nadwyżkę lub niedobór.",
+      },
+      pt: {
+        name: "Calculadora de cobertura de juros",
+        description:
+          "Calcule a cobertura de juros a partir do EBIT e das despesas com juros. Veja o EBIT necessário para uma meta e o excedente ou déficit.",
+      },
+      ru: {
+        name: "Калькулятор покрытия процентов",
+        description:
+          "Рассчитайте коэффициент покрытия процентов по EBIT и процентным расходам. Узнайте EBIT для целевого покрытия и избыток или недостаток.",
+      },
+      sv: {
+        name: "Räntetäckningsgrad-kalkylator",
+        description:
+          "Beräkna räntetäckningsgrad från EBIT och räntekostnad. Se vilket EBIT som krävs för ett mål samt överskott eller underskott.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราส่วนความสามารถในการจ่ายดอกเบี้ย",
+        description:
+          "คำนวณอัตราความสามารถในการจ่ายดอกเบี้ยจาก EBIT และดอกเบี้ยจ่าย พร้อมดู EBIT ที่ต้องใช้ตามเป้าหมายและส่วนเกินหรือส่วนขาด",
+      },
+      tr: {
+        name: "Faiz Karşılama Oranı Hesaplayıcı",
+        description:
+          "FAVÖK değil, faiz ve vergi öncesi kâr (FVÖK) ve faiz giderinden faiz karşılama oranını hesaplayın. Hedef için gereken FVÖK’ü ve fazlayı veya açığı görün.",
+      },
+      vi: {
+        name: "Máy tính khả năng thanh toán lãi vay",
+        description:
+          "Tính hệ số thanh toán lãi vay từ EBIT và chi phí lãi vay. Xem EBIT cần để đạt mục tiêu và phần vượt hoặc thiếu hụt.",
+      },
+      "zh-CN": {
+        name: "利息保障倍数计算器",
+        description:
+          "根据息税前利润和利息费用计算利息保障倍数，查看达到目标倍数所需的利润及盈余或缺口。",
+      },
+      "zh-TW": {
+        name: "利息保障倍數計算機",
+        description:
+          "根據息稅前利潤和利息費用計算利息保障倍數，查看達到目標倍數所需的利潤及盈餘或缺口。",
+      },
+    },
+    relatedTools: [
+      "ebitda-calculator",
+      "debt-to-equity-ratio-calculator",
+      "dscr-calculator",
+      "current-ratio-calculator",
     ],
   },
   "interleave-pdf-pages": {

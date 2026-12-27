@@ -3568,6 +3568,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "intel-hex-to-bin",
   },
   {
+    category: "finance",
+    name: "เครื่องคำนวณอัตราส่วนความสามารถในการจ่ายดอกเบี้ย",
+    slug: "interest-coverage-ratio-calculator",
+  },
+  {
     category: "pdf",
     name: "สลับหน้ากระดาษ PDF",
     slug: "interleave-pdf-pages",
