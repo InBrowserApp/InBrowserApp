@@ -1,0 +1,4 @@
+{
+  "name": "URL 参数与 JSON 互转",
+  "description": "将 URL 查询参数转换为 JSON，也可将 JSON 转回查询字符串。解码空格和 Unicode，将重复键保留为数组并复制结果。"
+}

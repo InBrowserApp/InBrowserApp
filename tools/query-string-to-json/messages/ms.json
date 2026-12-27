@@ -1,0 +1,22 @@
+{
+  "query": "Rentetan pertanyaan",
+  "json": "JSON",
+  "swap": "Tukar arah",
+  "example": "Muat contoh",
+  "clear": "Kosongkan",
+  "copy": "Salin",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "paste": "Tampal rentetan pertanyaan atau URL penuh",
+  "object": "Tampal objek JSON",
+  "empty": "Hasil akan dipaparkan di sini.",
+  "hint": "Kunci berulang menjadi tatasusunan. Nilai kekal sebagai rentetan.",
+  "reverseHint": "Gunakan objek rata. Tatasusunan menghasilkan kunci berulang.",
+  "noQuery": "Tiada parameter ditemui. Masukkan pertanyaan seperti name=Ana atau URL dengan rentetan pertanyaan.",
+  "invalidURL": "Semak URL atau tampal rentetan pertanyaan sahaja.",
+  "encoding": "Semak pelolosan peratus dan pengekodan UTF-8. Tulis % literal sebagai %25.",
+  "invalidJson": "Semak sintaks JSON. Gunakan tanda petikan berganda dan kunci yang unik.",
+  "shape": "Gunakan objek tidak kosong dengan nilai berupa rentetan, nombor, boolean atau tatasusunan tidak kosong yang mengandungi nilai tersebut.",
+  "switch": "Ini kelihatan seperti JSON. Tukar arah untuk menukarnya kepada rentetan pertanyaan.",
+  "large": "Pendekkan input. Setiap bahagian terhad kepada 100,000 unit kod UTF-16."
+}

@@ -1,0 +1,22 @@
+{
+  "query": "Query string",
+  "json": "JSON",
+  "swap": "Inverti",
+  "example": "Carica esempio",
+  "clear": "Cancella",
+  "copy": "Copia",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita",
+  "paste": "Incolla una query string o un URL completo",
+  "object": "Incolla un oggetto JSON",
+  "empty": "Il risultato apparirà qui.",
+  "hint": "Le chiavi ripetute diventano array. I valori restano stringhe.",
+  "reverseHint": "Usa un oggetto piatto. Gli array producono chiavi ripetute.",
+  "noQuery": "Nessun parametro trovato. Inserisci una query come name=Ana o un URL con una query string.",
+  "invalidURL": "Controlla l’URL o incolla solo la query string.",
+  "encoding": "Controlla le sequenze di escape percentuali e la codifica UTF-8. Scrivi un % letterale come %25.",
+  "invalidJson": "Controlla la sintassi JSON. Usa virgolette doppie e chiavi univoche.",
+  "shape": "Usa un oggetto non vuoto con stringhe, numeri, booleani o array non vuoti di questi valori.",
+  "switch": "Sembra JSON. Inverti la direzione per convertirlo in una query string.",
+  "large": "Accorcia l’input. Ogni lato è limitato a 100.000 unità di codice UTF-16."
+}

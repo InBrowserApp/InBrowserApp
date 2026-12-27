@@ -5483,6 +5483,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "quadratic-equation-solver",
   },
   {
+    category: "web",
+    name: "Chuyển chuỗi truy vấn sang JSON",
+    slug: "query-string-to-json",
+  },
+  {
     category: "math",
     name: "Tính vải mặt sau chăn chần",
     slug: "quilt-backing-calculator",

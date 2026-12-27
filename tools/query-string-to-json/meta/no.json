@@ -1,0 +1,4 @@
+{
+  "name": "Konverter spørringsstreng til JSON",
+  "description": "Konverter URL-parametere til JSON og omvendt. Dekod mellomrom og Unicode, samle verdier med samme nøkkel i en liste og kopier resultatet."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Convertisseur de chaîne de requête en JSON",
+  "description": "Convertissez les paramètres d’URL en JSON et inversement. Décodez les espaces et les caractères Unicode et regroupez les valeurs de même clé en tableaux."
+}

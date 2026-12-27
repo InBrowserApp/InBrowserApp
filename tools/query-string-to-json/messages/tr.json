@@ -1,0 +1,22 @@
+{
+  "query": "Sorgu dizesi",
+  "json": "JSON",
+  "swap": "Yönü değiştir",
+  "example": "Örnek yükle",
+  "clear": "Temizle",
+  "copy": "Kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı",
+  "paste": "Bir sorgu dizesi veya tam URL yapıştırın",
+  "object": "Bir JSON nesnesi yapıştırın",
+  "empty": "Sonuç burada görünecek.",
+  "hint": "Yinelenen anahtarlar diziye dönüşür. Değerler metin olarak kalır.",
+  "reverseHint": "Düz bir nesne kullanın. Diziler yinelenen anahtarlar oluşturur.",
+  "noQuery": "Parametre bulunamadı. name=Ana gibi bir sorgu veya sorgu dizesi içeren bir URL girin.",
+  "invalidURL": "URL’yi kontrol edin veya yalnızca sorgu dizesini yapıştırın.",
+  "encoding": "Yüzde kaçışlarını ve UTF-8 kodlamasını kontrol edin. Gerçek % işaretini %25 olarak yazın.",
+  "invalidJson": "JSON sözdizimini kontrol edin. Çift tırnak ve benzersiz anahtarlar kullanın.",
+  "shape": "Dizeler, sayılar, mantıksal değerler veya bunların boş olmayan dizilerini içeren boş olmayan bir nesne kullanın.",
+  "switch": "Bu JSON gibi görünüyor. Sorgu dizesine dönüştürmek için yönü değiştirin.",
+  "large": "Girdiyi kısaltın. Her taraf 100.000 UTF-16 kod birimiyle sınırlıdır."
+}

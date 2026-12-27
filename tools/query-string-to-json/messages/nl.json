@@ -1,0 +1,22 @@
+{
+  "query": "Querystring",
+  "json": "JSON",
+  "swap": "Richting omkeren",
+  "example": "Voorbeeld laden",
+  "clear": "Wissen",
+  "copy": "Kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "paste": "Plak een querystring of volledige URL",
+  "object": "Plak een JSON-object",
+  "empty": "Het resultaat verschijnt hier.",
+  "hint": "Herhaalde sleutels worden arrays. Waarden blijven tekenreeksen.",
+  "reverseHint": "Gebruik een plat object. Arrays leveren herhaalde sleutels op.",
+  "noQuery": "Geen parameters gevonden. Voer een query in zoals name=Ana of een URL met een querystring.",
+  "invalidURL": "Controleer de URL of plak alleen de querystring.",
+  "encoding": "Controleer de procentcodering en UTF-8-codering. Schrijf een letterlijke % als %25.",
+  "invalidJson": "Controleer de JSON-syntaxis. Gebruik dubbele aanhalingstekens en unieke sleutels.",
+  "shape": "Gebruik een niet-leeg object met tekenreeksen, getallen, booleans of niet-lege arrays van deze waarden.",
+  "switch": "Dit lijkt JSON. Keer de richting om om het naar een querystring om te zetten.",
+  "large": "Maak de invoer korter. Elke kant is beperkt tot 100.000 UTF-16-code-eenheden."
+}

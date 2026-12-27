@@ -1,0 +1,4 @@
+{
+  "name": "Sorgu Dizesinden JSON’a Dönüştürücü",
+  "description": "URL parametrelerini JSON’a, JSON’ı sorgu dizesine dönüştürün. Aynı anahtarın değerlerini dizide toplayın, boşlukları ve Unicode karakterleri çözün."
+}

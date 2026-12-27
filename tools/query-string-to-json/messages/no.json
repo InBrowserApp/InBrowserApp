@@ -1,0 +1,22 @@
+{
+  "query": "Spørringsstreng",
+  "json": "JSON",
+  "swap": "Bytt retning",
+  "example": "Last inn eksempel",
+  "clear": "Tøm",
+  "copy": "Kopier",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes",
+  "paste": "Lim inn en spørringsstreng eller en fullstendig URL",
+  "object": "Lim inn et JSON-objekt",
+  "empty": "Resultatet vises her.",
+  "hint": "Gjentatte nøkler blir arrayer. Verdiene forblir strenger.",
+  "reverseHint": "Bruk et flatt objekt. Arrayer gir gjentatte nøkler.",
+  "noQuery": "Fant ingen parametere. Skriv inn en spørring som name=Ana eller en URL med en spørringsstreng.",
+  "invalidURL": "Kontroller URL-en eller lim inn bare spørringsstrengen.",
+  "encoding": "Kontroller prosentkodingen og UTF-8-kodingen. Skriv en bokstavelig % som %25.",
+  "invalidJson": "Kontroller JSON-syntaksen. Bruk doble anførselstegn og unike nøkler.",
+  "shape": "Bruk et ikke-tomt objekt med strenger, tall, boolske verdier eller ikke-tomme arrayer med slike verdier.",
+  "switch": "Dette ligner JSON. Bytt retning for å konvertere det til en spørringsstreng.",
+  "large": "Forkort inndataene. Hver side er begrenset til 100 000 UTF-16-kodeenheter."
+}

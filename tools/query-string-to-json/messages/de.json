@@ -1,0 +1,22 @@
+{
+  "query": "Query-String",
+  "json": "JSON",
+  "swap": "Richtung wechseln",
+  "example": "Beispiel laden",
+  "clear": "Leeren",
+  "copy": "Kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "paste": "Query-String oder vollständige URL einfügen",
+  "object": "JSON-Objekt einfügen",
+  "empty": "Das Ergebnis erscheint hier.",
+  "hint": "Wiederholte Schlüssel werden zu Arrays. Werte bleiben Zeichenfolgen.",
+  "reverseHint": "Ein flaches Objekt verwenden. Arrays erzeugen wiederholte Schlüssel.",
+  "noQuery": "Keine Parameter gefunden. Eine Abfrage wie name=Ana oder eine URL mit Query-String eingeben.",
+  "invalidURL": "URL prüfen oder nur den Query-String einfügen.",
+  "encoding": "Prozentkodierung und UTF-8-Kodierung prüfen. Ein wörtliches % als %25 schreiben.",
+  "invalidJson": "JSON-Syntax prüfen. Doppelte Anführungszeichen und eindeutige Schlüssel verwenden.",
+  "shape": "Ein nicht leeres Objekt mit Zeichenfolgen, Zahlen, Wahrheitswerten oder nicht leeren Arrays dieser Werte verwenden.",
+  "switch": "Dies sieht nach JSON aus. Die Richtung wechseln, um es in einen Query-String umzuwandeln.",
+  "large": "Eingabe kürzen. Jede Seite ist auf 100.000 UTF-16-Codeeinheiten begrenzt."
+}

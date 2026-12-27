@@ -1,0 +1,22 @@
+{
+  "query": "Chaîne de requête",
+  "json": "JSON",
+  "swap": "Inverser",
+  "example": "Charger un exemple",
+  "clear": "Effacer",
+  "copy": "Copier",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "paste": "Collez une chaîne de requête ou une URL complète",
+  "object": "Collez un objet JSON",
+  "empty": "Le résultat apparaîtra ici.",
+  "hint": "Les clés répétées deviennent des tableaux. Les valeurs restent des chaînes.",
+  "reverseHint": "Utilisez un objet plat. Les tableaux produisent des clés répétées.",
+  "noQuery": "Aucun paramètre trouvé. Saisissez une requête comme name=Ana ou une URL contenant une chaîne de requête.",
+  "invalidURL": "Vérifiez l’URL ou collez uniquement la chaîne de requête.",
+  "encoding": "Vérifiez les séquences percent-encodées et l’encodage UTF-8. Écrivez un % littéral sous la forme %25.",
+  "invalidJson": "Vérifiez la syntaxe JSON. Utilisez des guillemets doubles et des clés uniques.",
+  "shape": "Utilisez un objet non vide contenant des chaînes, des nombres, des booléens ou des tableaux non vides de ces valeurs.",
+  "switch": "Cela ressemble à du JSON. Inversez le sens pour le convertir en chaîne de requête.",
+  "large": "Raccourcissez la saisie. Chaque côté est limité à 100 000 unités de code UTF-16."
+}
