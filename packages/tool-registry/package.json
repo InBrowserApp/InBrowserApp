@@ -125,6 +125,7 @@
     "@tool/batch-image-converter": "workspace:*",
     "@tool/battery-pack-calculator": "workspace:*",
     "@tool/battery-runtime-calculator": "workspace:*",
+    "@tool/bayes-theorem-calculator": "workspace:*",
     "@tool/bcrypt-hash-password": "workspace:*",
     "@tool/bcrypt-hash-password-verifier": "workspace:*",
     "@tool/bend-allowance-calculator": "workspace:*",

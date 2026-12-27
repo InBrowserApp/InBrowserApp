@@ -1,0 +1,4 @@
+{
+  "name": "Bayes sats-kalkylator",
+  "description": "Beräkna sannolikheten för en faktisk händelse efter ett positivt resultat utifrån basfrekvens, sensitivitet och andel falskt positiva. Jämför förväntade sant och falskt positiva."
+}

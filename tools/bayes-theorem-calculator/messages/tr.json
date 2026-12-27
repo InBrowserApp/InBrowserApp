@@ -1,0 +1,21 @@
+{
+  "prior": "Önsel olasılık",
+  "hit": "Doğru pozitif oranı",
+  "falseAlarm": "Yanlış pozitif oranı",
+  "priorHint": "Testten önce olay ne kadar yaygın?",
+  "hitHint": "Olayın bulunduğu durumların yüzde kaçı pozitif sonuç verir?",
+  "falseAlarmHint": "Olayın bulunmadığı durumların yüzde kaçı pozitif sonuç verir?",
+  "error": "0 ile 100 arasında, en fazla 6 ondalık basamaklı bir yüzde girin.",
+  "posterior": "Pozitif sonuç sonrası olay olasılığı",
+  "positive": "Pozitif sonuç olasılığı",
+  "expected": "10.000 başına beklenen sayılar",
+  "trueCount": "Doğru pozitifler",
+  "falseCount": "Yanlış pozitifler",
+  "prompt": "Sonucu görmek için üç yüzdeyi de girin.",
+  "impossible": "Bu oranlarla pozitif sonuç imkânsızdır. Koşullu olasılık tanımsızdır.",
+  "example": "Örneği yükle",
+  "clear": "Temizle",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

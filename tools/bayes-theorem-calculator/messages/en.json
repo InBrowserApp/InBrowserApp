@@ -1,0 +1,21 @@
+{
+  "prior": "Prior probability",
+  "hit": "True positive rate",
+  "falseAlarm": "False positive rate",
+  "priorHint": "How common is the condition before testing?",
+  "hitHint": "Of cases with the condition, what percentage test positive?",
+  "falseAlarmHint": "Of cases without the condition, what percentage test positive?",
+  "error": "Enter a percentage from 0 to 100 with up to 6 decimal places.",
+  "posterior": "Probability of the condition after a positive result",
+  "positive": "Probability of a positive result",
+  "expected": "Expected counts per 10,000",
+  "trueCount": "True positives",
+  "falseCount": "False positives",
+  "prompt": "Enter all three percentages to see the result.",
+  "impossible": "These rates make a positive result impossible. The conditional probability is undefined.",
+  "example": "Load example",
+  "clear": "Clear",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

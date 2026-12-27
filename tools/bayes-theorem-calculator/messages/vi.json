@@ -1,0 +1,21 @@
+{
+  "prior": "Xác suất tiên nghiệm",
+  "hit": "Tỷ lệ dương tính thật",
+  "falseAlarm": "Tỷ lệ dương tính giả",
+  "priorHint": "Trước khi kiểm tra, sự kiện này phổ biến đến mức nào?",
+  "hitHint": "Trong các trường hợp có sự kiện, bao nhiêu phần trăm cho tín hiệu dương tính?",
+  "falseAlarmHint": "Trong các trường hợp không có sự kiện, bao nhiêu phần trăm cho tín hiệu dương tính?",
+  "error": "Nhập tỷ lệ từ 0 đến 100 với tối đa 6 chữ số thập phân.",
+  "posterior": "Xác suất có sự kiện sau tín hiệu dương tính",
+  "positive": "Xác suất có tín hiệu dương tính",
+  "expected": "Số trường hợp dự kiến trên 10.000",
+  "trueCount": "Dương tính thật",
+  "falseCount": "Dương tính giả",
+  "prompt": "Nhập cả ba tỷ lệ để xem kết quả.",
+  "impossible": "Các tỷ lệ này khiến tín hiệu dương tính không thể xảy ra. Xác suất có điều kiện không xác định.",
+  "example": "Tải ví dụ",
+  "clear": "Xóa",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

@@ -15941,6 +15941,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "bayes-theorem-calculator",
+    category: "math",
+    icon: "split",
+    tags: [
+      "Bayes theorem",
+      "Bayes rule",
+      "conditional probability",
+      "posterior probability",
+      "prior probability",
+      "base rate",
+      "false positive",
+      "positive predictive value",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مبرهنة بايز",
+        description:
+          "احسب احتمال صحة نتيجة إيجابية من المعدل الأساسي والحساسية ومعدل الإيجابيات الكاذبة وقارن الأعداد المتوقعة.",
+      },
+      de: {
+        name: "Rechner zum Satz von Bayes",
+        description:
+          "Berechne aus Basisrate, Sensitivität und Falsch-positiv-Rate die Wahrscheinlichkeit eines tatsächlichen Ereignisses nach einem positiven Ergebnis. Vergleiche erwartete richtig und falsch positive Fälle.",
+      },
+      en: {
+        name: "Bayes’ Theorem Calculator",
+        description:
+          "Calculate the probability that a positive result is correct from the base rate, sensitivity and false positive rate. Compare expected true and false positives.",
+      },
+      es: {
+        name: "Calculadora del teorema de Bayes",
+        description:
+          "Calcula la probabilidad de un defecto tras una alerta a partir de la tasa base, la sensibilidad y la tasa de falsos positivos. Compara los positivos verdaderos y falsos esperados.",
+      },
+      fr: {
+        name: "Calculateur du théorème de Bayes",
+        description:
+          "Calculez la probabilité d’un défaut après une alerte à partir du taux de base, de la sensibilité et du taux de faux positifs. Comparez les nombres attendus de vrais et faux positifs.",
+      },
+      he: {
+        name: "מחשבון משפט בייס",
+        description:
+          "חשבו את ההסתברות שתוצאה חיובית נכונה לפי שיעור בסיס, רגישות ושיעור חיובי שגוי והשוו ספירות צפויות.",
+      },
+      hi: {
+        name: "बेयस प्रमेय कैलकुलेटर",
+        description:
+          "आधार दर, संवेदनशीलता और गलत सकारात्मक दर से सकारात्मक परिणाम सही होने की प्रायिकता निकालें और अपेक्षित संख्याएँ तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Teorema Bayes",
+        description:
+          "Hitung probabilitas hasil positif benar dari tingkat dasar, sensitivitas, dan tingkat positif palsu. Bandingkan jumlah yang diharapkan.",
+      },
+      it: {
+        name: "Calcolatore del teorema di Bayes",
+        description:
+          "Calcola la probabilità di un difetto dopo un allarme dalla frequenza di base, dalla sensibilità e dal tasso di falsi positivi. Confronta i numeri attesi di veri e falsi positivi.",
+      },
+      ja: {
+        name: "ベイズの定理計算機",
+        description:
+          "事前確率、真陽性率、偽陽性率から陽性の警告後に対象事象が実際にある確率を計算し、真陽性と偽陽性の予想件数を比較します。",
+      },
+      ko: {
+        name: "베이즈 정리 계산기",
+        description:
+          "사전확률, 진양성률, 위양성률로 양성 알림 후 실제로 해당 사건이 있을 확률을 계산하고 예상 진양성과 위양성 수를 비교하세요.",
+      },
+      ms: {
+        name: "Kalkulator Teorem Bayes",
+        description:
+          "Kira kebarangkalian hasil positif benar daripada kadar asas, sensitiviti dan kadar positif palsu. Bandingkan bilangan dijangka.",
+      },
+      nl: {
+        name: "Stelling van Bayes calculator",
+        description:
+          "Bereken uit basispercentage, sensitiviteit en foutpositief percentage de kans op een werkelijk geval na een positieve uitslag. Vergelijk verwachte terecht- en foutpositieve aantallen.",
+      },
+      no: {
+        name: "Bayes’ teorem-kalkulator",
+        description:
+          "Beregn sannsynligheten for en faktisk hendelse etter et positivt resultat ut fra grunnrate, sensitivitet og falsk positiv rate. Sammenlign forventede sanne og falske positive.",
+      },
+      pl: {
+        name: "Kalkulator twierdzenia Bayesa",
+        description:
+          "Oblicz prawdopodobieństwo rzeczywistego zdarzenia po dodatnim wyniku na podstawie częstości bazowej, czułości i odsetka fałszywie dodatnich. Porównaj oczekiwane liczby wyników.",
+      },
+      pt: {
+        name: "Calculadora do teorema de Bayes",
+        description:
+          "Calcule a probabilidade de um defeito após um alerta com a taxa de base, a sensibilidade e a taxa de falsos positivos. Compare as quantidades esperadas de verdadeiros e falsos positivos.",
+      },
+      ru: {
+        name: "Калькулятор теоремы Байеса",
+        description:
+          "Рассчитайте вероятность реального события после положительного результата по базовой частоте, чувствительности и доле ложноположительных результатов. Сравните ожидаемые количества.",
+      },
+      sv: {
+        name: "Bayes sats-kalkylator",
+        description:
+          "Beräkna sannolikheten för en faktisk händelse efter ett positivt resultat utifrån basfrekvens, sensitivitet och andel falskt positiva. Jämför förväntade sant och falskt positiva.",
+      },
+      th: {
+        name: "เครื่องคำนวณทฤษฎีบทเบส์",
+        description:
+          "คำนวณความน่าจะเป็นที่เกิดเหตุการณ์หลังมีสัญญาณผลบวกจากอัตราพื้นฐาน อัตราผลบวกจริง และอัตราผลบวกลวง พร้อมเปรียบเทียบจำนวนที่คาดไว้",
+      },
+      tr: {
+        name: "Bayes Teoremi Hesaplayıcı",
+        description:
+          "Temel oran, duyarlılık ve yanlış pozitif oranından bir uyarı sonrası kusur olasılığını hesaplayın. Beklenen doğru ve yanlış pozitif sayılarını karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính định lý Bayes",
+        description:
+          "Tính xác suất xảy ra sự kiện sau tín hiệu dương tính từ xác suất ban đầu, tỷ lệ dương tính thật và dương tính giả. So sánh số trường hợp dự kiến.",
+      },
+      "zh-CN": {
+        name: "贝叶斯定理计算器",
+        description:
+          "根据先验概率、真阳性率和假阳性率，计算收到提示后实际存在问题的概率，并比较预期真阳性与假阳性数量。",
+      },
+      "zh-TW": {
+        name: "貝氏定理計算機",
+        description:
+          "根據先驗機率、真陽性率與偽陽性率，計算收到提示後實際存在問題的機率，並比較預期真陽性與偽陽性數量。",
+      },
+    },
+    relatedGroups: ["data-statistics"],
+    relatedTools: [
+      "probability-distribution-calculator",
+      "percentage-calculator",
+      "confidence-interval-calculator",
+    ],
+  },
+  {
     slug: "bcrypt-hash-password",
     category: "crypto",
     icon: "lock",
@@ -204071,6 +204209,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "electricity-cost-calculator",
       "ev-charging-time-calculator",
       "unit-converter",
+    ],
+  },
+  "bayes-theorem-calculator": {
+    slug: "bayes-theorem-calculator",
+    category: "math",
+    icon: "split",
+    tags: [
+      "Bayes theorem",
+      "Bayes rule",
+      "conditional probability",
+      "posterior probability",
+      "prior probability",
+      "base rate",
+      "false positive",
+      "positive predictive value",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مبرهنة بايز",
+        description:
+          "احسب احتمال صحة نتيجة إيجابية من المعدل الأساسي والحساسية ومعدل الإيجابيات الكاذبة وقارن الأعداد المتوقعة.",
+      },
+      de: {
+        name: "Rechner zum Satz von Bayes",
+        description:
+          "Berechne aus Basisrate, Sensitivität und Falsch-positiv-Rate die Wahrscheinlichkeit eines tatsächlichen Ereignisses nach einem positiven Ergebnis. Vergleiche erwartete richtig und falsch positive Fälle.",
+      },
+      en: {
+        name: "Bayes’ Theorem Calculator",
+        description:
+          "Calculate the probability that a positive result is correct from the base rate, sensitivity and false positive rate. Compare expected true and false positives.",
+      },
+      es: {
+        name: "Calculadora del teorema de Bayes",
+        description:
+          "Calcula la probabilidad de un defecto tras una alerta a partir de la tasa base, la sensibilidad y la tasa de falsos positivos. Compara los positivos verdaderos y falsos esperados.",
+      },
+      fr: {
+        name: "Calculateur du théorème de Bayes",
+        description:
+          "Calculez la probabilité d’un défaut après une alerte à partir du taux de base, de la sensibilité et du taux de faux positifs. Comparez les nombres attendus de vrais et faux positifs.",
+      },
+      he: {
+        name: "מחשבון משפט בייס",
+        description:
+          "חשבו את ההסתברות שתוצאה חיובית נכונה לפי שיעור בסיס, רגישות ושיעור חיובי שגוי והשוו ספירות צפויות.",
+      },
+      hi: {
+        name: "बेयस प्रमेय कैलकुलेटर",
+        description:
+          "आधार दर, संवेदनशीलता और गलत सकारात्मक दर से सकारात्मक परिणाम सही होने की प्रायिकता निकालें और अपेक्षित संख्याएँ तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Teorema Bayes",
+        description:
+          "Hitung probabilitas hasil positif benar dari tingkat dasar, sensitivitas, dan tingkat positif palsu. Bandingkan jumlah yang diharapkan.",
+      },
+      it: {
+        name: "Calcolatore del teorema di Bayes",
+        description:
+          "Calcola la probabilità di un difetto dopo un allarme dalla frequenza di base, dalla sensibilità e dal tasso di falsi positivi. Confronta i numeri attesi di veri e falsi positivi.",
+      },
+      ja: {
+        name: "ベイズの定理計算機",
+        description:
+          "事前確率、真陽性率、偽陽性率から陽性の警告後に対象事象が実際にある確率を計算し、真陽性と偽陽性の予想件数を比較します。",
+      },
+      ko: {
+        name: "베이즈 정리 계산기",
+        description:
+          "사전확률, 진양성률, 위양성률로 양성 알림 후 실제로 해당 사건이 있을 확률을 계산하고 예상 진양성과 위양성 수를 비교하세요.",
+      },
+      ms: {
+        name: "Kalkulator Teorem Bayes",
+        description:
+          "Kira kebarangkalian hasil positif benar daripada kadar asas, sensitiviti dan kadar positif palsu. Bandingkan bilangan dijangka.",
+      },
+      nl: {
+        name: "Stelling van Bayes calculator",
+        description:
+          "Bereken uit basispercentage, sensitiviteit en foutpositief percentage de kans op een werkelijk geval na een positieve uitslag. Vergelijk verwachte terecht- en foutpositieve aantallen.",
+      },
+      no: {
+        name: "Bayes’ teorem-kalkulator",
+        description:
+          "Beregn sannsynligheten for en faktisk hendelse etter et positivt resultat ut fra grunnrate, sensitivitet og falsk positiv rate. Sammenlign forventede sanne og falske positive.",
+      },
+      pl: {
+        name: "Kalkulator twierdzenia Bayesa",
+        description:
+          "Oblicz prawdopodobieństwo rzeczywistego zdarzenia po dodatnim wyniku na podstawie częstości bazowej, czułości i odsetka fałszywie dodatnich. Porównaj oczekiwane liczby wyników.",
+      },
+      pt: {
+        name: "Calculadora do teorema de Bayes",
+        description:
+          "Calcule a probabilidade de um defeito após um alerta com a taxa de base, a sensibilidade e a taxa de falsos positivos. Compare as quantidades esperadas de verdadeiros e falsos positivos.",
+      },
+      ru: {
+        name: "Калькулятор теоремы Байеса",
+        description:
+          "Рассчитайте вероятность реального события после положительного результата по базовой частоте, чувствительности и доле ложноположительных результатов. Сравните ожидаемые количества.",
+      },
+      sv: {
+        name: "Bayes sats-kalkylator",
+        description:
+          "Beräkna sannolikheten för en faktisk händelse efter ett positivt resultat utifrån basfrekvens, sensitivitet och andel falskt positiva. Jämför förväntade sant och falskt positiva.",
+      },
+      th: {
+        name: "เครื่องคำนวณทฤษฎีบทเบส์",
+        description:
+          "คำนวณความน่าจะเป็นที่เกิดเหตุการณ์หลังมีสัญญาณผลบวกจากอัตราพื้นฐาน อัตราผลบวกจริง และอัตราผลบวกลวง พร้อมเปรียบเทียบจำนวนที่คาดไว้",
+      },
+      tr: {
+        name: "Bayes Teoremi Hesaplayıcı",
+        description:
+          "Temel oran, duyarlılık ve yanlış pozitif oranından bir uyarı sonrası kusur olasılığını hesaplayın. Beklenen doğru ve yanlış pozitif sayılarını karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính định lý Bayes",
+        description:
+          "Tính xác suất xảy ra sự kiện sau tín hiệu dương tính từ xác suất ban đầu, tỷ lệ dương tính thật và dương tính giả. So sánh số trường hợp dự kiến.",
+      },
+      "zh-CN": {
+        name: "贝叶斯定理计算器",
+        description:
+          "根据先验概率、真阳性率和假阳性率，计算收到提示后实际存在问题的概率，并比较预期真阳性与假阳性数量。",
+      },
+      "zh-TW": {
+        name: "貝氏定理計算機",
+        description:
+          "根據先驗機率、真陽性率與偽陽性率，計算收到提示後實際存在問題的機率，並比較預期真陽性與偽陽性數量。",
+      },
+    },
+    relatedGroups: ["data-statistics"],
+    relatedTools: [
+      "probability-distribution-calculator",
+      "percentage-calculator",
+      "confidence-interval-calculator",
     ],
   },
   "bcrypt-hash-password": {

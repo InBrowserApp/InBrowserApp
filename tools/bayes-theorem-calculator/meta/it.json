@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del teorema di Bayes",
+  "description": "Calcola la probabilità di un difetto dopo un allarme dalla frequenza di base, dalla sensibilità e dal tasso di falsi positivi. Confronta i numeri attesi di veri e falsi positivi."
+}

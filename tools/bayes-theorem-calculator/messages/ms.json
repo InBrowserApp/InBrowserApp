@@ -1,0 +1,21 @@
+{
+  "prior": "Kebarangkalian prior",
+  "hit": "Kadar positif benar",
+  "falseAlarm": "Kadar positif palsu",
+  "priorHint": "Seberapa lazim keadaan sebelum ujian?",
+  "hitHint": "Daripada kes dengan keadaan itu, berapa peratus positif?",
+  "falseAlarmHint": "Daripada kes tanpa keadaan itu, berapa peratus positif?",
+  "error": "Masukkan peratusan 0 hingga 100 dengan sehingga 6 tempat perpuluhan.",
+  "posterior": "Kebarangkalian keadaan selepas hasil positif",
+  "positive": "Kebarangkalian hasil positif",
+  "expected": "Bilangan dijangka bagi setiap 10,000",
+  "trueCount": "Positif benar",
+  "falseCount": "Positif palsu",
+  "prompt": "Masukkan ketiga-tiga peratusan untuk melihat hasil.",
+  "impossible": "Kadar ini menjadikan hasil positif mustahil. Kebarangkalian bersyarat tidak ditakrifkan.",
+  "example": "Muat contoh",
+  "clear": "Kosongkan",
+  "copy": "Salin keputusan",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

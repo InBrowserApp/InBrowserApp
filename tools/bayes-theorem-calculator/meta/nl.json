@@ -1,0 +1,4 @@
+{
+  "name": "Stelling van Bayes calculator",
+  "description": "Bereken uit basispercentage, sensitiviteit en foutpositief percentage de kans op een werkelijk geval na een positieve uitslag. Vergelijk verwachte terecht- en foutpositieve aantallen."
+}

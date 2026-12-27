@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur du théorème de Bayes",
+  "description": "Calculez la probabilité d’un défaut après une alerte à partir du taux de base, de la sensibilité et du taux de faux positifs. Comparez les nombres attendus de vrais et faux positifs."
+}

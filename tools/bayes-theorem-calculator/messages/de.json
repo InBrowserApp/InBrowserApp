@@ -1,0 +1,21 @@
+{
+  "prior": "A-priori-Wahrscheinlichkeit",
+  "hit": "Richtig-positiv-Rate",
+  "falseAlarm": "Falsch-positiv-Rate",
+  "priorHint": "Wie häufig ist das Ereignis vor der Prüfung?",
+  "hitHint": "Welcher Anteil der Fälle mit dem Ereignis ergibt ein positives Ergebnis?",
+  "falseAlarmHint": "Welcher Anteil der Fälle ohne das Ereignis ergibt ein positives Ergebnis?",
+  "error": "Gib einen Prozentsatz von 0 bis 100 mit höchstens 6 Dezimalstellen ein.",
+  "posterior": "Wahrscheinlichkeit des Ereignisses nach positivem Ergebnis",
+  "positive": "Wahrscheinlichkeit eines positiven Ergebnisses",
+  "expected": "Erwartete Anzahl je 10.000",
+  "trueCount": "Richtig positiv",
+  "falseCount": "Falsch positiv",
+  "prompt": "Gib alle drei Prozentsätze ein, um das Ergebnis zu sehen.",
+  "impossible": "Bei diesen Raten ist ein positives Ergebnis unmöglich. Die bedingte Wahrscheinlichkeit ist nicht definiert.",
+  "example": "Beispiel laden",
+  "clear": "Leeren",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

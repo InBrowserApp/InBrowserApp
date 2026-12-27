@@ -593,6 +593,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "battery-runtime-calculator",
   },
   {
+    category: "math",
+    name: "ベイズの定理計算機",
+    slug: "bayes-theorem-calculator",
+  },
+  {
     category: "crypto",
     name: "bcrypt パスワードハッシュ生成ツール",
     slug: "bcrypt-hash-password",

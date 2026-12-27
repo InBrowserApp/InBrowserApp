@@ -1,0 +1,4 @@
+{
+  "name": "Bayes’ Theorem Calculator",
+  "description": "Calculate the probability that a positive result is correct from the base rate, sensitivity and false positive rate. Compare expected true and false positives."
+}

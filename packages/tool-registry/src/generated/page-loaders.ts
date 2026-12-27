@@ -155,6 +155,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "battery-pack-calculator": () => import("@tool/battery-pack-calculator/page"),
   "battery-runtime-calculator": () =>
     import("@tool/battery-runtime-calculator/page"),
+  "bayes-theorem-calculator": () =>
+    import("@tool/bayes-theorem-calculator/page"),
   "bcrypt-hash-password": () => import("@tool/bcrypt-hash-password/page"),
   "bcrypt-hash-password-verifier": () =>
     import("@tool/bcrypt-hash-password-verifier/page"),

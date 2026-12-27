@@ -1,0 +1,21 @@
+{
+  "prior": "Probabilitas prior",
+  "hit": "Tingkat positif benar",
+  "falseAlarm": "Tingkat positif palsu",
+  "priorHint": "Seberapa umum kondisi sebelum pengujian?",
+  "hitHint": "Dari kasus dengan kondisi, berapa persen hasilnya positif?",
+  "falseAlarmHint": "Dari kasus tanpa kondisi, berapa persen hasilnya positif?",
+  "error": "Masukkan persentase 0 hingga 100 dengan maksimal 6 desimal.",
+  "posterior": "Probabilitas kondisi setelah hasil positif",
+  "positive": "Probabilitas hasil positif",
+  "expected": "Jumlah yang diharapkan per 10.000",
+  "trueCount": "Positif benar",
+  "falseCount": "Positif palsu",
+  "prompt": "Masukkan ketiga persentase untuk melihat hasil.",
+  "impossible": "Tingkat ini membuat hasil positif mustahil. Probabilitas bersyarat tidak terdefinisi.",
+  "example": "Muat contoh",
+  "clear": "Hapus",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora del teorema de Bayes",
+  "description": "Calcula la probabilidad de un defecto tras una alerta a partir de la tasa base, la sensibilidad y la tasa de falsos positivos. Compara los positivos verdaderos y falsos esperados."
+}

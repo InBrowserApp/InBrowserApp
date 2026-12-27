@@ -1,0 +1,21 @@
+{
+  "prior": "Probabilità a priori",
+  "hit": "Tasso di veri positivi",
+  "falseAlarm": "Tasso di falsi positivi",
+  "priorHint": "Quanto è frequente l’evento prima del test?",
+  "hitHint": "Tra i casi in cui l’evento è presente, quale percentuale risulta positiva?",
+  "falseAlarmHint": "Tra i casi in cui l’evento è assente, quale percentuale risulta positiva?",
+  "error": "Inserisci una percentuale da 0 a 100 con al massimo 6 decimali.",
+  "posterior": "Probabilità dell’evento dopo un risultato positivo",
+  "positive": "Probabilità di un risultato positivo",
+  "expected": "Conteggi attesi su 10.000",
+  "trueCount": "Veri positivi",
+  "falseCount": "Falsi positivi",
+  "prompt": "Inserisci tutte e tre le percentuali per vedere il risultato.",
+  "impossible": "Questi tassi rendono impossibile un risultato positivo. La probabilità condizionata non è definita.",
+  "example": "Carica esempio",
+  "clear": "Cancella",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

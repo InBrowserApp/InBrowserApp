@@ -1,0 +1,21 @@
+{
+  "prior": "A-priorikans",
+  "hit": "Terecht-positief percentage",
+  "falseAlarm": "Foutpositief percentage",
+  "priorHint": "Hoe vaak komt de gebeurtenis vóór de test voor?",
+  "hitHint": "Welk percentage van de gevallen met de gebeurtenis test positief?",
+  "falseAlarmHint": "Welk percentage van de gevallen zonder de gebeurtenis test positief?",
+  "error": "Vul een percentage van 0 tot 100 in met maximaal 6 decimalen.",
+  "posterior": "Kans op de gebeurtenis na een positieve uitslag",
+  "positive": "Kans op een positieve uitslag",
+  "expected": "Verwachte aantallen per 10.000",
+  "trueCount": "Terecht positief",
+  "falseCount": "Foutpositief",
+  "prompt": "Vul alle drie percentages in om het resultaat te zien.",
+  "impossible": "Met deze percentages is een positieve uitslag onmogelijk. De voorwaardelijke kans is niet gedefinieerd.",
+  "example": "Voorbeeld laden",
+  "clear": "Wissen",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

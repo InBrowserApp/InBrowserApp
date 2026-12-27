@@ -10858,6 +10858,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "bayes-theorem-calculator",
+    language: "ar",
+  },
+  {
+    slug: "bayes-theorem-calculator",
+    language: "de",
+  },
+  {
+    slug: "bayes-theorem-calculator",
+    language: "en",
+  },
+  {
+    slug: "bayes-theorem-calculator",
+    language: "es",
+  },
+  {
+    slug: "bayes-theorem-calculator",
+    language: "fr",
+  },
+  {
+    slug: "bayes-theorem-calculator",
+    language: "he",
+  },
+  {
+    slug: "bayes-theorem-calculator",
+    language: "hi",
+  },
+  {
+    slug: "bayes-theorem-calculator",
+    language: "id",
+  },
+  {
+    slug: "bayes-theorem-calculator",
+    language: "it",
+  },
+  {
+    slug: "bayes-theorem-calculator",
+    language: "ja",
+  },
+  {
+    slug: "bayes-theorem-calculator",
+    language: "ko",
+  },
+  {
+    slug: "bayes-theorem-calculator",
+    language: "ms",
+  },
+  {
+    slug: "bayes-theorem-calculator",
+    language: "nl",
+  },
+  {
+    slug: "bayes-theorem-calculator",
+    language: "no",
+  },
+  {
+    slug: "bayes-theorem-calculator",
+    language: "pl",
+  },
+  {
+    slug: "bayes-theorem-calculator",
+    language: "pt",
+  },
+  {
+    slug: "bayes-theorem-calculator",
+    language: "ru",
+  },
+  {
+    slug: "bayes-theorem-calculator",
+    language: "sv",
+  },
+  {
+    slug: "bayes-theorem-calculator",
+    language: "th",
+  },
+  {
+    slug: "bayes-theorem-calculator",
+    language: "tr",
+  },
+  {
+    slug: "bayes-theorem-calculator",
+    language: "vi",
+  },
+  {
+    slug: "bayes-theorem-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "bayes-theorem-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "bcrypt-hash-password",
     language: "ar",
   },

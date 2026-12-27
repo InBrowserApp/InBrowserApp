@@ -1,0 +1,21 @@
+{
+  "prior": "Probabilidade a priori",
+  "hit": "Taxa de verdadeiros positivos",
+  "falseAlarm": "Taxa de falsos positivos",
+  "priorHint": "Qual é a frequência do evento antes do teste?",
+  "hitHint": "Entre os casos com o evento, qual porcentagem testa positivo?",
+  "falseAlarmHint": "Entre os casos sem o evento, qual porcentagem testa positivo?",
+  "error": "Insira uma porcentagem de 0 a 100 com até 6 casas decimais.",
+  "posterior": "Probabilidade do evento após um resultado positivo",
+  "positive": "Probabilidade de um resultado positivo",
+  "expected": "Contagens esperadas por 10.000",
+  "trueCount": "Verdadeiros positivos",
+  "falseCount": "Falsos positivos",
+  "prompt": "Insira as três porcentagens para ver o resultado.",
+  "impossible": "Essas taxas tornam um resultado positivo impossível. A probabilidade condicional não está definida.",
+  "example": "Carregar exemplo",
+  "clear": "Limpar",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}
