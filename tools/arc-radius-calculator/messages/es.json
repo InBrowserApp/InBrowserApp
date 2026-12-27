@@ -1,0 +1,23 @@
+{
+  "chord": "Longitud de la cuerda",
+  "height": "Altura del arco (flecha)",
+  "hint": "Mide la distancia recta entre los extremos y después la distancia perpendicular desde el punto medio de esa línea hasta el arco.",
+  "unit": "Unidad",
+  "unitHint": "Usa la misma unidad para ambas medidas. Cambiar la etiqueta no modifica los números.",
+  "minor": "Arco menor",
+  "major": "Arco mayor",
+  "half": "Semicírculo",
+  "radius": "Radio",
+  "diameter": "Diámetro",
+  "length": "Longitud del arco",
+  "angle": "Ángulo central",
+  "area": "Área del segmento",
+  "invalid": "Introduce un número positivo sin separadores de miles.",
+  "empty": "Introduce la longitud de la cuerda y la altura del arco.",
+  "range": "Estas medidas están fuera del rango de cálculo.",
+  "example": "Cargar ejemplo",
+  "clear": "Borrar",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "copyFailed": "No se pudo copiar"
+}

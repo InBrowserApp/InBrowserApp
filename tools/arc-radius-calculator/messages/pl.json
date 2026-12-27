@@ -1,0 +1,23 @@
+{
+  "chord": "Długość cięciwy",
+  "height": "Strzałka łuku",
+  "hint": "Zmierz odległość w linii prostej między końcami, a następnie prostopadle od środka tej linii do łuku.",
+  "unit": "Jednostka",
+  "unitHint": "Użyj tej samej jednostki dla obu pomiarów. Zmiana etykiety nie zmienia liczb.",
+  "minor": "Łuk mniejszy",
+  "major": "Łuk większy",
+  "half": "Półokrąg",
+  "radius": "Promień",
+  "diameter": "Średnica",
+  "length": "Długość łuku",
+  "angle": "Kąt środkowy",
+  "area": "Pole odcinka koła",
+  "invalid": "Wpisz liczbę dodatnią bez separatorów tysięcy.",
+  "empty": "Wpisz długość cięciwy i strzałkę łuku.",
+  "range": "Te pomiary wykraczają poza zakres obliczeń.",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "copyFailed": "Nie udało się skopiować"
+}

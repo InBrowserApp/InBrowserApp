@@ -298,6 +298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aquarium-water-change-calculator",
   },
   {
+    category: "math",
+    name: "حاسبة نصف قطر القوس",
+    slug: "arc-radius-calculator",
+  },
+  {
     category: "developer",
     name: "عارض الأرشيفات",
     slug: "archive-viewer",

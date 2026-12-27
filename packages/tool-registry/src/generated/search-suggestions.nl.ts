@@ -298,6 +298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aquarium-water-change-calculator",
   },
   {
+    category: "math",
+    name: "Straal van een cirkelboog berekenen",
+    slug: "arc-radius-calculator",
+  },
+  {
     category: "developer",
     name: "Archiefviewer",
     slug: "archive-viewer",

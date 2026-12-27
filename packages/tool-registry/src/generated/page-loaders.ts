@@ -85,6 +85,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "apy-calculator": () => import("@tool/apy-calculator/page"),
   "aquarium-water-change-calculator": () =>
     import("@tool/aquarium-water-change-calculator/page"),
+  "arc-radius-calculator": () => import("@tool/arc-radius-calculator/page"),
   "archive-viewer": () => import("@tool/archive-viewer/page"),
   "area-calculator": () => import("@tool/area-calculator/page"),
   "area-moment-of-inertia-calculator": () =>

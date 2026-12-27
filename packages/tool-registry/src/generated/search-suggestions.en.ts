@@ -298,6 +298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aquarium-water-change-calculator",
   },
   {
+    category: "math",
+    name: "Arc Radius Calculator",
+    slug: "arc-radius-calculator",
+  },
+  {
     category: "developer",
     name: "Archive Viewer",
     slug: "archive-viewer",
