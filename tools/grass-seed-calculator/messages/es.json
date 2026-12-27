@@ -1,0 +1,22 @@
+{
+  "title": "Césped y etiqueta de semilla",
+  "reset": "Restablecer",
+  "units": "Unidades de la etiqueta",
+  "method": "Datos de la etiqueta",
+  "rate": "Dosis de siembra",
+  "coverage": "Cobertura por saco",
+  "bag": "Peso del saco",
+  "fresh": "Césped nuevo",
+  "over": "Resiembra",
+  "area": "Superficie",
+  "hint": "Usa la etiqueta de una mezcla. Deja vacías las superficies no utilizadas. Los ejemplos solo ilustran el cálculo.",
+  "positive": "Introduce un número positivo con hasta 9 dígitos enteros y 6 decimales.",
+  "empty": "Introduce al menos una superficie, sus datos de etiqueta y el peso del saco.",
+  "total": "Semilla necesaria",
+  "bags": "Sacos a comprar",
+  "left": "Semilla sobrante",
+  "note": "Guarda el sobrante. Solo se redondea hacia arriba el número de sacos.",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

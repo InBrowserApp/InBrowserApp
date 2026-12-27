@@ -1,0 +1,22 @@
+{
+  "title": "Laman dan label benih",
+  "reset": "Set semula",
+  "units": "Unit label",
+  "method": "Maklumat label",
+  "rate": "Kadar taburan",
+  "coverage": "Liputan setiap beg",
+  "bag": "Berat beg",
+  "fresh": "Laman baharu",
+  "over": "Taburan semula",
+  "area": "Luas",
+  "hint": "Gunakan label satu campuran benih. Biarkan kawasan tidak digunakan kosong. Contoh untuk pengiraan sahaja.",
+  "positive": "Masukkan nombor positif dengan maksimum 9 digit bulat dan 6 perpuluhan.",
+  "empty": "Masukkan sekurang-kurangnya satu luas, butiran label dan berat beg.",
+  "total": "Benih diperlukan",
+  "bags": "Beg untuk dibeli",
+  "left": "Benih berbaki",
+  "note": "Simpan lebihan benih. Hanya bilangan beg dibundarkan ke atas.",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

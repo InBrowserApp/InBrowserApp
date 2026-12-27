@@ -1,0 +1,22 @@
+{
+  "title": "Gräsmatta och fröetikett",
+  "reset": "Återställ",
+  "units": "Enheter på etiketten",
+  "method": "Uppgifter på etiketten",
+  "rate": "Utsädesmängd",
+  "coverage": "Täckning per säck",
+  "bag": "Säckens vikt",
+  "fresh": "Ny gräsmatta",
+  "over": "Stödsådd",
+  "area": "Yta",
+  "hint": "Använd etiketten för en fröblandning. Lämna oanvända ytor tomma. Exemplen är endast för beräkning.",
+  "positive": "Ange ett positivt tal med högst 9 heltalssiffror och 6 decimaler.",
+  "empty": "Ange minst en yta, dess etikettuppgifter och säckens vikt.",
+  "total": "Frö som behövs",
+  "bags": "Säckar att köpa",
+  "left": "Frö som blir över",
+  "note": "Spara överskottet. Endast antalet säckar avrundas uppåt.",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kunde inte kopiera"
+}

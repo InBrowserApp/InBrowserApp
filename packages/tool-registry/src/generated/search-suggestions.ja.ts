@@ -2639,6 +2639,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "芝生の種の必要量計算ツール",
+    slug: "grass-seed-calculator",
+  },
+  {
+    category: "math",
     name: "砂利計算機",
     slug: "gravel-calculator",
   },

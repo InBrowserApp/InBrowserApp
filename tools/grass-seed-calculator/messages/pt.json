@@ -1,0 +1,22 @@
+{
+  "title": "Gramado e rótulo das sementes",
+  "reset": "Redefinir",
+  "units": "Unidades do rótulo",
+  "method": "Dados do rótulo",
+  "rate": "Taxa de semeadura",
+  "coverage": "Cobertura por saco",
+  "bag": "Peso do saco",
+  "fresh": "Gramado novo",
+  "over": "Sobressemeadura",
+  "area": "Área",
+  "hint": "Use o rótulo de uma mistura. Deixe áreas não usadas em branco. Os exemplos servem apenas ao cálculo.",
+  "positive": "Informe um número positivo com até 9 dígitos inteiros e 6 casas decimais.",
+  "empty": "Informe ao menos uma área, seus dados do rótulo e o peso do saco.",
+  "total": "Sementes necessárias",
+  "bags": "Sacos a comprar",
+  "left": "Sementes restantes",
+  "note": "Guarde a sobra. Apenas o número de sacos é arredondado para cima.",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

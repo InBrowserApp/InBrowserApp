@@ -2639,6 +2639,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Rasensamen-Rechner",
+    slug: "grass-seed-calculator",
+  },
+  {
+    category: "math",
     name: "Kiesrechner",
     slug: "gravel-calculator",
   },

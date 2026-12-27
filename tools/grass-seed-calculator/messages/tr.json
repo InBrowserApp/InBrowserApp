@@ -1,0 +1,22 @@
+{
+  "title": "Çim alan ve tohum etiketi",
+  "reset": "Sıfırla",
+  "units": "Etiket birimleri",
+  "method": "Etiket bilgisi",
+  "rate": "Ekim miktarı",
+  "coverage": "Torba başına alan",
+  "bag": "Torba ağırlığı",
+  "fresh": "Yeni çim alan",
+  "over": "Üstten tohumlama",
+  "area": "Alan",
+  "hint": "Tek bir tohum karışımının etiketini kullanın. Kullanılmayan alanları boş bırakın. Örnekler yalnızca hesaplama içindir.",
+  "positive": "En fazla 9 tam ve 6 ondalık basamaklı pozitif bir sayı girin.",
+  "empty": "En az bir alanı, ilgili etiket bilgilerini ve torba ağırlığını girin.",
+  "total": "Gerekli çim tohumu",
+  "bags": "Alınacak torba",
+  "left": "Kalan tohum",
+  "note": "Artan tohumu saklayın. Yalnızca torba sayısı yukarı yuvarlanır.",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

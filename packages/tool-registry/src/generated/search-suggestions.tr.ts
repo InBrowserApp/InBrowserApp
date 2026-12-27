@@ -2639,6 +2639,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Çim Tohumu Hesaplayıcı",
+    slug: "grass-seed-calculator",
+  },
+  {
+    category: "math",
     name: "Çakıl Hesaplayıcı",
     slug: "gravel-calculator",
   },

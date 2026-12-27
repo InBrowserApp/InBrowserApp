@@ -48486,6 +48486,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "grass-seed-calculator",
+    language: "ar",
+  },
+  {
+    slug: "grass-seed-calculator",
+    language: "de",
+  },
+  {
+    slug: "grass-seed-calculator",
+    language: "en",
+  },
+  {
+    slug: "grass-seed-calculator",
+    language: "es",
+  },
+  {
+    slug: "grass-seed-calculator",
+    language: "fr",
+  },
+  {
+    slug: "grass-seed-calculator",
+    language: "he",
+  },
+  {
+    slug: "grass-seed-calculator",
+    language: "hi",
+  },
+  {
+    slug: "grass-seed-calculator",
+    language: "id",
+  },
+  {
+    slug: "grass-seed-calculator",
+    language: "it",
+  },
+  {
+    slug: "grass-seed-calculator",
+    language: "ja",
+  },
+  {
+    slug: "grass-seed-calculator",
+    language: "ko",
+  },
+  {
+    slug: "grass-seed-calculator",
+    language: "ms",
+  },
+  {
+    slug: "grass-seed-calculator",
+    language: "nl",
+  },
+  {
+    slug: "grass-seed-calculator",
+    language: "no",
+  },
+  {
+    slug: "grass-seed-calculator",
+    language: "pl",
+  },
+  {
+    slug: "grass-seed-calculator",
+    language: "pt",
+  },
+  {
+    slug: "grass-seed-calculator",
+    language: "ru",
+  },
+  {
+    slug: "grass-seed-calculator",
+    language: "sv",
+  },
+  {
+    slug: "grass-seed-calculator",
+    language: "th",
+  },
+  {
+    slug: "grass-seed-calculator",
+    language: "tr",
+  },
+  {
+    slug: "grass-seed-calculator",
+    language: "vi",
+  },
+  {
+    slug: "grass-seed-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "grass-seed-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "gravel-calculator",
     language: "ar",
   },

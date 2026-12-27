@@ -2639,6 +2639,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "เครื่องคำนวณเมล็ดหญ้า",
+    slug: "grass-seed-calculator",
+  },
+  {
+    category: "math",
     name: "เครื่องคำนวณกรวด",
     slug: "gravel-calculator",
   },

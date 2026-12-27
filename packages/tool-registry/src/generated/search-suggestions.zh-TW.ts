@@ -2639,6 +2639,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "草籽用量計算機",
+    slug: "grass-seed-calculator",
+  },
+  {
+    category: "math",
     name: "碎石用量計算機",
     slug: "gravel-calculator",
   },

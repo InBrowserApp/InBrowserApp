@@ -2639,6 +2639,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator Benih Rumput",
+    slug: "grass-seed-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator Kerikil",
     slug: "gravel-calculator",
   },

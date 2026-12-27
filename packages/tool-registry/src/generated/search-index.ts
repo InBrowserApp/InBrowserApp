@@ -68786,6 +68786,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "grass-seed-calculator",
+    category: "math",
+    icon: "sprout",
+    tags: [
+      "grass seed calculator",
+      "lawn seed",
+      "overseeding",
+      "new lawn",
+      "seeding rate",
+      "seed coverage",
+      "grass seed per square foot",
+      "seed bags",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة بذور العشب",
+        description:
+          "احسب بذور العشب اللازمة لإنشاء مسطح جديد أو إعادة بذر الموجود أو كليهما، باستخدام معدل البذر أو تغطية الكيس.",
+      },
+      de: {
+        name: "Rasensamen-Rechner",
+        description:
+          "Berechne die benötigte Saatgutmenge für Neuanlage, Nachsaat oder beides. Nutze Aussaatmenge oder Flächenleistung pro Sack für Gewicht, Säcke und Restmenge.",
+      },
+      en: {
+        name: "Grass Seed Calculator",
+        description:
+          "Calculate how much grass seed to buy for a new lawn, overseeding or both. Use the seeding rate or coverage per bag to find total weight, bags and seed left over.",
+      },
+      es: {
+        name: "Calculadora de semillas de césped",
+        description:
+          "Calcula cuánta semilla comprar para césped nuevo, resiembra o ambos. Usa la dosis o cobertura por saco para obtener peso, sacos y sobrante.",
+      },
+      fr: {
+        name: "Calculateur de semences de gazon",
+        description:
+          "Calculez la quantité à acheter pour un nouveau gazon, un regarnissage ou les deux. Utilisez la dose de semis ou la couverture par sac pour obtenir poids, sacs et reste.",
+      },
+      he: {
+        name: "מחשבון זרעי דשא",
+        description:
+          "חשבו כמה זרעי דשא לקנות למדשאה חדשה, זריעה משלימה או שתיהן לפי שיעור הזריעה או כיסוי השק.",
+      },
+      hi: {
+        name: "घास बीज कैलकुलेटर",
+        description:
+          "नई लॉन, मौजूदा लॉन में दोबारा बीज या दोनों के लिए बीज की मात्रा और बैग निकालें।",
+      },
+      id: {
+        name: "Kalkulator Benih Rumput",
+        description:
+          "Hitung benih untuk halaman baru, penyemaian ulang, atau keduanya berdasarkan dosis tabur atau cakupan per kantong.",
+      },
+      it: {
+        name: "Calcolatore semi per prato",
+        description:
+          "Calcola quanti semi acquistare per un nuovo prato, una trasemina o entrambi. Usa dose o copertura per sacco per ottenere peso, sacchi e avanzo.",
+      },
+      ja: {
+        name: "芝生の種の必要量計算ツール",
+        description:
+          "新しい芝生の播種、追い播き、または両方に必要な種の量を計算します。播種量または1袋の施工面積から総重量、購入袋数、残量を求めます。",
+      },
+      ko: {
+        name: "잔디 씨앗 계산기",
+        description:
+          "새 잔디 조성, 덧파종 또는 두 작업에 필요한 씨앗을 계산합니다. 파종량이나 포대당 적용 면적으로 총무게, 구매 포대 수와 남는 씨앗을 구하세요.",
+      },
+      ms: {
+        name: "Kalkulator Benih Rumput",
+        description:
+          "Kira benih untuk laman baharu, penaburan semula atau kedua-duanya berdasarkan kadar taburan atau liputan setiap beg.",
+      },
+      nl: {
+        name: "Graszaad berekenen",
+        description:
+          "Bereken hoeveel graszaad je koopt voor een nieuw gazon, doorzaaien of beide. Gebruik zaaidichtheid of dekking per zak voor gewicht, zakken en rest.",
+      },
+      no: {
+        name: "Kalkulator for plenfrø",
+        description:
+          "Beregn hvor mye plenfrø du bør kjøpe til ny plen, ettersåing eller begge deler. Bruk såmengde eller dekning per sekk for vekt, sekker og rester.",
+      },
+      pl: {
+        name: "Kalkulator nasion trawy",
+        description:
+          "Oblicz ilość nasion na nowy trawnik, dosiew lub oba zadania. Na podstawie normy wysiewu lub wydajności worka sprawdź masę, liczbę worków i pozostałość.",
+      },
+      pt: {
+        name: "Calculadora de sementes de grama",
+        description:
+          "Calcule quanto comprar para um gramado novo, sobressemeadura ou ambos. Use a taxa de semeadura ou cobertura por saco para obter peso, sacos e sobra.",
+      },
+      ru: {
+        name: "Калькулятор семян газона",
+        description:
+          "Рассчитайте количество семян для нового газона, подсева или обоих работ. По норме высева или площади покрытия упаковки узнайте общий вес, число упаковок и остаток.",
+      },
+      sv: {
+        name: "Kalkylator för gräsfrö",
+        description:
+          "Beräkna hur mycket gräsfrö du behöver köpa för ny gräsmatta, stödsådd eller båda. Använd utsädesmängd eller täckning per säck för vikt, säckar och rest.",
+      },
+      th: {
+        name: "เครื่องคำนวณเมล็ดหญ้า",
+        description:
+          "คำนวณเมล็ดหญ้าสำหรับสนามใหม่ การหว่านซ่อมสนามเดิม หรือทั้งสองแบบจากอัตราหว่านหรือพื้นที่ต่อถุง",
+      },
+      tr: {
+        name: "Çim Tohumu Hesaplayıcı",
+        description:
+          "Yeni çim alan, üstten tohumlama veya ikisi için alınacak tohum miktarını hesaplayın. Ekim miktarı ya da torba başına kapsama alanıyla toplam ağırlığı, torba sayısını ve kalanı bulun.",
+      },
+      vi: {
+        name: "Công cụ tính hạt giống cỏ",
+        description:
+          "Tính lượng hạt giống cho thảm cỏ mới, gieo dặm hoặc cả hai theo lượng gieo hoặc diện tích phủ mỗi bao.",
+      },
+      "zh-CN": {
+        name: "草籽用量计算器",
+        description:
+          "计算新建草坪、补播或两者所需的草籽。根据播种量或每袋覆盖面积，计算总重量、购买袋数和剩余草籽。",
+      },
+      "zh-TW": {
+        name: "草籽用量計算機",
+        description:
+          "計算新建草坪、補播或兩者所需的草籽。根據播種量或每袋覆蓋面積，計算總重量、購買袋數和剩餘草籽。",
+      },
+    },
+  },
+  {
     slug: "gravel-calculator",
     category: "math",
     secondaryCategories: ["3d-cad"],

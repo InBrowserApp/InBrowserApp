@@ -1,0 +1,22 @@
+{
+  "title": "Trawnik i etykieta nasion",
+  "reset": "Resetuj",
+  "units": "Jednostki z etykiety",
+  "method": "Dane z etykiety",
+  "rate": "Norma wysiewu",
+  "coverage": "Powierzchnia z worka",
+  "bag": "Masa worka",
+  "fresh": "Nowy trawnik",
+  "over": "Dosiew",
+  "area": "Powierzchnia",
+  "hint": "Użyj etykiety jednej mieszanki nasion. Nieużywane powierzchnie pozostaw puste. Przykłady służą tylko do obliczeń.",
+  "positive": "Wpisz liczbę dodatnią: do 9 cyfr całkowitych i 6 miejsc po przecinku.",
+  "empty": "Wpisz co najmniej jedną powierzchnię, jej dane z etykiety i masę worka.",
+  "total": "Potrzebne nasiona",
+  "bags": "Worki do kupienia",
+  "left": "Pozostałe nasiona",
+  "note": "Zachowaj nadmiar nasion. Tylko liczba worków jest zaokrąglana w górę.",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się"
+}

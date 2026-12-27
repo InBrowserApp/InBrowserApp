@@ -1,0 +1,22 @@
+{
+  "title": "Pelouse et étiquette des semences",
+  "reset": "Réinitialiser",
+  "units": "Unités de l’étiquette",
+  "method": "Données de l’étiquette",
+  "rate": "Dose de semis",
+  "coverage": "Surface par sac",
+  "bag": "Poids du sac",
+  "fresh": "Nouveau gazon",
+  "over": "Regarnissage",
+  "area": "Surface",
+  "hint": "Utilisez l’étiquette d’un mélange. Laissez les surfaces inutilisées vides. Les exemples servent uniquement au calcul.",
+  "positive": "Saisissez un nombre positif avec au maximum 9 chiffres entiers et 6 décimales.",
+  "empty": "Saisissez au moins une surface, ses données d’étiquette et le poids du sac.",
+  "total": "Semences nécessaires",
+  "bags": "Sacs à acheter",
+  "left": "Semences restantes",
+  "note": "Conservez le surplus. Seul le nombre de sacs est arrondi au supérieur.",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

@@ -2639,6 +2639,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calcolatore semi per prato",
+    slug: "grass-seed-calculator",
+  },
+  {
+    category: "math",
     name: "Calcolatore ghiaia",
     slug: "gravel-calculator",
   },

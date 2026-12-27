@@ -1,0 +1,22 @@
+{
+  "title": "Rasenfläche und Saatgutetikett",
+  "reset": "Zurücksetzen",
+  "units": "Einheiten auf dem Etikett",
+  "method": "Angabe auf dem Etikett",
+  "rate": "Aussaatmenge",
+  "coverage": "Fläche pro Sack",
+  "bag": "Sackgewicht",
+  "fresh": "Neuanlage",
+  "over": "Nachsaat",
+  "area": "Fläche",
+  "hint": "Verwende das Etikett einer Saatgutmischung. Unbenutzte Flächen leer lassen. Die Beispielwerte dienen nur der Rechnung.",
+  "positive": "Gib eine positive Zahl mit höchstens 9 Vorkomma- und 6 Nachkommastellen ein.",
+  "empty": "Gib mindestens eine Fläche, ihre Etikettangaben und das Sackgewicht ein.",
+  "total": "Benötigtes Saatgut",
+  "bags": "Säcke zum Kaufen",
+  "left": "Übriges Saatgut",
+  "note": "Bewahre den Rest auf. Nur die Sackzahl wird aufgerundet.",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

@@ -2639,6 +2639,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "घास बीज कैलकुलेटर",
+    slug: "grass-seed-calculator",
+  },
+  {
+    category: "math",
     name: "बजरी कैलकुलेटर",
     slug: "gravel-calculator",
   },

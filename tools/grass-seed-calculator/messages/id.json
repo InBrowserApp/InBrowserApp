@@ -1,0 +1,22 @@
+{
+  "title": "Halaman dan label benih",
+  "reset": "Atur ulang",
+  "units": "Satuan label",
+  "method": "Informasi label",
+  "rate": "Dosis tabur",
+  "coverage": "Cakupan per kantong",
+  "bag": "Berat kantong",
+  "fresh": "Halaman baru",
+  "over": "Penyemaian ulang",
+  "area": "Luas",
+  "hint": "Gunakan label satu campuran benih. Kosongkan luas yang tidak digunakan. Contoh hanya untuk perhitungan.",
+  "positive": "Masukkan angka positif dengan maksimal 9 digit bulat dan 6 desimal.",
+  "empty": "Masukkan setidaknya satu luas, rincian label, dan berat kantong.",
+  "total": "Benih yang dibutuhkan",
+  "bags": "Kantong yang dibeli",
+  "left": "Sisa benih",
+  "note": "Simpan kelebihan benih. Hanya jumlah kantong yang dibulatkan ke atas.",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

@@ -2639,6 +2639,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calculadora de sementes de grama",
+    slug: "grass-seed-calculator",
+  },
+  {
+    category: "math",
     name: "Calculadora de brita",
     slug: "gravel-calculator",
   },

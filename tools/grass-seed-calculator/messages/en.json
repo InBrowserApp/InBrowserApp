@@ -1,0 +1,22 @@
+{
+  "title": "Lawn and seed label",
+  "reset": "Reset",
+  "units": "Label units",
+  "method": "Label information",
+  "rate": "Seeding rate",
+  "coverage": "Coverage per bag",
+  "bag": "Bag weight",
+  "fresh": "New lawn",
+  "over": "Overseeding",
+  "area": "Area",
+  "hint": "Use the label for one seed mix. Leave unused areas blank. The examples are for calculation only.",
+  "positive": "Enter a positive number with up to 9 whole digits and 6 decimal places.",
+  "empty": "Enter at least one area, its label details and the bag weight.",
+  "total": "Grass seed needed",
+  "bags": "Bags to buy",
+  "left": "Seed left over",
+  "note": "Keep the extra seed. Only the number of bags is rounded up.",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}
