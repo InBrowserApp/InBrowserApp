@@ -1183,6 +1183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "circle-of-fifths",
   },
   {
+    category: "math",
+    name: "Calcolatore per gonna a ruota",
+    slug: "circle-skirt-calculator",
+  },
+  {
     category: "crypto",
     name: "Hash CityHash64 di Testo o File",
     slug: "cityhash64-hash-text-or-file",

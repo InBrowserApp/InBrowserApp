@@ -1183,6 +1183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "circle-of-fifths",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณแพตเทิร์นกระโปรงวงกลม",
+    slug: "circle-skirt-calculator",
+  },
+  {
     category: "crypto",
     name: "แฮช CityHash64 สำหรับข้อความหรือไฟล์",
     slug: "cityhash64-hash-text-or-file",

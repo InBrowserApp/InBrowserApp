@@ -30886,6 +30886,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "circle-skirt-calculator",
+    category: "math",
+    icon: "scissors",
+    tags: [
+      "circle skirt calculator",
+      "waist radius",
+      "half circle skirt",
+      "quarter circle skirt",
+      "full circle skirt",
+      "skirt pattern",
+      "seam allowance",
+      "hem circumference",
+      "pattern drafting",
+      "sewing",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة باترون التنورة الكلوش",
+        description:
+          "احسبي أنصاف أقطار القص عند الخصر والذيل لتنورة ربع دائرة أو نصفها أو ثلاثة أرباعها أو دائرة كاملة. اضبطي بدل الخياطة وثنية الذيل بالسنتيمتر أو البوصة.",
+      },
+      de: {
+        name: "Tellerrock-Rechner",
+        description:
+          "Berechne die Schnittlinien für Taille und Saum vom Viertelkreis bis zum ganzen Tellerrock. Passe die Naht- und Saumzugaben an und sieh die Maße in cm oder Zoll.",
+      },
+      en: {
+        name: "Circle Skirt Calculator",
+        description:
+          "Find the waist and hem cutting radii for a quarter, half, three-quarter or full circle skirt. Adjust seam and hem allowances and see the pattern in cm or inches.",
+      },
+      es: {
+        name: "Calculadora de falda circular",
+        description:
+          "Calcula los radios de corte de la cintura y el bajo para faldas de cuarto de círculo a círculo completo. Ajusta los márgenes y consulta el patrón en cm o pulgadas.",
+      },
+      fr: {
+        name: "Calculateur de jupe cercle",
+        description:
+          "Calculez les rayons de coupe à la taille et à l’ourlet, du quart de cercle au cercle entier. Ajustez les marges et visualisez le patron en cm ou en pouces.",
+      },
+      he: {
+        name: "מחשבון גזרה לחצאית קלוש",
+        description:
+          "חשבו את רדיוס הגזירה במותניים ובמכפלת לחצאית רבע עיגול, חצי עיגול, שלושת רבעי עיגול או עיגול מלא. התאימו את התוספות לתפר ולמכפלת וקבלו מידות בס״מ או באינצ׳ים.",
+      },
+      hi: {
+        name: "सर्कल स्कर्ट कटिंग कैलकुलेटर",
+        description:
+          "क्वार्टर, हाफ, थ्री-क्वार्टर या फुल सर्कल स्कर्ट के लिए कमर और घेर की कटिंग का रेडियस निकालें। सिलाई और मोड़ के लिए कपड़ा छोड़कर पैटर्न के माप सेंटीमीटर या इंच में देखें।",
+      },
+      id: {
+        name: "Kalkulator Pola Rok Lingkaran",
+        description:
+          "Hitung jari-jari potong pinggang dan bawah rok seperempat, setengah, tiga perempat, atau satu lingkaran penuh. Atur kampuh dan kelim, lalu lihat ukuran pola dalam cm atau inci.",
+      },
+      it: {
+        name: "Calcolatore per gonna a ruota",
+        description:
+          "Calcola i raggi di taglio in vita e al fondo per gonne da un quarto di ruota alla ruota intera. Regola i margini e visualizza il cartamodello in cm o pollici.",
+      },
+      ja: {
+        name: "サーキュラースカートの型紙計算ツール",
+        description:
+          "90度・半円・270度・全円のフレアスカートのウエストと裾の裁断半径を計算。縫い代と裾の折り返し分を調整し、型紙の寸法をcmまたはインチで確認できます。",
+      },
+      ko: {
+        name: "서클 스커트 패턴 계산기",
+        description:
+          "1/4원, 반원, 3/4원, 원형 플레어스커트의 허리와 밑단 재단 반지름을 계산하세요. 허리 시접과 밑단 접는 분량을 조정하고 패턴 치수를 cm 또는 인치로 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Pola Skirt Bulat",
+        description:
+          "Kira jejari potongan pinggang dan labuh skirt suku bulatan, separuh bulatan, tiga suku bulatan atau bulatan penuh. Laraskan basi jahitan dan lipatan kelepet dalam cm atau inci.",
+      },
+      nl: {
+        name: "Cirkelrok berekenen",
+        description:
+          "Bereken de knipstralen voor taille en zoom van een kwart tot een hele cirkelrok. Pas de naad- en zoomtoeslag aan en bekijk het patroon in cm of inch.",
+      },
+      no: {
+        name: "Beregn mål til sirkelskjørt",
+        description:
+          "Beregn klipperadiene ved livet og falden for skjørt fra kvart til hel sirkel. Juster sømmonn og faldmonn og se mønsteret i cm eller tommer.",
+      },
+      pl: {
+        name: "Kalkulator spódnicy z koła",
+        description:
+          "Oblicz promienie cięcia w talii i na dole spódnicy z ¼, ½, ¾ lub całego koła. Ustaw zapasy na szew i podłożenie. Sprawdź wymiary wykroju w cm lub calach.",
+      },
+      pt: {
+        name: "Calculadora de saia godê",
+        description:
+          "Calcule os raios de corte da cintura e da barra para saias de um quarto de godê a godê completo. Ajuste as margens e veja o molde em cm ou polegadas.",
+      },
+      ru: {
+        name: "Калькулятор выкройки юбки-солнце",
+        description:
+          "Рассчитайте радиусы для раскроя юбки в четверть, половину, три четверти или полное солнце. Задайте припуски на шов и подгибку и получите размеры в сантиметрах или дюймах.",
+      },
+      sv: {
+        name: "Beräkna mått för cirkelkjol",
+        description:
+          "Beräkna klippradier för midja och fåll från kvartscirkel till helcirkel. Anpassa sömsmån och fållmån och se mönstret i cm eller tum.",
+      },
+      th: {
+        name: "เครื่องคำนวณแพตเทิร์นกระโปรงวงกลม",
+        description:
+          "คำนวณรัศมีตัดเอวและชายกระโปรงบานแบบหนึ่งในสี่วงกลม ครึ่งวงกลม สามในสี่วงกลม หรือเต็มวง ปรับระยะเผื่อเย็บและพับชาย ดูขนาดแพตเทิร์นเป็นเซนติเมตรหรือนิ้ว",
+      },
+      tr: {
+        name: "Kloş etek hesaplama",
+        description:
+          "Çeyrek, yarım, üç çeyrek veya tam kloş etek için bel ve etek ucu kesim yarıçaplarını hesaplayın. Dikiş ve kıvırma paylarını ayarlayıp kalıp ölçülerini cm veya inç olarak görün.",
+      },
+      vi: {
+        name: "Tính rập chân váy xòe tròn",
+        description:
+          "Tính bán kính đường cắt eo và gấu váy xòe 1/4, 1/2, 3/4 hoặc cả vòng tròn. Điều chỉnh phần chừa đường may và gập gấu, xem kích thước rập theo cm hoặc inch.",
+      },
+      "zh-CN": {
+        name: "圆裙裁剪计算器",
+        description:
+          "计算四分之一圆裙、半圆裙、四分之三圆裙或整圆裙的腰口和裙摆裁剪半径。可调整腰口缝份和裙摆折边量，以厘米或英寸查看纸样尺寸。",
+      },
+      "zh-TW": {
+        name: "圓裙裁剪計算機",
+        description:
+          "計算四分之一圓裙、半圓裙、四分之三圓裙或全圓裙的腰口與下襬裁剪半徑。可調整腰口縫份和下襬折份，以公分或英吋查看紙型尺寸。",
+      },
+    },
+  },
+  {
     slug: "cityhash64-hash-text-or-file",
     category: "crypto",
     icon: "lock",

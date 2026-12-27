@@ -1183,6 +1183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "circle-of-fifths",
   },
   {
+    category: "math",
+    name: "サーキュラースカートの型紙計算ツール",
+    slug: "circle-skirt-calculator",
+  },
+  {
     category: "crypto",
     name: "CityHash64 テキストまたはファイルのハッシュ",
     slug: "cityhash64-hash-text-or-file",

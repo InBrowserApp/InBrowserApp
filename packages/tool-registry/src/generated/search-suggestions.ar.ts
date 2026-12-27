@@ -1183,6 +1183,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "circle-of-fifths",
   },
   {
+    category: "math",
+    name: "حاسبة باترون التنورة الكلوش",
+    slug: "circle-skirt-calculator",
+  },
+  {
     category: "crypto",
     name: "تجزئة النص أو الملف باستخدام CityHash64",
     slug: "cityhash64-hash-text-or-file",
