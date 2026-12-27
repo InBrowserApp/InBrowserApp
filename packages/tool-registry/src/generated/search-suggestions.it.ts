@@ -1588,6 +1588,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "finance",
+    name: "Calcolo del current ratio e del quick ratio",
+    slug: "current-ratio-calculator",
+  },
+  {
     category: "math",
     name: "Calcolatore tessuto per tende",
     slug: "curtain-fabric-calculator",

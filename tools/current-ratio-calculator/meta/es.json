@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de liquidez corriente y prueba ácida",
+  "description": "Calcula la razón corriente y el capital de trabajo neto a partir del balance. Añade efectivo, valores negociables y cuentas por cobrar para comparar la prueba ácida."
+}

@@ -1588,6 +1588,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "finance",
+    name: "Máy tính tỷ số thanh toán hiện hành và thanh toán nhanh",
+    slug: "current-ratio-calculator",
+  },
+  {
     category: "math",
     name: "Công cụ tính vải may rèm",
     slug: "curtain-fabric-calculator",

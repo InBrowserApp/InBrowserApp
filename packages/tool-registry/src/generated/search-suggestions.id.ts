@@ -1588,6 +1588,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "finance",
+    name: "Kalkulator Rasio Lancar dan Rasio Cepat",
+    slug: "current-ratio-calculator",
+  },
+  {
     category: "math",
     name: "Kalkulator Kain Gorden",
     slug: "curtain-fabric-calculator",

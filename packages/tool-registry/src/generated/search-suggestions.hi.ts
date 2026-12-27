@@ -1588,6 +1588,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "finance",
+    name: "चालू अनुपात और त्वरित अनुपात कैलकुलेटर",
+    slug: "current-ratio-calculator",
+  },
+  {
     category: "math",
     name: "परदे के कपड़े का कैलकुलेटर",
     slug: "curtain-fabric-calculator",

@@ -1588,6 +1588,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "finance",
+    name: "حاسبة نسبة التداول ونسبة السيولة السريعة",
+    slug: "current-ratio-calculator",
+  },
+  {
     category: "math",
     name: "حاسبة قماش الستائر",
     slug: "curtain-fabric-calculator",

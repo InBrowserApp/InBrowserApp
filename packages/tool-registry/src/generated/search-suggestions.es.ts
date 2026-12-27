@@ -1588,6 +1588,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "finance",
+    name: "Calculadora de liquidez corriente y prueba ácida",
+    slug: "current-ratio-calculator",
+  },
+  {
     category: "math",
     name: "Calculadora de tela para cortinas",
     slug: "curtain-fabric-calculator",

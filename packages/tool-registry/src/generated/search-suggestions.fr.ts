@@ -1588,6 +1588,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "current-network-time",
   },
   {
+    category: "finance",
+    name: "Calculateur de liquidité générale et réduite",
+    slug: "current-ratio-calculator",
+  },
+  {
     category: "math",
     name: "Calcul du métrage de tissu pour rideaux",
     slug: "curtain-fabric-calculator",
