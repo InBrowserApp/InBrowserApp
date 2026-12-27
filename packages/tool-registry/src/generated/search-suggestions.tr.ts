@@ -6039,6 +6039,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "SQL IN Yan Tümcesi Oluşturucu",
+    slug: "sql-in-clause-generator",
+  },
+  {
+    category: "developer",
     name: "SQLite'tan SQL'e Dönüştürücü",
     slug: "sqlite-to-sql",
   },

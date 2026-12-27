@@ -1,0 +1,4 @@
+{
+  "name": "Generatore di clausole SQL IN",
+  "description": "Crea un elenco SQL IN o NOT IN da una colonna di ID o nomi. Esegui l’escape degli apostrofi, conserva gli zeri iniziali o valida interi per SQLite e PostgreSQL."
+}

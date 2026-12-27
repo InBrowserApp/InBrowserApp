@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ tạo mệnh đề SQL IN",
+  "description": "Dán cột mã hoặc tên để tạo danh sách SQL IN hay NOT IN, xử lý dấu nháy đơn hoặc kiểm tra số nguyên."
+}

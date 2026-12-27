@@ -1,0 +1,22 @@
+{
+  "input": "Eén waarde per regel",
+  "example": "Voorbeeld proberen",
+  "clear": "Wissen",
+  "kind": "Waardetype",
+  "text": "Tekst",
+  "integer": "Gehele getallen",
+  "operator": "Operator",
+  "trim": "Spaties rondom verwijderen",
+  "unique": "Duplicaten verwijderen",
+  "multiline": "Eén SQL-waarde per regel",
+  "result": "SQL-clausule",
+  "count": "Waarden",
+  "hint": "Plak een kolom zonder koptekst. Lege regels worden overgeslagen. Komma’s blijven in waarden.",
+  "dialect": "Voor SQLite en PostgreSQL met standaardtekenreeksliteralen. Plak achter een kolomnaam.",
+  "invalid": "Regel {line} is geen geheel getal. Gebruik cijfers met eventueel een teken of kies tekst.",
+  "nul": "Verwijder de nulbyte op regel {line}.",
+  "limit": "Gebruik maximaal 1.000 regels en 100.000 tekens.",
+  "copy": "SQL kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

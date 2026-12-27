@@ -1,0 +1,22 @@
+{
+  "input": "Un valore per riga",
+  "example": "Prova esempio",
+  "clear": "Cancella",
+  "kind": "Tipo di valore",
+  "text": "Testo",
+  "integer": "Interi",
+  "operator": "Operatore",
+  "trim": "Rimuovi spazi esterni",
+  "unique": "Rimuovi duplicati",
+  "multiline": "Un valore SQL per riga",
+  "result": "Clausola SQL",
+  "count": "Valori",
+  "hint": "Incolla una colonna senza intestazione. Le righe vuote vengono ignorate. Le virgole restano nei valori.",
+  "dialect": "Per SQLite e PostgreSQL con letterali stringa standard. Incolla dopo il nome della colonna.",
+  "invalid": "La riga {line} non è un intero. Usa cifre con segno facoltativo o passa a testo.",
+  "nul": "Rimuovi il byte nullo alla riga {line}.",
+  "limit": "Usa al massimo 1.000 righe e 100.000 caratteri.",
+  "copy": "Copia SQL",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

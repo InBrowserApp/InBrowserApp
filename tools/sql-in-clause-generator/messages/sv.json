@@ -1,0 +1,22 @@
+{
+  "input": "Ett värde per rad",
+  "example": "Prova exempel",
+  "clear": "Rensa",
+  "kind": "Värdetyp",
+  "text": "Text",
+  "integer": "Heltal",
+  "operator": "Operator",
+  "trim": "Ta bort omgivande blanksteg",
+  "unique": "Ta bort dubbletter",
+  "multiline": "Ett SQL-värde per rad",
+  "result": "SQL-villkor",
+  "count": "Värden",
+  "hint": "Klistra in en kolumn utan rubrik. Tomma rader hoppas över. Kommatecken stannar i värdena.",
+  "dialect": "För SQLite och PostgreSQL med vanliga stränglitteraler. Klistra in efter ett kolumnnamn.",
+  "invalid": "Rad {line} är inte ett heltal. Använd siffror med valfritt tecken eller välj text.",
+  "nul": "Ta bort nollbyten på rad {line}.",
+  "limit": "Använd högst 1 000 rader och 100 000 tecken.",
+  "copy": "Kopiera SQL",
+  "copied": "Kopierat",
+  "failed": "Kunde inte kopiera"
+}

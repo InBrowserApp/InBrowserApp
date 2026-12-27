@@ -1,0 +1,22 @@
+{
+  "input": "Ein Wert pro Zeile",
+  "example": "Beispiel ausprobieren",
+  "clear": "Leeren",
+  "kind": "Werttyp",
+  "text": "Text",
+  "integer": "Ganzzahlen",
+  "operator": "Operator",
+  "trim": "Äußere Leerzeichen entfernen",
+  "unique": "Duplikate entfernen",
+  "multiline": "Ein SQL-Wert pro Zeile",
+  "result": "SQL-Klausel",
+  "count": "Werte",
+  "hint": "Füge eine Spalte ohne Überschrift ein. Leerzeilen werden übersprungen. Kommas bleiben Teil der Werte.",
+  "dialect": "Für SQLite und PostgreSQL mit Standardzeichenfolgen. Hinter einem Spaltennamen einfügen.",
+  "invalid": "Zeile {line} ist keine Ganzzahl. Verwende Ziffern mit optionalem Vorzeichen oder wechsle zu Text.",
+  "nul": "Entferne das Nullbyte in Zeile {line}.",
+  "limit": "Verwende höchstens 1.000 Zeilen und 100.000 Zeichen.",
+  "copy": "SQL kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

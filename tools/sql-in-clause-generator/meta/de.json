@@ -1,0 +1,4 @@
+{
+  "name": "SQL-IN-Klausel erstellen",
+  "description": "Erstelle aus einer Spalte mit IDs oder Namen eine SQL-Liste mit IN oder NOT IN. Apostrophe werden maskiert, führende Nullen erhalten oder Ganzzahlen für SQLite und PostgreSQL geprüft."
+}

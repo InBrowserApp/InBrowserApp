@@ -6039,6 +6039,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "Генератор предложения SQL IN",
+    slug: "sql-in-clause-generator",
+  },
+  {
+    category: "developer",
     name: "Экспорт SQLite в SQL-дамп",
     slug: "sqlite-to-sql",
   },

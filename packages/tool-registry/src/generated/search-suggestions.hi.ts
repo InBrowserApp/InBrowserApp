@@ -6039,6 +6039,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "SQL IN क्लॉज़ जनरेटर",
+    slug: "sql-in-clause-generator",
+  },
+  {
+    category: "developer",
     name: "SQLite को SQL डंप में बदलें",
     slug: "sqlite-to-sql",
   },

@@ -6039,6 +6039,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "Gerador de cláusula SQL IN",
+    slug: "sql-in-clause-generator",
+  },
+  {
+    category: "developer",
     name: "Conversor de SQLite para SQL",
     slug: "sqlite-to-sql",
   },

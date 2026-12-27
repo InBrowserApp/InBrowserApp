@@ -1,0 +1,4 @@
+{
+  "name": "SQL IN-klausulgenerator",
+  "description": "Lag en SQL IN- eller NOT IN-liste fra en kolonne med ID-er eller navn. Escape apostrofer, behold innledende nuller eller valider heltall for SQLite og PostgreSQL."
+}

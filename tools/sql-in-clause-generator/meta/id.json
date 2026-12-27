@@ -1,0 +1,4 @@
+{
+  "name": "Pembuat Klausa SQL IN",
+  "description": "Tempel kolom ID atau nama untuk membuat daftar SQL IN atau NOT IN dengan tanda petik yang di-escape atau validasi bilangan bulat."
+}

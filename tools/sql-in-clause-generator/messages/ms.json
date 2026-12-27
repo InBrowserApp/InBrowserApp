@@ -1,0 +1,22 @@
+{
+  "input": "Satu nilai setiap baris",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "kind": "Jenis nilai",
+  "text": "Teks",
+  "integer": "Integer",
+  "operator": "Operator",
+  "trim": "Buang ruang di sekeliling",
+  "unique": "Buang pendua",
+  "multiline": "Satu nilai SQL setiap baris",
+  "result": "Klausa SQL",
+  "count": "Nilai",
+  "hint": "Tampal lajur tanpa pengepala. Baris kosong dilangkau dan koma kekal dalam nilai.",
+  "dialect": "Untuk SQLite dan PostgreSQL dengan literal rentetan standard. Tampal selepas nama lajur.",
+  "invalid": "Baris {line} bukan integer. Gunakan digit dengan tanda pilihan atau pilih teks.",
+  "nul": "Buang bait sifar pada baris {line}.",
+  "limit": "Sehingga 1,000 baris dan 100,000 aksara.",
+  "copy": "Salin SQL",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

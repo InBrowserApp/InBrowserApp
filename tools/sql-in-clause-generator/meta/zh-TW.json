@@ -1,0 +1,4 @@
+{
+  "name": "SQL IN 子句產生器",
+  "description": "貼上一欄 ID 或名稱，產生 SQL IN 或 NOT IN 清單。支援跳脫單引號、保留前導零或驗證 SQLite 和 PostgreSQL 的整數。"
+}

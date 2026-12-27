@@ -1,0 +1,4 @@
+{
+  "name": "SQL IN Yan Tümcesi Oluşturucu",
+  "description": "SQL IN veya NOT IN listesi oluşturmak için kimlik ya da ad sütununu yapıştırın. SQLite ve PostgreSQL için kesme işaretlerini kaçırın, baştaki sıfırları koruyun veya tam sayıları doğrulayın."
+}

@@ -1,0 +1,22 @@
+{
+  "input": "Her satıra bir değer",
+  "example": "Örneği dene",
+  "clear": "Temizle",
+  "kind": "Değer türü",
+  "text": "Metin",
+  "integer": "Tam sayılar",
+  "operator": "İşleç",
+  "trim": "Baştaki ve sondaki boşlukları kırp",
+  "unique": "Yinelenenleri kaldır",
+  "multiline": "Her satıra bir SQL değeri",
+  "result": "SQL yan tümcesi",
+  "count": "Değerler",
+  "hint": "Başlığı olmayan bir sütun yapıştırın. Boş satırlar atlanır, virgüller değerlerde kalır.",
+  "dialect": "Standart dize sabitleri kullanan SQLite ve PostgreSQL içindir. Sütun adından sonra yapıştırın.",
+  "invalid": "{line}. satır tam sayı değil. İsteğe bağlı işaretle rakam kullanın veya metne geçin.",
+  "nul": "{line}. satırdaki sıfır baytını kaldırın.",
+  "limit": "En fazla 1.000 satır ve 100.000 karakter kullanın.",
+  "copy": "SQL kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

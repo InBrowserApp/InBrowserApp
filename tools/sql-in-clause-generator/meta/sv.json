@@ -1,0 +1,4 @@
+{
+  "name": "Generator för SQL IN-villkor",
+  "description": "Skapa en SQL IN- eller NOT IN-lista från en kolumn med ID:n eller namn. Hantera apostrofer, behåll inledande nollor eller validera heltal för SQLite och PostgreSQL."
+}

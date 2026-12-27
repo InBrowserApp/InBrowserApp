@@ -1,0 +1,4 @@
+{
+  "name": "SQL IN Clause Generator",
+  "description": "Paste a column of IDs or names to build a SQL IN or NOT IN list. Escape apostrophes, preserve leading zeros or validate integers for SQLite and PostgreSQL."
+}

@@ -1,0 +1,22 @@
+{
+  "input": "Satu nilai per baris",
+  "example": "Coba contoh",
+  "clear": "Hapus",
+  "kind": "Jenis nilai",
+  "text": "Teks",
+  "integer": "Bilangan bulat",
+  "operator": "Operator",
+  "trim": "Pangkas spasi di sekeliling",
+  "unique": "Hapus duplikat",
+  "multiline": "Satu nilai SQL per baris",
+  "result": "Klausa SQL",
+  "count": "Nilai",
+  "hint": "Tempel kolom tanpa judul. Baris kosong dilewati dan koma tetap di dalam nilai.",
+  "dialect": "Untuk SQLite dan PostgreSQL dengan literal string standar. Tempel setelah nama kolom.",
+  "invalid": "Baris {line} bukan bilangan bulat. Gunakan digit dengan tanda opsional atau pilih teks.",
+  "nul": "Hapus byte nol pada baris {line}.",
+  "limit": "Maksimal 1.000 baris dan 100.000 karakter.",
+  "copy": "Salin SQL",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

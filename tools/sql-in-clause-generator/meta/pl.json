@@ -1,0 +1,4 @@
+{
+  "name": "Generator klauzuli SQL IN",
+  "description": "Wklej kolumnę identyfikatorów lub nazw, aby utworzyć listę SQL IN albo NOT IN. Escapuj apostrofy, zachowaj zera wiodące lub sprawdź liczby całkowite dla SQLite i PostgreSQL."
+}

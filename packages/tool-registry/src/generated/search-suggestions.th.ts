@@ -6039,6 +6039,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "developer",
+    name: "เครื่องสร้างเงื่อนไข SQL IN",
+    slug: "sql-in-clause-generator",
+  },
+  {
+    category: "developer",
     name: "แปลง SQLite เป็นไฟล์ดัมป์ SQL",
     slug: "sqlite-to-sql",
   },

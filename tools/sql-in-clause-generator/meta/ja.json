@@ -1,0 +1,4 @@
+{
+  "name": "SQL IN句生成ツール",
+  "description": "IDや名前の列を貼り付けてSQLのINまたはNOT INリストを作成します。アポストロフィのエスケープ、先頭のゼロの保持、SQLiteとPostgreSQL向けの整数検証に対応します。"
+}
