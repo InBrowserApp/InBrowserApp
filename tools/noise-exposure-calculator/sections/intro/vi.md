@@ -2,7 +2,7 @@
 
 Bốn giờ ở **85 dBA** chiếm **50%** liều hằng ngày được khuyến nghị. Một giờ ở **91 dBA** thêm **50%**. Tổng năm giờ đạt **100%**, tương đương **85 dBA trong tám giờ** theo quy tắc 3 dB của NIOSH.
 
-Nhập mức âm thanh trọng số A đại diện và thời gian cho từng công việc liên tiếp. Với 90 phút, nhập 1 giờ 30 phút. Để trống ô thời gian không dùng. Thêm tối đa 20 khoảng, tổng không quá 24 giờ. Nếu các máy chạy cùng lúc, dùng mức tổng hợp tại vị trí người lao động trong khoảng đó. [Máy tính decibel](../decibel-calculator/) có thể cộng các nguồn độc lập phát đồng thời.
+Nhập mức âm thanh trọng số A đại diện và thời gian cho từng công việc liên tiếp. Với 90 phút, nhập 1 giờ 30 phút. Để trống ô thời gian không dùng. Thêm các khoảng, tổng không quá 24 giờ. Nếu các máy chạy cùng lúc, dùng mức tổng hợp tại vị trí người lao động trong khoảng đó. [Máy tính decibel](../decibel-calculator/) có thể cộng các nguồn độc lập phát đồng thời.
 
 ## Cách tính liều tiếng ồn hằng ngày
 

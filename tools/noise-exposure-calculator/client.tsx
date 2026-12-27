@@ -43,6 +43,7 @@ export default function NoiseExposureCalculator({
     )
   }
   function update(i: number, field: keyof Period, value: string) {
+    setEditing(periods[i]!.key)
     setPeriods(
       periods.map((p, j) =>
         i === j ? { ...p, [field]: value.replace(/\p{Bidi_Control}/gu, "") } : p
@@ -111,7 +112,10 @@ export default function NoiseExposureCalculator({
           const label = m.period.replace("{n}", n(i + 1))
           const incomplete =
             row?.error === "levelError"
-              ? /^\p{Nd}{0,2}$/u.test(p.level.trim())
+              ? !p.level.trim() ||
+                (!p.hours &&
+                  !p.minutes &&
+                  /^\p{Nd}{1,2}$/u.test(p.level.trim()))
               : !p.hours.trim() && !p.minutes.trim()
           const error = editing === p.key && incomplete ? undefined : row?.error
           const errorId = id + i + "error"
@@ -120,9 +124,11 @@ export default function NoiseExposureCalculator({
               key={p.key}
               className="grid min-w-0 gap-2 border-t pt-3"
               aria-label={label}
-              onFocus={() => setEditing(p.key)}
               onBlur={(e) => {
-                if (!e.currentTarget.contains(e.relatedTarget))
+                if (
+                  row?.error === "levelError" ||
+                  !e.currentTarget.contains(e.relatedTarget)
+                )
                   setEditing(undefined)
               }}
             >
@@ -173,13 +179,15 @@ export default function NoiseExposureCalculator({
                   )
                 })}
               </div>
-              {error && (
+              {row?.error && (
                 <p
                   id={errorId}
-                  role="alert"
-                  className="text-sm text-destructive"
+                  role={error ? "alert" : undefined}
+                  className={
+                    error ? "text-sm text-destructive" : "invisible text-sm"
+                  }
                 >
-                  {m[error]}
+                  {m[row.error]}
                 </p>
               )}
             </fieldset>
@@ -193,7 +201,6 @@ export default function NoiseExposureCalculator({
         <Button
           className={button}
           variant="outline"
-          disabled={periods.length >= 20}
           onClick={() => {
             setPeriods([...periods, { ...blank, key: next.current++ }])
             focus(periods.length)

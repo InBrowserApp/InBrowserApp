@@ -2,7 +2,7 @@
 
 Vier Stunden bei **85 dBA** tragen **50 %** zur empfohlenen Tagesdosis bei. Eine Stunde bei **91 dBA** ergibt weitere **50 %**. Zusammen erreichen diese fünf Stunden **100 %**, entsprechend **85 dBA über acht Stunden** nach der 3-dB-Regel des NIOSH.
 
-Geben Sie für jede aufeinanderfolgende Tätigkeit den repräsentativen A-bewerteten Schallpegel und die Dauer ein. Geben Sie für 90 Minuten 1 Stunde und 30 Minuten ein. Lassen Sie ein nicht benötigtes Zeitfeld leer. Sie können bis zu 20 Zeiträume mit insgesamt höchstens 24 Stunden hinzufügen. Wenn Maschinen gleichzeitig laufen, verwenden Sie für diesen Zeitraum den Gesamtpegel am Arbeitsplatz der Person. Der [Dezibelrechner](../decibel-calculator/) kann unabhängige gleichzeitige Quellen zusammenrechnen.
+Geben Sie für jede aufeinanderfolgende Tätigkeit den repräsentativen A-bewerteten Schallpegel und die Dauer ein. Geben Sie für 90 Minuten 1 Stunde und 30 Minuten ein. Lassen Sie ein nicht benötigtes Zeitfeld leer. Sie können Zeiträume mit insgesamt höchstens 24 Stunden hinzufügen. Wenn Maschinen gleichzeitig laufen, verwenden Sie für diesen Zeitraum den Gesamtpegel am Arbeitsplatz der Person. Der [Dezibelrechner](../decibel-calculator/) kann unabhängige gleichzeitige Quellen zusammenrechnen.
 
 ## Wie wird die tägliche Lärmdosis berechnet?
 

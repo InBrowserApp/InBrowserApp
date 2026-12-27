@@ -2,7 +2,7 @@
 
 Fire timer ved **85 dBA** bidrar med **50 %** av anbefalt daglig dose. Én time ved **91 dBA** legger til ytterligere **50 %**. Til sammen når disse fem timene **100 %**, tilsvarende **85 dBA over åtte timer** etter NIOSHs 3 dB-regel.
 
-Angi representativt A-veid lydnivå og tid for hver påfølgende oppgave. For 90 minutter angir du 1 time og 30 minutter. La et ubrukt tidsfelt stå tomt. Legg til opptil 20 perioder som til sammen varer høyst 24 timer. Hvis maskiner går samtidig, bruker du det samlede nivået ved arbeidstakerens posisjon i perioden. [Desibelkalkulatoren](../decibel-calculator/) kan kombinere uavhengige samtidige kilder.
+Angi representativt A-veid lydnivå og tid for hver påfølgende oppgave. For 90 minutter angir du 1 time og 30 minutter. La et ubrukt tidsfelt stå tomt. Legg til perioder som til sammen varer høyst 24 timer. Hvis maskiner går samtidig, bruker du det samlede nivået ved arbeidstakerens posisjon i perioden. [Desibelkalkulatoren](../decibel-calculator/) kan kombinere uavhengige samtidige kilder.
 
 ## Slik beregnes daglig støydose
 

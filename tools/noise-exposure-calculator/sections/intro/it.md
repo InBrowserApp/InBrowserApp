@@ -2,7 +2,7 @@
 
 Quattro ore a **85 dBA** contribuiscono per il **50%** alla dose giornaliera raccomandata. Un’ora a **91 dBA** aggiunge un altro **50%**. Insieme, queste cinque ore raggiungono il **100%**, equivalente a **85 dBA per otto ore** secondo la regola dei 3 dB del NIOSH.
 
-Inserisci il livello sonoro rappresentativo ponderato A e la durata di ogni attività successiva. Per 90 minuti, inserisci 1 ora e 30 minuti. Lascia vuoto il campo del tempo non utilizzato. Aggiungi fino a 20 periodi per un totale massimo di 24 ore. Se più macchine funzionano contemporaneamente, usa il livello combinato alla posizione del lavoratore per quel periodo. Il [calcolatore di decibel](../decibel-calculator/) può combinare sorgenti indipendenti simultanee.
+Inserisci il livello sonoro rappresentativo ponderato A e la durata di ogni attività successiva. Per 90 minuti, inserisci 1 ora e 30 minuti. Lascia vuoto il campo del tempo non utilizzato. Aggiungi periodi per un totale massimo di 24 ore. Se più macchine funzionano contemporaneamente, usa il livello combinato alla posizione del lavoratore per quel periodo. Il [calcolatore di decibel](../decibel-calculator/) può combinare sorgenti indipendenti simultanee.
 
 ## Come si calcola la dose giornaliera di rumore
 

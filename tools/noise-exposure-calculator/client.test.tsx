@@ -46,6 +46,7 @@ it("reports errors and distinguishes doses very close to 100%", () => {
   fireEvent.blur(level)
   expect(screen.getByRole("alert").textContent).toBe(m.levelError)
   change(m.level, "85")
+  fireEvent.blur(level)
   expect(screen.getByRole("alert").textContent).toBe(m.timeError)
   change(m.hours, "24")
   change(m.minutes, "1")
@@ -71,4 +72,18 @@ it("keeps the first period when tabbing through a new one", () => {
   expect(screen.queryByRole("alert")).toBeNull()
   fireEvent.change(hours!, { target: { value: "1" } })
   expect(screen.getByText("100%")).toBeTruthy()
+})
+
+it("keeps the error associated with an invalid level after moving to hours and back", () => {
+  render(<Calculator lang="en" messages={m} />)
+  const level = screen.getByRole("textbox", { name: m.level })
+  const hours = screen.getByRole("textbox", { name: m.hours })
+  change(m.level, "79")
+  fireEvent.blur(level, { relatedTarget: hours })
+  expect(screen.getByRole("alert").textContent).toBe(m.levelError)
+  change(m.hours, "8")
+  fireEvent.focus(level)
+  expect(level.getAttribute("aria-describedby")).toBe(
+    screen.getByRole("alert").id
+  )
 })

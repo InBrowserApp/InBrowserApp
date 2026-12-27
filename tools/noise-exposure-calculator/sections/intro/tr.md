@@ -2,7 +2,7 @@
 
 **85 dBA** düzeyinde dört saat, önerilen günlük dozun **%50**'sini oluşturur. **91 dBA** düzeyinde bir saat, **%50** daha ekler. Bu beş saat toplamda **%100** eder; NIOSH 3 dB kuralına göre **sekiz saat boyunca 85 dBA** ile eşdeğerdir.
 
-Art arda yapılan her iş için temsilî A ağırlıklı ses düzeyini ve süreyi girin. 90 dakika için 1 saat ve 30 dakika girin. Kullanılmayan süre alanını boş bırakın. Toplamı en fazla 24 saat olan 20'ye kadar dönem ekleyin. Makineler birlikte çalışıyorsa o dönem için çalışanın bulunduğu yerdeki birleşik düzeyi kullanın. [Desibel hesaplayıcı](../decibel-calculator/) eş zamanlı bağımsız kaynakları birleştirebilir.
+Art arda yapılan her iş için temsilî A ağırlıklı ses düzeyini ve süreyi girin. 90 dakika için 1 saat ve 30 dakika girin. Kullanılmayan süre alanını boş bırakın. Toplamı en fazla 24 saat olan dönemler ekleyin. Makineler birlikte çalışıyorsa o dönem için çalışanın bulunduğu yerdeki birleşik düzeyi kullanın. [Desibel hesaplayıcı](../decibel-calculator/) eş zamanlı bağımsız kaynakları birleştirebilir.
 
 ## Günlük gürültü dozu nasıl hesaplanır?
 

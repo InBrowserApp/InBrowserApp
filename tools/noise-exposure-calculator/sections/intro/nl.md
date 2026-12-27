@@ -2,7 +2,7 @@
 
 Vier uur bij **85 dBA** draagt **50%** bij aan de aanbevolen dagelijkse dosis. Eén uur bij **91 dBA** voegt nog eens **50%** toe. Samen bereiken die vijf uur **100%**, gelijk aan **85 dBA gedurende acht uur** volgens de 3 dB-regel van NIOSH.
 
-Voer voor elke opeenvolgende taak het representatieve A-gewogen geluidsniveau en de duur in. Voer voor 90 minuten 1 uur en 30 minuten in. Laat een ongebruikt tijdveld leeg. Voeg maximaal 20 perioden toe met een totale duur van maximaal 24 uur. Gebruik bij machines die tegelijk draaien het gecombineerde niveau op de plaats van de werknemer voor die periode. De [decibelcalculator](../decibel-calculator/) kan onafhankelijke gelijktijdige bronnen combineren.
+Voer voor elke opeenvolgende taak het representatieve A-gewogen geluidsniveau en de duur in. Voer voor 90 minuten 1 uur en 30 minuten in. Laat een ongebruikt tijdveld leeg. Voeg perioden toe met een totale duur van maximaal 24 uur. Gebruik bij machines die tegelijk draaien het gecombineerde niveau op de plaats van de werknemer voor die periode. De [decibelcalculator](../decibel-calculator/) kan onafhankelijke gelijktijdige bronnen combineren.
 
 ## Hoe wordt de dagelijkse geluidsdosis berekend?
 

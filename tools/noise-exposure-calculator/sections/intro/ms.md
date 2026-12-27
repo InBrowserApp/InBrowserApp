@@ -2,7 +2,7 @@
 
 Empat jam pada **85 dBA** menyumbang **50%** daripada dos harian yang disyorkan. Satu jam pada **91 dBA** menambah **50%** lagi. Lima jam itu berjumlah **100%**, bersamaan **85 dBA selama lapan jam** menurut peraturan 3 dB NIOSH.
 
-Masukkan aras bunyi berpemberat A yang mewakili setiap tugas berturutan dan tempohnya. Untuk 90 minit, masukkan 1 jam dan 30 minit. Biarkan medan masa yang tidak digunakan kosong. Tambah sehingga 20 tempoh dengan jumlah maksimum 24 jam. Jika mesin beroperasi serentak, gunakan aras gabungan pada kedudukan pekerja bagi tempoh itu. [Kalkulator desibel](../decibel-calculator/) boleh menggabungkan sumber bebas yang berbunyi serentak.
+Masukkan aras bunyi berpemberat A yang mewakili setiap tugas berturutan dan tempohnya. Untuk 90 minit, masukkan 1 jam dan 30 minit. Biarkan medan masa yang tidak digunakan kosong. Tambah tempoh dengan jumlah maksimum 24 jam. Jika mesin beroperasi serentak, gunakan aras gabungan pada kedudukan pekerja bagi tempoh itu. [Kalkulator desibel](../decibel-calculator/) boleh menggabungkan sumber bebas yang berbunyi serentak.
 
 ## Cara dos bunyi bising harian dikira
 

@@ -2,7 +2,7 @@
 
 Cuatro horas a **85 dBA** aportan el **50 %** de la dosis diaria recomendada. Una hora a **91 dBA** añade otro **50 %**. En conjunto, esas cinco horas alcanzan el **100 %**, equivalente a **85 dBA durante ocho horas** según la regla de 3 dB de NIOSH.
 
-Introduce el nivel sonoro representativo con ponderación A y el tiempo de cada tarea sucesiva. Para 90 minutos, introduce 1 hora y 30 minutos. Deja vacío el campo de tiempo que no utilices. Añade hasta 20 periodos que sumen como máximo 24 horas. Si varias máquinas funcionan a la vez, utiliza el nivel combinado en la posición de la persona trabajadora durante ese periodo. La [calculadora de decibelios](../decibel-calculator/) permite combinar fuentes independientes simultáneas.
+Introduce el nivel sonoro representativo con ponderación A y el tiempo de cada tarea sucesiva. Para 90 minutos, introduce 1 hora y 30 minutos. Deja vacío el campo de tiempo que no utilices. Añade periodos que sumen como máximo 24 horas. Si varias máquinas funcionan a la vez, utiliza el nivel combinado en la posición de la persona trabajadora durante ese periodo. La [calculadora de decibelios](../decibel-calculator/) permite combinar fuentes independientes simultáneas.
 
 ## Cómo se calcula la dosis diaria de ruido
 

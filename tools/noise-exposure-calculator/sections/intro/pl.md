@@ -2,7 +2,7 @@
 
 Cztery godziny przy **85 dBA** stanowią **50%** zalecanej dawki dziennej. Godzina przy **91 dBA** dodaje kolejne **50%**. Łącznie pięć godzin daje **100%**, co odpowiada **85 dBA przez osiem godzin** według zasady 3 dB NIOSH.
 
-Wprowadź reprezentatywny poziom dźwięku skorygowany charakterystyką A i czas dla każdego kolejnego zadania. Dla 90 minut wpisz 1 godzinę i 30 minut. Nieużywane pole czasu pozostaw puste. Dodaj maksymalnie 20 okresów o łącznym czasie do 24 godzin. Jeśli maszyny pracują jednocześnie, użyj ich łącznego poziomu na stanowisku pracownika w danym okresie. [Kalkulator decybeli](../decibel-calculator/) pozwala sumować niezależne, jednoczesne źródła.
+Wprowadź reprezentatywny poziom dźwięku skorygowany charakterystyką A i czas dla każdego kolejnego zadania. Dla 90 minut wpisz 1 godzinę i 30 minut. Nieużywane pole czasu pozostaw puste. Dodaj okresy o łącznym czasie do 24 godzin. Jeśli maszyny pracują jednocześnie, użyj ich łącznego poziomu na stanowisku pracownika w danym okresie. [Kalkulator decybeli](../decibel-calculator/) pozwala sumować niezależne, jednoczesne źródła.
 
 ## Jak obliczana jest dzienna dawka hałasu?
 

@@ -2,7 +2,7 @@
 
 Four hours at **85 dBA** contribute **50%** of the recommended daily dose. One hour at **91 dBA** adds another **50%**. Together those five hours reach **100%**, equivalent to **85 dBA over eight hours** under the NIOSH 3 dB rule.
 
-Enter the representative A-weighted sound level and time for each successive task. For 90 minutes, enter 1 hour and 30 minutes. Leave an unused time field blank. Add up to 20 periods totaling at most 24 hours. If machines run together, use the combined level at the worker’s position for that period. The [decibel calculator](../decibel-calculator/) can combine independent simultaneous sources.
+Enter the representative A-weighted sound level and time for each successive task. For 90 minutes, enter 1 hour and 30 minutes. Leave an unused time field blank. Add periods totaling at most 24 hours. If machines run together, use the combined level at the worker’s position for that period. The [decibel calculator](../decibel-calculator/) can combine independent simultaneous sources.
 
 ## How the daily noise dose is calculated
 

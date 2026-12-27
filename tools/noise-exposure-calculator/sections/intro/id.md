@@ -2,7 +2,7 @@
 
 Empat jam pada **85 dBA** menyumbang **50%** dari dosis harian yang direkomendasikan. Satu jam pada **91 dBA** menambah **50%** lagi. Kelima jam tersebut mencapai **100%**, setara dengan **85 dBA selama delapan jam** menurut aturan 3 dB NIOSH.
 
-Masukkan tingkat suara berbobot A yang mewakili setiap pekerjaan berturut-turut beserta waktunya. Untuk 90 menit, masukkan 1 jam dan 30 menit. Biarkan kolom waktu yang tidak digunakan kosong. Tambahkan hingga 20 periode dengan total maksimal 24 jam. Jika mesin beroperasi bersamaan, gunakan tingkat gabungan di posisi pekerja selama periode tersebut. [Kalkulator desibel](../decibel-calculator/) dapat menggabungkan sumber independen yang berbunyi bersamaan.
+Masukkan tingkat suara berbobot A yang mewakili setiap pekerjaan berturut-turut beserta waktunya. Untuk 90 menit, masukkan 1 jam dan 30 menit. Biarkan kolom waktu yang tidak digunakan kosong. Tambahkan periode dengan total maksimal 24 jam. Jika mesin beroperasi bersamaan, gunakan tingkat gabungan di posisi pekerja selama periode tersebut. [Kalkulator desibel](../decibel-calculator/) dapat menggabungkan sumber independen yang berbunyi bersamaan.
 
 ## Cara menghitung dosis kebisingan harian
 
