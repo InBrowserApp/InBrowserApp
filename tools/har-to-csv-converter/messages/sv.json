@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Välj HAR-fil",
+  "changeFile": "Byt fil",
+  "dropHint": "Släpp en nätverksinspelning här",
+  "privacy": "Inspelningen stannar i den här webbläsaren.",
+  "example": "Prova ett exempel",
+  "clear": "Rensa",
+  "download": "Ladda ner CSV",
+  "busy": "Läser begäranden…",
+  "error": "Filen kan inte läsas. Välj en HAR-export i UTF-8.",
+  "large": "Filen överstiger 20 MiB eller 20000 begäranden. Exportera en kortare inspelning.",
+  "invalid": "Ogiltiga HAR-data. Exportera inspelningen igen från nätverkspanelen.",
+  "empty": "Inga begäranden hittades. Spela in en sidladdning och exportera den igen.",
+  "total": "Begäranden",
+  "columns": "Kolumner",
+  "preview": "Valda fält för upp till 10 begäranden visas. CSV-filen innehåller alla begäranden.",
+  "notice": "Frågesträngar, headers och innehåll utelämnas. Kontrollera värdar och sökvägar efter känsliga uppgifter innan du delar.",
+  "method": "Metod",
+  "address": "Värd och sökväg",
+  "status": "Status",
+  "duration": "Varaktighet (ms)"
+}

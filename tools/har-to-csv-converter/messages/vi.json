@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Chọn tệp HAR",
+  "changeFile": "Đổi tệp",
+  "dropHint": "Thả bản ghi mạng vào đây",
+  "privacy": "Bản ghi của bạn được giữ trong trình duyệt này.",
+  "example": "Thử ví dụ",
+  "clear": "Xóa",
+  "download": "Tải CSV",
+  "busy": "Đang đọc yêu cầu…",
+  "error": "Không thể đọc tệp. Hãy chọn tệp HAR xuất theo mã hóa UTF-8.",
+  "large": "Tệp vượt quá 20 MiB hoặc 20000 yêu cầu. Hãy xuất bản ghi ngắn hơn.",
+  "invalid": "Dữ liệu HAR không hợp lệ. Hãy xuất lại bản ghi từ bảng Mạng.",
+  "empty": "Không tìm thấy yêu cầu. Hãy ghi lại lượt tải trang và xuất lại.",
+  "total": "Yêu cầu",
+  "columns": "Cột",
+  "preview": "Hiển thị các trường đã chọn của tối đa 10 yêu cầu. CSV chứa mọi yêu cầu.",
+  "notice": "Truy vấn, tiêu đề và nội dung được lược bỏ. Hãy kiểm tra dữ liệu nhạy cảm trong máy chủ và đường dẫn trước khi chia sẻ.",
+  "method": "Phương thức",
+  "address": "Máy chủ và đường dẫn",
+  "status": "Trạng thái",
+  "duration": "Thời lượng (ms)"
+}

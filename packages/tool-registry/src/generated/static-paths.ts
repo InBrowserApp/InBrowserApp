@@ -51154,6 +51154,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "har-to-csv-converter",
+    language: "ar",
+  },
+  {
+    slug: "har-to-csv-converter",
+    language: "de",
+  },
+  {
+    slug: "har-to-csv-converter",
+    language: "en",
+  },
+  {
+    slug: "har-to-csv-converter",
+    language: "es",
+  },
+  {
+    slug: "har-to-csv-converter",
+    language: "fr",
+  },
+  {
+    slug: "har-to-csv-converter",
+    language: "he",
+  },
+  {
+    slug: "har-to-csv-converter",
+    language: "hi",
+  },
+  {
+    slug: "har-to-csv-converter",
+    language: "id",
+  },
+  {
+    slug: "har-to-csv-converter",
+    language: "it",
+  },
+  {
+    slug: "har-to-csv-converter",
+    language: "ja",
+  },
+  {
+    slug: "har-to-csv-converter",
+    language: "ko",
+  },
+  {
+    slug: "har-to-csv-converter",
+    language: "ms",
+  },
+  {
+    slug: "har-to-csv-converter",
+    language: "nl",
+  },
+  {
+    slug: "har-to-csv-converter",
+    language: "no",
+  },
+  {
+    slug: "har-to-csv-converter",
+    language: "pl",
+  },
+  {
+    slug: "har-to-csv-converter",
+    language: "pt",
+  },
+  {
+    slug: "har-to-csv-converter",
+    language: "ru",
+  },
+  {
+    slug: "har-to-csv-converter",
+    language: "sv",
+  },
+  {
+    slug: "har-to-csv-converter",
+    language: "th",
+  },
+  {
+    slug: "har-to-csv-converter",
+    language: "tr",
+  },
+  {
+    slug: "har-to-csv-converter",
+    language: "vi",
+  },
+  {
+    slug: "har-to-csv-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "har-to-csv-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "hba1c-converter",
     language: "ar",
   },

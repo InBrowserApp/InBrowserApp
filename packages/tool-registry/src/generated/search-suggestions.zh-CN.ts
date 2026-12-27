@@ -2783,6 +2783,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "har-sanitizer",
   },
   {
+    category: "network",
+    name: "HAR 转 CSV 转换器",
+    slug: "har-to-csv-converter",
+  },
+  {
     category: "science",
     name: "糖化血红蛋白（HbA1c）换算器",
     slug: "hba1c-converter",

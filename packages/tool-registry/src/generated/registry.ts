@@ -74874,6 +74874,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["har-analyzer"],
   },
   {
+    slug: "har-to-csv-converter",
+    category: "network",
+    secondaryCategories: ["spreadsheet"],
+    icon: "table-2",
+    tags: [
+      "HAR to CSV",
+      "HAR to Excel",
+      "HTTP Archive",
+      "Chrome DevTools",
+      "network timings",
+      "request log",
+      "page performance",
+      "waterfall",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل HAR إلى CSV",
+        description:
+          "حوّل ملف HAR إلى CSV لفتحه في Excel أو Google Sheets. صدّر صفًا لكل طلب يتضمن المضيف والمسار والحالة ومراحل التوقيت وأحجام البيانات في متصفحك.",
+      },
+      de: {
+        name: "HAR-zu-CSV-Konverter",
+        description:
+          "Eine HAR-Datei für Excel oder Google Sheets in CSV umwandeln. Pro Anfrage eine Zeile mit Host, Pfad, Status, Zeitphasen und Bytezahlen im Browser exportieren.",
+      },
+      en: {
+        name: "HAR to CSV Converter",
+        description:
+          "Convert a HAR file to CSV for Excel or Google Sheets. Export one row per request with host, path, status, timing phases and byte counts in your browser.",
+      },
+      es: {
+        name: "Convertidor de HAR a CSV",
+        description:
+          "Convierte un archivo HAR a CSV para Excel o Google Sheets. Exporta en el navegador una fila por solicitud con host, ruta, estado, fases de tiempo y cantidades de bytes.",
+      },
+      fr: {
+        name: "Convertisseur HAR en CSV",
+        description:
+          "Convertissez un fichier HAR en CSV pour Excel ou Google Sheets. Exportez dans le navigateur une ligne par requête avec hôte, chemin, état, phases de durée et nombres d’octets.",
+      },
+      he: {
+        name: "ממיר HAR ל-CSV",
+        description:
+          "המרת קובץ HAR ל-CSV עבור Excel או Google Sheets. ייצוא שורה לכל בקשה עם מארח, נתיב, סטטוס, שלבי תזמון וגדלים בדפדפן.",
+      },
+      hi: {
+        name: "HAR से CSV कन्वर्टर",
+        description:
+          "HAR फ़ाइल को Excel या Google Sheets के लिए CSV में बदलें। ब्राउज़र में हर अनुरोध के लिए होस्ट, पथ, स्थिति, चरणों का समय और बाइट संख्या वाली एक पंक्ति निर्यात करें।",
+      },
+      id: {
+        name: "Konverter HAR ke CSV",
+        description:
+          "Ubah file HAR menjadi CSV untuk Excel atau Google Sheets. Ekspor satu baris per permintaan dengan host, jalur, status, waktu tiap fase, dan jumlah byte di browser.",
+      },
+      it: {
+        name: "Convertitore da HAR a CSV",
+        description:
+          "Converti un file HAR in CSV per Excel o Google Sheets. Esporta nel browser una riga per richiesta con host, percorso, stato, fasi temporali e quantità di byte.",
+      },
+      ja: {
+        name: "HARからCSVへの変換",
+        description:
+          "HARファイルをExcelやGoogleスプレッドシート用のCSVに変換します。ホスト、パス、ステータス、各段階の時間、バイト数をリクエストごとに1行でブラウザーから出力します。",
+      },
+      ko: {
+        name: "HAR CSV 변환기",
+        description:
+          "HAR 파일을 Excel 또는 Google 스프레드시트용 CSV로 변환합니다. 브라우저에서 요청마다 호스트, 경로, 상태, 단계별 시간과 바이트 수를 한 행으로 내보냅니다.",
+      },
+      ms: {
+        name: "Penukar HAR kepada CSV",
+        description:
+          "Tukar fail HAR kepada CSV untuk Excel atau Google Sheets. Eksport satu baris bagi setiap permintaan dengan hos, laluan, status, masa setiap fasa dan bilangan bait dalam pelayar.",
+      },
+      nl: {
+        name: "HAR naar CSV-converter",
+        description:
+          "Converteer een HAR-bestand naar CSV voor Excel of Google Sheets. Exporteer in je browser één rij per verzoek met host, pad, status, tijdfasen en aantallen bytes.",
+      },
+      no: {
+        name: "HAR til CSV-konverterer",
+        description:
+          "Konverter en HAR-fil til CSV for Excel eller Google Sheets. Eksporter én rad per forespørsel med vert, bane, status, tidsfaser og byteantall i nettleseren.",
+      },
+      pl: {
+        name: "Konwerter HAR na CSV",
+        description:
+          "Konwertuj plik HAR na CSV do programu Excel lub Arkuszy Google. Wyeksportuj w przeglądarce jeden wiersz na żądanie z hostem, ścieżką, statusem, czasami faz i rozmiarami w bajtach.",
+      },
+      pt: {
+        name: "Conversor de HAR para CSV",
+        description:
+          "Converta um arquivo HAR em CSV para Excel ou Google Sheets. Exporte no navegador uma linha por solicitação com host, caminho, status, fases de tempo e quantidades de bytes.",
+      },
+      ru: {
+        name: "Конвертер HAR в CSV",
+        description:
+          "Преобразуйте файл HAR в CSV для Excel или Google Таблиц. Экспортируйте в браузере по строке на запрос с хостом, путём, статусом, этапами времени и размерами в байтах.",
+      },
+      sv: {
+        name: "HAR till CSV-konverterare",
+        description:
+          "Konvertera en HAR-fil till CSV för Excel eller Google Sheets. Exportera en rad per begäran med värd, sökväg, status, tidsfaser och byteantal i webbläsaren.",
+      },
+      th: {
+        name: "เครื่องมือแปลง HAR เป็น CSV",
+        description:
+          "แปลงไฟล์ HAR เป็น CSV สำหรับ Excel หรือ Google Sheets ส่งออกคำขอละหนึ่งแถวพร้อมโฮสต์ เส้นทาง สถานะ เวลาของแต่ละช่วง และจำนวนไบต์ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "HAR - CSV Dönüştürücü",
+        description:
+          "HAR dosyasını Excel veya Google E-Tablolar için CSV biçimine dönüştürün. Tarayıcınızda her istek için ana makine, yol, durum, zamanlama aşamaları ve bayt sayılarını içeren bir satır dışa aktarın.",
+      },
+      vi: {
+        name: "Công cụ chuyển HAR sang CSV",
+        description:
+          "Chuyển tệp HAR sang CSV cho Excel hoặc Google Sheets. Xuất mỗi yêu cầu thành một dòng chứa máy chủ, đường dẫn, trạng thái, thời gian từng giai đoạn và số byte ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "HAR 转 CSV 转换器",
+        description:
+          "将 HAR 文件转换为适用于 Excel 或 Google Sheets 的 CSV。在浏览器中为每个请求导出一行，包括主机、路径、状态、各阶段耗时和字节数。",
+      },
+      "zh-TW": {
+        name: "HAR 轉 CSV 轉換器",
+        description:
+          "將 HAR 檔案轉換為適用於 Excel 或 Google 試算表的 CSV。在瀏覽器中為每個請求匯出一列，包含主機、路徑、狀態、各階段時間和位元組數。",
+      },
+    },
+    relatedGroups: ["http-inspection"],
+    relatedTools: [
+      "har-analyzer",
+      "har-compare",
+      "har-sanitizer",
+      "csv-editor",
+    ],
+  },
+  {
     slug: "hba1c-converter",
     category: "science",
     secondaryCategories: ["math"],
@@ -269103,6 +269243,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["http-inspection"],
     relatedTools: ["har-analyzer"],
+  },
+  "har-to-csv-converter": {
+    slug: "har-to-csv-converter",
+    category: "network",
+    secondaryCategories: ["spreadsheet"],
+    icon: "table-2",
+    tags: [
+      "HAR to CSV",
+      "HAR to Excel",
+      "HTTP Archive",
+      "Chrome DevTools",
+      "network timings",
+      "request log",
+      "page performance",
+      "waterfall",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل HAR إلى CSV",
+        description:
+          "حوّل ملف HAR إلى CSV لفتحه في Excel أو Google Sheets. صدّر صفًا لكل طلب يتضمن المضيف والمسار والحالة ومراحل التوقيت وأحجام البيانات في متصفحك.",
+      },
+      de: {
+        name: "HAR-zu-CSV-Konverter",
+        description:
+          "Eine HAR-Datei für Excel oder Google Sheets in CSV umwandeln. Pro Anfrage eine Zeile mit Host, Pfad, Status, Zeitphasen und Bytezahlen im Browser exportieren.",
+      },
+      en: {
+        name: "HAR to CSV Converter",
+        description:
+          "Convert a HAR file to CSV for Excel or Google Sheets. Export one row per request with host, path, status, timing phases and byte counts in your browser.",
+      },
+      es: {
+        name: "Convertidor de HAR a CSV",
+        description:
+          "Convierte un archivo HAR a CSV para Excel o Google Sheets. Exporta en el navegador una fila por solicitud con host, ruta, estado, fases de tiempo y cantidades de bytes.",
+      },
+      fr: {
+        name: "Convertisseur HAR en CSV",
+        description:
+          "Convertissez un fichier HAR en CSV pour Excel ou Google Sheets. Exportez dans le navigateur une ligne par requête avec hôte, chemin, état, phases de durée et nombres d’octets.",
+      },
+      he: {
+        name: "ממיר HAR ל-CSV",
+        description:
+          "המרת קובץ HAR ל-CSV עבור Excel או Google Sheets. ייצוא שורה לכל בקשה עם מארח, נתיב, סטטוס, שלבי תזמון וגדלים בדפדפן.",
+      },
+      hi: {
+        name: "HAR से CSV कन्वर्टर",
+        description:
+          "HAR फ़ाइल को Excel या Google Sheets के लिए CSV में बदलें। ब्राउज़र में हर अनुरोध के लिए होस्ट, पथ, स्थिति, चरणों का समय और बाइट संख्या वाली एक पंक्ति निर्यात करें।",
+      },
+      id: {
+        name: "Konverter HAR ke CSV",
+        description:
+          "Ubah file HAR menjadi CSV untuk Excel atau Google Sheets. Ekspor satu baris per permintaan dengan host, jalur, status, waktu tiap fase, dan jumlah byte di browser.",
+      },
+      it: {
+        name: "Convertitore da HAR a CSV",
+        description:
+          "Converti un file HAR in CSV per Excel o Google Sheets. Esporta nel browser una riga per richiesta con host, percorso, stato, fasi temporali e quantità di byte.",
+      },
+      ja: {
+        name: "HARからCSVへの変換",
+        description:
+          "HARファイルをExcelやGoogleスプレッドシート用のCSVに変換します。ホスト、パス、ステータス、各段階の時間、バイト数をリクエストごとに1行でブラウザーから出力します。",
+      },
+      ko: {
+        name: "HAR CSV 변환기",
+        description:
+          "HAR 파일을 Excel 또는 Google 스프레드시트용 CSV로 변환합니다. 브라우저에서 요청마다 호스트, 경로, 상태, 단계별 시간과 바이트 수를 한 행으로 내보냅니다.",
+      },
+      ms: {
+        name: "Penukar HAR kepada CSV",
+        description:
+          "Tukar fail HAR kepada CSV untuk Excel atau Google Sheets. Eksport satu baris bagi setiap permintaan dengan hos, laluan, status, masa setiap fasa dan bilangan bait dalam pelayar.",
+      },
+      nl: {
+        name: "HAR naar CSV-converter",
+        description:
+          "Converteer een HAR-bestand naar CSV voor Excel of Google Sheets. Exporteer in je browser één rij per verzoek met host, pad, status, tijdfasen en aantallen bytes.",
+      },
+      no: {
+        name: "HAR til CSV-konverterer",
+        description:
+          "Konverter en HAR-fil til CSV for Excel eller Google Sheets. Eksporter én rad per forespørsel med vert, bane, status, tidsfaser og byteantall i nettleseren.",
+      },
+      pl: {
+        name: "Konwerter HAR na CSV",
+        description:
+          "Konwertuj plik HAR na CSV do programu Excel lub Arkuszy Google. Wyeksportuj w przeglądarce jeden wiersz na żądanie z hostem, ścieżką, statusem, czasami faz i rozmiarami w bajtach.",
+      },
+      pt: {
+        name: "Conversor de HAR para CSV",
+        description:
+          "Converta um arquivo HAR em CSV para Excel ou Google Sheets. Exporte no navegador uma linha por solicitação com host, caminho, status, fases de tempo e quantidades de bytes.",
+      },
+      ru: {
+        name: "Конвертер HAR в CSV",
+        description:
+          "Преобразуйте файл HAR в CSV для Excel или Google Таблиц. Экспортируйте в браузере по строке на запрос с хостом, путём, статусом, этапами времени и размерами в байтах.",
+      },
+      sv: {
+        name: "HAR till CSV-konverterare",
+        description:
+          "Konvertera en HAR-fil till CSV för Excel eller Google Sheets. Exportera en rad per begäran med värd, sökväg, status, tidsfaser och byteantal i webbläsaren.",
+      },
+      th: {
+        name: "เครื่องมือแปลง HAR เป็น CSV",
+        description:
+          "แปลงไฟล์ HAR เป็น CSV สำหรับ Excel หรือ Google Sheets ส่งออกคำขอละหนึ่งแถวพร้อมโฮสต์ เส้นทาง สถานะ เวลาของแต่ละช่วง และจำนวนไบต์ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "HAR - CSV Dönüştürücü",
+        description:
+          "HAR dosyasını Excel veya Google E-Tablolar için CSV biçimine dönüştürün. Tarayıcınızda her istek için ana makine, yol, durum, zamanlama aşamaları ve bayt sayılarını içeren bir satır dışa aktarın.",
+      },
+      vi: {
+        name: "Công cụ chuyển HAR sang CSV",
+        description:
+          "Chuyển tệp HAR sang CSV cho Excel hoặc Google Sheets. Xuất mỗi yêu cầu thành một dòng chứa máy chủ, đường dẫn, trạng thái, thời gian từng giai đoạn và số byte ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "HAR 转 CSV 转换器",
+        description:
+          "将 HAR 文件转换为适用于 Excel 或 Google Sheets 的 CSV。在浏览器中为每个请求导出一行，包括主机、路径、状态、各阶段耗时和字节数。",
+      },
+      "zh-TW": {
+        name: "HAR 轉 CSV 轉換器",
+        description:
+          "將 HAR 檔案轉換為適用於 Excel 或 Google 試算表的 CSV。在瀏覽器中為每個請求匯出一列，包含主機、路徑、狀態、各階段時間和位元組數。",
+      },
+    },
+    relatedGroups: ["http-inspection"],
+    relatedTools: [
+      "har-analyzer",
+      "har-compare",
+      "har-sanitizer",
+      "csv-editor",
+    ],
   },
   "hba1c-converter": {
     slug: "hba1c-converter",

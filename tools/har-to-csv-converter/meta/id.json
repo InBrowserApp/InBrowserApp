@@ -1,0 +1,4 @@
+{
+  "name": "Konverter HAR ke CSV",
+  "description": "Ubah file HAR menjadi CSV untuk Excel atau Google Sheets. Ekspor satu baris per permintaan dengan host, jalur, status, waktu tiap fase, dan jumlah byte di browser."
+}

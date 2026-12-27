@@ -2783,6 +2783,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "har-sanitizer",
   },
   {
+    category: "network",
+    name: "محوّل HAR إلى CSV",
+    slug: "har-to-csv-converter",
+  },
+  {
     category: "science",
     name: "محول HbA1c",
     slug: "hba1c-converter",

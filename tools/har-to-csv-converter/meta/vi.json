@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ chuyển HAR sang CSV",
+  "description": "Chuyển tệp HAR sang CSV cho Excel hoặc Google Sheets. Xuất mỗi yêu cầu thành một dòng chứa máy chủ, đường dẫn, trạng thái, thời gian từng giai đoạn và số byte ngay trong trình duyệt."
+}

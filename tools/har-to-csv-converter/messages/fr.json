@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Choisir un fichier HAR",
+  "changeFile": "Changer de fichier",
+  "dropHint": "Déposez un enregistrement réseau ici",
+  "privacy": "Votre enregistrement reste dans ce navigateur.",
+  "example": "Essayer un exemple",
+  "clear": "Effacer",
+  "download": "Télécharger le CSV",
+  "busy": "Lecture des requêtes…",
+  "error": "Impossible de lire ce fichier. Choisissez un export HAR en UTF-8.",
+  "large": "Le fichier dépasse 20 MiB ou 20000 requêtes. Exportez un enregistrement plus court.",
+  "invalid": "Données HAR non valides. Exportez à nouveau l’enregistrement depuis le panneau Réseau.",
+  "empty": "Aucune requête trouvée. Enregistrez le chargement d’une page et exportez-le à nouveau.",
+  "total": "Requêtes",
+  "columns": "Colonnes",
+  "preview": "Champs sélectionnés pour 10 requêtes maximum. Le CSV contient toutes les requêtes.",
+  "notice": "Les paramètres de requête, en-têtes et corps sont omis. Vérifiez les hôtes et chemins avant de partager des données sensibles.",
+  "method": "Méthode",
+  "address": "Hôte et chemin",
+  "status": "État",
+  "duration": "Durée (ms)"
+}

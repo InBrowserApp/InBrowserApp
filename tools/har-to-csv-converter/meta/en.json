@@ -1,0 +1,4 @@
+{
+  "name": "HAR to CSV Converter",
+  "description": "Convert a HAR file to CSV for Excel or Google Sheets. Export one row per request with host, path, status, timing phases and byte counts in your browser."
+}

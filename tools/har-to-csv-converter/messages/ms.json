@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Pilih fail HAR",
+  "changeFile": "Tukar fail",
+  "dropHint": "Letakkan rakaman rangkaian di sini",
+  "privacy": "Rakaman anda kekal dalam pelayar ini.",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "download": "Muat turun CSV",
+  "busy": "Membaca permintaan…",
+  "error": "Fail tidak dapat dibaca. Pilih eksport HAR UTF-8.",
+  "large": "Fail melebihi 20 MiB atau 20000 permintaan. Eksport rakaman yang lebih pendek.",
+  "invalid": "Data HAR tidak sah. Eksport semula rakaman dari panel Rangkaian.",
+  "empty": "Tiada permintaan ditemui. Rakam pemuatan halaman dan eksport semula.",
+  "total": "Permintaan",
+  "columns": "Lajur",
+  "preview": "Memaparkan medan terpilih untuk sehingga 10 permintaan. CSV mengandungi semua permintaan.",
+  "notice": "Pertanyaan, pengepala dan badan tidak disertakan. Periksa data sensitif dalam hos dan laluan sebelum berkongsi.",
+  "method": "Kaedah",
+  "address": "Hos dan laluan",
+  "status": "Status",
+  "duration": "Tempoh (ms)"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "HAR 轉 CSV 轉換器",
+  "description": "將 HAR 檔案轉換為適用於 Excel 或 Google 試算表的 CSV。在瀏覽器中為每個請求匯出一列，包含主機、路徑、狀態、各階段時間和位元組數。"
+}

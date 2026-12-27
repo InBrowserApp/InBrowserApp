@@ -1,0 +1,4 @@
+{
+  "name": "HAR - CSV Dönüştürücü",
+  "description": "HAR dosyasını Excel veya Google E-Tablolar için CSV biçimine dönüştürün. Tarayıcınızda her istek için ana makine, yol, durum, zamanlama aşamaları ve bayt sayılarını içeren bir satır dışa aktarın."
+}

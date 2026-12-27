@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Choose HAR file",
+  "changeFile": "Change file",
+  "dropHint": "Drop a network recording here",
+  "privacy": "Your recording stays in this browser.",
+  "example": "Try an example",
+  "clear": "Clear",
+  "download": "Download CSV",
+  "busy": "Reading requests…",
+  "error": "Cannot read this file. Choose a UTF-8 HAR export.",
+  "large": "The file exceeds 20 MiB or 20000 requests. Export a shorter recording.",
+  "invalid": "Invalid HAR data. Export the recording again from the Network panel.",
+  "empty": "No requests found. Record a page load and export it again.",
+  "total": "Requests",
+  "columns": "Columns",
+  "preview": "Showing selected fields for up to 10 requests. The CSV includes every request.",
+  "notice": "Queries, headers and bodies are omitted. Check hosts and paths for sensitive data before sharing.",
+  "method": "Method",
+  "address": "Host and path",
+  "status": "Status",
+  "duration": "Duration (ms)"
+}

@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Pilih file HAR",
+  "changeFile": "Ganti file",
+  "dropHint": "Letakkan rekaman jaringan di sini",
+  "privacy": "Rekaman Anda tetap berada di browser ini.",
+  "example": "Coba contoh",
+  "clear": "Hapus",
+  "download": "Unduh CSV",
+  "busy": "Membaca permintaan…",
+  "error": "File tidak dapat dibaca. Pilih ekspor HAR berformat UTF-8.",
+  "large": "File melebihi 20 MiB atau 20000 permintaan. Ekspor rekaman yang lebih pendek.",
+  "invalid": "Data HAR tidak valid. Ekspor ulang rekaman dari panel Jaringan.",
+  "empty": "Tidak ada permintaan. Rekam pemuatan halaman dan ekspor ulang.",
+  "total": "Permintaan",
+  "columns": "Kolom",
+  "preview": "Menampilkan bidang terpilih untuk hingga 10 permintaan. CSV mencakup semua permintaan.",
+  "notice": "Kueri, header, dan isi tidak disertakan. Periksa data sensitif pada host dan jalur sebelum membagikan.",
+  "method": "Metode",
+  "address": "Host dan jalur",
+  "status": "Status",
+  "duration": "Durasi (ms)"
+}

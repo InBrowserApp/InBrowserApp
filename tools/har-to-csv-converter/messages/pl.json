@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Wybierz plik HAR",
+  "changeFile": "Zmień plik",
+  "dropHint": "Upuść tutaj zapis ruchu sieciowego",
+  "privacy": "Zapis pozostaje w tej przeglądarce.",
+  "example": "Wypróbuj przykład",
+  "clear": "Wyczyść",
+  "download": "Pobierz CSV",
+  "busy": "Odczytywanie żądań…",
+  "error": "Nie można odczytać pliku. Wybierz plik HAR w kodowaniu UTF-8.",
+  "large": "Plik przekracza 20 MiB lub 20000 żądań. Wyeksportuj krótszy zapis.",
+  "invalid": "Nieprawidłowe dane HAR. Wyeksportuj zapis ponownie z panelu Sieć.",
+  "empty": "Nie znaleziono żądań. Zarejestruj ładowanie strony i wyeksportuj je ponownie.",
+  "total": "Żądania",
+  "columns": "Kolumny",
+  "preview": "Wybrane pola dla maksymalnie 10 żądań. Plik CSV zawiera wszystkie żądania.",
+  "notice": "Parametry zapytania, nagłówki i treści są pomijane. Przed udostępnieniem sprawdź, czy hosty i ścieżki nie zawierają danych wrażliwych.",
+  "method": "Metoda",
+  "address": "Host i ścieżka",
+  "status": "Status",
+  "duration": "Czas trwania (ms)"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Penukar HAR kepada CSV",
+  "description": "Tukar fail HAR kepada CSV untuk Excel atau Google Sheets. Eksport satu baris bagi setiap permintaan dengan hos, laluan, status, masa setiap fasa dan bilangan bait dalam pelayar."
+}

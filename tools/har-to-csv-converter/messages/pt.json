@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Escolher arquivo HAR",
+  "changeFile": "Trocar arquivo",
+  "dropHint": "Solte uma gravação de rede aqui",
+  "privacy": "Sua gravação permanece neste navegador.",
+  "example": "Experimentar um exemplo",
+  "clear": "Limpar",
+  "download": "Baixar CSV",
+  "busy": "Lendo solicitações…",
+  "error": "Não foi possível ler o arquivo. Escolha uma exportação HAR em UTF-8.",
+  "large": "O arquivo excede 20 MiB ou 20000 solicitações. Exporte uma gravação mais curta.",
+  "invalid": "Dados HAR inválidos. Exporte a gravação novamente pelo painel de rede.",
+  "empty": "Nenhuma solicitação encontrada. Grave o carregamento de uma página e exporte novamente.",
+  "total": "Solicitações",
+  "columns": "Colunas",
+  "preview": "Campos selecionados de até 10 solicitações. O CSV inclui todas as solicitações.",
+  "notice": "Consultas, cabeçalhos e corpos são omitidos. Verifique se hosts e caminhos contêm dados sensíveis antes de compartilhar.",
+  "method": "Método",
+  "address": "Host e caminho",
+  "status": "Status",
+  "duration": "Duração (ms)"
+}

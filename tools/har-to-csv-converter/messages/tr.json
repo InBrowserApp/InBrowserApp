@@ -1,0 +1,22 @@
+{
+  "chooseFile": "HAR dosyası seç",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": "Ağ kaydını buraya bırakın",
+  "privacy": "Kaydınız bu tarayıcıda kalır.",
+  "example": "Örnek dene",
+  "clear": "Temizle",
+  "download": "CSV indir",
+  "busy": "İstekler okunuyor…",
+  "error": "Dosya okunamadı. UTF-8 kodlamalı bir HAR dosyası seçin.",
+  "large": "Dosya 20 MiB veya 20000 istek sınırını aşıyor. Daha kısa bir kayıt dışa aktarın.",
+  "invalid": "HAR verileri geçersiz. Kaydı Ağ panelinden yeniden dışa aktarın.",
+  "empty": "İstek bulunamadı. Sayfa yüklemesini kaydedip yeniden dışa aktarın.",
+  "total": "İstekler",
+  "columns": "Sütunlar",
+  "preview": "En fazla 10 isteğin seçili alanları gösteriliyor. CSV tüm istekleri içerir.",
+  "notice": "Sorgular, başlıklar ve gövdeler çıkarılır. Paylaşmadan önce ana makine ve yollarda hassas veri olup olmadığını kontrol edin.",
+  "method": "Yöntem",
+  "address": "Ana makine ve yol",
+  "status": "Durum",
+  "duration": "Süre (ms)"
+}
