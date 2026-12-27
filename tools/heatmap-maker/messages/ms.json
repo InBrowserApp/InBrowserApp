@@ -1,6 +1,6 @@
 {
   "data": "Data jadual",
-  "hint": "Tampal julat sel berbentuk segi empat tepat. Jika menggunakan koma perpuluhan, asingkan lajur dengan tab atau koma bertitik. Biarkan sel tanpa data kosong.",
+  "hint": "Tampal julat sel berbentuk segi empat tepat. Gunakan titik perpuluhan seperti dalam 1.5. Biarkan sel tanpa data kosong.",
   "sampleHeader": "Kedai;Isn;Sel;Rab;Kha;Jum",
   "columns": "Baris pertama mengandungi nama lajur",
   "rows": "Lajur pertama mengandungi nama baris",

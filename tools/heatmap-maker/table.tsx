@@ -14,8 +14,10 @@ export function Values({
   return (
     <details className="min-w-0 rounded-xl border bg-card p-4 lg:col-span-2">
       <summary className="cursor-pointer font-medium">
-        {m.table} · {number(result.vertical.length)} ×{" "}
-        {number(result.horizontal.length)}
+        {m.table} ·{" "}
+        <bdi dir="ltr">
+          {number(result.vertical.length)} × {number(result.horizontal.length)}
+        </bdi>
       </summary>
       <div
         className="mt-3 overflow-auto"

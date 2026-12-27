@@ -79,7 +79,17 @@ export function Plot({
   const zero = mode === "zero"
   const relative = mode === "row" || mode === "column"
   const missing = data.grid.some((row) => row.includes(null))
-  const cell = Math.max(80, Math.ceil(460 / data.horizontal.length))
+  // Leave room for long labels without pushing a 24 × 24 PNG past 16 MP.
+  const wide =
+    data.horizontal.some((s) => s.length > 7) ||
+    (show &&
+      data.grid.some((row) =>
+        row.some((v) => v !== null && format(v).length > 7)
+      ))
+  const cell = Math.max(
+    wide ? 108 : 80,
+    Math.ceil(460 / data.horizontal.length)
+  )
   const w = 160 + cell * data.horizontal.length
   const h = 206 + data.grid.length * 50
   const mid = w / 2

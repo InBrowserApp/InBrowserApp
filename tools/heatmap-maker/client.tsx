@@ -28,6 +28,8 @@ import type english from "./messages/en.json"
 export type Messages = typeof english
 
 const defaultOptions: Options = { columns: true, rows: true, delimiter: "auto" }
+const selectClass =
+  "h-11 min-w-0 flex-auto rounded-lg border border-input bg-background px-2 text-base sm:text-sm dark:scheme-dark"
 const card =
   "grid min-w-0 content-start gap-3 rounded-xl border bg-card p-4 sm:p-5"
 
@@ -64,10 +66,6 @@ export default function HeatmapMaker({
   const invalid = result.kind !== "valid" && result.kind !== "empty"
   const empty = !text.trim()
   const zoomLabel = zoomed ? m.zoomOut : m.zoomIn
-  function edit(value: string) {
-    setText(value)
-    setStatus("ready")
-  }
   async function save(format: "png" | "svg") {
     try {
       setStatus("busy")
@@ -95,7 +93,8 @@ export default function HeatmapMaker({
             size="sm"
             onClick={() => {
               flushSync(() => {
-                edit(empty ? example : "")
+                setText(empty ? example : "")
+                setStatus("ready")
                 if (empty) {
                   setOptions(defaultOptions)
                   setTitle("")
@@ -118,7 +117,7 @@ export default function HeatmapMaker({
           value={text}
           dir="ltr"
           spellCheck={false}
-          onChange={(e) => edit(e.target.value)}
+          onChange={(e) => setText(e.target.value)}
           className="field-sizing-fixed min-h-44 font-mono text-base sm:min-h-40 sm:text-sm"
           aria-invalid={invalid}
           aria-describedby={id + "hint" + (invalid ? " " + id + "error" : "")}
@@ -168,7 +167,7 @@ export default function HeatmapMaker({
                 delimiter: e.target.value as Options["delimiter"],
               })
             }
-            className="h-11 min-w-0 flex-auto rounded-lg border border-input bg-background px-2 text-base sm:text-sm dark:scheme-dark"
+            className={selectClass}
           >
             {(Object.keys(delimiters) as Options["delimiter"][]).map((k) => (
               <option key={k} value={k}>
@@ -193,7 +192,7 @@ export default function HeatmapMaker({
             <label className="flex min-w-0 flex-wrap items-center gap-2 text-sm font-medium">
               {m.scale}
               <select
-                className="h-11 min-w-0 flex-auto rounded-lg border border-input bg-background px-2 text-base sm:text-sm dark:scheme-dark"
+                className={selectClass}
                 value={mode}
                 onChange={(e) => setMode(e.target.value as Mode)}
               >
@@ -263,9 +262,11 @@ export default function HeatmapMaker({
                 {m.failed}
               </p>
             )}
-            <p className="text-sm text-muted-foreground">
-              {m.note} {(mode === "row" || mode === "column") && m.relative}
-            </p>
+            {mode !== "zero" && (
+              <p className="text-sm text-muted-foreground">
+                {m.note} {mode !== "global" && m.relative}
+              </p>
+            )}
           </section>
           <Values result={result} m={m} number={number} format={format} />
         </>

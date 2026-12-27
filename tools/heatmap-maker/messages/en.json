@@ -1,6 +1,6 @@
 {
   "data": "Table data",
-  "hint": "Paste a rectangular grid. Use tabs or semicolons for decimal commas. Leave missing cells empty.",
+  "hint": "Paste a rectangular grid. Use a decimal point, as in 1.5. Leave missing cells empty.",
   "sampleHeader": "Store;Mon;Tue;Wed;Thu;Fri",
   "columns": "First row contains column names",
   "rows": "First column contains row names",
