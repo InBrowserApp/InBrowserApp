@@ -6,7 +6,7 @@ Para 1245, una forma americana habitual es `one thousand two hundred forty-five`
 
 ## Decimales, dólares y cheques
 
-Los ejemplos usan un punto decimal. Al hablar, 1245.50 termina en `point five zero`: cada dígito después del punto se lee por separado. En dinero, la misma fracción significa `fifty cents`. Por ejemplo, 1.01 se convierte en `one dollar and one cent`.
+Al hablar, 1245,50 termina en `point five zero`: cada dígito después de la coma se lee por separado. En dinero, la misma fracción significa `fifty cents`. Por ejemplo, 1,01 se convierte en `one dollar and one cent`.
 
 En un cheque estadounidense con «Dollars» ya impreso, escribe `One thousand two hundred forty-five and 50/100` en la línea del importe para $1,245.50. Para una cantidad entera de dólares, la fracción es `00/100`. Comprueba que la línea coincida con la casilla numérica. Los valores negativos y las fracciones de centavo solo producen las dos lecturas del número. El conversor nunca redondea un pago.
 

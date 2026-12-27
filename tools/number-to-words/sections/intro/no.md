@@ -6,7 +6,7 @@ For 1245 er `one thousand two hundred forty-five` en vanlig amerikansk skrivemå
 
 ## Desimaltall, dollarbeløp og sjekker
 
-Eksemplene bruker desimalpunktum. I dagligtale slutter 1245.50 med `point five zero`: Hvert siffer etter punktumet leses separat. For penger betyr samme brøk `fifty cents`. For eksempel blir 1.01 til `one dollar and one cent`.
+I dagligtale slutter 1245,50 med `point five zero`: Hvert siffer etter kommaet leses separat. For penger betyr samme brøk `fifty cents`. For eksempel blir 1,01 til `one dollar and one cent`.
 
 På en amerikansk sjekk med «Dollars» forhåndstrykt skriver du `One thousand two hundred forty-five and 50/100` på beløpslinjen for $1,245.50. For et helt dollarbeløp er brøken `00/100`. Kontroller at linjen stemmer med beløpet i tallfeltet. Negative verdier og brøkdeler av en cent gir bare de to tallavlesningene. Konvertereren avrunder aldri en betaling.
 

@@ -6,7 +6,7 @@ Voor 1245 is `one thousand two hundred forty-five` een gebruikelijke Amerikaanse
 
 ## Decimalen, dollarbedragen en cheques
 
-De voorbeelden gebruiken een decimale punt. In gesproken taal eindigt 1245.50 op `point five zero`: elk cijfer na de punt wordt apart gelezen. Bij geld betekent dezelfde breuk `fifty cents`. Zo wordt 1.01 `one dollar and one cent`.
+In gesproken taal eindigt 1245,50 op `point five zero`: elk cijfer na de komma wordt apart gelezen. Bij geld betekent dezelfde breuk `fifty cents`. Zo wordt 1,01 `one dollar and one cent`.
 
 Schrijf op een Amerikaanse cheque waarop “Dollars” al staat voor $1,245.50 `One thousand two hundred forty-five and 50/100` op de bedragregel. Bij een heel dollarbedrag is de breuk `00/100`. Controleer of de regel overeenkomt met het bedrag in cijfers. Negatieve waarden en fracties van een cent leveren alleen de twee getalweergaven op. De omzetter rondt een betaling nooit af.
 

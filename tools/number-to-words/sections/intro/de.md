@@ -6,7 +6,7 @@ Für 1245 ist im amerikanischen Englisch `one thousand two hundred forty-five` �
 
 ## Dezimalzahlen, Dollarbeträge und Schecks
 
-Die Beispiele verwenden einen Dezimalpunkt. Im Alltag endet 1245.50 auf `point five zero`; jede Stelle nach dem Punkt wird einzeln gelesen. Bei Geld bedeutet derselbe Nachkommateil `fifty cents`. So wird 1.01 zu `one dollar and one cent`.
+Im Alltag endet 1245,50 auf `point five zero`. Jede Stelle nach dem Komma wird einzeln gelesen. Bei Geld bedeutet derselbe Nachkommateil `fifty cents`. So wird 1,01 zu `one dollar and one cent`.
 
 Auf einem US-Scheck mit vorgedrucktem „Dollars“ steht für $1,245.50 in der Betragszeile `One thousand two hundred forty-five and 50/100`. Bei vollen Dollarbeträgen lautet der Bruch `00/100`. Prüfen Sie, ob die Zeile mit dem Zahlenfeld übereinstimmt. Negative Werte und Centbruchteile ergeben nur die beiden Zahlenausgaben. Der Umwandler rundet Zahlungen nie.
 

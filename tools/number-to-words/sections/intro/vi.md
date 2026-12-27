@@ -6,7 +6,7 @@ Với 1245, cách viết phổ biến trong tiếng Anh Mỹ là `one thousand t
 
 ## Số thập phân, tiền đô la và séc
 
-Các ví dụ này dùng dấu chấm thập phân. Trong lời nói thông thường, phần cuối của 1245.50 được đọc là `point five zero`; từng chữ số sau dấu chấm được đọc riêng. Với tiền, cùng phần thập phân đó có nghĩa là `fifty cents`. Ví dụ, 1.01 thành `one dollar and one cent`.
+Trong lời nói thông thường, phần cuối của 1245,50 được đọc là `point five zero`. Từng chữ số sau dấu phẩy được đọc riêng. Với tiền, cùng phần thập phân đó có nghĩa là `fifty cents`. Ví dụ, 1,01 thành `one dollar and one cent`.
 
 Trên séc Mỹ đã in sẵn “Dollars”, hãy viết `One thousand two hundred forty-five and 50/100` vào dòng số tiền cho $1,245.50. Với số đô la nguyên, phân số là `00/100`. Kiểm tra số tiền bằng chữ khớp với ô số. Giá trị âm và phần nhỏ hơn một cent chỉ tạo hai cách đọc số. Công cụ không làm tròn khoản thanh toán.
 

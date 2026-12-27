@@ -6,7 +6,7 @@ Sayıyı binlik ayırıcı veya para birimi simgesi kullanmadan girin. Giriş al
 
 ## Ondalık sayılar, dolar tutarları ve çekler
 
-Buradaki örneklerde ondalık nokta kullanılır. Günlük konuşmada 1245.50, `point five zero` ile biter; noktadan sonraki her rakam ayrı okunur. Para tutarında aynı kesir `fifty cents` anlamına gelir. Örneğin 1.01, `one dollar and one cent` olur.
+Günlük konuşmada 1245,50, `point five zero` ile biter. Virgülden sonraki her rakam ayrı okunur. Para tutarında aynı kesir `fifty cents` anlamına gelir. Örneğin 1,01, `one dollar and one cent` olur.
 
 Üzerinde “Dollars” yazan bir ABD çekinde $1,245.50 için tutar satırına `One thousand two hundred forty-five and 50/100` yazın. Tam dolar tutarlarında kesir `00/100` olur. Yazıyla yazılan tutarın rakam kutusuyla eşleştiğini kontrol edin. Negatif değerler ve sentin kesirleri için yalnızca sayının iki okunuşu gösterilir. Dönüştürücü ödemeyi asla yuvarlamaz.
 

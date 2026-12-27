@@ -6,7 +6,7 @@ Untuk 1245, penulisan Amerika yang umum adalah `one thousand two hundred forty-f
 
 ## Desimal, jumlah dolar, dan cek
 
-Contoh di sini menggunakan titik desimal. Dalam percakapan biasa, akhir 1245.50 dibaca `point five zero`; setiap digit setelah titik dibaca terpisah. Untuk uang, pecahan yang sama berarti `fifty cents`. Misalnya, 1.01 menjadi `one dollar and one cent`.
+Dalam percakapan biasa, akhir 1245,50 dibaca `point five zero`. Setiap digit setelah koma dibaca terpisah. Untuk uang, pecahan yang sama berarti `fifty cents`. Misalnya, 1,01 menjadi `one dollar and one cent`.
 
 Pada cek AS yang sudah mencetak “Dollars”, tulis `One thousand two hundred forty-five and 50/100` pada baris jumlah untuk $1,245.50. Untuk jumlah dolar bulat, pecahannya adalah `00/100`. Pastikan jumlah tertulis sesuai dengan kotak angka. Nilai negatif dan pecahan kurang dari satu sen hanya menghasilkan dua cara membaca angka. Pengubah ini tidak membulatkan pembayaran.
 

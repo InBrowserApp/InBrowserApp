@@ -26,6 +26,9 @@ const scales = [
   "quintillion",
 ]
 
+const maxIntegerDigits = scales.length * 3
+const maxFractionDigits = 20
+
 function group(n: number, british: boolean): string {
   if (n < 20) return small[n]!
   if (n < 100)
@@ -55,7 +58,8 @@ function cardinal(digits: string, british: boolean) {
 export function convert(input: string, lang: string) {
   const text = input.trim()
   if (!text) return { error: "empty" } as const
-  if (text.length > 43) return { error: "limit" } as const
+  if (text.length > maxIntegerDigits + maxFractionDigits + 2)
+    return { error: "limit" } as const
   const parsed = parseDecimalText(
     text
       .replace("−", "-")
@@ -66,7 +70,7 @@ export function convert(input: string, lang: string) {
   if (parsed.kind !== "valid" || /[eE]/.test(parsed.value))
     return { error: "invalid" } as const
   const [whole, fraction = ""] = parsed.value.replace(/^[+-]/, "").split(".")
-  if (whole!.length > 21 || fraction.length > 20)
+  if (whole!.length > maxIntegerDigits || fraction.length > maxFractionDigits)
     return { error: "limit" } as const
   const digits = whole!.replace(/^0+(?=\d)/, "")
   const negative = parsed.value.startsWith("-") && /[1-9]/.test(parsed.value)

@@ -6,7 +6,7 @@ För 1245 är `one thousand two hundred forty-five` en vanlig amerikansk stavnin
 
 ## Decimaltal, dollarbelopp och checkar
 
-Exemplen använder decimalpunkt. I tal slutar 1245.50 med `point five zero`: Varje siffra efter punkten läses separat. För pengar betyder samma bråk `fifty cents`. Till exempel blir 1.01 `one dollar and one cent`.
+I tal slutar 1245,50 med `point five zero`: Varje siffra efter kommatecknet läses separat. För pengar betyder samma bråk `fifty cents`. Till exempel blir 1,01 `one dollar and one cent`.
 
 På en amerikansk check där ”Dollars” redan är tryckt skriver du `One thousand two hundred forty-five and 50/100` på beloppsraden för $1,245.50. För ett helt dollarbelopp är bråket `00/100`. Kontrollera att raden stämmer med beloppet i sifferfältet. Negativa värden och bråkdelar av en cent ger bara de två talläsningarna. Omvandlaren avrundar aldrig en betalning.
 

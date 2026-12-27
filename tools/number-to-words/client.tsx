@@ -76,50 +76,44 @@ export default function NumberToWords({
           {error || m.hint.replace("{example}", example)}
         </p>
       </div>
-      <div
-        role="status"
-        className="grid min-w-0 grid-cols-1 gap-4 md:grid-cols-2"
-      >
-        {result.error ? (
-          result.error === "empty" && (
-            <p className="text-sm text-muted-foreground md:col-span-2">
-              {m.empty}
-            </p>
-          )
-        ) : (
-          <>
-            {forms.map((k) => {
-              const value = result[k]
-              return (
-                value && (
-                  <section key={k} className={panel}>
-                    <div className={bar}>
-                      <h2 className="font-medium">{m[k]}</h2>
-                      <ToolCopyButton
-                        key={value}
-                        value={value}
-                        copyLabel={m.copy}
-                        copiedLabel={m.copied}
-                        failedLabel={m.failed}
-                        ariaLabel={m.copy + " — " + m[k]}
-                        className={action}
-                      />
-                    </div>
-                    <p lang="en" dir="ltr" className="text-lg leading-relaxed">
-                      {value}
-                    </p>
-                  </section>
-                )
-              )
-            })}
-            {!result.usd && (
-              <p className="text-sm text-muted-foreground md:col-span-2">
-                {m.money}
-              </p>
-            )}
-          </>
-        )}
+      <div role="status" className="sr-only" lang="en">
+        {result.error ? "" : result.us}
       </div>
+      {result.error === "empty" && (
+        <p className="text-sm text-muted-foreground">{m.empty}</p>
+      )}
+      {!result.error && (
+        <div className="grid min-w-0 grid-cols-1 gap-4 md:grid-cols-2">
+          {forms.map((k) => {
+            const value = result[k]
+            if (!value) return null
+            return (
+              <section key={k} className={panel}>
+                <div className={bar}>
+                  <h2 className="font-medium">{m[k]}</h2>
+                  <ToolCopyButton
+                    key={value}
+                    value={value}
+                    copyLabel={m.copy}
+                    copiedLabel={m.copied}
+                    failedLabel={m.failed}
+                    ariaLabel={m.copy + " — " + m[k]}
+                    className={action}
+                  />
+                </div>
+                <p lang="en" dir="ltr" className="text-lg leading-relaxed">
+                  {value}
+                </p>
+              </section>
+            )
+          })}
+          {!result.usd && (
+            <p className="text-sm text-muted-foreground md:col-span-2">
+              {m.money}
+            </p>
+          )}
+        </div>
+      )}
     </div>
   )
 }

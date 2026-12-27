@@ -6,7 +6,7 @@ Dla 1245 typowy zapis amerykański to `one thousand two hundred forty-five`. W b
 
 ## Ułamki dziesiętne, dolary i czeki
 
-Przykłady używają kropki dziesiętnej. W zwykłej mowie 1245.50 kończy się na `point five zero`: każdą cyfrę po kropce czyta się osobno. W kwocie pieniężnej ta sama część oznacza `fifty cents`. Na przykład 1.01 to `one dollar and one cent`.
+W zwykłej mowie 1245,50 kończy się na `point five zero`: każdą cyfrę po przecinku czyta się osobno. W kwocie pieniężnej ta sama część oznacza `fifty cents`. Na przykład 1,01 to `one dollar and one cent`.
 
 Na czeku amerykańskim z wydrukowanym słowem „Dollars” wpisz `One thousand two hundred forty-five and 50/100` w wierszu kwoty dla $1,245.50. Dla pełnych dolarów ułamek to `00/100`. Sprawdź, czy zapis słowny zgadza się z kwotą w polu liczbowym. Wartości ujemne i ułamki centa dają tylko dwa odczyty liczby. Konwerter nigdy nie zaokrągla płatności.
 

@@ -6,7 +6,7 @@ Pour 1245, une forme américaine courante est `one thousand two hundred forty-fi
 
 ## Décimaux, dollars et chèques
 
-Les exemples utilisent un point décimal. À l’oral, 1245.50 se termine par `point five zero` : chaque chiffre après le point se lit séparément. Pour un montant, cette partie signifie `fifty cents`. Ainsi, 1.01 devient `one dollar and one cent`.
+À l’oral, 1245,50 se termine par `point five zero`. Chaque chiffre après la virgule se lit séparément. Pour un montant, cette partie signifie `fifty cents`. Ainsi, 1,01 devient `one dollar and one cent`.
 
 Sur un chèque américain où « Dollars » est déjà imprimé, écrivez `One thousand two hundred forty-five and 50/100` sur la ligne du montant pour $1,245.50. Pour un nombre entier de dollars, la fraction est `00/100`. Vérifiez que la ligne correspond au montant en chiffres. Les valeurs négatives et les fractions de cent ne produisent que les deux lectures du nombre. Le convertisseur n’arrondit jamais un paiement.
 

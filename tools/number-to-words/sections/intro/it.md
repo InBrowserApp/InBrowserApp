@@ -6,7 +6,7 @@ Per 1245, una forma americana comune è `one thousand two hundred forty-five`. L
 
 ## Decimali, dollari e assegni
 
-Gli esempi usano il punto decimale. Nel parlato, 1245.50 termina con `point five zero`: ogni cifra dopo il punto si legge separatamente. Per il denaro, la stessa frazione significa `fifty cents`. Ad esempio, 1.01 diventa `one dollar and one cent`.
+Nel parlato, 1245,50 termina con `point five zero`: ogni cifra dopo la virgola si legge separatamente. Per il denaro, la stessa frazione significa `fifty cents`. Ad esempio, 1,01 diventa `one dollar and one cent`.
 
 Su un assegno statunitense con “Dollars” già stampato, scrivi `One thousand two hundred forty-five and 50/100` sulla riga dell’importo per $1,245.50. Per un importo intero in dollari, la frazione è `00/100`. Verifica che la riga corrisponda all’importo in cifre. Valori negativi e frazioni di centesimo producono solo le due letture del numero. Il convertitore non arrotonda mai un pagamento.
 

@@ -11,6 +11,9 @@ it("replaces the example, hides stale checks and recovers after invalid input", 
   expect(screen.getByText(m.empty)).toBeTruthy()
   fireEvent.click(screen.getByText(m.example))
   expect(document.activeElement).toBe(input)
+  expect(screen.getByRole("status").textContent).toBe(
+    "one thousand two hundred forty-five point five zero"
+  )
   expect(screen.getByDisplayValue("1245,50")).toBeTruthy()
   expect(
     screen.getByText("One thousand two hundred forty-five and 50/100")
