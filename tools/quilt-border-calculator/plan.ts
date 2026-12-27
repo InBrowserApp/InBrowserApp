@@ -104,6 +104,8 @@ function layer(
   return {
     width: nextWidth,
     height: nextHeight,
+    finishedWidth: nextWidth - 2 * seam,
+    finishedHeight: nextHeight - 2 * seam,
     border,
     pairs,
     cut,
@@ -131,28 +133,25 @@ export function calculate(input: Input, unit: Unit, lang: string) {
   if (Object.keys(errors).length) return { errors }
   if (Math.min(width, height, fabric) <= 2 * seam)
     return { errors, issue: "narrow" } as const
-  let w = width,
-    h = height
   const layers = []
+  let top = { width, height }
   for (const border of borders) {
-    const plan = layer(w, h, border, seam, fabric, input.first, unit)
+    const plan = layer(
+      top.width,
+      top.height,
+      border,
+      seam,
+      fabric,
+      input.first,
+      unit
+    )
     if (plan.strips > 1000) return { errors, issue: "limit" } as const
     layers.push(plan)
-    w = plan.width
-    h = plan.height
+    top = plan
   }
   return {
     errors,
-    result: {
-      layers,
-      seam,
-      fabric,
-      width: w,
-      height: h,
-      finishedWidth: w - 2 * seam,
-      finishedHeight: h - 2 * seam,
-      first: input.first,
-    },
+    result: { layers, seam, fabric, outer: layers.at(-1)!, first: input.first },
   }
 }
 export type Plan = NonNullable<ReturnType<typeof calculate>["result"]>

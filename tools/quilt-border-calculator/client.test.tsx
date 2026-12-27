@@ -20,7 +20,7 @@ function plan(patch: Partial<Input> = {}, unit: Unit = "in", lang = "en") {
 }
 test("builds each pair from the previous raw edges and packs four short cuts into one strip", () => {
   const result = plan()
-  expect(result).toMatchObject({
+  expect(result.outer).toMatchObject({
     width: 525000,
     height: 645000,
     finishedWidth: 520000,
@@ -56,7 +56,7 @@ test("builds each pair from the previous raw edges and packs four short cuts int
   expect(reversed.layers[1]?.pairs.map((p) => p.joined)).toEqual([
     445000, 645000,
   ])
-  expect(reversed.finishedWidth).toBe(result.finishedWidth)
+  expect(reversed.outer.finishedWidth).toBe(result.outer.finishedWidth)
 })
 test("handles exact full strips, exact joins and tiny overages", () => {
   const input = { width: "38", height: "83.5", borders: ["2"] }
@@ -90,6 +90,7 @@ test("accepts mixed fractions, native digits and localized metric decimals", () 
   const result = plan()
   for (const width of ["40-1/2", "40½", "４０　１／２", "40 8⁄16", "40 1 / 2"])
     expect(plan({ width, seam: "¼" })).toEqual(result)
+  expect(plan({ seam: "1/16" })).toEqual(plan({ seam: "0.0625" }))
   expect(plan({ width: "٤٠ ١⁄٢" }, "in", "ar")).toEqual(result)
   expect(plan({ seam: "0,6" }, "cm", "fr").layers[0]).toMatchObject({
     required: 310000,

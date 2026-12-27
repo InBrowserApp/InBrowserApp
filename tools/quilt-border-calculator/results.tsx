@@ -16,7 +16,7 @@ export const colors = [
 ]
 function Preview({ plan, label }: { plan: Plan; label: string }) {
   const pattern = useId()
-  const { finishedWidth: w, finishedHeight: h, seam } = plan
+  const { finishedWidth: w, finishedHeight: h } = plan.outer
   const side = plan.first === "sides"
   const step = Math.min(w, h) / 10
   return (
@@ -45,9 +45,11 @@ function Preview({ plan, label }: { plan: Plan; label: string }) {
       </defs>
       <rect width={w} height={h} fill={"url(#" + pattern + ")"} />
       {plan.layers.map((layer, i) => {
-        const width = layer.width - 2 * seam,
-          height = layer.height - 2 * seam,
-          b = layer.border
+        const {
+          finishedWidth: width,
+          finishedHeight: height,
+          border: b,
+        } = layer
         const x = side ? 0 : b,
           y = side ? b : 0
         return (
@@ -107,7 +109,7 @@ function sheet(plan: Plan, unit: Unit, m: Messages) {
       ...l.pairs.flatMap((p) => [p.joined / scale, p.full, p.short / scale]),
       l.subcuts.map((row) => row.map((v) => v / scale).join(" + ")).join("\n"),
       dims(l.width, l.height),
-      dims(l.width - 2 * plan.seam, l.height - 2 * plan.seam),
+      dims(l.finishedWidth, l.finishedHeight),
     ])
   )
 }
@@ -168,8 +170,11 @@ export function Results({
                 <dd className="text-lg font-semibold tabular-nums">
                   <bdi dir="ltr">
                     {k === "raw"
-                      ? dims(plan.width, plan.height)
-                      : dims(plan.finishedWidth, plan.finishedHeight)}
+                      ? dims(plan.outer.width, plan.outer.height)
+                      : dims(
+                          plan.outer.finishedWidth,
+                          plan.outer.finishedHeight
+                        )}
                   </bdi>
                 </dd>
               </div>
