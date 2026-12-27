@@ -38,7 +38,16 @@ export async function openFiles(
           !e.path.startsWith("__MACOSX/")
       )
       if (!entries.length) return "missing"
-      for (const entry of entries) {
+      // Prefer the export root over similarly named attachments. Unpacked
+      // exports may also have one enclosing folder.
+      const roots = entries.filter((e) => !e.path.includes("/"))
+      if (
+        !roots.length &&
+        new Set(entries.map((e) => e.path.slice(0, e.path.lastIndexOf("/"))))
+          .size !== 1
+      )
+        return "invalid"
+      for (const entry of roots.length ? roots : entries) {
         if (
           !fits(entry.size) ||
           !(await append(await zip.readEntry(entry.path)))

@@ -25646,7 +25646,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       ar: {
         name: "تحويل ChatGPT إلى Markdown",
         description:
-          "حوّل ملف ZIP المصدّر من ChatGPT أو ملف conversations.json إلى Markdown محليًا. ابحث عن محادثة بعنوانها وانسخ نصها أو نزّل ملف ZIP يحتوي على ملف .md لكل محادثة.",
+          "حوّل ملف ZIP المصدّر من ChatGPT أو ملف conversations.json إلى Markdown محليًا. ابحث عن محادثة بعنوانها وانسخ نصها أو نزّل ملف ZIP يحتوي على ملف Markdown لكل محادثة.",
       },
       de: {
         name: "ChatGPT in Markdown",
@@ -25671,7 +25671,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       he: {
         name: "המרת ChatGPT ל־Markdown",
         description:
-          "המרת קובץ ZIP מיוצא של ChatGPT או conversations.json ל־Markdown באופן מקומי. אפשר לחפש שיחה לפי כותרת, להעתיק תמליל או להוריד ZIP עם קובץ .md לכל שיחה.",
+          "המרת קובץ ZIP מיוצא של ChatGPT או conversations.json ל־Markdown באופן מקומי. אפשר לחפש שיחה לפי כותרת, להעתיק תמליל או להוריד ZIP עם קובץ Markdown לכל שיחה.",
       },
       hi: {
         name: "ChatGPT से Markdown",

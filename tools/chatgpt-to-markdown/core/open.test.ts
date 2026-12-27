@@ -107,6 +107,15 @@ it("rejects broken ancestry, disconnected cycles and non-chat data", () => {
   expect(
     transcript({ mapping: { a: { parent: "a" } }, current_node: "a" }, labels)
   ).toBeUndefined()
+  expect(
+    transcript(
+      {
+        mapping: { root, user, answer: { message: answer.message } },
+        current_node: "answer",
+      },
+      labels
+    )
+  ).toBeUndefined()
   expect(conversations(null)).toEqual([])
   expect(conversations({})).toEqual([])
   expect(conversations(example)).toEqual([example])
@@ -165,4 +174,18 @@ it("reports malformed imports without leaking private input through errors", asy
   } finally {
     vi.unstubAllGlobals()
   }
+})
+
+it("prefers top-level data and does not combine different nested exports", async () => {
+  const nested = {
+    "files/conversations.json": { ...example, title: "Attachment" },
+  }
+  const input = await zip({ ...nested, "conversations.json": example })
+  const result = await openFiles([input], labels)
+  expect(result).toMatchObject({ notes: [{ title: "Test" }], skipped: 0 })
+  const ambiguous = await zip({
+    ...nested,
+    "old/conversations-000.json": example,
+  })
+  expect(await openFiles([ambiguous], labels)).toBe("invalid")
 })

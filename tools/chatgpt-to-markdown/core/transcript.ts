@@ -67,7 +67,7 @@ export function transcript(chat: unknown, labels: Labels) {
   }
   const seen = new Set<string>()
   const lines: string[] = []
-  while (cursor != null) {
+  while (cursor !== null) {
     if (
       typeof cursor !== "string" ||
       seen.has(cursor) ||

@@ -142,10 +142,11 @@ export default function Client({
     if (!controller.signal.aborted) setBusy(undefined)
   }
   const search = query.trim().toLocaleLowerCase(lang)
-  const matches = batch?.notes.filter((n) =>
-    n.title.toLocaleLowerCase(lang).includes(search)
-  )
-  const current = matches?.[index]
+  const notes = batch?.notes ?? []
+  const matches = search
+    ? notes.filter((n) => n.title.toLocaleLowerCase(lang).includes(search))
+    : notes
+  const current = matches[index]
   const fmt = new Intl.NumberFormat(lang).format
   return (
     <div className="grid min-w-0 grid-cols-1 gap-4 text-sm [overflow-wrap:anywhere]">
@@ -229,7 +230,7 @@ export default function Client({
                       value={index}
                       onChange={(e) => setIndex(Number(e.target.value))}
                     >
-                      {matches!.map(({ file, title }, i) => (
+                      {matches.map(({ file, title }, i) => (
                         <option key={file.name} value={i}>
                           {file.name.split("-")[0]} · {title.slice(0, 180)}
                         </option>
