@@ -1380,6 +1380,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/remaining-filament-calculator/page"),
   "remove-accents": () => import("@tool/remove-accents/page"),
   "remove-emojis": () => import("@tool/remove-emojis/page"),
+  "remove-extra-spaces": () => import("@tool/remove-extra-spaces/page"),
   "remove-line-breaks": () => import("@tool/remove-line-breaks/page"),
   "remove-pdf-annotations": () => import("@tool/remove-pdf-annotations/page"),
   "remove-pdf-owner-password": () =>

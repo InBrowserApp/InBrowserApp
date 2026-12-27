@@ -1,0 +1,4 @@
+{
+  "name": "Überflüssige Leerzeichen entfernen",
+  "description": "Entferne doppelte Leerzeichen und Leerzeichen am Anfang und Ende jeder Zeile oder Zelle. Ersetze geschützte Leerzeichen und behalte Umbrüche, Leerzeilen und Tabulatoren bei."
+}

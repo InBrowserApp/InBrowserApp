@@ -1,0 +1,21 @@
+{
+  "source": "Texto original",
+  "paste": "Cole texto ou linhas de uma planilha",
+  "sample": "  Detalhes    do pedido  \n\n  Chá   verde  \t  200\u00a0g  \n  Chá   preto  \t  100\u00a0g  ",
+  "example": "Ver exemplo",
+  "clear": "Limpar",
+  "collapse": "Reduzir espaços consecutivos a um só",
+  "trim": "Remover espaços no início e no fim de cada linha ou célula",
+  "nbsp": "Substituir espaços não separáveis",
+  "tabs": "Converter tabulações em espaços",
+  "result": "Texto limpo",
+  "preview": "O texto limpo aparecerá aqui",
+  "unchanged": "Nenhuma alteração com estas configurações.",
+  "removed": "Espaços removidos: {count}",
+  "replaced": "Espaçamento atualizado.",
+  "copy": "Copiar",
+  "copied": "Copiado",
+  "failed": "Não foi possível copiar",
+  "download": "Baixar TXT",
+  "limit": "Use até 100.000 unidades de código UTF-16. Alguns emojis ocupam várias unidades."
+}

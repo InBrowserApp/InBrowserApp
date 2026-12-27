@@ -1,0 +1,4 @@
+{
+  "name": "Eliminar espacios extra",
+  "description": "Elimina espacios dobles y recorta los extremos de cada línea o celda. Sustituye espacios de no separación y conserva saltos de línea, filas vacías y tabulaciones."
+}

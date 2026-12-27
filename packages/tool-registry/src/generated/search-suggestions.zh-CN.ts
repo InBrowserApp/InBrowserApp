@@ -5424,6 +5424,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "去除多余空格",
+    slug: "remove-extra-spaces",
+  },
+  {
+    category: "text",
     name: "去除换行符",
     slug: "remove-line-breaks",
   },

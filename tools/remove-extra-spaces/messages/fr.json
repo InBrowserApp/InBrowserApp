@@ -1,0 +1,21 @@
+{
+  "source": "Texte d’origine",
+  "paste": "Collez du texte ou des lignes d’un tableur",
+  "sample": "  Détail    de la commande  \n\n  Thé   vert  \t  200\u00a0g  \n  Thé   noir  \t  100\u00a0g  ",
+  "example": "Exemple",
+  "clear": "Effacer",
+  "collapse": "Réduire les espaces successives à une seule",
+  "trim": "Supprimer les espaces en début et fin de ligne ou de cellule",
+  "nbsp": "Remplacer les espaces insécables",
+  "tabs": "Convertir les tabulations en espaces",
+  "result": "Texte nettoyé",
+  "preview": "Le texte nettoyé apparaîtra ici",
+  "unchanged": "Aucun changement avec ces réglages.",
+  "removed": "Espaces supprimées : {count}",
+  "replaced": "Espacement mis à jour.",
+  "copy": "Copier",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "download": "Télécharger TXT",
+  "limit": "Limite de 100 000 unités de code UTF-16. Certains émojis en utilisent plusieurs."
+}

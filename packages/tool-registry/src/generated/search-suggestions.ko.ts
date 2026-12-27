@@ -5424,6 +5424,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "불필요한 공백 제거",
+    slug: "remove-extra-spaces",
+  },
+  {
+    category: "text",
     name: "줄바꿈 제거",
     slug: "remove-line-breaks",
   },

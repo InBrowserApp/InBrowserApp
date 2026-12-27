@@ -1,0 +1,21 @@
+{
+  "source": "原文",
+  "paste": "粘贴文本或表格中的行",
+  "sample": "  订单    A102  \n\n  绿茶   GT01  \t  200\u00a0g  \n  红茶   BT02  \t  100\u00a0g  ",
+  "example": "试用示例",
+  "clear": "清空",
+  "collapse": "将连续空格合并为一个",
+  "trim": "去除每行或每个单元格首尾的空格",
+  "nbsp": "替换不间断空格",
+  "tabs": "将制表符转换为空格",
+  "result": "清理后的文本",
+  "preview": "清理后的文本将显示在这里",
+  "unchanged": "按当前设置无需修改。",
+  "removed": "已移除 {count} 个空格",
+  "replaced": "已更新间距。",
+  "copy": "复制",
+  "copied": "已复制",
+  "failed": "复制失败",
+  "download": "下载 TXT",
+  "limit": "最多可输入 100,000 个 UTF-16 代码单元。部分表情符号会占用多个代码单元。"
+}

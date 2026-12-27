@@ -1,0 +1,21 @@
+{
+  "source": "Testo originale",
+  "paste": "Incolla testo o righe di un foglio di calcolo",
+  "sample": "  Dettagli    dell’ordine  \n\n  Tè   verde  \t  200\u00a0g  \n  Tè   nero  \t  100\u00a0g  ",
+  "example": "Esempio",
+  "clear": "Cancella",
+  "collapse": "Riduci gli spazi consecutivi a uno",
+  "trim": "Rimuovi gli spazi iniziali e finali di ogni riga o cella",
+  "nbsp": "Sostituisci gli spazi unificatori",
+  "tabs": "Converti le tabulazioni in spazi",
+  "result": "Testo ripulito",
+  "preview": "Il testo ripulito apparirà qui",
+  "unchanged": "Nessuna modifica con queste impostazioni.",
+  "removed": "Spazi rimossi: {count}",
+  "replaced": "Spaziatura aggiornata.",
+  "copy": "Copia",
+  "copied": "Copiato",
+  "failed": "Impossibile copiare",
+  "download": "Scarica TXT",
+  "limit": "Usa al massimo 100.000 unità di codice UTF-16. Alcune emoji occupano più unità."
+}

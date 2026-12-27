@@ -5424,6 +5424,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "ลบช่องว่างส่วนเกิน",
+    slug: "remove-extra-spaces",
+  },
+  {
+    category: "text",
     name: "ลบการขึ้นบรรทัดใหม่",
     slug: "remove-line-breaks",
   },

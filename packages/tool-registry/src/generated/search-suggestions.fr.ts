@@ -5424,6 +5424,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Supprimer les espaces en trop",
+    slug: "remove-extra-spaces",
+  },
+  {
+    category: "text",
     name: "Supprimer les sauts de ligne",
     slug: "remove-line-breaks",
   },

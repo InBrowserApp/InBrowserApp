@@ -5424,6 +5424,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Buang Ruang Berlebihan",
+    slug: "remove-extra-spaces",
+  },
+  {
+    category: "text",
     name: "Buang Pemisah Baris",
     slug: "remove-line-breaks",
   },

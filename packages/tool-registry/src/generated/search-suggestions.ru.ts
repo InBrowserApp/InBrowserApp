@@ -5424,6 +5424,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Удаление лишних пробелов",
+    slug: "remove-extra-spaces",
+  },
+  {
+    category: "text",
     name: "Удаление разрывов строк",
     slug: "remove-line-breaks",
   },

@@ -1,0 +1,21 @@
+{
+  "source": "Original text",
+  "paste": "Paste text or spreadsheet rows",
+  "sample": "  Order    details  \n\n  Green   tea  \t  2\u00a0boxes  \n  Black   tea  \t  1\u00a0box  ",
+  "example": "Try example",
+  "clear": "Clear",
+  "collapse": "Replace repeated spaces with one",
+  "trim": "Trim spaces around each line or cell",
+  "nbsp": "Replace nonbreaking spaces",
+  "tabs": "Convert tabs to spaces",
+  "result": "Cleaned text",
+  "preview": "Your cleaned text will appear here",
+  "unchanged": "No changes with these settings.",
+  "removed": "Spaces removed: {count}",
+  "replaced": "Spacing updated.",
+  "copy": "Copy",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "download": "Download TXT",
+  "limit": "Use up to 100,000 UTF-16 code units. Some emoji use several units."
+}

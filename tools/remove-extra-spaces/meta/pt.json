@@ -1,0 +1,4 @@
+{
+  "name": "Remover espaços extras",
+  "description": "Remova espaços duplos e espaços no início e no fim de cada linha ou célula. Substitua espaços não separáveis e preserve quebras de linha, linhas vazias e tabulações."
+}

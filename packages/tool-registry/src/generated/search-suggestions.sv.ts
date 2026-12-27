@@ -5424,6 +5424,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Ta bort extra mellanslag",
+    slug: "remove-extra-spaces",
+  },
+  {
+    category: "text",
     name: "Ta bort radbrytningar",
     slug: "remove-line-breaks",
   },

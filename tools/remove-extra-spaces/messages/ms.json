@@ -1,0 +1,21 @@
+{
+  "source": "Teks asal",
+  "paste": "Tampal teks atau baris daripada hamparan",
+  "sample": "  Butiran    pesanan  \n\n  Teh   hijau  \t  200\u00a0g  \n  Teh   hitam  \t  100\u00a0g  ",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "collapse": "Gabungkan ruang berturutan menjadi satu",
+  "trim": "Buang ruang di awal dan akhir setiap baris atau sel",
+  "nbsp": "Gantikan ruang tanpa putus",
+  "tabs": "Tukar tab kepada ruang",
+  "result": "Teks yang dibersihkan",
+  "preview": "Teks yang dibersihkan akan dipaparkan di sini",
+  "unchanged": "Tiada perubahan dengan tetapan ini.",
+  "removed": "Ruang yang dibuang: {count}",
+  "replaced": "Jarak dikemas kini.",
+  "copy": "Salin",
+  "copied": "Disalin",
+  "failed": "Tidak dapat menyalin",
+  "download": "Muat turun TXT",
+  "limit": "Had input ialah 100,000 unit kod UTF-16. Sesetengah emoji menggunakan beberapa unit."
+}

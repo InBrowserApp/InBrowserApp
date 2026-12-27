@@ -1,0 +1,4 @@
+{
+  "name": "Rimuovi spazi in eccesso",
+  "description": "Elimina gli spazi doppi e quelli all’inizio e alla fine di ogni riga o cella. Sostituisci gli spazi unificatori mantenendo gli a capo, le righe vuote e le tabulazioni."
+}

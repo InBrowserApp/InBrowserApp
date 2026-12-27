@@ -1,0 +1,4 @@
+{
+  "name": "Xóa khoảng trắng thừa",
+  "description": "Xóa khoảng trắng lặp và khoảng trắng ở đầu, cuối mỗi dòng hoặc ô. Thay khoảng trắng không ngắt mà vẫn giữ dấu xuống dòng, hàng trống và ký tự tab."
+}

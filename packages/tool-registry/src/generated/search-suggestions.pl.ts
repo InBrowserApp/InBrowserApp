@@ -5424,6 +5424,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Usuwanie zbędnych spacji",
+    slug: "remove-extra-spaces",
+  },
+  {
+    category: "text",
     name: "Usuwanie podziałów wierszy",
     slug: "remove-line-breaks",
   },

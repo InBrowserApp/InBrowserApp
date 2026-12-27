@@ -1,0 +1,21 @@
+{
+  "source": "Originaltext",
+  "paste": "Klistra in text eller rader från ett kalkylblad",
+  "sample": "  Detaljer    om beställningen  \n\n  Grönt   te  \t  200\u00a0g  \n  Svart   te  \t  100\u00a0g  ",
+  "example": "Exempel",
+  "clear": "Rensa",
+  "collapse": "Ersätt flera mellanslag i följd med ett",
+  "trim": "Ta bort mellanslag i början och slutet av varje rad eller cell",
+  "nbsp": "Ersätt hårda mellanslag",
+  "tabs": "Gör om tabbar till mellanslag",
+  "result": "Rensad text",
+  "preview": "Den rensade texten visas här",
+  "unchanged": "Inga ändringar med de här inställningarna.",
+  "removed": "Borttagna mellanslag: {count}",
+  "replaced": "Mellanrummen har uppdaterats.",
+  "copy": "Kopiera",
+  "copied": "Kopierat",
+  "failed": "Det gick inte att kopiera",
+  "download": "Ladda ner TXT",
+  "limit": "Använd högst 100 000 UTF-16-kodenheter. Vissa emojier tar upp flera enheter."
+}

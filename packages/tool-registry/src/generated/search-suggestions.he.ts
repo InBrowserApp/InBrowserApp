@@ -5424,6 +5424,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "הסרת רווחים מיותרים",
+    slug: "remove-extra-spaces",
+  },
+  {
+    category: "text",
     name: "הסרת מעברי שורה",
     slug: "remove-line-breaks",
   },

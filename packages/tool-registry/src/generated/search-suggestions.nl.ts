@@ -5424,6 +5424,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Overbodige spaties verwijderen",
+    slug: "remove-extra-spaces",
+  },
+  {
+    category: "text",
     name: "Regeleinden verwijderen",
     slug: "remove-line-breaks",
   },
