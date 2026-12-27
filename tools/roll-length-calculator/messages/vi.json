@@ -1,0 +1,19 @@
+{
+  "solve": "Tính",
+  "length": "Chiều dài cuộn",
+  "outer": "Đường kính cuộn",
+  "core": "Đường kính lõi",
+  "thickness": "Độ dày vật liệu",
+  "unit": "Đơn vị",
+  "hint": "Đo đến mặt ngoài của lõi. Nhập 0 nếu không có lõi.",
+  "build": "Độ dày cuộn theo bán kính",
+  "positive": "Nhập số lớn hơn 0.",
+  "nonnegative": "Nhập 0 hoặc số dương.",
+  "smaller": "Đường kính cuộn phải lớn hơn hoặc bằng đường kính lõi.",
+  "emptyRoll": "Để tính độ dày, đường kính cuộn phải lớn hơn đường kính lõi.",
+  "example": "Tải ví dụ",
+  "clear": "Xóa",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

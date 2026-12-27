@@ -1,0 +1,19 @@
+{
+  "solve": "Berechnen",
+  "length": "Rollenlänge",
+  "outer": "Rollendurchmesser",
+  "core": "Kerndurchmesser",
+  "thickness": "Materialstärke",
+  "unit": "Einheit",
+  "hint": "Miss bis zur Außenseite des Kerns. Gib 0 für eine Rolle ohne Kern ein.",
+  "build": "Radiale Wickelstärke",
+  "positive": "Gib eine Zahl größer als null ein.",
+  "nonnegative": "Gib null oder eine positive Zahl ein.",
+  "smaller": "Der Rollendurchmesser muss mindestens so groß wie der Kerndurchmesser sein.",
+  "emptyRoll": "Für die Materialstärke muss der Rollendurchmesser größer als der Kerndurchmesser sein.",
+  "example": "Beispiel laden",
+  "clear": "Zurücksetzen",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

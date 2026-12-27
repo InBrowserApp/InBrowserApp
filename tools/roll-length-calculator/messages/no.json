@@ -1,0 +1,19 @@
+{
+  "solve": "Beregn",
+  "length": "Rullengde",
+  "outer": "Rulldiameter",
+  "core": "Kjernediameter",
+  "thickness": "Materialtykkelse",
+  "unit": "Enhet",
+  "hint": "Mål til utsiden av kjernen. Bruk 0 for en rull uten kjerne.",
+  "build": "Radiell viklingstykkelse",
+  "positive": "Skriv inn et tall større enn null.",
+  "nonnegative": "Skriv inn null eller et positivt tall.",
+  "smaller": "Rulldiameteren må være minst like stor som kjernediameteren.",
+  "emptyRoll": "For å beregne tykkelsen må rulldiameteren være større enn kjernediameteren.",
+  "example": "Last inn eksempel",
+  "clear": "Tøm",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

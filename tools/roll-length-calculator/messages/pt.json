@@ -1,0 +1,19 @@
+{
+  "solve": "Calcular",
+  "length": "Comprimento do rolo",
+  "outer": "Diâmetro do rolo",
+  "core": "Diâmetro do núcleo",
+  "thickness": "Espessura do material",
+  "unit": "Unidade",
+  "hint": "Meça até ao exterior do núcleo. Use 0 para um rolo sem núcleo.",
+  "build": "Espessura radial enrolada",
+  "positive": "Introduza um número maior que zero.",
+  "nonnegative": "Introduza zero ou um número positivo.",
+  "smaller": "O diâmetro do rolo deve ser pelo menos igual ao do núcleo.",
+  "emptyRoll": "Para calcular a espessura, o diâmetro do rolo deve ser maior que o do núcleo.",
+  "example": "Carregar exemplo",
+  "clear": "Limpar",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

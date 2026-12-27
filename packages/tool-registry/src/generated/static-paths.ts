@@ -102490,6 +102490,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "roll-length-calculator",
+    language: "ar",
+  },
+  {
+    slug: "roll-length-calculator",
+    language: "de",
+  },
+  {
+    slug: "roll-length-calculator",
+    language: "en",
+  },
+  {
+    slug: "roll-length-calculator",
+    language: "es",
+  },
+  {
+    slug: "roll-length-calculator",
+    language: "fr",
+  },
+  {
+    slug: "roll-length-calculator",
+    language: "he",
+  },
+  {
+    slug: "roll-length-calculator",
+    language: "hi",
+  },
+  {
+    slug: "roll-length-calculator",
+    language: "id",
+  },
+  {
+    slug: "roll-length-calculator",
+    language: "it",
+  },
+  {
+    slug: "roll-length-calculator",
+    language: "ja",
+  },
+  {
+    slug: "roll-length-calculator",
+    language: "ko",
+  },
+  {
+    slug: "roll-length-calculator",
+    language: "ms",
+  },
+  {
+    slug: "roll-length-calculator",
+    language: "nl",
+  },
+  {
+    slug: "roll-length-calculator",
+    language: "no",
+  },
+  {
+    slug: "roll-length-calculator",
+    language: "pl",
+  },
+  {
+    slug: "roll-length-calculator",
+    language: "pt",
+  },
+  {
+    slug: "roll-length-calculator",
+    language: "ru",
+  },
+  {
+    slug: "roll-length-calculator",
+    language: "sv",
+  },
+  {
+    slug: "roll-length-calculator",
+    language: "th",
+  },
+  {
+    slug: "roll-length-calculator",
+    language: "tr",
+  },
+  {
+    slug: "roll-length-calculator",
+    language: "vi",
+  },
+  {
+    slug: "roll-length-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "roll-length-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "roman-numeral-converter",
     language: "ar",
   },

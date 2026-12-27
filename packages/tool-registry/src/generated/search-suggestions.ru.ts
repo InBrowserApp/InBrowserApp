@@ -5574,6 +5574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Калькулятор длины рулона",
+    slug: "roll-length-calculator",
+  },
+  {
+    category: "math",
     name: "Конвертер Арабские ↔ Римские цифры",
     slug: "roman-numeral-converter",
   },

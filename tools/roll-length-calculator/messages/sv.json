@@ -1,0 +1,19 @@
+{
+  "solve": "Beräkna",
+  "length": "Rulllängd",
+  "outer": "Rulldiameter",
+  "core": "Hylsans diameter",
+  "thickness": "Materialtjocklek",
+  "unit": "Enhet",
+  "hint": "Mät till hylsans utsida. Ange 0 för en rulle utan hylsa.",
+  "build": "Radiell lindningstjocklek",
+  "positive": "Ange ett tal större än noll.",
+  "nonnegative": "Ange noll eller ett positivt tal.",
+  "smaller": "Rulldiametern måste vara minst lika stor som hylsans diameter.",
+  "emptyRoll": "För att beräkna tjockleken måste rulldiametern vara större än hylsans diameter.",
+  "example": "Ladda exempel",
+  "clear": "Rensa",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

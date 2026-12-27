@@ -5574,6 +5574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "卷材长度计算器",
+    slug: "roll-length-calculator",
+  },
+  {
+    category: "math",
     name: "罗马数字 ↔ 阿拉伯数字转换器",
     slug: "roman-numeral-converter",
   },

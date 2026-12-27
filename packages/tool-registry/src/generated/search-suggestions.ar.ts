@@ -5574,6 +5574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "حاسبة طول اللفة",
+    slug: "roll-length-calculator",
+  },
+  {
+    category: "math",
     name: "محول الأرقام العربية ↔ الرومانية",
     slug: "roman-numeral-converter",
   },

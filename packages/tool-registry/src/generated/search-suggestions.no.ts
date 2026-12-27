@@ -5574,6 +5574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Rullengdekalkulator",
+    slug: "roll-length-calculator",
+  },
+  {
+    category: "math",
     name: "Arabisk ↔ Romersk Konverterer",
     slug: "roman-numeral-converter",
   },

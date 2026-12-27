@@ -1,0 +1,19 @@
+{
+  "solve": "Berekenen",
+  "length": "Rollengte",
+  "outer": "Roldiameter",
+  "core": "Kerndiameter",
+  "thickness": "Materiaaldikte",
+  "unit": "Eenheid",
+  "hint": "Meet tot de buitenkant van de kern. Gebruik 0 voor een rol zonder kern.",
+  "build": "Radiale wikkeldikte",
+  "positive": "Voer een getal groter dan nul in.",
+  "nonnegative": "Voer nul of een positief getal in.",
+  "smaller": "De roldiameter moet minstens gelijk zijn aan de kerndiameter.",
+  "emptyRoll": "Voor de dikte moet de roldiameter groter zijn dan de kerndiameter.",
+  "example": "Voorbeeld laden",
+  "clear": "Wissen",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

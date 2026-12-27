@@ -1,0 +1,19 @@
+{
+  "solve": "Hesapla",
+  "length": "Rulo uzunluğu",
+  "outer": "Rulo çapı",
+  "core": "Masura çapı",
+  "thickness": "Malzeme kalınlığı",
+  "unit": "Birim",
+  "hint": "Masuranın dış çapını ölçün. Masurasız rulo için 0 girin.",
+  "build": "Sarılı malzemenin radyal kalınlığı",
+  "positive": "Sıfırdan büyük bir sayı girin.",
+  "nonnegative": "Sıfır veya pozitif bir sayı girin.",
+  "smaller": "Rulo çapı masura çapına eşit veya ondan büyük olmalıdır.",
+  "emptyRoll": "Kalınlığı hesaplamak için rulo çapı masura çapından büyük olmalıdır.",
+  "example": "Örneği yükle",
+  "clear": "Temizle",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}

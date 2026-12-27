@@ -1121,6 +1121,7 @@
     "@tool/robots-txt-generator": "workspace:*",
     "@tool/robots-txt-tester": "workspace:*",
     "@tool/roi-calculator": "workspace:*",
+    "@tool/roll-length-calculator": "workspace:*",
     "@tool/roman-numeral-converter": "workspace:*",
     "@tool/roof-pitch-calculator": "workspace:*",
     "@tool/room-layout-planner": "workspace:*",

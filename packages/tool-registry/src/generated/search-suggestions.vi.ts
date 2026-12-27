@@ -5574,6 +5574,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Công cụ tính chiều dài cuộn",
+    slug: "roll-length-calculator",
+  },
+  {
+    category: "math",
     name: "Trình Chuyển Đổi Ả Rập ↔ La Mã",
     slug: "roman-numeral-converter",
   },

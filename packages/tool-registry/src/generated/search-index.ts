@@ -145110,6 +145110,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "roll-length-calculator",
+    category: "math",
+    secondaryCategories: ["3d-cad"],
+    icon: "disc",
+    tags: [
+      "roll length calculator",
+      "roll diameter",
+      "roll thickness",
+      "core diameter",
+      "paper roll",
+      "film roll",
+      "tape length",
+      "web thickness",
+      "winding",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة طول اللفة",
+        description:
+          "قدّر طول الورق أو الفيلم أو الشريط المتبقي على اللفة دون فكها. احسب الطول المتبقي أو قطر اللفة أو سمك المادة.",
+      },
+      de: {
+        name: "Rollenlängenrechner",
+        description:
+          "Schätze die verbleibende Länge von Papier, Folie oder Klebeband auf einer Rolle, ohne sie abzuwickeln. Berechne Länge, Rollendurchmesser oder Materialstärke.",
+      },
+      en: {
+        name: "Roll Length Calculator",
+        description:
+          "Estimate how much paper, film or tape is left on a roll without unwinding it. Calculate remaining length, roll diameter or material thickness.",
+      },
+      es: {
+        name: "Calculadora de longitud de rollo",
+        description:
+          "Calcula cuánto papel, película o cinta queda en un rollo sin desenrollarlo. Calcula la longitud restante, el diámetro o el grosor del material.",
+      },
+      fr: {
+        name: "Calculateur de longueur de rouleau",
+        description:
+          "Estimez la longueur de papier, de film ou de ruban restant sur un rouleau sans le dérouler. Calculez la longueur restante, le diamètre ou l’épaisseur du matériau.",
+      },
+      he: {
+        name: "מחשבון אורך גליל",
+        description:
+          "הערכת אורך הנייר, היריעה או הסרט שנותר בגליל בלי לפרוש אותו. אפשר לחשב את האורך שנותר, את קוטר הגליל או את עובי החומר.",
+      },
+      hi: {
+        name: "रोल लंबाई कैलकुलेटर",
+        description:
+          "रोल खोले बिना बचे हुए कागज़, फिल्म या टेप की लंबाई का अनुमान लगाएं। बची लंबाई, रोल का व्यास या सामग्री की मोटाई निकालें।",
+      },
+      id: {
+        name: "Kalkulator Panjang Gulungan",
+        description:
+          "Perkirakan sisa panjang kertas, film, atau pita tanpa membuka gulungan. Hitung panjang tersisa, diameter gulungan, atau ketebalan bahan.",
+      },
+      it: {
+        name: "Calcolatore della lunghezza del rotolo",
+        description:
+          "Stima la quantità di carta, pellicola o nastro rimasta su un rotolo senza svolgerlo. Calcola la lunghezza residua, il diametro o lo spessore del materiale.",
+      },
+      ja: {
+        name: "ロール長さ計算機",
+        description:
+          "紙やフィルム、テープを巻いたまま残りの長さを推定します。残りの長さ、ロール径、材料の厚さを計算できます。",
+      },
+      ko: {
+        name: "롤 길이 계산기",
+        description:
+          "종이, 필름, 테이프를 풀지 않고 남은 길이를 추정합니다. 남은 길이, 롤 지름 또는 재료 두께를 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Panjang Gulungan",
+        description:
+          "Anggarkan baki panjang kertas, filem atau pita tanpa membuka gulungan. Kira baki panjang, diameter gulungan atau ketebalan bahan.",
+      },
+      nl: {
+        name: "Rollengtecalculator",
+        description:
+          "Schat hoeveel papier, folie of tape op een rol over is zonder die af te rollen. Bereken de resterende lengte, roldiameter of materiaaldikte.",
+      },
+      no: {
+        name: "Rullengdekalkulator",
+        description:
+          "Anslå hvor mye papir, film eller tape som er igjen på en rull uten å rulle den ut. Beregn gjenværende lengde, rulldiameter eller materialtykkelse.",
+      },
+      pl: {
+        name: "Kalkulator długości rolki",
+        description:
+          "Oszacuj ilość papieru, folii lub taśmy pozostałą na rolce bez jej rozwijania. Oblicz pozostałą długość, średnicę rolki lub grubość materiału.",
+      },
+      pt: {
+        name: "Calculadora de comprimento de rolo",
+        description:
+          "Estime quanto papel, filme ou fita resta num rolo sem o desenrolar. Calcule o comprimento restante, o diâmetro ou a espessura do material.",
+      },
+      ru: {
+        name: "Калькулятор длины рулона",
+        description:
+          "Оцените остаток бумаги, плёнки или ленты в рулоне, не разматывая его. Рассчитайте оставшуюся длину, диаметр рулона или толщину материала.",
+      },
+      sv: {
+        name: "Rulllängdskalkylator",
+        description:
+          "Uppskatta hur mycket papper, film eller tejp som finns kvar på en rulle utan att rulla ut den. Beräkna återstående längd, rulldiameter eller materialtjocklek.",
+      },
+      th: {
+        name: "เครื่องคำนวณความยาวม้วน",
+        description:
+          "ประมาณความยาวกระดาษ ฟิล์ม หรือเทปที่เหลือโดยไม่ต้องคลี่ม้วน คำนวณความยาวที่เหลือ เส้นผ่านศูนย์กลางม้วน หรือความหนาของวัสดุ",
+      },
+      tr: {
+        name: "Rulo Uzunluğu Hesaplama",
+        description:
+          "Ruloyu açmadan kalan kâğıt, film veya bant miktarını tahmin edin. Kalan uzunluğu, rulo çapını veya malzeme kalınlığını hesaplayın.",
+      },
+      vi: {
+        name: "Công cụ tính chiều dài cuộn",
+        description:
+          "Ước tính chiều dài giấy, màng hoặc băng keo còn lại mà không cần tháo cuộn. Tính chiều dài còn lại, đường kính cuộn hoặc độ dày vật liệu.",
+      },
+      "zh-CN": {
+        name: "卷材长度计算器",
+        description:
+          "无需展开卷材即可估算剩余纸张、薄膜或胶带的长度。计算剩余长度、卷径或材料厚度。",
+      },
+      "zh-TW": {
+        name: "捲材長度計算機",
+        description:
+          "不必展開捲材即可估算剩餘紙張、薄膜或膠帶的長度。計算剩餘長度、捲徑或材料厚度。",
+      },
+    },
+  },
+  {
     slug: "roman-numeral-converter",
     category: "math",
     icon: "binary",

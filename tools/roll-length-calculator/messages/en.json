@@ -1,0 +1,19 @@
+{
+  "solve": "Calculate",
+  "length": "Roll length",
+  "outer": "Roll diameter",
+  "core": "Core diameter",
+  "thickness": "Material thickness",
+  "unit": "Unit",
+  "hint": "Measure to the outside of the core. Use 0 for a solid roll.",
+  "build": "Radial thickness",
+  "positive": "Enter a number greater than zero.",
+  "nonnegative": "Enter zero or a positive number.",
+  "smaller": "The roll diameter must be at least the core diameter.",
+  "emptyRoll": "To find thickness, the roll diameter must exceed the core diameter.",
+  "example": "Load example",
+  "clear": "Clear",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}
