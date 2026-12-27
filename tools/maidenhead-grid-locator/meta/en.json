@@ -1,0 +1,4 @@
+{
+  "name": "Maidenhead Grid Locator",
+  "description": "Convert GPS coordinates to a Maidenhead grid square or find the center and bounds of a locator. Estimate distance and bearing between two amateur radio grids."
+}

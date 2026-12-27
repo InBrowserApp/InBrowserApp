@@ -3988,6 +3988,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "magnet-link-viewer",
   },
   {
+    category: "geo",
+    name: "Maidenhead-lokator",
+    slug: "maidenhead-grid-locator",
+  },
+  {
     category: "misc",
     name: "Skriv ut adressetiketter",
     slug: "mailing-label-printer",
