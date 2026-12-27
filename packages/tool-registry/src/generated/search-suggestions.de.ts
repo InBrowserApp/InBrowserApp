@@ -64,6 +64,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Stichprobenrechner für A/B-Tests",
+    slug: "ab-test-sample-size-calculator",
+  },
+  {
+    category: "math",
     name: "A/B-Test-Signifikanzrechner",
     slug: "ab-test-significance-calculator",
   },

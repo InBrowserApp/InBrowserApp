@@ -64,6 +64,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calculateur de taille d’échantillon pour test A/B",
+    slug: "ab-test-sample-size-calculator",
+  },
+  {
+    category: "math",
     name: "Calculateur de significativité des tests A/B",
     slug: "ab-test-significance-calculator",
   },

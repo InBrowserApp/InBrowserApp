@@ -19,6 +19,7 @@
     "@tool/3mf-viewer": "workspace:*",
     "@tool/555-timer-calculator": "workspace:*",
     "@tool/7z-to-zip-converter": "workspace:*",
+    "@tool/ab-test-sample-size-calculator": "workspace:*",
     "@tool/ab-test-significance-calculator": "workspace:*",
     "@tool/aba-routing-number-validator": "workspace:*",
     "@tool/abc-inventory-analysis": "workspace:*",

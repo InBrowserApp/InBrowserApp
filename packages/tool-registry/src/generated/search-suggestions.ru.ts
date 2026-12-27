@@ -64,6 +64,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Калькулятор размера выборки для A/B-теста",
+    slug: "ab-test-sample-size-calculator",
+  },
+  {
+    category: "math",
     name: "Калькулятор значимости A/B-теста",
     slug: "ab-test-significance-calculator",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de taille d’échantillon pour test A/B",
+  "description": "Planifiez un test A/B pour deux taux de conversion. Estimez le nombre de visiteurs par variante, la taille totale et les jours nécessaires selon la puissance et le seuil de signification choisis."
+}

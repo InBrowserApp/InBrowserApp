@@ -64,6 +64,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "A/B Testi Örneklem Büyüklüğü Hesaplayıcı",
+    slug: "ab-test-sample-size-calculator",
+  },
+  {
+    category: "math",
     name: "A/B Testi Anlamlılık Hesaplayıcı",
     slug: "ab-test-significance-calculator",
   },

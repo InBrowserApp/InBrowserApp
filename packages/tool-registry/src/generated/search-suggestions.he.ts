@@ -64,6 +64,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "מחשבון גודל מדגם למבחן A/B",
+    slug: "ab-test-sample-size-calculator",
+  },
+  {
+    category: "math",
     name: "מחשבון מובהקות למבחן A/B",
     slug: "ab-test-significance-calculator",
   },

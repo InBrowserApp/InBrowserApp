@@ -1612,6 +1612,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["archive-viewer", "rar-to-zip-converter"],
   },
   {
+    slug: "ab-test-sample-size-calculator",
+    category: "math",
+    icon: "split",
+    tags: [
+      "A/B test sample size",
+      "statistical power",
+      "minimum detectable effect",
+      "conversion rate",
+      "two proportions",
+      "split test duration",
+      "visitors per variant",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة حجم عينة اختبار A/B",
+        description:
+          "خطط لاختبار A/B لمعدلَي تحويل. قدّر عدد الزوار لكل نسخة وإجمالي حجم العينة وأيام الزيارات وفق القوة الإحصائية ومستوى الدلالة المختارين.",
+      },
+      de: {
+        name: "Stichprobenrechner für A/B-Tests",
+        description:
+          "Planen Sie einen A/B-Test für zwei Konversionsraten. Schätzen Sie Besucher pro Variante, Gesamtstichprobe und benötigte Tage für die gewählte Teststärke und das Signifikanzniveau.",
+      },
+      en: {
+        name: "A/B Test Sample Size Calculator",
+        description:
+          "Plan an A/B test for two conversion rates. Estimate visitors per variant, total sample size and days of traffic for your chosen power and significance level.",
+      },
+      es: {
+        name: "Calculadora de tamaño de muestra para pruebas A/B",
+        description:
+          "Planifica una prueba A/B para dos tasas de conversión. Estima visitantes por variante, tamaño total de la muestra y días de tráfico según la potencia y el nivel de significación elegidos.",
+      },
+      fr: {
+        name: "Calculateur de taille d’échantillon pour test A/B",
+        description:
+          "Planifiez un test A/B pour deux taux de conversion. Estimez le nombre de visiteurs par variante, la taille totale et les jours nécessaires selon la puissance et le seuil de signification choisis.",
+      },
+      he: {
+        name: "מחשבון גודל מדגם למבחן A/B",
+        description:
+          "תכננו מבחן A/B לשני שיעורי המרה. העריכו את מספר המבקרים לכל גרסה, גודל המדגם הכולל וימי התנועה לפי העוצמה ורמת המובהקות שבחרתם.",
+      },
+      hi: {
+        name: "A/B परीक्षण के लिए नमूना आकार कैलकुलेटर",
+        description:
+          "दो रूपांतरण दरों के A/B परीक्षण की योजना बनाएं। चुनी गई सांख्यिकीय शक्ति और सार्थकता स्तर पर हर वेरिएंट के विज़िटर, कुल नमूना आकार और ट्रैफ़िक के दिन का अनुमान लगाएं।",
+      },
+      id: {
+        name: "Kalkulator Ukuran Sampel Uji A/B",
+        description:
+          "Rencanakan uji A/B untuk dua tingkat konversi. Perkirakan pengunjung per varian, ukuran sampel total, dan jumlah hari berdasarkan kuasa uji dan tingkat signifikansi yang dipilih.",
+      },
+      it: {
+        name: "Calcolatore della dimensione del campione per test A/B",
+        description:
+          "Pianifica un test A/B per due tassi di conversione. Stima visitatori per variante, campione totale e giorni di traffico in base alla potenza e al livello di significatività scelti.",
+      },
+      ja: {
+        name: "A/Bテストのサンプルサイズ計算",
+        description:
+          "2つのコンバージョン率を比較するA/Bテストを計画します。検出力と有意水準から、各パターンの訪問者数、総サンプル数、必要日数を推定します。",
+      },
+      ko: {
+        name: "A/B 테스트 표본 크기 계산기",
+        description:
+          "두 전환율을 비교하는 A/B 테스트를 계획하세요. 선택한 검정력과 유의수준에 따라 변형별 방문자 수, 전체 표본 크기와 필요 일수를 추정합니다.",
+      },
+      ms: {
+        name: "Kalkulator Saiz Sampel Ujian A/B",
+        description:
+          "Rancang ujian A/B untuk dua kadar penukaran. Anggarkan pelawat setiap varian, jumlah saiz sampel dan bilangan hari berdasarkan kuasa dan aras keertian yang dipilih.",
+      },
+      nl: {
+        name: "Steekproefcalculator voor A/B-tests",
+        description:
+          "Plan een A/B-test voor twee conversiepercentages. Schat bezoekers per variant, de totale steekproef en het aantal dagen bij het gekozen onderscheidingsvermogen en significantieniveau.",
+      },
+      no: {
+        name: "Utvalgsstørrelseskalkulator for A/B-tester",
+        description:
+          "Planlegg en A/B-test for to konverteringsrater. Beregn antall besøkende per variant, samlet utvalgsstørrelse og antall dager med valgt statistisk styrke og signifikansnivå.",
+      },
+      pl: {
+        name: "Kalkulator wielkości próby testu A/B",
+        description:
+          "Zaplanuj test A/B dla dwóch współczynników konwersji. Oszacuj liczbę użytkowników na wariant, łączną wielkość próby i liczbę dni ruchu dla wybranej mocy i poziomu istotności.",
+      },
+      pt: {
+        name: "Calculadora de tamanho de amostra para teste A/B",
+        description:
+          "Planeie um teste A/B para duas taxas de conversão. Estime visitantes por variante, tamanho total da amostra e dias de tráfego para o poder e nível de significância escolhidos.",
+      },
+      ru: {
+        name: "Калькулятор размера выборки для A/B-теста",
+        description:
+          "Спланируйте A/B-тест двух коэффициентов конверсии. Оцените число посетителей на вариант, общий размер выборки и длительность набора при выбранных мощности и уровне значимости.",
+      },
+      sv: {
+        name: "Stickprovsräknare för A/B-tester",
+        description:
+          "Planera ett A/B-test för två konverteringsgrader. Uppskatta besökare per variant, total stickprovsstorlek och antal dagar med vald statistisk styrka och signifikansnivå.",
+      },
+      th: {
+        name: "เครื่องคำนวณขนาดตัวอย่างสำหรับการทดสอบ A/B",
+        description:
+          "วางแผนการทดสอบ A/B สำหรับอัตราการแปลงสองค่า โดยประมาณจำนวนผู้เข้าชมต่อรูปแบบ ขนาดตัวอย่างทั้งหมด และจำนวนวันตามอำนาจการทดสอบและระดับนัยสำคัญที่เลือก",
+      },
+      tr: {
+        name: "A/B Testi Örneklem Büyüklüğü Hesaplayıcı",
+        description:
+          "İki dönüşüm oranı için A/B testi planlayın. Seçtiğiniz güç ve anlamlılık düzeyine göre varyant başına ziyaretçi sayısını, toplam örneklem büyüklüğünü ve trafik günlerini tahmin edin.",
+      },
+      vi: {
+        name: "Công cụ tính cỡ mẫu kiểm thử A/B",
+        description:
+          "Lập kế hoạch kiểm thử A/B cho hai tỷ lệ chuyển đổi. Ước tính số khách mỗi biến thể, tổng cỡ mẫu và số ngày cần thiết theo sức mạnh thống kê và mức ý nghĩa đã chọn.",
+      },
+      "zh-CN": {
+        name: "A/B 测试样本量计算器",
+        description:
+          "规划两种转化率的 A/B 测试。根据选定的检验效能和显著性水平，估算每个版本的访客数、总样本量和所需天数。",
+      },
+      "zh-TW": {
+        name: "A/B 測試樣本數計算器",
+        description:
+          "規劃兩個轉換率的 A/B 測試。依選定的檢定力和顯著水準，估算各版本訪客數、總樣本數與所需天數。",
+      },
+    },
+    relatedGroups: ["data-statistics"],
+    relatedTools: [
+      "ab-test-significance-calculator",
+      "percentage-change-calculator",
+      "survey-sample-size-calculator",
+    ],
+  },
+  {
     slug: "ab-test-significance-calculator",
     category: "math",
     icon: "split",
@@ -199998,6 +200135,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["archive-files"],
     relatedTools: ["archive-viewer", "rar-to-zip-converter"],
+  },
+  "ab-test-sample-size-calculator": {
+    slug: "ab-test-sample-size-calculator",
+    category: "math",
+    icon: "split",
+    tags: [
+      "A/B test sample size",
+      "statistical power",
+      "minimum detectable effect",
+      "conversion rate",
+      "two proportions",
+      "split test duration",
+      "visitors per variant",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة حجم عينة اختبار A/B",
+        description:
+          "خطط لاختبار A/B لمعدلَي تحويل. قدّر عدد الزوار لكل نسخة وإجمالي حجم العينة وأيام الزيارات وفق القوة الإحصائية ومستوى الدلالة المختارين.",
+      },
+      de: {
+        name: "Stichprobenrechner für A/B-Tests",
+        description:
+          "Planen Sie einen A/B-Test für zwei Konversionsraten. Schätzen Sie Besucher pro Variante, Gesamtstichprobe und benötigte Tage für die gewählte Teststärke und das Signifikanzniveau.",
+      },
+      en: {
+        name: "A/B Test Sample Size Calculator",
+        description:
+          "Plan an A/B test for two conversion rates. Estimate visitors per variant, total sample size and days of traffic for your chosen power and significance level.",
+      },
+      es: {
+        name: "Calculadora de tamaño de muestra para pruebas A/B",
+        description:
+          "Planifica una prueba A/B para dos tasas de conversión. Estima visitantes por variante, tamaño total de la muestra y días de tráfico según la potencia y el nivel de significación elegidos.",
+      },
+      fr: {
+        name: "Calculateur de taille d’échantillon pour test A/B",
+        description:
+          "Planifiez un test A/B pour deux taux de conversion. Estimez le nombre de visiteurs par variante, la taille totale et les jours nécessaires selon la puissance et le seuil de signification choisis.",
+      },
+      he: {
+        name: "מחשבון גודל מדגם למבחן A/B",
+        description:
+          "תכננו מבחן A/B לשני שיעורי המרה. העריכו את מספר המבקרים לכל גרסה, גודל המדגם הכולל וימי התנועה לפי העוצמה ורמת המובהקות שבחרתם.",
+      },
+      hi: {
+        name: "A/B परीक्षण के लिए नमूना आकार कैलकुलेटर",
+        description:
+          "दो रूपांतरण दरों के A/B परीक्षण की योजना बनाएं। चुनी गई सांख्यिकीय शक्ति और सार्थकता स्तर पर हर वेरिएंट के विज़िटर, कुल नमूना आकार और ट्रैफ़िक के दिन का अनुमान लगाएं।",
+      },
+      id: {
+        name: "Kalkulator Ukuran Sampel Uji A/B",
+        description:
+          "Rencanakan uji A/B untuk dua tingkat konversi. Perkirakan pengunjung per varian, ukuran sampel total, dan jumlah hari berdasarkan kuasa uji dan tingkat signifikansi yang dipilih.",
+      },
+      it: {
+        name: "Calcolatore della dimensione del campione per test A/B",
+        description:
+          "Pianifica un test A/B per due tassi di conversione. Stima visitatori per variante, campione totale e giorni di traffico in base alla potenza e al livello di significatività scelti.",
+      },
+      ja: {
+        name: "A/Bテストのサンプルサイズ計算",
+        description:
+          "2つのコンバージョン率を比較するA/Bテストを計画します。検出力と有意水準から、各パターンの訪問者数、総サンプル数、必要日数を推定します。",
+      },
+      ko: {
+        name: "A/B 테스트 표본 크기 계산기",
+        description:
+          "두 전환율을 비교하는 A/B 테스트를 계획하세요. 선택한 검정력과 유의수준에 따라 변형별 방문자 수, 전체 표본 크기와 필요 일수를 추정합니다.",
+      },
+      ms: {
+        name: "Kalkulator Saiz Sampel Ujian A/B",
+        description:
+          "Rancang ujian A/B untuk dua kadar penukaran. Anggarkan pelawat setiap varian, jumlah saiz sampel dan bilangan hari berdasarkan kuasa dan aras keertian yang dipilih.",
+      },
+      nl: {
+        name: "Steekproefcalculator voor A/B-tests",
+        description:
+          "Plan een A/B-test voor twee conversiepercentages. Schat bezoekers per variant, de totale steekproef en het aantal dagen bij het gekozen onderscheidingsvermogen en significantieniveau.",
+      },
+      no: {
+        name: "Utvalgsstørrelseskalkulator for A/B-tester",
+        description:
+          "Planlegg en A/B-test for to konverteringsrater. Beregn antall besøkende per variant, samlet utvalgsstørrelse og antall dager med valgt statistisk styrke og signifikansnivå.",
+      },
+      pl: {
+        name: "Kalkulator wielkości próby testu A/B",
+        description:
+          "Zaplanuj test A/B dla dwóch współczynników konwersji. Oszacuj liczbę użytkowników na wariant, łączną wielkość próby i liczbę dni ruchu dla wybranej mocy i poziomu istotności.",
+      },
+      pt: {
+        name: "Calculadora de tamanho de amostra para teste A/B",
+        description:
+          "Planeie um teste A/B para duas taxas de conversão. Estime visitantes por variante, tamanho total da amostra e dias de tráfego para o poder e nível de significância escolhidos.",
+      },
+      ru: {
+        name: "Калькулятор размера выборки для A/B-теста",
+        description:
+          "Спланируйте A/B-тест двух коэффициентов конверсии. Оцените число посетителей на вариант, общий размер выборки и длительность набора при выбранных мощности и уровне значимости.",
+      },
+      sv: {
+        name: "Stickprovsräknare för A/B-tester",
+        description:
+          "Planera ett A/B-test för två konverteringsgrader. Uppskatta besökare per variant, total stickprovsstorlek och antal dagar med vald statistisk styrka och signifikansnivå.",
+      },
+      th: {
+        name: "เครื่องคำนวณขนาดตัวอย่างสำหรับการทดสอบ A/B",
+        description:
+          "วางแผนการทดสอบ A/B สำหรับอัตราการแปลงสองค่า โดยประมาณจำนวนผู้เข้าชมต่อรูปแบบ ขนาดตัวอย่างทั้งหมด และจำนวนวันตามอำนาจการทดสอบและระดับนัยสำคัญที่เลือก",
+      },
+      tr: {
+        name: "A/B Testi Örneklem Büyüklüğü Hesaplayıcı",
+        description:
+          "İki dönüşüm oranı için A/B testi planlayın. Seçtiğiniz güç ve anlamlılık düzeyine göre varyant başına ziyaretçi sayısını, toplam örneklem büyüklüğünü ve trafik günlerini tahmin edin.",
+      },
+      vi: {
+        name: "Công cụ tính cỡ mẫu kiểm thử A/B",
+        description:
+          "Lập kế hoạch kiểm thử A/B cho hai tỷ lệ chuyển đổi. Ước tính số khách mỗi biến thể, tổng cỡ mẫu và số ngày cần thiết theo sức mạnh thống kê và mức ý nghĩa đã chọn.",
+      },
+      "zh-CN": {
+        name: "A/B 测试样本量计算器",
+        description:
+          "规划两种转化率的 A/B 测试。根据选定的检验效能和显著性水平，估算每个版本的访客数、总样本量和所需天数。",
+      },
+      "zh-TW": {
+        name: "A/B 測試樣本數計算器",
+        description:
+          "規劃兩個轉換率的 A/B 測試。依選定的檢定力和顯著水準，估算各版本訪客數、總樣本數與所需天數。",
+      },
+    },
+    relatedGroups: ["data-statistics"],
+    relatedTools: [
+      "ab-test-significance-calculator",
+      "percentage-change-calculator",
+      "survey-sample-size-calculator",
+    ],
   },
   "ab-test-significance-calculator": {
     slug: "ab-test-significance-calculator",

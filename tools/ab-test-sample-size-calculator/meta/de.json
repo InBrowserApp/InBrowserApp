@@ -1,0 +1,4 @@
+{
+  "name": "Stichprobenrechner für A/B-Tests",
+  "description": "Planen Sie einen A/B-Test für zwei Konversionsraten. Schätzen Sie Besucher pro Variante, Gesamtstichprobe und benötigte Tage für die gewählte Teststärke und das Signifikanzniveau."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ tính cỡ mẫu kiểm thử A/B",
+  "description": "Lập kế hoạch kiểm thử A/B cho hai tỷ lệ chuyển đổi. Ước tính số khách mỗi biến thể, tổng cỡ mẫu và số ngày cần thiết theo sức mạnh thống kê và mức ý nghĩa đã chọn."
+}

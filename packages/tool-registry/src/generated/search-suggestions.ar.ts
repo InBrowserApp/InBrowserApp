@@ -64,6 +64,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "حاسبة حجم عينة اختبار A/B",
+    slug: "ab-test-sample-size-calculator",
+  },
+  {
+    category: "math",
     name: "حاسبة الدلالة الإحصائية لاختبار A/B",
     slug: "ab-test-significance-calculator",
   },

@@ -64,6 +64,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "A/B 테스트 표본 크기 계산기",
+    slug: "ab-test-sample-size-calculator",
+  },
+  {
+    category: "math",
     name: "A/B 테스트 유의성 계산기",
     slug: "ab-test-significance-calculator",
   },

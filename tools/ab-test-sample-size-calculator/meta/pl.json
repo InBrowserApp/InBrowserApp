@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator wielkości próby testu A/B",
+  "description": "Zaplanuj test A/B dla dwóch współczynników konwersji. Oszacuj liczbę użytkowników na wariant, łączną wielkość próby i liczbę dni ruchu dla wybranej mocy i poziomu istotności."
+}

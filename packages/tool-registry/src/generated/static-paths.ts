@@ -1106,6 +1106,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "ab-test-sample-size-calculator",
+    language: "ar",
+  },
+  {
+    slug: "ab-test-sample-size-calculator",
+    language: "de",
+  },
+  {
+    slug: "ab-test-sample-size-calculator",
+    language: "en",
+  },
+  {
+    slug: "ab-test-sample-size-calculator",
+    language: "es",
+  },
+  {
+    slug: "ab-test-sample-size-calculator",
+    language: "fr",
+  },
+  {
+    slug: "ab-test-sample-size-calculator",
+    language: "he",
+  },
+  {
+    slug: "ab-test-sample-size-calculator",
+    language: "hi",
+  },
+  {
+    slug: "ab-test-sample-size-calculator",
+    language: "id",
+  },
+  {
+    slug: "ab-test-sample-size-calculator",
+    language: "it",
+  },
+  {
+    slug: "ab-test-sample-size-calculator",
+    language: "ja",
+  },
+  {
+    slug: "ab-test-sample-size-calculator",
+    language: "ko",
+  },
+  {
+    slug: "ab-test-sample-size-calculator",
+    language: "ms",
+  },
+  {
+    slug: "ab-test-sample-size-calculator",
+    language: "nl",
+  },
+  {
+    slug: "ab-test-sample-size-calculator",
+    language: "no",
+  },
+  {
+    slug: "ab-test-sample-size-calculator",
+    language: "pl",
+  },
+  {
+    slug: "ab-test-sample-size-calculator",
+    language: "pt",
+  },
+  {
+    slug: "ab-test-sample-size-calculator",
+    language: "ru",
+  },
+  {
+    slug: "ab-test-sample-size-calculator",
+    language: "sv",
+  },
+  {
+    slug: "ab-test-sample-size-calculator",
+    language: "th",
+  },
+  {
+    slug: "ab-test-sample-size-calculator",
+    language: "tr",
+  },
+  {
+    slug: "ab-test-sample-size-calculator",
+    language: "vi",
+  },
+  {
+    slug: "ab-test-sample-size-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "ab-test-sample-size-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "ab-test-significance-calculator",
     language: "ar",
   },
