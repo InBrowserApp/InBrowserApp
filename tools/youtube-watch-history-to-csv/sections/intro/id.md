@@ -14,4 +14,4 @@ Setiap entri dengan tautan video YouTube yang dikenali mendapat satu baris sesua
 
 ## Sebelum membagikan CSV
 
-Konverter berjalan secara lokal dan tidak pernah membuka tautan. Kemungkinan rumus spreadsheet diawali dengan apostrof. Judul dan tautan masih dapat mengungkap minat pribadi. Tinjau berkas di [editor CSV](../csv-editor/) sebelum membagikannya.
+Konverter berjalan secara lokal dan tidak pernah membuka tautan. Kemungkinan rumus spreadsheet diawali dengan apostrof (`video_id = '-abcdefghij`). Judul dan tautan masih dapat mengungkap minat pribadi. Tinjau berkas di [editor CSV](../csv-editor/) sebelum membagikannya.

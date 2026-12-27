@@ -86,10 +86,22 @@ test("handles missing times, skips nonvideo entries and detects truncated cards"
   const data = await rows(
     `<div class="content-cell"><a href="https://youtu.be/Example0001">One</a><br><a>Two</a></div><div class="content-cell"><a href="https://youtu.be/Example0002">Three</a></div>`
   )
-  expect(data.total).toBe(2)
+  expect(data.preview).toEqual([
+    ["", "One", "Two"],
+    ["", "Three", ""],
+  ])
   expect(await convert(file('<div class="content-cell">Watched'))).toEqual({
     error: "error",
   })
+})
+test("keeps unlinked channels and times through blank lines and guards hyphen IDs", async () => {
+  const data = await rows(
+    '<div class="content-cell"><br><a href="https://youtu.be/-1234567890">Film</a><br>Channel<br><br>Yesterday<br>  </div>'
+  )
+  expect(data.preview).toEqual([["Yesterday", "Film", "Channel"]])
+  expect(await data.file.text()).toContain(
+    'Yesterday,Film,Channel,"\'-1234567890",https://youtu.be/-1234567890,\r\n'
+  )
 })
 test("bounds the preview and protects every CSV batch from formulas", async () => {
   const title = "a".repeat(510) + "🙂end"

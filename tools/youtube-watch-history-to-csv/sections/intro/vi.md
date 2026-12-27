@@ -14,4 +14,4 @@ Mỗi mục có liên kết video YouTube được nhận diện tạo một hà
 
 ## Trước khi chia sẻ CSV
 
-Công cụ xử lý trên thiết bị và không mở liên kết. Các giá trị có thể là công thức bảng tính được thêm dấu nháy đơn ở đầu. Tiêu đề và liên kết vẫn có thể tiết lộ sở thích riêng tư. Hãy kiểm tra tệp trong [trình chỉnh sửa CSV](../csv-editor/) trước khi chia sẻ.
+Công cụ xử lý trên thiết bị và không mở liên kết. Các giá trị có thể là công thức bảng tính được thêm dấu nháy đơn ở đầu (`video_id = '-abcdefghij`). Tiêu đề và liên kết vẫn có thể tiết lộ sở thích riêng tư. Hãy kiểm tra tệp trong [trình chỉnh sửa CSV](../csv-editor/) trước khi chia sẻ.

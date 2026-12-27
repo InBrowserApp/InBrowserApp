@@ -14,4 +14,4 @@ Varje post med en igenkänd YouTube-videolänk får en rad i filordning. Om du s
 
 ## Innan du delar CSV-filen
 
-Konverteraren körs lokalt och öppnar aldrig länkar. Den sätter en apostrof framför möjliga kalkylbladsformler. Titlar och länkar kan ändå avslöja privata intressen. Granska filen i [CSV-redigeraren](../csv-editor/) före delning.
+Konverteraren körs lokalt och öppnar aldrig länkar. Den sätter en apostrof framför möjliga kalkylbladsformler (`video_id = '-abcdefghij`). Titlar och länkar kan ändå avslöja privata intressen. Granska filen i [CSV-redigeraren](../csv-editor/) före delning.

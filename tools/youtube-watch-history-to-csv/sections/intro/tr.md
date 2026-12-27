@@ -14,4 +14,4 @@ Tanınan bir YouTube video bağlantısı olan her kayıt, dosya sırasına göre
 
 ## CSV’yi paylaşmadan önce
 
-Dönüştürücü yerel çalışır ve bağlantıları hiç açmaz. Olası elektronik tablo formüllerinin başına kesme işareti ekler. Başlıklar ve bağlantılar yine de özel ilgi alanlarınızı ortaya çıkarabilir. Paylaşmadan önce dosyayı [CSV düzenleyicide](../csv-editor/) inceleyin.
+Dönüştürücü yerel çalışır ve bağlantıları hiç açmaz. Olası elektronik tablo formüllerinin başına kesme işareti ekler (`video_id = '-abcdefghij`). Başlıklar ve bağlantılar yine de özel ilgi alanlarınızı ortaya çıkarabilir. Paylaşmadan önce dosyayı [CSV düzenleyicide](../csv-editor/) inceleyin.

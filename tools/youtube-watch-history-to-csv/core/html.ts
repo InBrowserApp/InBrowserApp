@@ -6,14 +6,24 @@ import type { Entry } from "./history"
 export function readHtml(source: string, append: (entry: Entry) => void) {
   let cell: Entry | undefined
   let depth = 0,
-    line = 0,
+    first = true,
     text = "",
     link: "title" | "channel" | undefined
   let ignore = false
   function characters(token: Token.CharacterToken) {
     if (!cell || ignore) return
     if (link) cell[link] += token.chars
-    text += token.chars
+    else text += token.chars
+  }
+  function finishLine(entry: Entry) {
+    const value = text.trim()
+    text = ""
+    if (first) first = !entry.url && !value
+    else if (value) {
+      // When a channel has no link, the next nonempty line is the time.
+      if (entry.time) entry.channel = entry.time
+      entry.time = value
+    }
   }
   const tokenizer: Tokenizer = new Tokenizer(
     {},
@@ -46,18 +56,17 @@ export function readHtml(source: string, append: (entry: Entry) => void) {
                 channelUrl: "",
               }
               depth = 1
-              line = 0
+              first = true
               text = ""
             }
           }
         }
         if (!cell) return
         if (tagName === "br") {
-          line++
-          text = ""
+          finishLine(cell)
         } else if (tagName === "a") {
           const url = attrs.find((a) => a.name === "href")?.value ?? ""
-          if (line === 0) {
+          if (first) {
             cell.url = url
             link = "title"
           } else {
@@ -70,11 +79,10 @@ export function readHtml(source: string, append: (entry: Entry) => void) {
         if (tagName === "script" || tagName === "style") ignore = false
         if (tagName === "a") link = undefined
         if (tagName === "div" && cell && --depth === 0) {
-          if ((line > 0 && !cell.channelUrl) || line > 1)
-            cell.time = text.trim()
+          finishLine(cell)
           cell.title = cell.title.trim()
           cell.channel = cell.channel.trim()
-          if (cell.url || cell.time || text.trim()) append(cell)
+          if (!first) append(cell)
           cell = undefined
           link = undefined
         }

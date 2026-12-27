@@ -14,4 +14,4 @@ Ogni voce con un link video YouTube riconosciuto genera una riga nell’ordine d
 
 ## Prima di condividere il CSV
 
-Il convertitore funziona in locale e non apre mai i link. Aggiunge un apostrofo davanti alle possibili formule del foglio di calcolo. Titoli e link possono comunque rivelare interessi privati. Controlla il file nell’[editor CSV](../csv-editor/) prima di condividerlo.
+Il convertitore funziona in locale e non apre mai i link. Aggiunge un apostrofo davanti alle possibili formule del foglio di calcolo (`video_id = '-abcdefghij`). Titoli e link possono comunque rivelare interessi privati. Controlla il file nell’[editor CSV](../csv-editor/) prima di condividerlo.

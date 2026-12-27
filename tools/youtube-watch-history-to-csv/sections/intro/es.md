@@ -14,4 +14,4 @@ Cada entrada con un enlace de YouTube reconocido genera una fila en el orden del
 
 ## Antes de compartir el CSV
 
-El conversor funciona localmente y nunca abre enlaces. Antepondrá un apóstrofo a las posibles fórmulas de hoja de cálculo. Los títulos y enlaces aún pueden revelar intereses privados. Revisa el archivo en el [editor CSV](../csv-editor/) antes de compartirlo.
+El conversor funciona localmente y nunca abre enlaces. Antepondrá un apóstrofo a las posibles fórmulas de hoja de cálculo (`video_id = '-abcdefghij`). Los títulos y enlaces aún pueden revelar intereses privados. Revisa el archivo en el [editor CSV](../csv-editor/) antes de compartirlo.

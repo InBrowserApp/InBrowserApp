@@ -14,4 +14,4 @@ Each entry with a recognized YouTube video link gets a row in file order. If you
 
 ## Before sharing the CSV
 
-The converter runs locally and never opens links. It prefixes possible spreadsheet formulas with an apostrophe. Titles and links can still reveal private interests. Review the file in the [CSV editor](../csv-editor/) before sharing.
+The converter runs locally and never opens links. It prefixes possible spreadsheet formulas with an apostrophe (`video_id = '-abcdefghij`). Titles and links can still reveal private interests. Review the file in the [CSV editor](../csv-editor/) before sharing.

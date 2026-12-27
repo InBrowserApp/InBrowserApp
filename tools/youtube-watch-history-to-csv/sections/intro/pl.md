@@ -14,4 +14,4 @@ Każdy wpis z rozpoznanym linkiem do filmu YouTube otrzymuje wiersz w kolejnośc
 
 ## Przed udostępnieniem CSV
 
-Konwerter działa lokalnie i nigdy nie otwiera linków. Poprzedza możliwe formuły arkusza apostrofem. Tytuły i linki nadal mogą ujawniać prywatne zainteresowania. Przed udostępnieniem sprawdź plik w [edytorze CSV](../csv-editor/).
+Konwerter działa lokalnie i nigdy nie otwiera linków. Poprzedza możliwe formuły arkusza apostrofem (`video_id = '-abcdefghij`). Tytuły i linki nadal mogą ujawniać prywatne zainteresowania. Przed udostępnieniem sprawdź plik w [edytorze CSV](../csv-editor/).

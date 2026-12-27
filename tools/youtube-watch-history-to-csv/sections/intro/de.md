@@ -14,4 +14,4 @@ Jeder Eintrag mit erkanntem YouTube-Videolink erhält eine Zeile in Dateireihenf
 
 ## Vor dem Teilen der CSV
 
-Der Konverter läuft lokal und öffnet keine Links. Er setzt möglichen Tabellenformeln ein Apostroph voran. Titel und Links können dennoch private Interessen verraten. Prüfe die Datei vor dem Teilen im [CSV-Editor](../csv-editor/).
+Der Konverter läuft lokal und öffnet keine Links. Er setzt möglichen Tabellenformeln einen Apostroph voran (`video_id = '-abcdefghij`). Titel und Links können dennoch private Interessen verraten. Prüfe die Datei vor dem Teilen im [CSV-Editor](../csv-editor/).

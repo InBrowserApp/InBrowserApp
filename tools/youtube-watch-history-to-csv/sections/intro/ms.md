@@ -14,4 +14,4 @@ Setiap entri dengan pautan video YouTube yang dikenal pasti mendapat satu baris 
 
 ## Sebelum berkongsi CSV
 
-Penukar berjalan secara setempat dan tidak membuka pautan. Ia menambah apostrof di hadapan kemungkinan formula hamparan. Tajuk dan pautan masih boleh mendedahkan minat peribadi. Semak fail dalam [editor CSV](../csv-editor/) sebelum berkongsi.
+Penukar berjalan secara setempat dan tidak membuka pautan. Ia menambah apostrof di hadapan kemungkinan formula hamparan (`video_id = '-abcdefghij`). Tajuk dan pautan masih boleh mendedahkan minat peribadi. Semak fail dalam [editor CSV](../csv-editor/) sebelum berkongsi.

@@ -14,14 +14,13 @@ export type Entry = {
 }
 
 function videoId(url: string) {
-  const link = URL.parse(url)
-  if (
-    !link ||
-    !/^https?:$/.test(link.protocol) ||
-    link.username ||
-    link.password
-  )
+  let link: URL
+  try {
+    link = new URL(url)
+  } catch {
     return
+  }
+  if (!/^https?:$/.test(link.protocol) || link.username || link.password) return
   const host = link.hostname
   const path = link.pathname
   let id: string | null | undefined
@@ -56,7 +55,10 @@ function previewCell(value: string) {
     : value
 }
 
-const maximum = 250000
+function checkCount(count: number) {
+  if (count > 250000) throw new RangeError()
+}
+
 export async function convert(file: File): Promise<Result> {
   if (file.size > 64 * 1024 * 1024) return { error: "large" }
   const chunks: BlobPart[] = ["\uFEFF"]
@@ -80,7 +82,7 @@ export async function convert(file: File): Promise<Result> {
     batch.length = 0
   }
   function append(entry: Entry) {
-    if (total + skipped >= maximum) throw new RangeError()
+    checkCount(total + skipped + 1)
     const id = videoId(entry.url)
     if (!id) {
       skipped++
@@ -102,6 +104,7 @@ export async function convert(file: File): Promise<Result> {
     else {
       const values: unknown = JSON.parse(text)
       if (!Array.isArray(values)) return { error: "empty" }
+      checkCount(values.length)
       for (const value of values) append(jsonEntry(value))
     }
   } catch (error) {

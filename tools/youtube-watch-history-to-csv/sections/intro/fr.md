@@ -14,4 +14,4 @@ Chaque entrée comportant un lien vidéo YouTube reconnu produit une ligne dans 
 
 ## Avant de partager le CSV
 
-Le convertisseur fonctionne localement et n’ouvre jamais les liens. Il préfixe les formules de tableur possibles par une apostrophe. Les titres et liens peuvent toujours révéler des centres d’intérêt privés. Vérifiez le fichier dans l’[éditeur CSV](../csv-editor/) avant de le partager.
+Le convertisseur fonctionne localement et n’ouvre jamais les liens. Il préfixe les formules de tableur possibles par une apostrophe (`video_id = '-abcdefghij`). Les titres et liens peuvent toujours révéler des centres d’intérêt privés. Vérifiez le fichier dans l’[éditeur CSV](../csv-editor/) avant de le partager.

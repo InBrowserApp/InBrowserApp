@@ -14,4 +14,4 @@ Cada entrada com um link de vídeo do YouTube reconhecido gera uma linha na orde
 
 ## Antes de compartilhar o CSV
 
-O conversor funciona localmente e nunca abre links. Ele acrescenta um apóstrofo antes de possíveis fórmulas de planilha. Títulos e links ainda podem revelar interesses privados. Revise o arquivo no [editor CSV](../csv-editor/) antes de compartilhar.
+O conversor funciona localmente e nunca abre links. Ele acrescenta um apóstrofo antes de possíveis fórmulas de planilha (`video_id = '-abcdefghij`). Títulos e links ainda podem revelar interesses privados. Revise o arquivo no [editor CSV](../csv-editor/) antes de compartilhar.

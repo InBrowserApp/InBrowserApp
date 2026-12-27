@@ -14,4 +14,4 @@ Hver oppføring med en gjenkjent YouTube-videolenke får en rad i filrekkefølge
 
 ## Før du deler CSV-filen
 
-Konvertereren kjører lokalt og åpner aldri lenker. Den setter en apostrof foran mulige regnearkformler. Titler og lenker kan fortsatt avsløre private interesser. Kontroller filen i [CSV-redigereren](../csv-editor/) før deling.
+Konverteren kjører lokalt og åpner aldri lenker. Den setter en apostrof foran mulige regnearkformler (`video_id = '-abcdefghij`). Titler og lenker kan fortsatt avsløre private interesser. Kontroller filen i [CSV-redigereren](../csv-editor/) før deling.

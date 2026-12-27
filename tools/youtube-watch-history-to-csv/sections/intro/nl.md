@@ -14,4 +14,4 @@ Elke vermelding met een herkende YouTube-videolink krijgt een rij in bestandsvol
 
 ## Voordat je de CSV deelt
 
-De converter werkt lokaal en opent nooit links. Hij zet een apostrof voor mogelijke spreadsheetformules. Titels en links kunnen nog steeds privé-interesses onthullen. Controleer het bestand vóór het delen in de [CSV-editor](../csv-editor/).
+De converter werkt lokaal en opent nooit links. Hij zet een apostrof voor mogelijke spreadsheetformules (`video_id = '-abcdefghij`). Titels en links kunnen nog steeds privé-interesses onthullen. Controleer het bestand vóór het delen in de [CSV-editor](../csv-editor/).
