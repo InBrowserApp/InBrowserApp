@@ -1188,6 +1188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "circle-of-fifths",
   },
   {
+    category: "math",
+    name: "Kloş etek hesaplama",
+    slug: "circle-skirt-calculator",
+  },
+  {
     category: "crypto",
     name: "CityHash64 Metin veya Dosya Hash'i",
     slug: "cityhash64-hash-text-or-file",

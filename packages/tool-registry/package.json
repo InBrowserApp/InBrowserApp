@@ -244,6 +244,7 @@
     "@tool/circle-calculator": "workspace:*",
     "@tool/circle-image-cropper": "workspace:*",
     "@tool/circle-of-fifths": "workspace:*",
+    "@tool/circle-skirt-calculator": "workspace:*",
     "@tool/cityhash64-hash-text-or-file": "workspace:*",
     "@tool/classroom-seating-chart-maker": "workspace:*",
     "@tool/clear-notebook-outputs": "workspace:*",

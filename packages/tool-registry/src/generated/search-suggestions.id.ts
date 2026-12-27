@@ -1188,6 +1188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "circle-of-fifths",
   },
   {
+    category: "math",
+    name: "Kalkulator Pola Rok Lingkaran",
+    slug: "circle-skirt-calculator",
+  },
+  {
     category: "crypto",
     name: "Hash CityHash64 Teks atau File",
     slug: "cityhash64-hash-text-or-file",

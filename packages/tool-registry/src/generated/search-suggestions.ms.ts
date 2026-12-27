@@ -1188,6 +1188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "circle-of-fifths",
   },
   {
+    category: "math",
+    name: "Kalkulator Pola Skirt Bulat",
+    slug: "circle-skirt-calculator",
+  },
+  {
     category: "crypto",
     name: "Hash CityHash64 Teks atau Fail",
     slug: "cityhash64-hash-text-or-file",

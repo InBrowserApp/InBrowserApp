@@ -21806,6 +21806,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "circle-skirt-calculator",
+    language: "ar",
+  },
+  {
+    slug: "circle-skirt-calculator",
+    language: "de",
+  },
+  {
+    slug: "circle-skirt-calculator",
+    language: "en",
+  },
+  {
+    slug: "circle-skirt-calculator",
+    language: "es",
+  },
+  {
+    slug: "circle-skirt-calculator",
+    language: "fr",
+  },
+  {
+    slug: "circle-skirt-calculator",
+    language: "he",
+  },
+  {
+    slug: "circle-skirt-calculator",
+    language: "hi",
+  },
+  {
+    slug: "circle-skirt-calculator",
+    language: "id",
+  },
+  {
+    slug: "circle-skirt-calculator",
+    language: "it",
+  },
+  {
+    slug: "circle-skirt-calculator",
+    language: "ja",
+  },
+  {
+    slug: "circle-skirt-calculator",
+    language: "ko",
+  },
+  {
+    slug: "circle-skirt-calculator",
+    language: "ms",
+  },
+  {
+    slug: "circle-skirt-calculator",
+    language: "nl",
+  },
+  {
+    slug: "circle-skirt-calculator",
+    language: "no",
+  },
+  {
+    slug: "circle-skirt-calculator",
+    language: "pl",
+  },
+  {
+    slug: "circle-skirt-calculator",
+    language: "pt",
+  },
+  {
+    slug: "circle-skirt-calculator",
+    language: "ru",
+  },
+  {
+    slug: "circle-skirt-calculator",
+    language: "sv",
+  },
+  {
+    slug: "circle-skirt-calculator",
+    language: "th",
+  },
+  {
+    slug: "circle-skirt-calculator",
+    language: "tr",
+  },
+  {
+    slug: "circle-skirt-calculator",
+    language: "vi",
+  },
+  {
+    slug: "circle-skirt-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "circle-skirt-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "cityhash64-hash-text-or-file",
     language: "ar",
   },

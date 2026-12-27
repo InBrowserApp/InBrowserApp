@@ -1188,6 +1188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "circle-of-fifths",
   },
   {
+    category: "math",
+    name: "Calculadora de falda circular",
+    slug: "circle-skirt-calculator",
+  },
+  {
     category: "crypto",
     name: "Hash CityHash64 de texto o archivo",
     slug: "cityhash64-hash-text-or-file",

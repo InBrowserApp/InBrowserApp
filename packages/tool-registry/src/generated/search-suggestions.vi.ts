@@ -1188,6 +1188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "circle-of-fifths",
   },
   {
+    category: "math",
+    name: "Tính rập chân váy xòe tròn",
+    slug: "circle-skirt-calculator",
+  },
+  {
     category: "crypto",
     name: "Băm văn bản hoặc tệp bằng CityHash64",
     slug: "cityhash64-hash-text-or-file",
