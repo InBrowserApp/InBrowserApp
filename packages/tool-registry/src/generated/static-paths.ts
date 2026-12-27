@@ -23186,6 +23186,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "clock-out-calculator",
+    language: "ar",
+  },
+  {
+    slug: "clock-out-calculator",
+    language: "de",
+  },
+  {
+    slug: "clock-out-calculator",
+    language: "en",
+  },
+  {
+    slug: "clock-out-calculator",
+    language: "es",
+  },
+  {
+    slug: "clock-out-calculator",
+    language: "fr",
+  },
+  {
+    slug: "clock-out-calculator",
+    language: "he",
+  },
+  {
+    slug: "clock-out-calculator",
+    language: "hi",
+  },
+  {
+    slug: "clock-out-calculator",
+    language: "id",
+  },
+  {
+    slug: "clock-out-calculator",
+    language: "it",
+  },
+  {
+    slug: "clock-out-calculator",
+    language: "ja",
+  },
+  {
+    slug: "clock-out-calculator",
+    language: "ko",
+  },
+  {
+    slug: "clock-out-calculator",
+    language: "ms",
+  },
+  {
+    slug: "clock-out-calculator",
+    language: "nl",
+  },
+  {
+    slug: "clock-out-calculator",
+    language: "no",
+  },
+  {
+    slug: "clock-out-calculator",
+    language: "pl",
+  },
+  {
+    slug: "clock-out-calculator",
+    language: "pt",
+  },
+  {
+    slug: "clock-out-calculator",
+    language: "ru",
+  },
+  {
+    slug: "clock-out-calculator",
+    language: "sv",
+  },
+  {
+    slug: "clock-out-calculator",
+    language: "th",
+  },
+  {
+    slug: "clock-out-calculator",
+    language: "tr",
+  },
+  {
+    slug: "clock-out-calculator",
+    language: "vi",
+  },
+  {
+    slug: "clock-out-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "clock-out-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "code-minifier",
     language: "ar",
   },

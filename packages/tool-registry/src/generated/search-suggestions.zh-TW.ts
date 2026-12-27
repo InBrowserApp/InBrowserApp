@@ -1263,6 +1263,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "click-speed-test",
   },
   {
+    category: "time",
+    name: "下班時間計算機",
+    slug: "clock-out-calculator",
+  },
+  {
     category: "developer",
     name: "HTML、CSS 與 JavaScript 壓縮工具",
     slug: "code-minifier",

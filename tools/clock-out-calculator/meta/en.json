@@ -1,0 +1,4 @@
+{
+  "name": "Clock Out Calculator",
+  "description": "Find what time to clock out for an 8-hour shift or a 40-hour week. Include unpaid breaks and hours already worked, even if your shift ends after midnight."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore dell’orario di uscita",
+  "description": "Calcola a che ora uscire dopo 8 ore di lavoro o una settimana di 40 ore. Includi le pause non pagate e le ore già lavorate, anche se il turno termina dopo mezzanotte."
+}

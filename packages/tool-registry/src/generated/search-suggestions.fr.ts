@@ -1263,6 +1263,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "click-speed-test",
   },
   {
+    category: "time",
+    name: "Calculateur d’heure de départ",
+    slug: "clock-out-calculator",
+  },
+  {
     category: "developer",
     name: "Minificateur HTML, CSS et JavaScript",
     slug: "code-minifier",

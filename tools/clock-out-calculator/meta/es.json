@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de hora de salida",
+  "description": "Calcula a qué hora salir tras una jornada de 8 horas o una semana de 40 horas. Incluye pausas no pagadas y horas ya trabajadas, incluso si el turno termina después de medianoche."
+}

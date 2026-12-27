@@ -34068,6 +34068,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["mouse-tester", "reaction-time-test", "typing-speed-test"],
   },
   {
+    slug: "clock-out-calculator",
+    category: "time",
+    icon: "clock3",
+    tags: [
+      "clock out time",
+      "shift end",
+      "8 hour shift",
+      "40 hour week",
+      "lunch break",
+      "clock in",
+      "what time can I leave work",
+      "punch out",
+      "timesheet",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة وقت الانصراف من العمل",
+        description:
+          "اعرف وقت الانصراف بعد وردية من 8 ساعات أو أسبوع عمل من 40 ساعة. احتسب فترات الراحة غير مدفوعة الأجر والساعات المنجزة، حتى إذا انتهت الوردية بعد منتصف الليل.",
+      },
+      de: {
+        name: "Feierabend-Rechner",
+        description:
+          "Berechnen Sie, wann Sie nach 8 Arbeitsstunden oder einer 40-Stunden-Woche Feierabend haben. Berücksichtigen Sie unbezahlte Pausen und bereits geleistete Stunden, auch bei Schichtende nach Mitternacht.",
+      },
+      en: {
+        name: "Clock Out Calculator",
+        description:
+          "Find what time to clock out for an 8-hour shift or a 40-hour week. Include unpaid breaks and hours already worked, even if your shift ends after midnight.",
+      },
+      es: {
+        name: "Calculadora de hora de salida",
+        description:
+          "Calcula a qué hora salir tras una jornada de 8 horas o una semana de 40 horas. Incluye pausas no pagadas y horas ya trabajadas, incluso si el turno termina después de medianoche.",
+      },
+      fr: {
+        name: "Calculateur d’heure de départ",
+        description:
+          "Calculez votre heure de départ après 8 heures de travail ou une semaine de 40 heures, en tenant compte des pauses non payées et des heures déjà travaillées, même après minuit.",
+      },
+      he: {
+        name: "מחשבון שעת סיום עבודה",
+        description:
+          "גלו מתי לסיים משמרת של 8 שעות או שבוע עבודה של 40 שעות. אפשר לכלול הפסקות ללא תשלום ושעות שכבר עבדתם, גם כשהמשמרת מסתיימת אחרי חצות.",
+      },
+      hi: {
+        name: "काम खत्म करने का समय कैलकुलेटर",
+        description:
+          "8 घंटे की शिफ्ट या 40 घंटे के कार्य सप्ताह के लिए काम खत्म करने का समय जानें। अवैतनिक ब्रेक और पहले काम किए घंटे जोड़ें, भले ही शिफ्ट आधी रात के बाद खत्म हो।",
+      },
+      id: {
+        name: "Kalkulator Jam Pulang Kerja",
+        description:
+          "Hitung jam pulang untuk kerja 8 jam atau 40 jam seminggu, termasuk istirahat tidak dibayar, jam yang sudah dikerjakan, dan sif lintas tengah malam.",
+      },
+      it: {
+        name: "Calcolatore dell’orario di uscita",
+        description:
+          "Calcola a che ora uscire dopo 8 ore di lavoro o una settimana di 40 ore. Includi le pause non pagate e le ore già lavorate, anche se il turno termina dopo mezzanotte.",
+      },
+      ja: {
+        name: "退勤時間計算機",
+        description:
+          "8時間勤務や週40時間勤務の退勤時刻を計算。無給休憩、勤務済み時間、日付をまたぐシフトにも対応。",
+      },
+      ko: {
+        name: "퇴근 시간 계산기",
+        description:
+          "8시간 근무 또는 주 40시간 근무 후 퇴근 시간을 계산하세요. 무급 휴게시간, 이미 근무한 시간과 야간 근무도 반영합니다.",
+      },
+      ms: {
+        name: "Kalkulator Waktu Pulang Kerja",
+        description:
+          "Kira waktu pulang selepas bekerja 8 jam atau 40 jam seminggu, termasuk rehat tanpa gaji, jam yang sudah bekerja dan syif merentas tengah malam.",
+      },
+      nl: {
+        name: "Eindtijd werk berekenen",
+        description:
+          "Bereken hoe laat je klaar bent na 8 werkuren of een werkweek van 40 uur. Houd rekening met onbetaalde pauzes en al gewerkte uren, ook als je dienst na middernacht eindigt.",
+      },
+      no: {
+        name: "Beregn sluttid for arbeidsdagen",
+        description:
+          "Beregn når du kan gå etter 8 arbeidstimer eller en arbeidsuke på 40 timer. Ta med ubetalte pauser og timer du allerede har jobbet, også når vakten slutter etter midnatt.",
+      },
+      pl: {
+        name: "Kalkulator godziny zakończenia pracy",
+        description:
+          "Sprawdź, o której zakończyć 8-godzinną zmianę lub 40-godzinny tydzień pracy. Uwzględnij bezpłatne przerwy i przepracowane godziny, także gdy zmiana kończy się po północy.",
+      },
+      pt: {
+        name: "Calculadora de horário de saída",
+        description:
+          "Calcule a que horas sair após uma jornada de 8 horas ou uma semana de 40 horas. Inclua pausas não pagas e horas já trabalhadas, mesmo quando o turno termina depois da meia-noite.",
+      },
+      ru: {
+        name: "Калькулятор времени окончания работы",
+        description:
+          "Узнайте, когда закончить 8-часовую смену или 40-часовую рабочую неделю. Учитывайте неоплачиваемые перерывы и отработанные часы, даже если смена заканчивается после полуночи.",
+      },
+      sv: {
+        name: "Beräkna sluttid för arbetspasset",
+        description:
+          "Beräkna när du kan sluta efter 8 timmars arbete eller en arbetsvecka på 40 timmar. Ta med obetalda raster och redan arbetade timmar, även om passet slutar efter midnatt.",
+      },
+      th: {
+        name: "เครื่องคำนวณเวลาเลิกงาน",
+        description:
+          "คำนวณเวลาเลิกงานสำหรับการทำงาน 8 ชั่วโมงหรือ 40 ชั่วโมงต่อสัปดาห์ รวมเวลาพักไม่รับค่าจ้าง ชั่วโมงที่ทำแล้ว และกะข้ามคืน",
+      },
+      tr: {
+        name: "İşten Çıkış Saati Hesaplama",
+        description:
+          "8 saatlik vardiya veya 40 saatlik çalışma haftası için işten çıkış saatinizi bulun. Vardiya gece yarısından sonra bitse bile ücretsiz molaları ve önceden çalışılan saatleri hesaba katın.",
+      },
+      vi: {
+        name: "Công cụ tính giờ tan làm",
+        description:
+          "Tính giờ tan làm sau ca 8 tiếng hoặc tuần 40 tiếng, có tính thời gian nghỉ không lương, số giờ đã làm và ca qua đêm.",
+      },
+      "zh-CN": {
+        name: "下班时间计算器",
+        description:
+          "计算工作 8 小时或每周 40 小时的下班时间，支持未带薪休息、已工作时长和跨夜班次。",
+      },
+      "zh-TW": {
+        name: "下班時間計算機",
+        description:
+          "計算工作 8 小時或每週 40 小時的下班時間，支援無薪休息、已工作時數和跨夜班次。",
+      },
+    },
+    relatedGroups: ["time-calculations"],
+    relatedTools: [
+      "work-hours-calculator",
+      "time-to-decimal-converter",
+      "time-diff-calculator",
+      "overtime-pay-calculator",
+    ],
+  },
+  {
     slug: "code-minifier",
     category: "developer",
     icon: "minimize-2",
@@ -248257,6 +248397,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["input-device-tests"],
     relatedTools: ["mouse-tester", "reaction-time-test", "typing-speed-test"],
+  },
+  "clock-out-calculator": {
+    slug: "clock-out-calculator",
+    category: "time",
+    icon: "clock3",
+    tags: [
+      "clock out time",
+      "shift end",
+      "8 hour shift",
+      "40 hour week",
+      "lunch break",
+      "clock in",
+      "what time can I leave work",
+      "punch out",
+      "timesheet",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة وقت الانصراف من العمل",
+        description:
+          "اعرف وقت الانصراف بعد وردية من 8 ساعات أو أسبوع عمل من 40 ساعة. احتسب فترات الراحة غير مدفوعة الأجر والساعات المنجزة، حتى إذا انتهت الوردية بعد منتصف الليل.",
+      },
+      de: {
+        name: "Feierabend-Rechner",
+        description:
+          "Berechnen Sie, wann Sie nach 8 Arbeitsstunden oder einer 40-Stunden-Woche Feierabend haben. Berücksichtigen Sie unbezahlte Pausen und bereits geleistete Stunden, auch bei Schichtende nach Mitternacht.",
+      },
+      en: {
+        name: "Clock Out Calculator",
+        description:
+          "Find what time to clock out for an 8-hour shift or a 40-hour week. Include unpaid breaks and hours already worked, even if your shift ends after midnight.",
+      },
+      es: {
+        name: "Calculadora de hora de salida",
+        description:
+          "Calcula a qué hora salir tras una jornada de 8 horas o una semana de 40 horas. Incluye pausas no pagadas y horas ya trabajadas, incluso si el turno termina después de medianoche.",
+      },
+      fr: {
+        name: "Calculateur d’heure de départ",
+        description:
+          "Calculez votre heure de départ après 8 heures de travail ou une semaine de 40 heures, en tenant compte des pauses non payées et des heures déjà travaillées, même après minuit.",
+      },
+      he: {
+        name: "מחשבון שעת סיום עבודה",
+        description:
+          "גלו מתי לסיים משמרת של 8 שעות או שבוע עבודה של 40 שעות. אפשר לכלול הפסקות ללא תשלום ושעות שכבר עבדתם, גם כשהמשמרת מסתיימת אחרי חצות.",
+      },
+      hi: {
+        name: "काम खत्म करने का समय कैलकुलेटर",
+        description:
+          "8 घंटे की शिफ्ट या 40 घंटे के कार्य सप्ताह के लिए काम खत्म करने का समय जानें। अवैतनिक ब्रेक और पहले काम किए घंटे जोड़ें, भले ही शिफ्ट आधी रात के बाद खत्म हो।",
+      },
+      id: {
+        name: "Kalkulator Jam Pulang Kerja",
+        description:
+          "Hitung jam pulang untuk kerja 8 jam atau 40 jam seminggu, termasuk istirahat tidak dibayar, jam yang sudah dikerjakan, dan sif lintas tengah malam.",
+      },
+      it: {
+        name: "Calcolatore dell’orario di uscita",
+        description:
+          "Calcola a che ora uscire dopo 8 ore di lavoro o una settimana di 40 ore. Includi le pause non pagate e le ore già lavorate, anche se il turno termina dopo mezzanotte.",
+      },
+      ja: {
+        name: "退勤時間計算機",
+        description:
+          "8時間勤務や週40時間勤務の退勤時刻を計算。無給休憩、勤務済み時間、日付をまたぐシフトにも対応。",
+      },
+      ko: {
+        name: "퇴근 시간 계산기",
+        description:
+          "8시간 근무 또는 주 40시간 근무 후 퇴근 시간을 계산하세요. 무급 휴게시간, 이미 근무한 시간과 야간 근무도 반영합니다.",
+      },
+      ms: {
+        name: "Kalkulator Waktu Pulang Kerja",
+        description:
+          "Kira waktu pulang selepas bekerja 8 jam atau 40 jam seminggu, termasuk rehat tanpa gaji, jam yang sudah bekerja dan syif merentas tengah malam.",
+      },
+      nl: {
+        name: "Eindtijd werk berekenen",
+        description:
+          "Bereken hoe laat je klaar bent na 8 werkuren of een werkweek van 40 uur. Houd rekening met onbetaalde pauzes en al gewerkte uren, ook als je dienst na middernacht eindigt.",
+      },
+      no: {
+        name: "Beregn sluttid for arbeidsdagen",
+        description:
+          "Beregn når du kan gå etter 8 arbeidstimer eller en arbeidsuke på 40 timer. Ta med ubetalte pauser og timer du allerede har jobbet, også når vakten slutter etter midnatt.",
+      },
+      pl: {
+        name: "Kalkulator godziny zakończenia pracy",
+        description:
+          "Sprawdź, o której zakończyć 8-godzinną zmianę lub 40-godzinny tydzień pracy. Uwzględnij bezpłatne przerwy i przepracowane godziny, także gdy zmiana kończy się po północy.",
+      },
+      pt: {
+        name: "Calculadora de horário de saída",
+        description:
+          "Calcule a que horas sair após uma jornada de 8 horas ou uma semana de 40 horas. Inclua pausas não pagas e horas já trabalhadas, mesmo quando o turno termina depois da meia-noite.",
+      },
+      ru: {
+        name: "Калькулятор времени окончания работы",
+        description:
+          "Узнайте, когда закончить 8-часовую смену или 40-часовую рабочую неделю. Учитывайте неоплачиваемые перерывы и отработанные часы, даже если смена заканчивается после полуночи.",
+      },
+      sv: {
+        name: "Beräkna sluttid för arbetspasset",
+        description:
+          "Beräkna när du kan sluta efter 8 timmars arbete eller en arbetsvecka på 40 timmar. Ta med obetalda raster och redan arbetade timmar, även om passet slutar efter midnatt.",
+      },
+      th: {
+        name: "เครื่องคำนวณเวลาเลิกงาน",
+        description:
+          "คำนวณเวลาเลิกงานสำหรับการทำงาน 8 ชั่วโมงหรือ 40 ชั่วโมงต่อสัปดาห์ รวมเวลาพักไม่รับค่าจ้าง ชั่วโมงที่ทำแล้ว และกะข้ามคืน",
+      },
+      tr: {
+        name: "İşten Çıkış Saati Hesaplama",
+        description:
+          "8 saatlik vardiya veya 40 saatlik çalışma haftası için işten çıkış saatinizi bulun. Vardiya gece yarısından sonra bitse bile ücretsiz molaları ve önceden çalışılan saatleri hesaba katın.",
+      },
+      vi: {
+        name: "Công cụ tính giờ tan làm",
+        description:
+          "Tính giờ tan làm sau ca 8 tiếng hoặc tuần 40 tiếng, có tính thời gian nghỉ không lương, số giờ đã làm và ca qua đêm.",
+      },
+      "zh-CN": {
+        name: "下班时间计算器",
+        description:
+          "计算工作 8 小时或每周 40 小时的下班时间，支持未带薪休息、已工作时长和跨夜班次。",
+      },
+      "zh-TW": {
+        name: "下班時間計算機",
+        description:
+          "計算工作 8 小時或每週 40 小時的下班時間，支援無薪休息、已工作時數和跨夜班次。",
+      },
+    },
+    relatedGroups: ["time-calculations"],
+    relatedTools: [
+      "work-hours-calculator",
+      "time-to-decimal-converter",
+      "time-diff-calculator",
+      "overtime-pay-calculator",
+    ],
   },
   "code-minifier": {
     slug: "code-minifier",
