@@ -1,0 +1,4 @@
+{
+  "name": "Stem-and-Leaf Plot Maker",
+  "description": "Make a stem-and-leaf plot with a key from a list of numbers. Split crowded stems, compare two samples back to back and copy the plot for a worksheet."
+}

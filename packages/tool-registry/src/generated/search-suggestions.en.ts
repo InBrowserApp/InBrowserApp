@@ -6688,6 +6688,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "standard-deviation-percentile-calculator",
   },
   {
+    category: "math",
+    name: "Stem-and-Leaf Plot Maker",
+    slug: "stem-and-leaf-plot-maker",
+  },
+  {
     category: "3d-cad",
     name: "STEP to GLB Converter",
     slug: "step-to-glb-converter",

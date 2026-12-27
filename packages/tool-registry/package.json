@@ -1344,6 +1344,7 @@
     "@tool/staff-paper-generator": "workspace:*",
     "@tool/stair-calculator": "workspace:*",
     "@tool/standard-deviation-percentile-calculator": "workspace:*",
+    "@tool/stem-and-leaf-plot-maker": "workspace:*",
     "@tool/step-to-glb-converter": "workspace:*",
     "@tool/step-to-obj-converter": "workspace:*",
     "@tool/step-to-stl-converter": "workspace:*",

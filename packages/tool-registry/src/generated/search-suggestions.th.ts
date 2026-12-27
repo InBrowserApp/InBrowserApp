@@ -6688,6 +6688,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "standard-deviation-percentile-calculator",
   },
   {
+    category: "math",
+    name: "เครื่องมือสร้างแผนภาพต้น-ใบ",
+    slug: "stem-and-leaf-plot-maker",
+  },
+  {
     category: "3d-cad",
     name: "โปรแกรมแปลง STEP เป็น GLB",
     slug: "step-to-glb-converter",

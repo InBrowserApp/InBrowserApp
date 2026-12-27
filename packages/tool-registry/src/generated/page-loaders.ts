@@ -1747,6 +1747,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "stair-calculator": () => import("@tool/stair-calculator/page"),
   "standard-deviation-percentile-calculator": () =>
     import("@tool/standard-deviation-percentile-calculator/page"),
+  "stem-and-leaf-plot-maker": () =>
+    import("@tool/stem-and-leaf-plot-maker/page"),
   "step-to-glb-converter": () => import("@tool/step-to-glb-converter/page"),
   "step-to-obj-converter": () => import("@tool/step-to-obj-converter/page"),
   "step-to-stl-converter": () => import("@tool/step-to-stl-converter/page"),

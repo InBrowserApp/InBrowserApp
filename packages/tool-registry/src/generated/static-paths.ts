@@ -123006,6 +123006,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "stem-and-leaf-plot-maker",
+    language: "ar",
+  },
+  {
+    slug: "stem-and-leaf-plot-maker",
+    language: "de",
+  },
+  {
+    slug: "stem-and-leaf-plot-maker",
+    language: "en",
+  },
+  {
+    slug: "stem-and-leaf-plot-maker",
+    language: "es",
+  },
+  {
+    slug: "stem-and-leaf-plot-maker",
+    language: "fr",
+  },
+  {
+    slug: "stem-and-leaf-plot-maker",
+    language: "he",
+  },
+  {
+    slug: "stem-and-leaf-plot-maker",
+    language: "hi",
+  },
+  {
+    slug: "stem-and-leaf-plot-maker",
+    language: "id",
+  },
+  {
+    slug: "stem-and-leaf-plot-maker",
+    language: "it",
+  },
+  {
+    slug: "stem-and-leaf-plot-maker",
+    language: "ja",
+  },
+  {
+    slug: "stem-and-leaf-plot-maker",
+    language: "ko",
+  },
+  {
+    slug: "stem-and-leaf-plot-maker",
+    language: "ms",
+  },
+  {
+    slug: "stem-and-leaf-plot-maker",
+    language: "nl",
+  },
+  {
+    slug: "stem-and-leaf-plot-maker",
+    language: "no",
+  },
+  {
+    slug: "stem-and-leaf-plot-maker",
+    language: "pl",
+  },
+  {
+    slug: "stem-and-leaf-plot-maker",
+    language: "pt",
+  },
+  {
+    slug: "stem-and-leaf-plot-maker",
+    language: "ru",
+  },
+  {
+    slug: "stem-and-leaf-plot-maker",
+    language: "sv",
+  },
+  {
+    slug: "stem-and-leaf-plot-maker",
+    language: "th",
+  },
+  {
+    slug: "stem-and-leaf-plot-maker",
+    language: "tr",
+  },
+  {
+    slug: "stem-and-leaf-plot-maker",
+    language: "vi",
+  },
+  {
+    slug: "stem-and-leaf-plot-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "stem-and-leaf-plot-maker",
+    language: "zh-TW",
+  },
+  {
     slug: "step-to-glb-converter",
     language: "ar",
   },
