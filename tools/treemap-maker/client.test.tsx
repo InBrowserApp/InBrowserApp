@@ -68,6 +68,25 @@ test("combines repeated labels only within each group, preserving exact decimals
     { name: "X", value: 20000 },
   ])
 })
+test("keeps spreadsheet separators independent of grouping and incomplete rows", () => {
+  for (const separator of ["\t", ";"]) {
+    const text = [
+      "Berlin, DE" + separator + "12,5",
+      "Paris, FR" + separator + "8,7",
+    ].join("\n")
+    expect(analyze(text, "de", grouped)).toEqual({ kind: "shape", row: 1 })
+    expect(valid(text, flat, "de").total).toBe(212000)
+    expect(analyze("A" + separator + "1,5\nB,7", "fr", flat)).toEqual({
+      kind: "shape",
+      row: 2,
+    })
+  }
+  expect(valid('"A; B",.5', flat).total).toBe(5000)
+  expect(valid("Berlin, DE;12\nParis, FR;8", flat).total).toBe(200000)
+  expect(valid("Sales; retail,100\nDelivery,300", flat).total).toBe(4000000)
+  expect(valid("A; B,4", { ...flat, delimiter: "comma" }).total).toBe(40000)
+  expect(valid("sep=,\nA; B,4", flat).total).toBe(40000)
+})
 test("flags malformed rows, limits and non-positive values", () => {
   for (const text of ["", "  ", "\t\n "])
     expect(analyze(text, "en", flat).kind).toBe("empty")

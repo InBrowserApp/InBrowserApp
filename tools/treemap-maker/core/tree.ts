@@ -26,7 +26,7 @@ function amount(raw: string, lang: string) {
   )
   if (
     parsed.kind !== "valid" ||
-    !/^\+?(?:\d{1,9}(?:\.\d{0,4})?|\.\d{1,4})$/.test(parsed.value)
+    !/^\+?\d{1,9}(?:\.\d{0,4})?$/.test(parsed.value)
   )
     return 0
   // All 200 rows still sum exactly in ten-thousandths.
@@ -36,15 +36,16 @@ function amount(raw: string, lang: string) {
 function read(text: string, options: Options) {
   let separator = delimiters[options.delimiter]
   if (!separator && !/^\uFEFF?sep=/i.test(text)) {
-    // In a pasted sheet, commas inside amounts need not delimit columns.
-    const lines = text
-      .replace(/"[^"]*"/g, "x")
-      .split(/[\r\n]+/)
-      .filter(Boolean)
-    separator =
-      ["\t", ";"].find((s) =>
-        lines.every((line) => line.split(s).length === (options.groups ? 3 : 2))
-      ) ?? ""
+    // A missing cell or the wrong group setting must not turn decimal
+    // commas into column breaks. Check the shape after parsing.
+    const unquoted = text.replace(/"[^"]*"/g, "x")
+    if (unquoted.includes("\t")) separator = "\t"
+    // A semicolon before a numeric final column outweighs punctuation in names.
+    else if (
+      /;[^\S\r\n]*[+＋−－-]?[\p{Nd}.,，．٫]+[^\S\r\n]*$/mu.test(unquoted)
+    )
+      separator = ";"
+    // Otherwise let the CSV reader weigh punctuation across records.
   }
   return parseCsv(text, "", "utf-8", separator || undefined)
 }
