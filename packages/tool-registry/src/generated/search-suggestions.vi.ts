@@ -5633,6 +5633,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pto-accrual-calculator",
   },
   {
+    category: "time",
+    name: "Tính lịch nghỉ phép dài nhất",
+    slug: "pto-maximizer",
+  },
+  {
     category: "web",
     name: "Công cụ chuyển đổi px, rem và em",
     slug: "px-rem-em-converter",

@@ -5633,6 +5633,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pto-accrual-calculator",
   },
   {
+    category: "time",
+    name: "Planejador de férias e feriados prolongados",
+    slug: "pto-maximizer",
+  },
+  {
     category: "web",
     name: "Conversor de px, rem e em",
     slug: "px-rem-em-converter",

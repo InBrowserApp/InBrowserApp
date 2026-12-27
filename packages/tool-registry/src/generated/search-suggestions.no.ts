@@ -5633,6 +5633,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pto-accrual-calculator",
   },
   {
+    category: "time",
+    name: "Planlegg ferie og inneklemte dager",
+    slug: "pto-maximizer",
+  },
+  {
     category: "web",
     name: "Omregner for PX, REM og EM",
     slug: "px-rem-em-converter",

@@ -5633,6 +5633,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pto-accrual-calculator",
   },
   {
+    category: "time",
+    name: "Brückentage und Urlaub optimal planen",
+    slug: "pto-maximizer",
+  },
+  {
     category: "web",
     name: "Umrechner für PX, REM und EM",
     slug: "px-rem-em-converter",

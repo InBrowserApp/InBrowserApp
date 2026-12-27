@@ -5633,6 +5633,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pto-accrual-calculator",
   },
   {
+    category: "time",
+    name: "연차로 최장 연휴 찾기",
+    slug: "pto-maximizer",
+  },
+  {
     category: "web",
     name: "px, rem, em 단위 변환기",
     slug: "px-rem-em-converter",

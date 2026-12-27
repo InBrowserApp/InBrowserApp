@@ -5633,6 +5633,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pto-accrual-calculator",
   },
   {
+    category: "time",
+    name: "מחשבון לתכנון חופשה רצופה",
+    slug: "pto-maximizer",
+  },
+  {
     category: "web",
     name: "ממיר יחידות ⁦PX⁩, ⁦REM⁩ ו־⁦EM⁩",
     slug: "px-rem-em-converter",

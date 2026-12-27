@@ -5633,6 +5633,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pto-accrual-calculator",
   },
   {
+    category: "time",
+    name: "PTO Maximizer",
+    slug: "pto-maximizer",
+  },
+  {
     category: "web",
     name: "PX, REM and EM Converter",
     slug: "px-rem-em-converter",

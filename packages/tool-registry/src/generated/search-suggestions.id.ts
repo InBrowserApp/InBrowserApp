@@ -5633,6 +5633,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pto-accrual-calculator",
   },
   {
+    category: "time",
+    name: "Kalkulator Cuti untuk Libur Panjang",
+    slug: "pto-maximizer",
+  },
+  {
     category: "web",
     name: "Konverter px, rem, dan em",
     slug: "px-rem-em-converter",
