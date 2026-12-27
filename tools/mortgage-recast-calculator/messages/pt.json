@@ -27,5 +27,6 @@
   "example": "Carregar exemplo",
   "copy": "Copiar comparação",
   "copied": "Copiado",
-  "failed": "Não foi possível copiar"
+  "failed": "Não foi possível copiar",
+  "roundingError": "O arredondamento a duas casas decimais alteraria o prazo do empréstimo ou originaria uma prestação final elevada. Verifique o capital, a taxa e os meses."
 }

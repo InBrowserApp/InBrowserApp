@@ -27,5 +27,6 @@
   "example": "Beispiel laden",
   "copy": "Vergleich kopieren",
   "copied": "Kopiert",
-  "failed": "Kopieren fehlgeschlagen"
+  "failed": "Kopieren fehlgeschlagen",
+  "roundingError": "Durch Rundung auf zwei Nachkommastellen würde sich die Laufzeit ändern oder eine hohe Schlussrate entstehen. Prüfen Sie Restschuld, Zinssatz und Monate."
 }

@@ -4,7 +4,7 @@ import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { Label } from "@workspace/ui/components/ui/label"
 import { BookOpen, Eraser } from "@workspace/ui/icons"
-import { calculate, fields, plans, metrics, type Values } from "./core/recast"
+import { calculate, fields, type Values } from "./core/recast"
 import type english from "./messages/en.json"
 
 export type Messages = typeof english
@@ -16,6 +16,8 @@ const example = {
   fee: "250",
 }
 const blank = { amount: "", rate: "", months: "", lump: "", fee: "" }
+const plans = ["current", "recast", "keep"] as const
+const metrics = ["monthly", "duration", "interest", "saved"] as const
 const highlights = ["relief", "balance"] as const
 
 export default function MortgageRecastCalculator({
@@ -29,7 +31,7 @@ export default function MortgageRecastCalculator({
   const first = useRef<HTMLInputElement>(null)
   const [values, setValues] = useState<Values>(example)
   const empty = fields.every((k) => !values[k].trim())
-  const { result, errors } = calculate(values, lang)
+  const { result, errors, roundingError } = calculate(values, lang)
   const copy = result
     ? [
         ...fields.map((k) => m[k] + " · " + (values[k].trim() || "0")),
@@ -104,25 +106,29 @@ export default function MortgageRecastCalculator({
           </div>
         </div>
         <div className="grid min-w-0 gap-4 rounded-xl bg-muted p-4 sm:p-5">
-          {result ? (
-            <dl aria-live="polite" className="grid min-w-0 gap-4">
-              {highlights.map((k) => (
-                <div key={k} className="grid min-w-0 gap-1">
-                  <dt className="text-sm text-muted-foreground">{m[k]}</dt>
-                  <dd
-                    className={
-                      "font-semibold tabular-nums " +
-                      (k === "relief" ? "text-3xl" : "text-xl")
-                    }
-                  >
-                    <bdi dir="ltr">{result[k]}</bdi>
-                  </dd>
-                </div>
-              ))}
-            </dl>
-          ) : (
-            <p className="text-sm text-muted-foreground">{m.empty}</p>
-          )}
+          <div aria-live="polite">
+            {result ? (
+              <dl className="grid min-w-0 gap-4">
+                {highlights.map((k) => (
+                  <div key={k} className="grid min-w-0 gap-1">
+                    <dt className="text-sm text-foreground/75">{m[k]}</dt>
+                    <dd
+                      className={
+                        "font-semibold tabular-nums " +
+                        (k === "relief" ? "text-3xl" : "text-xl")
+                      }
+                    >
+                      <bdi dir="ltr">{result[k]}</bdi>
+                    </dd>
+                  </div>
+                ))}
+              </dl>
+            ) : (
+              <p className="text-sm text-foreground/75">
+                {roundingError ? m.roundingError : m.empty}
+              </p>
+            )}
+          </div>
           <ToolCopyButton
             key={copy}
             variant="default"

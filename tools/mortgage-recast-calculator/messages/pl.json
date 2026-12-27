@@ -27,5 +27,6 @@
   "example": "Wczytaj przykład",
   "copy": "Kopiuj porównanie",
   "copied": "Skopiowano",
-  "failed": "Nie udało się skopiować"
+  "failed": "Nie udało się skopiować",
+  "roundingError": "Zaokrąglenie do dwóch miejsc po przecinku może zmienić okres kredytu lub spowodować wysoką ostatnią ratę. Sprawdź saldo, stopę i liczbę miesięcy."
 }

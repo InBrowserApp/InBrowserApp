@@ -1,4 +1,4 @@
-## Hva skjer ved ekstra nedbetaling av bolån?
+## Hva skjer ved ekstra nedbetaling av boliglån?
 
 Etter en ekstra innbetaling kan långiveren beregne månedsbetalingen på nytt ut fra lavere gjeld, samme faste rente og gjenværende løpetid. Spør långiveren om vilkår, minstebeløp, gebyrer og når den nye betalingen gjelder fra.
 

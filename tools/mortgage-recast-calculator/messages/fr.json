@@ -27,5 +27,6 @@
   "example": "Charger un exemple",
   "copy": "Copier la comparaison",
   "copied": "Copié",
-  "failed": "Échec de la copie"
+  "failed": "Échec de la copie",
+  "roundingError": "L’arrondi à deux décimales modifierait la durée du prêt ou entraînerait une dernière mensualité élevée. Vérifiez le capital, le taux et les mois."
 }

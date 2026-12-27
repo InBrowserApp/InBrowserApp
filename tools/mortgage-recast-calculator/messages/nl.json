@@ -27,5 +27,6 @@
   "example": "Voorbeeld laden",
   "copy": "Vergelijking kopiëren",
   "copied": "Gekopieerd",
-  "failed": "Kopiëren mislukt"
+  "failed": "Kopiëren mislukt",
+  "roundingError": "Afronding op twee decimalen zou de looptijd veranderen of tot een hoge laatste betaling leiden. Controleer de schuld, rente en het aantal maanden."
 }

@@ -27,5 +27,6 @@
   "example": "Cargar ejemplo",
   "copy": "Copiar comparación",
   "copied": "Copiado",
-  "failed": "No se pudo copiar"
+  "failed": "No se pudo copiar",
+  "roundingError": "El redondeo a dos decimales cambiaría el plazo del préstamo o daría lugar a una última cuota elevada. Comprueba el capital, el tipo y los meses."
 }

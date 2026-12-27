@@ -4,8 +4,6 @@ import { amortizeLoan, MAX_AMOUNT } from "@workspace/loan-amortization"
 import { parseDecimalText } from "@workspace/localized-number"
 
 export const fields = ["amount", "rate", "months", "lump", "fee"] as const
-export const plans = ["current", "recast", "keep"] as const
-export const metrics = ["monthly", "duration", "interest", "saved"] as const
 type Field = (typeof fields)[number]
 export type Values = Record<Field, string>
 type Issue =
@@ -63,6 +61,14 @@ export function calculate(input: Values, lang: string) {
     })
   const current = loan(amount)
   const reduced = loan(amount.minus(lump))
+  // A rounded installment must still fit the quoted term without a balloon.
+  for (const { payments } of [current, reduced]) {
+    if (
+      payments.length !== months ||
+      payments.at(-1)!.payment.gt(payments[0]!.payment.times(2))
+    )
+      return { errors, result: null, roundingError: true }
+  }
   const payment = current.payments[0]!.payment
   // Keep paying the original installment after prepayment, capped at the amount due.
   let balance = reduced.borrowed
@@ -90,7 +96,8 @@ export function calculate(input: Values, lang: string) {
     interest: money(cost),
     saved: money(current.totalInterest.minus(cost).minus(charge)),
   })
-  const recastPayment = reduced.payments[0]!.payment
+  const { payment: recastPayment, interest: firstInterest } =
+    reduced.payments[0]!
   return {
     errors,
     result: {
@@ -104,10 +111,7 @@ export function calculate(input: Values, lang: string) {
         fee
       ),
       keep: column(
-        Decimal.min(
-          payment,
-          reduced.borrowed.plus(reduced.payments[0]!.interest)
-        ),
+        Decimal.min(payment, reduced.borrowed.plus(firstInterest)),
         duration,
         interest
       ),

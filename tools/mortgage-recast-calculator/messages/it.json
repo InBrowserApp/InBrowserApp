@@ -27,5 +27,6 @@
   "example": "Carica esempio",
   "copy": "Copia confronto",
   "copied": "Copiato",
-  "failed": "Impossibile copiare"
+  "failed": "Impossibile copiare",
+  "roundingError": "L’arrotondamento a due decimali cambierebbe la durata del prestito o comporterebbe una rata finale elevata. Controlla capitale, tasso e mesi."
 }

@@ -27,5 +27,6 @@
   "example": "Örneği yükle",
   "copy": "Karşılaştırmayı kopyala",
   "copied": "Kopyalandı",
-  "failed": "Kopyalanamadı"
+  "failed": "Kopyalanamadı",
+  "roundingError": "İki ondalık basamağa yuvarlama kredi vadesini değiştirebilir veya yüksek bir son ödemeye neden olabilir. Bakiyeyi, faiz oranını ve ay sayısını kontrol edin."
 }

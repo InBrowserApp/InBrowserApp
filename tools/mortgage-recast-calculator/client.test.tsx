@@ -72,6 +72,13 @@ test("caps payoff in a single month and rounds half cents up", () => {
   expect(result?.keep.monthly).toBe("1.01")
   expect(result?.recast).toEqual(result?.keep)
 })
+test("withholds comparisons when cents would shorten the term or cause a balloon", () => {
+  for (const rate of ["25", "100"]) {
+    expect(
+      calculate({ ...loan, months: "600", rate, lump: "1000", fee: "" }, "en")
+    ).toMatchObject({ result: null, roundingError: true })
+  }
+})
 test("checks amount, term, rate, fee and lump sum before making a comparison", () => {
   for (const [key, raw, error] of [
     ["amount", "0", "amountError"],
@@ -114,4 +121,13 @@ test("copies the current comparison, hides invalid results and restores the exam
   expect(document.activeElement).toBe(screen.getByLabelText(m.amount))
   fireEvent.click(screen.getByText(m.example))
   expect(screen.getByText("358.22")).toBeDefined()
+})
+test("replaces unstable estimates with a rounding explanation", () => {
+  render(<MortgageRecastCalculator lang="en" messages={m} />)
+  fireEvent.change(screen.getByLabelText(m.months), {
+    target: { value: "600" },
+  })
+  fireEvent.change(screen.getByLabelText(m.rate), { target: { value: "100" } })
+  expect(screen.getByText(m.roundingError)).toBeDefined()
+  expect(screen.queryByText(m.comparison)).toBeNull()
 })

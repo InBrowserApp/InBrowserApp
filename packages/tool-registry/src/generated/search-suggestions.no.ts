@@ -4249,7 +4249,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
-    name: "Kalkulator for ekstra nedbetaling av bolån",
+    name: "Kalkulator for ekstra nedbetaling av boliglån",
     slug: "mortgage-recast-calculator",
   },
   {

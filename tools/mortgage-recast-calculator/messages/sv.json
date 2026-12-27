@@ -27,5 +27,6 @@
   "example": "Ladda exempel",
   "copy": "Kopiera jämförelse",
   "copied": "Kopierat",
-  "failed": "Kunde inte kopiera"
+  "failed": "Kunde inte kopiera",
+  "roundingError": "Avrundning till två decimaler skulle ändra lånets löptid eller ge en stor slutbetalning. Kontrollera skulden, räntan och antalet månader."
 }

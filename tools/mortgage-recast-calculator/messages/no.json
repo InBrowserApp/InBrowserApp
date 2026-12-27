@@ -27,5 +27,6 @@
   "example": "Last eksempel",
   "copy": "Kopier sammenligning",
   "copied": "Kopiert",
-  "failed": "Kunne ikke kopiere"
+  "failed": "Kunne ikke kopiere",
+  "roundingError": "Avrunding til to desimaler ville endre lånets løpetid eller føre til en høy sluttbetaling. Kontroller restgjelden, renten og antall måneder."
 }

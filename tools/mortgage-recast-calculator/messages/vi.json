@@ -27,5 +27,6 @@
   "example": "Tải ví dụ",
   "copy": "Sao chép kết quả so sánh",
   "copied": "Đã sao chép",
-  "failed": "Không thể sao chép"
+  "failed": "Không thể sao chép",
+  "roundingError": "Làm tròn đến hai chữ số thập phân sẽ thay đổi thời hạn vay hoặc khiến khoản trả cuối quá lớn. Hãy kiểm tra dư nợ, lãi suất và số tháng."
 }

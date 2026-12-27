@@ -27,5 +27,6 @@
   "example": "Load example",
   "copy": "Copy comparison",
   "copied": "Copied",
-  "failed": "Could not copy"
+  "failed": "Could not copy",
+  "roundingError": "Rounding to two decimals would change the loan term or cause a large final payment. Check the balance, rate and months."
 }

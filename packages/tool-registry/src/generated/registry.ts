@@ -114015,7 +114015,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "Bereken uw nieuwe maandlast na een extra aflossing. Vergelijk lagere maandlasten met een kortere looptijd, inclusief resterende rente en kosten.",
       },
       no: {
-        name: "Kalkulator for ekstra nedbetaling av bolån",
+        name: "Kalkulator for ekstra nedbetaling av boliglån",
         description:
           "Beregn ny månedsbetaling etter en ekstra innbetaling. Sammenlign lavere månedsbetaling med kortere nedbetalingstid, inkludert gjenstående renter og gebyr.",
       },
@@ -311706,7 +311706,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "Bereken uw nieuwe maandlast na een extra aflossing. Vergelijk lagere maandlasten met een kortere looptijd, inclusief resterende rente en kosten.",
       },
       no: {
-        name: "Kalkulator for ekstra nedbetaling av bolån",
+        name: "Kalkulator for ekstra nedbetaling av boliglån",
         description:
           "Beregn ny månedsbetaling etter en ekstra innbetaling. Sammenlign lavere månedsbetaling med kortere nedbetalingstid, inkludert gjenstående renter og gebyr.",
       },
