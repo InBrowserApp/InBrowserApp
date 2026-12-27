@@ -1,0 +1,23 @@
+{
+  "shape": "Formato do duto",
+  "rect": "Retangular",
+  "round": "Redondo",
+  "solve": "Calcular",
+  "flow": "Vazão de ar",
+  "speed": "Velocidade média do ar",
+  "width": "Largura interna",
+  "height": "Altura interna",
+  "diameter": "Diâmetro interno",
+  "unit": "Unidade para {field}",
+  "area": "Área livre da seção transversal",
+  "hint": "Meça a abertura por dentro de qualquer revestimento do duto.",
+  "sizing": "As dimensões consideram apenas a velocidade. Verifique separadamente as perdas de pressão e os tamanhos disponíveis.",
+  "empty": "Informe os valores conhecidos para ver o resultado.",
+  "invalid": "Informe números não negativos de até 20 caracteres, sem separadores de milhar. As dimensões devem ser positivas.",
+  "positive": "A vazão e a velocidade devem ser positivas para calcular uma dimensão.",
+  "copy": "Copiar resultado",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar",
+  "clear": "Limpar",
+  "example": "Carregar exemplo"
+}

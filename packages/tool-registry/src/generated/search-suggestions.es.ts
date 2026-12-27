@@ -1833,6 +1833,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dscr-calculator",
   },
   {
+    category: "science",
+    name: "Calculadora de velocidad del aire en conductos",
+    slug: "duct-velocity-calculator",
+  },
+  {
     category: "developer",
     name: "Buscador de archivos duplicados",
     slug: "duplicate-file-finder",

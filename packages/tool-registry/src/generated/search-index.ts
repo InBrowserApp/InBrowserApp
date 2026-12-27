@@ -47796,6 +47796,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "duct-velocity-calculator",
+    category: "science",
+    icon: "wind",
+    tags: [
+      "duct velocity calculator",
+      "airflow calculator",
+      "CFM to FPM",
+      "HVAC duct sizing",
+      "round duct",
+      "rectangular duct",
+      "air speed",
+      "ventilation",
+      "m³/h",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة سرعة الهواء في مجرى الهواء",
+        description:
+          "احسب سرعة الهواء أو تدفقه في مجاري الهواء الدائرية والمستطيلة، وحوّل الوحدات أو احسب الأبعاد لسرعة مستهدفة.",
+      },
+      de: {
+        name: "Luftgeschwindigkeitsrechner für Lüftungskanäle",
+        description:
+          "Berechnen Sie Luftgeschwindigkeit oder Volumenstrom in runden und rechteckigen Lüftungskanälen. Rechnen Sie CFM in ft/min oder m³/h in m/s um und bestimmen Sie Kanalmaße für eine Zielgeschwindigkeit.",
+      },
+      en: {
+        name: "Duct Velocity Calculator",
+        description:
+          "Calculate air velocity or airflow in round and rectangular ducts. Convert CFM to ft/min or m³/h to m/s and find duct dimensions for a target speed.",
+      },
+      es: {
+        name: "Calculadora de velocidad del aire en conductos",
+        description:
+          "Calcula la velocidad o el caudal de aire en conductos redondos y rectangulares. Convierte CFM a ft/min o m³/h a m/s y calcula las dimensiones para una velocidad objetivo.",
+      },
+      fr: {
+        name: "Calculateur de vitesse d’air en gaine",
+        description:
+          "Calculez la vitesse ou le débit d’air dans une gaine ronde ou rectangulaire. Convertissez les CFM en ft/min ou les m³/h en m/s et déterminez les dimensions pour une vitesse cible.",
+      },
+      he: {
+        name: "מחשבון מהירות אוויר בתעלה",
+        description:
+          "חישוב מהירות האוויר או ספיקתו בתעלות עגולות ומלבניות, המרת יחידות ומציאת מידות לפי מהירות יעד.",
+      },
+      hi: {
+        name: "डक्ट में वायु वेग कैलकुलेटर",
+        description:
+          "गोल और आयताकार डक्ट में वायु वेग या प्रवाह की गणना करें, इकाइयाँ बदलें और लक्षित वेग के लिए डक्ट के आयाम निकालें।",
+      },
+      id: {
+        name: "Kalkulator Kecepatan Udara dalam Saluran",
+        description:
+          "Hitung kecepatan udara atau debit pada saluran udara bulat dan persegi panjang. Konversi CFM ke ft/min atau m³/h ke m/s dan cari dimensi saluran udara untuk kecepatan target.",
+      },
+      it: {
+        name: "Calcolatore della velocità dell’aria nei condotti",
+        description:
+          "Calcola la velocità o la portata d’aria in condotti circolari e rettangolari. Converti CFM in ft/min o m³/h in m/s e trova le dimensioni per una velocità desiderata.",
+      },
+      ja: {
+        name: "ダクト風速計算機",
+        description:
+          "円形・角形ダクトの風速や風量を計算します。CFM を ft/min、m³/h を m/s に換算し、目標風速に必要なダクト寸法を求めます。",
+      },
+      ko: {
+        name: "덕트 풍속 계산기",
+        description:
+          "원형 및 사각 덕트의 풍속이나 풍량을 계산합니다. CFM을 ft/min으로, m³/h를 m/s로 변환하고 목표 풍속에 필요한 덕트 치수를 구합니다.",
+      },
+      ms: {
+        name: "Kalkulator Halaju Udara dalam Salur",
+        description:
+          "Kira halaju udara atau kadar aliran dalam salur bulat dan segi empat tepat. Tukar CFM kepada ft/min atau m³/h kepada m/s dan cari dimensi salur bagi halaju sasaran.",
+      },
+      nl: {
+        name: "Luchtsnelheid in kanalen berekenen",
+        description:
+          "Bereken de luchtsnelheid of het luchtdebiet in ronde en rechthoekige kanalen. Zet CFM om naar ft/min of m³/h naar m/s en bepaal kanaalafmetingen voor een gewenste snelheid.",
+      },
+      no: {
+        name: "Kalkulator for lufthastighet i kanal",
+        description:
+          "Beregn lufthastighet eller luftmengde i runde og rektangulære kanaler, konverter enheter og finn kanalmål for ønsket hastighet.",
+      },
+      pl: {
+        name: "Kalkulator prędkości powietrza w kanale",
+        description:
+          "Oblicz prędkość lub przepływ powietrza w kanałach okrągłych i prostokątnych, przelicz jednostki i dobierz wymiary dla zadanej prędkości.",
+      },
+      pt: {
+        name: "Calculadora de velocidade do ar em dutos",
+        description:
+          "Calcule a velocidade ou a vazão de ar em dutos redondos e retangulares. Converta CFM em ft/min ou m³/h em m/s e encontre as dimensões para uma velocidade desejada.",
+      },
+      ru: {
+        name: "Калькулятор скорости воздуха в воздуховоде",
+        description:
+          "Рассчитайте скорость или расход воздуха в круглых и прямоугольных воздуховодах, преобразуйте единицы и подберите размеры по заданной скорости.",
+      },
+      sv: {
+        name: "Beräkna lufthastighet i ventilationskanaler",
+        description:
+          "Beräkna lufthastighet eller luftflöde i runda och rektangulära kanaler. Omvandla CFM till ft/min eller m³/h till m/s och hitta kanalmått för en önskad hastighet.",
+      },
+      th: {
+        name: "เครื่องคำนวณความเร็วลมในท่อลม",
+        description:
+          "คำนวณความเร็วลมหรืออัตราการไหลในท่อลมกลมและสี่เหลี่ยม แปลง CFM เป็น ft/min หรือ m³/h เป็น m/s และหาขนาดท่อตามความเร็วเป้าหมาย",
+      },
+      tr: {
+        name: "Kanal Hava Hızı Hesaplayıcı",
+        description:
+          "Yuvarlak ve dikdörtgen kanallarda hava hızını veya debisini hesaplayın, birimleri dönüştürün ve hedef hıza göre kanal boyutlarını bulun.",
+      },
+      vi: {
+        name: "Công cụ tính vận tốc gió trong ống gió",
+        description:
+          "Tính vận tốc gió hoặc lưu lượng trong ống gió tròn và chữ nhật. Chuyển CFM sang ft/min hoặc m³/h sang m/s và tìm kích thước ống theo vận tốc mục tiêu.",
+      },
+      "zh-CN": {
+        name: "风管风速计算器",
+        description:
+          "计算圆形和矩形风管中的风速或风量。将 CFM 转换为 ft/min 或将 m³/h 转换为 m/s，并根据目标风速确定风管尺寸。",
+      },
+      "zh-TW": {
+        name: "風管風速計算機",
+        description:
+          "計算圓形與矩形風管的風速或風量。將 CFM 轉換為 ft/min 或將 m³/h 轉換為 m/s，並依目標風速求出風管尺寸。",
+      },
+    },
+  },
+  {
     slug: "duplicate-file-finder",
     category: "developer",
     icon: "layers",

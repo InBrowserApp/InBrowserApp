@@ -1833,6 +1833,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dscr-calculator",
   },
   {
+    category: "science",
+    name: "ダクト風速計算機",
+    slug: "duct-velocity-calculator",
+  },
+  {
     category: "developer",
     name: "重複ファイル検索",
     slug: "duplicate-file-finder",

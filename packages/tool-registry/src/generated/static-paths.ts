@@ -33674,6 +33674,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "duct-velocity-calculator",
+    language: "ar",
+  },
+  {
+    slug: "duct-velocity-calculator",
+    language: "de",
+  },
+  {
+    slug: "duct-velocity-calculator",
+    language: "en",
+  },
+  {
+    slug: "duct-velocity-calculator",
+    language: "es",
+  },
+  {
+    slug: "duct-velocity-calculator",
+    language: "fr",
+  },
+  {
+    slug: "duct-velocity-calculator",
+    language: "he",
+  },
+  {
+    slug: "duct-velocity-calculator",
+    language: "hi",
+  },
+  {
+    slug: "duct-velocity-calculator",
+    language: "id",
+  },
+  {
+    slug: "duct-velocity-calculator",
+    language: "it",
+  },
+  {
+    slug: "duct-velocity-calculator",
+    language: "ja",
+  },
+  {
+    slug: "duct-velocity-calculator",
+    language: "ko",
+  },
+  {
+    slug: "duct-velocity-calculator",
+    language: "ms",
+  },
+  {
+    slug: "duct-velocity-calculator",
+    language: "nl",
+  },
+  {
+    slug: "duct-velocity-calculator",
+    language: "no",
+  },
+  {
+    slug: "duct-velocity-calculator",
+    language: "pl",
+  },
+  {
+    slug: "duct-velocity-calculator",
+    language: "pt",
+  },
+  {
+    slug: "duct-velocity-calculator",
+    language: "ru",
+  },
+  {
+    slug: "duct-velocity-calculator",
+    language: "sv",
+  },
+  {
+    slug: "duct-velocity-calculator",
+    language: "th",
+  },
+  {
+    slug: "duct-velocity-calculator",
+    language: "tr",
+  },
+  {
+    slug: "duct-velocity-calculator",
+    language: "vi",
+  },
+  {
+    slug: "duct-velocity-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "duct-velocity-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "duplicate-file-finder",
     language: "ar",
   },

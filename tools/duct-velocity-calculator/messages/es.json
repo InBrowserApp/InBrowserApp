@@ -1,0 +1,23 @@
+{
+  "shape": "Forma del conducto",
+  "rect": "Rectangular",
+  "round": "Redondo",
+  "solve": "Calcular",
+  "flow": "Caudal de aire",
+  "speed": "Velocidad media del aire",
+  "width": "Anchura interior",
+  "height": "Altura interior",
+  "diameter": "Diámetro interior",
+  "unit": "Unidad de {field}",
+  "area": "Área libre de la sección",
+  "hint": "Mide la abertura por dentro de cualquier revestimiento del conducto.",
+  "sizing": "Las dimensiones se basan únicamente en la velocidad. Comprueba por separado las pérdidas de presión y los tamaños disponibles.",
+  "empty": "Introduce los valores conocidos para ver el resultado.",
+  "invalid": "Introduce números no negativos de hasta 20 caracteres sin separadores de miles. Las dimensiones deben ser positivas.",
+  "positive": "El caudal y la velocidad deben ser positivos para calcular una dimensión.",
+  "copy": "Copiar resultado",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar",
+  "clear": "Borrar",
+  "example": "Cargar ejemplo"
+}

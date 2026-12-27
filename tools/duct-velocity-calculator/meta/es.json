@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de velocidad del aire en conductos",
+  "description": "Calcula la velocidad o el caudal de aire en conductos redondos y rectangulares. Convierte CFM a ft/min o m³/h a m/s y calcula las dimensiones para una velocidad objetivo."
+}

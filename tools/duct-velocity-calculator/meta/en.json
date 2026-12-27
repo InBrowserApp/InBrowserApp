@@ -1,0 +1,4 @@
+{
+  "name": "Duct Velocity Calculator",
+  "description": "Calculate air velocity or airflow in round and rectangular ducts. Convert CFM to ft/min or m³/h to m/s and find duct dimensions for a target speed."
+}

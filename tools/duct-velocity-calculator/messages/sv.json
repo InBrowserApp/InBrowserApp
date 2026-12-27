@@ -1,0 +1,23 @@
+{
+  "shape": "Kanalform",
+  "rect": "Rektangulär",
+  "round": "Rund",
+  "solve": "Beräkna",
+  "flow": "Luftflöde",
+  "speed": "Genomsnittlig lufthastighet",
+  "width": "Invändig bredd",
+  "height": "Invändig höjd",
+  "diameter": "Invändig diameter",
+  "unit": "Enhet för {field}",
+  "area": "Fri tvärsnittsarea",
+  "hint": "Mät öppningen innanför eventuell kanalbeklädnad.",
+  "sizing": "Måtten baseras endast på hastigheten. Kontrollera tryckfall och tillgängliga storlekar separat.",
+  "empty": "Ange de kända värdena för att se resultatet.",
+  "invalid": "Ange icke-negativa tal med högst 20 tecken utan tusentalsavgränsare. Måtten måste vara positiva.",
+  "positive": "Både luftflöde och hastighet måste vara positiva för att ett mått ska kunna beräknas.",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades",
+  "clear": "Rensa",
+  "example": "Ladda exempel"
+}

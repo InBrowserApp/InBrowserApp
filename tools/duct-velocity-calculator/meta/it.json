@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore della velocità dell’aria nei condotti",
+  "description": "Calcola la velocità o la portata d’aria in condotti circolari e rettangolari. Converti CFM in ft/min o m³/h in m/s e trova le dimensioni per una velocità desiderata."
+}

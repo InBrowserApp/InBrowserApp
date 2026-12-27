@@ -1,0 +1,23 @@
+{
+  "shape": "Hình dạng ống gió",
+  "rect": "Chữ nhật",
+  "round": "Tròn",
+  "solve": "Tính",
+  "flow": "Lưu lượng gió",
+  "speed": "Vận tốc gió trung bình",
+  "width": "Chiều rộng bên trong",
+  "height": "Chiều cao bên trong",
+  "diameter": "Đường kính trong",
+  "unit": "Đơn vị của {field}",
+  "area": "Diện tích tiết diện thông thủy",
+  "hint": "Đo phần thông thoáng bên trong lớp lót ống gió.",
+  "sizing": "Kích thước chỉ dựa trên vận tốc. Hãy kiểm tra riêng tổn thất áp suất và các kích thước sẵn có.",
+  "empty": "Nhập các giá trị đã biết để xem kết quả.",
+  "invalid": "Nhập số không âm tối đa 20 ký tự, không có dấu phân cách hàng nghìn. Kích thước phải lớn hơn 0.",
+  "positive": "Lưu lượng và vận tốc đều phải lớn hơn 0 để tính kích thước.",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép",
+  "clear": "Xóa",
+  "example": "Tải ví dụ"
+}

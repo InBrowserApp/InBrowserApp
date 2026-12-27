@@ -1833,6 +1833,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dscr-calculator",
   },
   {
+    category: "science",
+    name: "Kalkulator Kecepatan Udara dalam Saluran",
+    slug: "duct-velocity-calculator",
+  },
+  {
     category: "developer",
     name: "Pencari Berkas Duplikat",
     slug: "duplicate-file-finder",
