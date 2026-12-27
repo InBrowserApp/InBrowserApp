@@ -90530,6 +90530,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "photo-to-pencil-sketch",
+    language: "ar",
+  },
+  {
+    slug: "photo-to-pencil-sketch",
+    language: "de",
+  },
+  {
+    slug: "photo-to-pencil-sketch",
+    language: "en",
+  },
+  {
+    slug: "photo-to-pencil-sketch",
+    language: "es",
+  },
+  {
+    slug: "photo-to-pencil-sketch",
+    language: "fr",
+  },
+  {
+    slug: "photo-to-pencil-sketch",
+    language: "he",
+  },
+  {
+    slug: "photo-to-pencil-sketch",
+    language: "hi",
+  },
+  {
+    slug: "photo-to-pencil-sketch",
+    language: "id",
+  },
+  {
+    slug: "photo-to-pencil-sketch",
+    language: "it",
+  },
+  {
+    slug: "photo-to-pencil-sketch",
+    language: "ja",
+  },
+  {
+    slug: "photo-to-pencil-sketch",
+    language: "ko",
+  },
+  {
+    slug: "photo-to-pencil-sketch",
+    language: "ms",
+  },
+  {
+    slug: "photo-to-pencil-sketch",
+    language: "nl",
+  },
+  {
+    slug: "photo-to-pencil-sketch",
+    language: "no",
+  },
+  {
+    slug: "photo-to-pencil-sketch",
+    language: "pl",
+  },
+  {
+    slug: "photo-to-pencil-sketch",
+    language: "pt",
+  },
+  {
+    slug: "photo-to-pencil-sketch",
+    language: "ru",
+  },
+  {
+    slug: "photo-to-pencil-sketch",
+    language: "sv",
+  },
+  {
+    slug: "photo-to-pencil-sketch",
+    language: "th",
+  },
+  {
+    slug: "photo-to-pencil-sketch",
+    language: "tr",
+  },
+  {
+    slug: "photo-to-pencil-sketch",
+    language: "vi",
+  },
+  {
+    slug: "photo-to-pencil-sketch",
+    language: "zh-CN",
+  },
+  {
+    slug: "photo-to-pencil-sketch",
+    language: "zh-TW",
+  },
+  {
     slug: "phrase-frequency-counter",
     language: "ar",
   },

@@ -4923,6 +4923,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "photo-gps-map",
   },
   {
+    category: "image",
+    name: "Fotoğraftan Karakalem Çizim",
+    slug: "photo-to-pencil-sketch",
+  },
+  {
     category: "text",
     name: "İfade Sıklığı Sayacı",
     slug: "phrase-frequency-counter",

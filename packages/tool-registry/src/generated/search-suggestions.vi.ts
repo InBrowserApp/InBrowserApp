@@ -4923,6 +4923,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "photo-gps-map",
   },
   {
+    category: "image",
+    name: "Chuyển ảnh thành tranh phác họa bút chì",
+    slug: "photo-to-pencil-sketch",
+  },
+  {
     category: "text",
     name: "Công cụ đếm tần suất cụm từ",
     slug: "phrase-frequency-counter",

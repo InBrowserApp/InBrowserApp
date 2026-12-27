@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Velg et bilde",
+  "changeFile": "Bytt bilde",
+  "dropHint": "eller slipp et stillbilde her",
+  "privacy": "Bildet blir i denne nettleseren.",
+  "example": "Prøv et eksempel",
+  "sampleName": "Apollo 11",
+  "loading": "Leser bilde…",
+  "failed": "Velg et stillbilde i PNG, JPEG eller WebP på opptil 12 megapiksler og 8192 piksler per side. Filer kan være opptil 64 MiB.",
+  "amount": "Linjeintensitet",
+  "original": "Original",
+  "actual": "Faktisk størrelse",
+  "fit": "Tilpass visning",
+  "reset": "Nullstill",
+  "processing": "Skisserer…",
+  "download": "Last ned PNG",
+  "saving": "Klargjør PNG…",
+  "saveError": "Kunne ikke opprette bildet. Prøv en mindre fil.",
+  "hint": "Øk intensiteten for kraftigere linjer. Senk den hvis fine teksturer ser kornete ut.",
+  "processed": "Skisse"
+}

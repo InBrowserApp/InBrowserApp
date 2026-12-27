@@ -4923,6 +4923,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "photo-gps-map",
   },
   {
+    category: "image",
+    name: "사진을 연필 스케치로 변환",
+    slug: "photo-to-pencil-sketch",
+  },
+  {
     category: "text",
     name: "구문 빈도 카운터",
     slug: "phrase-frequency-counter",

@@ -4923,6 +4923,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "photo-gps-map",
   },
   {
+    category: "image",
+    name: "Foto Menjadi Sketsa Pensil",
+    slug: "photo-to-pencil-sketch",
+  },
+  {
     category: "text",
     name: "Penghitung Frekuensi Frasa",
     slug: "phrase-frequency-counter",

@@ -128111,6 +128111,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "photo-to-pencil-sketch",
+    category: "image",
+    icon: "pencil",
+    tags: [
+      "photo to sketch",
+      "pencil sketch",
+      "picture to drawing",
+      "image to pencil sketch",
+      "sketch filter",
+      "black and white sketch",
+      "pencil drawing effect",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل الصورة إلى رسم بالقلم الرصاص",
+        description:
+          "حوّل صورة إلى رسم بالقلم الرصاص بالأبيض والأسود. اضبط قتامة الخطوط وقارنها بالأصل ونزّل ملف PNG بالحجم الكامل من متصفحك.",
+      },
+      de: {
+        name: "Foto in Bleistiftzeichnung",
+        description:
+          "Verwandle ein Foto in eine schwarz-weiße Bleistiftzeichnung. Stelle ein, wie dunkel die Linien sein sollen, vergleiche das Ergebnis mit dem Original und lade ein PNG in voller Größe im Browser herunter.",
+      },
+      en: {
+        name: "Photo to Pencil Sketch",
+        description:
+          "Turn a photo into a black and white pencil sketch. Adjust the line darkness, compare it with the original and download a full-size PNG in your browser.",
+      },
+      es: {
+        name: "Foto a dibujo a lápiz",
+        description:
+          "Convierte una foto en un dibujo a lápiz en blanco y negro. Ajusta la intensidad de las líneas, compara con el original y descarga un PNG a tamaño completo en tu navegador.",
+      },
+      fr: {
+        name: "Photo en dessin au crayon",
+        description:
+          "Transformez une photo en dessin au crayon noir et blanc. Réglez l’intensité des traits, comparez avec l’original et téléchargez un PNG en taille réelle dans votre navigateur.",
+      },
+      he: {
+        name: "הפיכת תמונה לרישום בעיפרון",
+        description:
+          "הפכו תמונה לרישום עיפרון בשחור־לבן. התאימו את כהות הקווים, השוו למקור והורידו PNG בגודל מלא בדפדפן.",
+      },
+      hi: {
+        name: "फ़ोटो से पेंसिल स्केच",
+        description:
+          "फ़ोटो को श्वेत-श्याम पेंसिल स्केच में बदलें। रेखाओं का गहरापन समायोजित करें, मूल से तुलना करें और ब्राउज़र में पूरे आकार का PNG डाउनलोड करें।",
+      },
+      id: {
+        name: "Foto Menjadi Sketsa Pensil",
+        description:
+          "Ubah foto menjadi sketsa pensil hitam putih. Atur kepekatan garis, bandingkan dengan foto asli, dan unduh PNG ukuran penuh di browser.",
+      },
+      it: {
+        name: "Foto in disegno a matita",
+        description:
+          "Trasforma una foto in un disegno a matita in bianco e nero. Regola l’intensità delle linee, confronta il risultato con l’originale e scarica un PNG a grandezza naturale nel browser.",
+      },
+      ja: {
+        name: "写真を鉛筆画に変換",
+        description:
+          "写真を白黒の鉛筆画に変換します。線の濃さを調整して原画と比較し、ブラウザーで元のサイズの PNG をダウンロードできます。",
+      },
+      ko: {
+        name: "사진을 연필 스케치로 변환",
+        description:
+          "사진을 흑백 연필 스케치로 바꿉니다. 선의 진하기를 조절하고 원본과 비교한 뒤 브라우저에서 원본 크기의 PNG를 다운로드하세요.",
+      },
+      ms: {
+        name: "Foto kepada Lakaran Pensel",
+        description:
+          "Tukar foto kepada lakaran pensel hitam putih. Laraskan kepekatan garisan, bandingkan dengan gambar asal dan muat turun PNG bersaiz penuh dalam pelayar.",
+      },
+      nl: {
+        name: "Foto naar potloodtekening",
+        description:
+          "Maak van een foto een zwart-witte potloodtekening. Pas de donkerte van de lijnen aan, vergelijk met het origineel en download een PNG op volledige grootte in je browser.",
+      },
+      no: {
+        name: "Foto til blyantskisse",
+        description:
+          "Gjør et bilde om til en svart-hvitt blyantskisse. Juster hvor mørke linjene er, sammenlign med originalen og last ned en PNG i full størrelse i nettleseren.",
+      },
+      pl: {
+        name: "Zdjęcie w szkic ołówkiem",
+        description:
+          "Zamień zdjęcie w czarno-biały szkic ołówkiem. Dostosuj intensywność linii, porównaj z oryginałem i pobierz PNG w pełnym rozmiarze w przeglądarce.",
+      },
+      pt: {
+        name: "Foto para desenho a lápis",
+        description:
+          "Transforme uma foto em desenho a lápis em preto e branco. Ajuste a intensidade dos traços, compare com o original e baixe um PNG em tamanho original no navegador.",
+      },
+      ru: {
+        name: "Фото в карандашный рисунок",
+        description:
+          "Превратите фото в чёрно-белый карандашный рисунок. Настройте насыщенность линий, сравните с оригиналом и скачайте PNG в полном размере прямо в браузере.",
+      },
+      sv: {
+        name: "Foto till blyertsskiss",
+        description:
+          "Gör om ett foto till en svartvit blyertsskiss. Justera linjernas mörkhet, jämför med originalet och ladda ner en PNG i full storlek i webbläsaren.",
+      },
+      th: {
+        name: "แปลงภาพเป็นภาพร่างดินสอ",
+        description:
+          "แปลงภาพถ่ายเป็นภาพร่างดินสอขาวดำ ปรับความเข้มของเส้น เปรียบเทียบกับภาพต้นฉบับ และดาวน์โหลด PNG ขนาดเต็มในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Fotoğraftan Karakalem Çizim",
+        description:
+          "Fotoğrafı siyah beyaz karakalem çizime dönüştürün. Çizgi koyuluğunu ayarlayın, orijinalle karşılaştırın ve tam boyutlu PNG dosyasını tarayıcınızdan indirin.",
+      },
+      vi: {
+        name: "Chuyển ảnh thành tranh phác họa bút chì",
+        description:
+          "Chuyển ảnh thành tranh phác họa bút chì đen trắng. Điều chỉnh độ đậm của nét, so sánh với ảnh gốc và tải PNG đủ kích thước ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "照片转铅笔素描",
+        description:
+          "将照片转换为黑白铅笔素描。调整线条深浅，与原图对比，并在浏览器中下载原尺寸 PNG。",
+      },
+      "zh-TW": {
+        name: "照片轉鉛筆素描",
+        description:
+          "將照片轉換為黑白鉛筆素描。調整線條深淺、與原圖比較，並在瀏覽器中下載原尺寸 PNG。",
+      },
+    },
+  },
+  {
     slug: "phrase-frequency-counter",
     category: "text",
     icon: "list-ordered",

@@ -5,6 +5,7 @@ import {
   GalleryVertical,
   ImageIcon,
   ImageUp,
+  Pencil,
   QrCode,
 } from "@workspace/ui/icons"
 
@@ -15,5 +16,6 @@ export const imageIcons = {
   "gallery-vertical": GalleryVertical,
   image: ImageIcon,
   "image-up": ImageUp,
+  pencil: Pencil,
   "qr-code": QrCode,
 }

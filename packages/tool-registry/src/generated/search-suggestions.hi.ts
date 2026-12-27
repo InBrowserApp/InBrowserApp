@@ -4923,6 +4923,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "photo-gps-map",
   },
   {
+    category: "image",
+    name: "फ़ोटो से पेंसिल स्केच",
+    slug: "photo-to-pencil-sketch",
+  },
+  {
     category: "text",
     name: "वाक्यांश आवृत्ति काउंटर",
     slug: "phrase-frequency-counter",
