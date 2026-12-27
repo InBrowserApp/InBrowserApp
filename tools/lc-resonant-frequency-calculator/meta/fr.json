@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de fréquence de résonance LC",
+  "description": "Calculez la fréquence de résonance LC ou trouvez l’inductance ou la capacité pour une fréquence cible. Évaluez l’effet des tolérances des composants."
+}

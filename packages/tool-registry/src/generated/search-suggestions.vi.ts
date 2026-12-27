@@ -3939,6 +3939,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Máy tính tần số cộng hưởng LC",
+    slug: "lc-resonant-frequency-calculator",
+  },
+  {
+    category: "science",
     name: "Máy tính điện trở LED",
     slug: "led-resistor-calculator",
   },

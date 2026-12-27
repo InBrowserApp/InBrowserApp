@@ -1,0 +1,19 @@
+{
+  "solve": "Beregn",
+  "frequency": "Resonansfrekvens",
+  "inductance": "Induktans",
+  "capacitance": "Kapasitans",
+  "unit": "Enhet for {field}",
+  "lTolerance": "Spolens toleranse",
+  "cTolerance": "Kondensatorens toleranse",
+  "range": "Resonansfrekvensens område",
+  "minimum": "Minimum",
+  "maximum": "Maksimum",
+  "invalid": "Skriv inn et tall større enn null med høyst 15 sifre.",
+  "empty": "Skriv inn begge de kjente verdiene for å beregne resultatet.",
+  "example": "Last inn eksempel",
+  "clear": "Tøm",
+  "copy": "Kopier beregning",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

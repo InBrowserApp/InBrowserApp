@@ -3939,6 +3939,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Beräkna LC-resonansfrekvens",
+    slug: "lc-resonant-frequency-calculator",
+  },
+  {
+    category: "science",
     name: "Beräkna motstånd för LED",
     slug: "led-resistor-calculator",
   },

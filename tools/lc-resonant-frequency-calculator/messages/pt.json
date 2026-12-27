@@ -1,0 +1,19 @@
+{
+  "solve": "Calcular",
+  "frequency": "Frequência de ressonância",
+  "inductance": "Indutância",
+  "capacitance": "Capacitância",
+  "unit": "Unidade de {field}",
+  "lTolerance": "Tolerância do indutor",
+  "cTolerance": "Tolerância do capacitor",
+  "range": "Faixa de frequência de ressonância",
+  "minimum": "Mínimo",
+  "maximum": "Máximo",
+  "invalid": "Insira um número maior que zero com até 15 dígitos.",
+  "empty": "Insira os dois valores conhecidos para calcular o resultado.",
+  "example": "Carregar exemplo",
+  "clear": "Limpar",
+  "copy": "Copiar cálculo",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

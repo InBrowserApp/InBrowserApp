@@ -1,0 +1,19 @@
+{
+  "solve": "계산할 항목",
+  "frequency": "공진 주파수",
+  "inductance": "인덕턴스",
+  "capacitance": "정전용량",
+  "unit": "{field}의 단위",
+  "lTolerance": "인덕터 허용오차",
+  "cTolerance": "커패시터 허용오차",
+  "range": "공진 주파수 범위",
+  "minimum": "최솟값",
+  "maximum": "최댓값",
+  "invalid": "0보다 크고 숫자가 15자리 이하인 값을 입력하세요.",
+  "empty": "결과를 계산하려면 알려진 두 값을 입력하세요.",
+  "example": "예제 불러오기",
+  "clear": "지우기",
+  "copy": "계산 결과 복사",
+  "copied": "복사됨",
+  "failed": "복사 실패"
+}

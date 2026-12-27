@@ -3939,6 +3939,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "LC諧振頻率計算機",
+    slug: "lc-resonant-frequency-calculator",
+  },
+  {
+    category: "science",
     name: "LED 限流電阻計算機",
     slug: "led-resistor-calculator",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore della frequenza di risonanza LC",
+  "description": "Calcola la frequenza di risonanza LC oppure l’induttanza o la capacità per una frequenza obiettivo. Verifica l’effetto delle tolleranze dei componenti."
+}

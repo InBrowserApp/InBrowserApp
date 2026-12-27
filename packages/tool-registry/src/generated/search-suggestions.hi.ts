@@ -3939,6 +3939,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "LC अनुनाद आवृत्ति कैलकुलेटर",
+    slug: "lc-resonant-frequency-calculator",
+  },
+  {
+    category: "science",
     name: "LED प्रतिरोधक कैलकुलेटर",
     slug: "led-resistor-calculator",
   },

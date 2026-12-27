@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Frekuensi Resonansi LC",
+  "description": "Hitung frekuensi resonansi LC atau cari induktansi maupun kapasitansi untuk frekuensi target. Lihat pengaruh toleransi komponen pada rentang penalaan."
+}

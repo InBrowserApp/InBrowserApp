@@ -1,0 +1,19 @@
+{
+  "solve": "Beräkna",
+  "frequency": "Resonansfrekvens",
+  "inductance": "Induktans",
+  "capacitance": "Kapacitans",
+  "unit": "Enhet för {field}",
+  "lTolerance": "Spolens tolerans",
+  "cTolerance": "Kondensatorns tolerans",
+  "range": "Resonansfrekvensens intervall",
+  "minimum": "Minimum",
+  "maximum": "Maximum",
+  "invalid": "Ange ett tal större än noll med högst 15 siffror.",
+  "empty": "Ange båda de kända värdena för att beräkna resultatet.",
+  "example": "Ladda exempel",
+  "clear": "Rensa",
+  "copy": "Kopiera beräkning",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

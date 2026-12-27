@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator częstotliwości rezonansowej LC",
+  "description": "Oblicz częstotliwość rezonansową LC albo wyznacz indukcyjność lub pojemność dla zadanej częstotliwości. Sprawdź wpływ tolerancji elementów na zakres strojenia."
+}

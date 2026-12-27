@@ -1,0 +1,19 @@
+{
+  "solve": "Calcular",
+  "frequency": "Frecuencia de resonancia",
+  "inductance": "Inductancia",
+  "capacitance": "Capacitancia",
+  "unit": "Unidad de {field}",
+  "lTolerance": "Tolerancia de la bobina",
+  "cTolerance": "Tolerancia del condensador",
+  "range": "Intervalo de frecuencia de resonancia",
+  "minimum": "Mínimo",
+  "maximum": "Máximo",
+  "invalid": "Introduce un número mayor que cero de hasta 15 dígitos.",
+  "empty": "Introduce los dos valores conocidos para calcular el resultado.",
+  "example": "Cargar ejemplo",
+  "clear": "Limpiar",
+  "copy": "Copiar cálculo",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}
