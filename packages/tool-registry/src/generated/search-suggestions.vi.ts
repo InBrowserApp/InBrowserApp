@@ -624,6 +624,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Máy tính phản lực gối đỡ dầm",
+    slug: "beam-reaction-calculator",
+  },
+  {
+    category: "science",
     name: "Công cụ tính chiều dài dây đai",
     slug: "belt-length-calculator",
   },

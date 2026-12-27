@@ -624,6 +624,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "מחשבון תגובות סמכים לקורה",
+    slug: "beam-reaction-calculator",
+  },
+  {
+    category: "science",
     name: "מחשבון אורך רצועה",
     slug: "belt-length-calculator",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Calcolo delle reazioni vincolari di una trave",
+  "description": "Calcola le due reazioni vincolari di una trave semplicemente appoggiata con carichi concentrati e un carico uniforme. Controlla il diagramma dei carichi, i momenti e la forza totale."
+}

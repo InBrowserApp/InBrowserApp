@@ -624,6 +624,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Beregn oppleggskrefter for en bjelke",
+    slug: "beam-reaction-calculator",
+  },
+  {
+    category: "science",
     name: "Remlengdekalkulator",
     slug: "belt-length-calculator",
   },

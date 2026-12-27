@@ -624,6 +624,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "보 지점 반력 계산기",
+    slug: "beam-reaction-calculator",
+  },
+  {
+    category: "science",
     name: "벨트 길이 계산기",
     slug: "belt-length-calculator",
   },

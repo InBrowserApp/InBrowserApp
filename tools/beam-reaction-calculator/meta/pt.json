@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de reações de uma viga",
+  "description": "Calcule as duas reações de apoio de uma viga simplesmente apoiada com cargas concentradas e uma carga uniforme. Confira o diagrama de cargas, os momentos e a força total."
+}

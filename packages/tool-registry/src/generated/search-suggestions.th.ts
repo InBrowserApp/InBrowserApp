@@ -624,6 +624,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "เครื่องคำนวณแรงปฏิกิริยาที่รองรับคาน",
+    slug: "beam-reaction-calculator",
+  },
+  {
+    category: "science",
     name: "เครื่องคำนวณความยาวสายพาน",
     slug: "belt-length-calculator",
   },

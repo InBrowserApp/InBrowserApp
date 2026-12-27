@@ -624,6 +624,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Auflagerreaktionen berechnen",
+    slug: "beam-reaction-calculator",
+  },
+  {
+    category: "science",
     name: "Riemenlängenrechner",
     slug: "belt-length-calculator",
   },

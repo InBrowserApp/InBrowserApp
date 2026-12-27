@@ -624,6 +624,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Oplegreacties van een balk berekenen",
+    slug: "beam-reaction-calculator",
+  },
+  {
+    category: "science",
     name: "Riemlengtecalculator",
     slug: "belt-length-calculator",
   },

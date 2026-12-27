@@ -624,6 +624,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Beräkna upplagsreaktioner för en balk",
+    slug: "beam-reaction-calculator",
+  },
+  {
+    category: "science",
     name: "Remlängdsräknare",
     slug: "belt-length-calculator",
   },
