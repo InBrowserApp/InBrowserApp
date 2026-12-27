@@ -1,0 +1,22 @@
+{
+  "solve": "Berechnen",
+  "yield": "Extraktionsausbeute",
+  "targetTds": "TDS-Zielwert",
+  "dose": "Gewicht des Kaffeemehls",
+  "mass": "Gewicht des fertigen Kaffees",
+  "hint": "Wiege den gebrühten Kaffee ohne das Gewicht der Tasse.",
+  "tds": "Gemessener TDS-Wert",
+  "target": "Gewünschte Extraktionsausbeute",
+  "weightError": "Gib ein Gewicht über null Gramm ein.",
+  "percentError": "Gib einen Prozentwert von 0 bis 100 ein.",
+  "impossible": "Die gelösten Stoffe wären schwerer als das Kaffeemehl oder das Getränk. Prüfe die Gewichte und den Prozentwert.",
+  "solids": "Gelöste Stoffe",
+  "note": "Für Espresso und Filterkaffee. Für Brühmethoden wie die French Press gilt eine andere Formel.",
+  "empty": "Gib beide Gewichte und den Prozentwert ein.",
+  "espresso": "Beispiel Espresso",
+  "filter": "Beispiel Filterkaffee",
+  "clear": "Leeren",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

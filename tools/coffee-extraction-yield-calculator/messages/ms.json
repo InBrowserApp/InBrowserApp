@@ -1,0 +1,22 @@
+{
+  "solve": "Kira",
+  "yield": "Hasil pengekstrakan",
+  "targetTds": "TDS sasaran",
+  "dose": "Dos kopi kering",
+  "mass": "Berat kopi dibancuh",
+  "hint": "Timbang kopi dalam cawan selepas dibancuh tanpa berat cawan.",
+  "tds": "TDS diukur",
+  "target": "Sasaran hasil pengekstrakan",
+  "weightError": "Masukkan berat melebihi sifar dalam gram.",
+  "percentError": "Masukkan peratus dari 0 hingga 100.",
+  "impossible": "Pepejal terlarut melebihi dos kering atau berat minuman. Semak kedua-dua berat dan peratus.",
+  "solids": "Pepejal terlarut",
+  "note": "Untuk espreso dan kopi turas. Rendaman penuh memerlukan pengiraan berbeza.",
+  "empty": "Masukkan kedua-dua berat dan peratus.",
+  "espresso": "Contoh espreso",
+  "filter": "Contoh kopi turas",
+  "clear": "Kosongkan",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore della resa di estrazione del caffè",
+  "description": "Calcola la resa di estrazione di espresso o caffè filtro da dose secca, peso della bevanda e TDS. Trova i solidi disciolti in grammi o il TDS necessario per una resa desiderata."
+}

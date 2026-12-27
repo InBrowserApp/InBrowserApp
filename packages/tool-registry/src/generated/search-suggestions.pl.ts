@@ -1179,6 +1179,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator ekstrakcji kawy",
+    slug: "coffee-extraction-yield-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator proporcji kawy do wody",
     slug: "coffee-to-water-ratio-calculator",
   },

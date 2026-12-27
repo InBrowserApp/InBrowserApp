@@ -1,0 +1,22 @@
+{
+  "solve": "Oblicz",
+  "yield": "Uzysk ekstrakcji",
+  "targetTds": "Docelowe TDS",
+  "dose": "Dawka suchej kawy",
+  "mass": "Masa naparu",
+  "hint": "Zważ kawę w filiżance po zaparzeniu, bez masy samej filiżanki.",
+  "tds": "Zmierzone TDS",
+  "target": "Docelowy uzysk ekstrakcji",
+  "weightError": "Wpisz masę większą od zera w gramach.",
+  "percentError": "Wpisz wartość procentową od 0 do 100.",
+  "impossible": "Masa substancji rozpuszczonych przekroczyłaby masę suchej dawki lub naparu. Sprawdź obie masy i procent.",
+  "solids": "Substancje rozpuszczone",
+  "note": "Dla espresso i kawy przelewowej. Pełne zanurzenie wymaga innego obliczenia.",
+  "empty": "Wpisz obie masy i wartość procentową.",
+  "espresso": "Przykład espresso",
+  "filter": "Przykład kawy przelewowej",
+  "clear": "Wyczyść",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

@@ -242,6 +242,7 @@
     "@tool/click-speed-test": "workspace:*",
     "@tool/code-minifier": "workspace:*",
     "@tool/code-screenshot-generator": "workspace:*",
+    "@tool/coffee-extraction-yield-calculator": "workspace:*",
     "@tool/coffee-to-water-ratio-calculator": "workspace:*",
     "@tool/color-blindness-simulator": "workspace:*",
     "@tool/color-contrast-checker": "workspace:*",

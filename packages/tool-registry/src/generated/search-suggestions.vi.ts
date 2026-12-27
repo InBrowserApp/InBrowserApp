@@ -1179,6 +1179,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Công cụ tính tỷ lệ chiết xuất cà phê",
+    slug: "coffee-extraction-yield-calculator",
+  },
+  {
+    category: "math",
     name: "Máy tính tỷ lệ cà phê và nước",
     slug: "coffee-to-water-ratio-calculator",
   },

@@ -1,0 +1,22 @@
+{
+  "solve": "Beräkna",
+  "yield": "Extraktionsutbyte",
+  "targetTds": "Önskat TDS",
+  "dose": "Dos torrt kaffe",
+  "mass": "Vikt bryggt kaffe",
+  "hint": "Väg kaffet i koppen efter bryggning. Räkna inte med koppen.",
+  "tds": "Uppmätt TDS",
+  "target": "Önskat extraktionsutbyte",
+  "weightError": "Ange en vikt större än noll i gram.",
+  "percentError": "Ange en procent från 0 till 100.",
+  "impossible": "Lösta ämnen skulle överstiga den torra dosen eller dryckens vikt. Kontrollera båda vikterna och procenttalet.",
+  "solids": "Lösta ämnen",
+  "note": "För espresso och filterkaffe. Fullständig nedsänkning kräver en annan beräkning.",
+  "empty": "Ange båda vikterna och procenttalet.",
+  "espresso": "Espressoexempel",
+  "filter": "Filterkaffeexempel",
+  "clear": "Rensa",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

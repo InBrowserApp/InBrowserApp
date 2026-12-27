@@ -1179,6 +1179,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "เครื่องคำนวณอัตราการสกัดกาแฟ",
+    slug: "coffee-extraction-yield-calculator",
+  },
+  {
+    category: "math",
     name: "เครื่องคำนวณอัตราส่วนกาแฟต่อน้ำ",
     slug: "coffee-to-water-ratio-calculator",
   },

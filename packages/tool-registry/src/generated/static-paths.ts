@@ -21622,6 +21622,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "coffee-extraction-yield-calculator",
+    language: "ar",
+  },
+  {
+    slug: "coffee-extraction-yield-calculator",
+    language: "de",
+  },
+  {
+    slug: "coffee-extraction-yield-calculator",
+    language: "en",
+  },
+  {
+    slug: "coffee-extraction-yield-calculator",
+    language: "es",
+  },
+  {
+    slug: "coffee-extraction-yield-calculator",
+    language: "fr",
+  },
+  {
+    slug: "coffee-extraction-yield-calculator",
+    language: "he",
+  },
+  {
+    slug: "coffee-extraction-yield-calculator",
+    language: "hi",
+  },
+  {
+    slug: "coffee-extraction-yield-calculator",
+    language: "id",
+  },
+  {
+    slug: "coffee-extraction-yield-calculator",
+    language: "it",
+  },
+  {
+    slug: "coffee-extraction-yield-calculator",
+    language: "ja",
+  },
+  {
+    slug: "coffee-extraction-yield-calculator",
+    language: "ko",
+  },
+  {
+    slug: "coffee-extraction-yield-calculator",
+    language: "ms",
+  },
+  {
+    slug: "coffee-extraction-yield-calculator",
+    language: "nl",
+  },
+  {
+    slug: "coffee-extraction-yield-calculator",
+    language: "no",
+  },
+  {
+    slug: "coffee-extraction-yield-calculator",
+    language: "pl",
+  },
+  {
+    slug: "coffee-extraction-yield-calculator",
+    language: "pt",
+  },
+  {
+    slug: "coffee-extraction-yield-calculator",
+    language: "ru",
+  },
+  {
+    slug: "coffee-extraction-yield-calculator",
+    language: "sv",
+  },
+  {
+    slug: "coffee-extraction-yield-calculator",
+    language: "th",
+  },
+  {
+    slug: "coffee-extraction-yield-calculator",
+    language: "tr",
+  },
+  {
+    slug: "coffee-extraction-yield-calculator",
+    language: "vi",
+  },
+  {
+    slug: "coffee-extraction-yield-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "coffee-extraction-yield-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "coffee-to-water-ratio-calculator",
     language: "ar",
   },

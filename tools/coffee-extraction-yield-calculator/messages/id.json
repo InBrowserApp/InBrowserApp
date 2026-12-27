@@ -1,0 +1,22 @@
+{
+  "solve": "Hitung",
+  "yield": "Hasil ekstraksi",
+  "targetTds": "TDS target",
+  "dose": "Dosis kopi kering",
+  "mass": "Berat kopi seduh",
+  "hint": "Timbang kopi dalam cangkir setelah diseduh, tanpa berat cangkir.",
+  "tds": "TDS terukur",
+  "target": "Target hasil ekstraksi",
+  "weightError": "Masukkan berat lebih dari nol dalam gram.",
+  "percentError": "Masukkan persentase dari 0 hingga 100.",
+  "impossible": "Padatan terlarut melebihi dosis kering atau berat minuman. Periksa kedua berat dan persentasenya.",
+  "solids": "Padatan terlarut",
+  "note": "Untuk espresso dan kopi filter. Perendaman penuh memerlukan perhitungan berbeda.",
+  "empty": "Masukkan kedua berat dan persentase.",
+  "espresso": "Contoh espresso",
+  "filter": "Contoh kopi filter",
+  "clear": "Hapus",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de rendimiento de extracción de café",
+  "description": "Calcula el rendimiento de extracción de espresso o café de filtro a partir de la dosis seca, el peso de la bebida y el TDS. Obtén los sólidos disueltos en gramos o el TDS necesario para un rendimiento objetivo."
+}

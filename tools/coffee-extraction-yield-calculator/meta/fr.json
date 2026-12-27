@@ -1,0 +1,4 @@
+{
+  "name": "Calcul du taux d’extraction du café",
+  "description": "Calculez le taux d’extraction d’un espresso ou d’un café filtre avec la dose de mouture, le poids en tasse et le TDS. Trouvez la masse de solides dissous ou le TDS cible."
+}

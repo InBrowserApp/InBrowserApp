@@ -1,0 +1,4 @@
+{
+  "name": "Kaffee-Extraktionsausbeute berechnen",
+  "description": "Berechne die Extraktionsausbeute für Espresso und Filterkaffee aus Kaffeemehl, Getränkemenge und TDS. Ermittle die Masse gelöster Stoffe oder den benötigten TDS-Wert."
+}

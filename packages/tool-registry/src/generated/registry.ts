@@ -31681,6 +31681,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["prettier-code-formatter"],
   },
   {
+    slug: "coffee-extraction-yield-calculator",
+    category: "math",
+    icon: "coffee",
+    tags: [
+      "coffee extraction yield",
+      "coffee TDS calculator",
+      "espresso extraction",
+      "refractometer",
+      "total dissolved solids",
+      "coffee strength",
+      "pour over",
+      "filter coffee",
+      "EY",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة استخلاص القهوة",
+        description:
+          "احسب نسبة استخلاص الإسبريسو أو القهوة المقطرة من جرعة البن الجاف ووزن المشروب وTDS. اعرف كتلة المواد الذائبة أو TDS اللازم لاستخلاص مستهدف.",
+      },
+      de: {
+        name: "Kaffee-Extraktionsausbeute berechnen",
+        description:
+          "Berechne die Extraktionsausbeute für Espresso und Filterkaffee aus Kaffeemehl, Getränkemenge und TDS. Ermittle die Masse gelöster Stoffe oder den benötigten TDS-Wert.",
+      },
+      en: {
+        name: "Coffee Extraction Yield Calculator",
+        description:
+          "Calculate extraction yield for espresso or filter coffee from dry dose, beverage weight and TDS. Find dissolved solids in grams or the TDS needed for a target yield.",
+      },
+      es: {
+        name: "Calculadora de rendimiento de extracción de café",
+        description:
+          "Calcula el rendimiento de extracción de espresso o café de filtro a partir de la dosis seca, el peso de la bebida y el TDS. Obtén los sólidos disueltos en gramos o el TDS necesario para un rendimiento objetivo.",
+      },
+      fr: {
+        name: "Calcul du taux d’extraction du café",
+        description:
+          "Calculez le taux d’extraction d’un espresso ou d’un café filtre avec la dose de mouture, le poids en tasse et le TDS. Trouvez la masse de solides dissous ou le TDS cible.",
+      },
+      he: {
+        name: "מחשבון אחוז מיצוי קפה",
+        description:
+          "חישוב אחוז המיצוי של אספרסו או קפה פילטר לפי מנת קפה יבש, משקל המשקה ו-TDS. מצאו את מסת המוצקים המומסים או את ה-TDS הנדרש ליעד מיצוי.",
+      },
+      hi: {
+        name: "कॉफी एक्सट्रैक्शन यील्ड कैलकुलेटर",
+        description:
+          "सूखी कॉफी की मात्रा, पेय के वजन और TDS से एस्प्रेसो या फ़िल्टर कॉफी की एक्सट्रैक्शन यील्ड निकालें। घुलित ठोस या लक्ष्य यील्ड के लिए TDS जानें।",
+      },
+      id: {
+        name: "Kalkulator Hasil Ekstraksi Kopi",
+        description:
+          "Hitung hasil ekstraksi espresso atau kopi filter dari dosis kering, berat minuman, dan TDS; cari padatan terlarut atau TDS target.",
+      },
+      it: {
+        name: "Calcolatore della resa di estrazione del caffè",
+        description:
+          "Calcola la resa di estrazione di espresso o caffè filtro da dose secca, peso della bevanda e TDS. Trova i solidi disciolti in grammi o il TDS necessario per una resa desiderata.",
+      },
+      ja: {
+        name: "コーヒー抽出率計算機",
+        description:
+          "粉量、抽出液の重量、TDSからエスプレッソやドリップの抽出率を計算。溶解成分量や目標抽出率に必要なTDSも求めます。",
+      },
+      ko: {
+        name: "커피 추출 수율 계산기",
+        description:
+          "원두 투입량, 추출액 무게와 TDS로 에스프레소나 필터 커피의 추출 수율과 용해 고형분을 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Hasil Pengekstrakan Kopi",
+        description:
+          "Kira hasil pengekstrakan espreso atau kopi turas daripada dos kering, berat minuman dan TDS; cari pepejal terlarut atau TDS sasaran.",
+      },
+      nl: {
+        name: "Koffie-extractierendement berekenen",
+        description:
+          "Bereken het extractierendement van espresso of filterkoffie uit droge dosis, drankgewicht en TDS. Vind opgeloste stoffen in gram of de TDS voor een gewenst rendement.",
+      },
+      no: {
+        name: "Kalkulator for kaffeekstraksjon",
+        description:
+          "Beregn ekstraksjonsutbytte for espresso eller filterkaffe fra tørr dose, drikkens vekt og TDS. Finn oppløste stoffer i gram eller TDS som trengs for ønsket utbytte.",
+      },
+      pl: {
+        name: "Kalkulator ekstrakcji kawy",
+        description:
+          "Oblicz uzysk ekstrakcji espresso lub kawy przelewowej na podstawie suchej dawki, masy naparu i TDS. Oblicz masę substancji rozpuszczonych lub TDS dla docelowej ekstrakcji.",
+      },
+      pt: {
+        name: "Calculadora de rendimento de extração de café",
+        description:
+          "Calcule o rendimento de extração de espresso ou café filtrado a partir da dose seca, peso da bebida e TDS. Encontre os sólidos dissolvidos em gramas ou o TDS necessário para uma meta.",
+      },
+      ru: {
+        name: "Калькулятор экстракции кофе",
+        description:
+          "Рассчитайте выход экстракции эспрессо или фильтр-кофе по массе сухого кофе, напитка и TDS. Узнайте массу растворённых веществ или TDS для целевой экстракции.",
+      },
+      sv: {
+        name: "Kalkylator för kaffets extraktionsutbyte",
+        description:
+          "Beräkna extraktionsutbyte för espresso eller filterkaffe från torr dos, dryckens vikt och TDS. Se lösta ämnen i gram eller TDS som krävs för ett önskat utbyte.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราการสกัดกาแฟ",
+        description:
+          "คำนวณอัตราการสกัดจากปริมาณกาแฟแห้ง น้ำหนักเครื่องดื่มและ TDS พร้อมหาปริมาณสารละลายหรือ TDS เป้าหมาย",
+      },
+      tr: {
+        name: "Kahve Ekstraksiyon Verimi Hesaplayıcı",
+        description:
+          "Kuru kahve miktarı, içecek ağırlığı ve TDS ile espresso veya filtre kahvenin ekstraksiyon verimini hesaplayın. Çözünmüş maddeyi veya hedef verim için gereken TDS’yi bulun.",
+      },
+      vi: {
+        name: "Công cụ tính tỷ lệ chiết xuất cà phê",
+        description:
+          "Tính tỷ lệ chiết xuất espresso hoặc cà phê lọc từ lượng cà phê khô, khối lượng đồ uống và TDS; tìm TDS cho mục tiêu.",
+      },
+      "zh-CN": {
+        name: "咖啡萃取率计算器",
+        description:
+          "输入干粉重、成品咖啡液重和 TDS 浓度，计算意式浓缩或手冲咖啡的萃取率和溶解物质量，也可根据目标萃取率反推所需的 TDS。",
+      },
+      "zh-TW": {
+        name: "咖啡萃取率計算機",
+        description:
+          "依乾咖啡粉量、咖啡液重量與 TDS 計算義式或濾泡咖啡的萃取率、溶解固形物及目標 TDS。",
+      },
+    },
+    relatedTools: [
+      "coffee-to-water-ratio-calculator",
+      "percentage-calculator",
+      "stopwatch",
+    ],
+  },
+  {
     slug: "coffee-to-water-ratio-calculator",
     category: "math",
     icon: "coffee",
@@ -226879,6 +227017,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["code-presentation"],
     relatedTools: ["prettier-code-formatter"],
+  },
+  "coffee-extraction-yield-calculator": {
+    slug: "coffee-extraction-yield-calculator",
+    category: "math",
+    icon: "coffee",
+    tags: [
+      "coffee extraction yield",
+      "coffee TDS calculator",
+      "espresso extraction",
+      "refractometer",
+      "total dissolved solids",
+      "coffee strength",
+      "pour over",
+      "filter coffee",
+      "EY",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة استخلاص القهوة",
+        description:
+          "احسب نسبة استخلاص الإسبريسو أو القهوة المقطرة من جرعة البن الجاف ووزن المشروب وTDS. اعرف كتلة المواد الذائبة أو TDS اللازم لاستخلاص مستهدف.",
+      },
+      de: {
+        name: "Kaffee-Extraktionsausbeute berechnen",
+        description:
+          "Berechne die Extraktionsausbeute für Espresso und Filterkaffee aus Kaffeemehl, Getränkemenge und TDS. Ermittle die Masse gelöster Stoffe oder den benötigten TDS-Wert.",
+      },
+      en: {
+        name: "Coffee Extraction Yield Calculator",
+        description:
+          "Calculate extraction yield for espresso or filter coffee from dry dose, beverage weight and TDS. Find dissolved solids in grams or the TDS needed for a target yield.",
+      },
+      es: {
+        name: "Calculadora de rendimiento de extracción de café",
+        description:
+          "Calcula el rendimiento de extracción de espresso o café de filtro a partir de la dosis seca, el peso de la bebida y el TDS. Obtén los sólidos disueltos en gramos o el TDS necesario para un rendimiento objetivo.",
+      },
+      fr: {
+        name: "Calcul du taux d’extraction du café",
+        description:
+          "Calculez le taux d’extraction d’un espresso ou d’un café filtre avec la dose de mouture, le poids en tasse et le TDS. Trouvez la masse de solides dissous ou le TDS cible.",
+      },
+      he: {
+        name: "מחשבון אחוז מיצוי קפה",
+        description:
+          "חישוב אחוז המיצוי של אספרסו או קפה פילטר לפי מנת קפה יבש, משקל המשקה ו-TDS. מצאו את מסת המוצקים המומסים או את ה-TDS הנדרש ליעד מיצוי.",
+      },
+      hi: {
+        name: "कॉफी एक्सट्रैक्शन यील्ड कैलकुलेटर",
+        description:
+          "सूखी कॉफी की मात्रा, पेय के वजन और TDS से एस्प्रेसो या फ़िल्टर कॉफी की एक्सट्रैक्शन यील्ड निकालें। घुलित ठोस या लक्ष्य यील्ड के लिए TDS जानें।",
+      },
+      id: {
+        name: "Kalkulator Hasil Ekstraksi Kopi",
+        description:
+          "Hitung hasil ekstraksi espresso atau kopi filter dari dosis kering, berat minuman, dan TDS; cari padatan terlarut atau TDS target.",
+      },
+      it: {
+        name: "Calcolatore della resa di estrazione del caffè",
+        description:
+          "Calcola la resa di estrazione di espresso o caffè filtro da dose secca, peso della bevanda e TDS. Trova i solidi disciolti in grammi o il TDS necessario per una resa desiderata.",
+      },
+      ja: {
+        name: "コーヒー抽出率計算機",
+        description:
+          "粉量、抽出液の重量、TDSからエスプレッソやドリップの抽出率を計算。溶解成分量や目標抽出率に必要なTDSも求めます。",
+      },
+      ko: {
+        name: "커피 추출 수율 계산기",
+        description:
+          "원두 투입량, 추출액 무게와 TDS로 에스프레소나 필터 커피의 추출 수율과 용해 고형분을 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Hasil Pengekstrakan Kopi",
+        description:
+          "Kira hasil pengekstrakan espreso atau kopi turas daripada dos kering, berat minuman dan TDS; cari pepejal terlarut atau TDS sasaran.",
+      },
+      nl: {
+        name: "Koffie-extractierendement berekenen",
+        description:
+          "Bereken het extractierendement van espresso of filterkoffie uit droge dosis, drankgewicht en TDS. Vind opgeloste stoffen in gram of de TDS voor een gewenst rendement.",
+      },
+      no: {
+        name: "Kalkulator for kaffeekstraksjon",
+        description:
+          "Beregn ekstraksjonsutbytte for espresso eller filterkaffe fra tørr dose, drikkens vekt og TDS. Finn oppløste stoffer i gram eller TDS som trengs for ønsket utbytte.",
+      },
+      pl: {
+        name: "Kalkulator ekstrakcji kawy",
+        description:
+          "Oblicz uzysk ekstrakcji espresso lub kawy przelewowej na podstawie suchej dawki, masy naparu i TDS. Oblicz masę substancji rozpuszczonych lub TDS dla docelowej ekstrakcji.",
+      },
+      pt: {
+        name: "Calculadora de rendimento de extração de café",
+        description:
+          "Calcule o rendimento de extração de espresso ou café filtrado a partir da dose seca, peso da bebida e TDS. Encontre os sólidos dissolvidos em gramas ou o TDS necessário para uma meta.",
+      },
+      ru: {
+        name: "Калькулятор экстракции кофе",
+        description:
+          "Рассчитайте выход экстракции эспрессо или фильтр-кофе по массе сухого кофе, напитка и TDS. Узнайте массу растворённых веществ или TDS для целевой экстракции.",
+      },
+      sv: {
+        name: "Kalkylator för kaffets extraktionsutbyte",
+        description:
+          "Beräkna extraktionsutbyte för espresso eller filterkaffe från torr dos, dryckens vikt och TDS. Se lösta ämnen i gram eller TDS som krävs för ett önskat utbyte.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราการสกัดกาแฟ",
+        description:
+          "คำนวณอัตราการสกัดจากปริมาณกาแฟแห้ง น้ำหนักเครื่องดื่มและ TDS พร้อมหาปริมาณสารละลายหรือ TDS เป้าหมาย",
+      },
+      tr: {
+        name: "Kahve Ekstraksiyon Verimi Hesaplayıcı",
+        description:
+          "Kuru kahve miktarı, içecek ağırlığı ve TDS ile espresso veya filtre kahvenin ekstraksiyon verimini hesaplayın. Çözünmüş maddeyi veya hedef verim için gereken TDS’yi bulun.",
+      },
+      vi: {
+        name: "Công cụ tính tỷ lệ chiết xuất cà phê",
+        description:
+          "Tính tỷ lệ chiết xuất espresso hoặc cà phê lọc từ lượng cà phê khô, khối lượng đồ uống và TDS; tìm TDS cho mục tiêu.",
+      },
+      "zh-CN": {
+        name: "咖啡萃取率计算器",
+        description:
+          "输入干粉重、成品咖啡液重和 TDS 浓度，计算意式浓缩或手冲咖啡的萃取率和溶解物质量，也可根据目标萃取率反推所需的 TDS。",
+      },
+      "zh-TW": {
+        name: "咖啡萃取率計算機",
+        description:
+          "依乾咖啡粉量、咖啡液重量與 TDS 計算義式或濾泡咖啡的萃取率、溶解固形物及目標 TDS。",
+      },
+    },
+    relatedTools: [
+      "coffee-to-water-ratio-calculator",
+      "percentage-calculator",
+      "stopwatch",
+    ],
   },
   "coffee-to-water-ratio-calculator": {
     slug: "coffee-to-water-ratio-calculator",

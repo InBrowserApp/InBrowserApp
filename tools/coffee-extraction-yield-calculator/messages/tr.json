@@ -1,0 +1,22 @@
+{
+  "solve": "Hesapla",
+  "yield": "Ekstraksiyon verimi",
+  "targetTds": "Hedef TDS",
+  "dose": "Kuru kahve miktarı",
+  "mass": "Demlenmiş kahve ağırlığı",
+  "hint": "Demlemeden sonra fincandaki kahveyi tartın. Fincanın ağırlığını dahil etmeyin.",
+  "tds": "Ölçülen TDS",
+  "target": "Hedef ekstraksiyon verimi",
+  "weightError": "Gram cinsinden sıfırdan büyük ağırlık girin.",
+  "percentError": "0 ile 100 arasında yüzde girin.",
+  "impossible": "Çözünmüş madde kuru kahvenin veya içeceğin ağırlığını aşar. İki ağırlığı ve yüzdeyi kontrol edin.",
+  "solids": "Çözünmüş maddeler",
+  "note": "Espresso ve filtre kahve içindir. Tam daldırma farklı hesaplama gerektirir.",
+  "empty": "İki ağırlığı ve yüzdeyi girin.",
+  "espresso": "Espresso örneği",
+  "filter": "Filtre kahve örneği",
+  "clear": "Temizle",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}

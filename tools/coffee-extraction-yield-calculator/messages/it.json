@@ -1,0 +1,22 @@
+{
+  "solve": "Calcola",
+  "yield": "Resa di estrazione",
+  "targetTds": "TDS obiettivo",
+  "dose": "Dose di caffè secco",
+  "mass": "Peso del caffè preparato",
+  "hint": "Pesa il caffè nella tazza dopo la preparazione. Escludi la tazza.",
+  "tds": "TDS misurato",
+  "target": "Resa di estrazione desiderata",
+  "weightError": "Inserisci un peso maggiore di zero in grammi.",
+  "percentError": "Inserisci una percentuale da 0 a 100.",
+  "impossible": "I solidi disciolti supererebbero la dose secca o il peso della bevanda. Controlla pesi e percentuale.",
+  "solids": "Solidi disciolti",
+  "note": "Per espresso e caffè filtro. L’immersione completa richiede un calcolo diverso.",
+  "empty": "Inserisci entrambi i pesi e la percentuale.",
+  "espresso": "Esempio espresso",
+  "filter": "Esempio caffè filtro",
+  "clear": "Cancella",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}
