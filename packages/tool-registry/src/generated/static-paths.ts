@@ -100834,6 +100834,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "reynolds-number-calculator",
+    language: "ar",
+  },
+  {
+    slug: "reynolds-number-calculator",
+    language: "de",
+  },
+  {
+    slug: "reynolds-number-calculator",
+    language: "en",
+  },
+  {
+    slug: "reynolds-number-calculator",
+    language: "es",
+  },
+  {
+    slug: "reynolds-number-calculator",
+    language: "fr",
+  },
+  {
+    slug: "reynolds-number-calculator",
+    language: "he",
+  },
+  {
+    slug: "reynolds-number-calculator",
+    language: "hi",
+  },
+  {
+    slug: "reynolds-number-calculator",
+    language: "id",
+  },
+  {
+    slug: "reynolds-number-calculator",
+    language: "it",
+  },
+  {
+    slug: "reynolds-number-calculator",
+    language: "ja",
+  },
+  {
+    slug: "reynolds-number-calculator",
+    language: "ko",
+  },
+  {
+    slug: "reynolds-number-calculator",
+    language: "ms",
+  },
+  {
+    slug: "reynolds-number-calculator",
+    language: "nl",
+  },
+  {
+    slug: "reynolds-number-calculator",
+    language: "no",
+  },
+  {
+    slug: "reynolds-number-calculator",
+    language: "pl",
+  },
+  {
+    slug: "reynolds-number-calculator",
+    language: "pt",
+  },
+  {
+    slug: "reynolds-number-calculator",
+    language: "ru",
+  },
+  {
+    slug: "reynolds-number-calculator",
+    language: "sv",
+  },
+  {
+    slug: "reynolds-number-calculator",
+    language: "th",
+  },
+  {
+    slug: "reynolds-number-calculator",
+    language: "tr",
+  },
+  {
+    slug: "reynolds-number-calculator",
+    language: "vi",
+  },
+  {
+    slug: "reynolds-number-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "reynolds-number-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "rhythm-dictation",
     language: "ar",
   },

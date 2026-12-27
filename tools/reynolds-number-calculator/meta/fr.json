@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur du nombre de Reynolds",
+  "description": "Calculez le nombre de Reynolds à partir de la vitesse, de la longueur et de la viscosité pour l’eau, l’air ou un fluide personnalisé. Déterminez si l’écoulement en conduite circulaire est laminaire, transitoire ou turbulent."
+}

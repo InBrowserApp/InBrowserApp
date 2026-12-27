@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator liczby Reynoldsa",
+  "description": "Oblicz liczbę Reynoldsa z prędkości, długości i lepkości wody, powietrza lub własnego płynu. Sprawdź, czy przepływ w okrągłej rurze jest laminarny, przejściowy czy turbulentny."
+}
