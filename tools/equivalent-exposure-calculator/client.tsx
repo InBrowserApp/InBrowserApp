@@ -8,12 +8,13 @@ import {
   fields,
   options,
   calculate,
-  setting,
+  settingFormatter,
   type Field,
 } from "./core/exposure"
 import type english from "./messages/en.json"
 export type Messages = typeof english
 
+const detailKeys = ["exact", "difference", "ev"] as const
 const panel = "grid min-w-0 gap-4 rounded-xl border p-4 sm:p-5"
 const selectClass =
   "h-11 w-full min-w-0 rounded-lg border border-input bg-background px-1 text-base dark:scheme-dark sm:px-2"
@@ -32,27 +33,29 @@ export default function EquivalentExposureCalculator({
   const [next, setNext] = useState(example)
   const [solve, setSolve] = useState<Field>("shutter")
   const { nearest, value, stops, ev, outside } = calculate(base, next, solve)
-  const matched = setting(solve, nearest, lang)
-  const details = {
-    exact: setting(solve, value, lang),
-    difference: stops.toLocaleString(lang, {
-      signDisplay: "exceptZero",
-      ...(Math.abs(stops) < 0.01
+  const setting = settingFormatter(lang)
+  const matched = setting(solve, nearest)
+  function displayStops(n: number, signDisplay: "auto" | "exceptZero") {
+    return (Math.abs(n) < 1e-10 ? 0 : n).toLocaleString(lang, {
+      signDisplay,
+      ...(Math.abs(n) < 0.01
         ? { maximumSignificantDigits: 2 }
         : { maximumFractionDigits: 2 }),
-    }),
-    ev: ev.toLocaleString(lang, { maximumFractionDigits: 2 }),
+    })
+  }
+  const details = {
+    exact: stops === 0 ? matched : setting(solve, value),
+    difference: displayStops(stops, "exceptZero"),
+    ev: displayStops(ev, "auto"),
   }
   const iso = (s: string) =>
     lang === "ar" || lang === "he" ? "\u2066" + s + "\u2069" : s
   const row = (s: typeof base) =>
-    iso(fields.map((k) => setting(k, s[k], lang)).join(" · "))
+    iso(fields.map((k) => setting(k, s[k])).join(" · "))
   const copy = [
     m.reference + " · " + row(base),
     m.target + " · " + row({ ...next, [solve]: nearest }),
-    m.exact + " · " + iso(details.exact),
-    m.difference + " · " + iso(details.difference),
-    m.ev + " · " + iso(details.ev),
+    ...detailKeys.map((k) => m[k] + " · " + iso(details[k])),
     ...(outside ? [m.range] : []),
   ].join("\n")
   function control(k: Field, source: boolean) {
@@ -68,7 +71,7 @@ export default function EquivalentExposureCalculator({
       >
         {options[k].map((n) => (
           <option key={n} value={n}>
-            {setting(k, n, lang)}
+            {setting(k, n)}
           </option>
         ))}
       </select>
@@ -140,7 +143,7 @@ export default function EquivalentExposureCalculator({
             {matched}
           </bdi>
           <dl>
-            {(["exact", "difference", "ev"] as const).map((k) => (
+            {detailKeys.map((k) => (
               <div
                 key={k}
                 className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 border-t py-2.5 text-sm"

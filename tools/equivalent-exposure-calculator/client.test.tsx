@@ -12,7 +12,7 @@ import {
   reference,
   example,
   calculate,
-  setting,
+  settingFormatter,
   fields,
   options,
 } from "./core/exposure"
@@ -72,10 +72,10 @@ test("handles limits and nominal settings without spurious warnings", () => {
   ).toMatchObject({ outside: true, nearest: 102400 })
 })
 test("formats camera settings using local decimal separators", () => {
-  expect(setting("shutter", 1 / 125, "en")).toBe("1/125 s")
-  expect(setting("aperture", 2.8, "fr")).toBe("f/2,8")
-  expect(setting("shutter", 0.6, "de")).toBe("0,6 s")
-  expect(setting("iso", 12800, "en")).toBe("ISO 12800")
+  expect(settingFormatter("en")("shutter", 1 / 125)).toBe("1/125 s")
+  expect(settingFormatter("fr")("aperture", 2.8)).toBe("f/2,8")
+  expect(settingFormatter("de")("shutter", 0.6)).toBe("0,6 s")
+  expect(settingFormatter("en")("iso", 12800)).toBe("ISO 12800")
 })
 function choose(label: string, value: string | number) {
   fireEvent.change(screen.getByLabelText(label), {
@@ -113,4 +113,23 @@ test("isolates RTL exposure pairs", async () => {
   expect(writeText.mock.calls[0]![0]).toContain(
     "\u2066f/8 · 1/125 s · ISO 100\u2069"
   )
+})
+
+test("shows and copies a small nonzero EV and keeps equivalent shutter labels consistent", async () => {
+  const writeText = vi.fn()
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<Client lang="en" messages={m} />)
+  const status = within(screen.getByRole("status"))
+  choose(m.reference + " · " + m.aperture, 1.8)
+  choose(m.reference + " · " + m.shutter, 1.3)
+  choose(m.reference + " · " + m.iso, 250)
+  status.getByText("-0.0044")
+  fireEvent.click(screen.getByText(m.copy))
+  await screen.findByText(m.copied)
+  expect(writeText.mock.calls[0]![0]).toContain("-0.0044")
+  choose(m.reference + " · " + m.shutter, 0.25)
+  choose(m.reference + " · " + m.iso, 125)
+  choose(m.target + " · " + m.aperture, 1.8)
+  choose(m.target + " · " + m.iso, 125)
+  expect(status.getAllByText("1/4 s")).toHaveLength(2)
 })

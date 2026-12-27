@@ -42,12 +42,16 @@ export const options: Record<Field, number[]> = {
     25600, 32000, 40000, 51200, 64000, 80000, 102400,
   ],
 }
-export function setting(key: Field, n: number, lang: string) {
-  const fmt = (v: number) =>
-    v.toLocaleString(lang, { useGrouping: false, maximumSignificantDigits: 6 })
-  if (key === "aperture") return "f/" + fmt(n)
-  if (key === "iso") return "ISO " + fmt(n)
-  return (n <= 0.25 ? "1/" + fmt(1 / n) : fmt(n)) + " s"
+export function settingFormatter(lang: string) {
+  const fmt = new Intl.NumberFormat(lang, {
+    useGrouping: false,
+    maximumSignificantDigits: 6,
+  }).format
+  return (key: Field, n: number) => {
+    if (key === "aperture") return "f/" + fmt(n)
+    if (key === "iso") return "ISO " + fmt(n)
+    return (n <= 0.25 ? "1/" + fmt(1 / n) : fmt(n)) + " s"
+  }
 }
 export function calculate(base: Settings, next: Settings, solve: Field) {
   const light = (base.shutter * base.iso) / base.aperture ** 2
