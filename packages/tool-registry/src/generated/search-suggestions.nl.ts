@@ -1754,6 +1754,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Schuld-eigenvermogenratio berekenen",
+    slug: "debt-to-equity-ratio-calculator",
+  },
+  {
+    category: "finance",
     name: "Schuldenlast ten opzichte van inkomen berekenen",
     slug: "debt-to-income-ratio-calculator",
   },

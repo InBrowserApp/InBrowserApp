@@ -47259,6 +47259,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "debt-to-equity-ratio-calculator",
+    category: "finance",
+    icon: "scale",
+    tags: [
+      "debt to equity ratio",
+      "D/E",
+      "debt equity calculator",
+      "financial leverage",
+      "gearing ratio",
+      "total liabilities",
+      "shareholders' equity",
+      "balance sheet",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نسبة الدين إلى حقوق المساهمين",
+        description:
+          "احسب نسبة الدين إلى حقوق المساهمين كمضاعف ونسبة مئوية باستخدام الدين الإجمالي أو الديون قصيرة وطويلة الأجل أو إجمالي الالتزامات من الميزانية.",
+      },
+      de: {
+        name: "Verschuldungsgrad berechnen",
+        description:
+          "Berechne das Verhältnis von Schulden zu Eigenkapital als Faktor und Prozentsatz. Verwende verzinsliche Schulden insgesamt, kurz- und langfristige Schulden oder alle Verbindlichkeiten.",
+      },
+      en: {
+        name: "Debt-to-Equity Ratio Calculator",
+        description:
+          "Calculate the debt-to-equity ratio (D/E) as a multiple and a percentage. Use total debt, short- and long-term debt, or all liabilities from a balance sheet.",
+      },
+      es: {
+        name: "Calculadora de deuda sobre patrimonio",
+        description:
+          "Calcula la relación deuda-patrimonio (D/E) como múltiplo y porcentaje. Usa deuda total, deuda a corto y largo plazo o el pasivo total del balance.",
+      },
+      fr: {
+        name: "Calculateur du ratio dette sur capitaux propres",
+        description:
+          "Calculez le ratio dette sur capitaux propres (D/E) en multiple et en pourcentage. Utilisez la dette totale, les dettes à court et long terme ou tous les passifs du bilan.",
+      },
+      he: {
+        name: "מחשבון יחס חוב להון",
+        description:
+          "חישוב יחס חוב להון כמכפיל וכאחוז לפי סך החוב, חוב קצר וארוך טווח או כלל ההתחייבויות במאזן.",
+      },
+      hi: {
+        name: "ऋण-इक्विटी अनुपात कैलकुलेटर",
+        description:
+          "बैलेंस शीट के कुल ऋण, छोटी और लंबी अवधि के ऋण या कुल देनदारियों से ऋण-इक्विटी अनुपात गुणक और प्रतिशत में निकालें।",
+      },
+      id: {
+        name: "Kalkulator Rasio Utang terhadap Ekuitas",
+        description:
+          "Hitung rasio utang terhadap ekuitas sebagai kelipatan dan persentase memakai total utang, utang jangka pendek dan panjang, atau seluruh liabilitas di neraca.",
+      },
+      it: {
+        name: "Calcolatore del rapporto debito-patrimonio netto",
+        description:
+          "Calcola il rapporto debito-patrimonio netto (D/E) come multiplo e percentuale. Usa il debito totale, quello a breve e lungo termine o tutte le passività di bilancio.",
+      },
+      ja: {
+        name: "負債資本倍率計算機",
+        description:
+          "負債資本倍率（D/Eレシオ）を倍数と百分率で計算します。有利子負債合計、短期・長期負債、または貸借対照表の負債合計を使えます。",
+      },
+      ko: {
+        name: "부채비율 계산기",
+        description:
+          "부채비율(D/E)을 배수와 백분율로 계산하세요. 이자부채 총액, 단기·장기 부채 또는 재무상태표의 전체 부채를 사용할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Nisbah Hutang kepada Ekuiti",
+        description:
+          "Kira nisbah hutang kepada ekuiti sebagai gandaan dan peratusan menggunakan jumlah hutang, hutang jangka pendek dan panjang, atau semua liabiliti dalam kunci kira-kira.",
+      },
+      nl: {
+        name: "Schuld-eigenvermogenratio berekenen",
+        description:
+          "Bereken de schuld-eigenvermogenratio als factor en percentage. Gebruik totale rentedragende schuld, kort- en langlopende schuld of alle verplichtingen uit de balans.",
+      },
+      no: {
+        name: "Gjeldsgrad-kalkulator",
+        description:
+          "Beregn forholdet mellom gjeld og egenkapital som faktor og prosent. Bruk samlet rentebærende gjeld, kort- og langsiktig gjeld eller alle forpliktelser fra balansen.",
+      },
+      pl: {
+        name: "Kalkulator długu do kapitału własnego",
+        description:
+          "Oblicz relację długu do kapitału własnego jako mnożnik i procent. Użyj długu oprocentowanego, długu krótko- i długoterminowego lub wszystkich zobowiązań z bilansu.",
+      },
+      pt: {
+        name: "Calculadora de dívida sobre patrimônio líquido",
+        description:
+          "Calcule a relação dívida-patrimônio líquido (D/E) como múltiplo e porcentagem. Use dívida total, dívida de curto e longo prazo ou todo o passivo do balanço.",
+      },
+      ru: {
+        name: "Калькулятор долга к капиталу",
+        description:
+          "Рассчитайте отношение долга к собственному капиталу как множитель и процент. Используйте процентный долг, кратко- и долгосрочный долг или все обязательства баланса.",
+      },
+      sv: {
+        name: "Skuldsättningsgrad-kalkylator",
+        description:
+          "Beräkna förhållandet mellan skuld och eget kapital som multipel och procent. Använd räntebärande skuld, kort- och långfristig skuld eller alla skulder från balansräkningen.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราส่วนหนี้สินต่อส่วนของผู้ถือหุ้น",
+        description:
+          "คำนวณอัตราส่วนหนี้สินต่อส่วนของผู้ถือหุ้น (D/E) เป็นเท่าและเปอร์เซ็นต์ โดยใช้หนี้ที่มีดอกเบี้ยรวมหรือแยกระยะสั้นและระยะยาว หรือใช้หนี้สินทั้งหมดจากงบการเงิน",
+      },
+      tr: {
+        name: "Borç/Öz Kaynak Oranı Hesaplayıcı",
+        description:
+          "Borç/öz kaynak oranını (D/E) kat ve yüzde olarak hesaplayın. Toplam borcu, kısa ve uzun vadeli borçları veya bilançodaki tüm yükümlülükleri kullanın.",
+      },
+      vi: {
+        name: "Máy tính tỷ lệ nợ trên vốn chủ sở hữu",
+        description:
+          "Tính tỷ lệ nợ trên vốn chủ sở hữu (D/E) theo lần và phần trăm. Dùng tổng nợ chịu lãi, nợ ngắn và dài hạn hoặc toàn bộ nợ phải trả trên bảng cân đối kế toán.",
+      },
+      "zh-CN": {
+        name: "债务权益比率计算器",
+        description:
+          "计算债务权益比率（D/E），以倍数和百分比显示。可使用有息债务总额、短期及长期债务，或资产负债表上的全部负债。",
+      },
+      "zh-TW": {
+        name: "負債權益比率計算機",
+        description:
+          "計算負債權益比率（D/E），以倍數和百分比呈現。可使用有息負債總額、短期及長期負債，或資產負債表上的全部負債。",
+      },
+    },
+    relatedTools: [
+      "current-ratio-calculator",
+      "roe-roa-calculator",
+      "dscr-calculator",
+      "wacc-calculator",
+    ],
+  },
+  {
     slug: "debt-to-income-ratio-calculator",
     category: "finance",
     icon: "badge-percent",
@@ -252026,6 +252164,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "loan-payoff-calculator",
       "monthly-budget-calculator",
       "debt-to-income-ratio-calculator",
+    ],
+  },
+  "debt-to-equity-ratio-calculator": {
+    slug: "debt-to-equity-ratio-calculator",
+    category: "finance",
+    icon: "scale",
+    tags: [
+      "debt to equity ratio",
+      "D/E",
+      "debt equity calculator",
+      "financial leverage",
+      "gearing ratio",
+      "total liabilities",
+      "shareholders' equity",
+      "balance sheet",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نسبة الدين إلى حقوق المساهمين",
+        description:
+          "احسب نسبة الدين إلى حقوق المساهمين كمضاعف ونسبة مئوية باستخدام الدين الإجمالي أو الديون قصيرة وطويلة الأجل أو إجمالي الالتزامات من الميزانية.",
+      },
+      de: {
+        name: "Verschuldungsgrad berechnen",
+        description:
+          "Berechne das Verhältnis von Schulden zu Eigenkapital als Faktor und Prozentsatz. Verwende verzinsliche Schulden insgesamt, kurz- und langfristige Schulden oder alle Verbindlichkeiten.",
+      },
+      en: {
+        name: "Debt-to-Equity Ratio Calculator",
+        description:
+          "Calculate the debt-to-equity ratio (D/E) as a multiple and a percentage. Use total debt, short- and long-term debt, or all liabilities from a balance sheet.",
+      },
+      es: {
+        name: "Calculadora de deuda sobre patrimonio",
+        description:
+          "Calcula la relación deuda-patrimonio (D/E) como múltiplo y porcentaje. Usa deuda total, deuda a corto y largo plazo o el pasivo total del balance.",
+      },
+      fr: {
+        name: "Calculateur du ratio dette sur capitaux propres",
+        description:
+          "Calculez le ratio dette sur capitaux propres (D/E) en multiple et en pourcentage. Utilisez la dette totale, les dettes à court et long terme ou tous les passifs du bilan.",
+      },
+      he: {
+        name: "מחשבון יחס חוב להון",
+        description:
+          "חישוב יחס חוב להון כמכפיל וכאחוז לפי סך החוב, חוב קצר וארוך טווח או כלל ההתחייבויות במאזן.",
+      },
+      hi: {
+        name: "ऋण-इक्विटी अनुपात कैलकुलेटर",
+        description:
+          "बैलेंस शीट के कुल ऋण, छोटी और लंबी अवधि के ऋण या कुल देनदारियों से ऋण-इक्विटी अनुपात गुणक और प्रतिशत में निकालें।",
+      },
+      id: {
+        name: "Kalkulator Rasio Utang terhadap Ekuitas",
+        description:
+          "Hitung rasio utang terhadap ekuitas sebagai kelipatan dan persentase memakai total utang, utang jangka pendek dan panjang, atau seluruh liabilitas di neraca.",
+      },
+      it: {
+        name: "Calcolatore del rapporto debito-patrimonio netto",
+        description:
+          "Calcola il rapporto debito-patrimonio netto (D/E) come multiplo e percentuale. Usa il debito totale, quello a breve e lungo termine o tutte le passività di bilancio.",
+      },
+      ja: {
+        name: "負債資本倍率計算機",
+        description:
+          "負債資本倍率（D/Eレシオ）を倍数と百分率で計算します。有利子負債合計、短期・長期負債、または貸借対照表の負債合計を使えます。",
+      },
+      ko: {
+        name: "부채비율 계산기",
+        description:
+          "부채비율(D/E)을 배수와 백분율로 계산하세요. 이자부채 총액, 단기·장기 부채 또는 재무상태표의 전체 부채를 사용할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Nisbah Hutang kepada Ekuiti",
+        description:
+          "Kira nisbah hutang kepada ekuiti sebagai gandaan dan peratusan menggunakan jumlah hutang, hutang jangka pendek dan panjang, atau semua liabiliti dalam kunci kira-kira.",
+      },
+      nl: {
+        name: "Schuld-eigenvermogenratio berekenen",
+        description:
+          "Bereken de schuld-eigenvermogenratio als factor en percentage. Gebruik totale rentedragende schuld, kort- en langlopende schuld of alle verplichtingen uit de balans.",
+      },
+      no: {
+        name: "Gjeldsgrad-kalkulator",
+        description:
+          "Beregn forholdet mellom gjeld og egenkapital som faktor og prosent. Bruk samlet rentebærende gjeld, kort- og langsiktig gjeld eller alle forpliktelser fra balansen.",
+      },
+      pl: {
+        name: "Kalkulator długu do kapitału własnego",
+        description:
+          "Oblicz relację długu do kapitału własnego jako mnożnik i procent. Użyj długu oprocentowanego, długu krótko- i długoterminowego lub wszystkich zobowiązań z bilansu.",
+      },
+      pt: {
+        name: "Calculadora de dívida sobre patrimônio líquido",
+        description:
+          "Calcule a relação dívida-patrimônio líquido (D/E) como múltiplo e porcentagem. Use dívida total, dívida de curto e longo prazo ou todo o passivo do balanço.",
+      },
+      ru: {
+        name: "Калькулятор долга к капиталу",
+        description:
+          "Рассчитайте отношение долга к собственному капиталу как множитель и процент. Используйте процентный долг, кратко- и долгосрочный долг или все обязательства баланса.",
+      },
+      sv: {
+        name: "Skuldsättningsgrad-kalkylator",
+        description:
+          "Beräkna förhållandet mellan skuld och eget kapital som multipel och procent. Använd räntebärande skuld, kort- och långfristig skuld eller alla skulder från balansräkningen.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราส่วนหนี้สินต่อส่วนของผู้ถือหุ้น",
+        description:
+          "คำนวณอัตราส่วนหนี้สินต่อส่วนของผู้ถือหุ้น (D/E) เป็นเท่าและเปอร์เซ็นต์ โดยใช้หนี้ที่มีดอกเบี้ยรวมหรือแยกระยะสั้นและระยะยาว หรือใช้หนี้สินทั้งหมดจากงบการเงิน",
+      },
+      tr: {
+        name: "Borç/Öz Kaynak Oranı Hesaplayıcı",
+        description:
+          "Borç/öz kaynak oranını (D/E) kat ve yüzde olarak hesaplayın. Toplam borcu, kısa ve uzun vadeli borçları veya bilançodaki tüm yükümlülükleri kullanın.",
+      },
+      vi: {
+        name: "Máy tính tỷ lệ nợ trên vốn chủ sở hữu",
+        description:
+          "Tính tỷ lệ nợ trên vốn chủ sở hữu (D/E) theo lần và phần trăm. Dùng tổng nợ chịu lãi, nợ ngắn và dài hạn hoặc toàn bộ nợ phải trả trên bảng cân đối kế toán.",
+      },
+      "zh-CN": {
+        name: "债务权益比率计算器",
+        description:
+          "计算债务权益比率（D/E），以倍数和百分比显示。可使用有息债务总额、短期及长期债务，或资产负债表上的全部负债。",
+      },
+      "zh-TW": {
+        name: "負債權益比率計算機",
+        description:
+          "計算負債權益比率（D/E），以倍數和百分比呈現。可使用有息負債總額、短期及長期負債，或資產負債表上的全部負債。",
+      },
+    },
+    relatedTools: [
+      "current-ratio-calculator",
+      "roe-roa-calculator",
+      "dscr-calculator",
+      "wacc-calculator",
     ],
   },
   "debt-to-income-ratio-calculator": {

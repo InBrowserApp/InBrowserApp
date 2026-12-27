@@ -1754,6 +1754,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calculadora de deuda sobre patrimonio",
+    slug: "debt-to-equity-ratio-calculator",
+  },
+  {
+    category: "finance",
     name: "Calculadora de relación deuda-ingresos",
     slug: "debt-to-income-ratio-calculator",
   },

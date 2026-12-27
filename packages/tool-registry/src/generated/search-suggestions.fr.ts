@@ -1754,6 +1754,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calculateur du ratio dette sur capitaux propres",
+    slug: "debt-to-equity-ratio-calculator",
+  },
+  {
+    category: "finance",
     name: "Calculateur de taux d’endettement",
     slug: "debt-to-income-ratio-calculator",
   },

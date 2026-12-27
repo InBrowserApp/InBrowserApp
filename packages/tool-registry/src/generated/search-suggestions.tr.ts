@@ -1754,6 +1754,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Borç/Öz Kaynak Oranı Hesaplayıcı",
+    slug: "debt-to-equity-ratio-calculator",
+  },
+  {
+    category: "finance",
     name: "Borç Ödemesi Gelir Oranı Hesaplayıcı",
     slug: "debt-to-income-ratio-calculator",
   },

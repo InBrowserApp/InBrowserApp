@@ -1754,6 +1754,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator Rasio Utang terhadap Ekuitas",
+    slug: "debt-to-equity-ratio-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator Rasio Cicilan terhadap Pendapatan",
     slug: "debt-to-income-ratio-calculator",
   },

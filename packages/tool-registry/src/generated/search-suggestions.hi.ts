@@ -1754,6 +1754,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "ऋण-इक्विटी अनुपात कैलकुलेटर",
+    slug: "debt-to-equity-ratio-calculator",
+  },
+  {
+    category: "finance",
     name: "ऋण भुगतान और आय अनुपात कैलकुलेटर",
     slug: "debt-to-income-ratio-calculator",
   },

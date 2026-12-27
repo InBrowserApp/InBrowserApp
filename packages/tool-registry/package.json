@@ -357,6 +357,7 @@
     "@tool/dds-ktx2-viewer": "workspace:*",
     "@tool/dead-pixel-test": "workspace:*",
     "@tool/debt-payoff-calculator": "workspace:*",
+    "@tool/debt-to-equity-ratio-calculator": "workspace:*",
     "@tool/debt-to-income-ratio-calculator": "workspace:*",
     "@tool/decibel-calculator": "workspace:*",
     "@tool/deck-board-calculator": "workspace:*",

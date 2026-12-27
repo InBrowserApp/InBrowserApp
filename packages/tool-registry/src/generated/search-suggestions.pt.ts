@@ -1754,6 +1754,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calculadora de dívida sobre patrimônio líquido",
+    slug: "debt-to-equity-ratio-calculator",
+  },
+  {
+    category: "finance",
     name: "Calculadora de comprometimento da renda com dívidas",
     slug: "debt-to-income-ratio-calculator",
   },

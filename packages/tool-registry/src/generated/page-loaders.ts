@@ -470,6 +470,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "dds-ktx2-viewer": () => import("@tool/dds-ktx2-viewer/page"),
   "dead-pixel-test": () => import("@tool/dead-pixel-test/page"),
   "debt-payoff-calculator": () => import("@tool/debt-payoff-calculator/page"),
+  "debt-to-equity-ratio-calculator": () =>
+    import("@tool/debt-to-equity-ratio-calculator/page"),
   "debt-to-income-ratio-calculator": () =>
     import("@tool/debt-to-income-ratio-calculator/page"),
   "decibel-calculator": () => import("@tool/decibel-calculator/page"),
