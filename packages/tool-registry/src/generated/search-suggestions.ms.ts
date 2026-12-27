@@ -6934,6 +6934,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Pengulang Teks",
+    slug: "text-repeater",
+  },
+  {
+    category: "text",
     name: "Pemecah Teks",
     slug: "text-splitter",
   },

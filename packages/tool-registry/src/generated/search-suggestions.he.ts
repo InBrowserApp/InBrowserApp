@@ -6934,6 +6934,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "חזרה על טקסט",
+    slug: "text-repeater",
+  },
+  {
+    category: "text",
     name: "מפצל טקסט",
     slug: "text-splitter",
   },

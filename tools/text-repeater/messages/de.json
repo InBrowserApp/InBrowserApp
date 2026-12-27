@@ -1,0 +1,23 @@
+{
+  "input": "Zu wiederholender Text",
+  "placeholder": "Text eingeben oder einfügen",
+  "count": "Anzahl der Kopien",
+  "separator": "Trennzeichen",
+  "line": "Neue Zeile",
+  "space": "Leerzeichen",
+  "comma": "Komma und Leerzeichen",
+  "tab": "Tabulator",
+  "none": "Keines",
+  "custom": "Benutzerdefiniert",
+  "delimiter": "Benutzerdefiniertes Trennzeichen",
+  "example": "Beispiel ausprobieren",
+  "clear": "Leeren",
+  "result": "Wiederholter Text",
+  "invalid": "Gib eine ganze Zahl von 1 bis 100000 ohne Gruppierungszeichen ein.",
+  "large": "Das Ergebnis überschreitet 1 MiB. Verringere die Anzahl der Kopien oder kürze Text oder Trennzeichen.",
+  "preview": "Vorschau gekürzt. Kopiere den Text oder lade ihn herunter, um das vollständige Ergebnis zu erhalten.",
+  "copy": "Text kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "download": "TXT herunterladen"
+}

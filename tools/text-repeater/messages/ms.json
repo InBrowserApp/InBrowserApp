@@ -1,0 +1,23 @@
+{
+  "input": "Teks untuk diulang",
+  "placeholder": "Taip atau tampal teks",
+  "count": "Bilangan salinan",
+  "separator": "Pemisah",
+  "line": "Baris baharu",
+  "space": "Ruang",
+  "comma": "Koma dan ruang",
+  "tab": "Tab",
+  "none": "Tiada",
+  "custom": "Tersuai",
+  "delimiter": "Pemisah tersuai",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "result": "Teks berulang",
+  "invalid": "Masukkan nombor bulat dari 1 hingga 100,000 tanpa pemisah kumpulan digit.",
+  "large": "Hasil melebihi 1 MiB. Kurangkan bilangan salinan atau pendekkan teks atau pemisah.",
+  "preview": "Pratonton dipendekkan. Salin atau muat turun untuk mendapatkan teks penuh.",
+  "copy": "Salin teks",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "download": "Muat turun TXT"
+}

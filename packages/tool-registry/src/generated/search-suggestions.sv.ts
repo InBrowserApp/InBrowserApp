@@ -6934,6 +6934,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Upprepa text",
+    slug: "text-repeater",
+  },
+  {
+    category: "text",
     name: "Dela upp text",
     slug: "text-splitter",
   },

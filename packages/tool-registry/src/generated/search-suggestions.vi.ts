@@ -6934,6 +6934,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "Công cụ lặp văn bản",
+    slug: "text-repeater",
+  },
+  {
+    category: "text",
     name: "Công cụ chia văn bản",
     slug: "text-splitter",
   },

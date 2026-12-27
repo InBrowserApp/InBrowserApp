@@ -1,0 +1,23 @@
+{
+  "input": "要重複的文字",
+  "placeholder": "輸入或貼上文字",
+  "count": "重複份數",
+  "separator": "分隔符號",
+  "line": "換行",
+  "space": "空格",
+  "comma": "逗號和空格",
+  "tab": "定位字元",
+  "none": "無",
+  "custom": "自訂",
+  "delimiter": "自訂分隔符號",
+  "example": "試用範例",
+  "clear": "清除",
+  "result": "重複後的文字",
+  "invalid": "請輸入 1 到 100,000 之間的整數，不要使用數字分組符號。",
+  "large": "結果超過 1 MiB。請減少重複份數，或縮短文字或分隔符號。",
+  "preview": "預覽已截短。複製或下載即可取得完整文字。",
+  "copy": "複製文字",
+  "copied": "已複製",
+  "failed": "複製失敗",
+  "download": "下載 TXT"
+}

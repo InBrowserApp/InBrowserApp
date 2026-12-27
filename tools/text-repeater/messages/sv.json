@@ -1,0 +1,23 @@
+{
+  "input": "Text att upprepa",
+  "placeholder": "Skriv eller klistra in text",
+  "count": "Antal kopior",
+  "separator": "Avgränsare",
+  "line": "Ny rad",
+  "space": "Mellanslag",
+  "comma": "Komma och mellanslag",
+  "tab": "Tabb",
+  "none": "Ingen",
+  "custom": "Anpassad",
+  "delimiter": "Anpassad avgränsare",
+  "example": "Prova ett exempel",
+  "clear": "Rensa",
+  "result": "Upprepad text",
+  "invalid": "Ange ett heltal från 1 till 100000 utan tusentalsavgränsare.",
+  "large": "Resultatet överskrider 1 MiB. Minska antalet kopior eller förkorta texten eller avgränsaren.",
+  "preview": "Förhandsvisningen är förkortad. Kopiera eller ladda ner texten för hela resultatet.",
+  "copy": "Kopiera text",
+  "copied": "Kopierad",
+  "failed": "Kopieringen misslyckades",
+  "download": "Ladda ner TXT"
+}

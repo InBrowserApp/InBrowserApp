@@ -6934,6 +6934,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "text",
+    name: "เครื่องมือทำข้อความซ้ำ",
+    slug: "text-repeater",
+  },
+  {
+    category: "text",
     name: "เครื่องมือแบ่งข้อความ",
     slug: "text-splitter",
   },

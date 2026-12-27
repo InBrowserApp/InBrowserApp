@@ -127514,6 +127514,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "text-repeater",
+    language: "ar",
+  },
+  {
+    slug: "text-repeater",
+    language: "de",
+  },
+  {
+    slug: "text-repeater",
+    language: "en",
+  },
+  {
+    slug: "text-repeater",
+    language: "es",
+  },
+  {
+    slug: "text-repeater",
+    language: "fr",
+  },
+  {
+    slug: "text-repeater",
+    language: "he",
+  },
+  {
+    slug: "text-repeater",
+    language: "hi",
+  },
+  {
+    slug: "text-repeater",
+    language: "id",
+  },
+  {
+    slug: "text-repeater",
+    language: "it",
+  },
+  {
+    slug: "text-repeater",
+    language: "ja",
+  },
+  {
+    slug: "text-repeater",
+    language: "ko",
+  },
+  {
+    slug: "text-repeater",
+    language: "ms",
+  },
+  {
+    slug: "text-repeater",
+    language: "nl",
+  },
+  {
+    slug: "text-repeater",
+    language: "no",
+  },
+  {
+    slug: "text-repeater",
+    language: "pl",
+  },
+  {
+    slug: "text-repeater",
+    language: "pt",
+  },
+  {
+    slug: "text-repeater",
+    language: "ru",
+  },
+  {
+    slug: "text-repeater",
+    language: "sv",
+  },
+  {
+    slug: "text-repeater",
+    language: "th",
+  },
+  {
+    slug: "text-repeater",
+    language: "tr",
+  },
+  {
+    slug: "text-repeater",
+    language: "vi",
+  },
+  {
+    slug: "text-repeater",
+    language: "zh-CN",
+  },
+  {
+    slug: "text-repeater",
+    language: "zh-TW",
+  },
+  {
     slug: "text-splitter",
     language: "ar",
   },

@@ -186746,6 +186746,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "text-repeater",
+    category: "text",
+    icon: "layers",
+    tags: [
+      "repeat text",
+      "text multiplier",
+      "word repeater",
+      "repeat string",
+      "duplicate lines",
+      "custom separator",
+      "emoji repeater",
+    ],
+    locales: {
+      ar: {
+        name: "مكرر النص",
+        description:
+          "كرّر كلمة أو رمزًا تعبيريًا أو كتلة نصية حتى 100,000 مرة. ضع النسخ في أسطر منفصلة أو اختر فاصلًا، ثم انسخ النتيجة أو نزّل ملف TXT.",
+      },
+      de: {
+        name: "Text wiederholen",
+        description:
+          "Wiederhole ein Wort, Emoji oder einen Textblock bis zu 100.000 Mal. Setze Kopien in separate Zeilen oder wähle ein Trennzeichen und kopiere das Ergebnis oder lade es als TXT-Datei herunter.",
+      },
+      en: {
+        name: "Text Repeater",
+        description:
+          "Repeat a word, emoji or block of text up to 100,000 times. Put copies on separate lines or choose a separator, then copy the result or download a TXT file.",
+      },
+      es: {
+        name: "Repetidor de texto",
+        description:
+          "Repite una palabra, un emoji o un bloque de texto hasta 100.000 veces. Coloca las copias en líneas separadas o elige un separador y después copia el resultado o descarga un archivo TXT.",
+      },
+      fr: {
+        name: "Répéteur de texte",
+        description:
+          "Répétez un mot, un emoji ou un bloc de texte jusqu’à 100 000 fois. Placez les copies sur des lignes séparées ou choisissez un séparateur, puis copiez le résultat ou téléchargez-le au format TXT.",
+      },
+      he: {
+        name: "חזרה על טקסט",
+        description:
+          "חזרו על מילה, אימוג׳י או קטע טקסט עד 100,000 פעמים. הציבו עותקים בשורות נפרדות או בחרו מפריד, ואז העתיקו את התוצאה או הורידו קובץ TXT.",
+      },
+      hi: {
+        name: "टेक्स्ट रिपीटर",
+        description:
+          "किसी शब्द, इमोजी या टेक्स्ट के ब्लॉक को 1,00,000 बार तक दोहराएँ। कॉपी अलग लाइनों में रखें या सेपरेटर चुनें, फिर परिणाम कॉपी करें या TXT फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Pengulang Teks",
+        description:
+          "Ulangi kata, emoji, atau blok teks hingga 100.000 kali. Letakkan salinan di baris terpisah atau pilih pemisah, lalu salin hasil atau unduh file TXT.",
+      },
+      it: {
+        name: "Ripeti testo",
+        description:
+          "Ripeti una parola, un’emoji o un blocco di testo fino a 100.000 volte. Metti le copie su righe separate o scegli un separatore, poi copia il risultato o scarica un file TXT.",
+      },
+      ja: {
+        name: "テキストリピーター",
+        description:
+          "文字、絵文字、文章を最大100,000回繰り返します。改行や区切り文字を選び、結果をコピーまたはTXTファイルでダウンロードできます。",
+      },
+      ko: {
+        name: "텍스트 반복 생성기",
+        description:
+          "단어, 이모지 또는 텍스트를 최대 100,000번 반복합니다. 줄바꿈이나 구분자를 선택하고 결과를 복사하거나 TXT 파일로 다운로드하세요.",
+      },
+      ms: {
+        name: "Pengulang Teks",
+        description:
+          "Ulang perkataan, emoji atau blok teks sehingga 100,000 kali. Letakkan salinan pada baris berasingan atau pilih pemisah, kemudian salin hasil atau muat turun fail TXT.",
+      },
+      nl: {
+        name: "Tekst herhalen",
+        description:
+          "Herhaal een woord, emoji of tekstblok tot 100.000 keer. Zet kopieën op aparte regels of kies een scheidingsteken en kopieer het resultaat of download een TXT-bestand.",
+      },
+      no: {
+        name: "Gjenta tekst",
+        description:
+          "Gjenta et ord, en emoji eller en tekstblokk opptil 100 000 ganger. Plasser kopier på separate linjer eller velg et skilletegn, og kopier resultatet eller last ned en TXT-fil.",
+      },
+      pl: {
+        name: "Powielanie tekstu",
+        description:
+          "Powtórz słowo, emoji lub blok tekstu do 100 000 razy. Umieść kopie w osobnych wierszach albo wybierz separator, a następnie skopiuj wynik lub pobierz plik TXT.",
+      },
+      pt: {
+        name: "Repetidor de texto",
+        description:
+          "Repita uma palavra, um emoji ou um bloco de texto até 100.000 vezes. Coloque as cópias em linhas separadas ou escolha um separador e copie o resultado ou baixe um arquivo TXT.",
+      },
+      ru: {
+        name: "Повторитель текста",
+        description:
+          "Повторяйте слово, эмодзи или блок текста до 100 000 раз. Разместите копии на отдельных строках или выберите разделитель, затем скопируйте результат или скачайте TXT.",
+      },
+      sv: {
+        name: "Upprepa text",
+        description:
+          "Upprepa ett ord, en emoji eller ett textblock upp till 100 000 gånger. Placera kopior på separata rader eller välj en avgränsare och kopiera resultatet eller ladda ner en TXT-fil.",
+      },
+      th: {
+        name: "เครื่องมือทำข้อความซ้ำ",
+        description:
+          "ทำคำ อีโมจิ หรือข้อความซ้ำได้สูงสุด 100,000 ครั้ง เลือกขึ้นบรรทัดใหม่หรือตัวคั่น แล้วคัดลอกผลลัพธ์หรือดาวน์โหลดไฟล์ TXT",
+      },
+      tr: {
+        name: "Metin Tekrarlayıcı",
+        description:
+          "Bir kelimeyi, emojiyi veya metin bloğunu 100.000 defaya kadar tekrarlayın. Kopyaları ayrı satırlara yerleştirin veya bir ayraç seçin; sonucu kopyalayın ya da TXT dosyası indirin.",
+      },
+      vi: {
+        name: "Công cụ lặp văn bản",
+        description:
+          "Lặp từ, emoji hoặc đoạn văn bản tối đa 100.000 lần. Đặt các bản sao trên dòng riêng hoặc chọn dấu phân cách, rồi sao chép kết quả hoặc tải tệp TXT.",
+      },
+      "zh-CN": {
+        name: "文本重复生成器",
+        description:
+          "将文字、表情或文本块重复最多 100,000 次。可换行排列或选择分隔符，然后复制结果或下载 TXT 文件。",
+      },
+      "zh-TW": {
+        name: "文字重複產生器",
+        description:
+          "將文字、表情符號或文字區塊重複最多 100,000 次。可分行排列或選擇分隔符號，再複製結果或下載 TXT 檔。",
+      },
+    },
+    relatedTools: [
+      "add-line-numbers",
+      "number-list-generator",
+      "lorem-ipsum-generator",
+      "text-statistics",
+    ],
+  },
+  {
     slug: "text-splitter",
     category: "text",
     icon: "split",
@@ -397617,6 +397754,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "pdf-redactor",
       "image-redactor",
       "regex-tester-replacer",
+    ],
+  },
+  "text-repeater": {
+    slug: "text-repeater",
+    category: "text",
+    icon: "layers",
+    tags: [
+      "repeat text",
+      "text multiplier",
+      "word repeater",
+      "repeat string",
+      "duplicate lines",
+      "custom separator",
+      "emoji repeater",
+    ],
+    locales: {
+      ar: {
+        name: "مكرر النص",
+        description:
+          "كرّر كلمة أو رمزًا تعبيريًا أو كتلة نصية حتى 100,000 مرة. ضع النسخ في أسطر منفصلة أو اختر فاصلًا، ثم انسخ النتيجة أو نزّل ملف TXT.",
+      },
+      de: {
+        name: "Text wiederholen",
+        description:
+          "Wiederhole ein Wort, Emoji oder einen Textblock bis zu 100.000 Mal. Setze Kopien in separate Zeilen oder wähle ein Trennzeichen und kopiere das Ergebnis oder lade es als TXT-Datei herunter.",
+      },
+      en: {
+        name: "Text Repeater",
+        description:
+          "Repeat a word, emoji or block of text up to 100,000 times. Put copies on separate lines or choose a separator, then copy the result or download a TXT file.",
+      },
+      es: {
+        name: "Repetidor de texto",
+        description:
+          "Repite una palabra, un emoji o un bloque de texto hasta 100.000 veces. Coloca las copias en líneas separadas o elige un separador y después copia el resultado o descarga un archivo TXT.",
+      },
+      fr: {
+        name: "Répéteur de texte",
+        description:
+          "Répétez un mot, un emoji ou un bloc de texte jusqu’à 100 000 fois. Placez les copies sur des lignes séparées ou choisissez un séparateur, puis copiez le résultat ou téléchargez-le au format TXT.",
+      },
+      he: {
+        name: "חזרה על טקסט",
+        description:
+          "חזרו על מילה, אימוג׳י או קטע טקסט עד 100,000 פעמים. הציבו עותקים בשורות נפרדות או בחרו מפריד, ואז העתיקו את התוצאה או הורידו קובץ TXT.",
+      },
+      hi: {
+        name: "टेक्स्ट रिपीटर",
+        description:
+          "किसी शब्द, इमोजी या टेक्स्ट के ब्लॉक को 1,00,000 बार तक दोहराएँ। कॉपी अलग लाइनों में रखें या सेपरेटर चुनें, फिर परिणाम कॉपी करें या TXT फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Pengulang Teks",
+        description:
+          "Ulangi kata, emoji, atau blok teks hingga 100.000 kali. Letakkan salinan di baris terpisah atau pilih pemisah, lalu salin hasil atau unduh file TXT.",
+      },
+      it: {
+        name: "Ripeti testo",
+        description:
+          "Ripeti una parola, un’emoji o un blocco di testo fino a 100.000 volte. Metti le copie su righe separate o scegli un separatore, poi copia il risultato o scarica un file TXT.",
+      },
+      ja: {
+        name: "テキストリピーター",
+        description:
+          "文字、絵文字、文章を最大100,000回繰り返します。改行や区切り文字を選び、結果をコピーまたはTXTファイルでダウンロードできます。",
+      },
+      ko: {
+        name: "텍스트 반복 생성기",
+        description:
+          "단어, 이모지 또는 텍스트를 최대 100,000번 반복합니다. 줄바꿈이나 구분자를 선택하고 결과를 복사하거나 TXT 파일로 다운로드하세요.",
+      },
+      ms: {
+        name: "Pengulang Teks",
+        description:
+          "Ulang perkataan, emoji atau blok teks sehingga 100,000 kali. Letakkan salinan pada baris berasingan atau pilih pemisah, kemudian salin hasil atau muat turun fail TXT.",
+      },
+      nl: {
+        name: "Tekst herhalen",
+        description:
+          "Herhaal een woord, emoji of tekstblok tot 100.000 keer. Zet kopieën op aparte regels of kies een scheidingsteken en kopieer het resultaat of download een TXT-bestand.",
+      },
+      no: {
+        name: "Gjenta tekst",
+        description:
+          "Gjenta et ord, en emoji eller en tekstblokk opptil 100 000 ganger. Plasser kopier på separate linjer eller velg et skilletegn, og kopier resultatet eller last ned en TXT-fil.",
+      },
+      pl: {
+        name: "Powielanie tekstu",
+        description:
+          "Powtórz słowo, emoji lub blok tekstu do 100 000 razy. Umieść kopie w osobnych wierszach albo wybierz separator, a następnie skopiuj wynik lub pobierz plik TXT.",
+      },
+      pt: {
+        name: "Repetidor de texto",
+        description:
+          "Repita uma palavra, um emoji ou um bloco de texto até 100.000 vezes. Coloque as cópias em linhas separadas ou escolha um separador e copie o resultado ou baixe um arquivo TXT.",
+      },
+      ru: {
+        name: "Повторитель текста",
+        description:
+          "Повторяйте слово, эмодзи или блок текста до 100 000 раз. Разместите копии на отдельных строках или выберите разделитель, затем скопируйте результат или скачайте TXT.",
+      },
+      sv: {
+        name: "Upprepa text",
+        description:
+          "Upprepa ett ord, en emoji eller ett textblock upp till 100 000 gånger. Placera kopior på separata rader eller välj en avgränsare och kopiera resultatet eller ladda ner en TXT-fil.",
+      },
+      th: {
+        name: "เครื่องมือทำข้อความซ้ำ",
+        description:
+          "ทำคำ อีโมจิ หรือข้อความซ้ำได้สูงสุด 100,000 ครั้ง เลือกขึ้นบรรทัดใหม่หรือตัวคั่น แล้วคัดลอกผลลัพธ์หรือดาวน์โหลดไฟล์ TXT",
+      },
+      tr: {
+        name: "Metin Tekrarlayıcı",
+        description:
+          "Bir kelimeyi, emojiyi veya metin bloğunu 100.000 defaya kadar tekrarlayın. Kopyaları ayrı satırlara yerleştirin veya bir ayraç seçin; sonucu kopyalayın ya da TXT dosyası indirin.",
+      },
+      vi: {
+        name: "Công cụ lặp văn bản",
+        description:
+          "Lặp từ, emoji hoặc đoạn văn bản tối đa 100.000 lần. Đặt các bản sao trên dòng riêng hoặc chọn dấu phân cách, rồi sao chép kết quả hoặc tải tệp TXT.",
+      },
+      "zh-CN": {
+        name: "文本重复生成器",
+        description:
+          "将文字、表情或文本块重复最多 100,000 次。可换行排列或选择分隔符，然后复制结果或下载 TXT 文件。",
+      },
+      "zh-TW": {
+        name: "文字重複產生器",
+        description:
+          "將文字、表情符號或文字區塊重複最多 100,000 次。可分行排列或選擇分隔符號，再複製結果或下載 TXT 檔。",
+      },
+    },
+    relatedTools: [
+      "add-line-numbers",
+      "number-list-generator",
+      "lorem-ipsum-generator",
+      "text-statistics",
     ],
   },
   "text-splitter": {
