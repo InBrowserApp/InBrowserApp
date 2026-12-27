@@ -1,0 +1,4 @@
+{
+  "name": "LCOV Line Coverage Viewer",
+  "description": "Open lcov.info locally to check overall and per-file line coverage, find files with gaps and copy uncovered line numbers. No source code required."
+}

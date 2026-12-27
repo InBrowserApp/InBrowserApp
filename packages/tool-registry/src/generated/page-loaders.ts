@@ -1040,6 +1040,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/latitude-longitude-distance-calculator/page"),
   "lc-resonant-frequency-calculator": () =>
     import("@tool/lc-resonant-frequency-calculator/page"),
+  "lcov-viewer": () => import("@tool/lcov-viewer/page"),
   "led-resistor-calculator": () => import("@tool/led-resistor-calculator/page"),
   "legacy-motorola-system-key-generator": () =>
     import("@tool/legacy-motorola-system-key-generator/page"),

@@ -1,0 +1,4 @@
+{
+  "name": "Trình xem độ bao phủ dòng LCOV",
+  "description": "Mở lcov.info trên máy để xem độ bao phủ dòng tổng thể và từng tệp, đồng thời sao chép số dòng chưa được thực thi."
+}

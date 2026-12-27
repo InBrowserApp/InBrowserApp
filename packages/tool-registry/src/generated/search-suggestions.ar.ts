@@ -4013,6 +4013,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lc-resonant-frequency-calculator",
   },
   {
+    category: "developer",
+    name: "عارض تغطية الأسطر LCOV",
+    slug: "lcov-viewer",
+  },
+  {
     category: "science",
     name: "حاسبة مقاومة LED",
     slug: "led-resistor-calculator",

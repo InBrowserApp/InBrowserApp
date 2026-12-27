@@ -1,0 +1,4 @@
+{
+  "name": "Visualizzatore copertura righe LCOV",
+  "description": "Apri lcov.info localmente per controllare la copertura complessiva e per file, trovare lacune e copiare i numeri delle righe non coperte. Non serve il codice sorgente."
+}

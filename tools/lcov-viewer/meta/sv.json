@@ -1,0 +1,4 @@
+{
+  "name": "LCOV-visare för radernas täckning",
+  "description": "Öppna lcov.info lokalt för att kontrollera total och filvis radtäckning samt kopiera nummer på otäckta rader."
+}

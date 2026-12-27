@@ -1,0 +1,4 @@
+{
+  "name": "LCOV Satır Kapsamı Görüntüleyici",
+  "description": "Genel ve dosya başına satır kapsamını kontrol etmek, eksikleri bulmak ve kapsanmayan satır numaralarını kopyalamak için lcov.info dosyasını yerel açın. Kaynak kod gerekmez."
+}

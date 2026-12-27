@@ -1,0 +1,4 @@
+{
+  "name": "LCOV-Bericht zur Zeilenabdeckung",
+  "description": "Öffne lcov.info lokal, prüfe die Zeilenabdeckung insgesamt und je Datei und kopiere die Nummern nicht abgedeckter Zeilen. Kein Quellcode nötig."
+}

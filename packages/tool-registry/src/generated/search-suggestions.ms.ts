@@ -4013,6 +4013,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lc-resonant-frequency-calculator",
   },
   {
+    category: "developer",
+    name: "Pemapar Liputan Baris LCOV",
+    slug: "lcov-viewer",
+  },
+  {
     category: "science",
     name: "Kalkulator Perintang LED",
     slug: "led-resistor-calculator",

@@ -73786,6 +73786,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "lcov-viewer",
+    language: "ar",
+  },
+  {
+    slug: "lcov-viewer",
+    language: "de",
+  },
+  {
+    slug: "lcov-viewer",
+    language: "en",
+  },
+  {
+    slug: "lcov-viewer",
+    language: "es",
+  },
+  {
+    slug: "lcov-viewer",
+    language: "fr",
+  },
+  {
+    slug: "lcov-viewer",
+    language: "he",
+  },
+  {
+    slug: "lcov-viewer",
+    language: "hi",
+  },
+  {
+    slug: "lcov-viewer",
+    language: "id",
+  },
+  {
+    slug: "lcov-viewer",
+    language: "it",
+  },
+  {
+    slug: "lcov-viewer",
+    language: "ja",
+  },
+  {
+    slug: "lcov-viewer",
+    language: "ko",
+  },
+  {
+    slug: "lcov-viewer",
+    language: "ms",
+  },
+  {
+    slug: "lcov-viewer",
+    language: "nl",
+  },
+  {
+    slug: "lcov-viewer",
+    language: "no",
+  },
+  {
+    slug: "lcov-viewer",
+    language: "pl",
+  },
+  {
+    slug: "lcov-viewer",
+    language: "pt",
+  },
+  {
+    slug: "lcov-viewer",
+    language: "ru",
+  },
+  {
+    slug: "lcov-viewer",
+    language: "sv",
+  },
+  {
+    slug: "lcov-viewer",
+    language: "th",
+  },
+  {
+    slug: "lcov-viewer",
+    language: "tr",
+  },
+  {
+    slug: "lcov-viewer",
+    language: "vi",
+  },
+  {
+    slug: "lcov-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "lcov-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "led-resistor-calculator",
     language: "ar",
   },
