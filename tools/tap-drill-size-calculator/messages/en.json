@@ -1,0 +1,18 @@
+{
+  "system": "Thread series",
+  "metric": "Metric",
+  "thread": "Thread size",
+  "major": "Major diameter",
+  "pitch": "Pitch",
+  "target": "Target thread height (%)",
+  "range": "Enter a percentage greater than 0 and no more than 100.",
+  "hint": "For 60° cutting taps only. Check the tap maker’s chart for your material.",
+  "diameter": "Calculated hole diameter",
+  "nearby": "Nearby drills",
+  "bit": "Drill",
+  "size": "Diameter",
+  "height": "Thread height",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

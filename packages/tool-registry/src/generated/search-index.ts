@@ -163365,6 +163365,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "tap-drill-size-calculator",
+    category: "3d-cad",
+    secondaryCategories: ["science"],
+    icon: "wrench",
+    tags: [
+      "tap drill size calculator",
+      "tap drill chart",
+      "metric thread",
+      "UNC",
+      "UNF",
+      "thread percentage",
+      "cutting tap",
+      "tapping drill",
+      "thread pitch",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة قطر الحفر للولبة الداخلية",
+        description:
+          "احسب قطر الثقب للولب المتري أو UNC أو UNF. قارن مقاسات ريش الحفر ونسب ارتفاع السن المتوقعة قبل قطع اللولب الداخلي.",
+      },
+      de: {
+        name: "Kernloch-Rechner",
+        description:
+          "Finde den Kernlochbohrer für metrische Gewinde sowie UNC und UNF. Vergleiche nahe Bohrergrößen und geschätzte Gewindehöhen vor dem Schneiden eines Innengewindes.",
+      },
+      en: {
+        name: "Tap Drill Size Calculator",
+        description:
+          "Find a tap drill for metric, UNC or UNF threads. Compare nearby drill sizes and estimated thread percentages before cutting an internal thread.",
+      },
+      es: {
+        name: "Calculadora de broca para roscar",
+        description:
+          "Encuentra una broca para roscas métricas, UNC o UNF. Compara tamaños cercanos y porcentajes de rosca estimados antes de cortar una rosca interior.",
+      },
+      fr: {
+        name: "Calculateur de diamètre de perçage pour taraudage",
+        description:
+          "Trouvez un foret pour les filetages métriques, UNC ou UNF. Comparez les diamètres proches et les pourcentages de filet estimés avant de tarauder.",
+      },
+      he: {
+        name: "מחשבון קוטר מקדח להברזה",
+        description:
+          "מצאו מקדח להברגה מטרית, UNC או UNF. השוו קוטרי מקדחים קרובים ואחוזי גובה תבריג משוערים לפני יצירת תבריג פנימי.",
+      },
+      hi: {
+        name: "टैप ड्रिल आकार कैलकुलेटर",
+        description:
+          "मीट्रिक, UNC या UNF चूड़ी के लिए टैप ड्रिल चुनें। अंदरूनी चूड़ी काटने से पहले पास के ड्रिल आकार और अनुमानित चूड़ी ऊँचाई प्रतिशत की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Ukuran Bor Tap",
+        description:
+          "Temukan bor tap untuk ulir metrik, UNC, atau UNF. Bandingkan ukuran bor terdekat dan perkiraan persentase tinggi ulir sebelum membuat ulir dalam.",
+      },
+      it: {
+        name: "Calcolatore punta per maschiatura",
+        description:
+          "Trova la punta per filettature metriche, UNC o UNF. Confronta le punte vicine e le percentuali di filetto stimate prima di realizzare una filettatura interna.",
+      },
+      ja: {
+        name: "タップ下穴径計算機",
+        description:
+          "メートルねじ、UNC、UNF のタップ下穴径を求めます。めねじ加工前に近いドリル径と推定ねじ山高さを比較できます。",
+      },
+      ko: {
+        name: "탭 드릴 크기 계산기",
+        description:
+          "미터, UNC 또는 UNF 나사의 탭 드릴 크기를 찾습니다. 암나사를 가공하기 전에 가까운 드릴 크기와 예상 나사산 높이 비율을 비교하세요.",
+      },
+      ms: {
+        name: "Kalkulator Saiz Gerudi Tap",
+        description:
+          "Cari gerudi tap untuk ulir metrik, UNC atau UNF. Bandingkan saiz gerudi berdekatan dan anggaran peratus ketinggian ulir sebelum memotong ulir dalaman.",
+      },
+      nl: {
+        name: "Tapboormaat berekenen",
+        description:
+          "Bereken de boordiameter voor metrische draad, UNC of UNF. Vergelijk gangbare boormaten en de bijbehorende draadhoogte voordat je binnendraad tapt.",
+      },
+      no: {
+        name: "Kalkulator for bor til gjenging",
+        description:
+          "Finn et bor for metriske gjenger, UNC eller UNF. Sammenlign nærliggende borstørrelser og beregnet gjengehøyde før du skjærer innvendige gjenger.",
+      },
+      pl: {
+        name: "Kalkulator średnicy wiertła pod gwint",
+        description:
+          "Dobierz wiertło pod gwint metryczny, UNC lub UNF. Porównaj pobliskie średnice wierteł i szacowane wysokości gwintu przed gwintowaniem wewnętrznym.",
+      },
+      pt: {
+        name: "Calculadora de broca para roscar",
+        description:
+          "Encontre a broca para roscas métricas, UNC ou UNF. Compare brocas próximas e percentuais estimados de rosca antes de fazer uma rosca interna.",
+      },
+      ru: {
+        name: "Калькулятор сверла под резьбу",
+        description:
+          "Подберите сверло под метрическую резьбу, UNC или UNF. Сравните близкие размеры свёрл и расчётный процент высоты профиля перед нарезанием внутренней резьбы.",
+      },
+      sv: {
+        name: "Kalkylator för borrdiameter vid gängning",
+        description:
+          "Hitta rätt borr för metriska gängor, UNC eller UNF. Jämför närliggande borrstorlekar och uppskattad gänghöjd innan du skär en invändig gänga.",
+      },
+      th: {
+        name: "เครื่องคำนวณขนาดดอกสว่านต๊าป",
+        description:
+          "หาขนาดดอกสว่านสำหรับเกลียวเมตริก UNC หรือ UNF เปรียบเทียบขนาดดอกสว่านใกล้เคียงและเปอร์เซ็นต์ความสูงเกลียวโดยประมาณก่อนต๊าปเกลียวใน",
+      },
+      tr: {
+        name: "Kılavuz Matkap Çapı Hesaplayıcı",
+        description:
+          "Metrik, UNC veya UNF dişler için kılavuz matkap çapını bulun. İç diş açmadan önce yakın matkap çaplarını ve tahmini diş yüzdelerini karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính cỡ mũi khoan taro",
+        description:
+          "Tìm mũi khoan taro cho ren mét, UNC hoặc UNF. So sánh các cỡ mũi khoan gần nhất và tỷ lệ chiều cao ren ước tính trước khi tạo ren trong.",
+      },
+      "zh-CN": {
+        name: "攻丝底孔直径计算器",
+        description:
+          "根据公制、UNC 或 UNF 螺纹规格计算攻丝底孔直径，比较相近钻头尺寸及对应的牙高百分比。",
+      },
+      "zh-TW": {
+        name: "攻牙底孔直徑計算器",
+        description:
+          "依公制、UNC 或 UNF 螺紋規格計算攻牙底孔直徑，比較相近鑽頭尺寸及對應的牙高百分比。",
+      },
+    },
+  },
+  {
     slug: "tcx-to-csv-converter",
     category: "spreadsheet",
     secondaryCategories: ["geo"],

@@ -6273,6 +6273,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tank-volume-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Kılavuz Matkap Çapı Hesaplayıcı",
+    slug: "tap-drill-size-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "TCX CSV Dönüştürücü",
     slug: "tcx-to-csv-converter",

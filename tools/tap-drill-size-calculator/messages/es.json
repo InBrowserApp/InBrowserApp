@@ -1,0 +1,18 @@
+{
+  "system": "Serie de rosca",
+  "metric": "Métrica",
+  "thread": "Tamaño de rosca",
+  "major": "Diámetro exterior",
+  "pitch": "Paso",
+  "target": "Altura de rosca deseada (%)",
+  "range": "Introduce un porcentaje mayor que 0 y no superior a 100.",
+  "hint": "Solo para machos de corte de 60°. Consulta la tabla del fabricante para tu material.",
+  "diameter": "Diámetro calculado del agujero",
+  "nearby": "Brocas cercanas",
+  "bit": "Broca",
+  "size": "Diámetro",
+  "height": "Altura de rosca",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

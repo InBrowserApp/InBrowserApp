@@ -6273,6 +6273,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tank-volume-calculator",
   },
   {
+    category: "3d-cad",
+    name: "Kalkulator średnicy wiertła pod gwint",
+    slug: "tap-drill-size-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "Konwerter TCX na CSV",
     slug: "tcx-to-csv-converter",

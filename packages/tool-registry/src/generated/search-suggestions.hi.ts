@@ -6273,6 +6273,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tank-volume-calculator",
   },
   {
+    category: "3d-cad",
+    name: "टैप ड्रिल आकार कैलकुलेटर",
+    slug: "tap-drill-size-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "TCX से CSV कन्वर्टर",
     slug: "tcx-to-csv-converter",

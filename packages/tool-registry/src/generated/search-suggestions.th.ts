@@ -6273,6 +6273,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tank-volume-calculator",
   },
   {
+    category: "3d-cad",
+    name: "เครื่องคำนวณขนาดดอกสว่านต๊าป",
+    slug: "tap-drill-size-calculator",
+  },
+  {
     category: "spreadsheet",
     name: "แปลง TCX เป็น CSV",
     slug: "tcx-to-csv-converter",

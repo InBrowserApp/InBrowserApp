@@ -115370,6 +115370,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "tap-drill-size-calculator",
+    language: "ar",
+  },
+  {
+    slug: "tap-drill-size-calculator",
+    language: "de",
+  },
+  {
+    slug: "tap-drill-size-calculator",
+    language: "en",
+  },
+  {
+    slug: "tap-drill-size-calculator",
+    language: "es",
+  },
+  {
+    slug: "tap-drill-size-calculator",
+    language: "fr",
+  },
+  {
+    slug: "tap-drill-size-calculator",
+    language: "he",
+  },
+  {
+    slug: "tap-drill-size-calculator",
+    language: "hi",
+  },
+  {
+    slug: "tap-drill-size-calculator",
+    language: "id",
+  },
+  {
+    slug: "tap-drill-size-calculator",
+    language: "it",
+  },
+  {
+    slug: "tap-drill-size-calculator",
+    language: "ja",
+  },
+  {
+    slug: "tap-drill-size-calculator",
+    language: "ko",
+  },
+  {
+    slug: "tap-drill-size-calculator",
+    language: "ms",
+  },
+  {
+    slug: "tap-drill-size-calculator",
+    language: "nl",
+  },
+  {
+    slug: "tap-drill-size-calculator",
+    language: "no",
+  },
+  {
+    slug: "tap-drill-size-calculator",
+    language: "pl",
+  },
+  {
+    slug: "tap-drill-size-calculator",
+    language: "pt",
+  },
+  {
+    slug: "tap-drill-size-calculator",
+    language: "ru",
+  },
+  {
+    slug: "tap-drill-size-calculator",
+    language: "sv",
+  },
+  {
+    slug: "tap-drill-size-calculator",
+    language: "th",
+  },
+  {
+    slug: "tap-drill-size-calculator",
+    language: "tr",
+  },
+  {
+    slug: "tap-drill-size-calculator",
+    language: "vi",
+  },
+  {
+    slug: "tap-drill-size-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "tap-drill-size-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "tcx-to-csv-converter",
     language: "ar",
   },

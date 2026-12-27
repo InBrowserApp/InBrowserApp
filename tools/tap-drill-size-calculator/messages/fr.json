@@ -1,0 +1,18 @@
+{
+  "system": "Série de filetage",
+  "metric": "Métrique",
+  "thread": "Dimension du filetage",
+  "major": "Diamètre extérieur",
+  "pitch": "Pas",
+  "target": "Hauteur de filet visée (%)",
+  "range": "Saisissez un pourcentage supérieur à 0 et inférieur ou égal à 100.",
+  "hint": "Pour les tarauds coupants à 60° uniquement. Consultez le tableau du fabricant adapté au matériau.",
+  "diameter": "Diamètre de perçage calculé",
+  "nearby": "Forets proches",
+  "bit": "Foret",
+  "size": "Diamètre",
+  "height": "Hauteur de filet",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

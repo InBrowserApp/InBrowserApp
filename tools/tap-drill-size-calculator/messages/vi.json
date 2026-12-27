@@ -1,0 +1,18 @@
+{
+  "system": "Hệ ren",
+  "metric": "Ren mét",
+  "thread": "Cỡ ren",
+  "major": "Đường kính ngoài",
+  "pitch": "Bước ren",
+  "target": "Chiều cao ren mục tiêu (%)",
+  "range": "Nhập tỷ lệ lớn hơn 0 và không quá 100.",
+  "hint": "Chỉ áp dụng cho taro cắt 60°. Kiểm tra bảng của nhà sản xuất taro cho vật liệu của bạn.",
+  "diameter": "Đường kính lỗ tính được",
+  "nearby": "Mũi khoan gần nhất",
+  "bit": "Mũi khoan",
+  "size": "Đường kính",
+  "height": "Chiều cao ren",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

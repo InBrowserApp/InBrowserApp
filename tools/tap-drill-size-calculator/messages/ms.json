@@ -1,0 +1,18 @@
+{
+  "system": "Siri ulir",
+  "metric": "Metrik",
+  "thread": "Saiz ulir",
+  "major": "Diameter luar",
+  "pitch": "Pic",
+  "target": "Sasaran ketinggian ulir (%)",
+  "range": "Masukkan peratus melebihi 0 dan tidak lebih daripada 100.",
+  "hint": "Untuk tap pemotong 60° sahaja. Semak carta pengilang tap bagi bahan anda.",
+  "diameter": "Diameter lubang terkira",
+  "nearby": "Gerudi berdekatan",
+  "bit": "Gerudi",
+  "size": "Diameter",
+  "height": "Ketinggian ulir",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

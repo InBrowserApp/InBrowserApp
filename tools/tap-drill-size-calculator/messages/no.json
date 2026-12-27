@@ -1,0 +1,18 @@
+{
+  "system": "Gjengeserie",
+  "metric": "Metrisk",
+  "thread": "Gjengestørrelse",
+  "major": "Ytterdiameter",
+  "pitch": "Stigning",
+  "target": "Ønsket gjengehøyde (%)",
+  "range": "Oppgi en prosentverdi større enn 0 og høyst 100.",
+  "hint": "Bare for skjærende gjengetapper med 60°. Se produsentens tabell for materialet.",
+  "diameter": "Beregnet hulldiameter",
+  "nearby": "Nærliggende bor",
+  "bit": "Bor",
+  "size": "Diameter",
+  "height": "Gjengehøyde",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

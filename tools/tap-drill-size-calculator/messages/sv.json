@@ -1,0 +1,18 @@
+{
+  "system": "Gängserie",
+  "metric": "Metrisk",
+  "thread": "Gängstorlek",
+  "major": "Ytterdiameter",
+  "pitch": "Stigning",
+  "target": "Önskad gänghöjd (%)",
+  "range": "Ange ett procenttal större än 0 och högst 100.",
+  "hint": "Endast för skärande gängtappar med 60°. Kontrollera tapptillverkarens tabell för materialet.",
+  "diameter": "Beräknad håldiameter",
+  "nearby": "Närliggande borrar",
+  "bit": "Borr",
+  "size": "Diameter",
+  "height": "Gänghöjd",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}
