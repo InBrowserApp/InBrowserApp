@@ -1794,6 +1794,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "swim-pace-calculator": () => import("@tool/swim-pace-calculator/page"),
   "symbol-picker": () => import("@tool/symbol-picker/page"),
   "syntax-tree-generator": () => import("@tool/syntax-tree-generator/page"),
+  "tabs-to-spaces-converter": () =>
+    import("@tool/tabs-to-spaces-converter/page"),
   "takt-time-calculator": () => import("@tool/takt-time-calculator/page"),
   "tally-counter": () => import("@tool/tally-counter/page"),
   "tank-volume-calculator": () => import("@tool/tank-volume-calculator/page"),

@@ -1,0 +1,21 @@
+{
+  "source": "原始文字",
+  "paste": "貼上程式碼或純文字",
+  "result": "轉換後的文字",
+  "preview": "轉換結果會顯示在這裡",
+  "example": "試用範例",
+  "clear": "清空",
+  "direction": "轉換方向",
+  "expand": "Tab 轉空格",
+  "compress": "空格轉 Tab",
+  "width": "Tab 寬度",
+  "leading": "僅轉換縮排",
+  "unchanged": "目前設定下文字沒有變化。",
+  "removed": "已取代 {count} 個 Tab",
+  "added": "已新增 {count} 個 Tab",
+  "copy": "複製",
+  "copied": "已複製",
+  "failed": "複製失敗",
+  "download": "下載 TXT",
+  "limit": "文字長度不可超過 100,000 個 UTF-16 程式碼單元。部分表情符號會占用兩個單元。"
+}

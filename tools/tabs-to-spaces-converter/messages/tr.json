@@ -1,0 +1,21 @@
+{
+  "source": "Özgün metin",
+  "paste": "Kod veya düz metin yapıştırın",
+  "result": "Dönüştürülen metin",
+  "preview": "Sonuç burada görünecek",
+  "example": "Örneği dene",
+  "clear": "Temizle",
+  "direction": "Dönüşüm",
+  "expand": "Sekmeden boşluğa",
+  "compress": "Boşluktan sekmeye",
+  "width": "Sekme genişliği",
+  "leading": "Yalnızca girinti",
+  "unchanged": "Bu ayarlarla değişiklik yok.",
+  "removed": "Değiştirilen sekme: {count}",
+  "added": "Eklenen sekme: {count}",
+  "copy": "Kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı",
+  "download": "TXT indir",
+  "limit": "En fazla 100.000 UTF-16 kod birimi kullanın. Bazı emojiler iki birim kullanır."
+}

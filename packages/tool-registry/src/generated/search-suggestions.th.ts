@@ -6883,6 +6883,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "syntax-tree-generator",
   },
   {
+    category: "text",
+    name: "แปลงแท็บเป็นช่องว่าง",
+    slug: "tabs-to-spaces-converter",
+  },
+  {
     category: "math",
     name: "เครื่องคำนวณเวลาแทคต์",
     slug: "takt-time-calculator",

@@ -1,0 +1,21 @@
+{
+  "source": "Original text",
+  "paste": "Paste code or plain text",
+  "result": "Converted text",
+  "preview": "Your result will appear here",
+  "example": "Try example",
+  "clear": "Clear",
+  "direction": "Conversion",
+  "expand": "Tabs to spaces",
+  "compress": "Spaces to tabs",
+  "width": "Tab width",
+  "leading": "Indentation only",
+  "unchanged": "No changes with these settings.",
+  "removed": "Tabs replaced: {count}",
+  "added": "Tabs added: {count}",
+  "copy": "Copy",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "download": "Download TXT",
+  "limit": "Use up to 100,000 UTF-16 code units. Some emoji use two units."
+}

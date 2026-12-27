@@ -1,0 +1,21 @@
+{
+  "source": "Văn bản gốc",
+  "paste": "Dán mã hoặc văn bản thuần túy",
+  "result": "Văn bản đã chuyển đổi",
+  "preview": "Kết quả sẽ hiện ở đây",
+  "example": "Thử ví dụ",
+  "clear": "Xóa",
+  "direction": "Kiểu chuyển đổi",
+  "expand": "Tab thành dấu cách",
+  "compress": "Dấu cách thành tab",
+  "width": "Độ rộng tab",
+  "leading": "Chỉ thụt lề",
+  "unchanged": "Không có thay đổi với các thiết lập này.",
+  "removed": "Số tab đã thay: {count}",
+  "added": "Số tab đã thêm: {count}",
+  "copy": "Sao chép",
+  "copied": "Đã sao chép",
+  "failed": "Không sao chép được",
+  "download": "Tải TXT",
+  "limit": "Tối đa 100.000 đơn vị mã UTF-16. Một số emoji chiếm hai đơn vị."
+}

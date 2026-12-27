@@ -1383,6 +1383,7 @@
     "@tool/swim-pace-calculator": "workspace:*",
     "@tool/symbol-picker": "workspace:*",
     "@tool/syntax-tree-generator": "workspace:*",
+    "@tool/tabs-to-spaces-converter": "workspace:*",
     "@tool/takt-time-calculator": "workspace:*",
     "@tool/tally-counter": "workspace:*",
     "@tool/tank-volume-calculator": "workspace:*",

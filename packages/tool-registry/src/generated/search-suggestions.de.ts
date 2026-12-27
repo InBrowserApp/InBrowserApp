@@ -6883,6 +6883,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "syntax-tree-generator",
   },
   {
+    category: "text",
+    name: "Tabulatoren in Leerzeichen umwandeln",
+    slug: "tabs-to-spaces-converter",
+  },
+  {
     category: "math",
     name: "Taktzeitrechner",
     slug: "takt-time-calculator",

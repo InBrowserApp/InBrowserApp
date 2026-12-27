@@ -6883,6 +6883,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "syntax-tree-generator",
   },
   {
+    category: "text",
+    name: "Gjør om tabulatorer til mellomrom",
+    slug: "tabs-to-spaces-converter",
+  },
+  {
     category: "math",
     name: "Takttidskalkulator",
     slug: "takt-time-calculator",

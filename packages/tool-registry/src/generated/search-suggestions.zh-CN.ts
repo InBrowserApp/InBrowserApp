@@ -6883,6 +6883,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "syntax-tree-generator",
   },
   {
+    category: "text",
+    name: "制表符与空格转换器",
+    slug: "tabs-to-spaces-converter",
+  },
+  {
     category: "math",
     name: "生产节拍计算器",
     slug: "takt-time-calculator",

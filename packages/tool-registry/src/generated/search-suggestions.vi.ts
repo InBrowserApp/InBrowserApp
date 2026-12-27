@@ -6883,6 +6883,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "syntax-tree-generator",
   },
   {
+    category: "text",
+    name: "Chuyển tab thành dấu cách",
+    slug: "tabs-to-spaces-converter",
+  },
+  {
     category: "math",
     name: "Công cụ tính thời gian takt",
     slug: "takt-time-calculator",
