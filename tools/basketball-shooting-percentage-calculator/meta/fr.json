@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de pourcentage de tir au basket",
+  "description": "Saisissez les tirs réussis et tentés pour calculer FG%, 2P%, 3P%, FT%, le pourcentage effectif aux tirs (eFG%), le true shooting (TS%) et les points."
+}

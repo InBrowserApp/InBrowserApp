@@ -609,6 +609,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "מחשבון אחוזי קליעה בכדורסל",
+    slug: "basketball-shooting-percentage-calculator",
+  },
+  {
+    category: "games",
     name: "לוח טקטי לכדורסל",
     slug: "basketball-tactics-board",
   },

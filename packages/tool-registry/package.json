@@ -128,6 +128,7 @@
     "@tool/baseball-pitching-stats-calculator": "workspace:*",
     "@tool/basic-auth-decoder": "workspace:*",
     "@tool/basic-auth-generator": "workspace:*",
+    "@tool/basketball-shooting-percentage-calculator": "workspace:*",
     "@tool/basketball-tactics-board": "workspace:*",
     "@tool/batch-file-renamer": "workspace:*",
     "@tool/batch-image-converter": "workspace:*",

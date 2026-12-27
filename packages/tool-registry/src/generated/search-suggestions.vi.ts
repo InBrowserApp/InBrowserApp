@@ -609,6 +609,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "Máy tính tỷ lệ ném bóng rổ",
+    slug: "basketball-shooting-percentage-calculator",
+  },
+  {
+    category: "games",
     name: "Bảng chiến thuật bóng rổ",
     slug: "basketball-tactics-board",
   },

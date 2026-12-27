@@ -162,6 +162,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/baseball-pitching-stats-calculator/page"),
   "basic-auth-decoder": () => import("@tool/basic-auth-decoder/page"),
   "basic-auth-generator": () => import("@tool/basic-auth-generator/page"),
+  "basketball-shooting-percentage-calculator": () =>
+    import("@tool/basketball-shooting-percentage-calculator/page"),
   "basketball-tactics-board": () =>
     import("@tool/basketball-tactics-board/page"),
   "batch-file-renamer": () => import("@tool/batch-file-renamer/page"),

@@ -609,6 +609,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "Kalkulator Peratusan Jaringan Bola Keranjang",
+    slug: "basketball-shooting-percentage-calculator",
+  },
+  {
+    category: "games",
     name: "Papan Taktik Bola Keranjang",
     slug: "basketball-tactics-board",
   },

@@ -16353,6 +16353,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["basic-auth-decoder"],
   },
   {
+    slug: "basketball-shooting-percentage-calculator",
+    category: "games",
+    icon: "circle-dot",
+    tags: [
+      "basketball shooting percentage",
+      "field goal percentage calculator",
+      "FG%",
+      "effective field goal percentage",
+      "eFG%",
+      "true shooting percentage",
+      "TS%",
+      "free throw percentage",
+      "three point percentage",
+      "basketball stats",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نسب التصويب في كرة السلة",
+        description:
+          "أدخل التسديدات الناجحة والمحاولات من ورقة الإحصاءات لحساب FG% و2P% و3P% وFT% ونسبة التصويب الفعالة eFG% ونسبة التصويب الحقيقية TS% والنقاط.",
+      },
+      de: {
+        name: "Wurfquotenrechner für Basketball",
+        description:
+          "Ermittle aus Treffern und Versuchen FG%, 2P%, 3P%, FT%, effektive Feldwurfquote (eFG%), True Shooting Percentage (TS%) und Punkte.",
+      },
+      en: {
+        name: "Basketball Shooting Percentage Calculator",
+        description:
+          "Enter makes and attempts from a box score to calculate FG%, 2P%, 3P%, FT%, effective field goal percentage (eFG%), true shooting percentage (TS%) and points.",
+      },
+      es: {
+        name: "Calculadora de porcentajes de tiro de baloncesto",
+        description:
+          "Introduce aciertos e intentos para calcular FG%, 2P%, 3P%, FT%, porcentaje efectivo de tiro (eFG%), true shooting (TS%) y puntos.",
+      },
+      fr: {
+        name: "Calculateur de pourcentage de tir au basket",
+        description:
+          "Saisissez les tirs réussis et tentés pour calculer FG%, 2P%, 3P%, FT%, le pourcentage effectif aux tirs (eFG%), le true shooting (TS%) et les points.",
+      },
+      he: {
+        name: "מחשבון אחוזי קליעה בכדורסל",
+        description:
+          "הזינו קליעות מוצלחות וניסיונות מגיליון הסטטיסטיקה כדי לחשב FG%, 2P%, 3P%, FT%, אחוז קליעה אפקטיבי eFG%, אחוז קליעה אמיתי TS% ונקודות.",
+      },
+      hi: {
+        name: "बास्केटबॉल शूटिंग प्रतिशत कैलकुलेटर",
+        description:
+          "बॉक्स स्कोर से सफल शॉट और प्रयास दर्ज करके FG%, 2P%, 3P%, FT%, प्रभावी फील्ड गोल प्रतिशत (eFG%), ट्रू शूटिंग प्रतिशत (TS%) और अंक निकालें।",
+      },
+      id: {
+        name: "Kalkulator Persentase Tembakan Basket",
+        description:
+          "Masukkan tembakan masuk dan percobaan dari statistik pertandingan untuk menghitung FG%, 2P%, 3P%, FT%, effective field goal percentage (eFG%), true shooting percentage (TS%), dan poin.",
+      },
+      it: {
+        name: "Calcolatore delle percentuali di tiro nel basket",
+        description:
+          "Inserisci tiri realizzati e tentati per calcolare FG%, 2P%, 3P%, FT%, percentuale effettiva al tiro (eFG%), true shooting (TS%) e punti.",
+      },
+      ja: {
+        name: "バスケットボールシュート成功率計算機",
+        description:
+          "ボックススコアの成功数と試投数を入力して、FG%、2P%、3P%、FT%、実効フィールドゴール成功率（eFG%）、トゥルーシューティング率（TS%）、得点を計算します。",
+      },
+      ko: {
+        name: "농구 슛 성공률 계산기",
+        description:
+          "기록지의 성공 수와 시도 수를 입력해 FG%, 2P%, 3P%, FT%, 유효 야투율(eFG%), 트루 슈팅 비율(TS%)과 득점을 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Peratusan Jaringan Bola Keranjang",
+        description:
+          "Masukkan jaringan dan percubaan daripada lembaran statistik untuk mengira FG%, 2P%, 3P%, FT%, peratusan jaringan padang efektif eFG%, peratusan jaringan sebenar TS% dan mata.",
+      },
+      nl: {
+        name: "Basketbal schotpercentage calculator",
+        description:
+          "Vul rake schoten en pogingen in om FG%, 2P%, 3P%, FT%, effectief schotpercentage (eFG%), true shooting percentage (TS%) en punten te berekenen.",
+      },
+      no: {
+        name: "Kalkulator for skuddprosent i basketball",
+        description:
+          "Oppgi treff og forsøk for å beregne FG%, 2P%, 3P%, FT%, effektiv skuddprosent (eFG%), true shooting percentage (TS%) og poeng.",
+      },
+      pl: {
+        name: "Kalkulator skuteczności rzutów w koszykówce",
+        description:
+          "Wpisz celne rzuty i próby z protokołu, aby obliczyć FG%, 2P%, 3P%, FT%, efektywną skuteczność rzutów eFG%, rzeczywistą skuteczność rzutów TS% oraz punkty.",
+      },
+      pt: {
+        name: "Calculadora de porcentagem de arremessos no basquete",
+        description:
+          "Informe acertos e tentativas para calcular FG%, 2P%, 3P%, FT%, porcentagem efetiva de arremessos (eFG%), true shooting (TS%) e pontos.",
+      },
+      ru: {
+        name: "Калькулятор процента попаданий в баскетболе",
+        description:
+          "Введите попадания и попытки из протокола, чтобы рассчитать FG%, 2P%, 3P%, FT%, эффективный процент попаданий eFG%, истинный процент попаданий TS% и очки.",
+      },
+      sv: {
+        name: "Kalkylator för skottprocent i basket",
+        description:
+          "Ange träffar och försök för att beräkna FG%, 2P%, 3P%, FT%, effektiv skottprocent (eFG%), true shooting percentage (TS%) och poäng.",
+      },
+      th: {
+        name: "เครื่องคำนวณเปอร์เซ็นต์การชู้ตบาสเกตบอล",
+        description:
+          "ป้อนจำนวนครั้งที่ชู้ตลงและจำนวนครั้งที่พยายามจากสถิติการแข่งขันเพื่อคำนวณ FG%, 2P%, 3P%, FT%, เปอร์เซ็นต์ชู้ตลงแบบมีประสิทธิภาพ (eFG%), เปอร์เซ็นต์การชู้ตที่แท้จริง (TS%) และคะแนน",
+      },
+      tr: {
+        name: "Basketbol Şut Yüzdesi Hesaplayıcı",
+        description:
+          "Maç istatistiklerindeki isabet ve denemeleri girerek FG%, 2P%, 3P%, FT%, efektif saha içi şut yüzdesi eFG%, gerçek şut yüzdesi TS% ve sayıları hesaplayın.",
+      },
+      vi: {
+        name: "Máy tính tỷ lệ ném bóng rổ",
+        description:
+          "Nhập số lần ném thành công và số lần thử từ bảng thống kê để tính FG%, 2P%, 3P%, FT%, tỷ lệ ném rổ hiệu quả (eFG%), tỷ lệ ném rổ thực (TS%) và điểm.",
+      },
+      "zh-CN": {
+        name: "篮球投篮命中率计算器",
+        description:
+          "输入比赛统计中的命中数和出手数，计算 FG%、2P%、3P%、FT%、有效投篮命中率（eFG%）、真实命中率（TS%）和得分。",
+      },
+      "zh-TW": {
+        name: "籃球投籃命中率計算器",
+        description:
+          "輸入比賽數據中的命中數和出手數，計算 FG%、2P%、3P%、FT%、有效投籃命中率（eFG%）、真實命中率（TS%）和得分。",
+      },
+    },
+    relatedTools: [
+      "basketball-tactics-board",
+      "online-scoreboard",
+      "tally-counter",
+      "tournament-bracket-scheduler",
+    ],
+  },
+  {
     slug: "basketball-tactics-board",
     category: "games",
     icon: "circle-dot",
@@ -230265,6 +230405,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["basic-authentication"],
     relatedTools: ["basic-auth-decoder"],
+  },
+  "basketball-shooting-percentage-calculator": {
+    slug: "basketball-shooting-percentage-calculator",
+    category: "games",
+    icon: "circle-dot",
+    tags: [
+      "basketball shooting percentage",
+      "field goal percentage calculator",
+      "FG%",
+      "effective field goal percentage",
+      "eFG%",
+      "true shooting percentage",
+      "TS%",
+      "free throw percentage",
+      "three point percentage",
+      "basketball stats",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نسب التصويب في كرة السلة",
+        description:
+          "أدخل التسديدات الناجحة والمحاولات من ورقة الإحصاءات لحساب FG% و2P% و3P% وFT% ونسبة التصويب الفعالة eFG% ونسبة التصويب الحقيقية TS% والنقاط.",
+      },
+      de: {
+        name: "Wurfquotenrechner für Basketball",
+        description:
+          "Ermittle aus Treffern und Versuchen FG%, 2P%, 3P%, FT%, effektive Feldwurfquote (eFG%), True Shooting Percentage (TS%) und Punkte.",
+      },
+      en: {
+        name: "Basketball Shooting Percentage Calculator",
+        description:
+          "Enter makes and attempts from a box score to calculate FG%, 2P%, 3P%, FT%, effective field goal percentage (eFG%), true shooting percentage (TS%) and points.",
+      },
+      es: {
+        name: "Calculadora de porcentajes de tiro de baloncesto",
+        description:
+          "Introduce aciertos e intentos para calcular FG%, 2P%, 3P%, FT%, porcentaje efectivo de tiro (eFG%), true shooting (TS%) y puntos.",
+      },
+      fr: {
+        name: "Calculateur de pourcentage de tir au basket",
+        description:
+          "Saisissez les tirs réussis et tentés pour calculer FG%, 2P%, 3P%, FT%, le pourcentage effectif aux tirs (eFG%), le true shooting (TS%) et les points.",
+      },
+      he: {
+        name: "מחשבון אחוזי קליעה בכדורסל",
+        description:
+          "הזינו קליעות מוצלחות וניסיונות מגיליון הסטטיסטיקה כדי לחשב FG%, 2P%, 3P%, FT%, אחוז קליעה אפקטיבי eFG%, אחוז קליעה אמיתי TS% ונקודות.",
+      },
+      hi: {
+        name: "बास्केटबॉल शूटिंग प्रतिशत कैलकुलेटर",
+        description:
+          "बॉक्स स्कोर से सफल शॉट और प्रयास दर्ज करके FG%, 2P%, 3P%, FT%, प्रभावी फील्ड गोल प्रतिशत (eFG%), ट्रू शूटिंग प्रतिशत (TS%) और अंक निकालें।",
+      },
+      id: {
+        name: "Kalkulator Persentase Tembakan Basket",
+        description:
+          "Masukkan tembakan masuk dan percobaan dari statistik pertandingan untuk menghitung FG%, 2P%, 3P%, FT%, effective field goal percentage (eFG%), true shooting percentage (TS%), dan poin.",
+      },
+      it: {
+        name: "Calcolatore delle percentuali di tiro nel basket",
+        description:
+          "Inserisci tiri realizzati e tentati per calcolare FG%, 2P%, 3P%, FT%, percentuale effettiva al tiro (eFG%), true shooting (TS%) e punti.",
+      },
+      ja: {
+        name: "バスケットボールシュート成功率計算機",
+        description:
+          "ボックススコアの成功数と試投数を入力して、FG%、2P%、3P%、FT%、実効フィールドゴール成功率（eFG%）、トゥルーシューティング率（TS%）、得点を計算します。",
+      },
+      ko: {
+        name: "농구 슛 성공률 계산기",
+        description:
+          "기록지의 성공 수와 시도 수를 입력해 FG%, 2P%, 3P%, FT%, 유효 야투율(eFG%), 트루 슈팅 비율(TS%)과 득점을 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Peratusan Jaringan Bola Keranjang",
+        description:
+          "Masukkan jaringan dan percubaan daripada lembaran statistik untuk mengira FG%, 2P%, 3P%, FT%, peratusan jaringan padang efektif eFG%, peratusan jaringan sebenar TS% dan mata.",
+      },
+      nl: {
+        name: "Basketbal schotpercentage calculator",
+        description:
+          "Vul rake schoten en pogingen in om FG%, 2P%, 3P%, FT%, effectief schotpercentage (eFG%), true shooting percentage (TS%) en punten te berekenen.",
+      },
+      no: {
+        name: "Kalkulator for skuddprosent i basketball",
+        description:
+          "Oppgi treff og forsøk for å beregne FG%, 2P%, 3P%, FT%, effektiv skuddprosent (eFG%), true shooting percentage (TS%) og poeng.",
+      },
+      pl: {
+        name: "Kalkulator skuteczności rzutów w koszykówce",
+        description:
+          "Wpisz celne rzuty i próby z protokołu, aby obliczyć FG%, 2P%, 3P%, FT%, efektywną skuteczność rzutów eFG%, rzeczywistą skuteczność rzutów TS% oraz punkty.",
+      },
+      pt: {
+        name: "Calculadora de porcentagem de arremessos no basquete",
+        description:
+          "Informe acertos e tentativas para calcular FG%, 2P%, 3P%, FT%, porcentagem efetiva de arremessos (eFG%), true shooting (TS%) e pontos.",
+      },
+      ru: {
+        name: "Калькулятор процента попаданий в баскетболе",
+        description:
+          "Введите попадания и попытки из протокола, чтобы рассчитать FG%, 2P%, 3P%, FT%, эффективный процент попаданий eFG%, истинный процент попаданий TS% и очки.",
+      },
+      sv: {
+        name: "Kalkylator för skottprocent i basket",
+        description:
+          "Ange träffar och försök för att beräkna FG%, 2P%, 3P%, FT%, effektiv skottprocent (eFG%), true shooting percentage (TS%) och poäng.",
+      },
+      th: {
+        name: "เครื่องคำนวณเปอร์เซ็นต์การชู้ตบาสเกตบอล",
+        description:
+          "ป้อนจำนวนครั้งที่ชู้ตลงและจำนวนครั้งที่พยายามจากสถิติการแข่งขันเพื่อคำนวณ FG%, 2P%, 3P%, FT%, เปอร์เซ็นต์ชู้ตลงแบบมีประสิทธิภาพ (eFG%), เปอร์เซ็นต์การชู้ตที่แท้จริง (TS%) และคะแนน",
+      },
+      tr: {
+        name: "Basketbol Şut Yüzdesi Hesaplayıcı",
+        description:
+          "Maç istatistiklerindeki isabet ve denemeleri girerek FG%, 2P%, 3P%, FT%, efektif saha içi şut yüzdesi eFG%, gerçek şut yüzdesi TS% ve sayıları hesaplayın.",
+      },
+      vi: {
+        name: "Máy tính tỷ lệ ném bóng rổ",
+        description:
+          "Nhập số lần ném thành công và số lần thử từ bảng thống kê để tính FG%, 2P%, 3P%, FT%, tỷ lệ ném rổ hiệu quả (eFG%), tỷ lệ ném rổ thực (TS%) và điểm.",
+      },
+      "zh-CN": {
+        name: "篮球投篮命中率计算器",
+        description:
+          "输入比赛统计中的命中数和出手数，计算 FG%、2P%、3P%、FT%、有效投篮命中率（eFG%）、真实命中率（TS%）和得分。",
+      },
+      "zh-TW": {
+        name: "籃球投籃命中率計算器",
+        description:
+          "輸入比賽數據中的命中數和出手數，計算 FG%、2P%、3P%、FT%、有效投籃命中率（eFG%）、真實命中率（TS%）和得分。",
+      },
+    },
+    relatedTools: [
+      "basketball-tactics-board",
+      "online-scoreboard",
+      "tally-counter",
+      "tournament-bracket-scheduler",
+    ],
   },
   "basketball-tactics-board": {
     slug: "basketball-tactics-board",

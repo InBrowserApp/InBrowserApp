@@ -609,6 +609,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "حاسبة نسب التصويب في كرة السلة",
+    slug: "basketball-shooting-percentage-calculator",
+  },
+  {
+    category: "games",
     name: "لوحة تكتيكية لكرة السلة",
     slug: "basketball-tactics-board",
   },

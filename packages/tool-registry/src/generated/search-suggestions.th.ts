@@ -609,6 +609,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "เครื่องคำนวณเปอร์เซ็นต์การชู้ตบาสเกตบอล",
+    slug: "basketball-shooting-percentage-calculator",
+  },
+  {
+    category: "games",
     name: "กระดานแทคติกบาสเกตบอล",
     slug: "basketball-tactics-board",
   },

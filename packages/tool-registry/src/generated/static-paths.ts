@@ -11134,6 +11134,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "basketball-shooting-percentage-calculator",
+    language: "ar",
+  },
+  {
+    slug: "basketball-shooting-percentage-calculator",
+    language: "de",
+  },
+  {
+    slug: "basketball-shooting-percentage-calculator",
+    language: "en",
+  },
+  {
+    slug: "basketball-shooting-percentage-calculator",
+    language: "es",
+  },
+  {
+    slug: "basketball-shooting-percentage-calculator",
+    language: "fr",
+  },
+  {
+    slug: "basketball-shooting-percentage-calculator",
+    language: "he",
+  },
+  {
+    slug: "basketball-shooting-percentage-calculator",
+    language: "hi",
+  },
+  {
+    slug: "basketball-shooting-percentage-calculator",
+    language: "id",
+  },
+  {
+    slug: "basketball-shooting-percentage-calculator",
+    language: "it",
+  },
+  {
+    slug: "basketball-shooting-percentage-calculator",
+    language: "ja",
+  },
+  {
+    slug: "basketball-shooting-percentage-calculator",
+    language: "ko",
+  },
+  {
+    slug: "basketball-shooting-percentage-calculator",
+    language: "ms",
+  },
+  {
+    slug: "basketball-shooting-percentage-calculator",
+    language: "nl",
+  },
+  {
+    slug: "basketball-shooting-percentage-calculator",
+    language: "no",
+  },
+  {
+    slug: "basketball-shooting-percentage-calculator",
+    language: "pl",
+  },
+  {
+    slug: "basketball-shooting-percentage-calculator",
+    language: "pt",
+  },
+  {
+    slug: "basketball-shooting-percentage-calculator",
+    language: "ru",
+  },
+  {
+    slug: "basketball-shooting-percentage-calculator",
+    language: "sv",
+  },
+  {
+    slug: "basketball-shooting-percentage-calculator",
+    language: "th",
+  },
+  {
+    slug: "basketball-shooting-percentage-calculator",
+    language: "tr",
+  },
+  {
+    slug: "basketball-shooting-percentage-calculator",
+    language: "vi",
+  },
+  {
+    slug: "basketball-shooting-percentage-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "basketball-shooting-percentage-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "basketball-tactics-board",
     language: "ar",
   },

@@ -609,6 +609,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "Calculadora de porcentagem de arremessos no basquete",
+    slug: "basketball-shooting-percentage-calculator",
+  },
+  {
+    category: "games",
     name: "Quadro tático de basquete",
     slug: "basketball-tactics-board",
   },
