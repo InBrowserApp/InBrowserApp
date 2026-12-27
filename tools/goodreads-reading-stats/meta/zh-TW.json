@@ -1,0 +1,4 @@
+{
+  "name": "Goodreads 閱讀統計",
+  "description": "開啟 Goodreads 匯出的 CSV，查看每年及每月讀完的書、總頁數、平均評分和閱讀最多的作者。書庫資料留在瀏覽器中。"
+}

@@ -2698,6 +2698,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "go-sgf-editor",
   },
   {
+    category: "ebook",
+    name: "Goodreads 読書統計",
+    slug: "goodreads-reading-stats",
+  },
+  {
     category: "web",
     name: "Google ショッピング商品フィード検証ツール",
     slug: "google-shopping-feed-validator",

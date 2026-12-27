@@ -70402,6 +70402,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "goodreads-reading-stats",
+    category: "ebook",
+    secondaryCategories: ["spreadsheet"],
+    icon: "book-open",
+    tags: [
+      "Goodreads CSV export",
+      "reading statistics",
+      "year in books",
+      "books per month",
+      "reading tracker",
+      "Goodreads wrapped",
+      "most read authors",
+    ],
+    locales: {
+      ar: {
+        name: "إحصاءات القراءة في Goodreads",
+        description:
+          "افتح ملف CSV المُصدّر من Goodreads لعرض الكتب المقروءة حسب السنة والشهر، ومجموع الصفحات، ومتوسط تقييمك والمؤلفين الأكثر قراءة. تبقى مكتبتك في متصفحك.",
+      },
+      de: {
+        name: "Goodreads-Lesestatistik",
+        description:
+          "Öffnen Sie Ihren Goodreads-CSV-Export und sehen Sie gelesene Bücher nach Jahr und Monat, Seitenzahl, Durchschnittsbewertung und meistgelesene Autoren. Ihre Bibliothek bleibt im Browser.",
+      },
+      en: {
+        name: "Goodreads Reading Stats",
+        description:
+          "Open your Goodreads CSV export to see books read by year and month, total pages, your average rating and most-read authors. Your library stays in your browser.",
+      },
+      es: {
+        name: "Estadísticas de lectura de Goodreads",
+        description:
+          "Abre tu exportación CSV de Goodreads para ver libros leídos por año y mes, páginas totales, valoración media y autores más leídos. Tu biblioteca permanece en el navegador.",
+      },
+      fr: {
+        name: "Statistiques de lecture Goodreads",
+        description:
+          "Ouvrez votre export CSV Goodreads pour voir vos livres lus par année et par mois, le total des pages, votre note moyenne et vos auteurs les plus lus. Votre bibliothèque reste dans votre navigateur.",
+      },
+      he: {
+        name: "סטטיסטיקת קריאה ב-Goodreads",
+        description:
+          "פתחו את קובץ ה-CSV שיוצא מ-Goodreads כדי לראות ספרים שנקראו לפי שנה וחודש, סך עמודים, ממוצע דירוג ומחברים נקראים ביותר. הספרייה נשארת בדפדפן.",
+      },
+      hi: {
+        name: "Goodreads पढ़ने के आँकड़े",
+        description:
+          "साल और महीने के हिसाब से पढ़ी किताबें, कुल पृष्ठ, अपनी औसत रेटिंग और सबसे अधिक पढ़े गए लेखक देखने के लिए Goodreads की CSV एक्सपोर्ट फ़ाइल खोलें। आपकी लाइब्रेरी आपके ब्राउज़र में रहती है।",
+      },
+      id: {
+        name: "Statistik Membaca Goodreads",
+        description:
+          "Buka CSV hasil ekspor Goodreads untuk melihat buku yang selesai dibaca per tahun dan bulan, total halaman, rata-rata penilaian, dan penulis yang paling banyak dibaca. Perpustakaan Anda tetap berada di browser.",
+      },
+      it: {
+        name: "Statistiche di lettura Goodreads",
+        description:
+          "Apri il CSV esportato da Goodreads per vedere libri letti per anno e mese, pagine totali, valutazione media e autori più letti. La tua libreria rimane nel browser.",
+      },
+      ja: {
+        name: "Goodreads 読書統計",
+        description:
+          "Goodreads の CSV エクスポートを開き、年別・月別の読了冊数、総ページ数、平均評価、よく読んだ著者を確認できます。ライブラリはブラウザ内に保持されます。",
+      },
+      ko: {
+        name: "Goodreads 독서 통계",
+        description:
+          "Goodreads CSV 내보내기 파일을 열어 연도별·월별 완독 권수, 총 페이지 수, 평균 평점과 많이 읽은 저자를 확인하세요. 서재는 브라우저에 남습니다.",
+      },
+      ms: {
+        name: "Statistik Bacaan Goodreads",
+        description:
+          "Buka fail CSV yang dieksport daripada Goodreads untuk melihat buku yang dibaca mengikut tahun dan bulan, jumlah halaman, penilaian purata dan pengarang paling banyak dibaca. Perpustakaan anda kekal dalam pelayar.",
+      },
+      nl: {
+        name: "Goodreads-leesstatistieken",
+        description:
+          "Open je Goodreads CSV-export voor gelezen boeken per jaar en maand, het totale aantal pagina’s, je gemiddelde beoordeling en meest gelezen auteurs. Je bibliotheek blijft in je browser.",
+      },
+      no: {
+        name: "Lesestatistikk for Goodreads",
+        description:
+          "Åpne CSV-eksporten fra Goodreads for å se leste bøker etter år og måned, totalt sidetall, gjennomsnittlig vurdering og mest leste forfattere. Biblioteket blir i nettleseren.",
+      },
+      pl: {
+        name: "Statystyki czytania Goodreads",
+        description:
+          "Otwórz eksport CSV z Goodreads, aby zobaczyć przeczytane książki według roku i miesiąca, liczbę stron, średnią ocenę i najczęściej czytanych autorów. Biblioteka pozostaje w przeglądarce.",
+      },
+      pt: {
+        name: "Estatísticas de leitura do Goodreads",
+        description:
+          "Abra sua exportação CSV do Goodreads para ver livros lidos por ano e mês, total de páginas, avaliação média e autores mais lidos. Sua biblioteca permanece no navegador.",
+      },
+      ru: {
+        name: "Статистика чтения Goodreads",
+        description:
+          "Откройте экспорт Goodreads в формате CSV, чтобы увидеть прочитанные книги по годам и месяцам, число страниц, среднюю оценку и самых читаемых авторов. Библиотека остаётся в браузере.",
+      },
+      sv: {
+        name: "Lässtatistik från Goodreads",
+        description:
+          "Öppna din CSV-export från Goodreads för att se lästa böcker per år och månad, totalt antal sidor, ditt genomsnittliga betyg och dina mest lästa författare. Ditt bibliotek stannar i webbläsaren.",
+      },
+      th: {
+        name: "สถิติการอ่าน Goodreads",
+        description:
+          "เปิดไฟล์ CSV ที่ส่งออกจาก Goodreads เพื่อดูจำนวนหนังสือที่อ่านจบรายปีและรายเดือน จำนวนหน้าทั้งหมด คะแนนเฉลี่ย และนักเขียนที่อ่านมากที่สุด ห้องสมุดของคุณอยู่ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Goodreads Okuma İstatistikleri",
+        description:
+          "Goodreads CSV dışa aktarımınızı açarak yıllara ve aylara göre okunan kitapları, toplam sayfaları, ortalama puanınızı ve en çok okunan yazarları görün. Kitaplığınız tarayıcınızda kalır.",
+      },
+      vi: {
+        name: "Thống kê đọc sách Goodreads",
+        description:
+          "Mở tệp CSV xuất từ Goodreads để xem số sách đã đọc theo năm và tháng, tổng số trang, điểm đánh giá trung bình và tác giả được đọc nhiều nhất. Thư viện của bạn ở lại trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "Goodreads 阅读统计",
+        description:
+          "打开 Goodreads CSV 导出文件，查看每年和每月读完的书、总页数、平均评分和阅读最多的作者。书库数据留在浏览器中。",
+      },
+      "zh-TW": {
+        name: "Goodreads 閱讀統計",
+        description:
+          "開啟 Goodreads 匯出的 CSV，查看每年及每月讀完的書、總頁數、平均評分和閱讀最多的作者。書庫資料留在瀏覽器中。",
+      },
+    },
+  },
+  {
     slug: "google-shopping-feed-validator",
     category: "web",
     secondaryCategories: ["json"],

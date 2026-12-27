@@ -1,0 +1,4 @@
+{
+  "name": "Goodreads 阅读统计",
+  "description": "打开 Goodreads CSV 导出文件，查看每年和每月读完的书、总页数、平均评分和阅读最多的作者。书库数据留在浏览器中。"
+}
