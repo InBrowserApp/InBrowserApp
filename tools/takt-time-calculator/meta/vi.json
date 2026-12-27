@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ tính thời gian takt",
+  "description": "Tính thời gian takt và mục tiêu sản xuất mỗi giờ từ thời lượng ca, giờ nghỉ và nhu cầu khách hàng. So sánh thời gian chu kỳ thực tế để xem công suất và mức thiếu hụt."
+}

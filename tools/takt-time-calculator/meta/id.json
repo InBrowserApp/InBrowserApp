@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Waktu Takt",
+  "description": "Hitung waktu takt dan target produksi per jam dari durasi sif, waktu istirahat, dan permintaan pelanggan. Bandingkan waktu siklus aktual untuk melihat kapasitas dan kekurangan."
+}

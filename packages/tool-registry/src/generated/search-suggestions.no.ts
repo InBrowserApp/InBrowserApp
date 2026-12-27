@@ -6729,6 +6729,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Takttidskalkulator",
+    slug: "takt-time-calculator",
+  },
+  {
+    category: "math",
     name: "Klikkteller på nett",
     slug: "tally-counter",
   },

@@ -6729,6 +6729,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator Waktu Takt",
+    slug: "takt-time-calculator",
+  },
+  {
+    category: "math",
     name: "Penghitung Klik Online",
     slug: "tally-counter",
   },

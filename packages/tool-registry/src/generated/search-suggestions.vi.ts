@@ -6729,6 +6729,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Công cụ tính thời gian takt",
+    slug: "takt-time-calculator",
+  },
+  {
+    category: "math",
     name: "Bộ đếm trực tuyến",
     slug: "tally-counter",
   },

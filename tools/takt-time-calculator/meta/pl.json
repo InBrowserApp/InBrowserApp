@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator czasu taktu",
+  "description": "Oblicz czas taktu i godzinowe cele produkcji na podstawie długości zmiany, przerw i zapotrzebowania klientów. Porównaj rzeczywisty czas cyklu, aby sprawdzić zdolność produkcyjną i ewentualny niedobór."
+}

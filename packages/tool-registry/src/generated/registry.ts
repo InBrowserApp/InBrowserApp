@@ -181117,6 +181117,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedGroups: ["linguistics-diagrams", "text-diagram-preview"],
   },
   {
+    slug: "takt-time-calculator",
+    category: "math",
+    icon: "timer",
+    tags: [
+      "takt time calculator",
+      "production rate",
+      "cycle time vs takt time",
+      "customer demand",
+      "lean manufacturing",
+      "production capacity",
+      "shift planning",
+      "line balancing",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة زمن التاكت",
+        description:
+          "احسب زمن التاكت وأهداف الإنتاج في الساعة من مدة الوردية والاستراحات وطلب العملاء. قارن زمن الدورة الفعلي لمعرفة الطاقة الإنتاجية وأي عجز.",
+      },
+      de: {
+        name: "Taktzeitrechner",
+        description:
+          "Berechne Taktzeit und stündliche Produktionsziele aus Schichtdauer, Pausen und Kundenbedarf. Vergleiche die tatsächliche Zykluszeit, um Kapazität und Fehlmenge zu ermitteln.",
+      },
+      en: {
+        name: "Takt Time Calculator",
+        description:
+          "Calculate takt time and hourly production targets from shift length, breaks and customer demand. Compare actual cycle time to see capacity and any shortfall.",
+      },
+      es: {
+        name: "Calculadora de tiempo takt",
+        description:
+          "Calcula el tiempo takt y los objetivos de producción por hora a partir de la duración del turno, las pausas y la demanda. Compara el tiempo de ciclo real para conocer la capacidad y las unidades faltantes.",
+      },
+      fr: {
+        name: "Calculateur de temps takt",
+        description:
+          "Calculez le temps takt et les objectifs de production horaire à partir de la durée du poste, des pauses et de la demande. Comparez le temps de cycle réel pour connaître la capacité et le manque éventuel.",
+      },
+      he: {
+        name: "מחשבון זמן טאקט",
+        description:
+          "חשבו זמן טאקט ויעדי ייצור לשעה לפי משך המשמרת, ההפסקות וביקוש הלקוחות. השוו לזמן המחזור בפועל כדי לבדוק את כושר הייצור ואת החוסר.",
+      },
+      hi: {
+        name: "टैक्ट टाइम कैलकुलेटर",
+        description:
+          "शिफ्ट की अवधि, विराम और ग्राहक की मांग से टैक्ट टाइम और प्रति घंटे उत्पादन लक्ष्य निकालें। क्षमता और कमी देखने के लिए वास्तविक साइकिल टाइम की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Waktu Takt",
+        description:
+          "Hitung waktu takt dan target produksi per jam dari durasi sif, waktu istirahat, dan permintaan pelanggan. Bandingkan waktu siklus aktual untuk melihat kapasitas dan kekurangan.",
+      },
+      it: {
+        name: "Calcolatore del takt time",
+        description:
+          "Calcola il takt time e gli obiettivi di produzione oraria dalla durata del turno, dalle pause e dalla domanda. Confronta il tempo ciclo effettivo per conoscere capacità ed eventuale ammanco.",
+      },
+      ja: {
+        name: "タクトタイム計算機",
+        description:
+          "シフト時間、休憩時間、顧客の需要からタクトタイムと時間当たりの生産目標を計算します。実際のサイクルタイムと比較して生産能力と不足数を確認できます。",
+      },
+      ko: {
+        name: "택트 타임 계산기",
+        description:
+          "근무 시간, 휴식 시간, 고객 수요로 택트 타임과 시간당 생산 목표를 계산합니다. 실제 사이클 타임을 비교해 생산 능력과 부족량을 확인합니다.",
+      },
+      ms: {
+        name: "Kalkulator Masa Takt",
+        description:
+          "Kira masa takt dan sasaran pengeluaran sejam daripada tempoh syif, rehat dan permintaan pelanggan. Bandingkan masa kitaran sebenar untuk melihat kapasiti dan kekurangan.",
+      },
+      nl: {
+        name: "Taktijdcalculator",
+        description:
+          "Bereken de takttijd en productiedoelen per uur op basis van ploegduur, pauzes en klantvraag. Vergelijk de werkelijke cyclustijd om capaciteit en een mogelijk tekort te bepalen.",
+      },
+      no: {
+        name: "Takttidskalkulator",
+        description:
+          "Beregn takttid og produksjonsmål per time ut fra skiftlengde, pauser og kundebehov. Sammenlign faktisk syklustid for å se kapasitet og eventuell mangel.",
+      },
+      pl: {
+        name: "Kalkulator czasu taktu",
+        description:
+          "Oblicz czas taktu i godzinowe cele produkcji na podstawie długości zmiany, przerw i zapotrzebowania klientów. Porównaj rzeczywisty czas cyklu, aby sprawdzić zdolność produkcyjną i ewentualny niedobór.",
+      },
+      pt: {
+        name: "Calculadora de tempo takt",
+        description:
+          "Calcule o tempo takt e as metas de produção por hora a partir da duração do turno, das pausas e da demanda. Compare o tempo de ciclo real para conhecer a capacidade e a eventual falta de unidades.",
+      },
+      ru: {
+        name: "Калькулятор времени такта",
+        description:
+          "Рассчитайте время такта и почасовой план выпуска по длительности смены, перерывам и спросу клиентов. Сравните фактическое время цикла, чтобы оценить производственную мощность и возможный недовыпуск.",
+      },
+      sv: {
+        name: "Takttidskalkylator",
+        description:
+          "Beräkna takttid och produktionsmål per timme utifrån skiftlängd, raster och kundbehov. Jämför faktisk cykeltid för att se kapacitet och eventuell brist.",
+      },
+      th: {
+        name: "เครื่องคำนวณเวลาแทคต์",
+        description:
+          "คำนวณเวลาแทคต์และเป้าหมายการผลิตต่อชั่วโมงจากระยะเวลากะ เวลาพัก และความต้องการของลูกค้า เปรียบเทียบเวลารอบจริงเพื่อดูขีดความสามารถและจำนวนที่ขาด",
+      },
+      tr: {
+        name: "Takt Süresi Hesaplayıcı",
+        description:
+          "Vardiya süresi, molalar ve müşteri talebinden takt süresini ve saatlik üretim hedeflerini hesaplayın. Kapasiteyi ve olası açığı görmek için gerçek çevrim süresini karşılaştırın.",
+      },
+      vi: {
+        name: "Công cụ tính thời gian takt",
+        description:
+          "Tính thời gian takt và mục tiêu sản xuất mỗi giờ từ thời lượng ca, giờ nghỉ và nhu cầu khách hàng. So sánh thời gian chu kỳ thực tế để xem công suất và mức thiếu hụt.",
+      },
+      "zh-CN": {
+        name: "生产节拍计算器",
+        description:
+          "根据班次时长、休息时间和客户需求计算生产节拍及每小时生产目标。输入实际生产周期，查看每班产能、交付缺口和所需的额外时间。",
+      },
+      "zh-TW": {
+        name: "生產節拍計算機",
+        description:
+          "根據班次時長、休息時間和客戶需求計算生產節拍及每小時生產目標。比較實際週期時間，查看產能和缺口。",
+      },
+    },
+    relatedTools: [
+      "oee-calculator",
+      "work-hours-calculator",
+      "rotating-shift-schedule-generator",
+    ],
+  },
+  {
     slug: "tally-counter",
     category: "math",
     secondaryCategories: ["misc"],
@@ -388379,6 +388516,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["linguistics-diagrams", "text-diagram-preview"],
+  },
+  "takt-time-calculator": {
+    slug: "takt-time-calculator",
+    category: "math",
+    icon: "timer",
+    tags: [
+      "takt time calculator",
+      "production rate",
+      "cycle time vs takt time",
+      "customer demand",
+      "lean manufacturing",
+      "production capacity",
+      "shift planning",
+      "line balancing",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة زمن التاكت",
+        description:
+          "احسب زمن التاكت وأهداف الإنتاج في الساعة من مدة الوردية والاستراحات وطلب العملاء. قارن زمن الدورة الفعلي لمعرفة الطاقة الإنتاجية وأي عجز.",
+      },
+      de: {
+        name: "Taktzeitrechner",
+        description:
+          "Berechne Taktzeit und stündliche Produktionsziele aus Schichtdauer, Pausen und Kundenbedarf. Vergleiche die tatsächliche Zykluszeit, um Kapazität und Fehlmenge zu ermitteln.",
+      },
+      en: {
+        name: "Takt Time Calculator",
+        description:
+          "Calculate takt time and hourly production targets from shift length, breaks and customer demand. Compare actual cycle time to see capacity and any shortfall.",
+      },
+      es: {
+        name: "Calculadora de tiempo takt",
+        description:
+          "Calcula el tiempo takt y los objetivos de producción por hora a partir de la duración del turno, las pausas y la demanda. Compara el tiempo de ciclo real para conocer la capacidad y las unidades faltantes.",
+      },
+      fr: {
+        name: "Calculateur de temps takt",
+        description:
+          "Calculez le temps takt et les objectifs de production horaire à partir de la durée du poste, des pauses et de la demande. Comparez le temps de cycle réel pour connaître la capacité et le manque éventuel.",
+      },
+      he: {
+        name: "מחשבון זמן טאקט",
+        description:
+          "חשבו זמן טאקט ויעדי ייצור לשעה לפי משך המשמרת, ההפסקות וביקוש הלקוחות. השוו לזמן המחזור בפועל כדי לבדוק את כושר הייצור ואת החוסר.",
+      },
+      hi: {
+        name: "टैक्ट टाइम कैलकुलेटर",
+        description:
+          "शिफ्ट की अवधि, विराम और ग्राहक की मांग से टैक्ट टाइम और प्रति घंटे उत्पादन लक्ष्य निकालें। क्षमता और कमी देखने के लिए वास्तविक साइकिल टाइम की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Waktu Takt",
+        description:
+          "Hitung waktu takt dan target produksi per jam dari durasi sif, waktu istirahat, dan permintaan pelanggan. Bandingkan waktu siklus aktual untuk melihat kapasitas dan kekurangan.",
+      },
+      it: {
+        name: "Calcolatore del takt time",
+        description:
+          "Calcola il takt time e gli obiettivi di produzione oraria dalla durata del turno, dalle pause e dalla domanda. Confronta il tempo ciclo effettivo per conoscere capacità ed eventuale ammanco.",
+      },
+      ja: {
+        name: "タクトタイム計算機",
+        description:
+          "シフト時間、休憩時間、顧客の需要からタクトタイムと時間当たりの生産目標を計算します。実際のサイクルタイムと比較して生産能力と不足数を確認できます。",
+      },
+      ko: {
+        name: "택트 타임 계산기",
+        description:
+          "근무 시간, 휴식 시간, 고객 수요로 택트 타임과 시간당 생산 목표를 계산합니다. 실제 사이클 타임을 비교해 생산 능력과 부족량을 확인합니다.",
+      },
+      ms: {
+        name: "Kalkulator Masa Takt",
+        description:
+          "Kira masa takt dan sasaran pengeluaran sejam daripada tempoh syif, rehat dan permintaan pelanggan. Bandingkan masa kitaran sebenar untuk melihat kapasiti dan kekurangan.",
+      },
+      nl: {
+        name: "Taktijdcalculator",
+        description:
+          "Bereken de takttijd en productiedoelen per uur op basis van ploegduur, pauzes en klantvraag. Vergelijk de werkelijke cyclustijd om capaciteit en een mogelijk tekort te bepalen.",
+      },
+      no: {
+        name: "Takttidskalkulator",
+        description:
+          "Beregn takttid og produksjonsmål per time ut fra skiftlengde, pauser og kundebehov. Sammenlign faktisk syklustid for å se kapasitet og eventuell mangel.",
+      },
+      pl: {
+        name: "Kalkulator czasu taktu",
+        description:
+          "Oblicz czas taktu i godzinowe cele produkcji na podstawie długości zmiany, przerw i zapotrzebowania klientów. Porównaj rzeczywisty czas cyklu, aby sprawdzić zdolność produkcyjną i ewentualny niedobór.",
+      },
+      pt: {
+        name: "Calculadora de tempo takt",
+        description:
+          "Calcule o tempo takt e as metas de produção por hora a partir da duração do turno, das pausas e da demanda. Compare o tempo de ciclo real para conhecer a capacidade e a eventual falta de unidades.",
+      },
+      ru: {
+        name: "Калькулятор времени такта",
+        description:
+          "Рассчитайте время такта и почасовой план выпуска по длительности смены, перерывам и спросу клиентов. Сравните фактическое время цикла, чтобы оценить производственную мощность и возможный недовыпуск.",
+      },
+      sv: {
+        name: "Takttidskalkylator",
+        description:
+          "Beräkna takttid och produktionsmål per timme utifrån skiftlängd, raster och kundbehov. Jämför faktisk cykeltid för att se kapacitet och eventuell brist.",
+      },
+      th: {
+        name: "เครื่องคำนวณเวลาแทคต์",
+        description:
+          "คำนวณเวลาแทคต์และเป้าหมายการผลิตต่อชั่วโมงจากระยะเวลากะ เวลาพัก และความต้องการของลูกค้า เปรียบเทียบเวลารอบจริงเพื่อดูขีดความสามารถและจำนวนที่ขาด",
+      },
+      tr: {
+        name: "Takt Süresi Hesaplayıcı",
+        description:
+          "Vardiya süresi, molalar ve müşteri talebinden takt süresini ve saatlik üretim hedeflerini hesaplayın. Kapasiteyi ve olası açığı görmek için gerçek çevrim süresini karşılaştırın.",
+      },
+      vi: {
+        name: "Công cụ tính thời gian takt",
+        description:
+          "Tính thời gian takt và mục tiêu sản xuất mỗi giờ từ thời lượng ca, giờ nghỉ và nhu cầu khách hàng. So sánh thời gian chu kỳ thực tế để xem công suất và mức thiếu hụt.",
+      },
+      "zh-CN": {
+        name: "生产节拍计算器",
+        description:
+          "根据班次时长、休息时间和客户需求计算生产节拍及每小时生产目标。输入实际生产周期，查看每班产能、交付缺口和所需的额外时间。",
+      },
+      "zh-TW": {
+        name: "生產節拍計算機",
+        description:
+          "根據班次時長、休息時間和客戶需求計算生產節拍及每小時生產目標。比較實際週期時間，查看產能和缺口。",
+      },
+    },
+    relatedTools: [
+      "oee-calculator",
+      "work-hours-calculator",
+      "rotating-shift-schedule-generator",
+    ],
   },
   "tally-counter": {
     slug: "tally-counter",
