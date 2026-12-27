@@ -798,6 +798,7 @@
     "@tool/mac-to-ipv6-eui-64-converter": "workspace:*",
     "@tool/macros-to-calories-calculator": "workspace:*",
     "@tool/magnet-link-viewer": "workspace:*",
+    "@tool/maidenhead-grid-locator": "workspace:*",
     "@tool/mailing-label-printer": "workspace:*",
     "@tool/mailto-link-generator": "workspace:*",
     "@tool/mann-whitney-u-test-calculator": "workspace:*",

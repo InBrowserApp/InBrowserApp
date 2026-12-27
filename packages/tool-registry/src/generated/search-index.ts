@@ -103003,6 +103003,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "maidenhead-grid-locator",
+    category: "geo",
+    icon: "radio",
+    tags: [
+      "Maidenhead",
+      "grid square",
+      "QTH locator",
+      "ham radio",
+      "amateur radio",
+      "latitude longitude",
+      "grid distance",
+      "bearing",
+    ],
+    locales: {
+      ar: {
+        name: "محدد Maidenhead",
+        description:
+          "حوّل إحداثيات GPS إلى مربع Maidenhead أو اعثر على مركز المحدد وحدوده. قدّر المسافة والاتجاه بين مربعي هواة راديو.",
+      },
+      de: {
+        name: "Maidenhead-Locator",
+        description:
+          "GPS-Koordinaten in ein Maidenhead-Feld umwandeln oder Mittelpunkt und Grenzen eines Locators bestimmen. Entfernung und Peilung zwischen zwei Amateurfunk-Locatoren schätzen.",
+      },
+      en: {
+        name: "Maidenhead Grid Locator",
+        description:
+          "Convert GPS coordinates to a Maidenhead grid square or find the center and bounds of a locator. Estimate distance and bearing between two amateur radio grids.",
+      },
+      es: {
+        name: "Localizador Maidenhead",
+        description:
+          "Convierte coordenadas GPS en una cuadrícula Maidenhead o encuentra el centro y los límites de un localizador. Estima la distancia y el rumbo entre dos cuadrículas de radioaficionado.",
+      },
+      fr: {
+        name: "Locator Maidenhead",
+        description:
+          "Convertissez des coordonnées GPS en carré Maidenhead ou trouvez le centre et les limites d’un locator. Estimez la distance et le cap entre deux locators radioamateurs.",
+      },
+      he: {
+        name: "מאתר Maidenhead",
+        description:
+          "המרת קואורדינטות GPS למשבצת Maidenhead או מציאת המרכז והגבולות של מאתר. הערכת מרחק וכיוון בין שתי משבצות של חובבי רדיו.",
+      },
+      hi: {
+        name: "Maidenhead लोकेटर",
+        description:
+          "GPS निर्देशांकों को Maidenhead ग्रिड में बदलें या लोकेटर का केंद्र और सीमाएँ खोजें। दो शौकिया रेडियो ग्रिड के बीच दूरी और दिशा का अनुमान लगाएँ।",
+      },
+      id: {
+        name: "Lokator Grid Maidenhead",
+        description:
+          "Konversi koordinat GPS dan grid Maidenhead, temukan pusat dan batasnya, serta perkirakan jarak dan azimut antara dua grid.",
+      },
+      it: {
+        name: "Locatore Maidenhead",
+        description:
+          "Converti coordinate GPS in un quadrato Maidenhead oppure trova il centro e i confini di un locatore. Stima distanza e direzione tra due locatori radioamatoriali.",
+      },
+      ja: {
+        name: "グリッドロケーター",
+        description:
+          "GPS 座標と Maidenhead グリッドを相互変換し、中心と境界、グリッド間の距離と方位角を調べます。",
+      },
+      ko: {
+        name: "메이든헤드 그리드",
+        description:
+          "GPS 좌표와 메이든헤드 그리드를 변환하고 중심과 경계, 두 그리드 사이의 거리와 방위각을 확인합니다.",
+      },
+      ms: {
+        name: "Pencari Grid Maidenhead",
+        description:
+          "Tukar koordinat GPS dan grid Maidenhead, cari pusat dan sempadan, serta anggarkan jarak dan azimut antara dua grid.",
+      },
+      nl: {
+        name: "Maidenhead-locator",
+        description:
+          "Zet GPS-coördinaten om naar een Maidenhead-vak of bepaal het midden en de grenzen van een locator. Schat afstand en peiling tussen twee radioamateurvakken.",
+      },
+      no: {
+        name: "Maidenhead-lokator",
+        description:
+          "Gjør GPS-koordinater om til en Maidenhead-rute eller finn sentrum og grensene til en lokator. Beregn omtrentlig avstand og peiling mellom to amatørradioruter.",
+      },
+      pl: {
+        name: "Lokator Maidenhead",
+        description:
+          "Zamień współrzędne GPS na lokator Maidenhead lub znajdź środek i granice lokatora. Oszacuj odległość i azymut między dwoma lokatorami krótkofalarskimi.",
+      },
+      pt: {
+        name: "Localizador Maidenhead",
+        description:
+          "Converta coordenadas GPS numa quadrícula Maidenhead ou encontre o centro e os limites de um localizador. Estime a distância e o rumo entre duas quadrículas de radioamador.",
+      },
+      ru: {
+        name: "Локатор Maidenhead",
+        description:
+          "Преобразуйте координаты GPS в локатор Maidenhead или найдите центр и границы локатора. Оцените расстояние и азимут между двумя радиолюбительскими локаторами.",
+      },
+      sv: {
+        name: "Maidenhead-lokator",
+        description:
+          "Omvandla GPS-koordinater till en Maidenhead-ruta eller hitta en lokators mittpunkt och gränser. Uppskatta avstånd och bäring mellan två amatörradiorutor.",
+      },
+      th: {
+        name: "พิกัดกริด Maidenhead",
+        description:
+          "แปลงพิกัด GPS และกริด Maidenhead ค้นหาจุดศูนย์กลางและขอบเขต พร้อมประมาณระยะทางและมุมทิศระหว่างกริด",
+      },
+      tr: {
+        name: "Maidenhead Lokatörü",
+        description:
+          "GPS koordinatlarını Maidenhead karesine dönüştürün veya bir lokatörün merkezini ve sınırlarını bulun. İki amatör telsiz karesi arasındaki mesafeyi ve kerterizi tahmin edin.",
+      },
+      vi: {
+        name: "Định vị ô lưới Maidenhead",
+        description:
+          "Chuyển đổi tọa độ GPS và ô lưới Maidenhead, tìm tâm và ranh giới, ước tính khoảng cách và phương vị giữa hai ô.",
+      },
+      "zh-CN": {
+        name: "梅登黑德网格定位",
+        description:
+          "在 GPS 坐标与梅登黑德网格之间转换，查找网格中心和边界，并估算两网格间的距离和方位角。",
+      },
+      "zh-TW": {
+        name: "梅登黑德網格定位",
+        description:
+          "轉換 GPS 座標與梅登黑德網格，查詢網格中心及邊界，並估算兩網格間的距離與方位角。",
+      },
+    },
+  },
+  {
     slug: "mailing-label-printer",
     category: "misc",
     secondaryCategories: ["document"],

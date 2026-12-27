@@ -1,0 +1,4 @@
+{
+  "name": "Maidenhead-Locator",
+  "description": "GPS-Koordinaten in ein Maidenhead-Feld umwandeln oder Mittelpunkt und Grenzen eines Locators bestimmen. Entfernung und Peilung zwischen zwei Amateurfunk-Locatoren schätzen."
+}

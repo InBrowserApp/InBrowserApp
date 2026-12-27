@@ -3958,6 +3958,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "magnet-link-viewer",
   },
   {
+    category: "geo",
+    name: "Định vị ô lưới Maidenhead",
+    slug: "maidenhead-grid-locator",
+  },
+  {
     category: "misc",
     name: "In nhãn địa chỉ gửi thư",
     slug: "mailing-label-printer",

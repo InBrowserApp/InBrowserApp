@@ -3958,6 +3958,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "magnet-link-viewer",
   },
   {
+    category: "geo",
+    name: "Lokator Grid Maidenhead",
+    slug: "maidenhead-grid-locator",
+  },
+  {
     category: "misc",
     name: "Cetak Label Alamat Surat",
     slug: "mailing-label-printer",

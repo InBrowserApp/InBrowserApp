@@ -1,0 +1,4 @@
+{
+  "name": "Maidenhead-locator",
+  "description": "Zet GPS-coördinaten om naar een Maidenhead-vak of bepaal het midden en de grenzen van een locator. Schat afstand en peiling tussen twee radioamateurvakken."
+}

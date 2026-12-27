@@ -1,0 +1,4 @@
+{
+  "name": "Localizador Maidenhead",
+  "description": "Converta coordenadas GPS numa quadrícula Maidenhead ou encontre o centro e os limites de um localizador. Estime a distância e o rumo entre duas quadrículas de radioamador."
+}

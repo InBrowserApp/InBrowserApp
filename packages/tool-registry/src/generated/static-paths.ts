@@ -72774,6 +72774,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "maidenhead-grid-locator",
+    language: "ar",
+  },
+  {
+    slug: "maidenhead-grid-locator",
+    language: "de",
+  },
+  {
+    slug: "maidenhead-grid-locator",
+    language: "en",
+  },
+  {
+    slug: "maidenhead-grid-locator",
+    language: "es",
+  },
+  {
+    slug: "maidenhead-grid-locator",
+    language: "fr",
+  },
+  {
+    slug: "maidenhead-grid-locator",
+    language: "he",
+  },
+  {
+    slug: "maidenhead-grid-locator",
+    language: "hi",
+  },
+  {
+    slug: "maidenhead-grid-locator",
+    language: "id",
+  },
+  {
+    slug: "maidenhead-grid-locator",
+    language: "it",
+  },
+  {
+    slug: "maidenhead-grid-locator",
+    language: "ja",
+  },
+  {
+    slug: "maidenhead-grid-locator",
+    language: "ko",
+  },
+  {
+    slug: "maidenhead-grid-locator",
+    language: "ms",
+  },
+  {
+    slug: "maidenhead-grid-locator",
+    language: "nl",
+  },
+  {
+    slug: "maidenhead-grid-locator",
+    language: "no",
+  },
+  {
+    slug: "maidenhead-grid-locator",
+    language: "pl",
+  },
+  {
+    slug: "maidenhead-grid-locator",
+    language: "pt",
+  },
+  {
+    slug: "maidenhead-grid-locator",
+    language: "ru",
+  },
+  {
+    slug: "maidenhead-grid-locator",
+    language: "sv",
+  },
+  {
+    slug: "maidenhead-grid-locator",
+    language: "th",
+  },
+  {
+    slug: "maidenhead-grid-locator",
+    language: "tr",
+  },
+  {
+    slug: "maidenhead-grid-locator",
+    language: "vi",
+  },
+  {
+    slug: "maidenhead-grid-locator",
+    language: "zh-CN",
+  },
+  {
+    slug: "maidenhead-grid-locator",
+    language: "zh-TW",
+  },
+  {
     slug: "mailing-label-printer",
     language: "ar",
   },

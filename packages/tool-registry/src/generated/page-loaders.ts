@@ -1020,6 +1020,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "macros-to-calories-calculator": () =>
     import("@tool/macros-to-calories-calculator/page"),
   "magnet-link-viewer": () => import("@tool/magnet-link-viewer/page"),
+  "maidenhead-grid-locator": () => import("@tool/maidenhead-grid-locator/page"),
   "mailing-label-printer": () => import("@tool/mailing-label-printer/page"),
   "mailto-link-generator": () => import("@tool/mailto-link-generator/page"),
   "mann-whitney-u-test-calculator": () =>

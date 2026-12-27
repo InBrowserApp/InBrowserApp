@@ -3958,6 +3958,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "magnet-link-viewer",
   },
   {
+    category: "geo",
+    name: "Maidenhead Grid Locator",
+    slug: "maidenhead-grid-locator",
+  },
+  {
     category: "misc",
     name: "Mailing Label Printer",
     slug: "mailing-label-printer",
