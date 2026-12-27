@@ -13,7 +13,7 @@
   "empty": "Nessuna richiesta trovata. Registra il caricamento di una pagina ed esportalo di nuovo.",
   "total": "Richieste",
   "columns": "Colonne",
-  "preview": "Campi selezionati per un massimo di 10 richieste. Il CSV include tutte le richieste.",
+  "preview": "L’anteprima mostra quattro campi per le prime 10 richieste. Il CSV include tutte le richieste.",
   "notice": "Query, intestazioni e corpi sono omessi. Controlla host e percorsi per individuare dati sensibili prima della condivisione.",
   "method": "Metodo",
   "address": "Host e percorso",

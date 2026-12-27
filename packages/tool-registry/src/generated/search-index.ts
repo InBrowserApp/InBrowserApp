@@ -72628,7 +72628,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       fr: {
         name: "Convertisseur HAR en CSV",
         description:
-          "Convertissez un fichier HAR en CSV pour Excel ou Google Sheets. Exportez dans le navigateur une ligne par requête avec hôte, chemin, état, phases de durée et nombres d’octets.",
+          "Convertissez un fichier HAR en CSV pour Excel ou Google Sheets. Retrouvez pour chaque requête l’hôte, le chemin, le statut HTTP, la durée de chaque phase et les tailles en octets.",
       },
       he: {
         name: "ממיר HAR ל-CSV",

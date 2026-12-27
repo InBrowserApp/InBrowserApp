@@ -13,7 +13,7 @@
   "empty": "Không tìm thấy yêu cầu. Hãy ghi lại lượt tải trang và xuất lại.",
   "total": "Yêu cầu",
   "columns": "Cột",
-  "preview": "Hiển thị các trường đã chọn của tối đa 10 yêu cầu. CSV chứa mọi yêu cầu.",
+  "preview": "Bản xem trước hiển thị 4 trường của 10 yêu cầu đầu tiên. Tệp CSV chứa tất cả yêu cầu.",
   "notice": "Truy vấn, tiêu đề và nội dung được lược bỏ. Hãy kiểm tra dữ liệu nhạy cảm trong máy chủ và đường dẫn trước khi chia sẻ.",
   "method": "Phương thức",
   "address": "Máy chủ và đường dẫn",

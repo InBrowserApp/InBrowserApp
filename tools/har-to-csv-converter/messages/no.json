@@ -13,7 +13,7 @@
   "empty": "Fant ingen forespørsler. Ta opp en sidelasting og eksporter den på nytt.",
   "total": "Forespørsler",
   "columns": "Kolonner",
-  "preview": "Utvalgte felt for opptil 10 forespørsler vises. CSV-filen inneholder alle forespørsler.",
+  "preview": "Forhåndsvisningen viser fire felt for de første 10 forespørslene. CSV-filen inneholder alle forespørslene.",
   "notice": "Spørringer, headere og innhold utelates. Se etter sensitive data i verter og baner før du deler.",
   "method": "Metode",
   "address": "Vert og bane",

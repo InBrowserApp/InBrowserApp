@@ -13,7 +13,7 @@
   "empty": "Tidak ada permintaan. Rekam pemuatan halaman dan ekspor ulang.",
   "total": "Permintaan",
   "columns": "Kolom",
-  "preview": "Menampilkan bidang terpilih untuk hingga 10 permintaan. CSV mencakup semua permintaan.",
+  "preview": "Pratinjau menampilkan empat kolom untuk 10 permintaan pertama. CSV mencakup semua permintaan.",
   "notice": "Kueri, header, dan isi tidak disertakan. Periksa data sensitif pada host dan jalur sebelum membagikan.",
   "method": "Metode",
   "address": "Host dan jalur",

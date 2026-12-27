@@ -13,7 +13,7 @@
   "empty": "No se encontraron solicitudes. Graba una carga de página y vuelve a exportarla.",
   "total": "Solicitudes",
   "columns": "Columnas",
-  "preview": "Se muestran campos seleccionados de hasta 10 solicitudes. El CSV incluye todas las solicitudes.",
+  "preview": "La vista previa muestra cuatro campos de las primeras 10 solicitudes. El CSV incluye todas las solicitudes.",
   "notice": "Se omiten consultas, encabezados y cuerpos. Revisa los hosts y rutas para detectar datos sensibles antes de compartir.",
   "method": "Método",
   "address": "Host y ruta",

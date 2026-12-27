@@ -13,7 +13,7 @@
   "empty": "Geen verzoeken gevonden. Neem een paginalading op en exporteer deze opnieuw.",
   "total": "Verzoeken",
   "columns": "Kolommen",
-  "preview": "Geselecteerde velden voor maximaal 10 verzoeken. De CSV bevat alle verzoeken.",
+  "preview": "Het voorbeeld toont vier velden van de eerste 10 verzoeken. Het CSV-bestand bevat alle verzoeken.",
   "notice": "Query’s, headers en inhoud worden weggelaten. Controleer hosts en paden op gevoelige gegevens voordat je deelt.",
   "method": "Methode",
   "address": "Host en pad",

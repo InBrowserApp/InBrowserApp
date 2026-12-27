@@ -13,7 +13,7 @@
   "empty": "İstek bulunamadı. Sayfa yüklemesini kaydedip yeniden dışa aktarın.",
   "total": "İstekler",
   "columns": "Sütunlar",
-  "preview": "En fazla 10 isteğin seçili alanları gösteriliyor. CSV tüm istekleri içerir.",
+  "preview": "Önizlemede ilk 10 isteğin dört alanı gösterilir. CSV dosyası tüm istekleri içerir.",
   "notice": "Sorgular, başlıklar ve gövdeler çıkarılır. Paylaşmadan önce ana makine ve yollarda hassas veri olup olmadığını kontrol edin.",
   "method": "Yöntem",
   "address": "Ana makine ve yol",

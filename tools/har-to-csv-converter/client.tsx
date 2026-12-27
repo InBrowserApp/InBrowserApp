@@ -75,6 +75,7 @@ export default function HarToCsv({
         name={name}
         labels={m}
         buttonRef={button}
+        compactName
         accept=".har,.json,application/json,application/har+json"
         formats="HAR · JSON · UTF-8 · 20 MiB"
         onFile={open}

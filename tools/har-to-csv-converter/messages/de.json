@@ -13,7 +13,7 @@
   "empty": "Keine Anfragen gefunden. Zeichne einen Seitenaufruf auf und exportiere ihn erneut.",
   "total": "Anfragen",
   "columns": "Spalten",
-  "preview": "Ausgewählte Felder für bis zu 10 Anfragen. Die CSV enthält alle Anfragen.",
+  "preview": "Die Vorschau zeigt vier Felder der ersten 10 Anfragen. Die CSV-Datei enthält alle Anfragen.",
   "notice": "Abfragen, Header und Inhalte werden ausgelassen. Prüfe Hosts und Pfade vor dem Teilen auf sensible Daten.",
   "method": "Methode",
   "address": "Host und Pfad",

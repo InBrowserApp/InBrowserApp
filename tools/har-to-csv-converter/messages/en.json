@@ -13,7 +13,7 @@
   "empty": "No requests found. Record a page load and export it again.",
   "total": "Requests",
   "columns": "Columns",
-  "preview": "Showing selected fields for up to 10 requests. The CSV includes every request.",
+  "preview": "The preview shows four fields for the first 10 requests. The CSV includes every request.",
   "notice": "Queries, headers and bodies are omitted. Check hosts and paths for sensitive data before sharing.",
   "method": "Method",
   "address": "Host and path",

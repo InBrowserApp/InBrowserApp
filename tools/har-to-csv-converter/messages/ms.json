@@ -13,7 +13,7 @@
   "empty": "Tiada permintaan ditemui. Rakam pemuatan halaman dan eksport semula.",
   "total": "Permintaan",
   "columns": "Lajur",
-  "preview": "Memaparkan medan terpilih untuk sehingga 10 permintaan. CSV mengandungi semua permintaan.",
+  "preview": "Pratonton memaparkan empat medan untuk 10 permintaan pertama. Fail CSV merangkumi semua permintaan.",
   "notice": "Pertanyaan, pengepala dan badan tidak disertakan. Periksa data sensitif dalam hos dan laluan sebelum berkongsi.",
   "method": "Kaedah",
   "address": "Hos dan laluan",
