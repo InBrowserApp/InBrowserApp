@@ -609,6 +609,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "Basketbol Şut Yüzdesi Hesaplayıcı",
+    slug: "basketball-shooting-percentage-calculator",
+  },
+  {
+    category: "games",
     name: "Basketbol Taktik Tahtası",
     slug: "basketball-tactics-board",
   },

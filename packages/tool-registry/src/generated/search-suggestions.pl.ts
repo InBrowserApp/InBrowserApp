@@ -609,6 +609,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "Kalkulator skuteczności rzutów w koszykówce",
+    slug: "basketball-shooting-percentage-calculator",
+  },
+  {
+    category: "games",
     name: "Tablica taktyczna do koszykówki",
     slug: "basketball-tactics-board",
   },

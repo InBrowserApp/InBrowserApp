@@ -609,6 +609,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "籃球投籃命中率計算器",
+    slug: "basketball-shooting-percentage-calculator",
+  },
+  {
+    category: "games",
     name: "籃球戰術板",
     slug: "basketball-tactics-board",
   },

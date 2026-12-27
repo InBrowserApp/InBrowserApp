@@ -609,6 +609,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "बास्केटबॉल शूटिंग प्रतिशत कैलकुलेटर",
+    slug: "basketball-shooting-percentage-calculator",
+  },
+  {
+    category: "games",
     name: "बास्केटबॉल टैक्टिक्स बोर्ड",
     slug: "basketball-tactics-board",
   },

@@ -609,6 +609,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "Калькулятор процента попаданий в баскетболе",
+    slug: "basketball-shooting-percentage-calculator",
+  },
+  {
+    category: "games",
     name: "Баскетбольная тактическая доска",
     slug: "basketball-tactics-board",
   },

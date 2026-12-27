@@ -609,6 +609,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "Kalkulator for skuddprosent i basketball",
+    slug: "basketball-shooting-percentage-calculator",
+  },
+  {
+    category: "games",
     name: "Taktikktavle for basketball",
     slug: "basketball-tactics-board",
   },

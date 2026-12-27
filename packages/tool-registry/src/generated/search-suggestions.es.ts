@@ -609,6 +609,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "Calculadora de porcentajes de tiro de baloncesto",
+    slug: "basketball-shooting-percentage-calculator",
+  },
+  {
+    category: "games",
     name: "Pizarra táctica de baloncesto",
     slug: "basketball-tactics-board",
   },

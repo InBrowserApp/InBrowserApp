@@ -609,6 +609,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "バスケットボールシュート成功率計算機",
+    slug: "basketball-shooting-percentage-calculator",
+  },
+  {
+    category: "games",
     name: "バスケットボール戦術ボード",
     slug: "basketball-tactics-board",
   },
