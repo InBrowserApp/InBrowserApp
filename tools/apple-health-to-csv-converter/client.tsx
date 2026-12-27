@@ -5,7 +5,7 @@ import { Download, Eraser, Activity } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { useWorkerTask } from "@workspace/ui/lib/use-worker-task"
 import { example } from "./example"
-import { csv, label, type Result } from "./core/health"
+import { csv, label, type Result } from "./core/csv"
 import type english from "./messages/en.json"
 export type Messages = typeof english
 const action = "h-auto min-h-10 whitespace-normal"
@@ -36,6 +36,9 @@ export default function AppleHealthToCsv({
   const selected = type ? groups.filter((g) => g.type === type) : groups
   const total = selected.reduce((sum, g) => sum + g.total, 0)
   const preview = selected.flatMap((g) => g.preview).slice(0, 10)
+  const suffix = label(type)
+    .replace(/[^a-zA-Z0-9_]+/g, "")
+    .slice(0, 80)
   const headers = [m.date, m.type, m.value, m.source]
   const num = new Intl.NumberFormat(lang).format
   return (
@@ -87,7 +90,12 @@ export default function AppleHealthToCsv({
                 <Button
                   className={action}
                   onClick={() =>
-                    downloadBlob(csv(selected), "apple-health.csv")
+                    downloadBlob(
+                      csv(selected),
+                      suffix
+                        ? "apple-health-" + suffix + ".csv"
+                        : "apple-health.csv"
+                    )
                   }
                 >
                   <Download />

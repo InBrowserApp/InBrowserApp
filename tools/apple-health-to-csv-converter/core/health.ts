@@ -2,51 +2,24 @@ import { SaxesParser } from "saxes"
 import { writeCsv } from "@workspace/record-csv"
 import { guardCsvDelimiters } from "@workspace/record-csv/preview"
 
-const headers = [
-  "type",
-  "value",
-  "unit",
-  "startDate",
-  "endDate",
-  "creationDate",
-  "sourceName",
-  "sourceVersion",
-]
-type Group = { type: string; total: number; preview: string[][]; body: Blob }
+import { headers, label, type Result, type Group } from "./csv"
 type Batch = Omit<Group, "body"> & {
   rows: string[][]
   parts: Blob[]
-  length: number
-}
-export type Result =
-  | { groups: Group[] }
-  | { error: "large" | "zip" | "invalid" | "empty" | "error" }
-export function csv(groups: Group[]) {
-  return new Blob(
-    ["\uFEFF", writeCsv(headers, []), ...groups.map((g) => g.body)],
-    { type: "text/csv;charset=utf-8" }
-  )
-}
-export function label(type: string) {
-  return type.replace(
-    /^HK(?:Quantity|Category|Correlation)TypeIdentifier(?=.)/,
-    ""
-  )
 }
 function flush(batch: Batch) {
+  if (!batch.rows.length) return
   const [first, ...rows] = batch.rows
-  if (!first) return
   batch.parts.push(
     new Blob([
       writeCsv(
-        first,
+        first!,
         rows,
         /^(?!-\d+(?:\.\d+)?$)[\s\p{Default_Ignorable_Code_Point}]*[=+@\-\t\r\n＝＋－＠]/u
       ),
     ])
   )
   batch.rows = []
-  batch.length = 0
 }
 function invalid(): never {
   throw new Error("Invalid Apple Health export")
@@ -72,23 +45,33 @@ export async function convert(file: File): Promise<Result> {
     let batch = batches.get(type)
     if (!batch) {
       if (batches.size >= 1000) throw new RangeError()
-      batch = { type, total: 0, preview: [], rows: [], parts: [], length: 0 }
-      batches.set(type, batch)
+      batch = {
+        type: structuredClone(type),
+        total: 0,
+        preview: [],
+        rows: [],
+        parts: [],
+      }
+      batches.set(batch.type, batch)
     }
     const row = headers.map((key) => guardCsvDelimiters(a[key] ?? ""))
     batch.total++
     if (batch.preview.length < 10)
       batch.preview.push(
-        [
-          a.startDate,
-          label(type),
-          [a.value, a.unit].filter(Boolean).join(" "),
-          a.sourceName ?? "",
-        ].map((v) => v.slice(0, 200))
+        structuredClone(
+          [
+            a.startDate,
+            label(type),
+            [a.value, a.unit].filter(Boolean).join(" "),
+            a.sourceName ?? "",
+          ].map((v) =>
+            v.length > 200
+              ? v.slice(0, 199).replace(/[\uD800-\uDBFF]$/, "") + "…"
+              : v
+          )
+        )
       )
     batch.rows.push(row)
-    batch.length += row.join("").length
-    if (batch.rows.length >= 1024 || batch.length >= 256 * 1024) flush(batch)
   })
   parser.on("closetag", () => {
     depth--
@@ -100,6 +83,8 @@ export async function convert(file: File): Promise<Result> {
     for (let start = 0; start < file.size; start += step) {
       const chunk = await file.slice(start, start + step).arrayBuffer()
       parser.write(decoder.decode(chunk, { stream: true }))
+      // Sparse record types can otherwise retain entire input chunks through sliced strings.
+      for (const batch of batches.values()) flush(batch)
       // Stop runaway XML tokens before an unterminated attribute can buffer the entire export.
       if (parser.position - lastTag > 4 * 1024 * 1024) invalid()
     }
@@ -109,7 +94,6 @@ export async function convert(file: File): Promise<Result> {
   }
   if (!batches.size) return { error: "empty" }
   const groups = Array.from(batches.values(), (batch) => {
-    flush(batch)
     return {
       type: batch.type,
       total: batch.total,

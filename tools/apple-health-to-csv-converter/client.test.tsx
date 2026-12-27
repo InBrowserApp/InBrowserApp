@@ -1,7 +1,8 @@
 import { render, screen, fireEvent, cleanup } from "@testing-library/react"
 import { afterEach, expect, test, vi } from "vitest"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
-import { csv, convert, type Result } from "./core/health"
+import { csv, type Result } from "./core/csv"
+import { convert } from "./core/health"
 import Client from "./client"
 import m from "./messages/en.json"
 vi.mock("@workspace/ui/lib/download-blob", () => ({ downloadBlob: vi.fn() }))
@@ -70,13 +71,16 @@ test("retains the first and last rows across batches and UTF-8 chunk boundaries"
   const r = await convert(
     file(
       wrap(
-        record.replace("A &amp; B", "🙂".repeat(80000)) + record.repeat(2047)
+        '<Record type="ZZZ" startDate="a" endDate="b"/>' +
+          record.replace("A &amp; B", "🙂".repeat(80000)) +
+          record.repeat(2047)
       )
     )
   )
   if ("error" in r) throw Error(r.error)
-  expect((await csv(r.groups).text()).trim().split("\r\n")).toHaveLength(2049)
+  expect((await csv(r.groups).text()).trim().split("\r\n")).toHaveLength(2050)
   expect(r.groups[0]!.preview).toHaveLength(10)
+  expect(r.groups[0]!.preview[0]![3]).toBe("🙂".repeat(99) + "…")
 })
 test("exports all rows and removes stale results when replaced", async () => {
   vi.stubGlobal(
@@ -92,13 +96,15 @@ test("exports all rows and removes stale results when replaced", async () => {
   const { container } = render(<Client lang="en" messages={m} />)
   fireEvent.click(screen.getByText(m.example))
   await screen.findByText("82 count/min")
+  fireEvent.click(screen.getByText(m.download))
+  expect(vi.mocked(downloadBlob).mock.calls[0]![1]).toBe("apple-health.csv")
   fireEvent.change(screen.getByRole("combobox"), {
     target: { value: "HKQuantityTypeIdentifierStepCount" },
   })
   expect(container.querySelectorAll("tbody tr")).toHaveLength(2)
   fireEvent.click(screen.getByText(m.download))
-  const [blob, name] = vi.mocked(downloadBlob).mock.calls[0]!
-  expect(name).toBe("apple-health.csv")
+  const [blob, name] = vi.mocked(downloadBlob).mock.calls[1]!
+  expect(name).toBe("apple-health-StepCount.csv")
   expect(await blob.text()).not.toContain("HeartRate")
   const load = (s: string) =>
     fireEvent.change(container.querySelector("input")!, {
