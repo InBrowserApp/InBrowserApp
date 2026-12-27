@@ -1232,6 +1232,7 @@
     "@tool/shopify-product-csv-validator": "workspace:*",
     "@tool/shot-list-editor": "workspace:*",
     "@tool/shutter-angle-calculator": "workspace:*",
+    "@tool/siding-calculator": "workspace:*",
     "@tool/sign-in-sheet-generator": "workspace:*",
     "@tool/sign-pdf": "workspace:*",
     "@tool/significant-figures-calculator": "workspace:*",

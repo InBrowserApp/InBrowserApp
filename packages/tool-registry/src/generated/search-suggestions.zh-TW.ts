@@ -6128,6 +6128,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shutter-angle-calculator",
   },
   {
+    category: "math",
+    name: "外牆板用量計算機",
+    slug: "siding-calculator",
+  },
+  {
     category: "document",
     name: "簽到表產生器",
     slug: "sign-in-sheet-generator",

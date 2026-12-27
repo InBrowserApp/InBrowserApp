@@ -6128,6 +6128,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shutter-angle-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator Pelapisan Dinding Luar",
+    slug: "siding-calculator",
+  },
+  {
     category: "document",
     name: "Penjana Senarai Kehadiran",
     slug: "sign-in-sheet-generator",

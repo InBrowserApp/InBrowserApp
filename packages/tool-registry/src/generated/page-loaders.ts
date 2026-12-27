@@ -1584,6 +1584,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "shot-list-editor": () => import("@tool/shot-list-editor/page"),
   "shutter-angle-calculator": () =>
     import("@tool/shutter-angle-calculator/page"),
+  "siding-calculator": () => import("@tool/siding-calculator/page"),
   "sign-in-sheet-generator": () => import("@tool/sign-in-sheet-generator/page"),
   "sign-pdf": () => import("@tool/sign-pdf/page"),
   "significant-figures-calculator": () =>

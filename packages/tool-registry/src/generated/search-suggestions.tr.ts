@@ -6128,6 +6128,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shutter-angle-calculator",
   },
   {
+    category: "math",
+    name: "Dış Cephe Kaplama Hesaplayıcı",
+    slug: "siding-calculator",
+  },
+  {
     category: "document",
     name: "İmza Listesi Oluşturucu",
     slug: "sign-in-sheet-generator",

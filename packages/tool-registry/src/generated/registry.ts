@@ -164816,6 +164816,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "siding-calculator",
+    category: "math",
+    secondaryCategories: ["3d-cad"],
+    icon: "house",
+    tags: [
+      "siding calculator",
+      "vinyl siding",
+      "exterior cladding",
+      "gable area",
+      "siding squares",
+      "wall panels",
+      "siding estimator",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة كسوة الواجهات",
+        description:
+          "قدّر كسوة الجدران والجملونات المثلثة بعد خصم الفتحات وإضافة الهدر وحساب العبوات الكاملة.",
+      },
+      de: {
+        name: "Fassadenverkleidung berechnen",
+        description:
+          "Berechne den Materialbedarf für Außenwände und Giebel. Ziehe Türen und Fenster ab und ermittle mit Verschnitt und Deckfläche die Anzahl ganzer Pakete.",
+      },
+      en: {
+        name: "Siding Calculator",
+        description:
+          "Estimate exterior siding for walls and triangular gables. Subtract windows and doors, add waste and calculate siding squares and whole packs in feet or meters.",
+      },
+      es: {
+        name: "Calculadora de revestimiento exterior",
+        description:
+          "Estima el revestimiento exterior para paredes y hastiales triangulares. Resta ventanas y puertas, añade desperdicio y calcula cuadros y paquetes completos en pies o metros.",
+      },
+      fr: {
+        name: "Calcul de bardage extérieur",
+        description:
+          "Calculez la surface de bardage des murs et pignons, déduisez portes et fenêtres et prévoyez les chutes. Obtenez le nombre de paquets entiers à acheter.",
+      },
+      he: {
+        name: "מחשבון חיפוי חוץ",
+        description:
+          "הערכת חיפוי לקירות ולגמלונים משולשים לאחר הפחתת פתחים, תוספת פחת וחישוב חבילות שלמות.",
+      },
+      hi: {
+        name: "साइडिंग कैलकुलेटर",
+        description:
+          "दीवारों और त्रिकोणीय गेबल के बाहरी आवरण का अनुमान लगाएँ, खुली जगह घटाएँ और बर्बादी व पूरे पैक जोड़ें।",
+      },
+      id: {
+        name: "Kalkulator Pelapis Dinding Luar",
+        description:
+          "Perkirakan pelapis dinding dan segitiga atap, kurangi pintu dan jendela, lalu tambahkan cadangan dan hitung paket utuh.",
+      },
+      it: {
+        name: "Calcolatore rivestimento esterno",
+        description:
+          "Stima il rivestimento esterno per pareti e timpani triangolari. Sottrai porte e finestre, aggiungi lo scarto e calcola quadrati e confezioni intere in piedi o metri.",
+      },
+      ja: {
+        name: "外壁材の必要量計算機",
+        description:
+          "壁と三角形の妻壁から開口部を引き、ロスを加えた外壁材の面積と必要パック数を計算します。",
+      },
+      ko: {
+        name: "외벽 사이딩 계산기",
+        description:
+          "벽과 삼각형 박공에서 문과 창을 빼고 여유분을 더해 사이딩 면적과 포장 수를 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Pelapisan Dinding Luar",
+        description:
+          "Anggarkan pelapisan dinding dan segi tiga gable, tolak pintu dan tingkap, tambah lebihan dan kira pek penuh.",
+      },
+      nl: {
+        name: "Gevelbekledingcalculator",
+        description:
+          "Schat gevelbekleding voor muren en driehoekige geveltoppen, trek openingen af en bereken snijverlies en hele pakken.",
+      },
+      no: {
+        name: "Kalkulator for utvendig kledning",
+        description:
+          "Beregn kledning for vegger og trekantede gavler, trekk fra åpninger og legg til svinn og hele pakker.",
+      },
+      pl: {
+        name: "Kalkulator elewacji",
+        description:
+          "Oszacuj okładzinę ścian i trójkątnych szczytów z uwzględnieniem otworów, zapasu i pełnych paczek.",
+      },
+      pt: {
+        name: "Calculadora de revestimento externo",
+        description:
+          "Estime revestimento para paredes e empenas triangulares, descontando aberturas e incluindo perdas e pacotes inteiros.",
+      },
+      ru: {
+        name: "Калькулятор сайдинга",
+        description:
+          "Рассчитайте облицовку стен и треугольных фронтонов с учётом проёмов, запаса и целых упаковок.",
+      },
+      sv: {
+        name: "Fasadkalkylator",
+        description:
+          "Beräkna fasadbeklädnad för väggar och triangulära gavlar, dra av öppningar och lägg till spill och hela paket.",
+      },
+      th: {
+        name: "เครื่องคำนวณวัสดุผนังภายนอก",
+        description:
+          "ประมาณพื้นที่วัสดุผนังและหน้าจั่วสามเหลี่ยม หักประตูหน้าต่าง เผื่อสูญเสีย และคำนวณจำนวนแพ็ก",
+      },
+      tr: {
+        name: "Dış Cephe Kaplama Hesaplayıcı",
+        description:
+          "Duvar ve üçgen alınlık kaplamasını tahmin edin; açıklıkları düşün, fireyi ve tam paketleri hesaplayın.",
+      },
+      vi: {
+        name: "Công cụ tính vật liệu ốp tường ngoài",
+        description:
+          "Ước tính diện tích ốp tường và đầu hồi tam giác, trừ cửa, cộng hao hụt và tính số gói nguyên.",
+      },
+      "zh-CN": {
+        name: "外墙挂板用量计算器",
+        description:
+          "按墙面和三角山墙尺寸估算外墙挂板用量。扣除门窗、计入损耗后，按每包有效覆盖面积算出整包采购数量。支持米和英尺。",
+      },
+      "zh-TW": {
+        name: "外牆板用量計算機",
+        description:
+          "估算牆面與三角山牆的外牆板面積，扣除門窗、加入耗損並計算整包數量。",
+      },
+    },
+    relatedGroups: ["construction-materials"],
+    relatedTools: [
+      "roof-pitch-calculator",
+      "paint-calculator",
+      "area-calculator",
+      "drywall-calculator",
+    ],
+  },
+  {
     slug: "sign-in-sheet-generator",
     category: "document",
     secondaryCategories: ["pdf"],
@@ -366249,6 +366388,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "nd-filter-calculator",
       "shot-list-editor",
       "video-bitrate-calculator",
+    ],
+  },
+  "siding-calculator": {
+    slug: "siding-calculator",
+    category: "math",
+    secondaryCategories: ["3d-cad"],
+    icon: "house",
+    tags: [
+      "siding calculator",
+      "vinyl siding",
+      "exterior cladding",
+      "gable area",
+      "siding squares",
+      "wall panels",
+      "siding estimator",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة كسوة الواجهات",
+        description:
+          "قدّر كسوة الجدران والجملونات المثلثة بعد خصم الفتحات وإضافة الهدر وحساب العبوات الكاملة.",
+      },
+      de: {
+        name: "Fassadenverkleidung berechnen",
+        description:
+          "Berechne den Materialbedarf für Außenwände und Giebel. Ziehe Türen und Fenster ab und ermittle mit Verschnitt und Deckfläche die Anzahl ganzer Pakete.",
+      },
+      en: {
+        name: "Siding Calculator",
+        description:
+          "Estimate exterior siding for walls and triangular gables. Subtract windows and doors, add waste and calculate siding squares and whole packs in feet or meters.",
+      },
+      es: {
+        name: "Calculadora de revestimiento exterior",
+        description:
+          "Estima el revestimiento exterior para paredes y hastiales triangulares. Resta ventanas y puertas, añade desperdicio y calcula cuadros y paquetes completos en pies o metros.",
+      },
+      fr: {
+        name: "Calcul de bardage extérieur",
+        description:
+          "Calculez la surface de bardage des murs et pignons, déduisez portes et fenêtres et prévoyez les chutes. Obtenez le nombre de paquets entiers à acheter.",
+      },
+      he: {
+        name: "מחשבון חיפוי חוץ",
+        description:
+          "הערכת חיפוי לקירות ולגמלונים משולשים לאחר הפחתת פתחים, תוספת פחת וחישוב חבילות שלמות.",
+      },
+      hi: {
+        name: "साइडिंग कैलकुलेटर",
+        description:
+          "दीवारों और त्रिकोणीय गेबल के बाहरी आवरण का अनुमान लगाएँ, खुली जगह घटाएँ और बर्बादी व पूरे पैक जोड़ें।",
+      },
+      id: {
+        name: "Kalkulator Pelapis Dinding Luar",
+        description:
+          "Perkirakan pelapis dinding dan segitiga atap, kurangi pintu dan jendela, lalu tambahkan cadangan dan hitung paket utuh.",
+      },
+      it: {
+        name: "Calcolatore rivestimento esterno",
+        description:
+          "Stima il rivestimento esterno per pareti e timpani triangolari. Sottrai porte e finestre, aggiungi lo scarto e calcola quadrati e confezioni intere in piedi o metri.",
+      },
+      ja: {
+        name: "外壁材の必要量計算機",
+        description:
+          "壁と三角形の妻壁から開口部を引き、ロスを加えた外壁材の面積と必要パック数を計算します。",
+      },
+      ko: {
+        name: "외벽 사이딩 계산기",
+        description:
+          "벽과 삼각형 박공에서 문과 창을 빼고 여유분을 더해 사이딩 면적과 포장 수를 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Pelapisan Dinding Luar",
+        description:
+          "Anggarkan pelapisan dinding dan segi tiga gable, tolak pintu dan tingkap, tambah lebihan dan kira pek penuh.",
+      },
+      nl: {
+        name: "Gevelbekledingcalculator",
+        description:
+          "Schat gevelbekleding voor muren en driehoekige geveltoppen, trek openingen af en bereken snijverlies en hele pakken.",
+      },
+      no: {
+        name: "Kalkulator for utvendig kledning",
+        description:
+          "Beregn kledning for vegger og trekantede gavler, trekk fra åpninger og legg til svinn og hele pakker.",
+      },
+      pl: {
+        name: "Kalkulator elewacji",
+        description:
+          "Oszacuj okładzinę ścian i trójkątnych szczytów z uwzględnieniem otworów, zapasu i pełnych paczek.",
+      },
+      pt: {
+        name: "Calculadora de revestimento externo",
+        description:
+          "Estime revestimento para paredes e empenas triangulares, descontando aberturas e incluindo perdas e pacotes inteiros.",
+      },
+      ru: {
+        name: "Калькулятор сайдинга",
+        description:
+          "Рассчитайте облицовку стен и треугольных фронтонов с учётом проёмов, запаса и целых упаковок.",
+      },
+      sv: {
+        name: "Fasadkalkylator",
+        description:
+          "Beräkna fasadbeklädnad för väggar och triangulära gavlar, dra av öppningar och lägg till spill och hela paket.",
+      },
+      th: {
+        name: "เครื่องคำนวณวัสดุผนังภายนอก",
+        description:
+          "ประมาณพื้นที่วัสดุผนังและหน้าจั่วสามเหลี่ยม หักประตูหน้าต่าง เผื่อสูญเสีย และคำนวณจำนวนแพ็ก",
+      },
+      tr: {
+        name: "Dış Cephe Kaplama Hesaplayıcı",
+        description:
+          "Duvar ve üçgen alınlık kaplamasını tahmin edin; açıklıkları düşün, fireyi ve tam paketleri hesaplayın.",
+      },
+      vi: {
+        name: "Công cụ tính vật liệu ốp tường ngoài",
+        description:
+          "Ước tính diện tích ốp tường và đầu hồi tam giác, trừ cửa, cộng hao hụt và tính số gói nguyên.",
+      },
+      "zh-CN": {
+        name: "外墙挂板用量计算器",
+        description:
+          "按墙面和三角山墙尺寸估算外墙挂板用量。扣除门窗、计入损耗后，按每包有效覆盖面积算出整包采购数量。支持米和英尺。",
+      },
+      "zh-TW": {
+        name: "外牆板用量計算機",
+        description:
+          "估算牆面與三角山牆的外牆板面積，扣除門窗、加入耗損並計算整包數量。",
+      },
+    },
+    relatedGroups: ["construction-materials"],
+    relatedTools: [
+      "roof-pitch-calculator",
+      "paint-calculator",
+      "area-calculator",
+      "drywall-calculator",
     ],
   },
   "sign-in-sheet-generator": {

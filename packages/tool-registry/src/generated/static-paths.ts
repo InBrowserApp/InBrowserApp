@@ -112702,6 +112702,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "siding-calculator",
+    language: "ar",
+  },
+  {
+    slug: "siding-calculator",
+    language: "de",
+  },
+  {
+    slug: "siding-calculator",
+    language: "en",
+  },
+  {
+    slug: "siding-calculator",
+    language: "es",
+  },
+  {
+    slug: "siding-calculator",
+    language: "fr",
+  },
+  {
+    slug: "siding-calculator",
+    language: "he",
+  },
+  {
+    slug: "siding-calculator",
+    language: "hi",
+  },
+  {
+    slug: "siding-calculator",
+    language: "id",
+  },
+  {
+    slug: "siding-calculator",
+    language: "it",
+  },
+  {
+    slug: "siding-calculator",
+    language: "ja",
+  },
+  {
+    slug: "siding-calculator",
+    language: "ko",
+  },
+  {
+    slug: "siding-calculator",
+    language: "ms",
+  },
+  {
+    slug: "siding-calculator",
+    language: "nl",
+  },
+  {
+    slug: "siding-calculator",
+    language: "no",
+  },
+  {
+    slug: "siding-calculator",
+    language: "pl",
+  },
+  {
+    slug: "siding-calculator",
+    language: "pt",
+  },
+  {
+    slug: "siding-calculator",
+    language: "ru",
+  },
+  {
+    slug: "siding-calculator",
+    language: "sv",
+  },
+  {
+    slug: "siding-calculator",
+    language: "th",
+  },
+  {
+    slug: "siding-calculator",
+    language: "tr",
+  },
+  {
+    slug: "siding-calculator",
+    language: "vi",
+  },
+  {
+    slug: "siding-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "siding-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "sign-in-sheet-generator",
     language: "ar",
   },
