@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore dello spazio di arresto",
+  "description": "Stima spazio di reazione, spazio di frenata e tempo totale di arresto da velocità, tempo di reazione e decelerazione. Inserisci km/h o mph e visualizza le distanze in metri e piedi."
+}

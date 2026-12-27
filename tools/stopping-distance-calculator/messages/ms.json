@@ -1,0 +1,21 @@
+{
+  "speed": "Kelajuan awal",
+  "unit": "Unit kelajuan",
+  "reaction": "Masa tindak balas",
+  "deceleration": "Nyahpecutan membrek",
+  "hint": "Masukkan pengurangan kelajuan setiap saat sebagai nilai positif.",
+  "positive": "Masukkan nombor lebih besar daripada sifar.",
+  "nonnegative": "Masukkan sifar atau nombor positif.",
+  "range": "Nilai di luar julat pengiraan.",
+  "clear": "Kosongkan",
+  "example": "Muat contoh",
+  "total": "Jumlah jarak berhenti",
+  "thinking": "Jarak tindak balas",
+  "braking": "Jarak membrek",
+  "time": "Masa hingga berhenti",
+  "empty": "Masukkan ketiga-tiga nilai untuk menganggarkan jarak berhenti.",
+  "note": "Mengandaikan membrek secara malar di jalan rata. Jarak sebenar berbeza; jangan gunakan anggaran ini untuk menetapkan jarak mengekori yang selamat.",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

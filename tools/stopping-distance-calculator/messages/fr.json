@@ -1,0 +1,21 @@
+{
+  "speed": "Vitesse initiale",
+  "unit": "Unité de vitesse",
+  "reaction": "Temps de réaction",
+  "deceleration": "Décélération au freinage",
+  "hint": "Indiquez la perte de vitesse par seconde en valeur positive.",
+  "positive": "Saisissez un nombre strictement positif.",
+  "nonnegative": "Saisissez zéro ou un nombre positif.",
+  "range": "Ces valeurs dépassent les limites du calcul.",
+  "clear": "Effacer",
+  "example": "Charger un exemple",
+  "total": "Distance d’arrêt totale",
+  "thinking": "Distance de réaction",
+  "braking": "Distance de freinage",
+  "time": "Temps d’arrêt",
+  "empty": "Renseignez les trois valeurs pour estimer la distance d’arrêt.",
+  "note": "Le calcul suppose une décélération constante sur route plane. La distance réelle peut varier. N’utilisez pas cette estimation pour déterminer la distance de sécurité.",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

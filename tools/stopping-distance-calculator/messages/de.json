@@ -1,0 +1,21 @@
+{
+  "speed": "Ausgangsgeschwindigkeit",
+  "unit": "Einheit der Geschwindigkeit",
+  "reaction": "Reaktionszeit",
+  "deceleration": "Bremsverzögerung",
+  "hint": "Gib als positive Zahl an, um wie viel die Geschwindigkeit pro Sekunde abnimmt.",
+  "positive": "Gib eine Zahl größer als null ein.",
+  "nonnegative": "Gib null oder eine positive Zahl ein.",
+  "range": "Die Werte liegen außerhalb des Rechenbereichs.",
+  "clear": "Leeren",
+  "example": "Beispiel laden",
+  "total": "Anhalteweg",
+  "thinking": "Reaktionsweg",
+  "braking": "Bremsweg",
+  "time": "Anhaltezeit",
+  "empty": "Gib alle drei Werte ein, um den Anhalteweg zu berechnen.",
+  "note": "Das Modell setzt eine konstante Bremsverzögerung auf ebener Straße voraus. Der tatsächliche Anhalteweg kann abweichen. Leite daraus keinen Sicherheitsabstand ab.",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

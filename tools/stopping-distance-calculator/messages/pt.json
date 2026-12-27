@@ -1,0 +1,21 @@
+{
+  "speed": "Velocidade inicial",
+  "unit": "Unidade de velocidade",
+  "reaction": "Tempo de reação",
+  "deceleration": "Desaceleração de frenagem",
+  "hint": "Informe como valor positivo a velocidade perdida a cada segundo.",
+  "positive": "Informe um número maior que zero.",
+  "nonnegative": "Informe zero ou um número positivo.",
+  "range": "Esses valores estão fora do intervalo de cálculo.",
+  "clear": "Limpar",
+  "example": "Carregar exemplo",
+  "total": "Distância total de parada",
+  "thinking": "Distância de reação",
+  "braking": "Distância de frenagem",
+  "time": "Tempo até parar",
+  "empty": "Informe os três valores para estimar a distância de parada.",
+  "note": "Supõe frenagem constante em terreno plano. As distâncias reais variam. Não use esta estimativa para definir uma distância segura de seguimento.",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

@@ -1,0 +1,21 @@
+{
+  "speed": "Başlangıç hızı",
+  "unit": "Hız birimi",
+  "reaction": "Tepki süresi",
+  "deceleration": "Frenleme yavaşlaması",
+  "hint": "Her saniye kaybedilen hızı pozitif değer olarak girin.",
+  "positive": "Sıfırdan büyük bir sayı girin.",
+  "nonnegative": "Sıfır veya pozitif bir sayı girin.",
+  "range": "Bu değerler hesaplama aralığının dışında.",
+  "clear": "Temizle",
+  "example": "Örneği yükle",
+  "total": "Toplam durma mesafesi",
+  "thinking": "Tepki mesafesi",
+  "braking": "Fren mesafesi",
+  "time": "Durma süresi",
+  "empty": "Durma mesafesini tahmin etmek için üç değeri de girin.",
+  "note": "Düz zeminde sabit frenleme varsayılır. Gerçek mesafeler değişir. Bu tahmini güvenli takip mesafesi belirlemek için kullanmayın.",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}

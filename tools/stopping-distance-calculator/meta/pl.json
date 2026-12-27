@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator drogi zatrzymania",
+  "description": "Oszacuj drogę reakcji, drogę hamowania i całkowity czas zatrzymania na podstawie prędkości, czasu reakcji i opóźnienia. Wpisz km/h lub mph i zobacz odległości w metrach i stopach."
+}

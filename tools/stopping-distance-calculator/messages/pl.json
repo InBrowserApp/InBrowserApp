@@ -1,0 +1,21 @@
+{
+  "speed": "Prędkość początkowa",
+  "unit": "Jednostka prędkości",
+  "reaction": "Czas reakcji",
+  "deceleration": "Opóźnienie hamowania",
+  "hint": "Wpisz utratę prędkości w każdej sekundzie jako wartość dodatnią.",
+  "positive": "Wpisz liczbę większą od zera.",
+  "nonnegative": "Wpisz zero lub liczbę dodatnią.",
+  "range": "Wartości wykraczają poza zakres obliczeń.",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "total": "Całkowita droga zatrzymania",
+  "thinking": "Droga reakcji",
+  "braking": "Droga hamowania",
+  "time": "Czas zatrzymania",
+  "empty": "Wpisz wszystkie trzy wartości, aby oszacować drogę zatrzymania.",
+  "note": "Zakłada stałe hamowanie na poziomej drodze. Rzeczywiste odległości są różne. Nie używaj tego wyniku do ustalania bezpiecznego odstępu.",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

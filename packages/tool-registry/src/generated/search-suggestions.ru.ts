@@ -6133,6 +6133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "stock-profit-calculator",
   },
   {
+    category: "science",
+    name: "Калькулятор остановочного пути",
+    slug: "stopping-distance-calculator",
+  },
+  {
     category: "time",
     name: "Секундомер",
     slug: "stopwatch",

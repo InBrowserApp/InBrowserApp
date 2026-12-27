@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de distância de parada",
+  "description": "Estime a distância de reação, a distância de frenagem e o tempo total de parada a partir da velocidade, tempo de reação e desaceleração. Informe km/h ou mph e veja distâncias em metros e pés."
+}

@@ -1,0 +1,21 @@
+{
+  "speed": "Starthastighet",
+  "unit": "Hastighetsenhet",
+  "reaction": "Reaktionstid",
+  "deceleration": "Bromsretardation",
+  "hint": "Ange hastighetsminskningen per sekund som ett positivt värde.",
+  "positive": "Ange ett tal större än noll.",
+  "nonnegative": "Ange noll eller ett positivt tal.",
+  "range": "Värdena ligger utanför beräkningsområdet.",
+  "clear": "Rensa",
+  "example": "Ladda exempel",
+  "total": "Total stoppsträcka",
+  "thinking": "Reaktionssträcka",
+  "braking": "Bromssträcka",
+  "time": "Tid till stopp",
+  "empty": "Ange alla tre värden för att uppskatta stoppsträckan.",
+  "note": "Förutsätter konstant bromsning på plan mark. Faktiska sträckor varierar. Använd inte uppskattningen för att bestämma ett säkert avstånd till framförvarande.",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

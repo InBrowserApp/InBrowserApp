@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de distancia de detención",
+  "description": "Estima la distancia de reacción, la distancia de frenado y el tiempo total de detención a partir de velocidad, tiempo de reacción y desaceleración. Introduce km/h o mph y consulta distancias en metros y pies."
+}

@@ -1,0 +1,21 @@
+{
+  "speed": "Velocidad inicial",
+  "unit": "Unidad de velocidad",
+  "reaction": "Tiempo de reacción",
+  "deceleration": "Desaceleración de frenado",
+  "hint": "Introduce como valor positivo la velocidad que se pierde cada segundo.",
+  "positive": "Introduce un número mayor que cero.",
+  "nonnegative": "Introduce cero o un número positivo.",
+  "range": "Estos valores están fuera del intervalo de cálculo.",
+  "clear": "Borrar",
+  "example": "Cargar ejemplo",
+  "total": "Distancia total de detención",
+  "thinking": "Distancia de reacción",
+  "braking": "Distancia de frenado",
+  "time": "Tiempo hasta detenerse",
+  "empty": "Introduce los tres valores para estimar la distancia de detención.",
+  "note": "Supone frenado constante en terreno llano. Las distancias reales varían. No uses esta estimación para fijar una distancia de seguridad.",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

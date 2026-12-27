@@ -1,0 +1,4 @@
+{
+  "name": "Kalkylator för stoppsträcka",
+  "description": "Uppskatta reaktionssträcka, bromssträcka och total stopptid från hastighet, reaktionstid och retardation. Ange km/h eller mph och se sträckor i meter och fot."
+}

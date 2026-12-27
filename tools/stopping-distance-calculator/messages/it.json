@@ -1,0 +1,21 @@
+{
+  "speed": "Velocità iniziale",
+  "unit": "Unità di velocità",
+  "reaction": "Tempo di reazione",
+  "deceleration": "Decelerazione di frenata",
+  "hint": "Inserisci come valore positivo la velocità persa ogni secondo.",
+  "positive": "Inserisci un numero maggiore di zero.",
+  "nonnegative": "Inserisci zero o un numero positivo.",
+  "range": "Questi valori sono fuori dall’intervallo di calcolo.",
+  "clear": "Cancella",
+  "example": "Carica esempio",
+  "total": "Spazio totale di arresto",
+  "thinking": "Spazio di reazione",
+  "braking": "Spazio di frenata",
+  "time": "Tempo di arresto",
+  "empty": "Inserisci tutti e tre i valori per stimare lo spazio di arresto.",
+  "note": "Presuppone frenata costante su terreno pianeggiante. Le distanze reali variano. Non usare questa stima per stabilire una distanza di sicurezza.",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

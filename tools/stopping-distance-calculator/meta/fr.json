@@ -1,0 +1,4 @@
+{
+  "name": "Calcul de la distance d’arrêt",
+  "description": "Estimez la distance de réaction, la distance de freinage et le temps d’arrêt selon la vitesse, le temps de réaction et la décélération. Résultats en mètres et en pieds."
+}
