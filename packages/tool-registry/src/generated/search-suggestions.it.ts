@@ -7023,6 +7023,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "white-noise-generator",
   },
   {
+    category: "math",
+    name: "Calcolatore del test dei ranghi con segno di Wilcoxon",
+    slug: "wilcoxon-signed-rank-test-calculator",
+  },
+  {
     category: "science",
     name: "Calcolatore della temperatura percepita dal vento",
     slug: "wind-chill-calculator",

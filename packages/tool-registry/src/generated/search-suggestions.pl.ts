@@ -7023,6 +7023,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "white-noise-generator",
   },
   {
+    category: "math",
+    name: "Kalkulator testu Wilcoxona dla par obserwacji",
+    slug: "wilcoxon-signed-rank-test-calculator",
+  },
+  {
     category: "science",
     name: "Kalkulator temperatury odczuwalnej przez wiatr",
     slug: "wind-chill-calculator",

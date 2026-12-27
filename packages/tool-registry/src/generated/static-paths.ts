@@ -129170,6 +129170,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "wilcoxon-signed-rank-test-calculator",
+    language: "ar",
+  },
+  {
+    slug: "wilcoxon-signed-rank-test-calculator",
+    language: "de",
+  },
+  {
+    slug: "wilcoxon-signed-rank-test-calculator",
+    language: "en",
+  },
+  {
+    slug: "wilcoxon-signed-rank-test-calculator",
+    language: "es",
+  },
+  {
+    slug: "wilcoxon-signed-rank-test-calculator",
+    language: "fr",
+  },
+  {
+    slug: "wilcoxon-signed-rank-test-calculator",
+    language: "he",
+  },
+  {
+    slug: "wilcoxon-signed-rank-test-calculator",
+    language: "hi",
+  },
+  {
+    slug: "wilcoxon-signed-rank-test-calculator",
+    language: "id",
+  },
+  {
+    slug: "wilcoxon-signed-rank-test-calculator",
+    language: "it",
+  },
+  {
+    slug: "wilcoxon-signed-rank-test-calculator",
+    language: "ja",
+  },
+  {
+    slug: "wilcoxon-signed-rank-test-calculator",
+    language: "ko",
+  },
+  {
+    slug: "wilcoxon-signed-rank-test-calculator",
+    language: "ms",
+  },
+  {
+    slug: "wilcoxon-signed-rank-test-calculator",
+    language: "nl",
+  },
+  {
+    slug: "wilcoxon-signed-rank-test-calculator",
+    language: "no",
+  },
+  {
+    slug: "wilcoxon-signed-rank-test-calculator",
+    language: "pl",
+  },
+  {
+    slug: "wilcoxon-signed-rank-test-calculator",
+    language: "pt",
+  },
+  {
+    slug: "wilcoxon-signed-rank-test-calculator",
+    language: "ru",
+  },
+  {
+    slug: "wilcoxon-signed-rank-test-calculator",
+    language: "sv",
+  },
+  {
+    slug: "wilcoxon-signed-rank-test-calculator",
+    language: "th",
+  },
+  {
+    slug: "wilcoxon-signed-rank-test-calculator",
+    language: "tr",
+  },
+  {
+    slug: "wilcoxon-signed-rank-test-calculator",
+    language: "vi",
+  },
+  {
+    slug: "wilcoxon-signed-rank-test-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "wilcoxon-signed-rank-test-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "wind-chill-calculator",
     language: "ar",
   },

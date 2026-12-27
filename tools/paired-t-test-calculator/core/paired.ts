@@ -1,4 +1,4 @@
-import { parseDecimalText } from "@workspace/localized-number"
+import { parsePairs } from "@workspace/localized-number/pairs"
 import { Decimal } from "decimal.js"
 import { pt, qt } from "lib-r-math.js"
 
@@ -8,43 +8,18 @@ export const example =
 // Keep sums and squared differences exact across the allowed range of
 // 32-character decimal inputs, even with large offsets or tiny changes.
 const D = Decimal.clone({ precision: 150 })
-const delimiter = /[\t;；؛]/
-
-function read(cell: string, lang: string) {
-  const raw = cell
-    .replace("−", "-")
-    .replace(/[０-９．，＋－]/g, (c) => c.normalize("NFKC"))
-  if (/[eE]/.test(raw)) return null
-  const parsed = parseDecimalText(raw, lang, { allowGrouping: false })
-  return parsed.kind === "valid" ? new D(parsed.value) : null
-}
 
 export function analyze(text: string, lang: string) {
-  if (text.length > 256000) return { error: "limit" } as const
-  let pairs = 0
+  const parsed = parsePairs(text, lang)
+  if (parsed.error) return parsed
+  const pairs = parsed.pairs.length
   let sum = new D(0)
   let squares = new D(0)
-  for (const [index, line] of text.split(/\r\n?|\n/).entries()) {
-    // Do not collapse an empty spreadsheet cell into its neighbor.
-    if (!line.trim() && !line.includes("\t")) continue
-    const cells = (
-      delimiter.test(line)
-        ? line.split(delimiter, 3)
-        : line.trim().split(/[ 　]+/, 3)
-    ).map((cell) => cell.trim())
-    if (pairs === 5000 || cells.some((cell) => cell.length > 32))
-      return { error: "limit" } as const
-    const invalid = { error: "invalid", row: index + 1 } as const
-    if (cells.length !== 2) return invalid
-    const before = read(cells[0]!, lang)
-    const after = read(cells[1]!, lang)
-    if (!before || !after) return invalid
-    const delta = after.minus(before)
+  for (const [before, after] of parsed.pairs) {
+    const delta = new D(after).minus(before)
     sum = sum.plus(delta)
     squares = squares.plus(delta.times(delta))
-    pairs++
   }
-  if (!pairs) return { error: "empty" } as const
   if (pairs < 2) return { error: "few" } as const
   const df = pairs - 1
   const numerator = squares.times(pairs).minus(sum.times(sum))

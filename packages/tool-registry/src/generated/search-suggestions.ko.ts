@@ -7023,6 +7023,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "white-noise-generator",
   },
   {
+    category: "math",
+    name: "Wilcoxon 부호순위 검정 계산기",
+    slug: "wilcoxon-signed-rank-test-calculator",
+  },
+  {
     category: "science",
     name: "바람 냉각 지수 계산기",
     slug: "wind-chill-calculator",

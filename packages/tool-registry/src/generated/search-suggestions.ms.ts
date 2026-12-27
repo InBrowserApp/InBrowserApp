@@ -7023,6 +7023,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "white-noise-generator",
   },
   {
+    category: "math",
+    name: "Kalkulator Ujian Pangkat Bertanda Wilcoxon",
+    slug: "wilcoxon-signed-rank-test-calculator",
+  },
+  {
     category: "science",
     name: "Kalkulator Kesejukan Angin",
     slug: "wind-chill-calculator",

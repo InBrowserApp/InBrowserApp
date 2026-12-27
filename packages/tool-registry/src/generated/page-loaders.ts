@@ -1791,6 +1791,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/whirlpool-hash-text-or-file/page"),
   "white-balance": () => import("@tool/white-balance/page"),
   "white-noise-generator": () => import("@tool/white-noise-generator/page"),
+  "wilcoxon-signed-rank-test-calculator": () =>
+    import("@tool/wilcoxon-signed-rank-test-calculator/page"),
   "wind-chill-calculator": () => import("@tool/wind-chill-calculator/page"),
   "wind-rose-generator": () => import("@tool/wind-rose-generator/page"),
   "wkt-geojson-converter": () => import("@tool/wkt-geojson-converter/page"),

@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de la prueba de rangos con signo de Wilcoxon",
+  "description": "Pega datos emparejados de antes y después para calcular el estadístico de Wilcoxon, las sumas de rangos positivos y negativos y un valor p bilateral."
+}

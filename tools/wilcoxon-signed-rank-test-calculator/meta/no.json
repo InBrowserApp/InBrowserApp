@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator for Wilcoxons fortegnede rangtest",
+  "description": "Lim inn parede før- og ettermålinger for å beregne Wilcoxon-statistikken, positive og negative rangsummer og en tosidig p-verdi."
+}

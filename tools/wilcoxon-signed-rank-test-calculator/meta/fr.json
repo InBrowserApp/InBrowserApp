@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur du test des rangs signés de Wilcoxon",
+  "description": "Collez des données appariées avant et après pour calculer la statistique de Wilcoxon, les sommes des rangs positifs et négatifs et une valeur p bilatérale."
+}

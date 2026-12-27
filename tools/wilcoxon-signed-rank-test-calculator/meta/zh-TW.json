@@ -1,0 +1,4 @@
+{
+  "name": "Wilcoxon 符號等級檢定計算機",
+  "description": "貼上成對的前後資料，計算 Wilcoxon 符號等級統計量、正負等級和及雙尾 p 值。"
+}
