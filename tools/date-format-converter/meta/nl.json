@@ -1,0 +1,4 @@
+{
+  "name": "Datumnotatie omzetten",
+  "description": "Zet een kolom datums om tussen DD/MM/YYYY, MM/DD/YYYY, YYYY-MM-DD en andere formaten. Controleer dubbelzinnige datums, behoud lege rijen en kopieer of download het resultaat."
+}

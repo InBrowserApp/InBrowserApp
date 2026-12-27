@@ -1,0 +1,23 @@
+{
+  "order": "Ordre d’entrée",
+  "auto": "Automatique",
+  "dmy": "Jour, mois, année",
+  "mdy": "Mois, jour, année",
+  "ymd": "Année, mois, jour",
+  "format": "Format de sortie",
+  "long": "Date longue",
+  "input": "Dates d’origine",
+  "output": "Dates converties",
+  "hint": "Une date numérique par ligne. Utilisez une année à quatre chiffres et séparez les éléments par /, - ou un point.",
+  "ambiguous": "La ligne {line} peut désigner deux dates. Choisissez le jour ou le mois en premier.",
+  "compact": "La ligne {line} contient huit chiffres. Choisissez l’ordre d’entrée pour lire les dates sans séparateurs.",
+  "invalid": "Vérifiez la ligne {line}. Saisissez une date valide dans l’ordre choisi, sans heure.",
+  "limit": "Utilisez au maximum 10 000 lignes et 200 000 caractères à la fois.",
+  "count": "Dates converties : {count}",
+  "clear": "Effacer",
+  "example": "Charger un exemple",
+  "copy": "Copier les dates",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "download": "Télécharger le TXT"
+}

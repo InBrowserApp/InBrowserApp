@@ -1,0 +1,23 @@
+{
+  "order": "Input order",
+  "auto": "Automatic",
+  "dmy": "Day, month, year",
+  "mdy": "Month, day, year",
+  "ymd": "Year, month, day",
+  "format": "Output format",
+  "long": "Long date",
+  "input": "Original dates",
+  "output": "Converted dates",
+  "hint": "One numeric date per line. Use a four-digit year and separate the parts with /, - or a dot.",
+  "ambiguous": "Line {line} could mean two different dates. Choose day first or month first.",
+  "compact": "Line {line} has eight digits. Choose the input order to read dates without separators.",
+  "invalid": "Check line {line}. Enter a valid date in the selected order without a time.",
+  "limit": "Use up to 10,000 rows and 200,000 characters at a time.",
+  "count": "Dates converted: {count}",
+  "clear": "Clear",
+  "example": "Load example",
+  "copy": "Copy dates",
+  "copied": "Copied",
+  "failed": "Couldn’t copy",
+  "download": "Download TXT"
+}

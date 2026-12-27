@@ -1,0 +1,23 @@
+{
+  "order": "Inndatarekkefølge",
+  "auto": "Automatisk",
+  "dmy": "Dag, måned, år",
+  "mdy": "Måned, dag, år",
+  "ymd": "År, måned, dag",
+  "format": "Utdataformat",
+  "long": "Lang dato",
+  "input": "Opprinnelige datoer",
+  "output": "Konverterte datoer",
+  "hint": "Én numerisk dato per linje. Bruk firesifret år og skill delene med /, - eller punktum.",
+  "ambiguous": "Linje {line} kan bety to datoer. Velg dag eller måned først.",
+  "compact": "Linje {line} har åtte sifre. Velg inndatarekkefølge for datoer uten skilletegn.",
+  "invalid": "Kontroller linje {line}. Skriv inn en gyldig dato i valgt rekkefølge uten klokkeslett.",
+  "limit": "Bruk opptil 10 000 rader og 200 000 tegn om gangen.",
+  "count": "Konverterte datoer: {count}",
+  "clear": "Tøm",
+  "example": "Last inn eksempel",
+  "copy": "Kopier datoer",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke kopiere",
+  "download": "Last ned TXT"
+}

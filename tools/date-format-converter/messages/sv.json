@@ -1,0 +1,23 @@
+{
+  "order": "Indataordning",
+  "auto": "Automatisk",
+  "dmy": "Dag, månad, år",
+  "mdy": "Månad, dag, år",
+  "ymd": "År, månad, dag",
+  "format": "Utdataformat",
+  "long": "Långt datum",
+  "input": "Ursprungliga datum",
+  "output": "Konverterade datum",
+  "hint": "Ett numeriskt datum per rad. Använd fyrsiffrigt år och skilj delarna med /, - eller punkt.",
+  "ambiguous": "Rad {line} kan betyda två datum. Välj dag eller månad först.",
+  "compact": "Rad {line} har åtta siffror. Välj indataordning för datum utan avgränsare.",
+  "invalid": "Kontrollera rad {line}. Ange ett giltigt datum i vald ordning utan tid.",
+  "limit": "Använd högst 10 000 rader och 200 000 tecken åt gången.",
+  "count": "Konverterade datum: {count}",
+  "clear": "Rensa",
+  "example": "Ladda exempel",
+  "copy": "Kopiera datum",
+  "copied": "Kopierat",
+  "failed": "Kunde inte kopiera",
+  "download": "Ladda ner TXT"
+}

@@ -1679,6 +1679,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "日期格式轉換器",
+    slug: "date-format-converter",
+  },
+  {
+    category: "time",
     name: "日期清單產生器",
     slug: "date-list-generator",
   },

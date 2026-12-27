@@ -1,0 +1,4 @@
+{
+  "name": "Tarih Biçimi Dönüştürücü",
+  "description": "Bir tarih sütununu DD/MM/YYYY, MM/DD/YYYY, YYYY-MM-DD ve diğer biçimler arasında dönüştürün. Belirsiz tarihleri kontrol edin, boş satırları koruyun ve sonucu kopyalayın veya indirin."
+}

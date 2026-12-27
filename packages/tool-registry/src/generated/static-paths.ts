@@ -30822,6 +30822,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "date-format-converter",
+    language: "ar",
+  },
+  {
+    slug: "date-format-converter",
+    language: "de",
+  },
+  {
+    slug: "date-format-converter",
+    language: "en",
+  },
+  {
+    slug: "date-format-converter",
+    language: "es",
+  },
+  {
+    slug: "date-format-converter",
+    language: "fr",
+  },
+  {
+    slug: "date-format-converter",
+    language: "he",
+  },
+  {
+    slug: "date-format-converter",
+    language: "hi",
+  },
+  {
+    slug: "date-format-converter",
+    language: "id",
+  },
+  {
+    slug: "date-format-converter",
+    language: "it",
+  },
+  {
+    slug: "date-format-converter",
+    language: "ja",
+  },
+  {
+    slug: "date-format-converter",
+    language: "ko",
+  },
+  {
+    slug: "date-format-converter",
+    language: "ms",
+  },
+  {
+    slug: "date-format-converter",
+    language: "nl",
+  },
+  {
+    slug: "date-format-converter",
+    language: "no",
+  },
+  {
+    slug: "date-format-converter",
+    language: "pl",
+  },
+  {
+    slug: "date-format-converter",
+    language: "pt",
+  },
+  {
+    slug: "date-format-converter",
+    language: "ru",
+  },
+  {
+    slug: "date-format-converter",
+    language: "sv",
+  },
+  {
+    slug: "date-format-converter",
+    language: "th",
+  },
+  {
+    slug: "date-format-converter",
+    language: "tr",
+  },
+  {
+    slug: "date-format-converter",
+    language: "vi",
+  },
+  {
+    slug: "date-format-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "date-format-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "date-list-generator",
     language: "ar",
   },

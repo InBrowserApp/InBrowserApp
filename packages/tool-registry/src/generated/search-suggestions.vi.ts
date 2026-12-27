@@ -1679,6 +1679,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Công cụ chuyển đổi định dạng ngày",
+    slug: "date-format-converter",
+  },
+  {
+    category: "time",
     name: "Tạo danh sách ngày",
     slug: "date-list-generator",
   },

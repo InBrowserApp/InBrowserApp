@@ -1,0 +1,4 @@
+{
+  "name": "Date Format Converter",
+  "description": "Convert a column of dates between DD/MM/YYYY, MM/DD/YYYY, YYYY-MM-DD and other formats. Check ambiguous dates, preserve blank rows and copy or download the result."
+}

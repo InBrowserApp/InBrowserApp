@@ -1679,6 +1679,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "날짜 형식 변환기",
+    slug: "date-format-converter",
+  },
+  {
+    category: "time",
     name: "날짜 목록 생성기",
     slug: "date-list-generator",
   },

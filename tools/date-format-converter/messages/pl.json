@@ -1,0 +1,23 @@
+{
+  "order": "Kolejność wejściowa",
+  "auto": "Automatyczna",
+  "dmy": "Dzień, miesiąc, rok",
+  "mdy": "Miesiąc, dzień, rok",
+  "ymd": "Rok, miesiąc, dzień",
+  "format": "Format wyjściowy",
+  "long": "Data długa",
+  "input": "Daty oryginalne",
+  "output": "Daty przekonwertowane",
+  "hint": "Jedna data liczbowa na wiersz. Użyj czterocyfrowego roku i oddziel części za pomocą /, - lub kropki.",
+  "ambiguous": "Wiersz {line} może oznaczać dwie daty. Wybierz dzień lub miesiąc na początku.",
+  "compact": "Wiersz {line} ma osiem cyfr. Wybierz kolejność wejściową dla dat bez separatorów.",
+  "invalid": "Sprawdź wiersz {line}. Wpisz prawidłową datę w wybranej kolejności bez godziny.",
+  "limit": "Użyj jednorazowo do 10 000 wierszy i 200 000 znaków.",
+  "count": "Przekonwertowane daty: {count}",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "copy": "Kopiuj daty",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "download": "Pobierz TXT"
+}

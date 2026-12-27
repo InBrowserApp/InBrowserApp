@@ -43784,6 +43784,141 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "date-format-converter",
+    category: "time",
+    secondaryCategories: ["spreadsheet"],
+    icon: "calendar-days",
+    tags: [
+      "date format converter",
+      "bulk dates",
+      "reformat dates",
+      "date column",
+      "DD/MM/YYYY",
+      "MM/DD/YYYY",
+      "YYYY-MM-DD",
+      "YYYYMMDD",
+      "ISO 8601",
+      "spreadsheet",
+    ],
+    locales: {
+      ar: {
+        name: "محول تنسيق التاريخ",
+        description:
+          "حوّل عمودًا من التواريخ بين DD/MM/YYYY وMM/DD/YYYY وYYYY-MM-DD وتنسيقات أخرى. تحقق من التواريخ الملتبسة واحتفظ بالصفوف الفارغة وانسخ النتيجة أو نزّلها.",
+      },
+      de: {
+        name: "Datumsformat umwandeln",
+        description:
+          "Wandle eine Datumsspalte zwischen DD/MM/YYYY, MM/DD/YYYY, YYYY-MM-DD und anderen Formaten um. Prüfe mehrdeutige Daten, erhalte Leerzeilen und kopiere oder lade das Ergebnis herunter.",
+      },
+      en: {
+        name: "Date Format Converter",
+        description:
+          "Convert a column of dates between DD/MM/YYYY, MM/DD/YYYY, YYYY-MM-DD and other formats. Check ambiguous dates, preserve blank rows and copy or download the result.",
+      },
+      es: {
+        name: "Conversor de formato de fecha",
+        description:
+          "Convierte una columna de fechas entre DD/MM/YYYY, MM/DD/YYYY, YYYY-MM-DD y otros formatos. Comprueba fechas ambiguas, conserva filas vacías y copia o descarga el resultado.",
+      },
+      fr: {
+        name: "Convertisseur de format de date",
+        description:
+          "Convertissez une colonne de dates entre DD/MM/YYYY, MM/DD/YYYY, YYYY-MM-DD et d’autres formats. Vérifiez les dates ambiguës, conservez les lignes vides et copiez ou téléchargez le résultat.",
+      },
+      he: {
+        name: "ממיר פורמט תאריך",
+        description:
+          "המרת עמודת תאריכים בין DD/MM/YYYY, MM/DD/YYYY, YYYY-MM-DD ופורמטים נוספים. אפשר לבדוק תאריכים דו־משמעיים, לשמור שורות ריקות ולהעתיק או להוריד את התוצאה.",
+      },
+      hi: {
+        name: "तारीख फ़ॉर्मैट कन्वर्टर",
+        description:
+          "तारीखों के कॉलम को DD/MM/YYYY, MM/DD/YYYY, YYYY-MM-DD और दूसरे फ़ॉर्मैट में बदलें। अस्पष्ट तारीखें जांचें, खाली पंक्तियां बनाए रखें और परिणाम कॉपी या डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter Format Tanggal",
+        description:
+          "Konversi kolom tanggal antara DD/MM/YYYY, MM/DD/YYYY, YYYY-MM-DD, dan format lainnya. Periksa tanggal ambigu, pertahankan baris kosong, lalu salin atau unduh hasilnya.",
+      },
+      it: {
+        name: "Convertitore di formato data",
+        description:
+          "Converti una colonna di date tra DD/MM/YYYY, MM/DD/YYYY, YYYY-MM-DD e altri formati. Controlla le date ambigue, conserva le righe vuote e copia o scarica il risultato.",
+      },
+      ja: {
+        name: "日付形式変換ツール",
+        description:
+          "日付の列を DD/MM/YYYY、MM/DD/YYYY、YYYY-MM-DD などの形式に変換。曖昧な日付を確認し、空行を保ったままコピーまたはダウンロードできます。",
+      },
+      ko: {
+        name: "날짜 형식 변환기",
+        description:
+          "날짜 열을 DD/MM/YYYY, MM/DD/YYYY, YYYY-MM-DD 등으로 변환하세요. 모호한 날짜를 확인하고 빈 행을 유지한 채 결과를 복사하거나 다운로드합니다.",
+      },
+      ms: {
+        name: "Penukar Format Tarikh",
+        description:
+          "Tukar lajur tarikh antara DD/MM/YYYY, MM/DD/YYYY, YYYY-MM-DD dan format lain. Semak tarikh yang samar, kekalkan baris kosong dan salin atau muat turun hasilnya.",
+      },
+      nl: {
+        name: "Datumnotatie omzetten",
+        description:
+          "Zet een kolom datums om tussen DD/MM/YYYY, MM/DD/YYYY, YYYY-MM-DD en andere formaten. Controleer dubbelzinnige datums, behoud lege rijen en kopieer of download het resultaat.",
+      },
+      no: {
+        name: "Konverter datoformat",
+        description:
+          "Konverter en datokolonne mellom DD/MM/YYYY, MM/DD/YYYY, YYYY-MM-DD og andre formater. Kontroller tvetydige datoer, behold tomme rader og kopier eller last ned resultatet.",
+      },
+      pl: {
+        name: "Konwerter formatu dat",
+        description:
+          "Konwertuj kolumnę dat między DD/MM/YYYY, MM/DD/YYYY, YYYY-MM-DD i innymi formatami. Sprawdź niejednoznaczne daty, zachowaj puste wiersze i skopiuj lub pobierz wynik.",
+      },
+      pt: {
+        name: "Conversor de formato de data",
+        description:
+          "Converta uma coluna de datas entre DD/MM/YYYY, MM/DD/YYYY, YYYY-MM-DD e outros formatos. Confira datas ambíguas, preserve linhas vazias e copie ou baixe o resultado.",
+      },
+      ru: {
+        name: "Конвертер формата дат",
+        description:
+          "Преобразуйте столбец дат между DD/MM/YYYY, MM/DD/YYYY, YYYY-MM-DD и другими форматами. Проверяйте неоднозначные даты, сохраняйте пустые строки и копируйте или скачивайте результат.",
+      },
+      sv: {
+        name: "Konvertera datumformat",
+        description:
+          "Konvertera en datumkolumn mellan DD/MM/YYYY, MM/DD/YYYY, YYYY-MM-DD och andra format. Kontrollera tvetydiga datum, behåll tomma rader och kopiera eller ladda ner resultatet.",
+      },
+      th: {
+        name: "เครื่องแปลงรูปแบบวันที่",
+        description:
+          "แปลงคอลัมน์วันที่ระหว่าง DD/MM/YYYY, MM/DD/YYYY, YYYY-MM-DD และรูปแบบอื่น ตรวจสอบวันที่กำกวม เก็บแถวว่างไว้ และคัดลอกหรือดาวน์โหลดผลลัพธ์",
+      },
+      tr: {
+        name: "Tarih Biçimi Dönüştürücü",
+        description:
+          "Bir tarih sütununu DD/MM/YYYY, MM/DD/YYYY, YYYY-MM-DD ve diğer biçimler arasında dönüştürün. Belirsiz tarihleri kontrol edin, boş satırları koruyun ve sonucu kopyalayın veya indirin.",
+      },
+      vi: {
+        name: "Công cụ chuyển đổi định dạng ngày",
+        description:
+          "Chuyển một cột ngày giữa DD/MM/YYYY, MM/DD/YYYY, YYYY-MM-DD và các định dạng khác. Kiểm tra ngày dễ nhầm, giữ hàng trống và sao chép hoặc tải kết quả.",
+      },
+      "zh-CN": {
+        name: "日期格式转换器",
+        description:
+          "将一列日期在 DD/MM/YYYY、MM/DD/YYYY、YYYY-MM-DD 等格式之间转换。检查有歧义的日期，保留空行并复制或下载结果。",
+      },
+      "zh-TW": {
+        name: "日期格式轉換器",
+        description:
+          "將一欄日期在 DD/MM/YYYY、MM/DD/YYYY、YYYY-MM-DD 等格式之間轉換。檢查有歧義的日期，保留空白列並複製或下載結果。",
+      },
+    },
+  },
+  {
     slug: "date-list-generator",
     category: "time",
     icon: "calendar-days",

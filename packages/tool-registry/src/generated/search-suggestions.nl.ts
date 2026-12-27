@@ -1679,6 +1679,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Datumnotatie omzetten",
+    slug: "date-format-converter",
+  },
+  {
+    category: "time",
     name: "Datumlijst maken",
     slug: "date-list-generator",
   },

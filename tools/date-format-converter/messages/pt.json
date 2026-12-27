@@ -1,0 +1,23 @@
+{
+  "order": "Ordem de entrada",
+  "auto": "Automática",
+  "dmy": "Dia, mês, ano",
+  "mdy": "Mês, dia, ano",
+  "ymd": "Ano, mês, dia",
+  "format": "Formato de saída",
+  "long": "Data por extenso",
+  "input": "Datas originais",
+  "output": "Datas convertidas",
+  "hint": "Uma data numérica por linha. Use um ano de quatro dígitos e separe as partes com /, - ou ponto.",
+  "ambiguous": "A linha {line} pode indicar duas datas. Escolha dia ou mês primeiro.",
+  "compact": "A linha {line} tem oito dígitos. Escolha a ordem de entrada para ler datas sem separadores.",
+  "invalid": "Verifique a linha {line}. Insira uma data válida na ordem selecionada, sem horário.",
+  "limit": "Use até 10.000 linhas e 200.000 caracteres por vez.",
+  "count": "Datas convertidas: {count}",
+  "clear": "Limpar",
+  "example": "Carregar exemplo",
+  "copy": "Copiar datas",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar",
+  "download": "Baixar TXT"
+}

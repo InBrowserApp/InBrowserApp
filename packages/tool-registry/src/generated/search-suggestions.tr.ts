@@ -1679,6 +1679,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Tarih Biçimi Dönüştürücü",
+    slug: "date-format-converter",
+  },
+  {
+    category: "time",
     name: "Tarih Listesi Oluşturucu",
     slug: "date-list-generator",
   },

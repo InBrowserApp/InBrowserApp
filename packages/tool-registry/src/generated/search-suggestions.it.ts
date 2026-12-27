@@ -1679,6 +1679,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Convertitore di formato data",
+    slug: "date-format-converter",
+  },
+  {
+    category: "time",
     name: "Generatore di elenchi di date",
     slug: "date-list-generator",
   },

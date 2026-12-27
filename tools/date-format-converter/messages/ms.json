@@ -1,0 +1,23 @@
+{
+  "order": "Susunan input",
+  "auto": "Automatik",
+  "dmy": "Hari, bulan, tahun",
+  "mdy": "Bulan, hari, tahun",
+  "ymd": "Tahun, bulan, hari",
+  "format": "Format output",
+  "long": "Tarikh panjang",
+  "input": "Tarikh asal",
+  "output": "Tarikh ditukar",
+  "hint": "Satu tarikh berangka setiap baris. Gunakan tahun empat digit dan pisahkan bahagian dengan /, - atau titik.",
+  "ambiguous": "Baris {line} boleh bermaksud dua tarikh berbeza. Pilih hari atau bulan dahulu.",
+  "compact": "Baris {line} mempunyai lapan digit. Pilih susunan input untuk membaca tarikh tanpa pemisah.",
+  "invalid": "Semak baris {line}. Masukkan tarikh sah mengikut susunan yang dipilih tanpa masa.",
+  "limit": "Gunakan sehingga 10,000 baris dan 200,000 aksara pada satu masa.",
+  "count": "Tarikh ditukar: {count}",
+  "clear": "Kosongkan",
+  "example": "Muat contoh",
+  "copy": "Salin tarikh",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "download": "Muat turun TXT"
+}

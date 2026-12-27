@@ -1,0 +1,4 @@
+{
+  "name": "日期格式转换器",
+  "description": "将一列日期在 DD/MM/YYYY、MM/DD/YYYY、YYYY-MM-DD 等格式之间转换。检查有歧义的日期，保留空行并复制或下载结果。"
+}

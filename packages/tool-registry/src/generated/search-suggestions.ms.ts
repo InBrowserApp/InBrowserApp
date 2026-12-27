@@ -1679,6 +1679,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Penukar Format Tarikh",
+    slug: "date-format-converter",
+  },
+  {
+    category: "time",
     name: "Penjana Senarai Tarikh",
     slug: "date-list-generator",
   },

@@ -1,0 +1,23 @@
+{
+  "order": "Ordine di input",
+  "auto": "Automatico",
+  "dmy": "Giorno, mese, anno",
+  "mdy": "Mese, giorno, anno",
+  "ymd": "Anno, mese, giorno",
+  "format": "Formato di output",
+  "long": "Data estesa",
+  "input": "Date originali",
+  "output": "Date convertite",
+  "hint": "Una data numerica per riga. Usa un anno di quattro cifre e separa le parti con /, - o un punto.",
+  "ambiguous": "La riga {line} può indicare due date. Scegli se mettere prima il giorno o il mese.",
+  "compact": "La riga {line} ha otto cifre. Scegli l’ordine di input per leggere le date senza separatori.",
+  "invalid": "Controlla la riga {line}. Inserisci una data valida nell’ordine selezionato, senza ora.",
+  "limit": "Usa al massimo 10.000 righe e 200.000 caratteri alla volta.",
+  "count": "Date convertite: {count}",
+  "clear": "Cancella",
+  "example": "Carica esempio",
+  "copy": "Copia date",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita",
+  "download": "Scarica TXT"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ chuyển đổi định dạng ngày",
+  "description": "Chuyển một cột ngày giữa DD/MM/YYYY, MM/DD/YYYY, YYYY-MM-DD và các định dạng khác. Kiểm tra ngày dễ nhầm, giữ hàng trống và sao chép hoặc tải kết quả."
+}

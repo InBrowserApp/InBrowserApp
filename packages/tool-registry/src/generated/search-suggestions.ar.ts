@@ -1679,6 +1679,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "محول تنسيق التاريخ",
+    slug: "date-format-converter",
+  },
+  {
+    category: "time",
     name: "منشئ قائمة التواريخ",
     slug: "date-list-generator",
   },

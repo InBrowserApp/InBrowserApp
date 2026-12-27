@@ -1,0 +1,23 @@
+{
+  "order": "Thứ tự đầu vào",
+  "auto": "Tự động",
+  "dmy": "Ngày, tháng, năm",
+  "mdy": "Tháng, ngày, năm",
+  "ymd": "Năm, tháng, ngày",
+  "format": "Định dạng đầu ra",
+  "long": "Ngày dạng dài",
+  "input": "Ngày gốc",
+  "output": "Ngày đã chuyển đổi",
+  "hint": "Mỗi dòng một ngày bằng số. Dùng năm bốn chữ số và ngăn cách các phần bằng /, - hoặc dấu chấm.",
+  "ambiguous": "Dòng {line} có thể mang hai ngày khác nhau. Hãy chọn ngày trước hoặc tháng trước.",
+  "compact": "Dòng {line} có tám chữ số. Hãy chọn thứ tự đầu vào để đọc ngày không có dấu phân cách.",
+  "invalid": "Kiểm tra dòng {line}. Nhập ngày hợp lệ theo thứ tự đã chọn và không kèm giờ.",
+  "limit": "Mỗi lần dùng tối đa 10.000 hàng và 200.000 ký tự.",
+  "count": "Ngày đã chuyển đổi: {count}",
+  "clear": "Xóa",
+  "example": "Tải ví dụ",
+  "copy": "Sao chép ngày",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại",
+  "download": "Tải TXT"
+}

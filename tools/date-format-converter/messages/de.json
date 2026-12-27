@@ -1,0 +1,23 @@
+{
+  "order": "Eingabereihenfolge",
+  "auto": "Automatisch",
+  "dmy": "Tag, Monat, Jahr",
+  "mdy": "Monat, Tag, Jahr",
+  "ymd": "Jahr, Monat, Tag",
+  "format": "Ausgabeformat",
+  "long": "Langes Datum",
+  "input": "Ursprüngliche Daten",
+  "output": "Umgewandelte Daten",
+  "hint": "Ein numerisches Datum pro Zeile. Verwende ein vierstelliges Jahr und trenne die Teile mit /, - oder einem Punkt.",
+  "ambiguous": "Zeile {line} kann zwei Daten bedeuten. Wähle Tag oder Monat zuerst.",
+  "compact": "Zeile {line} hat acht Ziffern. Wähle die Eingabereihenfolge für Daten ohne Trennzeichen.",
+  "invalid": "Prüfe Zeile {line}. Gib ein gültiges Datum in der gewählten Reihenfolge ohne Uhrzeit ein.",
+  "limit": "Verwende höchstens 10.000 Zeilen und 200.000 Zeichen gleichzeitig.",
+  "count": "Umgewandelte Daten: {count}",
+  "clear": "Leeren",
+  "example": "Beispiel laden",
+  "copy": "Daten kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "download": "TXT herunterladen"
+}
