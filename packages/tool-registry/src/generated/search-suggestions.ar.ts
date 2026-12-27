@@ -1374,6 +1374,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "حاسبة سرعة السباحة الحرجة",
+    slug: "critical-swim-speed-calculator",
+  },
+  {
+    category: "time",
     name: "مولد تعبيرات Cron",
     slug: "cron-expression-generator",
   },

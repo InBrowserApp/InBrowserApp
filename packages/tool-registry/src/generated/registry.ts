@@ -36998,6 +36998,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "critical-swim-speed-calculator",
+    category: "time",
+    secondaryCategories: ["games"],
+    icon: "waves-ladder",
+    tags: [
+      "critical swim speed",
+      "CSS swim calculator",
+      "critical swimming speed",
+      "400 200 swim test",
+      "threshold swim pace",
+      "swim training",
+      "triathlon swimming",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة سرعة السباحة الحرجة",
+        description:
+          "قدّر سرعة السباحة الحرجة (CSS) من اختبارَي 400 و200. احصل على الوتيرة لكل 100 متر أو ياردة وانسخ أزمنة التكرارات.",
+      },
+      de: {
+        name: "CSS-Rechner fürs Schwimmen",
+        description:
+          "Schätze deine kritische Schwimmgeschwindigkeit (CSS) anhand deiner Schwimmzeiten über 400 und 200. Erhalte dein Tempo pro 100 Meter oder Yards und kopiere Zielzeiten für Wiederholungen.",
+      },
+      en: {
+        name: "Critical Swim Speed Calculator",
+        description:
+          "Estimate your critical swim speed (CSS) from 400 and 200 time trials. Get your pace per 100 metres or yards and copy target times for swim repeats.",
+      },
+      es: {
+        name: "Calculadora de velocidad crítica de natación",
+        description:
+          "Estima tu velocidad crítica de natación (CSS) a partir de pruebas cronometradas de 400 y 200. Obtén tu ritmo por 100 metros o yardas y copia los tiempos objetivo para tus repeticiones.",
+      },
+      fr: {
+        name: "Calculateur de vitesse critique de nage",
+        description:
+          "Estimez votre vitesse critique de nage (CSS) à partir de deux tests chronométrés sur 400 et 200. Obtenez votre allure par 100 mètres ou yards et copiez les temps cibles pour vos répétitions.",
+      },
+      he: {
+        name: "מחשבון מהירות שחייה קריטית",
+        description:
+          "הערכת מהירות שחייה קריטית (CSS) ממבחני זמן ל־400 ול־200. קבלו קצב ל־100 מטר או יארד והעתיקו זמני יעד לחזרות.",
+      },
+      hi: {
+        name: "क्रिटिकल स्विम स्पीड कैलकुलेटर",
+        description:
+          "400 और 200 की टाइम ट्रायल से अपनी क्रिटिकल स्विम स्पीड (CSS) का अनुमान लगाएँ। प्रति 100 मीटर या यार्ड गति पाएँ और दोहराव के लक्ष्य समय कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Kecepatan Renang Kritis",
+        description:
+          "Perkirakan kecepatan renang kritis (CSS) dari uji waktu 400 dan 200. Dapatkan pace per 100 meter atau yard dan salin target waktu untuk renang berulang.",
+      },
+      it: {
+        name: "Calcolatore della velocità critica di nuoto",
+        description:
+          "Stima la velocità critica di nuoto (CSS) con due prove a cronometro sui 400 e 200. Ottieni il passo per 100 metri o iarde e copia i tempi obiettivo per le ripetute.",
+      },
+      ja: {
+        name: "クリティカルスイムスピード計算機",
+        description:
+          "400と200のタイムトライアルからクリティカルスイムスピード（CSS）を推定。100メートルまたはヤードあたりのペースと反復練習の目標タイムを確認できます。",
+      },
+      ko: {
+        name: "임계 수영 속도 계산기",
+        description:
+          "400과 200 타임 트라이얼로 임계 수영 속도(CSS)를 추정하고 100미터 또는 야드당 페이스와 반복 훈련 목표 시간을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Kelajuan Renang Kritikal",
+        description:
+          "Anggarkan kelajuan renang kritikal (CSS) daripada ujian masa 400 dan 200. Dapatkan pace setiap 100 meter atau ela dan salin sasaran masa ulangan.",
+      },
+      nl: {
+        name: "Kritische zwemsnelheid berekenen",
+        description:
+          "Schat je kritische zwemsnelheid (CSS) met tijdtesten over 400 en 200. Bekijk je tempo per 100 meter of yard en kopieer doeltijden voor herhalingen.",
+      },
+      no: {
+        name: "Kalkulator for kritisk svømmehastighet",
+        description:
+          "Beregn et anslag for kritisk svømmehastighet (CSS) fra tidstester på 400 og 200 meter eller yards. Få tempo per 100 meter eller yards og kopier intervalltidene.",
+      },
+      pl: {
+        name: "Kalkulator krytycznej prędkości pływania",
+        description:
+          "Oszacuj krytyczną prędkość pływania (CSS) na podstawie prób na 400 i 200. Uzyskaj tempo na 100 metrów lub jardów i skopiuj czasy docelowe odcinków.",
+      },
+      pt: {
+        name: "Calculadora de velocidade crítica de natação",
+        description:
+          "Estime sua velocidade crítica de natação (CSS) com testes cronometrados de 400 e 200. Veja seu ritmo por 100 metros ou jardas e copie os tempos-alvo das repetições.",
+      },
+      ru: {
+        name: "Калькулятор критической скорости плавания",
+        description:
+          "Оцените критическую скорость плавания (CSS) по заплывам на 400 и 200. Узнайте темп на 100 метров или ярдов и скопируйте целевое время отрезков.",
+      },
+      sv: {
+        name: "Beräkna kritisk simhastighet",
+        description:
+          "Uppskatta din kritiska simhastighet (CSS) med tidstester på 400 och 200. Se ditt tempo per 100 meter eller yard och kopiera tiderna för intervallerna.",
+      },
+      th: {
+        name: "เครื่องคำนวณความเร็วว่ายน้ำวิกฤต",
+        description:
+          "ประมาณความเร็วว่ายน้ำวิกฤต (CSS) จากการทดสอบจับเวลา 400 และ 200 พร้อมดูเพซต่อ 100 เมตรหรือหลาและคัดลอกเวลาเป้าหมายสำหรับการว่ายซ้ำ",
+      },
+      tr: {
+        name: "Kritik Yüzme Hızı Hesaplayıcı",
+        description:
+          "400 ve 200 zaman denemelerinden kritik yüzme hızınızı (CSS) tahmin edin. 100 metre veya yard başına temponuzu ve tekrar hedef sürelerinizi alın.",
+      },
+      vi: {
+        name: "Công cụ tính tốc độ bơi tới hạn",
+        description:
+          "Ước tính tốc độ bơi tới hạn (CSS) từ bài kiểm tra 400 và 200. Xem pace trên 100 mét hoặc yard và sao chép thời gian mục tiêu cho các lượt bơi.",
+      },
+      "zh-CN": {
+        name: "临界游泳速度计算器",
+        description:
+          "输入 400 米和 200 米的游泳成绩，估算临界游泳速度（CSS）和每 100 米配速，复制各组目标用时。也支持以码为单位的测试。",
+      },
+      "zh-TW": {
+        name: "臨界游泳速度計算器",
+        description:
+          "輸入 400 公尺和 200 公尺的游泳成績，估算臨界游泳速度（CSS）和每 100 公尺配速，複製各組目標時間。也支援以碼為單位的測試。",
+      },
+    },
+    relatedTools: [
+      "swim-pace-calculator",
+      "stopwatch",
+      "interval-timer",
+      "triathlon-time-calculator",
+    ],
+  },
+  {
     slug: "cron-expression-generator",
     category: "time",
     icon: "clock3",
@@ -238154,6 +238292,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "business-days-calculator",
       "printable-weekly-schedule",
       "csv-editor",
+    ],
+  },
+  "critical-swim-speed-calculator": {
+    slug: "critical-swim-speed-calculator",
+    category: "time",
+    secondaryCategories: ["games"],
+    icon: "waves-ladder",
+    tags: [
+      "critical swim speed",
+      "CSS swim calculator",
+      "critical swimming speed",
+      "400 200 swim test",
+      "threshold swim pace",
+      "swim training",
+      "triathlon swimming",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة سرعة السباحة الحرجة",
+        description:
+          "قدّر سرعة السباحة الحرجة (CSS) من اختبارَي 400 و200. احصل على الوتيرة لكل 100 متر أو ياردة وانسخ أزمنة التكرارات.",
+      },
+      de: {
+        name: "CSS-Rechner fürs Schwimmen",
+        description:
+          "Schätze deine kritische Schwimmgeschwindigkeit (CSS) anhand deiner Schwimmzeiten über 400 und 200. Erhalte dein Tempo pro 100 Meter oder Yards und kopiere Zielzeiten für Wiederholungen.",
+      },
+      en: {
+        name: "Critical Swim Speed Calculator",
+        description:
+          "Estimate your critical swim speed (CSS) from 400 and 200 time trials. Get your pace per 100 metres or yards and copy target times for swim repeats.",
+      },
+      es: {
+        name: "Calculadora de velocidad crítica de natación",
+        description:
+          "Estima tu velocidad crítica de natación (CSS) a partir de pruebas cronometradas de 400 y 200. Obtén tu ritmo por 100 metros o yardas y copia los tiempos objetivo para tus repeticiones.",
+      },
+      fr: {
+        name: "Calculateur de vitesse critique de nage",
+        description:
+          "Estimez votre vitesse critique de nage (CSS) à partir de deux tests chronométrés sur 400 et 200. Obtenez votre allure par 100 mètres ou yards et copiez les temps cibles pour vos répétitions.",
+      },
+      he: {
+        name: "מחשבון מהירות שחייה קריטית",
+        description:
+          "הערכת מהירות שחייה קריטית (CSS) ממבחני זמן ל־400 ול־200. קבלו קצב ל־100 מטר או יארד והעתיקו זמני יעד לחזרות.",
+      },
+      hi: {
+        name: "क्रिटिकल स्विम स्पीड कैलकुलेटर",
+        description:
+          "400 और 200 की टाइम ट्रायल से अपनी क्रिटिकल स्विम स्पीड (CSS) का अनुमान लगाएँ। प्रति 100 मीटर या यार्ड गति पाएँ और दोहराव के लक्ष्य समय कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Kecepatan Renang Kritis",
+        description:
+          "Perkirakan kecepatan renang kritis (CSS) dari uji waktu 400 dan 200. Dapatkan pace per 100 meter atau yard dan salin target waktu untuk renang berulang.",
+      },
+      it: {
+        name: "Calcolatore della velocità critica di nuoto",
+        description:
+          "Stima la velocità critica di nuoto (CSS) con due prove a cronometro sui 400 e 200. Ottieni il passo per 100 metri o iarde e copia i tempi obiettivo per le ripetute.",
+      },
+      ja: {
+        name: "クリティカルスイムスピード計算機",
+        description:
+          "400と200のタイムトライアルからクリティカルスイムスピード（CSS）を推定。100メートルまたはヤードあたりのペースと反復練習の目標タイムを確認できます。",
+      },
+      ko: {
+        name: "임계 수영 속도 계산기",
+        description:
+          "400과 200 타임 트라이얼로 임계 수영 속도(CSS)를 추정하고 100미터 또는 야드당 페이스와 반복 훈련 목표 시간을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Kelajuan Renang Kritikal",
+        description:
+          "Anggarkan kelajuan renang kritikal (CSS) daripada ujian masa 400 dan 200. Dapatkan pace setiap 100 meter atau ela dan salin sasaran masa ulangan.",
+      },
+      nl: {
+        name: "Kritische zwemsnelheid berekenen",
+        description:
+          "Schat je kritische zwemsnelheid (CSS) met tijdtesten over 400 en 200. Bekijk je tempo per 100 meter of yard en kopieer doeltijden voor herhalingen.",
+      },
+      no: {
+        name: "Kalkulator for kritisk svømmehastighet",
+        description:
+          "Beregn et anslag for kritisk svømmehastighet (CSS) fra tidstester på 400 og 200 meter eller yards. Få tempo per 100 meter eller yards og kopier intervalltidene.",
+      },
+      pl: {
+        name: "Kalkulator krytycznej prędkości pływania",
+        description:
+          "Oszacuj krytyczną prędkość pływania (CSS) na podstawie prób na 400 i 200. Uzyskaj tempo na 100 metrów lub jardów i skopiuj czasy docelowe odcinków.",
+      },
+      pt: {
+        name: "Calculadora de velocidade crítica de natação",
+        description:
+          "Estime sua velocidade crítica de natação (CSS) com testes cronometrados de 400 e 200. Veja seu ritmo por 100 metros ou jardas e copie os tempos-alvo das repetições.",
+      },
+      ru: {
+        name: "Калькулятор критической скорости плавания",
+        description:
+          "Оцените критическую скорость плавания (CSS) по заплывам на 400 и 200. Узнайте темп на 100 метров или ярдов и скопируйте целевое время отрезков.",
+      },
+      sv: {
+        name: "Beräkna kritisk simhastighet",
+        description:
+          "Uppskatta din kritiska simhastighet (CSS) med tidstester på 400 och 200. Se ditt tempo per 100 meter eller yard och kopiera tiderna för intervallerna.",
+      },
+      th: {
+        name: "เครื่องคำนวณความเร็วว่ายน้ำวิกฤต",
+        description:
+          "ประมาณความเร็วว่ายน้ำวิกฤต (CSS) จากการทดสอบจับเวลา 400 และ 200 พร้อมดูเพซต่อ 100 เมตรหรือหลาและคัดลอกเวลาเป้าหมายสำหรับการว่ายซ้ำ",
+      },
+      tr: {
+        name: "Kritik Yüzme Hızı Hesaplayıcı",
+        description:
+          "400 ve 200 zaman denemelerinden kritik yüzme hızınızı (CSS) tahmin edin. 100 metre veya yard başına temponuzu ve tekrar hedef sürelerinizi alın.",
+      },
+      vi: {
+        name: "Công cụ tính tốc độ bơi tới hạn",
+        description:
+          "Ước tính tốc độ bơi tới hạn (CSS) từ bài kiểm tra 400 và 200. Xem pace trên 100 mét hoặc yard và sao chép thời gian mục tiêu cho các lượt bơi.",
+      },
+      "zh-CN": {
+        name: "临界游泳速度计算器",
+        description:
+          "输入 400 米和 200 米的游泳成绩，估算临界游泳速度（CSS）和每 100 米配速，复制各组目标用时。也支持以码为单位的测试。",
+      },
+      "zh-TW": {
+        name: "臨界游泳速度計算器",
+        description:
+          "輸入 400 公尺和 200 公尺的游泳成績，估算臨界游泳速度（CSS）和每 100 公尺配速，複製各組目標時間。也支援以碼為單位的測試。",
+      },
+    },
+    relatedTools: [
+      "swim-pace-calculator",
+      "stopwatch",
+      "interval-timer",
+      "triathlon-time-calculator",
     ],
   },
   "cron-expression-generator": {

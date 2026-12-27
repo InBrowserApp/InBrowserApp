@@ -1374,6 +1374,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "臨界游泳速度計算器",
+    slug: "critical-swim-speed-calculator",
+  },
+  {
+    category: "time",
     name: "Cron 表達式產生器",
     slug: "cron-expression-generator",
   },

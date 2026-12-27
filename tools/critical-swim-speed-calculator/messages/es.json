@@ -1,0 +1,20 @@
+{
+  "trials": "Pruebas cronometradas",
+  "unit": "Unidad de piscina",
+  "metres": "Metros",
+  "yards": "Yardas",
+  "minutes": "Minutos",
+  "seconds": "Segundos",
+  "hint": "Usa la misma piscina y el mismo estilo en ambas pruebas. Al cambiar de unidad se conservan los tiempos.",
+  "example": "Cargar ejemplo",
+  "clear": "Borrar",
+  "pace": "Ritmo CSS",
+  "speed": "Velocidad crítica de natación",
+  "targets": "Tiempos de repetición a CSS",
+  "empty": "Introduce ambos tiempos finales para ver tu ritmo.",
+  "invalid": "Introduce un tiempo positivo: minutos enteros hasta 999 y segundos inferiores a 60 con hasta dos decimales.",
+  "check": "Comprueba los tiempos. Tu ritmo medio en 200 debe ser más rápido que en 400.",
+  "copy": "Copiar resumen",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

@@ -1,0 +1,20 @@
+{
+  "trials": "Prove a cronometro",
+  "unit": "Unità della piscina",
+  "metres": "Metri",
+  "yards": "Iarde",
+  "minutes": "Minuti",
+  "seconds": "Secondi",
+  "hint": "Usa la stessa piscina e lo stesso stile per entrambe le prove. Il cambio di unità conserva i tempi.",
+  "example": "Carica esempio",
+  "clear": "Cancella",
+  "pace": "Passo CSS",
+  "speed": "Velocità critica di nuoto",
+  "targets": "Tempi delle ripetute alla CSS",
+  "empty": "Inserisci entrambi i tempi finali per vedere il passo.",
+  "invalid": "Inserisci un tempo positivo: minuti interi fino a 999 e secondi inferiori a 60 con al massimo due decimali.",
+  "check": "Controlla i tempi. Il passo medio sui 200 deve essere più veloce che sui 400.",
+  "copy": "Copia riepilogo",
+  "copied": "Copiato",
+  "failed": "Impossibile copiare"
+}

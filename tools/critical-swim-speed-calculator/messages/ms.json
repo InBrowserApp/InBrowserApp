@@ -1,0 +1,20 @@
+{
+  "trials": "Ujian masa",
+  "unit": "Unit kolam",
+  "metres": "Meter",
+  "yards": "Ela",
+  "minutes": "Minit",
+  "seconds": "Saat",
+  "hint": "Gunakan kolam dan gaya renang yang sama untuk kedua-dua ujian. Masa dikekalkan apabila unit ditukar.",
+  "example": "Muatkan contoh",
+  "clear": "Kosongkan",
+  "pace": "Pace CSS",
+  "speed": "Kelajuan renang kritikal",
+  "targets": "Masa ulangan pada CSS",
+  "empty": "Masukkan kedua-dua masa tamat untuk melihat pace.",
+  "invalid": "Masukkan masa positif. Minit mestilah nombor bulat hingga 999 dan saat kurang daripada 60 dengan sehingga dua tempat perpuluhan.",
+  "check": "Semak masa. Pace purata 200 harus lebih pantas daripada 400.",
+  "copy": "Salin ringkasan",
+  "copied": "Disalin",
+  "failed": "Tidak dapat menyalin"
+}

@@ -1374,6 +1374,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Kritik Yüzme Hızı Hesaplayıcı",
+    slug: "critical-swim-speed-calculator",
+  },
+  {
+    category: "time",
     name: "Cron İfadesi Oluşturucu",
     slug: "cron-expression-generator",
   },

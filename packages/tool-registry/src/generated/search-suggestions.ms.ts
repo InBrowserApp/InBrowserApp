@@ -1374,6 +1374,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Kalkulator Kelajuan Renang Kritikal",
+    slug: "critical-swim-speed-calculator",
+  },
+  {
+    category: "time",
     name: "Penjana Ungkapan Cron",
     slug: "cron-expression-generator",
   },

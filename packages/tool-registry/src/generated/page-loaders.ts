@@ -367,6 +367,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/cricket-run-rate-calculator/page"),
   "critical-path-calculator": () =>
     import("@tool/critical-path-calculator/page"),
+  "critical-swim-speed-calculator": () =>
+    import("@tool/critical-swim-speed-calculator/page"),
   "cron-expression-generator": () =>
     import("@tool/cron-expression-generator/page"),
   "cron-expression-parser": () => import("@tool/cron-expression-parser/page"),

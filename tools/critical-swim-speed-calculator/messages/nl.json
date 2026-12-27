@@ -1,0 +1,20 @@
+{
+  "trials": "Tijdtesten",
+  "unit": "Eenheid zwembad",
+  "metres": "Meter",
+  "yards": "Yard",
+  "minutes": "Minuten",
+  "seconds": "Seconden",
+  "hint": "Gebruik voor beide tests hetzelfde zwembad en dezelfde zwemslag. Bij het wisselen van eenheid blijven je tijden behouden.",
+  "example": "Voorbeeld laden",
+  "clear": "Wissen",
+  "pace": "CSS-tempo",
+  "speed": "Kritische zwemsnelheid",
+  "targets": "Herhalingstijden op CSS",
+  "empty": "Vul beide eindtijden in om je tempo te zien.",
+  "invalid": "Vul een positieve tijd in: hele minuten tot 999 en seconden onder 60 met maximaal twee decimalen.",
+  "check": "Controleer de tijden. Je gemiddelde tempo over 200 moet sneller zijn dan over 400.",
+  "copy": "Samenvatting kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

@@ -1,0 +1,20 @@
+{
+  "trials": "Uji waktu",
+  "unit": "Satuan kolam",
+  "metres": "Meter",
+  "yards": "Yard",
+  "minutes": "Menit",
+  "seconds": "Detik",
+  "hint": "Gunakan kolam dan gaya renang yang sama untuk kedua tes. Waktu tetap tersimpan saat satuan diganti.",
+  "example": "Muat contoh",
+  "clear": "Hapus",
+  "pace": "Pace CSS",
+  "speed": "Kecepatan renang kritis",
+  "targets": "Waktu pengulangan pada CSS",
+  "empty": "Masukkan kedua waktu finis untuk melihat pace.",
+  "invalid": "Masukkan waktu positif. Menit harus berupa bilangan bulat hingga 999 dan detik kurang dari 60 dengan maksimal dua angka desimal.",
+  "check": "Periksa waktu. Pace rata-rata 200 harus lebih cepat daripada 400.",
+  "copy": "Salin ringkasan",
+  "copied": "Tersalin",
+  "failed": "Tidak dapat menyalin"
+}

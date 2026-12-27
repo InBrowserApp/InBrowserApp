@@ -25210,6 +25210,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "critical-swim-speed-calculator",
+    language: "ar",
+  },
+  {
+    slug: "critical-swim-speed-calculator",
+    language: "de",
+  },
+  {
+    slug: "critical-swim-speed-calculator",
+    language: "en",
+  },
+  {
+    slug: "critical-swim-speed-calculator",
+    language: "es",
+  },
+  {
+    slug: "critical-swim-speed-calculator",
+    language: "fr",
+  },
+  {
+    slug: "critical-swim-speed-calculator",
+    language: "he",
+  },
+  {
+    slug: "critical-swim-speed-calculator",
+    language: "hi",
+  },
+  {
+    slug: "critical-swim-speed-calculator",
+    language: "id",
+  },
+  {
+    slug: "critical-swim-speed-calculator",
+    language: "it",
+  },
+  {
+    slug: "critical-swim-speed-calculator",
+    language: "ja",
+  },
+  {
+    slug: "critical-swim-speed-calculator",
+    language: "ko",
+  },
+  {
+    slug: "critical-swim-speed-calculator",
+    language: "ms",
+  },
+  {
+    slug: "critical-swim-speed-calculator",
+    language: "nl",
+  },
+  {
+    slug: "critical-swim-speed-calculator",
+    language: "no",
+  },
+  {
+    slug: "critical-swim-speed-calculator",
+    language: "pl",
+  },
+  {
+    slug: "critical-swim-speed-calculator",
+    language: "pt",
+  },
+  {
+    slug: "critical-swim-speed-calculator",
+    language: "ru",
+  },
+  {
+    slug: "critical-swim-speed-calculator",
+    language: "sv",
+  },
+  {
+    slug: "critical-swim-speed-calculator",
+    language: "th",
+  },
+  {
+    slug: "critical-swim-speed-calculator",
+    language: "tr",
+  },
+  {
+    slug: "critical-swim-speed-calculator",
+    language: "vi",
+  },
+  {
+    slug: "critical-swim-speed-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "critical-swim-speed-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "cron-expression-generator",
     language: "ar",
   },

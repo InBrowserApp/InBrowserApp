@@ -1,0 +1,20 @@
+{
+  "trials": "Tidstester",
+  "unit": "Bassengets enhet",
+  "metres": "Meter",
+  "yards": "Yards",
+  "minutes": "Minutter",
+  "seconds": "Sekunder",
+  "hint": "Bruk samme basseng og svømmestil i begge testene. Tidene beholdes når du bytter enhet.",
+  "example": "Last inn eksempel",
+  "clear": "Tøm",
+  "pace": "CSS-tempo",
+  "speed": "Kritisk svømmehastighet",
+  "targets": "Intervalltider ved CSS",
+  "empty": "Skriv inn begge sluttidene for å se tempoet.",
+  "invalid": "Skriv inn en positiv tid. Bruk hele minutter opptil 999 og sekunder under 60 med opptil to desimaler.",
+  "check": "Kontroller tidene. Gjennomsnittstempoet på 200 skal være raskere enn på 400.",
+  "copy": "Kopier sammendrag",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke kopiere"
+}

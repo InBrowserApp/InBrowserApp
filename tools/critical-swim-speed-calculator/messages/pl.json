@@ -1,0 +1,20 @@
+{
+  "trials": "Próby czasowe",
+  "unit": "Jednostka basenu",
+  "metres": "Metry",
+  "yards": "Jardy",
+  "minutes": "Minuty",
+  "seconds": "Sekundy",
+  "hint": "W obu próbach użyj tego samego basenu i stylu. Zmiana jednostki zachowuje czasy.",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść",
+  "pace": "Tempo CSS",
+  "speed": "Krytyczna prędkość pływania",
+  "targets": "Czasy odcinków w tempie CSS",
+  "empty": "Podaj oba czasy ukończenia, aby zobaczyć tempo.",
+  "invalid": "Podaj dodatni czas: całe minuty do 999 oraz sekundy poniżej 60 z maksymalnie dwoma miejscami po przecinku.",
+  "check": "Sprawdź czasy. Średnie tempo na 200 powinno być szybsze niż na 400.",
+  "copy": "Kopiuj podsumowanie",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

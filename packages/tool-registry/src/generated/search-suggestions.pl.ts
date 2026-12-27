@@ -1374,6 +1374,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "Kalkulator krytycznej prędkości pływania",
+    slug: "critical-swim-speed-calculator",
+  },
+  {
+    category: "time",
     name: "Generator wyrażeń cron",
     slug: "cron-expression-generator",
   },

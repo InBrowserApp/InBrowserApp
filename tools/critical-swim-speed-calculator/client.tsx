@@ -1,0 +1,196 @@
+import { useEffect, useId, useState } from "react"
+import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
+import { Button } from "@workspace/ui/components/ui/button"
+import { Input } from "@workspace/ui/components/ui/input"
+import { calculate, clock, readTime } from "./core/pace"
+import type english from "./messages/en.json"
+export type Messages = typeof english
+const blank = { minutes: "", seconds: "" }
+const empty = { 400: blank, 200: blank }
+const example = {
+  400: { minutes: "6", seconds: "40" },
+  200: { minutes: "3", seconds: "10" },
+}
+const panel =
+  "grid min-w-0 grid-cols-1 content-start gap-4 rounded-xl border bg-card p-4 sm:p-5"
+const bar = "flex flex-wrap items-center justify-between gap-2"
+const action = "h-auto min-h-10 max-w-full whitespace-normal"
+
+export default function CriticalSwimSpeedCalculator({
+  lang,
+  messages: m,
+}: {
+  lang: string
+  messages: Messages
+}) {
+  const id = useId()
+  const [ready, setReady] = useState(false)
+  useEffect(() => setReady(true), [])
+  const [times, setTimes] = useState(empty)
+  const [unit, setUnit] = useState("m")
+  const long = readTime(times[400], lang)
+  const short = readTime(times[200], lang)
+  const result = long && short ? calculate(long, short) : null
+  const error =
+    Number.isNaN(long) || Number.isNaN(short)
+      ? "invalid"
+      : long && short && !result
+        ? "check"
+        : ""
+  const pace = result ? clock(result.pace, lang) : ""
+  const speed = result
+    ? new Intl.NumberFormat(lang, { maximumFractionDigits: 3 }).format(
+        result.speed
+      ) +
+      " " +
+      unit +
+      "/s"
+    : ""
+  const targets = result?.targets.map(({ distance, ticks }) => ({
+    name: distance + " " + unit,
+    value: clock(ticks, lang),
+  }))
+  const copy = targets
+    ? [
+        m.pace + ": " + pace + " / 100 " + unit,
+        m.speed + ": " + speed,
+        m.targets,
+        ...targets.map(({ name, value }) => name + ": " + value),
+      ].join("\n")
+    : ""
+
+  function trial(distance: 400 | 200, value: number | null) {
+    const invalid = Number.isNaN(value) || error === "check"
+    return (
+      <fieldset className="min-w-0">
+        <legend className="mb-2 font-medium">
+          <bdi dir="ltr">
+            {distance} {unit}
+          </bdi>
+        </legend>
+        <div className="grid grid-cols-2 gap-3">
+          {(["minutes", "seconds"] as const).map((key) => (
+            <label
+              className="grid min-w-0 content-end gap-1.5 text-sm text-muted-foreground"
+              key={key}
+            >
+              {m[key]}
+              <Input
+                className="h-11 text-foreground tabular-nums"
+                dir="ltr"
+                inputMode={key === "minutes" ? "numeric" : "decimal"}
+                autoComplete="off"
+                placeholder="0"
+                value={times[distance][key]}
+                aria-invalid={invalid}
+                aria-describedby={invalid ? id : undefined}
+                onChange={(e) =>
+                  setTimes({
+                    ...times,
+                    [distance]: { ...times[distance], [key]: e.target.value },
+                  })
+                }
+              />
+            </label>
+          ))}
+        </div>
+      </fieldset>
+    )
+  }
+  return (
+    <div className="grid grid-cols-1 items-start gap-4 md:grid-cols-2">
+      <fieldset disabled={!ready} className={panel}>
+        <div className={bar}>
+          <h2 className="font-medium">{m.trials}</h2>
+          <div className="flex flex-wrap gap-1">
+            <Button
+              className={action}
+              size="sm"
+              variant="outline"
+              onClick={() => setTimes(example)}
+            >
+              {m.example}
+            </Button>
+            <Button
+              className={action}
+              size="sm"
+              variant="ghost"
+              disabled={long === null && short === null}
+              onClick={() => setTimes(empty)}
+            >
+              {m.clear}
+            </Button>
+          </div>
+        </div>
+        <label className="grid gap-1.5 text-sm font-medium">
+          {m.unit}
+          <select
+            value={unit}
+            onChange={(e) => setUnit(e.target.value)}
+            className="h-11 w-full min-w-0 rounded-lg border border-input bg-background px-2 text-base font-normal dark:scheme-dark"
+          >
+            <option value="m">{m.metres} (m)</option>
+            <option value="yd">{m.yards} (yd)</option>
+          </select>
+        </label>
+        {trial(400, long)}
+        {trial(200, short)}
+        {error && (
+          <p id={id} className="text-sm text-destructive" role="alert">
+            {m[error]}
+          </p>
+        )}
+        <p className="text-sm text-muted-foreground">{m.hint}</p>
+      </fieldset>
+      <section className={panel}>
+        <div className="grid gap-3" role="status">
+          <h2 className="font-medium">{m.pace}</h2>
+          <div
+            className="flex flex-wrap items-baseline gap-2 rtl:justify-end"
+            dir="ltr"
+          >
+            <span className="text-4xl font-semibold tabular-nums">
+              {pace || "—"}
+            </span>
+            <span className="text-muted-foreground">/ 100 {unit}</span>
+          </div>
+          {targets ? (
+            <>
+              <div className={bar + " text-sm"}>
+                <span className="text-muted-foreground">{m.speed}</span>
+                <bdi dir="ltr" className="font-medium tabular-nums">
+                  {speed}
+                </bdi>
+              </div>
+              <h3 className="border-t pt-4 font-medium">{m.targets}</h3>
+              <dl className="grid gap-3">
+                {targets.map(({ name, value }) => (
+                  <div key={name} className={bar}>
+                    <dt className="text-sm text-muted-foreground">
+                      <bdi dir="ltr">{name}</bdi>
+                    </dt>
+                    <dd className="font-medium tabular-nums" dir="ltr">
+                      {value}
+                    </dd>
+                  </div>
+                ))}
+              </dl>
+            </>
+          ) : (
+            !error && <p className="text-sm text-muted-foreground">{m.empty}</p>
+          )}
+        </div>
+        <ToolCopyButton
+          key={copy}
+          value={copy}
+          variant="default"
+          size="default"
+          className={action}
+          copyLabel={m.copy}
+          copiedLabel={m.copied}
+          failedLabel={m.failed}
+        />
+      </section>
+    </div>
+  )
+}

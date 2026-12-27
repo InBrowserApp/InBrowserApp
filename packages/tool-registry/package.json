@@ -281,6 +281,7 @@
     "@tool/credit-card-validator": "workspace:*",
     "@tool/cricket-run-rate-calculator": "workspace:*",
     "@tool/critical-path-calculator": "workspace:*",
+    "@tool/critical-swim-speed-calculator": "workspace:*",
     "@tool/cron-expression-generator": "workspace:*",
     "@tool/cron-expression-parser": "workspace:*",
     "@tool/crop-pdf": "workspace:*",

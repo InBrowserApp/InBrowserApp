@@ -1374,6 +1374,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "time",
+    name: "เครื่องคำนวณความเร็วว่ายน้ำวิกฤต",
+    slug: "critical-swim-speed-calculator",
+  },
+  {
+    category: "time",
     name: "ตัวสร้างนิพจน์ Cron",
     slug: "cron-expression-generator",
   },
