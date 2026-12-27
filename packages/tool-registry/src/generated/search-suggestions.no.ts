@@ -2629,6 +2629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Beregn fri kontantstrøm",
+    slug: "free-cash-flow-calculator",
+  },
+  {
+    category: "finance",
     name: "Timepriskalkulator for frilansere",
     slug: "freelance-rate-calculator",
   },

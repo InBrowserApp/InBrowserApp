@@ -2629,6 +2629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "मुक्त नकदी प्रवाह कैलकुलेटर",
+    slug: "free-cash-flow-calculator",
+  },
+  {
+    category: "finance",
     name: "फ्रीलांस दर कैलकुलेटर",
     slug: "freelance-rate-calculator",
   },

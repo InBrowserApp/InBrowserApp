@@ -1,0 +1,20 @@
+{
+  "inputs": "Angka kewangan",
+  "hint": "Gunakan mata wang dan skala yang sama untuk semua angka.",
+  "operating": "Aliran tunai pengoperasian",
+  "capex": "Perbelanjaan modal (CapEx)",
+  "spending": "Masukkan perbelanjaan sebagai 30, -30 atau (30). Setiapnya menolak 30.",
+  "revenue": "Hasil (pilihan)",
+  "market": "Permodalan pasaran (pilihan)",
+  "invalid": "Masukkan sehingga 15 digit tanpa pemisah ribu.",
+  "positive": "Masukkan amaun positif atau biarkan medan kosong.",
+  "results": "Aliran tunai bebas",
+  "margin": "Margin FCF",
+  "yield": "Hasil FCF",
+  "empty": "Masukkan aliran tunai pengoperasian dan perbelanjaan modal.",
+  "clear": "Kosongkan",
+  "example": "Muat contoh",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

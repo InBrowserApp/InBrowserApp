@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de flux de trésorerie disponible",
+  "description": "Calculez le flux de trésorerie disponible (FCF) à partir des flux d’exploitation et des dépenses d’investissement. Ajoutez le chiffre d’affaires ou la capitalisation boursière pour obtenir la marge ou le rendement du FCF."
+}

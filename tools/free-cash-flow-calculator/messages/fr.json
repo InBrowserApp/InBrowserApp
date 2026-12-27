@@ -1,0 +1,20 @@
+{
+  "inputs": "Données financières",
+  "hint": "Utilisez la même devise et la même échelle partout.",
+  "operating": "Flux de trésorerie d’exploitation",
+  "capex": "Dépenses d’investissement (CapEx)",
+  "spending": "Saisissez la dépense sous la forme 30, -30 ou (30). Dans chaque cas, 30 est déduit.",
+  "revenue": "Chiffre d’affaires (facultatif)",
+  "market": "Capitalisation boursière (facultatif)",
+  "invalid": "Saisissez au maximum 15 chiffres sans séparateur de milliers.",
+  "positive": "Saisissez un montant positif ou laissez ce champ vide.",
+  "results": "Flux de trésorerie disponible",
+  "margin": "Marge de FCF",
+  "yield": "Rendement du FCF",
+  "empty": "Saisissez les flux d’exploitation et les dépenses d’investissement.",
+  "clear": "Effacer",
+  "example": "Charger un exemple",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

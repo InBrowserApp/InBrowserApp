@@ -2629,6 +2629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator wolnych przepływów",
+    slug: "free-cash-flow-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator stawki freelancera",
     slug: "freelance-rate-calculator",
   },

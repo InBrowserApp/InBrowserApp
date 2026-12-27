@@ -1,0 +1,20 @@
+{
+  "inputs": "Financiële gegevens",
+  "hint": "Gebruik overal dezelfde valuta en schaal.",
+  "operating": "Operationele kasstroom",
+  "capex": "Investeringsuitgaven (CapEx)",
+  "spending": "Vul uitgaven in als 30, -30 of (30). Elk trekt 30 af.",
+  "revenue": "Omzet (optioneel)",
+  "market": "Beurswaarde (optioneel)",
+  "invalid": "Vul maximaal 15 cijfers in zonder duizendtalscheiding.",
+  "positive": "Vul een positief bedrag in of laat dit veld leeg.",
+  "results": "Vrije kasstroom",
+  "margin": "FCF-marge",
+  "yield": "FCF-rendement",
+  "empty": "Vul operationele kasstroom en investeringsuitgaven in.",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

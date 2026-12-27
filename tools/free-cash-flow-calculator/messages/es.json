@@ -1,0 +1,20 @@
+{
+  "inputs": "Datos financieros",
+  "hint": "Usa la misma moneda y escala en todos los importes.",
+  "operating": "Flujo de caja operativo",
+  "capex": "Inversiones en capital (CapEx)",
+  "spending": "Introduce el gasto como 30, -30 o (30). En todos los casos se restan 30.",
+  "revenue": "Ingresos (opcional)",
+  "market": "Capitalización bursátil (opcional)",
+  "invalid": "Introduce hasta 15 dígitos sin separadores de miles.",
+  "positive": "Introduce un importe positivo o deja el campo vacío.",
+  "results": "Flujo de caja libre",
+  "margin": "Margen de FCF",
+  "yield": "Rentabilidad del FCF",
+  "empty": "Introduce el flujo de caja operativo y las inversiones en capital.",
+  "clear": "Borrar",
+  "example": "Cargar ejemplo",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

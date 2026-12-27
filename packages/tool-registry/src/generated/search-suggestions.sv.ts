@@ -2629,6 +2629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Beräkna fritt kassaflöde",
+    slug: "free-cash-flow-calculator",
+  },
+  {
+    category: "finance",
     name: "Timpriskalkylator för frilansare",
     slug: "freelance-rate-calculator",
   },

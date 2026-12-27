@@ -48302,6 +48302,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "free-cash-flow-calculator",
+    language: "ar",
+  },
+  {
+    slug: "free-cash-flow-calculator",
+    language: "de",
+  },
+  {
+    slug: "free-cash-flow-calculator",
+    language: "en",
+  },
+  {
+    slug: "free-cash-flow-calculator",
+    language: "es",
+  },
+  {
+    slug: "free-cash-flow-calculator",
+    language: "fr",
+  },
+  {
+    slug: "free-cash-flow-calculator",
+    language: "he",
+  },
+  {
+    slug: "free-cash-flow-calculator",
+    language: "hi",
+  },
+  {
+    slug: "free-cash-flow-calculator",
+    language: "id",
+  },
+  {
+    slug: "free-cash-flow-calculator",
+    language: "it",
+  },
+  {
+    slug: "free-cash-flow-calculator",
+    language: "ja",
+  },
+  {
+    slug: "free-cash-flow-calculator",
+    language: "ko",
+  },
+  {
+    slug: "free-cash-flow-calculator",
+    language: "ms",
+  },
+  {
+    slug: "free-cash-flow-calculator",
+    language: "nl",
+  },
+  {
+    slug: "free-cash-flow-calculator",
+    language: "no",
+  },
+  {
+    slug: "free-cash-flow-calculator",
+    language: "pl",
+  },
+  {
+    slug: "free-cash-flow-calculator",
+    language: "pt",
+  },
+  {
+    slug: "free-cash-flow-calculator",
+    language: "ru",
+  },
+  {
+    slug: "free-cash-flow-calculator",
+    language: "sv",
+  },
+  {
+    slug: "free-cash-flow-calculator",
+    language: "th",
+  },
+  {
+    slug: "free-cash-flow-calculator",
+    language: "tr",
+  },
+  {
+    slug: "free-cash-flow-calculator",
+    language: "vi",
+  },
+  {
+    slug: "free-cash-flow-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "free-cash-flow-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "freelance-rate-calculator",
     language: "ar",
   },

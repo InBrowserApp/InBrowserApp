@@ -2629,6 +2629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "เครื่องคำนวณกระแสเงินสดอิสระ",
+    slug: "free-cash-flow-calculator",
+  },
+  {
+    category: "finance",
     name: "เครื่องคำนวณอัตราค่าจ้างฟรีแลนซ์",
     slug: "freelance-rate-calculator",
   },

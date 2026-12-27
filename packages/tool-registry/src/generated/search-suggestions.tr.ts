@@ -2629,6 +2629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Serbest Nakit Akışı Hesaplayıcı",
+    slug: "free-cash-flow-calculator",
+  },
+  {
+    category: "finance",
     name: "Serbest Çalışan Ücret Hesaplayıcı",
     slug: "freelance-rate-calculator",
   },

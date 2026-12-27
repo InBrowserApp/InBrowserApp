@@ -2629,6 +2629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "מחשבון תזרים מזומנים חופשי",
+    slug: "free-cash-flow-calculator",
+  },
+  {
+    category: "finance",
     name: "מחשבון תעריף לפרילנסר",
     slug: "freelance-rate-calculator",
   },

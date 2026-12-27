@@ -2629,6 +2629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "自由现金流计算器",
+    slug: "free-cash-flow-calculator",
+  },
+  {
+    category: "finance",
     name: "自由职业报价计算器",
     slug: "freelance-rate-calculator",
   },

@@ -1,0 +1,20 @@
+{
+  "inputs": "Dane finansowe",
+  "hint": "Użyj tej samej waluty i skali w całym obliczeniu.",
+  "operating": "Operacyjne przepływy pieniężne",
+  "capex": "Nakłady inwestycyjne (CapEx)",
+  "spending": "Wpisz wydatek jako 30, -30 lub (30). Każdy zapis odejmuje 30.",
+  "revenue": "Przychody (opcjonalnie)",
+  "market": "Kapitalizacja rynkowa (opcjonalnie)",
+  "invalid": "Wpisz do 15 cyfr bez separatorów tysięcy.",
+  "positive": "Wpisz dodatnią kwotę lub pozostaw pole puste.",
+  "results": "Wolne przepływy pieniężne",
+  "margin": "Marża FCF",
+  "yield": "Stopa FCF",
+  "empty": "Wpisz operacyjne przepływy pieniężne i nakłady inwestycyjne.",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się"
+}

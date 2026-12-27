@@ -70895,6 +70895,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedGroups: ["numeric-calculations"],
   },
   {
+    slug: "free-cash-flow-calculator",
+    category: "finance",
+    icon: "banknote",
+    tags: [
+      "free cash flow",
+      "FCF",
+      "operating cash flow",
+      "capital expenditures",
+      "CapEx",
+      "FCF margin",
+      "FCF yield",
+      "cash flow statement",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة التدفق النقدي الحر",
+        description:
+          "احسب التدفق النقدي الحر من التدفق النقدي التشغيلي والنفقات الرأسمالية. أضف الإيرادات أو القيمة السوقية لحساب هامش التدفق النقدي الحر أو عائده.",
+      },
+      de: {
+        name: "Free Cashflow berechnen",
+        description:
+          "Berechne den freien Cashflow (FCF) aus operativem Cashflow und Investitionsausgaben. Ergänze Umsatz oder Marktkapitalisierung für FCF-Marge oder -Rendite.",
+      },
+      en: {
+        name: "Free Cash Flow Calculator",
+        description:
+          "Calculate free cash flow (FCF) from operating cash flow and capital expenditures. Add revenue or market cap to find FCF margin or yield.",
+      },
+      es: {
+        name: "Calculadora de flujo de caja libre",
+        description:
+          "Calcula el flujo de caja libre (FCF) a partir del flujo operativo y la inversión en capital. Añade ingresos o capitalización bursátil para obtener el margen o la rentabilidad del FCF.",
+      },
+      fr: {
+        name: "Calculateur de flux de trésorerie disponible",
+        description:
+          "Calculez le flux de trésorerie disponible (FCF) à partir des flux d’exploitation et des dépenses d’investissement. Ajoutez le chiffre d’affaires ou la capitalisation boursière pour obtenir la marge ou le rendement du FCF.",
+      },
+      he: {
+        name: "מחשבון תזרים מזומנים חופשי",
+        description:
+          "חישוב תזרים מזומנים חופשי מתזרים מפעילות שוטפת והוצאות הוניות. הוסיפו הכנסות או שווי שוק לחישוב שיעור התזרים או תשואתו.",
+      },
+      hi: {
+        name: "मुक्त नकदी प्रवाह कैलकुलेटर",
+        description:
+          "परिचालन नकदी प्रवाह और पूंजीगत व्यय से मुक्त नकदी प्रवाह (FCF) निकालें। FCF मार्जिन या यील्ड के लिए राजस्व या बाजार पूंजीकरण जोड़ें।",
+      },
+      id: {
+        name: "Kalkulator Arus Kas Bebas",
+        description:
+          "Hitung arus kas bebas (FCF) dari arus kas operasi dan belanja modal. Tambahkan pendapatan atau kapitalisasi pasar untuk mencari margin atau imbal hasil FCF.",
+      },
+      it: {
+        name: "Calcolatore del flusso di cassa libero",
+        description:
+          "Calcola il flusso di cassa libero (FCF) dal flusso operativo e dalle spese in conto capitale. Aggiungi ricavi o capitalizzazione di mercato per ottenere margine o rendimento del FCF.",
+      },
+      ja: {
+        name: "フリーキャッシュフロー計算機",
+        description:
+          "営業キャッシュフローと設備投資からフリーキャッシュフロー（FCF）を計算。売上高や時価総額を追加してFCFマージンや利回りも求められます。",
+      },
+      ko: {
+        name: "잉여현금흐름 계산기",
+        description:
+          "영업현금흐름과 자본적 지출로 잉여현금흐름(FCF)을 계산하세요. 매출액이나 시가총액을 추가해 FCF 마진과 수익률도 구할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Aliran Tunai Bebas",
+        description:
+          "Kira aliran tunai bebas (FCF) daripada aliran tunai pengoperasian dan perbelanjaan modal. Tambah hasil atau permodalan pasaran untuk mencari margin atau hasil FCF.",
+      },
+      nl: {
+        name: "Vrije kasstroom berekenen",
+        description:
+          "Bereken vrije kasstroom (FCF) uit operationele kasstroom en investeringsuitgaven. Voeg omzet of beurswaarde toe voor FCF-marge of -rendement.",
+      },
+      no: {
+        name: "Beregn fri kontantstrøm",
+        description:
+          "Beregn fri kontantstrøm (FCF) fra operasjonell kontantstrøm og investeringer. Legg til omsetning eller markedsverdi for FCF-margin eller -avkastning.",
+      },
+      pl: {
+        name: "Kalkulator wolnych przepływów",
+        description:
+          "Oblicz wolne przepływy pieniężne (FCF) z operacyjnych przepływów i nakładów inwestycyjnych. Dodaj przychody lub kapitalizację, aby poznać marżę lub stopę FCF.",
+      },
+      pt: {
+        name: "Calculadora de fluxo de caixa livre",
+        description:
+          "Calcule o fluxo de caixa livre (FCF) a partir do fluxo operacional e das despesas de capital. Adicione receita ou valor de mercado para obter a margem ou o rendimento do FCF.",
+      },
+      ru: {
+        name: "Калькулятор свободного денежного потока",
+        description:
+          "Рассчитайте свободный денежный поток (FCF) по операционному потоку и капитальным затратам. Добавьте выручку или капитализацию для маржи или доходности FCF.",
+      },
+      sv: {
+        name: "Beräkna fritt kassaflöde",
+        description:
+          "Beräkna fritt kassaflöde (FCF) från operativt kassaflöde och investeringar. Lägg till omsättning eller börsvärde för FCF-marginal eller -avkastning.",
+      },
+      th: {
+        name: "เครื่องคำนวณกระแสเงินสดอิสระ",
+        description:
+          "คำนวณกระแสเงินสดอิสระ (FCF) จากกระแสเงินสดดำเนินงานและรายจ่ายลงทุน เพิ่มรายได้หรือมูลค่าตามราคาตลาดเพื่อหาอัตรากำไรหรือผลตอบแทน FCF",
+      },
+      tr: {
+        name: "Serbest Nakit Akışı Hesaplayıcı",
+        description:
+          "Faaliyet nakit akışı ve sermaye harcamalarından serbest nakit akışını (FCF) hesaplayın. FCF marjını veya getirisini bulmak için hasılat ya da piyasa değerini ekleyin.",
+      },
+      vi: {
+        name: "Máy tính dòng tiền tự do",
+        description:
+          "Tính dòng tiền tự do (FCF) từ dòng tiền hoạt động kinh doanh và chi tiêu vốn. Thêm doanh thu hoặc vốn hóa để tính biên FCF hoặc tỷ suất FCF.",
+      },
+      "zh-CN": {
+        name: "自由现金流计算器",
+        description:
+          "根据经营现金流和资本支出计算自由现金流（FCF）。输入营业收入或市值，还可计算自由现金流利润率或收益率。",
+      },
+      "zh-TW": {
+        name: "自由現金流計算機",
+        description:
+          "根據營運現金流和資本支出計算自由現金流（FCF）。輸入營收或市值，還可計算自由現金流利潤率或殖利率。",
+      },
+    },
+    relatedTools: [
+      "pe-ratio-calculator",
+      "dividend-yield-calculator",
+      "cash-conversion-cycle-calculator",
+      "debt-to-equity-ratio-calculator",
+    ],
+  },
+  {
     slug: "freelance-rate-calculator",
     category: "finance",
     icon: "receipt-text",
@@ -282597,6 +282735,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["numeric-calculations"],
+  },
+  "free-cash-flow-calculator": {
+    slug: "free-cash-flow-calculator",
+    category: "finance",
+    icon: "banknote",
+    tags: [
+      "free cash flow",
+      "FCF",
+      "operating cash flow",
+      "capital expenditures",
+      "CapEx",
+      "FCF margin",
+      "FCF yield",
+      "cash flow statement",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة التدفق النقدي الحر",
+        description:
+          "احسب التدفق النقدي الحر من التدفق النقدي التشغيلي والنفقات الرأسمالية. أضف الإيرادات أو القيمة السوقية لحساب هامش التدفق النقدي الحر أو عائده.",
+      },
+      de: {
+        name: "Free Cashflow berechnen",
+        description:
+          "Berechne den freien Cashflow (FCF) aus operativem Cashflow und Investitionsausgaben. Ergänze Umsatz oder Marktkapitalisierung für FCF-Marge oder -Rendite.",
+      },
+      en: {
+        name: "Free Cash Flow Calculator",
+        description:
+          "Calculate free cash flow (FCF) from operating cash flow and capital expenditures. Add revenue or market cap to find FCF margin or yield.",
+      },
+      es: {
+        name: "Calculadora de flujo de caja libre",
+        description:
+          "Calcula el flujo de caja libre (FCF) a partir del flujo operativo y la inversión en capital. Añade ingresos o capitalización bursátil para obtener el margen o la rentabilidad del FCF.",
+      },
+      fr: {
+        name: "Calculateur de flux de trésorerie disponible",
+        description:
+          "Calculez le flux de trésorerie disponible (FCF) à partir des flux d’exploitation et des dépenses d’investissement. Ajoutez le chiffre d’affaires ou la capitalisation boursière pour obtenir la marge ou le rendement du FCF.",
+      },
+      he: {
+        name: "מחשבון תזרים מזומנים חופשי",
+        description:
+          "חישוב תזרים מזומנים חופשי מתזרים מפעילות שוטפת והוצאות הוניות. הוסיפו הכנסות או שווי שוק לחישוב שיעור התזרים או תשואתו.",
+      },
+      hi: {
+        name: "मुक्त नकदी प्रवाह कैलकुलेटर",
+        description:
+          "परिचालन नकदी प्रवाह और पूंजीगत व्यय से मुक्त नकदी प्रवाह (FCF) निकालें। FCF मार्जिन या यील्ड के लिए राजस्व या बाजार पूंजीकरण जोड़ें।",
+      },
+      id: {
+        name: "Kalkulator Arus Kas Bebas",
+        description:
+          "Hitung arus kas bebas (FCF) dari arus kas operasi dan belanja modal. Tambahkan pendapatan atau kapitalisasi pasar untuk mencari margin atau imbal hasil FCF.",
+      },
+      it: {
+        name: "Calcolatore del flusso di cassa libero",
+        description:
+          "Calcola il flusso di cassa libero (FCF) dal flusso operativo e dalle spese in conto capitale. Aggiungi ricavi o capitalizzazione di mercato per ottenere margine o rendimento del FCF.",
+      },
+      ja: {
+        name: "フリーキャッシュフロー計算機",
+        description:
+          "営業キャッシュフローと設備投資からフリーキャッシュフロー（FCF）を計算。売上高や時価総額を追加してFCFマージンや利回りも求められます。",
+      },
+      ko: {
+        name: "잉여현금흐름 계산기",
+        description:
+          "영업현금흐름과 자본적 지출로 잉여현금흐름(FCF)을 계산하세요. 매출액이나 시가총액을 추가해 FCF 마진과 수익률도 구할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Aliran Tunai Bebas",
+        description:
+          "Kira aliran tunai bebas (FCF) daripada aliran tunai pengoperasian dan perbelanjaan modal. Tambah hasil atau permodalan pasaran untuk mencari margin atau hasil FCF.",
+      },
+      nl: {
+        name: "Vrije kasstroom berekenen",
+        description:
+          "Bereken vrije kasstroom (FCF) uit operationele kasstroom en investeringsuitgaven. Voeg omzet of beurswaarde toe voor FCF-marge of -rendement.",
+      },
+      no: {
+        name: "Beregn fri kontantstrøm",
+        description:
+          "Beregn fri kontantstrøm (FCF) fra operasjonell kontantstrøm og investeringer. Legg til omsetning eller markedsverdi for FCF-margin eller -avkastning.",
+      },
+      pl: {
+        name: "Kalkulator wolnych przepływów",
+        description:
+          "Oblicz wolne przepływy pieniężne (FCF) z operacyjnych przepływów i nakładów inwestycyjnych. Dodaj przychody lub kapitalizację, aby poznać marżę lub stopę FCF.",
+      },
+      pt: {
+        name: "Calculadora de fluxo de caixa livre",
+        description:
+          "Calcule o fluxo de caixa livre (FCF) a partir do fluxo operacional e das despesas de capital. Adicione receita ou valor de mercado para obter a margem ou o rendimento do FCF.",
+      },
+      ru: {
+        name: "Калькулятор свободного денежного потока",
+        description:
+          "Рассчитайте свободный денежный поток (FCF) по операционному потоку и капитальным затратам. Добавьте выручку или капитализацию для маржи или доходности FCF.",
+      },
+      sv: {
+        name: "Beräkna fritt kassaflöde",
+        description:
+          "Beräkna fritt kassaflöde (FCF) från operativt kassaflöde och investeringar. Lägg till omsättning eller börsvärde för FCF-marginal eller -avkastning.",
+      },
+      th: {
+        name: "เครื่องคำนวณกระแสเงินสดอิสระ",
+        description:
+          "คำนวณกระแสเงินสดอิสระ (FCF) จากกระแสเงินสดดำเนินงานและรายจ่ายลงทุน เพิ่มรายได้หรือมูลค่าตามราคาตลาดเพื่อหาอัตรากำไรหรือผลตอบแทน FCF",
+      },
+      tr: {
+        name: "Serbest Nakit Akışı Hesaplayıcı",
+        description:
+          "Faaliyet nakit akışı ve sermaye harcamalarından serbest nakit akışını (FCF) hesaplayın. FCF marjını veya getirisini bulmak için hasılat ya da piyasa değerini ekleyin.",
+      },
+      vi: {
+        name: "Máy tính dòng tiền tự do",
+        description:
+          "Tính dòng tiền tự do (FCF) từ dòng tiền hoạt động kinh doanh và chi tiêu vốn. Thêm doanh thu hoặc vốn hóa để tính biên FCF hoặc tỷ suất FCF.",
+      },
+      "zh-CN": {
+        name: "自由现金流计算器",
+        description:
+          "根据经营现金流和资本支出计算自由现金流（FCF）。输入营业收入或市值，还可计算自由现金流利润率或收益率。",
+      },
+      "zh-TW": {
+        name: "自由現金流計算機",
+        description:
+          "根據營運現金流和資本支出計算自由現金流（FCF）。輸入營收或市值，還可計算自由現金流利潤率或殖利率。",
+      },
+    },
+    relatedTools: [
+      "pe-ratio-calculator",
+      "dividend-yield-calculator",
+      "cash-conversion-cycle-calculator",
+      "debt-to-equity-ratio-calculator",
+    ],
   },
   "freelance-rate-calculator": {
     slug: "freelance-rate-calculator",
