@@ -8,7 +8,7 @@
   "depth": "Độ sâu nước",
   "flow": "Lưu lượng",
   "grade": "Độ dốc đáy",
-  "gradeHint": "Giảm 1 m trên 100 m là 1%.",
+  "gradeHint": "Giảm 1 {unit} trên 100 {unit} là 1%.",
   "roughness": "Hệ số nhám Manning n",
   "normal": "Độ sâu dòng đều",
   "velocity": "Vận tốc trung bình",

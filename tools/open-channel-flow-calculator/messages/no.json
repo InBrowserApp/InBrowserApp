@@ -8,7 +8,7 @@
   "depth": "Vanndybde",
   "flow": "Vannføring",
   "grade": "Bunnhelning",
-  "gradeHint": "Et fall på 1 m over 100 m er 1 %.",
+  "gradeHint": "Et fall på 1 {unit} over 100 {unit} er 1 %.",
   "roughness": "Mannings ruhetstall n",
   "normal": "Normaldybde",
   "velocity": "Middelhastighet",

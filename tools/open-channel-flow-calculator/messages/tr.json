@@ -8,7 +8,7 @@
   "depth": "Su derinliği",
   "flow": "Debi",
   "grade": "Taban eğimi",
-  "gradeHint": "100 m boyunca 1 m düşüş %1 eğime karşılık gelir.",
+  "gradeHint": "100 {unit} boyunca 1 {unit} düşüş %1 eğime karşılık gelir.",
   "roughness": "Manning pürüzlülük katsayısı n",
   "normal": "Normal derinlik",
   "velocity": "Ortalama hız",

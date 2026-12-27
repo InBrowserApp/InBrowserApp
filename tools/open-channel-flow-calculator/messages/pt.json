@@ -8,7 +8,7 @@
   "depth": "Profundidade da água",
   "flow": "Vazão",
   "grade": "Declividade do fundo",
-  "gradeHint": "Uma queda de 1 m em 100 m equivale a 1%.",
+  "gradeHint": "Uma queda de 1 {unit} em 100 {unit} equivale a 1%.",
   "roughness": "Rugosidade de Manning n",
   "normal": "Profundidade normal",
   "velocity": "Velocidade média",

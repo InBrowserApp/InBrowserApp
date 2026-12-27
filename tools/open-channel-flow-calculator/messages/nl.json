@@ -8,7 +8,7 @@
   "depth": "Waterdiepte",
   "flow": "Debiet",
   "grade": "Bodemhelling",
-  "gradeHint": "Een verval van 1 m over 100 m is 1%.",
+  "gradeHint": "Een verval van 1 {unit} over 100 {unit} is 1%.",
   "roughness": "Ruwheidscoëfficiënt van Manning n",
   "normal": "Normale waterdiepte",
   "velocity": "Gemiddelde snelheid",

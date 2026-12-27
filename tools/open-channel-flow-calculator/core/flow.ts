@@ -2,7 +2,8 @@ import { parseDecimalText } from "@workspace/localized-number"
 
 export type Target = "flow" | "depth"
 export type Unit = "m" | "ft"
-export type Field = "width" | "side" | "known" | "grade" | "roughness"
+export const sectionFields = ["width", "side", "grade", "roughness"] as const
+export type Field = Target | (typeof sectionFields)[number]
 export type Inputs = Record<Field, string>
 export function format(value: number, lang: string, digits = 6) {
   return value.toLocaleString(lang, {
@@ -14,26 +15,20 @@ export function example(lang: string): Inputs {
   return {
     width: "2",
     side: "0",
-    known: "1",
+    depth: "1",
+    flow: "",
     grade: format(0.1, lang),
     roughness: format(0.015, lang),
   }
 }
 function read(text: string, lang: string) {
-  const normalized = text
-    .replace(/[０-９．，]/g, (c) => c.normalize("NFKC"))
-    .replace(/[๐-๙]/g, (d) => String(d.charCodeAt(0) - 0xe50))
+  const normalized = text.replace(/[０-９．，]/g, (c) => c.normalize("NFKC"))
+
   const parsed = parseDecimalText(normalized, lang, { allowGrouping: false })
   return parsed.kind === "valid" ? Number(parsed.value) : NaN
 }
 const metres = { m: 1, ft: 0.3048 }
-export function convert(
-  input: Inputs,
-  target: Target,
-  from: Unit,
-  to: Unit,
-  lang: string
-) {
+export function convert(input: Inputs, from: Unit, to: Unit, lang: string) {
   const ratio = metres[from] / metres[to]
   function convertField(text: string, factor: number) {
     const value = read(text, lang) * factor
@@ -42,7 +37,8 @@ export function convert(
   return {
     ...input,
     width: convertField(input.width, ratio),
-    known: convertField(input.known, target === "flow" ? ratio : ratio ** 3),
+    depth: convertField(input.depth, ratio),
+    flow: convertField(input.flow, ratio ** 3),
   }
 }
 export function calculate(
@@ -51,11 +47,24 @@ export function calculate(
   unit: Unit,
   lang: string
 ) {
-  const values = {} as Record<Field, number>
-  for (const key of ["width", "side", "known", "grade", "roughness"] as const) {
+  const source = target === "flow" ? "depth" : "flow"
+  const values = {
+    width: 0,
+    side: 0,
+    depth: 0,
+    flow: 0,
+    grade: 0,
+    roughness: 0,
+  }
+  let missing = false
+  for (const key of [source, ...sectionFields] as const) {
+    if (!input[key].trim()) {
+      missing = true
+      continue
+    }
     const value = read(input[key], lang)
     const zero = key === "width" || key === "side"
-    if (!input[key].trim()) return { error: "empty" as const }
+
     if (!(zero ? value >= 0 : value > 0))
       return {
         invalid: key,
@@ -65,7 +74,9 @@ export function calculate(
       return { invalid: key, error: "range" as const }
     values[key] = value
   }
-  const { width, side, known, grade, roughness } = values
+  if (missing) return { error: "empty" as const }
+  const known = values[source]
+  const { width, side, grade, roughness } = values
   if (!width && !side)
     return { invalid: "side" as const, error: "geometry" as const }
   // Work in metres so US results use the exact foot conversion.
@@ -80,8 +91,8 @@ export function calculate(
     return { area, perimeter, radius, velocity, flow: area * velocity }
   }
   let y = known * scale
+  const discharge = known * scale ** 3
   if (target === "depth") {
-    const discharge = known * scale ** 3
     // Discharge increases with depth. Bisect in log space for shallow flows too.
     let low = -24,
       high = 24
@@ -91,10 +102,10 @@ export function calculate(
       if (section(y).flow < discharge) low = mid
       else high = mid
     }
-    if (Math.abs(section(y).flow / discharge - 1) > 1e-10)
-      return { error: "range" as const }
   }
   const { area, perimeter, radius, velocity, flow } = section(y)
+  if (target === "depth" && Math.abs(flow / discharge - 1) > 1e-10)
+    return { error: "range" as const }
   return {
     result: {
       depth: y / scale,

@@ -8,7 +8,7 @@
   "depth": "Water depth",
   "flow": "Discharge",
   "grade": "Bed slope",
-  "gradeHint": "A drop of 1 m over 100 m is 1%.",
+  "gradeHint": "A drop of 1 {unit} over 100 {unit} is 1%.",
   "roughness": "Manning’s roughness n",
   "normal": "Normal depth",
   "velocity": "Mean velocity",

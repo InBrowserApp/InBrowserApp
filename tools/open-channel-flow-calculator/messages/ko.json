@@ -8,7 +8,7 @@
   "depth": "수심",
   "flow": "유량",
   "grade": "수로 바닥 경사",
-  "gradeHint": "100 m에서 1 m 낮아지면 1%입니다.",
+  "gradeHint": "100 {unit}에서 1 {unit} 낮아지면 1%입니다.",
   "roughness": "매닝 조도계수 n",
   "normal": "등류 수심",
   "velocity": "평균 유속",

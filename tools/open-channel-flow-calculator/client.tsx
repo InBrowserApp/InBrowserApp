@@ -9,6 +9,7 @@ import {
   convert,
   example,
   format,
+  sectionFields,
   type Field,
   type Target,
   type Unit,
@@ -72,19 +73,18 @@ export default function OpenChannelFlowCalculator({
   const flowUnit = unit + "³/s"
   const forFlow = target === "flow"
   const heading = forFlow ? m.flow : m.normal
-  const labels = {
-    width: m.width,
-    side: m.side,
-    known: forFlow ? m.depth : m.flow,
-    grade: m.grade,
-    roughness: m.roughness,
-  }
+  const source = forFlow ? "depth" : "flow"
   const suffix = {
     width: unit,
     side: "",
-    known: forFlow ? unit : flowUnit,
+    depth: unit,
+    flow: flowUnit,
     grade: "%",
     roughness: "",
+  }
+  const hints: Partial<Record<Field, string>> = {
+    side: m.sideHint,
+    grade: m.gradeHint.replaceAll("{unit}", unit),
   }
   const output =
     result &&
@@ -104,19 +104,19 @@ export default function OpenChannelFlowCalculator({
   const copy =
     output &&
     [
-      ...Object.entries(labels).map(([key, label]) => {
-        const k = key as Field
-        return line(label, (input[k].trim() + " " + suffix[k]).trim())
-      }),
+      ...([source, ...sectionFields] as const).map((k) =>
+        line(m[k], (input[k].trim() + " " + suffix[k]).trim())
+      ),
       ...output.map(([label, value]) => line(label, value)),
       m.note,
     ].join("\n")
-  function field(key: Field, hint?: string) {
+  function field(key: Field) {
+    const hint = hints[key]
     const bad = invalid === key
     return (
-      <div className="grid min-w-0 gap-1.5">
+      <div key={key} className="grid min-w-0 gap-1.5">
         <Label htmlFor={id + key} className="block leading-snug">
-          {labels[key]} {suffix[key] && <bdi dir="ltr">({suffix[key]})</bdi>}
+          {m[key]} {suffix[key] && <bdi dir="ltr">({suffix[key]})</bdi>}
         </Label>
         <Input
           id={id + key}
@@ -125,7 +125,12 @@ export default function OpenChannelFlowCalculator({
           autoComplete="off"
           className="h-11 min-w-0 md:text-base"
           value={input[key]}
-          onChange={(e) => setInput({ ...input, [key]: e.target.value })}
+          onChange={(e) =>
+            setInput({
+              ...input,
+              [key]: e.target.value.replace(/\p{Bidi_Control}/gu, ""),
+            })
+          }
           aria-invalid={bad}
           aria-describedby={
             bad ? id + "error" : hint ? id + key + "hint" : undefined
@@ -160,10 +165,11 @@ export default function OpenChannelFlowCalculator({
               aria-pressed={target === k}
               onClick={() => {
                 if (k === target) return
-                setInput({
-                  ...input,
-                  known: result ? format(result[target], lang, 12) : "",
-                })
+                if (result)
+                  setInput({
+                    ...input,
+                    [target]: format(result[target], lang, 12),
+                  })
                 setTarget(k)
               }}
             >
@@ -172,7 +178,7 @@ export default function OpenChannelFlowCalculator({
           ))}
         </div>
         <div className="grid grid-cols-[1fr_auto] items-start gap-3">
-          {field("known")}
+          {field(source)}
           <div className="grid gap-1.5">
             <Label htmlFor={id + "unit"} className="leading-snug">
               {m.units}
@@ -184,7 +190,7 @@ export default function OpenChannelFlowCalculator({
               className="h-11 rounded-lg border border-input bg-background px-2 dark:scheme-dark"
               onChange={(e) => {
                 const next = e.target.value as Unit
-                setInput(convert(input, target, unit, next, lang))
+                setInput(convert(input, unit, next, lang))
                 setUnit(next)
               }}
             >
@@ -193,10 +199,7 @@ export default function OpenChannelFlowCalculator({
             </select>
           </div>
         </div>
-        {field("width")}
-        {field("side", m.sideHint)}
-        {field("grade", m.gradeHint)}
-        {field("roughness")}
+        {sectionFields.map(field)}
         <div className="flex flex-wrap gap-2">
           <Button
             className={action}
@@ -217,7 +220,8 @@ export default function OpenChannelFlowCalculator({
               setInput({
                 width: "",
                 side: "",
-                known: "",
+                flow: "",
+                depth: "",
                 grade: "",
                 roughness: "",
               })

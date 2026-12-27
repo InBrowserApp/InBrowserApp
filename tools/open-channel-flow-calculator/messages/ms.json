@@ -8,7 +8,7 @@
   "depth": "Kedalaman air",
   "flow": "Kadar aliran",
   "grade": "Cerun dasar",
-  "gradeHint": "Penurunan 1 m dalam 100 m ialah 1%.",
+  "gradeHint": "Penurunan 1 {unit} dalam 100 {unit} ialah 1%.",
   "roughness": "Kekasaran Manning n",
   "normal": "Kedalaman normal",
   "velocity": "Halaju purata",

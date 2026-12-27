@@ -8,7 +8,7 @@
   "depth": "Vattendjup",
   "flow": "Flöde",
   "grade": "Bottenlutning",
-  "gradeHint": "En höjdskillnad på 1 m över 100 m är 1 %.",
+  "gradeHint": "En höjdskillnad på 1 {unit} över 100 {unit} är 1 %.",
   "roughness": "Mannings råhetstal n",
   "normal": "Normaldjup",
   "velocity": "Medelhastighet",

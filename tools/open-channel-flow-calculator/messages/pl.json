@@ -8,7 +8,7 @@
   "depth": "Głębokość wody",
   "flow": "Natężenie przepływu",
   "grade": "Spadek dna",
-  "gradeHint": "Spadek o 1 m na 100 m wynosi 1%.",
+  "gradeHint": "Spadek o 1 {unit} na 100 {unit} wynosi 1%.",
   "roughness": "Współczynnik szorstkości Manninga n",
   "normal": "Głębokość normalna",
   "velocity": "Prędkość średnia",

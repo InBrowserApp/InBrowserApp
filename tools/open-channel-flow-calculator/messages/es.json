@@ -8,7 +8,7 @@
   "depth": "Calado",
   "flow": "Caudal",
   "grade": "Pendiente del fondo",
-  "gradeHint": "Una caída de 1 m en 100 m equivale al 1 %.",
+  "gradeHint": "Una caída de 1 {unit} en 100 {unit} equivale al 1 %.",
   "roughness": "Rugosidad de Manning n",
   "normal": "Calado normal",
   "velocity": "Velocidad media",

@@ -8,7 +8,7 @@
   "depth": "Tirante d’acqua",
   "flow": "Portata",
   "grade": "Pendenza del fondo",
-  "gradeHint": "Un dislivello di 1 m su 100 m equivale all’1%.",
+  "gradeHint": "Un dislivello di 1 {unit} su 100 {unit} equivale all’1%.",
   "roughness": "Scabrezza di Manning n",
   "normal": "Tirante normale",
   "velocity": "Velocità media",

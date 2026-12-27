@@ -8,7 +8,7 @@
   "depth": "水深",
   "flow": "流量",
   "grade": "水路底勾配",
-  "gradeHint": "100 m で 1 m 下がる勾配は 1% です。",
+  "gradeHint": "100 {unit} で 1 {unit} 下がる勾配は 1% です。",
   "roughness": "マニングの粗度係数 n",
   "normal": "等流水深",
   "velocity": "平均流速",

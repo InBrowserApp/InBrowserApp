@@ -8,7 +8,7 @@
   "depth": "Wassertiefe",
   "flow": "Abfluss",
   "grade": "Sohlgefälle",
-  "gradeHint": "Ein Höhenunterschied von 1 m auf 100 m entspricht 1 %.",
+  "gradeHint": "Ein Höhenunterschied von 1 {unit} auf 100 {unit} entspricht 1 %.",
   "roughness": "Manning-Rauheitsbeiwert n",
   "normal": "Normalwassertiefe",
   "velocity": "Mittlere Geschwindigkeit",

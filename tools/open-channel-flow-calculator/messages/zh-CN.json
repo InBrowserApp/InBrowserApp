@@ -8,7 +8,7 @@
   "depth": "水深",
   "flow": "流量",
   "grade": "渠底坡度",
-  "gradeHint": "100 m 距离内下降 1 m 即为 1%。",
+  "gradeHint": "100 {unit} 距离内下降 1 {unit} 即为 1%。",
   "roughness": "曼宁糙率 n",
   "normal": "正常水深",
   "velocity": "平均流速",
