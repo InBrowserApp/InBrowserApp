@@ -2293,6 +2293,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "equation-editor",
   },
   {
+    category: "finance",
+    name: "股權稀釋計算機",
+    slug: "equity-dilution-calculator",
+  },
+  {
     category: "image",
     name: "等效曝光計算機",
     slug: "equivalent-exposure-calculator",

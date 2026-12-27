@@ -2293,6 +2293,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "equation-editor",
   },
   {
+    category: "finance",
+    name: "Kalkulator rozwodnienia udziałów",
+    slug: "equity-dilution-calculator",
+  },
+  {
     category: "image",
     name: "Kalkulator równoważnej ekspozycji",
     slug: "equivalent-exposure-calculator",

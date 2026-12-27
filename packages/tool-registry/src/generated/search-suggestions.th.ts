@@ -2293,6 +2293,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "equation-editor",
   },
   {
+    category: "finance",
+    name: "เครื่องคำนวณการลดสัดส่วนหุ้น",
+    slug: "equity-dilution-calculator",
+  },
+  {
     category: "image",
     name: "เครื่องคำนวณค่าแสงเทียบเท่า",
     slug: "equivalent-exposure-calculator",

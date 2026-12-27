@@ -2293,6 +2293,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "equation-editor",
   },
   {
+    category: "finance",
+    name: "حاسبة تخفيف الملكية",
+    slug: "equity-dilution-calculator",
+  },
+  {
     category: "image",
     name: "حاسبة التعريض المكافئ",
     slug: "equivalent-exposure-calculator",

@@ -2293,6 +2293,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "equation-editor",
   },
   {
+    category: "finance",
+    name: "Kalkylator för ägarutspädning",
+    slug: "equity-dilution-calculator",
+  },
+  {
     category: "image",
     name: "Beräkna motsvarande exponering",
     slug: "equivalent-exposure-calculator",

@@ -2293,6 +2293,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "equation-editor",
   },
   {
+    category: "finance",
+    name: "Verwatering van aandelen berekenen",
+    slug: "equity-dilution-calculator",
+  },
+  {
     category: "image",
     name: "Gelijkwaardige belichting berekenen",
     slug: "equivalent-exposure-calculator",
