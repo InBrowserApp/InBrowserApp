@@ -6298,6 +6298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "simple-interest-calculator",
   },
   {
+    category: "science",
+    name: "Calculadora de pêndulo simples",
+    slug: "simple-pendulum-calculator",
+  },
+  {
     category: "crypto",
     name: "Gerar Hash SipHash-128-2-4 de Texto ou Arquivo",
     slug: "siphash-128-2-4-hash-text-or-file",

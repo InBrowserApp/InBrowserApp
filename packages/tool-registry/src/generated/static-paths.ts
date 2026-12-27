@@ -115830,6 +115830,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "simple-pendulum-calculator",
+    language: "ar",
+  },
+  {
+    slug: "simple-pendulum-calculator",
+    language: "de",
+  },
+  {
+    slug: "simple-pendulum-calculator",
+    language: "en",
+  },
+  {
+    slug: "simple-pendulum-calculator",
+    language: "es",
+  },
+  {
+    slug: "simple-pendulum-calculator",
+    language: "fr",
+  },
+  {
+    slug: "simple-pendulum-calculator",
+    language: "he",
+  },
+  {
+    slug: "simple-pendulum-calculator",
+    language: "hi",
+  },
+  {
+    slug: "simple-pendulum-calculator",
+    language: "id",
+  },
+  {
+    slug: "simple-pendulum-calculator",
+    language: "it",
+  },
+  {
+    slug: "simple-pendulum-calculator",
+    language: "ja",
+  },
+  {
+    slug: "simple-pendulum-calculator",
+    language: "ko",
+  },
+  {
+    slug: "simple-pendulum-calculator",
+    language: "ms",
+  },
+  {
+    slug: "simple-pendulum-calculator",
+    language: "nl",
+  },
+  {
+    slug: "simple-pendulum-calculator",
+    language: "no",
+  },
+  {
+    slug: "simple-pendulum-calculator",
+    language: "pl",
+  },
+  {
+    slug: "simple-pendulum-calculator",
+    language: "pt",
+  },
+  {
+    slug: "simple-pendulum-calculator",
+    language: "ru",
+  },
+  {
+    slug: "simple-pendulum-calculator",
+    language: "sv",
+  },
+  {
+    slug: "simple-pendulum-calculator",
+    language: "th",
+  },
+  {
+    slug: "simple-pendulum-calculator",
+    language: "tr",
+  },
+  {
+    slug: "simple-pendulum-calculator",
+    language: "vi",
+  },
+  {
+    slug: "simple-pendulum-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "simple-pendulum-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "siphash-128-2-4-hash-text-or-file",
     language: "ar",
   },

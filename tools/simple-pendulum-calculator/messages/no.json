@@ -1,0 +1,20 @@
+{
+  "known": "Kjent verdi",
+  "length": "Pendellengde",
+  "period": "Periode",
+  "frequency": "Frekvens",
+  "unit": "Lengdeenhet",
+  "gravity": "Tyngdeakselerasjon",
+  "angle": "Utslagsvinkel",
+  "hint": "Mål fra loddrett nedover. La stå tomt for småvinkeltilnærmingen.",
+  "half": "Halv periode",
+  "increase": "Periodeøkning mot små vinkler",
+  "positive": "Skriv inn et positivt tall uten grupperingsskilletegn.",
+  "range": "Skriv inn en vinkel fra 0° til 90°.",
+  "limit": "Bruk mindre ekstreme verdier for å holde resultatet innenfor området.",
+  "empty": "Skriv inn kjent verdi og tyngdeakselerasjon.",
+  "reset": "Tilbakestill",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

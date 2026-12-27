@@ -1,0 +1,20 @@
+{
+  "known": "Bekende waarde",
+  "length": "Slingerlengte",
+  "period": "Periode",
+  "frequency": "Frequentie",
+  "unit": "Lengte-eenheid",
+  "gravity": "Zwaartekrachtsversnelling",
+  "angle": "Loslaathoek",
+  "hint": "Meet vanaf de verticale neerwaartse richting. Laat leeg voor de kleine-hoekbenadering.",
+  "half": "Halve periode",
+  "increase": "Periodetoename ten opzichte van kleine hoeken",
+  "positive": "Vul een positief getal zonder groeperingstekens in.",
+  "range": "Vul een hoek van 0° tot 90° in.",
+  "limit": "Gebruik minder extreme waarden om het resultaat binnen bereik te houden.",
+  "empty": "Vul de bekende waarde en zwaartekrachtsversnelling in.",
+  "reset": "Herstellen",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

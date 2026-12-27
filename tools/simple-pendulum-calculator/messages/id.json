@@ -1,0 +1,20 @@
+{
+  "known": "Nilai diketahui",
+  "length": "Panjang bandul",
+  "period": "Periode",
+  "frequency": "Frekuensi",
+  "unit": "Satuan panjang",
+  "gravity": "Percepatan gravitasi",
+  "angle": "Sudut pelepasan",
+  "hint": "Ukur dari arah vertikal ke bawah. Kosongkan untuk pendekatan sudut kecil.",
+  "half": "Setengah periode",
+  "increase": "Kenaikan periode dibanding sudut kecil",
+  "positive": "Masukkan angka positif tanpa pemisah kelompok digit.",
+  "range": "Masukkan sudut dari 0° hingga 90°.",
+  "limit": "Gunakan nilai yang tidak terlalu ekstrem agar hasil tetap dalam rentang.",
+  "empty": "Masukkan nilai yang diketahui dan gravitasi.",
+  "reset": "Reset",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}
