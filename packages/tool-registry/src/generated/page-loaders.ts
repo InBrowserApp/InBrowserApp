@@ -1085,6 +1085,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "mbtiles-to-pmtiles-converter": () =>
     import("@tool/mbtiles-to-pmtiles-converter/page"),
   "mbtiles-viewer": () => import("@tool/mbtiles-viewer/page"),
+  "mcnemar-test-calculator": () => import("@tool/mcnemar-test-calculator/page"),
   "md4-hash-text-or-file": () => import("@tool/md4-hash-text-or-file/page"),
   "md5-hash-text-or-file": () => import("@tool/md5-hash-text-or-file/page"),
   "mdf-to-iso-converter": () => import("@tool/mdf-to-iso-converter/page"),

@@ -1,0 +1,4 @@
+{
+  "name": "McNemar-toetscalculator",
+  "description": "Vergelijk gepaarde ja/nee-uitkomsten in een 2×2-tabel. Bekijk de exacte tweezijdige p-waarde van McNemar, aantallen in beide richtingen en percentages voor en na."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "McNemar’s Test Calculator",
+  "description": "Compare paired yes/no outcomes in a 2×2 table. Get the exact two-sided McNemar p-value, counts in each direction and before-and-after percentages."
+}

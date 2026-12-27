@@ -1,0 +1,4 @@
+{
+  "name": "Máy tính kiểm định McNemar",
+  "description": "So sánh kết quả có/không theo cặp trong bảng 2×2. Nhận giá trị p hai phía chính xác của McNemar, số cặp theo từng hướng và tỷ lệ trước và sau."
+}

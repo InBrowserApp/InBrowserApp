@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Uji McNemar",
+  "description": "Bandingkan hasil ya/tidak berpasangan dalam tabel 2×2. Dapatkan nilai p dua sisi eksak McNemar, jumlah perubahan tiap arah, dan persentase sebelum dan sesudah."
+}

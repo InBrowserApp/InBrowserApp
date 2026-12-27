@@ -1,5 +1,6 @@
 import { it, expect } from "vitest"
-import { analyze, fisher, range } from "./fisher"
+import { range } from "./counts"
+import { analyze, fisher } from "./fisher"
 
 it("includes tables tied with the observed weight and both inclusive tails", () => {
   expect(fisher(1, 9, 11, 3)).toEqual({
@@ -39,6 +40,7 @@ it("recognizes local digits and rejects fractional or grouped counts and zero ma
     ["0", "1", "0", "1"],
   ])
     expect(analyze(cells).error).toBe("margin")
+  expect(analyze(["9999", "2", "", ""]).error).toBe("limit")
   for (const n of ["9999", "10001"])
     expect(analyze([n, "1", "1", "1"]).error).toBe("limit")
 })

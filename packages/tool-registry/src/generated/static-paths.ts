@@ -76730,6 +76730,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "mcnemar-test-calculator",
+    language: "ar",
+  },
+  {
+    slug: "mcnemar-test-calculator",
+    language: "de",
+  },
+  {
+    slug: "mcnemar-test-calculator",
+    language: "en",
+  },
+  {
+    slug: "mcnemar-test-calculator",
+    language: "es",
+  },
+  {
+    slug: "mcnemar-test-calculator",
+    language: "fr",
+  },
+  {
+    slug: "mcnemar-test-calculator",
+    language: "he",
+  },
+  {
+    slug: "mcnemar-test-calculator",
+    language: "hi",
+  },
+  {
+    slug: "mcnemar-test-calculator",
+    language: "id",
+  },
+  {
+    slug: "mcnemar-test-calculator",
+    language: "it",
+  },
+  {
+    slug: "mcnemar-test-calculator",
+    language: "ja",
+  },
+  {
+    slug: "mcnemar-test-calculator",
+    language: "ko",
+  },
+  {
+    slug: "mcnemar-test-calculator",
+    language: "ms",
+  },
+  {
+    slug: "mcnemar-test-calculator",
+    language: "nl",
+  },
+  {
+    slug: "mcnemar-test-calculator",
+    language: "no",
+  },
+  {
+    slug: "mcnemar-test-calculator",
+    language: "pl",
+  },
+  {
+    slug: "mcnemar-test-calculator",
+    language: "pt",
+  },
+  {
+    slug: "mcnemar-test-calculator",
+    language: "ru",
+  },
+  {
+    slug: "mcnemar-test-calculator",
+    language: "sv",
+  },
+  {
+    slug: "mcnemar-test-calculator",
+    language: "th",
+  },
+  {
+    slug: "mcnemar-test-calculator",
+    language: "tr",
+  },
+  {
+    slug: "mcnemar-test-calculator",
+    language: "vi",
+  },
+  {
+    slug: "mcnemar-test-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "mcnemar-test-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "md4-hash-text-or-file",
     language: "ar",
   },
