@@ -1,4 +1,4 @@
 {
   "name": "Công cụ tính vận tốc gió trong ống gió",
-  "description": "Tính vận tốc gió hoặc lưu lượng trong ống gió tròn và chữ nhật. Chuyển CFM sang ft/min hoặc m³/h sang m/s và tìm kích thước ống theo vận tốc mục tiêu."
+  "description": "Tính vận tốc gió từ lưu lượng theo m³/h hoặc CFM và diện tích tiết diện ống gió. Có thể tính cả lưu lượng, chiều cao hoặc đường kính ống."
 }

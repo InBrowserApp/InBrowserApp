@@ -11,7 +11,7 @@
   "unit": "Enhet for {field}",
   "area": "Fritt tverrsnittsareal",
   "hint": "Mål åpningen innenfor eventuell kanalbekledning.",
-  "sizing": "Målene er bare basert på hastighet. Kontroller trykktap og tilgjengelige dimensjoner separat.",
+  "sizing": "Kontroller trykktap og tilgjengelige dimensjoner separat.",
   "empty": "Skriv inn kjente verdier for å se resultatet.",
   "invalid": "Skriv inn ikke-negative tall på opptil 20 tegn uten tusenskilletegn. Målene må være positive.",
   "positive": "Luftmengde og hastighet må begge være positive for å beregne et mål.",

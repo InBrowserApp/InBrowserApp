@@ -11,7 +11,7 @@
   "unit": "Jednostka: {field}",
   "area": "Pole przekroju czynnego",
   "hint": "Zmierz otwór wewnątrz ewentualnej wykładziny kanału.",
-  "sizing": "Wymiary wynikają wyłącznie z prędkości. Osobno sprawdź straty ciśnienia i dostępne rozmiary.",
+  "sizing": "Osobno sprawdź straty ciśnienia i dostępne rozmiary.",
   "empty": "Wprowadź znane wartości, aby zobaczyć wynik.",
   "invalid": "Wpisz liczby nieujemne o długości do 20 znaków, bez separatorów tysięcy. Wymiary muszą być dodatnie.",
   "positive": "Aby obliczyć wymiar, przepływ i prędkość muszą być dodatnie.",

@@ -11,7 +11,7 @@
   "unit": "Unit for {field}",
   "area": "Clear cross-sectional area",
   "hint": "Measure the opening inside any duct lining.",
-  "sizing": "Dimensions are based on velocity alone. Check pressure losses and available sizes separately.",
+  "sizing": "Check pressure losses and available sizes separately.",
   "empty": "Enter the known values to see the result.",
   "invalid": "Enter nonnegative numbers up to 20 characters without thousands separators. Dimensions must be positive.",
   "positive": "Airflow and velocity must both be positive to calculate a dimension.",

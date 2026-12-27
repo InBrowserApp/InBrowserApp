@@ -11,7 +11,7 @@
   "unit": "Einheit für {field}",
   "area": "Freier Querschnitt",
   "hint": "Messen Sie die Öffnung innerhalb einer eventuellen Kanalauskleidung.",
-  "sizing": "Die Abmessungen beruhen allein auf der Geschwindigkeit. Prüfen Sie Druckverluste und verfügbare Größen separat.",
+  "sizing": "Prüfen Sie Druckverluste und verfügbare Größen separat.",
   "empty": "Geben Sie die bekannten Werte ein, um das Ergebnis zu sehen.",
   "invalid": "Geben Sie nicht negative Zahlen mit höchstens 20 Zeichen ohne Tausendertrennzeichen ein. Abmessungen müssen positiv sein.",
   "positive": "Volumenstrom und Geschwindigkeit müssen beide positiv sein, um ein Maß zu berechnen.",

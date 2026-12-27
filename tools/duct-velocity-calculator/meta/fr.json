@@ -1,4 +1,4 @@
 {
   "name": "Calculateur de vitesse d’air en gaine",
-  "description": "Calculez la vitesse ou le débit d’air dans une gaine ronde ou rectangulaire. Convertissez les CFM en ft/min ou les m³/h en m/s et déterminez les dimensions pour une vitesse cible."
+  "description": "Calculez la vitesse moyenne de l’air à partir du débit en m³/h ou CFM et de la section de la gaine. Trouvez aussi le débit, la hauteur ou le diamètre."
 }

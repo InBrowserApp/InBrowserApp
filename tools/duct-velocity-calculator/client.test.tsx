@@ -24,11 +24,11 @@ test("uses the clear area and the appropriate flow and speed units", () => {
     speed: "ft/min",
   }
   const data = { ...input, flow: "600", width: "12", height: "8", speed: "900" }
-  expect(calculate("rect", "speed", data, us, "en").results?.[1]).toBe(
+  expect(calculate("rect", "speed", data, us, "en").results?.[0]).toBe(
     "900 ft/min"
   )
-  expect(calculate("rect", "flow", data, us, "en").results?.[1]).toBe("600 CFM")
-  expect(calculate("rect", "height", data, us, "en").results?.[1]).toBe("8 in")
+  expect(calculate("rect", "flow", data, us, "en").results?.[0]).toBe("600 CFM")
+  expect(calculate("rect", "height", data, us, "en").results?.[0]).toBe("8 in")
   expect(
     calculate("round", "speed", { ...input, flow: "360" }, defaults, "en")
       .results?.[0]
@@ -85,9 +85,17 @@ test("updates units, shape, errors and copy availability without losing inputs",
   render(<Duct messages={m} lang="en" />)
   const select = (label: string, value: string) =>
     fireEvent.change(screen.getByLabelText(label), { target: { value } })
+  select(m.solve, "flow")
+  screen.getByText(m.empty)
+  select(m.solve, "speed")
   select(m.shape, "round")
+  screen.getByText(m.empty)
+  fireEvent.change(screen.getByRole("textbox", { name: /Inside diameter/ }), {
+    target: { value: "200" },
+  })
   select(m.unit.replace("{field}", m.flow), "L/s")
   const field = screen.getByRole("textbox", { name: /Airflow/ })
+  expect((field as HTMLInputElement).value).toBe("900")
   fireEvent.change(field, { target: { value: "\u200e100" } })
   screen.getByText("3.18309886 m/s")
   select(m.solve, "size")
@@ -101,6 +109,10 @@ test("updates units, shape, errors and copy availability without losing inputs",
   screen.getByText(m.empty)
   fireEvent.click(screen.getByRole("button", { name: m.example }))
   select(m.shape, "rect")
+  screen.getByText(m.empty)
+  fireEvent.change(screen.getByRole("textbox", { name: /Inside width/ }), {
+    target: { value: "400" },
+  })
   screen.getByText("250 mm")
 })
 test("isolates RTL results", () => {

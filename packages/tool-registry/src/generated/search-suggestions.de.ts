@@ -1834,7 +1834,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "Luftgeschwindigkeitsrechner für Lüftungskanäle",
+    name: "Luftgeschwindigkeit im Kanal berechnen",
     slug: "duct-velocity-calculator",
   },
   {

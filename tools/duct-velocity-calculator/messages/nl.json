@@ -11,7 +11,7 @@
   "unit": "Eenheid voor {field}",
   "area": "Vrije doorsnede",
   "hint": "Meet de opening binnen eventuele kanaalbekleding.",
-  "sizing": "De afmetingen zijn alleen op de snelheid gebaseerd. Controleer drukverliezen en beschikbare maten afzonderlijk.",
+  "sizing": "Controleer drukverliezen en beschikbare maten afzonderlijk.",
   "empty": "Vul de bekende waarden in om het resultaat te zien.",
   "invalid": "Vul niet-negatieve getallen van maximaal 20 tekens in zonder scheidingstekens voor duizendtallen. Afmetingen moeten positief zijn.",
   "positive": "Debiet en snelheid moeten beide positief zijn om een afmeting te berekenen.",

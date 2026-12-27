@@ -1,4 +1,4 @@
 {
   "name": "Luchtsnelheid in kanalen berekenen",
-  "description": "Bereken de luchtsnelheid of het luchtdebiet in ronde en rechthoekige kanalen. Zet CFM om naar ft/min of m³/h naar m/s en bepaal kanaalafmetingen voor een gewenste snelheid."
+  "description": "Bereken de luchtsnelheid uit het luchtdebiet in m³/h of CFM en de kanaaldoorsnede. Bepaal ook het debiet, de hoogte of de diameter."
 }

@@ -11,7 +11,7 @@
   "unit": "Unità per {field}",
   "area": "Area libera della sezione",
   "hint": "Misura l’apertura all’interno di eventuali rivestimenti del condotto.",
-  "sizing": "Le dimensioni si basano solo sulla velocità. Verifica separatamente le perdite di carico e le misure disponibili.",
+  "sizing": "Verifica separatamente le perdite di carico e le misure disponibili.",
   "empty": "Inserisci i valori noti per vedere il risultato.",
   "invalid": "Inserisci numeri non negativi di massimo 20 caratteri senza separatori delle migliaia. Le dimensioni devono essere positive.",
   "positive": "Portata e velocità devono essere entrambe positive per calcolare una dimensione.",

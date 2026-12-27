@@ -1,4 +1,4 @@
 {
   "name": "Calculadora de velocidade do ar em dutos",
-  "description": "Calcule a velocidade ou a vazão de ar em dutos redondos e retangulares. Converta CFM em ft/min ou m³/h em m/s e encontre as dimensões para uma velocidade desejada."
+  "description": "Calcule a velocidade do ar pela vazão em m³/h ou CFM e pela área da seção do duto. Encontre também a vazão, a altura ou o diâmetro."
 }

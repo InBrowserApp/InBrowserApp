@@ -1,4 +1,4 @@
 {
   "name": "Kalkulator Halaju Udara dalam Salur",
-  "description": "Kira halaju udara atau kadar aliran dalam salur bulat dan segi empat tepat. Tukar CFM kepada ft/min atau m³/h kepada m/s dan cari dimensi salur bagi halaju sasaran."
+  "description": "Kira halaju udara berdasarkan kadar aliran dalam m³/h atau CFM dan luas keratan rentas salur. Cari juga kadar aliran, tinggi atau diameter salur."
 }

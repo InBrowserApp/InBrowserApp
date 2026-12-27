@@ -98,6 +98,13 @@ export function calculate(
   const results = Object.entries(units[target])
     .filter(([u]) => !sizing || u === "mm" || u === "in")
     .map(([u, f]) => format(value.div(f)) + " " + u)
+  // CFM and ft/min inputs put the corresponding US reading first.
+  if (
+    target === "flow" ? selected.speed === "ft/min" : selected.flow === "CFM"
+  ) {
+    const [us] = results.splice(1, 1)
+    results.unshift(us!)
+  }
   return {
     invalid,
     results,

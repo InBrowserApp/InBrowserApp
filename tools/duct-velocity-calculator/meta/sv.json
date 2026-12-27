@@ -1,4 +1,4 @@
 {
   "name": "Beräkna lufthastighet i ventilationskanaler",
-  "description": "Beräkna lufthastighet eller luftflöde i runda och rektangulära kanaler. Omvandla CFM till ft/min eller m³/h till m/s och hitta kanalmått för en önskad hastighet."
+  "description": "Beräkna lufthastigheten utifrån luftflödet i m³/h eller CFM och kanalens tvärsnittsarea. Du kan också räkna ut flöde, höjd eller diameter."
 }

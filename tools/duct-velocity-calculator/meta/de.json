@@ -1,4 +1,4 @@
 {
-  "name": "Luftgeschwindigkeitsrechner für Lüftungskanäle",
-  "description": "Berechnen Sie Luftgeschwindigkeit oder Volumenstrom in runden und rechteckigen Lüftungskanälen. Rechnen Sie CFM in ft/min oder m³/h in m/s um und bestimmen Sie Kanalmaße für eine Zielgeschwindigkeit."
+  "name": "Luftgeschwindigkeit im Kanal berechnen",
+  "description": "Berechnen Sie Luftgeschwindigkeit, Volumenstrom oder Innenmaße für runde und rechteckige Lüftungskanäle mit Angaben in m³/h oder CFM."
 }

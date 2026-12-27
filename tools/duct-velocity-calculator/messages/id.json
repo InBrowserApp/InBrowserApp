@@ -11,7 +11,7 @@
   "unit": "Satuan untuk {field}",
   "area": "Luas penampang bersih",
   "hint": "Ukur bukaan di dalam lapisan saluran udara.",
-  "sizing": "Dimensi hanya didasarkan pada kecepatan. Periksa kehilangan tekanan dan ukuran yang tersedia secara terpisah.",
+  "sizing": "Periksa kehilangan tekanan dan ukuran yang tersedia secara terpisah.",
   "empty": "Masukkan nilai yang diketahui untuk melihat hasil.",
   "invalid": "Masukkan angka tidak negatif hingga 20 karakter tanpa pemisah ribuan. Dimensi harus positif.",
   "positive": "Debit udara dan kecepatan harus positif untuk menghitung dimensi.",
