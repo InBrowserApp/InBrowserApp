@@ -1534,6 +1534,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Penukar CSV kepada Jadual LaTeX",
+    slug: "csv-to-latex-table-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "Penukar CSV ke OFX",
     slug: "csv-to-ofx-converter",
   },

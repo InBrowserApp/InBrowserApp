@@ -1,0 +1,4 @@
+{
+  "name": "CSV 轉 LaTeX 表格",
+  "description": "將 CSV、TSV 或從 Excel 複製的儲存格轉成 LaTeX 表格，自動處理特殊字元。選擇欄位對齊方式和 booktabs 橫線樣式，再複製 tabular 程式碼或下載 .tex 檔。"
+}

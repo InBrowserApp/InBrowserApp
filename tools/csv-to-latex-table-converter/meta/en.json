@@ -1,0 +1,4 @@
+{
+  "name": "CSV to LaTeX Table Converter",
+  "description": "Convert CSV, TSV or pasted Excel cells to a LaTeX table. Escape special characters, choose alignment and booktabs rules, and copy or download the tabular code."
+}

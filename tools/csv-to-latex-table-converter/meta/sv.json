@@ -1,0 +1,4 @@
+{
+  "name": "CSV till LaTeX-tabell",
+  "description": "Gör om CSV, TSV eller Excel-celler till en LaTeX-tabell. Välj justering och linjer från booktabs. Kopiera eller ladda ner tabular-koden med specialtecknen hanterade."
+}

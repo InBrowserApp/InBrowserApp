@@ -1,0 +1,4 @@
+{
+  "name": "Convertitore da CSV a tabella LaTeX",
+  "description": "Converti CSV, TSV o celle di Excel in una tabella LaTeX. Scegli allineamento e linee di booktabs, poi copia o scarica il codice tabular con i caratteri speciali già gestiti."
+}
