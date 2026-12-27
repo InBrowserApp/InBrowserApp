@@ -6668,6 +6668,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "syntax-tree-generator",
   },
   {
+    category: "text",
+    name: "Zamiana tabulatorów na spacje",
+    slug: "tabs-to-spaces-converter",
+  },
+  {
     category: "math",
     name: "Licznik kliknięć online",
     slug: "tally-counter",

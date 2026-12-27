@@ -6668,6 +6668,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "syntax-tree-generator",
   },
   {
+    category: "text",
+    name: "تحويل علامات الجدولة إلى مسافات",
+    slug: "tabs-to-spaces-converter",
+  },
+  {
     category: "math",
     name: "عداد رقمي",
     slug: "tally-counter",

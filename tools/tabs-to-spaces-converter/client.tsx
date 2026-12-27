@@ -1,0 +1,188 @@
+import { useCallback, useId, useRef, useState } from "react"
+import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
+import { Button } from "@workspace/ui/components/ui/button"
+import { Card, CardContent } from "@workspace/ui/components/ui/card"
+import { Checkbox } from "@workspace/ui/components/ui/checkbox"
+import { Textarea } from "@workspace/ui/components/ui/textarea"
+import { Download, Eraser, FileText } from "@workspace/ui/icons"
+import { downloadBlob } from "@workspace/ui/lib/download-blob"
+import { convert, inputLimit } from "./core/tabs"
+import type english from "./messages/en.json"
+
+export type Messages = typeof english
+const editor =
+  "field-sizing-fixed font-mono h-40 resize-y md:h-60 md:text-base whitespace-pre overflow-auto"
+const header = "flex flex-wrap items-center justify-between gap-2"
+const action = "h-auto min-h-11 max-w-full whitespace-normal"
+const panel = "grid min-w-0 content-start gap-3"
+
+export default function TabsToSpacesConverter({
+  messages: m,
+  lang,
+}: {
+  messages: Messages
+  lang: string
+}) {
+  const id = useId()
+  const source = useRef<HTMLTextAreaElement>(null)
+  const [text, setText] = useState("")
+  const readInput = useCallback((node: HTMLTextAreaElement | null) => {
+    source.current = node
+    // Preserve text pasted before hydration.
+    if (node) setText(node.value)
+  }, [])
+  const [width, setWidth] = useState(4)
+  const [leading, setLeading] = useState(true)
+  const [expand, setExpand] = useState(true)
+  const tooLong = text.length > inputLimit
+  const { output: result, count } = convert(
+    tooLong ? "" : text,
+    width,
+    leading,
+    expand
+  )
+  const select =
+    "h-10 min-w-0 rounded-lg border border-input bg-background px-2 text-base font-normal dark:scheme-dark"
+
+  return (
+    <Card>
+      <CardContent className="grid gap-5 [overflow-wrap:anywhere] md:grid-cols-2">
+        <div className="flex flex-wrap items-end gap-4 md:col-span-2">
+          <label className="grid min-w-0 grow gap-1.5 text-sm font-medium">
+            {m.direction}
+            <select
+              className={select}
+              value={expand ? "expand" : "compress"}
+              onChange={(e) => setExpand(e.target.value === "expand")}
+            >
+              <option value="expand">{m.expand}</option>
+              <option value="compress">{m.compress}</option>
+            </select>
+          </label>
+          <label className="grid gap-1.5 text-sm font-medium">
+            {m.width}
+            <select
+              className={select + " w-full min-w-20"}
+              value={width}
+              onChange={(e) => setWidth(Number(e.target.value))}
+            >
+              {[2, 3, 4, 5, 6, 7, 8].map((n) => (
+                <option value={n} key={n}>
+                  {n.toLocaleString(lang)}
+                </option>
+              ))}
+            </select>
+          </label>
+          <label className="flex min-h-10 cursor-pointer items-center gap-2 text-sm">
+            <Checkbox
+              checked={leading}
+              onCheckedChange={(v) => setLeading(v === true)}
+            />
+            {m.leading}
+          </label>
+        </div>
+        <div className={panel}>
+          <div className={header}>
+            <label htmlFor={id} className="font-medium">
+              {m.source}
+            </label>
+            <Button
+              variant="ghost"
+              size="sm"
+              className={action}
+              onClick={() => {
+                const tab = expand ? "\t" : " ".repeat(width)
+                setText(
+                  text
+                    ? ""
+                    : `if (ready) {\n${tab}start()\n${tab}if (debug) {\n${tab}${tab}log()\n${tab}}\n}`
+                )
+                source.current!.focus()
+              }}
+            >
+              {text ? <Eraser /> : <FileText />}
+              {text ? m.clear : m.example}
+            </Button>
+          </div>
+          <Textarea
+            id={id}
+            ref={readInput}
+            value={text}
+            dir={text ? "ltr" : "auto"}
+            style={{ tabSize: width }}
+            wrap="off"
+            spellCheck={false}
+            placeholder={m.paste}
+            className={editor}
+            onChange={(e) => setText(e.target.value)}
+            aria-invalid={tooLong}
+            aria-describedby={tooLong ? id + "error" : undefined}
+          />
+          {tooLong && (
+            <p
+              role="alert"
+              id={id + "error"}
+              className="text-sm text-destructive"
+            >
+              {m.limit}
+            </p>
+          )}
+        </div>
+        <div className={panel}>
+          <div className={header}>
+            <label className="font-medium" htmlFor={id + "result"}>
+              {m.result}
+            </label>
+            <ToolCopyButton
+              key={result}
+              className={action}
+              variant="default"
+              value={result}
+              copyLabel={m.copy}
+              copiedLabel={m.copied}
+              failedLabel={m.failed}
+            />
+          </div>
+          <Textarea
+            id={id + "result"}
+            value={result}
+            dir={text ? "ltr" : "auto"}
+            style={{ tabSize: width }}
+            wrap="off"
+            spellCheck={false}
+            readOnly
+            placeholder={text ? undefined : m.preview}
+            className={editor}
+          />
+          <div className={header}>
+            <p role="status" className="text-sm text-muted-foreground">
+              {text &&
+                !tooLong &&
+                (count
+                  ? (expand ? m.removed : m.added).replace(
+                      "{count}",
+                      count.toLocaleString(lang)
+                    )
+                  : m.unchanged)}
+            </p>
+            <Button
+              variant="outline"
+              size="sm"
+              className={action}
+              disabled={!result}
+              onClick={() =>
+                downloadBlob(
+                  new Blob([result], { type: "text/plain;charset=utf-8" }),
+                  "converted.txt"
+                )
+              }
+            >
+              <Download />
+              {m.download}
+            </Button>
+          </div>
+        </div>
+      </CardContent>
+    </Card>
+  )
+}

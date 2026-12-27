@@ -179456,6 +179456,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedGroups: ["linguistics-diagrams", "text-diagram-preview"],
   },
   {
+    slug: "tabs-to-spaces-converter",
+    category: "text",
+    secondaryCategories: ["developer"],
+    icon: "space",
+    tags: [
+      "tabs to spaces",
+      "spaces to tabs",
+      "indentation converter",
+      "tab width",
+      "expand tabs",
+      "tab stops",
+      "convert indentation",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل علامات الجدولة إلى مسافات",
+        description:
+          "حوّل علامات الجدولة إلى مسافات أو العكس في الكود والنص العادي. حدّد عرض الجدولة واختر تعديل المسافة البادئة فقط أو السطر بأكمله، ثم انسخ النتيجة أو نزّلها.",
+      },
+      de: {
+        name: "Tabulatoren in Leerzeichen umwandeln",
+        description:
+          "Wandle Tabs in Leerzeichen um oder umgekehrt. Lege die Tabulatorbreite fest, ändere nur Einrückungen oder ganze Zeilen und kopiere oder speichere das Ergebnis.",
+      },
+      en: {
+        name: "Tabs to Spaces Converter",
+        description:
+          "Convert tabs to spaces or spaces to tabs in code and plain text. Choose a tab width, change indentation only or process every line, then copy or download the result.",
+      },
+      es: {
+        name: "Convertir tabulaciones en espacios",
+        description:
+          "Convierte tabulaciones en espacios o al revés en código y texto plano. Elige el ancho de tabulación y cambia solo la sangría o toda la línea. Copia o descarga el resultado.",
+      },
+      fr: {
+        name: "Convertir les tabulations en espaces",
+        description:
+          "Remplacez les tabulations par des espaces ou inversement dans du code ou du texte brut. Réglez la largeur, modifiez l’indentation ou les lignes entières et copiez ou téléchargez le résultat.",
+      },
+      he: {
+        name: "המרת טאבים לרווחים",
+        description:
+          "המירו טאבים לרווחים או להפך בקוד ובטקסט פשוט. הגדירו את רוחב הטאב, בחרו אם לשנות רק את ההזחה או את כל השורה והעתיקו או הורידו את התוצאה.",
+      },
+      hi: {
+        name: "टैब और स्पेस कनवर्टर",
+        description:
+          "कोड और सादे टेक्स्ट में टैब को स्पेस या स्पेस को टैब में बदलें। टैब की चौड़ाई चुनें, सिर्फ़ इंडेंटेशन या पूरी लाइन बदलें और नतीजा कॉपी या डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter Tab ke Spasi",
+        description:
+          "Ubah tab menjadi spasi atau sebaliknya dalam kode dan teks biasa. Atur lebar tab dan ubah hanya indentasi atau seluruh baris, lalu salin atau unduh hasilnya.",
+      },
+      it: {
+        name: "Convertire tabulazioni in spazi",
+        description:
+          "Converti le tabulazioni in spazi o viceversa nel codice e nel testo semplice. Imposta la larghezza e modifica solo i rientri o le righe intere. Copia o scarica il risultato.",
+      },
+      ja: {
+        name: "タブ・スペース変換ツール",
+        description:
+          "コードやプレーンテキストのタブをスペースに、スペースをタブに変換。タブ幅を指定し、行頭のインデントだけ、または行全体を変換してコピーやダウンロードができます。",
+      },
+      ko: {
+        name: "탭과 공백 변환기",
+        description:
+          "코드와 일반 텍스트에서 탭을 공백으로, 공백을 탭으로 변환하세요. 탭 너비를 설정하고 들여쓰기만 또는 줄 전체를 변환한 뒤 결과를 복사하거나 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar Tab kepada Ruang",
+        description:
+          "Tukar tab kepada ruang atau sebaliknya dalam kod dan teks biasa. Tetapkan lebar tab, ubah inden sahaja atau seluruh baris, kemudian salin atau muat turun hasilnya.",
+      },
+      nl: {
+        name: "Tabs naar spaties omzetten",
+        description:
+          "Zet tabs om in spaties of andersom in code en platte tekst. Kies de tabbreedte, wijzig alleen de inspringing of de hele regel en kopieer of download het resultaat.",
+      },
+      no: {
+        name: "Gjør om tabulatorer til mellomrom",
+        description:
+          "Bytt tabulatorer til mellomrom eller omvendt i kode og ren tekst. Velg tabulatorbredde, endre bare innrykk eller hele linjer og kopier eller last ned resultatet.",
+      },
+      pl: {
+        name: "Zamiana tabulatorów na spacje",
+        description:
+          "Zamień tabulatory na spacje lub odwrotnie w kodzie i zwykłym tekście. Ustaw szerokość tabulacji, zmień same wcięcia lub całe wiersze i skopiuj lub pobierz wynik.",
+      },
+      pt: {
+        name: "Converter tabulações em espaços",
+        description:
+          "Converta tabulações em espaços ou vice-versa em código e texto simples. Defina a largura da tabulação e altere só o recuo ou a linha inteira. Copie ou baixe o resultado.",
+      },
+      ru: {
+        name: "Замена табуляции пробелами",
+        description:
+          "Замените табуляцию пробелами или наоборот в коде и обычном тексте. Задайте ширину табуляции, измените только отступы или строки целиком и скопируйте или скачайте результат.",
+      },
+      sv: {
+        name: "Omvandla tabbar till mellanslag",
+        description:
+          "Byt tabbar mot mellanslag eller tvärtom i kod och vanlig text. Välj tabulatorbredd, ändra bara indrag eller hela rader och kopiera eller ladda ner resultatet.",
+      },
+      th: {
+        name: "แปลงแท็บเป็นช่องว่าง",
+        description:
+          "แปลงแท็บเป็นช่องว่างหรือแปลงกลับในโค้ดและข้อความธรรมดา กำหนดความกว้างแท็บ เลือกเปลี่ยนเฉพาะระยะเยื้องหรือทั้งบรรทัด แล้วคัดลอกหรือดาวน์โหลดผลลัพธ์",
+      },
+      tr: {
+        name: "Sekmeleri Boşluğa Dönüştürme",
+        description:
+          "Kodda ve düz metinde sekmeleri boşluklara veya boşlukları sekmelere dönüştürün. Sekme genişliğini seçin, yalnızca girintiyi veya tüm satırı değiştirip sonucu kopyalayın ya da indirin.",
+      },
+      vi: {
+        name: "Chuyển tab thành dấu cách",
+        description:
+          "Đổi tab thành dấu cách hoặc ngược lại trong mã và văn bản thuần túy. Chọn độ rộng tab, chỉ đổi phần thụt lề hoặc cả dòng rồi sao chép hoặc tải kết quả.",
+      },
+      "zh-CN": {
+        name: "制表符与空格转换器",
+        description:
+          "将代码或纯文本中的 Tab 制表符转为空格，也可将空格转回制表符。自定义制表符宽度，选择仅转换行首缩进或处理整行，再复制结果或下载 TXT 文件。",
+      },
+      "zh-TW": {
+        name: "Tab 與空格轉換器",
+        description:
+          "將程式碼或純文字中的定位字元（Tab）轉成空格，也能將空格轉回 Tab。設定 Tab 寬度，選擇僅轉換行首縮排或處理整行，再複製結果或下載 TXT 檔。",
+      },
+    },
+    relatedGroups: ["text-cleanup"],
+    relatedTools: [
+      "remove-extra-spaces",
+      "unicode-invisible-character-checker",
+      "text-diff",
+      "text-wrapper",
+    ],
+  },
+  {
     slug: "tally-counter",
     category: "math",
     secondaryCategories: ["misc"],
@@ -384639,6 +384778,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["linguistics-diagrams", "text-diagram-preview"],
+  },
+  "tabs-to-spaces-converter": {
+    slug: "tabs-to-spaces-converter",
+    category: "text",
+    secondaryCategories: ["developer"],
+    icon: "space",
+    tags: [
+      "tabs to spaces",
+      "spaces to tabs",
+      "indentation converter",
+      "tab width",
+      "expand tabs",
+      "tab stops",
+      "convert indentation",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل علامات الجدولة إلى مسافات",
+        description:
+          "حوّل علامات الجدولة إلى مسافات أو العكس في الكود والنص العادي. حدّد عرض الجدولة واختر تعديل المسافة البادئة فقط أو السطر بأكمله، ثم انسخ النتيجة أو نزّلها.",
+      },
+      de: {
+        name: "Tabulatoren in Leerzeichen umwandeln",
+        description:
+          "Wandle Tabs in Leerzeichen um oder umgekehrt. Lege die Tabulatorbreite fest, ändere nur Einrückungen oder ganze Zeilen und kopiere oder speichere das Ergebnis.",
+      },
+      en: {
+        name: "Tabs to Spaces Converter",
+        description:
+          "Convert tabs to spaces or spaces to tabs in code and plain text. Choose a tab width, change indentation only or process every line, then copy or download the result.",
+      },
+      es: {
+        name: "Convertir tabulaciones en espacios",
+        description:
+          "Convierte tabulaciones en espacios o al revés en código y texto plano. Elige el ancho de tabulación y cambia solo la sangría o toda la línea. Copia o descarga el resultado.",
+      },
+      fr: {
+        name: "Convertir les tabulations en espaces",
+        description:
+          "Remplacez les tabulations par des espaces ou inversement dans du code ou du texte brut. Réglez la largeur, modifiez l’indentation ou les lignes entières et copiez ou téléchargez le résultat.",
+      },
+      he: {
+        name: "המרת טאבים לרווחים",
+        description:
+          "המירו טאבים לרווחים או להפך בקוד ובטקסט פשוט. הגדירו את רוחב הטאב, בחרו אם לשנות רק את ההזחה או את כל השורה והעתיקו או הורידו את התוצאה.",
+      },
+      hi: {
+        name: "टैब और स्पेस कनवर्टर",
+        description:
+          "कोड और सादे टेक्स्ट में टैब को स्पेस या स्पेस को टैब में बदलें। टैब की चौड़ाई चुनें, सिर्फ़ इंडेंटेशन या पूरी लाइन बदलें और नतीजा कॉपी या डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter Tab ke Spasi",
+        description:
+          "Ubah tab menjadi spasi atau sebaliknya dalam kode dan teks biasa. Atur lebar tab dan ubah hanya indentasi atau seluruh baris, lalu salin atau unduh hasilnya.",
+      },
+      it: {
+        name: "Convertire tabulazioni in spazi",
+        description:
+          "Converti le tabulazioni in spazi o viceversa nel codice e nel testo semplice. Imposta la larghezza e modifica solo i rientri o le righe intere. Copia o scarica il risultato.",
+      },
+      ja: {
+        name: "タブ・スペース変換ツール",
+        description:
+          "コードやプレーンテキストのタブをスペースに、スペースをタブに変換。タブ幅を指定し、行頭のインデントだけ、または行全体を変換してコピーやダウンロードができます。",
+      },
+      ko: {
+        name: "탭과 공백 변환기",
+        description:
+          "코드와 일반 텍스트에서 탭을 공백으로, 공백을 탭으로 변환하세요. 탭 너비를 설정하고 들여쓰기만 또는 줄 전체를 변환한 뒤 결과를 복사하거나 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar Tab kepada Ruang",
+        description:
+          "Tukar tab kepada ruang atau sebaliknya dalam kod dan teks biasa. Tetapkan lebar tab, ubah inden sahaja atau seluruh baris, kemudian salin atau muat turun hasilnya.",
+      },
+      nl: {
+        name: "Tabs naar spaties omzetten",
+        description:
+          "Zet tabs om in spaties of andersom in code en platte tekst. Kies de tabbreedte, wijzig alleen de inspringing of de hele regel en kopieer of download het resultaat.",
+      },
+      no: {
+        name: "Gjør om tabulatorer til mellomrom",
+        description:
+          "Bytt tabulatorer til mellomrom eller omvendt i kode og ren tekst. Velg tabulatorbredde, endre bare innrykk eller hele linjer og kopier eller last ned resultatet.",
+      },
+      pl: {
+        name: "Zamiana tabulatorów na spacje",
+        description:
+          "Zamień tabulatory na spacje lub odwrotnie w kodzie i zwykłym tekście. Ustaw szerokość tabulacji, zmień same wcięcia lub całe wiersze i skopiuj lub pobierz wynik.",
+      },
+      pt: {
+        name: "Converter tabulações em espaços",
+        description:
+          "Converta tabulações em espaços ou vice-versa em código e texto simples. Defina a largura da tabulação e altere só o recuo ou a linha inteira. Copie ou baixe o resultado.",
+      },
+      ru: {
+        name: "Замена табуляции пробелами",
+        description:
+          "Замените табуляцию пробелами или наоборот в коде и обычном тексте. Задайте ширину табуляции, измените только отступы или строки целиком и скопируйте или скачайте результат.",
+      },
+      sv: {
+        name: "Omvandla tabbar till mellanslag",
+        description:
+          "Byt tabbar mot mellanslag eller tvärtom i kod och vanlig text. Välj tabulatorbredd, ändra bara indrag eller hela rader och kopiera eller ladda ner resultatet.",
+      },
+      th: {
+        name: "แปลงแท็บเป็นช่องว่าง",
+        description:
+          "แปลงแท็บเป็นช่องว่างหรือแปลงกลับในโค้ดและข้อความธรรมดา กำหนดความกว้างแท็บ เลือกเปลี่ยนเฉพาะระยะเยื้องหรือทั้งบรรทัด แล้วคัดลอกหรือดาวน์โหลดผลลัพธ์",
+      },
+      tr: {
+        name: "Sekmeleri Boşluğa Dönüştürme",
+        description:
+          "Kodda ve düz metinde sekmeleri boşluklara veya boşlukları sekmelere dönüştürün. Sekme genişliğini seçin, yalnızca girintiyi veya tüm satırı değiştirip sonucu kopyalayın ya da indirin.",
+      },
+      vi: {
+        name: "Chuyển tab thành dấu cách",
+        description:
+          "Đổi tab thành dấu cách hoặc ngược lại trong mã và văn bản thuần túy. Chọn độ rộng tab, chỉ đổi phần thụt lề hoặc cả dòng rồi sao chép hoặc tải kết quả.",
+      },
+      "zh-CN": {
+        name: "制表符与空格转换器",
+        description:
+          "将代码或纯文本中的 Tab 制表符转为空格，也可将空格转回制表符。自定义制表符宽度，选择仅转换行首缩进或处理整行，再复制结果或下载 TXT 文件。",
+      },
+      "zh-TW": {
+        name: "Tab 與空格轉換器",
+        description:
+          "將程式碼或純文字中的定位字元（Tab）轉成空格，也能將空格轉回 Tab。設定 Tab 寬度，選擇僅轉換行首縮排或處理整行，再複製結果或下載 TXT 檔。",
+      },
+    },
+    relatedGroups: ["text-cleanup"],
+    relatedTools: [
+      "remove-extra-spaces",
+      "unicode-invisible-character-checker",
+      "text-diff",
+      "text-wrapper",
+    ],
   },
   "tally-counter": {
     slug: "tally-counter",

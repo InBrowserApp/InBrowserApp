@@ -6668,6 +6668,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "syntax-tree-generator",
   },
   {
+    category: "text",
+    name: "Chuyển tab thành dấu cách",
+    slug: "tabs-to-spaces-converter",
+  },
+  {
     category: "math",
     name: "Bộ đếm trực tuyến",
     slug: "tally-counter",

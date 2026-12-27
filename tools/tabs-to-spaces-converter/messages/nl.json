@@ -1,0 +1,21 @@
+{
+  "source": "Oorspronkelijke tekst",
+  "paste": "Plak code of platte tekst",
+  "result": "Omgezette tekst",
+  "preview": "Hier verschijnt het resultaat",
+  "example": "Voorbeeld proberen",
+  "clear": "Wissen",
+  "direction": "Omzetten",
+  "expand": "Tabs naar spaties",
+  "compress": "Spaties naar tabs",
+  "width": "Tabbreedte",
+  "leading": "Alleen inspringing",
+  "unchanged": "Geen wijzigingen met deze instellingen.",
+  "removed": "Vervangen tabs: {count}",
+  "added": "Toegevoegde tabs: {count}",
+  "copy": "Kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "download": "TXT downloaden",
+  "limit": "Gebruik maximaal 100.000 UTF-16-code-eenheden. Sommige emoji nemen twee eenheden in."
+}

@@ -6668,6 +6668,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "syntax-tree-generator",
   },
   {
+    category: "text",
+    name: "タブ・スペース変換ツール",
+    slug: "tabs-to-spaces-converter",
+  },
+  {
     category: "math",
     name: "オンラインカウンター",
     slug: "tally-counter",

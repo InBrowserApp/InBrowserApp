@@ -6668,6 +6668,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "syntax-tree-generator",
   },
   {
+    category: "text",
+    name: "Konverter Tab ke Spasi",
+    slug: "tabs-to-spaces-converter",
+  },
+  {
     category: "math",
     name: "Penghitung Klik Online",
     slug: "tally-counter",

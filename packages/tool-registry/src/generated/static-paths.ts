@@ -122638,6 +122638,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "tabs-to-spaces-converter",
+    language: "ar",
+  },
+  {
+    slug: "tabs-to-spaces-converter",
+    language: "de",
+  },
+  {
+    slug: "tabs-to-spaces-converter",
+    language: "en",
+  },
+  {
+    slug: "tabs-to-spaces-converter",
+    language: "es",
+  },
+  {
+    slug: "tabs-to-spaces-converter",
+    language: "fr",
+  },
+  {
+    slug: "tabs-to-spaces-converter",
+    language: "he",
+  },
+  {
+    slug: "tabs-to-spaces-converter",
+    language: "hi",
+  },
+  {
+    slug: "tabs-to-spaces-converter",
+    language: "id",
+  },
+  {
+    slug: "tabs-to-spaces-converter",
+    language: "it",
+  },
+  {
+    slug: "tabs-to-spaces-converter",
+    language: "ja",
+  },
+  {
+    slug: "tabs-to-spaces-converter",
+    language: "ko",
+  },
+  {
+    slug: "tabs-to-spaces-converter",
+    language: "ms",
+  },
+  {
+    slug: "tabs-to-spaces-converter",
+    language: "nl",
+  },
+  {
+    slug: "tabs-to-spaces-converter",
+    language: "no",
+  },
+  {
+    slug: "tabs-to-spaces-converter",
+    language: "pl",
+  },
+  {
+    slug: "tabs-to-spaces-converter",
+    language: "pt",
+  },
+  {
+    slug: "tabs-to-spaces-converter",
+    language: "ru",
+  },
+  {
+    slug: "tabs-to-spaces-converter",
+    language: "sv",
+  },
+  {
+    slug: "tabs-to-spaces-converter",
+    language: "th",
+  },
+  {
+    slug: "tabs-to-spaces-converter",
+    language: "tr",
+  },
+  {
+    slug: "tabs-to-spaces-converter",
+    language: "vi",
+  },
+  {
+    slug: "tabs-to-spaces-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "tabs-to-spaces-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "tally-counter",
     language: "ar",
   },
