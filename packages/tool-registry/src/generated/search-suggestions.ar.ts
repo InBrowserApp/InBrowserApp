@@ -929,6 +929,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "حاسبة دورة تحويل النقد",
+    slug: "cash-conversion-cycle-calculator",
+  },
+  {
+    category: "finance",
     name: "حاسبة عدّ النقود",
     slug: "cash-counter",
   },

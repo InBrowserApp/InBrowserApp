@@ -929,6 +929,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator Kitaran Penukaran Tunai",
+    slug: "cash-conversion-cycle-calculator",
+  },
+  {
+    category: "finance",
     name: "Pengira Wang Tunai",
     slug: "cash-counter",
   },

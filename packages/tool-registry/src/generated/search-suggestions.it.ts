@@ -929,6 +929,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calcolatore del ciclo di conversione del contante",
+    slug: "cash-conversion-cycle-calculator",
+  },
+  {
+    category: "finance",
     name: "Contatore di contanti",
     slug: "cash-counter",
   },

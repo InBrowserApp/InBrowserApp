@@ -929,6 +929,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "नकद रूपांतरण चक्र कैलकुलेटर",
+    slug: "cash-conversion-cycle-calculator",
+  },
+  {
+    category: "finance",
     name: "नकद गणना कैलकुलेटर",
     slug: "cash-counter",
   },
