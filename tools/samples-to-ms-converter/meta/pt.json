@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de amostras para milissegundos",
+  "description": "Converta amostras de áudio em ms e vice-versa com taxas de 1 a 1.000.000 Hz. Encontre o número inteiro mais próximo e compare durações de buffer."
+}

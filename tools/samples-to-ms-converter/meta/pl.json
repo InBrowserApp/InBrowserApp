@@ -1,0 +1,4 @@
+{
+  "name": "Konwerter próbek na milisekundy",
+  "description": "Przeliczaj próbki audio na milisekundy i odwrotnie przy częstotliwości próbkowania od 1 do 1 000 000 Hz. Znajdź najbliższą całkowitą liczbę próbek i porównaj czas trwania buforów."
+}

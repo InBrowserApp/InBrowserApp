@@ -1,0 +1,4 @@
+{
+  "name": "Convertitore campioni in millisecondi",
+  "description": "Converti campioni audio in ms e viceversa con frequenze da 1 a 1.000.000 Hz. Trova il numero intero più vicino e confronta la durata dei buffer."
+}

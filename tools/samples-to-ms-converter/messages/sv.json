@@ -1,0 +1,18 @@
+{
+  "rate": "Samplingsfrekvens (Hz)",
+  "input": "Omvandla från",
+  "samples": "Samplingar",
+  "ms": "Millisekunder",
+  "nearest": "Närmaste hela antal samplingar",
+  "actual": "Tid efter avrundning",
+  "buffers": "Bufferttid",
+  "note": "En buffert vid vald frekvens. Total latens beror också på ljudgränssnitt, drivrutin och insticksprogram.",
+  "rateError": "Ange ett heltal från 1 till 1 000 000 Hz.",
+  "samplesError": "Ange ett icke-negativt heltal med högst 12 siffror.",
+  "msError": "Ange noll eller mer med högst 9 siffror före och 6 efter decimaltecknet.",
+  "empty": "Ange samplingsfrekvens och ett värde.",
+  "reset": "Återställ",
+  "copy": "Kopiera",
+  "copied": "Kopierat",
+  "failed": "Kunde inte kopiera"
+}

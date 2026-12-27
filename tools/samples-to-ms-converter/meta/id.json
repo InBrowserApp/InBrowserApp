@@ -1,0 +1,4 @@
+{
+  "name": "Konverter Sampel ke Milidetik",
+  "description": "Konversi sampel audio ke ms dan sebaliknya pada laju sampel 1 hingga 1.000.000 Hz. Bandingkan durasi buffer audio."
+}

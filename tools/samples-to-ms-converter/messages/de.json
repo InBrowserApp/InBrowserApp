@@ -1,0 +1,18 @@
+{
+  "rate": "Abtastrate (Hz)",
+  "input": "Umrechnen von",
+  "samples": "Samples",
+  "ms": "Millisekunden",
+  "nearest": "Nächste ganze Samplezahl",
+  "actual": "Dauer nach Rundung",
+  "buffers": "Pufferdauer",
+  "note": "Ein Puffer bei der gewählten Rate. Die Gesamtlatenz hängt auch von Interface, Treiber und Plug-ins ab.",
+  "rateError": "Gib eine ganze Zahl von 1 bis 1.000.000 Hz ein.",
+  "samplesError": "Gib eine nicht negative ganze Zahl mit höchstens 12 Ziffern ein.",
+  "msError": "Gib null oder mehr mit höchstens 9 Vorkomma- und 6 Nachkommastellen ein.",
+  "empty": "Gib eine Abtastrate und einen Wert ein.",
+  "reset": "Zurücksetzen",
+  "copy": "Kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

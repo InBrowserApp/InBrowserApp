@@ -5898,6 +5898,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "saml-response-viewer",
   },
   {
+    category: "audio",
+    name: "ממיר דגימות למילישניות",
+    slug: "samples-to-ms-converter",
+  },
+  {
     category: "diagram",
     name: "יצירת תרשים סאנקי",
     slug: "sankey-diagram-maker",

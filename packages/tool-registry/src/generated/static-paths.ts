@@ -108470,6 +108470,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "samples-to-ms-converter",
+    language: "ar",
+  },
+  {
+    slug: "samples-to-ms-converter",
+    language: "de",
+  },
+  {
+    slug: "samples-to-ms-converter",
+    language: "en",
+  },
+  {
+    slug: "samples-to-ms-converter",
+    language: "es",
+  },
+  {
+    slug: "samples-to-ms-converter",
+    language: "fr",
+  },
+  {
+    slug: "samples-to-ms-converter",
+    language: "he",
+  },
+  {
+    slug: "samples-to-ms-converter",
+    language: "hi",
+  },
+  {
+    slug: "samples-to-ms-converter",
+    language: "id",
+  },
+  {
+    slug: "samples-to-ms-converter",
+    language: "it",
+  },
+  {
+    slug: "samples-to-ms-converter",
+    language: "ja",
+  },
+  {
+    slug: "samples-to-ms-converter",
+    language: "ko",
+  },
+  {
+    slug: "samples-to-ms-converter",
+    language: "ms",
+  },
+  {
+    slug: "samples-to-ms-converter",
+    language: "nl",
+  },
+  {
+    slug: "samples-to-ms-converter",
+    language: "no",
+  },
+  {
+    slug: "samples-to-ms-converter",
+    language: "pl",
+  },
+  {
+    slug: "samples-to-ms-converter",
+    language: "pt",
+  },
+  {
+    slug: "samples-to-ms-converter",
+    language: "ru",
+  },
+  {
+    slug: "samples-to-ms-converter",
+    language: "sv",
+  },
+  {
+    slug: "samples-to-ms-converter",
+    language: "th",
+  },
+  {
+    slug: "samples-to-ms-converter",
+    language: "tr",
+  },
+  {
+    slug: "samples-to-ms-converter",
+    language: "vi",
+  },
+  {
+    slug: "samples-to-ms-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "samples-to-ms-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "sankey-diagram-maker",
     language: "ar",
   },

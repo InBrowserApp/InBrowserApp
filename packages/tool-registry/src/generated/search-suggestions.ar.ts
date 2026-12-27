@@ -5898,6 +5898,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "saml-response-viewer",
   },
   {
+    category: "audio",
+    name: "محول العينات إلى مللي ثانية",
+    slug: "samples-to-ms-converter",
+  },
+  {
     category: "diagram",
     name: "إنشاء مخطط سانكي",
     slug: "sankey-diagram-maker",

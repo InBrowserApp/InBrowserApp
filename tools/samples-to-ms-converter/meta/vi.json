@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ đổi mẫu sang mili giây",
+  "description": "Chuyển mẫu âm thanh sang ms và ngược lại ở tần số lấy mẫu từ 1 đến 1.000.000 Hz. So sánh thời lượng bộ đệm."
+}

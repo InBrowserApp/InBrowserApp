@@ -1,0 +1,4 @@
+{
+  "name": "Omvandla samplingar till millisekunder",
+  "description": "Omvandla ljudsamplingar till ms och tillbaka vid samplingsfrekvenser från 1 till 1 000 000 Hz. Hitta närmaste heltal och jämför bufferttider."
+}

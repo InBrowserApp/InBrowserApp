@@ -5898,6 +5898,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "saml-response-viewer",
   },
   {
+    category: "audio",
+    name: "Conversor de muestras a milisegundos",
+    slug: "samples-to-ms-converter",
+  },
+  {
     category: "diagram",
     name: "Generador de diagramas de Sankey",
     slug: "sankey-diagram-maker",

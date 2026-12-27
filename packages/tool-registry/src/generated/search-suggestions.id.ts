@@ -5898,6 +5898,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "saml-response-viewer",
   },
   {
+    category: "audio",
+    name: "Konverter Sampel ke Milidetik",
+    slug: "samples-to-ms-converter",
+  },
+  {
     category: "diagram",
     name: "Pembuat Diagram Sankey",
     slug: "sankey-diagram-maker",

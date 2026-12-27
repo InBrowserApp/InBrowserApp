@@ -1,0 +1,18 @@
+{
+  "rate": "Samplefrequentie (Hz)",
+  "input": "Omrekenen vanuit",
+  "samples": "Samples",
+  "ms": "Milliseconden",
+  "nearest": "Dichtstbijzijnde hele aantal samples",
+  "actual": "Duur na afronden",
+  "buffers": "Bufferduur",
+  "note": "Eén buffer bij de gekozen frequentie. Totale latentie hangt ook af van interface, driver en plug-ins.",
+  "rateError": "Vul een geheel getal van 1 tot 1.000.000 Hz in.",
+  "samplesError": "Vul een niet-negatief geheel getal met maximaal 12 cijfers in.",
+  "msError": "Vul nul of meer in met maximaal 9 cijfers vóór en 6 na het decimaalteken.",
+  "empty": "Vul een samplefrequentie en waarde in.",
+  "reset": "Resetten",
+  "copy": "Kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

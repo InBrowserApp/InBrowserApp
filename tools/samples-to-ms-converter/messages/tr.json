@@ -1,0 +1,18 @@
+{
+  "rate": "Örnekleme hızı (Hz)",
+  "input": "Dönüştürme kaynağı",
+  "samples": "Örnek sayısı",
+  "ms": "Milisaniye",
+  "nearest": "En yakın tam örnek sayısı",
+  "actual": "Yuvarlama sonrası süre",
+  "buffers": "Arabellek süresi",
+  "note": "Seçilen hızda bir arabellek. Toplam gecikme arabiriminize, sürücüye ve eklentilere de bağlıdır.",
+  "rateError": "1 ile 1.000.000 Hz arasında bir tam sayı girin.",
+  "samplesError": "En fazla 12 basamaklı, negatif olmayan bir tam sayı girin.",
+  "msError": "Sıfır veya daha büyük, ondalık ayırıcıdan önce en fazla 9 ve sonra 6 basamaklı bir sayı girin.",
+  "empty": "Örnekleme hızını ve dönüştürülecek değeri girin.",
+  "reset": "Sıfırla",
+  "copy": "Kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}
