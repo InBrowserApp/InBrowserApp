@@ -132071,6 +132071,147 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "payday-calendar-generator",
+    category: "time",
+    secondaryCategories: ["finance"],
+    icon: "calendar-days",
+    tags: [
+      "payday calendar",
+      "paycheck calendar",
+      "payroll calendar",
+      "biweekly pay schedule",
+      "fortnightly pay",
+      "three paycheck months",
+      "weekly pay dates",
+      "semimonthly pay",
+      "salary dates",
+      "27 pay periods",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء تقويم مواعيد صرف الرواتب",
+        description:
+          "اعرف مواعيد راتبك خلال السنة والأشهر التي تتلقى فيها ثلاث دفعات. خطط للصرف أسبوعيًا أو كل أسبوعين أو مرتين في الشهر أو مرة شهريًا، ونزّل التقويم أو ملف CSV.",
+      },
+      de: {
+        name: "Gehaltskalender erstellen",
+        description:
+          "Plane deine Gehaltszahlungen für das ganze Jahr. Finde Monate mit drei Zahlungen und lade die Termine für deinen Zahlungsrhythmus als Kalender oder CSV herunter.",
+      },
+      en: {
+        name: "Payday Calendar Generator",
+        description:
+          "See your pay dates for the year and spot three-paycheck months. Plan weekly, biweekly, twice-monthly or monthly pay and download a calendar or CSV.",
+      },
+      es: {
+        name: "Generador de calendario de pagos de nómina",
+        description:
+          "Consulta las fechas de cobro del año y detecta los meses con tres pagos. Elige la frecuencia de tu nómina y descarga el calendario o un archivo CSV.",
+      },
+      fr: {
+        name: "Créer un calendrier de paie",
+        description:
+          "Prévoyez vos dates de paie sur l’année, repérez les mois à trois versements et téléchargez votre calendrier de paie ou un fichier CSV.",
+      },
+      he: {
+        name: "יצירת לוח מועדי תשלום שכר",
+        description:
+          "בדקו מתי צפוי השכר להיכנס ובאילו חודשים יהיו שלושה תשלומים. תכננו תשלום שבועי, אחת לשבועיים, פעמיים בחודש או אחת לחודש והורידו קובץ יומן או CSV.",
+      },
+      hi: {
+        name: "सैलरी कैलेंडर बनाएँ",
+        description:
+          "पूरे साल की संभावित सैलरी की तारीखें देखें और पता करें कि किन महीनों में तीन बार वेतन मिलेगा। हर हफ़्ते, हर दो हफ़्ते, महीने में दो बार या एक बार का कैलेंडर बनाएँ और कैलेंडर या CSV डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Kalender Gajian",
+        description:
+          "Lihat perkiraan tanggal gajian setahun dan bulan dengan tiga kali gajian. Atur jadwal mingguan, dua minggu sekali, dua kali sebulan, atau bulanan. Unduh kalender atau CSV.",
+      },
+      it: {
+        name: "Calendario dei pagamenti dello stipendio",
+        description:
+          "Pianifica le date di pagamento dello stipendio, individua i mesi con tre accrediti e scarica il calendario annuale o il file CSV in base alla frequenza scelta.",
+      },
+      ja: {
+        name: "給料日カレンダー作成ツール",
+        description:
+          "年間の給料日を予測し、給料が3回入る月を確認。週払い、2週間ごと、月2回、月1回の支払いに対応し、カレンダーやCSVをダウンロードできます。",
+      },
+      ko: {
+        name: "급여일 달력 만들기",
+        description:
+          "한 해의 예상 급여일과 급여를 세 번 받는 달을 확인하세요. 매주, 2주마다, 월 2회 또는 월 1회 지급 일정으로 달력이나 CSV 파일을 만들 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Kalendar Gaji",
+        description:
+          "Semak anggaran tarikh gaji setahun dan bulan yang ada tiga bayaran. Pilih bayaran mingguan, dua minggu sekali, dua kali sebulan atau bulanan dan muat turun kalendar atau CSV.",
+      },
+      nl: {
+        name: "Salariskalender maken",
+        description:
+          "Plan je betaaldagen voor het hele jaar en zie in welke maanden je drie keer salaris krijgt. Kies je betaalritme en download de kalender of een CSV-bestand.",
+      },
+      no: {
+        name: "Lag en lønnskalender",
+        description:
+          "Se årets lønningsdager og finn månedene med tre utbetalinger. Velg hvor ofte du får lønn, og last ned kalenderen eller en CSV-fil.",
+      },
+      pl: {
+        name: "Generator kalendarza wypłat",
+        description:
+          "Sprawdź terminy wypłat w roku i miesiące z trzema wypłatami. Planuj wypłaty co tydzień, co dwa tygodnie, dwa razy lub raz w miesiącu. Pobierz kalendarz lub plik CSV.",
+      },
+      pt: {
+        name: "Gerador de calendário de pagamento salarial",
+        description:
+          "Planeje as datas de pagamento do ano, veja quais meses têm três pagamentos e baixe o calendário ou o CSV conforme a frequência do seu salário.",
+      },
+      ru: {
+        name: "Календарь выплат зарплаты",
+        description:
+          "Узнайте даты выплат за год и месяцы с тремя выплатами. Выберите график раз в неделю, раз в две недели, дважды или раз в месяц. Скачайте календарь или CSV.",
+      },
+      sv: {
+        name: "Skapa en lönekalender",
+        description:
+          "Se årets lönedagar och hitta månader med tre utbetalningar. Välj hur ofta du får lön och ladda ner en kalenderfil eller CSV.",
+      },
+      th: {
+        name: "สร้างปฏิทินวันเงินเดือนออก",
+        description:
+          "ดูวันรับเงินเดือนโดยประมาณตลอดปีและเดือนที่ได้รับเงิน 3 ครั้ง วางแผนรับเงินทุกสัปดาห์ ทุก 2 สัปดาห์ เดือนละ 2 ครั้ง หรือเดือนละครั้ง แล้วดาวน์โหลดปฏิทินหรือ CSV",
+      },
+      tr: {
+        name: "Maaş ödeme takvimi oluşturucu",
+        description:
+          "Yıllık maaş günlerinizi ve üç ödeme alacağınız ayları görün. Haftada bir, iki haftada bir, ayda iki kez veya ayda bir ödeme planlayın. Takvimi veya CSV dosyasını indirin.",
+      },
+      vi: {
+        name: "Tạo lịch nhận lương",
+        description:
+          "Xem ngày nhận lương dự kiến trong năm và tìm các tháng nhận lương ba lần. Lập lịch theo tuần, hai tuần một lần, hai lần mỗi tháng hoặc hằng tháng rồi tải tệp lịch hoặc CSV.",
+      },
+      "zh-CN": {
+        name: "发薪日历生成器",
+        description:
+          "查看全年预计发薪日期，找出能领三次工资的月份。支持每周、每两周、每月两次或每月一次发薪，可下载日历文件或 CSV。",
+      },
+      "zh-TW": {
+        name: "發薪日曆產生器",
+        description:
+          "查看全年預估發薪日，找出能領三次薪水的月份。支援每週、每兩週、每月兩次或每月一次發薪，可下載行事曆檔案或 CSV。",
+      },
+    },
+    relatedTools: [
+      "monthly-budget-calculator",
+      "hourly-to-salary-calculator",
+      "business-days-calculator",
+      "ics-calendar-viewer",
+    ],
+  },
+  {
     slug: "payment-processing-fee-calculator",
     category: "finance",
     icon: "credit-card",
@@ -337670,6 +337811,147 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "irr-calculator",
       "break-even-calculator",
       "solar-panel-calculator",
+    ],
+  },
+  "payday-calendar-generator": {
+    slug: "payday-calendar-generator",
+    category: "time",
+    secondaryCategories: ["finance"],
+    icon: "calendar-days",
+    tags: [
+      "payday calendar",
+      "paycheck calendar",
+      "payroll calendar",
+      "biweekly pay schedule",
+      "fortnightly pay",
+      "three paycheck months",
+      "weekly pay dates",
+      "semimonthly pay",
+      "salary dates",
+      "27 pay periods",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء تقويم مواعيد صرف الرواتب",
+        description:
+          "اعرف مواعيد راتبك خلال السنة والأشهر التي تتلقى فيها ثلاث دفعات. خطط للصرف أسبوعيًا أو كل أسبوعين أو مرتين في الشهر أو مرة شهريًا، ونزّل التقويم أو ملف CSV.",
+      },
+      de: {
+        name: "Gehaltskalender erstellen",
+        description:
+          "Plane deine Gehaltszahlungen für das ganze Jahr. Finde Monate mit drei Zahlungen und lade die Termine für deinen Zahlungsrhythmus als Kalender oder CSV herunter.",
+      },
+      en: {
+        name: "Payday Calendar Generator",
+        description:
+          "See your pay dates for the year and spot three-paycheck months. Plan weekly, biweekly, twice-monthly or monthly pay and download a calendar or CSV.",
+      },
+      es: {
+        name: "Generador de calendario de pagos de nómina",
+        description:
+          "Consulta las fechas de cobro del año y detecta los meses con tres pagos. Elige la frecuencia de tu nómina y descarga el calendario o un archivo CSV.",
+      },
+      fr: {
+        name: "Créer un calendrier de paie",
+        description:
+          "Prévoyez vos dates de paie sur l’année, repérez les mois à trois versements et téléchargez votre calendrier de paie ou un fichier CSV.",
+      },
+      he: {
+        name: "יצירת לוח מועדי תשלום שכר",
+        description:
+          "בדקו מתי צפוי השכר להיכנס ובאילו חודשים יהיו שלושה תשלומים. תכננו תשלום שבועי, אחת לשבועיים, פעמיים בחודש או אחת לחודש והורידו קובץ יומן או CSV.",
+      },
+      hi: {
+        name: "सैलरी कैलेंडर बनाएँ",
+        description:
+          "पूरे साल की संभावित सैलरी की तारीखें देखें और पता करें कि किन महीनों में तीन बार वेतन मिलेगा। हर हफ़्ते, हर दो हफ़्ते, महीने में दो बार या एक बार का कैलेंडर बनाएँ और कैलेंडर या CSV डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Kalender Gajian",
+        description:
+          "Lihat perkiraan tanggal gajian setahun dan bulan dengan tiga kali gajian. Atur jadwal mingguan, dua minggu sekali, dua kali sebulan, atau bulanan. Unduh kalender atau CSV.",
+      },
+      it: {
+        name: "Calendario dei pagamenti dello stipendio",
+        description:
+          "Pianifica le date di pagamento dello stipendio, individua i mesi con tre accrediti e scarica il calendario annuale o il file CSV in base alla frequenza scelta.",
+      },
+      ja: {
+        name: "給料日カレンダー作成ツール",
+        description:
+          "年間の給料日を予測し、給料が3回入る月を確認。週払い、2週間ごと、月2回、月1回の支払いに対応し、カレンダーやCSVをダウンロードできます。",
+      },
+      ko: {
+        name: "급여일 달력 만들기",
+        description:
+          "한 해의 예상 급여일과 급여를 세 번 받는 달을 확인하세요. 매주, 2주마다, 월 2회 또는 월 1회 지급 일정으로 달력이나 CSV 파일을 만들 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Kalendar Gaji",
+        description:
+          "Semak anggaran tarikh gaji setahun dan bulan yang ada tiga bayaran. Pilih bayaran mingguan, dua minggu sekali, dua kali sebulan atau bulanan dan muat turun kalendar atau CSV.",
+      },
+      nl: {
+        name: "Salariskalender maken",
+        description:
+          "Plan je betaaldagen voor het hele jaar en zie in welke maanden je drie keer salaris krijgt. Kies je betaalritme en download de kalender of een CSV-bestand.",
+      },
+      no: {
+        name: "Lag en lønnskalender",
+        description:
+          "Se årets lønningsdager og finn månedene med tre utbetalinger. Velg hvor ofte du får lønn, og last ned kalenderen eller en CSV-fil.",
+      },
+      pl: {
+        name: "Generator kalendarza wypłat",
+        description:
+          "Sprawdź terminy wypłat w roku i miesiące z trzema wypłatami. Planuj wypłaty co tydzień, co dwa tygodnie, dwa razy lub raz w miesiącu. Pobierz kalendarz lub plik CSV.",
+      },
+      pt: {
+        name: "Gerador de calendário de pagamento salarial",
+        description:
+          "Planeje as datas de pagamento do ano, veja quais meses têm três pagamentos e baixe o calendário ou o CSV conforme a frequência do seu salário.",
+      },
+      ru: {
+        name: "Календарь выплат зарплаты",
+        description:
+          "Узнайте даты выплат за год и месяцы с тремя выплатами. Выберите график раз в неделю, раз в две недели, дважды или раз в месяц. Скачайте календарь или CSV.",
+      },
+      sv: {
+        name: "Skapa en lönekalender",
+        description:
+          "Se årets lönedagar och hitta månader med tre utbetalningar. Välj hur ofta du får lön och ladda ner en kalenderfil eller CSV.",
+      },
+      th: {
+        name: "สร้างปฏิทินวันเงินเดือนออก",
+        description:
+          "ดูวันรับเงินเดือนโดยประมาณตลอดปีและเดือนที่ได้รับเงิน 3 ครั้ง วางแผนรับเงินทุกสัปดาห์ ทุก 2 สัปดาห์ เดือนละ 2 ครั้ง หรือเดือนละครั้ง แล้วดาวน์โหลดปฏิทินหรือ CSV",
+      },
+      tr: {
+        name: "Maaş ödeme takvimi oluşturucu",
+        description:
+          "Yıllık maaş günlerinizi ve üç ödeme alacağınız ayları görün. Haftada bir, iki haftada bir, ayda iki kez veya ayda bir ödeme planlayın. Takvimi veya CSV dosyasını indirin.",
+      },
+      vi: {
+        name: "Tạo lịch nhận lương",
+        description:
+          "Xem ngày nhận lương dự kiến trong năm và tìm các tháng nhận lương ba lần. Lập lịch theo tuần, hai tuần một lần, hai lần mỗi tháng hoặc hằng tháng rồi tải tệp lịch hoặc CSV.",
+      },
+      "zh-CN": {
+        name: "发薪日历生成器",
+        description:
+          "查看全年预计发薪日期，找出能领三次工资的月份。支持每周、每两周、每月两次或每月一次发薪，可下载日历文件或 CSV。",
+      },
+      "zh-TW": {
+        name: "發薪日曆產生器",
+        description:
+          "查看全年預估發薪日，找出能領三次薪水的月份。支援每週、每兩週、每月兩次或每月一次發薪，可下載行事曆檔案或 CSV。",
+      },
+    },
+    relatedTools: [
+      "monthly-budget-calculator",
+      "hourly-to-salary-calculator",
+      "business-days-calculator",
+      "ics-calendar-viewer",
     ],
   },
   "payment-processing-fee-calculator": {

@@ -90346,6 +90346,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "payday-calendar-generator",
+    language: "ar",
+  },
+  {
+    slug: "payday-calendar-generator",
+    language: "de",
+  },
+  {
+    slug: "payday-calendar-generator",
+    language: "en",
+  },
+  {
+    slug: "payday-calendar-generator",
+    language: "es",
+  },
+  {
+    slug: "payday-calendar-generator",
+    language: "fr",
+  },
+  {
+    slug: "payday-calendar-generator",
+    language: "he",
+  },
+  {
+    slug: "payday-calendar-generator",
+    language: "hi",
+  },
+  {
+    slug: "payday-calendar-generator",
+    language: "id",
+  },
+  {
+    slug: "payday-calendar-generator",
+    language: "it",
+  },
+  {
+    slug: "payday-calendar-generator",
+    language: "ja",
+  },
+  {
+    slug: "payday-calendar-generator",
+    language: "ko",
+  },
+  {
+    slug: "payday-calendar-generator",
+    language: "ms",
+  },
+  {
+    slug: "payday-calendar-generator",
+    language: "nl",
+  },
+  {
+    slug: "payday-calendar-generator",
+    language: "no",
+  },
+  {
+    slug: "payday-calendar-generator",
+    language: "pl",
+  },
+  {
+    slug: "payday-calendar-generator",
+    language: "pt",
+  },
+  {
+    slug: "payday-calendar-generator",
+    language: "ru",
+  },
+  {
+    slug: "payday-calendar-generator",
+    language: "sv",
+  },
+  {
+    slug: "payday-calendar-generator",
+    language: "th",
+  },
+  {
+    slug: "payday-calendar-generator",
+    language: "tr",
+  },
+  {
+    slug: "payday-calendar-generator",
+    language: "vi",
+  },
+  {
+    slug: "payday-calendar-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "payday-calendar-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "payment-processing-fee-calculator",
     language: "ar",
   },

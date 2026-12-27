@@ -1268,6 +1268,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "pay-raise-calculator": () => import("@tool/pay-raise-calculator/page"),
   "payback-period-calculator": () =>
     import("@tool/payback-period-calculator/page"),
+  "payday-calendar-generator": () =>
+    import("@tool/payday-calendar-generator/page"),
   "payment-processing-fee-calculator": () =>
     import("@tool/payment-processing-fee-calculator/page"),
   "pbkdf2-key-derivation": () => import("@tool/pbkdf2-key-derivation/page"),

@@ -4913,6 +4913,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "payback-period-calculator",
   },
   {
+    category: "time",
+    name: "Pembuat Kalender Gajian",
+    slug: "payday-calendar-generator",
+  },
+  {
     category: "finance",
     name: "Kalkulator Biaya Pemrosesan Pembayaran",
     slug: "payment-processing-fee-calculator",
