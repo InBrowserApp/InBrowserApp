@@ -1,0 +1,22 @@
+{
+  "input": "Cilinderafmetingen en druk",
+  "bore": "Binnendiameter cilinder",
+  "rod": "Stangdiameter",
+  "pressure": "Overdruk",
+  "unit": "Eenheid voor {field}",
+  "hint": "Gebruik de binnendiameter van de cilinder, gemeten over de zuiger.",
+  "positive": "Vul een positief getal van maximaal 16 tekens in.",
+  "nonnegative": "Vul nul of een positief getal van maximaal 16 tekens in.",
+  "order": "De stangdiameter moet kleiner zijn dan de binnendiameter.",
+  "result": "Theoretische kracht",
+  "push": "Uitschuiven (duwkracht)",
+  "pull": "Inschuiven (trekkracht)",
+  "area": "Effectief oppervlak",
+  "empty": "Vul beide diameters en de druk in.",
+  "note": "Gaat uit van geen wrijving of retourdruk. Deze krachten zijn geen nominale hefcapaciteiten.",
+  "example": "Voorbeeld laden",
+  "clear": "Wissen",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

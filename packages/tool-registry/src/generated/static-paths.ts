@@ -54926,6 +54926,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "hydraulic-cylinder-force-calculator",
+    language: "ar",
+  },
+  {
+    slug: "hydraulic-cylinder-force-calculator",
+    language: "de",
+  },
+  {
+    slug: "hydraulic-cylinder-force-calculator",
+    language: "en",
+  },
+  {
+    slug: "hydraulic-cylinder-force-calculator",
+    language: "es",
+  },
+  {
+    slug: "hydraulic-cylinder-force-calculator",
+    language: "fr",
+  },
+  {
+    slug: "hydraulic-cylinder-force-calculator",
+    language: "he",
+  },
+  {
+    slug: "hydraulic-cylinder-force-calculator",
+    language: "hi",
+  },
+  {
+    slug: "hydraulic-cylinder-force-calculator",
+    language: "id",
+  },
+  {
+    slug: "hydraulic-cylinder-force-calculator",
+    language: "it",
+  },
+  {
+    slug: "hydraulic-cylinder-force-calculator",
+    language: "ja",
+  },
+  {
+    slug: "hydraulic-cylinder-force-calculator",
+    language: "ko",
+  },
+  {
+    slug: "hydraulic-cylinder-force-calculator",
+    language: "ms",
+  },
+  {
+    slug: "hydraulic-cylinder-force-calculator",
+    language: "nl",
+  },
+  {
+    slug: "hydraulic-cylinder-force-calculator",
+    language: "no",
+  },
+  {
+    slug: "hydraulic-cylinder-force-calculator",
+    language: "pl",
+  },
+  {
+    slug: "hydraulic-cylinder-force-calculator",
+    language: "pt",
+  },
+  {
+    slug: "hydraulic-cylinder-force-calculator",
+    language: "ru",
+  },
+  {
+    slug: "hydraulic-cylinder-force-calculator",
+    language: "sv",
+  },
+  {
+    slug: "hydraulic-cylinder-force-calculator",
+    language: "th",
+  },
+  {
+    slug: "hydraulic-cylinder-force-calculator",
+    language: "tr",
+  },
+  {
+    slug: "hydraulic-cylinder-force-calculator",
+    language: "vi",
+  },
+  {
+    slug: "hydraulic-cylinder-force-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "hydraulic-cylinder-force-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "hydrostatic-pressure-calculator",
     language: "ar",
   },

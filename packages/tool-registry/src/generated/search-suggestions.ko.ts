@@ -2989,6 +2989,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "유압 실린더 힘 계산기",
+    slug: "hydraulic-cylinder-force-calculator",
+  },
+  {
+    category: "science",
     name: "정수압 계산기",
     slug: "hydrostatic-pressure-calculator",
   },

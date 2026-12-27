@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de fuerza de cilindro hidráulico",
+  "description": "Calcula las fuerzas de empuje y tiro en kN y lbf a partir del diámetro interior, diámetro del vástago y presión. Compara las áreas efectivas de extensión y retracción."
+}

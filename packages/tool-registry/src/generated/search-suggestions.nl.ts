@@ -2989,6 +2989,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Hydraulische cilinderkracht berekenen",
+    slug: "hydraulic-cylinder-force-calculator",
+  },
+  {
+    category: "science",
     name: "Hydrostatische druk berekenen",
     slug: "hydrostatic-pressure-calculator",
   },

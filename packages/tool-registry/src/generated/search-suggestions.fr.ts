@@ -2989,6 +2989,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Calcul de la force d’un vérin hydraulique",
+    slug: "hydraulic-cylinder-force-calculator",
+  },
+  {
+    category: "science",
     name: "Calculateur de pression hydrostatique",
     slug: "hydrostatic-pressure-calculator",
   },

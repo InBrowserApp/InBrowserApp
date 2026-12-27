@@ -2989,6 +2989,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Công cụ tính lực xi lanh thủy lực",
+    slug: "hydraulic-cylinder-force-calculator",
+  },
+  {
+    category: "science",
     name: "Máy tính áp suất thủy tĩnh",
     slug: "hydrostatic-pressure-calculator",
   },

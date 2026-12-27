@@ -1,0 +1,22 @@
+{
+  "input": "Zylindermaße und Druck",
+  "bore": "Kolbendurchmesser",
+  "rod": "Kolbenstangendurchmesser",
+  "pressure": "Überdruck",
+  "unit": "Einheit für {field}",
+  "hint": "Verwende den Innendurchmesser des Zylinders, der dem Kolbendurchmesser entspricht.",
+  "positive": "Gib eine positive Zahl mit maximal 16 Zeichen ein.",
+  "nonnegative": "Gib null oder eine positive Zahl mit maximal 16 Zeichen ein.",
+  "order": "Der Stangendurchmesser muss kleiner als der Kolbendurchmesser sein.",
+  "result": "Theoretische Kraft",
+  "push": "Ausfahren (Druckkraft)",
+  "pull": "Einfahren (Zugkraft)",
+  "area": "Wirksame Fläche",
+  "empty": "Gib beide Durchmesser und den Druck ein.",
+  "note": "Reibung und Rückstaudruck sind nicht berücksichtigt. Aus den Kräften lässt sich keine zulässige Traglast ableiten.",
+  "example": "Beispiel laden",
+  "clear": "Leeren",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

@@ -1,0 +1,22 @@
+{
+  "input": "Dimensioni del cilindro e pressione",
+  "bore": "Diametro interno",
+  "rod": "Diametro dello stelo",
+  "pressure": "Pressione relativa",
+  "unit": "Unità per {field}",
+  "hint": "Usa il diametro interno del cilindro, misurato attraverso il pistone.",
+  "positive": "Inserisci un numero positivo di massimo 16 caratteri.",
+  "nonnegative": "Inserisci zero o un numero positivo di massimo 16 caratteri.",
+  "order": "Il diametro dello stelo deve essere inferiore al diametro interno.",
+  "result": "Forza teorica",
+  "push": "Estensione (spinta)",
+  "pull": "Retrazione (tiro)",
+  "area": "Area efficace",
+  "empty": "Inserisci entrambi i diametri e la pressione.",
+  "note": "Presuppone assenza di attrito e contropressione. Queste forze non sono portate nominali di sollevamento.",
+  "example": "Carica esempio",
+  "clear": "Cancella",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de força de cilindro hidráulico",
+  "description": "Calcule as forças de avanço e retorno em kN e lbf a partir do diâmetro interno, diâmetro da haste e pressão. Compare as áreas efetivas de avanço e retorno."
+}

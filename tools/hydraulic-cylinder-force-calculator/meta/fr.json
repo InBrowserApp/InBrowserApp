@@ -1,0 +1,4 @@
+{
+  "name": "Calcul de la force d’un vérin hydraulique",
+  "description": "Calculez les forces de poussée et de traction en kN et lbf selon l’alésage, le diamètre de tige et la pression. Comparez les surfaces utiles du vérin hydraulique."
+}

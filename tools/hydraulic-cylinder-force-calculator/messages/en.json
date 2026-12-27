@@ -1,0 +1,22 @@
+{
+  "input": "Cylinder dimensions and pressure",
+  "bore": "Bore diameter",
+  "rod": "Rod diameter",
+  "pressure": "Gauge pressure",
+  "unit": "Unit for {field}",
+  "hint": "Use the inside diameter of the cylinder, measured across the piston.",
+  "positive": "Enter a positive number with up to 16 characters.",
+  "nonnegative": "Enter zero or a positive number with up to 16 characters.",
+  "order": "The rod diameter must be smaller than the bore.",
+  "result": "Theoretical force",
+  "push": "Extension (push)",
+  "pull": "Retraction (pull)",
+  "area": "Effective area",
+  "empty": "Enter both diameters and the pressure.",
+  "note": "Assumes no friction or return pressure. These forces are not rated lifting capacities.",
+  "example": "Load example",
+  "clear": "Clear",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

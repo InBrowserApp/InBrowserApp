@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator siły siłownika hydraulicznego",
+  "description": "Oblicz siłę wysuwu i wsuwu siłownika w kN i lbf na podstawie średnicy cylindra, tłoczyska i ciśnienia. Porównaj powierzchnie czynne."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Kraftkalkulator for hydraulikksylinder",
+  "description": "Beregn hydraulikksylinderens skyve- og trekkraft i kN og lbf fra innvendig diameter, stempelstangdiameter og trykk. Sammenlign effektive arealer for utgående og inngående slag."
+}

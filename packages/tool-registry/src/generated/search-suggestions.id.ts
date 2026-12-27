@@ -2989,6 +2989,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Kalkulator Gaya Silinder Hidrolik",
+    slug: "hydraulic-cylinder-force-calculator",
+  },
+  {
+    category: "science",
     name: "Kalkulator Tekanan Hidrostatis",
     slug: "hydrostatic-pressure-calculator",
   },

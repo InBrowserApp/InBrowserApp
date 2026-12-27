@@ -2989,6 +2989,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Kraft eines Hydraulikzylinders berechnen",
+    slug: "hydraulic-cylinder-force-calculator",
+  },
+  {
+    category: "science",
     name: "Rechner für hydrostatischen Druck",
     slug: "hydrostatic-pressure-calculator",
   },

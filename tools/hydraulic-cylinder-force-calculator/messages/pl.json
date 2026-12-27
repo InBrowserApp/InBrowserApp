@@ -1,0 +1,22 @@
+{
+  "input": "Wymiary siłownika i ciśnienie",
+  "bore": "Średnica wewnętrzna cylindra",
+  "rod": "Średnica tłoczyska",
+  "pressure": "Ciśnienie manometryczne",
+  "unit": "Jednostka dla {field}",
+  "hint": "Użyj średnicy wewnętrznej cylindra mierzonej przez tłok.",
+  "positive": "Wpisz liczbę dodatnią o długości do 16 znaków.",
+  "nonnegative": "Wpisz zero lub liczbę dodatnią o długości do 16 znaków.",
+  "order": "Średnica tłoczyska musi być mniejsza od średnicy cylindra.",
+  "result": "Siła teoretyczna",
+  "push": "Wysuw (pchanie)",
+  "pull": "Wsuw (ciągnięcie)",
+  "area": "Powierzchnia czynna",
+  "empty": "Wpisz obie średnice i ciśnienie.",
+  "note": "Zakłada brak tarcia i ciśnienia powrotnego. Siły te nie są znamionowym udźwigiem.",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Kraft eines Hydraulikzylinders berechnen",
+  "description": "Berechne Druckkraft und Zugkraft eines Hydraulikzylinders in kN und lbf aus Kolben- und Stangendurchmesser sowie Druck. Vergleiche die wirksamen Flächen."
+}

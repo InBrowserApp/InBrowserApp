@@ -2989,6 +2989,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Hydraulic Cylinder Force Calculator",
+    slug: "hydraulic-cylinder-force-calculator",
+  },
+  {
+    category: "science",
     name: "Hydrostatic Pressure Calculator",
     slug: "hydrostatic-pressure-calculator",
   },

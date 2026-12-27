@@ -1,0 +1,22 @@
+{
+  "input": "Cylindermått och tryck",
+  "bore": "Cylinderns innerdiameter",
+  "rod": "Kolvstångens diameter",
+  "pressure": "Övertryck",
+  "unit": "Enhet för {field}",
+  "hint": "Använd cylinderns innerdiameter, mätt tvärs över kolven.",
+  "positive": "Ange ett positivt tal med högst 16 tecken.",
+  "nonnegative": "Ange noll eller ett positivt tal med högst 16 tecken.",
+  "order": "Kolvstångens diameter måste vara mindre än cylinderns innerdiameter.",
+  "result": "Teoretisk kraft",
+  "push": "Utgående slag (tryckkraft)",
+  "pull": "Ingående slag (dragkraft)",
+  "area": "Effektiv area",
+  "empty": "Ange båda diametrarna och trycket.",
+  "note": "Förutsätter ingen friktion eller returtryck. Krafterna är inte nominella lyftkapaciteter.",
+  "example": "Ladda exempel",
+  "clear": "Rensa",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

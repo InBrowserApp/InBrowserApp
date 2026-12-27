@@ -2989,6 +2989,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "حاسبة قوة الأسطوانة الهيدروليكية",
+    slug: "hydraulic-cylinder-force-calculator",
+  },
+  {
+    category: "science",
     name: "حاسبة الضغط الهيدروستاتيكي",
     slug: "hydrostatic-pressure-calculator",
   },
