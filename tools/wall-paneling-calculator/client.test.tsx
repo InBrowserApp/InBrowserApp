@@ -39,6 +39,24 @@ test("moving the butt joints changes the cuts but leaves openings and marks inta
   ])
   expect([h.total.mm, v.total.mm]).toEqual(["13800", "14100"])
 })
+test("rounds the net length once even when individual cuts repeat indefinitely", () => {
+  const h = layout({
+    width: mm("500"),
+    height: mm("1000.00005"),
+    rail: mm("10"),
+    rows: "6",
+  })
+  const v = layout({
+    width: mm("1000.00005"),
+    height: mm("500"),
+    stile: mm("10"),
+    columns: "6",
+    rows: "4",
+    join: "vertical",
+  })
+  expect(h.total.mm).toBe("8150.0003")
+  expect(v.total.mm).toBe(h.total.mm)
+})
 test("includes the perimeter and marks the last piece from the original datum", () => {
   expect(
     layout({ columns: "1", rows: "1" }).cuts.map((c) => [c.qty, c.length.mm])
@@ -70,9 +88,25 @@ test("reads mixed units and localized fractions", () => {
     layout({ stile: inch("١ ١⁄٢"), rows: "٢" }, "ar").cuts[1].face.raw[0]
   ).toBe("38.1000")
 })
+test("accepts full-width digits and common fractional inch notation", () => {
+  for (const text of ["２　１／２", "2-1/2", "2½", "２－１／２"]) {
+    const result = layout(
+      { stile: inch(text), rail: mm("６０．５"), rows: "２" },
+      "ja"
+    )
+    expect(result.value("stile", "mm")).toBe("63.5")
+    expect(result.cuts[0].face.mm).toBe("60.5")
+    expect(result.openings).toBe(8)
+  }
+  expect(layout({ rail: inch("⅜") }).value("rail", "mm")).toBe("9.525")
+})
 test("rejects malformed measurements and counts", () => {
   for (const text of [
     "-1",
+    "1½2",
+    "1²",
+    "-1/2",
+    "2-3/2",
     "0",
     "1/3",
     "2/2",
@@ -163,4 +197,22 @@ test("retries export and keeps each measurement under the correct CSV heading", 
   expect(rows[7]?.[7]).toBe("2940.0000")
   expect(rows[10]?.slice(0, 2)).toEqual([m.fromTop, "3"])
   expect(rows[10]?.[9]).toBe("1168.2500")
+})
+
+test("a failed download belongs only to the current plan", () => {
+  render(<Client lang="en" messages={m} />)
+  for (const update of [
+    () => fireEvent.click(screen.getByText(m.reset)),
+    () => change(m.columns, "5"),
+    () => fireEvent.click(screen.getByLabelText(m.vertical)),
+    () => fireEvent.click(screen.getByText(m.reset)),
+  ]) {
+    vi.mocked(downloadBlob).mockImplementationOnce(() => {
+      throw Error("blocked")
+    })
+    fireEvent.click(screen.getByText(m.download))
+    expect(screen.getByRole("alert").textContent).toBe(m.failed)
+    update()
+    expect(screen.queryByText(m.failed)).toBeNull()
+  }
 })

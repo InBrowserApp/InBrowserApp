@@ -73,7 +73,7 @@ export default function WallPanelingCalculator({
             variant="ghost"
             size="sm"
             className={button}
-            onClick={() => setInput(example)}
+            onClick={() => setInput({ ...example })}
           >
             <RotateCcw />
             {m.reset}

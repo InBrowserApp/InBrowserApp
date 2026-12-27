@@ -19,6 +19,23 @@ function Dimension({ value }: { value: Plan["total"] }) {
   )
 }
 
+function DimensionRow({
+  label,
+  value,
+}: {
+  label: string
+  value: Plan["total"]
+}) {
+  return (
+    <div className="flex flex-wrap justify-between gap-x-3 gap-y-1">
+      <dt>{label}</dt>
+      <dd>
+        <Dimension value={value} />
+      </dd>
+    </div>
+  )
+}
+
 function view(plan: Plan, m: Messages) {
   const { x, y, full } = plan
   const across = full ? [{ offset: 0 }] : x.marks.slice(0, -1)
@@ -117,7 +134,7 @@ export function Results({
   lang: string
   ready: boolean
 }) {
-  const [failed, setFailed] = useState(false)
+  const [failedPlan, setFailedPlan] = useState<Plan>()
   const format = new Intl.NumberFormat(lang).format
   function save() {
     try {
@@ -127,9 +144,9 @@ export function Results({
         }),
         "wall-paneling.csv"
       )
-      setFailed(false)
+      setFailedPlan(undefined)
     } catch {
-      setFailed(true)
+      setFailedPlan(plan)
     }
   }
   return (
@@ -144,15 +161,7 @@ export function Results({
         {view(plan, m)}
         <dl className="grid gap-2 text-sm" aria-live="polite">
           {(["clearWidth", "clearHeight", "total"] as const).map((k) => (
-            <div
-              key={k}
-              className="flex flex-wrap justify-between gap-x-3 gap-y-1"
-            >
-              <dt>{m[k]}</dt>
-              <dd>
-                <Dimension value={plan[k]} />
-              </dd>
-            </div>
+            <DimensionRow key={k} label={m[k]} value={plan[k]} />
           ))}
         </dl>
         <h2 className="border-t pt-3 font-medium">{m.cuts}</h2>
@@ -170,15 +179,7 @@ export function Results({
             </h3>
             <dl className="grid gap-1">
               {(["face", "length"] as const).map((k) => (
-                <div
-                  key={k}
-                  className="flex flex-wrap justify-between gap-x-3 gap-y-1"
-                >
-                  <dt>{m[k]}</dt>
-                  <dd>
-                    <Dimension value={cut[k]} />
-                  </dd>
-                </div>
+                <DimensionRow key={k} label={m[k]} value={cut[k]} />
               ))}
             </dl>
           </div>
@@ -192,7 +193,7 @@ export function Results({
           <Download />
           {m.download}
         </Button>
-        {failed && (
+        {failedPlan === plan && (
           <p role="alert" className="text-sm text-destructive">
             {m.failed}
           </p>

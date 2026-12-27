@@ -21,15 +21,23 @@ export const example: Input = {
   join: "horizontal",
 }
 
+const halfWidth = (text: string) =>
+  text.replace(/[０-９．，／－]/g, (c) => c.normalize("NFKC"))
+
 function length({ text, unit }: Reading, lang: string) {
-  const value = text.trim().replaceAll("⁄", "/")
-  if (!value || value.length > 24) return
+  const raw = text.trim()
+  if (!raw || raw.length > 24) return
+  // Separate the whole number before expanding e.g. 2½ into 2 1/2.
+  const value = halfWidth(raw)
+    .replace(/[⅛¼⅜½⅝¾⅞]$/, (c) => " " + c.normalize("NFKC"))
+    .trimStart()
+    .replaceAll("⁄", "/")
   if (unit === "in" && value.includes("/")) {
     const normalized = value.replace(/\p{Nd}+/gu, (digits) => {
       const part = parseDecimalText(digits, lang, { allowGrouping: false })
       return part.kind === "valid" ? part.value : digits
     })
-    const match = /^(?:(\d{1,6})\s+)?(\d{1,2})\/(2|4|8|16|32|64)$/.exec(
+    const match = /^(?:(\d{1,6})(?:\s+|-))?(\d{1,2})\/(2|4|8|16|32|64)$/.exec(
       normalized
     )
     if (!match) return
@@ -71,7 +79,9 @@ export function calculate(input: Input, lang: string) {
   }
   const invalid = keys.filter((k) => input[k].text.trim() && !mm[k])
   function count(raw: string) {
-    const parsed = parseDecimalText(raw, lang, { allowGrouping: false })
+    const parsed = parseDecimalText(halfWidth(raw), lang, {
+      allowGrouping: false,
+    })
     if (parsed.kind !== "valid" || !/^\d{1,2}$/.test(parsed.value)) return 0
     const n = Number(parsed.value)
     return n <= 30 ? n : 0
@@ -94,7 +104,8 @@ export function calculate(input: Input, lang: string) {
   }
 
   function axis(span: Decimal, face: Decimal, n: number) {
-    const clear = span.minus(face.times(n + 1)).div(n)
+    const available = span.minus(face.times(n + 1))
+    const clear = available.div(n)
     // Mark from one datum so rounding cannot accumulate across the wall.
     const marks = Array.from({ length: n + 1 }, (_, i) => {
       const edge = span.minus(face).times(i).div(n)
@@ -106,6 +117,7 @@ export function calculate(input: Input, lang: string) {
     })
     return {
       clear,
+      available,
       marks,
       thickness: face.div(span).toNumber(),
       gap: clear.div(span).toNumber(),
@@ -116,8 +128,10 @@ export function calculate(input: Input, lang: string) {
   const full = input.join === "horizontal"
   const rails = full ? rows + 1 : (rows + 1) * columns
   const stiles = full ? (columns + 1) * rows : columns + 1
-  const across = full ? width : x.clear
-  const upright = full ? y.clear : height
+  // Sum uninterrupted spans before dividing them into individual cuts.
+  const total = full
+    ? width.times(rows + 1).plus(y.available.times(columns + 1))
+    : height.times(columns + 1).plus(x.available.times(rows + 1))
   return {
     ...state,
     kind: "valid",
@@ -128,19 +142,19 @@ export function calculate(input: Input, lang: string) {
     openings: columns * rows,
     clearWidth: measure(x.clear),
     clearHeight: measure(y.clear),
-    total: measure(across.times(rails).plus(upright.times(stiles))),
+    total: measure(total),
     cuts: [
       {
         part: "rails",
         qty: rails,
         face: measure(rail),
-        length: measure(across),
+        length: measure(full ? width : x.clear),
       },
       {
         part: "stiles",
         qty: stiles,
         face: measure(stile),
-        length: measure(upright),
+        length: measure(full ? y.clear : height),
       },
     ],
   } as const
