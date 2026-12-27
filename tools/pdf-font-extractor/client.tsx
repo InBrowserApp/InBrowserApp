@@ -79,7 +79,7 @@ function List({
   function downloadAll() {
     setZip("zipping")
     task.run(
-      files,
+      files.map(({ file }) => file),
       (archive) => {
         if (archive) downloadBlob(archive, "fonts.zip")
         setZip(archive ? undefined : "zipError")
@@ -130,7 +130,7 @@ function List({
         <>
           <p className="text-sm text-muted-foreground">{m.note}</p>
           <ul>
-            {files.map((file) => (
+            {files.map(({ file, subset }) => (
               <li
                 key={file.name}
                 className="flex flex-wrap items-center justify-between gap-3 border-t py-3 last:pb-0"
@@ -141,7 +141,7 @@ function List({
                   </bdi>
                   <p className="text-sm text-muted-foreground">
                     <bdi dir="ltr">{size(file.size)}</bdi>
-                    {/^\d+-[A-Z]{6}\+/.test(file.name) && " · " + m.subset}
+                    {subset && " · " + m.subset}
                   </p>
                 </div>
                 <Button

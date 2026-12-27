@@ -55,12 +55,32 @@ test("exports shared streams once, names distinct files safely, and skips malfor
   )
   if (typeof result === "string") throw Error(result)
   expect(result.skipped).toBe(5)
-  expect(result.files.map((f) => f.name)).toEqual(
+  expect(result.files.map((f) => f.file.name)).toEqual(
     ["ttf", "otf", "type1", "cff", "ttf"].map(
       (ext, i) => i + 1 + "-ABCDEF+Demo_test." + ext
     )
   )
-  expect(await result.files[0]!.text()).toBe(ttf)
+  expect(await result.files[0]!.file.text()).toBe(ttf)
+})
+test("accepts explicit Flate defaults and rejects invalid parameters", async () => {
+  const doc = await PDFDocument.create()
+  const c = doc.context
+  const result = await extract(
+    await pdf(doc, [
+      c.flateStream(ttf, { DecodeParms: {} }),
+      c.flateStream(ttf, { DecodeParms: { Predictor: 1 } }),
+      c.stream(deflateSync(Buffer.from(ttf)), {
+        Filter: ["FlateDecode"],
+        DecodeParms: [null],
+      }),
+      c.flateStream(ttf, { DecodeParms: "invalid" }),
+    ])
+  )
+  if (typeof result === "string") throw Error(result)
+  expect(result.skipped).toBe(1)
+  expect(
+    await Promise.all(result.files.map(({ file }) => file.text()))
+  ).toEqual([ttf, ttf, ttf])
 })
 test("limits input size, stream count and combined expansion", async () => {
   expect(await extract({ size: 33 * 1024 * 1024 } as File)).toBe("limit")

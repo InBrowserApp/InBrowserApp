@@ -60,14 +60,18 @@ test("offers individual files, reports skipped fonts and retries ZIP downloads",
   const pick = setup()
   const file = new File(["abc"], "1-ABCDEF+Example.ttf")
   pick()
-  TestWorker.latest.respond({ files: [file], skipped: 0 })
+  TestWorker.latest.respond({ files: [{ file, subset: true }], skipped: 0 })
   expect(screen.queryByText(m.all)).toBeNull()
   click(m.download + " " + file.name)
   expect(downloadBlob).toHaveBeenCalledWith(file, file.name)
   pick()
-  const files = [file, new File(["def"], "2-Book.otf")]
+  const files = [
+    { file, subset: true },
+    { file: new File(["def"], "2-ABCDEF+.otf"), subset: false },
+  ]
   TestWorker.latest.respond({ files, skipped: 1 })
   expect(screen.getByText(m.skipped.replace("{n}", "1"))).toBeTruthy()
+  expect(screen.getAllByText(/Subset prefix/)).toHaveLength(1)
   click(m.all)
   expect(screen.getByText(m.zipping)).toBeTruthy()
   TestWorker.latest.respond(null)
