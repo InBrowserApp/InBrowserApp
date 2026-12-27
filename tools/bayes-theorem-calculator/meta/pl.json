@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator twierdzenia Bayesa",
+  "description": "Oblicz prawdopodobieństwo rzeczywistego zdarzenia po dodatnim wyniku na podstawie częstości bazowej, czułości i odsetka fałszywie dodatnich. Porównaj oczekiwane liczby wyników."
+}

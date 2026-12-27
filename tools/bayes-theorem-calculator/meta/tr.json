@@ -1,0 +1,4 @@
+{
+  "name": "Bayes Teoremi Hesaplayıcı",
+  "description": "Temel oran, duyarlılık ve yanlış pozitif oranından bir uyarı sonrası kusur olasılığını hesaplayın. Beklenen doğru ve yanlış pozitif sayılarını karşılaştırın."
+}

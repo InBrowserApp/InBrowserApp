@@ -593,6 +593,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "battery-runtime-calculator",
   },
   {
+    category: "math",
+    name: "베이즈 정리 계산기",
+    slug: "bayes-theorem-calculator",
+  },
+  {
     category: "crypto",
     name: "Bcrypt 비밀번호 해시 생성기",
     slug: "bcrypt-hash-password",

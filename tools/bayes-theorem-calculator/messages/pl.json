@@ -1,0 +1,21 @@
+{
+  "prior": "Prawdopodobieństwo a priori",
+  "hit": "Odsetek prawdziwie dodatnich",
+  "falseAlarm": "Odsetek fałszywie dodatnich",
+  "priorHint": "Jak częste jest zdarzenie przed testem?",
+  "hitHint": "Jaki procent przypadków ze zdarzeniem daje wynik dodatni?",
+  "falseAlarmHint": "Jaki procent przypadków bez zdarzenia daje wynik dodatni?",
+  "error": "Wpisz procent od 0 do 100 z maksymalnie 6 miejscami po przecinku.",
+  "posterior": "Prawdopodobieństwo zdarzenia po dodatnim wyniku",
+  "positive": "Prawdopodobieństwo dodatniego wyniku",
+  "expected": "Oczekiwane liczby na 10 000",
+  "trueCount": "Prawdziwie dodatnie",
+  "falseCount": "Fałszywie dodatnie",
+  "prompt": "Wpisz wszystkie trzy procenty, aby zobaczyć wynik.",
+  "impossible": "Te wartości wykluczają wynik dodatni. Prawdopodobieństwo warunkowe jest niezdefiniowane.",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Bayes’ teorem-kalkulator",
+  "description": "Beregn sannsynligheten for en faktisk hendelse etter et positivt resultat ut fra grunnrate, sensitivitet og falsk positiv rate. Sammenlign forventede sanne og falske positive."
+}

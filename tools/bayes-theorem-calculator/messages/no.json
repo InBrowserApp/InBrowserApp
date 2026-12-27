@@ -1,0 +1,21 @@
+{
+  "prior": "Forhåndssannsynlighet",
+  "hit": "Sant positiv rate",
+  "falseAlarm": "Falsk positiv rate",
+  "priorHint": "Hvor vanlig er hendelsen før testen?",
+  "hitHint": "Hvor stor prosentandel av tilfellene med hendelsen tester positivt?",
+  "falseAlarmHint": "Hvor stor prosentandel av tilfellene uten hendelsen tester positivt?",
+  "error": "Skriv inn en prosent fra 0 til 100 med opptil 6 desimaler.",
+  "posterior": "Sannsynlighet for hendelsen etter et positivt resultat",
+  "positive": "Sannsynlighet for et positivt resultat",
+  "expected": "Forventet antall per 10 000",
+  "trueCount": "Sanne positive",
+  "falseCount": "Falske positive",
+  "prompt": "Skriv inn alle tre prosentene for å se resultatet.",
+  "impossible": "Disse ratene gjør et positivt resultat umulig. Den betingede sannsynligheten er udefinert.",
+  "example": "Last inn eksempel",
+  "clear": "Tøm",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

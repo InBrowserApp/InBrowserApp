@@ -1,0 +1,21 @@
+{
+  "prior": "Förhandssannolikhet",
+  "hit": "Andel sant positiva",
+  "falseAlarm": "Andel falskt positiva",
+  "priorHint": "Hur vanlig är händelsen före testet?",
+  "hitHint": "Hur stor andel av fallen med händelsen testar positivt?",
+  "falseAlarmHint": "Hur stor andel av fallen utan händelsen testar positivt?",
+  "error": "Ange en procentsats från 0 till 100 med högst 6 decimaler.",
+  "posterior": "Sannolikhet för händelsen efter positivt resultat",
+  "positive": "Sannolikhet för positivt resultat",
+  "expected": "Förväntat antal per 10 000",
+  "trueCount": "Sant positiva",
+  "falseCount": "Falskt positiva",
+  "prompt": "Ange alla tre procentsatserna för att se resultatet.",
+  "impossible": "Dessa andelar gör ett positivt resultat omöjligt. Den betingade sannolikheten är odefinierad.",
+  "example": "Ladda exempel",
+  "clear": "Rensa",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

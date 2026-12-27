@@ -1,0 +1,4 @@
+{
+  "name": "Rechner zum Satz von Bayes",
+  "description": "Berechne aus Basisrate, Sensitivität und Falsch-positiv-Rate die Wahrscheinlichkeit eines tatsächlichen Ereignisses nach einem positiven Ergebnis. Vergleiche erwartete richtig und falsch positive Fälle."
+}
