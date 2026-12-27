@@ -4248,6 +4248,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mortgage-calculator",
   },
   {
+    category: "finance",
+    name: "Калькулятор досрочного погашения ипотеки",
+    slug: "mortgage-recast-calculator",
+  },
+  {
     category: "device",
     name: "Тест мыши",
     slug: "mouse-tester",

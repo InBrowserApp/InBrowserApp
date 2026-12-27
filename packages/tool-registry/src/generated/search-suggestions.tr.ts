@@ -4248,6 +4248,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mortgage-calculator",
   },
   {
+    category: "finance",
+    name: "Konut Kredisi Ara Ödeme Hesaplayıcı",
+    slug: "mortgage-recast-calculator",
+  },
+  {
     category: "device",
     name: "Fare Testi",
     slug: "mouse-tester",

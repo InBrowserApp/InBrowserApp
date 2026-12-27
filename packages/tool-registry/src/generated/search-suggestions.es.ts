@@ -4248,6 +4248,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mortgage-calculator",
   },
   {
+    category: "finance",
+    name: "Calculadora de amortización anticipada de hipoteca",
+    slug: "mortgage-recast-calculator",
+  },
+  {
     category: "device",
     name: "Comprobador de ratón",
     slug: "mouse-tester",

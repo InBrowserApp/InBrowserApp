@@ -4248,6 +4248,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mortgage-calculator",
   },
   {
+    category: "finance",
+    name: "حاسبة السداد المبكر للرهن العقاري",
+    slug: "mortgage-recast-calculator",
+  },
+  {
     category: "device",
     name: "اختبار الماوس",
     slug: "mouse-tester",

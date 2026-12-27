@@ -4248,6 +4248,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mortgage-calculator",
   },
   {
+    category: "finance",
+    name: "Hypotheken-Sondertilgungsrechner",
+    slug: "mortgage-recast-calculator",
+  },
+  {
     category: "device",
     name: "Maustester",
     slug: "mouse-tester",

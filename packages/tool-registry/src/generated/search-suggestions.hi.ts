@@ -4248,6 +4248,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mortgage-calculator",
   },
   {
+    category: "finance",
+    name: "होम लोन आंशिक पूर्व भुगतान कैलकुलेटर",
+    slug: "mortgage-recast-calculator",
+  },
+  {
     category: "device",
     name: "माउस टेस्टर",
     slug: "mouse-tester",

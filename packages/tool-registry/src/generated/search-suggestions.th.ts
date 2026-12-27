@@ -4248,6 +4248,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mortgage-calculator",
   },
   {
+    category: "finance",
+    name: "เครื่องคำนวณโปะสินเชื่อบ้าน",
+    slug: "mortgage-recast-calculator",
+  },
+  {
     category: "device",
     name: "เครื่องมือทดสอบเมาส์",
     slug: "mouse-tester",

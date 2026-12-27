@@ -1088,6 +1088,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "moon-phase-calculator": () => import("@tool/moon-phase-calculator/page"),
   "morse-code-converter": () => import("@tool/morse-code-converter/page"),
   "mortgage-calculator": () => import("@tool/mortgage-calculator/page"),
+  "mortgage-recast-calculator": () =>
+    import("@tool/mortgage-recast-calculator/page"),
   "mouse-tester": () => import("@tool/mouse-tester/page"),
   "mov-to-mp4-converter": () => import("@tool/mov-to-mp4-converter/page"),
   "mp3-tag-editor": () => import("@tool/mp3-tag-editor/page"),

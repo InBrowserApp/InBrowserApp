@@ -4248,6 +4248,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mortgage-calculator",
   },
   {
+    category: "finance",
+    name: "Hypotheek extra aflossen berekenen",
+    slug: "mortgage-recast-calculator",
+  },
+  {
     category: "device",
     name: "Muistester",
     slug: "mouse-tester",

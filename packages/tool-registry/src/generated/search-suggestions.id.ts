@@ -4248,6 +4248,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mortgage-calculator",
   },
   {
+    category: "finance",
+    name: "Kalkulator Pelunasan Sebagian KPR",
+    slug: "mortgage-recast-calculator",
+  },
+  {
     category: "device",
     name: "Penguji Mouse",
     slug: "mouse-tester",

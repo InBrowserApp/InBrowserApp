@@ -4248,6 +4248,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mortgage-calculator",
   },
   {
+    category: "finance",
+    name: "Kalkylator för extra amortering på bolån",
+    slug: "mortgage-recast-calculator",
+  },
+  {
     category: "device",
     name: "Mustestare",
     slug: "mouse-tester",
