@@ -5289,6 +5289,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "מחשבון בד לגב שמיכת טלאים",
+    slug: "quilt-backing-calculator",
+  },
+  {
+    category: "math",
     name: "מחשבון סרט גימור לשמיכה",
     slug: "quilt-binding-calculator",
   },

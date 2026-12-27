@@ -5289,6 +5289,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kırkyama yorgan için arka kumaş hesaplama",
+    slug: "quilt-backing-calculator",
+  },
+  {
+    category: "math",
     name: "Yorgan Biyesi Hesaplayıcı",
     slug: "quilt-binding-calculator",
   },

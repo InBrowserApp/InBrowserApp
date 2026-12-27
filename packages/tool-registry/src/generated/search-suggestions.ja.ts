@@ -5289,6 +5289,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "キルトの裏布用尺計算ツール",
+    slug: "quilt-backing-calculator",
+  },
+  {
+    category: "math",
     name: "キルトのバインディング計算",
     slug: "quilt-binding-calculator",
   },

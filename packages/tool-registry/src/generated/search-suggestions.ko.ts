@@ -5289,6 +5289,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "퀼트 뒷감 소요량 계산기",
+    slug: "quilt-backing-calculator",
+  },
+  {
+    category: "math",
     name: "퀼트 바인딩 계산기",
     slug: "quilt-binding-calculator",
   },

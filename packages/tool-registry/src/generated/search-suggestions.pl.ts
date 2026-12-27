@@ -5289,6 +5289,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator tkaniny na spód quiltu",
+    slug: "quilt-backing-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator lamówki do quiltu",
     slug: "quilt-binding-calculator",
   },

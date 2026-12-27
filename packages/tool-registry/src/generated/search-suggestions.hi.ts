@@ -5289,6 +5289,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "क्विल्ट बैकिंग कैलकुलेटर",
+    slug: "quilt-backing-calculator",
+  },
+  {
+    category: "math",
     name: "क्विल्ट बाइंडिंग कैलकुलेटर",
     slug: "quilt-binding-calculator",
   },

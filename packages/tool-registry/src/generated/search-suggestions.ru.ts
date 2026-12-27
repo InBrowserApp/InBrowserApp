@@ -5289,6 +5289,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Калькулятор ткани на изнанку квилта",
+    slug: "quilt-backing-calculator",
+  },
+  {
+    category: "math",
     name: "Калькулятор окантовки квилта",
     slug: "quilt-binding-calculator",
   },

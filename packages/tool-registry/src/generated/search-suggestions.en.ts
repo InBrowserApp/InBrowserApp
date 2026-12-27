@@ -5289,6 +5289,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Quilt Backing Calculator",
+    slug: "quilt-backing-calculator",
+  },
+  {
+    category: "math",
     name: "Quilt Binding Calculator",
     slug: "quilt-binding-calculator",
   },

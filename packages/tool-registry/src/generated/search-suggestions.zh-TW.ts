@@ -5289,6 +5289,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "拼布被背布用量計算機",
+    slug: "quilt-backing-calculator",
+  },
+  {
+    category: "math",
     name: "拼布被包邊計算器",
     slug: "quilt-binding-calculator",
   },

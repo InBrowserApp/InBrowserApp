@@ -5289,6 +5289,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calculadora de tecido para o forro do quilt",
+    slug: "quilt-backing-calculator",
+  },
+  {
+    category: "math",
     name: "Calculadora de debrum para quilt",
     slug: "quilt-binding-calculator",
   },

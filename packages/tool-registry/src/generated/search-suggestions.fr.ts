@@ -5289,6 +5289,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calcul du métrage pour le dos d’un quilt",
+    slug: "quilt-backing-calculator",
+  },
+  {
+    category: "math",
     name: "Calculateur de bandes de finition pour quilt",
     slug: "quilt-binding-calculator",
   },

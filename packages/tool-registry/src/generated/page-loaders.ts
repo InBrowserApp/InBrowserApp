@@ -1350,6 +1350,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "qr-code-reader": () => import("@tool/qr-code-reader/page"),
   "quadratic-equation-solver": () =>
     import("@tool/quadratic-equation-solver/page"),
+  "quilt-backing-calculator": () =>
+    import("@tool/quilt-backing-calculator/page"),
   "quilt-binding-calculator": () =>
     import("@tool/quilt-binding-calculator/page"),
   "quilt-layout-designer": () => import("@tool/quilt-layout-designer/page"),

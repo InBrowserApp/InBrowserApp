@@ -5289,6 +5289,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator Kain Belakang Kuilt",
+    slug: "quilt-backing-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator Jalur Pengemas Kuilt",
     slug: "quilt-binding-calculator",
   },
