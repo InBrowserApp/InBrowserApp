@@ -1,4 +1,4 @@
-import { parseDecimalText } from "@workspace/localized-number"
+import { readCell } from "@workspace/localized-number/cells"
 
 export const shots = ["fg", "three", "ft"] as const
 export const columns = ["made", "attempted"] as const
@@ -33,13 +33,9 @@ export function calculate(input: Input, lang: string) {
         missing = field
         continue
       }
-      const parsed = parseDecimalText(
-        text.replace(/[０-９]/g, (c) => c.normalize("NFKC")),
-        lang
-      )
-      if (!/^\p{Nd}{1,7}$/u.test(text) || parsed.kind !== "valid")
-        return { error: "invalid", invalid: [field] } as const
-      row[key] = Number(parsed.value)
+      const value = /^\p{Nd}{1,7}$/u.test(text) ? readCell(text, lang) : null
+      if (value === null) return { error: "invalid", invalid: [field] } as const
+      row[key] = Number(value)
       filled = true
     }
     if (!filled) continue

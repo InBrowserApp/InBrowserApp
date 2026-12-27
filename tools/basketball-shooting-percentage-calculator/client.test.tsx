@@ -48,6 +48,10 @@ test("distinguishes no attempts from missed shots and allows over 100%", () => {
   ).toBe("—")
 })
 test("rejects incomplete, noninteger and inconsistent lines", () => {
+  expect(line({ "fg-made": "9".repeat(100000) }).error).toBe("invalid")
+  expect(
+    calculate({ "fg-made": "٣", "fg-attempted": "٤" }, "ar").result?.points
+  ).toBe(6)
   expect(line({ "fg-made": "1" }).error).toBe("partial")
   expect(line({ "fg-attempted": "1.0" }).error).toBe("invalid")
   expect(line({ ...example, "ft-made": "7" }).error).toBe("excess")
