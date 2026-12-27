@@ -5033,6 +5033,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "oven-temperature-converter",
   },
   {
+    category: "math",
+    name: "ओवन से एयर फ्रायर में समय और तापमान बदलें",
+    slug: "oven-to-air-fryer-converter",
+  },
+  {
     category: "finance",
     name: "ओवरटाइम वेतन कैलकुलेटर",
     slug: "overtime-pay-calculator",

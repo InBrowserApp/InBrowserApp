@@ -5033,6 +5033,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "oven-temperature-converter",
   },
   {
+    category: "math",
+    name: "Fırından airfryer’a süre ve sıcaklık dönüştürücü",
+    slug: "oven-to-air-fryer-converter",
+  },
+  {
     category: "finance",
     name: "Fazla Mesai Ücreti Hesaplama",
     slug: "overtime-pay-calculator",

@@ -1,0 +1,22 @@
+{
+  "oven": "Lò nướng thường",
+  "hint": "Dùng nhiệt độ khi tắt quạt đối lưu. Chỉ cần điền một trong hai ô nhiệt độ.",
+  "temperature": "Nhiệt độ",
+  "start": "Thời gian nướng (phút)",
+  "end": "Tối đa (phút, tùy chọn)",
+  "clear": "Xóa",
+  "example": "Thử ví dụ",
+  "air": "Gợi ý cho nồi chiên không dầu",
+  "duration": "Thời gian nấu",
+  "turn": "Lắc giỏ hoặc lật thức ăn nếu cần",
+  "after": "Sau {time}",
+  "minutes": "{n} phút",
+  "check": "Kiểm tra sớm, tuân thủ giới hạn của thiết bị và dùng nhiệt kế thực phẩm để xem bên trong đã chín chưa.",
+  "empty": "Nhập nhiệt độ lò nướng và thời gian nướng.",
+  "tempError": "Nhập nhiệt độ từ {low} đến {high}, tối đa một chữ số sau dấu phẩy.",
+  "timeError": "Nhập số phút nguyên từ 1 đến 180.",
+  "orderError": "Thời gian này phải bằng hoặc dài hơn thời gian ở ô đầu.",
+  "copy": "Sao chép cài đặt",
+  "copied": "Đã sao chép",
+  "failed": "Không sao chép được"
+}

@@ -5033,6 +5033,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "oven-temperature-converter",
   },
   {
+    category: "math",
+    name: "מחשבון המרה מתנור לאייר פרייר",
+    slug: "oven-to-air-fryer-converter",
+  },
+  {
     category: "finance",
     name: "מחשבון שכר שעות נוספות",
     slug: "overtime-pay-calculator",

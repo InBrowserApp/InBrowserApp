@@ -1308,6 +1308,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "osm-pbf-preview": () => import("@tool/osm-pbf-preview/page"),
   "oven-temperature-converter": () =>
     import("@tool/oven-temperature-converter/page"),
+  "oven-to-air-fryer-converter": () =>
+    import("@tool/oven-to-air-fryer-converter/page"),
   "overtime-pay-calculator": () => import("@tool/overtime-pay-calculator/page"),
   "paint-calculator": () => import("@tool/paint-calculator/page"),
   "paired-t-test-calculator": () =>

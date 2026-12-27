@@ -1,0 +1,22 @@
+{
+  "oven": "Fansız fırın",
+  "hint": "Fansız ayarı kullanın. İki sıcaklık alanından birini değiştirebilirsiniz.",
+  "temperature": "Sıcaklık",
+  "start": "Pişirme süresi (dk.)",
+  "end": "Üst sınır (dk., isteğe bağlı)",
+  "clear": "Temizle",
+  "example": "Örneği dene",
+  "air": "Tahmini airfryer ayarları",
+  "duration": "Pişirme süresi",
+  "turn": "Gerekirse sepeti sallayın veya yiyeceği çevirin",
+  "after": "{time} sonra",
+  "minutes": "{n} dk.",
+  "check": "Pişme süresi dolmadan kontrol edin. Cihazınızın sınırlarına uyun ve yiyeceğin iç sıcaklığını gıda termometresiyle ölçün.",
+  "empty": "Fırın sıcaklığını ve pişirme süresini girin.",
+  "tempError": "{low} ile {high} arasında, virgülden sonra en fazla bir basamaklı bir sıcaklık girin.",
+  "timeError": "1 ile 180 arasında tam dakika girin.",
+  "orderError": "İkinci süre ilkinden kısa olamaz.",
+  "copy": "Ayarları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}

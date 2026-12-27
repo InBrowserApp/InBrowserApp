@@ -1,0 +1,22 @@
+{
+  "oven": "Oven met boven- en onderwarmte",
+  "hint": "Gebruik de stand zonder ventilator. Vul de temperatuur in °C of °F in.",
+  "temperature": "Temperatuur",
+  "start": "Baktijd (min)",
+  "end": "Tot (min, optioneel)",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "air": "Richtwaarden voor de airfryer",
+  "duration": "Baktijd",
+  "turn": "Zo nodig omschudden of keren",
+  "after": "Na {time}",
+  "minutes": "{n} min",
+  "check": "Controleer het eten op tijd. Houd rekening met de grenzen van je apparaat en meet de kerntemperatuur met een keukenthermometer.",
+  "empty": "Vul de oventemperatuur en baktijd in.",
+  "tempError": "Vul een temperatuur tussen {low} en {high} in met maximaal één decimaal.",
+  "timeError": "Vul een heel aantal minuten van 1 tot en met 180 in.",
+  "orderError": "De tweede baktijd moet minstens zo lang zijn als de eerste.",
+  "copy": "Instellingen kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

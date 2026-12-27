@@ -1,0 +1,22 @@
+{
+  "oven": "Backofen mit Ober-/Unterhitze",
+  "hint": "Nimm die Angabe ohne Umluft. Du kannst die Temperatur in °C oder °F eingeben.",
+  "temperature": "Temperatur",
+  "start": "Garzeit (Min.)",
+  "end": "Bis zu (Min., optional)",
+  "clear": "Leeren",
+  "example": "Beispiel laden",
+  "air": "Richtwerte für den Airfryer",
+  "duration": "Garzeit",
+  "turn": "Bei Bedarf schütteln oder wenden",
+  "after": "Nach {time}",
+  "minutes": "{n} Min.",
+  "check": "Prüfe das Essen frühzeitig. Beachte die Grenzen deines Geräts und miss die Kerntemperatur mit einem Küchenthermometer.",
+  "empty": "Gib Ofentemperatur und Garzeit ein.",
+  "tempError": "Gib eine Temperatur zwischen {low} und {high} mit höchstens einer Nachkommastelle ein.",
+  "timeError": "Gib eine ganze Zahl von 1 bis 180 Minuten ein.",
+  "orderError": "Die zweite Zeit muss mindestens so lang sein wie die erste.",
+  "copy": "Einstellungen kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

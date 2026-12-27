@@ -5033,6 +5033,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "oven-temperature-converter",
   },
   {
+    category: "math",
+    name: "تحويل وقت وحرارة الفرن إلى القلاية الهوائية",
+    slug: "oven-to-air-fryer-converter",
+  },
+  {
     category: "finance",
     name: "حاسبة أجر العمل الإضافي",
     slug: "overtime-pay-calculator",

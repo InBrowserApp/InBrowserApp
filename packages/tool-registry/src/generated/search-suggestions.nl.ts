@@ -5033,6 +5033,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "oven-temperature-converter",
   },
   {
+    category: "math",
+    name: "Van oven naar airfryer omrekenen",
+    slug: "oven-to-air-fryer-converter",
+  },
+  {
     category: "finance",
     name: "Overwerkloon berekenen",
     slug: "overtime-pay-calculator",

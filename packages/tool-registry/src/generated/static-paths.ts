@@ -92554,6 +92554,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "oven-to-air-fryer-converter",
+    language: "ar",
+  },
+  {
+    slug: "oven-to-air-fryer-converter",
+    language: "de",
+  },
+  {
+    slug: "oven-to-air-fryer-converter",
+    language: "en",
+  },
+  {
+    slug: "oven-to-air-fryer-converter",
+    language: "es",
+  },
+  {
+    slug: "oven-to-air-fryer-converter",
+    language: "fr",
+  },
+  {
+    slug: "oven-to-air-fryer-converter",
+    language: "he",
+  },
+  {
+    slug: "oven-to-air-fryer-converter",
+    language: "hi",
+  },
+  {
+    slug: "oven-to-air-fryer-converter",
+    language: "id",
+  },
+  {
+    slug: "oven-to-air-fryer-converter",
+    language: "it",
+  },
+  {
+    slug: "oven-to-air-fryer-converter",
+    language: "ja",
+  },
+  {
+    slug: "oven-to-air-fryer-converter",
+    language: "ko",
+  },
+  {
+    slug: "oven-to-air-fryer-converter",
+    language: "ms",
+  },
+  {
+    slug: "oven-to-air-fryer-converter",
+    language: "nl",
+  },
+  {
+    slug: "oven-to-air-fryer-converter",
+    language: "no",
+  },
+  {
+    slug: "oven-to-air-fryer-converter",
+    language: "pl",
+  },
+  {
+    slug: "oven-to-air-fryer-converter",
+    language: "pt",
+  },
+  {
+    slug: "oven-to-air-fryer-converter",
+    language: "ru",
+  },
+  {
+    slug: "oven-to-air-fryer-converter",
+    language: "sv",
+  },
+  {
+    slug: "oven-to-air-fryer-converter",
+    language: "th",
+  },
+  {
+    slug: "oven-to-air-fryer-converter",
+    language: "tr",
+  },
+  {
+    slug: "oven-to-air-fryer-converter",
+    language: "vi",
+  },
+  {
+    slug: "oven-to-air-fryer-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "oven-to-air-fryer-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "overtime-pay-calculator",
     language: "ar",
   },

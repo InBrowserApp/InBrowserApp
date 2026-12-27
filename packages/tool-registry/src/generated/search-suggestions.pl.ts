@@ -5033,6 +5033,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "oven-temperature-converter",
   },
   {
+    category: "math",
+    name: "Przelicznik czasu i temperatury z piekarnika na air fryer",
+    slug: "oven-to-air-fryer-converter",
+  },
+  {
     category: "finance",
     name: "Kalkulator płacy za nadgodziny",
     slug: "overtime-pay-calculator",

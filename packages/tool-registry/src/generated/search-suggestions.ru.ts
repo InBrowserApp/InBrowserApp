@@ -5033,6 +5033,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "oven-temperature-converter",
   },
   {
+    category: "math",
+    name: "Пересчёт времени и температуры для аэрогриля",
+    slug: "oven-to-air-fryer-converter",
+  },
+  {
     category: "finance",
     name: "Калькулятор оплаты сверхурочных",
     slug: "overtime-pay-calculator",

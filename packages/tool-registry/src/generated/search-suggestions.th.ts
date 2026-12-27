@@ -5033,6 +5033,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "oven-temperature-converter",
   },
   {
+    category: "math",
+    name: "แปลงอุณหภูมิและเวลาเตาอบเป็นหม้อทอดไร้น้ำมัน",
+    slug: "oven-to-air-fryer-converter",
+  },
+  {
     category: "finance",
     name: "เครื่องคำนวณค่าล่วงเวลา",
     slug: "overtime-pay-calculator",

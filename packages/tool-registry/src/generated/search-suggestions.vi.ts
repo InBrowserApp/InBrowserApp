@@ -5033,6 +5033,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "oven-temperature-converter",
   },
   {
+    category: "math",
+    name: "Quy đổi nhiệt độ và thời gian từ lò nướng sang nồi chiên không dầu",
+    slug: "oven-to-air-fryer-converter",
+  },
+  {
     category: "finance",
     name: "Máy tính tiền làm thêm giờ",
     slug: "overtime-pay-calculator",

@@ -1,0 +1,22 @@
+{
+  "oven": "Forno convencional",
+  "hint": "Use a temperatura indicada para forno sem ventilação. Digite o valor em °C ou °F.",
+  "temperature": "Temperatura",
+  "start": "Tempo (min)",
+  "end": "Até (min, opcional)",
+  "clear": "Limpar",
+  "example": "Testar exemplo",
+  "air": "Estimativa para a air fryer",
+  "duration": "Tempo de preparo",
+  "turn": "Agite o cesto ou vire os alimentos se necessário",
+  "after": "Após {time}",
+  "minutes": "{n} min",
+  "check": "Confira o ponto com antecedência. Respeite os limites do aparelho e meça a temperatura interna com um termômetro culinário.",
+  "empty": "Informe a temperatura do forno e o tempo de preparo.",
+  "tempError": "Digite uma temperatura entre {low} e {high} com no máximo uma casa decimal.",
+  "timeError": "Digite um número inteiro de minutos de 1 a 180.",
+  "orderError": "O segundo tempo deve ser igual ou maior que o primeiro.",
+  "copy": "Copiar ajustes",
+  "copied": "Ajustes copiados",
+  "failed": "Falha ao copiar"
+}

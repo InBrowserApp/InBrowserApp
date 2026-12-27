@@ -131194,6 +131194,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "oven-to-air-fryer-converter",
+    category: "math",
+    secondaryCategories: ["time"],
+    icon: "thermometer",
+    tags: [
+      "oven to air fryer converter",
+      "air fryer calculator",
+      "air fryer time and temperature",
+      "air frying",
+      "airfryer",
+      "oven cooking time",
+      "celsius",
+      "fahrenheit",
+      "air fryer conversion chart",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل وقت وحرارة الفرن إلى القلاية الهوائية",
+        description:
+          "أدخل درجة حرارة الفرن دون مروحة ومدة الطهي أو نطاقها. اعرف إعدادات القلاية الهوائية بالمئوية والفهرنهايت ومدة الطهي الأقصر وموعد تقليب الطعام.",
+      },
+      de: {
+        name: "Vom Backofen zum Airfryer – Temperatur und Garzeit umrechnen",
+        description:
+          "Gib Temperatur und Garzeit für Ober-/Unterhitze ein, auch als Zeitspanne. Du erhältst die Airfryer-Temperatur in °C und °F, die kürzere Garzeit und den Zeitpunkt zum Wenden.",
+      },
+      en: {
+        name: "Oven to Air Fryer Converter",
+        description:
+          "Enter a conventional oven temperature and cooking time or range. Get air fryer settings in °C and °F, a shorter cooking time and when to turn the food.",
+      },
+      es: {
+        name: "Conversor de horno a freidora de aire",
+        description:
+          "Introduce la temperatura y el tiempo de horno o un intervalo. Calcula la temperatura de la freidora de aire en °C y °F, el tiempo de cocción y cuándo dar la vuelta a los alimentos.",
+      },
+      fr: {
+        name: "Convertisseur de cuisson du four à l’air fryer",
+        description:
+          "Indiquez la température du four et la durée de cuisson, même sous forme de fourchette. Obtenez les réglages de l’air fryer en °C et °F, le temps réduit et le moment où retourner les aliments.",
+      },
+      he: {
+        name: "מחשבון המרה מתנור לאייר פרייר",
+        description:
+          "הזינו טמפרטורה של תנור ללא טורבו וזמן אפייה או טווח זמנים. קבלו הגדרות לאייר פרייר בצלזיוס ובפרנהייט, זמן בישול מקוצר והמלצה מתי להפוך את האוכל.",
+      },
+      hi: {
+        name: "ओवन से एयर फ्रायर में समय और तापमान बदलें",
+        description:
+          "सामान्य ओवन का तापमान और पकाने का समय डालें। समय की रेंज भी दे सकते हैं। जानें कि एयर फ्रायर में कितने °C या °F पर कितनी देर पकाएँ और खाना कब पलटें।",
+      },
+      id: {
+        name: "Konverter Suhu dan Waktu Oven ke Air Fryer",
+        description:
+          "Masukkan suhu oven biasa serta waktu atau rentang waktu memasak. Lihat perkiraan suhu air fryer dalam °C dan °F, lama memasak, dan kapan makanan perlu dibalik.",
+      },
+      it: {
+        name: "Dal forno alla friggitrice ad aria",
+        description:
+          "Inserisci temperatura e tempo di cottura in forno statico, anche come intervallo. Ottieni i gradi in °C e °F per la friggitrice ad aria, la durata ridotta e il momento in cui girare il cibo.",
+      },
+      ja: {
+        name: "オーブンからノンフライヤーへの温度・時間換算",
+        description:
+          "オーブンの設定温度と加熱時間を入力すると、ノンフライヤーでの温度（°C・°F）と加熱時間、裏返すタイミングの目安がわかります。時間は範囲でも指定できます。",
+      },
+      ko: {
+        name: "오븐에서 에어프라이어로 온도·시간 변환",
+        description:
+          "일반 오븐의 온도와 조리 시간을 입력하면 에어프라이어의 권장 온도(°C·°F), 예상 조리 시간과 뒤집을 시점을 확인할 수 있습니다. 시간은 범위로도 입력할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar Suhu dan Masa Ketuhar ke Air Fryer",
+        description:
+          "Masukkan suhu ketuhar biasa serta tempoh atau julat masa memasak. Semak anggaran suhu air fryer dalam °C dan °F, masa memasak dan bila makanan perlu dibalikkan.",
+      },
+      nl: {
+        name: "Van oven naar airfryer omrekenen",
+        description:
+          "Vul de oventemperatuur en de baktijd of een tijdsbereik in. Bekijk de airfryerstand in °C en °F, de kortere baktijd en het moment om het eten om te scheppen.",
+      },
+      no: {
+        name: "Regn om tid og temperatur fra stekeovn til airfryer",
+        description:
+          "Oppgi ovnstemperatur og steketid, gjerne som et tidsintervall. Se temperaturen for airfryeren i °C og °F, kortere steketid og når du kan snu maten.",
+      },
+      pl: {
+        name: "Przelicznik czasu i temperatury z piekarnika na air fryer",
+        description:
+          "Podaj temperaturę piekarnika bez termoobiegu i czas pieczenia lub jego zakres. Sprawdź ustawienia air fryera w °C i °F, krótszy czas pieczenia i moment obracania potrawy.",
+      },
+      pt: {
+        name: "Conversor de forno para air fryer",
+        description:
+          "Informe a temperatura do forno convencional e o tempo de preparo ou intervalo. Veja a temperatura da air fryer em °C e °F, o tempo reduzido e quando virar os alimentos.",
+      },
+      ru: {
+        name: "Пересчёт времени и температуры для аэрогриля",
+        description:
+          "Введите температуру духовки без конвекции и время приготовления или диапазон времени. Узнайте, какую температуру выставить на аэрогриле в °C и °F, сколько готовить и когда перевернуть продукты.",
+      },
+      sv: {
+        name: "Räkna om tid och temperatur från ugn till airfryer",
+        description:
+          "Ange ugnstemperatur och tillagningstid eller ett tidsintervall. Se temperaturen för din airfryer i °C och °F, den kortare tiden och när du kan vända maten.",
+      },
+      th: {
+        name: "แปลงอุณหภูมิและเวลาเตาอบเป็นหม้อทอดไร้น้ำมัน",
+        description:
+          "กรอกอุณหภูมิเตาอบแบบไม่เปิดพัดลมและเวลาอบเป็นนาทีหรือช่วงเวลา เพื่อดูอุณหภูมิหม้อทอดไร้น้ำมันทั้ง °C และ °F เวลาทำอาหารโดยประมาณ และจังหวะกลับด้าน",
+      },
+      tr: {
+        name: "Fırından airfryer’a süre ve sıcaklık dönüştürücü",
+        description:
+          "Fansız fırın sıcaklığını ve pişirme süresini veya süre aralığını girin. Airfryer için °C ve °F ayarlarını, kısalan pişirme süresini ve yiyeceği ne zaman çevireceğinizi görün.",
+      },
+      vi: {
+        name: "Quy đổi nhiệt độ và thời gian từ lò nướng sang nồi chiên không dầu",
+        description:
+          "Nhập nhiệt độ lò nướng thường và thời gian hoặc khoảng thời gian nướng. Xem nhiệt độ gợi ý theo °C và °F, thời gian nấu và lúc cần lật thức ăn.",
+      },
+      "zh-CN": {
+        name: "烤箱转空气炸锅温度时间换算器",
+        description:
+          "输入普通烤箱的温度和烹饪时间或时间范围，估算空气炸锅的摄氏、华氏温度和所需时间，看看什么时候该翻面。",
+      },
+      "zh-TW": {
+        name: "烤箱轉氣炸鍋溫度與時間換算",
+        description:
+          "輸入一般烤箱的溫度和烘烤時間或時間範圍，換算氣炸鍋的攝氏、華氏溫度，估算氣炸時間和翻面時機。",
+      },
+    },
+  },
+  {
     slug: "overtime-pay-calculator",
     category: "finance",
     secondaryCategories: ["time"],

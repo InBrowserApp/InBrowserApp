@@ -5033,6 +5033,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "oven-temperature-converter",
   },
   {
+    category: "math",
+    name: "オーブンからノンフライヤーへの温度・時間換算",
+    slug: "oven-to-air-fryer-converter",
+  },
+  {
     category: "finance",
     name: "残業代計算機",
     slug: "overtime-pay-calculator",

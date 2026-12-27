@@ -1,0 +1,22 @@
+{
+  "oven": "Ovn med over- og undervarme",
+  "hint": "Bruk innstillingen uten varmluft. Oppgi temperaturen i °C eller °F.",
+  "temperature": "Temperatur",
+  "start": "Steketid (min)",
+  "end": "Opptil (min, valgfritt)",
+  "clear": "Tøm",
+  "example": "Prøv et eksempel",
+  "air": "Veiledende innstillinger for airfryer",
+  "duration": "Steketid",
+  "turn": "Rist kurven eller snu maten ved behov",
+  "after": "Etter {time}",
+  "minutes": "{n} min",
+  "check": "Sjekk maten tidlig. Følg anvisningene for din modell, og mål kjernetemperaturen med et steketermometer.",
+  "empty": "Oppgi ovnstemperatur og steketid.",
+  "tempError": "Oppgi en temperatur mellom {low} og {high} med høyst én desimal.",
+  "timeError": "Oppgi et helt antall minutter fra 1 til 180.",
+  "orderError": "Den andre tiden må være minst like lang som den første.",
+  "copy": "Kopier innstillinger",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke kopiere"
+}

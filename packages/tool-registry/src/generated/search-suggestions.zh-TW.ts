@@ -5033,6 +5033,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "oven-temperature-converter",
   },
   {
+    category: "math",
+    name: "烤箱轉氣炸鍋溫度與時間換算",
+    slug: "oven-to-air-fryer-converter",
+  },
+  {
     category: "finance",
     name: "加班費計算機",
     slug: "overtime-pay-calculator",

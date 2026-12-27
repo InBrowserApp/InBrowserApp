@@ -1013,6 +1013,7 @@
     "@tool/org-chart-maker": "workspace:*",
     "@tool/osm-pbf-preview": "workspace:*",
     "@tool/oven-temperature-converter": "workspace:*",
+    "@tool/oven-to-air-fryer-converter": "workspace:*",
     "@tool/overtime-pay-calculator": "workspace:*",
     "@tool/paint-calculator": "workspace:*",
     "@tool/paired-t-test-calculator": "workspace:*",
