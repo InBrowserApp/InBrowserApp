@@ -1,0 +1,18 @@
+{
+  "solve": "Hitung",
+  "force": "Gaya pegas",
+  "rate": "Konstanta pegas",
+  "distance": "Defleksi",
+  "energy": "Energi potensial elastis",
+  "hint": "Masukkan besar peregangan atau penekanan dari panjang tanpa beban.",
+  "unit": "Satuan untuk {field}",
+  "positive": "Masukkan angka positif hingga 20 karakter.",
+  "nonnegative": "Masukkan nol atau angka positif hingga 20 karakter.",
+  "zero": "Untuk mencari konstanta pegas, gunakan gaya bukan nol dan defleksi yang dihasilkan.",
+  "prompt": "Masukkan kedua nilai untuk melihat hasil.",
+  "clear": "Hapus",
+  "example": "Muat contoh",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

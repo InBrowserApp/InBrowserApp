@@ -1,0 +1,18 @@
+{
+  "solve": "Solve for",
+  "force": "Spring force",
+  "rate": "Spring constant",
+  "distance": "Deflection",
+  "energy": "Elastic potential energy",
+  "hint": "Enter the amount of stretch or compression from the unloaded length.",
+  "unit": "Unit for {field}",
+  "positive": "Enter a positive number of up to 20 characters.",
+  "nonnegative": "Enter zero or a positive number of up to 20 characters.",
+  "zero": "To find the spring constant, use a nonzero force and the resulting deflection.",
+  "prompt": "Enter both values to see the result.",
+  "clear": "Clear",
+  "example": "Load example",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

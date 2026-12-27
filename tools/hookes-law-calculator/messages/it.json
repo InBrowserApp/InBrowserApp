@@ -1,0 +1,18 @@
+{
+  "solve": "Calcola",
+  "force": "Forza della molla",
+  "rate": "Costante elastica",
+  "distance": "Deformazione",
+  "energy": "Energia potenziale elastica",
+  "hint": "Inserisci l’allungamento o la compressione rispetto alla lunghezza senza carico.",
+  "unit": "Unità per {field}",
+  "positive": "Inserisci un numero positivo di massimo 20 caratteri.",
+  "nonnegative": "Inserisci zero o un numero positivo di massimo 20 caratteri.",
+  "zero": "Per trovare la costante elastica, usa una forza diversa da zero e la deformazione risultante.",
+  "prompt": "Inserisci entrambi i valori per vedere il risultato.",
+  "clear": "Cancella",
+  "example": "Carica esempio",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de la ley de Hooke",
+  "description": "Calcula la fuerza del muelle, su constante o su deformación a partir de los otros dos valores. Combina N/mm, N/m y lbf/in y consulta la energía potencial elástica en julios."
+}

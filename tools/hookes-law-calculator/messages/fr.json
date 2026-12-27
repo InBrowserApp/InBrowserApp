@@ -1,0 +1,18 @@
+{
+  "solve": "Calculer",
+  "force": "Force du ressort",
+  "rate": "Raideur du ressort",
+  "distance": "Déformation",
+  "energy": "Énergie potentielle élastique",
+  "hint": "Saisissez l’allongement ou la compression par rapport à la longueur à vide.",
+  "unit": "Unité pour {field}",
+  "positive": "Saisissez un nombre positif de 20 caractères au maximum.",
+  "nonnegative": "Saisissez zéro ou un nombre positif de 20 caractères au maximum.",
+  "zero": "Pour calculer la raideur, utilisez une force non nulle et la déformation obtenue.",
+  "prompt": "Saisissez les deux valeurs pour voir le résultat.",
+  "clear": "Effacer",
+  "example": "Charger un exemple",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

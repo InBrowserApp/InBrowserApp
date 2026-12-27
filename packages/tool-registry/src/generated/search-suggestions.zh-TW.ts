@@ -2849,6 +2849,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "虎克定律計算機",
+    slug: "hookes-law-calculator",
+  },
+  {
+    category: "science",
     name: "馬力計算機",
     slug: "horsepower-calculator",
   },

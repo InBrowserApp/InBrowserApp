@@ -1,0 +1,18 @@
+{
+  "solve": "Oblicz",
+  "force": "Siła sprężyny",
+  "rate": "Stała sprężystości",
+  "distance": "Odkształcenie",
+  "energy": "Energia potencjalna sprężystości",
+  "hint": "Wpisz wielkość rozciągnięcia lub ściśnięcia względem długości bez obciążenia.",
+  "unit": "Jednostka dla {field}",
+  "positive": "Wpisz dodatnią liczbę do 20 znaków.",
+  "nonnegative": "Wpisz zero lub dodatnią liczbę do 20 znaków.",
+  "zero": "Aby obliczyć stałą sprężystości, użyj niezerowej siły i wynikającego z niej odkształcenia.",
+  "prompt": "Wpisz obie wartości, aby zobaczyć wynik.",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się"
+}

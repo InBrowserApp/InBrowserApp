@@ -1,0 +1,18 @@
+{
+  "solve": "Cari",
+  "force": "Daya spring",
+  "rate": "Pemalar spring",
+  "distance": "Pesongan",
+  "energy": "Tenaga keupayaan kenyal",
+  "hint": "Masukkan jumlah regangan atau mampatan daripada panjang tanpa beban.",
+  "unit": "Unit untuk {field}",
+  "positive": "Masukkan nombor positif sehingga 20 aksara.",
+  "nonnegative": "Masukkan sifar atau nombor positif sehingga 20 aksara.",
+  "zero": "Untuk mencari pemalar spring, gunakan daya bukan sifar dan pesongan yang terhasil.",
+  "prompt": "Masukkan kedua-dua nilai untuk melihat hasil.",
+  "clear": "Kosongkan",
+  "example": "Muat contoh",
+  "copy": "Salin keputusan",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

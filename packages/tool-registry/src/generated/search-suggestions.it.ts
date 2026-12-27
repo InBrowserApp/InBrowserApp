@@ -2849,6 +2849,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Calcolatore della legge di Hooke",
+    slug: "hookes-law-calculator",
+  },
+  {
+    category: "science",
     name: "Calcolo della potenza del motore",
     slug: "horsepower-calculator",
   },

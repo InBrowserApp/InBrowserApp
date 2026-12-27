@@ -2849,6 +2849,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Hooke Yasası Hesaplayıcı",
+    slug: "hookes-law-calculator",
+  },
+  {
+    category: "science",
     name: "Beygir Gücü Hesaplayıcı",
     slug: "horsepower-calculator",
   },

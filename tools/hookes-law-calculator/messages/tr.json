@@ -1,0 +1,18 @@
+{
+  "solve": "Hesaplanacak değer",
+  "force": "Yay kuvveti",
+  "rate": "Yay sabiti",
+  "distance": "Şekil değiştirme",
+  "energy": "Esneklik potansiyel enerjisi",
+  "hint": "Yüksüz uzunluğa göre uzama veya sıkışma miktarını girin.",
+  "unit": "{field} için birim",
+  "positive": "En fazla 20 karakterlik pozitif bir sayı girin.",
+  "nonnegative": "Sıfır veya en fazla 20 karakterlik pozitif bir sayı girin.",
+  "zero": "Yay sabitini bulmak için sıfırdan farklı bir kuvvet ve oluşan şekil değiştirmeyi kullanın.",
+  "prompt": "Sonucu görmek için iki değeri de girin.",
+  "clear": "Temizle",
+  "example": "Örneği yükle",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

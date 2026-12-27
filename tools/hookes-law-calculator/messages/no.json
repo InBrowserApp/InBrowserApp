@@ -1,0 +1,18 @@
+{
+  "solve": "Beregn",
+  "force": "Fjærkraft",
+  "rate": "Fjærkonstant",
+  "distance": "Deformasjon",
+  "energy": "Elastisk potensiell energi",
+  "hint": "Skriv inn strekk eller sammentrykning fra ubelastet lengde.",
+  "unit": "Enhet for {field}",
+  "positive": "Skriv inn et positivt tall på opptil 20 tegn.",
+  "nonnegative": "Skriv inn null eller et positivt tall på opptil 20 tegn.",
+  "zero": "For å finne fjærkonstanten bruker du en kraft ulik null og tilhørende deformasjon.",
+  "prompt": "Skriv inn begge verdiene for å se resultatet.",
+  "clear": "Tøm",
+  "example": "Last inn eksempel",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

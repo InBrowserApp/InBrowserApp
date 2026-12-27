@@ -1,0 +1,18 @@
+{
+  "solve": "Tìm giá trị",
+  "force": "Lực lò xo",
+  "rate": "Độ cứng lò xo",
+  "distance": "Độ biến dạng",
+  "energy": "Thế năng đàn hồi",
+  "hint": "Nhập độ giãn hoặc nén so với chiều dài không chịu tải.",
+  "unit": "Đơn vị của {field}",
+  "positive": "Nhập số dương tối đa 20 ký tự.",
+  "nonnegative": "Nhập số 0 hoặc số dương tối đa 20 ký tự.",
+  "zero": "Để tìm độ cứng lò xo, nhập lực khác 0 và độ biến dạng tương ứng.",
+  "prompt": "Nhập cả hai giá trị để xem kết quả.",
+  "clear": "Xóa",
+  "example": "Tải ví dụ",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}
