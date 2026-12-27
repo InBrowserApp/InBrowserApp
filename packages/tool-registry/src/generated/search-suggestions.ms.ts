@@ -2283,6 +2283,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "extract-pdf-tables",
   },
   {
+    category: "3d-cad",
+    name: "Kalkulator Penentukuran Penyemperit",
+    slug: "extruder-calibration-calculator",
+  },
+  {
     category: "text",
     name: "Penjana Teks Cantik",
     slug: "fancy-text-generator",

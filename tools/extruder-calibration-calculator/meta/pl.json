@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator kalibracji ekstrudera",
+  "description": "Oblicz E-steps na mm w Marlin lub odległość obrotu w Klipper na podstawie zmierzonego przesuwu filamentu. Użyj dwóch pomiarów znacznika lub wpisz rzeczywistą długość."
+}

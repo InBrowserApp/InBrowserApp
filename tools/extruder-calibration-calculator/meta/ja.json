@@ -1,0 +1,4 @@
+{
+  "name": "エクストルーダー校正計算ツール",
+  "description": "フィラメントの実測送り量から、Marlinの1 mmあたりEステップ数またはKlipperのrotation distanceを計算します。印の2回の測定値または実際の長さを直接入力できます。"
+}

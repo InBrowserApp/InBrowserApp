@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de calibration de l’extrudeur",
+  "description": "Calculez les E-steps par mm de Marlin ou la distance de rotation Klipper à partir du déplacement mesuré du filament. Utilisez deux mesures d’un repère ou la longueur réelle."
+}

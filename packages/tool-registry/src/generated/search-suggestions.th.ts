@@ -2283,6 +2283,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "extract-pdf-tables",
   },
   {
+    category: "3d-cad",
+    name: "เครื่องคำนวณปรับเทียบเอ็กซ์ทรูเดอร์",
+    slug: "extruder-calibration-calculator",
+  },
+  {
     category: "text",
     name: "แปลงตัวอักษรสวยๆ",
     slug: "fancy-text-generator",

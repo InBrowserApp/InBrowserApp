@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Kalibrasi Ekstruder",
+  "description": "Hitung E-steps Marlin per mm atau rotation distance Klipper dari gerak filamen terukur melalui dua bacaan tanda atau panjang aktual."
+}

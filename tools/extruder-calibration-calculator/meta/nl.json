@@ -1,0 +1,4 @@
+{
+  "name": "Extruderkalibratie berekenen",
+  "description": "Bereken Marlin E-steps per mm of Klipper rotation_distance uit gemeten filamenttransport. Gebruik twee metingen van een markering of vul de werkelijke lengte direct in."
+}

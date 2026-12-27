@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator for ekstruderkalibrering",
+  "description": "Beregn Marlin E-steps per mm eller Klipper rotation_distance fra målt filamentmating. Bruk to målinger av et merke eller oppgi faktisk lengde direkte."
+}

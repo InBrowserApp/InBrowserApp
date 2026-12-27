@@ -2283,6 +2283,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "extract-pdf-tables",
   },
   {
+    category: "3d-cad",
+    name: "Công cụ hiệu chuẩn bộ đùn",
+    slug: "extruder-calibration-calculator",
+  },
+  {
     category: "text",
     name: "Tạo chữ kiểu",
     slug: "fancy-text-generator",

@@ -1,0 +1,4 @@
+{
+  "name": "Extruder Calibration Calculator",
+  "description": "Calculate Marlin E-steps per mm or Klipper rotation distance from measured filament travel. Use two mark readings or enter the actual length directly."
+}
