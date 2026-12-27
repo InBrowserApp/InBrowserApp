@@ -6,7 +6,7 @@ export async function createNet(sheet: Sheet, title: string) {
   const pdf = await PDFDocument.create()
   pdf.setTitle(title)
   pdf.catalog.getOrCreateViewerPreferences().setPrintScaling(PrintScaling.None)
-  const { width, height, cuts, folds, labels, fontSize, squareY } = sheet
+  const { width, height, cuts, folds, labels, squareY } = sheet
   const page = pdf.addPage([width * pt, height * pt])
   for (const [paths, dashed] of [
     [cuts, false],
@@ -32,15 +32,13 @@ export async function createNet(sheet: Sheet, title: string) {
     borderColor: grayscale(0),
   })
   const font = await pdf.embedFont(StandardFonts.Helvetica)
-  function textAt(text: string, x: number, y: number, size: number) {
+  for (const { text, x, y, size } of labels) {
     page.drawText(text, {
       font,
       size: size * pt,
       x: x * pt - font.widthOfTextAtSize(text, size * pt) / 2,
-      y: (height - y - size * 0.35) * pt,
+      y: (height - y) * pt,
     })
   }
-  textAt("20 mm", 20, squareY + 10, 3.5)
-  for (const { text, x, y } of labels) textAt(text, x, y, fontSize)
   return (await pdf.save()).slice()
 }

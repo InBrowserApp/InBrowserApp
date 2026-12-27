@@ -118,6 +118,12 @@ export function layout({ paper, shape, edge, tabs, letters }: Settings) {
         return x.toFixed(5) + " " + y.toFixed(5)
       })
       .join(" L")
+  const squareY = height - 29
+  const fontSize = Math.min(4, size * 0.115)
+  // SVG and PDF both draw text from its baseline.
+  function label(text: string, { x, y }: Point, size: number) {
+    return { text, x, y: y + size * 0.35, size }
+  }
   return {
     width,
     height,
@@ -126,9 +132,13 @@ export function layout({ paper, shape, edge, tabs, letters }: Settings) {
     vertices: new Set(faces.join("")).size,
     cuts: cuts.map(path),
     folds: folds.map(path),
-    labels: labels.map(({ text, point }) => ({ text, ...position(point) })),
-    fontSize: Math.min(4, size * 0.115),
-    squareY: height - 29,
+    squareY,
+    labels: [
+      label("20 mm", { x: 20, y: squareY + 10 }, 3.5),
+      ...labels.map(({ text, point }) =>
+        label(text, position(point), fontSize)
+      ),
+    ],
   }
 }
 export type Sheet = ReturnType<typeof layout>

@@ -36,8 +36,12 @@ test.each([
           expect(sheet).toMatchObject({ faces, edges, vertices })
           expect(sheet.cuts).toHaveLength(2 * joins)
           expect(sheet.folds).toHaveLength(hinges + (tabs ? joins : 0))
-          expect(sheet.labels.map((l) => l.text).join("")).toBe(
-            "AABBCCDDEEFFGG".slice(0, 2 * joins)
+          const [scale, ...letters] = sheet.labels
+          expect(scale!.text).toBe("20 mm")
+          expect(letters.map((l) => l.text)).toEqual(
+            Array.from({ length: joins }, (_, i) =>
+              String.fromCharCode(65 + i)
+            ).flatMap((letter) => [letter, letter])
           )
           let flaps = 0
           for (const path of [...sheet.cuts, ...sheet.folds]) {

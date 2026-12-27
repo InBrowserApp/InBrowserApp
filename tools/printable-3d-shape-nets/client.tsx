@@ -199,16 +199,8 @@ export default function PrintableShapeNets({
             />
           </g>
           <g fontFamily="Arial, sans-serif" textAnchor="middle" fill="black">
-            <text x={20} y={sheet.squareY + 11.225} fontSize={3.5}>
-              20 mm
-            </text>
-            {sheet.labels.map(({ text, x, y }, i) => (
-              <text
-                key={i}
-                x={x}
-                y={y + sheet.fontSize * 0.35}
-                fontSize={sheet.fontSize}
-              >
+            {sheet.labels.map(({ text, x, y, size }, i) => (
+              <text key={i} x={x} y={y} fontSize={size}>
                 {text}
               </text>
             ))}
