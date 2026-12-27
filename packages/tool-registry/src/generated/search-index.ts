@@ -190266,6 +190266,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "vswr-calculator",
+    category: "science",
+    icon: "radio",
+    tags: [
+      "VSWR calculator",
+      "SWR to return loss",
+      "S11 dB",
+      "reflection coefficient",
+      "mismatch loss",
+      "reflected power",
+      "RF",
+      "antenna matching",
+      "VNA",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة VSWR وفقد الإرجاع",
+        description:
+          "حوّل بين VSWR وفقد الإرجاع وS11 ومعامل الانعكاس والقدرة المنعكسة، واعرض فقد عدم المطابقة لمنفذ تردد لاسلكي.",
+      },
+      de: {
+        name: "VSWR-Rechner",
+        description:
+          "Wandle VSWR, Rückflussdämpfung, S11 in dB, Betrag des Reflexionsfaktors und reflektierte Leistung um. Ermittle die Fehlanpassungsdämpfung einer Antenne oder eines HF-Ports.",
+      },
+      en: {
+        name: "VSWR and Return Loss Calculator",
+        description:
+          "Convert between VSWR, return loss, S11 in dB, reflection coefficient magnitude and reflected power. See the mismatch loss for an antenna or RF port.",
+      },
+      es: {
+        name: "Calculadora de ROE y pérdida de retorno",
+        description:
+          "Convierte entre ROE, pérdida de retorno, S11 en dB, módulo del coeficiente de reflexión y potencia reflejada. Consulta la pérdida por desadaptación de una antena o puerto RF.",
+      },
+      fr: {
+        name: "Calculateur de ROS et de perte de retour",
+        description:
+          "Convertissez ROS, perte de retour, S11 en dB, module du coefficient de réflexion et puissance réfléchie. Consultez la perte de désadaptation d’une antenne ou d’un port RF.",
+      },
+      he: {
+        name: "מחשבון VSWR והפסד החזרה",
+        description:
+          "המירו בין VSWR, הפסד החזרה, S11, גודל מקדם ההחזרה והספק מוחזר ובדקו הפסד אי־התאמה.",
+      },
+      hi: {
+        name: "VSWR और रिटर्न लॉस कैलकुलेटर",
+        description:
+          "VSWR, रिटर्न लॉस, S11, परावर्तन गुणांक और परावर्तित पावर में बदलें तथा RF पोर्ट का मिसमैच लॉस देखें।",
+      },
+      id: {
+        name: "Kalkulator VSWR dan Return Loss",
+        description:
+          "Konversi VSWR, return loss, S11, magnitudo koefisien refleksi dan daya pantul serta lihat mismatch loss port RF.",
+      },
+      it: {
+        name: "Calcolatore ROS e perdita di ritorno",
+        description:
+          "Converti ROS, perdita di ritorno, S11 in dB, modulo del coefficiente di riflessione e potenza riflessa. Visualizza la perdita per disadattamento di un’antenna o porta RF.",
+      },
+      ja: {
+        name: "VSWR・リターンロス計算ツール",
+        description:
+          "VSWR、リターンロス、dB単位のS11、反射係数の大きさ、反射電力を相互に変換します。アンテナやRFポートの不整合損失を確認できます。",
+      },
+      ko: {
+        name: "VSWR 및 반사 손실 계산기",
+        description:
+          "VSWR, 반사 손실, dB 단위 S11, 반사계수 크기와 반사 전력을 서로 변환합니다. 안테나 또는 RF 포트의 부정합 손실을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator VSWR dan Kehilangan Balik",
+        description:
+          "Tukar antara VSWR, kehilangan balik, S11, magnitud pekali pantulan dan kuasa terpantul serta lihat kehilangan ketakpadanan.",
+      },
+      nl: {
+        name: "Calculator voor VSWR en retourverlies",
+        description:
+          "Reken VSWR, retourverlies, S11 in dB, grootte van de reflectiecoëfficiënt en gereflecteerd vermogen om. Bekijk het mismatchverlies van een antenne of RF-poort.",
+      },
+      no: {
+        name: "Kalkulator for VSWR og returtap",
+        description:
+          "Konverter VSWR, returtap, S11 i dB, refleksjonskoeffisientens størrelse og reflektert effekt. Se mistilpasningstapet for en antenne eller RF-port.",
+      },
+      pl: {
+        name: "Kalkulator VSWR i tłumienia odbiciowego",
+        description:
+          "Przeliczaj VSWR, tłumienie odbiciowe, S11 w dB, moduł współczynnika odbicia i moc odbitą. Sprawdź stratę niedopasowania anteny lub portu RF.",
+      },
+      pt: {
+        name: "Calculadora de ROE e perda de retorno",
+        description:
+          "Converta ROE, perda de retorno, S11 em dB, módulo do coeficiente de reflexão e potência refletida. Veja a perda por descasamento de uma antena ou porta RF.",
+      },
+      ru: {
+        name: "Калькулятор КСВН и обратных потерь",
+        description:
+          "Преобразуйте КСВН, обратные потери, S11 в dB, модуль коэффициента отражения и отражённую мощность. Узнайте потери на рассогласование антенны или ВЧ-порта.",
+      },
+      sv: {
+        name: "Kalkylator för VSWR och returförlust",
+        description:
+          "Omvandla VSWR, returförlust, S11 i dB, reflektionskoefficientens belopp och reflekterad effekt. Se missanpassningsförlust för en antenn eller RF-port.",
+      },
+      th: {
+        name: "เครื่องคำนวณ VSWR และการสูญเสียย้อนกลับ",
+        description:
+          "แปลงระหว่าง VSWR การสูญเสียย้อนกลับ S11 ขนาดสัมประสิทธิ์การสะท้อน และกำลังสะท้อน พร้อมดูการสูญเสียจากการไม่แมตช์",
+      },
+      tr: {
+        name: "VSWR ve Geri Dönüş Kaybı Hesaplayıcı",
+        description:
+          "VSWR, geri dönüş kaybı, dB cinsinden S11, yansıma katsayısı büyüklüğü ve yansıyan güç arasında dönüşüm yapın. Anten veya RF portunun uyumsuzluk kaybını görün.",
+      },
+      vi: {
+        name: "Công cụ tính VSWR và suy hao phản xạ",
+        description:
+          "Chuyển đổi VSWR, suy hao phản xạ, S11, độ lớn hệ số phản xạ và công suất phản xạ để xem suy hao không phối hợp tại cổng RF.",
+      },
+      "zh-CN": {
+        name: "驻波比与回波损耗计算器",
+        description:
+          "在电压驻波比、回波损耗、以 dB 表示的 S11、反射系数幅值和反射功率之间转换。查看天线或射频端口的失配损耗。",
+      },
+      "zh-TW": {
+        name: "駐波比與回波損耗計算機",
+        description:
+          "在電壓駐波比、回波損耗、以 dB 表示的 S11、反射係數幅值和反射功率之間轉換。查看天線或射頻埠的失配損耗。",
+      },
+    },
+  },
+  {
     slug: "wacc-calculator",
     category: "finance",
     icon: "chart-pie",

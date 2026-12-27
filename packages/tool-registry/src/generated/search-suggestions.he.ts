@@ -7298,6 +7298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vpd-calculator",
   },
   {
+    category: "science",
+    name: "מחשבון VSWR והפסד החזרה",
+    slug: "vswr-calculator",
+  },
+  {
     category: "finance",
     name: "מחשבון עלות הון ממוצעת משוקללת WACC",
     slug: "wacc-calculator",

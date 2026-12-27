@@ -1,0 +1,4 @@
+{
+  "name": "VSWR and Return Loss Calculator",
+  "description": "Convert between VSWR, return loss, S11 in dB, reflection coefficient magnitude and reflected power. See the mismatch loss for an antenna or RF port."
+}

@@ -1466,6 +1466,7 @@
     "@tool/voltage-divider-calculator": "workspace:*",
     "@tool/volume-calculator": "workspace:*",
     "@tool/vpd-calculator": "workspace:*",
+    "@tool/vswr-calculator": "workspace:*",
     "@tool/wacc-calculator": "workspace:*",
     "@tool/waist-to-height-ratio-calculator": "workspace:*",
     "@tool/wall-stud-calculator": "workspace:*",

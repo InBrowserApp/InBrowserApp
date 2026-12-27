@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator for VSWR og returtap",
+  "description": "Konverter VSWR, returtap, S11 i dB, refleksjonskoeffisientens størrelse og reflektert effekt. Se mistilpasningstapet for en antenne eller RF-port."
+}

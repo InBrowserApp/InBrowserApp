@@ -7298,6 +7298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vpd-calculator",
   },
   {
+    category: "science",
+    name: "Kalkulator VSWR i tłumienia odbiciowego",
+    slug: "vswr-calculator",
+  },
+  {
     category: "finance",
     name: "Kalkulator WACC",
     slug: "wacc-calculator",

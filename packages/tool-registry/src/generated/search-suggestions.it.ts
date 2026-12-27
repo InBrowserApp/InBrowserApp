@@ -7298,6 +7298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vpd-calculator",
   },
   {
+    category: "science",
+    name: "Calcolatore ROS e perdita di ritorno",
+    slug: "vswr-calculator",
+  },
+  {
     category: "finance",
     name: "Calcolatore del WACC",
     slug: "wacc-calculator",
