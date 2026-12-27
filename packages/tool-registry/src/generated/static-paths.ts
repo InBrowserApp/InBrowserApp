@@ -92370,6 +92370,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "power-bank-calculator",
+    language: "ar",
+  },
+  {
+    slug: "power-bank-calculator",
+    language: "de",
+  },
+  {
+    slug: "power-bank-calculator",
+    language: "en",
+  },
+  {
+    slug: "power-bank-calculator",
+    language: "es",
+  },
+  {
+    slug: "power-bank-calculator",
+    language: "fr",
+  },
+  {
+    slug: "power-bank-calculator",
+    language: "he",
+  },
+  {
+    slug: "power-bank-calculator",
+    language: "hi",
+  },
+  {
+    slug: "power-bank-calculator",
+    language: "id",
+  },
+  {
+    slug: "power-bank-calculator",
+    language: "it",
+  },
+  {
+    slug: "power-bank-calculator",
+    language: "ja",
+  },
+  {
+    slug: "power-bank-calculator",
+    language: "ko",
+  },
+  {
+    slug: "power-bank-calculator",
+    language: "ms",
+  },
+  {
+    slug: "power-bank-calculator",
+    language: "nl",
+  },
+  {
+    slug: "power-bank-calculator",
+    language: "no",
+  },
+  {
+    slug: "power-bank-calculator",
+    language: "pl",
+  },
+  {
+    slug: "power-bank-calculator",
+    language: "pt",
+  },
+  {
+    slug: "power-bank-calculator",
+    language: "ru",
+  },
+  {
+    slug: "power-bank-calculator",
+    language: "sv",
+  },
+  {
+    slug: "power-bank-calculator",
+    language: "th",
+  },
+  {
+    slug: "power-bank-calculator",
+    language: "tr",
+  },
+  {
+    slug: "power-bank-calculator",
+    language: "vi",
+  },
+  {
+    slug: "power-bank-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "power-bank-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "power-factor-calculator",
     language: "ar",
   },

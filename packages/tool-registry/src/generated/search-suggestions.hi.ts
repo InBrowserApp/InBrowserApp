@@ -5024,6 +5024,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "पावर बैंक कैलकुलेटर",
+    slug: "power-bank-calculator",
+  },
+  {
+    category: "science",
     name: "शक्ति गुणांक कैलकुलेटर",
     slug: "power-factor-calculator",
   },

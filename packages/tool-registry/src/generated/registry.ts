@@ -134773,6 +134773,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "power-bank-calculator",
+    category: "science",
+    icon: "battery-charging",
+    tags: [
+      "power bank calculator",
+      "phone charges",
+      "portable charger",
+      "mAh to Wh",
+      "charging efficiency",
+      "power bank capacity",
+      "battery energy",
+      "travel charger",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة سعة الباور بانك",
+        description:
+          "قدّر عدد المرات التي يمكن فيها للباور بانك شحن هاتفك أو جهازك اللوحي. قارن بين mAh وWh واحتسب فاقد الطاقة لاختيار السعة المناسبة للسفر.",
+      },
+      de: {
+        name: "Powerbank-Rechner",
+        description:
+          "Wie oft lädt deine Powerbank dein Handy oder Tablet? Vergleiche mAh und Wh, berücksichtige Ladeverluste und berechne die nötige Kapazität für deine Reise.",
+      },
+      en: {
+        name: "Power Bank Calculator",
+        description:
+          "Estimate how many times a power bank can charge your phone or tablet. Compare mAh and Wh, account for energy losses and size a power bank for a trip.",
+      },
+      es: {
+        name: "Calculadora de batería externa",
+        description:
+          "Calcula cuántas veces puedes cargar el móvil o la tableta con una batería externa. Compara mAh y Wh y ten en cuenta las pérdidas al elegir la capacidad.",
+      },
+      fr: {
+        name: "Calculateur de batterie externe",
+        description:
+          "Combien de fois votre batterie externe peut-elle recharger votre téléphone ou tablette ? Comparez mAh et Wh et prévoyez les pertes pour choisir la bonne capacité.",
+      },
+      he: {
+        name: "מחשבון קיבולת סוללת גיבוי",
+        description:
+          "בדקו כמה פעמים סוללת גיבוי תוכל לטעון את הטלפון או הטאבלט. השוו בין mAh ל־Wh, הביאו בחשבון אובדן אנרגיה ובחרו קיבולת מתאימה לנסיעה.",
+      },
+      hi: {
+        name: "पावर बैंक कैलकुलेटर",
+        description:
+          "जानें कि पावर बैंक से फ़ोन या टैबलेट कितनी बार पूरा चार्ज होगा। mAh और Wh की तुलना करें और ऊर्जा के नुकसान को ध्यान में रखकर सफ़र के लिए ज़रूरी क्षमता निकालें।",
+      },
+      id: {
+        name: "Kalkulator Power Bank",
+        description:
+          "Perkirakan berapa kali power bank bisa mengisi penuh ponsel atau tablet. Bandingkan mAh dan Wh, perhitungkan energi yang hilang, dan cari kapasitas untuk perjalanan.",
+      },
+      it: {
+        name: "Calcolatore per power bank",
+        description:
+          "Scopri quante ricariche del telefono o del tablet puoi fare con un power bank. Confronta mAh e Wh e considera le perdite per scegliere la capacità per un viaggio.",
+      },
+      ja: {
+        name: "モバイルバッテリー充電回数計算機",
+        description:
+          "モバイルバッテリーでスマホやタブレットを何回充電できるか試算。mAhとWhに対応し、充電ロスを考慮して旅行に必要な容量も計算できます。",
+      },
+      ko: {
+        name: "보조배터리 충전 횟수 계산기",
+        description:
+          "보조배터리로 휴대폰이나 태블릿을 몇 번 완충할 수 있는지 계산하세요. mAh와 Wh를 비교하고 충전 손실을 반영해 여행에 필요한 용량도 구할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Power Bank",
+        description:
+          "Anggarkan berapa kali power bank boleh mengecas penuh telefon atau tablet. Bandingkan mAh dan Wh, ambil kira kehilangan tenaga dan tentukan kapasiti untuk perjalanan.",
+      },
+      nl: {
+        name: "Powerbankcalculator",
+        description:
+          "Hoe vaak kun je je telefoon of tablet opladen met een powerbank? Vergelijk mAh en Wh en houd rekening met energieverlies bij het kiezen van de capaciteit.",
+      },
+      no: {
+        name: "Powerbank-kalkulator",
+        description:
+          "Se hvor mange ganger du kan lade mobilen eller nettbrettet med en powerbank. Sammenlign mAh og Wh og ta høyde for energitap når du velger kapasitet til reisen.",
+      },
+      pl: {
+        name: "Kalkulator pojemności powerbanku",
+        description:
+          "Sprawdź, ile razy powerbank naładuje telefon lub tablet. Porównaj mAh i Wh, uwzględnij straty energii i dobierz pojemność powerbanku na wyjazd.",
+      },
+      pt: {
+        name: "Calculadora de power bank",
+        description:
+          "Veja quantas vezes um carregador portátil pode carregar seu celular ou tablet. Compare mAh e Wh e considere as perdas ao escolher um power bank para viajar.",
+      },
+      ru: {
+        name: "Калькулятор ёмкости пауэрбанка",
+        description:
+          "Узнайте, сколько раз пауэрбанк зарядит телефон или планшет. Сравните ёмкость в mAh и энергию в Wh, учтите потери и подберите пауэрбанк для поездки.",
+      },
+      sv: {
+        name: "Powerbank-kalkylator",
+        description:
+          "Se hur många gånger du kan ladda mobilen eller surfplattan med en powerbank. Jämför mAh och Wh och räkna med energiförluster när du väljer kapacitet för resan.",
+      },
+      th: {
+        name: "คำนวณจำนวนครั้งที่พาวเวอร์แบงก์ชาร์จได้",
+        description:
+          "ประมาณว่าพาวเวอร์แบงก์ชาร์จโทรศัพท์หรือแท็บเล็ตได้เต็มกี่ครั้ง เปรียบเทียบ mAh กับ Wh คิดการสูญเสียพลังงาน และหาความจุที่ต้องใช้เมื่อเดินทาง",
+      },
+      tr: {
+        name: "Powerbank Kapasite Hesaplama",
+        description:
+          "Powerbank ile telefonunuzu veya tabletinizi kaç kez şarj edebileceğinizi hesaplayın. mAh ve Wh değerlerini karşılaştırın, kayıpları hesaba katıp seyahat için kapasite seçin.",
+      },
+      vi: {
+        name: "Pin dự phòng sạc được mấy lần?",
+        description:
+          "Ước tính pin dự phòng sạc đầy điện thoại hoặc máy tính bảng được bao nhiêu lần. So sánh mAh và Wh, tính hao hụt năng lượng và chọn dung lượng cho chuyến đi.",
+      },
+      "zh-CN": {
+        name: "充电宝充电次数计算器",
+        description:
+          "估算充电宝能给手机或平板充满几次。支持 mAh 和 Wh 两种单位，计入充电损耗，还能反推旅行需要多大容量的移动电源。",
+      },
+      "zh-TW": {
+        name: "行動電源充電次數計算機",
+        description:
+          "估算行動電源能幫手機或平板充飽幾次。支援 mAh 和 Wh 兩種單位，計入充電損耗，還能回推旅行需要多大容量的行動電源。",
+      },
+    },
+    relatedTools: [
+      "battery-runtime-calculator",
+      "battery-pack-calculator",
+      "watts-to-amps-calculator",
+      "electricity-cost-calculator",
+    ],
+  },
+  {
     slug: "power-factor-calculator",
     category: "science",
     icon: "zap",
@@ -326642,6 +326780,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "image-dithering",
       "image-palette-extractor",
       "image-brightness-contrast",
+    ],
+  },
+  "power-bank-calculator": {
+    slug: "power-bank-calculator",
+    category: "science",
+    icon: "battery-charging",
+    tags: [
+      "power bank calculator",
+      "phone charges",
+      "portable charger",
+      "mAh to Wh",
+      "charging efficiency",
+      "power bank capacity",
+      "battery energy",
+      "travel charger",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة سعة الباور بانك",
+        description:
+          "قدّر عدد المرات التي يمكن فيها للباور بانك شحن هاتفك أو جهازك اللوحي. قارن بين mAh وWh واحتسب فاقد الطاقة لاختيار السعة المناسبة للسفر.",
+      },
+      de: {
+        name: "Powerbank-Rechner",
+        description:
+          "Wie oft lädt deine Powerbank dein Handy oder Tablet? Vergleiche mAh und Wh, berücksichtige Ladeverluste und berechne die nötige Kapazität für deine Reise.",
+      },
+      en: {
+        name: "Power Bank Calculator",
+        description:
+          "Estimate how many times a power bank can charge your phone or tablet. Compare mAh and Wh, account for energy losses and size a power bank for a trip.",
+      },
+      es: {
+        name: "Calculadora de batería externa",
+        description:
+          "Calcula cuántas veces puedes cargar el móvil o la tableta con una batería externa. Compara mAh y Wh y ten en cuenta las pérdidas al elegir la capacidad.",
+      },
+      fr: {
+        name: "Calculateur de batterie externe",
+        description:
+          "Combien de fois votre batterie externe peut-elle recharger votre téléphone ou tablette ? Comparez mAh et Wh et prévoyez les pertes pour choisir la bonne capacité.",
+      },
+      he: {
+        name: "מחשבון קיבולת סוללת גיבוי",
+        description:
+          "בדקו כמה פעמים סוללת גיבוי תוכל לטעון את הטלפון או הטאבלט. השוו בין mAh ל־Wh, הביאו בחשבון אובדן אנרגיה ובחרו קיבולת מתאימה לנסיעה.",
+      },
+      hi: {
+        name: "पावर बैंक कैलकुलेटर",
+        description:
+          "जानें कि पावर बैंक से फ़ोन या टैबलेट कितनी बार पूरा चार्ज होगा। mAh और Wh की तुलना करें और ऊर्जा के नुकसान को ध्यान में रखकर सफ़र के लिए ज़रूरी क्षमता निकालें।",
+      },
+      id: {
+        name: "Kalkulator Power Bank",
+        description:
+          "Perkirakan berapa kali power bank bisa mengisi penuh ponsel atau tablet. Bandingkan mAh dan Wh, perhitungkan energi yang hilang, dan cari kapasitas untuk perjalanan.",
+      },
+      it: {
+        name: "Calcolatore per power bank",
+        description:
+          "Scopri quante ricariche del telefono o del tablet puoi fare con un power bank. Confronta mAh e Wh e considera le perdite per scegliere la capacità per un viaggio.",
+      },
+      ja: {
+        name: "モバイルバッテリー充電回数計算機",
+        description:
+          "モバイルバッテリーでスマホやタブレットを何回充電できるか試算。mAhとWhに対応し、充電ロスを考慮して旅行に必要な容量も計算できます。",
+      },
+      ko: {
+        name: "보조배터리 충전 횟수 계산기",
+        description:
+          "보조배터리로 휴대폰이나 태블릿을 몇 번 완충할 수 있는지 계산하세요. mAh와 Wh를 비교하고 충전 손실을 반영해 여행에 필요한 용량도 구할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Power Bank",
+        description:
+          "Anggarkan berapa kali power bank boleh mengecas penuh telefon atau tablet. Bandingkan mAh dan Wh, ambil kira kehilangan tenaga dan tentukan kapasiti untuk perjalanan.",
+      },
+      nl: {
+        name: "Powerbankcalculator",
+        description:
+          "Hoe vaak kun je je telefoon of tablet opladen met een powerbank? Vergelijk mAh en Wh en houd rekening met energieverlies bij het kiezen van de capaciteit.",
+      },
+      no: {
+        name: "Powerbank-kalkulator",
+        description:
+          "Se hvor mange ganger du kan lade mobilen eller nettbrettet med en powerbank. Sammenlign mAh og Wh og ta høyde for energitap når du velger kapasitet til reisen.",
+      },
+      pl: {
+        name: "Kalkulator pojemności powerbanku",
+        description:
+          "Sprawdź, ile razy powerbank naładuje telefon lub tablet. Porównaj mAh i Wh, uwzględnij straty energii i dobierz pojemność powerbanku na wyjazd.",
+      },
+      pt: {
+        name: "Calculadora de power bank",
+        description:
+          "Veja quantas vezes um carregador portátil pode carregar seu celular ou tablet. Compare mAh e Wh e considere as perdas ao escolher um power bank para viajar.",
+      },
+      ru: {
+        name: "Калькулятор ёмкости пауэрбанка",
+        description:
+          "Узнайте, сколько раз пауэрбанк зарядит телефон или планшет. Сравните ёмкость в mAh и энергию в Wh, учтите потери и подберите пауэрбанк для поездки.",
+      },
+      sv: {
+        name: "Powerbank-kalkylator",
+        description:
+          "Se hur många gånger du kan ladda mobilen eller surfplattan med en powerbank. Jämför mAh och Wh och räkna med energiförluster när du väljer kapacitet för resan.",
+      },
+      th: {
+        name: "คำนวณจำนวนครั้งที่พาวเวอร์แบงก์ชาร์จได้",
+        description:
+          "ประมาณว่าพาวเวอร์แบงก์ชาร์จโทรศัพท์หรือแท็บเล็ตได้เต็มกี่ครั้ง เปรียบเทียบ mAh กับ Wh คิดการสูญเสียพลังงาน และหาความจุที่ต้องใช้เมื่อเดินทาง",
+      },
+      tr: {
+        name: "Powerbank Kapasite Hesaplama",
+        description:
+          "Powerbank ile telefonunuzu veya tabletinizi kaç kez şarj edebileceğinizi hesaplayın. mAh ve Wh değerlerini karşılaştırın, kayıpları hesaba katıp seyahat için kapasite seçin.",
+      },
+      vi: {
+        name: "Pin dự phòng sạc được mấy lần?",
+        description:
+          "Ước tính pin dự phòng sạc đầy điện thoại hoặc máy tính bảng được bao nhiêu lần. So sánh mAh và Wh, tính hao hụt năng lượng và chọn dung lượng cho chuyến đi.",
+      },
+      "zh-CN": {
+        name: "充电宝充电次数计算器",
+        description:
+          "估算充电宝能给手机或平板充满几次。支持 mAh 和 Wh 两种单位，计入充电损耗，还能反推旅行需要多大容量的移动电源。",
+      },
+      "zh-TW": {
+        name: "行動電源充電次數計算機",
+        description:
+          "估算行動電源能幫手機或平板充飽幾次。支援 mAh 和 Wh 兩種單位，計入充電損耗，還能回推旅行需要多大容量的行動電源。",
+      },
+    },
+    relatedTools: [
+      "battery-runtime-calculator",
+      "battery-pack-calculator",
+      "watts-to-amps-calculator",
+      "electricity-cost-calculator",
     ],
   },
   "power-factor-calculator": {

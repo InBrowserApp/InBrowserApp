@@ -5024,6 +5024,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "보조배터리 충전 횟수 계산기",
+    slug: "power-bank-calculator",
+  },
+  {
+    category: "science",
     name: "역률 계산기",
     slug: "power-factor-calculator",
   },

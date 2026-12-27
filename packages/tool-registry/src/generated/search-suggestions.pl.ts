@@ -5024,6 +5024,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Kalkulator pojemności powerbanku",
+    slug: "power-bank-calculator",
+  },
+  {
+    category: "science",
     name: "Kalkulator współczynnika mocy",
     slug: "power-factor-calculator",
   },

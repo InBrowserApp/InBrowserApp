@@ -5024,6 +5024,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Calculadora de batería externa",
+    slug: "power-bank-calculator",
+  },
+  {
+    category: "science",
     name: "Calculadora de factor de potencia",
     slug: "power-factor-calculator",
   },
