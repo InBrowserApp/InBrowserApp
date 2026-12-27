@@ -83,8 +83,9 @@ const sample = {
 export function convert(input: Inputs, from: Unit, to: Unit, lang: string) {
   const next = { ...input }
   for (const key of Object.keys(input) as Field[]) {
-    const value = read(input[key], lang) * (millimeters[from] / millimeters[to])
-    if (Number.isFinite(value)) next[key] = format(value, lang, 13)
+    const value = (read(input[key], lang) * millimeters[from]) / millimeters[to]
+    // Keep full precision so a wall exactly half the width stays invalid.
+    if (Number.isFinite(value)) next[key] = format(value, lang, 17)
   }
   return next
 }

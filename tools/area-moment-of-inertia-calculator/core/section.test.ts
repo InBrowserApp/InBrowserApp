@@ -60,3 +60,16 @@ it("normalizes full-width input and rejects overflow in fourth powers", () => {
     error: "range",
   })
 })
+
+it("keeps exact contact invalid when converting to inches", () => {
+  const input = {
+    ...example("mm", "de"),
+    wall: "25",
+    diameter: "50",
+    flange: "50",
+  }
+  const inches = convert(input, "mm", "in", "de")
+  expect(calculate("box", inches, "de").error).toBe("thin")
+  expect(calculate("pipe", inches, "de").error).toBe("thin")
+  expect(calculate("beam", inches, "de").error).toBe("flangeError")
+})

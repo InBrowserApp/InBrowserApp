@@ -48,11 +48,21 @@ export default function AreaMomentOfInertiaCalculator({
   const output =
     "d" in result &&
     ([
-      ["Ix", format(result.ix, lang) + " " + unit + "⁴"],
-      ["Iy", format(result.iy, lang) + " " + unit + "⁴"],
-      ["Sx", format(result.sx, lang) + " " + unit + "³"],
-      ["Sy", format(result.sy, lang) + " " + unit + "³"],
-      [m.area, format(result.area, lang) + " " + unit + "²"],
+      [
+        m.inertia,
+        [
+          ["Ix", format(result.ix, lang) + " " + unit + "⁴"],
+          ["Iy", format(result.iy, lang) + " " + unit + "⁴"],
+        ],
+      ],
+      [
+        m.modulus,
+        [
+          ["Sx", format(result.sx, lang) + " " + unit + "³"],
+          ["Sy", format(result.sy, lang) + " " + unit + "³"],
+        ],
+      ],
+      [m.area, [[m.area, format(result.area, lang) + " " + unit + "²"]]],
     ] as const)
   const line = (label: string, value: string) =>
     label + " · \u2066" + value + "\u2069"
@@ -61,11 +71,13 @@ export default function AreaMomentOfInertiaCalculator({
     [
       m[shape],
       ...visible.map((k) => line(m[k], input[k].trim() + " " + unit)),
-      ...output.map(([label, value]) => line(label, value)),
+      ...output.flatMap(([, rows]) =>
+        rows.map(([label, value]) => line(label, value))
+      ),
     ].join("\n")
 
   function field(key: Field) {
-    const bad = result.field && result.field === key
+    const bad = result.field === key
     return (
       <div key={key} className="grid min-w-0 content-start gap-1.5">
         <Label htmlFor={id + key} className="block leading-snug">
@@ -186,16 +198,16 @@ export default function AreaMomentOfInertiaCalculator({
           {output && "d" in result ? (
             <>
               <Diagram shape={shape} d={result.d} b={result.b} h={result.h} />
-              {[m.inertia, m.modulus, m.area].map((title, i) => (
+              {output.map(([title, rows]) => (
                 <div key={title} className="grid gap-1 border-t pt-2">
                   <h3 className="text-sm text-muted-foreground">{title}</h3>
-                  {output.slice(i * 2, i * 2 + 2).map(([key, value]) => (
+                  {rows.map(([key, value]) => (
                     <div
                       dir="ltr"
                       key={key}
                       className="flex flex-wrap justify-between gap-x-3 font-medium tabular-nums"
                     >
-                      {i !== 2 && <span>{key}</span>}
+                      {key !== title && <span>{key}</span>}
                       <span>{value}</span>
                     </div>
                   ))}
