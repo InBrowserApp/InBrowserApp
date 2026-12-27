@@ -955,6 +955,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "magnet-link-viewer": () => import("@tool/magnet-link-viewer/page"),
   "mailing-label-printer": () => import("@tool/mailing-label-printer/page"),
   "mailto-link-generator": () => import("@tool/mailto-link-generator/page"),
+  "mann-whitney-u-test-calculator": () =>
+    import("@tool/mann-whitney-u-test-calculator/page"),
   "markdown-html-to-epub-converter": () =>
     import("@tool/markdown-html-to-epub-converter/page"),
   "markdown-local-link-checker": () =>

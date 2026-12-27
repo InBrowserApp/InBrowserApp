@@ -1,0 +1,4 @@
+{
+  "name": "Máy tính kiểm định Mann–Whitney U",
+  "description": "Nhập hai mẫu độc lập để tính Mann–Whitney U, giá trị p một phía và hai phía, cùng hệ số tương quan nhị phân theo hạng. Hỗ trợ hạng bằng nhau và kiểm định hoán vị chính xác."
+}

@@ -1,0 +1,23 @@
+{
+  "groups": "Independent samples",
+  "a": "Group A",
+  "b": "Group B",
+  "clear": "Clear both",
+  "example": "Load example",
+  "hint": "Separate values with spaces, line breaks or semicolons. Omit thousands separators.",
+  "invalid": "Check the number at position {n}.",
+  "size": "Enter 2 to 5,000 values per group.",
+  "empty": "Enter both samples to compare their ranks.",
+  "equal": "All values are equal. There is no variation to compare.",
+  "p": "Two-sided p-value",
+  "greater": "One-sided p (A > B)",
+  "less": "One-sided p (A < B)",
+  "effect": "Rank-biserial correlation",
+  "counts": "Sample sizes (A / B)",
+  "exact": "Exact permutation test",
+  "approx": "Normal approximation with tie and continuity corrections",
+  "caution": "With a small group or many ties, the approximation may be unreliable.",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

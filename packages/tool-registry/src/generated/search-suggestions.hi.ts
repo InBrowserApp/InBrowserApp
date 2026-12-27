@@ -3748,6 +3748,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mailto-link-generator",
   },
   {
+    category: "math",
+    name: "मान–व्हिटनी U परीक्षण कैलकुलेटर",
+    slug: "mann-whitney-u-test-calculator",
+  },
+  {
     category: "ebook",
     name: "Markdown और HTML से EPUB कन्वर्टर",
     slug: "markdown-html-to-epub-converter",

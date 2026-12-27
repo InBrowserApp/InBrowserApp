@@ -1,0 +1,23 @@
+{
+  "groups": "Uavhengige utvalg",
+  "a": "Gruppe A",
+  "b": "Gruppe B",
+  "clear": "Tøm begge",
+  "example": "Last inn eksempel",
+  "hint": "Skill verdier med mellomrom, linjeskift eller semikolon. Ikke bruk tusenskilletegn.",
+  "invalid": "Kontroller tallet på plass {n}.",
+  "size": "Skriv inn 2 til 5 000 verdier per gruppe.",
+  "empty": "Skriv inn begge utvalgene for å sammenligne rangene.",
+  "equal": "Alle verdiene er like. Det er ingen variasjon å sammenligne.",
+  "p": "Tosidig p-verdi",
+  "greater": "Ensidig p-verdi (A > B)",
+  "less": "Ensidig p-verdi (A < B)",
+  "effect": "Rangbiserial korrelasjon",
+  "counts": "Utvalgsstørrelser (A / B)",
+  "exact": "Eksakt permutasjonstest",
+  "approx": "Normaltilnærming med korreksjon for like verdier og kontinuitet",
+  "caution": "Med en liten gruppe eller mange like verdier kan tilnærmingen være upålitelig.",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

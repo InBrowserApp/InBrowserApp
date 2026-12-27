@@ -1,0 +1,23 @@
+{
+  "groups": "Bağımsız örneklemler",
+  "a": "Grup A",
+  "b": "Grup B",
+  "clear": "İkisini de temizle",
+  "example": "Örneği yükle",
+  "hint": "Değerleri boşluk, satır sonu veya noktalı virgülle ayırın. Binlik ayırıcı kullanmayın.",
+  "invalid": "{n}. konumdaki sayıyı kontrol edin.",
+  "size": "Her gruba 2 ila 5.000 değer girin.",
+  "empty": "Sıraları karşılaştırmak için iki örneklemi de girin.",
+  "equal": "Tüm değerler eşit. Karşılaştırılacak değişim yok.",
+  "p": "Çift yönlü p değeri",
+  "greater": "Tek yönlü p (A > B)",
+  "less": "Tek yönlü p (A < B)",
+  "effect": "Sıra çift serili korelasyon",
+  "counts": "Örneklem büyüklükleri (A / B)",
+  "exact": "Kesin permütasyon testi",
+  "approx": "Eşitlik ve süreklilik düzeltmeli normal yaklaşım",
+  "caution": "Bir grup küçükse veya çok sayıda eşit değer varsa yaklaşım güvenilir olmayabilir.",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

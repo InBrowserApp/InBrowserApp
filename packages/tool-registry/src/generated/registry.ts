@@ -100419,6 +100419,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "mann-whitney-u-test-calculator",
+    category: "math",
+    icon: "chart-bar",
+    tags: [
+      "Mann-Whitney U test",
+      "Wilcoxon rank-sum test",
+      "independent samples",
+      "nonparametric test",
+      "p-value",
+      "rank-biserial correlation",
+      "statistics",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة اختبار مان–ويتني U",
+        description:
+          "ألصق عينتين مستقلتين لحساب U لمان–ويتني وقيم p أحادية وثنائية الطرف والارتباط الرتبي الثنائي. تدعم القيم المتعادلة واختبارات التبديل الدقيقة.",
+      },
+      de: {
+        name: "Mann–Whitney-U-Test Rechner",
+        description:
+          "Zwei unabhängige Stichproben einfügen und Mann–Whitney-U, ein- und zweiseitige p-Werte sowie die rangbiseriale Korrelation berechnen. Berücksichtigt Bindungen und exakte Permutationstests.",
+      },
+      en: {
+        name: "Mann–Whitney U Test Calculator",
+        description:
+          "Paste two independent samples to calculate Mann–Whitney U, one- and two-sided p-values and rank-biserial correlation. Handles ties and exact permutation tests.",
+      },
+      es: {
+        name: "Calculadora de la prueba U de Mann–Whitney",
+        description:
+          "Pega dos muestras independientes para calcular U de Mann–Whitney, valores p unilaterales y bilateral y correlación biserial de rangos. Admite empates y pruebas exactas de permutación.",
+      },
+      fr: {
+        name: "Calculateur du test U de Mann–Whitney",
+        description:
+          "Collez deux échantillons indépendants pour calculer U de Mann–Whitney, les valeurs p unilatérales et bilatérale et la corrélation bisérielle de rang. Prend en charge les ex æquo et les tests de permutation exacts.",
+      },
+      he: {
+        name: "מחשבון מבחן מאן–ויטני U",
+        description:
+          "הדביקו שני מדגמים בלתי תלויים לחישוב U של מאן–ויטני, ערכי p חד־צדדיים ודו־צדדיים ומתאם דו־סדרתי של דירוגים. תומך בקשרים ובמבחני תמורות מדויקים.",
+      },
+      hi: {
+        name: "मान–व्हिटनी U परीक्षण कैलकुलेटर",
+        description:
+          "मान–व्हिटनी U, एक और दो तरफ़ा p-मूल्य तथा रैंक-बाइसीरियल सहसंबंध निकालने के लिए दो स्वतंत्र नमूने पेस्ट करें। समान मानों और सटीक क्रमचय परीक्षणों का समर्थन करता है।",
+      },
+      id: {
+        name: "Kalkulator Uji Mann–Whitney U",
+        description:
+          "Masukkan dua sampel independen untuk menghitung Mann–Whitney U, nilai p satu dan dua sisi, serta korelasi biserial peringkat. Mendukung nilai sama dan uji permutasi eksak.",
+      },
+      it: {
+        name: "Calcolatore del test U di Mann–Whitney",
+        description:
+          "Incolla due campioni indipendenti per calcolare U di Mann–Whitney, valori p a una e due code e correlazione rango-biseriale. Gestisce i valori a pari merito e i test di permutazione esatti.",
+      },
+      ja: {
+        name: "マン・ホイットニーのU検定計算機",
+        description:
+          "2つの独立した標本を入力して、マン・ホイットニーのU値、片側・両側p値、順位双系列相関を計算します。同順位と正確な置換検定に対応します。",
+      },
+      ko: {
+        name: "Mann–Whitney U 검정 계산기",
+        description:
+          "독립 표본 두 개를 입력하여 Mann–Whitney U, 단측 및 양측 p값과 순위 이분상관계수를 계산합니다. 동점과 정확한 순열 검정을 지원합니다.",
+      },
+      ms: {
+        name: "Kalkulator Ujian Mann–Whitney U",
+        description:
+          "Masukkan dua sampel bebas untuk mengira Mann–Whitney U, nilai p satu dan dua hala serta korelasi bisiri pangkat. Menyokong nilai sama dan ujian permutasi tepat.",
+      },
+      nl: {
+        name: "Mann–Whitney-U-toets calculator",
+        description:
+          "Plak twee onafhankelijke steekproeven om Mann–Whitney-U, een- en tweezijdige p-waarden en rang-biseriële correlatie te berekenen. Ondersteunt gelijke waarden en exacte permutatietoetsen.",
+      },
+      no: {
+        name: "Kalkulator for Mann–Whitneys U-test",
+        description:
+          "Lim inn to uavhengige utvalg for å beregne Mann–Whitneys U, ensidige og tosidige p-verdier og rangbiserial korrelasjon. Håndterer like verdier og eksakte permutasjonstester.",
+      },
+      pl: {
+        name: "Kalkulator testu U Manna–Whitneya",
+        description:
+          "Wklej dwie niezależne próby, aby obliczyć U Manna–Whitneya, jedno- i dwustronne wartości p oraz korelację rangowo-dwuseryjną. Uwzględnia rangi wiązane i dokładne testy permutacyjne.",
+      },
+      pt: {
+        name: "Calculadora do teste U de Mann–Whitney",
+        description:
+          "Cole duas amostras independentes para calcular U de Mann–Whitney, valores p unilaterais e bilateral e correlação bisserial de postos. Suporta empates e testes exatos de permutação.",
+      },
+      ru: {
+        name: "Калькулятор U-критерия Манна–Уитни",
+        description:
+          "Вставьте две независимые выборки, чтобы вычислить U Манна–Уитни, одно- и двусторонние p-значения и ранговую бисериальную корреляцию. Учитываются совпадения и точные перестановочные тесты.",
+      },
+      sv: {
+        name: "Kalkylator för Mann–Whitneys U-test",
+        description:
+          "Klistra in två oberoende stickprov för att beräkna Mann–Whitneys U, ensidiga och tvåsidiga p-värden samt rangbiserial korrelation. Hanterar lika värden och exakta permutationstest.",
+      },
+      th: {
+        name: "เครื่องคำนวณการทดสอบ Mann–Whitney U",
+        description:
+          "ป้อนตัวอย่างอิสระสองกลุ่มเพื่อคำนวณ Mann–Whitney U ค่า p แบบทางเดียวและสองทาง และสหสัมพันธ์อันดับแบบสองกลุ่ม รองรับค่าเสมอและการทดสอบการเรียงสับเปลี่ยนแบบแม่นตรง",
+      },
+      tr: {
+        name: "Mann–Whitney U Testi Hesaplayıcı",
+        description:
+          "Mann–Whitney U, tek ve çift yönlü p değerleri ile sıra çift serili korelasyonu hesaplamak için iki bağımsız örneklem yapıştırın. Eşit değerleri ve kesin permütasyon testlerini destekler.",
+      },
+      vi: {
+        name: "Máy tính kiểm định Mann–Whitney U",
+        description:
+          "Nhập hai mẫu độc lập để tính Mann–Whitney U, giá trị p một phía và hai phía, cùng hệ số tương quan nhị phân theo hạng. Hỗ trợ hạng bằng nhau và kiểm định hoán vị chính xác.",
+      },
+      "zh-CN": {
+        name: "Mann–Whitney U 检验计算器",
+        description:
+          "输入两组独立样本，计算 Mann–Whitney U、单侧和双侧 p 值及秩双列相关系数。自动处理并列秩，小样本采用精确置换检验。",
+      },
+      "zh-TW": {
+        name: "Mann–Whitney U 檢定計算機",
+        description:
+          "輸入兩組獨立樣本，計算 Mann–Whitney U、單尾與雙尾 p 值及等級雙列相關係數。支援同值與精確置換檢定。",
+      },
+    },
+    relatedGroups: ["data-statistics"],
+    relatedTools: [
+      "two-sample-t-test-calculator",
+      "paired-t-test-calculator",
+      "standard-deviation-percentile-calculator",
+    ],
+  },
+  {
     slug: "markdown-html-to-epub-converter",
     category: "ebook",
     secondaryCategories: ["document"],
@@ -289103,6 +289240,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "email-validator",
       "qr-code-generator",
       "url-component-encoder-decoder",
+    ],
+  },
+  "mann-whitney-u-test-calculator": {
+    slug: "mann-whitney-u-test-calculator",
+    category: "math",
+    icon: "chart-bar",
+    tags: [
+      "Mann-Whitney U test",
+      "Wilcoxon rank-sum test",
+      "independent samples",
+      "nonparametric test",
+      "p-value",
+      "rank-biserial correlation",
+      "statistics",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة اختبار مان–ويتني U",
+        description:
+          "ألصق عينتين مستقلتين لحساب U لمان–ويتني وقيم p أحادية وثنائية الطرف والارتباط الرتبي الثنائي. تدعم القيم المتعادلة واختبارات التبديل الدقيقة.",
+      },
+      de: {
+        name: "Mann–Whitney-U-Test Rechner",
+        description:
+          "Zwei unabhängige Stichproben einfügen und Mann–Whitney-U, ein- und zweiseitige p-Werte sowie die rangbiseriale Korrelation berechnen. Berücksichtigt Bindungen und exakte Permutationstests.",
+      },
+      en: {
+        name: "Mann–Whitney U Test Calculator",
+        description:
+          "Paste two independent samples to calculate Mann–Whitney U, one- and two-sided p-values and rank-biserial correlation. Handles ties and exact permutation tests.",
+      },
+      es: {
+        name: "Calculadora de la prueba U de Mann–Whitney",
+        description:
+          "Pega dos muestras independientes para calcular U de Mann–Whitney, valores p unilaterales y bilateral y correlación biserial de rangos. Admite empates y pruebas exactas de permutación.",
+      },
+      fr: {
+        name: "Calculateur du test U de Mann–Whitney",
+        description:
+          "Collez deux échantillons indépendants pour calculer U de Mann–Whitney, les valeurs p unilatérales et bilatérale et la corrélation bisérielle de rang. Prend en charge les ex æquo et les tests de permutation exacts.",
+      },
+      he: {
+        name: "מחשבון מבחן מאן–ויטני U",
+        description:
+          "הדביקו שני מדגמים בלתי תלויים לחישוב U של מאן–ויטני, ערכי p חד־צדדיים ודו־צדדיים ומתאם דו־סדרתי של דירוגים. תומך בקשרים ובמבחני תמורות מדויקים.",
+      },
+      hi: {
+        name: "मान–व्हिटनी U परीक्षण कैलकुलेटर",
+        description:
+          "मान–व्हिटनी U, एक और दो तरफ़ा p-मूल्य तथा रैंक-बाइसीरियल सहसंबंध निकालने के लिए दो स्वतंत्र नमूने पेस्ट करें। समान मानों और सटीक क्रमचय परीक्षणों का समर्थन करता है।",
+      },
+      id: {
+        name: "Kalkulator Uji Mann–Whitney U",
+        description:
+          "Masukkan dua sampel independen untuk menghitung Mann–Whitney U, nilai p satu dan dua sisi, serta korelasi biserial peringkat. Mendukung nilai sama dan uji permutasi eksak.",
+      },
+      it: {
+        name: "Calcolatore del test U di Mann–Whitney",
+        description:
+          "Incolla due campioni indipendenti per calcolare U di Mann–Whitney, valori p a una e due code e correlazione rango-biseriale. Gestisce i valori a pari merito e i test di permutazione esatti.",
+      },
+      ja: {
+        name: "マン・ホイットニーのU検定計算機",
+        description:
+          "2つの独立した標本を入力して、マン・ホイットニーのU値、片側・両側p値、順位双系列相関を計算します。同順位と正確な置換検定に対応します。",
+      },
+      ko: {
+        name: "Mann–Whitney U 검정 계산기",
+        description:
+          "독립 표본 두 개를 입력하여 Mann–Whitney U, 단측 및 양측 p값과 순위 이분상관계수를 계산합니다. 동점과 정확한 순열 검정을 지원합니다.",
+      },
+      ms: {
+        name: "Kalkulator Ujian Mann–Whitney U",
+        description:
+          "Masukkan dua sampel bebas untuk mengira Mann–Whitney U, nilai p satu dan dua hala serta korelasi bisiri pangkat. Menyokong nilai sama dan ujian permutasi tepat.",
+      },
+      nl: {
+        name: "Mann–Whitney-U-toets calculator",
+        description:
+          "Plak twee onafhankelijke steekproeven om Mann–Whitney-U, een- en tweezijdige p-waarden en rang-biseriële correlatie te berekenen. Ondersteunt gelijke waarden en exacte permutatietoetsen.",
+      },
+      no: {
+        name: "Kalkulator for Mann–Whitneys U-test",
+        description:
+          "Lim inn to uavhengige utvalg for å beregne Mann–Whitneys U, ensidige og tosidige p-verdier og rangbiserial korrelasjon. Håndterer like verdier og eksakte permutasjonstester.",
+      },
+      pl: {
+        name: "Kalkulator testu U Manna–Whitneya",
+        description:
+          "Wklej dwie niezależne próby, aby obliczyć U Manna–Whitneya, jedno- i dwustronne wartości p oraz korelację rangowo-dwuseryjną. Uwzględnia rangi wiązane i dokładne testy permutacyjne.",
+      },
+      pt: {
+        name: "Calculadora do teste U de Mann–Whitney",
+        description:
+          "Cole duas amostras independentes para calcular U de Mann–Whitney, valores p unilaterais e bilateral e correlação bisserial de postos. Suporta empates e testes exatos de permutação.",
+      },
+      ru: {
+        name: "Калькулятор U-критерия Манна–Уитни",
+        description:
+          "Вставьте две независимые выборки, чтобы вычислить U Манна–Уитни, одно- и двусторонние p-значения и ранговую бисериальную корреляцию. Учитываются совпадения и точные перестановочные тесты.",
+      },
+      sv: {
+        name: "Kalkylator för Mann–Whitneys U-test",
+        description:
+          "Klistra in två oberoende stickprov för att beräkna Mann–Whitneys U, ensidiga och tvåsidiga p-värden samt rangbiserial korrelation. Hanterar lika värden och exakta permutationstest.",
+      },
+      th: {
+        name: "เครื่องคำนวณการทดสอบ Mann–Whitney U",
+        description:
+          "ป้อนตัวอย่างอิสระสองกลุ่มเพื่อคำนวณ Mann–Whitney U ค่า p แบบทางเดียวและสองทาง และสหสัมพันธ์อันดับแบบสองกลุ่ม รองรับค่าเสมอและการทดสอบการเรียงสับเปลี่ยนแบบแม่นตรง",
+      },
+      tr: {
+        name: "Mann–Whitney U Testi Hesaplayıcı",
+        description:
+          "Mann–Whitney U, tek ve çift yönlü p değerleri ile sıra çift serili korelasyonu hesaplamak için iki bağımsız örneklem yapıştırın. Eşit değerleri ve kesin permütasyon testlerini destekler.",
+      },
+      vi: {
+        name: "Máy tính kiểm định Mann–Whitney U",
+        description:
+          "Nhập hai mẫu độc lập để tính Mann–Whitney U, giá trị p một phía và hai phía, cùng hệ số tương quan nhị phân theo hạng. Hỗ trợ hạng bằng nhau và kiểm định hoán vị chính xác.",
+      },
+      "zh-CN": {
+        name: "Mann–Whitney U 检验计算器",
+        description:
+          "输入两组独立样本，计算 Mann–Whitney U、单侧和双侧 p 值及秩双列相关系数。自动处理并列秩，小样本采用精确置换检验。",
+      },
+      "zh-TW": {
+        name: "Mann–Whitney U 檢定計算機",
+        description:
+          "輸入兩組獨立樣本，計算 Mann–Whitney U、單尾與雙尾 p 值及等級雙列相關係數。支援同值與精確置換檢定。",
+      },
+    },
+    relatedGroups: ["data-statistics"],
+    relatedTools: [
+      "two-sample-t-test-calculator",
+      "paired-t-test-calculator",
+      "standard-deviation-percentile-calculator",
     ],
   },
   "markdown-html-to-epub-converter": {

@@ -1,0 +1,4 @@
+{
+  "name": "Kalkylator för Mann–Whitneys U-test",
+  "description": "Klistra in två oberoende stickprov för att beräkna Mann–Whitneys U, ensidiga och tvåsidiga p-värden samt rangbiserial korrelation. Hanterar lika värden och exakta permutationstest."
+}

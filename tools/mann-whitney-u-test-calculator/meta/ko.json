@@ -1,0 +1,4 @@
+{
+  "name": "Mann–Whitney U 검정 계산기",
+  "description": "독립 표본 두 개를 입력하여 Mann–Whitney U, 단측 및 양측 p값과 순위 이분상관계수를 계산합니다. 동점과 정확한 순열 검정을 지원합니다."
+}

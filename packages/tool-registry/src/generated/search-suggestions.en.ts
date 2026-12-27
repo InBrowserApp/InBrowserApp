@@ -3748,6 +3748,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mailto-link-generator",
   },
   {
+    category: "math",
+    name: "Mann–Whitney U Test Calculator",
+    slug: "mann-whitney-u-test-calculator",
+  },
+  {
     category: "ebook",
     name: "Markdown & HTML to EPUB Converter",
     slug: "markdown-html-to-epub-converter",

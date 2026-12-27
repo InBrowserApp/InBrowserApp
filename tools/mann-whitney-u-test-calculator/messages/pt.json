@@ -1,0 +1,23 @@
+{
+  "groups": "Amostras independentes",
+  "a": "Grupo A",
+  "b": "Grupo B",
+  "clear": "Limpar ambos",
+  "example": "Carregar exemplo",
+  "hint": "Separe os valores com espaços, quebras de linha ou pontos e vírgulas. Não use separadores de milhares.",
+  "invalid": "Verifique o número na posição {n}.",
+  "size": "Insira de 2 a 5.000 valores por grupo.",
+  "empty": "Insira as duas amostras para comparar seus postos.",
+  "equal": "Todos os valores são iguais. Não há variação para comparar.",
+  "p": "Valor p bilateral",
+  "greater": "Valor p unilateral (A > B)",
+  "less": "Valor p unilateral (A < B)",
+  "effect": "Correlação bisserial de postos",
+  "counts": "Tamanhos das amostras (A / B)",
+  "exact": "Teste exato de permutação",
+  "approx": "Aproximação normal com correções para empates e continuidade",
+  "caution": "Com um grupo pequeno ou muitos empates, a aproximação pode não ser confiável.",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}
