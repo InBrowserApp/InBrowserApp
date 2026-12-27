@@ -17,7 +17,7 @@ test("corrects the two firmware settings in opposite directions", () => {
   expect(marked.setting).toBe("96.875")
   expect(marked.actual.toNumber()).toBe(96)
   expect(marked.difference.toNumber()).toBe(-4)
-  expect(marked.percent.toNumber()).toBe(-4)
+  expect(marked.relativeError.toNumber()).toBe(-0.04)
   expect(calculate(example, "klipper", "direct", "en").result?.setting).toBe(
     "21.773"
   )
@@ -45,6 +45,19 @@ test("accepts localized and firmware decimals without interpreting them as group
       ?.setting
   ).toBe("96.875")
 })
+test("accepts a firmware decimal point with local digits", () => {
+  for (const [lang, klipper] of [
+    ["ar", "٢٢.٦٨"],
+    ["ar", "٢٢٫٦٨"],
+    ["hi", "२२.६८"],
+    ["th", "๒๒.๖๘"],
+  ] as const)
+    expect(
+      calculate({ ...example, klipper }, "klipper", "marks", lang).result
+        ?.setting
+    ).toBe("21.773")
+})
+
 test("suppresses unusable results and ignores inactive inputs", () => {
   for (const requested of [
     "0",
@@ -101,4 +114,11 @@ test("updates live, retains separate firmware settings and clears results", () =
   click(m.clear)
   screen.getByText(m.empty)
   expect(screen.queryByRole("button", { name: m.copy })).toBeNull()
+})
+test("leaves settings unchanged when measured travel is exact", () => {
+  for (const marlin of ["93.123456", "0.0001"])
+    expect(
+      calculate({ ...example, marlin, actual: "100" }, "marlin", "direct", "en")
+        .result?.setting
+    ).toBe(marlin)
 })

@@ -195,10 +195,11 @@ export default function ExtruderCalibrationCalculator({
                     <bdi dir="ltr">
                       {local(result.difference)} mm (
                       {new Intl.NumberFormat(lang, {
+                        style: "percent",
                         maximumSignificantDigits: 6,
                         useGrouping: false,
-                      }).format(result.percent.toNumber())}
-                      %)
+                      }).format(result.relativeError.toNumber())}
+                      )
                     </bdi>
                   </dd>
                 </div>

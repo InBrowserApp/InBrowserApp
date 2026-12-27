@@ -1,3 +1,4 @@
+import { normalizePair } from "@workspace/ui/lib/coordinate-pair"
 import { Decimal } from "decimal.js"
 import { parseDecimalText } from "@workspace/localized-number"
 
@@ -19,9 +20,7 @@ export function calculate(
     Record<keyof Inputs, "invalid" | "invalidAfter" | "order">
   > = {}
   function read(key: keyof Inputs) {
-    const raw = values[key]
-      .trim()
-      .replace(/[０-９．，]/g, (c) => c.normalize("NFKC"))
+    const raw = normalizePair(values[key]).trim()
     if (!raw) return
     // Accept dot-decimal firmware values even in comma-decimal locales.
     const parsed =
@@ -60,7 +59,7 @@ export function calculate(
     firmware === "marlin"
       ? current.mul(requested).div(actual)
       : current.mul(actual).div(requested)
-  const setting = corrected.toDecimalPlaces(3)
+  const setting = difference.isZero() ? current : corrected.toDecimalPlaces(3)
   if (setting.isZero()) return { errors, small: true }
   return {
     errors,
@@ -68,7 +67,7 @@ export function calculate(
       setting: setting.toFixed(),
       actual,
       difference,
-      percent: difference.mul(100).div(requested),
+      relativeError: difference.div(requested),
     },
   }
 }
