@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Scegli un’immagine",
+  "changeFile": "Cambia immagine",
+  "dropHint": "oppure trascina qui un’immagine statica",
+  "privacy": "L’immagine resta in questo browser.",
+  "example": "Prova un esempio",
+  "sampleName": "Apollo 11",
+  "loading": "Lettura immagine…",
+  "failed": "Scegli un PNG, JPEG o WebP statico fino a 12 megapixel e 8192 pixel per lato. I file possono avere fino a 64 MiB.",
+  "amount": "Intensità della matita",
+  "original": "Originale",
+  "actual": "Dimensioni reali",
+  "fit": "Adatta alla vista",
+  "reset": "Ripristina",
+  "processing": "Disegno in corso…",
+  "download": "Scarica PNG",
+  "saving": "Preparazione PNG…",
+  "saveError": "Impossibile creare l’immagine. Prova un file più piccolo.",
+  "hint": "Aumenta l’intensità per linee più marcate. Riducila se le trame fini appaiono granulose.",
+  "processed": "Disegno"
+}

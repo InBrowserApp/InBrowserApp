@@ -985,6 +985,7 @@
     "@tool/photo-contact-sheet-generator": "workspace:*",
     "@tool/photo-date-stamp": "workspace:*",
     "@tool/photo-gps-map": "workspace:*",
+    "@tool/photo-to-pencil-sketch": "workspace:*",
     "@tool/phrase-frequency-counter": "workspace:*",
     "@tool/piano-chord-finder": "workspace:*",
     "@tool/picture-frame-mat-calculator": "workspace:*",

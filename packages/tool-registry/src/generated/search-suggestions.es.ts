@@ -4893,6 +4893,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "photo-gps-map",
   },
   {
+    category: "image",
+    name: "Foto a dibujo a lápiz",
+    slug: "photo-to-pencil-sketch",
+  },
+  {
     category: "text",
     name: "Contador de frecuencia de frases",
     slug: "phrase-frequency-counter",
