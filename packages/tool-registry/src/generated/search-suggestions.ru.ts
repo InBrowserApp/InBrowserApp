@@ -7258,6 +7258,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "water-heating-time-calculator",
   },
   {
+    category: "math",
+    name: "Калькулятор утечки воды",
+    slug: "water-leak-calculator",
+  },
+  {
     category: "diagram",
     name: "Создание каскадной диаграммы",
     slug: "waterfall-chart-maker",
