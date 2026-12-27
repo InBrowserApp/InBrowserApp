@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ chuyển đổi đường dẫn danh sách phát M3U",
+  "description": "Sửa đường dẫn danh sách phát M3U và M3U8 sau khi di chuyển tệp. Thay thư mục, tạo đường dẫn tương đối hoặc đổi dấu phân cách Windows và Unix mà không thay đổi URL luồng."
+}

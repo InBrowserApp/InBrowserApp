@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de rutas de listas M3U",
+  "description": "Corrige rutas de listas M3U y M3U8 después de mover archivos. Sustituye una carpeta, convierte rutas en relativas o cambia los separadores de Windows y Unix sin modificar las URL de transmisión."
+}

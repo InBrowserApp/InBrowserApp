@@ -1,0 +1,4 @@
+{
+  "name": "M3U Playlist Path Converter",
+  "description": "Fix M3U and M3U8 playlist paths after moving files. Replace a folder, make paths relative or switch Windows and Unix separators without changing stream URLs."
+}

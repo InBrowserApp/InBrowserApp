@@ -1,0 +1,4 @@
+{
+  "name": "Konwerter ścieżek list odtwarzania M3U",
+  "description": "Popraw ścieżki list M3U i M3U8 po przeniesieniu plików. Zastąp folder, ustaw ścieżki względne lub zmień separatory Windows i Unix bez zmiany adresów strumieni."
+}

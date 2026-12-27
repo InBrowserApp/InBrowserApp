@@ -1,0 +1,4 @@
+{
+  "name": "Convertitore di percorsi per playlist M3U",
+  "description": "Correggi i percorsi delle playlist M3U e M3U8 dopo aver spostato i file. Sostituisci una cartella, rendi relativi i percorsi o cambia i separatori Windows e Unix senza modificare gli URL dei flussi."
+}

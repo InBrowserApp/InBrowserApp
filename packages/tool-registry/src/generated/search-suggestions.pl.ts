@@ -3703,6 +3703,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lut-preview",
   },
   {
+    category: "audio",
+    name: "Konwerter ścieżek list odtwarzania M3U",
+    slug: "m3u-path-converter",
+  },
+  {
     category: "network",
     name: "Wyszukiwanie bloków adresów MAC",
     slug: "mac-address-block-lookup",

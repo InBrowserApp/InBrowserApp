@@ -3703,6 +3703,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lut-preview",
   },
   {
+    category: "audio",
+    name: "M3U Çalma Listesi Yol Dönüştürücü",
+    slug: "m3u-path-converter",
+  },
+  {
     category: "network",
     name: "MAC Adres Bloğu Sorgulama",
     slug: "mac-address-block-lookup",

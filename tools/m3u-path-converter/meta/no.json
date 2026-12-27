@@ -1,0 +1,4 @@
+{
+  "name": "Stikonverterer for M3U-spillelister",
+  "description": "Rett opp stier i M3U- og M3U8-spillelister etter flytting av filer. Erstatt en mappe, lag relative stier eller bytt skilletegn mellom Windows og Unix uten å endre strømmeadresser."
+}
