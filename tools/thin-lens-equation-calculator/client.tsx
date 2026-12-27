@@ -1,4 +1,4 @@
-import { useEffect, useState, useId } from "react"
+import { useEffect, useState, useId, useRef } from "react"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
@@ -6,6 +6,7 @@ import { BookOpen, ChevronDown, Eraser } from "@workspace/ui/icons"
 import {
   initial,
   calculate,
+  editable,
   format,
   changeUnit,
   units,
@@ -31,6 +32,7 @@ export default function ThinLensCalculator({
   messages: Messages
 }) {
   const id = useId()
+  const first = useRef<HTMLInputElement>(null)
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const [unit, setUnit] = useState<Unit>("cm")
@@ -72,9 +74,7 @@ export default function ThinLensCalculator({
                 setUnit("cm")
                 setUnknown("v")
               }
-              requestAnimationFrame(() =>
-                document.getElementById(id + "0")?.focus()
-              )
+              requestAnimationFrame(() => first.current?.focus())
             }}
           >
             {empty ? <BookOpen /> : <Eraser />}
@@ -94,7 +94,9 @@ export default function ThinLensCalculator({
               onChange={(e) => {
                 setInputs({
                   ...inputs,
-                  [unknown]: result ? format(result[unknown], lang, 14) : "",
+                  [unknown]: result
+                    ? editable(result[unknown].toSignificantDigits(40), lang)
+                    : "",
                 })
                 setUnknown(e.target.value as Unknown)
               }}
@@ -132,6 +134,7 @@ export default function ThinLensCalculator({
               </label>
               <Input
                 id={id + i}
+                ref={i === 0 ? first : undefined}
                 className="h-11 tabular-nums md:text-base"
                 value={inputs[k]}
                 dir="ltr"

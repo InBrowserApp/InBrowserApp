@@ -18,7 +18,16 @@ export default function Diagram({ lens, m }: { lens: Lens; m: Messages }) {
   const edge = 418 - x
   const imageY = (h * v) / u
   // Suppress the sketch when positions or arrows would be indistinguishable.
-  if (Math.min(a, Math.abs(b), Math.abs(t), h, Math.abs(imageY)) < 10)
+  if (
+    Math.min(
+      a,
+      Math.abs(a + b),
+      Math.abs(b),
+      Math.abs(t),
+      h,
+      Math.abs(imageY)
+    ) < 10
+  )
     return null
   function arrow(at: number, y: number, color: string) {
     return (

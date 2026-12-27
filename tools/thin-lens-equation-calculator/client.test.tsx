@@ -46,7 +46,7 @@ test("distinguishes infinity, negative object distance and zero optical power", 
     u: "bad",
     v: "15000",
   })
-  for (const f of ["0", "abc", "1e22", "1".repeat(34)]) {
+  for (const f of ["0", "abc", "1e22", "1".repeat(161)]) {
     expect(calculate({ ...x, f }, "v", "en").errors.f).toBe("nonzero")
   }
 })
@@ -89,4 +89,20 @@ test("keeps results when switching unknowns, handles virtual images and reset", 
     expect(document.activeElement).toBe(screen.getByLabelText(m.f + " (f, cm)"))
   )
   expect(answer()).toBe("15 cm")
+})
+test("keeps nearby distances distinct through unit and unknown changes", () => {
+  const x = { ...initial("de", true), f: "10,000000000000000000001", u: "10" }
+  const mm = changeUnit(x, "cm", "mm", "de")
+  expect(mm.f).toBe("100,00000000000000000001")
+  expect(calculate(mm, "v", "de").result!.v.isNegative()).toBe(true)
+  expect(changeUnit(mm, "mm", "cm", "de")).toEqual(x)
+  const { container } = render(<Client lang="en" messages={m} />)
+  const u = screen.getByLabelText(m.u + " (u, cm)")
+  fireEvent.change(u, { target: { value: "1" } })
+  expect(container.querySelector("figure")).toBeNull()
+  fireEvent.change(u, { target: { value: "1000000000000000" } })
+  fireEvent.change(screen.getByLabelText(m.solve), { target: { value: "u" } })
+  expect(container.querySelector("strong")?.textContent).toBe(
+    "1000000000000000 cm"
+  )
 })

@@ -1,7 +1,7 @@
 /// <reference lib="es2023.intl" />
 import Decimal from "decimal.js"
 import { parseDecimalText } from "@workspace/localized-number"
-const D = Decimal.clone({ precision: 60 })
+const D = Decimal.clone({ precision: 200 })
 export const unknowns = ["v", "u", "f"] as const
 export type Unknown = (typeof unknowns)[number]
 export const units = { mm: 1, cm: 10, m: 1000 }
@@ -12,18 +12,25 @@ export function initial(lang: string, example: boolean): Inputs {
   const num = (n: number) => (example ? n.toLocaleString(lang) : "")
   return { f: num(10), u: num(30), v: num(15), height: num(4) }
 }
-export function format(n: Decimal, lang: string, digits = 8) {
+export function format(n: Decimal, lang: string) {
   return new Intl.NumberFormat(lang, {
     useGrouping: false,
-    maximumSignificantDigits: digits,
+    maximumSignificantDigits: 8,
   }).format(n.toFixed() as `${number}`)
+}
+// Do not round a distance to the focal point when reusing it as an input.
+export function editable(n: Decimal, lang: string) {
+  const separator = new Intl.NumberFormat(lang)
+    .formatToParts(1.1)
+    .find((p) => p.type === "decimal")!.value
+  return n.toFixed().replace(".", separator)
 }
 function parse(text: string, lang: string) {
   const raw = text
     .trim()
     .replace(/[０-９．，－]/g, (c) => c.normalize("NFKC"))
     .replace("−", "-")
-  if (!raw || raw.length > 32 || /e/i.test(raw)) return
+  if (!raw || raw.length > 160 || /e/i.test(raw)) return
   const parsed = parseDecimalText(
     lang === "ar" ? raw.replace(".", "٫") : raw,
     lang,
@@ -36,7 +43,7 @@ export function changeUnit(inputs: Inputs, from: Unit, to: Unit, lang: string) {
   const next = { ...inputs }
   for (const key of Object.keys(inputs) as Field[]) {
     const n = parse(inputs[key], lang)
-    if (n) next[key] = format(n.times(units[from]).div(units[to]), lang, 20)
+    if (n) next[key] = editable(n.times(units[from]).div(units[to]), lang)
   }
   return next
 }
