@@ -65874,6 +65874,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "knitting-increase-decrease-calculator",
+    language: "ar",
+  },
+  {
+    slug: "knitting-increase-decrease-calculator",
+    language: "de",
+  },
+  {
+    slug: "knitting-increase-decrease-calculator",
+    language: "en",
+  },
+  {
+    slug: "knitting-increase-decrease-calculator",
+    language: "es",
+  },
+  {
+    slug: "knitting-increase-decrease-calculator",
+    language: "fr",
+  },
+  {
+    slug: "knitting-increase-decrease-calculator",
+    language: "he",
+  },
+  {
+    slug: "knitting-increase-decrease-calculator",
+    language: "hi",
+  },
+  {
+    slug: "knitting-increase-decrease-calculator",
+    language: "id",
+  },
+  {
+    slug: "knitting-increase-decrease-calculator",
+    language: "it",
+  },
+  {
+    slug: "knitting-increase-decrease-calculator",
+    language: "ja",
+  },
+  {
+    slug: "knitting-increase-decrease-calculator",
+    language: "ko",
+  },
+  {
+    slug: "knitting-increase-decrease-calculator",
+    language: "ms",
+  },
+  {
+    slug: "knitting-increase-decrease-calculator",
+    language: "nl",
+  },
+  {
+    slug: "knitting-increase-decrease-calculator",
+    language: "no",
+  },
+  {
+    slug: "knitting-increase-decrease-calculator",
+    language: "pl",
+  },
+  {
+    slug: "knitting-increase-decrease-calculator",
+    language: "pt",
+  },
+  {
+    slug: "knitting-increase-decrease-calculator",
+    language: "ru",
+  },
+  {
+    slug: "knitting-increase-decrease-calculator",
+    language: "sv",
+  },
+  {
+    slug: "knitting-increase-decrease-calculator",
+    language: "th",
+  },
+  {
+    slug: "knitting-increase-decrease-calculator",
+    language: "tr",
+  },
+  {
+    slug: "knitting-increase-decrease-calculator",
+    language: "vi",
+  },
+  {
+    slug: "knitting-increase-decrease-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "knitting-increase-decrease-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "korean-romanization",
     language: "ar",
   },

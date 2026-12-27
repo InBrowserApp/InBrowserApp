@@ -723,6 +723,7 @@
     "@tool/kml-viewer": "workspace:*",
     "@tool/knitting-crochet-chart-maker": "workspace:*",
     "@tool/knitting-gauge-calculator": "workspace:*",
+    "@tool/knitting-increase-decrease-calculator": "workspace:*",
     "@tool/korean-romanization": "workspace:*",
     "@tool/kra-viewer": "workspace:*",
     "@tool/ksuid-generator": "workspace:*",

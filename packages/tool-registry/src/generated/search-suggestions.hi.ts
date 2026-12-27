@@ -3583,6 +3583,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "knitting-gauge-calculator",
   },
   {
+    category: "math",
+    name: "फंदे बढ़ाने और घटाने का कैलकुलेटर",
+    slug: "knitting-increase-decrease-calculator",
+  },
+  {
     category: "text",
     name: "कोरियाई रोमन लिप्यंतरण",
     slug: "korean-romanization",

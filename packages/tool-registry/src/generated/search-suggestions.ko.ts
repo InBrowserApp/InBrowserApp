@@ -3583,6 +3583,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "knitting-gauge-calculator",
   },
   {
+    category: "math",
+    name: "대바늘 코늘림·코줄임 계산기",
+    slug: "knitting-increase-decrease-calculator",
+  },
+  {
     category: "text",
     name: "한글 로마자 변환기",
     slug: "korean-romanization",

@@ -906,6 +906,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/knitting-crochet-chart-maker/page"),
   "knitting-gauge-calculator": () =>
     import("@tool/knitting-gauge-calculator/page"),
+  "knitting-increase-decrease-calculator": () =>
+    import("@tool/knitting-increase-decrease-calculator/page"),
   "korean-romanization": () => import("@tool/korean-romanization/page"),
   "kra-viewer": () => import("@tool/kra-viewer/page"),
   "ksuid-generator": () => import("@tool/ksuid-generator/page"),

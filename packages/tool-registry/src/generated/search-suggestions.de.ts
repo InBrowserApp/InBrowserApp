@@ -3583,6 +3583,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "knitting-gauge-calculator",
   },
   {
+    category: "math",
+    name: "Zu- und Abnahmen beim Stricken berechnen",
+    slug: "knitting-increase-decrease-calculator",
+  },
+  {
     category: "text",
     name: "Koreanisch in lateinische Schrift umwandeln",
     slug: "korean-romanization",

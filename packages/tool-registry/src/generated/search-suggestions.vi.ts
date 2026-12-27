@@ -3583,6 +3583,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "knitting-gauge-calculator",
   },
   {
+    category: "math",
+    name: "Tính tăng giảm mũi đan",
+    slug: "knitting-increase-decrease-calculator",
+  },
+  {
     category: "text",
     name: "Chuyển tiếng Hàn sang chữ Latinh",
     slug: "korean-romanization",

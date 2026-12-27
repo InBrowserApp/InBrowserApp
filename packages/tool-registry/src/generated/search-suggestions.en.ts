@@ -3583,6 +3583,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "knitting-gauge-calculator",
   },
   {
+    category: "math",
+    name: "Knitting Increase and Decrease Calculator",
+    slug: "knitting-increase-decrease-calculator",
+  },
+  {
     category: "text",
     name: "Korean Romanization Converter",
     slug: "korean-romanization",

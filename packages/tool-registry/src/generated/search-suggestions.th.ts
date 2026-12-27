@@ -3583,6 +3583,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "knitting-gauge-calculator",
   },
   {
+    category: "math",
+    name: "คำนวณเพิ่มลดห่วงนิตติ้ง",
+    slug: "knitting-increase-decrease-calculator",
+  },
+  {
     category: "text",
     name: "ตัวแปลงภาษาเกาหลีเป็นอักษรโรมัน",
     slug: "korean-romanization",

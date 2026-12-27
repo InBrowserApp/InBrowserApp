@@ -3583,6 +3583,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "knitting-gauge-calculator",
   },
   {
+    category: "math",
+    name: "Калькулятор прибавок и убавок петель",
+    slug: "knitting-increase-decrease-calculator",
+  },
+  {
     category: "text",
     name: "Конвертер корейского текста в латиницу",
     slug: "korean-romanization",

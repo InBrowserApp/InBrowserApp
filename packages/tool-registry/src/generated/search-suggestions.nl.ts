@@ -3583,6 +3583,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "knitting-gauge-calculator",
   },
   {
+    category: "math",
+    name: "Meerderingen en minderingen berekenen",
+    slug: "knitting-increase-decrease-calculator",
+  },
+  {
     category: "text",
     name: "Koreaans naar Latijnse letters omzetten",
     slug: "korean-romanization",

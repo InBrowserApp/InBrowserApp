@@ -3583,6 +3583,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "knitting-gauge-calculator",
   },
   {
+    category: "math",
+    name: "Calculadora de aumentos e diminuições no tricô",
+    slug: "knitting-increase-decrease-calculator",
+  },
+  {
     category: "text",
     name: "Conversor de coreano para o alfabeto latino",
     slug: "korean-romanization",
