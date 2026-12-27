@@ -1,6 +1,10 @@
 ## Comment convertir vos trajets Google Maps en GPX ?
 
-Exportez vos trajets depuis votre téléphone. Sur Android, cherchez « Vos trajets » dans les paramètres de localisation. Sur iPhone, consultez les paramètres de « Vos trajets » dans Google Maps. Le nom des menus varie selon la version. Ouvrez ici le fichier `Timeline.json` ou `location-history.json` obtenu. Le traitement reste local et ne charge aucun fond de carte.
+Exportez vos trajets depuis votre téléphone. Sur Android, cherchez « Vos trajets » dans les paramètres de localisation.
+
+**iPhone** · Google Maps → Paramètres → Localisation et confidentialité / Contenu personnel
+
+Le nom des menus varie selon la version. Ouvrez ici le fichier `Timeline.json` ou `location-history.json` obtenu. Le traitement reste local et ne charge aucun fond de carte.
 
 Laissez les dates vides pour convertir tout le fichier ou précisez un début ou une fin, puis appliquez les dates. Les deux jours indiqués sont inclus, en temps universel coordonné (UTC). Vérifiez la période et téléchargez la trace GPX 1.1. Vous pouvez l’ouvrir dans la [visionneuse GPX](/fr/tools/gpx-viewer/) ou [convertir le GPX en CSV](/fr/tools/gpx-to-csv-converter/) pour un tableur.
 

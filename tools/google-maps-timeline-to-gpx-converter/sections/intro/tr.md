@@ -1,6 +1,10 @@
 ## Google Haritalar Zaman Çizelgesi GPX'e nasıl dönüştürülür?
 
-Telefonunuzdaki Zaman Çizelgesi dışa aktarımını kullanın. Android'de Ayarlar'da Konum altında Zaman Çizelgesi'ni arayın. iPhone'da Google Haritalar'daki Zaman Çizelgesi ayarlarını kontrol edin. Menü adları sürüme göre değişir. Oluşan `Timeline.json` veya `location-history.json` dosyasını burada açın. Dönüştürücü harita istemeden dosyayı yerel olarak okur.
+Telefonunuzdaki Zaman Çizelgesi dışa aktarımını kullanın. Android'de Ayarlar'da Konum altında Zaman Çizelgesi'ni arayın.
+
+**iPhone** · Google Maps → Ayarlar → Konum ve gizlilik / Kişisel içerik
+
+Menü adları sürüme göre değişir. Oluşan `Timeline.json` veya `location-history.json` dosyasını burada açın. Dönüştürücü harita istemeden dosyayı yerel olarak okur.
 
 Tüm dosya için tarihleri boş bırakın veya başlangıç ya da bitiş tarihi seçip aralığı uygulayın. Her iki tarih de dahildir ve UTC kullanır. Zaman aralığını kontrol edip GPX 1.1 izini indirin. İzi [GPX görüntüleyicide](/tr/tools/gpx-viewer/) inceleyebilir veya tablo için [CSV'ye dönüştürebilirsiniz](/tr/tools/gpx-to-csv-converter/).
 

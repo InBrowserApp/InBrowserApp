@@ -1,6 +1,10 @@
 ## Cara menukar Garis Masa Google Maps kepada GPX
 
-Gunakan eksport Garis Masa pada telefon anda. Pada Android, cari Garis Masa di bawah Lokasi dalam Tetapan. Pada iPhone, semak tetapan Garis Masa dalam Google Maps. Nama menu mungkin berbeza mengikut versi. Buka `Timeline.json` atau `location-history.json` yang terhasil di sini. Penukar membaca secara setempat tanpa meminta peta.
+Gunakan eksport Garis Masa pada telefon anda. Pada Android, cari Garis Masa di bawah Lokasi dalam Tetapan.
+
+**iPhone** · Google Maps → Tetapan → Lokasi dan privasi / Kandungan peribadi
+
+Nama menu mungkin berbeza mengikut versi. Buka `Timeline.json` atau `location-history.json` yang terhasil di sini. Penukar membaca secara setempat tanpa meminta peta.
 
 Biarkan tarikh kosong untuk seluruh fail, atau pilih tarikh mula atau akhir dan gunakan julat itu. Kedua-dua tarikh disertakan dan menggunakan UTC. Semak julat masa, kemudian muat turun trek GPX 1.1. Anda boleh memeriksanya dalam [Pemapar GPX](/ms/tools/gpx-viewer/) atau [menukarnya kepada CSV](/ms/tools/gpx-to-csv-converter/) untuk hamparan.
 

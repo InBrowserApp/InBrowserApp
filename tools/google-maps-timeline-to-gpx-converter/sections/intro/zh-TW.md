@@ -1,6 +1,10 @@
 ## 如何將 Google 地圖時間軸轉成 GPX？
 
-請使用手機上的時間軸匯出檔。Android 可在「設定」的「位置」下尋找時間軸；iPhone 請檢查 Google 地圖的時間軸設定。選單名稱可能因版本而異。在此開啟產生的 `Timeline.json` 或 `location-history.json`；轉換器在本機讀取，不會請求地圖。
+請使用手機上的時間軸匯出檔。Android 可在「設定」的「位置」下尋找時間軸。
+
+**iPhone** · Google Maps → 設定 → 位置資訊與隱私權 / 個人內容
+
+選單名稱可能因版本而異。在此開啟產生的 `Timeline.json` 或 `location-history.json`；轉換器在本機讀取，不會請求地圖。
 
 日期留白可使用整份檔案，也可選擇開始或結束日期並套用範圍。兩個日期都包含在內，且使用 UTC。確認時間範圍後下載 GPX 1.1 軌跡，可在 [GPX 檢視器](/zh-TW/tools/gpx-viewer/)檢查，或[轉成 CSV](/zh-TW/tools/gpx-to-csv-converter/)供試算表使用。
 

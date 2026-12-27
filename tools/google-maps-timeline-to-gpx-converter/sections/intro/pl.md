@@ -1,6 +1,10 @@
 ## Jak przekształcić oś czasu Map Google w GPX
 
-Użyj eksportu osi czasu w telefonie. W Androidzie szukaj osi czasu w lokalizacji w Ustawieniach. Na iPhonie sprawdź ustawienia osi czasu w Mapach Google. Nazwy menu różnią się zależnie od wersji. Otwórz tutaj otrzymany plik `Timeline.json` lub `location-history.json`. Konwerter czyta go lokalnie bez pobierania mapy.
+Użyj eksportu osi czasu w telefonie. W Androidzie szukaj osi czasu w lokalizacji w Ustawieniach.
+
+**iPhone** · Google Maps → Ustawienia → Lokalizacja i prywatność / Twoje treści
+
+Nazwy menu różnią się zależnie od wersji. Otwórz tutaj otrzymany plik `Timeline.json` lub `location-history.json`. Konwerter czyta go lokalnie bez pobierania mapy.
 
 Pozostaw daty puste dla całego pliku albo wybierz datę początkową lub końcową i zastosuj zakres. Obie daty są włączne i używają UTC. Sprawdź zakres czasu i pobierz ślad GPX 1.1. Możesz sprawdzić go w [przeglądarce GPX](/pl/tools/gpx-viewer/) lub [przekształcić w CSV](/pl/tools/gpx-to-csv-converter/) do arkusza.
 

@@ -1,6 +1,10 @@
 ## Come convertire Cronologia di Google Maps in GPX
 
-Usa l’esportazione di Cronologia sul telefono. Su Android cerca Cronologia in Posizione nelle Impostazioni. Su iPhone controlla le impostazioni di Cronologia in Google Maps. I nomi dei menu variano secondo la versione. Apri qui il file `Timeline.json` o `location-history.json`. Il convertitore lo legge localmente senza richiedere una mappa.
+Usa l’esportazione di Cronologia sul telefono. Su Android cerca Cronologia in Posizione nelle Impostazioni.
+
+**iPhone** · Google Maps → Impostazioni → Posizione e privacy / Contenuti personali
+
+I nomi dei menu variano secondo la versione. Apri qui il file `Timeline.json` o `location-history.json`. Il convertitore lo legge localmente senza richiedere una mappa.
 
 Lascia vuote le date per l’intero file oppure scegli una data iniziale o finale e applica l’intervallo. Entrambe le date sono inclusive e usano UTC. Controlla l’intervallo e scarica la traccia GPX 1.1. Puoi esaminarla nel [visualizzatore GPX](/it/tools/gpx-viewer/) o [convertirla in CSV](/it/tools/gpx-to-csv-converter/) per un foglio di calcolo.
 

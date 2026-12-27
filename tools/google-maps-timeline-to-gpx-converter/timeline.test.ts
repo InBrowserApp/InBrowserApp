@@ -8,7 +8,7 @@ const sample = {
   durationMinutesOffsetFromStartTime: "0",
 }
 const other = { point: "35.69°, 139.77°", time: "2024-03-01T00:05:00.000Z" }
-test("keeps recorded path boundaries and converts both mobile formats to UTC", () => {
+test("keeps recorded path boundaries and converts both mobile formats to UTC", async () => {
   const path = {
     startTime,
     timelinePath: [
@@ -29,13 +29,14 @@ test("keeps recorded path boundaries and converts both mobile formats to UTC", (
       lon: 139.76,
       time: "2024-02-29T23:55:30.000Z",
     })
-    expect(r.gpx.match(/<trkseg>/g)).toHaveLength(2)
-    expect(r.gpx).toContain(
+    const xml = await r.gpx.text()
+    expect(xml.match(/<trkseg>/g)).toHaveLength(2)
+    expect(xml).toContain(
       '<trkpt lat="35.69" lon="139.77"><time>' + other.time + "</time></trkpt>"
     )
   }
 })
-test("limits preview and splits at invalid or excluded points", () => {
+test("limits preview and splits at invalid or excluded points", async () => {
   const range = { from: "2024-03-01", to: "2024-03-01" }
   const invalid = [
     null,
@@ -64,7 +65,7 @@ test("limits preview and splits at invalid or excluded points", () => {
   expect(r.preview).toHaveLength(5)
   expect(r.preview[2]?.lon).toBe(-180)
   expect(r.skipped).toBe(invalid.length)
-  expect(r.gpx).not.toContain("2024-02-29")
+  expect(await r.gpx.text()).not.toContain("2024-02-29")
   expect(convert([{ startTime, timelinePath: [sample] }], range)).toEqual({
     error: "noMatch",
   })

@@ -24,6 +24,11 @@ test("filters the example by UTC day and prevents stale downloads", async () => 
   const { container } = render(<Client lang="en" messages={m} />)
   fireEvent.click(screen.getByText(m.example))
   await screen.findByText(m.download)
+  const from = screen.getByLabelText<HTMLInputElement>(m.from)
+  from.setCustomValidity("Incomplete date")
+  fireEvent.click(screen.getByText(m.download))
+  expect(downloadBlob).not.toHaveBeenCalled()
+  from.setCustomValidity("")
   const date = (label: string, value: string) =>
     fireEvent.change(screen.getByLabelText(label), { target: { value } })
   date(m.from, "2024-03-01")

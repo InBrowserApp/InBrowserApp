@@ -1,6 +1,10 @@
 ## Konvertera Google Maps tidslinje till GPX
 
-Använd tidslinjeexporten på telefonen. På Android hittar du tidslinjen under Plats i Inställningar. På iPhone kontrollerar du tidslinjeinställningarna i Google Maps. Menynamn varierar mellan versioner. Öppna den skapade filen `Timeline.json` eller `location-history.json` här. Konverteraren läser lokalt utan att begära en karta.
+Använd tidslinjeexporten på telefonen. På Android hittar du tidslinjen under Plats i Inställningar.
+
+**iPhone** · Google Maps → Inställningar → Plats och integritet / Personligt innehåll
+
+Menynamn varierar mellan versioner. Öppna den skapade filen `Timeline.json` eller `location-history.json` här. Konverteraren läser lokalt utan att begära en karta.
 
 Lämna datumen tomma för hela filen, eller välj ett start- eller slutdatum och tillämpa intervallet. Båda datumen ingår och använder UTC. Kontrollera tidsintervallet och ladda ner GPX 1.1-spåret. Du kan granska det i [GPX-visaren](/sv/tools/gpx-viewer/) eller [konvertera till CSV](/sv/tools/gpx-to-csv-converter/) för ett kalkylblad.
 

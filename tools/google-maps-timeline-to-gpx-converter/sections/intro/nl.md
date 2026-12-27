@@ -1,6 +1,10 @@
 ## Google Maps-tijdlijn omzetten naar GPX
 
-Gebruik de Tijdlijn-export op je telefoon. Zoek op Android Tijdlijn onder Locatie in Instellingen. Controleer op iPhone de Tijdlijn-instellingen in Google Maps. Menunamen verschillen per versie. Open hier het bestand `Timeline.json` of `location-history.json`. De converter leest het lokaal zonder een kaart op te vragen.
+Gebruik de Tijdlijn-export op je telefoon. Zoek op Android Tijdlijn onder Locatie in Instellingen.
+
+**iPhone** · Google Maps → Instellingen → Locatie en privacy / Persoonlijke content
+
+Menunamen verschillen per versie. Open hier het bestand `Timeline.json` of `location-history.json`. De converter leest het lokaal zonder een kaart op te vragen.
 
 Laat de datums leeg voor het hele bestand, of kies een begin- of einddatum en pas het bereik toe. Beide datums zijn inclusief en gebruiken UTC. Controleer het tijdbereik en download de GPX 1.1-track. Bekijk hem in de [GPX-viewer](/nl/tools/gpx-viewer/) of [converteer hem naar CSV](/nl/tools/gpx-to-csv-converter/) voor een spreadsheet.
 

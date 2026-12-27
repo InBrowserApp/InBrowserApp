@@ -1,6 +1,10 @@
 ## Die Google Maps-Zeitachse als GPX speichern
 
-Exportiere die Zeitachse auf deinem Smartphone. Unter Android findest du die Zeitachse in den Standorteinstellungen. Auf dem iPhone öffnest du die Einstellungen der Zeitachse in Google Maps. Die Menünamen können je nach Version abweichen. Öffne hier die exportierte Datei `Timeline.json` oder `location-history.json`. Der Browser liest sie lokal, ohne Kartenmaterial abzurufen.
+Exportiere die Zeitachse auf deinem Smartphone. Unter Android findest du die Zeitachse in den Standorteinstellungen.
+
+**iPhone** · Google Maps → Einstellungen → Standort und Datenschutz / Persönliche Inhalte
+
+Die Menünamen können je nach Version abweichen. Öffne hier die exportierte Datei `Timeline.json` oder `location-history.json`. Der Browser liest sie lokal, ohne Kartenmaterial abzurufen.
 
 Lass beide Datumsfelder leer, um die gesamte Datei zu übernehmen. Alternativ kannst du ein Start- oder Enddatum festlegen und den Zeitraum anwenden. Beide Tage zählen vollständig nach koordinierter Weltzeit (UTC). Prüfe den Zeitraum und lade den GPX-1.1-Track herunter. Öffne ihn im [GPX-Viewer](/de/tools/gpx-viewer/) oder [wandle GPX in CSV um](/de/tools/gpx-to-csv-converter/), um die Daten in einer Tabelle auszuwerten.
 

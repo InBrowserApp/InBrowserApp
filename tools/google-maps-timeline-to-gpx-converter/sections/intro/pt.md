@@ -1,6 +1,10 @@
 ## Como converter a Linha do tempo do Google Maps em GPX
 
-Use a exportação da Linha do tempo no telefone. No Android, procure Linha do tempo em Localização nas Configurações. No iPhone, confira as configurações da Linha do tempo no Google Maps. Os nomes dos menus variam conforme a versão. Abra aqui o arquivo `Timeline.json` ou `location-history.json`. O conversor o lê localmente sem solicitar um mapa.
+Use a exportação da Linha do tempo no telefone. No Android, procure Linha do tempo em Localização nas Configurações.
+
+**iPhone** · Google Maps → Configurações → Localização e privacidade / Conteúdo pessoal
+
+Os nomes dos menus variam conforme a versão. Abra aqui o arquivo `Timeline.json` ou `location-history.json`. O conversor o lê localmente sem solicitar um mapa.
 
 Deixe as datas em branco para o arquivo inteiro ou escolha uma data inicial ou final e aplique o intervalo. Ambas as datas são inclusivas e usam UTC. Confira o intervalo e baixe a trilha GPX 1.1. Você pode examiná-la no [visualizador GPX](/pt/tools/gpx-viewer/) ou [convertê-la em CSV](/pt/tools/gpx-to-csv-converter/) para uma planilha.
 

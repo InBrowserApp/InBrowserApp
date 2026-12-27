@@ -1,6 +1,10 @@
 ## Chuyển dòng thời gian Google Maps sang GPX
 
-Dùng bản xuất dòng thời gian trên điện thoại. Trên Android, tìm Dòng thời gian trong mục Vị trí của Cài đặt. Trên iPhone, kiểm tra cài đặt Dòng thời gian trong Google Maps. Tên trình đơn tùy phiên bản. Mở tệp `Timeline.json` hoặc `location-history.json` thu được tại đây. Công cụ đọc cục bộ mà không yêu cầu bản đồ.
+Dùng bản xuất dòng thời gian trên điện thoại. Trên Android, tìm Dòng thời gian trong mục Vị trí của Cài đặt.
+
+**iPhone** · Google Maps → Cài đặt → Vị trí và quyền riêng tư / Nội dung cá nhân
+
+Tên trình đơn tùy phiên bản. Mở tệp `Timeline.json` hoặc `location-history.json` thu được tại đây. Công cụ đọc cục bộ mà không yêu cầu bản đồ.
 
 Để trống ngày để dùng toàn bộ tệp, hoặc chọn ngày bắt đầu hay kết thúc và áp dụng phạm vi. Cả hai ngày đều được tính theo UTC. Kiểm tra khoảng thời gian rồi tải hành trình GPX 1.1. Bạn có thể xem trong [trình xem GPX](/vi/tools/gpx-viewer/) hoặc [chuyển sang CSV](/vi/tools/gpx-to-csv-converter/) để dùng trong bảng tính.
 

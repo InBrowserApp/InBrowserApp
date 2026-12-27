@@ -1,6 +1,10 @@
 ## 如何把 Google 地图时间轴导出为 GPX？
 
-先在手机上导出时间轴。在 Android 设备上，可以在系统设置的“位置信息”中查找“时间轴”。在 iPhone 上，请查看 Google 地图中的时间轴设置。菜单名称可能随版本变化。选择导出的 `Timeline.json` 或 `location-history.json` 即可在本地转换，页面不会请求地图数据。
+在 Android 上，依次打开“设置 → 位置信息 → 位置信息服务 → 时间轴”，选择“导出时间轴数据”。
+
+在 iPhone 上，点按 Google 地图中的头像，进入“设置”，在“位置信息与隐私”或“个人内容”下选择“导出时间轴数据”，然后保存到“文件”。
+
+菜单名称可能随版本变化。选择导出的 `Timeline.json` 或 `location-history.json` 即可在本地转换，页面不会请求地图数据。
 
 留空日期可转换整个文件，也可以设置起始日期或结束日期后应用筛选。日期按协调世界时（UTC）计算，包含起止当天。核对时间范围后下载 GPX 1.1 轨迹文件。可用 [GPX 查看器](/zh-CN/tools/gpx-viewer/)检查轨迹，或将 [GPX 转为 CSV](/zh-CN/tools/gpx-to-csv-converter/) 导入表格。
 

@@ -1,6 +1,10 @@
 ## Cara mengubah Linimasa Google Maps menjadi GPX
 
-Gunakan ekspor Linimasa di ponsel Anda. Di Android, cari Linimasa di bawah Lokasi dalam Setelan. Di iPhone, periksa setelan Linimasa di Google Maps. Nama menu dapat berbeda menurut versi. Buka `Timeline.json` atau `location-history.json` yang dihasilkan di sini. Konverter membaca secara lokal tanpa meminta peta.
+Gunakan ekspor Linimasa di ponsel Anda. Di Android, cari Linimasa di bawah Lokasi dalam Setelan.
+
+**iPhone** · Google Maps → Setelan → Lokasi dan privasi / Konten pribadi
+
+Nama menu dapat berbeda menurut versi. Buka `Timeline.json` atau `location-history.json` yang dihasilkan di sini. Konverter membaca secara lokal tanpa meminta peta.
 
 Kosongkan tanggal untuk seluruh file, atau pilih tanggal awal atau akhir dan terapkan rentangnya. Kedua tanggal disertakan dan menggunakan UTC. Periksa rentang waktu, lalu unduh jejak GPX 1.1. Anda dapat memeriksanya di [Penampil GPX](/id/tools/gpx-viewer/) atau [mengubahnya ke CSV](/id/tools/gpx-to-csv-converter/) untuk spreadsheet.
 

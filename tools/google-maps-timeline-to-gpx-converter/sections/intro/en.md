@@ -1,6 +1,10 @@
 ## How to convert Google Maps Timeline to GPX
 
-Use the Timeline export on your phone. On Android, look for Timeline under Location in Settings. On iPhone, check the Timeline settings in Google Maps. Menu names vary by version. Open the resulting `Timeline.json` or `location-history.json` file here. The converter reads it locally without requesting a map.
+On Android, go to Settings → Location → Location services → Timeline and choose **Export Timeline data**.
+
+On iPhone, tap your profile picture in Google Maps, open Settings and look under **Location & Privacy** or **Personal content**. Tap **Export Timeline data** and save to Files.
+
+Menu names vary by version. Open the resulting `Timeline.json` or `location-history.json` file here. The converter reads it locally without requesting a map.
 
 Leave the dates blank for the whole file, or choose a start or end date and apply the range. Both dates are inclusive and use UTC. Check the time range, then download the GPX 1.1 track. You can inspect it in the [GPX viewer](/tools/gpx-viewer/) or [convert it to CSV](/tools/gpx-to-csv-converter/) for a spreadsheet.
 

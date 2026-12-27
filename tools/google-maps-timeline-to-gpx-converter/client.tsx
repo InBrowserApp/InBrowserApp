@@ -45,6 +45,7 @@ export default function TimelineToGpx({
   const error =
     result && result !== "busy" && "error" in result ? result.error : undefined
   const reversed = dates.to !== "" && dates.from > dates.to
+  const errorKey = reversed ? "order" : error
   const headers = [m.time, m.lat, m.lon]
   const num = new Intl.NumberFormat(lang).format
   return (
@@ -65,7 +66,14 @@ export default function TimelineToGpx({
         }}
       />
       {file && (
-        <section className="grid min-w-0 grid-cols-1 gap-4 rounded-xl border bg-card p-4 sm:p-5">
+        <form
+          onSubmit={(event) => {
+            event.preventDefault()
+            if (data) downloadBlob(data.gpx, "timeline.gpx")
+            else read(file, dates)
+          }}
+          className="grid min-w-0 grid-cols-1 gap-4 rounded-xl border bg-card p-4 sm:p-5"
+        >
           <div className="flex flex-wrap items-end gap-3">
             {(!error || error === "noMatch") && (
               <>
@@ -94,13 +102,14 @@ export default function TimelineToGpx({
                   variant="outline"
                   className={action}
                   disabled={reversed || !!result}
-                  onClick={() => read(file, dates)}
+                  type="submit"
                 >
                   {m.apply}
                 </Button>
               </>
             )}
             <Button
+              type="button"
               variant="ghost"
               className={action}
               onClick={() => {
@@ -114,9 +123,9 @@ export default function TimelineToGpx({
               {m.clear}
             </Button>
           </div>
-          {reversed || error ? (
+          {errorKey ? (
             <p role="alert" className="text-destructive">
-              {reversed ? m.order : m[error!]}
+              {m[errorKey]}
             </p>
           ) : result === "busy" ? (
             <p role="status">{m.busy}</p>
@@ -136,15 +145,7 @@ export default function TimelineToGpx({
                     </div>
                   ))}
                 </dl>
-                <Button
-                  className={action}
-                  onClick={() =>
-                    downloadBlob(
-                      new Blob([data.gpx], { type: "application/gpx+xml" }),
-                      "timeline.gpx"
-                    )
-                  }
-                >
+                <Button className={action} type="submit">
                   <Download />
                   {m.download}
                 </Button>
@@ -200,12 +201,12 @@ export default function TimelineToGpx({
                 </table>
               </div>
               <p className="text-sm text-muted-foreground">
-                {data.count > 5 && m.preview + " · "}
+                {data.count > data.preview.length && m.preview + " · "}
                 {m.note}
               </p>
             </>
           )}
-        </section>
+        </form>
       )}
     </div>
   )

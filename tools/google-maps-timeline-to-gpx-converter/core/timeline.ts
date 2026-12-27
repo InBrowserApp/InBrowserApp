@@ -6,7 +6,7 @@ export type Request = Dates & { file: File }
 export type Result =
   | { error: "error" | "large" | "invalid" | "empty" | "noMatch" }
   | {
-      gpx: string
+      gpx: Blob
       count: number
       segments: number
       first: string
@@ -81,21 +81,24 @@ export function convert(input: unknown, { from, to }: Dates): Result {
     if (!object(entry) || entry.timelinePath === undefined) continue
     if (!Array.isArray(entry.timelinePath)) return { error: "invalid" }
     const start = timestamp(entry.startTime)
-    let current: Point[] = []
+    let current: Point[] | undefined
     for (const raw of entry.timelinePath) {
       const p = point(raw, start)
       if (!p) {
         skipped++
-        current = []
+        current = undefined
         continue
       }
       hasPoints = true
       const day = p.time.slice(0, 10)
       if (day < from || (to && day > to)) {
-        current = []
+        current = undefined
         continue
       }
-      if (!current.length) segments.push(current)
+      if (!current) {
+        current = []
+        segments.push(current)
+      }
       current.push(p)
       if (!first || p.time < first) first = p.time
       if (p.time > last) last = p.time
@@ -105,7 +108,9 @@ export function convert(input: unknown, { from, to }: Dates): Result {
   }
   if (!count) return { error: hasPoints ? "noMatch" : "empty" }
   return {
-    gpx: writeGpxTracks([{ segments }]),
+    gpx: new Blob([writeGpxTracks([{ segments }])], {
+      type: "application/gpx+xml",
+    }),
     count,
     segments: segments.length,
     first,
