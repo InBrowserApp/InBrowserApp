@@ -90,3 +90,32 @@ test("switches directions, edits a custom rate, disables stale copy and resets",
   fireEvent.click(screen.getByText(m.reset))
   expect(status.textContent).toContain("1/48 s")
 })
+
+test("offers usable shortcuts when switching to high-speed capture", () => {
+  render(<Client messages={m} lang="en" />)
+  const select = screen.getByRole("combobox")
+  fireEvent.change(select, { target: { value: "240" } })
+  fireEvent.click(screen.getByRole("radio", { name: m.speed }))
+  expect(screen.getByRole("status").textContent).toContain("180°")
+  fireEvent.click(screen.getByText("1/960"))
+  expect(screen.getByRole("status").textContent).toContain("90°")
+  fireEvent.click(screen.getByRole("radio", { name: m.angle }))
+  fireEvent.click(screen.getByRole("radio", { name: m.speed }))
+  expect(screen.getByRole<HTMLInputElement>("textbox").value).toBe("1/960")
+  expect(solve({ rate: "custom", custom: "1000" }).speeds).toEqual([
+    "1/1000",
+    "1/2000",
+    "1/4000",
+    "1/8000",
+  ])
+})
+
+test("waits for a custom rate before offering exposure shortcuts", () => {
+  render(<Client messages={m} lang="en" />)
+  fireEvent.change(screen.getByRole("combobox"), {
+    target: { value: "custom" },
+  })
+  fireEvent.click(screen.getByRole("radio", { name: m.speed }))
+  expect(screen.getByRole("status").textContent).toContain(m.empty)
+  expect(screen.queryByText("1/50")).toBeNull()
+})

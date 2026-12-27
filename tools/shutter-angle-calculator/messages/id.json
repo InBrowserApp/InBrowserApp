@@ -7,7 +7,7 @@
   "speed": "Kecepatan rana",
   "time": "Waktu pencahayaan",
   "duration": "Durasi bingkai",
-  "hint": "Masukkan pecahan atau detik, seperti 1/50 atau 0.02.",
+  "hint": "Masukkan pecahan atau detik, seperti 1/50 atau 0,02.",
   "ntsc": "Prasetel ini menggunakan {rate} fps.",
   "rateError": "Masukkan laju bingkai 1 hingga 100000 fps tanpa pemisah ribuan.",
   "angleError": "Masukkan sudut lebih dari 0° hingga 360°.",

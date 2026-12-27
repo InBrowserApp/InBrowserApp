@@ -33,7 +33,7 @@ export default function ShutterAngleCalculator({
   const [input, set] = useState(initial)
   const { mode, rate } = input
   const id = useId()
-  const { result, error } = calculate(input, lang)
+  const { result, error, speeds } = calculate(input, lang)
   const output = mode === "angle" ? "speed" : "angle"
   const ntsc = fractional[rate]
   const number = new Intl.NumberFormat(lang, { useGrouping: false }).format
@@ -118,14 +118,23 @@ export default function ShutterAngleCalculator({
             className="w-full"
             value={mode}
             onValueChange={(v) => {
-              if (v === "angle" || v === "speed") set({ ...input, mode: v })
+              if (v === "angle") set({ ...input, mode: v })
+              if (v === "speed")
+                set({
+                  ...input,
+                  mode: v,
+                  speed: input.speed || speeds[1] || "",
+                })
             }}
           >
             {(["angle", "speed"] as const).map((k) => (
               <ToggleGroupItem
                 key={k}
                 value={k}
-                className={action + " min-w-0 flex-1 py-2 leading-snug"}
+                className={
+                  action +
+                  " min-w-0 flex-1 py-2 leading-snug max-[380px]:text-xs"
+                }
               >
                 {m[k]}
               </ToggleGroupItem>
@@ -142,7 +151,7 @@ export default function ShutterAngleCalculator({
           <div className="flex flex-wrap gap-2">
             {(mode === "angle"
               ? [90, 172.8, 180, 360].map(number)
-              : ["1/48", "1/50", "1/60", "1/120"]
+              : speeds
             ).map((v) => (
               <Button
                 key={v}
@@ -221,7 +230,7 @@ export default function ShutterAngleCalculator({
       </div>
       {result && (
         <div className={panel + " md:col-span-2"}>
-          <table className="w-full table-fixed text-start text-sm tabular-nums">
+          <table className="w-full table-fixed text-start text-xs tabular-nums sm:text-sm">
             <caption className="pb-3 text-start text-base font-medium">
               {m.comparison} · <bdi dir="ltr">{result.angle}</bdi>
             </caption>
@@ -232,7 +241,7 @@ export default function ShutterAngleCalculator({
                     key={label}
                     scope="col"
                     className={
-                      (i ? "text-end" : "w-1/5 text-start") +
+                      (i ? "text-end" : "w-1/6 text-start") +
                       " pb-2 font-medium"
                     }
                   >

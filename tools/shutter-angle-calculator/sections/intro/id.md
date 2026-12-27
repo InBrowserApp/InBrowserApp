@@ -17,6 +17,6 @@ Sudut lebih kecil mengurangi buram gerak dan cahaya yang masuk. Pada laju bingka
 
 ## Laju bingkai pecahan
 
-Prasetel 23,976, 29,97, dan 59,94 fps menggunakan `24000/1001`, `30000/1001`, dan `60000/1001` fps. Laju bingkai kustom menggunakan angka yang Anda masukkan. Misalnya, 180° pada prasetel 23,976 menghasilkan sekitar `1/47.952` detik.
+Prasetel 23,976, 29,97, dan 59,94 fps menggunakan `24000/1001`, `30000/1001`, dan `60000/1001` fps. Laju bingkai kustom menggunakan angka yang Anda masukkan. Misalnya, 180° pada prasetel 23,976 menghasilkan sekitar `1/47,952` detik.
 
 Gunakan [kalkulator kode waktu SMPTE](/id/tools/timecode-calculator/) untuk mengubah nomor bingkai menjadi posisi pada linimasa. Jika gambar terlalu terang pada kecepatan rana pilihan Anda, [kalkulator filter ND](/id/tools/nd-filter-calculator/) menunjukkan jumlah cahaya yang diteruskan filter.

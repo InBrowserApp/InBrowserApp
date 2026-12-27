@@ -7,7 +7,7 @@
   "speed": "Tốc độ màn trập",
   "time": "Thời gian phơi sáng",
   "duration": "Thời lượng khung hình",
-  "hint": "Nhập phân số hoặc số giây, chẳng hạn 1/50 hoặc 0.02.",
+  "hint": "Nhập phân số hoặc số giây, chẳng hạn 1/50 hoặc 0,02.",
   "ntsc": "Thiết lập này dùng {rate} fps.",
   "rateError": "Nhập tốc độ khung hình từ 1 đến 100000 fps, không dùng dấu phân cách hàng nghìn.",
   "angleError": "Nhập góc lớn hơn 0° và không quá 360°.",

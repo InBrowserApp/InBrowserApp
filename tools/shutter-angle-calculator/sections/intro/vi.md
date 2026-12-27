@@ -17,6 +17,6 @@ Góc nhỏ hơn làm giảm nhòe chuyển động và lượng ánh sáng đi v
 
 ## Tốc độ khung hình phân số
 
-Các mức 23,976, 29,97 và 59,94 fps lần lượt dùng `24000/1001`, `30000/1001` và `60000/1001` fps. Tốc độ khung hình tùy chỉnh dùng đúng số bạn nhập. Ví dụ, 180° ở mức 23,976 cho khoảng `1/47.952` giây.
+Các mức 23,976, 29,97 và 59,94 fps lần lượt dùng `24000/1001`, `30000/1001` và `60000/1001` fps. Tốc độ khung hình tùy chỉnh dùng đúng số bạn nhập. Ví dụ, 180° ở mức 23,976 cho khoảng `1/47,952` giây.
 
 Dùng [công cụ tính mã thời gian SMPTE](/vi/tools/timecode-calculator/) để chuyển số khung hình thành vị trí trên dòng thời gian. Nếu hình quá sáng ở tốc độ màn trập đã chọn, [công cụ tính kính lọc ND](/vi/tools/nd-filter-calculator/) cho biết lượng ánh sáng đi qua kính lọc.

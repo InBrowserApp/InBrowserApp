@@ -33,24 +33,42 @@ export const initial: Settings = {
   custom: "",
   mode: "angle",
   angle: "180",
-  speed: "1/50",
+  speed: "",
 }
 
 function read(raw: string, lang: string) {
   if (raw.length > 20 || /e/i.test(raw)) return
-  const parsed = parseDecimalText(raw.trim(), lang, { allowGrouping: false })
+  const parsed = parseDecimalText(raw, lang, { allowGrouping: false })
   if (parsed.kind !== "valid") return
   const value = new D(parsed.value)
   return value.gt(0) ? value : undefined
 }
 
 export function calculate(input: Settings, lang: string) {
-  const { mode, rate, custom } = input
+  const { rate, custom } = input
   const ntsc = fractional[rate]
   const fps = rate === "custom" ? read(custom, lang) : new D(ntsc ?? rate)
   if (!fps || fps.lt(1) || fps.gt(100000))
-    return { error: custom.trim() ? "rateError" : "empty" } as const
+    return {
+      result: undefined,
+      speeds: [],
+      error: custom.trim() ? "rateError" : "empty",
+    } as const
   const scale = ntsc ? 1001 : 1
+  const min = fps.div(scale).ceil().toNumber()
+  const choices =
+    min > 240
+      ? [min, min * 2, min * 4, min * 8]
+      : [48, 50, 60, 96, 100, 120, 200, 240, 480, 960, 1920]
+  const speeds = choices
+    .filter((n) => n >= min)
+    .slice(0, 4)
+    .map((n) => "1/" + n)
+  return { speeds, ...convert(input, lang, fps, scale) }
+}
+
+function convert(input: Settings, lang: string, fps: Decimal, scale: number) {
+  const { mode, rate, custom } = input
   const value = input[mode].trim()
   if (!value) return { error: "empty" } as const
   let angle: Decimal
@@ -96,7 +114,12 @@ export function calculate(input: Settings, lang: string) {
       duration: format(new D(scale).mul(1000).div(fps)) + " ms",
       angle: format(angle) + "°",
       degrees: angle.toNumber(),
-      fps: ntsc ? ntsc + "/1001" : rate === "custom" ? custom.trim() : rate,
+      fps:
+        scale === 1001
+          ? fps.toString() + "/1001"
+          : rate === "custom"
+            ? custom.trim()
+            : rate,
       comparison: [24, 25, 30, 50, 60, 120]
         .filter((n) => !fps.eq(n * scale))
         .map((n) => ({ rate: n, ...settingsAt(new D(n), 1) })),
