@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Välj RIS-fil",
+  "changeFile": "Byt fil",
+  "dropHint": "Släpp en referensexport här",
+  "privacy": "Dina referenser stannar i webbläsaren.",
+  "example": "Prova ett exempel",
+  "clear": "Rensa",
+  "download": "Ladda ner CSV",
+  "busy": "Läser referenser…",
+  "error": "Kunde inte läsa filen. Välj en RIS-export i UTF-8.",
+  "large": "Filen överstiger 10 MiB eller tabellen överstiger en miljon celler. Exportera färre referenser åt gången.",
+  "invalid": "Kontrollera RIS-formatet. Varje referens måste börja med TY och sluta med ER.",
+  "total": "Referenser",
+  "columns": "Kolumner",
+  "preview": "Förhandsvisningen visar några fält från de första 10 referenserna. CSV-filen innehåller alla poster och taggar.",
+  "type": "Typ",
+  "title": "Titel",
+  "authors": "Författare",
+  "year": "Publiceringsdatum",
+  "sampleArticle": "Kartläggning av stadsparker",
+  "sampleBook": "En guide till öppna kartor"
+}

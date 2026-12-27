@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Wybierz plik RIS",
+  "changeFile": "Zmień plik",
+  "dropHint": "Upuść tutaj eksport bibliografii",
+  "privacy": "Twoje opisy pozostają w tej przeglądarce.",
+  "example": "Wypróbuj przykład",
+  "clear": "Wyczyść",
+  "download": "Pobierz CSV",
+  "busy": "Odczytywanie opisów…",
+  "error": "Nie udało się odczytać pliku. Wybierz eksport RIS w UTF-8.",
+  "large": "Plik przekracza 10 MiB lub tabela przekracza milion komórek. Eksportuj mniej opisów naraz.",
+  "invalid": "Sprawdź format RIS. Każdy opis musi zaczynać się od TY i kończyć na ER.",
+  "total": "Opisy",
+  "columns": "Kolumny",
+  "preview": "Podgląd pokazuje część pól z pierwszych 10 pozycji. CSV zawiera wszystkie rekordy i znaczniki.",
+  "type": "Typ",
+  "title": "Tytuł",
+  "authors": "Autorzy",
+  "year": "Data publikacji",
+  "sampleArticle": "Mapowanie parków miejskich",
+  "sampleBook": "Przewodnik po otwartych mapach"
+}

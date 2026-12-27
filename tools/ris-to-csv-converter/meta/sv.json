@@ -1,0 +1,4 @@
+{
+  "name": "RIS till CSV",
+  "description": "Konvertera RIS-referenser till CSV för Excel eller Google Kalkylark. Behåll författare, titlar, sammanfattningar, nyckelord, DOI och egna taggar på en rad per referens."
+}

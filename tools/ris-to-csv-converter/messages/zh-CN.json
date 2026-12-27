@@ -1,0 +1,22 @@
+{
+  "chooseFile": "选择 RIS 文件",
+  "changeFile": "更换文件",
+  "dropHint": "将导出的文献文件拖到这里",
+  "privacy": "文献仅在当前浏览器中处理。",
+  "example": "试用示例",
+  "clear": "清空",
+  "download": "下载 CSV",
+  "busy": "正在读取文献…",
+  "error": "无法读取文件，请选择 UTF-8 编码的 RIS 文件。",
+  "large": "文件超过 10 MiB 或表格超过 100 万个单元格。请分批导出文献。",
+  "invalid": "请检查 RIS 格式。每条文献必须以 TY 开头、以 ER 结束。",
+  "total": "文献数",
+  "columns": "列数",
+  "preview": "仅预览前 10 条文献的部分字段。CSV 包含所有文献记录和标签。",
+  "type": "类型",
+  "title": "标题",
+  "authors": "作者",
+  "year": "出版日期",
+  "sampleArticle": "城市公园制图",
+  "sampleBook": "开放地图指南"
+}

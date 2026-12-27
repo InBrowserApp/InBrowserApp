@@ -5538,6 +5538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "ripemd320-hash-text-or-file",
   },
   {
+    category: "spreadsheet",
+    name: "محول RIS إلى CSV",
+    slug: "ris-to-csv-converter",
+  },
+  {
     category: "finance",
     name: "حاسبة عائد الإنفاق الإعلاني (ROAS)",
     slug: "roas-calculator",

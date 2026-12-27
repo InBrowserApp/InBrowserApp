@@ -1,0 +1,4 @@
+{
+  "name": "RIS’ten CSV’ye Dönüştürücü",
+  "description": "RIS kaynaklarını Excel veya Google Sheets için CSV’ye dönüştürün. Yazarları, başlıkları, özetleri, anahtar kelimeleri, DOI’leri ve özel etiketleri kaynak başına bir satırda tutun."
+}

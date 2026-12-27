@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Escolher arquivo RIS",
+  "changeFile": "Alterar arquivo",
+  "dropHint": "Solte uma exportação de referências aqui",
+  "privacy": "Suas referências permanecem neste navegador.",
+  "example": "Experimentar um exemplo",
+  "clear": "Limpar",
+  "download": "Baixar CSV",
+  "busy": "Lendo referências…",
+  "error": "Não foi possível ler o arquivo. Escolha uma exportação RIS em UTF-8.",
+  "large": "O arquivo excede 10 MiB ou a tabela excede um milhão de células. Exporte menos referências por vez.",
+  "invalid": "Confira o formato RIS. Toda referência deve começar com TY e terminar com ER.",
+  "total": "Referências",
+  "columns": "Colunas",
+  "preview": "A prévia mostra alguns campos das 10 primeiras referências. O CSV inclui todos os registros e etiquetas.",
+  "type": "Tipo",
+  "title": "Título",
+  "authors": "Autores",
+  "year": "Data de publicação",
+  "sampleArticle": "Mapeando parques urbanos",
+  "sampleBook": "Guia de mapas abertos"
+}

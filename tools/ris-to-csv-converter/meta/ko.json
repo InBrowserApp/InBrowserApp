@@ -1,0 +1,4 @@
+{
+  "name": "RIS를 CSV로 변환",
+  "description": "RIS 참고문헌을 Excel 또는 Google Sheets용 CSV로 변환합니다. 저자, 제목, 초록, 키워드, DOI와 사용자 태그를 참고문헌당 한 행에 보관합니다."
+}

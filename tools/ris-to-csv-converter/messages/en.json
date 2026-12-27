@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Choose RIS file",
+  "changeFile": "Change file",
+  "dropHint": "Drop a reference export here",
+  "privacy": "Your references stay in this browser.",
+  "example": "Try an example",
+  "clear": "Clear",
+  "download": "Download CSV",
+  "busy": "Reading references…",
+  "error": "Could not read this file. Choose a UTF-8 RIS export.",
+  "large": "The file exceeds 10 MiB or the table exceeds one million cells. Export fewer references at a time.",
+  "invalid": "Check the RIS format. Every reference must start with TY and end with ER.",
+  "total": "References",
+  "columns": "Columns",
+  "preview": "The preview shows a few fields from up to 10 references. The CSV includes all records and tags.",
+  "type": "Type",
+  "title": "Title",
+  "authors": "Authors",
+  "year": "Publication date",
+  "sampleArticle": "Mapping city parks",
+  "sampleBook": "A guide to open maps"
+}

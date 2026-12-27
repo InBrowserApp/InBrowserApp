@@ -1,0 +1,4 @@
+{
+  "name": "RIS 轉 CSV 工具",
+  "description": "將 RIS 參考文獻轉成 Excel 或 Google 試算表用的 CSV，每筆保留作者、標題、摘要、關鍵字、DOI 及自訂標籤。"
+}

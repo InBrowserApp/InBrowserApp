@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Scegli file RIS",
+  "changeFile": "Cambia file",
+  "dropHint": "Rilascia qui un’esportazione di riferimenti",
+  "privacy": "I riferimenti rimangono in questo browser.",
+  "example": "Prova un esempio",
+  "clear": "Cancella",
+  "download": "Scarica CSV",
+  "busy": "Lettura riferimenti…",
+  "error": "Impossibile leggere il file. Scegli un’esportazione RIS in UTF-8.",
+  "large": "Il file supera 10 MiB o la tabella supera un milione di celle. Esporta meno riferimenti alla volta.",
+  "invalid": "Controlla il formato RIS. Ogni riferimento deve iniziare con TY e terminare con ER.",
+  "total": "Riferimenti",
+  "columns": "Colonne",
+  "preview": "L’anteprima mostra alcuni campi dei primi 10 riferimenti. Il CSV include tutti i record e i tag.",
+  "type": "Tipo",
+  "title": "Titolo",
+  "authors": "Autori",
+  "year": "Data di pubblicazione",
+  "sampleArticle": "Mappare i parchi cittadini",
+  "sampleBook": "Guida alle mappe aperte"
+}

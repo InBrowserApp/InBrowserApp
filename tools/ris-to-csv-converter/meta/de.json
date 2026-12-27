@@ -1,0 +1,4 @@
+{
+  "name": "RIS in CSV umwandeln",
+  "description": "Wandle RIS-Literaturdaten in CSV für Excel oder Google Tabellen um. Jede Quelle erhält eine Zeile mit Autoren, Titel, Abstract, Schlagwörtern, DOI und eigenen Feldern."
+}

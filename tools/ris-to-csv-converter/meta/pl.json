@@ -1,0 +1,4 @@
+{
+  "name": "Konwerter RIS na CSV",
+  "description": "Przekształć opisy bibliograficzne RIS w CSV dla Excela lub Google Sheets. Zachowaj autorów, tytuły, abstrakty, słowa kluczowe, DOI i własne znaczniki w jednym wierszu na rekord."
+}

@@ -1,0 +1,22 @@
+{
+  "chooseFile": "RIS dosyası seç",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": "Kaynakça dışa aktarımını buraya bırakın",
+  "privacy": "Kaynaklarınız bu tarayıcıda kalır.",
+  "example": "Örneği deneyin",
+  "clear": "Temizle",
+  "download": "CSV indir",
+  "busy": "Kaynaklar okunuyor…",
+  "error": "Dosya okunamadı. UTF-8 RIS dışa aktarımı seçin.",
+  "large": "Dosya 10 MiB sınırını veya tablo bir milyon hücreyi aşıyor. Bir seferde daha az kaynak dışa aktarın.",
+  "invalid": "RIS biçimini kontrol edin. Her kaynak TY ile başlamalı ve ER ile bitmelidir.",
+  "total": "Kaynaklar",
+  "columns": "Sütunlar",
+  "preview": "Önizlemede ilk 10 kaydın bazı alanları gösterilir. CSV tüm kayıtları ve etiketleri içerir.",
+  "type": "Tür",
+  "title": "Başlık",
+  "authors": "Yazarlar",
+  "year": "Yayın tarihi",
+  "sampleArticle": "Kent parklarının haritalanması",
+  "sampleBook": "Açık haritalar rehberi"
+}

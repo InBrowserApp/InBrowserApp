@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Velg RIS-fil",
+  "changeFile": "Bytt fil",
+  "dropHint": "Slipp en referanseeksport her",
+  "privacy": "Referansene blir i nettleseren.",
+  "example": "Prøv et eksempel",
+  "clear": "Tøm",
+  "download": "Last ned CSV",
+  "busy": "Leser referanser…",
+  "error": "Kunne ikke lese filen. Velg en RIS-eksport i UTF-8.",
+  "large": "Filen overstiger 10 MiB eller tabellen overstiger én million celler. Eksporter færre referanser om gangen.",
+  "invalid": "Sjekk RIS-formatet. Hver referanse må begynne med TY og slutte med ER.",
+  "total": "Referanser",
+  "columns": "Kolonner",
+  "preview": "Forhåndsvisningen viser noen felt fra de første 10 referansene. CSV-filen inneholder alle poster og tagger.",
+  "type": "Type",
+  "title": "Tittel",
+  "authors": "Forfattere",
+  "year": "Publiseringsdato",
+  "sampleArticle": "Kartlegging av byparker",
+  "sampleBook": "En guide til åpne kart"
+}

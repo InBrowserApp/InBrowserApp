@@ -1,0 +1,4 @@
+{
+  "name": "Convertir RIS en CSV",
+  "description": "Convertissez les références RIS en CSV pour Excel ou Google Sheets. Conservez les auteurs, titres, résumés, mots-clés, DOI et champs personnalisés sur une ligne par référence."
+}
