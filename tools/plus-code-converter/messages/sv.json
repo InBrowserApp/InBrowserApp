@@ -1,0 +1,22 @@
+{
+  "encode": "Koordinater till kod",
+  "decode": "Kod till koordinater",
+  "point": "Latitud, longitud",
+  "hint": "Använd decimalgrader med latitud först. Vid decimaltecken med komma skiljer du värdena med semikolon.",
+  "code": "Plus Code",
+  "alphabet": "Ange koden med plustecknet. Utelämna ortnamn.",
+  "reference": "Närliggande latitud, longitud",
+  "nearby": "En kort kod återkommer på olika platser. Ange koordinater nära den avsedda platsen och kontrollera det återställda området.",
+  "length": "Kodlängd utan plustecken",
+  "example": "Prova exempel",
+  "clear": "Rensa",
+  "center": "Cellens mittpunkt",
+  "southwest": "Sydvästra hörnet",
+  "northeast": "Nordöstra hörnet",
+  "empty": "Ange en plats för att se fullständig Plus Code och cellkoordinater.",
+  "invalidPoint": "Använd latitud från −90 till 90 och longitud från −180 till 180.",
+  "invalidCode": "Kontrollera tecken, utfyllnad och plustecknets position.",
+  "copy": "Kopiera",
+  "copied": "Kopierat",
+  "failed": "Kunde inte kopiera"
+}

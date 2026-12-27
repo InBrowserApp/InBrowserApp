@@ -93382,6 +93382,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "plus-code-converter",
+    language: "ar",
+  },
+  {
+    slug: "plus-code-converter",
+    language: "de",
+  },
+  {
+    slug: "plus-code-converter",
+    language: "en",
+  },
+  {
+    slug: "plus-code-converter",
+    language: "es",
+  },
+  {
+    slug: "plus-code-converter",
+    language: "fr",
+  },
+  {
+    slug: "plus-code-converter",
+    language: "he",
+  },
+  {
+    slug: "plus-code-converter",
+    language: "hi",
+  },
+  {
+    slug: "plus-code-converter",
+    language: "id",
+  },
+  {
+    slug: "plus-code-converter",
+    language: "it",
+  },
+  {
+    slug: "plus-code-converter",
+    language: "ja",
+  },
+  {
+    slug: "plus-code-converter",
+    language: "ko",
+  },
+  {
+    slug: "plus-code-converter",
+    language: "ms",
+  },
+  {
+    slug: "plus-code-converter",
+    language: "nl",
+  },
+  {
+    slug: "plus-code-converter",
+    language: "no",
+  },
+  {
+    slug: "plus-code-converter",
+    language: "pl",
+  },
+  {
+    slug: "plus-code-converter",
+    language: "pt",
+  },
+  {
+    slug: "plus-code-converter",
+    language: "ru",
+  },
+  {
+    slug: "plus-code-converter",
+    language: "sv",
+  },
+  {
+    slug: "plus-code-converter",
+    language: "th",
+  },
+  {
+    slug: "plus-code-converter",
+    language: "tr",
+  },
+  {
+    slug: "plus-code-converter",
+    language: "vi",
+  },
+  {
+    slug: "plus-code-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "plus-code-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "ply-to-stl-obj-converter",
     language: "ar",
   },

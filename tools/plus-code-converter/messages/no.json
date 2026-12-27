@@ -1,0 +1,22 @@
+{
+  "encode": "Koordinater til kode",
+  "decode": "Kode til koordinater",
+  "point": "Breddegrad, lengdegrad",
+  "hint": "Bruk desimalgrader med breddegrad først. Ved desimalkomma skilles verdiene med semikolon.",
+  "code": "Plus Code",
+  "alphabet": "Oppgi koden med plusstegnet. Utelat stedsnavn.",
+  "reference": "Nærliggende breddegrad, lengdegrad",
+  "nearby": "En kort kode gjentas på ulike steder. Oppgi koordinater nær ønsket sted og kontroller området som gjenopprettes.",
+  "length": "Kodelengde uten plusstegnet",
+  "example": "Prøv eksempel",
+  "clear": "Tøm",
+  "center": "Cellens sentrum",
+  "southwest": "Sørvestre hjørne",
+  "northeast": "Nordøstre hjørne",
+  "empty": "Oppgi et sted for å se full Plus Code og cellekoordinater.",
+  "invalidPoint": "Bruk breddegrad fra −90 til 90 og lengdegrad fra −180 til 180.",
+  "invalidCode": "Kontroller tegn, utfylling og plassering av plusstegnet.",
+  "copy": "Kopier",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

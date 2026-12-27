@@ -1,0 +1,22 @@
+{
+  "encode": "Coördinaten naar code",
+  "decode": "Code naar coördinaten",
+  "point": "Breedtegraad, lengtegraad",
+  "hint": "Gebruik decimale graden met de breedtegraad eerst. Scheid waarden met een puntkomma bij decimale komma’s.",
+  "code": "Plus Code",
+  "alphabet": "Voer de code in met het plusteken. Laat plaatsnamen weg.",
+  "reference": "Nabije breedtegraad, lengtegraad",
+  "nearby": "Een korte code komt op meerdere plaatsen voor. Vul coördinaten dicht bij de bedoelde locatie in en controleer het herstelde gebied.",
+  "length": "Codelengte zonder plusteken",
+  "example": "Voorbeeld proberen",
+  "clear": "Wissen",
+  "center": "Middelpunt van cel",
+  "southwest": "Zuidwesthoek",
+  "northeast": "Noordoosthoek",
+  "empty": "Vul een locatie in voor de volledige Plus Code en celcoördinaten.",
+  "invalidPoint": "Gebruik breedtegraad van −90 tot 90 en lengtegraad van −180 tot 180.",
+  "invalidCode": "Controleer tekens, opvulling en positie van het plusteken.",
+  "copy": "Kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

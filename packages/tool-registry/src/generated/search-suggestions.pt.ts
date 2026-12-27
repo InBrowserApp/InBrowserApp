@@ -5078,6 +5078,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "plot-digitizer",
   },
   {
+    category: "geo",
+    name: "Conversor de Plus Code",
+    slug: "plus-code-converter",
+  },
+  {
     category: "3d-cad",
     name: "Conversor de PLY para STL ou OBJ",
     slug: "ply-to-stl-obj-converter",

@@ -1,0 +1,22 @@
+{
+  "encode": "Coordenadas a código",
+  "decode": "Código a coordenadas",
+  "point": "Latitud, longitud",
+  "hint": "Usa grados decimales y escribe primero la latitud. Con comas decimales separa los valores con punto y coma.",
+  "code": "Plus Code",
+  "alphabet": "Introduce el código con su signo +. Omite nombres de lugares.",
+  "reference": "Latitud, longitud cercanas",
+  "nearby": "Un código corto se repite en distintos lugares. Introduce coordenadas cercanas al destino y comprueba la zona recuperada.",
+  "length": "Longitud del código sin el signo +",
+  "example": "Probar ejemplo",
+  "clear": "Borrar",
+  "center": "Centro de la celda",
+  "southwest": "Esquina suroeste",
+  "northeast": "Esquina noreste",
+  "empty": "Introduce una ubicación para ver el Plus Code completo y las coordenadas de la celda.",
+  "invalidPoint": "Usa latitud de −90 a 90 y longitud de −180 a 180.",
+  "invalidCode": "Comprueba caracteres, relleno y posición del signo +.",
+  "copy": "Copiar",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

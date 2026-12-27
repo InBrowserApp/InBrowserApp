@@ -5078,6 +5078,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "plot-digitizer",
   },
   {
+    category: "geo",
+    name: "เครื่องแปลง Plus Code",
+    slug: "plus-code-converter",
+  },
+  {
     category: "3d-cad",
     name: "โปรแกรมแปลง PLY เป็น STL หรือ OBJ",
     slug: "ply-to-stl-obj-converter",

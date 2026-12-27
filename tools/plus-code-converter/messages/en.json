@@ -1,0 +1,22 @@
+{
+  "encode": "Coordinates to code",
+  "decode": "Code to coordinates",
+  "point": "Latitude, longitude",
+  "hint": "Use decimal degrees, latitude first. For decimal commas, separate the values with a semicolon.",
+  "code": "Plus Code",
+  "alphabet": "Enter the code with its + sign. Leave out place names.",
+  "reference": "Nearby latitude, longitude",
+  "nearby": "A short code repeats in different places. Enter coordinates close to the intended location and check the recovered area.",
+  "length": "Code length without the + sign",
+  "example": "Try example",
+  "clear": "Clear",
+  "center": "Cell center",
+  "southwest": "Southwest corner",
+  "northeast": "Northeast corner",
+  "empty": "Enter a location to see its full Plus Code and cell coordinates.",
+  "invalidPoint": "Use latitude from −90 to 90 and longitude from −180 to 180.",
+  "invalidCode": "Check the characters, padding and position of the + sign.",
+  "copy": "Copy",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

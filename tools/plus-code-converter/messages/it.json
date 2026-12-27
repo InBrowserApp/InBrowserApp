@@ -1,0 +1,22 @@
+{
+  "encode": "Coordinate in codice",
+  "decode": "Codice in coordinate",
+  "point": "Latitudine, longitudine",
+  "hint": "Usa gradi decimali, prima la latitudine. Con le virgole decimali separa i valori con un punto e virgola.",
+  "code": "Plus Code",
+  "alphabet": "Inserisci il codice con il segno +. Ometti i nomi dei luoghi.",
+  "reference": "Latitudine, longitudine vicine",
+  "nearby": "Un codice breve si ripete in luoghi diversi. Inserisci coordinate vicine alla posizione desiderata e verifica l’area recuperata.",
+  "length": "Lunghezza del codice senza il segno +",
+  "example": "Prova esempio",
+  "clear": "Cancella",
+  "center": "Centro della cella",
+  "southwest": "Angolo sud-ovest",
+  "northeast": "Angolo nord-est",
+  "empty": "Inserisci una posizione per vedere il Plus Code completo e le coordinate della cella.",
+  "invalidPoint": "Usa latitudine da −90 a 90 e longitudine da −180 a 180.",
+  "invalidCode": "Controlla caratteri, riempimento e posizione del segno +.",
+  "copy": "Copia",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

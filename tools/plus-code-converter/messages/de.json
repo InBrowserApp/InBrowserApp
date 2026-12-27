@@ -1,0 +1,22 @@
+{
+  "encode": "Koordinaten zu Code",
+  "decode": "Code zu Koordinaten",
+  "point": "Breitengrad, Längengrad",
+  "hint": "Verwende Dezimalgrad und gib zuerst den Breitengrad ein. Bei Dezimalkommas trenne die Werte mit einem Semikolon.",
+  "code": "Plus Code",
+  "alphabet": "Gib den Code mit Pluszeichen ein. Ortsnamen weglassen.",
+  "reference": "Naher Breitengrad, Längengrad",
+  "nearby": "Ein Kurzcode kommt an verschiedenen Orten vor. Gib Koordinaten nahe dem gewünschten Ort ein und prüfe den wiederhergestellten Bereich.",
+  "length": "Codelänge ohne Pluszeichen",
+  "example": "Beispiel ausprobieren",
+  "clear": "Leeren",
+  "center": "Zellmittelpunkt",
+  "southwest": "Südwestecke",
+  "northeast": "Nordostecke",
+  "empty": "Gib einen Ort ein, um den vollständigen Plus Code und die Zellkoordinaten zu sehen.",
+  "invalidPoint": "Verwende Breitengrade von −90 bis 90 und Längengrade von −180 bis 180.",
+  "invalidCode": "Prüfe Zeichen, Auffüllung und Position des Pluszeichens.",
+  "copy": "Kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

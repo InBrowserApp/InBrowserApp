@@ -1,0 +1,22 @@
+{
+  "encode": "Coordenadas para código",
+  "decode": "Código para coordenadas",
+  "point": "Latitude, longitude",
+  "hint": "Use graus decimais com a latitude primeiro. Com vírgulas decimais, separe os valores com ponto e vírgula.",
+  "code": "Plus Code",
+  "alphabet": "Informe o código com o sinal +. Não inclua nomes de lugares.",
+  "reference": "Latitude, longitude próximas",
+  "nearby": "Um código curto se repete em lugares diferentes. Informe coordenadas próximas ao local desejado e confira a área recuperada.",
+  "length": "Comprimento do código sem o sinal +",
+  "example": "Experimentar exemplo",
+  "clear": "Limpar",
+  "center": "Centro da célula",
+  "southwest": "Canto sudoeste",
+  "northeast": "Canto nordeste",
+  "empty": "Informe um local para ver o Plus Code completo e as coordenadas da célula.",
+  "invalidPoint": "Use latitude de −90 a 90 e longitude de −180 a 180.",
+  "invalidCode": "Confira caracteres, preenchimento e posição do sinal +.",
+  "copy": "Copiar",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

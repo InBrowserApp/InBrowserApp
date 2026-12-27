@@ -1,0 +1,4 @@
+{
+  "name": "Convertidor de Plus Code",
+  "description": "Convierte coordenadas GPS a Plus Code o decodifica un código a latitud, longitud y límites de celda. Recupera un código corto con un punto cercano de referencia."
+}

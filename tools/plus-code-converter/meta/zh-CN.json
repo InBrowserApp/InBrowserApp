@@ -1,0 +1,4 @@
+{
+  "name": "Plus Code 转换器",
+  "description": "将 GPS 坐标转换为 Plus Code，或解码为纬度、经度和网格边界。使用附近参考点恢复短 Plus Code。"
+}

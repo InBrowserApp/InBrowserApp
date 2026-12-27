@@ -132210,6 +132210,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "plus-code-converter",
+    category: "geo",
+    icon: "map",
+    tags: [
+      "Plus Code",
+      "Open Location Code",
+      "OLC",
+      "Google Maps Plus Codes",
+      "coordinates",
+      "latitude longitude",
+      "short code",
+      "GPS",
+    ],
+    locales: {
+      ar: {
+        name: "محول Plus Code",
+        description:
+          "حوّل إحداثيات GPS إلى Plus Code أو استخرج خط العرض والطول وحدود الخلية. استعد الرمز المختصر بنقطة مرجعية قريبة.",
+      },
+      de: {
+        name: "Plus-Code-Konverter",
+        description:
+          "Wandle GPS-Koordinaten in einen Plus Code um oder dekodiere ihn in Breiten- und Längengrad sowie Zellgrenzen. Stelle einen Kurzcode mit einem nahen Referenzpunkt wieder her.",
+      },
+      en: {
+        name: "Plus Code Converter",
+        description:
+          "Convert GPS coordinates to a Plus Code or decode one to latitude, longitude and cell bounds. Recover a short Plus Code with a nearby reference point.",
+      },
+      es: {
+        name: "Convertidor de Plus Code",
+        description:
+          "Convierte coordenadas GPS a Plus Code o decodifica un código a latitud, longitud y límites de celda. Recupera un código corto con un punto cercano de referencia.",
+      },
+      fr: {
+        name: "Convertisseur Plus Code",
+        description:
+          "Convertissez des coordonnées GPS en Plus Code ou décodez un code en latitude, longitude et limites de cellule. Rétablissez un code court avec un point proche.",
+      },
+      he: {
+        name: "ממיר Plus Code",
+        description:
+          "המירו קואורדינטות GPS ל־Plus Code או פענחו קוד לקו רוחב, קו אורך וגבולות התא. שחזרו קוד קצר עם נקודת ייחוס קרובה.",
+      },
+      hi: {
+        name: "Plus Code कन्वर्टर",
+        description:
+          "GPS निर्देशांक को Plus Code में बदलें या कोड से अक्षांश, देशांतर और सेल सीमाएँ निकालें। पास के संदर्भ से छोटा कोड पूरा करें।",
+      },
+      id: {
+        name: "Konverter Plus Code",
+        description:
+          "Ubah koordinat GPS menjadi Plus Code atau uraikan kode menjadi lintang, bujur, dan batas sel. Pulihkan kode pendek dengan titik acuan dekat.",
+      },
+      it: {
+        name: "Convertitore Plus Code",
+        description:
+          "Converti coordinate GPS in Plus Code o decodifica un codice in latitudine, longitudine e limiti della cella. Recupera un codice breve con un punto di riferimento vicino.",
+      },
+      ja: {
+        name: "プラスコード変換ツール",
+        description:
+          "GPS座標をプラスコードに変換し、コードから緯度、経度、セルの境界を求めます。近くの参照点を使って短いプラスコードを復元できます。",
+      },
+      ko: {
+        name: "플러스 코드 변환기",
+        description:
+          "GPS 좌표를 플러스 코드로 변환하거나 코드를 위도, 경도 및 셀 경계로 디코딩합니다. 가까운 기준점으로 짧은 플러스 코드를 복원하세요.",
+      },
+      ms: {
+        name: "Penukar Plus Code",
+        description:
+          "Tukar koordinat GPS kepada Plus Code atau nyahkod kepada latitud, longitud dan sempadan sel. Pulihkan kod pendek dengan titik rujukan berdekatan.",
+      },
+      nl: {
+        name: "Plus Code-converter",
+        description:
+          "Zet GPS-coördinaten om naar een Plus Code of decodeer een code naar breedtegraad, lengtegraad en celgrenzen. Herstel een korte code met een nabij referentiepunt.",
+      },
+      no: {
+        name: "Plus Code-konverterer",
+        description:
+          "Konverter GPS-koordinater til Plus Code eller dekod en kode til breddegrad, lengdegrad og cellegrenser. Gjenopprett en kort kode med et nærliggende referansepunkt.",
+      },
+      pl: {
+        name: "Konwerter Plus Code",
+        description:
+          "Przekształć współrzędne GPS na Plus Code lub dekoduj kod do szerokości, długości i granic komórki. Odtwórz krótki Plus Code za pomocą pobliskiego punktu odniesienia.",
+      },
+      pt: {
+        name: "Conversor de Plus Code",
+        description:
+          "Converta coordenadas GPS em Plus Code ou decodifique um código em latitude, longitude e limites da célula. Recupere um código curto com um ponto de referência próximo.",
+      },
+      ru: {
+        name: "Конвертер Plus Code",
+        description:
+          "Преобразуйте GPS-координаты в Plus Code или декодируйте код в широту, долготу и границы ячейки. Восстановите короткий Plus Code по близкой опорной точке.",
+      },
+      sv: {
+        name: "Plus Code-omvandlare",
+        description:
+          "Omvandla GPS-koordinater till en Plus Code eller avkoda en kod till latitud, longitud och cellgränser. Återställ en kort kod med en närliggande referenspunkt.",
+      },
+      th: {
+        name: "เครื่องแปลง Plus Code",
+        description:
+          "แปลงพิกัด GPS เป็น Plus Code หรือถอดรหัสเป็นละติจูด ลองจิจูด และขอบเขตเซลล์ กู้รหัสสั้นด้วยจุดอ้างอิงใกล้เคียง",
+      },
+      tr: {
+        name: "Plus Code Dönüştürücü",
+        description:
+          "GPS koordinatlarını Plus Code biçimine dönüştürün veya kodu enlem, boylam ve hücre sınırlarına çözün. Yakındaki bir referans noktasıyla kısa Plus Code değerini tamamlayın.",
+      },
+      vi: {
+        name: "Công cụ chuyển đổi Plus Code",
+        description:
+          "Chuyển tọa độ GPS thành Plus Code hoặc giải mã thành vĩ độ, kinh độ và ranh giới ô. Khôi phục mã ngắn bằng điểm tham chiếu gần đó.",
+      },
+      "zh-CN": {
+        name: "Plus Code 转换器",
+        description:
+          "将 GPS 坐标转换为 Plus Code，或解码为纬度、经度和网格边界。使用附近参考点恢复短 Plus Code。",
+      },
+      "zh-TW": {
+        name: "Plus Code 轉換器",
+        description:
+          "將 GPS 座標轉換為 Plus Code，或解碼為緯度、經度和網格邊界。使用附近參考點還原短 Plus Code。",
+      },
+    },
+  },
+  {
     slug: "ply-to-stl-obj-converter",
     category: "3d-cad",
     icon: "arrow-left-right",

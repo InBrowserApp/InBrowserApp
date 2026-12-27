@@ -1,0 +1,22 @@
+{
+  "encode": "Koordinattan koda",
+  "decode": "Koddan koordinata",
+  "point": "Enlem, boylam",
+  "hint": "Ondalık derece kullanın ve önce enlemi girin. Ondalık virgül kullanırken değerleri noktalı virgülle ayırın.",
+  "code": "Plus Code",
+  "alphabet": "Kodu + işaretiyle girin. Yer adlarını eklemeyin.",
+  "reference": "Yakındaki enlem, boylam",
+  "nearby": "Kısa kod farklı yerlerde tekrar eder. Hedef konuma yakın koordinatları girin ve tamamlanan alanı kontrol edin.",
+  "length": "+ işareti hariç kod uzunluğu",
+  "example": "Örneği dene",
+  "clear": "Temizle",
+  "center": "Hücre merkezi",
+  "southwest": "Güneybatı köşesi",
+  "northeast": "Kuzeydoğu köşesi",
+  "empty": "Tam Plus Code ve hücre koordinatlarını görmek için konum girin.",
+  "invalidPoint": "Enlemi −90 ile 90, boylamı −180 ile 180 arasında girin.",
+  "invalidCode": "Karakterleri, dolguyu ve + işaretinin konumunu kontrol edin.",
+  "copy": "Kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}
