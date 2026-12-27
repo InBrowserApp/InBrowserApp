@@ -5753,6 +5753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pto-maximizer",
   },
   {
+    category: "finance",
+    name: "Generatore di ordini di acquisto",
+    slug: "purchase-order-generator",
+  },
+  {
     category: "web",
     name: "Convertitore di PX, REM ed EM",
     slug: "px-rem-em-converter",

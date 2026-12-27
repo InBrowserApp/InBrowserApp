@@ -1,0 +1,17 @@
+{
+  "title": "Bestellung",
+  "documentDetails": "Bestelldaten",
+  "number": "Bestellungsnummer",
+  "issueDate": "Bestelldatum",
+  "dueDate": "Gewünschtes Lieferdatum",
+  "seller": "Lieferant",
+  "customer": "Käufer",
+  "shipTo": "Lieferadresse",
+  "notes": "Bedingungen und Hinweise (optional)",
+  "notesHeading": "Bedingungen und Hinweise",
+  "amountDue": "Gesamtbetrag der Bestellung",
+  "preview": "Vorschau der Bestellung",
+  "readyHint": "Gib zum Drucken Bestellungsnummer, Bestelldatum, Lieferant, Käufer und mindestens eine vollständige Position ein.",
+  "deliveryError": "Wähle ein Lieferdatum am oder nach dem Bestelldatum.",
+  "currencyError": "Gib einen unterstützten Währungscode wie EUR oder USD ein."
+}

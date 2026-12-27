@@ -20,6 +20,7 @@ export const initialDetails = {
   paymentMethod: "",
   currency: "USD",
   seller: "",
+  shipTo: "",
   customer: "",
 }
 
@@ -31,6 +32,7 @@ export function DocumentDetailsEditor({
   invoice,
   validCurrency,
   dateErrors,
+  shipTo,
   messages,
   onChange,
   onDateInput,
@@ -38,7 +40,8 @@ export function DocumentDetailsEditor({
   draft: Details
   invoice: boolean
   validCurrency: boolean
-  dateErrors: Partial<Record<DateField, boolean>>
+  shipTo?: string
+  dateErrors: Partial<Record<DateField, string>>
   messages: Messages
   onChange: (key: keyof Details, value: string) => void
   onDateInput: (key: DateField, badInput: boolean) => void
@@ -57,12 +60,11 @@ export function DocumentDetailsEditor({
           const fieldId = id + "-" + key
           const isDate =
             key === "issueDate" || key === "paymentDate" || key === "dueDate"
-          const error =
-            isDate && dateErrors[key]
-              ? messages.invalidDate
-              : key === "currency" && !validCurrency
-                ? messages.currencyError
-                : undefined
+          const error = isDate
+            ? dateErrors[key]
+            : key === "currency" && !validCurrency
+              ? messages.currencyError
+              : undefined
           return (
             <div key={key} className="grid min-w-0 content-start gap-2">
               <Label htmlFor={fieldId}>{messages[key]}</Label>
@@ -122,6 +124,18 @@ export function DocumentDetailsEditor({
           </div>
         ))}
       </div>
+      {shipTo && (
+        <div className="grid gap-2">
+          <Label htmlFor={id + "-ship"}>{shipTo}</Label>
+          <Textarea
+            dir="auto"
+            rows={2}
+            id={id + "-ship"}
+            value={draft.shipTo}
+            onChange={(e) => onChange("shipTo", e.target.value)}
+          />
+        </div>
+      )}
     </div>
   )
 }

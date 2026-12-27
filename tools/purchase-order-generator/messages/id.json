@@ -1,0 +1,17 @@
+{
+  "title": "Pesanan pembelian",
+  "documentDetails": "Rincian pesanan",
+  "number": "Nomor pesanan pembelian",
+  "issueDate": "Tanggal pesanan",
+  "dueDate": "Tanggal pengiriman yang diminta",
+  "seller": "Pemasok",
+  "customer": "Pembeli",
+  "shipTo": "Alamat pengiriman",
+  "notes": "Ketentuan dan instruksi (opsional)",
+  "notesHeading": "Ketentuan dan instruksi",
+  "amountDue": "Total pesanan",
+  "preview": "Pratinjau pesanan pembelian",
+  "readyHint": "Untuk mencetak, masukkan nomor dan tanggal pesanan, pemasok, pembeli, serta setidaknya satu item lengkap.",
+  "deliveryError": "Pilih tanggal pengiriman yang sama dengan atau setelah tanggal pesanan.",
+  "currencyError": "Masukkan kode mata uang yang didukung, seperti IDR atau USD."
+}

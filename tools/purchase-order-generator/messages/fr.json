@@ -1,0 +1,17 @@
+{
+  "title": "Bon de commande",
+  "documentDetails": "Détails de la commande",
+  "number": "Numéro du bon de commande",
+  "issueDate": "Date de commande",
+  "dueDate": "Date de livraison souhaitée",
+  "seller": "Fournisseur",
+  "customer": "Acheteur",
+  "shipTo": "Adresse de livraison",
+  "notes": "Conditions et instructions (facultatives)",
+  "notesHeading": "Conditions et instructions",
+  "amountDue": "Total de la commande",
+  "preview": "Aperçu du bon de commande",
+  "readyHint": "Pour imprimer, saisissez le numéro et la date de commande, le fournisseur, l’acheteur et au moins une ligne complète.",
+  "deliveryError": "Choisissez une date de livraison égale ou postérieure à la date de commande.",
+  "currencyError": "Saisissez un code de devise reconnu, comme EUR ou USD."
+}

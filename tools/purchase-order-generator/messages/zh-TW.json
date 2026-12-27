@@ -1,0 +1,17 @@
+{
+  "title": "採購訂單",
+  "documentDetails": "訂單詳情",
+  "number": "採購訂單號碼",
+  "issueDate": "訂單日期",
+  "dueDate": "要求交貨日期",
+  "seller": "供應商",
+  "customer": "採購方",
+  "shipTo": "收貨地址",
+  "notes": "條款與說明（選填）",
+  "notesHeading": "條款與說明",
+  "amountDue": "訂單總額",
+  "preview": "採購訂單預覽",
+  "readyHint": "列印前，請填寫採購訂單號碼、訂單日期、供應商、採購方及至少一個完整項目。",
+  "deliveryError": "請選擇訂單日期當天或之後的交貨日期。",
+  "currencyError": "請輸入支援的幣別代碼，例如 TWD 或 USD。"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Purchase Order Generator",
+  "description": "Create a purchase order with supplier details, delivery instructions, item prices and tax. Preview the PO, then print or save it as a PDF in your browser."
+}

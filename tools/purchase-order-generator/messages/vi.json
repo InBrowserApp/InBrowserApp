@@ -1,0 +1,17 @@
+{
+  "title": "Đơn đặt hàng",
+  "documentDetails": "Thông tin đơn hàng",
+  "number": "Số đơn đặt hàng",
+  "issueDate": "Ngày đặt hàng",
+  "dueDate": "Ngày giao hàng yêu cầu",
+  "seller": "Nhà cung cấp",
+  "customer": "Người mua",
+  "shipTo": "Địa chỉ giao hàng",
+  "notes": "Điều khoản và hướng dẫn (không bắt buộc)",
+  "notesHeading": "Điều khoản và hướng dẫn",
+  "amountDue": "Tổng đơn hàng",
+  "preview": "Xem trước đơn đặt hàng",
+  "readyHint": "Để in, hãy nhập số đơn, ngày đặt hàng, nhà cung cấp, người mua và ít nhất một mặt hàng đầy đủ thông tin.",
+  "deliveryError": "Chọn ngày giao hàng trùng hoặc sau ngày đặt hàng.",
+  "currencyError": "Nhập mã tiền tệ được hỗ trợ, chẳng hạn như VND hoặc USD."
+}

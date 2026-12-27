@@ -1,0 +1,17 @@
+{
+  "title": "Inkooporder",
+  "documentDetails": "Ordergegevens",
+  "number": "Inkoopordernummer",
+  "issueDate": "Orderdatum",
+  "dueDate": "Gewenste leverdatum",
+  "seller": "Leverancier",
+  "customer": "Koper",
+  "shipTo": "Afleveradres",
+  "notes": "Voorwaarden en instructies (optioneel)",
+  "notesHeading": "Voorwaarden en instructies",
+  "amountDue": "Totaalbedrag van de order",
+  "preview": "Voorbeeld van de inkooporder",
+  "readyHint": "Vul voor het afdrukken het ordernummer, de orderdatum, de leverancier, de koper en minstens één volledige regel in.",
+  "deliveryError": "Kies een leverdatum op of na de orderdatum.",
+  "currencyError": "Vul een ondersteunde valutacode in, zoals EUR of USD."
+}

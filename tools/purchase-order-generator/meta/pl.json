@@ -1,0 +1,4 @@
+{
+  "name": "Generator zamówień zakupu",
+  "description": "Utwórz zamówienie zakupu z danymi dostawcy, instrukcjami dostawy, cenami pozycji i podatkiem. Sprawdź podgląd, a następnie wydrukuj dokument lub zapisz go jako PDF w przeglądarce."
+}

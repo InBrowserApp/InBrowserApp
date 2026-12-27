@@ -154917,6 +154917,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "purchase-order-generator",
+    category: "finance",
+    secondaryCategories: ["document"],
+    icon: "receipt-text",
+    tags: [
+      "purchase order generator",
+      "PO template",
+      "purchase order form",
+      "supplier",
+      "procurement",
+      "order number",
+      "print",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد أوامر الشراء",
+        description:
+          "أنشئ أمر شراء يتضمن بيانات المورد وتعليمات التسليم وأسعار البنود والضريبة. عاين الأمر ثم اطبعه أو احفظه بصيغة PDF في المتصفح.",
+      },
+      de: {
+        name: "Bestellung erstellen",
+        description:
+          "Erstelle eine Bestellung mit Lieferantendaten, Lieferhinweisen, Artikelpreisen und Steuer. Prüfe die Vorschau und drucke die Bestellung oder speichere sie im Browser als PDF.",
+      },
+      en: {
+        name: "Purchase Order Generator",
+        description:
+          "Create a purchase order with supplier details, delivery instructions, item prices and tax. Preview the PO, then print or save it as a PDF in your browser.",
+      },
+      es: {
+        name: "Generador de órdenes de compra",
+        description:
+          "Crea una orden de compra con datos del proveedor, instrucciones de entrega, precios e impuestos. Revisa la vista previa e imprímela o guárdala como PDF en el navegador.",
+      },
+      fr: {
+        name: "Générateur de bons de commande",
+        description:
+          "Créez un bon de commande avec les coordonnées du fournisseur, les instructions de livraison, les prix et la taxe. Vérifiez l’aperçu, puis imprimez le bon ou enregistrez-le en PDF dans le navigateur.",
+      },
+      he: {
+        name: "מחולל הזמנות רכש",
+        description:
+          "צרו הזמנת רכש עם פרטי ספק, הוראות משלוח, מחירי פריטים ומס. הציגו תצוגה מקדימה והדפיסו או שמרו כ־PDF בדפדפן.",
+      },
+      hi: {
+        name: "खरीद आदेश जनरेटर",
+        description:
+          "आपूर्तिकर्ता का विवरण, डिलीवरी निर्देश, वस्तुओं की कीमत और कर दर्ज करके खरीद आदेश बनाएं। पूर्वावलोकन देखें, फिर ब्राउज़र में प्रिंट करें या PDF सेव करें।",
+      },
+      id: {
+        name: "Pembuat Pesanan Pembelian",
+        description:
+          "Buat pesanan pembelian dengan rincian pemasok, instruksi pengiriman, harga barang, dan pajak. Tinjau pesanan lalu cetak atau simpan sebagai PDF di browser.",
+      },
+      it: {
+        name: "Generatore di ordini di acquisto",
+        description:
+          "Crea un ordine di acquisto con dati del fornitore, istruzioni di consegna, prezzi e imposta. Controlla l’anteprima, poi stampa o salva come PDF nel browser.",
+      },
+      ja: {
+        name: "発注書ジェネレーター",
+        description:
+          "仕入先、納品指示、品目の単価と税率を入力して発注書を作成します。プレビュー後、ブラウザーで印刷またはPDFに保存できます。",
+      },
+      ko: {
+        name: "구매 주문서 생성기",
+        description:
+          "공급업체 정보, 배송 지시사항, 품목 단가와 세율을 입력해 구매 주문서를 만드세요. 미리보기 후 브라우저에서 인쇄하거나 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Pesanan Belian",
+        description:
+          "Buat pesanan belian dengan butiran pembekal, arahan penghantaran, harga item dan cukai. Pratonton pesanan, kemudian cetak atau simpan sebagai PDF dalam pelayar.",
+      },
+      nl: {
+        name: "Inkooporder maken",
+        description:
+          "Maak een inkooporder met leveranciersgegevens, leveringsinstructies, artikelprijzen en belasting. Bekijk de order en druk deze af of sla deze in de browser op als pdf.",
+      },
+      no: {
+        name: "Lag innkjøpsordre",
+        description:
+          "Lag en innkjøpsordre med leverandøropplysninger, leveringsinstruksjoner, varepriser og avgift. Se gjennom ordren og skriv ut eller lagre den som PDF i nettleseren.",
+      },
+      pl: {
+        name: "Generator zamówień zakupu",
+        description:
+          "Utwórz zamówienie zakupu z danymi dostawcy, instrukcjami dostawy, cenami pozycji i podatkiem. Sprawdź podgląd, a następnie wydrukuj dokument lub zapisz go jako PDF w przeglądarce.",
+      },
+      pt: {
+        name: "Gerador de pedidos de compra",
+        description:
+          "Crie um pedido de compra com dados do fornecedor, instruções de entrega, preços e imposto. Confira a prévia e imprima ou salve em PDF no navegador.",
+      },
+      ru: {
+        name: "Генератор заказов на закупку",
+        description:
+          "Создайте заказ на закупку с данными поставщика, инструкциями по доставке, ценами и налогом. Проверьте документ и напечатайте его или сохраните в PDF в браузере.",
+      },
+      sv: {
+        name: "Skapa inköpsorder",
+        description:
+          "Skapa en inköpsorder med leverantörsuppgifter, leveransinstruktioner, artikelpriser och skatt. Granska ordern och skriv ut den eller spara den som PDF i webbläsaren.",
+      },
+      th: {
+        name: "เครื่องมือสร้างใบสั่งซื้อ",
+        description:
+          "สร้างใบสั่งซื้อพร้อมรายละเอียดผู้ขาย คำแนะนำการจัดส่ง ราคาสินค้า และภาษี ดูตัวอย่างแล้วพิมพ์หรือบันทึกเป็น PDF ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Satın Alma Siparişi Oluşturucu",
+        description:
+          "Tedarikçi bilgileri, teslimat talimatları, kalem fiyatları ve vergi içeren bir satın alma siparişi oluşturun. Siparişi önizleyin, ardından tarayıcınızda yazdırın veya PDF olarak kaydedin.",
+      },
+      vi: {
+        name: "Công cụ tạo đơn đặt hàng",
+        description:
+          "Tạo đơn đặt hàng với thông tin nhà cung cấp, hướng dẫn giao hàng, giá mặt hàng và thuế. Xem trước rồi in hoặc lưu thành PDF trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "采购订单生成器",
+        description:
+          "填写采购方、供应商、收货地址和商品明细，按税率自动计算订单总额。可在浏览器中预览、打印采购订单或另存为 PDF。",
+      },
+      "zh-TW": {
+        name: "採購訂單產生器",
+        description:
+          "填寫採購方、供應商、收貨地址與品項明細，依稅率自動計算訂單總額。可在瀏覽器中預覽、列印採購訂單或另存為 PDF。",
+      },
+    },
+    relatedTools: [
+      "invoice-receipt-generator",
+      "landed-cost-calculator",
+      "reorder-point-calculator",
+      "pdf-viewer",
+    ],
+  },
+  {
     slug: "px-rem-em-converter",
     category: "web",
     icon: "ruler",
@@ -370076,6 +370215,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "business-days-calculator",
       "printable-yearly-calendar",
       "rotating-shift-schedule-generator",
+    ],
+  },
+  "purchase-order-generator": {
+    slug: "purchase-order-generator",
+    category: "finance",
+    secondaryCategories: ["document"],
+    icon: "receipt-text",
+    tags: [
+      "purchase order generator",
+      "PO template",
+      "purchase order form",
+      "supplier",
+      "procurement",
+      "order number",
+      "print",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد أوامر الشراء",
+        description:
+          "أنشئ أمر شراء يتضمن بيانات المورد وتعليمات التسليم وأسعار البنود والضريبة. عاين الأمر ثم اطبعه أو احفظه بصيغة PDF في المتصفح.",
+      },
+      de: {
+        name: "Bestellung erstellen",
+        description:
+          "Erstelle eine Bestellung mit Lieferantendaten, Lieferhinweisen, Artikelpreisen und Steuer. Prüfe die Vorschau und drucke die Bestellung oder speichere sie im Browser als PDF.",
+      },
+      en: {
+        name: "Purchase Order Generator",
+        description:
+          "Create a purchase order with supplier details, delivery instructions, item prices and tax. Preview the PO, then print or save it as a PDF in your browser.",
+      },
+      es: {
+        name: "Generador de órdenes de compra",
+        description:
+          "Crea una orden de compra con datos del proveedor, instrucciones de entrega, precios e impuestos. Revisa la vista previa e imprímela o guárdala como PDF en el navegador.",
+      },
+      fr: {
+        name: "Générateur de bons de commande",
+        description:
+          "Créez un bon de commande avec les coordonnées du fournisseur, les instructions de livraison, les prix et la taxe. Vérifiez l’aperçu, puis imprimez le bon ou enregistrez-le en PDF dans le navigateur.",
+      },
+      he: {
+        name: "מחולל הזמנות רכש",
+        description:
+          "צרו הזמנת רכש עם פרטי ספק, הוראות משלוח, מחירי פריטים ומס. הציגו תצוגה מקדימה והדפיסו או שמרו כ־PDF בדפדפן.",
+      },
+      hi: {
+        name: "खरीद आदेश जनरेटर",
+        description:
+          "आपूर्तिकर्ता का विवरण, डिलीवरी निर्देश, वस्तुओं की कीमत और कर दर्ज करके खरीद आदेश बनाएं। पूर्वावलोकन देखें, फिर ब्राउज़र में प्रिंट करें या PDF सेव करें।",
+      },
+      id: {
+        name: "Pembuat Pesanan Pembelian",
+        description:
+          "Buat pesanan pembelian dengan rincian pemasok, instruksi pengiriman, harga barang, dan pajak. Tinjau pesanan lalu cetak atau simpan sebagai PDF di browser.",
+      },
+      it: {
+        name: "Generatore di ordini di acquisto",
+        description:
+          "Crea un ordine di acquisto con dati del fornitore, istruzioni di consegna, prezzi e imposta. Controlla l’anteprima, poi stampa o salva come PDF nel browser.",
+      },
+      ja: {
+        name: "発注書ジェネレーター",
+        description:
+          "仕入先、納品指示、品目の単価と税率を入力して発注書を作成します。プレビュー後、ブラウザーで印刷またはPDFに保存できます。",
+      },
+      ko: {
+        name: "구매 주문서 생성기",
+        description:
+          "공급업체 정보, 배송 지시사항, 품목 단가와 세율을 입력해 구매 주문서를 만드세요. 미리보기 후 브라우저에서 인쇄하거나 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Pesanan Belian",
+        description:
+          "Buat pesanan belian dengan butiran pembekal, arahan penghantaran, harga item dan cukai. Pratonton pesanan, kemudian cetak atau simpan sebagai PDF dalam pelayar.",
+      },
+      nl: {
+        name: "Inkooporder maken",
+        description:
+          "Maak een inkooporder met leveranciersgegevens, leveringsinstructies, artikelprijzen en belasting. Bekijk de order en druk deze af of sla deze in de browser op als pdf.",
+      },
+      no: {
+        name: "Lag innkjøpsordre",
+        description:
+          "Lag en innkjøpsordre med leverandøropplysninger, leveringsinstruksjoner, varepriser og avgift. Se gjennom ordren og skriv ut eller lagre den som PDF i nettleseren.",
+      },
+      pl: {
+        name: "Generator zamówień zakupu",
+        description:
+          "Utwórz zamówienie zakupu z danymi dostawcy, instrukcjami dostawy, cenami pozycji i podatkiem. Sprawdź podgląd, a następnie wydrukuj dokument lub zapisz go jako PDF w przeglądarce.",
+      },
+      pt: {
+        name: "Gerador de pedidos de compra",
+        description:
+          "Crie um pedido de compra com dados do fornecedor, instruções de entrega, preços e imposto. Confira a prévia e imprima ou salve em PDF no navegador.",
+      },
+      ru: {
+        name: "Генератор заказов на закупку",
+        description:
+          "Создайте заказ на закупку с данными поставщика, инструкциями по доставке, ценами и налогом. Проверьте документ и напечатайте его или сохраните в PDF в браузере.",
+      },
+      sv: {
+        name: "Skapa inköpsorder",
+        description:
+          "Skapa en inköpsorder med leverantörsuppgifter, leveransinstruktioner, artikelpriser och skatt. Granska ordern och skriv ut den eller spara den som PDF i webbläsaren.",
+      },
+      th: {
+        name: "เครื่องมือสร้างใบสั่งซื้อ",
+        description:
+          "สร้างใบสั่งซื้อพร้อมรายละเอียดผู้ขาย คำแนะนำการจัดส่ง ราคาสินค้า และภาษี ดูตัวอย่างแล้วพิมพ์หรือบันทึกเป็น PDF ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Satın Alma Siparişi Oluşturucu",
+        description:
+          "Tedarikçi bilgileri, teslimat talimatları, kalem fiyatları ve vergi içeren bir satın alma siparişi oluşturun. Siparişi önizleyin, ardından tarayıcınızda yazdırın veya PDF olarak kaydedin.",
+      },
+      vi: {
+        name: "Công cụ tạo đơn đặt hàng",
+        description:
+          "Tạo đơn đặt hàng với thông tin nhà cung cấp, hướng dẫn giao hàng, giá mặt hàng và thuế. Xem trước rồi in hoặc lưu thành PDF trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "采购订单生成器",
+        description:
+          "填写采购方、供应商、收货地址和商品明细，按税率自动计算订单总额。可在浏览器中预览、打印采购订单或另存为 PDF。",
+      },
+      "zh-TW": {
+        name: "採購訂單產生器",
+        description:
+          "填寫採購方、供應商、收貨地址與品項明細，依稅率自動計算訂單總額。可在瀏覽器中預覽、列印採購訂單或另存為 PDF。",
+      },
+    },
+    relatedTools: [
+      "invoice-receipt-generator",
+      "landed-cost-calculator",
+      "reorder-point-calculator",
+      "pdf-viewer",
     ],
   },
   "px-rem-em-converter": {

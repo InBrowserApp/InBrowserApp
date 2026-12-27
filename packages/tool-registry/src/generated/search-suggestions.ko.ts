@@ -5753,6 +5753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pto-maximizer",
   },
   {
+    category: "finance",
+    name: "구매 주문서 생성기",
+    slug: "purchase-order-generator",
+  },
+  {
     category: "web",
     name: "px, rem, em 단위 변환기",
     slug: "px-rem-em-converter",

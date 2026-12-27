@@ -15,6 +15,8 @@ export type DocumentPreview = {
   detail: string
   seller: string
   customer: string
+  taxPercent?: string
+  destination?: { label: string; value: string }
   notes: string
   lines: {
     id: number
@@ -40,8 +42,9 @@ export function formatInvoiceAmounts(
   lines: readonly InvoiceLine[],
   taxRate: Decimal,
   currency: string,
-  lang: string
-): Pick<DocumentPreview, "lines" | "amounts"> {
+  lang: string,
+  showTaxRate: boolean
+): Pick<DocumentPreview, "lines" | "amounts" | "taxPercent"> {
   const places =
     new Intl.NumberFormat(lang, {
       style: "currency",
@@ -59,6 +62,17 @@ export function formatInvoiceAmounts(
   const totals = totalLines(lines, taxRate, places)
 
   return {
+    taxPercent:
+      showTaxRate && taxRate.gt(0)
+        ? new Intl.NumberFormat(lang, { style: "percent" })
+            .formatToParts(0)
+            .map((part) =>
+              part.type === "integer"
+                ? formatExact(quantity, taxRate)
+                : part.value
+            )
+            .join("")
+        : undefined,
     lines: totals.lines.map((line) => ({
       id: line.id,
       description: line.description,
@@ -143,6 +157,17 @@ export function DocumentPaper({
             </dd>
           </div>
         )}
+        {preview.destination && (
+          <div className="col-span-full">
+            <dt className="font-medium">{preview.destination.label}</dt>
+            <dd
+              dir="auto"
+              className="mt-1 [overflow-wrap:anywhere] whitespace-pre-wrap"
+            >
+              {preview.destination.value}
+            </dd>
+          </div>
+        )}
       </dl>
 
       <table className="invoice-lines w-full table-fixed text-sm [overflow-wrap:anywhere]">
@@ -169,13 +194,22 @@ export function DocumentPaper({
                 <td className="py-2 pe-1" dir="auto">
                   {line.description}
                 </td>
-                <td className="py-2 pe-1 text-end tabular-nums">
+                <td
+                  className="py-2 pe-1 text-end tabular-nums"
+                  data-label={messages.quantity}
+                >
                   <bdi>{line.quantity}</bdi>
                 </td>
-                <td className="py-2 pe-1 text-end tabular-nums">
+                <td
+                  className="py-2 pe-1 text-end tabular-nums"
+                  data-label={messages.unitPrice}
+                >
                   <bdi>{line.unitPrice}</bdi>
                 </td>
-                <td className="py-2 text-end tabular-nums">
+                <td
+                  className="py-2 text-end tabular-nums"
+                  data-label={messages.lineTotal}
+                >
                   <bdi>{line.amount}</bdi>
                 </td>
               </tr>
@@ -193,18 +227,30 @@ export function DocumentPaper({
       <dl className="invoice-totals ms-auto grid w-full max-w-72 gap-2 text-sm">
         {[
           { label: messages.subtotal, amount: preview.amounts?.subtotal },
-          { label: messages.tax, amount: preview.amounts?.tax },
+          {
+            label: messages.tax,
+            rate: preview.taxPercent,
+            amount: preview.amounts?.tax,
+          },
           {
             label: invoice ? messages.amountDue : messages.amountPaid,
             amount: preview.amounts?.total,
           },
-        ].map(({ label, amount }) => (
+        ].map(({ label, amount, rate }) => (
           <div
             key={label}
             className="flex items-baseline justify-between gap-3 last:border-t last:pt-2 last:font-semibold"
           >
-            <dt>{label}</dt>
-            <dd className="min-w-0 text-end [overflow-wrap:anywhere]">
+            <dt>
+              {label}
+              {rate && (
+                <>
+                  {" "}
+                  <bdi dir="ltr">({rate})</bdi>
+                </>
+              )}
+            </dt>
+            <dd className="max-w-[60%] shrink-0 text-end [overflow-wrap:anywhere]">
               <bdi>{amount ?? "—"}</bdi>
             </dd>
           </div>

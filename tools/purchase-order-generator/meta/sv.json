@@ -1,0 +1,4 @@
+{
+  "name": "Skapa inköpsorder",
+  "description": "Skapa en inköpsorder med leverantörsuppgifter, leveransinstruktioner, artikelpriser och skatt. Granska ordern och skriv ut den eller spara den som PDF i webbläsaren."
+}

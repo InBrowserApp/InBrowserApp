@@ -5753,6 +5753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pto-maximizer",
   },
   {
+    category: "finance",
+    name: "เครื่องมือสร้างใบสั่งซื้อ",
+    slug: "purchase-order-generator",
+  },
+  {
     category: "web",
     name: "ตัวแปลงหน่วย PX, REM และ EM",
     slug: "px-rem-em-converter",

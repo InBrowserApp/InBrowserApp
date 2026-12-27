@@ -5753,6 +5753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pto-maximizer",
   },
   {
+    category: "finance",
+    name: "Penjana Pesanan Belian",
+    slug: "purchase-order-generator",
+  },
+  {
     category: "web",
     name: "Penukar px, rem dan em",
     slug: "px-rem-em-converter",

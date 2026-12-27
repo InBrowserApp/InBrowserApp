@@ -1,0 +1,17 @@
+{
+  "title": "Pedido de compra",
+  "documentDetails": "Dados do pedido",
+  "number": "Número do pedido de compra",
+  "issueDate": "Data do pedido",
+  "dueDate": "Data de entrega solicitada",
+  "seller": "Fornecedor",
+  "customer": "Comprador",
+  "shipTo": "Endereço de entrega",
+  "notes": "Condições e instruções (opcional)",
+  "notesHeading": "Condições e instruções",
+  "amountDue": "Total do pedido",
+  "preview": "Prévia do pedido de compra",
+  "readyHint": "Para imprimir, informe o número e a data do pedido, o fornecedor, o comprador e pelo menos um item completo.",
+  "deliveryError": "Escolha uma data de entrega igual ou posterior à data do pedido.",
+  "currencyError": "Insira um código de moeda válido, como BRL ou EUR."
+}

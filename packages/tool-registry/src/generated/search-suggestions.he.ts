@@ -5753,6 +5753,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pto-maximizer",
   },
   {
+    category: "finance",
+    name: "מחולל הזמנות רכש",
+    slug: "purchase-order-generator",
+  },
+  {
     category: "web",
     name: "ממיר יחידות ⁦PX⁩, ⁦REM⁩ ו־⁦EM⁩",
     slug: "px-rem-em-converter",

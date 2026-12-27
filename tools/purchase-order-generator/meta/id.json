@@ -1,0 +1,4 @@
+{
+  "name": "Pembuat Pesanan Pembelian",
+  "description": "Buat pesanan pembelian dengan rincian pemasok, instruksi pengiriman, harga barang, dan pajak. Tinjau pesanan lalu cetak atau simpan sebagai PDF di browser."
+}

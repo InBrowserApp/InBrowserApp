@@ -1,0 +1,17 @@
+{
+  "title": "Zamówienie zakupu",
+  "documentDetails": "Dane zamówienia",
+  "number": "Numer zamówienia",
+  "issueDate": "Data zamówienia",
+  "dueDate": "Żądana data dostawy",
+  "seller": "Dostawca",
+  "customer": "Nabywca",
+  "shipTo": "Adres dostawy",
+  "notes": "Warunki i instrukcje (opcjonalnie)",
+  "notesHeading": "Warunki i instrukcje",
+  "amountDue": "Suma zamówienia",
+  "preview": "Podgląd zamówienia zakupu",
+  "readyHint": "Aby wydrukować zamówienie, podaj jego numer i datę, dane dostawcy i nabywcy oraz uzupełnij co najmniej jedną pozycję.",
+  "deliveryError": "Wybierz datę dostawy przypadającą w dniu zamówienia lub później.",
+  "currencyError": "Wpisz obsługiwany kod waluty, np. PLN lub EUR."
+}
