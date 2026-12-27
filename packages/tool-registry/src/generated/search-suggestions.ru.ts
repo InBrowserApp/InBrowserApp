@@ -6168,6 +6168,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shutter-angle-calculator",
   },
   {
+    category: "math",
+    name: "Калькулятор сайдинга",
+    slug: "siding-calculator",
+  },
+  {
     category: "document",
     name: "Создать лист регистрации",
     slug: "sign-in-sheet-generator",

@@ -6168,6 +6168,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shutter-angle-calculator",
   },
   {
+    category: "math",
+    name: "Calculadora de revestimiento exterior",
+    slug: "siding-calculator",
+  },
+  {
     category: "document",
     name: "Crear hoja de asistencia",
     slug: "sign-in-sheet-generator",
