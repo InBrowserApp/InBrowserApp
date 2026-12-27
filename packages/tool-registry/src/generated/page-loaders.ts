@@ -778,6 +778,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "heart-rate-zone-calculator": () =>
     import("@tool/heart-rate-zone-calculator/page"),
   "heat-index-calculator": () => import("@tool/heat-index-calculator/page"),
+  "heatmap-maker": () => import("@tool/heatmap-maker/page"),
   "hex-editor": () => import("@tool/hex-editor/page"),
   "hid-report-viewer": () => import("@tool/hid-report-viewer/page"),
   "highwayhash-hash-text-or-file": () =>

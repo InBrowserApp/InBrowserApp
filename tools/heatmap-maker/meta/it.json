@@ -1,0 +1,4 @@
+{
+  "name": "Generatore di mappe di calore",
+  "description": "Trasforma un foglio di calcolo o un CSV in una mappa di calore. Confronta i valori dell’intera tabella, per riga o per colonna, oppure centra la scala sullo zero. Scarica in PNG o SVG."
+}

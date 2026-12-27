@@ -1,0 +1,4 @@
+{
+  "name": "Skapa värmekarta",
+  "description": "Skapa en värmekarta från ett kalkylblad eller en CSV-fil. Jämför hela tabellen, varje rad eller varje kolumn eller välj noll som färgskalans mittpunkt. Ladda ner som PNG eller SVG."
+}

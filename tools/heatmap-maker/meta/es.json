@@ -1,0 +1,4 @@
+{
+  "name": "Generador de mapas de calor",
+  "description": "Convierte una hoja de cálculo o un CSV en un mapa de calor. Compara toda la tabla, cada fila o cada columna, o centra la escala en cero. Descarga el mapa en PNG o SVG."
+}

@@ -603,6 +603,7 @@
     "@tool/headphone-power-calculator": "workspace:*",
     "@tool/heart-rate-zone-calculator": "workspace:*",
     "@tool/heat-index-calculator": "workspace:*",
+    "@tool/heatmap-maker": "workspace:*",
     "@tool/hex-editor": "workspace:*",
     "@tool/hid-report-viewer": "workspace:*",
     "@tool/highwayhash-hash-text-or-file": "workspace:*",

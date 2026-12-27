@@ -1,0 +1,4 @@
+{
+  "name": "Tạo bản đồ nhiệt",
+  "description": "Chuyển dữ liệu bảng tính hoặc CSV thành bản đồ nhiệt. So sánh các giá trị trong toàn bảng, theo hàng hoặc theo cột, hay lấy 0 làm tâm thang màu. Tải PNG hoặc SVG."
+}

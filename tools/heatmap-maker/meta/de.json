@@ -1,0 +1,4 @@
+{
+  "name": "Heatmap erstellen",
+  "description": "Erstelle eine Heatmap aus einer Tabelle oder CSV-Datei. Vergleiche Werte in der ganzen Tabelle, zeilen- oder spaltenweise oder mit Null als Farbmitte. Als PNG oder SVG herunterladen."
+}
