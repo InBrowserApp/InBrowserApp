@@ -12,7 +12,7 @@
   "onlyHeader": "Voeg minstens één vraag onder de kopregel toe.",
   "record": "Record {n}",
   "width": "Laat het aantal velden overeenkomen met de kopregel. Laat ongebruikte antwoorden leeg.",
-  "question": "De vraag moet minstens twee tekens bevatten. Vermijd voorvoegsels zoals A), B. of ANSWER:.",
+  "question": "Vul een vraag in. Eén Engelse letter, cijfer of ASCII-leesteken is niet genoeg. Begin niet met A), B. of ANSWER:.",
   "choices": "Vul minstens twee antwoorden in vanaf A, zonder gaten of dubbele antwoorden.",
   "key": "Vul bij Answer de letter van een ingevuld antwoord in.",
   "line": "Houd elk veld op één regel zonder stuurtekens.",
@@ -22,5 +22,6 @@
   "copy": "Kopiëren",
   "copied": "Gekopieerd",
   "failed": "Kopiëren mislukt",
-  "download": "TXT downloaden"
+  "download": "TXT downloaden",
+  "preview": "Alleen het begin wordt getoond. Kopieer of download de volledige tekst."
 }

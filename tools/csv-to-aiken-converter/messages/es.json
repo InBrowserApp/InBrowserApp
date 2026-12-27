@@ -12,7 +12,7 @@
   "onlyHeader": "Añade al menos una pregunta bajo el encabezado.",
   "record": "Registro {n}",
   "width": "Ajusta el número de campos al encabezado. Deja vacías las opciones sin usar.",
-  "question": "La pregunta debe tener al menos dos caracteres. Evita prefijos como A), B. o ANSWER:.",
+  "question": "Escribe una pregunta. Una sola letra inglesa, un dígito o un signo de puntuación ASCII no basta. Evita empezar con A), B. o ANSWER:.",
   "choices": "Completa al menos dos opciones desde A, sin huecos ni duplicados.",
   "key": "Escribe en Answer una letra que corresponda a una opción completada.",
   "line": "Mantén cada campo en una línea y sin caracteres de control.",
@@ -22,5 +22,6 @@
   "copy": "Copiar",
   "copied": "Copiado",
   "failed": "No se pudo copiar",
-  "download": "Descargar TXT"
+  "download": "Descargar TXT",
+  "preview": "Solo se muestra el principio. Copia o descarga para obtener todo el texto."
 }

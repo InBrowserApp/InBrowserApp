@@ -11,6 +11,7 @@ import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { convert, limit } from "./core/aiken"
 import type english from "./messages/en.json"
 export type Messages = typeof english
+const previewLimit = 8192
 const actions =
   "flex flex-wrap items-center gap-2 [&_button]:min-h-10 [&_button]:h-auto [&_button]:whitespace-normal [&_button]:max-w-full"
 const panel =
@@ -37,8 +38,8 @@ export default function CsvToAikenConverter({
     setStatus(undefined)
   }
   function open(file: File) {
-    task.cancel()
     if (file.size > limit) {
+      task.cancel()
       setStatus("large")
       return
     }
@@ -138,21 +139,26 @@ export default function CsvToAikenConverter({
           <Textarea
             readOnly
             aria-label={m.output}
-            value={output}
+            value={output.slice(0, previewLimit)}
             dir="ltr"
             spellCheck={false}
             className="max-h-96 min-h-56 bg-muted/50 p-3 font-mono"
           />
         ) : (
-          <p className="grid min-h-32 place-items-center rounded-lg border border-dashed p-4 text-center text-sm text-muted-foreground lg:min-h-56">
-            {m.empty}
-          </p>
+          !error && (
+            <p className="grid min-h-32 place-items-center rounded-lg border border-dashed p-4 text-center text-sm text-muted-foreground lg:min-h-56">
+              {m.empty}
+            </p>
+          )
         )}
         <p role="status" className="text-sm text-muted-foreground">
           {output &&
             result?.count &&
             m.count.replace("{n}", result.count.toLocaleString(lang))}
         </p>
+        {output.length > previewLimit && (
+          <p className="text-sm text-muted-foreground">{m.preview}</p>
+        )}
       </section>
     </div>
   )

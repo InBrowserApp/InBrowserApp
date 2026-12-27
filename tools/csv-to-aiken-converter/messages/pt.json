@@ -12,7 +12,7 @@
   "onlyHeader": "Adicione pelo menos uma pergunta abaixo do cabeçalho.",
   "record": "Registro {n}",
   "width": "Faça o número de campos corresponder ao cabeçalho. Deixe vazias as alternativas não usadas.",
-  "question": "A pergunta deve ter pelo menos dois caracteres. Evite prefixos como A), B. ou ANSWER:.",
+  "question": "Digite uma pergunta. Uma única letra inglesa, um dígito ou sinal de pontuação ASCII não é suficiente. Evite começar com A), B. ou ANSWER:.",
   "choices": "Preencha pelo menos duas alternativas a partir de A, sem lacunas ou duplicatas.",
   "key": "Em Answer, digite uma letra que corresponda a uma alternativa preenchida.",
   "line": "Mantenha cada campo em uma linha sem caracteres de controle.",
@@ -22,5 +22,6 @@
   "copy": "Copiar",
   "copied": "Copiado",
   "failed": "Falha ao copiar",
-  "download": "Baixar TXT"
+  "download": "Baixar TXT",
+  "preview": "Apenas o início é mostrado. Copie ou baixe para obter o texto completo."
 }

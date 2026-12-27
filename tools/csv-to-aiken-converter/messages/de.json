@@ -12,7 +12,7 @@
   "onlyHeader": "Füge mindestens eine Frage unter der Kopfzeile hinzu.",
   "record": "Datensatz {n}",
   "width": "Passe die Anzahl der Felder an die Kopfzeile an. Lasse ungenutzte Antworten leer.",
-  "question": "Die Frage muss mindestens zwei Zeichen haben. Vermeide Präfixe wie A), B. oder ANSWER:.",
+  "question": "Gib eine Frage ein. Ein einzelner englischer Buchstabe, eine Ziffer oder ein ASCII-Satzzeichen genügt nicht. Vermeide Anfänge wie A), B. oder ANSWER:.",
   "choices": "Fülle mindestens zwei Antworten ab A ohne Lücken oder Duplikate aus.",
   "key": "Gib in Answer einen Buchstaben für eine ausgefüllte Antwort ein.",
   "line": "Jedes Feld muss ohne Steuerzeichen in einer Zeile stehen.",
@@ -22,5 +22,6 @@
   "copy": "Kopieren",
   "copied": "Kopiert",
   "failed": "Kopieren fehlgeschlagen",
-  "download": "TXT herunterladen"
+  "download": "TXT herunterladen",
+  "preview": "Nur der Anfang wird angezeigt. Kopiere oder lade den vollständigen Text herunter."
 }

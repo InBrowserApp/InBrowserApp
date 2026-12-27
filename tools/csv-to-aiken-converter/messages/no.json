@@ -12,7 +12,7 @@
   "onlyHeader": "Legg til minst ett spørsmål under overskriften.",
   "record": "Post {n}",
   "width": "Antall felt må samsvare med overskriften. La ubrukte svarfelt stå tomme.",
-  "question": "Bruk minst to tegn i spørsmålet. Unngå prefikser som A), B. eller ANSWER:.",
+  "question": "Skriv inn spørsmålsteksten. En enkelt engelsk bokstav, et siffer eller et ASCII-tegnsettingstegn er ikke nok alene. Unngå å begynne med A), B. eller ANSWER:.",
   "choices": "Fyll ut minst to svar fra A uten hull eller duplikater.",
   "key": "Skriv én bokstav i Answer som viser til et utfylt svar.",
   "line": "Hold hvert felt på én linje uten kontrolltegn.",
@@ -22,5 +22,6 @@
   "copy": "Kopier",
   "copied": "Kopiert",
   "failed": "Kopiering mislyktes",
-  "download": "Last ned TXT"
+  "download": "Last ned TXT",
+  "preview": "Bare starten vises. Kopier eller last ned hele teksten."
 }

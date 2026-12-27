@@ -12,7 +12,7 @@
   "onlyHeader": "Lägg till minst en fråga under rubrikraden.",
   "record": "Post {n}",
   "width": "Antalet fält ska stämma med rubrikraden. Lämna oanvända alternativ tomma.",
-  "question": "Frågan ska ha minst två tecken. Undvik prefix som A), B. eller ANSWER:.",
+  "question": "Ange en fråga. En ensam engelsk bokstav, siffra eller ett ASCII-skiljetecken räcker inte. Undvik att börja med A), B. eller ANSWER:.",
   "choices": "Fyll i minst två alternativ från A utan luckor eller dubbletter.",
   "key": "Ange i Answer en bokstav som pekar på ett ifyllt alternativ.",
   "line": "Håll varje fält på en rad utan styrtecken.",
@@ -22,5 +22,6 @@
   "copy": "Kopiera",
   "copied": "Kopierat",
   "failed": "Kopiering misslyckades",
-  "download": "Hämta TXT"
+  "download": "Hämta TXT",
+  "preview": "Bara början visas. Kopiera eller ladda ner hela texten."
 }

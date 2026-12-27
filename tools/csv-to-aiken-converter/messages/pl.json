@@ -12,7 +12,7 @@
   "onlyHeader": "Dodaj co najmniej jedno pytanie pod nagłówkiem.",
   "record": "Rekord {n}",
   "width": "Dopasuj liczbę pól do nagłówka. Pozostaw puste pola niewykorzystanych odpowiedzi.",
-  "question": "Użyj co najmniej dwóch znaków w pytaniu. Unikaj prefiksów A), B. lub ANSWER:.",
+  "question": "Wpisz treść pytania. Pojedyncza litera angielska, cyfra lub znak interpunkcyjny ASCII nie wystarczy jako pytanie. Unikaj początku A), B. lub ANSWER:.",
   "choices": "Wypełnij co najmniej dwie odpowiedzi od A, bez luk i powtórzeń.",
   "key": "Wpisz w Answer jedną literę wskazującą wypełnioną odpowiedź.",
   "line": "Każde pole musi mieścić się w jednym wierszu bez znaków sterujących.",
@@ -22,5 +22,6 @@
   "copy": "Kopiuj",
   "copied": "Skopiowano",
   "failed": "Nie udało się skopiować",
-  "download": "Pobierz TXT"
+  "download": "Pobierz TXT",
+  "preview": "Widoczny jest tylko początek. Skopiuj lub pobierz cały tekst."
 }

@@ -12,7 +12,7 @@
   "onlyHeader": "Başlığın altına en az bir soru ekleyin.",
   "record": "Kayıt {n}",
   "width": "Alan sayısını başlığa eşitleyin. Kullanılmayan seçenek alanlarını boş bırakın.",
-  "question": "Soru için en az iki karakter kullanın. A), B. veya ANSWER: gibi öneklerden kaçının.",
+  "question": "Soru metnini girin. Tek bir İngilizce harf, rakam veya ASCII noktalama işareti tek başına yeterli değildir. A), B. veya ANSWER: ile başlamaktan kaçının.",
   "choices": "A’dan başlayarak boşluk veya tekrar olmadan en az iki seçenek doldurun.",
   "key": "Answer alanına dolu bir seçeneği gösteren tek harf girin.",
   "line": "Her alanı kontrol karakterleri olmadan tek satırda tutun.",
@@ -22,5 +22,6 @@
   "copy": "Kopyala",
   "copied": "Kopyalandı",
   "failed": "Kopyalama başarısız",
-  "download": "TXT indir"
+  "download": "TXT indir",
+  "preview": "Yalnızca başlangıç gösterilir. Metnin tamamı için kopyalayın veya indirin."
 }

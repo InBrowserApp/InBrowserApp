@@ -12,7 +12,7 @@
   "onlyHeader": "Thêm ít nhất một câu hỏi dưới hàng tiêu đề.",
   "record": "Bản ghi {n}",
   "width": "Số trường phải khớp với tiêu đề. Giữ trống các trường lựa chọn không dùng.",
-  "question": "Câu hỏi cần ít nhất hai ký tự; tránh bắt đầu bằng A), B. hoặc ANSWER:.",
+  "question": "Nhập nội dung câu hỏi. Không dùng riêng một chữ cái tiếng Anh, chữ số hoặc dấu câu ASCII. Tránh bắt đầu bằng A), B. hoặc ANSWER:.",
   "choices": "Điền ít nhất hai lựa chọn từ A, không bỏ trống giữa chừng hoặc trùng lặp.",
   "key": "Nhập một chữ cái trong Answer tương ứng với lựa chọn đã điền.",
   "line": "Mỗi trường phải nằm trên một dòng và không chứa ký tự điều khiển.",
@@ -22,5 +22,6 @@
   "copy": "Sao chép",
   "copied": "Đã sao chép",
   "failed": "Sao chép thất bại",
-  "download": "Tải TXT"
+  "download": "Tải TXT",
+  "preview": "Chỉ hiển thị phần đầu. Sao chép hoặc tải xuống để lấy toàn bộ văn bản."
 }

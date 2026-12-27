@@ -15,13 +15,12 @@ export function convert(source: string) {
   }
   if (!records.length) return null
   const header = records[0]!.map((cell) => cell.trim().toUpperCase())
-  const letters = alphabet.slice(0, header.length - 2)
   if (
     header.length < 4 ||
-    header.length > 28 ||
+    header.length > alphabet.length + 2 ||
     header[0] !== "QUESTION" ||
     header.at(-1) !== "ANSWER" ||
-    header.slice(1, -1).some((name, i) => name !== letters[i])
+    header.slice(1, -1).some((name, i) => name !== alphabet[i])
   )
     return { error: "header" } as const
   if (records.length === 1) return { error: "onlyHeader" } as const
@@ -35,23 +34,38 @@ export function convert(source: string) {
     const cells = row.map((cell) => cell.trim())
     const question = cells[0]!
     // Moodle's Aiken reader treats these prefixes as options or answer keys.
-    if (question.length < 2 || /^(?:[A-Z][).]|ANSWER:)/.test(question))
+    if (
+      !/[^ \p{Cf}]/u.test(question) ||
+      /^[\x20-\x7e]$/.test(question) ||
+      /^(?:[A-Z][).]|ANSWER:)/.test(question)
+    )
       return { error: "question", record } as const
     const choices = cells.slice(1, -1)
     while (choices.at(-1) === "") choices.pop()
+    // Moodle displays these as HTML, where repeated spaces collapse.
+    const labels = choices.map((value) =>
+      value
+        .replace(/\u200B/g, "")
+        .replace(/ +/g, " ")
+        .trim()
+        .normalize()
+    )
     if (
       choices.length < 2 ||
-      choices.includes("") ||
-      new Set(choices).size !== choices.length
+      labels.some((label) => !/[^\p{Cf}]/u.test(label)) ||
+      new Set(labels).size !== choices.length
     )
       return { error: "choices", record } as const
     const key = cells.at(-1)!
-    if (!/^[A-Za-z]$/.test(key) || !choices[letters.indexOf(key.toUpperCase())])
+    if (
+      !/^[A-Za-z]$/.test(key) ||
+      !choices[alphabet.indexOf(key.toUpperCase())]
+    )
       return { error: "key", record } as const
     blocks.push(
       [
         question,
-        ...choices.map((value, index) => letters[index] + ") " + value),
+        ...choices.map((value, index) => alphabet[index] + ") " + value),
         "ANSWER: " + key.toUpperCase(),
       ].join("\n")
     )

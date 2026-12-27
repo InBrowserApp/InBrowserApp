@@ -12,7 +12,7 @@
   "onlyHeader": "Tambahkan setidaknya satu soal di bawah header.",
   "record": "Rekaman {n}",
   "width": "Samakan jumlah bidang dengan header. Biarkan bidang pilihan yang tidak digunakan kosong.",
-  "question": "Gunakan setidaknya dua karakter untuk soal. Hindari awalan seperti A), B. atau ANSWER:.",
+  "question": "Masukkan teks soal. Satu huruf Inggris, digit, atau tanda baca ASCII saja tidak cukup. Hindari awalan A), B. atau ANSWER:.",
   "choices": "Isi setidaknya dua pilihan mulai dari A tanpa celah atau duplikat.",
   "key": "Masukkan satu huruf di Answer yang menunjuk ke pilihan yang terisi.",
   "line": "Setiap bidang harus satu baris tanpa karakter kontrol.",
@@ -22,5 +22,6 @@
   "copy": "Salin",
   "copied": "Tersalin",
   "failed": "Gagal menyalin",
-  "download": "Unduh TXT"
+  "download": "Unduh TXT",
+  "preview": "Hanya awal yang ditampilkan. Salin atau unduh teks lengkap."
 }

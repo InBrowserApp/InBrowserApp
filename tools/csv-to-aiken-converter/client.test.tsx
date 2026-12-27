@@ -26,6 +26,7 @@ test("keeps quoted punctuation, blank records and consecutive choices distinct",
   expect(
     convert("Question," + letters + ",Answer\nLetter?," + letters + ",Z")?.text
   ).toContain("Z) Z\nANSWER: Z")
+  expect(convert(header + "水,Water,Fire,,A")?.count).toBe(1)
   expect(convert(" \n")).toBeNull()
   expect(convert("sep=;\n\n")).toBeNull()
 })
@@ -51,8 +52,16 @@ test("does not export a partial bank or reletter options after a gap", () => {
       "B. Why?,1,2,,A",
       "ANSWER: B,1,2,,A",
       "X,1,2,,B",
+      "\u200b,1,2,,B",
     ],
-    choices: ["Why?,1,,2,A", "Why?,1, 1,,A", "Why?,1,,,A", "Why?,,,,A"],
+    choices: [
+      "Why?,New York,New  York,,A",
+      "Why?,1,\u200b,,A",
+      "Why?,1,,2,A",
+      "Why?,1, 1,,A",
+      "Why?,1,,,A",
+      "Why?,,,,A",
+    ],
     key: [
       "Why?,1,2,,C",
       "Why?,1,2,,D",
@@ -98,4 +107,15 @@ test("rejects oversized and non-UTF8 files, then reads a replacement", async () 
   await screen.findByText(m.fileError)
   open(new TextEncoder().encode(m.sample))
   await screen.findByText(m.count.replace("{n}", "2"))
+})
+test("limits the displayed text without truncating the downloaded bank", () => {
+  render(<Tool lang="en" messages={m} />)
+  const value = header + "Which?,one,two,,A\n".repeat(500)
+  fireEvent.change(screen.getByLabelText(m.input), { target: { value } })
+  expect(screen.getByText(m.preview)).toBeTruthy()
+  const preview = screen.getByLabelText(m.output) as HTMLTextAreaElement
+  fireEvent.click(screen.getByText(m.download))
+  const blob = vi.mocked(downloadBlob).mock.calls.at(-1)![0]
+  expect(blob.size).toBe(convert(value)!.text!.length)
+  expect(preview.value.length).toBeLessThan(blob.size)
 })
