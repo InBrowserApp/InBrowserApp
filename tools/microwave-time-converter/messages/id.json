@@ -1,0 +1,23 @@
+{
+  "settings": "Petunjuk pemanasan",
+  "minutes": "Menit",
+  "seconds": "Detik",
+  "package": "Daya pada kemasan",
+  "oven": "Daya microwave Anda",
+  "hint": "Gunakan daya keluaran microwave dalam watt, bukan daya listrik masukannya.",
+  "result": "Perkiraan waktu pemanasan",
+  "units": "Menit : detik",
+  "note": "Ikuti petunjuk pada kemasan. Pertahankan waktu pendiaman yang ditentukan dan pastikan makanan panas hingga ke bagian dalam.",
+  "chart": "Langkah pemanasan yang sama pada daya lain",
+  "power": "Daya",
+  "time": "Waktu",
+  "empty": "Masukkan waktu dan kedua nilai daya.",
+  "invalid": "Masukkan bilangan bulat dari 0 hingga 9999.",
+  "watts": "Masukkan bilangan bulat dari 1 hingga 9999 W.",
+  "zero": "Masukkan waktu pemanasan minimal satu detik.",
+  "clear": "Hapus",
+  "example": "Muat contoh",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

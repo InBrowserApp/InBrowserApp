@@ -4388,6 +4388,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "microsoft-word-viewer",
   },
   {
+    category: "math",
+    name: "ตัวแปลงเวลาอุ่นไมโครเวฟ",
+    slug: "microwave-time-converter",
+  },
+  {
     category: "music",
     name: "รวมไฟล์ MIDI และแยกแทร็ก",
     slug: "midi-merger-splitter",

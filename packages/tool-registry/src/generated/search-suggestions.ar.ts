@@ -4388,6 +4388,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "microsoft-word-viewer",
   },
   {
+    category: "math",
+    name: "محول وقت الميكروويف",
+    slug: "microwave-time-converter",
+  },
+  {
     category: "music",
     name: "دمج ملفات MIDI وتقسيم مساراتها",
     slug: "midi-merger-splitter",

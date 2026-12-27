@@ -1,0 +1,23 @@
+{
+  "settings": "Tilberedningsanvisning",
+  "minutes": "Minutter",
+  "seconds": "Sekunder",
+  "package": "Effekt på pakken",
+  "oven": "Din mikrobølgeovn",
+  "hint": "Bruk mikrobølgeovnens avgitt effekt i watt, ikke elektrisk inngangseffekt.",
+  "result": "Anslått oppvarmingstid",
+  "units": "Minutter : sekunder",
+  "note": "Følg anvisningen på pakken. Behold angitt hviletid og kontroller at maten er varm tvers igjennom.",
+  "chart": "Samme oppvarmingstrinn ved andre effekter",
+  "power": "Effekt",
+  "time": "Tid",
+  "empty": "Skriv inn tid og begge effektene.",
+  "invalid": "Bruk hele tall fra 0 til 9999.",
+  "watts": "Skriv inn et helt tall fra 1 til 9999 W.",
+  "zero": "Angi minst ett sekund oppvarmingstid.",
+  "clear": "Tøm",
+  "example": "Last eksempel",
+  "copy": "Kopier resultat",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

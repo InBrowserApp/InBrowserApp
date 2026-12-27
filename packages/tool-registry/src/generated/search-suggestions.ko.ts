@@ -4388,6 +4388,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "microsoft-word-viewer",
   },
   {
+    category: "math",
+    name: "전자레인지 조리 시간 변환기",
+    slug: "microwave-time-converter",
+  },
+  {
     category: "music",
     name: "MIDI 파일 병합 및 트랙 분리",
     slug: "midi-merger-splitter",

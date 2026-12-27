@@ -1,0 +1,23 @@
+{
+  "settings": "Pişirme talimatları",
+  "minutes": "Dakika",
+  "seconds": "Saniye",
+  "package": "Paketteki güç",
+  "oven": "Mikrodalga fırınınız",
+  "hint": "Elektrik giriş gücünü değil, mikrodalga çıkış gücünü watt cinsinden kullanın.",
+  "result": "Tahmini ısıtma süresi",
+  "units": "Dakika : saniye",
+  "note": "Paket talimatlarına uyun. Belirtilen bekleme süresini koruyun ve yiyeceğin her yerinin sıcak olduğunu kontrol edin.",
+  "chart": "Diğer güçlerde aynı ısıtma aşaması",
+  "power": "Güç",
+  "time": "Süre",
+  "empty": "Süreyi ve iki güç değerini girin.",
+  "invalid": "0 ile 9999 arasında tam sayılar kullanın.",
+  "watts": "1 ile 9999 W arasında bir tam sayı girin.",
+  "zero": "En az bir saniyelik ısıtma süresi girin.",
+  "clear": "Temizle",
+  "example": "Örnek yükle",
+  "copy": "Sonucu kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

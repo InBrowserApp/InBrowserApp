@@ -80686,6 +80686,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "microwave-time-converter",
+    language: "ar",
+  },
+  {
+    slug: "microwave-time-converter",
+    language: "de",
+  },
+  {
+    slug: "microwave-time-converter",
+    language: "en",
+  },
+  {
+    slug: "microwave-time-converter",
+    language: "es",
+  },
+  {
+    slug: "microwave-time-converter",
+    language: "fr",
+  },
+  {
+    slug: "microwave-time-converter",
+    language: "he",
+  },
+  {
+    slug: "microwave-time-converter",
+    language: "hi",
+  },
+  {
+    slug: "microwave-time-converter",
+    language: "id",
+  },
+  {
+    slug: "microwave-time-converter",
+    language: "it",
+  },
+  {
+    slug: "microwave-time-converter",
+    language: "ja",
+  },
+  {
+    slug: "microwave-time-converter",
+    language: "ko",
+  },
+  {
+    slug: "microwave-time-converter",
+    language: "ms",
+  },
+  {
+    slug: "microwave-time-converter",
+    language: "nl",
+  },
+  {
+    slug: "microwave-time-converter",
+    language: "no",
+  },
+  {
+    slug: "microwave-time-converter",
+    language: "pl",
+  },
+  {
+    slug: "microwave-time-converter",
+    language: "pt",
+  },
+  {
+    slug: "microwave-time-converter",
+    language: "ru",
+  },
+  {
+    slug: "microwave-time-converter",
+    language: "sv",
+  },
+  {
+    slug: "microwave-time-converter",
+    language: "th",
+  },
+  {
+    slug: "microwave-time-converter",
+    language: "tr",
+  },
+  {
+    slug: "microwave-time-converter",
+    language: "vi",
+  },
+  {
+    slug: "microwave-time-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "microwave-time-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "midi-merger-splitter",
     language: "ar",
   },

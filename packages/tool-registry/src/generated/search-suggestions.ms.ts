@@ -4388,6 +4388,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "microsoft-word-viewer",
   },
   {
+    category: "math",
+    name: "Penukar Masa Ketuhar Gelombang Mikro",
+    slug: "microwave-time-converter",
+  },
+  {
     category: "music",
     name: "Gabung Fail MIDI dan Pisahkan Trek",
     slug: "midi-merger-splitter",

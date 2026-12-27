@@ -1,0 +1,23 @@
+{
+  "settings": "Cooking instructions",
+  "minutes": "Minutes",
+  "seconds": "Seconds",
+  "package": "Power on package",
+  "oven": "Your microwave",
+  "hint": "Use the microwave output power in watts, not the electrical input rating.",
+  "result": "Estimated heating time",
+  "units": "Minutes : seconds",
+  "note": "Follow the package instructions. Keep the specified standing time and check the food is hot throughout.",
+  "chart": "Same heating step at other wattages",
+  "power": "Power",
+  "time": "Time",
+  "empty": "Enter a time and both wattages.",
+  "invalid": "Use whole numbers from 0 to 9999.",
+  "watts": "Enter a whole number from 1 to 9999 W.",
+  "zero": "Enter at least one second of heating time.",
+  "clear": "Clear",
+  "example": "Load example",
+  "copy": "Copy result",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

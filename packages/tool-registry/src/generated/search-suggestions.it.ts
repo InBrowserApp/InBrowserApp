@@ -4388,6 +4388,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "microsoft-word-viewer",
   },
   {
+    category: "math",
+    name: "Convertitore tempi microonde",
+    slug: "microwave-time-converter",
+  },
+  {
     category: "music",
     name: "Unisci file MIDI e separa tracce",
     slug: "midi-merger-splitter",

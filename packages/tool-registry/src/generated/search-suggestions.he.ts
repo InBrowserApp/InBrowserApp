@@ -4388,6 +4388,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "microsoft-word-viewer",
   },
   {
+    category: "math",
+    name: "ממיר זמני מיקרוגל",
+    slug: "microwave-time-converter",
+  },
+  {
     category: "music",
     name: "איחוד קובצי MIDI ופיצול רצועות",
     slug: "midi-merger-splitter",
