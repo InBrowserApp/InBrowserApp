@@ -42,6 +42,7 @@ export default function RampCalculator({
   const [display, setDisplay] = useState(initialDisplay)
   const { mode } = display
   const { rise, value, result, errors } = calculate(input, lang)
+  const invalid = errors.rise || errors.value
   function editable(x: number, precise = false) {
     return x.toLocaleString(lang, {
       useGrouping: false,
@@ -123,16 +124,17 @@ export default function RampCalculator({
               error ? id + key + "error" : hint ? id + "hint" : undefined
             }
           />
-          {distance
-            ? unit(key, name + " · " + m.unit)
-            : mode === "grade"
-              ? "%"
-              : mode === "angle"
-                ? "°"
-                : null}
+          {distance ? (
+            unit(key, name + " · " + m.unit)
+          ) : mode === "grade" ? (
+            <span className={lang === "tr" ? "order-first" : undefined}>%</span>
+          ) : mode === "angle" ? (
+            "°"
+          ) : null}
         </div>
         {error && (
           <span
+            role="alert"
             id={id + key + "error"}
             className="font-normal text-destructive"
           >
@@ -147,9 +149,10 @@ export default function RampCalculator({
       </div>
     )
   }
-  function format(n: number) {
+  function format(n: number, style: "percent" | "decimal" = "decimal") {
     const scientific = n >= 1e6 || n < 0.001
-    return n.toLocaleString(lang, {
+    return (style === "percent" ? n / 100 : n).toLocaleString(lang, {
+      style,
       useGrouping: false,
       notation: scientific ? "scientific" : "standard",
       maximumSignificantDigits: scientific ? 4 : 6,
@@ -162,21 +165,18 @@ export default function RampCalculator({
     length: length(result.length),
     rise: length(result.rise),
     ratio: "1 : " + format(result.ratio),
-    grade: format(result.grade) + "%",
+    grade: format(result.grade, "percent"),
     angle:
       (result.angle > 89.9999 ? editable(result.angle) : format(result.angle)) +
       "°",
   }
   const keys = ["run", "length", "rise", "ratio", "grade", "angle"] as const
+  const rtl = lang === "ar" || lang === "he"
   const copy = values
     ? keys
         .map(
           (k) =>
-            m[k] +
-            ": " +
-            (lang === "ar" || lang === "he"
-              ? "\u2068" + values[k] + "\u2069"
-              : values[k])
+            m[k] + ": " + (rtl ? "\u2068" + values[k] + "\u2069" : values[k])
         )
         .join("\n")
     : ""
@@ -222,7 +222,7 @@ export default function RampCalculator({
         </div>
         <p className="text-sm text-muted-foreground">{m.note}</p>
       </div>
-      <div className={panel}>
+      <div className={invalid ? undefined : panel}>
         {result && values && (
           <Diagram
             rise={result.rise}
@@ -253,18 +253,20 @@ export default function RampCalculator({
               ))}
             </dl>
           ) : (
-            <p className="text-muted-foreground">{m.missing}</p>
+            !invalid && <p className="text-muted-foreground">{m.missing}</p>
           )}
         </div>
-        <ToolCopyButton
-          key={copy}
-          value={copy}
-          copyLabel={m.copy}
-          copiedLabel={m.copied}
-          failedLabel={m.failed}
-          variant="default"
-          className="h-10"
-        />
+        {values && (
+          <ToolCopyButton
+            key={copy}
+            value={copy}
+            copyLabel={m.copy}
+            copiedLabel={m.copied}
+            failedLabel={m.failed}
+            variant="default"
+            className="h-10"
+          />
+        )}
       </div>
     </fieldset>
   )

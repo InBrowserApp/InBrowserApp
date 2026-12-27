@@ -81,8 +81,16 @@ test("carries measurements between modes, converts units, copies and recovers", 
   change(m.known, "length")
   screen.getByDisplayValue("50")
   change(m.length, "29")
-  screen.getByText(m.lengthError)
-  expect(button(m.copy).hasAttribute("disabled")).toBe(true)
+  expect(screen.getByRole("alert").textContent).toBe(m.lengthError)
+  expect(screen.queryByText(m.missing)).toBeNull()
+  expect(screen.queryByRole("button", { name: m.copy })).toBeNull()
+  change(m.length, "50")
+  button(m.copy)
+  change(m.rise, "51")
+  expect(screen.getByRole("alert").textContent).toBe(m.lengthError)
+  change(m.rise, "30")
+  expect(screen.queryByRole("alert")).toBeNull()
+  button(m.copy)
   change(m.known, "angle")
   change(m.angle, "90")
   screen.getByText(m.angleError)
@@ -118,4 +126,15 @@ test("keeps source precision while switching views and fixes the visible dimensi
   change(m.known, "grade")
   change(m.known, "ratio")
   screen.getByDisplayValue("1.234567890123456")
+})
+
+test("uses the local percent position and decimal separator", () => {
+  render(<RampCalculator lang="tr" messages={m} />)
+  fireEvent.change(screen.getByLabelText(m.known), {
+    target: { value: "grade" },
+  })
+  fireEvent.change(screen.getByLabelText(m.grade), {
+    target: { value: "12,5" },
+  })
+  screen.getByText("%12,5")
 })
