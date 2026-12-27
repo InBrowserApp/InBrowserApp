@@ -95958,6 +95958,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "printable-circle-templates",
+    language: "ar",
+  },
+  {
+    slug: "printable-circle-templates",
+    language: "de",
+  },
+  {
+    slug: "printable-circle-templates",
+    language: "en",
+  },
+  {
+    slug: "printable-circle-templates",
+    language: "es",
+  },
+  {
+    slug: "printable-circle-templates",
+    language: "fr",
+  },
+  {
+    slug: "printable-circle-templates",
+    language: "he",
+  },
+  {
+    slug: "printable-circle-templates",
+    language: "hi",
+  },
+  {
+    slug: "printable-circle-templates",
+    language: "id",
+  },
+  {
+    slug: "printable-circle-templates",
+    language: "it",
+  },
+  {
+    slug: "printable-circle-templates",
+    language: "ja",
+  },
+  {
+    slug: "printable-circle-templates",
+    language: "ko",
+  },
+  {
+    slug: "printable-circle-templates",
+    language: "ms",
+  },
+  {
+    slug: "printable-circle-templates",
+    language: "nl",
+  },
+  {
+    slug: "printable-circle-templates",
+    language: "no",
+  },
+  {
+    slug: "printable-circle-templates",
+    language: "pl",
+  },
+  {
+    slug: "printable-circle-templates",
+    language: "pt",
+  },
+  {
+    slug: "printable-circle-templates",
+    language: "ru",
+  },
+  {
+    slug: "printable-circle-templates",
+    language: "sv",
+  },
+  {
+    slug: "printable-circle-templates",
+    language: "th",
+  },
+  {
+    slug: "printable-circle-templates",
+    language: "tr",
+  },
+  {
+    slug: "printable-circle-templates",
+    language: "vi",
+  },
+  {
+    slug: "printable-circle-templates",
+    language: "zh-CN",
+  },
+  {
+    slug: "printable-circle-templates",
+    language: "zh-TW",
+  },
+  {
     slug: "printable-flashcard-maker",
     language: "ar",
   },

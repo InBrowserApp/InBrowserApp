@@ -5218,6 +5218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "print-size-calculator",
   },
   {
+    category: "pdf",
+    name: "Cirkelmallar att skriva ut",
+    slug: "printable-circle-templates",
+  },
+  {
     category: "document",
     name: "Skapa utskrivbara flashkort",
     slug: "printable-flashcard-maker",

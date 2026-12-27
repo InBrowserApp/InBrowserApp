@@ -5218,6 +5218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "print-size-calculator",
   },
   {
+    category: "pdf",
+    name: "Sagome di cerchi da stampare",
+    slug: "printable-circle-templates",
+  },
+  {
     category: "document",
     name: "Creatore di flashcard stampabili",
     slug: "printable-flashcard-maker",

@@ -5218,6 +5218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "print-size-calculator",
   },
   {
+    category: "pdf",
+    name: "שבלונות עיגולים להדפסה",
+    slug: "printable-circle-templates",
+  },
+  {
     category: "document",
     name: "יצירת כרטיסיות לימוד להדפסה",
     slug: "printable-flashcard-maker",

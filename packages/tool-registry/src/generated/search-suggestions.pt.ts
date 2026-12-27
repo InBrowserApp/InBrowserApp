@@ -5218,6 +5218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "print-size-calculator",
   },
   {
+    category: "pdf",
+    name: "Moldes de círculos para imprimir",
+    slug: "printable-circle-templates",
+  },
+  {
     category: "document",
     name: "Criador de flashcards para imprimir",
     slug: "printable-flashcard-maker",

@@ -1,0 +1,19 @@
+{
+  "paper": "Papierformaat",
+  "letter": "US Letter",
+  "diameter": "Diameter",
+  "hint": "Je kunt beide velden aanpassen. De PDF gebruikt de laatst ingevoerde waarde. Alleen de weergave van de omgerekende waarde is afgerond.",
+  "invalid": "Vul een diameter in met maximaal 4 decimalen en zonder scheidingstekens voor duizendtallen.",
+  "range": "Kies voor dit papierformaat een diameter van 5 tot {max} mm.",
+  "layout": "Indeling",
+  "single": "Eén cirkel",
+  "grid": "Rechte rijen",
+  "staggered": "Verspringende rijen",
+  "center": "Elk middelpunt met een kruisje markeren",
+  "count": "Cirkels op de pagina",
+  "preview": "Paginavoorbeeld",
+  "download": "PDF downloaden",
+  "preparing": "PDF voorbereiden…",
+  "failed": "Kan de PDF niet maken. Probeer het opnieuw.",
+  "check": "Print op ware grootte (100%). Controleer vóór het knippen of het controlevierkant 20 mm breed en 20 mm hoog is."
+}

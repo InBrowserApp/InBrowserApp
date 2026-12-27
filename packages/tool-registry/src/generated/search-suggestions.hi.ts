@@ -5218,6 +5218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "print-size-calculator",
   },
   {
+    category: "pdf",
+    name: "प्रिंट करने योग्य गोल टेम्पलेट",
+    slug: "printable-circle-templates",
+  },
+  {
     category: "document",
     name: "प्रिंट करने योग्य फ़्लैशकार्ड मेकर",
     slug: "printable-flashcard-maker",

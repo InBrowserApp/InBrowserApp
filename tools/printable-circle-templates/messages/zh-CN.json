@@ -1,0 +1,19 @@
+{
+  "paper": "纸张大小",
+  "letter": "美式 Letter",
+  "diameter": "直径",
+  "hint": "任选一栏输入。PDF 采用最后输入的值，换算值仅在显示时四舍五入。",
+  "invalid": "请输入直径，最多保留 4 位小数，不加千位分隔符。",
+  "range": "此纸张适用的直径范围为 5 至 {max} mm。",
+  "layout": "排列方式",
+  "single": "单个圆",
+  "grid": "整齐排列",
+  "staggered": "交错排列",
+  "center": "用十字标出每个圆的圆心",
+  "count": "本页圆形数量",
+  "preview": "页面预览",
+  "download": "下载 PDF",
+  "preparing": "正在准备 PDF…",
+  "failed": "无法生成 PDF，请重试。",
+  "check": "按实际大小（100%）打印。裁剪前请确认校验方框的宽和高均为 20 mm。"
+}

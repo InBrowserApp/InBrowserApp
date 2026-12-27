@@ -5218,6 +5218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "print-size-calculator",
   },
   {
+    category: "pdf",
+    name: "印刷用の円形型紙作成ツール",
+    slug: "printable-circle-templates",
+  },
+  {
     category: "document",
     name: "印刷用フラッシュカード作成ツール",
     slug: "printable-flashcard-maker",

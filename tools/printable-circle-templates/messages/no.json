@@ -1,0 +1,19 @@
+{
+  "paper": "Papirformat",
+  "letter": "US Letter",
+  "diameter": "Diameter",
+  "hint": "Du kan endre begge feltene. PDF-filen bruker den sist oppgitte verdien. Den omregnede verdien avrundes bare på skjermen.",
+  "invalid": "Oppgi en diameter med høyst 4 desimaler og uten tusenskilletegn.",
+  "range": "Velg en diameter fra 5 til {max} mm for dette papirformatet.",
+  "layout": "Oppsett",
+  "single": "Én sirkel",
+  "grid": "Rette rader",
+  "staggered": "Rader med forskyvning",
+  "center": "Marker sentrum i hver sirkel med et kryss",
+  "count": "Sirkler på siden",
+  "preview": "Forhåndsvisning",
+  "download": "Last ned PDF",
+  "preparing": "Klargjør PDF…",
+  "failed": "Kunne ikke lage PDF-filen. Prøv igjen.",
+  "check": "Skriv ut i faktisk størrelse (100 %). Sjekk at kontrollkvadratet er 20 mm bredt og 20 mm høyt før du klipper."
+}

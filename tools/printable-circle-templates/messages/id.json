@@ -1,0 +1,19 @@
+{
+  "paper": "Ukuran kertas",
+  "letter": "US Letter",
+  "diameter": "Diameter",
+  "hint": "Isi salah satu kolom. PDF memakai nilai terakhir yang Anda masukkan. Hasil konversi hanya dibulatkan untuk tampilan.",
+  "invalid": "Masukkan diameter dengan maksimal 4 angka desimal tanpa pemisah ribuan.",
+  "range": "Pilih diameter dari 5 hingga {max} mm untuk ukuran kertas ini.",
+  "layout": "Tata letak",
+  "single": "Satu lingkaran",
+  "grid": "Baris sejajar",
+  "staggered": "Baris berselang-seling",
+  "center": "Tandai setiap pusat dengan tanda tambah",
+  "count": "Lingkaran per halaman",
+  "preview": "Pratinjau halaman",
+  "download": "Unduh PDF",
+  "preparing": "Menyiapkan PDF…",
+  "failed": "PDF gagal dibuat. Coba lagi.",
+  "check": "Cetak sesuai ukuran asli (100%). Sebelum menggunting, pastikan lebar dan tinggi kotak pemeriksa masing-masing 20 mm."
+}

@@ -1,0 +1,19 @@
+{
+  "paper": "Formato carta",
+  "letter": "US Letter",
+  "diameter": "Diametro",
+  "hint": "Puoi modificare entrambi i campi. Il PDF usa l’ultimo valore inserito. Solo il valore convertito mostrato a schermo è arrotondato.",
+  "invalid": "Inserisci un diametro con al massimo 4 decimali e senza separatori delle migliaia.",
+  "range": "Per questo formato di carta scegli un diametro da 5 a {max} mm.",
+  "layout": "Disposizione",
+  "single": "Un cerchio",
+  "grid": "File allineate",
+  "staggered": "File sfalsate",
+  "center": "Segna ogni centro con una croce",
+  "count": "Cerchi sulla pagina",
+  "preview": "Anteprima di pagina",
+  "download": "Scarica PDF",
+  "preparing": "Preparazione del PDF…",
+  "failed": "Impossibile creare il PDF. Riprova.",
+  "check": "Stampa in dimensioni effettive (100%). Prima di ritagliare, verifica che il quadrato di controllo misuri 20 mm sia in larghezza sia in altezza."
+}

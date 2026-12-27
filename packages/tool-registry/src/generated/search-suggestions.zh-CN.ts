@@ -5218,6 +5218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "print-size-calculator",
   },
   {
+    category: "pdf",
+    name: "可打印圆形模板",
+    slug: "printable-circle-templates",
+  },
+  {
     category: "document",
     name: "可打印闪卡制作工具",
     slug: "printable-flashcard-maker",

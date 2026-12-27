@@ -1,0 +1,19 @@
+{
+  "paper": "紙張大小",
+  "letter": "美規 Letter",
+  "diameter": "直徑",
+  "hint": "任選一欄輸入。PDF 會採用最後輸入的數值，換算值只在顯示時四捨五入。",
+  "invalid": "請輸入直徑，最多 4 位小數，不加千分位分隔符號。",
+  "range": "此紙張可用的直徑範圍為 5 至 {max} mm。",
+  "layout": "排列方式",
+  "single": "單一圓形",
+  "grid": "對齊排列",
+  "staggered": "交錯排列",
+  "center": "以十字標示每個圓心",
+  "count": "本頁圓形數量",
+  "preview": "頁面預覽",
+  "download": "下載 PDF",
+  "preparing": "正在準備 PDF…",
+  "failed": "無法建立 PDF，請再試一次。",
+  "check": "以實際大小（100%）列印。裁剪前請確認校正方框的寬和高都是 20 mm。"
+}
