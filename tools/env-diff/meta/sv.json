@@ -1,0 +1,4 @@
+{
+  "name": ".env-jämförelse",
+  "description": "Jämför två .env-filer lokalt för att hitta saknade nycklar, extra variabler och ändrade värden. Kopiera en rapport med bara variabelnamn utan att visa värdena."
+}

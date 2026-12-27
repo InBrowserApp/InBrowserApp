@@ -1,0 +1,4 @@
+{
+  "name": "Comparaison .env",
+  "description": "Comparez localement deux fichiers .env pour trouver les clés manquantes, variables supplémentaires et valeurs modifiées. Copiez un rapport contenant seulement les noms, sans exposer les valeurs."
+}

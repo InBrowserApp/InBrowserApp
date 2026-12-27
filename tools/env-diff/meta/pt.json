@@ -1,0 +1,4 @@
+{
+  "name": "Comparação de .env",
+  "description": "Compare dois arquivos .env localmente para encontrar chaves ausentes, variáveis extras e valores alterados. Copie um relatório apenas com nomes sem expor os valores."
+}

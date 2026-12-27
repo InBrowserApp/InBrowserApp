@@ -2243,6 +2243,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "env-converter",
   },
   {
+    category: "developer",
+    name: "Perbandingan fail .env",
+    slug: "env-diff",
+  },
+  {
     category: "document",
     name: "Pencetak Sampul Surat",
     slug: "envelope-printer",

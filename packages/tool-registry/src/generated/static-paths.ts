@@ -41218,6 +41218,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "env-diff",
+    language: "ar",
+  },
+  {
+    slug: "env-diff",
+    language: "de",
+  },
+  {
+    slug: "env-diff",
+    language: "en",
+  },
+  {
+    slug: "env-diff",
+    language: "es",
+  },
+  {
+    slug: "env-diff",
+    language: "fr",
+  },
+  {
+    slug: "env-diff",
+    language: "he",
+  },
+  {
+    slug: "env-diff",
+    language: "hi",
+  },
+  {
+    slug: "env-diff",
+    language: "id",
+  },
+  {
+    slug: "env-diff",
+    language: "it",
+  },
+  {
+    slug: "env-diff",
+    language: "ja",
+  },
+  {
+    slug: "env-diff",
+    language: "ko",
+  },
+  {
+    slug: "env-diff",
+    language: "ms",
+  },
+  {
+    slug: "env-diff",
+    language: "nl",
+  },
+  {
+    slug: "env-diff",
+    language: "no",
+  },
+  {
+    slug: "env-diff",
+    language: "pl",
+  },
+  {
+    slug: "env-diff",
+    language: "pt",
+  },
+  {
+    slug: "env-diff",
+    language: "ru",
+  },
+  {
+    slug: "env-diff",
+    language: "sv",
+  },
+  {
+    slug: "env-diff",
+    language: "th",
+  },
+  {
+    slug: "env-diff",
+    language: "tr",
+  },
+  {
+    slug: "env-diff",
+    language: "vi",
+  },
+  {
+    slug: "env-diff",
+    language: "zh-CN",
+  },
+  {
+    slug: "env-diff",
+    language: "zh-TW",
+  },
+  {
     slug: "envelope-printer",
     language: "ar",
   },

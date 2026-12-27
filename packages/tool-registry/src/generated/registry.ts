@@ -60539,6 +60539,140 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["yaml-to-json-converter", "toml-to-json-converter"],
   },
   {
+    slug: "env-diff",
+    category: "developer",
+    icon: "file-diff",
+    tags: [
+      "env diff",
+      "compare .env files",
+      "dotenv",
+      "environment variables",
+      "missing keys",
+      ".env.example",
+      "configuration",
+      "DevOps",
+    ],
+    locales: {
+      ar: {
+        name: "مقارنة ملفات ⁦.env⁩",
+        description:
+          "قارن ملفي ⁦.env⁩ في متصفحك لتحديد المفاتيح الناقصة والمتغيرات الإضافية والقيم التي تغيّرت. انسخ تقريرًا يضم أسماء المتغيرات فقط دون كشف قيمها.",
+      },
+      de: {
+        name: ".env-Vergleich",
+        description:
+          "Vergleiche zwei .env-Dateien lokal auf fehlende Schlüssel, zusätzliche Variablen und geänderte Werte. Kopiere einen Bericht nur mit Variablennamen ohne Werte.",
+      },
+      en: {
+        name: ".env Diff",
+        description:
+          "Compare two .env files locally to find missing keys, extra variables and changed values. Copy a report with variable names only, without exposing the values.",
+      },
+      es: {
+        name: "Comparador de .env",
+        description:
+          "Compara dos archivos .env localmente para encontrar claves ausentes, variables adicionales y valores cambiados. Copia un informe solo con nombres, sin exponer valores.",
+      },
+      fr: {
+        name: "Comparaison .env",
+        description:
+          "Comparez localement deux fichiers .env pour trouver les clés manquantes, variables supplémentaires et valeurs modifiées. Copiez un rapport contenant seulement les noms, sans exposer les valeurs.",
+      },
+      he: {
+        name: "השוואת קובצי ⁦.env⁩",
+        description:
+          "השוו שני קובצי ⁦.env⁩ בדפדפן כדי לאתר מפתחות חסרים, משתנים נוספים וערכים שהשתנו. העתיקו דוח שמכיל רק את שמות המשתנים בלי לחשוף את הערכים.",
+      },
+      hi: {
+        name: ".env फ़ाइलों की तुलना",
+        description:
+          "ब्राउज़र में दो .env फ़ाइलों की तुलना करके छूटी हुई कुंजियाँ, अतिरिक्त वैरिएबल और बदले हुए मान खोजें। मान दिखाए बिना सिर्फ़ वैरिएबल के नामों की रिपोर्ट कॉपी करें।",
+      },
+      id: {
+        name: "Pembanding file .env",
+        description:
+          "Bandingkan dua file .env di browser untuk menemukan kunci yang hilang, variabel tambahan, dan nilai yang berubah. Salin laporan berisi nama variabel saja tanpa mengungkap nilainya.",
+      },
+      it: {
+        name: "Confronto .env",
+        description:
+          "Confronta localmente due file .env per trovare chiavi mancanti, variabili aggiuntive e valori cambiati. Copia un rapporto con i soli nomi senza esporre i valori.",
+      },
+      ja: {
+        name: ".env差分比較",
+        description:
+          "2つの.envファイルをローカルで比較し、不足キー、余分な変数、異なる値を探します。値を表示せず、変数名だけのレポートをコピーできます。",
+      },
+      ko: {
+        name: ".env 비교",
+        description:
+          "두 .env 파일을 로컬에서 비교해 누락된 키, 추가 변수와 다른 값을 찾습니다. 값을 노출하지 않고 변수 이름만 포함한 보고서를 복사하세요.",
+      },
+      ms: {
+        name: "Perbandingan fail .env",
+        description:
+          "Bandingkan dua fail .env dalam pelayar untuk mencari kunci yang tiada, pemboleh ubah tambahan dan nilai yang berubah. Salin laporan yang hanya menyenaraikan nama pemboleh ubah tanpa mendedahkan nilainya.",
+      },
+      nl: {
+        name: ".env vergelijken",
+        description:
+          "Vergelijk twee .env-bestanden lokaal op ontbrekende sleutels, extra variabelen en gewijzigde waarden. Kopieer een rapport met alleen variabelenamen zonder waarden bloot te geven.",
+      },
+      no: {
+        name: ".env-sammenligning",
+        description:
+          "Sammenlign to .env-filer lokalt for manglende nøkler, ekstra variabler og endrede verdier. Kopier en rapport med bare variabelnavn uten å vise verdiene.",
+      },
+      pl: {
+        name: "Porównanie .env",
+        description:
+          "Porównaj lokalnie dwa pliki .env, aby znaleźć brakujące klucze, dodatkowe zmienne i zmienione wartości. Skopiuj raport zawierający tylko nazwy zmiennych bez ujawniania wartości.",
+      },
+      pt: {
+        name: "Comparação de .env",
+        description:
+          "Compare dois arquivos .env localmente para encontrar chaves ausentes, variáveis extras e valores alterados. Copie um relatório apenas com nomes sem expor os valores.",
+      },
+      ru: {
+        name: "Сравнение .env",
+        description:
+          "Сравните два файла .env локально, чтобы найти отсутствующие ключи, дополнительные переменные и изменённые значения. Скопируйте отчёт только с именами переменных без раскрытия значений.",
+      },
+      sv: {
+        name: ".env-jämförelse",
+        description:
+          "Jämför två .env-filer lokalt för att hitta saknade nycklar, extra variabler och ändrade värden. Kopiera en rapport med bara variabelnamn utan att visa värdena.",
+      },
+      th: {
+        name: "เปรียบเทียบไฟล์ .env",
+        description:
+          "เปรียบเทียบไฟล์ .env สองไฟล์ในเบราว์เซอร์เพื่อหาคีย์ที่ขาดไป ตัวแปรที่เพิ่มมา และค่าที่เปลี่ยนไป คัดลอกรายงานที่มีเฉพาะชื่อตัวแปรโดยไม่เปิดเผยค่า",
+      },
+      tr: {
+        name: ".env Karşılaştırma",
+        description:
+          "Eksik anahtarları, fazladan değişkenleri ve değişen değerleri bulmak için iki .env dosyasını yerel olarak karşılaştırın. Değerleri açığa çıkarmadan yalnızca değişken adlarını içeren bir rapor kopyalayın.",
+      },
+      vi: {
+        name: "So sánh tệp .env",
+        description:
+          "So sánh hai tệp .env ngay trong trình duyệt để tìm khóa còn thiếu, biến bổ sung và giá trị đã thay đổi. Sao chép báo cáo chỉ gồm tên biến mà không tiết lộ giá trị.",
+      },
+      "zh-CN": {
+        name: ".env 差异比较",
+        description:
+          "在本地比较两个 .env 文件，找出缺失键、多余变量和不同的值。复制仅含变量名的报告，不暴露变量值。",
+      },
+      "zh-TW": {
+        name: ".env 差異比較",
+        description:
+          "在本機比較兩個 .env 檔案，找出缺少的鍵、多餘變數和不同的值。複製僅含變數名稱的報告，不暴露變數值。",
+      },
+    },
+    relatedGroups: ["configuration-formats"],
+    relatedTools: ["env-converter", "text-diff", "list-comparer"],
+  },
+  {
     slug: "envelope-printer",
     category: "document",
     secondaryCategories: ["pdf"],
@@ -271964,6 +272098,140 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["configuration-formats"],
     relatedTools: ["yaml-to-json-converter", "toml-to-json-converter"],
+  },
+  "env-diff": {
+    slug: "env-diff",
+    category: "developer",
+    icon: "file-diff",
+    tags: [
+      "env diff",
+      "compare .env files",
+      "dotenv",
+      "environment variables",
+      "missing keys",
+      ".env.example",
+      "configuration",
+      "DevOps",
+    ],
+    locales: {
+      ar: {
+        name: "مقارنة ملفات ⁦.env⁩",
+        description:
+          "قارن ملفي ⁦.env⁩ في متصفحك لتحديد المفاتيح الناقصة والمتغيرات الإضافية والقيم التي تغيّرت. انسخ تقريرًا يضم أسماء المتغيرات فقط دون كشف قيمها.",
+      },
+      de: {
+        name: ".env-Vergleich",
+        description:
+          "Vergleiche zwei .env-Dateien lokal auf fehlende Schlüssel, zusätzliche Variablen und geänderte Werte. Kopiere einen Bericht nur mit Variablennamen ohne Werte.",
+      },
+      en: {
+        name: ".env Diff",
+        description:
+          "Compare two .env files locally to find missing keys, extra variables and changed values. Copy a report with variable names only, without exposing the values.",
+      },
+      es: {
+        name: "Comparador de .env",
+        description:
+          "Compara dos archivos .env localmente para encontrar claves ausentes, variables adicionales y valores cambiados. Copia un informe solo con nombres, sin exponer valores.",
+      },
+      fr: {
+        name: "Comparaison .env",
+        description:
+          "Comparez localement deux fichiers .env pour trouver les clés manquantes, variables supplémentaires et valeurs modifiées. Copiez un rapport contenant seulement les noms, sans exposer les valeurs.",
+      },
+      he: {
+        name: "השוואת קובצי ⁦.env⁩",
+        description:
+          "השוו שני קובצי ⁦.env⁩ בדפדפן כדי לאתר מפתחות חסרים, משתנים נוספים וערכים שהשתנו. העתיקו דוח שמכיל רק את שמות המשתנים בלי לחשוף את הערכים.",
+      },
+      hi: {
+        name: ".env फ़ाइलों की तुलना",
+        description:
+          "ब्राउज़र में दो .env फ़ाइलों की तुलना करके छूटी हुई कुंजियाँ, अतिरिक्त वैरिएबल और बदले हुए मान खोजें। मान दिखाए बिना सिर्फ़ वैरिएबल के नामों की रिपोर्ट कॉपी करें।",
+      },
+      id: {
+        name: "Pembanding file .env",
+        description:
+          "Bandingkan dua file .env di browser untuk menemukan kunci yang hilang, variabel tambahan, dan nilai yang berubah. Salin laporan berisi nama variabel saja tanpa mengungkap nilainya.",
+      },
+      it: {
+        name: "Confronto .env",
+        description:
+          "Confronta localmente due file .env per trovare chiavi mancanti, variabili aggiuntive e valori cambiati. Copia un rapporto con i soli nomi senza esporre i valori.",
+      },
+      ja: {
+        name: ".env差分比較",
+        description:
+          "2つの.envファイルをローカルで比較し、不足キー、余分な変数、異なる値を探します。値を表示せず、変数名だけのレポートをコピーできます。",
+      },
+      ko: {
+        name: ".env 비교",
+        description:
+          "두 .env 파일을 로컬에서 비교해 누락된 키, 추가 변수와 다른 값을 찾습니다. 값을 노출하지 않고 변수 이름만 포함한 보고서를 복사하세요.",
+      },
+      ms: {
+        name: "Perbandingan fail .env",
+        description:
+          "Bandingkan dua fail .env dalam pelayar untuk mencari kunci yang tiada, pemboleh ubah tambahan dan nilai yang berubah. Salin laporan yang hanya menyenaraikan nama pemboleh ubah tanpa mendedahkan nilainya.",
+      },
+      nl: {
+        name: ".env vergelijken",
+        description:
+          "Vergelijk twee .env-bestanden lokaal op ontbrekende sleutels, extra variabelen en gewijzigde waarden. Kopieer een rapport met alleen variabelenamen zonder waarden bloot te geven.",
+      },
+      no: {
+        name: ".env-sammenligning",
+        description:
+          "Sammenlign to .env-filer lokalt for manglende nøkler, ekstra variabler og endrede verdier. Kopier en rapport med bare variabelnavn uten å vise verdiene.",
+      },
+      pl: {
+        name: "Porównanie .env",
+        description:
+          "Porównaj lokalnie dwa pliki .env, aby znaleźć brakujące klucze, dodatkowe zmienne i zmienione wartości. Skopiuj raport zawierający tylko nazwy zmiennych bez ujawniania wartości.",
+      },
+      pt: {
+        name: "Comparação de .env",
+        description:
+          "Compare dois arquivos .env localmente para encontrar chaves ausentes, variáveis extras e valores alterados. Copie um relatório apenas com nomes sem expor os valores.",
+      },
+      ru: {
+        name: "Сравнение .env",
+        description:
+          "Сравните два файла .env локально, чтобы найти отсутствующие ключи, дополнительные переменные и изменённые значения. Скопируйте отчёт только с именами переменных без раскрытия значений.",
+      },
+      sv: {
+        name: ".env-jämförelse",
+        description:
+          "Jämför två .env-filer lokalt för att hitta saknade nycklar, extra variabler och ändrade värden. Kopiera en rapport med bara variabelnamn utan att visa värdena.",
+      },
+      th: {
+        name: "เปรียบเทียบไฟล์ .env",
+        description:
+          "เปรียบเทียบไฟล์ .env สองไฟล์ในเบราว์เซอร์เพื่อหาคีย์ที่ขาดไป ตัวแปรที่เพิ่มมา และค่าที่เปลี่ยนไป คัดลอกรายงานที่มีเฉพาะชื่อตัวแปรโดยไม่เปิดเผยค่า",
+      },
+      tr: {
+        name: ".env Karşılaştırma",
+        description:
+          "Eksik anahtarları, fazladan değişkenleri ve değişen değerleri bulmak için iki .env dosyasını yerel olarak karşılaştırın. Değerleri açığa çıkarmadan yalnızca değişken adlarını içeren bir rapor kopyalayın.",
+      },
+      vi: {
+        name: "So sánh tệp .env",
+        description:
+          "So sánh hai tệp .env ngay trong trình duyệt để tìm khóa còn thiếu, biến bổ sung và giá trị đã thay đổi. Sao chép báo cáo chỉ gồm tên biến mà không tiết lộ giá trị.",
+      },
+      "zh-CN": {
+        name: ".env 差异比较",
+        description:
+          "在本地比较两个 .env 文件，找出缺失键、多余变量和不同的值。复制仅含变量名的报告，不暴露变量值。",
+      },
+      "zh-TW": {
+        name: ".env 差異比較",
+        description:
+          "在本機比較兩個 .env 檔案，找出缺少的鍵、多餘變數和不同的值。複製僅含變數名稱的報告，不暴露變數值。",
+      },
+    },
+    relatedGroups: ["configuration-formats"],
+    relatedTools: ["env-converter", "text-diff", "list-comparer"],
   },
   "envelope-printer": {
     slug: "envelope-printer",

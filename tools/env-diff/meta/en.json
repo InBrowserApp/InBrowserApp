@@ -1,0 +1,4 @@
+{
+  "name": ".env Diff",
+  "description": "Compare two .env files locally to find missing keys, extra variables and changed values. Copy a report with variable names only, without exposing the values."
+}

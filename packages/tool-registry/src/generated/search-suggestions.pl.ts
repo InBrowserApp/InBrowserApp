@@ -2243,6 +2243,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "env-converter",
   },
   {
+    category: "developer",
+    name: "Porównanie .env",
+    slug: "env-diff",
+  },
+  {
     category: "document",
     name: "Drukowanie adresów na kopertach",
     slug: "envelope-printer",

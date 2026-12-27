@@ -1,6 +1,6 @@
 import { dump, JSON_SCHEMA, load, YAMLException } from "js-yaml"
 
-import { ENV_KEY, parseEnv } from "./parse-env"
+import { ENV_KEY, parseEnv } from "@workspace/dotenv"
 import type {
   ConversionResult,
   Diagnostic,

@@ -2243,6 +2243,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "env-converter",
   },
   {
+    category: "developer",
+    name: "Pembanding file .env",
+    slug: "env-diff",
+  },
+  {
     category: "document",
     name: "Pencetak Amplop",
     slug: "envelope-printer",

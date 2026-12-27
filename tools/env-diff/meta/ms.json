@@ -1,0 +1,4 @@
+{
+  "name": "Perbandingan fail .env",
+  "description": "Bandingkan dua fail .env dalam pelayar untuk mencari kunci yang tiada, pemboleh ubah tambahan dan nilai yang berubah. Salin laporan yang hanya menyenaraikan nama pemboleh ubah tanpa mendedahkan nilainya."
+}

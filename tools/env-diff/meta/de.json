@@ -1,0 +1,4 @@
+{
+  "name": ".env-Vergleich",
+  "description": "Vergleiche zwei .env-Dateien lokal auf fehlende Schlüssel, zusätzliche Variablen und geänderte Werte. Kopiere einen Bericht nur mit Variablennamen ohne Werte."
+}

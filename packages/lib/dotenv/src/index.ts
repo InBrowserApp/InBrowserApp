@@ -1,4 +1,18 @@
-import type { Diagnostic, ParseResult } from "../types"
+type Diagnostic = {
+  code:
+    | "assignment"
+    | "invalidKey"
+    | "duplicate"
+    | "unclosedQuote"
+    | "trailingText"
+    | "smartQuote"
+  severity: "error" | "warning"
+  line: number
+  key?: string
+  previousLine?: number
+  quote?: string
+}
+type ParseResult = { values: Record<string, string>; diagnostics: Diagnostic[] }
 
 export const ENV_KEY = /^[A-Za-z_][A-Za-z0-9_]*$/
 

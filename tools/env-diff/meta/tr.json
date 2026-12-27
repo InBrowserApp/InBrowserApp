@@ -1,0 +1,4 @@
+{
+  "name": ".env Karşılaştırma",
+  "description": "Eksik anahtarları, fazladan değişkenleri ve değişen değerleri bulmak için iki .env dosyasını yerel olarak karşılaştırın. Değerleri açığa çıkarmadan yalnızca değişken adlarını içeren bir rapor kopyalayın."
+}
