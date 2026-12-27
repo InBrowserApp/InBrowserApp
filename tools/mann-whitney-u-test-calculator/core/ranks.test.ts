@@ -33,7 +33,7 @@ it("stays exact at the boundary and corrects ties above it", () => {
 it("keeps distinct decimals, localized separators and full-width digits", () => {
   expect(
     compare(
-      read("１,２； 1,3\n1,45", "de").values!,
+      read("１,２； 1,3\n1,45;", "de").values!,
       data("1.2\t1.2000000000000000001")
     )!.u
   ).toBe(4.5)
@@ -42,6 +42,6 @@ it("locates invalid values without discarding other measurements", () => {
   expect(read("  ", "en")).toEqual({})
   expect(read("1", "en").error).toBe("size")
   expect(read("1 ".repeat(5001), "en").error).toBe("size")
-  for (const s of ["1,000", "N/A", "1e3"])
+  for (const s of ["1,000", "1\u202f000", "N/A", "1e3"])
     expect(read("5 " + s, "en").index).toBe(2)
 })

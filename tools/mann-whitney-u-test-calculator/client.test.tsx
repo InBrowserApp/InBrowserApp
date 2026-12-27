@@ -5,6 +5,8 @@ import m from "./messages/en.json"
 afterEach(cleanup)
 it("clears, restores and invalidates stale results", () => {
   render(<Tool lang="en" messages={m} />)
+  screen.getByText(m.empty)
+  fireEvent.click(screen.getByText(m.example))
   screen.getByText("0.01587302")
   fireEvent.click(screen.getByText(m.clear))
   screen.getByText(m.empty)

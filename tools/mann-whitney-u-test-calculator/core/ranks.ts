@@ -5,20 +5,20 @@ import { pnorm } from "lib-r-math.js"
 export const example = { a: "5\n7\n8\n9\n10", b: "1\n2\n3\n4\n6" }
 
 export function read(text: string, lang: string) {
-  if (!text.trim()) return {}
-  const tokens = text.trim().split(/[ \t\r\n;；؛　]+/, 5001)
-  if (tokens.length > 5000) return { error: "size" as const }
+  const tokens = text.trim().matchAll(/[^ \t\r\n;；؛　]+/g)
   const values: Decimal[] = []
-  for (const [i, token] of tokens.entries()) {
+  for (const [token] of tokens) {
+    if (values.length === 5000) return { error: "size" as const }
     const n = parseDecimalText(
       token.replace(/[０-９．，＋－]/g, (c) => c.normalize("NFKC")),
       lang,
       { allowGrouping: false }
     )
     if (n.kind !== "valid" || /[eE]/.test(n.value))
-      return { error: "invalid" as const, index: i + 1 }
+      return { error: "invalid" as const, index: values.length + 1 }
     values.push(new Decimal(n.value))
   }
+  if (!values.length) return {}
   if (values.length < 2) return { error: "size" as const }
   return { values }
 }

@@ -1,4 +1,4 @@
-import { useId, useState, useRef } from "react"
+import { useId, useState, useRef, useMemo } from "react"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Textarea } from "@workspace/ui/components/ui/textarea"
@@ -6,6 +6,7 @@ import { BookOpen, Eraser } from "@workspace/ui/icons"
 import { compare, read, example } from "./core/ranks"
 import type english from "./messages/en.json"
 export type Messages = typeof english
+const blank = { a: "", b: "" }
 const panel =
   "grid min-w-0 grid-cols-1 content-start gap-4 rounded-xl border bg-card p-4 sm:p-5"
 const bar = "flex flex-wrap items-center justify-between gap-2"
@@ -19,14 +20,16 @@ export default function MannWhitneyUTestCalculator({
 }) {
   const id = useId()
   const first = useRef<HTMLTextAreaElement>(null)
-  const [input, setInput] = useState(example)
+  const [input, setInput] = useState(blank)
   const empty = !input.a.trim() && !input.b.trim()
-  const samples = { a: read(input.a, lang), b: read(input.b, lang) }
+  const samples = {
+    a: useMemo(() => read(input.a, lang), [input.a, lang]),
+    b: useMemo(() => read(input.b, lang), [input.b, lang]),
+  }
   const a = samples.a.values,
     b = samples.b.values
   const r = a && b ? compare(a, b) : undefined
-  const fmt = new Intl.NumberFormat(lang, { maximumFractionDigits: 8 })
-  const show = (x: number) => fmt.format(x)
+  const show = new Intl.NumberFormat(lang, { maximumFractionDigits: 8 }).format
   const probability = (x: number) =>
     x < 0.000001
       ? "< " + show(0.000001)
@@ -46,17 +49,16 @@ export default function MannWhitneyUTestCalculator({
         ]
       : []
   const p = r ? probability(r.p) : ""
-  const report: [string, string][] = [[m.p, p], ...rows]
+  function copyLine(label: string, value: string) {
+    const rtl = lang === "ar" || lang === "he"
+    return label + " — " + (rtl ? "\u2066" + value + "\u2069" : value)
+  }
   const copy = r
     ? [
         "Mann–Whitney U",
         method,
-        ...report.map(
-          ([k, v]) =>
-            k +
-            " — " +
-            (lang === "ar" || lang === "he" ? "\u2066" + v + "\u2069" : v)
-        ),
+        copyLine(m.p, p),
+        ...rows.map(([label, value]) => copyLine(label, value)),
       ].join("\n")
     : ""
   return (
@@ -69,7 +71,7 @@ export default function MannWhitneyUTestCalculator({
             size="sm"
             className={action}
             onClick={() => {
-              setInput(empty ? example : { a: "", b: "" })
+              setInput(empty ? example : blank)
               first.current?.focus()
             }}
           >
