@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển CSV thành bảng LaTeX",
+  "description": "Chuyển CSV, TSV hoặc các ô Excel thành bảng LaTeX. Chọn cách căn cột và đường kẻ booktabs, rồi sao chép hoặc tải mã tabular đã xử lý ký tự đặc biệt."
+}

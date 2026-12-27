@@ -1,0 +1,4 @@
+{
+  "name": "CSV’den LaTeX Tablosuna Dönüştürücü",
+  "description": "CSV, TSV veya Excel hücrelerinden LaTeX tablosu oluşturun. Hizalamayı ve booktabs çizgilerini seçip özel karakterleri işlenmiş tabular kodunu kopyalayın veya indirin."
+}

@@ -1529,6 +1529,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "แปลง CSV เป็นตาราง LaTeX",
+    slug: "csv-to-latex-table-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "โปรแกรมแปลง CSV เป็น OFX",
     slug: "csv-to-ofx-converter",
   },

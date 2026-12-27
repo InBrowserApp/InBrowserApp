@@ -1529,6 +1529,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Chuyển CSV thành bảng LaTeX",
+    slug: "csv-to-latex-table-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "Trình chuyển đổi CSV sang OFX",
     slug: "csv-to-ofx-converter",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Konverter CSV ke Tabel LaTeX",
+  "description": "Ubah CSV, TSV, atau sel Excel menjadi tabel LaTeX. Atur perataan kolom dan garis booktabs, lalu salin atau unduh kode tabular dengan karakter khusus yang sudah di-escape."
+}

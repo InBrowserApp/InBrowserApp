@@ -1,0 +1,4 @@
+{
+  "name": "CSV를 LaTeX 표로 변환",
+  "description": "CSV, TSV 또는 Excel에서 복사한 셀로 LaTeX 표를 만드세요. 특수 문자를 자동으로 이스케이프하고 열 정렬과 booktabs 가로선을 설정한 뒤 tabular 코드를 복사하거나 다운로드할 수 있습니다."
+}

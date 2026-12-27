@@ -1,0 +1,4 @@
+{
+  "name": "CSV naar LaTeX-tabel",
+  "description": "Zet CSV, TSV of Excel-cellen om in een LaTeX-tabel. Kies de uitlijning en booktabs-lijnen. Kopieer of download de tabular-code met correct verwerkte speciale tekens."
+}

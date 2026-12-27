@@ -1529,6 +1529,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "CSV से LaTeX टेबल कनवर्टर",
+    slug: "csv-to-latex-table-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "CSV से OFX कन्वर्टर",
     slug: "csv-to-ofx-converter",
   },

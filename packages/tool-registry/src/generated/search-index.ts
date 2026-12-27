@@ -39853,6 +39853,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "csv-to-latex-table-converter",
+    category: "spreadsheet",
+    secondaryCategories: ["document"],
+    icon: "table-2",
+    tags: [
+      "CSV to LaTeX",
+      "Excel to LaTeX table",
+      "TSV",
+      "tabular",
+      "booktabs",
+      "Overleaf",
+      "LaTeX table generator",
+    ],
+    locales: {
+      ar: {
+        name: "محول CSV إلى جدول LaTeX",
+        description:
+          "حوّل بيانات CSV أو TSV أو خلايا Excel إلى جدول LaTeX مع معالجة المحارف الخاصة تلقائيًا. اختر المحاذاة وخطوط booktabs، ثم انسخ كود tabular أو نزّله.",
+      },
+      de: {
+        name: "CSV in LaTeX-Tabelle umwandeln",
+        description:
+          "Erstelle aus CSV, TSV oder Excel-Zellen eine LaTeX-Tabelle. Wähle Spaltenausrichtung und booktabs-Linien und kopiere den tabular-Code mit maskierten Sonderzeichen.",
+      },
+      en: {
+        name: "CSV to LaTeX Table Converter",
+        description:
+          "Convert CSV, TSV or pasted Excel cells to a LaTeX table. Escape special characters, choose alignment and booktabs rules, and copy or download the tabular code.",
+      },
+      es: {
+        name: "Convertidor de CSV a tabla LaTeX",
+        description:
+          "Convierte CSV, TSV o celdas de Excel en una tabla LaTeX. Escapa caracteres especiales, elige la alineación y las líneas de booktabs y copia o descarga el código tabular.",
+      },
+      fr: {
+        name: "Convertisseur CSV en tableau LaTeX",
+        description:
+          "Convertissez du CSV, du TSV ou des cellules Excel en tableau LaTeX. Choisissez l’alignement et les traits booktabs, puis copiez le code tabular avec les caractères spéciaux échappés.",
+      },
+      he: {
+        name: "ממיר CSV לטבלת LaTeX",
+        description:
+          "המירו נתוני CSV,‏ TSV או תאים מ־Excel לטבלת LaTeX עם טיפול אוטומטי בתווים מיוחדים. בחרו יישור וקווים של booktabs והעתיקו או הורידו את קוד ה־tabular.",
+      },
+      hi: {
+        name: "CSV से LaTeX टेबल कनवर्टर",
+        description:
+          "CSV, TSV या Excel के सेल से LaTeX टेबल बनाएँ। विशेष वर्ण अपने आप एस्केप होते हैं। कॉलम का अलाइनमेंट और booktabs की रेखाएँ चुनें, फिर tabular कोड कॉपी या डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter CSV ke Tabel LaTeX",
+        description:
+          "Ubah CSV, TSV, atau sel Excel menjadi tabel LaTeX. Atur perataan kolom dan garis booktabs, lalu salin atau unduh kode tabular dengan karakter khusus yang sudah di-escape.",
+      },
+      it: {
+        name: "Convertitore da CSV a tabella LaTeX",
+        description:
+          "Converti CSV, TSV o celle di Excel in una tabella LaTeX. Scegli allineamento e linee di booktabs, poi copia o scarica il codice tabular con i caratteri speciali già gestiti.",
+      },
+      ja: {
+        name: "CSVをLaTeXの表に変換",
+        description:
+          "CSV、TSV、ExcelからコピーしたセルをLaTeXの表に変換。特殊文字を自動でエスケープし、列の配置やbooktabsの罫線を選んでtabular環境のコードをコピーまたはダウンロードできます。",
+      },
+      ko: {
+        name: "CSV를 LaTeX 표로 변환",
+        description:
+          "CSV, TSV 또는 Excel에서 복사한 셀로 LaTeX 표를 만드세요. 특수 문자를 자동으로 이스케이프하고 열 정렬과 booktabs 가로선을 설정한 뒤 tabular 코드를 복사하거나 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar CSV kepada Jadual LaTeX",
+        description:
+          "Tukar CSV, TSV atau sel Excel kepada jadual LaTeX. Pilih penjajaran dan garis booktabs, kemudian salin atau muat turun kod tabular dengan aksara khas yang telah diproses.",
+      },
+      nl: {
+        name: "CSV naar LaTeX-tabel",
+        description:
+          "Zet CSV, TSV of Excel-cellen om in een LaTeX-tabel. Kies de uitlijning en booktabs-lijnen. Kopieer of download de tabular-code met correct verwerkte speciale tekens.",
+      },
+      no: {
+        name: "CSV til LaTeX-tabell",
+        description:
+          "Gjør CSV, TSV eller Excel-celler om til en LaTeX-tabell. Velg justering og linjer fra booktabs, og kopier eller last ned tabular-koden med spesialtegn håndtert automatisk.",
+      },
+      pl: {
+        name: "Konwerter CSV na tabelę LaTeX",
+        description:
+          "Zamień CSV, TSV lub komórki z Excela na tabelę LaTeX. Wybierz wyrównanie i linie booktabs. Skopiuj lub pobierz kod tabular z obsłużonymi znakami specjalnymi.",
+      },
+      pt: {
+        name: "Conversor de CSV para tabela LaTeX",
+        description:
+          "Converta CSV, TSV ou células do Excel em uma tabela LaTeX. Escolha o alinhamento e as linhas do booktabs e copie ou baixe o código tabular com caracteres especiais tratados.",
+      },
+      ru: {
+        name: "Конвертер CSV в таблицу LaTeX",
+        description:
+          "Преобразуйте CSV, TSV или ячейки Excel в таблицу LaTeX. Выберите выравнивание и линии booktabs, скопируйте или скачайте код tabular с экранированными спецсимволами.",
+      },
+      sv: {
+        name: "CSV till LaTeX-tabell",
+        description:
+          "Gör om CSV, TSV eller Excel-celler till en LaTeX-tabell. Välj justering och linjer från booktabs. Kopiera eller ladda ner tabular-koden med specialtecknen hanterade.",
+      },
+      th: {
+        name: "แปลง CSV เป็นตาราง LaTeX",
+        description:
+          "แปลง CSV, TSV หรือเซลล์จาก Excel เป็นตาราง LaTeX จัดการอักขระพิเศษอัตโนมัติ เลือกการจัดแนวและเส้นตารางแบบ booktabs แล้วคัดลอกหรือดาวน์โหลดโค้ด tabular",
+      },
+      tr: {
+        name: "CSV’den LaTeX Tablosuna Dönüştürücü",
+        description:
+          "CSV, TSV veya Excel hücrelerinden LaTeX tablosu oluşturun. Hizalamayı ve booktabs çizgilerini seçip özel karakterleri işlenmiş tabular kodunu kopyalayın veya indirin.",
+      },
+      vi: {
+        name: "Chuyển CSV thành bảng LaTeX",
+        description:
+          "Chuyển CSV, TSV hoặc các ô Excel thành bảng LaTeX. Chọn cách căn cột và đường kẻ booktabs, rồi sao chép hoặc tải mã tabular đã xử lý ký tự đặc biệt.",
+      },
+      "zh-CN": {
+        name: "CSV 转 LaTeX 表格",
+        description:
+          "将 CSV、TSV 或从 Excel 复制的单元格转成 LaTeX 表格，自动转义特殊字符。选择列对齐方式和 booktabs 三线表样式，复制 tabular 代码或下载 .tex 文件。",
+      },
+      "zh-TW": {
+        name: "CSV 轉 LaTeX 表格",
+        description:
+          "將 CSV、TSV 或從 Excel 複製的儲存格轉成 LaTeX 表格，自動處理特殊字元。選擇欄位對齊方式和 booktabs 橫線樣式，再複製 tabular 程式碼或下載 .tex 檔。",
+      },
+    },
+  },
+  {
     slug: "csv-to-ofx-converter",
     category: "spreadsheet",
     secondaryCategories: ["finance"],

@@ -406,6 +406,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/csv-to-html-table-converter/page"),
   "csv-to-json-converter": () => import("@tool/csv-to-json-converter/page"),
   "csv-to-kml-converter": () => import("@tool/csv-to-kml-converter/page"),
+  "csv-to-latex-table-converter": () =>
+    import("@tool/csv-to-latex-table-converter/page"),
   "csv-to-ofx-converter": () => import("@tool/csv-to-ofx-converter/page"),
   "csv-to-parquet-converter": () =>
     import("@tool/csv-to-parquet-converter/page"),

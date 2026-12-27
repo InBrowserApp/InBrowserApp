@@ -6,6 +6,7 @@
   "exports": {
     "./activity": "./src/activity.ts",
     "./coordinates": "./src/coordinates.ts",
+    "./grid": "./src/grid.ts",
     "./preview": "./src/preview.ts",
     ".": "./src/index.ts",
     "./record-endings": "./src/record-endings.ts",

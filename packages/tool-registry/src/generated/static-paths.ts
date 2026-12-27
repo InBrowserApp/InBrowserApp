@@ -28062,6 +28062,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "csv-to-latex-table-converter",
+    language: "ar",
+  },
+  {
+    slug: "csv-to-latex-table-converter",
+    language: "de",
+  },
+  {
+    slug: "csv-to-latex-table-converter",
+    language: "en",
+  },
+  {
+    slug: "csv-to-latex-table-converter",
+    language: "es",
+  },
+  {
+    slug: "csv-to-latex-table-converter",
+    language: "fr",
+  },
+  {
+    slug: "csv-to-latex-table-converter",
+    language: "he",
+  },
+  {
+    slug: "csv-to-latex-table-converter",
+    language: "hi",
+  },
+  {
+    slug: "csv-to-latex-table-converter",
+    language: "id",
+  },
+  {
+    slug: "csv-to-latex-table-converter",
+    language: "it",
+  },
+  {
+    slug: "csv-to-latex-table-converter",
+    language: "ja",
+  },
+  {
+    slug: "csv-to-latex-table-converter",
+    language: "ko",
+  },
+  {
+    slug: "csv-to-latex-table-converter",
+    language: "ms",
+  },
+  {
+    slug: "csv-to-latex-table-converter",
+    language: "nl",
+  },
+  {
+    slug: "csv-to-latex-table-converter",
+    language: "no",
+  },
+  {
+    slug: "csv-to-latex-table-converter",
+    language: "pl",
+  },
+  {
+    slug: "csv-to-latex-table-converter",
+    language: "pt",
+  },
+  {
+    slug: "csv-to-latex-table-converter",
+    language: "ru",
+  },
+  {
+    slug: "csv-to-latex-table-converter",
+    language: "sv",
+  },
+  {
+    slug: "csv-to-latex-table-converter",
+    language: "th",
+  },
+  {
+    slug: "csv-to-latex-table-converter",
+    language: "tr",
+  },
+  {
+    slug: "csv-to-latex-table-converter",
+    language: "vi",
+  },
+  {
+    slug: "csv-to-latex-table-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "csv-to-latex-table-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "csv-to-ofx-converter",
     language: "ar",
   },

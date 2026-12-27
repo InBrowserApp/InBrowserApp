@@ -1,0 +1,4 @@
+{
+  "name": "CSV in LaTeX-Tabelle umwandeln",
+  "description": "Erstelle aus CSV, TSV oder Excel-Zellen eine LaTeX-Tabelle. Wähle Spaltenausrichtung und booktabs-Linien und kopiere den tabular-Code mit maskierten Sonderzeichen."
+}

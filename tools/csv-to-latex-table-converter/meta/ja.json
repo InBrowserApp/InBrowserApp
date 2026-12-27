@@ -1,0 +1,4 @@
+{
+  "name": "CSVをLaTeXの表に変換",
+  "description": "CSV、TSV、ExcelからコピーしたセルをLaTeXの表に変換。特殊文字を自動でエスケープし、列の配置やbooktabsの罫線を選んでtabular環境のコードをコピーまたはダウンロードできます。"
+}

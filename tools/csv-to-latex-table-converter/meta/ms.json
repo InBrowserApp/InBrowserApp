@@ -1,0 +1,4 @@
+{
+  "name": "Penukar CSV kepada Jadual LaTeX",
+  "description": "Tukar CSV, TSV atau sel Excel kepada jadual LaTeX. Pilih penjajaran dan garis booktabs, kemudian salin atau muat turun kod tabular dengan aksara khas yang telah diproses."
+}
