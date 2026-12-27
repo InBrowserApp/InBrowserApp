@@ -1,0 +1,20 @@
+{
+  "input": "JSON-inmatning",
+  "inputHint": "Klistra in ett JSON-objekt eller en JSON-array",
+  "openFile": "Öppna JSON",
+  "example": "Ladda exempel",
+  "clear": "Rensa",
+  "output": "Python-dict eller lista",
+  "empty": "Klistra in JSON eller ladda exemplet för att förhandsgranska Python-kod.",
+  "copy": "Kopiera kod",
+  "copied": "Kopierad",
+  "failed": "Kopiering misslyckades",
+  "download": "Ladda ner .py",
+  "hint": "Kopiera värdet direkt. Den nedladdade filen tilldelar det till data.",
+  "invalidJson": "Kontrollera JSON-syntaxen och Unicode-escape-sekvenserna. Ta bort dubbletter av nycklar.",
+  "root": "Använd ett JSON-objekt eller en JSON-array som yttersta värde.",
+  "number": "Använd heltal med högst 4 300 siffror och värden inom intervallet för Python-float. Sätt längre identifierare inom citattecken.",
+  "large": "Använd högst 256 KiB UTF-8-JSON, 32 nivåer och 20 000 poster.",
+  "reading": "Läser fil…",
+  "fileError": "Filen kunde inte läsas. Välj en UTF-8-JSON-fil."
+}

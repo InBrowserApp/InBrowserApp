@@ -3449,6 +3449,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSON을 Python 딕셔너리로 변환",
+    slug: "json-to-python-dict",
+  },
+  {
+    category: "json",
     name: "JSON을 Rust 구조체로 변환",
     slug: "json-to-rust",
   },

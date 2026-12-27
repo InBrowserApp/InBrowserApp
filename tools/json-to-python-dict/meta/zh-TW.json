@@ -1,0 +1,4 @@
+{
+  "name": "JSON 轉 Python 字典",
+  "description": "將 JSON 轉換為包含 True、False 和 None 的 Python dict 或 list。保留大型整數 ID 與巢狀資料。複製字面值或下載 .py 檔案。"
+}

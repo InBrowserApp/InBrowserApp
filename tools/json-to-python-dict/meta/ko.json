@@ -1,0 +1,4 @@
+{
+  "name": "JSON을 Python 딕셔너리로 변환",
+  "description": "JSON을 True, False, None이 포함된 Python dict 또는 list로 변환합니다. 큰 정수 ID와 중첩 데이터를 보존하고 리터럴을 복사하거나 .py 파일을 다운로드합니다."
+}

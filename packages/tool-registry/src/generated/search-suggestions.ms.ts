@@ -3449,6 +3449,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSON kepada Kamus Python",
+    slug: "json-to-python-dict",
+  },
+  {
+    category: "json",
     name: "Penukar JSON kepada Rust Struct",
     slug: "json-to-rust",
   },

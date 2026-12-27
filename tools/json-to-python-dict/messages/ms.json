@@ -1,0 +1,20 @@
+{
+  "input": "Input JSON",
+  "inputHint": "Tampal objek atau tatasusunan JSON",
+  "openFile": "Buka JSON",
+  "example": "Muatkan contoh",
+  "clear": "Kosongkan",
+  "output": "dict atau list Python",
+  "empty": "Tampal JSON atau muatkan contoh untuk pratonton kod Python.",
+  "copy": "Salin kod",
+  "copied": "Disalin",
+  "failed": "Salinan gagal",
+  "download": "Muat turun .py",
+  "hint": "Salin nilai secara langsung. Fail yang dimuat turun menetapkan nilai itu kepada data.",
+  "invalidJson": "Semak sintaks JSON dan jujukan lepas Unicode. Buang kunci pendua.",
+  "root": "Gunakan objek atau tatasusunan JSON sebagai nilai paling luar.",
+  "number": "Gunakan integer sehingga 4,300 digit dan nilai dalam julat float Python. Letakkan pengecam yang lebih panjang dalam tanda petikan.",
+  "large": "Gunakan JSON UTF-8 sehingga 256 KiB, 32 aras dan 20,000 entri.",
+  "reading": "Sedang membaca fail…",
+  "fileError": "Fail ini tidak dapat dibaca. Pilih fail JSON UTF-8."
+}

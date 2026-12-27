@@ -3449,6 +3449,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "המרת JSON למילון Python",
+    slug: "json-to-python-dict",
+  },
+  {
+    category: "json",
     name: "ממיר JSON למבני Rust",
     slug: "json-to-rust",
   },

@@ -872,6 +872,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/json-to-markdown-table-converter/page"),
   "json-to-php-array": () => import("@tool/json-to-php-array/page"),
   "json-to-pydantic": () => import("@tool/json-to-pydantic/page"),
+  "json-to-python-dict": () => import("@tool/json-to-python-dict/page"),
   "json-to-rust": () => import("@tool/json-to-rust/page"),
   "json-to-sql-insert-converter": () =>
     import("@tool/json-to-sql-insert-converter/page"),

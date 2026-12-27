@@ -1,0 +1,4 @@
+{
+  "name": "JSON naar Python-dictionary",
+  "description": "Zet JSON om naar een Python-dict of -lijst met True, False en None. Behoud grote gehele ID’s en geneste gegevens. Kopieer de literal of download een .py-bestand."
+}

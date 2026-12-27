@@ -89690,6 +89690,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "json-to-python-dict",
+    category: "json",
+    icon: "braces",
+    tags: [
+      "JSON to Python",
+      "Python dictionary",
+      "JSON to dict",
+      "Python list",
+      "json.loads",
+      "Python literal",
+      "test fixture",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل JSON إلى قاموس Python",
+        description:
+          "حوّل JSON إلى قاموس أو قائمة Python باستخدام True وFalse وNone. احتفظ بمعرّفات الأعداد الصحيحة الكبيرة والبيانات المتداخلة، وانسخ التعبير أو نزّل ملف data.py.",
+      },
+      de: {
+        name: "JSON in Python-Dictionary",
+        description:
+          "JSON in ein Python-dict oder eine Liste mit True, False und None umwandeln. Große ganzzahlige IDs und verschachtelte Daten erhalten. Literal kopieren oder als .py-Datei herunterladen.",
+      },
+      en: {
+        name: "JSON to Python Dictionary",
+        description:
+          "Convert JSON to a Python dict or list with True, False and None. Preserve large integer IDs and nested data. Copy the literal or download a .py file.",
+      },
+      es: {
+        name: "JSON a diccionario de Python",
+        description:
+          "Convierte JSON en un dict o una lista de Python con True, False y None. Conserva identificadores enteros grandes y datos anidados. Copia el literal o descarga un archivo .py.",
+      },
+      fr: {
+        name: "JSON en dictionnaire Python",
+        description:
+          "Convertissez JSON en dict ou liste Python avec True, False et None. Conservez les grands identifiants entiers et les données imbriquées. Copiez le littéral ou téléchargez un fichier .py.",
+      },
+      he: {
+        name: "המרת JSON למילון Python",
+        description:
+          "המרת JSON למילון או לרשימה של Python עם True, False ו-None. שמירה על מזהים של מספרים שלמים גדולים ועל נתונים מקוננים. אפשר להעתיק את הביטוי או להוריד קובץ data.py.",
+      },
+      hi: {
+        name: "JSON से Python शब्दकोश",
+        description:
+          "JSON को True, False और None के साथ Python dict या list में बदलें। बड़े पूर्णांक ID और नेस्टेड डेटा सुरक्षित रखें। लिटरल कॉपी करें या .py फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "JSON ke Kamus Python",
+        description:
+          "Konversi JSON menjadi dict atau list Python dengan True, False, dan None. Pertahankan ID bilangan bulat besar dan data bersarang. Salin literal atau unduh berkas .py.",
+      },
+      it: {
+        name: "Da JSON a dizionario Python",
+        description:
+          "Converti JSON in un dict o una lista Python con True, False e None. Conserva ID interi grandi e dati annidati. Copia il letterale o scarica un file .py.",
+      },
+      ja: {
+        name: "JSON を Python 辞書に変換",
+        description:
+          "JSON を True、False、None を含む Python の dict または list に変換します。大きな整数 ID とネストされたデータを保持し、リテラルをコピーするか .py ファイルをダウンロードできます。",
+      },
+      ko: {
+        name: "JSON을 Python 딕셔너리로 변환",
+        description:
+          "JSON을 True, False, None이 포함된 Python dict 또는 list로 변환합니다. 큰 정수 ID와 중첩 데이터를 보존하고 리터럴을 복사하거나 .py 파일을 다운로드합니다.",
+      },
+      ms: {
+        name: "JSON kepada Kamus Python",
+        description:
+          "Tukar JSON kepada dict atau list Python dengan True, False dan None. Kekalkan ID integer besar dan data bersarang. Salin literal atau muat turun fail .py.",
+      },
+      nl: {
+        name: "JSON naar Python-dictionary",
+        description:
+          "Zet JSON om naar een Python-dict of -lijst met True, False en None. Behoud grote gehele ID’s en geneste gegevens. Kopieer de literal of download een .py-bestand.",
+      },
+      no: {
+        name: "JSON til Python-ordbok",
+        description:
+          "Konverter JSON til en Python-dict eller -liste med True, False og None. Behold store heltalls-ID-er og nøstede data. Kopier literalen eller last ned en .py-fil.",
+      },
+      pl: {
+        name: "JSON na słownik Pythona",
+        description:
+          "Konwertuj JSON na słownik lub listę Pythona z wartościami True, False i None. Zachowaj duże identyfikatory całkowite i zagnieżdżone dane. Skopiuj literał lub pobierz plik .py.",
+      },
+      pt: {
+        name: "JSON para dicionário Python",
+        description:
+          "Converta JSON em dict ou lista Python com True, False e None. Preserve IDs inteiros grandes e dados aninhados. Copie o literal ou baixe um arquivo .py.",
+      },
+      ru: {
+        name: "JSON в словарь Python",
+        description:
+          "Преобразуйте JSON в словарь или список Python со значениями True, False и None. Сохраните большие целочисленные идентификаторы и вложенные данные. Скопируйте литерал или скачайте файл .py.",
+      },
+      sv: {
+        name: "JSON till Python-ordbok",
+        description:
+          "Konvertera JSON till en Python-dict eller lista med True, False och None. Bevara stora heltals-ID:n och nästlade data. Kopiera literalen eller ladda ner en .py-fil.",
+      },
+      th: {
+        name: "แปลง JSON เป็นพจนานุกรม Python",
+        description:
+          "แปลง JSON เป็น dict หรือ list ของ Python พร้อม True, False และ None โดยคง ID จำนวนเต็มขนาดใหญ่และข้อมูลซ้อนกัน คัดลอก literal หรือดาวน์โหลดไฟล์ .py",
+      },
+      tr: {
+        name: "JSON’dan Python sözlüğüne",
+        description:
+          "JSON verisini True, False ve None içeren bir Python dict veya list değerine dönüştürün. Büyük tam sayı kimliklerini ve iç içe verileri koruyun. Literali kopyalayın veya .py dosyası indirin.",
+      },
+      vi: {
+        name: "Chuyển JSON sang từ điển Python",
+        description:
+          "Chuyển JSON sang dict hoặc list Python với True, False và None. Giữ nguyên ID số nguyên lớn và dữ liệu lồng nhau. Sao chép literal hoặc tải tệp .py.",
+      },
+      "zh-CN": {
+        name: "JSON 转 Python 字典",
+        description:
+          "将 JSON 转换为包含 True、False 和 None 的 Python dict 或 list。保留大整数 ID 和嵌套数据。复制字面量或下载 .py 文件。",
+      },
+      "zh-TW": {
+        name: "JSON 轉 Python 字典",
+        description:
+          "將 JSON 轉換為包含 True、False 和 None 的 Python dict 或 list。保留大型整數 ID 與巢狀資料。複製字面值或下載 .py 檔案。",
+      },
+    },
+  },
+  {
     slug: "json-to-rust",
     category: "json",
     icon: "braces",

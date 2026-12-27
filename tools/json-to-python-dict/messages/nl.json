@@ -1,0 +1,20 @@
+{
+  "input": "JSON-invoer",
+  "inputHint": "Plak een JSON-object of -array",
+  "openFile": "JSON openen",
+  "example": "Voorbeeld laden",
+  "clear": "Wissen",
+  "output": "Python-dict of -lijst",
+  "empty": "Plak JSON of laad het voorbeeld om Python-code te bekijken.",
+  "copy": "Code kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "download": ".py downloaden",
+  "hint": "Kopieer de waarde rechtstreeks. Het gedownloade bestand kent deze toe aan data.",
+  "invalidJson": "Controleer de JSON-syntaxis en Unicode-escapesequenties. Verwijder dubbele sleutels.",
+  "root": "Gebruik een JSON-object of -array als buitenste waarde.",
+  "number": "Gebruik gehele getallen van maximaal 4.300 cijfers en waarden binnen het bereik van Python-floats. Zet langere identificaties tussen aanhalingstekens.",
+  "large": "Gebruik maximaal 256 KiB UTF-8-JSON, 32 niveaus en 20.000 items.",
+  "reading": "Bestand lezen…",
+  "fileError": "Kan dit bestand niet lezen. Kies een UTF-8-JSON-bestand."
+}

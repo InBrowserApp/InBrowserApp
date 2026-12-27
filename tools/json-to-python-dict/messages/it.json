@@ -1,0 +1,20 @@
+{
+  "input": "Input JSON",
+  "inputHint": "Incolla un oggetto o un array JSON",
+  "openFile": "Apri JSON",
+  "example": "Carica esempio",
+  "clear": "Cancella",
+  "output": "Dict o lista Python",
+  "empty": "Incolla JSON o carica l’esempio per visualizzare il codice Python.",
+  "copy": "Copia codice",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita",
+  "download": "Scarica .py",
+  "hint": "Copia direttamente il valore. Il file scaricato lo assegna a data.",
+  "invalidJson": "Controlla la sintassi JSON e le sequenze di escape Unicode. Rimuovi le chiavi duplicate.",
+  "root": "Usa un oggetto o un array JSON come valore principale.",
+  "number": "Usa interi di massimo 4.300 cifre e valori nell’intervallo dei float Python. Racchiudi tra virgolette gli identificatori più lunghi.",
+  "large": "Usa al massimo 256 KiB di JSON UTF-8, 32 livelli e 20.000 elementi.",
+  "reading": "Lettura del file…",
+  "fileError": "Impossibile leggere il file. Scegli un file JSON UTF-8."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển JSON sang từ điển Python",
+  "description": "Chuyển JSON sang dict hoặc list Python với True, False và None. Giữ nguyên ID số nguyên lớn và dữ liệu lồng nhau. Sao chép literal hoặc tải tệp .py."
+}

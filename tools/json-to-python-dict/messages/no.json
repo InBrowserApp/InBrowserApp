@@ -1,0 +1,20 @@
+{
+  "input": "JSON-inndata",
+  "inputHint": "Lim inn et JSON-objekt eller en JSON-array",
+  "openFile": "Åpne JSON",
+  "example": "Last inn eksempel",
+  "clear": "Tøm",
+  "output": "Python-dict eller -liste",
+  "empty": "Lim inn JSON eller last inn eksemplet for å forhåndsvise Python-kode.",
+  "copy": "Kopier kode",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes",
+  "download": "Last ned .py",
+  "hint": "Kopier verdien direkte. Den nedlastede filen tilordner den til data.",
+  "invalidJson": "Kontroller JSON-syntaksen og Unicode-escape-sekvensene. Fjern dupliserte nøkler.",
+  "root": "Bruk et JSON-objekt eller en JSON-array som ytterste verdi.",
+  "number": "Bruk heltall på opptil 4 300 sifre og verdier innenfor området for Python-float. Sett lengre identifikatorer i anførselstegn.",
+  "large": "Bruk opptil 256 KiB UTF-8-JSON, 32 nivåer og 20 000 elementer.",
+  "reading": "Leser fil…",
+  "fileError": "Kunne ikke lese filen. Velg en UTF-8-JSON-fil."
+}

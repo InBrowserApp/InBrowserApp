@@ -1,0 +1,4 @@
+{
+  "name": "JSON ke Kamus Python",
+  "description": "Konversi JSON menjadi dict atau list Python dengan True, False, dan None. Pertahankan ID bilangan bulat besar dan data bersarang. Salin literal atau unduh berkas .py."
+}
