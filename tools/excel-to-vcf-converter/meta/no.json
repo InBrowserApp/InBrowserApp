@@ -1,0 +1,4 @@
+{
+  "name": "Excel til VCF-konverterer",
+  "description": "Konverter Excel-kontakter til en vCard-fil. Velg et XLSX- eller XLS-ark, koble kolonner til navn, telefonnumre og e-postadresser, og forhåndsvis og last ned én VCF-fil lokalt."
+}

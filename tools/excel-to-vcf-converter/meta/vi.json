@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ chuyển Excel sang VCF",
+  "description": "Chuyển danh bạ Excel thành tệp vCard. Chọn trang tính XLSX hoặc XLS, ghép các cột với tên, số điện thoại và email, rồi xem trước và tải một tệp VCF ngay trên máy."
+}

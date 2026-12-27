@@ -2364,6 +2364,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "ExcelからVCFへの変換",
+    slug: "excel-to-vcf-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "Excelシート分割ツール",
     slug: "excel-workbook-splitter",
   },

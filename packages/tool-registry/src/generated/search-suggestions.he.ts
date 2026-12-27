@@ -2364,6 +2364,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "ממיר Excel ל-VCF",
+    slug: "excel-to-vcf-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "פיצול חוברת עבודה של Excel",
     slug: "excel-workbook-splitter",
   },

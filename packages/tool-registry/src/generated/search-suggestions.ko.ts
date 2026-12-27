@@ -2364,6 +2364,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Excel VCF 변환기",
+    slug: "excel-to-vcf-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "Excel 시트 분리기",
     slug: "excel-workbook-splitter",
   },

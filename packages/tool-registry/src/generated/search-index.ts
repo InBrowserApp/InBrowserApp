@@ -61712,6 +61712,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "excel-to-vcf-converter",
+    category: "spreadsheet",
+    secondaryCategories: ["document"],
+    icon: "contact-round",
+    tags: [
+      "Excel to VCF",
+      "Excel to vCard",
+      "XLSX to VCF",
+      "XLS to VCF",
+      "contact list",
+      "phone contacts",
+      "address book",
+      "column mapping",
+    ],
+    locales: {
+      ar: {
+        name: "محول Excel إلى VCF",
+        description:
+          "حوّل جهات اتصال Excel إلى ملف vCard. اختر ورقة XLSX أو XLS وطابق الأعمدة مع الأسماء وأرقام الهواتف والبريد الإلكتروني، ثم عاين ملف VCF واحدًا ونزّله محليًا.",
+      },
+      de: {
+        name: "Excel-zu-VCF-Konverter",
+        description:
+          "Excel-Kontakte in eine vCard-Datei umwandeln. XLSX- oder XLS-Blatt wählen, Spalten Namen, Telefonnummern und E-Mail-Adressen zuordnen und eine VCF-Datei lokal prüfen und herunterladen.",
+      },
+      en: {
+        name: "Excel to VCF Converter",
+        description:
+          "Convert Excel contacts to a vCard file. Choose an XLSX or XLS sheet, match columns to names, phones and emails, then preview and download one VCF locally.",
+      },
+      es: {
+        name: "Convertidor de Excel a VCF",
+        description:
+          "Convierte contactos de Excel en un archivo vCard. Elige una hoja XLSX o XLS, asigna las columnas a nombres, teléfonos y correos, y previsualiza y descarga un VCF localmente.",
+      },
+      fr: {
+        name: "Convertisseur Excel en VCF",
+        description:
+          "Convertissez des contacts Excel en fichier vCard. Choisissez une feuille XLSX ou XLS, associez les colonnes aux noms, téléphones et e-mails, puis prévisualisez et téléchargez un fichier VCF localement.",
+      },
+      he: {
+        name: "ממיר Excel ל-VCF",
+        description:
+          "המרת אנשי קשר מ-Excel לקובץ vCard. בוחרים גיליון XLSX או XLS, מתאימים עמודות לשמות, לטלפונים ולכתובות אימייל, ואז מציגים תצוגה מקדימה ומורידים קובץ VCF אחד למכשיר.",
+      },
+      hi: {
+        name: "Excel से VCF कन्वर्टर",
+        description:
+          "Excel के संपर्कों को vCard फ़ाइल में बदलें। XLSX या XLS शीट चुनें, कॉलम को नाम, फ़ोन और ईमेल से मिलाएँ, फिर एक VCF का प्रीव्यू देखें और उसे अपने डिवाइस पर डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter Excel ke VCF",
+        description:
+          "Ubah kontak Excel menjadi file vCard. Pilih lembar XLSX atau XLS, cocokkan kolom dengan nama, telepon, dan email, lalu pratinjau dan unduh satu VCF secara lokal.",
+      },
+      it: {
+        name: "Convertitore da Excel a VCF",
+        description:
+          "Converti i contatti Excel in un file vCard. Scegli un foglio XLSX o XLS, associa le colonne a nomi, telefoni ed email, poi visualizza e scarica un VCF in locale.",
+      },
+      ja: {
+        name: "ExcelからVCFへの変換",
+        description:
+          "Excelの連絡先をvCardファイルに変換します。XLSXまたはXLSのシートを選び、列を名前、電話番号、メールアドレスに対応付けて、ローカルでプレビューし、1つのVCFをダウンロードできます。",
+      },
+      ko: {
+        name: "Excel VCF 변환기",
+        description:
+          "Excel 연락처를 vCard 파일로 변환합니다. XLSX 또는 XLS 시트를 선택하고 열을 이름, 전화번호, 이메일에 연결한 다음 브라우저에서 미리 보고 VCF 파일 하나를 다운로드하세요.",
+      },
+      ms: {
+        name: "Penukar Excel kepada VCF",
+        description:
+          "Tukar kenalan Excel kepada fail vCard. Pilih helaian XLSX atau XLS, padankan lajur dengan nama, telefon dan e-mel, kemudian pratonton dan muat turun satu VCF secara setempat.",
+      },
+      nl: {
+        name: "Excel naar VCF-converter",
+        description:
+          "Zet Excel-contacten om naar een vCard-bestand. Kies een XLSX- of XLS-werkblad, koppel kolommen aan namen, telefoonnummers en e-mailadressen en bekijk en download lokaal één VCF-bestand.",
+      },
+      no: {
+        name: "Excel til VCF-konverterer",
+        description:
+          "Konverter Excel-kontakter til en vCard-fil. Velg et XLSX- eller XLS-ark, koble kolonner til navn, telefonnumre og e-postadresser, og forhåndsvis og last ned én VCF-fil lokalt.",
+      },
+      pl: {
+        name: "Konwerter Excel na VCF",
+        description:
+          "Konwertuj kontakty z Excela do pliku vCard. Wybierz arkusz XLSX lub XLS, dopasuj kolumny do nazw, telefonów i adresów e-mail, a następnie wyświetl podgląd i pobierz jeden plik VCF na urządzenie.",
+      },
+      pt: {
+        name: "Conversor de Excel para VCF",
+        description:
+          "Converta contactos do Excel num ficheiro vCard. Escolha uma folha XLSX ou XLS, associe colunas a nomes, telefones e emails e pré-visualize e transfira um VCF localmente.",
+      },
+      ru: {
+        name: "Конвертер Excel в VCF",
+        description:
+          "Преобразуйте контакты из Excel в файл vCard. Выберите лист XLSX или XLS, сопоставьте столбцы с именами, телефонами и адресами электронной почты, затем просмотрите и скачайте один файл VCF на устройство.",
+      },
+      sv: {
+        name: "Excel till VCF-konverterare",
+        description:
+          "Konvertera Excel-kontakter till en vCard-fil. Välj ett XLSX- eller XLS-kalkylblad, koppla kolumner till namn, telefonnummer och e-postadresser och förhandsgranska och ladda ned en VCF-fil lokalt.",
+      },
+      th: {
+        name: "ตัวแปลง Excel เป็น VCF",
+        description:
+          "แปลงรายชื่อติดต่อใน Excel เป็นไฟล์ vCard เลือกแผ่นงาน XLSX หรือ XLS จับคู่คอลัมน์กับชื่อ โทรศัพท์ และอีเมล แล้วดูตัวอย่างและดาวน์โหลด VCF หนึ่งไฟล์ในเครื่อง",
+      },
+      tr: {
+        name: "Excel’den VCF’ye Dönüştürücü",
+        description:
+          "Excel kişilerini vCard dosyasına dönüştürün. Bir XLSX veya XLS çalışma sayfası seçin, sütunları adlar, telefonlar ve e-postalarla eşleştirin; ardından tek bir VCF dosyasını önizleyip cihazınıza indirin.",
+      },
+      vi: {
+        name: "Công cụ chuyển Excel sang VCF",
+        description:
+          "Chuyển danh bạ Excel thành tệp vCard. Chọn trang tính XLSX hoặc XLS, ghép các cột với tên, số điện thoại và email, rồi xem trước và tải một tệp VCF ngay trên máy.",
+      },
+      "zh-CN": {
+        name: "Excel 转 VCF 联系人文件",
+        description:
+          "将 Excel 联系人转换为 vCard 文件。选择 XLSX 或 XLS 工作表，将列匹配到姓名、电话和电子邮箱，然后在本地预览并下载一个 VCF 文件。",
+      },
+      "zh-TW": {
+        name: "Excel 轉 VCF 聯絡人檔案",
+        description:
+          "將 Excel 聯絡人轉換成 vCard 檔案。選擇 XLSX 或 XLS 工作表，將欄位對應至姓名、電話和電子郵件，再於本機預覽並下載一個 VCF 檔案。",
+      },
+    },
+  },
+  {
     slug: "excel-workbook-splitter",
     category: "spreadsheet",
     icon: "table-2",

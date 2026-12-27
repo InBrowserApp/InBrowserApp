@@ -2364,6 +2364,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Excel से VCF कन्वर्टर",
+    slug: "excel-to-vcf-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "Excel वर्कबुक स्प्लिटर",
     slug: "excel-workbook-splitter",
   },

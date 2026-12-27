@@ -1,0 +1,4 @@
+{
+  "name": "Excel naar VCF-converter",
+  "description": "Zet Excel-contacten om naar een vCard-bestand. Kies een XLSX- of XLS-werkblad, koppel kolommen aan namen, telefoonnummers en e-mailadressen en bekijk en download lokaal één VCF-bestand."
+}

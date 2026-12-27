@@ -2364,6 +2364,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
+    name: "Excel-zu-VCF-Konverter",
+    slug: "excel-to-vcf-converter",
+  },
+  {
+    category: "spreadsheet",
     name: "Excel-Arbeitsmappe nach Blättern aufteilen",
     slug: "excel-workbook-splitter",
   },

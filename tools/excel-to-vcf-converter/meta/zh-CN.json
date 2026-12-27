@@ -1,0 +1,4 @@
+{
+  "name": "Excel 转 VCF 联系人文件",
+  "description": "将 Excel 联系人转换为 vCard 文件。选择 XLSX 或 XLS 工作表，将列匹配到姓名、电话和电子邮箱，然后在本地预览并下载一个 VCF 文件。"
+}

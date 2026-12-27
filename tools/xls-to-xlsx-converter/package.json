@@ -4,6 +4,7 @@
   "private": true,
   "type": "module",
   "exports": {
+    "./workbook": "./core/workbook.ts",
     "./manifest": "./manifest.ts",
     "./page": "./index.astro"
   },
