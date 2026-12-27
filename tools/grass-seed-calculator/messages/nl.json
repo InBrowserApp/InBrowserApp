@@ -1,0 +1,22 @@
+{
+  "title": "Gazon en zaadetiket",
+  "reset": "Resetten",
+  "units": "Eenheden op etiket",
+  "method": "Gegevens op etiket",
+  "rate": "Zaaidichtheid",
+  "coverage": "Dekking per zak",
+  "bag": "Zakgewicht",
+  "fresh": "Nieuw gazon",
+  "over": "Doorzaaien",
+  "area": "Oppervlakte",
+  "hint": "Gebruik het etiket van één zaadmengsel. Laat ongebruikte oppervlakten leeg. Voorbeelden dienen alleen voor de berekening.",
+  "positive": "Vul een positief getal in met maximaal 9 hele cijfers en 6 decimalen.",
+  "empty": "Vul minimaal één oppervlakte, de etiketgegevens en het zakgewicht in.",
+  "total": "Benodigd graszaad",
+  "bags": "Te kopen zakken",
+  "left": "Overgebleven zaad",
+  "note": "Bewaar het restant. Alleen het aantal zakken wordt naar boven afgerond.",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

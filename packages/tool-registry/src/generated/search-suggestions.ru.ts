@@ -2629,6 +2629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Калькулятор семян газона",
+    slug: "grass-seed-calculator",
+  },
+  {
+    category: "math",
     name: "Калькулятор гравия",
     slug: "gravel-calculator",
   },

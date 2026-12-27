@@ -2629,6 +2629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Công cụ tính hạt giống cỏ",
+    slug: "grass-seed-calculator",
+  },
+  {
+    category: "math",
     name: "Máy tính lượng sỏi",
     slug: "gravel-calculator",
   },

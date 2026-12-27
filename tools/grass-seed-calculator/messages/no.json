@@ -1,0 +1,22 @@
+{
+  "title": "Plen og frøetikett",
+  "reset": "Tilbakestill",
+  "units": "Enheter på etiketten",
+  "method": "Opplysninger på etiketten",
+  "rate": "Såmengde",
+  "coverage": "Dekning per sekk",
+  "bag": "Sekkens vekt",
+  "fresh": "Ny plen",
+  "over": "Ettersåing",
+  "area": "Areal",
+  "hint": "Bruk etiketten for én frøblanding. La ubrukte arealer stå tomme. Eksemplene er bare til beregning.",
+  "positive": "Oppgi et positivt tall med opptil 9 heltallssifre og 6 desimaler.",
+  "empty": "Oppgi minst ett areal, etikettopplysningene og sekkens vekt.",
+  "total": "Frø som trengs",
+  "bags": "Sekker å kjøpe",
+  "left": "Frø til overs",
+  "note": "Ta vare på restene. Bare antall sekker rundes opp.",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

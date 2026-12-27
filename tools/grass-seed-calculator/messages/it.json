@@ -1,0 +1,22 @@
+{
+  "title": "Prato ed etichetta dei semi",
+  "reset": "Reimposta",
+  "units": "Unità sull’etichetta",
+  "method": "Dati sull’etichetta",
+  "rate": "Dose di semina",
+  "coverage": "Copertura per sacco",
+  "bag": "Peso del sacco",
+  "fresh": "Nuovo prato",
+  "over": "Trasemina",
+  "area": "Superficie",
+  "hint": "Usa l’etichetta di una miscela. Lascia vuote le superfici non utilizzate. Gli esempi servono solo al calcolo.",
+  "positive": "Inserisci un numero positivo con al massimo 9 cifre intere e 6 decimali.",
+  "empty": "Inserisci almeno una superficie, i relativi dati e il peso del sacco.",
+  "total": "Semi necessari",
+  "bags": "Sacchi da acquistare",
+  "left": "Semi avanzati",
+  "note": "Conserva l’avanzo. Solo il numero di sacchi viene arrotondato per eccesso.",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

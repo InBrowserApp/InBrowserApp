@@ -532,6 +532,7 @@
     "@tool/graph-paper-generator": "workspace:*",
     "@tool/graphql-schema-explorer": "workspace:*",
     "@tool/graphviz-dot-previewer": "workspace:*",
+    "@tool/grass-seed-calculator": "workspace:*",
     "@tool/gravel-calculator": "workspace:*",
     "@tool/gross-margin-markup-calculator": "workspace:*",
     "@tool/group-expense-calculator": "workspace:*",

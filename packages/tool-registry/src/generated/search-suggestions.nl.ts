@@ -2629,6 +2629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Graszaad berekenen",
+    slug: "grass-seed-calculator",
+  },
+  {
+    category: "math",
     name: "Grindcalculator",
     slug: "gravel-calculator",
   },

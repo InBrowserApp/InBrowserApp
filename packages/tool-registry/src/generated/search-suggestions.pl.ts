@@ -2629,6 +2629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator nasion trawy",
+    slug: "grass-seed-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator żwiru",
     slug: "gravel-calculator",
   },

@@ -2629,6 +2629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator for plenfrø",
+    slug: "grass-seed-calculator",
+  },
+  {
+    category: "math",
     name: "Gruskalkulator",
     slug: "gravel-calculator",
   },

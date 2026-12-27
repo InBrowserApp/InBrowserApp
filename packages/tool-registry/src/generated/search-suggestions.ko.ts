@@ -2629,6 +2629,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "잔디 씨앗 계산기",
+    slug: "grass-seed-calculator",
+  },
+  {
+    category: "math",
     name: "자갈 계산기",
     slug: "gravel-calculator",
   },

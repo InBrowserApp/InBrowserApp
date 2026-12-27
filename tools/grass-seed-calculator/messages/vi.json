@@ -1,0 +1,22 @@
+{
+  "title": "Thảm cỏ và nhãn hạt giống",
+  "reset": "Đặt lại",
+  "units": "Đơn vị trên nhãn",
+  "method": "Thông tin trên nhãn",
+  "rate": "Lượng gieo",
+  "coverage": "Diện tích phủ mỗi bao",
+  "bag": "Khối lượng bao",
+  "fresh": "Thảm cỏ mới",
+  "over": "Gieo dặm",
+  "area": "Diện tích",
+  "hint": "Dùng nhãn của một hỗn hợp hạt giống. Để trống diện tích không dùng. Ví dụ chỉ để tính toán.",
+  "positive": "Nhập số dương tối đa 9 chữ số nguyên và 6 chữ số thập phân.",
+  "empty": "Nhập ít nhất một diện tích, thông tin nhãn và khối lượng bao.",
+  "total": "Lượng hạt giống cần",
+  "bags": "Số bao cần mua",
+  "left": "Hạt giống còn lại",
+  "note": "Giữ lại hạt thừa. Chỉ số bao được làm tròn lên.",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}
