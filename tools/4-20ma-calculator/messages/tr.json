@@ -1,0 +1,18 @@
+{
+  "start": "4 mA değeri",
+  "end": "20 mA değeri",
+  "unit": "Birim (isteğe bağlı)",
+  "source": "Bilinen büyüklük",
+  "current": "Çevrim akımı",
+  "value": "Proses değeri",
+  "percent": "Aralık yüzdesi",
+  "table": "Beş kalibrasyon noktası",
+  "empty": "Dönüşümü görmek için aralığı ve okumayı tamamlayın.",
+  "number": "Geçerli bir sayı girin.",
+  "equal": "İki uç değer farklı olmalıdır.",
+  "outside": "4–20 mA aralığı dışında. Bu doğrusal ekstrapolasyondur. Verici sınırlarını ve arıza ayarlarını kontrol edin.",
+  "reset": "Sıfırla",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

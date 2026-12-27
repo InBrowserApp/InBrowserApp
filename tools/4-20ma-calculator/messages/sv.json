@@ -1,0 +1,18 @@
+{
+  "start": "Värde vid 4 mA",
+  "end": "Värde vid 20 mA",
+  "unit": "Enhet (valfritt)",
+  "source": "Känd storhet",
+  "current": "Slingström",
+  "value": "Processvärde",
+  "percent": "Procent av mätspann",
+  "table": "Fem kalibreringspunkter",
+  "empty": "Fyll i område och mätvärde för att se omvandlingen.",
+  "number": "Ange ett giltigt tal.",
+  "equal": "Ändpunkterna måste vara olika.",
+  "outside": "Utanför området 4–20 mA. Detta är linjär extrapolering. Kontrollera transmitterns gränser och felinställningar.",
+  "reset": "Återställ",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kunde inte kopiera"
+}

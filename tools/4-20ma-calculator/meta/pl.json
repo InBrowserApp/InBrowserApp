@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator 4–20 mA",
+  "description": "Przeliczaj prąd pętli, wartość procesową i procent zakresu dla liniowego przetwornika. Wpisz wartości przy 4 i 20 mA oraz skopiuj tabelę pięciu punktów kalibracyjnych."
+}

@@ -1318,6 +1318,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "4-20ma-calculator",
+    category: "science",
+    icon: "gauge",
+    tags: [
+      "4-20mA calculator",
+      "4 to 20 mA",
+      "current loop",
+      "mA to percent",
+      "process variable",
+      "transmitter calibration",
+      "analog scaling",
+      "PLC",
+      "LRV",
+      "URV",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة 4–20 mA",
+        description:
+          "حوّل تيار الحلقة وقيمة العملية والنسبة من المجال لمرسل خطي وانسخ جدول معايرة من خمس نقاط.",
+      },
+      de: {
+        name: "4–20-mA-Rechner",
+        description:
+          "Wandle Schleifenstrom, Prozesswert und Prozent der Messspanne für einen linearen Messumformer um. Gib die Werte bei 4 und 20 mA ein und kopiere eine Fünfpunkt-Kalibriertabelle.",
+      },
+      en: {
+        name: "4–20 mA Calculator",
+        description:
+          "Convert loop current, process value and percent of span for a linear transmitter. Enter the range at 4 and 20 mA and copy a five-point calibration table.",
+      },
+      es: {
+        name: "Calculadora de 4–20 mA",
+        description:
+          "Convierte corriente de lazo, valor de proceso y porcentaje de escala para un transmisor lineal. Introduce los extremos a 4 y 20 mA y copia una tabla de calibración de cinco puntos.",
+      },
+      fr: {
+        name: "Calculateur 4–20 mA",
+        description:
+          "Convertissez courant de boucle, valeur de procédé et pourcentage d’échelle pour un transmetteur linéaire. Saisissez les valeurs à 4 et 20 mA et copiez une table d’étalonnage à cinq points.",
+      },
+      he: {
+        name: "מחשבון 4–20 mA",
+        description:
+          "המרת זרם לולאה, ערך תהליך ואחוז מהטווח במשדר ליניארי והעתקת טבלת כיול בחמש נקודות.",
+      },
+      hi: {
+        name: "4–20 mA कैलकुलेटर",
+        description:
+          "लिनियर ट्रांसमीटर के लूप करंट, प्रक्रिया मान और स्पैन प्रतिशत को बदलें और पाँच बिंदुओं की कैलिब्रेशन तालिका कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator 4–20 mA",
+        description:
+          "Konversi arus loop, nilai proses dan persentase rentang untuk pemancar linear serta salin tabel kalibrasi lima titik.",
+      },
+      it: {
+        name: "Calcolatore 4–20 mA",
+        description:
+          "Converti corrente di loop, valore di processo e percentuale di span per un trasmettitore lineare. Inserisci i valori a 4 e 20 mA e copia una tabella di calibrazione a cinque punti.",
+      },
+      ja: {
+        name: "4–20 mA計算ツール",
+        description:
+          "リニアな伝送器のループ電流、プロセス値、スパンの割合を相互に変換します。4 mAと20 mAの値を入力し、5点校正表をコピーできます。",
+      },
+      ko: {
+        name: "4–20 mA 계산기",
+        description:
+          "선형 트랜스미터의 루프 전류, 공정값과 스팬 백분율을 변환합니다. 4 mA와 20 mA의 값을 입력하고 5점 교정표를 복사하세요.",
+      },
+      ms: {
+        name: "Kalkulator 4–20 mA",
+        description:
+          "Tukar arus gelung, nilai proses dan peratus rentang bagi pemancar linear serta salin jadual penentukuran lima titik.",
+      },
+      nl: {
+        name: "4–20 mA-calculator",
+        description:
+          "Reken lusstroom, proceswaarde en percentage van de span om voor een lineaire transmitter. Vul de waarden bij 4 en 20 mA in en kopieer een vijfpunts kalibratietabel.",
+      },
+      no: {
+        name: "4–20 mA-kalkulator",
+        description:
+          "Konverter sløyfestrøm, prosessverdi og prosent av målespennet for en lineær transmitter. Oppgi verdiene ved 4 og 20 mA og kopier en fempunkts kalibreringstabell.",
+      },
+      pl: {
+        name: "Kalkulator 4–20 mA",
+        description:
+          "Przeliczaj prąd pętli, wartość procesową i procent zakresu dla liniowego przetwornika. Wpisz wartości przy 4 i 20 mA oraz skopiuj tabelę pięciu punktów kalibracyjnych.",
+      },
+      pt: {
+        name: "Calculadora 4–20 mA",
+        description:
+          "Converta corrente de malha, valor de processo e porcentagem da faixa para um transmissor linear. Informe os valores em 4 e 20 mA e copie uma tabela de calibração de cinco pontos.",
+      },
+      ru: {
+        name: "Калькулятор 4–20 mA",
+        description:
+          "Преобразуйте ток петли, технологическое значение и процент диапазона для линейного преобразователя. Введите значения при 4 и 20 mA и скопируйте таблицу из пяти калибровочных точек.",
+      },
+      sv: {
+        name: "4–20 mA-kalkylator",
+        description:
+          "Omvandla slingström, processvärde och procent av mätspannet för en linjär transmitter. Ange värden vid 4 och 20 mA och kopiera en kalibreringstabell med fem punkter.",
+      },
+      th: {
+        name: "เครื่องคำนวณ 4–20 mA",
+        description:
+          "แปลงกระแสลูป ค่ากระบวนการ และเปอร์เซ็นต์ของสแปนสำหรับทรานสมิตเตอร์เชิงเส้น พร้อมคัดลอกตารางสอบเทียบห้าจุด",
+      },
+      tr: {
+        name: "4–20 mA Hesaplayıcı",
+        description:
+          "Doğrusal bir verici için çevrim akımı, proses değeri ve aralık yüzdesini dönüştürün. 4 ve 20 mA değerlerini girip beş noktalı kalibrasyon tablosunu kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ tính 4–20 mA",
+        description:
+          "Chuyển đổi dòng vòng, giá trị quá trình và phần trăm dải đo cho bộ truyền tuyến tính, đồng thời sao chép bảng hiệu chuẩn năm điểm.",
+      },
+      "zh-CN": {
+        name: "4–20 mA 计算器",
+        description:
+          "对线性变送器转换回路电流、过程值和量程百分比。输入 4 mA 与 20 mA 对应的数值，并复制五点校准表。",
+      },
+      "zh-TW": {
+        name: "4–20 mA 計算機",
+        description:
+          "對線性變送器轉換迴路電流、製程值和量程百分比。輸入 4 mA 與 20 mA 對應的數值，並複製五點校正表。",
+      },
+    },
+  },
+  {
     slug: "401k-match-calculator",
     category: "finance",
     icon: "piggy-bank",

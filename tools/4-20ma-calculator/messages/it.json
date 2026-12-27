@@ -1,0 +1,18 @@
+{
+  "start": "Valore a 4 mA",
+  "end": "Valore a 20 mA",
+  "unit": "Unità (facoltativo)",
+  "source": "Grandezza nota",
+  "current": "Corrente di loop",
+  "value": "Valore di processo",
+  "percent": "Percentuale di span",
+  "table": "Cinque punti di calibrazione",
+  "empty": "Completa intervallo e lettura per vedere la conversione.",
+  "number": "Inserisci un numero valido.",
+  "equal": "I due estremi devono essere diversi.",
+  "outside": "Fuori dall’intervallo 4–20 mA. È un’estrapolazione lineare. Controlla limiti e impostazioni di guasto del trasmettitore.",
+  "reset": "Reimposta",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

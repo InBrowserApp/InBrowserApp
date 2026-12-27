@@ -1,0 +1,18 @@
+{
+  "start": "Wert bei 4 mA",
+  "end": "Wert bei 20 mA",
+  "unit": "Einheit (optional)",
+  "source": "Bekannte Größe",
+  "current": "Schleifenstrom",
+  "value": "Prozesswert",
+  "percent": "Prozent der Messspanne",
+  "table": "Fünf Kalibrierpunkte",
+  "empty": "Vervollständige Messbereich und Messwert für die Umrechnung.",
+  "number": "Gib eine gültige Zahl ein.",
+  "equal": "Die beiden Endpunkte müssen verschieden sein.",
+  "outside": "Außerhalb des 4–20-mA-Bereichs. Dies ist eine lineare Extrapolation. Prüfe Grenzen und Fehlereinstellungen des Messumformers.",
+  "reset": "Zurücksetzen",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "4–20 mA Calculator",
+  "description": "Convert loop current, process value and percent of span for a linear transmitter. Enter the range at 4 and 20 mA and copy a five-point calibration table."
+}

@@ -1,0 +1,18 @@
+{
+  "start": "Verdi ved 4 mA",
+  "end": "Verdi ved 20 mA",
+  "unit": "Enhet (valgfritt)",
+  "source": "Kjent størrelse",
+  "current": "Sløyfestrøm",
+  "value": "Prosessverdi",
+  "percent": "Prosent av målespenn",
+  "table": "Fem kalibreringspunkter",
+  "empty": "Fyll ut området og målingen for å se konverteringen.",
+  "number": "Oppgi et gyldig tall.",
+  "equal": "Endepunktene må være forskjellige.",
+  "outside": "Utenfor 4–20 mA-området. Dette er lineær ekstrapolering. Kontroller transmitterens grenser og feilinnstillinger.",
+  "reset": "Tilbakestill",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

@@ -1,0 +1,18 @@
+{
+  "start": "Nilai pada 4 mA",
+  "end": "Nilai pada 20 mA",
+  "unit": "Unit (pilihan)",
+  "source": "Kuantiti yang diketahui",
+  "current": "Arus gelung",
+  "value": "Nilai proses",
+  "percent": "Peratus rentang",
+  "table": "Lima titik penentukuran",
+  "empty": "Lengkapkan rentang dan bacaan untuk melihat penukaran.",
+  "number": "Masukkan nombor yang sah.",
+  "equal": "Kedua-dua nilai hujung mesti berbeza.",
+  "outside": "Di luar julat 4–20 mA. Ini ialah ekstrapolasi linear. Semak had pemancar dan tetapan kerosakan.",
+  "reset": "Tetapkan semula",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

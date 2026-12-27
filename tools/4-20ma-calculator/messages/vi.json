@@ -1,0 +1,18 @@
+{
+  "start": "Giá trị tại 4 mA",
+  "end": "Giá trị tại 20 mA",
+  "unit": "Đơn vị (không bắt buộc)",
+  "source": "Đại lượng đã biết",
+  "current": "Dòng vòng",
+  "value": "Giá trị quá trình",
+  "percent": "Phần trăm dải đo",
+  "table": "Năm điểm hiệu chuẩn",
+  "empty": "Nhập đủ dải đo và số đọc để xem kết quả.",
+  "number": "Nhập số hợp lệ.",
+  "equal": "Hai giá trị đầu mút phải khác nhau.",
+  "outside": "Ngoài dải 4–20 mA. Đây là phép ngoại suy tuyến tính. Kiểm tra giới hạn bộ truyền và cài đặt báo lỗi.",
+  "reset": "Đặt lại",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}
