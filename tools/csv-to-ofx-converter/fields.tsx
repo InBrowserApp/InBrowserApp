@@ -28,7 +28,7 @@ export function Select({ children, ...props }: ComponentProps<"select">) {
       </select>
       <ChevronDown
         aria-hidden="true"
-        className="inset-e-2.5 pointer-events-none absolute top-1/2 size-4 -translate-y-1/2 text-muted-foreground"
+        className="pointer-events-none absolute inset-e-2.5 top-1/2 size-4 -translate-y-1/2 text-muted-foreground"
       />
     </span>
   )
