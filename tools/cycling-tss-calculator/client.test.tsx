@@ -49,6 +49,10 @@ test("uses unrounded power ratios and the full timer duration", () => {
   })
   expect(calculate({ ...example, np: "٢٠٠" }, "ar").invalid).toEqual([])
 })
+test("rounds a half-way score without rounding the hourly rate first", () => {
+  const ride = { ...blank, ftp: "108", np: "153", minutes: "81" }
+  expect(calculate(ride, "en").result?.tss).toBe("270.938")
+})
 test("distinguishes missing fields from zero or malformed values", () => {
   expect(calculate(blank, "en")).toEqual({ invalid: [] })
   expect(calculate({ ...example, ftp: "" }, "en").result).toBeUndefined()

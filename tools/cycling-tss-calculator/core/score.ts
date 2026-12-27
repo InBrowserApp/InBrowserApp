@@ -46,7 +46,9 @@ export function calculate(ride: Ride, lang: string) {
   )
     invalid.push("hours", "minutes", "seconds")
   if (ftp.isZero() || np.isZero() || duration.isZero()) return { invalid }
-  const perHour = np.pow(2).mul(100).div(ftp.pow(2))
+  // Divide last so recurring hourly rates cannot change a half-way rounding decision.
+  const numerator = np.pow(2).mul(100)
+  const denominator = ftp.pow(2)
   const fmt = new Intl.NumberFormat(lang, {
     maximumSignificantDigits: 6,
     useGrouping: false,
@@ -55,9 +57,9 @@ export function calculate(ride: Ride, lang: string) {
   return {
     invalid,
     result: {
-      tss: format(perHour.mul(duration).div(3600)),
+      tss: format(numerator.mul(duration).div(denominator.mul(3600))),
       intensity: format(np.div(ftp)),
-      perHour: format(perHour),
+      perHour: format(numerator.div(denominator)),
       duration:
         new Intl.NumberFormat(lang, {
           maximumFractionDigits: 20,
