@@ -35,6 +35,15 @@ test("recovers 10 DP from inch and metric measurements", () => {
     expect(r.center?.toNumber()).toBe(76.2)
   }
 })
+test("accepts both tooth count limits without grouping", () => {
+  const r = calculate(
+    { ...example, first: "100000", second: "3" },
+    "module",
+    "de"
+  ).result!
+  expect(r.center?.toNumber()).toBe(100003)
+  expect(r.gears[1]!.root.toNumber()).toBe(1)
+})
 test("validates integer counts and sizes and keeps small diameters visible", () => {
   for (const first of ["-1", "2", "1.5", "100001", "x", "1".repeat(49)])
     expect(calculate({ ...example, first }, "module", "en").invalid).toBe(
@@ -65,6 +74,7 @@ test("switches units, copies, clears and recovers from invalid measurements", as
     fill(1, "2")
     expect(screen.getByRole("alert").textContent).toBe(m.countError)
     expect(screen.queryByText(m.copy)).toBeNull()
+    expect(screen.queryByText(m.dimensions)).toBeNull()
     fill(1, "")
     expect(screen.queryByText(m.center)).toBeNull()
     fill(0, "9")

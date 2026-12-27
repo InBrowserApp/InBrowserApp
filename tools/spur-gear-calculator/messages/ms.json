@@ -17,7 +17,7 @@
   "note": "Gear luaran standard 20° berkedalaman penuh tanpa anjakan profil.",
   "warning": "Bilangan gigi yang kecil boleh menyebabkan pemotongan bawah. Periksa profil gigi sebelum memotong.",
   "empty": "Masukkan bilangan gigi pertama dan dimensi yang diketahui.",
-  "countError": "Masukkan nombor bulat dari 3 hingga 100,000.",
+  "countError": "Masukkan nombor bulat dari 3 hingga 100000.",
   "sizeError": "Masukkan nombor positif tanpa pemisah ribu.",
   "example": "Muat contoh",
   "clear": "Kosongkan",

@@ -17,7 +17,7 @@
   "note": "Dentures extérieures standard de hauteur complète, à 20° et sans déport de profil.",
   "warning": "Un faible nombre de dents peut provoquer une interférence de taille. Vérifiez le profil avant la taille.",
   "empty": "Saisissez le premier nombre de dents et la dimension connue.",
-  "countError": "Saisissez un entier de 3 à 100 000.",
+  "countError": "Saisissez un entier de 3 à 100000.",
   "sizeError": "Saisissez un nombre positif sans séparateur de milliers.",
   "example": "Charger un exemple",
   "clear": "Effacer",

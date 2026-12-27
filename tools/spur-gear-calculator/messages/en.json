@@ -17,7 +17,7 @@
   "note": "Standard 20° full-depth external gears with zero profile shift.",
   "warning": "Small tooth counts can cause undercut. Check the tooth profile before cutting.",
   "empty": "Enter the first tooth count and the known dimension.",
-  "countError": "Enter a whole number from 3 to 100,000.",
+  "countError": "Enter a whole number from 3 to 100000.",
   "sizeError": "Enter a positive number without thousands separators.",
   "example": "Load example",
   "clear": "Clear",

@@ -17,7 +17,7 @@
   "note": "Standardowe uzębienie zewnętrzne o kącie przyporu 20° i pełnej wysokości zęba bez przesunięcia zarysu.",
   "warning": "Mała liczba zębów może prowadzić do podcięcia. Przed obróbką sprawdź zarys zębów.",
   "empty": "Wpisz liczbę zębów pierwszego koła i znany wymiar.",
-  "countError": "Wpisz liczbę całkowitą od 3 do 100 000.",
+  "countError": "Wpisz liczbę całkowitą od 3 do 100000.",
   "sizeError": "Wpisz liczbę dodatnią bez separatorów tysięcy.",
   "example": "Wczytaj przykład",
   "clear": "Wyczyść",

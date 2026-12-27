@@ -17,7 +17,7 @@
   "note": "Standard-Außenverzahnung mit 20° Eingriffswinkel, voller Zahnhöhe und ohne Profilverschiebung.",
   "warning": "Bei kleinen Zähnezahlen kann Unterschnitt auftreten. Prüfe das Zahnprofil vor dem Schneiden.",
   "empty": "Gib die erste Zähnezahl und die bekannte Größe ein.",
-  "countError": "Gib eine ganze Zahl von 3 bis 100.000 ein.",
+  "countError": "Gib eine ganze Zahl von 3 bis 100000 ein.",
   "sizeError": "Gib eine positive Zahl ohne Tausendertrennzeichen ein.",
   "example": "Beispiel laden",
   "clear": "Leeren",

@@ -17,7 +17,7 @@
   "note": "Engrenagens externas padrão de altura completa, com ângulo de pressão de 20° e sem deslocamento de perfil.",
   "warning": "Um número pequeno de dentes pode causar interferência de corte. Verifique o perfil antes do corte.",
   "empty": "Insira o primeiro número de dentes e a dimensão conhecida.",
-  "countError": "Insira um número inteiro de 3 a 100.000.",
+  "countError": "Insira um número inteiro de 3 a 100000.",
   "sizeError": "Insira um número positivo sem separadores de milhar.",
   "example": "Carregar exemplo",
   "clear": "Limpar",

@@ -17,7 +17,7 @@
   "note": "Engranajes exteriores estándar de altura completa con ángulo de presión de 20° y sin desplazamiento de perfil.",
   "warning": "Un número pequeño de dientes puede causar socavado. Comprueba el perfil antes de cortar.",
   "empty": "Introduce el primer número de dientes y la dimensión conocida.",
-  "countError": "Introduce un número entero entre 3 y 100.000.",
+  "countError": "Introduce un número entero entre 3 y 100000.",
   "sizeError": "Introduce un número positivo sin separadores de miles.",
   "example": "Cargar ejemplo",
   "clear": "Borrar",

@@ -17,7 +17,7 @@
   "note": "Roda gigi luar standar dengan sudut 20° dan tinggi gigi penuh tanpa pergeseran profil.",
   "warning": "Jumlah gigi kecil dapat menyebabkan undercut. Periksa profil gigi sebelum pemotongan.",
   "empty": "Masukkan jumlah gigi pertama dan dimensi yang diketahui.",
-  "countError": "Masukkan bilangan bulat dari 3 sampai 100.000.",
+  "countError": "Masukkan bilangan bulat dari 3 sampai 100000.",
   "sizeError": "Masukkan angka positif tanpa pemisah ribuan.",
   "example": "Muat contoh",
   "clear": "Hapus",

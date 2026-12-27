@@ -17,7 +17,7 @@
   "note": "Standardhjul med ytterkuggar, full tandhöjd, 20° ingreppsvinkel och utan profilförskjutning.",
   "warning": "Få kuggar kan ge underskärning. Kontrollera kuggprofilen före skärning.",
   "empty": "Ange det första kuggantalet och det kända måttet.",
-  "countError": "Ange ett heltal från 3 till 100 000.",
+  "countError": "Ange ett heltal från 3 till 100000.",
   "sizeError": "Ange ett positivt tal utan tusentalsavskiljare.",
   "example": "Ladda exempel",
   "clear": "Rensa",

@@ -17,7 +17,7 @@
   "note": "Profil kaydırması olmayan, 20° basınç açılı ve tam diş derinlikli standart dış dişliler.",
   "warning": "Az sayıda diş, diş dibinde alttan kesilmeye yol açabilir. Kesmeden önce diş profilini kontrol edin.",
   "empty": "İlk dişlinin diş sayısını ve bilinen ölçüyü girin.",
-  "countError": "3 ile 100.000 arasında bir tam sayı girin.",
+  "countError": "3 ile 100000 arasında bir tam sayı girin.",
   "sizeError": "Binlik ayırıcı kullanmadan pozitif bir sayı girin.",
   "example": "Örneği yükle",
   "clear": "Temizle",

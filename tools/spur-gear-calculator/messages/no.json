@@ -17,7 +17,7 @@
   "note": "Standard utvendig fortanning med full tannhøyde, 20° inngrepsvinkel og uten profilforskyvning.",
   "warning": "Få tenner kan gi underskjæring. Kontroller tannprofilen før skjæring.",
   "empty": "Skriv inn det første tannantallet og det kjente målet.",
-  "countError": "Skriv inn et helt tall fra 3 til 100 000.",
+  "countError": "Skriv inn et helt tall fra 3 til 100000.",
   "sizeError": "Skriv inn et positivt tall uten tusenskilletegn.",
   "example": "Last inn eksempel",
   "clear": "Tøm",

@@ -17,7 +17,7 @@
   "note": "Bánh răng ngoài tiêu chuẩn góc 20°, chiều cao răng đầy đủ và không dịch chỉnh.",
   "warning": "Số răng nhỏ có thể gây cắt chân răng. Kiểm tra biên dạng trước khi cắt.",
   "empty": "Nhập số răng bánh thứ nhất và kích thước đã biết.",
-  "countError": "Nhập số nguyên từ 3 đến 100.000.",
+  "countError": "Nhập số nguyên từ 3 đến 100000.",
   "sizeError": "Nhập số dương không có dấu phân cách hàng nghìn.",
   "example": "Tải ví dụ",
   "clear": "Xóa",

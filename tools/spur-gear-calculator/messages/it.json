@@ -17,7 +17,7 @@
   "note": "Dentature esterne standard a profondità piena, con angolo di pressione di 20° e senza spostamento di profilo.",
   "warning": "Un numero ridotto di denti può causare sottotaglio. Controlla il profilo prima del taglio.",
   "empty": "Inserisci il primo numero di denti e la dimensione nota.",
-  "countError": "Inserisci un numero intero da 3 a 100.000.",
+  "countError": "Inserisci un numero intero da 3 a 100000.",
   "sizeError": "Inserisci un numero positivo senza separatori delle migliaia.",
   "example": "Carica esempio",
   "clear": "Cancella",
