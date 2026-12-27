@@ -573,6 +573,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "base85-encoder",
   },
   {
+    category: "games",
+    name: "棒球打擊成績計算機",
+    slug: "baseball-batting-stats-calculator",
+  },
+  {
     category: "web",
     name: "Basic Auth 解碼器",
     slug: "basic-auth-decoder",

@@ -573,6 +573,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "base85-encoder",
   },
   {
+    category: "games",
+    name: "حاسبة إحصائيات الضرب في البيسبول",
+    slug: "baseball-batting-stats-calculator",
+  },
+  {
     category: "web",
     name: "مفكك تشفير المصادقة الأساسية",
     slug: "basic-auth-decoder",

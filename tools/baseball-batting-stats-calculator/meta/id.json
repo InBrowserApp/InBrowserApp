@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Statistik Pukulan Bisbol",
+  "description": "Hitung rata-rata pukulan dari hit dan at-bat resmi. Tambahkan extra-base hit, walk, hit by pitch, dan sacrifice fly untuk menghitung OBP, SLG, OPS, dan total base."
+}

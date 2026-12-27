@@ -15390,6 +15390,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["base85-decoder", "base64-encoder-decoder"],
   },
   {
+    slug: "baseball-batting-stats-calculator",
+    category: "games",
+    icon: "circle-dot",
+    tags: [
+      "batting average calculator",
+      "baseball stats",
+      "softball hitting",
+      "on-base percentage",
+      "slugging percentage",
+      "OPS calculator",
+      "total bases",
+      "slash line",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة إحصائيات الضرب في البيسبول",
+        description:
+          "احسب معدل الضرب من الضربات الناجحة ومحاولات الضرب الرسمية. أضف الضربات متعددة القواعد والمشي والإصابات بالكرة وكرات التضحية لحساب OBP وSLG وOPS وإجمالي القواعد.",
+      },
+      de: {
+        name: "Baseball-Schlagstatistik berechnen",
+        description:
+          "Berechne den Schlagdurchschnitt aus Hits und At-Bats. Ergänze Extra-Base-Hits, Walks, Hit by Pitch und Sacrifice Flies für OBP, SLG, OPS und Total Bases.",
+      },
+      en: {
+        name: "Baseball Batting Stats Calculator",
+        description:
+          "Calculate batting average from hits and at-bats. Add extra-base hits, walks, hit-by-pitches and sacrifice flies to get OBP, slugging, OPS and total bases.",
+      },
+      es: {
+        name: "Calculadora de estadísticas de bateo",
+        description:
+          "Calcula el promedio de bateo con hits y turnos oficiales. Añade extrabases, bases por bolas, pelotazos y elevados de sacrificio para obtener OBP, slugging, OPS y bases totales.",
+      },
+      fr: {
+        name: "Calculateur de statistiques au bâton",
+        description:
+          "Calculez la moyenne au bâton à partir des coups sûrs et des présences officielles. Ajoutez les autres résultats pour obtenir le pourcentage de présence sur les buts, la puissance, l’OPS et le total des buts.",
+      },
+      he: {
+        name: "מחשבון נתוני חבטה בבייסבול",
+        description:
+          "חשבו ממוצע חבטות לפי חבטות מוצלחות וניסיונות רשמיים. הוסיפו חבטות ליותר מבסיס אחד, הולכות, פגיעות בכדור וחבטות הקרבה באוויר לקבלת OBP, SLG, OPS וסך הבסיסים.",
+      },
+      hi: {
+        name: "बेसबॉल बैटिंग स्टैट्स कैलकुलेटर",
+        description:
+          "हिट और आधिकारिक ऐट-बैट से बैटिंग औसत निकालें। एक्स्ट्रा-बेस हिट, वॉक, हिट बाय पिच और सैक्रिफ़ाइस फ़्लाई जोड़कर OBP, SLG, OPS और कुल बेस जानें।",
+      },
+      id: {
+        name: "Kalkulator Statistik Pukulan Bisbol",
+        description:
+          "Hitung rata-rata pukulan dari hit dan at-bat resmi. Tambahkan extra-base hit, walk, hit by pitch, dan sacrifice fly untuk menghitung OBP, SLG, OPS, dan total base.",
+      },
+      it: {
+        name: "Calcolatore delle statistiche di battuta nel baseball",
+        description:
+          "Calcola la media battuta con le valide e i turni ufficiali. Aggiungi valide da più basi, basi su ball, colpiti e volate di sacrificio per ottenere OBP, SLG, OPS e basi totali.",
+      },
+      ja: {
+        name: "野球の打撃成績計算ツール",
+        description:
+          "打数と安打数から打率を計算。二塁打、三塁打、本塁打、四球、死球、犠飛を入力すると、出塁率、長打率、OPS、塁打数もまとめて求められます。",
+      },
+      ko: {
+        name: "야구 타격 성적 계산기",
+        description:
+          "타수와 안타 수로 타율을 계산하세요. 2루타, 3루타, 홈런, 볼넷, 몸에 맞는 공, 희생플라이를 입력하면 출루율, 장타율, OPS와 총루타도 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Statistik Pukulan Besbol",
+        description:
+          "Kira purata pukulan daripada hit dan at-bat rasmi. Tambah extra-base hit, walk, hit by pitch dan sacrifice fly untuk mendapatkan OBP, SLG, OPS dan jumlah bes.",
+      },
+      nl: {
+        name: "Honkbalstatistieken voor slagmensen berekenen",
+        description:
+          "Bereken het slaggemiddelde uit honkslagen en officiële slagbeurten. Voeg de overige slagresultaten toe voor OBP, SLG, OPS en het totaal aantal honken.",
+      },
+      no: {
+        name: "Kalkulator for slagstatistikk i baseball",
+        description:
+          "Beregn slaggjennomsnittet fra hits og offisielle at-bats. Legg til ekstra basehits, walks, hit by pitch og sacrifice flies for å finne OBP, SLG, OPS og totalt antall baser.",
+      },
+      pl: {
+        name: "Kalkulator statystyk odbijania w baseballu",
+        description:
+          "Oblicz średnią odbijania na podstawie hitów i oficjalnych podejść do odbicia. Dodaj pozostałe wyniki, aby poznać OBP, SLG, OPS i łączną liczbę baz.",
+      },
+      pt: {
+        name: "Calculadora de estatísticas de rebatidas no beisebol",
+        description:
+          "Calcule a média de rebatidas com rebatidas válidas e vezes oficiais ao bastão. Inclua rebatidas de bases extras, walks, boladas e flies de sacrifício para obter OBP, SLG, OPS e bases totais.",
+      },
+      ru: {
+        name: "Калькулятор статистики отбивания в бейсболе",
+        description:
+          "Рассчитайте средний процент отбивания по хитам и официальным попыткам. Добавьте удары на несколько баз, уоки, попадания мячом и жертвенные флаи для расчёта OBP, SLG, OPS и суммы баз.",
+      },
+      sv: {
+        name: "Beräkna slagstatistik i baseboll",
+        description:
+          "Beräkna slaggenomsnittet från hits och officiella at-bats. Lägg till extra-base hits, walks, hit by pitch och sacrifice flies för att få OBP, SLG, OPS och totalt antal baser.",
+      },
+      th: {
+        name: "เครื่องคำนวณสถิติการตีเบสบอล",
+        description:
+          "คำนวณค่าเฉลี่ยการตีจากจำนวนฮิตและจำนวนครั้งที่นับเป็นแอตแบต เพิ่มสถิติการตีได้หลายเบส วอล์ก การถูกลูกขว้าง และแซคริไฟซ์ฟลาย เพื่อหา OBP, SLG, OPS และจำนวนเบสรวม",
+      },
+      tr: {
+        name: "Beyzbol Vuruş İstatistikleri Hesaplayıcı",
+        description:
+          "İsabetli vuruş ve resmî vuruş hakkı sayısından vuruş ortalamasını hesaplayın. Diğer vuruş verilerini ekleyerek OBP, SLG, OPS ve toplam kale sayısını bulun.",
+      },
+      vi: {
+        name: "Tính chỉ số đánh bóng chày",
+        description:
+          "Tính trung bình đánh bóng từ số cú đánh an toàn và lượt đánh chính thức. Thêm các cú đánh nhiều chốt, walk, hit by pitch và sacrifice fly để tính OBP, SLG, OPS và tổng số chốt.",
+      },
+      "zh-CN": {
+        name: "棒球打击数据计算器",
+        description:
+          "输入打数和安打数计算打击率。补充二垒安打、三垒安打、本垒打、四坏球、触身球和高飞牺牲打，即可计算上垒率、长打率、OPS 和垒打数。",
+      },
+      "zh-TW": {
+        name: "棒球打擊成績計算機",
+        description:
+          "輸入打數與安打數計算打擊率。再填入二壘安打、三壘安打、全壘打、四壞球、觸身球及高飛犧牲打，即可算出上壘率、長打率、OPS 與壘打數。",
+      },
+    },
+    relatedTools: [
+      "online-scoreboard",
+      "tally-counter",
+      "random-team-generator",
+      "tournament-bracket-scheduler",
+    ],
+  },
+  {
     slug: "basic-auth-decoder",
     category: "web",
     icon: "lock",
@@ -219189,6 +219327,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["base85-encoding"],
     relatedTools: ["base85-decoder", "base64-encoder-decoder"],
+  },
+  "baseball-batting-stats-calculator": {
+    slug: "baseball-batting-stats-calculator",
+    category: "games",
+    icon: "circle-dot",
+    tags: [
+      "batting average calculator",
+      "baseball stats",
+      "softball hitting",
+      "on-base percentage",
+      "slugging percentage",
+      "OPS calculator",
+      "total bases",
+      "slash line",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة إحصائيات الضرب في البيسبول",
+        description:
+          "احسب معدل الضرب من الضربات الناجحة ومحاولات الضرب الرسمية. أضف الضربات متعددة القواعد والمشي والإصابات بالكرة وكرات التضحية لحساب OBP وSLG وOPS وإجمالي القواعد.",
+      },
+      de: {
+        name: "Baseball-Schlagstatistik berechnen",
+        description:
+          "Berechne den Schlagdurchschnitt aus Hits und At-Bats. Ergänze Extra-Base-Hits, Walks, Hit by Pitch und Sacrifice Flies für OBP, SLG, OPS und Total Bases.",
+      },
+      en: {
+        name: "Baseball Batting Stats Calculator",
+        description:
+          "Calculate batting average from hits and at-bats. Add extra-base hits, walks, hit-by-pitches and sacrifice flies to get OBP, slugging, OPS and total bases.",
+      },
+      es: {
+        name: "Calculadora de estadísticas de bateo",
+        description:
+          "Calcula el promedio de bateo con hits y turnos oficiales. Añade extrabases, bases por bolas, pelotazos y elevados de sacrificio para obtener OBP, slugging, OPS y bases totales.",
+      },
+      fr: {
+        name: "Calculateur de statistiques au bâton",
+        description:
+          "Calculez la moyenne au bâton à partir des coups sûrs et des présences officielles. Ajoutez les autres résultats pour obtenir le pourcentage de présence sur les buts, la puissance, l’OPS et le total des buts.",
+      },
+      he: {
+        name: "מחשבון נתוני חבטה בבייסבול",
+        description:
+          "חשבו ממוצע חבטות לפי חבטות מוצלחות וניסיונות רשמיים. הוסיפו חבטות ליותר מבסיס אחד, הולכות, פגיעות בכדור וחבטות הקרבה באוויר לקבלת OBP, SLG, OPS וסך הבסיסים.",
+      },
+      hi: {
+        name: "बेसबॉल बैटिंग स्टैट्स कैलकुलेटर",
+        description:
+          "हिट और आधिकारिक ऐट-बैट से बैटिंग औसत निकालें। एक्स्ट्रा-बेस हिट, वॉक, हिट बाय पिच और सैक्रिफ़ाइस फ़्लाई जोड़कर OBP, SLG, OPS और कुल बेस जानें।",
+      },
+      id: {
+        name: "Kalkulator Statistik Pukulan Bisbol",
+        description:
+          "Hitung rata-rata pukulan dari hit dan at-bat resmi. Tambahkan extra-base hit, walk, hit by pitch, dan sacrifice fly untuk menghitung OBP, SLG, OPS, dan total base.",
+      },
+      it: {
+        name: "Calcolatore delle statistiche di battuta nel baseball",
+        description:
+          "Calcola la media battuta con le valide e i turni ufficiali. Aggiungi valide da più basi, basi su ball, colpiti e volate di sacrificio per ottenere OBP, SLG, OPS e basi totali.",
+      },
+      ja: {
+        name: "野球の打撃成績計算ツール",
+        description:
+          "打数と安打数から打率を計算。二塁打、三塁打、本塁打、四球、死球、犠飛を入力すると、出塁率、長打率、OPS、塁打数もまとめて求められます。",
+      },
+      ko: {
+        name: "야구 타격 성적 계산기",
+        description:
+          "타수와 안타 수로 타율을 계산하세요. 2루타, 3루타, 홈런, 볼넷, 몸에 맞는 공, 희생플라이를 입력하면 출루율, 장타율, OPS와 총루타도 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Statistik Pukulan Besbol",
+        description:
+          "Kira purata pukulan daripada hit dan at-bat rasmi. Tambah extra-base hit, walk, hit by pitch dan sacrifice fly untuk mendapatkan OBP, SLG, OPS dan jumlah bes.",
+      },
+      nl: {
+        name: "Honkbalstatistieken voor slagmensen berekenen",
+        description:
+          "Bereken het slaggemiddelde uit honkslagen en officiële slagbeurten. Voeg de overige slagresultaten toe voor OBP, SLG, OPS en het totaal aantal honken.",
+      },
+      no: {
+        name: "Kalkulator for slagstatistikk i baseball",
+        description:
+          "Beregn slaggjennomsnittet fra hits og offisielle at-bats. Legg til ekstra basehits, walks, hit by pitch og sacrifice flies for å finne OBP, SLG, OPS og totalt antall baser.",
+      },
+      pl: {
+        name: "Kalkulator statystyk odbijania w baseballu",
+        description:
+          "Oblicz średnią odbijania na podstawie hitów i oficjalnych podejść do odbicia. Dodaj pozostałe wyniki, aby poznać OBP, SLG, OPS i łączną liczbę baz.",
+      },
+      pt: {
+        name: "Calculadora de estatísticas de rebatidas no beisebol",
+        description:
+          "Calcule a média de rebatidas com rebatidas válidas e vezes oficiais ao bastão. Inclua rebatidas de bases extras, walks, boladas e flies de sacrifício para obter OBP, SLG, OPS e bases totais.",
+      },
+      ru: {
+        name: "Калькулятор статистики отбивания в бейсболе",
+        description:
+          "Рассчитайте средний процент отбивания по хитам и официальным попыткам. Добавьте удары на несколько баз, уоки, попадания мячом и жертвенные флаи для расчёта OBP, SLG, OPS и суммы баз.",
+      },
+      sv: {
+        name: "Beräkna slagstatistik i baseboll",
+        description:
+          "Beräkna slaggenomsnittet från hits och officiella at-bats. Lägg till extra-base hits, walks, hit by pitch och sacrifice flies för att få OBP, SLG, OPS och totalt antal baser.",
+      },
+      th: {
+        name: "เครื่องคำนวณสถิติการตีเบสบอล",
+        description:
+          "คำนวณค่าเฉลี่ยการตีจากจำนวนฮิตและจำนวนครั้งที่นับเป็นแอตแบต เพิ่มสถิติการตีได้หลายเบส วอล์ก การถูกลูกขว้าง และแซคริไฟซ์ฟลาย เพื่อหา OBP, SLG, OPS และจำนวนเบสรวม",
+      },
+      tr: {
+        name: "Beyzbol Vuruş İstatistikleri Hesaplayıcı",
+        description:
+          "İsabetli vuruş ve resmî vuruş hakkı sayısından vuruş ortalamasını hesaplayın. Diğer vuruş verilerini ekleyerek OBP, SLG, OPS ve toplam kale sayısını bulun.",
+      },
+      vi: {
+        name: "Tính chỉ số đánh bóng chày",
+        description:
+          "Tính trung bình đánh bóng từ số cú đánh an toàn và lượt đánh chính thức. Thêm các cú đánh nhiều chốt, walk, hit by pitch và sacrifice fly để tính OBP, SLG, OPS và tổng số chốt.",
+      },
+      "zh-CN": {
+        name: "棒球打击数据计算器",
+        description:
+          "输入打数和安打数计算打击率。补充二垒安打、三垒安打、本垒打、四坏球、触身球和高飞牺牲打，即可计算上垒率、长打率、OPS 和垒打数。",
+      },
+      "zh-TW": {
+        name: "棒球打擊成績計算機",
+        description:
+          "輸入打數與安打數計算打擊率。再填入二壘安打、三壘安打、全壘打、四壞球、觸身球及高飛犧牲打，即可算出上壘率、長打率、OPS 與壘打數。",
+      },
+    },
+    relatedTools: [
+      "online-scoreboard",
+      "tally-counter",
+      "random-team-generator",
+      "tournament-bracket-scheduler",
+    ],
   },
   "basic-auth-decoder": {
     slug: "basic-auth-decoder",

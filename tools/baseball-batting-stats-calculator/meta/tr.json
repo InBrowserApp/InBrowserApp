@@ -1,0 +1,4 @@
+{
+  "name": "Beyzbol Vuruş İstatistikleri Hesaplayıcı",
+  "description": "İsabetli vuruş ve resmî vuruş hakkı sayısından vuruş ortalamasını hesaplayın. Diğer vuruş verilerini ekleyerek OBP, SLG, OPS ve toplam kale sayısını bulun."
+}

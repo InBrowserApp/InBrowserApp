@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator for slagstatistikk i baseball",
+  "description": "Beregn slaggjennomsnittet fra hits og offisielle at-bats. Legg til ekstra basehits, walks, hit by pitch og sacrifice flies for å finne OBP, SLG, OPS og totalt antall baser."
+}

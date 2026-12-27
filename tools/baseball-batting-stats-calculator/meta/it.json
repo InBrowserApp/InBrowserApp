@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore delle statistiche di battuta nel baseball",
+  "description": "Calcola la media battuta con le valide e i turni ufficiali. Aggiungi valide da più basi, basi su ball, colpiti e volate di sacrificio per ottenere OBP, SLG, OPS e basi totali."
+}

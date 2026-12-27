@@ -573,6 +573,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "base85-encoder",
   },
   {
+    category: "games",
+    name: "Калькулятор статистики отбивания в бейсболе",
+    slug: "baseball-batting-stats-calculator",
+  },
+  {
     category: "web",
     name: "Декодер Basic Auth",
     slug: "basic-auth-decoder",

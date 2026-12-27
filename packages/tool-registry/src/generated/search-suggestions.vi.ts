@@ -573,6 +573,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "base85-encoder",
   },
   {
+    category: "games",
+    name: "Tính chỉ số đánh bóng chày",
+    slug: "baseball-batting-stats-calculator",
+  },
+  {
     category: "web",
     name: "Trình giải mã Basic Auth",
     slug: "basic-auth-decoder",
