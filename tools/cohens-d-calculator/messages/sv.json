@@ -13,7 +13,7 @@
   "pooled": "Poolad standardavvikelse",
   "hint": "Ett positivt värde betyder att grupp A har högst medelvärde. Hedges g korrigerar för snedvridning vid små stickprov.",
   "empty": "Ange alla sex värden för att jämföra grupperna.",
-  "sizeError": "Ange ett heltal från 2 till 1 000 000 000.",
+  "sizeError": "Ange ett heltal från 2 till {max}.",
   "meanError": "Ange ett tal med högst 15 värdesiffror.",
   "sdError": "Ange noll eller ett positivt tal med högst 15 värdesiffror.",
   "zero": "Båda standardavvikelserna är noll. Den standardiserade skillnaden är odefinierad.",

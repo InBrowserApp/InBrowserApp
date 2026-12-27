@@ -13,7 +13,7 @@
   "pooled": "Deviazione standard combinata",
   "hint": "Un valore positivo indica che il gruppo A ha la media più alta. Il g di Hedges corregge la distorsione dovuta a campioni piccoli.",
   "empty": "Inserisci tutti e sei i valori per confrontare i gruppi.",
-  "sizeError": "Inserisci un numero intero da 2 a 1.000.000.000.",
+  "sizeError": "Inserisci un numero intero da 2 a {max}.",
   "meanError": "Inserisci un numero con al massimo 15 cifre significative.",
   "sdError": "Inserisci zero o un numero positivo con al massimo 15 cifre significative.",
   "zero": "Entrambe le deviazioni standard sono zero. La differenza standardizzata non è definita.",

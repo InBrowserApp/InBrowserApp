@@ -13,7 +13,7 @@
   "pooled": "Pooled standard deviation",
   "hint": "A positive value means group A has the higher mean. Hedges’ g corrects for small-sample bias.",
   "empty": "Enter all six values to compare the groups.",
-  "sizeError": "Enter a whole number from 2 to 1,000,000,000.",
+  "sizeError": "Enter a whole number from 2 to {max}.",
   "meanError": "Enter a number with up to 15 significant digits.",
   "sdError": "Enter zero or a positive number with up to 15 significant digits.",
   "zero": "Both standard deviations are zero. The standardized difference is undefined.",

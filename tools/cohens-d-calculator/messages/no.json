@@ -13,7 +13,7 @@
   "pooled": "Samlet standardavvik",
   "hint": "En positiv verdi betyr at gruppe A har høyest gjennomsnitt. Hedges’ g korrigerer for skjevhet ved små utvalg.",
   "empty": "Skriv inn alle seks verdiene for å sammenligne gruppene.",
-  "sizeError": "Skriv inn et heltall fra 2 til 1 000 000 000.",
+  "sizeError": "Skriv inn et heltall fra 2 til {max}.",
   "meanError": "Skriv inn et tall med høyst 15 gjeldende sifre.",
   "sdError": "Skriv inn null eller et positivt tall med høyst 15 gjeldende sifre.",
   "zero": "Begge standardavvikene er null. Den standardiserte forskjellen er udefinert.",

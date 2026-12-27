@@ -13,7 +13,7 @@
   "pooled": "Desviación estándar combinada",
   "hint": "Un valor positivo significa que el grupo A tiene la media más alta. La g de Hedges corrige el sesgo de las muestras pequeñas.",
   "empty": "Introduce los seis valores para comparar los grupos.",
-  "sizeError": "Introduce un número entero entre 2 y 1.000.000.000.",
+  "sizeError": "Introduce un número entero entre 2 y {max}.",
   "meanError": "Introduce un número con un máximo de 15 cifras significativas.",
   "sdError": "Introduce cero o un número positivo con un máximo de 15 cifras significativas.",
   "zero": "Ambas desviaciones estándar son cero. La diferencia estandarizada no está definida.",

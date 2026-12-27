@@ -3,7 +3,7 @@ import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { ArrowLeftRight, BookOpen, Eraser } from "@workspace/ui/icons"
-import { calculate, example } from "./core/effect"
+import { calculate, example, maxSize } from "./core/effect"
 import type english from "./messages/en.json"
 export type Messages = typeof english
 const panel =
@@ -13,6 +13,7 @@ const bar = "flex flex-wrap items-center justify-between gap-2"
 const groups = ["a", "b"] as const
 const fields = ["n", "mean", "sd"] as const
 const blank = { n: "", mean: "", sd: "" }
+const blankInput = { a: blank, b: blank }
 export default function CohensDCalculator({
   lang,
   messages: m,
@@ -20,7 +21,7 @@ export default function CohensDCalculator({
   lang: string
   messages: Messages
 }) {
-  const [input, setInput] = useState(example)
+  const [input, setInput] = useState(blankInput)
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const first = useRef<HTMLInputElement>(null)
@@ -52,7 +53,7 @@ export default function CohensDCalculator({
             variant="outline"
             className={button}
             onClick={() => {
-              setInput(empty ? example : { a: blank, b: blank })
+              setInput(empty ? example : blankInput)
               first.current?.focus()
             }}
           >
@@ -110,7 +111,10 @@ export default function CohensDCalculator({
                         id={errId}
                         className="text-sm text-destructive"
                       >
-                        {m[error]}
+                        {m[error].replace(
+                          "{max}",
+                          maxSize.toLocaleString(lang)
+                        )}
                       </p>
                     )}
                   </div>

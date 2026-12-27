@@ -13,7 +13,7 @@
   "pooled": "Độ lệch chuẩn gộp",
   "hint": "Giá trị dương nghĩa là nhóm A có trung bình cao hơn. Hedges’ g hiệu chỉnh độ chệch do mẫu nhỏ.",
   "empty": "Nhập cả sáu giá trị để so sánh hai nhóm.",
-  "sizeError": "Nhập số nguyên từ 2 đến 1,000,000,000.",
+  "sizeError": "Nhập số nguyên từ 2 đến {max}.",
   "meanError": "Nhập số có tối đa 15 chữ số có nghĩa.",
   "sdError": "Nhập số 0 hoặc số dương có tối đa 15 chữ số có nghĩa.",
   "zero": "Cả hai độ lệch chuẩn đều bằng 0 nên chênh lệch chuẩn hóa không xác định.",

@@ -2,6 +2,7 @@ import { parseDecimalText } from "@workspace/localized-number"
 import { Decimal } from "decimal.js"
 import { beta } from "lib-r-math.js"
 
+export const maxSize = 1e9
 export const example = {
   a: { n: "20", mean: "85", sd: "10" },
   b: { n: "20", mean: "80", sd: "10" },
@@ -30,7 +31,6 @@ export function calculate(input: typeof example, lang: string) {
         .trim()
         .replace("−", "-")
         .replace(/[０-９．，＋－]/g, (c) => c.normalize("NFKC"))
-        .replace(/[๐-๙]/g, (c) => String(c.charCodeAt(0) - 0xe50))
       if (!raw) return
       const parsed =
         raw.length <= 32 && !/[eE]/.test(raw)
@@ -42,7 +42,7 @@ export function calculate(input: typeof example, lang: string) {
           key === "n"
             ? /^\+?\d+$/.test(value) &&
               Number(value) >= 2 &&
-              Number(value) <= 1e9
+              Number(value) <= maxSize
             : new Decimal(value).sd() <= 15 &&
               (key === "mean" || Number(value) >= 0)
         )

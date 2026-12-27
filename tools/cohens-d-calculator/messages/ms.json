@@ -13,7 +13,7 @@
   "pooled": "Sisihan piawai terkumpul",
   "hint": "Nilai positif bermakna min kumpulan A lebih tinggi. Hedges’ g membetulkan bias sampel kecil.",
   "empty": "Masukkan keenam-enam nilai untuk membandingkan kumpulan.",
-  "sizeError": "Masukkan integer dari 2 hingga 1,000,000,000.",
+  "sizeError": "Masukkan integer dari 2 hingga {max}.",
   "meanError": "Masukkan nombor dengan sehingga 15 digit bererti.",
   "sdError": "Masukkan sifar atau nombor positif dengan sehingga 15 digit bererti.",
   "zero": "Kedua-dua sisihan piawai ialah sifar. Perbezaan terpiawai tidak ditakrifkan.",

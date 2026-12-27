@@ -13,7 +13,7 @@
   "pooled": "Połączone odchylenie standardowe",
   "hint": "Wartość dodatnia oznacza wyższą średnią w grupie A. g Hedgesa koryguje obciążenie w małych próbach.",
   "empty": "Wprowadź wszystkie sześć wartości, aby porównać grupy.",
-  "sizeError": "Wprowadź liczbę całkowitą od 2 do 1,000,000,000.",
+  "sizeError": "Wprowadź liczbę całkowitą od 2 do {max}.",
   "meanError": "Wprowadź liczbę o maksymalnie 15 cyfrach znaczących.",
   "sdError": "Wprowadź zero lub liczbę dodatnią o maksymalnie 15 cyfrach znaczących.",
   "zero": "Oba odchylenia standardowe wynoszą zero. Standaryzowana różnica jest nieokreślona.",

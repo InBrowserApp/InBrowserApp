@@ -13,7 +13,7 @@
   "pooled": "Simpangan baku gabungan",
   "hint": "Nilai positif berarti rata-rata kelompok A lebih tinggi. Hedges’ g mengoreksi bias sampel kecil.",
   "empty": "Masukkan keenam nilai untuk membandingkan kelompok.",
-  "sizeError": "Masukkan bilangan bulat dari 2 hingga 1,000,000,000.",
+  "sizeError": "Masukkan bilangan bulat dari 2 hingga {max}.",
   "meanError": "Masukkan angka dengan maksimal 15 digit signifikan.",
   "sdError": "Masukkan nol atau angka positif dengan maksimal 15 digit signifikan.",
   "zero": "Kedua simpangan baku bernilai nol. Selisih terstandarisasi tidak terdefinisi.",

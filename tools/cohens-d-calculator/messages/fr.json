@@ -13,7 +13,7 @@
   "pooled": "Écart-type combiné",
   "hint": "Une valeur positive signifie que la moyenne du groupe A est plus élevée. Le g de Hedges corrige le biais lié aux petits échantillons.",
   "empty": "Saisissez les six valeurs pour comparer les groupes.",
-  "sizeError": "Saisissez un entier compris entre 2 et 1 000 000 000.",
+  "sizeError": "Saisissez un entier compris entre 2 et {max}.",
   "meanError": "Saisissez un nombre comportant au plus 15 chiffres significatifs.",
   "sdError": "Saisissez zéro ou un nombre positif comportant au plus 15 chiffres significatifs.",
   "zero": "Les deux écarts-types sont nuls. La différence standardisée n’est pas définie.",

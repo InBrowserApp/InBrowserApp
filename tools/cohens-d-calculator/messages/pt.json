@@ -13,7 +13,7 @@
   "pooled": "Desvio-padrão combinado",
   "hint": "Um valor positivo significa que o grupo A tem a média mais alta. O g de Hedges corrige o viés de amostras pequenas.",
   "empty": "Insira os seis valores para comparar os grupos.",
-  "sizeError": "Insira um número inteiro entre 2 e 1.000.000.000.",
+  "sizeError": "Insira um número inteiro entre 2 e {max}.",
   "meanError": "Insira um número com até 15 algarismos significativos.",
   "sdError": "Insira zero ou um número positivo com até 15 algarismos significativos.",
   "zero": "Ambos os desvios-padrão são zero. A diferença padronizada é indefinida.",

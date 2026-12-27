@@ -13,7 +13,7 @@
   "pooled": "Gepoolte Standardabweichung",
   "hint": "Ein positiver Wert bedeutet, dass Gruppe A den höheren Mittelwert hat. Hedges’ g korrigiert die Verzerrung bei kleinen Stichproben.",
   "empty": "Geben Sie alle sechs Werte ein, um die Gruppen zu vergleichen.",
-  "sizeError": "Geben Sie eine ganze Zahl von 2 bis 1.000.000.000 ein.",
+  "sizeError": "Geben Sie eine ganze Zahl von 2 bis {max} ein.",
   "meanError": "Geben Sie eine Zahl mit höchstens 15 signifikanten Stellen ein.",
   "sdError": "Geben Sie null oder eine positive Zahl mit höchstens 15 signifikanten Stellen ein.",
   "zero": "Beide Standardabweichungen sind null. Die standardisierte Differenz ist nicht definiert.",

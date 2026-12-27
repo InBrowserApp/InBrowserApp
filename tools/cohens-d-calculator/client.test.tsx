@@ -43,7 +43,7 @@ test("subtracts close decimal means before converting and suppresses negative ze
 test("checks each summary in the active locale", () => {
   const check = (n: string, mean: string, sd: string) =>
     calculate({ ...example, a: { n, mean, sd } }, "de")
-  expect(check("๓๐", "−２,５", "1,5").result?.difference).toBe("-82,5")
+  expect(check("３０", "−２,５", "1,5").result?.difference).toBe("-82,5")
   expect(check("1", "1e99", "-1").errors.a).toEqual({
     n: "sizeError",
     mean: "meanError",
@@ -64,6 +64,8 @@ test("recalculates, clears and restores the summaries with accessible input name
   render(<Tool lang="en" messages={m} />)
   const click = (name: string) =>
     fireEvent.click(screen.getByRole("button", { name }))
+  screen.getByText(m.empty)
+  click(m.example)
   const field = screen.getByRole("textbox", { name: "Group B Mean" })
   fireEvent.change(field, { target: { value: "85" } })
   expect(screen.getAllByText("0")).toHaveLength(3)
@@ -92,8 +94,22 @@ test("isolates copied numbers in RTL text", () => {
   const writeText = vi.fn()
   vi.stubGlobal("navigator", { clipboard: { writeText } })
   render(<Tool lang="he" messages={m} />)
+  fireEvent.click(screen.getByRole("button", { name: m.example }))
   fireEvent.click(screen.getByRole("button", { name: m.copy }))
   expect(writeText).toHaveBeenCalledWith(
     expect.stringContaining("\u20660.5\u2069")
   )
 })
+
+test.each(["hi", "fr", "ru", "th"])(
+  "accepts the localized sample limit in %s",
+  (lang) => {
+    render(<Tool lang={lang} messages={m} />)
+    const n = screen.getByRole("textbox", { name: "Group A Sample size" })
+    fireEvent.change(n, { target: { value: "1" } })
+    const upper = (1e9).toLocaleString(lang)
+    expect(screen.getByRole("alert").textContent).toContain(upper)
+    fireEvent.change(n, { target: { value: upper } })
+    expect(screen.queryByRole("alert")).toBeNull()
+  }
+)
