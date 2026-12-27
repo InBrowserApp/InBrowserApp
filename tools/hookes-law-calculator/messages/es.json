@@ -1,0 +1,18 @@
+{
+  "solve": "Calcular",
+  "force": "Fuerza del muelle",
+  "rate": "Constante del muelle",
+  "distance": "Deformación",
+  "energy": "Energía potencial elástica",
+  "hint": "Introduce el estiramiento o la compresión respecto a la longitud sin carga.",
+  "unit": "Unidad de {field}",
+  "positive": "Introduce un número positivo de hasta 20 caracteres.",
+  "nonnegative": "Introduce cero o un número positivo de hasta 20 caracteres.",
+  "zero": "Para calcular la constante, usa una fuerza distinta de cero y la deformación resultante.",
+  "prompt": "Introduce ambos valores para ver el resultado.",
+  "clear": "Borrar",
+  "example": "Cargar ejemplo",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

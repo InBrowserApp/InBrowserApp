@@ -2859,6 +2859,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Wet van Hooke calculator",
+    slug: "hookes-law-calculator",
+  },
+  {
+    category: "science",
     name: "Vermogen in pk berekenen",
     slug: "horsepower-calculator",
   },

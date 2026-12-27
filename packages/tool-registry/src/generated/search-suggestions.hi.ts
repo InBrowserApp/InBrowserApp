@@ -2859,6 +2859,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "हुक का नियम कैलकुलेटर",
+    slug: "hookes-law-calculator",
+  },
+  {
+    category: "science",
     name: "अश्वशक्ति कैलकुलेटर",
     slug: "horsepower-calculator",
   },

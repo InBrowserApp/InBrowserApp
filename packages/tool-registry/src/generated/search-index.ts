@@ -74579,6 +74579,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "hookes-law-calculator",
+    category: "science",
+    icon: "ruler",
+    tags: [
+      "Hooke's law",
+      "spring constant",
+      "spring rate",
+      "spring force",
+      "deflection",
+      "elastic potential energy",
+      "stiffness",
+      "compression",
+      "extension",
+      "F = kx",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة قانون هوك",
+        description:
+          "احسب قوة النابض أو ثابته أو إزاحته من القيمتين الأخريين، واعرض طاقة الوضع المرونية بالجول.",
+      },
+      de: {
+        name: "Hookesches Gesetz Rechner",
+        description:
+          "Berechne Federkraft, Federkonstante oder Federweg aus den beiden anderen Werten. Kombiniere N/mm, N/m und lbf/in und sieh die elastische potenzielle Energie in Joule.",
+      },
+      en: {
+        name: "Hooke’s Law Calculator",
+        description:
+          "Find spring force, spring constant or deflection from the other two values. Mix N/mm, N/m and lbf/in and see the elastic potential energy in joules.",
+      },
+      es: {
+        name: "Calculadora de la ley de Hooke",
+        description:
+          "Calcula la fuerza del muelle, su constante o su deformación a partir de los otros dos valores. Combina N/mm, N/m y lbf/in y consulta la energía potencial elástica en julios.",
+      },
+      fr: {
+        name: "Calculateur de la loi de Hooke",
+        description:
+          "Calculez la force du ressort, sa raideur ou sa déformation à partir des deux autres valeurs. Combinez N/mm, N/m et lbf/in et consultez l’énergie potentielle élastique en joules.",
+      },
+      he: {
+        name: "מחשבון חוק הוק",
+        description:
+          "חשבו כוח קפיץ, קבוע קפיץ או שינוי אורך משני הערכים האחרים וצפו באנרגיה הפוטנציאלית האלסטית בג׳אול.",
+      },
+      hi: {
+        name: "हुक का नियम कैलकुलेटर",
+        description:
+          "दो मानों से स्प्रिंग बल, स्प्रिंग नियतांक या विक्षेपण निकालें और प्रत्यास्थ स्थितिज ऊर्जा जूल में देखें।",
+      },
+      id: {
+        name: "Kalkulator Hukum Hooke",
+        description:
+          "Hitung gaya pegas, konstanta pegas, atau defleksi dari dua nilai lainnya dan lihat energi potensial elastis dalam joule.",
+      },
+      it: {
+        name: "Calcolatore della legge di Hooke",
+        description:
+          "Calcola la forza della molla, la costante elastica o la deformazione dagli altri due valori. Combina N/mm, N/m e lbf/in e visualizza l’energia potenziale elastica in joule.",
+      },
+      ja: {
+        name: "フックの法則計算機",
+        description:
+          "ばねの力、ばね定数、変形量のうち2つから残りを求めます。N/mm、N/m、lbf/inを混在でき、弾性エネルギーもジュールで確認できます。",
+      },
+      ko: {
+        name: "훅의 법칙 계산기",
+        description:
+          "두 값으로 스프링 힘, 스프링 상수 또는 변형량을 구하세요. N/mm, N/m과 lbf/in을 섞어 사용하고 탄성 위치에너지를 줄 단위로 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Hukum Hooke",
+        description:
+          "Cari daya spring, pemalar spring atau pesongan daripada dua nilai lain dan lihat tenaga keupayaan kenyal dalam joule.",
+      },
+      nl: {
+        name: "Wet van Hooke calculator",
+        description:
+          "Bereken veerkracht, veerconstante of vervorming uit de andere twee waarden. Combineer N/mm, N/m en lbf/in en bekijk de elastische potentiële energie in joule.",
+      },
+      no: {
+        name: "Hookes lov-kalkulator",
+        description:
+          "Finn fjærkraft, fjærkonstant eller deformasjon fra de to andre verdiene. Bland N/mm, N/m og lbf/in og se elastisk potensiell energi i joule.",
+      },
+      pl: {
+        name: "Kalkulator prawa Hooke’a",
+        description:
+          "Oblicz siłę sprężyny, stałą sprężystości lub odkształcenie z dwóch pozostałych wartości. Łącz N/mm, N/m i lbf/in oraz sprawdź energię potencjalną sprężystości w dżulach.",
+      },
+      pt: {
+        name: "Calculadora da lei de Hooke",
+        description:
+          "Calcule a força da mola, a constante elástica ou a deformação a partir dos outros dois valores. Combine N/mm, N/m e lbf/in e veja a energia potencial elástica em joules.",
+      },
+      ru: {
+        name: "Калькулятор закона Гука",
+        description:
+          "Найдите силу пружины, жёсткость или деформацию по двум другим величинам. Сочетайте N/mm, N/m и lbf/in и узнайте потенциальную энергию упругости в джоулях.",
+      },
+      sv: {
+        name: "Hookes lag-kalkylator",
+        description:
+          "Beräkna fjäderkraft, fjäderkonstant eller deformation från de två andra värdena. Blanda N/mm, N/m och lbf/in och se elastisk potentiell energi i joule.",
+      },
+      th: {
+        name: "เครื่องคำนวณกฎของฮุก",
+        description:
+          "หาค่าแรงสปริง ค่าคงที่สปริง หรือระยะเปลี่ยนรูปจากอีกสองค่า ใช้ N/mm, N/m และ lbf/in ร่วมกัน และดูพลังงานศักย์ยืดหยุ่นเป็นจูล",
+      },
+      tr: {
+        name: "Hooke Yasası Hesaplayıcı",
+        description:
+          "Diğer iki değerden yay kuvvetini, yay sabitini veya şekil değiştirmeyi hesaplayın. N/mm, N/m ve lbf/in birimlerini birlikte kullanın ve esneklik potansiyel enerjisini joule cinsinden görün.",
+      },
+      vi: {
+        name: "Máy tính định luật Hooke",
+        description:
+          "Tìm lực lò xo, độ cứng lò xo hoặc độ biến dạng từ hai giá trị còn lại. Kết hợp N/mm, N/m và lbf/in, xem thế năng đàn hồi theo jun.",
+      },
+      "zh-CN": {
+        name: "胡克定律计算器",
+        description:
+          "根据另外两个数值求弹簧力、弹簧刚度或变形量。可混用 N/mm、N/m 和 lbf/in，并查看以焦耳表示的弹性势能。",
+      },
+      "zh-TW": {
+        name: "虎克定律計算機",
+        description:
+          "根據另外兩個數值求彈簧力、彈簧常數或變形量。可混用 N/mm、N/m 和 lbf/in，並查看以焦耳表示的彈性位能。",
+      },
+    },
+  },
+  {
     slug: "horsepower-calculator",
     category: "science",
     icon: "gauge",

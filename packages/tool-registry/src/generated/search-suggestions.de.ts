@@ -2859,6 +2859,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Hookesches Gesetz Rechner",
+    slug: "hookes-law-calculator",
+  },
+  {
+    category: "science",
     name: "PS-Rechner",
     slug: "horsepower-calculator",
   },

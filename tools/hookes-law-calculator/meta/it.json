@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore della legge di Hooke",
+  "description": "Calcola la forza della molla, la costante elastica o la deformazione dagli altri due valori. Combina N/mm, N/m e lbf/in e visualizza l’energia potenziale elastica in joule."
+}

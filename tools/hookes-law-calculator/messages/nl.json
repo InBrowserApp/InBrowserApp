@@ -1,0 +1,18 @@
+{
+  "solve": "Bereken",
+  "force": "Veerkracht",
+  "rate": "Veerconstante",
+  "distance": "Vervorming",
+  "energy": "Elastische potentiële energie",
+  "hint": "Vul de uitrekking of indrukking ten opzichte van de onbelaste lengte in.",
+  "unit": "Eenheid voor {field}",
+  "positive": "Vul een positief getal van maximaal 20 tekens in.",
+  "nonnegative": "Vul nul of een positief getal van maximaal 20 tekens in.",
+  "zero": "Gebruik voor de veerconstante een kracht ongelijk aan nul en de bijbehorende vervorming.",
+  "prompt": "Vul beide waarden in om het resultaat te zien.",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

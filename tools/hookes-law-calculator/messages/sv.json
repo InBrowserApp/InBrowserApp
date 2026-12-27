@@ -1,0 +1,18 @@
+{
+  "solve": "Beräkna",
+  "force": "Fjäderkraft",
+  "rate": "Fjäderkonstant",
+  "distance": "Deformation",
+  "energy": "Elastisk potentiell energi",
+  "hint": "Ange sträckning eller sammantryckning från obelastad längd.",
+  "unit": "Enhet för {field}",
+  "positive": "Ange ett positivt tal med högst 20 tecken.",
+  "nonnegative": "Ange noll eller ett positivt tal med högst 20 tecken.",
+  "zero": "För att hitta fjäderkonstanten, använd en kraft som inte är noll och motsvarande deformation.",
+  "prompt": "Ange båda värdena för att se resultatet.",
+  "clear": "Rensa",
+  "example": "Ladda exempel",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de la loi de Hooke",
+  "description": "Calculez la force du ressort, sa raideur ou sa déformation à partir des deux autres valeurs. Combinez N/mm, N/m et lbf/in et consultez l’énergie potentielle élastique en joules."
+}

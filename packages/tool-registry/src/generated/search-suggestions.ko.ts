@@ -2859,6 +2859,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "훅의 법칙 계산기",
+    slug: "hookes-law-calculator",
+  },
+  {
+    category: "science",
     name: "마력 계산기",
     slug: "horsepower-calculator",
   },

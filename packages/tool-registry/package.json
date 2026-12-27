@@ -578,6 +578,7 @@
     "@tool/hmac-generator": "workspace:*",
     "@tool/home-affordability-calculator": "workspace:*",
     "@tool/home-sale-proceeds-calculator": "workspace:*",
+    "@tool/hookes-law-calculator": "workspace:*",
     "@tool/horsepower-calculator": "workspace:*",
     "@tool/hourly-to-salary-calculator": "workspace:*",
     "@tool/hreflang-checker": "workspace:*",

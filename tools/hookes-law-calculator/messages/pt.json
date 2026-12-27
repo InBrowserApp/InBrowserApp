@@ -1,0 +1,18 @@
+{
+  "solve": "Calcular",
+  "force": "Força da mola",
+  "rate": "Constante elástica",
+  "distance": "Deformação",
+  "energy": "Energia potencial elástica",
+  "hint": "Insira o alongamento ou a compressão em relação ao comprimento sem carga.",
+  "unit": "Unidade de {field}",
+  "positive": "Insira um número positivo de até 20 caracteres.",
+  "nonnegative": "Insira zero ou um número positivo de até 20 caracteres.",
+  "zero": "Para calcular a constante elástica, use uma força diferente de zero e a deformação resultante.",
+  "prompt": "Insira os dois valores para ver o resultado.",
+  "clear": "Limpar",
+  "example": "Carregar exemplo",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

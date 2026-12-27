@@ -2859,6 +2859,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Kalkulator Hukum Hooke",
+    slug: "hookes-law-calculator",
+  },
+  {
+    category: "science",
     name: "Kalkulator Daya Kuda",
     slug: "horsepower-calculator",
   },

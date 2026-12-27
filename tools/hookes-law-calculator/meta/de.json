@@ -1,0 +1,4 @@
+{
+  "name": "Hookesches Gesetz Rechner",
+  "description": "Berechne Federkraft, Federkonstante oder Federweg aus den beiden anderen Werten. Kombiniere N/mm, N/m und lbf/in und sieh die elastische potenzielle Energie in Joule."
+}

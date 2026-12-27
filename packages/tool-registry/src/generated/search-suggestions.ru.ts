@@ -2859,6 +2859,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Калькулятор закона Гука",
+    slug: "hookes-law-calculator",
+  },
+  {
+    category: "science",
     name: "Калькулятор мощности двигателя",
     slug: "horsepower-calculator",
   },

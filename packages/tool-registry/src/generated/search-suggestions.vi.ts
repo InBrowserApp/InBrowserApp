@@ -2859,6 +2859,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Máy tính định luật Hooke",
+    slug: "hookes-law-calculator",
+  },
+  {
+    category: "science",
     name: "Máy tính mã lực",
     slug: "horsepower-calculator",
   },

@@ -52534,6 +52534,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "hookes-law-calculator",
+    language: "ar",
+  },
+  {
+    slug: "hookes-law-calculator",
+    language: "de",
+  },
+  {
+    slug: "hookes-law-calculator",
+    language: "en",
+  },
+  {
+    slug: "hookes-law-calculator",
+    language: "es",
+  },
+  {
+    slug: "hookes-law-calculator",
+    language: "fr",
+  },
+  {
+    slug: "hookes-law-calculator",
+    language: "he",
+  },
+  {
+    slug: "hookes-law-calculator",
+    language: "hi",
+  },
+  {
+    slug: "hookes-law-calculator",
+    language: "id",
+  },
+  {
+    slug: "hookes-law-calculator",
+    language: "it",
+  },
+  {
+    slug: "hookes-law-calculator",
+    language: "ja",
+  },
+  {
+    slug: "hookes-law-calculator",
+    language: "ko",
+  },
+  {
+    slug: "hookes-law-calculator",
+    language: "ms",
+  },
+  {
+    slug: "hookes-law-calculator",
+    language: "nl",
+  },
+  {
+    slug: "hookes-law-calculator",
+    language: "no",
+  },
+  {
+    slug: "hookes-law-calculator",
+    language: "pl",
+  },
+  {
+    slug: "hookes-law-calculator",
+    language: "pt",
+  },
+  {
+    slug: "hookes-law-calculator",
+    language: "ru",
+  },
+  {
+    slug: "hookes-law-calculator",
+    language: "sv",
+  },
+  {
+    slug: "hookes-law-calculator",
+    language: "th",
+  },
+  {
+    slug: "hookes-law-calculator",
+    language: "tr",
+  },
+  {
+    slug: "hookes-law-calculator",
+    language: "vi",
+  },
+  {
+    slug: "hookes-law-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "hookes-law-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "horsepower-calculator",
     language: "ar",
   },
