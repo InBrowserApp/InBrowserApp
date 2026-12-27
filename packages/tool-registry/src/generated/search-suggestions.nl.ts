@@ -2443,6 +2443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "exif-viewer",
   },
   {
+    category: "math",
+    name: "Verwachtingswaarde berekenen",
+    slug: "expected-value-calculator",
+  },
+  {
     category: "finance",
     name: "Fondskosten calculator",
     slug: "expense-ratio-calculator",

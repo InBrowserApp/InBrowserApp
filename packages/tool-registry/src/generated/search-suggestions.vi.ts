@@ -2443,6 +2443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "exif-viewer",
   },
   {
+    category: "math",
+    name: "Máy tính giá trị kỳ vọng",
+    slug: "expected-value-calculator",
+  },
+  {
     category: "finance",
     name: "Máy tính tỷ lệ chi phí quỹ",
     slug: "expense-ratio-calculator",

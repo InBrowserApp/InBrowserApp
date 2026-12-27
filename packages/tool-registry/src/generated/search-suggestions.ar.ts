@@ -2443,6 +2443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "exif-viewer",
   },
   {
+    category: "math",
+    name: "حاسبة القيمة المتوقعة",
+    slug: "expected-value-calculator",
+  },
+  {
     category: "finance",
     name: "حاسبة نسبة مصروفات الصندوق",
     slug: "expense-ratio-calculator",

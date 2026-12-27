@@ -2443,6 +2443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "exif-viewer",
   },
   {
+    category: "math",
+    name: "Kalkulator Nilai Harapan",
+    slug: "expected-value-calculator",
+  },
+  {
     category: "finance",
     name: "Kalkulator Rasio Biaya",
     slug: "expense-ratio-calculator",

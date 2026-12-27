@@ -2443,6 +2443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "exif-viewer",
   },
   {
+    category: "math",
+    name: "Beregn forventningsverdi",
+    slug: "expected-value-calculator",
+  },
+  {
     category: "finance",
     name: "Beregn fondskostnader",
     slug: "expense-ratio-calculator",

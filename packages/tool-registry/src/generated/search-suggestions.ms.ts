@@ -2443,6 +2443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "exif-viewer",
   },
   {
+    category: "math",
+    name: "Kalkulator Nilai Jangkaan",
+    slug: "expected-value-calculator",
+  },
+  {
     category: "finance",
     name: "Kalkulator Nisbah Perbelanjaan",
     slug: "expense-ratio-calculator",

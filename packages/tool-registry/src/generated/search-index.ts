@@ -63819,6 +63819,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "expected-value-calculator",
+    category: "math",
+    icon: "chart-bar",
+    tags: [
+      "expected value calculator",
+      "expected return",
+      "mathematical expectation",
+      "discrete probability distribution",
+      "random variable",
+      "missing probability",
+      "probability table",
+      "variance",
+      "standard deviation",
+      "expected profit",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة القيمة المتوقعة",
+        description:
+          "ألصق النتائج واحتمالاتها لحساب القيمة المتوقعة والتباين والانحراف المعياري. أوجد الاحتمال المجهول واعرف مقدار مساهمة كل نتيجة في المتوسط.",
+      },
+      de: {
+        name: "Erwartungswert-Rechner",
+        description:
+          "Berechne Erwartungswert, Varianz und Standardabweichung einer diskreten Verteilung. Finde die fehlende Wahrscheinlichkeit und sieh den Beitrag jedes Werts.",
+      },
+      en: {
+        name: "Expected Value Calculator",
+        description:
+          "Paste outcomes and probabilities to calculate expected value, variance and standard deviation. Find a missing probability and see how much each outcome contributes.",
+      },
+      es: {
+        name: "Calculadora de esperanza matemática",
+        description:
+          "Introduce los resultados y sus probabilidades para calcular el valor esperado, la varianza y la desviación estándar. Halla la probabilidad que falta y el aporte de cada resultado.",
+      },
+      fr: {
+        name: "Calculateur d’espérance mathématique",
+        description:
+          "Collez les valeurs et leurs probabilités pour calculer l’espérance, la variance et l’écart type. Retrouvez une probabilité manquante et la contribution de chaque valeur.",
+      },
+      he: {
+        name: "מחשבון תוחלת, שונות וסטיית תקן",
+        description:
+          "הדביקו תוצאות והסתברויות כדי לחשב תוחלת, שונות וסטיית תקן. מצאו הסתברות חסרה ובדקו כמה כל תוצאה תורמת לממוצע.",
+      },
+      hi: {
+        name: "अपेक्षित मान कैलकुलेटर",
+        description:
+          "हर परिणाम और उसकी प्रायिकता दर्ज करके अपेक्षित मान, प्रसरण और मानक विचलन निकालें। एक अज्ञात प्रायिकता ज्ञात करें और औसत में हर परिणाम का योगदान देखें।",
+      },
+      id: {
+        name: "Kalkulator Nilai Harapan",
+        description:
+          "Tempel nilai dan peluangnya untuk menghitung nilai harapan, varians, dan simpangan baku. Cari satu peluang yang belum diketahui dan lihat kontribusi tiap nilai.",
+      },
+      it: {
+        name: "Calcolatore del valore atteso",
+        description:
+          "Inserisci gli esiti e le rispettive probabilità per calcolare il valore atteso, la varianza e la deviazione standard. Trova la probabilità mancante e il contributo di ogni esito.",
+      },
+      ja: {
+        name: "期待値計算機",
+        description:
+          "確率変数の値と確率を貼り付けると、期待値・分散・標準偏差を計算できます。不明な確率を1つ求めたり、各項の寄与を確認したりできます。",
+      },
+      ko: {
+        name: "기댓값 계산기",
+        description:
+          "확률변수의 값과 확률을 붙여 넣어 기댓값, 분산, 표준편차를 계산하세요. 모르는 확률 한 개를 구하고 각 값이 기댓값에 얼마나 기여하는지 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Nilai Jangkaan",
+        description:
+          "Tampal nilai dan kebarangkaliannya untuk mengira nilai jangkaan, varians dan sisihan piawai. Cari satu kebarangkalian yang tidak diketahui dan lihat sumbangan setiap nilai.",
+      },
+      nl: {
+        name: "Verwachtingswaarde berekenen",
+        description:
+          "Plak uitkomsten en kansen om de verwachtingswaarde, variantie en standaardafwijking te berekenen. Vind de ontbrekende kans en zie wat elke uitkomst bijdraagt.",
+      },
+      no: {
+        name: "Beregn forventningsverdi",
+        description:
+          "Lim inn utfall og sannsynligheter for å beregne forventningsverdi, varians og standardavvik. Finn en ukjent sannsynlighet og se hvor mye hvert utfall bidrar.",
+      },
+      pl: {
+        name: "Kalkulator wartości oczekiwanej",
+        description:
+          "Wklej wyniki i ich prawdopodobieństwa, aby obliczyć wartość oczekiwaną, wariancję i odchylenie standardowe. Wyznacz brakujące prawdopodobieństwo i sprawdź wkład każdego wyniku w średnią.",
+      },
+      pt: {
+        name: "Calculadora de valor esperado",
+        description:
+          "Cole os resultados e suas probabilidades para calcular o valor esperado, a variância e o desvio padrão. Descubra a probabilidade que falta e a contribuição de cada resultado.",
+      },
+      ru: {
+        name: "Калькулятор математического ожидания",
+        description:
+          "Введите исходы и их вероятности, чтобы рассчитать математическое ожидание, дисперсию и стандартное отклонение. Найдите недостающую вероятность и вклад каждого исхода в среднее.",
+      },
+      sv: {
+        name: "Beräkna väntevärde",
+        description:
+          "Klistra in utfall och sannolikheter för att beräkna väntevärde, varians och standardavvikelse. Hitta en saknad sannolikhet och se varje utfalls bidrag.",
+      },
+      th: {
+        name: "เครื่องคำนวณค่าคาดหมาย",
+        description:
+          "ป้อนผลลัพธ์และความน่าจะเป็นเพื่อหาค่าคาดหมาย ความแปรปรวน และส่วนเบี่ยงเบนมาตรฐาน คำนวณความน่าจะเป็นที่ขาดไปหนึ่งค่าและดูว่าแต่ละผลลัพธ์มีส่วนในค่าเฉลี่ยเท่าไร",
+      },
+      tr: {
+        name: "Beklenen değer hesaplama",
+        description:
+          "Sonuçları ve olasılıklarını yapıştırarak beklenen değeri, varyansı ve standart sapmayı hesaplayın. Eksik olasılığı bulun ve her sonucun ortalamaya katkısını görün.",
+      },
+      vi: {
+        name: "Máy tính giá trị kỳ vọng",
+        description:
+          "Dán các giá trị và xác suất tương ứng để tính kỳ vọng, phương sai và độ lệch chuẩn. Tìm một xác suất còn thiếu và xem từng giá trị đóng góp bao nhiêu vào kỳ vọng.",
+      },
+      "zh-CN": {
+        name: "数学期望计算器",
+        description:
+          "粘贴各个取值及其概率，计算期望值、方差和标准差。可补全一个未知概率，查看每一项对期望值的贡献。",
+      },
+      "zh-TW": {
+        name: "期望值計算機",
+        description:
+          "貼上各個數值及其機率，計算期望值、變異數與標準差。可求出一個未知機率，並查看每一項對期望值的貢獻。",
+      },
+    },
+  },
+  {
     slug: "expense-ratio-calculator",
     category: "finance",
     icon: "chart-pie",
