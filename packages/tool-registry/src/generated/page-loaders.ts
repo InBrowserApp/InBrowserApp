@@ -234,6 +234,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "break-even-calculator": () => import("@tool/break-even-calculator/page"),
   "brick-calculator": () => import("@tool/brick-calculator/page"),
   "bridge-hand-editor": () => import("@tool/bridge-hand-editor/page"),
+  "brine-calculator": () => import("@tool/brine-calculator/page"),
   "browser-media-codec-test": () =>
     import("@tool/browser-media-codec-test/page"),
   "bubble-chart-maker": () => import("@tool/bubble-chart-maker/page"),

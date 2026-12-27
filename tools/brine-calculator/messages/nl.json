@@ -1,0 +1,23 @@
+{
+  "recipe": "Recept",
+  "basis": "Percentage toepassen op",
+  "waterOnly": "Alleen water",
+  "combined": "Water en groenten",
+  "dry": "Alleen groenten (droog zouten)",
+  "water": "Water",
+  "vegetables": "Gewicht groenten",
+  "waterUnit": "Watereenheid",
+  "vegetableUnit": "Gewichtseenheid groenten",
+  "percent": "Zoutpercentage",
+  "note": "Gebruik het percentage en de gewichtsbasis van je geteste recept. Het voorbeeld dient alleen voor de berekening.",
+  "result": "Toe te voegen zout",
+  "base": "Gewicht vóór zout",
+  "positive": "Vul een getal groter dan nul in.",
+  "range": "Vul een percentage groter dan 0 en maximaal 100 in.",
+  "empty": "Vul het recept in om te zien hoeveel zout je moet afwegen.",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "copy": "Resultaat kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

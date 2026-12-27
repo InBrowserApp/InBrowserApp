@@ -878,6 +878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bridge-hand-editor",
   },
   {
+    category: "math",
+    name: "Pekelcalculator",
+    slug: "brine-calculator",
+  },
+  {
     category: "video",
     name: "Browsertest voor mediacodecs",
     slug: "browser-media-codec-test",

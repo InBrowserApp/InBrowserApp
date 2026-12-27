@@ -1,0 +1,23 @@
+{
+  "recipe": "食譜",
+  "basis": "百分比基準",
+  "waterOnly": "僅水",
+  "combined": "水和蔬菜",
+  "dry": "僅蔬菜（乾醃）",
+  "water": "水",
+  "vegetables": "蔬菜重量",
+  "waterUnit": "水的單位",
+  "vegetableUnit": "蔬菜重量單位",
+  "percent": "鹽的百分比",
+  "note": "請使用經測試食譜指定的比例及重量基準；範例僅供計算說明。",
+  "result": "需加入的鹽",
+  "base": "加鹽前重量",
+  "positive": "請輸入大於 0 的數字。",
+  "range": "請輸入大於 0 且不超過 100 的百分比。",
+  "empty": "請填入食譜以查看需秤取的鹽量。",
+  "clear": "清除",
+  "example": "載入範例",
+  "copy": "複製結果",
+  "copied": "已複製",
+  "failed": "複製失敗"
+}

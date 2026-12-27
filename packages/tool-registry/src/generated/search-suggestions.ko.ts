@@ -878,6 +878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bridge-hand-editor",
   },
   {
+    category: "math",
+    name: "소금물 계산기",
+    slug: "brine-calculator",
+  },
+  {
     category: "video",
     name: "브라우저 미디어 코덱 지원 확인",
     slug: "browser-media-codec-test",

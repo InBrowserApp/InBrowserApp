@@ -1,0 +1,23 @@
+{
+  "recipe": "Rezept",
+  "basis": "Worauf bezieht sich der Salzanteil?",
+  "waterOnly": "Nur Wasser",
+  "combined": "Wasser und Gemüse",
+  "dry": "Nur Gemüse (Trockensalzen)",
+  "water": "Wassermenge",
+  "vegetables": "Gemüsegewicht",
+  "waterUnit": "Einheit der Wassermenge",
+  "vegetableUnit": "Einheit des Gemüsegewichts",
+  "percent": "Salzanteil",
+  "note": "Übernimm Prozentsatz und Bezugsgewicht aus einem erprobten Rezept. Das Beispiel dient nur zur Veranschaulichung.",
+  "result": "Benötigtes Salz",
+  "base": "Gewicht vor der Salzzugabe",
+  "positive": "Gib eine Zahl größer als null ein.",
+  "range": "Gib einen Prozentsatz über 0 und höchstens 100 ein.",
+  "empty": "Trage die Rezeptmengen ein, um die Salzmenge zu sehen.",
+  "clear": "Leeren",
+  "example": "Beispiel laden",
+  "copy": "Ergebnis kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

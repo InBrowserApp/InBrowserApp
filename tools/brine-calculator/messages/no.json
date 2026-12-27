@@ -1,0 +1,23 @@
+{
+  "recipe": "Oppskrift",
+  "basis": "Beregn prosent av",
+  "waterOnly": "Bare vann",
+  "combined": "Vann og grønnsaker",
+  "dry": "Bare grønnsaker (tørrsalting)",
+  "water": "Vann",
+  "vegetables": "Grønnsakenes vekt",
+  "waterUnit": "Vannenhet",
+  "vegetableUnit": "Vektenhet for grønnsaker",
+  "percent": "Saltprosent",
+  "note": "Bruk prosent og vektgrunnlag fra en utprøvd oppskrift. Eksempelet viser bare beregningen.",
+  "result": "Salt som tilsettes",
+  "base": "Vekt før salt",
+  "positive": "Skriv inn et tall større enn null.",
+  "range": "Skriv inn en prosent over 0 og høyst 100.",
+  "empty": "Fyll inn oppskriften for å se hvor mye salt som skal veies.",
+  "clear": "Tøm",
+  "example": "Last eksempel",
+  "copy": "Kopier resultat",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

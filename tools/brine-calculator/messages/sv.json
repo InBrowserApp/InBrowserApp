@@ -1,0 +1,23 @@
+{
+  "recipe": "Recept",
+  "basis": "Beräkna procent på",
+  "waterOnly": "Endast vatten",
+  "combined": "Vatten och grönsaker",
+  "dry": "Endast grönsaker (torrsaltning)",
+  "water": "Vatten",
+  "vegetables": "Grönsakernas vikt",
+  "waterUnit": "Vattenenhet",
+  "vegetableUnit": "Viktenhet för grönsaker",
+  "percent": "Saltprocent",
+  "note": "Använd procent och viktunderlag från ditt testade recept. Exemplet visar bara beräkningen.",
+  "result": "Salt att tillsätta",
+  "base": "Vikt före salt",
+  "positive": "Ange ett tal större än noll.",
+  "range": "Ange en procentsats över 0 och högst 100.",
+  "empty": "Fyll i receptet för att se hur mycket salt som ska vägas.",
+  "clear": "Rensa",
+  "example": "Ladda exempel",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

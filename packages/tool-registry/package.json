@@ -182,6 +182,7 @@
     "@tool/break-even-calculator": "workspace:*",
     "@tool/brick-calculator": "workspace:*",
     "@tool/bridge-hand-editor": "workspace:*",
+    "@tool/brine-calculator": "workspace:*",
     "@tool/browser-media-codec-test": "workspace:*",
     "@tool/bubble-chart-maker": "workspace:*",
     "@tool/bulk-barcode-label-generator": "workspace:*",

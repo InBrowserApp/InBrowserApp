@@ -16102,6 +16102,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "brine-calculator",
+    language: "ar",
+  },
+  {
+    slug: "brine-calculator",
+    language: "de",
+  },
+  {
+    slug: "brine-calculator",
+    language: "en",
+  },
+  {
+    slug: "brine-calculator",
+    language: "es",
+  },
+  {
+    slug: "brine-calculator",
+    language: "fr",
+  },
+  {
+    slug: "brine-calculator",
+    language: "he",
+  },
+  {
+    slug: "brine-calculator",
+    language: "hi",
+  },
+  {
+    slug: "brine-calculator",
+    language: "id",
+  },
+  {
+    slug: "brine-calculator",
+    language: "it",
+  },
+  {
+    slug: "brine-calculator",
+    language: "ja",
+  },
+  {
+    slug: "brine-calculator",
+    language: "ko",
+  },
+  {
+    slug: "brine-calculator",
+    language: "ms",
+  },
+  {
+    slug: "brine-calculator",
+    language: "nl",
+  },
+  {
+    slug: "brine-calculator",
+    language: "no",
+  },
+  {
+    slug: "brine-calculator",
+    language: "pl",
+  },
+  {
+    slug: "brine-calculator",
+    language: "pt",
+  },
+  {
+    slug: "brine-calculator",
+    language: "ru",
+  },
+  {
+    slug: "brine-calculator",
+    language: "sv",
+  },
+  {
+    slug: "brine-calculator",
+    language: "th",
+  },
+  {
+    slug: "brine-calculator",
+    language: "tr",
+  },
+  {
+    slug: "brine-calculator",
+    language: "vi",
+  },
+  {
+    slug: "brine-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "brine-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "browser-media-codec-test",
     language: "ar",
   },

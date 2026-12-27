@@ -1,0 +1,23 @@
+{
+  "recipe": "Resipi",
+  "basis": "Gunakan peratus pada",
+  "waterOnly": "Air sahaja",
+  "combined": "Air dan sayur",
+  "dry": "Sayur sahaja (penggaraman kering)",
+  "water": "Air",
+  "vegetables": "Berat sayur",
+  "waterUnit": "Unit air",
+  "vegetableUnit": "Unit berat sayur",
+  "percent": "Peratus garam",
+  "note": "Gunakan peratus dan asas berat dalam resipi yang telah diuji. Contoh hanya untuk pengiraan.",
+  "result": "Garam untuk ditambah",
+  "base": "Berat sebelum garam",
+  "positive": "Masukkan nombor lebih besar daripada sifar.",
+  "range": "Masukkan peratus melebihi 0 hingga 100.",
+  "empty": "Isi resipi untuk melihat berat garam.",
+  "clear": "Kosongkan",
+  "example": "Muat contoh",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

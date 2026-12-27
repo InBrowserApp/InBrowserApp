@@ -878,6 +878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bridge-hand-editor",
   },
   {
+    category: "math",
+    name: "鹽水與乾醃鹽量計算機",
+    slug: "brine-calculator",
+  },
+  {
     category: "video",
     name: "瀏覽器媒體編解碼器支援檢測",
     slug: "browser-media-codec-test",
