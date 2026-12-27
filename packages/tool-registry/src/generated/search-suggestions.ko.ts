@@ -4073,6 +4073,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "monitor-gradient-test",
   },
   {
+    category: "document",
+    name: "월간 출석부",
+    slug: "monthly-attendance-sheet",
+  },
+  {
     category: "finance",
     name: "월 예산 계산기",
     slug: "monthly-budget-calculator",

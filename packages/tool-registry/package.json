@@ -821,6 +821,7 @@
     "@tool/molar-mass-calculator": "workspace:*",
     "@tool/molecular-structure-viewer": "workspace:*",
     "@tool/monitor-gradient-test": "workspace:*",
+    "@tool/monthly-attendance-sheet": "workspace:*",
     "@tool/monthly-budget-calculator": "workspace:*",
     "@tool/moon-phase-calculator": "workspace:*",
     "@tool/morse-code-converter": "workspace:*",

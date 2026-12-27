@@ -1,0 +1,117 @@
+.attendance-paper {
+  container-type: inline-size;
+  background: white;
+  color: black;
+  font-family: Arial, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+.attendance-page {
+  height: 70.7cqw;
+  padding: 4cqw;
+  overflow-wrap: anywhere;
+}
+.attendance-paper[data-paper="letter"] .attendance-page {
+  height: 77.27cqw;
+}
+.attendance-title {
+  font-size: 1.8cqw;
+  line-height: 1.3;
+  font-weight: bold;
+  text-align: center;
+}
+.attendance-month {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin: 0.9cqw 0;
+  font-size: 1.3cqw;
+  line-height: 1.3;
+}
+.attendance-page table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  text-align: center;
+  font-size: 1.18cqw;
+  line-height: 1.2;
+}
+.attendance-page :is(th, td) {
+  border: 0.1cqw solid #555;
+}
+.attendance-page thead th {
+  height: 4.1cqw;
+  font-size: 1.1cqw;
+}
+.attendance-page thead span {
+  display: block;
+  font-weight: normal;
+  white-space: nowrap;
+  font-size: 0.87cqw;
+}
+.attendance-page table[data-dense="true"] thead span {
+  font-size: 0.71cqw;
+}
+.attendance-page table[data-dense="true"] thead span[data-long="true"] {
+  font-size: 0.59cqw;
+}
+.attendance-page thead th:first-child {
+  width: 3.8cqw;
+}
+.attendance-page thead th:nth-child(2) {
+  width: 25cqw;
+}
+.attendance-page thead th:last-child {
+  width: 6.3cqw;
+  font-size: 1cqw;
+}
+.attendance-page tbody th {
+  text-align: start;
+  font-weight: normal;
+  padding: 0 0.55cqw;
+  height: 3.33cqw;
+  word-break: break-all;
+}
+.attendance-page tbody th[data-long="true"] {
+  font-size: 1.07cqw;
+}
+.attendance-paper[data-paper="letter"] tbody th {
+  height: 3.75cqw;
+}
+.attendance-print {
+  display: none;
+}
+@media print {
+  @page attendance-a4 {
+    size: A4 landscape;
+    margin: 0;
+  }
+  @page attendance-letter {
+    size: letter landscape;
+    margin: 0;
+  }
+  body:has(> .attendance-print) {
+    display: block !important;
+    margin: 0 !important;
+    background: white !important;
+  }
+  body:has(> .attendance-print) > :not(.attendance-print) {
+    display: none !important;
+  }
+  .attendance-print {
+    display: block;
+    page: attendance-a4;
+  }
+  .attendance-print[data-paper="letter"] {
+    page: attendance-letter;
+  }
+  .attendance-print .attendance-page {
+    height: 209mm;
+    break-inside: avoid;
+  }
+  .attendance-print .attendance-page + .attendance-page {
+    break-before: page;
+  }
+  .attendance-print[data-paper="letter"] .attendance-page {
+    height: 215mm;
+  }
+}

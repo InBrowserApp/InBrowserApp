@@ -74890,6 +74890,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "monthly-attendance-sheet",
+    language: "ar",
+  },
+  {
+    slug: "monthly-attendance-sheet",
+    language: "de",
+  },
+  {
+    slug: "monthly-attendance-sheet",
+    language: "en",
+  },
+  {
+    slug: "monthly-attendance-sheet",
+    language: "es",
+  },
+  {
+    slug: "monthly-attendance-sheet",
+    language: "fr",
+  },
+  {
+    slug: "monthly-attendance-sheet",
+    language: "he",
+  },
+  {
+    slug: "monthly-attendance-sheet",
+    language: "hi",
+  },
+  {
+    slug: "monthly-attendance-sheet",
+    language: "id",
+  },
+  {
+    slug: "monthly-attendance-sheet",
+    language: "it",
+  },
+  {
+    slug: "monthly-attendance-sheet",
+    language: "ja",
+  },
+  {
+    slug: "monthly-attendance-sheet",
+    language: "ko",
+  },
+  {
+    slug: "monthly-attendance-sheet",
+    language: "ms",
+  },
+  {
+    slug: "monthly-attendance-sheet",
+    language: "nl",
+  },
+  {
+    slug: "monthly-attendance-sheet",
+    language: "no",
+  },
+  {
+    slug: "monthly-attendance-sheet",
+    language: "pl",
+  },
+  {
+    slug: "monthly-attendance-sheet",
+    language: "pt",
+  },
+  {
+    slug: "monthly-attendance-sheet",
+    language: "ru",
+  },
+  {
+    slug: "monthly-attendance-sheet",
+    language: "sv",
+  },
+  {
+    slug: "monthly-attendance-sheet",
+    language: "th",
+  },
+  {
+    slug: "monthly-attendance-sheet",
+    language: "tr",
+  },
+  {
+    slug: "monthly-attendance-sheet",
+    language: "vi",
+  },
+  {
+    slug: "monthly-attendance-sheet",
+    language: "zh-CN",
+  },
+  {
+    slug: "monthly-attendance-sheet",
+    language: "zh-TW",
+  },
+  {
     slug: "monthly-budget-calculator",
     language: "ar",
   },

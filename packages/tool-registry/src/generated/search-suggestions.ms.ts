@@ -4073,6 +4073,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "monitor-gradient-test",
   },
   {
+    category: "document",
+    name: "Rekod Kehadiran Bulanan",
+    slug: "monthly-attendance-sheet",
+  },
+  {
     category: "finance",
     name: "Kalkulator Bajet Bulanan",
     slug: "monthly-budget-calculator",

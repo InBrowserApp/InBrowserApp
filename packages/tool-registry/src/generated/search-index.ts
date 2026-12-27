@@ -105882,6 +105882,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "monthly-attendance-sheet",
+    category: "document",
+    secondaryCategories: ["pdf"],
+    icon: "calendar-days",
+    tags: [
+      "attendance sheet generator",
+      "monthly attendance sheet",
+      "class attendance register",
+      "student attendance",
+      "roll call",
+      "attendance tracker",
+      "printable roster",
+      "attendance template",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "كشف الحضور الشهري",
+        description:
+          "أنشئ كشف حضور شهريًا قابلًا للطباعة لصف أو نادٍ أو فريق. الصق الأسماء واختر أيام اللقاء واطبع كشفًا فارغًا أو معبأً على ورق A4 أو US Letter.",
+      },
+      de: {
+        name: "Monatliche Anwesenheitsliste",
+        description:
+          "Erstelle eine druckbare monatliche Anwesenheitsliste für eine Klasse, einen Verein oder ein Team. Füge Namen ein, wähle die Wochentage und drucke eine leere oder ausgefüllte Liste auf A4 oder US Letter.",
+      },
+      en: {
+        name: "Monthly Attendance Sheet",
+        description:
+          "Make a printable monthly attendance sheet for a class, club or team. Paste names, choose meeting days and print a blank or prefilled register on A4 or US Letter.",
+      },
+      es: {
+        name: "Hoja de asistencia mensual",
+        description:
+          "Crea una hoja de asistencia mensual imprimible para una clase, club o equipo. Pega los nombres, elige los días de reunión e imprime una hoja en blanco o con nombres en A4 o US Letter.",
+      },
+      fr: {
+        name: "Feuille de présence mensuelle",
+        description:
+          "Créez une feuille de présence mensuelle à imprimer pour une classe, un club ou une équipe. Collez les noms, choisissez les jours de réunion et imprimez une feuille vierge ou remplie au format A4 ou US Letter.",
+      },
+      he: {
+        name: "טופס נוכחות חודשי",
+        description:
+          "יצירת טופס נוכחות חודשי להדפסה לכיתה, לחוג או לצוות. מדביקים שמות, בוחרים ימי מפגש ומדפיסים טופס ריק או מלא על A4 או US Letter.",
+      },
+      hi: {
+        name: "मासिक उपस्थिति पत्रक",
+        description:
+          "कक्षा, क्लब या टीम के लिए प्रिंट करने योग्य मासिक उपस्थिति पत्रक बनाएं। नाम पेस्ट करें, मिलने के दिन चुनें और A4 या US Letter पर खाली या नामों से भरा पत्रक प्रिंट करें।",
+      },
+      id: {
+        name: "Daftar Hadir Bulanan",
+        description:
+          "Buat daftar hadir bulanan yang dapat dicetak untuk kelas, klub, atau tim. Tempel nama, pilih hari pertemuan, lalu cetak daftar kosong atau berisi nama pada kertas A4 atau US Letter.",
+      },
+      it: {
+        name: "Foglio presenze mensile",
+        description:
+          "Crea un foglio presenze mensile da stampare per una classe, un club o una squadra. Incolla i nomi, scegli i giorni di incontro e stampa un registro vuoto o compilato su A4 o US Letter.",
+      },
+      ja: {
+        name: "月間出席表",
+        description:
+          "クラスやクラブ、チームの印刷用月間出席表を作成します。名前を貼り付け、活動する曜日を選び、空欄または名前入りの表を A4 や US Letter で印刷できます。",
+      },
+      ko: {
+        name: "월간 출석부",
+        description:
+          "학급, 동아리 또는 팀을 위한 인쇄용 월간 출석부를 만드세요. 이름을 붙여 넣고 모임 요일을 선택한 뒤 빈 출석부나 이름이 적힌 출석부를 A4 또는 US Letter로 인쇄할 수 있습니다.",
+      },
+      ms: {
+        name: "Rekod Kehadiran Bulanan",
+        description:
+          "Buat rekod kehadiran bulanan yang boleh dicetak untuk kelas, kelab atau pasukan. Tampal nama, pilih hari perjumpaan dan cetak rekod kosong atau berisi nama pada kertas A4 atau US Letter.",
+      },
+      nl: {
+        name: "Maandelijkse presentielijst",
+        description:
+          "Maak een afdrukbare maandelijkse presentielijst voor een klas, vereniging of team. Plak namen, kies de dagen waarop je bijeenkomt en druk een lege of ingevulde lijst af op A4 of US Letter.",
+      },
+      no: {
+        name: "Månedlig frammøteliste",
+        description:
+          "Lag en utskrivbar månedlig frammøteliste for en klasse, klubb eller et lag. Lim inn navn, velg møtedager og skriv ut en tom eller utfylt liste på A4 eller US Letter.",
+      },
+      pl: {
+        name: "Miesięczna lista obecności",
+        description:
+          "Utwórz miesięczną listę obecności do wydrukowania dla klasy, klubu lub zespołu. Wklej nazwiska, wybierz dni spotkań i wydrukuj pustą lub wypełnioną listę na papierze A4 albo US Letter.",
+      },
+      pt: {
+        name: "Folha de presença mensal",
+        description:
+          "Crie uma folha de presença mensal para imprimir para uma turma, um clube ou uma equipe. Cole os nomes, escolha os dias de encontro e imprima uma folha em branco ou preenchida em A4 ou US Letter.",
+      },
+      ru: {
+        name: "Ежемесячный журнал посещаемости",
+        description:
+          "Создайте журнал посещаемости на месяц для класса, клуба или команды. Вставьте имена, выберите дни встреч и распечатайте пустой или заполненный журнал на бумаге A4 или US Letter.",
+      },
+      sv: {
+        name: "Närvarolista per månad",
+        description:
+          "Skapa en utskrivbar närvarolista per månad för en klass, förening eller ett lag. Klistra in namn, välj mötesdagar och skriv ut en tom eller ifylld lista på A4 eller US Letter.",
+      },
+      th: {
+        name: "ตารางเช็กชื่อรายเดือน",
+        description:
+          "สร้างตารางเช็กชื่อรายเดือนสำหรับชั้นเรียน ชมรม หรือทีม วางรายชื่อ เลือกวันนัดพบ แล้วพิมพ์ตารางเปล่าหรือตารางที่มีรายชื่อบนกระดาษ A4 หรือ US Letter",
+      },
+      tr: {
+        name: "Aylık Yoklama Çizelgesi",
+        description:
+          "Sınıf, kulüp veya takım için yazdırılabilir aylık yoklama çizelgesi oluşturun. İsimleri yapıştırın, buluşma günlerini seçin ve boş veya doldurulmuş çizelgeyi A4 ya da US Letter kâğıda yazdırın.",
+      },
+      vi: {
+        name: "Bảng điểm danh hàng tháng",
+        description:
+          "Tạo bảng điểm danh hàng tháng để in cho lớp học, câu lạc bộ hoặc đội nhóm. Dán danh sách, chọn ngày sinh hoạt và in bảng trống hoặc có sẵn tên trên giấy A4 hay US Letter.",
+      },
+      "zh-CN": {
+        name: "月度考勤表",
+        description:
+          "为班级、社团或团队制作可打印的月度考勤表。粘贴名单、选择活动日，然后用 A4 或 US Letter 纸张打印空白表或含名单的表格。",
+      },
+      "zh-TW": {
+        name: "每月出席表",
+        description:
+          "為班級、社團或團隊製作可列印的每月出席表。貼上名單、選擇活動日，再以 A4 或 US Letter 紙張列印空白表或含名單的表格。",
+      },
+    },
+  },
+  {
     slug: "monthly-budget-calculator",
     category: "finance",
     icon: "receipt-text",

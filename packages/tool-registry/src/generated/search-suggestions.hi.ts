@@ -4073,6 +4073,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "monitor-gradient-test",
   },
   {
+    category: "document",
+    name: "मासिक उपस्थिति पत्रक",
+    slug: "monthly-attendance-sheet",
+  },
+  {
     category: "finance",
     name: "मासिक बजट कैलकुलेटर",
     slug: "monthly-budget-calculator",

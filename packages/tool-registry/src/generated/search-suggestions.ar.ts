@@ -4073,6 +4073,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "monitor-gradient-test",
   },
   {
+    category: "document",
+    name: "كشف الحضور الشهري",
+    slug: "monthly-attendance-sheet",
+  },
+  {
     category: "finance",
     name: "حاسبة الميزانية الشهرية",
     slug: "monthly-budget-calculator",
