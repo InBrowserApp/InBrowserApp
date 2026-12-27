@@ -28,7 +28,11 @@ function temperature({ text, unit }: Temperature, display: Unit, lang: string) {
   const options = {
     maximumFractionDigits: 4,
     useGrouping: false,
-    roundingMode: valid ? ("halfExpand" as const) : ("expand" as const),
+    roundingMode: valid
+      ? ("halfExpand" as const)
+      : f < 32
+        ? ("floor" as const)
+        : ("ceil" as const),
   }
   // Keep the original entry for calculation, even when the other unit is shown.
   return {
