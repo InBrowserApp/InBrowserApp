@@ -5623,6 +5623,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "retirement-calculator",
   },
   {
+    category: "finance",
+    name: "Calcul de la rétention des revenus (NRR et GRR)",
+    slug: "revenue-retention-calculator",
+  },
+  {
     category: "audio",
     name: "Calculateur du temps de réverbération",
     slug: "reverberation-time-calculator",

@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de retención de ingresos (NRR y GRR)",
+  "description": "Calcula la retención neta y bruta de ingresos con los totales de MRR o ARR o dos columnas por cuenta. Comprueba si las ampliaciones compensan las bajas."
+}

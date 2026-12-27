@@ -151085,6 +151085,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "revenue-retention-calculator",
+    category: "finance",
+    icon: "chart-line",
+    tags: [
+      "net revenue retention",
+      "gross revenue retention",
+      "NRR calculator",
+      "GRR calculator",
+      "net dollar retention",
+      "SaaS",
+      "MRR",
+      "ARR",
+      "revenue churn",
+      "subscription revenue",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الاحتفاظ بالإيرادات (NRR وGRR)",
+        description:
+          "احسب معدّلَي الاحتفاظ بالإيرادات الصافي والإجمالي من إجمالي MRR أو ARR أو من عمودين لإيرادات الحسابات. اعرف إلى أي مدى تعوّض الترقيات خسائر خفض الباقات وإلغاء الاشتراكات.",
+      },
+      de: {
+        name: "NRR und GRR berechnen",
+        description:
+          "Berechne die Net und Gross Revenue Retention aus MRR, ARR oder zwei Umsatzspalten pro Kunde. Sieh, wie Upgrades Downgrades und Kündigungen ausgleichen.",
+      },
+      en: {
+        name: "Revenue Retention Calculator (NRR and GRR)",
+        description:
+          "Calculate net and gross revenue retention from MRR or ARR totals or two columns of account revenue. See how upgrades offset downgrades and cancellations.",
+      },
+      es: {
+        name: "Calculadora de retención de ingresos (NRR y GRR)",
+        description:
+          "Calcula la retención neta y bruta de ingresos con los totales de MRR o ARR o dos columnas por cuenta. Comprueba si las ampliaciones compensan las bajas.",
+      },
+      fr: {
+        name: "Calcul de la rétention des revenus (NRR et GRR)",
+        description:
+          "Calculez la rétention nette et brute des revenus à partir du MRR, de l’ARR ou de deux colonnes par client. Mesurez l’effet des changements d’offre et résiliations.",
+      },
+      he: {
+        name: "מחשבון שימור הכנסות (NRR ו־GRR)",
+        description:
+          "חשבו את שיעורי שימור ההכנסות נטו וברוטו לפי סכומי MRR או ARR או לפי שתי עמודות של הכנסות מלקוחות. בדקו כמה מההפסד מביטולים ומעבר למסלולים זולים יותר מכסים השדרוגים.",
+      },
+      hi: {
+        name: "रेवेन्यू रिटेंशन कैलकुलेटर (NRR और GRR)",
+        description:
+          "कुल MRR या ARR या फिर हर खाते के राजस्व के दो कॉलम से नेट और ग्रॉस रेवेन्यू रिटेंशन निकालें। जानें कि अपग्रेड से डाउनग्रेड और रद्द हुए सब्सक्रिप्शन की कितनी भरपाई हुई।",
+      },
+      id: {
+        name: "Kalkulator Retensi Pendapatan (NRR dan GRR)",
+        description:
+          "Hitung retensi pendapatan bersih dan kotor dari total MRR/ARR atau dua kolom pendapatan per akun. Lihat seberapa jauh kenaikan paket menutup kerugian akibat penurunan paket dan pembatalan.",
+      },
+      it: {
+        name: "Calcolo della retention dei ricavi (NRR e GRR)",
+        description:
+          "Calcola la retention netta e lorda dei ricavi dai totali MRR o ARR o da due colonne per cliente. Verifica se gli upgrade compensano downgrade e disdette.",
+      },
+      ja: {
+        name: "売上維持率計算ツール（NRR・GRR）",
+        description:
+          "MRR・ARRの集計値や顧客別の売上2列から、純売上維持率と総売上維持率を計算。アップグレードによる増収が解約やダウングレードによる減収をどれだけ補えたかを確認できます。",
+      },
+      ko: {
+        name: "매출 유지율 계산기(NRR·GRR)",
+        description:
+          "MRR 또는 ARR 합계나 고객별 매출 두 열로 순매출 유지율과 총매출 유지율을 계산하세요. 요금제 업그레이드가 다운그레이드와 해지로 인한 매출 감소를 얼마나 만회했는지 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Pengekalan Hasil (NRR dan GRR)",
+        description:
+          "Kira kadar pengekalan hasil bersih dan kasar daripada jumlah MRR atau ARR, atau dua lajur hasil setiap akaun. Lihat sejauh mana naik taraf mengimbangi kehilangan hasil akibat turun taraf dan pembatalan.",
+      },
+      nl: {
+        name: "Omzetretentie berekenen (NRR en GRR)",
+        description:
+          "Bereken netto- en bruto-omzetretentie met MRR- of ARR-totalen of twee kolommen per klant. Zie hoe upgrades de verliezen door downgrades en opzeggingen opvangen.",
+      },
+      no: {
+        name: "Beregn inntektsbevaring (NRR og GRR)",
+        description:
+          "Beregn NRR og GRR med samlet MRR eller ARR eller to kolonner med inntekter per kunde. Se hvordan oppgraderinger veier opp for nedgraderinger og oppsigelser.",
+      },
+      pl: {
+        name: "Kalkulator retencji przychodów (NRR i GRR)",
+        description:
+          "Oblicz retencję przychodów netto i brutto na podstawie sum MRR lub ARR albo dwóch kolumn z przychodami od klientów. Sprawdź, czy droższe plany równoważą straty.",
+      },
+      pt: {
+        name: "Calculadora de retenção de receita (NRR e GRR)",
+        description:
+          "Calcule a retenção líquida e bruta de receita com totais de MRR ou ARR ou duas colunas por conta. Confira se os upgrades compensam downgrades e cancelamentos.",
+      },
+      ru: {
+        name: "Калькулятор удержания выручки (NRR и GRR)",
+        description:
+          "Рассчитайте чистое и валовое удержание выручки по суммам MRR или ARR либо по двум столбцам данных о клиентах. Узнайте, покрывает ли рост платежей потери от снижения тарифов и отмен.",
+      },
+      sv: {
+        name: "Beräkna intäktsretention (NRR och GRR)",
+        description:
+          "Beräkna NRR och GRR från total MRR eller ARR eller två kolumner med intäkter per kund. Se hur uppgraderingar väger upp nedgraderingar och uppsägningar.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราการรักษารายได้ (NRR และ GRR)",
+        description:
+          "คำนวณอัตราการรักษารายได้สุทธิและขั้นต้นจากยอดรวม MRR หรือ ARR หรือข้อมูลรายได้รายบัญชีสองคอลัมน์ ดูว่าการอัปเกรดชดเชยรายได้ที่หายไปจากการลดแพ็กเกจและการยกเลิกได้เท่าไร",
+      },
+      tr: {
+        name: "Gelir elde tutma oranı hesaplama (NRR ve GRR)",
+        description:
+          "MRR veya ARR toplamlarından ya da iki sütunlu müşteri verilerinden net ve brüt gelir elde tutma oranlarını hesaplayın. Paket yükseltmelerinin kayıpları ne kadar karşıladığını görün.",
+      },
+      vi: {
+        name: "Tính tỷ lệ giữ chân doanh thu (NRR và GRR)",
+        description:
+          "Tính tỷ lệ giữ chân doanh thu thuần và gộp từ tổng MRR, ARR hoặc hai cột doanh thu theo tài khoản. Xem doanh thu từ nâng gói bù được bao nhiêu phần sụt giảm do hạ gói và hủy đăng ký.",
+      },
+      "zh-CN": {
+        name: "收入留存率计算器（NRR 和 GRR）",
+        description:
+          "输入 MRR 或 ARR 汇总数据，或粘贴两列客户收入，计算净收入留存率和总收入留存率，看看升级带来的增收能否抵消降级和退订损失。",
+      },
+      "zh-TW": {
+        name: "營收留存率計算機（NRR 和 GRR）",
+        description:
+          "輸入 MRR 或 ARR 彙總資料，或貼上兩欄客戶營收，計算淨營收留存率和總營收留存率，了解升級增加的營收能否抵銷降級與退訂的損失。",
+      },
+    },
+    relatedTools: [
+      "customer-churn-rate-calculator",
+      "customer-lifetime-value-calculator",
+      "percentage-change-calculator",
+      "cash-runway-calculator",
+    ],
+  },
+  {
     slug: "reverberation-time-calculator",
     category: "audio",
     secondaryCategories: ["science"],
@@ -349470,6 +349610,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "savings-goal-calculator",
       "compound-interest-calculator",
       "net-worth-calculator",
+    ],
+  },
+  "revenue-retention-calculator": {
+    slug: "revenue-retention-calculator",
+    category: "finance",
+    icon: "chart-line",
+    tags: [
+      "net revenue retention",
+      "gross revenue retention",
+      "NRR calculator",
+      "GRR calculator",
+      "net dollar retention",
+      "SaaS",
+      "MRR",
+      "ARR",
+      "revenue churn",
+      "subscription revenue",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الاحتفاظ بالإيرادات (NRR وGRR)",
+        description:
+          "احسب معدّلَي الاحتفاظ بالإيرادات الصافي والإجمالي من إجمالي MRR أو ARR أو من عمودين لإيرادات الحسابات. اعرف إلى أي مدى تعوّض الترقيات خسائر خفض الباقات وإلغاء الاشتراكات.",
+      },
+      de: {
+        name: "NRR und GRR berechnen",
+        description:
+          "Berechne die Net und Gross Revenue Retention aus MRR, ARR oder zwei Umsatzspalten pro Kunde. Sieh, wie Upgrades Downgrades und Kündigungen ausgleichen.",
+      },
+      en: {
+        name: "Revenue Retention Calculator (NRR and GRR)",
+        description:
+          "Calculate net and gross revenue retention from MRR or ARR totals or two columns of account revenue. See how upgrades offset downgrades and cancellations.",
+      },
+      es: {
+        name: "Calculadora de retención de ingresos (NRR y GRR)",
+        description:
+          "Calcula la retención neta y bruta de ingresos con los totales de MRR o ARR o dos columnas por cuenta. Comprueba si las ampliaciones compensan las bajas.",
+      },
+      fr: {
+        name: "Calcul de la rétention des revenus (NRR et GRR)",
+        description:
+          "Calculez la rétention nette et brute des revenus à partir du MRR, de l’ARR ou de deux colonnes par client. Mesurez l’effet des changements d’offre et résiliations.",
+      },
+      he: {
+        name: "מחשבון שימור הכנסות (NRR ו־GRR)",
+        description:
+          "חשבו את שיעורי שימור ההכנסות נטו וברוטו לפי סכומי MRR או ARR או לפי שתי עמודות של הכנסות מלקוחות. בדקו כמה מההפסד מביטולים ומעבר למסלולים זולים יותר מכסים השדרוגים.",
+      },
+      hi: {
+        name: "रेवेन्यू रिटेंशन कैलकुलेटर (NRR और GRR)",
+        description:
+          "कुल MRR या ARR या फिर हर खाते के राजस्व के दो कॉलम से नेट और ग्रॉस रेवेन्यू रिटेंशन निकालें। जानें कि अपग्रेड से डाउनग्रेड और रद्द हुए सब्सक्रिप्शन की कितनी भरपाई हुई।",
+      },
+      id: {
+        name: "Kalkulator Retensi Pendapatan (NRR dan GRR)",
+        description:
+          "Hitung retensi pendapatan bersih dan kotor dari total MRR/ARR atau dua kolom pendapatan per akun. Lihat seberapa jauh kenaikan paket menutup kerugian akibat penurunan paket dan pembatalan.",
+      },
+      it: {
+        name: "Calcolo della retention dei ricavi (NRR e GRR)",
+        description:
+          "Calcola la retention netta e lorda dei ricavi dai totali MRR o ARR o da due colonne per cliente. Verifica se gli upgrade compensano downgrade e disdette.",
+      },
+      ja: {
+        name: "売上維持率計算ツール（NRR・GRR）",
+        description:
+          "MRR・ARRの集計値や顧客別の売上2列から、純売上維持率と総売上維持率を計算。アップグレードによる増収が解約やダウングレードによる減収をどれだけ補えたかを確認できます。",
+      },
+      ko: {
+        name: "매출 유지율 계산기(NRR·GRR)",
+        description:
+          "MRR 또는 ARR 합계나 고객별 매출 두 열로 순매출 유지율과 총매출 유지율을 계산하세요. 요금제 업그레이드가 다운그레이드와 해지로 인한 매출 감소를 얼마나 만회했는지 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Pengekalan Hasil (NRR dan GRR)",
+        description:
+          "Kira kadar pengekalan hasil bersih dan kasar daripada jumlah MRR atau ARR, atau dua lajur hasil setiap akaun. Lihat sejauh mana naik taraf mengimbangi kehilangan hasil akibat turun taraf dan pembatalan.",
+      },
+      nl: {
+        name: "Omzetretentie berekenen (NRR en GRR)",
+        description:
+          "Bereken netto- en bruto-omzetretentie met MRR- of ARR-totalen of twee kolommen per klant. Zie hoe upgrades de verliezen door downgrades en opzeggingen opvangen.",
+      },
+      no: {
+        name: "Beregn inntektsbevaring (NRR og GRR)",
+        description:
+          "Beregn NRR og GRR med samlet MRR eller ARR eller to kolonner med inntekter per kunde. Se hvordan oppgraderinger veier opp for nedgraderinger og oppsigelser.",
+      },
+      pl: {
+        name: "Kalkulator retencji przychodów (NRR i GRR)",
+        description:
+          "Oblicz retencję przychodów netto i brutto na podstawie sum MRR lub ARR albo dwóch kolumn z przychodami od klientów. Sprawdź, czy droższe plany równoważą straty.",
+      },
+      pt: {
+        name: "Calculadora de retenção de receita (NRR e GRR)",
+        description:
+          "Calcule a retenção líquida e bruta de receita com totais de MRR ou ARR ou duas colunas por conta. Confira se os upgrades compensam downgrades e cancelamentos.",
+      },
+      ru: {
+        name: "Калькулятор удержания выручки (NRR и GRR)",
+        description:
+          "Рассчитайте чистое и валовое удержание выручки по суммам MRR или ARR либо по двум столбцам данных о клиентах. Узнайте, покрывает ли рост платежей потери от снижения тарифов и отмен.",
+      },
+      sv: {
+        name: "Beräkna intäktsretention (NRR och GRR)",
+        description:
+          "Beräkna NRR och GRR från total MRR eller ARR eller två kolumner med intäkter per kund. Se hur uppgraderingar väger upp nedgraderingar och uppsägningar.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราการรักษารายได้ (NRR และ GRR)",
+        description:
+          "คำนวณอัตราการรักษารายได้สุทธิและขั้นต้นจากยอดรวม MRR หรือ ARR หรือข้อมูลรายได้รายบัญชีสองคอลัมน์ ดูว่าการอัปเกรดชดเชยรายได้ที่หายไปจากการลดแพ็กเกจและการยกเลิกได้เท่าไร",
+      },
+      tr: {
+        name: "Gelir elde tutma oranı hesaplama (NRR ve GRR)",
+        description:
+          "MRR veya ARR toplamlarından ya da iki sütunlu müşteri verilerinden net ve brüt gelir elde tutma oranlarını hesaplayın. Paket yükseltmelerinin kayıpları ne kadar karşıladığını görün.",
+      },
+      vi: {
+        name: "Tính tỷ lệ giữ chân doanh thu (NRR và GRR)",
+        description:
+          "Tính tỷ lệ giữ chân doanh thu thuần và gộp từ tổng MRR, ARR hoặc hai cột doanh thu theo tài khoản. Xem doanh thu từ nâng gói bù được bao nhiêu phần sụt giảm do hạ gói và hủy đăng ký.",
+      },
+      "zh-CN": {
+        name: "收入留存率计算器（NRR 和 GRR）",
+        description:
+          "输入 MRR 或 ARR 汇总数据，或粘贴两列客户收入，计算净收入留存率和总收入留存率，看看升级带来的增收能否抵消降级和退订损失。",
+      },
+      "zh-TW": {
+        name: "營收留存率計算機（NRR 和 GRR）",
+        description:
+          "輸入 MRR 或 ARR 彙總資料，或貼上兩欄客戶營收，計算淨營收留存率和總營收留存率，了解升級增加的營收能否抵銷降級與退訂的損失。",
+      },
+    },
+    relatedTools: [
+      "customer-churn-rate-calculator",
+      "customer-lifetime-value-calculator",
+      "percentage-change-calculator",
+      "cash-runway-calculator",
     ],
   },
   "reverberation-time-calculator": {

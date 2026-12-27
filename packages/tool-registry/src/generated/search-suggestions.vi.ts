@@ -5623,6 +5623,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "retirement-calculator",
   },
   {
+    category: "finance",
+    name: "Tính tỷ lệ giữ chân doanh thu (NRR và GRR)",
+    slug: "revenue-retention-calculator",
+  },
+  {
     category: "audio",
     name: "Tính thời gian âm vang (RT60)",
     slug: "reverberation-time-calculator",

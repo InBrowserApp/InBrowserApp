@@ -5623,6 +5623,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "retirement-calculator",
   },
   {
+    category: "finance",
+    name: "売上維持率計算ツール（NRR・GRR）",
+    slug: "revenue-retention-calculator",
+  },
+  {
     category: "audio",
     name: "残響時間計算機",
     slug: "reverberation-time-calculator",

@@ -103410,6 +103410,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "revenue-retention-calculator",
+    language: "ar",
+  },
+  {
+    slug: "revenue-retention-calculator",
+    language: "de",
+  },
+  {
+    slug: "revenue-retention-calculator",
+    language: "en",
+  },
+  {
+    slug: "revenue-retention-calculator",
+    language: "es",
+  },
+  {
+    slug: "revenue-retention-calculator",
+    language: "fr",
+  },
+  {
+    slug: "revenue-retention-calculator",
+    language: "he",
+  },
+  {
+    slug: "revenue-retention-calculator",
+    language: "hi",
+  },
+  {
+    slug: "revenue-retention-calculator",
+    language: "id",
+  },
+  {
+    slug: "revenue-retention-calculator",
+    language: "it",
+  },
+  {
+    slug: "revenue-retention-calculator",
+    language: "ja",
+  },
+  {
+    slug: "revenue-retention-calculator",
+    language: "ko",
+  },
+  {
+    slug: "revenue-retention-calculator",
+    language: "ms",
+  },
+  {
+    slug: "revenue-retention-calculator",
+    language: "nl",
+  },
+  {
+    slug: "revenue-retention-calculator",
+    language: "no",
+  },
+  {
+    slug: "revenue-retention-calculator",
+    language: "pl",
+  },
+  {
+    slug: "revenue-retention-calculator",
+    language: "pt",
+  },
+  {
+    slug: "revenue-retention-calculator",
+    language: "ru",
+  },
+  {
+    slug: "revenue-retention-calculator",
+    language: "sv",
+  },
+  {
+    slug: "revenue-retention-calculator",
+    language: "th",
+  },
+  {
+    slug: "revenue-retention-calculator",
+    language: "tr",
+  },
+  {
+    slug: "revenue-retention-calculator",
+    language: "vi",
+  },
+  {
+    slug: "revenue-retention-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "revenue-retention-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "reverberation-time-calculator",
     language: "ar",
   },
