@@ -12,4 +12,4 @@ Per sommare, metti un mezzo e un terzo uno dopo l’altro. Confronta la loro lun
 
 ## Quanto sono grandi le strisce stampate?
 
-Il PDF di una pagina usa le stesse dimensioni su A4 e US Letter. Scegli la carta corrispondente e stampa al **100% o a dimensioni effettive**. Ogni striscia misura **18 cm per 2 cm**. Un quarto è largo 4,5 cm e un dodicesimo 1,5 cm. Se i pezzi di stampe diverse non coincidono, controlla la striscia intera con un righello e disattiva l’adattamento alla pagina.
+Le strisce hanno le stesse dimensioni sia su carta A4 sia su carta US Letter. Scegli la carta corrispondente e stampa al **100% o a dimensioni effettive**. Ogni striscia misura **18 cm per 2 cm**. Un quarto è largo 4,5 cm e un dodicesimo 1,5 cm. Se i pezzi di stampe diverse non coincidono, controlla la striscia intera con un righello e disattiva l’adattamento alla pagina.

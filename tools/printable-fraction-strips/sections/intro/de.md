@@ -12,4 +12,4 @@ Lege zum Addieren eine Hälfte und ein Drittel hintereinander. Vergleiche ihre G
 
 ## Wie groß sind die gedruckten Streifen?
 
-Das einseitige PDF verwendet auf A4 und US Letter dieselben Maße. Wähle das passende Papier und drucke mit **100 % oder in tatsächlicher Größe**. Jeder Streifen misst **18 cm mal 2 cm**. Ein Viertel ist 4,5 cm breit und ein Zwölftel 1,5 cm. Wenn Teile aus verschiedenen Ausdrucken nicht übereinstimmen, prüfe den ganzen Streifen mit einem Lineal und deaktiviere die Seitenanpassung.
+Die Bruchstreifen sind auf A4 und US Letter gleich groß. Wähle das passende Papier und drucke mit **100 % oder in tatsächlicher Größe**. Jeder Streifen misst **18 cm mal 2 cm**. Ein Viertel ist 4,5 cm breit und ein Zwölftel 1,5 cm. Wenn Teile aus verschiedenen Ausdrucken nicht übereinstimmen, prüfe den ganzen Streifen mit einem Lineal und deaktiviere die Seitenanpassung.

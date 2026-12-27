@@ -12,4 +12,4 @@ For addition, place one half and one third end to end. Compare their combined le
 
 ## How big are the printed strips?
 
-The one-page PDF uses the same dimensions on A4 and US Letter. Choose the matching paper and print at **100% or actual size**. Each strip measures **18 cm by 2 cm**. A quarter is 4.5 cm wide and a twelfth is 1.5 cm wide. If pieces from different printouts do not line up, check the whole strip with a ruler and turn off scaling to fit the page.
+The strips are the same size on A4 and US Letter paper. Choose the matching paper and print at **100% or actual size**. Each strip measures **18 cm by 2 cm**. A quarter is 4.5 cm wide and a twelfth is 1.5 cm wide. If pieces from different printouts do not line up, check the whole strip with a ruler and turn off scaling to fit the page.

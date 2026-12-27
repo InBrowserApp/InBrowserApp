@@ -12,4 +12,4 @@ Pour additionner, placez un demi et un tiers bout à bout. Comparez leur longueu
 
 ## Quelle est la taille des bandes imprimées ?
 
-Le PDF d’une page utilise les mêmes dimensions en A4 et US Letter. Choisissez le papier correspondant et imprimez à **100 % ou en taille réelle**. Chaque bande mesure **18 cm sur 2 cm**. Un quart mesure 4,5 cm de large et un douzième 1,5 cm. Si les morceaux de différentes impressions ne s’alignent pas, vérifiez la bande entière avec une règle et désactivez l’ajustement à la page.
+Les bandes ont les mêmes dimensions sur papier A4 et US Letter. Choisissez le papier correspondant et imprimez à **100 % ou en taille réelle**. Chaque bande mesure **18 cm sur 2 cm**. Un quart mesure 4,5 cm de large et un douzième 1,5 cm. Si les morceaux de différentes impressions ne s’alignent pas, vérifiez la bande entière avec une règle et désactivez l’ajustement à la page.

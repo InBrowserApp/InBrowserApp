@@ -43,9 +43,15 @@ export default function PrintableFractionStrips({
     try {
       const { createPdf } = await import("./core/pdf")
       const bytes = await createPdf(wall, paper, title)
+      const parts = wall.bands
+        .slice(1)
+        .map(({ n }) => n)
+        .join("-")
+      const labels = settings.labels ? "labeled" : "blank"
+      const color = settings.color ? "color" : "bw"
       downloadBlob(
         new Blob([bytes], { type: "application/pdf" }),
-        `fraction-strips-${paper}.pdf`
+        `fraction-strips-${parts}-${labels}-${color}-${paper}.pdf`
       )
       setStatus("ready")
     } catch {

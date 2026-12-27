@@ -12,4 +12,4 @@ Aby dodać ułamki, ułóż połowę i jedną trzecią jedna za drugą. Porówna
 
 ## Jak duże są wydrukowane paski?
 
-Jednostronicowy PDF ma takie same wymiary na papierze A4 i US Letter. Wybierz odpowiedni papier i drukuj w skali **100% lub w rzeczywistym rozmiarze**. Każdy pasek ma **18 × 2 cm**. Ćwiartka ma 4,5 cm szerokości, a jedna dwunasta 1,5 cm. Jeśli części z różnych wydruków nie pasują do siebie, zmierz pasek całości linijką i wyłącz dopasowanie do strony.
+Paski ułamkowe mają takie same wymiary na papierze A4 i US Letter. Wybierz odpowiedni papier i drukuj w skali **100% lub w rzeczywistym rozmiarze**. Każdy pasek ma **18 × 2 cm**. Ćwiartka ma 4,5 cm szerokości, a jedna dwunasta 1,5 cm. Jeśli części z różnych wydruków nie pasują do siebie, zmierz pasek całości linijką i wyłącz dopasowanie do strony.

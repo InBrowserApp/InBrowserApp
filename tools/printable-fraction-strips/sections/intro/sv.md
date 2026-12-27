@@ -12,4 +12,4 @@ För addition lägger du en halv och en tredjedel efter varandra. Jämför deras
 
 ## Hur stora är de utskrivna remsorna?
 
-PDF-filen på en sida har samma mått på A4 och US Letter. Välj rätt papper och skriv ut i **100 % eller faktisk storlek**. Varje remsa är **18 cm gånger 2 cm**. En fjärdedel är 4,5 cm bred och en tolftedel 1,5 cm. Om bitar från olika utskrifter inte passar ihop, kontrollera den hela remsan med en linjal och stäng av anpassning till sidan.
+Bråkremsorna är lika stora på A4 och US Letter. Välj rätt papper och skriv ut i **100 % eller faktisk storlek**. Varje remsa är **18 cm gånger 2 cm**. En fjärdedel är 4,5 cm bred och en tolftedel 1,5 cm. Om bitar från olika utskrifter inte passar ihop, kontrollera den hela remsan med en linjal och stäng av anpassning till sidan.

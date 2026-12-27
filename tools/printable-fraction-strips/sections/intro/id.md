@@ -12,4 +12,4 @@ Untuk penjumlahan, letakkan satu per dua dan satu per tiga berurutan dengan ujun
 
 ## Berapa ukuran batang setelah dicetak?
 
-PDF satu halaman menggunakan dimensi yang sama pada A4 dan US Letter. Pilih kertas yang sesuai dan cetak pada **100% atau ukuran sebenarnya**. Setiap batang berukuran **18 cm × 2 cm**. Seperempat lebarnya 4,5 cm dan seperdua belas lebarnya 1,5 cm. Jika potongan dari cetakan yang berbeda tidak sejajar, ukur batang satu utuh dengan penggaris dan matikan penskalaan agar sesuai halaman.
+Ukuran potongan pecahan tetap sama saat dicetak di kertas A4 atau US Letter. Pilih kertas yang sesuai dan cetak pada **100% atau ukuran sebenarnya**. Setiap batang berukuran **18 cm × 2 cm**. Seperempat lebarnya 4,5 cm dan seperdua belas lebarnya 1,5 cm. Jika potongan dari cetakan yang berbeda tidak sejajar, ukur batang satu utuh dengan penggaris dan matikan penskalaan agar sesuai halaman.

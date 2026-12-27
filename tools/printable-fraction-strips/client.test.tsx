@@ -81,7 +81,7 @@ it("switches presets, blocks an empty selection and recovers from a failed downl
   await waitFor(() => expect(downloadBlob).toHaveBeenCalledTimes(2))
   expect(downloadBlob).toHaveBeenCalledWith(
     expect.any(Blob),
-    "fraction-strips-Letter.pdf"
+    "fraction-strips-12-blank-bw-Letter.pdf"
   )
   expect(screen.queryByRole("alert")).toBeNull()
 })

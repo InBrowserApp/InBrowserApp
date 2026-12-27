@@ -12,4 +12,4 @@ Para sumar, coloca un medio y un tercio uno a continuación del otro. Compara su
 
 ## ¿Qué tamaño tienen las tiras impresas?
 
-El PDF de una página usa las mismas dimensiones en A4 y US Letter. Elige el papel correspondiente e imprime al **100 % o a tamaño real**. Cada tira mide **18 cm por 2 cm**. Un cuarto mide 4,5 cm de ancho y un doceavo, 1,5 cm. Si las piezas de distintas impresiones no coinciden, mide la tira entera con una regla y desactiva la opción de ajustar a la página.
+Las tiras tienen el mismo tamaño tanto en papel A4 como en US Letter. Elige el papel correspondiente e imprime al **100 % o a tamaño real**. Cada tira mide **18 cm por 2 cm**. Un cuarto mide 4,5 cm de ancho y un doceavo, 1,5 cm. Si las piezas de distintas impresiones no coinciden, mide la tira entera con una regla y desactiva la opción de ajustar a la página.

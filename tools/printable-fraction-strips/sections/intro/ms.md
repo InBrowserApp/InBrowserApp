@@ -12,4 +12,4 @@ Untuk penambahan, letakkan satu per dua dan satu per tiga secara bersambung huju
 
 ## Berapakah saiz jalur yang dicetak?
 
-PDF satu halaman menggunakan dimensi yang sama pada A4 dan US Letter. Pilih kertas yang sepadan dan cetak pada **100% atau saiz sebenar**. Setiap jalur berukuran **18 cm × 2 cm**. Satu per empat lebarnya 4.5 cm dan satu per dua belas lebarnya 1.5 cm. Jika kepingan daripada cetakan yang berbeza tidak sejajar, ukur jalur keseluruhan dengan pembaris dan matikan penskalaan agar muat pada halaman.
+Saiz jalur pecahan sama pada kertas A4 dan US Letter. Pilih kertas yang sepadan dan cetak pada **100% atau saiz sebenar**. Setiap jalur berukuran **18 cm × 2 cm**. Satu per empat lebarnya 4.5 cm dan satu per dua belas lebarnya 1.5 cm. Jika kepingan daripada cetakan yang berbeza tidak sejajar, ukur jalur keseluruhan dengan pembaris dan matikan penskalaan agar muat pada halaman.

@@ -12,4 +12,4 @@ For å legge sammen legger du en halv og en tredel etter hverandre. Sammenlign d
 
 ## Hvor store er de utskrevne strimlene?
 
-PDF-filen på én side bruker samme mål på A4 og US Letter. Velg riktig papir og skriv ut i **100 % eller faktisk størrelse**. Hver strimmel måler **18 cm ganger 2 cm**. En firedel er 4,5 cm bred og en tolvdedel 1,5 cm. Hvis biter fra ulike utskrifter ikke passer sammen, kontroller den hele strimmelen med en linjal og slå av tilpasning til siden.
+Brøkstrimlene er like store på A4 og US Letter. Velg riktig papir og skriv ut i **100 % eller faktisk størrelse**. Hver strimmel måler **18 cm ganger 2 cm**. En firedel er 4,5 cm bred og en tolvdedel 1,5 cm. Hvis biter fra ulike utskrifter ikke passer sammen, kontroller den hele strimmelen med en linjal og slå av tilpasning til siden.

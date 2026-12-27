@@ -12,4 +12,4 @@ Căn các đầu bên trái của những thanh. Một phần hai dài đúng b�
 
 ## Các thanh sau khi in có kích thước bao nhiêu?
 
-PDF một trang dùng cùng kích thước trên giấy A4 và US Letter. Chọn đúng khổ giấy và in ở **100% hoặc kích thước thực**. Mỗi thanh có kích thước **18 cm × 2 cm**. Một phần tư rộng 4,5 cm và một phần mười hai rộng 1,5 cm. Nếu các mảnh từ những bản in khác nhau không khớp, hãy dùng thước kiểm tra thanh đơn vị và tắt chế độ co giãn cho vừa trang.
+Các thanh phân số có cùng kích thước khi in trên giấy A4 hoặc US Letter. Chọn đúng khổ giấy và in ở **100% hoặc kích thước thực**. Mỗi thanh có kích thước **18 cm × 2 cm**. Một phần tư rộng 4,5 cm và một phần mười hai rộng 1,5 cm. Nếu các mảnh từ những bản in khác nhau không khớp, hãy dùng thước kiểm tra thanh đơn vị và tắt chế độ co giãn cho vừa trang.

@@ -12,4 +12,4 @@ Toplama için bir yarım ve bir üçte biri uç uca yerleştirin. **1/2 + 1/3 = 
 
 ## Yazdırılan şeritler ne büyüklükte?
 
-Tek sayfalık PDF, A4 ve US Letter kâğıtlarda aynı ölçüleri kullanır. Uygun kâğıdı seçin ve **%100 veya gerçek boyutta** yazdırın. Her şerit **18 cm × 2 cm** ölçüsündedir. Dörtte birin genişliği 4,5 cm, on ikide birin genişliği 1,5 cm'dir. Farklı çıktılardaki parçalar hizalanmıyorsa bütün şeridi cetvelle ölçün ve sayfaya sığdırma ölçeklemesini kapatın.
+Kesir şeritleri A4 ve US Letter kâğıda aynı boyutta basılır. Uygun kâğıdı seçin ve **%100 veya gerçek boyutta** yazdırın. Her şerit **18 cm × 2 cm** ölçüsündedir. Dörtte birin genişliği 4,5 cm, on ikide birin genişliği 1,5 cm'dir. Farklı çıktılardaki parçalar hizalanmıyorsa bütün şeridi cetvelle ölçün ve sayfaya sığdırma ölçeklemesini kapatın.

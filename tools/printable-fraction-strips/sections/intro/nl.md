@@ -12,4 +12,4 @@ Leg voor een optelling een helft en een derde achter elkaar. Vergelijk de totale
 
 ## Hoe groot zijn de afgedrukte stroken?
 
-De pdf van één pagina gebruikt dezelfde afmetingen op A4 en US Letter. Kies het juiste papier en druk af op **100% of ware grootte**. Elke strook is **18 cm bij 2 cm**. Een vierde is 4,5 cm breed en een twaalfde 1,5 cm. Als stukken van verschillende afdrukken niet passen, controleer dan de hele strook met een liniaal en schakel aanpassen aan de pagina uit.
+De breukenstroken zijn op A4 en US Letter even groot. Kies het juiste papier en druk af op **100% of ware grootte**. Elke strook is **18 cm bij 2 cm**. Een vierde is 4,5 cm breed en een twaalfde 1,5 cm. Als stukken van verschillende afdrukken niet passen, controleer dan de hele strook met een liniaal en schakel aanpassen aan de pagina uit.

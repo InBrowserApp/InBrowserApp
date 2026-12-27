@@ -12,4 +12,4 @@ Para somar, coloque uma metade e um terço lado a lado, em sequência. Compare o
 
 ## Qual é o tamanho das tiras impressas?
 
-O PDF de uma página usa as mesmas dimensões em A4 e US Letter. Escolha o papel correspondente e imprima a **100% ou no tamanho real**. Cada tira mede **18 cm por 2 cm**. Um quarto tem 4,5 cm de largura e um doze avos tem 1,5 cm. Se as peças de impressões diferentes não coincidirem, verifique a tira inteira com uma régua e desative o ajuste à página.
+As tiras de frações têm as mesmas medidas em papel A4 e Carta (US Letter). Escolha o papel correspondente e imprima a **100% ou no tamanho real**. Cada tira mede **18 cm por 2 cm**. Um quarto tem 4,5 cm de largura e um doze avos tem 1,5 cm. Se as peças de impressões diferentes não coincidirem, verifique a tira inteira com uma régua e desative o ajuste à página.
