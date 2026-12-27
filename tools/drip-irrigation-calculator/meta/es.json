@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de riego por goteo",
+  "description": "Calcula el tiempo de riego o el agua por planta a partir del caudal y número de goteros. Consulta el caudal de la zona y el consumo en litros o galones estadounidenses."
+}

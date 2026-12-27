@@ -1873,6 +1873,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "download-time-calculator",
   },
   {
+    category: "math",
+    name: "Calculadora de riego por goteo",
+    slug: "drip-irrigation-calculator",
+  },
+  {
     category: "music",
     name: "Caja de ritmos en línea",
     slug: "drum-machine",

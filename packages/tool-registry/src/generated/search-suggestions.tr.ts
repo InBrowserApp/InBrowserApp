@@ -1873,6 +1873,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "download-time-calculator",
   },
   {
+    category: "math",
+    name: "Damla Sulama Hesaplayıcı",
+    slug: "drip-irrigation-calculator",
+  },
+  {
     category: "music",
     name: "Çevrimiçi Davul Makinesi",
     slug: "drum-machine",

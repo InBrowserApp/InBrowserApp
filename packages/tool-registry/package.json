@@ -381,6 +381,7 @@
     "@tool/domain-extractor": "workspace:*",
     "@tool/doppler-effect-calculator": "workspace:*",
     "@tool/download-time-calculator": "workspace:*",
+    "@tool/drip-irrigation-calculator": "workspace:*",
     "@tool/drum-machine": "workspace:*",
     "@tool/drywall-calculator": "workspace:*",
     "@tool/dscr-calculator": "workspace:*",

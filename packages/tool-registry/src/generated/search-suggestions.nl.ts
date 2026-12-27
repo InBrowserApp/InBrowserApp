@@ -1873,6 +1873,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "download-time-calculator",
   },
   {
+    category: "math",
+    name: "Druppelirrigatie berekenen",
+    slug: "drip-irrigation-calculator",
+  },
+  {
     category: "music",
     name: "Online drummachine",
     slug: "drum-machine",
