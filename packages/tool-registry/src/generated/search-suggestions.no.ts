@@ -3884,6 +3884,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "network",
+    name: "Formater MAC-adresser",
+    slug: "mac-address-formatter",
+  },
+  {
+    category: "network",
     name: "Oppslag av MAC-adresser",
     slug: "mac-address-lookup",
   },

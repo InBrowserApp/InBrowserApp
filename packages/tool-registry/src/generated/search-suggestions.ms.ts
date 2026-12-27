@@ -3884,6 +3884,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "network",
+    name: "Pemformat Alamat MAC",
+    slug: "mac-address-formatter",
+  },
+  {
+    category: "network",
     name: "Carian Alamat MAC",
     slug: "mac-address-lookup",
   },

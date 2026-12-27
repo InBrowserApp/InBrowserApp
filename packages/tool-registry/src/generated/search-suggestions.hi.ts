@@ -3884,6 +3884,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "network",
+    name: "MAC पता फ़ॉर्मैटर",
+    slug: "mac-address-formatter",
+  },
+  {
+    category: "network",
     name: "MAC पते की खोज",
     slug: "mac-address-lookup",
   },

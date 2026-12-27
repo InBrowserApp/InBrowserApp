@@ -1,0 +1,18 @@
+{
+  "input": "Địa chỉ MAC",
+  "hint": "Mỗi dòng một địa chỉ. Dòng trống sẽ được bỏ qua.",
+  "example": "Thử ví dụ",
+  "clear": "Xóa",
+  "format": "Định dạng đầu ra",
+  "lower": "Chữ thường",
+  "output": "Địa chỉ đã định dạng",
+  "empty": "Địa chỉ đã định dạng sẽ hiện ở đây.",
+  "count": "Số địa chỉ: {count}",
+  "invalid": "Dòng {line} cần một địa chỉ MAC đầy đủ. Hãy kiểm tra 12 chữ số thập lục phân và dấu phân cách.",
+  "locate": "Chọn dòng",
+  "limit": "Tối đa 5.000 địa chỉ và 100.000 ký tự mỗi lần.",
+  "copy": "Sao chép",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại",
+  "download": "Tải TXT"
+}

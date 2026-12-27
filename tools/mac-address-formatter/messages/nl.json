@@ -1,0 +1,18 @@
+{
+  "input": "MAC-adressen",
+  "hint": "Eén adres per regel. Lege regels worden overgeslagen.",
+  "example": "Voorbeeld proberen",
+  "clear": "Wissen",
+  "format": "Uitvoerformaat",
+  "lower": "Kleine letters",
+  "output": "Opgemaakte adressen",
+  "empty": "Opgemaakte adressen verschijnen hier.",
+  "count": "Adressen: {count}",
+  "invalid": "Regel {line} vereist een volledig MAC-adres. Controleer de 12 hexadecimale tekens en scheidingstekens.",
+  "locate": "Regel selecteren",
+  "limit": "Gebruik maximaal 5.000 adressen en 100.000 tekens per batch.",
+  "copy": "Kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "download": "TXT downloaden"
+}

@@ -1,0 +1,18 @@
+{
+  "input": "Alamat MAC",
+  "hint": "Satu alamat setiap baris. Baris kosong dilangkau.",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "format": "Format output",
+  "lower": "Huruf kecil",
+  "output": "Alamat diformat",
+  "empty": "Alamat yang diformat muncul di sini.",
+  "count": "Alamat: {count}",
+  "invalid": "Baris {line} memerlukan alamat MAC lengkap. Semak 12 digit heksadesimal dan pemisah.",
+  "locate": "Pilih baris",
+  "limit": "Maksimum 5,000 alamat dan 100,000 aksara setiap kelompok.",
+  "copy": "Salin",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "download": "Muat turun TXT"
+}

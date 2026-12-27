@@ -997,6 +997,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "m3u-path-converter": () => import("@tool/m3u-path-converter/page"),
   "mac-address-block-lookup": () =>
     import("@tool/mac-address-block-lookup/page"),
+  "mac-address-formatter": () => import("@tool/mac-address-formatter/page"),
   "mac-address-lookup": () => import("@tool/mac-address-lookup/page"),
   "mac-address-to-ipv6-link-local-address-converter": () =>
     import("@tool/mac-address-to-ipv6-link-local-address-converter/page"),

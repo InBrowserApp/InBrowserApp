@@ -1,0 +1,4 @@
+{
+  "name": "Formateador de direcciones MAC",
+  "description": "Convierte una dirección MAC o una lista a formatos con dos puntos, guiones, puntos Cisco o hexadecimal sin separadores. Elige mayúsculas o minúsculas y copia o descarga los resultados."
+}

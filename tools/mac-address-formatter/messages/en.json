@@ -1,0 +1,18 @@
+{
+  "input": "MAC addresses",
+  "hint": "One address per line. Blank lines are skipped.",
+  "example": "Try example",
+  "clear": "Clear",
+  "format": "Output format",
+  "lower": "Lowercase",
+  "output": "Formatted addresses",
+  "empty": "Formatted addresses appear here.",
+  "count": "Addresses: {count}",
+  "invalid": "Line {line} needs a full MAC address. Check the 12 hexadecimal digits and separators.",
+  "locate": "Select line",
+  "limit": "Use up to 5,000 addresses and 100,000 characters per batch.",
+  "copy": "Copy",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "download": "Download TXT"
+}

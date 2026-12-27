@@ -1,0 +1,4 @@
+{
+  "name": "MAC Address Formatter",
+  "description": "Convert one MAC address or a list between colon, hyphen, Cisco dotted and plain hex formats. Choose uppercase or lowercase, then copy or download the results."
+}

@@ -1,0 +1,18 @@
+{
+  "input": "Direcciones MAC",
+  "hint": "Una dirección por línea. Se omiten las líneas vacías.",
+  "example": "Probar ejemplo",
+  "clear": "Borrar",
+  "format": "Formato de salida",
+  "lower": "Minúsculas",
+  "output": "Direcciones formateadas",
+  "empty": "Las direcciones formateadas aparecen aquí.",
+  "count": "Direcciones: {count}",
+  "invalid": "La línea {line} necesita una dirección MAC completa. Comprueba los 12 caracteres hexadecimales y los separadores.",
+  "locate": "Seleccionar línea",
+  "limit": "Usa hasta 5.000 direcciones y 100.000 caracteres por lote.",
+  "copy": "Copiar",
+  "copied": "Copiado",
+  "failed": "Error al copiar",
+  "download": "Descargar TXT"
+}

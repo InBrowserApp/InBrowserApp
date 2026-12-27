@@ -3884,6 +3884,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "network",
+    name: "Định dạng địa chỉ MAC",
+    slug: "mac-address-formatter",
+  },
+  {
+    category: "network",
     name: "Tra cứu địa chỉ MAC",
     slug: "mac-address-lookup",
   },

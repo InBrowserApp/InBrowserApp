@@ -1,0 +1,18 @@
+{
+  "input": "Adresses MAC",
+  "hint": "Une adresse par ligne. Les lignes vides sont ignorées.",
+  "example": "Essayer un exemple",
+  "clear": "Effacer",
+  "format": "Format de sortie",
+  "lower": "Minuscules",
+  "output": "Adresses formatées",
+  "empty": "Les adresses formatées apparaissent ici.",
+  "count": "Adresses : {count}",
+  "invalid": "La ligne {line} doit contenir une adresse MAC complète. Vérifiez les 12 caractères hexadécimaux et les séparateurs.",
+  "locate": "Sélectionner la ligne",
+  "limit": "Chaque lot peut contenir jusqu’à 5 000 adresses et 100 000 caractères.",
+  "copy": "Copier",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "download": "Télécharger TXT"
+}

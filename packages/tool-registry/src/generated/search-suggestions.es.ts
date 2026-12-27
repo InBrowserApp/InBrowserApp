@@ -3884,6 +3884,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "network",
+    name: "Formateador de direcciones MAC",
+    slug: "mac-address-formatter",
+  },
+  {
+    category: "network",
     name: "Consulta de direcciones MAC",
     slug: "mac-address-lookup",
   },

@@ -1,0 +1,18 @@
+{
+  "input": "Endereços MAC",
+  "hint": "Um endereço por linha. Linhas vazias são ignoradas.",
+  "example": "Usar exemplo",
+  "clear": "Limpar",
+  "format": "Formato de saída",
+  "lower": "Minúsculas",
+  "output": "Endereços formatados",
+  "empty": "Os endereços formatados aparecem aqui.",
+  "count": "Endereços: {count}",
+  "invalid": "A linha {line} precisa de um endereço MAC completo. Confira os 12 caracteres hexadecimais e os separadores.",
+  "locate": "Selecionar linha",
+  "limit": "Use até 5.000 endereços e 100.000 caracteres por lote.",
+  "copy": "Copiar",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar",
+  "download": "Baixar TXT"
+}
