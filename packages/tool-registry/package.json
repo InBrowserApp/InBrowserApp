@@ -926,6 +926,7 @@
     "@tool/net-promoter-score-calculator": "workspace:*",
     "@tool/net-worth-calculator": "workspace:*",
     "@tool/netcdf-classic-viewer": "workspace:*",
+    "@tool/netflix-viewing-stats": "workspace:*",
     "@tool/nfo-viewer": "workspace:*",
     "@tool/nft-metadata-batch-checker": "workspace:*",
     "@tool/nft-metadata-viewer": "workspace:*",

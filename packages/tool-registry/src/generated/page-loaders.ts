@@ -1195,6 +1195,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/net-promoter-score-calculator/page"),
   "net-worth-calculator": () => import("@tool/net-worth-calculator/page"),
   "netcdf-classic-viewer": () => import("@tool/netcdf-classic-viewer/page"),
+  "netflix-viewing-stats": () => import("@tool/netflix-viewing-stats/page"),
   "nfo-viewer": () => import("@tool/nfo-viewer/page"),
   "nft-metadata-batch-checker": () =>
     import("@tool/nft-metadata-batch-checker/page"),

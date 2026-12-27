@@ -1,0 +1,4 @@
+{
+  "name": "Estadísticas de visualización de Netflix",
+  "description": "Abre el CSV de actividad de Netflix para ver entradas por año y mes, días activos, racha más larga y fechas con más actividad. El historial permanece en el navegador."
+}

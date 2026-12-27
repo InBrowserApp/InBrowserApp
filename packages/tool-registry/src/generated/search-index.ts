@@ -119759,6 +119759,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "netflix-viewing-stats",
+    category: "video",
+    secondaryCategories: ["spreadsheet"],
+    icon: "film",
+    tags: [
+      "Netflix viewing history",
+      "Netflix statistics",
+      "Netflix watch history",
+      "Netflix Wrapped",
+      "NetflixViewingHistory.csv",
+      "viewing streak",
+      "Netflix year in review",
+    ],
+    locales: {
+      ar: {
+        name: "إحصاءات مشاهدة Netflix",
+        description:
+          "افتح ملف CSV لسجل مشاهدات Netflix لمعرفة السجلات حسب السنة والشهر وأيام النشاط وأطول سلسلة وأكثر الأيام مشاهدة. يبقى سجلك في متصفحك.",
+      },
+      de: {
+        name: "Netflix-Wiedergabestatistik",
+        description:
+          "Öffne deine Netflix-Wiedergabeverlauf-CSV für Einträge nach Jahr und Monat, aktive Tage, längste Serie und aktivste Daten. Dein Verlauf bleibt im Browser.",
+      },
+      en: {
+        name: "Netflix Viewing Stats",
+        description:
+          "Open your Netflix viewing history CSV to see entries by year and month, active days, longest streak and busiest dates. Your history stays in your browser.",
+      },
+      es: {
+        name: "Estadísticas de visualización de Netflix",
+        description:
+          "Abre el CSV de actividad de Netflix para ver entradas por año y mes, días activos, racha más larga y fechas con más actividad. El historial permanece en el navegador.",
+      },
+      fr: {
+        name: "Statistiques de visionnage Netflix",
+        description:
+          "Ouvrez votre CSV d’historique Netflix pour voir les entrées par année et mois, jours actifs, plus longue série et dates les plus actives. L’historique reste dans votre navigateur.",
+      },
+      he: {
+        name: "סטטיסטיקות צפייה ב-Netflix",
+        description:
+          "פתחו קובץ CSV של היסטוריית הצפייה ב-Netflix כדי לראות רשומות לפי שנה וחודש, ימים פעילים, רצף ארוך ביותר וימים עמוסים. ההיסטוריה נשארת בדפדפן.",
+      },
+      hi: {
+        name: "Netflix देखने के आँकड़े",
+        description:
+          "साल और महीने के हिसाब से रिकॉर्ड, सक्रिय दिन, सबसे लंबा सिलसिला और सबसे व्यस्त दिन देखने के लिए Netflix वॉच हिस्ट्री की CSV खोलें। आपकी हिस्ट्री ब्राउज़र में रहती है।",
+      },
+      id: {
+        name: "Statistik Tontonan Netflix",
+        description:
+          "Buka CSV riwayat tontonan Netflix untuk melihat entri per tahun dan bulan, hari aktif, rentetan terpanjang, dan tanggal tersibuk. Riwayat tetap di browser Anda.",
+      },
+      it: {
+        name: "Statistiche di visione Netflix",
+        description:
+          "Apri il CSV della cronologia Netflix per vedere voci per anno e mese, giorni attivi, sequenza più lunga e date più attive. La cronologia resta nel browser.",
+      },
+      ja: {
+        name: "Netflix視聴統計",
+        description:
+          "Netflixの視聴履歴CSVを開き、年別・月別の件数、視聴日数、最長連続日数、視聴が多かった日を確認します。履歴はブラウザー内に留まります。",
+      },
+      ko: {
+        name: "Netflix 시청 통계",
+        description:
+          "Netflix 시청 기록 CSV를 열어 연도와 월별 항목, 시청한 날짜, 최장 연속 일수와 가장 많이 시청한 날짜를 확인하세요. 기록은 브라우저에 남습니다.",
+      },
+      ms: {
+        name: "Statistik Tontonan Netflix",
+        description:
+          "Buka CSV sejarah tontonan Netflix untuk melihat entri mengikut tahun dan bulan, hari aktif, rentetan terpanjang dan tarikh tersibuk. Sejarah anda kekal dalam pelayar.",
+      },
+      nl: {
+        name: "Netflix-kijkstatistieken",
+        description:
+          "Open je Netflix-kijkgeschiedenis als CSV voor aantallen per jaar en maand, actieve dagen, langste reeks en drukste datums. Je geschiedenis blijft in je browser.",
+      },
+      no: {
+        name: "Netflix-seerstatistikk",
+        description:
+          "Åpne CSV-filen med Netflix-seerhistorikk for oppføringer per år og måned, aktive dager, lengste rekke og travleste datoer. Historikken blir i nettleseren.",
+      },
+      pl: {
+        name: "Statystyki oglądania Netflix",
+        description:
+          "Otwórz CSV historii oglądania Netflix, aby zobaczyć wpisy według lat i miesięcy, aktywne dni, najdłuższą serię i najbardziej aktywne daty. Historia pozostaje w przeglądarce.",
+      },
+      pt: {
+        name: "Estatísticas de visualização Netflix",
+        description:
+          "Abra o CSV do histórico Netflix para ver entradas por ano e mês, dias ativos, maior sequência e datas mais movimentadas. O histórico permanece no navegador.",
+      },
+      ru: {
+        name: "Статистика просмотров Netflix",
+        description:
+          "Откройте CSV истории просмотров Netflix, чтобы увидеть записи по годам и месяцам, активные дни, самую длинную серию и самые загруженные даты. История остаётся в браузере.",
+      },
+      sv: {
+        name: "Netflix-visningsstatistik",
+        description:
+          "Öppna din Netflix-visningshistorik som CSV för poster per år och månad, aktiva dagar, längsta svit och mest aktiva datum. Historiken stannar i webbläsaren.",
+      },
+      th: {
+        name: "สถิติการรับชม Netflix",
+        description:
+          "เปิด CSV ประวัติการรับชม Netflix เพื่อดูรายการแยกตามปีและเดือน วันที่รับชม สถิติการรับชมต่อเนื่องและวันที่รับชมมากที่สุด ประวัติของคุณอยู่ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Netflix İzleme İstatistikleri",
+        description:
+          "Netflix izleme geçmişi CSV dosyanızı açarak yıl ve aya göre girdileri, etkin günleri, en uzun seriyi ve en yoğun tarihleri görün. Geçmişiniz tarayıcınızda kalır.",
+      },
+      vi: {
+        name: "Thống kê xem Netflix",
+        description:
+          "Mở CSV lịch sử xem Netflix để xem số mục theo năm và tháng, ngày hoạt động, chuỗi dài nhất và ngày xem nhiều nhất. Lịch sử của bạn vẫn ở trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "Netflix 观看统计",
+        description:
+          "在浏览器中打开 Netflix 观看记录 CSV，按年、按月统计观看次数，查看最长连续观看天数和观看记录最多的日期。无需上传文件。",
+      },
+      "zh-TW": {
+        name: "Netflix 觀看統計",
+        description:
+          "在瀏覽器開啟 Netflix 觀看紀錄 CSV，查看每年和每月的觀看次數、最長連續觀看天數，以及觀看紀錄最多的日期。無須上傳檔案。",
+      },
+    },
+  },
+  {
     slug: "nfo-viewer",
     category: "document",
     icon: "file-text",
