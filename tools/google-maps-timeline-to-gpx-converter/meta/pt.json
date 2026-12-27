@@ -1,0 +1,4 @@
+{
+  "name": "Linha do tempo do Google Maps para GPX",
+  "description": "Converta Timeline.json ou location-history.json em GPX no navegador. Selecione datas UTC e mantenha segmentos e horários registrados sem enviar seu histórico de localização."
+}

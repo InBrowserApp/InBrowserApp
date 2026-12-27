@@ -1,0 +1,4 @@
+{
+  "name": "Google Haritalar Zaman Çizelgesini GPX’e Dönüştür",
+  "description": "Timeline.json veya location-history.json dosyasını tarayıcıda GPX’e dönüştürün. UTC tarihleri seçip konum geçmişini yüklemeden kaydedilmiş yol parçalarını ve zamanları koruyun."
+}

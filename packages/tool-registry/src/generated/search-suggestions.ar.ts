@@ -2938,6 +2938,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "google-keep-to-markdown",
   },
   {
+    category: "geo",
+    name: "محول المخطط الزمني في خرائط Google إلى GPX",
+    slug: "google-maps-timeline-to-gpx-converter",
+  },
+  {
     category: "web",
     name: "مدقّق خلاصة المنتجات لـ Google Shopping",
     slug: "google-shopping-feed-validator",

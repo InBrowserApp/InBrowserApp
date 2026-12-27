@@ -1,0 +1,4 @@
+{
+  "name": "GoogleマップのタイムラインをGPXに変換",
+  "description": "Timeline.jsonやlocation-history.jsonをブラウザーでGPXに変換。UTC日付を選択し、記録された経路と日時を保持します。"
+}

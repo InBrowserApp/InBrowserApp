@@ -1,0 +1,4 @@
+{
+  "name": "Google 地图时间轴转 GPX",
+  "description": "在浏览器本地将 Timeline.json 或 location-history.json 转换为 GPX。可按 UTC 日期筛选，保留原始轨迹分段和时间戳，无需上传位置记录。"
+}

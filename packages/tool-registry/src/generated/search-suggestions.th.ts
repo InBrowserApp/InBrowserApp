@@ -2938,6 +2938,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "google-keep-to-markdown",
   },
   {
+    category: "geo",
+    name: "แปลงไทม์ไลน์ Google Maps เป็น GPX",
+    slug: "google-maps-timeline-to-gpx-converter",
+  },
+  {
     category: "web",
     name: "เครื่องมือตรวจสอบฟีด Google Shopping",
     slug: "google-shopping-feed-validator",

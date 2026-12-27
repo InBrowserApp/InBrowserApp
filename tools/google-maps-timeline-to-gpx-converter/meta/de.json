@@ -1,0 +1,4 @@
+{
+  "name": "Google Maps-Zeitachse in GPX umwandeln",
+  "description": "Wandle Timeline.json oder location-history.json im Browser in GPX um. Filtere nach UTC-Datum und behalte Segmente und Zeitstempel, ohne Standortdaten hochzuladen."
+}
