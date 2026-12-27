@@ -2,7 +2,7 @@
 
 El principio de Arquímedes establece que la fuerza ascendente sobre un objeto equivale al peso del fluido desplazado. En `F = ρgV`, `ρ` es la densidad del fluido, `g` la gravedad estándar (9,80665 m/s² aquí) y `V` el volumen bajo la superficie en metros cúbicos. Usa el volumen exterior completo para comprobar si un objeto puede flotar. Si solo conoces el volumen desplazado, introdúcelo y deja la masa vacía para obtener el empuje a esa inmersión.
 
-El agua dulce y la de mar usan densidades aproximadas de 1.000 y 1.025 kg/m³. Introduce una [densidad](../density-calculator/) medida para tener en cuenta la temperatura, la salinidad u otro líquido.
+El agua dulce y la de mar usan densidades aproximadas de 1000 y 1025 kg/m³. Introduce una [densidad](../density-calculator/) medida para tener en cuenta la temperatura, la salinidad u otro líquido.
 
 ## ¿Flotará o se hundirá?
 

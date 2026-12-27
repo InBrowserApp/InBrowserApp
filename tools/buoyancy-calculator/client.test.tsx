@@ -13,7 +13,7 @@ test("full immersion and equilibrium displace different amounts", () => {
   expect(r.force.toNumber()).toBe(49.03325)
   expect(r.displaced.toNumber()).toBe(5)
   expect(r.floating!.balance.toNumber()).toBe(29.41995)
-  expect(r.floating!.fraction.toNumber()).toBe(60)
+  expect(r.floating!.fraction.toNumber()).toBe(0.6)
 })
 test("compares exact quantities across units at neutral buoyancy", () => {
   for (const [mass, state] of [
@@ -49,7 +49,7 @@ test.each(["en", "he"])(
       fireEvent.change(screen.getByLabelText(label), { target: { value } })
     const click = (name: string) =>
       fireEvent.click(screen.getByRole("button", { name }))
-    screen.getByText("60 %")
+    screen.getByText("60%")
     edit(m.volume, "")
     screen.getByText(m.empty)
     edit(m.volumeUnit, "cm³")
@@ -66,7 +66,7 @@ test.each(["en", "he"])(
     edit(m.mass, "0")
     screen.getByRole("alert")
     edit(m.mass, "4.9999999999999")
-    screen.getByText("< 100 %")
+    screen.getByText("< 100%")
     edit(m.volume, "0.00000001")
     screen.getByText(
       (1e-11).toLocaleString(lang, { notation: "scientific" }) + " kg"
@@ -78,5 +78,25 @@ test.each(["en", "he"])(
     click(m.copy)
     await screen.findByText(m.copied)
     expect(writeText.mock.calls[0]![0]).toContain("29.41995 N")
+  }
+)
+test.each(["tr", "de"])(
+  "localizes percentages and preserves the neutral threshold in %s",
+  (lang) => {
+    render(<Client lang={lang} messages={m} />)
+    const edit = (label: string, value: string) =>
+      fireEvent.change(screen.getByLabelText(label), { target: { value } })
+    screen.getByText(lang === "tr" ? "%60" : "60 %")
+    edit(m.volumeUnit, "ft³")
+    edit(m.volume, "1")
+    screen.getByText("28,316846592 kg")
+    edit(m.mass, "28,316846592")
+    screen.getByText(m.equal)
+    edit(m.mass, "28,316846591")
+    expect(screen.getAllByText(/ N$/).map((x) => x.textContent)[0]).not.toBe(
+      screen.getAllByText(/ N$/)[1]?.textContent
+    )
+    edit(m.volume, "1,123456789123")
+    screen.getByText(/^≈ .*kg$/)
   }
 )

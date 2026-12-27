@@ -1,3 +1,4 @@
+/// <reference lib="es2023.intl" />
 import { useEffect, useId, useState } from "react"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
@@ -23,17 +24,20 @@ export default function BuoyancyCalculator({
   const [input, setInput] = useState(example)
   const [unit, setUnit] = useState(initial)
   const { errors, result } = calculate(input, unit, lang)
-  function format(value: Decimal, suffix: string) {
-    if (suffix === "%" && value.toSD(9).eq(100)) return "< 100 %"
-    return (
-      value.toNumber().toLocaleString(lang, {
-        useGrouping: false,
-        maximumSignificantDigits: 9,
-        notation: value.lt(1e-5) || value.gte(1e10) ? "scientific" : "standard",
-      }) +
-      " " +
-      suffix
-    )
+  const closeForces = result?.floating?.balance.toSD(9).eq(result.force.toSD(9))
+  function format(value: Decimal, suffix: "kg" | "N" | "%") {
+    const percent = suffix === "%"
+    const digits = suffix === "kg" ? 15 : suffix === "N" && closeForces ? 21 : 9
+    const formatter = new Intl.NumberFormat(lang, {
+      style: percent ? "percent" : "decimal",
+      useGrouping: false,
+      maximumSignificantDigits: digits,
+      notation: value.lt(1e-5) || value.gte(1e10) ? "scientific" : "standard",
+    })
+    if (percent && value.toSD(digits).eq(1)) return "< " + formatter.format(1)
+    const text = formatter.format(value.toFixed() as `${number}`)
+    if (percent) return text
+    return (value.sd() > digits ? "≈ " : "") + text + " " + suffix
   }
   const immersed = result
     ? ([
@@ -81,7 +85,11 @@ export default function BuoyancyCalculator({
             className="h-11 min-w-0 flex-1 tabular-nums md:text-base"
             aria-invalid={error}
             aria-describedby={
-              id + k + "unit" + (error ? " " + id + k + "error" : "")
+              id +
+              k +
+              "unit" +
+              (k === "volume" ? " " + id + "hint" : "") +
+              (error ? " " + id + k + "error" : "")
             }
             value={input[k]}
             onChange={(e) =>
@@ -155,7 +163,9 @@ export default function BuoyancyCalculator({
       <fieldset disabled={!ready} className={panel}>
         <div className="grid gap-2">
           {field("volume")}
-          <p className="text-sm text-muted-foreground">{m.hint}</p>
+          <p id={id + "hint"} className="text-sm text-muted-foreground">
+            {m.hint}
+          </p>
         </div>
         <div className="grid gap-2">
           {field("density")}

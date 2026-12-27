@@ -2,7 +2,7 @@
 
 Prawo Archimedesa mówi, że siła skierowana w górę jest równa ciężarowi wypartego płynu. W `F = ρgV` symbol `ρ` oznacza gęstość płynu, `g` standardowe przyspieszenie ziemskie (tu 9,80665 m/s²), a `V` objętość pod powierzchnią w metrach sześciennych. Użyj całej objętości zewnętrznej, aby sprawdzić pływanie. Jeśli znasz tylko objętość wypartą, wpisz ją i pozostaw masę pustą, aby obliczyć siłę dla tego zanurzenia.
 
-Dla wody słodkiej i morskiej przyjęto przybliżone gęstości 1 000 i 1 025 kg/m³. Wpisz zmierzoną [gęstość](../density-calculator/), aby uwzględnić temperaturę, zasolenie lub inną ciecz.
+Dla wody słodkiej i morskiej przyjęto przybliżone gęstości 1000 i 1025 kg/m³. Wpisz zmierzoną [gęstość](../density-calculator/), aby uwzględnić temperaturę, zasolenie lub inną ciecz.
 
 ## Czy obiekt wypłynie czy zatonie?
 

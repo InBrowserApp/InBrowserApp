@@ -2,7 +2,7 @@
 
 Arkimedes princip säger att kraften uppåt på ett föremål är lika med tyngden av vätskan det tränger undan. I `F = ρgV` är `ρ` vätskans densitet, `g` standardtyngdaccelerationen (här 9,80665 m/s²) och `V` volymen under ytan i kubikmeter. Använd hela yttervolymen för att kontrollera om ett föremål kan flyta. Om bara undanträngd volym är känd, ange den och lämna massan tom för kraften vid den nedsänkningen.
 
-Sötvatten och havsvatten använder ungefärliga densiteter på 1 000 och 1 025 kg/m³. Ange en uppmätt [densitet](../density-calculator/) för temperatur, salthalt eller en annan vätska.
+Sötvatten och havsvatten använder ungefärliga densiteter på 1000 och 1025 kg/m³. Ange en uppmätt [densitet](../density-calculator/) för temperatur, salthalt eller en annan vätska.
 
 ## Flyter eller sjunker det?
 

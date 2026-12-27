@@ -2,7 +2,7 @@
 
 Archimedes’ principle says that the upward force on an object equals the weight of the fluid it displaces. In `F = ρgV`, `ρ` is fluid density, `g` is standard gravity (9.80665 m/s² here) and `V` is the volume below the surface in cubic metres. Use the full exterior volume to check whether an object can float. If only the displaced volume is known, enter that volume and leave mass blank to get the force for that immersion.
 
-Fresh water and seawater use approximate densities of 1,000 and 1,025 kg/m³. Enter a measured [density](../density-calculator/) to account for temperature, salinity or a different liquid.
+Fresh water and seawater use approximate densities of 1000 and 1025 kg/m³. Enter a measured [density](../density-calculator/) to account for temperature, salinity or a different liquid.
 
 ## Will it float or sink?
 

@@ -2,7 +2,7 @@
 
 Prinsip Archimedes menyatakan gaya ke atas pada benda sama dengan berat fluida yang dipindahkan. Dalam `F = ρgV`, `ρ` adalah massa jenis fluida, `g` gravitasi standar (9,80665 m/s² di sini), dan `V` volume di bawah permukaan dalam meter kubik. Gunakan seluruh volume luar untuk memeriksa apakah benda dapat mengapung. Jika hanya volume fluida yang dipindahkan diketahui, masukkan volume itu dan kosongkan massa untuk memperoleh gaya pada perendaman tersebut.
 
-Massa jenis perkiraan air tawar dan air laut adalah 1.000 dan 1.025 kg/m³. Masukkan [massa jenis](../density-calculator/) terukur untuk memperhitungkan suhu, salinitas, atau cairan lain.
+Massa jenis perkiraan air tawar dan air laut adalah 1000 dan 1025 kg/m³. Masukkan [massa jenis](../density-calculator/) terukur untuk memperhitungkan suhu, salinitas, atau cairan lain.
 
 ## Apakah benda mengapung atau tenggelam?
 

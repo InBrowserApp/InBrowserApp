@@ -2,7 +2,7 @@
 
 Prinsip Archimedes menyatakan daya ke atas pada objek sama dengan berat bendalir yang disesarkannya. Dalam `F = ρgV`, `ρ` ialah ketumpatan bendalir, `g` ialah graviti standard (9.80665 m/s² di sini) dan `V` ialah isipadu di bawah permukaan dalam meter padu. Gunakan seluruh isipadu luar untuk memeriksa sama ada objek boleh terapung. Jika hanya isipadu tersesar diketahui, masukkan isipadu itu dan biarkan jisim kosong untuk mendapatkan daya bagi rendaman tersebut.
 
-Air tawar dan air laut menggunakan anggaran ketumpatan 1,000 dan 1,025 kg/m³. Masukkan [ketumpatan](../density-calculator/) yang diukur untuk mengambil kira suhu, kemasinan atau cecair lain.
+Air tawar dan air laut menggunakan anggaran ketumpatan 1000 dan 1025 kg/m³. Masukkan [ketumpatan](../density-calculator/) yang diukur untuk mengambil kira suhu, kemasinan atau cecair lain.
 
 ## Adakah ia terapung atau tenggelam?
 

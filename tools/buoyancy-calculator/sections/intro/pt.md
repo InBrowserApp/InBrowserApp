@@ -2,7 +2,7 @@
 
 O princípio de Arquimedes diz que a força para cima sobre um objeto equivale ao peso do fluido deslocado. Em `F = ρgV`, `ρ` é a densidade do fluido, `g` é a gravidade padrão (9,80665 m/s² aqui) e `V` é o volume abaixo da superfície em metros cúbicos. Use todo o volume externo para verificar se um objeto pode flutuar. Se conhecer apenas o volume deslocado, insira-o e deixe a massa em branco para obter o empuxo nessa imersão.
 
-Água doce e água do mar usam densidades aproximadas de 1.000 e 1.025 kg/m³. Insira uma [densidade](../density-calculator/) medida para considerar temperatura, salinidade ou outro líquido.
+Água doce e água do mar usam densidades aproximadas de 1000 e 1025 kg/m³. Insira uma [densidade](../density-calculator/) medida para considerar temperatura, salinidade ou outro líquido.
 
 ## Vai flutuar ou afundar?
 

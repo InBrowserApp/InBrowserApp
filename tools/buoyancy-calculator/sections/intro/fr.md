@@ -2,7 +2,7 @@
 
 Le principe d’Archimède indique que la force ascendante sur un objet égale le poids du fluide déplacé. Dans `F = ρgV`, `ρ` est la masse volumique du fluide, `g` la pesanteur normale (9,80665 m/s² ici) et `V` le volume sous la surface en mètres cubes. Utilisez le volume extérieur total pour vérifier si un objet peut flotter. Si seul le volume déplacé est connu, saisissez-le et laissez la masse vide pour obtenir la poussée à cette immersion.
 
-Les masses volumiques approximatives de l’eau douce et de l’eau de mer sont 1 000 et 1 025 kg/m³. Saisissez une [masse volumique](../density-calculator/) mesurée pour tenir compte de la température, de la salinité ou d’un autre liquide.
+Les masses volumiques approximatives de l’eau douce et de l’eau de mer sont 1000 et 1025 kg/m³. Saisissez une [masse volumique](../density-calculator/) mesurée pour tenir compte de la température, de la salinité ou d’un autre liquide.
 
 ## Flottera-t-il ou coulera-t-il ?
 

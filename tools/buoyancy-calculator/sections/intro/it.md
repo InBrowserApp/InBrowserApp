@@ -2,7 +2,7 @@
 
 Il principio di Archimede afferma che la forza verso l’alto su un oggetto equivale al peso del fluido spostato. In `F = ρgV`, `ρ` è la densità del fluido, `g` la gravità standard (qui 9,80665 m/s²) e `V` il volume sotto la superficie in metri cubi. Usa l’intero volume esterno per verificare se un oggetto può galleggiare. Se conosci solo il volume spostato, inseriscilo e lascia vuota la massa per ottenere la spinta a quell’immersione.
 
-Le densità approssimative di acqua dolce e acqua di mare sono 1.000 e 1.025 kg/m³. Inserisci una [densità](../density-calculator/) misurata per tenere conto di temperatura, salinità o un altro liquido.
+Le densità approssimative di acqua dolce e acqua di mare sono 1000 e 1025 kg/m³. Inserisci una [densità](../density-calculator/) misurata per tenere conto di temperatura, salinità o un altro liquido.
 
 ## Galleggia o affonda?
 

@@ -63,7 +63,7 @@ export function calculate(
         : "floats"
   const floating =
     kg && state === "floats"
-      ? { fraction: kg.times(100).div(displaced), balance: kg.times(gravity) }
+      ? { fraction: kg.div(displaced), balance: kg.times(gravity) }
       : undefined
   return { errors, result: { displaced, force, state, floating } as const }
 }

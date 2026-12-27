@@ -2,7 +2,7 @@
 
 Volgens de wet van Archimedes is de opwaartse kracht op een voorwerp gelijk aan het gewicht van de verplaatste vloeistof. In `F = ρgV` is `ρ` de vloeistofdichtheid, `g` de standaardzwaartekracht (hier 9,80665 m/s²) en `V` het volume onder het oppervlak in kubieke meters. Gebruik het volledige buitenvolume om drijven te beoordelen. Is alleen het verplaatste volume bekend, vul dat dan in en laat massa leeg voor de kracht bij die onderdompeling.
 
-Zoet en zeewater gebruiken geschatte dichtheden van 1.000 en 1.025 kg/m³. Vul een gemeten [dichtheid](../density-calculator/) in voor temperatuur, zoutgehalte of een andere vloeistof.
+Zoet en zeewater gebruiken geschatte dichtheden van 1000 en 1025 kg/m³. Vul een gemeten [dichtheid](../density-calculator/) in voor temperatuur, zoutgehalte of een andere vloeistof.
 
 ## Drijft of zinkt het?
 

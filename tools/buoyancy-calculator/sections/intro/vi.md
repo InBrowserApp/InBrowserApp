@@ -2,7 +2,7 @@
 
 Nguyên lý Ác-si-mét cho biết lực hướng lên vật bằng trọng lượng chất lưu bị vật chiếm chỗ. Trong `F = ρgV`, `ρ` là khối lượng riêng chất lưu, `g` là gia tốc trọng trường tiêu chuẩn (ở đây là 9,80665 m/s²) và `V` là thể tích dưới mặt nước tính bằng mét khối. Dùng toàn bộ thể tích bên ngoài để kiểm tra vật có nổi không. Nếu chỉ biết thể tích bị chiếm chỗ, hãy nhập thể tích đó và để trống khối lượng để tính lực ở mức chìm này.
 
-Khối lượng riêng gần đúng của nước ngọt và nước biển lần lượt là 1.000 và 1.025 kg/m³. Nhập [khối lượng riêng](../density-calculator/) đo được để tính đến nhiệt độ, độ mặn hoặc chất lỏng khác.
+Khối lượng riêng gần đúng của nước ngọt và nước biển lần lượt là 1000 và 1025 kg/m³. Nhập [khối lượng riêng](../density-calculator/) đo được để tính đến nhiệt độ, độ mặn hoặc chất lỏng khác.
 
 ## Vật nổi hay chìm?
 

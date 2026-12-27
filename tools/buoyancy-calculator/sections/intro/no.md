@@ -2,7 +2,7 @@
 
 Arkimedes’ lov sier at kraften oppover på et objekt tilsvarer tyngden av væsken det fortrenger. I `F = ρgV` er `ρ` væsketettheten, `g` standard tyngdeakselerasjon (her 9,80665 m/s²) og `V` volumet under overflaten i kubikkmeter. Bruk hele yttervolumet for å sjekke om et objekt kan flyte. Hvis bare fortrengt volum er kjent, skriv inn det og la masse stå tomt for kraften ved denne nedsenkningen.
 
-Ferskvann og sjøvann bruker omtrentlige tettheter på 1 000 og 1 025 kg/m³. Skriv inn en målt [tetthet](../density-calculator/) for temperatur, saltholdighet eller en annen væske.
+Ferskvann og sjøvann bruker omtrentlige tettheter på 1000 og 1025 kg/m³. Skriv inn en målt [tetthet](../density-calculator/) for temperatur, saltholdighet eller en annen væske.
 
 ## Flyter eller synker det?
 

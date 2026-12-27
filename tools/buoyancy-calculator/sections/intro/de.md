@@ -2,7 +2,7 @@
 
 Nach dem archimedischen Prinzip entspricht die aufwärts gerichtete Kraft auf einen Körper dem Gewicht des verdrängten Fluids. In `F = ρgV` ist `ρ` die Fluiddichte, `g` die Normfallbeschleunigung (hier 9,80665 m/s²) und `V` das Volumen unter der Oberfläche in Kubikmetern. Verwende das gesamte Außenvolumen, um die Schwimmfähigkeit zu prüfen. Ist nur das verdrängte Volumen bekannt, gib es ein und lass die Masse leer, um die Kraft für dieses Eintauchen zu erhalten.
 
-Süß- und Meerwasser verwenden ungefähre Dichten von 1.000 und 1.025 kg/m³. Gib eine gemessene [Dichte](../density-calculator/) ein, um Temperatur, Salzgehalt oder eine andere Flüssigkeit zu berücksichtigen.
+Süß- und Meerwasser verwenden ungefähre Dichten von 1000 und 1025 kg/m³. Gib eine gemessene [Dichte](../density-calculator/) ein, um Temperatur, Salzgehalt oder eine andere Flüssigkeit zu berücksichtigen.
 
 ## Schwimmt oder sinkt der Körper?
 
