@@ -1,6 +1,8 @@
+import { Decimal } from "decimal.js"
 import type { Result } from "./core/beam"
 
 export function Diagram({ result }: { result: Result }) {
+  const peak = Decimal.max(0, ...result.loads.values())
   return (
     <svg
       aria-hidden="true"
@@ -25,13 +27,16 @@ export function Diagram({ result }: { result: Result }) {
         </g>
       )}
       <g className="fill-amber-700 dark:fill-amber-400">
-        {result.positions.map((ratio, i) => (
-          <path
-            key={i}
-            transform={"translate(" + (28 + 264 * ratio) + " 8)"}
-            d="M-2 0H2V39H7L0 52L-7 39H-2Z"
-          />
-        ))}
+        {Array.from(result.loads, ([ratio, force]) => {
+          const height = 20 + 32 * force.div(peak).toNumber()
+          return (
+            <path
+              key={ratio}
+              transform={"translate(" + (28 + 264 * ratio) + " 60)"}
+              d={"M-2 -" + height + "H2V-13H7L0 0L-7 -13H-2Z"}
+            />
+          )
+        })}
       </g>
       <g className="fill-foreground">
         <rect x="22" y="62" width="276" height="6" rx="2" />

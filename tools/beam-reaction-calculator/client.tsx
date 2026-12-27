@@ -35,6 +35,15 @@ export default function BeamReactionCalculator({
   const data = result.kind === "valid" ? result : null
   const error =
     result.kind === "valid" || result.kind === "empty" ? null : result
+  const alert = error && (
+    <p
+      role="alert"
+      className="col-span-full text-sm text-destructive"
+      id={id + "error"}
+    >
+      {m[error.kind]}
+    </p>
+  )
   function field(
     key: string,
     title: string,
@@ -81,10 +90,12 @@ export default function BeamReactionCalculator({
         value: num(n) + " " + force + "·" + length,
       }))
     : []
-  const copy = [
-    ...outputs.map(({ key, value }) => m[key] + " · " + value),
-    ...moments.map(({ support, value }) => "M_" + support + " = " + value),
-  ].join("\n")
+  const copy = () =>
+    [
+      ...outputs.map(({ key, value }) => m[key] + " · " + value),
+      m.moments,
+      ...moments.map(({ support, value }) => "M_" + support + " = " + value),
+    ].join("\n")
   return (
     <div className="grid min-w-0 items-start gap-4 [overflow-wrap:anywhere] lg:grid-cols-2">
       <section className={panel}>
@@ -109,6 +120,7 @@ export default function BeamReactionCalculator({
           {field("uniform", m.uniform, units, beam.uniform, (uniform) =>
             setBeam({ ...beam, uniform })
           )}
+          {(error?.field === "span" || error?.field === "uniform") && alert}
         </div>
         <p className="text-sm text-muted-foreground">{m.hint}</p>
         <div className="grid min-w-0 gap-3 border-t pt-4">
@@ -144,28 +156,27 @@ export default function BeamReactionCalculator({
               >
                 <Trash2 />
               </Button>
+              {(error?.field === "force" + i ||
+                error?.field === "distance" + i) &&
+                alert}
             </div>
           ))}
           <Button
             variant="outline"
             className={action}
-            onClick={() =>
+            onClick={() => {
               setBeam({ ...beam, points: [...beam.points, blank] })
-            }
+              requestAnimationFrame(() =>
+                document
+                  .getElementById(id + "force" + beam.points.length)
+                  ?.focus()
+              )
+            }}
           >
             <Plus data-icon="inline-start" />
             {m.add}
           </Button>
         </div>
-        {error && (
-          <p
-            role="alert"
-            className="text-sm text-destructive"
-            id={id + "error"}
-          >
-            {m[error.kind]}
-          </p>
-        )}
         <div className="flex flex-wrap gap-2">
           <Button
             variant="outline"

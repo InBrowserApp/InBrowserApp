@@ -12,9 +12,13 @@ export const example: Beam = {
 
 function read(text: string, lang: string) {
   if (text.length > 48) return null
-  const parsed = parseDecimalText(text.normalize("NFKC"), lang, {
-    allowGrouping: false,
-  })
+  const parsed = parseDecimalText(
+    text.replace(/[０-９．，＋－]/g, (c) => c.normalize("NFKC")),
+    lang,
+    {
+      allowGrouping: false,
+    }
+  )
   return parsed.kind === "valid" ? new D(parsed.value) : null
 }
 export function calculate({ span, uniform, points }: Beam, lang: string) {
@@ -33,7 +37,7 @@ export function calculate({ span, uniform, points }: Beam, lang: string) {
   // Take moments about both ends independently to preserve small reactions.
   let aboutA = total.times(length).div(2),
     aboutB = aboutA
-  const positions: number[] = []
+  const loads = new Map<number, Decimal>()
   for (const [index, p] of points.entries()) {
     if (!p.force.trim() && !p.distance.trim()) continue
     const force = read(p.force, lang)
@@ -45,13 +49,13 @@ export function calculate({ span, uniform, points }: Beam, lang: string) {
     total = total.plus(force)
     aboutA = aboutA.plus(force.times(x))
     aboutB = aboutB.plus(force.times(length.minus(x)))
-    positions.push(x.div(length).toNumber())
+    const position = x.div(length).toNumber()
+    loads.set(position, force.plus(loads.get(position) ?? 0))
   }
   if (total.isZero()) return { kind: "empty" } as const
   return {
     kind: "valid",
-    length,
-    positions,
+    loads,
     distributed: w.gt(0),
     total,
     aboutA,
@@ -62,8 +66,9 @@ export function calculate({ span, uniform, points }: Beam, lang: string) {
 }
 export type Result = Extract<ReturnType<typeof calculate>, { kind: "valid" }>
 export function format(n: Decimal, lang: string) {
-  if (n.e < -6 || n.e > 14) return n.toSignificantDigits(10).toExponential()
-  return n
+  const rounded = n.toSignificantDigits(10)
+  if (rounded.e < -6 || rounded.e > 14) return rounded.toExponential()
+  return rounded
     .toNumber()
     .toLocaleString(lang, { maximumSignificantDigits: 10, useGrouping: false })
 }
