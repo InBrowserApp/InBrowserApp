@@ -768,6 +768,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bond-yield-calculator",
   },
   {
+    category: "math",
+    name: "책등 너비 계산기",
+    slug: "book-spine-width-calculator",
+  },
+  {
     category: "web",
     name: "북마크 HTML 생성기",
     slug: "bookmarks-html-generator",

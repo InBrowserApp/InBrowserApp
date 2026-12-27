@@ -768,6 +768,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bond-yield-calculator",
   },
   {
+    category: "math",
+    name: "Calcul de l’épaisseur du dos d’un livre",
+    slug: "book-spine-width-calculator",
+  },
+  {
     category: "web",
     name: "Générateur HTML de favoris",
     slug: "bookmarks-html-generator",

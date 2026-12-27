@@ -768,6 +768,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bond-yield-calculator",
   },
   {
+    category: "math",
+    name: "किताब की रीढ़ की चौड़ाई कैलकुलेटर",
+    slug: "book-spine-width-calculator",
+  },
+  {
     category: "web",
     name: "बुकमार्क HTML जनरेटर",
     slug: "bookmarks-html-generator",

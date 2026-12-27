@@ -14078,6 +14078,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "book-spine-width-calculator",
+    language: "ar",
+  },
+  {
+    slug: "book-spine-width-calculator",
+    language: "de",
+  },
+  {
+    slug: "book-spine-width-calculator",
+    language: "en",
+  },
+  {
+    slug: "book-spine-width-calculator",
+    language: "es",
+  },
+  {
+    slug: "book-spine-width-calculator",
+    language: "fr",
+  },
+  {
+    slug: "book-spine-width-calculator",
+    language: "he",
+  },
+  {
+    slug: "book-spine-width-calculator",
+    language: "hi",
+  },
+  {
+    slug: "book-spine-width-calculator",
+    language: "id",
+  },
+  {
+    slug: "book-spine-width-calculator",
+    language: "it",
+  },
+  {
+    slug: "book-spine-width-calculator",
+    language: "ja",
+  },
+  {
+    slug: "book-spine-width-calculator",
+    language: "ko",
+  },
+  {
+    slug: "book-spine-width-calculator",
+    language: "ms",
+  },
+  {
+    slug: "book-spine-width-calculator",
+    language: "nl",
+  },
+  {
+    slug: "book-spine-width-calculator",
+    language: "no",
+  },
+  {
+    slug: "book-spine-width-calculator",
+    language: "pl",
+  },
+  {
+    slug: "book-spine-width-calculator",
+    language: "pt",
+  },
+  {
+    slug: "book-spine-width-calculator",
+    language: "ru",
+  },
+  {
+    slug: "book-spine-width-calculator",
+    language: "sv",
+  },
+  {
+    slug: "book-spine-width-calculator",
+    language: "th",
+  },
+  {
+    slug: "book-spine-width-calculator",
+    language: "tr",
+  },
+  {
+    slug: "book-spine-width-calculator",
+    language: "vi",
+  },
+  {
+    slug: "book-spine-width-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "book-spine-width-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "bookmarks-html-generator",
     language: "ar",
   },

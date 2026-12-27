@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de ancho de lomo",
+  "description": "Calcula el ancho del lomo de un libro de tapa blanda y el tamaño completo de cubierta con sangrado. Usa opciones de papel KDP, grosor de hoja o páginas por pulgada y descarga una guía SVG a escala."
+}

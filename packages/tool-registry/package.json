@@ -160,6 +160,7 @@
     "@tool/body-surface-area-calculator": "workspace:*",
     "@tool/bolt-circle-calculator": "workspace:*",
     "@tool/bond-yield-calculator": "workspace:*",
+    "@tool/book-spine-width-calculator": "workspace:*",
     "@tool/bookmarks-html-generator": "workspace:*",
     "@tool/bookmarks-to-csv-converter": "workspace:*",
     "@tool/borehole-log-generator": "workspace:*",

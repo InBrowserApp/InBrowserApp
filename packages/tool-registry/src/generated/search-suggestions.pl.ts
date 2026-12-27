@@ -768,6 +768,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bond-yield-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator grubości grzbietu książki",
+    slug: "book-spine-width-calculator",
+  },
+  {
     category: "web",
     name: "Generator zakładek HTML",
     slug: "bookmarks-html-generator",

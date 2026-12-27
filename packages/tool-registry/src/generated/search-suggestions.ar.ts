@@ -768,6 +768,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bond-yield-calculator",
   },
   {
+    category: "math",
+    name: "حاسبة عرض كعب الكتاب",
+    slug: "book-spine-width-calculator",
+  },
+  {
     category: "web",
     name: "منشئ ملف HTML للإشارات المرجعية",
     slug: "bookmarks-html-generator",

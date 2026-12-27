@@ -768,6 +768,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bond-yield-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator Lebar Tulang Buku",
+    slug: "book-spine-width-calculator",
+  },
+  {
     category: "web",
     name: "Penjana HTML Penanda Halaman",
     slug: "bookmarks-html-generator",
