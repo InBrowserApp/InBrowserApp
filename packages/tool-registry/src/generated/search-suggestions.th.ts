@@ -303,6 +303,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "area-calculator",
   },
   {
+    category: "science",
+    name: "เครื่องคำนวณโมเมนต์ความเฉื่อยของพื้นที่",
+    slug: "area-moment-of-inertia-calculator",
+  },
+  {
     category: "crypto",
     name: "แฮชรหัสผ่านด้วย Argon2",
     slug: "argon2-hash-password",

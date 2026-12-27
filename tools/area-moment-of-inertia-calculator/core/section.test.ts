@@ -7,8 +7,8 @@ describe("centroidal section properties", () => {
     const a = properties("rectangle", d)
     const b = properties("rectangle", { ...d, width: 100, height: 50 })
     expect(a.area).toBe(5000)
-    expect(a.ix).toBeCloseTo(50 * 100 ** 3 / 12)
-    expect(a.iy).toBeCloseTo(100 * 50 ** 3 / 12)
+    expect(a.ix).toBeCloseTo((50 * 100 ** 3) / 12)
+    expect(a.iy).toBeCloseTo((100 * 50 ** 3) / 12)
     expect(a.sx).toBe(b.sy)
     expect(a.sy).toBe(b.sx)
   })
@@ -28,7 +28,7 @@ describe("centroidal section properties", () => {
     for (const shape of ["circle", "pipe"] as const) {
       const result = properties(shape, d)
       const inner = shape === "circle" ? 0 : 54
-      expect(result.ix).toBeCloseTo(Math.PI * (60 ** 4 - inner ** 4) / 64)
+      expect(result.ix).toBeCloseTo((Math.PI * (60 ** 4 - inner ** 4)) / 64)
       expect(result.ix).toBe(result.iy)
     }
   })
@@ -39,11 +39,24 @@ describe("centroidal section properties", () => {
     expect(properties("beam", { ...d, flange: 50 }).error).toBe("flangeError")
   })
   it("converts localized dimensions and ignores unused inputs", () => {
-    const input = { ...example("mm","de"), width: "25,4", wall: "" }
+    const input = { ...example("mm", "de"), width: "25,4", wall: "" }
     const converted = convert(input, "mm", "in", "de")
     expect(converted.width).toBe("1")
-    expect(calculate("rectangle",converted,"de")).toHaveProperty("ix")
-    expect(calculate("box",converted,"de")).toEqual({error:"empty"})
-    expect(calculate("rectangle",{...input, width:"0"},"de")).toEqual({field:"width", error:"positive"})
+    expect(calculate("rectangle", converted, "de")).toHaveProperty("ix")
+    expect(calculate("box", converted, "de")).toEqual({ error: "empty" })
+    expect(calculate("rectangle", { ...input, width: "0" }, "de")).toEqual({
+      field: "width",
+      error: "positive",
+    })
+  })
+})
+
+it("normalizes full-width input and rejects overflow in fourth powers", () => {
+  const sample = example("mm", "ja")
+  expect(
+    calculate("circle", { ...sample, diameter: "６０．０" }, "ja")
+  ).toHaveProperty("b", 60)
+  expect(calculate("circle", { ...sample, diameter: "1e90" }, "ja")).toEqual({
+    error: "range",
   })
 })

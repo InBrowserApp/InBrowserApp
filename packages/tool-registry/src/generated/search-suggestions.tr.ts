@@ -303,6 +303,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "area-calculator",
   },
   {
+    category: "science",
+    name: "Alan Atalet Momenti Hesaplayıcı",
+    slug: "area-moment-of-inertia-calculator",
+  },
+  {
     category: "crypto",
     name: "Argon2 Parola Hash Oluşturucu",
     slug: "argon2-hash-password",

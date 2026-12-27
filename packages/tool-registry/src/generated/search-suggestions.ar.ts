@@ -303,6 +303,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "area-calculator",
   },
   {
+    category: "science",
+    name: "حاسبة عزم القصور الذاتي للمساحة",
+    slug: "area-moment-of-inertia-calculator",
+  },
+  {
     category: "crypto",
     name: "تجزئة كلمة مرور Argon2",
     slug: "argon2-hash-password",

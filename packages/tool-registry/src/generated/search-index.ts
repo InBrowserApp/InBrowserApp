@@ -7841,6 +7841,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "area-moment-of-inertia-calculator",
+    category: "science",
+    icon: "ruler",
+    tags: [
+      "area moment of inertia",
+      "second moment of area",
+      "elastic section modulus",
+      "beam cross section",
+      "rectangular tube",
+      "I-beam",
+      "Ix",
+      "Iy",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة عزم القصور الذاتي للمساحة",
+        description:
+          "احسب عزمي المساحة الثانيين Ix وIy ومعاملي المقطع المرنين ومساحة المستطيلات والأنابيب والدوائر والكمرات ذات المقطع I. تحقق من المحورين في رسم تفاعلي.",
+      },
+      de: {
+        name: "Flächenträgheitsmoment-Rechner",
+        description:
+          "Berechne Flächenträgheitsmomente (Ix und Iy), elastische Widerstandsmomente und Flächen von Rechtecken, Rohren, Kreisen und I-Profilen. Prüfe beide Achsen in einer interaktiven Zeichnung.",
+      },
+      en: {
+        name: "Area Moment of Inertia Calculator",
+        description:
+          "Calculate the second moment of area (Ix and Iy), elastic section moduli and area of rectangles, tubes, circles and I-beams. Check both axes on a live diagram.",
+      },
+      es: {
+        name: "Calculadora del momento de inercia de área",
+        description:
+          "Calcula los momentos de inercia de área (Ix e Iy), los módulos resistentes elásticos y las áreas de rectángulos, tubos, círculos y perfiles en I. Comprueba ambos ejes en un diagrama interactivo.",
+      },
+      fr: {
+        name: "Calculateur de moment quadratique",
+        description:
+          "Calculez les moments quadratiques (Ix et Iy), les modules de flexion élastiques et les aires des rectangles, tubes, disques et profilés en I. Vérifiez les deux axes sur un schéma interactif.",
+      },
+      he: {
+        name: "מחשבון מומנט אינרציה של שטח",
+        description:
+          "חישוב מומנטי האינרציה של השטח Ix ו-Iy, מומנטי ההתנגדות האלסטיים והשטח של מלבנים, צינורות, עיגולים וקורות I. בדקו את שני הצירים בתרשים שמתעדכן בזמן אמת.",
+      },
+      hi: {
+        name: "क्षेत्रफल का द्वितीय आघूर्ण कैलकुलेटर",
+        description:
+          "आयत, खोखले खंड, वृत्त और I-बीम के क्षेत्रफल का द्वितीय आघूर्ण (Ix और Iy), प्रत्यास्थ खंड मापांक और क्षेत्रफल निकालें। चित्र में दोनों अक्ष देखें।",
+      },
+      id: {
+        name: "Kalkulator Momen Inersia Penampang",
+        description:
+          "Hitung momen inersia penampang (Ix dan Iy), modulus penampang elastis, dan luas persegi panjang, tabung, lingkaran, serta balok I. Periksa kedua sumbu pada gambar langsung.",
+      },
+      it: {
+        name: "Calcolatore del momento d’inerzia della sezione",
+        description:
+          "Calcola i momenti d’inerzia della sezione (Ix e Iy), i moduli di resistenza elastici e le aree di rettangoli, tubi, cerchi e profili a I. Verifica entrambi gli assi nel diagramma interattivo.",
+      },
+      ja: {
+        name: "断面二次モーメント計算機",
+        description:
+          "長方形、角パイプ、円、円管、I形鋼の断面二次モーメント（Ix と Iy）、弾性断面係数、面積を計算します。図で両軸を確認できます。",
+      },
+      ko: {
+        name: "단면 2차 모멘트 계산기",
+        description:
+          "직사각형, 각관, 원, 원형 관과 I형 보의 단면 2차 모멘트(Ix와 Iy), 탄성 단면계수와 면적을 계산하고 그림에서 두 축을 확인합니다.",
+      },
+      ms: {
+        name: "Kalkulator Momen Kedua Luas",
+        description:
+          "Hitung momen kedua luas (Ix dan Iy), modulus keratan elastik dan luas segi empat tepat, tiub, bulatan dan rasuk I. Semak kedua-dua paksi pada rajah langsung.",
+      },
+      nl: {
+        name: "Oppervlaktetraagheidsmoment berekenen",
+        description:
+          "Bereken de oppervlaktetraagheidsmomenten (Ix en Iy), elastische weerstandsmomenten en oppervlakten van rechthoeken, buizen, cirkels en I-profielen. Bekijk beide assen in een interactief diagram.",
+      },
+      no: {
+        name: "Beregn arealtreghetsmoment",
+        description:
+          "Beregn arealtreghetsmomentene (Ix og Iy), elastiske motstandsmomenter og arealer for rektangler, rør, sirkler og I-bjelker. Se begge aksene i en interaktiv tegning.",
+      },
+      pl: {
+        name: "Kalkulator momentu bezwładności przekroju",
+        description:
+          "Oblicz momenty bezwładności przekroju Ix i Iy, sprężyste wskaźniki wytrzymałości i pole prostokątów, rur, kół oraz dwuteowników. Sprawdź obie osie na aktualizowanym rysunku.",
+      },
+      pt: {
+        name: "Calculadora de momento de inércia de área",
+        description:
+          "Calcule os momentos de inércia de área (Ix e Iy), os módulos de resistência elásticos e as áreas de retângulos, tubos, círculos e perfis em I. Confira os dois eixos em um diagrama interativo.",
+      },
+      ru: {
+        name: "Калькулятор момента инерции сечения",
+        description:
+          "Рассчитайте моменты инерции сечения Ix и Iy, упругие моменты сопротивления и площадь прямоугольников, труб, кругов и двутавров. Проверьте обе оси на интерактивном чертеже.",
+      },
+      sv: {
+        name: "Beräkna yttröghetsmoment",
+        description:
+          "Beräkna yttröghetsmoment (Ix och Iy), elastiska böjmotstånd och areor för rektanglar, rör, cirklar och I-balkar. Granska båda axlarna i en interaktiv bild.",
+      },
+      th: {
+        name: "เครื่องคำนวณโมเมนต์ความเฉื่อยของพื้นที่",
+        description:
+          "คำนวณโมเมนต์ความเฉื่อยของพื้นที่ (Ix และ Iy) โมดูลัสหน้าตัดยืดหยุ่น และพื้นที่ของสี่เหลี่ยม ท่อ วงกลม และคานรูปตัว I พร้อมดูทั้งสองแกนในภาพ",
+      },
+      tr: {
+        name: "Alan Atalet Momenti Hesaplayıcı",
+        description:
+          "Dikdörtgenlerin, boruların, dairelerin ve I kirişlerin alan atalet momentlerini Ix ve Iy, elastik kesit modüllerini ve alanlarını hesaplayın. Her iki ekseni canlı çizimde kontrol edin.",
+      },
+      vi: {
+        name: "Công cụ tính mô men quán tính tiết diện",
+        description:
+          "Tính mô men quán tính tiết diện (Ix và Iy), mô đun chống uốn đàn hồi và diện tích của hình chữ nhật, ống, hình tròn và dầm chữ I. Xem cả hai trục trên hình minh họa.",
+      },
+      "zh-CN": {
+        name: "截面惯性矩计算器",
+        description:
+          "计算矩形、矩形管、圆形、圆管和工字梁的截面惯性矩（Ix 和 Iy）、弹性截面模量及面积，并在实时图示中查看两条轴。",
+      },
+      "zh-TW": {
+        name: "斷面慣性矩計算機",
+        description:
+          "計算矩形、矩形管、圓形、圓管及工字梁的斷面慣性矩（Ix 和 Iy）、彈性斷面模數與面積，並在即時圖示中查看兩軸。",
+      },
+    },
+  },
+  {
     slug: "argon2-hash-password",
     category: "crypto",
     icon: "lock",
