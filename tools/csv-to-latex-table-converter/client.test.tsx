@@ -115,3 +115,8 @@ test("keeps pasted rows when hydration finishes and alignment changes", () => {
   expect(code()).toContain("{rr}")
   expect(code()).toContain("Gold & \\texttt{\\char34}hello\\texttt{\\char34}")
 })
+
+test("keeps repeated quotation marks distinct", () => {
+  expect(format([["3''", "``code``"]], defaults)).toContain("3'{}'")
+  expect(format([["``code``"]], defaults)).toContain("`{}`code`{}`")
+})

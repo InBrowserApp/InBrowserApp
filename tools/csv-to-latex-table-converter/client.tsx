@@ -121,7 +121,7 @@ export default function CsvToLatexTable({
           id={id}
           value={source}
           onChange={(e) => edit(e.currentTarget.value)}
-          dir="ltr"
+          dir={source ? "ltr" : undefined}
           spellCheck={false}
           placeholder={m.placeholder}
           aria-invalid={!!error}
@@ -216,7 +216,7 @@ export default function CsvToLatexTable({
         <Textarea
           id={id + "output"}
           readOnly
-          dir="ltr"
+          dir={table ? "ltr" : undefined}
           spellCheck={false}
           placeholder={m.empty}
           value={table}
