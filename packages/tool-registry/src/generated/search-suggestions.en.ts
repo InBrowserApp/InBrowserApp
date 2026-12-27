@@ -918,6 +918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bvh-viewer",
   },
   {
+    category: "math",
+    name: "Cabinet Door Size Calculator",
+    slug: "cabinet-door-size-calculator",
+  },
+  {
     category: "3d-cad",
     name: "2D CAD Measurement",
     slug: "cad-measurement",

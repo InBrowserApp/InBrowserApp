@@ -918,6 +918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bvh-viewer",
   },
   {
+    category: "math",
+    name: "מחשבון מידות לדלת ארון",
+    slug: "cabinet-door-size-calculator",
+  },
+  {
     category: "3d-cad",
     name: "מדידה בשרטוטי CAD דו־ממדיים",
     slug: "cad-measurement",

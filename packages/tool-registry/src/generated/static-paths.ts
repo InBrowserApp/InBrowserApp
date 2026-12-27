@@ -16838,6 +16838,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "cabinet-door-size-calculator",
+    language: "ar",
+  },
+  {
+    slug: "cabinet-door-size-calculator",
+    language: "de",
+  },
+  {
+    slug: "cabinet-door-size-calculator",
+    language: "en",
+  },
+  {
+    slug: "cabinet-door-size-calculator",
+    language: "es",
+  },
+  {
+    slug: "cabinet-door-size-calculator",
+    language: "fr",
+  },
+  {
+    slug: "cabinet-door-size-calculator",
+    language: "he",
+  },
+  {
+    slug: "cabinet-door-size-calculator",
+    language: "hi",
+  },
+  {
+    slug: "cabinet-door-size-calculator",
+    language: "id",
+  },
+  {
+    slug: "cabinet-door-size-calculator",
+    language: "it",
+  },
+  {
+    slug: "cabinet-door-size-calculator",
+    language: "ja",
+  },
+  {
+    slug: "cabinet-door-size-calculator",
+    language: "ko",
+  },
+  {
+    slug: "cabinet-door-size-calculator",
+    language: "ms",
+  },
+  {
+    slug: "cabinet-door-size-calculator",
+    language: "nl",
+  },
+  {
+    slug: "cabinet-door-size-calculator",
+    language: "no",
+  },
+  {
+    slug: "cabinet-door-size-calculator",
+    language: "pl",
+  },
+  {
+    slug: "cabinet-door-size-calculator",
+    language: "pt",
+  },
+  {
+    slug: "cabinet-door-size-calculator",
+    language: "ru",
+  },
+  {
+    slug: "cabinet-door-size-calculator",
+    language: "sv",
+  },
+  {
+    slug: "cabinet-door-size-calculator",
+    language: "th",
+  },
+  {
+    slug: "cabinet-door-size-calculator",
+    language: "tr",
+  },
+  {
+    slug: "cabinet-door-size-calculator",
+    language: "vi",
+  },
+  {
+    slug: "cabinet-door-size-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "cabinet-door-size-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "cad-measurement",
     language: "ar",
   },
