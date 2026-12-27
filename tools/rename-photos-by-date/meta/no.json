@@ -1,0 +1,4 @@
+{
+  "name": "Gi bilder nye navn etter opptaksdato",
+  "description": "Gi flere bilder nye navn etter EXIF-dato og -klokkeslett. Se gjennom sorterbare filnavn og last ned originalene med nye navn som ZIP uten å laste opp bildene."
+}

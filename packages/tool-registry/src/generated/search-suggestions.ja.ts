@@ -5848,6 +5848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "remove-powerpoint-notes",
   },
   {
+    category: "image",
+    name: "撮影日時で写真の名前を変更",
+    slug: "rename-photos-by-date",
+  },
+  {
     category: "finance",
     name: "家賃予算計算機",
     slug: "rent-affordability-calculator",

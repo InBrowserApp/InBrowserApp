@@ -1176,6 +1176,7 @@
     "@tool/remove-pdf-annotations": "workspace:*",
     "@tool/remove-pdf-owner-password": "workspace:*",
     "@tool/remove-powerpoint-notes": "workspace:*",
+    "@tool/rename-photos-by-date": "workspace:*",
     "@tool/rent-affordability-calculator": "workspace:*",
     "@tool/rental-yield-calculator": "workspace:*",
     "@tool/reorder-point-calculator": "workspace:*",

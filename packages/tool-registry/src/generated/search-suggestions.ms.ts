@@ -5848,6 +5848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "remove-powerpoint-notes",
   },
   {
+    category: "image",
+    name: "Namakan Semula Foto Mengikut Tarikh Diambil",
+    slug: "rename-photos-by-date",
+  },
+  {
     category: "finance",
     name: "Kalkulator Kemampuan Sewa",
     slug: "rent-affordability-calculator",

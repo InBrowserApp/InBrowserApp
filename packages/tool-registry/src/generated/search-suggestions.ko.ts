@@ -5848,6 +5848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "remove-powerpoint-notes",
   },
   {
+    category: "image",
+    name: "촬영 날짜로 사진 이름 바꾸기",
+    slug: "rename-photos-by-date",
+  },
+  {
     category: "finance",
     name: "월세 부담 가능액 계산기",
     slug: "rent-affordability-calculator",

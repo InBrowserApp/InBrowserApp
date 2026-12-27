@@ -1,0 +1,4 @@
+{
+  "name": "Foto’s hernoemen op opnamedatum",
+  "description": "Hernoem foto’s in batches op basis van EXIF-datum en -tijd. Bekijk sorteerbare bestandsnamen en download hernoemde originelen als ZIP zonder foto’s te uploaden."
+}

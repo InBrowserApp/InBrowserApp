@@ -157339,6 +157339,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "rename-photos-by-date",
+    category: "image",
+    icon: "camera",
+    tags: [
+      "rename photos",
+      "date taken",
+      "EXIF renamer",
+      "photo organizer",
+      "DateTimeOriginal",
+      "bulk rename",
+      "timestamp",
+      "ZIP",
+    ],
+    locales: {
+      ar: {
+        name: "إعادة تسمية الصور حسب تاريخ الالتقاط",
+        description:
+          "أعد تسمية الصور دفعة واحدة حسب تاريخ ووقت EXIF. عاين أسماء قابلة للترتيب وحل التعارضات ونزّل ملف ZIP للنسخ المعاد تسميتها دون رفع صورك.",
+      },
+      de: {
+        name: "Fotos nach Aufnahmedatum umbenennen",
+        description:
+          "Fotos anhand von EXIF-Datum und Uhrzeit stapelweise umbenennen. Sortierbare Dateinamen prüfen und umbenannte Originale als ZIP herunterladen, ohne Fotos hochzuladen.",
+      },
+      en: {
+        name: "Rename Photos by Date Taken",
+        description:
+          "Batch rename photos by EXIF date and time. Preview sortable filenames, resolve duplicates and download a ZIP of renamed originals without uploading your photos.",
+      },
+      es: {
+        name: "Renombrar fotos por fecha de captura",
+        description:
+          "Renombra fotos por lotes según la fecha y hora EXIF. Revisa nombres ordenables y descarga los originales renombrados en un ZIP sin subir tus fotos.",
+      },
+      fr: {
+        name: "Renommer les photos par date de prise de vue",
+        description:
+          "Renommez des photos par lot selon la date et l’heure EXIF. Vérifiez les noms triables et téléchargez les originaux renommés dans un ZIP sans envoyer vos photos.",
+      },
+      he: {
+        name: "שינוי שמות תמונות לפי תאריך הצילום",
+        description:
+          "שינוי שמות תמונות בקבוצה לפי תאריך ושעת EXIF. הציגו שמות למיון, פתרו כפילויות והורידו ZIP של קובצי המקור ששמם שונה בלי להעלות את התמונות.",
+      },
+      hi: {
+        name: "तस्वीरों के नाम खींचने की तारीख से बदलें",
+        description:
+          "EXIF की तारीख और समय से तस्वीरों के नाम एक साथ बदलें। क्रम में लगने वाले नाम देखें, डुप्लिकेट सुलझाएं और बिना अपलोड किए ZIP डाउनलोड करें।",
+      },
+      id: {
+        name: "Ubah Nama Foto Berdasarkan Tanggal Pengambilan",
+        description:
+          "Ubah nama foto sekaligus berdasarkan tanggal dan waktu EXIF. Pratinjau nama yang dapat diurutkan, tangani duplikat, dan unduh ZIP tanpa mengunggah foto.",
+      },
+      it: {
+        name: "Rinominare foto per data di scatto",
+        description:
+          "Rinomina foto in gruppo usando data e ora EXIF. Controlla i nomi ordinabili e scarica gli originali rinominati in uno ZIP senza caricare le foto.",
+      },
+      ja: {
+        name: "撮影日時で写真の名前を変更",
+        description:
+          "EXIF の撮影日時を使って写真の名前を一括変更。並べ替えやすいファイル名を確認し、重複を解決して ZIP をダウンロードできます。写真のアップロードは不要です。",
+      },
+      ko: {
+        name: "촬영 날짜로 사진 이름 바꾸기",
+        description:
+          "EXIF 촬영 날짜와 시간으로 사진 이름을 일괄 변경합니다. 정렬 가능한 파일 이름을 미리 보고 중복을 해결한 다음 사진을 업로드하지 않고 ZIP을 다운로드하세요.",
+      },
+      ms: {
+        name: "Namakan Semula Foto Mengikut Tarikh Diambil",
+        description:
+          "Namakan semula foto secara berkelompok mengikut tarikh dan masa EXIF. Pratonton nama fail yang boleh disusun, selesaikan nama pendua dan muat turun ZIP asal yang dinamakan semula tanpa memuat naik foto.",
+      },
+      nl: {
+        name: "Foto’s hernoemen op opnamedatum",
+        description:
+          "Hernoem foto’s in batches op basis van EXIF-datum en -tijd. Bekijk sorteerbare bestandsnamen en download hernoemde originelen als ZIP zonder foto’s te uploaden.",
+      },
+      no: {
+        name: "Gi bilder nye navn etter opptaksdato",
+        description:
+          "Gi flere bilder nye navn etter EXIF-dato og -klokkeslett. Se gjennom sorterbare filnavn og last ned originalene med nye navn som ZIP uten å laste opp bildene.",
+      },
+      pl: {
+        name: "Zmiana nazw zdjęć według daty wykonania",
+        description:
+          "Zmień nazwy zdjęć zbiorczo według daty i godziny EXIF. Sprawdź nazwy umożliwiające sortowanie, rozwiąż konflikty i pobierz ZIP z oryginałami pod nowymi nazwami bez przesyłania zdjęć.",
+      },
+      pt: {
+        name: "Renomear fotos pela data de captura",
+        description:
+          "Renomeie fotos em lote pela data e hora EXIF. Confira nomes ordenáveis e baixe os originais renomeados em um ZIP sem enviar suas fotos.",
+      },
+      ru: {
+        name: "Переименование фотографий по дате съёмки",
+        description:
+          "Переименуйте фотографии по дате и времени EXIF. Проверьте имена для сортировки, устраните совпадения и скачайте ZIP с переименованными оригиналами без загрузки фотографий.",
+      },
+      sv: {
+        name: "Byt namn på foton efter fotograferingsdatum",
+        description:
+          "Byt namn på flera foton efter EXIF-datum och tid. Granska sorterbara filnamn och ladda ner originalen med nya namn som ZIP utan att ladda upp fotona.",
+      },
+      th: {
+        name: "เปลี่ยนชื่อรูปภาพตามวันที่ถ่าย",
+        description:
+          "เปลี่ยนชื่อรูปภาพเป็นชุดตามวันที่และเวลา EXIF ดูตัวอย่างชื่อที่จัดเรียงได้ จัดการชื่อซ้ำ และดาวน์โหลด ZIP โดยไม่ต้องอัปโหลดรูปภาพ",
+      },
+      tr: {
+        name: "Fotoğrafları Çekim Tarihine Göre Yeniden Adlandır",
+        description:
+          "Fotoğrafları EXIF tarihine ve saatine göre toplu yeniden adlandırın. Sıralanabilir dosya adlarını önizleyin, çakışmaları giderin ve fotoğraflarınızı yüklemeden yeniden adlandırılmış orijinalleri ZIP olarak indirin.",
+      },
+      vi: {
+        name: "Đổi tên ảnh theo ngày chụp",
+        description:
+          "Đổi tên hàng loạt ảnh theo ngày giờ EXIF. Xem trước tên có thể sắp xếp, xử lý tên trùng và tải ZIP mà không cần tải ảnh lên.",
+      },
+      "zh-CN": {
+        name: "按拍摄日期重命名照片",
+        description:
+          "按 EXIF 拍摄日期和时间批量重命名照片。预览可排序的文件名，处理重名并下载 ZIP，无需上传照片。",
+      },
+      "zh-TW": {
+        name: "依拍攝日期重新命名照片",
+        description:
+          "依 EXIF 拍攝日期和時間批次重新命名照片。預覽可排序的檔名、處理重複名稱並下載 ZIP，無須上傳照片。",
+      },
+    },
+    relatedGroups: ["image-metadata"],
+    relatedTools: [
+      "batch-file-renamer",
+      "exif-viewer",
+      "exif-to-csv-converter",
+      "photo-date-stamp",
+      "image-metadata-cleaner",
+    ],
+  },
+  {
     slug: "rent-affordability-calculator",
     category: "finance",
     icon: "house",
@@ -365709,6 +365849,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "pptx-to-markdown-converter",
       "pptx-compressor",
       "ppt-to-pptx-converter",
+    ],
+  },
+  "rename-photos-by-date": {
+    slug: "rename-photos-by-date",
+    category: "image",
+    icon: "camera",
+    tags: [
+      "rename photos",
+      "date taken",
+      "EXIF renamer",
+      "photo organizer",
+      "DateTimeOriginal",
+      "bulk rename",
+      "timestamp",
+      "ZIP",
+    ],
+    locales: {
+      ar: {
+        name: "إعادة تسمية الصور حسب تاريخ الالتقاط",
+        description:
+          "أعد تسمية الصور دفعة واحدة حسب تاريخ ووقت EXIF. عاين أسماء قابلة للترتيب وحل التعارضات ونزّل ملف ZIP للنسخ المعاد تسميتها دون رفع صورك.",
+      },
+      de: {
+        name: "Fotos nach Aufnahmedatum umbenennen",
+        description:
+          "Fotos anhand von EXIF-Datum und Uhrzeit stapelweise umbenennen. Sortierbare Dateinamen prüfen und umbenannte Originale als ZIP herunterladen, ohne Fotos hochzuladen.",
+      },
+      en: {
+        name: "Rename Photos by Date Taken",
+        description:
+          "Batch rename photos by EXIF date and time. Preview sortable filenames, resolve duplicates and download a ZIP of renamed originals without uploading your photos.",
+      },
+      es: {
+        name: "Renombrar fotos por fecha de captura",
+        description:
+          "Renombra fotos por lotes según la fecha y hora EXIF. Revisa nombres ordenables y descarga los originales renombrados en un ZIP sin subir tus fotos.",
+      },
+      fr: {
+        name: "Renommer les photos par date de prise de vue",
+        description:
+          "Renommez des photos par lot selon la date et l’heure EXIF. Vérifiez les noms triables et téléchargez les originaux renommés dans un ZIP sans envoyer vos photos.",
+      },
+      he: {
+        name: "שינוי שמות תמונות לפי תאריך הצילום",
+        description:
+          "שינוי שמות תמונות בקבוצה לפי תאריך ושעת EXIF. הציגו שמות למיון, פתרו כפילויות והורידו ZIP של קובצי המקור ששמם שונה בלי להעלות את התמונות.",
+      },
+      hi: {
+        name: "तस्वीरों के नाम खींचने की तारीख से बदलें",
+        description:
+          "EXIF की तारीख और समय से तस्वीरों के नाम एक साथ बदलें। क्रम में लगने वाले नाम देखें, डुप्लिकेट सुलझाएं और बिना अपलोड किए ZIP डाउनलोड करें।",
+      },
+      id: {
+        name: "Ubah Nama Foto Berdasarkan Tanggal Pengambilan",
+        description:
+          "Ubah nama foto sekaligus berdasarkan tanggal dan waktu EXIF. Pratinjau nama yang dapat diurutkan, tangani duplikat, dan unduh ZIP tanpa mengunggah foto.",
+      },
+      it: {
+        name: "Rinominare foto per data di scatto",
+        description:
+          "Rinomina foto in gruppo usando data e ora EXIF. Controlla i nomi ordinabili e scarica gli originali rinominati in uno ZIP senza caricare le foto.",
+      },
+      ja: {
+        name: "撮影日時で写真の名前を変更",
+        description:
+          "EXIF の撮影日時を使って写真の名前を一括変更。並べ替えやすいファイル名を確認し、重複を解決して ZIP をダウンロードできます。写真のアップロードは不要です。",
+      },
+      ko: {
+        name: "촬영 날짜로 사진 이름 바꾸기",
+        description:
+          "EXIF 촬영 날짜와 시간으로 사진 이름을 일괄 변경합니다. 정렬 가능한 파일 이름을 미리 보고 중복을 해결한 다음 사진을 업로드하지 않고 ZIP을 다운로드하세요.",
+      },
+      ms: {
+        name: "Namakan Semula Foto Mengikut Tarikh Diambil",
+        description:
+          "Namakan semula foto secara berkelompok mengikut tarikh dan masa EXIF. Pratonton nama fail yang boleh disusun, selesaikan nama pendua dan muat turun ZIP asal yang dinamakan semula tanpa memuat naik foto.",
+      },
+      nl: {
+        name: "Foto’s hernoemen op opnamedatum",
+        description:
+          "Hernoem foto’s in batches op basis van EXIF-datum en -tijd. Bekijk sorteerbare bestandsnamen en download hernoemde originelen als ZIP zonder foto’s te uploaden.",
+      },
+      no: {
+        name: "Gi bilder nye navn etter opptaksdato",
+        description:
+          "Gi flere bilder nye navn etter EXIF-dato og -klokkeslett. Se gjennom sorterbare filnavn og last ned originalene med nye navn som ZIP uten å laste opp bildene.",
+      },
+      pl: {
+        name: "Zmiana nazw zdjęć według daty wykonania",
+        description:
+          "Zmień nazwy zdjęć zbiorczo według daty i godziny EXIF. Sprawdź nazwy umożliwiające sortowanie, rozwiąż konflikty i pobierz ZIP z oryginałami pod nowymi nazwami bez przesyłania zdjęć.",
+      },
+      pt: {
+        name: "Renomear fotos pela data de captura",
+        description:
+          "Renomeie fotos em lote pela data e hora EXIF. Confira nomes ordenáveis e baixe os originais renomeados em um ZIP sem enviar suas fotos.",
+      },
+      ru: {
+        name: "Переименование фотографий по дате съёмки",
+        description:
+          "Переименуйте фотографии по дате и времени EXIF. Проверьте имена для сортировки, устраните совпадения и скачайте ZIP с переименованными оригиналами без загрузки фотографий.",
+      },
+      sv: {
+        name: "Byt namn på foton efter fotograferingsdatum",
+        description:
+          "Byt namn på flera foton efter EXIF-datum och tid. Granska sorterbara filnamn och ladda ner originalen med nya namn som ZIP utan att ladda upp fotona.",
+      },
+      th: {
+        name: "เปลี่ยนชื่อรูปภาพตามวันที่ถ่าย",
+        description:
+          "เปลี่ยนชื่อรูปภาพเป็นชุดตามวันที่และเวลา EXIF ดูตัวอย่างชื่อที่จัดเรียงได้ จัดการชื่อซ้ำ และดาวน์โหลด ZIP โดยไม่ต้องอัปโหลดรูปภาพ",
+      },
+      tr: {
+        name: "Fotoğrafları Çekim Tarihine Göre Yeniden Adlandır",
+        description:
+          "Fotoğrafları EXIF tarihine ve saatine göre toplu yeniden adlandırın. Sıralanabilir dosya adlarını önizleyin, çakışmaları giderin ve fotoğraflarınızı yüklemeden yeniden adlandırılmış orijinalleri ZIP olarak indirin.",
+      },
+      vi: {
+        name: "Đổi tên ảnh theo ngày chụp",
+        description:
+          "Đổi tên hàng loạt ảnh theo ngày giờ EXIF. Xem trước tên có thể sắp xếp, xử lý tên trùng và tải ZIP mà không cần tải ảnh lên.",
+      },
+      "zh-CN": {
+        name: "按拍摄日期重命名照片",
+        description:
+          "按 EXIF 拍摄日期和时间批量重命名照片。预览可排序的文件名，处理重名并下载 ZIP，无需上传照片。",
+      },
+      "zh-TW": {
+        name: "依拍攝日期重新命名照片",
+        description:
+          "依 EXIF 拍攝日期和時間批次重新命名照片。預覽可排序的檔名、處理重複名稱並下載 ZIP，無須上傳照片。",
+      },
+    },
+    relatedGroups: ["image-metadata"],
+    relatedTools: [
+      "batch-file-renamer",
+      "exif-viewer",
+      "exif-to-csv-converter",
+      "photo-date-stamp",
+      "image-metadata-cleaner",
     ],
   },
   "rent-affordability-calculator": {

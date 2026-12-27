@@ -1,0 +1,4 @@
+{
+  "name": "Rename Photos by Date Taken",
+  "description": "Batch rename photos by EXIF date and time. Preview sortable filenames, resolve duplicates and download a ZIP of renamed originals without uploading your photos."
+}

@@ -1509,6 +1509,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "remove-pdf-owner-password": () =>
     import("@tool/remove-pdf-owner-password/page"),
   "remove-powerpoint-notes": () => import("@tool/remove-powerpoint-notes/page"),
+  "rename-photos-by-date": () => import("@tool/rename-photos-by-date/page"),
   "rent-affordability-calculator": () =>
     import("@tool/rent-affordability-calculator/page"),
   "rental-yield-calculator": () => import("@tool/rental-yield-calculator/page"),

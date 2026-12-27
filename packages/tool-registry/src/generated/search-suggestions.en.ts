@@ -5848,6 +5848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "remove-powerpoint-notes",
   },
   {
+    category: "image",
+    name: "Rename Photos by Date Taken",
+    slug: "rename-photos-by-date",
+  },
+  {
     category: "finance",
     name: "Rent Affordability Calculator",
     slug: "rent-affordability-calculator",
