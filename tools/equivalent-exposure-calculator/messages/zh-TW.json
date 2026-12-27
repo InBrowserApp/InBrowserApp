@@ -1,0 +1,17 @@
+{
+  "reference": "參考設定",
+  "target": "新設定",
+  "solve": "計算",
+  "aperture": "光圈",
+  "shutter": "快門速度",
+  "iso": "ISO",
+  "match": "最接近的常用設定",
+  "exact": "計算值",
+  "difference": "亮度差（級）",
+  "ev": "ISO 100 下的參考曝光值",
+  "range": "計算值超出列出的設定範圍，請嘗試調整其他設定。",
+  "reset": "重設",
+  "copy": "複製設定",
+  "copied": "已複製",
+  "failed": "複製失敗"
+}

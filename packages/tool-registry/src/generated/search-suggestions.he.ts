@@ -2118,6 +2118,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "equation-editor",
   },
   {
+    category: "image",
+    name: "מחשבון חשיפה שקולה",
+    slug: "equivalent-exposure-calculator",
+  },
+  {
     category: "diagram",
     name: "עורך תרשימי ישויות וקשרים",
     slug: "er-diagram-editor",

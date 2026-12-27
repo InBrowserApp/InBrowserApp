@@ -1,0 +1,17 @@
+{
+  "reference": "Pengaturan acuan",
+  "target": "Pengaturan baru",
+  "solve": "Hitung",
+  "aperture": "Apertur",
+  "shutter": "Kecepatan rana",
+  "iso": "ISO",
+  "match": "Pengaturan umum terdekat",
+  "exact": "Nilai terhitung",
+  "difference": "Perbedaan kecerahan (stop)",
+  "ev": "EV acuan pada ISO 100",
+  "range": "Nilai terhitung di luar pengaturan yang tersedia. Coba ubah pengaturan lain.",
+  "reset": "Atur ulang",
+  "copy": "Salin pengaturan",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

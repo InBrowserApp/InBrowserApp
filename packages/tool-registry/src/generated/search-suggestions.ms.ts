@@ -2118,6 +2118,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "equation-editor",
   },
   {
+    category: "image",
+    name: "Kalkulator Pendedahan Setara",
+    slug: "equivalent-exposure-calculator",
+  },
+  {
     category: "diagram",
     name: "Penyunting Rajah ER",
     slug: "er-diagram-editor",

@@ -1,0 +1,17 @@
+{
+  "reference": "Referentie",
+  "target": "Nieuwe waarden",
+  "solve": "Berekenen",
+  "aperture": "Diafragma",
+  "shutter": "Sluitertijd",
+  "iso": "ISO",
+  "match": "Dichtstbijzijnde gangbare instelling",
+  "exact": "Berekende waarde",
+  "difference": "Helderheidsverschil (stops)",
+  "ev": "Referentie-EV bij ISO 100",
+  "range": "De berekende waarde valt buiten de beschikbare instellingen. Verander een andere instelling.",
+  "reset": "Herstellen",
+  "copy": "Instellingen kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

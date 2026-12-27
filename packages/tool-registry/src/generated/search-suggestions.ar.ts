@@ -2118,6 +2118,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "equation-editor",
   },
   {
+    category: "image",
+    name: "حاسبة التعريض المكافئ",
+    slug: "equivalent-exposure-calculator",
+  },
+  {
     category: "diagram",
     name: "محرر مخططات الكيانات والعلاقات",
     slug: "er-diagram-editor",

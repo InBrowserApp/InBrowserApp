@@ -1,0 +1,17 @@
+{
+  "reference": "Cài đặt tham chiếu",
+  "target": "Cài đặt mới",
+  "solve": "Tính",
+  "aperture": "Khẩu độ",
+  "shutter": "Tốc độ màn trập",
+  "iso": "ISO",
+  "match": "Cài đặt phổ biến gần nhất",
+  "exact": "Giá trị tính được",
+  "difference": "Chênh lệch độ sáng (stop)",
+  "ev": "EV tham chiếu ở ISO 100",
+  "range": "Giá trị tính được nằm ngoài các cài đặt liệt kê. Hãy thử thay đổi thông số khác.",
+  "reset": "Đặt lại",
+  "copy": "Sao chép cài đặt",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

@@ -2118,6 +2118,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "equation-editor",
   },
   {
+    category: "image",
+    name: "Gleichwertige Belichtung berechnen",
+    slug: "equivalent-exposure-calculator",
+  },
+  {
     category: "diagram",
     name: "ER-Diagramm-Editor",
     slug: "er-diagram-editor",

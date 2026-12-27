@@ -1,0 +1,17 @@
+{
+  "reference": "Tetapan rujukan",
+  "target": "Tetapan baharu",
+  "solve": "Kira",
+  "aperture": "Apertur",
+  "shutter": "Kelajuan pengatup",
+  "iso": "ISO",
+  "match": "Tetapan lazim terdekat",
+  "exact": "Nilai dikira",
+  "difference": "Perbezaan kecerahan (hentian)",
+  "ev": "EV rujukan pada ISO 100",
+  "range": "Nilai dikira di luar tetapan yang disenaraikan. Cuba ubah tetapan lain.",
+  "reset": "Set semula",
+  "copy": "Salin tetapan",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

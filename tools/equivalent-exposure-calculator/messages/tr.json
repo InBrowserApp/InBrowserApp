@@ -1,0 +1,17 @@
+{
+  "reference": "Referans ayarları",
+  "target": "Yeni ayarlar",
+  "solve": "Hesapla",
+  "aperture": "Diyafram",
+  "shutter": "Enstantane",
+  "iso": "ISO",
+  "match": "En yakın yaygın ayar",
+  "exact": "Hesaplanan değer",
+  "difference": "Parlaklık farkı (stop)",
+  "ev": "ISO 100’de referans EV",
+  "range": "Hesaplanan değer listelenen ayarların dışında. Başka bir ayarı değiştirmeyi deneyin.",
+  "reset": "Sıfırla",
+  "copy": "Ayarları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

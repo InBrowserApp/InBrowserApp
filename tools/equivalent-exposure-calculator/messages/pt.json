@@ -1,0 +1,17 @@
+{
+  "reference": "Ajustes de referência",
+  "target": "Novos ajustes",
+  "solve": "Calcular",
+  "aperture": "Abertura",
+  "shutter": "Velocidade do obturador",
+  "iso": "ISO",
+  "match": "Ajuste comum mais próximo",
+  "exact": "Valor calculado",
+  "difference": "Diferença de brilho (pontos)",
+  "ev": "EV de referência em ISO 100",
+  "range": "O valor calculado está fora dos ajustes disponíveis. Tente alterar outro ajuste.",
+  "reset": "Redefinir",
+  "copy": "Copiar ajustes",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

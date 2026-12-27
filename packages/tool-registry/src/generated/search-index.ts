@@ -55230,6 +55230,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "equivalent-exposure-calculator",
+    category: "image",
+    icon: "camera",
+    tags: [
+      "equivalent exposure",
+      "exposure value",
+      "EV100",
+      "exposure triangle",
+      "shutter speed",
+      "aperture",
+      "f-stop",
+      "ISO",
+      "photography",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة التعريض المكافئ",
+        description:
+          "غيّر فتحة العدسة أو سرعة الغالق أو ISO مع الحفاظ على سطوع مشابه، واعثر على أقرب إعداد وفرق الوقفات.",
+      },
+      de: {
+        name: "Gleichwertige Belichtung berechnen",
+        description:
+          "Ändere Blende, Verschlusszeit oder ISO bei ähnlicher Bildhelligkeit. Finde die gleichwertige Belichtung, die nächste Kameraeinstellung und den Unterschied in Blendenstufen.",
+      },
+      en: {
+        name: "Equivalent Exposure Calculator",
+        description:
+          "Change aperture, shutter speed or ISO while keeping photo brightness similar. Find the equivalent exposure, nearest camera setting and difference in stops.",
+      },
+      es: {
+        name: "Calculadora de exposición equivalente",
+        description:
+          "Cambia la apertura, la velocidad de obturación o el ISO manteniendo un brillo similar. Calcula la exposición equivalente, el ajuste de cámara más cercano y la diferencia en pasos.",
+      },
+      fr: {
+        name: "Calculateur d’exposition équivalente",
+        description:
+          "Modifiez l’ouverture, la vitesse d’obturation ou l’ISO en conservant une luminosité similaire. Trouvez l’exposition équivalente, le réglage le plus proche et l’écart en stops.",
+      },
+      he: {
+        name: "מחשבון חשיפה שקולה",
+        description:
+          "שנו צמצם, מהירות תריס או ISO תוך שמירה על בהירות דומה ומצאו הגדרה קרובה והפרש בסטופים.",
+      },
+      hi: {
+        name: "समतुल्य एक्सपोज़र कैलकुलेटर",
+        description:
+          "समान चमक रखते हुए अपर्चर, शटर गति या ISO बदलें और समतुल्य एक्सपोज़र व निकटतम सेटिंग पाएँ।",
+      },
+      id: {
+        name: "Kalkulator Eksposur Setara",
+        description:
+          "Ubah apertur, kecepatan rana atau ISO sambil mempertahankan kecerahan serupa dan temukan pengaturan terdekat serta selisih stop.",
+      },
+      it: {
+        name: "Calcolatore di esposizione equivalente",
+        description:
+          "Modifica apertura, tempo di scatto o ISO mantenendo una luminosità simile. Trova l’esposizione equivalente, l’impostazione più vicina e la differenza in stop.",
+      },
+      ja: {
+        name: "等価露出計算機",
+        description:
+          "写真の明るさをほぼ保ちながら絞り、シャッタースピード、ISO感度を変更。等価露出、最も近いカメラ設定、明るさの段数差を求めます。",
+      },
+      ko: {
+        name: "동등 노출 계산기",
+        description:
+          "사진 밝기를 비슷하게 유지하면서 조리개, 셔터 속도 또는 ISO를 변경하세요. 동등 노출과 가장 가까운 카메라 설정, 스톱 차이를 구합니다.",
+      },
+      ms: {
+        name: "Kalkulator Pendedahan Setara",
+        description:
+          "Ubah apertur, kelajuan pengatup atau ISO sambil mengekalkan kecerahan serupa dan cari tetapan terdekat serta beza hentian.",
+      },
+      nl: {
+        name: "Gelijkwaardige belichting berekenen",
+        description:
+          "Verander diafragma, sluitertijd of ISO terwijl de foto ongeveer even helder blijft. Vind de gelijkwaardige belichting, dichtstbijzijnde camera-instelling en verschil in stops.",
+      },
+      no: {
+        name: "Beregn tilsvarende eksponering",
+        description:
+          "Endre blender, lukkertid eller ISO og behold omtrent samme lysstyrke. Finn tilsvarende eksponering, nærmeste kamerainnstilling og forskjell i trinn.",
+      },
+      pl: {
+        name: "Kalkulator równoważnej ekspozycji",
+        description:
+          "Zmień przysłonę, czas otwarcia migawki lub ISO przy podobnej jasności zdjęcia. Znajdź równoważną ekspozycję, najbliższe ustawienie aparatu i różnicę w stopniach.",
+      },
+      pt: {
+        name: "Calculadora de exposição equivalente",
+        description:
+          "Altere abertura, velocidade do obturador ou ISO mantendo brilho semelhante. Encontre a exposição equivalente, o ajuste de câmera mais próximo e a diferença em pontos de exposição.",
+      },
+      ru: {
+        name: "Калькулятор эквивалентной экспозиции",
+        description:
+          "Изменяйте диафрагму, выдержку или ISO, сохраняя примерно ту же яркость снимка. Найдите эквивалентную экспозицию, ближайшую настройку камеры и разницу в ступенях.",
+      },
+      sv: {
+        name: "Beräkna motsvarande exponering",
+        description:
+          "Ändra bländare, slutartid eller ISO med ungefär samma ljusstyrka. Hitta motsvarande exponering, närmaste kamerainställning och skillnad i steg.",
+      },
+      th: {
+        name: "เครื่องคำนวณค่าแสงเทียบเท่า",
+        description:
+          "เปลี่ยนรูรับแสง ความเร็วชัตเตอร์ หรือ ISO โดยรักษาความสว่างของภาพให้ใกล้เคียงเดิม คำนวณค่าแสงเทียบเท่า ค่ากล้องที่ใกล้ที่สุด และความต่างเป็นสต็อป",
+      },
+      tr: {
+        name: "Eşdeğer Pozlama Hesaplayıcı",
+        description:
+          "Fotoğraf parlaklığını benzer tutarak diyaframı, enstantaneyi veya ISO’yu değiştirin. Eşdeğer pozlamayı, en yakın kamera ayarını ve stop farkını bulun.",
+      },
+      vi: {
+        name: "Máy tính phơi sáng tương đương",
+        description:
+          "Thay đổi khẩu độ, tốc độ màn trập hoặc ISO mà vẫn giữ độ sáng ảnh tương tự. Tìm mức phơi sáng tương đương, cài đặt máy ảnh gần nhất và chênh lệch theo stop.",
+      },
+      "zh-CN": {
+        name: "等效曝光计算器",
+        description:
+          "调整光圈、快门速度或 ISO，同时保持照片亮度相近。计算等效曝光、最接近的相机设置及曝光档位差。",
+      },
+      "zh-TW": {
+        name: "等效曝光計算機",
+        description:
+          "調整光圈、快門速度或 ISO，同時保持照片亮度相近。計算等效曝光、最接近的相機設定及曝光級數差。",
+      },
+    },
+  },
+  {
     slug: "er-diagram-editor",
     category: "diagram",
     secondaryCategories: ["developer"],

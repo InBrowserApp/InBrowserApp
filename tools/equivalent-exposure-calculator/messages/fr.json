@@ -1,0 +1,17 @@
+{
+  "reference": "Référence",
+  "target": "Nouveaux réglages",
+  "solve": "Calculer",
+  "aperture": "Ouverture",
+  "shutter": "Vitesse d’obturation",
+  "iso": "ISO",
+  "match": "Réglage courant le plus proche",
+  "exact": "Valeur calculée",
+  "difference": "Écart de luminosité (stops)",
+  "ev": "EV de référence à 100 ISO",
+  "range": "La valeur calculée est hors des réglages proposés. Essayez de modifier un autre réglage.",
+  "reset": "Réinitialiser",
+  "copy": "Copier les réglages",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

@@ -1,0 +1,17 @@
+{
+  "reference": "Reference",
+  "target": "New settings",
+  "solve": "Calculate",
+  "aperture": "Aperture",
+  "shutter": "Shutter speed",
+  "iso": "ISO",
+  "match": "Closest common setting",
+  "exact": "Calculated value",
+  "difference": "Brightness difference (stops)",
+  "ev": "Reference EV at ISO 100",
+  "range": "The calculated value falls outside the listed settings. Try changing another setting.",
+  "reset": "Reset",
+  "copy": "Copy settings",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

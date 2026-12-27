@@ -1,0 +1,17 @@
+{
+  "reference": "Punkt wyjścia",
+  "target": "Nowe ustawienia",
+  "solve": "Oblicz",
+  "aperture": "Przysłona",
+  "shutter": "Czas otwarcia migawki",
+  "iso": "ISO",
+  "match": "Najbliższe typowe ustawienie",
+  "exact": "Obliczona wartość",
+  "difference": "Różnica jasności (stopnie)",
+  "ev": "Referencyjna wartość EV przy ISO 100",
+  "range": "Obliczona wartość wykracza poza dostępne ustawienia. Spróbuj zmienić inne ustawienie.",
+  "reset": "Resetuj",
+  "copy": "Kopiuj ustawienia",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się"
+}

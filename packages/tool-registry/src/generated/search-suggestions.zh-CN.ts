@@ -2118,6 +2118,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "equation-editor",
   },
   {
+    category: "image",
+    name: "等效曝光计算器",
+    slug: "equivalent-exposure-calculator",
+  },
+  {
     category: "diagram",
     name: "实体关系图编辑器",
     slug: "er-diagram-editor",
