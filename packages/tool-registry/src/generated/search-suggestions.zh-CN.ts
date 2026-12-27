@@ -5818,6 +5818,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "remove-powerpoint-notes",
   },
   {
+    category: "image",
+    name: "按拍摄日期重命名照片",
+    slug: "rename-photos-by-date",
+  },
+  {
     category: "finance",
     name: "租金负担能力计算器",
     slug: "rent-affordability-calculator",

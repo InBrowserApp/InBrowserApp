@@ -5818,6 +5818,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "remove-powerpoint-notes",
   },
   {
+    category: "image",
+    name: "Rinominare foto per data di scatto",
+    slug: "rename-photos-by-date",
+  },
+  {
     category: "finance",
     name: "Calcolatrice budget affitto",
     slug: "rent-affordability-calculator",

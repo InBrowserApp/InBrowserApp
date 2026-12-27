@@ -1,0 +1,4 @@
+{
+  "name": "Renombrar fotos por fecha de captura",
+  "description": "Renombra fotos por lotes según la fecha y hora EXIF. Revisa nombres ordenables y descarga los originales renombrados en un ZIP sin subir tus fotos."
+}

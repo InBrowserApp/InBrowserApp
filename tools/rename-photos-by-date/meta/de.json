@@ -1,0 +1,4 @@
+{
+  "name": "Fotos nach Aufnahmedatum umbenennen",
+  "description": "Fotos anhand von EXIF-Datum und Uhrzeit stapelweise umbenennen. Sortierbare Dateinamen prüfen und umbenannte Originale als ZIP herunterladen, ohne Fotos hochzuladen."
+}

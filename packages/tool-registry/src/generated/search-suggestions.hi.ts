@@ -5818,6 +5818,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "remove-powerpoint-notes",
   },
   {
+    category: "image",
+    name: "तस्वीरों के नाम खींचने की तारीख से बदलें",
+    slug: "rename-photos-by-date",
+  },
+  {
     category: "finance",
     name: "किराया वहन क्षमता कैलकुलेटर",
     slug: "rent-affordability-calculator",

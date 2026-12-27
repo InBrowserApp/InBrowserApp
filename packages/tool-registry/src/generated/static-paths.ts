@@ -106998,6 +106998,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "rename-photos-by-date",
+    language: "ar",
+  },
+  {
+    slug: "rename-photos-by-date",
+    language: "de",
+  },
+  {
+    slug: "rename-photos-by-date",
+    language: "en",
+  },
+  {
+    slug: "rename-photos-by-date",
+    language: "es",
+  },
+  {
+    slug: "rename-photos-by-date",
+    language: "fr",
+  },
+  {
+    slug: "rename-photos-by-date",
+    language: "he",
+  },
+  {
+    slug: "rename-photos-by-date",
+    language: "hi",
+  },
+  {
+    slug: "rename-photos-by-date",
+    language: "id",
+  },
+  {
+    slug: "rename-photos-by-date",
+    language: "it",
+  },
+  {
+    slug: "rename-photos-by-date",
+    language: "ja",
+  },
+  {
+    slug: "rename-photos-by-date",
+    language: "ko",
+  },
+  {
+    slug: "rename-photos-by-date",
+    language: "ms",
+  },
+  {
+    slug: "rename-photos-by-date",
+    language: "nl",
+  },
+  {
+    slug: "rename-photos-by-date",
+    language: "no",
+  },
+  {
+    slug: "rename-photos-by-date",
+    language: "pl",
+  },
+  {
+    slug: "rename-photos-by-date",
+    language: "pt",
+  },
+  {
+    slug: "rename-photos-by-date",
+    language: "ru",
+  },
+  {
+    slug: "rename-photos-by-date",
+    language: "sv",
+  },
+  {
+    slug: "rename-photos-by-date",
+    language: "th",
+  },
+  {
+    slug: "rename-photos-by-date",
+    language: "tr",
+  },
+  {
+    slug: "rename-photos-by-date",
+    language: "vi",
+  },
+  {
+    slug: "rename-photos-by-date",
+    language: "zh-CN",
+  },
+  {
+    slug: "rename-photos-by-date",
+    language: "zh-TW",
+  },
+  {
     slug: "rent-affordability-calculator",
     language: "ar",
   },
