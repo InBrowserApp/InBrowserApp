@@ -1809,6 +1809,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkylator för återinvestering av utdelning (DRIP)",
+    slug: "dividend-reinvestment-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkylator för direktavkastning",
     slug: "dividend-yield-calculator",
   },

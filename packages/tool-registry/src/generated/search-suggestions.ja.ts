@@ -1809,6 +1809,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "配当再投資計算機（DRIP）",
+    slug: "dividend-reinvestment-calculator",
+  },
+  {
+    category: "finance",
     name: "配当利回り計算機",
     slug: "dividend-yield-calculator",
   },

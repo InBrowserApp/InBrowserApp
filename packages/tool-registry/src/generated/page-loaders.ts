@@ -484,6 +484,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "discount-calculator": () => import("@tool/discount-calculator/page"),
   "distance-and-midpoint-calculator": () =>
     import("@tool/distance-and-midpoint-calculator/page"),
+  "dividend-reinvestment-calculator": () =>
+    import("@tool/dividend-reinvestment-calculator/page"),
   "dividend-yield-calculator": () =>
     import("@tool/dividend-yield-calculator/page"),
   "djvu-to-pdf-converter": () => import("@tool/djvu-to-pdf-converter/page"),

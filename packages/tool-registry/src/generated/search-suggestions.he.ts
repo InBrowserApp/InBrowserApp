@@ -1809,6 +1809,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "מחשבון השקעה מחדש של דיבידנדים (DRIP)",
+    slug: "dividend-reinvestment-calculator",
+  },
+  {
+    category: "finance",
     name: "מחשבון תשואת דיבידנד",
     slug: "dividend-yield-calculator",
   },

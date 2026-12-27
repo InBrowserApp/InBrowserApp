@@ -1809,6 +1809,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Калькулятор реинвестирования дивидендов (DRIP)",
+    slug: "dividend-reinvestment-calculator",
+  },
+  {
+    category: "finance",
     name: "Калькулятор дивидендной доходности",
     slug: "dividend-yield-calculator",
   },

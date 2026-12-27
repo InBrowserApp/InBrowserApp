@@ -1809,6 +1809,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Temettü Yeniden Yatırım Hesaplayıcı (DRIP)",
+    slug: "dividend-reinvestment-calculator",
+  },
+  {
+    category: "finance",
     name: "Temettü Verimi Hesaplayıcı",
     slug: "dividend-yield-calculator",
   },

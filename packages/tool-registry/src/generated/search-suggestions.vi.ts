@@ -1809,6 +1809,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Máy tính tái đầu tư cổ tức (DRIP)",
+    slug: "dividend-reinvestment-calculator",
+  },
+  {
+    category: "finance",
     name: "Máy tính tỷ suất cổ tức",
     slug: "dividend-yield-calculator",
   },

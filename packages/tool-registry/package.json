@@ -368,6 +368,7 @@
     "@tool/discord-timestamp-generator": "workspace:*",
     "@tool/discount-calculator": "workspace:*",
     "@tool/distance-and-midpoint-calculator": "workspace:*",
+    "@tool/dividend-reinvestment-calculator": "workspace:*",
     "@tool/dividend-yield-calculator": "workspace:*",
     "@tool/djvu-to-pdf-converter": "workspace:*",
     "@tool/djvu-viewer": "workspace:*",

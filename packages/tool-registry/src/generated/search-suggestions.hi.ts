@@ -1809,6 +1809,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "लाभांश पुनर्निवेश कैलकुलेटर (DRIP)",
+    slug: "dividend-reinvestment-calculator",
+  },
+  {
+    category: "finance",
     name: "डिविडेंड यील्ड कैलकुलेटर",
     slug: "dividend-yield-calculator",
   },

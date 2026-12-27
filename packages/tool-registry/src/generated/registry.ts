@@ -48730,6 +48730,141 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "dividend-reinvestment-calculator",
+    category: "finance",
+    icon: "chart-line",
+    tags: [
+      "dividend reinvestment",
+      "DRIP calculator",
+      "dividend growth",
+      "dividend income",
+      "fractional shares",
+      "stock dividends",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة إعادة استثمار توزيعات الأرباح (DRIP)",
+        description:
+          "قارن إعادة استثمار توزيعات الأرباح بالاحتفاظ بالنقد، وتوقع قيمة المحفظة وعدد الأسهم والدخل سنة بسنة.",
+      },
+      de: {
+        name: "Dividenden-Wiederanlage-Rechner (DRIP)",
+        description:
+          "Vergleichen Sie die Wiederanlage von Dividenden mit einer Barauszahlung. Berechnen Sie Depotwert, Aktienzahl und Dividendenerträge über die Jahre.",
+      },
+      en: {
+        name: "Dividend Reinvestment Calculator (DRIP)",
+        description:
+          "Compare reinvesting dividends with keeping cash. Project portfolio value, share count and dividend income year by year as prices and payouts change.",
+      },
+      es: {
+        name: "Calculadora de reinversión de dividendos (DRIP)",
+        description:
+          "Compara reinvertir dividendos con conservarlos en efectivo. Proyecta año a año el valor de la cartera, el número de acciones y los dividendos.",
+      },
+      fr: {
+        name: "Calculateur de réinvestissement des dividendes (DRIP)",
+        description:
+          "Comparez le réinvestissement des dividendes aux espèces et estimez la valeur, les actions et les revenus du portefeuille au fil des ans.",
+      },
+      he: {
+        name: "מחשבון השקעה מחדש של דיבידנדים (DRIP)",
+        description:
+          "השוו השקעה מחדש של דיבידנדים לשמירת מזומן וחזו את ערך התיק, מספר המניות וההכנסה בכל שנה.",
+      },
+      hi: {
+        name: "लाभांश पुनर्निवेश कैलकुलेटर (DRIP)",
+        description:
+          "लाभांश का पुनर्निवेश करने और नकद रखने की तुलना करें। हर साल पोर्टफोलियो मूल्य, शेयरों और लाभांश आय का अनुमान लगाएं।",
+      },
+      id: {
+        name: "Kalkulator Investasi Kembali Dividen (DRIP)",
+        description:
+          "Bandingkan investasi kembali dividen dan tunai. Proyeksikan nilai portofolio, jumlah saham, dan pendapatan dividen setiap tahun.",
+      },
+      it: {
+        name: "Calcolatore del reinvestimento dei dividendi (DRIP)",
+        description:
+          "Confronta il reinvestimento dei dividendi con la loro riscossione in contanti. Stima anno per anno valore del portafoglio, numero di azioni e dividendi.",
+      },
+      ja: {
+        name: "配当再投資計算機（DRIP）",
+        description:
+          "配当の再投資と現金保有を比較。株価や配当の変化に応じた資産価値、株数、配当収入を年ごとに予測します。",
+      },
+      ko: {
+        name: "배당 재투자 계산기 (DRIP)",
+        description:
+          "배당금 재투자와 현금 보유를 비교하고 가격과 배당금 변화에 따른 자산 가치, 주식 수, 배당 수입을 연도별로 예측합니다.",
+      },
+      ms: {
+        name: "Kalkulator Pelaburan Semula Dividen (DRIP)",
+        description:
+          "Bandingkan pelaburan semula dividen dengan tunai. Unjurkan nilai portfolio, bilangan saham dan pendapatan dividen setiap tahun.",
+      },
+      nl: {
+        name: "Calculator voor herbelegging van dividend (DRIP)",
+        description:
+          "Vergelijk dividend herbeleggen met contant aanhouden. Bereken per jaar de portefeuillewaarde, het aantal aandelen en de dividendinkomsten.",
+      },
+      no: {
+        name: "Kalkulator for reinvestering av utbytte (DRIP)",
+        description:
+          "Sammenlign reinvestering av utbytte med å beholde kontanter. Beregn porteføljeverdi, antall aksjer og utbytteinntekt år for år.",
+      },
+      pl: {
+        name: "Kalkulator reinwestycji dywidend (DRIP)",
+        description:
+          "Porównaj reinwestowanie dywidend z zatrzymaniem gotówki. Sprawdź wartość portfela, liczbę akcji i dochód z dywidend w kolejnych latach.",
+      },
+      pt: {
+        name: "Calculadora de reinvestimento de dividendos (DRIP)",
+        description:
+          "Compare o reinvestimento de dividendos com a sua manutenção em dinheiro. Projete ano a ano o valor da carteira, o número de ações e os dividendos.",
+      },
+      ru: {
+        name: "Калькулятор реинвестирования дивидендов (DRIP)",
+        description:
+          "Сравните реинвестирование дивидендов с накоплением наличных. Оцените стоимость портфеля, число акций и дивидендный доход по годам.",
+      },
+      sv: {
+        name: "Kalkylator för återinvestering av utdelning (DRIP)",
+        description:
+          "Jämför återinvestering av utdelning med att behålla kontanter. Beräkna portföljvärde, antal aktier och utdelningsinkomster år för år.",
+      },
+      th: {
+        name: "เครื่องคำนวณการนำเงินปันผลไปลงทุนซ้ำ (DRIP)",
+        description:
+          "เปรียบเทียบการนำเงินปันผลไปลงทุนซ้ำกับการเก็บเงินสด คาดการณ์มูลค่าพอร์ต จำนวนหุ้น และรายได้จากเงินปันผลรายปีเมื่อราคาและเงินปันผลเปลี่ยนแปลง",
+      },
+      tr: {
+        name: "Temettü Yeniden Yatırım Hesaplayıcı (DRIP)",
+        description:
+          "Temettüleri yeniden yatırmayı nakit tutmakla karşılaştırın. Portföy değerini, hisse sayısını ve temettü gelirini yıllara göre hesaplayın.",
+      },
+      vi: {
+        name: "Máy tính tái đầu tư cổ tức (DRIP)",
+        description:
+          "So sánh tái đầu tư cổ tức với giữ tiền mặt. Dự tính giá trị danh mục, số cổ phiếu và thu nhập cổ tức theo từng năm khi giá và cổ tức thay đổi.",
+      },
+      "zh-CN": {
+        name: "股息再投资计算器（DRIP）",
+        description:
+          "比较股息再投资与保留现金的结果，逐年预测价格和股息变化下的投资组合价值、持股数和股息收入。",
+      },
+      "zh-TW": {
+        name: "股利再投資計算器（DRIP）",
+        description:
+          "比較股利再投資與保留現金，逐年預估價格和股利變動下的投資組合價值、持股數及股利收入。",
+      },
+    },
+    relatedTools: [
+      "dividend-yield-calculator",
+      "stock-profit-calculator",
+      "compound-interest-calculator",
+    ],
+  },
+  {
     slug: "dividend-yield-calculator",
     category: "finance",
     icon: "coins",
@@ -248779,6 +248914,141 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "right-triangle-calculator",
       "coordinate-plane-generator",
       "dynamic-geometry",
+    ],
+  },
+  "dividend-reinvestment-calculator": {
+    slug: "dividend-reinvestment-calculator",
+    category: "finance",
+    icon: "chart-line",
+    tags: [
+      "dividend reinvestment",
+      "DRIP calculator",
+      "dividend growth",
+      "dividend income",
+      "fractional shares",
+      "stock dividends",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة إعادة استثمار توزيعات الأرباح (DRIP)",
+        description:
+          "قارن إعادة استثمار توزيعات الأرباح بالاحتفاظ بالنقد، وتوقع قيمة المحفظة وعدد الأسهم والدخل سنة بسنة.",
+      },
+      de: {
+        name: "Dividenden-Wiederanlage-Rechner (DRIP)",
+        description:
+          "Vergleichen Sie die Wiederanlage von Dividenden mit einer Barauszahlung. Berechnen Sie Depotwert, Aktienzahl und Dividendenerträge über die Jahre.",
+      },
+      en: {
+        name: "Dividend Reinvestment Calculator (DRIP)",
+        description:
+          "Compare reinvesting dividends with keeping cash. Project portfolio value, share count and dividend income year by year as prices and payouts change.",
+      },
+      es: {
+        name: "Calculadora de reinversión de dividendos (DRIP)",
+        description:
+          "Compara reinvertir dividendos con conservarlos en efectivo. Proyecta año a año el valor de la cartera, el número de acciones y los dividendos.",
+      },
+      fr: {
+        name: "Calculateur de réinvestissement des dividendes (DRIP)",
+        description:
+          "Comparez le réinvestissement des dividendes aux espèces et estimez la valeur, les actions et les revenus du portefeuille au fil des ans.",
+      },
+      he: {
+        name: "מחשבון השקעה מחדש של דיבידנדים (DRIP)",
+        description:
+          "השוו השקעה מחדש של דיבידנדים לשמירת מזומן וחזו את ערך התיק, מספר המניות וההכנסה בכל שנה.",
+      },
+      hi: {
+        name: "लाभांश पुनर्निवेश कैलकुलेटर (DRIP)",
+        description:
+          "लाभांश का पुनर्निवेश करने और नकद रखने की तुलना करें। हर साल पोर्टफोलियो मूल्य, शेयरों और लाभांश आय का अनुमान लगाएं।",
+      },
+      id: {
+        name: "Kalkulator Investasi Kembali Dividen (DRIP)",
+        description:
+          "Bandingkan investasi kembali dividen dan tunai. Proyeksikan nilai portofolio, jumlah saham, dan pendapatan dividen setiap tahun.",
+      },
+      it: {
+        name: "Calcolatore del reinvestimento dei dividendi (DRIP)",
+        description:
+          "Confronta il reinvestimento dei dividendi con la loro riscossione in contanti. Stima anno per anno valore del portafoglio, numero di azioni e dividendi.",
+      },
+      ja: {
+        name: "配当再投資計算機（DRIP）",
+        description:
+          "配当の再投資と現金保有を比較。株価や配当の変化に応じた資産価値、株数、配当収入を年ごとに予測します。",
+      },
+      ko: {
+        name: "배당 재투자 계산기 (DRIP)",
+        description:
+          "배당금 재투자와 현금 보유를 비교하고 가격과 배당금 변화에 따른 자산 가치, 주식 수, 배당 수입을 연도별로 예측합니다.",
+      },
+      ms: {
+        name: "Kalkulator Pelaburan Semula Dividen (DRIP)",
+        description:
+          "Bandingkan pelaburan semula dividen dengan tunai. Unjurkan nilai portfolio, bilangan saham dan pendapatan dividen setiap tahun.",
+      },
+      nl: {
+        name: "Calculator voor herbelegging van dividend (DRIP)",
+        description:
+          "Vergelijk dividend herbeleggen met contant aanhouden. Bereken per jaar de portefeuillewaarde, het aantal aandelen en de dividendinkomsten.",
+      },
+      no: {
+        name: "Kalkulator for reinvestering av utbytte (DRIP)",
+        description:
+          "Sammenlign reinvestering av utbytte med å beholde kontanter. Beregn porteføljeverdi, antall aksjer og utbytteinntekt år for år.",
+      },
+      pl: {
+        name: "Kalkulator reinwestycji dywidend (DRIP)",
+        description:
+          "Porównaj reinwestowanie dywidend z zatrzymaniem gotówki. Sprawdź wartość portfela, liczbę akcji i dochód z dywidend w kolejnych latach.",
+      },
+      pt: {
+        name: "Calculadora de reinvestimento de dividendos (DRIP)",
+        description:
+          "Compare o reinvestimento de dividendos com a sua manutenção em dinheiro. Projete ano a ano o valor da carteira, o número de ações e os dividendos.",
+      },
+      ru: {
+        name: "Калькулятор реинвестирования дивидендов (DRIP)",
+        description:
+          "Сравните реинвестирование дивидендов с накоплением наличных. Оцените стоимость портфеля, число акций и дивидендный доход по годам.",
+      },
+      sv: {
+        name: "Kalkylator för återinvestering av utdelning (DRIP)",
+        description:
+          "Jämför återinvestering av utdelning med att behålla kontanter. Beräkna portföljvärde, antal aktier och utdelningsinkomster år för år.",
+      },
+      th: {
+        name: "เครื่องคำนวณการนำเงินปันผลไปลงทุนซ้ำ (DRIP)",
+        description:
+          "เปรียบเทียบการนำเงินปันผลไปลงทุนซ้ำกับการเก็บเงินสด คาดการณ์มูลค่าพอร์ต จำนวนหุ้น และรายได้จากเงินปันผลรายปีเมื่อราคาและเงินปันผลเปลี่ยนแปลง",
+      },
+      tr: {
+        name: "Temettü Yeniden Yatırım Hesaplayıcı (DRIP)",
+        description:
+          "Temettüleri yeniden yatırmayı nakit tutmakla karşılaştırın. Portföy değerini, hisse sayısını ve temettü gelirini yıllara göre hesaplayın.",
+      },
+      vi: {
+        name: "Máy tính tái đầu tư cổ tức (DRIP)",
+        description:
+          "So sánh tái đầu tư cổ tức với giữ tiền mặt. Dự tính giá trị danh mục, số cổ phiếu và thu nhập cổ tức theo từng năm khi giá và cổ tức thay đổi.",
+      },
+      "zh-CN": {
+        name: "股息再投资计算器（DRIP）",
+        description:
+          "比较股息再投资与保留现金的结果，逐年预测价格和股息变化下的投资组合价值、持股数和股息收入。",
+      },
+      "zh-TW": {
+        name: "股利再投資計算器（DRIP）",
+        description:
+          "比較股利再投資與保留現金，逐年預估價格和股利變動下的投資組合價值、持股數及股利收入。",
+      },
+    },
+    relatedTools: [
+      "dividend-yield-calculator",
+      "stock-profit-calculator",
+      "compound-interest-calculator",
     ],
   },
   "dividend-yield-calculator": {
