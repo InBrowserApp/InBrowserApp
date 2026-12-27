@@ -848,6 +848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "browser-media-codec-test",
   },
   {
+    category: "diagram",
+    name: "Bubbeldiagram maken",
+    slug: "bubble-chart-maker",
+  },
+  {
     category: "image",
     name: "Barcode- en QR-code-etiketten in bulk maken",
     slug: "bulk-barcode-label-generator",

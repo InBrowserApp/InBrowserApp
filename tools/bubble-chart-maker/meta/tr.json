@@ -1,0 +1,4 @@
+{
+  "name": "Kabarcık grafiği oluşturucu",
+  "description": "X, Y ve kabarcık alanı için üç sayı sütunu yapıştırın. Çakışan noktaları vurgulayın, kabarcık boyutunu ayarlayın ve boyut göstergeli grafiği PNG veya SVG olarak indirin."
+}

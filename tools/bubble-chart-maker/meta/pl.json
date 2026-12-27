@@ -1,0 +1,4 @@
+{
+  "name": "Generator wykresów bąbelkowych",
+  "description": "Wklej trzy kolumny liczb określające X, Y i pole bąbelka. Wyróżnij nakładające się punkty, zmień rozmiar bąbelków i pobierz PNG lub SVG z legendą rozmiarów."
+}

@@ -224,6 +224,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "bridge-hand-editor": () => import("@tool/bridge-hand-editor/page"),
   "browser-media-codec-test": () =>
     import("@tool/browser-media-codec-test/page"),
+  "bubble-chart-maker": () => import("@tool/bubble-chart-maker/page"),
   "bulk-barcode-label-generator": () =>
     import("@tool/bulk-barcode-label-generator/page"),
   "bulk-barcode-scanner": () => import("@tool/bulk-barcode-scanner/page"),

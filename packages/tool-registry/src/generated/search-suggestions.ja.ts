@@ -848,6 +848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "browser-media-codec-test",
   },
   {
+    category: "diagram",
+    name: "バブルチャート作成ツール",
+    slug: "bubble-chart-maker",
+  },
+  {
     category: "image",
     name: "バーコード・QRコードラベル一括作成",
     slug: "bulk-barcode-label-generator",

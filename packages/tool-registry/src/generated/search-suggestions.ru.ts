@@ -848,6 +848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "browser-media-codec-test",
   },
   {
+    category: "diagram",
+    name: "Построение пузырьковой диаграммы",
+    slug: "bubble-chart-maker",
+  },
+  {
     category: "image",
     name: "Пакетное создание этикеток со штрихкодами и QR-кодами",
     slug: "bulk-barcode-label-generator",

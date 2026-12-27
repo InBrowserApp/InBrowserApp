@@ -1,0 +1,4 @@
+{
+  "name": "Generador de gráficos de burbujas",
+  "description": "Pega tres columnas numéricas para X, Y y el área de las burbujas. Destaca las que se superponen, ajusta el tamaño y descarga el gráfico con leyenda de tamaños en PNG o SVG."
+}

@@ -848,6 +848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "browser-media-codec-test",
   },
   {
+    category: "diagram",
+    name: "Generator wykresów bąbelkowych",
+    slug: "bubble-chart-maker",
+  },
+  {
     category: "image",
     name: "Masowe tworzenie etykiet z kodami kreskowymi i QR",
     slug: "bulk-barcode-label-generator",

@@ -848,6 +848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "browser-media-codec-test",
   },
   {
+    category: "diagram",
+    name: "泡泡圖產生器",
+    slug: "bubble-chart-maker",
+  },
+  {
     category: "image",
     name: "條碼與 QR Code 標籤批次產生器",
     slug: "bulk-barcode-label-generator",

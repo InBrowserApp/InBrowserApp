@@ -848,6 +848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "browser-media-codec-test",
   },
   {
+    category: "diagram",
+    name: "बबल चार्ट मेकर",
+    slug: "bubble-chart-maker",
+  },
+  {
     category: "image",
     name: "बैच बारकोड और QR कोड लेबल जनरेटर",
     slug: "bulk-barcode-label-generator",

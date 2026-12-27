@@ -848,6 +848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "browser-media-codec-test",
   },
   {
+    category: "diagram",
+    name: "Skapa bubbeldiagram",
+    slug: "bubble-chart-maker",
+  },
+  {
     category: "image",
     name: "Skapa streckkods- och QR-etiketter i bulk",
     slug: "bulk-barcode-label-generator",

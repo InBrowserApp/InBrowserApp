@@ -848,6 +848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "browser-media-codec-test",
   },
   {
+    category: "diagram",
+    name: "เครื่องมือสร้างแผนภูมิฟองอากาศ",
+    slug: "bubble-chart-maker",
+  },
+  {
     category: "image",
     name: "สร้างฉลากบาร์โค้ดและ QR Code แบบกลุ่ม",
     slug: "bulk-barcode-label-generator",

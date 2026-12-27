@@ -1,0 +1,4 @@
+{
+  "name": "Skapa bubbeldiagram",
+  "description": "Klistra in tre kolumner med tal för X, Y och bubblornas area. Markera överlappande bubblor, justera storleken och ladda ner diagrammet med storleksförklaring som PNG eller SVG."
+}

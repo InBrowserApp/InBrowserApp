@@ -1,0 +1,4 @@
+{
+  "name": "Blasendiagramm erstellen",
+  "description": "Füge drei Zahlenspalten für X, Y und Blasenfläche ein. Hebe überlappende Blasen hervor, passe ihre Größe an und lade das Diagramm mit Größenlegende als PNG oder SVG herunter."
+}
