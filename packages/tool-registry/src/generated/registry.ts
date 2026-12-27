@@ -179157,6 +179157,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "snells-law-calculator",
+    category: "science",
+    icon: "split",
+    tags: [
+      "snell's law",
+      "refraction",
+      "angle of incidence",
+      "refractive index",
+      "critical angle",
+      "total internal reflection",
+      "ray diagram",
+      "optics",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة قانون سنيل",
+        description:
+          "احسب زاوية الانكسار والزاوية الحرجة لوسطين. غيّر معاملي الانكسار أو زاوية السقوط لمعرفة متى يحدث الانعكاس الكلي الداخلي.",
+      },
+      de: {
+        name: "Snelliussches Brechungsgesetz",
+        description:
+          "Berechne Brechungswinkel und Grenzwinkel für zwei Medien. Ändere Brechungsindizes oder Einfallswinkel und sieh, wann Totalreflexion auftritt.",
+      },
+      en: {
+        name: "Snell’s Law Calculator",
+        description:
+          "Calculate the angle of refraction and critical angle for two media. Change the refractive indices or incident angle to see when total internal reflection occurs.",
+      },
+      es: {
+        name: "Calculadora de la ley de Snell",
+        description:
+          "Calcula el ángulo de refracción y el ángulo crítico entre dos medios. Cambia los índices o el ángulo de incidencia para ver cuándo ocurre la reflexión interna total.",
+      },
+      fr: {
+        name: "Calculateur de la loi de Snell-Descartes",
+        description:
+          "Calculez l’angle de réfraction et l’angle critique entre deux milieux. Modifiez les indices ou l’angle d’incidence pour voir quand se produit la réflexion totale interne.",
+      },
+      he: {
+        name: "מחשבון חוק סנל",
+        description:
+          "חישוב זווית השבירה והזווית הקריטית לשני תווכים. שנו את מקדמי השבירה או את זווית הפגיעה כדי לראות מתי מתרחשת החזרה פנימית מלאה.",
+      },
+      hi: {
+        name: "स्नेल के नियम का कैलकुलेटर",
+        description:
+          "दो माध्यमों के लिए अपवर्तन कोण और क्रांतिक कोण निकालें। अपवर्तनांक या आपतन कोण बदलकर पूर्ण आंतरिक परावर्तन की स्थिति देखें।",
+      },
+      id: {
+        name: "Kalkulator Hukum Snellius",
+        description:
+          "Hitung sudut bias dan sudut kritis untuk dua medium. Ubah indeks bias atau sudut datang untuk melihat kapan pemantulan internal total terjadi.",
+      },
+      it: {
+        name: "Calcolatore della legge di Snell",
+        description:
+          "Calcola l’angolo di rifrazione e l’angolo critico tra due mezzi. Modifica gli indici o l’angolo di incidenza per vedere quando avviene la riflessione interna totale.",
+      },
+      ja: {
+        name: "スネルの法則計算機",
+        description:
+          "2つの媒質の屈折角と臨界角を計算します。屈折率や入射角を変え、全反射が起こる条件を確認できます。",
+      },
+      ko: {
+        name: "스넬의 법칙 계산기",
+        description:
+          "두 매질의 굴절각과 임계각을 계산하세요. 굴절률이나 입사각을 바꾸며 전반사가 일어나는 조건을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Hukum Snell",
+        description:
+          "Kira sudut biasan dan sudut genting bagi dua medium. Ubah indeks biasan atau sudut tuju untuk melihat bila pantulan dalam penuh berlaku.",
+      },
+      nl: {
+        name: "Wet van Snellius calculator",
+        description:
+          "Bereken de brekingshoek en grenshoek voor twee media. Wijzig brekingsindices of invalshoek en zie wanneer totale interne reflectie optreedt.",
+      },
+      no: {
+        name: "Snells lov-kalkulator",
+        description:
+          "Beregn brytningsvinkel og grensevinkel for to medier. Endre brytningsindekser eller innfallsvinkel og se når totalrefleksjon oppstår.",
+      },
+      pl: {
+        name: "Kalkulator prawa Snelliusa",
+        description:
+          "Oblicz kąt załamania i kąt graniczny dla dwóch ośrodków. Zmieniaj współczynniki załamania lub kąt padania i sprawdź całkowite wewnętrzne odbicie.",
+      },
+      pt: {
+        name: "Calculadora da lei de Snell",
+        description:
+          "Calcule o ângulo de refração e o ângulo crítico entre dois meios. Altere os índices ou o ângulo de incidência para ver quando ocorre reflexão interna total.",
+      },
+      ru: {
+        name: "Калькулятор закона Снеллиуса",
+        description:
+          "Рассчитайте угол преломления и предельный угол для двух сред. Меняйте показатели преломления или угол падения и наблюдайте полное внутреннее отражение.",
+      },
+      sv: {
+        name: "Snells lag-kalkylator",
+        description:
+          "Beräkna brytningsvinkel och gränsvinkel för två medier. Ändra brytningsindex eller infallsvinkel och se när totalreflektion uppstår.",
+      },
+      th: {
+        name: "เครื่องคำนวณกฎของสเนลล์",
+        description:
+          "คำนวณมุมหักเหและมุมวิกฤตของตัวกลางสองชนิด ปรับดัชนีหักเหหรือมุมตกกระทบเพื่อดูว่าเกิดการสะท้อนกลับหมดเมื่อใด",
+      },
+      tr: {
+        name: "Snell Yasası Hesaplayıcı",
+        description:
+          "İki ortam için kırılma ve kritik açıları hesaplayın. Tam iç yansımanın ne zaman oluştuğunu görmek için kırılma indislerini veya gelme açısını değiştirin.",
+      },
+      vi: {
+        name: "Máy tính định luật Snell",
+        description:
+          "Tính góc khúc xạ và góc giới hạn của hai môi trường. Thay đổi chiết suất hoặc góc tới để xem khi nào xảy ra phản xạ toàn phần.",
+      },
+      "zh-CN": {
+        name: "斯涅尔定律计算器",
+        description:
+          "根据两种介质计算折射角和临界角。调整折射率或入射角，查看何时发生全内反射。",
+      },
+      "zh-TW": {
+        name: "史涅耳定律計算機",
+        description:
+          "根據兩種介質計算折射角和臨界角。調整折射率或入射角，查看何時發生全反射。",
+      },
+    },
+    relatedTools: [
+      "ray-optics-simulator",
+      "thin-lens-equation-calculator",
+      "wavelength-calculator",
+    ],
+  },
+  {
     slug: "soil-calculator",
     category: "math",
     icon: "sprout",
@@ -395563,6 +395700,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "text-statistics",
       "unicode-invisible-character-checker",
       "unicode-normalizer",
+    ],
+  },
+  "snells-law-calculator": {
+    slug: "snells-law-calculator",
+    category: "science",
+    icon: "split",
+    tags: [
+      "snell's law",
+      "refraction",
+      "angle of incidence",
+      "refractive index",
+      "critical angle",
+      "total internal reflection",
+      "ray diagram",
+      "optics",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة قانون سنيل",
+        description:
+          "احسب زاوية الانكسار والزاوية الحرجة لوسطين. غيّر معاملي الانكسار أو زاوية السقوط لمعرفة متى يحدث الانعكاس الكلي الداخلي.",
+      },
+      de: {
+        name: "Snelliussches Brechungsgesetz",
+        description:
+          "Berechne Brechungswinkel und Grenzwinkel für zwei Medien. Ändere Brechungsindizes oder Einfallswinkel und sieh, wann Totalreflexion auftritt.",
+      },
+      en: {
+        name: "Snell’s Law Calculator",
+        description:
+          "Calculate the angle of refraction and critical angle for two media. Change the refractive indices or incident angle to see when total internal reflection occurs.",
+      },
+      es: {
+        name: "Calculadora de la ley de Snell",
+        description:
+          "Calcula el ángulo de refracción y el ángulo crítico entre dos medios. Cambia los índices o el ángulo de incidencia para ver cuándo ocurre la reflexión interna total.",
+      },
+      fr: {
+        name: "Calculateur de la loi de Snell-Descartes",
+        description:
+          "Calculez l’angle de réfraction et l’angle critique entre deux milieux. Modifiez les indices ou l’angle d’incidence pour voir quand se produit la réflexion totale interne.",
+      },
+      he: {
+        name: "מחשבון חוק סנל",
+        description:
+          "חישוב זווית השבירה והזווית הקריטית לשני תווכים. שנו את מקדמי השבירה או את זווית הפגיעה כדי לראות מתי מתרחשת החזרה פנימית מלאה.",
+      },
+      hi: {
+        name: "स्नेल के नियम का कैलकुलेटर",
+        description:
+          "दो माध्यमों के लिए अपवर्तन कोण और क्रांतिक कोण निकालें। अपवर्तनांक या आपतन कोण बदलकर पूर्ण आंतरिक परावर्तन की स्थिति देखें।",
+      },
+      id: {
+        name: "Kalkulator Hukum Snellius",
+        description:
+          "Hitung sudut bias dan sudut kritis untuk dua medium. Ubah indeks bias atau sudut datang untuk melihat kapan pemantulan internal total terjadi.",
+      },
+      it: {
+        name: "Calcolatore della legge di Snell",
+        description:
+          "Calcola l’angolo di rifrazione e l’angolo critico tra due mezzi. Modifica gli indici o l’angolo di incidenza per vedere quando avviene la riflessione interna totale.",
+      },
+      ja: {
+        name: "スネルの法則計算機",
+        description:
+          "2つの媒質の屈折角と臨界角を計算します。屈折率や入射角を変え、全反射が起こる条件を確認できます。",
+      },
+      ko: {
+        name: "스넬의 법칙 계산기",
+        description:
+          "두 매질의 굴절각과 임계각을 계산하세요. 굴절률이나 입사각을 바꾸며 전반사가 일어나는 조건을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Hukum Snell",
+        description:
+          "Kira sudut biasan dan sudut genting bagi dua medium. Ubah indeks biasan atau sudut tuju untuk melihat bila pantulan dalam penuh berlaku.",
+      },
+      nl: {
+        name: "Wet van Snellius calculator",
+        description:
+          "Bereken de brekingshoek en grenshoek voor twee media. Wijzig brekingsindices of invalshoek en zie wanneer totale interne reflectie optreedt.",
+      },
+      no: {
+        name: "Snells lov-kalkulator",
+        description:
+          "Beregn brytningsvinkel og grensevinkel for to medier. Endre brytningsindekser eller innfallsvinkel og se når totalrefleksjon oppstår.",
+      },
+      pl: {
+        name: "Kalkulator prawa Snelliusa",
+        description:
+          "Oblicz kąt załamania i kąt graniczny dla dwóch ośrodków. Zmieniaj współczynniki załamania lub kąt padania i sprawdź całkowite wewnętrzne odbicie.",
+      },
+      pt: {
+        name: "Calculadora da lei de Snell",
+        description:
+          "Calcule o ângulo de refração e o ângulo crítico entre dois meios. Altere os índices ou o ângulo de incidência para ver quando ocorre reflexão interna total.",
+      },
+      ru: {
+        name: "Калькулятор закона Снеллиуса",
+        description:
+          "Рассчитайте угол преломления и предельный угол для двух сред. Меняйте показатели преломления или угол падения и наблюдайте полное внутреннее отражение.",
+      },
+      sv: {
+        name: "Snells lag-kalkylator",
+        description:
+          "Beräkna brytningsvinkel och gränsvinkel för två medier. Ändra brytningsindex eller infallsvinkel och se när totalreflektion uppstår.",
+      },
+      th: {
+        name: "เครื่องคำนวณกฎของสเนลล์",
+        description:
+          "คำนวณมุมหักเหและมุมวิกฤตของตัวกลางสองชนิด ปรับดัชนีหักเหหรือมุมตกกระทบเพื่อดูว่าเกิดการสะท้อนกลับหมดเมื่อใด",
+      },
+      tr: {
+        name: "Snell Yasası Hesaplayıcı",
+        description:
+          "İki ortam için kırılma ve kritik açıları hesaplayın. Tam iç yansımanın ne zaman oluştuğunu görmek için kırılma indislerini veya gelme açısını değiştirin.",
+      },
+      vi: {
+        name: "Máy tính định luật Snell",
+        description:
+          "Tính góc khúc xạ và góc giới hạn của hai môi trường. Thay đổi chiết suất hoặc góc tới để xem khi nào xảy ra phản xạ toàn phần.",
+      },
+      "zh-CN": {
+        name: "斯涅尔定律计算器",
+        description:
+          "根据两种介质计算折射角和临界角。调整折射率或入射角，查看何时发生全内反射。",
+      },
+      "zh-TW": {
+        name: "史涅耳定律計算機",
+        description:
+          "根據兩種介質計算折射角和臨界角。調整折射率或入射角，查看何時發生全反射。",
+      },
+    },
+    relatedTools: [
+      "ray-optics-simulator",
+      "thin-lens-equation-calculator",
+      "wavelength-calculator",
     ],
   },
   "soil-calculator": {

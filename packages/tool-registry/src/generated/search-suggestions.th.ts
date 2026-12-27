@@ -6648,6 +6648,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sms-character-counter",
   },
   {
+    category: "science",
+    name: "เครื่องคำนวณกฎของสเนลล์",
+    slug: "snells-law-calculator",
+  },
+  {
     category: "math",
     name: "เครื่องคำนวณปริมาณดิน",
     slug: "soil-calculator",

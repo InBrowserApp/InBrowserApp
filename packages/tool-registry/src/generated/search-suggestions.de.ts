@@ -6648,6 +6648,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sms-character-counter",
   },
   {
+    category: "science",
+    name: "Snelliussches Brechungsgesetz",
+    slug: "snells-law-calculator",
+  },
+  {
     category: "math",
     name: "Erdenrechner",
     slug: "soil-calculator",

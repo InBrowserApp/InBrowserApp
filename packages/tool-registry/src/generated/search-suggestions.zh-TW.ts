@@ -6648,6 +6648,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sms-character-counter",
   },
   {
+    category: "science",
+    name: "史涅耳定律計算機",
+    slug: "snells-law-calculator",
+  },
+  {
     category: "math",
     name: "土壤用量計算器",
     slug: "soil-calculator",
