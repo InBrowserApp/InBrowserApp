@@ -1,3 +1,5 @@
+import ICAL from "ical.js"
+import { writeCalendar } from "./write"
 import { expect, test } from "vitest"
 import { calendarExample } from "./example"
 import { isCalendarDate, readCalendar, shiftDate } from "./index"
@@ -61,4 +63,24 @@ test("rejects malformed dates and mismatched value types before rendering", () =
   expect(() =>
     readCalendar(wrap(event("DTSTART:20260502T120000Z\r\nDURATION:-PT2H")))
   ).toThrow("Invalid iCalendar event duration")
+})
+
+test("folds long multilingual calendar lines within 75 octets including continuation spaces", () => {
+  const description = "教材".repeat(65) + " 🗓️, درس"
+  const previous = ICAL.foldLength
+  const data = writeCalendar([
+    {
+      title: "Study",
+      description,
+      start: { value: "2028-02-29", zone: "" },
+      location: "",
+      recurrence: "",
+      uid: "study@example.com",
+    },
+  ])
+  expect(ICAL.foldLength).toBe(previous)
+  const encoder = new TextEncoder()
+  for (const line of data.split("\r\n"))
+    expect(encoder.encode(line).length).toBeLessThanOrEqual(75)
+  expect(readCalendar(data)[0]?.description).toBe(description)
 })

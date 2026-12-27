@@ -6273,6 +6273,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sourdough-starter-calculator",
   },
   {
+    category: "time",
+    name: "Spaced Repetition Schedule Generator",
+    slug: "spaced-repetition-schedule-generator",
+  },
+  {
     category: "audio",
     name: "Speaker SPL Calculator",
     slug: "speaker-spl-calculator",

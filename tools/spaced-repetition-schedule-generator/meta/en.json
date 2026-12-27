@@ -1,0 +1,4 @@
+{
+  "name": "Spaced Repetition Schedule Generator",
+  "description": "Turn a topic list into a daily study plan. Set review days, stop before an exam and export your spaced repetition schedule to a calendar file (.ics)."
+}
