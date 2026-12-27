@@ -65782,6 +65782,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "json-to-html-table-converter",
+    language: "ar",
+  },
+  {
+    slug: "json-to-html-table-converter",
+    language: "de",
+  },
+  {
+    slug: "json-to-html-table-converter",
+    language: "en",
+  },
+  {
+    slug: "json-to-html-table-converter",
+    language: "es",
+  },
+  {
+    slug: "json-to-html-table-converter",
+    language: "fr",
+  },
+  {
+    slug: "json-to-html-table-converter",
+    language: "he",
+  },
+  {
+    slug: "json-to-html-table-converter",
+    language: "hi",
+  },
+  {
+    slug: "json-to-html-table-converter",
+    language: "id",
+  },
+  {
+    slug: "json-to-html-table-converter",
+    language: "it",
+  },
+  {
+    slug: "json-to-html-table-converter",
+    language: "ja",
+  },
+  {
+    slug: "json-to-html-table-converter",
+    language: "ko",
+  },
+  {
+    slug: "json-to-html-table-converter",
+    language: "ms",
+  },
+  {
+    slug: "json-to-html-table-converter",
+    language: "nl",
+  },
+  {
+    slug: "json-to-html-table-converter",
+    language: "no",
+  },
+  {
+    slug: "json-to-html-table-converter",
+    language: "pl",
+  },
+  {
+    slug: "json-to-html-table-converter",
+    language: "pt",
+  },
+  {
+    slug: "json-to-html-table-converter",
+    language: "ru",
+  },
+  {
+    slug: "json-to-html-table-converter",
+    language: "sv",
+  },
+  {
+    slug: "json-to-html-table-converter",
+    language: "th",
+  },
+  {
+    slug: "json-to-html-table-converter",
+    language: "tr",
+  },
+  {
+    slug: "json-to-html-table-converter",
+    language: "vi",
+  },
+  {
+    slug: "json-to-html-table-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "json-to-html-table-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "json-to-java",
     language: "ar",
   },

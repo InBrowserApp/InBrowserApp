@@ -3579,6 +3579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "JSON을 HTML 표로 변환",
+    slug: "json-to-html-table-converter",
+  },
+  {
+    category: "json",
     name: "JSON을 Java POJO로 변환",
     slug: "json-to-java",
   },

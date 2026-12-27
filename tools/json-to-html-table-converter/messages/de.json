@@ -1,0 +1,22 @@
+{
+  "input": "JSON-Eingabe",
+  "inputHint": "Fügen Sie ein Array aus JSON-Objekten ein oder öffnen Sie eine JSON-Datei.",
+  "openFile": "Datei öffnen",
+  "example": "Beispiel laden",
+  "clear": "Leeren",
+  "flatten": "Verschachtelte Felder aufteilen",
+  "flattenHint": "Verschachtelte Objekte ergeben eigene Spalten wie contact.city. Arrays bleiben in einer Zelle.",
+  "invalidJson": "Prüfen Sie die JSON-Syntax und versuchen Sie es erneut.",
+  "invalidRecords": "Geben Sie ein nicht leeres Array aus Objekten ein, etwa [{\"name\":\"Maya\"}].",
+  "preview": "Vorschau",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "large": "Verwenden Sie höchstens 64 KiB UTF-8-Daten, 2.000 Zellen und 50 Spalten.",
+  "fileError": "Die Datei konnte nicht als UTF-8 gelesen werden. Speichern Sie sie als UTF-8 und versuchen Sie es erneut.",
+  "summary": "Zeilen: {rows} · Spalten: {columns}",
+  "code": "HTML-Code",
+  "copy": "HTML kopieren",
+  "download": "HTML herunterladen",
+  "empty": "Fügen Sie JSON ein oder laden Sie das Beispiel, um die Tabelle zu sehen.",
+  "noColumns": "Die Objekte müssen mindestens ein Feld enthalten."
+}

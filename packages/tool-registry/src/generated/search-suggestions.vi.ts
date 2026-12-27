@@ -3579,6 +3579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "json",
+    name: "Chuyển JSON sang bảng HTML",
+    slug: "json-to-html-table-converter",
+  },
+  {
+    category: "json",
     name: "Chuyển JSON thành Java POJO",
     slug: "json-to-java",
   },

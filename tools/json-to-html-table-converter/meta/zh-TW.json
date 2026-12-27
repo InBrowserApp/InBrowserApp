@@ -1,0 +1,4 @@
+{
+  "name": "JSON 轉 HTML 表格",
+  "description": "將 JSON 陣列轉換為 HTML 表格。展開巢狀欄位、預覽資料列、複製表格程式碼或下載 HTML 檔案。資料會留在瀏覽器中。"
+}

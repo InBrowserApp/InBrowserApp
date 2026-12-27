@@ -1,0 +1,4 @@
+{
+  "name": "Konvertera JSON till HTML-tabell",
+  "description": "Omvandla en JSON-array till en HTML-tabell i webbläsaren. Visa kapslade fält i egna kolumner, kopiera koden eller ladda ner en HTML-fil."
+}

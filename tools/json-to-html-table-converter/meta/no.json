@@ -1,0 +1,4 @@
+{
+  "name": "Konverter JSON til HTML-tabell",
+  "description": "Gjør en JSON-array om til en HTML-tabell. Utvid nestede felt, forhåndsvis rader, kopier koden eller last ned en HTML-fil. Dataene blir i nettleseren."
+}
