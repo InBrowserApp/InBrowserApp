@@ -99,3 +99,23 @@ test("shows payouts, switches methods, rejects bad amounts and copies the curren
   change(screen.getByLabelText(m.hours), "1")
   expect(screen.getByText("3.00")).toBeDefined()
 })
+
+test("offers the example again after erasing edits and isolates payout text from name direction controls", async () => {
+  const writeText = vi.fn().mockResolvedValue(undefined)
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<TipPoolCalculator lang="en" messages={m} />)
+  const first = screen.getAllByLabelText(m.hours)[0]!
+  fireEvent.change(first, { target: { value: "7" } })
+  fireEvent.change(first, { target: { value: "" } })
+  fireEvent.click(screen.getByText(m.example))
+  const names = screen.getAllByLabelText(m.name)
+  ;["Kim\u202e", "\u2066علي\u2069", "דנה\u200f"].forEach((value, i) =>
+    fireEvent.change(names[i]!, { target: { value } })
+  )
+  fireEvent.click(screen.getByText(m.copy))
+  await waitFor(() =>
+    expect(writeText).toHaveBeenCalledWith(
+      "• Kim · 90.00\n• علي · 60.00\n• דנה · 30.00\nTotal distributed · 180.00"
+    )
+  )
+})

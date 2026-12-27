@@ -28,7 +28,13 @@ export default function TipPoolCalculator({
   const [people, setPeople] = useState<Participant[]>(start)
   const { total, rows, payouts } = splitTips(pool, people, weighted, whole)
   const invalid = Boolean(pool.trim()) && total === null
-  const empty = !pool && !weighted && people === start
+  const empty =
+    !pool &&
+    !weighted &&
+    people.length === start.length &&
+    people.every(
+      (row) => !row.name && !row.hours && row.points === blank.points
+    )
   const digits = whole ? 0 : 2
   const money = new Intl.NumberFormat(lang, {
     minimumFractionDigits: digits,
@@ -38,15 +44,14 @@ export default function TipPoolCalculator({
     money.format(Number(value) / (whole ? 1 : 100))
   const person = (i: number) =>
     m.person.replace("{n}", (i + 1).toLocaleString(lang))
-  const name = (i: number) => people[i]!.name.trim() || person(i)
+  const name = (i: number) =>
+    people[i]!.name.replace(/\p{Bidi_Control}/gu, "")
+      .trim()
+      .replace(/\s+/g, " ") || person(i)
   const summary = payouts ? m.total + " · " + format(total!) : m.pending
-  const copy = payouts
-    ? [
-        ...payouts.map(
-          (p, i) => "• " + name(i).replace(/\s+/g, " ") + " · " + format(p)
-        ),
-        summary,
-      ].join("\n")
+  const shares = payouts?.map(format)
+  const copy = shares
+    ? [...shares.map((p, i) => "• " + name(i) + " · " + p), summary].join("\n")
     : ""
 
   function update(i: number, patch: Partial<Participant>) {
@@ -197,7 +202,7 @@ export default function TipPoolCalculator({
                 <div className="grid min-w-0 gap-1.5 text-sm font-medium">
                   {m.share}
                   <bdi className="flex min-h-11 items-center justify-self-start text-lg font-semibold tabular-nums">
-                    {payouts ? format(payouts[i]!) : "—"}
+                    {shares?.[i] ?? "—"}
                   </bdi>
                 </div>
                 {people.length > 1 && (
@@ -261,7 +266,6 @@ export default function TipPoolCalculator({
           key={copy}
           variant="default"
           className={button}
-          disabled={!payouts}
           value={copy}
           copyLabel={m.copy}
           copiedLabel={m.copied}
