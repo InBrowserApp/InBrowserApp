@@ -467,6 +467,7 @@
     "@tool/emoji-picker": "workspace:*",
     "@tool/engine-compression-ratio-calculator": "workspace:*",
     "@tool/engine-displacement-calculator": "workspace:*",
+    "@tool/enterprise-value-calculator": "workspace:*",
     "@tool/env-converter": "workspace:*",
     "@tool/env-diff": "workspace:*",
     "@tool/envelope-printer": "workspace:*",

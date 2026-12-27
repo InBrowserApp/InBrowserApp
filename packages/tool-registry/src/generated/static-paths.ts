@@ -42322,6 +42322,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "enterprise-value-calculator",
+    language: "ar",
+  },
+  {
+    slug: "enterprise-value-calculator",
+    language: "de",
+  },
+  {
+    slug: "enterprise-value-calculator",
+    language: "en",
+  },
+  {
+    slug: "enterprise-value-calculator",
+    language: "es",
+  },
+  {
+    slug: "enterprise-value-calculator",
+    language: "fr",
+  },
+  {
+    slug: "enterprise-value-calculator",
+    language: "he",
+  },
+  {
+    slug: "enterprise-value-calculator",
+    language: "hi",
+  },
+  {
+    slug: "enterprise-value-calculator",
+    language: "id",
+  },
+  {
+    slug: "enterprise-value-calculator",
+    language: "it",
+  },
+  {
+    slug: "enterprise-value-calculator",
+    language: "ja",
+  },
+  {
+    slug: "enterprise-value-calculator",
+    language: "ko",
+  },
+  {
+    slug: "enterprise-value-calculator",
+    language: "ms",
+  },
+  {
+    slug: "enterprise-value-calculator",
+    language: "nl",
+  },
+  {
+    slug: "enterprise-value-calculator",
+    language: "no",
+  },
+  {
+    slug: "enterprise-value-calculator",
+    language: "pl",
+  },
+  {
+    slug: "enterprise-value-calculator",
+    language: "pt",
+  },
+  {
+    slug: "enterprise-value-calculator",
+    language: "ru",
+  },
+  {
+    slug: "enterprise-value-calculator",
+    language: "sv",
+  },
+  {
+    slug: "enterprise-value-calculator",
+    language: "th",
+  },
+  {
+    slug: "enterprise-value-calculator",
+    language: "tr",
+  },
+  {
+    slug: "enterprise-value-calculator",
+    language: "vi",
+  },
+  {
+    slug: "enterprise-value-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "enterprise-value-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "env-converter",
     language: "ar",
   },
