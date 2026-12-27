@@ -1598,6 +1598,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-json-converter",
   },
   {
+    category: "json",
+    name: "Trình chuyển đổi CSV sang JSONL",
+    slug: "csv-to-jsonl-converter",
+  },
+  {
     category: "geo",
     name: "Chuyển CSV sang KML",
     slug: "csv-to-kml-converter",

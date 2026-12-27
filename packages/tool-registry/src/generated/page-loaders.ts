@@ -430,6 +430,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "csv-to-html-table-converter": () =>
     import("@tool/csv-to-html-table-converter/page"),
   "csv-to-json-converter": () => import("@tool/csv-to-json-converter/page"),
+  "csv-to-jsonl-converter": () => import("@tool/csv-to-jsonl-converter/page"),
   "csv-to-kml-converter": () => import("@tool/csv-to-kml-converter/page"),
   "csv-to-latex-table-converter": () =>
     import("@tool/csv-to-latex-table-converter/page"),

@@ -41712,6 +41712,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "csv-to-jsonl-converter",
+    category: "json",
+    secondaryCategories: ["spreadsheet"],
+    icon: "table-2",
+    tags: [
+      "CSV to JSONL",
+      "CSV to NDJSON",
+      "JSON Lines",
+      "TSV",
+      "spreadsheet",
+      "newline-delimited JSON",
+    ],
+    locales: {
+      ar: {
+        name: "محول CSV إلى JSONL",
+        description:
+          "حوّل CSV أو TSV إلى JSON Lines (NDJSON) في متصفحك. احتفظ بالمعرّفات كنص أو استنتج قيم JSON، وعاين كائنًا لكل صف ونزّل ملف ‎.jsonl.",
+      },
+      de: {
+        name: "CSV-zu-JSONL-Konverter",
+        description:
+          "CSV oder TSV im Browser in JSON Lines (NDJSON) umwandeln. IDs als Text erhalten oder JSON-Werte erkennen, ein Objekt pro Zeile prüfen und eine .jsonl-Datei herunterladen.",
+      },
+      en: {
+        name: "CSV to JSONL Converter",
+        description:
+          "Convert CSV or TSV to JSON Lines (NDJSON) in your browser. Keep IDs as text or infer JSON values, preview one object per row and download a .jsonl file.",
+      },
+      es: {
+        name: "Convertidor de CSV a JSONL",
+        description:
+          "Convierte CSV o TSV a JSON Lines (NDJSON) en el navegador. Conserva los identificadores como texto o detecta valores JSON, previsualiza un objeto por fila y descarga un archivo .jsonl.",
+      },
+      fr: {
+        name: "Convertisseur CSV en JSONL",
+        description:
+          "Convertissez du CSV ou TSV en JSON Lines (NDJSON) dans votre navigateur. Conservez les identifiants comme texte ou détectez les valeurs JSON, prévisualisez un objet par ligne et téléchargez un fichier .jsonl.",
+      },
+      he: {
+        name: "ממיר CSV ל-JSONL",
+        description:
+          "המרת CSV או TSV ל-JSON Lines ‏(NDJSON) בדפדפן. אפשר לשמור מזהים כטקסט או לזהות ערכי JSON, להציג אובייקט לכל שורה ולהוריד קובץ ‎.jsonl.",
+      },
+      hi: {
+        name: "CSV से JSONL कन्वर्टर",
+        description:
+          "ब्राउज़र में CSV या TSV को JSON Lines (NDJSON) में बदलें। ID को टेक्स्ट रखें या JSON मान पहचानें, हर पंक्ति के लिए एक ऑब्जेक्ट देखें और .jsonl फ़ाइल डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter CSV ke JSONL",
+        description:
+          "Konversi CSV atau TSV ke JSON Lines (NDJSON) di browser. Pertahankan ID sebagai teks atau deteksi nilai JSON, pratinjau objek per baris, dan unduh file .jsonl.",
+      },
+      it: {
+        name: "Convertitore da CSV a JSONL",
+        description:
+          "Converti CSV o TSV in JSON Lines (NDJSON) nel browser. Mantieni gli ID come testo o rileva i valori JSON, visualizza un oggetto per riga e scarica un file .jsonl.",
+      },
+      ja: {
+        name: "CSV JSONL 変換",
+        description:
+          "ブラウザで CSV または TSV を JSON Lines（NDJSON）に変換します。ID をテキストとして保持するか JSON 値を判定し、行ごとのオブジェクトをプレビューして .jsonl ファイルをダウンロードできます。",
+      },
+      ko: {
+        name: "CSV JSONL 변환기",
+        description:
+          "브라우저에서 CSV 또는 TSV를 JSON Lines(NDJSON)로 변환합니다. ID를 텍스트로 유지하거나 JSON 값을 감지하고, 행별 객체를 미리 본 다음 .jsonl 파일을 다운로드하세요.",
+      },
+      ms: {
+        name: "Penukar CSV kepada JSONL",
+        description:
+          "Tukar CSV atau TSV kepada JSON Lines (NDJSON) dalam pelayar. Kekalkan ID sebagai teks atau kesan nilai JSON, pratonton objek bagi setiap baris dan muat turun fail .jsonl.",
+      },
+      nl: {
+        name: "CSV naar JSONL converteren",
+        description:
+          "Converteer CSV of TSV naar JSON Lines (NDJSON) in je browser. Bewaar ID’s als tekst of herken JSON-waarden, bekijk één object per rij en download een .jsonl-bestand.",
+      },
+      no: {
+        name: "CSV til JSONL-konverterer",
+        description:
+          "Konverter CSV eller TSV til JSON Lines (NDJSON) i nettleseren. Behold ID-er som tekst eller gjenkjenn JSON-verdier, forhåndsvis ett objekt per rad og last ned en .jsonl-fil.",
+      },
+      pl: {
+        name: "Konwerter CSV na JSONL",
+        description:
+          "Konwertuj CSV lub TSV na JSON Lines (NDJSON) w przeglądarce. Zachowaj identyfikatory jako tekst lub wykryj wartości JSON, wyświetl obiekt dla każdego wiersza i pobierz plik .jsonl.",
+      },
+      pt: {
+        name: "Conversor de CSV para JSONL",
+        description:
+          "Converta CSV ou TSV para JSON Lines (NDJSON) no navegador. Mantenha IDs como texto ou detete valores JSON, pré-visualize um objeto por linha e transfira um ficheiro .jsonl.",
+      },
+      ru: {
+        name: "Конвертер CSV в JSONL",
+        description:
+          "Преобразуйте CSV или TSV в JSON Lines (NDJSON) в браузере. Сохраните идентификаторы как текст или определите значения JSON, просмотрите объект для каждой строки и скачайте файл .jsonl.",
+      },
+      sv: {
+        name: "CSV till JSONL-konverterare",
+        description:
+          "Konvertera CSV eller TSV till JSON Lines (NDJSON) i webbläsaren. Behåll ID:n som text eller identifiera JSON-värden, förhandsgranska ett objekt per rad och ladda ner en .jsonl-fil.",
+      },
+      th: {
+        name: "ตัวแปลง CSV เป็น JSONL",
+        description:
+          "แปลง CSV หรือ TSV เป็น JSON Lines (NDJSON) ในเบราว์เซอร์ เก็บ ID เป็นข้อความหรือตรวจหาค่า JSON ดูตัวอย่างออบเจ็กต์แต่ละแถวและดาวน์โหลดไฟล์ .jsonl",
+      },
+      tr: {
+        name: "CSV - JSONL Dönüştürücü",
+        description:
+          "CSV veya TSV verilerini tarayıcınızda JSON Lines (NDJSON) biçimine dönüştürün. Kimlikleri metin olarak koruyun veya JSON değerlerini algılayın, her satır için bir nesneyi önizleyin ve .jsonl dosyası indirin.",
+      },
+      vi: {
+        name: "Trình chuyển đổi CSV sang JSONL",
+        description:
+          "Chuyển CSV hoặc TSV sang JSON Lines (NDJSON) trong trình duyệt. Giữ ID dưới dạng văn bản hoặc nhận diện giá trị JSON, xem trước đối tượng của từng hàng và tải tệp .jsonl.",
+      },
+      "zh-CN": {
+        name: "CSV 转 JSONL 转换器",
+        description:
+          "在浏览器中将 CSV 或 TSV 转换为 JSON Lines (NDJSON)。将 ID 保留为文本或检测 JSON 值，预览每行生成的对象并下载 .jsonl 文件。",
+      },
+      "zh-TW": {
+        name: "CSV 轉 JSONL 轉換器",
+        description:
+          "在瀏覽器中將 CSV 或 TSV 轉換為 JSON Lines (NDJSON)。將 ID 保留為文字或偵測 JSON 值，預覽每列產生的物件並下載 .jsonl 檔案。",
+      },
+    },
+  },
+  {
     slug: "csv-to-kml-converter",
     category: "geo",
     secondaryCategories: ["spreadsheet"],

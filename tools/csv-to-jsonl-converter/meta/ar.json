@@ -1,0 +1,4 @@
+{
+  "name": "محول CSV إلى JSONL",
+  "description": "حوّل CSV أو TSV إلى JSON Lines (NDJSON) في متصفحك. احتفظ بالمعرّفات كنص أو استنتج قيم JSON، وعاين كائنًا لكل صف ونزّل ملف ‎.jsonl."
+}

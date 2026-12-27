@@ -1,0 +1,4 @@
+{
+  "name": "CSV 轉 JSONL 轉換器",
+  "description": "在瀏覽器中將 CSV 或 TSV 轉換為 JSON Lines (NDJSON)。將 ID 保留為文字或偵測 JSON 值，預覽每列產生的物件並下載 .jsonl 檔案。"
+}
