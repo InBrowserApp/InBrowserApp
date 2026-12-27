@@ -22,10 +22,12 @@ test("compares parsed values by exact key including empty, multiline and inherit
 test("retains only safe diagnostics and treats duplicates as last assignment wins", () => {
   expect(parse("PORT=1\nPORT=2")).toEqual({
     values: { PORT: "2" },
-    issue: "duplicate",
-    line: 2,
+    warnings: { duplicate: [2], smartQuote: [] },
   })
-  expect(parse("A=“x”")).toMatchObject({ issue: "smartQuote", line: 1 })
+  expect(parse("A=“x”\nA=“y”\nB=1\nB=2").warnings).toEqual({
+    duplicate: [2, 4],
+    smartQuote: [1, 2],
+  })
   expect(parse("K=a\nprivate fragment=not-public")).toEqual({
     issue: "invalid",
     line: 2,
@@ -99,4 +101,19 @@ test("handles file-only paste and ignores unrelated clipboard items and stale fi
   await act(async () => finish(new TextEncoder().encode("OLD=secret").buffer))
   expect(screen.queryByText("Variables · 1")).toBeNull()
   screen.getByText(m.sample)
+})
+
+test("shows both warning types with bounded output for repeated keys", () => {
+  render(<Client lang="en" messages={m} />)
+  fireEvent.paste(screen.getAllByRole("textbox")[0]!, {
+    clipboardData: {
+      files: [],
+      types: ["text/plain"],
+      getData: () => "A=“x”\n" + "A=private\n".repeat(8),
+    },
+  })
+  screen.getByText(/Curly quotes on line 1/)
+  screen.getByText(/Repeated key on line 2.*Repeated key on line 4/)
+  screen.getByText("+5")
+  expect(screen.queryByText(/Repeated key on line 5/)).toBeNull()
 })

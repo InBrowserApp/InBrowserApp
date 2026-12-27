@@ -4,7 +4,8 @@ const limit = 256 * 1024
 type Values = Record<string, string>
 export type Configuration = {
   values?: Values
-  issue?: "invalid" | "duplicate" | "smartQuote" | "tooLarge" | "unreadable"
+  issue?: "invalid" | "tooLarge" | "unreadable"
+  warnings?: Record<"duplicate" | "smartQuote", number[]>
   line?: number
 }
 
@@ -14,16 +15,13 @@ export function parse(text: string): Configuration {
   if (text.includes("\0")) return { issue: "unreadable" }
   const { values, diagnostics } = parseEnv(text)
   // Invalid assignments may include sensitive fragments. Keep only the line number.
-  const error = diagnostics.find((d) => d.severity === "error")
-  if (error) return { issue: "invalid", line: error.line }
-  const first = diagnostics[0]
-  if (first)
-    return {
-      values,
-      issue: first.code === "duplicate" ? "duplicate" : "smartQuote",
-      line: first.line,
-    }
-  return { values }
+  if (!diagnostics.length) return { values }
+  const warnings = { duplicate: [] as number[], smartQuote: [] as number[] }
+  for (const { code, severity, line } of diagnostics) {
+    if (severity === "error") return { issue: "invalid", line }
+    if (code === "duplicate" || code === "smartQuote") warnings[code].push(line)
+  }
+  return { values, warnings }
 }
 
 export async function readFile(file: File): Promise<Configuration> {

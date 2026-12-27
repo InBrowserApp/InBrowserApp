@@ -6,7 +6,7 @@ Na przykład A zawiera `PORT=3000` i `LOG_LEVEL=info`, a B zawiera `PORT=8080` i
 
 ## Co jest uznawane za różnicę?
 
-Wielkość liter w nazwach ma znaczenie. Kolejność, komentarze i równoważne cytowanie nie wpływają na wynik. Parser akceptuje opcjonalny prefiks `export` i wielowierszowe wartości w cudzysłowach. W nazwach używaj liter, cyfr i podkreśleń, zaczynając od litery lub podkreślenia. Wartość zawierającą dosłowny `#` ujmij w cudzysłów. Jeśli nazwa występuje dwa razy, używane jest ostatnie przypisanie. Popraw nieprawidłowe wiersze w edytorze i ponownie wczytaj plik.
+Wielkość liter w nazwach ma znaczenie. Kolejność, komentarze i równoważne cytowanie nie wpływają na wynik. Parser akceptuje opcjonalny prefiks `export` i wielowierszowe wartości w cudzysłowach. W nazwach używaj liter (A–Z, a–z), cyfr (0–9) i podkreśleń, zaczynając od litery lub podkreślenia. Wartość zawierającą dosłowny `#` ujmij w cudzysłów. Jeśli nazwa występuje dwa razy, używane jest ostatnie przypisanie. Popraw nieprawidłowe wiersze w edytorze i ponownie wczytaj plik.
 
 Porównywane są ciągi znaków, więc `001` różni się od `1`. Odwołania takie jak `${HOST}` pozostają dosłowne. Polecenia powłoki nie są uruchamiane. Sprawdź zasady rozwijania i znaków ucieczki swojego programu wczytującego. [Konwerter .env](/pl/tools/env-converter/) używa tego samego parsera do konwersji JSON i YAML.
 

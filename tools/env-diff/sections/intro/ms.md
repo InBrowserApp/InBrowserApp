@@ -6,7 +6,7 @@ Contohnya, jika A mengandungi `PORT=3000` dan `LOG_LEVEL=info` manakala B mengan
 
 ## Apakah yang dikira sebagai perbezaan?
 
-Huruf besar dan huruf kecil dibezakan dalam nama pemboleh ubah. Susunan, komen dan penggunaan tanda petik yang menghasilkan nilai yang sama tidak mempengaruhi keputusan. Penghurai menerima awalan pilihan `export` dan nilai berbilang baris yang diapit tanda petik. Gunakan huruf, digit dan garis bawah untuk nama. Mulakan nama dengan huruf atau garis bawah. Jika `#` ialah sebahagian daripada nilai, apit nilai itu dengan tanda petik. Jika nama berulang, umpukan terakhir digunakan. Betulkan baris yang tidak sah dalam penyunting anda dan muatkan semula fail.
+Huruf besar dan huruf kecil dibezakan dalam nama pemboleh ubah. Susunan, komen dan penggunaan tanda petik yang menghasilkan nilai yang sama tidak mempengaruhi keputusan. Penghurai menerima awalan pilihan `export` dan nilai berbilang baris yang diapit tanda petik. Gunakan huruf (A–Z, a–z), digit (0–9) dan garis bawah untuk nama. Mulakan nama dengan huruf atau garis bawah. Jika `#` ialah sebahagian daripada nilai, apit nilai itu dengan tanda petik. Jika nama berulang, umpukan terakhir digunakan. Betulkan baris yang tidak sah dalam penyunting anda dan muatkan semula fail.
 
 Nilai dibandingkan sebagai rentetan, jadi `001` berbeza daripada `1`. Rujukan seperti `${HOST}` dikekalkan seperti yang ditulis. Tiada perintah shell dijalankan. Semak cara pemuat anda mengendalikan pengembangan pemboleh ubah dan jujukan lepasan. [Penukar .env](/ms/tools/env-converter/) menggunakan penghurai yang sama untuk penukaran kepada JSON dan YAML.
 

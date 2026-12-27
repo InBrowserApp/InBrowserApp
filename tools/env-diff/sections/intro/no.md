@@ -6,9 +6,9 @@ Hvis A for eksempel inneholder `PORT=3000` og `LOG_LEVEL=info`, mens B inneholde
 
 ## Hva regnes som en forskjell?
 
-Navn skiller mellom store og små bokstaver. Rekkefølge, kommentarer og tilsvarende anførselstegn påvirker ikke resultatet. Parseren godtar valgfritt `export`-prefiks og verdier i anførselstegn over flere linjer. Bruk bokstaver, sifre og understrek i navn som begynner med bokstav eller understrek. Sett en verdi med bokstavelig `#` i anførselstegn. Hvis et navn vises to ganger, brukes siste tilordning. Rett ugyldige linjer i redigeringsprogrammet og last filen på nytt.
+Navn skiller mellom store og små bokstaver. Rekkefølge, kommentarer og tilsvarende anførselstegn påvirker ikke resultatet. Parseren godtar valgfritt `export`-prefiks og verdier i anførselstegn over flere linjer. Bruk bokstaver (A–Z, a–z), sifre (0–9) og understrek i navn som begynner med bokstav eller understrek. Sett en verdi med bokstavelig `#` i anførselstegn. Hvis et navn vises to ganger, brukes siste tilordning. Rett ugyldige linjer i redigeringsprogrammet og last filen på nytt.
 
-Sammenligningen bruker strenger, så `001` er forskjellig fra `1`. Referanser som `${HOST}` forblir bokstavelige. Ingen skallkommandoer kjøres. Kontroller din egen innlasters regler for utvidelse og escaping. [.env-konvertereren](/no/tools/env-converter/) bruker samme parser for JSON og YAML.
+Sammenligningen bruker strenger, så `001` er forskjellig fra `1`. Referanser som `${HOST}` forblir bokstavelige. Ingen skallkommandoer kjøres. Kontroller din egen innlasters regler for utvidelse og escaping. [.env-konverteren](/no/tools/env-converter/) bruker samme parser for JSON og YAML.
 
 ## Del en konfigurasjonsrapport
 

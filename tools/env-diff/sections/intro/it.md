@@ -6,7 +6,7 @@ Per esempio, se A contiene `PORT=3000` e `LOG_LEVEL=info`, mentre B contiene `PO
 
 ## Cosa conta come differenza?
 
-I nomi distinguono maiuscole e minuscole. Ordine, commenti e virgolette equivalenti non influiscono sul risultato. Il parser accetta il prefisso facoltativo `export` e valori tra virgolette su più righe. Usa lettere, cifre e trattini bassi per nomi che iniziano con una lettera o un trattino basso. Metti tra virgolette un valore contenente un `#` letterale. Se un nome compare due volte, si usa l’ultima assegnazione. Correggi le righe non valide nell’editor e ricarica il file.
+I nomi distinguono maiuscole e minuscole. Ordine, commenti e virgolette equivalenti non influiscono sul risultato. Il parser accetta il prefisso facoltativo `export` e valori tra virgolette su più righe. Usa lettere (A–Z, a–z), cifre (0–9) e trattini bassi per nomi che iniziano con una lettera o un trattino basso. Metti tra virgolette un valore contenente un `#` letterale. Se un nome compare due volte, si usa l’ultima assegnazione. Correggi le righe non valide nell’editor e ricarica il file.
 
 Il confronto usa stringhe, quindi `001` è diverso da `1`. Riferimenti come `${HOST}` restano letterali. Non vengono eseguiti comandi shell. Controlla le regole di espansione ed escape del tuo caricatore. Il [convertitore .env](/it/tools/env-converter/) usa lo stesso parser per JSON e YAML.
 

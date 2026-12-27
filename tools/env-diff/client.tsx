@@ -68,7 +68,7 @@ export default function EnvDiff({
     <div className="grid min-w-0 grid-cols-1 gap-4 [overflow-wrap:anywhere]">
       <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
         {(["a", "b"] as const).map((side) => {
-          const { values, issue, line } = pair[side]
+          const { values, issue, line, warnings } = pair[side]
           return (
             <section
               key={side}
@@ -118,16 +118,32 @@ export default function EnvDiff({
                   </p>
                 )}
                 {issue && (
-                  <p
-                    className={
-                      values
-                        ? "text-amber-700 dark:text-amber-300"
-                        : "text-destructive"
-                    }
-                  >
+                  <p className="text-destructive">
                     {m[issue].replace("{line}", n(line ?? 0))}
                   </p>
                 )}
+                {warnings &&
+                  (["duplicate", "smartQuote"] as const).map((type) => {
+                    const lines = warnings[type]
+                    if (!lines.length) return null
+                    return (
+                      <p
+                        key={type}
+                        className="text-amber-700 dark:text-amber-300"
+                      >
+                        {lines
+                          .slice(0, 3)
+                          .map((line) => m[type].replace("{line}", n(line)))
+                          .join(" ")}
+                        {lines.length > 3 && (
+                          <>
+                            {" "}
+                            <bdi dir="ltr">+{n(lines.length - 3)}</bdi>
+                          </>
+                        )}
+                      </p>
+                    )
+                  })}
               </div>
             </section>
           )

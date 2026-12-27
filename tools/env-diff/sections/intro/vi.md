@@ -6,7 +6,7 @@ Ví dụ, nếu A chứa `PORT=3000` và `LOG_LEVEL=info`, còn B chứa `PORT=8
 
 ## Những khác biệt nào ảnh hưởng đến kết quả?
 
-Tên biến phân biệt chữ hoa và chữ thường. Thứ tự, chú thích và các cách dùng dấu nháy cho cùng một giá trị đều không ảnh hưởng đến kết quả. Bộ phân tích cú pháp chấp nhận tiền tố tùy chọn `export` và giá trị trải dài trên nhiều dòng trong cặp dấu nháy. Tên biến chỉ gồm chữ cái, chữ số và dấu gạch dưới, bắt đầu bằng chữ cái hoặc dấu gạch dưới. Nếu `#` là một phần của giá trị, hãy đặt giá trị trong cặp dấu nháy. Khi tên biến lặp lại, công cụ dùng giá trị được gán lần cuối. Hãy sửa các dòng không hợp lệ trong trình soạn thảo rồi tải lại tệp.
+Tên biến phân biệt chữ hoa và chữ thường. Thứ tự, chú thích và các cách dùng dấu nháy cho cùng một giá trị đều không ảnh hưởng đến kết quả. Bộ phân tích cú pháp chấp nhận tiền tố tùy chọn `export` và giá trị trải dài trên nhiều dòng trong cặp dấu nháy. Tên biến chỉ gồm chữ cái (A–Z, a–z), chữ số (0–9) và dấu gạch dưới, bắt đầu bằng chữ cái hoặc dấu gạch dưới. Nếu `#` là một phần của giá trị, hãy đặt giá trị trong cặp dấu nháy. Khi tên biến lặp lại, công cụ dùng giá trị được gán lần cuối. Hãy sửa các dòng không hợp lệ trong trình soạn thảo rồi tải lại tệp.
 
 Công cụ so sánh các giá trị dưới dạng chuỗi nên `001` khác `1`. Các tham chiếu như `${HOST}` được giữ nguyên. Công cụ không chạy lệnh shell. Hãy kiểm tra cách trình nạp của bạn xử lý việc mở rộng biến và ký tự thoát. [Trình chuyển đổi .env](/vi/tools/env-converter/) dùng cùng bộ phân tích cú pháp để chuyển đổi sang JSON và YAML.
 

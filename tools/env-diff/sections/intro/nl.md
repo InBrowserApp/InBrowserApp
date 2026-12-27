@@ -6,7 +6,7 @@ Als A bijvoorbeeld `PORT=3000` en `LOG_LEVEL=info` bevat en B `PORT=8080` en `DE
 
 ## Wat telt als verschil?
 
-Namen zijn hoofdlettergevoelig. Volgorde, opmerkingen en gelijkwaardige aanhalingstekens beïnvloeden het resultaat niet. De parser accepteert een optioneel `export`-voorvoegsel en waarden tussen aanhalingstekens over meerdere regels. Gebruik letters, cijfers en onderstrepingstekens voor namen die beginnen met een letter of onderstrepingsteken. Zet een waarde met een letterlijke `#` tussen aanhalingstekens. Bij een dubbele naam geldt de laatste toekenning. Herstel ongeldige regels in je editor en laad het bestand opnieuw.
+Namen zijn hoofdlettergevoelig. Volgorde, opmerkingen en gelijkwaardige aanhalingstekens beïnvloeden het resultaat niet. De parser accepteert een optioneel `export`-voorvoegsel en waarden tussen aanhalingstekens over meerdere regels. Gebruik letters (A–Z, a–z), cijfers (0–9) en onderstrepingstekens voor namen die beginnen met een letter of onderstrepingsteken. Zet een waarde met een letterlijke `#` tussen aanhalingstekens. Bij een dubbele naam geldt de laatste toekenning. Herstel ongeldige regels in je editor en laad het bestand opnieuw.
 
 De vergelijking gebruikt tekenreeksen, dus `001` verschilt van `1`. Verwijzingen zoals `${HOST}` blijven letterlijk. Er worden geen shellopdrachten uitgevoerd. Controleer de uitbreidings- en escaperegels van je eigen loader. De [.env-converter](/nl/tools/env-converter/) gebruikt dezelfde parser voor JSON en YAML.
 

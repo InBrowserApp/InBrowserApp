@@ -6,7 +6,7 @@ Misalnya, jika A berisi `PORT=3000` dan `LOG_LEVEL=info`, sedangkan B berisi `PO
 
 ## Apa yang dianggap berbeda?
 
-Nama variabel membedakan huruf besar dan kecil. Urutan, komentar, dan penggunaan tanda kutip yang menghasilkan nilai yang sama tidak memengaruhi hasil. Pengurai menerima awalan opsional `export` dan nilai yang mencakup beberapa baris dalam tanda kutip. Gunakan huruf, angka, dan garis bawah untuk nama variabel. Awali nama dengan huruf atau garis bawah. Apit nilai dengan tanda kutip jika `#` merupakan bagian dari nilai. Jika nama berulang, alat ini menggunakan nilai yang terakhir ditetapkan. Perbaiki baris yang tidak valid di editor Anda, lalu muat ulang file.
+Nama variabel membedakan huruf besar dan kecil. Urutan, komentar, dan penggunaan tanda kutip yang menghasilkan nilai yang sama tidak memengaruhi hasil. Pengurai menerima awalan opsional `export` dan nilai yang mencakup beberapa baris dalam tanda kutip. Gunakan huruf (A–Z, a–z), angka (0–9), dan garis bawah untuk nama variabel. Awali nama dengan huruf atau garis bawah. Apit nilai dengan tanda kutip jika `#` merupakan bagian dari nilai. Jika nama berulang, alat ini menggunakan nilai yang terakhir ditetapkan. Perbaiki baris yang tidak valid di editor Anda, lalu muat ulang file.
 
 Nilai dibandingkan sebagai string, sehingga `001` berbeda dari `1`. Referensi seperti `${HOST}` tetap seperti yang ditulis. Alat ini tidak menjalankan perintah shell. Periksa aturan ekspansi variabel dan karakter escape pada pemuat yang Anda gunakan. [Konverter .env](/id/tools/env-converter/) menggunakan pengurai yang sama untuk konversi ke JSON dan YAML.
 

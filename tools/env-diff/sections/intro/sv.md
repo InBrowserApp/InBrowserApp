@@ -6,7 +6,7 @@ Om A till exempel innehåller `PORT=3000` och `LOG_LEVEL=info` medan B innehåll
 
 ## Vad räknas som en skillnad?
 
-Namn skiljer mellan stora och små bokstäver. Ordning, kommentarer och likvärdiga citattecken påverkar inte resultatet. Parsern accepterar ett valfritt `export`-prefix och citerade värden över flera rader. Använd bokstäver, siffror och understreck i namn som börjar med en bokstav eller ett understreck. Sätt ett värde som innehåller bokstavligt `#` inom citattecken. Om ett namn förekommer två gånger används den sista tilldelningen. Rätta ogiltiga rader i din redigerare och läs in filen igen.
+Namn skiljer mellan stora och små bokstäver. Ordning, kommentarer och likvärdiga citattecken påverkar inte resultatet. Parsern accepterar ett valfritt `export`-prefix och citerade värden över flera rader. Använd bokstäver (A–Z, a–z), siffror (0–9) och understreck i namn som börjar med en bokstav eller ett understreck. Sätt ett värde som innehåller bokstavligt `#` inom citattecken. Om ett namn förekommer två gånger används den sista tilldelningen. Rätta ogiltiga rader i din redigerare och läs in filen igen.
 
 Jämförelsen använder strängar, så `001` skiljer sig från `1`. Referenser som `${HOST}` förblir bokstavliga. Inga skalkommandon körs. Kontrollera reglerna för expansion och escape i din egen inläsare. [.env-omvandlaren](/sv/tools/env-converter/) använder samma parser för JSON och YAML.
 

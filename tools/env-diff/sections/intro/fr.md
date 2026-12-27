@@ -6,7 +6,7 @@ Par exemple, si A contient `PORT=3000` et `LOG_LEVEL=info`, et B contient `PORT=
 
 ## Qu’est-ce qui compte comme différence ?
 
-Les noms respectent la casse. L’ordre, les commentaires et les guillemets équivalents ne changent pas le résultat. L’analyseur accepte le préfixe facultatif `export` et les valeurs entre guillemets sur plusieurs lignes. Utilisez lettres, chiffres et traits de soulignement pour les noms qui commencent par une lettre ou un trait de soulignement. Mettez entre guillemets une valeur contenant un `#` littéral. Si un nom apparaît deux fois, la dernière affectation est retenue. Corrigez les lignes invalides dans votre éditeur puis rechargez le fichier.
+Les noms respectent la casse. L’ordre, les commentaires et les guillemets équivalents ne changent pas le résultat. L’analyseur accepte le préfixe facultatif `export` et les valeurs entre guillemets sur plusieurs lignes. Utilisez lettres (A–Z, a–z), chiffres (0–9) et traits de soulignement pour les noms qui commencent par une lettre ou un trait de soulignement. Mettez entre guillemets une valeur contenant un `#` littéral. Si un nom apparaît deux fois, la dernière affectation est retenue. Corrigez les lignes invalides dans votre éditeur puis rechargez le fichier.
 
 La comparaison utilise des chaînes, donc `001` diffère de `1`. Les références comme `${HOST}` restent littérales. Aucune commande shell n’est exécutée. Vérifiez les règles d’expansion et d’échappement de votre chargeur. Le [convertisseur .env](/fr/tools/env-converter/) utilise le même analyseur pour JSON et YAML.
 
