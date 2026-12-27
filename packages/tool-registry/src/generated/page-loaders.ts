@@ -1632,6 +1632,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "subtitle-converter": () => import("@tool/subtitle-converter/page"),
   "subtitle-drift-fixer": () => import("@tool/subtitle-drift-fixer/page"),
   "subtitle-trimmer": () => import("@tool/subtitle-trimmer/page"),
+  "subwoofer-port-length-calculator": () =>
+    import("@tool/subwoofer-port-length-calculator/page"),
   "subwoofer-wiring-calculator": () =>
     import("@tool/subwoofer-wiring-calculator/page"),
   "sudoku-generator": () => import("@tool/sudoku-generator/page"),

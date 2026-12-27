@@ -6334,6 +6334,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Kalkulator długości tunelu bass-reflex",
+    slug: "subwoofer-port-length-calculator",
+  },
+  {
+    category: "audio",
     name: "Kalkulator podłączenia subwooferów",
     slug: "subwoofer-wiring-calculator",
   },

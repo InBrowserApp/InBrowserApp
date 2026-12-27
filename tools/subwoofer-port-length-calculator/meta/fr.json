@@ -1,0 +1,4 @@
+{
+  "name": "Calcul de la longueur d’évent d’un caisson de basses",
+  "description": "Calculez la longueur d’un évent circulaire ou la fréquence d’accord d’un caisson à partir du volume net, du diamètre intérieur et du nombre d’évents, en litres et cm ou en ft³ et pouces."
+}

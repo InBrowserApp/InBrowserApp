@@ -6334,6 +6334,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "サブウーファーのバスレフポート長計算",
+    slug: "subwoofer-port-length-calculator",
+  },
+  {
+    category: "audio",
     name: "サブウーファー配線・インピーダンス計算ツール",
     slug: "subwoofer-wiring-calculator",
   },

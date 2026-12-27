@@ -6334,6 +6334,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "เครื่องคำนวณความยาวท่อพอร์ตตู้ซับวูฟเฟอร์",
+    slug: "subwoofer-port-length-calculator",
+  },
+  {
+    category: "audio",
     name: "เครื่องคำนวณอิมพีแดนซ์ซับวูฟเฟอร์",
     slug: "subwoofer-wiring-calculator",
   },

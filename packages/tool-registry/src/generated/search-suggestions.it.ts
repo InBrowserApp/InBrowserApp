@@ -6334,6 +6334,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Calcolatore lunghezza condotto reflex per subwoofer",
+    slug: "subwoofer-port-length-calculator",
+  },
+  {
+    category: "audio",
     name: "Calcolatore di impedenza dei subwoofer",
     slug: "subwoofer-wiring-calculator",
   },

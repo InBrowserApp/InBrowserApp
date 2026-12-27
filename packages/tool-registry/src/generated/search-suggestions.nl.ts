@@ -6334,6 +6334,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Lengte van de basreflexpoort berekenen",
+    slug: "subwoofer-port-length-calculator",
+  },
+  {
+    category: "audio",
     name: "Impedantie van subwoofers berekenen",
     slug: "subwoofer-wiring-calculator",
   },

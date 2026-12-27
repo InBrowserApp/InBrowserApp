@@ -6334,6 +6334,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "מחשבון אורך פורט לסאב־וופר",
+    slug: "subwoofer-port-length-calculator",
+  },
+  {
+    category: "audio",
     name: "מחשבון חיבור סאב־וופרים",
     slug: "subwoofer-wiring-calculator",
   },

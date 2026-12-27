@@ -6334,6 +6334,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Калькулятор длины фазоинвертора для сабвуфера",
+    slug: "subwoofer-port-length-calculator",
+  },
+  {
+    category: "audio",
     name: "Калькулятор подключения сабвуферов",
     slug: "subwoofer-wiring-calculator",
   },

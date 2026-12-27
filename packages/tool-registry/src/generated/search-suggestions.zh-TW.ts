@@ -6334,6 +6334,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "重低音喇叭低音反射管長度計算機",
+    slug: "subwoofer-port-length-calculator",
+  },
+  {
+    category: "audio",
     name: "重低音喇叭接線阻抗計算機",
     slug: "subwoofer-wiring-calculator",
   },
