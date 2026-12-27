@@ -1,0 +1,19 @@
+{
+  "source": "Utgangspunkt",
+  "measured": "Målt avstand (cm/360°)",
+  "sensitivity": "Følsomhet i spillet",
+  "distance": "Avstand per hel omdreining (cm)",
+  "dpi": "Nåværende DPI",
+  "target": "Ny DPI (valgfritt)",
+  "same": "Samme som nåværende DPI",
+  "desired": "Musens DPI",
+  "hint": "Tilpasser horisontale vendinger uten zoom, med standard yaw for hvert spill og uten museakselerasjon.",
+  "results": "Tilsvarende følsomhet",
+  "travel": "Musebevegelse per 360°",
+  "missing": "Oppgi positive verdier for å se tilsvarende innstillinger.",
+  "positive": "Oppgi et tall større enn null.",
+  "copy": "Kopier",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes",
+  "reset": "Tilbakestill eksempelet"
+}

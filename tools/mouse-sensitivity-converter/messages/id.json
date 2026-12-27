@@ -1,0 +1,19 @@
+{
+  "source": "Titik awal",
+  "measured": "Jarak terukur (cm/360°)",
+  "sensitivity": "Sensitivitas dalam game",
+  "distance": "Jarak per putaran penuh (cm)",
+  "dpi": "DPI saat ini",
+  "target": "DPI baru (opsional)",
+  "same": "Sama dengan DPI saat ini",
+  "desired": "DPI mouse",
+  "hint": "Menyamakan putaran horizontal tanpa zoom, memakai yaw bawaan tiap game dan tanpa akselerasi mouse.",
+  "results": "Sensitivitas yang sesuai",
+  "travel": "Jarak gerak mouse per 360°",
+  "missing": "Masukkan nilai positif untuk melihat pengaturan yang sesuai.",
+  "positive": "Masukkan angka lebih besar dari nol.",
+  "copy": "Salin",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin",
+  "reset": "Atur ulang contoh"
+}

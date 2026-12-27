@@ -4359,6 +4359,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "device",
+    name: "Penukar Sensitiviti Tetikus",
+    slug: "mouse-sensitivity-converter",
+  },
+  {
+    category: "device",
     name: "Penguji tetikus",
     slug: "mouse-tester",
   },

@@ -1,0 +1,19 @@
+{
+  "source": "Thiết lập ban đầu",
+  "measured": "Khoảng cách đo được",
+  "sensitivity": "Độ nhạy trong trò chơi",
+  "distance": "Khoảng cách xoay một vòng (cm)",
+  "dpi": "DPI hiện tại",
+  "target": "DPI mới (tùy chọn)",
+  "same": "Giống DPI hiện tại",
+  "desired": "DPI chuột",
+  "hint": "Khớp vòng xoay ngang khi không phóng đại, dùng yaw mặc định của từng trò chơi và không tăng tốc chuột.",
+  "results": "Độ nhạy tương ứng",
+  "travel": "Quãng di chuột mỗi 360°",
+  "missing": "Nhập giá trị dương để xem thiết lập tương ứng.",
+  "positive": "Nhập số lớn hơn 0.",
+  "copy": "Sao chép",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại",
+  "reset": "Đặt lại ví dụ"
+}

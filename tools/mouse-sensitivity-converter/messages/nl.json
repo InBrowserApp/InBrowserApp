@@ -1,0 +1,19 @@
+{
+  "source": "Uitgangspunt",
+  "measured": "Gemeten afstand (cm/360°)",
+  "sensitivity": "Gevoeligheid in de game",
+  "distance": "Afstand per volledige draai (cm)",
+  "dpi": "Huidige DPI",
+  "target": "Nieuwe DPI (optioneel)",
+  "same": "Gelijk aan huidige DPI",
+  "desired": "Muis-DPI",
+  "hint": "Stemt horizontale draaien zonder zoom af met de standaard yaw van elke game en zonder muisversnelling.",
+  "results": "Bijpassende gevoeligheid",
+  "travel": "Muisbeweging per 360°",
+  "missing": "Voer positieve waarden in om bijpassende instellingen te zien.",
+  "positive": "Voer een getal groter dan nul in.",
+  "copy": "Kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "reset": "Voorbeeld herstellen"
+}

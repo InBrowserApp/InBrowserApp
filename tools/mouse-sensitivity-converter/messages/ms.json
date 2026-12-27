@@ -1,0 +1,19 @@
+{
+  "source": "Titik mula",
+  "measured": "Jarak diukur (cm/360°)",
+  "sensitivity": "Sensitiviti dalam permainan",
+  "distance": "Jarak satu putaran penuh (cm)",
+  "dpi": "DPI semasa",
+  "target": "DPI baharu (pilihan)",
+  "same": "Sama seperti DPI semasa",
+  "desired": "DPI tetikus",
+  "hint": "Memadankan putaran mendatar tanpa zum, menggunakan yaw lalai setiap permainan tanpa pecutan tetikus.",
+  "results": "Sensitiviti sepadan",
+  "travel": "Jarak gerakan tetikus per 360°",
+  "missing": "Masukkan nilai positif untuk melihat tetapan sepadan.",
+  "positive": "Masukkan nombor lebih besar daripada sifar.",
+  "copy": "Salin",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "reset": "Tetapkan semula contoh"
+}

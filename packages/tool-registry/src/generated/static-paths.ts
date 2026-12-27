@@ -80134,6 +80134,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "mouse-sensitivity-converter",
+    language: "ar",
+  },
+  {
+    slug: "mouse-sensitivity-converter",
+    language: "de",
+  },
+  {
+    slug: "mouse-sensitivity-converter",
+    language: "en",
+  },
+  {
+    slug: "mouse-sensitivity-converter",
+    language: "es",
+  },
+  {
+    slug: "mouse-sensitivity-converter",
+    language: "fr",
+  },
+  {
+    slug: "mouse-sensitivity-converter",
+    language: "he",
+  },
+  {
+    slug: "mouse-sensitivity-converter",
+    language: "hi",
+  },
+  {
+    slug: "mouse-sensitivity-converter",
+    language: "id",
+  },
+  {
+    slug: "mouse-sensitivity-converter",
+    language: "it",
+  },
+  {
+    slug: "mouse-sensitivity-converter",
+    language: "ja",
+  },
+  {
+    slug: "mouse-sensitivity-converter",
+    language: "ko",
+  },
+  {
+    slug: "mouse-sensitivity-converter",
+    language: "ms",
+  },
+  {
+    slug: "mouse-sensitivity-converter",
+    language: "nl",
+  },
+  {
+    slug: "mouse-sensitivity-converter",
+    language: "no",
+  },
+  {
+    slug: "mouse-sensitivity-converter",
+    language: "pl",
+  },
+  {
+    slug: "mouse-sensitivity-converter",
+    language: "pt",
+  },
+  {
+    slug: "mouse-sensitivity-converter",
+    language: "ru",
+  },
+  {
+    slug: "mouse-sensitivity-converter",
+    language: "sv",
+  },
+  {
+    slug: "mouse-sensitivity-converter",
+    language: "th",
+  },
+  {
+    slug: "mouse-sensitivity-converter",
+    language: "tr",
+  },
+  {
+    slug: "mouse-sensitivity-converter",
+    language: "vi",
+  },
+  {
+    slug: "mouse-sensitivity-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "mouse-sensitivity-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "mouse-tester",
     language: "ar",
   },

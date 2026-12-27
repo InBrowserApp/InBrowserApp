@@ -1,0 +1,19 @@
+{
+  "source": "Punkt wyjścia",
+  "measured": "Zmierzona odległość",
+  "sensitivity": "Czułość w grze",
+  "distance": "Odległość na pełny obrót (cm)",
+  "dpi": "Obecne DPI",
+  "target": "Nowe DPI (opcjonalnie)",
+  "same": "Takie samo jak obecne DPI",
+  "desired": "DPI myszy",
+  "hint": "Dopasowuje obroty w poziomie bez przybliżenia, przy domyślnej wartości yaw każdej gry i bez akceleracji myszy.",
+  "results": "Dopasowana czułość",
+  "travel": "Ruch myszy na 360°",
+  "missing": "Wpisz dodatnie wartości, aby zobaczyć dopasowane ustawienia.",
+  "positive": "Wpisz liczbę większą od zera.",
+  "copy": "Kopiuj",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "reset": "Przywróć przykład"
+}

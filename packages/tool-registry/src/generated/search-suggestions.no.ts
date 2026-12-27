@@ -4359,6 +4359,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "device",
+    name: "Omregner for musefølsomhet",
+    slug: "mouse-sensitivity-converter",
+  },
+  {
+    category: "device",
     name: "Mustester",
     slug: "mouse-tester",
   },

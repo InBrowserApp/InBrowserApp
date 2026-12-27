@@ -4359,6 +4359,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "device",
+    name: "Công cụ chuyển đổi độ nhạy chuột",
+    slug: "mouse-sensitivity-converter",
+  },
+  {
+    category: "device",
     name: "Công cụ kiểm tra chuột",
     slug: "mouse-tester",
   },

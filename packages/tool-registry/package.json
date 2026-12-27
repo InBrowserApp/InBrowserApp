@@ -878,6 +878,7 @@
     "@tool/morse-code-converter": "workspace:*",
     "@tool/mortgage-calculator": "workspace:*",
     "@tool/mortgage-recast-calculator": "workspace:*",
+    "@tool/mouse-sensitivity-converter": "workspace:*",
     "@tool/mouse-tester": "workspace:*",
     "@tool/mov-to-mp4-converter": "workspace:*",
     "@tool/mp3-tag-editor": "workspace:*",

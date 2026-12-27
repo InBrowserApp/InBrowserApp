@@ -1,0 +1,19 @@
+{
+  "source": "Punto de partida",
+  "measured": "Distancia medida (cm/360°)",
+  "sensitivity": "Sensibilidad en el juego",
+  "distance": "Distancia por vuelta completa (cm)",
+  "dpi": "DPI actual",
+  "target": "Nuevo DPI (opcional)",
+  "same": "Igual al DPI actual",
+  "desired": "DPI del ratón",
+  "hint": "Iguala los giros horizontales sin zoom, con el yaw predeterminado de cada juego y sin aceleración del ratón.",
+  "results": "Sensibilidad equivalente",
+  "travel": "Recorrido del ratón por 360°",
+  "missing": "Introduce valores positivos para ver los ajustes equivalentes.",
+  "positive": "Introduce un número mayor que cero.",
+  "copy": "Copiar",
+  "copied": "Copiado",
+  "failed": "Error al copiar",
+  "reset": "Restablecer ejemplo"
+}

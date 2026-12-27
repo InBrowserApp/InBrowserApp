@@ -113418,6 +113418,142 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "mouse-sensitivity-converter",
+    category: "device",
+    secondaryCategories: ["games"],
+    icon: "mouse",
+    tags: [
+      "mouse sensitivity",
+      "sens converter",
+      "cm/360",
+      "DPI",
+      "FPS",
+      "CS2",
+      "VALORANT",
+      "Overwatch 2",
+      "Apex Legends",
+      "TF2",
+      "yaw",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل حساسية الماوس",
+        description:
+          "طابق حساسية الماوس بين CS2 وVALORANT وApex Legends وOverwatch 2 وTF2. احسب سم/360° أو أدخل مسافة مقاسة لإيجاد الإعدادات عند DPI جديد.",
+      },
+      de: {
+        name: "Mausempfindlichkeit umrechnen",
+        description:
+          "Gleiche die Mausempfindlichkeit zwischen CS2, VALORANT, Apex Legends, Overwatch 2 und TF2 ab. Berechne cm/360° oder gib eine gemessene Strecke für eine neue DPI ein.",
+      },
+      en: {
+        name: "Mouse Sensitivity Converter",
+        description:
+          "Match mouse sensitivity across CS2, VALORANT, Apex Legends, Overwatch 2 and TF2. Calculate cm/360° or enter a measured distance to find settings at a new DPI.",
+      },
+      es: {
+        name: "Conversor de sensibilidad del ratón",
+        description:
+          "Iguala la sensibilidad del ratón entre CS2, VALORANT, Apex Legends, Overwatch 2 y TF2. Calcula cm/360° o introduce una distancia medida para obtener ajustes con otro DPI.",
+      },
+      fr: {
+        name: "Convertisseur de sensibilité de souris",
+        description:
+          "Harmonisez la sensibilité entre CS2, VALORANT, Apex Legends, Overwatch 2 et TF2. Calculez les cm/360° ou saisissez une distance mesurée pour trouver les réglages à un nouveau DPI.",
+      },
+      he: {
+        name: "ממיר רגישות עכבר",
+        description:
+          "התאימו רגישות עכבר בין CS2, VALORANT, Apex Legends, Overwatch 2 ו־TF2. חשבו ס״מ ל־360° או הזינו מרחק מדוד כדי למצוא הגדרות ל־DPI חדש.",
+      },
+      hi: {
+        name: "माउस संवेदनशीलता कनवर्टर",
+        description:
+          "CS2, VALORANT, Apex Legends, Overwatch 2 और TF2 में माउस संवेदनशीलता मिलाएँ। cm/360° निकालें या नए DPI पर सेटिंग पाने के लिए मापी हुई दूरी डालें।",
+      },
+      id: {
+        name: "Konverter Sensitivitas Mouse",
+        description:
+          "Samakan sensitivitas mouse di CS2, VALORANT, Apex Legends, Overwatch 2, dan TF2. Hitung cm/360° atau masukkan jarak terukur untuk mencari pengaturan pada DPI baru.",
+      },
+      it: {
+        name: "Convertitore di sensibilità del mouse",
+        description:
+          "Abbina la sensibilità del mouse tra CS2, VALORANT, Apex Legends, Overwatch 2 e TF2. Calcola i cm/360° o inserisci una distanza misurata per trovare le impostazioni a un nuovo DPI.",
+      },
+      ja: {
+        name: "マウス感度コンバーター",
+        description:
+          "CS2、VALORANT、Apex Legends、Overwatch 2、TF2 のマウス感度を合わせます。cm/360°を計算するか実測距離を入力し、新しい DPI での設定を求めます。",
+      },
+      ko: {
+        name: "마우스 감도 변환기",
+        description:
+          "CS2, VALORANT, Apex Legends, Overwatch 2, TF2의 마우스 감도를 맞춥니다. cm/360°를 계산하거나 실측 거리를 입력해 새 DPI의 설정을 찾습니다.",
+      },
+      ms: {
+        name: "Penukar Sensitiviti Tetikus",
+        description:
+          "Padankan sensitiviti tetikus antara CS2, VALORANT, Apex Legends, Overwatch 2 dan TF2. Kira cm/360° atau masukkan jarak yang diukur untuk mencari tetapan pada DPI baharu.",
+      },
+      nl: {
+        name: "Muisgevoeligheid omrekenen",
+        description:
+          "Stem de muisgevoeligheid af tussen CS2, VALORANT, Apex Legends, Overwatch 2 en TF2. Bereken cm/360° of voer een gemeten afstand in voor instellingen bij een nieuwe DPI.",
+      },
+      no: {
+        name: "Omregner for musefølsomhet",
+        description:
+          "Tilpass musefølsomheten mellom CS2, VALORANT, Apex Legends, Overwatch 2 og TF2. Beregn cm/360° eller oppgi en målt avstand for å finne innstillinger ved en ny DPI.",
+      },
+      pl: {
+        name: "Konwerter czułości myszy",
+        description:
+          "Dopasuj czułość myszy w CS2, VALORANT, Apex Legends, Overwatch 2 i TF2. Oblicz cm/360° lub wpisz zmierzoną odległość, aby znaleźć ustawienia dla nowego DPI.",
+      },
+      pt: {
+        name: "Conversor de sensibilidade do mouse",
+        description:
+          "Ajuste a sensibilidade do mouse entre CS2, VALORANT, Apex Legends, Overwatch 2 e TF2. Calcule cm/360° ou informe uma distância medida para encontrar ajustes em outro DPI.",
+      },
+      ru: {
+        name: "Конвертер чувствительности мыши",
+        description:
+          "Сопоставьте чувствительность мыши в CS2, VALORANT, Apex Legends, Overwatch 2 и TF2. Рассчитайте см/360° или введите измеренное расстояние для настройки с новым DPI.",
+      },
+      sv: {
+        name: "Omvandlare för muskänslighet",
+        description:
+          "Matcha muskänsligheten mellan CS2, VALORANT, Apex Legends, Overwatch 2 och TF2. Beräkna cm/360° eller ange en uppmätt sträcka för att hitta inställningar vid ett nytt DPI.",
+      },
+      th: {
+        name: "ตัวแปลงความไวเมาส์",
+        description:
+          "เทียบความไวเมาส์ระหว่าง CS2, VALORANT, Apex Legends, Overwatch 2 และ TF2 คำนวณ cm/360° หรือป้อนระยะที่วัดได้เพื่อหาค่าที่ DPI ใหม่",
+      },
+      tr: {
+        name: "Fare Hassasiyeti Dönüştürücü",
+        description:
+          "CS2, VALORANT, Apex Legends, Overwatch 2 ve TF2 arasında fare hassasiyetini eşleştirin. cm/360° hesaplayın veya yeni DPI için ayarları bulmak üzere ölçülen mesafeyi girin.",
+      },
+      vi: {
+        name: "Công cụ chuyển đổi độ nhạy chuột",
+        description:
+          "Khớp độ nhạy chuột giữa CS2, VALORANT, Apex Legends, Overwatch 2 và TF2. Tính cm/360° hoặc nhập khoảng cách đo được để tìm thiết lập ở DPI mới.",
+      },
+      "zh-CN": {
+        name: "鼠标灵敏度转换器",
+        description:
+          "在 CS2、VALORANT、Apex Legends、Overwatch 2 和 TF2 之间匹配鼠标灵敏度。计算 cm/360°，或输入实测距离，找到新 DPI 下的设置。",
+      },
+      "zh-TW": {
+        name: "滑鼠靈敏度轉換器",
+        description:
+          "在 CS2、VALORANT、Apex Legends、Overwatch 2 和 TF2 之間配對滑鼠靈敏度。計算 cm/360°，或輸入實測距離，找出新 DPI 下的設定。",
+      },
+    },
+  },
+  {
     slug: "mouse-tester",
     category: "device",
     icon: "mouse",

@@ -1,0 +1,19 @@
+{
+  "source": "기준 설정",
+  "measured": "실측 거리 (cm/360°)",
+  "sensitivity": "게임 내 감도",
+  "distance": "한 바퀴 회전 거리 (cm)",
+  "dpi": "현재 DPI",
+  "target": "새 DPI (선택 사항)",
+  "same": "현재 DPI와 같음",
+  "desired": "마우스 DPI",
+  "hint": "각 게임의 기본 yaw를 사용해 줌과 마우스 가속이 없는 수평 회전을 맞춥니다.",
+  "results": "맞춤 감도",
+  "travel": "한 바퀴당 마우스 이동 거리",
+  "missing": "양수를 입력하면 맞는 설정이 표시됩니다.",
+  "positive": "0보다 큰 숫자를 입력하세요.",
+  "copy": "복사",
+  "copied": "복사됨",
+  "failed": "복사 실패",
+  "reset": "예시 초기화"
+}
