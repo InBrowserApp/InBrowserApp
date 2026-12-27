@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de flujo en canales abiertos",
+  "description": "Calcula el caudal o el calado normal en canales rectangulares, trapezoidales y triangulares con la ecuación de Manning. Consulta la velocidad, el perímetro mojado y el radio hidráulico."
+}

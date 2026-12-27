@@ -4898,6 +4898,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "op-amp-gain-calculator",
   },
   {
+    category: "science",
+    name: "Máy tính dòng chảy kênh hở",
+    slug: "open-channel-flow-calculator",
+  },
+  {
     category: "developer",
     name: "So sánh thay đổi OpenAPI",
     slug: "openapi-diff",

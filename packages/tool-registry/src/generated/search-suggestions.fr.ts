@@ -4898,6 +4898,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "op-amp-gain-calculator",
   },
   {
+    category: "science",
+    name: "Calculateur de débit en canal ouvert",
+    slug: "open-channel-flow-calculator",
+  },
+  {
     category: "developer",
     name: "Comparateur OpenAPI",
     slug: "openapi-diff",

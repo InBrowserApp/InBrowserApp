@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator przepływu w korycie otwartym",
+  "description": "Oblicz natężenie przepływu lub głębokość normalną w korycie prostokątnym, trapezowym albo trójkątnym ze wzoru Manninga. Sprawdź prędkość, obwód zwilżony i promień hydrauliczny."
+}

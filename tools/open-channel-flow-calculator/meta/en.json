@@ -1,0 +1,4 @@
+{
+  "name": "Open Channel Flow Calculator",
+  "description": "Use Manning’s equation to calculate discharge or normal depth in rectangular, trapezoidal and triangular channels. Check velocity, wetted perimeter and hydraulic radius."
+}

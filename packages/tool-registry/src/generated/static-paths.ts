@@ -90070,6 +90070,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "open-channel-flow-calculator",
+    language: "ar",
+  },
+  {
+    slug: "open-channel-flow-calculator",
+    language: "de",
+  },
+  {
+    slug: "open-channel-flow-calculator",
+    language: "en",
+  },
+  {
+    slug: "open-channel-flow-calculator",
+    language: "es",
+  },
+  {
+    slug: "open-channel-flow-calculator",
+    language: "fr",
+  },
+  {
+    slug: "open-channel-flow-calculator",
+    language: "he",
+  },
+  {
+    slug: "open-channel-flow-calculator",
+    language: "hi",
+  },
+  {
+    slug: "open-channel-flow-calculator",
+    language: "id",
+  },
+  {
+    slug: "open-channel-flow-calculator",
+    language: "it",
+  },
+  {
+    slug: "open-channel-flow-calculator",
+    language: "ja",
+  },
+  {
+    slug: "open-channel-flow-calculator",
+    language: "ko",
+  },
+  {
+    slug: "open-channel-flow-calculator",
+    language: "ms",
+  },
+  {
+    slug: "open-channel-flow-calculator",
+    language: "nl",
+  },
+  {
+    slug: "open-channel-flow-calculator",
+    language: "no",
+  },
+  {
+    slug: "open-channel-flow-calculator",
+    language: "pl",
+  },
+  {
+    slug: "open-channel-flow-calculator",
+    language: "pt",
+  },
+  {
+    slug: "open-channel-flow-calculator",
+    language: "ru",
+  },
+  {
+    slug: "open-channel-flow-calculator",
+    language: "sv",
+  },
+  {
+    slug: "open-channel-flow-calculator",
+    language: "th",
+  },
+  {
+    slug: "open-channel-flow-calculator",
+    language: "tr",
+  },
+  {
+    slug: "open-channel-flow-calculator",
+    language: "vi",
+  },
+  {
+    slug: "open-channel-flow-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "open-channel-flow-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "openapi-diff",
     language: "ar",
   },
