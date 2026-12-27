@@ -1,0 +1,20 @@
+{
+  "capacitor": "Capacitor",
+  "inductor": "Indutor",
+  "solve": "Calcular",
+  "capacitance": "Capacitância",
+  "inductance": "Indutância",
+  "frequency": "Frequência",
+  "reactance": "Magnitude da reatância",
+  "unit": "Unidade de {field}",
+  "impedance": "Impedância ideal",
+  "leads": "A corrente está adiantada em 90° em relação à tensão.",
+  "lags": "A corrente está atrasada em 90° em relação à tensão.",
+  "invalid": "Digite um número maior que zero com até 15 dígitos.",
+  "empty": "Digite os dois valores conhecidos para calcular o resultado.",
+  "example": "Carregar exemplo",
+  "clear": "Limpar",
+  "copy": "Copiar cálculo",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

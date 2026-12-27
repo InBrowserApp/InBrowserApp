@@ -1,0 +1,20 @@
+{
+  "capacitor": "Kondensator",
+  "inductor": "Spole",
+  "solve": "Beregn",
+  "capacitance": "Kapasitans",
+  "inductance": "Induktans",
+  "frequency": "Frekvens",
+  "reactance": "Reaktansens størrelse",
+  "unit": "Enhet for {field}",
+  "impedance": "Ideell impedans",
+  "leads": "Strømmen ligger 90° foran spenningen.",
+  "lags": "Strømmen ligger 90° etter spenningen.",
+  "invalid": "Skriv inn et tall større enn null med høyst 15 sifre.",
+  "empty": "Skriv inn begge de kjente verdiene for å beregne resultatet.",
+  "example": "Last inn eksempel",
+  "clear": "Tøm",
+  "copy": "Kopier beregning",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

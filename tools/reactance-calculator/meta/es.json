@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de reactancia",
+  "description": "Calcula la reactancia capacitiva o inductiva en ohmios, o determina la capacitancia, inductancia o frecuencia para una reactancia dada. Consulta la impedancia ideal en corriente alterna."
+}

@@ -1,0 +1,20 @@
+{
+  "capacitor": "Kondansatör",
+  "inductor": "Bobin",
+  "solve": "Hesapla",
+  "capacitance": "Kapasite",
+  "inductance": "Endüktans",
+  "frequency": "Frekans",
+  "reactance": "Reaktansın büyüklüğü",
+  "unit": "{field} birimi",
+  "impedance": "İdeal empedans",
+  "leads": "Akım gerilimden 90° ileridedir.",
+  "lags": "Akım gerilimden 90° geridedir.",
+  "invalid": "Sıfırdan büyük ve en fazla 15 basamaklı bir sayı girin.",
+  "empty": "Sonucu hesaplamak için bilinen iki değeri de girin.",
+  "example": "Örnek yükle",
+  "clear": "Temizle",
+  "copy": "Hesabı kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

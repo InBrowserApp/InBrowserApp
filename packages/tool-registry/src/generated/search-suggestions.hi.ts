@@ -5318,6 +5318,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rc-time-constant-calculator",
   },
   {
+    category: "science",
+    name: "रिएक्टेंस कैलकुलेटर",
+    slug: "reactance-calculator",
+  },
+  {
     category: "games",
     name: "रिएक्शन टाइम टेस्ट",
     slug: "reaction-time-test",

@@ -97798,6 +97798,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "reactance-calculator",
+    language: "ar",
+  },
+  {
+    slug: "reactance-calculator",
+    language: "de",
+  },
+  {
+    slug: "reactance-calculator",
+    language: "en",
+  },
+  {
+    slug: "reactance-calculator",
+    language: "es",
+  },
+  {
+    slug: "reactance-calculator",
+    language: "fr",
+  },
+  {
+    slug: "reactance-calculator",
+    language: "he",
+  },
+  {
+    slug: "reactance-calculator",
+    language: "hi",
+  },
+  {
+    slug: "reactance-calculator",
+    language: "id",
+  },
+  {
+    slug: "reactance-calculator",
+    language: "it",
+  },
+  {
+    slug: "reactance-calculator",
+    language: "ja",
+  },
+  {
+    slug: "reactance-calculator",
+    language: "ko",
+  },
+  {
+    slug: "reactance-calculator",
+    language: "ms",
+  },
+  {
+    slug: "reactance-calculator",
+    language: "nl",
+  },
+  {
+    slug: "reactance-calculator",
+    language: "no",
+  },
+  {
+    slug: "reactance-calculator",
+    language: "pl",
+  },
+  {
+    slug: "reactance-calculator",
+    language: "pt",
+  },
+  {
+    slug: "reactance-calculator",
+    language: "ru",
+  },
+  {
+    slug: "reactance-calculator",
+    language: "sv",
+  },
+  {
+    slug: "reactance-calculator",
+    language: "th",
+  },
+  {
+    slug: "reactance-calculator",
+    language: "tr",
+  },
+  {
+    slug: "reactance-calculator",
+    language: "vi",
+  },
+  {
+    slug: "reactance-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "reactance-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "reaction-time-test",
     language: "ar",
   },

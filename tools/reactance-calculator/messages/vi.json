@@ -1,0 +1,20 @@
+{
+  "capacitor": "Tụ điện",
+  "inductor": "Cuộn cảm",
+  "solve": "Tính",
+  "capacitance": "Điện dung",
+  "inductance": "Điện cảm",
+  "frequency": "Tần số",
+  "reactance": "Độ lớn điện kháng",
+  "unit": "Đơn vị của {field}",
+  "impedance": "Trở kháng lý tưởng",
+  "leads": "Dòng điện sớm pha hơn điện áp 90°.",
+  "lags": "Dòng điện trễ pha hơn điện áp 90°.",
+  "invalid": "Nhập số lớn hơn 0 và có tối đa 15 chữ số.",
+  "empty": "Nhập hai giá trị đã biết để tính kết quả.",
+  "example": "Tải ví dụ",
+  "clear": "Xóa",
+  "copy": "Sao chép phép tính",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép"
+}

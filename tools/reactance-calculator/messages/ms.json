@@ -1,0 +1,20 @@
+{
+  "capacitor": "Kapasitor",
+  "inductor": "Induktor",
+  "solve": "Kira",
+  "capacitance": "Kapasitans",
+  "inductance": "Induktans",
+  "frequency": "Frekuensi",
+  "reactance": "Magnitud reaktans",
+  "unit": "Unit untuk {field}",
+  "impedance": "Impedans ideal",
+  "leads": "Arus mendahului voltan sebanyak 90°.",
+  "lags": "Arus ketinggalan 90° di belakang voltan.",
+  "invalid": "Masukkan nombor lebih besar daripada sifar dengan maksimum 15 digit.",
+  "empty": "Masukkan kedua-dua nilai yang diketahui untuk mengira hasil.",
+  "example": "Muatkan contoh",
+  "clear": "Kosongkan",
+  "copy": "Salin pengiraan",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

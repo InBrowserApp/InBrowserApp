@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore di reattanza",
+  "description": "Calcola la reattanza capacitiva o induttiva in ohm oppure trova capacità, induttanza o frequenza per una reattanza desiderata. Visualizza l’impedenza ideale in corrente alternata."
+}

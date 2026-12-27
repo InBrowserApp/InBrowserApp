@@ -1,0 +1,20 @@
+{
+  "capacitor": "Kondensator",
+  "inductor": "Spole",
+  "solve": "Beräkna",
+  "capacitance": "Kapacitans",
+  "inductance": "Induktans",
+  "frequency": "Frekvens",
+  "reactance": "Reaktansens belopp",
+  "unit": "Enhet för {field}",
+  "impedance": "Ideal impedans",
+  "leads": "Strömmen ligger 90° före spänningen.",
+  "lags": "Strömmen ligger 90° efter spänningen.",
+  "invalid": "Ange ett tal större än noll med högst 15 siffror.",
+  "empty": "Ange båda kända värdena för att beräkna resultatet.",
+  "example": "Ladda exempel",
+  "clear": "Rensa",
+  "copy": "Kopiera beräkning",
+  "copied": "Kopierat",
+  "failed": "Kopiering misslyckades"
+}

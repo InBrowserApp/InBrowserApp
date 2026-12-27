@@ -1,0 +1,20 @@
+{
+  "capacitor": "Condensator",
+  "inductor": "Spoel",
+  "solve": "Berekenen",
+  "capacitance": "Capaciteit",
+  "inductance": "Inductantie",
+  "frequency": "Frequentie",
+  "reactance": "Grootte van de reactantie",
+  "unit": "Eenheid voor {field}",
+  "impedance": "Ideale impedantie",
+  "leads": "De stroom loopt 90° voor op de spanning.",
+  "lags": "De stroom loopt 90° achter op de spanning.",
+  "invalid": "Voer een getal groter dan nul in met maximaal 15 cijfers.",
+  "empty": "Voer beide bekende waarden in om het resultaat te berekenen.",
+  "example": "Voorbeeld laden",
+  "clear": "Wissen",
+  "copy": "Berekening kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

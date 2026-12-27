@@ -1,0 +1,20 @@
+{
+  "capacitor": "커패시터",
+  "inductor": "인덕터",
+  "solve": "계산",
+  "capacitance": "정전용량",
+  "inductance": "인덕턴스",
+  "frequency": "주파수",
+  "reactance": "리액턴스 크기",
+  "unit": "{field} 단위",
+  "impedance": "이상적인 임피던스",
+  "leads": "전류의 위상이 전압보다 90° 앞섭니다.",
+  "lags": "전류의 위상이 전압보다 90° 늦습니다.",
+  "invalid": "0보다 크고 최대 15자리인 숫자를 입력하세요.",
+  "empty": "결과를 계산하려면 알려진 값 두 개를 입력하세요.",
+  "example": "예제 불러오기",
+  "clear": "지우기",
+  "copy": "계산 결과 복사",
+  "copied": "복사됨",
+  "failed": "복사 실패"
+}
