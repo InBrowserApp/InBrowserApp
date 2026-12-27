@@ -3748,6 +3748,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lithophane-maker",
   },
   {
+    category: "math",
+    name: "Calculadora de metros de carga (LDM)",
+    slug: "loading-meter-calculator",
+  },
+  {
     category: "finance",
     name: "Calculadora de amortización de préstamos",
     slug: "loan-amortization-calculator",

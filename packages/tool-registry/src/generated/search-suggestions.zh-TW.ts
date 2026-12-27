@@ -3748,6 +3748,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lithophane-maker",
   },
   {
+    category: "math",
+    name: "裝載米計算機（LDM）",
+    slug: "loading-meter-calculator",
+  },
+  {
     category: "finance",
     name: "貸款攤還試算",
     slug: "loan-amortization-calculator",

@@ -68910,6 +68910,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "loading-meter-calculator",
+    language: "ar",
+  },
+  {
+    slug: "loading-meter-calculator",
+    language: "de",
+  },
+  {
+    slug: "loading-meter-calculator",
+    language: "en",
+  },
+  {
+    slug: "loading-meter-calculator",
+    language: "es",
+  },
+  {
+    slug: "loading-meter-calculator",
+    language: "fr",
+  },
+  {
+    slug: "loading-meter-calculator",
+    language: "he",
+  },
+  {
+    slug: "loading-meter-calculator",
+    language: "hi",
+  },
+  {
+    slug: "loading-meter-calculator",
+    language: "id",
+  },
+  {
+    slug: "loading-meter-calculator",
+    language: "it",
+  },
+  {
+    slug: "loading-meter-calculator",
+    language: "ja",
+  },
+  {
+    slug: "loading-meter-calculator",
+    language: "ko",
+  },
+  {
+    slug: "loading-meter-calculator",
+    language: "ms",
+  },
+  {
+    slug: "loading-meter-calculator",
+    language: "nl",
+  },
+  {
+    slug: "loading-meter-calculator",
+    language: "no",
+  },
+  {
+    slug: "loading-meter-calculator",
+    language: "pl",
+  },
+  {
+    slug: "loading-meter-calculator",
+    language: "pt",
+  },
+  {
+    slug: "loading-meter-calculator",
+    language: "ru",
+  },
+  {
+    slug: "loading-meter-calculator",
+    language: "sv",
+  },
+  {
+    slug: "loading-meter-calculator",
+    language: "th",
+  },
+  {
+    slug: "loading-meter-calculator",
+    language: "tr",
+  },
+  {
+    slug: "loading-meter-calculator",
+    language: "vi",
+  },
+  {
+    slug: "loading-meter-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "loading-meter-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "loan-amortization-calculator",
     language: "ar",
   },

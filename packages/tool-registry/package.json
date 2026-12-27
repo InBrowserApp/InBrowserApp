@@ -756,6 +756,7 @@
     "@tool/list-comparer": "workspace:*",
     "@tool/list-randomizer": "workspace:*",
     "@tool/lithophane-maker": "workspace:*",
+    "@tool/loading-meter-calculator": "workspace:*",
     "@tool/loan-amortization-calculator": "workspace:*",
     "@tool/loan-apr-calculator": "workspace:*",
     "@tool/loan-comparison-calculator": "workspace:*",

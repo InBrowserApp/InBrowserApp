@@ -3748,6 +3748,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lithophane-maker",
   },
   {
+    category: "math",
+    name: "로딩 미터 계산기 (LDM)",
+    slug: "loading-meter-calculator",
+  },
+  {
     category: "finance",
     name: "대출 상환 계산기",
     slug: "loan-amortization-calculator",

@@ -97513,6 +97513,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "loading-meter-calculator",
+    category: "math",
+    icon: "layers",
+    tags: [
+      "loading meter calculator",
+      "loading metres",
+      "LDM",
+      "pallet floor space",
+      "Euro pallet",
+      "groupage",
+      "road freight",
+      "truck loading meters",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة أمتار التحميل (LDM)",
+        description:
+          "احسب أمتار التحميل لمنصات اليورو والمنصات الصناعية والمخصصة. تحقق من مساحة الأرضية وعدد الرصات والإجمالي لعرض سعر الشحن البري.",
+      },
+      de: {
+        name: "Lademeter-Rechner (LDM)",
+        description:
+          "Berechnen Sie Lademeter für gemischte Euro-, Industrie- und Sonderpaletten. Prüfen Sie Stellfläche, Stapel und Gesamt-LDM für Ihr Frachtangebot.",
+      },
+      en: {
+        name: "Loading Meter Calculator (LDM)",
+        description:
+          "Calculate loading meters for mixed Euro, industrial and custom pallets. Check floor space, stack counts and total LDM for a road freight quote.",
+      },
+      es: {
+        name: "Calculadora de metros de carga (LDM)",
+        description:
+          "Calcula los metros de carga de palés europeos, industriales y personalizados. Comprueba la superficie, las pilas y el total para un presupuesto de transporte por carretera.",
+      },
+      fr: {
+        name: "Calculateur de mètres de chargement (LDM)",
+        description:
+          "Calculez les mètres de chargement pour des palettes Europe, industrielles et sur mesure. Vérifiez la surface au sol, les piles et le total pour un devis de transport routier.",
+      },
+      he: {
+        name: "מחשבון מטרי העמסה (LDM)",
+        description:
+          "חשבו מטרי העמסה למשטחי יורו, משטחים תעשייתיים ומידות מותאמות. בדקו שטח רצפה, מספר ערימות וסך LDM להצעת מחיר להובלה יבשתית.",
+      },
+      hi: {
+        name: "लोडिंग मीटर कैलकुलेटर (LDM)",
+        description:
+          "यूरो, औद्योगिक और कस्टम पैलेट के लोडिंग मीटर की गणना करें। सड़क माल ढुलाई के कोट के लिए फर्श का क्षेत्रफल, स्टैक और कुल LDM जाँचें।",
+      },
+      id: {
+        name: "Kalkulator Loading Meter (LDM)",
+        description:
+          "Hitung loading meter untuk campuran palet Euro, industri, dan ukuran khusus. Periksa luas lantai, jumlah tumpukan, dan total LDM untuk penawaran angkutan jalan.",
+      },
+      it: {
+        name: "Calcolatore metri di carico (LDM)",
+        description:
+          "Calcola i metri di carico per pallet Euro, industriali e su misura. Controlla superficie, pile e LDM totali per un preventivo di trasporto su strada.",
+      },
+      ja: {
+        name: "ローディングメーター計算機（LDM）",
+        description:
+          "ユーロ、工業用、任意サイズのパレットを混載した場合の床面積、積み重ね数、道路貨物見積もり用の LDM を計算します。",
+      },
+      ko: {
+        name: "로딩 미터 계산기 (LDM)",
+        description:
+          "유로, 산업용 및 사용자 지정 팔레트를 혼적할 때 바닥 면적과 적재 수량, 도로 운송 견적에 필요한 총 LDM을 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Loading Meter (LDM)",
+        description:
+          "Kira loading meter untuk gabungan palet Euro, industri dan saiz tersuai. Semak luas lantai, bilangan susunan dan jumlah LDM untuk sebut harga pengangkutan jalan.",
+      },
+      nl: {
+        name: "Laadmetercalculator (LDM)",
+        description:
+          "Bereken laadmeters voor een combinatie van euro-, industrie- en afwijkende pallets. Controleer vloeroppervlak, stapels en het totaal voor een offerte voor wegtransport.",
+      },
+      no: {
+        name: "Lastemeterkalkulator (LDM)",
+        description:
+          "Beregn lastemeter for euro-, industri- og spesialpaller. Sjekk gulvareal, antall stabler og samlet LDM til et tilbud på veitransport.",
+      },
+      pl: {
+        name: "Kalkulator metrów ładunkowych (LDM)",
+        description:
+          "Oblicz metry ładunkowe dla palet euro, przemysłowych i niestandardowych. Sprawdź powierzchnię, liczbę stosów i łączną wartość LDM do wyceny transportu drogowego.",
+      },
+      pt: {
+        name: "Calculadora de metros de carga (LDM)",
+        description:
+          "Calcule os metros de carga de paletes Euro, industriais e personalizadas. Verifique a área, as pilhas e o total para uma cotação de transporte rodoviário.",
+      },
+      ru: {
+        name: "Калькулятор погрузочных метров (LDM)",
+        description:
+          "Рассчитайте погрузочные метры для европаллет, промышленных и нестандартных паллет. Узнайте площадь пола, число мест и общий LDM для расчёта стоимости автоперевозки.",
+      },
+      sv: {
+        name: "Flakmetersräknare (LDM)",
+        description:
+          "Beräkna flakmeter för blandade Europa-, industri- och specialpallar. Kontrollera golvyta, staplar och totalt antal flakmeter för en offert på vägtransport.",
+      },
+      th: {
+        name: "เครื่องคำนวณ Loading Meter (LDM)",
+        description:
+          "คำนวณ Loading Meter สำหรับพาเลทยูโร พาเลทอุตสาหกรรม และขนาดกำหนดเอง ตรวจสอบพื้นที่พื้น จำนวนชั้น และ LDM รวมเพื่อขอราคาขนส่งทางถนน",
+      },
+      tr: {
+        name: "Yükleme Metresi Hesaplayıcı (LDM)",
+        description:
+          "Euro, sanayi ve özel ölçülü paletler için yükleme metresini hesaplayın. Karayolu taşımacılığı teklifi için taban alanını, istif ve toplam LDM miktarını kontrol edin.",
+      },
+      vi: {
+        name: "Công cụ tính mét xếp hàng (LDM)",
+        description:
+          "Tính mét xếp hàng cho pallet Euro, pallet công nghiệp và pallet tùy chỉnh; xem diện tích sàn, số chồng và tổng LDM để báo giá vận tải đường bộ.",
+      },
+      "zh-CN": {
+        name: "装载米计算器（LDM）",
+        description:
+          "计算欧标、工业和自定义托盘混装的装载米数，查看占地、堆叠数量和公路货运报价所需的总 LDM。",
+      },
+      "zh-TW": {
+        name: "裝載米計算機（LDM）",
+        description:
+          "計算歐規、工業及自訂棧板混載的裝載米數，查看占地、堆疊數量及公路貨運報價所需的總 LDM。",
+      },
+    },
+  },
+  {
     slug: "loan-amortization-calculator",
     category: "finance",
     icon: "calculator",
