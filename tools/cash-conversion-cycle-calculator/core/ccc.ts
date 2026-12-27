@@ -34,6 +34,19 @@ type Issue = "periodError" | "positiveError" | "error"
 export function calculate(input: Values, mode: Mode, lang: string) {
   const errors: Partial<Record<Field, Issue>> = {}
   const values: Partial<Record<Field, Decimal>> = {}
+  function parse(raw: string, key: Field) {
+    if (
+      raw.length > 48 ||
+      /e/i.test(raw) ||
+      raw.replace(/\P{Nd}/gu, "").length > 15
+    )
+      return null
+    const text = raw.replace(/[０-９．，＋－]/g, (c) => c.normalize("NFKC"))
+    // A leading zero followed by a separator may be a pasted decimal fraction.
+    const allowGrouping =
+      mode === "financial" && key !== "period" && !/^[+-]?[0٠०๐]/u.test(text)
+    return parseDecimalText(text, lang, { allowGrouping })
+  }
   let missing = false
   for (const key of fields[mode]) {
     const raw = input[key].trim()
@@ -41,18 +54,9 @@ export function calculate(input: Values, mode: Mode, lang: string) {
       if (key !== "purchases") missing = true
       continue
     }
-    const parsed =
-      raw.length <= 48 && !/e/i.test(raw)
-        ? parseDecimalText(
-            raw.replace(/[０-９．，＋－]/g, (c) => c.normalize("NFKC")),
-            lang
-          )
-        : null
+    const parsed = parse(raw, key)
     const positive = key === "cost" || key === "sales" || key === "purchases"
-    if (
-      parsed?.kind === "valid" &&
-      parsed.value.replace(/\D/g, "").length <= 15
-    ) {
+    if (parsed?.kind === "valid") {
       const n = new D(parsed.value)
       if (
         key === "period"

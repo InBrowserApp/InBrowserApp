@@ -82,7 +82,14 @@ test("validates period, balances and denominators in the active mode", () => {
     purchases: "positiveError",
     inventory: "error",
   })
-  for (const period of ["0", "1e2", "2".repeat(16), "x".repeat(49), "bad", ""])
+  for (const period of [
+    "0",
+    "1e2",
+    "2".repeat(16),
+    "９".repeat(10000),
+    "bad",
+    "",
+  ])
     expect(financial({ period }).result).toBeUndefined()
   expect(
     calculate({ ...example, cost: "bad", dpo: "0.005" }, "direct", "en").result
@@ -96,6 +103,9 @@ test("retains separate drafts, clears the active mode and restores its example",
   screen.getByText(m.negative)
   fireEvent.click(screen.getByText(m.financial))
   screen.getByText(m.estimate)
+  expect(
+    screen.getByLabelText(m.purchases).getAttribute("aria-describedby")
+  ).toBe(screen.getByText(m.hint).id)
   fireEvent.change(screen.getByLabelText(m.sales), { target: { value: "0" } })
   screen.getByText(m.positiveError)
   expect(screen.queryByText(m.prompt)).toBeNull()
@@ -134,5 +144,21 @@ test("isolates copied day counts in RTL", async () => {
   await screen.findByText(m.copied)
   expect(writeText).toHaveBeenCalledWith(
     expect.stringContaining("\u206630\u2069")
+  )
+})
+test("keeps fractional day inputs distinct from grouped amounts", () => {
+  const values = { ...example, dio: "0,125", dso: "0", dpo: "1" }
+  expect(calculate(values, "direct", "en").errors.dio).toBe("error")
+  expect(calculate(values, "direct", "de").result?.cycle).toBe("-0,88")
+  expect(
+    calculate({ ...values, dio: "0.125" }, "direct", "de").errors.dio
+  ).toBe("error")
+  expect(financial({ sales: "90,000" }).result?.cycle).toBe("30")
+  expect(financial({ sales: "0,125" }).errors.sales).toBe("positiveError")
+})
+test("counts entered digits without adding an implicit leading zero", () => {
+  expect(financial({ inventory: ".123456789012345" }).errors).toEqual({})
+  expect(financial({ inventory: ".1234567890123456" }).errors.inventory).toBe(
+    "error"
   )
 })

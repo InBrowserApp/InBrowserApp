@@ -93,7 +93,13 @@ export default function CashConversionCycleCalculator({
                       })
                     }
                     aria-invalid={!!error}
-                    aria-describedby={error ? id + key + "error" : undefined}
+                    aria-describedby={
+                      error
+                        ? id + key + "error"
+                        : key === "purchases"
+                          ? id + "hint"
+                          : undefined
+                    }
                   />
                   {error && (
                     <p
@@ -110,7 +116,9 @@ export default function CashConversionCycleCalculator({
           })}
         </div>
         {mode === "financial" && (
-          <p className="text-sm text-muted-foreground">{m.hint}</p>
+          <p className="text-sm text-muted-foreground" id={id + "hint"}>
+            {m.hint}
+          </p>
         )}
         <Button
           className={action + " justify-self-start"}
@@ -128,7 +136,7 @@ export default function CashConversionCycleCalculator({
         </Button>
       </fieldset>
       <section className={panel + " bg-muted/30 tabular-nums"}>
-        <div role="status" aria-atomic="true">
+        <div role="status">
           <dl className="grid gap-1">
             <dt className="text-sm font-medium">{m.cycle}</dt>
             <dd dir="ltr" className="justify-self-start text-3xl font-semibold">
