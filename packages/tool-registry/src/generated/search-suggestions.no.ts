@@ -1413,6 +1413,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "crossword-maker",
   },
   {
+    category: "math",
+    name: "Vinkelkalkulator for taklister",
+    slug: "crown-molding-angle-calculator",
+  },
+  {
     category: "science",
     name: "3D-viser for kubiske enhetsceller",
     slug: "crystal-unit-cell-viewer",

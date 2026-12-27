@@ -25946,6 +25946,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "crown-molding-angle-calculator",
+    language: "ar",
+  },
+  {
+    slug: "crown-molding-angle-calculator",
+    language: "de",
+  },
+  {
+    slug: "crown-molding-angle-calculator",
+    language: "en",
+  },
+  {
+    slug: "crown-molding-angle-calculator",
+    language: "es",
+  },
+  {
+    slug: "crown-molding-angle-calculator",
+    language: "fr",
+  },
+  {
+    slug: "crown-molding-angle-calculator",
+    language: "he",
+  },
+  {
+    slug: "crown-molding-angle-calculator",
+    language: "hi",
+  },
+  {
+    slug: "crown-molding-angle-calculator",
+    language: "id",
+  },
+  {
+    slug: "crown-molding-angle-calculator",
+    language: "it",
+  },
+  {
+    slug: "crown-molding-angle-calculator",
+    language: "ja",
+  },
+  {
+    slug: "crown-molding-angle-calculator",
+    language: "ko",
+  },
+  {
+    slug: "crown-molding-angle-calculator",
+    language: "ms",
+  },
+  {
+    slug: "crown-molding-angle-calculator",
+    language: "nl",
+  },
+  {
+    slug: "crown-molding-angle-calculator",
+    language: "no",
+  },
+  {
+    slug: "crown-molding-angle-calculator",
+    language: "pl",
+  },
+  {
+    slug: "crown-molding-angle-calculator",
+    language: "pt",
+  },
+  {
+    slug: "crown-molding-angle-calculator",
+    language: "ru",
+  },
+  {
+    slug: "crown-molding-angle-calculator",
+    language: "sv",
+  },
+  {
+    slug: "crown-molding-angle-calculator",
+    language: "th",
+  },
+  {
+    slug: "crown-molding-angle-calculator",
+    language: "tr",
+  },
+  {
+    slug: "crown-molding-angle-calculator",
+    language: "vi",
+  },
+  {
+    slug: "crown-molding-angle-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "crown-molding-angle-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "crystal-unit-cell-viewer",
     language: "ar",
   },

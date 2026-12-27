@@ -378,6 +378,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/cross-stitch-pattern-maker/page"),
   "crosswind-calculator": () => import("@tool/crosswind-calculator/page"),
   "crossword-maker": () => import("@tool/crossword-maker/page"),
+  "crown-molding-angle-calculator": () =>
+    import("@tool/crown-molding-angle-calculator/page"),
   "crystal-unit-cell-viewer": () =>
     import("@tool/crystal-unit-cell-viewer/page"),
   "csr-generator": () => import("@tool/csr-generator/page"),

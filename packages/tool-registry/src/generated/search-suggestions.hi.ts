@@ -1413,6 +1413,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "crossword-maker",
   },
   {
+    category: "math",
+    name: "क्राउन मोल्डिंग के कटिंग एंगल का कैलकुलेटर",
+    slug: "crown-molding-angle-calculator",
+  },
+  {
     category: "science",
     name: "घनीय क्रिस्टल की एकक कोष्ठिका का व्यूअर",
     slug: "crystal-unit-cell-viewer",

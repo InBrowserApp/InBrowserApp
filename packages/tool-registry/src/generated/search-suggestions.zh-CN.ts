@@ -1413,6 +1413,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "crossword-maker",
   },
   {
+    category: "math",
+    name: "顶角线切割角度计算器",
+    slug: "crown-molding-angle-calculator",
+  },
+  {
     category: "science",
     name: "立方晶胞查看器",
     slug: "crystal-unit-cell-viewer",

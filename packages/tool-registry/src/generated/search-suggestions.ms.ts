@@ -1413,6 +1413,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "crossword-maker",
   },
   {
+    category: "math",
+    name: "Kalkulator Sudut Potongan Kornis Siling",
+    slug: "crown-molding-angle-calculator",
+  },
+  {
     category: "science",
     name: "Pemapar Sel Unit Hablur Kiub",
     slug: "crystal-unit-cell-viewer",

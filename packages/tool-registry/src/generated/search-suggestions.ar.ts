@@ -1413,6 +1413,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "crossword-maker",
   },
   {
+    category: "math",
+    name: "حاسبة زوايا قص كرانيش السقف",
+    slug: "crown-molding-angle-calculator",
+  },
+  {
     category: "science",
     name: "عارض خلية الوحدة للبلورات المكعّبة",
     slug: "crystal-unit-cell-viewer",

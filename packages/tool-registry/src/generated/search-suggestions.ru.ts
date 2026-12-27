@@ -1413,6 +1413,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "crossword-maker",
   },
   {
+    category: "math",
+    name: "Калькулятор углов запила потолочного плинтуса",
+    slug: "crown-molding-angle-calculator",
+  },
+  {
     category: "science",
     name: "Кубические элементарные ячейки в 3D",
     slug: "crystal-unit-cell-viewer",

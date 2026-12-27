@@ -289,6 +289,7 @@
     "@tool/cross-stitch-pattern-maker": "workspace:*",
     "@tool/crosswind-calculator": "workspace:*",
     "@tool/crossword-maker": "workspace:*",
+    "@tool/crown-molding-angle-calculator": "workspace:*",
     "@tool/crystal-unit-cell-viewer": "workspace:*",
     "@tool/csr-generator": "workspace:*",
     "@tool/css-animation-generator": "workspace:*",

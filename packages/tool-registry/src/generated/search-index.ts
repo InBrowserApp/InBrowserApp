@@ -36862,6 +36862,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "crown-molding-angle-calculator",
+    category: "math",
+    secondaryCategories: ["3d-cad"],
+    icon: "house",
+    tags: [
+      "crown molding calculator",
+      "crown moulding",
+      "cornice",
+      "compound miter saw",
+      "mitre angle",
+      "bevel angle",
+      "spring angle",
+      "inside corner",
+      "outside corner",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة زوايا قص كرانيش السقف",
+        description:
+          "احسب زاوية دوران طاولة المنشار وميل النصل لقص الكورنيش مسطحًا أو بزاوية التركيب. أدخل زاوية الركن وزاوية التركيب أو قِس البروز على السقف والنزول على الحائط.",
+      },
+      de: {
+        name: "Gehrungsrechner für Deckenleisten",
+        description:
+          "Berechne Gehrung und Sägeblattneigung für flach liegende oder in Einbaulage gesägte Deckenleisten. Gib den Raumwinkel und den Montagewinkel ein oder miss Ausladung und Höhe.",
+      },
+      en: {
+        name: "Crown Molding Angle Calculator",
+        description:
+          "Find miter and bevel settings for crown molding laid flat or nested. Enter the wall corner and spring angle, or measure the ceiling projection and wall drop.",
+      },
+      es: {
+        name: "Calculadora de ángulos para molduras de techo",
+        description:
+          "Calcula el inglete y el bisel para cortar molduras de techo en plano o en posición de montaje. Introduce el ángulo de la esquina y el de montaje o mide el vuelo y la caída.",
+      },
+      fr: {
+        name: "Calculateur d’angles pour corniches de plafond",
+        description:
+          "Calculez l’onglet et le biseau pour couper une corniche à plat ou en position de pose. Indiquez l’angle du coin et celui de la corniche ou mesurez sa saillie et sa retombée.",
+      },
+      he: {
+        name: "מחשבון זוויות חיתוך לקרניז תקרה",
+        description:
+          "חשבו את סיבוב שולחן המסור ואת הטיית הלהב לחיתוך קרניז בהנחה שטוחה או בזווית ההתקנה. הזינו את זווית הפינה ואת זווית ההתקנה או מדדו את הבליטה בתקרה ואת הגובה על הקיר.",
+      },
+      hi: {
+        name: "क्राउन मोल्डिंग के कटिंग एंगल का कैलकुलेटर",
+        description:
+          "छत की कॉर्निस को सपाट रखकर या लगाने के कोण पर काटने के लिए माइटर और बेवल निकालें। कोने का कोण और लगाने का कोण भरें या छत और दीवार पर माप लें।",
+      },
+      id: {
+        name: "Kalkulator Sudut Potong Lis Plafon",
+        description:
+          "Hitung sudut putar meja dan kemiringan mata gergaji untuk lis plafon yang direbahkan atau ditahan sesuai posisi pemasangan. Masukkan sudut dinding dan sudut pemasangan atau ukur lebar dan tinggi lis yang terpasang.",
+      },
+      it: {
+        name: "Calcolatore degli angoli per cornici a soffitto",
+        description:
+          "Calcola la rotazione del piano e l’inclinazione della lama per tagliare cornici in piano o in posizione di posa. Inserisci gli angoli o misura sporgenza e altezza.",
+      },
+      ja: {
+        name: "廻り縁の切断角度計算ツール",
+        description:
+          "廻り縁を寝かせて切る場合と取り付け角度で保持して切る場合のターンテーブル角度と刃の傾斜角を計算。壁の角度と取り付け角度を入力するか、天井側の出幅と壁側の下がりを測ります。",
+      },
+      ko: {
+        name: "천장 몰딩 절단 각도 계산기",
+        description:
+          "천장 몰딩을 눕히거나 설치 각도대로 세워 자를 때 필요한 회전판 각도와 톱날 기울기를 계산하세요. 벽 모서리 각도와 설치 각도를 입력하거나 천장 돌출 폭과 벽면 높이를 재면 됩니다.",
+      },
+      ms: {
+        name: "Kalkulator Sudut Potongan Kornis Siling",
+        description:
+          "Kira sudut putaran meja dan kecondongan mata gergaji untuk kornis yang dibaringkan atau dipegang pada sudut pemasangan. Masukkan sudut dinding dan sudut pemasangan atau ukur unjuran dan jarak turun.",
+      },
+      nl: {
+        name: "Verstek berekenen voor plafondlijsten",
+        description:
+          "Bereken de verstekhoek en de kanteling van het zaagblad voor plafondlijsten die plat of onder de montagehoek liggen. Vul de hoeken in of meet de uitkraging en hoogte.",
+      },
+      no: {
+        name: "Vinkelkalkulator for taklister",
+        description:
+          "Beregn gjæringsvinkel og bladhelling for taklister som ligger flatt eller står i monteringsvinkelen. Oppgi hjørnevinkel og monteringsvinkel eller mål utstikk og høyde.",
+      },
+      pl: {
+        name: "Kalkulator kątów cięcia listew przysufitowych",
+        description:
+          "Oblicz obrót stołu i pochylenie tarczy przy cięciu listwy na płasko lub w pozycji montażowej. Podaj kąt narożnika i kąt montażu albo wymiary listwy na suficie i ścianie.",
+      },
+      pt: {
+        name: "Calculadora de ângulos para moldura de teto",
+        description:
+          "Calcule a meia-esquadria e a inclinação da lâmina para cortar molduras de teto deitadas ou na posição de instalação. Informe os ângulos ou meça a projeção e a altura.",
+      },
+      ru: {
+        name: "Калькулятор углов запила потолочного плинтуса",
+        description:
+          "Рассчитайте поворот стола и наклон диска для запила плинтуса плашмя или в монтажном положении. Укажите угол между стенами и угол установки или размеры по потолку и стене.",
+      },
+      sv: {
+        name: "Vinkelberäknare för taklister",
+        description:
+          "Beräkna geringsvinkel och klinglutning för taklister som ligger plant eller hålls i monteringsvinkeln. Ange hörnvinkel och monteringsvinkel eller mät utsprång och höjd.",
+      },
+      th: {
+        name: "เครื่องคำนวณมุมตัดบัวฝ้าเพดาน",
+        description:
+          "คำนวณมุมหมุนแท่นเลื่อยและมุมเอียงใบเลื่อยเมื่อวางบัวราบหรือวางตามมุมติดตั้ง ป้อนมุมผนังและมุมติดตั้ง หรือวัดระยะยื่นบนฝ้าและระยะลงตามผนัง",
+      },
+      tr: {
+        name: "Kartonpiyer kesim açısı hesaplama",
+        description:
+          "Kartonpiyeri düz yatırarak veya montaj açısında kesmek için gönye ve eğim ayarlarını hesaplayın. Köşe açısıyla birlikte montaj açısını ya da tavan ve duvar ölçülerini girin.",
+      },
+      vi: {
+        name: "Tính góc cắt phào chỉ trần",
+        description:
+          "Tính góc xoay bàn cưa và góc nghiêng lưỡi cưa khi đặt phào nằm phẳng hoặc theo góc lắp thực tế. Nhập góc tường và góc lắp hoặc đo độ nhô trên trần và độ hạ trên tường.",
+      },
+      "zh-CN": {
+        name: "顶角线切割角度计算器",
+        description:
+          "计算顶角线平放或按安装角度斜放时的锯台斜切角和锯片倾角。输入墙角和安装角，也可测量顶面伸出量与墙面下垂量来求安装角。",
+      },
+      "zh-TW": {
+        name: "天花板角線切割角度計算機",
+        description:
+          "計算天花板角線平放或依安裝角度斜放時的鋸台斜切角與鋸片傾角。輸入牆角和安裝角，或量出天花板水平出幅與牆面垂降距離。",
+      },
+    },
+  },
+  {
     slug: "crystal-unit-cell-viewer",
     category: "science",
     icon: "box",

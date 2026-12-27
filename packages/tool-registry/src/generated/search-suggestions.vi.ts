@@ -1413,6 +1413,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "crossword-maker",
   },
   {
+    category: "math",
+    name: "Tính góc cắt phào chỉ trần",
+    slug: "crown-molding-angle-calculator",
+  },
+  {
     category: "science",
     name: "Trình xem ô mạng tinh thể lập phương",
     slug: "crystal-unit-cell-viewer",

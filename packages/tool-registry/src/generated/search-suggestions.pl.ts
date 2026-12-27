@@ -1413,6 +1413,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "crossword-maker",
   },
   {
+    category: "math",
+    name: "Kalkulator kątów cięcia listew przysufitowych",
+    slug: "crown-molding-angle-calculator",
+  },
+  {
     category: "science",
     name: "Przeglądarka komórek elementarnych kryształów regularnych",
     slug: "crystal-unit-cell-viewer",

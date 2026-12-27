@@ -1413,6 +1413,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "crossword-maker",
   },
   {
+    category: "math",
+    name: "Verstek berekenen voor plafondlijsten",
+    slug: "crown-molding-angle-calculator",
+  },
+  {
     category: "science",
     name: "Kubische eenheidscellen bekijken",
     slug: "crystal-unit-cell-viewer",

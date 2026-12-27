@@ -1413,6 +1413,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "crossword-maker",
   },
   {
+    category: "math",
+    name: "Calculadora de ángulos para molduras de techo",
+    slug: "crown-molding-angle-calculator",
+  },
+  {
     category: "science",
     name: "Visor de celdas unitarias cúbicas",
     slug: "crystal-unit-cell-viewer",

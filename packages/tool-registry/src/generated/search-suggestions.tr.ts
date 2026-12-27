@@ -1413,6 +1413,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "crossword-maker",
   },
   {
+    category: "math",
+    name: "Kartonpiyer kesim açısı hesaplama",
+    slug: "crown-molding-angle-calculator",
+  },
+  {
     category: "science",
     name: "Kübik Kristal Birim Hücre Görüntüleyici",
     slug: "crystal-unit-cell-viewer",

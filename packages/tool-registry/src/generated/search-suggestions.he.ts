@@ -1413,6 +1413,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "crossword-maker",
   },
   {
+    category: "math",
+    name: "מחשבון זוויות חיתוך לקרניז תקרה",
+    slug: "crown-molding-angle-calculator",
+  },
+  {
     category: "science",
     name: "מציג תאי יחידה של גבישים קוביים",
     slug: "crystal-unit-cell-viewer",
