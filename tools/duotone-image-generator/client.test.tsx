@@ -100,6 +100,13 @@ test("reverses custom colors and resets both endpoints and strength", async () =
   await waitFor(() => expect(preview()).toEqual([255, 0, 0, 255]))
   fireEvent.click(screen.getByRole("checkbox"))
   await waitFor(() => expect(preview()).toEqual([255, 187, 87, 255]))
+  fireEvent.change(screen.getByLabelText(m.shadow), {
+    target: { value: "#00ff00" },
+  })
+  await waitFor(() => expect(preview()).toEqual([0, 255, 0, 255]))
+  fireEvent.click(screen.getByRole("checkbox"))
+  await waitFor(() => expect(preview()).toEqual([255, 0, 0, 255]))
+  expect(screen.getByLabelText(m.highlight)).toHaveProperty("value", "#00ff00")
   fireEvent.change(slider, { target: { value: "0" } })
   await waitFor(() => expect(preview()).toEqual([0, 0, 0, 255]))
   fireEvent.click(screen.getByText(m.reset))

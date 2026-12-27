@@ -49,7 +49,7 @@ export default function DuotoneImageGenerator({
                   highlight +
                   " 50%)",
               }}
-              className="h-10 w-full min-w-0 cursor-pointer appearance-none rounded-md border checked:ring-2 checked:ring-foreground checked:ring-offset-2 checked:ring-offset-card focus-visible:outline-2 focus-visible:outline-offset-4"
+              className="h-10 w-full min-w-0 cursor-pointer appearance-none rounded-md border forced-color-adjust-none checked:ring-2 checked:ring-foreground checked:ring-offset-2 checked:ring-offset-card focus-visible:outline-2 focus-visible:outline-offset-4 forced-colors:checked:ring-[Highlight] forced-colors:checked:ring-offset-[Canvas] forced-colors:focus-visible:outline-[CanvasText] forced-colors:focus-visible:outline-dashed"
               checked={
                 pair.shadow === p.shadow && pair.highlight === p.highlight
               }
