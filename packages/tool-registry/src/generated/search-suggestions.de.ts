@@ -4908,6 +4908,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pcb-bom-cpl-checker",
   },
   {
+    category: "science",
+    name: "Leiterbahnbreiten-Rechner",
+    slug: "pcb-trace-width-calculator",
+  },
+  {
     category: "pdf",
     name: "Bates-Nummerierung für mehrere PDFs",
     slug: "pdf-bates-numbering",

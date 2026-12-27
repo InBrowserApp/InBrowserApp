@@ -988,6 +988,7 @@
     "@tool/pbkdf2-key-derivation": "workspace:*",
     "@tool/pcap-viewer": "workspace:*",
     "@tool/pcb-bom-cpl-checker": "workspace:*",
+    "@tool/pcb-trace-width-calculator": "workspace:*",
     "@tool/pdf-bates-numbering": "workspace:*",
     "@tool/pdf-bleed-checker": "workspace:*",
     "@tool/pdf-booklet-pages-per-sheet": "workspace:*",

@@ -4908,6 +4908,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pcb-bom-cpl-checker",
   },
   {
+    category: "science",
+    name: "Kalkulator Lebar Jejak PCB",
+    slug: "pcb-trace-width-calculator",
+  },
+  {
     category: "pdf",
     name: "Penomboran Bates Pukal untuk PDF",
     slug: "pdf-bates-numbering",

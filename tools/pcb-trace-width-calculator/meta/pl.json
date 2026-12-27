@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator szerokości ścieżki PCB",
+  "description": "Oszacuj szerokość ścieżki PCB w mm i milach lub prąd w amperach. Porównaj warstwy zewnętrzne i wewnętrzne na podstawie grubości miedzi, przyrostu temperatury i wzoru IPC-2221."
+}

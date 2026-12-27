@@ -90254,6 +90254,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "pcb-trace-width-calculator",
+    language: "ar",
+  },
+  {
+    slug: "pcb-trace-width-calculator",
+    language: "de",
+  },
+  {
+    slug: "pcb-trace-width-calculator",
+    language: "en",
+  },
+  {
+    slug: "pcb-trace-width-calculator",
+    language: "es",
+  },
+  {
+    slug: "pcb-trace-width-calculator",
+    language: "fr",
+  },
+  {
+    slug: "pcb-trace-width-calculator",
+    language: "he",
+  },
+  {
+    slug: "pcb-trace-width-calculator",
+    language: "hi",
+  },
+  {
+    slug: "pcb-trace-width-calculator",
+    language: "id",
+  },
+  {
+    slug: "pcb-trace-width-calculator",
+    language: "it",
+  },
+  {
+    slug: "pcb-trace-width-calculator",
+    language: "ja",
+  },
+  {
+    slug: "pcb-trace-width-calculator",
+    language: "ko",
+  },
+  {
+    slug: "pcb-trace-width-calculator",
+    language: "ms",
+  },
+  {
+    slug: "pcb-trace-width-calculator",
+    language: "nl",
+  },
+  {
+    slug: "pcb-trace-width-calculator",
+    language: "no",
+  },
+  {
+    slug: "pcb-trace-width-calculator",
+    language: "pl",
+  },
+  {
+    slug: "pcb-trace-width-calculator",
+    language: "pt",
+  },
+  {
+    slug: "pcb-trace-width-calculator",
+    language: "ru",
+  },
+  {
+    slug: "pcb-trace-width-calculator",
+    language: "sv",
+  },
+  {
+    slug: "pcb-trace-width-calculator",
+    language: "th",
+  },
+  {
+    slug: "pcb-trace-width-calculator",
+    language: "tr",
+  },
+  {
+    slug: "pcb-trace-width-calculator",
+    language: "vi",
+  },
+  {
+    slug: "pcb-trace-width-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "pcb-trace-width-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "pdf-bates-numbering",
     language: "ar",
   },

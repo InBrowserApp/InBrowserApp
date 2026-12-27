@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ tính chiều rộng đường mạch PCB",
+  "description": "Ước tính chiều rộng đường mạch PCB hoặc dòng điện theo công thức IPC-2221 từ độ dày đồng và độ tăng nhiệt, rồi so sánh lớp ngoài và lớp trong."
+}

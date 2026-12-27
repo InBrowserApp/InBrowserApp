@@ -4908,6 +4908,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pcb-bom-cpl-checker",
   },
   {
+    category: "science",
+    name: "Calculateur de largeur de piste PCB",
+    slug: "pcb-trace-width-calculator",
+  },
+  {
     category: "pdf",
     name: "Numérotation Bates de PDF par lots",
     slug: "pdf-bates-numbering",

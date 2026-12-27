@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore larghezza piste PCB",
+  "description": "Stima la larghezza delle piste in mm e mil o la corrente in ampere. Confronta strati esterni e interni usando spessore del rame, aumento di temperatura e formula IPC-2221."
+}

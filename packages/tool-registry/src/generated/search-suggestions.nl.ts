@@ -4908,6 +4908,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pcb-bom-cpl-checker",
   },
   {
+    category: "science",
+    name: "PCB-spoorbreedte berekenen",
+    slug: "pcb-trace-width-calculator",
+  },
+  {
     category: "pdf",
     name: "Bates-nummering voor meerdere PDF’s",
     slug: "pdf-bates-numbering",

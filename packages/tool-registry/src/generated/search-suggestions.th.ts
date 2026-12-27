@@ -4908,6 +4908,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pcb-bom-cpl-checker",
   },
   {
+    category: "science",
+    name: "เครื่องคำนวณความกว้างลายวงจร PCB",
+    slug: "pcb-trace-width-calculator",
+  },
+  {
     category: "pdf",
     name: "ใส่เลข Bates ให้ PDF หลายไฟล์",
     slug: "pdf-bates-numbering",

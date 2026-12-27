@@ -1,0 +1,4 @@
+{
+  "name": "PCB Trace Width Calculator",
+  "description": "Estimate PCB trace width in mm and mil or current in amps. Compare outer and inner layers using copper thickness, temperature rise and the IPC-2221 formula."
+}

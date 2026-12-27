@@ -1,0 +1,4 @@
+{
+  "name": "PCB-spoorbreedte berekenen",
+  "description": "Schat de spoorbreedte in mm en mil of de stroom in ampère. Vergelijk buiten- en binnenlagen met de koperdikte, temperatuurstijging en IPC-2221-formule."
+}

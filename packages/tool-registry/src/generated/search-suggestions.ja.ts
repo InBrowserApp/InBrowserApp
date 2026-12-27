@@ -4908,6 +4908,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pcb-bom-cpl-checker",
   },
   {
+    category: "science",
+    name: "PCB 配線幅計算機",
+    slug: "pcb-trace-width-calculator",
+  },
+  {
     category: "pdf",
     name: "PDFのベイツ番号を一括付与",
     slug: "pdf-bates-numbering",

@@ -4908,6 +4908,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pcb-bom-cpl-checker",
   },
   {
+    category: "science",
+    name: "PCB Trace Width Calculator",
+    slug: "pcb-trace-width-calculator",
+  },
+  {
     category: "pdf",
     name: "Batch Bates Numbering for PDF",
     slug: "pdf-bates-numbering",

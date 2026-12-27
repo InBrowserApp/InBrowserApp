@@ -4908,6 +4908,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pcb-bom-cpl-checker",
   },
   {
+    category: "science",
+    name: "PCB ट्रेस चौड़ाई कैलकुलेटर",
+    slug: "pcb-trace-width-calculator",
+  },
+  {
     category: "pdf",
     name: "कई PDF की बेट्स नंबरिंग",
     slug: "pdf-bates-numbering",

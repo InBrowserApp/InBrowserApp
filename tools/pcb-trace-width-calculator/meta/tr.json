@@ -1,0 +1,4 @@
+{
+  "name": "PCB İz Genişliği Hesaplayıcı",
+  "description": "PCB iz genişliğini mm ve mil cinsinden veya akımı amper cinsinden tahmin edin. Bakır kalınlığı, sıcaklık artışı ve IPC-2221 formülüyle dış ve iç katmanları karşılaştırın."
+}
