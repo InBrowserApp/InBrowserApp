@@ -179,7 +179,6 @@ export default function MacAddressFormatter({
           className={editor}
           value={output}
           spellCheck={false}
-          wrap="off"
           placeholder={m.empty}
         />
         <div className="flex flex-wrap items-end gap-2">
