@@ -1,10 +1,13 @@
 import { cleanup, fireEvent, render, screen } from "@testing-library/react"
-import { afterEach, expect, test } from "vitest"
+import { afterEach, expect, test, vi } from "vitest"
 import TreadmillElevationGainCalculator from "./client"
 import { calculate, example } from "./core/workout"
 import m from "./messages/en.json"
 
-afterEach(cleanup)
+afterEach(() => {
+  cleanup()
+  vi.unstubAllGlobals()
+})
 
 test("uses belt travel for 12-3-30 and the 3:4:5 triangle", () => {
   const { total } = calculate([example], "en")
@@ -30,6 +33,11 @@ test("adds only positive ascent and all distance with mixed units and localized 
     calculate([{ ...example, unit: "km", distance: "٥", grade: "١٠" }], "ar")
       .total?.gain
   ).toBeCloseTo(497.5185951, 7)
+})
+test("accepts a pasted minus sign for downhill intervals", () => {
+  for (const grade of ["−5", "-5", "−100"]) {
+    expect(calculate([{ ...example, grade }], "en").total?.gain).toBe(0)
+  }
 })
 test("never shows partial totals for empty or invalid intervals", () => {
   for (const bad of [
@@ -78,4 +86,17 @@ test("edits, adds and removes intervals, hides stale results and resets", () => 
   expect(screen.getByText("< 0.1 m")).toBeDefined()
   click(m.reset)
   expect(screen.getByText("943.6 ft")).toBeDefined()
+})
+
+test.each(["ar", "he"])("isolates both copied measurements in %s", (lang) => {
+  const writeText = vi.fn()
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<TreadmillElevationGainCalculator lang={lang} messages={m} />)
+  fireEvent.click(screen.getByRole("button", { name: m.copy }))
+  const [meters, feet, distance] = screen
+    .getByRole("region")
+    .querySelectorAll("bdi")
+  expect(writeText).toHaveBeenCalledWith(
+    `${m.gain}: \u2066${meters!.textContent} · ${feet!.textContent}\u2069\n${m.distance}: \u2066${distance!.textContent}\u2069`
+  )
 })

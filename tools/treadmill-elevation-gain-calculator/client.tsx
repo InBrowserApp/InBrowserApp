@@ -48,6 +48,12 @@ export default function TreadmillElevationGainCalculator({
       " · " +
       format(total.distance / 1609.344, "mi", 3)
 
+  const isolate = (value: string) =>
+    lang === "ar" || lang === "he" ? "\u2066" + value + "\u2069" : value
+  const copy = distance
+    ? `${m.gain}: ${isolate(meters + " · " + feet)}\n${m.distance}: ${isolate(distance)}`
+    : ""
+
   return (
     <div className="grid min-w-0 items-start gap-4 [overflow-wrap:anywhere] lg:grid-cols-[3fr_2fr]">
       <fieldset disabled={!ready} className={panel}>
@@ -73,7 +79,7 @@ export default function TreadmillElevationGainCalculator({
                   <Input
                     id={fieldId}
                     dir="ltr"
-                    inputMode="decimal"
+                    inputMode={key === "grade" ? "text" : "decimal"}
                     autoComplete="off"
                     className="h-11 min-w-0 tabular-nums md:text-base"
                     value={interval[key]}
@@ -196,19 +202,8 @@ export default function TreadmillElevationGainCalculator({
         </div>
         <p className="text-sm text-muted-foreground">{m.note}</p>
         <ToolCopyButton
-          value={
-            total
-              ? m.gain +
-                ": " +
-                meters +
-                " · " +
-                feet +
-                "\n" +
-                m.distance +
-                ": " +
-                distance
-              : ""
-          }
+          key={copy}
+          value={copy}
           disabled={!ready || !total}
           copyLabel={m.copy}
           copiedLabel={m.copied}

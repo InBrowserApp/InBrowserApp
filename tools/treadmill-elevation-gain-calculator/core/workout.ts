@@ -23,11 +23,13 @@ function measure(input: Interval, lang: string) {
   function read(key: Field) {
     const raw = input[key].trim()
     if (!raw) return
-    const parsed = parseDecimalText(raw, lang, { allowGrouping: false })
-    const n =
-      parsed.kind === "valid" && !/e/i.test(raw) && raw.length <= 24
-        ? Number(parsed.value)
-        : NaN
+    const parsed =
+      raw.length <= 24 && !/e/i.test(raw)
+        ? parseDecimalText(raw.replace("−", "-"), lang, {
+            allowGrouping: false,
+          })
+        : undefined
+    const n = parsed?.kind === "valid" ? Number(parsed.value) : NaN
     if (key === "grade") {
       if (Math.abs(n) <= 100) return n
       errors[key] = "invalidGrade"
