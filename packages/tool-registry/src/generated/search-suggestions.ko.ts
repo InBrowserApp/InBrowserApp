@@ -5858,6 +5858,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rebar-calculator",
   },
   {
+    category: "document",
+    name: "인쇄용 레시피 카드 만들기",
+    slug: "recipe-card-maker",
+  },
+  {
     category: "finance",
     name: "레시피 원가 계산기",
     slug: "recipe-cost-calculator",

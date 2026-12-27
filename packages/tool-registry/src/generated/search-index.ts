@@ -152731,6 +152731,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "recipe-card-maker",
+    category: "document",
+    secondaryCategories: ["pdf"],
+    icon: "utensils",
+    tags: [
+      "recipe card maker",
+      "printable recipe cards",
+      "recipe template",
+      "4x6 recipe cards",
+      "3x5 index cards",
+      "recipe box",
+      "blank recipe cards",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "صانع بطاقات الوصفات القابلة للطباعة",
+        description:
+          "اكتب وصفة أو اطبع بطاقات مسطرة فارغة بمقاس 4 × 6 أو 3 × 5 بوصات. عاين البطاقات المرقمة واطبعها على ورق A4 أو US Letter أو احفظها بصيغة PDF.",
+      },
+      de: {
+        name: "Rezeptkarten zum Ausdrucken erstellen",
+        description:
+          "Rezept eingeben oder leere linierte Karten in 4 × 6 oder 3 × 5 Zoll drucken. Nummerierte Karten ansehen, auf A4 oder US Letter drucken oder als PDF speichern.",
+      },
+      en: {
+        name: "Printable Recipe Card Maker",
+        description:
+          "Type a recipe or print blank lined cards in 4 × 6 or 3 × 5 inch sizes. Preview numbered cards, print on A4 or US Letter paper, or save a PDF.",
+      },
+      es: {
+        name: "Creador de tarjetas de recetas imprimibles",
+        description:
+          "Escribe una receta o imprime tarjetas rayadas en blanco de 4 × 6 o 3 × 5 pulgadas. Previsualiza las tarjetas numeradas, imprime en A4 o US Letter o guarda un PDF.",
+      },
+      fr: {
+        name: "Créateur de fiches de recettes à imprimer",
+        description:
+          "Saisissez une recette ou imprimez des fiches lignées vierges de 4 × 6 ou 3 × 5 pouces. Prévisualisez les fiches numérotées, imprimez sur A4 ou US Letter ou enregistrez en PDF.",
+      },
+      he: {
+        name: "יצירת כרטיסי מתכונים להדפסה",
+        description:
+          "כתבו מתכון או הדפיסו כרטיסים ריקים עם שורות בגודל 4 × 6 או 3 × 5 אינץ׳. צפו בכרטיסים ממוספרים, הדפיסו על נייר A4 או US Letter או שמרו כקובץ PDF.",
+      },
+      hi: {
+        name: "प्रिंट करने योग्य रेसिपी कार्ड बनाएं",
+        description:
+          "रेसिपी लिखें या 4 × 6 अथवा 3 × 5 इंच के खाली लाइन वाले कार्ड प्रिंट करें। क्रमांकित कार्ड देखें और A4 या US Letter कागज पर प्रिंट करें या PDF सेव करें।",
+      },
+      id: {
+        name: "Pembuat Kartu Resep Siap Cetak",
+        description:
+          "Ketik resep atau cetak kartu kosong bergaris berukuran 4 × 6 atau 3 × 5 inci. Pratinjau kartu bernomor, cetak pada kertas A4 atau US Letter, atau simpan sebagai PDF.",
+      },
+      it: {
+        name: "Crea schede ricetta da stampare",
+        description:
+          "Scrivi una ricetta o stampa schede a righe vuote da 4 × 6 o 3 × 5 pollici. Visualizza le schede numerate, stampa su A4 o US Letter oppure salva un PDF.",
+      },
+      ja: {
+        name: "印刷できるレシピカードメーカー",
+        description:
+          "レシピを入力するか、罫線入りの空白カードを印刷できます。4 × 6 または 3 × 5 インチに対応し、A4 や US Letter への印刷や PDF 保存ができます。",
+      },
+      ko: {
+        name: "인쇄용 레시피 카드 만들기",
+        description:
+          "레시피를 입력하거나 줄이 있는 빈 카드를 4 × 6 또는 3 × 5인치로 인쇄하세요. 번호가 매겨진 카드를 미리 보고 A4 또는 US Letter 용지에 인쇄하거나 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Pembuat Kad Resipi untuk Dicetak",
+        description:
+          "Taip resipi atau cetak kad kosong bergaris berukuran 4 × 6 atau 3 × 5 inci. Pratonton kad bernombor, cetak pada kertas A4 atau US Letter, atau simpan sebagai PDF.",
+      },
+      nl: {
+        name: "Receptkaarten maken om af te drukken",
+        description:
+          "Typ een recept of print lege gelinieerde kaarten van 4 × 6 of 3 × 5 inch. Bekijk genummerde kaarten, print op A4 of US Letter of sla een PDF op.",
+      },
+      no: {
+        name: "Lag oppskriftskort til utskrift",
+        description:
+          "Skriv inn en oppskrift eller skriv ut tomme linjerte kort på 4 × 6 eller 3 × 5 tommer. Forhåndsvis nummererte kort, skriv ut på A4 eller US Letter eller lagre en PDF.",
+      },
+      pl: {
+        name: "Kreator kart z przepisami do druku",
+        description:
+          "Wpisz przepis lub wydrukuj puste karty w linie o wymiarach 4 × 6 lub 3 × 5 cali. Przejrzyj ponumerowane karty, wydrukuj je na papierze A4 lub US Letter albo zapisz jako PDF.",
+      },
+      pt: {
+        name: "Criador de cartões de receita para imprimir",
+        description:
+          "Digite uma receita ou imprima cartões pautados em branco de 4 × 6 ou 3 × 5 polegadas. Visualize cartões numerados, imprima em A4 ou US Letter ou salve um PDF.",
+      },
+      ru: {
+        name: "Создание карточек рецептов для печати",
+        description:
+          "Введите рецепт или распечатайте пустые карточки в линейку размером 4 × 6 или 3 × 5 дюймов. Просмотрите нумерованные карточки, распечатайте их на A4 или US Letter либо сохраните в PDF.",
+      },
+      sv: {
+        name: "Skapa receptkort att skriva ut",
+        description:
+          "Skriv ett recept eller skriv ut tomma linjerade kort i 4 × 6 eller 3 × 5 tum. Förhandsgranska numrerade kort, skriv ut på A4 eller US Letter eller spara en PDF.",
+      },
+      th: {
+        name: "เครื่องทำการ์ดสูตรอาหารสำหรับพิมพ์",
+        description:
+          "พิมพ์สูตรอาหารหรือการ์ดเปล่ามีเส้นขนาด 4 × 6 หรือ 3 × 5 นิ้ว ดูตัวอย่างการ์ดที่มีเลขกำกับ พิมพ์บนกระดาษ A4 หรือ US Letter หรือบันทึกเป็น PDF",
+      },
+      tr: {
+        name: "Yazdırılabilir Tarif Kartı Oluşturucu",
+        description:
+          "Tarif yazın veya 4 × 6 ya da 3 × 5 inç boyutunda boş çizgili kartlar yazdırın. Numaralı kartları önizleyin, A4 veya US Letter kâğıda yazdırın ya da PDF olarak kaydedin.",
+      },
+      vi: {
+        name: "Tạo thẻ công thức để in",
+        description:
+          "Nhập công thức hoặc in thẻ có dòng kẻ với kích thước 4 × 6 hoặc 3 × 5 inch. Xem trước thẻ được đánh số, in trên giấy A4 hoặc US Letter hay lưu PDF.",
+      },
+      "zh-CN": {
+        name: "可打印食谱卡片制作工具",
+        description:
+          "输入食谱或打印空白横线卡片，支持 4 × 6 或 3 × 5 英寸。预览编号卡片，用 A4 或美式信纸打印或保存为 PDF。",
+      },
+      "zh-TW": {
+        name: "可列印食譜卡製作工具",
+        description:
+          "輸入食譜或列印空白橫線卡片，支援 4 × 6 或 3 × 5 英吋。預覽編號卡片，使用 A4 或美式信紙列印或儲存 PDF。",
+      },
+    },
+  },
+  {
     slug: "recipe-cost-calculator",
     category: "finance",
     secondaryCategories: ["math"],

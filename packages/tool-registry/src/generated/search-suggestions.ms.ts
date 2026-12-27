@@ -5858,6 +5858,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rebar-calculator",
   },
   {
+    category: "document",
+    name: "Pembuat Kad Resipi untuk Dicetak",
+    slug: "recipe-card-maker",
+  },
+  {
     category: "finance",
     name: "Kalkulator Kos Resipi",
     slug: "recipe-cost-calculator",

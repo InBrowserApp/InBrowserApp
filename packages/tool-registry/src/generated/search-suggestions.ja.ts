@@ -5858,6 +5858,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rebar-calculator",
   },
   {
+    category: "document",
+    name: "印刷できるレシピカードメーカー",
+    slug: "recipe-card-maker",
+  },
+  {
     category: "finance",
     name: "レシピ原価計算機",
     slug: "recipe-cost-calculator",

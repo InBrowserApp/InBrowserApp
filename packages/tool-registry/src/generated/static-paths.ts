@@ -107734,6 +107734,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "recipe-card-maker",
+    language: "ar",
+  },
+  {
+    slug: "recipe-card-maker",
+    language: "de",
+  },
+  {
+    slug: "recipe-card-maker",
+    language: "en",
+  },
+  {
+    slug: "recipe-card-maker",
+    language: "es",
+  },
+  {
+    slug: "recipe-card-maker",
+    language: "fr",
+  },
+  {
+    slug: "recipe-card-maker",
+    language: "he",
+  },
+  {
+    slug: "recipe-card-maker",
+    language: "hi",
+  },
+  {
+    slug: "recipe-card-maker",
+    language: "id",
+  },
+  {
+    slug: "recipe-card-maker",
+    language: "it",
+  },
+  {
+    slug: "recipe-card-maker",
+    language: "ja",
+  },
+  {
+    slug: "recipe-card-maker",
+    language: "ko",
+  },
+  {
+    slug: "recipe-card-maker",
+    language: "ms",
+  },
+  {
+    slug: "recipe-card-maker",
+    language: "nl",
+  },
+  {
+    slug: "recipe-card-maker",
+    language: "no",
+  },
+  {
+    slug: "recipe-card-maker",
+    language: "pl",
+  },
+  {
+    slug: "recipe-card-maker",
+    language: "pt",
+  },
+  {
+    slug: "recipe-card-maker",
+    language: "ru",
+  },
+  {
+    slug: "recipe-card-maker",
+    language: "sv",
+  },
+  {
+    slug: "recipe-card-maker",
+    language: "th",
+  },
+  {
+    slug: "recipe-card-maker",
+    language: "tr",
+  },
+  {
+    slug: "recipe-card-maker",
+    language: "vi",
+  },
+  {
+    slug: "recipe-card-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "recipe-card-maker",
+    language: "zh-TW",
+  },
+  {
     slug: "recipe-cost-calculator",
     language: "ar",
   },

@@ -5858,6 +5858,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rebar-calculator",
   },
   {
+    category: "document",
+    name: "Yazdırılabilir Tarif Kartı Oluşturucu",
+    slug: "recipe-card-maker",
+  },
+  {
     category: "finance",
     name: "Tarif Maliyeti Hesaplayıcı",
     slug: "recipe-cost-calculator",

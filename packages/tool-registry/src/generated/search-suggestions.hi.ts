@@ -5858,6 +5858,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rebar-calculator",
   },
   {
+    category: "document",
+    name: "प्रिंट करने योग्य रेसिपी कार्ड बनाएं",
+    slug: "recipe-card-maker",
+  },
+  {
     category: "finance",
     name: "रेसिपी लागत कैलकुलेटर",
     slug: "recipe-cost-calculator",

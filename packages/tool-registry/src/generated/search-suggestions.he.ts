@@ -5858,6 +5858,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rebar-calculator",
   },
   {
+    category: "document",
+    name: "יצירת כרטיסי מתכונים להדפסה",
+    slug: "recipe-card-maker",
+  },
+  {
     category: "finance",
     name: "מחשבון עלות מתכון",
     slug: "recipe-cost-calculator",

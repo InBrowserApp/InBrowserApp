@@ -5858,6 +5858,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rebar-calculator",
   },
   {
+    category: "document",
+    name: "صانع بطاقات الوصفات القابلة للطباعة",
+    slug: "recipe-card-maker",
+  },
+  {
     category: "finance",
     name: "حاسبة تكلفة الوصفة",
     slug: "recipe-cost-calculator",

@@ -5858,6 +5858,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "rebar-calculator",
   },
   {
+    category: "document",
+    name: "Skapa receptkort att skriva ut",
+    slug: "recipe-card-maker",
+  },
+  {
     category: "finance",
     name: "Kostnadskalkylator för recept",
     slug: "recipe-cost-calculator",
