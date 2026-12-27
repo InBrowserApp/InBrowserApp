@@ -30822,6 +30822,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "csv-to-anki-converter",
+    language: "ar",
+  },
+  {
+    slug: "csv-to-anki-converter",
+    language: "de",
+  },
+  {
+    slug: "csv-to-anki-converter",
+    language: "en",
+  },
+  {
+    slug: "csv-to-anki-converter",
+    language: "es",
+  },
+  {
+    slug: "csv-to-anki-converter",
+    language: "fr",
+  },
+  {
+    slug: "csv-to-anki-converter",
+    language: "he",
+  },
+  {
+    slug: "csv-to-anki-converter",
+    language: "hi",
+  },
+  {
+    slug: "csv-to-anki-converter",
+    language: "id",
+  },
+  {
+    slug: "csv-to-anki-converter",
+    language: "it",
+  },
+  {
+    slug: "csv-to-anki-converter",
+    language: "ja",
+  },
+  {
+    slug: "csv-to-anki-converter",
+    language: "ko",
+  },
+  {
+    slug: "csv-to-anki-converter",
+    language: "ms",
+  },
+  {
+    slug: "csv-to-anki-converter",
+    language: "nl",
+  },
+  {
+    slug: "csv-to-anki-converter",
+    language: "no",
+  },
+  {
+    slug: "csv-to-anki-converter",
+    language: "pl",
+  },
+  {
+    slug: "csv-to-anki-converter",
+    language: "pt",
+  },
+  {
+    slug: "csv-to-anki-converter",
+    language: "ru",
+  },
+  {
+    slug: "csv-to-anki-converter",
+    language: "sv",
+  },
+  {
+    slug: "csv-to-anki-converter",
+    language: "th",
+  },
+  {
+    slug: "csv-to-anki-converter",
+    language: "tr",
+  },
+  {
+    slug: "csv-to-anki-converter",
+    language: "vi",
+  },
+  {
+    slug: "csv-to-anki-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "csv-to-anki-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "csv-to-gpx-converter",
     language: "ar",
   },

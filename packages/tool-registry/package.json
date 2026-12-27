@@ -342,6 +342,7 @@
     "@tool/csv-random-sampler": "workspace:*",
     "@tool/csv-splitter": "workspace:*",
     "@tool/csv-to-aiken-converter": "workspace:*",
+    "@tool/csv-to-anki-converter": "workspace:*",
     "@tool/csv-to-gpx-converter": "workspace:*",
     "@tool/csv-to-html-table-converter": "workspace:*",
     "@tool/csv-to-json-converter": "workspace:*",

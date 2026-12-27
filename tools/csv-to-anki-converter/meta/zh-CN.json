@@ -1,0 +1,4 @@
+{
+  "name": "CSV 转 Anki 转换器",
+  "description": "将 CSV 文件或两列电子表格数据转换为 Anki 牌组（.apkg）。预览每张卡片的正反面，在本地下载牌组。"
+}

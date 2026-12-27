@@ -1,0 +1,4 @@
+{
+  "name": "CSV till Anki",
+  "description": "Gör en CSV-fil eller två kalkylbladskolumner till en Anki-kortlek (.apkg). Förhandsgranska varje korts fram- och baksida och ladda ner kortleken lokalt."
+}
