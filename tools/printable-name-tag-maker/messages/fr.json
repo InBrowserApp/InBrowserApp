@@ -1,0 +1,23 @@
+{
+  "event": "Nom de l’événement (facultatif)",
+  "eventExample": "Journée associative",
+  "list": "Participants",
+  "hint": "Un nom par ligne. Ajoutez une organisation et un rôle avec | ou collez jusqu’à trois colonnes de tableur sans en-têtes.",
+  "sample": "Maya Chen | Atelier du Chêne | Intervenante\nSam Rivera | Bibliothèque municipale | Bénévole\nJordan Lee",
+  "example": "Essayer un exemple",
+  "clear": "Effacer la liste",
+  "paper": "Papier et taille des badges",
+  "a4": "A4 · 90 × 60 mm",
+  "letter": "US Letter · 4 × 3 in",
+  "blanks": "Badges vierges supplémentaires",
+  "count": "Feuille {index} sur {total}",
+  "previous": "Feuille précédente",
+  "next": "Feuille suivante",
+  "print": "Imprimer ou enregistrer en PDF",
+  "instructions": "Imprimez à 100 % sans marges ni en-têtes et pieds de page. Découpez le long des lignes.",
+  "empty": "Une liste vide produit une feuille entière de badges vierges à remplir à la main.",
+  "limit": "Limitez chaque lot à 240 personnes et 50 000 caractères.",
+  "invalid": "Vérifiez la ligne {line}. Commencez par un nom et utilisez au plus trois champs, sans retour à la ligne dans les cellules.",
+  "long": "Raccourcissez le nom, l’organisation ou le rôle à la ligne {line} pour qu’il tienne sur le badge.",
+  "eventLong": "Raccourcissez le nom de l’événement pour qu’il tienne sur le badge."
+}

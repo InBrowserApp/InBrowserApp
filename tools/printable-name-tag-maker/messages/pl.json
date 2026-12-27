@@ -1,0 +1,23 @@
+{
+  "event": "Nazwa wydarzenia (opcjonalnie)",
+  "eventExample": "Dzień społeczności",
+  "list": "Uczestnicy",
+  "hint": "Jedna osoba w wierszu. Dodaj organizację i rolę za pomocą | albo wklej maksymalnie trzy kolumny arkusza bez nagłówków.",
+  "sample": "Maya Chen | Studio Dąb | Prelegentka\nSam Rivera | Biblioteka Miejska | Wolontariusz\nJordan Lee",
+  "example": "Wypróbuj przykład",
+  "clear": "Wyczyść listę",
+  "paper": "Rozmiar papieru i identyfikatora",
+  "a4": "A4 · 90 × 60 mm",
+  "letter": "US Letter · 4 × 3 cale",
+  "blanks": "Dodatkowe puste identyfikatory",
+  "count": "Arkusz {index} z {total}",
+  "previous": "Poprzedni arkusz",
+  "next": "Następny arkusz",
+  "print": "Drukuj lub zapisz jako PDF",
+  "instructions": "Drukuj w skali 100%, bez marginesów, nagłówków i stopek. Wytnij wzdłuż linii.",
+  "empty": "Pusta lista tworzy cały arkusz pustych identyfikatorów do ręcznego wypełnienia.",
+  "limit": "W jednej partii można wpisać do 240 osób i 50 000 znaków.",
+  "invalid": "Sprawdź wiersz {line}. Zacznij od nazwiska i użyj maksymalnie trzech pól bez podziałów wiersza wewnątrz komórek.",
+  "long": "Skróć nazwisko, nazwę organizacji lub rolę w wierszu {line}, aby tekst zmieścił się na identyfikatorze.",
+  "eventLong": "Skróć nazwę wydarzenia, aby zmieściła się na identyfikatorze."
+}

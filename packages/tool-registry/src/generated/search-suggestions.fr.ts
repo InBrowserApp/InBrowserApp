@@ -5413,6 +5413,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-monthly-calendar",
   },
   {
+    category: "document",
+    name: "Créer des badges nominatifs à imprimer",
+    slug: "printable-name-tag-maker",
+  },
+  {
     category: "pdf",
     name: "Rapporteur à imprimer",
     slug: "printable-protractor",

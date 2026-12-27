@@ -1,0 +1,23 @@
+{
+  "event": "Evenemangets namn (valfritt)",
+  "eventExample": "Gemenskapsdagen",
+  "list": "Deltagare",
+  "hint": "Ett namn per rad. Lägg till organisation och roll med | eller klistra in upp till tre kalkylbladskolumner utan rubriker.",
+  "sample": "Maya Chen | Ekstudion | Talare\nSam Rivera | Stadsbiblioteket | Volontär\nJordan Lee",
+  "example": "Prova ett exempel",
+  "clear": "Rensa listan",
+  "paper": "Papper och skyltstorlek",
+  "a4": "A4 · 90 × 60 mm",
+  "letter": "US Letter · 4 × 3 in",
+  "blanks": "Extra tomma skyltar",
+  "count": "Ark {index} av {total}",
+  "previous": "Föregående ark",
+  "next": "Nästa ark",
+  "print": "Skriv ut eller spara som PDF",
+  "instructions": "Skriv ut i 100 % utan marginaler, sidhuvud och sidfot. Klipp längs linjerna.",
+  "empty": "En tom lista ger ett helt ark med tomma skyltar att fylla i för hand.",
+  "limit": "Använd högst 240 personer och 50 000 tecken per omgång.",
+  "invalid": "Kontrollera rad {line}. Börja med ett namn och använd högst tre fält utan radbrytningar i cellerna.",
+  "long": "Korta namnet, organisationen eller rollen på rad {line} så att texten får plats på skylten.",
+  "eventLong": "Korta evenemangets namn så att det får plats på skylten."
+}

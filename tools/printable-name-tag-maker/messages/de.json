@@ -1,0 +1,23 @@
+{
+  "event": "Veranstaltungsname (optional)",
+  "eventExample": "Tag der Gemeinschaft",
+  "list": "Teilnehmende",
+  "hint": "Ein Name pro Zeile. Ergänze Organisation und Rolle mit | oder füge bis zu drei Tabellenspalten ohne Überschriften ein.",
+  "sample": "Maya Chen | Atelier Eiche | Vortragende\nSam Rivera | Stadtbibliothek | Ehrenamt\nJordan Lee",
+  "example": "Beispiel ausprobieren",
+  "clear": "Liste leeren",
+  "paper": "Papier und Schildgröße",
+  "a4": "A4 · 90 × 60 mm",
+  "letter": "US Letter · 4 × 3 in",
+  "blanks": "Zusätzliche leere Schilder",
+  "count": "Blatt {index} von {total}",
+  "previous": "Vorheriges Blatt",
+  "next": "Nächstes Blatt",
+  "print": "Drucken oder als PDF speichern",
+  "instructions": "Drucke mit 100 % ohne Ränder sowie Kopf- und Fußzeilen. Schneide entlang der Linien.",
+  "empty": "Eine leere Liste ergibt ein ganzes Blatt leerer Schilder zum Beschriften von Hand.",
+  "limit": "Verwende höchstens 240 Personen und 50.000 Zeichen pro Durchgang.",
+  "invalid": "Prüfe Zeile {line}. Beginne mit einem Namen und verwende höchstens drei Felder ohne Zeilenumbrüche in den Zellen.",
+  "long": "Kürze den Namen, die Organisation oder die Rolle in Zeile {line}, damit alles auf das Schild passt.",
+  "eventLong": "Kürze den Veranstaltungsnamen, damit er auf das Schild passt."
+}

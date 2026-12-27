@@ -1,0 +1,23 @@
+{
+  "event": "活動名稱（選填）",
+  "eventExample": "社區日",
+  "list": "參加者",
+  "hint": "每行輸入一個姓名。用 | 加入機構和職務，或貼上不含標題列的最多三欄試算表資料。",
+  "sample": "Maya Chen | 青木工作室 | 講者\nSam Rivera | 市立圖書館 | 志工\nJordan Lee",
+  "example": "試用範例",
+  "clear": "清空清單",
+  "paper": "紙張與姓名牌尺寸",
+  "a4": "A4 · 90 × 60 mm",
+  "letter": "US Letter · 4 × 3 in",
+  "blanks": "額外空白姓名牌",
+  "count": "第 {index} 張，共 {total} 張",
+  "previous": "上一張",
+  "next": "下一張",
+  "print": "列印或儲存為 PDF",
+  "instructions": "以 100% 比例列印，移除邊界、頁首與頁尾。沿線裁剪。",
+  "empty": "清單空白時會產生整頁空白姓名牌，供手寫填入。",
+  "limit": "每批最多 240 人、50,000 個字元。",
+  "invalid": "請檢查第 {line} 行。以姓名開頭，最多使用三個欄位，儲存格內不得換行。",
+  "long": "請縮短第 {line} 行的姓名、機構或職務，使其放得進姓名牌。",
+  "eventLong": "請縮短活動名稱，使其放得進姓名牌。"
+}

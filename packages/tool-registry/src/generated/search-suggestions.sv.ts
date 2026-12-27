@@ -5413,6 +5413,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-monthly-calendar",
   },
   {
+    category: "document",
+    name: "Skapa namnskyltar att skriva ut",
+    slug: "printable-name-tag-maker",
+  },
+  {
     category: "pdf",
     name: "Gradskiva att skriva ut",
     slug: "printable-protractor",

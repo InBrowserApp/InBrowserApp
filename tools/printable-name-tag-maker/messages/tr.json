@@ -1,0 +1,23 @@
+{
+  "event": "Etkinlik adı (isteğe bağlı)",
+  "eventExample": "Topluluk Günü",
+  "list": "Katılımcılar",
+  "hint": "Her satıra bir isim yazın. Kurum ve görevi | ile ekleyin veya başlıksız en fazla üç elektronik tablo sütunu yapıştırın.",
+  "sample": "Maya Chen | Meşe Stüdyo | Konuşmacı\nSam Rivera | Kent Kütüphanesi | Gönüllü\nJordan Lee",
+  "example": "Örneği dene",
+  "clear": "Listeyi temizle",
+  "paper": "Kağıt ve isimlik boyutu",
+  "a4": "A4 · 90 × 60 mm",
+  "letter": "US Letter · 4 × 3 inç",
+  "blanks": "Ek boş isimlikler",
+  "count": "Sayfa {index} / {total}",
+  "previous": "Önceki sayfa",
+  "next": "Sonraki sayfa",
+  "print": "Yazdır veya PDF olarak kaydet",
+  "instructions": "Kenar boşlukları ve üst ve alt bilgiler olmadan %100 ölçekte yazdırın. Çizgiler boyunca kesin.",
+  "empty": "Boş liste, elle doldurmak için tam bir sayfa boş isimlik oluşturur.",
+  "limit": "Her işlemde en fazla 240 kişi ve 50.000 karakter kullanın.",
+  "invalid": "{line}. satırı kontrol edin. Bir isimle başlayın ve hücre içinde satır sonu kullanmadan en fazla üç alan girin.",
+  "long": "İsimliğe sığması için {line}. satırdaki ismi, kurumu veya görevi kısaltın.",
+  "eventLong": "İsimliğe sığması için etkinlik adını kısaltın."
+}

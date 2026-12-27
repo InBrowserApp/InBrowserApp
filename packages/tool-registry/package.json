@@ -1089,6 +1089,7 @@
     "@tool/printable-flashcard-maker": "workspace:*",
     "@tool/printable-fraction-strips": "workspace:*",
     "@tool/printable-monthly-calendar": "workspace:*",
+    "@tool/printable-name-tag-maker": "workspace:*",
     "@tool/printable-protractor": "workspace:*",
     "@tool/printable-tape-measure": "workspace:*",
     "@tool/printable-weekly-schedule": "workspace:*",

@@ -1,0 +1,23 @@
+{
+  "event": "活动名称（可选）",
+  "eventExample": "社区日",
+  "list": "参会者",
+  "hint": "每行输入一个姓名。用 | 添加单位和职务，或粘贴不含表头的最多三列电子表格数据。",
+  "sample": "Maya Chen | 青木工作室 | 演讲嘉宾\nSam Rivera | 市图书馆 | 志愿者\nJordan Lee",
+  "example": "试用示例",
+  "clear": "清空列表",
+  "paper": "纸张和姓名牌尺寸",
+  "a4": "A4 · 90 × 60 mm",
+  "letter": "US Letter · 4 × 3 in",
+  "blanks": "额外空白姓名牌",
+  "count": "第 {index} 张，共 {total} 张",
+  "previous": "上一张",
+  "next": "下一张",
+  "print": "打印或保存为 PDF",
+  "instructions": "以 100% 比例打印，去掉页边距、页眉和页脚。沿线裁剪。",
+  "empty": "列表为空时会生成一整张空白姓名牌，供手写填写。",
+  "limit": "每批最多 240 人、50,000 个字符。",
+  "invalid": "请检查第 {line} 行。以姓名开头，最多使用三个字段，单元格内不得换行。",
+  "long": "请缩短第 {line} 行的姓名、单位或职务，使其适合姓名牌。",
+  "eventLong": "请缩短活动名称，使其适合姓名牌。"
+}

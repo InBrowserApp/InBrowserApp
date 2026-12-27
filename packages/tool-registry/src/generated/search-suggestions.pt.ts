@@ -5413,6 +5413,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-monthly-calendar",
   },
   {
+    category: "document",
+    name: "Criar crachás para imprimir",
+    slug: "printable-name-tag-maker",
+  },
+  {
     category: "pdf",
     name: "Transferidor para imprimir",
     slug: "printable-protractor",
