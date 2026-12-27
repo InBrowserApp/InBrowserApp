@@ -8,6 +8,7 @@
   "same": "No hacen falta aumentos ni disminuciones",
   "pattern": "Instrucciones para tejer",
   "knit": "K = teje del derecho los puntos indicados.",
+  "borderNote": "Los números que siguen a K incluyen los puntos de los bordes. Teje esos puntos según el motivo del borde.",
   "kfb": "KFB = teje el mismo punto del derecho por la hebra delantera y luego por la trasera.",
   "k2tog": "K2tog = teje dos puntos juntos del derecho.",
   "step": "Paso",

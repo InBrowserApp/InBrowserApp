@@ -8,6 +8,7 @@
   "same": "Meerderen of minderen is niet nodig",
   "pattern": "Brei-instructies",
   "knit": "K = brei het aangegeven aantal steken recht.",
+  "borderNote": "De aantallen na K zijn inclusief de randsteken. Brei die steken in het patroon van de rand.",
   "kfb": "KFB = brei dezelfde steek recht door de voorste en daarna door de achterste lus.",
   "k2tog": "K2tog = brei twee steken recht samen.",
   "step": "Stap",

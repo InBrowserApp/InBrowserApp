@@ -8,6 +8,7 @@
   "same": "Non servono aumenti né diminuzioni",
   "pattern": "Istruzioni per la lavorazione",
   "knit": "K = lavora a diritto il numero di maglie indicato.",
+  "borderNote": "I numeri dopo K includono le maglie dei bordi. Lavora queste maglie nel punto previsto per il bordo.",
   "kfb": "KFB = lavora la stessa maglia a diritto prima nel filo anteriore e poi in quello posteriore.",
   "k2tog": "K2tog = lavora due maglie insieme a diritto.",
   "step": "Passaggio",

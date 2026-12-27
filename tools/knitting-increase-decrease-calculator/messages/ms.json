@@ -8,6 +8,7 @@
   "same": "Bilangan mata tidak perlu diubah",
   "pattern": "Arahan mengait",
   "knit": "K = buat mata knit mengikut bilangan yang ditunjukkan.",
+  "borderNote": "Bilangan mata selepas K termasuk mata tepi. Kait mata tersebut mengikut corak tepi anda.",
   "kfb": "KFB = kait bahagian depan kemudian belakang gelung yang sama dengan mata knit.",
   "k2tog": "K2tog = kait dua mata serentak menjadi satu mata knit.",
   "step": "Langkah",

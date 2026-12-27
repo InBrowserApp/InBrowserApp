@@ -8,6 +8,7 @@
   "same": "Keine Zu- oder Abnahmen nötig",
   "pattern": "Strickanleitung",
   "knit": "K = die angegebene Maschenzahl rechts stricken.",
+  "borderNote": "Die Maschenzahlen bei K schließen die Randmaschen ein. Stricke diese Maschen im Muster deiner Blende.",
   "kfb": "KFB = aus einer Masche eine rechte und eine rechts verschränkte Masche stricken.",
   "k2tog": "K2tog = zwei Maschen rechts zusammenstricken.",
   "step": "Schritt",

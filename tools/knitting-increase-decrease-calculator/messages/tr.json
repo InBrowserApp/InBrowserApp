@@ -8,6 +8,7 @@
   "same": "Artırma veya eksiltme gerekmiyor",
   "pattern": "Örgü tarifi",
   "knit": "K = belirtilen sayıda ilmeği düz örün.",
+  "borderNote": "K ile gösterilen ilmek sayılarına kenar ilmekleri de dahildir. Bu ilmekleri bordür desenine göre örün.",
   "kfb": "KFB = aynı ilmeği önce ön, sonra arka bacağından düz örün.",
   "k2tog": "K2tog = iki ilmeği birlikte düz örün.",
   "step": "Adım",

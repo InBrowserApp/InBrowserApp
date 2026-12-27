@@ -8,6 +8,7 @@
   "same": "Ingen økninger eller fellinger nødvendig",
   "pattern": "Strikkeoppskrift",
   "knit": "K = strikk det angitte antallet masker rett.",
+  "borderNote": "Maskeantallet etter K inkluderer kantmaskene. Strikk dem i kantmønsteret.",
   "kfb": "KFB = strikk rett i fremre og deretter i bakre maskeledd på samme maske.",
   "k2tog": "K2tog = strikk to masker rett sammen.",
   "step": "Steg",

@@ -8,6 +8,7 @@
   "same": "Aucune augmentation ni diminution nécessaire",
   "pattern": "Explications de tricot",
   "knit": "K = tricoter à l’endroit le nombre de mailles indiqué.",
+  "borderNote": "Les nombres indiqués après K incluent les mailles des bordures. Tricotez ces mailles au point prévu pour la bordure.",
   "kfb": "KFB = tricoter la même maille à l’endroit par le brin avant puis par le brin arrière.",
   "k2tog": "K2tog = tricoter deux mailles ensemble à l’endroit.",
   "step": "Étape",

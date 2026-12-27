@@ -8,6 +8,7 @@
   "same": "Não é preciso aumentar nem diminuir",
   "pattern": "Instruções de tricô",
   "knit": "K = tricote em meia o número de pontos indicado.",
+  "borderNote": "Os números após K incluem os pontos das bordas. Tricote esses pontos conforme a receita da borda.",
   "kfb": "KFB = tricote o mesmo ponto em meia pela alça da frente e depois pela de trás.",
   "k2tog": "K2tog = tricote dois pontos juntos em meia.",
   "step": "Passo",

@@ -8,6 +8,7 @@
   "same": "Không cần tăng giảm mũi",
   "pattern": "Hướng dẫn đan",
   "knit": "K = đan xuống theo số mũi ghi sau chữ K.",
+  "borderNote": "Số mũi sau chữ K đã bao gồm các mũi viền. Hãy đan các mũi đó theo mẫu viền của bạn.",
   "kfb": "KFB = đan xuống qua chân trước rồi chân sau của cùng một mũi.",
   "k2tog": "K2tog = đan xuống chập hai mũi thành một.",
   "step": "Bước",

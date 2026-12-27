@@ -8,6 +8,7 @@
   "same": "Inga ökningar eller minskningar behövs",
   "pattern": "Stickbeskrivning",
   "knit": "K = sticka det angivna antalet räta maskor.",
+  "borderNote": "Antalet maskor efter K inkluderar kantmaskorna. Sticka dem enligt kantmönstret.",
   "kfb": "KFB = sticka rätt i främre och sedan i bakre maskbågen på samma maska.",
   "k2tog": "K2tog = sticka två maskor räta tillsammans.",
   "step": "Steg",

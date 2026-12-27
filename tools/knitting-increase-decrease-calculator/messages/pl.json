@@ -8,6 +8,7 @@
   "same": "Liczba oczek pozostaje bez zmian",
   "pattern": "Instrukcja na druty",
   "knit": "K = przerób podaną liczbę oczek na prawo.",
+  "borderNote": "Liczby przy K obejmują też oczka obu plis. Przerób je wzorem plisy.",
   "kfb": "KFB = przerób jedno oczko na prawo najpierw za przednią, potem za tylną nitkę.",
   "k2tog": "K2tog = przerób dwa oczka razem na prawo.",
   "step": "Krok",

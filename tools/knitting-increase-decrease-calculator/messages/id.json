@@ -8,6 +8,7 @@
   "same": "Jumlah tusuk tidak perlu diubah",
   "pattern": "Petunjuk merajut",
   "knit": "K = rajut tusuk knit sebanyak angka yang tertera.",
+  "borderNote": "Jumlah tusuk setelah K sudah termasuk tusuk pinggir. Rajut tusuk pinggir sesuai pola pinggiran Anda.",
   "kfb": "KFB = buat tusuk knit di kaki depan lalu kaki belakang dari tusuk yang sama.",
   "k2tog": "K2tog = rajut dua tusuk sekaligus menjadi satu tusuk knit.",
   "step": "Langkah",

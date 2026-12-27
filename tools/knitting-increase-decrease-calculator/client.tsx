@@ -57,11 +57,15 @@ export default function Calculator({
       </div>
     )
   }
+  const planKey = plan && `${plan.start}:${plan.goal}:${plan.edge}`
   const technique = plan?.changes
     ? plan.goal > plan.start
       ? m.kfb
       : m.k2tog
     : ""
+  const instructions = [m.knit, technique, plan?.edge ? m.borderNote : ""]
+    .filter(Boolean)
+    .join(" ")
   const summary =
     plan &&
     (plan.changes
@@ -81,7 +85,10 @@ export default function Calculator({
               role="alert"
               className="col-span-2 mt-1.5 text-sm text-destructive"
             >
-              {m.range} <bdi dir="ltr">{range}</bdi>
+              {m.range}{" "}
+              <bdi dir="ltr" className="whitespace-nowrap">
+                {range}
+              </bdi>
             </p>
           )}
         </div>
@@ -104,36 +111,31 @@ export default function Calculator({
         </div>
       </fieldset>
       <section className={panel + " bg-muted/30"}>
-        <div role="status" className="grid gap-2">
+        <div className="grid gap-2">
           <h2 className="font-medium">{m.pattern}</h2>
-          {plan ? (
-            <>
+          <div role="status">
+            {plan ? (
               <strong className="text-2xl">{summary}</strong>
-              <p dir="ltr" className="max-h-36 overflow-auto font-mono text-lg">
-                {plan.pattern}
+            ) : (
+              <p className="text-muted-foreground">
+                {range ? m.kfb + " " + m.k2tog : m.prompt}
               </p>
-            </>
-          ) : (
-            <p className="text-muted-foreground">
-              {range ? m.kfb + " " + m.k2tog : m.prompt}
+            )}
+          </div>
+          {plan && (
+            <p dir="ltr" className="max-h-36 overflow-auto font-mono text-lg">
+              {plan.pattern.replaceAll("] × ", "]\u00a0×\u00a0")}
             </p>
           )}
         </div>
         {plan && (
           <>
             {plan.steps.length > 1 && (
-              <Tracker
-                key={plan.pattern}
-                steps={plan.steps}
-                m={m}
-                format={format}
-              />
+              <Tracker key={planKey} steps={plan.steps} m={m} format={format} />
             )}
-            <p className="text-sm text-muted-foreground">
-              {m.knit} {technique}
-            </p>
+            <p className="text-sm text-muted-foreground">{instructions}</p>
             <ToolCopyButton
-              key={plan.pattern + ":" + plan.edge}
+              key={"copy:" + planKey}
               className={button + " justify-self-start"}
               variant="default"
               value={[
@@ -141,8 +143,7 @@ export default function Calculator({
                 summary,
                 plan.edge ? m.edge + " · " + format(plan.edge) : "",
                 plan.pattern,
-                m.knit,
-                technique,
+                instructions,
               ]
                 .filter(Boolean)
                 .join("\n")}

@@ -8,6 +8,7 @@
   "same": "No shaping needed",
   "pattern": "Knitting instructions",
   "knit": "K = knit the number of stitches shown.",
+  "borderNote": "The K counts include the edge stitches. Work those stitches in your border pattern.",
   "kfb": "KFB = knit into the front and back of one stitch.",
   "k2tog": "K2tog = knit two stitches together.",
   "step": "Step",

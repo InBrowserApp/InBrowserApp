@@ -81,3 +81,17 @@ test("steps through changes, resets on edit and copies the whole row", async () 
   click(m.example)
   expect(screen.getByText("K3, KFB")).toBeDefined()
 })
+test("changing a border resets progress even if the stitches are identical", () => {
+  render(<Calculator lang="en" messages={m} />)
+  fireEvent.change(screen.getByLabelText(m.goal), { target: { value: "61" } })
+  fireEvent.click(screen.getByRole("button", { name: m.next }))
+  expect(screen.getByText("K29")).toBeDefined()
+  fireEvent.change(screen.getByLabelText(m.edge), { target: { value: "2" } })
+  expect(screen.getByText("K30, KFB")).toBeDefined()
+  expect(screen.getByText(m.borderNote, { exact: false })).toBeDefined()
+  expect(
+    screen
+      .getAllByRole("status")
+      .some((node) => node.textContent?.includes("K29"))
+  ).toBe(false)
+})
