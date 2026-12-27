@@ -41803,7 +41803,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       pt: {
         name: "Conversor de CSV para JSONL",
         description:
-          "Converta CSV ou TSV para JSON Lines (NDJSON) no navegador. Mantenha IDs como texto ou detete valores JSON, pré-visualize um objeto por linha e transfira um ficheiro .jsonl.",
+          "Converta CSV ou TSV em JSON Lines (NDJSON) no navegador. Preserve IDs como texto ou detecte tipos de dados, confira um objeto por linha e baixe o arquivo JSONL.",
       },
       ru: {
         name: "Конвертер CSV в JSONL",

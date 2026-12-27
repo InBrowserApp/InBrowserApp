@@ -33,6 +33,10 @@ test("downloads complete JSONL and suppresses stale results after errors", async
   const output = () =>
     (screen.getByLabelText(m.output) as HTMLTextAreaElement).value
   click(m.example)
+  const input = screen.getByLabelText<HTMLTextAreaElement>(m.input)
+  expect(document.activeElement).toBe(input)
+  expect(input.selectionStart).toBe(0)
+  expect(input.selectionEnd).toBe(input.value.length)
   expect(output()).toContain('"qty":"2"')
   fireEvent.click(screen.getByLabelText(m.infer))
   click(m.download)
@@ -111,4 +115,21 @@ test("describes both the locked preview and correction for large invalid inputs"
   edit(m.input, "a,a\n" + "1,2\n".repeat(5000))
   const ids = [screen.getByText(m.inputPreview).id, screen.getByText(m.keys).id]
   expect(input.getAttribute("aria-describedby")).toBe(ids.join(" "))
+})
+
+test("keeps emoji intact at both preview boundaries and in the full export", async () => {
+  render(<Tool messages={m} lang="en" />)
+  const a = "a".repeat(4093)
+  const b = "b".repeat(12282)
+  const value = a + "🎈" + b + "🎈the end"
+  edit(m.input, "x\n" + value)
+  expect(screen.getByLabelText<HTMLTextAreaElement>(m.input).value).toBe(
+    "x\n" + a
+  )
+  expect(screen.getByLabelText<HTMLTextAreaElement>(m.output).value).toBe(
+    '{"x":"' + a + "🎈" + b
+  )
+  click(m.download)
+  const [blob] = vi.mocked(downloadBlob).mock.calls.at(-1)!
+  expect(await blob.text()).toBe(JSON.stringify({ x: value }) + "\n")
 })

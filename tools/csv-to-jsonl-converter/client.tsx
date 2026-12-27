@@ -1,4 +1,5 @@
-import { useId, useState } from "react"
+import { useId, useRef, useState } from "react"
+import { flushSync } from "react-dom"
 import {
   ToolOpenTextFile,
   useTextFileImport,
@@ -20,6 +21,9 @@ const sample = `sku,title,qty
 const initial = { source: "", delimiter: "", header: true, infer: false }
 type Result = ReturnType<typeof convert>
 const previewLimit = 16384
+function preview(text: string, length: number) {
+  return text.slice(0, length).replace(/[\ud800-\udbff]$/, "")
+}
 const actions =
   "flex flex-wrap items-center gap-2 [&_button]:min-h-10 [&_button]:h-auto [&_button]:whitespace-normal [&_button]:max-w-full"
 const panel =
@@ -39,6 +43,7 @@ export default function CsvToJsonlConverter({
   messages: Messages
 }) {
   const id = useId()
+  const editor = useRef<HTMLTextAreaElement>(null)
   const [input, setInput] = useState(initial)
   const { source, delimiter, header, infer } = input
   const [outcome, setOutcome] = useState<
@@ -124,8 +129,11 @@ export default function CsvToJsonlConverter({
               size="sm"
               variant="ghost"
               onClick={() => {
-                edit({ ...initial, source: clear ? "" : sample })
-                document.getElementById(id)?.focus()
+                flushSync(() =>
+                  edit({ ...initial, source: clear ? "" : sample })
+                )
+                editor.current?.focus()
+                if (!clear) editor.current?.select()
               }}
             >
               {clear ? <Eraser /> : <Sparkles />}
@@ -134,6 +142,7 @@ export default function CsvToJsonlConverter({
           </div>
         </div>
         <Textarea
+          ref={editor}
           id={id}
           className="field-sizing-fixed h-48 font-mono"
           placeholder={m.placeholder}
@@ -143,7 +152,7 @@ export default function CsvToJsonlConverter({
           dir="ltr"
           // Match the textarea's LF-only value so blur cannot rewrite imported CRLF data.
           readOnly={partial}
-          value={(partial ? source.slice(0, 4096) : source).replace(
+          value={(partial ? preview(source, 4096) : source).replace(
             /\r\n?/g,
             "\n"
           )}
@@ -264,7 +273,7 @@ export default function CsvToJsonlConverter({
           id={id + "output"}
           className="field-sizing-fixed h-80 font-mono"
           readOnly
-          value={result?.text.slice(0, previewLimit) ?? ""}
+          value={preview(result?.text ?? "", previewLimit)}
           placeholder={status === "working" ? m.working : m.empty}
           spellCheck={false}
         />
