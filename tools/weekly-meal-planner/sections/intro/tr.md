@@ -2,11 +2,11 @@
 
 Haftalık alışverişinizi veya yemeklerinizi genellikle yaptığınız günü seçin. Her gün için kahvaltı, öğle ve akşam yemeklerini doldurun ya da yalnızca akşam yemeklerini planlayın. İlk günü değiştirdiğinizde satırların sırası değişir ve her yemek kendi gününde kalır.
 
-Önce tüketilmesi gereken malzemelerle başlayın. Pazar günü sebze fırınlıyorsanız pazartesi öğle yemeğinde dürüm yapmak için de yeterince hazırlayın. Dört kişilik bir tarifi altı porsiyona çıkarmak için [tarif ölçekleyiciyi](../recipe-scaler/) kullanın ve servis etmeden önce iki porsiyonu ayırın.
+Önce tüketilmesi gereken malzemelerle başlayın. Pazar günü sebze fırınlıyorsanız pazartesi öğle yemeğinde dürüm yapmak için de yeterince hazırlayın. Dört kişilik bir tarifi altı porsiyona çıkarmak için <a href="../recipe-scaler/" target="_blank" rel="noopener">tarif ölçekleyiciyi</a> kullanın ve servis etmeden önce iki porsiyonu ayırın.
 
 ## Alışveriş listenizi mağazaya götürün
 
-Dolabınızdakileri kontrol edin ve eksik malzemeleri her satıra bir ürün gelecek şekilde kendiniz yazın. Yemekler için gereken miktarları toplayın. Örneğin kahvaltı için dört, akşam yemeği için iki yumurta gerekiyorsa bir kez **6 yumurta** yazın. Listeyi telefonunuza kopyalayın veya menünün altında işaretleme kutularıyla birlikte yazdırın. Ambalaj boyutlarını karşılaştırmak için [birim fiyat hesaplayıcısını](../unit-price-calculator/) kullanın.
+Dolabınızdakileri kontrol edin ve eksik malzemeleri her satıra bir ürün gelecek şekilde kendiniz yazın. Yemekler için gereken miktarları toplayın. Örneğin kahvaltı için dört, akşam yemeği için iki yumurta gerekiyorsa bir kez **6 yumurta** yazın. Listeyi telefonunuza kopyalayın veya menünün altında işaretleme kutularıyla birlikte yazdırın. Ambalaj boyutlarını karşılaştırmak için <a href="../unit-price-calculator/" target="_blank" rel="noopener">birim fiyat hesaplayıcısını</a> kullanın.
 
 ## Boş plan yazdırın veya PDF kaydedin
 

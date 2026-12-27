@@ -2,11 +2,11 @@
 
 Pilih hari ketika Anda biasanya berbelanja atau memasak untuk seminggu. Isi sarapan, makan siang, dan makan malam setiap hari, atau rencanakan makan malam saja. Mengubah hari pertama akan mengubah urutan baris dan setiap menu tetap pada hari semula.
 
-Mulailah dengan bahan yang perlu segera dihabiskan. Jika memanggang sayuran pada hari Minggu, buat lebih banyak untuk isian wrap makan siang hari Senin. Gunakan [pengubah takaran resep](../recipe-scaler/) untuk mengubah resep empat porsi menjadi enam porsi dan sisihkan dua porsi sebelum disajikan.
+Mulailah dengan bahan yang perlu segera dihabiskan. Jika memanggang sayuran pada hari Minggu, buat lebih banyak untuk isian wrap makan siang hari Senin. Gunakan <a href="../recipe-scaler/" target="_blank" rel="noopener">pengubah takaran resep</a> untuk mengubah resep empat porsi menjadi enam porsi dan sisihkan dua porsi sebelum disajikan.
 
 ## Bawa daftar belanja ke toko
 
-Periksa persediaan di rumah dan ketik sendiri bahan yang kurang, satu item per baris. Gabungkan jumlah yang dibutuhkan untuk semua menu. Misalnya, jika sarapan membutuhkan empat telur dan makan malam dua telur, masukkan **6 butir telur** sekali saja. Salin daftar ke ponsel atau cetak bersama menu dengan kotak centang di bawahnya. Gunakan [kalkulator harga satuan](../unit-price-calculator/) untuk membandingkan ukuran kemasan.
+Periksa persediaan di rumah dan ketik sendiri bahan yang kurang, satu item per baris. Gabungkan jumlah yang dibutuhkan untuk semua menu. Misalnya, jika sarapan membutuhkan empat telur dan makan malam dua telur, masukkan **6 butir telur** sekali saja. Salin daftar ke ponsel atau cetak bersama menu dengan kotak centang di bawahnya. Gunakan <a href="../unit-price-calculator/" target="_blank" rel="noopener">kalkulator harga satuan</a> untuk membandingkan ukuran kemasan.
 
 ## Cetak rencana kosong atau simpan PDF
 

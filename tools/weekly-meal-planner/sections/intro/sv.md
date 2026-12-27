@@ -2,11 +2,11 @@
 
 Välj den dag då du brukar handla eller laga mat för veckan. Fyll i frukost, lunch och middag för varje dag eller planera bara middagarna. När du ändrar första dagen flyttas raderna och varje måltid ligger kvar på sin ursprungliga veckodag.
 
-Börja med ingredienser som behöver användas. Om du rostar grönsaker på söndagen kan du göra tillräckligt för wraps till måndagens lunch. Använd [receptomräknaren](../recipe-scaler/) för att räkna om ett recept för fyra personer till sex portioner och lägg undan två innan du serverar.
+Börja med ingredienser som behöver användas. Om du rostar grönsaker på söndagen kan du göra tillräckligt för wraps till måndagens lunch. Använd <a href="../recipe-scaler/" target="_blank" rel="noopener">receptomräknaren</a> för att räkna om ett recept för fyra personer till sex portioner och lägg undan två innan du serverar.
 
 ## Ta med en inköpslista
 
-Kontrollera skafferiet och skriv in ingredienserna som saknas, en per rad. Lägg ihop mängderna från olika måltider. Om du till exempel behöver fyra ägg till frukost och två till middag skriver du **6 ägg** en gång. Kopiera listan till mobilen eller skriv ut den med kryssrutor under menyn. Använd [jämförprisräknaren](../unit-price-calculator/) för att jämföra förpackningsstorlekar.
+Kontrollera skafferiet och skriv in ingredienserna som saknas, en per rad. Lägg ihop mängderna från olika måltider. Om du till exempel behöver fyra ägg till frukost och två till middag skriver du **6 ägg** en gång. Kopiera listan till mobilen eller skriv ut den med kryssrutor under menyn. Använd <a href="../unit-price-calculator/" target="_blank" rel="noopener">jämförprisräknaren</a> för att jämföra förpackningsstorlekar.
 
 ## Skriv ut en tom planering eller spara en PDF
 
