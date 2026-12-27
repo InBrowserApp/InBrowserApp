@@ -1,0 +1,23 @@
+{
+  "recipe": "Tarif",
+  "basis": "Yüzdenin uygulanacağı ağırlık",
+  "waterOnly": "Yalnız su",
+  "combined": "Su ve sebzeler",
+  "dry": "Yalnız sebzeler (kuru tuzlama)",
+  "water": "Su",
+  "vegetables": "Sebze ağırlığı",
+  "waterUnit": "Su birimi",
+  "vegetableUnit": "Sebze ağırlığı birimi",
+  "percent": "Tuz yüzdesi",
+  "note": "Test edilmiş tarifinizdeki yüzdeyi ve ağırlık temelini kullanın. Örnek yalnızca hesap içindir.",
+  "result": "Eklenecek tuz",
+  "base": "Tuz öncesi ağırlık",
+  "positive": "Sıfırdan büyük bir sayı girin.",
+  "range": "0’dan büyük ve en fazla 100 yüzde girin.",
+  "empty": "Tartılacak tuz miktarını görmek için tarifi doldurun.",
+  "clear": "Temizle",
+  "example": "Örneği yükle",
+  "copy": "Sonucu kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}

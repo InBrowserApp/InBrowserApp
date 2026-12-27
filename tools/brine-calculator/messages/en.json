@@ -1,0 +1,23 @@
+{
+  "recipe": "Recipe",
+  "basis": "Apply the percentage to",
+  "waterOnly": "Water only",
+  "combined": "Water and vegetables",
+  "dry": "Vegetables only (dry salting)",
+  "water": "Water",
+  "vegetables": "Vegetable weight",
+  "waterUnit": "Water unit",
+  "vegetableUnit": "Vegetable weight unit",
+  "percent": "Salt percentage",
+  "note": "Use the percentage and weight basis in your tested recipe. The example is for calculation only.",
+  "result": "Salt to add",
+  "base": "Weight before salt",
+  "positive": "Enter a number greater than zero.",
+  "range": "Enter a percentage above 0 and up to 100.",
+  "empty": "Fill in the recipe to see how much salt to weigh.",
+  "clear": "Clear",
+  "example": "Load example",
+  "copy": "Copy result",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

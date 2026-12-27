@@ -1,0 +1,23 @@
+{
+  "recipe": "Receita",
+  "basis": "Aplicar a porcentagem a",
+  "waterOnly": "Somente água",
+  "combined": "Água e vegetais",
+  "dry": "Somente vegetais (salga a seco)",
+  "water": "Água",
+  "vegetables": "Peso dos vegetais",
+  "waterUnit": "Unidade da água",
+  "vegetableUnit": "Unidade de peso dos vegetais",
+  "percent": "Porcentagem de sal",
+  "note": "Use a porcentagem e a base de peso da sua receita testada. O exemplo serve apenas para cálculo.",
+  "result": "Sal a adicionar",
+  "base": "Peso antes do sal",
+  "positive": "Informe um número maior que zero.",
+  "range": "Informe uma porcentagem acima de 0 e até 100.",
+  "empty": "Preencha a receita para ver quanto sal pesar.",
+  "clear": "Limpar",
+  "example": "Carregar exemplo",
+  "copy": "Copiar resultado",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

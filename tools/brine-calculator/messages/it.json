@@ -1,0 +1,23 @@
+{
+  "recipe": "Ricetta",
+  "basis": "Applica la percentuale a",
+  "waterOnly": "Solo acqua",
+  "combined": "Acqua e verdure",
+  "dry": "Solo verdure (salatura a secco)",
+  "water": "Acqua",
+  "vegetables": "Peso delle verdure",
+  "waterUnit": "Unità dell’acqua",
+  "vegetableUnit": "Unità del peso delle verdure",
+  "percent": "Percentuale di sale",
+  "note": "Usa percentuale e base di peso della tua ricetta collaudata. L’esempio serve solo al calcolo.",
+  "result": "Sale da aggiungere",
+  "base": "Peso prima del sale",
+  "positive": "Inserisci un numero maggiore di zero.",
+  "range": "Inserisci una percentuale maggiore di 0 e fino a 100.",
+  "empty": "Completa la ricetta per vedere quanto sale pesare.",
+  "clear": "Cancella",
+  "example": "Carica esempio",
+  "copy": "Copia risultato",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

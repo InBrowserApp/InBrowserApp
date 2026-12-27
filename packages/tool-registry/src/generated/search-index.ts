@@ -22920,6 +22920,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "brine-calculator",
+    category: "math",
+    icon: "droplets",
+    tags: [
+      "brine calculator",
+      "salt to water ratio",
+      "salt percentage",
+      "vegetable fermentation",
+      "pickle brine",
+      "sauerkraut salt",
+      "dry salting",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة المحلول الملحي",
+        description:
+          "احسب الملح بالغرام والأونصة لمحلول الخضار الملحي أو التمليح الجاف وفق نسبة الوصفة من وزن الماء أو الخضار أو مجموعهما.",
+      },
+      de: {
+        name: "Salzlake-Rechner",
+        description:
+          "Berechne die Salzmenge zum Einlegen oder Trockensalzen von Gemüse in Gramm und Unzen. Wähle je nach Rezept das Gewicht von Wasser, Gemüse oder beidem.",
+      },
+      en: {
+        name: "Brine Calculator",
+        description:
+          "Calculate salt in grams and ounces for vegetable brine or dry salting. Apply your recipe’s percentage to water, vegetables or their combined weight.",
+      },
+      es: {
+        name: "Calculadora de salmuera",
+        description:
+          "Calcula sal en gramos y onzas para salmuera de verduras o salado en seco. Aplica el porcentaje de tu receta al agua, las verduras o su peso combinado.",
+      },
+      fr: {
+        name: "Calculateur de saumure",
+        description:
+          "Calculez le sel à peser en grammes et en onces pour une saumure ou un salage à sec, selon le poids de l’eau, des légumes ou des deux.",
+      },
+      he: {
+        name: "מחשבון תמיסת מלח",
+        description:
+          "חישוב מלח בגרמים ובאונקיות לתמיסת מלח לירקות או להמלחה יבשה, לפי אחוז ממשקל המים, הירקות או שניהם.",
+      },
+      hi: {
+        name: "नमकीन घोल कैलकुलेटर",
+        description:
+          "सब्ज़ियों के नमकीन घोल या सूखी नमकाई के लिए नमक ग्राम और औंस में निकालें। नुस्खे का प्रतिशत पानी, सब्ज़ियों या दोनों के वजन पर लगाएँ।",
+      },
+      id: {
+        name: "Kalkulator Larutan Garam",
+        description:
+          "Hitung garam untuk larutan rendaman sayur atau penggaraman kering berdasarkan berat air, sayur, atau gabungannya.",
+      },
+      it: {
+        name: "Calcolatore salamoia",
+        description:
+          "Calcola il sale in grammi e once per salamoia di verdure o salatura a secco. Applica la percentuale della ricetta all’acqua, alle verdure o al loro peso combinato.",
+      },
+      ja: {
+        name: "塩水・塩漬けの塩分量計算機",
+        description:
+          "野菜の塩水漬けや乾塩漬けに必要な塩を計算。水、野菜、または両方の重量にレシピの割合を適用します。",
+      },
+      ko: {
+        name: "소금물 계산기",
+        description:
+          "채소 소금물이나 건식 염장에 필요한 소금을 계산합니다. 물, 채소 또는 합계 무게에 레시피 비율을 적용하세요.",
+      },
+      ms: {
+        name: "Kalkulator Air Garam",
+        description:
+          "Kira garam untuk air garam sayur atau penggaraman kering berdasarkan berat air, sayur atau gabungannya.",
+      },
+      nl: {
+        name: "Pekelcalculator",
+        description:
+          "Bereken zout in gram en ounce voor groentepekel of droog zouten. Pas het percentage van je recept toe op water, groenten of hun gezamenlijke gewicht.",
+      },
+      no: {
+        name: "Saltlakekalkulator",
+        description:
+          "Beregn salt til grønnsakslake eller tørrsalting ut fra oppskriftens prosent av vann, grønnsaker eller begge deler.",
+      },
+      pl: {
+        name: "Kalkulator solanki",
+        description:
+          "Oblicz sól w gramach i uncjach do solanki warzywnej lub solenia na sucho według procentu masy wody, warzyw albo obu składników.",
+      },
+      pt: {
+        name: "Calculadora de salmoura",
+        description:
+          "Calcule sal em gramas e onças para salmoura de vegetais ou salga a seco. Aplique a porcentagem da receita à água, aos vegetais ou ao peso combinado.",
+      },
+      ru: {
+        name: "Калькулятор рассола",
+        description:
+          "Рассчитайте соль в граммах и унциях для овощного рассола или сухого посола по проценту рецепта от воды, овощей или их общего веса.",
+      },
+      sv: {
+        name: "Saltlagskalkylator",
+        description:
+          "Beräkna salt till grönsakslag eller torrsaltning utifrån receptets procentandel av vatten, grönsaker eller båda.",
+      },
+      th: {
+        name: "เครื่องคำนวณน้ำเกลือ",
+        description:
+          "คำนวณเกลือสำหรับน้ำเกลือผักหรือการหมักเกลือแห้ง โดยคิดเปอร์เซ็นต์จากน้ำ ผัก หรือทั้งสองอย่าง",
+      },
+      tr: {
+        name: "Salamura Hesaplayıcı",
+        description:
+          "Sebze salamurası veya kuru tuzlama için tuzu gram ve ons cinsinden hesaplayın. Tarif yüzdesini suya, sebzeye veya toplam ağırlığa uygulayın.",
+      },
+      vi: {
+        name: "Công cụ tính nước muối ngâm",
+        description:
+          "Tính lượng muối cho nước ngâm rau hoặc ướp muối khô theo tỷ lệ của nước, rau hoặc tổng hai loại.",
+      },
+      "zh-CN": {
+        name: "腌菜盐水计算器",
+        description:
+          "根据食谱中的用盐比例，按水重、蔬菜重量或两者合重计算腌菜用盐量。支持盐水腌制和干腌，结果以克和盎司显示。",
+      },
+      "zh-TW": {
+        name: "鹽水與乾醃鹽量計算機",
+        description:
+          "計算蔬菜鹽水或乾醃所需鹽量，將食譜比例套用於水、蔬菜或兩者合計重量。",
+      },
+    },
+  },
+  {
     slug: "browser-media-codec-test",
     category: "video",
     secondaryCategories: ["audio"],

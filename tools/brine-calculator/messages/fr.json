@@ -1,0 +1,23 @@
+{
+  "recipe": "Recette",
+  "basis": "À quel poids appliquer le pourcentage ?",
+  "waterOnly": "Eau seule",
+  "combined": "Eau et légumes",
+  "dry": "Légumes seuls (salage à sec)",
+  "water": "Quantité d’eau",
+  "vegetables": "Poids des légumes",
+  "waterUnit": "Unité de mesure de l’eau",
+  "vegetableUnit": "Unité de poids des légumes",
+  "percent": "Pourcentage de sel",
+  "note": "Reprenez le pourcentage et le poids de référence d’une recette éprouvée. Cet exemple illustre uniquement le calcul.",
+  "result": "Sel à ajouter",
+  "base": "Poids avant ajout du sel",
+  "positive": "Saisissez un nombre supérieur à zéro.",
+  "range": "Saisissez un pourcentage supérieur à 0 et inférieur ou égal à 100.",
+  "empty": "Indiquez les quantités de la recette pour connaître le poids de sel à ajouter.",
+  "clear": "Effacer",
+  "example": "Charger l’exemple",
+  "copy": "Copier le résultat",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

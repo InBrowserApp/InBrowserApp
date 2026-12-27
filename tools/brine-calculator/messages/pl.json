@@ -1,0 +1,23 @@
+{
+  "recipe": "Przepis",
+  "basis": "Zastosuj procent do",
+  "waterOnly": "Tylko woda",
+  "combined": "Woda i warzywa",
+  "dry": "Tylko warzywa (solenie na sucho)",
+  "water": "Woda",
+  "vegetables": "Masa warzyw",
+  "waterUnit": "Jednostka wody",
+  "vegetableUnit": "Jednostka masy warzyw",
+  "percent": "Procent soli",
+  "note": "Użyj procentu i podstawy masy ze sprawdzonego przepisu. Przykład służy tylko do obliczeń.",
+  "result": "Sól do dodania",
+  "base": "Masa przed dodaniem soli",
+  "positive": "Wpisz liczbę większą od zera.",
+  "range": "Wpisz procent większy od 0 i nie większy niż 100.",
+  "empty": "Uzupełnij przepis, aby obliczyć ilość soli.",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "copy": "Kopiuj wynik",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

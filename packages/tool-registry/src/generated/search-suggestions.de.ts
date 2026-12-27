@@ -878,6 +878,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bridge-hand-editor",
   },
   {
+    category: "math",
+    name: "Salzlake-Rechner",
+    slug: "brine-calculator",
+  },
+  {
     category: "video",
     name: "Browser-Codec-Test",
     slug: "browser-media-codec-test",
