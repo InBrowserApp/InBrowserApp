@@ -4148,6 +4148,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mbtiles-viewer",
   },
   {
+    category: "math",
+    name: "맥니마 검정 계산기",
+    slug: "mcnemar-test-calculator",
+  },
+  {
     category: "crypto",
     name: "MD4 해시 텍스트 또는 파일",
     slug: "md4-hash-text-or-file",

@@ -4148,6 +4148,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mbtiles-viewer",
   },
   {
+    category: "math",
+    name: "McNemar 检验计算器",
+    slug: "mcnemar-test-calculator",
+  },
+  {
     category: "crypto",
     name: "MD4 哈希文本或文件",
     slug: "md4-hash-text-or-file",

@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora do teste de McNemar",
+  "description": "Compare respostas sim/não emparelhadas numa tabela 2×2. Calcule o valor p bilateral exato de McNemar e as percentagens antes e depois."
+}

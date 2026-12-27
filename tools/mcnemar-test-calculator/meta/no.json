@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator for McNemars test",
+  "description": "Sammenlign parede ja/nei-utfall i en 2×2-tabell. Få eksakt tosidig p-verdi for McNemars test, antall endringer i hver retning og prosenter før og etter."
+}

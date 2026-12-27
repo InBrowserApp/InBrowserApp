@@ -107985,6 +107985,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "mcnemar-test-calculator",
+    category: "math",
+    icon: "table-2",
+    tags: [
+      "McNemar's test",
+      "exact McNemar test",
+      "matched pairs",
+      "paired proportions",
+      "binary outcomes",
+      "before and after",
+      "discordant pairs",
+      "2x2 contingency table",
+      "binomial test",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة اختبار مكنيمار",
+        description:
+          "قارن نتائج نعم/لا المزدوجة في جدول 2×2. احصل على قيمة p الدقيقة ثنائية الطرف، وأعداد التغير في كل اتجاه، والنسب قبل وبعد.",
+      },
+      de: {
+        name: "McNemar-Test-Rechner",
+        description:
+          "Vergleichen Sie gepaarte Ja/Nein-Daten in einer 2×2-Tabelle. Berechnen Sie den exakten zweiseitigen p-Wert und die Ja-Anteile vorher und nachher.",
+      },
+      en: {
+        name: "McNemar’s Test Calculator",
+        description:
+          "Compare paired yes/no outcomes in a 2×2 table. Get the exact two-sided McNemar p-value, counts in each direction and before-and-after percentages.",
+      },
+      es: {
+        name: "Calculadora de la prueba de McNemar",
+        description:
+          "Compare respuestas sí/no emparejadas en una tabla 2×2. Calcule el valor p bilateral exacto de McNemar y los porcentajes antes y después.",
+      },
+      fr: {
+        name: "Calculateur du test de McNemar",
+        description:
+          "Comparez des réponses oui/non appariées dans un tableau 2×2. Calculez la valeur p bilatérale exacte de McNemar et les pourcentages avant et après.",
+      },
+      he: {
+        name: "מחשבון מבחן מקנמר",
+        description:
+          "השוו תוצאות כן/לא מזווגות בטבלת 2×2. קבלו ערך p מדויק דו־צדדי, מספרי שינויים בכל כיוון ואחוזים לפני ואחרי.",
+      },
+      hi: {
+        name: "मैकनेमर परीक्षण कैलकुलेटर",
+        description:
+          "2×2 तालिका में युग्मित हाँ/नहीं परिणामों की तुलना करें। सटीक द्विपक्षीय McNemar p-मूल्य, दोनों दिशाओं में बदलाव की संख्या और पहले व बाद के प्रतिशत पाएँ।",
+      },
+      id: {
+        name: "Kalkulator Uji McNemar",
+        description:
+          "Bandingkan hasil ya/tidak berpasangan dalam tabel 2×2. Dapatkan nilai p dua sisi eksak McNemar, jumlah perubahan tiap arah, dan persentase sebelum dan sesudah.",
+      },
+      it: {
+        name: "Calcolatore del test di McNemar",
+        description:
+          "Confronta risposte sì/no appaiate in una tabella 2×2. Calcola il valore p bilaterale esatto di McNemar e le percentuali prima e dopo.",
+      },
+      ja: {
+        name: "マクネマー検定計算機",
+        description:
+          "2×2表で対応のある二値結果を比較し、正確な両側マクネマー検定のp値、変化方向ごとの数、前後の割合を求めます。",
+      },
+      ko: {
+        name: "맥니마 검정 계산기",
+        description:
+          "2×2 표에서 짝지어진 예/아니요 결과를 비교합니다. 정확한 양측 맥니마 p값, 변화 방향별 수와 전후 비율을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Ujian McNemar",
+        description:
+          "Bandingkan hasil ya/tidak berpasangan dalam jadual 2×2. Dapatkan nilai p dua hala tepat McNemar, bilangan bagi setiap arah dan peratusan sebelum dan selepas.",
+      },
+      nl: {
+        name: "McNemar-toetscalculator",
+        description:
+          "Vergelijk gepaarde ja/nee-uitkomsten in een 2×2-tabel. Bekijk de exacte tweezijdige p-waarde van McNemar, aantallen in beide richtingen en percentages voor en na.",
+      },
+      no: {
+        name: "Kalkulator for McNemars test",
+        description:
+          "Sammenlign parede ja/nei-utfall i en 2×2-tabell. Få eksakt tosidig p-verdi for McNemars test, antall endringer i hver retning og prosenter før og etter.",
+      },
+      pl: {
+        name: "Kalkulator testu McNemara",
+        description:
+          "Porównaj sparowane wyniki tak/nie w tabeli 2×2. Otrzymaj dokładną dwustronną wartość p, liczby zmian w obu kierunkach oraz odsetki przed i po.",
+      },
+      pt: {
+        name: "Calculadora do teste de McNemar",
+        description:
+          "Compare respostas sim/não emparelhadas numa tabela 2×2. Calcule o valor p bilateral exato de McNemar e as percentagens antes e depois.",
+      },
+      ru: {
+        name: "Калькулятор критерия Мак-Немара",
+        description:
+          "Сравните парные ответы «да/нет» в таблице 2×2. Получите точное двустороннее p-значение, число изменений в каждом направлении и проценты до и после.",
+      },
+      sv: {
+        name: "Kalkylator för McNemars test",
+        description:
+          "Jämför parade ja/nej-utfall i en 2×2-tabell. Få exakt tvåsidigt p-värde för McNemars test, antal i varje riktning och procent före och efter.",
+      },
+      th: {
+        name: "เครื่องคำนวณการทดสอบ McNemar",
+        description:
+          "เปรียบเทียบผลใช่/ไม่ใช่แบบจับคู่ในตาราง 2×2 พร้อมค่า p สองด้านแบบแม่นตรง จำนวนที่เปลี่ยนแต่ละทาง และร้อยละก่อนและหลัง",
+      },
+      tr: {
+        name: "McNemar Testi Hesaplayıcı",
+        description:
+          "Eşleştirilmiş evet/hayır sonuçlarını 2×2 tabloda karşılaştırın. McNemar testinin kesin iki yönlü p değerini ve önceki ve sonraki oranları hesaplayın.",
+      },
+      vi: {
+        name: "Máy tính kiểm định McNemar",
+        description:
+          "So sánh kết quả có/không theo cặp trong bảng 2×2. Nhận giá trị p hai phía chính xác của McNemar, số cặp theo từng hướng và tỷ lệ trước và sau.",
+      },
+      "zh-CN": {
+        name: "McNemar 检验计算器",
+        description:
+          "用 2×2 表比较配对的是/否结果，获取精确双侧 McNemar p 值、各方向的变化数以及前后百分比。",
+      },
+      "zh-TW": {
+        name: "McNemar 檢定計算機",
+        description:
+          "使用 2×2 表比較配對的是／否結果，取得精確雙尾 McNemar p 值、各方向的變化數及前後百分比。",
+      },
+    },
+  },
+  {
     slug: "md4-hash-text-or-file",
     category: "crypto",
     icon: "lock",

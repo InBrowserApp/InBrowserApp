@@ -1,5 +1,6 @@
 import { it, expect } from "vitest"
-import { analyze, fisher, range } from "./fisher"
+import { range } from "./counts"
+import { analyze, fisher } from "./fisher"
 
 it("includes tables tied with the observed weight and both inclusive tails", () => {
   expect(fisher(1, 9, 11, 3)).toEqual({
