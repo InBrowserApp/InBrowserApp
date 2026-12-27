@@ -6394,6 +6394,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Bassreflexrohr-Rechner für Subwoofer",
+    slug: "subwoofer-port-length-calculator",
+  },
+  {
+    category: "audio",
     name: "Subwoofer-Impedanzrechner",
     slug: "subwoofer-wiring-calculator",
   },

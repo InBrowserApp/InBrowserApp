@@ -6394,6 +6394,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Tính chiều dài ống thông hơi loa sub",
+    slug: "subwoofer-port-length-calculator",
+  },
+  {
+    category: "audio",
     name: "Tính trở kháng khi đấu loa sub",
     slug: "subwoofer-wiring-calculator",
   },

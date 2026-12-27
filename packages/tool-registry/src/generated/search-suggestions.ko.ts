@@ -6394,6 +6394,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "서브우퍼 포트 길이 계산기",
+    slug: "subwoofer-port-length-calculator",
+  },
+  {
+    category: "audio",
     name: "서브우퍼 배선 임피던스 계산기",
     slug: "subwoofer-wiring-calculator",
   },

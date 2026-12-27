@@ -6394,6 +6394,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Kalkulator Panjang Port Subwufer",
+    slug: "subwoofer-port-length-calculator",
+  },
+  {
+    category: "audio",
     name: "Kalkulator Impedans Subwufer",
     slug: "subwoofer-wiring-calculator",
   },

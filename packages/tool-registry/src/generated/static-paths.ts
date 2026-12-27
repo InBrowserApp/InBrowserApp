@@ -117578,6 +117578,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "subwoofer-port-length-calculator",
+    language: "ar",
+  },
+  {
+    slug: "subwoofer-port-length-calculator",
+    language: "de",
+  },
+  {
+    slug: "subwoofer-port-length-calculator",
+    language: "en",
+  },
+  {
+    slug: "subwoofer-port-length-calculator",
+    language: "es",
+  },
+  {
+    slug: "subwoofer-port-length-calculator",
+    language: "fr",
+  },
+  {
+    slug: "subwoofer-port-length-calculator",
+    language: "he",
+  },
+  {
+    slug: "subwoofer-port-length-calculator",
+    language: "hi",
+  },
+  {
+    slug: "subwoofer-port-length-calculator",
+    language: "id",
+  },
+  {
+    slug: "subwoofer-port-length-calculator",
+    language: "it",
+  },
+  {
+    slug: "subwoofer-port-length-calculator",
+    language: "ja",
+  },
+  {
+    slug: "subwoofer-port-length-calculator",
+    language: "ko",
+  },
+  {
+    slug: "subwoofer-port-length-calculator",
+    language: "ms",
+  },
+  {
+    slug: "subwoofer-port-length-calculator",
+    language: "nl",
+  },
+  {
+    slug: "subwoofer-port-length-calculator",
+    language: "no",
+  },
+  {
+    slug: "subwoofer-port-length-calculator",
+    language: "pl",
+  },
+  {
+    slug: "subwoofer-port-length-calculator",
+    language: "pt",
+  },
+  {
+    slug: "subwoofer-port-length-calculator",
+    language: "ru",
+  },
+  {
+    slug: "subwoofer-port-length-calculator",
+    language: "sv",
+  },
+  {
+    slug: "subwoofer-port-length-calculator",
+    language: "th",
+  },
+  {
+    slug: "subwoofer-port-length-calculator",
+    language: "tr",
+  },
+  {
+    slug: "subwoofer-port-length-calculator",
+    language: "vi",
+  },
+  {
+    slug: "subwoofer-port-length-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "subwoofer-port-length-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "subwoofer-wiring-calculator",
     language: "ar",
   },

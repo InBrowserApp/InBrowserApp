@@ -6394,6 +6394,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Calcul de la longueur d’évent d’un caisson de basses",
+    slug: "subwoofer-port-length-calculator",
+  },
+  {
+    category: "audio",
     name: "Calculateur d’impédance des subwoofers",
     slug: "subwoofer-wiring-calculator",
   },

@@ -6394,6 +6394,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "حاسبة طول منفذ صندوق الصب ووفر",
+    slug: "subwoofer-port-length-calculator",
+  },
+  {
+    category: "audio",
     name: "حاسبة توصيل الصب ووفر",
     slug: "subwoofer-wiring-calculator",
   },

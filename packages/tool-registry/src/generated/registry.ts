@@ -171945,6 +171945,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "subwoofer-port-length-calculator",
+    category: "audio",
+    secondaryCategories: ["science"],
+    icon: "volume-2",
+    tags: [
+      "subwoofer port length",
+      "vent length",
+      "box tuning frequency",
+      "bass reflex",
+      "round port",
+      "speaker enclosure",
+      "car audio",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة طول منفذ صندوق الصب ووفر",
+        description:
+          "احسب طول المنفذ الدائري أو تردد ضبط صندوق الصب ووفر. أدخل الحجم الصافي والقطر الداخلي وعدد المنافذ بالوحدات المترية أو الأمريكية.",
+      },
+      de: {
+        name: "Bassreflexrohr-Rechner für Subwoofer",
+        description:
+          "Berechne die Länge der Bassreflexrohre oder die Abstimmfrequenz deines Subwoofers aus Nettovolumen, Innendurchmesser und Rohranzahl. Mit metrischen und US-Einheiten.",
+      },
+      en: {
+        name: "Subwoofer Port Length Calculator",
+        description:
+          "Calculate round port length for a subwoofer box or find its tuning frequency. Enter net volume, inside diameter and port count in metric or US units.",
+      },
+      es: {
+        name: "Calculadora de longitud del puerto de un subwoofer",
+        description:
+          "Calcula la longitud del puerto circular o la frecuencia de sintonía de una caja de subwoofer. Introduce volumen neto, diámetro interior y número de puertos en unidades métricas o de EE. UU.",
+      },
+      fr: {
+        name: "Calcul de la longueur d’évent d’un caisson de basses",
+        description:
+          "Calculez la longueur d’un évent circulaire ou la fréquence d’accord d’un caisson à partir du volume net, du diamètre intérieur et du nombre d’évents, en litres et cm ou en ft³ et pouces.",
+      },
+      he: {
+        name: "מחשבון אורך פורט לסאב־וופר",
+        description:
+          "חשבו את אורך הפורט העגול או את תדר הכיוון של תיבת הסאב־וופר. הזינו נפח נטו, קוטר פנימי ומספר פורטים ביחידות מטריות או אמריקאיות.",
+      },
+      hi: {
+        name: "सबवूफर पोर्ट की लंबाई का कैलकुलेटर",
+        description:
+          "सबवूफर बॉक्स के गोल पोर्ट की लंबाई या ट्यूनिंग फ़्रीक्वेंसी निकालें। मेट्रिक या अमेरिकी इकाइयों में शुद्ध आयतन, अंदरूनी व्यास और पोर्ट की संख्या डालें।",
+      },
+      id: {
+        name: "Kalkulator Panjang Port Subwoofer",
+        description:
+          "Hitung panjang port bulat atau frekuensi tuning boks subwoofer. Masukkan volume bersih, diameter dalam, dan jumlah port dalam satuan metrik atau AS.",
+      },
+      it: {
+        name: "Calcolatore lunghezza condotto reflex per subwoofer",
+        description:
+          "Calcola la lunghezza del condotto circolare o la frequenza di accordo del subwoofer. Inserisci volume netto, diametro interno e numero di condotti in unità metriche o statunitensi.",
+      },
+      ja: {
+        name: "サブウーファーのバスレフポート長計算",
+        description:
+          "サブウーファーの円形バスレフポートの長さやチューニング周波数を計算。箱の実効内容積、ポート内径、本数を指定し、メートル法と米国単位を切り替えられます。",
+      },
+      ko: {
+        name: "서브우퍼 포트 길이 계산기",
+        description:
+          "서브우퍼 인클로저의 원형 포트 길이 또는 튜닝 주파수를 구하세요. 순용적, 내경, 포트 수를 입력하고 미터법 또는 미국 단위를 선택할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Panjang Port Subwufer",
+        description:
+          "Kira panjang port bulat atau frekuensi talaan kotak subwufer. Masukkan isi padu bersih, diameter dalam dan bilangan port dalam unit metrik atau AS.",
+      },
+      nl: {
+        name: "Lengte van de basreflexpoort berekenen",
+        description:
+          "Bereken de lengte van een ronde basreflexpoort of de afstemfrequentie van je subwoofer. Vul netto kastvolume, binnendiameter en aantal poorten in. Kies metrische of Amerikaanse eenheden.",
+      },
+      no: {
+        name: "Kalkulator for lengde på bassrefleksrør",
+        description:
+          "Beregn rørlengde eller avstemningsfrekvens for en subwooferkasse med runde porter. Oppgi nettovolum, innvendig diameter og antall rør i metriske eller amerikanske enheter.",
+      },
+      pl: {
+        name: "Kalkulator długości tunelu bass-reflex",
+        description:
+          "Oblicz długość okrągłego tunelu lub częstotliwość strojenia obudowy subwoofera. Podaj objętość netto, średnicę wewnętrzną i liczbę tuneli. Wybierz jednostki metryczne lub amerykańskie.",
+      },
+      pt: {
+        name: "Calculadora de comprimento do duto do subwoofer",
+        description:
+          "Calcule o comprimento do duto redondo ou a frequência de sintonia da caixa do subwoofer. Informe volume líquido, diâmetro interno e número de dutos em unidades métricas ou americanas.",
+      },
+      ru: {
+        name: "Калькулятор длины фазоинвертора для сабвуфера",
+        description:
+          "Рассчитайте длину круглого порта или частоту настройки короба сабвуфера. Укажите чистый объём, внутренний диаметр и число портов. Доступны метрические и американские единицы.",
+      },
+      sv: {
+        name: "Beräkna längden på basreflexrör",
+        description:
+          "Beräkna rörlängd eller avstämningsfrekvens för en baslåda med runda portar. Ange nettovolym, innerdiameter och antal rör i metriska eller amerikanska enheter.",
+      },
+      th: {
+        name: "เครื่องคำนวณความยาวท่อพอร์ตตู้ซับวูฟเฟอร์",
+        description:
+          "คำนวณความยาวพอร์ตกลมหรือความถี่จูนตู้ซับวูฟเฟอร์ ระบุปริมาตรสุทธิ เส้นผ่านศูนย์กลางภายใน และจำนวนพอร์ต เลือกหน่วยเมตริกหรือหน่วยสหรัฐฯ",
+      },
+      tr: {
+        name: "Subwoofer Port Uzunluğu Hesaplayıcı",
+        description:
+          "Subwoofer kabininin yuvarlak port uzunluğunu veya akort frekansını hesaplayın. Net hacmi, iç çapı ve port sayısını girin. Metrik veya ABD birimlerini seçin.",
+      },
+      vi: {
+        name: "Tính chiều dài ống thông hơi loa sub",
+        description:
+          "Tính chiều dài ống thông hơi tròn hoặc tần số cộng hưởng của thùng loa sub. Nhập thể tích thực, đường kính trong và số ống theo hệ mét hoặc hệ đo lường Mỹ.",
+      },
+      "zh-CN": {
+        name: "低音炮倒相管长度计算器",
+        description:
+          "根据低音炮箱体净容积、倒相管内径和数量，计算每根圆形倒相管的长度，或根据实测管长反算箱体调谐频率。支持公制和美制单位。",
+      },
+      "zh-TW": {
+        name: "重低音喇叭低音反射管長度計算機",
+        description:
+          "輸入音箱淨容積、低音反射管內徑與數量，計算每支圓形反射管的長度，或依實測管長推算音箱調諧頻率。支援公制與美制單位。",
+      },
+    },
+    relatedTools: [
+      "subwoofer-wiring-calculator",
+      "speaker-spl-calculator",
+      "volume-calculator",
+      "speed-of-sound-calculator",
+    ],
+  },
+  {
     slug: "subwoofer-wiring-calculator",
     category: "audio",
     secondaryCategories: ["science"],
@@ -371578,6 +371716,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "subtitle-drift-fixer",
       "subtitle-converter",
       "subtitle-checker",
+    ],
+  },
+  "subwoofer-port-length-calculator": {
+    slug: "subwoofer-port-length-calculator",
+    category: "audio",
+    secondaryCategories: ["science"],
+    icon: "volume-2",
+    tags: [
+      "subwoofer port length",
+      "vent length",
+      "box tuning frequency",
+      "bass reflex",
+      "round port",
+      "speaker enclosure",
+      "car audio",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة طول منفذ صندوق الصب ووفر",
+        description:
+          "احسب طول المنفذ الدائري أو تردد ضبط صندوق الصب ووفر. أدخل الحجم الصافي والقطر الداخلي وعدد المنافذ بالوحدات المترية أو الأمريكية.",
+      },
+      de: {
+        name: "Bassreflexrohr-Rechner für Subwoofer",
+        description:
+          "Berechne die Länge der Bassreflexrohre oder die Abstimmfrequenz deines Subwoofers aus Nettovolumen, Innendurchmesser und Rohranzahl. Mit metrischen und US-Einheiten.",
+      },
+      en: {
+        name: "Subwoofer Port Length Calculator",
+        description:
+          "Calculate round port length for a subwoofer box or find its tuning frequency. Enter net volume, inside diameter and port count in metric or US units.",
+      },
+      es: {
+        name: "Calculadora de longitud del puerto de un subwoofer",
+        description:
+          "Calcula la longitud del puerto circular o la frecuencia de sintonía de una caja de subwoofer. Introduce volumen neto, diámetro interior y número de puertos en unidades métricas o de EE. UU.",
+      },
+      fr: {
+        name: "Calcul de la longueur d’évent d’un caisson de basses",
+        description:
+          "Calculez la longueur d’un évent circulaire ou la fréquence d’accord d’un caisson à partir du volume net, du diamètre intérieur et du nombre d’évents, en litres et cm ou en ft³ et pouces.",
+      },
+      he: {
+        name: "מחשבון אורך פורט לסאב־וופר",
+        description:
+          "חשבו את אורך הפורט העגול או את תדר הכיוון של תיבת הסאב־וופר. הזינו נפח נטו, קוטר פנימי ומספר פורטים ביחידות מטריות או אמריקאיות.",
+      },
+      hi: {
+        name: "सबवूफर पोर्ट की लंबाई का कैलकुलेटर",
+        description:
+          "सबवूफर बॉक्स के गोल पोर्ट की लंबाई या ट्यूनिंग फ़्रीक्वेंसी निकालें। मेट्रिक या अमेरिकी इकाइयों में शुद्ध आयतन, अंदरूनी व्यास और पोर्ट की संख्या डालें।",
+      },
+      id: {
+        name: "Kalkulator Panjang Port Subwoofer",
+        description:
+          "Hitung panjang port bulat atau frekuensi tuning boks subwoofer. Masukkan volume bersih, diameter dalam, dan jumlah port dalam satuan metrik atau AS.",
+      },
+      it: {
+        name: "Calcolatore lunghezza condotto reflex per subwoofer",
+        description:
+          "Calcola la lunghezza del condotto circolare o la frequenza di accordo del subwoofer. Inserisci volume netto, diametro interno e numero di condotti in unità metriche o statunitensi.",
+      },
+      ja: {
+        name: "サブウーファーのバスレフポート長計算",
+        description:
+          "サブウーファーの円形バスレフポートの長さやチューニング周波数を計算。箱の実効内容積、ポート内径、本数を指定し、メートル法と米国単位を切り替えられます。",
+      },
+      ko: {
+        name: "서브우퍼 포트 길이 계산기",
+        description:
+          "서브우퍼 인클로저의 원형 포트 길이 또는 튜닝 주파수를 구하세요. 순용적, 내경, 포트 수를 입력하고 미터법 또는 미국 단위를 선택할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Panjang Port Subwufer",
+        description:
+          "Kira panjang port bulat atau frekuensi talaan kotak subwufer. Masukkan isi padu bersih, diameter dalam dan bilangan port dalam unit metrik atau AS.",
+      },
+      nl: {
+        name: "Lengte van de basreflexpoort berekenen",
+        description:
+          "Bereken de lengte van een ronde basreflexpoort of de afstemfrequentie van je subwoofer. Vul netto kastvolume, binnendiameter en aantal poorten in. Kies metrische of Amerikaanse eenheden.",
+      },
+      no: {
+        name: "Kalkulator for lengde på bassrefleksrør",
+        description:
+          "Beregn rørlengde eller avstemningsfrekvens for en subwooferkasse med runde porter. Oppgi nettovolum, innvendig diameter og antall rør i metriske eller amerikanske enheter.",
+      },
+      pl: {
+        name: "Kalkulator długości tunelu bass-reflex",
+        description:
+          "Oblicz długość okrągłego tunelu lub częstotliwość strojenia obudowy subwoofera. Podaj objętość netto, średnicę wewnętrzną i liczbę tuneli. Wybierz jednostki metryczne lub amerykańskie.",
+      },
+      pt: {
+        name: "Calculadora de comprimento do duto do subwoofer",
+        description:
+          "Calcule o comprimento do duto redondo ou a frequência de sintonia da caixa do subwoofer. Informe volume líquido, diâmetro interno e número de dutos em unidades métricas ou americanas.",
+      },
+      ru: {
+        name: "Калькулятор длины фазоинвертора для сабвуфера",
+        description:
+          "Рассчитайте длину круглого порта или частоту настройки короба сабвуфера. Укажите чистый объём, внутренний диаметр и число портов. Доступны метрические и американские единицы.",
+      },
+      sv: {
+        name: "Beräkna längden på basreflexrör",
+        description:
+          "Beräkna rörlängd eller avstämningsfrekvens för en baslåda med runda portar. Ange nettovolym, innerdiameter och antal rör i metriska eller amerikanska enheter.",
+      },
+      th: {
+        name: "เครื่องคำนวณความยาวท่อพอร์ตตู้ซับวูฟเฟอร์",
+        description:
+          "คำนวณความยาวพอร์ตกลมหรือความถี่จูนตู้ซับวูฟเฟอร์ ระบุปริมาตรสุทธิ เส้นผ่านศูนย์กลางภายใน และจำนวนพอร์ต เลือกหน่วยเมตริกหรือหน่วยสหรัฐฯ",
+      },
+      tr: {
+        name: "Subwoofer Port Uzunluğu Hesaplayıcı",
+        description:
+          "Subwoofer kabininin yuvarlak port uzunluğunu veya akort frekansını hesaplayın. Net hacmi, iç çapı ve port sayısını girin. Metrik veya ABD birimlerini seçin.",
+      },
+      vi: {
+        name: "Tính chiều dài ống thông hơi loa sub",
+        description:
+          "Tính chiều dài ống thông hơi tròn hoặc tần số cộng hưởng của thùng loa sub. Nhập thể tích thực, đường kính trong và số ống theo hệ mét hoặc hệ đo lường Mỹ.",
+      },
+      "zh-CN": {
+        name: "低音炮倒相管长度计算器",
+        description:
+          "根据低音炮箱体净容积、倒相管内径和数量，计算每根圆形倒相管的长度，或根据实测管长反算箱体调谐频率。支持公制和美制单位。",
+      },
+      "zh-TW": {
+        name: "重低音喇叭低音反射管長度計算機",
+        description:
+          "輸入音箱淨容積、低音反射管內徑與數量，計算每支圓形反射管的長度，或依實測管長推算音箱調諧頻率。支援公制與美制單位。",
+      },
+    },
+    relatedTools: [
+      "subwoofer-wiring-calculator",
+      "speaker-spl-calculator",
+      "volume-calculator",
+      "speed-of-sound-calculator",
     ],
   },
   "subwoofer-wiring-calculator": {

@@ -6394,6 +6394,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "सबवूफर पोर्ट की लंबाई का कैलकुलेटर",
+    slug: "subwoofer-port-length-calculator",
+  },
+  {
+    category: "audio",
     name: "सबवूफर वायरिंग कैलकुलेटर",
     slug: "subwoofer-wiring-calculator",
   },

@@ -6394,6 +6394,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Beräkna längden på basreflexrör",
+    slug: "subwoofer-port-length-calculator",
+  },
+  {
+    category: "audio",
     name: "Impedanskalkylator för subwoofrar",
     slug: "subwoofer-wiring-calculator",
   },

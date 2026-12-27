@@ -6394,6 +6394,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Calculadora de comprimento do duto do subwoofer",
+    slug: "subwoofer-port-length-calculator",
+  },
+  {
+    category: "audio",
     name: "Calculadora de impedância de subwoofers",
     slug: "subwoofer-wiring-calculator",
   },
