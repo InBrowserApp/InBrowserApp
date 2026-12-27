@@ -45,7 +45,14 @@
 .attendance-page thead span {
   display: block;
   font-weight: normal;
+  white-space: nowrap;
   font-size: 0.87cqw;
+}
+.attendance-page table[data-dense="true"] thead span {
+  font-size: 0.71cqw;
+}
+.attendance-page table[data-dense="true"] thead span[data-long="true"] {
+  font-size: 0.59cqw;
 }
 .attendance-page thead th:first-child {
   width: 3.8cqw;

@@ -21,7 +21,7 @@ function setup() {
       document.querySelectorAll(".attendance-print .attendance-page"),
   }
 }
-it("previews one sheet, prints all dates and names and resets paging on roster changes", () => {
+it("previews one sheet, prints all dates and names and keeps the selected page while editing", () => {
   const { fill, select, click, pages } = setup()
   const print = vi.fn()
   vi.stubGlobal("print", print)
@@ -37,9 +37,19 @@ it("previews one sheet, prints all dates and names and resets paging on roster c
   for (const page of pages()) {
     expect(page.querySelectorAll("thead th")).toHaveLength(12)
     expect(page.textContent).toContain("Dance")
+    expect(
+      page.querySelector('th[aria-label="Thursday 1, February 2024"]')
+        ?.textContent
+    ).toBe("Thu1")
+    expect(
+      page.querySelector('th[aria-label="Tuesday 6, February 2024"]')
+        ?.textContent
+    ).toBe("Tue6")
   }
   click(m.next)
   expect(screen.getByRole("region").textContent).toContain("Jo")
+  fill(m.names, "Sam\n".repeat(15) + "Joanne")
+  expect(screen.getByRole("region").textContent).toContain("Joanne")
   click(m.zoomIn)
   click(m.zoomOut)
   click(m.previous)

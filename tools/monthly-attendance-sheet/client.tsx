@@ -45,9 +45,18 @@ export default function MonthlyAttendanceSheet({
   const [title, setTitle] = useState("")
   const [list, setList] = useState("")
   const [paper, setPaper] = useState("a4")
-  const [current, setCurrent] = useState(0)
+  const [requestedPage, setCurrent] = useState(0)
   const [zoomed, setZoomed] = useState(false)
-  const { months, weekdays } = useMemo(() => names(lang), [lang])
+  const { months, weekdays } = useMemo(() => {
+    const { months, weekdays } = names(lang)
+    return {
+      months,
+      weekdays: weekdays.map(({ short, full }) => ({
+        full,
+        short: short.replace(/\.$/, ""),
+      })),
+    }
+  }, [lang])
   const year = parseYear(date?.year ?? "")
   const month = date?.month ?? 0
   const grid = useMemo(
@@ -55,27 +64,14 @@ export default function MonthlyAttendanceSheet({
     [year, month, selected, lang]
   )
   const people = roster(list)
-  const pages = people.pages ?? 0
   const heading = title.trim() || m.sheet
   const longTitle = Array.from(heading).length > 48
   const noDays = !selected.includes(true)
-  const valid = grid && !longTitle && !noDays && !!people.names
-  function page(index: number) {
-    return (
-      grid &&
-      people.names && (
-        <Sheet
-          key={index}
-          index={index}
-          pages={pages}
-          m={m}
-          grid={grid}
-          rows={people.names}
-          heading={heading}
-        />
-      )
-    )
-  }
+  const sheet =
+    grid && !longTitle && !noDays && people.names
+      ? { grid, rows: people.names, pages: people.pages, weekdays, heading, m }
+      : null
+  const current = sheet ? Math.min(requestedPage, sheet.pages - 1) : 0
   return (
     <div
       data-tool="monthly-attendance-sheet"
@@ -154,7 +150,7 @@ export default function MonthlyAttendanceSheet({
                     setSelected(selected.map((v, j) => (j === i ? !v : v)))
                   }
                 >
-                  {day.short.replace(/\.$/, "")}
+                  {day.short}
                 </Button>
               )
             })}
@@ -173,10 +169,7 @@ export default function MonthlyAttendanceSheet({
             spellCheck={false}
             className="h-28 resize-y font-normal md:text-base"
             value={list}
-            onChange={(e) => {
-              setList(e.target.value)
-              setCurrent(0)
-            }}
+            onChange={(e) => setList(e.target.value)}
             aria-invalid={!!people.error}
             aria-describedby={id + "names"}
           />
@@ -207,7 +200,7 @@ export default function MonthlyAttendanceSheet({
           </select>
         </label>
         <Button
-          disabled={!valid}
+          disabled={!sheet}
           onClick={() => window.print()}
           className="h-auto min-h-11 whitespace-normal"
         >
@@ -216,7 +209,7 @@ export default function MonthlyAttendanceSheet({
         </Button>
         <p className="font-normal text-muted-foreground">{m.printHint}</p>
       </div>
-      {valid && (
+      {sheet && (
         <section
           aria-label={m.preview}
           className="min-w-0 rounded-xl border bg-muted/40 p-3 sm:p-4"
@@ -232,7 +225,7 @@ export default function MonthlyAttendanceSheet({
               >
                 {zoomed ? <ZoomOut /> : <ZoomIn />}
               </Button>
-              {pages > 1 && (
+              {sheet.pages > 1 && (
                 <>
                   <Button
                     variant="outline"
@@ -248,13 +241,13 @@ export default function MonthlyAttendanceSheet({
                     dir="ltr"
                     className="text-sm tabular-nums"
                   >
-                    {current + 1} / {pages}
+                    {current + 1} / {sheet.pages}
                   </span>
                   <Button
                     variant="outline"
                     size="icon"
                     aria-label={m.next}
-                    disabled={current === pages - 1}
+                    disabled={current === sheet.pages - 1}
                     onClick={() => setCurrent(current + 1)}
                   >
                     <ChevronRight className="rtl:rotate-180" />
@@ -272,15 +265,17 @@ export default function MonthlyAttendanceSheet({
               data-paper={paper}
               style={{ minWidth: zoomed ? "64rem" : undefined }}
             >
-              {page(current)}
+              <Sheet {...sheet} index={current} />
             </div>
           </div>
         </section>
       )}
-      {valid &&
+      {sheet &&
         createPortal(
           <div className="attendance-print attendance-paper" data-paper={paper}>
-            {Array.from({ length: pages }, (_, i) => page(i))}
+            {Array.from({ length: sheet.pages }, (_, i) => (
+              <Sheet {...sheet} index={i} key={i} />
+            ))}
           </div>,
           document.body
         )}

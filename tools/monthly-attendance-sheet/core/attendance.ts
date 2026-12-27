@@ -21,14 +21,9 @@ export function sessions(
   lang: string
 ) {
   const { title, weeks } = calendar(year, month, 1, lang)
-  const narrow = new Intl.DateTimeFormat(lang, {
-    timeZone: "UTC",
-    weekday: "narrow",
-  })
-  const labels = selected.map((_, i) => narrow.format(Date.UTC(2024, 0, 1 + i)))
   const dates = weeks.flatMap((week) =>
     week.flatMap((day, i) =>
-      day && selected[i] ? [{ day, weekday: labels[i] }] : []
+      day && selected[i] ? [{ day, weekday: (i + 1) % 7 }] : []
     )
   )
   return { title, dates }
