@@ -489,6 +489,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calcolo del peso dello zaino",
+    slug: "backpacking-weight-calculator",
+  },
+  {
+    category: "math",
     name: "Calcolatore percentuale del panettiere",
     slug: "bakers-percentage-calculator",
   },

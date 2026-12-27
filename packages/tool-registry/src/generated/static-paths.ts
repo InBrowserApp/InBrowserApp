@@ -8926,6 +8926,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "backpacking-weight-calculator",
+    language: "ar",
+  },
+  {
+    slug: "backpacking-weight-calculator",
+    language: "de",
+  },
+  {
+    slug: "backpacking-weight-calculator",
+    language: "en",
+  },
+  {
+    slug: "backpacking-weight-calculator",
+    language: "es",
+  },
+  {
+    slug: "backpacking-weight-calculator",
+    language: "fr",
+  },
+  {
+    slug: "backpacking-weight-calculator",
+    language: "he",
+  },
+  {
+    slug: "backpacking-weight-calculator",
+    language: "hi",
+  },
+  {
+    slug: "backpacking-weight-calculator",
+    language: "id",
+  },
+  {
+    slug: "backpacking-weight-calculator",
+    language: "it",
+  },
+  {
+    slug: "backpacking-weight-calculator",
+    language: "ja",
+  },
+  {
+    slug: "backpacking-weight-calculator",
+    language: "ko",
+  },
+  {
+    slug: "backpacking-weight-calculator",
+    language: "ms",
+  },
+  {
+    slug: "backpacking-weight-calculator",
+    language: "nl",
+  },
+  {
+    slug: "backpacking-weight-calculator",
+    language: "no",
+  },
+  {
+    slug: "backpacking-weight-calculator",
+    language: "pl",
+  },
+  {
+    slug: "backpacking-weight-calculator",
+    language: "pt",
+  },
+  {
+    slug: "backpacking-weight-calculator",
+    language: "ru",
+  },
+  {
+    slug: "backpacking-weight-calculator",
+    language: "sv",
+  },
+  {
+    slug: "backpacking-weight-calculator",
+    language: "th",
+  },
+  {
+    slug: "backpacking-weight-calculator",
+    language: "tr",
+  },
+  {
+    slug: "backpacking-weight-calculator",
+    language: "vi",
+  },
+  {
+    slug: "backpacking-weight-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "backpacking-weight-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "bakers-percentage-calculator",
     language: "ar",
   },

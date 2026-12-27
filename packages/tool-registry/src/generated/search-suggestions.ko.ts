@@ -489,6 +489,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "백패킹 배낭 무게 계산기",
+    slug: "backpacking-weight-calculator",
+  },
+  {
+    category: "math",
     name: "베이커스 퍼센트 계산기",
     slug: "bakers-percentage-calculator",
   },

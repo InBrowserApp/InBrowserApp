@@ -489,6 +489,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Rucksackgewicht berechnen",
+    slug: "backpacking-weight-calculator",
+  },
+  {
+    category: "math",
     name: "Bäckerprozent-Rechner",
     slug: "bakers-percentage-calculator",
   },

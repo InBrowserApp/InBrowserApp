@@ -489,6 +489,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Калькулятор веса рюкзака",
+    slug: "backpacking-weight-calculator",
+  },
+  {
+    category: "math",
     name: "Калькулятор пекарских процентов",
     slug: "bakers-percentage-calculator",
   },

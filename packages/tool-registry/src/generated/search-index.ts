@@ -12681,6 +12681,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "backpacking-weight-calculator",
+    category: "math",
+    secondaryCategories: ["games"],
+    icon: "backpack",
+    tags: [
+      "backpacking weight calculator",
+      "pack weight",
+      "base weight",
+      "backpack weight",
+      "gear list",
+      "ultralight backpacking",
+      "hiking checklist",
+      "camping",
+      "worn weight",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة وزن حقيبة الظهر",
+        description:
+          "أنشئ قائمة معدات المشي بالغرام أو الكيلوغرام أو الأونصة أو الرطل. احسب الوزن الأساسي ووزن الحقيبة عند الانطلاق مع الطعام والماء، وسجّل ما ترتديه منفصلًا وانسخ القائمة.",
+      },
+      de: {
+        name: "Rucksackgewicht berechnen",
+        description:
+          "Erstelle eine Packliste in g, kg, oz oder lb. Berechne Basisgewicht und Startgewicht mit Proviant und Wasser. Am Körper getragene Ausrüstung zählt separat.",
+      },
+      en: {
+        name: "Backpacking Weight Calculator",
+        description:
+          "Build a gear list in g, kg, oz or lb. Calculate base weight and starting pack weight with food and water, track worn gear separately and copy a packing checklist.",
+      },
+      es: {
+        name: "Calculadora del peso de la mochila",
+        description:
+          "Haz tu lista en g, kg, oz o lb. Calcula el peso base y el peso de salida con comida y agua. Registra aparte lo que llevas puesto y copia la lista.",
+      },
+      fr: {
+        name: "Calcul du poids du sac à dos",
+        description:
+          "Créez votre liste en g, kg, oz ou lb. Calculez le poids de base et le poids au départ avec vivres et eau. Suivez à part le matériel porté et copiez la liste.",
+      },
+      he: {
+        name: "מחשבון משקל תרמיל לטיול",
+        description:
+          "הכינו רשימת ציוד בגרמים, בקילוגרמים, באונקיות או בליברות. חשבו את משקל הבסיס ואת משקל התרמיל ביציאה עם אוכל ומים, הפרידו את הציוד שעליכם והעתיקו את רשימת האריזה.",
+      },
+      hi: {
+        name: "ट्रेकिंग बैग का वज़न कैलकुलेटर",
+        description:
+          "g, kg, oz या lb में सामान की सूची बनाएँ। बैग का बेस वेट और खाने-पानी समेत सफ़र की शुरुआत का वज़न निकालें। पहनी हुई चीज़ों का वज़न अलग रखें और चेकलिस्ट कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Berat Ransel Pendakian",
+        description:
+          "Buat daftar perlengkapan dalam g, kg, oz, atau lb. Hitung berat dasar dan berat ransel saat berangkat beserta makanan dan air. Catat barang yang dikenakan secara terpisah dan salin daftar periksa.",
+      },
+      it: {
+        name: "Calcolo del peso dello zaino",
+        description:
+          "Prepara la lista in g, kg, oz o lb. Calcola il peso base e il peso alla partenza con cibo e acqua. Registra a parte ciò che indossi e copia la lista.",
+      },
+      ja: {
+        name: "登山の装備重量計算ツール",
+        description:
+          "g・kg・oz・lbで装備リストを作り、ベースウェイトと食料や水を含む出発時のザック重量を計算。着用中の装備は別に集計し、持ち物チェックリストをコピーできます。",
+      },
+      ko: {
+        name: "백패킹 배낭 무게 계산기",
+        description:
+          "g, kg, oz, lb로 장비 목록을 작성하고 기본 무게와 식량, 물을 포함한 출발 시 배낭 무게를 계산하세요. 착용 장비는 따로 집계하고 준비물 목록을 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Berat Beg Mendaki",
+        description:
+          "Senaraikan kelengkapan dalam g, kg, oz atau lb. Kira berat asas dan berat beg semasa bertolak termasuk makanan dan air. Rekod barang yang dipakai secara berasingan dan salin senarai semak.",
+      },
+      nl: {
+        name: "Rugzakgewicht berekenen",
+        description:
+          "Maak een paklijst in g, kg, oz of lb. Bereken het basisgewicht en het startgewicht met eten en water. Houd wat je aanhebt apart en kopieer de lijst.",
+      },
+      no: {
+        name: "Beregn sekkvekt for tur",
+        description:
+          "Lag en pakkeliste i g, kg, oz eller lb. Beregn grunnvekt og startvekt med mat og vann. Før det du har på kroppen separat, og kopier pakkelisten.",
+      },
+      pl: {
+        name: "Kalkulator wagi plecaka",
+        description:
+          "Przygotuj listę sprzętu w g, kg, oz lub lb. Oblicz wagę bazową i wagę plecaka na starcie z jedzeniem i wodą. Osobno zważ rzeczy, które masz na sobie, i skopiuj listę do pakowania.",
+      },
+      pt: {
+        name: "Calculadora de peso da mochila",
+        description:
+          "Monte sua lista em g, kg, oz ou lb. Calcule o peso base e o peso inicial com comida e água. Registre à parte o que está vestindo e copie a lista.",
+      },
+      ru: {
+        name: "Калькулятор веса рюкзака",
+        description:
+          "Составьте список снаряжения в г, кг, унциях или фунтах. Рассчитайте базовый вес и вес рюкзака на старте с едой и водой. Учтите одежду на себе отдельно и скопируйте список в поход.",
+      },
+      sv: {
+        name: "Beräkna packvikt för vandring",
+        description:
+          "Gör en packlista i g, kg, oz eller lb. Räkna ut basvikt och startvikt med mat och vatten. Håll det du har på dig separat och kopiera listan.",
+      },
+      th: {
+        name: "เครื่องคำนวณน้ำหนักเป้เดินป่า",
+        description:
+          "จัดรายการอุปกรณ์เป็น g, kg, oz หรือ lb คำนวณน้ำหนักพื้นฐานและน้ำหนักเป้ตอนออกเดินรวมอาหารและน้ำ แยกน้ำหนักของที่สวมใส่และคัดลอกรายการจัดเป้ได้",
+      },
+      tr: {
+        name: "Sırt çantası ağırlığı hesaplama",
+        description:
+          "Yürüyüş ekipmanınızı g, kg, oz veya lb ile listeleyin. Temel ağırlığı ve yiyeceklerle su dahil başlangıç ağırlığını hesaplayın. Üzerinizdekileri ayrı tutun ve listeyi kopyalayın.",
+      },
+      vi: {
+        name: "Tính trọng lượng ba lô trekking",
+        description:
+          "Lập danh sách đồ theo g, kg, oz hoặc lb. Tính trọng lượng cơ bản và trọng lượng ba lô lúc xuất phát gồm cả thức ăn và nước. Theo dõi riêng đồ mặc trên người và sao chép danh sách đóng gói.",
+      },
+      "zh-CN": {
+        name: "徒步背包重量计算器",
+        description:
+          "用 g、kg、oz 或 lb 记录徒步装备，计算基础重量和含食物、饮水的出发时背包总重。单独统计穿戴装备重量，还能复制打包清单。",
+      },
+      "zh-TW": {
+        name: "登山背包重量計算機",
+        description:
+          "用 g、kg、oz 或 lb 建立登山裝備清單，計算基礎重量及含糧食、飲水的出發時背包總重。穿戴裝備另計，還能複製打包清單。",
+      },
+    },
+  },
+  {
     slug: "bakers-percentage-calculator",
     category: "math",
     icon: "wheat",

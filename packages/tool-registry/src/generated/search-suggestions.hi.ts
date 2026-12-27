@@ -489,6 +489,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "ट्रेकिंग बैग का वज़न कैलकुलेटर",
+    slug: "backpacking-weight-calculator",
+  },
+  {
+    category: "math",
     name: "बेकर प्रतिशत कैलकुलेटर",
     slug: "bakers-percentage-calculator",
   },
