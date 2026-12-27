@@ -1,0 +1,4 @@
+{
+  "name": "So sánh tệp .env",
+  "description": "So sánh hai tệp .env ngay trong trình duyệt để tìm khóa còn thiếu, biến bổ sung và giá trị đã thay đổi. Sao chép báo cáo chỉ gồm tên biến mà không tiết lộ giá trị."
+}

@@ -456,6 +456,7 @@
     "@tool/engine-compression-ratio-calculator": "workspace:*",
     "@tool/engine-displacement-calculator": "workspace:*",
     "@tool/env-converter": "workspace:*",
+    "@tool/env-diff": "workspace:*",
     "@tool/envelope-printer": "workspace:*",
     "@tool/eoq-calculator": "workspace:*",
     "@tool/epsg-coordinate-transformer": "workspace:*",

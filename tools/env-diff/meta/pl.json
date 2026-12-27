@@ -1,0 +1,4 @@
+{
+  "name": "Porównanie .env",
+  "description": "Porównaj lokalnie dwa pliki .env, aby znaleźć brakujące klucze, dodatkowe zmienne i zmienione wartości. Skopiuj raport zawierający tylko nazwy zmiennych bez ujawniania wartości."
+}

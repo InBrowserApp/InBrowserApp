@@ -1,0 +1,4 @@
+{
+  "name": "Pembanding file .env",
+  "description": "Bandingkan dua file .env di browser untuk menemukan kunci yang hilang, variabel tambahan, dan nilai yang berubah. Salin laporan berisi nama variabel saja tanpa mengungkap nilainya."
+}

@@ -1,0 +1,4 @@
+{
+  "name": ".env-sammenligning",
+  "description": "Sammenlign to .env-filer lokalt for manglende nøkler, ekstra variabler og endrede verdier. Kopier en rapport med bare variabelnavn uten å vise verdiene."
+}

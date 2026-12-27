@@ -2248,6 +2248,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "env-converter",
   },
   {
+    category: "developer",
+    name: ".env फ़ाइलों की तुलना",
+    slug: "env-diff",
+  },
+  {
     category: "document",
     name: "लिफाफे पर पता प्रिंट करें",
     slug: "envelope-printer",

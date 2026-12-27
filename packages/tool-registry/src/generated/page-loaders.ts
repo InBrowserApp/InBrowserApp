@@ -605,6 +605,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "engine-displacement-calculator": () =>
     import("@tool/engine-displacement-calculator/page"),
   "env-converter": () => import("@tool/env-converter/page"),
+  "env-diff": () => import("@tool/env-diff/page"),
   "envelope-printer": () => import("@tool/envelope-printer/page"),
   "eoq-calculator": () => import("@tool/eoq-calculator/page"),
   "epsg-coordinate-transformer": () =>

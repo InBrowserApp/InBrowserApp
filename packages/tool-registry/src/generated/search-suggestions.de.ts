@@ -2248,6 +2248,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "env-converter",
   },
   {
+    category: "developer",
+    name: ".env-Vergleich",
+    slug: "env-diff",
+  },
+  {
     category: "document",
     name: "Briefumschläge bedrucken",
     slug: "envelope-printer",
