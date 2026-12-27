@@ -1,0 +1,18 @@
+{
+  "input": "Input JSON",
+  "output": "Sorted JSON",
+  "ascending": "Ascending",
+  "descending": "Descending",
+  "openFile": "Open file",
+  "reading": "Reading file…",
+  "fileError": "Could not read the file. Choose a UTF-8 JSON file.",
+  "large": "Use up to 1 MiB of JSON, 50,000 values and 64 nesting levels. Formatted output must fit in 2 MiB.",
+  "duplicate": "Two keys in the same object have the same name. Rename or remove one before sorting.",
+  "invalid": "Check the JSON syntax. Use double quotes, no comments and no trailing commas.",
+  "example": "Load example",
+  "clear": "Clear",
+  "download": "Download JSON",
+  "copy": "Copy",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

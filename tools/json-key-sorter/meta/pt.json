@@ -1,0 +1,4 @@
+{
+  "name": "Ordenar chaves JSON",
+  "description": "Ordene alfabeticamente as chaves JSON em objetos aninhados, inclusive em arrays. Preserve a ordem dos arrays e números grandes. Copie ou baixe o JSON ordenado localmente."
+}

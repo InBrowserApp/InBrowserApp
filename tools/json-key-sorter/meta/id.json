@@ -1,0 +1,4 @@
+{
+  "name": "Pengurut Kunci JSON",
+  "description": "Urutkan kunci JSON menurut abjad dalam objek bertingkat, termasuk objek di dalam array. Pertahankan urutan array dan angka besar, lalu salin atau unduh JSON secara lokal."
+}

@@ -3608,6 +3608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "json-jsonl-converter",
   },
   {
+    category: "json",
+    name: "Pengurut Kunci JSON",
+    slug: "json-key-sorter",
+  },
+  {
     category: "web",
     name: "Generator Data Terstruktur JSON-LD",
     slug: "json-ld-generator",

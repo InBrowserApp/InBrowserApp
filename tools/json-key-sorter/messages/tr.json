@@ -1,0 +1,18 @@
+{
+  "input": "Girdi JSON",
+  "output": "Sıralanmış JSON",
+  "ascending": "Artan",
+  "descending": "Azalan",
+  "openFile": "Dosya aç",
+  "reading": "Dosya okunuyor…",
+  "fileError": "Dosya okunamadı. UTF-8 kodlu bir JSON dosyası seçin.",
+  "large": "En fazla 1 MiB JSON, 50.000 değer ve 64 iç içe geçme düzeyi kullanın. Biçimlendirilmiş çıktı 2 MiB içine sığmalıdır.",
+  "duplicate": "Aynı nesnede iki anahtar aynı ada sahip. Sıralamadan önce birini yeniden adlandırın veya kaldırın.",
+  "invalid": "JSON sözdizimini kontrol edin. Çift tırnak kullanın; yorum ve sonda virgül kullanmayın.",
+  "example": "Örnek yükle",
+  "clear": "Temizle",
+  "download": "JSON indir",
+  "copy": "Kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

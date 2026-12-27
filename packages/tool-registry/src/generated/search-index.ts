@@ -94015,6 +94015,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "json-key-sorter",
+    category: "json",
+    icon: "list-ordered",
+    tags: [
+      "sort JSON",
+      "JSON key sorter",
+      "alphabetize keys",
+      "recursive sort",
+      "object properties",
+      "sort keys",
+      "jq -S",
+      "JSON diff",
+    ],
+    locales: {
+      ar: {
+        name: "ترتيب مفاتيح JSON",
+        description:
+          "رتّب مفاتيح JSON أبجديًا في الكائنات المتداخلة، بما فيها الكائنات داخل المصفوفات. احتفظ بترتيب المصفوفات والأعداد الكبيرة. انسخ النتيجة أو نزّلها محليًا.",
+      },
+      de: {
+        name: "JSON-Schlüssel sortieren",
+        description:
+          "Sortiere JSON-Schlüssel alphabetisch in verschachtelten Objekten, auch in Arrays. Array-Reihenfolge und große Zahlen bleiben erhalten. Kopiere oder lade das Ergebnis lokal herunter.",
+      },
+      en: {
+        name: "JSON Key Sorter",
+        description:
+          "Sort JSON keys alphabetically in nested objects, including objects inside arrays. Keep array order and large numbers intact. Copy or download sorted JSON locally.",
+      },
+      es: {
+        name: "Ordenar claves JSON",
+        description:
+          "Ordena alfabéticamente las claves JSON en objetos anidados, incluidos los de matrices. Conserva el orden de las matrices y los números grandes. Copia o descarga el JSON ordenado localmente.",
+      },
+      fr: {
+        name: "Trier les clés JSON",
+        description:
+          "Triez les clés JSON par ordre alphabétique dans les objets imbriqués, y compris dans les tableaux. Conservez l’ordre des tableaux et les grands nombres. Copiez ou téléchargez le JSON trié localement.",
+      },
+      he: {
+        name: "מיון מפתחות JSON",
+        description:
+          "מיינו מפתחות JSON בסדר אלפביתי באובייקטים מקוננים, כולל אובייקטים בתוך מערכים. סדר המערכים והמספרים הגדולים נשמרים. העתיקו או הורידו את התוצאה באופן מקומי.",
+      },
+      hi: {
+        name: "JSON कुंजी सॉर्टर",
+        description:
+          "नेस्टेड ऑब्जेक्ट में JSON कुंजियों को वर्णक्रम में क्रमबद्ध करें, ऐरे के अंदर के ऑब्जेक्ट सहित। ऐरे का क्रम और बड़ी संख्याएँ सुरक्षित रखें। परिणाम स्थानीय रूप से कॉपी या डाउनलोड करें।",
+      },
+      id: {
+        name: "Pengurut Kunci JSON",
+        description:
+          "Urutkan kunci JSON menurut abjad dalam objek bertingkat, termasuk objek di dalam array. Pertahankan urutan array dan angka besar, lalu salin atau unduh JSON secara lokal.",
+      },
+      it: {
+        name: "Ordina chiavi JSON",
+        description:
+          "Ordina alfabeticamente le chiavi JSON negli oggetti annidati, anche negli array. Mantieni l’ordine degli array e i numeri grandi. Copia o scarica il JSON ordinato localmente.",
+      },
+      ja: {
+        name: "JSONキー並べ替え",
+        description:
+          "配列内のオブジェクトを含む、ネストしたオブジェクトのJSONキーをアルファベット順に並べ替えます。配列の順序と大きな数値を保持し、結果をローカルでコピーまたはダウンロードできます。",
+      },
+      ko: {
+        name: "JSON 키 정렬기",
+        description:
+          "배열 안의 객체를 포함하여 중첩 객체의 JSON 키를 알파벳순으로 정렬합니다. 배열 순서와 큰 숫자를 유지하며 결과를 로컬에서 복사하거나 다운로드합니다.",
+      },
+      ms: {
+        name: "Pengisih Kunci JSON",
+        description:
+          "Isih kunci JSON mengikut abjad dalam objek bersarang, termasuk objek dalam tatasusunan. Kekalkan susunan tatasusunan dan nombor besar, lalu salin atau muat turun JSON secara setempat.",
+      },
+      nl: {
+        name: "JSON-sleutels sorteren",
+        description:
+          "Sorteer JSON-sleutels alfabetisch in geneste objecten, ook binnen arrays. Behoud de arrayvolgorde en grote getallen. Kopieer of download de gesorteerde JSON lokaal.",
+      },
+      no: {
+        name: "Sorter JSON-nøkler",
+        description:
+          "Sorter JSON-nøkler alfabetisk i nestede objekter, også i arrayer. Behold rekkefølgen i arrayer og store tall. Kopier eller last ned sortert JSON lokalt.",
+      },
+      pl: {
+        name: "Sortowanie kluczy JSON",
+        description:
+          "Sortuj alfabetycznie klucze JSON w zagnieżdżonych obiektach, także w tablicach. Zachowaj kolejność tablic i duże liczby. Skopiuj lub pobierz wynik lokalnie.",
+      },
+      pt: {
+        name: "Ordenar chaves JSON",
+        description:
+          "Ordene alfabeticamente as chaves JSON em objetos aninhados, inclusive em arrays. Preserve a ordem dos arrays e números grandes. Copie ou baixe o JSON ordenado localmente.",
+      },
+      ru: {
+        name: "Сортировка ключей JSON",
+        description:
+          "Сортируйте ключи JSON по алфавиту во вложенных объектах, в том числе внутри массивов. Сохраняйте порядок массивов и большие числа. Копируйте или скачивайте результат локально.",
+      },
+      sv: {
+        name: "Sortera JSON-nycklar",
+        description:
+          "Sortera JSON-nycklar alfabetiskt i nästlade objekt, även i arrayer. Behåll arrayordningen och stora tal. Kopiera eller ladda ner sorterad JSON lokalt.",
+      },
+      th: {
+        name: "เครื่องมือเรียงคีย์ JSON",
+        description:
+          "เรียงคีย์ JSON ตามตัวอักษรในออบเจ็กต์ที่ซ้อนกัน รวมถึงออบเจ็กต์ในอาร์เรย์ โดยคงลำดับอาร์เรย์และตัวเลขขนาดใหญ่ไว้ แล้วคัดลอกหรือดาวน์โหลด JSON ในเครื่อง",
+      },
+      tr: {
+        name: "JSON Anahtar Sıralayıcı",
+        description:
+          "Dizilerin içindeki nesneler dahil, iç içe nesnelerdeki JSON anahtarlarını alfabetik sıralayın. Dizi sırasını ve büyük sayıları koruyun. Sonucu yerel olarak kopyalayın veya indirin.",
+      },
+      vi: {
+        name: "Sắp xếp khóa JSON",
+        description:
+          "Sắp xếp khóa JSON theo thứ tự chữ cái trong các đối tượng lồng nhau, kể cả đối tượng trong mảng. Giữ nguyên thứ tự mảng và số lớn, rồi sao chép hoặc tải JSON đã sắp xếp trên thiết bị.",
+      },
+      "zh-CN": {
+        name: "JSON 键排序工具",
+        description:
+          "按字母顺序排序嵌套对象中的 JSON 键，包括数组内的对象。保留数组顺序和大数，在本地复制或下载排序后的 JSON。",
+      },
+      "zh-TW": {
+        name: "JSON 鍵排序工具",
+        description:
+          "依字母順序排序巢狀物件中的 JSON 鍵，包括陣列內的物件。保留陣列順序和大數，在本機複製或下載排序後的 JSON。",
+      },
+    },
+  },
+  {
     slug: "json-ld-generator",
     category: "web",
     icon: "braces",

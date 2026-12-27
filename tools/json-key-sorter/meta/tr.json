@@ -1,0 +1,4 @@
+{
+  "name": "JSON Anahtar Sıralayıcı",
+  "description": "Dizilerin içindeki nesneler dahil, iç içe nesnelerdeki JSON anahtarlarını alfabetik sıralayın. Dizi sırasını ve büyük sayıları koruyun. Sonucu yerel olarak kopyalayın veya indirin."
+}

@@ -1,0 +1,18 @@
+{
+  "input": "JSON en entrée",
+  "output": "JSON trié",
+  "ascending": "Croissant",
+  "descending": "Décroissant",
+  "openFile": "Ouvrir un fichier",
+  "reading": "Lecture du fichier…",
+  "fileError": "Impossible de lire le fichier. Choisissez un fichier JSON en UTF-8.",
+  "large": "Utilisez au maximum 1 Mio de JSON, 50 000 valeurs et 64 niveaux d’imbrication. La sortie formatée doit tenir dans 2 Mio.",
+  "duplicate": "Deux clés du même objet portent le même nom. Renommez ou supprimez-en une avant le tri.",
+  "invalid": "Vérifiez la syntaxe JSON. Utilisez des guillemets doubles, sans commentaires ni virgules finales.",
+  "example": "Charger un exemple",
+  "clear": "Effacer",
+  "download": "Télécharger le JSON",
+  "copy": "Copier",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

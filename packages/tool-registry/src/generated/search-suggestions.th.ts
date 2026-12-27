@@ -3608,6 +3608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "json-jsonl-converter",
   },
   {
+    category: "json",
+    name: "เครื่องมือเรียงคีย์ JSON",
+    slug: "json-key-sorter",
+  },
+  {
     category: "web",
     name: "เครื่องมือสร้างข้อมูลที่มีโครงสร้าง JSON-LD",
     slug: "json-ld-generator",
