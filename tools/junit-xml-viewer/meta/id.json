@@ -1,0 +1,4 @@
+{
+  "name": "Penampil JUnit XML",
+  "description": "Buka laporan pengujian JUnit XML secara lokal, filter kegagalan, kesalahan dan tes yang dilewati, lalu lihat detailnya."
+}

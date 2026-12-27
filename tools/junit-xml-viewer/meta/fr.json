@@ -1,0 +1,4 @@
+{
+  "name": "Visionneuse de rapports JUnit XML",
+  "description": "Ouvrez un rapport de tests JUnit XML en local. Filtrez les échecs, erreurs et tests ignorés, recherchez une suite ou une classe et copiez les traces de pile."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Trình xem JUnit XML",
+  "description": "Mở báo cáo kiểm thử JUnit XML trên máy, lọc kiểm thử thất bại, lỗi và bỏ qua, rồi xem chi tiết."
+}

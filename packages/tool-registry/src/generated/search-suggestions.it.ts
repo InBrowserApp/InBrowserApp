@@ -3763,6 +3763,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "jsonpath-tester",
   },
   {
+    category: "developer",
+    name: "Visualizzatore JUnit XML",
+    slug: "junit-xml-viewer",
+  },
+  {
     category: "web",
     name: "Convertitore JWK ↔ PEM",
     slug: "jwk-pem-converter",

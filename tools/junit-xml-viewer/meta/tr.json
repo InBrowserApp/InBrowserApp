@@ -1,0 +1,4 @@
+{
+  "name": "JUnit XML Görüntüleyici",
+  "description": "JUnit XML test raporunu yerel olarak açın. Başarısız, hatalı ve atlanan testleri filtreleyin, takım veya sınıfa göre arayın ve mesajları ve yığın izlerini kopyalayın."
+}

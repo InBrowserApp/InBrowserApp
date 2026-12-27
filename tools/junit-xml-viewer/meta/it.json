@@ -1,0 +1,4 @@
+{
+  "name": "Visualizzatore JUnit XML",
+  "description": "Apri localmente un report di test JUnit XML. Filtra test non riusciti, errori e test ignorati, cerca per suite o classe e copia messaggi e tracce dello stack."
+}

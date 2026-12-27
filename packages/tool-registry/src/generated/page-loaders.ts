@@ -969,6 +969,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "jsonl-to-csv-converter": () => import("@tool/jsonl-to-csv-converter/page"),
   "jsonl-viewer": () => import("@tool/jsonl-viewer/page"),
   "jsonpath-tester": () => import("@tool/jsonpath-tester/page"),
+  "junit-xml-viewer": () => import("@tool/junit-xml-viewer/page"),
   "jwk-pem-converter": () => import("@tool/jwk-pem-converter/page"),
   "jwt-decoder-verifier": () => import("@tool/jwt-decoder-verifier/page"),
   "jwt-signer": () => import("@tool/jwt-signer/page"),

@@ -1,0 +1,4 @@
+{
+  "name": "JUnit XML Viewer",
+  "description": "Open a JUnit XML test report locally. Filter failures, errors and skipped tests, search by suite or class, and copy failure messages and stack traces."
+}

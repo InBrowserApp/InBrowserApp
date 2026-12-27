@@ -1,0 +1,4 @@
+{
+  "name": "Visor de JUnit XML",
+  "description": "Abre un informe de pruebas JUnit XML localmente. Filtra fallos, errores y pruebas omitidas, busca por suite o clase y copia mensajes y trazas de pila."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "JUnit-XML-Bericht anzeigen",
+  "description": "JUnit-XML-Testberichte lokal öffnen, nach Fehlern oder übersprungenen Tests filtern, Testsuiten und Klassen suchen und Stacktraces kopieren."
+}
