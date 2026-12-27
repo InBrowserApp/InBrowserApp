@@ -1,0 +1,18 @@
+{
+  "input": "MAC-Adressen",
+  "hint": "Eine Adresse pro Zeile. Leerzeilen werden übersprungen.",
+  "example": "Beispiel laden",
+  "clear": "Leeren",
+  "format": "Ausgabeformat",
+  "lower": "Kleinbuchstaben",
+  "output": "Formatierte Adressen",
+  "empty": "Hier erscheinen die formatierten Adressen.",
+  "count": "Adressen: {count}",
+  "invalid": "Zeile {line} benötigt eine vollständige MAC-Adresse. Prüfen Sie die 12 Hexadezimalzeichen und Trennzeichen.",
+  "locate": "Zeile auswählen",
+  "limit": "Pro Durchgang sind bis zu 5.000 Adressen und 100.000 Zeichen erlaubt.",
+  "copy": "Kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "download": "TXT herunterladen"
+}

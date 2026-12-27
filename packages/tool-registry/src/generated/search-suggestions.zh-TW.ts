@@ -3849,6 +3849,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "network",
+    name: "MAC 位址格式轉換",
+    slug: "mac-address-formatter",
+  },
+  {
+    category: "network",
     name: "MAC 位址查詢",
     slug: "mac-address-lookup",
   },

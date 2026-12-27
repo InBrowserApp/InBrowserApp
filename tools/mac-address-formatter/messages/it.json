@@ -1,0 +1,18 @@
+{
+  "input": "Indirizzi MAC",
+  "hint": "Un indirizzo per riga. Le righe vuote vengono ignorate.",
+  "example": "Prova esempio",
+  "clear": "Cancella",
+  "format": "Formato di output",
+  "lower": "Minuscolo",
+  "output": "Indirizzi formattati",
+  "empty": "Gli indirizzi formattati appaiono qui.",
+  "count": "Indirizzi: {count}",
+  "invalid": "La riga {line} richiede un indirizzo MAC completo. Controlla i 12 caratteri esadecimali e i separatori.",
+  "locate": "Seleziona riga",
+  "limit": "Usa fino a 5.000 indirizzi e 100.000 caratteri per gruppo.",
+  "copy": "Copia",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita",
+  "download": "Scarica TXT"
+}

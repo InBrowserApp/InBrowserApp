@@ -1,0 +1,18 @@
+{
+  "input": "MAC-adresser",
+  "hint": "Én adresse per linje. Tomme linjer hoppes over.",
+  "example": "Prøv eksempel",
+  "clear": "Tøm",
+  "format": "Utdataformat",
+  "lower": "Små bokstaver",
+  "output": "Formaterte adresser",
+  "empty": "Formaterte adresser vises her.",
+  "count": "Adresser: {count}",
+  "invalid": "Linje {line} trenger en fullstendig MAC-adresse. Kontroller de 12 heksadesimale tegnene og skilletegnene.",
+  "locate": "Velg linje",
+  "limit": "Bruk opptil 5 000 adresser og 100 000 tegn per omgang.",
+  "copy": "Kopier",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes",
+  "download": "Last ned TXT"
+}

@@ -3849,6 +3849,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "network",
+    name: "MAC Adresi Biçimlendirme",
+    slug: "mac-address-formatter",
+  },
+  {
+    category: "network",
     name: "MAC Adresi Sorgulama",
     slug: "mac-address-lookup",
   },

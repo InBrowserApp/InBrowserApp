@@ -1,0 +1,18 @@
+{
+  "input": "MAC-adresser",
+  "hint": "En adress per rad. Tomma rader hoppas över.",
+  "example": "Prova exempel",
+  "clear": "Rensa",
+  "format": "Utdataformat",
+  "lower": "Gemener",
+  "output": "Formaterade adresser",
+  "empty": "Formaterade adresser visas här.",
+  "count": "Adresser: {count}",
+  "invalid": "Rad {line} behöver en fullständig MAC-adress. Kontrollera de 12 hexadecimala tecknen och avgränsarna.",
+  "locate": "Välj rad",
+  "limit": "Använd högst 5 000 adresser och 100 000 tecken per omgång.",
+  "copy": "Kopiera",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades",
+  "download": "Ladda ner TXT"
+}

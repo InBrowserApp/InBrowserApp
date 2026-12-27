@@ -70750,6 +70750,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "mac-address-formatter",
+    language: "ar",
+  },
+  {
+    slug: "mac-address-formatter",
+    language: "de",
+  },
+  {
+    slug: "mac-address-formatter",
+    language: "en",
+  },
+  {
+    slug: "mac-address-formatter",
+    language: "es",
+  },
+  {
+    slug: "mac-address-formatter",
+    language: "fr",
+  },
+  {
+    slug: "mac-address-formatter",
+    language: "he",
+  },
+  {
+    slug: "mac-address-formatter",
+    language: "hi",
+  },
+  {
+    slug: "mac-address-formatter",
+    language: "id",
+  },
+  {
+    slug: "mac-address-formatter",
+    language: "it",
+  },
+  {
+    slug: "mac-address-formatter",
+    language: "ja",
+  },
+  {
+    slug: "mac-address-formatter",
+    language: "ko",
+  },
+  {
+    slug: "mac-address-formatter",
+    language: "ms",
+  },
+  {
+    slug: "mac-address-formatter",
+    language: "nl",
+  },
+  {
+    slug: "mac-address-formatter",
+    language: "no",
+  },
+  {
+    slug: "mac-address-formatter",
+    language: "pl",
+  },
+  {
+    slug: "mac-address-formatter",
+    language: "pt",
+  },
+  {
+    slug: "mac-address-formatter",
+    language: "ru",
+  },
+  {
+    slug: "mac-address-formatter",
+    language: "sv",
+  },
+  {
+    slug: "mac-address-formatter",
+    language: "th",
+  },
+  {
+    slug: "mac-address-formatter",
+    language: "tr",
+  },
+  {
+    slug: "mac-address-formatter",
+    language: "vi",
+  },
+  {
+    slug: "mac-address-formatter",
+    language: "zh-CN",
+  },
+  {
+    slug: "mac-address-formatter",
+    language: "zh-TW",
+  },
+  {
     slug: "mac-address-lookup",
     language: "ar",
   },

@@ -1,0 +1,18 @@
+{
+  "input": "MAC adresleri",
+  "hint": "Her satıra bir adres. Boş satırlar atlanır.",
+  "example": "Örneği dene",
+  "clear": "Temizle",
+  "format": "Çıktı biçimi",
+  "lower": "Küçük harf",
+  "output": "Biçimlendirilmiş adresler",
+  "empty": "Biçimlendirilmiş adresler burada görünür.",
+  "count": "Adres: {count}",
+  "invalid": "{line}. satırda tam bir MAC adresi gerekli. 12 onaltılık basamağı ve ayraçları kontrol edin.",
+  "locate": "Satırı seç",
+  "limit": "Her seferinde en fazla 5,000 adres ve 100,000 karakter kullanın.",
+  "copy": "Kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı",
+  "download": "TXT indir"
+}

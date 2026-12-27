@@ -103251,6 +103251,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["mac-address-lookup", "mac-address-vendor-lookup"],
   },
   {
+    slug: "mac-address-formatter",
+    category: "network",
+    icon: "network",
+    tags: [
+      "MAC address",
+      "MAC address format converter",
+      "Cisco",
+      "hexadecimal",
+      "colon",
+      "hyphen",
+      "dotted",
+      "batch",
+      "48-bit",
+    ],
+    locales: {
+      ar: {
+        name: "تنسيق عناوين MAC",
+        description:
+          "حوّل عنوان MAC واحدًا أو قائمة إلى صيغة النقطتين أو الشرطات أو نقاط Cisco أو الصيغة الست عشرية دون فواصل. اختر الأحرف الكبيرة أو الصغيرة، ثم انسخ النتائج أو نزّلها.",
+      },
+      de: {
+        name: "MAC-Adressen formatieren",
+        description:
+          "Konvertieren Sie eine oder mehrere MAC-Adressen in Formate mit Doppelpunkten, Bindestrichen, Cisco-Punkten oder ohne Trennzeichen. Wählen Sie Groß- oder Kleinbuchstaben und kopieren oder laden Sie das Ergebnis herunter.",
+      },
+      en: {
+        name: "MAC Address Formatter",
+        description:
+          "Convert one MAC address or a list between colon, hyphen, Cisco dotted and plain hex formats. Choose uppercase or lowercase, then copy or download the results.",
+      },
+      es: {
+        name: "Formateador de direcciones MAC",
+        description:
+          "Convierte una dirección MAC o una lista a formatos con dos puntos, guiones, puntos Cisco o hexadecimal sin separadores. Elige mayúsculas o minúsculas y copia o descarga los resultados.",
+      },
+      fr: {
+        name: "Formater des adresses MAC",
+        description:
+          "Convertissez une adresse MAC ou une liste aux formats avec deux-points, tirets, points Cisco ou hexadécimal sans séparateur. Choisissez les majuscules ou minuscules, puis copiez ou téléchargez le résultat.",
+      },
+      he: {
+        name: "עיצוב כתובות MAC",
+        description:
+          "המירו כתובת MAC אחת או רשימה לפורמט עם נקודתיים, מקפים, נקודות Cisco או ללא מפרידים. בחרו אותיות גדולות או קטנות והעתיקו או הורידו את התוצאות.",
+      },
+      hi: {
+        name: "MAC पता फ़ॉर्मैटर",
+        description:
+          "एक MAC पते या सूची को कोलन, हाइफ़न, Cisco बिंदु या बिना विभाजक वाले हेक्स फ़ॉर्मैट में बदलें। बड़े या छोटे अक्षर चुनें, फिर नतीजे कॉपी या डाउनलोड करें।",
+      },
+      id: {
+        name: "Pemformat alamat MAC",
+        description:
+          "Ubah satu atau beberapa alamat MAC ke format titik dua, tanda hubung, titik Cisco, atau heksadesimal tanpa pemisah. Pilih huruf besar atau kecil, lalu salin atau unduh hasilnya.",
+      },
+      it: {
+        name: "Formatta indirizzi MAC",
+        description:
+          "Converti un indirizzo MAC o un elenco nei formati con due punti, trattini, punti Cisco o esadecimale senza separatori. Scegli maiuscole o minuscole, poi copia o scarica i risultati.",
+      },
+      ja: {
+        name: "MAC アドレス形式変換",
+        description:
+          "MAC アドレスを 1 件またはまとめて、コロン、ハイフン、Cisco ドット区切り、区切りなしの 16 進数形式に変換します。大文字か小文字を選び、結果をコピーまたはダウンロードできます。",
+      },
+      ko: {
+        name: "MAC 주소 형식 변환",
+        description:
+          "하나 또는 여러 MAC 주소를 콜론, 하이픈, Cisco 점 구분 및 구분자 없는 16진수 형식으로 변환합니다. 대문자 또는 소문자를 선택한 다음 결과를 복사하거나 다운로드하세요.",
+      },
+      ms: {
+        name: "Pemformat Alamat MAC",
+        description:
+          "Tukar satu atau senarai alamat MAC kepada format titik bertindih, sempang, titik Cisco atau heksadesimal tanpa pemisah. Pilih huruf besar atau kecil, kemudian salin atau muat turun hasilnya.",
+      },
+      nl: {
+        name: "MAC-adressen opmaken",
+        description:
+          "Zet één MAC-adres of een lijst om naar formaten met dubbele punten, koppeltekens, Cisco-punten of hexadecimaal zonder scheidingstekens. Kies hoofdletters of kleine letters en kopieer of download het resultaat.",
+      },
+      no: {
+        name: "Formater MAC-adresser",
+        description:
+          "Konverter én MAC-adresse eller en liste til format med kolon, bindestrek, Cisco-punktum eller heksadesimale tegn uten skilletegn. Velg store eller små bokstaver og kopier eller last ned resultatene.",
+      },
+      pl: {
+        name: "Formatowanie adresów MAC",
+        description:
+          "Konwertuj jeden adres MAC lub listę na format z dwukropkami, łącznikami, kropkami Cisco lub bez separatorów. Wybierz wielkie lub małe litery, a następnie skopiuj albo pobierz wyniki.",
+      },
+      pt: {
+        name: "Formatador de endereços MAC",
+        description:
+          "Converta um endereço MAC ou uma lista para formatos com dois-pontos, hífens, pontos Cisco ou hexadecimal sem separadores. Escolha maiúsculas ou minúsculas e copie ou baixe os resultados.",
+      },
+      ru: {
+        name: "Форматирование MAC-адресов",
+        description:
+          "Преобразуйте один MAC-адрес или список в формат с двоеточиями, дефисами, точками Cisco или без разделителей. Выберите регистр букв, затем скопируйте или скачайте результат.",
+      },
+      sv: {
+        name: "Formatera MAC-adresser",
+        description:
+          "Konvertera en MAC-adress eller en lista till format med kolon, bindestreck, Cisco-punkter eller hexadecimal text utan avgränsare. Välj versaler eller gemener och kopiera eller ladda ner resultatet.",
+      },
+      th: {
+        name: "แปลงรูปแบบที่อยู่ MAC",
+        description:
+          "แปลงที่อยู่ MAC หนึ่งรายการหรือหลายรายการเป็นรูปแบบโคลอน ขีดกลาง จุดแบบ Cisco หรือเลขฐานสิบหกที่ไม่มีตัวคั่น เลือกตัวพิมพ์ใหญ่หรือเล็ก แล้วคัดลอกหรือดาวน์โหลดผลลัพธ์",
+      },
+      tr: {
+        name: "MAC Adresi Biçimlendirme",
+        description:
+          "Bir MAC adresini veya listeyi iki nokta, tire, Cisco noktalı ya da ayraçsız onaltılık biçime dönüştürün. Büyük veya küçük harf seçip sonuçları kopyalayın ya da indirin.",
+      },
+      vi: {
+        name: "Định dạng địa chỉ MAC",
+        description:
+          "Chuyển một hoặc nhiều địa chỉ MAC sang dạng dấu hai chấm, dấu gạch nối, dấu chấm Cisco hoặc hệ thập lục phân không có dấu phân cách. Chọn chữ hoa hoặc chữ thường, rồi sao chép hoặc tải kết quả.",
+      },
+      "zh-CN": {
+        name: "MAC 地址格式转换",
+        description:
+          "在冒号、连字符、Cisco 点分和纯十六进制格式之间转换单个或多个 MAC 地址。选择大写或小写，然后复制或下载结果。",
+      },
+      "zh-TW": {
+        name: "MAC 位址格式轉換",
+        description:
+          "將單一或多個 MAC 位址轉換為冒號、連字號、Cisco 點分或純十六進位格式。選擇大寫或小寫，再複製或下載結果。",
+      },
+    },
+    relatedGroups: ["mac-address-lookup"],
+    relatedTools: [
+      "mac-address-lookup",
+      "mac-address-to-ipv6-link-local-address-converter",
+      "mac-address-block-lookup",
+    ],
+  },
+  {
     slug: "mac-address-lookup",
     category: "network",
     icon: "network",
@@ -299832,6 +299971,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["mac-address-lookup"],
     relatedTools: ["mac-address-lookup", "mac-address-vendor-lookup"],
+  },
+  "mac-address-formatter": {
+    slug: "mac-address-formatter",
+    category: "network",
+    icon: "network",
+    tags: [
+      "MAC address",
+      "MAC address format converter",
+      "Cisco",
+      "hexadecimal",
+      "colon",
+      "hyphen",
+      "dotted",
+      "batch",
+      "48-bit",
+    ],
+    locales: {
+      ar: {
+        name: "تنسيق عناوين MAC",
+        description:
+          "حوّل عنوان MAC واحدًا أو قائمة إلى صيغة النقطتين أو الشرطات أو نقاط Cisco أو الصيغة الست عشرية دون فواصل. اختر الأحرف الكبيرة أو الصغيرة، ثم انسخ النتائج أو نزّلها.",
+      },
+      de: {
+        name: "MAC-Adressen formatieren",
+        description:
+          "Konvertieren Sie eine oder mehrere MAC-Adressen in Formate mit Doppelpunkten, Bindestrichen, Cisco-Punkten oder ohne Trennzeichen. Wählen Sie Groß- oder Kleinbuchstaben und kopieren oder laden Sie das Ergebnis herunter.",
+      },
+      en: {
+        name: "MAC Address Formatter",
+        description:
+          "Convert one MAC address or a list between colon, hyphen, Cisco dotted and plain hex formats. Choose uppercase or lowercase, then copy or download the results.",
+      },
+      es: {
+        name: "Formateador de direcciones MAC",
+        description:
+          "Convierte una dirección MAC o una lista a formatos con dos puntos, guiones, puntos Cisco o hexadecimal sin separadores. Elige mayúsculas o minúsculas y copia o descarga los resultados.",
+      },
+      fr: {
+        name: "Formater des adresses MAC",
+        description:
+          "Convertissez une adresse MAC ou une liste aux formats avec deux-points, tirets, points Cisco ou hexadécimal sans séparateur. Choisissez les majuscules ou minuscules, puis copiez ou téléchargez le résultat.",
+      },
+      he: {
+        name: "עיצוב כתובות MAC",
+        description:
+          "המירו כתובת MAC אחת או רשימה לפורמט עם נקודתיים, מקפים, נקודות Cisco או ללא מפרידים. בחרו אותיות גדולות או קטנות והעתיקו או הורידו את התוצאות.",
+      },
+      hi: {
+        name: "MAC पता फ़ॉर्मैटर",
+        description:
+          "एक MAC पते या सूची को कोलन, हाइफ़न, Cisco बिंदु या बिना विभाजक वाले हेक्स फ़ॉर्मैट में बदलें। बड़े या छोटे अक्षर चुनें, फिर नतीजे कॉपी या डाउनलोड करें।",
+      },
+      id: {
+        name: "Pemformat alamat MAC",
+        description:
+          "Ubah satu atau beberapa alamat MAC ke format titik dua, tanda hubung, titik Cisco, atau heksadesimal tanpa pemisah. Pilih huruf besar atau kecil, lalu salin atau unduh hasilnya.",
+      },
+      it: {
+        name: "Formatta indirizzi MAC",
+        description:
+          "Converti un indirizzo MAC o un elenco nei formati con due punti, trattini, punti Cisco o esadecimale senza separatori. Scegli maiuscole o minuscole, poi copia o scarica i risultati.",
+      },
+      ja: {
+        name: "MAC アドレス形式変換",
+        description:
+          "MAC アドレスを 1 件またはまとめて、コロン、ハイフン、Cisco ドット区切り、区切りなしの 16 進数形式に変換します。大文字か小文字を選び、結果をコピーまたはダウンロードできます。",
+      },
+      ko: {
+        name: "MAC 주소 형식 변환",
+        description:
+          "하나 또는 여러 MAC 주소를 콜론, 하이픈, Cisco 점 구분 및 구분자 없는 16진수 형식으로 변환합니다. 대문자 또는 소문자를 선택한 다음 결과를 복사하거나 다운로드하세요.",
+      },
+      ms: {
+        name: "Pemformat Alamat MAC",
+        description:
+          "Tukar satu atau senarai alamat MAC kepada format titik bertindih, sempang, titik Cisco atau heksadesimal tanpa pemisah. Pilih huruf besar atau kecil, kemudian salin atau muat turun hasilnya.",
+      },
+      nl: {
+        name: "MAC-adressen opmaken",
+        description:
+          "Zet één MAC-adres of een lijst om naar formaten met dubbele punten, koppeltekens, Cisco-punten of hexadecimaal zonder scheidingstekens. Kies hoofdletters of kleine letters en kopieer of download het resultaat.",
+      },
+      no: {
+        name: "Formater MAC-adresser",
+        description:
+          "Konverter én MAC-adresse eller en liste til format med kolon, bindestrek, Cisco-punktum eller heksadesimale tegn uten skilletegn. Velg store eller små bokstaver og kopier eller last ned resultatene.",
+      },
+      pl: {
+        name: "Formatowanie adresów MAC",
+        description:
+          "Konwertuj jeden adres MAC lub listę na format z dwukropkami, łącznikami, kropkami Cisco lub bez separatorów. Wybierz wielkie lub małe litery, a następnie skopiuj albo pobierz wyniki.",
+      },
+      pt: {
+        name: "Formatador de endereços MAC",
+        description:
+          "Converta um endereço MAC ou uma lista para formatos com dois-pontos, hífens, pontos Cisco ou hexadecimal sem separadores. Escolha maiúsculas ou minúsculas e copie ou baixe os resultados.",
+      },
+      ru: {
+        name: "Форматирование MAC-адресов",
+        description:
+          "Преобразуйте один MAC-адрес или список в формат с двоеточиями, дефисами, точками Cisco или без разделителей. Выберите регистр букв, затем скопируйте или скачайте результат.",
+      },
+      sv: {
+        name: "Formatera MAC-adresser",
+        description:
+          "Konvertera en MAC-adress eller en lista till format med kolon, bindestreck, Cisco-punkter eller hexadecimal text utan avgränsare. Välj versaler eller gemener och kopiera eller ladda ner resultatet.",
+      },
+      th: {
+        name: "แปลงรูปแบบที่อยู่ MAC",
+        description:
+          "แปลงที่อยู่ MAC หนึ่งรายการหรือหลายรายการเป็นรูปแบบโคลอน ขีดกลาง จุดแบบ Cisco หรือเลขฐานสิบหกที่ไม่มีตัวคั่น เลือกตัวพิมพ์ใหญ่หรือเล็ก แล้วคัดลอกหรือดาวน์โหลดผลลัพธ์",
+      },
+      tr: {
+        name: "MAC Adresi Biçimlendirme",
+        description:
+          "Bir MAC adresini veya listeyi iki nokta, tire, Cisco noktalı ya da ayraçsız onaltılık biçime dönüştürün. Büyük veya küçük harf seçip sonuçları kopyalayın ya da indirin.",
+      },
+      vi: {
+        name: "Định dạng địa chỉ MAC",
+        description:
+          "Chuyển một hoặc nhiều địa chỉ MAC sang dạng dấu hai chấm, dấu gạch nối, dấu chấm Cisco hoặc hệ thập lục phân không có dấu phân cách. Chọn chữ hoa hoặc chữ thường, rồi sao chép hoặc tải kết quả.",
+      },
+      "zh-CN": {
+        name: "MAC 地址格式转换",
+        description:
+          "在冒号、连字符、Cisco 点分和纯十六进制格式之间转换单个或多个 MAC 地址。选择大写或小写，然后复制或下载结果。",
+      },
+      "zh-TW": {
+        name: "MAC 位址格式轉換",
+        description:
+          "將單一或多個 MAC 位址轉換為冒號、連字號、Cisco 點分或純十六進位格式。選擇大寫或小寫，再複製或下載結果。",
+      },
+    },
+    relatedGroups: ["mac-address-lookup"],
+    relatedTools: [
+      "mac-address-lookup",
+      "mac-address-to-ipv6-link-local-address-converter",
+      "mac-address-block-lookup",
+    ],
   },
   "mac-address-lookup": {
     slug: "mac-address-lookup",
