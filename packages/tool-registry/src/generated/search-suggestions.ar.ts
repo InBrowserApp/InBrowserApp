@@ -7123,6 +7123,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tcx-viewer",
   },
   {
+    category: "spreadsheet",
+    name: "تحويل محادثة Telegram إلى CSV",
+    slug: "telegram-chat-to-csv-converter",
+  },
+  {
     category: "science",
     name: "حاسبة تكبير التلسكوب",
     slug: "telescope-magnification-calculator",

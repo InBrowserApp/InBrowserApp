@@ -1431,6 +1431,7 @@
     "@tool/tap-drill-size-calculator": "workspace:*",
     "@tool/tcx-to-csv-converter": "workspace:*",
     "@tool/tcx-viewer": "workspace:*",
+    "@tool/telegram-chat-to-csv-converter": "workspace:*",
     "@tool/telescope-magnification-calculator": "workspace:*",
     "@tool/telling-time-worksheet-generator": "workspace:*",
     "@tool/tennis-scoreboard": "workspace:*",

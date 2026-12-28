@@ -7123,6 +7123,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tcx-viewer",
   },
   {
+    category: "spreadsheet",
+    name: "Telegram 채팅을 CSV로 변환",
+    slug: "telegram-chat-to-csv-converter",
+  },
+  {
     category: "science",
     name: "망원경 배율 계산기",
     slug: "telescope-magnification-calculator",

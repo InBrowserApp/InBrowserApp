@@ -1865,6 +1865,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/tap-drill-size-calculator/page"),
   "tcx-to-csv-converter": () => import("@tool/tcx-to-csv-converter/page"),
   "tcx-viewer": () => import("@tool/tcx-viewer/page"),
+  "telegram-chat-to-csv-converter": () =>
+    import("@tool/telegram-chat-to-csv-converter/page"),
   "telescope-magnification-calculator": () =>
     import("@tool/telescope-magnification-calculator/page"),
   "telling-time-worksheet-generator": () =>

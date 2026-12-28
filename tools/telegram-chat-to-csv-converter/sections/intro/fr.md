@@ -1,6 +1,6 @@
 ## Comment exporter une discussion Telegram en CSV ?
 
-Dans Telegram Desktop, ouvrez la discussion, cliquez sur les trois points et choisissez **Exporter l’historique de la discussion**. Sélectionnez le format JSON. Si vous ne souhaitez garder que les messages, décochez les médias. Ouvrez ici le fichier `result.json` obtenu.
+Dans Telegram Desktop, ouvrez la discussion, cliquez sur les trois points et choisissez **Exporter l’historique**. Sélectionnez le format JSON. Si vous ne souhaitez garder que les messages, décochez les médias. Ouvrez ici le fichier `result.json` obtenu.
 
 Si l’export du compte contient plusieurs discussions dans `chats.list`, sélectionnez-en une. Seule cette discussion apparaît dans l’aperçu et le fichier téléchargé. Ouvrez le CSV encodé en UTF-8 dans l’[éditeur CSV](/fr/tools/csv-editor/) ou [convertissez-le en fichier Excel](/fr/tools/csv-to-xlsx-converter/).
 

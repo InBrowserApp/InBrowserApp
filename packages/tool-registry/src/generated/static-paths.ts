@@ -131010,6 +131010,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "telegram-chat-to-csv-converter",
+    language: "ar",
+  },
+  {
+    slug: "telegram-chat-to-csv-converter",
+    language: "de",
+  },
+  {
+    slug: "telegram-chat-to-csv-converter",
+    language: "en",
+  },
+  {
+    slug: "telegram-chat-to-csv-converter",
+    language: "es",
+  },
+  {
+    slug: "telegram-chat-to-csv-converter",
+    language: "fr",
+  },
+  {
+    slug: "telegram-chat-to-csv-converter",
+    language: "he",
+  },
+  {
+    slug: "telegram-chat-to-csv-converter",
+    language: "hi",
+  },
+  {
+    slug: "telegram-chat-to-csv-converter",
+    language: "id",
+  },
+  {
+    slug: "telegram-chat-to-csv-converter",
+    language: "it",
+  },
+  {
+    slug: "telegram-chat-to-csv-converter",
+    language: "ja",
+  },
+  {
+    slug: "telegram-chat-to-csv-converter",
+    language: "ko",
+  },
+  {
+    slug: "telegram-chat-to-csv-converter",
+    language: "ms",
+  },
+  {
+    slug: "telegram-chat-to-csv-converter",
+    language: "nl",
+  },
+  {
+    slug: "telegram-chat-to-csv-converter",
+    language: "no",
+  },
+  {
+    slug: "telegram-chat-to-csv-converter",
+    language: "pl",
+  },
+  {
+    slug: "telegram-chat-to-csv-converter",
+    language: "pt",
+  },
+  {
+    slug: "telegram-chat-to-csv-converter",
+    language: "ru",
+  },
+  {
+    slug: "telegram-chat-to-csv-converter",
+    language: "sv",
+  },
+  {
+    slug: "telegram-chat-to-csv-converter",
+    language: "th",
+  },
+  {
+    slug: "telegram-chat-to-csv-converter",
+    language: "tr",
+  },
+  {
+    slug: "telegram-chat-to-csv-converter",
+    language: "vi",
+  },
+  {
+    slug: "telegram-chat-to-csv-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "telegram-chat-to-csv-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "telescope-magnification-calculator",
     language: "ar",
   },

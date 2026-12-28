@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển cuộc trò chuyện Telegram sang CSV",
+  "description": "Chuyển result.json từ Telegram Desktop sang CSV cho Excel. Chọn cuộc trò chuyện, xem trước tin nhắn và xử lý người gửi, ngày, phản hồi cùng đường dẫn tệp ngay trong trình duyệt."
+}

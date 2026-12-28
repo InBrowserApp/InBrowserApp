@@ -1,6 +1,6 @@
 ## 如何将 Telegram 聊天记录导出为 CSV？
 
-在 Telegram 桌面版中打开会话，点击右上角的三点菜单，选择**导出聊天记录**，格式选 JSON。如果只要消息文字，可以取消勾选媒体文件。导出完成后，在这里打开 `result.json`。
+在 Telegram 桌面版中打开会话，点击右上角的三点菜单，选择**导出历史记录**，格式选 JSON。如果只要消息文字，可以取消勾选媒体文件。导出完成后，在这里打开 `result.json`。
 
 如果账号导出文件的 `chats.list` 中有多个会话，请先选择一个。预览和下载都只包含所选会话。你可以用 [CSV 编辑器](/zh-CN/tools/csv-editor/) 打开生成的 UTF-8 文件，或将 [CSV 转为 Excel](/zh-CN/tools/csv-to-xlsx-converter/)。
 
