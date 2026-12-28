@@ -41,7 +41,12 @@ function collect(root: Element, part: string, add: (change: Change) => void) {
   const ns = root.namespaceURI
   let number = 0
   function visit(el: Element, paragraph: number, current?: Change) {
-    if (el.localName === "Fallback" && el.namespaceURI === "http://schemas.openxmlformats.org/markup-compatibility/2006") return
+    if (
+      el.localName === "Fallback" &&
+      el.namespaceURI ===
+        "http://schemas.openxmlformats.org/markup-compatibility/2006"
+    )
+      return
     if (el.namespaceURI === ns) {
       const kind = el.localName
       switch (kind) {
@@ -58,7 +63,10 @@ function collect(root: Element, part: string, add: (change: Change) => void) {
         case "moveFrom":
         case "moveTo": {
           const change = {
-            kind, part, paragraph, text: "",
+            kind,
+            part,
+            paragraph,
+            text: "",
             author: el.getAttributeNS(ns, "author") ?? "",
             date: el.getAttributeNS(ns, "date") ?? "",
           } satisfies Change
@@ -125,7 +133,11 @@ export async function extract(
         if (queue.size > 256) return "limit"
       }
       collect(node, part, (change) => {
-        remaining -= part.length + change.author.length + change.date.length + change.text.length
+        remaining -=
+          part.length +
+          change.author.length +
+          change.date.length +
+          change.text.length
         if (changes.length >= 10000 || remaining < 0) throw limit
         changes.push(change)
       })

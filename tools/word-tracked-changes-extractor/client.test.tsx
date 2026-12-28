@@ -29,13 +29,20 @@ function setup() {
 }
 const click = (name: string) =>
   fireEvent.click(screen.getByRole("button", { name }))
-const note = {author:"A",date:"",kind:"ins" as const,text:"Hi",part:"word/document.xml",paragraph:3}
+const note = {
+  author: "A",
+  date: "",
+  kind: "ins" as const,
+  text: "Hi",
+  part: "word/document.xml",
+  paragraph: 3,
+}
 it("exports all matching rows with protected cells and searches revision text", async () => {
   const writeText = vi.fn()
   vi.stubGlobal("navigator", { clipboard: { writeText } })
   open.mockResolvedValueOnce([
     ...Array(50).fill(note),
-    { ...note, kind:"del", author:"@Ada", text:"=30 days" },
+    { ...note, kind: "del", author: "@Ada", text: "=30 days" },
   ])
   const choose = setup()
   choose()
@@ -53,7 +60,12 @@ it("exports all matching rows with protected cells and searches revision text", 
   const [blob, name] = vi.mocked(downloadBlob).mock.calls[0]!
   expect(name).toBe("review-changes.csv")
   expect(readCsvRows(await blob.text())[1]).toEqual([
-    m.del,"'=30 days","'@Ada","",note.part,"3",
+    m.del,
+    "'=30 days",
+    "'@Ada",
+    "",
+    note.part,
+    "3",
   ])
   fireEvent.change(search, { target: { value: "none" } })
   screen.getByText(m.none)

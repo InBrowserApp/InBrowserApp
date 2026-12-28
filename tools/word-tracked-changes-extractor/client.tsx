@@ -13,6 +13,7 @@ export type Messages = typeof english
 type Props = { lang: string; messages: Messages }
 const button = "h-auto min-h-11 max-w-full whitespace-normal"
 export default function Client({ lang, messages: m }: Props) {
+  const picker = useRef<HTMLButtonElement>(null)
   const active = useRef<AbortController>(null)
   const [source, setSource] = useState<{ name: string; result?: Result }>()
   useEffect(() => () => active.current?.abort(), [])
@@ -30,6 +31,11 @@ export default function Client({ lang, messages: m }: Props) {
       if (!controller.signal.aborted) setSource({ name, result: "failed" })
     }
   }
+  function clear() {
+    active.current?.abort()
+    setSource(undefined)
+    picker.current?.focus()
+  }
   const result = source?.result
   return (
     <div
@@ -37,6 +43,7 @@ export default function Client({ lang, messages: m }: Props) {
       data-suppress-language-suggestion={!!source || undefined}
     >
       <FileDropPicker
+        buttonRef={picker}
         compactName
         name={source?.name ?? ""}
         onFile={open}
@@ -45,8 +52,18 @@ export default function Client({ lang, messages: m }: Props) {
         labels={m}
         icon={FileText}
       />
-      <p className="text-center text-sm text-muted-foreground">{m.hint}</p>
-      {source?.result && <Button variant="outline" className={button+" justify-self-center"} onClick={()=>setSource(undefined)}>{m.clear}</Button>}
+      {!source && (
+        <p className="text-center text-sm text-muted-foreground">{m.hint}</p>
+      )}
+      {result && (typeof result === "string" || !result.length) && (
+        <Button
+          variant="outline"
+          className={button + " justify-self-center"}
+          onClick={clear}
+        >
+          {m.clear}
+        </Button>
+      )}
       {source &&
         (!result ? (
           <div className="flex flex-wrap items-center justify-center gap-3">
@@ -54,14 +71,7 @@ export default function Client({ lang, messages: m }: Props) {
               <LoaderCircle className="size-4 motion-safe:animate-spin" />
               {m.busy}
             </span>
-            <Button
-              variant="outline"
-              className={button}
-              onClick={() => {
-                active.current?.abort()
-                setSource(undefined)
-              }}
-            >
+            <Button variant="outline" className={button} onClick={clear}>
               {m.cancel}
             </Button>
           </div>
@@ -70,7 +80,13 @@ export default function Client({ lang, messages: m }: Props) {
             {m[result]}
           </p>
         ) : result.length ? (
-          <List changes={result} name={source.name} messages={m} lang={lang} />
+          <List
+            clear={clear}
+            changes={result}
+            name={source.name}
+            messages={m}
+            lang={lang}
+          />
         ) : (
           <p role="status" className="text-sm">
             {m.empty}
@@ -81,11 +97,12 @@ export default function Client({ lang, messages: m }: Props) {
 }
 const batchSize = 50
 function List({
+  clear,
   changes,
   name,
   messages: m,
   lang,
-}: Props & { changes: Change[]; name: string }) {
+}: Props & { changes: Change[]; name: string; clear: () => void }) {
   const [search, setSearch] = useState("")
   const [shown, setShown] = useState(batchSize)
   const matches = useMemo(() => {
@@ -101,7 +118,11 @@ function List({
   function download() {
     const { csv } = csvPreview([
       [m.type, m.text, m.author, m.date, m.part, m.paragraph],
-      ...matches.map((n) => [m[n.kind], n.text, n.author, n.date, n.part, String(n.paragraph)].map(guardCsvDelimiters)),
+      ...matches.map((n) =>
+        [m[n.kind], n.text, n.author, n.date, n.part, String(n.paragraph)].map(
+          guardCsvDelimiters
+        )
+      ),
     ])
     const filename = fitDownloadName(
       (name.replace(/\.docx$/i, "") || "docx") + "-changes.csv"
@@ -121,6 +142,9 @@ function List({
           </bdi>
         </h2>
         <div className="flex flex-wrap items-center gap-2">
+          <Button className={button} variant="ghost" onClick={clear}>
+            {m.clear}
+          </Button>
           <ToolCopyButton
             key={search}
             disabled={!matches.length}
@@ -129,7 +153,15 @@ function List({
               matches
                 .map(
                   (n) =>
-                    [m[n.kind], n.author, n.date, n.part, m.paragraph+" "+n.paragraph].filter(Boolean).join(" · ") +
+                    [
+                      m[n.kind],
+                      n.author,
+                      n.date,
+                      n.part,
+                      m.paragraph + " " + n.paragraph,
+                    ]
+                      .filter(Boolean)
+                      .join(" · ") +
                     "\n" +
                     n.text
                 )
@@ -152,6 +184,8 @@ function List({
       <label className="grid min-w-0 gap-1.5 text-sm font-medium">
         {m.search}
         <Input
+          autoComplete="off"
+          spellCheck={false}
           type="search"
           className="h-11"
           value={search}
@@ -173,7 +207,9 @@ function List({
               className="grid min-w-0 gap-1.5 py-3 first:pt-0 last:pb-0"
             >
               <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-muted-foreground">
-                <span className={`rounded px-2 py-0.5 font-medium ${n.kind === "ins" || n.kind === "moveTo" ? "bg-emerald-500/10 text-emerald-800 dark:text-emerald-300" : "bg-red-500/10 text-red-800 dark:text-red-300"}`}>
+                <span
+                  className={`rounded px-2 py-0.5 font-medium ${n.kind === "ins" || n.kind === "moveTo" ? "bg-emerald-500/10 text-emerald-800 dark:text-emerald-300" : "bg-red-500/10 text-red-800 dark:text-red-300"}`}
+                >
                   {m[n.kind]}
                 </span>
                 {n.author && (
@@ -184,7 +220,10 @@ function List({
               <p dir="auto" className="whitespace-pre-wrap">
                 {n.text}
               </p>
-              <p className="text-xs text-muted-foreground"><bdi dir="ltr">{n.part}</bdi> · {m.paragraph} {count(n.paragraph)}</p>
+              <p className="text-xs text-muted-foreground">
+                <bdi dir="ltr">{n.part}</bdi> · {m.paragraph}{" "}
+                {count(n.paragraph)}
+              </p>
             </li>
           ))}
         </ol>
