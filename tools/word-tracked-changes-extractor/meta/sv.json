@@ -1,0 +1,4 @@
+{
+  "name": "Exportera spårade ändringar från Word",
+  "description": "Hämta spårade ändringar ur en DOCX-fil. Filtrera infogad, borttagen och flyttad text efter författare och exportera till CSV utan att ladda upp dokumentet."
+}

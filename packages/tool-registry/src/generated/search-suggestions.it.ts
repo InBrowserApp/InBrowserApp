@@ -7968,6 +7968,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "word-template-filler",
   },
   {
+    category: "document",
+    name: "Esportare le revisioni di Word",
+    slug: "word-tracked-changes-extractor",
+  },
+  {
     category: "time",
     name: "Calcolatore di ore lavorate",
     slug: "work-hours-calculator",

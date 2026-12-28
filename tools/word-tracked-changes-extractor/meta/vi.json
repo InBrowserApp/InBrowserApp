@@ -1,0 +1,4 @@
+{
+  "name": "Trích xuất thay đổi được theo dõi trong Word",
+  "description": "Trích xuất các thay đổi được theo dõi trong tệp Word DOCX. Tìm văn bản đã chèn, xóa hoặc di chuyển theo người duyệt và xuất CSV mà không tải tệp lên."
+}

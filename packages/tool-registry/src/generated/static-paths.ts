@@ -146558,6 +146558,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "word-tracked-changes-extractor",
+    language: "ar",
+  },
+  {
+    slug: "word-tracked-changes-extractor",
+    language: "de",
+  },
+  {
+    slug: "word-tracked-changes-extractor",
+    language: "en",
+  },
+  {
+    slug: "word-tracked-changes-extractor",
+    language: "es",
+  },
+  {
+    slug: "word-tracked-changes-extractor",
+    language: "fr",
+  },
+  {
+    slug: "word-tracked-changes-extractor",
+    language: "he",
+  },
+  {
+    slug: "word-tracked-changes-extractor",
+    language: "hi",
+  },
+  {
+    slug: "word-tracked-changes-extractor",
+    language: "id",
+  },
+  {
+    slug: "word-tracked-changes-extractor",
+    language: "it",
+  },
+  {
+    slug: "word-tracked-changes-extractor",
+    language: "ja",
+  },
+  {
+    slug: "word-tracked-changes-extractor",
+    language: "ko",
+  },
+  {
+    slug: "word-tracked-changes-extractor",
+    language: "ms",
+  },
+  {
+    slug: "word-tracked-changes-extractor",
+    language: "nl",
+  },
+  {
+    slug: "word-tracked-changes-extractor",
+    language: "no",
+  },
+  {
+    slug: "word-tracked-changes-extractor",
+    language: "pl",
+  },
+  {
+    slug: "word-tracked-changes-extractor",
+    language: "pt",
+  },
+  {
+    slug: "word-tracked-changes-extractor",
+    language: "ru",
+  },
+  {
+    slug: "word-tracked-changes-extractor",
+    language: "sv",
+  },
+  {
+    slug: "word-tracked-changes-extractor",
+    language: "th",
+  },
+  {
+    slug: "word-tracked-changes-extractor",
+    language: "tr",
+  },
+  {
+    slug: "word-tracked-changes-extractor",
+    language: "vi",
+  },
+  {
+    slug: "word-tracked-changes-extractor",
+    language: "zh-CN",
+  },
+  {
+    slug: "word-tracked-changes-extractor",
+    language: "zh-TW",
+  },
+  {
     slug: "work-hours-calculator",
     language: "ar",
   },

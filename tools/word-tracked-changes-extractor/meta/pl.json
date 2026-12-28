@@ -1,0 +1,4 @@
+{
+  "name": "Eksport śledzonych zmian z Worda",
+  "description": "Znajdź tekst wstawiony, usunięty lub przeniesiony przez danego autora w pliku DOCX. Pobierz śledzone zmiany w CSV bez wysyłania pliku na serwer."
+}

@@ -2074,6 +2074,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "word-scramble-maker": () => import("@tool/word-scramble-maker/page"),
   "word-search-maker": () => import("@tool/word-search-maker/page"),
   "word-template-filler": () => import("@tool/word-template-filler/page"),
+  "word-tracked-changes-extractor": () =>
+    import("@tool/word-tracked-changes-extractor/page"),
   "work-hours-calculator": () => import("@tool/work-hours-calculator/page"),
   "world-clock": () => import("@tool/world-clock/page"),
   "wps-to-pdf-converter": () => import("@tool/wps-to-pdf-converter/page"),

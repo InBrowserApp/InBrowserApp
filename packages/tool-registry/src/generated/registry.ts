@@ -214884,6 +214884,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "word-tracked-changes-extractor",
+    category: "document",
+    icon: "file-pen-line",
+    tags: [
+      "Word Track Changes",
+      "DOCX revisions",
+      "extract tracked changes",
+      "export Word changes to Excel",
+      "insertions",
+      "deletions",
+      "redlines",
+      "CSV",
+    ],
+    locales: {
+      ar: {
+        name: "استخراج التغييرات المتعقّبة في Word",
+        description:
+          "استخرج التغييرات المتعقّبة من ملف Word بصيغة DOCX. ابحث عن النص المدرج أو المحذوف أو المنقول حسب المراجع وصدّر التعديلات إلى CSV دون رفع الملف.",
+      },
+      de: {
+        name: "Nachverfolgte Änderungen aus Word exportieren",
+        description:
+          "Nachverfolgte Änderungen in einer DOCX-Datei durchsuchen. Eingefügten, gelöschten und verschobenen Text nach Autor filtern und ohne Upload als CSV exportieren.",
+      },
+      en: {
+        name: "Word Tracked Changes Extractor",
+        description:
+          "Extract tracked changes from a Word DOCX file. Search inserted, deleted and moved text by reviewer and export revisions to CSV without uploading your document.",
+      },
+      es: {
+        name: "Exportar revisiones de Word a CSV",
+        description:
+          "Extrae las revisiones del control de cambios de Word. Filtra el texto insertado, eliminado o movido por autor y descarga un CSV sin subir el archivo DOCX.",
+      },
+      fr: {
+        name: "Exporter les modifications suivies dans Word",
+        description:
+          "Extrayez les révisions d’un fichier Word DOCX. Filtrez les insertions, suppressions et déplacements par auteur et exportez-les en CSV sans envoyer le document.",
+      },
+      he: {
+        name: "חילוץ שינויים מסומנים ב־Word",
+        description:
+          "חלצו שינויים שתועדו במעקב אחר שינויים בקובץ Word מסוג DOCX. חפשו טקסט שנוסף, נמחק או הועבר לפי שם העורך וייצאו את הרשימה ל־CSV בלי להעלות את המסמך.",
+      },
+      hi: {
+        name: "Word में ट्रैक किए गए बदलाव निकालें",
+        description:
+          "Word की DOCX फ़ाइल में ट्रैक किए गए बदलाव निकालें। समीक्षक के नाम से जोड़ा, हटाया या दूसरी जगह भेजा गया टेक्स्ट खोजें और बिना अपलोड किए CSV डाउनलोड करें।",
+      },
+      id: {
+        name: "Ekstrak perubahan terlacak di Word",
+        description:
+          "Ekstrak perubahan yang dilacak di DOCX. Cari teks yang disisipkan, dihapus, atau dipindahkan menurut peninjau dan ekspor ke CSV tanpa mengunggah file.",
+      },
+      it: {
+        name: "Esportare le revisioni di Word",
+        description:
+          "Estrai le revisioni da un documento Word DOCX. Filtra il testo inserito, eliminato o spostato per autore ed esportalo in CSV senza caricare il file online.",
+      },
+      ja: {
+        name: "Wordの変更履歴を抽出",
+        description:
+          "WordのDOCXファイルから変更履歴を抽出します。挿入、削除、移動した文字列を校閲者別に検索し、該当する変更をCSVで保存できます。文書のアップロードは不要です。",
+      },
+      ko: {
+        name: "Word 변경 내용 추출기",
+        description:
+          "Word DOCX 문서에서 추적된 변경 내용을 추출하세요. 검토자별로 삽입, 삭제, 이동한 텍스트를 검색하고 문서를 업로드하지 않고도 결과를 CSV로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Ekstrak perubahan yang dijejak dalam Word",
+        description:
+          "Ekstrak perubahan yang dijejak dalam DOCX. Cari teks yang disisipkan, dipadam atau dialihkan mengikut penyemak dan eksport CSV tanpa memuat naik fail.",
+      },
+      nl: {
+        name: "Bijgehouden wijzigingen uit Word exporteren",
+        description:
+          "Doorzoek bijgehouden wijzigingen in een Word-document. Filter ingevoegde, verwijderde en verplaatste tekst op auteur en exporteer naar CSV zonder upload.",
+      },
+      no: {
+        name: "Eksporter sporede endringer fra Word",
+        description:
+          "Hent sporede endringer fra en DOCX-fil. Filtrer innsatt, slettet og flyttet tekst etter forfatter og eksporter til CSV uten å laste opp dokumentet.",
+      },
+      pl: {
+        name: "Eksport śledzonych zmian z Worda",
+        description:
+          "Znajdź tekst wstawiony, usunięty lub przeniesiony przez danego autora w pliku DOCX. Pobierz śledzone zmiany w CSV bez wysyłania pliku na serwer.",
+      },
+      pt: {
+        name: "Exportar alterações controladas do Word",
+        description:
+          "Extraia as revisões de um DOCX do Word. Filtre o texto inserido, excluído ou movido por autor e baixe um CSV sem enviar o documento a um servidor.",
+      },
+      ru: {
+        name: "Извлечение исправлений из Word",
+        description:
+          "Найдите вставки, удаления и перемещения текста в DOCX по автору правок. Выгрузите исправления Word в CSV без отправки документа на сервер.",
+      },
+      sv: {
+        name: "Exportera spårade ändringar från Word",
+        description:
+          "Hämta spårade ändringar ur en DOCX-fil. Filtrera infogad, borttagen och flyttad text efter författare och exportera till CSV utan att ladda upp dokumentet.",
+      },
+      th: {
+        name: "ดึงรายการเปลี่ยนแปลงที่ติดตามใน Word",
+        description:
+          "ดึงรายการแก้ไขที่ติดตามในไฟล์ Word DOCX ค้นหาข้อความที่แทรก ลบ หรือย้ายตามชื่อผู้ตรวจทาน แล้วส่งออกเป็น CSV โดยไม่ต้องอัปโหลดเอกสาร",
+      },
+      tr: {
+        name: "Word’de izlenen değişiklikleri dışa aktarma",
+        description:
+          "Word DOCX dosyasında kimin hangi metni eklediğini, sildiğini veya taşıdığını bulun. Belgenizi yüklemeden izlenen değişiklikleri CSV olarak indirin.",
+      },
+      vi: {
+        name: "Trích xuất thay đổi được theo dõi trong Word",
+        description:
+          "Trích xuất các thay đổi được theo dõi trong tệp Word DOCX. Tìm văn bản đã chèn, xóa hoặc di chuyển theo người duyệt và xuất CSV mà không tải tệp lên.",
+      },
+      "zh-CN": {
+        name: "Word 修订记录提取器",
+        description:
+          "从 Word DOCX 文档中提取修订记录。按审阅者查找插入、删除和移动的文字，将匹配的修订导出为 CSV，无需上传文档。",
+      },
+      "zh-TW": {
+        name: "Word 修訂記錄擷取工具",
+        description:
+          "擷取 Word DOCX 文件中的追蹤修訂記錄。依校閱者搜尋插入、刪除或移動的文字，將符合條件的修訂匯出為 CSV，無須上傳文件。",
+      },
+    },
+    relatedGroups: ["word-document"],
+    relatedTools: [
+      "word-comment-extractor",
+      "compare-word-documents",
+      "word-document-cleaner",
+      "csv-editor",
+    ],
+  },
+  {
     slug: "work-hours-calculator",
     category: "time",
     icon: "calendar-days",
@@ -433785,6 +433924,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "microsoft-word-viewer",
       "compare-word-documents",
       "csv-to-xlsx-converter",
+    ],
+  },
+  "word-tracked-changes-extractor": {
+    slug: "word-tracked-changes-extractor",
+    category: "document",
+    icon: "file-pen-line",
+    tags: [
+      "Word Track Changes",
+      "DOCX revisions",
+      "extract tracked changes",
+      "export Word changes to Excel",
+      "insertions",
+      "deletions",
+      "redlines",
+      "CSV",
+    ],
+    locales: {
+      ar: {
+        name: "استخراج التغييرات المتعقّبة في Word",
+        description:
+          "استخرج التغييرات المتعقّبة من ملف Word بصيغة DOCX. ابحث عن النص المدرج أو المحذوف أو المنقول حسب المراجع وصدّر التعديلات إلى CSV دون رفع الملف.",
+      },
+      de: {
+        name: "Nachverfolgte Änderungen aus Word exportieren",
+        description:
+          "Nachverfolgte Änderungen in einer DOCX-Datei durchsuchen. Eingefügten, gelöschten und verschobenen Text nach Autor filtern und ohne Upload als CSV exportieren.",
+      },
+      en: {
+        name: "Word Tracked Changes Extractor",
+        description:
+          "Extract tracked changes from a Word DOCX file. Search inserted, deleted and moved text by reviewer and export revisions to CSV without uploading your document.",
+      },
+      es: {
+        name: "Exportar revisiones de Word a CSV",
+        description:
+          "Extrae las revisiones del control de cambios de Word. Filtra el texto insertado, eliminado o movido por autor y descarga un CSV sin subir el archivo DOCX.",
+      },
+      fr: {
+        name: "Exporter les modifications suivies dans Word",
+        description:
+          "Extrayez les révisions d’un fichier Word DOCX. Filtrez les insertions, suppressions et déplacements par auteur et exportez-les en CSV sans envoyer le document.",
+      },
+      he: {
+        name: "חילוץ שינויים מסומנים ב־Word",
+        description:
+          "חלצו שינויים שתועדו במעקב אחר שינויים בקובץ Word מסוג DOCX. חפשו טקסט שנוסף, נמחק או הועבר לפי שם העורך וייצאו את הרשימה ל־CSV בלי להעלות את המסמך.",
+      },
+      hi: {
+        name: "Word में ट्रैक किए गए बदलाव निकालें",
+        description:
+          "Word की DOCX फ़ाइल में ट्रैक किए गए बदलाव निकालें। समीक्षक के नाम से जोड़ा, हटाया या दूसरी जगह भेजा गया टेक्स्ट खोजें और बिना अपलोड किए CSV डाउनलोड करें।",
+      },
+      id: {
+        name: "Ekstrak perubahan terlacak di Word",
+        description:
+          "Ekstrak perubahan yang dilacak di DOCX. Cari teks yang disisipkan, dihapus, atau dipindahkan menurut peninjau dan ekspor ke CSV tanpa mengunggah file.",
+      },
+      it: {
+        name: "Esportare le revisioni di Word",
+        description:
+          "Estrai le revisioni da un documento Word DOCX. Filtra il testo inserito, eliminato o spostato per autore ed esportalo in CSV senza caricare il file online.",
+      },
+      ja: {
+        name: "Wordの変更履歴を抽出",
+        description:
+          "WordのDOCXファイルから変更履歴を抽出します。挿入、削除、移動した文字列を校閲者別に検索し、該当する変更をCSVで保存できます。文書のアップロードは不要です。",
+      },
+      ko: {
+        name: "Word 변경 내용 추출기",
+        description:
+          "Word DOCX 문서에서 추적된 변경 내용을 추출하세요. 검토자별로 삽입, 삭제, 이동한 텍스트를 검색하고 문서를 업로드하지 않고도 결과를 CSV로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Ekstrak perubahan yang dijejak dalam Word",
+        description:
+          "Ekstrak perubahan yang dijejak dalam DOCX. Cari teks yang disisipkan, dipadam atau dialihkan mengikut penyemak dan eksport CSV tanpa memuat naik fail.",
+      },
+      nl: {
+        name: "Bijgehouden wijzigingen uit Word exporteren",
+        description:
+          "Doorzoek bijgehouden wijzigingen in een Word-document. Filter ingevoegde, verwijderde en verplaatste tekst op auteur en exporteer naar CSV zonder upload.",
+      },
+      no: {
+        name: "Eksporter sporede endringer fra Word",
+        description:
+          "Hent sporede endringer fra en DOCX-fil. Filtrer innsatt, slettet og flyttet tekst etter forfatter og eksporter til CSV uten å laste opp dokumentet.",
+      },
+      pl: {
+        name: "Eksport śledzonych zmian z Worda",
+        description:
+          "Znajdź tekst wstawiony, usunięty lub przeniesiony przez danego autora w pliku DOCX. Pobierz śledzone zmiany w CSV bez wysyłania pliku na serwer.",
+      },
+      pt: {
+        name: "Exportar alterações controladas do Word",
+        description:
+          "Extraia as revisões de um DOCX do Word. Filtre o texto inserido, excluído ou movido por autor e baixe um CSV sem enviar o documento a um servidor.",
+      },
+      ru: {
+        name: "Извлечение исправлений из Word",
+        description:
+          "Найдите вставки, удаления и перемещения текста в DOCX по автору правок. Выгрузите исправления Word в CSV без отправки документа на сервер.",
+      },
+      sv: {
+        name: "Exportera spårade ändringar från Word",
+        description:
+          "Hämta spårade ändringar ur en DOCX-fil. Filtrera infogad, borttagen och flyttad text efter författare och exportera till CSV utan att ladda upp dokumentet.",
+      },
+      th: {
+        name: "ดึงรายการเปลี่ยนแปลงที่ติดตามใน Word",
+        description:
+          "ดึงรายการแก้ไขที่ติดตามในไฟล์ Word DOCX ค้นหาข้อความที่แทรก ลบ หรือย้ายตามชื่อผู้ตรวจทาน แล้วส่งออกเป็น CSV โดยไม่ต้องอัปโหลดเอกสาร",
+      },
+      tr: {
+        name: "Word’de izlenen değişiklikleri dışa aktarma",
+        description:
+          "Word DOCX dosyasında kimin hangi metni eklediğini, sildiğini veya taşıdığını bulun. Belgenizi yüklemeden izlenen değişiklikleri CSV olarak indirin.",
+      },
+      vi: {
+        name: "Trích xuất thay đổi được theo dõi trong Word",
+        description:
+          "Trích xuất các thay đổi được theo dõi trong tệp Word DOCX. Tìm văn bản đã chèn, xóa hoặc di chuyển theo người duyệt và xuất CSV mà không tải tệp lên.",
+      },
+      "zh-CN": {
+        name: "Word 修订记录提取器",
+        description:
+          "从 Word DOCX 文档中提取修订记录。按审阅者查找插入、删除和移动的文字，将匹配的修订导出为 CSV，无需上传文档。",
+      },
+      "zh-TW": {
+        name: "Word 修訂記錄擷取工具",
+        description:
+          "擷取 Word DOCX 文件中的追蹤修訂記錄。依校閱者搜尋插入、刪除或移動的文字，將符合條件的修訂匯出為 CSV，無須上傳文件。",
+      },
+    },
+    relatedGroups: ["word-document"],
+    relatedTools: [
+      "word-comment-extractor",
+      "compare-word-documents",
+      "word-document-cleaner",
+      "csv-editor",
     ],
   },
   "work-hours-calculator": {

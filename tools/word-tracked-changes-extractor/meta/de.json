@@ -1,0 +1,4 @@
+{
+  "name": "Nachverfolgte Änderungen aus Word exportieren",
+  "description": "Nachverfolgte Änderungen in einer DOCX-Datei durchsuchen. Eingefügten, gelöschten und verschobenen Text nach Autor filtern und ohne Upload als CSV exportieren."
+}

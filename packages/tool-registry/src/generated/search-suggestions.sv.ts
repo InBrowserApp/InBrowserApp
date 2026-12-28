@@ -7968,6 +7968,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "word-template-filler",
   },
   {
+    category: "document",
+    name: "Exportera spårade ändringar från Word",
+    slug: "word-tracked-changes-extractor",
+  },
+  {
     category: "time",
     name: "Arbetstidskalkylator",
     slug: "work-hours-calculator",

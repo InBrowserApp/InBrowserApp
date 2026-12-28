@@ -1,0 +1,4 @@
+{
+  "name": "Exportar alterações controladas do Word",
+  "description": "Extraia as revisões de um DOCX do Word. Filtre o texto inserido, excluído ou movido por autor e baixe um CSV sem enviar o documento a um servidor."
+}

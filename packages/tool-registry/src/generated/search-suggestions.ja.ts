@@ -7968,6 +7968,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "word-template-filler",
   },
   {
+    category: "document",
+    name: "Wordの変更履歴を抽出",
+    slug: "word-tracked-changes-extractor",
+  },
+  {
     category: "time",
     name: "勤務時間計算ツール",
     slug: "work-hours-calculator",
