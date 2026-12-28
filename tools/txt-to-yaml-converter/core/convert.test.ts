@@ -47,3 +47,10 @@ test("quotes indented root strings to avoid ambiguous block indentation", () => 
     expect(load(yaml)).toBe(text)
   }
 })
+
+test("quotes date placeholders that other readers may reject as timestamps", () => {
+  for (const text of ["0000-00-00", "2023-02-30"]) {
+    expect(convert(text, "block").yaml).toBe("'" + text + "'\n")
+    expect(convert(text, "list").yaml).toBe("- '" + text + "'\n")
+  }
+})

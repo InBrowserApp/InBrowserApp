@@ -37,7 +37,7 @@ export default function TxtToYamlConverter({
     new TextDecoder("utf-8", { fatal: true }).decode(await file.arrayBuffer())
   )
   const result = useMemo(() => convert(source, mode), [source, mode])
-  const yaml = status ? "" : (result.yaml ?? "")
+  const yaml = status === "reading" ? "" : (result.yaml ?? "")
   const error = status === "reading" ? null : (status ?? result.error)
 
   function edit(text: string, name = filename) {
@@ -104,7 +104,16 @@ export default function TxtToYamlConverter({
           value={source}
           spellCheck={false}
           placeholder={m.paste}
-          onChange={(e) => edit(e.target.value)}
+          onPaste={({ currentTarget: field }) => {
+            if (
+              field.selectionStart === 0 &&
+              field.selectionEnd === source.length
+            )
+              setFilename("text.yaml")
+          }}
+          onChange={(e) =>
+            edit(e.target.value, e.target.value ? filename : "text.yaml")
+          }
         />
         {status === "reading" && <p role="status">{m.reading}</p>}
         {error && (
