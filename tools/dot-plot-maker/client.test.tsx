@@ -98,6 +98,7 @@ test("allows SVG export after a PNG failure", async () => {
 test("asks for unambiguous input when commas could be thousands separators", () => {
   for (const text of ["1,000\n1,000\n2,000", "−５，０００.１", "-1,000,000.5"])
     expect(plot(text, "list", "en")).toBe("grouping")
+  expect(plot("1,00,000\n2,00,000", "list", "hi")).toBe("grouping")
   expect(plot("1,000 1,000", "list", "fr")).toMatchObject({ total: 2 })
   expect(plot("1,2,3", "list", "en")).toMatchObject({ total: 3 })
 })

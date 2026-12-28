@@ -13,7 +13,7 @@ export function plot(text: string, mode: keyof typeof sample, lang: string) {
   if (
     mode === "list" &&
     !decimalComma &&
-    /(?:^|[\s;؛；])[-+−]?\p{Nd}{1,3}(?:[,，]\p{Nd}{3})+(?:[.．]\p{Nd}+)?(?=$|[\s;؛；])/u.test(
+    /(?:^|[\s;؛；])[-+−]?\p{Nd}{1,3}(?:[,，]\p{Nd}{2,3})*[,，]\p{Nd}{3}(?:[.．]\p{Nd}+)?(?=$|[\s;؛；])/u.test(
       text
     )
   )
