@@ -103,9 +103,9 @@ test("uses the first populated chat and keeps same-name chats and contacts isola
     },
   }
   const res = await rows(data)
-  expect(res.index).toBe(1)
+  expect(res.selection?.index).toBe(1)
   expect(res.skipped).toBe(4)
-  expect(res.chats).toEqual([
+  expect(res.selection?.chats).toEqual([
     "1 · saved_messages",
     "2 · Room · 1",
     "3 · Room · 2",
@@ -114,7 +114,7 @@ test("uses the first populated chat and keeps same-name chats and contacts isola
   expect((await rows(data, 2)).preview[0]![2]).toBe("other chat")
   expect(await convert(request(data, 0))).toMatchObject({
     error: "empty",
-    chats: res.chats,
+    selection: { chats: res.selection?.chats },
   })
 })
 test("bounds previews and guards formulas across batches", async () => {
@@ -219,4 +219,58 @@ test("worker delivers the CSV or reports failed delivery", async () => {
   })
   await worker.onmessage({ data })
   expect(postMessage).toHaveBeenLastCalledWith({ error: "error" })
+})
+
+test("preserves nested Telegram blocks, captions and service references without link targets", async () => {
+  const plain = { type: "plain", text: "there" }
+  const rich_message = {
+    blocks: [
+      {
+        type: "paragraph",
+        text: {
+          type: "concat",
+          text: [
+            { type: "plain", text: "Hi " },
+            { type: "url", href: "secret", text: plain },
+          ],
+        },
+      },
+      { type: "list", items: [{ text: plain }] },
+      { type: "photo", caption: { text: plain, credit: { text: "Sam" } } },
+    ],
+  }
+  const res = await rows({
+    messages: [
+      { ...msg, text: undefined, rich_message },
+      ...["", []].map((text) => ({ ...msg, text, text_entities: [plain] })),
+      ...["message_id", "game_message_id", "invoice_message_id"].map(
+        (key, i) => ({
+          id: i + 11,
+          date: "today",
+          type: "service",
+          [key]: i + 1,
+        })
+      ),
+    ],
+  })
+  expect(res.preview.slice(0, 3).map((row) => row[2])).toEqual([
+    "Hi there\nthere\nthere\nSam",
+    "there",
+    "there",
+  ])
+  const csv = await res.file.text()
+  expect(csv).not.toContain("secret")
+  for (let i = 1; i <= 3; i++)
+    expect(csv).toContain("," + (10 + i) + ",service,today,,,,,," + i + ",")
+})
+test("bounds chat options and nested formatting", async () => {
+  const many = Array(10001).fill({ messages: [] })
+  expect(await convert(request({ chats: { list: many } }))).toEqual({
+    error: "large",
+  })
+  let text: unknown = "x"
+  for (let i = 0; i < 100; i++) text = { text }
+  expect(
+    await convert(request({ messages: [{ ...msg, text }] }))
+  ).toMatchObject({ error: "large" })
 })

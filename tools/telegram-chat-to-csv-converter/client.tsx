@@ -16,10 +16,7 @@ export default function TelegramChatToCsv({
   messages: Messages
 }) {
   const [file, setFile] = useState<File>()
-  const [selection, setSelection] = useState<{
-    chats: string[]
-    index: number
-  }>()
+  const [selection, setSelection] = useState<Result["selection"]>()
   const [result, setResult] = useState<Result>()
   const button = useRef<HTMLButtonElement>(null)
   const { run, cancel } = useWorkerTask<Request, Result>(
@@ -37,7 +34,7 @@ export default function TelegramChatToCsv({
     run(
       { file, index },
       (res) => {
-        if (res.chats) setSelection({ chats: res.chats, index: res.index! })
+        setSelection(res.selection)
         setResult(res)
       },
       () => setResult({ error: "error" })

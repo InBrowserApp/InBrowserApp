@@ -2,7 +2,8 @@ import { writeCsv } from "@workspace/record-csv"
 import { guardCsvDelimiters } from "@workspace/record-csv/preview"
 
 export type Request = { file: File; index?: number }
-export type Result = { chats?: string[]; index?: number; skipped?: number } & (
+type Selection = { chats: string[]; index: number }
+export type Result = { selection?: Selection; skipped?: number } & (
   | { error: "large" | "empty" | "error" }
   | { total: number; preview: string[][]; file: Blob; skipped: number }
 )
@@ -25,9 +26,34 @@ function field(value: unknown) {
     ? String(value)
     : ""
 }
-function body(value: unknown) {
-  if (!Array.isArray(value)) return field(value)
-  return value.map((part) => field(object(part) ? part.text : part)).join("")
+// Only walk visible content. Link destinations, old revisions and button actions stay out.
+const contentKeys = [
+  "title",
+  "author",
+  "text",
+  "source",
+  "formula",
+  "block",
+  "blocks",
+  "items",
+  "rows",
+  "cells",
+  "buttons",
+  "caption",
+  "credit",
+]
+function body(value: unknown, depth = 0, separator = ""): string {
+  if (depth > 64) throw new RangeError()
+  if (Array.isArray(value))
+    return value.map((part) => body(part, depth + 1)).join(separator)
+  if (!object(value)) return field(value)
+  const parts: string[] = []
+  for (const key of contentKeys) {
+    if (value[key] === undefined) continue
+    const part = body(value[key], depth + 1, key === "text" ? "" : "\n")
+    if (part) parts.push(part)
+  }
+  return parts.join("\n")
 }
 function shorten(value: string) {
   return value.length > 512
@@ -91,7 +117,8 @@ function exportChat(selected: Chat) {
     }
     const service = item.type === "service"
     const sender = field(service ? item.actor : item.from)
-    const text = body(item.text ?? item.text_entities)
+    const text =
+      body(item.text) || body(item.text_entities) || body(item.rich_message)
     const path = field(item.photo) || field(item.file)
     const action = field(item.action)
     if (total < 10)
@@ -106,7 +133,10 @@ function exportChat(selected: Chat) {
       service ? item.actor_id : item.from_id,
       text,
       action,
-      item.reply_to_message_id,
+      item.reply_to_message_id ??
+        (service
+          ? (item.message_id ?? item.game_message_id ?? item.invoice_message_id)
+          : undefined),
       item.reply_to_peer_id,
       item.media_type,
       path,
@@ -130,7 +160,7 @@ function exportChat(selected: Chat) {
 }
 export async function convert({ file, index }: Request): Promise<Result> {
   if (file.size > limit) return { error: "large" }
-  let chats: string[] | undefined
+  let selection: Selection | undefined
   try {
     const root: unknown = JSON.parse(
       new TextDecoder("utf-8", { fatal: true }).decode(await file.arrayBuffer())
@@ -139,19 +169,21 @@ export async function convert({ file, index }: Request): Promise<Result> {
     const all = chat(root)
       ? [root]
       : list(root.chats).concat(list(root.left_chats))
+    if (all.length > 10000) return { error: "large" }
     index ??= Math.max(
       0,
       all.findIndex((c) => c.messages.length)
     )
     const selected = all[index]
     if (!selected) return { error: "empty" }
-    chats = all.map((c, i) =>
+    const chats = all.map((c, i) =>
       [i + 1, shorten(field(c.name) || field(c.type)), shorten(field(c.id))]
         .filter(Boolean)
         .join(" · ")
     )
-    return { chats, index, ...exportChat(selected) }
+    selection = { chats, index }
+    return { selection, ...exportChat(selected) }
   } catch (e) {
-    return { chats, index, error: e instanceof RangeError ? "large" : "error" }
+    return { selection, error: e instanceof RangeError ? "large" : "error" }
   }
 }
