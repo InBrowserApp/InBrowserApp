@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển dòng thời gian Google Maps sang GPX",
+  "description": "Chuyển Timeline.json hoặc location-history.json sang GPX trong trình duyệt, chọn ngày UTC và giữ các đoạn đường cùng dấu thời gian."
+}

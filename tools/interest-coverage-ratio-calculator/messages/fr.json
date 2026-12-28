@@ -1,0 +1,22 @@
+{
+  "inputs": "Compte de résultat",
+  "ebit": "Résultat avant intérêts et impôts (EBIT)",
+  "interest": "Charges d’intérêts",
+  "target": "Couverture cible (×, facultatif)",
+  "hint": "Utilisez la même période, devise et échelle. Saisissez les intérêts comme charge positive et une perte avec un signe moins.",
+  "invalid": "Saisissez au maximum 15 chiffres sans séparateur de milliers.",
+  "positive": "Saisissez une valeur supérieure à zéro.",
+  "zero": "Sans charges d’intérêts, le ratio n’est pas défini.",
+  "results": "Couverture des intérêts",
+  "ratio": "Ratio de couverture des intérêts",
+  "required": "EBIT nécessaire à l’objectif",
+  "surplus": "EBIT au-dessus de l’objectif",
+  "shortfall": "Manque d’EBIT",
+  "met": "L’EBIT atteint exactement l’objectif.",
+  "empty": "Saisissez l’EBIT et les charges d’intérêts.",
+  "clear": "Effacer",
+  "example": "Charger un exemple",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

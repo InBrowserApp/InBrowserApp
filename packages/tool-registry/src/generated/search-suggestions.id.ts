@@ -283,6 +283,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "app-icon-generator",
   },
   {
+    category: "spreadsheet",
+    name: "Konverter Apple Health ke CSV",
+    slug: "apple-health-to-csv-converter",
+  },
+  {
     category: "finance",
     name: "Kalkulator APY",
     slug: "apy-calculator",
@@ -293,6 +298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aquarium-water-change-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator Jari-jari Busur",
+    slug: "arc-radius-calculator",
+  },
+  {
     category: "developer",
     name: "Penampil Arsip",
     slug: "archive-viewer",
@@ -301,6 +311,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Kalkulator Luas Bangun Datar",
     slug: "area-calculator",
+  },
+  {
+    category: "science",
+    name: "Kalkulator Momen Inersia Penampang",
+    slug: "area-moment-of-inertia-calculator",
   },
   {
     category: "crypto",
@@ -916,6 +931,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Generator Kode QR Massal",
     slug: "bulk-qr-code-generator",
+  },
+  {
+    category: "science",
+    name: "Kalkulator Gaya Apung",
+    slug: "buoyancy-calculator",
   },
   {
     category: "video",
@@ -1658,6 +1678,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-aiken-converter",
   },
   {
+    category: "spreadsheet",
+    name: "Konverter CSV ke Anki",
+    slug: "csv-to-anki-converter",
+  },
+  {
     category: "geo",
     name: "Konverter CSV ke GPX",
     slug: "csv-to-gpx-converter",
@@ -1786,6 +1811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "Optimasi Pemotongan Panel Kayu",
     slug: "cut-list-optimizer",
+  },
+  {
+    category: "math",
+    name: "Kalkulator Daya dan Kecepatan Sepeda",
+    slug: "cycling-power-calculator",
   },
   {
     category: "math",
@@ -2283,6 +2313,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "engine-displacement-calculator",
   },
   {
+    category: "finance",
+    name: "Kalkulator Nilai Perusahaan",
+    slug: "enterprise-value-calculator",
+  },
+  {
     category: "developer",
     name: "Konverter .env",
     slug: "env-converter",
@@ -2431,6 +2466,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Penampil EXIF",
     slug: "exif-viewer",
+  },
+  {
+    category: "math",
+    name: "Kalkulator Nilai Harapan",
+    slug: "expected-value-calculator",
   },
   {
     category: "finance",
@@ -2933,9 +2973,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "google-keep-to-markdown",
   },
   {
+    category: "geo",
+    name: "Konverter Linimasa Google Maps ke GPX",
+    slug: "google-maps-timeline-to-gpx-converter",
+  },
+  {
     category: "web",
     name: "Validator Feed Google Shopping",
     slug: "google-shopping-feed-validator",
+  },
+  {
+    category: "finance",
+    name: "Kalkulator Model Pertumbuhan Gordon",
+    slug: "gordon-growth-model-calculator",
   },
   {
     category: "math",
@@ -3529,6 +3579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Kalkulator Impuls dan Momentum",
+    slug: "impulse-and-momentum-calculator",
+  },
+  {
+    category: "science",
     name: "Kalkulator Bidang Miring",
     slug: "inclined-plane-calculator",
   },
@@ -3541,6 +3596,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "Konversi Intel HEX dan S-record ke BIN",
     slug: "intel-hex-to-bin",
+  },
+  {
+    category: "finance",
+    name: "Kalkulator Rasio Cakupan Bunga",
+    slug: "interest-coverage-ratio-calculator",
   },
   {
     category: "pdf",
@@ -3856,6 +3916,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "Pengonversi JSON → YAML",
     slug: "json-to-yaml-converter",
+  },
+  {
+    category: "developer",
+    name: "Pemeriksa Terjemahan JSON",
+    slug: "json-translation-checker",
   },
   {
     category: "json",
@@ -5111,6 +5176,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "crypto",
     name: "Pemeriksa Kekuatan Kata Sandi",
     slug: "password-strength-checker",
+  },
+  {
+    category: "math",
+    name: "Kalkulator Paving Block",
+    slug: "paver-calculator",
   },
   {
     category: "finance",
@@ -6643,6 +6713,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sms-character-counter",
   },
   {
+    category: "science",
+    name: "Kalkulator Hukum Snellius",
+    slug: "snells-law-calculator",
+  },
+  {
     category: "math",
     name: "Kalkulator Kebutuhan Tanah",
     slug: "soil-calculator",
@@ -6818,6 +6893,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "step-viewer",
   },
   {
+    category: "3d-cad",
+    name: "Kalkulator Langkah per mm",
+    slug: "steps-per-mm-calculator",
+  },
+  {
     category: "math",
     name: "Kalkulator Langkah ke Kilometer dan Mil",
     slug: "steps-to-distance-calculator",
@@ -6944,6 +7024,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator Luas Permukaan",
+    slug: "surface-area-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator Ukuran Sampel Survei",
     slug: "survey-sample-size-calculator",
   },
@@ -7041,6 +7126,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "Penampil TCX dan Konverter ke GPX",
     slug: "tcx-viewer",
+  },
+  {
+    category: "spreadsheet",
+    name: "Konverter Chat Telegram ke CSV",
+    slug: "telegram-chat-to-csv-converter",
   },
   {
     category: "science",
@@ -7726,6 +7816,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "Pembuat Diagram Waterfall",
     slug: "waterfall-chart-maker",
+  },
+  {
+    category: "math",
+    name: "Kalkulator daya per kilogram bersepeda",
+    slug: "watts-per-kg-calculator",
   },
   {
     category: "science",

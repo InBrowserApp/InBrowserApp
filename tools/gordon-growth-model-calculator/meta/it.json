@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del modello di crescita di Gordon",
+  "description": "Stima il valore intrinseco per azione con il modello di sconto dei dividendi a crescita costante. Usa l’ultimo dividendo annuo o il prossimo e confronta il prezzo di mercato."
+}

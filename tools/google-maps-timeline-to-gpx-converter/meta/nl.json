@@ -1,0 +1,4 @@
+{
+  "name": "Google Maps-tijdlijn naar GPX",
+  "description": "Converteer Timeline.json of location-history.json naar GPX in je browser. Selecteer UTC-datums en behoud geregistreerde padsegmenten en tijdstempels zonder je locatiegeschiedenis te uploaden."
+}

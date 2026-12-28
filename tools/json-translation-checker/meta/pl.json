@@ -1,0 +1,4 @@
+{
+  "name": "Sprawdzanie tłumaczeń JSON",
+  "description": "Porównaj dwa pliki językowe JSON pod kątem brakujących i nadmiarowych kluczy, pustych tłumaczeń, zmian typu i różnic w symbolach zastępczych. Sprawdzaj pliki i18n lokalnie w przeglądarce."
+}

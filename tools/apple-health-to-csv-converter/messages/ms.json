@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Pilih export.xml",
+  "changeFile": "Tukar fail",
+  "dropHint": "Ekstrak eksport Apple Health dan lepaskan export.xml di sini",
+  "privacy": "Data kesihatan kekal dalam pelayar ini.",
+  "example": "Cuba data contoh",
+  "clear": "Kosongkan",
+  "download": "Muat turun CSV",
+  "busy": "Membaca rekod… Eksport besar mungkin mengambil beberapa minit.",
+  "error": "Fail tidak dapat dibaca. Cuba salinan setempat export.xml.",
+  "large": "Pilih eksport sehingga 2 GiB dengan maksimum 1,000 jenis rekod.",
+  "invalid": "Pilih export.xml Apple Health UTF-8 yang lengkap. Dokumen klinikal export_cda.xml tidak disokong.",
+  "zip": "Ekstrak arkib dahulu, kemudian pilih export.xml dalam folder Apple Health.",
+  "empty": "Tiada rekod kesihatan ditemui. Senaman dan ringkasan aktiviti berasingan daripada ukuran.",
+  "total": "Rekod",
+  "preview": "Pratonton 10 baris pertama. CSV mengandungi semua rekod yang dipilih.",
+  "date": "Tarikh mula",
+  "source": "Sumber",
+  "value": "Nilai dan unit",
+  "type": "Jenis rekod",
+  "all": "Semua jenis",
+  "note": "Satu baris setiap rekod. Nilai daripada sumber berbeza boleh bertindih. Senaman dan ringkasan aktiviti tidak disertakan."
+}

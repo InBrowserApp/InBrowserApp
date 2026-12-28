@@ -1,0 +1,4 @@
+{
+  "name": "Steps per mm Calculator",
+  "description": "Calculate stepper motor steps per millimeter and Klipper rotation_distance for a 3D printer or CNC axis. Use belt pitch and pulley teeth or lead screw dimensions."
+}

@@ -283,6 +283,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "app-icon-generator",
   },
   {
+    category: "spreadsheet",
+    name: "Конвертер Apple Health в CSV",
+    slug: "apple-health-to-csv-converter",
+  },
+  {
     category: "finance",
     name: "Калькулятор эффективной годовой доходности",
     slug: "apy-calculator",
@@ -293,6 +298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aquarium-water-change-calculator",
   },
   {
+    category: "math",
+    name: "Калькулятор радиуса дуги",
+    slug: "arc-radius-calculator",
+  },
+  {
     category: "developer",
     name: "Просмотр архивов",
     slug: "archive-viewer",
@@ -301,6 +311,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Калькулятор площади фигур",
     slug: "area-calculator",
+  },
+  {
+    category: "science",
+    name: "Калькулятор момента инерции сечения",
+    slug: "area-moment-of-inertia-calculator",
   },
   {
     category: "crypto",
@@ -916,6 +931,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Массовый генератор QR-кодов",
     slug: "bulk-qr-code-generator",
+  },
+  {
+    category: "science",
+    name: "Калькулятор силы Архимеда",
+    slug: "buoyancy-calculator",
   },
   {
     category: "video",
@@ -1658,6 +1678,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-aiken-converter",
   },
   {
+    category: "spreadsheet",
+    name: "CSV в Anki",
+    slug: "csv-to-anki-converter",
+  },
+  {
     category: "geo",
     name: "Конвертер CSV в GPX",
     slug: "csv-to-gpx-converter",
@@ -1786,6 +1811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "Оптимизатор раскроя листов",
     slug: "cut-list-optimizer",
+  },
+  {
+    category: "math",
+    name: "Калькулятор мощности и скорости велосипеда",
+    slug: "cycling-power-calculator",
   },
   {
     category: "math",
@@ -2283,6 +2313,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "engine-displacement-calculator",
   },
   {
+    category: "finance",
+    name: "Калькулятор стоимости предприятия",
+    slug: "enterprise-value-calculator",
+  },
+  {
     category: "developer",
     name: "Конвертер .env",
     slug: "env-converter",
@@ -2431,6 +2466,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Просмотр EXIF",
     slug: "exif-viewer",
+  },
+  {
+    category: "math",
+    name: "Калькулятор математического ожидания",
+    slug: "expected-value-calculator",
   },
   {
     category: "finance",
@@ -2933,9 +2973,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "google-keep-to-markdown",
   },
   {
+    category: "geo",
+    name: "Конвертер хронологии Google Карт в GPX",
+    slug: "google-maps-timeline-to-gpx-converter",
+  },
+  {
     category: "web",
     name: "Проверка товарного фида Google Shopping",
     slug: "google-shopping-feed-validator",
+  },
+  {
+    category: "finance",
+    name: "Калькулятор модели Гордона",
+    slug: "gordon-growth-model-calculator",
   },
   {
     category: "math",
@@ -3529,6 +3579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Калькулятор импульса и количества движения",
+    slug: "impulse-and-momentum-calculator",
+  },
+  {
+    category: "science",
     name: "Калькулятор наклонной плоскости",
     slug: "inclined-plane-calculator",
   },
@@ -3541,6 +3596,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "Intel HEX и S-record в BIN",
     slug: "intel-hex-to-bin",
+  },
+  {
+    category: "finance",
+    name: "Калькулятор покрытия процентов",
+    slug: "interest-coverage-ratio-calculator",
   },
   {
     category: "pdf",
@@ -3856,6 +3916,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "Конвертер JSON → YAML",
     slug: "json-to-yaml-converter",
+  },
+  {
+    category: "developer",
+    name: "Проверка переводов JSON",
+    slug: "json-translation-checker",
   },
   {
     category: "json",
@@ -5111,6 +5176,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "crypto",
     name: "Проверка Стойкости Пароля",
     slug: "password-strength-checker",
+  },
+  {
+    category: "math",
+    name: "Калькулятор тротуарной плитки",
+    slug: "paver-calculator",
   },
   {
     category: "finance",
@@ -6643,6 +6713,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sms-character-counter",
   },
   {
+    category: "science",
+    name: "Калькулятор закона Снеллиуса",
+    slug: "snells-law-calculator",
+  },
+  {
     category: "math",
     name: "Калькулятор грунта",
     slug: "soil-calculator",
@@ -6818,6 +6893,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "step-viewer",
   },
   {
+    category: "3d-cad",
+    name: "Калькулятор шагов на миллиметр",
+    slug: "steps-per-mm-calculator",
+  },
+  {
     category: "math",
     name: "Калькулятор шагов в километры и мили",
     slug: "steps-to-distance-calculator",
@@ -6944,6 +7024,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Калькулятор площади поверхности",
+    slug: "surface-area-calculator",
+  },
+  {
+    category: "math",
     name: "Калькулятор размера выборки для опроса",
     slug: "survey-sample-size-calculator",
   },
@@ -7041,6 +7126,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "Просмотр TCX и конвертация в GPX",
     slug: "tcx-viewer",
+  },
+  {
+    category: "spreadsheet",
+    name: "Конвертер чата Telegram в CSV",
+    slug: "telegram-chat-to-csv-converter",
   },
   {
     category: "science",
@@ -7726,6 +7816,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "Создание каскадной диаграммы",
     slug: "waterfall-chart-maker",
+  },
+  {
+    category: "math",
+    name: "Калькулятор ватт на килограмм для велоспорта",
+    slug: "watts-per-kg-calculator",
   },
   {
     category: "science",

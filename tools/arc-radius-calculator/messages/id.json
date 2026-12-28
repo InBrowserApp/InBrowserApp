@@ -1,0 +1,23 @@
+{
+  "chord": "Panjang tali busur",
+  "height": "Tinggi busur",
+  "hint": "Ukur jarak lurus antara kedua ujung, lalu ukur tegak lurus dari titik tengahnya ke busur.",
+  "unit": "Label satuan",
+  "unitHint": "Gunakan satuan yang sama untuk kedua pengukuran. Mengubah label tidak mengubah angka.",
+  "minor": "Busur kecil",
+  "major": "Busur besar",
+  "half": "Setengah lingkaran",
+  "radius": "Jari-jari",
+  "diameter": "Diameter",
+  "length": "Panjang busur",
+  "angle": "Sudut pusat",
+  "area": "Luas tembereng",
+  "invalid": "Masukkan angka positif tanpa pemisah ribuan.",
+  "empty": "Masukkan panjang tali busur dan tinggi busur.",
+  "range": "Ukuran ini di luar rentang perhitungan.",
+  "example": "Muat contoh",
+  "clear": "Hapus",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "copyFailed": "Gagal menyalin"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "JSON Çeviri Denetleyicisi",
+  "description": "İki JSON dil dosyasını eksik veya fazla anahtarlar, boş çeviriler, tür değişiklikleri ve yer tutucu farklılıkları için karşılaştırın. i18n dosyalarını tarayıcıda yerel olarak kontrol edin."
+}

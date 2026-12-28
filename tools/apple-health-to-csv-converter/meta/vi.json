@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển dữ liệu Apple Health sang CSV",
+  "description": "Chuyển export.xml của Apple Health sang CSV trong trình duyệt, tải mọi bản ghi hoặc chọn một loại như số bước hay nhịp tim."
+}

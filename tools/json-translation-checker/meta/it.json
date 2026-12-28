@@ -1,0 +1,4 @@
+{
+  "name": "Verifica traduzioni JSON",
+  "description": "Confronta due file di lingua JSON per trovare chiavi mancanti o aggiuntive, traduzioni vuote, modifiche di tipo e segnaposto diversi. Controlla i file i18n localmente nel browser."
+}

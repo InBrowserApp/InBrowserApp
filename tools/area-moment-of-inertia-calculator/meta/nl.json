@@ -1,0 +1,4 @@
+{
+  "name": "Oppervlaktetraagheidsmoment berekenen",
+  "description": "Bereken de oppervlaktetraagheidsmomenten (Ix en Iy), elastische weerstandsmomenten en oppervlakten van rechthoeken, buizen, cirkels en I-profielen. Bekijk beide assen in een interactief diagram."
+}

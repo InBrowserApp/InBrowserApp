@@ -1,0 +1,23 @@
+{
+  "inputs": "Pesepeda dan daya",
+  "weight": "Berat pesepeda",
+  "unit": "Satuan berat",
+  "hint": "Jangan sertakan sepeda dan perlengkapan.",
+  "power": "Daya dalam watt",
+  "powerHint": "Gunakan FTP atau daya rata-rata untuk upaya tertentu.",
+  "target": "Target W/kg (opsional)",
+  "weightError": "Masukkan berat pesepeda lebih dari nol.",
+  "powerError": "Masukkan nol atau jumlah watt positif.",
+  "targetError": "Masukkan target W/kg positif atau biarkan kosong.",
+  "empty": "Masukkan berat pesepeda dan watt atau target W/kg.",
+  "ratio": "Rasio daya terhadap berat",
+  "required": "Daya pada target",
+  "below": "Tambahan daya yang dibutuhkan",
+  "above": "Daya di atas target",
+  "met": "Target tercapai",
+  "example": "Muat contoh",
+  "clear": "Hapus",
+  "copy": "Salin ringkasan",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "CSV to Anki Converter",
+  "description": "Turn a CSV file or two spreadsheet columns into an Anki deck (.apkg). Preview the front and back of each flashcard and download the deck locally."
+}

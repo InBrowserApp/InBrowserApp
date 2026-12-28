@@ -1,0 +1,4 @@
+{
+  "name": "Gordon-Growth-Modell berechnen",
+  "description": "Schätze den inneren Wert je Aktie mit dem Dividendenbarwertmodell bei konstantem Wachstum. Verwende die letzte oder nächste Jahresdividende und vergleiche mit dem Börsenkurs."
+}

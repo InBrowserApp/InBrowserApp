@@ -1,0 +1,23 @@
+{
+  "inputs": "Ciclista e potenza",
+  "weight": "Peso del ciclista",
+  "unit": "Unità di peso",
+  "hint": "Escludi bici e attrezzatura.",
+  "power": "Potenza in watt",
+  "powerHint": "Usa la FTP o la potenza media di uno sforzo specifico.",
+  "target": "Obiettivo W/kg (facoltativo)",
+  "weightError": "Inserisci un peso superiore a zero.",
+  "powerError": "Inserisci zero o un numero positivo di watt.",
+  "targetError": "Inserisci un obiettivo W/kg positivo o lascia il campo vuoto.",
+  "empty": "Inserisci il peso del ciclista e i watt o un obiettivo W/kg.",
+  "ratio": "Rapporto potenza/peso",
+  "required": "Potenza per l’obiettivo",
+  "below": "Potenza aggiuntiva necessaria",
+  "above": "Potenza sopra l’obiettivo",
+  "met": "Obiettivo raggiunto",
+  "example": "Carica esempio",
+  "clear": "Cancella",
+  "copy": "Copia riepilogo",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

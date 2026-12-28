@@ -283,6 +283,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "app-icon-generator",
   },
   {
+    category: "spreadsheet",
+    name: "Apple Health से CSV कन्वर्टर",
+    slug: "apple-health-to-csv-converter",
+  },
+  {
     category: "finance",
     name: "APY कैलकुलेटर",
     slug: "apy-calculator",
@@ -293,6 +298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aquarium-water-change-calculator",
   },
   {
+    category: "math",
+    name: "चाप की त्रिज्या कैलकुलेटर",
+    slug: "arc-radius-calculator",
+  },
+  {
     category: "developer",
     name: "आर्काइव व्यूअर",
     slug: "archive-viewer",
@@ -301,6 +311,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "क्षेत्रफल कैलकुलेटर",
     slug: "area-calculator",
+  },
+  {
+    category: "science",
+    name: "क्षेत्रफल का द्वितीय आघूर्ण कैलकुलेटर",
+    slug: "area-moment-of-inertia-calculator",
   },
   {
     category: "crypto",
@@ -916,6 +931,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "बल्क QR कोड जनरेटर",
     slug: "bulk-qr-code-generator",
+  },
+  {
+    category: "science",
+    name: "उत्प्लावन बल कैलकुलेटर",
+    slug: "buoyancy-calculator",
   },
   {
     category: "video",
@@ -1658,6 +1678,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-aiken-converter",
   },
   {
+    category: "spreadsheet",
+    name: "CSV से Anki कन्वर्टर",
+    slug: "csv-to-anki-converter",
+  },
+  {
     category: "geo",
     name: "CSV से GPX कन्वर्टर",
     slug: "csv-to-gpx-converter",
@@ -1786,6 +1811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "शीट कटिंग प्लानर",
     slug: "cut-list-optimizer",
+  },
+  {
+    category: "math",
+    name: "साइकिलिंग पावर और स्पीड कैलकुलेटर",
+    slug: "cycling-power-calculator",
   },
   {
     category: "math",
@@ -2283,6 +2313,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "engine-displacement-calculator",
   },
   {
+    category: "finance",
+    name: "एंटरप्राइज वैल्यू कैलकुलेटर",
+    slug: "enterprise-value-calculator",
+  },
+  {
     category: "developer",
     name: ".env कन्वर्टर",
     slug: "env-converter",
@@ -2431,6 +2466,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "EXIF व्यूअर",
     slug: "exif-viewer",
+  },
+  {
+    category: "math",
+    name: "अपेक्षित मान कैलकुलेटर",
+    slug: "expected-value-calculator",
   },
   {
     category: "finance",
@@ -2933,9 +2973,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "google-keep-to-markdown",
   },
   {
+    category: "geo",
+    name: "Google Maps टाइमलाइन से GPX कन्वर्टर",
+    slug: "google-maps-timeline-to-gpx-converter",
+  },
+  {
     category: "web",
     name: "Google Shopping फ़ीड जाँच टूल",
     slug: "google-shopping-feed-validator",
+  },
+  {
+    category: "finance",
+    name: "गॉर्डन ग्रोथ मॉडल कैलकुलेटर",
+    slug: "gordon-growth-model-calculator",
   },
   {
     category: "math",
@@ -3529,6 +3579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "आवेग और संवेग कैलकुलेटर",
+    slug: "impulse-and-momentum-calculator",
+  },
+  {
+    category: "science",
     name: "आनत तल कैलकुलेटर",
     slug: "inclined-plane-calculator",
   },
@@ -3541,6 +3596,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "Intel HEX और S-record से BIN कन्वर्टर",
     slug: "intel-hex-to-bin",
+  },
+  {
+    category: "finance",
+    name: "ब्याज कवरेज अनुपात कैलकुलेटर",
+    slug: "interest-coverage-ratio-calculator",
   },
   {
     category: "pdf",
@@ -3856,6 +3916,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "JSON → YAML परिवर्तक",
     slug: "json-to-yaml-converter",
+  },
+  {
+    category: "developer",
+    name: "JSON अनुवाद जाँचकर्ता",
+    slug: "json-translation-checker",
   },
   {
     category: "json",
@@ -5111,6 +5176,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "crypto",
     name: "पासवर्ड मजबूती जांचकर्ता",
     slug: "password-strength-checker",
+  },
+  {
+    category: "math",
+    name: "पेवर कैलकुलेटर",
+    slug: "paver-calculator",
   },
   {
     category: "finance",
@@ -6643,6 +6713,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sms-character-counter",
   },
   {
+    category: "science",
+    name: "स्नेल के नियम का कैलकुलेटर",
+    slug: "snells-law-calculator",
+  },
+  {
     category: "math",
     name: "मिट्टी कैलकुलेटर",
     slug: "soil-calculator",
@@ -6818,6 +6893,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "step-viewer",
   },
   {
+    category: "3d-cad",
+    name: "प्रति मिलीमीटर स्टेप्स कैलकुलेटर",
+    slug: "steps-per-mm-calculator",
+  },
+  {
     category: "math",
     name: "कदमों से किलोमीटर और मील की दूरी का कैलकुलेटर",
     slug: "steps-to-distance-calculator",
@@ -6944,6 +7024,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "पृष्ठीय क्षेत्रफल कैलकुलेटर",
+    slug: "surface-area-calculator",
+  },
+  {
+    category: "math",
     name: "सर्वेक्षण नमूना आकार कैलकुलेटर",
     slug: "survey-sample-size-calculator",
   },
@@ -7041,6 +7126,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "TCX व्यूअर और GPX कन्वर्टर",
     slug: "tcx-viewer",
+  },
+  {
+    category: "spreadsheet",
+    name: "Telegram चैट से CSV कन्वर्टर",
+    slug: "telegram-chat-to-csv-converter",
   },
   {
     category: "science",
@@ -7726,6 +7816,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "वॉटरफ़ॉल चार्ट मेकर",
     slug: "waterfall-chart-maker",
+  },
+  {
+    category: "math",
+    name: "साइकिलिंग वाट प्रति किलोग्राम कैलकुलेटर",
+    slug: "watts-per-kg-calculator",
   },
   {
     category: "science",

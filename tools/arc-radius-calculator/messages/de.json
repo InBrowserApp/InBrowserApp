@@ -1,0 +1,23 @@
+{
+  "chord": "Sehnenlänge",
+  "height": "Bogenhöhe (Pfeilhöhe)",
+  "hint": "Miss den geraden Abstand zwischen den Endpunkten und dann rechtwinklig von der Mitte dieser Strecke bis zum Bogen.",
+  "unit": "Einheit",
+  "unitHint": "Verwende für beide Messungen dieselbe Einheit. Beim Ändern der Einheit bleiben die Zahlen unverändert.",
+  "minor": "Kleiner Kreisbogen",
+  "major": "Großer Kreisbogen",
+  "half": "Halbkreis",
+  "radius": "Radius",
+  "diameter": "Durchmesser",
+  "length": "Bogenlänge",
+  "angle": "Mittelpunktswinkel",
+  "area": "Segmentfläche",
+  "invalid": "Gib eine positive Zahl ohne Tausendertrennzeichen ein.",
+  "empty": "Gib Sehnenlänge und Bogenhöhe ein.",
+  "range": "Diese Messwerte liegen außerhalb des Berechnungsbereichs.",
+  "example": "Beispiel laden",
+  "clear": "Leeren",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "copyFailed": "Kopieren fehlgeschlagen"
+}

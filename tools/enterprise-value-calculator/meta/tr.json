@@ -1,0 +1,4 @@
+{
+  "name": "Firma Değeri Hesaplayıcı",
+  "description": "Piyasa değeri, borç ve nakitten firma değerini (EV) ve net borcu hesaplayın. İmtiyazlı öz kaynak ve kontrol gücü olmayan payları ekleyin, EV/FAVÖK için FAVÖK girin."
+}

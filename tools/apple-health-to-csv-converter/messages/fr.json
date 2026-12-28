@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Choisir export.xml",
+  "changeFile": "Changer de fichier",
+  "dropHint": "Décompressez l’export d’Apple Santé et déposez export.xml ici",
+  "privacy": "Vos données de santé restent dans ce navigateur.",
+  "example": "Essayer un exemple",
+  "clear": "Effacer",
+  "download": "Télécharger le CSV",
+  "busy": "Lecture en cours… Un gros fichier peut prendre plusieurs minutes.",
+  "error": "Lecture impossible. Essayez une copie locale du fichier export.xml.",
+  "large": "Choisissez un export de 2 Gio maximum contenant au plus 1000 types de données.",
+  "invalid": "Choisissez le fichier export.xml complet d’Apple Santé en UTF-8. Le document clinique export_cda.xml n’est pas pris en charge.",
+  "zip": "Décompressez l’archive ZIP et choisissez export.xml dans le dossier d’export d’Apple Santé.",
+  "empty": "Aucune mesure trouvée. Les entraînements et les résumés d’activité sont enregistrés séparément.",
+  "total": "Enregistrements",
+  "preview": "Aperçu des 10 premières lignes. Le CSV contient toute la sélection.",
+  "date": "Début",
+  "source": "Source",
+  "value": "Valeur et unité",
+  "type": "Type de données",
+  "all": "Tous les types",
+  "note": "Une ligne par enregistrement. Les données de plusieurs sources peuvent se chevaucher. Les entraînements et les résumés d’activité sont exclus."
+}

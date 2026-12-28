@@ -1,0 +1,4 @@
+{
+  "name": "Konverter Google Maps-tidslinje til GPX",
+  "description": "Konverter Timeline.json eller location-history.json til GPX i nettleseren. Velg UTC-datoer og behold registrerte sporsegmenter og tidsstempler."
+}

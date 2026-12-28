@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de momento de inércia de área",
+  "description": "Calcule os momentos de inércia de área (Ix e Iy), os módulos de resistência elásticos e as áreas de retângulos, tubos, círculos e perfis em I. Confira os dois eixos em um diagrama interativo."
+}

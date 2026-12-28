@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Välj export.xml",
+  "changeFile": "Byt fil",
+  "dropHint": "Packa upp Apple Hälsa-exporten och släpp export.xml här",
+  "privacy": "Hälsodata stannar i webbläsaren.",
+  "example": "Prova exempeldata",
+  "clear": "Rensa",
+  "download": "Ladda ner CSV",
+  "busy": "Läser poster… Stora exporter kan ta flera minuter.",
+  "error": "Kunde inte läsa filen. Prova en lokal kopia av export.xml.",
+  "large": "Välj en export på högst 2 GiB med högst 1 000 posttyper.",
+  "invalid": "Välj en komplett UTF-8-export.xml från Apple Hälsa. Det kliniska dokumentet export_cda.xml stöds inte.",
+  "zip": "Packa först upp arkivet och välj export.xml i Apple Health-mappen.",
+  "empty": "Inga hälsoposter hittades. Träningspass och aktivitetsöversikter är separata från mätningar.",
+  "total": "Poster",
+  "preview": "Förhandsvisning av de första 10 raderna. CSV-filen innehåller alla valda poster.",
+  "date": "Startdatum",
+  "source": "Källa",
+  "value": "Värde och enhet",
+  "type": "Posttyp",
+  "all": "Alla typer",
+  "note": "En rad per post. Värden från olika källor kan överlappa. Träningspass och aktivitetsöversikter ingår inte."
+}
