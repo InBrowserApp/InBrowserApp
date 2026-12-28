@@ -13,4 +13,4 @@ For å regne om fra mmol/L til mg/dL deler du på den tilsvarende faktoren. For 
 
 ## Hva forteller omregningen?
 
-Å endre enhet beregner ikke manglende LDL-verdier og vurderer ikke risikoen for hjerte- og karsykdom. Sammenlign hvert resultat med referanseinformasjonen på prøvesvaret. For blodglukose bruker du [blodsukkeromregneren](../blood-sugar-converter/). For glykert hemoglobin bruker du [HbA1c-omregneren](../hba1c-converter/).
+Å endre enhet beregner ikke manglende LDL-verdier og vurderer ikke risikoen for hjerte- og karsykdom. Sammenlign hvert resultat med referanseinformasjonen på prøvesvaret. For blodglukose bruker du [blodsukkeromregneren](/no/tools/blood-sugar-converter/). For glykert hemoglobin bruker du [HbA1c-omregneren](/no/tools/hba1c-converter/).

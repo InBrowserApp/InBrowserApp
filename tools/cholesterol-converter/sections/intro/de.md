@@ -13,4 +13,4 @@ Teile zur Umrechnung von mmol/L in mg/dL durch den jeweiligen Faktor. Zum Beispi
 
 ## Was sagt die Umrechnung aus?
 
-Die Änderung der Einheit berechnet keine fehlenden LDL-Werte und bewertet nicht das Herz-Kreislauf-Risiko. Vergleiche jedes Ergebnis mit den Referenzangaben auf deinem Befund. Für Blutzucker verwende den [Blutzucker-Umrechner](../blood-sugar-converter/). Für glykiertes Hämoglobin verwende den [HbA1c-Umrechner](../hba1c-converter/).
+Die Änderung der Einheit berechnet keine fehlenden LDL-Werte und bewertet nicht das Herz-Kreislauf-Risiko. Vergleiche jedes Ergebnis mit den Referenzangaben auf deinem Befund. Für Blutzucker verwende den [Blutzucker-Umrechner](/de/tools/blood-sugar-converter/). Für glykiertes Hämoglobin verwende den [HbA1c-Umrechner](/de/tools/hba1c-converter/).

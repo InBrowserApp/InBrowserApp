@@ -10,5 +10,5 @@
   "copy": "Resultaten kopiëren",
   "copied": "Gekopieerd",
   "copyFailed": "Kopiëren mislukt",
-  "note": "Controleer de rij voordat je een waarde invoert. Triglyceriden gebruiken een andere omrekenfactor."
+  "note": "Omgerekende waarden worden afgerond. Voor triglyceriden geldt een andere omrekenfactor."
 }

@@ -1218,6 +1218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chmod-calculator",
   },
   {
+    category: "science",
+    name: "膽固醇與三酸甘油脂換算器",
+    slug: "cholesterol-converter",
+  },
+  {
     category: "music",
     name: "和弦進行編輯器",
     slug: "chord-progression-builder",

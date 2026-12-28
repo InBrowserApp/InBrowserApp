@@ -13,4 +13,4 @@ Para converter de mmol/L para mg/dL, divida pelo fator correspondente. Por exemp
 
 ## O que a conversão informa?
 
-Mudar a unidade não calcula valores de LDL ausentes nem avalia o risco cardiovascular. Compare cada resultado com as informações de referência do laudo. Para glicemia, use o [conversor de glicemia](../blood-sugar-converter/). Para hemoglobina glicada, use o [conversor de HbA1c](../hba1c-converter/).
+Mudar a unidade não calcula valores de LDL ausentes nem avalia o risco cardiovascular. Compare cada resultado com as informações de referência do laudo. Para glicemia, use o [conversor de glicemia](/pt/tools/blood-sugar-converter/). Para hemoglobina glicada, use o [conversor de HbA1c](/pt/tools/hba1c-converter/).

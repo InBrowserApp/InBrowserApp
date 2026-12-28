@@ -1218,6 +1218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chmod-calculator",
   },
   {
+    category: "science",
+    name: "Convertidor de colesterol y triglicéridos",
+    slug: "cholesterol-converter",
+  },
+  {
     category: "music",
     name: "Editor de progresiones de acordes",
     slug: "chord-progression-builder",

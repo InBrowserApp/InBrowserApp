@@ -13,4 +13,4 @@
 
 ## 换算结果说明什么？
 
-单位换算不会计算缺失的 LDL 值，也不会评估心血管风险。请将各项结果与报告中的参考信息比较。血糖请使用[血糖换算器](../blood-sugar-converter/)。糖化血红蛋白请使用 [HbA1c 换算器](../hba1c-converter/)。
+单位换算不会计算缺失的 LDL 值，也不会评估心血管风险。请将各项结果与报告中的参考信息比较。血糖请使用[血糖换算器](/zh-CN/tools/blood-sugar-converter/)。糖化血红蛋白请使用 [HbA1c 换算器](/zh-CN/tools/hba1c-converter/)。

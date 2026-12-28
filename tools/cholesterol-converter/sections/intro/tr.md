@@ -13,4 +13,4 @@ mmol/L değerini mg/dL değerine dönüştürmek için ilgili katsayıya bölün
 
 ## Dönüşüm bana ne söyler?
 
-Birimleri değiştirmek eksik LDL değerlerini hesaplamaz veya kalp ve damar hastalığı riskini değerlendirmez. Her sonucu raporunuzdaki referans bilgileriyle karşılaştırın. Kan glukozu için [kan şekeri dönüştürücüsünü](../blood-sugar-converter/), glikozillenmiş hemoglobin için [HbA1c dönüştürücüsünü](../hba1c-converter/) kullanın.
+Birimleri değiştirmek eksik LDL değerlerini hesaplamaz veya kalp ve damar hastalığı riskini değerlendirmez. Her sonucu raporunuzdaki referans bilgileriyle karşılaştırın. Kan glukozu için [kan şekeri dönüştürücüsünü](/tr/tools/blood-sugar-converter/), glikozillenmiş hemoglobin için [HbA1c dönüştürücüsünü](/tr/tools/hba1c-converter/) kullanın.

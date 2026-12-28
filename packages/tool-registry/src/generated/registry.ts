@@ -32859,6 +32859,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["tldr"],
   },
   {
+    slug: "cholesterol-converter",
+    category: "science",
+    secondaryCategories: ["math"],
+    icon: "droplets",
+    tags: [
+      "cholesterol converter",
+      "triglycerides converter",
+      "mg/dL to mmol/L",
+      "mmol/L to mg/dL",
+      "lipid panel",
+      "LDL cholesterol",
+      "HDL cholesterol",
+    ],
+    locales: {
+      ar: {
+        name: "محول الكوليسترول والدهون الثلاثية",
+        description:
+          "حوّل الكوليسترول الكلي وLDL وHDL والدهون الثلاثية بين mg/dL وmmol/L. أدخل قيمة واحدة أو نتائج تحليل دهون كاملة وانسخ كل نتيجة بالوحدتين.",
+      },
+      de: {
+        name: "Cholesterin- und Triglycerid-Umrechner",
+        description:
+          "Gesamtcholesterin, LDL, HDL und Triglyceride zwischen mg/dL und mmol/L umrechnen. Gib einen einzelnen Wert oder ein vollständiges Lipidprofil ein und kopiere beide Einheiten für jedes Ergebnis.",
+      },
+      en: {
+        name: "Cholesterol and Triglycerides Converter",
+        description:
+          "Convert total cholesterol, LDL, HDL and triglycerides between mg/dL and mmol/L. Enter one value or a full lipid panel and copy both units for each result.",
+      },
+      es: {
+        name: "Convertidor de colesterol y triglicéridos",
+        description:
+          "Convierte el colesterol total, LDL, HDL y los triglicéridos entre mg/dL y mmol/L. Introduce un valor o un perfil lipídico completo y copia ambas unidades para cada resultado.",
+      },
+      fr: {
+        name: "Convertisseur de cholestérol et de triglycérides",
+        description:
+          "Convertissez le cholestérol total, le LDL, le HDL et les triglycérides entre mg/dL et mmol/L. Saisissez une valeur ou un bilan lipidique complet et copiez les deux unités pour chaque résultat.",
+      },
+      he: {
+        name: "ממיר כולסטרול וטריגליצרידים",
+        description:
+          "המרת כולסטרול כללי, LDL, HDL וטריגליצרידים בין mg/dL ל־mmol/L. אפשר להזין ערך אחד או בדיקת שומנים מלאה ולהעתיק כל תוצאה בשתי היחידות.",
+      },
+      hi: {
+        name: "कोलेस्ट्रॉल और ट्राइग्लिसराइड कन्वर्टर",
+        description:
+          "कुल कोलेस्ट्रॉल, LDL, HDL और ट्राइग्लिसराइड को mg/dL और mmol/L के बीच बदलें। एक मान या पूरी लिपिड जाँच दर्ज करें और हर परिणाम को दोनों इकाइयों में कॉपी करें।",
+      },
+      id: {
+        name: "Konverter Kolesterol dan Trigliserida",
+        description:
+          "Konversi kolesterol total, LDL, HDL, dan trigliserida antara mg/dL dan mmol/L. Masukkan satu nilai atau hasil panel lipid lengkap dan salin setiap hasil dalam kedua satuan.",
+      },
+      it: {
+        name: "Convertitore di colesterolo e trigliceridi",
+        description:
+          "Converti colesterolo totale, LDL, HDL e trigliceridi tra mg/dL e mmol/L. Inserisci un valore o un profilo lipidico completo e copia entrambe le unità per ogni risultato.",
+      },
+      ja: {
+        name: "コレステロール・中性脂肪単位換算",
+        description:
+          "総コレステロール、LDL、HDL、中性脂肪を mg/dL と mmol/L の間で換算します。1項目または脂質検査の全結果を入力し、各結果を両方の単位でコピーできます。",
+      },
+      ko: {
+        name: "콜레스테롤 및 중성지방 단위 변환기",
+        description:
+          "총콜레스테롤, LDL, HDL 및 중성지방을 mg/dL와 mmol/L 사이에서 변환합니다. 한 가지 수치나 전체 지질 검사 결과를 입력하고 각 결과를 두 단위로 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar Kolesterol dan Trigliserida",
+        description:
+          "Tukarkan jumlah kolesterol, LDL, HDL dan trigliserida antara mg/dL dan mmol/L. Masukkan satu nilai atau panel lipid lengkap dan salin setiap keputusan dalam kedua-dua unit.",
+      },
+      nl: {
+        name: "Cholesterol- en triglyceridenomzetter",
+        description:
+          "Reken totaal cholesterol, LDL, HDL en triglyceriden om tussen mg/dL en mmol/L. Voer één waarde of een volledig lipidenprofiel in en kopieer beide eenheden voor elk resultaat.",
+      },
+      no: {
+        name: "Omregner for kolesterol og triglyserider",
+        description:
+          "Regn om totalkolesterol, LDL, HDL og triglyserider mellom mg/dL og mmol/L. Skriv inn én verdi eller en fullstendig lipidprofil og kopier begge enhetene for hvert resultat.",
+      },
+      pl: {
+        name: "Konwerter cholesterolu i trójglicerydów",
+        description:
+          "Przeliczaj cholesterol całkowity, LDL, HDL i trójglicerydy między mg/dL a mmol/L. Wpisz jedną wartość lub cały lipidogram i skopiuj każdy wynik w obu jednostkach.",
+      },
+      pt: {
+        name: "Conversor de colesterol e triglicerídeos",
+        description:
+          "Converta colesterol total, LDL, HDL e triglicerídeos entre mg/dL e mmol/L. Insira um valor ou um perfil lipídico completo e copie as duas unidades para cada resultado.",
+      },
+      ru: {
+        name: "Конвертер холестерина и триглицеридов",
+        description:
+          "Переводите общий холестерин, ЛПНП, ЛПВП и триглицериды между мг/дл и ммоль/л. Введите одно значение или всю липидограмму и скопируйте каждый результат в обеих единицах.",
+      },
+      sv: {
+        name: "Omvandlare för kolesterol och triglycerider",
+        description:
+          "Omvandla totalkolesterol, LDL, HDL och triglycerider mellan mg/dL och mmol/L. Ange ett värde eller en fullständig lipidprofil och kopiera båda enheterna för varje resultat.",
+      },
+      th: {
+        name: "เครื่องแปลงหน่วยคอเลสเตอรอลและไตรกลีเซอไรด์",
+        description:
+          "แปลงคอเลสเตอรอลรวม LDL HDL และไตรกลีเซอไรด์ระหว่าง mg/dL กับ mmol/L ป้อนค่าเดียวหรือผลตรวจไขมันทั้งหมด แล้วคัดลอกผลแต่ละรายการในทั้งสองหน่วย",
+      },
+      tr: {
+        name: "Kolesterol ve Trigliserid Dönüştürücü",
+        description:
+          "Total kolesterol, LDL, HDL ve trigliseridi mg/dL ile mmol/L arasında dönüştürün. Tek bir değer veya tam lipid paneli girin ve her sonucu iki birimde de kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ chuyển đổi cholesterol và triglycerid",
+        description:
+          "Chuyển đổi cholesterol toàn phần, LDL, HDL và triglycerid giữa mg/dL và mmol/L. Nhập một giá trị hoặc toàn bộ kết quả xét nghiệm lipid và sao chép kết quả theo cả hai đơn vị.",
+      },
+      "zh-CN": {
+        name: "胆固醇和甘油三酯换算器",
+        description:
+          "在 mg/dL 和 mmol/L 之间换算总胆固醇、LDL、HDL 和甘油三酯。输入单项数值或完整血脂结果，并复制每项结果的两种单位数值。",
+      },
+      "zh-TW": {
+        name: "膽固醇與三酸甘油脂換算器",
+        description:
+          "在 mg/dL 和 mmol/L 之間換算總膽固醇、LDL、HDL 與三酸甘油脂。輸入單項數值或完整血脂檢驗結果，並複製各項結果的兩種單位數值。",
+      },
+    },
+    relatedTools: [
+      "blood-sugar-converter",
+      "hba1c-converter",
+      "unit-converter",
+    ],
+  },
+  {
     slug: "chord-progression-builder",
     category: "music",
     icon: "list-music",
@@ -251624,6 +251761,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["file-permissions"],
     relatedTools: ["tldr"],
+  },
+  "cholesterol-converter": {
+    slug: "cholesterol-converter",
+    category: "science",
+    secondaryCategories: ["math"],
+    icon: "droplets",
+    tags: [
+      "cholesterol converter",
+      "triglycerides converter",
+      "mg/dL to mmol/L",
+      "mmol/L to mg/dL",
+      "lipid panel",
+      "LDL cholesterol",
+      "HDL cholesterol",
+    ],
+    locales: {
+      ar: {
+        name: "محول الكوليسترول والدهون الثلاثية",
+        description:
+          "حوّل الكوليسترول الكلي وLDL وHDL والدهون الثلاثية بين mg/dL وmmol/L. أدخل قيمة واحدة أو نتائج تحليل دهون كاملة وانسخ كل نتيجة بالوحدتين.",
+      },
+      de: {
+        name: "Cholesterin- und Triglycerid-Umrechner",
+        description:
+          "Gesamtcholesterin, LDL, HDL und Triglyceride zwischen mg/dL und mmol/L umrechnen. Gib einen einzelnen Wert oder ein vollständiges Lipidprofil ein und kopiere beide Einheiten für jedes Ergebnis.",
+      },
+      en: {
+        name: "Cholesterol and Triglycerides Converter",
+        description:
+          "Convert total cholesterol, LDL, HDL and triglycerides between mg/dL and mmol/L. Enter one value or a full lipid panel and copy both units for each result.",
+      },
+      es: {
+        name: "Convertidor de colesterol y triglicéridos",
+        description:
+          "Convierte el colesterol total, LDL, HDL y los triglicéridos entre mg/dL y mmol/L. Introduce un valor o un perfil lipídico completo y copia ambas unidades para cada resultado.",
+      },
+      fr: {
+        name: "Convertisseur de cholestérol et de triglycérides",
+        description:
+          "Convertissez le cholestérol total, le LDL, le HDL et les triglycérides entre mg/dL et mmol/L. Saisissez une valeur ou un bilan lipidique complet et copiez les deux unités pour chaque résultat.",
+      },
+      he: {
+        name: "ממיר כולסטרול וטריגליצרידים",
+        description:
+          "המרת כולסטרול כללי, LDL, HDL וטריגליצרידים בין mg/dL ל־mmol/L. אפשר להזין ערך אחד או בדיקת שומנים מלאה ולהעתיק כל תוצאה בשתי היחידות.",
+      },
+      hi: {
+        name: "कोलेस्ट्रॉल और ट्राइग्लिसराइड कन्वर्टर",
+        description:
+          "कुल कोलेस्ट्रॉल, LDL, HDL और ट्राइग्लिसराइड को mg/dL और mmol/L के बीच बदलें। एक मान या पूरी लिपिड जाँच दर्ज करें और हर परिणाम को दोनों इकाइयों में कॉपी करें।",
+      },
+      id: {
+        name: "Konverter Kolesterol dan Trigliserida",
+        description:
+          "Konversi kolesterol total, LDL, HDL, dan trigliserida antara mg/dL dan mmol/L. Masukkan satu nilai atau hasil panel lipid lengkap dan salin setiap hasil dalam kedua satuan.",
+      },
+      it: {
+        name: "Convertitore di colesterolo e trigliceridi",
+        description:
+          "Converti colesterolo totale, LDL, HDL e trigliceridi tra mg/dL e mmol/L. Inserisci un valore o un profilo lipidico completo e copia entrambe le unità per ogni risultato.",
+      },
+      ja: {
+        name: "コレステロール・中性脂肪単位換算",
+        description:
+          "総コレステロール、LDL、HDL、中性脂肪を mg/dL と mmol/L の間で換算します。1項目または脂質検査の全結果を入力し、各結果を両方の単位でコピーできます。",
+      },
+      ko: {
+        name: "콜레스테롤 및 중성지방 단위 변환기",
+        description:
+          "총콜레스테롤, LDL, HDL 및 중성지방을 mg/dL와 mmol/L 사이에서 변환합니다. 한 가지 수치나 전체 지질 검사 결과를 입력하고 각 결과를 두 단위로 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar Kolesterol dan Trigliserida",
+        description:
+          "Tukarkan jumlah kolesterol, LDL, HDL dan trigliserida antara mg/dL dan mmol/L. Masukkan satu nilai atau panel lipid lengkap dan salin setiap keputusan dalam kedua-dua unit.",
+      },
+      nl: {
+        name: "Cholesterol- en triglyceridenomzetter",
+        description:
+          "Reken totaal cholesterol, LDL, HDL en triglyceriden om tussen mg/dL en mmol/L. Voer één waarde of een volledig lipidenprofiel in en kopieer beide eenheden voor elk resultaat.",
+      },
+      no: {
+        name: "Omregner for kolesterol og triglyserider",
+        description:
+          "Regn om totalkolesterol, LDL, HDL og triglyserider mellom mg/dL og mmol/L. Skriv inn én verdi eller en fullstendig lipidprofil og kopier begge enhetene for hvert resultat.",
+      },
+      pl: {
+        name: "Konwerter cholesterolu i trójglicerydów",
+        description:
+          "Przeliczaj cholesterol całkowity, LDL, HDL i trójglicerydy między mg/dL a mmol/L. Wpisz jedną wartość lub cały lipidogram i skopiuj każdy wynik w obu jednostkach.",
+      },
+      pt: {
+        name: "Conversor de colesterol e triglicerídeos",
+        description:
+          "Converta colesterol total, LDL, HDL e triglicerídeos entre mg/dL e mmol/L. Insira um valor ou um perfil lipídico completo e copie as duas unidades para cada resultado.",
+      },
+      ru: {
+        name: "Конвертер холестерина и триглицеридов",
+        description:
+          "Переводите общий холестерин, ЛПНП, ЛПВП и триглицериды между мг/дл и ммоль/л. Введите одно значение или всю липидограмму и скопируйте каждый результат в обеих единицах.",
+      },
+      sv: {
+        name: "Omvandlare för kolesterol och triglycerider",
+        description:
+          "Omvandla totalkolesterol, LDL, HDL och triglycerider mellan mg/dL och mmol/L. Ange ett värde eller en fullständig lipidprofil och kopiera båda enheterna för varje resultat.",
+      },
+      th: {
+        name: "เครื่องแปลงหน่วยคอเลสเตอรอลและไตรกลีเซอไรด์",
+        description:
+          "แปลงคอเลสเตอรอลรวม LDL HDL และไตรกลีเซอไรด์ระหว่าง mg/dL กับ mmol/L ป้อนค่าเดียวหรือผลตรวจไขมันทั้งหมด แล้วคัดลอกผลแต่ละรายการในทั้งสองหน่วย",
+      },
+      tr: {
+        name: "Kolesterol ve Trigliserid Dönüştürücü",
+        description:
+          "Total kolesterol, LDL, HDL ve trigliseridi mg/dL ile mmol/L arasında dönüştürün. Tek bir değer veya tam lipid paneli girin ve her sonucu iki birimde de kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ chuyển đổi cholesterol và triglycerid",
+        description:
+          "Chuyển đổi cholesterol toàn phần, LDL, HDL và triglycerid giữa mg/dL và mmol/L. Nhập một giá trị hoặc toàn bộ kết quả xét nghiệm lipid và sao chép kết quả theo cả hai đơn vị.",
+      },
+      "zh-CN": {
+        name: "胆固醇和甘油三酯换算器",
+        description:
+          "在 mg/dL 和 mmol/L 之间换算总胆固醇、LDL、HDL 和甘油三酯。输入单项数值或完整血脂结果，并复制每项结果的两种单位数值。",
+      },
+      "zh-TW": {
+        name: "膽固醇與三酸甘油脂換算器",
+        description:
+          "在 mg/dL 和 mmol/L 之間換算總膽固醇、LDL、HDL 與三酸甘油脂。輸入單項數值或完整血脂檢驗結果，並複製各項結果的兩種單位數值。",
+      },
+    },
+    relatedTools: [
+      "blood-sugar-converter",
+      "hba1c-converter",
+      "unit-converter",
+    ],
   },
   "chord-progression-builder": {
     slug: "chord-progression-builder",

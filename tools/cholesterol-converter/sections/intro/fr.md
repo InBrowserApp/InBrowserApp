@@ -13,4 +13,4 @@ Pour convertir les mmol/L en mg/dL, divisez par le facteur correspondant. Par ex
 
 ## Que m’indique la conversion ?
 
-Le changement d’unité ne calcule pas les valeurs LDL manquantes et n’évalue pas le risque cardiovasculaire. Comparez chaque résultat aux informations de référence de votre compte rendu. Pour la glycémie, utilisez le [convertisseur de glycémie](../blood-sugar-converter/). Pour l’hémoglobine glyquée, utilisez le [convertisseur HbA1c](../hba1c-converter/).
+Le changement d’unité ne calcule pas les valeurs LDL manquantes et n’évalue pas le risque cardiovasculaire. Comparez chaque résultat aux informations de référence de votre compte rendu. Pour la glycémie, utilisez le [convertisseur de glycémie](/fr/tools/blood-sugar-converter/). Pour l’hémoglobine glyquée, utilisez le [convertisseur HbA1c](/fr/tools/hba1c-converter/).

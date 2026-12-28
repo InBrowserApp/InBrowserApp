@@ -13,4 +13,4 @@ To convert mmol/L to mg/dL, divide by the corresponding factor. For example, LDL
 
 ## What does the conversion tell me?
 
-Changing units does not calculate missing LDL values or assess cardiovascular risk. Compare each result with the reference information on your report. For blood glucose, use the [blood sugar converter](../blood-sugar-converter/). For glycated hemoglobin, use the [HbA1c converter](../hba1c-converter/).
+Changing units does not calculate missing LDL values or assess cardiovascular risk. Compare each result with the reference information on your report. For blood glucose, use the [blood sugar converter](/tools/blood-sugar-converter/). For glycated hemoglobin, use the [HbA1c converter](/tools/hba1c-converter/).

@@ -10,5 +10,5 @@
   "copy": "Copy results",
   "copied": "Copied",
   "copyFailed": "Couldn’t copy",
-  "note": "Check the row before entering a value. Triglycerides use a different conversion factor."
+  "note": "Converted values are rounded. Triglycerides use a different conversion factor."
 }

@@ -13,4 +13,4 @@ Para convertir de mmol/L a mg/dL, divide por el factor correspondiente. Por ejem
 
 ## Qué indica la conversión
 
-Cambiar de unidad no calcula valores de LDL ausentes ni evalúa el riesgo cardiovascular. Compara cada resultado con la información de referencia de tu informe. Para la glucosa en sangre, usa el [convertidor de glucosa](../blood-sugar-converter/). Para la hemoglobina glucosilada, usa el [convertidor de HbA1c](../hba1c-converter/).
+Cambiar de unidad no calcula valores de LDL ausentes ni evalúa el riesgo cardiovascular. Compara cada resultado con la información de referencia de tu informe. Para la glucosa en sangre, usa el [convertidor de glucosa](/es/tools/blood-sugar-converter/). Para la hemoglobina glucosilada, usa el [convertidor de HbA1c](/es/tools/hba1c-converter/).

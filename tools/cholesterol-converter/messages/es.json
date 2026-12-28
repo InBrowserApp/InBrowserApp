@@ -10,5 +10,5 @@
   "copy": "Copiar resultados",
   "copied": "Copiado",
   "copyFailed": "No se pudo copiar",
-  "note": "Comprueba la fila antes de introducir un valor. Los triglicéridos usan un factor de conversión diferente."
+  "note": "Los valores convertidos se redondean. Los triglicéridos usan un factor de conversión diferente."
 }

@@ -10,5 +10,5 @@
   "copy": "Ergebnisse kopieren",
   "copied": "Kopiert",
   "copyFailed": "Kopieren fehlgeschlagen",
-  "note": "Prüfe vor der Eingabe die Zeile. Für Triglyceride gilt ein anderer Umrechnungsfaktor."
+  "note": "Umgerechnete Werte werden gerundet. Für Triglyceride gilt ein anderer Umrechnungsfaktor."
 }

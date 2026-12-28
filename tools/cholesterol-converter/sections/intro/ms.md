@@ -13,4 +13,4 @@ Untuk menukar mmol/L kepada mg/dL, bahagikan dengan faktor yang sepadan. Contohn
 
 ## Apakah yang diberitahu oleh penukaran ini?
 
-Penukaran unit tidak mengira nilai LDL yang tiada atau menilai risiko penyakit kardiovaskular. Bandingkan setiap keputusan dengan maklumat rujukan pada laporan anda. Untuk glukosa darah, gunakan [penukar gula darah](../blood-sugar-converter/). Untuk hemoglobin terglikasi, gunakan [penukar HbA1c](../hba1c-converter/).
+Penukaran unit tidak mengira nilai LDL yang tiada atau menilai risiko penyakit kardiovaskular. Bandingkan setiap keputusan dengan maklumat rujukan pada laporan anda. Untuk glukosa darah, gunakan [penukar gula darah](/ms/tools/blood-sugar-converter/). Untuk hemoglobin terglikasi, gunakan [penukar HbA1c](/ms/tools/hba1c-converter/).

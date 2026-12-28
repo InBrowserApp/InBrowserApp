@@ -13,4 +13,4 @@ Per convertire da mmol/L a mg/dL, dividi per il fattore corrispondente. Per esem
 
 ## Che cosa indica la conversione?
 
-Il cambio di unità non calcola i valori LDL mancanti né valuta il rischio cardiovascolare. Confronta ogni risultato con le informazioni di riferimento sul referto. Per la glicemia usa il [convertitore della glicemia](../blood-sugar-converter/). Per l’emoglobina glicata usa il [convertitore HbA1c](../hba1c-converter/).
+Il cambio di unità non calcola i valori LDL mancanti né valuta il rischio cardiovascolare. Confronta ogni risultato con le informazioni di riferimento sul referto. Per la glicemia usa il [convertitore della glicemia](/it/tools/blood-sugar-converter/). Per l’emoglobina glicata usa il [convertitore HbA1c](/it/tools/hba1c-converter/).

@@ -10,5 +10,5 @@
   "copy": "Sonuçları kopyala",
   "copied": "Kopyalandı",
   "copyFailed": "Kopyalanamadı",
-  "note": "Değer girmeden önce satırı kontrol edin. Trigliserid için farklı bir dönüşüm katsayısı kullanılır."
+  "note": "Dönüştürülen değerler yuvarlanır. Trigliserid için farklı bir dönüşüm katsayısı kullanılır."
 }

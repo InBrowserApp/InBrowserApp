@@ -10,5 +10,5 @@
   "copy": "Copia risultati",
   "copied": "Copiato",
   "copyFailed": "Copia non riuscita",
-  "note": "Controlla la riga prima di inserire un valore. I trigliceridi usano un fattore di conversione diverso."
+  "note": "I valori convertiti sono arrotondati. I trigliceridi usano un fattore di conversione diverso."
 }

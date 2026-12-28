@@ -10,5 +10,5 @@
   "copy": "Kopiuj wyniki",
   "copied": "Skopiowano",
   "copyFailed": "Nie udało się skopiować",
-  "note": "Sprawdź wiersz przed wpisaniem wartości. Trójglicerydy mają inny współczynnik przeliczeniowy."
+  "note": "Przeliczone wartości są zaokrąglane. Dla trójglicerydów stosuje się inny współczynnik przeliczeniowy."
 }

@@ -13,4 +13,4 @@ Deel door de bijbehorende factor om mmol/L naar mg/dL om te rekenen. Bijvoorbeel
 
 ## Wat zegt de omrekening?
 
-Een andere eenheid berekent geen ontbrekende LDL-waarden en beoordeelt het risico op hart- en vaatziekten niet. Vergelijk elk resultaat met de referentie-informatie op je uitslag. Gebruik voor bloedglucose de [bloedsuikeromzetter](../blood-sugar-converter/). Gebruik voor geglyceerd hemoglobine de [HbA1c-omzetter](../hba1c-converter/).
+Een andere eenheid berekent geen ontbrekende LDL-waarden en beoordeelt het risico op hart- en vaatziekten niet. Vergelijk elk resultaat met de referentie-informatie op je uitslag. Gebruik voor bloedglucose de [bloedsuikeromzetter](/nl/tools/blood-sugar-converter/). Gebruik voor geglyceerd hemoglobine de [HbA1c-omzetter](/nl/tools/hba1c-converter/).

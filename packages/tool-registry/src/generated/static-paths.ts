@@ -22358,6 +22358,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "cholesterol-converter",
+    language: "ar",
+  },
+  {
+    slug: "cholesterol-converter",
+    language: "de",
+  },
+  {
+    slug: "cholesterol-converter",
+    language: "en",
+  },
+  {
+    slug: "cholesterol-converter",
+    language: "es",
+  },
+  {
+    slug: "cholesterol-converter",
+    language: "fr",
+  },
+  {
+    slug: "cholesterol-converter",
+    language: "he",
+  },
+  {
+    slug: "cholesterol-converter",
+    language: "hi",
+  },
+  {
+    slug: "cholesterol-converter",
+    language: "id",
+  },
+  {
+    slug: "cholesterol-converter",
+    language: "it",
+  },
+  {
+    slug: "cholesterol-converter",
+    language: "ja",
+  },
+  {
+    slug: "cholesterol-converter",
+    language: "ko",
+  },
+  {
+    slug: "cholesterol-converter",
+    language: "ms",
+  },
+  {
+    slug: "cholesterol-converter",
+    language: "nl",
+  },
+  {
+    slug: "cholesterol-converter",
+    language: "no",
+  },
+  {
+    slug: "cholesterol-converter",
+    language: "pl",
+  },
+  {
+    slug: "cholesterol-converter",
+    language: "pt",
+  },
+  {
+    slug: "cholesterol-converter",
+    language: "ru",
+  },
+  {
+    slug: "cholesterol-converter",
+    language: "sv",
+  },
+  {
+    slug: "cholesterol-converter",
+    language: "th",
+  },
+  {
+    slug: "cholesterol-converter",
+    language: "tr",
+  },
+  {
+    slug: "cholesterol-converter",
+    language: "vi",
+  },
+  {
+    slug: "cholesterol-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "cholesterol-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "chord-progression-builder",
     language: "ar",
   },

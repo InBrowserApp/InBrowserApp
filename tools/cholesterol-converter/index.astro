@@ -26,7 +26,7 @@ const Intro = resolveLocale<AstroComponentFactory>(
 )!
 ---
 
-<ToolPageShell title={meta.name} description={meta.description}>
+<ToolPageShell className="[overflow-wrap:anywhere]" title={meta.name} description={meta.description}>
   <CholesterolConverter client:load lang={lang} messages={messages} />
   <ToolArticle className="[overflow-wrap:anywhere] [&_code]:[direction:ltr] [&_code]:[unicode-bidi:isolate]">
     <Intro />

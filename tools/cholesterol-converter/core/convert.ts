@@ -23,12 +23,13 @@ export function convert(test: Test, reading: Reading, lang: string) {
   const output = fromMass ? input.times(factor) : input.div(factor)
   const digits = fromMass ? 2 : 1
   const rounded = output.toDecimalPlaces(digits)
-  const converted = rounded.isZero() && !output.isZero()
-    ? output.toNumber().toLocaleString(lang, { maximumSignificantDigits: 2 })
-    : rounded.toNumber().toLocaleString(lang, {
-        maximumFractionDigits: digits,
-        useGrouping: false,
-      })
+  const converted =
+    rounded.isZero() && !output.isZero()
+      ? output.toNumber().toLocaleString(lang, { maximumSignificantDigits: 2 })
+      : rounded.toNumber().toLocaleString(lang, {
+          maximumFractionDigits: digits,
+          useGrouping: false,
+        })
 
   return fromMass
     ? { "mg/dL": raw, "mmol/L": converted }

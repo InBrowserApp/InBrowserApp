@@ -13,4 +13,4 @@ För att omvandla mmol/L till mg/dL, dividera med motsvarande faktor. Till exemp
 
 ## Vad visar omvandlingen?
 
-Att byta enhet beräknar inte saknade LDL-värden och bedömer inte risken för hjärt-kärlsjukdom. Jämför varje resultat med referensinformationen på ditt provsvar. För blodglukos, använd [blodsockeromvandlaren](../blood-sugar-converter/). För glykerat hemoglobin, använd [HbA1c-omvandlaren](../hba1c-converter/).
+Att byta enhet beräknar inte saknade LDL-värden och bedömer inte risken för hjärt-kärlsjukdom. Jämför varje resultat med referensinformationen på ditt provsvar. För blodglukos, använd [blodsockeromvandlaren](/sv/tools/blood-sugar-converter/). För glykerat hemoglobin, använd [HbA1c-omvandlaren](/sv/tools/hba1c-converter/).

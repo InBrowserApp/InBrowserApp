@@ -1,7 +1,7 @@
 import { cleanup, fireEvent, render, screen } from "@testing-library/react"
 import { afterEach, expect, it, vi } from "vitest"
 import CholesterolConverter from "./client"
-import { convert, type Test, type Unit } from "./convert"
+import { convert, type Test, type Unit } from "./core/convert"
 import m from "./messages/en.json"
 
 afterEach(() => {
@@ -9,7 +9,12 @@ afterEach(() => {
   vi.unstubAllGlobals()
 })
 
-function convertValue(test: Test, raw: string, source: Unit = "mg/dL", lang = "en") {
+function convertValue(
+  test: Test,
+  raw: string,
+  source: Unit = "mg/dL",
+  lang = "en"
+) {
   return convert(test, { source, raw }, lang)
 }
 
@@ -65,7 +70,14 @@ it("distinguishes blank, zero and nonzero results and rejects ambiguous input", 
     "mg/dL": "0.0001",
     "mmol/L": "0.0000011",
   })
-  for (const invalid of ["-1", "100 mg/dL", "1e3", "0.00001", "99999.1", "9".repeat(1000)]) {
+  for (const invalid of [
+    "-1",
+    "100 mg/dL",
+    "1e3",
+    "0.00001",
+    "99999.1",
+    "9".repeat(1000),
+  ]) {
     expect(convertValue("total", invalid)).toBe("invalid")
   }
 })
@@ -74,7 +86,8 @@ it("keeps independent sources and copies only completed rows", async () => {
   const writeText = vi.fn().mockResolvedValue(undefined)
   vi.stubGlobal("navigator", { clipboard: { writeText } })
   render(<CholesterolConverter lang="en" messages={m} />)
-  const field = (name: string) => screen.getByRole<HTMLInputElement>("textbox", { name })
+  const field = (name: string) =>
+    screen.getByRole<HTMLInputElement>("textbox", { name })
   const total = field(m.total + " · mg/dL")
   const tg = field(m.tg + " · mmol/L")
   const fill = (input: HTMLElement, value: string) =>
@@ -90,10 +103,14 @@ it("keeps independent sources and copies only completed rows", async () => {
   )
   await screen.findByText(m.copied)
   fill(total, "-1")
-  expect(total.getAttribute("aria-describedby")).toBe(screen.getByRole("alert").id)
+  expect(total.getAttribute("aria-describedby")).toBe(
+    screen.getByRole("alert").id
+  )
   expect(field(m.total + " · mmol/L").value).toBe("")
   expect(tg.value).toBe("1.6935")
-  expect(screen.getByRole<HTMLButtonElement>("button", { name: m.copy }).disabled).toBe(true)
+  expect(
+    screen.getByRole<HTMLButtonElement>("button", { name: m.copy }).disabled
+  ).toBe(true)
   fireEvent.click(screen.getByText(m.clear))
   expect(document.activeElement).toBe(total)
   expect(tg.value).toBe("")

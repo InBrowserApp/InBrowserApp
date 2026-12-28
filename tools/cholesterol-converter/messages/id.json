@@ -10,5 +10,5 @@
   "copy": "Salin hasil",
   "copied": "Disalin",
   "copyFailed": "Gagal menyalin",
-  "note": "Periksa baris sebelum memasukkan nilai. Trigliserida menggunakan faktor konversi yang berbeda."
+  "note": "Nilai hasil konversi dibulatkan. Trigliserida menggunakan faktor konversi yang berbeda."
 }

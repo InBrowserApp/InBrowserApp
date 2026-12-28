@@ -13,4 +13,4 @@ Aby przeliczyć mmol/L na mg/dL, podziel wartość przez odpowiedni współczynn
 
 ## Co mówi mi przeliczenie?
 
-Zmiana jednostek nie oblicza brakujących wartości LDL ani nie ocenia ryzyka chorób sercowo-naczyniowych. Porównaj każdy wynik z informacjami o zakresie referencyjnym na wyniku badania. Dla glukozy we krwi użyj [konwertera cukru we krwi](../blood-sugar-converter/). Dla hemoglobiny glikowanej użyj [konwertera HbA1c](../hba1c-converter/).
+Zmiana jednostek nie oblicza brakujących wartości LDL ani nie ocenia ryzyka chorób sercowo-naczyniowych. Porównaj każdy wynik z informacjami o zakresie referencyjnym na wyniku badania. Dla glukozy we krwi użyj [konwertera cukru we krwi](/pl/tools/blood-sugar-converter/). Dla hemoglobiny glikowanej użyj [konwertera HbA1c](/pl/tools/hba1c-converter/).

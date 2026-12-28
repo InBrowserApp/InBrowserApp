@@ -10,5 +10,5 @@
   "copy": "Kopiera resultat",
   "copied": "Kopierat",
   "copyFailed": "Kunde inte kopiera",
-  "note": "Kontrollera raden innan du anger ett värde. Triglycerider använder en annan omräkningsfaktor."
+  "note": "Omräknade värden avrundas. För triglycerider används en annan omräkningsfaktor."
 }

@@ -10,5 +10,5 @@
   "copy": "Kopier resultater",
   "copied": "Kopiert",
   "copyFailed": "Kunne ikke kopiere",
-  "note": "Kontroller raden før du skriver inn en verdi. Triglyserider bruker en annen omregningsfaktor."
+  "note": "Omregnede verdier avrundes. Triglyserider bruker en annen omregningsfaktor."
 }

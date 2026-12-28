@@ -330,6 +330,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "chm-to-pdf-converter": () => import("@tool/chm-to-pdf-converter/page"),
   "chm-viewer": () => import("@tool/chm-viewer/page"),
   "chmod-calculator": () => import("@tool/chmod-calculator/page"),
+  "cholesterol-converter": () => import("@tool/cholesterol-converter/page"),
   "chord-progression-builder": () =>
     import("@tool/chord-progression-builder/page"),
   "chromatic-tuner": () => import("@tool/chromatic-tuner/page"),

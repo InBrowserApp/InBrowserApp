@@ -10,5 +10,5 @@
   "copy": "Sao chép kết quả",
   "copied": "Đã sao chép",
   "copyFailed": "Không thể sao chép",
-  "note": "Kiểm tra đúng hàng trước khi nhập giá trị. Triglycerid dùng hệ số chuyển đổi khác."
+  "note": "Giá trị chuyển đổi được làm tròn. Triglycerid dùng hệ số chuyển đổi khác."
 }

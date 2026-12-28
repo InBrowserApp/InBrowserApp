@@ -13,4 +13,4 @@
 
 ## 換算結果代表什麼？
 
-單位換算不會計算缺少的 LDL 數值，也不會評估心血管風險。請將各項結果與報告中的參考資訊比較。血糖請使用[血糖換算器](../blood-sugar-converter/)。糖化血色素請使用 [HbA1c 換算器](../hba1c-converter/)。
+單位換算不會計算缺少的 LDL 數值，也不會評估心血管風險。請將各項結果與報告中的參考資訊比較。血糖請使用[血糖換算器](/zh-TW/tools/blood-sugar-converter/)。糖化血色素請使用 [HbA1c 換算器](/zh-TW/tools/hba1c-converter/)。
