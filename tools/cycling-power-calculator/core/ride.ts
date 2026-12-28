@@ -27,7 +27,7 @@ export const initial: Input = {
   density: 1.225,
   efficiency: 97,
 }
-function scale(input: Input, k: Field) {
+export function scale(input: Input, k: Field) {
   if (k === "speed" || k === "wind")
     return input.speedUnit === "mph" ? 0.44704 : 1 / 3.6
   return k === "mass" && input.massUnit === "lb" ? 0.45359237 : 1
@@ -77,14 +77,20 @@ export function changeUnit(
   return next
 }
 type Conditions = Record<Exclude<Field, "power" | "speed">, number>
+// Ignore roundoff when opposing forces cancel, without cutting off small forces.
+function balance(a: number, b: number) {
+  return Math.abs(a + b) <= 8 * Number.EPSILON * (Math.abs(a) + Math.abs(b))
+    ? 0
+    : a + b
+}
 export function ride(c: Conditions, method: Method, target: number) {
   const slope = c.grade / 100
   const normal = (c.mass * 9.80665) / Math.hypot(1, slope)
-  const road = normal * (slope + c.rolling)
+  const road = normal * balance(slope, c.rolling)
   const aero = (c.area * c.density) / 2
   const efficiency = c.efficiency / 100
   const drag = (v: number) => aero * (v + c.wind) * Math.abs(v + c.wind)
-  const resistance = (v: number) => road + drag(v)
+  const resistance = (v: number) => balance(road, drag(v))
   function findSpeed() {
     if (target === 0 && resistance(0) >= 0) return 0
     // Resistance increases with speed. Pedal force at fixed power decreases.

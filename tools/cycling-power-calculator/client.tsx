@@ -8,6 +8,7 @@ import {
   calculate,
   changeUnit,
   display,
+  scale,
   advanced,
   initial,
   type Method,
@@ -53,13 +54,7 @@ export default function CyclingPowerCalculator({
     ? [
         watts
           ? [m.required, format(r.power)]
-          : [
-              m.pace,
-              format(
-                r.speed * (input.speedUnit === "mph" ? 1 / 0.44704 : 3.6),
-                input.speedUnit
-              ),
-            ],
+          : [m.pace, format(r.speed / scale(input, "speed"), input.speedUnit)],
         [m.drag, format(r.drag)],
         [m.tires, format(r.tires)],
         [m.gravity, format(r.gravity)],
@@ -218,12 +213,13 @@ export default function CyclingPowerCalculator({
         </Button>
       </fieldset>
       <section className={panel + " bg-muted/30"}>
-        <div role="status" className="grid min-w-0 gap-3">
+        <div className="grid min-w-0 gap-3">
           {r ? (
             <dl className="grid min-w-0 gap-3 tabular-nums">
               {rows.map(([label, value], i) => (
                 <div
                   key={label}
+                  aria-live={i ? "off" : "polite"}
                   className="flex flex-wrap items-center justify-between gap-2 border-b pb-3"
                 >
                   <dt className="text-sm font-medium">{label}</dt>
@@ -240,10 +236,19 @@ export default function CyclingPowerCalculator({
             </dl>
           ) : (
             <p className="text-sm text-muted-foreground">
-              {problem ? m.advanced + " · " + m[problem] : m.empty}
+              {problem
+                ? m.advanced + " · " + m[problem]
+                : Object.keys(errors).length
+                  ? "—"
+                  : m.empty}
             </p>
           )}
-          {note && <p className="text-sm text-muted-foreground">{note}</p>}
+          <div
+            aria-live="polite"
+            className="text-sm text-muted-foreground empty:hidden"
+          >
+            {note}
+          </div>
         </div>
         <ToolCopyButton
           key={copy}

@@ -102,6 +102,10 @@ test.each(["en", "he"])(
     edit(m.grade, "-5")
     screen.getByText(m.braking)
     edit(m.solve, "velocity")
+    edit(m.power, "-1")
+    screen.getByText(m.nonnegative)
+    fireEvent.click(screen.getByText(m.reset))
+    edit(m.grade, "-5")
     edit(m.power, "0")
     screen.getByText(m.coast)
     edit(m.grade, "0")
@@ -127,3 +131,15 @@ test.each(["en", "he"])(
     expect(writeText.mock.calls[0]![0]).toContain("152.74 W")
   }
 )
+test("cancelling forces do not invent motion or braking", () => {
+  for (const grade of [-0.9, -0.07]) {
+    const c = { ...road, grade, rolling: grade === -0.9 ? 0.009 : 0.0007 }
+    expect(ride(c, "velocity", 0).speed).toBe(0)
+    const r = ride({ ...c, wind: -30 / 3.6 }, "watts", 30 / 3.6)
+    expect(r.brake).toBe(0)
+    expect(r.power).toBe(0)
+  }
+  expect(
+    ride({ ...road, rolling: 1e-13, wind: -1 }, "watts", 1).power
+  ).toBeGreaterThan(0)
+})
