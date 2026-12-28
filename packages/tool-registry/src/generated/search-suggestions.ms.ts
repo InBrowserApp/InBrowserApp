@@ -7014,6 +7014,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator Luas Permukaan",
+    slug: "surface-area-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator Saiz Sampel Tinjauan",
     slug: "survey-sample-size-calculator",
   },

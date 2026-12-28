@@ -7014,6 +7014,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Surface Area Calculator",
+    slug: "surface-area-calculator",
+  },
+  {
+    category: "math",
     name: "Survey Sample Size Calculator",
     slug: "survey-sample-size-calculator",
   },

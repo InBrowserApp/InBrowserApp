@@ -7014,6 +7014,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calculateur d’aire de surface",
+    slug: "surface-area-calculator",
+  },
+  {
+    category: "math",
     name: "Calculateur de taille d’échantillon pour un sondage",
     slug: "survey-sample-size-calculator",
   },

@@ -7014,6 +7014,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "מחשבון שטח פנים",
+    slug: "surface-area-calculator",
+  },
+  {
+    category: "math",
     name: "מחשבון גודל מדגם לסקר",
     slug: "survey-sample-size-calculator",
   },

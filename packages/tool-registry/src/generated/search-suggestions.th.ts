@@ -7014,6 +7014,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "เครื่องคำนวณพื้นที่ผิว",
+    slug: "surface-area-calculator",
+  },
+  {
+    category: "math",
     name: "เครื่องคำนวณขนาดตัวอย่างสำหรับการสำรวจ",
     slug: "survey-sample-size-calculator",
   },

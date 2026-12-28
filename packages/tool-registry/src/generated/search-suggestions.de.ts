@@ -7014,6 +7014,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Oberfläche berechnen",
+    slug: "surface-area-calculator",
+  },
+  {
+    category: "math",
     name: "Stichprobengröße für Umfragen",
     slug: "survey-sample-size-calculator",
   },

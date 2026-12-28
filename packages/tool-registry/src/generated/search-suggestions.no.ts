@@ -7014,6 +7014,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Overflateareal-kalkulator",
+    slug: "surface-area-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator for utvalgsstørrelse i spørreundersøkelser",
     slug: "survey-sample-size-calculator",
   },

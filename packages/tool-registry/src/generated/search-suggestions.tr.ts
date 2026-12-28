@@ -7014,6 +7014,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Yüzey Alanı Hesaplayıcı",
+    slug: "surface-area-calculator",
+  },
+  {
+    category: "math",
     name: "Anket Örneklem Büyüklüğü Hesaplayıcı",
     slug: "survey-sample-size-calculator",
   },

@@ -183046,6 +183046,142 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "surface-area-calculator",
+    category: "math",
+    secondaryCategories: ["3d-cad"],
+    icon: "box",
+    tags: [
+      "surface area calculator",
+      "total surface area",
+      "lateral surface area",
+      "open top box",
+      "rectangular prism",
+      "cube",
+      "cylinder",
+      "cone",
+      "sphere",
+      "square pyramid",
+      "slant height",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مساحة السطح",
+        description:
+          "احسب مساحة سطح متوازي المستطيلات أو المكعب أو الأسطوانة أو الكرة أو المخروط أو الهرم المربع، وقارن المساحة الكلية والجانبية والمفتوحة.",
+      },
+      de: {
+        name: "Oberfläche berechnen",
+        description:
+          "Berechne die Oberfläche von Quader, Würfel, Zylinder, Kugel, Kegel oder quadratischer Pyramide. Vergleiche Gesamt-, Mantel- und oben offene Fläche und rechne Flächeneinheiten um.",
+      },
+      en: {
+        name: "Surface Area Calculator",
+        description:
+          "Find the surface area of a box, cube, cylinder, sphere, cone or square pyramid. Compare total, lateral and open-top areas and convert between square units.",
+      },
+      es: {
+        name: "Calculadora de área superficial",
+        description:
+          "Calcula el área superficial de una caja, cubo, cilindro, esfera, cono o pirámide cuadrada. Compara áreas total, lateral y sin tapa y convierte unidades cuadradas.",
+      },
+      fr: {
+        name: "Calculateur d’aire de surface",
+        description:
+          "Calculez l’aire de surface d’un pavé, cube, cylindre, sphère, cône ou pyramide carrée. Comparez les aires totale, latérale et sans couvercle et convertissez les unités carrées.",
+      },
+      he: {
+        name: "מחשבון שטח פנים",
+        description:
+          "חישוב שטח פנים של תיבה, קובייה, גליל, כדור, חרוט או פירמידה ריבועית. השוו שטח כולל, מעטפת ושטח ללא מכסה.",
+      },
+      hi: {
+        name: "पृष्ठीय क्षेत्रफल कैलकुलेटर",
+        description:
+          "घनाभ, घन, बेलन, गोले, शंकु या वर्ग पिरामिड का पृष्ठीय क्षेत्रफल निकालें। कुल, पार्श्व और खुले ऊपरी क्षेत्रफल की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Luas Permukaan",
+        description:
+          "Hitung luas permukaan balok, kubus, tabung, bola, kerucut, atau limas persegi. Bandingkan luas total, selimut, dan tanpa tutup.",
+      },
+      it: {
+        name: "Calcolatore dell’area superficiale",
+        description:
+          "Calcola l’area superficiale di parallelepipedo, cubo, cilindro, sfera, cono o piramide quadrata. Confronta area totale, laterale e senza coperchio e converti le unità quadrate.",
+      },
+      ja: {
+        name: "表面積計算機",
+        description:
+          "直方体、立方体、円柱、球、円錐、正四角錐の表面積を計算。全表面積、側面積、上面なしの面積を比較し、平方単位を変換できます。",
+      },
+      ko: {
+        name: "겉넓이 계산기",
+        description:
+          "직육면체, 정육면체, 원기둥, 구, 원뿔 또는 정사각뿔의 겉넓이를 구하세요. 전체 겉넓이, 옆넓이와 윗면을 뺀 넓이를 비교하고 제곱 단위를 변환합니다.",
+      },
+      ms: {
+        name: "Kalkulator Luas Permukaan",
+        description:
+          "Cari luas permukaan kuboid, kubus, silinder, sfera, kon atau piramid segi empat sama. Bandingkan luas jumlah, sisi dan tanpa bahagian atas.",
+      },
+      nl: {
+        name: "Oppervlakte van ruimtefiguren",
+        description:
+          "Bereken de oppervlakte van een balk, kubus, cilinder, bol, kegel of vierkante piramide. Vergelijk totale, zij- en open bovenvlakken en reken oppervlakte-eenheden om.",
+      },
+      no: {
+        name: "Overflateareal-kalkulator",
+        description:
+          "Finn overflatearealet til en boks, kube, sylinder, kule, kjegle eller kvadratisk pyramide. Sammenlign totalt areal, sideareal og åpen topp og konverter arealenheter.",
+      },
+      pl: {
+        name: "Kalkulator pola powierzchni",
+        description:
+          "Oblicz pole powierzchni prostopadłościanu, sześcianu, walca, kuli, stożka lub ostrosłupa prawidłowego czworokątnego. Porównaj pole całkowite, boczne i bez góry.",
+      },
+      pt: {
+        name: "Calculadora de área superficial",
+        description:
+          "Calcule a área superficial de uma caixa, cubo, cilindro, esfera, cone ou pirâmide quadrada. Compare áreas total, lateral e sem tampa e converta unidades quadradas.",
+      },
+      ru: {
+        name: "Калькулятор площади поверхности",
+        description:
+          "Найдите площадь поверхности прямоугольного параллелепипеда, куба, цилиндра, сферы, конуса или квадратной пирамиды. Сравните полную, боковую и открытую площадь.",
+      },
+      sv: {
+        name: "Beräkna ytarea",
+        description:
+          "Beräkna ytarean på ett rätblock, en kub, cylinder, sfär, kon eller kvadratisk pyramid. Jämför total area, mantelyta och öppen topp och omvandla areaenheter.",
+      },
+      th: {
+        name: "เครื่องคำนวณพื้นที่ผิว",
+        description:
+          "หาพื้นที่ผิวทรงสี่เหลี่ยม ลูกบาศก์ ทรงกระบอก ทรงกลม กรวย หรือพีระมิดฐานสี่เหลี่ยมจัตุรัส เปรียบเทียบพื้นที่ผิวทั้งหมด พื้นที่ผิวข้าง และแบบไม่มีด้านบน พร้อมแปลงหน่วยพื้นที่",
+      },
+      tr: {
+        name: "Yüzey Alanı Hesaplayıcı",
+        description:
+          "Dikdörtgenler prizması, küp, silindir, küre, koni veya kare piramidin yüzey alanını bulun. Toplam, yanal ve üstü açık alanları karşılaştırın ve kare birimleri dönüştürün.",
+      },
+      vi: {
+        name: "Máy tính diện tích bề mặt",
+        description:
+          "Tính diện tích bề mặt hình hộp chữ nhật, lập phương, hình trụ, khối cầu, hình nón hoặc hình chóp đáy vuông. So sánh diện tích toàn phần, xung quanh và không có mặt trên, rồi đổi đơn vị vuông.",
+      },
+      "zh-CN": {
+        name: "表面积计算器",
+        description:
+          "计算长方体、正方体、圆柱、球体、圆锥或正四棱锥的表面积。比较总表面积、侧面积和无盖表面积，并换算面积单位。",
+      },
+      "zh-TW": {
+        name: "表面積計算機",
+        description:
+          "計算長方體、正方體、圓柱體、球體、圓錐體或正四角錐的表面積。比較總表面積、側面積和無蓋表面積，並換算面積單位。",
+      },
+    },
+  },
+  {
     slug: "survey-sample-size-calculator",
     category: "math",
     icon: "contact-round",

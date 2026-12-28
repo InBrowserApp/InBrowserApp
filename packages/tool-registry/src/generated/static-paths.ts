@@ -128986,6 +128986,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "surface-area-calculator",
+    language: "ar",
+  },
+  {
+    slug: "surface-area-calculator",
+    language: "de",
+  },
+  {
+    slug: "surface-area-calculator",
+    language: "en",
+  },
+  {
+    slug: "surface-area-calculator",
+    language: "es",
+  },
+  {
+    slug: "surface-area-calculator",
+    language: "fr",
+  },
+  {
+    slug: "surface-area-calculator",
+    language: "he",
+  },
+  {
+    slug: "surface-area-calculator",
+    language: "hi",
+  },
+  {
+    slug: "surface-area-calculator",
+    language: "id",
+  },
+  {
+    slug: "surface-area-calculator",
+    language: "it",
+  },
+  {
+    slug: "surface-area-calculator",
+    language: "ja",
+  },
+  {
+    slug: "surface-area-calculator",
+    language: "ko",
+  },
+  {
+    slug: "surface-area-calculator",
+    language: "ms",
+  },
+  {
+    slug: "surface-area-calculator",
+    language: "nl",
+  },
+  {
+    slug: "surface-area-calculator",
+    language: "no",
+  },
+  {
+    slug: "surface-area-calculator",
+    language: "pl",
+  },
+  {
+    slug: "surface-area-calculator",
+    language: "pt",
+  },
+  {
+    slug: "surface-area-calculator",
+    language: "ru",
+  },
+  {
+    slug: "surface-area-calculator",
+    language: "sv",
+  },
+  {
+    slug: "surface-area-calculator",
+    language: "th",
+  },
+  {
+    slug: "surface-area-calculator",
+    language: "tr",
+  },
+  {
+    slug: "surface-area-calculator",
+    language: "vi",
+  },
+  {
+    slug: "surface-area-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "surface-area-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "survey-sample-size-calculator",
     language: "ar",
   },

@@ -7014,6 +7014,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "पृष्ठीय क्षेत्रफल कैलकुलेटर",
+    slug: "surface-area-calculator",
+  },
+  {
+    category: "math",
     name: "सर्वेक्षण नमूना आकार कैलकुलेटर",
     slug: "survey-sample-size-calculator",
   },

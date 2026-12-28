@@ -7014,6 +7014,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "حاسبة مساحة السطح",
+    slug: "surface-area-calculator",
+  },
+  {
+    category: "math",
     name: "حاسبة حجم عينة الاستبيان",
     slug: "survey-sample-size-calculator",
   },

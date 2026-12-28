@@ -7014,6 +7014,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Beräkna ytarea",
+    slug: "surface-area-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkylator för stickprovsstorlek i enkäter",
     slug: "survey-sample-size-calculator",
   },

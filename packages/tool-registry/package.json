@@ -1409,6 +1409,7 @@
     "@tool/sudoku-solver": "workspace:*",
     "@tool/sunrise-sunset-calculator": "workspace:*",
     "@tool/sup-to-srt-converter": "workspace:*",
+    "@tool/surface-area-calculator": "workspace:*",
     "@tool/survey-sample-size-calculator": "workspace:*",
     "@tool/svg-optimizer": "workspace:*",
     "@tool/svg-path-length-calculator": "workspace:*",
