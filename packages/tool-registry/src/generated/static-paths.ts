@@ -95038,6 +95038,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "paver-calculator",
+    language: "ar",
+  },
+  {
+    slug: "paver-calculator",
+    language: "de",
+  },
+  {
+    slug: "paver-calculator",
+    language: "en",
+  },
+  {
+    slug: "paver-calculator",
+    language: "es",
+  },
+  {
+    slug: "paver-calculator",
+    language: "fr",
+  },
+  {
+    slug: "paver-calculator",
+    language: "he",
+  },
+  {
+    slug: "paver-calculator",
+    language: "hi",
+  },
+  {
+    slug: "paver-calculator",
+    language: "id",
+  },
+  {
+    slug: "paver-calculator",
+    language: "it",
+  },
+  {
+    slug: "paver-calculator",
+    language: "ja",
+  },
+  {
+    slug: "paver-calculator",
+    language: "ko",
+  },
+  {
+    slug: "paver-calculator",
+    language: "ms",
+  },
+  {
+    slug: "paver-calculator",
+    language: "nl",
+  },
+  {
+    slug: "paver-calculator",
+    language: "no",
+  },
+  {
+    slug: "paver-calculator",
+    language: "pl",
+  },
+  {
+    slug: "paver-calculator",
+    language: "pt",
+  },
+  {
+    slug: "paver-calculator",
+    language: "ru",
+  },
+  {
+    slug: "paver-calculator",
+    language: "sv",
+  },
+  {
+    slug: "paver-calculator",
+    language: "th",
+  },
+  {
+    slug: "paver-calculator",
+    language: "tr",
+  },
+  {
+    slug: "paver-calculator",
+    language: "vi",
+  },
+  {
+    slug: "paver-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "paver-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "pay-raise-calculator",
     language: "ar",
   },

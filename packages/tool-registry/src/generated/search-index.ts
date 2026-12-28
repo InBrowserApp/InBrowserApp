@@ -134760,6 +134760,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "paver-calculator",
+    category: "math",
+    secondaryCategories: ["3d-cad"],
+    icon: "grid-3x3",
+    tags: [
+      "paver calculator",
+      "patio pavers",
+      "paving slabs",
+      "block paving",
+      "paver base",
+      "gravel",
+      "bedding sand",
+      "edging",
+      "walkway",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة بلاط الرصف",
+        description:
+          "قدّر عدد بلاطات الرصف للفناء أو الممر مع هدر القص، واحسب حجم قاعدة الحصى ورمل الفرشة وطول الحواف بالوحدات المترية أو الأمريكية.",
+      },
+      de: {
+        name: "Pflastersteine berechnen",
+        description:
+          "Schätze die Anzahl Pflastersteine für Terrasse oder Weg. Berücksichtige Verschnitt und berechne Schottertragschicht, Bettungssand und Randlänge in metrischen oder US-Einheiten.",
+      },
+      en: {
+        name: "Paver Calculator",
+        description:
+          "Estimate how many pavers you need for a patio or path. Include cutting waste and calculate gravel base volume, bedding sand and edging length in metric or US units.",
+      },
+      es: {
+        name: "Calculadora de adoquines",
+        description:
+          "Calcula cuántos adoquines necesitas para un patio o sendero. Incluye recortes y roturas y calcula la base de grava, la arena de asiento y el borde en unidades métricas o estadounidenses.",
+      },
+      fr: {
+        name: "Calculateur de pavés",
+        description:
+          "Estimez le nombre de pavés pour une terrasse ou une allée. Ajoutez les pertes de coupe et calculez le volume de base en gravier, le sable de pose et les bordures en unités métriques ou américaines.",
+      },
+      he: {
+        name: "מחשבון אבני ריצוף",
+        description:
+          "הערכת מספר אבני הריצוף לחצר או לשביל, כולל פחת לחיתוך, וחישוב נפח מצע חצץ, חול ומסגרת במידות מטריות או אמריקאיות.",
+      },
+      hi: {
+        name: "पेवर कैलकुलेटर",
+        description:
+          "आंगन या रास्ते के लिए पेवर की संख्या, कटाई की अतिरिक्त मात्रा, बजरी आधार, बिछाने की रेत और किनारे की लंबाई मीट्रिक या अमेरिकी इकाइयों में निकालें।",
+      },
+      id: {
+        name: "Kalkulator Paving Block",
+        description:
+          "Perkirakan jumlah paving block untuk teras atau jalan setapak, termasuk sisa pemotongan, serta volume dasar kerikil, pasir alas, dan panjang tepi dalam satuan metrik atau AS.",
+      },
+      it: {
+        name: "Calcolatore di masselli",
+        description:
+          "Stima quanti masselli servono per un patio o vialetto. Includi sfridi e rotture e calcola il volume della base in ghiaia, della sabbia di allettamento e la lunghezza dei bordi.",
+      },
+      ja: {
+        name: "舗装ブロック計算機",
+        description:
+          "テラスや小道に必要な舗装ブロックの数を、切断や破損の余裕を含めて推定。砕石路盤、敷き砂、見切り材の長さも計算できます。",
+      },
+      ko: {
+        name: "포장 블록 계산기",
+        description:
+          "테라스나 보도에 필요한 포장 블록 수를 절단 손실과 함께 추정하고 쇄석 기층, 깔개 모래와 가장자리 고정재 길이를 계산하세요.",
+      },
+      ms: {
+        name: "Kalkulator Batu Turap",
+        description:
+          "Anggarkan bilangan batu turap untuk laman atau laluan termasuk lebihan potongan, serta isipadu asas kerikil, pasir alas dan panjang pengadang dalam unit metrik atau AS.",
+      },
+      nl: {
+        name: "Bestrating berekenen",
+        description:
+          "Schat het aantal straatstenen voor terras of pad. Houd rekening met snijverlies en bereken funderingsvolume, straatzand en opsluitbanden in metrische of Amerikaanse eenheden.",
+      },
+      no: {
+        name: "Belegningsstein-kalkulator",
+        description:
+          "Beregn antall belegningsstein til terrasse eller gangvei. Ta med kapp og beregn volum for grusfundament, settesand og kantlengde i metriske eller amerikanske enheter.",
+      },
+      pl: {
+        name: "Kalkulator kostki brukowej",
+        description:
+          "Oszacuj liczbę kostek na taras lub ścieżkę. Uwzględnij zapas na cięcie oraz oblicz objętość podbudowy, podsypki i długość obrzeży.",
+      },
+      pt: {
+        name: "Calculadora de pavers",
+        description:
+          "Estime quantos pavers são necessários para um pátio ou caminho. Inclua perdas por cortes e calcule o volume da base de brita, da areia de assentamento e o comprimento das bordas.",
+      },
+      ru: {
+        name: "Калькулятор тротуарной плитки",
+        description:
+          "Оцените количество плитки для площадки или дорожки. Учтите запас на резку и рассчитайте объём основания, песчаной подушки и длину бордюров.",
+      },
+      sv: {
+        name: "Marksten-kalkylator",
+        description:
+          "Uppskatta antal markstenar till uteplats eller gång. Räkna med spill och beräkna volym bärlager, sättsand och kantlängd i metriska eller amerikanska enheter.",
+      },
+      th: {
+        name: "เครื่องคำนวณแผ่นปูพื้น",
+        description:
+          "ประมาณจำนวนแผ่นปูพื้นสำหรับลานหรือทางเดิน รวมเผื่อตัดและแตก พร้อมคำนวณปริมาตรชั้นหินคลุก ทรายรองพื้น และความยาวขอบกั้น ทั้งหน่วยเมตริกและสหรัฐฯ",
+      },
+      tr: {
+        name: "Parke Taşı Hesaplayıcı",
+        description:
+          "Avlu veya yol için gereken parke taşı sayısını tahmin edin. Kesim ve kırılma payını ekleyin, çakıl temel, yataklama kumu ve kenar uzunluğunu hesaplayın.",
+      },
+      vi: {
+        name: "Máy tính gạch lát sân",
+        description:
+          "Ước tính số viên gạch lát sân hoặc lối đi, gồm phần hao hụt khi cắt, cùng thể tích lớp đá nền, cát đệm và chiều dài viền theo hệ mét hoặc Mỹ.",
+      },
+      "zh-CN": {
+        name: "铺路砖计算器",
+        description:
+          "估算露台或步道需要的铺路砖数量，包括切割损耗，并计算碎石基层体积、垫层砂和收边条长度。支持公制和英制。",
+      },
+      "zh-TW": {
+        name: "鋪面磚計算機",
+        description:
+          "估計露台或步道需要的鋪面磚數量，包含切割損耗，並計算碎石基層體積、墊層砂和收邊條長度。支援公制和英制。",
+      },
+    },
+  },
+  {
     slug: "pay-raise-calculator",
     category: "finance",
     icon: "banknote",

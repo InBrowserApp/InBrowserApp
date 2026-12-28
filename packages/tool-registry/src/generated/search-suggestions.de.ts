@@ -5168,6 +5168,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "password-strength-checker",
   },
   {
+    category: "math",
+    name: "Pflastersteine berechnen",
+    slug: "paver-calculator",
+  },
+  {
     category: "finance",
     name: "Gehaltserhöhung berechnen",
     slug: "pay-raise-calculator",
