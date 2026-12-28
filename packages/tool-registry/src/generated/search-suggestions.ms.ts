@@ -933,6 +933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bulk-qr-code-generator",
   },
   {
+    category: "science",
+    name: "Kalkulator Daya Apungan",
+    slug: "buoyancy-calculator",
+  },
+  {
     category: "video",
     name: "Benamkan sari kata dalam video",
     slug: "burn-subtitles-into-video",
@@ -1673,6 +1678,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-aiken-converter",
   },
   {
+    category: "spreadsheet",
+    name: "Penukar CSV ke Anki",
+    slug: "csv-to-anki-converter",
+  },
+  {
     category: "geo",
     name: "Penukar CSV kepada GPX",
     slug: "csv-to-gpx-converter",
@@ -1801,6 +1811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "Pengoptimuman Potongan Panel Kayu",
     slug: "cut-list-optimizer",
+  },
+  {
+    category: "math",
+    name: "Kalkulator Kuasa dan Kelajuan Berbasikal",
+    slug: "cycling-power-calculator",
   },
   {
     category: "math",
@@ -2296,6 +2311,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Kalkulator Sesaran Enjin",
     slug: "engine-displacement-calculator",
+  },
+  {
+    category: "finance",
+    name: "Kalkulator Nilai Perusahaan",
+    slug: "enterprise-value-calculator",
   },
   {
     category: "developer",
@@ -2963,6 +2983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "google-shopping-feed-validator",
   },
   {
+    category: "finance",
+    name: "Kalkulator Model Pertumbuhan Gordon",
+    slug: "gordon-growth-model-calculator",
+  },
+  {
     category: "math",
     name: "Kalkulator GPA",
     slug: "gpa-calculator",
@@ -3554,6 +3579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Kalkulator Impuls dan Momentum",
+    slug: "impulse-and-momentum-calculator",
+  },
+  {
+    category: "science",
     name: "Kalkulator Satah Condong",
     slug: "inclined-plane-calculator",
   },
@@ -3566,6 +3596,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "Tukar Intel HEX dan S-record kepada BIN",
     slug: "intel-hex-to-bin",
+  },
+  {
+    category: "finance",
+    name: "Kalkulator Nisbah Liputan Faedah",
+    slug: "interest-coverage-ratio-calculator",
   },
   {
     category: "pdf",
@@ -3881,6 +3916,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "Penukar JSON → YAML",
     slug: "json-to-yaml-converter",
+  },
+  {
+    category: "developer",
+    name: "Penyemak Terjemahan JSON",
+    slug: "json-translation-checker",
   },
   {
     category: "json",
@@ -5136,6 +5176,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "crypto",
     name: "Pemeriksa Kekuatan Kata Laluan",
     slug: "password-strength-checker",
+  },
+  {
+    category: "math",
+    name: "Kalkulator Batu Turap",
+    slug: "paver-calculator",
   },
   {
     category: "finance",
@@ -6974,6 +7019,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator Luas Permukaan",
+    slug: "surface-area-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator Saiz Sampel Tinjauan",
     slug: "survey-sample-size-calculator",
   },
@@ -7071,6 +7121,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "Pemapar TCX dan Penukar GPX",
     slug: "tcx-viewer",
+  },
+  {
+    category: "spreadsheet",
+    name: "Penukar Sembang Telegram ke CSV",
+    slug: "telegram-chat-to-csv-converter",
   },
   {
     category: "science",

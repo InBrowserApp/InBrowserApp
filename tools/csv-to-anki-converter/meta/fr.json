@@ -1,0 +1,4 @@
+{
+  "name": "Convertisseur CSV vers Anki",
+  "description": "Transformez un CSV ou deux colonnes de tableur en paquet Anki (.apkg). Prévisualisez le recto et le verso de chaque carte et téléchargez le paquet localement."
+}

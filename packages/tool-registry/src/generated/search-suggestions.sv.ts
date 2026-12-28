@@ -933,6 +933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bulk-qr-code-generator",
   },
   {
+    category: "science",
+    name: "Beräkna lyftkraft i vätskor",
+    slug: "buoyancy-calculator",
+  },
+  {
     category: "video",
     name: "Bränn in undertexter i video",
     slug: "burn-subtitles-into-video",
@@ -1673,6 +1678,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-aiken-converter",
   },
   {
+    category: "spreadsheet",
+    name: "CSV till Anki",
+    slug: "csv-to-anki-converter",
+  },
+  {
     category: "geo",
     name: "Konverterare från CSV till GPX",
     slug: "csv-to-gpx-converter",
@@ -1801,6 +1811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "Kapoptimering för skivmaterial",
     slug: "cut-list-optimizer",
+  },
+  {
+    category: "math",
+    name: "Cykelwatt och hastighet",
+    slug: "cycling-power-calculator",
   },
   {
     category: "math",
@@ -2296,6 +2311,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Kalkylator för motorvolym",
     slug: "engine-displacement-calculator",
+  },
+  {
+    category: "finance",
+    name: "Beräkna företagsvärde",
+    slug: "enterprise-value-calculator",
   },
   {
     category: "developer",
@@ -2963,6 +2983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "google-shopping-feed-validator",
   },
   {
+    category: "finance",
+    name: "Gordons tillväxtmodell",
+    slug: "gordon-growth-model-calculator",
+  },
+  {
     category: "math",
     name: "GPA-kalkylator",
     slug: "gpa-calculator",
@@ -3554,6 +3579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Impuls och rörelsemängd",
+    slug: "impulse-and-momentum-calculator",
+  },
+  {
+    category: "science",
     name: "Lutande plan-kalkylator",
     slug: "inclined-plane-calculator",
   },
@@ -3566,6 +3596,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "Konvertera Intel HEX och S-record till BIN",
     slug: "intel-hex-to-bin",
+  },
+  {
+    category: "finance",
+    name: "Räntetäckningsgrad-kalkylator",
+    slug: "interest-coverage-ratio-calculator",
   },
   {
     category: "pdf",
@@ -3881,6 +3916,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "JSON → YAML-omvandlare",
     slug: "json-to-yaml-converter",
+  },
+  {
+    category: "developer",
+    name: "Kontrollera JSON-översättningar",
+    slug: "json-translation-checker",
   },
   {
     category: "json",
@@ -5136,6 +5176,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "crypto",
     name: "Lösenordsstyrke-kontroll",
     slug: "password-strength-checker",
+  },
+  {
+    category: "math",
+    name: "Marksten-kalkylator",
+    slug: "paver-calculator",
   },
   {
     category: "finance",
@@ -6974,6 +7019,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Beräkna ytarea",
+    slug: "surface-area-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkylator för stickprovsstorlek i enkäter",
     slug: "survey-sample-size-calculator",
   },
@@ -7071,6 +7121,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "TCX-visare med GPX-export",
     slug: "tcx-viewer",
+  },
+  {
+    category: "spreadsheet",
+    name: "Konvertera Telegram-chatt till CSV",
+    slug: "telegram-chat-to-csv-converter",
   },
   {
     category: "science",

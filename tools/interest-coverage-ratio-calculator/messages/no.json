@@ -1,0 +1,22 @@
+{
+  "inputs": "Resultatregnskap",
+  "ebit": "Resultat før renter og skatt (EBIT)",
+  "interest": "Rentekostnad",
+  "target": "Måldekning (×, valgfritt)",
+  "hint": "Bruk samme periode, valuta og skala. Skriv renter som en positiv kostnad og tap med minustegn.",
+  "invalid": "Skriv inn opptil 15 sifre uten tusenskilletegn.",
+  "positive": "Skriv inn en verdi større enn null.",
+  "zero": "Uten rentekostnad er forholdstallet udefinert.",
+  "results": "Rentedekning",
+  "ratio": "Rentedekningsgrad",
+  "required": "Nødvendig EBIT ved målet",
+  "surplus": "EBIT over målet",
+  "shortfall": "EBIT-mangel",
+  "met": "EBIT når målet nøyaktig.",
+  "empty": "Skriv inn EBIT og rentekostnad.",
+  "clear": "Tøm",
+  "example": "Last inn eksempel",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

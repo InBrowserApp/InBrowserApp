@@ -933,6 +933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bulk-qr-code-generator",
   },
   {
+    category: "science",
+    name: "Opwaartse kracht berekenen",
+    slug: "buoyancy-calculator",
+  },
+  {
     category: "video",
     name: "Ondertitels in video branden",
     slug: "burn-subtitles-into-video",
@@ -1673,6 +1678,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-aiken-converter",
   },
   {
+    category: "spreadsheet",
+    name: "CSV naar Anki converter",
+    slug: "csv-to-anki-converter",
+  },
+  {
     category: "geo",
     name: "Converter van CSV naar GPX",
     slug: "csv-to-gpx-converter",
@@ -1801,6 +1811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "Zaagplan voor plaatmateriaal",
     slug: "cut-list-optimizer",
+  },
+  {
+    category: "math",
+    name: "Fietsvermogen en snelheid berekenen",
+    slug: "cycling-power-calculator",
   },
   {
     category: "math",
@@ -2296,6 +2311,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Motorcilinderinhoud berekenen",
     slug: "engine-displacement-calculator",
+  },
+  {
+    category: "finance",
+    name: "Ondernemingswaarde berekenen",
+    slug: "enterprise-value-calculator",
   },
   {
     category: "developer",
@@ -2963,6 +2983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "google-shopping-feed-validator",
   },
   {
+    category: "finance",
+    name: "Gordon-groeimodel berekenen",
+    slug: "gordon-growth-model-calculator",
+  },
+  {
     category: "math",
     name: "GPA-calculator",
     slug: "gpa-calculator",
@@ -3554,6 +3579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Impuls en krachtstoot berekenen",
+    slug: "impulse-and-momentum-calculator",
+  },
+  {
+    category: "science",
     name: "Hellend vlak calculator",
     slug: "inclined-plane-calculator",
   },
@@ -3566,6 +3596,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "Intel HEX en S-record naar BIN",
     slug: "intel-hex-to-bin",
+  },
+  {
+    category: "finance",
+    name: "Rentedekkingsgraad berekenen",
+    slug: "interest-coverage-ratio-calculator",
   },
   {
     category: "pdf",
@@ -3881,6 +3916,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "JSON → YAML-converter",
     slug: "json-to-yaml-converter",
+  },
+  {
+    category: "developer",
+    name: "JSON-vertalingen controleren",
+    slug: "json-translation-checker",
   },
   {
     category: "json",
@@ -5136,6 +5176,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "crypto",
     name: "Wachtwoordsterkte Checker",
     slug: "password-strength-checker",
+  },
+  {
+    category: "math",
+    name: "Bestrating berekenen",
+    slug: "paver-calculator",
   },
   {
     category: "finance",
@@ -6974,6 +7019,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Oppervlakte van ruimtefiguren",
+    slug: "surface-area-calculator",
+  },
+  {
+    category: "math",
     name: "Steekproefgrootte voor enquêtes berekenen",
     slug: "survey-sample-size-calculator",
   },
@@ -7071,6 +7121,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "TCX-viewer en GPX-converter",
     slug: "tcx-viewer",
+  },
+  {
+    category: "spreadsheet",
+    name: "Telegram-chat naar CSV converteren",
+    slug: "telegram-chat-to-csv-converter",
   },
   {
     category: "science",

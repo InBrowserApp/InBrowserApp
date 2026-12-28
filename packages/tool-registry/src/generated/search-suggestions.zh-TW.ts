@@ -933,6 +933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bulk-qr-code-generator",
   },
   {
+    category: "science",
+    name: "浮力計算機",
+    slug: "buoyancy-calculator",
+  },
+  {
     category: "video",
     name: "將字幕燒錄至影片",
     slug: "burn-subtitles-into-video",
@@ -1673,6 +1678,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-aiken-converter",
   },
   {
+    category: "spreadsheet",
+    name: "CSV 轉 Anki 轉換器",
+    slug: "csv-to-anki-converter",
+  },
+  {
     category: "geo",
     name: "CSV 轉 GPX 轉換器",
     slug: "csv-to-gpx-converter",
@@ -1801,6 +1811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "板材裁切最佳化",
     slug: "cut-list-optimizer",
+  },
+  {
+    category: "math",
+    name: "騎乘功率與速度計算機",
+    slug: "cycling-power-calculator",
   },
   {
     category: "math",
@@ -2296,6 +2311,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "引擎排氣量計算機",
     slug: "engine-displacement-calculator",
+  },
+  {
+    category: "finance",
+    name: "企業價值計算機",
+    slug: "enterprise-value-calculator",
   },
   {
     category: "developer",
@@ -2963,6 +2983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "google-shopping-feed-validator",
   },
   {
+    category: "finance",
+    name: "戈登成長模型計算機",
+    slug: "gordon-growth-model-calculator",
+  },
+  {
     category: "math",
     name: "GPA 平均績點計算機",
     slug: "gpa-calculator",
@@ -3554,6 +3579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "衝量與動量計算機",
+    slug: "impulse-and-momentum-calculator",
+  },
+  {
+    category: "science",
     name: "斜面計算機",
     slug: "inclined-plane-calculator",
   },
@@ -3566,6 +3596,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "Intel HEX／S-record 轉 BIN",
     slug: "intel-hex-to-bin",
+  },
+  {
+    category: "finance",
+    name: "利息保障倍數計算機",
+    slug: "interest-coverage-ratio-calculator",
   },
   {
     category: "pdf",
@@ -3881,6 +3916,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "JSON 轉 YAML 轉換器",
     slug: "json-to-yaml-converter",
+  },
+  {
+    category: "developer",
+    name: "JSON 翻譯檢查器",
+    slug: "json-translation-checker",
   },
   {
     category: "json",
@@ -5136,6 +5176,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "crypto",
     name: "密碼強度檢測",
     slug: "password-strength-checker",
+  },
+  {
+    category: "math",
+    name: "鋪面磚計算機",
+    slug: "paver-calculator",
   },
   {
     category: "finance",
@@ -6974,6 +7019,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "表面積計算機",
+    slug: "surface-area-calculator",
+  },
+  {
+    category: "math",
     name: "問卷樣本數計算機",
     slug: "survey-sample-size-calculator",
   },
@@ -7071,6 +7121,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "TCX 檢視器與 GPX 轉換器",
     slug: "tcx-viewer",
+  },
+  {
+    category: "spreadsheet",
+    name: "Telegram 聊天記錄轉 CSV",
+    slug: "telegram-chat-to-csv-converter",
   },
   {
     category: "science",

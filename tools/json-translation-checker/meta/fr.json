@@ -1,0 +1,4 @@
+{
+  "name": "Vérificateur de traductions JSON",
+  "description": "Comparez deux fichiers de langue JSON pour repérer les clés manquantes ou supplémentaires, les traductions vides, les changements de type et les espaces réservés différents. Vérifiez vos fichiers i18n localement dans le navigateur."
+}

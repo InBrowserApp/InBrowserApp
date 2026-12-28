@@ -1,0 +1,22 @@
+{
+  "inputs": "Conto economico",
+  "ebit": "Utile prima di interessi e imposte (EBIT)",
+  "interest": "Oneri per interessi",
+  "target": "Copertura obiettivo (×, facoltativo)",
+  "hint": "Usa lo stesso periodo, valuta e scala. Inserisci gli interessi come costo positivo e usa il segno meno per una perdita.",
+  "invalid": "Inserisci fino a 15 cifre senza separatori delle migliaia.",
+  "positive": "Inserisci un valore maggiore di zero.",
+  "zero": "Senza oneri per interessi, il rapporto non è definito.",
+  "results": "Copertura degli interessi",
+  "ratio": "Indice di copertura degli interessi",
+  "required": "EBIT necessario per l’obiettivo",
+  "surplus": "EBIT sopra l’obiettivo",
+  "shortfall": "Deficit di EBIT",
+  "met": "L’EBIT raggiunge esattamente l’obiettivo.",
+  "empty": "Inserisci EBIT e oneri per interessi.",
+  "clear": "Cancella",
+  "example": "Carica esempio",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

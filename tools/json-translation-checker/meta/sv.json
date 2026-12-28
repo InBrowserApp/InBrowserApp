@@ -1,0 +1,4 @@
+{
+  "name": "Kontrollera JSON-översättningar",
+  "description": "Jämför två JSON-språkfiler för att hitta saknade eller extra nycklar, tomma översättningar, typändringar och olika platshållare. Kontrollera dina i18n-filer lokalt i webbläsaren."
+}

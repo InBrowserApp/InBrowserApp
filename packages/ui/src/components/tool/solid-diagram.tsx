@@ -1,6 +1,14 @@
-import type { Shape, Round } from "./core/volume"
+import type { Shape, Round } from "@workspace/solid-dimensions"
 
-export function Diagram({ shape, round }: { shape: Shape; round: Round }) {
+export function Diagram({
+  shape,
+  round,
+  showSlant,
+}: {
+  shape: Shape
+  round: Round
+  showSlant: boolean
+}) {
   const box = shape === "box" || shape === "cube"
   const sphere = shape === "sphere"
   const cylinder = shape === "cylinder"
@@ -63,8 +71,14 @@ export function Diagram({ shape, round }: { shape: Shape; round: Round }) {
             strokeDasharray="4 4"
           />
           <path d="M120 14 170 125M120 95h10v10" />
+          {showSlant && <path d="M120 14 97.5 125" strokeWidth="3" />}
           <g stroke="none" fill="currentColor">
-            <text x="103" y="74">
+            {showSlant && (
+              <text x="91" y="73">
+                s
+              </text>
+            )}
+            <text x={showSlant ? "126" : "103"} y="74">
               h
             </text>
             <text x="93" y="145">
@@ -89,6 +103,11 @@ export function Diagram({ shape, round }: { shape: Shape; round: Round }) {
                   cylinder ? "M56 37V118M184 37V118" : "M56 118 120 14 184 118"
                 }
               />
+              {showSlant && (
+                <text x="164" y="74" stroke="none" fill="currentColor">
+                  s
+                </text>
+              )}
               {cylinder && (
                 <ellipse
                   cx="120"

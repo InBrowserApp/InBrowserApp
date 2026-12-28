@@ -933,6 +933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bulk-qr-code-generator",
   },
   {
+    category: "science",
+    name: "เครื่องคำนวณแรงลอยตัว",
+    slug: "buoyancy-calculator",
+  },
+  {
     category: "video",
     name: "ฝังคำบรรยายลงในวิดีโอ",
     slug: "burn-subtitles-into-video",
@@ -1673,6 +1678,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-aiken-converter",
   },
   {
+    category: "spreadsheet",
+    name: "แปลง CSV เป็น Anki",
+    slug: "csv-to-anki-converter",
+  },
+  {
     category: "geo",
     name: "ตัวแปลง CSV เป็น GPX",
     slug: "csv-to-gpx-converter",
@@ -1801,6 +1811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "เครื่องมือจัดผังตัดแผ่นไม้",
     slug: "cut-list-optimizer",
+  },
+  {
+    category: "math",
+    name: "เครื่องคำนวณกำลังและความเร็วจักรยาน",
+    slug: "cycling-power-calculator",
   },
   {
     category: "math",
@@ -2296,6 +2311,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "เครื่องคำนวณความจุกระบอกสูบ",
     slug: "engine-displacement-calculator",
+  },
+  {
+    category: "finance",
+    name: "เครื่องคำนวณมูลค่ากิจการ",
+    slug: "enterprise-value-calculator",
   },
   {
     category: "developer",
@@ -2963,6 +2983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "google-shopping-feed-validator",
   },
   {
+    category: "finance",
+    name: "เครื่องคำนวณแบบจำลองการเติบโตของกอร์ดอน",
+    slug: "gordon-growth-model-calculator",
+  },
+  {
     category: "math",
     name: "เครื่องคำนวณเกรดเฉลี่ย GPA",
     slug: "gpa-calculator",
@@ -3554,6 +3579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "เครื่องคำนวณการดลและโมเมนตัม",
+    slug: "impulse-and-momentum-calculator",
+  },
+  {
+    category: "science",
     name: "เครื่องคำนวณพื้นเอียง",
     slug: "inclined-plane-calculator",
   },
@@ -3566,6 +3596,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "แปลง Intel HEX และ S-record เป็น BIN",
     slug: "intel-hex-to-bin",
+  },
+  {
+    category: "finance",
+    name: "เครื่องคำนวณอัตราส่วนความสามารถในการจ่ายดอกเบี้ย",
+    slug: "interest-coverage-ratio-calculator",
   },
   {
     category: "pdf",
@@ -3881,6 +3916,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "ตัวแปลง JSON → YAML",
     slug: "json-to-yaml-converter",
+  },
+  {
+    category: "developer",
+    name: "เครื่องมือตรวจสอบคำแปล JSON",
+    slug: "json-translation-checker",
   },
   {
     category: "json",
@@ -5136,6 +5176,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "crypto",
     name: "ตัวตรวจสอบความแข็งแรงของรหัสผ่าน",
     slug: "password-strength-checker",
+  },
+  {
+    category: "math",
+    name: "เครื่องคำนวณแผ่นปูพื้น",
+    slug: "paver-calculator",
   },
   {
     category: "finance",
@@ -6974,6 +7019,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "เครื่องคำนวณพื้นที่ผิว",
+    slug: "surface-area-calculator",
+  },
+  {
+    category: "math",
     name: "เครื่องคำนวณขนาดตัวอย่างสำหรับการสำรวจ",
     slug: "survey-sample-size-calculator",
   },
@@ -7071,6 +7121,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "โปรแกรมดู TCX และแปลงเป็น GPX",
     slug: "tcx-viewer",
+  },
+  {
+    category: "spreadsheet",
+    name: "แปลงแชต Telegram เป็น CSV",
+    slug: "telegram-chat-to-csv-converter",
   },
   {
     category: "science",

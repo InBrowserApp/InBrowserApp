@@ -933,6 +933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bulk-qr-code-generator",
   },
   {
+    category: "science",
+    name: "Buoyancy Calculator",
+    slug: "buoyancy-calculator",
+  },
+  {
     category: "video",
     name: "Burn Subtitles into Video",
     slug: "burn-subtitles-into-video",
@@ -1673,6 +1678,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-aiken-converter",
   },
   {
+    category: "spreadsheet",
+    name: "CSV to Anki Converter",
+    slug: "csv-to-anki-converter",
+  },
+  {
     category: "geo",
     name: "CSV to GPX Converter",
     slug: "csv-to-gpx-converter",
@@ -1801,6 +1811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "Cut List Optimizer",
     slug: "cut-list-optimizer",
+  },
+  {
+    category: "math",
+    name: "Cycling Power and Speed Calculator",
+    slug: "cycling-power-calculator",
   },
   {
     category: "math",
@@ -2296,6 +2311,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Engine Displacement Calculator",
     slug: "engine-displacement-calculator",
+  },
+  {
+    category: "finance",
+    name: "Enterprise Value Calculator",
+    slug: "enterprise-value-calculator",
   },
   {
     category: "developer",
@@ -2963,6 +2983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "google-shopping-feed-validator",
   },
   {
+    category: "finance",
+    name: "Gordon Growth Model Calculator",
+    slug: "gordon-growth-model-calculator",
+  },
+  {
     category: "math",
     name: "GPA Calculator",
     slug: "gpa-calculator",
@@ -3554,6 +3579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Impulse and Momentum Calculator",
+    slug: "impulse-and-momentum-calculator",
+  },
+  {
+    category: "science",
     name: "Inclined Plane Calculator",
     slug: "inclined-plane-calculator",
   },
@@ -3566,6 +3596,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "Intel HEX & S-record to BIN",
     slug: "intel-hex-to-bin",
+  },
+  {
+    category: "finance",
+    name: "Interest Coverage Ratio Calculator",
+    slug: "interest-coverage-ratio-calculator",
   },
   {
     category: "pdf",
@@ -3881,6 +3916,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "JSON → YAML Converter",
     slug: "json-to-yaml-converter",
+  },
+  {
+    category: "developer",
+    name: "JSON Translation Checker",
+    slug: "json-translation-checker",
   },
   {
     category: "json",
@@ -5136,6 +5176,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "crypto",
     name: "Password Strength Checker",
     slug: "password-strength-checker",
+  },
+  {
+    category: "math",
+    name: "Paver Calculator",
+    slug: "paver-calculator",
   },
   {
     category: "finance",
@@ -6974,6 +7019,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Surface Area Calculator",
+    slug: "surface-area-calculator",
+  },
+  {
+    category: "math",
     name: "Survey Sample Size Calculator",
     slug: "survey-sample-size-calculator",
   },
@@ -7071,6 +7121,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "TCX Viewer & GPX Converter",
     slug: "tcx-viewer",
+  },
+  {
+    category: "spreadsheet",
+    name: "Telegram Chat to CSV Converter",
+    slug: "telegram-chat-to-csv-converter",
   },
   {
     category: "science",

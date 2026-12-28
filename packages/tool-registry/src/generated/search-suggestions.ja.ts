@@ -933,6 +933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bulk-qr-code-generator",
   },
   {
+    category: "science",
+    name: "浮力計算機",
+    slug: "buoyancy-calculator",
+  },
+  {
     category: "video",
     name: "動画に字幕を焼き込む",
     slug: "burn-subtitles-into-video",
@@ -1673,6 +1678,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-aiken-converter",
   },
   {
+    category: "spreadsheet",
+    name: "CSVからAnkiへの変換",
+    slug: "csv-to-anki-converter",
+  },
+  {
     category: "geo",
     name: "CSV から GPX への変換",
     slug: "csv-to-gpx-converter",
@@ -1801,6 +1811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "板取り最適化ツール",
     slug: "cut-list-optimizer",
+  },
+  {
+    category: "math",
+    name: "自転車のパワー・速度計算機",
+    slug: "cycling-power-calculator",
   },
   {
     category: "math",
@@ -2296,6 +2311,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "エンジン排気量計算ツール",
     slug: "engine-displacement-calculator",
+  },
+  {
+    category: "finance",
+    name: "企業価値計算機",
+    slug: "enterprise-value-calculator",
   },
   {
     category: "developer",
@@ -2963,6 +2983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "google-shopping-feed-validator",
   },
   {
+    category: "finance",
+    name: "ゴードン成長モデル計算機",
+    slug: "gordon-growth-model-calculator",
+  },
+  {
     category: "math",
     name: "GPA計算機",
     slug: "gpa-calculator",
@@ -3554,6 +3579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "力積と運動量の計算機",
+    slug: "impulse-and-momentum-calculator",
+  },
+  {
+    category: "science",
     name: "斜面計算機",
     slug: "inclined-plane-calculator",
   },
@@ -3566,6 +3596,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "Intel HEX・S-record の BIN 変換",
     slug: "intel-hex-to-bin",
+  },
+  {
+    category: "finance",
+    name: "インタレスト・カバレッジ・レシオ計算機",
+    slug: "interest-coverage-ratio-calculator",
   },
   {
     category: "pdf",
@@ -3881,6 +3916,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "JSON → YAML 変換",
     slug: "json-to-yaml-converter",
+  },
+  {
+    category: "developer",
+    name: "JSON翻訳チェッカー",
+    slug: "json-translation-checker",
   },
   {
     category: "json",
@@ -5136,6 +5176,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "crypto",
     name: "パスワード強度チェッカー",
     slug: "password-strength-checker",
+  },
+  {
+    category: "math",
+    name: "舗装ブロック計算機",
+    slug: "paver-calculator",
   },
   {
     category: "finance",
@@ -6974,6 +7019,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "表面積計算機",
+    slug: "surface-area-calculator",
+  },
+  {
+    category: "math",
     name: "アンケートのサンプルサイズ計算機",
     slug: "survey-sample-size-calculator",
   },
@@ -7071,6 +7121,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "TCX ビューアー・GPX 変換",
     slug: "tcx-viewer",
+  },
+  {
+    category: "spreadsheet",
+    name: "TelegramチャットをCSVに変換",
+    slug: "telegram-chat-to-csv-converter",
   },
   {
     category: "science",

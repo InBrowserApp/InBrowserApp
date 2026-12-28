@@ -1,0 +1,4 @@
+{
+  "name": "TelegramチャットをCSVに変換",
+  "description": "Telegram Desktopのresult.jsonをExcel向けCSVに変換。チャットを選んでメッセージを確認し、送信者、日時、返信、メディアのパスをブラウザー内で処理します。"
+}

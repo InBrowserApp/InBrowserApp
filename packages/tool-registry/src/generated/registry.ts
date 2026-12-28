@@ -25196,6 +25196,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "buoyancy-calculator",
+    category: "science",
+    icon: "droplets",
+    tags: [
+      "buoyancy",
+      "buoyant force",
+      "Archimedes principle",
+      "water displacement",
+      "float or sink",
+      "submerged volume",
+      "fluid density",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة قوة الطفو",
+        description:
+          "احسب قوة الطفو في المياه العذبة أو مياه البحر أو مائع تختاره. أضف الكتلة لمعرفة ما إذا كان الجسم يطفو ونسبة حجمه المغمورة.",
+      },
+      de: {
+        name: "Auftrieb berechnen",
+        description:
+          "Berechne die Auftriebskraft in Süßwasser, Meerwasser oder einem eigenen Fluid. Ergänze die Masse und sieh, ob ein Körper schwimmt und welcher Volumenanteil eintaucht.",
+      },
+      en: {
+        name: "Buoyancy Calculator",
+        description:
+          "Calculate buoyant force in fresh water, seawater or a custom fluid. Add mass to see if an object floats and what percentage of its volume stays submerged.",
+      },
+      es: {
+        name: "Calculadora de empuje de Arquímedes",
+        description:
+          "Calcula el empuje en agua dulce, agua de mar u otro fluido. Añade la masa para saber si un objeto flota y qué porcentaje de su volumen queda sumergido.",
+      },
+      fr: {
+        name: "Calculateur de poussée d’Archimède",
+        description:
+          "Calculez la poussée d’Archimède dans l’eau douce, l’eau de mer ou un autre fluide. Ajoutez la masse pour savoir si un objet flotte et quelle part de son volume reste immergée.",
+      },
+      he: {
+        name: "מחשבון כוח ציפה",
+        description:
+          "חישוב כוח ציפה במים מתוקים, במי ים או בנוזל מותאם. הוסיפו מסה כדי לבדוק אם הגוף צף ומה אחוז הנפח השקוע.",
+      },
+      hi: {
+        name: "उत्प्लावन बल कैलकुलेटर",
+        description:
+          "मीठे पानी, समुद्री पानी या चुने हुए द्रव में उत्प्लावन बल निकालें। द्रव्यमान जोड़कर देखें कि वस्तु तैरेगी और उसका कितना प्रतिशत आयतन डूबेगा।",
+      },
+      id: {
+        name: "Kalkulator Gaya Apung",
+        description:
+          "Hitung gaya apung dalam air tawar, air laut, atau fluida khusus. Tambahkan massa untuk melihat apakah benda mengapung dan persentase volume yang terendam.",
+      },
+      it: {
+        name: "Calcolatore della spinta di Archimede",
+        description:
+          "Calcola la spinta di Archimede in acqua dolce, acqua di mare o un fluido personalizzato. Aggiungi la massa per vedere se un oggetto galleggia e quale percentuale del volume resta immersa.",
+      },
+      ja: {
+        name: "浮力計算機",
+        description:
+          "淡水、海水、または任意の流体中の浮力を計算します。質量を入力すると、浮くかどうかと水面下の体積割合も確認できます。",
+      },
+      ko: {
+        name: "부력 계산기",
+        description:
+          "민물, 바닷물 또는 직접 지정한 유체의 부력을 계산하세요. 질량을 추가하면 물체가 뜨는지와 잠긴 부피의 비율을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Daya Apungan",
+        description:
+          "Kira daya apungan dalam air tawar, air laut atau bendalir tersuai. Tambah jisim untuk melihat sama ada objek terapung dan peratus isipadu yang tenggelam.",
+      },
+      nl: {
+        name: "Opwaartse kracht berekenen",
+        description:
+          "Bereken opwaartse kracht in zoet water, zeewater of een eigen vloeistof. Voeg massa toe om te zien of een voorwerp drijft en welk volumepercentage onder water blijft.",
+      },
+      no: {
+        name: "Beregn oppdrift",
+        description:
+          "Beregn oppdriftskraft i ferskvann, sjøvann eller en egendefinert væske. Legg til masse for å se om et objekt flyter og hvor stor andel av volumet som er under vann.",
+      },
+      pl: {
+        name: "Kalkulator siły wyporu",
+        description:
+          "Oblicz siłę wyporu w wodzie słodkiej, morskiej lub własnym płynie. Dodaj masę, aby sprawdzić pływanie i procent objętości pod powierzchnią.",
+      },
+      pt: {
+        name: "Calculadora de empuxo",
+        description:
+          "Calcule o empuxo em água doce, água do mar ou outro fluido. Adicione a massa para saber se um objeto flutua e qual porcentagem do volume fica submersa.",
+      },
+      ru: {
+        name: "Калькулятор силы Архимеда",
+        description:
+          "Рассчитайте выталкивающую силу в пресной, морской воде или другой жидкости. Добавьте массу, чтобы узнать, всплывёт ли тело и какая доля объёма будет под водой.",
+      },
+      sv: {
+        name: "Beräkna lyftkraft i vätskor",
+        description:
+          "Beräkna lyftkraft i sötvatten, havsvatten eller en egen vätska. Lägg till massa för att se om ett föremål flyter och hur stor andel av volymen som är under ytan.",
+      },
+      th: {
+        name: "เครื่องคำนวณแรงลอยตัว",
+        description:
+          "คำนวณแรงลอยตัวในน้ำจืด น้ำทะเล หรือของไหลที่กำหนดเอง เพิ่มมวลเพื่อดูว่าวัตถุลอยหรือไม่และมีปริมาตรจมอยู่กี่เปอร์เซ็นต์",
+      },
+      tr: {
+        name: "Kaldırma Kuvveti Hesaplayıcı",
+        description:
+          "Tatlı suda, deniz suyunda veya özel bir akışkanda kaldırma kuvvetini hesaplayın. Cismin yüzüp yüzmediğini ve hacminin yüzde kaçının battığını görmek için kütleyi ekleyin.",
+      },
+      vi: {
+        name: "Máy tính lực đẩy Ác-si-mét",
+        description:
+          "Tính lực đẩy trong nước ngọt, nước biển hoặc chất lưu tùy chọn. Thêm khối lượng để xem vật có nổi không và tỷ lệ thể tích chìm.",
+      },
+      "zh-CN": {
+        name: "浮力计算器",
+        description:
+          "计算淡水、海水或自定义流体中的浮力。输入质量后可判断物体是否漂浮，以及浸没体积的百分比。",
+      },
+      "zh-TW": {
+        name: "浮力計算機",
+        description:
+          "計算淡水、海水或自訂流體中的浮力。輸入質量後可判斷物體是否漂浮，以及浸沒體積的百分比。",
+      },
+    },
+    relatedTools: [
+      "density-calculator",
+      "hydrostatic-pressure-calculator",
+      "volume-calculator",
+      "force-calculator",
+    ],
+  },
+  {
     slug: "burn-subtitles-into-video",
     category: "video",
     icon: "captions",
@@ -45161,6 +45298,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "csv-to-anki-converter",
+    category: "spreadsheet",
+    secondaryCategories: ["text"],
+    icon: "layers",
+    tags: [
+      "CSV to Anki",
+      "APKG",
+      "Anki deck",
+      "flashcards",
+      "Excel to Anki",
+      "TSV",
+      "vocabulary",
+      "spaced repetition",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل CSV إلى Anki",
+        description:
+          "حوّل ملف CSV أو عمودين من جدول بيانات إلى رزمة Anki بامتداد ‎.apkg‎. عاين وجهي كل بطاقة ونزّل الرزمة محليًا.",
+      },
+      de: {
+        name: "CSV in Anki umwandeln",
+        description:
+          "Erstelle aus einer CSV-Datei oder zwei Tabellenspalten ein Anki-Stapelpaket (.apkg). Prüfe Vorder- und Rückseite jeder Lernkarte und lade den Stapel lokal herunter.",
+      },
+      en: {
+        name: "CSV to Anki Converter",
+        description:
+          "Turn a CSV file or two spreadsheet columns into an Anki deck (.apkg). Preview the front and back of each flashcard and download the deck locally.",
+      },
+      es: {
+        name: "Convertidor de CSV a Anki",
+        description:
+          "Convierte un CSV o dos columnas de una hoja de cálculo en un mazo de Anki (.apkg). Previsualiza el anverso y reverso de cada tarjeta y descarga el mazo localmente.",
+      },
+      fr: {
+        name: "Convertisseur CSV vers Anki",
+        description:
+          "Transformez un CSV ou deux colonnes de tableur en paquet Anki (.apkg). Prévisualisez le recto et le verso de chaque carte et téléchargez le paquet localement.",
+      },
+      he: {
+        name: "המרת CSV לחפיסת Anki",
+        description:
+          "המרת קובץ CSV או שתי עמודות גיליון לחפיסת Anki ‏(.apkg). הציגו את חזית וגב כל כרטיס והורידו את החפיסה מקומית.",
+      },
+      hi: {
+        name: "CSV से Anki कन्वर्टर",
+        description:
+          "CSV फ़ाइल या स्प्रेडशीट के दो कॉलम से Anki डेक (.apkg) बनाएं। हर फ़्लैशकार्ड का अगला और पिछला भाग देखें और डेक स्थानीय रूप से डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter CSV ke Anki",
+        description:
+          "Ubah berkas CSV atau dua kolom spreadsheet menjadi dek Anki (.apkg). Pratinjau sisi depan dan belakang setiap kartu lalu unduh dek secara lokal.",
+      },
+      it: {
+        name: "Convertitore da CSV ad Anki",
+        description:
+          "Trasforma un CSV o due colonne di un foglio di calcolo in un mazzo Anki (.apkg). Visualizza fronte e retro di ogni scheda e scarica il mazzo in locale.",
+      },
+      ja: {
+        name: "CSVからAnkiへの変換",
+        description:
+          "CSVファイルや表計算の2列からAnkiデッキ（.apkg）を作成します。カードの表と裏をプレビューし、デッキを端末にダウンロードできます。",
+      },
+      ko: {
+        name: "CSV를 Anki로 변환",
+        description:
+          "CSV 파일이나 스프레드시트의 두 열로 Anki 덱(.apkg)을 만드세요. 각 카드의 앞면과 뒷면을 미리 보고 덱을 기기에 다운로드합니다.",
+      },
+      ms: {
+        name: "Penukar CSV ke Anki",
+        description:
+          "Tukar fail CSV atau dua lajur hamparan kepada dek Anki (.apkg). Pratonton bahagian depan dan belakang setiap kad imbas dan muat turun dek secara setempat.",
+      },
+      nl: {
+        name: "CSV naar Anki converter",
+        description:
+          "Maak van een CSV-bestand of twee spreadsheetkolommen een Anki-deck (.apkg). Bekijk de voor- en achterkant van elke kaart en download het deck lokaal.",
+      },
+      no: {
+        name: "CSV til Anki",
+        description:
+          "Gjør en CSV-fil eller to regnearkkolonner om til en Anki-kortstokk (.apkg). Se forsiden og baksiden av hvert kort og last ned kortstokken lokalt.",
+      },
+      pl: {
+        name: "Konwerter CSV na Anki",
+        description:
+          "Zamień plik CSV lub dwie kolumny arkusza w talię Anki (.apkg). Podejrzyj przód i tył każdej fiszki i pobierz talię lokalnie.",
+      },
+      pt: {
+        name: "Conversor de CSV para Anki",
+        description:
+          "Transforme um CSV ou duas colunas de planilha em um baralho Anki (.apkg). Veja frente e verso de cada cartão e baixe o baralho localmente.",
+      },
+      ru: {
+        name: "CSV в Anki",
+        description:
+          "Преобразуйте файл CSV или два столбца таблицы в колоду Anki (.apkg). Просмотрите лицевую и обратную стороны карточек и скачайте колоду локально.",
+      },
+      sv: {
+        name: "CSV till Anki",
+        description:
+          "Gör en CSV-fil eller två kalkylbladskolumner till en Anki-kortlek (.apkg). Förhandsgranska varje korts fram- och baksida och ladda ner kortleken lokalt.",
+      },
+      th: {
+        name: "แปลง CSV เป็น Anki",
+        description:
+          "เปลี่ยนไฟล์ CSV หรือสเปรดชีตสองคอลัมน์เป็นสำรับ Anki (.apkg) ดูตัวอย่างด้านหน้าและด้านหลังของบัตร แล้วดาวน์โหลดสำรับลงอุปกรณ์",
+      },
+      tr: {
+        name: "CSV’den Anki’ye Dönüştürücü",
+        description:
+          "Bir CSV dosyasını veya iki tablo sütununu Anki destesine (.apkg) dönüştürün. Her kartın önünü ve arkasını önizleyip desteyi yerel olarak indirin.",
+      },
+      vi: {
+        name: "Chuyển CSV sang Anki",
+        description:
+          "Biến tệp CSV hoặc hai cột bảng tính thành bộ thẻ Anki (.apkg). Xem trước mặt trước và mặt sau rồi tải bộ thẻ về thiết bị.",
+      },
+      "zh-CN": {
+        name: "CSV 转 Anki 转换器",
+        description:
+          "将 CSV 文件或两列电子表格数据转换为 Anki 牌组（.apkg）。预览每张卡片的正反面，在本地下载牌组。",
+      },
+      "zh-TW": {
+        name: "CSV 轉 Anki 轉換器",
+        description:
+          "將 CSV 檔案或兩欄試算表資料轉換為 Anki 牌組（.apkg）。預覽每張卡片的正反面，在本機下載牌組。",
+      },
+    },
+    relatedGroups: ["spreadsheet-data"],
+    relatedTools: [
+      "flashcard-maker",
+      "printable-flashcard-maker",
+      "csv-editor",
+      "spreadsheet-data-export",
+    ],
+  },
+  {
     slug: "csv-to-gpx-converter",
     category: "geo",
     secondaryCategories: ["spreadsheet"],
@@ -48690,6 +48967,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedTools: ["tile-layout-planner", "cad-measurement", "unit-converter"],
+  },
+  {
+    slug: "cycling-power-calculator",
+    category: "math",
+    secondaryCategories: ["science"],
+    icon: "bike",
+    tags: [
+      "cycling power",
+      "cycling wattage",
+      "bike speed",
+      "watts to speed",
+      "headwind",
+      "climbing",
+      "road gradient",
+      "CdA",
+      "rolling resistance",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة قدرة وسرعة الدراجة",
+        description:
+          "قدّر الواط اللازم لثبات سرعة الدراجة أو احسب السرعة من القدرة. عدّل وزن الراكب والدراجة والانحدار والرياح المعاكسة ومقاومة الهواء والتدحرج.",
+      },
+      de: {
+        name: "Radleistung und Tempo berechnen",
+        description:
+          "Schätze die Watt für eine Fahrgeschwindigkeit oder ermittle das Tempo aus der Leistung. Passe Gewicht, Steigung, Gegenwind, Luft- und Rollwiderstand an.",
+      },
+      en: {
+        name: "Cycling Power and Speed Calculator",
+        description:
+          "Estimate the watts needed to hold a cycling speed or find your speed from power. Adjust rider and bike weight, gradient, headwind, drag and rolling resistance.",
+      },
+      es: {
+        name: "Calculadora de potencia y velocidad en ciclismo",
+        description:
+          "Estima los vatios necesarios para mantener una velocidad o calcula la velocidad a partir de la potencia. Ajusta el peso, la pendiente, el viento frontal y las resistencias.",
+      },
+      fr: {
+        name: "Calculateur de puissance et vitesse à vélo",
+        description:
+          "Estimez les watts nécessaires pour maintenir une vitesse à vélo ou déduisez la vitesse de la puissance. Ajustez le poids, la pente, le vent de face et les résistances.",
+      },
+      he: {
+        name: "מחשבון הספק ומהירות לרכיבה",
+        description:
+          "הערכת ההספק הדרוש לשמירה על מהירות רכיבה או חישוב מהירות מהספק. שנו את משקל הרוכב והאופניים, השיפוע, רוח הפנים והתנגדויות האוויר והגלגול.",
+      },
+      hi: {
+        name: "साइकिलिंग पावर और स्पीड कैलकुलेटर",
+        description:
+          "साइकिल की गति बनाए रखने के लिए जरूरी वाट या पावर से गति का अनुमान लगाएं। सवार और साइकिल का वजन, ढलान, सामने की हवा और प्रतिरोध बदलें।",
+      },
+      id: {
+        name: "Kalkulator Daya dan Kecepatan Sepeda",
+        description:
+          "Perkirakan watt untuk mempertahankan kecepatan bersepeda atau cari kecepatan dari daya. Atur berat pesepeda dan sepeda, kemiringan, angin depan, hambatan udara dan hambatan gulir.",
+      },
+      it: {
+        name: "Calcolatore di potenza e velocità in bici",
+        description:
+          "Stima i watt necessari per mantenere una velocità in bici o ricava la velocità dalla potenza. Regola peso, pendenza, vento contrario e resistenze.",
+      },
+      ja: {
+        name: "自転車のパワー・速度計算機",
+        description:
+          "一定速度で走るために必要なワット数や、パワーから速度を推定します。人車の重量、勾配、向かい風、空気抵抗、転がり抵抗を調整できます。",
+      },
+      ko: {
+        name: "자전거 파워·속도 계산기",
+        description:
+          "일정한 자전거 속도를 유지하는 데 필요한 와트 또는 파워에 따른 속도를 추정하세요. 라이더와 자전거 무게, 경사, 맞바람, 공기저항과 구름저항을 조정할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Kuasa dan Kelajuan Berbasikal",
+        description:
+          "Anggarkan watt untuk mengekalkan kelajuan berbasikal atau cari kelajuan daripada kuasa. Laraskan berat penunggang dan basikal, kecerunan, angin hadapan, seretan dan rintangan gelekan.",
+      },
+      nl: {
+        name: "Fietsvermogen en snelheid berekenen",
+        description:
+          "Schat het wattage voor een fietssnelheid of bereken snelheid uit vermogen. Pas gewicht, helling, tegenwind, lucht- en rolweerstand aan.",
+      },
+      no: {
+        name: "Sykkelwatt og fart",
+        description:
+          "Anslå watt for en sykkelfart eller finn farten fra effekt. Juster vekt, stigning, motvind, luft- og rullemotstand.",
+      },
+      pl: {
+        name: "Kalkulator mocy i prędkości roweru",
+        description:
+          "Oszacuj moc potrzebną do jazdy z daną prędkością lub znajdź prędkość z mocy. Zmień masę, nachylenie, wiatr, opór powietrza i toczenia.",
+      },
+      pt: {
+        name: "Calculadora de potência e velocidade no ciclismo",
+        description:
+          "Estime os watts necessários para manter uma velocidade ou calcule a velocidade pela potência. Ajuste peso, inclinação, vento contrário e resistências.",
+      },
+      ru: {
+        name: "Калькулятор мощности и скорости велосипеда",
+        description:
+          "Оцените мощность для заданной скорости или найдите скорость по мощности. Изменяйте массу, уклон, встречный ветер, сопротивление воздуха и качению.",
+      },
+      sv: {
+        name: "Cykelwatt och hastighet",
+        description:
+          "Uppskatta watt för en cykelhastighet eller hitta hastigheten från effekt. Justera vikt, lutning, motvind, luft- och rullmotstånd.",
+      },
+      th: {
+        name: "เครื่องคำนวณกำลังและความเร็วจักรยาน",
+        description:
+          "ประมาณวัตต์ที่ต้องใช้เพื่อรักษาความเร็วปั่นจักรยาน หรือหาความเร็วจากกำลัง ปรับน้ำหนักผู้ปั่นและจักรยาน ความชัน ลมปะทะ แรงต้านอากาศและแรงต้านการหมุน",
+      },
+      tr: {
+        name: "Bisiklet Güç ve Hız Hesaplayıcı",
+        description:
+          "Bisiklette bir hızı korumak için gereken watt değerini tahmin edin veya güçten hızı bulun. Sürücü ve bisiklet ağırlığını, eğimi, karşı rüzgârı ve dirençleri ayarlayın.",
+      },
+      vi: {
+        name: "Máy tính công suất và tốc độ đạp xe",
+        description:
+          "Ước tính số watt cần để giữ tốc độ đạp xe hoặc tìm tốc độ từ công suất. Điều chỉnh khối lượng người và xe, độ dốc, gió ngược, lực cản khí động và cản lăn.",
+      },
+      "zh-CN": {
+        name: "骑行功率与速度计算器",
+        description:
+          "估算维持骑行速度所需的功率，或根据功率求速度。调整人车重量、坡度、逆风、风阻和滚动阻力。",
+      },
+      "zh-TW": {
+        name: "騎乘功率與速度計算機",
+        description:
+          "估計維持騎乘速度所需的功率，或根據功率求速度。調整人車重量、坡度、逆風、風阻和滾動阻力。",
+      },
+    },
+    relatedTools: [
+      "watts-per-kg-calculator",
+      "cycling-power-zone-calculator",
+      "bike-gear-calculator",
+      "cycling-tss-calculator",
+    ],
   },
   {
     slug: "cycling-power-zone-calculator",
@@ -62061,6 +62478,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       "volume-calculator",
       "2-stroke-mix-calculator",
       "gear-ratio-calculator",
+    ],
+  },
+  {
+    slug: "enterprise-value-calculator",
+    category: "finance",
+    icon: "building-2",
+    tags: [
+      "enterprise value",
+      "EV/EBITDA",
+      "valuation multiple",
+      "market capitalization",
+      "net debt",
+      "equity value",
+      "minority interest",
+      "preferred stock",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة قيمة المنشأة",
+        description:
+          "احسب قيمة المنشأة وصافي الدين من القيمة السوقية والديون والنقد. أدخل الأرباح السنوية قبل الفوائد والضرائب والإهلاك والاستهلاك لحساب مضاعف EV/EBITDA.",
+      },
+      de: {
+        name: "Enterprise Value berechnen",
+        description:
+          "Berechne Unternehmenswert (EV) und Nettoschulden aus Marktkapitalisierung, Schulden und liquiden Mitteln. Gib das jährliche EBITDA ein, um das Verhältnis EV/EBITDA zu ermitteln.",
+      },
+      en: {
+        name: "Enterprise Value Calculator",
+        description:
+          "Calculate enterprise value (EV) and net debt from market cap, debt and cash. Enter annual EBITDA to see the EV/EBITDA multiple.",
+      },
+      es: {
+        name: "Calculadora del valor de empresa",
+        description:
+          "Calcula el valor de empresa (EV) y la deuda neta a partir de la capitalización, la deuda y el efectivo. Introduce el EBITDA anual para calcular el múltiplo EV/EBITDA.",
+      },
+      fr: {
+        name: "Calculateur de valeur d’entreprise",
+        description:
+          "Calculez la valeur d’entreprise (EV) et la dette nette à partir de la capitalisation, de la dette et de la trésorerie. Saisissez l’EBITDA annuel pour obtenir le multiple EV/EBITDA.",
+      },
+      he: {
+        name: "מחשבון שווי פעילות",
+        description:
+          "חישוב שווי פעילות וחוב נטו משווי שוק, חוב ומזומן. הזינו EBITDA שנתי לחישוב המכפיל EV/EBITDA.",
+      },
+      hi: {
+        name: "एंटरप्राइज वैल्यू कैलकुलेटर",
+        description:
+          "बाजार पूंजीकरण, ऋण और नकदी से एंटरप्राइज वैल्यू और शुद्ध ऋण निकालें। EV/EBITDA अनुपात निकालने के लिए वार्षिक EBITDA दर्ज करें।",
+      },
+      id: {
+        name: "Kalkulator Nilai Perusahaan",
+        description:
+          "Hitung nilai perusahaan (EV) dan utang bersih dari kapitalisasi pasar, utang, dan kas. Masukkan EBITDA tahunan untuk menghitung rasio EV/EBITDA.",
+      },
+      it: {
+        name: "Calcolatore dell’enterprise value",
+        description:
+          "Calcola enterprise value (EV) e debito netto da capitalizzazione, debito e liquidità. Inserisci l’EBITDA annuo per ottenere il multiplo EV/EBITDA.",
+      },
+      ja: {
+        name: "企業価値計算機",
+        description:
+          "時価総額、負債、現金から企業価値（EV）とネット有利子負債を計算。優先株式と非支配持分を加え、EBITDAからEV/EBITDAを求めます。",
+      },
+      ko: {
+        name: "기업가치 계산기",
+        description:
+          "시가총액, 부채와 현금으로 기업가치(EV)와 순부채를 계산하세요. 우선주와 비지배지분을 포함하고 EBITDA를 입력해 EV/EBITDA를 구합니다.",
+      },
+      ms: {
+        name: "Kalkulator Nilai Perusahaan",
+        description:
+          "Kira nilai perusahaan (EV) dan hutang bersih daripada permodalan pasaran, hutang dan tunai. Masukkan EBITDA tahunan untuk mengira nisbah EV/EBITDA.",
+      },
+      nl: {
+        name: "Ondernemingswaarde berekenen",
+        description:
+          "Bereken ondernemingswaarde (EV) en nettoschuld uit beurswaarde, schuld en kasmiddelen. Vul de jaarlijkse EBITDA in voor de verhouding EV/EBITDA.",
+      },
+      no: {
+        name: "Beregn selskapsverdi",
+        description:
+          "Beregn selskapsverdi (EV) og netto gjeld fra markedsverdi, gjeld og kontanter. Oppgi årlig EBITDA for å beregne forholdet EV/EBITDA.",
+      },
+      pl: {
+        name: "Kalkulator wartości przedsiębiorstwa",
+        description:
+          "Oblicz wartość przedsiębiorstwa (EV) i dług netto z kapitalizacji, długu i gotówki. Podaj roczną EBITDA, aby obliczyć wskaźnik EV/EBITDA.",
+      },
+      pt: {
+        name: "Calculadora de valor da empresa",
+        description:
+          "Calcule o valor da empresa (EV) e a dívida líquida com valor de mercado, dívida e caixa. Informe o EBITDA anual para calcular o múltiplo EV/EBITDA.",
+      },
+      ru: {
+        name: "Калькулятор стоимости предприятия",
+        description:
+          "Рассчитайте стоимость предприятия (EV) и чистый долг по капитализации, долгу и денежным средствам. Укажите годовую EBITDA для расчёта мультипликатора EV/EBITDA.",
+      },
+      sv: {
+        name: "Beräkna företagsvärde",
+        description:
+          "Beräkna företagsvärde (EV) och nettoskuld från börsvärde, skuld och kassa. Ange årlig EBITDA för att beräkna nyckeltalet EV/EBITDA.",
+      },
+      th: {
+        name: "เครื่องคำนวณมูลค่ากิจการ",
+        description:
+          "คำนวณมูลค่ากิจการ (EV) และหนี้สุทธิจากมูลค่าตลาด หนี้ และเงินสด รวมส่วนของหุ้นบุริมสิทธิและส่วนได้เสียที่ไม่มีอำนาจควบคุม แล้วกรอก EBITDA รายปี เพื่อหา EV/EBITDA",
+      },
+      tr: {
+        name: "Firma Değeri Hesaplayıcı",
+        description:
+          "Piyasa değeri, borç ve nakitten firma değerini (EV) ve net borcu hesaplayın. İmtiyazlı öz kaynak ve kontrol gücü olmayan payları ekleyin, EV/FAVÖK için FAVÖK girin.",
+      },
+      vi: {
+        name: "Máy tính giá trị doanh nghiệp",
+        description:
+          "Tính giá trị doanh nghiệp (EV) và nợ ròng từ vốn hóa, nợ và tiền mặt. Nhập EBITDA hằng năm để tính hệ số EV/EBITDA.",
+      },
+      "zh-CN": {
+        name: "企业价值计算器",
+        description:
+          "根据市值、债务和现金计算企业价值（EV）与净债务。可计入优先股权益和少数股东权益，并输入 EBITDA 计算 EV/EBITDA。",
+      },
+      "zh-TW": {
+        name: "企業價值計算機",
+        description:
+          "根據市值、負債和現金計算企業價值（EV）與淨負債。可計入特別股權益和非控制權益，並輸入 EBITDA 計算 EV/EBITDA。",
+      },
+    },
+    relatedTools: [
+      "ebitda-calculator",
+      "pe-ratio-calculator",
+      "free-cash-flow-calculator",
+      "wacc-calculator",
     ],
   },
   {
@@ -80000,6 +80555,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "gordon-growth-model-calculator",
+    category: "finance",
+    icon: "chart-line",
+    tags: [
+      "Gordon growth model",
+      "GGM",
+      "dividend discount model",
+      "DDM",
+      "constant growth",
+      "intrinsic value",
+      "dividend growth",
+      "stock valuation",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نموذج غوردون للنمو",
+        description:
+          "قدّر القيمة الجوهرية للسهم بنموذج خصم التوزيعات ثابت النمو. استخدم التوزيع السنوي الأخير أو القادم وقارن بسعر السوق.",
+      },
+      de: {
+        name: "Gordon-Growth-Modell berechnen",
+        description:
+          "Schätze den inneren Wert je Aktie mit dem Dividendenbarwertmodell bei konstantem Wachstum. Verwende die letzte oder nächste Jahresdividende und vergleiche mit dem Börsenkurs.",
+      },
+      en: {
+        name: "Gordon Growth Model Calculator",
+        description:
+          "Estimate a stock’s intrinsic value per share with the constant-growth dividend discount model. Use the last or next annual dividend and compare with market price.",
+      },
+      es: {
+        name: "Calculadora del modelo de crecimiento de Gordon",
+        description:
+          "Estima el valor intrínseco por acción con el modelo de descuento de dividendos de crecimiento constante. Usa el último dividendo anual o el próximo y compara con el precio de mercado.",
+      },
+      fr: {
+        name: "Calculateur du modèle de croissance de Gordon",
+        description:
+          "Estimez la valeur intrinsèque par action avec le modèle d’actualisation des dividendes à croissance constante. Utilisez le dernier dividende annuel ou le prochain et comparez au cours.",
+      },
+      he: {
+        name: "מחשבון מודל הצמיחה של גורדון",
+        description:
+          "הערכת השווי הפנימי למניה במודל היוון דיבידנדים בצמיחה קבועה. השתמשו בדיבידנד השנתי האחרון או הבא והשוו למחיר השוק.",
+      },
+      hi: {
+        name: "गॉर्डन ग्रोथ मॉडल कैलकुलेटर",
+        description:
+          "स्थिर वृद्धि लाभांश छूट मॉडल से प्रति शेयर आंतरिक मूल्य का अनुमान लगाएं। पिछला या अगला वार्षिक लाभांश लें और बाजार कीमत से तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Model Pertumbuhan Gordon",
+        description:
+          "Perkirakan nilai intrinsik per saham dengan model diskonto dividen pertumbuhan konstan. Gunakan dividen tahunan terakhir atau berikutnya dan bandingkan dengan harga pasar.",
+      },
+      it: {
+        name: "Calcolatore del modello di crescita di Gordon",
+        description:
+          "Stima il valore intrinseco per azione con il modello di sconto dei dividendi a crescita costante. Usa l’ultimo dividendo annuo o il prossimo e confronta il prezzo di mercato.",
+      },
+      ja: {
+        name: "ゴードン成長モデル計算機",
+        description:
+          "一定成長の配当割引モデルで1株あたりの本源的価値を推定します。直近または次回の年間配当を使い、市場価格と比較できます。",
+      },
+      ko: {
+        name: "고든 성장 모형 계산기",
+        description:
+          "일정 성장 배당할인모형으로 주당 내재가치를 추정하세요. 최근 또는 다음 연간 배당을 사용해 시장가격과 비교할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Model Pertumbuhan Gordon",
+        description:
+          "Anggarkan nilai intrinsik sesaham dengan model diskaun dividen pertumbuhan tetap. Gunakan dividen tahunan terakhir atau seterusnya dan bandingkan dengan harga pasaran.",
+      },
+      nl: {
+        name: "Gordon-groeimodel berekenen",
+        description:
+          "Schat de intrinsieke waarde per aandeel met het dividendmodel met constante groei. Gebruik het laatste of volgende jaar dividend en vergelijk met de marktkoers.",
+      },
+      no: {
+        name: "Gordons vekstmodell",
+        description:
+          "Anslå en aksjes indre verdi med en utbyttediskonteringsmodell med konstant vekst. Bruk sist utbetalt eller neste årlige utbytte og sammenlign med aksjekursen.",
+      },
+      pl: {
+        name: "Kalkulator modelu Gordona",
+        description:
+          "Oszacuj wartość wewnętrzną akcji modelem dyskontowania dywidend o stałym wzroście. Użyj ostatniej lub następnej rocznej dywidendy i porównaj z ceną rynkową.",
+      },
+      pt: {
+        name: "Calculadora do modelo de crescimento de Gordon",
+        description:
+          "Estime o valor intrínseco por ação com o modelo de desconto de dividendos de crescimento constante. Use o último ou o próximo dividendo anual e compare com o preço de mercado.",
+      },
+      ru: {
+        name: "Калькулятор модели Гордона",
+        description:
+          "Оцените внутреннюю стоимость акции моделью дисконтирования дивидендов с постоянным ростом. Используйте последний или следующий годовой дивиденд и сравните с рыночной ценой.",
+      },
+      sv: {
+        name: "Gordons tillväxtmodell",
+        description:
+          "Uppskatta en akties inneboende värde med en utdelningsmodell med konstant tillväxt. Använd senaste eller nästa årsutdelning och jämför med marknadskursen.",
+      },
+      th: {
+        name: "เครื่องคำนวณแบบจำลองการเติบโตของกอร์ดอน",
+        description:
+          "ประมาณมูลค่าที่แท้จริงต่อหุ้นด้วยแบบจำลองคิดลดเงินปันผลที่เติบโตคงที่ ใช้เงินปันผลรายปีล่าสุดหรือครั้งถัดไปและเปรียบเทียบกับราคาตลาด",
+      },
+      tr: {
+        name: "Gordon Büyüme Modeli Hesaplayıcı",
+        description:
+          "Sabit büyümeli temettü iskonto modeliyle hisse başına içsel değeri tahmin edin. Son veya gelecek yıllık temettüyü kullanıp piyasa fiyatıyla karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính mô hình tăng trưởng Gordon",
+        description:
+          "Ước tính giá trị nội tại mỗi cổ phiếu bằng mô hình chiết khấu cổ tức tăng trưởng cố định. Dùng cổ tức năm trước hoặc năm tới và so sánh với giá thị trường.",
+      },
+      "zh-CN": {
+        name: "戈登增长模型计算器",
+        description:
+          "使用固定增长股利折现模型估算每股内在价值。可输入上次或下次年度股息，并与市场价格比较。",
+      },
+      "zh-TW": {
+        name: "戈登成長模型計算機",
+        description:
+          "使用固定成長股利折現模型估計每股內在價值。可輸入上次或下次年度股利，並與市場價格比較。",
+      },
+    },
+    relatedTools: [
+      "dividend-yield-calculator",
+      "dividend-reinvestment-calculator",
+      "pe-ratio-calculator",
+      "wacc-calculator",
+    ],
+  },
+  {
     slug: "gpa-calculator",
     category: "math",
     icon: "book-open",
@@ -95727,6 +96420,142 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["device-information"],
   },
   {
+    slug: "impulse-and-momentum-calculator",
+    category: "science",
+    icon: "arrow-left-right",
+    tags: [
+      "impulse",
+      "linear momentum",
+      "change in momentum",
+      "impulse momentum theorem",
+      "average force",
+      "collision",
+      "physics",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الدفع وكمية الحركة",
+        description:
+          "احسب الدفع من الكتلة والسرعات الموقّعة أو من متوسط القوة والزمن. احسب كمية الحركة الابتدائية والنهائية ومتوسط القوة أثناء الارتداد.",
+      },
+      de: {
+        name: "Kraftstoß und Impuls berechnen",
+        description:
+          "Berechne den Kraftstoß aus Masse und vorzeichenbehafteten Geschwindigkeiten oder aus mittlerer Kraft und Zeit. Bestimme Anfangs- und Endimpuls sowie mittlere Kraft beim Rückprall.",
+      },
+      en: {
+        name: "Impulse and Momentum Calculator",
+        description:
+          "Find impulse from mass and signed velocities or from average force and time. Calculate initial and final momentum and the average force during a rebound.",
+      },
+      es: {
+        name: "Calculadora de impulso y cantidad de movimiento",
+        description:
+          "Calcula el impulso a partir de la masa y las velocidades con signo o de la fuerza media y el tiempo. Obtén la cantidad de movimiento inicial y final y la fuerza media en un rebote.",
+      },
+      fr: {
+        name: "Calculateur d’impulsion et de quantité de mouvement",
+        description:
+          "Calculez l’impulsion à partir de la masse et des vitesses signées ou de la force moyenne et du temps. Obtenez les quantités de mouvement initiale et finale et la force moyenne lors d’un rebond.",
+      },
+      he: {
+        name: "מחשבון מתקף ותנע",
+        description:
+          "חישוב מתקף ממסה ומהירויות עם סימן או מכוח ממוצע וזמן. חשבו תנע התחלתי וסופי וכוח ממוצע בעת ניתור.",
+      },
+      hi: {
+        name: "आवेग और संवेग कैलकुलेटर",
+        description:
+          "द्रव्यमान और चिह्न सहित वेगों या औसत बल और समय से आवेग निकालें। प्रारंभिक और अंतिम संवेग तथा वापस उछलने का औसत बल निकालें।",
+      },
+      id: {
+        name: "Kalkulator Impuls dan Momentum",
+        description:
+          "Hitung impuls dari massa dan kecepatan bertanda atau dari gaya rata-rata dan waktu. Hitung momentum awal dan akhir serta gaya rata-rata saat memantul.",
+      },
+      it: {
+        name: "Calcolatore di impulso e quantità di moto",
+        description:
+          "Calcola l’impulso da massa e velocità con segno o da forza media e tempo. Trova quantità di moto iniziale e finale e forza media durante un rimbalzo.",
+      },
+      ja: {
+        name: "力積と運動量の計算機",
+        description:
+          "質量と符号付き速度、または平均力と時間から力積を求めます。衝突前後の運動量や反発中の平均力も計算できます。",
+      },
+      ko: {
+        name: "충격량과 운동량 계산기",
+        description:
+          "질량과 부호가 있는 속도 또는 평균 힘과 시간으로 충격량을 구하세요. 충돌 전후 운동량과 반발 중 평균 힘을 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Impuls dan Momentum",
+        description:
+          "Cari impuls daripada jisim dan halaju bertanda atau daya purata dan masa. Kira momentum awal dan akhir serta daya purata semasa lantunan.",
+      },
+      nl: {
+        name: "Impuls en krachtstoot berekenen",
+        description:
+          "Bereken krachtstoot uit massa en snelheden met teken of uit gemiddelde kracht en tijd. Bereken begin- en eindimpuls en de gemiddelde kracht bij een terugkaatsing.",
+      },
+      no: {
+        name: "Impuls og bevegelsesmengde",
+        description:
+          "Finn kraftimpuls fra masse og hastigheter med fortegn eller fra gjennomsnittskraft og tid. Beregn bevegelsesmengde før og etter samt gjennomsnittskraft ved tilbakesprett.",
+      },
+      pl: {
+        name: "Kalkulator impulsu i pędu",
+        description:
+          "Oblicz impuls siły z masy i prędkości ze znakami lub ze średniej siły i czasu. Znajdź pęd początkowy i końcowy oraz średnią siłę odbicia.",
+      },
+      pt: {
+        name: "Calculadora de impulso e quantidade de movimento",
+        description:
+          "Calcule o impulso pela massa e velocidades com sinal ou pela força média e tempo. Encontre as quantidades de movimento inicial e final e a força média em um rebote.",
+      },
+      ru: {
+        name: "Калькулятор импульса и количества движения",
+        description:
+          "Найдите импульс силы по массе и скоростям со знаками или по средней силе и времени. Рассчитайте начальный и конечный импульс тела и среднюю силу при отскоке.",
+      },
+      sv: {
+        name: "Impuls och rörelsemängd",
+        description:
+          "Beräkna impuls från massa och hastigheter med tecken eller från medelkraft och tid. Beräkna rörelsemängd före och efter samt medelkraft vid studs.",
+      },
+      th: {
+        name: "เครื่องคำนวณการดลและโมเมนตัม",
+        description:
+          "หาการดลจากมวลและความเร็วที่มีทิศทาง หรือจากแรงเฉลี่ยและเวลา คำนวณโมเมนตัมต้นและปลายรวมถึงแรงเฉลี่ยขณะกระดอน",
+      },
+      tr: {
+        name: "İtme ve Momentum Hesaplayıcı",
+        description:
+          "Kütle ve işaretli hızlardan veya ortalama kuvvet ve süreden itmeyi bulun. İlk ve son momentumu ve bir sekme sırasında ortalama kuvveti hesaplayın.",
+      },
+      vi: {
+        name: "Máy tính xung lượng và động lượng",
+        description:
+          "Tìm xung lượng từ khối lượng và vận tốc có dấu hoặc từ lực trung bình và thời gian. Tính động lượng đầu, cuối và lực trung bình khi bật lại.",
+      },
+      "zh-CN": {
+        name: "冲量与动量计算器",
+        description:
+          "根据质量和带方向的速度，或平均力与时间计算冲量。计算初末动量及反弹期间的平均力。",
+      },
+      "zh-TW": {
+        name: "衝量與動量計算機",
+        description:
+          "根據質量和帶方向的速度，或平均力與時間計算衝量。計算初末動量及反彈期間的平均力。",
+      },
+    },
+    relatedTools: [
+      "kinetic-energy-calculator",
+      "force-calculator",
+      "acceleration-calculator",
+    ],
+  },
+  {
     slug: "inclined-plane-calculator",
     category: "science",
     icon: "triangle",
@@ -96142,6 +96971,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       "hex-editor",
       "binary-file-comparison",
       "file-checksum-verifier",
+    ],
+  },
+  {
+    slug: "interest-coverage-ratio-calculator",
+    category: "finance",
+    icon: "scale",
+    tags: [
+      "interest coverage ratio",
+      "times interest earned",
+      "EBIT",
+      "interest expense",
+      "ICR",
+      "TIE ratio",
+      "solvency",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نسبة تغطية الفوائد",
+        description:
+          "احسب نسبة تغطية الفوائد من الأرباح قبل الفوائد والضرائب ومصروف الفائدة. احسب الأرباح المطلوبة للهدف والفائض أو العجز.",
+      },
+      de: {
+        name: "Zinsdeckungsgrad berechnen",
+        description:
+          "Berechne den Zinsdeckungsgrad aus EBIT und Zinsaufwand. Sieh das für einen Zielwert erforderliche EBIT sowie Überschuss oder Fehlbetrag.",
+      },
+      en: {
+        name: "Interest Coverage Ratio Calculator",
+        description:
+          "Calculate times interest earned from EBIT and interest expense. Check how much EBIT you need for a target coverage ratio and see the surplus or shortfall.",
+      },
+      es: {
+        name: "Calculadora de cobertura de intereses",
+        description:
+          "Calcula la cobertura de intereses a partir del EBIT y los gastos por intereses. Consulta el EBIT necesario para un objetivo y el excedente o déficit.",
+      },
+      fr: {
+        name: "Calculateur de couverture des intérêts",
+        description:
+          "Calculez la couverture des intérêts à partir de l’EBIT et des charges d’intérêts. Déterminez l’EBIT nécessaire à un objectif et l’excédent ou le manque.",
+      },
+      he: {
+        name: "מחשבון יחס כיסוי ריבית",
+        description:
+          "חישוב כיסוי ריבית לפי רווח לפני ריבית ומס והוצאות ריבית. בדקו את הרווח הנדרש ליעד ואת העודף או החסר.",
+      },
+      hi: {
+        name: "ब्याज कवरेज अनुपात कैलकुलेटर",
+        description:
+          "EBIT और ब्याज व्यय से ब्याज कवरेज निकालें। लक्ष्य अनुपात के लिए जरूरी EBIT और अधिशेष या कमी देखें।",
+      },
+      id: {
+        name: "Kalkulator Rasio Cakupan Bunga",
+        description:
+          "Hitung cakupan bunga dari EBIT dan beban bunga. Lihat EBIT yang dibutuhkan untuk target serta kelebihan atau kekurangannya.",
+      },
+      it: {
+        name: "Calcolatore della copertura degli interessi",
+        description:
+          "Calcola la copertura degli interessi da EBIT e oneri finanziari. Scopri l’EBIT necessario per un obiettivo e l’eccedenza o il deficit.",
+      },
+      ja: {
+        name: "インタレスト・カバレッジ・レシオ計算機",
+        description:
+          "EBITと支払利息から利息の支払余力を計算し、目標倍率に必要なEBITと余剰額または不足額を確認します。",
+      },
+      ko: {
+        name: "이자보상배율 계산기",
+        description:
+          "EBIT와 이자비용으로 이자보상배율을 계산하고 목표 배율에 필요한 EBIT와 초과액 또는 부족액을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Nisbah Liputan Faedah",
+        description:
+          "Kira liputan faedah daripada EBIT dan belanja faedah. Semak EBIT yang diperlukan untuk sasaran serta lebihan atau kekurangan.",
+      },
+      nl: {
+        name: "Rentedekkingsgraad berekenen",
+        description:
+          "Bereken de rentedekkingsgraad uit EBIT en rentelasten. Bekijk hoeveel EBIT nodig is voor een doel en het overschot of tekort.",
+      },
+      no: {
+        name: "Rentedekningsgrad-kalkulator",
+        description:
+          "Beregn rentedekningsgrad fra EBIT og rentekostnad. Se hvor mye EBIT som trengs for et mål, samt overskudd eller underskudd.",
+      },
+      pl: {
+        name: "Kalkulator pokrycia odsetek",
+        description:
+          "Oblicz wskaźnik pokrycia odsetek z EBIT i kosztów odsetkowych. Sprawdź wymagany EBIT dla celu oraz nadwyżkę lub niedobór.",
+      },
+      pt: {
+        name: "Calculadora de cobertura de juros",
+        description:
+          "Calcule a cobertura de juros a partir do EBIT e das despesas com juros. Veja o EBIT necessário para uma meta e o excedente ou déficit.",
+      },
+      ru: {
+        name: "Калькулятор покрытия процентов",
+        description:
+          "Рассчитайте коэффициент покрытия процентов по EBIT и процентным расходам. Узнайте EBIT для целевого покрытия и избыток или недостаток.",
+      },
+      sv: {
+        name: "Räntetäckningsgrad-kalkylator",
+        description:
+          "Beräkna räntetäckningsgrad från EBIT och räntekostnad. Se vilket EBIT som krävs för ett mål samt överskott eller underskott.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราส่วนความสามารถในการจ่ายดอกเบี้ย",
+        description:
+          "คำนวณอัตราความสามารถในการจ่ายดอกเบี้ยจาก EBIT และดอกเบี้ยจ่าย พร้อมดู EBIT ที่ต้องใช้ตามเป้าหมายและส่วนเกินหรือส่วนขาด",
+      },
+      tr: {
+        name: "Faiz Karşılama Oranı Hesaplayıcı",
+        description:
+          "FAVÖK değil, faiz ve vergi öncesi kâr (FVÖK) ve faiz giderinden faiz karşılama oranını hesaplayın. Hedef için gereken FVÖK’ü ve fazlayı veya açığı görün.",
+      },
+      vi: {
+        name: "Máy tính khả năng thanh toán lãi vay",
+        description:
+          "Tính hệ số thanh toán lãi vay từ EBIT và chi phí lãi vay. Xem EBIT cần để đạt mục tiêu và phần vượt hoặc thiếu hụt.",
+      },
+      "zh-CN": {
+        name: "利息保障倍数计算器",
+        description:
+          "根据息税前利润和利息费用计算利息保障倍数，查看达到目标倍数所需的利润及盈余或缺口。",
+      },
+      "zh-TW": {
+        name: "利息保障倍數計算機",
+        description:
+          "根據息稅前利潤和利息費用計算利息保障倍數，查看達到目標倍數所需的利潤及盈餘或缺口。",
+      },
+    },
+    relatedTools: [
+      "ebitda-calculator",
+      "debt-to-equity-ratio-calculator",
+      "dscr-calculator",
+      "current-ratio-calculator",
     ],
   },
   {
@@ -104474,6 +105440,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
     relatedGroups: ["json-yaml"],
     relatedTools: ["yaml-to-json-converter", "json-formatter"],
+  },
+  {
+    slug: "json-translation-checker",
+    category: "developer",
+    secondaryCategories: ["json"],
+    icon: "languages",
+    tags: [
+      "JSON translation checker",
+      "i18n",
+      "localization",
+      "missing translation keys",
+      "locale files",
+      "placeholders",
+      "i18next",
+    ],
+    locales: {
+      ar: {
+        name: "مدقق ترجمة JSON",
+        description:
+          "قارن ملفي لغة JSON لاكتشاف المفاتيح المفقودة أو الإضافية والترجمات الفارغة وتغييرات النوع واختلاف العناصر النائبة. افحص ملفات i18n محليًا في المتصفح.",
+      },
+      de: {
+        name: "JSON-Übersetzungsprüfung",
+        description:
+          "Vergleiche zwei JSON-Sprachdateien auf fehlende oder zusätzliche Schlüssel, leere Übersetzungen, Typänderungen und abweichende Platzhalter. Prüfe deine i18n-Dateien lokal im Browser.",
+      },
+      en: {
+        name: "JSON Translation Checker",
+        description:
+          "Compare two JSON locale files for missing or extra keys, blank translations, type changes and mismatched placeholders. Check your i18n files locally in the browser.",
+      },
+      es: {
+        name: "Comprobador de traducciones JSON",
+        description:
+          "Compara dos archivos de idioma JSON para detectar claves ausentes o adicionales, traducciones vacías, cambios de tipo y marcadores de posición diferentes. Comprueba tus archivos i18n localmente en el navegador.",
+      },
+      fr: {
+        name: "Vérificateur de traductions JSON",
+        description:
+          "Comparez deux fichiers de langue JSON pour repérer les clés manquantes ou supplémentaires, les traductions vides, les changements de type et les espaces réservés différents. Vérifiez vos fichiers i18n localement dans le navigateur.",
+      },
+      he: {
+        name: "בודק תרגום JSON",
+        description:
+          "השוואת שני קובצי שפה בפורמט JSON לאיתור מפתחות חסרים או נוספים, תרגומים ריקים, שינויי סוג והבדלים במצייני מקום. בדיקת קובצי i18n מקומית בדפדפן.",
+      },
+      hi: {
+        name: "JSON अनुवाद जाँचकर्ता",
+        description:
+          "दो JSON भाषा फ़ाइलों में गुम या अतिरिक्त कुंजियों, खाली अनुवादों, प्रकार में बदलाव और प्लेसहोल्डर के अंतर की तुलना करें। i18n फ़ाइलें ब्राउज़र में स्थानीय रूप से जाँचें।",
+      },
+      id: {
+        name: "Pemeriksa Terjemahan JSON",
+        description:
+          "Bandingkan dua file bahasa JSON untuk menemukan kunci yang hilang atau tambahan, terjemahan kosong, perubahan tipe, dan placeholder yang tidak cocok. Periksa file i18n secara lokal di browser.",
+      },
+      it: {
+        name: "Verifica traduzioni JSON",
+        description:
+          "Confronta due file di lingua JSON per trovare chiavi mancanti o aggiuntive, traduzioni vuote, modifiche di tipo e segnaposto diversi. Controlla i file i18n localmente nel browser.",
+      },
+      ja: {
+        name: "JSON翻訳チェッカー",
+        description:
+          "2つのJSON言語ファイルを比較し、不足や余分なキー、空の翻訳、型の変更、プレースホルダーの不一致を検出します。i18nファイルをブラウザー内でチェックできます。",
+      },
+      ko: {
+        name: "JSON 번역 검사기",
+        description:
+          "두 JSON 언어 파일을 비교하여 누락되거나 추가된 키, 빈 번역, 유형 변경 및 일치하지 않는 자리 표시자를 찾습니다. 브라우저에서 i18n 파일을 로컬로 검사합니다.",
+      },
+      ms: {
+        name: "Penyemak Terjemahan JSON",
+        description:
+          "Bandingkan dua fail bahasa JSON untuk mencari kunci yang tiada atau tambahan, terjemahan kosong, perubahan jenis dan pemegang tempat yang tidak sepadan. Semak fail i18n secara setempat dalam pelayar.",
+      },
+      nl: {
+        name: "JSON-vertalingen controleren",
+        description:
+          "Vergelijk twee JSON-taalbestanden op ontbrekende of extra sleutels, lege vertalingen, typewijzigingen en afwijkende plaatsaanduidingen. Controleer je i18n-bestanden lokaal in de browser.",
+      },
+      no: {
+        name: "Kontroll av JSON-oversettelser",
+        description:
+          "Sammenlign to JSON-språkfiler for manglende eller ekstra nøkler, tomme oversettelser, typeendringer og ulike plassholdere. Kontroller i18n-filene lokalt i nettleseren.",
+      },
+      pl: {
+        name: "Sprawdzanie tłumaczeń JSON",
+        description:
+          "Porównaj dwa pliki językowe JSON pod kątem brakujących i nadmiarowych kluczy, pustych tłumaczeń, zmian typu i różnic w symbolach zastępczych. Sprawdzaj pliki i18n lokalnie w przeglądarce.",
+      },
+      pt: {
+        name: "Verificador de traduções JSON",
+        description:
+          "Compare dois arquivos de idioma JSON para identificar chaves ausentes ou extras, traduções em branco, alterações de tipo e espaços reservados diferentes. Verifique seus arquivos i18n localmente no navegador.",
+      },
+      ru: {
+        name: "Проверка переводов JSON",
+        description:
+          "Сравните два языковых файла JSON и найдите отсутствующие и лишние ключи, пустые переводы, изменения типов и различия заполнителей. Проверяйте файлы i18n локально в браузере.",
+      },
+      sv: {
+        name: "Kontrollera JSON-översättningar",
+        description:
+          "Jämför två JSON-språkfiler för att hitta saknade eller extra nycklar, tomma översättningar, typändringar och olika platshållare. Kontrollera dina i18n-filer lokalt i webbläsaren.",
+      },
+      th: {
+        name: "เครื่องมือตรวจสอบคำแปล JSON",
+        description:
+          "เปรียบเทียบไฟล์ภาษา JSON สองไฟล์เพื่อหาคีย์ที่ขาดหรือเกิน คำแปลว่าง ชนิดข้อมูลที่เปลี่ยน และตัวแทนข้อความที่ไม่ตรงกัน ตรวจสอบไฟล์ i18n ในเบราว์เซอร์ของคุณ",
+      },
+      tr: {
+        name: "JSON Çeviri Denetleyicisi",
+        description:
+          "İki JSON dil dosyasını eksik veya fazla anahtarlar, boş çeviriler, tür değişiklikleri ve yer tutucu farklılıkları için karşılaştırın. i18n dosyalarını tarayıcıda yerel olarak kontrol edin.",
+      },
+      vi: {
+        name: "Trình kiểm tra bản dịch JSON",
+        description:
+          "So sánh hai tệp ngôn ngữ JSON để tìm khóa thiếu hoặc thừa, bản dịch trống, thay đổi kiểu và phần giữ chỗ không khớp. Kiểm tra tệp i18n ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "JSON 翻译检查器",
+        description:
+          "比较两个 JSON 语言文件，查找缺失或多余的键、空白译文、类型变化和不匹配的占位符。在浏览器中本地检查 i18n 文件。",
+      },
+      "zh-TW": {
+        name: "JSON 翻譯檢查器",
+        description:
+          "比較兩個 JSON 語系檔案，找出缺少或多餘的鍵、空白譯文、類型變更及不相符的預留位置。在瀏覽器中本機檢查 i18n 檔案。",
+      },
+    },
+    relatedGroups: ["localization-files"],
+    relatedTools: [
+      "xliff-po-translation-checker",
+      "json-diff-path",
+      "json-key-sorter",
+    ],
   },
   {
     slug: "jsonl-to-csv-converter",
@@ -138294,6 +139398,147 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     },
     relatedGroups: ["secure-credentials"],
     relatedTools: ["random-password-generator"],
+  },
+  {
+    slug: "paver-calculator",
+    category: "math",
+    secondaryCategories: ["3d-cad"],
+    icon: "grid-3x3",
+    tags: [
+      "paver calculator",
+      "patio pavers",
+      "paving slabs",
+      "block paving",
+      "paver base",
+      "gravel",
+      "bedding sand",
+      "edging",
+      "walkway",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة بلاط الرصف",
+        description:
+          "قدّر عدد بلاطات الرصف للفناء أو الممر مع هدر القص، واحسب حجم قاعدة الحصى ورمل الفرشة وطول الحواف بالوحدات المترية أو الأمريكية.",
+      },
+      de: {
+        name: "Pflastersteine berechnen",
+        description:
+          "Schätze die Anzahl Pflastersteine für Terrasse oder Weg. Berücksichtige Verschnitt und berechne Schottertragschicht, Bettungssand und Randlänge in metrischen oder US-Einheiten.",
+      },
+      en: {
+        name: "Paver Calculator",
+        description:
+          "Estimate how many pavers you need for a patio or path. Include cutting waste and calculate gravel base volume, bedding sand and edging length in metric or US units.",
+      },
+      es: {
+        name: "Calculadora de adoquines",
+        description:
+          "Calcula cuántos adoquines necesitas para un patio o sendero. Incluye recortes y roturas y calcula la base de grava, la arena de asiento y el borde en unidades métricas o estadounidenses.",
+      },
+      fr: {
+        name: "Calculateur de pavés",
+        description:
+          "Estimez le nombre de pavés pour une terrasse ou une allée. Ajoutez les pertes de coupe et calculez le volume de base en gravier, le sable de pose et les bordures en unités métriques ou américaines.",
+      },
+      he: {
+        name: "מחשבון אבני ריצוף",
+        description:
+          "הערכת מספר אבני הריצוף לחצר או לשביל, כולל פחת לחיתוך, וחישוב נפח מצע חצץ, חול ומסגרת במידות מטריות או אמריקאיות.",
+      },
+      hi: {
+        name: "पेवर कैलकुलेटर",
+        description:
+          "आंगन या रास्ते के लिए पेवर की संख्या, कटाई की अतिरिक्त मात्रा, बजरी आधार, बिछाने की रेत और किनारे की लंबाई मीट्रिक या अमेरिकी इकाइयों में निकालें।",
+      },
+      id: {
+        name: "Kalkulator Paving Block",
+        description:
+          "Perkirakan jumlah paving block untuk teras atau jalan setapak, termasuk sisa pemotongan, serta volume dasar kerikil, pasir alas, dan panjang tepi dalam satuan metrik atau AS.",
+      },
+      it: {
+        name: "Calcolatore di masselli",
+        description:
+          "Stima quanti masselli servono per un patio o vialetto. Includi sfridi e rotture e calcola il volume della base in ghiaia, della sabbia di allettamento e la lunghezza dei bordi.",
+      },
+      ja: {
+        name: "舗装ブロック計算機",
+        description:
+          "テラスや小道に必要な舗装ブロックの数を、切断や破損の余裕を含めて推定。砕石路盤、敷き砂、見切り材の長さも計算できます。",
+      },
+      ko: {
+        name: "포장 블록 계산기",
+        description:
+          "테라스나 보도에 필요한 포장 블록 수를 절단 손실과 함께 추정하고 쇄석 기층, 깔개 모래와 가장자리 고정재 길이를 계산하세요.",
+      },
+      ms: {
+        name: "Kalkulator Batu Turap",
+        description:
+          "Anggarkan bilangan batu turap untuk laman atau laluan termasuk lebihan potongan, serta isipadu asas kerikil, pasir alas dan panjang pengadang dalam unit metrik atau AS.",
+      },
+      nl: {
+        name: "Bestrating berekenen",
+        description:
+          "Schat het aantal straatstenen voor terras of pad. Houd rekening met snijverlies en bereken funderingsvolume, straatzand en opsluitbanden in metrische of Amerikaanse eenheden.",
+      },
+      no: {
+        name: "Belegningsstein-kalkulator",
+        description:
+          "Beregn antall belegningsstein til terrasse eller gangvei. Ta med kapp og beregn volum for grusfundament, settesand og kantlengde i metriske eller amerikanske enheter.",
+      },
+      pl: {
+        name: "Kalkulator kostki brukowej",
+        description:
+          "Oszacuj liczbę kostek na taras lub ścieżkę. Uwzględnij zapas na cięcie oraz oblicz objętość podbudowy, podsypki i długość obrzeży.",
+      },
+      pt: {
+        name: "Calculadora de pavers",
+        description:
+          "Estime quantos pavers são necessários para um pátio ou caminho. Inclua perdas por cortes e calcule o volume da base de brita, da areia de assentamento e o comprimento das bordas.",
+      },
+      ru: {
+        name: "Калькулятор тротуарной плитки",
+        description:
+          "Оцените количество плитки для площадки или дорожки. Учтите запас на резку и рассчитайте объём основания, песчаной подушки и длину бордюров.",
+      },
+      sv: {
+        name: "Marksten-kalkylator",
+        description:
+          "Uppskatta antal markstenar till uteplats eller gång. Räkna med spill och beräkna volym bärlager, sättsand och kantlängd i metriska eller amerikanska enheter.",
+      },
+      th: {
+        name: "เครื่องคำนวณแผ่นปูพื้น",
+        description:
+          "ประมาณจำนวนแผ่นปูพื้นสำหรับลานหรือทางเดิน รวมเผื่อตัดและแตก พร้อมคำนวณปริมาตรชั้นหินคลุก ทรายรองพื้น และความยาวขอบกั้น ทั้งหน่วยเมตริกและสหรัฐฯ",
+      },
+      tr: {
+        name: "Parke Taşı Hesaplayıcı",
+        description:
+          "Avlu veya yol için gereken parke taşı sayısını tahmin edin. Kesim ve kırılma payını ekleyin, çakıl temel, yataklama kumu ve kenar uzunluğunu hesaplayın.",
+      },
+      vi: {
+        name: "Máy tính gạch lát sân",
+        description:
+          "Ước tính số viên gạch lát sân hoặc lối đi, gồm phần hao hụt khi cắt, cùng thể tích lớp đá nền, cát đệm và chiều dài viền theo hệ mét hoặc Mỹ.",
+      },
+      "zh-CN": {
+        name: "铺路砖计算器",
+        description:
+          "估算露台或步道需要的铺路砖数量，包括切割损耗，并计算碎石基层体积、垫层砂和收边条长度。支持公制和英制。",
+      },
+      "zh-TW": {
+        name: "鋪面磚計算機",
+        description:
+          "估計露台或步道需要的鋪面磚數量，包含切割損耗，並計算碎石基層體積、墊層砂和收邊條長度。支援公制和英制。",
+      },
+    },
+    relatedGroups: ["construction-materials"],
+    relatedTools: [
+      "gravel-calculator",
+      "tile-layout-planner",
+      "area-calculator",
+      "concrete-calculator",
+    ],
   },
   {
     slug: "pay-raise-calculator",
@@ -188020,6 +189265,148 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "surface-area-calculator",
+    category: "math",
+    secondaryCategories: ["3d-cad"],
+    icon: "box",
+    tags: [
+      "surface area calculator",
+      "total surface area",
+      "lateral surface area",
+      "open top box",
+      "rectangular prism",
+      "cube",
+      "cylinder",
+      "cone",
+      "sphere",
+      "square pyramid",
+      "slant height",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مساحة السطح",
+        description:
+          "احسب مساحة سطح متوازي المستطيلات أو المكعب أو الأسطوانة أو الكرة أو المخروط أو الهرم المربع، وقارن المساحة الكلية والجانبية والمفتوحة.",
+      },
+      de: {
+        name: "Oberfläche berechnen",
+        description:
+          "Berechne die Oberfläche von Quader, Würfel, Zylinder, Kugel, Kegel oder quadratischer Pyramide. Vergleiche Gesamt-, Mantel- und oben offene Fläche und rechne Flächeneinheiten um.",
+      },
+      en: {
+        name: "Surface Area Calculator",
+        description:
+          "Find the surface area of a box, cube, cylinder, sphere, cone or square pyramid. Compare total, lateral and open-top areas and convert between square units.",
+      },
+      es: {
+        name: "Calculadora de área superficial",
+        description:
+          "Calcula el área superficial de una caja, cubo, cilindro, esfera, cono o pirámide cuadrada. Compara áreas total, lateral y sin tapa y convierte unidades cuadradas.",
+      },
+      fr: {
+        name: "Calculateur d’aire de surface",
+        description:
+          "Calculez l’aire de surface d’un pavé, cube, cylindre, sphère, cône ou pyramide carrée. Comparez les aires totale, latérale et sans couvercle et convertissez les unités carrées.",
+      },
+      he: {
+        name: "מחשבון שטח פנים",
+        description:
+          "חישוב שטח פנים של תיבה, קובייה, גליל, כדור, חרוט או פירמידה ריבועית. השוו שטח כולל, מעטפת ושטח ללא מכסה.",
+      },
+      hi: {
+        name: "पृष्ठीय क्षेत्रफल कैलकुलेटर",
+        description:
+          "घनाभ, घन, बेलन, गोले, शंकु या वर्ग पिरामिड का पृष्ठीय क्षेत्रफल निकालें। कुल, पार्श्व और खुले ऊपरी क्षेत्रफल की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Luas Permukaan",
+        description:
+          "Hitung luas permukaan balok, kubus, tabung, bola, kerucut, atau limas persegi. Bandingkan luas total, selimut, dan tanpa tutup.",
+      },
+      it: {
+        name: "Calcolatore dell’area superficiale",
+        description:
+          "Calcola l’area superficiale di parallelepipedo, cubo, cilindro, sfera, cono o piramide quadrata. Confronta area totale, laterale e senza coperchio e converti le unità quadrate.",
+      },
+      ja: {
+        name: "表面積計算機",
+        description:
+          "直方体、立方体、円柱、球、円錐、正四角錐の表面積を計算。全表面積、側面積、上面なしの面積を比較し、平方単位を変換できます。",
+      },
+      ko: {
+        name: "겉넓이 계산기",
+        description:
+          "직육면체, 정육면체, 원기둥, 구, 원뿔 또는 정사각뿔의 겉넓이를 구하세요. 전체 겉넓이, 옆넓이와 윗면을 뺀 넓이를 비교하고 제곱 단위를 변환합니다.",
+      },
+      ms: {
+        name: "Kalkulator Luas Permukaan",
+        description:
+          "Cari luas permukaan kuboid, kubus, silinder, sfera, kon atau piramid segi empat sama. Bandingkan luas jumlah, sisi dan tanpa bahagian atas.",
+      },
+      nl: {
+        name: "Oppervlakte van ruimtefiguren",
+        description:
+          "Bereken de oppervlakte van een balk, kubus, cilinder, bol, kegel of vierkante piramide. Vergelijk totale, zij- en open bovenvlakken en reken oppervlakte-eenheden om.",
+      },
+      no: {
+        name: "Overflateareal-kalkulator",
+        description:
+          "Finn overflatearealet til en boks, kube, sylinder, kule, kjegle eller kvadratisk pyramide. Sammenlign totalt areal, sideareal og åpen topp og konverter arealenheter.",
+      },
+      pl: {
+        name: "Kalkulator pola powierzchni",
+        description:
+          "Oblicz pole powierzchni prostopadłościanu, sześcianu, walca, kuli, stożka lub ostrosłupa prawidłowego czworokątnego. Porównaj pole całkowite, boczne i bez góry.",
+      },
+      pt: {
+        name: "Calculadora de área superficial",
+        description:
+          "Calcule a área superficial de uma caixa, cubo, cilindro, esfera, cone ou pirâmide quadrada. Compare áreas total, lateral e sem tampa e converta unidades quadradas.",
+      },
+      ru: {
+        name: "Калькулятор площади поверхности",
+        description:
+          "Найдите площадь поверхности прямоугольного параллелепипеда, куба, цилиндра, сферы, конуса или квадратной пирамиды. Сравните полную, боковую и открытую площадь.",
+      },
+      sv: {
+        name: "Beräkna ytarea",
+        description:
+          "Beräkna ytarean på ett rätblock, en kub, cylinder, sfär, kon eller kvadratisk pyramid. Jämför total area, mantelyta och öppen topp och omvandla areaenheter.",
+      },
+      th: {
+        name: "เครื่องคำนวณพื้นที่ผิว",
+        description:
+          "หาพื้นที่ผิวทรงสี่เหลี่ยม ลูกบาศก์ ทรงกระบอก ทรงกลม กรวย หรือพีระมิดฐานสี่เหลี่ยมจัตุรัส เปรียบเทียบพื้นที่ผิวทั้งหมด พื้นที่ผิวข้าง และแบบไม่มีด้านบน พร้อมแปลงหน่วยพื้นที่",
+      },
+      tr: {
+        name: "Yüzey Alanı Hesaplayıcı",
+        description:
+          "Dikdörtgenler prizması, küp, silindir, küre, koni veya kare piramidin yüzey alanını bulun. Toplam, yanal ve üstü açık alanları karşılaştırın ve kare birimleri dönüştürün.",
+      },
+      vi: {
+        name: "Máy tính diện tích bề mặt",
+        description:
+          "Tính diện tích bề mặt hình hộp chữ nhật, lập phương, hình trụ, khối cầu, hình nón hoặc hình chóp đáy vuông. So sánh diện tích toàn phần, xung quanh và không có mặt trên, rồi đổi đơn vị vuông.",
+      },
+      "zh-CN": {
+        name: "表面积计算器",
+        description:
+          "计算长方体、正方体、圆柱、球体、圆锥或正四棱锥的表面积。比较总表面积、侧面积和无盖表面积，并换算面积单位。",
+      },
+      "zh-TW": {
+        name: "表面積計算機",
+        description:
+          "計算長方體、正方體、圓柱體、球體、圓錐體或正四角錐的表面積。比較總表面積、側面積和無蓋表面積，並換算面積單位。",
+      },
+    },
+    relatedTools: [
+      "volume-calculator",
+      "area-calculator",
+      "printable-3d-shape-nets",
+      "unit-converter",
+    ],
+  },
+  {
     slug: "survey-sample-size-calculator",
     category: "math",
     icon: "contact-round",
@@ -190666,6 +192053,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       },
     },
     relatedGroups: ["activity-track-viewing"],
+  },
+  {
+    slug: "telegram-chat-to-csv-converter",
+    category: "spreadsheet",
+    secondaryCategories: ["web"],
+    icon: "messages-square",
+    tags: [
+      "Telegram chat to CSV",
+      "Telegram Desktop",
+      "Telegram export",
+      "result.json",
+      "chat history",
+      "messages",
+      "Excel",
+      "group chat",
+      "JSON to CSV",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل محادثة Telegram إلى CSV",
+        description:
+          "حوّل ملف result.json من Telegram Desktop إلى CSV لبرنامج Excel. اختر محادثة وعاين الرسائل واحتفظ بالمرسلين والتواريخ والردود ومسارات الوسائط محليًا في متصفحك.",
+      },
+      de: {
+        name: "Telegram-Chat in CSV umwandeln",
+        description:
+          "Wandle result.json aus Telegram Desktop für Excel in CSV um. Wähle einen Chat, sieh Nachrichten in der Vorschau und behalte Absender, Datum, Antworten und Medienpfade lokal im Browser.",
+      },
+      en: {
+        name: "Telegram Chat to CSV Converter",
+        description:
+          "Convert Telegram Desktop result.json to CSV for Excel. Choose a chat, preview messages and keep senders, dates, replies and media paths locally in your browser.",
+      },
+      es: {
+        name: "Conversor de chats de Telegram a CSV",
+        description:
+          "Convierte result.json de Telegram Desktop a CSV para Excel. Elige un chat, previsualiza mensajes y conserva remitentes, fechas, respuestas y rutas de archivos en tu navegador.",
+      },
+      fr: {
+        name: "Convertisseur de discussions Telegram en CSV",
+        description:
+          "Convertissez result.json de Telegram Desktop en CSV pour Excel. Choisissez une discussion, prévisualisez les messages et conservez expéditeurs, dates, réponses et chemins des médias dans votre navigateur.",
+      },
+      he: {
+        name: "המרת צ׳אט Telegram ל-CSV",
+        description:
+          "המרת result.json מ-Telegram Desktop ל-CSV עבור Excel. בחרו שיחה, הציגו הודעות ושמרו שולחים, תאריכים, תשובות ונתיבי מדיה מקומית בדפדפן.",
+      },
+      hi: {
+        name: "Telegram चैट से CSV कन्वर्टर",
+        description:
+          "Telegram Desktop के result.json को Excel के लिए CSV में बदलें। चैट चुनें, संदेश देखें और भेजने वाले, तारीखें, जवाब और मीडिया पथ ब्राउज़र में स्थानीय रखें।",
+      },
+      id: {
+        name: "Konverter Chat Telegram ke CSV",
+        description:
+          "Konversi result.json Telegram Desktop ke CSV untuk Excel. Pilih chat, pratinjau pesan, dan simpan pengirim, tanggal, balasan, serta jalur media secara lokal di browser.",
+      },
+      it: {
+        name: "Convertitore chat Telegram in CSV",
+        description:
+          "Converti result.json di Telegram Desktop in CSV per Excel. Scegli una chat, visualizza i messaggi e conserva mittenti, date, risposte e percorsi dei media nel browser.",
+      },
+      ja: {
+        name: "TelegramチャットをCSVに変換",
+        description:
+          "Telegram Desktopのresult.jsonをExcel向けCSVに変換。チャットを選んでメッセージを確認し、送信者、日時、返信、メディアのパスをブラウザー内で処理します。",
+      },
+      ko: {
+        name: "Telegram 채팅을 CSV로 변환",
+        description:
+          "Telegram Desktop의 result.json을 Excel용 CSV로 변환하세요. 채팅을 선택해 메시지를 미리 보고 발신자, 날짜, 답장과 미디어 경로를 브라우저에서 처리합니다.",
+      },
+      ms: {
+        name: "Penukar Sembang Telegram ke CSV",
+        description:
+          "Tukar result.json Telegram Desktop kepada CSV untuk Excel. Pilih sembang, pratonton mesej dan simpan penghantar, tarikh, balasan serta laluan media secara setempat dalam pelayar.",
+      },
+      nl: {
+        name: "Telegram-chat naar CSV converteren",
+        description:
+          "Converteer result.json uit Telegram Desktop naar CSV voor Excel. Kies een chat, bekijk berichten en bewaar afzenders, datums, antwoorden en mediapaden lokaal in je browser.",
+      },
+      no: {
+        name: "Konverter Telegram-chat til CSV",
+        description:
+          "Konverter result.json fra Telegram Desktop til CSV for Excel. Velg en chat, forhåndsvis meldinger og behold avsendere, datoer, svar og mediebaner lokalt i nettleseren.",
+      },
+      pl: {
+        name: "Konwerter czatu Telegram do CSV",
+        description:
+          "Konwertuj result.json z Telegram Desktop do CSV dla Excela. Wybierz czat, podejrzyj wiadomości i zachowaj nadawców, daty, odpowiedzi oraz ścieżki multimediów lokalnie w przeglądarce.",
+      },
+      pt: {
+        name: "Conversor de conversa do Telegram para CSV",
+        description:
+          "Converta result.json do Telegram Desktop em CSV para Excel. Escolha uma conversa, visualize mensagens e mantenha remetentes, datas, respostas e caminhos de mídia no navegador.",
+      },
+      ru: {
+        name: "Конвертер чата Telegram в CSV",
+        description:
+          "Преобразуйте result.json из Telegram Desktop в CSV для Excel. Выберите чат, просмотрите сообщения и сохраните отправителей, даты, ответы и пути к медиа локально в браузере.",
+      },
+      sv: {
+        name: "Konvertera Telegram-chatt till CSV",
+        description:
+          "Konvertera result.json från Telegram Desktop till CSV för Excel. Välj en chatt, förhandsgranska meddelanden och behåll avsändare, datum, svar och mediesökvägar lokalt i webbläsaren.",
+      },
+      th: {
+        name: "แปลงแชต Telegram เป็น CSV",
+        description:
+          "แปลง result.json จาก Telegram Desktop เป็น CSV สำหรับ Excel เลือกแชต ดูตัวอย่างข้อความ และเก็บผู้ส่ง วันที่ การตอบกลับ และเส้นทางสื่อไว้ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Telegram Sohbetini CSV’ye Dönüştür",
+        description:
+          "Telegram Desktop result.json dosyasını Excel için CSV’ye dönüştürün. Sohbet seçin, mesajları önizleyin ve gönderenleri, tarihleri, yanıtları ve medya yollarını tarayıcınızda koruyun.",
+      },
+      vi: {
+        name: "Chuyển cuộc trò chuyện Telegram sang CSV",
+        description:
+          "Chuyển result.json từ Telegram Desktop sang CSV cho Excel. Chọn cuộc trò chuyện, xem trước tin nhắn và xử lý người gửi, ngày, phản hồi cùng đường dẫn tệp ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "Telegram 聊天记录转 CSV",
+        description:
+          "将 Telegram 桌面版的 result.json 转换为适用于 Excel 的 CSV。选择聊天、预览消息，在浏览器本地保留发送者、日期、回复和媒体路径。",
+      },
+      "zh-TW": {
+        name: "Telegram 聊天記錄轉 CSV",
+        description:
+          "將 Telegram 桌面版的 result.json 轉換為適用於 Excel 的 CSV。選擇聊天、預覽訊息，在瀏覽器本機保留傳送者、日期、回覆和媒體路徑。",
+      },
+    },
+    relatedTools: [
+      "sms-backup-to-csv-converter",
+      "whatsapp-chat-viewer",
+      "csv-editor",
+      "csv-column-redactor",
+    ],
   },
   {
     slug: "telescope-magnification-calculator",
@@ -242295,6 +243822,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "qr-code-reader",
     ],
   },
+  "buoyancy-calculator": {
+    slug: "buoyancy-calculator",
+    category: "science",
+    icon: "droplets",
+    tags: [
+      "buoyancy",
+      "buoyant force",
+      "Archimedes principle",
+      "water displacement",
+      "float or sink",
+      "submerged volume",
+      "fluid density",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة قوة الطفو",
+        description:
+          "احسب قوة الطفو في المياه العذبة أو مياه البحر أو مائع تختاره. أضف الكتلة لمعرفة ما إذا كان الجسم يطفو ونسبة حجمه المغمورة.",
+      },
+      de: {
+        name: "Auftrieb berechnen",
+        description:
+          "Berechne die Auftriebskraft in Süßwasser, Meerwasser oder einem eigenen Fluid. Ergänze die Masse und sieh, ob ein Körper schwimmt und welcher Volumenanteil eintaucht.",
+      },
+      en: {
+        name: "Buoyancy Calculator",
+        description:
+          "Calculate buoyant force in fresh water, seawater or a custom fluid. Add mass to see if an object floats and what percentage of its volume stays submerged.",
+      },
+      es: {
+        name: "Calculadora de empuje de Arquímedes",
+        description:
+          "Calcula el empuje en agua dulce, agua de mar u otro fluido. Añade la masa para saber si un objeto flota y qué porcentaje de su volumen queda sumergido.",
+      },
+      fr: {
+        name: "Calculateur de poussée d’Archimède",
+        description:
+          "Calculez la poussée d’Archimède dans l’eau douce, l’eau de mer ou un autre fluide. Ajoutez la masse pour savoir si un objet flotte et quelle part de son volume reste immergée.",
+      },
+      he: {
+        name: "מחשבון כוח ציפה",
+        description:
+          "חישוב כוח ציפה במים מתוקים, במי ים או בנוזל מותאם. הוסיפו מסה כדי לבדוק אם הגוף צף ומה אחוז הנפח השקוע.",
+      },
+      hi: {
+        name: "उत्प्लावन बल कैलकुलेटर",
+        description:
+          "मीठे पानी, समुद्री पानी या चुने हुए द्रव में उत्प्लावन बल निकालें। द्रव्यमान जोड़कर देखें कि वस्तु तैरेगी और उसका कितना प्रतिशत आयतन डूबेगा।",
+      },
+      id: {
+        name: "Kalkulator Gaya Apung",
+        description:
+          "Hitung gaya apung dalam air tawar, air laut, atau fluida khusus. Tambahkan massa untuk melihat apakah benda mengapung dan persentase volume yang terendam.",
+      },
+      it: {
+        name: "Calcolatore della spinta di Archimede",
+        description:
+          "Calcola la spinta di Archimede in acqua dolce, acqua di mare o un fluido personalizzato. Aggiungi la massa per vedere se un oggetto galleggia e quale percentuale del volume resta immersa.",
+      },
+      ja: {
+        name: "浮力計算機",
+        description:
+          "淡水、海水、または任意の流体中の浮力を計算します。質量を入力すると、浮くかどうかと水面下の体積割合も確認できます。",
+      },
+      ko: {
+        name: "부력 계산기",
+        description:
+          "민물, 바닷물 또는 직접 지정한 유체의 부력을 계산하세요. 질량을 추가하면 물체가 뜨는지와 잠긴 부피의 비율을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Daya Apungan",
+        description:
+          "Kira daya apungan dalam air tawar, air laut atau bendalir tersuai. Tambah jisim untuk melihat sama ada objek terapung dan peratus isipadu yang tenggelam.",
+      },
+      nl: {
+        name: "Opwaartse kracht berekenen",
+        description:
+          "Bereken opwaartse kracht in zoet water, zeewater of een eigen vloeistof. Voeg massa toe om te zien of een voorwerp drijft en welk volumepercentage onder water blijft.",
+      },
+      no: {
+        name: "Beregn oppdrift",
+        description:
+          "Beregn oppdriftskraft i ferskvann, sjøvann eller en egendefinert væske. Legg til masse for å se om et objekt flyter og hvor stor andel av volumet som er under vann.",
+      },
+      pl: {
+        name: "Kalkulator siły wyporu",
+        description:
+          "Oblicz siłę wyporu w wodzie słodkiej, morskiej lub własnym płynie. Dodaj masę, aby sprawdzić pływanie i procent objętości pod powierzchnią.",
+      },
+      pt: {
+        name: "Calculadora de empuxo",
+        description:
+          "Calcule o empuxo em água doce, água do mar ou outro fluido. Adicione a massa para saber se um objeto flutua e qual porcentagem do volume fica submersa.",
+      },
+      ru: {
+        name: "Калькулятор силы Архимеда",
+        description:
+          "Рассчитайте выталкивающую силу в пресной, морской воде или другой жидкости. Добавьте массу, чтобы узнать, всплывёт ли тело и какая доля объёма будет под водой.",
+      },
+      sv: {
+        name: "Beräkna lyftkraft i vätskor",
+        description:
+          "Beräkna lyftkraft i sötvatten, havsvatten eller en egen vätska. Lägg till massa för att se om ett föremål flyter och hur stor andel av volymen som är under ytan.",
+      },
+      th: {
+        name: "เครื่องคำนวณแรงลอยตัว",
+        description:
+          "คำนวณแรงลอยตัวในน้ำจืด น้ำทะเล หรือของไหลที่กำหนดเอง เพิ่มมวลเพื่อดูว่าวัตถุลอยหรือไม่และมีปริมาตรจมอยู่กี่เปอร์เซ็นต์",
+      },
+      tr: {
+        name: "Kaldırma Kuvveti Hesaplayıcı",
+        description:
+          "Tatlı suda, deniz suyunda veya özel bir akışkanda kaldırma kuvvetini hesaplayın. Cismin yüzüp yüzmediğini ve hacminin yüzde kaçının battığını görmek için kütleyi ekleyin.",
+      },
+      vi: {
+        name: "Máy tính lực đẩy Ác-si-mét",
+        description:
+          "Tính lực đẩy trong nước ngọt, nước biển hoặc chất lưu tùy chọn. Thêm khối lượng để xem vật có nổi không và tỷ lệ thể tích chìm.",
+      },
+      "zh-CN": {
+        name: "浮力计算器",
+        description:
+          "计算淡水、海水或自定义流体中的浮力。输入质量后可判断物体是否漂浮，以及浸没体积的百分比。",
+      },
+      "zh-TW": {
+        name: "浮力計算機",
+        description:
+          "計算淡水、海水或自訂流體中的浮力。輸入質量後可判斷物體是否漂浮，以及浸沒體積的百分比。",
+      },
+    },
+    relatedTools: [
+      "density-calculator",
+      "hydrostatic-pressure-calculator",
+      "volume-calculator",
+      "force-calculator",
+    ],
+  },
   "burn-subtitles-into-video": {
     slug: "burn-subtitles-into-video",
     category: "video",
@@ -262260,6 +263924,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "csv-to-text-template",
     ],
   },
+  "csv-to-anki-converter": {
+    slug: "csv-to-anki-converter",
+    category: "spreadsheet",
+    secondaryCategories: ["text"],
+    icon: "layers",
+    tags: [
+      "CSV to Anki",
+      "APKG",
+      "Anki deck",
+      "flashcards",
+      "Excel to Anki",
+      "TSV",
+      "vocabulary",
+      "spaced repetition",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل CSV إلى Anki",
+        description:
+          "حوّل ملف CSV أو عمودين من جدول بيانات إلى رزمة Anki بامتداد ‎.apkg‎. عاين وجهي كل بطاقة ونزّل الرزمة محليًا.",
+      },
+      de: {
+        name: "CSV in Anki umwandeln",
+        description:
+          "Erstelle aus einer CSV-Datei oder zwei Tabellenspalten ein Anki-Stapelpaket (.apkg). Prüfe Vorder- und Rückseite jeder Lernkarte und lade den Stapel lokal herunter.",
+      },
+      en: {
+        name: "CSV to Anki Converter",
+        description:
+          "Turn a CSV file or two spreadsheet columns into an Anki deck (.apkg). Preview the front and back of each flashcard and download the deck locally.",
+      },
+      es: {
+        name: "Convertidor de CSV a Anki",
+        description:
+          "Convierte un CSV o dos columnas de una hoja de cálculo en un mazo de Anki (.apkg). Previsualiza el anverso y reverso de cada tarjeta y descarga el mazo localmente.",
+      },
+      fr: {
+        name: "Convertisseur CSV vers Anki",
+        description:
+          "Transformez un CSV ou deux colonnes de tableur en paquet Anki (.apkg). Prévisualisez le recto et le verso de chaque carte et téléchargez le paquet localement.",
+      },
+      he: {
+        name: "המרת CSV לחפיסת Anki",
+        description:
+          "המרת קובץ CSV או שתי עמודות גיליון לחפיסת Anki ‏(.apkg). הציגו את חזית וגב כל כרטיס והורידו את החפיסה מקומית.",
+      },
+      hi: {
+        name: "CSV से Anki कन्वर्टर",
+        description:
+          "CSV फ़ाइल या स्प्रेडशीट के दो कॉलम से Anki डेक (.apkg) बनाएं। हर फ़्लैशकार्ड का अगला और पिछला भाग देखें और डेक स्थानीय रूप से डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter CSV ke Anki",
+        description:
+          "Ubah berkas CSV atau dua kolom spreadsheet menjadi dek Anki (.apkg). Pratinjau sisi depan dan belakang setiap kartu lalu unduh dek secara lokal.",
+      },
+      it: {
+        name: "Convertitore da CSV ad Anki",
+        description:
+          "Trasforma un CSV o due colonne di un foglio di calcolo in un mazzo Anki (.apkg). Visualizza fronte e retro di ogni scheda e scarica il mazzo in locale.",
+      },
+      ja: {
+        name: "CSVからAnkiへの変換",
+        description:
+          "CSVファイルや表計算の2列からAnkiデッキ（.apkg）を作成します。カードの表と裏をプレビューし、デッキを端末にダウンロードできます。",
+      },
+      ko: {
+        name: "CSV를 Anki로 변환",
+        description:
+          "CSV 파일이나 스프레드시트의 두 열로 Anki 덱(.apkg)을 만드세요. 각 카드의 앞면과 뒷면을 미리 보고 덱을 기기에 다운로드합니다.",
+      },
+      ms: {
+        name: "Penukar CSV ke Anki",
+        description:
+          "Tukar fail CSV atau dua lajur hamparan kepada dek Anki (.apkg). Pratonton bahagian depan dan belakang setiap kad imbas dan muat turun dek secara setempat.",
+      },
+      nl: {
+        name: "CSV naar Anki converter",
+        description:
+          "Maak van een CSV-bestand of twee spreadsheetkolommen een Anki-deck (.apkg). Bekijk de voor- en achterkant van elke kaart en download het deck lokaal.",
+      },
+      no: {
+        name: "CSV til Anki",
+        description:
+          "Gjør en CSV-fil eller to regnearkkolonner om til en Anki-kortstokk (.apkg). Se forsiden og baksiden av hvert kort og last ned kortstokken lokalt.",
+      },
+      pl: {
+        name: "Konwerter CSV na Anki",
+        description:
+          "Zamień plik CSV lub dwie kolumny arkusza w talię Anki (.apkg). Podejrzyj przód i tył każdej fiszki i pobierz talię lokalnie.",
+      },
+      pt: {
+        name: "Conversor de CSV para Anki",
+        description:
+          "Transforme um CSV ou duas colunas de planilha em um baralho Anki (.apkg). Veja frente e verso de cada cartão e baixe o baralho localmente.",
+      },
+      ru: {
+        name: "CSV в Anki",
+        description:
+          "Преобразуйте файл CSV или два столбца таблицы в колоду Anki (.apkg). Просмотрите лицевую и обратную стороны карточек и скачайте колоду локально.",
+      },
+      sv: {
+        name: "CSV till Anki",
+        description:
+          "Gör en CSV-fil eller två kalkylbladskolumner till en Anki-kortlek (.apkg). Förhandsgranska varje korts fram- och baksida och ladda ner kortleken lokalt.",
+      },
+      th: {
+        name: "แปลง CSV เป็น Anki",
+        description:
+          "เปลี่ยนไฟล์ CSV หรือสเปรดชีตสองคอลัมน์เป็นสำรับ Anki (.apkg) ดูตัวอย่างด้านหน้าและด้านหลังของบัตร แล้วดาวน์โหลดสำรับลงอุปกรณ์",
+      },
+      tr: {
+        name: "CSV’den Anki’ye Dönüştürücü",
+        description:
+          "Bir CSV dosyasını veya iki tablo sütununu Anki destesine (.apkg) dönüştürün. Her kartın önünü ve arkasını önizleyip desteyi yerel olarak indirin.",
+      },
+      vi: {
+        name: "Chuyển CSV sang Anki",
+        description:
+          "Biến tệp CSV hoặc hai cột bảng tính thành bộ thẻ Anki (.apkg). Xem trước mặt trước và mặt sau rồi tải bộ thẻ về thiết bị.",
+      },
+      "zh-CN": {
+        name: "CSV 转 Anki 转换器",
+        description:
+          "将 CSV 文件或两列电子表格数据转换为 Anki 牌组（.apkg）。预览每张卡片的正反面，在本地下载牌组。",
+      },
+      "zh-TW": {
+        name: "CSV 轉 Anki 轉換器",
+        description:
+          "將 CSV 檔案或兩欄試算表資料轉換為 Anki 牌組（.apkg）。預覽每張卡片的正反面，在本機下載牌組。",
+      },
+    },
+    relatedGroups: ["spreadsheet-data"],
+    relatedTools: [
+      "flashcard-maker",
+      "printable-flashcard-maker",
+      "csv-editor",
+      "spreadsheet-data-export",
+    ],
+  },
   "csv-to-gpx-converter": {
     slug: "csv-to-gpx-converter",
     category: "geo",
@@ -265790,6 +267594,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedTools: ["tile-layout-planner", "cad-measurement", "unit-converter"],
+  },
+  "cycling-power-calculator": {
+    slug: "cycling-power-calculator",
+    category: "math",
+    secondaryCategories: ["science"],
+    icon: "bike",
+    tags: [
+      "cycling power",
+      "cycling wattage",
+      "bike speed",
+      "watts to speed",
+      "headwind",
+      "climbing",
+      "road gradient",
+      "CdA",
+      "rolling resistance",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة قدرة وسرعة الدراجة",
+        description:
+          "قدّر الواط اللازم لثبات سرعة الدراجة أو احسب السرعة من القدرة. عدّل وزن الراكب والدراجة والانحدار والرياح المعاكسة ومقاومة الهواء والتدحرج.",
+      },
+      de: {
+        name: "Radleistung und Tempo berechnen",
+        description:
+          "Schätze die Watt für eine Fahrgeschwindigkeit oder ermittle das Tempo aus der Leistung. Passe Gewicht, Steigung, Gegenwind, Luft- und Rollwiderstand an.",
+      },
+      en: {
+        name: "Cycling Power and Speed Calculator",
+        description:
+          "Estimate the watts needed to hold a cycling speed or find your speed from power. Adjust rider and bike weight, gradient, headwind, drag and rolling resistance.",
+      },
+      es: {
+        name: "Calculadora de potencia y velocidad en ciclismo",
+        description:
+          "Estima los vatios necesarios para mantener una velocidad o calcula la velocidad a partir de la potencia. Ajusta el peso, la pendiente, el viento frontal y las resistencias.",
+      },
+      fr: {
+        name: "Calculateur de puissance et vitesse à vélo",
+        description:
+          "Estimez les watts nécessaires pour maintenir une vitesse à vélo ou déduisez la vitesse de la puissance. Ajustez le poids, la pente, le vent de face et les résistances.",
+      },
+      he: {
+        name: "מחשבון הספק ומהירות לרכיבה",
+        description:
+          "הערכת ההספק הדרוש לשמירה על מהירות רכיבה או חישוב מהירות מהספק. שנו את משקל הרוכב והאופניים, השיפוע, רוח הפנים והתנגדויות האוויר והגלגול.",
+      },
+      hi: {
+        name: "साइकिलिंग पावर और स्पीड कैलकुलेटर",
+        description:
+          "साइकिल की गति बनाए रखने के लिए जरूरी वाट या पावर से गति का अनुमान लगाएं। सवार और साइकिल का वजन, ढलान, सामने की हवा और प्रतिरोध बदलें।",
+      },
+      id: {
+        name: "Kalkulator Daya dan Kecepatan Sepeda",
+        description:
+          "Perkirakan watt untuk mempertahankan kecepatan bersepeda atau cari kecepatan dari daya. Atur berat pesepeda dan sepeda, kemiringan, angin depan, hambatan udara dan hambatan gulir.",
+      },
+      it: {
+        name: "Calcolatore di potenza e velocità in bici",
+        description:
+          "Stima i watt necessari per mantenere una velocità in bici o ricava la velocità dalla potenza. Regola peso, pendenza, vento contrario e resistenze.",
+      },
+      ja: {
+        name: "自転車のパワー・速度計算機",
+        description:
+          "一定速度で走るために必要なワット数や、パワーから速度を推定します。人車の重量、勾配、向かい風、空気抵抗、転がり抵抗を調整できます。",
+      },
+      ko: {
+        name: "자전거 파워·속도 계산기",
+        description:
+          "일정한 자전거 속도를 유지하는 데 필요한 와트 또는 파워에 따른 속도를 추정하세요. 라이더와 자전거 무게, 경사, 맞바람, 공기저항과 구름저항을 조정할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Kuasa dan Kelajuan Berbasikal",
+        description:
+          "Anggarkan watt untuk mengekalkan kelajuan berbasikal atau cari kelajuan daripada kuasa. Laraskan berat penunggang dan basikal, kecerunan, angin hadapan, seretan dan rintangan gelekan.",
+      },
+      nl: {
+        name: "Fietsvermogen en snelheid berekenen",
+        description:
+          "Schat het wattage voor een fietssnelheid of bereken snelheid uit vermogen. Pas gewicht, helling, tegenwind, lucht- en rolweerstand aan.",
+      },
+      no: {
+        name: "Sykkelwatt og fart",
+        description:
+          "Anslå watt for en sykkelfart eller finn farten fra effekt. Juster vekt, stigning, motvind, luft- og rullemotstand.",
+      },
+      pl: {
+        name: "Kalkulator mocy i prędkości roweru",
+        description:
+          "Oszacuj moc potrzebną do jazdy z daną prędkością lub znajdź prędkość z mocy. Zmień masę, nachylenie, wiatr, opór powietrza i toczenia.",
+      },
+      pt: {
+        name: "Calculadora de potência e velocidade no ciclismo",
+        description:
+          "Estime os watts necessários para manter uma velocidade ou calcule a velocidade pela potência. Ajuste peso, inclinação, vento contrário e resistências.",
+      },
+      ru: {
+        name: "Калькулятор мощности и скорости велосипеда",
+        description:
+          "Оцените мощность для заданной скорости или найдите скорость по мощности. Изменяйте массу, уклон, встречный ветер, сопротивление воздуха и качению.",
+      },
+      sv: {
+        name: "Cykelwatt och hastighet",
+        description:
+          "Uppskatta watt för en cykelhastighet eller hitta hastigheten från effekt. Justera vikt, lutning, motvind, luft- och rullmotstånd.",
+      },
+      th: {
+        name: "เครื่องคำนวณกำลังและความเร็วจักรยาน",
+        description:
+          "ประมาณวัตต์ที่ต้องใช้เพื่อรักษาความเร็วปั่นจักรยาน หรือหาความเร็วจากกำลัง ปรับน้ำหนักผู้ปั่นและจักรยาน ความชัน ลมปะทะ แรงต้านอากาศและแรงต้านการหมุน",
+      },
+      tr: {
+        name: "Bisiklet Güç ve Hız Hesaplayıcı",
+        description:
+          "Bisiklette bir hızı korumak için gereken watt değerini tahmin edin veya güçten hızı bulun. Sürücü ve bisiklet ağırlığını, eğimi, karşı rüzgârı ve dirençleri ayarlayın.",
+      },
+      vi: {
+        name: "Máy tính công suất và tốc độ đạp xe",
+        description:
+          "Ước tính số watt cần để giữ tốc độ đạp xe hoặc tìm tốc độ từ công suất. Điều chỉnh khối lượng người và xe, độ dốc, gió ngược, lực cản khí động và cản lăn.",
+      },
+      "zh-CN": {
+        name: "骑行功率与速度计算器",
+        description:
+          "估算维持骑行速度所需的功率，或根据功率求速度。调整人车重量、坡度、逆风、风阻和滚动阻力。",
+      },
+      "zh-TW": {
+        name: "騎乘功率與速度計算機",
+        description:
+          "估計維持騎乘速度所需的功率，或根據功率求速度。調整人車重量、坡度、逆風、風阻和滾動阻力。",
+      },
+    },
+    relatedTools: [
+      "watts-per-kg-calculator",
+      "cycling-power-zone-calculator",
+      "bike-gear-calculator",
+      "cycling-tss-calculator",
+    ],
   },
   "cycling-power-zone-calculator": {
     slug: "cycling-power-zone-calculator",
@@ -279161,6 +281105,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "volume-calculator",
       "2-stroke-mix-calculator",
       "gear-ratio-calculator",
+    ],
+  },
+  "enterprise-value-calculator": {
+    slug: "enterprise-value-calculator",
+    category: "finance",
+    icon: "building-2",
+    tags: [
+      "enterprise value",
+      "EV/EBITDA",
+      "valuation multiple",
+      "market capitalization",
+      "net debt",
+      "equity value",
+      "minority interest",
+      "preferred stock",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة قيمة المنشأة",
+        description:
+          "احسب قيمة المنشأة وصافي الدين من القيمة السوقية والديون والنقد. أدخل الأرباح السنوية قبل الفوائد والضرائب والإهلاك والاستهلاك لحساب مضاعف EV/EBITDA.",
+      },
+      de: {
+        name: "Enterprise Value berechnen",
+        description:
+          "Berechne Unternehmenswert (EV) und Nettoschulden aus Marktkapitalisierung, Schulden und liquiden Mitteln. Gib das jährliche EBITDA ein, um das Verhältnis EV/EBITDA zu ermitteln.",
+      },
+      en: {
+        name: "Enterprise Value Calculator",
+        description:
+          "Calculate enterprise value (EV) and net debt from market cap, debt and cash. Enter annual EBITDA to see the EV/EBITDA multiple.",
+      },
+      es: {
+        name: "Calculadora del valor de empresa",
+        description:
+          "Calcula el valor de empresa (EV) y la deuda neta a partir de la capitalización, la deuda y el efectivo. Introduce el EBITDA anual para calcular el múltiplo EV/EBITDA.",
+      },
+      fr: {
+        name: "Calculateur de valeur d’entreprise",
+        description:
+          "Calculez la valeur d’entreprise (EV) et la dette nette à partir de la capitalisation, de la dette et de la trésorerie. Saisissez l’EBITDA annuel pour obtenir le multiple EV/EBITDA.",
+      },
+      he: {
+        name: "מחשבון שווי פעילות",
+        description:
+          "חישוב שווי פעילות וחוב נטו משווי שוק, חוב ומזומן. הזינו EBITDA שנתי לחישוב המכפיל EV/EBITDA.",
+      },
+      hi: {
+        name: "एंटरप्राइज वैल्यू कैलकुलेटर",
+        description:
+          "बाजार पूंजीकरण, ऋण और नकदी से एंटरप्राइज वैल्यू और शुद्ध ऋण निकालें। EV/EBITDA अनुपात निकालने के लिए वार्षिक EBITDA दर्ज करें।",
+      },
+      id: {
+        name: "Kalkulator Nilai Perusahaan",
+        description:
+          "Hitung nilai perusahaan (EV) dan utang bersih dari kapitalisasi pasar, utang, dan kas. Masukkan EBITDA tahunan untuk menghitung rasio EV/EBITDA.",
+      },
+      it: {
+        name: "Calcolatore dell’enterprise value",
+        description:
+          "Calcola enterprise value (EV) e debito netto da capitalizzazione, debito e liquidità. Inserisci l’EBITDA annuo per ottenere il multiplo EV/EBITDA.",
+      },
+      ja: {
+        name: "企業価値計算機",
+        description:
+          "時価総額、負債、現金から企業価値（EV）とネット有利子負債を計算。優先株式と非支配持分を加え、EBITDAからEV/EBITDAを求めます。",
+      },
+      ko: {
+        name: "기업가치 계산기",
+        description:
+          "시가총액, 부채와 현금으로 기업가치(EV)와 순부채를 계산하세요. 우선주와 비지배지분을 포함하고 EBITDA를 입력해 EV/EBITDA를 구합니다.",
+      },
+      ms: {
+        name: "Kalkulator Nilai Perusahaan",
+        description:
+          "Kira nilai perusahaan (EV) dan hutang bersih daripada permodalan pasaran, hutang dan tunai. Masukkan EBITDA tahunan untuk mengira nisbah EV/EBITDA.",
+      },
+      nl: {
+        name: "Ondernemingswaarde berekenen",
+        description:
+          "Bereken ondernemingswaarde (EV) en nettoschuld uit beurswaarde, schuld en kasmiddelen. Vul de jaarlijkse EBITDA in voor de verhouding EV/EBITDA.",
+      },
+      no: {
+        name: "Beregn selskapsverdi",
+        description:
+          "Beregn selskapsverdi (EV) og netto gjeld fra markedsverdi, gjeld og kontanter. Oppgi årlig EBITDA for å beregne forholdet EV/EBITDA.",
+      },
+      pl: {
+        name: "Kalkulator wartości przedsiębiorstwa",
+        description:
+          "Oblicz wartość przedsiębiorstwa (EV) i dług netto z kapitalizacji, długu i gotówki. Podaj roczną EBITDA, aby obliczyć wskaźnik EV/EBITDA.",
+      },
+      pt: {
+        name: "Calculadora de valor da empresa",
+        description:
+          "Calcule o valor da empresa (EV) e a dívida líquida com valor de mercado, dívida e caixa. Informe o EBITDA anual para calcular o múltiplo EV/EBITDA.",
+      },
+      ru: {
+        name: "Калькулятор стоимости предприятия",
+        description:
+          "Рассчитайте стоимость предприятия (EV) и чистый долг по капитализации, долгу и денежным средствам. Укажите годовую EBITDA для расчёта мультипликатора EV/EBITDA.",
+      },
+      sv: {
+        name: "Beräkna företagsvärde",
+        description:
+          "Beräkna företagsvärde (EV) och nettoskuld från börsvärde, skuld och kassa. Ange årlig EBITDA för att beräkna nyckeltalet EV/EBITDA.",
+      },
+      th: {
+        name: "เครื่องคำนวณมูลค่ากิจการ",
+        description:
+          "คำนวณมูลค่ากิจการ (EV) และหนี้สุทธิจากมูลค่าตลาด หนี้ และเงินสด รวมส่วนของหุ้นบุริมสิทธิและส่วนได้เสียที่ไม่มีอำนาจควบคุม แล้วกรอก EBITDA รายปี เพื่อหา EV/EBITDA",
+      },
+      tr: {
+        name: "Firma Değeri Hesaplayıcı",
+        description:
+          "Piyasa değeri, borç ve nakitten firma değerini (EV) ve net borcu hesaplayın. İmtiyazlı öz kaynak ve kontrol gücü olmayan payları ekleyin, EV/FAVÖK için FAVÖK girin.",
+      },
+      vi: {
+        name: "Máy tính giá trị doanh nghiệp",
+        description:
+          "Tính giá trị doanh nghiệp (EV) và nợ ròng từ vốn hóa, nợ và tiền mặt. Nhập EBITDA hằng năm để tính hệ số EV/EBITDA.",
+      },
+      "zh-CN": {
+        name: "企业价值计算器",
+        description:
+          "根据市值、债务和现金计算企业价值（EV）与净债务。可计入优先股权益和少数股东权益，并输入 EBITDA 计算 EV/EBITDA。",
+      },
+      "zh-TW": {
+        name: "企業價值計算機",
+        description:
+          "根據市值、負債和現金計算企業價值（EV）與淨負債。可計入特別股權益和非控制權益，並輸入 EBITDA 計算 EV/EBITDA。",
+      },
+    },
+    relatedTools: [
+      "ebitda-calculator",
+      "pe-ratio-calculator",
+      "free-cash-flow-calculator",
+      "wacc-calculator",
     ],
   },
   "env-converter": {
@@ -297099,6 +299181,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "xml-schema-validator",
     ],
   },
+  "gordon-growth-model-calculator": {
+    slug: "gordon-growth-model-calculator",
+    category: "finance",
+    icon: "chart-line",
+    tags: [
+      "Gordon growth model",
+      "GGM",
+      "dividend discount model",
+      "DDM",
+      "constant growth",
+      "intrinsic value",
+      "dividend growth",
+      "stock valuation",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نموذج غوردون للنمو",
+        description:
+          "قدّر القيمة الجوهرية للسهم بنموذج خصم التوزيعات ثابت النمو. استخدم التوزيع السنوي الأخير أو القادم وقارن بسعر السوق.",
+      },
+      de: {
+        name: "Gordon-Growth-Modell berechnen",
+        description:
+          "Schätze den inneren Wert je Aktie mit dem Dividendenbarwertmodell bei konstantem Wachstum. Verwende die letzte oder nächste Jahresdividende und vergleiche mit dem Börsenkurs.",
+      },
+      en: {
+        name: "Gordon Growth Model Calculator",
+        description:
+          "Estimate a stock’s intrinsic value per share with the constant-growth dividend discount model. Use the last or next annual dividend and compare with market price.",
+      },
+      es: {
+        name: "Calculadora del modelo de crecimiento de Gordon",
+        description:
+          "Estima el valor intrínseco por acción con el modelo de descuento de dividendos de crecimiento constante. Usa el último dividendo anual o el próximo y compara con el precio de mercado.",
+      },
+      fr: {
+        name: "Calculateur du modèle de croissance de Gordon",
+        description:
+          "Estimez la valeur intrinsèque par action avec le modèle d’actualisation des dividendes à croissance constante. Utilisez le dernier dividende annuel ou le prochain et comparez au cours.",
+      },
+      he: {
+        name: "מחשבון מודל הצמיחה של גורדון",
+        description:
+          "הערכת השווי הפנימי למניה במודל היוון דיבידנדים בצמיחה קבועה. השתמשו בדיבידנד השנתי האחרון או הבא והשוו למחיר השוק.",
+      },
+      hi: {
+        name: "गॉर्डन ग्रोथ मॉडल कैलकुलेटर",
+        description:
+          "स्थिर वृद्धि लाभांश छूट मॉडल से प्रति शेयर आंतरिक मूल्य का अनुमान लगाएं। पिछला या अगला वार्षिक लाभांश लें और बाजार कीमत से तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Model Pertumbuhan Gordon",
+        description:
+          "Perkirakan nilai intrinsik per saham dengan model diskonto dividen pertumbuhan konstan. Gunakan dividen tahunan terakhir atau berikutnya dan bandingkan dengan harga pasar.",
+      },
+      it: {
+        name: "Calcolatore del modello di crescita di Gordon",
+        description:
+          "Stima il valore intrinseco per azione con il modello di sconto dei dividendi a crescita costante. Usa l’ultimo dividendo annuo o il prossimo e confronta il prezzo di mercato.",
+      },
+      ja: {
+        name: "ゴードン成長モデル計算機",
+        description:
+          "一定成長の配当割引モデルで1株あたりの本源的価値を推定します。直近または次回の年間配当を使い、市場価格と比較できます。",
+      },
+      ko: {
+        name: "고든 성장 모형 계산기",
+        description:
+          "일정 성장 배당할인모형으로 주당 내재가치를 추정하세요. 최근 또는 다음 연간 배당을 사용해 시장가격과 비교할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Model Pertumbuhan Gordon",
+        description:
+          "Anggarkan nilai intrinsik sesaham dengan model diskaun dividen pertumbuhan tetap. Gunakan dividen tahunan terakhir atau seterusnya dan bandingkan dengan harga pasaran.",
+      },
+      nl: {
+        name: "Gordon-groeimodel berekenen",
+        description:
+          "Schat de intrinsieke waarde per aandeel met het dividendmodel met constante groei. Gebruik het laatste of volgende jaar dividend en vergelijk met de marktkoers.",
+      },
+      no: {
+        name: "Gordons vekstmodell",
+        description:
+          "Anslå en aksjes indre verdi med en utbyttediskonteringsmodell med konstant vekst. Bruk sist utbetalt eller neste årlige utbytte og sammenlign med aksjekursen.",
+      },
+      pl: {
+        name: "Kalkulator modelu Gordona",
+        description:
+          "Oszacuj wartość wewnętrzną akcji modelem dyskontowania dywidend o stałym wzroście. Użyj ostatniej lub następnej rocznej dywidendy i porównaj z ceną rynkową.",
+      },
+      pt: {
+        name: "Calculadora do modelo de crescimento de Gordon",
+        description:
+          "Estime o valor intrínseco por ação com o modelo de desconto de dividendos de crescimento constante. Use o último ou o próximo dividendo anual e compare com o preço de mercado.",
+      },
+      ru: {
+        name: "Калькулятор модели Гордона",
+        description:
+          "Оцените внутреннюю стоимость акции моделью дисконтирования дивидендов с постоянным ростом. Используйте последний или следующий годовой дивиденд и сравните с рыночной ценой.",
+      },
+      sv: {
+        name: "Gordons tillväxtmodell",
+        description:
+          "Uppskatta en akties inneboende värde med en utdelningsmodell med konstant tillväxt. Använd senaste eller nästa årsutdelning och jämför med marknadskursen.",
+      },
+      th: {
+        name: "เครื่องคำนวณแบบจำลองการเติบโตของกอร์ดอน",
+        description:
+          "ประมาณมูลค่าที่แท้จริงต่อหุ้นด้วยแบบจำลองคิดลดเงินปันผลที่เติบโตคงที่ ใช้เงินปันผลรายปีล่าสุดหรือครั้งถัดไปและเปรียบเทียบกับราคาตลาด",
+      },
+      tr: {
+        name: "Gordon Büyüme Modeli Hesaplayıcı",
+        description:
+          "Sabit büyümeli temettü iskonto modeliyle hisse başına içsel değeri tahmin edin. Son veya gelecek yıllık temettüyü kullanıp piyasa fiyatıyla karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính mô hình tăng trưởng Gordon",
+        description:
+          "Ước tính giá trị nội tại mỗi cổ phiếu bằng mô hình chiết khấu cổ tức tăng trưởng cố định. Dùng cổ tức năm trước hoặc năm tới và so sánh với giá thị trường.",
+      },
+      "zh-CN": {
+        name: "戈登增长模型计算器",
+        description:
+          "使用固定增长股利折现模型估算每股内在价值。可输入上次或下次年度股息，并与市场价格比较。",
+      },
+      "zh-TW": {
+        name: "戈登成長模型計算機",
+        description:
+          "使用固定成長股利折現模型估計每股內在價值。可輸入上次或下次年度股利，並與市場價格比較。",
+      },
+    },
+    relatedTools: [
+      "dividend-yield-calculator",
+      "dividend-reinvestment-calculator",
+      "pe-ratio-calculator",
+      "wacc-calculator",
+    ],
+  },
   "gpa-calculator": {
     slug: "gpa-calculator",
     category: "math",
@@ -312826,6 +315046,142 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     relatedGroups: ["device-identifiers"],
     relatedTools: ["device-information"],
   },
+  "impulse-and-momentum-calculator": {
+    slug: "impulse-and-momentum-calculator",
+    category: "science",
+    icon: "arrow-left-right",
+    tags: [
+      "impulse",
+      "linear momentum",
+      "change in momentum",
+      "impulse momentum theorem",
+      "average force",
+      "collision",
+      "physics",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الدفع وكمية الحركة",
+        description:
+          "احسب الدفع من الكتلة والسرعات الموقّعة أو من متوسط القوة والزمن. احسب كمية الحركة الابتدائية والنهائية ومتوسط القوة أثناء الارتداد.",
+      },
+      de: {
+        name: "Kraftstoß und Impuls berechnen",
+        description:
+          "Berechne den Kraftstoß aus Masse und vorzeichenbehafteten Geschwindigkeiten oder aus mittlerer Kraft und Zeit. Bestimme Anfangs- und Endimpuls sowie mittlere Kraft beim Rückprall.",
+      },
+      en: {
+        name: "Impulse and Momentum Calculator",
+        description:
+          "Find impulse from mass and signed velocities or from average force and time. Calculate initial and final momentum and the average force during a rebound.",
+      },
+      es: {
+        name: "Calculadora de impulso y cantidad de movimiento",
+        description:
+          "Calcula el impulso a partir de la masa y las velocidades con signo o de la fuerza media y el tiempo. Obtén la cantidad de movimiento inicial y final y la fuerza media en un rebote.",
+      },
+      fr: {
+        name: "Calculateur d’impulsion et de quantité de mouvement",
+        description:
+          "Calculez l’impulsion à partir de la masse et des vitesses signées ou de la force moyenne et du temps. Obtenez les quantités de mouvement initiale et finale et la force moyenne lors d’un rebond.",
+      },
+      he: {
+        name: "מחשבון מתקף ותנע",
+        description:
+          "חישוב מתקף ממסה ומהירויות עם סימן או מכוח ממוצע וזמן. חשבו תנע התחלתי וסופי וכוח ממוצע בעת ניתור.",
+      },
+      hi: {
+        name: "आवेग और संवेग कैलकुलेटर",
+        description:
+          "द्रव्यमान और चिह्न सहित वेगों या औसत बल और समय से आवेग निकालें। प्रारंभिक और अंतिम संवेग तथा वापस उछलने का औसत बल निकालें।",
+      },
+      id: {
+        name: "Kalkulator Impuls dan Momentum",
+        description:
+          "Hitung impuls dari massa dan kecepatan bertanda atau dari gaya rata-rata dan waktu. Hitung momentum awal dan akhir serta gaya rata-rata saat memantul.",
+      },
+      it: {
+        name: "Calcolatore di impulso e quantità di moto",
+        description:
+          "Calcola l’impulso da massa e velocità con segno o da forza media e tempo. Trova quantità di moto iniziale e finale e forza media durante un rimbalzo.",
+      },
+      ja: {
+        name: "力積と運動量の計算機",
+        description:
+          "質量と符号付き速度、または平均力と時間から力積を求めます。衝突前後の運動量や反発中の平均力も計算できます。",
+      },
+      ko: {
+        name: "충격량과 운동량 계산기",
+        description:
+          "질량과 부호가 있는 속도 또는 평균 힘과 시간으로 충격량을 구하세요. 충돌 전후 운동량과 반발 중 평균 힘을 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Impuls dan Momentum",
+        description:
+          "Cari impuls daripada jisim dan halaju bertanda atau daya purata dan masa. Kira momentum awal dan akhir serta daya purata semasa lantunan.",
+      },
+      nl: {
+        name: "Impuls en krachtstoot berekenen",
+        description:
+          "Bereken krachtstoot uit massa en snelheden met teken of uit gemiddelde kracht en tijd. Bereken begin- en eindimpuls en de gemiddelde kracht bij een terugkaatsing.",
+      },
+      no: {
+        name: "Impuls og bevegelsesmengde",
+        description:
+          "Finn kraftimpuls fra masse og hastigheter med fortegn eller fra gjennomsnittskraft og tid. Beregn bevegelsesmengde før og etter samt gjennomsnittskraft ved tilbakesprett.",
+      },
+      pl: {
+        name: "Kalkulator impulsu i pędu",
+        description:
+          "Oblicz impuls siły z masy i prędkości ze znakami lub ze średniej siły i czasu. Znajdź pęd początkowy i końcowy oraz średnią siłę odbicia.",
+      },
+      pt: {
+        name: "Calculadora de impulso e quantidade de movimento",
+        description:
+          "Calcule o impulso pela massa e velocidades com sinal ou pela força média e tempo. Encontre as quantidades de movimento inicial e final e a força média em um rebote.",
+      },
+      ru: {
+        name: "Калькулятор импульса и количества движения",
+        description:
+          "Найдите импульс силы по массе и скоростям со знаками или по средней силе и времени. Рассчитайте начальный и конечный импульс тела и среднюю силу при отскоке.",
+      },
+      sv: {
+        name: "Impuls och rörelsemängd",
+        description:
+          "Beräkna impuls från massa och hastigheter med tecken eller från medelkraft och tid. Beräkna rörelsemängd före och efter samt medelkraft vid studs.",
+      },
+      th: {
+        name: "เครื่องคำนวณการดลและโมเมนตัม",
+        description:
+          "หาการดลจากมวลและความเร็วที่มีทิศทาง หรือจากแรงเฉลี่ยและเวลา คำนวณโมเมนตัมต้นและปลายรวมถึงแรงเฉลี่ยขณะกระดอน",
+      },
+      tr: {
+        name: "İtme ve Momentum Hesaplayıcı",
+        description:
+          "Kütle ve işaretli hızlardan veya ortalama kuvvet ve süreden itmeyi bulun. İlk ve son momentumu ve bir sekme sırasında ortalama kuvveti hesaplayın.",
+      },
+      vi: {
+        name: "Máy tính xung lượng và động lượng",
+        description:
+          "Tìm xung lượng từ khối lượng và vận tốc có dấu hoặc từ lực trung bình và thời gian. Tính động lượng đầu, cuối và lực trung bình khi bật lại.",
+      },
+      "zh-CN": {
+        name: "冲量与动量计算器",
+        description:
+          "根据质量和带方向的速度，或平均力与时间计算冲量。计算初末动量及反弹期间的平均力。",
+      },
+      "zh-TW": {
+        name: "衝量與動量計算機",
+        description:
+          "根據質量和帶方向的速度，或平均力與時間計算衝量。計算初末動量及反彈期間的平均力。",
+      },
+    },
+    relatedTools: [
+      "kinetic-energy-calculator",
+      "force-calculator",
+      "acceleration-calculator",
+    ],
+  },
   "inclined-plane-calculator": {
     slug: "inclined-plane-calculator",
     category: "science",
@@ -313242,6 +315598,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "hex-editor",
       "binary-file-comparison",
       "file-checksum-verifier",
+    ],
+  },
+  "interest-coverage-ratio-calculator": {
+    slug: "interest-coverage-ratio-calculator",
+    category: "finance",
+    icon: "scale",
+    tags: [
+      "interest coverage ratio",
+      "times interest earned",
+      "EBIT",
+      "interest expense",
+      "ICR",
+      "TIE ratio",
+      "solvency",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نسبة تغطية الفوائد",
+        description:
+          "احسب نسبة تغطية الفوائد من الأرباح قبل الفوائد والضرائب ومصروف الفائدة. احسب الأرباح المطلوبة للهدف والفائض أو العجز.",
+      },
+      de: {
+        name: "Zinsdeckungsgrad berechnen",
+        description:
+          "Berechne den Zinsdeckungsgrad aus EBIT und Zinsaufwand. Sieh das für einen Zielwert erforderliche EBIT sowie Überschuss oder Fehlbetrag.",
+      },
+      en: {
+        name: "Interest Coverage Ratio Calculator",
+        description:
+          "Calculate times interest earned from EBIT and interest expense. Check how much EBIT you need for a target coverage ratio and see the surplus or shortfall.",
+      },
+      es: {
+        name: "Calculadora de cobertura de intereses",
+        description:
+          "Calcula la cobertura de intereses a partir del EBIT y los gastos por intereses. Consulta el EBIT necesario para un objetivo y el excedente o déficit.",
+      },
+      fr: {
+        name: "Calculateur de couverture des intérêts",
+        description:
+          "Calculez la couverture des intérêts à partir de l’EBIT et des charges d’intérêts. Déterminez l’EBIT nécessaire à un objectif et l’excédent ou le manque.",
+      },
+      he: {
+        name: "מחשבון יחס כיסוי ריבית",
+        description:
+          "חישוב כיסוי ריבית לפי רווח לפני ריבית ומס והוצאות ריבית. בדקו את הרווח הנדרש ליעד ואת העודף או החסר.",
+      },
+      hi: {
+        name: "ब्याज कवरेज अनुपात कैलकुलेटर",
+        description:
+          "EBIT और ब्याज व्यय से ब्याज कवरेज निकालें। लक्ष्य अनुपात के लिए जरूरी EBIT और अधिशेष या कमी देखें।",
+      },
+      id: {
+        name: "Kalkulator Rasio Cakupan Bunga",
+        description:
+          "Hitung cakupan bunga dari EBIT dan beban bunga. Lihat EBIT yang dibutuhkan untuk target serta kelebihan atau kekurangannya.",
+      },
+      it: {
+        name: "Calcolatore della copertura degli interessi",
+        description:
+          "Calcola la copertura degli interessi da EBIT e oneri finanziari. Scopri l’EBIT necessario per un obiettivo e l’eccedenza o il deficit.",
+      },
+      ja: {
+        name: "インタレスト・カバレッジ・レシオ計算機",
+        description:
+          "EBITと支払利息から利息の支払余力を計算し、目標倍率に必要なEBITと余剰額または不足額を確認します。",
+      },
+      ko: {
+        name: "이자보상배율 계산기",
+        description:
+          "EBIT와 이자비용으로 이자보상배율을 계산하고 목표 배율에 필요한 EBIT와 초과액 또는 부족액을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Nisbah Liputan Faedah",
+        description:
+          "Kira liputan faedah daripada EBIT dan belanja faedah. Semak EBIT yang diperlukan untuk sasaran serta lebihan atau kekurangan.",
+      },
+      nl: {
+        name: "Rentedekkingsgraad berekenen",
+        description:
+          "Bereken de rentedekkingsgraad uit EBIT en rentelasten. Bekijk hoeveel EBIT nodig is voor een doel en het overschot of tekort.",
+      },
+      no: {
+        name: "Rentedekningsgrad-kalkulator",
+        description:
+          "Beregn rentedekningsgrad fra EBIT og rentekostnad. Se hvor mye EBIT som trengs for et mål, samt overskudd eller underskudd.",
+      },
+      pl: {
+        name: "Kalkulator pokrycia odsetek",
+        description:
+          "Oblicz wskaźnik pokrycia odsetek z EBIT i kosztów odsetkowych. Sprawdź wymagany EBIT dla celu oraz nadwyżkę lub niedobór.",
+      },
+      pt: {
+        name: "Calculadora de cobertura de juros",
+        description:
+          "Calcule a cobertura de juros a partir do EBIT e das despesas com juros. Veja o EBIT necessário para uma meta e o excedente ou déficit.",
+      },
+      ru: {
+        name: "Калькулятор покрытия процентов",
+        description:
+          "Рассчитайте коэффициент покрытия процентов по EBIT и процентным расходам. Узнайте EBIT для целевого покрытия и избыток или недостаток.",
+      },
+      sv: {
+        name: "Räntetäckningsgrad-kalkylator",
+        description:
+          "Beräkna räntetäckningsgrad från EBIT och räntekostnad. Se vilket EBIT som krävs för ett mål samt överskott eller underskott.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราส่วนความสามารถในการจ่ายดอกเบี้ย",
+        description:
+          "คำนวณอัตราความสามารถในการจ่ายดอกเบี้ยจาก EBIT และดอกเบี้ยจ่าย พร้อมดู EBIT ที่ต้องใช้ตามเป้าหมายและส่วนเกินหรือส่วนขาด",
+      },
+      tr: {
+        name: "Faiz Karşılama Oranı Hesaplayıcı",
+        description:
+          "FAVÖK değil, faiz ve vergi öncesi kâr (FVÖK) ve faiz giderinden faiz karşılama oranını hesaplayın. Hedef için gereken FVÖK’ü ve fazlayı veya açığı görün.",
+      },
+      vi: {
+        name: "Máy tính khả năng thanh toán lãi vay",
+        description:
+          "Tính hệ số thanh toán lãi vay từ EBIT và chi phí lãi vay. Xem EBIT cần để đạt mục tiêu và phần vượt hoặc thiếu hụt.",
+      },
+      "zh-CN": {
+        name: "利息保障倍数计算器",
+        description:
+          "根据息税前利润和利息费用计算利息保障倍数，查看达到目标倍数所需的利润及盈余或缺口。",
+      },
+      "zh-TW": {
+        name: "利息保障倍數計算機",
+        description:
+          "根據息稅前利潤和利息費用計算利息保障倍數，查看達到目標倍數所需的利潤及盈餘或缺口。",
+      },
+    },
+    relatedTools: [
+      "ebitda-calculator",
+      "debt-to-equity-ratio-calculator",
+      "dscr-calculator",
+      "current-ratio-calculator",
     ],
   },
   "interleave-pdf-pages": {
@@ -321574,6 +324067,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["json-yaml"],
     relatedTools: ["yaml-to-json-converter", "json-formatter"],
+  },
+  "json-translation-checker": {
+    slug: "json-translation-checker",
+    category: "developer",
+    secondaryCategories: ["json"],
+    icon: "languages",
+    tags: [
+      "JSON translation checker",
+      "i18n",
+      "localization",
+      "missing translation keys",
+      "locale files",
+      "placeholders",
+      "i18next",
+    ],
+    locales: {
+      ar: {
+        name: "مدقق ترجمة JSON",
+        description:
+          "قارن ملفي لغة JSON لاكتشاف المفاتيح المفقودة أو الإضافية والترجمات الفارغة وتغييرات النوع واختلاف العناصر النائبة. افحص ملفات i18n محليًا في المتصفح.",
+      },
+      de: {
+        name: "JSON-Übersetzungsprüfung",
+        description:
+          "Vergleiche zwei JSON-Sprachdateien auf fehlende oder zusätzliche Schlüssel, leere Übersetzungen, Typänderungen und abweichende Platzhalter. Prüfe deine i18n-Dateien lokal im Browser.",
+      },
+      en: {
+        name: "JSON Translation Checker",
+        description:
+          "Compare two JSON locale files for missing or extra keys, blank translations, type changes and mismatched placeholders. Check your i18n files locally in the browser.",
+      },
+      es: {
+        name: "Comprobador de traducciones JSON",
+        description:
+          "Compara dos archivos de idioma JSON para detectar claves ausentes o adicionales, traducciones vacías, cambios de tipo y marcadores de posición diferentes. Comprueba tus archivos i18n localmente en el navegador.",
+      },
+      fr: {
+        name: "Vérificateur de traductions JSON",
+        description:
+          "Comparez deux fichiers de langue JSON pour repérer les clés manquantes ou supplémentaires, les traductions vides, les changements de type et les espaces réservés différents. Vérifiez vos fichiers i18n localement dans le navigateur.",
+      },
+      he: {
+        name: "בודק תרגום JSON",
+        description:
+          "השוואת שני קובצי שפה בפורמט JSON לאיתור מפתחות חסרים או נוספים, תרגומים ריקים, שינויי סוג והבדלים במצייני מקום. בדיקת קובצי i18n מקומית בדפדפן.",
+      },
+      hi: {
+        name: "JSON अनुवाद जाँचकर्ता",
+        description:
+          "दो JSON भाषा फ़ाइलों में गुम या अतिरिक्त कुंजियों, खाली अनुवादों, प्रकार में बदलाव और प्लेसहोल्डर के अंतर की तुलना करें। i18n फ़ाइलें ब्राउज़र में स्थानीय रूप से जाँचें।",
+      },
+      id: {
+        name: "Pemeriksa Terjemahan JSON",
+        description:
+          "Bandingkan dua file bahasa JSON untuk menemukan kunci yang hilang atau tambahan, terjemahan kosong, perubahan tipe, dan placeholder yang tidak cocok. Periksa file i18n secara lokal di browser.",
+      },
+      it: {
+        name: "Verifica traduzioni JSON",
+        description:
+          "Confronta due file di lingua JSON per trovare chiavi mancanti o aggiuntive, traduzioni vuote, modifiche di tipo e segnaposto diversi. Controlla i file i18n localmente nel browser.",
+      },
+      ja: {
+        name: "JSON翻訳チェッカー",
+        description:
+          "2つのJSON言語ファイルを比較し、不足や余分なキー、空の翻訳、型の変更、プレースホルダーの不一致を検出します。i18nファイルをブラウザー内でチェックできます。",
+      },
+      ko: {
+        name: "JSON 번역 검사기",
+        description:
+          "두 JSON 언어 파일을 비교하여 누락되거나 추가된 키, 빈 번역, 유형 변경 및 일치하지 않는 자리 표시자를 찾습니다. 브라우저에서 i18n 파일을 로컬로 검사합니다.",
+      },
+      ms: {
+        name: "Penyemak Terjemahan JSON",
+        description:
+          "Bandingkan dua fail bahasa JSON untuk mencari kunci yang tiada atau tambahan, terjemahan kosong, perubahan jenis dan pemegang tempat yang tidak sepadan. Semak fail i18n secara setempat dalam pelayar.",
+      },
+      nl: {
+        name: "JSON-vertalingen controleren",
+        description:
+          "Vergelijk twee JSON-taalbestanden op ontbrekende of extra sleutels, lege vertalingen, typewijzigingen en afwijkende plaatsaanduidingen. Controleer je i18n-bestanden lokaal in de browser.",
+      },
+      no: {
+        name: "Kontroll av JSON-oversettelser",
+        description:
+          "Sammenlign to JSON-språkfiler for manglende eller ekstra nøkler, tomme oversettelser, typeendringer og ulike plassholdere. Kontroller i18n-filene lokalt i nettleseren.",
+      },
+      pl: {
+        name: "Sprawdzanie tłumaczeń JSON",
+        description:
+          "Porównaj dwa pliki językowe JSON pod kątem brakujących i nadmiarowych kluczy, pustych tłumaczeń, zmian typu i różnic w symbolach zastępczych. Sprawdzaj pliki i18n lokalnie w przeglądarce.",
+      },
+      pt: {
+        name: "Verificador de traduções JSON",
+        description:
+          "Compare dois arquivos de idioma JSON para identificar chaves ausentes ou extras, traduções em branco, alterações de tipo e espaços reservados diferentes. Verifique seus arquivos i18n localmente no navegador.",
+      },
+      ru: {
+        name: "Проверка переводов JSON",
+        description:
+          "Сравните два языковых файла JSON и найдите отсутствующие и лишние ключи, пустые переводы, изменения типов и различия заполнителей. Проверяйте файлы i18n локально в браузере.",
+      },
+      sv: {
+        name: "Kontrollera JSON-översättningar",
+        description:
+          "Jämför två JSON-språkfiler för att hitta saknade eller extra nycklar, tomma översättningar, typändringar och olika platshållare. Kontrollera dina i18n-filer lokalt i webbläsaren.",
+      },
+      th: {
+        name: "เครื่องมือตรวจสอบคำแปล JSON",
+        description:
+          "เปรียบเทียบไฟล์ภาษา JSON สองไฟล์เพื่อหาคีย์ที่ขาดหรือเกิน คำแปลว่าง ชนิดข้อมูลที่เปลี่ยน และตัวแทนข้อความที่ไม่ตรงกัน ตรวจสอบไฟล์ i18n ในเบราว์เซอร์ของคุณ",
+      },
+      tr: {
+        name: "JSON Çeviri Denetleyicisi",
+        description:
+          "İki JSON dil dosyasını eksik veya fazla anahtarlar, boş çeviriler, tür değişiklikleri ve yer tutucu farklılıkları için karşılaştırın. i18n dosyalarını tarayıcıda yerel olarak kontrol edin.",
+      },
+      vi: {
+        name: "Trình kiểm tra bản dịch JSON",
+        description:
+          "So sánh hai tệp ngôn ngữ JSON để tìm khóa thiếu hoặc thừa, bản dịch trống, thay đổi kiểu và phần giữ chỗ không khớp. Kiểm tra tệp i18n ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "JSON 翻译检查器",
+        description:
+          "比较两个 JSON 语言文件，查找缺失或多余的键、空白译文、类型变化和不匹配的占位符。在浏览器中本地检查 i18n 文件。",
+      },
+      "zh-TW": {
+        name: "JSON 翻譯檢查器",
+        description:
+          "比較兩個 JSON 語系檔案，找出缺少或多餘的鍵、空白譯文、類型變更及不相符的預留位置。在瀏覽器中本機檢查 i18n 檔案。",
+      },
+    },
+    relatedGroups: ["localization-files"],
+    relatedTools: [
+      "xliff-po-translation-checker",
+      "json-diff-path",
+      "json-key-sorter",
+    ],
   },
   "jsonl-to-csv-converter": {
     slug: "jsonl-to-csv-converter",
@@ -355394,6 +358025,147 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["secure-credentials"],
     relatedTools: ["random-password-generator"],
+  },
+  "paver-calculator": {
+    slug: "paver-calculator",
+    category: "math",
+    secondaryCategories: ["3d-cad"],
+    icon: "grid-3x3",
+    tags: [
+      "paver calculator",
+      "patio pavers",
+      "paving slabs",
+      "block paving",
+      "paver base",
+      "gravel",
+      "bedding sand",
+      "edging",
+      "walkway",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة بلاط الرصف",
+        description:
+          "قدّر عدد بلاطات الرصف للفناء أو الممر مع هدر القص، واحسب حجم قاعدة الحصى ورمل الفرشة وطول الحواف بالوحدات المترية أو الأمريكية.",
+      },
+      de: {
+        name: "Pflastersteine berechnen",
+        description:
+          "Schätze die Anzahl Pflastersteine für Terrasse oder Weg. Berücksichtige Verschnitt und berechne Schottertragschicht, Bettungssand und Randlänge in metrischen oder US-Einheiten.",
+      },
+      en: {
+        name: "Paver Calculator",
+        description:
+          "Estimate how many pavers you need for a patio or path. Include cutting waste and calculate gravel base volume, bedding sand and edging length in metric or US units.",
+      },
+      es: {
+        name: "Calculadora de adoquines",
+        description:
+          "Calcula cuántos adoquines necesitas para un patio o sendero. Incluye recortes y roturas y calcula la base de grava, la arena de asiento y el borde en unidades métricas o estadounidenses.",
+      },
+      fr: {
+        name: "Calculateur de pavés",
+        description:
+          "Estimez le nombre de pavés pour une terrasse ou une allée. Ajoutez les pertes de coupe et calculez le volume de base en gravier, le sable de pose et les bordures en unités métriques ou américaines.",
+      },
+      he: {
+        name: "מחשבון אבני ריצוף",
+        description:
+          "הערכת מספר אבני הריצוף לחצר או לשביל, כולל פחת לחיתוך, וחישוב נפח מצע חצץ, חול ומסגרת במידות מטריות או אמריקאיות.",
+      },
+      hi: {
+        name: "पेवर कैलकुलेटर",
+        description:
+          "आंगन या रास्ते के लिए पेवर की संख्या, कटाई की अतिरिक्त मात्रा, बजरी आधार, बिछाने की रेत और किनारे की लंबाई मीट्रिक या अमेरिकी इकाइयों में निकालें।",
+      },
+      id: {
+        name: "Kalkulator Paving Block",
+        description:
+          "Perkirakan jumlah paving block untuk teras atau jalan setapak, termasuk sisa pemotongan, serta volume dasar kerikil, pasir alas, dan panjang tepi dalam satuan metrik atau AS.",
+      },
+      it: {
+        name: "Calcolatore di masselli",
+        description:
+          "Stima quanti masselli servono per un patio o vialetto. Includi sfridi e rotture e calcola il volume della base in ghiaia, della sabbia di allettamento e la lunghezza dei bordi.",
+      },
+      ja: {
+        name: "舗装ブロック計算機",
+        description:
+          "テラスや小道に必要な舗装ブロックの数を、切断や破損の余裕を含めて推定。砕石路盤、敷き砂、見切り材の長さも計算できます。",
+      },
+      ko: {
+        name: "포장 블록 계산기",
+        description:
+          "테라스나 보도에 필요한 포장 블록 수를 절단 손실과 함께 추정하고 쇄석 기층, 깔개 모래와 가장자리 고정재 길이를 계산하세요.",
+      },
+      ms: {
+        name: "Kalkulator Batu Turap",
+        description:
+          "Anggarkan bilangan batu turap untuk laman atau laluan termasuk lebihan potongan, serta isipadu asas kerikil, pasir alas dan panjang pengadang dalam unit metrik atau AS.",
+      },
+      nl: {
+        name: "Bestrating berekenen",
+        description:
+          "Schat het aantal straatstenen voor terras of pad. Houd rekening met snijverlies en bereken funderingsvolume, straatzand en opsluitbanden in metrische of Amerikaanse eenheden.",
+      },
+      no: {
+        name: "Belegningsstein-kalkulator",
+        description:
+          "Beregn antall belegningsstein til terrasse eller gangvei. Ta med kapp og beregn volum for grusfundament, settesand og kantlengde i metriske eller amerikanske enheter.",
+      },
+      pl: {
+        name: "Kalkulator kostki brukowej",
+        description:
+          "Oszacuj liczbę kostek na taras lub ścieżkę. Uwzględnij zapas na cięcie oraz oblicz objętość podbudowy, podsypki i długość obrzeży.",
+      },
+      pt: {
+        name: "Calculadora de pavers",
+        description:
+          "Estime quantos pavers são necessários para um pátio ou caminho. Inclua perdas por cortes e calcule o volume da base de brita, da areia de assentamento e o comprimento das bordas.",
+      },
+      ru: {
+        name: "Калькулятор тротуарной плитки",
+        description:
+          "Оцените количество плитки для площадки или дорожки. Учтите запас на резку и рассчитайте объём основания, песчаной подушки и длину бордюров.",
+      },
+      sv: {
+        name: "Marksten-kalkylator",
+        description:
+          "Uppskatta antal markstenar till uteplats eller gång. Räkna med spill och beräkna volym bärlager, sättsand och kantlängd i metriska eller amerikanska enheter.",
+      },
+      th: {
+        name: "เครื่องคำนวณแผ่นปูพื้น",
+        description:
+          "ประมาณจำนวนแผ่นปูพื้นสำหรับลานหรือทางเดิน รวมเผื่อตัดและแตก พร้อมคำนวณปริมาตรชั้นหินคลุก ทรายรองพื้น และความยาวขอบกั้น ทั้งหน่วยเมตริกและสหรัฐฯ",
+      },
+      tr: {
+        name: "Parke Taşı Hesaplayıcı",
+        description:
+          "Avlu veya yol için gereken parke taşı sayısını tahmin edin. Kesim ve kırılma payını ekleyin, çakıl temel, yataklama kumu ve kenar uzunluğunu hesaplayın.",
+      },
+      vi: {
+        name: "Máy tính gạch lát sân",
+        description:
+          "Ước tính số viên gạch lát sân hoặc lối đi, gồm phần hao hụt khi cắt, cùng thể tích lớp đá nền, cát đệm và chiều dài viền theo hệ mét hoặc Mỹ.",
+      },
+      "zh-CN": {
+        name: "铺路砖计算器",
+        description:
+          "估算露台或步道需要的铺路砖数量，包括切割损耗，并计算碎石基层体积、垫层砂和收边条长度。支持公制和英制。",
+      },
+      "zh-TW": {
+        name: "鋪面磚計算機",
+        description:
+          "估計露台或步道需要的鋪面磚數量，包含切割損耗，並計算碎石基層體積、墊層砂和收邊條長度。支援公制和英制。",
+      },
+    },
+    relatedGroups: ["construction-materials"],
+    relatedTools: [
+      "gravel-calculator",
+      "tile-layout-planner",
+      "area-calculator",
+      "concrete-calculator",
+    ],
   },
   "pay-raise-calculator": {
     slug: "pay-raise-calculator",
@@ -405119,6 +407891,148 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "subtitle-converter",
     ],
   },
+  "surface-area-calculator": {
+    slug: "surface-area-calculator",
+    category: "math",
+    secondaryCategories: ["3d-cad"],
+    icon: "box",
+    tags: [
+      "surface area calculator",
+      "total surface area",
+      "lateral surface area",
+      "open top box",
+      "rectangular prism",
+      "cube",
+      "cylinder",
+      "cone",
+      "sphere",
+      "square pyramid",
+      "slant height",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مساحة السطح",
+        description:
+          "احسب مساحة سطح متوازي المستطيلات أو المكعب أو الأسطوانة أو الكرة أو المخروط أو الهرم المربع، وقارن المساحة الكلية والجانبية والمفتوحة.",
+      },
+      de: {
+        name: "Oberfläche berechnen",
+        description:
+          "Berechne die Oberfläche von Quader, Würfel, Zylinder, Kugel, Kegel oder quadratischer Pyramide. Vergleiche Gesamt-, Mantel- und oben offene Fläche und rechne Flächeneinheiten um.",
+      },
+      en: {
+        name: "Surface Area Calculator",
+        description:
+          "Find the surface area of a box, cube, cylinder, sphere, cone or square pyramid. Compare total, lateral and open-top areas and convert between square units.",
+      },
+      es: {
+        name: "Calculadora de área superficial",
+        description:
+          "Calcula el área superficial de una caja, cubo, cilindro, esfera, cono o pirámide cuadrada. Compara áreas total, lateral y sin tapa y convierte unidades cuadradas.",
+      },
+      fr: {
+        name: "Calculateur d’aire de surface",
+        description:
+          "Calculez l’aire de surface d’un pavé, cube, cylindre, sphère, cône ou pyramide carrée. Comparez les aires totale, latérale et sans couvercle et convertissez les unités carrées.",
+      },
+      he: {
+        name: "מחשבון שטח פנים",
+        description:
+          "חישוב שטח פנים של תיבה, קובייה, גליל, כדור, חרוט או פירמידה ריבועית. השוו שטח כולל, מעטפת ושטח ללא מכסה.",
+      },
+      hi: {
+        name: "पृष्ठीय क्षेत्रफल कैलकुलेटर",
+        description:
+          "घनाभ, घन, बेलन, गोले, शंकु या वर्ग पिरामिड का पृष्ठीय क्षेत्रफल निकालें। कुल, पार्श्व और खुले ऊपरी क्षेत्रफल की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Luas Permukaan",
+        description:
+          "Hitung luas permukaan balok, kubus, tabung, bola, kerucut, atau limas persegi. Bandingkan luas total, selimut, dan tanpa tutup.",
+      },
+      it: {
+        name: "Calcolatore dell’area superficiale",
+        description:
+          "Calcola l’area superficiale di parallelepipedo, cubo, cilindro, sfera, cono o piramide quadrata. Confronta area totale, laterale e senza coperchio e converti le unità quadrate.",
+      },
+      ja: {
+        name: "表面積計算機",
+        description:
+          "直方体、立方体、円柱、球、円錐、正四角錐の表面積を計算。全表面積、側面積、上面なしの面積を比較し、平方単位を変換できます。",
+      },
+      ko: {
+        name: "겉넓이 계산기",
+        description:
+          "직육면체, 정육면체, 원기둥, 구, 원뿔 또는 정사각뿔의 겉넓이를 구하세요. 전체 겉넓이, 옆넓이와 윗면을 뺀 넓이를 비교하고 제곱 단위를 변환합니다.",
+      },
+      ms: {
+        name: "Kalkulator Luas Permukaan",
+        description:
+          "Cari luas permukaan kuboid, kubus, silinder, sfera, kon atau piramid segi empat sama. Bandingkan luas jumlah, sisi dan tanpa bahagian atas.",
+      },
+      nl: {
+        name: "Oppervlakte van ruimtefiguren",
+        description:
+          "Bereken de oppervlakte van een balk, kubus, cilinder, bol, kegel of vierkante piramide. Vergelijk totale, zij- en open bovenvlakken en reken oppervlakte-eenheden om.",
+      },
+      no: {
+        name: "Overflateareal-kalkulator",
+        description:
+          "Finn overflatearealet til en boks, kube, sylinder, kule, kjegle eller kvadratisk pyramide. Sammenlign totalt areal, sideareal og åpen topp og konverter arealenheter.",
+      },
+      pl: {
+        name: "Kalkulator pola powierzchni",
+        description:
+          "Oblicz pole powierzchni prostopadłościanu, sześcianu, walca, kuli, stożka lub ostrosłupa prawidłowego czworokątnego. Porównaj pole całkowite, boczne i bez góry.",
+      },
+      pt: {
+        name: "Calculadora de área superficial",
+        description:
+          "Calcule a área superficial de uma caixa, cubo, cilindro, esfera, cone ou pirâmide quadrada. Compare áreas total, lateral e sem tampa e converta unidades quadradas.",
+      },
+      ru: {
+        name: "Калькулятор площади поверхности",
+        description:
+          "Найдите площадь поверхности прямоугольного параллелепипеда, куба, цилиндра, сферы, конуса или квадратной пирамиды. Сравните полную, боковую и открытую площадь.",
+      },
+      sv: {
+        name: "Beräkna ytarea",
+        description:
+          "Beräkna ytarean på ett rätblock, en kub, cylinder, sfär, kon eller kvadratisk pyramid. Jämför total area, mantelyta och öppen topp och omvandla areaenheter.",
+      },
+      th: {
+        name: "เครื่องคำนวณพื้นที่ผิว",
+        description:
+          "หาพื้นที่ผิวทรงสี่เหลี่ยม ลูกบาศก์ ทรงกระบอก ทรงกลม กรวย หรือพีระมิดฐานสี่เหลี่ยมจัตุรัส เปรียบเทียบพื้นที่ผิวทั้งหมด พื้นที่ผิวข้าง และแบบไม่มีด้านบน พร้อมแปลงหน่วยพื้นที่",
+      },
+      tr: {
+        name: "Yüzey Alanı Hesaplayıcı",
+        description:
+          "Dikdörtgenler prizması, küp, silindir, küre, koni veya kare piramidin yüzey alanını bulun. Toplam, yanal ve üstü açık alanları karşılaştırın ve kare birimleri dönüştürün.",
+      },
+      vi: {
+        name: "Máy tính diện tích bề mặt",
+        description:
+          "Tính diện tích bề mặt hình hộp chữ nhật, lập phương, hình trụ, khối cầu, hình nón hoặc hình chóp đáy vuông. So sánh diện tích toàn phần, xung quanh và không có mặt trên, rồi đổi đơn vị vuông.",
+      },
+      "zh-CN": {
+        name: "表面积计算器",
+        description:
+          "计算长方体、正方体、圆柱、球体、圆锥或正四棱锥的表面积。比较总表面积、侧面积和无盖表面积，并换算面积单位。",
+      },
+      "zh-TW": {
+        name: "表面積計算機",
+        description:
+          "計算長方體、正方體、圓柱體、球體、圓錐體或正四角錐的表面積。比較總表面積、側面積和無蓋表面積，並換算面積單位。",
+      },
+    },
+    relatedTools: [
+      "volume-calculator",
+      "area-calculator",
+      "printable-3d-shape-nets",
+      "unit-converter",
+    ],
+  },
   "survey-sample-size-calculator": {
     slug: "survey-sample-size-calculator",
     category: "math",
@@ -407766,6 +410680,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["activity-track-viewing"],
+  },
+  "telegram-chat-to-csv-converter": {
+    slug: "telegram-chat-to-csv-converter",
+    category: "spreadsheet",
+    secondaryCategories: ["web"],
+    icon: "messages-square",
+    tags: [
+      "Telegram chat to CSV",
+      "Telegram Desktop",
+      "Telegram export",
+      "result.json",
+      "chat history",
+      "messages",
+      "Excel",
+      "group chat",
+      "JSON to CSV",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل محادثة Telegram إلى CSV",
+        description:
+          "حوّل ملف result.json من Telegram Desktop إلى CSV لبرنامج Excel. اختر محادثة وعاين الرسائل واحتفظ بالمرسلين والتواريخ والردود ومسارات الوسائط محليًا في متصفحك.",
+      },
+      de: {
+        name: "Telegram-Chat in CSV umwandeln",
+        description:
+          "Wandle result.json aus Telegram Desktop für Excel in CSV um. Wähle einen Chat, sieh Nachrichten in der Vorschau und behalte Absender, Datum, Antworten und Medienpfade lokal im Browser.",
+      },
+      en: {
+        name: "Telegram Chat to CSV Converter",
+        description:
+          "Convert Telegram Desktop result.json to CSV for Excel. Choose a chat, preview messages and keep senders, dates, replies and media paths locally in your browser.",
+      },
+      es: {
+        name: "Conversor de chats de Telegram a CSV",
+        description:
+          "Convierte result.json de Telegram Desktop a CSV para Excel. Elige un chat, previsualiza mensajes y conserva remitentes, fechas, respuestas y rutas de archivos en tu navegador.",
+      },
+      fr: {
+        name: "Convertisseur de discussions Telegram en CSV",
+        description:
+          "Convertissez result.json de Telegram Desktop en CSV pour Excel. Choisissez une discussion, prévisualisez les messages et conservez expéditeurs, dates, réponses et chemins des médias dans votre navigateur.",
+      },
+      he: {
+        name: "המרת צ׳אט Telegram ל-CSV",
+        description:
+          "המרת result.json מ-Telegram Desktop ל-CSV עבור Excel. בחרו שיחה, הציגו הודעות ושמרו שולחים, תאריכים, תשובות ונתיבי מדיה מקומית בדפדפן.",
+      },
+      hi: {
+        name: "Telegram चैट से CSV कन्वर्टर",
+        description:
+          "Telegram Desktop के result.json को Excel के लिए CSV में बदलें। चैट चुनें, संदेश देखें और भेजने वाले, तारीखें, जवाब और मीडिया पथ ब्राउज़र में स्थानीय रखें।",
+      },
+      id: {
+        name: "Konverter Chat Telegram ke CSV",
+        description:
+          "Konversi result.json Telegram Desktop ke CSV untuk Excel. Pilih chat, pratinjau pesan, dan simpan pengirim, tanggal, balasan, serta jalur media secara lokal di browser.",
+      },
+      it: {
+        name: "Convertitore chat Telegram in CSV",
+        description:
+          "Converti result.json di Telegram Desktop in CSV per Excel. Scegli una chat, visualizza i messaggi e conserva mittenti, date, risposte e percorsi dei media nel browser.",
+      },
+      ja: {
+        name: "TelegramチャットをCSVに変換",
+        description:
+          "Telegram Desktopのresult.jsonをExcel向けCSVに変換。チャットを選んでメッセージを確認し、送信者、日時、返信、メディアのパスをブラウザー内で処理します。",
+      },
+      ko: {
+        name: "Telegram 채팅을 CSV로 변환",
+        description:
+          "Telegram Desktop의 result.json을 Excel용 CSV로 변환하세요. 채팅을 선택해 메시지를 미리 보고 발신자, 날짜, 답장과 미디어 경로를 브라우저에서 처리합니다.",
+      },
+      ms: {
+        name: "Penukar Sembang Telegram ke CSV",
+        description:
+          "Tukar result.json Telegram Desktop kepada CSV untuk Excel. Pilih sembang, pratonton mesej dan simpan penghantar, tarikh, balasan serta laluan media secara setempat dalam pelayar.",
+      },
+      nl: {
+        name: "Telegram-chat naar CSV converteren",
+        description:
+          "Converteer result.json uit Telegram Desktop naar CSV voor Excel. Kies een chat, bekijk berichten en bewaar afzenders, datums, antwoorden en mediapaden lokaal in je browser.",
+      },
+      no: {
+        name: "Konverter Telegram-chat til CSV",
+        description:
+          "Konverter result.json fra Telegram Desktop til CSV for Excel. Velg en chat, forhåndsvis meldinger og behold avsendere, datoer, svar og mediebaner lokalt i nettleseren.",
+      },
+      pl: {
+        name: "Konwerter czatu Telegram do CSV",
+        description:
+          "Konwertuj result.json z Telegram Desktop do CSV dla Excela. Wybierz czat, podejrzyj wiadomości i zachowaj nadawców, daty, odpowiedzi oraz ścieżki multimediów lokalnie w przeglądarce.",
+      },
+      pt: {
+        name: "Conversor de conversa do Telegram para CSV",
+        description:
+          "Converta result.json do Telegram Desktop em CSV para Excel. Escolha uma conversa, visualize mensagens e mantenha remetentes, datas, respostas e caminhos de mídia no navegador.",
+      },
+      ru: {
+        name: "Конвертер чата Telegram в CSV",
+        description:
+          "Преобразуйте result.json из Telegram Desktop в CSV для Excel. Выберите чат, просмотрите сообщения и сохраните отправителей, даты, ответы и пути к медиа локально в браузере.",
+      },
+      sv: {
+        name: "Konvertera Telegram-chatt till CSV",
+        description:
+          "Konvertera result.json från Telegram Desktop till CSV för Excel. Välj en chatt, förhandsgranska meddelanden och behåll avsändare, datum, svar och mediesökvägar lokalt i webbläsaren.",
+      },
+      th: {
+        name: "แปลงแชต Telegram เป็น CSV",
+        description:
+          "แปลง result.json จาก Telegram Desktop เป็น CSV สำหรับ Excel เลือกแชต ดูตัวอย่างข้อความ และเก็บผู้ส่ง วันที่ การตอบกลับ และเส้นทางสื่อไว้ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Telegram Sohbetini CSV’ye Dönüştür",
+        description:
+          "Telegram Desktop result.json dosyasını Excel için CSV’ye dönüştürün. Sohbet seçin, mesajları önizleyin ve gönderenleri, tarihleri, yanıtları ve medya yollarını tarayıcınızda koruyun.",
+      },
+      vi: {
+        name: "Chuyển cuộc trò chuyện Telegram sang CSV",
+        description:
+          "Chuyển result.json từ Telegram Desktop sang CSV cho Excel. Chọn cuộc trò chuyện, xem trước tin nhắn và xử lý người gửi, ngày, phản hồi cùng đường dẫn tệp ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "Telegram 聊天记录转 CSV",
+        description:
+          "将 Telegram 桌面版的 result.json 转换为适用于 Excel 的 CSV。选择聊天、预览消息，在浏览器本地保留发送者、日期、回复和媒体路径。",
+      },
+      "zh-TW": {
+        name: "Telegram 聊天記錄轉 CSV",
+        description:
+          "將 Telegram 桌面版的 result.json 轉換為適用於 Excel 的 CSV。選擇聊天、預覽訊息，在瀏覽器本機保留傳送者、日期、回覆和媒體路徑。",
+      },
+    },
+    relatedTools: [
+      "sms-backup-to-csv-converter",
+      "whatsapp-chat-viewer",
+      "csv-editor",
+      "csv-column-redactor",
+    ],
   },
   "telescope-magnification-calculator": {
     slug: "telescope-magnification-calculator",

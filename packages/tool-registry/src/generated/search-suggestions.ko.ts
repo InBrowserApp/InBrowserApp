@@ -933,6 +933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bulk-qr-code-generator",
   },
   {
+    category: "science",
+    name: "부력 계산기",
+    slug: "buoyancy-calculator",
+  },
+  {
     category: "video",
     name: "동영상에 자막 입히기",
     slug: "burn-subtitles-into-video",
@@ -1673,6 +1678,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-aiken-converter",
   },
   {
+    category: "spreadsheet",
+    name: "CSV를 Anki로 변환",
+    slug: "csv-to-anki-converter",
+  },
+  {
     category: "geo",
     name: "CSV를 GPX로 변환",
     slug: "csv-to-gpx-converter",
@@ -1801,6 +1811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "판재 재단 최적화",
     slug: "cut-list-optimizer",
+  },
+  {
+    category: "math",
+    name: "자전거 파워·속도 계산기",
+    slug: "cycling-power-calculator",
   },
   {
     category: "math",
@@ -2296,6 +2311,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "엔진 배기량 계산기",
     slug: "engine-displacement-calculator",
+  },
+  {
+    category: "finance",
+    name: "기업가치 계산기",
+    slug: "enterprise-value-calculator",
   },
   {
     category: "developer",
@@ -2963,6 +2983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "google-shopping-feed-validator",
   },
   {
+    category: "finance",
+    name: "고든 성장 모형 계산기",
+    slug: "gordon-growth-model-calculator",
+  },
+  {
     category: "math",
     name: "GPA 학점 평균 계산기",
     slug: "gpa-calculator",
@@ -3554,6 +3579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "충격량과 운동량 계산기",
+    slug: "impulse-and-momentum-calculator",
+  },
+  {
+    category: "science",
     name: "빗면 계산기",
     slug: "inclined-plane-calculator",
   },
@@ -3566,6 +3596,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "Intel HEX / S-record 뷰어 및 BIN 변환기",
     slug: "intel-hex-to-bin",
+  },
+  {
+    category: "finance",
+    name: "이자보상배율 계산기",
+    slug: "interest-coverage-ratio-calculator",
   },
   {
     category: "pdf",
@@ -3881,6 +3916,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "JSON → YAML 변환기",
     slug: "json-to-yaml-converter",
+  },
+  {
+    category: "developer",
+    name: "JSON 번역 검사기",
+    slug: "json-translation-checker",
   },
   {
     category: "json",
@@ -5136,6 +5176,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "crypto",
     name: "비밀번호 강도 검사기",
     slug: "password-strength-checker",
+  },
+  {
+    category: "math",
+    name: "포장 블록 계산기",
+    slug: "paver-calculator",
   },
   {
     category: "finance",
@@ -6974,6 +7019,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "겉넓이 계산기",
+    slug: "surface-area-calculator",
+  },
+  {
+    category: "math",
     name: "설문 표본 크기 계산기",
     slug: "survey-sample-size-calculator",
   },
@@ -7071,6 +7121,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "TCX 뷰어 및 GPX 변환기",
     slug: "tcx-viewer",
+  },
+  {
+    category: "spreadsheet",
+    name: "Telegram 채팅을 CSV로 변환",
+    slug: "telegram-chat-to-csv-converter",
   },
   {
     category: "science",

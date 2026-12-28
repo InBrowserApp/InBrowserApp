@@ -933,6 +933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bulk-qr-code-generator",
   },
   {
+    category: "science",
+    name: "מחשבון כוח ציפה",
+    slug: "buoyancy-calculator",
+  },
+  {
     category: "video",
     name: "הטמעת כתוביות בווידאו",
     slug: "burn-subtitles-into-video",
@@ -1673,6 +1678,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-aiken-converter",
   },
   {
+    category: "spreadsheet",
+    name: "המרת CSV לחפיסת Anki",
+    slug: "csv-to-anki-converter",
+  },
+  {
     category: "geo",
     name: "ממיר CSV ל־GPX",
     slug: "csv-to-gpx-converter",
@@ -1801,6 +1811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "מתכנן חיתוך לוחות",
     slug: "cut-list-optimizer",
+  },
+  {
+    category: "math",
+    name: "מחשבון הספק ומהירות לרכיבה",
+    slug: "cycling-power-calculator",
   },
   {
     category: "math",
@@ -2296,6 +2311,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "מחשבון נפח מנוע",
     slug: "engine-displacement-calculator",
+  },
+  {
+    category: "finance",
+    name: "מחשבון שווי פעילות",
+    slug: "enterprise-value-calculator",
   },
   {
     category: "developer",
@@ -2963,6 +2983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "google-shopping-feed-validator",
   },
   {
+    category: "finance",
+    name: "מחשבון מודל הצמיחה של גורדון",
+    slug: "gordon-growth-model-calculator",
+  },
+  {
     category: "math",
     name: "מחשבון GPA",
     slug: "gpa-calculator",
@@ -3554,6 +3579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "מחשבון מתקף ותנע",
+    slug: "impulse-and-momentum-calculator",
+  },
+  {
+    category: "science",
     name: "מחשבון מישור משופע",
     slug: "inclined-plane-calculator",
   },
@@ -3566,6 +3596,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "המרת Intel HEX ו־S-record ל־BIN",
     slug: "intel-hex-to-bin",
+  },
+  {
+    category: "finance",
+    name: "מחשבון יחס כיסוי ריבית",
+    slug: "interest-coverage-ratio-calculator",
   },
   {
     category: "pdf",
@@ -3881,6 +3916,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "ממיר JSON → YAML",
     slug: "json-to-yaml-converter",
+  },
+  {
+    category: "developer",
+    name: "בודק תרגום JSON",
+    slug: "json-translation-checker",
   },
   {
     category: "json",
@@ -5136,6 +5176,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "crypto",
     name: "בודק חוזק סיסמה",
     slug: "password-strength-checker",
+  },
+  {
+    category: "math",
+    name: "מחשבון אבני ריצוף",
+    slug: "paver-calculator",
   },
   {
     category: "finance",
@@ -6974,6 +7019,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "מחשבון שטח פנים",
+    slug: "surface-area-calculator",
+  },
+  {
+    category: "math",
     name: "מחשבון גודל מדגם לסקר",
     slug: "survey-sample-size-calculator",
   },
@@ -7071,6 +7121,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "מציג TCX וממיר ל־GPX",
     slug: "tcx-viewer",
+  },
+  {
+    category: "spreadsheet",
+    name: "המרת צ׳אט Telegram ל-CSV",
+    slug: "telegram-chat-to-csv-converter",
   },
   {
     category: "science",

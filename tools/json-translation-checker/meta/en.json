@@ -1,0 +1,4 @@
+{
+  "name": "JSON Translation Checker",
+  "description": "Compare two JSON locale files for missing or extra keys, blank translations, type changes and mismatched placeholders. Check your i18n files locally in the browser."
+}

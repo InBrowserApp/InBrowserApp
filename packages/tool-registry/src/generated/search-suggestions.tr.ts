@@ -933,6 +933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bulk-qr-code-generator",
   },
   {
+    category: "science",
+    name: "Kaldırma Kuvveti Hesaplayıcı",
+    slug: "buoyancy-calculator",
+  },
+  {
     category: "video",
     name: "Altyazıları Videoya Göm",
     slug: "burn-subtitles-into-video",
@@ -1673,6 +1678,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-aiken-converter",
   },
   {
+    category: "spreadsheet",
+    name: "CSV’den Anki’ye Dönüştürücü",
+    slug: "csv-to-anki-converter",
+  },
+  {
     category: "geo",
     name: "CSV’den GPX’e Dönüştürücü",
     slug: "csv-to-gpx-converter",
@@ -1801,6 +1811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "Levha Kesim Optimizasyonu",
     slug: "cut-list-optimizer",
+  },
+  {
+    category: "math",
+    name: "Bisiklet Güç ve Hız Hesaplayıcı",
+    slug: "cycling-power-calculator",
   },
   {
     category: "math",
@@ -2296,6 +2311,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "Motor Hacmi Hesaplayıcı",
     slug: "engine-displacement-calculator",
+  },
+  {
+    category: "finance",
+    name: "Firma Değeri Hesaplayıcı",
+    slug: "enterprise-value-calculator",
   },
   {
     category: "developer",
@@ -2963,6 +2983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "google-shopping-feed-validator",
   },
   {
+    category: "finance",
+    name: "Gordon Büyüme Modeli Hesaplayıcı",
+    slug: "gordon-growth-model-calculator",
+  },
+  {
     category: "math",
     name: "GNO Hesaplayıcı",
     slug: "gpa-calculator",
@@ -3554,6 +3579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "İtme ve Momentum Hesaplayıcı",
+    slug: "impulse-and-momentum-calculator",
+  },
+  {
+    category: "science",
     name: "Eğik Düzlem Hesaplayıcı",
     slug: "inclined-plane-calculator",
   },
@@ -3566,6 +3596,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "Intel HEX ve S-record’u BIN’e Dönüştürme",
     slug: "intel-hex-to-bin",
+  },
+  {
+    category: "finance",
+    name: "Faiz Karşılama Oranı Hesaplayıcı",
+    slug: "interest-coverage-ratio-calculator",
   },
   {
     category: "pdf",
@@ -3881,6 +3916,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "JSON → YAML Dönüştürücü",
     slug: "json-to-yaml-converter",
+  },
+  {
+    category: "developer",
+    name: "JSON Çeviri Denetleyicisi",
+    slug: "json-translation-checker",
   },
   {
     category: "json",
@@ -5136,6 +5176,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "crypto",
     name: "Parola Gücü Denetleyici",
     slug: "password-strength-checker",
+  },
+  {
+    category: "math",
+    name: "Parke Taşı Hesaplayıcı",
+    slug: "paver-calculator",
   },
   {
     category: "finance",
@@ -6974,6 +7019,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Yüzey Alanı Hesaplayıcı",
+    slug: "surface-area-calculator",
+  },
+  {
+    category: "math",
     name: "Anket Örneklem Büyüklüğü Hesaplayıcı",
     slug: "survey-sample-size-calculator",
   },
@@ -7071,6 +7121,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "TCX Görüntüleyici ve GPX Dönüştürücü",
     slug: "tcx-viewer",
+  },
+  {
+    category: "spreadsheet",
+    name: "Telegram Sohbetini CSV’ye Dönüştür",
+    slug: "telegram-chat-to-csv-converter",
   },
   {
     category: "science",

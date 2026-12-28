@@ -933,6 +933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bulk-qr-code-generator",
   },
   {
+    category: "science",
+    name: "حاسبة قوة الطفو",
+    slug: "buoyancy-calculator",
+  },
+  {
     category: "video",
     name: "دمج الترجمة في الفيديو",
     slug: "burn-subtitles-into-video",
@@ -1673,6 +1678,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-aiken-converter",
   },
   {
+    category: "spreadsheet",
+    name: "تحويل CSV إلى Anki",
+    slug: "csv-to-anki-converter",
+  },
+  {
     category: "geo",
     name: "محوّل CSV إلى GPX",
     slug: "csv-to-gpx-converter",
@@ -1801,6 +1811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "تخطيط قص الألواح",
     slug: "cut-list-optimizer",
+  },
+  {
+    category: "math",
+    name: "حاسبة قدرة وسرعة الدراجة",
+    slug: "cycling-power-calculator",
   },
   {
     category: "math",
@@ -2296,6 +2311,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "science",
     name: "حاسبة سعة المحرك",
     slug: "engine-displacement-calculator",
+  },
+  {
+    category: "finance",
+    name: "حاسبة قيمة المنشأة",
+    slug: "enterprise-value-calculator",
   },
   {
     category: "developer",
@@ -2963,6 +2983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "google-shopping-feed-validator",
   },
   {
+    category: "finance",
+    name: "حاسبة نموذج غوردون للنمو",
+    slug: "gordon-growth-model-calculator",
+  },
+  {
     category: "math",
     name: "حاسبة المعدل التراكمي GPA",
     slug: "gpa-calculator",
@@ -3554,6 +3579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "حاسبة الدفع وكمية الحركة",
+    slug: "impulse-and-momentum-calculator",
+  },
+  {
+    category: "science",
     name: "حاسبة المستوى المائل",
     slug: "inclined-plane-calculator",
   },
@@ -3566,6 +3596,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "تحويل Intel HEX وS-record إلى BIN",
     slug: "intel-hex-to-bin",
+  },
+  {
+    category: "finance",
+    name: "حاسبة نسبة تغطية الفوائد",
+    slug: "interest-coverage-ratio-calculator",
   },
   {
     category: "pdf",
@@ -3881,6 +3916,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "محول JSON → YAML",
     slug: "json-to-yaml-converter",
+  },
+  {
+    category: "developer",
+    name: "مدقق ترجمة JSON",
+    slug: "json-translation-checker",
   },
   {
     category: "json",
@@ -5136,6 +5176,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "crypto",
     name: "مدقق قوة كلمة المرور",
     slug: "password-strength-checker",
+  },
+  {
+    category: "math",
+    name: "حاسبة بلاط الرصف",
+    slug: "paver-calculator",
   },
   {
     category: "finance",
@@ -6974,6 +7019,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "حاسبة مساحة السطح",
+    slug: "surface-area-calculator",
+  },
+  {
+    category: "math",
     name: "حاسبة حجم عينة الاستبيان",
     slug: "survey-sample-size-calculator",
   },
@@ -7071,6 +7121,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "عارض TCX ومحوّل إلى GPX",
     slug: "tcx-viewer",
+  },
+  {
+    category: "spreadsheet",
+    name: "تحويل محادثة Telegram إلى CSV",
+    slug: "telegram-chat-to-csv-converter",
   },
   {
     category: "science",
