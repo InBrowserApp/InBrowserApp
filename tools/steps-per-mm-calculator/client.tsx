@@ -122,7 +122,10 @@ export default function StepsPerMmCalculator({
             failedLabel={m.copyFailed}
           />
         </div>
-        <bdi dir="ltr" className="text-2xl font-semibold tabular-nums">
+        <bdi
+          dir="ltr"
+          className="min-w-0 text-2xl font-semibold [overflow-wrap:anywhere] tabular-nums"
+        >
           {format(value, lang)} {key === "travel" ? "mm" : ""}
         </bdi>
         {key === "travel" && (
@@ -176,11 +179,21 @@ export default function StepsPerMmCalculator({
           </Button>
         </div>
       </section>
-      <section className={panel + " bg-muted/20"} role="status">
+      <section className={panel + " bg-muted/20"}>
+        <p role="status" className="sr-only">
+          {!result.error &&
+            [
+              m.steps,
+              format(result.steps, lang),
+              m.travel,
+              format(result.travel, lang),
+              "mm",
+            ].join(" ")}
+        </p>
         {result.error ? (
           <>
             <h2 className="font-semibold">{m.steps}</h2>
-            <p className="text-muted-foreground">
+            <p role="status" className="text-muted-foreground">
               {result.field ? "—" : m[result.error]}
             </p>
           </>
@@ -201,7 +214,7 @@ export default function StepsPerMmCalculator({
                   className="flex flex-wrap justify-between gap-x-2 border-t py-2.5"
                 >
                   <dt>{label}</dt>
-                  <dd className="font-medium tabular-nums">
+                  <dd className="min-w-0 font-medium [overflow-wrap:anywhere] tabular-nums">
                     <bdi dir="ltr">{value}</bdi>
                   </dd>
                 </div>

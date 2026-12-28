@@ -34,12 +34,15 @@ export function calculate(input: Inputs, mode: Mode, lang: string) {
     thread: 0,
     starts: 0,
   }
+  let incomplete = false
   for (const key of ["full", "micro", ...fields[mode]] as const) {
-    const text = input[key]
-      .trim()
-      .replace(/[０-９．，]/g, (c) => c.normalize("NFKC"))
-    if (!text) return { error: "empty" } as const
+    if (input[key].length > 128) return { error: "range", field: key } as const
+    const text = input[key].replace(/[０-９．，]/g, (c) => c.normalize("NFKC"))
     const parsed = parseDecimalText(text, lang, { allowGrouping: false })
+    if (parsed.kind === "empty") {
+      incomplete = true
+      continue
+    }
     const n = parsed.kind === "valid" ? Number(parsed.value) : NaN
     if (isCount(key)) {
       if (
@@ -54,6 +57,7 @@ export function calculate(input: Inputs, mode: Mode, lang: string) {
     }
     values[key] = n
   }
+  if (incomplete) return { error: "empty" } as const
   const pulses = values.full * values.micro
   const travel =
     mode === "belt"

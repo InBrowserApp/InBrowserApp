@@ -53,3 +53,16 @@ it("rejects incomplete input and invalid counts and lengths", () => {
     "range"
   )
 })
+
+it("checks active fields before prompting for missing measurements", () => {
+  const input = { ...sample, full: "", pitch: "２".repeat(129), lead: "-1" }
+  expect(calculate(input, "belt", "en")).toEqual({
+    error: "range",
+    field: "pitch",
+  })
+  expect(calculate(input, "known", "en")).toEqual({
+    error: "positive",
+    field: "lead",
+  })
+  expect(calculate(input, "derive", "en")).toEqual({ error: "empty" })
+})

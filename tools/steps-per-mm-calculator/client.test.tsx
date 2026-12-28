@@ -20,6 +20,11 @@ it("retains the motor while switching drives and lead methods", () => {
   expect(screen.getByText("1600")).toBeTruthy()
   click(m.belt)
   expect(screen.getByText("160")).toBeTruthy()
+  click(m.screw)
+  expect(screen.getByText("1600")).toBeTruthy()
+  expect(screen.getByRole("status").textContent).toBe(
+    "Steps per millimeter 1600 Travel per revolution 4 mm"
+  )
 })
 
 it("removes copy actions for invalid settings and focuses the first field on clear", () => {
