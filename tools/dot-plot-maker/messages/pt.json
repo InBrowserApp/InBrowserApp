@@ -23,5 +23,6 @@
   "empty": "Insira pelo menos uma observação para desenhar o gráfico.",
   "invalid": "Verifique os números. Use até sete dígitos inteiros e três casas decimais. As frequências devem ser inteiros não negativos.",
   "limit": "Use no máximo 500 observações, 100 por valor e 12.000 caracteres.",
-  "dense": "Os valores estão próximos demais para esse intervalo. Tente um intervalo menor ou arredonde os dados."
+  "dense": "Os valores estão próximos demais para esse intervalo. Tente um intervalo menor ou arredonde os dados.",
+  "grouping": "Remova os separadores de milhar e separe os números com espaços."
 }

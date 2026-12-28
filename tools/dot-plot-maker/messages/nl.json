@@ -23,5 +23,6 @@
   "empty": "Voer ten minste één waarneming in om het diagram te tekenen.",
   "invalid": "Controleer de getallen. Gebruik maximaal zeven cijfers vóór en drie cijfers na de komma. Frequenties moeten niet-negatieve gehele getallen zijn.",
   "limit": "Gebruik maximaal 500 waarnemingen, 100 per waarde en 12.000 tekens.",
-  "dense": "Deze waarden liggen voor dit bereik te dicht bij elkaar. Kies een kleiner bereik of rond de gegevens eerst af."
+  "dense": "Deze waarden liggen voor dit bereik te dicht bij elkaar. Kies een kleiner bereik of rond de gegevens eerst af.",
+  "grouping": "Verwijder scheidingstekens voor duizendtallen en zet spaties tussen de getallen."
 }

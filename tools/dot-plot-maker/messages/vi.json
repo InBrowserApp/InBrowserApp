@@ -23,5 +23,6 @@
   "empty": "Nhập ít nhất một quan sát để vẽ biểu đồ.",
   "invalid": "Kiểm tra các số. Dùng tối đa bảy chữ số nguyên và ba chữ số thập phân. Tần số phải là số nguyên không âm.",
   "limit": "Tối đa 500 quan sát, 100 quan sát cho mỗi giá trị và 12.000 ký tự.",
-  "dense": "Các giá trị quá gần nhau trong phạm vi này. Hãy thử phạm vi hẹp hơn hoặc làm tròn dữ liệu trước."
+  "dense": "Các giá trị quá gần nhau trong phạm vi này. Hãy thử phạm vi hẹp hơn hoặc làm tròn dữ liệu trước.",
+  "grouping": "Bỏ dấu phân cách hàng nghìn và dùng khoảng trắng để tách các số."
 }

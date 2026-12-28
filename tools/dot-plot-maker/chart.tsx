@@ -2,10 +2,7 @@ import type { RefObject } from "react"
 import type { plot } from "./core/plot"
 export function Chart({
   svg,
-  rows,
-  width,
-  height,
-  baseline,
+  plot: result,
   summary,
   title,
   counts,
@@ -14,10 +11,7 @@ export function Chart({
   format,
 }: {
   svg: RefObject<SVGSVGElement | null>
-  rows: Exclude<ReturnType<typeof plot>, string>["rows"]
-  width: number
-  height: number
-  baseline: number
+  plot: Exclude<ReturnType<typeof plot>, string>
   summary: string
   title: string
   counts: boolean
@@ -25,6 +19,9 @@ export function Chart({
   mark: "dots" | "crosses"
   format: (value: number) => string
 }) {
+  const { rows, width, peak } = result
+  const baseline = peak * 26 + (counts ? 52 : 26)
+  const height = baseline + (axis ? 84 : 54)
   return (
     <div
       dir="ltr"

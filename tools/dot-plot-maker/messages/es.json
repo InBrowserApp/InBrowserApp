@@ -23,5 +23,6 @@
   "empty": "Introduce al menos una observación para dibujar el gráfico.",
   "invalid": "Revisa los números. Usa hasta siete dígitos enteros y tres decimales. Las frecuencias deben ser enteros no negativos.",
   "limit": "Usa como máximo 500 observaciones, 100 por valor y 12.000 caracteres.",
-  "dense": "Los valores están demasiado juntos para este intervalo. Prueba un intervalo más estrecho o redondea los datos."
+  "dense": "Los valores están demasiado juntos para este intervalo. Prueba un intervalo más estrecho o redondea los datos.",
+  "grouping": "Quita los separadores de miles y separa los números con espacios."
 }

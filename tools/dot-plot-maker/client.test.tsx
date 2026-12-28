@@ -63,6 +63,7 @@ test("keeps the two modes independent, updates marks and copies the table", asyn
   expect(document.activeElement).toBe(source)
   expect(screen.getByRole("status").textContent).toBe(m.empty)
   click(m.pairs)
+  expect((source as HTMLTextAreaElement).value).toBe("")
   fireEvent.change(source, { target: { value: "1 x" } })
   expect(screen.queryByRole("img")).toBeNull()
   fireEvent.change(source, { target: { value: "-2 3" } })
@@ -92,4 +93,22 @@ test("allows SVG export after a PNG failure", async () => {
   click("Download SVG")
   expect(downloadBlob).toHaveBeenCalledWith(expect.any(Blob), "dot-plot.svg")
   expect(screen.queryByRole("alert")).toBeNull()
+})
+
+test("asks for unambiguous input when commas could be thousands separators", () => {
+  for (const text of ["1,000\n1,000\n2,000", "−５，０００.１", "-1,000,000.5"])
+    expect(plot(text, "list", "en")).toBe("grouping")
+  expect(plot("1,000 1,000", "list", "fr")).toMatchObject({ total: 2 })
+  expect(plot("1,2,3", "list", "en")).toMatchObject({ total: 3 })
+})
+test("copies signed localized numbers without direction controls", async () => {
+  const writeText = vi.fn().mockResolvedValue(undefined)
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<Client lang="ar" messages={m} />)
+  fireEvent.change(screen.getByLabelText(m.input), {
+    target: { value: "-1.5" },
+  })
+  click(m.copy)
+  await screen.findByText(m.copied)
+  expect(writeText.mock.calls[0]![0]).toMatch(/^Value\tFrequency\n-\p{Nd}/u)
 })

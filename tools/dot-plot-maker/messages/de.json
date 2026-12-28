@@ -23,5 +23,6 @@
   "empty": "Geben Sie mindestens eine Beobachtung ein, um das Diagramm zu zeichnen.",
   "invalid": "Prüfen Sie die Zahlen. Verwenden Sie höchstens sieben Stellen vor und drei Stellen nach dem Komma. Häufigkeiten müssen nichtnegative ganze Zahlen sein.",
   "limit": "Verwenden Sie höchstens 500 Beobachtungen, 100 pro Wert und 12.000 Zeichen.",
-  "dense": "Diese Werte liegen für diesen Bereich zu dicht beieinander. Verwenden Sie einen kleineren Bereich oder runden Sie zunächst die Daten."
+  "dense": "Diese Werte liegen für diesen Bereich zu dicht beieinander. Verwenden Sie einen kleineren Bereich oder runden Sie zunächst die Daten.",
+  "grouping": "Entfernen Sie Tausendertrennzeichen und trennen Sie Zahlen durch Leerzeichen."
 }

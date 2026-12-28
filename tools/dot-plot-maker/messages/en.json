@@ -23,5 +23,6 @@
   "empty": "Enter at least one observation to draw the plot.",
   "invalid": "Check the numbers. Use up to seven integer digits and three decimal places. Frequencies must be nonnegative whole numbers.",
   "limit": "Use at most 500 observations, 100 per value and 12,000 characters.",
-  "dense": "These values are too close together for this range. Try a narrower range or round the data first."
+  "dense": "These values are too close together for this range. Try a narrower range or round the data first.",
+  "grouping": "Remove thousands separators and use spaces between numbers."
 }

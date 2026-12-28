@@ -8,31 +8,41 @@ export const sample = {
 export function plot(text: string, mode: keyof typeof sample, lang: string) {
   if (text.length > 12000) return "limit"
   const format = new Intl.NumberFormat(lang, { useGrouping: false }).format
-  const separator = format(1.1).includes(",")
-    ? /[ \t\r\n;؛；　]+/
-    : /[ \t\r\n;؛；　,،，]+/
+  const decimalComma = format(1.1).includes(",")
+  // A pasted column such as 1,000 then 2,000 could double the sample size.
+  if (
+    mode === "list" &&
+    !decimalComma &&
+    /(?:^|[\s;؛；])[-+−]?\p{Nd}{1,3}(?:[,，]\p{Nd}{3})+(?:[.．]\p{Nd}+)?(?=$|[\s;؛；])/u.test(
+      text
+    )
+  )
+    return "grouping"
+  const separator = decimalComma ? /[ \t\r\n;؛；　]+/ : /[ \t\r\n;؛；　,،，]+/
   const lines =
     mode === "pairs" ? text.split(/\r\n?|\n/) : text.split(separator)
   const counts = new Map<number, number>()
   let total = 0
   for (const line of lines) {
     if (!line.trim() && !line.includes("\t")) continue
-    const cells = mode === "pairs" ? splitCells(line, 3) : [line, "1"]
-    if (cells.length !== 2) return "invalid"
-    const value = readCell(cells[0]!, lang)
-    const frequency = readCell(cells[1]!, lang)
-    if (
-      !value ||
-      !/^[-+]?(?:\d{1,7}(?:\.\d{0,3})?|\.\d{1,3})$/.test(value) ||
-      !frequency ||
-      !/^\+?\d+$/.test(frequency)
-    )
+    let raw = line
+    let frequency = 1
+    if (mode === "pairs") {
+      const cells = splitCells(line, 3)
+      if (cells.length !== 2) return "invalid"
+      raw = cells[0]!
+      const n = readCell(cells[1]!, lang)
+      if (!n || !/^\+?\d+$/.test(n)) return "invalid"
+      frequency = Number(n)
+    }
+    const value = readCell(raw, lang)
+    if (!value || !/^[-+]?(?:\d{1,7}(?:\.\d{0,3})?|\.\d{1,3})$/.test(value))
       return "invalid"
-    if (!Number(frequency)) continue
+    if (!frequency) continue
     // Thousandths keep positions and gaps exact when decimals repeat.
     const key = Math.round(Number(value) * 1000)
-    const count = (counts.get(key) ?? 0) + Number(frequency)
-    total += Number(frequency)
+    const count = (counts.get(key) ?? 0) + frequency
+    total += frequency
     if (total > 500 || count > 100) return "limit"
     counts.set(key, count)
   }

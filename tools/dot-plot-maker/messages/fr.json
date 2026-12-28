@@ -23,5 +23,6 @@
   "empty": "Saisissez au moins une observation pour tracer le graphique.",
   "invalid": "Vérifiez les nombres. Utilisez au maximum sept chiffres entiers et trois décimales. Les fréquences doivent être des entiers positifs ou nuls.",
   "limit": "Utilisez au maximum 500 observations, 100 par valeur et 12 000 caractères.",
-  "dense": "Ces valeurs sont trop proches pour cette plage. Essayez une plage plus étroite ou arrondissez les données."
+  "dense": "Ces valeurs sont trop proches pour cette plage. Essayez une plage plus étroite ou arrondissez les données.",
+  "grouping": "Supprimez les séparateurs de milliers et séparez les nombres par des espaces."
 }

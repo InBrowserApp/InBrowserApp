@@ -23,5 +23,6 @@
   "empty": "Skriv inn minst én observasjon for å tegne diagrammet.",
   "invalid": "Kontroller tallene. Bruk høyst sju heltallssifre og tre desimaler. Frekvenser må være ikke-negative heltall.",
   "limit": "Bruk høyst 500 observasjoner, 100 per verdi og 12 000 tegn.",
-  "dense": "Disse verdiene ligger for tett for dette intervallet. Prøv et mindre intervall eller avrund dataene først."
+  "dense": "Disse verdiene ligger for tett for dette intervallet. Prøv et mindre intervall eller avrund dataene først.",
+  "grouping": "Fjern tusenskilletegn og bruk mellomrom mellom tallene."
 }

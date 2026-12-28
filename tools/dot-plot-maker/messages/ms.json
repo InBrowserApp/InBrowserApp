@@ -23,5 +23,6 @@
   "empty": "Masukkan sekurang-kurangnya satu cerapan untuk melukis plot.",
   "invalid": "Semak nombor. Gunakan sehingga tujuh digit integer dan tiga tempat perpuluhan. Kekerapan mesti nombor bulat bukan negatif.",
   "limit": "Gunakan maksimum 500 cerapan, 100 bagi setiap nilai dan 12,000 aksara.",
-  "dense": "Nilai terlalu rapat untuk julat ini. Cuba julat lebih sempit atau bundarkan data dahulu."
+  "dense": "Nilai terlalu rapat untuk julat ini. Cuba julat lebih sempit atau bundarkan data dahulu.",
+  "grouping": "Buang pemisah ribu dan asingkan nombor dengan ruang."
 }

@@ -23,5 +23,6 @@
   "empty": "Masukkan setidaknya satu pengamatan untuk menggambar diagram.",
   "invalid": "Periksa angka. Gunakan hingga tujuh digit bulat dan tiga tempat desimal. Frekuensi harus bilangan bulat nonnegatif.",
   "limit": "Gunakan maksimal 500 pengamatan, 100 per nilai, dan 12.000 karakter.",
-  "dense": "Nilai terlalu berdekatan untuk rentang ini. Coba rentang lebih sempit atau bulatkan data terlebih dahulu."
+  "dense": "Nilai terlalu berdekatan untuk rentang ini. Coba rentang lebih sempit atau bulatkan data terlebih dahulu.",
+  "grouping": "Hapus pemisah ribuan dan pisahkan angka dengan spasi."
 }

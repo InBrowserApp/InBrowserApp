@@ -23,5 +23,6 @@
   "empty": "Inserisci almeno un’osservazione per disegnare il grafico.",
   "invalid": "Controlla i numeri. Usa al massimo sette cifre intere e tre decimali. Le frequenze devono essere interi non negativi.",
   "limit": "Usa al massimo 500 osservazioni, 100 per valore e 12.000 caratteri.",
-  "dense": "I valori sono troppo vicini per questo intervallo. Prova un intervallo più ristretto o arrotonda i dati."
+  "dense": "I valori sono troppo vicini per questo intervallo. Prova un intervallo più ristretto o arrotonda i dati.",
+  "grouping": "Rimuovi i separatori delle migliaia e separa i numeri con spazi."
 }

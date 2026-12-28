@@ -26,20 +26,18 @@ export default function DotPlotMaker({
   const source = useRef<HTMLTextAreaElement>(null)
   const svg = useRef<SVGSVGElement>(null)
   const [mode, setMode] = useState<keyof typeof sample>("list")
-  const [data, setData] = useState(sample)
+  const [data, setData] = useState<Partial<typeof sample>>()
   const [axis, setAxis] = useState("")
   const [mark, setMark] = useState<"dots" | "crosses">("dots")
   const [counts, setCounts] = useState(true)
   const [failed, setFailed] = useState(false)
-  const text = data[mode]
+  const text = data ? (data[mode] ?? "") : sample[mode]
   const update = (value: string) => setData({ ...data, [mode]: value })
   const result = useMemo(() => plot(text, mode, lang), [text, mode, lang])
   const error = typeof result === "string" && result !== "empty"
   function output() {
     if (typeof result === "string") return null
-    const { rows, width, total, peak } = result
-    const baseline = peak * 26 + (counts ? 52 : 26)
-    const height = baseline + (axis ? 84 : 54)
+    const { rows, total } = result
     const format = new Intl.NumberFormat(lang).format
     const body = rows
       .filter((r) => r.count)
@@ -50,14 +48,13 @@ export default function DotPlotMaker({
     async function save(ext: "svg" | "png") {
       setFailed(false)
       try {
-        const vector = chartSvg(svg.current!)
+        const node = svg.current!
+        const vector = chartSvg(node)
+        const width = Number(node.getAttribute("width"))
+        const height = Number(node.getAttribute("height"))
+        const scale = Math.min(3, 3600 / Math.max(width, height))
         downloadBlob(
-          ext === "svg"
-            ? vector
-            : await chartPng(
-                vector,
-                Math.min(3, 3600 / Math.max(width, height))
-              ),
+          ext === "svg" ? vector : await chartPng(vector, scale),
           "dot-plot." + ext
         )
       } catch {
@@ -91,10 +88,7 @@ export default function DotPlotMaker({
           )}
           <Chart
             svg={svg}
-            rows={rows}
-            width={width}
-            height={height}
-            baseline={baseline}
+            plot={result}
             summary={summary}
             title={m.plot}
             counts={counts}
@@ -108,7 +102,9 @@ export default function DotPlotMaker({
             <h2 className="font-medium">{m.table}</h2>
             <ToolCopyButton
               key={summary}
-              value={summary}
+              value={summary
+                .replace(/\p{Bidi_Control}/gu, "")
+                .replaceAll("−", "-")}
               copyLabel={m.copy}
               copiedLabel={m.copied}
               failedLabel={m.failed}
