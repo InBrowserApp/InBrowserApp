@@ -7408,6 +7408,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "txt-to-epub-converter",
   },
   {
+    category: "json",
+    name: "TXT से YAML कन्वर्टर",
+    slug: "txt-to-yaml-converter",
+  },
+  {
     category: "web",
     name: "फ़ॉन्ट साइज़ स्केल कैलकुलेटर",
     slug: "type-scale-calculator",

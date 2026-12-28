@@ -18,4 +18,4 @@ Scegli l’opzione per una stringa unica per un modello di email, note di rilasc
 
 ## E se il testo contiene già delle chiavi?
 
-Questo strumento tratta ogni riga come dato. Non ricava una struttura di configurazione dalla punteggiatura. Per mantenere chiavi e valori esistenti, usa il [convertitore da JSON a YAML](../json-to-yaml-converter/), il [convertitore da TOML a YAML](../toml-to-yaml-converter/) o il [convertitore .env](../env-converter/).
+Questo strumento tratta ogni riga come dato. Non ricava una struttura di configurazione dalla punteggiatura. Per mantenere chiavi e valori esistenti, usa il [convertitore da JSON a YAML](/it/tools/json-to-yaml-converter/), il [convertitore da TOML a YAML](/it/tools/toml-to-yaml-converter/) o il [convertitore .env](/it/tools/env-converter/).

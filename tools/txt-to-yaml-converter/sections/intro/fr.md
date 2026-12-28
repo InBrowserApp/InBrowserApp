@@ -18,4 +18,4 @@ Choisissez l’option de chaîne unique pour un modèle d’e-mail, des notes de
 
 ## Que faire si mon texte contient déjà des clés ?
 
-Cet outil traite chaque ligne comme une donnée. Il ne déduit pas de structure de configuration à partir de la ponctuation. Pour conserver les clés et valeurs existantes, utilisez le [convertisseur JSON en YAML](../json-to-yaml-converter/), le [convertisseur TOML en YAML](../toml-to-yaml-converter/) ou le [convertisseur .env](../env-converter/).
+Cet outil traite chaque ligne comme une donnée. Il ne déduit pas de structure de configuration à partir de la ponctuation. Pour conserver les clés et valeurs existantes, utilisez le [convertisseur JSON en YAML](/fr/tools/json-to-yaml-converter/), le [convertisseur TOML en YAML](/fr/tools/toml-to-yaml-converter/) ou le [convertisseur .env](/fr/tools/env-converter/).

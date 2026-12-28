@@ -18,4 +18,4 @@ Velg alternativet for én tekststreng for en e-postmal, versjonsmerknader eller 
 
 ## Hva om teksten allerede har nøkler?
 
-Dette verktøyet behandler hver linje som data. Det utleder ikke en konfigurasjonsstruktur fra tegnsetting. For å bevare eksisterende nøkler og verdier kan du bruke [JSON til YAML-konvertereren](../json-to-yaml-converter/), [TOML til YAML-konvertereren](../toml-to-yaml-converter/) eller [.env-konvertereren](../env-converter/).
+Dette verktøyet behandler hver linje som data. Det utleder ikke en konfigurasjonsstruktur fra tegnsetting. For å bevare eksisterende nøkler og verdier kan du bruke [JSON til YAML-konvertereren](/no/tools/json-to-yaml-converter/), [TOML til YAML-konvertereren](/no/tools/toml-to-yaml-converter/) eller [.env-konvertereren](/no/tools/env-converter/).

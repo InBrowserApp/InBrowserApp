@@ -18,4 +18,4 @@ Wähle die Option für eine einzelne Zeichenfolge für eine E-Mail-Vorlage, Vers
 
 ## Was, wenn mein Text bereits Schlüssel enthält?
 
-Dieses Tool behandelt jede Zeile als Daten. Es leitet aus Satzzeichen keine Konfigurationsstruktur ab. Um vorhandene Schlüssel und Werte zu erhalten, verwende den [JSON-zu-YAML-Konverter](../json-to-yaml-converter/), den [TOML-zu-YAML-Konverter](../toml-to-yaml-converter/) oder den [.env-Konverter](../env-converter/).
+Dieses Tool behandelt jede Zeile als Daten. Es leitet aus Satzzeichen keine Konfigurationsstruktur ab. Um vorhandene Schlüssel und Werte zu erhalten, verwende den [JSON-zu-YAML-Konverter](/de/tools/json-to-yaml-converter/), den [TOML-zu-YAML-Konverter](/de/tools/toml-to-yaml-converter/) oder den [.env-Konverter](/de/tools/env-converter/).

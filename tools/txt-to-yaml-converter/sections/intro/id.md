@@ -18,4 +18,4 @@ Pilih opsi satu string untuk templat email, catatan rilis, atau paragraf. Seluru
 
 ## Bagaimana jika teks sudah memiliki kunci?
 
-Alat ini memperlakukan setiap baris sebagai data dan tidak menyimpulkan struktur konfigurasi dari tanda baca. Untuk mempertahankan kunci dan nilai yang ada, gunakan [konverter JSON ke YAML](../json-to-yaml-converter/), [konverter TOML ke YAML](../toml-to-yaml-converter/) atau [konverter .env](../env-converter/).
+Alat ini memperlakukan setiap baris sebagai data dan tidak menyimpulkan struktur konfigurasi dari tanda baca. Untuk mempertahankan kunci dan nilai yang ada, gunakan [konverter JSON ke YAML](/id/tools/json-to-yaml-converter/), [konverter TOML ke YAML](/id/tools/toml-to-yaml-converter/) atau [konverter .env](/id/tools/env-converter/).

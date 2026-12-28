@@ -10,7 +10,7 @@ true
 North: blue
 ```
 
-YAML 读取器会看到三个字符串，等同于 `["001", "true", "North: blue"]`. 转换器会在需要时添加引号，保留前导零，使 `true` 仍为文本，并防止冒号创建键。您可以将结果复制到配置文件或下载为 `.yaml`。
+YAML 读取器会看到三个字符串，等同于 `["001", "true", "North: blue"]`。 转换器会在需要时添加引号，保留前导零，使 `true` 仍为文本，并防止冒号创建键。您可以将结果复制到配置文件或下载为 `.yaml`。
 
 ## 将消息或模板保持完整
 
@@ -18,4 +18,4 @@ YAML 读取器会看到三个字符串，等同于 `["001", "true", "North: blue
 
 ## 如果文本已有键怎么办？
 
-此工具将每一行视为数据，不会根据标点推断配置结构。要保留现有键和值，请使用 [JSON 转 YAML 转换器](../json-to-yaml-converter/), [TOML 转 YAML 转换器](../toml-to-yaml-converter/) 或 [.env 转换器](../env-converter/).
+此工具将每一行视为数据，不会根据标点推断配置结构。要保留现有键和值，请使用 [JSON 转 YAML 转换器](/zh-CN/tools/json-to-yaml-converter/)、 [TOML 转 YAML 转换器](/zh-CN/tools/toml-to-yaml-converter/) 或 [.env 转换器](/zh-CN/tools/env-converter/)。

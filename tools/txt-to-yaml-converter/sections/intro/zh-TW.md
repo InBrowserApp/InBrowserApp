@@ -10,7 +10,7 @@ true
 North: blue
 ```
 
-YAML 讀取器會看到三個字串，等同於 `["001", "true", "North: blue"]`. 轉換器會在必要時加上引號，保留前導零，讓 `true` 維持文字，並避免冒號建立鍵。您可以將結果複製到設定檔或下載為 `.yaml`。
+YAML 讀取器會看到三個字串，等同於 `["001", "true", "North: blue"]`。 轉換器會在必要時加上引號，保留前導零，讓 `true` 維持文字，並避免冒號建立鍵。您可以將結果複製到設定檔或下載為 `.yaml`。
 
 ## 將訊息或範本保留在一起
 
@@ -18,4 +18,4 @@ YAML 讀取器會看到三個字串，等同於 `["001", "true", "North: blue"]`
 
 ## 如果文字已經有鍵呢？
 
-此工具將每行視為資料，不會根據標點推斷設定結構。若要保留現有的鍵和值，請使用 [JSON 轉 YAML 轉換器](../json-to-yaml-converter/), [TOML 轉 YAML 轉換器](../toml-to-yaml-converter/) 或 [.env 轉換器](../env-converter/).
+此工具將每行視為資料，不會根據標點推斷設定結構。若要保留現有的鍵和值，請使用 [JSON 轉 YAML 轉換器](/zh-TW/tools/json-to-yaml-converter/)、 [TOML 轉 YAML 轉換器](/zh-TW/tools/toml-to-yaml-converter/) 或 [.env 轉換器](/zh-TW/tools/env-converter/)。

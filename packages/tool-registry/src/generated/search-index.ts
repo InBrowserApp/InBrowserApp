@@ -193319,6 +193319,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "txt-to-yaml-converter",
+    category: "json",
+    secondaryCategories: ["text"],
+    icon: "list-tree",
+    tags: [
+      "TXT to YAML",
+      "TXT to YML",
+      "text to YAML",
+      "YAML list",
+      "YAML sequence",
+      "multiline string",
+    ],
+    locales: {
+      ar: {
+        name: "محول TXT إلى YAML",
+        description:
+          "حوّل النص العادي إلى قائمة YAML أو سلسلة متعددة الأسطر. الصق الأسطر أو افتح ملف TXT بترميز UTF-8 وعاين النتيجة وانسخها أو نزّلها محليًا.",
+      },
+      de: {
+        name: "TXT-zu-YAML-Konverter",
+        description:
+          "Wandle Klartext in eine YAML-Liste oder eine einzelne mehrzeilige Zeichenfolge um. Füge Zeilen ein oder öffne eine UTF-8-TXT-Datei, sieh dir das YAML an und kopiere oder lade es lokal herunter.",
+      },
+      en: {
+        name: "TXT to YAML Converter",
+        description:
+          "Turn plain text into a YAML list or a single multiline string. Paste lines or open a UTF-8 TXT file, preview the YAML and copy or download it locally.",
+      },
+      es: {
+        name: "Convertidor de TXT a YAML",
+        description:
+          "Convierte texto sin formato en una lista YAML o en una sola cadena multilínea. Pega líneas o abre un archivo TXT UTF-8, previsualiza el YAML y cópialo o descárgalo localmente.",
+      },
+      fr: {
+        name: "Convertisseur TXT en YAML",
+        description:
+          "Transformez du texte brut en liste YAML ou en une seule chaîne multiligne. Collez des lignes ou ouvrez un fichier TXT UTF-8, prévisualisez le YAML, puis copiez-le ou téléchargez-le localement.",
+      },
+      he: {
+        name: "ממיר TXT ל-YAML",
+        description:
+          "המרת טקסט פשוט לרשימת YAML או למחרוזת מרובת שורות. הדביקו שורות או פתחו קובץ TXT בקידוד UTF-8, הציגו תצוגה מקדימה והעתיקו או הורידו מקומית.",
+      },
+      hi: {
+        name: "TXT से YAML कन्वर्टर",
+        description:
+          "सादा टेक्स्ट YAML सूची या एक बहुपंक्ति स्ट्रिंग में बदलें। पंक्तियां पेस्ट करें या UTF-8 TXT खोलें, पूर्वावलोकन देखें और स्थानीय रूप से कॉपी या डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter TXT ke YAML",
+        description:
+          "Ubah teks biasa menjadi daftar YAML atau satu string multibaris. Tempel baris atau buka berkas TXT UTF-8, pratinjau YAML, lalu salin atau unduh secara lokal.",
+      },
+      it: {
+        name: "Convertitore da TXT a YAML",
+        description:
+          "Trasforma testo semplice in un elenco YAML o in un’unica stringa su più righe. Incolla le righe o apri un file TXT UTF-8, visualizza l’anteprima YAML e copiala o scaricala localmente.",
+      },
+      ja: {
+        name: "TXTからYAMLへの変換",
+        description:
+          "プレーンテキストをYAMLリストまたは単一の複数行文字列に変換します。行を貼り付けるかUTF-8のTXTファイルを開き、YAMLをプレビューしてローカルでコピーまたはダウンロードできます。",
+      },
+      ko: {
+        name: "TXT를 YAML로 변환",
+        description:
+          "일반 텍스트를 YAML 목록 또는 여러 줄로 된 단일 문자열로 변환합니다. 줄을 붙여넣거나 UTF-8 TXT 파일을 열어 YAML을 미리 보고 로컬에서 복사하거나 다운로드하세요.",
+      },
+      ms: {
+        name: "Penukar TXT kepada YAML",
+        description:
+          "Tukar teks biasa kepada senarai YAML atau satu rentetan berbilang baris. Tampal baris atau buka fail TXT UTF-8, pratonton YAML dan salin atau muat turun secara setempat.",
+      },
+      nl: {
+        name: "TXT naar YAML-converter",
+        description:
+          "Zet platte tekst om in een YAML-lijst of één tekenreeks met meerdere regels. Plak regels of open een UTF-8-TXT-bestand, bekijk de YAML en kopieer of download deze lokaal.",
+      },
+      no: {
+        name: "TXT til YAML-konverterer",
+        description:
+          "Gjør ren tekst om til en YAML-liste eller én tekststreng over flere linjer. Lim inn linjer eller åpne en UTF-8-kodet TXT-fil, forhåndsvis YAML og kopier eller last den ned lokalt.",
+      },
+      pl: {
+        name: "Konwerter TXT na YAML",
+        description:
+          "Zamień zwykły tekst na listę YAML lub jeden wielowierszowy ciąg. Wklej tekst lub otwórz plik TXT w UTF-8, wyświetl podgląd i skopiuj albo pobierz wynik lokalnie.",
+      },
+      pt: {
+        name: "Conversor de TXT para YAML",
+        description:
+          "Transforme texto simples numa lista YAML ou numa única cadeia multilinha. Cole linhas ou abra um ficheiro TXT UTF-8, pré-visualize o YAML e copie-o ou descarregue-o localmente.",
+      },
+      ru: {
+        name: "Конвертер TXT в YAML",
+        description:
+          "Преобразуйте текст в список YAML или одну многострочную строку. Вставьте текст или откройте TXT в UTF-8, просмотрите YAML и скопируйте или скачайте результат локально.",
+      },
+      sv: {
+        name: "TXT till YAML-konverterare",
+        description:
+          "Omvandla ren text till en YAML-lista eller en enda sträng över flera rader. Klistra in rader eller öppna en UTF-8-kodad TXT-fil, förhandsgranska YAML och kopiera eller ladda ned den lokalt.",
+      },
+      th: {
+        name: "ตัวแปลง TXT เป็น YAML",
+        description:
+          "แปลงข้อความธรรมดาเป็นรายการ YAML หรือสตริงหลายบรรทัดหนึ่งค่า วางข้อความหรือเปิดไฟล์ TXT แบบ UTF-8 ดูตัวอย่าง YAML แล้วคัดลอกหรือดาวน์โหลดลงเครื่อง",
+      },
+      tr: {
+        name: "TXT YAML Dönüştürücü",
+        description:
+          "Düz metni YAML listesine veya tek bir çok satırlı dizeye dönüştürün. Satırları yapıştırın veya UTF-8 TXT dosyası açın, YAML’ı önizleyip yerel olarak kopyalayın ya da indirin.",
+      },
+      vi: {
+        name: "Chuyển đổi TXT sang YAML",
+        description:
+          "Chuyển văn bản thuần thành danh sách YAML hoặc một chuỗi nhiều dòng. Dán các dòng hoặc mở tệp TXT UTF-8, xem trước YAML rồi sao chép hoặc tải xuống tại máy.",
+      },
+      "zh-CN": {
+        name: "TXT 转 YAML 转换器",
+        description:
+          "将纯文本转换为 YAML 列表或单个多行字符串。粘贴文本行或打开 UTF-8 TXT 文件，预览 YAML，然后在本地复制或下载。",
+      },
+      "zh-TW": {
+        name: "TXT 轉 YAML 轉換器",
+        description:
+          "將純文字轉成 YAML 清單或單一多行字串。貼上文字行或開啟 UTF-8 TXT 檔案，預覽 YAML，然後在本機複製或下載。",
+      },
+    },
+  },
+  {
     slug: "type-scale-calculator",
     category: "web",
     icon: "a-large-small",

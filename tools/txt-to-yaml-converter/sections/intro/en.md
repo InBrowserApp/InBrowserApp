@@ -18,4 +18,4 @@ Choose the single string option for an email template, release notes or a paragr
 
 ## What if my text already has keys?
 
-This tool treats every line as data. It does not infer a configuration structure from punctuation. To preserve existing keys and values, use the [JSON to YAML converter](../json-to-yaml-converter/), [TOML to YAML converter](../toml-to-yaml-converter/) or [.env converter](../env-converter/).
+This tool treats every line as data. It does not infer a configuration structure from punctuation. To preserve existing keys and values, use the [JSON to YAML converter](/tools/json-to-yaml-converter/), [TOML to YAML converter](/tools/toml-to-yaml-converter/) or [.env converter](/tools/env-converter/).

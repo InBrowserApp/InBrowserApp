@@ -18,4 +18,4 @@ Chọn tùy chọn một chuỗi cho mẫu email, ghi chú phát hành hoặc m�
 
 ## Nếu văn bản đã có khóa thì sao?
 
-Công cụ này coi mỗi dòng là dữ liệu và không suy ra cấu trúc cấu hình từ dấu câu. Để giữ các khóa và giá trị hiện có, hãy dùng [công cụ chuyển JSON sang YAML](../json-to-yaml-converter/), [công cụ chuyển TOML sang YAML](../toml-to-yaml-converter/) hoặc [công cụ chuyển .env](../env-converter/).
+Công cụ này coi mỗi dòng là dữ liệu và không suy ra cấu trúc cấu hình từ dấu câu. Để giữ các khóa và giá trị hiện có, hãy dùng [công cụ chuyển JSON sang YAML](/vi/tools/json-to-yaml-converter/), [công cụ chuyển TOML sang YAML](/vi/tools/toml-to-yaml-converter/) hoặc [công cụ chuyển .env](/vi/tools/env-converter/).

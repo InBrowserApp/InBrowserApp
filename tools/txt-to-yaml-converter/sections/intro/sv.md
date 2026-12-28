@@ -18,4 +18,4 @@ Välj alternativet för en enda sträng för en e-postmall, versionsinformation 
 
 ## Vad händer om min text redan har nycklar?
 
-Verktyget behandlar varje rad som data. Det härleder inte en konfigurationsstruktur från skiljetecken. För att bevara befintliga nycklar och värden kan du använda [JSON till YAML-konverteraren](../json-to-yaml-converter/), [TOML till YAML-konverteraren](../toml-to-yaml-converter/) eller [.env-konverteraren](../env-converter/).
+Verktyget behandlar varje rad som data. Det härleder inte en konfigurationsstruktur från skiljetecken. För att bevara befintliga nycklar och värden kan du använda [JSON till YAML-konverteraren](/sv/tools/json-to-yaml-converter/), [TOML till YAML-konverteraren](/sv/tools/toml-to-yaml-converter/) eller [.env-konverteraren](/sv/tools/env-converter/).

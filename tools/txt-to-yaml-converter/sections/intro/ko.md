@@ -18,4 +18,4 @@ YAML 리더는 다음과 같은 세 문자열로 읽습니다. `["001", "true", 
 
 ## 텍스트에 이미 키가 있다면?
 
-이 도구는 모든 줄을 데이터로 취급하며 문장 부호에서 설정 구조를 추론하지 않습니다. 기존 키와 값을 보존하려면 다음을 사용하세요. [JSON을 YAML로 변환](../json-to-yaml-converter/), [TOML을 YAML로 변환](../toml-to-yaml-converter/) 또는 [.env 변환기](../env-converter/).
+이 도구는 모든 줄을 데이터로 취급하며 문장 부호에서 설정 구조를 추론하지 않습니다. 기존 키와 값을 보존하려면 다음을 사용하세요. [JSON을 YAML로 변환](/ko/tools/json-to-yaml-converter/), [TOML을 YAML로 변환](/ko/tools/toml-to-yaml-converter/) 또는 [.env 변환기](/ko/tools/env-converter/).

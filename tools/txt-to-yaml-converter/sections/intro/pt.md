@@ -18,4 +18,4 @@ Escolha a opção de cadeia única para um modelo de email, notas de lançamento
 
 ## E se o meu texto já tiver chaves?
 
-Esta ferramenta trata cada linha como dados. Não deduz uma estrutura de configuração a partir da pontuação. Para preservar as chaves e os valores existentes, use o [conversor de JSON para YAML](../json-to-yaml-converter/), o [conversor de TOML para YAML](../toml-to-yaml-converter/) ou o [conversor de .env](../env-converter/).
+Esta ferramenta trata cada linha como dados. Não deduz uma estrutura de configuração a partir da pontuação. Para preservar as chaves e os valores existentes, use o [conversor de JSON para YAML](/pt/tools/json-to-yaml-converter/), o [conversor de TOML para YAML](/pt/tools/toml-to-yaml-converter/) ou o [conversor de .env](/pt/tools/env-converter/).

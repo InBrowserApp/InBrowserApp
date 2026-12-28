@@ -18,4 +18,4 @@ Pilih pilihan satu rentetan untuk templat e-mel, nota keluaran atau perenggan. S
 
 ## Bagaimana jika teks sudah mempunyai kunci?
 
-Alat ini menganggap setiap baris sebagai data dan tidak menyimpulkan struktur konfigurasi daripada tanda baca. Untuk mengekalkan kunci dan nilai sedia ada, gunakan [penukar JSON kepada YAML](../json-to-yaml-converter/), [penukar TOML kepada YAML](../toml-to-yaml-converter/) atau [penukar .env](../env-converter/).
+Alat ini menganggap setiap baris sebagai data dan tidak menyimpulkan struktur konfigurasi daripada tanda baca. Untuk mengekalkan kunci dan nilai sedia ada, gunakan [penukar JSON kepada YAML](/ms/tools/json-to-yaml-converter/), [penukar TOML kepada YAML](/ms/tools/toml-to-yaml-converter/) atau [penukar .env](/ms/tools/env-converter/).

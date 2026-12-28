@@ -18,4 +18,4 @@ Kies de optie voor één tekenreeks voor een e-mailsjabloon, releaseopmerkingen 
 
 ## Wat als mijn tekst al sleutels bevat?
 
-Deze tool behandelt elke regel als gegevens. Hij leidt geen configuratiestructuur af uit leestekens. Gebruik de [JSON naar YAML-converter](../json-to-yaml-converter/), de [TOML naar YAML-converter](../toml-to-yaml-converter/) of de [.env-converter](../env-converter/) om bestaande sleutels en waarden te behouden.
+Deze tool behandelt elke regel als gegevens. Hij leidt geen configuratiestructuur af uit leestekens. Gebruik de [JSON naar YAML-converter](/nl/tools/json-to-yaml-converter/), de [TOML naar YAML-converter](/nl/tools/toml-to-yaml-converter/) of de [.env-converter](/nl/tools/env-converter/) om bestaande sleutels en waarden te behouden.
