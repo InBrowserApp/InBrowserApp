@@ -28,27 +28,27 @@ type Plan = ReturnType<typeof example>
 export type Field = keyof Plan
 type Errors = Partial<Record<Field, "positive" | "negative" | "invalid">>
 
+export function isOptional(key: Field) {
+  return key === "base" || key === "bed" || key === "waste"
+}
+
 // Leave enough precision for products of 12-digit inputs at whole-paver boundaries.
 const D = Decimal.clone({ precision: 96 })
 export function estimate(plan: Plan, system: System, lang: string) {
   const errors: Errors = {}
   function read(key: Field) {
     const text = plan[key].trim()
-    const optional = key === "base" || key === "bed" || key === "waste"
+    const optional = isOptional(key)
     if (!text) return optional ? new D(0) : undefined
     const parsed =
-      text.length > 48
+      text.length > 48 || text.replace(/[^\p{Nd}]/gu, "").length > 12
         ? null
         : parseDecimalText(
-            text.replace(/[０-９．]/g, (c) => c.normalize("NFKC")),
+            text.replace(/[０-９．，]/g, (c) => c.normalize("NFKC")),
             lang,
             { allowGrouping: false }
           )
-    if (
-      parsed?.kind !== "valid" ||
-      /[eE]/.test(parsed.value) ||
-      parsed.value.replace(/\D/g, "").length > 12
-    ) {
+    if (parsed?.kind !== "valid" || /[eE]/.test(parsed.value)) {
       errors[key] = "invalid"
       return
     }

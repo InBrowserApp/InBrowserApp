@@ -3,7 +3,13 @@ import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { Label } from "@workspace/ui/components/ui/label"
-import { estimate, example, type Field, type System } from "./core/pavers"
+import {
+  estimate,
+  example,
+  isOptional,
+  type Field,
+  type System,
+} from "./core/pavers"
 import type english from "./messages/en.json"
 
 export type Messages = typeof english
@@ -46,6 +52,8 @@ export default function PaverCalculator({
   function field(key: Field, suffix: string) {
     const error = errors[key]
     const name = id + key
+    const optional = isOptional(key)
+    const hint = key === "long" || key === "short" ? id + "hint" : undefined
     return (
       <div className="grid min-w-0 gap-2">
         <Label htmlFor={name} className="block leading-snug">
@@ -58,13 +66,18 @@ export default function PaverCalculator({
           autoComplete="off"
           inputMode="decimal"
           value={plan[key]}
-          placeholder={
-            key === "base" || key === "bed" || key === "waste" ? "0" : undefined
-          }
+          required={!optional}
+          placeholder={optional ? "0" : undefined}
           aria-invalid={!!error}
-          aria-describedby={error ? name + "error" : undefined}
+          aria-describedby={error ? name + "error" : hint}
           onChange={(e) =>
-            setPlans({ ...plans, [system]: { ...plan, [key]: e.target.value } })
+            setPlans({
+              ...plans,
+              [system]: {
+                ...plan,
+                [key]: e.target.value.replace(/\p{Bidi_Control}/gu, ""),
+              },
+            })
           }
         />
         {error && (
@@ -111,7 +124,9 @@ export default function PaverCalculator({
         </div>
         <div className="grid gap-1 border-t pt-4">
           <h2 className="font-medium">{m.pavers}</h2>
-          <p className="text-sm text-muted-foreground">{m.hint}</p>
+          <p id={id + "hint"} className="text-sm text-muted-foreground">
+            {m.hint}
+          </p>
         </div>
         <div className={pairs}>
           {field("long", unit)}
@@ -133,10 +148,12 @@ export default function PaverCalculator({
         </Button>
       </fieldset>
       <div className="grid min-w-0 gap-4 rounded-xl border bg-muted/30 p-4 sm:p-5">
-        <dl aria-live="polite" className="grid gap-4 tabular-nums">
+        <dl className="grid gap-4 tabular-nums">
           {rows.map((key, i) => (
             <div
               key={key}
+              aria-live={i ? undefined : "polite"}
+              aria-atomic={!i}
               className={
                 i
                   ? "flex flex-wrap items-center justify-between gap-2 border-t pt-4"

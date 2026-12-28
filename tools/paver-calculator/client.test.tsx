@@ -85,3 +85,24 @@ test("keeps unit systems independent and suppresses stale estimates", () => {
   expect(screen.getByText("1,100")).toBeTruthy()
   expect(button(m.copy)).toHaveProperty("disabled", false)
 })
+test("counts only typed digits and associates the joint guidance with required sizes", () => {
+  expect(calc({ length: ".123456789012" }).result?.order).toBe("28")
+  expect(calc({ width: "２，５" }, "de").result?.order).toBe("688")
+  render(<PaverCalculator lang="he" messages={m} />)
+  const inputs = screen.getAllByRole("textbox")
+  expect(inputs.map((input) => input.hasAttribute("required"))).toEqual([
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+  ])
+  for (const input of inputs.slice(2, 4))
+    expect(input.getAttribute("aria-describedby")).toBe(
+      screen.getByText(m.hint).id
+    )
+  fireEvent.change(inputs[0]!, { target: { value: "1\u202E23" } })
+  expect(inputs[0]).toHaveProperty("value", "123")
+})
