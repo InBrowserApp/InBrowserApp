@@ -1,0 +1,4 @@
+{
+  "name": "Word Tracked Changes Extractor",
+  "description": "Extract tracked changes from a Word DOCX file. Search inserted, deleted and moved text by reviewer and export revisions to CSV without uploading your document."
+}

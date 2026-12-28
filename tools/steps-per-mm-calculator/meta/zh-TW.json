@@ -1,0 +1,4 @@
+{
+  "name": "每毫米步數計算機",
+  "description": "計算 3D 印表機或 CNC 軸的步進馬達每毫米步數及 Klipper rotation_distance。可使用皮帶節距與皮帶輪齒數或導螺桿尺寸。"
+}

@@ -1,0 +1,23 @@
+{
+  "inputs": "Fahrer und Leistung",
+  "weight": "Fahrergewicht",
+  "unit": "Gewichtseinheit",
+  "hint": "Ohne Fahrrad und Ausrüstung.",
+  "power": "Leistung in Watt",
+  "powerHint": "FTP oder Durchschnittsleistung einer bestimmten Belastung verwenden.",
+  "target": "W/kg-Ziel (optional)",
+  "weightError": "Geben Sie ein Fahrergewicht größer als null ein.",
+  "powerError": "Geben Sie null oder eine positive Wattzahl ein.",
+  "targetError": "Geben Sie ein positives W/kg-Ziel ein oder lassen Sie das Feld leer.",
+  "empty": "Geben Sie das Fahrergewicht und entweder Watt oder ein W/kg-Ziel ein.",
+  "ratio": "Leistungsgewicht",
+  "required": "Leistung für das Ziel",
+  "below": "Zusätzlich benötigte Leistung",
+  "above": "Leistung über dem Ziel",
+  "met": "Ziel erreicht",
+  "example": "Beispiel laden",
+  "clear": "Leeren",
+  "copy": "Zusammenfassung kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

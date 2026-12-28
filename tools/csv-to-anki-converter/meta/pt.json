@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de CSV para Anki",
+  "description": "Transforme um CSV ou duas colunas de planilha em um baralho Anki (.apkg). Veja frente e verso de cada cartão e baixe o baralho localmente."
+}

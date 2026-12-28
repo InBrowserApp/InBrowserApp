@@ -1,0 +1,23 @@
+{
+  "chooseFile": "選擇 export.xml",
+  "changeFile": "更換檔案",
+  "dropHint": "解壓縮 Apple 健康匯出檔後，將 export.xml 拖放至此",
+  "privacy": "健康資料留在此瀏覽器中。",
+  "example": "試用範例資料",
+  "clear": "清除",
+  "download": "下載 CSV",
+  "busy": "正在讀取紀錄…大型匯出檔可能需要數分鐘。",
+  "error": "無法讀取檔案，請試用本機的 export.xml。",
+  "large": "請選擇不超過 2 GiB、最多 1,000 種紀錄類型的匯出檔。",
+  "invalid": "請選擇完整的 UTF-8 Apple 健康 export.xml；不支援臨床文件 export_cda.xml。",
+  "zip": "請先解壓縮，再選擇 Apple Health 資料夾內的 export.xml。",
+  "empty": "找不到健康紀錄；體能訓練與活動摘要不同於測量資料。",
+  "total": "紀錄",
+  "preview": "預覽前 10 列；CSV 包含所有選取的紀錄。",
+  "date": "開始日期",
+  "source": "來源",
+  "value": "數值與單位",
+  "type": "紀錄類型",
+  "all": "所有類型",
+  "note": "每筆紀錄一列。不同來源的數值可能重疊；不含體能訓練及活動摘要。"
+}

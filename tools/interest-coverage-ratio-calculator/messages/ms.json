@@ -1,0 +1,22 @@
+{
+  "inputs": "Penyata pendapatan",
+  "ebit": "Pendapatan sebelum faedah dan cukai (EBIT)",
+  "interest": "Belanja faedah",
+  "target": "Sasaran liputan (×, pilihan)",
+  "hint": "Gunakan tempoh, mata wang dan skala yang sama. Masukkan faedah sebagai belanja positif dan kerugian dengan tanda negatif.",
+  "invalid": "Masukkan sehingga 15 digit tanpa pemisah ribu.",
+  "positive": "Masukkan nilai lebih besar daripada sifar.",
+  "zero": "Tanpa belanja faedah, nisbah tidak ditakrifkan.",
+  "results": "Liputan faedah",
+  "ratio": "Gandaan liputan faedah",
+  "required": "EBIT diperlukan untuk sasaran",
+  "surplus": "EBIT melebihi sasaran",
+  "shortfall": "Kekurangan EBIT",
+  "met": "EBIT tepat memenuhi sasaran.",
+  "empty": "Masukkan EBIT dan belanja faedah.",
+  "clear": "Kosongkan",
+  "example": "Muat contoh",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

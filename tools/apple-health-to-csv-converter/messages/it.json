@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Scegli export.xml",
+  "changeFile": "Cambia file",
+  "dropHint": "Decomprimi l’esportazione Salute di Apple e rilascia qui export.xml",
+  "privacy": "I dati sanitari rimangono in questo browser.",
+  "example": "Prova dati di esempio",
+  "clear": "Cancella",
+  "download": "Scarica CSV",
+  "busy": "Lettura record… Le esportazioni grandi possono richiedere diversi minuti.",
+  "error": "Impossibile leggere il file. Prova una copia locale di export.xml.",
+  "large": "Scegli un’esportazione fino a 2 GiB con al massimo 1000 tipi di record.",
+  "invalid": "Scegli un file export.xml completo di Salute di Apple in UTF-8. Il documento clinico export_cda.xml non è supportato.",
+  "zip": "Decomprimi prima l’archivio, poi scegli export.xml nella cartella Salute di Apple.",
+  "empty": "Nessun record sanitario trovato. Allenamenti e riepiloghi attività sono separati dalle misurazioni.",
+  "total": "Record",
+  "preview": "Anteprima delle prime 10 righe. Il CSV include tutti i record selezionati.",
+  "date": "Data iniziale",
+  "source": "Fonte",
+  "value": "Valore e unità",
+  "type": "Tipo di record",
+  "all": "Tutti i tipi",
+  "note": "Una riga per record. Valori di fonti diverse possono sovrapporsi. Allenamenti e riepiloghi attività sono esclusi."
+}

@@ -1,0 +1,23 @@
+{
+  "chord": "Longueur de la corde",
+  "height": "Hauteur de l’arc (flèche)",
+  "hint": "Mesurez la distance droite entre les extrémités, puis la distance perpendiculaire entre le milieu de cette ligne et l’arc.",
+  "unit": "Unité",
+  "unitHint": "Utilisez la même unité pour les deux mesures. Changer le libellé ne modifie pas les nombres.",
+  "minor": "Petit arc",
+  "major": "Grand arc",
+  "half": "Demi-cercle",
+  "radius": "Rayon",
+  "diameter": "Diamètre",
+  "length": "Longueur de l’arc",
+  "angle": "Angle au centre",
+  "area": "Aire du segment",
+  "invalid": "Saisissez un nombre positif sans séparateur de milliers.",
+  "empty": "Saisissez la longueur de la corde et la hauteur de l’arc.",
+  "range": "Ces mesures sont hors de la plage de calcul.",
+  "example": "Charger un exemple",
+  "clear": "Effacer",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "copyFailed": "Échec de la copie"
+}

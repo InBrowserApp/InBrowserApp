@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de colesterol e triglicerídeos",
+  "description": "Converta colesterol total, LDL, HDL e triglicerídeos entre mg/dL e mmol/L. Insira um valor ou um perfil lipídico completo e copie as duas unidades para cada resultado."
+}

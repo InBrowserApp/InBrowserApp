@@ -1,0 +1,4 @@
+{
+  "name": "SQL INSERT to CSV Converter",
+  "description": "Convert SQL INSERT statements to CSV without running a database. Paste multiple rows or open a .sql file, preview the columns and download CSV locally."
+}

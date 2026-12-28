@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur d’impulsion et de quantité de mouvement",
+  "description": "Calculez l’impulsion à partir de la masse et des vitesses signées ou de la force moyenne et du temps. Obtenez les quantités de mouvement initiale et finale et la force moyenne lors d’un rebond."
+}

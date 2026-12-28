@@ -1,0 +1,22 @@
+{
+  "oven": "Oven biasa",
+  "hint": "Gunakan suhu oven tanpa kipas. Isi salah satu kolom suhu.",
+  "temperature": "Suhu",
+  "start": "Waktu masak (menit)",
+  "end": "Hingga (menit, opsional)",
+  "clear": "Hapus",
+  "example": "Coba contoh",
+  "air": "Perkiraan setelan air fryer",
+  "duration": "Waktu masak",
+  "turn": "Kocok keranjang atau balik makanan bila perlu",
+  "after": "Setelah {time}",
+  "minutes": "{n} menit",
+  "check": "Periksa lebih awal. Patuhi batas pengaturan alat dan gunakan termometer makanan untuk memeriksa kematangan.",
+  "empty": "Masukkan suhu oven dan waktu memasak.",
+  "tempError": "Masukkan suhu antara {low} dan {high} dengan maksimal satu angka di belakang koma.",
+  "timeError": "Masukkan bilangan bulat antara 1 dan 180 menit.",
+  "orderError": "Waktu ini tidak boleh lebih singkat dari waktu pertama.",
+  "copy": "Salin setelan",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

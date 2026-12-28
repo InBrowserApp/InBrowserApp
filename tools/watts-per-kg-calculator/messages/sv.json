@@ -1,0 +1,23 @@
+{
+  "inputs": "Cyklist och effekt",
+  "weight": "Cyklistens vikt",
+  "unit": "Viktenhet",
+  "hint": "Räkna inte med cykel och utrustning.",
+  "power": "Effekt i watt",
+  "powerHint": "Använd FTP eller medeleffekten för en viss ansträngning.",
+  "target": "Mål i W/kg (valfritt)",
+  "weightError": "Ange en vikt större än noll.",
+  "powerError": "Ange noll eller ett positivt antal watt.",
+  "targetError": "Ange ett positivt W/kg-mål eller lämna fältet tomt.",
+  "empty": "Ange cyklistens vikt och antingen watt eller ett W/kg-mål.",
+  "ratio": "Effekt i förhållande till vikt",
+  "required": "Effekt för målet",
+  "below": "Ytterligare effekt som krävs",
+  "above": "Effekt över målet",
+  "met": "Målet uppnått",
+  "example": "Ladda exempel",
+  "clear": "Rensa",
+  "copy": "Kopiera sammanfattning",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

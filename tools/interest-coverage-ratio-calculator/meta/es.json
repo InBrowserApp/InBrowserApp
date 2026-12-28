@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de cobertura de intereses",
+  "description": "Calcula la cobertura de intereses a partir del EBIT y los gastos por intereses. Consulta el EBIT necesario para un objetivo y el excedente o déficit."
+}

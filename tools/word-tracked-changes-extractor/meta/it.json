@@ -1,0 +1,4 @@
+{
+  "name": "Esportare le revisioni di Word",
+  "description": "Estrai le revisioni da un documento Word DOCX. Filtra il testo inserito, eliminato o spostato per autore ed esportalo in CSV senza caricare il file online."
+}

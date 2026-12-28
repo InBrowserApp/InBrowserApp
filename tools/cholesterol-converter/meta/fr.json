@@ -1,0 +1,4 @@
+{
+  "name": "Convertisseur de cholestérol et de triglycérides",
+  "description": "Convertissez le cholestérol total, le LDL, le HDL et les triglycérides entre mg/dL et mmol/L. Saisissez une valeur ou un bilan lipidique complet et copiez les deux unités pour chaque résultat."
+}

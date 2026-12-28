@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ chuyển đổi cholesterol và triglycerid",
+  "description": "Chuyển đổi cholesterol toàn phần, LDL, HDL và triglycerid giữa mg/dL và mmol/L. Nhập một giá trị hoặc toàn bộ kết quả xét nghiệm lipid và sao chép kết quả theo cả hai đơn vị."
+}

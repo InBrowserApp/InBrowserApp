@@ -1,0 +1,22 @@
+{
+  "oven": "Four traditionnel",
+  "hint": "Utilisez la chaleur statique, sans ventilation. Saisissez la température en °C ou en °F.",
+  "temperature": "Température",
+  "start": "Cuisson (min)",
+  "end": "Jusqu’à (min, facultatif)",
+  "clear": "Effacer",
+  "example": "Voir un exemple",
+  "air": "Estimation pour l’air fryer",
+  "duration": "Temps de cuisson",
+  "turn": "Secouer ou retourner si nécessaire",
+  "after": "Au bout de {time}",
+  "minutes": "{n} min",
+  "check": "Surveillez la cuisson assez tôt. Respectez les limites de l’appareil et vérifiez la température à cœur avec une sonde de cuisson.",
+  "empty": "Indiquez la température du four et le temps de cuisson.",
+  "tempError": "Saisissez une température entre {low} et {high} avec une décimale au maximum.",
+  "timeError": "Indiquez un nombre entier de minutes de 1 à 180.",
+  "orderError": "La seconde durée doit être au moins égale à la première.",
+  "copy": "Copier les réglages",
+  "copied": "Réglages copiés",
+  "failed": "Échec de la copie"
+}

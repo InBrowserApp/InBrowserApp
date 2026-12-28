@@ -283,6 +283,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "app-icon-generator",
   },
   {
+    category: "spreadsheet",
+    name: "Konverter Apple Helse til CSV",
+    slug: "apple-health-to-csv-converter",
+  },
+  {
     category: "finance",
     name: "APY-kalkulator",
     slug: "apy-calculator",
@@ -293,6 +298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aquarium-water-change-calculator",
   },
   {
+    category: "math",
+    name: "Beregn radiusen til en sirkelbue",
+    slug: "arc-radius-calculator",
+  },
+  {
     category: "developer",
     name: "Arkivviser",
     slug: "archive-viewer",
@@ -301,6 +311,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Arealkalkulator",
     slug: "area-calculator",
+  },
+  {
+    category: "science",
+    name: "Beregn arealtreghetsmoment",
+    slug: "area-moment-of-inertia-calculator",
   },
   {
     category: "crypto",
@@ -918,6 +933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bulk-qr-code-generator",
   },
   {
+    category: "science",
+    name: "Beregn oppdrift",
+    slug: "buoyancy-calculator",
+  },
+  {
     category: "video",
     name: "Brenn inn undertekster i video",
     slug: "burn-subtitles-into-video",
@@ -1196,6 +1216,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "Chmod-kalkulator",
     slug: "chmod-calculator",
+  },
+  {
+    category: "science",
+    name: "Omregner for kolesterol og triglyserider",
+    slug: "cholesterol-converter",
   },
   {
     category: "music",
@@ -1658,6 +1683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-aiken-converter",
   },
   {
+    category: "spreadsheet",
+    name: "CSV til Anki",
+    slug: "csv-to-anki-converter",
+  },
+  {
     category: "geo",
     name: "Omformer fra CSV til GPX",
     slug: "csv-to-gpx-converter",
@@ -1786,6 +1816,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "Kappoptimalisering for plater",
     slug: "cut-list-optimizer",
+  },
+  {
+    category: "math",
+    name: "Sykkelwatt og fart",
+    slug: "cycling-power-calculator",
   },
   {
     category: "math",
@@ -2283,6 +2318,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "engine-displacement-calculator",
   },
   {
+    category: "finance",
+    name: "Beregn selskapsverdi",
+    slug: "enterprise-value-calculator",
+  },
+  {
     category: "developer",
     name: ".env-konverterer",
     slug: "env-converter",
@@ -2431,6 +2471,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "EXIF-viser",
     slug: "exif-viewer",
+  },
+  {
+    category: "math",
+    name: "Beregn forventningsverdi",
+    slug: "expected-value-calculator",
   },
   {
     category: "finance",
@@ -2933,9 +2978,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "google-keep-to-markdown",
   },
   {
+    category: "geo",
+    name: "Konverter Google Maps-tidslinje til GPX",
+    slug: "google-maps-timeline-to-gpx-converter",
+  },
+  {
     category: "web",
     name: "Validering av Google Shopping-feed",
     slug: "google-shopping-feed-validator",
+  },
+  {
+    category: "finance",
+    name: "Gordons vekstmodell",
+    slug: "gordon-growth-model-calculator",
   },
   {
     category: "math",
@@ -3529,6 +3584,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Impuls og bevegelsesmengde",
+    slug: "impulse-and-momentum-calculator",
+  },
+  {
+    category: "science",
     name: "Skråplankalkulator",
     slug: "inclined-plane-calculator",
   },
@@ -3541,6 +3601,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "Konverter Intel HEX og S-record til BIN",
     slug: "intel-hex-to-bin",
+  },
+  {
+    category: "finance",
+    name: "Rentedekningsgrad-kalkulator",
+    slug: "interest-coverage-ratio-calculator",
   },
   {
     category: "pdf",
@@ -3856,6 +3921,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "JSON → YAML-omformer",
     slug: "json-to-yaml-converter",
+  },
+  {
+    category: "developer",
+    name: "Kontroll av JSON-oversettelser",
+    slug: "json-translation-checker",
   },
   {
     category: "json",
@@ -5063,6 +5133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "oven-temperature-converter",
   },
   {
+    category: "math",
+    name: "Regn om tid og temperatur fra stekeovn til airfryer",
+    slug: "oven-to-air-fryer-converter",
+  },
+  {
     category: "finance",
     name: "Beregn overtidslønn",
     slug: "overtime-pay-calculator",
@@ -5106,6 +5181,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "crypto",
     name: "Passordstyrke-sjekk",
     slug: "password-strength-checker",
+  },
+  {
+    category: "math",
+    name: "Belegningsstein-kalkulator",
+    slug: "paver-calculator",
   },
   {
     category: "finance",
@@ -6413,6 +6493,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scrypt-key-derivation",
   },
   {
+    category: "image",
+    name: "Lag sømløs tekstur",
+    slug: "seamless-texture-maker",
+  },
+  {
     category: "random",
     name: "Secret Santa-generator",
     slug: "secret-santa-generator",
@@ -6633,6 +6718,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sms-character-counter",
   },
   {
+    category: "science",
+    name: "Snells lov-kalkulator",
+    slug: "snells-law-calculator",
+  },
+  {
     category: "math",
     name: "Jordkalkulator",
     slug: "soil-calculator",
@@ -6733,6 +6823,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sql-in-clause-generator",
   },
   {
+    category: "spreadsheet",
+    name: "Konverter SQL INSERT til CSV",
+    slug: "sql-insert-to-csv-converter",
+  },
+  {
     category: "developer",
     name: "SQLite til SQL-dump",
     slug: "sqlite-to-sql",
@@ -6801,6 +6896,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "STEP-viser",
     slug: "step-viewer",
+  },
+  {
+    category: "3d-cad",
+    name: "Beregn steg per mm",
+    slug: "steps-per-mm-calculator",
   },
   {
     category: "math",
@@ -6929,6 +7029,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Overflateareal-kalkulator",
+    slug: "surface-area-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator for utvalgsstørrelse i spørreundersøkelser",
     slug: "survey-sample-size-calculator",
   },
@@ -7026,6 +7131,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "TCX-viser med GPX-eksport",
     slug: "tcx-viewer",
+  },
+  {
+    category: "spreadsheet",
+    name: "Konverter Telegram-chat til CSV",
+    slug: "telegram-chat-to-csv-converter",
   },
   {
     category: "science",
@@ -7713,6 +7823,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "waterfall-chart-maker",
   },
   {
+    category: "math",
+    name: "Watt per kilo-kalkulator for sykling",
+    slug: "watts-per-kg-calculator",
+  },
+  {
     category: "science",
     name: "Omregning fra watt til ampere",
     slug: "watts-to-amps-calculator",
@@ -7851,6 +7966,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "Fyll ut en Word-mal med CSV",
     slug: "word-template-filler",
+  },
+  {
+    category: "document",
+    name: "Eksporter sporede endringer fra Word",
+    slug: "word-tracked-changes-extractor",
   },
   {
     category: "time",

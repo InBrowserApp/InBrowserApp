@@ -1,0 +1,4 @@
+{
+  "name": "mm당 스텝 수 계산기",
+  "description": "3D 프린터 또는 CNC 축의 스테퍼 모터 mm당 스텝 수와 Klipper rotation_distance를 계산합니다. 벨트 피치와 풀리 이 수 또는 리드 스크루 치수를 사용합니다."
+}

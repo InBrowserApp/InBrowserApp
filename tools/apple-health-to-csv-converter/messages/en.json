@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Choose export.xml",
+  "changeFile": "Change file",
+  "dropHint": "Unzip the Apple Health export and drop export.xml here",
+  "privacy": "Your health data stays in this browser.",
+  "example": "Try sample data",
+  "clear": "Clear",
+  "download": "Download CSV",
+  "busy": "Reading records… Large exports can take several minutes.",
+  "error": "Could not read this file. Try a local copy of export.xml.",
+  "large": "Choose an export up to 2 GiB with at most 1000 record types.",
+  "invalid": "Choose a complete UTF-8 Apple Health export.xml file. The clinical document export_cda.xml is not supported.",
+  "zip": "Unzip the archive first, then choose export.xml inside the Apple Health folder.",
+  "empty": "No health records found. Workouts and activity summaries are separate from measurements.",
+  "total": "Records",
+  "preview": "Preview of the first 10 rows. The CSV includes all selected records.",
+  "date": "Start date",
+  "source": "Source",
+  "value": "Value and unit",
+  "type": "Record type",
+  "all": "All types",
+  "note": "One row per record. Values from different sources can overlap. Workouts and activity summaries are excluded."
+}

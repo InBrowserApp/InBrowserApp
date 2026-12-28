@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de la loi de Snell-Descartes",
+  "description": "Calculez l’angle de réfraction et l’angle critique entre deux milieux. Modifiez les indices ou l’angle d’incidence pour voir quand se produit la réflexion totale interne."
+}

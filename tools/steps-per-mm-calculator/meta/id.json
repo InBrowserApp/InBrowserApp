@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Langkah per mm",
+  "description": "Hitung langkah motor stepper per milimeter dan rotation_distance Klipper untuk sumbu printer 3D atau CNC. Gunakan pitch sabuk dan jumlah gigi puli atau dimensi sekrup penggerak."
+}

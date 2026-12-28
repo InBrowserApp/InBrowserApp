@@ -1,0 +1,22 @@
+{
+  "oven": "Ugn med över- och undervärme",
+  "hint": "Använd inställningen utan varmluft. Ange temperaturen i °C eller °F.",
+  "temperature": "Temperatur",
+  "start": "Tillagningstid (min)",
+  "end": "Upp till (min, valfritt)",
+  "clear": "Rensa",
+  "example": "Prova ett exempel",
+  "air": "Riktvärden för airfryer",
+  "duration": "Tillagningstid",
+  "turn": "Skaka korgen eller vänd maten vid behov",
+  "after": "Efter {time}",
+  "minutes": "{n} min",
+  "check": "Titta till maten i god tid. Följ anvisningarna för din modell och kontrollera innertemperaturen med en stektermometer.",
+  "empty": "Ange ugnstemperatur och tillagningstid.",
+  "tempError": "Ange en temperatur mellan {low} och {high} med högst en decimal.",
+  "timeError": "Ange ett helt antal minuter från 1 till 180.",
+  "orderError": "Den andra tiden ska vara minst lika lång som den första.",
+  "copy": "Kopiera inställningar",
+  "copied": "Kopierat",
+  "failed": "Det gick inte att kopiera"
+}

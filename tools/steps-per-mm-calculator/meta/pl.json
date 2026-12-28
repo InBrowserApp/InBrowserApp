@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator kroków na milimetr",
+  "description": "Oblicz liczbę kroków silnika na milimetr i wartość rotation_distance dla Klippera dla osi drukarki 3D lub maszyny CNC na podstawie podziałki paska i liczby zębów koła albo wymiarów śruby pociągowej."
+}

@@ -1,0 +1,22 @@
+{
+  "inputs": "Resultatenrekening",
+  "ebit": "Winst vóór rente en belasting (EBIT)",
+  "interest": "Rentelasten",
+  "target": "Doeldekking (×, optioneel)",
+  "hint": "Gebruik dezelfde periode, valuta en schaal. Vul rente in als positieve kosten en verlies met een minteken.",
+  "invalid": "Vul maximaal 15 cijfers in zonder duizendtalscheiding.",
+  "positive": "Vul een waarde groter dan nul in.",
+  "zero": "Zonder rentelasten is de ratio niet gedefinieerd.",
+  "results": "Rentedekking",
+  "ratio": "Rentedekkingsgraad",
+  "required": "Benodigde EBIT voor doel",
+  "surplus": "EBIT boven doel",
+  "shortfall": "EBIT-tekort",
+  "met": "EBIT bereikt het doel precies.",
+  "empty": "Vul EBIT en rentelasten in.",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

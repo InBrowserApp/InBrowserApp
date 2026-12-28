@@ -1,0 +1,22 @@
+{
+  "oven": "Ketuhar biasa",
+  "hint": "Gunakan suhu tanpa kipas. Isi salah satu ruangan suhu.",
+  "temperature": "Suhu",
+  "start": "Masa memasak (minit)",
+  "end": "Hingga (minit, pilihan)",
+  "clear": "Kosongkan",
+  "example": "Cuba contoh",
+  "air": "Anggaran tetapan air fryer",
+  "duration": "Masa memasak",
+  "turn": "Goncang bakul atau balikkan makanan jika perlu",
+  "after": "Selepas {time}",
+  "minutes": "{n} minit",
+  "check": "Periksa makanan lebih awal. Patuhi had tetapan alat dan gunakan termometer makanan untuk memastikan bahagian dalamnya masak.",
+  "empty": "Masukkan suhu ketuhar dan masa memasak.",
+  "tempError": "Masukkan suhu antara {low} hingga {high} dengan maksimum satu tempat perpuluhan.",
+  "timeError": "Masukkan bilangan minit dalam nombor bulat dari 1 hingga 180.",
+  "orderError": "Masukkan masa yang sama atau lebih lama daripada masa pertama.",
+  "copy": "Salin tetapan",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Comprobador de traducciones JSON",
+  "description": "Compara dos archivos de idioma JSON para detectar claves ausentes o adicionales, traducciones vacías, cambios de tipo y marcadores de posición diferentes. Comprueba tus archivos i18n localmente en el navegador."
+}

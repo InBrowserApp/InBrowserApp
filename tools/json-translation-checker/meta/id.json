@@ -1,0 +1,4 @@
+{
+  "name": "Pemeriksa Terjemahan JSON",
+  "description": "Bandingkan dua file bahasa JSON untuk menemukan kunci yang hilang atau tambahan, terjemahan kosong, perubahan tipe, dan placeholder yang tidak cocok. Periksa file i18n secara lokal di browser."
+}

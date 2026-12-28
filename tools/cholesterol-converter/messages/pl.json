@@ -1,0 +1,14 @@
+{
+  "hint": "Wpisz każdy wynik w jednostce podanej na wyniku badania.",
+  "total": "Cholesterol całkowity",
+  "ldl": "Cholesterol LDL",
+  "hdl": "Cholesterol HDL",
+  "tg": "Trójglicerydy",
+  "example": "Wypróbuj przykład",
+  "clear": "Wyczyść",
+  "error": "Wpisz liczbę od 0 do 99999 z maksymalnie czterema miejscami po przecinku.",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "copyFailed": "Nie udało się skopiować",
+  "note": "Przeliczone wartości są zaokrąglane. Dla trójglicerydów stosuje się inny współczynnik przeliczeniowy."
+}

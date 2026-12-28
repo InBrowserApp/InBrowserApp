@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Model Pertumbuhan Gordon",
+  "description": "Perkirakan nilai intrinsik per saham dengan model diskonto dividen pertumbuhan konstan. Gunakan dividen tahunan terakhir atau berikutnya dan bandingkan dengan harga pasar."
+}

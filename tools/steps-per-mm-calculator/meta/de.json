@@ -1,0 +1,4 @@
+{
+  "name": "Schritte pro mm berechnen",
+  "description": "Berechne die Schritte eines Schrittmotors pro Millimeter und die Klipper rotation_distance für eine 3D-Drucker- oder CNC-Achse anhand von Riementeilung und Riemenscheibe oder Gewindespindelmaßen."
+}

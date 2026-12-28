@@ -283,6 +283,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "app-icon-generator",
   },
   {
+    category: "spreadsheet",
+    name: "แปลงข้อมูลสุขภาพ Apple เป็น CSV",
+    slug: "apple-health-to-csv-converter",
+  },
+  {
     category: "finance",
     name: "เครื่องคำนวณ APY",
     slug: "apy-calculator",
@@ -293,6 +298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aquarium-water-change-calculator",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณรัศมีส่วนโค้ง",
+    slug: "arc-radius-calculator",
+  },
+  {
     category: "developer",
     name: "โปรแกรมดูไฟล์อาร์ไคฟ์",
     slug: "archive-viewer",
@@ -301,6 +311,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "เครื่องคำนวณพื้นที่",
     slug: "area-calculator",
+  },
+  {
+    category: "science",
+    name: "เครื่องคำนวณโมเมนต์ความเฉื่อยของพื้นที่",
+    slug: "area-moment-of-inertia-calculator",
   },
   {
     category: "crypto",
@@ -918,6 +933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bulk-qr-code-generator",
   },
   {
+    category: "science",
+    name: "เครื่องคำนวณแรงลอยตัว",
+    slug: "buoyancy-calculator",
+  },
+  {
     category: "video",
     name: "ฝังคำบรรยายลงในวิดีโอ",
     slug: "burn-subtitles-into-video",
@@ -1196,6 +1216,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "เครื่องคำนวณ Chmod",
     slug: "chmod-calculator",
+  },
+  {
+    category: "science",
+    name: "เครื่องแปลงหน่วยคอเลสเตอรอลและไตรกลีเซอไรด์",
+    slug: "cholesterol-converter",
   },
   {
     category: "music",
@@ -1658,6 +1683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-aiken-converter",
   },
   {
+    category: "spreadsheet",
+    name: "แปลง CSV เป็น Anki",
+    slug: "csv-to-anki-converter",
+  },
+  {
     category: "geo",
     name: "ตัวแปลง CSV เป็น GPX",
     slug: "csv-to-gpx-converter",
@@ -1786,6 +1816,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "เครื่องมือจัดผังตัดแผ่นไม้",
     slug: "cut-list-optimizer",
+  },
+  {
+    category: "math",
+    name: "เครื่องคำนวณกำลังและความเร็วจักรยาน",
+    slug: "cycling-power-calculator",
   },
   {
     category: "math",
@@ -2283,6 +2318,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "engine-displacement-calculator",
   },
   {
+    category: "finance",
+    name: "เครื่องคำนวณมูลค่ากิจการ",
+    slug: "enterprise-value-calculator",
+  },
+  {
     category: "developer",
     name: "ตัวแปลง .env",
     slug: "env-converter",
@@ -2431,6 +2471,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "โปรแกรมดู EXIF",
     slug: "exif-viewer",
+  },
+  {
+    category: "math",
+    name: "เครื่องคำนวณค่าคาดหมาย",
+    slug: "expected-value-calculator",
   },
   {
     category: "finance",
@@ -2933,9 +2978,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "google-keep-to-markdown",
   },
   {
+    category: "geo",
+    name: "แปลงไทม์ไลน์ Google Maps เป็น GPX",
+    slug: "google-maps-timeline-to-gpx-converter",
+  },
+  {
     category: "web",
     name: "เครื่องมือตรวจสอบฟีด Google Shopping",
     slug: "google-shopping-feed-validator",
+  },
+  {
+    category: "finance",
+    name: "เครื่องคำนวณแบบจำลองการเติบโตของกอร์ดอน",
+    slug: "gordon-growth-model-calculator",
   },
   {
     category: "math",
@@ -3529,6 +3584,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "เครื่องคำนวณการดลและโมเมนตัม",
+    slug: "impulse-and-momentum-calculator",
+  },
+  {
+    category: "science",
     name: "เครื่องคำนวณพื้นเอียง",
     slug: "inclined-plane-calculator",
   },
@@ -3541,6 +3601,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "แปลง Intel HEX และ S-record เป็น BIN",
     slug: "intel-hex-to-bin",
+  },
+  {
+    category: "finance",
+    name: "เครื่องคำนวณอัตราส่วนความสามารถในการจ่ายดอกเบี้ย",
+    slug: "interest-coverage-ratio-calculator",
   },
   {
     category: "pdf",
@@ -3856,6 +3921,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "ตัวแปลง JSON → YAML",
     slug: "json-to-yaml-converter",
+  },
+  {
+    category: "developer",
+    name: "เครื่องมือตรวจสอบคำแปล JSON",
+    slug: "json-translation-checker",
   },
   {
     category: "json",
@@ -5063,6 +5133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "oven-temperature-converter",
   },
   {
+    category: "math",
+    name: "แปลงอุณหภูมิและเวลาเตาอบเป็นหม้อทอดไร้น้ำมัน",
+    slug: "oven-to-air-fryer-converter",
+  },
+  {
     category: "finance",
     name: "เครื่องคำนวณค่าล่วงเวลา",
     slug: "overtime-pay-calculator",
@@ -5106,6 +5181,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "crypto",
     name: "ตัวตรวจสอบความแข็งแรงของรหัสผ่าน",
     slug: "password-strength-checker",
+  },
+  {
+    category: "math",
+    name: "เครื่องคำนวณแผ่นปูพื้น",
+    slug: "paver-calculator",
   },
   {
     category: "finance",
@@ -6413,6 +6493,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scrypt-key-derivation",
   },
   {
+    category: "image",
+    name: "เครื่องมือสร้างพื้นผิวไร้รอยต่อ",
+    slug: "seamless-texture-maker",
+  },
+  {
     category: "random",
     name: "สุ่มจับฉลาก Secret Santa",
     slug: "secret-santa-generator",
@@ -6633,6 +6718,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sms-character-counter",
   },
   {
+    category: "science",
+    name: "เครื่องคำนวณกฎของสเนลล์",
+    slug: "snells-law-calculator",
+  },
+  {
     category: "math",
     name: "เครื่องคำนวณปริมาณดิน",
     slug: "soil-calculator",
@@ -6733,6 +6823,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sql-in-clause-generator",
   },
   {
+    category: "spreadsheet",
+    name: "แปลงคำสั่ง SQL INSERT เป็น CSV",
+    slug: "sql-insert-to-csv-converter",
+  },
+  {
     category: "developer",
     name: "แปลง SQLite เป็นไฟล์ดัมป์ SQL",
     slug: "sqlite-to-sql",
@@ -6801,6 +6896,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "โปรแกรมดู STEP",
     slug: "step-viewer",
+  },
+  {
+    category: "3d-cad",
+    name: "เครื่องคำนวณจำนวนสเต็ปต่อมิลลิเมตร",
+    slug: "steps-per-mm-calculator",
   },
   {
     category: "math",
@@ -6929,6 +7029,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "เครื่องคำนวณพื้นที่ผิว",
+    slug: "surface-area-calculator",
+  },
+  {
+    category: "math",
     name: "เครื่องคำนวณขนาดตัวอย่างสำหรับการสำรวจ",
     slug: "survey-sample-size-calculator",
   },
@@ -7026,6 +7131,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "โปรแกรมดู TCX และแปลงเป็น GPX",
     slug: "tcx-viewer",
+  },
+  {
+    category: "spreadsheet",
+    name: "แปลงแชต Telegram เป็น CSV",
+    slug: "telegram-chat-to-csv-converter",
   },
   {
     category: "science",
@@ -7713,6 +7823,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "waterfall-chart-maker",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณกำลังต่อน้ำหนักสำหรับจักรยาน",
+    slug: "watts-per-kg-calculator",
+  },
+  {
     category: "science",
     name: "เครื่องคำนวณวัตต์เป็นแอมป์",
     slug: "watts-to-amps-calculator",
@@ -7851,6 +7966,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "กรอกข้อมูลลงในเทมเพลต Word",
     slug: "word-template-filler",
+  },
+  {
+    category: "document",
+    name: "ดึงรายการเปลี่ยนแปลงที่ติดตามใน Word",
+    slug: "word-tracked-changes-extractor",
   },
   {
     category: "time",

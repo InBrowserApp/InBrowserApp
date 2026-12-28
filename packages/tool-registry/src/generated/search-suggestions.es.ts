@@ -283,6 +283,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "app-icon-generator",
   },
   {
+    category: "spreadsheet",
+    name: "Salud de Apple a CSV",
+    slug: "apple-health-to-csv-converter",
+  },
+  {
     category: "finance",
     name: "Calculadora de APY",
     slug: "apy-calculator",
@@ -293,6 +298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aquarium-water-change-calculator",
   },
   {
+    category: "math",
+    name: "Calculadora del radio de un arco",
+    slug: "arc-radius-calculator",
+  },
+  {
     category: "developer",
     name: "Visor de archivos comprimidos",
     slug: "archive-viewer",
@@ -301,6 +311,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Calculadora de áreas",
     slug: "area-calculator",
+  },
+  {
+    category: "science",
+    name: "Calculadora del momento de inercia de área",
+    slug: "area-moment-of-inertia-calculator",
   },
   {
     category: "crypto",
@@ -918,6 +933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bulk-qr-code-generator",
   },
   {
+    category: "science",
+    name: "Calculadora de empuje de Arquímedes",
+    slug: "buoyancy-calculator",
+  },
+  {
     category: "video",
     name: "Incrustar subtítulos en un vídeo",
     slug: "burn-subtitles-into-video",
@@ -1196,6 +1216,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "Calculadora Chmod",
     slug: "chmod-calculator",
+  },
+  {
+    category: "science",
+    name: "Convertidor de colesterol y triglicéridos",
+    slug: "cholesterol-converter",
   },
   {
     category: "music",
@@ -1658,6 +1683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-aiken-converter",
   },
   {
+    category: "spreadsheet",
+    name: "Convertidor de CSV a Anki",
+    slug: "csv-to-anki-converter",
+  },
+  {
     category: "geo",
     name: "Conversor de CSV a GPX",
     slug: "csv-to-gpx-converter",
@@ -1786,6 +1816,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "Optimizador de corte de tableros",
     slug: "cut-list-optimizer",
+  },
+  {
+    category: "math",
+    name: "Calculadora de potencia y velocidad en ciclismo",
+    slug: "cycling-power-calculator",
   },
   {
     category: "math",
@@ -2283,6 +2318,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "engine-displacement-calculator",
   },
   {
+    category: "finance",
+    name: "Calculadora del valor de empresa",
+    slug: "enterprise-value-calculator",
+  },
+  {
     category: "developer",
     name: "Conversor de .env",
     slug: "env-converter",
@@ -2431,6 +2471,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Visor de EXIF",
     slug: "exif-viewer",
+  },
+  {
+    category: "math",
+    name: "Calculadora de esperanza matemática",
+    slug: "expected-value-calculator",
   },
   {
     category: "finance",
@@ -2933,9 +2978,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "google-keep-to-markdown",
   },
   {
+    category: "geo",
+    name: "Cronología de Google Maps a GPX",
+    slug: "google-maps-timeline-to-gpx-converter",
+  },
+  {
     category: "web",
     name: "Validador de feeds de Google Shopping",
     slug: "google-shopping-feed-validator",
+  },
+  {
+    category: "finance",
+    name: "Calculadora del modelo de crecimiento de Gordon",
+    slug: "gordon-growth-model-calculator",
   },
   {
     category: "math",
@@ -3529,6 +3584,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Calculadora de impulso y cantidad de movimiento",
+    slug: "impulse-and-momentum-calculator",
+  },
+  {
+    category: "science",
     name: "Calculadora de plano inclinado",
     slug: "inclined-plane-calculator",
   },
@@ -3541,6 +3601,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "Conversor de Intel HEX y S-record a BIN",
     slug: "intel-hex-to-bin",
+  },
+  {
+    category: "finance",
+    name: "Calculadora de cobertura de intereses",
+    slug: "interest-coverage-ratio-calculator",
   },
   {
     category: "pdf",
@@ -3856,6 +3921,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "Convertidor JSON → YAML",
     slug: "json-to-yaml-converter",
+  },
+  {
+    category: "developer",
+    name: "Comprobador de traducciones JSON",
+    slug: "json-translation-checker",
   },
   {
     category: "json",
@@ -5063,6 +5133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "oven-temperature-converter",
   },
   {
+    category: "math",
+    name: "Conversor de horno a freidora de aire",
+    slug: "oven-to-air-fryer-converter",
+  },
+  {
     category: "finance",
     name: "Calculadora de horas extra",
     slug: "overtime-pay-calculator",
@@ -5106,6 +5181,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "crypto",
     name: "Comprobador de Fuerza de Contraseña",
     slug: "password-strength-checker",
+  },
+  {
+    category: "math",
+    name: "Calculadora de adoquines",
+    slug: "paver-calculator",
   },
   {
     category: "finance",
@@ -6413,6 +6493,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scrypt-key-derivation",
   },
   {
+    category: "image",
+    name: "Creador de texturas sin costuras",
+    slug: "seamless-texture-maker",
+  },
+  {
     category: "random",
     name: "Generador de amigo invisible",
     slug: "secret-santa-generator",
@@ -6633,6 +6718,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sms-character-counter",
   },
   {
+    category: "science",
+    name: "Calculadora de la ley de Snell",
+    slug: "snells-law-calculator",
+  },
+  {
     category: "math",
     name: "Calculadora de tierra",
     slug: "soil-calculator",
@@ -6733,6 +6823,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sql-in-clause-generator",
   },
   {
+    category: "spreadsheet",
+    name: "Convertidor de SQL INSERT a CSV",
+    slug: "sql-insert-to-csv-converter",
+  },
+  {
     category: "developer",
     name: "Conversor de SQLite a SQL",
     slug: "sqlite-to-sql",
@@ -6801,6 +6896,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "Visor de STEP",
     slug: "step-viewer",
+  },
+  {
+    category: "3d-cad",
+    name: "Calculadora de pasos por mm",
+    slug: "steps-per-mm-calculator",
   },
   {
     category: "math",
@@ -6929,6 +7029,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calculadora de área superficial",
+    slug: "surface-area-calculator",
+  },
+  {
+    category: "math",
     name: "Calculadora de tamaño de muestra para encuestas",
     slug: "survey-sample-size-calculator",
   },
@@ -7026,6 +7131,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "Visor TCX y conversor de TCX a GPX",
     slug: "tcx-viewer",
+  },
+  {
+    category: "spreadsheet",
+    name: "Conversor de chats de Telegram a CSV",
+    slug: "telegram-chat-to-csv-converter",
   },
   {
     category: "science",
@@ -7713,6 +7823,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "waterfall-chart-maker",
   },
   {
+    category: "math",
+    name: "Calculadora de vatios por kilogramo para ciclismo",
+    slug: "watts-per-kg-calculator",
+  },
+  {
     category: "science",
     name: "Calculadora de vatios a amperios",
     slug: "watts-to-amps-calculator",
@@ -7851,6 +7966,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "document",
     name: "Rellenar plantillas de Word",
     slug: "word-template-filler",
+  },
+  {
+    category: "document",
+    name: "Exportar revisiones de Word a CSV",
+    slug: "word-tracked-changes-extractor",
   },
   {
     category: "time",

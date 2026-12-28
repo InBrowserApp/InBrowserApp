@@ -1,0 +1,23 @@
+{
+  "chooseFile": "export.xml auswählen",
+  "changeFile": "Datei wechseln",
+  "dropHint": "Entpacke den Apple-Health-Export und lege export.xml hier ab",
+  "privacy": "Deine Gesundheitsdaten bleiben in diesem Browser.",
+  "example": "Beispieldaten testen",
+  "clear": "Leeren",
+  "download": "CSV herunterladen",
+  "busy": "Einträge werden gelesen. Bei großen Dateien kann das mehrere Minuten dauern.",
+  "error": "Datei nicht lesbar. Versuche es mit einer lokalen Kopie von export.xml.",
+  "large": "Wähle einen Export mit höchstens 2 GiB und 1000 Datentypen.",
+  "invalid": "Wähle eine vollständige export.xml aus Apple Health in UTF-8. Das klinische Dokument export_cda.xml wird nicht unterstützt.",
+  "zip": "Entpacke das ZIP-Archiv und wähle export.xml im Ordner des Apple-Health-Exports.",
+  "empty": "Keine Gesundheitseinträge gefunden. Trainings und Aktivitätsübersichten werden getrennt von Messwerten gespeichert.",
+  "total": "Einträge",
+  "preview": "Vorschau der ersten 10 Zeilen. Die CSV-Datei enthält alle ausgewählten Einträge.",
+  "date": "Beginn",
+  "source": "Quelle",
+  "value": "Wert und Einheit",
+  "type": "Datentyp",
+  "all": "Alle Datentypen",
+  "note": "Eine Zeile pro Eintrag. Daten verschiedener Quellen können sich überschneiden. Trainings und Aktivitätsübersichten sind ausgenommen."
+}

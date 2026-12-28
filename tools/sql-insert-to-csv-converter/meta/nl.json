@@ -1,0 +1,4 @@
+{
+  "name": "SQL INSERT naar CSV converteren",
+  "description": "Converteer SQL INSERT-instructies naar CSV zonder een database uit te voeren. Plak meerdere rijen of open een SQL-bestand en download CSV lokaal."
+}

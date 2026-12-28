@@ -1,0 +1,4 @@
+{
+  "name": "Exporter les modifications suivies dans Word",
+  "description": "Extrayez les révisions d’un fichier Word DOCX. Filtrez les insertions, suppressions et déplacements par auteur et exportez-les en CSV sans envoyer le document."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Apple Health to CSV Converter",
+  "description": "Convert Apple Health export.xml to CSV in your browser. Download all records or choose one type such as steps or heart rate. Your health data stays on your device."
+}

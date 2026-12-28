@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna steg per mm",
+  "description": "Beräkna stegmotorns steg per millimeter och Klippers rotation_distance för en 3D-skrivaraxel eller CNC-axel med hjälp av remdelning och remhjul eller skruvens mått."
+}

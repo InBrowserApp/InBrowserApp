@@ -1,0 +1,4 @@
+{
+  "name": "Kalkylator för watt per kilo vid cykling",
+  "description": "Beräkna effekt i förhållande till kroppsvikt i W/kg från watt och cyklistens vikt i kg eller lb. Ange ett mål för att se effekten som krävs och skillnaden mot din nuvarande effekt."
+}

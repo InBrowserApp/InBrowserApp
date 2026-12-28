@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de horno a freidora de aire",
+  "description": "Introduce la temperatura y el tiempo de horno o un intervalo. Calcula la temperatura de la freidora de aire en °C y °F, el tiempo de cocción y cuándo dar la vuelta a los alimentos."
+}

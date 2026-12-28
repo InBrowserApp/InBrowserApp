@@ -1,0 +1,4 @@
+{
+  "name": "Regn om tid og temperatur fra stekeovn til airfryer",
+  "description": "Oppgi ovnstemperatur og steketid, gjerne som et tidsintervall. Se temperaturen for airfryeren i °C og °F, kortere steketid og når du kan snu maten."
+}

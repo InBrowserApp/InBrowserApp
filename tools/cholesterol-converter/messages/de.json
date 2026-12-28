@@ -1,0 +1,14 @@
+{
+  "hint": "Gib jedes Ergebnis in der Einheit aus deinem Laborbefund ein.",
+  "total": "Gesamtcholesterin",
+  "ldl": "LDL-Cholesterin",
+  "hdl": "HDL-Cholesterin",
+  "tg": "Triglyceride",
+  "example": "Beispiel ausprobieren",
+  "clear": "Leeren",
+  "error": "Gib eine Zahl von 0 bis 99999 mit höchstens vier Nachkommastellen ein.",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "copyFailed": "Kopieren fehlgeschlagen",
+  "note": "Umgerechnete Werte werden gerundet. Für Triglyceride gilt ein anderer Umrechnungsfaktor."
+}

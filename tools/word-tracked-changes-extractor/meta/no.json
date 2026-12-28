@@ -1,0 +1,4 @@
+{
+  "name": "Eksporter sporede endringer fra Word",
+  "description": "Hent sporede endringer fra en DOCX-fil. Filtrer innsatt, slettet og flyttet tekst etter forfatter og eksporter til CSV uten å laste opp dokumentet."
+}

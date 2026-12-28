@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Wybierz export.xml",
+  "changeFile": "Zmień plik",
+  "dropHint": "Rozpakuj eksport Apple Health i upuść tutaj export.xml",
+  "privacy": "Dane zdrowotne pozostają w tej przeglądarce.",
+  "example": "Wypróbuj przykładowe dane",
+  "clear": "Wyczyść",
+  "download": "Pobierz CSV",
+  "busy": "Odczytywanie rekordów… Duże eksporty mogą potrwać kilka minut.",
+  "error": "Nie udało się odczytać pliku. Spróbuj lokalnej kopii export.xml.",
+  "large": "Wybierz eksport do 2 GiB i maksymalnie 1000 typów rekordów.",
+  "invalid": "Wybierz kompletny export.xml Apple Health w UTF-8. Dokument kliniczny export_cda.xml nie jest obsługiwany.",
+  "zip": "Najpierw rozpakuj archiwum, a potem wybierz export.xml w folderze Apple Health.",
+  "empty": "Nie znaleziono danych zdrowotnych. Treningi i podsumowania aktywności są oddzielne od pomiarów.",
+  "total": "Rekordy",
+  "preview": "Podgląd pierwszych 10 wierszy. CSV zawiera wszystkie wybrane rekordy.",
+  "date": "Data rozpoczęcia",
+  "source": "Źródło",
+  "value": "Wartość i jednostka",
+  "type": "Typ rekordu",
+  "all": "Wszystkie typy",
+  "note": "Jeden wiersz na rekord. Wartości z różnych źródeł mogą się pokrywać. Treningi i podsumowania aktywności są pomijane."
+}

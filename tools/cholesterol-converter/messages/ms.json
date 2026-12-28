@@ -1,0 +1,14 @@
+{
+  "hint": "Masukkan setiap keputusan dalam unit yang tertera pada laporan makmal anda.",
+  "total": "Jumlah kolesterol",
+  "ldl": "Kolesterol LDL",
+  "hdl": "Kolesterol HDL",
+  "tg": "Trigliserida",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "error": "Masukkan nombor dari 0 hingga 99999 dengan sehingga empat tempat perpuluhan.",
+  "copy": "Salin keputusan",
+  "copied": "Disalin",
+  "copyFailed": "Tidak dapat menyalin",
+  "note": "Nilai yang ditukar dibundarkan. Trigliserida menggunakan faktor penukaran yang berbeza."
+}

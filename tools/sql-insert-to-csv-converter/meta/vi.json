@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển SQL INSERT sang CSV",
+  "description": "Chuyển câu lệnh SQL INSERT sang CSV mà không cần chạy cơ sở dữ liệu. Dán nhiều hàng hoặc mở tệp .sql, xem trước các cột rồi tải CSV ngay trong trình duyệt."
+}

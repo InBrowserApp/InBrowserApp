@@ -1,0 +1,23 @@
+{
+  "chooseFile": "export.xml kiezen",
+  "changeFile": "Bestand wijzigen",
+  "dropHint": "Pak de Apple Gezondheid-export uit en zet export.xml hier neer",
+  "privacy": "Je gezondheidsgegevens blijven in deze browser.",
+  "example": "Voorbeeldgegevens proberen",
+  "clear": "Wissen",
+  "download": "CSV downloaden",
+  "busy": "Records lezen… Grote exports kunnen enkele minuten duren.",
+  "error": "Kan dit bestand niet lezen. Probeer een lokale kopie van export.xml.",
+  "large": "Kies een export van maximaal 2 GiB met hoogstens 1000 recordtypen.",
+  "invalid": "Kies een volledig UTF-8-export.xml van Apple Gezondheid. Het klinische document export_cda.xml wordt niet ondersteund.",
+  "zip": "Pak eerst het archief uit en kies export.xml in de map Apple Gezondheid.",
+  "empty": "Geen gezondheidsrecords gevonden. Work-outs en activiteitsoverzichten staan los van metingen.",
+  "total": "Records",
+  "preview": "Voorvertoning van de eerste 10 rijen. De CSV bevat alle geselecteerde records.",
+  "date": "Startdatum",
+  "source": "Bron",
+  "value": "Waarde en eenheid",
+  "type": "Recordtype",
+  "all": "Alle typen",
+  "note": "Eén rij per record. Waarden uit verschillende bronnen kunnen overlappen. Work-outs en activiteitsoverzichten zijn uitgesloten."
+}

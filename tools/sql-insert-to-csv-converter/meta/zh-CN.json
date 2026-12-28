@@ -1,0 +1,4 @@
+{
+  "name": "SQL INSERT 转 CSV 转换器",
+  "description": "无需运行数据库即可将 SQL INSERT 语句转换为 CSV。粘贴多行或打开 .sql 文件，在本地预览列并下载 CSV。"
+}

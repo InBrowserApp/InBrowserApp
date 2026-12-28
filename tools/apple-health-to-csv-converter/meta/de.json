@@ -1,0 +1,4 @@
+{
+  "name": "Apple Health in CSV umwandeln",
+  "description": "Wandle export.xml aus Apple Health lokal in CSV um. Lade alle Einträge oder nur einen Datentyp wie Schritte oder Herzfrequenz herunter. Deine Daten bleiben auf dem Gerät."
+}

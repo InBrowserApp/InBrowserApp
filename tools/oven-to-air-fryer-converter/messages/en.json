@@ -1,0 +1,22 @@
+{
+  "oven": "Conventional oven",
+  "hint": "Use the setting without the fan. Edit either temperature.",
+  "temperature": "Temperature",
+  "start": "Cooking time (min)",
+  "end": "Up to (min, optional)",
+  "clear": "Clear",
+  "example": "Try example",
+  "air": "Air fryer estimate",
+  "duration": "Cooking time",
+  "turn": "Shake or turn if needed",
+  "after": "After {time}",
+  "minutes": "{n} min",
+  "check": "Check early. Follow your appliance’s limits and use a food thermometer to check doneness.",
+  "empty": "Enter the oven temperature and cooking time.",
+  "tempError": "Enter a temperature from {low} to {high} with up to one decimal place.",
+  "timeError": "Enter 1 to 180 whole minutes.",
+  "orderError": "Enter a time at least as long as the first.",
+  "copy": "Copy settings",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

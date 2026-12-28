@@ -1,0 +1,4 @@
+{
+  "name": "Convertidor de CSV a Anki",
+  "description": "Convierte un CSV o dos columnas de una hoja de cálculo en un mazo de Anki (.apkg). Previsualiza el anverso y reverso de cada tarjeta y descarga el mazo localmente."
+}

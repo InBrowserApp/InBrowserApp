@@ -1,0 +1,4 @@
+{
+  "name": "Konwerter Apple Health na CSV",
+  "description": "Przekształć export.xml Apple Health w CSV w przeglądarce. Pobierz wszystkie rekordy lub jeden typ, np. kroki albo tętno. Dane pozostają na urządzeniu."
+}

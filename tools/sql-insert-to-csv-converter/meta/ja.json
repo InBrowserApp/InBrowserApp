@@ -1,0 +1,4 @@
+{
+  "name": "SQL INSERTからCSVへの変換",
+  "description": "データベースを実行せずにSQL INSERT文をCSVに変換します。複数行を貼り付けるか.sqlファイルを開き、ローカルで列を確認してCSVをダウンロードできます。"
+}

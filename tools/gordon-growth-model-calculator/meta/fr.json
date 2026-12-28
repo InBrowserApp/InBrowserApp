@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur du modèle de croissance de Gordon",
+  "description": "Estimez la valeur intrinsèque par action avec le modèle d’actualisation des dividendes à croissance constante. Utilisez le dernier dividende annuel ou le prochain et comparez au cours."
+}

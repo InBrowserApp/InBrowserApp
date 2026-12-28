@@ -1,0 +1,14 @@
+{
+  "hint": "Her sonucu laboratuvar raporunuzda gösterilen birimde girin.",
+  "total": "Total kolesterol",
+  "ldl": "LDL kolesterol",
+  "hdl": "HDL kolesterol",
+  "tg": "Trigliserid",
+  "example": "Örnek dene",
+  "clear": "Temizle",
+  "error": "0 ile 99999 arasında, en fazla dört ondalık basamaklı bir sayı girin.",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Kopyalanamadı",
+  "note": "Dönüştürülen değerler yuvarlanır. Trigliserid için farklı bir dönüşüm katsayısı kullanılır."
+}
