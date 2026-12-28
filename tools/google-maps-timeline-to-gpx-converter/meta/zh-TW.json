@@ -1,0 +1,4 @@
+{
+  "name": "Google 地圖時間軸轉 GPX",
+  "description": "在瀏覽器中將 Timeline.json 或 location-history.json 轉成 GPX，選擇 UTC 日期並保留記錄的路徑區段與時間。"
+}

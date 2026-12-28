@@ -1,0 +1,4 @@
+{
+  "name": "Cholesterol and Triglycerides Converter",
+  "description": "Convert total cholesterol, LDL, HDL and triglycerides between mg/dL and mmol/L. Enter one value or a full lipid panel and copy both units for each result."
+}

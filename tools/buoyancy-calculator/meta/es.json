@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de empuje de Arquímedes",
+  "description": "Calcula el empuje en agua dulce, agua de mar u otro fluido. Añade la masa para saber si un objeto flota y qué porcentaje de su volumen queda sumergido."
+}

@@ -1,0 +1,23 @@
+{
+  "chord": "Panjang perentas",
+  "height": "Tinggi lengkok",
+  "hint": "Ukur jarak lurus antara kedua-dua hujung, kemudian ukur secara serenjang dari titik tengahnya ke lengkok.",
+  "unit": "Label unit",
+  "unitHint": "Gunakan unit yang sama untuk kedua-dua ukuran. Menukar label tidak mengubah nombor.",
+  "minor": "Lengkok kecil",
+  "major": "Lengkok besar",
+  "half": "Separuh bulatan",
+  "radius": "Jejari",
+  "diameter": "Diameter",
+  "length": "Panjang lengkok",
+  "angle": "Sudut pusat",
+  "area": "Luas tembereng",
+  "invalid": "Masukkan nombor positif tanpa pemisah ribu.",
+  "empty": "Masukkan panjang perentas dan tinggi lengkok.",
+  "range": "Ukuran ini di luar julat pengiraan.",
+  "example": "Muatkan contoh",
+  "clear": "Kosongkan",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "copyFailed": "Gagal menyalin"
+}

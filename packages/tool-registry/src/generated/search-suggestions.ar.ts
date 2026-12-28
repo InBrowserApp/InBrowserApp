@@ -283,6 +283,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "app-icon-generator",
   },
   {
+    category: "spreadsheet",
+    name: "محول Apple Health إلى CSV",
+    slug: "apple-health-to-csv-converter",
+  },
+  {
     category: "finance",
     name: "حاسبة العائد السنوي الفعلي",
     slug: "apy-calculator",
@@ -293,6 +298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aquarium-water-change-calculator",
   },
   {
+    category: "math",
+    name: "حاسبة نصف قطر القوس",
+    slug: "arc-radius-calculator",
+  },
+  {
     category: "developer",
     name: "عارض الأرشيفات",
     slug: "archive-viewer",
@@ -301,6 +311,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "حاسبة المساحة",
     slug: "area-calculator",
+  },
+  {
+    category: "science",
+    name: "حاسبة عزم القصور الذاتي للمساحة",
+    slug: "area-moment-of-inertia-calculator",
   },
   {
     category: "crypto",
@@ -918,6 +933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bulk-qr-code-generator",
   },
   {
+    category: "science",
+    name: "حاسبة قوة الطفو",
+    slug: "buoyancy-calculator",
+  },
+  {
     category: "video",
     name: "دمج الترجمة في الفيديو",
     slug: "burn-subtitles-into-video",
@@ -1196,6 +1216,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "حاسبة Chmod",
     slug: "chmod-calculator",
+  },
+  {
+    category: "science",
+    name: "محول الكوليسترول والدهون الثلاثية",
+    slug: "cholesterol-converter",
   },
   {
     category: "music",
@@ -1658,6 +1683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-aiken-converter",
   },
   {
+    category: "spreadsheet",
+    name: "تحويل CSV إلى Anki",
+    slug: "csv-to-anki-converter",
+  },
+  {
     category: "geo",
     name: "محوّل CSV إلى GPX",
     slug: "csv-to-gpx-converter",
@@ -1786,6 +1816,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "تخطيط قص الألواح",
     slug: "cut-list-optimizer",
+  },
+  {
+    category: "math",
+    name: "حاسبة قدرة وسرعة الدراجة",
+    slug: "cycling-power-calculator",
   },
   {
     category: "math",
@@ -2283,6 +2318,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "engine-displacement-calculator",
   },
   {
+    category: "finance",
+    name: "حاسبة قيمة المنشأة",
+    slug: "enterprise-value-calculator",
+  },
+  {
     category: "developer",
     name: "محوّل .env",
     slug: "env-converter",
@@ -2431,6 +2471,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "عارض EXIF",
     slug: "exif-viewer",
+  },
+  {
+    category: "math",
+    name: "حاسبة القيمة المتوقعة",
+    slug: "expected-value-calculator",
   },
   {
     category: "finance",
@@ -2933,9 +2978,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "google-keep-to-markdown",
   },
   {
+    category: "geo",
+    name: "محول المخطط الزمني في خرائط Google إلى GPX",
+    slug: "google-maps-timeline-to-gpx-converter",
+  },
+  {
     category: "web",
     name: "مدقّق خلاصة المنتجات لـ Google Shopping",
     slug: "google-shopping-feed-validator",
+  },
+  {
+    category: "finance",
+    name: "حاسبة نموذج غوردون للنمو",
+    slug: "gordon-growth-model-calculator",
   },
   {
     category: "math",
@@ -3529,6 +3584,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "حاسبة الدفع وكمية الحركة",
+    slug: "impulse-and-momentum-calculator",
+  },
+  {
+    category: "science",
     name: "حاسبة المستوى المائل",
     slug: "inclined-plane-calculator",
   },
@@ -3541,6 +3601,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "تحويل Intel HEX وS-record إلى BIN",
     slug: "intel-hex-to-bin",
+  },
+  {
+    category: "finance",
+    name: "حاسبة نسبة تغطية الفوائد",
+    slug: "interest-coverage-ratio-calculator",
   },
   {
     category: "pdf",
@@ -3856,6 +3921,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "محول JSON → YAML",
     slug: "json-to-yaml-converter",
+  },
+  {
+    category: "developer",
+    name: "مدقق ترجمة JSON",
+    slug: "json-translation-checker",
   },
   {
     category: "json",
@@ -5111,6 +5181,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "crypto",
     name: "مدقق قوة كلمة المرور",
     slug: "password-strength-checker",
+  },
+  {
+    category: "math",
+    name: "حاسبة بلاط الرصف",
+    slug: "paver-calculator",
   },
   {
     category: "finance",
@@ -6418,6 +6493,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scrypt-key-derivation",
   },
   {
+    category: "image",
+    name: "مولّد خامات بلا فواصل",
+    slug: "seamless-texture-maker",
+  },
+  {
     category: "random",
     name: "قرعة سانتا السري",
     slug: "secret-santa-generator",
@@ -6638,6 +6718,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sms-character-counter",
   },
   {
+    category: "science",
+    name: "حاسبة قانون سنيل",
+    slug: "snells-law-calculator",
+  },
+  {
     category: "math",
     name: "حاسبة التربة",
     slug: "soil-calculator",
@@ -6813,6 +6898,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "step-viewer",
   },
   {
+    category: "3d-cad",
+    name: "حاسبة الخطوات لكل مليمتر",
+    slug: "steps-per-mm-calculator",
+  },
+  {
     category: "math",
     name: "حاسبة تحويل الخطوات إلى أميال وكيلومترات",
     slug: "steps-to-distance-calculator",
@@ -6939,6 +7029,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "حاسبة مساحة السطح",
+    slug: "surface-area-calculator",
+  },
+  {
+    category: "math",
     name: "حاسبة حجم عينة الاستبيان",
     slug: "survey-sample-size-calculator",
   },
@@ -7036,6 +7131,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "عارض TCX ومحوّل إلى GPX",
     slug: "tcx-viewer",
+  },
+  {
+    category: "spreadsheet",
+    name: "تحويل محادثة Telegram إلى CSV",
+    slug: "telegram-chat-to-csv-converter",
   },
   {
     category: "science",
@@ -7721,6 +7821,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "إنشاء مخطط انحداري (مخطط الشلال)",
     slug: "waterfall-chart-maker",
+  },
+  {
+    category: "math",
+    name: "حاسبة الواط لكل كيلوغرام لركوب الدراجات",
+    slug: "watts-per-kg-calculator",
   },
   {
     category: "science",

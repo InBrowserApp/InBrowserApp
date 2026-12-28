@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de pas par mm",
+  "description": "Calculez les pas du moteur par millimètre et la valeur rotation_distance de Klipper pour un axe d’imprimante 3D ou de CNC à partir de la courroie et de la poulie ou des dimensions de la vis."
+}

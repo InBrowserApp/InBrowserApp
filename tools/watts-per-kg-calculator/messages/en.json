@@ -1,0 +1,23 @@
+{
+  "inputs": "Rider and power",
+  "weight": "Rider weight",
+  "unit": "Weight unit",
+  "hint": "Exclude the bike and gear.",
+  "power": "Power in watts",
+  "powerHint": "Use FTP or average power for a specific effort.",
+  "target": "Target W/kg (optional)",
+  "weightError": "Enter a rider weight greater than zero.",
+  "powerError": "Enter zero or a positive number of watts.",
+  "targetError": "Enter a positive W/kg target or leave it blank.",
+  "empty": "Enter rider weight and either watts or a W/kg target.",
+  "ratio": "Power-to-weight ratio",
+  "required": "Power at target",
+  "below": "Additional power needed",
+  "above": "Power above target",
+  "met": "Target reached",
+  "example": "Load example",
+  "clear": "Clear",
+  "copy": "Copy summary",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

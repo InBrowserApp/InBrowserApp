@@ -5154,6 +5154,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "apple-health-to-csv-converter",
+    language: "ar",
+  },
+  {
+    slug: "apple-health-to-csv-converter",
+    language: "de",
+  },
+  {
+    slug: "apple-health-to-csv-converter",
+    language: "en",
+  },
+  {
+    slug: "apple-health-to-csv-converter",
+    language: "es",
+  },
+  {
+    slug: "apple-health-to-csv-converter",
+    language: "fr",
+  },
+  {
+    slug: "apple-health-to-csv-converter",
+    language: "he",
+  },
+  {
+    slug: "apple-health-to-csv-converter",
+    language: "hi",
+  },
+  {
+    slug: "apple-health-to-csv-converter",
+    language: "id",
+  },
+  {
+    slug: "apple-health-to-csv-converter",
+    language: "it",
+  },
+  {
+    slug: "apple-health-to-csv-converter",
+    language: "ja",
+  },
+  {
+    slug: "apple-health-to-csv-converter",
+    language: "ko",
+  },
+  {
+    slug: "apple-health-to-csv-converter",
+    language: "ms",
+  },
+  {
+    slug: "apple-health-to-csv-converter",
+    language: "nl",
+  },
+  {
+    slug: "apple-health-to-csv-converter",
+    language: "no",
+  },
+  {
+    slug: "apple-health-to-csv-converter",
+    language: "pl",
+  },
+  {
+    slug: "apple-health-to-csv-converter",
+    language: "pt",
+  },
+  {
+    slug: "apple-health-to-csv-converter",
+    language: "ru",
+  },
+  {
+    slug: "apple-health-to-csv-converter",
+    language: "sv",
+  },
+  {
+    slug: "apple-health-to-csv-converter",
+    language: "th",
+  },
+  {
+    slug: "apple-health-to-csv-converter",
+    language: "tr",
+  },
+  {
+    slug: "apple-health-to-csv-converter",
+    language: "vi",
+  },
+  {
+    slug: "apple-health-to-csv-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "apple-health-to-csv-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "apy-calculator",
     language: "ar",
   },
@@ -5338,6 +5430,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "arc-radius-calculator",
+    language: "ar",
+  },
+  {
+    slug: "arc-radius-calculator",
+    language: "de",
+  },
+  {
+    slug: "arc-radius-calculator",
+    language: "en",
+  },
+  {
+    slug: "arc-radius-calculator",
+    language: "es",
+  },
+  {
+    slug: "arc-radius-calculator",
+    language: "fr",
+  },
+  {
+    slug: "arc-radius-calculator",
+    language: "he",
+  },
+  {
+    slug: "arc-radius-calculator",
+    language: "hi",
+  },
+  {
+    slug: "arc-radius-calculator",
+    language: "id",
+  },
+  {
+    slug: "arc-radius-calculator",
+    language: "it",
+  },
+  {
+    slug: "arc-radius-calculator",
+    language: "ja",
+  },
+  {
+    slug: "arc-radius-calculator",
+    language: "ko",
+  },
+  {
+    slug: "arc-radius-calculator",
+    language: "ms",
+  },
+  {
+    slug: "arc-radius-calculator",
+    language: "nl",
+  },
+  {
+    slug: "arc-radius-calculator",
+    language: "no",
+  },
+  {
+    slug: "arc-radius-calculator",
+    language: "pl",
+  },
+  {
+    slug: "arc-radius-calculator",
+    language: "pt",
+  },
+  {
+    slug: "arc-radius-calculator",
+    language: "ru",
+  },
+  {
+    slug: "arc-radius-calculator",
+    language: "sv",
+  },
+  {
+    slug: "arc-radius-calculator",
+    language: "th",
+  },
+  {
+    slug: "arc-radius-calculator",
+    language: "tr",
+  },
+  {
+    slug: "arc-radius-calculator",
+    language: "vi",
+  },
+  {
+    slug: "arc-radius-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "arc-radius-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "archive-viewer",
     language: "ar",
   },
@@ -5519,6 +5703,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "area-calculator",
+    language: "zh-TW",
+  },
+  {
+    slug: "area-moment-of-inertia-calculator",
+    language: "ar",
+  },
+  {
+    slug: "area-moment-of-inertia-calculator",
+    language: "de",
+  },
+  {
+    slug: "area-moment-of-inertia-calculator",
+    language: "en",
+  },
+  {
+    slug: "area-moment-of-inertia-calculator",
+    language: "es",
+  },
+  {
+    slug: "area-moment-of-inertia-calculator",
+    language: "fr",
+  },
+  {
+    slug: "area-moment-of-inertia-calculator",
+    language: "he",
+  },
+  {
+    slug: "area-moment-of-inertia-calculator",
+    language: "hi",
+  },
+  {
+    slug: "area-moment-of-inertia-calculator",
+    language: "id",
+  },
+  {
+    slug: "area-moment-of-inertia-calculator",
+    language: "it",
+  },
+  {
+    slug: "area-moment-of-inertia-calculator",
+    language: "ja",
+  },
+  {
+    slug: "area-moment-of-inertia-calculator",
+    language: "ko",
+  },
+  {
+    slug: "area-moment-of-inertia-calculator",
+    language: "ms",
+  },
+  {
+    slug: "area-moment-of-inertia-calculator",
+    language: "nl",
+  },
+  {
+    slug: "area-moment-of-inertia-calculator",
+    language: "no",
+  },
+  {
+    slug: "area-moment-of-inertia-calculator",
+    language: "pl",
+  },
+  {
+    slug: "area-moment-of-inertia-calculator",
+    language: "pt",
+  },
+  {
+    slug: "area-moment-of-inertia-calculator",
+    language: "ru",
+  },
+  {
+    slug: "area-moment-of-inertia-calculator",
+    language: "sv",
+  },
+  {
+    slug: "area-moment-of-inertia-calculator",
+    language: "th",
+  },
+  {
+    slug: "area-moment-of-inertia-calculator",
+    language: "tr",
+  },
+  {
+    slug: "area-moment-of-inertia-calculator",
+    language: "vi",
+  },
+  {
+    slug: "area-moment-of-inertia-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "area-moment-of-inertia-calculator",
     language: "zh-TW",
   },
   {
@@ -16838,6 +17114,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "buoyancy-calculator",
+    language: "ar",
+  },
+  {
+    slug: "buoyancy-calculator",
+    language: "de",
+  },
+  {
+    slug: "buoyancy-calculator",
+    language: "en",
+  },
+  {
+    slug: "buoyancy-calculator",
+    language: "es",
+  },
+  {
+    slug: "buoyancy-calculator",
+    language: "fr",
+  },
+  {
+    slug: "buoyancy-calculator",
+    language: "he",
+  },
+  {
+    slug: "buoyancy-calculator",
+    language: "hi",
+  },
+  {
+    slug: "buoyancy-calculator",
+    language: "id",
+  },
+  {
+    slug: "buoyancy-calculator",
+    language: "it",
+  },
+  {
+    slug: "buoyancy-calculator",
+    language: "ja",
+  },
+  {
+    slug: "buoyancy-calculator",
+    language: "ko",
+  },
+  {
+    slug: "buoyancy-calculator",
+    language: "ms",
+  },
+  {
+    slug: "buoyancy-calculator",
+    language: "nl",
+  },
+  {
+    slug: "buoyancy-calculator",
+    language: "no",
+  },
+  {
+    slug: "buoyancy-calculator",
+    language: "pl",
+  },
+  {
+    slug: "buoyancy-calculator",
+    language: "pt",
+  },
+  {
+    slug: "buoyancy-calculator",
+    language: "ru",
+  },
+  {
+    slug: "buoyancy-calculator",
+    language: "sv",
+  },
+  {
+    slug: "buoyancy-calculator",
+    language: "th",
+  },
+  {
+    slug: "buoyancy-calculator",
+    language: "tr",
+  },
+  {
+    slug: "buoyancy-calculator",
+    language: "vi",
+  },
+  {
+    slug: "buoyancy-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "buoyancy-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "burn-subtitles-into-video",
     language: "ar",
   },
@@ -21987,6 +22355,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "chmod-calculator",
+    language: "zh-TW",
+  },
+  {
+    slug: "cholesterol-converter",
+    language: "ar",
+  },
+  {
+    slug: "cholesterol-converter",
+    language: "de",
+  },
+  {
+    slug: "cholesterol-converter",
+    language: "en",
+  },
+  {
+    slug: "cholesterol-converter",
+    language: "es",
+  },
+  {
+    slug: "cholesterol-converter",
+    language: "fr",
+  },
+  {
+    slug: "cholesterol-converter",
+    language: "he",
+  },
+  {
+    slug: "cholesterol-converter",
+    language: "hi",
+  },
+  {
+    slug: "cholesterol-converter",
+    language: "id",
+  },
+  {
+    slug: "cholesterol-converter",
+    language: "it",
+  },
+  {
+    slug: "cholesterol-converter",
+    language: "ja",
+  },
+  {
+    slug: "cholesterol-converter",
+    language: "ko",
+  },
+  {
+    slug: "cholesterol-converter",
+    language: "ms",
+  },
+  {
+    slug: "cholesterol-converter",
+    language: "nl",
+  },
+  {
+    slug: "cholesterol-converter",
+    language: "no",
+  },
+  {
+    slug: "cholesterol-converter",
+    language: "pl",
+  },
+  {
+    slug: "cholesterol-converter",
+    language: "pt",
+  },
+  {
+    slug: "cholesterol-converter",
+    language: "ru",
+  },
+  {
+    slug: "cholesterol-converter",
+    language: "sv",
+  },
+  {
+    slug: "cholesterol-converter",
+    language: "th",
+  },
+  {
+    slug: "cholesterol-converter",
+    language: "tr",
+  },
+  {
+    slug: "cholesterol-converter",
+    language: "vi",
+  },
+  {
+    slug: "cholesterol-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "cholesterol-converter",
     language: "zh-TW",
   },
   {
@@ -30454,6 +30914,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "csv-to-anki-converter",
+    language: "ar",
+  },
+  {
+    slug: "csv-to-anki-converter",
+    language: "de",
+  },
+  {
+    slug: "csv-to-anki-converter",
+    language: "en",
+  },
+  {
+    slug: "csv-to-anki-converter",
+    language: "es",
+  },
+  {
+    slug: "csv-to-anki-converter",
+    language: "fr",
+  },
+  {
+    slug: "csv-to-anki-converter",
+    language: "he",
+  },
+  {
+    slug: "csv-to-anki-converter",
+    language: "hi",
+  },
+  {
+    slug: "csv-to-anki-converter",
+    language: "id",
+  },
+  {
+    slug: "csv-to-anki-converter",
+    language: "it",
+  },
+  {
+    slug: "csv-to-anki-converter",
+    language: "ja",
+  },
+  {
+    slug: "csv-to-anki-converter",
+    language: "ko",
+  },
+  {
+    slug: "csv-to-anki-converter",
+    language: "ms",
+  },
+  {
+    slug: "csv-to-anki-converter",
+    language: "nl",
+  },
+  {
+    slug: "csv-to-anki-converter",
+    language: "no",
+  },
+  {
+    slug: "csv-to-anki-converter",
+    language: "pl",
+  },
+  {
+    slug: "csv-to-anki-converter",
+    language: "pt",
+  },
+  {
+    slug: "csv-to-anki-converter",
+    language: "ru",
+  },
+  {
+    slug: "csv-to-anki-converter",
+    language: "sv",
+  },
+  {
+    slug: "csv-to-anki-converter",
+    language: "th",
+  },
+  {
+    slug: "csv-to-anki-converter",
+    language: "tr",
+  },
+  {
+    slug: "csv-to-anki-converter",
+    language: "vi",
+  },
+  {
+    slug: "csv-to-anki-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "csv-to-anki-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "csv-to-gpx-converter",
     language: "ar",
   },
@@ -32843,6 +33395,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "cut-list-optimizer",
+    language: "zh-TW",
+  },
+  {
+    slug: "cycling-power-calculator",
+    language: "ar",
+  },
+  {
+    slug: "cycling-power-calculator",
+    language: "de",
+  },
+  {
+    slug: "cycling-power-calculator",
+    language: "en",
+  },
+  {
+    slug: "cycling-power-calculator",
+    language: "es",
+  },
+  {
+    slug: "cycling-power-calculator",
+    language: "fr",
+  },
+  {
+    slug: "cycling-power-calculator",
+    language: "he",
+  },
+  {
+    slug: "cycling-power-calculator",
+    language: "hi",
+  },
+  {
+    slug: "cycling-power-calculator",
+    language: "id",
+  },
+  {
+    slug: "cycling-power-calculator",
+    language: "it",
+  },
+  {
+    slug: "cycling-power-calculator",
+    language: "ja",
+  },
+  {
+    slug: "cycling-power-calculator",
+    language: "ko",
+  },
+  {
+    slug: "cycling-power-calculator",
+    language: "ms",
+  },
+  {
+    slug: "cycling-power-calculator",
+    language: "nl",
+  },
+  {
+    slug: "cycling-power-calculator",
+    language: "no",
+  },
+  {
+    slug: "cycling-power-calculator",
+    language: "pl",
+  },
+  {
+    slug: "cycling-power-calculator",
+    language: "pt",
+  },
+  {
+    slug: "cycling-power-calculator",
+    language: "ru",
+  },
+  {
+    slug: "cycling-power-calculator",
+    language: "sv",
+  },
+  {
+    slug: "cycling-power-calculator",
+    language: "th",
+  },
+  {
+    slug: "cycling-power-calculator",
+    language: "tr",
+  },
+  {
+    slug: "cycling-power-calculator",
+    language: "vi",
+  },
+  {
+    slug: "cycling-power-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "cycling-power-calculator",
     language: "zh-TW",
   },
   {
@@ -41954,6 +42598,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "enterprise-value-calculator",
+    language: "ar",
+  },
+  {
+    slug: "enterprise-value-calculator",
+    language: "de",
+  },
+  {
+    slug: "enterprise-value-calculator",
+    language: "en",
+  },
+  {
+    slug: "enterprise-value-calculator",
+    language: "es",
+  },
+  {
+    slug: "enterprise-value-calculator",
+    language: "fr",
+  },
+  {
+    slug: "enterprise-value-calculator",
+    language: "he",
+  },
+  {
+    slug: "enterprise-value-calculator",
+    language: "hi",
+  },
+  {
+    slug: "enterprise-value-calculator",
+    language: "id",
+  },
+  {
+    slug: "enterprise-value-calculator",
+    language: "it",
+  },
+  {
+    slug: "enterprise-value-calculator",
+    language: "ja",
+  },
+  {
+    slug: "enterprise-value-calculator",
+    language: "ko",
+  },
+  {
+    slug: "enterprise-value-calculator",
+    language: "ms",
+  },
+  {
+    slug: "enterprise-value-calculator",
+    language: "nl",
+  },
+  {
+    slug: "enterprise-value-calculator",
+    language: "no",
+  },
+  {
+    slug: "enterprise-value-calculator",
+    language: "pl",
+  },
+  {
+    slug: "enterprise-value-calculator",
+    language: "pt",
+  },
+  {
+    slug: "enterprise-value-calculator",
+    language: "ru",
+  },
+  {
+    slug: "enterprise-value-calculator",
+    language: "sv",
+  },
+  {
+    slug: "enterprise-value-calculator",
+    language: "th",
+  },
+  {
+    slug: "enterprise-value-calculator",
+    language: "tr",
+  },
+  {
+    slug: "enterprise-value-calculator",
+    language: "vi",
+  },
+  {
+    slug: "enterprise-value-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "enterprise-value-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "env-converter",
     language: "ar",
   },
@@ -44711,6 +45447,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "exif-viewer",
+    language: "zh-TW",
+  },
+  {
+    slug: "expected-value-calculator",
+    language: "ar",
+  },
+  {
+    slug: "expected-value-calculator",
+    language: "de",
+  },
+  {
+    slug: "expected-value-calculator",
+    language: "en",
+  },
+  {
+    slug: "expected-value-calculator",
+    language: "es",
+  },
+  {
+    slug: "expected-value-calculator",
+    language: "fr",
+  },
+  {
+    slug: "expected-value-calculator",
+    language: "he",
+  },
+  {
+    slug: "expected-value-calculator",
+    language: "hi",
+  },
+  {
+    slug: "expected-value-calculator",
+    language: "id",
+  },
+  {
+    slug: "expected-value-calculator",
+    language: "it",
+  },
+  {
+    slug: "expected-value-calculator",
+    language: "ja",
+  },
+  {
+    slug: "expected-value-calculator",
+    language: "ko",
+  },
+  {
+    slug: "expected-value-calculator",
+    language: "ms",
+  },
+  {
+    slug: "expected-value-calculator",
+    language: "nl",
+  },
+  {
+    slug: "expected-value-calculator",
+    language: "no",
+  },
+  {
+    slug: "expected-value-calculator",
+    language: "pl",
+  },
+  {
+    slug: "expected-value-calculator",
+    language: "pt",
+  },
+  {
+    slug: "expected-value-calculator",
+    language: "ru",
+  },
+  {
+    slug: "expected-value-calculator",
+    language: "sv",
+  },
+  {
+    slug: "expected-value-calculator",
+    language: "th",
+  },
+  {
+    slug: "expected-value-calculator",
+    language: "tr",
+  },
+  {
+    slug: "expected-value-calculator",
+    language: "vi",
+  },
+  {
+    slug: "expected-value-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "expected-value-calculator",
     language: "zh-TW",
   },
   {
@@ -53914,6 +54742,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "google-maps-timeline-to-gpx-converter",
+    language: "ar",
+  },
+  {
+    slug: "google-maps-timeline-to-gpx-converter",
+    language: "de",
+  },
+  {
+    slug: "google-maps-timeline-to-gpx-converter",
+    language: "en",
+  },
+  {
+    slug: "google-maps-timeline-to-gpx-converter",
+    language: "es",
+  },
+  {
+    slug: "google-maps-timeline-to-gpx-converter",
+    language: "fr",
+  },
+  {
+    slug: "google-maps-timeline-to-gpx-converter",
+    language: "he",
+  },
+  {
+    slug: "google-maps-timeline-to-gpx-converter",
+    language: "hi",
+  },
+  {
+    slug: "google-maps-timeline-to-gpx-converter",
+    language: "id",
+  },
+  {
+    slug: "google-maps-timeline-to-gpx-converter",
+    language: "it",
+  },
+  {
+    slug: "google-maps-timeline-to-gpx-converter",
+    language: "ja",
+  },
+  {
+    slug: "google-maps-timeline-to-gpx-converter",
+    language: "ko",
+  },
+  {
+    slug: "google-maps-timeline-to-gpx-converter",
+    language: "ms",
+  },
+  {
+    slug: "google-maps-timeline-to-gpx-converter",
+    language: "nl",
+  },
+  {
+    slug: "google-maps-timeline-to-gpx-converter",
+    language: "no",
+  },
+  {
+    slug: "google-maps-timeline-to-gpx-converter",
+    language: "pl",
+  },
+  {
+    slug: "google-maps-timeline-to-gpx-converter",
+    language: "pt",
+  },
+  {
+    slug: "google-maps-timeline-to-gpx-converter",
+    language: "ru",
+  },
+  {
+    slug: "google-maps-timeline-to-gpx-converter",
+    language: "sv",
+  },
+  {
+    slug: "google-maps-timeline-to-gpx-converter",
+    language: "th",
+  },
+  {
+    slug: "google-maps-timeline-to-gpx-converter",
+    language: "tr",
+  },
+  {
+    slug: "google-maps-timeline-to-gpx-converter",
+    language: "vi",
+  },
+  {
+    slug: "google-maps-timeline-to-gpx-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "google-maps-timeline-to-gpx-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "google-shopping-feed-validator",
     language: "ar",
   },
@@ -54003,6 +54923,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "google-shopping-feed-validator",
+    language: "zh-TW",
+  },
+  {
+    slug: "gordon-growth-model-calculator",
+    language: "ar",
+  },
+  {
+    slug: "gordon-growth-model-calculator",
+    language: "de",
+  },
+  {
+    slug: "gordon-growth-model-calculator",
+    language: "en",
+  },
+  {
+    slug: "gordon-growth-model-calculator",
+    language: "es",
+  },
+  {
+    slug: "gordon-growth-model-calculator",
+    language: "fr",
+  },
+  {
+    slug: "gordon-growth-model-calculator",
+    language: "he",
+  },
+  {
+    slug: "gordon-growth-model-calculator",
+    language: "hi",
+  },
+  {
+    slug: "gordon-growth-model-calculator",
+    language: "id",
+  },
+  {
+    slug: "gordon-growth-model-calculator",
+    language: "it",
+  },
+  {
+    slug: "gordon-growth-model-calculator",
+    language: "ja",
+  },
+  {
+    slug: "gordon-growth-model-calculator",
+    language: "ko",
+  },
+  {
+    slug: "gordon-growth-model-calculator",
+    language: "ms",
+  },
+  {
+    slug: "gordon-growth-model-calculator",
+    language: "nl",
+  },
+  {
+    slug: "gordon-growth-model-calculator",
+    language: "no",
+  },
+  {
+    slug: "gordon-growth-model-calculator",
+    language: "pl",
+  },
+  {
+    slug: "gordon-growth-model-calculator",
+    language: "pt",
+  },
+  {
+    slug: "gordon-growth-model-calculator",
+    language: "ru",
+  },
+  {
+    slug: "gordon-growth-model-calculator",
+    language: "sv",
+  },
+  {
+    slug: "gordon-growth-model-calculator",
+    language: "th",
+  },
+  {
+    slug: "gordon-growth-model-calculator",
+    language: "tr",
+  },
+  {
+    slug: "gordon-growth-model-calculator",
+    language: "vi",
+  },
+  {
+    slug: "gordon-growth-model-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "gordon-growth-model-calculator",
     language: "zh-TW",
   },
   {
@@ -64862,6 +65874,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "impulse-and-momentum-calculator",
+    language: "ar",
+  },
+  {
+    slug: "impulse-and-momentum-calculator",
+    language: "de",
+  },
+  {
+    slug: "impulse-and-momentum-calculator",
+    language: "en",
+  },
+  {
+    slug: "impulse-and-momentum-calculator",
+    language: "es",
+  },
+  {
+    slug: "impulse-and-momentum-calculator",
+    language: "fr",
+  },
+  {
+    slug: "impulse-and-momentum-calculator",
+    language: "he",
+  },
+  {
+    slug: "impulse-and-momentum-calculator",
+    language: "hi",
+  },
+  {
+    slug: "impulse-and-momentum-calculator",
+    language: "id",
+  },
+  {
+    slug: "impulse-and-momentum-calculator",
+    language: "it",
+  },
+  {
+    slug: "impulse-and-momentum-calculator",
+    language: "ja",
+  },
+  {
+    slug: "impulse-and-momentum-calculator",
+    language: "ko",
+  },
+  {
+    slug: "impulse-and-momentum-calculator",
+    language: "ms",
+  },
+  {
+    slug: "impulse-and-momentum-calculator",
+    language: "nl",
+  },
+  {
+    slug: "impulse-and-momentum-calculator",
+    language: "no",
+  },
+  {
+    slug: "impulse-and-momentum-calculator",
+    language: "pl",
+  },
+  {
+    slug: "impulse-and-momentum-calculator",
+    language: "pt",
+  },
+  {
+    slug: "impulse-and-momentum-calculator",
+    language: "ru",
+  },
+  {
+    slug: "impulse-and-momentum-calculator",
+    language: "sv",
+  },
+  {
+    slug: "impulse-and-momentum-calculator",
+    language: "th",
+  },
+  {
+    slug: "impulse-and-momentum-calculator",
+    language: "tr",
+  },
+  {
+    slug: "impulse-and-momentum-calculator",
+    language: "vi",
+  },
+  {
+    slug: "impulse-and-momentum-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "impulse-and-momentum-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "inclined-plane-calculator",
     language: "ar",
   },
@@ -65135,6 +66239,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "intel-hex-to-bin",
+    language: "zh-TW",
+  },
+  {
+    slug: "interest-coverage-ratio-calculator",
+    language: "ar",
+  },
+  {
+    slug: "interest-coverage-ratio-calculator",
+    language: "de",
+  },
+  {
+    slug: "interest-coverage-ratio-calculator",
+    language: "en",
+  },
+  {
+    slug: "interest-coverage-ratio-calculator",
+    language: "es",
+  },
+  {
+    slug: "interest-coverage-ratio-calculator",
+    language: "fr",
+  },
+  {
+    slug: "interest-coverage-ratio-calculator",
+    language: "he",
+  },
+  {
+    slug: "interest-coverage-ratio-calculator",
+    language: "hi",
+  },
+  {
+    slug: "interest-coverage-ratio-calculator",
+    language: "id",
+  },
+  {
+    slug: "interest-coverage-ratio-calculator",
+    language: "it",
+  },
+  {
+    slug: "interest-coverage-ratio-calculator",
+    language: "ja",
+  },
+  {
+    slug: "interest-coverage-ratio-calculator",
+    language: "ko",
+  },
+  {
+    slug: "interest-coverage-ratio-calculator",
+    language: "ms",
+  },
+  {
+    slug: "interest-coverage-ratio-calculator",
+    language: "nl",
+  },
+  {
+    slug: "interest-coverage-ratio-calculator",
+    language: "no",
+  },
+  {
+    slug: "interest-coverage-ratio-calculator",
+    language: "pl",
+  },
+  {
+    slug: "interest-coverage-ratio-calculator",
+    language: "pt",
+  },
+  {
+    slug: "interest-coverage-ratio-calculator",
+    language: "ru",
+  },
+  {
+    slug: "interest-coverage-ratio-calculator",
+    language: "sv",
+  },
+  {
+    slug: "interest-coverage-ratio-calculator",
+    language: "th",
+  },
+  {
+    slug: "interest-coverage-ratio-calculator",
+    language: "tr",
+  },
+  {
+    slug: "interest-coverage-ratio-calculator",
+    language: "vi",
+  },
+  {
+    slug: "interest-coverage-ratio-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "interest-coverage-ratio-calculator",
     language: "zh-TW",
   },
   {
@@ -70931,6 +72127,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "json-to-yaml-converter",
+    language: "zh-TW",
+  },
+  {
+    slug: "json-translation-checker",
+    language: "ar",
+  },
+  {
+    slug: "json-translation-checker",
+    language: "de",
+  },
+  {
+    slug: "json-translation-checker",
+    language: "en",
+  },
+  {
+    slug: "json-translation-checker",
+    language: "es",
+  },
+  {
+    slug: "json-translation-checker",
+    language: "fr",
+  },
+  {
+    slug: "json-translation-checker",
+    language: "he",
+  },
+  {
+    slug: "json-translation-checker",
+    language: "hi",
+  },
+  {
+    slug: "json-translation-checker",
+    language: "id",
+  },
+  {
+    slug: "json-translation-checker",
+    language: "it",
+  },
+  {
+    slug: "json-translation-checker",
+    language: "ja",
+  },
+  {
+    slug: "json-translation-checker",
+    language: "ko",
+  },
+  {
+    slug: "json-translation-checker",
+    language: "ms",
+  },
+  {
+    slug: "json-translation-checker",
+    language: "nl",
+  },
+  {
+    slug: "json-translation-checker",
+    language: "no",
+  },
+  {
+    slug: "json-translation-checker",
+    language: "pl",
+  },
+  {
+    slug: "json-translation-checker",
+    language: "pt",
+  },
+  {
+    slug: "json-translation-checker",
+    language: "ru",
+  },
+  {
+    slug: "json-translation-checker",
+    language: "sv",
+  },
+  {
+    slug: "json-translation-checker",
+    language: "th",
+  },
+  {
+    slug: "json-translation-checker",
+    language: "tr",
+  },
+  {
+    slug: "json-translation-checker",
+    language: "vi",
+  },
+  {
+    slug: "json-translation-checker",
+    language: "zh-CN",
+  },
+  {
+    slug: "json-translation-checker",
     language: "zh-TW",
   },
   {
@@ -94023,6 +95311,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "password-strength-checker",
+    language: "zh-TW",
+  },
+  {
+    slug: "paver-calculator",
+    language: "ar",
+  },
+  {
+    slug: "paver-calculator",
+    language: "de",
+  },
+  {
+    slug: "paver-calculator",
+    language: "en",
+  },
+  {
+    slug: "paver-calculator",
+    language: "es",
+  },
+  {
+    slug: "paver-calculator",
+    language: "fr",
+  },
+  {
+    slug: "paver-calculator",
+    language: "he",
+  },
+  {
+    slug: "paver-calculator",
+    language: "hi",
+  },
+  {
+    slug: "paver-calculator",
+    language: "id",
+  },
+  {
+    slug: "paver-calculator",
+    language: "it",
+  },
+  {
+    slug: "paver-calculator",
+    language: "ja",
+  },
+  {
+    slug: "paver-calculator",
+    language: "ko",
+  },
+  {
+    slug: "paver-calculator",
+    language: "ms",
+  },
+  {
+    slug: "paver-calculator",
+    language: "nl",
+  },
+  {
+    slug: "paver-calculator",
+    language: "no",
+  },
+  {
+    slug: "paver-calculator",
+    language: "pl",
+  },
+  {
+    slug: "paver-calculator",
+    language: "pt",
+  },
+  {
+    slug: "paver-calculator",
+    language: "ru",
+  },
+  {
+    slug: "paver-calculator",
+    language: "sv",
+  },
+  {
+    slug: "paver-calculator",
+    language: "th",
+  },
+  {
+    slug: "paver-calculator",
+    language: "tr",
+  },
+  {
+    slug: "paver-calculator",
+    language: "vi",
+  },
+  {
+    slug: "paver-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "paver-calculator",
     language: "zh-TW",
   },
   {
@@ -118038,6 +119418,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "seamless-texture-maker",
+    language: "ar",
+  },
+  {
+    slug: "seamless-texture-maker",
+    language: "de",
+  },
+  {
+    slug: "seamless-texture-maker",
+    language: "en",
+  },
+  {
+    slug: "seamless-texture-maker",
+    language: "es",
+  },
+  {
+    slug: "seamless-texture-maker",
+    language: "fr",
+  },
+  {
+    slug: "seamless-texture-maker",
+    language: "he",
+  },
+  {
+    slug: "seamless-texture-maker",
+    language: "hi",
+  },
+  {
+    slug: "seamless-texture-maker",
+    language: "id",
+  },
+  {
+    slug: "seamless-texture-maker",
+    language: "it",
+  },
+  {
+    slug: "seamless-texture-maker",
+    language: "ja",
+  },
+  {
+    slug: "seamless-texture-maker",
+    language: "ko",
+  },
+  {
+    slug: "seamless-texture-maker",
+    language: "ms",
+  },
+  {
+    slug: "seamless-texture-maker",
+    language: "nl",
+  },
+  {
+    slug: "seamless-texture-maker",
+    language: "no",
+  },
+  {
+    slug: "seamless-texture-maker",
+    language: "pl",
+  },
+  {
+    slug: "seamless-texture-maker",
+    language: "pt",
+  },
+  {
+    slug: "seamless-texture-maker",
+    language: "ru",
+  },
+  {
+    slug: "seamless-texture-maker",
+    language: "sv",
+  },
+  {
+    slug: "seamless-texture-maker",
+    language: "th",
+  },
+  {
+    slug: "seamless-texture-maker",
+    language: "tr",
+  },
+  {
+    slug: "seamless-texture-maker",
+    language: "vi",
+  },
+  {
+    slug: "seamless-texture-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "seamless-texture-maker",
+    language: "zh-TW",
+  },
+  {
     slug: "secret-santa-generator",
     language: "ar",
   },
@@ -122086,6 +123558,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "snells-law-calculator",
+    language: "ar",
+  },
+  {
+    slug: "snells-law-calculator",
+    language: "de",
+  },
+  {
+    slug: "snells-law-calculator",
+    language: "en",
+  },
+  {
+    slug: "snells-law-calculator",
+    language: "es",
+  },
+  {
+    slug: "snells-law-calculator",
+    language: "fr",
+  },
+  {
+    slug: "snells-law-calculator",
+    language: "he",
+  },
+  {
+    slug: "snells-law-calculator",
+    language: "hi",
+  },
+  {
+    slug: "snells-law-calculator",
+    language: "id",
+  },
+  {
+    slug: "snells-law-calculator",
+    language: "it",
+  },
+  {
+    slug: "snells-law-calculator",
+    language: "ja",
+  },
+  {
+    slug: "snells-law-calculator",
+    language: "ko",
+  },
+  {
+    slug: "snells-law-calculator",
+    language: "ms",
+  },
+  {
+    slug: "snells-law-calculator",
+    language: "nl",
+  },
+  {
+    slug: "snells-law-calculator",
+    language: "no",
+  },
+  {
+    slug: "snells-law-calculator",
+    language: "pl",
+  },
+  {
+    slug: "snells-law-calculator",
+    language: "pt",
+  },
+  {
+    slug: "snells-law-calculator",
+    language: "ru",
+  },
+  {
+    slug: "snells-law-calculator",
+    language: "sv",
+  },
+  {
+    slug: "snells-law-calculator",
+    language: "th",
+  },
+  {
+    slug: "snells-law-calculator",
+    language: "tr",
+  },
+  {
+    slug: "snells-law-calculator",
+    language: "vi",
+  },
+  {
+    slug: "snells-law-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "snells-law-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "soil-calculator",
     language: "ar",
   },
@@ -125306,6 +126870,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "steps-per-mm-calculator",
+    language: "ar",
+  },
+  {
+    slug: "steps-per-mm-calculator",
+    language: "de",
+  },
+  {
+    slug: "steps-per-mm-calculator",
+    language: "en",
+  },
+  {
+    slug: "steps-per-mm-calculator",
+    language: "es",
+  },
+  {
+    slug: "steps-per-mm-calculator",
+    language: "fr",
+  },
+  {
+    slug: "steps-per-mm-calculator",
+    language: "he",
+  },
+  {
+    slug: "steps-per-mm-calculator",
+    language: "hi",
+  },
+  {
+    slug: "steps-per-mm-calculator",
+    language: "id",
+  },
+  {
+    slug: "steps-per-mm-calculator",
+    language: "it",
+  },
+  {
+    slug: "steps-per-mm-calculator",
+    language: "ja",
+  },
+  {
+    slug: "steps-per-mm-calculator",
+    language: "ko",
+  },
+  {
+    slug: "steps-per-mm-calculator",
+    language: "ms",
+  },
+  {
+    slug: "steps-per-mm-calculator",
+    language: "nl",
+  },
+  {
+    slug: "steps-per-mm-calculator",
+    language: "no",
+  },
+  {
+    slug: "steps-per-mm-calculator",
+    language: "pl",
+  },
+  {
+    slug: "steps-per-mm-calculator",
+    language: "pt",
+  },
+  {
+    slug: "steps-per-mm-calculator",
+    language: "ru",
+  },
+  {
+    slug: "steps-per-mm-calculator",
+    language: "sv",
+  },
+  {
+    slug: "steps-per-mm-calculator",
+    language: "th",
+  },
+  {
+    slug: "steps-per-mm-calculator",
+    language: "tr",
+  },
+  {
+    slug: "steps-per-mm-calculator",
+    language: "vi",
+  },
+  {
+    slug: "steps-per-mm-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "steps-per-mm-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "steps-to-distance-calculator",
     language: "ar",
   },
@@ -127606,6 +129262,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "surface-area-calculator",
+    language: "ar",
+  },
+  {
+    slug: "surface-area-calculator",
+    language: "de",
+  },
+  {
+    slug: "surface-area-calculator",
+    language: "en",
+  },
+  {
+    slug: "surface-area-calculator",
+    language: "es",
+  },
+  {
+    slug: "surface-area-calculator",
+    language: "fr",
+  },
+  {
+    slug: "surface-area-calculator",
+    language: "he",
+  },
+  {
+    slug: "surface-area-calculator",
+    language: "hi",
+  },
+  {
+    slug: "surface-area-calculator",
+    language: "id",
+  },
+  {
+    slug: "surface-area-calculator",
+    language: "it",
+  },
+  {
+    slug: "surface-area-calculator",
+    language: "ja",
+  },
+  {
+    slug: "surface-area-calculator",
+    language: "ko",
+  },
+  {
+    slug: "surface-area-calculator",
+    language: "ms",
+  },
+  {
+    slug: "surface-area-calculator",
+    language: "nl",
+  },
+  {
+    slug: "surface-area-calculator",
+    language: "no",
+  },
+  {
+    slug: "surface-area-calculator",
+    language: "pl",
+  },
+  {
+    slug: "surface-area-calculator",
+    language: "pt",
+  },
+  {
+    slug: "surface-area-calculator",
+    language: "ru",
+  },
+  {
+    slug: "surface-area-calculator",
+    language: "sv",
+  },
+  {
+    slug: "surface-area-calculator",
+    language: "th",
+  },
+  {
+    slug: "surface-area-calculator",
+    language: "tr",
+  },
+  {
+    slug: "surface-area-calculator",
+    language: "vi",
+  },
+  {
+    slug: "surface-area-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "surface-area-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "survey-sample-size-calculator",
     language: "ar",
   },
@@ -129443,6 +131191,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "tcx-viewer",
+    language: "zh-TW",
+  },
+  {
+    slug: "telegram-chat-to-csv-converter",
+    language: "ar",
+  },
+  {
+    slug: "telegram-chat-to-csv-converter",
+    language: "de",
+  },
+  {
+    slug: "telegram-chat-to-csv-converter",
+    language: "en",
+  },
+  {
+    slug: "telegram-chat-to-csv-converter",
+    language: "es",
+  },
+  {
+    slug: "telegram-chat-to-csv-converter",
+    language: "fr",
+  },
+  {
+    slug: "telegram-chat-to-csv-converter",
+    language: "he",
+  },
+  {
+    slug: "telegram-chat-to-csv-converter",
+    language: "hi",
+  },
+  {
+    slug: "telegram-chat-to-csv-converter",
+    language: "id",
+  },
+  {
+    slug: "telegram-chat-to-csv-converter",
+    language: "it",
+  },
+  {
+    slug: "telegram-chat-to-csv-converter",
+    language: "ja",
+  },
+  {
+    slug: "telegram-chat-to-csv-converter",
+    language: "ko",
+  },
+  {
+    slug: "telegram-chat-to-csv-converter",
+    language: "ms",
+  },
+  {
+    slug: "telegram-chat-to-csv-converter",
+    language: "nl",
+  },
+  {
+    slug: "telegram-chat-to-csv-converter",
+    language: "no",
+  },
+  {
+    slug: "telegram-chat-to-csv-converter",
+    language: "pl",
+  },
+  {
+    slug: "telegram-chat-to-csv-converter",
+    language: "pt",
+  },
+  {
+    slug: "telegram-chat-to-csv-converter",
+    language: "ru",
+  },
+  {
+    slug: "telegram-chat-to-csv-converter",
+    language: "sv",
+  },
+  {
+    slug: "telegram-chat-to-csv-converter",
+    language: "th",
+  },
+  {
+    slug: "telegram-chat-to-csv-converter",
+    language: "tr",
+  },
+  {
+    slug: "telegram-chat-to-csv-converter",
+    language: "vi",
+  },
+  {
+    slug: "telegram-chat-to-csv-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "telegram-chat-to-csv-converter",
     language: "zh-TW",
   },
   {
@@ -142047,6 +143887,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "waterfall-chart-maker",
+    language: "zh-TW",
+  },
+  {
+    slug: "watts-per-kg-calculator",
+    language: "ar",
+  },
+  {
+    slug: "watts-per-kg-calculator",
+    language: "de",
+  },
+  {
+    slug: "watts-per-kg-calculator",
+    language: "en",
+  },
+  {
+    slug: "watts-per-kg-calculator",
+    language: "es",
+  },
+  {
+    slug: "watts-per-kg-calculator",
+    language: "fr",
+  },
+  {
+    slug: "watts-per-kg-calculator",
+    language: "he",
+  },
+  {
+    slug: "watts-per-kg-calculator",
+    language: "hi",
+  },
+  {
+    slug: "watts-per-kg-calculator",
+    language: "id",
+  },
+  {
+    slug: "watts-per-kg-calculator",
+    language: "it",
+  },
+  {
+    slug: "watts-per-kg-calculator",
+    language: "ja",
+  },
+  {
+    slug: "watts-per-kg-calculator",
+    language: "ko",
+  },
+  {
+    slug: "watts-per-kg-calculator",
+    language: "ms",
+  },
+  {
+    slug: "watts-per-kg-calculator",
+    language: "nl",
+  },
+  {
+    slug: "watts-per-kg-calculator",
+    language: "no",
+  },
+  {
+    slug: "watts-per-kg-calculator",
+    language: "pl",
+  },
+  {
+    slug: "watts-per-kg-calculator",
+    language: "pt",
+  },
+  {
+    slug: "watts-per-kg-calculator",
+    language: "ru",
+  },
+  {
+    slug: "watts-per-kg-calculator",
+    language: "sv",
+  },
+  {
+    slug: "watts-per-kg-calculator",
+    language: "th",
+  },
+  {
+    slug: "watts-per-kg-calculator",
+    language: "tr",
+  },
+  {
+    slug: "watts-per-kg-calculator",
+    language: "vi",
+  },
+  {
+    slug: "watts-per-kg-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "watts-per-kg-calculator",
     language: "zh-TW",
   },
   {

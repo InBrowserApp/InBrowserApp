@@ -1,0 +1,4 @@
+{
+  "name": "Bisiklet için watt/kilogram hesaplayıcı",
+  "description": "Watt cinsinden güç ve kg veya lb cinsinden bisikletçi ağırlığıyla güç/ağırlık oranını hesaplayın. Hedef W/kg için gereken gücü ve mevcut güçle farkı görün."
+}

@@ -1,0 +1,22 @@
+{
+  "inputs": "損益表",
+  "ebit": "息稅前利潤（EBIT）",
+  "interest": "利息費用",
+  "target": "目標保障倍數（×，選填）",
+  "hint": "使用相同期間、幣別和單位。利息費用輸入正數，虧損輸入負數。",
+  "invalid": "請輸入最多 15 位數字，不使用千分位符號。",
+  "positive": "請輸入大於零的數值。",
+  "zero": "沒有利息費用時，比率無定義。",
+  "results": "利息保障",
+  "ratio": "利息保障倍數",
+  "required": "目標所需 EBIT",
+  "surplus": "超出目標的 EBIT",
+  "shortfall": "EBIT 缺口",
+  "met": "EBIT 恰好達到目標。",
+  "empty": "請輸入 EBIT 和利息費用。",
+  "clear": "清除",
+  "example": "載入範例",
+  "copy": "複製結果",
+  "copied": "已複製",
+  "failed": "複製失敗"
+}

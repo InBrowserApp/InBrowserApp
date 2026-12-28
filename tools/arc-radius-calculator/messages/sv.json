@@ -1,0 +1,23 @@
+{
+  "chord": "Kordans längd",
+  "height": "Båghöjd (pilhöjd)",
+  "hint": "Mät det raka avståndet mellan ändpunkterna och därefter vinkelrätt från linjens mittpunkt till bågen.",
+  "unit": "Enhet",
+  "unitHint": "Använd samma enhet för båda måtten. När du ändrar beteckningen förblir siffrorna oförändrade.",
+  "minor": "Mindre båge",
+  "major": "Större båge",
+  "half": "Halvcirkel",
+  "radius": "Radie",
+  "diameter": "Diameter",
+  "length": "Båglängd",
+  "angle": "Medelpunktsvinkel",
+  "area": "Segmentarea",
+  "invalid": "Ange ett positivt tal utan tusentalsavgränsare.",
+  "empty": "Ange kordans längd och båghöjden.",
+  "range": "Måtten ligger utanför beräkningsintervallet.",
+  "example": "Ladda exempel",
+  "clear": "Rensa",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "copyFailed": "Kopieringen misslyckades"
+}

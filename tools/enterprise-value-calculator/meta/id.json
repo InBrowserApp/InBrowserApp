@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Nilai Perusahaan",
+  "description": "Hitung nilai perusahaan (EV) dan utang bersih dari kapitalisasi pasar, utang, dan kas. Masukkan EBITDA tahunan untuk menghitung rasio EV/EBITDA."
+}

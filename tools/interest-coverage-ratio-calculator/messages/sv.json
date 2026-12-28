@@ -1,0 +1,22 @@
+{
+  "inputs": "Resultaträkning",
+  "ebit": "Resultat före räntor och skatt (EBIT)",
+  "interest": "Räntekostnad",
+  "target": "Måltäckning (×, valfritt)",
+  "hint": "Använd samma period, valuta och skala. Ange ränta som positiv kostnad och förlust med minustecken.",
+  "invalid": "Ange högst 15 siffror utan tusentalsavgränsare.",
+  "positive": "Ange ett värde större än noll.",
+  "zero": "Utan räntekostnad är nyckeltalet odefinierat.",
+  "results": "Räntetäckning",
+  "ratio": "Räntetäckningsgrad",
+  "required": "EBIT som krävs vid målet",
+  "surplus": "EBIT över målet",
+  "shortfall": "EBIT-underskott",
+  "met": "EBIT når målet exakt.",
+  "empty": "Ange EBIT och räntekostnad.",
+  "clear": "Rensa",
+  "example": "Ladda exempel",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de cobertura de juros",
+  "description": "Calcule a cobertura de juros a partir do EBIT e das despesas com juros. Veja o EBIT necessário para uma meta e o excedente ou déficit."
+}

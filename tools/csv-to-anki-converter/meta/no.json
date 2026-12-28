@@ -1,0 +1,4 @@
+{
+  "name": "CSV til Anki",
+  "description": "Gjør en CSV-fil eller to regnearkkolonner om til en Anki-kortstokk (.apkg). Se forsiden og baksiden av hvert kort og last ned kortstokken lokalt."
+}

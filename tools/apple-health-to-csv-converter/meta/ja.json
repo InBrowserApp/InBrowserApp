@@ -1,0 +1,4 @@
+{
+  "name": "AppleヘルスケアをCSVに変換",
+  "description": "Appleヘルスケアのexport.xmlをブラウザー内でCSVに変換。全記録または歩数・心拍数などの種類を選んで保存できます。"
+}

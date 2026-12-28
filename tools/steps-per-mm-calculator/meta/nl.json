@@ -1,0 +1,4 @@
+{
+  "name": "Stappen per mm calculator",
+  "description": "Bereken het aantal stappen per millimeter en de Klipper rotation_distance voor een 3D-printer- of CNC-as met de riemsteek en poelie of de afmetingen van de spindel."
+}

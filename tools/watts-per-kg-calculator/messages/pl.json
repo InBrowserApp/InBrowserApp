@@ -1,0 +1,23 @@
+{
+  "inputs": "Kolarz i moc",
+  "weight": "Masa kolarza",
+  "unit": "Jednostka masy",
+  "hint": "Nie uwzględniaj roweru ani sprzętu.",
+  "power": "Moc w watach",
+  "powerHint": "Użyj FTP lub średniej mocy dla określonego wysiłku.",
+  "target": "Cel w W/kg (opcjonalnie)",
+  "weightError": "Wpisz masę kolarza większą od zera.",
+  "powerError": "Wpisz zero lub dodatnią liczbę watów.",
+  "targetError": "Wpisz dodatni cel w W/kg albo pozostaw pole puste.",
+  "empty": "Wpisz masę kolarza oraz moc w watach lub cel w W/kg.",
+  "ratio": "Stosunek mocy do masy",
+  "required": "Moc dla celu",
+  "below": "Potrzebna dodatkowa moc",
+  "above": "Moc powyżej celu",
+  "met": "Cel osiągnięty",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść",
+  "copy": "Kopiuj podsumowanie",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

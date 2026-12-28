@@ -283,6 +283,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "app-icon-generator",
   },
   {
+    category: "spreadsheet",
+    name: "Konwerter Apple Health na CSV",
+    slug: "apple-health-to-csv-converter",
+  },
+  {
     category: "finance",
     name: "Kalkulator efektywnej rocznej stopy zwrotu",
     slug: "apy-calculator",
@@ -293,6 +298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aquarium-water-change-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator promienia łuku",
+    slug: "arc-radius-calculator",
+  },
+  {
     category: "developer",
     name: "Przeglądarka archiwów",
     slug: "archive-viewer",
@@ -301,6 +311,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Kalkulator pola figur",
     slug: "area-calculator",
+  },
+  {
+    category: "science",
+    name: "Kalkulator momentu bezwładności przekroju",
+    slug: "area-moment-of-inertia-calculator",
   },
   {
     category: "crypto",
@@ -918,6 +933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bulk-qr-code-generator",
   },
   {
+    category: "science",
+    name: "Kalkulator siły wyporu",
+    slug: "buoyancy-calculator",
+  },
+  {
     category: "video",
     name: "Wypalanie napisów w wideo",
     slug: "burn-subtitles-into-video",
@@ -1196,6 +1216,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "Kalkulator Chmod",
     slug: "chmod-calculator",
+  },
+  {
+    category: "science",
+    name: "Konwerter cholesterolu i trójglicerydów",
+    slug: "cholesterol-converter",
   },
   {
     category: "music",
@@ -1658,6 +1683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-aiken-converter",
   },
   {
+    category: "spreadsheet",
+    name: "Konwerter CSV na Anki",
+    slug: "csv-to-anki-converter",
+  },
+  {
     category: "geo",
     name: "Konwerter CSV na GPX",
     slug: "csv-to-gpx-converter",
@@ -1786,6 +1816,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "Optymalizator rozkroju płyt",
     slug: "cut-list-optimizer",
+  },
+  {
+    category: "math",
+    name: "Kalkulator mocy i prędkości roweru",
+    slug: "cycling-power-calculator",
   },
   {
     category: "math",
@@ -2283,6 +2318,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "engine-displacement-calculator",
   },
   {
+    category: "finance",
+    name: "Kalkulator wartości przedsiębiorstwa",
+    slug: "enterprise-value-calculator",
+  },
+  {
     category: "developer",
     name: "Konwerter .env",
     slug: "env-converter",
@@ -2431,6 +2471,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Przeglądarka EXIF",
     slug: "exif-viewer",
+  },
+  {
+    category: "math",
+    name: "Kalkulator wartości oczekiwanej",
+    slug: "expected-value-calculator",
   },
   {
     category: "finance",
@@ -2933,9 +2978,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "google-keep-to-markdown",
   },
   {
+    category: "geo",
+    name: "Konwerter osi czasu Google Maps do GPX",
+    slug: "google-maps-timeline-to-gpx-converter",
+  },
+  {
     category: "web",
     name: "Walidator pliku produktowego Google Shopping",
     slug: "google-shopping-feed-validator",
+  },
+  {
+    category: "finance",
+    name: "Kalkulator modelu Gordona",
+    slug: "gordon-growth-model-calculator",
   },
   {
     category: "math",
@@ -3529,6 +3584,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Kalkulator impulsu i pędu",
+    slug: "impulse-and-momentum-calculator",
+  },
+  {
+    category: "science",
     name: "Kalkulator równi pochyłej",
     slug: "inclined-plane-calculator",
   },
@@ -3541,6 +3601,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "Konwerter Intel HEX i S-record na BIN",
     slug: "intel-hex-to-bin",
+  },
+  {
+    category: "finance",
+    name: "Kalkulator pokrycia odsetek",
+    slug: "interest-coverage-ratio-calculator",
   },
   {
     category: "pdf",
@@ -3856,6 +3921,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "Konwerter JSON → YAML",
     slug: "json-to-yaml-converter",
+  },
+  {
+    category: "developer",
+    name: "Sprawdzanie tłumaczeń JSON",
+    slug: "json-translation-checker",
   },
   {
     category: "json",
@@ -5111,6 +5181,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "crypto",
     name: "Sprawdzanie Siły Hasła",
     slug: "password-strength-checker",
+  },
+  {
+    category: "math",
+    name: "Kalkulator kostki brukowej",
+    slug: "paver-calculator",
   },
   {
     category: "finance",
@@ -6418,6 +6493,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scrypt-key-derivation",
   },
   {
+    category: "image",
+    name: "Generator tekstur bez szwów",
+    slug: "seamless-texture-maker",
+  },
+  {
     category: "random",
     name: "Generator Secret Santa",
     slug: "secret-santa-generator",
@@ -6638,6 +6718,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sms-character-counter",
   },
   {
+    category: "science",
+    name: "Kalkulator prawa Snelliusa",
+    slug: "snells-law-calculator",
+  },
+  {
     category: "math",
     name: "Kalkulator ziemi",
     slug: "soil-calculator",
@@ -6813,6 +6898,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "step-viewer",
   },
   {
+    category: "3d-cad",
+    name: "Kalkulator kroków na milimetr",
+    slug: "steps-per-mm-calculator",
+  },
+  {
     category: "math",
     name: "Kalkulator kroków na kilometry i mile",
     slug: "steps-to-distance-calculator",
@@ -6939,6 +7029,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator pola powierzchni",
+    slug: "surface-area-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator wielkości próby do ankiety",
     slug: "survey-sample-size-calculator",
   },
@@ -7036,6 +7131,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "Przeglądarka TCX i konwerter do GPX",
     slug: "tcx-viewer",
+  },
+  {
+    category: "spreadsheet",
+    name: "Konwerter czatu Telegram do CSV",
+    slug: "telegram-chat-to-csv-converter",
   },
   {
     category: "science",
@@ -7721,6 +7821,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "Kreator wykresów kaskadowych",
     slug: "waterfall-chart-maker",
+  },
+  {
+    category: "math",
+    name: "Kalkulator watów na kilogram dla kolarzy",
+    slug: "watts-per-kg-calculator",
   },
   {
     category: "science",

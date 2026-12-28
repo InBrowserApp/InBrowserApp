@@ -1,0 +1,23 @@
+{
+  "inputs": "Cycliste et puissance",
+  "weight": "Poids du cycliste",
+  "unit": "Unité de poids",
+  "hint": "Sans le vélo ni l’équipement.",
+  "power": "Puissance en watts",
+  "powerHint": "Utilisez la FTP ou la puissance moyenne d’un effort précis.",
+  "target": "Objectif en W/kg (facultatif)",
+  "weightError": "Saisissez un poids supérieur à zéro.",
+  "powerError": "Saisissez zéro ou une puissance positive en watts.",
+  "targetError": "Saisissez un objectif W/kg positif ou laissez le champ vide.",
+  "empty": "Saisissez le poids du cycliste et une puissance en watts ou un objectif W/kg.",
+  "ratio": "Rapport puissance/poids",
+  "required": "Puissance nécessaire",
+  "below": "Puissance supplémentaire nécessaire",
+  "above": "Puissance au-dessus de l’objectif",
+  "met": "Objectif atteint",
+  "example": "Charger un exemple",
+  "clear": "Effacer",
+  "copy": "Copier le résumé",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

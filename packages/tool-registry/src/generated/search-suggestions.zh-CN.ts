@@ -283,6 +283,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "app-icon-generator",
   },
   {
+    category: "spreadsheet",
+    name: "Apple 健康数据转 CSV",
+    slug: "apple-health-to-csv-converter",
+  },
+  {
     category: "finance",
     name: "年收益率计算器",
     slug: "apy-calculator",
@@ -293,6 +298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aquarium-water-change-calculator",
   },
   {
+    category: "math",
+    name: "圆弧半径计算器",
+    slug: "arc-radius-calculator",
+  },
+  {
     category: "developer",
     name: "压缩包查看器",
     slug: "archive-viewer",
@@ -301,6 +311,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "面积计算器",
     slug: "area-calculator",
+  },
+  {
+    category: "science",
+    name: "截面惯性矩计算器",
+    slug: "area-moment-of-inertia-calculator",
   },
   {
     category: "crypto",
@@ -918,6 +933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "bulk-qr-code-generator",
   },
   {
+    category: "science",
+    name: "浮力计算器",
+    slug: "buoyancy-calculator",
+  },
+  {
     category: "video",
     name: "将字幕烧录到视频",
     slug: "burn-subtitles-into-video",
@@ -1196,6 +1216,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "Chmod 计算器",
     slug: "chmod-calculator",
+  },
+  {
+    category: "science",
+    name: "胆固醇和甘油三酯换算器",
+    slug: "cholesterol-converter",
   },
   {
     category: "music",
@@ -1658,6 +1683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-aiken-converter",
   },
   {
+    category: "spreadsheet",
+    name: "CSV 转 Anki 转换器",
+    slug: "csv-to-anki-converter",
+  },
+  {
     category: "geo",
     name: "CSV 转 GPX 转换器",
     slug: "csv-to-gpx-converter",
@@ -1786,6 +1816,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "板材切割排样",
     slug: "cut-list-optimizer",
+  },
+  {
+    category: "math",
+    name: "骑行功率与速度计算器",
+    slug: "cycling-power-calculator",
   },
   {
     category: "math",
@@ -2283,6 +2318,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "engine-displacement-calculator",
   },
   {
+    category: "finance",
+    name: "企业价值计算器",
+    slug: "enterprise-value-calculator",
+  },
+  {
     category: "developer",
     name: ".env 转换器",
     slug: "env-converter",
@@ -2431,6 +2471,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "EXIF 查看器",
     slug: "exif-viewer",
+  },
+  {
+    category: "math",
+    name: "数学期望计算器",
+    slug: "expected-value-calculator",
   },
   {
     category: "finance",
@@ -2933,9 +2978,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "google-keep-to-markdown",
   },
   {
+    category: "geo",
+    name: "Google 地图时间轴转 GPX",
+    slug: "google-maps-timeline-to-gpx-converter",
+  },
+  {
     category: "web",
     name: "Google Shopping 商品 Feed 验证工具",
     slug: "google-shopping-feed-validator",
+  },
+  {
+    category: "finance",
+    name: "戈登增长模型计算器",
+    slug: "gordon-growth-model-calculator",
   },
   {
     category: "math",
@@ -3529,6 +3584,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "冲量与动量计算器",
+    slug: "impulse-and-momentum-calculator",
+  },
+  {
+    category: "science",
     name: "斜面计算器",
     slug: "inclined-plane-calculator",
   },
@@ -3541,6 +3601,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "Intel HEX / S-record 查看器与 BIN 转换器",
     slug: "intel-hex-to-bin",
+  },
+  {
+    category: "finance",
+    name: "利息保障倍数计算器",
+    slug: "interest-coverage-ratio-calculator",
   },
   {
     category: "pdf",
@@ -3856,6 +3921,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "JSON 转 YAML 转换器",
     slug: "json-to-yaml-converter",
+  },
+  {
+    category: "developer",
+    name: "JSON 翻译检查器",
+    slug: "json-translation-checker",
   },
   {
     category: "json",
@@ -5111,6 +5181,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "crypto",
     name: "密码强度检测",
     slug: "password-strength-checker",
+  },
+  {
+    category: "math",
+    name: "铺路砖计算器",
+    slug: "paver-calculator",
   },
   {
     category: "finance",
@@ -6418,6 +6493,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scrypt-key-derivation",
   },
   {
+    category: "image",
+    name: "无缝纹理制作工具",
+    slug: "seamless-texture-maker",
+  },
+  {
     category: "random",
     name: "交换礼物抽签工具",
     slug: "secret-santa-generator",
@@ -6638,6 +6718,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sms-character-counter",
   },
   {
+    category: "science",
+    name: "斯涅尔定律计算器",
+    slug: "snells-law-calculator",
+  },
+  {
     category: "math",
     name: "土壤用量计算器",
     slug: "soil-calculator",
@@ -6813,6 +6898,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "step-viewer",
   },
   {
+    category: "3d-cad",
+    name: "每毫米步数计算器",
+    slug: "steps-per-mm-calculator",
+  },
+  {
     category: "math",
     name: "步数转公里和英里计算器",
     slug: "steps-to-distance-calculator",
@@ -6939,6 +7029,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "表面积计算器",
+    slug: "surface-area-calculator",
+  },
+  {
+    category: "math",
     name: "调查样本量计算器",
     slug: "survey-sample-size-calculator",
   },
@@ -7036,6 +7131,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "geo",
     name: "TCX 查看器与 GPX 转换器",
     slug: "tcx-viewer",
+  },
+  {
+    category: "spreadsheet",
+    name: "Telegram 聊天记录转 CSV",
+    slug: "telegram-chat-to-csv-converter",
   },
   {
     category: "science",
@@ -7721,6 +7821,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "diagram",
     name: "瀑布图生成器",
     slug: "waterfall-chart-maker",
+  },
+  {
+    category: "math",
+    name: "骑行功率体重比计算器",
+    slug: "watts-per-kg-calculator",
   },
   {
     category: "science",

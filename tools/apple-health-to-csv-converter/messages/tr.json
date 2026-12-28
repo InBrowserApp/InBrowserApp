@@ -1,0 +1,23 @@
+{
+  "chooseFile": "export.xml seç",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": "Apple Health dışa aktarımını çıkarıp export.xml dosyasını buraya bırakın",
+  "privacy": "Sağlık verileriniz bu tarayıcıda kalır.",
+  "example": "Örnek verileri deneyin",
+  "clear": "Temizle",
+  "download": "CSV indir",
+  "busy": "Kayıtlar okunuyor… Büyük dışa aktarımlar birkaç dakika sürebilir.",
+  "error": "Dosya okunamadı. export.xml dosyasının yerel bir kopyasını deneyin.",
+  "large": "En fazla 2 GiB ve 1000 kayıt türü içeren dışa aktarım seçin.",
+  "invalid": "Tam bir UTF-8 Apple Health export.xml dosyası seçin. Klinik export_cda.xml desteklenmez.",
+  "zip": "Önce arşivi çıkarın, sonra Apple Health klasöründeki export.xml dosyasını seçin.",
+  "empty": "Sağlık kaydı bulunamadı. Antrenmanlar ve etkinlik özetleri ölçümlerden ayrıdır.",
+  "total": "Kayıtlar",
+  "preview": "İlk 10 satırın önizlemesi. CSV seçilen tüm kayıtları içerir.",
+  "date": "Başlangıç tarihi",
+  "source": "Kaynak",
+  "value": "Değer ve birim",
+  "type": "Kayıt türü",
+  "all": "Tüm türler",
+  "note": "Kayıt başına bir satır. Farklı kaynakların değerleri çakışabilir. Antrenmanlar ve etkinlik özetleri hariçtir."
+}

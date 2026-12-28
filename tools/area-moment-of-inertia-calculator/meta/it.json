@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del momento d’inerzia della sezione",
+  "description": "Calcola i momenti d’inerzia della sezione (Ix e Iy), i moduli di resistenza elastici e le aree di rettangoli, tubi, cerchi e profili a I. Verifica entrambi gli assi nel diagramma interattivo."
+}

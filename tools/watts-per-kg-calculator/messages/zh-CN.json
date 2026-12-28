@@ -1,0 +1,23 @@
+{
+  "inputs": "骑行数据",
+  "weight": "骑手体重",
+  "unit": "体重单位",
+  "hint": "不包括自行车和装备。",
+  "power": "功率（瓦）",
+  "powerHint": "填写 FTP 或某一时段的平均功率。",
+  "target": "目标 W/kg（可选）",
+  "weightError": "请输入大于零的骑手体重。",
+  "powerError": "请输入大于或等于零的功率。",
+  "targetError": "目标值必须大于零，也可以留空。",
+  "empty": "请输入骑手体重，以及功率或目标 W/kg。",
+  "ratio": "功率体重比",
+  "required": "目标所需功率",
+  "below": "还需增加的功率",
+  "above": "超过目标的功率",
+  "met": "已达到目标",
+  "example": "填入示例",
+  "clear": "清空",
+  "copy": "复制摘要",
+  "copied": "已复制",
+  "failed": "复制失败"
+}

@@ -1,0 +1,23 @@
+{
+  "inputs": "Rytter og effekt",
+  "weight": "Rytterens vekt",
+  "unit": "Vektenhet",
+  "hint": "Ikke ta med sykkel og utstyr.",
+  "power": "Effekt i watt",
+  "powerHint": "Bruk FTP eller gjennomsnittseffekt for en bestemt innsats.",
+  "target": "Mål i W/kg (valgfritt)",
+  "weightError": "Oppgi en ryttervekt større enn null.",
+  "powerError": "Oppgi null eller et positivt antall watt.",
+  "targetError": "Oppgi et positivt W/kg-mål eller la feltet stå tomt.",
+  "empty": "Oppgi ryttervekt og enten watt eller et W/kg-mål.",
+  "ratio": "Effekt per vekt",
+  "required": "Effekt ved målet",
+  "below": "Ekstra effekt som trengs",
+  "above": "Effekt over målet",
+  "met": "Målet er nådd",
+  "example": "Last eksempel",
+  "clear": "Tøm",
+  "copy": "Kopier sammendrag",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

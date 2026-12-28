@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore della legge di Snell",
+  "description": "Calcola l’angolo di rifrazione e l’angolo critico tra due mezzi. Modifica gli indici o l’angolo di incidenza per vedere quando avviene la riflessione interna totale."
+}

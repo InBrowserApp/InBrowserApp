@@ -1,0 +1,4 @@
+{
+  "name": "Apple 健康数据转 CSV",
+  "description": "在浏览器本地将 Apple 健康导出的 export.xml 转为 CSV。可以下载全部记录，也可以只导出步数或心率等单项数据，无需上传健康信息。"
+}

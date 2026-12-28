@@ -1,0 +1,23 @@
+{
+  "inputs": "Renner en vermogen",
+  "weight": "Gewicht van de renner",
+  "unit": "Gewichtseenheid",
+  "hint": "Zonder fiets en uitrusting.",
+  "power": "Vermogen in watt",
+  "powerHint": "Gebruik je FTP of het gemiddelde vermogen van een specifieke inspanning.",
+  "target": "Doel in W/kg (optioneel)",
+  "weightError": "Vul een gewicht groter dan nul in.",
+  "powerError": "Vul nul of een positief aantal watt in.",
+  "targetError": "Vul een positief W/kg-doel in of laat het veld leeg.",
+  "empty": "Vul het gewicht en watt of een W/kg-doel in.",
+  "ratio": "Vermogen-gewichtsverhouding",
+  "required": "Vermogen voor het doel",
+  "below": "Extra benodigd vermogen",
+  "above": "Vermogen boven het doel",
+  "met": "Doel bereikt",
+  "example": "Voorbeeld laden",
+  "clear": "Wissen",
+  "copy": "Samenvatting kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

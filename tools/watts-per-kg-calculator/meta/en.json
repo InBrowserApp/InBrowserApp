@@ -1,0 +1,4 @@
+{
+  "name": "Cycling Watts per Kilogram Calculator",
+  "description": "Calculate cycling power-to-weight ratio in W/kg from watts and rider weight in kg or lb. Set a target W/kg to see the watts needed and the gap to your current power."
+}

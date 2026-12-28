@@ -1,0 +1,14 @@
+{
+  "hint": "Introduce cada resultado en la unidad indicada en tu informe de laboratorio.",
+  "total": "Colesterol total",
+  "ldl": "Colesterol LDL",
+  "hdl": "Colesterol HDL",
+  "tg": "Triglicéridos",
+  "example": "Probar un ejemplo",
+  "clear": "Borrar",
+  "error": "Introduce un número entre 0 y 99999 con hasta cuatro decimales.",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "copyFailed": "No se pudo copiar",
+  "note": "Los valores convertidos se redondean. Los triglicéridos usan un factor de conversión diferente."
+}

@@ -1,0 +1,23 @@
+{
+  "inputs": "Bisikletçi ve güç",
+  "weight": "Bisikletçi ağırlığı",
+  "unit": "Ağırlık birimi",
+  "hint": "Bisiklet ve ekipmanı dahil etmeyin.",
+  "power": "Watt cinsinden güç",
+  "powerHint": "FTP veya belirli bir eforun ortalama gücünü kullanın.",
+  "target": "Hedef W/kg (isteğe bağlı)",
+  "weightError": "Sıfırdan büyük bir bisikletçi ağırlığı girin.",
+  "powerError": "Sıfır veya pozitif bir watt değeri girin.",
+  "targetError": "Pozitif bir W/kg hedefi girin veya boş bırakın.",
+  "empty": "Bisikletçi ağırlığını ve watt değerini veya W/kg hedefini girin.",
+  "ratio": "Güç/ağırlık oranı",
+  "required": "Hedefteki güç",
+  "below": "Gereken ek güç",
+  "above": "Hedefin üzerindeki güç",
+  "met": "Hedefe ulaşıldı",
+  "example": "Örneği yükle",
+  "clear": "Temizle",
+  "copy": "Özeti kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

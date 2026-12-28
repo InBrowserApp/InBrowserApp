@@ -1,0 +1,22 @@
+{
+  "inputs": "Income statement",
+  "ebit": "Earnings before interest and taxes (EBIT)",
+  "interest": "Interest expense",
+  "target": "Target coverage (×, optional)",
+  "hint": "Use the same period, currency and scale. Enter interest as a positive expense and use a minus sign for a loss.",
+  "invalid": "Enter up to 15 digits without thousands separators.",
+  "positive": "Enter a value greater than zero.",
+  "zero": "With no interest expense, the ratio is undefined.",
+  "results": "Interest coverage",
+  "ratio": "Times interest earned",
+  "required": "EBIT needed at target",
+  "surplus": "EBIT above target",
+  "shortfall": "EBIT shortfall",
+  "met": "EBIT exactly meets the target.",
+  "empty": "Enter EBIT and interest expense.",
+  "clear": "Clear",
+  "example": "Load example",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

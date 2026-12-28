@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Model Pertumbuhan Gordon",
+  "description": "Anggarkan nilai intrinsik sesaham dengan model diskaun dividen pertumbuhan tetap. Gunakan dividen tahunan terakhir atau seterusnya dan bandingkan dengan harga pasaran."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de pasos por mm",
+  "description": "Calcula los pasos por milímetro del motor y rotation_distance de Klipper para un eje de impresora 3D o CNC a partir de la correa y la polea o de las dimensiones del husillo."
+}

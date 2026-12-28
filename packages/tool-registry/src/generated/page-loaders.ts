@@ -80,11 +80,16 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/apng-to-animated-webp-converter/page"),
   "apng-to-gif-converter": () => import("@tool/apng-to-gif-converter/page"),
   "app-icon-generator": () => import("@tool/app-icon-generator/page"),
+  "apple-health-to-csv-converter": () =>
+    import("@tool/apple-health-to-csv-converter/page"),
   "apy-calculator": () => import("@tool/apy-calculator/page"),
   "aquarium-water-change-calculator": () =>
     import("@tool/aquarium-water-change-calculator/page"),
+  "arc-radius-calculator": () => import("@tool/arc-radius-calculator/page"),
   "archive-viewer": () => import("@tool/archive-viewer/page"),
   "area-calculator": () => import("@tool/area-calculator/page"),
+  "area-moment-of-inertia-calculator": () =>
+    import("@tool/area-moment-of-inertia-calculator/page"),
   "argon2-hash-password": () => import("@tool/argon2-hash-password/page"),
   "argon2-hash-password-verifier": () =>
     import("@tool/argon2-hash-password-verifier/page"),
@@ -245,6 +250,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/bulk-barcode-label-generator/page"),
   "bulk-barcode-scanner": () => import("@tool/bulk-barcode-scanner/page"),
   "bulk-qr-code-generator": () => import("@tool/bulk-qr-code-generator/page"),
+  "buoyancy-calculator": () => import("@tool/buoyancy-calculator/page"),
   "burn-subtitles-into-video": () =>
     import("@tool/burn-subtitles-into-video/page"),
   "business-card-maker": () => import("@tool/business-card-maker/page"),
@@ -324,6 +330,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "chm-to-pdf-converter": () => import("@tool/chm-to-pdf-converter/page"),
   "chm-viewer": () => import("@tool/chm-viewer/page"),
   "chmod-calculator": () => import("@tool/chmod-calculator/page"),
+  "cholesterol-converter": () => import("@tool/cholesterol-converter/page"),
   "chord-progression-builder": () =>
     import("@tool/chord-progression-builder/page"),
   "chromatic-tuner": () => import("@tool/chromatic-tuner/page"),
@@ -448,6 +455,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "csv-random-sampler": () => import("@tool/csv-random-sampler/page"),
   "csv-splitter": () => import("@tool/csv-splitter/page"),
   "csv-to-aiken-converter": () => import("@tool/csv-to-aiken-converter/page"),
+  "csv-to-anki-converter": () => import("@tool/csv-to-anki-converter/page"),
   "csv-to-gpx-converter": () => import("@tool/csv-to-gpx-converter/page"),
   "csv-to-html-table-converter": () =>
     import("@tool/csv-to-html-table-converter/page"),
@@ -483,6 +491,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "customer-lifetime-value-calculator": () =>
     import("@tool/customer-lifetime-value-calculator/page"),
   "cut-list-optimizer": () => import("@tool/cut-list-optimizer/page"),
+  "cycling-power-calculator": () =>
+    import("@tool/cycling-power-calculator/page"),
   "cycling-power-zone-calculator": () =>
     import("@tool/cycling-power-zone-calculator/page"),
   "cycling-tss-calculator": () => import("@tool/cycling-tss-calculator/page"),
@@ -613,6 +623,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/engine-compression-ratio-calculator/page"),
   "engine-displacement-calculator": () =>
     import("@tool/engine-displacement-calculator/page"),
+  "enterprise-value-calculator": () =>
+    import("@tool/enterprise-value-calculator/page"),
   "env-converter": () => import("@tool/env-converter/page"),
   "env-diff": () => import("@tool/env-diff/page"),
   "envelope-printer": () => import("@tool/envelope-printer/page"),
@@ -649,6 +661,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "excel-workbook-splitter": () => import("@tool/excel-workbook-splitter/page"),
   "exif-to-csv-converter": () => import("@tool/exif-to-csv-converter/page"),
   "exif-viewer": () => import("@tool/exif-viewer/page"),
+  "expected-value-calculator": () =>
+    import("@tool/expected-value-calculator/page"),
   "expense-ratio-calculator": () =>
     import("@tool/expense-ratio-calculator/page"),
   "exposure-triangle-practice": () =>
@@ -774,8 +788,12 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "go-sgf-editor": () => import("@tool/go-sgf-editor/page"),
   "goodreads-reading-stats": () => import("@tool/goodreads-reading-stats/page"),
   "google-keep-to-markdown": () => import("@tool/google-keep-to-markdown/page"),
+  "google-maps-timeline-to-gpx-converter": () =>
+    import("@tool/google-maps-timeline-to-gpx-converter/page"),
   "google-shopping-feed-validator": () =>
     import("@tool/google-shopping-feed-validator/page"),
+  "gordon-growth-model-calculator": () =>
+    import("@tool/gordon-growth-model-calculator/page"),
   "gpa-calculator": () => import("@tool/gpa-calculator/page"),
   "gpu-information": () => import("@tool/gpu-information/page"),
   "gpx-kml-converter": () => import("@tool/gpx-kml-converter/page"),
@@ -917,10 +935,14 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "image-watermark": () => import("@tool/image-watermark/page"),
   "images-to-cbz-converter": () => import("@tool/images-to-cbz-converter/page"),
   "imei-validator": () => import("@tool/imei-validator/page"),
+  "impulse-and-momentum-calculator": () =>
+    import("@tool/impulse-and-momentum-calculator/page"),
   "inclined-plane-calculator": () =>
     import("@tool/inclined-plane-calculator/page"),
   "inflation-calculator": () => import("@tool/inflation-calculator/page"),
   "intel-hex-to-bin": () => import("@tool/intel-hex-to-bin/page"),
+  "interest-coverage-ratio-calculator": () =>
+    import("@tool/interest-coverage-ratio-calculator/page"),
   "interleave-pdf-pages": () => import("@tool/interleave-pdf-pages/page"),
   "interval-ear-training": () => import("@tool/interval-ear-training/page"),
   "interval-timer": () => import("@tool/interval-timer/page"),
@@ -997,6 +1019,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "json-to-typescript-zod": () => import("@tool/json-to-typescript-zod/page"),
   "json-to-xml-converter": () => import("@tool/json-to-xml-converter/page"),
   "json-to-yaml-converter": () => import("@tool/json-to-yaml-converter/page"),
+  "json-translation-checker": () =>
+    import("@tool/json-translation-checker/page"),
   "jsonl-to-csv-converter": () => import("@tool/jsonl-to-csv-converter/page"),
   "jsonl-viewer": () => import("@tool/jsonl-viewer/page"),
   "jsonpath-tester": () => import("@tool/jsonpath-tester/page"),
@@ -1328,6 +1352,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "parquet-viewer": () => import("@tool/parquet-viewer/page"),
   "password-strength-checker": () =>
     import("@tool/password-strength-checker/page"),
+  "paver-calculator": () => import("@tool/paver-calculator/page"),
   "pay-raise-calculator": () => import("@tool/pay-raise-calculator/page"),
   "payback-period-calculator": () =>
     import("@tool/payback-period-calculator/page"),
@@ -1666,6 +1691,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "screenshot-redactor": () => import("@tool/screenshot-redactor/page"),
   "screenshot-stitcher": () => import("@tool/screenshot-stitcher/page"),
   "scrypt-key-derivation": () => import("@tool/scrypt-key-derivation/page"),
+  "seamless-texture-maker": () => import("@tool/seamless-texture-maker/page"),
   "secret-santa-generator": () => import("@tool/secret-santa-generator/page"),
   "seed-starting-calculator": () =>
     import("@tool/seed-starting-calculator/page"),
@@ -1734,6 +1760,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "sms-backup-to-csv-converter": () =>
     import("@tool/sms-backup-to-csv-converter/page"),
   "sms-character-counter": () => import("@tool/sms-character-counter/page"),
+  "snells-law-calculator": () => import("@tool/snells-law-calculator/page"),
   "soil-calculator": () => import("@tool/soil-calculator/page"),
   "solar-panel-calculator": () => import("@tool/solar-panel-calculator/page"),
   "solution-concentration-calculator": () =>
@@ -1781,6 +1808,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "step-to-obj-converter": () => import("@tool/step-to-obj-converter/page"),
   "step-to-stl-converter": () => import("@tool/step-to-stl-converter/page"),
   "step-viewer": () => import("@tool/step-viewer/page"),
+  "steps-per-mm-calculator": () => import("@tool/steps-per-mm-calculator/page"),
   "steps-to-distance-calculator": () =>
     import("@tool/steps-to-distance-calculator/page"),
   "stereo-channel-splitter": () => import("@tool/stereo-channel-splitter/page"),
@@ -1814,6 +1842,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "sunrise-sunset-calculator": () =>
     import("@tool/sunrise-sunset-calculator/page"),
   "sup-to-srt-converter": () => import("@tool/sup-to-srt-converter/page"),
+  "surface-area-calculator": () => import("@tool/surface-area-calculator/page"),
   "survey-sample-size-calculator": () =>
     import("@tool/survey-sample-size-calculator/page"),
   "svg-optimizer": () => import("@tool/svg-optimizer/page"),
@@ -1838,6 +1867,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/tap-drill-size-calculator/page"),
   "tcx-to-csv-converter": () => import("@tool/tcx-to-csv-converter/page"),
   "tcx-viewer": () => import("@tool/tcx-viewer/page"),
+  "telegram-chat-to-csv-converter": () =>
+    import("@tool/telegram-chat-to-csv-converter/page"),
   "telescope-magnification-calculator": () =>
     import("@tool/telescope-magnification-calculator/page"),
   "telling-time-worksheet-generator": () =>
@@ -2006,6 +2037,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/water-heating-time-calculator/page"),
   "water-leak-calculator": () => import("@tool/water-leak-calculator/page"),
   "waterfall-chart-maker": () => import("@tool/waterfall-chart-maker/page"),
+  "watts-per-kg-calculator": () => import("@tool/watts-per-kg-calculator/page"),
   "watts-to-amps-calculator": () =>
     import("@tool/watts-to-amps-calculator/page"),
   "wavelength-calculator": () => import("@tool/wavelength-calculator/page"),

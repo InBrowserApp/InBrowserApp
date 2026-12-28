@@ -1,0 +1,22 @@
+{
+  "inputs": "Gelir tablosu",
+  "ebit": "Faiz ve vergi öncesi kâr (FVÖK)",
+  "interest": "Faiz gideri",
+  "target": "Hedef karşılama (×, isteğe bağlı)",
+  "hint": "Aynı dönemi, para birimini ve ölçeği kullanın. Faizi pozitif gider, zararı eksi işaretiyle girin.",
+  "invalid": "Binlik ayırıcı olmadan en fazla 15 basamak girin.",
+  "positive": "Sıfırdan büyük bir değer girin.",
+  "zero": "Faiz gideri yoksa oran tanımsızdır.",
+  "results": "Faiz karşılama",
+  "ratio": "Faiz karşılama oranı",
+  "required": "Hedef için gereken FVÖK",
+  "surplus": "Hedef üzerindeki FVÖK",
+  "shortfall": "FVÖK açığı",
+  "met": "FVÖK hedefe tam olarak eşit.",
+  "empty": "FVÖK ve faiz giderini girin.",
+  "clear": "Temizle",
+  "example": "Örneği yükle",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

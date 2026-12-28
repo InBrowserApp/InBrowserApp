@@ -1,0 +1,4 @@
+{
+  "name": "CSV 轉 Anki 轉換器",
+  "description": "將 CSV 檔案或兩欄試算表資料轉換為 Anki 牌組（.apkg）。預覽每張卡片的正反面，在本機下載牌組。"
+}

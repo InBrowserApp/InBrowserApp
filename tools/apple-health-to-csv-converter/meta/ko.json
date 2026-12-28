@@ -1,0 +1,4 @@
+{
+  "name": "Apple 건강 데이터 CSV 변환기",
+  "description": "Apple 건강 export.xml을 브라우저에서 CSV로 변환하고 모든 기록 또는 걸음 수·심박수 같은 한 유형을 다운로드합니다."
+}

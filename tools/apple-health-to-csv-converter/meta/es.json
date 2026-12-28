@@ -1,0 +1,4 @@
+{
+  "name": "Salud de Apple a CSV",
+  "description": "Convierte export.xml de Salud de Apple a CSV en el navegador. Descarga todos los registros o elige un tipo como pasos o frecuencia cardíaca. Los datos de salud permanecen en tu dispositivo."
+}

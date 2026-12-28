@@ -1,0 +1,4 @@
+{
+  "name": "Convertisseur de trajets Google Maps en GPX",
+  "description": "Convertissez Timeline.json ou location-history.json en GPX dans votre navigateur. Filtrez par date UTC et conservez les segments et horaires sans envoyer vos trajets."
+}

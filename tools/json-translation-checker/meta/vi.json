@@ -1,0 +1,4 @@
+{
+  "name": "Trình kiểm tra bản dịch JSON",
+  "description": "So sánh hai tệp ngôn ngữ JSON để tìm khóa thiếu hoặc thừa, bản dịch trống, thay đổi kiểu và phần giữ chỗ không khớp. Kiểm tra tệp i18n ngay trong trình duyệt."
+}

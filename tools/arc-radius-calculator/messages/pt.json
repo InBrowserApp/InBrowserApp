@@ -1,0 +1,23 @@
+{
+  "chord": "Comprimento da corda",
+  "height": "Altura do arco (flecha)",
+  "hint": "Meça a distância em linha reta entre as extremidades e depois a distância perpendicular do ponto médio dessa linha até o arco.",
+  "unit": "Unidade",
+  "unitHint": "Use a mesma unidade para as duas medidas. Alterar o rótulo não muda os números.",
+  "minor": "Arco menor",
+  "major": "Arco maior",
+  "half": "Semicírculo",
+  "radius": "Raio",
+  "diameter": "Diâmetro",
+  "length": "Comprimento do arco",
+  "angle": "Ângulo central",
+  "area": "Área do segmento",
+  "invalid": "Digite um número positivo sem separadores de milhar.",
+  "empty": "Informe o comprimento da corda e a altura do arco.",
+  "range": "Essas medidas estão fora do intervalo de cálculo.",
+  "example": "Carregar exemplo",
+  "clear": "Limpar",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "copyFailed": "Falha ao copiar"
+}

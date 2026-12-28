@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Pilih export.xml",
+  "changeFile": "Ganti file",
+  "dropHint": "Ekstrak ekspor Apple Health dan jatuhkan export.xml di sini",
+  "privacy": "Data kesehatan tetap di browser ini.",
+  "example": "Coba data contoh",
+  "clear": "Hapus",
+  "download": "Unduh CSV",
+  "busy": "Membaca catatan… Ekspor besar dapat memerlukan beberapa menit.",
+  "error": "File tidak dapat dibaca. Coba salinan lokal export.xml.",
+  "large": "Pilih ekspor hingga 2 GiB dengan maksimal 1.000 jenis catatan.",
+  "invalid": "Pilih export.xml Apple Health UTF-8 yang lengkap. Dokumen klinis export_cda.xml tidak didukung.",
+  "zip": "Ekstrak arsip terlebih dahulu, lalu pilih export.xml dalam folder Apple Health.",
+  "empty": "Tidak ada catatan kesehatan. Latihan dan ringkasan aktivitas terpisah dari pengukuran.",
+  "total": "Catatan",
+  "preview": "Pratinjau 10 baris pertama. CSV berisi semua catatan yang dipilih.",
+  "date": "Tanggal mulai",
+  "source": "Sumber",
+  "value": "Nilai dan satuan",
+  "type": "Jenis catatan",
+  "all": "Semua jenis",
+  "note": "Satu baris per catatan. Nilai dari sumber berbeda dapat tumpang tindih. Latihan dan ringkasan aktivitas tidak disertakan."
+}

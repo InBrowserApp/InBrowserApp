@@ -1,0 +1,4 @@
+{
+  "name": "CSV in Anki umwandeln",
+  "description": "Erstelle aus einer CSV-Datei oder zwei Tabellenspalten ein Anki-Stapelpaket (.apkg). Prüfe Vorder- und Rückseite jeder Lernkarte und lade den Stapel lokal herunter."
+}

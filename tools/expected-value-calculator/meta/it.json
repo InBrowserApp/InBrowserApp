@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del valore atteso",
+  "description": "Inserisci gli esiti e le rispettive probabilità per calcolare il valore atteso, la varianza e la deviazione standard. Trova la probabilità mancante e il contributo di ogni esito."
+}
