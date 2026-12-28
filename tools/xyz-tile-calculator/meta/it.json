@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore di tile XYZ",
+  "description": "Converti latitudine e longitudine in una tile XYZ o cerca un percorso z/x/y. Copia percorso TMS, quadkey, centro e limiti WGS84 senza caricare una mappa."
+}

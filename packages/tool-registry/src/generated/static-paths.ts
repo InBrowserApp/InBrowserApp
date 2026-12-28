@@ -148766,6 +148766,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "xyz-tile-calculator",
+    language: "ar",
+  },
+  {
+    slug: "xyz-tile-calculator",
+    language: "de",
+  },
+  {
+    slug: "xyz-tile-calculator",
+    language: "en",
+  },
+  {
+    slug: "xyz-tile-calculator",
+    language: "es",
+  },
+  {
+    slug: "xyz-tile-calculator",
+    language: "fr",
+  },
+  {
+    slug: "xyz-tile-calculator",
+    language: "he",
+  },
+  {
+    slug: "xyz-tile-calculator",
+    language: "hi",
+  },
+  {
+    slug: "xyz-tile-calculator",
+    language: "id",
+  },
+  {
+    slug: "xyz-tile-calculator",
+    language: "it",
+  },
+  {
+    slug: "xyz-tile-calculator",
+    language: "ja",
+  },
+  {
+    slug: "xyz-tile-calculator",
+    language: "ko",
+  },
+  {
+    slug: "xyz-tile-calculator",
+    language: "ms",
+  },
+  {
+    slug: "xyz-tile-calculator",
+    language: "nl",
+  },
+  {
+    slug: "xyz-tile-calculator",
+    language: "no",
+  },
+  {
+    slug: "xyz-tile-calculator",
+    language: "pl",
+  },
+  {
+    slug: "xyz-tile-calculator",
+    language: "pt",
+  },
+  {
+    slug: "xyz-tile-calculator",
+    language: "ru",
+  },
+  {
+    slug: "xyz-tile-calculator",
+    language: "sv",
+  },
+  {
+    slug: "xyz-tile-calculator",
+    language: "th",
+  },
+  {
+    slug: "xyz-tile-calculator",
+    language: "tr",
+  },
+  {
+    slug: "xyz-tile-calculator",
+    language: "vi",
+  },
+  {
+    slug: "xyz-tile-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "xyz-tile-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "yaml-to-json-converter",
     language: "ar",
   },

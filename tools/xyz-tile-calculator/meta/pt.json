@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de blocos XYZ",
+  "description": "Converta latitude e longitude em um bloco de mapa XYZ ou consulte um caminho z/x/y. Copie caminho TMS, quadkey, centro e limites WGS84 sem carregar um mapa."
+}

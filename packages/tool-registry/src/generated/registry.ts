@@ -218111,6 +218111,147 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "xyz-tile-calculator",
+    category: "geo",
+    icon: "grid-3x3",
+    tags: [
+      "XYZ tile calculator",
+      "lat lon to tile",
+      "Slippy Map",
+      "Web Mercator",
+      "OpenStreetMap",
+      "z/x/y",
+      "TMS",
+      "quadkey",
+      "tile bounds",
+      "EPSG:3857",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة بلاطات خرائط XYZ",
+        description:
+          "حوّل خط العرض والطول إلى بلاطة XYZ أو ابحث بمسار z/x/y. انسخ مسار TMS والمفتاح الرباعي والمركز وحدود WGS84 دون تحميل خريطة.",
+      },
+      de: {
+        name: "XYZ-Kachelrechner",
+        description:
+          "Breiten- und Längengrad in eine XYZ-Kachel umrechnen oder einen z/x/y-Pfad nachschlagen. TMS-Pfad, Quadkey, Kachelmittelpunkt und WGS84-Grenzen ohne Laden einer Karte kopieren.",
+      },
+      en: {
+        name: "XYZ Map Tile Calculator",
+        description:
+          "Convert latitude and longitude to an XYZ map tile or look up a z/x/y path. Copy the TMS path, quadkey, tile center and WGS84 bounds without loading a map.",
+      },
+      es: {
+        name: "Calculadora de teselas XYZ",
+        description:
+          "Convierte latitud y longitud a una tesela XYZ o consulta una ruta z/x/y. Copia la ruta TMS, quadkey, centro y límites WGS84 sin cargar un mapa.",
+      },
+      fr: {
+        name: "Calculateur de tuiles XYZ",
+        description:
+          "Convertissez latitude et longitude en tuile XYZ ou recherchez un chemin z/x/y. Copiez le chemin TMS, la quadkey, le centre et les limites WGS84 sans charger de carte.",
+      },
+      he: {
+        name: "מחשבון אריחי מפה XYZ",
+        description:
+          "המרת קווי רוחב ואורך לאריח XYZ או חיפוש נתיב z/x/y. העתיקו נתיב TMS, מפתח מרובע, מרכז וגבולות WGS84 בלי לטעון מפה.",
+      },
+      hi: {
+        name: "XYZ मानचित्र टाइल कैलकुलेटर",
+        description:
+          "अक्षांश और देशांतर को XYZ मानचित्र टाइल में बदलें या z/x/y पथ खोजें। नक्शा लोड किए बिना TMS पथ, क्वाडकी, केंद्र और WGS84 सीमाएं कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Ubin Peta XYZ",
+        description:
+          "Konversi lintang dan bujur menjadi ubin peta XYZ atau cari jalur z/x/y. Salin jalur TMS, quadkey, pusat, dan batas WGS84 tanpa memuat peta.",
+      },
+      it: {
+        name: "Calcolatore di tile XYZ",
+        description:
+          "Converti latitudine e longitudine in una tile XYZ o cerca un percorso z/x/y. Copia percorso TMS, quadkey, centro e limiti WGS84 senza caricare una mappa.",
+      },
+      ja: {
+        name: "XYZ地図タイル計算機",
+        description:
+          "緯度経度をXYZ地図タイルに変換、またはz/x/yパスを検索。地図を読み込まずにTMSパス、クアッドキー、中心、WGS84境界をコピーできます。",
+      },
+      ko: {
+        name: "XYZ 지도 타일 계산기",
+        description:
+          "위도와 경도를 XYZ 지도 타일로 변환하거나 z/x/y 경로를 조회하세요. 지도를 불러오지 않고 TMS 경로, 쿼드키, 타일 중심과 WGS84 경계를 복사합니다.",
+      },
+      ms: {
+        name: "Kalkulator Jubin Peta XYZ",
+        description:
+          "Tukar latitud dan longitud kepada jubin peta XYZ atau cari laluan z/x/y. Salin laluan TMS, quadkey, pusat dan sempadan WGS84 tanpa memuatkan peta.",
+      },
+      nl: {
+        name: "XYZ-kaarttegelcalculator",
+        description:
+          "Zet breedte- en lengtegraad om naar een XYZ-kaarttegel of zoek een z/x/y-pad op. Kopieer het TMS-pad, de quadkey, het tegelmiddelpunt en de WGS84-grenzen zonder een kaart te laden.",
+      },
+      no: {
+        name: "XYZ-kartfliskalkulator",
+        description:
+          "Konverter breddegrad og lengdegrad til en XYZ-kartflis, eller slå opp en z/x/y-bane. Kopier TMS-banen, quadkey, flisens midtpunkt og WGS84-grenser uten å laste inn et kart.",
+      },
+      pl: {
+        name: "Kalkulator kafelków mapy XYZ",
+        description:
+          "Przelicz szerokość i długość geograficzną na kafelek mapy XYZ lub znajdź ścieżkę z/x/y. Skopiuj ścieżkę TMS, quadkey, środek kafelka i granice WGS84 bez wczytywania mapy.",
+      },
+      pt: {
+        name: "Calculadora de blocos XYZ",
+        description:
+          "Converta latitude e longitude em um bloco de mapa XYZ ou consulte um caminho z/x/y. Copie caminho TMS, quadkey, centro e limites WGS84 sem carregar um mapa.",
+      },
+      ru: {
+        name: "Калькулятор тайлов карты XYZ",
+        description:
+          "Преобразуйте широту и долготу в тайл карты XYZ или найдите путь z/x/y. Скопируйте путь TMS, quadkey, центр тайла и границы WGS84 без загрузки карты.",
+      },
+      sv: {
+        name: "XYZ-karttilekalkylator",
+        description:
+          "Omvandla latitud och longitud till en XYZ-karttile eller slå upp en z/x/y-sökväg. Kopiera TMS-sökvägen, quadkey, tilens mittpunkt och WGS84-gränser utan att läsa in en karta.",
+      },
+      th: {
+        name: "เครื่องคำนวณไทล์แผนที่ XYZ",
+        description:
+          "แปลงละติจูดและลองจิจูดเป็นไทล์แผนที่ XYZ หรือค้นหาเส้นทาง z/x/y คัดลอกเส้นทาง TMS, quadkey, จุดศูนย์กลางและขอบเขต WGS84 โดยไม่โหลดแผนที่",
+      },
+      tr: {
+        name: "XYZ Harita Döşemesi Hesaplayıcı",
+        description:
+          "Enlem ve boylamı XYZ harita döşemesine dönüştürün veya z/x/y yolunu sorgulayın. Harita yüklemeden TMS yolunu, quadkey değerini, merkezi ve WGS84 sınırlarını kopyalayın.",
+      },
+      vi: {
+        name: "Máy tính ô bản đồ XYZ",
+        description:
+          "Chuyển vĩ độ và kinh độ thành ô bản đồ XYZ hoặc tra đường dẫn z/x/y. Sao chép đường dẫn TMS, quadkey, tâm ô và ranh giới WGS84 mà không tải bản đồ.",
+      },
+      "zh-CN": {
+        name: "XYZ 地图瓦片计算器",
+        description:
+          "将经纬度转换为 XYZ 地图瓦片，或查询 z/x/y 路径。无需加载地图即可复制 TMS 路径、四叉键、瓦片中心和 WGS84 边界。",
+      },
+      "zh-TW": {
+        name: "XYZ 地圖圖磚計算機",
+        description:
+          "將經緯度轉換為 XYZ 地圖圖磚，或查詢 z/x/y 路徑。無須載入地圖即可複製 TMS 路徑、四叉鍵、圖磚中心和 WGS84 邊界。",
+      },
+    },
+    relatedGroups: ["coordinate-conversion"],
+    relatedTools: [
+      "mbtiles-viewer",
+      "pmtiles-viewer",
+      "epsg-coordinate-transformer",
+      "geohash-encoder-decoder",
+    ],
+  },
+  {
     slug: "yaml-to-json-converter",
     category: "json",
     icon: "file-json-2",
@@ -437289,6 +437430,147 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "xxhash-xxh3-64-hash-text-or-file",
       "xxhash-xxh3-128-hash-text-or-file",
       "xxhash-xxh32-hash-text-or-file",
+    ],
+  },
+  "xyz-tile-calculator": {
+    slug: "xyz-tile-calculator",
+    category: "geo",
+    icon: "grid-3x3",
+    tags: [
+      "XYZ tile calculator",
+      "lat lon to tile",
+      "Slippy Map",
+      "Web Mercator",
+      "OpenStreetMap",
+      "z/x/y",
+      "TMS",
+      "quadkey",
+      "tile bounds",
+      "EPSG:3857",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة بلاطات خرائط XYZ",
+        description:
+          "حوّل خط العرض والطول إلى بلاطة XYZ أو ابحث بمسار z/x/y. انسخ مسار TMS والمفتاح الرباعي والمركز وحدود WGS84 دون تحميل خريطة.",
+      },
+      de: {
+        name: "XYZ-Kachelrechner",
+        description:
+          "Breiten- und Längengrad in eine XYZ-Kachel umrechnen oder einen z/x/y-Pfad nachschlagen. TMS-Pfad, Quadkey, Kachelmittelpunkt und WGS84-Grenzen ohne Laden einer Karte kopieren.",
+      },
+      en: {
+        name: "XYZ Map Tile Calculator",
+        description:
+          "Convert latitude and longitude to an XYZ map tile or look up a z/x/y path. Copy the TMS path, quadkey, tile center and WGS84 bounds without loading a map.",
+      },
+      es: {
+        name: "Calculadora de teselas XYZ",
+        description:
+          "Convierte latitud y longitud a una tesela XYZ o consulta una ruta z/x/y. Copia la ruta TMS, quadkey, centro y límites WGS84 sin cargar un mapa.",
+      },
+      fr: {
+        name: "Calculateur de tuiles XYZ",
+        description:
+          "Convertissez latitude et longitude en tuile XYZ ou recherchez un chemin z/x/y. Copiez le chemin TMS, la quadkey, le centre et les limites WGS84 sans charger de carte.",
+      },
+      he: {
+        name: "מחשבון אריחי מפה XYZ",
+        description:
+          "המרת קווי רוחב ואורך לאריח XYZ או חיפוש נתיב z/x/y. העתיקו נתיב TMS, מפתח מרובע, מרכז וגבולות WGS84 בלי לטעון מפה.",
+      },
+      hi: {
+        name: "XYZ मानचित्र टाइल कैलकुलेटर",
+        description:
+          "अक्षांश और देशांतर को XYZ मानचित्र टाइल में बदलें या z/x/y पथ खोजें। नक्शा लोड किए बिना TMS पथ, क्वाडकी, केंद्र और WGS84 सीमाएं कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Ubin Peta XYZ",
+        description:
+          "Konversi lintang dan bujur menjadi ubin peta XYZ atau cari jalur z/x/y. Salin jalur TMS, quadkey, pusat, dan batas WGS84 tanpa memuat peta.",
+      },
+      it: {
+        name: "Calcolatore di tile XYZ",
+        description:
+          "Converti latitudine e longitudine in una tile XYZ o cerca un percorso z/x/y. Copia percorso TMS, quadkey, centro e limiti WGS84 senza caricare una mappa.",
+      },
+      ja: {
+        name: "XYZ地図タイル計算機",
+        description:
+          "緯度経度をXYZ地図タイルに変換、またはz/x/yパスを検索。地図を読み込まずにTMSパス、クアッドキー、中心、WGS84境界をコピーできます。",
+      },
+      ko: {
+        name: "XYZ 지도 타일 계산기",
+        description:
+          "위도와 경도를 XYZ 지도 타일로 변환하거나 z/x/y 경로를 조회하세요. 지도를 불러오지 않고 TMS 경로, 쿼드키, 타일 중심과 WGS84 경계를 복사합니다.",
+      },
+      ms: {
+        name: "Kalkulator Jubin Peta XYZ",
+        description:
+          "Tukar latitud dan longitud kepada jubin peta XYZ atau cari laluan z/x/y. Salin laluan TMS, quadkey, pusat dan sempadan WGS84 tanpa memuatkan peta.",
+      },
+      nl: {
+        name: "XYZ-kaarttegelcalculator",
+        description:
+          "Zet breedte- en lengtegraad om naar een XYZ-kaarttegel of zoek een z/x/y-pad op. Kopieer het TMS-pad, de quadkey, het tegelmiddelpunt en de WGS84-grenzen zonder een kaart te laden.",
+      },
+      no: {
+        name: "XYZ-kartfliskalkulator",
+        description:
+          "Konverter breddegrad og lengdegrad til en XYZ-kartflis, eller slå opp en z/x/y-bane. Kopier TMS-banen, quadkey, flisens midtpunkt og WGS84-grenser uten å laste inn et kart.",
+      },
+      pl: {
+        name: "Kalkulator kafelków mapy XYZ",
+        description:
+          "Przelicz szerokość i długość geograficzną na kafelek mapy XYZ lub znajdź ścieżkę z/x/y. Skopiuj ścieżkę TMS, quadkey, środek kafelka i granice WGS84 bez wczytywania mapy.",
+      },
+      pt: {
+        name: "Calculadora de blocos XYZ",
+        description:
+          "Converta latitude e longitude em um bloco de mapa XYZ ou consulte um caminho z/x/y. Copie caminho TMS, quadkey, centro e limites WGS84 sem carregar um mapa.",
+      },
+      ru: {
+        name: "Калькулятор тайлов карты XYZ",
+        description:
+          "Преобразуйте широту и долготу в тайл карты XYZ или найдите путь z/x/y. Скопируйте путь TMS, quadkey, центр тайла и границы WGS84 без загрузки карты.",
+      },
+      sv: {
+        name: "XYZ-karttilekalkylator",
+        description:
+          "Omvandla latitud och longitud till en XYZ-karttile eller slå upp en z/x/y-sökväg. Kopiera TMS-sökvägen, quadkey, tilens mittpunkt och WGS84-gränser utan att läsa in en karta.",
+      },
+      th: {
+        name: "เครื่องคำนวณไทล์แผนที่ XYZ",
+        description:
+          "แปลงละติจูดและลองจิจูดเป็นไทล์แผนที่ XYZ หรือค้นหาเส้นทาง z/x/y คัดลอกเส้นทาง TMS, quadkey, จุดศูนย์กลางและขอบเขต WGS84 โดยไม่โหลดแผนที่",
+      },
+      tr: {
+        name: "XYZ Harita Döşemesi Hesaplayıcı",
+        description:
+          "Enlem ve boylamı XYZ harita döşemesine dönüştürün veya z/x/y yolunu sorgulayın. Harita yüklemeden TMS yolunu, quadkey değerini, merkezi ve WGS84 sınırlarını kopyalayın.",
+      },
+      vi: {
+        name: "Máy tính ô bản đồ XYZ",
+        description:
+          "Chuyển vĩ độ và kinh độ thành ô bản đồ XYZ hoặc tra đường dẫn z/x/y. Sao chép đường dẫn TMS, quadkey, tâm ô và ranh giới WGS84 mà không tải bản đồ.",
+      },
+      "zh-CN": {
+        name: "XYZ 地图瓦片计算器",
+        description:
+          "将经纬度转换为 XYZ 地图瓦片，或查询 z/x/y 路径。无需加载地图即可复制 TMS 路径、四叉键、瓦片中心和 WGS84 边界。",
+      },
+      "zh-TW": {
+        name: "XYZ 地圖圖磚計算機",
+        description:
+          "將經緯度轉換為 XYZ 地圖圖磚，或查詢 z/x/y 路徑。無須載入地圖即可複製 TMS 路徑、四叉鍵、圖磚中心和 WGS84 邊界。",
+      },
+    },
+    relatedGroups: ["coordinate-conversion"],
+    relatedTools: [
+      "mbtiles-viewer",
+      "pmtiles-viewer",
+      "epsg-coordinate-transformer",
+      "geohash-encoder-decoder",
     ],
   },
   "yaml-to-json-converter": {

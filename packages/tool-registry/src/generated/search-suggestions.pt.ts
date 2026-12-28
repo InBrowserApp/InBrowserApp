@@ -8088,6 +8088,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "xxhash-xxh64-hash-text-or-file",
   },
   {
+    category: "geo",
+    name: "Calculadora de blocos XYZ",
+    slug: "xyz-tile-calculator",
+  },
+  {
     category: "json",
     name: "Conversor YAML → JSON",
     slug: "yaml-to-json-converter",

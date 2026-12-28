@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de tuiles XYZ",
+  "description": "Convertissez latitude et longitude en tuile XYZ ou recherchez un chemin z/x/y. Copiez le chemin TMS, la quadkey, le centre et les limites WGS84 sans charger de carte."
+}

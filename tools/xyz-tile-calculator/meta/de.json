@@ -1,0 +1,4 @@
+{
+  "name": "XYZ-Kachelrechner",
+  "description": "Breiten- und Längengrad in eine XYZ-Kachel umrechnen oder einen z/x/y-Pfad nachschlagen. TMS-Pfad, Quadkey, Kachelmittelpunkt und WGS84-Grenzen ohne Laden einer Karte kopieren."
+}

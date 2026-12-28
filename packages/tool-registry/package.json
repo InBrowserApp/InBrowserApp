@@ -1624,6 +1624,7 @@
     "@tool/xxhash-xxh3-64-hash-text-or-file": "workspace:*",
     "@tool/xxhash-xxh32-hash-text-or-file": "workspace:*",
     "@tool/xxhash-xxh64-hash-text-or-file": "workspace:*",
+    "@tool/xyz-tile-calculator": "workspace:*",
     "@tool/yaml-to-json-converter": "workspace:*",
     "@tool/yaml-to-toml-converter": "workspace:*",
     "@tool/yarn-calculator": "workspace:*",

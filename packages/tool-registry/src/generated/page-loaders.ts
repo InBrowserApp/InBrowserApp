@@ -2106,6 +2106,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/xxhash-xxh32-hash-text-or-file/page"),
   "xxhash-xxh64-hash-text-or-file": () =>
     import("@tool/xxhash-xxh64-hash-text-or-file/page"),
+  "xyz-tile-calculator": () => import("@tool/xyz-tile-calculator/page"),
   "yaml-to-json-converter": () => import("@tool/yaml-to-json-converter/page"),
   "yaml-to-toml-converter": () => import("@tool/yaml-to-toml-converter/page"),
   "yarn-calculator": () => import("@tool/yarn-calculator/page"),
