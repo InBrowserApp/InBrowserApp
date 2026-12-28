@@ -603,6 +603,7 @@
     "@tool/google-keep-to-markdown": "workspace:*",
     "@tool/google-maps-timeline-to-gpx-converter": "workspace:*",
     "@tool/google-shopping-feed-validator": "workspace:*",
+    "@tool/gordon-growth-model-calculator": "workspace:*",
     "@tool/gpa-calculator": "workspace:*",
     "@tool/gpu-information": "workspace:*",
     "@tool/gpx-kml-converter": "workspace:*",

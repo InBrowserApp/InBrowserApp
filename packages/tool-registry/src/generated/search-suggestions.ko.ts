@@ -2983,6 +2983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "google-shopping-feed-validator",
   },
   {
+    category: "finance",
+    name: "고든 성장 모형 계산기",
+    slug: "gordon-growth-model-calculator",
+  },
+  {
     category: "math",
     name: "GPA 학점 평균 계산기",
     slug: "gpa-calculator",

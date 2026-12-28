@@ -54834,6 +54834,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "gordon-growth-model-calculator",
+    language: "ar",
+  },
+  {
+    slug: "gordon-growth-model-calculator",
+    language: "de",
+  },
+  {
+    slug: "gordon-growth-model-calculator",
+    language: "en",
+  },
+  {
+    slug: "gordon-growth-model-calculator",
+    language: "es",
+  },
+  {
+    slug: "gordon-growth-model-calculator",
+    language: "fr",
+  },
+  {
+    slug: "gordon-growth-model-calculator",
+    language: "he",
+  },
+  {
+    slug: "gordon-growth-model-calculator",
+    language: "hi",
+  },
+  {
+    slug: "gordon-growth-model-calculator",
+    language: "id",
+  },
+  {
+    slug: "gordon-growth-model-calculator",
+    language: "it",
+  },
+  {
+    slug: "gordon-growth-model-calculator",
+    language: "ja",
+  },
+  {
+    slug: "gordon-growth-model-calculator",
+    language: "ko",
+  },
+  {
+    slug: "gordon-growth-model-calculator",
+    language: "ms",
+  },
+  {
+    slug: "gordon-growth-model-calculator",
+    language: "nl",
+  },
+  {
+    slug: "gordon-growth-model-calculator",
+    language: "no",
+  },
+  {
+    slug: "gordon-growth-model-calculator",
+    language: "pl",
+  },
+  {
+    slug: "gordon-growth-model-calculator",
+    language: "pt",
+  },
+  {
+    slug: "gordon-growth-model-calculator",
+    language: "ru",
+  },
+  {
+    slug: "gordon-growth-model-calculator",
+    language: "sv",
+  },
+  {
+    slug: "gordon-growth-model-calculator",
+    language: "th",
+  },
+  {
+    slug: "gordon-growth-model-calculator",
+    language: "tr",
+  },
+  {
+    slug: "gordon-growth-model-calculator",
+    language: "vi",
+  },
+  {
+    slug: "gordon-growth-model-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "gordon-growth-model-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "gpa-calculator",
     language: "ar",
   },

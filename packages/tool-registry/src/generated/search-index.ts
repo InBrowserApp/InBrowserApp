@@ -77951,6 +77951,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "gordon-growth-model-calculator",
+    category: "finance",
+    icon: "chart-line",
+    tags: [
+      "Gordon growth model",
+      "GGM",
+      "dividend discount model",
+      "DDM",
+      "constant growth",
+      "intrinsic value",
+      "dividend growth",
+      "stock valuation",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نموذج غوردون للنمو",
+        description:
+          "قدّر القيمة الجوهرية للسهم بنموذج خصم التوزيعات ثابت النمو. استخدم التوزيع السنوي الأخير أو القادم وقارن بسعر السوق.",
+      },
+      de: {
+        name: "Gordon-Growth-Modell berechnen",
+        description:
+          "Schätze den inneren Wert je Aktie mit dem Dividendenbarwertmodell bei konstantem Wachstum. Verwende die letzte oder nächste Jahresdividende und vergleiche mit dem Börsenkurs.",
+      },
+      en: {
+        name: "Gordon Growth Model Calculator",
+        description:
+          "Estimate a stock’s intrinsic value per share with the constant-growth dividend discount model. Use the last or next annual dividend and compare with market price.",
+      },
+      es: {
+        name: "Calculadora del modelo de crecimiento de Gordon",
+        description:
+          "Estima el valor intrínseco por acción con el modelo de descuento de dividendos de crecimiento constante. Usa el último dividendo anual o el próximo y compara con el precio de mercado.",
+      },
+      fr: {
+        name: "Calculateur du modèle de croissance de Gordon",
+        description:
+          "Estimez la valeur intrinsèque par action avec le modèle d’actualisation des dividendes à croissance constante. Utilisez le dernier dividende annuel ou le prochain et comparez au cours.",
+      },
+      he: {
+        name: "מחשבון מודל הצמיחה של גורדון",
+        description:
+          "הערכת השווי הפנימי למניה במודל היוון דיבידנדים בצמיחה קבועה. השתמשו בדיבידנד השנתי האחרון או הבא והשוו למחיר השוק.",
+      },
+      hi: {
+        name: "गॉर्डन ग्रोथ मॉडल कैलकुलेटर",
+        description:
+          "स्थिर वृद्धि लाभांश छूट मॉडल से प्रति शेयर आंतरिक मूल्य का अनुमान लगाएं। पिछला या अगला वार्षिक लाभांश लें और बाजार कीमत से तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Model Pertumbuhan Gordon",
+        description:
+          "Perkirakan nilai intrinsik per saham dengan model diskonto dividen pertumbuhan konstan. Gunakan dividen tahunan terakhir atau berikutnya dan bandingkan dengan harga pasar.",
+      },
+      it: {
+        name: "Calcolatore del modello di crescita di Gordon",
+        description:
+          "Stima il valore intrinseco per azione con il modello di sconto dei dividendi a crescita costante. Usa l’ultimo dividendo annuo o il prossimo e confronta il prezzo di mercato.",
+      },
+      ja: {
+        name: "ゴードン成長モデル計算機",
+        description:
+          "一定成長の配当割引モデルで1株あたりの本源的価値を推定します。直近または次回の年間配当を使い、市場価格と比較できます。",
+      },
+      ko: {
+        name: "고든 성장 모형 계산기",
+        description:
+          "일정 성장 배당할인모형으로 주당 내재가치를 추정하세요. 최근 또는 다음 연간 배당을 사용해 시장가격과 비교할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Model Pertumbuhan Gordon",
+        description:
+          "Anggarkan nilai intrinsik sesaham dengan model diskaun dividen pertumbuhan tetap. Gunakan dividen tahunan terakhir atau seterusnya dan bandingkan dengan harga pasaran.",
+      },
+      nl: {
+        name: "Gordon-groeimodel berekenen",
+        description:
+          "Schat de intrinsieke waarde per aandeel met het dividendmodel met constante groei. Gebruik het laatste of volgende jaar dividend en vergelijk met de marktkoers.",
+      },
+      no: {
+        name: "Gordons vekstmodell",
+        description:
+          "Anslå en aksjes indre verdi med en utbyttediskonteringsmodell med konstant vekst. Bruk sist utbetalt eller neste årlige utbytte og sammenlign med aksjekursen.",
+      },
+      pl: {
+        name: "Kalkulator modelu Gordona",
+        description:
+          "Oszacuj wartość wewnętrzną akcji modelem dyskontowania dywidend o stałym wzroście. Użyj ostatniej lub następnej rocznej dywidendy i porównaj z ceną rynkową.",
+      },
+      pt: {
+        name: "Calculadora do modelo de crescimento de Gordon",
+        description:
+          "Estime o valor intrínseco por ação com o modelo de desconto de dividendos de crescimento constante. Use o último ou o próximo dividendo anual e compare com o preço de mercado.",
+      },
+      ru: {
+        name: "Калькулятор модели Гордона",
+        description:
+          "Оцените внутреннюю стоимость акции моделью дисконтирования дивидендов с постоянным ростом. Используйте последний или следующий годовой дивиденд и сравните с рыночной ценой.",
+      },
+      sv: {
+        name: "Gordons tillväxtmodell",
+        description:
+          "Uppskatta en akties inneboende värde med en utdelningsmodell med konstant tillväxt. Använd senaste eller nästa årsutdelning och jämför med marknadskursen.",
+      },
+      th: {
+        name: "เครื่องคำนวณแบบจำลองการเติบโตของกอร์ดอน",
+        description:
+          "ประมาณมูลค่าที่แท้จริงต่อหุ้นด้วยแบบจำลองคิดลดเงินปันผลที่เติบโตคงที่ ใช้เงินปันผลรายปีล่าสุดหรือครั้งถัดไปและเปรียบเทียบกับราคาตลาด",
+      },
+      tr: {
+        name: "Gordon Büyüme Modeli Hesaplayıcı",
+        description:
+          "Sabit büyümeli temettü iskonto modeliyle hisse başına içsel değeri tahmin edin. Son veya gelecek yıllık temettüyü kullanıp piyasa fiyatıyla karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính mô hình tăng trưởng Gordon",
+        description:
+          "Ước tính giá trị nội tại mỗi cổ phiếu bằng mô hình chiết khấu cổ tức tăng trưởng cố định. Dùng cổ tức năm trước hoặc năm tới và so sánh với giá thị trường.",
+      },
+      "zh-CN": {
+        name: "戈登增长模型计算器",
+        description:
+          "使用固定增长股利折现模型估算每股内在价值。可输入上次或下次年度股息，并与市场价格比较。",
+      },
+      "zh-TW": {
+        name: "戈登成長模型計算機",
+        description:
+          "使用固定成長股利折現模型估計每股內在價值。可輸入上次或下次年度股利，並與市場價格比較。",
+      },
+    },
+  },
+  {
     slug: "gpa-calculator",
     category: "math",
     icon: "book-open",
