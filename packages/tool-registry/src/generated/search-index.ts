@@ -185895,6 +185895,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "telegram-chat-to-csv-converter",
+    category: "spreadsheet",
+    secondaryCategories: ["web"],
+    icon: "messages-square",
+    tags: [
+      "Telegram chat to CSV",
+      "Telegram Desktop",
+      "Telegram export",
+      "result.json",
+      "chat history",
+      "messages",
+      "Excel",
+      "group chat",
+      "JSON to CSV",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل محادثة Telegram إلى CSV",
+        description:
+          "حوّل ملف result.json من Telegram Desktop إلى CSV لبرنامج Excel. اختر محادثة وعاين الرسائل واحتفظ بالمرسلين والتواريخ والردود ومسارات الوسائط محليًا في متصفحك.",
+      },
+      de: {
+        name: "Telegram-Chat in CSV umwandeln",
+        description:
+          "Wandle result.json aus Telegram Desktop für Excel in CSV um. Wähle einen Chat, sieh Nachrichten in der Vorschau und behalte Absender, Datum, Antworten und Medienpfade lokal im Browser.",
+      },
+      en: {
+        name: "Telegram Chat to CSV Converter",
+        description:
+          "Convert Telegram Desktop result.json to CSV for Excel. Choose a chat, preview messages and keep senders, dates, replies and media paths locally in your browser.",
+      },
+      es: {
+        name: "Conversor de chats de Telegram a CSV",
+        description:
+          "Convierte result.json de Telegram Desktop a CSV para Excel. Elige un chat, previsualiza mensajes y conserva remitentes, fechas, respuestas y rutas de archivos en tu navegador.",
+      },
+      fr: {
+        name: "Convertisseur de discussions Telegram en CSV",
+        description:
+          "Convertissez result.json de Telegram Desktop en CSV pour Excel. Choisissez une discussion, prévisualisez les messages et conservez expéditeurs, dates, réponses et chemins des médias dans votre navigateur.",
+      },
+      he: {
+        name: "המרת צ׳אט Telegram ל-CSV",
+        description:
+          "המרת result.json מ-Telegram Desktop ל-CSV עבור Excel. בחרו שיחה, הציגו הודעות ושמרו שולחים, תאריכים, תשובות ונתיבי מדיה מקומית בדפדפן.",
+      },
+      hi: {
+        name: "Telegram चैट से CSV कन्वर्टर",
+        description:
+          "Telegram Desktop के result.json को Excel के लिए CSV में बदलें। चैट चुनें, संदेश देखें और भेजने वाले, तारीखें, जवाब और मीडिया पथ ब्राउज़र में स्थानीय रखें।",
+      },
+      id: {
+        name: "Konverter Chat Telegram ke CSV",
+        description:
+          "Konversi result.json Telegram Desktop ke CSV untuk Excel. Pilih chat, pratinjau pesan, dan simpan pengirim, tanggal, balasan, serta jalur media secara lokal di browser.",
+      },
+      it: {
+        name: "Convertitore chat Telegram in CSV",
+        description:
+          "Converti result.json di Telegram Desktop in CSV per Excel. Scegli una chat, visualizza i messaggi e conserva mittenti, date, risposte e percorsi dei media nel browser.",
+      },
+      ja: {
+        name: "TelegramチャットをCSVに変換",
+        description:
+          "Telegram Desktopのresult.jsonをExcel向けCSVに変換。チャットを選んでメッセージを確認し、送信者、日時、返信、メディアのパスをブラウザー内で処理します。",
+      },
+      ko: {
+        name: "Telegram 채팅을 CSV로 변환",
+        description:
+          "Telegram Desktop의 result.json을 Excel용 CSV로 변환하세요. 채팅을 선택해 메시지를 미리 보고 발신자, 날짜, 답장과 미디어 경로를 브라우저에서 처리합니다.",
+      },
+      ms: {
+        name: "Penukar Sembang Telegram ke CSV",
+        description:
+          "Tukar result.json Telegram Desktop kepada CSV untuk Excel. Pilih sembang, pratonton mesej dan simpan penghantar, tarikh, balasan serta laluan media secara setempat dalam pelayar.",
+      },
+      nl: {
+        name: "Telegram-chat naar CSV converteren",
+        description:
+          "Converteer result.json uit Telegram Desktop naar CSV voor Excel. Kies een chat, bekijk berichten en bewaar afzenders, datums, antwoorden en mediapaden lokaal in je browser.",
+      },
+      no: {
+        name: "Konverter Telegram-chat til CSV",
+        description:
+          "Konverter result.json fra Telegram Desktop til CSV for Excel. Velg en chat, forhåndsvis meldinger og behold avsendere, datoer, svar og mediebaner lokalt i nettleseren.",
+      },
+      pl: {
+        name: "Konwerter czatu Telegram do CSV",
+        description:
+          "Konwertuj result.json z Telegram Desktop do CSV dla Excela. Wybierz czat, podejrzyj wiadomości i zachowaj nadawców, daty, odpowiedzi oraz ścieżki multimediów lokalnie w przeglądarce.",
+      },
+      pt: {
+        name: "Conversor de conversa do Telegram para CSV",
+        description:
+          "Converta result.json do Telegram Desktop em CSV para Excel. Escolha uma conversa, visualize mensagens e mantenha remetentes, datas, respostas e caminhos de mídia no navegador.",
+      },
+      ru: {
+        name: "Конвертер чата Telegram в CSV",
+        description:
+          "Преобразуйте result.json из Telegram Desktop в CSV для Excel. Выберите чат, просмотрите сообщения и сохраните отправителей, даты, ответы и пути к медиа локально в браузере.",
+      },
+      sv: {
+        name: "Konvertera Telegram-chatt till CSV",
+        description:
+          "Konvertera result.json från Telegram Desktop till CSV för Excel. Välj en chatt, förhandsgranska meddelanden och behåll avsändare, datum, svar och mediesökvägar lokalt i webbläsaren.",
+      },
+      th: {
+        name: "แปลงแชต Telegram เป็น CSV",
+        description:
+          "แปลง result.json จาก Telegram Desktop เป็น CSV สำหรับ Excel เลือกแชต ดูตัวอย่างข้อความ และเก็บผู้ส่ง วันที่ การตอบกลับ และเส้นทางสื่อไว้ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Telegram Sohbetini CSV’ye Dönüştür",
+        description:
+          "Telegram Desktop result.json dosyasını Excel için CSV’ye dönüştürün. Sohbet seçin, mesajları önizleyin ve gönderenleri, tarihleri, yanıtları ve medya yollarını tarayıcınızda koruyun.",
+      },
+      vi: {
+        name: "Chuyển cuộc trò chuyện Telegram sang CSV",
+        description:
+          "Chuyển result.json từ Telegram Desktop sang CSV cho Excel. Chọn cuộc trò chuyện, xem trước tin nhắn và xử lý người gửi, ngày, phản hồi cùng đường dẫn tệp ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "Telegram 聊天记录转 CSV",
+        description:
+          "将 Telegram 桌面版的 result.json 转换为适用于 Excel 的 CSV。选择聊天、预览消息，在浏览器本地保留发送者、日期、回复和媒体路径。",
+      },
+      "zh-TW": {
+        name: "Telegram 聊天記錄轉 CSV",
+        description:
+          "將 Telegram 桌面版的 result.json 轉換為適用於 Excel 的 CSV。選擇聊天、預覽訊息，在瀏覽器本機保留傳送者、日期、回覆和媒體路徑。",
+      },
+    },
+  },
+  {
     slug: "telescope-magnification-calculator",
     category: "science",
     icon: "telescope",

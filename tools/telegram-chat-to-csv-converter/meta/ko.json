@@ -1,0 +1,4 @@
+{
+  "name": "Telegram 채팅을 CSV로 변환",
+  "description": "Telegram Desktop의 result.json을 Excel용 CSV로 변환하세요. 채팅을 선택해 메시지를 미리 보고 발신자, 날짜, 답장과 미디어 경로를 브라우저에서 처리합니다."
+}

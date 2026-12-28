@@ -7123,6 +7123,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tcx-viewer",
   },
   {
+    category: "spreadsheet",
+    name: "Telegram 聊天記錄轉 CSV",
+    slug: "telegram-chat-to-csv-converter",
+  },
+  {
     category: "science",
     name: "望遠鏡放大倍率計算器",
     slug: "telescope-magnification-calculator",

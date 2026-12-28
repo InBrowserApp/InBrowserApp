@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de conversa do Telegram para CSV",
+  "description": "Converta result.json do Telegram Desktop em CSV para Excel. Escolha uma conversa, visualize mensagens e mantenha remetentes, datas, respostas e caminhos de mídia no navegador."
+}

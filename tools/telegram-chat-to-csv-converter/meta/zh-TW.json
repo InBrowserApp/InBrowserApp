@@ -1,0 +1,4 @@
+{
+  "name": "Telegram 聊天記錄轉 CSV",
+  "description": "將 Telegram 桌面版的 result.json 轉換為適用於 Excel 的 CSV。選擇聊天、預覽訊息，在瀏覽器本機保留傳送者、日期、回覆和媒體路徑。"
+}
