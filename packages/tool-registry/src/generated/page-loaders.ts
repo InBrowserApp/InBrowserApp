@@ -1838,6 +1838,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "sunrise-sunset-calculator": () =>
     import("@tool/sunrise-sunset-calculator/page"),
   "sup-to-srt-converter": () => import("@tool/sup-to-srt-converter/page"),
+  "surface-area-calculator": () => import("@tool/surface-area-calculator/page"),
   "survey-sample-size-calculator": () =>
     import("@tool/survey-sample-size-calculator/page"),
   "svg-optimizer": () => import("@tool/svg-optimizer/page"),

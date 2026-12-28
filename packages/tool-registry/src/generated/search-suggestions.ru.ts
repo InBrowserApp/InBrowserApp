@@ -7014,6 +7014,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Калькулятор площади поверхности",
+    slug: "surface-area-calculator",
+  },
+  {
+    category: "math",
     name: "Калькулятор размера выборки для опроса",
     slug: "survey-sample-size-calculator",
   },

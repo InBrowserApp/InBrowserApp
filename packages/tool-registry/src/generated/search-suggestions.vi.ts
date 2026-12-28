@@ -7014,6 +7014,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Máy tính diện tích bề mặt",
+    slug: "surface-area-calculator",
+  },
+  {
+    category: "math",
     name: "Máy tính cỡ mẫu khảo sát",
     slug: "survey-sample-size-calculator",
   },

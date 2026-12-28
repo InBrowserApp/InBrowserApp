@@ -7014,6 +7014,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator pola powierzchni",
+    slug: "surface-area-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator wielkości próby do ankiety",
     slug: "survey-sample-size-calculator",
   },

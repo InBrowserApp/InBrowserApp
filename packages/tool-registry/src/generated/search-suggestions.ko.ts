@@ -7014,6 +7014,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "겉넓이 계산기",
+    slug: "surface-area-calculator",
+  },
+  {
+    category: "math",
     name: "설문 표본 크기 계산기",
     slug: "survey-sample-size-calculator",
   },

@@ -7014,6 +7014,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Oppervlakte van ruimtefiguren",
+    slug: "surface-area-calculator",
+  },
+  {
+    category: "math",
     name: "Steekproefgrootte voor enquêtes berekenen",
     slug: "survey-sample-size-calculator",
   },

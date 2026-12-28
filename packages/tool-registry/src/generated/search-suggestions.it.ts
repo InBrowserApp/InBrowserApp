@@ -7014,6 +7014,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calcolatore dell’area superficiale",
+    slug: "surface-area-calculator",
+  },
+  {
+    category: "math",
     name: "Calcolatore della dimensione del campione per sondaggi",
     slug: "survey-sample-size-calculator",
   },

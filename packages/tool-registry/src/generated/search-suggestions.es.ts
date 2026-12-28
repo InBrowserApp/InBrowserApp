@@ -7014,6 +7014,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calculadora de área superficial",
+    slug: "surface-area-calculator",
+  },
+  {
+    category: "math",
     name: "Calculadora de tamaño de muestra para encuestas",
     slug: "survey-sample-size-calculator",
   },
