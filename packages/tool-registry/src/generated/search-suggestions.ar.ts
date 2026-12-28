@@ -6893,6 +6893,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "step-viewer",
   },
   {
+    category: "3d-cad",
+    name: "حاسبة الخطوات لكل مليمتر",
+    slug: "steps-per-mm-calculator",
+  },
+  {
     category: "math",
     name: "حاسبة تحويل الخطوات إلى أميال وكيلومترات",
     slug: "steps-to-distance-calculator",

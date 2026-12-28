@@ -6893,6 +6893,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "step-viewer",
   },
   {
+    category: "3d-cad",
+    name: "Stappen per mm calculator",
+    slug: "steps-per-mm-calculator",
+  },
+  {
     category: "math",
     name: "Stappen naar kilometers en mijlen omrekenen",
     slug: "steps-to-distance-calculator",

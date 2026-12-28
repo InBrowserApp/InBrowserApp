@@ -6893,6 +6893,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "step-viewer",
   },
   {
+    category: "3d-cad",
+    name: "Milimetre Başına Adım Hesaplayıcı",
+    slug: "steps-per-mm-calculator",
+  },
+  {
     category: "math",
     name: "Adımdan Kilometreye ve Mile Hesaplama",
     slug: "steps-to-distance-calculator",

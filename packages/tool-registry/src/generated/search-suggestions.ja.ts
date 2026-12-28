@@ -6893,6 +6893,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "step-viewer",
   },
   {
+    category: "3d-cad",
+    name: "1 mm あたりのステップ数計算",
+    slug: "steps-per-mm-calculator",
+  },
+  {
     category: "math",
     name: "歩数から距離を計算｜キロ・マイル換算",
     slug: "steps-to-distance-calculator",
