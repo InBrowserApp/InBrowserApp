@@ -283,6 +283,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "app-icon-generator",
   },
   {
+    category: "spreadsheet",
+    name: "AppleヘルスケアをCSVに変換",
+    slug: "apple-health-to-csv-converter",
+  },
+  {
     category: "finance",
     name: "APY計算機",
     slug: "apy-calculator",
@@ -293,6 +298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aquarium-water-change-calculator",
   },
   {
+    category: "math",
+    name: "円弧半径計算機",
+    slug: "arc-radius-calculator",
+  },
+  {
     category: "developer",
     name: "アーカイブビューアー",
     slug: "archive-viewer",
@@ -301,6 +311,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "面積計算機",
     slug: "area-calculator",
+  },
+  {
+    category: "science",
+    name: "断面二次モーメント計算機",
+    slug: "area-moment-of-inertia-calculator",
   },
   {
     category: "crypto",
@@ -916,6 +931,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "QRコード一括生成ツール",
     slug: "bulk-qr-code-generator",
+  },
+  {
+    category: "science",
+    name: "浮力計算機",
+    slug: "buoyancy-calculator",
   },
   {
     category: "video",
@@ -1658,6 +1678,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-aiken-converter",
   },
   {
+    category: "spreadsheet",
+    name: "CSVからAnkiへの変換",
+    slug: "csv-to-anki-converter",
+  },
+  {
     category: "geo",
     name: "CSV から GPX への変換",
     slug: "csv-to-gpx-converter",
@@ -1786,6 +1811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "板取り最適化ツール",
     slug: "cut-list-optimizer",
+  },
+  {
+    category: "math",
+    name: "自転車のパワー・速度計算機",
+    slug: "cycling-power-calculator",
   },
   {
     category: "math",
@@ -2283,6 +2313,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "engine-displacement-calculator",
   },
   {
+    category: "finance",
+    name: "企業価値計算機",
+    slug: "enterprise-value-calculator",
+  },
+  {
     category: "developer",
     name: ".env 変換ツール",
     slug: "env-converter",
@@ -2431,6 +2466,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "EXIF ビューアー",
     slug: "exif-viewer",
+  },
+  {
+    category: "math",
+    name: "期待値計算機",
+    slug: "expected-value-calculator",
   },
   {
     category: "finance",
@@ -2933,9 +2973,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "google-keep-to-markdown",
   },
   {
+    category: "geo",
+    name: "GoogleマップのタイムラインをGPXに変換",
+    slug: "google-maps-timeline-to-gpx-converter",
+  },
+  {
     category: "web",
     name: "Google ショッピング商品フィード検証ツール",
     slug: "google-shopping-feed-validator",
+  },
+  {
+    category: "finance",
+    name: "ゴードン成長モデル計算機",
+    slug: "gordon-growth-model-calculator",
   },
   {
     category: "math",
@@ -3529,6 +3579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "力積と運動量の計算機",
+    slug: "impulse-and-momentum-calculator",
+  },
+  {
+    category: "science",
     name: "斜面計算機",
     slug: "inclined-plane-calculator",
   },
@@ -3541,6 +3596,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "Intel HEX・S-record の BIN 変換",
     slug: "intel-hex-to-bin",
+  },
+  {
+    category: "finance",
+    name: "インタレスト・カバレッジ・レシオ計算機",
+    slug: "interest-coverage-ratio-calculator",
   },
   {
     category: "pdf",
@@ -5113,6 +5173,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "password-strength-checker",
   },
   {
+    category: "math",
+    name: "舗装ブロック計算機",
+    slug: "paver-calculator",
+  },
+  {
     category: "finance",
     name: "昇給計算ツール",
     slug: "pay-raise-calculator",
@@ -6643,6 +6708,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sms-character-counter",
   },
   {
+    category: "science",
+    name: "スネルの法則計算機",
+    slug: "snells-law-calculator",
+  },
+  {
     category: "math",
     name: "土の量計算機",
     slug: "soil-calculator",
@@ -6941,6 +7011,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "SUP・PGS 字幕を SRT に変換",
     slug: "sup-to-srt-converter",
+  },
+  {
+    category: "math",
+    name: "表面積計算機",
+    slug: "surface-area-calculator",
   },
   {
     category: "math",

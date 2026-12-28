@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Elegir export.xml",
+  "changeFile": "Cambiar archivo",
+  "dropHint": "Descomprime la exportación de Salud de Apple y suelta aquí export.xml",
+  "privacy": "Tus datos de salud permanecen en este navegador.",
+  "example": "Probar datos de ejemplo",
+  "clear": "Borrar",
+  "download": "Descargar CSV",
+  "busy": "Leyendo registros… Las exportaciones grandes pueden tardar varios minutos.",
+  "error": "No se pudo leer el archivo. Prueba una copia local de export.xml.",
+  "large": "Elige una exportación de hasta 2 GiB con un máximo de 1000 tipos de registro.",
+  "invalid": "Elige un export.xml completo de Salud de Apple en UTF-8. El documento clínico export_cda.xml no es compatible.",
+  "zip": "Descomprime primero el archivo y elige export.xml dentro de la carpeta de Salud de Apple.",
+  "empty": "No se encontraron registros de salud. Los entrenamientos y resúmenes de actividad son independientes de las mediciones.",
+  "total": "Registros",
+  "preview": "Vista previa de las primeras 10 filas. El CSV incluye todos los registros seleccionados.",
+  "date": "Fecha de inicio",
+  "source": "Fuente",
+  "value": "Valor y unidad",
+  "type": "Tipo de registro",
+  "all": "Todos los tipos",
+  "note": "Una fila por registro. Los valores de distintas fuentes pueden solaparse. Se excluyen entrenamientos y resúmenes de actividad."
+}

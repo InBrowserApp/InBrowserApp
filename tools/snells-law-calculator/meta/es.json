@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de la ley de Snell",
+  "description": "Calcula el ángulo de refracción y el ángulo crítico entre dos medios. Cambia los índices o el ángulo de incidencia para ver cuándo ocurre la reflexión interna total."
+}

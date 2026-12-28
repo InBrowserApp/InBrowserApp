@@ -283,6 +283,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "app-icon-generator",
   },
   {
+    category: "spreadsheet",
+    name: "Apple 건강 데이터 CSV 변환기",
+    slug: "apple-health-to-csv-converter",
+  },
+  {
     category: "finance",
     name: "APY 계산기",
     slug: "apy-calculator",
@@ -293,6 +298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aquarium-water-change-calculator",
   },
   {
+    category: "math",
+    name: "원호 반지름 계산기",
+    slug: "arc-radius-calculator",
+  },
+  {
     category: "developer",
     name: "아카이브 뷰어",
     slug: "archive-viewer",
@@ -301,6 +311,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "도형 넓이 계산기",
     slug: "area-calculator",
+  },
+  {
+    category: "science",
+    name: "단면 2차 모멘트 계산기",
+    slug: "area-moment-of-inertia-calculator",
   },
   {
     category: "crypto",
@@ -916,6 +931,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "QR 코드 일괄 생성기",
     slug: "bulk-qr-code-generator",
+  },
+  {
+    category: "science",
+    name: "부력 계산기",
+    slug: "buoyancy-calculator",
   },
   {
     category: "video",
@@ -1658,6 +1678,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-aiken-converter",
   },
   {
+    category: "spreadsheet",
+    name: "CSV를 Anki로 변환",
+    slug: "csv-to-anki-converter",
+  },
+  {
     category: "geo",
     name: "CSV를 GPX로 변환",
     slug: "csv-to-gpx-converter",
@@ -1786,6 +1811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "판재 재단 최적화",
     slug: "cut-list-optimizer",
+  },
+  {
+    category: "math",
+    name: "자전거 파워·속도 계산기",
+    slug: "cycling-power-calculator",
   },
   {
     category: "math",
@@ -2283,6 +2313,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "engine-displacement-calculator",
   },
   {
+    category: "finance",
+    name: "기업가치 계산기",
+    slug: "enterprise-value-calculator",
+  },
+  {
     category: "developer",
     name: ".env 변환기",
     slug: "env-converter",
@@ -2431,6 +2466,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "EXIF 뷰어",
     slug: "exif-viewer",
+  },
+  {
+    category: "math",
+    name: "기댓값 계산기",
+    slug: "expected-value-calculator",
   },
   {
     category: "finance",
@@ -2933,9 +2973,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "google-keep-to-markdown",
   },
   {
+    category: "geo",
+    name: "Google 지도 타임라인 GPX 변환기",
+    slug: "google-maps-timeline-to-gpx-converter",
+  },
+  {
     category: "web",
     name: "Google 쇼핑 제품 피드 검사기",
     slug: "google-shopping-feed-validator",
+  },
+  {
+    category: "finance",
+    name: "고든 성장 모형 계산기",
+    slug: "gordon-growth-model-calculator",
   },
   {
     category: "math",
@@ -3529,6 +3579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "충격량과 운동량 계산기",
+    slug: "impulse-and-momentum-calculator",
+  },
+  {
+    category: "science",
     name: "빗면 계산기",
     slug: "inclined-plane-calculator",
   },
@@ -3541,6 +3596,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "Intel HEX / S-record 뷰어 및 BIN 변환기",
     slug: "intel-hex-to-bin",
+  },
+  {
+    category: "finance",
+    name: "이자보상배율 계산기",
+    slug: "interest-coverage-ratio-calculator",
   },
   {
     category: "pdf",
@@ -5113,6 +5173,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "password-strength-checker",
   },
   {
+    category: "math",
+    name: "포장 블록 계산기",
+    slug: "paver-calculator",
+  },
+  {
     category: "finance",
     name: "급여 인상 계산기",
     slug: "pay-raise-calculator",
@@ -6643,6 +6708,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sms-character-counter",
   },
   {
+    category: "science",
+    name: "스넬의 법칙 계산기",
+    slug: "snells-law-calculator",
+  },
+  {
     category: "math",
     name: "흙 양 계산기",
     slug: "soil-calculator",
@@ -6941,6 +7011,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "SUP → SRT 자막 변환기",
     slug: "sup-to-srt-converter",
+  },
+  {
+    category: "math",
+    name: "겉넓이 계산기",
+    slug: "surface-area-calculator",
   },
   {
     category: "math",

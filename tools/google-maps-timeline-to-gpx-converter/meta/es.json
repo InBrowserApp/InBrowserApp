@@ -1,0 +1,4 @@
+{
+  "name": "Cronología de Google Maps a GPX",
+  "description": "Convierte Timeline.json o location-history.json a GPX en el navegador. Selecciona fechas UTC y conserva segmentos y horas registrados sin subir el historial de ubicaciones."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora del radio de un arco",
+  "description": "Calcula el radio de un arco circular a partir de la longitud de la cuerda y la altura o flecha. Consulta la longitud del arco, el diámetro, el ángulo central y el área del segmento para arcos menores o mayores."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Konverter CSV ke Anki",
+  "description": "Ubah berkas CSV atau dua kolom spreadsheet menjadi dek Anki (.apkg). Pratinjau sisi depan dan belakang setiap kartu lalu unduh dek secara lokal."
+}

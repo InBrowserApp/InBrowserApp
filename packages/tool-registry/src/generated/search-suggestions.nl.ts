@@ -283,6 +283,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "app-icon-generator",
   },
   {
+    category: "spreadsheet",
+    name: "Apple Gezondheid naar CSV",
+    slug: "apple-health-to-csv-converter",
+  },
+  {
     category: "finance",
     name: "APY-calculator",
     slug: "apy-calculator",
@@ -293,6 +298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aquarium-water-change-calculator",
   },
   {
+    category: "math",
+    name: "Straal van een cirkelboog berekenen",
+    slug: "arc-radius-calculator",
+  },
+  {
     category: "developer",
     name: "Archiefviewer",
     slug: "archive-viewer",
@@ -301,6 +311,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Oppervlakte berekenen",
     slug: "area-calculator",
+  },
+  {
+    category: "science",
+    name: "Oppervlaktetraagheidsmoment berekenen",
+    slug: "area-moment-of-inertia-calculator",
   },
   {
     category: "crypto",
@@ -916,6 +931,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "QR-codes in bulk maken",
     slug: "bulk-qr-code-generator",
+  },
+  {
+    category: "science",
+    name: "Opwaartse kracht berekenen",
+    slug: "buoyancy-calculator",
   },
   {
     category: "video",
@@ -1658,6 +1678,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-aiken-converter",
   },
   {
+    category: "spreadsheet",
+    name: "CSV naar Anki converter",
+    slug: "csv-to-anki-converter",
+  },
+  {
     category: "geo",
     name: "Converter van CSV naar GPX",
     slug: "csv-to-gpx-converter",
@@ -1786,6 +1811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "Zaagplan voor plaatmateriaal",
     slug: "cut-list-optimizer",
+  },
+  {
+    category: "math",
+    name: "Fietsvermogen en snelheid berekenen",
+    slug: "cycling-power-calculator",
   },
   {
     category: "math",
@@ -2283,6 +2313,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "engine-displacement-calculator",
   },
   {
+    category: "finance",
+    name: "Ondernemingswaarde berekenen",
+    slug: "enterprise-value-calculator",
+  },
+  {
     category: "developer",
     name: ".env-converter",
     slug: "env-converter",
@@ -2431,6 +2466,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "EXIF-viewer",
     slug: "exif-viewer",
+  },
+  {
+    category: "math",
+    name: "Verwachtingswaarde berekenen",
+    slug: "expected-value-calculator",
   },
   {
     category: "finance",
@@ -2933,9 +2973,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "google-keep-to-markdown",
   },
   {
+    category: "geo",
+    name: "Google Maps-tijdlijn naar GPX",
+    slug: "google-maps-timeline-to-gpx-converter",
+  },
+  {
     category: "web",
     name: "Google Shopping-feedvalidator",
     slug: "google-shopping-feed-validator",
+  },
+  {
+    category: "finance",
+    name: "Gordon-groeimodel berekenen",
+    slug: "gordon-growth-model-calculator",
   },
   {
     category: "math",
@@ -3529,6 +3579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Impuls en krachtstoot berekenen",
+    slug: "impulse-and-momentum-calculator",
+  },
+  {
+    category: "science",
     name: "Hellend vlak calculator",
     slug: "inclined-plane-calculator",
   },
@@ -3541,6 +3596,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "Intel HEX en S-record naar BIN",
     slug: "intel-hex-to-bin",
+  },
+  {
+    category: "finance",
+    name: "Rentedekkingsgraad berekenen",
+    slug: "interest-coverage-ratio-calculator",
   },
   {
     category: "pdf",
@@ -5113,6 +5173,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "password-strength-checker",
   },
   {
+    category: "math",
+    name: "Bestrating berekenen",
+    slug: "paver-calculator",
+  },
+  {
     category: "finance",
     name: "Salarisverhoging berekenen",
     slug: "pay-raise-calculator",
@@ -6643,6 +6708,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sms-character-counter",
   },
   {
+    category: "science",
+    name: "Wet van Snellius calculator",
+    slug: "snells-law-calculator",
+  },
+  {
     category: "math",
     name: "Potgrondcalculator",
     slug: "soil-calculator",
@@ -6941,6 +7011,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "SUP naar SRT converteren",
     slug: "sup-to-srt-converter",
+  },
+  {
+    category: "math",
+    name: "Oppervlakte van ruimtefiguren",
+    slug: "surface-area-calculator",
   },
   {
     category: "math",

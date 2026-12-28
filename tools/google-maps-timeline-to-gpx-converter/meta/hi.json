@@ -1,0 +1,4 @@
+{
+  "name": "Google Maps टाइमलाइन से GPX कन्वर्टर",
+  "description": "Timeline.json या location-history.json को ब्राउज़र में GPX में बदलें। UTC तारीखें चुनें और स्थान इतिहास अपलोड किए बिना रिकॉर्ड किए पथ खंड और समय रखें।"
+}

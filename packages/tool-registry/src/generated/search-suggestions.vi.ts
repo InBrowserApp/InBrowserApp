@@ -283,6 +283,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "app-icon-generator",
   },
   {
+    category: "spreadsheet",
+    name: "Chuyển dữ liệu Apple Health sang CSV",
+    slug: "apple-health-to-csv-converter",
+  },
+  {
     category: "finance",
     name: "Công cụ tính APY",
     slug: "apy-calculator",
@@ -293,6 +298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aquarium-water-change-calculator",
   },
   {
+    category: "math",
+    name: "Công cụ tính bán kính cung tròn",
+    slug: "arc-radius-calculator",
+  },
+  {
     category: "developer",
     name: "Trình xem tệp nén",
     slug: "archive-viewer",
@@ -301,6 +311,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Máy tính diện tích",
     slug: "area-calculator",
+  },
+  {
+    category: "science",
+    name: "Công cụ tính mô men quán tính tiết diện",
+    slug: "area-moment-of-inertia-calculator",
   },
   {
     category: "crypto",
@@ -916,6 +931,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Trình tạo mã QR hàng loạt",
     slug: "bulk-qr-code-generator",
+  },
+  {
+    category: "science",
+    name: "Máy tính lực đẩy Ác-si-mét",
+    slug: "buoyancy-calculator",
   },
   {
     category: "video",
@@ -1658,6 +1678,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-aiken-converter",
   },
   {
+    category: "spreadsheet",
+    name: "Chuyển CSV sang Anki",
+    slug: "csv-to-anki-converter",
+  },
+  {
     category: "geo",
     name: "Trình chuyển đổi CSV sang GPX",
     slug: "csv-to-gpx-converter",
@@ -1786,6 +1811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "Tối ưu sơ đồ cắt ván",
     slug: "cut-list-optimizer",
+  },
+  {
+    category: "math",
+    name: "Máy tính công suất và tốc độ đạp xe",
+    slug: "cycling-power-calculator",
   },
   {
     category: "math",
@@ -2283,6 +2313,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "engine-displacement-calculator",
   },
   {
+    category: "finance",
+    name: "Máy tính giá trị doanh nghiệp",
+    slug: "enterprise-value-calculator",
+  },
+  {
     category: "developer",
     name: "Trình chuyển đổi .env",
     slug: "env-converter",
@@ -2431,6 +2466,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Trình xem EXIF",
     slug: "exif-viewer",
+  },
+  {
+    category: "math",
+    name: "Máy tính giá trị kỳ vọng",
+    slug: "expected-value-calculator",
   },
   {
     category: "finance",
@@ -2933,9 +2973,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "google-keep-to-markdown",
   },
   {
+    category: "geo",
+    name: "Chuyển dòng thời gian Google Maps sang GPX",
+    slug: "google-maps-timeline-to-gpx-converter",
+  },
+  {
     category: "web",
     name: "Trình kiểm tra nguồn cấp dữ liệu Google Shopping",
     slug: "google-shopping-feed-validator",
+  },
+  {
+    category: "finance",
+    name: "Máy tính mô hình tăng trưởng Gordon",
+    slug: "gordon-growth-model-calculator",
   },
   {
     category: "math",
@@ -3529,6 +3579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Máy tính xung lượng và động lượng",
+    slug: "impulse-and-momentum-calculator",
+  },
+  {
+    category: "science",
     name: "Máy tính mặt phẳng nghiêng",
     slug: "inclined-plane-calculator",
   },
@@ -3541,6 +3596,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "Chuyển Intel HEX và S-record sang BIN",
     slug: "intel-hex-to-bin",
+  },
+  {
+    category: "finance",
+    name: "Máy tính khả năng thanh toán lãi vay",
+    slug: "interest-coverage-ratio-calculator",
   },
   {
     category: "pdf",
@@ -5113,6 +5173,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "password-strength-checker",
   },
   {
+    category: "math",
+    name: "Máy tính gạch lát sân",
+    slug: "paver-calculator",
+  },
+  {
     category: "finance",
     name: "Công cụ tính tăng lương",
     slug: "pay-raise-calculator",
@@ -6643,6 +6708,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sms-character-counter",
   },
   {
+    category: "science",
+    name: "Máy tính định luật Snell",
+    slug: "snells-law-calculator",
+  },
+  {
     category: "math",
     name: "Công cụ tính lượng đất",
     slug: "soil-calculator",
@@ -6941,6 +7011,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "Chuyển SUP sang SRT",
     slug: "sup-to-srt-converter",
+  },
+  {
+    category: "math",
+    name: "Máy tính diện tích bề mặt",
+    slug: "surface-area-calculator",
   },
   {
     category: "math",

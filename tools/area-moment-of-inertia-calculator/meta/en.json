@@ -1,0 +1,4 @@
+{
+  "name": "Area Moment of Inertia Calculator",
+  "description": "Calculate the second moment of area (Ix and Iy), elastic section moduli and area of rectangles, tubes, circles and I-beams. Check both axes on a live diagram."
+}

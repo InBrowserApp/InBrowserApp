@@ -1,0 +1,23 @@
+{
+  "chord": "Kordelengde",
+  "height": "Buehøyde (pilhøyde)",
+  "hint": "Mål den rette avstanden mellom endepunktene og deretter vinkelrett fra midten av linjen til buen.",
+  "unit": "Enhet",
+  "unitHint": "Bruk samme enhet for begge målene. Når du endrer etiketten, forblir tallene uendret.",
+  "minor": "Liten bue",
+  "major": "Stor bue",
+  "half": "Halvsirkel",
+  "radius": "Radius",
+  "diameter": "Diameter",
+  "length": "Buelengde",
+  "angle": "Sentralvinkel",
+  "area": "Segmentareal",
+  "invalid": "Skriv inn et positivt tall uten tusenskilletegn.",
+  "empty": "Skriv inn kordelengden og buehøyden.",
+  "range": "Disse målene ligger utenfor beregningsområdet.",
+  "example": "Last inn eksempel",
+  "clear": "Tøm",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "copyFailed": "Kopiering mislyktes"
+}

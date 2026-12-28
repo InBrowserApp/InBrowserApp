@@ -1,0 +1,4 @@
+{
+  "name": "Google 지도 타임라인 GPX 변환기",
+  "description": "Timeline.json 또는 location-history.json을 브라우저에서 GPX로 변환하고 UTC 날짜를 선택해 기록된 경로와 시간을 보존합니다."
+}

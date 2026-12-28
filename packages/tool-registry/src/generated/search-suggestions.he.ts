@@ -283,6 +283,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "app-icon-generator",
   },
   {
+    category: "spreadsheet",
+    name: "ממיר Apple Health ל-CSV",
+    slug: "apple-health-to-csv-converter",
+  },
+  {
     category: "finance",
     name: "מחשבון תשואה שנתית אפקטיבית",
     slug: "apy-calculator",
@@ -293,6 +298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aquarium-water-change-calculator",
   },
   {
+    category: "math",
+    name: "מחשבון רדיוס קשת",
+    slug: "arc-radius-calculator",
+  },
+  {
     category: "developer",
     name: "מציג ארכיונים",
     slug: "archive-viewer",
@@ -301,6 +311,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "מחשבון שטח",
     slug: "area-calculator",
+  },
+  {
+    category: "science",
+    name: "מחשבון מומנט אינרציה של שטח",
+    slug: "area-moment-of-inertia-calculator",
   },
   {
     category: "crypto",
@@ -916,6 +931,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "מחולל קודי QR בכמות גדולה",
     slug: "bulk-qr-code-generator",
+  },
+  {
+    category: "science",
+    name: "מחשבון כוח ציפה",
+    slug: "buoyancy-calculator",
   },
   {
     category: "video",
@@ -1658,6 +1678,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-aiken-converter",
   },
   {
+    category: "spreadsheet",
+    name: "המרת CSV לחפיסת Anki",
+    slug: "csv-to-anki-converter",
+  },
+  {
     category: "geo",
     name: "ממיר CSV ל־GPX",
     slug: "csv-to-gpx-converter",
@@ -1786,6 +1811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "מתכנן חיתוך לוחות",
     slug: "cut-list-optimizer",
+  },
+  {
+    category: "math",
+    name: "מחשבון הספק ומהירות לרכיבה",
+    slug: "cycling-power-calculator",
   },
   {
     category: "math",
@@ -2283,6 +2313,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "engine-displacement-calculator",
   },
   {
+    category: "finance",
+    name: "מחשבון שווי פעילות",
+    slug: "enterprise-value-calculator",
+  },
+  {
     category: "developer",
     name: "ממיר .env",
     slug: "env-converter",
@@ -2431,6 +2466,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "מציג EXIF",
     slug: "exif-viewer",
+  },
+  {
+    category: "math",
+    name: "מחשבון תוחלת, שונות וסטיית תקן",
+    slug: "expected-value-calculator",
   },
   {
     category: "finance",
@@ -2933,9 +2973,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "google-keep-to-markdown",
   },
   {
+    category: "geo",
+    name: "ממיר ציר הזמן של מפות Google ל-GPX",
+    slug: "google-maps-timeline-to-gpx-converter",
+  },
+  {
     category: "web",
     name: "בודק פידים של מוצרים ל‑Google Shopping",
     slug: "google-shopping-feed-validator",
+  },
+  {
+    category: "finance",
+    name: "מחשבון מודל הצמיחה של גורדון",
+    slug: "gordon-growth-model-calculator",
   },
   {
     category: "math",
@@ -3529,6 +3579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "מחשבון מתקף ותנע",
+    slug: "impulse-and-momentum-calculator",
+  },
+  {
+    category: "science",
     name: "מחשבון מישור משופע",
     slug: "inclined-plane-calculator",
   },
@@ -3541,6 +3596,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "המרת Intel HEX ו־S-record ל־BIN",
     slug: "intel-hex-to-bin",
+  },
+  {
+    category: "finance",
+    name: "מחשבון יחס כיסוי ריבית",
+    slug: "interest-coverage-ratio-calculator",
   },
   {
     category: "pdf",
@@ -5113,6 +5173,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "password-strength-checker",
   },
   {
+    category: "math",
+    name: "מחשבון אבני ריצוף",
+    slug: "paver-calculator",
+  },
+  {
     category: "finance",
     name: "מחשבון העלאת שכר",
     slug: "pay-raise-calculator",
@@ -6643,6 +6708,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sms-character-counter",
   },
   {
+    category: "science",
+    name: "מחשבון חוק סנל",
+    slug: "snells-law-calculator",
+  },
+  {
     category: "math",
     name: "מחשבון אדמה",
     slug: "soil-calculator",
@@ -6941,6 +7011,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "ממיר כתוביות SUP ו־PGS ל־SRT",
     slug: "sup-to-srt-converter",
+  },
+  {
+    category: "math",
+    name: "מחשבון שטח פנים",
+    slug: "surface-area-calculator",
   },
   {
     category: "math",

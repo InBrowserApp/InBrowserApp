@@ -283,6 +283,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "app-icon-generator",
   },
   {
+    category: "spreadsheet",
+    name: "Konvertera Apple Hälsa till CSV",
+    slug: "apple-health-to-csv-converter",
+  },
+  {
     category: "finance",
     name: "APY-kalkylator",
     slug: "apy-calculator",
@@ -293,6 +298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aquarium-water-change-calculator",
   },
   {
+    category: "math",
+    name: "Beräkna radien för en cirkelbåge",
+    slug: "arc-radius-calculator",
+  },
+  {
     category: "developer",
     name: "Arkivvisare",
     slug: "archive-viewer",
@@ -301,6 +311,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "Areaberäknare",
     slug: "area-calculator",
+  },
+  {
+    category: "science",
+    name: "Beräkna yttröghetsmoment",
+    slug: "area-moment-of-inertia-calculator",
   },
   {
     category: "crypto",
@@ -916,6 +931,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Skapa flera QR-koder på en gång",
     slug: "bulk-qr-code-generator",
+  },
+  {
+    category: "science",
+    name: "Beräkna lyftkraft i vätskor",
+    slug: "buoyancy-calculator",
   },
   {
     category: "video",
@@ -1658,6 +1678,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-aiken-converter",
   },
   {
+    category: "spreadsheet",
+    name: "CSV till Anki",
+    slug: "csv-to-anki-converter",
+  },
+  {
     category: "geo",
     name: "Konverterare från CSV till GPX",
     slug: "csv-to-gpx-converter",
@@ -1786,6 +1811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "Kapoptimering för skivmaterial",
     slug: "cut-list-optimizer",
+  },
+  {
+    category: "math",
+    name: "Cykelwatt och hastighet",
+    slug: "cycling-power-calculator",
   },
   {
     category: "math",
@@ -2283,6 +2313,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "engine-displacement-calculator",
   },
   {
+    category: "finance",
+    name: "Beräkna företagsvärde",
+    slug: "enterprise-value-calculator",
+  },
+  {
     category: "developer",
     name: ".env-konverterare",
     slug: "env-converter",
@@ -2431,6 +2466,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "EXIF-visare",
     slug: "exif-viewer",
+  },
+  {
+    category: "math",
+    name: "Beräkna väntevärde",
+    slug: "expected-value-calculator",
   },
   {
     category: "finance",
@@ -2933,9 +2973,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "google-keep-to-markdown",
   },
   {
+    category: "geo",
+    name: "Konvertera Google Maps tidslinje till GPX",
+    slug: "google-maps-timeline-to-gpx-converter",
+  },
+  {
     category: "web",
     name: "Flödeskontroll för Google Shopping",
     slug: "google-shopping-feed-validator",
+  },
+  {
+    category: "finance",
+    name: "Gordons tillväxtmodell",
+    slug: "gordon-growth-model-calculator",
   },
   {
     category: "math",
@@ -3529,6 +3579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Impuls och rörelsemängd",
+    slug: "impulse-and-momentum-calculator",
+  },
+  {
+    category: "science",
     name: "Lutande plan-kalkylator",
     slug: "inclined-plane-calculator",
   },
@@ -3541,6 +3596,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "Konvertera Intel HEX och S-record till BIN",
     slug: "intel-hex-to-bin",
+  },
+  {
+    category: "finance",
+    name: "Räntetäckningsgrad-kalkylator",
+    slug: "interest-coverage-ratio-calculator",
   },
   {
     category: "pdf",
@@ -5113,6 +5173,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "password-strength-checker",
   },
   {
+    category: "math",
+    name: "Marksten-kalkylator",
+    slug: "paver-calculator",
+  },
+  {
     category: "finance",
     name: "Kalkylator för löneökning",
     slug: "pay-raise-calculator",
@@ -6643,6 +6708,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sms-character-counter",
   },
   {
+    category: "science",
+    name: "Snells lag-kalkylator",
+    slug: "snells-law-calculator",
+  },
+  {
     category: "math",
     name: "Jordkalkylator",
     slug: "soil-calculator",
@@ -6941,6 +7011,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "Konvertera SUP till SRT",
     slug: "sup-to-srt-converter",
+  },
+  {
+    category: "math",
+    name: "Beräkna ytarea",
+    slug: "surface-area-calculator",
   },
   {
     category: "math",

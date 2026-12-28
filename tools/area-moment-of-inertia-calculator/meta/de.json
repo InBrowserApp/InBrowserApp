@@ -1,0 +1,4 @@
+{
+  "name": "Flächenträgheitsmoment-Rechner",
+  "description": "Berechne Flächenträgheitsmomente (Ix und Iy), elastische Widerstandsmomente und Flächen von Rechtecken, Rohren, Kreisen und I-Profilen. Prüfe beide Achsen in einer interaktiven Zeichnung."
+}

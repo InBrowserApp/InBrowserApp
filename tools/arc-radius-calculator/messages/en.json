@@ -1,0 +1,23 @@
+{
+  "chord": "Chord length",
+  "height": "Arc height (sagitta)",
+  "hint": "Measure straight across the endpoints, then from the middle of that line to the arc at a right angle.",
+  "unit": "Unit label",
+  "unitHint": "Use one unit for both measurements. Changing the label keeps the numbers unchanged.",
+  "minor": "Minor arc",
+  "major": "Major arc",
+  "half": "Semicircle",
+  "radius": "Radius",
+  "diameter": "Diameter",
+  "length": "Arc length",
+  "angle": "Central angle",
+  "area": "Segment area",
+  "invalid": "Enter a positive number without thousands separators.",
+  "empty": "Enter the chord length and arc height.",
+  "range": "These measurements are outside the calculation range.",
+  "example": "Load example",
+  "clear": "Clear",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "copyFailed": "Copy failed"
+}

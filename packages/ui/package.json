@@ -17,6 +17,7 @@
     "dompurify": "catalog:",
     "@workspace/archive": "workspace:*",
     "@workspace/body-measurements": "workspace:*",
+    "@workspace/solid-dimensions": "workspace:*",
     "@workspace/email": "workspace:*",
     "@workspace/spreadsheet-conversion": "workspace:*",
     "@workspace/raster-image": "workspace:*",

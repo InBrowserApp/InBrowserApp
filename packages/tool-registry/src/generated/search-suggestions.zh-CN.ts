@@ -283,6 +283,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "app-icon-generator",
   },
   {
+    category: "spreadsheet",
+    name: "Apple 健康数据转 CSV",
+    slug: "apple-health-to-csv-converter",
+  },
+  {
     category: "finance",
     name: "年收益率计算器",
     slug: "apy-calculator",
@@ -293,6 +298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aquarium-water-change-calculator",
   },
   {
+    category: "math",
+    name: "圆弧半径计算器",
+    slug: "arc-radius-calculator",
+  },
+  {
     category: "developer",
     name: "压缩包查看器",
     slug: "archive-viewer",
@@ -301,6 +311,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "math",
     name: "面积计算器",
     slug: "area-calculator",
+  },
+  {
+    category: "science",
+    name: "截面惯性矩计算器",
+    slug: "area-moment-of-inertia-calculator",
   },
   {
     category: "crypto",
@@ -916,6 +931,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "批量二维码生成器",
     slug: "bulk-qr-code-generator",
+  },
+  {
+    category: "science",
+    name: "浮力计算器",
+    slug: "buoyancy-calculator",
   },
   {
     category: "video",
@@ -1658,6 +1678,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-aiken-converter",
   },
   {
+    category: "spreadsheet",
+    name: "CSV 转 Anki 转换器",
+    slug: "csv-to-anki-converter",
+  },
+  {
     category: "geo",
     name: "CSV 转 GPX 转换器",
     slug: "csv-to-gpx-converter",
@@ -1786,6 +1811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "板材切割排样",
     slug: "cut-list-optimizer",
+  },
+  {
+    category: "math",
+    name: "骑行功率与速度计算器",
+    slug: "cycling-power-calculator",
   },
   {
     category: "math",
@@ -2283,6 +2313,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "engine-displacement-calculator",
   },
   {
+    category: "finance",
+    name: "企业价值计算器",
+    slug: "enterprise-value-calculator",
+  },
+  {
     category: "developer",
     name: ".env 转换器",
     slug: "env-converter",
@@ -2431,6 +2466,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "EXIF 查看器",
     slug: "exif-viewer",
+  },
+  {
+    category: "math",
+    name: "数学期望计算器",
+    slug: "expected-value-calculator",
   },
   {
     category: "finance",
@@ -2933,9 +2973,19 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "google-keep-to-markdown",
   },
   {
+    category: "geo",
+    name: "Google 地图时间轴转 GPX",
+    slug: "google-maps-timeline-to-gpx-converter",
+  },
+  {
     category: "web",
     name: "Google Shopping 商品 Feed 验证工具",
     slug: "google-shopping-feed-validator",
+  },
+  {
+    category: "finance",
+    name: "戈登增长模型计算器",
+    slug: "gordon-growth-model-calculator",
   },
   {
     category: "math",
@@ -3529,6 +3579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "冲量与动量计算器",
+    slug: "impulse-and-momentum-calculator",
+  },
+  {
+    category: "science",
     name: "斜面计算器",
     slug: "inclined-plane-calculator",
   },
@@ -3541,6 +3596,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "Intel HEX / S-record 查看器与 BIN 转换器",
     slug: "intel-hex-to-bin",
+  },
+  {
+    category: "finance",
+    name: "利息保障倍数计算器",
+    slug: "interest-coverage-ratio-calculator",
   },
   {
     category: "pdf",
@@ -5113,6 +5173,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "password-strength-checker",
   },
   {
+    category: "math",
+    name: "铺路砖计算器",
+    slug: "paver-calculator",
+  },
+  {
     category: "finance",
     name: "加薪计算器",
     slug: "pay-raise-calculator",
@@ -6643,6 +6708,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sms-character-counter",
   },
   {
+    category: "science",
+    name: "斯涅尔定律计算器",
+    slug: "snells-law-calculator",
+  },
+  {
     category: "math",
     name: "土壤用量计算器",
     slug: "soil-calculator",
@@ -6941,6 +7011,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "SUP／PGS 字幕转 SRT",
     slug: "sup-to-srt-converter",
+  },
+  {
+    category: "math",
+    name: "表面积计算器",
+    slug: "surface-area-calculator",
   },
   {
     category: "math",

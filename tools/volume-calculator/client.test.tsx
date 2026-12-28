@@ -1,7 +1,8 @@
 import { cleanup, fireEvent, render, screen } from "@testing-library/react"
 import { afterEach, expect, test, vi } from "vitest"
 import Calculator from "./client"
-import { calculate, type Dimensions } from "./core/volume"
+import type { Dimensions } from "@workspace/solid-dimensions"
+import { calculate } from "./core/volume"
 import m from "./messages/en.json"
 
 afterEach(() => {

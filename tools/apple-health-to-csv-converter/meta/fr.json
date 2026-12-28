@@ -1,0 +1,4 @@
+{
+  "name": "Convertisseur Apple Santé en CSV",
+  "description": "Convertissez le fichier export.xml d’Apple Santé en CSV dans votre navigateur. Exportez toutes les données ou un seul type, comme les pas ou la fréquence cardiaque."
+}

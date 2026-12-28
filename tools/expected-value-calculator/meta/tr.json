@@ -1,0 +1,4 @@
+{
+  "name": "Beklenen değer hesaplama",
+  "description": "Sonuçları ve olasılıklarını yapıştırarak beklenen değeri, varyansı ve standart sapmayı hesaplayın. Eksik olasılığı bulun ve her sonucun ortalamaya katkısını görün."
+}

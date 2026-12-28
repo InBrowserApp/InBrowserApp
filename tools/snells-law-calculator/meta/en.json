@@ -1,0 +1,4 @@
+{
+  "name": "Snell’s Law Calculator",
+  "description": "Calculate the angle of refraction and critical angle for two media. Change the refractive indices or incident angle to see when total internal reflection occurs."
+}

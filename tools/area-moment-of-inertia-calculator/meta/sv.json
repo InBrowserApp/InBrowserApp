@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna yttröghetsmoment",
+  "description": "Beräkna yttröghetsmoment (Ix och Iy), elastiska böjmotstånd och areor för rektanglar, rör, cirklar och I-balkar. Granska båda axlarna i en interaktiv bild."
+}
