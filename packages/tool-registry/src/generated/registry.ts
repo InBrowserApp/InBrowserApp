@@ -56946,6 +56946,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "dot-plot-maker",
+    category: "math",
+    secondaryCategories: ["diagram"],
+    icon: "chart-scatter",
+    tags: [
+      "dot plot maker",
+      "stacked dot plot",
+      "line plot maker",
+      "number line",
+      "frequency table",
+      "dot diagram",
+      "statistics",
+      "classroom worksheet",
+    ],
+    locales: {
+      ar: {
+        name: "منشئ المخطط النقطي",
+        description:
+          "أنشئ مخططًا نقطيًا مكدسًا من أرقام أو جدول تكراري. اعرض نقاطًا أو علامات على خط الأعداد ونزّل PNG أو SVG.",
+      },
+      de: {
+        name: "Punktdiagramm erstellen",
+        description:
+          "Erstellen Sie ein gestapeltes Punktdiagramm aus Zahlen oder einer Häufigkeitstabelle. Zeichnen Sie Punkte oder Kreuze auf einer Zahlengeraden, beschriften Sie die Achse und laden Sie ein PNG oder SVG für Ihr Arbeitsblatt herunter.",
+      },
+      en: {
+        name: "Dot Plot Maker",
+        description:
+          "Make a stacked dot plot from numbers or a frequency table. Plot dots or crosses on a number line, label the axis and download a PNG or SVG for your worksheet.",
+      },
+      es: {
+        name: "Creador de diagramas de puntos",
+        description:
+          "Crea un diagrama de puntos apilados a partir de números o una tabla de frecuencias. Representa puntos o cruces en una recta numérica y descarga PNG o SVG.",
+      },
+      fr: {
+        name: "Créateur de diagrammes à points",
+        description:
+          "Créez un diagramme à points empilés à partir de nombres ou d’un tableau de fréquences. Placez des points ou croix sur une droite graduée et téléchargez un PNG ou SVG.",
+      },
+      he: {
+        name: "יוצר תרשים נקודות",
+        description:
+          "יצירת תרשים נקודות מוערמות ממספרים או מטבלת שכיחויות. הציגו נקודות או צלבים על ציר המספרים והורידו PNG או SVG.",
+      },
+      hi: {
+        name: "डॉट प्लॉट मेकर",
+        description:
+          "संख्याओं या आवृत्ति तालिका से खड़ी बिंदुओं वाला डॉट प्लॉट बनाएं। संख्या रेखा पर बिंदु या क्रॉस दिखाएं और PNG या SVG डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Diagram Titik",
+        description:
+          "Buat diagram titik bertumpuk dari angka atau tabel frekuensi. Plot titik atau silang pada garis bilangan dan unduh PNG atau SVG.",
+      },
+      it: {
+        name: "Creatore di diagrammi a punti",
+        description:
+          "Crea un diagramma a punti impilati da numeri o una tabella di frequenza. Rappresenta punti o croci su una retta numerica e scarica PNG o SVG.",
+      },
+      ja: {
+        name: "ドットプロット作成ツール",
+        description:
+          "数値や度数表から積み上げドットプロットを作成。数直線上に点や×印を描き、軸にラベルを付けてワークシート用のPNGやSVGをダウンロードできます。",
+      },
+      ko: {
+        name: "점도표 만들기",
+        description:
+          "숫자나 도수표로 쌓인 점도표를 만드세요. 수직선에 점이나 십자 표시를 그리고 축 이름을 붙인 뒤 학습지용 PNG 또는 SVG를 다운로드합니다.",
+      },
+      ms: {
+        name: "Pembuat Plot Titik",
+        description:
+          "Buat plot titik bertindan daripada nombor atau jadual kekerapan. Plot titik atau pangkah pada garis nombor dan muat turun PNG atau SVG.",
+      },
+      nl: {
+        name: "Stippendiagram maken",
+        description:
+          "Maak een gestapeld stippendiagram van getallen of een frequentietabel. Zet stippen of kruisjes op een getallenlijn, geef de as een label en download een PNG of SVG voor uw werkblad.",
+      },
+      no: {
+        name: "Lag prikkdiagram",
+        description:
+          "Lag et stablet prikkdiagram fra tall eller en frekvenstabell. Tegn prikker eller kryss på en tallinje, merk aksen og last ned PNG eller SVG til arbeidsarket.",
+      },
+      pl: {
+        name: "Kreator wykresu kropkowego",
+        description:
+          "Utwórz skumulowany wykres kropkowy z liczb lub tabeli częstości. Umieść kropki lub krzyżyki na osi liczbowej, podpisz oś i pobierz PNG lub SVG do karty pracy.",
+      },
+      pt: {
+        name: "Criador de gráfico de pontos",
+        description:
+          "Crie um gráfico de pontos empilhados com números ou uma tabela de frequências. Marque pontos ou cruzes em uma reta numérica e baixe PNG ou SVG.",
+      },
+      ru: {
+        name: "Создать точечную диаграмму",
+        description:
+          "Создайте точечную диаграмму со стопками по числам или таблице частот. Разместите точки или крестики на числовой оси, подпишите ось и скачайте PNG или SVG для рабочего листа.",
+      },
+      sv: {
+        name: "Skapa punktdiagram",
+        description:
+          "Skapa ett staplat punktdiagram från tal eller en frekvenstabell. Rita punkter eller kryss på en tallinje, märk axeln och ladda ner PNG eller SVG till arbetsbladet.",
+      },
+      th: {
+        name: "เครื่องสร้างแผนภาพจุด",
+        description:
+          "สร้างแผนภาพจุดซ้อนจากตัวเลขหรือตารางความถี่ แสดงจุดหรือกากบาทบนเส้นจำนวน ใส่ชื่อแกน และดาวน์โหลด PNG หรือ SVG สำหรับใบงาน",
+      },
+      tr: {
+        name: "Nokta Grafiği Oluşturucu",
+        description:
+          "Sayılardan veya frekans tablosundan üst üste noktalı bir grafik oluşturun. Sayı doğrusunda nokta veya çarpı gösterin ve PNG ya da SVG indirin.",
+      },
+      vi: {
+        name: "Công cụ tạo biểu đồ chấm",
+        description:
+          "Tạo biểu đồ chấm xếp chồng từ các số hoặc bảng tần số. Vẽ chấm hoặc dấu chéo trên trục số, đặt nhãn trục và tải PNG hoặc SVG cho phiếu bài tập.",
+      },
+      "zh-CN": {
+        name: "点图制作工具",
+        description:
+          "根据数字或频数表制作堆叠点图。在数轴上绘制圆点或叉号，添加轴标签，并下载 PNG 或 SVG 用于练习题。",
+      },
+      "zh-TW": {
+        name: "點圖製作工具",
+        description:
+          "根據數字或次數分配表製作堆疊點圖。在數線上繪製圓點或叉號，新增軸標籤，並下載 PNG 或 SVG 用於學習單。",
+      },
+    },
+    relatedGroups: ["data-statistics"],
+    relatedTools: [
+      "histogram-maker",
+      "stem-and-leaf-plot-maker",
+      "box-plot-maker",
+      "scatter-plot-maker",
+    ],
+  },
+  {
     slug: "dots-calculator",
     category: "math",
     secondaryCategories: ["games"],
@@ -276265,6 +276405,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "wavelength-calculator",
       "note-frequency-calculator",
       "speed-distance-time-calculator",
+    ],
+  },
+  "dot-plot-maker": {
+    slug: "dot-plot-maker",
+    category: "math",
+    secondaryCategories: ["diagram"],
+    icon: "chart-scatter",
+    tags: [
+      "dot plot maker",
+      "stacked dot plot",
+      "line plot maker",
+      "number line",
+      "frequency table",
+      "dot diagram",
+      "statistics",
+      "classroom worksheet",
+    ],
+    locales: {
+      ar: {
+        name: "منشئ المخطط النقطي",
+        description:
+          "أنشئ مخططًا نقطيًا مكدسًا من أرقام أو جدول تكراري. اعرض نقاطًا أو علامات على خط الأعداد ونزّل PNG أو SVG.",
+      },
+      de: {
+        name: "Punktdiagramm erstellen",
+        description:
+          "Erstellen Sie ein gestapeltes Punktdiagramm aus Zahlen oder einer Häufigkeitstabelle. Zeichnen Sie Punkte oder Kreuze auf einer Zahlengeraden, beschriften Sie die Achse und laden Sie ein PNG oder SVG für Ihr Arbeitsblatt herunter.",
+      },
+      en: {
+        name: "Dot Plot Maker",
+        description:
+          "Make a stacked dot plot from numbers or a frequency table. Plot dots or crosses on a number line, label the axis and download a PNG or SVG for your worksheet.",
+      },
+      es: {
+        name: "Creador de diagramas de puntos",
+        description:
+          "Crea un diagrama de puntos apilados a partir de números o una tabla de frecuencias. Representa puntos o cruces en una recta numérica y descarga PNG o SVG.",
+      },
+      fr: {
+        name: "Créateur de diagrammes à points",
+        description:
+          "Créez un diagramme à points empilés à partir de nombres ou d’un tableau de fréquences. Placez des points ou croix sur une droite graduée et téléchargez un PNG ou SVG.",
+      },
+      he: {
+        name: "יוצר תרשים נקודות",
+        description:
+          "יצירת תרשים נקודות מוערמות ממספרים או מטבלת שכיחויות. הציגו נקודות או צלבים על ציר המספרים והורידו PNG או SVG.",
+      },
+      hi: {
+        name: "डॉट प्लॉट मेकर",
+        description:
+          "संख्याओं या आवृत्ति तालिका से खड़ी बिंदुओं वाला डॉट प्लॉट बनाएं। संख्या रेखा पर बिंदु या क्रॉस दिखाएं और PNG या SVG डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Diagram Titik",
+        description:
+          "Buat diagram titik bertumpuk dari angka atau tabel frekuensi. Plot titik atau silang pada garis bilangan dan unduh PNG atau SVG.",
+      },
+      it: {
+        name: "Creatore di diagrammi a punti",
+        description:
+          "Crea un diagramma a punti impilati da numeri o una tabella di frequenza. Rappresenta punti o croci su una retta numerica e scarica PNG o SVG.",
+      },
+      ja: {
+        name: "ドットプロット作成ツール",
+        description:
+          "数値や度数表から積み上げドットプロットを作成。数直線上に点や×印を描き、軸にラベルを付けてワークシート用のPNGやSVGをダウンロードできます。",
+      },
+      ko: {
+        name: "점도표 만들기",
+        description:
+          "숫자나 도수표로 쌓인 점도표를 만드세요. 수직선에 점이나 십자 표시를 그리고 축 이름을 붙인 뒤 학습지용 PNG 또는 SVG를 다운로드합니다.",
+      },
+      ms: {
+        name: "Pembuat Plot Titik",
+        description:
+          "Buat plot titik bertindan daripada nombor atau jadual kekerapan. Plot titik atau pangkah pada garis nombor dan muat turun PNG atau SVG.",
+      },
+      nl: {
+        name: "Stippendiagram maken",
+        description:
+          "Maak een gestapeld stippendiagram van getallen of een frequentietabel. Zet stippen of kruisjes op een getallenlijn, geef de as een label en download een PNG of SVG voor uw werkblad.",
+      },
+      no: {
+        name: "Lag prikkdiagram",
+        description:
+          "Lag et stablet prikkdiagram fra tall eller en frekvenstabell. Tegn prikker eller kryss på en tallinje, merk aksen og last ned PNG eller SVG til arbeidsarket.",
+      },
+      pl: {
+        name: "Kreator wykresu kropkowego",
+        description:
+          "Utwórz skumulowany wykres kropkowy z liczb lub tabeli częstości. Umieść kropki lub krzyżyki na osi liczbowej, podpisz oś i pobierz PNG lub SVG do karty pracy.",
+      },
+      pt: {
+        name: "Criador de gráfico de pontos",
+        description:
+          "Crie um gráfico de pontos empilhados com números ou uma tabela de frequências. Marque pontos ou cruzes em uma reta numérica e baixe PNG ou SVG.",
+      },
+      ru: {
+        name: "Создать точечную диаграмму",
+        description:
+          "Создайте точечную диаграмму со стопками по числам или таблице частот. Разместите точки или крестики на числовой оси, подпишите ось и скачайте PNG или SVG для рабочего листа.",
+      },
+      sv: {
+        name: "Skapa punktdiagram",
+        description:
+          "Skapa ett staplat punktdiagram från tal eller en frekvenstabell. Rita punkter eller kryss på en tallinje, märk axeln och ladda ner PNG eller SVG till arbetsbladet.",
+      },
+      th: {
+        name: "เครื่องสร้างแผนภาพจุด",
+        description:
+          "สร้างแผนภาพจุดซ้อนจากตัวเลขหรือตารางความถี่ แสดงจุดหรือกากบาทบนเส้นจำนวน ใส่ชื่อแกน และดาวน์โหลด PNG หรือ SVG สำหรับใบงาน",
+      },
+      tr: {
+        name: "Nokta Grafiği Oluşturucu",
+        description:
+          "Sayılardan veya frekans tablosundan üst üste noktalı bir grafik oluşturun. Sayı doğrusunda nokta veya çarpı gösterin ve PNG ya da SVG indirin.",
+      },
+      vi: {
+        name: "Công cụ tạo biểu đồ chấm",
+        description:
+          "Tạo biểu đồ chấm xếp chồng từ các số hoặc bảng tần số. Vẽ chấm hoặc dấu chéo trên trục số, đặt nhãn trục và tải PNG hoặc SVG cho phiếu bài tập.",
+      },
+      "zh-CN": {
+        name: "点图制作工具",
+        description:
+          "根据数字或频数表制作堆叠点图。在数轴上绘制圆点或叉号，添加轴标签，并下载 PNG 或 SVG 用于练习题。",
+      },
+      "zh-TW": {
+        name: "點圖製作工具",
+        description:
+          "根據數字或次數分配表製作堆疊點圖。在數線上繪製圓點或叉號，新增軸標籤，並下載 PNG 或 SVG 用於學習單。",
+      },
+    },
+    relatedGroups: ["data-statistics"],
+    relatedTools: [
+      "histogram-maker",
+      "stem-and-leaf-plot-maker",
+      "box-plot-maker",
+      "scatter-plot-maker",
     ],
   },
   "dots-calculator": {

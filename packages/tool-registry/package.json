@@ -428,6 +428,7 @@
     "@tool/docx-to-txt-converter": "workspace:*",
     "@tool/domain-extractor": "workspace:*",
     "@tool/doppler-effect-calculator": "workspace:*",
+    "@tool/dot-plot-maker": "workspace:*",
     "@tool/dots-calculator": "workspace:*",
     "@tool/doubles-rotation-generator": "workspace:*",
     "@tool/download-time-calculator": "workspace:*",

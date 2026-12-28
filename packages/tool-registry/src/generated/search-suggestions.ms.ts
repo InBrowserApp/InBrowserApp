@@ -2109,6 +2109,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Pembuat Plot Titik",
+    slug: "dot-plot-maker",
+  },
+  {
+    category: "math",
     name: "Kalkulator DOTS",
     slug: "dots-calculator",
   },

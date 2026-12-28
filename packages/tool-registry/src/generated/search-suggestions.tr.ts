@@ -2109,6 +2109,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Nokta Grafiği Oluşturucu",
+    slug: "dot-plot-maker",
+  },
+  {
+    category: "math",
     name: "DOTS Hesaplayıcı",
     slug: "dots-calculator",
   },

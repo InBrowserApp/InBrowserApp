@@ -2109,6 +2109,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Lag prikkdiagram",
+    slug: "dot-plot-maker",
+  },
+  {
+    category: "math",
     name: "DOTS-kalkulator",
     slug: "dots-calculator",
   },

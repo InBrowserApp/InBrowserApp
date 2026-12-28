@@ -2109,6 +2109,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "منشئ المخطط النقطي",
+    slug: "dot-plot-maker",
+  },
+  {
+    category: "math",
     name: "حاسبة DOTS",
     slug: "dots-calculator",
   },

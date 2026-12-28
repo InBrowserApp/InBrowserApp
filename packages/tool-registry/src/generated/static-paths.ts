@@ -38734,6 +38734,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "dot-plot-maker",
+    language: "ar",
+  },
+  {
+    slug: "dot-plot-maker",
+    language: "de",
+  },
+  {
+    slug: "dot-plot-maker",
+    language: "en",
+  },
+  {
+    slug: "dot-plot-maker",
+    language: "es",
+  },
+  {
+    slug: "dot-plot-maker",
+    language: "fr",
+  },
+  {
+    slug: "dot-plot-maker",
+    language: "he",
+  },
+  {
+    slug: "dot-plot-maker",
+    language: "hi",
+  },
+  {
+    slug: "dot-plot-maker",
+    language: "id",
+  },
+  {
+    slug: "dot-plot-maker",
+    language: "it",
+  },
+  {
+    slug: "dot-plot-maker",
+    language: "ja",
+  },
+  {
+    slug: "dot-plot-maker",
+    language: "ko",
+  },
+  {
+    slug: "dot-plot-maker",
+    language: "ms",
+  },
+  {
+    slug: "dot-plot-maker",
+    language: "nl",
+  },
+  {
+    slug: "dot-plot-maker",
+    language: "no",
+  },
+  {
+    slug: "dot-plot-maker",
+    language: "pl",
+  },
+  {
+    slug: "dot-plot-maker",
+    language: "pt",
+  },
+  {
+    slug: "dot-plot-maker",
+    language: "ru",
+  },
+  {
+    slug: "dot-plot-maker",
+    language: "sv",
+  },
+  {
+    slug: "dot-plot-maker",
+    language: "th",
+  },
+  {
+    slug: "dot-plot-maker",
+    language: "tr",
+  },
+  {
+    slug: "dot-plot-maker",
+    language: "vi",
+  },
+  {
+    slug: "dot-plot-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "dot-plot-maker",
+    language: "zh-TW",
+  },
+  {
     slug: "dots-calculator",
     language: "ar",
   },

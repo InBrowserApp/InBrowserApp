@@ -2109,6 +2109,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "点图制作工具",
+    slug: "dot-plot-maker",
+  },
+  {
+    category: "math",
     name: "DOTS 计算器",
     slug: "dots-calculator",
   },

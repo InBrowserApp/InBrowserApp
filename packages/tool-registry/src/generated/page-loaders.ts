@@ -570,6 +570,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "domain-extractor": () => import("@tool/domain-extractor/page"),
   "doppler-effect-calculator": () =>
     import("@tool/doppler-effect-calculator/page"),
+  "dot-plot-maker": () => import("@tool/dot-plot-maker/page"),
   "dots-calculator": () => import("@tool/dots-calculator/page"),
   "doubles-rotation-generator": () =>
     import("@tool/doubles-rotation-generator/page"),
