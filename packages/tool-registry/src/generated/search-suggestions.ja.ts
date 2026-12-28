@@ -1218,6 +1218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chmod-calculator",
   },
   {
+    category: "science",
+    name: "コレステロール・中性脂肪単位換算",
+    slug: "cholesterol-converter",
+  },
+  {
     category: "music",
     name: "コード進行エディター",
     slug: "chord-progression-builder",

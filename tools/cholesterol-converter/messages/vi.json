@@ -1,0 +1,14 @@
+{
+  "hint": "Nhập từng kết quả theo đơn vị ghi trên phiếu xét nghiệm.",
+  "total": "Cholesterol toàn phần",
+  "ldl": "Cholesterol LDL",
+  "hdl": "Cholesterol HDL",
+  "tg": "Triglycerid",
+  "example": "Dùng thử ví dụ",
+  "clear": "Xóa",
+  "error": "Nhập số từ 0 đến 99999 với tối đa bốn chữ số thập phân.",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "copyFailed": "Không thể sao chép",
+  "note": "Giá trị chuyển đổi được làm tròn. Triglycerid dùng hệ số chuyển đổi khác."
+}

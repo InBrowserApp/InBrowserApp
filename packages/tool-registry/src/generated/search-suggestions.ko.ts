@@ -1218,6 +1218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chmod-calculator",
   },
   {
+    category: "science",
+    name: "콜레스테롤 및 중성지방 단위 변환기",
+    slug: "cholesterol-converter",
+  },
+  {
     category: "music",
     name: "코드 진행 편집기",
     slug: "chord-progression-builder",

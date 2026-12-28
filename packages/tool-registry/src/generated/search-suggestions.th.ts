@@ -1218,6 +1218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chmod-calculator",
   },
   {
+    category: "science",
+    name: "เครื่องแปลงหน่วยคอเลสเตอรอลและไตรกลีเซอไรด์",
+    slug: "cholesterol-converter",
+  },
+  {
     category: "music",
     name: "โปรแกรมจัดลำดับคอร์ด",
     slug: "chord-progression-builder",

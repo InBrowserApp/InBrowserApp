@@ -1218,6 +1218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "chmod-calculator",
   },
   {
+    category: "science",
+    name: "Penukar Kolesterol dan Trigliserida",
+    slug: "cholesterol-converter",
+  },
+  {
     category: "music",
     name: "Penyusun Urutan Kord",
     slug: "chord-progression-builder",
