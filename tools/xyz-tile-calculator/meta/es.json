@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de teselas XYZ",
+  "description": "Convierte latitud y longitud a una tesela XYZ o consulta una ruta z/x/y. Copia la ruta TMS, quadkey, centro y límites WGS84 sin cargar un mapa."
+}

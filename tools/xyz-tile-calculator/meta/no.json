@@ -1,0 +1,4 @@
+{
+  "name": "XYZ-kartfliskalkulator",
+  "description": "Konverter breddegrad og lengdegrad til en XYZ-kartflis, eller slå opp en z/x/y-bane. Kopier TMS-banen, quadkey, flisens midtpunkt og WGS84-grenser uten å laste inn et kart."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Máy tính ô bản đồ XYZ",
+  "description": "Chuyển vĩ độ và kinh độ thành ô bản đồ XYZ hoặc tra đường dẫn z/x/y. Sao chép đường dẫn TMS, quadkey, tâm ô và ranh giới WGS84 mà không tải bản đồ."
+}

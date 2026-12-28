@@ -1,0 +1,4 @@
+{
+  "name": "XYZ-kaarttegelcalculator",
+  "description": "Zet breedte- en lengtegraad om naar een XYZ-kaarttegel of zoek een z/x/y-pad op. Kopieer het TMS-pad, de quadkey, het tegelmiddelpunt en de WGS84-grenzen zonder een kaart te laden."
+}

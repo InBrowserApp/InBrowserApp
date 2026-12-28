@@ -1,0 +1,4 @@
+{
+  "name": "XYZ-karttilekalkylator",
+  "description": "Omvandla latitud och longitud till en XYZ-karttile eller slå upp en z/x/y-sökväg. Kopiera TMS-sökvägen, quadkey, tilens mittpunkt och WGS84-gränser utan att läsa in en karta."
+}

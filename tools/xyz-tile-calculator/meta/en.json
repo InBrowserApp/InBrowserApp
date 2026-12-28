@@ -1,0 +1,4 @@
+{
+  "name": "XYZ Map Tile Calculator",
+  "description": "Convert latitude and longitude to an XYZ map tile or look up a z/x/y path. Copy the TMS path, quadkey, tile center and WGS84 bounds without loading a map."
+}

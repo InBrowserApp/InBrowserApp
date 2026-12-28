@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator kafelków mapy XYZ",
+  "description": "Przelicz szerokość i długość geograficzną na kafelek mapy XYZ lub znajdź ścieżkę z/x/y. Skopiuj ścieżkę TMS, quadkey, środek kafelka i granice WGS84 bez wczytywania mapy."
+}
