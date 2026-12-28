@@ -1,0 +1,4 @@
+{
+  "name": "Gordon Growth Model Calculator",
+  "description": "Estimate a stock’s intrinsic value per share with the constant-growth dividend discount model. Use the last or next annual dividend and compare with market price."
+}

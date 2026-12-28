@@ -2983,6 +2983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "google-shopping-feed-validator",
   },
   {
+    category: "finance",
+    name: "戈登增长模型计算器",
+    slug: "gordon-growth-model-calculator",
+  },
+  {
     category: "math",
     name: "GPA 平均绩点计算器",
     slug: "gpa-calculator",

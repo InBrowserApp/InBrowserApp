@@ -791,6 +791,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/google-maps-timeline-to-gpx-converter/page"),
   "google-shopping-feed-validator": () =>
     import("@tool/google-shopping-feed-validator/page"),
+  "gordon-growth-model-calculator": () =>
+    import("@tool/gordon-growth-model-calculator/page"),
   "gpa-calculator": () => import("@tool/gpa-calculator/page"),
   "gpu-information": () => import("@tool/gpu-information/page"),
   "gpx-kml-converter": () => import("@tool/gpx-kml-converter/page"),
