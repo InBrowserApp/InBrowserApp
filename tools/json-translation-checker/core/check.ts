@@ -19,7 +19,7 @@ type Parsed = {
 export function parse(text: string): Parsed {
   if (text.length > limit || new TextEncoder().encode(text).length > limit)
     return { error: "large" }
-  const source = text.trim()
+  const source = text.replace(/^\uFEFF?[ \t\r\n]*/, "")
   if (!source) return {}
   if (!source.startsWith("{")) return { error: "invalid" }
 
@@ -67,10 +67,13 @@ function kind(value: unknown) {
   return typeof value
 }
 
+function blank(text: string) {
+  return !/[^\s\p{Cf}]/u.test(text)
+}
 function tokens(text: string) {
   if (!text.includes("{")) return ""
   const pattern =
-    /\{\{\s*(\d+|[a-zA-Z_][\w.-]*)\s*\}\}|\{(\d+|[a-zA-Z_][\w.-]*)\}/g
+    /(?<!\{)(?:\{\{\s*(\d+|[a-zA-Z_][\w.-]*)\s*\}\}|\{(\d+|[a-zA-Z_][\w.-]*)\})(?!\})/g
   return Array.from(text.matchAll(pattern), ([, double, single]) =>
     double ? "{{" + double + "}}" : "{" + single + "}"
   )
@@ -110,7 +113,7 @@ export function compare(source: Dictionary, target: Dictionary) {
             detail: kind(left) + " → " + kind(right),
           })
         } else if (typeof left === "string" && typeof right === "string") {
-          if (left.trim() && !right.trim()) add({ category: "empty", path })
+          if (!blank(left) && blank(right)) add({ category: "empty", path })
           else {
             const from = tokens(left)
             const to = tokens(right)

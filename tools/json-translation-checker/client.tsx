@@ -1,4 +1,4 @@
-import { useEffect, useId, useMemo, useState } from "react"
+import { useEffect, useId, useMemo, useState, useReducer } from "react"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import {
   ToolOpenTextFile,
@@ -14,18 +14,26 @@ const panel =
   "grid min-w-0 grid-cols-1 content-start gap-3 rounded-xl border bg-card p-4"
 const bar =
   "flex flex-wrap items-center gap-2 [&_button]:h-auto [&_button]:min-h-10 [&_button]:max-w-full [&_button]:whitespace-normal"
-const example = [
-  {
-    greeting: "Hello, {{name}}!",
-    menu: { save: "Save", close: "Close" },
-    items: "{count} items",
-  },
-  {
-    greeting: "Bonjour, {{nom}} !",
-    menu: { close: "", back: "Retour" },
-    items: "{count} articles",
-  },
-]
+const example = {
+  source: JSON.stringify(
+    {
+      greeting: "Hello, {{name}}!",
+      menu: { save: "Save", close: "Close" },
+      items: "{count} items",
+    },
+    null,
+    2
+  ),
+  target: JSON.stringify(
+    {
+      greeting: "Bonjour, {{nom}} !",
+      menu: { close: "", back: "Retour" },
+      items: "{count} articles",
+    },
+    null,
+    2
+  ),
+}
 
 async function decode(file: File) {
   return new TextDecoder("utf-8", { fatal: true }).decode(
@@ -33,7 +41,7 @@ async function decode(file: File) {
   )
 }
 
-function useEditor() {
+function useEditor(onChange: () => void) {
   const [text, setText] = useState("")
   const [status, setStatus] = useState<
     "reading" | "large" | "fileError" | "invalid"
@@ -44,6 +52,7 @@ function useEditor() {
     task.cancel()
     setStatus(undefined)
     setText(value)
+    onChange()
   }
   function open(file: File) {
     if (file.size > limit) {
@@ -76,15 +85,12 @@ function Report({
 }) {
   const [filter, setFilter] = useState<"all" | Finding["category"]>("all")
   const [count, setCount] = useState(50)
-  const groups = categories
-    .map((key) => ({
-      key,
-      count: rows.filter((r) => r.category === key).length,
-    }))
-    .filter((group) => group.count)
-  const active = groups.some((g) => g.key === filter) ? filter : "all"
-  const visible =
-    active === "all" ? rows : rows.filter((r) => r.category === active)
+  const groups = useMemo(() => {
+    const byCategory: Partial<Record<Finding["category"], Finding[]>> = {}
+    for (const row of rows) (byCategory[row.category] ??= []).push(row)
+    return byCategory
+  }, [rows])
+  const visible = filter === "all" ? rows : groups[filter]!
   const report = () =>
     visible
       .map((r) => [r.path, m[r.category], r.detail].filter(Boolean).join("\t"))
@@ -96,7 +102,7 @@ function Report({
           {m.findings} · {rows.length}
         </h2>
         <ToolCopyButton
-          key={active}
+          key={filter}
           value={report}
           copyLabel={m.copy}
           copiedLabel={m.copied}
@@ -104,26 +110,31 @@ function Report({
         />
       </div>
       <div className={bar}>
-        {[{ key: "all" as const, count: rows.length }, ...groups].map((g) => (
-          <Button
-            key={g.key}
-            size="sm"
-            variant={active === g.key ? "default" : "outline"}
-            aria-pressed={active === g.key}
-            onClick={() => {
-              setFilter(g.key)
-              setCount(50)
-            }}
-          >
-            {m[g.key]} · {g.count}
-          </Button>
-        ))}
+        {(["all", ...categories] as const).map((key) => {
+          const matches = key === "all" ? rows : groups[key]
+          return (
+            matches && (
+              <Button
+                key={key}
+                size="sm"
+                variant={filter === key ? "default" : "outline"}
+                aria-pressed={filter === key}
+                onClick={() => {
+                  setFilter(key)
+                  setCount(50)
+                }}
+              >
+                {m[key]} · {matches.length}
+              </Button>
+            )
+          )
+        })}
       </div>
       <ul className="min-w-0 divide-y">
         {visible.slice(0, count).map((r) => (
           <li
             key={r.path}
-            className="grid min-w-0 gap-1 py-3 text-sm sm:grid-cols-[1fr_2fr]"
+            className="grid min-w-0 gap-1 py-3 text-sm [overflow-wrap:anywhere] sm:grid-cols-[1fr_2fr]"
           >
             <span className="text-muted-foreground">{m[r.category]}</span>
             <div className="grid min-w-0 gap-1" dir="ltr">
@@ -156,8 +167,9 @@ export default function JsonTranslationChecker({
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const id = useId()
-  const source = useEditor()
-  const target = useEditor()
+  const [revision, changed] = useReducer((n: number) => n + 1, 0)
+  const source = useEditor(changed)
+  const target = useEditor(changed)
   const blank = !source.text && !target.text && !source.issue && !target.issue
   const rows = useMemo(
     () =>
@@ -172,8 +184,8 @@ export default function JsonTranslationChecker({
             size="sm"
             variant="outline"
             onClick={() => {
-              source.edit(JSON.stringify(example[0], null, 2))
-              target.edit(JSON.stringify(example[1], null, 2))
+              source.edit(example.source)
+              target.edit(example.target)
             }}
           >
             {m.example}
@@ -220,11 +232,7 @@ export default function JsonTranslationChecker({
                 value={text}
                 onChange={(e) => edit(e.target.value)}
                 className="field-sizing-fixed h-40 font-mono text-base md:h-64 md:text-sm"
-                placeholder={JSON.stringify(
-                  example[key === "source" ? 0 : 1],
-                  null,
-                  2
-                )}
+                placeholder={example[key]}
               />
               {issue && (
                 <p
@@ -250,7 +258,7 @@ export default function JsonTranslationChecker({
       ) : (
         rows &&
         (rows.length ? (
-          <Report messages={m} rows={rows} />
+          <Report key={revision} messages={m} rows={rows} />
         ) : (
           <p role="status">{m.clean}</p>
         ))

@@ -103,6 +103,14 @@ test("copies all matches and paginates without mixing filters", async () => {
   expect(screen.getAllByRole("listitem")).toHaveLength(61)
   change(m.target, { list: Array(61).fill("ok"), other: true })
   expect(screen.getAllByRole("listitem")).toHaveLength(1)
+  change(m.target, { list: [], other: true })
+  expect(screen.getAllByRole("listitem")).toHaveLength(50)
+  expect(
+    screen
+      .getByRole("button", { name: m.all + " · 62" })
+      .getAttribute("aria-pressed")
+  ).toBe("true")
+  expect(screen.getByText(m.copy)).toBeTruthy()
 })
 test("rejects blank, malformed UTF-8 and large files and recovers with a new selection", async () => {
   const { container } = render(<Tool messages={m} />)
@@ -130,4 +138,25 @@ test("reports excessive path expansion without rendering a partial list", () => 
     target: { value: JSON.stringify({ [name]: [] }) },
   })
   expect(screen.getByRole("alert").textContent).toBe(m.overflow)
+})
+
+test("does not match a substring inside unbalanced or excessive braces", () => {
+  for (const [left, right] of [
+    ["{name}", "{{name}"],
+    ["{name}", "{name}}"],
+    ["{{name}}", "{{{name}}}"],
+  ] as const) {
+    expect(compare({ a: left }, { a: right })).toEqual([
+      { path: '$["a"]', category: "tokens", detail: left + " → ∅" },
+    ])
+  }
+  expect(compare({ a: "{a}{{b}}{0}" }, { a: "{0}{{b}}{a}" })).toEqual([])
+})
+test("accepts a leading BOM but only JSON whitespace, and flags invisible translations", () => {
+  expect(parse("\uFEFF \r\n{}\t").data).toEqual({})
+  expect(parse("\u00a0{}").error).toBe("invalid")
+  expect(parse("{}\u000b").error).toBe("invalid")
+  expect(
+    compare({ a: "Save", b: "\u200b" }, { a: "\u200b\u202e", b: "" })
+  ).toEqual([{ category: "empty", path: '$["a"]' }])
 })
