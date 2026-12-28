@@ -126778,6 +126778,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "steps-per-mm-calculator",
+    language: "ar",
+  },
+  {
+    slug: "steps-per-mm-calculator",
+    language: "de",
+  },
+  {
+    slug: "steps-per-mm-calculator",
+    language: "en",
+  },
+  {
+    slug: "steps-per-mm-calculator",
+    language: "es",
+  },
+  {
+    slug: "steps-per-mm-calculator",
+    language: "fr",
+  },
+  {
+    slug: "steps-per-mm-calculator",
+    language: "he",
+  },
+  {
+    slug: "steps-per-mm-calculator",
+    language: "hi",
+  },
+  {
+    slug: "steps-per-mm-calculator",
+    language: "id",
+  },
+  {
+    slug: "steps-per-mm-calculator",
+    language: "it",
+  },
+  {
+    slug: "steps-per-mm-calculator",
+    language: "ja",
+  },
+  {
+    slug: "steps-per-mm-calculator",
+    language: "ko",
+  },
+  {
+    slug: "steps-per-mm-calculator",
+    language: "ms",
+  },
+  {
+    slug: "steps-per-mm-calculator",
+    language: "nl",
+  },
+  {
+    slug: "steps-per-mm-calculator",
+    language: "no",
+  },
+  {
+    slug: "steps-per-mm-calculator",
+    language: "pl",
+  },
+  {
+    slug: "steps-per-mm-calculator",
+    language: "pt",
+  },
+  {
+    slug: "steps-per-mm-calculator",
+    language: "ru",
+  },
+  {
+    slug: "steps-per-mm-calculator",
+    language: "sv",
+  },
+  {
+    slug: "steps-per-mm-calculator",
+    language: "th",
+  },
+  {
+    slug: "steps-per-mm-calculator",
+    language: "tr",
+  },
+  {
+    slug: "steps-per-mm-calculator",
+    language: "vi",
+  },
+  {
+    slug: "steps-per-mm-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "steps-per-mm-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "steps-to-distance-calculator",
     language: "ar",
   },

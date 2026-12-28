@@ -1,0 +1,4 @@
+{
+  "name": "Milimetre Başına Adım Hesaplayıcı",
+  "description": "Kayış hatvesi ve kasnak diş sayısını veya vida ölçülerini kullanarak bir 3B yazıcı ya da CNC ekseni için milimetre başına motor adımını ve Klipper rotation_distance değerini hesaplayın."
+}

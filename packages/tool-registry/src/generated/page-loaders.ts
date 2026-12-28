@@ -1807,6 +1807,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "step-to-obj-converter": () => import("@tool/step-to-obj-converter/page"),
   "step-to-stl-converter": () => import("@tool/step-to-stl-converter/page"),
   "step-viewer": () => import("@tool/step-viewer/page"),
+  "steps-per-mm-calculator": () => import("@tool/steps-per-mm-calculator/page"),
   "steps-to-distance-calculator": () =>
     import("@tool/steps-to-distance-calculator/page"),
   "stereo-channel-splitter": () => import("@tool/stereo-channel-splitter/page"),

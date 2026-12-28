@@ -1,0 +1,4 @@
+{
+  "name": "每毫米步数计算器",
+  "description": "计算 3D 打印机或 CNC 轴的步进电机每毫米步数和 Klipper rotation_distance。可使用皮带节距与皮带轮齿数或丝杠尺寸。"
+}

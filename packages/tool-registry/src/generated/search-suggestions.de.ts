@@ -6893,6 +6893,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "step-viewer",
   },
   {
+    category: "3d-cad",
+    name: "Schritte pro mm berechnen",
+    slug: "steps-per-mm-calculator",
+  },
+  {
     category: "math",
     name: "Schritte in Kilometer und Meilen umrechnen",
     slug: "steps-to-distance-calculator",

@@ -6893,6 +6893,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "step-viewer",
   },
   {
+    category: "3d-cad",
+    name: "mm당 스텝 수 계산기",
+    slug: "steps-per-mm-calculator",
+  },
+  {
     category: "math",
     name: "걸음 수 거리 계산기: 킬로미터와 마일",
     slug: "steps-to-distance-calculator",

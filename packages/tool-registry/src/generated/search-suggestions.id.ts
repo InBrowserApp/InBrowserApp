@@ -6893,6 +6893,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "step-viewer",
   },
   {
+    category: "3d-cad",
+    name: "Kalkulator Langkah per mm",
+    slug: "steps-per-mm-calculator",
+  },
+  {
     category: "math",
     name: "Kalkulator Langkah ke Kilometer dan Mil",
     slug: "steps-to-distance-calculator",

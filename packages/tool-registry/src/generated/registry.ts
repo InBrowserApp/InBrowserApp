@@ -185885,6 +185885,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["step-to-stl-converter", "step-to-glb-converter"],
   },
   {
+    slug: "steps-per-mm-calculator",
+    category: "3d-cad",
+    icon: "cog",
+    tags: [
+      "steps per mm calculator",
+      "stepper motor",
+      "microstepping",
+      "belt pitch",
+      "pulley teeth",
+      "lead screw",
+      "Klipper rotation_distance",
+      "Marlin",
+      "GRBL",
+      "CNC",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الخطوات لكل مليمتر",
+        description:
+          "احسب خطوات المحرك الخطوي لكل مليمتر وقيمة rotation_distance في Klipper لمحور طابعة ثلاثية الأبعاد أو آلة CNC باستخدام خطوة السير وعدد أسنان البكرة أو أبعاد المسمار اللولبي.",
+      },
+      de: {
+        name: "Schritte pro mm berechnen",
+        description:
+          "Berechne die Schritte eines Schrittmotors pro Millimeter und die Klipper rotation_distance für eine 3D-Drucker- oder CNC-Achse anhand von Riementeilung und Riemenscheibe oder Gewindespindelmaßen.",
+      },
+      en: {
+        name: "Steps per mm Calculator",
+        description:
+          "Calculate stepper motor steps per millimeter and Klipper rotation_distance for a 3D printer or CNC axis. Use belt pitch and pulley teeth or lead screw dimensions.",
+      },
+      es: {
+        name: "Calculadora de pasos por mm",
+        description:
+          "Calcula los pasos por milímetro del motor y rotation_distance de Klipper para un eje de impresora 3D o CNC a partir de la correa y la polea o de las dimensiones del husillo.",
+      },
+      fr: {
+        name: "Calculateur de pas par mm",
+        description:
+          "Calculez les pas du moteur par millimètre et la valeur rotation_distance de Klipper pour un axe d’imprimante 3D ou de CNC à partir de la courroie et de la poulie ou des dimensions de la vis.",
+      },
+      he: {
+        name: "מחשבון צעדים למילימטר",
+        description:
+          "חישוב צעדי מנוע למילימטר וערך rotation_distance של Klipper לציר במדפסת תלת־ממד או במכונת CNC לפי פסיעת רצועה ושיני גלגלת או מידות בורג הנעה.",
+      },
+      hi: {
+        name: "प्रति मिलीमीटर स्टेप्स कैलकुलेटर",
+        description:
+          "3D प्रिंटर या CNC अक्ष के लिए स्टेपर मोटर के प्रति मिलीमीटर स्टेप्स और Klipper rotation_distance की गणना करें। बेल्ट पिच और पुली के दाँतों की संख्या या लीड स्क्रू के आयाम इस्तेमाल करें।",
+      },
+      id: {
+        name: "Kalkulator Langkah per mm",
+        description:
+          "Hitung langkah motor stepper per milimeter dan rotation_distance Klipper untuk sumbu printer 3D atau CNC. Gunakan pitch sabuk dan jumlah gigi puli atau dimensi sekrup penggerak.",
+      },
+      it: {
+        name: "Calcolatore passi per mm",
+        description:
+          "Calcola i passi del motore per millimetro e rotation_distance di Klipper per un asse di stampante 3D o CNC usando cinghia e puleggia oppure le dimensioni della vite.",
+      },
+      ja: {
+        name: "1 mm あたりのステップ数計算",
+        description:
+          "3D プリンターや CNC 軸のステッピングモーターの 1 mm あたりのステップ数と Klipper の rotation_distance を計算します。ベルトピッチとプーリー歯数、または送りねじの寸法を使用します。",
+      },
+      ko: {
+        name: "mm당 스텝 수 계산기",
+        description:
+          "3D 프린터 또는 CNC 축의 스테퍼 모터 mm당 스텝 수와 Klipper rotation_distance를 계산합니다. 벨트 피치와 풀리 이 수 또는 리드 스크루 치수를 사용합니다.",
+      },
+      ms: {
+        name: "Kalkulator Langkah per mm",
+        description:
+          "Kira langkah motor stepper per milimeter dan rotation_distance Klipper untuk paksi pencetak 3D atau CNC. Gunakan pic tali sawat dan bilangan gigi takal atau dimensi skru pemacu.",
+      },
+      nl: {
+        name: "Stappen per mm calculator",
+        description:
+          "Bereken het aantal stappen per millimeter en de Klipper rotation_distance voor een 3D-printer- of CNC-as met de riemsteek en poelie of de afmetingen van de spindel.",
+      },
+      no: {
+        name: "Beregn steg per mm",
+        description:
+          "Beregn stegmotorens steg per millimeter og Klippers rotation_distance for en 3D-skriverakse eller CNC-akse med remdeling og remhjul eller målene til spindelen.",
+      },
+      pl: {
+        name: "Kalkulator kroków na milimetr",
+        description:
+          "Oblicz liczbę kroków silnika na milimetr i wartość rotation_distance dla Klippera dla osi drukarki 3D lub maszyny CNC na podstawie podziałki paska i liczby zębów koła albo wymiarów śruby pociągowej.",
+      },
+      pt: {
+        name: "Calculadora de passos por mm",
+        description:
+          "Calcule os passos do motor por milímetro e o rotation_distance do Klipper para um eixo de impressora 3D ou CNC usando a correia e a polia ou as dimensões do fuso.",
+      },
+      ru: {
+        name: "Калькулятор шагов на миллиметр",
+        description:
+          "Рассчитайте число шагов двигателя на миллиметр и параметр rotation_distance Klipper для оси 3D-принтера или станка с ЧПУ по шагу ремня и числу зубьев шкива либо по размерам ходового винта.",
+      },
+      sv: {
+        name: "Beräkna steg per mm",
+        description:
+          "Beräkna stegmotorns steg per millimeter och Klippers rotation_distance för en 3D-skrivaraxel eller CNC-axel med hjälp av remdelning och remhjul eller skruvens mått.",
+      },
+      th: {
+        name: "เครื่องคำนวณจำนวนสเต็ปต่อมิลลิเมตร",
+        description:
+          "คำนวณจำนวนสเต็ปของสเต็ปเปอร์มอเตอร์ต่อมิลลิเมตรและ rotation_distance ของ Klipper สำหรับแกนเครื่องพิมพ์ 3 มิติหรือ CNC โดยใช้ระยะพิทช์สายพานและจำนวนฟันพูลเลย์ หรือขนาดลีดสกรู",
+      },
+      tr: {
+        name: "Milimetre Başına Adım Hesaplayıcı",
+        description:
+          "Kayış hatvesi ve kasnak diş sayısını veya vida ölçülerini kullanarak bir 3B yazıcı ya da CNC ekseni için milimetre başına motor adımını ve Klipper rotation_distance değerini hesaplayın.",
+      },
+      vi: {
+        name: "Công cụ tính số bước trên mỗi mm",
+        description:
+          "Tính số bước động cơ bước trên mỗi milimét và rotation_distance của Klipper cho trục máy in 3D hoặc CNC. Dùng bước đai và số răng puli hoặc kích thước vít me.",
+      },
+      "zh-CN": {
+        name: "每毫米步数计算器",
+        description:
+          "计算 3D 打印机或 CNC 轴的步进电机每毫米步数和 Klipper rotation_distance。可使用皮带节距与皮带轮齿数或丝杠尺寸。",
+      },
+      "zh-TW": {
+        name: "每毫米步數計算機",
+        description:
+          "計算 3D 印表機或 CNC 軸的步進馬達每毫米步數及 Klipper rotation_distance。可使用皮帶節距與皮帶輪齒數或導螺桿尺寸。",
+      },
+    },
+    relatedGroups: ["stl-printing"],
+    relatedTools: [
+      "extruder-calibration-calculator",
+      "3d-printing-flow-rate-calculator",
+      "gear-ratio-calculator",
+    ],
+  },
+  {
     slug: "steps-to-distance-calculator",
     category: "math",
     secondaryCategories: ["games"],
@@ -404510,6 +404650,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["3d-model-viewing"],
     relatedTools: ["step-to-stl-converter", "step-to-glb-converter"],
+  },
+  "steps-per-mm-calculator": {
+    slug: "steps-per-mm-calculator",
+    category: "3d-cad",
+    icon: "cog",
+    tags: [
+      "steps per mm calculator",
+      "stepper motor",
+      "microstepping",
+      "belt pitch",
+      "pulley teeth",
+      "lead screw",
+      "Klipper rotation_distance",
+      "Marlin",
+      "GRBL",
+      "CNC",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الخطوات لكل مليمتر",
+        description:
+          "احسب خطوات المحرك الخطوي لكل مليمتر وقيمة rotation_distance في Klipper لمحور طابعة ثلاثية الأبعاد أو آلة CNC باستخدام خطوة السير وعدد أسنان البكرة أو أبعاد المسمار اللولبي.",
+      },
+      de: {
+        name: "Schritte pro mm berechnen",
+        description:
+          "Berechne die Schritte eines Schrittmotors pro Millimeter und die Klipper rotation_distance für eine 3D-Drucker- oder CNC-Achse anhand von Riementeilung und Riemenscheibe oder Gewindespindelmaßen.",
+      },
+      en: {
+        name: "Steps per mm Calculator",
+        description:
+          "Calculate stepper motor steps per millimeter and Klipper rotation_distance for a 3D printer or CNC axis. Use belt pitch and pulley teeth or lead screw dimensions.",
+      },
+      es: {
+        name: "Calculadora de pasos por mm",
+        description:
+          "Calcula los pasos por milímetro del motor y rotation_distance de Klipper para un eje de impresora 3D o CNC a partir de la correa y la polea o de las dimensiones del husillo.",
+      },
+      fr: {
+        name: "Calculateur de pas par mm",
+        description:
+          "Calculez les pas du moteur par millimètre et la valeur rotation_distance de Klipper pour un axe d’imprimante 3D ou de CNC à partir de la courroie et de la poulie ou des dimensions de la vis.",
+      },
+      he: {
+        name: "מחשבון צעדים למילימטר",
+        description:
+          "חישוב צעדי מנוע למילימטר וערך rotation_distance של Klipper לציר במדפסת תלת־ממד או במכונת CNC לפי פסיעת רצועה ושיני גלגלת או מידות בורג הנעה.",
+      },
+      hi: {
+        name: "प्रति मिलीमीटर स्टेप्स कैलकुलेटर",
+        description:
+          "3D प्रिंटर या CNC अक्ष के लिए स्टेपर मोटर के प्रति मिलीमीटर स्टेप्स और Klipper rotation_distance की गणना करें। बेल्ट पिच और पुली के दाँतों की संख्या या लीड स्क्रू के आयाम इस्तेमाल करें।",
+      },
+      id: {
+        name: "Kalkulator Langkah per mm",
+        description:
+          "Hitung langkah motor stepper per milimeter dan rotation_distance Klipper untuk sumbu printer 3D atau CNC. Gunakan pitch sabuk dan jumlah gigi puli atau dimensi sekrup penggerak.",
+      },
+      it: {
+        name: "Calcolatore passi per mm",
+        description:
+          "Calcola i passi del motore per millimetro e rotation_distance di Klipper per un asse di stampante 3D o CNC usando cinghia e puleggia oppure le dimensioni della vite.",
+      },
+      ja: {
+        name: "1 mm あたりのステップ数計算",
+        description:
+          "3D プリンターや CNC 軸のステッピングモーターの 1 mm あたりのステップ数と Klipper の rotation_distance を計算します。ベルトピッチとプーリー歯数、または送りねじの寸法を使用します。",
+      },
+      ko: {
+        name: "mm당 스텝 수 계산기",
+        description:
+          "3D 프린터 또는 CNC 축의 스테퍼 모터 mm당 스텝 수와 Klipper rotation_distance를 계산합니다. 벨트 피치와 풀리 이 수 또는 리드 스크루 치수를 사용합니다.",
+      },
+      ms: {
+        name: "Kalkulator Langkah per mm",
+        description:
+          "Kira langkah motor stepper per milimeter dan rotation_distance Klipper untuk paksi pencetak 3D atau CNC. Gunakan pic tali sawat dan bilangan gigi takal atau dimensi skru pemacu.",
+      },
+      nl: {
+        name: "Stappen per mm calculator",
+        description:
+          "Bereken het aantal stappen per millimeter en de Klipper rotation_distance voor een 3D-printer- of CNC-as met de riemsteek en poelie of de afmetingen van de spindel.",
+      },
+      no: {
+        name: "Beregn steg per mm",
+        description:
+          "Beregn stegmotorens steg per millimeter og Klippers rotation_distance for en 3D-skriverakse eller CNC-akse med remdeling og remhjul eller målene til spindelen.",
+      },
+      pl: {
+        name: "Kalkulator kroków na milimetr",
+        description:
+          "Oblicz liczbę kroków silnika na milimetr i wartość rotation_distance dla Klippera dla osi drukarki 3D lub maszyny CNC na podstawie podziałki paska i liczby zębów koła albo wymiarów śruby pociągowej.",
+      },
+      pt: {
+        name: "Calculadora de passos por mm",
+        description:
+          "Calcule os passos do motor por milímetro e o rotation_distance do Klipper para um eixo de impressora 3D ou CNC usando a correia e a polia ou as dimensões do fuso.",
+      },
+      ru: {
+        name: "Калькулятор шагов на миллиметр",
+        description:
+          "Рассчитайте число шагов двигателя на миллиметр и параметр rotation_distance Klipper для оси 3D-принтера или станка с ЧПУ по шагу ремня и числу зубьев шкива либо по размерам ходового винта.",
+      },
+      sv: {
+        name: "Beräkna steg per mm",
+        description:
+          "Beräkna stegmotorns steg per millimeter och Klippers rotation_distance för en 3D-skrivaraxel eller CNC-axel med hjälp av remdelning och remhjul eller skruvens mått.",
+      },
+      th: {
+        name: "เครื่องคำนวณจำนวนสเต็ปต่อมิลลิเมตร",
+        description:
+          "คำนวณจำนวนสเต็ปของสเต็ปเปอร์มอเตอร์ต่อมิลลิเมตรและ rotation_distance ของ Klipper สำหรับแกนเครื่องพิมพ์ 3 มิติหรือ CNC โดยใช้ระยะพิทช์สายพานและจำนวนฟันพูลเลย์ หรือขนาดลีดสกรู",
+      },
+      tr: {
+        name: "Milimetre Başına Adım Hesaplayıcı",
+        description:
+          "Kayış hatvesi ve kasnak diş sayısını veya vida ölçülerini kullanarak bir 3B yazıcı ya da CNC ekseni için milimetre başına motor adımını ve Klipper rotation_distance değerini hesaplayın.",
+      },
+      vi: {
+        name: "Công cụ tính số bước trên mỗi mm",
+        description:
+          "Tính số bước động cơ bước trên mỗi milimét và rotation_distance của Klipper cho trục máy in 3D hoặc CNC. Dùng bước đai và số răng puli hoặc kích thước vít me.",
+      },
+      "zh-CN": {
+        name: "每毫米步数计算器",
+        description:
+          "计算 3D 打印机或 CNC 轴的步进电机每毫米步数和 Klipper rotation_distance。可使用皮带节距与皮带轮齿数或丝杠尺寸。",
+      },
+      "zh-TW": {
+        name: "每毫米步數計算機",
+        description:
+          "計算 3D 印表機或 CNC 軸的步進馬達每毫米步數及 Klipper rotation_distance。可使用皮帶節距與皮帶輪齒數或導螺桿尺寸。",
+      },
+    },
+    relatedGroups: ["stl-printing"],
+    relatedTools: [
+      "extruder-calibration-calculator",
+      "3d-printing-flow-rate-calculator",
+      "gear-ratio-calculator",
+    ],
   },
   "steps-to-distance-calculator": {
     slug: "steps-to-distance-calculator",

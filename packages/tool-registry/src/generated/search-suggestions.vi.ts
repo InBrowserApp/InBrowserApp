@@ -6893,6 +6893,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "step-viewer",
   },
   {
+    category: "3d-cad",
+    name: "Công cụ tính số bước trên mỗi mm",
+    slug: "steps-per-mm-calculator",
+  },
+  {
     category: "math",
     name: "Công cụ đổi số bước chân sang km và dặm",
     slug: "steps-to-distance-calculator",

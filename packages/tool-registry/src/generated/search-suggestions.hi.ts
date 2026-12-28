@@ -6893,6 +6893,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "step-viewer",
   },
   {
+    category: "3d-cad",
+    name: "प्रति मिलीमीटर स्टेप्स कैलकुलेटर",
+    slug: "steps-per-mm-calculator",
+  },
+  {
     category: "math",
     name: "कदमों से किलोमीटर और मील की दूरी का कैलकुलेटर",
     slug: "steps-to-distance-calculator",
