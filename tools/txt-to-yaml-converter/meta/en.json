@@ -1,0 +1,4 @@
+{
+  "name": "TXT to YAML Converter",
+  "description": "Turn plain text into a YAML list or a single multiline string. Paste lines or open a UTF-8 TXT file, preview the YAML and copy or download it locally."
+}

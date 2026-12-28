@@ -7408,6 +7408,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "txt-to-epub-converter",
   },
   {
+    category: "json",
+    name: "TXT till YAML-konverterare",
+    slug: "txt-to-yaml-converter",
+  },
+  {
     category: "web",
     name: "Kalkylator för typografisk skala",
     slug: "type-scale-calculator",

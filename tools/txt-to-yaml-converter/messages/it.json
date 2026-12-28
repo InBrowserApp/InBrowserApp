@@ -1,0 +1,22 @@
+{
+  "input": "Testo semplice",
+  "open": "Apri TXT",
+  "paste": "Incolla un elenco o un blocco di testo…",
+  "example": "Prova un esempio",
+  "clear": "Cancella",
+  "mode": "Formato YAML",
+  "list": "Un elemento per riga",
+  "block": "Stringa unica",
+  "listHint": "Le righe vuote vengono ignorate. Gli spazi di ogni elemento vengono mantenuti.",
+  "blockHint": "Mantieni tutto il testo come un unico valore, incluse le righe vuote.",
+  "output": "YAML",
+  "empty": "Il tuo YAML apparirà qui.",
+  "copy": "Copia YAML",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita",
+  "download": "Scarica YAML",
+  "readError": "Apri un file di testo semplice UTF-8 senza dati binari.",
+  "limit": "Usa al massimo 256 KiB di testo e 10.000 righe.",
+  "reading": "Lettura del file…",
+  "privacy": "Il testo rimane in questo browser."
+}

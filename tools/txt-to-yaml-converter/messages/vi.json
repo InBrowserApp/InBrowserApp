@@ -1,0 +1,22 @@
+{
+  "input": "Văn bản thuần",
+  "open": "Mở TXT",
+  "paste": "Dán danh sách hoặc khối văn bản…",
+  "example": "Thử ví dụ",
+  "clear": "Xóa",
+  "mode": "Định dạng YAML",
+  "list": "Mỗi dòng một mục",
+  "block": "Một chuỗi",
+  "listHint": "Bỏ qua dòng trống và giữ nguyên khoảng trắng trong mỗi mục.",
+  "blockHint": "Giữ toàn bộ văn bản làm một giá trị, kể cả dòng trống.",
+  "output": "YAML",
+  "empty": "YAML sẽ xuất hiện ở đây.",
+  "copy": "Sao chép YAML",
+  "copied": "Đã sao chép",
+  "failed": "Không sao chép được",
+  "download": "Tải YAML xuống",
+  "readError": "Hãy mở tệp văn bản thuần UTF-8 không chứa dữ liệu nhị phân.",
+  "limit": "Dùng tối đa 256 KiB văn bản và 10.000 dòng.",
+  "reading": "Đang đọc tệp…",
+  "privacy": "Văn bản của bạn chỉ nằm trong trình duyệt này."
+}

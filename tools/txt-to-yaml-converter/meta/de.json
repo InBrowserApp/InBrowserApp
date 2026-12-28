@@ -1,0 +1,4 @@
+{
+  "name": "TXT-zu-YAML-Konverter",
+  "description": "Wandle Klartext in eine YAML-Liste oder eine einzelne mehrzeilige Zeichenfolge um. Füge Zeilen ein oder öffne eine UTF-8-TXT-Datei, sieh dir das YAML an und kopiere oder lade es lokal herunter."
+}

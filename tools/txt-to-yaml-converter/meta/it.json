@@ -1,0 +1,4 @@
+{
+  "name": "Convertitore da TXT a YAML",
+  "description": "Trasforma testo semplice in un elenco YAML o in un’unica stringa su più righe. Incolla le righe o apri un file TXT UTF-8, visualizza l’anteprima YAML e copiala o scaricala localmente."
+}

@@ -1938,6 +1938,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/two-sample-t-test-calculator/page"),
   "txt-to-docx-converter": () => import("@tool/txt-to-docx-converter/page"),
   "txt-to-epub-converter": () => import("@tool/txt-to-epub-converter/page"),
+  "txt-to-yaml-converter": () => import("@tool/txt-to-yaml-converter/page"),
   "type-scale-calculator": () => import("@tool/type-scale-calculator/page"),
   "typing-speed-test": () => import("@tool/typing-speed-test/page"),
   "typst-to-pdf-converter": () => import("@tool/typst-to-pdf-converter/page"),

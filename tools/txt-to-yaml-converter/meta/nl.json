@@ -1,0 +1,4 @@
+{
+  "name": "TXT naar YAML-converter",
+  "description": "Zet platte tekst om in een YAML-lijst of één tekenreeks met meerdere regels. Plak regels of open een UTF-8-TXT-bestand, bekijk de YAML en kopieer of download deze lokaal."
+}

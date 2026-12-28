@@ -1,0 +1,22 @@
+{
+  "input": "Teks biasa",
+  "open": "Buka TXT",
+  "paste": "Tampal senarai atau blok teks…",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "mode": "Format YAML",
+  "list": "Satu item setiap baris",
+  "block": "Satu rentetan",
+  "listHint": "Baris kosong dilangkau. Ruang dalam setiap item dikekalkan.",
+  "blockHint": "Kekalkan seluruh teks sebagai satu nilai, termasuk baris kosong.",
+  "output": "YAML",
+  "empty": "YAML anda akan dipaparkan di sini.",
+  "copy": "Salin YAML",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "download": "Muat turun YAML",
+  "readError": "Buka fail teks biasa UTF-8 tanpa data binari.",
+  "limit": "Gunakan paling banyak 256 KiB teks dan 10,000 baris.",
+  "reading": "Membaca fail…",
+  "privacy": "Teks anda kekal dalam pelayar ini."
+}

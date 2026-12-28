@@ -1,0 +1,22 @@
+{
+  "input": "Platte tekst",
+  "open": "TXT openen",
+  "paste": "Plak een lijst of tekstblok…",
+  "example": "Voorbeeld proberen",
+  "clear": "Wissen",
+  "mode": "YAML-formaat",
+  "list": "Eén item per regel",
+  "block": "Eén tekenreeks",
+  "listHint": "Lege regels worden overgeslagen. Spaties in elk item blijven behouden.",
+  "blockHint": "Behoud de volledige tekst als één waarde, inclusief lege regels.",
+  "output": "YAML",
+  "empty": "Je YAML verschijnt hier.",
+  "copy": "YAML kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "download": "YAML downloaden",
+  "readError": "Open een UTF-8-bestand met platte tekst zonder binaire gegevens.",
+  "limit": "Gebruik maximaal 256 KiB tekst en 10.000 regels.",
+  "reading": "Bestand lezen…",
+  "privacy": "Je tekst blijft in deze browser."
+}

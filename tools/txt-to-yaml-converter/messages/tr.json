@@ -1,0 +1,22 @@
+{
+  "input": "Düz metin",
+  "open": "TXT aç",
+  "paste": "Bir liste veya metin bloğu yapıştırın…",
+  "example": "Örneği dene",
+  "clear": "Temizle",
+  "mode": "YAML biçimi",
+  "list": "Her satır bir öğe",
+  "block": "Tek dize",
+  "listHint": "Boş satırlar atlanır. Her öğedeki boşluklar korunur.",
+  "blockHint": "Boş satırlar dahil tüm metni tek değer olarak koru.",
+  "output": "YAML",
+  "empty": "YAML sonucunuz burada görünecek.",
+  "copy": "YAML’ı kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız",
+  "download": "YAML indir",
+  "readError": "İkili veri içermeyen UTF-8 düz metin dosyası açın.",
+  "limit": "En fazla 256 KiB metin ve 10.000 satır kullanın.",
+  "reading": "Dosya okunuyor…",
+  "privacy": "Metniniz bu tarayıcıda kalır."
+}

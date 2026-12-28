@@ -1,0 +1,22 @@
+{
+  "input": "Teks biasa",
+  "open": "Buka TXT",
+  "paste": "Tempel daftar atau blok teks…",
+  "example": "Coba contoh",
+  "clear": "Hapus",
+  "mode": "Format YAML",
+  "list": "Satu item per baris",
+  "block": "Satu string",
+  "listHint": "Baris kosong dilewati. Spasi dalam setiap item dipertahankan.",
+  "blockHint": "Simpan seluruh teks sebagai satu nilai, termasuk baris kosong.",
+  "output": "YAML",
+  "empty": "YAML Anda akan muncul di sini.",
+  "copy": "Salin YAML",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "download": "Unduh YAML",
+  "readError": "Buka berkas teks biasa UTF-8 tanpa data biner.",
+  "limit": "Gunakan maksimal 256 KiB teks dan 10.000 baris.",
+  "reading": "Membaca berkas…",
+  "privacy": "Teks Anda tetap berada di peramban ini."
+}

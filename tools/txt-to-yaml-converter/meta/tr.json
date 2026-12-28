@@ -1,0 +1,4 @@
+{
+  "name": "TXT YAML Dönüştürücü",
+  "description": "Düz metni YAML listesine veya tek bir çok satırlı dizeye dönüştürün. Satırları yapıştırın veya UTF-8 TXT dosyası açın, YAML’ı önizleyip yerel olarak kopyalayın ya da indirin."
+}

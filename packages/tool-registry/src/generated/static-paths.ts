@@ -136254,6 +136254,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "txt-to-yaml-converter",
+    language: "ar",
+  },
+  {
+    slug: "txt-to-yaml-converter",
+    language: "de",
+  },
+  {
+    slug: "txt-to-yaml-converter",
+    language: "en",
+  },
+  {
+    slug: "txt-to-yaml-converter",
+    language: "es",
+  },
+  {
+    slug: "txt-to-yaml-converter",
+    language: "fr",
+  },
+  {
+    slug: "txt-to-yaml-converter",
+    language: "he",
+  },
+  {
+    slug: "txt-to-yaml-converter",
+    language: "hi",
+  },
+  {
+    slug: "txt-to-yaml-converter",
+    language: "id",
+  },
+  {
+    slug: "txt-to-yaml-converter",
+    language: "it",
+  },
+  {
+    slug: "txt-to-yaml-converter",
+    language: "ja",
+  },
+  {
+    slug: "txt-to-yaml-converter",
+    language: "ko",
+  },
+  {
+    slug: "txt-to-yaml-converter",
+    language: "ms",
+  },
+  {
+    slug: "txt-to-yaml-converter",
+    language: "nl",
+  },
+  {
+    slug: "txt-to-yaml-converter",
+    language: "no",
+  },
+  {
+    slug: "txt-to-yaml-converter",
+    language: "pl",
+  },
+  {
+    slug: "txt-to-yaml-converter",
+    language: "pt",
+  },
+  {
+    slug: "txt-to-yaml-converter",
+    language: "ru",
+  },
+  {
+    slug: "txt-to-yaml-converter",
+    language: "sv",
+  },
+  {
+    slug: "txt-to-yaml-converter",
+    language: "th",
+  },
+  {
+    slug: "txt-to-yaml-converter",
+    language: "tr",
+  },
+  {
+    slug: "txt-to-yaml-converter",
+    language: "vi",
+  },
+  {
+    slug: "txt-to-yaml-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "txt-to-yaml-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "type-scale-calculator",
     language: "ar",
   },
