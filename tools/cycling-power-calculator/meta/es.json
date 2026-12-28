@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de potencia y velocidad en ciclismo",
+  "description": "Estima los vatios necesarios para mantener una velocidad o calcula la velocidad a partir de la potencia. Ajusta el peso, la pendiente, el viento frontal y las resistencias."
+}

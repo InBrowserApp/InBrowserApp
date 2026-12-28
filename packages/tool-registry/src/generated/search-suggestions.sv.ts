@@ -1814,6 +1814,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Cykelwatt och hastighet",
+    slug: "cycling-power-calculator",
+  },
+  {
+    category: "math",
     name: "Effektzonskalkylator för cykling",
     slug: "cycling-power-zone-calculator",
   },

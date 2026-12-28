@@ -1814,6 +1814,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "자전거 파워·속도 계산기",
+    slug: "cycling-power-calculator",
+  },
+  {
+    category: "math",
     name: "사이클링 파워 존 계산기",
     slug: "cycling-power-zone-calculator",
   },

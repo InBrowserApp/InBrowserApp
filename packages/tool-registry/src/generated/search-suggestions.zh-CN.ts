@@ -1814,6 +1814,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "骑行功率与速度计算器",
+    slug: "cycling-power-calculator",
+  },
+  {
+    category: "math",
     name: "骑行功率区间计算器",
     slug: "cycling-power-zone-calculator",
   },

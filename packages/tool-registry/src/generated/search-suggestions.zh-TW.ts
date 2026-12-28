@@ -1814,6 +1814,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "騎乘功率與速度計算機",
+    slug: "cycling-power-calculator",
+  },
+  {
+    category: "math",
     name: "自行車功率區間計算機",
     slug: "cycling-power-zone-calculator",
   },

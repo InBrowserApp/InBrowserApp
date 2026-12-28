@@ -1814,6 +1814,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Sykkelwatt og fart",
+    slug: "cycling-power-calculator",
+  },
+  {
+    category: "math",
     name: "Effektsonekalkulator for sykling",
     slug: "cycling-power-zone-calculator",
   },

@@ -1814,6 +1814,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator Kuasa dan Kelajuan Berbasikal",
+    slug: "cycling-power-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator Zon Kuasa Berbasikal",
     slug: "cycling-power-zone-calculator",
   },

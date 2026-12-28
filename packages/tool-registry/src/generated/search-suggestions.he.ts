@@ -1814,6 +1814,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "מחשבון הספק ומהירות לרכיבה",
+    slug: "cycling-power-calculator",
+  },
+  {
+    category: "math",
     name: "מחשבון אזורי הספק לרכיבה",
     slug: "cycling-power-zone-calculator",
   },

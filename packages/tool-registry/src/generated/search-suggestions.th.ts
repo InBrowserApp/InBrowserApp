@@ -1814,6 +1814,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "เครื่องคำนวณกำลังและความเร็วจักรยาน",
+    slug: "cycling-power-calculator",
+  },
+  {
+    category: "math",
     name: "เครื่องคำนวณโซนกำลังปั่นจักรยาน",
     slug: "cycling-power-zone-calculator",
   },

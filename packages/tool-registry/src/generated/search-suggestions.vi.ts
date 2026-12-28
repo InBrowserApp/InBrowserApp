@@ -1814,6 +1814,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Máy tính công suất và tốc độ đạp xe",
+    slug: "cycling-power-calculator",
+  },
+  {
+    category: "math",
     name: "Công cụ tính vùng công suất đạp xe",
     slug: "cycling-power-zone-calculator",
   },

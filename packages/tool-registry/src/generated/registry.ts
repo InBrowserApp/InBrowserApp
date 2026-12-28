@@ -48969,6 +48969,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["tile-layout-planner", "cad-measurement", "unit-converter"],
   },
   {
+    slug: "cycling-power-calculator",
+    category: "math",
+    secondaryCategories: ["science"],
+    icon: "bike",
+    tags: [
+      "cycling power",
+      "cycling wattage",
+      "bike speed",
+      "watts to speed",
+      "headwind",
+      "climbing",
+      "road gradient",
+      "CdA",
+      "rolling resistance",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة قدرة وسرعة الدراجة",
+        description:
+          "قدّر الواط اللازم لثبات سرعة الدراجة أو احسب السرعة من القدرة. عدّل وزن الراكب والدراجة والانحدار والرياح المعاكسة ومقاومة الهواء والتدحرج.",
+      },
+      de: {
+        name: "Radleistung und Tempo berechnen",
+        description:
+          "Schätze die Watt für eine Fahrgeschwindigkeit oder ermittle das Tempo aus der Leistung. Passe Gewicht, Steigung, Gegenwind, Luft- und Rollwiderstand an.",
+      },
+      en: {
+        name: "Cycling Power and Speed Calculator",
+        description:
+          "Estimate the watts needed to hold a cycling speed or find your speed from power. Adjust rider and bike weight, gradient, headwind, drag and rolling resistance.",
+      },
+      es: {
+        name: "Calculadora de potencia y velocidad en ciclismo",
+        description:
+          "Estima los vatios necesarios para mantener una velocidad o calcula la velocidad a partir de la potencia. Ajusta el peso, la pendiente, el viento frontal y las resistencias.",
+      },
+      fr: {
+        name: "Calculateur de puissance et vitesse à vélo",
+        description:
+          "Estimez les watts nécessaires pour maintenir une vitesse à vélo ou déduisez la vitesse de la puissance. Ajustez le poids, la pente, le vent de face et les résistances.",
+      },
+      he: {
+        name: "מחשבון הספק ומהירות לרכיבה",
+        description:
+          "הערכת ההספק הדרוש לשמירה על מהירות רכיבה או חישוב מהירות מהספק. שנו את משקל הרוכב והאופניים, השיפוע, רוח הפנים והתנגדויות האוויר והגלגול.",
+      },
+      hi: {
+        name: "साइकिलिंग पावर और स्पीड कैलकुलेटर",
+        description:
+          "साइकिल की गति बनाए रखने के लिए जरूरी वाट या पावर से गति का अनुमान लगाएं। सवार और साइकिल का वजन, ढलान, सामने की हवा और प्रतिरोध बदलें।",
+      },
+      id: {
+        name: "Kalkulator Daya dan Kecepatan Sepeda",
+        description:
+          "Perkirakan watt untuk mempertahankan kecepatan bersepeda atau cari kecepatan dari daya. Atur berat pesepeda dan sepeda, kemiringan, angin depan, hambatan udara dan hambatan gulir.",
+      },
+      it: {
+        name: "Calcolatore di potenza e velocità in bici",
+        description:
+          "Stima i watt necessari per mantenere una velocità in bici o ricava la velocità dalla potenza. Regola peso, pendenza, vento contrario e resistenze.",
+      },
+      ja: {
+        name: "自転車のパワー・速度計算機",
+        description:
+          "一定速度で走るために必要なワット数や、パワーから速度を推定します。人車の重量、勾配、向かい風、空気抵抗、転がり抵抗を調整できます。",
+      },
+      ko: {
+        name: "자전거 파워·속도 계산기",
+        description:
+          "일정한 자전거 속도를 유지하는 데 필요한 와트 또는 파워에 따른 속도를 추정하세요. 라이더와 자전거 무게, 경사, 맞바람, 공기저항과 구름저항을 조정할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Kuasa dan Kelajuan Berbasikal",
+        description:
+          "Anggarkan watt untuk mengekalkan kelajuan berbasikal atau cari kelajuan daripada kuasa. Laraskan berat penunggang dan basikal, kecerunan, angin hadapan, seretan dan rintangan gelekan.",
+      },
+      nl: {
+        name: "Fietsvermogen en snelheid berekenen",
+        description:
+          "Schat het wattage voor een fietssnelheid of bereken snelheid uit vermogen. Pas gewicht, helling, tegenwind, lucht- en rolweerstand aan.",
+      },
+      no: {
+        name: "Sykkelwatt og fart",
+        description:
+          "Anslå watt for en sykkelfart eller finn farten fra effekt. Juster vekt, stigning, motvind, luft- og rullemotstand.",
+      },
+      pl: {
+        name: "Kalkulator mocy i prędkości roweru",
+        description:
+          "Oszacuj moc potrzebną do jazdy z daną prędkością lub znajdź prędkość z mocy. Zmień masę, nachylenie, wiatr, opór powietrza i toczenia.",
+      },
+      pt: {
+        name: "Calculadora de potência e velocidade no ciclismo",
+        description:
+          "Estime os watts necessários para manter uma velocidade ou calcule a velocidade pela potência. Ajuste peso, inclinação, vento contrário e resistências.",
+      },
+      ru: {
+        name: "Калькулятор мощности и скорости велосипеда",
+        description:
+          "Оцените мощность для заданной скорости или найдите скорость по мощности. Изменяйте массу, уклон, встречный ветер, сопротивление воздуха и качению.",
+      },
+      sv: {
+        name: "Cykelwatt och hastighet",
+        description:
+          "Uppskatta watt för en cykelhastighet eller hitta hastigheten från effekt. Justera vikt, lutning, motvind, luft- och rullmotstånd.",
+      },
+      th: {
+        name: "เครื่องคำนวณกำลังและความเร็วจักรยาน",
+        description:
+          "ประมาณวัตต์ที่ต้องใช้เพื่อรักษาความเร็วปั่นจักรยาน หรือหาความเร็วจากกำลัง ปรับน้ำหนักผู้ปั่นและจักรยาน ความชัน ลมปะทะ แรงต้านอากาศและแรงต้านการหมุน",
+      },
+      tr: {
+        name: "Bisiklet Güç ve Hız Hesaplayıcı",
+        description:
+          "Bisiklette bir hızı korumak için gereken watt değerini tahmin edin veya güçten hızı bulun. Sürücü ve bisiklet ağırlığını, eğimi, karşı rüzgârı ve dirençleri ayarlayın.",
+      },
+      vi: {
+        name: "Máy tính công suất và tốc độ đạp xe",
+        description:
+          "Ước tính số watt cần để giữ tốc độ đạp xe hoặc tìm tốc độ từ công suất. Điều chỉnh khối lượng người và xe, độ dốc, gió ngược, lực cản khí động và cản lăn.",
+      },
+      "zh-CN": {
+        name: "骑行功率与速度计算器",
+        description:
+          "估算维持骑行速度所需的功率，或根据功率求速度。调整人车重量、坡度、逆风、风阻和滚动阻力。",
+      },
+      "zh-TW": {
+        name: "騎乘功率與速度計算機",
+        description:
+          "估計維持騎乘速度所需的功率，或根據功率求速度。調整人車重量、坡度、逆風、風阻和滾動阻力。",
+      },
+    },
+    relatedTools: [
+      "watts-per-kg-calculator",
+      "cycling-power-zone-calculator",
+      "bike-gear-calculator",
+      "cycling-tss-calculator",
+    ],
+  },
+  {
     slug: "cycling-power-zone-calculator",
     category: "math",
     icon: "bike",
@@ -266755,6 +266895,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedTools: ["tile-layout-planner", "cad-measurement", "unit-converter"],
+  },
+  "cycling-power-calculator": {
+    slug: "cycling-power-calculator",
+    category: "math",
+    secondaryCategories: ["science"],
+    icon: "bike",
+    tags: [
+      "cycling power",
+      "cycling wattage",
+      "bike speed",
+      "watts to speed",
+      "headwind",
+      "climbing",
+      "road gradient",
+      "CdA",
+      "rolling resistance",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة قدرة وسرعة الدراجة",
+        description:
+          "قدّر الواط اللازم لثبات سرعة الدراجة أو احسب السرعة من القدرة. عدّل وزن الراكب والدراجة والانحدار والرياح المعاكسة ومقاومة الهواء والتدحرج.",
+      },
+      de: {
+        name: "Radleistung und Tempo berechnen",
+        description:
+          "Schätze die Watt für eine Fahrgeschwindigkeit oder ermittle das Tempo aus der Leistung. Passe Gewicht, Steigung, Gegenwind, Luft- und Rollwiderstand an.",
+      },
+      en: {
+        name: "Cycling Power and Speed Calculator",
+        description:
+          "Estimate the watts needed to hold a cycling speed or find your speed from power. Adjust rider and bike weight, gradient, headwind, drag and rolling resistance.",
+      },
+      es: {
+        name: "Calculadora de potencia y velocidad en ciclismo",
+        description:
+          "Estima los vatios necesarios para mantener una velocidad o calcula la velocidad a partir de la potencia. Ajusta el peso, la pendiente, el viento frontal y las resistencias.",
+      },
+      fr: {
+        name: "Calculateur de puissance et vitesse à vélo",
+        description:
+          "Estimez les watts nécessaires pour maintenir une vitesse à vélo ou déduisez la vitesse de la puissance. Ajustez le poids, la pente, le vent de face et les résistances.",
+      },
+      he: {
+        name: "מחשבון הספק ומהירות לרכיבה",
+        description:
+          "הערכת ההספק הדרוש לשמירה על מהירות רכיבה או חישוב מהירות מהספק. שנו את משקל הרוכב והאופניים, השיפוע, רוח הפנים והתנגדויות האוויר והגלגול.",
+      },
+      hi: {
+        name: "साइकिलिंग पावर और स्पीड कैलकुलेटर",
+        description:
+          "साइकिल की गति बनाए रखने के लिए जरूरी वाट या पावर से गति का अनुमान लगाएं। सवार और साइकिल का वजन, ढलान, सामने की हवा और प्रतिरोध बदलें।",
+      },
+      id: {
+        name: "Kalkulator Daya dan Kecepatan Sepeda",
+        description:
+          "Perkirakan watt untuk mempertahankan kecepatan bersepeda atau cari kecepatan dari daya. Atur berat pesepeda dan sepeda, kemiringan, angin depan, hambatan udara dan hambatan gulir.",
+      },
+      it: {
+        name: "Calcolatore di potenza e velocità in bici",
+        description:
+          "Stima i watt necessari per mantenere una velocità in bici o ricava la velocità dalla potenza. Regola peso, pendenza, vento contrario e resistenze.",
+      },
+      ja: {
+        name: "自転車のパワー・速度計算機",
+        description:
+          "一定速度で走るために必要なワット数や、パワーから速度を推定します。人車の重量、勾配、向かい風、空気抵抗、転がり抵抗を調整できます。",
+      },
+      ko: {
+        name: "자전거 파워·속도 계산기",
+        description:
+          "일정한 자전거 속도를 유지하는 데 필요한 와트 또는 파워에 따른 속도를 추정하세요. 라이더와 자전거 무게, 경사, 맞바람, 공기저항과 구름저항을 조정할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Kuasa dan Kelajuan Berbasikal",
+        description:
+          "Anggarkan watt untuk mengekalkan kelajuan berbasikal atau cari kelajuan daripada kuasa. Laraskan berat penunggang dan basikal, kecerunan, angin hadapan, seretan dan rintangan gelekan.",
+      },
+      nl: {
+        name: "Fietsvermogen en snelheid berekenen",
+        description:
+          "Schat het wattage voor een fietssnelheid of bereken snelheid uit vermogen. Pas gewicht, helling, tegenwind, lucht- en rolweerstand aan.",
+      },
+      no: {
+        name: "Sykkelwatt og fart",
+        description:
+          "Anslå watt for en sykkelfart eller finn farten fra effekt. Juster vekt, stigning, motvind, luft- og rullemotstand.",
+      },
+      pl: {
+        name: "Kalkulator mocy i prędkości roweru",
+        description:
+          "Oszacuj moc potrzebną do jazdy z daną prędkością lub znajdź prędkość z mocy. Zmień masę, nachylenie, wiatr, opór powietrza i toczenia.",
+      },
+      pt: {
+        name: "Calculadora de potência e velocidade no ciclismo",
+        description:
+          "Estime os watts necessários para manter uma velocidade ou calcule a velocidade pela potência. Ajuste peso, inclinação, vento contrário e resistências.",
+      },
+      ru: {
+        name: "Калькулятор мощности и скорости велосипеда",
+        description:
+          "Оцените мощность для заданной скорости или найдите скорость по мощности. Изменяйте массу, уклон, встречный ветер, сопротивление воздуха и качению.",
+      },
+      sv: {
+        name: "Cykelwatt och hastighet",
+        description:
+          "Uppskatta watt för en cykelhastighet eller hitta hastigheten från effekt. Justera vikt, lutning, motvind, luft- och rullmotstånd.",
+      },
+      th: {
+        name: "เครื่องคำนวณกำลังและความเร็วจักรยาน",
+        description:
+          "ประมาณวัตต์ที่ต้องใช้เพื่อรักษาความเร็วปั่นจักรยาน หรือหาความเร็วจากกำลัง ปรับน้ำหนักผู้ปั่นและจักรยาน ความชัน ลมปะทะ แรงต้านอากาศและแรงต้านการหมุน",
+      },
+      tr: {
+        name: "Bisiklet Güç ve Hız Hesaplayıcı",
+        description:
+          "Bisiklette bir hızı korumak için gereken watt değerini tahmin edin veya güçten hızı bulun. Sürücü ve bisiklet ağırlığını, eğimi, karşı rüzgârı ve dirençleri ayarlayın.",
+      },
+      vi: {
+        name: "Máy tính công suất và tốc độ đạp xe",
+        description:
+          "Ước tính số watt cần để giữ tốc độ đạp xe hoặc tìm tốc độ từ công suất. Điều chỉnh khối lượng người và xe, độ dốc, gió ngược, lực cản khí động và cản lăn.",
+      },
+      "zh-CN": {
+        name: "骑行功率与速度计算器",
+        description:
+          "估算维持骑行速度所需的功率，或根据功率求速度。调整人车重量、坡度、逆风、风阻和滚动阻力。",
+      },
+      "zh-TW": {
+        name: "騎乘功率與速度計算機",
+        description:
+          "估計維持騎乘速度所需的功率，或根據功率求速度。調整人車重量、坡度、逆風、風阻和滾動阻力。",
+      },
+    },
+    relatedTools: [
+      "watts-per-kg-calculator",
+      "cycling-power-zone-calculator",
+      "bike-gear-calculator",
+      "cycling-tss-calculator",
+    ],
   },
   "cycling-power-zone-calculator": {
     slug: "cycling-power-zone-calculator",

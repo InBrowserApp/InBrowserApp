@@ -1814,6 +1814,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator Daya dan Kecepatan Sepeda",
+    slug: "cycling-power-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator Zona Daya Bersepeda",
     slug: "cycling-power-zone-calculator",
   },

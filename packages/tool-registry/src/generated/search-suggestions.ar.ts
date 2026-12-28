@@ -1814,6 +1814,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "حاسبة قدرة وسرعة الدراجة",
+    slug: "cycling-power-calculator",
+  },
+  {
+    category: "math",
     name: "حاسبة مناطق قدرة ركوب الدراجات",
     slug: "cycling-power-zone-calculator",
   },
