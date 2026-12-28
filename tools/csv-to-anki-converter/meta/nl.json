@@ -1,0 +1,4 @@
+{
+  "name": "CSV naar Anki converter",
+  "description": "Maak van een CSV-bestand of twee spreadsheetkolommen een Anki-deck (.apkg). Bekijk de voor- en achterkant van elke kaart en download het deck lokaal."
+}

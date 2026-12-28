@@ -1678,6 +1678,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-aiken-converter",
   },
   {
+    category: "spreadsheet",
+    name: "แปลง CSV เป็น Anki",
+    slug: "csv-to-anki-converter",
+  },
+  {
     category: "geo",
     name: "ตัวแปลง CSV เป็น GPX",
     slug: "csv-to-gpx-converter",

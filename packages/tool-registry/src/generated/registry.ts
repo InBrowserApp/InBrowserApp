@@ -45298,6 +45298,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "csv-to-anki-converter",
+    category: "spreadsheet",
+    secondaryCategories: ["text"],
+    icon: "layers",
+    tags: [
+      "CSV to Anki",
+      "APKG",
+      "Anki deck",
+      "flashcards",
+      "Excel to Anki",
+      "TSV",
+      "vocabulary",
+      "spaced repetition",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل CSV إلى Anki",
+        description:
+          "حوّل ملف CSV أو عمودين من جدول بيانات إلى رزمة Anki بامتداد ‎.apkg‎. عاين وجهي كل بطاقة ونزّل الرزمة محليًا.",
+      },
+      de: {
+        name: "CSV in Anki umwandeln",
+        description:
+          "Erstelle aus einer CSV-Datei oder zwei Tabellenspalten ein Anki-Stapelpaket (.apkg). Prüfe Vorder- und Rückseite jeder Lernkarte und lade den Stapel lokal herunter.",
+      },
+      en: {
+        name: "CSV to Anki Converter",
+        description:
+          "Turn a CSV file or two spreadsheet columns into an Anki deck (.apkg). Preview the front and back of each flashcard and download the deck locally.",
+      },
+      es: {
+        name: "Convertidor de CSV a Anki",
+        description:
+          "Convierte un CSV o dos columnas de una hoja de cálculo en un mazo de Anki (.apkg). Previsualiza el anverso y reverso de cada tarjeta y descarga el mazo localmente.",
+      },
+      fr: {
+        name: "Convertisseur CSV vers Anki",
+        description:
+          "Transformez un CSV ou deux colonnes de tableur en paquet Anki (.apkg). Prévisualisez le recto et le verso de chaque carte et téléchargez le paquet localement.",
+      },
+      he: {
+        name: "המרת CSV לחפיסת Anki",
+        description:
+          "המרת קובץ CSV או שתי עמודות גיליון לחפיסת Anki ‏(.apkg). הציגו את חזית וגב כל כרטיס והורידו את החפיסה מקומית.",
+      },
+      hi: {
+        name: "CSV से Anki कन्वर्टर",
+        description:
+          "CSV फ़ाइल या स्प्रेडशीट के दो कॉलम से Anki डेक (.apkg) बनाएं। हर फ़्लैशकार्ड का अगला और पिछला भाग देखें और डेक स्थानीय रूप से डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter CSV ke Anki",
+        description:
+          "Ubah berkas CSV atau dua kolom spreadsheet menjadi dek Anki (.apkg). Pratinjau sisi depan dan belakang setiap kartu lalu unduh dek secara lokal.",
+      },
+      it: {
+        name: "Convertitore da CSV ad Anki",
+        description:
+          "Trasforma un CSV o due colonne di un foglio di calcolo in un mazzo Anki (.apkg). Visualizza fronte e retro di ogni scheda e scarica il mazzo in locale.",
+      },
+      ja: {
+        name: "CSVからAnkiへの変換",
+        description:
+          "CSVファイルや表計算の2列からAnkiデッキ（.apkg）を作成します。カードの表と裏をプレビューし、デッキを端末にダウンロードできます。",
+      },
+      ko: {
+        name: "CSV를 Anki로 변환",
+        description:
+          "CSV 파일이나 스프레드시트의 두 열로 Anki 덱(.apkg)을 만드세요. 각 카드의 앞면과 뒷면을 미리 보고 덱을 기기에 다운로드합니다.",
+      },
+      ms: {
+        name: "Penukar CSV ke Anki",
+        description:
+          "Tukar fail CSV atau dua lajur hamparan kepada dek Anki (.apkg). Pratonton bahagian depan dan belakang setiap kad imbas dan muat turun dek secara setempat.",
+      },
+      nl: {
+        name: "CSV naar Anki converter",
+        description:
+          "Maak van een CSV-bestand of twee spreadsheetkolommen een Anki-deck (.apkg). Bekijk de voor- en achterkant van elke kaart en download het deck lokaal.",
+      },
+      no: {
+        name: "CSV til Anki",
+        description:
+          "Gjør en CSV-fil eller to regnearkkolonner om til en Anki-kortstokk (.apkg). Se forsiden og baksiden av hvert kort og last ned kortstokken lokalt.",
+      },
+      pl: {
+        name: "Konwerter CSV na Anki",
+        description:
+          "Zamień plik CSV lub dwie kolumny arkusza w talię Anki (.apkg). Podejrzyj przód i tył każdej fiszki i pobierz talię lokalnie.",
+      },
+      pt: {
+        name: "Conversor de CSV para Anki",
+        description:
+          "Transforme um CSV ou duas colunas de planilha em um baralho Anki (.apkg). Veja frente e verso de cada cartão e baixe o baralho localmente.",
+      },
+      ru: {
+        name: "CSV в Anki",
+        description:
+          "Преобразуйте файл CSV или два столбца таблицы в колоду Anki (.apkg). Просмотрите лицевую и обратную стороны карточек и скачайте колоду локально.",
+      },
+      sv: {
+        name: "CSV till Anki",
+        description:
+          "Gör en CSV-fil eller två kalkylbladskolumner till en Anki-kortlek (.apkg). Förhandsgranska varje korts fram- och baksida och ladda ner kortleken lokalt.",
+      },
+      th: {
+        name: "แปลง CSV เป็น Anki",
+        description:
+          "เปลี่ยนไฟล์ CSV หรือสเปรดชีตสองคอลัมน์เป็นสำรับ Anki (.apkg) ดูตัวอย่างด้านหน้าและด้านหลังของบัตร แล้วดาวน์โหลดสำรับลงอุปกรณ์",
+      },
+      tr: {
+        name: "CSV’den Anki’ye Dönüştürücü",
+        description:
+          "Bir CSV dosyasını veya iki tablo sütununu Anki destesine (.apkg) dönüştürün. Her kartın önünü ve arkasını önizleyip desteyi yerel olarak indirin.",
+      },
+      vi: {
+        name: "Chuyển CSV sang Anki",
+        description:
+          "Biến tệp CSV hoặc hai cột bảng tính thành bộ thẻ Anki (.apkg). Xem trước mặt trước và mặt sau rồi tải bộ thẻ về thiết bị.",
+      },
+      "zh-CN": {
+        name: "CSV 转 Anki 转换器",
+        description:
+          "将 CSV 文件或两列电子表格数据转换为 Anki 牌组（.apkg）。预览每张卡片的正反面，在本地下载牌组。",
+      },
+      "zh-TW": {
+        name: "CSV 轉 Anki 轉換器",
+        description:
+          "將 CSV 檔案或兩欄試算表資料轉換為 Anki 牌組（.apkg）。預覽每張卡片的正反面，在本機下載牌組。",
+      },
+    },
+    relatedGroups: ["spreadsheet-data"],
+    relatedTools: [
+      "flashcard-maker",
+      "printable-flashcard-maker",
+      "csv-editor",
+      "spreadsheet-data-export",
+    ],
+  },
+  {
     slug: "csv-to-gpx-converter",
     category: "geo",
     secondaryCategories: ["spreadsheet"],
@@ -262943,6 +263083,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "spreadsheet-data-export",
       "flashcard-maker",
       "csv-to-text-template",
+    ],
+  },
+  "csv-to-anki-converter": {
+    slug: "csv-to-anki-converter",
+    category: "spreadsheet",
+    secondaryCategories: ["text"],
+    icon: "layers",
+    tags: [
+      "CSV to Anki",
+      "APKG",
+      "Anki deck",
+      "flashcards",
+      "Excel to Anki",
+      "TSV",
+      "vocabulary",
+      "spaced repetition",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل CSV إلى Anki",
+        description:
+          "حوّل ملف CSV أو عمودين من جدول بيانات إلى رزمة Anki بامتداد ‎.apkg‎. عاين وجهي كل بطاقة ونزّل الرزمة محليًا.",
+      },
+      de: {
+        name: "CSV in Anki umwandeln",
+        description:
+          "Erstelle aus einer CSV-Datei oder zwei Tabellenspalten ein Anki-Stapelpaket (.apkg). Prüfe Vorder- und Rückseite jeder Lernkarte und lade den Stapel lokal herunter.",
+      },
+      en: {
+        name: "CSV to Anki Converter",
+        description:
+          "Turn a CSV file or two spreadsheet columns into an Anki deck (.apkg). Preview the front and back of each flashcard and download the deck locally.",
+      },
+      es: {
+        name: "Convertidor de CSV a Anki",
+        description:
+          "Convierte un CSV o dos columnas de una hoja de cálculo en un mazo de Anki (.apkg). Previsualiza el anverso y reverso de cada tarjeta y descarga el mazo localmente.",
+      },
+      fr: {
+        name: "Convertisseur CSV vers Anki",
+        description:
+          "Transformez un CSV ou deux colonnes de tableur en paquet Anki (.apkg). Prévisualisez le recto et le verso de chaque carte et téléchargez le paquet localement.",
+      },
+      he: {
+        name: "המרת CSV לחפיסת Anki",
+        description:
+          "המרת קובץ CSV או שתי עמודות גיליון לחפיסת Anki ‏(.apkg). הציגו את חזית וגב כל כרטיס והורידו את החפיסה מקומית.",
+      },
+      hi: {
+        name: "CSV से Anki कन्वर्टर",
+        description:
+          "CSV फ़ाइल या स्प्रेडशीट के दो कॉलम से Anki डेक (.apkg) बनाएं। हर फ़्लैशकार्ड का अगला और पिछला भाग देखें और डेक स्थानीय रूप से डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter CSV ke Anki",
+        description:
+          "Ubah berkas CSV atau dua kolom spreadsheet menjadi dek Anki (.apkg). Pratinjau sisi depan dan belakang setiap kartu lalu unduh dek secara lokal.",
+      },
+      it: {
+        name: "Convertitore da CSV ad Anki",
+        description:
+          "Trasforma un CSV o due colonne di un foglio di calcolo in un mazzo Anki (.apkg). Visualizza fronte e retro di ogni scheda e scarica il mazzo in locale.",
+      },
+      ja: {
+        name: "CSVからAnkiへの変換",
+        description:
+          "CSVファイルや表計算の2列からAnkiデッキ（.apkg）を作成します。カードの表と裏をプレビューし、デッキを端末にダウンロードできます。",
+      },
+      ko: {
+        name: "CSV를 Anki로 변환",
+        description:
+          "CSV 파일이나 스프레드시트의 두 열로 Anki 덱(.apkg)을 만드세요. 각 카드의 앞면과 뒷면을 미리 보고 덱을 기기에 다운로드합니다.",
+      },
+      ms: {
+        name: "Penukar CSV ke Anki",
+        description:
+          "Tukar fail CSV atau dua lajur hamparan kepada dek Anki (.apkg). Pratonton bahagian depan dan belakang setiap kad imbas dan muat turun dek secara setempat.",
+      },
+      nl: {
+        name: "CSV naar Anki converter",
+        description:
+          "Maak van een CSV-bestand of twee spreadsheetkolommen een Anki-deck (.apkg). Bekijk de voor- en achterkant van elke kaart en download het deck lokaal.",
+      },
+      no: {
+        name: "CSV til Anki",
+        description:
+          "Gjør en CSV-fil eller to regnearkkolonner om til en Anki-kortstokk (.apkg). Se forsiden og baksiden av hvert kort og last ned kortstokken lokalt.",
+      },
+      pl: {
+        name: "Konwerter CSV na Anki",
+        description:
+          "Zamień plik CSV lub dwie kolumny arkusza w talię Anki (.apkg). Podejrzyj przód i tył każdej fiszki i pobierz talię lokalnie.",
+      },
+      pt: {
+        name: "Conversor de CSV para Anki",
+        description:
+          "Transforme um CSV ou duas colunas de planilha em um baralho Anki (.apkg). Veja frente e verso de cada cartão e baixe o baralho localmente.",
+      },
+      ru: {
+        name: "CSV в Anki",
+        description:
+          "Преобразуйте файл CSV или два столбца таблицы в колоду Anki (.apkg). Просмотрите лицевую и обратную стороны карточек и скачайте колоду локально.",
+      },
+      sv: {
+        name: "CSV till Anki",
+        description:
+          "Gör en CSV-fil eller två kalkylbladskolumner till en Anki-kortlek (.apkg). Förhandsgranska varje korts fram- och baksida och ladda ner kortleken lokalt.",
+      },
+      th: {
+        name: "แปลง CSV เป็น Anki",
+        description:
+          "เปลี่ยนไฟล์ CSV หรือสเปรดชีตสองคอลัมน์เป็นสำรับ Anki (.apkg) ดูตัวอย่างด้านหน้าและด้านหลังของบัตร แล้วดาวน์โหลดสำรับลงอุปกรณ์",
+      },
+      tr: {
+        name: "CSV’den Anki’ye Dönüştürücü",
+        description:
+          "Bir CSV dosyasını veya iki tablo sütununu Anki destesine (.apkg) dönüştürün. Her kartın önünü ve arkasını önizleyip desteyi yerel olarak indirin.",
+      },
+      vi: {
+        name: "Chuyển CSV sang Anki",
+        description:
+          "Biến tệp CSV hoặc hai cột bảng tính thành bộ thẻ Anki (.apkg). Xem trước mặt trước và mặt sau rồi tải bộ thẻ về thiết bị.",
+      },
+      "zh-CN": {
+        name: "CSV 转 Anki 转换器",
+        description:
+          "将 CSV 文件或两列电子表格数据转换为 Anki 牌组（.apkg）。预览每张卡片的正反面，在本地下载牌组。",
+      },
+      "zh-TW": {
+        name: "CSV 轉 Anki 轉換器",
+        description:
+          "將 CSV 檔案或兩欄試算表資料轉換為 Anki 牌組（.apkg）。預覽每張卡片的正反面，在本機下載牌組。",
+      },
+    },
+    relatedGroups: ["spreadsheet-data"],
+    relatedTools: [
+      "flashcard-maker",
+      "printable-flashcard-maker",
+      "csv-editor",
+      "spreadsheet-data-export",
     ],
   },
   "csv-to-gpx-converter": {
