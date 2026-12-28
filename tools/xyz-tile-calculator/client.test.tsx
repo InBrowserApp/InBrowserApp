@@ -14,13 +14,14 @@ test("uses the projected midpoint and WGS84 bounds", () => {
     xyz: sample.tile,
     tms: "18/232798/158897",
     quadkey: "133002112303013330",
-    bounds: "139.6994018555, 35.6584120643, 139.7007751465, 35.6595278649",
+    bounds:
+      "139.69940185546875, 35.65841206428203, 139.70077514648438, 35.65952786487721",
   })
   expect(calculate("0/0/0")).toEqual({
     xyz: "0/0/0",
     tms: "0/0/0",
     center: "0, 0",
-    bounds: "-180, -85.0511287798, 180, 85.0511287798",
+    bounds: "-180, -85.05112877980659, 180, 85.05112877980659",
     quadkey: "",
     clipped: false,
   })
@@ -85,4 +86,19 @@ test("copies exact tile identifiers, validates both modes and clears stale value
   expect(document.activeElement).toBe(screen.getByRole("textbox"))
   click(m.example)
   screen.getByText(sample.tile)
+})
+test("round-trips northwest corners without rounding into adjacent tiles", () => {
+  for (const tile of [
+    sample.tile,
+    "20/300001/500001",
+    "24/0/0",
+    "24/8388607/8388608",
+  ]) {
+    const result = calculate(tile)
+    if (!result || typeof result === "string") throw Error()
+    const [west, , , north] = result.bounds.split(", ")
+    expect(calculate(north + ", " + west, Number(tile.split("/")[0]))).toEqual(
+      result
+    )
+  }
 })

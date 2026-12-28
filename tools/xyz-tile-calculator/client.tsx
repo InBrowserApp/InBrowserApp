@@ -96,7 +96,7 @@ export default function XyzTileCalculator({
             onClick={() => {
               update(sample[mode])
               if (point) setZoom(18)
-              input.current?.select()
+              queueMicrotask(() => input.current?.select())
             }}
           >
             <BookOpen />
@@ -115,12 +115,12 @@ export default function XyzTileCalculator({
           </Button>
         </div>
       </section>
-      <section className={panel}>
+      <section hidden={!!error} className={panel}>
         <p
           role="status"
           className={result ? "sr-only" : "text-sm text-muted-foreground"}
         >
-          {result ? m.xyz + " " + result.xyz : m.empty}
+          {result ? m.xyz + " " + result.xyz : answer === null ? m.empty : null}
         </p>
         {result && (
           <>

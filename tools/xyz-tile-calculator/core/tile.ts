@@ -8,10 +8,6 @@ const latitude = (fraction: number) =>
   (Math.atan(Math.sinh(Math.PI * (1 - 2 * fraction))) * 180) / Math.PI
 const longitude = (fraction: number) => fraction * 360 - 180
 const edge = latitude(0)
-const format = new Intl.NumberFormat("en", {
-  useGrouping: false,
-  maximumFractionDigits: 10,
-}).format
 function describe(x: number, y: number, z: number, clipped = false) {
   const n = 2 ** z
   let quadkey = ""
@@ -22,17 +18,13 @@ function describe(x: number, y: number, z: number, clipped = false) {
     tms: [z, x, n - 1 - y].join("/"),
     quadkey,
     clipped,
-    center: [latitude((y + 0.5) / n), longitude((x + 0.5) / n)]
-      .map(format)
-      .join(", "),
+    center: [latitude((y + 0.5) / n), longitude((x + 0.5) / n)].join(", "),
     bounds: [
       longitude(x / n),
       latitude((y + 1) / n),
       longitude((x + 1) / n),
       latitude(y / n),
-    ]
-      .map(format)
-      .join(", "),
+    ].join(", "),
   }
 }
 export function calculate(raw: string, zoom?: number) {
