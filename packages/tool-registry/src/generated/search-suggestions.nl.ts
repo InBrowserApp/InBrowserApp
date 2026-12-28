@@ -1814,6 +1814,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Fietsvermogen en snelheid berekenen",
+    slug: "cycling-power-calculator",
+  },
+  {
+    category: "math",
     name: "Fietsvermogenszones berekenen",
     slug: "cycling-power-zone-calculator",
   },

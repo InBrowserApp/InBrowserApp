@@ -1814,6 +1814,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Radleistung und Tempo berechnen",
+    slug: "cycling-power-calculator",
+  },
+  {
+    category: "math",
     name: "Leistungszonen-Rechner fürs Radfahren",
     slug: "cycling-power-zone-calculator",
   },

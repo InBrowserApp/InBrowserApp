@@ -1814,6 +1814,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator mocy i prędkości roweru",
+    slug: "cycling-power-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator kolarskich stref mocy",
     slug: "cycling-power-zone-calculator",
   },

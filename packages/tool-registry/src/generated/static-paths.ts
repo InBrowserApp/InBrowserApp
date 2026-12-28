@@ -33306,6 +33306,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "cycling-power-calculator",
+    language: "ar",
+  },
+  {
+    slug: "cycling-power-calculator",
+    language: "de",
+  },
+  {
+    slug: "cycling-power-calculator",
+    language: "en",
+  },
+  {
+    slug: "cycling-power-calculator",
+    language: "es",
+  },
+  {
+    slug: "cycling-power-calculator",
+    language: "fr",
+  },
+  {
+    slug: "cycling-power-calculator",
+    language: "he",
+  },
+  {
+    slug: "cycling-power-calculator",
+    language: "hi",
+  },
+  {
+    slug: "cycling-power-calculator",
+    language: "id",
+  },
+  {
+    slug: "cycling-power-calculator",
+    language: "it",
+  },
+  {
+    slug: "cycling-power-calculator",
+    language: "ja",
+  },
+  {
+    slug: "cycling-power-calculator",
+    language: "ko",
+  },
+  {
+    slug: "cycling-power-calculator",
+    language: "ms",
+  },
+  {
+    slug: "cycling-power-calculator",
+    language: "nl",
+  },
+  {
+    slug: "cycling-power-calculator",
+    language: "no",
+  },
+  {
+    slug: "cycling-power-calculator",
+    language: "pl",
+  },
+  {
+    slug: "cycling-power-calculator",
+    language: "pt",
+  },
+  {
+    slug: "cycling-power-calculator",
+    language: "ru",
+  },
+  {
+    slug: "cycling-power-calculator",
+    language: "sv",
+  },
+  {
+    slug: "cycling-power-calculator",
+    language: "th",
+  },
+  {
+    slug: "cycling-power-calculator",
+    language: "tr",
+  },
+  {
+    slug: "cycling-power-calculator",
+    language: "vi",
+  },
+  {
+    slug: "cycling-power-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "cycling-power-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "cycling-power-zone-calculator",
     language: "ar",
   },

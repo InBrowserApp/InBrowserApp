@@ -369,6 +369,7 @@
     "@tool/customer-churn-rate-calculator": "workspace:*",
     "@tool/customer-lifetime-value-calculator": "workspace:*",
     "@tool/cut-list-optimizer": "workspace:*",
+    "@tool/cycling-power-calculator": "workspace:*",
     "@tool/cycling-power-zone-calculator": "workspace:*",
     "@tool/cycling-tss-calculator": "workspace:*",
     "@tool/darts-scorer": "workspace:*",

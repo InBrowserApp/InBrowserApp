@@ -1814,6 +1814,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calculateur de puissance et vitesse à vélo",
+    slug: "cycling-power-calculator",
+  },
+  {
+    category: "math",
     name: "Calculateur de zones de puissance à vélo",
     slug: "cycling-power-zone-calculator",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore di potenza e velocità in bici",
+  "description": "Stima i watt necessari per mantenere una velocità in bici o ricava la velocità dalla potenza. Regola peso, pendenza, vento contrario e resistenze."
+}

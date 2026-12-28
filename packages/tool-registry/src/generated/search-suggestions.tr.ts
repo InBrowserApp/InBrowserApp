@@ -1814,6 +1814,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Bisiklet Güç ve Hız Hesaplayıcı",
+    slug: "cycling-power-calculator",
+  },
+  {
+    category: "math",
     name: "Bisiklet Güç Bölgesi Hesaplayıcı",
     slug: "cycling-power-zone-calculator",
   },

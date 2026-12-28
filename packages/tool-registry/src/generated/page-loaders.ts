@@ -490,6 +490,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "customer-lifetime-value-calculator": () =>
     import("@tool/customer-lifetime-value-calculator/page"),
   "cut-list-optimizer": () => import("@tool/cut-list-optimizer/page"),
+  "cycling-power-calculator": () =>
+    import("@tool/cycling-power-calculator/page"),
   "cycling-power-zone-calculator": () =>
     import("@tool/cycling-power-zone-calculator/page"),
   "cycling-tss-calculator": () => import("@tool/cycling-tss-calculator/page"),
