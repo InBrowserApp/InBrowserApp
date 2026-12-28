@@ -1018,6 +1018,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "json-to-typescript-zod": () => import("@tool/json-to-typescript-zod/page"),
   "json-to-xml-converter": () => import("@tool/json-to-xml-converter/page"),
   "json-to-yaml-converter": () => import("@tool/json-to-yaml-converter/page"),
+  "json-translation-checker": () =>
+    import("@tool/json-translation-checker/page"),
   "jsonl-to-csv-converter": () => import("@tool/jsonl-to-csv-converter/page"),
   "jsonl-viewer": () => import("@tool/jsonl-viewer/page"),
   "jsonpath-tester": () => import("@tool/jsonpath-tester/page"),

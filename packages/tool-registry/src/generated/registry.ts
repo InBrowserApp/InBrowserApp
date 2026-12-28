@@ -105442,6 +105442,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["yaml-to-json-converter", "json-formatter"],
   },
   {
+    slug: "json-translation-checker",
+    category: "developer",
+    secondaryCategories: ["json"],
+    icon: "languages",
+    tags: [
+      "JSON translation checker",
+      "i18n",
+      "localization",
+      "missing translation keys",
+      "locale files",
+      "placeholders",
+      "i18next",
+    ],
+    locales: {
+      ar: {
+        name: "مدقق ترجمة JSON",
+        description:
+          "قارن ملفي لغة JSON لاكتشاف المفاتيح المفقودة أو الإضافية والترجمات الفارغة وتغييرات النوع واختلاف العناصر النائبة. افحص ملفات i18n محليًا في المتصفح.",
+      },
+      de: {
+        name: "JSON-Übersetzungsprüfung",
+        description:
+          "Vergleiche zwei JSON-Sprachdateien auf fehlende oder zusätzliche Schlüssel, leere Übersetzungen, Typänderungen und abweichende Platzhalter. Prüfe deine i18n-Dateien lokal im Browser.",
+      },
+      en: {
+        name: "JSON Translation Checker",
+        description:
+          "Compare two JSON locale files for missing or extra keys, blank translations, type changes and mismatched placeholders. Check your i18n files locally in the browser.",
+      },
+      es: {
+        name: "Comprobador de traducciones JSON",
+        description:
+          "Compara dos archivos de idioma JSON para detectar claves ausentes o adicionales, traducciones vacías, cambios de tipo y marcadores de posición diferentes. Comprueba tus archivos i18n localmente en el navegador.",
+      },
+      fr: {
+        name: "Vérificateur de traductions JSON",
+        description:
+          "Comparez deux fichiers de langue JSON pour repérer les clés manquantes ou supplémentaires, les traductions vides, les changements de type et les espaces réservés différents. Vérifiez vos fichiers i18n localement dans le navigateur.",
+      },
+      he: {
+        name: "בודק תרגום JSON",
+        description:
+          "השוואת שני קובצי שפה בפורמט JSON לאיתור מפתחות חסרים או נוספים, תרגומים ריקים, שינויי סוג והבדלים במצייני מקום. בדיקת קובצי i18n מקומית בדפדפן.",
+      },
+      hi: {
+        name: "JSON अनुवाद जाँचकर्ता",
+        description:
+          "दो JSON भाषा फ़ाइलों में गुम या अतिरिक्त कुंजियों, खाली अनुवादों, प्रकार में बदलाव और प्लेसहोल्डर के अंतर की तुलना करें। i18n फ़ाइलें ब्राउज़र में स्थानीय रूप से जाँचें।",
+      },
+      id: {
+        name: "Pemeriksa Terjemahan JSON",
+        description:
+          "Bandingkan dua file bahasa JSON untuk menemukan kunci yang hilang atau tambahan, terjemahan kosong, perubahan tipe, dan placeholder yang tidak cocok. Periksa file i18n secara lokal di browser.",
+      },
+      it: {
+        name: "Verifica traduzioni JSON",
+        description:
+          "Confronta due file di lingua JSON per trovare chiavi mancanti o aggiuntive, traduzioni vuote, modifiche di tipo e segnaposto diversi. Controlla i file i18n localmente nel browser.",
+      },
+      ja: {
+        name: "JSON翻訳チェッカー",
+        description:
+          "2つのJSON言語ファイルを比較し、不足や余分なキー、空の翻訳、型の変更、プレースホルダーの不一致を検出します。i18nファイルをブラウザー内でチェックできます。",
+      },
+      ko: {
+        name: "JSON 번역 검사기",
+        description:
+          "두 JSON 언어 파일을 비교하여 누락되거나 추가된 키, 빈 번역, 유형 변경 및 일치하지 않는 자리 표시자를 찾습니다. 브라우저에서 i18n 파일을 로컬로 검사합니다.",
+      },
+      ms: {
+        name: "Penyemak Terjemahan JSON",
+        description:
+          "Bandingkan dua fail bahasa JSON untuk mencari kunci yang tiada atau tambahan, terjemahan kosong, perubahan jenis dan pemegang tempat yang tidak sepadan. Semak fail i18n secara setempat dalam pelayar.",
+      },
+      nl: {
+        name: "JSON-vertalingen controleren",
+        description:
+          "Vergelijk twee JSON-taalbestanden op ontbrekende of extra sleutels, lege vertalingen, typewijzigingen en afwijkende plaatsaanduidingen. Controleer je i18n-bestanden lokaal in de browser.",
+      },
+      no: {
+        name: "Kontroll av JSON-oversettelser",
+        description:
+          "Sammenlign to JSON-språkfiler for manglende eller ekstra nøkler, tomme oversettelser, typeendringer og ulike plassholdere. Kontroller i18n-filene lokalt i nettleseren.",
+      },
+      pl: {
+        name: "Sprawdzanie tłumaczeń JSON",
+        description:
+          "Porównaj dwa pliki językowe JSON pod kątem brakujących i nadmiarowych kluczy, pustych tłumaczeń, zmian typu i różnic w symbolach zastępczych. Sprawdzaj pliki i18n lokalnie w przeglądarce.",
+      },
+      pt: {
+        name: "Verificador de traduções JSON",
+        description:
+          "Compare dois arquivos de idioma JSON para identificar chaves ausentes ou extras, traduções em branco, alterações de tipo e espaços reservados diferentes. Verifique seus arquivos i18n localmente no navegador.",
+      },
+      ru: {
+        name: "Проверка переводов JSON",
+        description:
+          "Сравните два языковых файла JSON и найдите отсутствующие и лишние ключи, пустые переводы, изменения типов и различия заполнителей. Проверяйте файлы i18n локально в браузере.",
+      },
+      sv: {
+        name: "Kontrollera JSON-översättningar",
+        description:
+          "Jämför två JSON-språkfiler för att hitta saknade eller extra nycklar, tomma översättningar, typändringar och olika platshållare. Kontrollera dina i18n-filer lokalt i webbläsaren.",
+      },
+      th: {
+        name: "เครื่องมือตรวจสอบคำแปล JSON",
+        description:
+          "เปรียบเทียบไฟล์ภาษา JSON สองไฟล์เพื่อหาคีย์ที่ขาดหรือเกิน คำแปลว่าง ชนิดข้อมูลที่เปลี่ยน และตัวแทนข้อความที่ไม่ตรงกัน ตรวจสอบไฟล์ i18n ในเบราว์เซอร์ของคุณ",
+      },
+      tr: {
+        name: "JSON Çeviri Denetleyicisi",
+        description:
+          "İki JSON dil dosyasını eksik veya fazla anahtarlar, boş çeviriler, tür değişiklikleri ve yer tutucu farklılıkları için karşılaştırın. i18n dosyalarını tarayıcıda yerel olarak kontrol edin.",
+      },
+      vi: {
+        name: "Trình kiểm tra bản dịch JSON",
+        description:
+          "So sánh hai tệp ngôn ngữ JSON để tìm khóa thiếu hoặc thừa, bản dịch trống, thay đổi kiểu và phần giữ chỗ không khớp. Kiểm tra tệp i18n ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "JSON 翻译检查器",
+        description:
+          "比较两个 JSON 语言文件，查找缺失或多余的键、空白译文、类型变化和不匹配的占位符。在浏览器中本地检查 i18n 文件。",
+      },
+      "zh-TW": {
+        name: "JSON 翻譯檢查器",
+        description:
+          "比較兩個 JSON 語系檔案，找出缺少或多餘的鍵、空白譯文、類型變更及不相符的預留位置。在瀏覽器中本機檢查 i18n 檔案。",
+      },
+    },
+    relatedGroups: ["localization-files"],
+    relatedTools: [
+      "xliff-po-translation-checker",
+      "json-diff-path",
+      "json-key-sorter",
+    ],
+  },
+  {
     slug: "jsonl-to-csv-converter",
     category: "json",
     secondaryCategories: ["spreadsheet"],
@@ -323789,6 +323927,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["json-yaml"],
     relatedTools: ["yaml-to-json-converter", "json-formatter"],
+  },
+  "json-translation-checker": {
+    slug: "json-translation-checker",
+    category: "developer",
+    secondaryCategories: ["json"],
+    icon: "languages",
+    tags: [
+      "JSON translation checker",
+      "i18n",
+      "localization",
+      "missing translation keys",
+      "locale files",
+      "placeholders",
+      "i18next",
+    ],
+    locales: {
+      ar: {
+        name: "مدقق ترجمة JSON",
+        description:
+          "قارن ملفي لغة JSON لاكتشاف المفاتيح المفقودة أو الإضافية والترجمات الفارغة وتغييرات النوع واختلاف العناصر النائبة. افحص ملفات i18n محليًا في المتصفح.",
+      },
+      de: {
+        name: "JSON-Übersetzungsprüfung",
+        description:
+          "Vergleiche zwei JSON-Sprachdateien auf fehlende oder zusätzliche Schlüssel, leere Übersetzungen, Typänderungen und abweichende Platzhalter. Prüfe deine i18n-Dateien lokal im Browser.",
+      },
+      en: {
+        name: "JSON Translation Checker",
+        description:
+          "Compare two JSON locale files for missing or extra keys, blank translations, type changes and mismatched placeholders. Check your i18n files locally in the browser.",
+      },
+      es: {
+        name: "Comprobador de traducciones JSON",
+        description:
+          "Compara dos archivos de idioma JSON para detectar claves ausentes o adicionales, traducciones vacías, cambios de tipo y marcadores de posición diferentes. Comprueba tus archivos i18n localmente en el navegador.",
+      },
+      fr: {
+        name: "Vérificateur de traductions JSON",
+        description:
+          "Comparez deux fichiers de langue JSON pour repérer les clés manquantes ou supplémentaires, les traductions vides, les changements de type et les espaces réservés différents. Vérifiez vos fichiers i18n localement dans le navigateur.",
+      },
+      he: {
+        name: "בודק תרגום JSON",
+        description:
+          "השוואת שני קובצי שפה בפורמט JSON לאיתור מפתחות חסרים או נוספים, תרגומים ריקים, שינויי סוג והבדלים במצייני מקום. בדיקת קובצי i18n מקומית בדפדפן.",
+      },
+      hi: {
+        name: "JSON अनुवाद जाँचकर्ता",
+        description:
+          "दो JSON भाषा फ़ाइलों में गुम या अतिरिक्त कुंजियों, खाली अनुवादों, प्रकार में बदलाव और प्लेसहोल्डर के अंतर की तुलना करें। i18n फ़ाइलें ब्राउज़र में स्थानीय रूप से जाँचें।",
+      },
+      id: {
+        name: "Pemeriksa Terjemahan JSON",
+        description:
+          "Bandingkan dua file bahasa JSON untuk menemukan kunci yang hilang atau tambahan, terjemahan kosong, perubahan tipe, dan placeholder yang tidak cocok. Periksa file i18n secara lokal di browser.",
+      },
+      it: {
+        name: "Verifica traduzioni JSON",
+        description:
+          "Confronta due file di lingua JSON per trovare chiavi mancanti o aggiuntive, traduzioni vuote, modifiche di tipo e segnaposto diversi. Controlla i file i18n localmente nel browser.",
+      },
+      ja: {
+        name: "JSON翻訳チェッカー",
+        description:
+          "2つのJSON言語ファイルを比較し、不足や余分なキー、空の翻訳、型の変更、プレースホルダーの不一致を検出します。i18nファイルをブラウザー内でチェックできます。",
+      },
+      ko: {
+        name: "JSON 번역 검사기",
+        description:
+          "두 JSON 언어 파일을 비교하여 누락되거나 추가된 키, 빈 번역, 유형 변경 및 일치하지 않는 자리 표시자를 찾습니다. 브라우저에서 i18n 파일을 로컬로 검사합니다.",
+      },
+      ms: {
+        name: "Penyemak Terjemahan JSON",
+        description:
+          "Bandingkan dua fail bahasa JSON untuk mencari kunci yang tiada atau tambahan, terjemahan kosong, perubahan jenis dan pemegang tempat yang tidak sepadan. Semak fail i18n secara setempat dalam pelayar.",
+      },
+      nl: {
+        name: "JSON-vertalingen controleren",
+        description:
+          "Vergelijk twee JSON-taalbestanden op ontbrekende of extra sleutels, lege vertalingen, typewijzigingen en afwijkende plaatsaanduidingen. Controleer je i18n-bestanden lokaal in de browser.",
+      },
+      no: {
+        name: "Kontroll av JSON-oversettelser",
+        description:
+          "Sammenlign to JSON-språkfiler for manglende eller ekstra nøkler, tomme oversettelser, typeendringer og ulike plassholdere. Kontroller i18n-filene lokalt i nettleseren.",
+      },
+      pl: {
+        name: "Sprawdzanie tłumaczeń JSON",
+        description:
+          "Porównaj dwa pliki językowe JSON pod kątem brakujących i nadmiarowych kluczy, pustych tłumaczeń, zmian typu i różnic w symbolach zastępczych. Sprawdzaj pliki i18n lokalnie w przeglądarce.",
+      },
+      pt: {
+        name: "Verificador de traduções JSON",
+        description:
+          "Compare dois arquivos de idioma JSON para identificar chaves ausentes ou extras, traduções em branco, alterações de tipo e espaços reservados diferentes. Verifique seus arquivos i18n localmente no navegador.",
+      },
+      ru: {
+        name: "Проверка переводов JSON",
+        description:
+          "Сравните два языковых файла JSON и найдите отсутствующие и лишние ключи, пустые переводы, изменения типов и различия заполнителей. Проверяйте файлы i18n локально в браузере.",
+      },
+      sv: {
+        name: "Kontrollera JSON-översättningar",
+        description:
+          "Jämför två JSON-språkfiler för att hitta saknade eller extra nycklar, tomma översättningar, typändringar och olika platshållare. Kontrollera dina i18n-filer lokalt i webbläsaren.",
+      },
+      th: {
+        name: "เครื่องมือตรวจสอบคำแปล JSON",
+        description:
+          "เปรียบเทียบไฟล์ภาษา JSON สองไฟล์เพื่อหาคีย์ที่ขาดหรือเกิน คำแปลว่าง ชนิดข้อมูลที่เปลี่ยน และตัวแทนข้อความที่ไม่ตรงกัน ตรวจสอบไฟล์ i18n ในเบราว์เซอร์ของคุณ",
+      },
+      tr: {
+        name: "JSON Çeviri Denetleyicisi",
+        description:
+          "İki JSON dil dosyasını eksik veya fazla anahtarlar, boş çeviriler, tür değişiklikleri ve yer tutucu farklılıkları için karşılaştırın. i18n dosyalarını tarayıcıda yerel olarak kontrol edin.",
+      },
+      vi: {
+        name: "Trình kiểm tra bản dịch JSON",
+        description:
+          "So sánh hai tệp ngôn ngữ JSON để tìm khóa thiếu hoặc thừa, bản dịch trống, thay đổi kiểu và phần giữ chỗ không khớp. Kiểm tra tệp i18n ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "JSON 翻译检查器",
+        description:
+          "比较两个 JSON 语言文件，查找缺失或多余的键、空白译文、类型变化和不匹配的占位符。在浏览器中本地检查 i18n 文件。",
+      },
+      "zh-TW": {
+        name: "JSON 翻譯檢查器",
+        description:
+          "比較兩個 JSON 語系檔案，找出缺少或多餘的鍵、空白譯文、類型變更及不相符的預留位置。在瀏覽器中本機檢查 i18n 檔案。",
+      },
+    },
+    relatedGroups: ["localization-files"],
+    relatedTools: [
+      "xliff-po-translation-checker",
+      "json-diff-path",
+      "json-key-sorter",
+    ],
   },
   "jsonl-to-csv-converter": {
     slug: "jsonl-to-csv-converter",
