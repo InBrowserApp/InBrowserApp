@@ -118,3 +118,21 @@ it("keeps independent sources and copies only completed rows", async () => {
   expect(tg.value).toBe("1.69")
   expect(field(m.ldl + " · mg/dL").value).toBe("120")
 })
+
+it("keeps only real readings after editing an example and isolates RTL measurements", async () => {
+  const writeText = vi.fn().mockResolvedValue(undefined)
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<CholesterolConverter lang="ar" messages={m} />)
+  const fields = screen.getAllByRole<HTMLInputElement>("textbox")
+  fireEvent.change(fields[0]!, { target: { value: " " } })
+  fireEvent.click(screen.getByText(m.example))
+  fireEvent.change(fields[7]!, { target: { value: "١٫٦٩٣٥" } })
+  expect(fields.slice(0, 6).every((f) => f.value === "")).toBe(true)
+  fireEvent.click(screen.getByText(m.copy))
+  expect(writeText).toHaveBeenCalledWith(
+    "Triglycerides · \u2066" +
+      (150).toLocaleString("ar") +
+      " mg/dL\u2069 · \u2066١٫٦٩٣٥ mmol/L\u2069"
+  )
+  await screen.findByText(m.copied)
+})

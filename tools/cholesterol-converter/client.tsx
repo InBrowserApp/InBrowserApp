@@ -9,6 +9,13 @@ import type english from "./messages/en.json"
 export type Messages = typeof english
 type Panel = Partial<Record<Test, Reading>>
 
+const example: Panel = {
+  total: { source: "mg/dL", raw: "200" },
+  ldl: { source: "mg/dL", raw: "120" },
+  hdl: { source: "mg/dL", raw: "50" },
+  tg: { source: "mg/dL", raw: "150" },
+}
+
 export default function CholesterolConverter({
   lang,
   messages: m,
@@ -26,31 +33,26 @@ export default function CholesterolConverter({
     const result = reading && convert(test, reading, lang)
     return { test, reading, result } as const
   })
-  const empty = rows.every(({ reading }) => !reading?.raw)
+  const empty = rows.every(({ result }) => result === undefined)
   const invalid = rows.some(({ result }) => result === "invalid")
+  function measurement(value: string, unit: string) {
+    const text = value.trim() + " " + unit
+    return lang === "ar" || lang === "he" ? "\u2066" + text + "\u2069" : text
+  }
   const copy = rows
     .flatMap(({ test, result }) =>
       result && result !== "invalid"
         ? [
             m[test] +
               " · " +
-              units.map((u) => result[u].trim() + " " + u).join(" · "),
+              units.map((u) => measurement(result[u], u)).join(" · "),
           ]
         : []
     )
     .join("\n")
 
   function replace() {
-    setPanel(
-      empty
-        ? {
-            total: { source: "mg/dL", raw: "200" },
-            ldl: { source: "mg/dL", raw: "120" },
-            hdl: { source: "mg/dL", raw: "50" },
-            tg: { source: "mg/dL", raw: "150" },
-          }
-        : {}
-    )
+    setPanel(empty ? example : {})
     first.current?.focus()
     if (empty) queueMicrotask(() => first.current?.select())
   }
@@ -116,7 +118,7 @@ export default function CholesterolConverter({
                   onFocus={(e) => e.currentTarget.select()}
                   onChange={(e) =>
                     setPanel({
-                      ...panel,
+                      ...(panel === example ? {} : panel),
                       [test]: {
                         source: unit,
                         raw: e.target.value.replace(/\p{Bidi_Control}/gu, ""),
@@ -127,6 +129,15 @@ export default function CholesterolConverter({
               </label>
             )
           })}
+          <span className="sr-only" role="status">
+            {result &&
+              result !== "invalid" &&
+              units.map((unit) =>
+                unit === reading?.source
+                  ? null
+                  : measurement(result[unit], unit)
+              )}
+          </span>
           {result === "invalid" && (
             <p
               id={id + test}
@@ -139,9 +150,6 @@ export default function CholesterolConverter({
         </div>
       ))}
       <p className="text-sm text-muted-foreground">{m.note}</p>
-      <span className="sr-only" role="status">
-        {copy}
-      </span>
       <ToolCopyButton
         className="h-auto min-h-11 max-w-full whitespace-normal sm:justify-self-start"
         variant="default"
