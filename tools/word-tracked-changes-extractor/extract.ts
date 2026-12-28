@@ -42,11 +42,17 @@ function collect(root: Element, part: string, add: (change: Change) => void) {
   let number = 0
   function visit(el: Element, paragraph: number, current?: Change) {
     if (
-      el.localName === "Fallback" &&
       el.namespaceURI ===
-        "http://schemas.openxmlformats.org/markup-compatibility/2006"
-    )
-      return
+      "http://schemas.openxmlformats.org/markup-compatibility/2006"
+    ) {
+      if (el.localName === "Fallback") return
+      if (el.localName === "AlternateContent") {
+        const branch = el.firstElementChild
+        if (branch)
+          for (const child of branch.children) visit(child, paragraph, current)
+        return
+      }
+    }
     if (el.namespaceURI === ns) {
       const kind = el.localName
       switch (kind) {
@@ -78,10 +84,16 @@ function collect(root: Element, part: string, add: (change: Change) => void) {
         case "delText":
           if (current) current.text += el.textContent
           return
+        case "noBreakHyphen":
+          if (current) current.text += "\u2011"
+          return
+        case "ptab":
         case "tab":
+          if (current) current.text += "\t"
+          return
         case "br":
         case "cr":
-          if (current) current.text += kind === "tab" ? "\t" : "\n"
+          if (current) current.text += "\n"
           return
       }
     }

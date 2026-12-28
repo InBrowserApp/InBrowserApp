@@ -141,3 +141,20 @@ test("supports alternate prefixes and strict OOXML namespaces", async () => {
     { text: "Yes", author: "Dana", paragraph: 1 },
   ])
 })
+test("counts one compatibility branch and preserves positional tabs and nonbreaking hyphens", async () => {
+  const p =
+    "<w:p><w:ins><w:r><w:t>pre</w:t><w:noBreakHyphen/><w:t>sale</w:t><w:ptab/><w:t>45</w:t></w:r></w:ins></w:p>"
+  const xml = body(
+    '<mc:AlternateContent xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"><mc:Choice>' +
+      p +
+      "</mc:Choice><mc:Choice>" +
+      p +
+      "</mc:Choice><mc:Fallback>" +
+      p +
+      "</mc:Fallback></mc:AlternateContent><w:p><w:ins><w:r><w:noBreakHyphen/></w:r></w:ins></w:p>"
+  )
+  expect(await read({ ...parts, [main]: xml })).toMatchObject([
+    { text: "pre\u2011sale\t45", paragraph: 1 },
+    { text: "\u2011", paragraph: 2 },
+  ])
+})

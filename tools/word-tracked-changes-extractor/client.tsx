@@ -55,15 +55,6 @@ export default function Client({ lang, messages: m }: Props) {
       {!source && (
         <p className="text-center text-sm text-muted-foreground">{m.hint}</p>
       )}
-      {result && (typeof result === "string" || !result.length) && (
-        <Button
-          variant="outline"
-          className={button + " justify-self-center"}
-          onClick={clear}
-        >
-          {m.clear}
-        </Button>
-      )}
       {source &&
         (!result ? (
           <div className="flex flex-wrap items-center justify-center gap-3">
@@ -75,11 +66,20 @@ export default function Client({ lang, messages: m }: Props) {
               {m.cancel}
             </Button>
           </div>
-        ) : typeof result === "string" ? (
-          <p role="alert" className="text-sm text-destructive">
-            {m[result]}
-          </p>
-        ) : result.length ? (
+        ) : typeof result === "string" || !result.length ? (
+          <div className="grid justify-items-center gap-3 text-sm">
+            {typeof result === "string" ? (
+              <p role="alert" className="text-destructive">
+                {m[result]}
+              </p>
+            ) : (
+              <p role="status">{m.empty}</p>
+            )}
+            <Button variant="outline" className={button} onClick={clear}>
+              {m.clear}
+            </Button>
+          </div>
+        ) : (
           <List
             clear={clear}
             changes={result}
@@ -87,10 +87,6 @@ export default function Client({ lang, messages: m }: Props) {
             messages={m}
             lang={lang}
           />
-        ) : (
-          <p role="status" className="text-sm">
-            {m.empty}
-          </p>
         ))}
     </div>
   )
