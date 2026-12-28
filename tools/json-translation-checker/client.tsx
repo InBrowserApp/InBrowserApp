@@ -1,100 +1,260 @@
 import { useEffect, useId, useMemo, useState } from "react"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
-import { ToolOpenTextFile, useTextFileImport } from "@workspace/ui/components/tool/tool-open-text-file"
+import {
+  ToolOpenTextFile,
+  useTextFileImport,
+} from "@workspace/ui/components/tool/tool-open-text-file"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Textarea } from "@workspace/ui/components/ui/textarea"
 import { categories, compare, limit, parse, type Finding } from "./core/check"
 import type english from "./messages/en.json"
 
 export type Messages = typeof english
-const panel = "grid min-w-0 grid-cols-1 content-start gap-3 rounded-xl border bg-card p-4"
-const bar = "flex flex-wrap items-center gap-2 [&_button]:h-auto [&_button]:min-h-10 [&_button]:max-w-full [&_button]:whitespace-normal"
+const panel =
+  "grid min-w-0 grid-cols-1 content-start gap-3 rounded-xl border bg-card p-4"
+const bar =
+  "flex flex-wrap items-center gap-2 [&_button]:h-auto [&_button]:min-h-10 [&_button]:max-w-full [&_button]:whitespace-normal"
 const example = [
-  { greeting: "Hello, {{name}}!", menu: { save: "Save", close: "Close" }, items: "{count} items" },
-  { greeting: "Bonjour, {{nom}} !", menu: { close: "", back: "Retour" }, items: "{count} articles" },
+  {
+    greeting: "Hello, {{name}}!",
+    menu: { save: "Save", close: "Close" },
+    items: "{count} items",
+  },
+  {
+    greeting: "Bonjour, {{nom}} !",
+    menu: { close: "", back: "Retour" },
+    items: "{count} articles",
+  },
 ]
 
 async function decode(file: File) {
-  return new TextDecoder("utf-8",{fatal:true}).decode(await file.arrayBuffer())
+  return new TextDecoder("utf-8", { fatal: true }).decode(
+    await file.arrayBuffer()
+  )
 }
 
 function useEditor() {
-  const [text,setText] = useState("")
-  const [status,setStatus] = useState<"reading"|"large"|"fileError">()
+  const [text, setText] = useState("")
+  const [status, setStatus] = useState<
+    "reading" | "large" | "fileError" | "invalid"
+  >()
   const task = useTextFileImport(decode)
-  const parsed = useMemo(()=>parse(text),[text])
-  function edit(value:string) {
+  const parsed = useMemo(() => parse(text), [text])
+  function edit(value: string) {
     task.cancel()
     setStatus(undefined)
     setText(value)
   }
-  function open(file:File) {
-    if(file.size>limit) {
+  function open(file: File) {
+    if (file.size > limit) {
       task.cancel()
       setStatus("large")
       return
     }
     setStatus("reading")
-    void task.read(file,edit,()=>setStatus("fileError"))
+    void task.read(
+      file,
+      (value) => (value.trim() ? edit(value) : setStatus("invalid")),
+      () => setStatus("fileError")
+    )
   }
-  return { text,edit,open,issue:status??parsed.error,data:status?undefined:parsed.data }
+  return {
+    text,
+    edit,
+    open,
+    issue: status ?? parsed.error,
+    data: status ? undefined : parsed.data,
+  }
 }
 
-function Report({messages:m,rows}:{messages:Messages;rows:Finding[]}) {
-  const [filter,setFilter] = useState<"all"|Finding["category"]>("all")
-  const [count,setCount] = useState(50)
-  const groups = categories.map(key=>({key,count:rows.filter(r=>r.category===key).length})).filter(group=>group.count)
-  const active = groups.some(g=>g.key===filter)?filter:"all"
-  const visible = active==="all"?rows:rows.filter(r=>r.category===active)
-  const report = visible.map(r=>[r.path,m[r.category],r.detail].filter(Boolean).join("\t")).join("\n")
-  return <section className={panel}>
-    <div className={bar+" justify-between"}>
-      <h2 className="font-medium" aria-live="polite">{m.findings} · {rows.length}</h2>
-      <ToolCopyButton key={report} value={report} copyLabel={m.copy} copiedLabel={m.copied} failedLabel={m.failed}/>
-    </div>
-    <div className={bar}>
-      {[{key:"all" as const,count:rows.length},...groups].map(g=><Button key={g.key} size="sm" variant={active===g.key?"default":"outline"} aria-pressed={active===g.key} onClick={()=>{setFilter(g.key);setCount(50)}}>{m[g.key]} · {g.count}</Button>)}
-    </div>
-    <ul className="min-w-0 divide-y">
-      {visible.slice(0,count).map(r=><li key={r.path} className="grid min-w-0 gap-1 py-3 text-sm sm:grid-cols-[1fr_2fr]">
-        <span className="text-muted-foreground">{m[r.category]}</span>
-        <div className="grid min-w-0 gap-1" dir="ltr">
-          <code className="whitespace-pre-wrap select-all">{r.path}</code>
-          {r.detail&&<code className="text-muted-foreground">{r.detail}</code>}
-        </div>
-      </li>)}
-    </ul>
-    {visible.length>count&&<Button variant="outline" onClick={()=>setCount(count+50)}>{m.more}</Button>}
-  </section>
+function Report({
+  messages: m,
+  rows,
+}: {
+  messages: Messages
+  rows: Finding[]
+}) {
+  const [filter, setFilter] = useState<"all" | Finding["category"]>("all")
+  const [count, setCount] = useState(50)
+  const groups = categories
+    .map((key) => ({
+      key,
+      count: rows.filter((r) => r.category === key).length,
+    }))
+    .filter((group) => group.count)
+  const active = groups.some((g) => g.key === filter) ? filter : "all"
+  const visible =
+    active === "all" ? rows : rows.filter((r) => r.category === active)
+  const report = () =>
+    visible
+      .map((r) => [r.path, m[r.category], r.detail].filter(Boolean).join("\t"))
+      .join("\n")
+  return (
+    <section className={panel}>
+      <div className={bar + " justify-between"}>
+        <h2 className="font-medium" aria-live="polite">
+          {m.findings} · {rows.length}
+        </h2>
+        <ToolCopyButton
+          key={active}
+          value={report}
+          copyLabel={m.copy}
+          copiedLabel={m.copied}
+          failedLabel={m.failed}
+        />
+      </div>
+      <div className={bar}>
+        {[{ key: "all" as const, count: rows.length }, ...groups].map((g) => (
+          <Button
+            key={g.key}
+            size="sm"
+            variant={active === g.key ? "default" : "outline"}
+            aria-pressed={active === g.key}
+            onClick={() => {
+              setFilter(g.key)
+              setCount(50)
+            }}
+          >
+            {m[g.key]} · {g.count}
+          </Button>
+        ))}
+      </div>
+      <ul className="min-w-0 divide-y">
+        {visible.slice(0, count).map((r) => (
+          <li
+            key={r.path}
+            className="grid min-w-0 gap-1 py-3 text-sm sm:grid-cols-[1fr_2fr]"
+          >
+            <span className="text-muted-foreground">{m[r.category]}</span>
+            <div className="grid min-w-0 gap-1" dir="ltr">
+              <code className="whitespace-pre-wrap select-all">{r.path}</code>
+              {r.detail && (
+                <code className="text-muted-foreground">{r.detail}</code>
+              )}
+            </div>
+          </li>
+        ))}
+      </ul>
+      {visible.length > count && (
+        <Button
+          variant="outline"
+          className="h-auto min-h-10 whitespace-normal"
+          onClick={() => setCount(count + 50)}
+        >
+          {m.more}
+        </Button>
+      )}
+    </section>
+  )
 }
 
-export default function JsonTranslationChecker({messages:m}:{messages:Messages}){
-  const [ready,setReady]=useState(false)
-  useEffect(()=>setReady(true),[])
-  const id=useId()
-  const source=useEditor()
-  const target=useEditor()
-  const rows=useMemo(()=>source.data&&target.data?compare(source.data,target.data):null,[source.data,target.data])
-  return <fieldset disabled={!ready} className="grid min-w-0 grid-cols-1 gap-4">
-    <div className={bar}>
-      <Button size="sm" variant="outline" onClick={()=>{source.edit(JSON.stringify(example[0],null,2));target.edit(JSON.stringify(example[1],null,2))}}>{m.example}</Button>
-      <Button size="sm" variant="ghost" onClick={()=>{source.edit("");target.edit("");document.getElementById(id+"source")?.focus()}}>{m.clear}</Button>
-    </div>
-    <div className="grid min-w-0 gap-4 md:grid-cols-2">
-      {(["source","target"] as const).map(key=>{
-        const {text,edit,open,issue}=key==="source"?source:target
-        const name=id+key
-        const invalid=!!issue&&issue!=="reading"
-        return <section key={key} className={panel}>
-          <div className={bar+" justify-between"}>
-            <label className="font-medium" htmlFor={name}>{m[key]}</label>
-            <ToolOpenTextFile label={m.openFile} accept=".json,application/json" onFile={open} size="sm"/>
-          </div>
-          <Textarea id={name} dir="ltr" spellCheck={false} autoCapitalize="off" aria-invalid={invalid} aria-describedby={issue?name+"issue":undefined} value={text} onChange={e=>edit(e.target.value)} className="field-sizing-fixed h-40 font-mono text-base md:h-64 md:text-sm" placeholder={JSON.stringify(example[key==="source"?0:1],null,2)}/>
-          {issue&&<p role="status" id={name+"issue"} className={invalid?"text-sm text-destructive":"text-sm text-muted-foreground"}>{m[issue]}</p>}
-        </section>
-      })}
-    </div>
-    {rows===undefined?<p role="alert" className="text-sm text-destructive">{m.overflow}</p>:rows&&(rows.length?<Report messages={m} rows={rows}/>:<p role="status">{m.clean}</p>)}
-  </fieldset>
+export default function JsonTranslationChecker({
+  messages: m,
+}: {
+  messages: Messages
+}) {
+  const [ready, setReady] = useState(false)
+  useEffect(() => setReady(true), [])
+  const id = useId()
+  const source = useEditor()
+  const target = useEditor()
+  const blank = !source.text && !target.text && !source.issue && !target.issue
+  const rows = useMemo(
+    () =>
+      source.data && target.data ? compare(source.data, target.data) : null,
+    [source.data, target.data]
+  )
+  return (
+    <fieldset disabled={!ready} className="grid min-w-0 grid-cols-1 gap-4">
+      <div className={bar}>
+        {blank ? (
+          <Button
+            size="sm"
+            variant="outline"
+            onClick={() => {
+              source.edit(JSON.stringify(example[0], null, 2))
+              target.edit(JSON.stringify(example[1], null, 2))
+            }}
+          >
+            {m.example}
+          </Button>
+        ) : (
+          <Button
+            size="sm"
+            variant="ghost"
+            onClick={() => {
+              source.edit("")
+              target.edit("")
+              document.getElementById(id + "source")?.focus()
+            }}
+          >
+            {m.clear}
+          </Button>
+        )}
+      </div>
+      <div className="grid min-w-0 gap-4 md:grid-cols-2">
+        {(["source", "target"] as const).map((key) => {
+          const { text, edit, open, issue } = key === "source" ? source : target
+          const name = id + key
+          const invalid = !!issue && issue !== "reading"
+          return (
+            <section key={key} aria-label={m[key]} className={panel}>
+              <div className={bar + " justify-between"}>
+                <label className="font-medium" htmlFor={name}>
+                  {m[key]}
+                </label>
+                <ToolOpenTextFile
+                  label={m.openFile}
+                  accept=".json,application/json"
+                  onFile={open}
+                  size="sm"
+                />
+              </div>
+              <Textarea
+                id={name}
+                dir="ltr"
+                spellCheck={false}
+                autoCapitalize="off"
+                aria-invalid={invalid}
+                aria-describedby={issue ? name + "issue" : undefined}
+                value={text}
+                onChange={(e) => edit(e.target.value)}
+                className="field-sizing-fixed h-40 font-mono text-base md:h-64 md:text-sm"
+                placeholder={JSON.stringify(
+                  example[key === "source" ? 0 : 1],
+                  null,
+                  2
+                )}
+              />
+              {issue && (
+                <p
+                  role="status"
+                  id={name + "issue"}
+                  className={
+                    invalid
+                      ? "text-sm text-destructive"
+                      : "text-sm text-muted-foreground"
+                  }
+                >
+                  {m[issue]}
+                </p>
+              )}
+            </section>
+          )
+        })}
+      </div>
+      {rows === undefined ? (
+        <p role="alert" className="text-sm text-destructive">
+          {m.overflow}
+        </p>
+      ) : (
+        rows &&
+        (rows.length ? (
+          <Report messages={m} rows={rows} />
+        ) : (
+          <p role="status">{m.clean}</p>
+        ))
+      )}
+    </fieldset>
+  )
 }

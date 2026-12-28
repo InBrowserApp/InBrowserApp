@@ -6,7 +6,7 @@ Klistra in originaltexten i källfältet och den översatta texten i översättn
 
 Om källan innehåller `{"menu":{"save":"Save"}}` och översättningen innehåller `{"menu":{}}` är den saknade sökvägen `$["menu"]["save"]`. En nyckel med namnet `menu.save` visas som `$["menu.save"]`. Stora och små bokstäver skiljs åt. Arrayer använder index från noll. Om en hel grupp saknas listas den en gång i rapporten.
 
-En extra nyckel finns bara i översättningen. En tom översättning är en tom sträng eller en sträng med enbart blanksteg när källan innehåller text. Om en sträng ersätts med ett tal, objekt, en array eller `null` ändras dess typ. Dubblettnycklar i samma objekt måste rättas före jämförelsen.
+En extra nyckel finns bara i översättningen. En tom översättning är en tom sträng eller en sträng med enbart blanktecken när källan innehåller text. Om en sträng ersätts med ett tal, objekt, en array eller `null` ändras dess typ. Dubblettnycklar i samma objekt måste rättas före jämförelsen.
 
 ## Kontrollera platshållare i översatta meddelanden
 

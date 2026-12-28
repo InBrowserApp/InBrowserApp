@@ -72038,6 +72038,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "json-translation-checker",
+    language: "ar",
+  },
+  {
+    slug: "json-translation-checker",
+    language: "de",
+  },
+  {
+    slug: "json-translation-checker",
+    language: "en",
+  },
+  {
+    slug: "json-translation-checker",
+    language: "es",
+  },
+  {
+    slug: "json-translation-checker",
+    language: "fr",
+  },
+  {
+    slug: "json-translation-checker",
+    language: "he",
+  },
+  {
+    slug: "json-translation-checker",
+    language: "hi",
+  },
+  {
+    slug: "json-translation-checker",
+    language: "id",
+  },
+  {
+    slug: "json-translation-checker",
+    language: "it",
+  },
+  {
+    slug: "json-translation-checker",
+    language: "ja",
+  },
+  {
+    slug: "json-translation-checker",
+    language: "ko",
+  },
+  {
+    slug: "json-translation-checker",
+    language: "ms",
+  },
+  {
+    slug: "json-translation-checker",
+    language: "nl",
+  },
+  {
+    slug: "json-translation-checker",
+    language: "no",
+  },
+  {
+    slug: "json-translation-checker",
+    language: "pl",
+  },
+  {
+    slug: "json-translation-checker",
+    language: "pt",
+  },
+  {
+    slug: "json-translation-checker",
+    language: "ru",
+  },
+  {
+    slug: "json-translation-checker",
+    language: "sv",
+  },
+  {
+    slug: "json-translation-checker",
+    language: "th",
+  },
+  {
+    slug: "json-translation-checker",
+    language: "tr",
+  },
+  {
+    slug: "json-translation-checker",
+    language: "vi",
+  },
+  {
+    slug: "json-translation-checker",
+    language: "zh-CN",
+  },
+  {
+    slug: "json-translation-checker",
+    language: "zh-TW",
+  },
+  {
     slug: "jsonl-to-csv-converter",
     language: "ar",
   },

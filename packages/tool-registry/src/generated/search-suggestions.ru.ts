@@ -3918,6 +3918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "json-to-yaml-converter",
   },
   {
+    category: "developer",
+    name: "Проверка переводов JSON",
+    slug: "json-translation-checker",
+  },
+  {
     category: "json",
     name: "Конвертер JSONL в CSV",
     slug: "jsonl-to-csv-converter",

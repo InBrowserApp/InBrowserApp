@@ -790,6 +790,7 @@
     "@tool/json-to-typescript-zod": "workspace:*",
     "@tool/json-to-xml-converter": "workspace:*",
     "@tool/json-to-yaml-converter": "workspace:*",
+    "@tool/json-translation-checker": "workspace:*",
     "@tool/jsonl-to-csv-converter": "workspace:*",
     "@tool/jsonl-viewer": "workspace:*",
     "@tool/jsonpath-tester": "workspace:*",

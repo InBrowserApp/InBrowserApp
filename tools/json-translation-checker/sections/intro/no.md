@@ -4,9 +4,9 @@ Lim inn originalteksten i kildefeltet og oversettelsen i oversettelsesfeltet, el
 
 ## Finn manglende oversettelsesnøkler
 
-Hvis kilden inneholder `{"menu":{"save":"Save"}}` og oversettelsen inneholder `{"menu":{}}`, er den manglende banen `$["menu"]["save"]`. En nøkkel som heter `menu.save`, vises som `$["menu.save"]`. Store og små bokstaver skilles. Tabellindekser begynner på null. Hvis en hel gruppe mangler, viser rapporten gruppen én gang.
+Hvis kilden inneholder `{"menu":{"save":"Save"}}` og oversettelsen inneholder `{"menu":{}}`, er den manglende banen `$["menu"]["save"]`. En nøkkel som heter `menu.save`, vises som `$["menu.save"]`. Store og små bokstaver skilles. I JSON-lister starter indeksen på null. Hvis en hel gruppe mangler, viser rapporten gruppen én gang.
 
-En ekstra nøkkel finnes bare i oversettelsen. En tom oversettelse er en tom streng eller en streng med bare blanktegn der kilden har tekst. Hvis en streng erstattes med et tall, objekt, en tabell eller `null`, endres typen. Dupliserte nøkler i samme objekt må rettes før sammenligning.
+En ekstra nøkkel finnes bare i oversettelsen. En tom oversettelse er en tom streng eller en streng med bare blanktegn der kilden har tekst. Hvis en streng erstattes med et tall, objekt, en liste eller `null`, endres typen. Dupliserte nøkler i samme objekt må rettes før sammenligning.
 
 ## Kontroller plassholdere i oversatte meldinger
 
