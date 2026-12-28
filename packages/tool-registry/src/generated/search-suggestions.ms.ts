@@ -5168,6 +5168,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "password-strength-checker",
   },
   {
+    category: "math",
+    name: "Kalkulator Batu Turap",
+    slug: "paver-calculator",
+  },
+  {
     category: "finance",
     name: "Kalkulator Kenaikan Gaji",
     slug: "pay-raise-calculator",

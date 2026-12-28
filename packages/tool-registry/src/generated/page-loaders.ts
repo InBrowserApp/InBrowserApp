@@ -1347,6 +1347,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "parquet-viewer": () => import("@tool/parquet-viewer/page"),
   "password-strength-checker": () =>
     import("@tool/password-strength-checker/page"),
+  "paver-calculator": () => import("@tool/paver-calculator/page"),
   "pay-raise-calculator": () => import("@tool/pay-raise-calculator/page"),
   "payback-period-calculator": () =>
     import("@tool/payback-period-calculator/page"),
