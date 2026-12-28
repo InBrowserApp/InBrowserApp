@@ -1,0 +1,22 @@
+{
+  "inputs": "Laporan laba rugi",
+  "ebit": "Laba sebelum bunga dan pajak (EBIT)",
+  "interest": "Beban bunga",
+  "target": "Target cakupan (×, opsional)",
+  "hint": "Gunakan periode, mata uang, dan skala yang sama. Masukkan bunga sebagai beban positif dan rugi dengan tanda minus.",
+  "invalid": "Masukkan hingga 15 digit tanpa pemisah ribuan.",
+  "positive": "Masukkan nilai lebih besar dari nol.",
+  "zero": "Tanpa beban bunga, rasio tidak terdefinisi.",
+  "results": "Cakupan bunga",
+  "ratio": "Kelipatan cakupan bunga",
+  "required": "EBIT yang dibutuhkan untuk target",
+  "surplus": "EBIT di atas target",
+  "shortfall": "Kekurangan EBIT",
+  "met": "EBIT tepat memenuhi target.",
+  "empty": "Masukkan EBIT dan beban bunga.",
+  "clear": "Hapus",
+  "example": "Muat contoh",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

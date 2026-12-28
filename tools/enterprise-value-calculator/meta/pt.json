@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de valor da empresa",
+  "description": "Calcule o valor da empresa (EV) e a dívida líquida com valor de mercado, dívida e caixa. Informe o EBITDA anual para calcular o múltiplo EV/EBITDA."
+}

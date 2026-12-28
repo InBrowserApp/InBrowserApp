@@ -1,0 +1,23 @@
+{
+  "chord": "Độ dài dây cung",
+  "height": "Chiều cao cung",
+  "hint": "Đo khoảng cách thẳng giữa hai đầu mút, rồi đo vuông góc từ trung điểm của đoạn đó đến cung.",
+  "unit": "Nhãn đơn vị",
+  "unitHint": "Dùng cùng một đơn vị cho cả hai phép đo. Đổi nhãn không làm thay đổi các số.",
+  "minor": "Cung nhỏ",
+  "major": "Cung lớn",
+  "half": "Nửa đường tròn",
+  "radius": "Bán kính",
+  "diameter": "Đường kính",
+  "length": "Độ dài cung",
+  "angle": "Góc ở tâm",
+  "area": "Diện tích hình viên phân",
+  "invalid": "Nhập số dương không có dấu phân cách hàng nghìn.",
+  "empty": "Nhập độ dài dây cung và chiều cao cung.",
+  "range": "Các số đo nằm ngoài phạm vi tính toán.",
+  "example": "Tải ví dụ",
+  "clear": "Xóa",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "copyFailed": "Sao chép thất bại"
+}

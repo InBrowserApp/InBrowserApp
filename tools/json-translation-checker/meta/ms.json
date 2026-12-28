@@ -1,0 +1,4 @@
+{
+  "name": "Penyemak Terjemahan JSON",
+  "description": "Bandingkan dua fail bahasa JSON untuk mencari kunci yang tiada atau tambahan, terjemahan kosong, perubahan jenis dan pemegang tempat yang tidak sepadan. Semak fail i18n secara setempat dalam pelayar."
+}

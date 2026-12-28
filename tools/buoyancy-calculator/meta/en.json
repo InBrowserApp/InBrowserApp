@@ -1,0 +1,4 @@
+{
+  "name": "Buoyancy Calculator",
+  "description": "Calculate buoyant force in fresh water, seawater or a custom fluid. Add mass to see if an object floats and what percentage of its volume stays submerged."
+}

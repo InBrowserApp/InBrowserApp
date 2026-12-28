@@ -298,6 +298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aquarium-water-change-calculator",
   },
   {
+    category: "math",
+    name: "Yay Yarıçapı Hesaplayıcı",
+    slug: "arc-radius-calculator",
+  },
+  {
     category: "developer",
     name: "Arşiv Görüntüleyici",
     slug: "archive-viewer",
@@ -926,6 +931,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Toplu QR Kod Oluşturucu",
     slug: "bulk-qr-code-generator",
+  },
+  {
+    category: "science",
+    name: "Kaldırma Kuvveti Hesaplayıcı",
+    slug: "buoyancy-calculator",
   },
   {
     category: "video",
@@ -1668,6 +1678,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-aiken-converter",
   },
   {
+    category: "spreadsheet",
+    name: "CSV’den Anki’ye Dönüştürücü",
+    slug: "csv-to-anki-converter",
+  },
+  {
     category: "geo",
     name: "CSV’den GPX’e Dönüştürücü",
     slug: "csv-to-gpx-converter",
@@ -1796,6 +1811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "Levha Kesim Optimizasyonu",
     slug: "cut-list-optimizer",
+  },
+  {
+    category: "math",
+    name: "Bisiklet Güç ve Hız Hesaplayıcı",
+    slug: "cycling-power-calculator",
   },
   {
     category: "math",
@@ -2293,6 +2313,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "engine-displacement-calculator",
   },
   {
+    category: "finance",
+    name: "Firma Değeri Hesaplayıcı",
+    slug: "enterprise-value-calculator",
+  },
+  {
     category: "developer",
     name: ".env Dönüştürücü",
     slug: "env-converter",
@@ -2441,6 +2466,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "EXIF Görüntüleyici",
     slug: "exif-viewer",
+  },
+  {
+    category: "math",
+    name: "Beklenen değer hesaplama",
+    slug: "expected-value-calculator",
   },
   {
     category: "finance",
@@ -2951,6 +2981,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "web",
     name: "Google Alışveriş Ürün Feed’i Doğrulayıcısı",
     slug: "google-shopping-feed-validator",
+  },
+  {
+    category: "finance",
+    name: "Gordon Büyüme Modeli Hesaplayıcı",
+    slug: "gordon-growth-model-calculator",
   },
   {
     category: "math",
@@ -3544,6 +3579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "İtme ve Momentum Hesaplayıcı",
+    slug: "impulse-and-momentum-calculator",
+  },
+  {
+    category: "science",
     name: "Eğik Düzlem Hesaplayıcı",
     slug: "inclined-plane-calculator",
   },
@@ -3556,6 +3596,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "Intel HEX ve S-record’u BIN’e Dönüştürme",
     slug: "intel-hex-to-bin",
+  },
+  {
+    category: "finance",
+    name: "Faiz Karşılama Oranı Hesaplayıcı",
+    slug: "interest-coverage-ratio-calculator",
   },
   {
     category: "pdf",
@@ -3871,6 +3916,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "JSON → YAML Dönüştürücü",
     slug: "json-to-yaml-converter",
+  },
+  {
+    category: "developer",
+    name: "JSON Çeviri Denetleyicisi",
+    slug: "json-translation-checker",
   },
   {
     category: "json",
@@ -5126,6 +5176,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "crypto",
     name: "Parola Gücü Denetleyici",
     slug: "password-strength-checker",
+  },
+  {
+    category: "math",
+    name: "Parke Taşı Hesaplayıcı",
+    slug: "paver-calculator",
   },
   {
     category: "finance",
@@ -6961,6 +7016,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "SUP'tan SRT'ye Altyazı Dönüştürücü",
     slug: "sup-to-srt-converter",
+  },
+  {
+    category: "math",
+    name: "Yüzey Alanı Hesaplayıcı",
+    slug: "surface-area-calculator",
   },
   {
     category: "math",

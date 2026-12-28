@@ -1,0 +1,23 @@
+{
+  "chord": "Kiriş uzunluğu",
+  "height": "Yay yüksekliği (ok yüksekliği)",
+  "hint": "Uç noktalar arasındaki düz mesafeyi, ardından bu doğrunun orta noktasından yaya olan dik mesafeyi ölçün.",
+  "unit": "Birim etiketi",
+  "unitHint": "Her iki ölçüm için aynı birimi kullanın. Etiketi değiştirmek sayıları değiştirmez.",
+  "minor": "Küçük yay",
+  "major": "Büyük yay",
+  "half": "Yarım çember",
+  "radius": "Yarıçap",
+  "diameter": "Çap",
+  "length": "Yay uzunluğu",
+  "angle": "Merkez açı",
+  "area": "Daire parçası alanı",
+  "invalid": "Binlik ayırıcı kullanmadan pozitif bir sayı girin.",
+  "empty": "Kiriş uzunluğunu ve yay yüksekliğini girin.",
+  "range": "Bu ölçümler hesaplama aralığının dışında.",
+  "example": "Örneği yükle",
+  "clear": "Temizle",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "copyFailed": "Kopyalama başarısız"
+}

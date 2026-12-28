@@ -1,0 +1,4 @@
+{
+  "name": "CSV’den Anki’ye Dönüştürücü",
+  "description": "Bir CSV dosyasını veya iki tablo sütununu Anki destesine (.apkg) dönüştürün. Her kartın önünü ve arkasını önizleyip desteyi yerel olarak indirin."
+}

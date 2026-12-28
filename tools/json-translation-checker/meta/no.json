@@ -1,0 +1,4 @@
+{
+  "name": "Kontroll av JSON-oversettelser",
+  "description": "Sammenlign to JSON-språkfiler for manglende eller ekstra nøkler, tomme oversettelser, typeendringer og ulike plassholdere. Kontroller i18n-filene lokalt i nettleseren."
+}

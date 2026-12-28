@@ -298,6 +298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aquarium-water-change-calculator",
   },
   {
+    category: "math",
+    name: "Calculadora del radio de un arco",
+    slug: "arc-radius-calculator",
+  },
+  {
     category: "developer",
     name: "Visor de archivos comprimidos",
     slug: "archive-viewer",
@@ -926,6 +931,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Generador de códigos QR en lote",
     slug: "bulk-qr-code-generator",
+  },
+  {
+    category: "science",
+    name: "Calculadora de empuje de Arquímedes",
+    slug: "buoyancy-calculator",
   },
   {
     category: "video",
@@ -1668,6 +1678,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-aiken-converter",
   },
   {
+    category: "spreadsheet",
+    name: "Convertidor de CSV a Anki",
+    slug: "csv-to-anki-converter",
+  },
+  {
     category: "geo",
     name: "Conversor de CSV a GPX",
     slug: "csv-to-gpx-converter",
@@ -1796,6 +1811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "Optimizador de corte de tableros",
     slug: "cut-list-optimizer",
+  },
+  {
+    category: "math",
+    name: "Calculadora de potencia y velocidad en ciclismo",
+    slug: "cycling-power-calculator",
   },
   {
     category: "math",
@@ -2293,6 +2313,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "engine-displacement-calculator",
   },
   {
+    category: "finance",
+    name: "Calculadora del valor de empresa",
+    slug: "enterprise-value-calculator",
+  },
+  {
     category: "developer",
     name: "Conversor de .env",
     slug: "env-converter",
@@ -2441,6 +2466,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Visor de EXIF",
     slug: "exif-viewer",
+  },
+  {
+    category: "math",
+    name: "Calculadora de esperanza matemática",
+    slug: "expected-value-calculator",
   },
   {
     category: "finance",
@@ -2951,6 +2981,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "web",
     name: "Validador de feeds de Google Shopping",
     slug: "google-shopping-feed-validator",
+  },
+  {
+    category: "finance",
+    name: "Calculadora del modelo de crecimiento de Gordon",
+    slug: "gordon-growth-model-calculator",
   },
   {
     category: "math",
@@ -3544,6 +3579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Calculadora de impulso y cantidad de movimiento",
+    slug: "impulse-and-momentum-calculator",
+  },
+  {
+    category: "science",
     name: "Calculadora de plano inclinado",
     slug: "inclined-plane-calculator",
   },
@@ -3556,6 +3596,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "Conversor de Intel HEX y S-record a BIN",
     slug: "intel-hex-to-bin",
+  },
+  {
+    category: "finance",
+    name: "Calculadora de cobertura de intereses",
+    slug: "interest-coverage-ratio-calculator",
   },
   {
     category: "pdf",
@@ -3871,6 +3916,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "Convertidor JSON → YAML",
     slug: "json-to-yaml-converter",
+  },
+  {
+    category: "developer",
+    name: "Comprobador de traducciones JSON",
+    slug: "json-translation-checker",
   },
   {
     category: "json",
@@ -5126,6 +5176,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "crypto",
     name: "Comprobador de Fuerza de Contraseña",
     slug: "password-strength-checker",
+  },
+  {
+    category: "math",
+    name: "Calculadora de adoquines",
+    slug: "paver-calculator",
   },
   {
     category: "finance",
@@ -6961,6 +7016,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "Conversor de SUP a SRT",
     slug: "sup-to-srt-converter",
+  },
+  {
+    category: "math",
+    name: "Calculadora de área superficial",
+    slug: "surface-area-calculator",
   },
   {
     category: "math",

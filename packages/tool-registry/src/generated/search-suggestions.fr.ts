@@ -298,6 +298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aquarium-water-change-calculator",
   },
   {
+    category: "math",
+    name: "Calculateur de rayon d’arc",
+    slug: "arc-radius-calculator",
+  },
+  {
     category: "developer",
     name: "Visionneuse d'archives",
     slug: "archive-viewer",
@@ -926,6 +931,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Générateur de codes QR par lot",
     slug: "bulk-qr-code-generator",
+  },
+  {
+    category: "science",
+    name: "Calculateur de poussée d’Archimède",
+    slug: "buoyancy-calculator",
   },
   {
     category: "video",
@@ -1668,6 +1678,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-aiken-converter",
   },
   {
+    category: "spreadsheet",
+    name: "Convertisseur CSV vers Anki",
+    slug: "csv-to-anki-converter",
+  },
+  {
     category: "geo",
     name: "Convertisseur CSV vers GPX",
     slug: "csv-to-gpx-converter",
@@ -1796,6 +1811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "Optimiseur de découpe de panneaux",
     slug: "cut-list-optimizer",
+  },
+  {
+    category: "math",
+    name: "Calculateur de puissance et vitesse à vélo",
+    slug: "cycling-power-calculator",
   },
   {
     category: "math",
@@ -2293,6 +2313,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "engine-displacement-calculator",
   },
   {
+    category: "finance",
+    name: "Calculateur de valeur d’entreprise",
+    slug: "enterprise-value-calculator",
+  },
+  {
     category: "developer",
     name: "Convertisseur .env",
     slug: "env-converter",
@@ -2441,6 +2466,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Visionneuse EXIF",
     slug: "exif-viewer",
+  },
+  {
+    category: "math",
+    name: "Calculateur d’espérance mathématique",
+    slug: "expected-value-calculator",
   },
   {
     category: "finance",
@@ -2951,6 +2981,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "web",
     name: "Validateur de flux Google Shopping",
     slug: "google-shopping-feed-validator",
+  },
+  {
+    category: "finance",
+    name: "Calculateur du modèle de croissance de Gordon",
+    slug: "gordon-growth-model-calculator",
   },
   {
     category: "math",
@@ -3544,6 +3579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Calculateur d’impulsion et de quantité de mouvement",
+    slug: "impulse-and-momentum-calculator",
+  },
+  {
+    category: "science",
     name: "Calculatrice de plan incliné",
     slug: "inclined-plane-calculator",
   },
@@ -3556,6 +3596,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "Convertisseur Intel HEX et S-record vers BIN",
     slug: "intel-hex-to-bin",
+  },
+  {
+    category: "finance",
+    name: "Calculateur de couverture des intérêts",
+    slug: "interest-coverage-ratio-calculator",
   },
   {
     category: "pdf",
@@ -3871,6 +3916,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "Convertisseur JSON → YAML",
     slug: "json-to-yaml-converter",
+  },
+  {
+    category: "developer",
+    name: "Vérificateur de traductions JSON",
+    slug: "json-translation-checker",
   },
   {
     category: "json",
@@ -5126,6 +5176,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "crypto",
     name: "Vérificateur de Robustesse de Mot de Passe",
     slug: "password-strength-checker",
+  },
+  {
+    category: "math",
+    name: "Calculateur de pavés",
+    slug: "paver-calculator",
   },
   {
     category: "finance",
@@ -6961,6 +7016,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "Convertisseur SUP vers SRT",
     slug: "sup-to-srt-converter",
+  },
+  {
+    category: "math",
+    name: "Calculateur d’aire de surface",
+    slug: "surface-area-calculator",
   },
   {
     category: "math",

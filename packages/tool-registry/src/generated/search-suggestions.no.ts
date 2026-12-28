@@ -298,6 +298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aquarium-water-change-calculator",
   },
   {
+    category: "math",
+    name: "Beregn radiusen til en sirkelbue",
+    slug: "arc-radius-calculator",
+  },
+  {
     category: "developer",
     name: "Arkivviser",
     slug: "archive-viewer",
@@ -926,6 +931,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "Lag flere QR-koder samtidig",
     slug: "bulk-qr-code-generator",
+  },
+  {
+    category: "science",
+    name: "Beregn oppdrift",
+    slug: "buoyancy-calculator",
   },
   {
     category: "video",
@@ -1668,6 +1678,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-aiken-converter",
   },
   {
+    category: "spreadsheet",
+    name: "CSV til Anki",
+    slug: "csv-to-anki-converter",
+  },
+  {
     category: "geo",
     name: "Omformer fra CSV til GPX",
     slug: "csv-to-gpx-converter",
@@ -1796,6 +1811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "Kappoptimalisering for plater",
     slug: "cut-list-optimizer",
+  },
+  {
+    category: "math",
+    name: "Sykkelwatt og fart",
+    slug: "cycling-power-calculator",
   },
   {
     category: "math",
@@ -2293,6 +2313,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "engine-displacement-calculator",
   },
   {
+    category: "finance",
+    name: "Beregn selskapsverdi",
+    slug: "enterprise-value-calculator",
+  },
+  {
     category: "developer",
     name: ".env-konverterer",
     slug: "env-converter",
@@ -2441,6 +2466,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "EXIF-viser",
     slug: "exif-viewer",
+  },
+  {
+    category: "math",
+    name: "Beregn forventningsverdi",
+    slug: "expected-value-calculator",
   },
   {
     category: "finance",
@@ -2951,6 +2981,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "web",
     name: "Validering av Google Shopping-feed",
     slug: "google-shopping-feed-validator",
+  },
+  {
+    category: "finance",
+    name: "Gordons vekstmodell",
+    slug: "gordon-growth-model-calculator",
   },
   {
     category: "math",
@@ -3544,6 +3579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Impuls og bevegelsesmengde",
+    slug: "impulse-and-momentum-calculator",
+  },
+  {
+    category: "science",
     name: "Skråplankalkulator",
     slug: "inclined-plane-calculator",
   },
@@ -3556,6 +3596,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "Konverter Intel HEX og S-record til BIN",
     slug: "intel-hex-to-bin",
+  },
+  {
+    category: "finance",
+    name: "Rentedekningsgrad-kalkulator",
+    slug: "interest-coverage-ratio-calculator",
   },
   {
     category: "pdf",
@@ -3871,6 +3916,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "JSON → YAML-omformer",
     slug: "json-to-yaml-converter",
+  },
+  {
+    category: "developer",
+    name: "Kontroll av JSON-oversettelser",
+    slug: "json-translation-checker",
   },
   {
     category: "json",
@@ -5126,6 +5176,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "crypto",
     name: "Passordstyrke-sjekk",
     slug: "password-strength-checker",
+  },
+  {
+    category: "math",
+    name: "Belegningsstein-kalkulator",
+    slug: "paver-calculator",
   },
   {
     category: "finance",
@@ -6961,6 +7016,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "Konverter SUP til SRT",
     slug: "sup-to-srt-converter",
+  },
+  {
+    category: "math",
+    name: "Overflateareal-kalkulator",
+    slug: "surface-area-calculator",
   },
   {
     category: "math",

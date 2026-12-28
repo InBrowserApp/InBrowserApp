@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de impulso y cantidad de movimiento",
+  "description": "Calcula el impulso a partir de la masa y las velocidades con signo o de la fuerza media y el tiempo. Obtén la cantidad de movimiento inicial y final y la fuerza media en un rebote."
+}

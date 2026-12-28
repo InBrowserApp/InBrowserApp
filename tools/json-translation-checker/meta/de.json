@@ -1,0 +1,4 @@
+{
+  "name": "JSON-Übersetzungsprüfung",
+  "description": "Vergleiche zwei JSON-Sprachdateien auf fehlende oder zusätzliche Schlüssel, leere Übersetzungen, Typänderungen und abweichende Platzhalter. Prüfe deine i18n-Dateien lokal im Browser."
+}

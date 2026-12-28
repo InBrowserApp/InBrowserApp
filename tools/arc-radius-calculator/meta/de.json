@@ -1,0 +1,4 @@
+{
+  "name": "Kreisbogenradius berechnen",
+  "description": "Berechne den Radius eines Kreisbogens aus Sehnenlänge und Höhe (Pfeilhöhe). Sieh Bogenlänge, Durchmesser, Mittelpunktswinkel und Segmentfläche für kleinere oder größere Kreisbögen."
+}

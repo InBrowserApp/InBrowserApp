@@ -1,0 +1,22 @@
+{
+  "inputs": "Demonstração de resultados",
+  "ebit": "Lucro antes de juros e impostos (EBIT)",
+  "interest": "Despesas com juros",
+  "target": "Cobertura desejada (×, opcional)",
+  "hint": "Use o mesmo período, moeda e escala. Insira juros como despesa positiva e use sinal de menos para prejuízo.",
+  "invalid": "Insira até 15 dígitos sem separadores de milhar.",
+  "positive": "Insira um valor maior que zero.",
+  "zero": "Sem despesas com juros, o índice é indefinido.",
+  "results": "Cobertura de juros",
+  "ratio": "Índice de cobertura de juros",
+  "required": "EBIT necessário para a meta",
+  "surplus": "EBIT acima da meta",
+  "shortfall": "Déficit de EBIT",
+  "met": "O EBIT atinge exatamente a meta.",
+  "empty": "Insira o EBIT e as despesas com juros.",
+  "clear": "Limpar",
+  "example": "Carregar exemplo",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

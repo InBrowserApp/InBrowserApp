@@ -1,0 +1,23 @@
+{
+  "chord": "Lunghezza della corda",
+  "height": "Altezza dell’arco (freccia)",
+  "hint": "Misura la distanza in linea retta tra gli estremi, poi la distanza perpendicolare dal punto medio di questa linea all’arco.",
+  "unit": "Unità di misura",
+  "unitHint": "Usa la stessa unità per entrambe le misure. Cambiare l’etichetta non modifica i numeri.",
+  "minor": "Arco minore",
+  "major": "Arco maggiore",
+  "half": "Semicerchio",
+  "radius": "Raggio",
+  "diameter": "Diametro",
+  "length": "Lunghezza dell’arco",
+  "angle": "Angolo al centro",
+  "area": "Area del segmento",
+  "invalid": "Inserisci un numero positivo senza separatori delle migliaia.",
+  "empty": "Inserisci la lunghezza della corda e l’altezza dell’arco.",
+  "range": "Queste misure sono fuori dall’intervallo di calcolo.",
+  "example": "Carica esempio",
+  "clear": "Cancella",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "copyFailed": "Copia non riuscita"
+}

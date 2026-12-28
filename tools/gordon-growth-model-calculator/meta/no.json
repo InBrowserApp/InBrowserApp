@@ -1,0 +1,4 @@
+{
+  "name": "Gordons vekstmodell",
+  "description": "Anslå en aksjes indre verdi med en utbyttediskonteringsmodell med konstant vekst. Bruk sist utbetalt eller neste årlige utbytte og sammenlign med aksjekursen."
+}

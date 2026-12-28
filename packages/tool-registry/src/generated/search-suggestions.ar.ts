@@ -298,6 +298,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "aquarium-water-change-calculator",
   },
   {
+    category: "math",
+    name: "حاسبة نصف قطر القوس",
+    slug: "arc-radius-calculator",
+  },
+  {
     category: "developer",
     name: "عارض الأرشيفات",
     slug: "archive-viewer",
@@ -926,6 +931,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "إنشاء رموز QR دفعة واحدة",
     slug: "bulk-qr-code-generator",
+  },
+  {
+    category: "science",
+    name: "حاسبة قوة الطفو",
+    slug: "buoyancy-calculator",
   },
   {
     category: "video",
@@ -1668,6 +1678,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "csv-to-aiken-converter",
   },
   {
+    category: "spreadsheet",
+    name: "تحويل CSV إلى Anki",
+    slug: "csv-to-anki-converter",
+  },
+  {
     category: "geo",
     name: "محوّل CSV إلى GPX",
     slug: "csv-to-gpx-converter",
@@ -1796,6 +1811,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "3d-cad",
     name: "تخطيط قص الألواح",
     slug: "cut-list-optimizer",
+  },
+  {
+    category: "math",
+    name: "حاسبة قدرة وسرعة الدراجة",
+    slug: "cycling-power-calculator",
   },
   {
     category: "math",
@@ -2293,6 +2313,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "engine-displacement-calculator",
   },
   {
+    category: "finance",
+    name: "حاسبة قيمة المنشأة",
+    slug: "enterprise-value-calculator",
+  },
+  {
     category: "developer",
     name: "محوّل .env",
     slug: "env-converter",
@@ -2441,6 +2466,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "image",
     name: "عارض EXIF",
     slug: "exif-viewer",
+  },
+  {
+    category: "math",
+    name: "حاسبة القيمة المتوقعة",
+    slug: "expected-value-calculator",
   },
   {
     category: "finance",
@@ -2951,6 +2981,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "web",
     name: "مدقّق خلاصة المنتجات لـ Google Shopping",
     slug: "google-shopping-feed-validator",
+  },
+  {
+    category: "finance",
+    name: "حاسبة نموذج غوردون للنمو",
+    slug: "gordon-growth-model-calculator",
   },
   {
     category: "math",
@@ -3544,6 +3579,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "حاسبة الدفع وكمية الحركة",
+    slug: "impulse-and-momentum-calculator",
+  },
+  {
+    category: "science",
     name: "حاسبة المستوى المائل",
     slug: "inclined-plane-calculator",
   },
@@ -3556,6 +3596,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "developer",
     name: "تحويل Intel HEX وS-record إلى BIN",
     slug: "intel-hex-to-bin",
+  },
+  {
+    category: "finance",
+    name: "حاسبة نسبة تغطية الفوائد",
+    slug: "interest-coverage-ratio-calculator",
   },
   {
     category: "pdf",
@@ -3871,6 +3916,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "json",
     name: "محول JSON → YAML",
     slug: "json-to-yaml-converter",
+  },
+  {
+    category: "developer",
+    name: "مدقق ترجمة JSON",
+    slug: "json-translation-checker",
   },
   {
     category: "json",
@@ -5126,6 +5176,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "crypto",
     name: "مدقق قوة كلمة المرور",
     slug: "password-strength-checker",
+  },
+  {
+    category: "math",
+    name: "حاسبة بلاط الرصف",
+    slug: "paver-calculator",
   },
   {
     category: "finance",
@@ -6961,6 +7016,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "video",
     name: "تحويل SUP وPGS إلى SRT",
     slug: "sup-to-srt-converter",
+  },
+  {
+    category: "math",
+    name: "حاسبة مساحة السطح",
+    slug: "surface-area-calculator",
   },
   {
     category: "math",

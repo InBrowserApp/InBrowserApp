@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del raggio di un arco",
+  "description": "Calcola il raggio di un arco di circonferenza dalla lunghezza della corda e dall’altezza o freccia. Visualizza lunghezza dell’arco, diametro, angolo al centro e area del segmento per archi minori o maggiori."
+}
