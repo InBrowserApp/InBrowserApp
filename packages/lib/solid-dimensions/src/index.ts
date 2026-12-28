@@ -95,5 +95,19 @@ export function readDimensions(
     else errors.push(key)
   }
   if (fields.some((key) => !values[key])) return { fields, errors }
+  if (values.diameter) values.radius = values.diameter.div(2)
   return { fields, errors, values }
+}
+
+export function formatMeasurement(
+  value: Decimal,
+  lang: string,
+  useGrouping?: boolean
+) {
+  const n = value.toSignificantDigits(12)
+  return n.toNumber().toLocaleString(lang, {
+    useGrouping,
+    maximumSignificantDigits: 12,
+    notation: n.e < -6 || n.e >= 15 ? "scientific" : "standard",
+  })
 }

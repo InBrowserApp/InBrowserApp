@@ -119,3 +119,26 @@ test("isolates a pyramid's linear and square units in RTL clipboard text", async
     )
   )
 })
+test("keeps unrelated dimensions when clearing a sphere and describes the height", () => {
+  render(<Calculator lang="en" messages={m} />)
+  const choose = (value: string) =>
+    fireEvent.change(screen.getByLabelText(m.shape), { target: { value } })
+  const first = () => screen.getAllByRole("textbox")[0]!
+  choose("box")
+  fireEvent.change(first(), { target: { value: "37" } })
+  choose("sphere")
+  fireEvent.click(screen.getByRole("button", { name: m.clear }))
+  expect(first()).toBe(document.activeElement)
+  expect(first()).toHaveProperty("value", "")
+  fireEvent.click(screen.getByRole("button", { name: m.example }))
+  choose("box")
+  expect(first()).toHaveProperty("value", "37")
+  choose("pyramid")
+  const height = screen.getAllByRole("textbox")[1]!
+  fireEvent.change(height, { target: { value: "0" } })
+  const description = height
+    .getAttribute("aria-describedby")!
+    .split(" ")
+    .map((id) => document.getElementById(id)?.textContent)
+  expect(description).toEqual(["cm", m.invalid, m.hint])
+})

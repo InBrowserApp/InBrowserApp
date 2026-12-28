@@ -1,3 +1,4 @@
+import { formatMeasurement } from "@workspace/solid-dimensions"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import {
   SolidFields,
@@ -16,15 +17,9 @@ export default function VolumeCalculator({
   const state = useSolidInput("box", "20")
   const { shape, round, input, ready } = state
   const { fields, errors, volume } = calculate(shape, round, input, lang)
-  const circular = fields.includes(round)
   const rows = volume
     ? Object.entries(units).map(([unit, factor]) => {
-        const n = volume.div(factor).toSignificantDigits(12)
-        const value = n.toNumber().toLocaleString(lang, {
-          useGrouping: false,
-          maximumSignificantDigits: 12,
-          notation: n.e < -6 || n.e >= 15 ? "scientific" : "standard",
-        })
+        const value = formatMeasurement(volume.div(factor), lang, false)
         return {
           label: unit === "us" || unit === "imperial" ? m[unit] : unit,
           value,
@@ -57,7 +52,7 @@ export default function VolumeCalculator({
         </div>
         <div className="rounded-lg bg-muted p-4 text-center text-lg" dir="ltr">
           V = {formulas[shape]}
-          {circular && round === "diameter" && (
+          {fields.includes("diameter") && (
             <div className="text-sm text-muted-foreground">r = d / 2</div>
           )}
         </div>

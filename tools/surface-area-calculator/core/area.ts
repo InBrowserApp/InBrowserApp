@@ -1,4 +1,5 @@
 import {
+  formatMeasurement,
   lengths,
   pi,
   readDimensions,
@@ -37,7 +38,7 @@ export function calculate(
 ) {
   const { fields, errors, values } = readDimensions(shape, round, input, lang)
   if (!values) return { fields, errors }
-  const { length: l, width: w, height: h, side: a, radius, diameter } = values
+  const { length: l, width: w, height: h, side: a, radius } = values
   function areas(): Areas {
     switch (shape) {
       case "box":
@@ -51,7 +52,7 @@ export function calculate(
         return { total: base.plus(lateral), lateral, base, slant }
       }
       default: {
-        const r = radius ?? diameter!.div(2)
+        const r = radius!
         const base = pi.times(r.pow(2))
         if (shape === "sphere") return { total: base.times(4) }
         if (shape === "cylinder")
@@ -76,11 +77,7 @@ export function measurements(
     if (!value) return []
     const linear = key === "slant"
     const n = value.div(lengths[unit])
-    const rounded = (linear ? n : n.div(lengths[unit])).toSignificantDigits(12)
-    const number = rounded.toNumber().toLocaleString(lang, {
-      maximumSignificantDigits: 12,
-      notation: rounded.e < -6 || rounded.e >= 15 ? "scientific" : "standard",
-    })
+    const number = formatMeasurement(linear ? n : n.div(lengths[unit]), lang)
     return [{ key, text: number + " " + unit + (linear ? "" : "²") }]
   })
 }

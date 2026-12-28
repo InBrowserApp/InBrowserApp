@@ -102,7 +102,13 @@ export function SolidFields({
           variant="ghost"
           size="sm"
           className="min-h-9"
-          onClick={() => setInput(dimensions(blank, exampleHeight))}
+          onClick={() => {
+            const next = { ...input }
+            const defaults = dimensions(blank, exampleHeight)
+            for (const key of fields) next[key] = defaults[key]
+            setInput(next)
+            document.getElementById(id + fields[0])?.focus()
+          }}
         >
           {blank ? <BookOpen /> : <Eraser />}
           {blank ? m.example : m.clear}
@@ -159,6 +165,9 @@ export function SolidFields({
               {m[key]} <bdi>({symbols[key]})</bdi>
             </label>
             <div className="grid grid-cols-[minmax(0,1fr)_5rem] gap-2">
+              <span className="sr-only" id={id + key + "unit"}>
+                {field.unit}
+              </span>
               <Input
                 id={id + key}
                 required
@@ -168,7 +177,13 @@ export function SolidFields({
                 autoComplete="off"
                 className="h-11 tabular-nums md:text-base"
                 aria-invalid={invalid}
-                aria-describedby={invalid ? id + "error" : undefined}
+                aria-describedby={[
+                  id + key + "unit",
+                  invalid && id + "error",
+                  showSlant && key === "height" && id + "hint",
+                ]
+                  .filter(Boolean)
+                  .join(" ")}
                 onChange={(e) =>
                   change({
                     text: e.currentTarget.value.replace(
@@ -202,7 +217,11 @@ export function SolidFields({
           {m.invalid}
         </p>
       )}
-      {hint && <p className="text-sm text-muted-foreground">{hint}</p>}
+      {hint && (
+        <p id={id + "hint"} className="text-sm text-muted-foreground">
+          {hint}
+        </p>
+      )}
     </fieldset>
   )
 }

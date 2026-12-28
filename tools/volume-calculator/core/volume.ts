@@ -31,7 +31,7 @@ export function calculate(
 ) {
   const { fields, errors, values } = readDimensions(shape, round, input, lang)
   if (!values) return { fields, errors }
-  const { length, width, side, height, diameter, radius } = values
+  const { length, width, side, height, radius } = values
   function volume() {
     switch (shape) {
       case "box":
@@ -41,7 +41,7 @@ export function calculate(
       case "pyramid":
         return side!.pow(2).times(height!).div(3)
       default: {
-        const r = radius ?? diameter!.div(2)
+        const r = radius!
         if (shape === "sphere") return pi.times(r.pow(3)).times(4).div(3)
         const cylinder = pi.times(r.pow(2)).times(height!)
         return shape === "cone" ? cylinder.div(3) : cylinder
