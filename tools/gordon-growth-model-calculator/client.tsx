@@ -37,18 +37,19 @@ export default function GordonGrowthModelCalculator({
   const isolate = (s: string) =>
     lang === "ar" || lang === "he" ? "\u2066" + s + "\u2069" : s
   const metrics = ["value", "forward", "difference"] as const
-  const copy = result
-    ? [
-        m.timing + " · " + m[timing],
-        ...fields
-          .filter((k) => input[k].trim())
-          .map((k) => m[k] + " · " + isolate(input[k].trim())),
-        ...metrics.flatMap((k) =>
-          result[k] ? [m[k] + " · " + isolate(result[k])] : []
-        ),
-        m.note,
-      ].join("\n")
-    : ""
+  const copy =
+    result && !errors.price
+      ? [
+          m.timing + " · " + m[timing],
+          ...fields
+            .filter((k) => input[k].trim())
+            .map((k) => m[k] + " · " + isolate(input[k].trim())),
+          ...metrics.flatMap((k) =>
+            result[k] ? [m[k] + " · " + isolate(result[k])] : []
+          ),
+          m.note,
+        ].join("\n")
+      : ""
   function field(key: Field) {
     const error = errors[key]
     return (
@@ -102,7 +103,7 @@ export default function GordonGrowthModelCalculator({
             className={action}
             onClick={() => {
               setInput(empty ? example : blank)
-              setTiming("last")
+              if (empty) setTiming("last")
               document.getElementById(id + "dividend")?.focus()
             }}
           >

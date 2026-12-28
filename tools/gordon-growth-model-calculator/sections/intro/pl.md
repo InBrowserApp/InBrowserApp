@@ -6,9 +6,9 @@ Podziel następną roczną dywidendę przez różnicę między stopą zwrotu wym
 
 ## Której dywidendy użyć?
 
-Dla **Ostatnio wypłacona** wpisz łączną regularną dywidendę na akcję z ostatniego roku. Cztery kwartalne wypłaty po 0,50 dają rocznie 2. Przy wzroście 4% następna dywidenda to `2 × 1.04 = 2.08`. Jeśli masz już prognozę 2,08 na kolejny rok, wybierz **Następna oczekiwana**, aby użyć jej bezpośrednio.
+Dla **Ostatnio wypłacona** wpisz łączną regularną dywidendę na akcję z ostatniego roku. Cztery kwartalne wypłaty po 0,50 dają rocznie 2. Przy wzroście 4% następna dywidenda to `2 × 1,04 = 2,08`. Jeśli masz już prognozę 2,08 na kolejny rok, wybierz **Następna oczekiwana**, aby użyć jej bezpośrednio.
 
-Przy wymaganej stopie 9% szacowana wartość wynosi `2.08 / (0.09 − 0.04) = 41.60` na akcję. Przy cenie rynkowej 40 szacunek jest o 4% wyższy. Porównanie używa ceny rynkowej jako mianownika. Nie przewiduje 4% stopy zwrotu z inwestycji.
+Przy wymaganej stopie 9% szacowana wartość wynosi `2,08 / (0,09 − 0,04) = 41,60` na akcję. Przy cenie rynkowej 40 szacunek jest o 4% wyższy. Porównanie używa ceny rynkowej jako mianownika. Nie przewiduje 4% stopy zwrotu z inwestycji.
 
 ## Dlaczego wymagana stopa musi przewyższać wzrost?
 

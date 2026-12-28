@@ -57,10 +57,13 @@ test("requires convergent rates, positive amounts and complete local numbers", (
     dividend: "invalid",
     growth: "invalid",
   })
-  expect(calc({ price: "0" }).result).toBeUndefined()
+  expect(calc({ price: "0" }).result).toMatchObject({
+    value: "41.60",
+    difference: undefined,
+  })
   expect(calc({ dividend: "" }).result).toBeUndefined()
 })
-test("switches timing and clears invalid estimates before restoring the example", () => {
+test("preserves timing on clear and isolates invalid market prices", () => {
   render(<GordonGrowthModelCalculator messages={m} lang="en" />)
   const click = (name: string) =>
     fireEvent.click(screen.getByRole("button", { name }))
@@ -78,7 +81,23 @@ test("switches timing and clears invalid estimates before restoring the example"
     "disabled",
     true
   )
+  expect(screen.getByText("40.00")).toBeTruthy()
+  expect(screen.queryByText(m.difference)).toBeNull()
   click(m.clear)
+  expect(
+    screen.getByRole("button", { name: m.next }).getAttribute("aria-pressed")
+  ).toBe("true")
   click(m.example)
   expect(screen.getByText("41.60")).toBeTruthy()
+})
+
+test("distinguishes rounded amounts from exact market price matches", () => {
+  expect(calc({ rate: "9.00000001", price: "41.60" }).result).toMatchObject({
+    value: "≈ 41.60",
+    difference: "-2E-7%",
+  })
+  expect(
+    calc({ growth: "0", rate: "10", dividend: "2.0001", price: "20" }).result
+      ?.difference
+  ).toBe("+0.005%")
 })

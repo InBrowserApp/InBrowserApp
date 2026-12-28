@@ -6,9 +6,9 @@ Divisez le prochain dividende annuel par la différence entre le rendement exig�
 
 ## Quel dividende utiliser ?
 
-Pour **dernier versé**, saisissez le total des dividendes ordinaires par action de l’année écoulée. Quatre versements trimestriels de 0,50 donnent un dividende annuel de 2. Avec 4 % de croissance, le prochain dividende est `2 × 1.04 = 2.08`. Si vous prévoyez déjà 2,08 pour l’année suivante, choisissez **prochain prévu** pour l’utiliser directement.
+Pour **dernier versé**, saisissez le total des dividendes ordinaires par action de l’année écoulée. Quatre versements trimestriels de 0,50 donnent un dividende annuel de 2. Avec 4 % de croissance, le prochain dividende est `2 × 1,04 = 2,08`. Si vous prévoyez déjà 2,08 pour l’année suivante, choisissez **prochain prévu** pour l’utiliser directement.
 
-Avec un rendement exigé de 9 %, la valeur estimée est `2.08 / (0.09 − 0.04) = 41.60` par action. Pour un cours de 40, l’estimation est supérieure de 4 %. La comparaison utilise le cours comme dénominateur. Elle ne prédit pas un rendement d’investissement de 4 %.
+Avec un rendement exigé de 9 %, la valeur estimée est `2,08 / (0,09 − 0,04) = 41,60` par action. Pour un cours de 40, l’estimation est supérieure de 4 %. La comparaison utilise le cours comme dénominateur. Elle ne prédit pas un rendement d’investissement de 4 %.
 
 ## Pourquoi le rendement exigé doit-il dépasser la croissance ?
 

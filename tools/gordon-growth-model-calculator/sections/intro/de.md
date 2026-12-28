@@ -6,9 +6,9 @@ Teile die nächste Jahresdividende durch die Differenz zwischen Renditeforderung
 
 ## Welche Dividende verwenden?
 
-Für **Zuletzt gezahlt** gib die gesamten regulären Dividenden je Aktie des letzten Jahres ein. Vier Quartalszahlungen von 0,50 ergeben jährlich 2. Bei 4% Wachstum ist die nächste Dividende `2 × 1.04 = 2.08`. Liegt bereits eine Prognose von 2,08 für das nächste Jahr vor, wähle **Als Nächstes erwartet**, um sie direkt zu verwenden.
+Für **Zuletzt gezahlt** gib die gesamten regulären Dividenden je Aktie des letzten Jahres ein. Vier Quartalszahlungen von 0,50 ergeben jährlich 2. Bei 4% Wachstum ist die nächste Dividende `2 × 1,04 = 2,08`. Liegt bereits eine Prognose von 2,08 für das nächste Jahr vor, wähle **Als Nächstes erwartet**, um sie direkt zu verwenden.
 
-Bei 9% Renditeforderung beträgt der geschätzte Wert `2.08 / (0.09 − 0.04) = 41.60` je Aktie. Bei einem Börsenkurs von 40 liegt die Schätzung 4% über dem Kurs. Der Vergleich verwendet den Börsenkurs als Nenner. Er prognostiziert keine Anlagerendite von 4%.
+Bei 9% Renditeforderung beträgt der geschätzte Wert `2,08 / (0,09 − 0,04) = 41,60` je Aktie. Bei einem Börsenkurs von 40 liegt die Schätzung 4% über dem Kurs. Der Vergleich verwendet den Börsenkurs als Nenner. Er prognostiziert keine Anlagerendite von 4%.
 
 ## Warum muss die Renditeforderung das Wachstum übersteigen?
 

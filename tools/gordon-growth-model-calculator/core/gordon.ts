@@ -41,14 +41,13 @@ export function calculate(input: typeof blank, timing: Timing, lang: string) {
   }
   const { dividend, growth, rate, price } = values
   if (rate && growth && rate.lte(growth)) errors.rate = "spread"
-  if (!dividend || !growth || !rate || errors.rate || errors.price)
-    return { errors }
+  if (!dividend || !growth || !rate || errors.rate) return { errors }
   const forward =
     timing === "last" ? dividend.times(growth.plus(100)).div(100) : dividend
   const spread = rate.minus(growth)
   const numerator = forward.times(100)
   function format(n: Decimal, percent = false) {
-    const small = !n.isZero() && n.abs().lt(0.0001)
+    const small = !n.isZero() && n.abs().lt(percent ? 0.000001 : 0.0001)
     return new Intl.NumberFormat(lang, {
       ...(small
         ? { maximumSignificantDigits: 6, notation: "scientific" }
@@ -58,10 +57,13 @@ export function calculate(input: typeof blank, timing: Timing, lang: string) {
   }
   // Compare before rounding the valuation, including when the price is exactly fair.
   const market = price?.times(spread)
+  const value = format(numerator.div(spread))
+  const roundedToPrice =
+    price && market && !market.eq(numerator) && value === format(price)
   return {
     errors,
     result: {
-      value: format(numerator.div(spread)),
+      value: roundedToPrice ? "≈ " + value : value,
       forward: format(forward),
       difference: market
         ? format(numerator.minus(market).div(market), true)

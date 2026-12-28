@@ -6,9 +6,9 @@ Del neste årlige utbytte på forskjellen mellom aksjonærenes avkastningskrav o
 
 ## Hvilket utbytte skal brukes?
 
-For **Sist utbetalt** skriver du samlet ordinært utbytte per aksje siste år. Fire kvartalsutbetalinger på 0,50 gir årlig 2. Ved 4% vekst er neste utbytte `2 × 1.04 = 2.08`. Har du allerede et anslag på 2,08 for neste år, velg **Neste forventede** for å bruke det direkte.
+For **Sist utbetalt** skriver du samlet ordinært utbytte per aksje siste år. Fire kvartalsutbetalinger på 0,50 gir årlig 2. Ved 4% vekst er neste utbytte `2 × 1,04 = 2,08`. Har du allerede et anslag på 2,08 for neste år, velg **Neste forventede** for å bruke det direkte.
 
-Ved avkastningskrav 9% er anslått verdi `2.08 / (0.09 − 0.04) = 41.60` per aksje. Ved markedskurs 40 er anslaget 4% over kursen. Sammenligningen bruker markedskursen som nevner. Den spår ikke 4% investeringsavkastning.
+Ved avkastningskrav 9% er anslått verdi `2,08 / (0,09 − 0,04) = 41,60` per aksje. Ved markedskurs 40 er anslaget 4% over kursen. Sammenligningen bruker markedskursen som nevner. Den spår ikke 4% investeringsavkastning.
 
 ## Hvorfor må avkastningskravet overstige veksten?
 

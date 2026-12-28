@@ -6,9 +6,9 @@ Divida o próximo dividendo anual pela diferença entre o retorno exigido pelos 
 
 ## Qual dividendo usar?
 
-Para **último pago**, insira o total de dividendos regulares por ação do último ano. Quatro pagamentos trimestrais de 0,50 resultam em dividendo anual de 2. Com crescimento de 4%, o próximo dividendo é `2 × 1.04 = 2.08`. Se já tiver uma previsão de 2,08 para o próximo ano, escolha **próximo previsto** para usá-la diretamente.
+Para **último pago**, insira o total de dividendos regulares por ação do último ano. Quatro pagamentos trimestrais de 0,50 resultam em dividendo anual de 2. Com crescimento de 4%, o próximo dividendo é `2 × 1,04 = 2,08`. Se já tiver uma previsão de 2,08 para o próximo ano, escolha **próximo previsto** para usá-la diretamente.
 
-Com retorno exigido de 9%, o valor estimado é `2.08 / (0.09 − 0.04) = 41.60` por ação. Com preço de mercado de 40, a estimativa está 4% acima do preço. A comparação usa o preço de mercado como denominador. Ela não prevê retorno de investimento de 4%.
+Com retorno exigido de 9%, o valor estimado é `2,08 / (0,09 − 0,04) = 41,60` por ação. Com preço de mercado de 40, a estimativa está 4% acima do preço. A comparação usa o preço de mercado como denominador. Ela não prevê retorno de investimento de 4%.
 
 ## Por que o retorno exigido deve superar o crescimento?
 

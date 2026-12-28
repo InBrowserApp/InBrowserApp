@@ -6,9 +6,9 @@ Deel het volgende jaar dividend door het verschil tussen het vereiste rendement 
 
 ## Welk dividend gebruik ik?
 
-Vul bij **Laatst betaald** het totale reguliere dividend per aandeel van het afgelopen jaar in. Vier kwartaalbetalingen van 0,50 geven jaarlijks 2. Bij 4% groei is het volgende dividend `2 × 1.04 = 2.08`. Heb je al een prognose van 2,08 voor volgend jaar, kies dan **Volgend verwacht** om die direct te gebruiken.
+Vul bij **Laatst betaald** het totale reguliere dividend per aandeel van het afgelopen jaar in. Vier kwartaalbetalingen van 0,50 geven jaarlijks 2. Bij 4% groei is het volgende dividend `2 × 1,04 = 2,08`. Heb je al een prognose van 2,08 voor volgend jaar, kies dan **Volgend verwacht** om die direct te gebruiken.
 
-Bij een vereist rendement van 9% is de geschatte waarde `2.08 / (0.09 − 0.04) = 41.60` per aandeel. Bij een marktkoers van 40 ligt de schatting 4% boven de koers. De vergelijking gebruikt de marktkoers als noemer. Ze voorspelt geen beleggingsrendement van 4%.
+Bij een vereist rendement van 9% is de geschatte waarde `2,08 / (0,09 − 0,04) = 41,60` per aandeel. Bij een marktkoers van 40 ligt de schatting 4% boven de koers. De vergelijking gebruikt de marktkoers als noemer. Ze voorspelt geen beleggingsrendement van 4%.
 
 ## Waarom moet het vereiste rendement hoger zijn dan de groei?
 

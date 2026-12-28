@@ -6,9 +6,9 @@ Bagi dividen tahunan berikutnya dengan selisih antara imbal hasil yang disyaratk
 
 ## Dividen mana yang digunakan?
 
-Untuk terakhir dibayar, masukkan total dividen reguler per saham selama tahun lalu. Empat pembayaran kuartalan sebesar 0,50 menghasilkan dividen tahunan 2. Dengan pertumbuhan 4%, dividen berikutnya adalah `2 × 1.04 = 2.08`. Jika sudah memiliki proyeksi 2,08 untuk tahun depan, pilih perkiraan berikutnya untuk menggunakannya langsung.
+Untuk terakhir dibayar, masukkan total dividen reguler per saham selama tahun lalu. Empat pembayaran kuartalan sebesar 0,50 menghasilkan dividen tahunan 2. Dengan pertumbuhan 4%, dividen berikutnya adalah `2 × 1,04 = 2,08`. Jika sudah memiliki proyeksi 2,08 untuk tahun depan, pilih perkiraan berikutnya untuk menggunakannya langsung.
 
-Pada imbal hasil yang disyaratkan 9%, nilai perkiraan adalah `2.08 / (0.09 − 0.04) = 41.60` per saham. Pada harga pasar 40, perkiraan 4% di atas harga. Perbandingan memakai harga pasar sebagai penyebut dan tidak memprediksi imbal hasil investasi 4%.
+Pada imbal hasil yang disyaratkan 9%, nilai perkiraan adalah `2,08 / (0,09 − 0,04) = 41,60` per saham. Pada harga pasar 40, perkiraan 4% di atas harga. Perbandingan memakai harga pasar sebagai penyebut dan tidak memprediksi imbal hasil investasi 4%.
 
 ## Mengapa imbal hasil yang disyaratkan harus melebihi pertumbuhan?
 

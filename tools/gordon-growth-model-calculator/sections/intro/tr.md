@@ -6,9 +6,9 @@ Sonraki yıllık temettüyü, hissedarların talep ettiği getiri ile temettü b
 
 ## Hangi temettüyü kullanmalıyım?
 
-**Son ödenen** için geçen yılki hisse başına düzenli temettü toplamını girin. Üç ayda bir yapılan dört adet 0,50 ödeme, yıllık 2 temettü verir. %4 büyümeyle sonraki temettü `2 × 1.04 = 2.08` olur. Gelecek yıl için zaten 2,08 tahmininiz varsa doğrudan kullanmak üzere **beklenen sonraki** seçeneğini seçin.
+**Son ödenen** için geçen yılki hisse başına düzenli temettü toplamını girin. Üç ayda bir yapılan dört adet 0,50 ödeme, yıllık 2 temettü verir. %4 büyümeyle sonraki temettü `2 × 1,04 = 2,08` olur. Gelecek yıl için zaten 2,08 tahmininiz varsa doğrudan kullanmak üzere **beklenen sonraki** seçeneğini seçin.
 
-Talep edilen getiri %9 ise tahmini değer hisse başına `2.08 / (0.09 − 0.04) = 41.60` olur. Piyasa fiyatı 40 ise tahmin fiyatın %4 üzerindedir. Karşılaştırmada payda piyasa fiyatıdır. Bu, %4 yatırım getirisi öngörmez.
+Talep edilen getiri %9 ise tahmini değer hisse başına `2,08 / (0,09 − 0,04) = 41,60` olur. Piyasa fiyatı 40 ise tahmin fiyatın %4 üzerindedir. Karşılaştırmada payda piyasa fiyatıdır. Bu, %4 yatırım getirisi öngörmez.
 
 ## Talep edilen getiri neden büyümeyi aşmalı?
 

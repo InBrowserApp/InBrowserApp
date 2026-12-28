@@ -6,9 +6,9 @@ Dela nästa årsutdelning med skillnaden mellan aktieägarnas avkastningskrav oc
 
 ## Vilken utdelning ska jag använda?
 
-För **Senast betald** anger du föregående års totala ordinarie utdelning per aktie. Fyra kvartalsbetalningar på 0,50 ger 2 per år. Vid 4% tillväxt är nästa utdelning `2 × 1.04 = 2.08`. Har du redan en prognos på 2,08 för nästa år, välj **Nästa förväntade** för att använda den direkt.
+För **Senast betald** anger du föregående års totala ordinarie utdelning per aktie. Fyra kvartalsbetalningar på 0,50 ger 2 per år. Vid 4% tillväxt är nästa utdelning `2 × 1,04 = 2,08`. Har du redan en prognos på 2,08 för nästa år, välj **Nästa förväntade** för att använda den direkt.
 
-Vid avkastningskrav 9% är uppskattat värde `2.08 / (0.09 − 0.04) = 41.60` per aktie. Vid marknadskurs 40 ligger uppskattningen 4% över kursen. Jämförelsen använder marknadskursen som nämnare. Den förutsäger inte 4% investeringsavkastning.
+Vid avkastningskrav 9% är uppskattat värde `2,08 / (0,09 − 0,04) = 41,60` per aktie. Vid marknadskurs 40 ligger uppskattningen 4% över kursen. Jämförelsen använder marknadskursen som nämnare. Den förutsäger inte 4% investeringsavkastning.
 
 ## Varför måste avkastningskravet överstiga tillväxten?
 

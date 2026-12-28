@@ -6,9 +6,9 @@ Chia cổ tức năm tiếp theo cho hiệu giữa tỷ suất sinh lời cổ �
 
 ## Nên dùng khoản cổ tức nào?
 
-Chọn “Đã trả gần nhất” và nhập tổng cổ tức thường lệ trên mỗi cổ phiếu trong năm qua. Bốn khoản hằng quý 0,50 cho tổng năm là 2. Với tăng trưởng 4%, cổ tức tiếp theo là `2 × 1.04 = 2.08`. Nếu đã dự báo 2,08 cho năm tới, chọn “Dự kiến trả tiếp theo” để dùng trực tiếp.
+Chọn “Đã trả gần nhất” và nhập tổng cổ tức thường lệ trên mỗi cổ phiếu trong năm qua. Bốn khoản hằng quý 0,50 cho tổng năm là 2. Với tăng trưởng 4%, cổ tức tiếp theo là `2 × 1,04 = 2,08`. Nếu đã dự báo 2,08 cho năm tới, chọn “Dự kiến trả tiếp theo” để dùng trực tiếp.
 
-Với tỷ suất yêu cầu 9%, giá trị ước tính mỗi cổ phiếu là `2.08 / (0.09 − 0.04) = 41.60`. Nếu giá thị trường là 40, ước tính cao hơn giá 4%. Phép so sánh lấy giá thị trường làm mẫu số, không dự báo lợi nhuận đầu tư 4%.
+Với tỷ suất yêu cầu 9%, giá trị ước tính mỗi cổ phiếu là `2,08 / (0,09 − 0,04) = 41,60`. Nếu giá thị trường là 40, ước tính cao hơn giá 4%. Phép so sánh lấy giá thị trường làm mẫu số, không dự báo lợi nhuận đầu tư 4%.
 
 ## Vì sao tỷ suất yêu cầu phải lớn hơn tăng trưởng?
 

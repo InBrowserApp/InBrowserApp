@@ -6,9 +6,9 @@ Dividi il prossimo dividendo annuo per la differenza tra il rendimento richiesto
 
 ## Quale dividendo usare?
 
-Per **ultimo pagato**, inserisci il totale dei dividendi ordinari per azione dell’ultimo anno. Quattro pagamenti trimestrali di 0,50 danno un dividendo annuo di 2. Con crescita del 4%, il prossimo dividendo è `2 × 1.04 = 2.08`. Se hai già una previsione di 2,08 per il prossimo anno, seleziona **prossimo previsto** per usarla direttamente.
+Per **ultimo pagato**, inserisci il totale dei dividendi ordinari per azione dell’ultimo anno. Quattro pagamenti trimestrali di 0,50 danno un dividendo annuo di 2. Con crescita del 4%, il prossimo dividendo è `2 × 1,04 = 2,08`. Se hai già una previsione di 2,08 per il prossimo anno, seleziona **prossimo previsto** per usarla direttamente.
 
-Con rendimento richiesto del 9%, il valore stimato è `2.08 / (0.09 − 0.04) = 41.60` per azione. Con prezzo di mercato 40, la stima è superiore del 4%. Il confronto usa il prezzo di mercato come denominatore. Non prevede un rendimento dell’investimento del 4%.
+Con rendimento richiesto del 9%, il valore stimato è `2,08 / (0,09 − 0,04) = 41,60` per azione. Con prezzo di mercato 40, la stima è superiore del 4%. Il confronto usa il prezzo di mercato come denominatore. Non prevede un rendimento dell’investimento del 4%.
 
 ## Perché il rendimento richiesto deve superare la crescita?
 

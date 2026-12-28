@@ -6,9 +6,9 @@ Divide el próximo dividendo anual entre la diferencia entre la rentabilidad exi
 
 ## ¿Qué dividendo debo usar?
 
-Para **último pagado**, introduce el dividendo ordinario total por acción del último año. Cuatro pagos trimestrales de 0,50 dan un dividendo anual de 2. Con crecimiento del 4 %, el próximo dividendo es `2 × 1.04 = 2.08`. Si ya tienes una previsión de 2,08 para el próximo año, selecciona **próximo previsto** para usarla directamente.
+Para **último pagado**, introduce el dividendo ordinario total por acción del último año. Cuatro pagos trimestrales de 0,50 dan un dividendo anual de 2. Con crecimiento del 4 %, el próximo dividendo es `2 × 1,04 = 2,08`. Si ya tienes una previsión de 2,08 para el próximo año, selecciona **próximo previsto** para usarla directamente.
 
-Con una rentabilidad exigida del 9 %, el valor estimado es `2.08 / (0.09 − 0.04) = 41.60` por acción. Con un precio de mercado de 40, la estimación está un 4 % por encima. La comparación usa el precio de mercado como denominador. No predice una rentabilidad de inversión del 4 %.
+Con una rentabilidad exigida del 9 %, el valor estimado es `2,08 / (0,09 − 0,04) = 41,60` por acción. Con un precio de mercado de 40, la estimación está un 4 % por encima. La comparación usa el precio de mercado como denominador. No predice una rentabilidad de inversión del 4 %.
 
 ## ¿Por qué debe superar la rentabilidad exigida al crecimiento?
 
