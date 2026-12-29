@@ -44,12 +44,26 @@ export async function convert(files: File[]): Promise<Result> {
   try {
     const sources = []
     if (zip) {
+      // Discord localizes the parent folder. Verify an unfamiliar root by
+      // the channel metadata alongside messages.json without reading it.
+      const channelFiles = new Set(
+        zip.entries
+          .filter((e) => e.kind === "file" && e.path.endsWith("/channel.json"))
+          .map((e) => e.path)
+      )
       const seen = new Set<string>()
       for (const { path, kind, size } of zip.entries) {
-        const channel = path.match(
-          /^(?:(?:[^/]+\/)?messages\/)?c?(\d{1,20})\/messages\.json$/i
-        )?.[1]
-        if (kind !== "file" || !channel || path.startsWith("__MACOSX/"))
+        if (kind !== "file" || path.startsWith("__MACOSX/")) continue
+        const match =
+          /^(?:(?:[^/]+\/)?([^/]+)\/)?c?(\d{1,20})\/messages\.json$/i.exec(path)
+        if (!match) continue
+        const folder = match[1]
+        const channel = match[2]!
+        if (
+          folder &&
+          folder.toLowerCase() !== "messages" &&
+          !channelFiles.has(path.replace(/messages\.json$/i, "channel.json"))
+        )
           continue
         if (seen.has(channel)) return { error: "error" }
         seen.add(channel)

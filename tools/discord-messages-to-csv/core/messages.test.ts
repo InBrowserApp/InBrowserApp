@@ -117,6 +117,7 @@ it("ignores metadata and preserves attachment-only messages in localized exports
   }
   const zip = await archive({
     ["__MACOSX/" + path]: "unrelated",
+    "Nachrichten/c123456789012345678/channel.json": "unread metadata",
     [path]: JSON.stringify([row]),
   })
   const result = await convert([zip])
