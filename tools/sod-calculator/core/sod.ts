@@ -39,8 +39,11 @@ export function estimate(plan: Plan, mode: Mode, lang: string) {
     const text = plan[key].trim()
     const optional = key === "extra" || key === "price"
     if (!text) return optional ? new D(0) : undefined
-    const value = readCell(text, lang)
-    if (!value || value.replace(/\D/g, "").length > 12) {
+    const value =
+      text.length <= 48 &&
+      text.replace(/[^\p{Nd}]/gu, "").length <= 12 &&
+      readCell(text, lang)
+    if (!value) {
       errors[key] = "invalid"
       return
     }
@@ -68,8 +71,10 @@ export function estimate(plan: Plan, mode: Mode, lang: string) {
   const formatNumber = new Intl.NumberFormat(lang, {
     maximumFractionDigits: 20,
   })
-  const format = (n: Decimal) => formatNumber.format(n.toFixed() as `${number}`)
-  function order(count: Decimal) {
+  const tiny = new Intl.NumberFormat(lang, { maximumSignificantDigits: 12 })
+  const format = (n: Decimal) =>
+    (n.lt("1e-20") ? tiny : formatNumber).format(n.toFixed() as `${number}`)
+  const order = (count: Decimal) => {
     return {
       surplus: format(count.times(coverage).minus(target)),
       cost: plan.price.trim() ? format(count.times(price)) : undefined,

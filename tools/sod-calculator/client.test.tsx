@@ -95,3 +95,21 @@ test("isolates left-to-right values for RTL clipboard output", async () => {
   await screen.findByText(m.copied)
   expect(writeText.mock.calls[0]![0]).toContain("\u2066105 m²\u2069")
 })
+test("keeps tiny targets visible and checks digits before normalization", () => {
+  expect(
+    estimate(
+      {
+        ...example("m"),
+        length: "0.00000000001",
+        width: "0.00000000001",
+        extra: "0",
+      },
+      "rectangle",
+      "en"
+    ).result?.target
+  ).toBe("0.0000000000000000000001")
+  expect(calc({ area: ".123456789012", extra: "0" }).result?.target).toBe(
+    "0.123456789012"
+  )
+  expect(calc({ area: "１".repeat(1000) }).errors.area).toBe("invalid")
+})
