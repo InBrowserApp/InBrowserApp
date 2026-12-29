@@ -1,0 +1,20 @@
+{
+  "solve": "Bereken",
+  "friction": "Wrijvingskracht",
+  "normal": "Normaalkracht",
+  "coefficient": "Wrijvingscoëfficiënt",
+  "kinetic": "Glijwrijving",
+  "static": "Maximale statische wrijving",
+  "type": "Soort wrijving",
+  "limit": "Gebruik de kracht vlak voordat het voorwerp gaat glijden. In rust kan de statische wrijving kleiner zijn.",
+  "unit": "Eenheid voor {field}",
+  "invalid": "Vul nul of een positief getal in zonder scheidingstekens voor duizendtallen of exponenten.",
+  "tooLong": "Gebruik maximaal 48 tekens.",
+  "unknown": "Beide waarden zijn nul. De onbekende is niet te bepalen.",
+  "impossible": "Bij een wrijvingskracht ongelijk aan nul moeten de normaalkracht en de wrijvingscoëfficiënt positief zijn.",
+  "example": "Voorbeeld laden",
+  "clear": "Wissen",
+  "copy": "Resultaat kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

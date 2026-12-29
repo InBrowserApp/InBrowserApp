@@ -72608,6 +72608,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "friction-calculator",
+    category: "science",
+    icon: "arrow-left-right",
+    tags: [
+      "friction calculator",
+      "kinetic friction",
+      "sliding friction",
+      "maximum static friction",
+      "coefficient of friction",
+      "normal force",
+      "classical mechanics",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة قوة الاحتكاك",
+        description:
+          "احسب قوة الاحتكاك الحركي أو أقصى احتكاك سكوني من القوة العمودية ومعامل الاحتكاك، أو أوجد أحدهما من قوة الاحتكاك المقاسة.",
+      },
+      de: {
+        name: "Reibungskraft berechnen",
+        description:
+          "Berechne Gleitreibungskraft oder maximale Haftreibungskraft aus Normalkraft und Reibungskoeffizient. Aus der gemessenen Reibungskraft lässt sich auch eine der beiden Größen bestimmen.",
+      },
+      en: {
+        name: "Friction Calculator",
+        description:
+          "Calculate kinetic friction or maximum static friction from the normal force and coefficient of friction. Solve for either input from a measured force.",
+      },
+      es: {
+        name: "Calculadora de fuerza de fricción",
+        description:
+          "Calcula la fricción cinética o estática máxima con la fuerza normal y el coeficiente de fricción. Despeja cualquiera de ellos a partir de la fricción medida.",
+      },
+      fr: {
+        name: "Calculateur de force de frottement",
+        description:
+          "Calculez le frottement cinétique ou statique maximal à partir de la force normale et du coefficient de frottement, ou déduisez l’un des deux d’une force mesurée.",
+      },
+      he: {
+        name: "מחשבון כוח חיכוך",
+        description:
+          "חשבו חיכוך קינטי או חיכוך סטטי מרבי לפי הכוח הנורמלי ומקדם החיכוך, או מצאו אחד מהם לפי כוח החיכוך שנמדד.",
+      },
+      hi: {
+        name: "घर्षण बल कैलकुलेटर",
+        description:
+          "अभिलंब बल और घर्षण गुणांक से गतिज घर्षण या अधिकतम स्थैतिक घर्षण निकालें। मापे गए घर्षण बल से इनमें से कोई एक राशि भी निकाल सकते हैं।",
+      },
+      id: {
+        name: "Kalkulator gaya gesek",
+        description:
+          "Hitung gaya gesek kinetis atau statis maksimum dari gaya normal dan koefisien gesek. Cari juga salah satunya dari gaya gesek yang terukur.",
+      },
+      it: {
+        name: "Calcolatore della forza di attrito",
+        description:
+          "Calcola l’attrito dinamico o statico massimo dalla forza normale e dal coefficiente di attrito. Ricava una delle due grandezze dall’attrito misurato.",
+      },
+      ja: {
+        name: "摩擦力計算機",
+        description:
+          "垂直抗力と摩擦係数から動摩擦力または最大静止摩擦力を計算します。測定した摩擦力から垂直抗力や摩擦係数を逆算することもできます。",
+      },
+      ko: {
+        name: "마찰력 계산기",
+        description:
+          "수직항력과 마찰 계수로 운동 마찰력 또는 최대 정지 마찰력을 계산하세요. 측정한 마찰력으로 수직항력이나 마찰 계수도 구할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator daya geseran",
+        description:
+          "Kira geseran kinetik atau geseran statik maksimum daripada daya normal dan pekali geseran. Cari juga salah satu nilai itu daripada daya geseran yang diukur.",
+      },
+      nl: {
+        name: "Wrijvingskracht berekenen",
+        description:
+          "Bereken de glijwrijving of maximale statische wrijving uit normaalkracht en wrijvingscoëfficiënt. Bepaal ook een van deze waarden uit de gemeten wrijvingskracht.",
+      },
+      no: {
+        name: "Friksjonskalkulator",
+        description:
+          "Beregn glidefriksjon eller maksimal statisk friksjon fra normalkraft og friksjonskoeffisient. Finn også en av størrelsene fra målt friksjonskraft.",
+      },
+      pl: {
+        name: "Kalkulator siły tarcia",
+        description:
+          "Oblicz tarcie kinetyczne lub maksymalne tarcie statyczne z siły normalnej i współczynnika tarcia. Wyznacz też jedną z tych wielkości z pomiaru siły tarcia.",
+      },
+      pt: {
+        name: "Calculadora de força de atrito",
+        description:
+          "Calcule o atrito cinético ou o atrito estático máximo com a força normal e o coeficiente de atrito. Encontre também uma dessas grandezas a partir do atrito medido.",
+      },
+      ru: {
+        name: "Калькулятор силы трения",
+        description:
+          "Рассчитайте силу трения скольжения или максимальную силу трения покоя по реакции опоры и коэффициенту трения. Найдите и любую из этих величин по измеренной силе трения.",
+      },
+      sv: {
+        name: "Beräkna friktionskraft",
+        description:
+          "Beräkna glidfriktion eller maximal statisk friktion utifrån normalkraft och friktionskoefficient. Bestäm även någon av dessa med uppmätt friktionskraft.",
+      },
+      th: {
+        name: "เครื่องคำนวณแรงเสียดทาน",
+        description:
+          "คำนวณแรงเสียดทานจลน์หรือแรงเสียดทานสถิตสูงสุดจากแรงปฏิกิริยาตั้งฉากและสัมประสิทธิ์ความเสียดทาน หรือหาค่าใดค่าหนึ่งจากแรงเสียดทานที่วัดได้",
+      },
+      tr: {
+        name: "Sürtünme kuvveti hesaplama",
+        description:
+          "Normal kuvvet ve sürtünme katsayısıyla kinetik veya maksimum statik sürtünmeyi hesaplayın. Ölçülen sürtünme kuvvetinden bu iki değerden birini bulun.",
+      },
+      vi: {
+        name: "Máy tính lực ma sát",
+        description:
+          "Tính lực ma sát trượt hoặc lực ma sát nghỉ cực đại từ phản lực pháp tuyến và hệ số ma sát. Tìm một trong hai đại lượng này từ lực ma sát đo được.",
+      },
+      "zh-CN": {
+        name: "摩擦力计算器",
+        description:
+          "根据法向力和摩擦系数计算滑动摩擦力或最大静摩擦力。也可利用实测摩擦力反求法向力或摩擦系数。",
+      },
+      "zh-TW": {
+        name: "摩擦力計算機",
+        description:
+          "輸入正向力與摩擦係數，計算動摩擦力或最大靜摩擦力。也可以用實測的摩擦力反推正向力或摩擦係數。",
+      },
+    },
+  },
+  {
     slug: "friedman-test-calculator",
     category: "math",
     icon: "chart-no-axes-column-increasing",

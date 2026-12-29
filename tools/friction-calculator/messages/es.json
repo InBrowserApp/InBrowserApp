@@ -1,0 +1,20 @@
+{
+  "solve": "Calcular",
+  "friction": "Fuerza de fricción",
+  "normal": "Fuerza normal",
+  "coefficient": "Coeficiente de fricción",
+  "kinetic": "Fricción cinética",
+  "static": "Fricción estática máxima",
+  "type": "Tipo de fricción",
+  "limit": "Usa la fuerza justo antes de que el objeto empiece a deslizarse. En reposo, la fricción estática puede ser menor.",
+  "unit": "Unidad de {field}",
+  "invalid": "Introduce cero o un número positivo sin separadores de miles ni exponentes.",
+  "tooLong": "Usa un máximo de 48 caracteres.",
+  "unknown": "Ambos valores son cero. No se puede determinar la incógnita.",
+  "impossible": "Si la fricción no es cero, la fuerza normal y el coeficiente deben ser positivos.",
+  "example": "Cargar ejemplo",
+  "clear": "Borrar",
+  "copy": "Copiar resultado",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

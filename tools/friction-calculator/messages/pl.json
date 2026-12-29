@@ -1,0 +1,20 @@
+{
+  "solve": "Oblicz",
+  "friction": "Siła tarcia",
+  "normal": "Siła normalna",
+  "coefficient": "Współczynnik tarcia",
+  "kinetic": "Tarcie kinetyczne",
+  "static": "Maksymalne tarcie statyczne",
+  "type": "Rodzaj tarcia",
+  "limit": "Użyj siły tuż przed rozpoczęciem poślizgu. W spoczynku tarcie statyczne może być mniejsze.",
+  "unit": "Jednostka dla {field}",
+  "invalid": "Wpisz zero lub liczbę dodatnią bez separatorów tysięcy i bez wykładnika.",
+  "tooLong": "Użyj maksymalnie 48 znaków.",
+  "unknown": "Obie wartości są zerowe. Nie można wyznaczyć niewiadomej.",
+  "impossible": "Przy niezerowym tarciu siła normalna i współczynnik tarcia muszą być dodatnie.",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść",
+  "copy": "Kopiuj wynik",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się"
+}

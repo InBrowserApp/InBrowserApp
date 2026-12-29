@@ -562,6 +562,7 @@
     "@tool/free-cash-flow-calculator": "workspace:*",
     "@tool/freelance-rate-calculator": "workspace:*",
     "@tool/fret-calculator": "workspace:*",
+    "@tool/friction-calculator": "workspace:*",
     "@tool/friedman-test-calculator": "workspace:*",
     "@tool/fuel-cost-calculator": "workspace:*",
     "@tool/fuel-economy-calculator": "workspace:*",

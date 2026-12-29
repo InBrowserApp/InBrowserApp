@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore della forza di attrito",
+  "description": "Calcola l’attrito dinamico o statico massimo dalla forza normale e dal coefficiente di attrito. Ricava una delle due grandezze dall’attrito misurato."
+}

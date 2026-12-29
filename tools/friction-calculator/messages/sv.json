@@ -1,0 +1,20 @@
+{
+  "solve": "Beräkna",
+  "friction": "Friktionskraft",
+  "normal": "Normalkraft",
+  "coefficient": "Friktionskoefficient",
+  "kinetic": "Glidfriktion",
+  "static": "Maximal statisk friktion",
+  "type": "Typ av friktion",
+  "limit": "Använd kraften precis innan föremålet börjar glida. I vila kan den statiska friktionen vara mindre.",
+  "unit": "Enhet för {field}",
+  "invalid": "Ange noll eller ett positivt tal utan tusentalsavgränsare eller exponent.",
+  "tooLong": "Använd högst 48 tecken.",
+  "unknown": "Båda värdena är noll. Det okända värdet kan inte bestämmas.",
+  "impossible": "Om friktionen inte är noll måste normalkraften och friktionskoefficienten vara positiva.",
+  "example": "Ladda exempel",
+  "clear": "Rensa",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

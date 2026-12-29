@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de force de frottement",
+  "description": "Calculez le frottement cinétique ou statique maximal à partir de la force normale et du coefficient de frottement, ou déduisez l’un des deux d’une force mesurée."
+}
