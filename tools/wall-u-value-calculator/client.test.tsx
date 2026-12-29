@@ -66,6 +66,11 @@ it("never silently drops a blank or invalid layer, and copies the corrected resu
   click("Remove layer 3")
   screen.getByText("0.348432")
   click("Remove layer 1")
+  const remaining = screen.getByRole("group", { name: "Layer 1" })
+  await waitFor(() =>
+    expect(document.activeElement).toBe(remaining.querySelector("input"))
+  )
+  expect(screen.queryByRole("group", { name: "Layer 2" })).toBeNull()
   screen.getByText("2.7027")
   click(m.clear)
   screen.getByText(m.empty)

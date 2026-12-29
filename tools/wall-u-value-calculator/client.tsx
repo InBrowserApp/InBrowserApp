@@ -132,10 +132,15 @@ export default function WallUValueCalculator({
           </Button>
         </div>
         {layers.map((l, i) => (
-          <fieldset key={l.id} className="grid min-w-0 gap-2 border-t pt-2">
-            <legend className="sr-only">{label(m.layer, i)}</legend>
+          <fieldset
+            key={l.id}
+            aria-labelledby={id + l.id}
+            className="grid min-w-0 gap-2 border-t pt-2"
+          >
             <div className={bar}>
-              <span className="font-medium">{label(m.layer, i)}</span>
+              <span id={id + l.id} className="font-medium">
+                {label(m.layer, i)}
+              </span>
               <div className="flex flex-wrap items-center gap-1">
                 <bdi dir="ltr" className="text-sm tabular-nums">
                   R = {rows[i]!.r ?? "—"} {unit}
