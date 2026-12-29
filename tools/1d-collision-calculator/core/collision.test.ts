@@ -78,3 +78,23 @@ it("ignores hidden drafts and rejects invalid or incomplete fields", () => {
   for (const u2 of ["3", "4"])
     expect(calculate({ ...example, u2 }, "elastic", "en").apart).toBe(true)
 })
+
+it("retains tiny energy losses even with a large common velocity", () => {
+  const r = calculate(
+    {
+      ...example,
+      u1: "100000000000000001",
+      u2: "100000000000000000",
+      e: "0,5",
+    },
+    "custom",
+    "de"
+  ).result!
+  expect(r.lost.toFixed()).toBe("0.25")
+  expect(r.v2.minus(r.v1).eq("0.5")).toBe(true)
+})
+it("explains the input length limit without truncating the value", () => {
+  expect(
+    calculate({ ...example, m1: "9".repeat(25) }, "elastic", "en").errors.m1
+  ).toBe("tooLong")
+})

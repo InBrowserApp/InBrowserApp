@@ -10,12 +10,16 @@ export const example = { m1: "2", m2: "1", u1: "3", u2: "0", e: "0.5" }
 const D = Decimal.clone({ precision: 180 })
 export function calculate(values: Inputs, mode: Mode, lang: string) {
   const errors: Partial<
-    Record<keyof Inputs, "invalid" | "positive" | "range">
+    Record<keyof Inputs, "invalid" | "positive" | "range" | "tooLong">
   > = {}
   function read(key: keyof Inputs) {
     const raw = values[key].trim()
     if (!raw) return
-    const text = raw.length <= 24 && readCell(raw, lang)
+    if (raw.length > 24) {
+      errors[key] = "tooLong"
+      return
+    }
+    const text = readCell(raw, lang)
     if (!text) {
       errors[key] = "invalid"
       return

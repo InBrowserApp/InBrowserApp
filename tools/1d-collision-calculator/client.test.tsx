@@ -23,7 +23,7 @@ it("updates outcomes, retains custom restitution and restores the example", () =
     screen.getByRole("button", { name: m.copy }).hasAttribute("disabled")
   ).toBe(true)
   fireEvent.click(screen.getByText(m.example))
-  expect(screen.getByText("4 m/s")).toBeTruthy()
+  expect(screen.getByText("2.25 J")).toBeTruthy()
   expect(document.activeElement).toBe(screen.getByLabelText(/Mass 1/))
 })
 it("withholds results for a widening gap and isolates signed RTL results", () => {

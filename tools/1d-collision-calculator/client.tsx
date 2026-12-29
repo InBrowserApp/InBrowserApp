@@ -39,16 +39,17 @@ export default function CollisionCalculator({
   const [mode, setMode] = useState<Mode>("elastic")
   const example = { ...sample, e: Number(sample.e).toLocaleString(lang) }
   const [input, setInput] = useState(example)
+  const empty = Object.entries(input).every(
+    ([key, v]) => (key === "e" && mode !== "custom") || !v.trim()
+  )
   const { errors, apart, result } = calculate(input, mode, lang)
   const rows = (Object.keys(units) as Metric[]).map((key) => {
     const v = result?.[key]
     if (!v) return { key, text: "" }
-    const n = v.abs()
     const text = new Intl.NumberFormat(lang, {
       maximumSignificantDigits: 10,
       useGrouping: false,
-      notation:
-        n.gte(1e10) || (!n.isZero() && n.lt(1e-5)) ? "scientific" : "standard",
+      notation: v.e >= 10 || v.e < -5 ? "scientific" : "standard",
     }).format(v.toFixed() as `${number}`)
     return { key, text: text + " " + units[key] }
   })
@@ -107,7 +108,6 @@ export default function CollisionCalculator({
   }
   function reset(next: typeof example) {
     setInput(next)
-    if (next === example) setMode("elastic")
     document.getElementById(id + "m1")?.focus()
   }
   return (
@@ -146,6 +146,7 @@ export default function CollisionCalculator({
             size="sm"
             variant="outline"
             className={action}
+            disabled={!empty}
             onClick={() => reset(example)}
           >
             <RotateCcw />
@@ -155,6 +156,7 @@ export default function CollisionCalculator({
             size="sm"
             variant="ghost"
             className={action}
+            disabled={empty}
             onClick={() => reset(blank)}
           >
             <Trash2 />
