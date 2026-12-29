@@ -6,7 +6,7 @@
   "rate": "Kadar diskaun (WACC, %)",
   "terminal": "Pertumbuhan kekal (%)",
   "debt": "Hutang bersih (lalai 0)",
-  "shares": "Saham terbitan (pilihan)",
+  "shares": "Bilangan saham dalam edaran (pilihan)",
   "hint": "Gunakan skala yang sama untuk amaun dan saham, contohnya juta. Masukkan tunai bersih sebagai hutang negatif.",
   "clear": "Kosongkan",
   "example": "Muatkan contoh",

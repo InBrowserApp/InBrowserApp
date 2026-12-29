@@ -1,6 +1,6 @@
 ## DCF değerlemesinde hangi nakit akışı kullanılmalı?
 
-Temsili bir firmaya serbest nakit akışıyla (FCFF) başlayın. Yaygın bir tahmin, vergi sonrası faaliyet kârına amortisman ve itfa paylarını ekleyip sermaye harcamalarını ve işletme sermayesindeki artışı çıkarır. Bu akış hem borç verenlere hem hissedarlara aittir. Faiz veya borç ödemeleri sonrası nakit akışı, [ağırlıklı ortalama sermaye maliyetiyle](../wacc-calculator/) iskonto edilmeden önce düzeltilmelidir.
+Şirketin olağan faaliyetlerini yansıtan bir yılın firmaya serbest nakit akışını (FCFF) esas alın. Yaygın bir tahmin, vergi sonrası faaliyet kârına amortisman ve itfa paylarını ekleyip sermaye harcamalarını ve işletme sermayesindeki artışı çıkarır. Bu akış hem borç verenlere hem hissedarlara aittir. Faiz veya borç ödemeleri sonrası nakit akışı, [ağırlıklı ortalama sermaye maliyetiyle](../wacc-calculator/) iskonto edilmeden önce düzeltilmelidir.
 
 Tek bir para birimi ve ölçek kullanın. Nakit akışı ve net borç milyon cinsindeyse hisse sayısını da milyon cinsinden girin. Nakit borcu aşıyorsa net borç negatiftir.
 
