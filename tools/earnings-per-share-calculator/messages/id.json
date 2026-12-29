@@ -1,5 +1,5 @@
 {
-  "income": "Laba atau rugi bersih yang diatribusikan kepada entitas induk",
+  "income": "Laba atau rugi bersih yang diatribusikan kepada pemilik entitas induk",
   "preferred": "Dividen saham preferen (opsional)",
   "shares": "Rata-rata tertimbang saham biasa yang beredar",
   "hint": "Gunakan periode dan skala yang sama untuk ketiga angka, misalnya jutaan. Kosongkan dividen jika sudah dikurangkan.",
