@@ -23,7 +23,6 @@ export default function EarningsPerShareCalculator({
   useEffect(() => setReady(true), [])
   const [input, update] = useState(blank)
   const [editing, setEditing] = useState<Field>()
-  const empty = Object.values(input).every((v) => !v.trim())
   const { result, errors } = calculate(input, lang)
   const rows = [
     [m.eps, result?.eps],
