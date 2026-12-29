@@ -44,6 +44,15 @@ it("uses the monthly equivalent rate and sample deviation, skipping blank lines"
   )
 })
 
+it("accepts full-width input and a leading Turkish percent sign without allowing grouped values", () => {
+  expect(annual("１２％", "１５", "３").result?.ratio.toString()).toBe("0.6")
+  expect(
+    monthly("%1,5\n%−0,5", "%0", "tr").result?.ratio.toNumber()
+  ).toBeCloseTo(Math.sqrt(1.5), 12)
+  expect(monthly("1,000\n2").errors.series).toBe("line")
+  expect(annual("1".repeat(21), "3").errors.returns).toBe("invalid")
+})
+
 it("reports bad lines and undefined ratios without returning partial results", () => {
   expect(monthly("2\n\n1,2\n3")).toEqual({
     errors: { series: "line" },

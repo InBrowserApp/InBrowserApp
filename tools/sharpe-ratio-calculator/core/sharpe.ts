@@ -1,5 +1,5 @@
 import { Decimal } from "decimal.js"
-import { parseDecimalText } from "@workspace/localized-number"
+import { readCell } from "@workspace/localized-number/cells"
 
 const D = Decimal.clone({ precision: 48 })
 export const empty = { returns: "", volatility: "", series: "", risk: "" }
@@ -10,11 +10,10 @@ function read(raw: string, lang: string) {
   const text = raw
     .trim()
     .replace(/\p{Bidi_Control}/gu, "")
-    .replace("−", "-")
-    .replace(/[%٪％]$/u, "")
-  if (text.length > 20 || /[eE]/.test(text)) return null
-  const parsed = parseDecimalText(text, lang, { allowGrouping: false })
-  return parsed.kind === "valid" ? new D(parsed.value) : null
+    .replace(/^[%٪％]|[%٪％]$/u, "")
+    .trim()
+  const value = text.length <= 20 && readCell(text, lang)
+  return value ? new D(value) : null
 }
 
 export function calculate(values: Inputs, mode: Mode, lang: string) {
