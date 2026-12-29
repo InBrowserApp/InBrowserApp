@@ -108,7 +108,7 @@ export default function BloodPressureLog({
       className="grid min-w-0 gap-4 [overflow-wrap:anywhere]"
       disabled={!ready}
     >
-      <div className="grid min-w-0 items-end gap-3 sm:grid-cols-[1fr_1fr_auto]">
+      <div className="grid min-w-0 items-end gap-3 sm:grid-cols-2 lg:grid-cols-[1fr_1fr_1fr_auto]">
         <label className="grid min-w-0 gap-2 text-sm font-medium">
           {m.start}
           <Input
@@ -122,6 +122,15 @@ export default function BloodPressureLog({
             aria-invalid={invalid}
             aria-describedby={invalid ? errorId : undefined}
           />
+        </label>
+        <label className="flex min-h-11 w-fit items-center gap-2 text-sm font-medium">
+          <input
+            className="size-5 shrink-0"
+            type="checkbox"
+            checked={blank}
+            onChange={(e) => setBlank(e.target.checked)}
+          />
+          {m.blank}
         </label>
         <label className="grid min-w-0 gap-2 text-sm font-medium">
           {m.paper}
@@ -143,15 +152,6 @@ export default function BloodPressureLog({
           {m.print}
         </Button>
       </div>
-      <label className="flex min-h-10 w-fit items-center gap-2 text-sm font-medium">
-        <input
-          className="size-5"
-          type="checkbox"
-          checked={blank}
-          onChange={(e) => setBlank(e.target.checked)}
-        />
-        {m.blank}
-      </label>
       {invalid && (
         <p id={errorId} role="alert" className="text-sm text-destructive">
           {m.invalid}
