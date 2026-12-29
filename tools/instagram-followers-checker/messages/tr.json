@@ -21,5 +21,5 @@
   "copy": "Listeyi kopyala",
   "copied": "Kopyalandı",
   "copyFailed": "Kopyalanamadı",
-  "note": "Bu anlık görüntü sizi kimin takipten çıktığını gösteremez. Kopyalama, seçili gruptaki eşleşen tüm kullanıcı adlarını içerir."
+  "note": "Bu anlık görüntü sizi kimin takip etmeyi bıraktığını gösteremez. Kopyalama, seçili gruptaki eşleşen tüm kullanıcı adlarını içerir."
 }
