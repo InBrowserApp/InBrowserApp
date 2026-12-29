@@ -37,19 +37,18 @@ export function calculate(input: typeof blank, lang: string) {
   if (!income || !preferred || !shares) return { errors }
   const available = income.minus(preferred)
   const eps = available.div(shares)
+  const rounded = eps.abs().gte("0.01")
+    ? eps.toDecimalPlaces(6)
+    : eps.toSignificantDigits(15)
   function format(value: Decimal, perShare: boolean) {
-    const rounded =
-      perShare && value.abs().gte("0.01")
-        ? value.toDecimalPlaces(6)
-        : value.toSignificantDigits(15)
     return new Intl.NumberFormat(lang, {
       minimumFractionDigits: perShare ? 2 : 0,
       maximumFractionDigits: 100,
       useGrouping: !perShare,
-    }).format(rounded.toFixed() as `${number}`)
+    }).format(value.toFixed() as `${number}`)
   }
   return {
     errors,
-    result: { eps: format(eps, true), available: format(available, false) },
+    result: { eps: format(rounded, true), available: format(available, false) },
   }
 }

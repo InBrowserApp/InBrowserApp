@@ -48,7 +48,7 @@ export default function EarningsPerShareCalculator({
           inputMode={key === "income" ? "text" : "decimal"}
           required={key !== "preferred"}
           autoComplete="off"
-          placeholder={example[key]}
+          placeholder={key === "preferred" ? "0" : example[key]}
           value={input[key]}
           onChange={(e) =>
             update({
