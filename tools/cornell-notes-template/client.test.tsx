@@ -37,7 +37,6 @@ test("updates the preview and downloads the selected page", async () => {
   const busy = screen.getByRole("button", { name: m.preparing })
   expect(busy.getAttribute("aria-busy")).toBe("true")
   expect(busy.getAttribute("aria-disabled")).toBe("true")
-  expect(busy.getAttribute("aria-busy")).toBe("true")
   fireEvent.click(busy)
   await waitFor(() =>
     expect(downloadBlob).toHaveBeenCalledWith(

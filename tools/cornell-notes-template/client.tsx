@@ -84,7 +84,6 @@ export default function CornellNotesTemplate({
           className="h-auto min-h-11 w-full whitespace-normal aria-busy:opacity-60"
           aria-busy={busy}
           aria-disabled={busy}
-          aria-busy={busy}
           onClick={busy ? undefined : download}
         >
           <Download />
