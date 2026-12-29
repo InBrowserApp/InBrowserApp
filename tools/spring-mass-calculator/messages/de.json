@@ -1,6 +1,6 @@
 {
   "solve": "Berechnen",
-  "motion": "Frequenz und Periodendauer",
+  "motion": "Frequenz und Periode",
   "frequency": "Eigenfrequenz",
   "period": "Periodendauer",
   "angular": "Kreisfrequenz",
@@ -15,5 +15,5 @@
   "copy": "Ergebnisse kopieren",
   "copied": "Kopiert",
   "failed": "Kopieren fehlgeschlagen",
-  "tooLong": "Verwende höchstens 48 Zeichen."
+  "tooLong": "Verwenden Sie höchstens 48 Zeichen."
 }
