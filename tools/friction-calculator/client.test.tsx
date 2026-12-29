@@ -35,6 +35,8 @@ it("uses the static limit and removes stale answers when the load cannot be used
   screen.getByText("40")
   change(m.solve, "coefficient")
   screen.getByText("0.4")
+  change("Unit for Maximum static friction", "lbf")
+  screen.getByText("1.779288646")
   change(m.normal, "0")
   screen.getByText(m.impossible)
   expect(button(m.copy).disabled).toBe(true)

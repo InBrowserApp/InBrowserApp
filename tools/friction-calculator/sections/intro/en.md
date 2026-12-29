@@ -12,4 +12,4 @@ With a static coefficient of 0.4 and a normal force of 100 N, the **maximum** st
 
 ## Can I enter mass instead of normal force?
 
-Kilograms measure mass. On a level surface with no vertical acceleration and no other vertical forces besides weight and the normal force, a 10 kg box presses down with approximately `10 × 9.81 = 98.1 N`. Enter 98.1 N as the normal force. An upward pull reduces it. On a slope, use the [inclined plane calculator](../inclined-plane-calculator/) to find the perpendicular component of the weight.
+Kilograms measure mass. On a level surface with no vertical acceleration and no other vertical forces besides weight and the normal force, a 10 kg box presses down with approximately `10 × 9.80665 ≈ 98.07 N`. Enter 98.07 N as the normal force. An upward pull reduces it. On a slope, use the [inclined plane calculator](../inclined-plane-calculator/) to find the perpendicular component of the weight.
