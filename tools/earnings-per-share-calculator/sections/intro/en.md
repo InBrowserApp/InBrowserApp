@@ -8,9 +8,9 @@ If the statement already shows earnings available to common shareholders, enter 
 
 ## Which share count should I use?
 
-Look for the weighted average in the EPS note to the financial statements. If 300,000 shares were outstanding for half the year and 500,000 for the other half, the average is **400,000**, not the 500,000 at year end. Use figures adjusted for stock splits when applicable.
+Look for the weighted average in the EPS note to the financial statements. Exclude treasury shares. If 300,000 shares were outstanding for half the year and 500,000 for the other half, the average is **400,000**. Using the closing count alone would understate earnings per share in this example. Use figures adjusted for stock splits when applicable.
 
-With net income of 1,200,000 and preferred dividends of 200,000, common shareholders have 1,000,000 in earnings. Dividing by 400,000 shares gives **2.50 per share**. The same inputs in millions are 1.2, 0.2 and 0.4. A loss of 50,000 on 100,000 shares with no preferred dividends gives **−0.50 per share**.
+With net income of 1,200,000 and preferred dividends of 200,000, common shareholders have 1,000,000 in earnings. Dividing by 400,000 shares gives **2.50 per share**. To try the same calculation in millions, enter `1.2`, `0.2` and `0.4` in order. A loss of 50,000 on 100,000 shares with no preferred dividends gives **−0.50 per share**.
 
 ## Basic and diluted EPS
 

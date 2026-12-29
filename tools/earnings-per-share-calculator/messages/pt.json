@@ -1,0 +1,18 @@
+{
+  "income": "Lucro líquido atribuível aos acionistas da controladora",
+  "preferred": "Dividendos de ações preferenciais (opcional)",
+  "shares": "Média ponderada das ações ordinárias em circulação",
+  "hint": "Use o mesmo período e a mesma escala, como milhões. Informe prejuízos com sinal negativo. Deixe o campo de dividendos em branco se já foram deduzidos.",
+  "invalid": "Informe até 15 algarismos significativos sem separadores de milhar.",
+  "tooLong": "Use no máximo 48 caracteres.",
+  "nonnegative": "Os dividendos preferenciais não podem ser negativos.",
+  "positive": "A quantidade de ações deve ser maior que zero.",
+  "eps": "Lucro básico por ação (LPA)",
+  "available": "Resultado atribuível aos acionistas ordinários",
+  "empty": "Informe o resultado líquido e a média ponderada de ações.",
+  "example": "Carregar exemplo",
+  "clear": "Limpar",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

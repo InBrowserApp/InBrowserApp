@@ -1,0 +1,18 @@
+{
+  "income": "Resultado neto atribuible a la sociedad dominante",
+  "preferred": "Dividendos preferentes (opcional)",
+  "shares": "Promedio ponderado de acciones ordinarias en circulación",
+  "hint": "Usa el mismo período y escala, por ejemplo millones. Introduce las pérdidas con signo menos. Deja en blanco los dividendos ya descontados.",
+  "invalid": "Introduce hasta 15 cifras significativas sin separadores de miles.",
+  "tooLong": "Usa un máximo de 48 caracteres.",
+  "nonnegative": "Los dividendos preferentes no pueden ser negativos.",
+  "positive": "El número de acciones debe ser mayor que cero.",
+  "eps": "Beneficio básico por acción (BPA)",
+  "available": "Resultado atribuible a los accionistas ordinarios",
+  "empty": "Introduce el resultado neto y el promedio ponderado de acciones.",
+  "example": "Cargar ejemplo",
+  "clear": "Borrar",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

@@ -1,0 +1,18 @@
+{
+  "income": "Utile netto attribuibile ai soci della controllante",
+  "preferred": "Dividendi sulle azioni privilegiate (facoltativi)",
+  "shares": "Media ponderata delle azioni ordinarie in circolazione",
+  "hint": "Usa lo stesso periodo e la stessa scala, ad esempio milioni. Inserisci le perdite con il segno meno. Lascia vuoti i dividendi già sottratti.",
+  "invalid": "Inserisci fino a 15 cifre significative senza separatori delle migliaia.",
+  "tooLong": "Usa al massimo 48 caratteri.",
+  "nonnegative": "I dividendi privilegiati non possono essere negativi.",
+  "positive": "Il numero di azioni deve essere maggiore di zero.",
+  "eps": "Utile base per azione (EPS)",
+  "available": "Utile attribuibile agli azionisti ordinari",
+  "empty": "Inserisci il risultato netto e la media ponderata delle azioni.",
+  "example": "Carica esempio",
+  "clear": "Cancella",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

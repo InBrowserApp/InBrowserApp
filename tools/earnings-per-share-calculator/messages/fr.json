@@ -1,0 +1,18 @@
+{
+  "income": "Résultat net part du groupe",
+  "preferred": "Dividendes des actions de préférence (facultatif)",
+  "shares": "Nombre moyen pondéré d’actions ordinaires en circulation",
+  "hint": "Utilisez la même période et la même échelle, par exemple en millions. Saisissez les pertes en négatif. Si les dividendes sont déjà déduits, laissez le champ vide.",
+  "invalid": "Saisissez au maximum 15 chiffres significatifs sans séparateur de milliers.",
+  "tooLong": "Utilisez au maximum 48 caractères.",
+  "nonnegative": "Les dividendes ne peuvent pas être négatifs.",
+  "positive": "Le nombre d’actions doit être supérieur à zéro.",
+  "eps": "Résultat de base par action",
+  "available": "Résultat attribuable aux actionnaires ordinaires",
+  "empty": "Indiquez le résultat net et le nombre moyen pondéré d’actions.",
+  "example": "Charger un exemple",
+  "clear": "Effacer",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

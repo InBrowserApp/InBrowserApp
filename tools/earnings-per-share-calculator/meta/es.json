@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de beneficio por acción (BPA)",
+  "description": "Calcula el beneficio básico por acción con el resultado neto, los dividendos preferentes y la media ponderada de acciones. Admite pérdidas."
+}

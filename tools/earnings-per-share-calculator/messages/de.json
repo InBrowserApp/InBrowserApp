@@ -1,0 +1,18 @@
+{
+  "income": "Konzernergebnis der Anteilseigner des Mutterunternehmens",
+  "preferred": "Vorzugsdividenden (optional)",
+  "shares": "Gewichtete durchschnittliche Anzahl ausstehender Stammaktien",
+  "hint": "Nutze denselben Zeitraum und dieselbe Größenordnung, etwa Millionen. Verluste negativ eingeben. Bereits abgezogene Dividenden weglassen.",
+  "invalid": "Gib höchstens 15 signifikante Stellen ohne Tausendertrennzeichen ein.",
+  "tooLong": "Verwende höchstens 48 Zeichen.",
+  "nonnegative": "Vorzugsdividenden dürfen nicht negativ sein.",
+  "positive": "Die Aktienzahl muss größer als null sein.",
+  "eps": "Unverwässertes Ergebnis je Aktie (EPS)",
+  "available": "Ergebnis der Stammaktionäre",
+  "empty": "Gib das Konzernergebnis und die gewichtete Aktienzahl ein.",
+  "example": "Beispiel laden",
+  "clear": "Leeren",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}
