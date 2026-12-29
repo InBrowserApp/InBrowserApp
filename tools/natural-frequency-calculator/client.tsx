@@ -103,35 +103,7 @@ export default function NaturalFrequencyCalculator({
     <div className="grid min-w-0 items-start gap-4 [overflow-wrap:anywhere] md:grid-cols-2">
       <fieldset disabled={!ready} className={panel}>
         <div className="grid gap-1.5">
-          <div className="flex flex-wrap items-center justify-between gap-2">
-            <Label htmlFor={id}>{m.solve}</Label>
-            <Button
-              variant="ghost"
-              size="sm"
-              className={action}
-              onClick={() => {
-                if (empty) {
-                  setTarget("frequency")
-                  setGiven("frequency")
-                  setSelected(initial)
-                }
-                setInput(empty ? example : blank)
-                document.getElementById(id + "0")?.focus()
-              }}
-            >
-              {empty ? (
-                <>
-                  <BookOpen />
-                  {m.example}
-                </>
-              ) : (
-                <>
-                  <Eraser />
-                  {m.clear}
-                </>
-              )}
-            </Button>
-          </div>
+          <Label htmlFor={id}>{m.solve}</Label>
           <select
             id={id}
             className={selectClass}
@@ -193,6 +165,35 @@ export default function NaturalFrequencyCalculator({
           </div>
         ))}
         <p className="text-sm text-muted-foreground">{m.hint}</p>
+        <div className="flex flex-wrap gap-2">
+          <Button
+            className={action}
+            variant="outline"
+            disabled={!empty}
+            onClick={() => {
+              setTarget("frequency")
+              setGiven("frequency")
+              setSelected(initial)
+              setInput(example)
+              document.getElementById(id + "0")?.focus()
+            }}
+          >
+            <BookOpen />
+            {m.example}
+          </Button>
+          <Button
+            className={action}
+            variant="ghost"
+            disabled={empty}
+            onClick={() => {
+              setInput(blank)
+              document.getElementById(id + "0")?.focus()
+            }}
+          >
+            <Eraser />
+            {m.clear}
+          </Button>
+        </div>
       </fieldset>
       <section className={panel + " bg-muted/30"}>
         <div role="status" className="grid min-w-0 gap-4 tabular-nums">

@@ -82,7 +82,15 @@ test("converts values and carries unrounded results across solve modes", () => {
 })
 test("clears and reloads the example in an RTL locale", () => {
   render(<Client lang="ar" messages={m} />)
-  fireEvent.click(screen.getByText(m.clear))
+  const clear = screen.getByRole<HTMLButtonElement>("button", { name: m.clear })
+  const load = screen.getByRole<HTMLButtonElement>("button", {
+    name: m.example,
+  })
+  expect(load.disabled).toBe(true)
+  fireEvent.click(clear)
+  expect(clear.disabled).toBe(true)
+  expect(load.disabled).toBe(false)
+  expect(document.activeElement).toBe(screen.getByLabelText(m.mass))
   expect(screen.getByText(m.empty)).toBeTruthy()
   fireEvent.click(screen.getByText(m.example))
   expect(screen.getByText(/rad\/s/)).toBeTruthy()
