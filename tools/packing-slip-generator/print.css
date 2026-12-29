@@ -46,6 +46,14 @@
     display: table-header-group;
   }
 
+  .slip-print th:last-child {
+    width: 18%;
+  }
+
+  .slip-print th:nth-child(2):not(:last-child) {
+    width: 26%;
+  }
+
   .slip-print td {
     padding-block: 1.2mm;
   }
