@@ -1,0 +1,13 @@
+## Cara mengeksport sejarah pendengaran Spotify ke Excel
+
+Minta data anda dalam tetapan privasi akaun Spotify. Data akaun termasuk sejarah penstriman terkini. Untuk mainan yang lebih lama, minta sejarah penstriman lanjutan. Buka ZIP yang dimuat turun di sini atau pilih fail JSON sejarah bersama-sama. Cari nama seperti `StreamingHistory_music_0.json`, `StreamingHistory_podcast_0.json` dan `Streaming_History_Audio_2023-2024_0.json`.
+
+Muat turun CSV dan bukanya dalam Excel atau Google Sheets. Jika semuanya muncul dalam satu lajur, import sebagai UTF-8 dengan koma sebagai pembatas. Setiap mainan mendapat baris sendiri, termasuk mainan berulang dan mainan sifar milisaat. Gunakan satu eksport pada satu masa untuk mengelakkan kiraan berganda daripada muat turun yang bertindih.
+
+## Apakah maksud satu baris?
+
+Cap masa merekodkan waktu main balik tamat dalam UTC. Eksport standard memberikan ketepatan hingga minit. Tempoh ialah masa yang dimainkan, bukan panjang penuh lagu. Contohnya, `90000` milisaat ialah 90 saat. Untuk membandingkan masa mendengar mengikut artis, jumlahkan milisaat dalam jadual pangsi dan bahagikan dengan `3600000` untuk mendapatkan jam.
+
+Sel kosong bermakna sumber tidak mengandungi butiran tersebut. Rekod tanpa masa tamat yang sah atau bilangan bulat milisaat yang tidak negatif akan dilangkau. CSV tidak menyertakan medan akaun, alamat IP, peranti dan lokasi. Ia masih mendedahkan tabiat pendengaran, jadi semak sebelum berkongsi. Apostrof melindungi teks yang mungkin ditafsirkan sebagai formula oleh hamparan.
+
+Untuk kedudukan dan jumlah bulanan, gunakan [Statistik Pendengaran Spotify](../spotify-listening-stats/). Untuk menyimpan buku kerja Excel, gunakan [CSV ke XLSX](../csv-to-xlsx-converter/).

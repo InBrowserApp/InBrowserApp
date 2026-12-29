@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Buka riwayat Spotify",
+  "changeFile": "Ganti file",
+  "dropHint": "Letakkan satu ZIP Spotify atau file JSON riwayat streaming dari satu ekspor.",
+  "privacy": "File tetap berada di browser ini. Tidak perlu masuk ke Spotify.",
+  "example": "Coba contoh",
+  "clear": "Hapus",
+  "download": "Unduh CSV",
+  "busy": "Mengonversi riwayat…",
+  "error": "Ekspor ini tidak dapat dibaca. Pilih satu ZIP Spotify atau file JSON riwayat yang telah diekstrak.",
+  "large": "Gunakan maksimal 512 MiB total, 32 MiB per file JSON, dan 500.000 rekaman. Untuk ekspor yang lebih besar, pilih lebih sedikit file JSON sekaligus.",
+  "empty": "Tidak ditemukan pemutaran. Pastikan ekspor menyertakan riwayat streaming audio.",
+  "total": "Baris CSV",
+  "skipped": "Rekaman dilewati",
+  "preview": "Pratinjau 10 baris pertama. CSV juga menyertakan jenis, album, dan URI Spotify jika tersedia.",
+  "time": "Berakhir (UTC)",
+  "title": "Lagu atau episode",
+  "creator": "Artis atau acara",
+  "duration": "Diputar (ms)"
+}

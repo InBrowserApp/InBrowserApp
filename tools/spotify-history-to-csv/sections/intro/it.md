@@ -1,0 +1,13 @@
+## Come esportare la cronologia di ascolto Spotify in Excel
+
+Richiedi i tuoi dati dalle impostazioni sulla privacy dell’account Spotify. I dati dell’account includono la cronologia di ascolto recente. Per le riproduzioni più vecchie, richiedi la cronologia di ascolto estesa. Apri qui lo ZIP scaricato oppure seleziona insieme i file JSON della cronologia. Cerca nomi come `StreamingHistory_music_0.json`, `StreamingHistory_podcast_0.json` e `Streaming_History_Audio_2023-2024_0.json`.
+
+Scarica il CSV e aprilo in Excel o Google Sheets. Se tutto appare in una colonna, importalo come UTF-8 con la virgola come delimitatore. Ogni riproduzione ha una riga, comprese le ripetizioni e quelle di zero millisecondi. Usa un’esportazione alla volta per evitare di contare due volte download sovrapposti.
+
+## Che cosa significa una riga?
+
+La data e l’ora indicano quando è terminata la riproduzione in UTC. L’esportazione standard ha precisione al minuto. La durata è il tempo riprodotto, non la lunghezza totale del brano. Per esempio, `90000` millisecondi sono 90 secondi. Per confrontare il tempo di ascolto per artista, somma i millisecondi in una tabella pivot e dividili per `3600000` per ottenere le ore.
+
+Le celle vuote indicano che il dato non era presente nella fonte. I record senza un’ora di fine valida o un numero intero non negativo di millisecondi vengono ignorati. Il CSV omette i campi relativi ad account, indirizzo IP, dispositivo e posizione. Rivela comunque abitudini di ascolto, quindi controllalo prima di condividerlo. Un apostrofo protegge il testo che un foglio di calcolo potrebbe interpretare come formula.
+
+Per classifiche e totali mensili, usa [Spotify Listening Stats](../spotify-listening-stats/). Per salvare una cartella di lavoro Excel, usa [CSV to XLSX](../csv-to-xlsx-converter/).

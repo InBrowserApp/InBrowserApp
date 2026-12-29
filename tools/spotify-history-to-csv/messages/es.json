@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Abrir historial de Spotify",
+  "changeFile": "Reemplazar archivos",
+  "dropHint": "Suelta un ZIP de Spotify o los archivos JSON del historial de reproducción de una exportación.",
+  "privacy": "Tus archivos permanecen en este navegador. No necesitas iniciar sesión en Spotify.",
+  "example": "Probar un ejemplo",
+  "clear": "Limpiar",
+  "download": "Descargar CSV",
+  "busy": "Convirtiendo historial…",
+  "error": "No se pudo leer esta exportación. Elige un ZIP de Spotify o los archivos JSON del historial extraídos.",
+  "large": "Usa hasta 512 MiB en total, 32 MiB por archivo JSON y 500.000 registros. Para exportaciones mayores, selecciona menos archivos JSON cada vez.",
+  "empty": "No se encontraron reproducciones. Comprueba que la exportación incluya el historial de reproducción de audio.",
+  "total": "Filas del CSV",
+  "skipped": "Registros omitidos",
+  "preview": "Vista previa de las primeras 10 filas. El CSV también incluye el tipo, el álbum y el URI de Spotify cuando están disponibles.",
+  "time": "Finalizó (UTC)",
+  "title": "Canción o episodio",
+  "creator": "Artista o programa",
+  "duration": "Reproducido (ms)"
+}

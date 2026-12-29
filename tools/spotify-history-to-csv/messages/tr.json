@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Spotify geçmişini aç",
+  "changeFile": "Dosyaları değiştir",
+  "dropHint": "Bir Spotify ZIP arşivini veya tek bir dışa aktarmadaki dinleme geçmişi JSON dosyalarını bırakın.",
+  "privacy": "Dosyalarınız bu tarayıcıda kalır. Spotify oturumu açmanız gerekmez.",
+  "example": "Örneği deneyin",
+  "clear": "Temizle",
+  "download": "CSV indir",
+  "busy": "Geçmiş dönüştürülüyor…",
+  "error": "Bu dışa aktarma okunamadı. Bir Spotify ZIP arşivi veya arşivden çıkarılmış geçmiş JSON dosyalarını seçin.",
+  "large": "Toplamda en fazla 512 MiB, JSON dosyası başına 32 MiB ve 500.000 kayıt kullanın. Daha büyük dışa aktarmalar için aynı anda daha az JSON dosyası seçin.",
+  "empty": "Dinleme bulunamadı. Dışa aktarmanızın ses dinleme geçmişini içerdiğinden emin olun.",
+  "total": "CSV satırları",
+  "skipped": "Atlanan kayıtlar",
+  "preview": "İlk 10 satırın önizlemesi. CSV, varsa türü, albümü ve Spotify URI değerini de içerir.",
+  "time": "Bitiş (UTC)",
+  "title": "Şarkı veya bölüm",
+  "creator": "Sanatçı veya program",
+  "duration": "Dinlenen süre (ms)"
+}

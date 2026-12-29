@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Spotify-geschiedenis openen",
+  "changeFile": "Bestanden vervangen",
+  "dropHint": "Sleep één Spotify-ZIP of de JSON-bestanden met luistergeschiedenis uit één export hierheen.",
+  "privacy": "Je bestanden blijven in deze browser. Inloggen bij Spotify is niet nodig.",
+  "example": "Voorbeeld proberen",
+  "clear": "Wissen",
+  "download": "CSV downloaden",
+  "busy": "Geschiedenis omzetten…",
+  "error": "Deze export kon niet worden gelezen. Kies één Spotify-ZIP of de uitgepakte JSON-bestanden met geschiedenis.",
+  "large": "Gebruik maximaal 512 MiB in totaal, 32 MiB per JSON-bestand en 500.000 records. Selecteer bij grotere exports minder JSON-bestanden tegelijk.",
+  "empty": "Geen afspeelbeurten gevonden. Controleer of je export de luistergeschiedenis van audio bevat.",
+  "total": "CSV-rijen",
+  "skipped": "Overgeslagen records",
+  "preview": "Voorbeeld van de eerste 10 rijen. De CSV bevat ook type, album en Spotify-URI indien beschikbaar.",
+  "time": "Beëindigd (UTC)",
+  "title": "Track of aflevering",
+  "creator": "Artiest of programma",
+  "duration": "Afgespeeld (ms)"
+}

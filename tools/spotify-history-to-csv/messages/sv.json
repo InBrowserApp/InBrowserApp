@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Öppna Spotify-historik",
+  "changeFile": "Byt filer",
+  "dropHint": "Släpp en Spotify-ZIP eller JSON-filerna med strömningshistorik från en export här.",
+  "privacy": "Dina filer stannar i webbläsaren. Du behöver inte logga in på Spotify.",
+  "example": "Prova ett exempel",
+  "clear": "Rensa",
+  "download": "Ladda ner CSV",
+  "busy": "Konverterar historik…",
+  "error": "Det gick inte att läsa exporten. Välj en Spotify-ZIP eller de uppackade JSON-filerna med historik.",
+  "large": "Använd högst 512 MiB totalt, 32 MiB per JSON-fil och 500 000 poster. För större exporter, välj färre JSON-filer åt gången.",
+  "empty": "Inga uppspelningar hittades. Kontrollera att exporten innehåller strömningshistorik för ljud.",
+  "total": "CSV-rader",
+  "skipped": "Överhoppade poster",
+  "preview": "Förhandsvisning av de första 10 raderna. CSV-filen innehåller även typ, album och Spotify-URI när de finns.",
+  "time": "Avslutad (UTC)",
+  "title": "Låt eller avsnitt",
+  "creator": "Artist eller program",
+  "duration": "Spelat (ms)"
+}

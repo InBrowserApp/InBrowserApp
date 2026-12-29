@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Buka sejarah Spotify",
+  "changeFile": "Gantikan fail",
+  "dropHint": "Lepaskan satu ZIP Spotify atau fail JSON sejarah penstriman daripada satu eksport.",
+  "privacy": "Fail anda kekal dalam pelayar ini. Tidak perlu log masuk Spotify.",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "download": "Muat turun CSV",
+  "busy": "Menukar sejarah…",
+  "error": "Eksport ini tidak dapat dibaca. Pilih satu ZIP Spotify atau fail JSON sejarah yang diekstrak.",
+  "large": "Gunakan sehingga 512 MiB keseluruhan, 32 MiB setiap fail JSON dan 500,000 rekod. Untuk eksport lebih besar, pilih lebih sedikit fail JSON setiap kali.",
+  "empty": "Tiada mainan ditemui. Pastikan eksport anda merangkumi sejarah penstriman audio.",
+  "total": "Baris CSV",
+  "skipped": "Rekod dilangkau",
+  "preview": "Pratonton 10 baris pertama. CSV turut merangkumi jenis, album dan Spotify URI jika tersedia.",
+  "time": "Tamat (UTC)",
+  "title": "Lagu atau episod",
+  "creator": "Artis atau rancangan",
+  "duration": "Dimainkan (ms)"
+}

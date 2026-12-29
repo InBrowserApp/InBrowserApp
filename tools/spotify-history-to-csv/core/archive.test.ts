@@ -25,3 +25,8 @@ test("rejects corrupted history even when the damaged JSON still parses", async 
     "Invalid CRC32"
   )
 })
+test("rejects oversized archives before opening the ZIP directory", async () => {
+  const file = new File([], "history.zip")
+  Object.defineProperty(file, "size", { value: 512 * 1024 * 1024 + 1 })
+  expect(await convert([file])).toEqual({ error: "large" })
+})

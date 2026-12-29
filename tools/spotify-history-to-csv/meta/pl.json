@@ -1,0 +1,4 @@
+{
+  "name": "Historia słuchania w Spotify do CSV",
+  "description": "Zamień archiwum ZIP Spotify lub wiele plików JSON historii odtwarzania w jeden plik CSV do Excela. Zachowaj każde odtworzenie utworu i podcastu, czas zakończenia UTC oraz czas odtwarzania w milisekundach."
+}

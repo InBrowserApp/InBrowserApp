@@ -1,0 +1,4 @@
+{
+  "name": "Spotify の再生履歴を CSV に変換",
+  "description": "Spotify の ZIP または複数の再生履歴 JSON ファイルを Excel 用の CSV にまとめます。曲やポッドキャストの各再生、UTC の終了時刻と再生ミリ秒を保持します。"
+}

@@ -75,8 +75,10 @@ export async function convert(files: File[]): Promise<Result> {
   const zipped = files.length === 1 && /\.zip$/i.test(files[0]!.name)
   if (!zipped && !files.every((f) => /\.json$/i.test(f.name)))
     return { error: "error" }
+  const mib = 1024 * 1024
+  if (zipped && files[0]!.size > 512 * mib) return { error: "large" }
   const zip = zipped
-    ? await openZipArchive(files[0]!, "path", { checkCrc32: true })
+    ? await openZipArchive(files[0]!, "archive", { checkCrc32: true })
     : undefined
   try {
     const sources = []
@@ -91,7 +93,6 @@ export async function convert(files: File[]): Promise<Result> {
     } else {
       for (const f of files) sources.push({ size: f.size, read: () => f })
     }
-    const mib = 1024 * 1024
     if (
       sources.some((f) => f.size > 32 * mib) ||
       sources.reduce((n, f) => n + f.size, 0) > 512 * mib

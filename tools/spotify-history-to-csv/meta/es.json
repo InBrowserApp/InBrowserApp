@@ -1,0 +1,4 @@
+{
+  "name": "Historial de reproducción de Spotify a CSV",
+  "description": "Convierte un ZIP de Spotify o varios archivos JSON del historial de reproducción en un CSV para Excel. Conserva cada reproducción de canciones y pódcast, su hora de finalización UTC y los milisegundos reproducidos."
+}

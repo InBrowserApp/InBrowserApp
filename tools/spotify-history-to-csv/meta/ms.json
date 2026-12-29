@@ -1,0 +1,4 @@
+{
+  "name": "Sejarah Pendengaran Spotify ke CSV",
+  "description": "Tukarkan ZIP Spotify atau beberapa fail JSON sejarah penstriman kepada satu CSV untuk Excel. Simpan setiap mainan lagu dan podcast, masa tamat UTC dan tempoh mainan dalam milisaat."
+}

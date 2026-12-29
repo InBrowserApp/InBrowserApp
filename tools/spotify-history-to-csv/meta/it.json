@@ -1,0 +1,4 @@
+{
+  "name": "Cronologia di ascolto di Spotify in CSV",
+  "description": "Converti uno ZIP Spotify o più file JSON della cronologia di ascolto in un CSV per Excel. Conserva ogni riproduzione di brani e podcast, l’ora di fine UTC e i millisecondi riprodotti."
+}

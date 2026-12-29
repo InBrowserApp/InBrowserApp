@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Spotify 기록 열기",
+  "changeFile": "파일 바꾸기",
+  "dropHint": "Spotify ZIP 하나 또는 같은 내보내기의 스트리밍 기록 JSON 파일을 놓으세요.",
+  "privacy": "파일은 이 브라우저에만 남습니다. Spotify 로그인이 필요하지 않습니다.",
+  "example": "예제 사용",
+  "clear": "지우기",
+  "download": "CSV 다운로드",
+  "busy": "기록 변환 중…",
+  "error": "이 내보내기를 읽을 수 없습니다. Spotify ZIP 하나 또는 압축을 푼 기록 JSON 파일을 선택하세요.",
+  "large": "총 512 MiB, JSON 파일당 32 MiB, 500,000개 레코드까지 사용할 수 있습니다. 더 큰 내보내기는 JSON 파일을 나누어 선택하세요.",
+  "empty": "재생 기록을 찾지 못했습니다. 내보내기에 오디오 스트리밍 기록이 포함되어 있는지 확인하세요.",
+  "total": "CSV 행 수",
+  "skipped": "건너뛴 레코드",
+  "preview": "처음 10개 행의 미리보기입니다. CSV에는 사용 가능한 경우 유형, 앨범 및 Spotify URI도 포함됩니다.",
+  "time": "종료 시각(UTC)",
+  "title": "곡 또는 에피소드",
+  "creator": "아티스트 또는 프로그램",
+  "duration": "재생 시간(ms)"
+}
