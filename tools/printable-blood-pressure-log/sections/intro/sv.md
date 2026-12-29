@@ -6,7 +6,7 @@ Välj startdatum. Bladet omfattar sju dagar i följd, även över ett månads- e
 
 Varje ruta rymmer en hel mätning i millimeter kvicksilver (mmHg). Skriv först **övertrycket** (systoliskt) och sedan **undertrycket** (diastoliskt). Visar mätaren 126 över 78 och sedan 123 över 76 skriver du `126/78` i första rutan och `123/76` i den andra. Det är exempel på hur du skriver, inga målvärden.
 
-Skriv tiden för mätningen under ”Morgon” eller ”Kväll”, till exempel kl. 07.30. Anteckna pulsen i slag per minut. Notera sådant du vill ta upp vid besöket, till exempel ett byte av manschett eller en upprepad mätning.
+Skriv det faktiska klockslaget under **Morgon** eller **Kväll**, till exempel 07.30. Använd pulskolumnen för slag per minut. Om de två pulsvärdena skiljer sig åt kan du använda anteckningskolumnen för att visa vilken mätning varje värde hör till, till exempel ”mätning 1: 72 slag/min, mätning 2: 70 slag/min”.
 
 ## Hur ofta ska jag anteckna blodtrycket?
 

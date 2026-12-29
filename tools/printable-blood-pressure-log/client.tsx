@@ -112,7 +112,7 @@ export default function BloodPressureLog({
         <label className="grid min-w-0 gap-2 text-sm font-medium">
           {m.start}
           <Input
-            className="h-11 w-full min-w-0 text-base font-normal md:text-base dark:scheme-dark"
+            className="h-11 font-normal md:text-base dark:scheme-dark"
             type="date"
             min={MIN_ISO_DATE}
             max={MAX_START}

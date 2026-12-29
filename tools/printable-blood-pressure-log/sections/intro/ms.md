@@ -6,7 +6,7 @@ Pilih tarikh mula. Jadual merangkumi tujuh hari berturut-turut walaupun bulan at
 
 Setiap petak memuatkan satu bacaan lengkap dalam milimeter merkuri (mmHg). Tulis tekanan **sistolik** dahulu, kemudian **diastolik**. Jika alat menunjukkan 126 dan 78, kemudian 123 dan 76, tulis `126/78` dalam petak pertama dan `123/76` dalam petak kedua. Angka ini contoh catatan sahaja, bukan nilai sasaran.
 
-Tulis waktu pengukuran di bawah “Pagi” atau “Petang”, contohnya 7.30 pagi. Catat kadar nadi dalam denyutan seminit. Ruang nota boleh digunakan untuk perkara yang ingin dibincangkan semasa janji temu, seperti pertukaran manset atau pengukuran semula.
+Tulis waktu sebenar pengukuran di bawah **Pagi** atau **Petang**, contohnya 7.30 pagi. Gunakan lajur nadi untuk mencatat denyutan seminit. Jika dua bacaan nadi berbeza, gunakan lajur nota untuk memadankan setiap bacaan dengan pengukurannya, contohnya “pertama 72 denyut/min, kedua 70 denyut/min”.
 
 ## Berapa kerapkah saya perlu mencatat bacaan?
 

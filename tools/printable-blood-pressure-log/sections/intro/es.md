@@ -6,7 +6,7 @@ Elige la fecha de inicio. La hoja cubre siete días consecutivos, aunque cambie 
 
 Cada casilla contiene una medición completa en milímetros de mercurio (mmHg). Anota primero la presión **sistólica** y después la **diastólica**. Si el tensiómetro indica 126 sobre 78 y luego 123 sobre 76, escribe `126/78` en la primera casilla y `123/76` en la segunda. Son ejemplos de anotación, no valores objetivo.
 
-Escribe la hora de la medición debajo de «Mañana» o «Noche», por ejemplo, las 7:30. Anota el pulso en latidos por minuto. Usa las notas para recordar qué comentar en la consulta, por ejemplo un cambio de manguito o una medición repetida.
+Escribe la hora real debajo de **Mañana** o **Noche**, por ejemplo, 7:30. Usa la columna de pulso para anotar los latidos por minuto. Si los dos valores de pulso son diferentes, usa la columna de notas para relacionar cada uno con su medición, por ejemplo: «1.ª: 72 lat/min, 2.ª: 70 lat/min».
 
 ## ¿Con qué frecuencia debo registrar la presión?
 

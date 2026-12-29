@@ -6,7 +6,7 @@ Pilih tanggal mulai. Tabel mencakup tujuh hari berturut-turut meskipun berganti 
 
 Setiap kolom memuat satu hasil pengukuran lengkap dalam milimeter air raksa (mmHg). Tulis tekanan **sistolik** dahulu, lalu **diastolik**. Jika alat menunjukkan 126 dan 78, lalu 123 dan 76, tulis `126/78` di kolom pertama dan `123/76` di kolom kedua. Angka ini hanya contoh penulisan, bukan target.
 
-Tuliskan waktu pengukuran di bawah “Pagi” atau “Malam”, misalnya pukul 07.30. Catat denyut nadi per menit. Gunakan kolom catatan untuk hal yang ingin dibahas saat konsultasi, seperti penggantian manset atau pengukuran ulang.
+Tuliskan waktu pengukuran sebenarnya di bawah **Pagi** atau **Malam**, misalnya pukul 07.30. Gunakan kolom nadi untuk mencatat denyut per menit. Jika hasil nadi kedua pengukuran berbeda, gunakan kolom catatan untuk memasangkan masing-masing dengan pengukurannya, misalnya “Hasil 1: 72 kali/menit, Hasil 2: 70 kali/menit”.
 
 ## Seberapa sering tekanan darah perlu dicatat?
 

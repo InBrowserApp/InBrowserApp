@@ -6,7 +6,7 @@ Kies de eerste dag. Het blad beslaat zeven opeenvolgende dagen, ook als een nieu
 
 Elk vak is voor één volledige meting in millimeter kwik (mmHg). Schrijf eerst de **bovendruk** en dan de **onderdruk** op. Geeft de meter 126 over 78 en daarna 123 over 76 aan, schrijf dan `126/78` in het eerste vak en `123/76` in het tweede. Dit zijn invulvoorbeelden, geen streefwaarden.
 
-Schrijf het tijdstip onder Ochtend of Avond, bijvoorbeeld 07.30 uur. Noteer je hartslag in slagen per minuut. Schrijf bij de notities wat je wilt bespreken, bijvoorbeeld een andere manchet of een herhaalde meting.
+Schrijf het werkelijke tijdstip onder **Ochtend** of **Avond**, bijvoorbeeld 07.30 uur. Noteer de hartslag in slagen per minuut. Verschillen de twee polswaarden, vermeld dan bij de notities welke waarde bij welke meting hoort, bijvoorbeeld ‘1e: 72 slagen/min, 2e: 70 slagen/min’.
 
 ## Hoe vaak noteer je de bloeddruk?
 

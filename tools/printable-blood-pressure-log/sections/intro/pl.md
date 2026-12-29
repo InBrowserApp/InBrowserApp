@@ -6,7 +6,7 @@ Wybierz datę początkową. Arkusz obejmuje siedem kolejnych dni, także na prze
 
 W każdym polu wpisz jeden pełny wynik w milimetrach słupa rtęci (mmHg). Najpierw zapisz ciśnienie **skurczowe**, a potem **rozkurczowe**. Jeśli ciśnieniomierz pokazuje 126 na 78, a następnie 123 na 76, wpisz `126/78` w pierwszym polu i `123/76` w drugim. To przykłady zapisu, nie wartości docelowe.
 
-Pod napisem „Rano” lub „Wieczorem” wpisz godzinę pomiaru, na przykład 7:30. Tętno podaj w uderzeniach na minutę. W uwagach zapisz, co chcesz omówić na wizycie, na przykład zmianę mankietu lub powtórzenie pomiaru.
+Pod napisem **Rano** lub **Wieczorem** wpisz rzeczywistą godzinę pomiaru, na przykład 7:30. W kolumnie tętna podaj liczbę uderzeń na minutę. Jeśli dwa wyniki tętna się różnią, w kolumnie uwag przypisz każdy do właściwego pomiaru, na przykład „pomiar 1 – 72 ud./min, pomiar 2 – 70 ud./min”.
 
 ## Jak często zapisywać ciśnienie?
 

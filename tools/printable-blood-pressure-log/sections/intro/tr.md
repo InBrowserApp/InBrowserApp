@@ -6,7 +6,7 @@ Başlangıç tarihini seçin. Çizelge ay veya yıl değişse bile art arda yedi
 
 Her kutuya milimetre cıva (mmHg) cinsinden bir ölçümün iki değerini de yazın. Önce **büyük tansiyonu** (sistolik), sonra **küçük tansiyonu** (diyastolik) kaydedin. Cihaz önce 126 ve 78, sonra 123 ve 76 gösterirse ilk kutuya `126/78`, ikinciye `123/76` yazın. Bunlar yalnızca yazım örneğidir, hedef değer değildir.
 
-Ölçüm saatini “Sabah” veya “Akşam” ifadesinin altına yazın. Örneğin sabah ölçümü için 07.30 yazabilirsiniz. Nabzı dakikadaki atım sayısı olarak yazın. Notlara manşet değişimi veya tekrarlanan ölçüm gibi randevuda konuşmak istediğiniz ayrıntıları ekleyebilirsiniz.
+Gerçek ölçüm saatini **Sabah** veya **Akşam** ifadesinin altına yazın; örneğin sabah 07.30. Nabız sütununa dakikadaki atım sayısını yazın. İki nabız değeri farklıysa her birinin hangi ölçüme ait olduğunu notlar sütununda belirtin; örneğin “1. ölçüm 72 atım/dk, 2. ölçüm 70 atım/dk”.
 
 ## Tansiyonumu ne sıklıkla kaydetmeliyim?
 

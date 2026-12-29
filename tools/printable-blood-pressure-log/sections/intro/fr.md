@@ -6,7 +6,7 @@ Choisissez la date de début. La feuille couvre sept jours consécutifs, même �
 
 Chaque case reçoit une mesure complète en millimètres de mercure (mmHg). Inscrivez la pression **systolique** puis la pression **diastolique**. Si le tensiomètre affiche 126 sur 78 puis 123 sur 76, écrivez `126/78` dans la première case et `123/76` dans la seconde. Ces exemples illustrent la notation et ne sont pas des objectifs.
 
-Inscrivez l’heure de la mesure sous « Matin » ou « Soir », par exemple 7 h 30. Notez le pouls en battements par minute. Gardez dans les notes les points à évoquer en consultation, par exemple un changement de brassard ou une mesure répétée.
+Inscrivez l’heure réelle sous **Matin** ou **Soir**, par exemple 7 h 30. Utilisez la colonne du pouls pour les battements par minute. Si les deux valeurs du pouls diffèrent, utilisez la colonne des notes pour associer chacune à sa mesure, par exemple « 1re : 72 batt/min, 2e : 70 batt/min ».
 
 ## À quelle fréquence noter les mesures ?
 
