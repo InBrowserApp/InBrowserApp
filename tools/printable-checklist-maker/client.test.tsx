@@ -20,7 +20,7 @@ it("starts with a blank page, prints the selected paper and clears the example",
   vi.stubGlobal("print", vi.fn())
   expect(renderToString(view)).not.toContain("checklist-print")
   const { container, unmount } = render(view)
-  expect(Array.from(container.querySelectorAll("li"))).toHaveLength(22)
+  expect(container.querySelectorAll("li")).toHaveLength(22)
   click(m.example)
   expect(container.querySelector("h2")!.textContent).toBe(m.sampleTitle)
   expect(document.activeElement).toBe(
@@ -48,12 +48,22 @@ it("resets pasted checkboxes while preserving order, duplicates and meaningful p
   })
   expect(screen.queryByText(m.example)).toBeNull()
   fill(
-    " - [x] Pack\r\n\n* [ ] Keys\n☑ Water\n• Pack\n[ ] Key\n-10°C\n[ID] 4\n- Tape"
+    " - [x] Pack\r\n\n* [ ] Keys\n☑ Water\n☑️ Wallet\n• Pack\n[ ] Key\n-10°C\n[ID] 4\n- Tape"
   )
   expect(container.querySelector("h2")!.textContent).toBe("Departure")
   expect(
     Array.from(container.querySelectorAll("li")).map((li) => li.textContent)
-  ).toEqual(["Pack", "Keys", "Water", "Pack", "Key", "-10°C", "[ID] 4", "Tape"])
+  ).toEqual([
+    "Pack",
+    "Keys",
+    "Water",
+    "Wallet",
+    "Pack",
+    "Key",
+    "-10°C",
+    "[ID] 4",
+    "Tape",
+  ])
 })
 
 it.each(["X\n".repeat(501), "x".repeat(100001)])(
@@ -68,7 +78,7 @@ it.each(["X\n".repeat(501), "x".repeat(100001)])(
       m.large
     )
     fill("x\n".repeat(500))
-    expect(Array.from(container.querySelectorAll("li"))).toHaveLength(500)
+    expect(container.querySelectorAll("li")).toHaveLength(500)
     expect(screen.getByText(m.print).hasAttribute("disabled")).toBe(false)
   }
 )

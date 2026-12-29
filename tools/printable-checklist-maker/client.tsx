@@ -16,7 +16,7 @@ function readItems(text: string) {
   const items = text
     .split("\n")
     .map((line) =>
-      line.trim().replace(/^(?:[-*]\s+)?\[[ xX]\]\s+|^[-*•☐☑]\s+/u, "")
+      line.trim().replace(/^(?:[-*]\s+)?\[[ xX]\]\s+|^[-*•☐☑]\uFE0F?\s+/u, "")
     )
     .filter(Boolean)
   if (items.length > 500) return null
@@ -31,10 +31,13 @@ export default function Checklist({ messages: m }: { messages: Messages }) {
   useEffect(() => setReady(true), [])
   const input = useRef<HTMLTextAreaElement>(null)
   const hint = useId()
+  const empty = !text && !title
   const items = readItems(text)
   const sheet = items && (
     <div className="checklist-paper">
-      <h2 dir="auto">{title.trim()}</h2>
+      <h2 dir="auto" aria-hidden={!title.trim()}>
+        {title.trim()}
+      </h2>
       <ul aria-label={items === blank ? m.blank : m.items}>
         {items.map((item, i) => (
           <li key={i}>
@@ -85,34 +88,17 @@ export default function Checklist({ messages: m }: { messages: Messages }) {
           >
             {items ? m.hint : m.large}
           </p>
-          <div className="flex flex-wrap gap-2">
-            {!text && !title && (
-              <Button
-                variant="outline"
-                className={action}
-                onClick={() => {
-                  setText(m.sample)
-                  setTitle(m.sampleTitle)
-                  input.current?.focus()
-                }}
-              >
-                {m.example}
-              </Button>
-            )}
-            {(text || title) && (
-              <Button
-                variant="outline"
-                className={action}
-                onClick={() => {
-                  setText("")
-                  setTitle("")
-                  input.current?.focus()
-                }}
-              >
-                {m.clear}
-              </Button>
-            )}
-          </div>
+          <Button
+            variant="outline"
+            className={action + " justify-self-start"}
+            onClick={() => {
+              setText(empty ? m.sample : "")
+              setTitle(empty ? m.sampleTitle : "")
+              input.current?.focus()
+            }}
+          >
+            {empty ? m.example : m.clear}
+          </Button>
         </div>
         <label className="grid gap-2 text-sm font-medium">
           {m.paper}
