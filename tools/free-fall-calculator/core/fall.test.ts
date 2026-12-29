@@ -46,3 +46,15 @@ it("rounds a known speed without converting it to m/s and back", () => {
   const { result } = calculate("speed", "4.2345678905", selected, "earth", "en")
   expect(result?.speed).toBe("4.234567891")
 })
+
+it("rounds impact speed directly at a lunar drop midpoint", () => {
+  // sqrt(2gh) = 9.2345678235 exactly. Rounding time first loses the tie.
+  const { result } = calculate(
+    "height",
+    "26.32013669346343430625",
+    defaults,
+    "moon",
+    "en"
+  )
+  expect(result?.speed).toBe("9.234567824")
+})
