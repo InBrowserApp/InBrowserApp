@@ -4833,6 +4833,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nato-phonetic-alphabet-translator",
   },
   {
+    category: "science",
+    name: "Калькулятор собственной частоты системы груз–пружина",
+    slug: "natural-frequency-calculator",
+  },
+  {
     category: "image",
     name: "Калькулятор ND-фильтров",
     slug: "nd-filter-calculator",

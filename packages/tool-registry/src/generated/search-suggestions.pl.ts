@@ -4833,6 +4833,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nato-phonetic-alphabet-translator",
   },
   {
+    category: "science",
+    name: "Kalkulator częstotliwości własnej układu masa–sprężyna",
+    slug: "natural-frequency-calculator",
+  },
+  {
     category: "image",
     name: "Kalkulator filtrów ND",
     slug: "nd-filter-calculator",

@@ -4833,6 +4833,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nato-phonetic-alphabet-translator",
   },
   {
+    category: "science",
+    name: "Calculateur de fréquence propre d’un système masse-ressort",
+    slug: "natural-frequency-calculator",
+  },
+  {
     category: "image",
     name: "Calculateur de filtre ND",
     slug: "nd-filter-calculator",

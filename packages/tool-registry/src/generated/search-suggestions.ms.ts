@@ -4833,6 +4833,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nato-phonetic-alphabet-translator",
   },
   {
+    category: "science",
+    name: "Kalkulator Frekuensi Asli Sistem Spring dan Jisim",
+    slug: "natural-frequency-calculator",
+  },
+  {
     category: "image",
     name: "Kalkulator Penapis ND",
     slug: "nd-filter-calculator",

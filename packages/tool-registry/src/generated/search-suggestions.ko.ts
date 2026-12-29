@@ -4833,6 +4833,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nato-phonetic-alphabet-translator",
   },
   {
+    category: "science",
+    name: "스프링 질량계 고유진동수 계산기",
+    slug: "natural-frequency-calculator",
+  },
+  {
     category: "image",
     name: "ND 필터 계산기",
     slug: "nd-filter-calculator",

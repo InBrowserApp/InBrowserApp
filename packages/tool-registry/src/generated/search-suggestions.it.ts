@@ -4833,6 +4833,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nato-phonetic-alphabet-translator",
   },
   {
+    category: "science",
+    name: "Calcolatore della frequenza naturale massa-molla",
+    slug: "natural-frequency-calculator",
+  },
+  {
     category: "image",
     name: "Calcolatore filtro ND",
     slug: "nd-filter-calculator",

@@ -1,0 +1,19 @@
+{
+  "solve": "Hitung",
+  "frequency": "Frekuensi alami",
+  "period": "Periode",
+  "angular": "Frekuensi sudut",
+  "stiffness": "Konstanta pegas",
+  "mass": "Massa",
+  "known": "Nilai yang diketahui",
+  "unit": "Satuan",
+  "hint": "Diasumsikan pegas linear bermassa dapat diabaikan dan tanpa redaman.",
+  "example": "Muat contoh",
+  "clear": "Hapus",
+  "positive": "Masukkan angka positif tanpa pemisah ribuan.",
+  "range": "Nilai di luar rentang perhitungan.",
+  "empty": "Masukkan kedua nilai untuk melihat hasil.",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

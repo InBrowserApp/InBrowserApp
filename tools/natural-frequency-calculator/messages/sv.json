@@ -1,0 +1,19 @@
+{
+  "solve": "Beräkna",
+  "frequency": "Egenfrekvens",
+  "period": "Periodtid",
+  "angular": "Vinkelfrekvens",
+  "stiffness": "Fjäderkonstant",
+  "mass": "Massa",
+  "known": "Känt värde",
+  "unit": "Enhet",
+  "hint": "Förutsätter en linjär fjäder med försumbar massa och utan dämpning.",
+  "example": "Ladda exempel",
+  "clear": "Rensa",
+  "positive": "Ange ett positivt tal utan tusentalsavgränsare.",
+  "range": "Värdena ligger utanför beräkningsområdet.",
+  "empty": "Ange båda värdena för att se resultaten.",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

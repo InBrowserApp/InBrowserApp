@@ -4833,6 +4833,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nato-phonetic-alphabet-translator",
   },
   {
+    category: "science",
+    name: "מחשבון תדירות עצמית של מסה וקפיץ",
+    slug: "natural-frequency-calculator",
+  },
+  {
     category: "image",
     name: "מחשבון מסנן ND",
     slug: "nd-filter-calculator",

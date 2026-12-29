@@ -4833,6 +4833,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nato-phonetic-alphabet-translator",
   },
   {
+    category: "science",
+    name: "彈簧質量系統自然頻率計算機",
+    slug: "natural-frequency-calculator",
+  },
+  {
     category: "image",
     name: "ND 濾鏡計算機",
     slug: "nd-filter-calculator",

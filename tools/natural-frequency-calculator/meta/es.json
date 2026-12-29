@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de frecuencia natural de masa y resorte",
+  "description": "Calcula la frecuencia natural, el período y la frecuencia angular a partir de la masa y la constante del resorte. Determina la rigidez o masa necesaria para una frecuencia o período deseados."
+}

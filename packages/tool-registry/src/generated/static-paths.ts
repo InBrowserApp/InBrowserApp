@@ -88874,6 +88874,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "natural-frequency-calculator",
+    language: "ar",
+  },
+  {
+    slug: "natural-frequency-calculator",
+    language: "de",
+  },
+  {
+    slug: "natural-frequency-calculator",
+    language: "en",
+  },
+  {
+    slug: "natural-frequency-calculator",
+    language: "es",
+  },
+  {
+    slug: "natural-frequency-calculator",
+    language: "fr",
+  },
+  {
+    slug: "natural-frequency-calculator",
+    language: "he",
+  },
+  {
+    slug: "natural-frequency-calculator",
+    language: "hi",
+  },
+  {
+    slug: "natural-frequency-calculator",
+    language: "id",
+  },
+  {
+    slug: "natural-frequency-calculator",
+    language: "it",
+  },
+  {
+    slug: "natural-frequency-calculator",
+    language: "ja",
+  },
+  {
+    slug: "natural-frequency-calculator",
+    language: "ko",
+  },
+  {
+    slug: "natural-frequency-calculator",
+    language: "ms",
+  },
+  {
+    slug: "natural-frequency-calculator",
+    language: "nl",
+  },
+  {
+    slug: "natural-frequency-calculator",
+    language: "no",
+  },
+  {
+    slug: "natural-frequency-calculator",
+    language: "pl",
+  },
+  {
+    slug: "natural-frequency-calculator",
+    language: "pt",
+  },
+  {
+    slug: "natural-frequency-calculator",
+    language: "ru",
+  },
+  {
+    slug: "natural-frequency-calculator",
+    language: "sv",
+  },
+  {
+    slug: "natural-frequency-calculator",
+    language: "th",
+  },
+  {
+    slug: "natural-frequency-calculator",
+    language: "tr",
+  },
+  {
+    slug: "natural-frequency-calculator",
+    language: "vi",
+  },
+  {
+    slug: "natural-frequency-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "natural-frequency-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "nd-filter-calculator",
     language: "ar",
   },

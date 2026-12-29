@@ -4833,6 +4833,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nato-phonetic-alphabet-translator",
   },
   {
+    category: "science",
+    name: "Eigenfrequentie van een massa-veersysteem berekenen",
+    slug: "natural-frequency-calculator",
+  },
+  {
     category: "image",
     name: "ND-filtercalculator",
     slug: "nd-filter-calculator",

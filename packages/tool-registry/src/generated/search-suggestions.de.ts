@@ -4833,6 +4833,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nato-phonetic-alphabet-translator",
   },
   {
+    category: "science",
+    name: "Eigenfrequenz-Rechner für ein Feder-Masse-System",
+    slug: "natural-frequency-calculator",
+  },
+  {
     category: "image",
     name: "ND-Filter-Rechner",
     slug: "nd-filter-calculator",

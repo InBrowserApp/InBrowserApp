@@ -4833,6 +4833,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nato-phonetic-alphabet-translator",
   },
   {
+    category: "science",
+    name: "Yay–Kütle Doğal Frekans Hesaplayıcı",
+    slug: "natural-frequency-calculator",
+  },
+  {
     category: "image",
     name: "ND Filtre Hesaplayıcı",
     slug: "nd-filter-calculator",

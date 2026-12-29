@@ -4833,6 +4833,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nato-phonetic-alphabet-translator",
   },
   {
+    category: "science",
+    name: "Beregn egenfrekvens for masse og fjær",
+    slug: "natural-frequency-calculator",
+  },
+  {
     category: "image",
     name: "ND-filterkalkulator",
     slug: "nd-filter-calculator",

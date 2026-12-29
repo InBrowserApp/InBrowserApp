@@ -1,0 +1,19 @@
+{
+  "solve": "Calculer",
+  "frequency": "Fréquence propre",
+  "period": "Période",
+  "angular": "Pulsation",
+  "stiffness": "Constante de raideur",
+  "mass": "Masse",
+  "known": "Valeur connue",
+  "unit": "Unité",
+  "hint": "Suppose un ressort linéaire de masse négligeable et sans amortissement.",
+  "example": "Charger un exemple",
+  "clear": "Effacer",
+  "positive": "Saisissez un nombre positif non nul sans séparateur de milliers.",
+  "range": "Ces valeurs dépassent les limites du calcul.",
+  "empty": "Saisissez les deux valeurs pour afficher les résultats.",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

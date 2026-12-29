@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna egenfrekvens för massa och fjäder",
+  "description": "Beräkna egenfrekvens, periodtid och vinkelfrekvens utifrån massa och fjäderkonstant. Bestäm fjäderkonstanten eller massan för en önskad frekvens eller periodtid."
+}

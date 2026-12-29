@@ -4833,6 +4833,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nato-phonetic-alphabet-translator",
   },
   {
+    category: "science",
+    name: "स्प्रिंग–द्रव्यमान प्राकृतिक आवृत्ति कैलकुलेटर",
+    slug: "natural-frequency-calculator",
+  },
+  {
     category: "image",
     name: "ND फ़िल्टर कैलकुलेटर",
     slug: "nd-filter-calculator",

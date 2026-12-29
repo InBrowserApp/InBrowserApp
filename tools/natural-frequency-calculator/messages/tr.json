@@ -1,0 +1,19 @@
+{
+  "solve": "Hesapla",
+  "frequency": "Doğal frekans",
+  "period": "Periyot",
+  "angular": "Açısal frekans",
+  "stiffness": "Yay sabiti",
+  "mass": "Kütle",
+  "known": "Bilinen değer",
+  "unit": "Birim",
+  "hint": "Doğrusal, kütlesi ihmal edilebilir ve sönümsüz bir yay varsayılır.",
+  "example": "Örneği yükle",
+  "clear": "Temizle",
+  "positive": "Binlik ayırıcı kullanmadan sıfırdan büyük bir sayı girin.",
+  "range": "Değerler hesaplama aralığının dışında.",
+  "empty": "Sonuçları görmek için iki değeri de girin.",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}

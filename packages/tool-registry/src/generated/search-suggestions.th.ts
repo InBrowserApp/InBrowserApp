@@ -4833,6 +4833,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nato-phonetic-alphabet-translator",
   },
   {
+    category: "science",
+    name: "เครื่องคำนวณความถี่ธรรมชาติของระบบสปริงและมวล",
+    slug: "natural-frequency-calculator",
+  },
+  {
     category: "image",
     name: "เครื่องคำนวณฟิลเตอร์ ND",
     slug: "nd-filter-calculator",

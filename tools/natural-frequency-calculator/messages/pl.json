@@ -1,0 +1,19 @@
+{
+  "solve": "Oblicz",
+  "frequency": "Częstotliwość własna",
+  "period": "Okres",
+  "angular": "Częstość kołowa",
+  "stiffness": "Sztywność sprężyny",
+  "mass": "Masa",
+  "known": "Znana wielkość",
+  "unit": "Jednostka",
+  "hint": "Zakładamy liniową sprężynę o pomijalnej masie i brak tłumienia.",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść",
+  "positive": "Wpisz liczbę dodatnią bez separatorów tysięcy.",
+  "range": "Wartości wykraczają poza zakres obliczeń.",
+  "empty": "Wpisz obie wartości, aby zobaczyć wyniki.",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

@@ -4833,6 +4833,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nato-phonetic-alphabet-translator",
   },
   {
+    category: "science",
+    name: "Máy tính tần số riêng của hệ lò xo – vật nặng",
+    slug: "natural-frequency-calculator",
+  },
+  {
     category: "image",
     name: "Máy tính kính lọc ND",
     slug: "nd-filter-calculator",

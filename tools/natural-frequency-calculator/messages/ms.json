@@ -1,0 +1,19 @@
+{
+  "solve": "Kira",
+  "frequency": "Frekuensi asli",
+  "period": "Tempoh",
+  "angular": "Frekuensi sudut",
+  "stiffness": "Pemalar spring",
+  "mass": "Jisim",
+  "known": "Nilai yang diketahui",
+  "unit": "Unit",
+  "hint": "Mengandaikan spring linear yang jisimnya boleh diabaikan dan tiada redaman.",
+  "example": "Muatkan contoh",
+  "clear": "Kosongkan",
+  "positive": "Masukkan nombor positif tanpa pemisah ribu.",
+  "range": "Nilai di luar julat pengiraan.",
+  "empty": "Masukkan kedua-dua nilai untuk melihat hasil.",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

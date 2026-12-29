@@ -1,0 +1,4 @@
+{
+  "name": "Eigenfrequenz-Rechner für ein Feder-Masse-System",
+  "description": "Berechnen Sie Eigenfrequenz, Periodendauer und Kreisfrequenz aus Masse und Federkonstante. Bestimmen Sie die nötige Federkonstante oder Masse für eine gewünschte Frequenz oder Periodendauer."
+}

@@ -1,0 +1,19 @@
+{
+  "solve": "Beregn",
+  "frequency": "Egenfrekvens",
+  "period": "Periode",
+  "angular": "Vinkelfrekvens",
+  "stiffness": "Fjærkonstant",
+  "mass": "Masse",
+  "known": "Kjent verdi",
+  "unit": "Enhet",
+  "hint": "Forutsetter en lineær fjær med neglisjerbar masse og uten demping.",
+  "example": "Last eksempel",
+  "clear": "Tøm",
+  "positive": "Skriv inn et positivt tall uten tusenskilletegn.",
+  "range": "Verdiene er utenfor beregningsområdet.",
+  "empty": "Skriv inn begge verdiene for å se resultatene.",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

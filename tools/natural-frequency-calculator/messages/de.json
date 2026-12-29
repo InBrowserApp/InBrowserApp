@@ -1,0 +1,19 @@
+{
+  "solve": "Berechnen",
+  "frequency": "Eigenfrequenz",
+  "period": "Periodendauer",
+  "angular": "Kreisfrequenz",
+  "stiffness": "Federkonstante",
+  "mass": "Masse",
+  "known": "Bekannte Größe",
+  "unit": "Einheit",
+  "hint": "Setzt eine lineare Feder mit vernachlässigbarer Masse und ohne Dämpfung voraus.",
+  "example": "Beispiel laden",
+  "clear": "Zurücksetzen",
+  "positive": "Gib eine positive Zahl ohne Tausendertrennzeichen ein.",
+  "range": "Diese Werte liegen außerhalb des Rechenbereichs.",
+  "empty": "Geben Sie beide Werte ein, um die Ergebnisse zu sehen.",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

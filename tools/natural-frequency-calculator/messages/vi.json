@@ -1,0 +1,19 @@
+{
+  "solve": "Tính",
+  "frequency": "Tần số riêng",
+  "period": "Chu kỳ",
+  "angular": "Tần số góc",
+  "stiffness": "Độ cứng lò xo",
+  "mass": "Khối lượng",
+  "known": "Giá trị đã biết",
+  "unit": "Đơn vị",
+  "hint": "Giả sử lò xo tuyến tính, có khối lượng không đáng kể và không có lực cản.",
+  "example": "Tải ví dụ",
+  "clear": "Xóa",
+  "positive": "Nhập số dương không có dấu phân cách hàng nghìn.",
+  "range": "Các giá trị nằm ngoài phạm vi tính toán.",
+  "empty": "Nhập cả hai giá trị để xem kết quả.",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép không thành công"
+}

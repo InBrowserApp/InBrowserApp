@@ -1,0 +1,19 @@
+{
+  "solve": "Calcular",
+  "frequency": "Frecuencia natural",
+  "period": "Período",
+  "angular": "Frecuencia angular",
+  "stiffness": "Constante del resorte",
+  "mass": "Masa",
+  "known": "Valor conocido",
+  "unit": "Unidad",
+  "hint": "Supone un resorte lineal de masa despreciable y sin amortiguamiento.",
+  "example": "Cargar ejemplo",
+  "clear": "Borrar",
+  "positive": "Introduce un número positivo sin separadores de miles.",
+  "range": "Los valores están fuera del intervalo de cálculo.",
+  "empty": "Introduce ambos valores para ver los resultados.",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

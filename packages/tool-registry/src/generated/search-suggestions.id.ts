@@ -4833,6 +4833,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nato-phonetic-alphabet-translator",
   },
   {
+    category: "science",
+    name: "Kalkulator Frekuensi Alami Sistem Pegas dan Massa",
+    slug: "natural-frequency-calculator",
+  },
+  {
     category: "image",
     name: "Kalkulator Filter ND",
     slug: "nd-filter-calculator",

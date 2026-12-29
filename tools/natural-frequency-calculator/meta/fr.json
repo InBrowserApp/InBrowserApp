@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de fréquence propre d’un système masse-ressort",
+  "description": "Calculez la fréquence propre, la période et la pulsation à partir de la masse et de la raideur du ressort. Déterminez la raideur ou la masse nécessaire pour une fréquence ou une période donnée."
+}

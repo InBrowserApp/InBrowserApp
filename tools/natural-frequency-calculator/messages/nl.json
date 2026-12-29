@@ -1,0 +1,19 @@
+{
+  "solve": "Berekenen",
+  "frequency": "Eigenfrequentie",
+  "period": "Periode",
+  "angular": "Hoekfrequentie",
+  "stiffness": "Veerconstante",
+  "mass": "Massa",
+  "known": "Bekende waarde",
+  "unit": "Eenheid",
+  "hint": "Gaat uit van een lineaire veer met verwaarloosbare massa en zonder demping.",
+  "example": "Voorbeeld laden",
+  "clear": "Wissen",
+  "positive": "Voer een positief getal zonder scheidingstekens voor duizendtallen in.",
+  "range": "Deze waarden vallen buiten het rekenbereik.",
+  "empty": "Voer beide waarden in om de resultaten te zien.",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

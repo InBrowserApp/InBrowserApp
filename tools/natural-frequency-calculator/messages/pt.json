@@ -1,0 +1,19 @@
+{
+  "solve": "Calcular",
+  "frequency": "Frequência natural",
+  "period": "Período",
+  "angular": "Frequência angular",
+  "stiffness": "Constante da mola",
+  "mass": "Massa",
+  "known": "Valor conhecido",
+  "unit": "Unidade",
+  "hint": "Pressupõe uma mola linear de massa desprezável e sem amortecimento.",
+  "example": "Carregar exemplo",
+  "clear": "Limpar",
+  "positive": "Insira um número positivo sem separadores de milhar.",
+  "range": "Os valores estão fora do intervalo de cálculo.",
+  "empty": "Introduza os dois valores para ver os resultados.",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

@@ -1,0 +1,19 @@
+{
+  "solve": "Calcola",
+  "frequency": "Frequenza naturale",
+  "period": "Periodo",
+  "angular": "Pulsazione",
+  "stiffness": "Costante elastica",
+  "mass": "Massa",
+  "known": "Valore noto",
+  "unit": "Unità",
+  "hint": "Si assume una molla lineare di massa trascurabile e senza smorzamento.",
+  "example": "Carica esempio",
+  "clear": "Cancella",
+  "positive": "Inserisci un numero maggiore di zero senza separatori delle migliaia.",
+  "range": "I valori sono fuori dall’intervallo di calcolo.",
+  "empty": "Inserisci entrambi i valori per vedere i risultati.",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}
