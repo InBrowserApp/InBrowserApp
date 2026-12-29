@@ -21,7 +21,7 @@
   "negative": "Il debito netto supera il valore d’impresa. Il saldo negativo rappresenta un deficit, non un prezzo negativo dell’azione.",
   "forecast": "Valore attuale dei flussi previsti",
   "continuing": "Valore attuale del valore terminale",
-  "weight": "Quota del valore terminale sul valore d’impresa",
+  "weight": "Quota del valore terminale attualizzato sul valore d’impresa",
   "year": "Anno",
   "flow": "FCFF previsto",
   "present": "Valore attuale",

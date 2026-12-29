@@ -218,7 +218,6 @@ export default function DcfCalculator({
         )}
         <ToolCopyButton
           key={copy}
-          disabled={!ready}
           value={copy}
           className={action + " justify-self-start"}
           copyLabel={m.copy}

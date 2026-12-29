@@ -21,7 +21,7 @@
   "negative": "Nợ ròng vượt giá trị doanh nghiệp. Phần còn lại âm thể hiện khoản thiếu hụt, không phải giá cổ phiếu âm.",
   "forecast": "Giá trị hiện tại của dòng tiền dự báo",
   "continuing": "Giá trị hiện tại của giá trị cuối kỳ",
-  "weight": "Tỷ trọng giá trị cuối kỳ trong giá trị doanh nghiệp",
+  "weight": "Tỷ trọng giá trị cuối kỳ đã chiết khấu trong giá trị doanh nghiệp",
   "year": "Năm",
   "flow": "FCFF dự báo",
   "present": "Giá trị hiện tại",

@@ -21,7 +21,7 @@
   "negative": "Netto gjeld overstiger selskapsverdien. Den negative restverdien er et underskudd, ikke en negativ aksjekurs.",
   "forecast": "Nåverdi av prognostiserte kontantstrømmer",
   "continuing": "Nåverdi av terminalverdien",
-  "weight": "Terminalverdiens andel av selskapsverdien",
+  "weight": "Nåverdien av terminalverdien som andel av selskapsverdien",
   "year": "År",
   "flow": "Prognostisert FCFF",
   "present": "Nåverdi",

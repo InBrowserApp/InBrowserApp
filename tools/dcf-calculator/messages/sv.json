@@ -21,7 +21,7 @@
   "negative": "Nettoskulden överstiger företagsvärdet. Det negativa restbeloppet är ett underskott, inte en negativ aktiekurs.",
   "forecast": "Nuvärde av prognostiserade kassaflöden",
   "continuing": "Nuvärde av slutvärdet",
-  "weight": "Slutvärdets andel av företagsvärdet",
+  "weight": "Det diskonterade slutvärdets andel av företagsvärdet",
   "year": "År",
   "flow": "Prognostiserat FCFF",
   "present": "Nuvärde",

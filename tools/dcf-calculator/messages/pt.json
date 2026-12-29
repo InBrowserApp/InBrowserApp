@@ -21,7 +21,7 @@
   "negative": "A dívida líquida supera o valor da empresa. O saldo negativo representa uma insuficiência, não um preço negativo da ação.",
   "forecast": "Valor presente dos fluxos projetados",
   "continuing": "Valor presente do valor terminal",
-  "weight": "Participação do valor terminal no valor da empresa",
+  "weight": "Participação do valor terminal descontado no valor da empresa",
   "year": "Ano",
   "flow": "FCFF projetado",
   "present": "Valor presente",

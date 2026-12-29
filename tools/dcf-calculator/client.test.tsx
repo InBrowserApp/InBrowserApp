@@ -85,8 +85,11 @@ test("copies the assumptions, shortfall and selected schedule, then removes stal
   edit(m.debt, "1050")
   expect(screen.getByText(m.negative)).toBeTruthy()
   fireEvent.click(screen.getByText(m.copy))
-  expect(writeText.mock.calls[0]?.[0]).toContain(m.negative)
-  expect(writeText.mock.calls[0]?.[0]).toContain("2\t100.00\t82.64")
+  const copied = writeText.mock.calls[0]?.[0]
+  expect(copied).toContain(m.debt + "\t1050")
+  expect(copied).toContain(m.years + "\t2")
+  expect(copied).toContain(m.negative)
+  expect(copied).toContain("2\t100.00\t82.64")
   edit(m.terminal, "11")
   expect(screen.getByRole("status").textContent).toContain(m.spread)
   expect(screen.getByLabelText(m.terminal).getAttribute("aria-invalid")).toBe(

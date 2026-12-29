@@ -21,7 +21,7 @@
   "negative": "La deuda neta supera el valor empresarial. El saldo negativo representa un déficit, no un precio negativo de la acción.",
   "forecast": "Valor actual de los flujos previstos",
   "continuing": "Valor actual del valor terminal",
-  "weight": "Proporción del valor terminal en el valor empresarial",
+  "weight": "Peso del valor terminal descontado en el valor empresarial",
   "year": "Año",
   "flow": "FCFF previsto",
   "present": "Valor actual",

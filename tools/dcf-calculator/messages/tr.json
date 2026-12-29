@@ -21,7 +21,7 @@
   "negative": "Net borç işletme değerini aşıyor. Negatif bakiye, negatif hisse fiyatını değil açığı gösterir.",
   "forecast": "Tahmini nakit akışlarının bugünkü değeri",
   "continuing": "Nihai değerin bugünkü değeri",
-  "weight": "Nihai değerin işletme değerindeki payı",
+  "weight": "İndirgenmiş nihai değerin firma değerindeki payı",
   "year": "Yıl",
   "flow": "Tahmini FCFF",
   "present": "Bugünkü değer",

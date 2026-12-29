@@ -21,7 +21,7 @@
   "negative": "De nettoschuld is hoger dan de ondernemingswaarde. Het negatieve restant is een tekort, geen negatieve aandelenkoers.",
   "forecast": "Contante waarde van de prognosekasstromen",
   "continuing": "Contante waarde van de eindwaarde",
-  "weight": "Aandeel van de eindwaarde in de ondernemingswaarde",
+  "weight": "Aandeel van de contant gemaakte eindwaarde in de ondernemingswaarde",
   "year": "Jaar",
   "flow": "Verwachte FCFF",
   "present": "Contante waarde",

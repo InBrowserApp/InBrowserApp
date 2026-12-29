@@ -21,7 +21,7 @@
   "negative": "Die Nettoverschuldung übersteigt den Unternehmenswert. Der negative Restbetrag bezeichnet eine Unterdeckung, keinen negativen Aktienkurs.",
   "forecast": "Barwert der prognostizierten Cashflows",
   "continuing": "Barwert des Endwerts",
-  "weight": "Anteil des Endwerts am Unternehmenswert",
+  "weight": "Anteil des abgezinsten Endwerts am Unternehmenswert",
   "year": "Jahr",
   "flow": "Prognostizierter FCFF",
   "present": "Barwert",
