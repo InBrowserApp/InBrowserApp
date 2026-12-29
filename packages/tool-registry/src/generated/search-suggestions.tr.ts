@@ -7203,6 +7203,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "telling-time-worksheet-generator",
   },
   {
+    category: "math",
+    name: "Yazdırılabilir Onluk Çerçeveler",
+    slug: "ten-frame-generator",
+  },
+  {
     category: "games",
     name: "Tenis Skor Tablosu",
     slug: "tennis-scoreboard",

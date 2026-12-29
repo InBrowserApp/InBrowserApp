@@ -7203,6 +7203,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "telling-time-worksheet-generator",
   },
   {
+    category: "math",
+    name: "Marcos de diez para imprimir",
+    slug: "ten-frame-generator",
+  },
+  {
     category: "games",
     name: "Marcador de tenis online",
     slug: "tennis-scoreboard",

@@ -7203,6 +7203,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "telling-time-worksheet-generator",
   },
   {
+    category: "math",
+    name: "Bingkai Sepuluh untuk Dicetak",
+    slug: "ten-frame-generator",
+  },
+  {
     category: "games",
     name: "Papan Skor Tenis",
     slug: "tennis-scoreboard",

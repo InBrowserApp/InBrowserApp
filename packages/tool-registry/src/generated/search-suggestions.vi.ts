@@ -7203,6 +7203,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "telling-time-worksheet-generator",
   },
   {
+    category: "math",
+    name: "Khung mười ô để in",
+    slug: "ten-frame-generator",
+  },
+  {
     category: "games",
     name: "Bảng điểm quần vợt",
     slug: "tennis-scoreboard",

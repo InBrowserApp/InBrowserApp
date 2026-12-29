@@ -194267,6 +194267,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "ten-frame-generator",
+    category: "math",
+    secondaryCategories: ["pdf"],
+    icon: "grid-3x3",
+    tags: [
+      "ten frame",
+      "double ten frame",
+      "dot cards",
+      "making ten",
+      "number sense",
+      "subitizing",
+      "counting",
+      "kindergarten math",
+    ],
+    locales: {
+      ar: {
+        name: "إطارات العشرة للطباعة",
+        description:
+          "اطبع إطارات عشرة فارغة أو بطاقة نقاط لعدد واحد أو مجموعة كاملة من 0 إلى 10 أو 20. أضف الأعداد واحفظ PDF على A4 أو US Letter.",
+      },
+      de: {
+        name: "Zehnerfelder zum Ausdrucken",
+        description:
+          "Leere Zehnerfelder, eine Punktekarte oder einen vollständigen Satz von 0 bis 10 oder 20 ausdrucken. Zahlenbeschriftungen hinzufügen und auf A4 oder US Letter als PDF speichern.",
+      },
+      en: {
+        name: "Printable Ten Frames",
+        description:
+          "Print blank ten frames, make a dot card for one number or create a full set from 0 to 10 or 20. Add number labels and save as PDF on A4 or US Letter.",
+      },
+      es: {
+        name: "Marcos de diez para imprimir",
+        description:
+          "Imprime marcos de diez vacíos, una tarjeta con puntos o una serie del 0 al 10 o al 20. Añade los números y guarda en PDF en A4 o US Letter.",
+      },
+      fr: {
+        name: "Cadres de dix à imprimer",
+        description:
+          "Imprimez des cadres de dix vides, une carte à points ou une série de 0 à 10 ou 20. Ajoutez les nombres et enregistrez en PDF au format A4 ou US Letter.",
+      },
+      he: {
+        name: "מסגרות עשר להדפסה",
+        description:
+          "הדפיסו מסגרות עשר ריקות, כרטיס נקודות למספר אחד או סדרה מלאה מ־0 עד 10 או 20. הוסיפו מספרים ושמרו כ־PDF בגודל A4 או US Letter.",
+      },
+      hi: {
+        name: "प्रिंट करने योग्य दस-खाना फ्रेम",
+        description:
+          "खाली दस-खाना फ्रेम, एक संख्या का बिंदु कार्ड या 0 से 10 या 20 तक का पूरा सेट प्रिंट करें। संख्याएँ जोड़ें और A4 या US Letter आकार में PDF सहेजें।",
+      },
+      id: {
+        name: "Bingkai Sepuluh Siap Cetak",
+        description:
+          "Cetak bingkai sepuluh kosong, kartu titik untuk satu bilangan, atau set lengkap dari 0 sampai 10 atau 20. Tambahkan label angka dan simpan sebagai PDF di kertas A4 atau US Letter.",
+      },
+      it: {
+        name: "Quadri del dieci da stampare",
+        description:
+          "Stampa quadri del dieci vuoti, una carta con punti o una serie da 0 a 10 o 20. Aggiungi i numeri e salva in PDF su A4 o US Letter.",
+      },
+      ja: {
+        name: "印刷できるテンフレーム",
+        description:
+          "空のテンフレーム、1つの数の点カード、0〜10または0〜20の全種類のカードを印刷。数字ラベルを付け、A4またはUSレターでPDFに保存できます。",
+      },
+      ko: {
+        name: "인쇄용 십 칸 틀",
+        description:
+          "빈 십 칸 틀, 한 수의 점 카드 또는 0부터 10이나 20까지의 전체 세트를 인쇄하세요. 숫자 라벨을 추가하고 A4 또는 US Letter 크기의 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Bingkai Sepuluh untuk Dicetak",
+        description:
+          "Cetak bingkai sepuluh kosong, kad titik untuk satu nombor atau set lengkap dari 0 hingga 10 atau 20. Tambah label nombor dan simpan sebagai PDF pada kertas A4 atau US Letter.",
+      },
+      nl: {
+        name: "Tienvelden om af te drukken",
+        description:
+          "Print lege tienvelden, een stippenkaart of een complete set van 0 tot 10 of 20. Voeg getallen toe en sla op als pdf op A4 of US Letter.",
+      },
+      no: {
+        name: "Tierrammer til utskrift",
+        description:
+          "Skriv ut tomme tierrammer, et prikkekort eller et komplett sett fra 0 til 10 eller 20. Legg til tall og lagre som PDF på A4 eller US Letter.",
+      },
+      pl: {
+        name: "Ramki dziesiątkowe do druku",
+        description:
+          "Drukuj puste ramki dziesiątkowe, kartę z kropkami dla jednej liczby lub pełny zestaw od 0 do 10 albo 20. Dodaj liczby i zapisz PDF w formacie A4 lub US Letter.",
+      },
+      pt: {
+        name: "Quadros de dez para imprimir",
+        description:
+          "Imprima quadros de dez vazios, um cartão com pontos ou um conjunto de 0 a 10 ou 20. Acrescente os números e guarde em PDF em A4 ou US Letter.",
+      },
+      ru: {
+        name: "Рамки на десять для печати",
+        description:
+          "Распечатайте пустые рамки на десять, карточку с точками для одного числа или полный набор от 0 до 10 или 20. Добавьте числа и сохраните PDF на A4 или US Letter.",
+      },
+      sv: {
+        name: "Tioramar att skriva ut",
+        description:
+          "Skriv ut tomma tioramar, ett prickkort eller en uppsättning från 0 till 10 eller 20. Lägg till tal och spara som PDF på A4 eller US Letter.",
+      },
+      th: {
+        name: "กรอบสิบช่องสำหรับพิมพ์",
+        description:
+          "พิมพ์กรอบสิบช่องว่าง บัตรจุดสำหรับหนึ่งจำนวน หรือชุดครบตั้งแต่ 0 ถึง 10 หรือ 20 เพิ่มป้ายตัวเลขและบันทึกเป็น PDF ขนาด A4 หรือ US Letter ได้",
+      },
+      tr: {
+        name: "Yazdırılabilir Onluk Çerçeveler",
+        description:
+          "Boş onluk çerçeveler, bir sayı için noktalı kart veya 0’dan 10’a ya da 20’ye tam set yazdırın. Sayıları ekleyin ve A4 veya US Letter boyutunda PDF kaydedin.",
+      },
+      vi: {
+        name: "Khung mười ô để in",
+        description:
+          "In khung mười ô trống, thẻ chấm cho một số hoặc bộ thẻ từ 0 đến 10 hay 20. Thêm nhãn số và lưu PDF khổ A4 hoặc US Letter.",
+      },
+      "zh-CN": {
+        name: "可打印十格框",
+        description:
+          "打印空白十格框、单个数字的点数卡或 0–10、0–20 的完整套卡。可添加数字标签，使用 A4 或美式 Letter 纸张并保存为 PDF。",
+      },
+      "zh-TW": {
+        name: "可列印十格框",
+        description:
+          "列印空白十格框、單一數字的點數卡或 0–10、0–20 的完整套卡。可加入數字標籤，使用 A4 或美式 Letter 紙張並儲存為 PDF。",
+      },
+    },
+    relatedTools: [
+      "number-line-generator",
+      "printable-hundreds-chart",
+      "math-worksheet-generator",
+      "printable-flashcard-maker",
+    ],
+  },
+  {
     slug: "tennis-scoreboard",
     category: "games",
     icon: "tennis-ball",
@@ -415385,6 +415524,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "online-clock",
       "flashcard-maker",
       "multiplication-chart",
+    ],
+  },
+  "ten-frame-generator": {
+    slug: "ten-frame-generator",
+    category: "math",
+    secondaryCategories: ["pdf"],
+    icon: "grid-3x3",
+    tags: [
+      "ten frame",
+      "double ten frame",
+      "dot cards",
+      "making ten",
+      "number sense",
+      "subitizing",
+      "counting",
+      "kindergarten math",
+    ],
+    locales: {
+      ar: {
+        name: "إطارات العشرة للطباعة",
+        description:
+          "اطبع إطارات عشرة فارغة أو بطاقة نقاط لعدد واحد أو مجموعة كاملة من 0 إلى 10 أو 20. أضف الأعداد واحفظ PDF على A4 أو US Letter.",
+      },
+      de: {
+        name: "Zehnerfelder zum Ausdrucken",
+        description:
+          "Leere Zehnerfelder, eine Punktekarte oder einen vollständigen Satz von 0 bis 10 oder 20 ausdrucken. Zahlenbeschriftungen hinzufügen und auf A4 oder US Letter als PDF speichern.",
+      },
+      en: {
+        name: "Printable Ten Frames",
+        description:
+          "Print blank ten frames, make a dot card for one number or create a full set from 0 to 10 or 20. Add number labels and save as PDF on A4 or US Letter.",
+      },
+      es: {
+        name: "Marcos de diez para imprimir",
+        description:
+          "Imprime marcos de diez vacíos, una tarjeta con puntos o una serie del 0 al 10 o al 20. Añade los números y guarda en PDF en A4 o US Letter.",
+      },
+      fr: {
+        name: "Cadres de dix à imprimer",
+        description:
+          "Imprimez des cadres de dix vides, une carte à points ou une série de 0 à 10 ou 20. Ajoutez les nombres et enregistrez en PDF au format A4 ou US Letter.",
+      },
+      he: {
+        name: "מסגרות עשר להדפסה",
+        description:
+          "הדפיסו מסגרות עשר ריקות, כרטיס נקודות למספר אחד או סדרה מלאה מ־0 עד 10 או 20. הוסיפו מספרים ושמרו כ־PDF בגודל A4 או US Letter.",
+      },
+      hi: {
+        name: "प्रिंट करने योग्य दस-खाना फ्रेम",
+        description:
+          "खाली दस-खाना फ्रेम, एक संख्या का बिंदु कार्ड या 0 से 10 या 20 तक का पूरा सेट प्रिंट करें। संख्याएँ जोड़ें और A4 या US Letter आकार में PDF सहेजें।",
+      },
+      id: {
+        name: "Bingkai Sepuluh Siap Cetak",
+        description:
+          "Cetak bingkai sepuluh kosong, kartu titik untuk satu bilangan, atau set lengkap dari 0 sampai 10 atau 20. Tambahkan label angka dan simpan sebagai PDF di kertas A4 atau US Letter.",
+      },
+      it: {
+        name: "Quadri del dieci da stampare",
+        description:
+          "Stampa quadri del dieci vuoti, una carta con punti o una serie da 0 a 10 o 20. Aggiungi i numeri e salva in PDF su A4 o US Letter.",
+      },
+      ja: {
+        name: "印刷できるテンフレーム",
+        description:
+          "空のテンフレーム、1つの数の点カード、0〜10または0〜20の全種類のカードを印刷。数字ラベルを付け、A4またはUSレターでPDFに保存できます。",
+      },
+      ko: {
+        name: "인쇄용 십 칸 틀",
+        description:
+          "빈 십 칸 틀, 한 수의 점 카드 또는 0부터 10이나 20까지의 전체 세트를 인쇄하세요. 숫자 라벨을 추가하고 A4 또는 US Letter 크기의 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Bingkai Sepuluh untuk Dicetak",
+        description:
+          "Cetak bingkai sepuluh kosong, kad titik untuk satu nombor atau set lengkap dari 0 hingga 10 atau 20. Tambah label nombor dan simpan sebagai PDF pada kertas A4 atau US Letter.",
+      },
+      nl: {
+        name: "Tienvelden om af te drukken",
+        description:
+          "Print lege tienvelden, een stippenkaart of een complete set van 0 tot 10 of 20. Voeg getallen toe en sla op als pdf op A4 of US Letter.",
+      },
+      no: {
+        name: "Tierrammer til utskrift",
+        description:
+          "Skriv ut tomme tierrammer, et prikkekort eller et komplett sett fra 0 til 10 eller 20. Legg til tall og lagre som PDF på A4 eller US Letter.",
+      },
+      pl: {
+        name: "Ramki dziesiątkowe do druku",
+        description:
+          "Drukuj puste ramki dziesiątkowe, kartę z kropkami dla jednej liczby lub pełny zestaw od 0 do 10 albo 20. Dodaj liczby i zapisz PDF w formacie A4 lub US Letter.",
+      },
+      pt: {
+        name: "Quadros de dez para imprimir",
+        description:
+          "Imprima quadros de dez vazios, um cartão com pontos ou um conjunto de 0 a 10 ou 20. Acrescente os números e guarde em PDF em A4 ou US Letter.",
+      },
+      ru: {
+        name: "Рамки на десять для печати",
+        description:
+          "Распечатайте пустые рамки на десять, карточку с точками для одного числа или полный набор от 0 до 10 или 20. Добавьте числа и сохраните PDF на A4 или US Letter.",
+      },
+      sv: {
+        name: "Tioramar att skriva ut",
+        description:
+          "Skriv ut tomma tioramar, ett prickkort eller en uppsättning från 0 till 10 eller 20. Lägg till tal och spara som PDF på A4 eller US Letter.",
+      },
+      th: {
+        name: "กรอบสิบช่องสำหรับพิมพ์",
+        description:
+          "พิมพ์กรอบสิบช่องว่าง บัตรจุดสำหรับหนึ่งจำนวน หรือชุดครบตั้งแต่ 0 ถึง 10 หรือ 20 เพิ่มป้ายตัวเลขและบันทึกเป็น PDF ขนาด A4 หรือ US Letter ได้",
+      },
+      tr: {
+        name: "Yazdırılabilir Onluk Çerçeveler",
+        description:
+          "Boş onluk çerçeveler, bir sayı için noktalı kart veya 0’dan 10’a ya da 20’ye tam set yazdırın. Sayıları ekleyin ve A4 veya US Letter boyutunda PDF kaydedin.",
+      },
+      vi: {
+        name: "Khung mười ô để in",
+        description:
+          "In khung mười ô trống, thẻ chấm cho một số hoặc bộ thẻ từ 0 đến 10 hay 20. Thêm nhãn số và lưu PDF khổ A4 hoặc US Letter.",
+      },
+      "zh-CN": {
+        name: "可打印十格框",
+        description:
+          "打印空白十格框、单个数字的点数卡或 0–10、0–20 的完整套卡。可添加数字标签，使用 A4 或美式 Letter 纸张并保存为 PDF。",
+      },
+      "zh-TW": {
+        name: "可列印十格框",
+        description:
+          "列印空白十格框、單一數字的點數卡或 0–10、0–20 的完整套卡。可加入數字標籤，使用 A4 或美式 Letter 紙張並儲存為 PDF。",
+      },
+    },
+    relatedTools: [
+      "number-line-generator",
+      "printable-hundreds-chart",
+      "math-worksheet-generator",
+      "printable-flashcard-maker",
     ],
   },
   "tennis-scoreboard": {

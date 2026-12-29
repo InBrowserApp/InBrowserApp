@@ -1888,6 +1888,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/telescope-magnification-calculator/page"),
   "telling-time-worksheet-generator": () =>
     import("@tool/telling-time-worksheet-generator/page"),
+  "ten-frame-generator": () => import("@tool/ten-frame-generator/page"),
   "tennis-scoreboard": () => import("@tool/tennis-scoreboard/page"),
   "ternary-plot-maker": () => import("@tool/ternary-plot-maker/page"),
   "test-email-address-generator": () =>
