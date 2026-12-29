@@ -144,6 +144,7 @@ function Results({ data, lang, messages: m }: Props & { data: Report }) {
             className={action + " justify-between"}
             aria-pressed={key === group}
             onClick={() => {
+              if (key === group) return
               setGroup(key)
               setLimit(pageSize)
             }}
@@ -183,6 +184,7 @@ function Results({ data, lang, messages: m }: Props & { data: Report }) {
       </div>
       {names.length ? (
         <ul
+          key={group + search}
           aria-label={m[group]}
           className="grid max-h-80 grid-cols-1 gap-x-5 gap-y-2 overflow-auto rounded-lg border p-3 sm:grid-cols-2 lg:grid-cols-3"
         >

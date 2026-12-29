@@ -83,7 +83,7 @@ export async function analyze(files: File[]): Promise<Result> {
         read: async () => file,
       }))
     )
-  const zip = await openZipArchive(files[0]!)
+  const zip = await openZipArchive(files[0]!, "archive")
   try {
     const sources: Source[] = []
     let directory: string | undefined
