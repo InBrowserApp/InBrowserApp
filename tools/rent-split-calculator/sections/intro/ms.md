@@ -4,9 +4,11 @@ Masukkan sewa bulanan dan luas yang dikongsi semua orang seperti dapur, lorong d
 
 ## Berapa bayaran dua orang sebilik?
 
-Setiap orang membayar bahagian sama ruang bersama serta bahagiannya dalam bilik tidur. Contohnya, tiga orang menyewa flat 60 m² dengan harga 1,800 sebulan. Ruang bersama ialah 30 m². Seorang mempunyai bilik 12 m² dan dua orang berkongsi bilik 18 m².
+Setiap orang membayar bahagian sama ruang bersama serta bahagiannya dalam bilik tidur. Contohnya, tiga orang menyewa flat 60 m² dengan harga 1800 sebulan. Ruang bersama ialah 30 m². Seorang mempunyai bilik 12 m² dan dua orang berkongsi bilik 18 m².
 
-Setiap orang mendapat 10 m² ruang bersama. Penghuni pertama membayar untuk 22 m², iaitu **660**. Setiap seorang daripada dua yang lain membayar untuk 19 m², iaitu **570**. Jumlah bilik mereka ialah 1,140. Jika sewa tidak terbahagi tepat, baki pecahan terbesar mendapat sen tambahan.
+Setiap orang mendapat 10 m² ruang bersama. Penghuni pertama membayar untuk 22 m², iaitu **660**. Setiap seorang daripada dua yang lain membayar untuk 19 m², iaitu **570**. Jumlah bilik mereka ialah 1140.
+
+Selepas pembundaran ke bawah, penghuni dengan baki terbesar membayar satu sen lebih. Jika bakinya sama, ikut turutan dalam senarai. Apabila 100 dibahagi sama rata antara tiga orang, bayaran masing-masing ialah 33.34, 33.33 dan 33.33.
 
 ## Bila perlu melaraskan pembahagian?
 

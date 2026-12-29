@@ -1,11 +1,26 @@
+import { parseDecimalText } from "@workspace/localized-number"
 import { apportion, parseDecimal } from "@tool/bill-splitter/split"
 
 export type Room = { name: string; area: string; people: number }
 
-export function splitRent(rent: string, common: string, rooms: Room[]) {
-  const cents = parseDecimal(rent, 2)
-  const shared = parseDecimal(common, 3)
-  const areas = rooms.map((room) => parseDecimal(room.area, 3))
+export function splitRent(
+  rent: string,
+  common: string,
+  rooms: Room[],
+  lang = "en"
+) {
+  function read(value: string, precision: 2 | 3) {
+    const parsed = parseDecimalText(
+      value.replace(/[０-９．，]/g, (c) => c.normalize("NFKC")),
+      lang
+    )
+    return parsed.kind === "valid"
+      ? parseDecimal(parsed.value, precision)
+      : null
+  }
+  const cents = read(rent, 2)
+  const shared = read(common, 3)
+  const areas = rooms.map((room) => read(room.area, 3))
   const errors = {
     rent: !!rent.trim() && !cents,
     common: !!common.trim() && shared === null,

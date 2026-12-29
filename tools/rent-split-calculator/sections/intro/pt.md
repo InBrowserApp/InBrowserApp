@@ -4,9 +4,11 @@ Insira o aluguel mensal e a área compartilhada, como cozinha, corredor e sala. 
 
 ## Quanto um casal paga?
 
-Cada pessoa paga uma parte igual do espaço comum mais sua parcela de um quarto. Por exemplo, três pessoas alugam um apartamento de 60 m² por 1.800 ao mês. A área compartilhada é 30 m². Uma pessoa ocupa um quarto de 12 m² e duas dividem um quarto de 18 m².
+Cada pessoa paga uma parte igual do espaço comum mais sua parcela de um quarto. Por exemplo, três pessoas alugam um apartamento de 60 m² por 1800 ao mês. A área compartilhada é 30 m². Uma pessoa ocupa um quarto de 12 m² e duas dividem um quarto de 18 m².
 
-Cada pessoa recebe 10 m² de espaço comum. A primeira paga por 22 m², ou **660**. Cada uma das outras duas paga por 19 m², ou **570**. O quarto delas custa 1.140 no total. Se o aluguel não dividir exatamente, os maiores restos fracionários recebem os centavos adicionais.
+Cada pessoa recebe 10 m² de espaço comum. A primeira paga por 22 m², ou **660**. Cada uma das outras duas paga por 19 m², ou **570**. O quarto delas custa 1140 no total.
+
+Após o arredondamento para baixo, os centavos que faltam são somados às parcelas com os maiores restos. Em caso de empate, vale a ordem da lista. Ao dividir 100 igualmente entre três pessoas, elas pagam 33,34, 33,33 e 33,33.
 
 ## Quando ajustar a divisão
 

@@ -6,7 +6,9 @@ Nhập tiền thuê hàng tháng và diện tích mọi người dùng chung nh�
 
 Mỗi người trả phần diện tích chung bằng nhau cộng với phần phòng ngủ của mình. Ví dụ ba người thuê căn hộ 60 m² với giá 1800 mỗi tháng. Diện tích chung là 30 m². Một người ở phòng 12 m² và hai người ở chung phòng 18 m².
 
-Mỗi người được tính 10 m² diện tích chung. Người đầu tiên trả **660** cho 22 m². Hai người còn lại mỗi người trả **570** cho 19 m². Tổng tiền phòng của hai người là 1140. Nếu tiền thuê không chia hết, các phần có số dư thập phân lớn nhất sẽ nhận thêm cent.
+Mỗi người được tính 10 m² diện tích chung. Người đầu tiên trả **660** cho 22 m². Hai người còn lại mỗi người trả **570** cho 19 m². Tổng tiền phòng của hai người là 1140.
+
+Sau khi làm tròn xuống, ai có phần dư lớn hơn sẽ trả thêm 0,01. Nếu phần dư bằng nhau, thứ tự trong danh sách sẽ quyết định. Khi chia đều 100 cho ba người, số tiền lần lượt là 33,34, 33,33 và 33,33.
 
 ## Khi nào nên điều chỉnh cách chia
 

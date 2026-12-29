@@ -4,9 +4,11 @@ Saisissez le loyer mensuel et la surface partagée, comme la cuisine, le couloir
 
 ## Combien paie un couple ?
 
-Chaque personne paie une part égale de l’espace commun et sa part d’une chambre. Par exemple, trois personnes louent un appartement de 60 m² pour 1 800 par mois. La surface commune est de 30 m². Une personne occupe une chambre de 12 m² et deux partagent une chambre de 18 m².
+Chaque personne paie une part égale de l’espace commun et sa part d’une chambre. Par exemple, trois personnes louent un appartement de 60 m² pour 1800 par mois. La surface commune est de 30 m². Une personne occupe une chambre de 12 m² et deux partagent une chambre de 18 m².
 
-Chaque personne reçoit 10 m² d’espace commun. La première paie pour 22 m², soit **660**. Chacune des deux autres paie pour 19 m², soit **570**. Leur chambre coûte 1 140 au total. Si le loyer ne se divise pas exactement, les plus grands restes fractionnaires reçoivent les centimes supplémentaires.
+Chaque personne reçoit 10 m² d’espace commun. La première paie pour 22 m², soit **660**. Chacune des deux autres paie pour 19 m², soit **570**. Leur chambre coûte 1140 au total.
+
+Les centimes restants s’ajoutent aux parts dont le reste est le plus élevé après arrondi à la baisse. En cas d’égalité, l’ordre de la liste départage les colocataires. Pour 100 à partager en trois parts égales, chacun paie respectivement 33,34, 33,33 et 33,33.
 
 ## Quand ajuster la répartition ?
 

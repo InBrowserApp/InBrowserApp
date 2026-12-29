@@ -4,9 +4,11 @@ Inserisci l’affitto mensile e l’area condivisa, come cucina, corridoio e sog
 
 ## Quanto paga una coppia?
 
-Ogni persona paga una parte uguale dello spazio comune più la propria quota di una camera. Per esempio, tre persone affittano un appartamento di 60 m² per 1.800 al mese. L’area comune è 30 m². Una persona occupa una camera di 12 m² e due condividono una camera di 18 m².
+Ogni persona paga una parte uguale dello spazio comune più la propria quota di una camera. Per esempio, tre persone affittano un appartamento di 60 m² per 1800 al mese. L’area comune è 30 m². Una persona occupa una camera di 12 m² e due condividono una camera di 18 m².
 
-Ogni persona riceve 10 m² di spazio comune. La prima paga per 22 m², cioè **660**. Ognuna delle altre due paga per 19 m², cioè **570**. La loro camera costa 1.140 in totale. Se l’affitto non si divide esattamente, i resti frazionari maggiori ricevono i centesimi aggiuntivi.
+Ogni persona riceve 10 m² di spazio comune. La prima paga per 22 m², cioè **660**. Ognuna delle altre due paga per 19 m², cioè **570**. La loro camera costa 1140 in totale.
+
+Dopo l’arrotondamento per difetto, i centesimi rimasti si aggiungono alle quote con i resti più alti. A parità di resto si segue l’ordine della lista. Dividendo 100 in tre parti uguali si pagano 33,34, 33,33 e 33,33.
 
 ## Quando modificare la ripartizione
 

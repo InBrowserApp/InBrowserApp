@@ -26,7 +26,12 @@ export default function RentSplitCalculator({
   const [rent, setRent] = useState("")
   const [common, setCommon] = useState("")
   const [rooms, setRooms] = useState(start)
-  const { errors, shares, cents, rounded } = splitRent(rent, common, rooms)
+  const { errors, shares, cents, rounded } = splitRent(
+    rent,
+    common,
+    rooms,
+    lang
+  )
   const empty =
     !rent &&
     !common &&

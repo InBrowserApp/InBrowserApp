@@ -4,9 +4,11 @@ Aylık kirayı ve mutfak, koridor ve salon gibi herkesin paylaştığı alanı g
 
 ## Bir çift ne kadar öder?
 
-Her kişi ortak alanın eşit bir payını ve yatak odasındaki kendi payını öder. Örneğin üç kişi 60 m² daireyi aylık 1.800’e kiralar. Ortak alan 30 m²’dir. Bir kişi 12 m² odada kalır, iki kişi 18 m² odayı paylaşır.
+Her kişi ortak alanın eşit bir payını ve yatak odasındaki kendi payını öder. Örneğin üç kişi 60 m² daireyi aylık 1800’e kiralar. Ortak alan 30 m²’dir. Bir kişi 12 m² odada kalır, iki kişi 18 m² odayı paylaşır.
 
-Herkese 10 m² ortak alan düşer. İlk kişi 22 m² için **660** öder. Diğer iki kişinin her biri 19 m² için **570** öder. Odalarının toplamı 1.140’tır. Kira tam bölünmezse en büyük kesirli kalanlara ek kuruşlar verilir.
+Herkese 10 m² ortak alan düşer. İlk kişi 22 m² için **660** öder. Diğer iki kişinin her biri 19 m² için **570** öder. Odalarının toplamı 1140’tır.
+
+Tutarlar aşağı yuvarlandıktan sonra kalan kuruşlar, küsuratı en büyük olan paylara eklenir. Eşitlik durumunda liste sırası geçerlidir. Örneğin 100 üç kişiye eşit bölündüğünde ödemeler 33,34, 33,33 ve 33,33 olur.
 
 ## Paylaşım ne zaman ayarlanmalı?
 
