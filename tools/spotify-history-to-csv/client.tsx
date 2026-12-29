@@ -1,4 +1,4 @@
-import { useRef, useState } from "react"
+import { useId, useRef, useState } from "react"
 import { FileDropPicker } from "@workspace/ui/components/tool/file-drop-picker"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Download, Eraser } from "@workspace/ui/icons"
@@ -17,6 +17,7 @@ export default function SpotifyHistoryToCsv({
 }) {
   const [name, setName] = useState("")
   const [result, setResult] = useState<Result>()
+  const previewId = useId()
   const button = useRef<HTMLButtonElement>(null)
   const { run, cancel } = useWorkerTask<File[], Result>(
     () =>
@@ -118,8 +119,16 @@ export default function SpotifyHistoryToCsv({
           </div>
           {data && (
             <>
-              <p className="text-sm text-muted-foreground">{m.preview}</p>
-              <div className="max-h-96 overflow-auto rounded-lg border">
+              <p id={previewId} className="text-sm text-muted-foreground">
+                {m.preview}
+              </p>
+              <div
+                role="region"
+                aria-labelledby={previewId}
+                // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- Allow keyboard scrolling through the preview.
+                tabIndex={0}
+                className="max-h-96 overflow-auto rounded-lg border focus-visible:outline-2 focus-visible:outline-ring"
+              >
                 <table className="w-full table-fixed text-start text-sm">
                   <thead className="sticky top-0 bg-muted max-sm:sr-only">
                     <tr>
