@@ -71,3 +71,14 @@ it("keeps the digits in a pasted measurement and its copied units in reading ord
   expect(text).toContain("\u2066150 mm · λ 0.04 W/(m·K) · R 3.75 m²·K/W\u2069")
   expect(text).toContain("\u20660.242718 W/(m²·K)\u2069")
 })
+
+it("keeps U unchanged when insulation is split into two layers", () => {
+  const insulation = { id: 0, thickness: "101", conductivity: "0,035" }
+  const masonry = example("de")[1]!
+  const whole = calculate([insulation, masonry], "de")
+  // Inverting the displayed total instead would give 0,307153.
+  expect(whole.result).toEqual({ total: "3,25571", u: "0,307152" })
+  const half = { ...insulation, thickness: "50,5" }
+  const split = calculate([half, { ...half, id: 2 }, masonry], "de")
+  expect(split.result).toEqual(whole.result)
+})
