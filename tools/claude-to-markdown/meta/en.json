@@ -1,0 +1,4 @@
+{
+  "name": "Claude to Markdown",
+  "description": "Convert a Claude export ZIP or conversations.json to Markdown in your browser. Search titles, copy one chat or download all conversations as separate .md files."
+}

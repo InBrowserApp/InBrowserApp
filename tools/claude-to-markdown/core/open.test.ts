@@ -1,0 +1,80 @@
+// @vitest-environment node
+import { expect, it } from "vitest"
+import { createZip } from "@workspace/archive/write-zip"
+import { openFiles } from "./open"
+
+const labels = { user: "You", untitled: "Untitled" }
+const chat = {
+  name: "Trip/Plan",
+  chat_messages: [
+    { sender: "human", text: "Question" },
+    {
+      sender: "assistant",
+      text: "Duplicate",
+      content: [
+        { type: "thinking", text: "Hidden" },
+        { type: "text", text: "Answer" },
+        { type: "tool_result", text: "Secret" },
+        { type: "text", text: "    code\n    123" },
+      ],
+    },
+    { sender: "assistant", text: "Hidden", content: [{ type: "tool_use" }] },
+    { sender: "tool", text: "Tool" },
+    null,
+  ],
+}
+const file = (v: unknown) => new File([JSON.stringify(v)], "conversations.json")
+async function zip(items: Record<string, unknown>) {
+  const blob = await createZip(
+    Object.entries(items).map(([path, v]) => ({ path, file: file(v) })),
+    0,
+    new AbortController().signal,
+    () => {}
+  )
+  return new File([blob], "history.zip")
+}
+it("keeps visible text once, in export order, with unique safe filenames", async () => {
+  const data = await openFiles(
+    [file([chat, null, chat, { ...chat, name: null }])],
+    labels
+  )
+  if (typeof data === "string") throw Error(data)
+  expect(data.skipped).toBe(1)
+  expect(data.notes.map((n) => n.file.name)).toEqual([
+    "0001-Trip-Plan.md",
+    "0002-Trip-Plan.md",
+    "0003-Untitled.md",
+  ])
+  expect(await data.notes[0]!.file.text()).toBe(
+    "# Trip/Plan\n\n## You\n\nQuestion\n\n## Claude\n\nAnswer\n\n    code\n    123\n"
+  )
+})
+it("prefers the export root and rejects ambiguous folders", async () => {
+  const nested = { "backup/conversations.json": [chat] }
+  expect(await openFiles([await zip(nested)], labels)).toMatchObject({
+    skipped: 0,
+  })
+  expect(
+    await openFiles(
+      [await zip({ ...nested, "conversations.json": [] })],
+      labels
+    )
+  ).toBe("empty")
+  expect(
+    await openFiles(
+      [await zip({ ...nested, "extra/conversations.json": [] })],
+      labels
+    )
+  ).toBe("invalid")
+  expect(await openFiles([await zip({ "projects.json": [] })], labels)).toBe(
+    "missing"
+  )
+})
+it("rejects oversized, unrelated or unreadable exports", async () => {
+  expect(await openFiles([file(Array(10001).fill(null))], labels)).toBe("large")
+  expect(await openFiles([file({})], labels)).toBe("invalid")
+  expect(await openFiles([file([{ chat_messages: [] }])], labels)).toBe("empty")
+  await expect(
+    openFiles([new File(["{"], "data.json")], labels)
+  ).rejects.toThrow(SyntaxError)
+})
