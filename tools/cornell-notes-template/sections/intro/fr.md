@@ -1,12 +1,12 @@
 ## Comment utiliser une page de notes Cornell
 
-Inscrivez le sujet et la date en haut de la page. Pendant le cours, notez les idées clés, exemples et schémas dans la grande colonne. Laissez la colonne étroite des indices libre jusqu’à la révision.
+Inscrivez le sujet et la date en haut de la page. Pendant le cours, notez les idées clés, exemples et schémas dans la grande colonne. Laissez la colonne de mots-clés libre jusqu’à la révision.
 
-Après le cours, écrivez une courte question à côté de chaque idée. Par exemple, à côté d’un dessin de cellule végétale, écrivez « Où se déroule la photosynthèse ? ». Cachez la grande colonne, répondez de mémoire, puis découvrez-la pour vérifier. Dans la partie inférieure, résumez l’essentiel avec vos propres mots.
+Après le cours, transformez chaque idée en question. Si vous avez noté « La photosynthèse a lieu dans les chloroplastes », écrivez « Où se déroule la photosynthèse dans une cellule végétale ? » dans la colonne de mots-clés. Masquez vos notes, répondez de mémoire et vérifiez votre réponse. En bas de la page, résumez l’essentiel avec vos propres mots.
 
 ## Quelle mise en page imprimer ?
 
-Choisissez des lignes pour les notes de cours, un quadrillage de 5 mm pour les calculs et les schémas, ou une zone vierge pour les croquis. Placez la colonne des indices du côté qui convient à votre sens d’écriture ou à votre classeur. Le PDF ne comporte aucune étiquette imprimée : vous pouvez donc utiliser vos propres titres dans la langue de votre choix.
+Choisissez des lignes pour les notes de cours, un quadrillage de 5 mm pour les calculs et les schémas, ou une zone vierge pour les croquis. Placez la colonne de mots-clés du côté qui convient à votre sens d’écriture ou à votre classeur. Le PDF ne comporte aucune étiquette imprimée : vous pouvez donc utiliser vos propres titres dans la langue de votre choix.
 
 ## Impression et réutilisation
 

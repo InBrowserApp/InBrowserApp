@@ -1,11 +1,11 @@
 {
   "paper": "Tamaño de papel",
-  "letter": "US Letter",
+  "letter": "Carta (EE. UU.)",
   "style": "Área de apuntes",
   "lined": "Con líneas",
   "grid": "Cuadrícula",
   "blank": "En blanco",
-  "side": "Columna de claves",
+  "side": "Columna de preguntas",
   "left": "Izquierda",
   "right": "Derecha",
   "preview": "Vista previa de apuntes Cornell",

@@ -1,5 +1,11 @@
 import { expect, test } from "vitest"
-import { PDFDocument } from "pdf-lib"
+import {
+  PDFDocument,
+  decodePDFRawStream,
+  type PDFArray,
+  PDFRawStream,
+  PrintScaling,
+} from "pdf-lib"
 import { layout } from "./layout"
 import { createPaper } from "./pdf"
 test("keeps a 55 mm cue column and a full-width 50 mm summary inside print margins", async () => {
@@ -51,6 +57,17 @@ test("keeps a 55 mm cue column and a full-width 50 mm summary inside print margi
         )
         expect(pdf.getTitle()).toBe("康奈尔笔记")
         expect(pdf.getPageCount()).toBe(1)
+        expect(
+          pdf.catalog.getOrCreateViewerPreferences().getPrintScaling()
+        ).toBe(PrintScaling.None)
+        const streams = pdf.getPage(0).node.Contents() as PDFArray
+        const stream = streams.lookup(0, PDFRawStream)
+        const content = new TextDecoder().decode(
+          decodePDFRawStream(stream).decode()
+        )
+        expect(content.match(/^S$/gm)).toHaveLength(
+          frame.length + guides.length
+        )
         expect(pdf.getPage(0).getWidth()).toBeCloseTo(
           paper === "a4" ? 595.276 : 612
         )

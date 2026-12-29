@@ -2,7 +2,7 @@
 
 Schreibe Thema und Datum oben auf das Blatt. Halte während des Unterrichts die wichtigsten Gedanken, Beispiele und Skizzen in der breiten Spalte fest. Lass die schmale Stichwortspalte frei, bis du deine Notizen wiederholst.
 
-Schreibe nach dem Unterricht neben jeden Gedanken eine kurze Frage. Notiere zum Beispiel neben einer Skizze einer Pflanzenzelle: „Wo findet die Fotosynthese statt?“ Decke die breite Spalte ab, beantworte die Frage aus dem Gedächtnis und prüfe anschließend deine Antwort. Fasse den Hauptgedanken unten in eigenen Worten zusammen.
+Formuliere nach dem Unterricht zu jeder wichtigen Notiz eine Frage. Steht in deinen Notizen „Die Fotosynthese findet in den Chloroplasten statt“, schreibe „Wo in der Pflanzenzelle findet die Fotosynthese statt?“ in die Stichwortspalte. Decke deine Notizen ab, antworte aus dem Gedächtnis und überprüfe deine Antwort. Fasse das Wichtigste unten in eigenen Worten zusammen.
 
 ## Welches Layout soll ich drucken?
 

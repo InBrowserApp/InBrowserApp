@@ -37738,12 +37738,12 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       es: {
         name: "Plantilla de apuntes Cornell",
         description:
-          "Descarga una plantilla de apuntes Cornell en PDF para imprimir en A4 o US Letter. Elige notas con líneas, cuadrícula o en blanco y coloca la columna de claves a la izquierda o a la derecha.",
+          "Crea una plantilla de apuntes Cornell en PDF para imprimir en A4 o carta. Elige una hoja rayada, cuadriculada o en blanco y coloca las preguntas a la izquierda o a la derecha.",
       },
       fr: {
         name: "Modèle de notes Cornell",
         description:
-          "Téléchargez un modèle de notes Cornell à imprimer en PDF, au format A4 ou US Letter. Choisissez une zone de notes lignée, quadrillée ou vierge et placez la colonne des indices à gauche ou à droite.",
+          "Créez une fiche de notes Cornell à imprimer en PDF au format A4 ou US Letter. Choisissez un fond ligné, quadrillé ou vierge et le côté de la colonne de mots-clés.",
       },
       he: {
         name: "תבנית לסיכום בשיטת קורנל",

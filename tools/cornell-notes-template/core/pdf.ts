@@ -1,4 +1,4 @@
-import { PDFDocument, rgb } from "pdf-lib"
+import { PDFDocument, PrintScaling, rgb } from "pdf-lib"
 import type { layout } from "./layout"
 const pt = 72 / 25.4
 export async function createPaper(
@@ -7,6 +7,7 @@ export async function createPaper(
 ) {
   const pdf = await PDFDocument.create()
   pdf.setTitle(title)
+  pdf.catalog.getOrCreateViewerPreferences().setPrintScaling(PrintScaling.None)
   const page = pdf.addPage([width * pt, height * pt])
   function draw(lines: typeof frame, weight: number, gray: number) {
     for (const { x1, y1, x2, y2 } of lines)
