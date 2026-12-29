@@ -4,7 +4,7 @@ Le ratio de Sharpe indique le rendement obtenu au-delà d’une solution sans ri
 
 ## Le calculer à partir de données annuelles
 
-Soustrayez le taux annuel sans risque du rendement annuel moyen arithmétique, puis divisez par l’écart-type annuel des rendements. Pour un fonds dont le rendement moyen est de 12 %, la volatilité de 15 % et le taux sans risque de 3 %, le ratio est `(12 − 3) / 15 = 0.60`. Le résultat est sans unité. Le [taux de croissance annuel composé](../cagr-calculator/) mesure la croissance composée et peut différer de la moyenne arithmétique.
+Soustrayez le taux annuel sans risque du rendement annuel moyen arithmétique, puis divisez par l’écart-type annuel des rendements. Pour un fonds dont le rendement moyen est de 12 %, la volatilité de 15 % et le taux sans risque de 3 %, le ratio est `(12 − 3) / 15 = 0,60`. Le résultat est sans unité. Le [taux de croissance annuel composé](../cagr-calculator/) mesure la croissance composée et peut différer de la moyenne arithmétique.
 
 ## Le calculer à partir de rendements mensuels
 

@@ -23,7 +23,7 @@
   "monthlyRate": "Aylık risksiz faiz oranı",
   "deviation": "Aylık standart sapma",
   "monthlyExcess": "Ortalama aylık fazla getiri",
-  "empty": "Oranı görmek için getirileri ve risksiz faiz oranını girin.",
+  "empty": "Sharpe oranını görmek için tüm alanları doldurun.",
   "copy": "Sonuçları kopyala",
   "copied": "Kopyalandı",
   "failed": "Kopyalama başarısız"

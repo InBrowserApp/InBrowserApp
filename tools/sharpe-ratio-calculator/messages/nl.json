@@ -23,7 +23,7 @@
   "monthlyRate": "Risicovrije maandrente",
   "deviation": "Maandelijkse standaardafwijking",
   "monthlyExcess": "Gemiddeld maandelijks overrendement",
-  "empty": "Vul de rendementen en de risicovrije rente in om de ratio te zien.",
+  "empty": "Vul alle velden in om de Sharpe-ratio te zien.",
   "copy": "Resultaten kopiëren",
   "copied": "Gekopieerd",
   "failed": "Kopiëren mislukt"

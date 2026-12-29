@@ -23,7 +23,7 @@
   "monthlyRate": "月无风险利率",
   "deviation": "月收益率标准差",
   "monthlyExcess": "平均月超额收益率",
-  "empty": "输入收益率和无风险利率后即可查看夏普比率。",
+  "empty": "填完所有输入项后即可查看夏普比率。",
   "copy": "复制结果",
   "copied": "已复制",
   "failed": "复制失败"

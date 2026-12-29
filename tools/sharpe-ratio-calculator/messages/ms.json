@@ -23,7 +23,7 @@
   "monthlyRate": "Kadar bebas risiko bulanan",
   "deviation": "Sisihan piawai bulanan",
   "monthlyExcess": "Purata lebihan pulangan bulanan",
-  "empty": "Masukkan pulangan dan kadar bebas risiko untuk melihat nisbah.",
+  "empty": "Isi semua medan untuk melihat nisbah Sharpe.",
   "copy": "Salin hasil",
   "copied": "Disalin",
   "failed": "Gagal menyalin"

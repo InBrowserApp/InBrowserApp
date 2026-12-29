@@ -4,7 +4,7 @@ Rasio Sharpe menunjukkan kelebihan imbal hasil investasi atas alternatif bebas r
 
 ## Hitung dari angka tahunan
 
-Kurangi rata-rata aritmetika imbal hasil tahunan dengan tingkat bebas risiko tahunan, lalu bagi dengan standar deviasi tahunan imbal hasil. Untuk dana dengan rata-rata 12%, volatilitas 15%, dan tingkat bebas risiko 3%, rasionya `(12 − 3) / 15 = 0.60`. Hasilnya tanpa satuan. [Tingkat pertumbuhan tahunan majemuk](../cagr-calculator/) mengukur pertumbuhan majemuk dan dapat berbeda dari rata-rata aritmetika.
+Kurangi rata-rata aritmetika imbal hasil tahunan dengan tingkat bebas risiko tahunan, lalu bagi dengan standar deviasi tahunan imbal hasil. Untuk dana dengan rata-rata 12%, volatilitas 15%, dan tingkat bebas risiko 3%, rasionya `(12 − 3) / 15 = 0,60`. Hasilnya tanpa satuan. [Tingkat pertumbuhan tahunan majemuk](../cagr-calculator/) mengukur pertumbuhan majemuk dan dapat berbeda dari rata-rata aritmetika.
 
 ## Hitung dari imbal hasil bulanan
 

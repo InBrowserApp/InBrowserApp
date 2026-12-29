@@ -42,6 +42,7 @@ export default function SharpeRatioCalculator({
       id: id + key,
       dir: "ltr",
       autoComplete: "off",
+      required: true,
       spellCheck: false,
       value: values[key],
       "aria-invalid": !!error,

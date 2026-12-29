@@ -23,7 +23,7 @@
   "monthlyRate": "Riskfri månadsränta",
   "deviation": "Månatlig standardavvikelse",
   "monthlyExcess": "Genomsnittlig månatlig överavkastning",
-  "empty": "Ange avkastning och riskfri ränta för att se Sharpekvoten.",
+  "empty": "Fyll i alla fält för att se Sharpekvoten.",
   "copy": "Kopiera resultat",
   "copied": "Kopierat",
   "failed": "Kopieringen misslyckades"

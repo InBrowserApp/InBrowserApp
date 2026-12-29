@@ -23,7 +23,7 @@
   "monthlyRate": "Taxa mensal livre de risco",
   "deviation": "Desvio padrão mensal",
   "monthlyExcess": "Retorno excedente médio mensal",
-  "empty": "Informe os retornos e a taxa livre de risco para ver o índice.",
+  "empty": "Preencha todos os campos para ver o índice de Sharpe.",
   "copy": "Copiar resultados",
   "copied": "Copiado",
   "failed": "Falha ao copiar"

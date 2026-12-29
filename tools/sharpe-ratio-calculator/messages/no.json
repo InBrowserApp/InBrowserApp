@@ -23,7 +23,7 @@
   "monthlyRate": "Risikofri månedsrente",
   "deviation": "Månedlig standardavvik",
   "monthlyExcess": "Gjennomsnittlig månedlig meravkastning",
-  "empty": "Oppgi avkastning og risikofri rente for å se Sharpe-ratioen.",
+  "empty": "Fyll ut alle feltene for å se Sharpe-ratioen.",
   "copy": "Kopier resultater",
   "copied": "Kopiert",
   "failed": "Kopiering mislyktes"

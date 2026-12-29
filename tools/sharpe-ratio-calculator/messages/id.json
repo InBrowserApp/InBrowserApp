@@ -23,7 +23,7 @@
   "monthlyRate": "Tingkat bebas risiko bulanan",
   "deviation": "Simpangan baku bulanan",
   "monthlyExcess": "Rata-rata kelebihan imbal hasil bulanan",
-  "empty": "Masukkan imbal hasil dan tingkat bebas risiko untuk melihat rasio.",
+  "empty": "Isi semua kolom untuk melihat rasio Sharpe.",
   "copy": "Salin hasil",
   "copied": "Tersalin",
   "failed": "Gagal menyalin"

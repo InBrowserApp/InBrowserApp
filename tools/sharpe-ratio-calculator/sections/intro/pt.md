@@ -4,7 +4,7 @@ O índice de Sharpe indica quanto uma aplicação rendeu acima de uma alternativ
 
 ## Calcular com dados anuais
 
-Subtraia a taxa anual livre de risco do retorno anual médio aritmético e divida pelo desvio padrão anual dos retornos. Para um fundo com retorno médio de 12%, volatilidade de 15% e taxa livre de risco de 3%, o índice é `(12 − 3) / 15 = 0.60`. O resultado não tem unidade. A [taxa de crescimento anual composta](../cagr-calculator/) mede o crescimento composto e pode diferir da média aritmética.
+Subtraia a taxa anual livre de risco do retorno anual médio aritmético e divida pelo desvio padrão anual dos retornos. Para um fundo com retorno médio de 12%, volatilidade de 15% e taxa livre de risco de 3%, o índice é `(12 − 3) / 15 = 0,60`. O resultado não tem unidade. A [taxa de crescimento anual composta](../cagr-calculator/) mede o crescimento composto e pode diferir da média aritmética.
 
 ## Calcular com retornos mensais
 

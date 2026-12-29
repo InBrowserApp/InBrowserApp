@@ -23,7 +23,7 @@
   "monthlyRate": "Risikofreier Monatszins",
   "deviation": "Standardabweichung der Monatsrenditen",
   "monthlyExcess": "Mittlere monatliche Überrendite",
-  "empty": "Gib die Renditen und den risikofreien Zins ein, um die Sharpe Ratio zu sehen.",
+  "empty": "Fülle alle Felder aus, um die Sharpe Ratio zu sehen.",
   "copy": "Ergebnisse kopieren",
   "copied": "Kopiert",
   "failed": "Kopieren fehlgeschlagen"

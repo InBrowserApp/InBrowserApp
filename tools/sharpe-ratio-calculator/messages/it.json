@@ -23,7 +23,7 @@
   "monthlyRate": "Tasso mensile privo di rischio",
   "deviation": "Deviazione standard mensile",
   "monthlyExcess": "Rendimento medio mensile in eccesso",
-  "empty": "Inserisci i rendimenti e il tasso privo di rischio per visualizzare l’indice.",
+  "empty": "Compila tutti i campi per visualizzare l’indice di Sharpe.",
   "copy": "Copia risultati",
   "copied": "Copiato",
   "failed": "Copia non riuscita"

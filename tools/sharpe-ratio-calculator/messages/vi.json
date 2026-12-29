@@ -23,7 +23,7 @@
   "monthlyRate": "Lãi suất phi rủi ro tháng",
   "deviation": "Độ lệch chuẩn theo tháng",
   "monthlyExcess": "Lợi suất vượt trội trung bình tháng",
-  "empty": "Nhập tỷ suất sinh lời và lãi suất phi rủi ro để xem hệ số.",
+  "empty": "Điền đầy đủ các trường để xem hệ số Sharpe.",
   "copy": "Sao chép kết quả",
   "copied": "Đã sao chép",
   "failed": "Sao chép thất bại"

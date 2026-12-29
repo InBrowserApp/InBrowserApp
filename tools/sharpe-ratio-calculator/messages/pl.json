@@ -23,7 +23,7 @@
   "monthlyRate": "Miesięczna stopa wolna od ryzyka",
   "deviation": "Miesięczne odchylenie standardowe",
   "monthlyExcess": "Średnia miesięczna nadwyżka stopy zwrotu",
-  "empty": "Wpisz stopy zwrotu i stopę wolną od ryzyka, aby zobaczyć wskaźnik.",
+  "empty": "Wypełnij wszystkie pola, aby zobaczyć wskaźnik Sharpe’a.",
   "copy": "Kopiuj wyniki",
   "copied": "Skopiowano",
   "failed": "Nie udało się skopiować"

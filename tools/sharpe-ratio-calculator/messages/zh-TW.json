@@ -23,7 +23,7 @@
   "monthlyRate": "月無風險利率",
   "deviation": "月報酬率標準差",
   "monthlyExcess": "平均月超額報酬率",
-  "empty": "輸入報酬率及無風險利率後即可查看夏普比率。",
+  "empty": "填妥所有欄位後即可查看夏普比率。",
   "copy": "複製結果",
   "copied": "已複製",
   "failed": "複製失敗"

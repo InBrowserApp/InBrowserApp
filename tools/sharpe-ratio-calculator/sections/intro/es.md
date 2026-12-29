@@ -4,7 +4,7 @@ El ratio de Sharpe indica cuánto rendimiento obtuvo una inversión por encima d
 
 ## Calcularlo con datos anuales
 
-Resta la tasa anual libre de riesgo del rendimiento anual medio aritmético y divide entre la desviación estándar anual de los rendimientos. Para un fondo con un rendimiento medio del 12 %, volatilidad del 15 % y tasa libre de riesgo del 3 %, el ratio es `(12 − 3) / 15 = 0.60`. El resultado no tiene unidades. La [tasa de crecimiento anual compuesto](../cagr-calculator/) mide el crecimiento compuesto y puede diferir de la media aritmética.
+Resta la tasa anual libre de riesgo del rendimiento anual medio aritmético y divide entre la desviación estándar anual de los rendimientos. Para un fondo con un rendimiento medio del 12 %, volatilidad del 15 % y tasa libre de riesgo del 3 %, el ratio es `(12 − 3) / 15 = 0,60`. El resultado no tiene unidades. La [tasa de crecimiento anual compuesto](../cagr-calculator/) mide el crecimiento compuesto y puede diferir de la media aritmética.
 
 ## Calcularlo con rendimientos mensuales
 

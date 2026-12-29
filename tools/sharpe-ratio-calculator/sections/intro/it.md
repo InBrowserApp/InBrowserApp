@@ -4,7 +4,7 @@ L’indice di Sharpe indica il rendimento di un investimento rispetto a un’alt
 
 ## Calcolo dai dati annuali
 
-Sottrai il tasso annuo privo di rischio dal rendimento annuo medio aritmetico e dividi per la deviazione standard annua dei rendimenti. Per un fondo con rendimento medio del 12%, volatilità del 15% e tasso privo di rischio del 3%, l’indice è `(12 − 3) / 15 = 0.60`. Il risultato è adimensionale. Il [tasso annuo di crescita composto](../cagr-calculator/) misura la crescita composta e può differire dalla media aritmetica.
+Sottrai il tasso annuo privo di rischio dal rendimento annuo medio aritmetico e dividi per la deviazione standard annua dei rendimenti. Per un fondo con rendimento medio del 12%, volatilità del 15% e tasso privo di rischio del 3%, l’indice è `(12 − 3) / 15 = 0,60`. Il risultato è adimensionale. Il [tasso annuo di crescita composto](../cagr-calculator/) misura la crescita composta e può differire dalla media aritmetica.
 
 ## Calcolo dai rendimenti mensili
 

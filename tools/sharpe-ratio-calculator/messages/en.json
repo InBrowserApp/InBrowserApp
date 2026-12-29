@@ -23,7 +23,7 @@
   "monthlyRate": "Monthly risk-free rate",
   "deviation": "Monthly standard deviation",
   "monthlyExcess": "Mean monthly excess return",
-  "empty": "Enter the returns and risk-free rate to see the ratio.",
+  "empty": "Fill in all fields to see the Sharpe ratio.",
   "copy": "Copy results",
   "copied": "Copied",
   "failed": "Copy failed"

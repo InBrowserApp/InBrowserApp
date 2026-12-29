@@ -4,7 +4,7 @@ De Sharpe-ratio geeft aan hoeveel rendement een belegging boven een risicovrij a
 
 ## Berekenen met jaarcijfers
 
-Trek de jaarlijkse risicovrije rente af van het rekenkundig gemiddelde jaarrendement en deel door de jaarlijkse standaarddeviatie van de rendementen. Voor een fonds met gemiddeld 12% rendement, 15% volatiliteit en 3% risicovrije rente is de ratio `(12 − 3) / 15 = 0.60`. Het resultaat heeft geen eenheid. Het [samengestelde jaarlijkse groeipercentage](../cagr-calculator/) meet samengestelde groei en kan verschillen van het rekenkundig gemiddelde.
+Trek de jaarlijkse risicovrije rente af van het rekenkundig gemiddelde jaarrendement en deel door de jaarlijkse standaarddeviatie van de rendementen. Voor een fonds met gemiddeld 12% rendement, 15% volatiliteit en 3% risicovrije rente is de ratio `(12 − 3) / 15 = 0,60`. Het resultaat heeft geen eenheid. Het [samengestelde jaarlijkse groeipercentage](../cagr-calculator/) meet samengestelde groei en kan verschillen van het rekenkundig gemiddelde.
 
 ## Berekenen met maandrendementen
 

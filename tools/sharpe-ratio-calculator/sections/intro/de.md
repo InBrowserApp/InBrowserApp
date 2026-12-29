@@ -4,7 +4,7 @@ Die Sharpe-Ratio zeigt die Rendite einer Anlage über einer risikofreien Alterna
 
 ## Berechnung aus Jahreswerten
 
-Ziehe den jährlichen risikofreien Zinssatz von der arithmetisch gemittelten Jahresrendite ab und teile durch die jährliche Standardabweichung der Renditen. Bei 12 % durchschnittlicher Rendite, 15 % Volatilität und 3 % risikofreiem Zinssatz ergibt sich `(12 − 3) / 15 = 0.60`. Das Ergebnis ist einheitenlos. Die [durchschnittliche jährliche Wachstumsrate](../cagr-calculator/) misst das Wachstum mit Zinseszins und kann vom arithmetischen Mittel abweichen.
+Ziehe den jährlichen risikofreien Zinssatz von der arithmetisch gemittelten Jahresrendite ab und teile durch die jährliche Standardabweichung der Renditen. Bei 12 % durchschnittlicher Rendite, 15 % Volatilität und 3 % risikofreiem Zinssatz ergibt sich `(12 − 3) / 15 = 0,60`. Das Ergebnis ist einheitenlos. Die [durchschnittliche jährliche Wachstumsrate](../cagr-calculator/) misst das Wachstum mit Zinseszins und kann vom arithmetischen Mittel abweichen.
 
 ## Berechnung aus monatlichen Renditen
 

@@ -23,7 +23,7 @@
   "monthlyRate": "Taux mensuel sans risque",
   "deviation": "Écart-type mensuel",
   "monthlyExcess": "Rendement excédentaire mensuel moyen",
-  "empty": "Saisissez les rendements et le taux sans risque pour afficher le ratio.",
+  "empty": "Remplissez tous les champs pour afficher le ratio de Sharpe.",
   "copy": "Copier les résultats",
   "copied": "Copié",
   "failed": "Échec de la copie"

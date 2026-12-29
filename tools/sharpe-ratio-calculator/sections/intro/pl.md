@@ -4,7 +4,7 @@ Wskaźnik Sharpe’a pokazuje, ile wyniosła stopa zwrotu z inwestycji ponad sto
 
 ## Obliczanie na podstawie danych rocznych
 
-Odejmij roczną stopę wolną od ryzyka od średniej arytmetycznej rocznej stopy zwrotu i podziel przez roczne odchylenie standardowe stóp zwrotu. Dla funduszu o średniej stopie zwrotu 12%, zmienności 15% i stopie wolnej od ryzyka 3% wskaźnik wynosi `(12 − 3) / 15 = 0.60`. Wynik nie ma jednostki. [Skumulowana roczna stopa wzrostu](../cagr-calculator/) mierzy wzrost składany i może różnić się od średniej arytmetycznej.
+Odejmij roczną stopę wolną od ryzyka od średniej arytmetycznej rocznej stopy zwrotu i podziel przez roczne odchylenie standardowe stóp zwrotu. Dla funduszu o średniej stopie zwrotu 12%, zmienności 15% i stopie wolnej od ryzyka 3% wskaźnik wynosi `(12 − 3) / 15 = 0,60`. Wynik nie ma jednostki. [Skumulowana roczna stopa wzrostu](../cagr-calculator/) mierzy wzrost składany i może różnić się od średniej arytmetycznej.
 
 ## Obliczanie na podstawie miesięcznych stóp zwrotu
 

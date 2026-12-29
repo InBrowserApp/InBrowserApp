@@ -4,7 +4,7 @@ Sharpe-ratioen viser hvor mye en investering har gitt utover et risikofritt alte
 
 ## Beregn med årlige tall
 
-Trekk den årlige risikofrie renten fra aritmetisk gjennomsnittlig årsavkastning og del på årlig standardavvik for avkastningen. For et fond med 12 % gjennomsnittlig avkastning, 15 % volatilitet og 3 % risikofri rente er forholdstallet `(12 − 3) / 15 = 0.60`. Resultatet er uten enhet. [Årlig sammensatt vekstrate](../cagr-calculator/) måler sammensatt vekst og kan avvike fra det aritmetiske gjennomsnittet.
+Trekk den årlige risikofrie renten fra aritmetisk gjennomsnittlig årsavkastning og del på årlig standardavvik for avkastningen. For et fond med 12 % gjennomsnittlig avkastning, 15 % volatilitet og 3 % risikofri rente er forholdstallet `(12 − 3) / 15 = 0,60`. Resultatet er uten enhet. [Årlig sammensatt vekstrate](../cagr-calculator/) måler sammensatt vekst og kan avvike fra det aritmetiske gjennomsnittet.
 
 ## Beregn med månedlig avkastning
 

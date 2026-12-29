@@ -4,7 +4,7 @@ Sharpe oranı, bir yatırımın risksiz bir alternatife göre volatilite birimi 
 
 ## Yıllık verilerle hesaplama
 
-Yıllık risksiz faiz oranını aritmetik ortalama yıllık getiriden çıkarın ve getirilerin yıllık standart sapmasına bölün. Ortalama getirisi %12, volatilitesi %15 ve risksiz faiz oranı %3 olan bir fon için oran `(12 − 3) / 15 = 0.60` olur. Sonucun birimi yoktur. [Bileşik yıllık büyüme oranı](../cagr-calculator/) bileşik büyümeyi ölçer ve aritmetik ortalamadan farklı olabilir.
+Yıllık risksiz faiz oranını aritmetik ortalama yıllık getiriden çıkarın ve getirilerin yıllık standart sapmasına bölün. Ortalama getirisi %12, volatilitesi %15 ve risksiz faiz oranı %3 olan bir fon için oran `(12 − 3) / 15 = 0,60` olur. Sonucun birimi yoktur. [Bileşik yıllık büyüme oranı](../cagr-calculator/) bileşik büyümeyi ölçer ve aritmetik ortalamadan farklı olabilir.
 
 ## Aylık getirilerle hesaplama
 

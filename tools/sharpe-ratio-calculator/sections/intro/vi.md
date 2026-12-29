@@ -4,7 +4,7 @@ Hệ số Sharpe cho biết lợi suất đầu tư vượt mức phi rủi ro t
 
 ## Tính từ số liệu năm
 
-Lấy lợi suất trung bình số học năm trừ lãi suất phi rủi ro năm, rồi chia cho độ lệch chuẩn năm của lợi suất. Với quỹ có lợi suất trung bình 12%, biến động 15% và lãi suất phi rủi ro 3%, tỷ lệ là `(12 − 3) / 15 = 0.60`. Kết quả không có đơn vị. [Tốc độ tăng trưởng kép hàng năm](../cagr-calculator/) đo tăng trưởng kép và có thể khác trung bình số học.
+Lấy lợi suất trung bình số học năm trừ lãi suất phi rủi ro năm, rồi chia cho độ lệch chuẩn năm của lợi suất. Với quỹ có lợi suất trung bình 12%, biến động 15% và lãi suất phi rủi ro 3%, tỷ lệ là `(12 − 3) / 15 = 0,60`. Kết quả không có đơn vị. [Tốc độ tăng trưởng kép hàng năm](../cagr-calculator/) đo tăng trưởng kép và có thể khác trung bình số học.
 
 ## Tính từ lợi suất tháng
 

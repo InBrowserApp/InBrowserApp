@@ -23,7 +23,7 @@
   "monthlyRate": "Tasa mensual libre de riesgo",
   "deviation": "Desviación estándar mensual",
   "monthlyExcess": "Exceso medio de rentabilidad mensual",
-  "empty": "Introduce las rentabilidades y la tasa libre de riesgo para ver el ratio.",
+  "empty": "Completa todos los campos para ver el ratio de Sharpe.",
   "copy": "Copiar resultados",
   "copied": "Copiado",
   "failed": "No se pudo copiar"

@@ -4,7 +4,7 @@ Sharpekvoten visar hur mycket en investering har avkastat utöver ett riskfritt 
 
 ## Beräkna med årliga uppgifter
 
-Dra av den årliga riskfria räntan från den aritmetiska genomsnittliga årsavkastningen och dividera med avkastningens årliga standardavvikelse. För en fond med 12 % genomsnittlig avkastning, 15 % volatilitet och 3 % riskfri ränta blir kvoten `(12 − 3) / 15 = 0.60`. Resultatet saknar enhet. [Genomsnittlig årlig tillväxttakt](../cagr-calculator/) mäter sammansatt tillväxt och kan skilja sig från det aritmetiska medelvärdet.
+Dra av den årliga riskfria räntan från den aritmetiska genomsnittliga årsavkastningen och dividera med avkastningens årliga standardavvikelse. För en fond med 12 % genomsnittlig avkastning, 15 % volatilitet och 3 % riskfri ränta blir kvoten `(12 − 3) / 15 = 0,60`. Resultatet saknar enhet. [Genomsnittlig årlig tillväxttakt](../cagr-calculator/) mäter sammansatt tillväxt och kan skilja sig från det aritmetiska medelvärdet.
 
 ## Beräkna med månadsavkastning
 
