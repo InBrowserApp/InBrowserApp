@@ -4,6 +4,8 @@ Geben Sie die bewegte Masse und die Federkonstante ein. Die Eigenfrequenz gibt d
 
 Bei 2 kg Masse und 200 N/m Federkonstante beträgt die Kreisfrequenz 10 rad/s. Teilen Sie durch `2π` für etwa 1,592 Hz oder eine Schwingung alle 0,628 Sekunden. Eine Feder mit 0,2 N/mm ergibt dasselbe Ergebnis.
 
+Zur Kontrolle messen Sie mit einer [Stoppuhr](../stopwatch/) zehn vollständige Schwingungen vom ersten bis zum elften Maximum und teilen die Zeit durch zehn.
+
 ## Eine Feder für eine Zielfrequenz wählen
 
 Wählen Sie die Federkonstante als gesuchte Größe. Geben Sie die Masse ein und wählen Sie Frequenz oder Periodendauer als zweiten Wert. Für 2 kg und eine Zielperiode von 1 Sekunde beträgt die nötige Steifigkeit etwa 78,96 N/m.

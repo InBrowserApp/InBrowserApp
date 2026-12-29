@@ -4,6 +4,8 @@ Masukkan jisim yang bergerak dan pemalar spring. Frekuensi asli menunjukkan bila
 
 Bagi jisim 2 kg dan pemalar spring 200 N/m, frekuensi sudut ialah 10 rad/s. Bahagi dengan `2π` untuk mendapat kira-kira 1.592 Hz, atau satu kitaran setiap 0.628 saat. Spring berkadar 0.2 N/mm memberikan hasil yang sama.
 
+Untuk menyemak, gunakan [jam randik](../stopwatch/) bagi mengukur masa sepuluh kitaran lengkap dari puncak pertama hingga puncak kesebelas dan bahagikan masa itu dengan sepuluh.
+
 ## Memilih spring untuk frekuensi sasaran
 
 Pilih pemalar spring sebagai kuantiti yang dikira. Masukkan jisim, kemudian pilih frekuensi atau tempoh untuk input kedua. Bagi beban 2 kg dan tempoh sasaran 1 saat, kekakuan yang diperlukan kira-kira 78.96 N/m.

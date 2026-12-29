@@ -4,6 +4,8 @@ Insira a massa em movimento e a constante elástica. A frequência natural indic
 
 Para uma massa de 2 kg e constante de 200 N/m, a frequência angular é 10 rad/s. Divida por `2π` para obter cerca de 1,592 Hz, ou um ciclo a cada 0,628 segundo. Uma mola de 0,2 N/mm dá o mesmo resultado.
 
+Para verificar com um [cronómetro](../stopwatch/), meça dez oscilações completas, do primeiro máximo ao décimo primeiro, e divida o tempo por dez.
+
 ## Escolha uma mola para uma frequência desejada
 
 Selecione a constante elástica como grandeza a calcular. Insira a massa e escolha frequência ou período para a segunda entrada. Para uma carga de 2 kg e período desejado de 1 segundo, a rigidez necessária é cerca de 78,96 N/m.

@@ -4,6 +4,8 @@ Saisissez la masse mobile et la raideur du ressort. La fréquence propre indique
 
 Pour une masse de 2 kg et une raideur de 200 N/m, la pulsation est de 10 rad/s. Divisez par `2π` pour obtenir environ 1,592 Hz, soit un cycle toutes les 0,628 secondes. Un ressort de 0,2 N/mm donne le même résultat.
 
+Pour vérifier avec un [chronomètre](../stopwatch/), mesurez dix oscillations complètes, du premier maximum au onzième, et divisez le temps par dix.
+
 ## Choisir un ressort pour une fréquence cible
 
 Sélectionnez la raideur comme grandeur à calculer. Saisissez la masse, puis choisissez la fréquence ou la période pour la seconde entrée. Pour une charge de 2 kg et une période cible de 1 seconde, la raideur nécessaire est d’environ 78,96 N/m.

@@ -4,6 +4,8 @@ Introduce la masa móvil y la constante del muelle. La frecuencia natural indica
 
 Para una masa de 2 kg y una constante de 200 N/m, la frecuencia angular es 10 rad/s. Divide entre `2π` para obtener aproximadamente 1,592 Hz, o un ciclo cada 0,628 segundos. Un muelle de 0,2 N/mm da el mismo resultado.
 
+Para comprobarlo con un [cronómetro](../stopwatch/), mide diez oscilaciones completas, desde el primer máximo hasta el undécimo, y divide el tiempo entre diez.
+
 ## Elegir un muelle para una frecuencia objetivo
 
 Selecciona la constante del muelle como magnitud a calcular. Introduce la masa y elige frecuencia o periodo para la segunda entrada. Para una carga de 2 kg y un periodo objetivo de 1 segundo, la rigidez necesaria es aproximadamente 78,96 N/m.

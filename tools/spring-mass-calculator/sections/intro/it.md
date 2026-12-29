@@ -4,6 +4,8 @@ Inserisci la massa mobile e la costante elastica. La frequenza naturale indica q
 
 Per una massa di 2 kg e una costante elastica di 200 N/m, la pulsazione è 10 rad/s. Dividi per `2π` per ottenere circa 1,592 Hz, cioè un ciclo ogni 0,628 secondi. Una molla da 0,2 N/mm dà lo stesso risultato.
 
+Per verificare con un [cronometro](../stopwatch/), misura dieci oscillazioni complete, dal primo massimo all’undicesimo, e dividi il tempo per dieci.
+
 ## Scegliere una molla per una frequenza obiettivo
 
 Seleziona la costante elastica come grandezza da calcolare. Inserisci la massa e scegli frequenza o periodo per il secondo dato. Per un carico di 2 kg e un periodo obiettivo di 1 secondo, la rigidezza necessaria è circa 78,96 N/m.

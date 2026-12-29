@@ -4,6 +4,8 @@ Voer de bewegende massa en de veerconstante in. De eigenfrequentie geeft het aan
 
 Bij 2 kg en een veerconstante van 200 N/m is de hoekfrequentie 10 rad/s. Deel door `2π` voor ongeveer 1,592 Hz, oftewel één trilling per 0,628 seconde. Een veer van 0,2 N/mm geeft hetzelfde resultaat.
 
+Controleer dit met een [stopwatch](../stopwatch/) door tien volledige trillingen van de eerste tot de elfde piek te meten en de tijd door tien te delen.
+
 ## Een veer kiezen voor een doelfrequentie
 
 Kies de veerconstante als te berekenen grootheid. Voer de massa in en kies frequentie of periode als tweede invoer. Voor 2 kg en een doelperiode van 1 seconde is de benodigde stijfheid ongeveer 78,96 N/m.

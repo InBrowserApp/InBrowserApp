@@ -4,6 +4,8 @@ Nhập khối lượng chuyển động và độ cứng lò xo. Sau khi dịch 
 
 Với khối lượng 2 kg và độ cứng 200 N/m, tần số góc là 10 rad/s. Chia cho `2π` được khoảng 1,592 Hz, tức mỗi chu kỳ mất 0,628 giây. Lò xo có độ cứng 0,2 N/mm cho cùng kết quả.
 
+Để kiểm tra, dùng [đồng hồ bấm giờ](../stopwatch/) đo thời gian của mười dao động toàn phần từ đỉnh thứ nhất đến đỉnh thứ mười một rồi chia cho mười.
+
 ## Chọn lò xo theo tần số mục tiêu
 
 Chọn độ cứng lò xo làm đại lượng cần tính. Nhập khối lượng, rồi chọn tần số hoặc chu kỳ làm đầu vào thứ hai. Với tải 2 kg và chu kỳ mục tiêu 1 giây, độ cứng cần khoảng 78,96 N/m.

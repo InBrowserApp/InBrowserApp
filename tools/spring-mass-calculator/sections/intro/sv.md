@@ -4,6 +4,8 @@ Ange den rörliga massan och fjäderkonstanten. Egenfrekvensen anger antalet hel
 
 För 2 kg och fjäderkonstant 200 N/m är vinkelfrekvensen 10 rad/s. Dela med `2π` för cirka 1,592 Hz, eller en svängning var 0,628 sekund. En fjäder på 0,2 N/mm ger samma resultat.
 
+Kontrollera med ett [tidtagarur](../stopwatch/) genom att mäta tio hela svängningar från första till elfte toppen och dela tiden med tio.
+
 ## Välj fjäder för en önskad frekvens
 
 Välj fjäderkonstanten som storhet att beräkna. Ange massan och välj frekvens eller period som andra indata. För 2 kg och en önskad period på 1 sekund är styvheten cirka 78,96 N/m.

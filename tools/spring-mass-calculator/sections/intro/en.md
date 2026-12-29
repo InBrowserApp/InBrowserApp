@@ -4,6 +4,8 @@ Enter the moving mass and the spring constant. The natural frequency tells you h
 
 For a mass of 2 kg and a spring constant of 200 N/m, the angular frequency is 10 rad/s. Divide by `2π` to get about 1.592 Hz, or one cycle every 0.628 seconds. A spring rated at 0.2 N/mm gives the same result.
 
+To check a spring in the lab, use a [stopwatch](../stopwatch/) to time ten complete cycles, from the first peak to the eleventh. If they take 6.28 s, select spring constant and enter a mass of 2 kg and a period of **0.628 s** (628 ms). The measured stiffness is `k = 4π²m/T² ≈ 200.2 N/m`. Include the hanger in the moving mass.
+
 ## Choosing a spring for a target frequency
 
 Select the spring constant as the quantity to calculate. Enter the mass, then choose frequency or period for the second input. For a 2 kg load and a target period of 1 second, the required stiffness is about 78.96 N/m.

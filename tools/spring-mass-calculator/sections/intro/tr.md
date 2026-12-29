@@ -4,6 +4,8 @@ Hareket eden kütleyi ve yay sabitini girin. Doğal frekans, kütleyi yerinden �
 
 2 kg kütle ve 200 N/m yay sabiti için açısal frekans 10 rad/s’dir. `2π` ile bölerek yaklaşık 1,592 Hz veya her 0,628 saniyede bir çevrim bulunur. 0,2 N/mm yay aynı sonucu verir.
 
+Sonucu [kronometreyle](../stopwatch/) kontrol etmek için ilk tepeden on birinci tepeye kadar geçen on tam çevrimin süresini ölçüp ona bölün.
+
 ## Hedef frekans için yay seçimi
 
 Hesaplanacak büyüklük olarak yay sabitini seçin. Kütleyi girin, ikinci girdi için frekans veya periyodu seçin. 2 kg yük ve 1 saniye hedef periyot için gereken yay sabiti yaklaşık 78,96 N/m’dir.

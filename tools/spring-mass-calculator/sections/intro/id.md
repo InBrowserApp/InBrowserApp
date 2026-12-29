@@ -4,6 +4,8 @@ Masukkan massa yang bergerak dan konstanta pegas. Frekuensi alami menunjukkan ju
 
 Untuk massa 2 kg dan konstanta pegas 200 N/m, frekuensi sudut adalah 10 rad/s. Bagi dengan `2π` untuk memperoleh sekitar 1,592 Hz, atau satu siklus setiap 0,628 detik. Pegas dengan 0,2 N/mm menghasilkan hasil yang sama.
 
+Untuk memeriksa hasil, ukur waktu sepuluh siklus lengkap dari puncak pertama hingga puncak kesebelas dengan [stopwatch](../stopwatch/) lalu bagi waktu tersebut dengan sepuluh.
+
 ## Memilih pegas untuk target frekuensi
 
 Pilih konstanta pegas sebagai besaran yang dihitung. Masukkan massa, lalu pilih frekuensi atau periode untuk input kedua. Untuk beban 2 kg dan target periode 1 detik, kekakuan yang dibutuhkan sekitar 78,96 N/m.
