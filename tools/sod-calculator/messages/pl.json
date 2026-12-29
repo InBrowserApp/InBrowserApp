@@ -23,7 +23,7 @@
   "negative": "Wpisz zero lub większą liczbę.",
   "integer": "Wpisz całkowitą liczbę rolek większą od zera.",
   "invalid": "Użyj maksymalnie 12 cyfr bez separatorów tysięcy.",
-  "copy": "Kopiuj szacowanie",
+  "copy": "Kopiuj wynik",
   "copied": "Skopiowano",
   "failed": "Nie udało się skopiować",
   "reset": "Przywróć przykład"
