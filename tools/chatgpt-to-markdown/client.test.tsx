@@ -138,3 +138,12 @@ it("ignores an abandoned note read when another selection is active", async () =
   })
   expect(screen.queryByRole("alert")).toBeNull()
 })
+it("matches equivalent Unicode spellings without rewriting the note", async () => {
+  const { reply } = setup()()
+  const title = "Cafe\u0301"
+  reply({ notes: [note("First"), note(title)], skipped: 0 })
+  fireEvent.change(screen.getByRole("searchbox"), {
+    target: { value: "CAFÉ" },
+  })
+  await screen.findByDisplayValue(title)
+})

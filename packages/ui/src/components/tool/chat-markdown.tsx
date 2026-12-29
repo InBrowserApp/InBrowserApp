@@ -174,10 +174,11 @@ export function ChatMarkdown({
     }
     if (!controller.signal.aborted) setBusy(undefined)
   }
-  const search = query.trim().toLocaleLowerCase(lang)
+  const searchKey = (value: string) => value.normalize().toLocaleLowerCase(lang)
+  const search = searchKey(query.trim())
   const notes = batch?.notes ?? []
   const matches = search
-    ? notes.filter((n) => n.title.toLocaleLowerCase(lang).includes(search))
+    ? notes.filter((n) => searchKey(n.title).includes(search))
     : notes
   const current = matches[index]
   const fmt = new Intl.NumberFormat(lang).format
