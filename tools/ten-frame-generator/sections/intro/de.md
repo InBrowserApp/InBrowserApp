@@ -7,6 +7,7 @@ Ein Zehnerfeld hat zwei Reihen mit je fünf Kästchen. Legen Sie je ein Plättch
 Nutzen Sie leere Felder mit Münzen oder Knöpfen, oder stecken Sie sie in eine Klarsichthülle und malen Sie mit abwischbaren Stiften darauf. Wählen Sie eine Zahl für ein größeres Beispiel oder drucken Sie den vollständigen Satz und schneiden Sie entlang der gestrichelten Linien. Der Satz enthält null als leeres Feld. Mit Zahlenbeschriftung ist die Nullkarte von einer leeren Vorlage zu unterscheiden.
 
 Blenden Sie für ein Erkennungsspiel die Zahlen aus und zeigen Sie eine Karte kurz. Fragen Sie: „Wie viele hast du gesehen?“ und „Wie hast du sie erkannt?“ Neun lässt sich etwa als eins weniger als zehn erkennen.
+Lassen Sie die Kinder Kartenpaare suchen, die zusammen zehn ergeben. Wer die Sieben zieht, sucht die Drei. Für `5 + 5 = 10` brauchen Sie einen zweiten Ausdruck, denn die Fünf kommt nur einmal vor.
 
 ## Zahlen von 11 bis 20 darstellen
 

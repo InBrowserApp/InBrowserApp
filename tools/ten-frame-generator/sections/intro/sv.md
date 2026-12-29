@@ -7,6 +7,7 @@ En tioram har två rader med fem rutor i varje. Lägg en räknemarkör i varje r
 Använd tomma ramar med mynt eller knappar, eller lägg dem i en plastficka och använd en penna som går att sudda bort. Välj ett tal för ett större exempel eller skriv ut hela uppsättningen och klipp längs de streckade linjerna. Uppsättningen innehåller noll som en tom ram. Visa talen för att skilja nollkortet från en tom mall.
 
 Dölj talen och visa ett kort en kort stund som en igenkänningslek. Fråga: ”Hur många såg du?” och ”Hur såg du det?” Ett barn kan känna igen nio som ett mindre än tio.
+Låt barnen hitta kortpar som tillsammans blir tio. Den som drar 7 letar efter 3. Varje uppsättning har bara ett kort med 5, så skriv ut ett exemplar till för att visa `5 + 5 = 10`.
 
 ## Visa talen 11 till 20
 

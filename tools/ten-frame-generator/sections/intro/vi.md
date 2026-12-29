@@ -7,6 +7,7 @@ Khung mười ô có hai hàng, mỗi hàng năm ô. Đặt mỗi ô một vật
 In khung trống để dùng với đồng xu, cúc áo hoặc đặt trong bìa nhựa trong và viết bằng bút xóa được. Chọn một số để in ví dụ lớn hơn, hoặc in bộ đầy đủ và cắt theo nét đứt. Bộ thẻ có số không, thể hiện bằng khung không có chấm. Bật nhãn số để phân biệt thẻ số không với mẫu trống.
 
 Để luyện nhận biết nhanh, ẩn nhãn và cho xem thẻ trong chốc lát. Hỏi trẻ thấy bao nhiêu và nhìn ra bằng cách nào. Chẳng hạn, trẻ có thể thấy chín là ít hơn mười một đơn vị.
+Cho trẻ tìm hai thẻ có tổng bằng mười. Trẻ rút được thẻ 7 sẽ tìm thẻ 3. Mỗi bộ chỉ có một thẻ 5 nên hãy in thêm một bộ để ghép cặp `5 + 5 = 10`.
 
 ## Biểu diễn các số từ 11 đến 20
 

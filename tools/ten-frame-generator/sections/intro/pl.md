@@ -7,6 +7,7 @@ Ramka dziesiątkowa ma dwa rzędy po pięć pól. Umieszczaj po jednym liczmanie
 Wydrukuj puste ramki do zabawy z monetami, guzikami lub zmywalnymi markerami na przezroczystej koszulce. Wybierz jedną liczbę, aby uzyskać większy przykład, albo wydrukuj pełny zestaw i wytnij karty wzdłuż przerywanych linii. Zestaw zawiera zero przedstawione jako pusta ramka. Włącz liczby, aby odróżnić kartę z zerem od pustego szablonu.
 
 W zabawie w szybkie rozpoznawanie ukryj liczby i pokaż kartę na chwilę. Zapytaj: „Ile widzisz?” i „Jak to widzisz?”. Dziecko może rozpoznać dziewięć jako o jeden mniej niż dziesięć bez liczenia każdej kropki.
+Poproś dzieci, żeby dobierały karty w pary dające w sumie dziesięć. Kto wylosuje 7, szuka 3. W zestawie jest tylko jedna piątka, więc do pokazania `5 + 5 = 10` wydrukuj drugi egzemplarz.
 
 ## Liczby od 11 do 20
 
