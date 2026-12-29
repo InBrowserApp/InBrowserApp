@@ -60,9 +60,11 @@ export default function TenFrameGenerator({
   function sheet(index: number) {
     const height = 252 / rows
     const width = set ? 90 : 180
+    // Leave more space between blank pairs than between the two frames in a pair.
+    const gap = blank && double ? 22 : 10
     const scale = Math.min(
       (width - 12) / 100,
-      (height - 10) / ((double ? 88 : 40) + (show ? 14 : 0))
+      (height - gap) / ((double ? 88 : 40) + (show ? 14 : 0))
     )
     const cards = set
       ? numbers.slice(index * perPage, (index + 1) * perPage)
