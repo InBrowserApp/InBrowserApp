@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Open Spotify history",
+  "changeFile": "Replace files",
+  "dropHint": "Drop one Spotify ZIP or the streaming history JSON files from one export.",
+  "privacy": "Your files stay in this browser. No Spotify sign-in needed.",
+  "example": "Try an example",
+  "clear": "Clear",
+  "download": "Download CSV",
+  "busy": "Converting history…",
+  "error": "Could not read this export. Choose one Spotify ZIP or the extracted history JSON files.",
+  "large": "Use up to 512 MiB in total, 32 MiB per JSON file and 500,000 records. For larger exports, select fewer JSON files at a time.",
+  "empty": "No plays found. Check that your export includes audio streaming history.",
+  "total": "CSV rows",
+  "skipped": "Skipped records",
+  "preview": "Preview of the first 10 rows. The CSV also includes type, album and Spotify URI when available.",
+  "time": "Ended (UTC)",
+  "title": "Track or episode",
+  "creator": "Artist or show",
+  "duration": "Played (ms)"
+}

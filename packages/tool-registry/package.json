@@ -1379,6 +1379,7 @@
     "@tool/split-excel-by-column": "workspace:*",
     "@tool/split-pdf-pages-in-half": "workspace:*",
     "@tool/spoke-length-calculator": "workspace:*",
+    "@tool/spotify-history-to-csv": "workspace:*",
     "@tool/spotify-listening-stats": "workspace:*",
     "@tool/spreadsheet-data-export": "workspace:*",
     "@tool/spring-mass-calculator": "workspace:*",
