@@ -32,6 +32,24 @@ function message(value: unknown, channel: string) {
   )
 }
 
+// Count top-level separators before allocating a lossless number or object
+// for every item. The parser still validates the complete JSON below.
+function exceedsLimit(text: string, remaining: number) {
+  let depth = 0
+  let quoted = false
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i]
+    if (quoted && c === "\\") i++
+    else if (c === '"') quoted = !quoted
+    else if (!quoted) {
+      if (c === "[" || c === "{") depth++
+      if (c === "]" || c === "}") depth--
+      if (depth === 1 && c === "," && --remaining <= 0) return true
+    }
+  }
+  return false
+}
+
 const mib = 1024 * 1024
 export async function convert(files: File[]): Promise<Result> {
   const file = files[0]!
@@ -81,22 +99,26 @@ export async function convert(files: File[]): Promise<Result> {
     ]
     const preview: string[][] = []
     const batch: string[][] = []
+    let batchLength = 0
     function flush() {
       const rows = csvPreview(batch)
-      if (!preview.length)
-        for (const row of rows.preview)
-          preview.push(row.slice(2).map(previewCell))
+      for (const row of rows.preview.slice(0, 10 - preview.length))
+        preview.push(row.slice(2).map(previewCell))
       chunks.push(new Blob([rows.csv, "\r\n"]))
       batch.length = 0
+      batchLength = 0
     }
     let total = 0,
       skipped = 0
     const decoder = new TextDecoder("utf-8", { fatal: true })
     for (const source of sources) {
       const blob = await source.read()
-      const rows = parse(decoder.decode(await blob.arrayBuffer()))
+      const text = decoder.decode(await blob.arrayBuffer())
+      const remaining = 500000 - total - skipped
+      if (exceedsLimit(text, remaining)) return { error: "large" }
+      const rows = parse(text)
       if (!Array.isArray(rows)) return { error: "error" }
-      if (total + skipped + rows.length > 500000) return { error: "large" }
+      if (rows.length > remaining) return { error: "large" }
       for (const value of rows) {
         const row = message(value, source.channel)
         if (!row) {
@@ -105,7 +127,8 @@ export async function convert(files: File[]): Promise<Result> {
         }
         total++
         batch.push(row)
-        if (batch.length === 1000) flush()
+        for (const cell of row) batchLength += cell.length
+        if (batch.length === 1000 || batchLength >= mib) flush()
       }
     }
     if (!total) return { error: "empty", skipped }

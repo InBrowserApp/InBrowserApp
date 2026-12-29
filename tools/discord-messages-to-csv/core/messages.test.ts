@@ -97,6 +97,27 @@ it("does not export duplicate channels, unsupported files or partial archives", 
   await expect(convert([file("[")])).rejects.toThrow(SyntaxError)
 })
 
+it("keeps ten preview rows across text-sized batches", async () => {
+  const rows = Array(12).fill(message)
+  rows[0] = { ...message, Contents: '",[]{}\\'.repeat(180000) }
+  const result = await convert([file(JSON.stringify(rows))])
+  if ("error" in result) throw Error(result.error)
+  expect(result.preview).toHaveLength(10)
+  expect(result.preview[1]![1]).toBe(message.Contents)
+  expect(result.total).toBe(12)
+})
+
+it("counts omitted rows across channel files before parsing dense arrays", async () => {
+  const zip = await archive({
+    "Messages/c1/messages.json": "[" + "0,".repeat(499999) + "0]",
+    "Messages/c2/messages.json": JSON.stringify([message]),
+  })
+  expect(await convert([zip])).toEqual({ error: "large" })
+  expect(await convert([file("[" + "0,".repeat(500000) + "0]")])).toEqual({
+    error: "large",
+  })
+})
+
 it("bounds the archive, individual channel files and number of messages", async () => {
   for (const size of [33, 513]) {
     const input = file("")
