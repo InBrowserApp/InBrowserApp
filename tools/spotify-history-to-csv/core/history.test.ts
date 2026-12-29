@@ -126,11 +126,7 @@ it("opens only matching audio history entries from an account archive", async ()
   )
   const input = new File([zip], "mydata.zip")
   const data = await read([input])
-  const direct = await read(
-    history
-      .sort((a, b) => a.path.localeCompare(b.path))
-      .map((entry) => entry.file)
-  )
+  const direct = await read(history.map((entry) => entry.file))
   expect(data).toMatchObject({
     total: 5,
     skipped: 1,
