@@ -16,6 +16,7 @@ it("changes the result unit, copies the force and clears all drafts", async () =
   render(<FrictionCalculator messages={m} lang="en" />)
   expect(button(m.copy).disabled).toBe(true)
   fireEvent.click(button(m.example))
+  expect(document.activeElement).toBe(screen.getByRole("status"))
   screen.getByText("30")
   change("Unit for Kinetic friction", "kN")
   screen.getByText("0.03")

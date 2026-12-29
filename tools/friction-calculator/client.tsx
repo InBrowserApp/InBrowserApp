@@ -30,6 +30,7 @@ export default function FrictionCalculator({
 }) {
   const id = useId()
   const first = useRef<HTMLInputElement>(null)
+  const output = useRef<HTMLOutputElement>(null)
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const [target, setTarget] = useState<Field>("friction")
@@ -185,6 +186,7 @@ export default function FrictionCalculator({
                   : { ...defaults, [target]: inputs[target] }
               )
               setOutputs(defaults)
+              output.current?.focus()
             }}
           >
             <BookOpen />
@@ -208,6 +210,8 @@ export default function FrictionCalculator({
         <h2 className="text-base font-medium">{label(target)}</h2>
         <div className="flex items-center justify-between gap-2">
           <output
+            ref={output}
+            tabIndex={-1}
             dir="ltr"
             aria-label={label(target)}
             className={
