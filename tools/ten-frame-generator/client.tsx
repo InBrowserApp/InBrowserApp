@@ -94,7 +94,8 @@ export default function TenFrameGenerator({
                   height={height}
                   stroke="#777"
                   strokeWidth=".25"
-                  strokeDasharray="2 1.5"
+                  strokeDasharray="2 1"
+                  strokeDashoffset="1"
                   fill="none"
                 />
               )}
