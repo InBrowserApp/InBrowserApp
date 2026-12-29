@@ -73,7 +73,7 @@ export async function openFiles([file]: File[], labels: Labels) {
       (e) =>
         e.kind === "file" &&
         /^(?:[^/]+\/)?conversations\.json$/i.test(e.path) &&
-        !e.path.startsWith("__MACOSX/")
+        !/^(?:__MACOSX|files)\//i.test(e.path)
     )
     const roots = entries.filter((e) => !e.path.includes("/"))
     const [entry, other] = roots.length ? roots : entries

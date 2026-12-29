@@ -115,9 +115,10 @@ it("checks the size of both loose JSON and ZIP entries before reading", async ()
   }
 })
 
-it("ignores macOS metadata when locating conversations", async () => {
+it("ignores macOS metadata and uploaded files when locating conversations", async () => {
   const archive = await zip({
     "__MACOSX/conversations.json": [chat],
+    "files/conversations.json": [chat],
   })
   expect(await openFiles([archive], labels)).toBe("missing")
 })
