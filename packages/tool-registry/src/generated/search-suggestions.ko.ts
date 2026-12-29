@@ -1883,6 +1883,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dc-voltage-drop-calculator",
   },
   {
+    category: "finance",
+    name: "DCF 계산기",
+    slug: "dcf-calculator",
+  },
+  {
     category: "video",
     name: "DCP 검사기",
     slug: "dcp-package-checker",
