@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora do índice de Sharpe",
+  "description": "Calcule o índice de Sharpe anual com o retorno e a volatilidade ou cole os retornos mensais. Confira o retorno excedente, o desvio padrão amostral e a taxa livre de risco."
+}

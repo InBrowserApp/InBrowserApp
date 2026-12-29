@@ -1347,6 +1347,7 @@
     "@tool/shapefile-geojson-converter": "workspace:*",
     "@tool/shapefile-reprojector": "workspace:*",
     "@tool/shapefile-viewer": "workspace:*",
+    "@tool/sharpe-ratio-calculator": "workspace:*",
     "@tool/sheet-music-editor": "workspace:*",
     "@tool/shopify-product-csv-validator": "workspace:*",
     "@tool/shot-list-editor": "workspace:*",

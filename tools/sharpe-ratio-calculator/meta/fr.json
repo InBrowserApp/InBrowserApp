@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de ratio de Sharpe",
+  "description": "Calculez le ratio de Sharpe annuel à partir du rendement et de la volatilité ou collez vos rendements mensuels. Vérifiez le rendement excédentaire, l’écart-type et le taux sans risque."
+}

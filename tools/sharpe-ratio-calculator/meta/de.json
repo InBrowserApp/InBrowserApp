@@ -1,0 +1,4 @@
+{
+  "name": "Sharpe-Ratio-Rechner",
+  "description": "Berechne die Sharpe Ratio aus Jahresrendite und Volatilität oder füge Monatsrenditen ein. Prüfe Überrendite, Stichprobenstandardabweichung und risikofreien Zins."
+}
