@@ -102,26 +102,41 @@ it("limits only the preview and preserves records at a batch boundary", async ()
   expect(data.csv.trim().split("\r\n")).toHaveLength(1000)
 })
 it("opens only matching audio history entries from an account archive", async () => {
-  const paths = [
-    "Spotify Extended Streaming History/Streaming_History_Audio_2024-2025_0.json",
-    "MyData/StreamingHistory_music_0.json",
-    "endsong_2.json",
-    "StreamingHistory0.json",
-    "Spotify/Payments.json",
-    "StreamingHistory_podcast_0.json",
+  const history = [
+    {
+      path: "Spotify Extended Streaming History/Streaming_History_Audio_2024-2025_0.json",
+      file: file([full]),
+    },
+    { path: "MyData/StreamingHistory_music_0.json", file: file([basic, null]) },
+    { path: "endsong_2.json", file: file([full]) },
+    { path: "StreamingHistory0.json", file: file([basic]) },
+    {
+      path: "StreamingHistory_podcast_0.json",
+      file: file([{ ...full, episode_name: "Pilot" }]),
+    },
   ]
   const zip = await createZip(
-    paths.map((path, i) => ({
-      path,
-      file: i !== 4 ? file([basic]) : new File(["private"], "x"),
-    })),
-    0,
+    [
+      ...history,
+      { path: "Spotify/Payments.json", file: new File(["private"], "x") },
+    ],
+    6,
     new AbortController().signal,
     () => {}
   )
   const input = new File([zip], "mydata.zip")
-  const data = await convert([input])
-  expect(data).toMatchObject({ total: 5 })
+  const data = await read([input])
+  const direct = await read(
+    history
+      .sort((a, b) => a.path.localeCompare(b.path))
+      .map((entry) => entry.file)
+  )
+  expect(data).toMatchObject({
+    total: 5,
+    skipped: 1,
+    preview: direct.preview,
+    csv: direct.csv,
+  })
   expect(await convert([input, file([])])).toEqual({ error: "error" })
 })
 it("rejects music files that resolve to the same archive path", async () => {
