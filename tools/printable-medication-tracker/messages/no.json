@@ -11,5 +11,5 @@
   "dose": "Dose",
   "time": "Tid",
   "notes": "Notater",
-  "guide": "Stryk over dager uten planlagt dose. Kryss av først etter at medisinen er tatt."
+  "guide": "Stryk over rutene for dager uten planlagt dose i hver rad. Kryss av først etter at medisinen er tatt."
 }

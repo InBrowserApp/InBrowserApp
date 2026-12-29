@@ -11,5 +11,5 @@
   "dose": "Dosis",
   "time": "Waktu",
   "notes": "Catatan",
-  "guide": "Coret hari tanpa jadwal untuk dosis ini. Centang kotak hanya setelah minum obat."
+  "guide": "Di setiap baris, coret kotak untuk hari tanpa jadwal dosis ini. Centang kotak hanya setelah minum obat."
 }

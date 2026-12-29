@@ -11,5 +11,5 @@
   "dose": "Dosis",
   "time": "Uhrzeit",
   "notes": "Notizen",
-  "guide": "Streiche Tage ohne geplante Einnahme durch. Hake das Kästchen erst nach der Einnahme ab."
+  "guide": "Streiche in jeder Zeile die Kästchen für Tage ohne diese Dosis durch. Hake das Kästchen erst nach der Einnahme ab."
 }

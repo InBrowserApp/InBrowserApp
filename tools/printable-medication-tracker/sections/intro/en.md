@@ -4,7 +4,7 @@ Choose the first day of your seven-day record. For a reusable template, leave th
 
 ## One row for each scheduled dose
 
-Copy the medication name, dose and time from your current instructions. If the same medicine is already scheduled at two different times, use two rows so each has its own set of boxes. Cross out days when a dose is not due before using the sheet. A blank box by itself is not an instruction to take medication.
+Copy the medication name, dose and time from your current instructions. If the same medicine is already scheduled at two different times, use two rows so each has its own set of boxes. Before using the sheet, go through each row and cross out the boxes for days when that dose is not due. A blank box by itself is not an instruction to take medication.
 
 If several people share care, keep one copy in a consistent place. Mark a box only after the dose is taken. Use the notes area to record the actual time or initials when needed. If a mark is missing and you are unsure whether a dose was taken, check with the person providing care or a pharmacist before deciding what to do.
 

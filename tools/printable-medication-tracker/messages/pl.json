@@ -11,5 +11,5 @@
   "dose": "Dawka",
   "time": "Godzina",
   "notes": "Uwagi",
-  "guide": "Przekreśl dni, na które nie zaplanowano dawki. Zaznacz pole dopiero po przyjęciu leku."
+  "guide": "W każdym wierszu przekreśl pola dni, na które nie zaplanowano tej dawki. Zaznacz pole dopiero po przyjęciu leku."
 }

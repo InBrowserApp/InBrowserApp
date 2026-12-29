@@ -11,5 +11,5 @@
   "dose": "Dosis",
   "time": "Hora",
   "notes": "Notas",
-  "guide": "Tacha los días en que no corresponda esa dosis. Marca la casilla solo después de tomar el medicamento."
+  "guide": "En cada fila, tacha las casillas de los días en que no corresponda esa dosis. Marca la casilla solo después de tomar el medicamento."
 }

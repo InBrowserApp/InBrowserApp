@@ -11,5 +11,5 @@
   "dose": "Dose",
   "time": "Hora",
   "notes": "Notas",
-  "guide": "Risque os dias em que a dose não está prevista. Marque a caixa só depois de tomar o medicamento."
+  "guide": "Em cada linha, risque as caixas dos dias em que a dose não está prevista. Marque a caixa só depois de tomar o medicamento."
 }

@@ -40,9 +40,9 @@ export default function MedicationTracker({
   const [paper, setPaper] = useState("A4")
   const errorId = useId()
   const ready = date !== undefined
-  const start =
-    !blank && date && date <= MAX_START ? parseISODateInput(date) : null
-  const invalid = ready && !blank && !start
+  const start = blank ? null : parseISODateInput(date ?? "")
+  const end = start && shiftCalendarDays(start, 6)
+  const invalid = ready && !blank && !end
   const options = { calendar: "gregory", timeZone: "UTC" }
   const range = new Intl.DateTimeFormat(lang, {
     ...options,
@@ -62,10 +62,8 @@ export default function MedicationTracker({
     <div className="med-sheet">
       <div className="med-heading">
         <h2>{m.title}</h2>
-        {start && (
-          <p aria-live="polite">
-            {range.formatRange(start, shiftCalendarDays(start, 6)!)}
-          </p>
+        {start && end && (
+          <p aria-live="polite">{range.formatRange(start, end)}</p>
         )}
       </div>
       <div className="med-line">{m.name}</div>

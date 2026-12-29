@@ -11,5 +11,5 @@
   "dose": "Dose",
   "time": "Ora",
   "notes": "Note",
-  "guide": "Barra i giorni in cui la dose non è prevista. Spunta la casella solo dopo aver preso il farmaco."
+  "guide": "In ogni riga, barra le caselle dei giorni in cui la dose non è prevista. Spunta la casella solo dopo aver preso il farmaco."
 }

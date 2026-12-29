@@ -11,5 +11,5 @@
   "dose": "Dose",
   "time": "Heure",
   "notes": "Notes",
-  "guide": "Barrez les jours sans prise prévue. Cochez la case seulement après avoir pris le médicament."
+  "guide": "Sur chaque ligne, barrez les cases des jours sans prise prévue. Cochez la case seulement après avoir pris le médicament."
 }

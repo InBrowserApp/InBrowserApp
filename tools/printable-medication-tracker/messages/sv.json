@@ -11,5 +11,5 @@
   "dose": "Dos",
   "time": "Tid",
   "notes": "Noteringar",
-  "guide": "Stryk över dagar utan planerad dos. Bocka av rutan först efter att läkemedlet har tagits."
+  "guide": "Stryk på varje rad över rutorna för dagar utan planerad dos. Bocka av först när läkemedlet har tagits."
 }
