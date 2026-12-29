@@ -1,0 +1,19 @@
+{
+  "known": "Bilinen değer",
+  "height": "Düşme yüksekliği",
+  "time": "Düşme süresi",
+  "speed": "Çarpma hızı",
+  "gravity": "Yerçekimi ivmesi",
+  "earth": "Dünya",
+  "moon": "Ay",
+  "mars": "Mars",
+  "unit": "{field} için birim",
+  "model": "Cisim ilk hız olmadan bırakılır ve hava direnci ihmal edilir.",
+  "invalid": "Binlik ayırıcı veya üslü gösterim kullanmadan sıfır ya da pozitif bir sayı girin.",
+  "tooLong": "En fazla 48 karakter kullanın.",
+  "example": "Örneği yükle",
+  "clear": "Temizle",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

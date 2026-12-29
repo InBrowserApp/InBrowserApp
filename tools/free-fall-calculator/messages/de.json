@@ -1,0 +1,19 @@
+{
+  "known": "Bekannter Wert",
+  "height": "Fallhöhe",
+  "time": "Fallzeit",
+  "speed": "Aufprallgeschwindigkeit",
+  "gravity": "Schwerebeschleunigung",
+  "earth": "Erde",
+  "moon": "Mond",
+  "mars": "Mars",
+  "unit": "Einheit für {field}",
+  "model": "Start aus der Ruhe, ohne Luftwiderstand.",
+  "invalid": "Gib null oder eine positive Zahl ohne Tausendertrennzeichen und ohne Exponenten ein.",
+  "tooLong": "Verwende höchstens 48 Zeichen.",
+  "example": "Beispiel laden",
+  "clear": "Löschen",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

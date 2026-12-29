@@ -1,0 +1,19 @@
+{
+  "known": "Znana wartość",
+  "height": "Wysokość spadku",
+  "time": "Czas spadku",
+  "speed": "Prędkość przy uderzeniu",
+  "gravity": "Przyspieszenie grawitacyjne",
+  "earth": "Ziemia",
+  "moon": "Księżyc",
+  "mars": "Mars",
+  "unit": "Jednostka dla {field}",
+  "model": "Ciało spada bez prędkości początkowej i bez oporu powietrza.",
+  "invalid": "Wpisz zero lub liczbę dodatnią bez separatorów tysięcy i bez wykładnika.",
+  "tooLong": "Użyj maksymalnie 48 znaków.",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się"
+}

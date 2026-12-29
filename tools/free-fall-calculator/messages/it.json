@@ -1,0 +1,19 @@
+{
+  "known": "Valore noto",
+  "height": "Altezza di caduta",
+  "time": "Tempo di caduta",
+  "speed": "Velocità d’impatto",
+  "gravity": "Accelerazione di gravità",
+  "earth": "Terra",
+  "moon": "Luna",
+  "mars": "Marte",
+  "unit": "Unità per {field}",
+  "model": "Il corpo parte da fermo e si trascura la resistenza dell’aria.",
+  "invalid": "Inserisci zero o un numero positivo senza separatori delle migliaia né esponenti.",
+  "tooLong": "Usa al massimo 48 caratteri.",
+  "example": "Carica esempio",
+  "clear": "Cancella",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

@@ -1,0 +1,19 @@
+{
+  "known": "Kjent verdi",
+  "height": "Fallhøyde",
+  "time": "Falltid",
+  "speed": "Fart ved treff",
+  "gravity": "Tyngdeakselerasjon",
+  "earth": "Jorda",
+  "moon": "Månen",
+  "mars": "Mars",
+  "unit": "Enhet for {field}",
+  "model": "Gjenstanden slippes fra ro uten luftmotstand.",
+  "invalid": "Skriv inn null eller et positivt tall uten tusenskilletegn eller eksponent.",
+  "tooLong": "Bruk høyst 48 tegn.",
+  "example": "Last inn eksempel",
+  "clear": "Tøm",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

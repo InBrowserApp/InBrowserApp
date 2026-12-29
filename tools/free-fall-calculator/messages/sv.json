@@ -1,0 +1,19 @@
+{
+  "known": "Känt värde",
+  "height": "Fallhöjd",
+  "time": "Falltid",
+  "speed": "Hastighet vid nedslag",
+  "gravity": "Tyngdacceleration",
+  "earth": "Jorden",
+  "moon": "Månen",
+  "mars": "Mars",
+  "unit": "Enhet för {field}",
+  "model": "Föremålet släpps från vila utan luftmotstånd.",
+  "invalid": "Ange noll eller ett positivt tal utan tusentalsavgränsare eller exponent.",
+  "tooLong": "Använd högst 48 tecken.",
+  "example": "Ladda exempel",
+  "clear": "Rensa",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}
