@@ -2239,6 +2239,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Hisse Başına Kazanç (EPS) Hesaplama",
+    slug: "earnings-per-share-calculator",
+  },
+  {
+    category: "finance",
     name: "FAVÖK Hesaplama",
     slug: "ebitda-calculator",
   },

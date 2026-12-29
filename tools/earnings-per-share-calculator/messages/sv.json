@@ -1,0 +1,18 @@
+{
+  "income": "Nettoresultat hänförligt till moderbolagets ägare",
+  "preferred": "Preferensutdelning (valfritt)",
+  "shares": "Vägt genomsnittligt antal utestående stamaktier",
+  "hint": "Använd samma period och skala för alla tre värden, till exempel miljoner. Lämna utdelningen tom om den redan har dragits av.",
+  "invalid": "Ange högst 15 värdesiffror utan tusentalsavgränsare.",
+  "tooLong": "Använd högst 48 tecken.",
+  "nonnegative": "Ange noll eller ett positivt belopp.",
+  "positive": "Ange ett antal aktier som är större än noll.",
+  "eps": "Resultat per aktie före utspädning",
+  "available": "Resultat tillgängligt för stamaktieägare (i samma enhet som inmatningen)",
+  "empty": "Ange nettoresultat och vägt genomsnittligt antal aktier.",
+  "example": "Ladda exempel",
+  "clear": "Rensa",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

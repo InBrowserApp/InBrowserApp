@@ -1,0 +1,18 @@
+{
+  "income": "Zysk lub strata netto przypisana jednostce dominującej",
+  "preferred": "Dywidendy uprzywilejowane (opcjonalnie)",
+  "shares": "Średnia ważona liczba akcji zwykłych w obrocie",
+  "hint": "Dla wszystkich trzech wartości użyj tego samego okresu i tej samej skali, np. milionów. Pozostaw dywidendy puste, jeśli zostały już odjęte.",
+  "invalid": "Wprowadź maksymalnie 15 cyfr znaczących bez separatorów tysięcy.",
+  "tooLong": "Użyj maksymalnie 48 znaków.",
+  "nonnegative": "Wprowadź zero lub kwotę dodatnią.",
+  "positive": "Wprowadź liczbę akcji większą od zera.",
+  "eps": "Podstawowy zysk na akcję",
+  "available": "Zysk przypadający akcjonariuszom zwykłym (w podanej jednostce)",
+  "empty": "Wprowadź zysk netto i średnią ważoną liczbę akcji.",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

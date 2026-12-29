@@ -2239,6 +2239,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Winst per aandeel (WPA) berekenen",
+    slug: "earnings-per-share-calculator",
+  },
+  {
+    category: "finance",
     name: "EBITDA-calculator",
     slug: "ebitda-calculator",
   },

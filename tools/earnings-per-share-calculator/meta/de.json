@@ -1,0 +1,4 @@
+{
+  "name": "Gewinn je Aktie berechnen (EPS)",
+  "description": "Berechne das unverwässerte Ergebnis je Aktie aus Konzernergebnis, Vorzugsdividenden und gewichteter Aktienzahl, auch bei Verlust."
+}

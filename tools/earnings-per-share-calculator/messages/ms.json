@@ -1,0 +1,18 @@
+{
+  "income": "Untung atau rugi bersih yang boleh diatributkan kepada pemilik syarikat induk",
+  "preferred": "Dividen saham keutamaan (pilihan)",
+  "shares": "Purata wajaran bilangan saham biasa dalam edaran",
+  "hint": "Gunakan tempoh dan skala yang sama untuk ketiga-tiga angka, contohnya juta. Kosongkan dividen jika sudah ditolak.",
+  "invalid": "Masukkan sehingga 15 digit bererti tanpa pemisah ribu.",
+  "tooLong": "Gunakan paling banyak 48 aksara.",
+  "nonnegative": "Masukkan sifar atau jumlah positif.",
+  "positive": "Masukkan bilangan saham yang lebih besar daripada sifar.",
+  "eps": "Pendapatan sesaham asas",
+  "available": "Pendapatan tersedia kepada pemegang saham biasa (dalam unit yang dimasukkan)",
+  "empty": "Masukkan pendapatan bersih dan purata wajaran bilangan saham.",
+  "example": "Muatkan contoh",
+  "clear": "Kosongkan",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

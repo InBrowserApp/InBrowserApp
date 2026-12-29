@@ -1,0 +1,18 @@
+{
+  "income": "Net income or loss attributable to the parent",
+  "preferred": "Preferred dividends (optional)",
+  "shares": "Weighted average common shares outstanding",
+  "hint": "Use one period and the same scale for all three figures, such as millions. Leave dividends blank if already deducted.",
+  "invalid": "Enter up to 15 significant digits without thousands separators.",
+  "tooLong": "Use at most 48 characters.",
+  "nonnegative": "Enter zero or a positive amount.",
+  "positive": "Enter a share count greater than zero.",
+  "eps": "Basic earnings per share",
+  "available": "Earnings available to common shareholders (in input units)",
+  "empty": "Enter net income and the weighted average share count.",
+  "example": "Load example",
+  "clear": "Clear",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

@@ -1,0 +1,18 @@
+{
+  "income": "Laba atau rugi bersih yang diatribusikan kepada pemilik entitas induk",
+  "preferred": "Dividen saham preferen (opsional)",
+  "shares": "Rata-rata tertimbang saham biasa yang beredar",
+  "hint": "Gunakan periode dan skala yang sama untuk ketiga angka, misalnya jutaan. Kosongkan dividen jika sudah dikurangkan.",
+  "invalid": "Masukkan maksimal 15 digit signifikan tanpa pemisah ribuan.",
+  "tooLong": "Gunakan maksimal 48 karakter.",
+  "nonnegative": "Masukkan nol atau jumlah positif.",
+  "positive": "Masukkan jumlah saham lebih besar dari nol.",
+  "eps": "Laba per saham dasar",
+  "available": "Laba yang tersedia bagi pemegang saham biasa (dalam satuan yang dimasukkan)",
+  "empty": "Masukkan laba bersih dan jumlah saham rata-rata tertimbang.",
+  "example": "Muat contoh",
+  "clear": "Hapus",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

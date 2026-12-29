@@ -58497,6 +58497,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "earnings-per-share-calculator",
+    category: "finance",
+    icon: "chart-candlestick",
+    tags: [
+      "earnings per share",
+      "EPS calculator",
+      "basic EPS",
+      "net income",
+      "preferred dividends",
+      "weighted average shares",
+      "loss per share",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة ربحية السهم (EPS)",
+        description:
+          "احسب ربحية السهم الأساسية من صافي الربح وتوزيعات الأسهم الممتازة والمتوسط المرجح للأسهم العادية. اعرف الأرباح المتاحة للمساهمين العاديين، بما في ذلك الخسائر.",
+      },
+      de: {
+        name: "Gewinn je Aktie berechnen (EPS)",
+        description:
+          "Berechne das unverwässerte Ergebnis je Aktie aus Konzernergebnis, Vorzugsdividenden und gewichteter Aktienzahl, auch bei Verlust.",
+      },
+      en: {
+        name: "Earnings Per Share (EPS) Calculator",
+        description:
+          "Calculate basic EPS from net income, preferred dividends and weighted average common shares. See earnings available to common shareholders, including losses.",
+      },
+      es: {
+        name: "Calculadora de beneficio por acción (BPA)",
+        description:
+          "Calcula el beneficio básico por acción con el resultado neto, los dividendos preferentes y la media ponderada de acciones. Admite pérdidas.",
+      },
+      fr: {
+        name: "Calculateur de bénéfice par action (BPA)",
+        description:
+          "Calculez le résultat de base par action à partir du résultat net part du groupe, des dividendes prioritaires et du nombre moyen pondéré d’actions.",
+      },
+      he: {
+        name: "מחשבון רווח למניה (EPS)",
+        description:
+          "חשבו רווח בסיסי למניה לפי רווח נקי, דיבידנדים על מניות בכורה וממוצע משוקלל של מניות רגילות. ראו את הרווח העומד לרשות בעלי המניות הרגילות, כולל הפסדים.",
+      },
+      hi: {
+        name: "प्रति शेयर आय (EPS) कैलकुलेटर",
+        description:
+          "शुद्ध आय, वरीयता लाभांश और साधारण शेयरों की भारित औसत संख्या से मूल EPS निकालें। हानि सहित साधारण शेयरधारकों के लिए उपलब्ध आय देखें।",
+      },
+      id: {
+        name: "Kalkulator Laba per Saham (EPS)",
+        description:
+          "Hitung laba per saham dasar dari laba bersih, dividen preferen, dan rata-rata tertimbang saham biasa. Lihat laba yang tersedia bagi pemegang saham biasa, termasuk rugi.",
+      },
+      it: {
+        name: "Calcolatore dell’utile per azione (EPS)",
+        description:
+          "Calcola l’utile base per azione con il risultato netto, i dividendi privilegiati e la media ponderata delle azioni. Puoi inserire anche una perdita.",
+      },
+      ja: {
+        name: "1株当たり利益（EPS）計算機",
+        description:
+          "親会社株主に帰属する当期純利益、優先配当額、期中平均株式数から基本的1株当たり利益（EPS）を計算。赤字の場合も普通株主に帰属する損益を確認できます。",
+      },
+      ko: {
+        name: "주당순이익(EPS) 계산기",
+        description:
+          "지배기업 소유주 귀속 순이익에서 우선주 배당금을 빼고 가중평균 유통보통주식수로 나누어 기본주당이익과 보통주주 몫의 손익을 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Pendapatan Sesaham (EPS)",
+        description:
+          "Kira EPS asas daripada pendapatan bersih, dividen saham keutamaan dan purata wajaran saham biasa. Lihat pendapatan tersedia kepada pemegang saham biasa, termasuk kerugian.",
+      },
+      nl: {
+        name: "Winst per aandeel (WPA) berekenen",
+        description:
+          "Bereken de gewone winst per aandeel uit nettowinst, preferent dividend en het gewogen gemiddelde aantal gewone aandelen, ook bij verlies.",
+      },
+      no: {
+        name: "Kalkulator for resultat per aksje (EPS)",
+        description:
+          "Beregn resultat per aksje før utvanning ut fra nettoresultat, utbytte på preferanseaksjer og vektet gjennomsnittlig antall ordinære aksjer. Se resultatet tilgjengelig for ordinære aksjonærer, også ved tap.",
+      },
+      pl: {
+        name: "Kalkulator zysku na akcję (EPS)",
+        description:
+          "Oblicz podstawowy zysk na akcję na podstawie zysku netto, dywidend uprzywilejowanych i średniej ważonej liczby akcji zwykłych, także w przypadku straty.",
+      },
+      pt: {
+        name: "Calculadora de lucro por ação (LPA)",
+        description:
+          "Calcule o lucro básico por ação com o lucro líquido, os dividendos preferenciais e a média ponderada de ações. Confira também o prejuízo por ação.",
+      },
+      ru: {
+        name: "Калькулятор прибыли на акцию (EPS)",
+        description:
+          "Рассчитайте базовую прибыль на акцию по чистой прибыли, дивидендам по привилегированным акциям и средневзвешенному количеству обыкновенных акций, включая убытки.",
+      },
+      sv: {
+        name: "Räkna ut resultat per aktie (EPS)",
+        description:
+          "Beräkna resultat per aktie före utspädning med nettoresultat, preferensutdelning och vägt genomsnittligt antal stamaktier. Se resultatet tillgängligt för stamaktieägare, även vid förlust.",
+      },
+      th: {
+        name: "เครื่องคำนวณกำไรต่อหุ้น (EPS)",
+        description:
+          "คำนวณกำไรต่อหุ้นขั้นพื้นฐานจากกำไรสุทธิ เงินปันผลหุ้นบุริมสิทธิ และจำนวนหุ้นสามัญถัวเฉลี่ยถ่วงน้ำหนัก พร้อมดูกำไรหรือขาดทุนที่จัดสรรให้ผู้ถือหุ้นสามัญ",
+      },
+      tr: {
+        name: "Hisse Başına Kazanç (EPS) Hesaplama",
+        description:
+          "Net kâr, imtiyazlı hisse temettüleri ve ağırlıklı ortalama adi hisse sayısıyla temel EPS hesaplayın. Zararlar dahil adi hisse sahiplerine düşen kazancı görün.",
+      },
+      vi: {
+        name: "Công cụ tính lãi trên cổ phiếu (EPS)",
+        description:
+          "Tính EPS cơ bản từ lợi nhuận ròng, cổ tức ưu đãi và số cổ phiếu phổ thông bình quân gia quyền. Xem lợi nhuận dành cho cổ đông phổ thông, kể cả khoản lỗ.",
+      },
+      "zh-CN": {
+        name: "每股收益计算器（EPS）",
+        description:
+          "输入归母净利润、优先股股利和发行在外普通股的加权平均数，计算基本每股收益（EPS）及归属于普通股股东的净利润。支持亏损和按万元、万股换算。",
+      },
+      "zh-TW": {
+        name: "每股盈餘計算機（EPS）",
+        description:
+          "輸入歸屬於母公司業主的淨利、特別股股利及加權平均流通在外普通股股數，計算基本每股盈餘（EPS）與歸屬於普通股股東的盈餘。",
+      },
+    },
+  },
+  {
     slug: "ebitda-calculator",
     category: "finance",
     icon: "chart-no-axes-column-increasing",

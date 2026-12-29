@@ -2239,6 +2239,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "प्रति शेयर आय (EPS) कैलकुलेटर",
+    slug: "earnings-per-share-calculator",
+  },
+  {
+    category: "finance",
     name: "EBITDA कैलकुलेटर",
     slug: "ebitda-calculator",
   },
