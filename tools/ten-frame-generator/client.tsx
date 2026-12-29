@@ -142,8 +142,12 @@ export default function TenFrameGenerator({
               setPage(0)
             }}
           >
-            <option value="single">{m.single} · 0–10</option>
-            <option value="double">{m.double} · 0–20</option>
+            <option value="single">
+              {m.single} · {"\u20660–10\u2069"}
+            </option>
+            <option value="double">
+              {m.double} · {"\u20660–20\u2069"}
+            </option>
           </select>
         </label>
         <label className={control}>

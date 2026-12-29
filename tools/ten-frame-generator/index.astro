@@ -28,7 +28,7 @@ const Intro = resolveLocale<AstroComponentFactory>(
 
 <ToolPageShell title={meta.name} description={meta.description}>
   <TenFrameGenerator client:load lang={lang} messages={messages} />
-  <ToolArticle className="[overflow-wrap:anywhere] [&_bdi]:whitespace-nowrap">
+  <ToolArticle className="[overflow-wrap:anywhere] [&_code]:inline-block [&_code]:[direction:ltr] [&_code]:[unicode-bidi:isolate]">
     <Intro />
   </ToolArticle>
 </ToolPageShell>
