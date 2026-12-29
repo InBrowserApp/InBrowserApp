@@ -34,6 +34,7 @@ export default function SpotifyHistoryToCsv({
     run(files, setResult, () => setResult({ error: "error" }))
   }
   function sample() {
+    button.current?.focus()
     open([
       new File(
         [

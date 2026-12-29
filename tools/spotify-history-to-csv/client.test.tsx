@@ -29,6 +29,9 @@ test("exports all rows and removes stale results when replaced", async () => {
   const { container } = render(<Client lang="en" messages={m} />)
   fireEvent.click(screen.getByText(m.example))
   await screen.findByText("Inside a Glacier")
+  expect(document.activeElement).toBe(
+    screen.getByRole("button", { name: m.changeFile })
+  )
   const load = (s: string) =>
     fireEvent.change(container.querySelector("input")!, {
       target: { files: [file(s), file("[]")] },
@@ -45,7 +48,9 @@ test("exports all rows and removes stale results when replaced", async () => {
   expect(screen.queryByText(m.download)).toBeNull()
   await screen.findByText(m.empty)
   fireEvent.click(screen.getByText(m.clear))
-  expect(screen.getByText(m.chooseFile)).toBeTruthy()
+  expect(document.activeElement).toBe(
+    screen.getByRole("button", { name: m.chooseFile })
+  )
 })
 test("reports an unavailable worker", () => {
   vi.stubGlobal("Worker", undefined)
