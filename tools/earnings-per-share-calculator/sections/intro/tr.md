@@ -12,6 +12,8 @@ Finansal tablolardaki hisse başına kazanç dipnotunda ağırlıklı ortalamay�
 
 Net kâr 1.200.000 ve imtiyazlı hisse temettüsü 200.000 ise adi hisse sahiplerine düşen kazanç 1.000.000 olur. Bu tutar 400.000 hisseye bölündüğünde **hisse başına 2,50** elde edilir. Aynı girdiler milyon olarak 1,2, 0,2 ve 0,4'tür. İmtiyazlı hisse temettüsü olmadan 100.000 hisseye düşen 50.000 zarar, **hisse başına −0,50** verir.
 
+Finansal tablolardaki kâr veya pay sayısı yuvarlanmışsa sonuç açıklanan tutardan biraz farklı olabilir. Rakamları pay başına kazanç dipnotundan kontrol edin.
+
 ## Temel ve sulandırılmış hisse başına kazanç
 
 Sulandırılmış hisse başına kazanç, hisse başına kazancı azaltan veya zararı artıran opsiyonlar ya da dönüştürülebilir borç gibi araçlardan doğabilecek potansiyel adi hisseleri de hesaba katar. Dönüştürme payı da değiştirebilir. Karmaşık sermaye yapıları için ihraççının açıklamalarını kullanın.

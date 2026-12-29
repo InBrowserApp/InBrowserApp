@@ -12,6 +12,8 @@ Leta efter det vägda genomsnittet i noten om resultat per aktie i de finansiell
 
 Med ett nettoresultat på 1 200 000 och preferensutdelning på 200 000 blir resultatet tillgängligt för stamaktieägare 1 000 000. Delat med 400 000 aktier blir det **2,50 per aktie**. Samma indata i miljoner är 1,2, 0,2 och 0,4. En förlust på 50 000 för 100 000 aktier utan preferensutdelning ger **−0,50 per aktie**.
 
+Om resultatet eller antalet aktier har avrundats i rapporten kan beräkningen avvika något från det redovisade beloppet. Kontrollera siffrorna i noten om resultat per aktie.
+
 ## Resultat per aktie före och efter utspädning
 
 Resultat per aktie efter utspädning tar även hänsyn till potentiella stamaktier från exempelvis optioner eller konvertibla skulder när de minskar resultatet per aktie eller ökar förlusten per aktie. Konvertering kan också ändra täljaren. Använd bolagets upplysningar vid komplexa kapitalstrukturer.

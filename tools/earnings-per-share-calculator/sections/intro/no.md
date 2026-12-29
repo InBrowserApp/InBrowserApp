@@ -12,6 +12,8 @@ Finn det vektede gjennomsnittet i noten om resultat per aksje i årsregnskapet. 
 
 Med et nettoresultat på 1 200 000 og utbytte på preferanseaksjer på 200 000 er resultatet tilgjengelig for ordinære aksjonærer 1 000 000. Delt på 400 000 aksjer gir det **2,50 per aksje**. De samme tallene i millioner er 1,2, 0,2 og 0,4. Et tap på 50 000 fordelt på 100 000 aksjer uten utbytte på preferanseaksjer gir **−0,50 per aksje**.
 
+Hvis resultatet eller antall aksjer er avrundet i regnskapet, kan svaret avvike litt fra det publiserte tallet. Sjekk tallene i noten om resultat per aksje.
+
 ## Resultat per aksje før og etter utvanning
 
 Resultat per aksje etter utvanning tar også hensyn til potensielle ordinære aksjer fra instrumenter som opsjoner eller konvertibel gjeld når de reduserer resultatet per aksje eller øker tapet per aksje. Konvertering kan også endre telleren. Bruk selskapets opplysninger ved komplekse kapitalstrukturer.

@@ -12,6 +12,8 @@ Cerca la media ponderata nella nota sull’EPS, rettificata per eventuali frazio
 
 Da 1200000 di utile, sottraendo 200000 di dividendi privilegiati, restano 1000000. Dividendo per 400000 azioni si ottiene **2,50** per azione. In milioni inserisci 1,2, 0,2 e 0,4. Un risultato di -50000 senza dividendi privilegiati e con 100000 azioni dà **-0,50** per azione.
 
+Se l’utile o il numero di azioni sono arrotondati in bilancio, il risultato può differire leggermente dall’EPS pubblicato. Verifica gli importi nella nota sull’utile per azione.
+
 ## EPS di base e diluito
 
 L’EPS diluito tiene conto di opzioni e obbligazioni convertibili se riducono l’utile o aumentano la perdita per azione. La conversione può cambiare anche il numeratore. Per strutture complesse consulta la riconciliazione in bilancio.

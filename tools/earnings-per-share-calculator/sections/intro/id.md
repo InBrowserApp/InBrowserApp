@@ -12,6 +12,8 @@ Cari rata-rata tertimbang dalam catatan laba per saham pada laporan keuangan. Ji
 
 Dengan laba bersih 1.200.000 dan dividen preferen 200.000, laba bagi pemegang saham biasa adalah 1.000.000. Dibagi 400.000 saham hasilnya **2,50 per saham**. Dalam jutaan, inputnya 1,2, 0,2 dan 0,4. Rugi 50.000 atas 100.000 saham tanpa dividen preferen menghasilkan **−0,50 per saham**.
 
+Jika laba atau jumlah saham dalam laporan keuangan dibulatkan, hasilnya bisa sedikit berbeda dari EPS yang dilaporkan. Periksa angka dalam catatan atas laporan keuangan tentang laba per saham.
+
 ## EPS dasar dan dilusian
 
 EPS dilusian juga memperhitungkan saham biasa potensial dari instrumen seperti opsi atau utang konversi jika mengurangi laba per saham atau meningkatkan rugi per saham. Konversi juga dapat mengubah pembilang. Untuk struktur modal kompleks, lihat pengungkapan emiten.

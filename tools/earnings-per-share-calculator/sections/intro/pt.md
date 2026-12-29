@@ -12,6 +12,8 @@ Consulte a média ponderada na nota sobre o LPA, ajustada por eventuais desdobra
 
 Do lucro de 1200000, descontando 200000 em dividendos preferenciais, restam 1000000. Para 400000 ações, o LPA é **2,50**. Em milhões, informe 1,2, 0,2 e 0,4. Com resultado de -50000, sem dividendos preferenciais e com 100000 ações, o LPA é **-0,50**.
 
+Se o lucro ou a quantidade de ações estiverem arredondados nas demonstrações financeiras, o resultado pode diferir um pouco do LPA divulgado. Confira os dados na nota explicativa sobre o lucro por ação.
+
 ## LPA básico e diluído
 
 O LPA diluído considera opções e títulos conversíveis quando reduzem o lucro ou aumentam o prejuízo por ação. A conversão pode alterar também o numerador. Para estruturas complexas, consulte a conciliação publicada pela empresa.

@@ -12,6 +12,8 @@ Busca el promedio ponderado en la nota sobre el BPA y ajústalo por desdoblamien
 
 Al restar 200000 de dividendos preferentes a 1200000 de beneficio quedan 1000000. Entre 400000 acciones son **2,50** por acción. En millones, introduce 1,2, 0,2 y 0,4. Con un resultado de -50000, sin dividendos preferentes y con 100000 acciones, el BPA es **-0,50**.
 
+Si el informe redondea el beneficio o el número de acciones, el resultado puede diferir ligeramente del BPA publicado. Consulta la nota sobre el beneficio por acción para verificar las cifras.
+
 ## BPA básico y diluido
 
 El BPA diluido incorpora opciones y bonos convertibles si reducen el beneficio o aumentan la pérdida por acción. La conversión también puede modificar el numerador. En estructuras complejas, consulta la conciliación publicada por la empresa.
