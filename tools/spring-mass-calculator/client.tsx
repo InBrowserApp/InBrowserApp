@@ -48,17 +48,12 @@ export default function SpringMassCalculator({
     editing
   )
   const empty = fields.every((key) => !input[key].trim())
+  const rtl = lang === "ar" || lang === "he"
   const copy =
     rows
       ?.map(({ key, value, unit }) => {
-        const amount = value + " " + unit
-        return (
-          m[key] +
-          " · " +
-          (lang === "ar" || lang === "he"
-            ? "\u2066" + amount + "\u2069"
-            : amount)
-        )
+        const text = value + " " + unit
+        return m[key] + " · " + (rtl ? "\u2066" + text + "\u2069" : text)
       })
       .join("\n") ?? ""
   function unit(key: Field) {
@@ -70,8 +65,9 @@ export default function SpringMassCalculator({
         aria-label={m.unit.replace("{field}", m[key])}
         value={active[key]}
         onChange={(e) => {
+          const value = e.target.value
           const update = key === target ? setOutputs : setSelected
-          update((prev) => ({ ...prev, [key]: e.target.value }))
+          update((prev) => ({ ...prev, [key]: value }))
         }}
       >
         {Object.keys(units[key]).map((u) => (

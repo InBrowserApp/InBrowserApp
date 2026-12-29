@@ -81,3 +81,11 @@ it("describes length and sign errors at their respective inputs", () => {
     ).toContain(error.id)
   }
 })
+
+it("isolates numbers with Latin units in right-to-left clipboard text", async () => {
+  const copy = vi.spyOn(navigator.clipboard, "writeText").mockResolvedValue()
+  render(<Calculator lang="he" messages={m} />)
+  fireEvent.click(button(m.copy))
+  await screen.findByText(m.copied)
+  expect(copy.mock.calls[0]?.[0]).toContain("\u206610 rad/s\u2069")
+})
