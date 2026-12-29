@@ -46,7 +46,7 @@ export default function DiscordMessagesToCsv({
         Attachments: "https://example.org/map.png",
       },
     ]
-    open([new File([JSON.stringify(rows)], "messages.json")])
+    open([new File([JSON.stringify(rows)], "example-messages.json")])
   }
   const data = result && "preview" in result ? result : undefined
   const headers = [m.time, m.content, m.attachments]
@@ -72,9 +72,11 @@ export default function DiscordMessagesToCsv({
                 <h2 className="font-semibold">
                   {m.total} <bdi>{num(data.total)}</bdi>
                 </h2>
-                <span>
-                  {m.skipped} <bdi>{num(data.skipped)}</bdi>
-                </span>
+                {data.skipped > 0 && (
+                  <span>
+                    {m.skipped} <bdi>{num(data.skipped)}</bdi>
+                  </span>
+                )}
               </div>
             ) : result && "error" in result ? (
               <p role="alert" className="text-destructive">

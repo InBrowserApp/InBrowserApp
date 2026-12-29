@@ -131,3 +131,20 @@ it("ignores metadata and preserves attachment-only messages in localized exports
     row.Attachments,
   ])
 })
+
+it("recognizes a localized root once without matching unrelated directories", async () => {
+  const json = JSON.stringify([message])
+  const zip = await archive({
+    "package/Nachrichten/c456/messages.json": json,
+    "package/Nachrichten/c123/messages.json": json,
+    "package/Nachrichten/c123/channel.json": "{}",
+    "other/Nachrichten/c789/messages.json": json,
+  })
+  const result = await convert([zip])
+  if ("error" in result) throw Error(result.error)
+  expect(
+    readCsvRows(await result.file.text())
+      .slice(1)
+      .map((row) => row[0])
+  ).toEqual(["456", "123"])
+})

@@ -29,6 +29,8 @@ test("exports all rows and removes stale results when replaced", async () => {
   const { container } = render(<Client lang="en" messages={m} />)
   fireEvent.click(screen.getByText(m.example))
   await screen.findByText("☕ 10:30?")
+  screen.getByText("example-messages.json")
+  expect(screen.queryByText(m.skipped)).toBeNull()
   expect(document.activeElement).toBe(
     screen.getByRole("button", { name: m.changeFile })
   )
@@ -36,8 +38,9 @@ test("exports all rows and removes stale results when replaced", async () => {
     fireEvent.change(container.querySelector("input")!, {
       target: { files: [file(s)] },
     })
-  load(JSON.stringify(Array(12).fill(message)))
+  load(JSON.stringify([...Array(12).fill(message), null]))
   await screen.findByText("12")
+  screen.getByText(m.skipped)
   expect(screen.getByText("messages.json")).toBeTruthy()
   expect(container.querySelectorAll("tbody tr")).toHaveLength(10)
   fireEvent.click(screen.getByText(m.download))
