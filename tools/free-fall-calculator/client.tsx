@@ -40,13 +40,8 @@ export default function FreeFallCalculator({
   const [draft, setDraft] = useState(blank)
   const [inputs, setInputs] = useState(defaults)
   const [outputs, setOutputs] = useState(defaults)
-  const { result, error } = calculate(
-    known,
-    draft[known],
-    { ...outputs, [known]: inputs[known] },
-    body,
-    lang
-  )
+  const selected = { ...outputs, [known]: inputs[known] }
+  const { result, error } = calculate(known, draft[known], selected, body, lang)
   const isolate = (s: string) =>
     lang === "ar" || lang === "he" ? "\u2066" + s + "\u2069" : s
   const describe = (b: Body) =>
@@ -59,9 +54,9 @@ export default function FreeFallCalculator({
   const copy = result
     ? [
         describe(body),
-        m[known] + " = " + isolate(draft[known].trim() + " " + inputs[known]),
+        m[known] + " = " + isolate(draft[known].trim() + " " + selected[known]),
         ...unknown.map(
-          (key) => m[key] + " = " + isolate(result[key] + " " + outputs[key])
+          (key) => m[key] + " = " + isolate(result[key] + " " + selected[key])
         ),
       ].join("\n")
     : ""
@@ -73,7 +68,7 @@ export default function FreeFallCalculator({
         dir="ltr"
         aria-label={m.unit.replace("{field}", m[k])}
         className={select + " shrink-0"}
-        value={(source ? inputs : outputs)[k]}
+        value={selected[k]}
         onChange={(e) => {
           const update = source ? setInputs : setOutputs
           const value = e.target.value
@@ -126,7 +121,7 @@ export default function FreeFallCalculator({
               aria-describedby={id + "unit" + (error ? " " + id + "error" : "")}
             />
             <span hidden id={id + "unit"}>
-              {inputs[known]}
+              {selected[known]}
             </span>
             {unit(known)}
           </div>
