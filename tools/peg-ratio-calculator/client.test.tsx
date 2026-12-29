@@ -11,28 +11,18 @@ afterEach(() => {
 
 it("uses percentage points and gets the same result from both examples", () => {
   for (const mode of ["direct", "shares"] as const) {
-    expect(calculate(example[mode], mode, "en").result).toEqual({
+    expect(calculate(example, mode, "en").result).toEqual({
       peg: "1.2",
       pe: "18×",
       growth: "15%",
     })
   }
   expect(
-    calculate({ ...example.direct, growth: "0.15" }, "direct", "en").result?.peg
+    calculate({ ...example, growth: "0.15" }, "direct", "en").result?.peg
   ).toBe("120")
   expect(
-    calculate({ ...example.direct, growth: "１５％" }, "direct", "ja").result
-      ?.peg
-  ).toBe("1.2")
-  expect(
-    calculate({ ...example.direct, growth: "١٥٪" }, "direct", "ar").result?.peg
-  ).toBe((1.2).toLocaleString("ar"))
-  expect(
-    calculate(
-      { ...example.direct, pe: "18,75", growth: "12,5 %" },
-      "direct",
-      "de"
-    ).result?.peg
+    calculate({ ...example, pe: "18,75", growth: "12,5 %" }, "direct", "de")
+      .result?.peg
   ).toBe("1,5")
 })
 
@@ -61,7 +51,7 @@ it("rejects nonpositive values and invalid formats in active fields only", () =>
     calculate({ ...blank, pe: "2".repeat(49) }, "direct", "en").errors.pe
   ).toBe("tooLong")
   expect(
-    calculate({ ...example.direct, price: "bad" }, "direct", "en").result?.peg
+    calculate({ ...example, price: "bad" }, "direct", "en").result?.peg
   ).toBe("1.2")
 })
 

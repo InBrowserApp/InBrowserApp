@@ -113,7 +113,7 @@ export default function PegCalculator({
             disabled={fields.some((key) => !!input[key].trim())}
             onClick={() => {
               const next = { ...input }
-              for (const key of fields) next[key] = example[mode][key]
+              for (const key of fields) next[key] = example[key]
               update(next)
               first.current?.focus()
             }}

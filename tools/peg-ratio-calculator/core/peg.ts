@@ -9,10 +9,7 @@ export const modes = {
 } as const
 export type Mode = keyof typeof modes
 export type Field = keyof typeof blank
-export const example = {
-  direct: { ...blank, pe: "18", growth: "15" },
-  shares: { ...blank, price: "90", eps: "5", growth: "15" },
-}
+export const example = { pe: "18", price: "90", eps: "5", growth: "15" }
 const nonpositive = {
   pe: "multiple",
   price: "positive",
