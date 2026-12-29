@@ -1,0 +1,4 @@
+{
+  "name": "Reibungskraft berechnen",
+  "description": "Berechne Gleitreibungskraft oder maximale Haftreibungskraft aus Normalkraft und Reibungskoeffizient. Aus der gemessenen Reibungskraft lässt sich auch eine der beiden Größen bestimmen."
+}

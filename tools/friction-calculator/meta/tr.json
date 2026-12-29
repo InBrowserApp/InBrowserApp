@@ -1,0 +1,4 @@
+{
+  "name": "Sürtünme kuvveti hesaplama",
+  "description": "Normal kuvvet ve sürtünme katsayısıyla kinetik veya maksimum statik sürtünmeyi hesaplayın. Ölçülen sürtünme kuvvetinden bu iki değerden birini bulun."
+}

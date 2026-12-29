@@ -1,0 +1,20 @@
+{
+  "solve": "Calcular",
+  "friction": "Força de atrito",
+  "normal": "Força normal",
+  "coefficient": "Coeficiente de atrito",
+  "kinetic": "Atrito cinético",
+  "static": "Atrito estático máximo",
+  "type": "Tipo de atrito",
+  "limit": "Use a força imediatamente antes de o objeto deslizar. Em repouso, o atrito estático pode ser menor.",
+  "unit": "Unidade de {field}",
+  "invalid": "Digite zero ou um número positivo sem separador de milhares nem expoente.",
+  "tooLong": "Use no máximo 48 caracteres.",
+  "unknown": "Os dois valores são zero. Não é possível determinar a incógnita.",
+  "impossible": "Se o atrito for diferente de zero, a força normal e o coeficiente devem ser positivos.",
+  "example": "Carregar exemplo",
+  "clear": "Limpar",
+  "copy": "Copiar resultado",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

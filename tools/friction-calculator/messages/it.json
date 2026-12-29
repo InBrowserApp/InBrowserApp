@@ -1,0 +1,20 @@
+{
+  "solve": "Calcola",
+  "friction": "Forza di attrito",
+  "normal": "Forza normale",
+  "coefficient": "Coefficiente di attrito",
+  "kinetic": "Attrito dinamico",
+  "static": "Attrito statico massimo",
+  "type": "Tipo di attrito",
+  "limit": "Usa la forza appena prima che inizi lo scorrimento. A riposo l’attrito statico può essere minore.",
+  "unit": "Unità per {field}",
+  "invalid": "Inserisci zero o un numero positivo senza separatori delle migliaia né esponenti.",
+  "tooLong": "Usa al massimo 48 caratteri.",
+  "unknown": "Entrambi i valori sono zero. Non è possibile determinare l’incognita.",
+  "impossible": "Se l’attrito è diverso da zero, la forza normale e il coefficiente devono essere positivi.",
+  "example": "Carica esempio",
+  "clear": "Cancella",
+  "copy": "Copia risultato",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

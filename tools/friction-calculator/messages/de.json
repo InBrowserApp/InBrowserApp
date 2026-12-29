@@ -1,0 +1,20 @@
+{
+  "solve": "Gesucht",
+  "friction": "Reibungskraft",
+  "normal": "Normalkraft",
+  "coefficient": "Reibungskoeffizient",
+  "kinetic": "Gleitreibungskraft",
+  "static": "Maximale Haftreibungskraft",
+  "type": "Reibungsart",
+  "limit": "Nutze die Kraft unmittelbar vor dem Losgleiten. Im Ruhezustand kann die Haftreibung geringer sein.",
+  "unit": "Einheit für {field}",
+  "invalid": "Gib null oder eine positive Zahl ohne Tausendertrennzeichen und ohne Exponenten ein.",
+  "tooLong": "Verwende höchstens 48 Zeichen.",
+  "unknown": "Beide Werte sind null. Die gesuchte Größe ist nicht eindeutig bestimmbar.",
+  "impossible": "Bei einer Reibungskraft ungleich null müssen Normalkraft und Reibungskoeffizient positiv sein.",
+  "example": "Beispiel laden",
+  "clear": "Löschen",
+  "copy": "Ergebnis kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

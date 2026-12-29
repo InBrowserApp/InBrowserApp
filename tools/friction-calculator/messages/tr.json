@@ -1,0 +1,20 @@
+{
+  "solve": "Hesaplanacak değer",
+  "friction": "Sürtünme kuvveti",
+  "normal": "Normal kuvvet",
+  "coefficient": "Sürtünme katsayısı",
+  "kinetic": "Kinetik sürtünme",
+  "static": "En büyük statik sürtünme",
+  "type": "Sürtünme türü",
+  "limit": "Kayma başlamadan hemen önceki kuvveti kullanın. Cisim dururken statik sürtünme daha küçük olabilir.",
+  "unit": "{field} için birim",
+  "invalid": "Binlik ayırıcı veya üslü gösterim kullanmadan sıfır ya da pozitif bir sayı girin.",
+  "tooLong": "En fazla 48 karakter kullanın.",
+  "unknown": "İki değer de sıfır. Bilinmeyen değer belirlenemiyor.",
+  "impossible": "Sürtünme sıfır değilse normal kuvvet ve sürtünme katsayısı pozitif olmalıdır.",
+  "example": "Örneği yükle",
+  "clear": "Temizle",
+  "copy": "Sonucu kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

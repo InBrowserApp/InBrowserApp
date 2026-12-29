@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna friktionskraft",
+  "description": "Beräkna glidfriktion eller maximal statisk friktion utifrån normalkraft och friktionskoefficient. Bestäm även någon av dessa med uppmätt friktionskraft."
+}

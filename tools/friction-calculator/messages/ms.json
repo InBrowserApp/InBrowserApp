@@ -1,0 +1,20 @@
+{
+  "solve": "Cari",
+  "friction": "Daya geseran",
+  "normal": "Daya normal",
+  "coefficient": "Pekali geseran",
+  "kinetic": "Geseran kinetik",
+  "static": "Geseran statik maksimum",
+  "type": "Jenis geseran",
+  "limit": "Gunakan daya sejurus sebelum objek mula menggelongsor. Semasa objek pegun, geseran statik mungkin lebih kecil.",
+  "unit": "Unit untuk {field}",
+  "invalid": "Masukkan sifar atau nombor positif tanpa pemisah ribu atau eksponen.",
+  "tooLong": "Gunakan paling banyak 48 aksara.",
+  "unknown": "Kedua-dua nilai ialah sifar. Nilai yang dicari tidak dapat ditentukan.",
+  "impossible": "Jika daya geseran bukan sifar, daya normal dan pekali geseran mestilah positif.",
+  "example": "Muat contoh",
+  "clear": "Kosongkan",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

@@ -1,0 +1,20 @@
+{
+  "solve": "Hitung",
+  "friction": "Gaya gesek",
+  "normal": "Gaya normal",
+  "coefficient": "Koefisien gesek",
+  "kinetic": "Gaya gesek kinetis",
+  "static": "Gaya gesek statis maksimum",
+  "type": "Jenis gesekan",
+  "limit": "Gunakan gaya sesaat sebelum benda mulai bergeser. Saat benda diam, gaya gesek statis bisa lebih kecil.",
+  "unit": "Satuan untuk {field}",
+  "invalid": "Masukkan nol atau angka positif tanpa pemisah ribuan atau notasi eksponen.",
+  "tooLong": "Gunakan maksimal 48 karakter.",
+  "unknown": "Kedua nilai nol. Nilai yang dicari tidak dapat ditentukan.",
+  "impossible": "Jika gaya gesek tidak nol, gaya normal dan koefisien gesek harus positif.",
+  "example": "Muat contoh",
+  "clear": "Hapus",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

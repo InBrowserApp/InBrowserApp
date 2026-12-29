@@ -1,0 +1,20 @@
+{
+  "solve": "Calculer",
+  "friction": "Force de frottement",
+  "normal": "Force normale",
+  "coefficient": "Coefficient de frottement",
+  "kinetic": "Frottement cinétique",
+  "static": "Frottement statique maximal",
+  "type": "Type de frottement",
+  "limit": "Utilisez la force juste avant le glissement. Au repos, le frottement statique peut être plus faible.",
+  "unit": "Unité pour {field}",
+  "invalid": "Saisissez zéro ou un nombre positif sans séparateur de milliers ni exposant.",
+  "tooLong": "Utilisez au maximum 48 caractères.",
+  "unknown": "Les deux valeurs sont nulles. Impossible de déterminer l’inconnue.",
+  "impossible": "Pour un frottement non nul, la force normale et le coefficient doivent être strictement positifs.",
+  "example": "Charger un exemple",
+  "clear": "Effacer",
+  "copy": "Copier le résultat",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

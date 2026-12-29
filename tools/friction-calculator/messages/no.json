@@ -1,0 +1,20 @@
+{
+  "solve": "Beregn",
+  "friction": "Friksjonskraft",
+  "normal": "Normalkraft",
+  "coefficient": "Friksjonskoeffisient",
+  "kinetic": "Kinetisk friksjon",
+  "static": "Maksimal statisk friksjon",
+  "type": "Type friksjon",
+  "limit": "Bruk kraften rett før gjenstanden begynner å gli. I ro kan den statiske friksjonen være mindre.",
+  "unit": "Enhet for {field}",
+  "invalid": "Skriv inn null eller et positivt tall uten tusenskilletegn eller eksponent.",
+  "tooLong": "Bruk høyst 48 tegn.",
+  "unknown": "Begge verdiene er null. Den ukjente størrelsen kan ikke bestemmes.",
+  "impossible": "Når friksjonen er ulik null, må normalkraften og friksjonskoeffisienten være positive.",
+  "example": "Last inn eksempel",
+  "clear": "Tøm",
+  "copy": "Kopier resultat",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}
