@@ -12,6 +12,7 @@ function open(lang = "en") {
   const print = button(m.print) as HTMLButtonElement
   expect(print.disabled).toBe(true)
   fireEvent.click(button(m.example))
+  expect((button(m.example) as HTMLButtonElement).disabled).toBe(true)
   expect(print.disabled).toBe(false)
   expect(document.activeElement).toBe(screen.getByLabelText(m.order))
   return { button, print }

@@ -26,10 +26,16 @@ export default function PackingSlip({
   const blank = { id: 0, item: "", sku: "", quantity: fmt.format(1) }
   const [draft, setDraft] = useState(empty)
   const [rows, setRows] = useState([blank])
+  const canLoadExample =
+    !Object.values(draft).some(Boolean) &&
+    rows.length === 1 &&
+    !rows[0]!.item &&
+    !rows[0]!.sku &&
+    rows[0]!.quantity === blank.quantity
   const quantities = rows.map((r) => {
-    const raw = readCell(r.quantity.trim(), lang)
+    const raw = readCell(r.quantity, lang)
     const n = raw && /^\d+$/.test(raw) ? Number(raw) : 0
-    return n > 0 && n <= 999999999 ? n : 0
+    return n <= 999_999_999 ? n : 0
   })
   const complete = rows.every((r, i) => r.item.trim() && quantities[i])
   const ready = !!(
@@ -134,41 +140,36 @@ export default function PackingSlip({
     <div className="grid items-start gap-6 lg:grid-cols-2">
       <div className="grid min-w-0 gap-4">
         <div className="flex flex-wrap gap-2">
-          {Object.values(draft).every((v) => !v) &&
-            rows.length === 1 &&
-            !rows[0]!.item &&
-            !rows[0]!.sku &&
-            rows[0]!.quantity === blank.quantity && (
-              <Button
-                variant="outline"
-                onClick={() => {
-                  setDraft({
-                    order: "A-1042",
-                    parcel: m.sampleParcel,
-                    from: "Paper Studio\n12 Oak Street\nPortland, OR 97205",
-                    to: "Alex Lee\n48 Pine Street\nSeattle, WA 98101",
-                    notes: m.sampleNote,
-                  })
-                  setRows([
-                    {
-                      ...blank,
-                      item: m.sampleItem,
-                      sku: "NB-01",
-                      quantity: fmt.format(2),
-                    },
-                    {
-                      ...blank,
-                      id: next.current++,
-                      item: m.sampleOther,
-                      sku: "PN-02",
-                    },
-                  ])
-                  focusOrder()
-                }}
-              >
-                {m.example}
-              </Button>
-            )}
+          <Button
+            variant="outline"
+            disabled={!canLoadExample}
+            onClick={() => {
+              setDraft({
+                order: "A-1042",
+                parcel: m.sampleParcel,
+                from: "Paper Studio\n12 Oak Street\nPortland, OR 97205",
+                to: "Alex Lee\n48 Pine Street\nSeattle, WA 98101",
+                notes: m.sampleNote,
+              })
+              setRows([
+                {
+                  ...blank,
+                  item: m.sampleItem,
+                  sku: "NB-01",
+                  quantity: fmt.format(2),
+                },
+                {
+                  ...blank,
+                  id: next.current++,
+                  item: m.sampleOther,
+                  sku: "PN-02",
+                },
+              ])
+              focusOrder()
+            }}
+          >
+            {m.example}
+          </Button>
           <Button
             variant="ghost"
             onClick={() => {
