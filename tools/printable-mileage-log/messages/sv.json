@@ -1,0 +1,20 @@
+{
+  "unit": "Avståndsenhet",
+  "miles": "Miles",
+  "km": "Kilometer",
+  "paper": "Pappersformat",
+  "letter": "US Letter",
+  "print": "Skriv ut eller spara som PDF",
+  "title": "Körjournal",
+  "driver": "Förare",
+  "vehicle": "Fordon",
+  "period": "Period",
+  "date": "Datum",
+  "route": "Från / Till",
+  "purpose": "Resans syfte",
+  "odometer": "Mätarställning",
+  "start": "Start",
+  "end": "Slut",
+  "distance": "Sträcka",
+  "total": "Total sträcka"
+}

@@ -1,0 +1,20 @@
+{
+  "unit": "Jednostka odległości",
+  "miles": "Mile",
+  "km": "Kilometry",
+  "paper": "Format papieru",
+  "letter": "US Letter",
+  "print": "Drukuj lub zapisz jako PDF",
+  "title": "Ewidencja przebiegu pojazdu",
+  "driver": "Kierowca",
+  "vehicle": "Pojazd",
+  "period": "Okres",
+  "date": "Data",
+  "route": "Skąd / Dokąd",
+  "purpose": "Cel wyjazdu",
+  "odometer": "Stan licznika",
+  "start": "Początek",
+  "end": "Koniec",
+  "distance": "Dystans",
+  "total": "Łączny dystans"
+}

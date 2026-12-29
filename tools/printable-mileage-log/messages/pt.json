@@ -1,0 +1,20 @@
+{
+  "unit": "Unidade de distância",
+  "miles": "Milhas",
+  "km": "Quilômetros",
+  "paper": "Tamanho do papel",
+  "letter": "Carta dos EUA",
+  "print": "Imprimir ou salvar em PDF",
+  "title": "Controle de quilometragem",
+  "driver": "Motorista",
+  "vehicle": "Veículo",
+  "period": "Período",
+  "date": "Data",
+  "route": "Origem / Destino",
+  "purpose": "Motivo da viagem",
+  "odometer": "Hodômetro",
+  "start": "Início",
+  "end": "Fim",
+  "distance": "Distância",
+  "total": "Distância total"
+}

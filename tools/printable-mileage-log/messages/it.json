@@ -1,0 +1,20 @@
+{
+  "unit": "Unità di distanza",
+  "miles": "Miglia",
+  "km": "Chilometri",
+  "paper": "Formato carta",
+  "letter": "US Letter",
+  "print": "Stampa o salva in PDF",
+  "title": "Registro chilometrico",
+  "driver": "Conducente",
+  "vehicle": "Veicolo",
+  "period": "Periodo",
+  "date": "Data",
+  "route": "Da / A",
+  "purpose": "Motivo del viaggio",
+  "odometer": "Contachilometri",
+  "start": "Inizio",
+  "end": "Fine",
+  "distance": "Distanza",
+  "total": "Distanza totale"
+}

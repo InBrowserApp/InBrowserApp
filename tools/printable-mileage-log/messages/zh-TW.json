@@ -1,0 +1,20 @@
+{
+  "unit": "距離單位",
+  "miles": "英里",
+  "km": "公里",
+  "paper": "紙張大小",
+  "letter": "美式信紙",
+  "print": "列印或另存為 PDF",
+  "title": "行車里程紀錄表",
+  "driver": "駕駛人",
+  "vehicle": "車輛",
+  "period": "期間",
+  "date": "日期",
+  "route": "起點 / 終點",
+  "purpose": "用車事由",
+  "odometer": "里程表讀數",
+  "start": "出發時",
+  "end": "抵達時",
+  "distance": "行駛里程",
+  "total": "總里程"
+}

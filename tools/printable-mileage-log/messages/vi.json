@@ -1,0 +1,20 @@
+{
+  "unit": "Đơn vị khoảng cách",
+  "miles": "Dặm",
+  "km": "Kilômét",
+  "paper": "Khổ giấy",
+  "letter": "US Letter",
+  "print": "In hoặc lưu PDF",
+  "title": "Nhật ký hành trình xe",
+  "driver": "Lái xe",
+  "vehicle": "Xe",
+  "period": "Thời gian",
+  "date": "Ngày",
+  "route": "Điểm đi / Điểm đến",
+  "purpose": "Mục đích",
+  "odometer": "Công tơ mét",
+  "start": "Đầu chuyến",
+  "end": "Cuối chuyến",
+  "distance": "Quãng đường",
+  "total": "Tổng quãng đường"
+}

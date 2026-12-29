@@ -1,0 +1,20 @@
+{
+  "unit": "Avstandsenhet",
+  "miles": "Miles",
+  "km": "Kilometer",
+  "paper": "Papirformat",
+  "letter": "US Letter",
+  "print": "Skriv ut eller lagre som PDF",
+  "title": "Kjørebok",
+  "driver": "Sjåfør",
+  "vehicle": "Kjøretøy",
+  "period": "Periode",
+  "date": "Dato",
+  "route": "Fra / Til",
+  "purpose": "Formål",
+  "odometer": "Målerstand",
+  "start": "Start",
+  "end": "Slutt",
+  "distance": "Avstand",
+  "total": "Total avstand"
+}
