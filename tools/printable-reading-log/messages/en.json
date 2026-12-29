@@ -1,0 +1,18 @@
+{
+  "layout": "Layout",
+  "weekly": "7 days",
+  "blank": "15 blank rows",
+  "start": "First day",
+  "paper": "Paper size",
+  "letter": "US Letter",
+  "print": "Print or save as PDF",
+  "invalid": "Choose a valid first day that leaves room for seven days, or clear the date.",
+  "title": "Reading log",
+  "name": "Name",
+  "date": "Date",
+  "book": "Book title",
+  "pages": "Pages read",
+  "minutes": "Minutes",
+  "notes": "Notes or initials",
+  "total": "Total"
+}

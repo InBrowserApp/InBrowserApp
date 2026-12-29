@@ -1,0 +1,18 @@
+{
+  "layout": "Modèle",
+  "weekly": "7 jours",
+  "blank": "15 lignes vierges",
+  "start": "Premier jour",
+  "paper": "Format du papier",
+  "letter": "US Letter",
+  "print": "Imprimer ou enregistrer en PDF",
+  "invalid": "Choisissez une date de début valide qui permette de couvrir sept jours consécutifs ou effacez la date.",
+  "title": "Carnet de lecture",
+  "name": "Nom",
+  "date": "Date",
+  "book": "Titre du livre",
+  "pages": "Pages lues",
+  "minutes": "Minutes",
+  "notes": "Notes ou initiales",
+  "total": "Total"
+}

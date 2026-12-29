@@ -5848,6 +5848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-protractor",
   },
   {
+    category: "document",
+    name: "Registro de lectura para imprimir",
+    slug: "printable-reading-log",
+  },
+  {
     category: "pdf",
     name: "Cinta métrica para imprimir",
     slug: "printable-tape-measure",

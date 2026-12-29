@@ -1,0 +1,18 @@
+{
+  "layout": "Mall",
+  "weekly": "7 dagar",
+  "blank": "15 tomma rader",
+  "start": "Första dagen",
+  "paper": "Pappersformat",
+  "letter": "US Letter",
+  "print": "Skriv ut eller spara som PDF",
+  "invalid": "Välj ett giltigt startdatum som ger plats för sju dagar i följd eller rensa datumet.",
+  "title": "Läslogg",
+  "name": "Namn",
+  "date": "Datum",
+  "book": "Boktitel",
+  "pages": "Lästa sidor",
+  "minutes": "Minuter",
+  "notes": "Notering eller initialer",
+  "total": "Totalt"
+}

@@ -1,0 +1,18 @@
+{
+  "layout": "Indeling",
+  "weekly": "7 dagen",
+  "blank": "15 lege regels",
+  "start": "Eerste dag",
+  "paper": "Papierformaat",
+  "letter": "US Letter",
+  "print": "Afdrukken of opslaan als pdf",
+  "invalid": "Kies een geldige begindatum voor zeven opeenvolgende dagen of wis de datum.",
+  "title": "Leeslogboek",
+  "name": "Naam",
+  "date": "Datum",
+  "book": "Boektitel",
+  "pages": "Gelezen pagina’s",
+  "minutes": "Minuten",
+  "notes": "Notities of paraaf",
+  "total": "Totaal"
+}

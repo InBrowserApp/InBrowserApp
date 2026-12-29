@@ -152555,6 +152555,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "printable-reading-log",
+    category: "document",
+    secondaryCategories: ["pdf"],
+    icon: "book-open",
+    tags: [
+      "printable reading log",
+      "weekly reading log",
+      "reading tracker",
+      "reading journal",
+      "reading minutes",
+      "book log",
+      "home reading",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "سجل قراءة للطباعة",
+        description:
+          "اطبع سجل قراءة أسبوعيًا أو نموذجًا من 15 سطرًا فارغًا. دوّن عناوين الكتب وعدد الصفحات المقروءة والدقائق والملاحظات على ورق A4 أو Letter، أو احفظ السجل بصيغة PDF.",
+      },
+      de: {
+        name: "Leseprotokoll zum Ausdrucken",
+        description:
+          "Drucke ein Leseprotokoll für eine Woche oder mit 15 freien Zeilen. Trage Buchtitel, gelesene Seiten, Leseminuten und Notizen von Hand ein. Als PDF in A4 oder US Letter speichern.",
+      },
+      en: {
+        name: "Printable Reading Log",
+        description:
+          "Print a weekly reading log or a blank 15-row sheet. Track book titles, pages read, minutes and notes by hand on A4 or US Letter, or save as PDF.",
+      },
+      es: {
+        name: "Registro de lectura para imprimir",
+        description:
+          "Imprime un registro semanal o una hoja con 15 filas en blanco. Anota títulos, páginas leídas, minutos y comentarios. Elige A4 o carta y guarda el registro en PDF.",
+      },
+      fr: {
+        name: "Carnet de lecture à imprimer",
+        description:
+          "Imprimez une fiche de suivi de lecture pour une semaine ou avec 15 lignes vierges. Notez les titres, les pages lues, les minutes et vos remarques. Format A4 ou Lettre US, avec enregistrement en PDF.",
+      },
+      he: {
+        name: "יומן קריאה להדפסה",
+        description:
+          "הדפיסו יומן קריאה שבועי או דף עם 15 שורות ריקות. רשמו בכתב יד את שמות הספרים, מספר העמודים שקראתם, דקות הקריאה והערות. אפשר להדפיס בגודל A4 או US Letter או לשמור כקובץ PDF.",
+      },
+      hi: {
+        name: "प्रिंट करने योग्य पठन डायरी",
+        description:
+          "एक हफ़्ते की पठन डायरी या 15 खाली पंक्तियों वाला पन्ना प्रिंट करें। किताब का नाम, पढ़े गए पन्ने, समय और नोट हाथ से लिखें। A4 या US Letter चुनें या PDF सेव करें।",
+      },
+      id: {
+        name: "Jurnal Membaca Siap Cetak",
+        description:
+          "Cetak jurnal membaca mingguan atau lembar dengan 15 baris kosong. Catat judul buku, jumlah halaman yang dibaca, waktu dalam menit, dan catatan. Simpan sebagai PDF ukuran A4 atau US Letter.",
+      },
+      it: {
+        name: "Diario di lettura da stampare",
+        description:
+          "Stampa un diario settimanale o una scheda con 15 righe vuote. Annota titoli, pagine lette, minuti di lettura e commenti. Scegli A4 o US Letter o salva in PDF.",
+      },
+      ja: {
+        name: "読書記録表（印刷用）",
+        description:
+          "1週間分または日付なしの15行の読書記録表を作成できます。本の題名、読んだページ数、読書時間、メモを手書きで記録。A4・レターサイズで印刷またはPDF保存できます。",
+      },
+      ko: {
+        name: "인쇄용 독서 기록표",
+        description:
+          "일주일용 독서 기록표나 빈칸 15줄짜리 양식을 인쇄하세요. 책 제목, 읽은 쪽수, 독서 시간과 메모를 손으로 적을 수 있습니다. A4 또는 미국 레터 크기로 PDF 저장도 가능합니다.",
+      },
+      ms: {
+        name: "Rekod Bacaan untuk Dicetak",
+        description:
+          "Cetak rekod bacaan mingguan atau helaian dengan 15 baris kosong. Tulis tajuk buku, bilangan halaman yang dibaca, masa bacaan dan catatan. Simpan sebagai PDF bersaiz A4 atau US Letter.",
+      },
+      nl: {
+        name: "Leeslogboek om af te drukken",
+        description:
+          "Print een leeslogboek voor één week of een blad met 15 lege regels. Noteer boektitels, gelezen pagina’s, leesminuten en opmerkingen. Kies A4 of US Letter of sla op als pdf.",
+      },
+      no: {
+        name: "Leselogg til utskrift",
+        description:
+          "Skriv ut en leselogg for én uke eller et ark med 15 tomme rader. Noter boktitler, antall leste sider, lesetid i minutter og merknader. Lagre som PDF i A4 eller US Letter.",
+      },
+      pl: {
+        name: "Dzienniczek czytania do druku",
+        description:
+          "Wydrukuj dzienniczek na tydzień lub arkusz z 15 pustymi wierszami. Zapisuj tytuły książek, liczbę przeczytanych stron, minuty i uwagi. Zapisz PDF w formacie A4 lub US Letter.",
+      },
+      pt: {
+        name: "Diário de leitura para imprimir",
+        description:
+          "Imprima uma ficha de leitura semanal ou com 15 linhas em branco. Anote títulos, páginas lidas, minutos de leitura e observações. Escolha A4 ou carta e salve em PDF.",
+      },
+      ru: {
+        name: "Читательский дневник для печати",
+        description:
+          "Распечатайте дневник на неделю или бланк на 15 строк. Записывайте названия книг, число прочитанных страниц, время в минутах и заметки. Сохраните PDF в формате A4 или US Letter.",
+      },
+      sv: {
+        name: "Läslogg att skriva ut",
+        description:
+          "Skriv ut en läslogg för en vecka eller ett blad med 15 tomma rader. Fyll i boktitlar, antal lästa sidor, lästid i minuter och anteckningar. Spara som PDF i A4 eller US Letter.",
+      },
+      th: {
+        name: "แบบบันทึกการอ่านสำหรับพิมพ์",
+        description:
+          "พิมพ์แบบบันทึกการอ่านรายสัปดาห์หรือแบบเปล่า 15 แถว เพื่อจดชื่อหนังสือ จำนวนหน้าที่อ่าน เวลาเป็นนาที และหมายเหตุ เลือก A4 หรือ US Letter หรือบันทึกเป็น PDF",
+      },
+      tr: {
+        name: "Yazdırılabilir Kitap Okuma Takip Çizelgesi",
+        description:
+          "Haftalık veya 15 boş satırlı okuma çizelgesini yazdırın. Kitap adını, okunan sayfa sayısını, süreyi ve notlarınızı elle yazın. A4 veya US Letter boyutunda PDF olarak kaydedin.",
+      },
+      vi: {
+        name: "Nhật ký đọc sách để in",
+        description:
+          "In nhật ký đọc sách theo tuần hoặc mẫu có 15 dòng trống. Ghi tên sách, số trang đã đọc, số phút đọc và ghi chú. Chọn khổ A4 hoặc US Letter hay lưu dưới dạng PDF.",
+      },
+      "zh-CN": {
+        name: "可打印阅读记录表",
+        description:
+          "打印一周阅读记录表或 15 行空白表格，手写书名、阅读页数、阅读时长和备注。可选 A4 或美式信纸，也可另存为 PDF。",
+      },
+      "zh-TW": {
+        name: "可列印閱讀紀錄表",
+        description:
+          "列印一週閱讀紀錄表或 15 列空白表格，手寫書名、閱讀頁數、閱讀時間和備註。可選 A4 或美式信紙，也可另存為 PDF。",
+      },
+    },
+  },
+  {
     slug: "printable-tape-measure",
     category: "pdf",
     secondaryCategories: ["math"],

@@ -5848,6 +5848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-protractor",
   },
   {
+    category: "document",
+    name: "Dzienniczek czytania do druku",
+    slug: "printable-reading-log",
+  },
+  {
     category: "pdf",
     name: "Miarka krawiecka do wydruku",
     slug: "printable-tape-measure",

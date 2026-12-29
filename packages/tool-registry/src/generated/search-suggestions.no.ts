@@ -5848,6 +5848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-protractor",
   },
   {
+    category: "document",
+    name: "Leselogg til utskrift",
+    slug: "printable-reading-log",
+  },
+  {
     category: "pdf",
     name: "Målebånd til utskrift",
     slug: "printable-tape-measure",

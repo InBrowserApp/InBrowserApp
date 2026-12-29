@@ -1,0 +1,18 @@
+{
+  "layout": "Modello",
+  "weekly": "7 giorni",
+  "blank": "15 righe vuote",
+  "start": "Primo giorno",
+  "paper": "Formato carta",
+  "letter": "US Letter",
+  "print": "Stampa o salva in PDF",
+  "invalid": "Scegli una data di inizio valida che consenta di includere sette giorni consecutivi oppure cancella la data.",
+  "title": "Diario di lettura",
+  "name": "Nome",
+  "date": "Data",
+  "book": "Titolo del libro",
+  "pages": "Pagine lette",
+  "minutes": "Minuti",
+  "notes": "Note o iniziali",
+  "total": "Totale"
+}

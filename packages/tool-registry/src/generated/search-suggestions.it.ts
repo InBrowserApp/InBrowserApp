@@ -5848,6 +5848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-protractor",
   },
   {
+    category: "document",
+    name: "Diario di lettura da stampare",
+    slug: "printable-reading-log",
+  },
+  {
     category: "pdf",
     name: "Metro da sarta da stampare",
     slug: "printable-tape-measure",
