@@ -1,0 +1,22 @@
+{
+  "direct": "K/W bekend",
+  "shares": "Koers en WPA",
+  "pe": "Koers-winstverhouding (K/W)",
+  "price": "Aandelenkoers",
+  "eps": "Jaarwinst per aandeel (WPA)",
+  "growth": "Verwachte jaarlijkse groei van de WPA (%)",
+  "hint": "Vul bij 15% groei 15 in.",
+  "peg": "PEG-ratio",
+  "empty": "Vul alle velden in om de PEG-ratio te berekenen.",
+  "invalid": "Voer een getal in zonder scheidingstekens voor duizendtallen.",
+  "tooLong": "Gebruik maximaal 48 tekens.",
+  "positive": "Vul een koers boven nul in.",
+  "earnings": "Bij verlies of een winst van nul zegt de PEG-ratio weinig.",
+  "multiple": "Voor de PEG-ratio moet de K/W positief zijn.",
+  "increase": "Bij een gelijkblijvende of dalende winst zegt de PEG-ratio weinig.",
+  "example": "Voorbeeld laden",
+  "clear": "Wissen",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

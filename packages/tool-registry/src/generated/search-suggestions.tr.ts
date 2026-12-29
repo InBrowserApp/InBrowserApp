@@ -5443,6 +5443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pe-ratio-calculator",
   },
   {
+    category: "finance",
+    name: "PEG Oranı Hesaplayıcı",
+    slug: "peg-ratio-calculator",
+  },
+  {
     category: "science",
     name: "Yüzde Hata Hesaplama",
     slug: "percent-error-calculator",

@@ -1,0 +1,22 @@
+{
+  "direct": "PER connu",
+  "shares": "Cours et BPA",
+  "pe": "Ratio cours/bénéfice (PER)",
+  "price": "Cours de l’action",
+  "eps": "Bénéfice annuel par action (BPA)",
+  "growth": "Croissance annuelle prévue du BPA (%)",
+  "hint": "Pour une croissance de 15 %, saisissez 15.",
+  "peg": "Ratio PEG",
+  "empty": "Remplissez tous les champs pour calculer le PEG.",
+  "invalid": "Saisissez un nombre sans séparateur de milliers.",
+  "tooLong": "Limitez la saisie à 48 caractères.",
+  "positive": "Saisissez un cours supérieur à zéro.",
+  "earnings": "Le PEG n’est pas pertinent si le bénéfice est nul ou négatif.",
+  "multiple": "Le calcul du PEG nécessite un PER positif.",
+  "increase": "Le PEG n’est pas pertinent si le bénéfice stagne ou diminue.",
+  "example": "Charger un exemple",
+  "clear": "Effacer",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

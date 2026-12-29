@@ -1,0 +1,22 @@
+{
+  "direct": "Känt P/E-tal",
+  "shares": "Kurs och VPA",
+  "pe": "Förhållande mellan kurs och vinst (P/E)",
+  "price": "Aktiekurs",
+  "eps": "Årsvinst per aktie (VPA)",
+  "growth": "Förväntad årlig tillväxt i VPA (%)",
+  "hint": "Skriv 15 vid 15 % tillväxt.",
+  "peg": "PEG-tal",
+  "empty": "Fyll i alla fält för att beräkna PEG-talet.",
+  "invalid": "Ange ett tal utan tusentalsavgränsare.",
+  "tooLong": "Använd högst 48 tecken.",
+  "positive": "Ange en aktiekurs över noll.",
+  "earnings": "PEG-talet är inte meningsfullt när vinsten är noll eller bolaget går med förlust.",
+  "multiple": "P/E-talet måste vara positivt för att beräkna PEG-talet.",
+  "increase": "PEG-talet säger lite när vinsten är oförändrad eller sjunker.",
+  "example": "Ladda exempel",
+  "clear": "Rensa",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

@@ -1,0 +1,22 @@
+{
+  "direct": "P/E diketahui",
+  "shares": "Harga dan EPS",
+  "pe": "Nisbah P/E",
+  "price": "Harga saham",
+  "eps": "Pendapatan tahunan sesaham (EPS)",
+  "growth": "Unjuran pertumbuhan EPS tahunan (%)",
+  "hint": "Masukkan 15 untuk pertumbuhan 15% setahun.",
+  "peg": "Nisbah PEG",
+  "empty": "Isi semua ruangan untuk mengira PEG.",
+  "invalid": "Masukkan nombor perpuluhan tanpa pemisah ribu.",
+  "tooLong": "Gunakan maksimum 48 aksara.",
+  "positive": "Harga saham mesti melebihi sifar.",
+  "earnings": "Pengiraan PEG biasa memerlukan pendapatan sesaham yang positif.",
+  "multiple": "Gunakan nisbah P/E yang positif untuk mengira PEG.",
+  "increase": "PEG kurang bermakna jika pendapatan tidak berubah atau merosot.",
+  "example": "Muat contoh",
+  "clear": "Kosongkan",
+  "copy": "Salin keputusan",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

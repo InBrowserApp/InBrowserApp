@@ -1,0 +1,22 @@
+{
+  "direct": "Kjent P/E",
+  "shares": "Kurs og EPS",
+  "pe": "Pris/resultat (P/E)",
+  "price": "Aksjekurs",
+  "eps": "Årsresultat per aksje (EPS)",
+  "growth": "Forventet årlig vekst i EPS (%)",
+  "hint": "Skriv 15 for en vekst på 15 %.",
+  "peg": "PEG-ratio",
+  "empty": "Fyll ut alle feltene for å beregne PEG.",
+  "invalid": "Skriv inn et tall uten tusenskilletegn.",
+  "tooLong": "Bruk maks 48 tegn.",
+  "positive": "Oppgi en aksjekurs over null.",
+  "earnings": "PEG gir lite mening når resultatet er null eller negativt.",
+  "multiple": "P/E må være positiv for å beregne PEG.",
+  "increase": "PEG gir lite mening når resultatet står stille eller faller.",
+  "example": "Last eksempel",
+  "clear": "Tøm",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

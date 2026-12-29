@@ -1,0 +1,22 @@
+{
+  "direct": "KGV bekannt",
+  "shares": "Kurs und EPS",
+  "pe": "Kurs-Gewinn-Verhältnis (KGV)",
+  "price": "Aktienkurs",
+  "eps": "Jahresgewinn je Aktie (EPS)",
+  "growth": "Erwartetes jährliches EPS-Wachstum (%)",
+  "hint": "Gib für 15 % Wachstum 15 ein.",
+  "peg": "PEG-Ratio",
+  "empty": "Fülle alle Felder aus, um die PEG-Ratio zu berechnen.",
+  "invalid": "Gib eine Zahl ohne Tausendertrennzeichen ein.",
+  "tooLong": "Verwende höchstens 48 Zeichen.",
+  "positive": "Gib einen Aktienkurs größer als null ein.",
+  "earnings": "Bei Verlusten oder einem Gewinn von null ist die PEG-Ratio nicht aussagekräftig.",
+  "multiple": "Für die PEG-Ratio muss das KGV positiv sein.",
+  "increase": "Bei stagnierenden oder sinkenden Gewinnen ist die PEG-Ratio nicht aussagekräftig.",
+  "example": "Beispiel laden",
+  "clear": "Leeren",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

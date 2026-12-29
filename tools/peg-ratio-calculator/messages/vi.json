@@ -1,0 +1,22 @@
+{
+  "direct": "Đã biết P/E",
+  "shares": "Giá và EPS",
+  "pe": "Hệ số P/E",
+  "price": "Giá cổ phiếu",
+  "eps": "Lợi nhuận cả năm trên mỗi cổ phiếu (EPS)",
+  "growth": "Tăng trưởng EPS dự kiến mỗi năm (%)",
+  "hint": "Nhập 15 nếu dự kiến EPS tăng 15% mỗi năm.",
+  "peg": "Chỉ số PEG",
+  "empty": "Điền đủ các ô để tính PEG.",
+  "invalid": "Nhập số thập phân không có dấu phân cách hàng nghìn.",
+  "tooLong": "Nhập tối đa 48 ký tự.",
+  "positive": "Giá cổ phiếu phải lớn hơn 0.",
+  "earnings": "Cách tính PEG thông thường yêu cầu EPS dương.",
+  "multiple": "Nhập hệ số P/E dương để tính PEG.",
+  "increase": "PEG không có nhiều ý nghĩa khi lợi nhuận đi ngang hoặc giảm.",
+  "example": "Tải ví dụ",
+  "clear": "Xóa",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

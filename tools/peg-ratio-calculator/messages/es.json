@@ -1,0 +1,22 @@
+{
+  "direct": "PER conocido",
+  "shares": "Precio y BPA",
+  "pe": "Relación precio-beneficio (PER)",
+  "price": "Precio de la acción",
+  "eps": "Beneficio anual por acción (BPA)",
+  "growth": "Crecimiento anual previsto del BPA (%)",
+  "hint": "Si esperas un crecimiento del 15 %, escribe 15.",
+  "peg": "Ratio PEG",
+  "empty": "Completa todos los campos para calcular el PEG.",
+  "invalid": "Introduce un número sin separadores de miles.",
+  "tooLong": "Usa como máximo 48 caracteres.",
+  "positive": "Introduce un precio por acción mayor que cero.",
+  "earnings": "El PEG no es representativo si el beneficio es cero o hay pérdidas.",
+  "multiple": "El PER debe ser positivo para calcular el PEG.",
+  "increase": "El PEG no es representativo si el beneficio se estanca o disminuye.",
+  "example": "Cargar ejemplo",
+  "clear": "Borrar",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

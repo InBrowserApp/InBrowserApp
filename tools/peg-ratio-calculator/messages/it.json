@@ -1,0 +1,22 @@
+{
+  "direct": "P/E noto",
+  "shares": "Prezzo ed EPS",
+  "pe": "Rapporto prezzo/utili (P/E)",
+  "price": "Prezzo dell’azione",
+  "eps": "Utile annuo per azione (EPS)",
+  "growth": "Crescita annua prevista dell’EPS (%)",
+  "hint": "Per una crescita del 15% inserisci 15.",
+  "peg": "Rapporto PEG",
+  "empty": "Compila tutti i campi per calcolare il PEG.",
+  "invalid": "Inserisci un numero senza separatori delle migliaia.",
+  "tooLong": "Usa al massimo 48 caratteri.",
+  "positive": "Inserisci un prezzo per azione maggiore di zero.",
+  "earnings": "Il PEG non è significativo se l’utile è nullo o negativo.",
+  "multiple": "Per calcolare il PEG occorre un P/E positivo.",
+  "increase": "Il PEG non è significativo se gli utili restano invariati o diminuiscono.",
+  "example": "Carica esempio",
+  "clear": "Cancella",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

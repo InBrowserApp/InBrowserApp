@@ -100098,6 +100098,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "peg-ratio-calculator",
+    language: "ar",
+  },
+  {
+    slug: "peg-ratio-calculator",
+    language: "de",
+  },
+  {
+    slug: "peg-ratio-calculator",
+    language: "en",
+  },
+  {
+    slug: "peg-ratio-calculator",
+    language: "es",
+  },
+  {
+    slug: "peg-ratio-calculator",
+    language: "fr",
+  },
+  {
+    slug: "peg-ratio-calculator",
+    language: "he",
+  },
+  {
+    slug: "peg-ratio-calculator",
+    language: "hi",
+  },
+  {
+    slug: "peg-ratio-calculator",
+    language: "id",
+  },
+  {
+    slug: "peg-ratio-calculator",
+    language: "it",
+  },
+  {
+    slug: "peg-ratio-calculator",
+    language: "ja",
+  },
+  {
+    slug: "peg-ratio-calculator",
+    language: "ko",
+  },
+  {
+    slug: "peg-ratio-calculator",
+    language: "ms",
+  },
+  {
+    slug: "peg-ratio-calculator",
+    language: "nl",
+  },
+  {
+    slug: "peg-ratio-calculator",
+    language: "no",
+  },
+  {
+    slug: "peg-ratio-calculator",
+    language: "pl",
+  },
+  {
+    slug: "peg-ratio-calculator",
+    language: "pt",
+  },
+  {
+    slug: "peg-ratio-calculator",
+    language: "ru",
+  },
+  {
+    slug: "peg-ratio-calculator",
+    language: "sv",
+  },
+  {
+    slug: "peg-ratio-calculator",
+    language: "th",
+  },
+  {
+    slug: "peg-ratio-calculator",
+    language: "tr",
+  },
+  {
+    slug: "peg-ratio-calculator",
+    language: "vi",
+  },
+  {
+    slug: "peg-ratio-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "peg-ratio-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "percent-error-calculator",
     language: "ar",
   },

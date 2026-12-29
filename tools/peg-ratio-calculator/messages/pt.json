@@ -1,0 +1,22 @@
+{
+  "direct": "P/L conhecido",
+  "shares": "Preço e LPA",
+  "pe": "Preço sobre lucro (P/L)",
+  "price": "Preço da ação",
+  "eps": "Lucro anual por ação (LPA)",
+  "growth": "Crescimento anual previsto do LPA (%)",
+  "hint": "Para um crescimento de 15%, digite 15.",
+  "peg": "Índice PEG",
+  "empty": "Preencha todos os campos para calcular o PEG.",
+  "invalid": "Digite um número sem separadores de milhar.",
+  "tooLong": "Use no máximo 48 caracteres.",
+  "positive": "Informe um preço por ação maior que zero.",
+  "earnings": "O PEG não é útil quando o lucro é zero ou há prejuízo.",
+  "multiple": "O P/L precisa ser positivo para calcular o PEG.",
+  "increase": "O PEG perde o sentido quando o lucro fica estável ou diminui.",
+  "example": "Carregar exemplo",
+  "clear": "Limpar",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

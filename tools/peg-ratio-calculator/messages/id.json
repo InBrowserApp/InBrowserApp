@@ -1,0 +1,22 @@
+{
+  "direct": "P/E diketahui",
+  "shares": "Harga dan EPS",
+  "pe": "Rasio P/E",
+  "price": "Harga saham",
+  "eps": "Laba tahunan per saham (EPS)",
+  "growth": "Proyeksi pertumbuhan EPS per tahun (%)",
+  "hint": "Masukkan 15 untuk pertumbuhan 15% per tahun.",
+  "peg": "Rasio PEG",
+  "empty": "Lengkapi semua kolom untuk menghitung PEG.",
+  "invalid": "Masukkan angka tanpa pemisah ribuan. Gunakan koma untuk desimal.",
+  "tooLong": "Gunakan maksimal 48 karakter.",
+  "positive": "Harga saham harus lebih besar dari nol.",
+  "earnings": "Perhitungan PEG konvensional memerlukan laba positif.",
+  "multiple": "Gunakan rasio P/E positif untuk menghitung PEG.",
+  "increase": "PEG kurang bermakna jika laba tetap atau menurun.",
+  "example": "Muat contoh",
+  "clear": "Hapus",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

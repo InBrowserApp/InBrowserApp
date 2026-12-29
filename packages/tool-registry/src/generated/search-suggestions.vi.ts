@@ -5443,6 +5443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pe-ratio-calculator",
   },
   {
+    category: "finance",
+    name: "Máy tính tỷ số PEG",
+    slug: "peg-ratio-calculator",
+  },
+  {
     category: "science",
     name: "Máy tính sai số phần trăm",
     slug: "percent-error-calculator",

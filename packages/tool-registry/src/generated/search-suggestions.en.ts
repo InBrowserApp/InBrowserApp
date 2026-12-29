@@ -5443,6 +5443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pe-ratio-calculator",
   },
   {
+    category: "finance",
+    name: "PEG Ratio Calculator",
+    slug: "peg-ratio-calculator",
+  },
+  {
     category: "science",
     name: "Percent Error Calculator",
     slug: "percent-error-calculator",
