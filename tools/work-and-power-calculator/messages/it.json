@@ -8,7 +8,7 @@
   "timeUnit": "Unità di tempo",
   "work": "Lavoro meccanico",
   "power": "Potenza media",
-  "component": "Forza lungo lo spostamento",
+  "component": "Componente della forza lungo lo spostamento",
   "addTime": "Inserisci il tempo per calcolare la potenza.",
   "nonnegative": "Inserisci zero o un numero positivo senza separatori delle migliaia.",
   "angleError": "Inserisci un angolo da 0° a 180°.",

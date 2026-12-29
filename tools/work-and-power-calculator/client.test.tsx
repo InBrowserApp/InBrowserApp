@@ -117,8 +117,18 @@ test("accepts unambiguous decimal points without interpreting grouped numbers as
 })
 
 test("distinguishes out-of-range measurements from invalid syntax and overlong input", () => {
-  for (const force of ["1e310", "1e-325"])
-    expect(calculate({ ...example, force }, initial, "en").errors.force).toBe(
-      "range"
-    )
+  const data = {
+    force: "1e309",
+    distance: "?",
+    angle: "9".repeat(1025),
+    time: "1e-400",
+  }
+  expect(calculate(data, initial, "en")).toEqual({
+    errors: {
+      force: "range",
+      distance: "nonnegative",
+      angle: "limit",
+      time: "range",
+    },
+  })
 })

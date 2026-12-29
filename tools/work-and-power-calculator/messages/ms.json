@@ -8,7 +8,7 @@
   "timeUnit": "Unit masa",
   "work": "Kerja mekanikal",
   "power": "Kuasa purata",
-  "component": "Komponen daya sepanjang sesaran",
+  "component": "Komponen daya sepanjang arah sesaran",
   "addTime": "Masukkan masa untuk mengira kuasa.",
   "nonnegative": "Masukkan sifar atau nombor positif tanpa pemisah kumpulan.",
   "angleError": "Masukkan sudut dari 0° hingga 180°.",

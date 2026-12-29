@@ -8,7 +8,7 @@
   "timeUnit": "Tijdseenheid",
   "work": "Mechanische arbeid",
   "power": "Gemiddeld vermogen",
-  "component": "Kracht langs de verplaatsing",
+  "component": "Krachtcomponent in de richting van de verplaatsing",
   "addTime": "Voer een tijd in om vermogen te berekenen.",
   "nonnegative": "Voer nul of een positief getal zonder duizendtalscheiding in.",
   "angleError": "Voer een hoek van 0° tot 180° in.",

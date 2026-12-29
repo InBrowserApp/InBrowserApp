@@ -8,7 +8,7 @@
   "timeUnit": "Tidsenhet",
   "work": "Mekaniskt arbete",
   "power": "Medeleffekt",
-  "component": "Kraft längs förflyttningen",
+  "component": "Kraftkomponent i förflyttningens riktning",
   "addTime": "Ange en tid för att beräkna effekt.",
   "nonnegative": "Ange noll eller ett positivt tal utan tusentalsavgränsare.",
   "angleError": "Ange en vinkel från 0° till 180°.",

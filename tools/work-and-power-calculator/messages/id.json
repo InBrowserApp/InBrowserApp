@@ -8,7 +8,7 @@
   "timeUnit": "Satuan waktu",
   "work": "Usaha mekanis",
   "power": "Daya rata-rata",
-  "component": "Komponen gaya searah perpindahan",
+  "component": "Komponen gaya sepanjang arah perpindahan",
   "addTime": "Masukkan waktu untuk menghitung daya.",
   "nonnegative": "Masukkan nol atau angka positif tanpa pemisah kelompok.",
   "angleError": "Masukkan sudut dari 0° hingga 180°.",

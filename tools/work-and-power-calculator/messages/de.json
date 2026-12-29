@@ -8,7 +8,7 @@
   "timeUnit": "Zeiteinheit",
   "work": "Mechanische Arbeit",
   "power": "Mittlere Leistung",
-  "component": "Kraft in Richtung der Verschiebung",
+  "component": "Kraftkomponente in Wegrichtung",
   "addTime": "Geben Sie eine Zeit ein, um die Leistung zu berechnen.",
   "nonnegative": "Geben Sie null oder eine positive Zahl ohne Tausendertrennzeichen ein.",
   "angleError": "Geben Sie einen Winkel von 0° bis 180° ein.",

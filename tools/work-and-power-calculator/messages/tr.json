@@ -8,7 +8,7 @@
   "timeUnit": "Zaman birimi",
   "work": "Mekanik iş",
   "power": "Ortalama güç",
-  "component": "Yer değiştirme yönündeki kuvvet",
+  "component": "Kuvvetin yer değiştirme yönündeki bileşeni",
   "addTime": "Gücü hesaplamak için süre girin.",
   "nonnegative": "Binlik ayırıcı olmadan sıfır veya pozitif bir sayı girin.",
   "angleError": "0° ile 180° arasında bir açı girin.",

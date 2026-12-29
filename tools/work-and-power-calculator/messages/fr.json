@@ -8,7 +8,7 @@
   "timeUnit": "Unité de temps",
   "work": "Travail mécanique",
   "power": "Puissance moyenne",
-  "component": "Force selon le déplacement",
+  "component": "Composante de la force parallèle au déplacement",
   "addTime": "Saisissez une durée pour calculer la puissance.",
   "nonnegative": "Saisissez zéro ou un nombre positif sans séparateur de milliers.",
   "angleError": "Saisissez un angle de 0° à 180°.",

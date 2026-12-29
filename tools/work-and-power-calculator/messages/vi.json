@@ -8,7 +8,7 @@
   "timeUnit": "Đơn vị thời gian",
   "work": "Công cơ học",
   "power": "Công suất trung bình",
-  "component": "Lực theo hướng độ dời",
+  "component": "Thành phần lực theo phương độ dời",
   "addTime": "Nhập thời gian để tính công suất.",
   "nonnegative": "Nhập 0 hoặc số dương không có dấu phân cách hàng nghìn.",
   "angleError": "Nhập góc từ 0° đến 180°.",
