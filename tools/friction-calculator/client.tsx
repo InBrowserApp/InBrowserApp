@@ -121,6 +121,8 @@ export default function FrictionCalculator({
         </div>
         {known.map((k, i) => {
           const issue = errors[k]
+          const unitId = k === "coefficient" ? undefined : id + k + "unit"
+          const errorId = issue ? id + k + "error" : undefined
           return (
             <div key={k} className="grid min-w-0 gap-2">
               <Label className="leading-snug" htmlFor={id + k}>
@@ -143,14 +145,21 @@ export default function FrictionCalculator({
                     })
                   }
                   aria-invalid={!!issue}
-                  aria-describedby={issue ? id + k + "error" : undefined}
+                  aria-describedby={
+                    [unitId, errorId].filter(Boolean).join(" ") || undefined
+                  }
                 />
+                {k !== "coefficient" && (
+                  <span hidden id={unitId}>
+                    {selected[k]}
+                  </span>
+                )}
                 {unit(k)}
               </div>
               {issue && (
                 <p
                   role="alert"
-                  id={id + k + "error"}
+                  id={errorId}
                   className="text-sm text-destructive"
                 >
                   {m[issue]}
