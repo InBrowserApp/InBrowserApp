@@ -1,6 +1,6 @@
 ## Turn a Claude export into Markdown notes
 
-In Claude’s privacy settings, request a data export. When the download is ready, save the ZIP and open it here. If you already unpacked it, choose `conversations.json`. The converter reads that file in your browser. Your chat history stays on your device.
+In the Claude web or desktop app, go to **Settings → Privacy → Export data**. Follow the link in your email to download the ZIP, then open it here. If you already unpacked it, choose `conversations.json`. Your chat history stays in your browser.
 
 If you only received `manifest.json`, use the links inside it to download your data while signed in to Claude. Open each conversation ZIP separately. Extract each set of notes into its own folder to avoid overwriting files with matching names.
 
