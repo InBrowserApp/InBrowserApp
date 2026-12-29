@@ -8,11 +8,11 @@
   "download": "Last ned CSV",
   "busy": "Konverterer meldinger…",
   "error": "Velg en lesbar ZIP-fil fra Discord med meldinger i JSON-format eller én messages.json-fil.",
-  "large": "Bruk opptil 512 MiB totalt, 32 MiB per JSON-fil og 500 000 oppføringer. For større pakker kan du først pakke ut én kanal.",
+  "large": "Grenser: 512 MiB totalt, 32 MiB per JSON-fil, 500 000 oppføringer. Prøv én kanal ved store ZIP-filer. Del for store JSON-filer i mindre meldingsarrayer.",
   "empty": "Fant ingen sendte meldinger. Sjekk at pakken inneholder meldinger i JSON-format.",
   "total": "Meldinger",
   "skipped": "Utelatte oppføringer",
-  "preview": "De første 10 meldingene. CSV-filen inneholder også meldings-ID-er og kanal-ID-er fra mappene i ZIP-filen.",
+  "preview": "Forhåndsvisning av opptil 10 meldinger. CSV-filen inneholder meldings-ID-er. Kanal-ID-er er bare tilgjengelige fra ZIP-filer.",
   "time": "Tidsstempel",
   "content": "Melding",
   "attachments": "Lenker til vedlegg"

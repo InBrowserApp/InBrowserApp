@@ -8,11 +8,11 @@
   "download": "Download CSV",
   "busy": "Converting messages…",
   "error": "Choose a readable Discord ZIP with JSON messages or a single messages.json file.",
-  "large": "Use up to 512 MiB in total, 32 MiB per JSON file and 500,000 records. For larger packages, extract a single channel first.",
+  "large": "Use up to 512 MiB total, 32 MiB per JSON file and 500,000 records. For large ZIPs, try one channel. Split oversized JSON into smaller arrays of messages.",
   "empty": "No sent messages found. Check that the package includes messages in JSON format.",
   "total": "Messages",
   "skipped": "Records omitted",
-  "preview": "First 10 messages. The CSV also includes message IDs and channel IDs from ZIP folders.",
+  "preview": "Preview of up to 10 messages. The CSV includes message IDs. Channel IDs are available only from ZIP files.",
   "time": "Timestamp",
   "content": "Message",
   "attachments": "Attachment links"

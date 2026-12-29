@@ -8,11 +8,11 @@
   "download": "CSV herunterladen",
   "busy": "Nachrichten werden umgewandelt…",
   "error": "Wähle eine lesbare Discord-ZIP-Datei mit Nachrichten im JSON-Format oder eine einzelne messages.json.",
-  "large": "Verwende insgesamt höchstens 512 MiB, 32 MiB pro JSON-Datei und 500.000 Datensätze. Entpacke bei größeren Datenpaketen zuerst nur einen Kanal.",
+  "large": "Grenzen: 512 MiB insgesamt, 32 MiB pro JSON-Datei, 500.000 Einträge. Versuche bei großen ZIPs einen einzelnen Kanal. Teile übergroße JSON-Dateien in kleinere Nachrichten-Arrays.",
   "empty": "Keine gesendeten Nachrichten gefunden. Prüfe, ob das Paket Nachrichten im JSON-Format enthält.",
   "total": "Nachrichten",
   "skipped": "Ausgelassene Datensätze",
-  "preview": "Die ersten 10 Nachrichten. Die CSV enthält auch Nachrichten-IDs und die Kanal-IDs aus den ZIP-Ordnern.",
+  "preview": "Vorschau von bis zu 10 Nachrichten. Die CSV enthält Nachrichten-IDs. Kanal-IDs sind nur bei ZIP-Dateien verfügbar.",
   "time": "Zeitstempel",
   "content": "Nachricht",
   "attachments": "Links zu Anhängen"

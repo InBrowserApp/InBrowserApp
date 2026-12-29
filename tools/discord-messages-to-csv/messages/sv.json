@@ -8,11 +8,11 @@
   "download": "Ladda ner CSV",
   "busy": "Konverterar meddelanden…",
   "error": "Välj en läsbar ZIP-fil från Discord med meddelanden i JSON-format eller en enda messages.json-fil.",
-  "large": "Använd högst 512 MiB totalt, 32 MiB per JSON-fil och 500 000 poster. För större paket kan du först packa upp en enda kanal.",
+  "large": "Gränser: 512 MiB totalt, 32 MiB per JSON-fil, 500 000 poster. Prova en kanal för stora ZIP-filer. Dela för stora JSON-filer i mindre meddelandearrayer.",
   "empty": "Inga skickade meddelanden hittades. Kontrollera att paketet innehåller meddelanden i JSON-format.",
   "total": "Meddelanden",
   "skipped": "Utelämnade poster",
-  "preview": "De första 10 meddelandena. CSV-filen innehåller även meddelande-ID:n och kanal-ID:n från mapparna i ZIP-filen.",
+  "preview": "Förhandsvisning av högst 10 meddelanden. CSV-filen innehåller meddelande-ID:n. Kanal-ID:n är bara tillgängliga från ZIP-filer.",
   "time": "Tidsstämpel",
   "content": "Meddelande",
   "attachments": "Länkar till bilagor"

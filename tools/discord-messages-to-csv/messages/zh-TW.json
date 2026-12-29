@@ -8,11 +8,11 @@
   "download": "下載 CSV",
   "busy": "正在轉換訊息…",
   "error": "請選擇可讀取且包含 JSON 格式訊息的 Discord ZIP 檔，或單一 messages.json 檔案。",
-  "large": "每個 JSON 檔不得超過 32 MiB，總大小上限為 512 MiB，最多 50 萬筆紀錄。數據包較大時，請先解壓縮單一頻道的訊息檔。",
+  "large": "限制：總計 512 MiB、每個 JSON 檔案 32 MiB、500,000 筆記錄。ZIP 過大時可嘗試單一頻道。請將過大的 JSON 拆分成較小的訊息陣列。",
   "empty": "找不到你傳送的訊息。請檢查數據包是否包含 JSON 格式的訊息。",
   "total": "訊息數",
   "skipped": "未匯出的紀錄",
-  "preview": "預覽前 10 則訊息。CSV 也會包含訊息 ID，以及從 ZIP 資料夾名稱擷取的頻道 ID。",
+  "preview": "最多預覽 10 則訊息。CSV 包含訊息 ID。頻道 ID 僅在 ZIP 檔案中可用。",
   "time": "傳送時間",
   "content": "訊息",
   "attachments": "附件連結"
