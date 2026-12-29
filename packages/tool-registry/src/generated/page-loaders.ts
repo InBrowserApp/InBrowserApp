@@ -740,6 +740,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "fraction-calculator": () => import("@tool/fraction-calculator/page"),
   "free-cash-flow-calculator": () =>
     import("@tool/free-cash-flow-calculator/page"),
+  "free-fall-calculator": () => import("@tool/free-fall-calculator/page"),
   "freelance-rate-calculator": () =>
     import("@tool/freelance-rate-calculator/page"),
   "fret-calculator": () => import("@tool/fret-calculator/page"),

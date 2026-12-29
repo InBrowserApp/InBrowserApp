@@ -2768,6 +2768,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "free-cash-flow-calculator",
   },
   {
+    category: "science",
+    name: "Calculadora de queda livre",
+    slug: "free-fall-calculator",
+  },
+  {
     category: "finance",
     name: "Calculadora de preço para freelancer",
     slug: "freelance-rate-calculator",

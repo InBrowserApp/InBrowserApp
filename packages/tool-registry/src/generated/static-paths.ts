@@ -50878,6 +50878,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "free-fall-calculator",
+    language: "ar",
+  },
+  {
+    slug: "free-fall-calculator",
+    language: "de",
+  },
+  {
+    slug: "free-fall-calculator",
+    language: "en",
+  },
+  {
+    slug: "free-fall-calculator",
+    language: "es",
+  },
+  {
+    slug: "free-fall-calculator",
+    language: "fr",
+  },
+  {
+    slug: "free-fall-calculator",
+    language: "he",
+  },
+  {
+    slug: "free-fall-calculator",
+    language: "hi",
+  },
+  {
+    slug: "free-fall-calculator",
+    language: "id",
+  },
+  {
+    slug: "free-fall-calculator",
+    language: "it",
+  },
+  {
+    slug: "free-fall-calculator",
+    language: "ja",
+  },
+  {
+    slug: "free-fall-calculator",
+    language: "ko",
+  },
+  {
+    slug: "free-fall-calculator",
+    language: "ms",
+  },
+  {
+    slug: "free-fall-calculator",
+    language: "nl",
+  },
+  {
+    slug: "free-fall-calculator",
+    language: "no",
+  },
+  {
+    slug: "free-fall-calculator",
+    language: "pl",
+  },
+  {
+    slug: "free-fall-calculator",
+    language: "pt",
+  },
+  {
+    slug: "free-fall-calculator",
+    language: "ru",
+  },
+  {
+    slug: "free-fall-calculator",
+    language: "sv",
+  },
+  {
+    slug: "free-fall-calculator",
+    language: "th",
+  },
+  {
+    slug: "free-fall-calculator",
+    language: "tr",
+  },
+  {
+    slug: "free-fall-calculator",
+    language: "vi",
+  },
+  {
+    slug: "free-fall-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "free-fall-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "freelance-rate-calculator",
     language: "ar",
   },
