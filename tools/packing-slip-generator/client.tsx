@@ -9,14 +9,11 @@ import { Plus, Printer, Trash2 } from "@workspace/ui/icons"
 import "./print.css"
 
 export type Messages = typeof import("./messages/en.json")
+const visible = /[^\s\p{Cc}\p{Default_Ignorable_Code_Point}]/u
 const empty = { order: "", parcel: "", from: "", to: "", notes: "" }
-export default function PackingSlip({
-  messages: m,
-  lang,
-}: {
-  messages: Messages
-  lang: string
-}) {
+type Props = { messages: Messages; lang: string }
+
+export default function PackingSlip({ messages: m, lang }: Props) {
   const uid = useId()
   const [mounted, setMounted] = useState(false)
   useEffect(() => setMounted(true), [])
@@ -36,10 +33,11 @@ export default function PackingSlip({
     const raw = readCell(r.quantity, lang)
     return raw && /^\d+$/.test(raw) ? BigInt(raw) : 0n
   })
-  const complete = rows.every((r, i) => r.item.trim() && quantities[i])
+  const complete = rows.every((r, i) => visible.test(r.item) && quantities[i])
   const { order, from, to } = draft
-  const ready = complete && order.trim() && from.trim() && to.trim()
-  const showSku = rows.some((r) => r.sku.trim())
+  const ready =
+    complete && [order, from, to].every((value) => visible.test(value))
+  const showSku = rows.some((r) => visible.test(r.sku))
   const columns = showSku
     ? (["item", "sku", "quantity"] as const)
     : (["item", "quantity"] as const)
@@ -74,7 +72,7 @@ export default function PackingSlip({
         <div>
           {(["order", "parcel"] as const).map(
             (k) =>
-              draft[k].trim() && (
+              visible.test(draft[k]) && (
                 <p key={k}>
                   {m[k]} <bdi className="font-semibold">{draft[k]}</bdi>
                 </p>
@@ -109,7 +107,7 @@ export default function PackingSlip({
                 <td key={k} className="pe-2 last:pe-0 last:text-end">
                   <bdi>
                     {k === "quantity"
-                      ? r.item.trim() && quantities[i]
+                      ? visible.test(r.item) && quantities[i]
                         ? fmt.format(quantities[i]!)
                         : "—"
                       : r[k].trim() || "—"}
@@ -124,7 +122,7 @@ export default function PackingSlip({
         {m.total}{" "}
         {complete ? fmt.format(quantities.reduce((a, b) => a + b, 0n)) : "—"}
       </p>
-      {draft.notes.trim() && (
+      {visible.test(draft.notes) && (
         <div>
           <p className="font-medium">{m.notes}</p>
           <p className="whitespace-pre-wrap" dir="auto">

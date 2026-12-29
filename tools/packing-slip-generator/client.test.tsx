@@ -130,3 +130,26 @@ test("totals whole units exactly and keeps a blank row out of print", () => {
   })
   expect(print.disabled).toBe(false)
 })
+
+test("ignores invisible-only fields without altering names that use joiners", () => {
+  const { print } = open()
+  const invisible = " \u200b\u200f\u2066\u2069 "
+  const edit = (el: HTMLElement, value: string) =>
+    fireEvent.change(el, { target: { value } })
+  for (const el of [
+    screen.getByLabelText(m.order),
+    screen.getByLabelText(m.from),
+    screen.getByLabelText(m.to),
+    screen.getByRole("textbox", { name: "Item 1" }),
+  ]) {
+    edit(el, invisible)
+    expect(print.disabled).toBe(true)
+    expect(document.querySelector(".slip-print")?.textContent).toBe(m.hint)
+    edit(el, "نام\u200cخانوادگی")
+  }
+  for (const sku of screen.getAllByLabelText(/^SKU/)) edit(sku, invisible)
+  expect(print.disabled).toBe(false)
+  const slip = document.querySelector(".slip-print")!
+  expect(slip.querySelectorAll("th")).toHaveLength(2)
+  expect(slip.textContent).toContain("نام\u200cخانوادگی")
+})
