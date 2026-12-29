@@ -62,3 +62,16 @@ it("keeps U unchanged when insulation is split into two layers", () => {
   const split = calculate([half, { ...half, id: 2 }, masonry], "de")
   expect(split.result).toEqual(whole.result)
 })
+
+it("rounds an exact midpoint consistently when a layer is split into thirds", () => {
+  const layer = (thickness: string, id: number) => ({
+    id,
+    thickness,
+    conductivity: "0.768",
+  })
+  const whole = calculate([layer("30", 0)], "en")
+  const split = calculate(["10", "10", "10"].map(layer), "en")
+  // 0.17 + 30 / 768 = 0.2090625
+  expect(whole.result?.total).toBe("0.209063")
+  expect(split.result).toEqual(whole.result)
+})

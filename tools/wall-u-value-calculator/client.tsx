@@ -1,4 +1,4 @@
-import { useState, useEffect, useId, useRef } from "react"
+import { useState, useEffect, useId } from "react"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
@@ -26,7 +26,6 @@ export default function WallUValueCalculator({
   useEffect(() => setReady(true), [])
   const [layers, setLayers] = useState(() => example(lang))
   const [editing, setEditing] = useState<string>()
-  const next = useRef(2)
   const { rows, inside, outside, result } = calculate(layers, lang)
   const empty = layers.every(
     (l) => !l.thickness.trim() && !l.conductivity.trim()
@@ -172,7 +171,7 @@ export default function WallUValueCalculator({
           variant="outline"
           className={action}
           onClick={() => {
-            const row = { id: next.current++, ...blank }
+            const row = { id: layers.at(-1)!.id + 1, ...blank }
             setLayers([...layers, row])
             focus(row)
           }}
