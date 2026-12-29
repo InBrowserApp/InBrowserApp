@@ -4,7 +4,7 @@
   "price": "Share price",
   "book": "Book value per share",
   "equity": "Common equity",
-  "shares": "Common shares outstanding",
+  "shares": "Common shares outstanding at period end",
   "hint": "Use the same currency and date for both amounts.",
   "scale": "Use the same date and currency. Enter equity and shares on the same scale, for example both in millions.",
   "invalid": "Use up to 15 digits without thousands separators.",

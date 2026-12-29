@@ -4,7 +4,7 @@
   "price": "Aktienkurs",
   "book": "Buchwert je Aktie",
   "equity": "Eigenkapital der Stammaktionäre",
-  "shares": "Ausstehende Stammaktien",
+  "shares": "Ausstehende Stammaktien am Stichtag",
   "hint": "Verwende für beide Beträge dieselbe Währung und denselben Stichtag.",
   "scale": "Verwende denselben Stichtag und dieselbe Währung. Gib Eigenkapital und Aktienzahl in derselben Größenordnung ein, zum Beispiel beide in Millionen.",
   "invalid": "Gib höchstens 15 Ziffern ohne Tausendertrennzeichen ein.",

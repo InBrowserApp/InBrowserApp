@@ -4,7 +4,7 @@
   "price": "Prezzo dell’azione",
   "book": "Valore contabile per azione",
   "equity": "Patrimonio netto attribuibile agli azionisti ordinari",
-  "shares": "Azioni ordinarie in circolazione",
+  "shares": "Azioni ordinarie in circolazione a fine periodo",
   "hint": "Usa la stessa valuta e la stessa data per entrambi gli importi.",
   "scale": "Usa la stessa data e valuta. Inserisci patrimonio e azioni nella stessa scala, ad esempio entrambi in milioni.",
   "invalid": "Inserisci fino a 15 cifre senza separatori delle migliaia.",

@@ -4,7 +4,7 @@
   "price": "Aktiekurs",
   "book": "Bokfört värde per aktie",
   "equity": "Eget kapital för stamaktieägare",
-  "shares": "Utestående stamaktier",
+  "shares": "Utestående stamaktier vid periodens slut",
   "hint": "Använd samma valuta och datum för båda beloppen.",
   "scale": "Använd samma datum och valuta. Ange eget kapital och aktier i samma skala, till exempel båda i miljoner.",
   "invalid": "Ange högst 15 siffror utan tusentalsavgränsare.",

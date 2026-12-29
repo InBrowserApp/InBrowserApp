@@ -100,14 +100,8 @@ export default function PriceToBookCalculator({
           ))}
         </div>
         {field("price")}
-        {share ? (
-          field("book")
-        ) : (
-          <>
-            {field("equity")}
-            {field("shares")}
-          </>
-        )}
+        {field(share ? "book" : "equity")}
+        {!share && field("shares")}
         <p id={id + "hint"} className="text-sm text-muted-foreground">
           {share ? m.hint : m.scale}
         </p>

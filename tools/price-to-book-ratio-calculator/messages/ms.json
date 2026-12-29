@@ -4,7 +4,7 @@
   "price": "Harga saham",
   "book": "Nilai buku sesaham",
   "equity": "Ekuiti pemegang saham biasa",
-  "shares": "Saham biasa beredar",
+  "shares": "Saham biasa dalam edaran pada akhir tempoh",
   "hint": "Gunakan mata wang dan tarikh yang sama bagi kedua-dua amaun.",
   "scale": "Gunakan tarikh dan mata wang yang sama. Masukkan ekuiti dan saham pada skala yang sama, contohnya kedua-duanya dalam juta.",
   "invalid": "Masukkan maksimum 15 digit tanpa pemisah ribu.",

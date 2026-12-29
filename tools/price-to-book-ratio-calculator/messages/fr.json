@@ -4,7 +4,7 @@
   "price": "Cours de l’action",
   "book": "Valeur comptable par action",
   "equity": "Capitaux propres des actionnaires ordinaires",
-  "shares": "Actions ordinaires en circulation",
+  "shares": "Actions ordinaires en circulation à la clôture",
   "hint": "Utilisez la même devise et la même date pour les deux montants.",
   "scale": "Utilisez la même date et la même devise. Saisissez les capitaux propres et le nombre d’actions à la même échelle, par exemple en millions.",
   "invalid": "Saisissez au maximum 15 chiffres sans séparateur de milliers.",

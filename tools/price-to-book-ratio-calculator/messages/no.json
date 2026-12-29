@@ -4,7 +4,7 @@
   "price": "Aksjekurs",
   "book": "Bokført verdi per aksje",
   "equity": "Egenkapital for ordinære aksjonærer",
-  "shares": "Utestående ordinære aksjer",
+  "shares": "Utestående ordinære aksjer ved periodens slutt",
   "hint": "Bruk samme valuta og dato for begge beløpene.",
   "scale": "Bruk samme dato og valuta. Oppgi egenkapital og aksjer i samme skala, for eksempel begge i millioner.",
   "invalid": "Skriv inn opptil 15 sifre uten tusenskilletegn.",

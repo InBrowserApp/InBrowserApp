@@ -4,7 +4,7 @@
   "price": "Giá cổ phiếu",
   "book": "Giá trị sổ sách mỗi cổ phiếu",
   "equity": "Vốn chủ sở hữu thuộc về cổ đông phổ thông",
-  "shares": "Số cổ phiếu phổ thông đang lưu hành",
+  "shares": "Số cổ phiếu phổ thông đang lưu hành cuối kỳ",
   "hint": "Dùng cùng đơn vị tiền tệ và ngày cho hai giá trị.",
   "scale": "Dùng cùng ngày và đơn vị tiền tệ. Nhập vốn và số cổ phiếu theo cùng quy mô, ví dụ đều tính bằng triệu.",
   "invalid": "Nhập tối đa 15 chữ số, không dùng dấu phân cách hàng nghìn.",
