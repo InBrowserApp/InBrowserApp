@@ -401,6 +401,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "credit-card-minimum-payment-calculator": () =>
     import("@tool/credit-card-minimum-payment-calculator/page"),
   "credit-card-validator": () => import("@tool/credit-card-validator/page"),
+  "credit-utilization-calculator": () =>
+    import("@tool/credit-utilization-calculator/page"),
   "cricket-run-rate-calculator": () =>
     import("@tool/cricket-run-rate-calculator/page"),
   "critical-path-calculator": () =>

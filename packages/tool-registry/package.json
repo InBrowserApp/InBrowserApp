@@ -305,6 +305,7 @@
     "@tool/create-fillable-pdf": "workspace:*",
     "@tool/credit-card-minimum-payment-calculator": "workspace:*",
     "@tool/credit-card-validator": "workspace:*",
+    "@tool/credit-utilization-calculator": "workspace:*",
     "@tool/cricket-run-rate-calculator": "workspace:*",
     "@tool/critical-path-calculator": "workspace:*",
     "@tool/critical-swim-speed-calculator": "workspace:*",

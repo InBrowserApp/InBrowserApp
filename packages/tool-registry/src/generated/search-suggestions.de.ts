@@ -1493,6 +1493,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "credit-card-validator",
   },
   {
+    category: "finance",
+    name: "Kreditkartenauslastung berechnen",
+    slug: "credit-utilization-calculator",
+  },
+  {
     category: "games",
     name: "Run-Rate-Rechner für Cricket",
     slug: "cricket-run-rate-calculator",

@@ -1,0 +1,99 @@
+import {
+  cleanup,
+  fireEvent,
+  render,
+  screen,
+  waitFor,
+} from "@testing-library/react"
+import { afterEach, expect, it, vi } from "vitest"
+import CreditUtilizationCalculator from "./client"
+import { calculate, example } from "./core/utilization"
+import m from "./messages/en.json"
+
+afterEach(() => {
+  cleanup()
+  vi.unstubAllGlobals()
+})
+
+it("weights by limit and rounds a payment up to the nearest cent", () => {
+  expect(calculate(example, "20", "en").total).toEqual({
+    balance: 50000n,
+    limit: 200000n,
+    rate: 2000n,
+    payment: 10000n,
+  })
+  expect(
+    calculate([{ balance: "1,00", limit: "3,33" }], "30", "de").total?.payment
+  ).toBe(1n)
+  expect(
+    calculate([{ balance: "１００", limit: "１，０００" }], "20", "ja").total
+      ?.payment
+  ).toBe(0n)
+  expect(
+    calculate([{ balance: "١٢", limit: "١٠" }], "100", "ar").total?.payment
+  ).toBe(200n)
+  expect(calculate(example, "bad", "en").targetError).toBe(true)
+})
+
+const click = (name: string) =>
+  fireEvent.click(screen.getByRole("button", { name }))
+const field = (label: string, i = 0) => screen.getAllByLabelText(label)[i]!
+const change = (label: string, value: string, i = 0) =>
+  fireEvent.change(field(label, i), { target: { value } })
+
+it("shows each ratio, copies the combined target and discards incomplete totals", async () => {
+  const writeText = vi.fn().mockResolvedValue(undefined)
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<CreditUtilizationCalculator lang="en" messages={m} />)
+  expect(screen.getByText(m.empty)).toBeTruthy()
+  click(m.example)
+  expect(screen.getByText("80%")).toBeTruthy()
+  expect(screen.getByText("6.67%")).toBeTruthy()
+  expect(screen.getByText("25%")).toBeTruthy()
+  click(m.copy)
+  expect(writeText.mock.calls[0]?.[0]).toContain(
+    "Payment to reach target · 100.00"
+  )
+  change(m.target, "101")
+  expect(screen.getByText(m.targetError)).toBeTruthy()
+  expect(screen.queryByText(m.payment)).toBeNull()
+  change(m.target, "25")
+  expect(screen.getByText(m.met)).toBeTruthy()
+  change(m.target, "")
+  expect(screen.queryByText(m.met)).toBeNull()
+  click(m.add)
+  await waitFor(() => expect(document.activeElement).toBe(field(m.balance, 2)))
+  expect(screen.getByText(m.empty)).toBeTruthy()
+  change(m.balance, "-1", 2)
+  change(m.limit, "0", 2)
+  expect(screen.getByText(m.limitError)).toBeTruthy()
+  expect(screen.getByText(m.balanceError)).toBeTruthy()
+  click("Remove Card 3")
+  expect(screen.getByText("25%")).toBeTruthy()
+  click(m.clear)
+  expect(screen.getByText(m.empty)).toBeTruthy()
+  await waitFor(() => expect(document.activeElement).toBe(field(m.balance)))
+})
+
+it("distinguishes tiny positive utilization from zero and isolates RTL amounts", () => {
+  const writeText = vi.fn().mockResolvedValue(undefined)
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<CreditUtilizationCalculator lang="he" messages={m} />)
+  change(m.balance, "0")
+  change(m.limit, "1000")
+  expect(screen.getByRole("status").textContent).toContain("0%")
+  change(m.balance, "0.01")
+  click(m.copy)
+  expect(writeText.mock.calls[0]?.[0]).toContain("\u2066<0.01%\u2069")
+})
+
+it("keeps the exact percentage when a balance exceeds the limit", () => {
+  render(<CreditUtilizationCalculator lang="en" messages={m} />)
+  change(m.balance, "999999999999.99")
+  change(m.limit, "0.01")
+  expect(screen.getByRole("status").textContent).toContain(
+    "9,999,999,999,999,900%"
+  )
+  change(m.target, "100")
+  expect(screen.getByText("999,999,999,999.98")).toBeTruthy()
+})

@@ -40321,6 +40321,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["iban-validator", "bic-swift-validator"],
   },
   {
+    slug: "credit-utilization-calculator",
+    category: "finance",
+    icon: "credit-card",
+    tags: [
+      "credit utilization ratio",
+      "credit card utilization",
+      "credit utilisation",
+      "revolving credit",
+      "balance to limit ratio",
+      "credit limit",
+      "pay down balance",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نسبة استخدام الائتمان",
+        description:
+          "احسب نسبة استخدام الائتمان لكل بطاقة ولجميع البطاقات، والمبلغ اللازم سداده للوصول إلى النسبة المستهدفة.",
+      },
+      de: {
+        name: "Kreditkartenauslastung berechnen",
+        description:
+          "Berechnen Sie die Auslastung jeder Kreditkarte und aller Karten zusammen und den nötigen Betrag für Ihren Zielwert.",
+      },
+      en: {
+        name: "Credit Utilization Calculator",
+        description:
+          "Calculate credit utilization for each card and across all cards. See how much to pay down to reach your target percentage using balances and credit limits.",
+      },
+      es: {
+        name: "Calculadora de utilización de crédito",
+        description:
+          "Calcula el uso del crédito de cada tarjeta y del conjunto, y cuánto pagar para alcanzar tu objetivo.",
+      },
+      fr: {
+        name: "Calculateur du taux d’utilisation du crédit",
+        description:
+          "Calculez le taux d’utilisation de chaque carte et de l’ensemble, ainsi que le paiement nécessaire pour atteindre votre objectif.",
+      },
+      he: {
+        name: "מחשבון שיעור ניצול אשראי",
+        description:
+          "חשבו את שיעור ניצול האשראי בכל כרטיס ובכל הכרטיסים יחד, ואת התשלום הדרוש להגעה ליעד.",
+      },
+      hi: {
+        name: "क्रेडिट उपयोग अनुपात कैलकुलेटर",
+        description:
+          "हर कार्ड और सभी कार्डों का कुल क्रेडिट उपयोग जानें और लक्ष्य प्रतिशत तक पहुँचने के लिए आवश्यक भुगतान की गणना करें।",
+      },
+      id: {
+        name: "Kalkulator Rasio Penggunaan Kredit",
+        description:
+          "Hitung rasio penggunaan setiap kartu dan seluruh kartu, serta pembayaran untuk mencapai persentase target.",
+      },
+      it: {
+        name: "Calcolatore utilizzo del credito",
+        description:
+          "Calcola l’utilizzo del credito per ogni carta e complessivo e quanto pagare per raggiungere il tuo obiettivo.",
+      },
+      ja: {
+        name: "クレジットカード利用率計算機",
+        description:
+          "各カードと全カード合計の利用率を計算し、目標の割合まで残高を減らすための返済額を確認します。",
+      },
+      ko: {
+        name: "신용카드 한도 사용률 계산기",
+        description:
+          "카드별 및 전체 한도 사용률을 계산하고 목표 비율에 도달하기 위해 갚을 금액을 확인합니다.",
+      },
+      ms: {
+        name: "Kalkulator Nisbah Penggunaan Kredit",
+        description:
+          "Kira penggunaan kredit bagi setiap kad dan semua kad, serta jumlah bayaran untuk mencapai peratus sasaran.",
+      },
+      nl: {
+        name: "Calculator kredietbenutting",
+        description:
+          "Bereken de kredietbenutting per kaart en voor alle kaarten samen en hoeveel je moet aflossen voor je doel.",
+      },
+      no: {
+        name: "Kalkulator for kredittutnyttelse",
+        description:
+          "Beregn kredittutnyttelsen for hvert kort og samlet, og hvor mye du må betale for å nå målet.",
+      },
+      pl: {
+        name: "Kalkulator wykorzystania limitu kredytowego",
+        description:
+          "Oblicz wykorzystanie limitu każdej karty i wszystkich kart oraz kwotę spłaty potrzebną do osiągnięcia celu.",
+      },
+      pt: {
+        name: "Calculadora de utilização de crédito",
+        description:
+          "Calcule a utilização de crédito por cartão e no conjunto e quanto pagar para atingir a percentagem desejada.",
+      },
+      ru: {
+        name: "Калькулятор использования кредитного лимита",
+        description:
+          "Рассчитайте использование лимита по каждой карте и в целом, а также платёж для достижения цели.",
+      },
+      sv: {
+        name: "Kalkylator för kreditutnyttjande",
+        description:
+          "Beräkna kreditutnyttjandet per kort och totalt samt hur mycket du behöver betala för att nå ditt mål.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราการใช้วงเงินเครดิต",
+        description:
+          "คำนวณอัตราการใช้วงเงินของแต่ละบัตรและทุกบัตรรวมกัน พร้อมยอดที่ต้องชำระเพื่อให้ถึงเป้าหมาย",
+      },
+      tr: {
+        name: "Kredi Kartı Limit Kullanım Oranı Hesaplama",
+        description:
+          "Her kartın ve tüm kartların limit kullanım oranını ve hedefe ulaşmak için ödemeniz gereken tutarı hesaplayın.",
+      },
+      vi: {
+        name: "Công cụ tính tỷ lệ sử dụng tín dụng",
+        description:
+          "Tính tỷ lệ sử dụng của từng thẻ và tất cả các thẻ, cùng số tiền cần trả để đạt tỷ lệ mục tiêu.",
+      },
+      "zh-CN": {
+        name: "信用卡额度使用率计算器",
+        description:
+          "计算每张信用卡及所有卡的额度使用率，并根据余额和信用额度计算达到目标百分比需偿还的金额。",
+      },
+      "zh-TW": {
+        name: "信用卡額度使用率計算機",
+        description:
+          "計算每張信用卡及所有卡片的額度使用率，並依餘額與信用額度算出達到目標百分比需償還的金額。",
+      },
+    },
+    relatedTools: [
+      "credit-card-minimum-payment-calculator",
+      "debt-payoff-calculator",
+      "balance-transfer-calculator",
+      "debt-to-income-ratio-calculator",
+    ],
+  },
+  {
     slug: "cricket-run-rate-calculator",
     category: "games",
     icon: "gauge",
@@ -262679,6 +262816,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["financial-identifiers"],
     relatedTools: ["iban-validator", "bic-swift-validator"],
+  },
+  "credit-utilization-calculator": {
+    slug: "credit-utilization-calculator",
+    category: "finance",
+    icon: "credit-card",
+    tags: [
+      "credit utilization ratio",
+      "credit card utilization",
+      "credit utilisation",
+      "revolving credit",
+      "balance to limit ratio",
+      "credit limit",
+      "pay down balance",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نسبة استخدام الائتمان",
+        description:
+          "احسب نسبة استخدام الائتمان لكل بطاقة ولجميع البطاقات، والمبلغ اللازم سداده للوصول إلى النسبة المستهدفة.",
+      },
+      de: {
+        name: "Kreditkartenauslastung berechnen",
+        description:
+          "Berechnen Sie die Auslastung jeder Kreditkarte und aller Karten zusammen und den nötigen Betrag für Ihren Zielwert.",
+      },
+      en: {
+        name: "Credit Utilization Calculator",
+        description:
+          "Calculate credit utilization for each card and across all cards. See how much to pay down to reach your target percentage using balances and credit limits.",
+      },
+      es: {
+        name: "Calculadora de utilización de crédito",
+        description:
+          "Calcula el uso del crédito de cada tarjeta y del conjunto, y cuánto pagar para alcanzar tu objetivo.",
+      },
+      fr: {
+        name: "Calculateur du taux d’utilisation du crédit",
+        description:
+          "Calculez le taux d’utilisation de chaque carte et de l’ensemble, ainsi que le paiement nécessaire pour atteindre votre objectif.",
+      },
+      he: {
+        name: "מחשבון שיעור ניצול אשראי",
+        description:
+          "חשבו את שיעור ניצול האשראי בכל כרטיס ובכל הכרטיסים יחד, ואת התשלום הדרוש להגעה ליעד.",
+      },
+      hi: {
+        name: "क्रेडिट उपयोग अनुपात कैलकुलेटर",
+        description:
+          "हर कार्ड और सभी कार्डों का कुल क्रेडिट उपयोग जानें और लक्ष्य प्रतिशत तक पहुँचने के लिए आवश्यक भुगतान की गणना करें।",
+      },
+      id: {
+        name: "Kalkulator Rasio Penggunaan Kredit",
+        description:
+          "Hitung rasio penggunaan setiap kartu dan seluruh kartu, serta pembayaran untuk mencapai persentase target.",
+      },
+      it: {
+        name: "Calcolatore utilizzo del credito",
+        description:
+          "Calcola l’utilizzo del credito per ogni carta e complessivo e quanto pagare per raggiungere il tuo obiettivo.",
+      },
+      ja: {
+        name: "クレジットカード利用率計算機",
+        description:
+          "各カードと全カード合計の利用率を計算し、目標の割合まで残高を減らすための返済額を確認します。",
+      },
+      ko: {
+        name: "신용카드 한도 사용률 계산기",
+        description:
+          "카드별 및 전체 한도 사용률을 계산하고 목표 비율에 도달하기 위해 갚을 금액을 확인합니다.",
+      },
+      ms: {
+        name: "Kalkulator Nisbah Penggunaan Kredit",
+        description:
+          "Kira penggunaan kredit bagi setiap kad dan semua kad, serta jumlah bayaran untuk mencapai peratus sasaran.",
+      },
+      nl: {
+        name: "Calculator kredietbenutting",
+        description:
+          "Bereken de kredietbenutting per kaart en voor alle kaarten samen en hoeveel je moet aflossen voor je doel.",
+      },
+      no: {
+        name: "Kalkulator for kredittutnyttelse",
+        description:
+          "Beregn kredittutnyttelsen for hvert kort og samlet, og hvor mye du må betale for å nå målet.",
+      },
+      pl: {
+        name: "Kalkulator wykorzystania limitu kredytowego",
+        description:
+          "Oblicz wykorzystanie limitu każdej karty i wszystkich kart oraz kwotę spłaty potrzebną do osiągnięcia celu.",
+      },
+      pt: {
+        name: "Calculadora de utilização de crédito",
+        description:
+          "Calcule a utilização de crédito por cartão e no conjunto e quanto pagar para atingir a percentagem desejada.",
+      },
+      ru: {
+        name: "Калькулятор использования кредитного лимита",
+        description:
+          "Рассчитайте использование лимита по каждой карте и в целом, а также платёж для достижения цели.",
+      },
+      sv: {
+        name: "Kalkylator för kreditutnyttjande",
+        description:
+          "Beräkna kreditutnyttjandet per kort och totalt samt hur mycket du behöver betala för att nå ditt mål.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราการใช้วงเงินเครดิต",
+        description:
+          "คำนวณอัตราการใช้วงเงินของแต่ละบัตรและทุกบัตรรวมกัน พร้อมยอดที่ต้องชำระเพื่อให้ถึงเป้าหมาย",
+      },
+      tr: {
+        name: "Kredi Kartı Limit Kullanım Oranı Hesaplama",
+        description:
+          "Her kartın ve tüm kartların limit kullanım oranını ve hedefe ulaşmak için ödemeniz gereken tutarı hesaplayın.",
+      },
+      vi: {
+        name: "Công cụ tính tỷ lệ sử dụng tín dụng",
+        description:
+          "Tính tỷ lệ sử dụng của từng thẻ và tất cả các thẻ, cùng số tiền cần trả để đạt tỷ lệ mục tiêu.",
+      },
+      "zh-CN": {
+        name: "信用卡额度使用率计算器",
+        description:
+          "计算每张信用卡及所有卡的额度使用率，并根据余额和信用额度计算达到目标百分比需偿还的金额。",
+      },
+      "zh-TW": {
+        name: "信用卡額度使用率計算機",
+        description:
+          "計算每張信用卡及所有卡片的額度使用率，並依餘額與信用額度算出達到目標百分比需償還的金額。",
+      },
+    },
+    relatedTools: [
+      "credit-card-minimum-payment-calculator",
+      "debt-payoff-calculator",
+      "balance-transfer-calculator",
+      "debt-to-income-ratio-calculator",
+    ],
   },
   "cricket-run-rate-calculator": {
     slug: "cricket-run-rate-calculator",

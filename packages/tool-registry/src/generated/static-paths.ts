@@ -27418,6 +27418,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "credit-utilization-calculator",
+    language: "ar",
+  },
+  {
+    slug: "credit-utilization-calculator",
+    language: "de",
+  },
+  {
+    slug: "credit-utilization-calculator",
+    language: "en",
+  },
+  {
+    slug: "credit-utilization-calculator",
+    language: "es",
+  },
+  {
+    slug: "credit-utilization-calculator",
+    language: "fr",
+  },
+  {
+    slug: "credit-utilization-calculator",
+    language: "he",
+  },
+  {
+    slug: "credit-utilization-calculator",
+    language: "hi",
+  },
+  {
+    slug: "credit-utilization-calculator",
+    language: "id",
+  },
+  {
+    slug: "credit-utilization-calculator",
+    language: "it",
+  },
+  {
+    slug: "credit-utilization-calculator",
+    language: "ja",
+  },
+  {
+    slug: "credit-utilization-calculator",
+    language: "ko",
+  },
+  {
+    slug: "credit-utilization-calculator",
+    language: "ms",
+  },
+  {
+    slug: "credit-utilization-calculator",
+    language: "nl",
+  },
+  {
+    slug: "credit-utilization-calculator",
+    language: "no",
+  },
+  {
+    slug: "credit-utilization-calculator",
+    language: "pl",
+  },
+  {
+    slug: "credit-utilization-calculator",
+    language: "pt",
+  },
+  {
+    slug: "credit-utilization-calculator",
+    language: "ru",
+  },
+  {
+    slug: "credit-utilization-calculator",
+    language: "sv",
+  },
+  {
+    slug: "credit-utilization-calculator",
+    language: "th",
+  },
+  {
+    slug: "credit-utilization-calculator",
+    language: "tr",
+  },
+  {
+    slug: "credit-utilization-calculator",
+    language: "vi",
+  },
+  {
+    slug: "credit-utilization-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "credit-utilization-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "cricket-run-rate-calculator",
     language: "ar",
   },
