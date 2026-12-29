@@ -54,7 +54,7 @@ export default function FrictionCalculator({
     ? (target === "friction" ? "" : m[kind] + " · ") +
       label(target) +
       " = " +
-      answer
+      (lang === "ar" || lang === "he" ? "\u2066" + answer + "\u2069" : answer)
     : ""
   function unit(key: Field) {
     if (key === "coefficient") return null
@@ -125,7 +125,12 @@ export default function FrictionCalculator({
                   autoComplete="off"
                   required
                   value={input[k]}
-                  onChange={(e) => setInput({ ...input, [k]: e.target.value })}
+                  onChange={(e) =>
+                    setInput({
+                      ...input,
+                      [k]: e.target.value.replace(/\p{Bidi_Control}/gu, ""),
+                    })
+                  }
                   aria-invalid={!!issue}
                   aria-describedby={issue ? id + k + "error" : undefined}
                 />
@@ -189,7 +194,11 @@ export default function FrictionCalculator({
           <output
             dir="ltr"
             aria-label={label(target)}
-            className="min-w-0 text-3xl font-semibold tabular-nums"
+            className={
+              (result?.length ?? 0) > 9
+                ? "min-w-0 text-lg font-semibold tabular-nums sm:text-2xl"
+                : "min-w-0 text-3xl font-semibold tabular-nums"
+            }
           >
             {result ?? "—"}
             {answer && target !== "coefficient" && (
