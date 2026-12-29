@@ -89,6 +89,13 @@ it("keeps all 21 cards in print while paging through the preview", () => {
   expect(button(m.next).disabled).toBe(true)
   screen.getByText("Page 3 of 3")
   expect(pages()).toHaveLength(3)
+  fireEvent.click(screen.getByRole("checkbox", { name: m.labels }))
+  const preview = screen.getByRole("img")
+  expect(preview.querySelector("text")).toBeNull()
+  expect(preview.querySelectorAll("circle")).toHaveLength(
+    16 + 17 + 18 + 19 + 20
+  )
+  for (const page of pages()) expect(page.querySelector("text")).toBeNull()
   fireEvent.click(button(m.previous))
   change(m.content, "blank")
   change(m.content, "set")
