@@ -7839,7 +7839,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "U-verdi-kalkulator for vegg",
+    name: "U-verdikalkulator for yttervegg",
     slug: "wall-u-value-calculator",
   },
   {

@@ -7839,7 +7839,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "U-waarde calculator voor muren",
+    name: "U-waarde van een buitenmuur berekenen",
     slug: "wall-u-value-calculator",
   },
   {

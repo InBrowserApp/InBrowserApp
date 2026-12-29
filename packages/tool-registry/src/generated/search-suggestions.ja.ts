@@ -7839,7 +7839,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "壁のU値計算機",
+    name: "外壁の熱貫流率（U値）計算ツール",
     slug: "wall-u-value-calculator",
   },
   {

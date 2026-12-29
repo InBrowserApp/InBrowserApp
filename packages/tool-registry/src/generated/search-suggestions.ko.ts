@@ -7839,7 +7839,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "벽체 U값 계산기",
+    name: "외벽 열관류율 계산기",
     slug: "wall-u-value-calculator",
   },
   {

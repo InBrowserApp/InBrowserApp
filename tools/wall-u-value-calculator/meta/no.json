@@ -1,4 +1,4 @@
 {
-  "name": "U-verdi-kalkulator for vegg",
+  "name": "U-verdikalkulator for yttervegg",
   "description": "Beregn veggens U-verdi og samlede varmemotstand ut fra lagenes tykkelse og varmeledningsevne. Sammenlign isolasjonstykkelser og se R-verdien for hvert lag."
 }

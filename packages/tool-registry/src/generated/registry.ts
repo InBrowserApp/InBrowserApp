@@ -211400,14 +211400,14 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "Calcola la trasmittanza termica e la resistenza totale di una parete esterna. Inserisci spessori in mm e conducibilità per confrontare gli isolanti.",
       },
       ja: {
-        name: "壁のU値計算機",
+        name: "外壁の熱貫流率（U値）計算ツール",
         description:
-          "各層の厚さと熱伝導率から、壁のU値と総熱抵抗を計算。断熱材の厚さを比較し、各層のR値を確認できます。",
+          "外壁を構成する各層の厚さと熱伝導率から、熱貫流率（U値）と各層の熱抵抗を計算します。断熱材の厚さを変えて、壁全体の断熱性能を比較できます。",
       },
       ko: {
-        name: "벽체 U값 계산기",
+        name: "외벽 열관류율 계산기",
         description:
-          "각 층의 두께와 열전도율로 벽체의 U값과 총 열저항을 계산합니다. 단열재 두께를 비교하고 각 층의 R값을 확인하세요.",
+          "외벽을 구성하는 각 층의 두께와 열전도율로 열관류율(U값)과 총 열저항을 계산합니다. 단열재 두께를 바꿔 외벽의 단열 성능을 비교해 보세요.",
       },
       ms: {
         name: "Kalkulator Nilai U Dinding",
@@ -211415,12 +211415,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "Kira nilai U dan jumlah rintangan haba dinding daripada ketebalan dan kekonduksian haba lapisan. Bandingkan ketebalan penebat dan lihat nilai R setiap lapisan.",
       },
       nl: {
-        name: "U-waarde calculator voor muren",
+        name: "U-waarde van een buitenmuur berekenen",
         description:
           "Bereken de U-waarde en totale warmteweerstand van een muur op basis van de laagdikte en warmtegeleidingscoëfficiënt. Vergelijk isolatiediktes en bekijk de R-waarde van elke laag.",
       },
       no: {
-        name: "U-verdi-kalkulator for vegg",
+        name: "U-verdikalkulator for yttervegg",
         description:
           "Beregn veggens U-verdi og samlede varmemotstand ut fra lagenes tykkelse og varmeledningsevne. Sammenlign isolasjonstykkelser og se R-verdien for hvert lag.",
       },
@@ -432245,14 +432245,14 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "Calcola la trasmittanza termica e la resistenza totale di una parete esterna. Inserisci spessori in mm e conducibilità per confrontare gli isolanti.",
       },
       ja: {
-        name: "壁のU値計算機",
+        name: "外壁の熱貫流率（U値）計算ツール",
         description:
-          "各層の厚さと熱伝導率から、壁のU値と総熱抵抗を計算。断熱材の厚さを比較し、各層のR値を確認できます。",
+          "外壁を構成する各層の厚さと熱伝導率から、熱貫流率（U値）と各層の熱抵抗を計算します。断熱材の厚さを変えて、壁全体の断熱性能を比較できます。",
       },
       ko: {
-        name: "벽체 U값 계산기",
+        name: "외벽 열관류율 계산기",
         description:
-          "각 층의 두께와 열전도율로 벽체의 U값과 총 열저항을 계산합니다. 단열재 두께를 비교하고 각 층의 R값을 확인하세요.",
+          "외벽을 구성하는 각 층의 두께와 열전도율로 열관류율(U값)과 총 열저항을 계산합니다. 단열재 두께를 바꿔 외벽의 단열 성능을 비교해 보세요.",
       },
       ms: {
         name: "Kalkulator Nilai U Dinding",
@@ -432260,12 +432260,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "Kira nilai U dan jumlah rintangan haba dinding daripada ketebalan dan kekonduksian haba lapisan. Bandingkan ketebalan penebat dan lihat nilai R setiap lapisan.",
       },
       nl: {
-        name: "U-waarde calculator voor muren",
+        name: "U-waarde van een buitenmuur berekenen",
         description:
           "Bereken de U-waarde en totale warmteweerstand van een muur op basis van de laagdikte en warmtegeleidingscoëfficiënt. Vergelijk isolatiediktes en bekijk de R-waarde van elke laag.",
       },
       no: {
-        name: "U-verdi-kalkulator for vegg",
+        name: "U-verdikalkulator for yttervegg",
         description:
           "Beregn veggens U-verdi og samlede varmemotstand ut fra lagenes tykkelse og varmeledningsevne. Sammenlign isolasjonstykkelser og se R-verdien for hvert lag.",
       },

@@ -13,9 +13,11 @@ Deel de dikte in meters door de warmtegeleidingscoëfficiënt voor de warmteweer
 
 Een hogere R en een lagere U wijzen op betere isolatie. Dit zijn metrische R-waarden. Voer geen Amerikaanse R-waarde voor isolatie in bij de warmtegeleidingscoëfficiënt.
 
+De **Rc-waarde** van de constructie sluit de overgangsweerstanden aan beide zijden uit. In dit voorbeeld is de som van de laagweerstanden 2,70 m²·K/W. Voor de U-waarde gebruikt u de totale weerstand van 2,87 m²·K/W.
+
 ## Wanneer is deze schatting nuttig?
 
-Gebruik haar om doorlopende homogene lagen onder stationaire omstandigheden te vergelijken. Stijlen, bevestigingen en aansluitingen vormen andere warmteroutes. Luchtspouwen vereisen afzonderlijke weerstandswaarden en vocht kan de warmtegeleiding veranderen. Dit model toont geen naleving van bouwvoorschriften aan en voorspelt geen condensatie.
+Gebruik deze schatting om doorlopende homogene lagen onder stationaire omstandigheden te vergelijken. Stijlen, bevestigingen en aansluitingen vormen andere warmteroutes. Luchtspouwen vereisen afzonderlijke weerstandswaarden en vocht kan de warmtegeleiding veranderen. Dit model toont geen naleving van bouwvoorschriften aan en voorspelt geen condensatie.
 
 Gebruik voor materiaalhoeveelheden de [baksteencalculator](../brick-calculator/) of de [gipsplaatcalculator](../drywall-calculator/).
 
