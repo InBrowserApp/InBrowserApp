@@ -1,6 +1,6 @@
 ## Cara mengira pendapatan sesaham asas
 
-Gunakan untung atau rugi yang boleh diagihkan kepada syarikat induk bagi tempoh pelaporan. Bagi struktur modal yang ringkas, tolak dividen saham keutamaan bagi tempoh tersebut, kemudian bahagi dengan purata wajaran bilangan saham biasa terbitan.
+Gunakan untung atau rugi yang boleh diatributkan kepada pemilik syarikat induk bagi tempoh pelaporan. Bagi struktur modal yang ringkas, tolak dividen saham keutamaan bagi tempoh tersebut, kemudian bahagi dengan purata wajaran bilangan saham biasa dalam edaran.
 
 **EPS asas = (pendapatan bersih − dividen saham keutamaan) ÷ purata wajaran saham biasa**
 
@@ -8,7 +8,7 @@ Jika penyata sudah menunjukkan pendapatan tersedia kepada pemegang saham biasa, 
 
 ## Bilangan saham yang manakah patut digunakan?
 
-Cari purata wajaran dalam nota EPS pada penyata kewangan. Jika 300,000 saham terbitan selama setengah tahun dan 500,000 selama setengah tahun lagi, puratanya ialah **400,000**, bukan 500,000 pada akhir tahun. Gunakan angka yang diselaraskan untuk pecahan saham jika berkenaan.
+Cari purata wajaran dalam nota EPS pada penyata kewangan. Jangan ambil kira saham perbendaharaan. Jika 300,000 saham dalam edaran selama setengah tahun dan 500,000 selama setengah tahun lagi, puratanya ialah **400,000**, bukan 500,000 pada akhir tahun. Gunakan angka yang diselaraskan untuk pecahan saham jika berkenaan.
 
 Dengan pendapatan bersih 1,200,000 dan dividen saham keutamaan 200,000, pendapatan tersedia kepada pemegang saham biasa ialah 1,000,000. Dibahagi dengan 400,000 saham, hasilnya **2.50 sesaham**. Input yang sama dalam juta ialah 1.2, 0.2 dan 0.4. Kerugian 50,000 bagi 100,000 saham tanpa dividen saham keutamaan menghasilkan **−0.50 sesaham**.
 

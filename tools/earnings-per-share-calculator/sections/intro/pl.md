@@ -8,7 +8,7 @@ Jeśli podano już zysk przypadający akcjonariuszom zwykłym, wpisz go jako zys
 
 ## Jaką liczbę akcji przyjąć?
 
-Średnią ważoną znajdziesz w nocie o zysku na akcję w sprawozdaniu finansowym. Jeśli przez pół roku było 300 000 akcji, a przez drugie pół 500 000, średnia wynosi **400 000**, a nie 500 000 na koniec roku. W stosownych przypadkach użyj danych skorygowanych o podziały akcji.
+Średnią ważoną znajdziesz w nocie o zysku na akcję w sprawozdaniu finansowym. Pomiń akcje własne spółki. Jeśli przez pół roku było 300 000 akcji, a przez drugie pół 500 000, średnia wynosi **400 000**, a nie 500 000 na koniec roku. W stosownych przypadkach użyj danych skorygowanych o podziały akcji.
 
 Przy zysku netto 1 200 000 i dywidendach uprzywilejowanych 200 000 akcjonariuszom zwykłym przypada 1 000 000. Po podzieleniu przez 400 000 akcji otrzymujemy **2,50 na akcję**. W milionach te same wartości to 1,2, 0,2 i 0,4. Strata 50 000 przy 100 000 akcji bez dywidend uprzywilejowanych daje **−0,50 na akcję**.
 

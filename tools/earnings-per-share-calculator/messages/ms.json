@@ -1,7 +1,7 @@
 {
-  "income": "Untung atau rugi bersih yang boleh diagihkan kepada syarikat induk",
+  "income": "Untung atau rugi bersih yang boleh diatributkan kepada pemilik syarikat induk",
   "preferred": "Dividen saham keutamaan (pilihan)",
-  "shares": "Purata wajaran saham biasa terbitan",
+  "shares": "Purata wajaran bilangan saham biasa dalam edaran",
   "hint": "Gunakan tempoh dan skala yang sama untuk ketiga-tiga angka, contohnya juta. Kosongkan dividen jika sudah ditolak.",
   "invalid": "Masukkan sehingga 15 digit bererti tanpa pemisah ribu.",
   "tooLong": "Gunakan paling banyak 48 aksara.",
