@@ -1,0 +1,4 @@
+{
+  "name": "WhatsApp 채팅 CSV 변환기",
+  "description": "WhatsApp TXT 또는 ZIP 내보내기 파일을 Excel이나 Google 스프레드시트용 CSV로 변환합니다. 채팅을 업로드하지 않고 날짜, 시간, 보낸 사람과 메시지를 기기에서 미리 봅니다."
+}

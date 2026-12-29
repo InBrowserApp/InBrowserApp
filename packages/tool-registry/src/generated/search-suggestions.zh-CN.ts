@@ -8003,6 +8003,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wgs84-gcj02-converter",
   },
   {
+    category: "spreadsheet",
+    name: "WhatsApp 聊天记录转 CSV 转换器",
+    slug: "whatsapp-chat-to-csv-converter",
+  },
+  {
     category: "document",
     name: "WhatsApp 聊天记录查看器",
     slug: "whatsapp-chat-viewer",

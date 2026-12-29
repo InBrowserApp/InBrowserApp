@@ -5,8 +5,9 @@ import type { DateOrder } from "./transcript"
 
 type ImportError = "noTranscript" | "unrecognized"
 
-async function openExport(file: File, order: DateOrder) {
+async function openExport(file: File, order: DateOrder, maxBytes = Infinity) {
   if (!/\.zip$/iu.test(file.name) && file.type !== "application/zip") {
+    if (file.size > maxBytes) throw new RangeError()
     const chat = readTranscript(await file.text(), order)
     return chat.messages.length ? chat : ("unrecognized" satisfies ImportError)
   }
@@ -24,7 +25,8 @@ async function openExport(file: File, order: DateOrder) {
     const chatFile = transcripts.find(({ path }) =>
       /(?:^|\/)_chat\.txt$/iu.test(path)
     )
-    for (const { path } of chatFile ? [chatFile] : transcripts) {
+    for (const { path, size } of chatFile ? [chatFile] : transcripts) {
+      if (size > maxBytes) throw new RangeError()
       const chat = readTranscript(
         await (await archive.readEntry(path)).text(),
         order

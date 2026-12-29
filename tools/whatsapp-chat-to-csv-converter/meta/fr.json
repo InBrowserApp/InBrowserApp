@@ -1,0 +1,4 @@
+{
+  "name": "Convertisseur de discussion WhatsApp en CSV",
+  "description": "Convertissez un export WhatsApp TXT ou ZIP en CSV pour Excel ou Google Sheets. Prévisualisez les dates, heures, expéditeurs et messages localement, sans envoyer votre discussion."
+}

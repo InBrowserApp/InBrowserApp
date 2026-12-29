@@ -1,0 +1,4 @@
+{
+  "name": "WhatsAppチャットをCSVに変換",
+  "description": "WhatsAppからエクスポートしたTXTまたはZIPを、ExcelやGoogleスプレッドシート用のCSVに変換します。チャットをアップロードせず、日付、時刻、送信者、メッセージを端末内で確認できます。"
+}

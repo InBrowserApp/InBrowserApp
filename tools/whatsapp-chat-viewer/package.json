@@ -5,6 +5,8 @@
   "type": "module",
   "exports": {
     "./manifest": "./manifest.ts",
+    "./open-export": "./core/open-export.ts",
+    "./transcript": "./core/transcript.ts",
     "./page": "./index.astro"
   },
   "dependencies": {
