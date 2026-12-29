@@ -3,7 +3,8 @@ import { writeCsv } from "@workspace/record-csv"
 import { guardCsvDelimiters } from "@workspace/record-csv/preview"
 
 export type Result =
-  | { error: "large" | "error" | "empty" }
+  | { error: "large" | "error" }
+  | { error: "empty"; skipped: number }
   | { total: number; skipped: number; preview: string[][]; file: Blob }
 
 function text(value: unknown) {
@@ -151,7 +152,7 @@ export async function convert(files: File[]): Promise<Result> {
         if (batch.length === 1000) flush()
       }
     }
-    if (!total) return { error: "empty" }
+    if (!total) return { error: "empty", skipped }
     if (batch.length) flush()
     return {
       total,

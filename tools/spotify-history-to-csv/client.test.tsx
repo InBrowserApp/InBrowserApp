@@ -47,6 +47,10 @@ test("exports all rows and removes stale results when replaced", async () => {
   load("[]")
   expect(screen.queryByText(m.download)).toBeNull()
   await screen.findByText(m.empty)
+  load(JSON.stringify([null, { ...visit, msPlayed: -1 }]))
+  const error = await screen.findByRole("alert")
+  expect(error.textContent).toContain(m.skipped + " 2")
+  expect(screen.queryByText(m.download)).toBeNull()
   fireEvent.click(screen.getByText(m.clear))
   expect(document.activeElement).toBe(
     screen.getByRole("button", { name: m.chooseFile })

@@ -93,6 +93,11 @@ export default function SpotifyHistoryToCsv({
             ) : result && "error" in result ? (
               <p role="alert" className="text-destructive">
                 {m[result.error]}
+                {result.error === "empty" && result.skipped > 0 && (
+                  <span className="block">
+                    {m.skipped} <bdi>{num(result.skipped)}</bdi>
+                  </span>
+                )}
               </p>
             ) : (
               <p role="status">{m.busy}</p>

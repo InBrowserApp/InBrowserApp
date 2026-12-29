@@ -108,7 +108,7 @@ it("counts invalid dates and durations separately from zero plays", async () => 
     ]),
   ])
   expect(data).toMatchObject({ total: 1, skipped: 7 })
-  expect(await convert([file([])])).toEqual({ error: "empty" })
+  expect(await convert([file([])])).toEqual({ error: "empty", skipped: 0 })
   expect(await convert([file({})])).toEqual({ error: "error" })
 })
 it("limits only the preview and preserves records at a batch boundary", async () => {
