@@ -11,18 +11,15 @@ export type Messages = typeof english
 const action = "h-auto min-h-11 max-w-full whitespace-normal"
 const blank = Array<string>(22).fill("")
 
+// Only strip + before a checkbox so phone numbers like +44 123 survive.
+const itemPrefix =
+  /^(?:(?:[-*+•]\s+)?(?:\[[ xX]\](?:\s+|$)|[☐☑]\uFE0F?\s*)|[-*•]\s+)/u
+
 function readItems(text: string) {
   if (text.length > 100_000) return null
   const items = text
     .split("\n")
-    .map((line) =>
-      line
-        .trim()
-        .replace(
-          /^(?:(?:[-*+•]\s+)?(?:\[[ xX]\](?:\s+|$)|[☐☑]\uFE0F?\s*)|[-*•]\s+)/u,
-          ""
-        )
-    )
+    .map((line) => line.trim().replace(itemPrefix, ""))
     .filter(Boolean)
   if (items.length > 500) return null
   return items.length ? items : blank
