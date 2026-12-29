@@ -75,7 +75,9 @@ export async function convert(files: File[]): Promise<Result> {
   const zipped = files.length === 1 && /\.zip$/i.test(files[0]!.name)
   if (!zipped && !files.every((f) => /\.json$/i.test(f.name)))
     return { error: "error" }
-  const zip = zipped ? await openZipArchive(files[0]!) : undefined
+  const zip = zipped
+    ? await openZipArchive(files[0]!, "path", { checkCrc32: true })
+    : undefined
   try {
     const sources = []
     if (zip) {
