@@ -13,6 +13,7 @@ function open(lang = "en") {
   expect(print.disabled).toBe(true)
   fireEvent.click(button(m.example))
   expect(print.disabled).toBe(false)
+  expect(document.activeElement).toBe(screen.getByLabelText(m.order))
   return { button, print }
 }
 test("prints only this parcel and clears private details", () => {
@@ -25,7 +26,7 @@ test("prints only this parcel and clears private details", () => {
   fireEvent.click(print)
   expect(window.print).toHaveBeenCalledOnce()
   fireEvent.click(button(m.clear))
-  expect(document.querySelector(".slip-print")).toBeNull()
+  expect(document.querySelector(".slip-print")?.textContent).toBe(m.hint)
   expect(document.activeElement).toBe(screen.getByLabelText(m.order))
 })
 test("requires complete lines and supports localized whole units", () => {
@@ -43,6 +44,7 @@ test("requires complete lines and supports localized whole units", () => {
     fireEvent.change(qty, { target: { value } })
     expect(print.disabled).toBe(true)
     expect(screen.getByText(m.invalid)).toBeDefined()
+    expect(document.querySelector(".slip-print")?.textContent).toBe(m.hint)
   }
   fireEvent.change(qty, { target: { value: "٣" } })
   expect(print.disabled).toBe(false)
@@ -85,13 +87,16 @@ test("updates the printable slip when packing the next box of an order", () => {
   expect(slip.textContent).not.toContain("NB-01")
   edit(screen.getByLabelText(m.to), "  ")
   expect(print.disabled).toBe(true)
-  expect(document.querySelector(".slip-print")).toBeNull()
+  expect(document.querySelector(".slip-print")?.textContent).toBe(m.hint)
 })
 
 test("keeps keyboard focus near the removed item on a long slip", () => {
   const { button } = open()
   fireEvent.click(button(m.add))
-  const items = screen.getAllByLabelText(/^Item \d+$/)
+  const items = screen.getAllByRole("textbox", { name: /^Item \d+$/ })
+  expect(
+    screen.getByRole("group", { name: "Item 2" }).contains(items[1]!)
+  ).toBe(true)
   fireEvent.click(button("Remove item 2"))
   expect(document.activeElement).toBe(items[2])
   fireEvent.click(button("Remove item 2"))

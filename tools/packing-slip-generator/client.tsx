@@ -1,4 +1,4 @@
-import { useId, useState, useRef } from "react"
+import { useEffect, useId, useState, useRef } from "react"
 import { createPortal } from "react-dom"
 import { readCell } from "@workspace/localized-number/cells"
 import { Button } from "@workspace/ui/components/ui/button"
@@ -18,6 +18,9 @@ export default function PackingSlip({
   lang: string
 }) {
   const uid = useId()
+  const [mounted, setMounted] = useState(false)
+  useEffect(() => setMounted(true), [])
+  const focusOrder = () => document.getElementById(uid + "order")?.focus()
   const next = useRef(1)
   const fmt = new Intl.NumberFormat(lang, { useGrouping: false })
   const blank = { id: 0, item: "", sku: "", quantity: fmt.format(1) }
@@ -26,7 +29,7 @@ export default function PackingSlip({
   const quantities = rows.map((r) => {
     const raw = readCell(r.quantity.trim(), lang)
     const n = raw && /^\d+$/.test(raw) ? Number(raw) : 0
-    return Number.isInteger(n) && n > 0 && n <= 999999999 ? n : 0
+    return n > 0 && n <= 999999999 ? n : 0
   })
   const complete = rows.every((r, i) => r.item.trim() && quantities[i])
   const ready = !!(
@@ -160,6 +163,7 @@ export default function PackingSlip({
                       sku: "PN-02",
                     },
                   ])
+                  focusOrder()
                 }}
               >
                 {m.example}
@@ -170,7 +174,7 @@ export default function PackingSlip({
             onClick={() => {
               setDraft(empty)
               setRows([blank])
-              document.getElementById(uid + "order")?.focus()
+              focusOrder()
             }}
           >
             {m.clear}
@@ -186,6 +190,7 @@ export default function PackingSlip({
         {rows.map((row, i) => (
           <fieldset
             key={row.id}
+            aria-labelledby={uid + row.id + "item-label"}
             className="grid min-w-0 grid-cols-2 gap-3 rounded-lg border p-3"
           >
             {(["item", "sku", "quantity"] as const).map((k) => {
@@ -201,7 +206,7 @@ export default function PackingSlip({
                   }
                 >
                   <div className="flex items-center justify-between gap-2">
-                    <Label htmlFor={id}>
+                    <Label id={id + "-label"} htmlFor={id}>
                       {m[k]}{" "}
                       {k === "item"
                         ? fmt.format(i + 1)
@@ -282,8 +287,11 @@ export default function PackingSlip({
         {!ready && <p className="text-sm text-muted-foreground">{m.hint}</p>}
         {paper}
       </section>
-      {ready &&
-        createPortal(<div className="slip-print">{paper}</div>, document.body)}
+      {mounted &&
+        createPortal(
+          <div className="slip-print">{ready ? paper : m.hint}</div>,
+          document.body
+        )}
     </div>
   )
 }
