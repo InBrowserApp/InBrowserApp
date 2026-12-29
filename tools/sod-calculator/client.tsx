@@ -101,7 +101,7 @@ export default function SodCalculator({
         [m.full, r?.full],
         [m.loose, r?.loose],
         [m.surplus, area(r?.mixed.surplus)],
-        [m.cost, r?.mixed.cost],
+        ...(r?.mixed.cost ? [[m.cost, r.mixed.cost]] : []),
       ],
     },
     {
@@ -111,7 +111,7 @@ export default function SodCalculator({
         [m.pallets, r?.pallets],
         [m.quantity, r?.quantity],
         [m.surplus, area(r?.whole.surplus)],
-        [m.cost, r?.whole.cost],
+        ...(r?.whole.cost ? [[m.cost, r.whole.cost]] : []),
       ],
     },
   ]
@@ -124,7 +124,7 @@ export default function SodCalculator({
         line(m.target, area(r.target)!),
         ...sections.flatMap((s) => [
           s.value ? line(s.title, s.value) : s.title,
-          ...s.rows.filter(([, v]) => v).map(([label, v]) => line(label!, v!)),
+          ...s.rows.map(([label, v]) => line(label!, v!)),
         ]),
       ].join("\n")
     : ""
@@ -181,19 +181,17 @@ export default function SodCalculator({
               )}
             </h2>
             <dl className="grid gap-2">
-              {rows.map(([label, v]) =>
-                label === m.cost && !v ? null : (
-                  <div
-                    key={label}
-                    className="flex flex-wrap items-center justify-between gap-2"
-                  >
-                    <dt>{label}</dt>
-                    <dd dir="ltr" className="text-lg font-semibold">
-                      {v ?? "—"}
-                    </dd>
-                  </div>
-                )
-              )}
+              {rows.map(([label, v]) => (
+                <div
+                  key={label}
+                  className="flex flex-wrap items-center justify-between gap-2"
+                >
+                  <dt>{label}</dt>
+                  <dd dir="ltr" className="text-lg font-semibold">
+                    {v ?? "—"}
+                  </dd>
+                </div>
+              ))}
             </dl>
           </div>
         ))}
