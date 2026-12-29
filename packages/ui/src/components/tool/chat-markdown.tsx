@@ -121,7 +121,7 @@ export function ChatMarkdown({
   lang: string
 }) {
   const [name, setName] = useState("")
-  const [batch, setBatch] = useState<Batch>()
+  const [loaded, setLoaded] = useState<Batch & { name: string }>()
   const [error, setError] = useState<Failure | "failed">()
   const [busy, setBusy] = useState<"reading" | "packing">()
   const [query, setQuery] = useState("")
@@ -134,13 +134,14 @@ export function ChatMarkdown({
   useEffect(() => () => packing.current?.abort(), [])
   function open(files: File[]) {
     packing.current?.abort()
-    setBatch(undefined)
-    setQuery("")
-    setIndex(0)
+    const filename = files.map((f) => f.name).join(", ")
     setError(undefined)
-    setName(files.map((f) => f.name).join(", "))
+    setName(filename)
     setBusy(files.length ? "reading" : undefined)
     if (!files.length) {
+      setLoaded(undefined)
+      setQuery("")
+      setIndex(0)
       cancel()
       picker.current?.focus()
       return
@@ -148,7 +149,11 @@ export function ChatMarkdown({
     function finish(data: Batch | Failure) {
       setBusy(undefined)
       if (typeof data === "string") setError(data)
-      else setBatch(data)
+      else {
+        setQuery("")
+        setIndex(0)
+        setLoaded({ ...data, name: filename })
+      }
     }
     run({ files, labels: { untitled: m.untitled, user: m.user } }, finish, () =>
       finish("invalid")
@@ -172,6 +177,7 @@ export function ChatMarkdown({
     }
     if (!controller.signal.aborted) setBusy(undefined)
   }
+  const batch = busy === "reading" ? undefined : loaded
   const searchKey = (value: string) => value.normalize().toLocaleLowerCase(lang)
   const search = searchKey(query.trim())
   const notes = batch?.notes ?? []
@@ -185,7 +191,7 @@ export function ChatMarkdown({
       <FileDropPicker
         buttonRef={picker}
         compactName
-        name={name}
+        name={batch?.name ?? name}
         accept=".zip,.json"
         formats="ZIP · JSON"
         icon={MessagesSquare}
@@ -238,6 +244,11 @@ export function ChatMarkdown({
           </div>
           {error && (
             <p role="alert" className="text-destructive">
+              {batch && error !== "failed" && (
+                <>
+                  <bdi>{name}</bdi> ·{" "}
+                </>
+              )}
               {m[error]}
             </p>
           )}
