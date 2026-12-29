@@ -3,7 +3,7 @@
   "shares": "Kurs och VPA",
   "pe": "Förhållande mellan kurs och vinst (P/E)",
   "price": "Aktiekurs",
-  "eps": "Vinst per aktie (VPA)",
+  "eps": "Årsvinst per aktie (VPA)",
   "growth": "Förväntad årlig tillväxt i VPA (%)",
   "hint": "Skriv 15 vid 15 % tillväxt.",
   "peg": "PEG-tal",

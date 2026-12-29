@@ -3,7 +3,7 @@
   "shares": "Kurs und EPS",
   "pe": "Kurs-Gewinn-Verhältnis (KGV)",
   "price": "Aktienkurs",
-  "eps": "Gewinn je Aktie (EPS)",
+  "eps": "Jahresgewinn je Aktie (EPS)",
   "growth": "Erwartetes jährliches EPS-Wachstum (%)",
   "hint": "Gib für 15 % Wachstum 15 ein.",
   "peg": "PEG-Ratio",

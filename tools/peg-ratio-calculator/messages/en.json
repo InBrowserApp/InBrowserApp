@@ -3,7 +3,7 @@
   "shares": "Price and EPS",
   "pe": "P/E ratio",
   "price": "Share price",
-  "eps": "Earnings per share (EPS)",
+  "eps": "Annual earnings per share (EPS)",
   "growth": "Expected annual EPS growth (%)",
   "hint": "Enter 15 for 15% annual growth.",
   "peg": "PEG ratio",

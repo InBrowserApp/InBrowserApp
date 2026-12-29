@@ -3,7 +3,7 @@
   "shares": "Fiyat ve HBK",
   "pe": "Fiyat/kazanç oranı (F/K)",
   "price": "Hisse fiyatı",
-  "eps": "Hisse başına kâr (HBK)",
+  "eps": "Hisse başına yıllık kâr (HBK)",
   "growth": "HBK’de beklenen yıllık büyüme (%)",
   "hint": "%15 büyüme için 15 girin.",
   "peg": "PEG oranı",

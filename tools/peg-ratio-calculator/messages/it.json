@@ -3,7 +3,7 @@
   "shares": "Prezzo ed EPS",
   "pe": "Rapporto prezzo/utili (P/E)",
   "price": "Prezzo dell’azione",
-  "eps": "Utile per azione (EPS)",
+  "eps": "Utile annuo per azione (EPS)",
   "growth": "Crescita annua prevista dell’EPS (%)",
   "hint": "Per una crescita del 15% inserisci 15.",
   "peg": "Rapporto PEG",

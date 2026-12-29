@@ -3,7 +3,7 @@
   "shares": "Harga dan EPS",
   "pe": "Nisbah P/E",
   "price": "Harga saham",
-  "eps": "Pendapatan sesaham (EPS)",
+  "eps": "Pendapatan tahunan sesaham (EPS)",
   "growth": "Unjuran pertumbuhan EPS tahunan (%)",
   "hint": "Masukkan 15 untuk pertumbuhan 15% setahun.",
   "peg": "Nisbah PEG",

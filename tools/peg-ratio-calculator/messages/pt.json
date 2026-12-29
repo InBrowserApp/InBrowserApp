@@ -3,7 +3,7 @@
   "shares": "Preço e LPA",
   "pe": "Preço sobre lucro (P/L)",
   "price": "Preço da ação",
-  "eps": "Lucro por ação (LPA)",
+  "eps": "Lucro anual por ação (LPA)",
   "growth": "Crescimento anual previsto do LPA (%)",
   "hint": "Para um crescimento de 15%, digite 15.",
   "peg": "Índice PEG",

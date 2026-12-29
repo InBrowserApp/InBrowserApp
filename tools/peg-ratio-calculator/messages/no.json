@@ -3,7 +3,7 @@
   "shares": "Kurs og EPS",
   "pe": "Pris/resultat (P/E)",
   "price": "Aksjekurs",
-  "eps": "Resultat per aksje (EPS)",
+  "eps": "Årsresultat per aksje (EPS)",
   "growth": "Forventet årlig vekst i EPS (%)",
   "hint": "Skriv 15 for en vekst på 15 %.",
   "peg": "PEG-ratio",

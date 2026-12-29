@@ -3,7 +3,7 @@
   "shares": "Koers en WPA",
   "pe": "Koers-winstverhouding (K/W)",
   "price": "Aandelenkoers",
-  "eps": "Winst per aandeel (WPA)",
+  "eps": "Jaarwinst per aandeel (WPA)",
   "growth": "Verwachte jaarlijkse groei van de WPA (%)",
   "hint": "Vul bij 15% groei 15 in.",
   "peg": "PEG-ratio",

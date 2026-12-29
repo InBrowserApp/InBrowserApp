@@ -3,7 +3,7 @@
   "shares": "Cena i EPS",
   "pe": "Wskaźnik C/Z (P/E)",
   "price": "Cena akcji",
-  "eps": "Zysk na akcję (EPS)",
+  "eps": "Roczny zysk na akcję (EPS)",
   "growth": "Oczekiwany roczny wzrost EPS (%)",
   "hint": "Dla rocznego wzrostu o 15% wpisz 15.",
   "peg": "Wskaźnik PEG",

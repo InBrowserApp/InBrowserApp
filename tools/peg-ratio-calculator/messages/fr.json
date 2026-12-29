@@ -3,7 +3,7 @@
   "shares": "Cours et BPA",
   "pe": "Ratio cours/bénéfice (PER)",
   "price": "Cours de l’action",
-  "eps": "Bénéfice par action (BPA)",
+  "eps": "Bénéfice annuel par action (BPA)",
   "growth": "Croissance annuelle prévue du BPA (%)",
   "hint": "Pour une croissance de 15 %, saisissez 15.",
   "peg": "Ratio PEG",

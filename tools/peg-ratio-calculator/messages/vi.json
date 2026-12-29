@@ -3,7 +3,7 @@
   "shares": "Giá và EPS",
   "pe": "Hệ số P/E",
   "price": "Giá cổ phiếu",
-  "eps": "Lợi nhuận trên mỗi cổ phiếu (EPS)",
+  "eps": "Lợi nhuận cả năm trên mỗi cổ phiếu (EPS)",
   "growth": "Tăng trưởng EPS dự kiến mỗi năm (%)",
   "hint": "Nhập 15 nếu dự kiến EPS tăng 15% mỗi năm.",
   "peg": "Chỉ số PEG",

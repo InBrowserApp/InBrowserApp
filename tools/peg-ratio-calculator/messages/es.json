@@ -3,7 +3,7 @@
   "shares": "Precio y BPA",
   "pe": "Relación precio-beneficio (PER)",
   "price": "Precio de la acción",
-  "eps": "Beneficio por acción (BPA)",
+  "eps": "Beneficio anual por acción (BPA)",
   "growth": "Crecimiento anual previsto del BPA (%)",
   "hint": "Si esperas un crecimiento del 15 %, escribe 15.",
   "peg": "Ratio PEG",
