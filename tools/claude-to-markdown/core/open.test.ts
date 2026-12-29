@@ -111,3 +111,29 @@ it("checks the size of both loose JSON and ZIP entries before reading", async ()
   open.mockRestore()
   expect(readEntry).not.toHaveBeenCalled()
 })
+
+it("ignores macOS metadata when locating conversations", async () => {
+  const archive = await zip({
+    "__MACOSX/conversations.json": [chat],
+  })
+  expect(await openFiles([archive], labels)).toBe("missing")
+})
+
+it("keeps the legacy text of a message with an empty block list", async () => {
+  const text = "  line one\n\n    line two"
+  const data = await openFiles(
+    [
+      file([
+        {
+          name: "📚".repeat(100),
+          chat_messages: [{ sender: "human", content: [], text }],
+        },
+      ]),
+    ],
+    labels
+  )
+  if (typeof data === "string") throw Error(data)
+  const note = data.notes[0]!.file
+  expect(new TextEncoder().encode(note.name).length).toBeLessThanOrEqual(255)
+  expect(await note.text()).toContain(text)
+})

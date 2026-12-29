@@ -67,7 +67,7 @@ export async function openFiles([file]: File[], labels: Labels) {
   if (!file) return "invalid"
   if (/\.json$/i.test(file.name)) return parse(file, labels)
   if (!/\.zip$/i.test(file.name)) return "invalid"
-  const zip = await openZipArchive(file)
+  const zip = await openZipArchive(file, "archive")
   try {
     const entries = zip.entries.filter(
       (e) =>
