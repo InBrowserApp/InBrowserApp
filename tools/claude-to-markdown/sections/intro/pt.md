@@ -1,0 +1,17 @@
+## Como converter uma exportação do Claude em Markdown
+
+No Claude na web ou no desktop, abra **Configurações → Privacidade** e solicite uma exportação de dados. Baixe o ZIP do email quando estiver pronto. Abra o ZIP aqui ou extraia-o e selecione apenas `conversations.json`. Um registro de sessão do Claude Code ou um link de conversa compartilhada usa outro formato.
+
+Pesquise por título, selecione uma conversa e copie o Markdown ou salve um arquivo **.md**. O ZIP baixado inclui todas as conversas legíveis, mesmo com uma pesquisa ativa. Nomes numerados mantêm separadas conversas com o mesmo título. Para usar as notas no Obsidian, extraia o ZIP em uma pasta do seu cofre.
+
+## O que aparece em cada nota?
+
+Uma conversa chamada “Plano do jardim” começa com `# Plano do jardim`. Suas mensagens e as respostas do Claude aparecem sob títulos separados, na ordem da exportação. Listas, quebras de linha e blocos de código no texto são preservados. Se houver várias versões de uma resposta, elas podem aparecer juntas; o conversor não reconstrói um ramo selecionado.
+
+Blocos de texto têm prioridade sobre o campo antigo de texto simples para evitar respostas duplicadas. Conversas sem mensagens legíveis são ignoradas. Guarde a exportação original se precisar de anexos, imagens, atividades de ferramentas ou outros dados fora da transcrição.
+
+## Privacidade e limites de arquivos
+
+O processamento permanece neste navegador. A prévia mostra Markdown como texto simples e não carrega imagens vinculadas. Outro aplicativo pode seguir links externos ou renderizar HTML incorporado. Revise dados privados e links antes de importar ou compartilhar uma nota.
+
+O limite é de **64 MiB para o JSON descompactado** e **10.000 conversas**. Use o [visualizador de arquivos](../archive-viewer/) para localizar o JSON, se necessário. Para uma exportação da OpenAI, use [ChatGPT to Markdown](../chatgpt-to-markdown/). Para imprimir uma nota, experimente [Markdown to PDF](../markdown-to-pdf-converter/).

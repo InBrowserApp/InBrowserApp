@@ -1,0 +1,4 @@
+{
+  "name": "Claude를 Markdown으로 변환",
+  "description": "Claude 내보내기 ZIP 또는 conversations.json을 로컬에서 Markdown으로 변환합니다. 대화 제목을 검색하고 한 대화를 복사하거나 읽을 수 있는 모든 대화를 .md 파일로 저장하세요."
+}

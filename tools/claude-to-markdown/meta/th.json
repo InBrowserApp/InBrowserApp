@@ -1,0 +1,4 @@
+{
+  "name": "Claude เป็น Markdown",
+  "description": "แปลง ZIP ส่งออกจาก Claude หรือ conversations.json เป็น Markdown ในเครื่อง ค้นหาชื่อแชต คัดลอกหนึ่งบทสนทนา หรือบันทึกทุกบทสนทนาที่อ่านได้เป็นไฟล์ .md"
+}

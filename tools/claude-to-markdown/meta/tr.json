@@ -1,0 +1,4 @@
+{
+  "name": "Claude’dan Markdown’a",
+  "description": "Claude dışa aktarım ZIP dosyasını veya conversations.json dosyasını yerel olarak Markdown’a dönüştürün. Başlıklarda arayın, bir konuşmayı kopyalayın veya okunabilir tüm konuşmaları .md dosyaları olarak kaydedin."
+}
