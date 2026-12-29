@@ -137,3 +137,20 @@ it("keeps the legacy text of a message with an empty block list", async () => {
   expect(new TextEncoder().encode(note.name).length).toBeLessThanOrEqual(255)
   expect(await note.text()).toContain(text)
 })
+it("reports errors without returning the original private data from the worker", async () => {
+  const job = { postMessage: vi.fn(), onmessage: async (_event: unknown) => {} }
+  vi.stubGlobal("self", job)
+  try {
+    await import("../worker")
+    const send = (input: File) =>
+      job.onmessage({ data: { files: [input], labels } })
+    await send(new File(["secret"], "broken.json"))
+    expect(job.postMessage).toHaveBeenCalledWith("invalid")
+    await send(file([chat]))
+    expect(job.postMessage).toHaveBeenLastCalledWith(
+      expect.objectContaining({ skipped: 0 })
+    )
+  } finally {
+    vi.unstubAllGlobals()
+  }
+})
