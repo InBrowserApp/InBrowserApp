@@ -6848,6 +6848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spreadsheet-data-export",
   },
   {
+    category: "science",
+    name: "질량·용수철 고유진동수 계산기",
+    slug: "spring-mass-calculator",
+  },
+  {
     category: "math",
     name: "스프링클러 작동 시간 계산기",
     slug: "sprinkler-run-time-calculator",

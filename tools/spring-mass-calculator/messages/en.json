@@ -1,0 +1,18 @@
+{
+  "solve": "Calculate",
+  "motion": "Frequency and period",
+  "frequency": "Natural frequency",
+  "period": "Period",
+  "angular": "Angular frequency",
+  "mass": "Mass",
+  "rate": "Spring constant",
+  "known": "Known quantity",
+  "unit": "Unit for {field}",
+  "positive": "Enter a positive number without thousands separators.",
+  "empty": "Enter both values to see the results.",
+  "example": "Load example",
+  "clear": "Clear",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

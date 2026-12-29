@@ -1,0 +1,56 @@
+import { cleanup, fireEvent, render, screen } from "@testing-library/react"
+import { afterEach, expect, it, vi } from "vitest"
+import Calculator from "./client"
+import m from "./messages/en.json"
+afterEach(() => {
+  cleanup()
+  vi.restoreAllMocks()
+})
+const edit = (name: string, value: string) =>
+  fireEvent.change(screen.getByLabelText(name), { target: { value } })
+const button = (name: string) =>
+  screen.getByRole<HTMLButtonElement>("button", { name })
+
+it("copies the period and angular frequency, clears results and reloads SI inputs", async () => {
+  const copy = vi.spyOn(navigator.clipboard, "writeText").mockResolvedValue()
+  render(<Calculator lang="en" messages={m} />)
+  screen.getByText("10 rad/s")
+  fireEvent.click(button(m.copy))
+  await screen.findByText(m.copied)
+  expect(copy.mock.calls[0]?.[0]).toContain("0.6283185307 s")
+  edit("Unit for Mass", "g")
+  fireEvent.click(button(m.clear))
+  expect(button(m.copy).disabled).toBe(true)
+  expect(document.activeElement).toBe(screen.getByLabelText(m.mass))
+  screen.getByText(m.empty)
+  fireEvent.click(button(m.example))
+  screen.getByText("1.591549431 Hz")
+})
+it("solves for stiffness using milliseconds and keeps drafts when changing modes", () => {
+  render(<Calculator lang="en" messages={m} />)
+  edit(m.solve, "rate")
+  edit(m.known, "period")
+  edit("Unit for Period", "ms")
+  edit(m.period, "1000")
+  screen.getByText("78.95683521")
+  edit("Unit for Spring constant", "N/mm")
+  screen.getByText("0.07895683521")
+  edit(m.known, "frequency")
+  screen.getByText(m.empty)
+  edit(m.known, "period")
+  screen.getByText("0.07895683521")
+  edit(m.solve, "motion")
+  screen.getByText("10 rad/s")
+})
+it("clears stale results during fractional input and flags zero on blur", () => {
+  render(<Calculator lang="en" messages={m} />)
+  const mass = screen.getByLabelText(m.mass)
+  fireEvent.focus(mass)
+  edit(m.mass, "0")
+  expect(screen.queryByRole("alert")).toBeNull()
+  expect(button(m.copy).disabled).toBe(true)
+  fireEvent.blur(mass)
+  screen.getByRole("alert")
+  edit(m.mass, "0.5")
+  screen.getByText("20 rad/s")
+})

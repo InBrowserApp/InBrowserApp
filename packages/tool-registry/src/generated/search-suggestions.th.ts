@@ -6848,6 +6848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spreadsheet-data-export",
   },
   {
+    category: "science",
+    name: "เครื่องคำนวณความถี่ธรรมชาติของมวลและสปริง",
+    slug: "spring-mass-calculator",
+  },
+  {
     category: "math",
     name: "เครื่องคำนวณเวลาสปริงเกลอร์",
     slug: "sprinkler-run-time-calculator",

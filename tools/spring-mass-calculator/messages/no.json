@@ -1,0 +1,18 @@
+{
+  "solve": "Beregn",
+  "motion": "Frekvens og periode",
+  "frequency": "Egenfrekvens",
+  "period": "Periode",
+  "angular": "Vinkelfrekvens",
+  "mass": "Masse",
+  "rate": "Fjærkonstant",
+  "known": "Kjent størrelse",
+  "unit": "Enhet for {field}",
+  "positive": "Skriv inn et positivt tall uten tusenskilletegn.",
+  "empty": "Skriv inn begge verdiene for å se resultatene.",
+  "example": "Last inn eksempel",
+  "clear": "Tøm",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

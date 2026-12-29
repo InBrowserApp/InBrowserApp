@@ -6848,6 +6848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spreadsheet-data-export",
   },
   {
+    category: "science",
+    name: "Kalkulator for egenfrekvens i fjær-masse-system",
+    slug: "spring-mass-calculator",
+  },
+  {
     category: "math",
     name: "Kalkulator for vannsprederens driftstid",
     slug: "sprinkler-run-time-calculator",

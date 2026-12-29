@@ -1,0 +1,18 @@
+{
+  "solve": "Oblicz",
+  "motion": "Częstotliwość i okres",
+  "frequency": "Częstotliwość własna",
+  "period": "Okres",
+  "angular": "Częstość kołowa",
+  "mass": "Masa",
+  "rate": "Stała sprężystości",
+  "known": "Znana wielkość",
+  "unit": "Jednostka dla {field}",
+  "positive": "Wpisz dodatnią liczbę bez separatorów tysięcy.",
+  "empty": "Wpisz obie wartości, aby zobaczyć wyniki.",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

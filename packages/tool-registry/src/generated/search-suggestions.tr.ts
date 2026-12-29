@@ -6848,6 +6848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spreadsheet-data-export",
   },
   {
+    category: "science",
+    name: "Yay-Kütle Doğal Frekans Hesaplayıcı",
+    slug: "spring-mass-calculator",
+  },
+  {
     category: "math",
     name: "Yağmurlama Çalışma Süresi Hesaplayıcı",
     slug: "sprinkler-run-time-calculator",

@@ -1,0 +1,18 @@
+{
+  "solve": "Hesapla",
+  "motion": "Frekans ve periyot",
+  "frequency": "Doğal frekans",
+  "period": "Periyot",
+  "angular": "Açısal frekans",
+  "mass": "Kütle",
+  "rate": "Yay sabiti",
+  "known": "Bilinen büyüklük",
+  "unit": "{field} için birim",
+  "positive": "Binlik ayırıcı olmadan pozitif bir sayı girin.",
+  "empty": "Sonuçları görmek için iki değeri de girin.",
+  "example": "Örneği yükle",
+  "clear": "Temizle",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

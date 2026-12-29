@@ -1,0 +1,18 @@
+{
+  "solve": "計算",
+  "motion": "頻率和週期",
+  "frequency": "固有頻率",
+  "period": "週期",
+  "angular": "角頻率",
+  "mass": "質量",
+  "rate": "彈簧常數",
+  "known": "已知量",
+  "unit": "{field}的單位",
+  "positive": "請輸入不含千分位符號的正數。",
+  "empty": "請輸入兩個數值以查看結果。",
+  "example": "載入範例",
+  "clear": "清除",
+  "copy": "複製結果",
+  "copied": "已複製",
+  "failed": "複製失敗"
+}

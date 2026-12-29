@@ -1,0 +1,18 @@
+{
+  "solve": "Berekenen",
+  "motion": "Frequentie en periode",
+  "frequency": "Eigenfrequentie",
+  "period": "Periode",
+  "angular": "Hoekfrequentie",
+  "mass": "Massa",
+  "rate": "Veerconstante",
+  "known": "Bekende grootheid",
+  "unit": "Eenheid voor {field}",
+  "positive": "Voer een positief getal zonder duizendtalscheiding in.",
+  "empty": "Voer beide waarden in om resultaten te zien.",
+  "example": "Voorbeeld laden",
+  "clear": "Wissen",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

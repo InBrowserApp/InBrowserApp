@@ -6848,6 +6848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spreadsheet-data-export",
   },
   {
+    category: "science",
+    name: "Spring-Mass Natural Frequency Calculator",
+    slug: "spring-mass-calculator",
+  },
+  {
     category: "math",
     name: "Sprinkler Run Time Calculator",
     slug: "sprinkler-run-time-calculator",

@@ -6848,6 +6848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spreadsheet-data-export",
   },
   {
+    category: "science",
+    name: "Calculadora de frecuencia natural de masa y muelle",
+    slug: "spring-mass-calculator",
+  },
+  {
     category: "math",
     name: "Calculadora de tiempo de riego",
     slug: "sprinkler-run-time-calculator",

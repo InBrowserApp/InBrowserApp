@@ -1,0 +1,18 @@
+{
+  "solve": "Calcular",
+  "motion": "Frecuencia y periodo",
+  "frequency": "Frecuencia natural",
+  "period": "Periodo",
+  "angular": "Frecuencia angular",
+  "mass": "Masa",
+  "rate": "Constante del muelle",
+  "known": "Magnitud conocida",
+  "unit": "Unidad de {field}",
+  "positive": "Introduce un número positivo sin separadores de miles.",
+  "empty": "Introduce ambos valores para ver los resultados.",
+  "example": "Cargar ejemplo",
+  "clear": "Borrar",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

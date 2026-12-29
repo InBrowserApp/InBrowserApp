@@ -6848,6 +6848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spreadsheet-data-export",
   },
   {
+    category: "science",
+    name: "弹簧振子固有频率计算器",
+    slug: "spring-mass-calculator",
+  },
+  {
     category: "math",
     name: "喷灌时长计算器",
     slug: "sprinkler-run-time-calculator",

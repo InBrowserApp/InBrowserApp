@@ -6848,6 +6848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spreadsheet-data-export",
   },
   {
+    category: "science",
+    name: "Calcolatore della frequenza naturale massa-molla",
+    slug: "spring-mass-calculator",
+  },
+  {
     category: "math",
     name: "Calcolatore del tempo di irrigazione",
     slug: "sprinkler-run-time-calculator",

@@ -1,0 +1,18 @@
+{
+  "solve": "Kira",
+  "motion": "Frekuensi dan tempoh",
+  "frequency": "Frekuensi asli",
+  "period": "Tempoh",
+  "angular": "Frekuensi sudut",
+  "mass": "Jisim",
+  "rate": "Pemalar spring",
+  "known": "Kuantiti diketahui",
+  "unit": "Unit untuk {field}",
+  "positive": "Masukkan nombor positif tanpa pemisah ribu.",
+  "empty": "Masukkan kedua-dua nilai untuk melihat hasil.",
+  "example": "Muat contoh",
+  "clear": "Kosongkan",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

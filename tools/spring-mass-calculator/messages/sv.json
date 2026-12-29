@@ -1,0 +1,18 @@
+{
+  "solve": "Beräkna",
+  "motion": "Frekvens och period",
+  "frequency": "Egenfrekvens",
+  "period": "Period",
+  "angular": "Vinkelfrekvens",
+  "mass": "Massa",
+  "rate": "Fjäderkonstant",
+  "known": "Känd storhet",
+  "unit": "Enhet för {field}",
+  "positive": "Ange ett positivt tal utan tusentalsavgränsare.",
+  "empty": "Ange båda värdena för att se resultatet.",
+  "example": "Ladda exempel",
+  "clear": "Rensa",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

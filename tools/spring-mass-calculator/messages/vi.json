@@ -1,0 +1,18 @@
+{
+  "solve": "Tính",
+  "motion": "Tần số và chu kỳ",
+  "frequency": "Tần số riêng",
+  "period": "Chu kỳ",
+  "angular": "Tần số góc",
+  "mass": "Khối lượng",
+  "rate": "Độ cứng lò xo",
+  "known": "Đại lượng đã biết",
+  "unit": "Đơn vị của {field}",
+  "positive": "Nhập số dương không có dấu phân cách hàng nghìn.",
+  "empty": "Nhập cả hai giá trị để xem kết quả.",
+  "example": "Tải ví dụ",
+  "clear": "Xóa",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

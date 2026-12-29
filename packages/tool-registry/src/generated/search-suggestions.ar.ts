@@ -6848,6 +6848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spreadsheet-data-export",
   },
   {
+    category: "science",
+    name: "حاسبة التردد الطبيعي لنظام الكتلة والنابض",
+    slug: "spring-mass-calculator",
+  },
+  {
     category: "math",
     name: "حاسبة مدة تشغيل المرشات",
     slug: "sprinkler-run-time-calculator",

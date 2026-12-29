@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de frecuencia natural de masa y muelle",
+  "description": "Calcula la frecuencia natural y el periodo de una masa en un muelle. Introduce masa y constante del muelle o calcula a partir de una frecuencia o periodo objetivo."
+}

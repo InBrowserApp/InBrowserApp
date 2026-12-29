@@ -125950,6 +125950,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "spring-mass-calculator",
+    language: "ar",
+  },
+  {
+    slug: "spring-mass-calculator",
+    language: "de",
+  },
+  {
+    slug: "spring-mass-calculator",
+    language: "en",
+  },
+  {
+    slug: "spring-mass-calculator",
+    language: "es",
+  },
+  {
+    slug: "spring-mass-calculator",
+    language: "fr",
+  },
+  {
+    slug: "spring-mass-calculator",
+    language: "he",
+  },
+  {
+    slug: "spring-mass-calculator",
+    language: "hi",
+  },
+  {
+    slug: "spring-mass-calculator",
+    language: "id",
+  },
+  {
+    slug: "spring-mass-calculator",
+    language: "it",
+  },
+  {
+    slug: "spring-mass-calculator",
+    language: "ja",
+  },
+  {
+    slug: "spring-mass-calculator",
+    language: "ko",
+  },
+  {
+    slug: "spring-mass-calculator",
+    language: "ms",
+  },
+  {
+    slug: "spring-mass-calculator",
+    language: "nl",
+  },
+  {
+    slug: "spring-mass-calculator",
+    language: "no",
+  },
+  {
+    slug: "spring-mass-calculator",
+    language: "pl",
+  },
+  {
+    slug: "spring-mass-calculator",
+    language: "pt",
+  },
+  {
+    slug: "spring-mass-calculator",
+    language: "ru",
+  },
+  {
+    slug: "spring-mass-calculator",
+    language: "sv",
+  },
+  {
+    slug: "spring-mass-calculator",
+    language: "th",
+  },
+  {
+    slug: "spring-mass-calculator",
+    language: "tr",
+  },
+  {
+    slug: "spring-mass-calculator",
+    language: "vi",
+  },
+  {
+    slug: "spring-mass-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "spring-mass-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "sprinkler-run-time-calculator",
     language: "ar",
   },

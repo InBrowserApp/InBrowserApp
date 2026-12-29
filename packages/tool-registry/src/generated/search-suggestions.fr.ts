@@ -6848,6 +6848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spreadsheet-data-export",
   },
   {
+    category: "science",
+    name: "Calculateur de fréquence propre masse-ressort",
+    slug: "spring-mass-calculator",
+  },
+  {
     category: "math",
     name: "Calculateur de durée d’arrosage",
     slug: "sprinkler-run-time-calculator",

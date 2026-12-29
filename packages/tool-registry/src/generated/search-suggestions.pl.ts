@@ -6848,6 +6848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spreadsheet-data-export",
   },
   {
+    category: "science",
+    name: "Kalkulator częstotliwości własnej układu masa–sprężyna",
+    slug: "spring-mass-calculator",
+  },
+  {
     category: "math",
     name: "Kalkulator czasu pracy zraszaczy",
     slug: "sprinkler-run-time-calculator",

@@ -1,0 +1,18 @@
+{
+  "solve": "Calcular",
+  "motion": "Frequência e período",
+  "frequency": "Frequência natural",
+  "period": "Período",
+  "angular": "Frequência angular",
+  "mass": "Massa",
+  "rate": "Constante elástica",
+  "known": "Grandeza conhecida",
+  "unit": "Unidade de {field}",
+  "positive": "Insira um número positivo sem separadores de milhar.",
+  "empty": "Insira os dois valores para ver os resultados.",
+  "example": "Carregar exemplo",
+  "clear": "Limpar",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

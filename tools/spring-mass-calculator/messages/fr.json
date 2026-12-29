@@ -1,0 +1,18 @@
+{
+  "solve": "Calculer",
+  "motion": "Fréquence et période",
+  "frequency": "Fréquence propre",
+  "period": "Période",
+  "angular": "Pulsation",
+  "mass": "Masse",
+  "rate": "Raideur du ressort",
+  "known": "Grandeur connue",
+  "unit": "Unité pour {field}",
+  "positive": "Saisissez un nombre positif sans séparateur de milliers.",
+  "empty": "Saisissez les deux valeurs pour voir les résultats.",
+  "example": "Charger un exemple",
+  "clear": "Effacer",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

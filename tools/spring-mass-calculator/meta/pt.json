@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de frequência natural massa-mola",
+  "description": "Calcule a frequência natural e o período de uma massa em uma mola. Insira massa e constante elástica ou calcule a partir de uma frequência ou período desejado."
+}
