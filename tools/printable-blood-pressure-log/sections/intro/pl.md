@@ -1,11 +1,15 @@
-## Wydrukuj siedmiodniowy dzienniczek ciśnienia
+## Jak wydrukować tygodniowy dzienniczek ciśnienia?
 
-Domyślnie wybrana jest dzisiejsza data; możesz wybrać pierwszy dzień prowadzenia zapisków. Aby przygotować kopie do wielokrotnego wykorzystania, zaznacz **Pozostaw daty puste**. Arkusz obejmuje siedem kolejnych dni, także na przełomie miesiąca lub roku. Wybierz A4 albo US Letter i ustaw ten sam rozmiar w oknie drukowania. Wybierz orientację pionową i wyłącz nagłówki oraz stopki przeglądarki. Aby zachować pustą kopię, wybierz **Zapisz jako PDF**, jeśli ta opcja jest dostępna.
+Wybierz datę początkową. Arkusz obejmuje siedem kolejnych dni, także na przełomie miesięcy lub lat. Aby używać wzoru wielokrotnie, zaznacz „**Pozostaw daty puste**”. Wybierz A4 lub Letter i ustaw taki sam format w oknie drukowania. Wydrukuj arkusz lub zapisz go jako PDF.
 
-## Jak zapisać dwa pomiary
+## Co wpisać w dwóch polach pomiarowych?
 
-Każda data ma wiersz poranny i wieczorny. Wpisz godzinę na papierze. Przy każdym pomiarze przepisz z ciśnieniomierza obie wartości w mmHg: ciśnienie skurczowe przed ukośnikiem, a rozkurczowe po nim. Na przykład jeśli urządzenie wskazuje 124 na 78, a następnie 121 na 76, wpisz **124/78** pod Pomiar 1 i **121/76** pod Pomiar 2. To przykłady sposobu zapisu.
+W każdym polu wpisz jeden pełny wynik w milimetrach słupa rtęci (mmHg). Najpierw zapisz ciśnienie **skurczowe**, a potem **rozkurczowe**. Jeśli ciśnieniomierz pokazuje 126 na 78, a następnie 123 na 76, wpisz `126/78` w pierwszym polu i `123/76` w drugim. To przykłady zapisu, nie wartości docelowe.
 
-Zapisz tętno w uderzeniach na minutę. W kolumnie uwag możesz podać dodatkowe informacje lub drugą wartość tętna. Postępuj zgodnie z harmonogramem ustalonym z osobą prowadzącą leczenie i zabierz wypełniony arkusz na wizytę. Strona przygotowuje jedynie pusty formularz. Imię i nazwisko oraz wyniki pozostają na papierze.
+Tętno podaj w uderzeniach na minutę. W uwagach zapisz, co chcesz omówić na wizycie, na przykład zmianę mankietu lub powtórzenie pomiaru.
 
-Aby przejrzeć nadchodzące wizyty, wydrukuj [kalendarz miesięczny](../printable-monthly-calendar/).
+## Jak często zapisywać ciśnienie?
+
+W wierszach porannym i wieczornym jest miejsce na dwa pomiary w każdym. Stosuj się do zaleceń personelu medycznego dotyczących pory i sposobu pomiaru. Nieużywane pola pozostaw puste. Dzienniczek nie interpretuje wyników.
+
+Imię, nazwisko i wyniki wpisz na wydruku. Strona nie wymaga podawania tych danych. Przed wizytą możesz [połączyć pliki PDF](../pdf-merger/) z kilku tygodni.

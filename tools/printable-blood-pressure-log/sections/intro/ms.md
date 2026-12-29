@@ -1,11 +1,15 @@
-## Cetak rekod tekanan darah tujuh hari
+## Cara mencetak rekod tekanan darah mingguan
 
-Tarikh hari ini dipilih secara lalai; anda boleh memilih hari pertama untuk mencatat. Untuk membuat salinan yang boleh digunakan semula, pilih **Biarkan tarikh kosong**. Lembaran ini meliputi tujuh hari berturut-turut, termasuk apabila bulan atau tahun bertukar. Pilih A4 atau US Letter dan padankan saiz dalam dialog cetak. Pilih orientasi potret dan matikan pengepala serta pengaki pelayar. Untuk menyimpan salinan kosong, pilih **Simpan sebagai PDF** jika tersedia.
+Pilih tarikh mula. Jadual merangkumi tujuh hari berturut-turut walaupun bulan atau tahun bertukar. Untuk menggunakan semula templat, pilih “**Biarkan tarikh kosong**”. Pilih A4 atau Letter dan tetapkan saiz yang sama dalam tetingkap cetakan. Cetak atau pilih “Simpan sebagai PDF”.
 
-## Cara mencatat dua bacaan
+## Apakah yang perlu ditulis dalam dua petak bacaan?
 
-Setiap tarikh mempunyai baris pagi dan petang. Tulis masa pada kertas. Bagi setiap pengukuran, salin kedua-dua nombor pada alat dalam mmHg, dengan tekanan sistolik sebelum garis miring dan diastolik selepasnya. Contohnya, jika alat menunjukkan 124 atas 78 dan kemudian 121 atas 76, tulis **124/78** di bawah Bacaan 1 dan **121/76** di bawah Bacaan 2. Ini ialah contoh format sahaja.
+Setiap petak memuatkan satu bacaan lengkap dalam milimeter merkuri (mmHg). Tulis tekanan **sistolik** dahulu, kemudian **diastolik**. Jika alat menunjukkan 126 dan 78, kemudian 123 dan 76, tulis `126/78` dalam petak pertama dan `123/76` dalam petak kedua. Angka ini contoh catatan sahaja, bukan nilai sasaran.
 
-Catat nadi dalam denyutan seminit. Gunakan lajur nota untuk maklumat tambahan atau nilai nadi kedua. Ikuti jadual yang dipersetujui dengan petugas kesihatan anda dan bawa lembaran yang lengkap ke janji temu. Halaman ini hanya menyediakan borang kosong. Nama dan bacaan anda kekal pada kertas.
+Catat kadar nadi dalam denyutan seminit. Ruang nota boleh digunakan untuk perkara yang ingin dibincangkan semasa janji temu, seperti pertukaran manset atau pengukuran semula.
 
-Untuk melihat janji temu yang akan datang, cetak [kalendar bulanan](../printable-monthly-calendar/).
+## Berapa kerapkah saya perlu mencatat bacaan?
+
+Baris pagi dan petang masing-masing menyediakan ruang untuk dua bacaan. Ikut jadual dan cara pengukuran yang disarankan oleh petugas kesihatan. Biarkan petak yang tidak digunakan kosong. Jadual ini tidak mentafsirkan bacaan.
+
+Tulis nama dan bacaan pada helaian yang dicetak. Halaman ini tidak meminta maklumat tersebut. Jika anda menyimpan rekod beberapa minggu dalam PDF, anda boleh [menggabungkan fail](../pdf-merger/) sebelum janji temu.

@@ -1,11 +1,15 @@
-## Skriv ut en blodtrykksdagbok for sju dager
+## Slik skriver du ut et blodtrykksskjema for en uke
 
-Startdatoen er satt til i dag som standard. Huk av for «La datofeltene stå tomme» for å skrive ut kopier som kan brukes når som helst, eller velg den første dagen du vil registrere. Arket dekker sju dager på rad, også over et måneds- eller årsskifte. Velg A4 eller US Letter og still inn samme størrelse i utskriftsvinduet. Bruk stående format og slå av topp- og bunntekst i nettleseren. For å beholde en tom kopi kan du velge **Lagre som PDF** hvis valget finnes.
+Velg startdato. Skjemaet dekker sju dager på rad, også over et måneds- eller årsskifte. Velg «**La datofeltene stå tomme**» hvis du vil bruke samme mal flere ganger. Velg A4 eller US Letter og samme format i utskriftsvinduet. Skriv ut eller lagre som PDF.
 
-## Slik fører du inn to målinger
+## Hva skriver jeg i de to målefeltene?
 
-Hver dato har en rad for morgen og en for kveld. Skriv klokkeslettet for hånd. For hver måling kopierer du begge tallene fra apparatet i mmHg, med det systoliske tallet før skråstreken og det diastoliske etter. Hvis apparatet for eksempel viser 124 over 78 og deretter 121 over 76, skriver du **124/78** under Måling 1 og **121/76** under Måling 2. Tallene viser bare formatet.
+Hvert felt rommer én fullstendig måling i millimeter kvikksølv (mmHg). Skriv først **overtrykket** (systolisk) og så **undertrykket** (diastolisk). Viser apparatet 126 over 78 og deretter 123 over 76, skriver du `126/78` i første felt og `123/76` i andre. Tallene er eksempler på utfylling, ikke målverdier.
 
-Noter pulsen i slag per minutt. Bruk notatkolonnen til å beskrive omstendigheter eller føre en andre pulsverdi. Følg planen du har avtalt med helsepersonell, og ta med det utfylte arket til timen. Siden lager bare et tomt skjema. Navnet ditt og målingene blir på papiret.
+Noter pulsen i slag per minutt. I notatfeltet kan du skrive det du vil ta opp på timen, som bytte av mansjett eller en ny måling.
 
-For oversikt over kommende avtaler kan du skrive ut en [månedskalender](../printable-monthly-calendar/).
+## Hvor ofte skal jeg notere blodtrykket?
+
+Morgen og kveld har hver sin rad med plass til to målinger. Følg rådene fra helsepersonell om når og hvordan du skal måle. La ubrukte felt stå tomme. Skjemaet tolker ikke målingene.
+
+Skriv navn og målinger på papiret. Nettsiden ber ikke om disse opplysningene. Har du lagret flere uker som PDF, kan du [slå sammen filene](../pdf-merger/) før timen.

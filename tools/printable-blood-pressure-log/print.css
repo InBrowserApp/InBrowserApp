@@ -75,6 +75,18 @@
   .bp-sheet table {
     font-size: clamp(10px, 1.95cqi, 14px);
   }
+  @container (max-width: 460px) {
+    .bp-sheet table {
+      table-layout: auto;
+      overflow-wrap: normal;
+    }
+    .bp-sheet col {
+      width: auto !important;
+    }
+    .bp-sheet th {
+      padding-inline: 1px;
+    }
+  }
   .bp-sheet tbody tr {
     height: clamp(40px, 6cqi, 54px);
   }
@@ -113,10 +125,10 @@
     font-size: 9pt;
   }
   .bp-sheet tbody tr {
-    height: 14.5mm;
+    height: 16mm;
   }
   .bp-print[data-size="Letter"] tbody tr {
-    height: 13.5mm;
+    height: 15mm;
   }
   .bp-sheet th[scope="row"] {
     padding-top: 1.2mm;

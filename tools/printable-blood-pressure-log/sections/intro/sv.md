@@ -1,11 +1,15 @@
-## Skriv ut en blodtrycksdagbok för sju dagar
+## Så skriver du ut en blodtrycksdagbok för en vecka
 
-Startdatumet är som standard dagens datum. Markera ”Lämna datumfälten tomma” för att skriva ut exemplar som kan användas när som helst, eller välj den första dagen du tänker registrera. Bladet täcker sju dagar i följd, även över ett månads- eller årsskifte. Välj A4 eller US Letter och ange samma storlek i utskriftsdialogen. Använd stående orientering och stäng av webbläsarens sidhuvuden och sidfötter. Om du vill behålla ett tomt exemplar kan du välja **Spara som PDF** om alternativet finns.
+Välj startdatum. Bladet omfattar sju dagar i följd, även över ett månads- eller årsskifte. Välj ”**Lämna datumfälten tomma**” för att återanvända mallen. Välj A4 eller US Letter och ange samma format i utskriftsfönstret. Skriv ut eller spara som PDF.
 
-## Så fyller du i två mätningar
+## Vad fyller jag i de två mätrutorna?
 
-Varje datum har en rad för morgon och en för kväll. Skriv tiden för hand. För varje mätning kopierar du båda värdena från mätaren i mmHg, med det systoliska värdet före snedstrecket och det diastoliska efter. Om mätaren till exempel visar 124 över 78 och sedan 121 över 76 skriver du **124/78** under Mätning 1 och **121/76** under Mätning 2. Siffrorna visar bara formatet.
+Varje ruta rymmer en hel mätning i millimeter kvicksilver (mmHg). Skriv först **övertrycket** (systoliskt) och sedan **undertrycket** (diastoliskt). Visar mätaren 126 över 78 och sedan 123 över 76 skriver du `126/78` i första rutan och `123/76` i den andra. Det är exempel på hur du skriver, inga målvärden.
 
-Anteckna pulsen i slag per minut. Använd anteckningskolumnen för omständigheter eller ett andra pulsvärde. Följ schemat du har kommit överens om med vårdpersonalen och ta med det ifyllda bladet till ditt besök. Sidan skapar bara ett tomt formulär. Ditt namn och dina mätningar stannar på papperet.
+Anteckna pulsen i slag per minut. Notera sådant du vill ta upp vid besöket, till exempel ett byte av manschett eller en upprepad mätning.
 
-För en översikt över kommande besök kan du skriva ut en [månadskalender](../printable-monthly-calendar/).
+## Hur ofta ska jag anteckna blodtrycket?
+
+Morgon och kväll har var sin rad med plats för två mätningar. Följ vårdpersonalens råd om när och hur du ska mäta. Lämna oanvända rutor tomma. Dagboken tolkar inte värdena.
+
+Skriv ditt namn och mätvärdena på utskriften. Webbsidan frågar inte efter dem. Om du sparat flera veckor som PDF kan du [slå ihop filerna](../pdf-merger/) före besöket.

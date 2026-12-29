@@ -1,11 +1,15 @@
-## Blutdruckprotokoll für sieben Tage drucken
+## So druckst du ein Blutdrucktagebuch für eine Woche
 
-Das Startdatum ist zunächst auf heute eingestellt. Aktiviere „Datumsfelder leer lassen“, um wiederverwendbare Exemplare zu drucken, oder wähle den ersten Tag deiner Aufzeichnungen. Das Blatt umfasst sieben aufeinanderfolgende Tage, auch über einen Monats- oder Jahreswechsel hinweg. Wähle A4 oder US Letter und stelle im Druckdialog dasselbe Format ein. Verwende Hochformat und deaktiviere die Kopf- und Fußzeilen des Browsers. Für eine leere Kopie wähle, falls verfügbar, **Als PDF speichern**.
+Wähle den ersten Tag. Das Blatt umfasst sieben aufeinanderfolgende Tage, auch über einen Monats- oder Jahreswechsel hinweg. Für mehrere undatierte Kopien wähle „**Datumsfelder leer lassen**“. Stelle A4 oder US Letter ein und wähle im Druckdialog dasselbe Format. Drucke das Blatt oder speichere es als PDF.
 
-## Zwei Messwerte eintragen
+## Was kommt in die beiden Messfelder?
 
-Für jedes Datum gibt es eine Zeile für morgens und eine für abends. Trage die Uhrzeit von Hand ein. Übernimm für jede Messung beide Werte in mmHg vom Messgerät: den systolischen Wert vor und den diastolischen Wert nach dem Schrägstrich. Zeigt das Gerät zum Beispiel zunächst 124 zu 78 und danach 121 zu 76 an, trage **124/78** bei Messung 1 und **121/76** bei Messung 2 ein. Die Zahlen zeigen nur das Schreibformat.
+Jedes Feld enthält eine vollständige Messung in Millimeter Quecksilbersäule (mmHg). Schreibe zuerst den **systolischen** und dann den **diastolischen** Wert auf. Zeigt das Gerät erst 126 zu 78 und dann 123 zu 76, trägst du `126/78` ins erste und `123/76` ins zweite Feld ein. Das sind Schreibbeispiele, keine Zielwerte.
 
-Trage den Puls in Schlägen pro Minute ein. Das Notizfeld bietet Platz für Begleitumstände oder einen zweiten Pulswert. Halte dich an den mit deiner medizinischen Fachperson vereinbarten Zeitplan und bringe das ausgefüllte Blatt zum Termin mit. Diese Seite erstellt nur ein leeres Formular. Dein Name und deine Messwerte bleiben auf dem Papier.
+Trage den Puls in Schlägen pro Minute ein. Notiere für den nächsten Arzttermin zum Beispiel einen Wechsel der Manschette oder eine Wiederholungsmessung.
 
-Für eine Übersicht über anstehende Termine kannst du einen [Monatskalender](../printable-monthly-calendar/) ausdrucken.
+## Wie oft sollte ich den Blutdruck notieren?
+
+Für morgens und abends gibt es je eine Zeile mit Platz für zwei Messungen. Halte dich bei Zeiten und Messverfahren an die Empfehlungen deiner Arztpraxis. Lass ungenutzte Felder frei. Das Tagebuch bewertet die Messwerte nicht.
+
+Name und Messwerte gehören auf den Ausdruck. Die Webseite fragt beides nicht ab. Hast du mehrere Wochen als PDF gespeichert, kannst du vor dem Termin die [Dateien zusammenfügen](../pdf-merger/).

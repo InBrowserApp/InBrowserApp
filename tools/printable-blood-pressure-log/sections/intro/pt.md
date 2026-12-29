@@ -1,11 +1,15 @@
-## Imprima um registro de pressão arterial de sete dias
+## Como imprimir o registro semanal de pressão arterial
 
-A data inicial é hoje por padrão. Marque «Deixar as datas em branco» para imprimir cópias reutilizáveis ou escolha o primeiro dia que pretende registrar. A folha cobre sete dias consecutivos, mesmo na mudança de mês ou de ano. Escolha A4 ou Carta e selecione o mesmo tamanho na janela de impressão. Use a orientação retrato e desative os cabeçalhos e rodapés do navegador. Para guardar uma cópia em branco, escolha **Salvar como PDF**, se essa opção estiver disponível.
+Escolha a data inicial. A tabela cobre sete dias seguidos, mesmo na virada do mês ou do ano. Para reutilizar o modelo, marque “**Deixar as datas em branco**”. Escolha A4 ou Carta e selecione o mesmo tamanho na janela de impressão. Imprima ou escolha “Salvar como PDF”.
 
-## Como registrar duas medições
+## O que anotar nos dois campos de medição?
 
-Cada data tem uma linha para a manhã e outra para a noite. Anote o horário à mão. Em cada medição, copie os dois valores do aparelho em mmHg: o valor sistólico antes da barra e o diastólico depois. Por exemplo, se o aparelho mostrar 124 por 78 e depois 121 por 76, escreva **124/78** em Medição 1 e **121/76** em Medição 2. Os números são exemplos do formato.
+Cada campo recebe uma medida completa em milímetros de mercúrio (mmHg). Anote primeiro a pressão **sistólica** e depois a **diastólica**. Se o aparelho mostrar 126 por 78 e depois 123 por 76, escreva `126/78` no primeiro campo e `123/76` no segundo. São exemplos de preenchimento, não metas.
 
-Registre o pulso em batimentos por minuto. Use a coluna de observações para anotar o contexto ou um segundo valor de pulso. Siga o calendário combinado com seu profissional de saúde e leve a folha preenchida à consulta. A página apenas prepara um formulário em branco. Seu nome e suas medições ficam no papel.
+Anote o pulso em batimentos por minuto. Use as notas para lembrar o que deseja comentar na consulta, como uma troca de braçadeira ou uma medição repetida.
 
-Para visualizar as próximas consultas, imprima um [calendário mensal](../printable-monthly-calendar/).
+## Com que frequência registrar a pressão?
+
+Há uma linha para a manhã e outra para a noite, cada uma com espaço para duas medições. Siga os horários e a técnica indicados pelo profissional de saúde. Deixe os campos não utilizados em branco. A tabela não interpreta os resultados.
+
+Escreva seu nome e as medições no papel impresso. A página não solicita esses dados. Se tiver registros de várias semanas em PDF, você pode [juntar os arquivos](../pdf-merger/) antes da consulta.

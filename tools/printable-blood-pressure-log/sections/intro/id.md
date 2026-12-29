@@ -1,11 +1,15 @@
-## Cetak catatan tekanan darah tujuh hari
+## Cara mencetak tabel tekanan darah mingguan
 
-Tanggal mulai secara bawaan adalah hari ini. Centang “Kosongkan tanggal” untuk mencetak lembar yang dapat digunakan berulang kali, atau pilih hari pertama Anda berencana mencatat. Lembar ini mencakup tujuh hari berturut-turut, termasuk saat berganti bulan atau tahun. Pilih A4 atau US Letter dan samakan ukurannya di dialog cetak. Gunakan orientasi potret dan matikan header serta footer browser. Untuk menyimpan lembar kosong, pilih **Simpan sebagai PDF** jika tersedia.
+Pilih tanggal mulai. Tabel mencakup tujuh hari berturut-turut meskipun berganti bulan atau tahun. Agar lembar dapat digunakan untuk minggu mana pun, pilih “**Kosongkan tanggal**”. Pilih A4 atau Letter dan atur ukuran yang sama di jendela cetak. Cetak atau pilih “Simpan sebagai PDF”.
 
-## Cara mencatat dua hasil pengukuran
+## Apa yang diisi di kedua kolom hasil?
 
-Setiap tanggal memiliki baris pagi dan malam. Tulis waktunya di kertas. Untuk setiap pengukuran, salin kedua angka dari alat dalam mmHg, dengan tekanan sistolik sebelum garis miring dan diastolik sesudahnya. Misalnya, jika alat menunjukkan 124 dan 78 lalu 121 dan 76, tulis **124/78** pada Pengukuran 1 dan **121/76** pada Pengukuran 2. Ini adalah contoh format.
+Setiap kolom memuat satu hasil pengukuran lengkap dalam milimeter air raksa (mmHg). Tulis tekanan **sistolik** dahulu, lalu **diastolik**. Jika alat menunjukkan 126 dan 78, lalu 123 dan 76, tulis `126/78` di kolom pertama dan `123/76` di kolom kedua. Angka ini hanya contoh penulisan, bukan target.
 
-Catat denyut nadi dalam jumlah per menit. Gunakan kolom catatan untuk mencatat keadaan atau nilai denyut nadi kedua. Ikuti jadwal yang disepakati dengan tenaga kesehatan dan bawa lembar yang telah diisi saat konsultasi. Halaman ini hanya menyiapkan formulir kosong. Nama dan hasil pengukuran Anda tetap di kertas.
+Catat denyut nadi per menit. Gunakan kolom catatan untuk hal yang ingin dibahas saat konsultasi, seperti penggantian manset atau pengukuran ulang.
 
-Untuk melihat jadwal konsultasi mendatang, cetak [kalender bulanan](../printable-monthly-calendar/).
+## Seberapa sering tekanan darah perlu dicatat?
+
+Baris pagi dan malam masing-masing menyediakan ruang untuk dua hasil pengukuran. Ikuti jadwal dan cara pengukuran dari tenaga kesehatan. Biarkan kolom yang tidak digunakan tetap kosong. Tabel ini tidak menafsirkan hasil pengukuran.
+
+Tulis nama dan hasil pengukuran di kertas cetakan. Halaman ini tidak meminta data tersebut. Jika menyimpan PDF untuk beberapa minggu, Anda bisa [menggabungkan berkas](../pdf-merger/) sebelum konsultasi.

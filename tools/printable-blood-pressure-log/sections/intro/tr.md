@@ -1,11 +1,15 @@
-## Yedi günlük tansiyon takip çizelgesi yazdırın
+## Haftalık tansiyon takip çizelgesi nasıl yazdırılır?
 
-Varsayılan olarak bugünün tarihi seçilir; kayıt tutacağınız ilk günü seçebilirsiniz. Tekrar kullanılabilecek kopyalar için **Tarihleri boş bırak** seçeneğini işaretleyin. Çizelge, ay ya da yıl değişse bile art arda yedi günü kapsar. A4 veya US Letter seçin ve yazdırma penceresinde aynı boyutu ayarlayın. Dikey yönü seçin; tarayıcı üst ve alt bilgilerini kapatın. Boş bir kopya saklamak için varsa **PDF olarak kaydet** seçeneğini kullanın.
+Başlangıç tarihini seçin. Çizelge ay veya yıl değişse bile art arda yedi günü kapsar. Aynı şablonu tekrar kullanmak için “**Tarihleri boş bırak**” seçeneğini işaretleyin. A4 veya Letter seçip yazdırma penceresinde aynı boyutu ayarlayın. Çizelgeyi yazdırın veya PDF olarak kaydedin.
 
-## İki ölçüm nasıl kaydedilir?
+## İki ölçüm kutusuna ne yazılır?
 
-Her tarih için bir sabah ve bir akşam satırı vardır. Saati kâğıda yazın. Her ölçümde cihazdaki iki değeri mmHg cinsinden aktarın: eğik çizgiden önce sistolik, sonra diyastolik basıncı yazın. Örneğin cihaz önce 124'e 78, ardından 121'e 76 gösteriyorsa Ölçüm 1 altına **124/78**, Ölçüm 2 altına **121/76** yazın. Bunlar yazım biçimine ilişkin örneklerdir.
+Her kutuya milimetre cıva (mmHg) cinsinden bir ölçümün iki değerini de yazın. Önce **büyük tansiyonu** (sistolik), sonra **küçük tansiyonu** (diyastolik) kaydedin. Cihaz önce 126 ve 78, sonra 123 ve 76 gösterirse ilk kutuya `126/78`, ikinciye `123/76` yazın. Bunlar yalnızca yazım örneğidir, hedef değer değildir.
 
-Nabzı dakikadaki atım sayısı olarak kaydedin. Notlar sütununa ilgili bilgileri veya ikinci nabız değerini yazabilirsiniz. Sağlık uzmanınızla kararlaştırdığınız programa uyun ve doldurulmuş çizelgeyi randevunuza götürün. Sayfa yalnızca boş bir form hazırlar. Adınız ve ölçümleriniz kâğıtta kalır.
+Nabzı dakikadaki atım sayısı olarak yazın. Notlara manşet değişimi veya tekrarlanan ölçüm gibi randevuda konuşmak istediğiniz ayrıntıları ekleyebilirsiniz.
 
-Yaklaşan randevularınızı görmek için [aylık takvim](../printable-monthly-calendar/) yazdırın.
+## Tansiyonumu ne sıklıkla kaydetmeliyim?
+
+Sabah ve akşam satırlarının her birinde iki ölçüm için yer vardır. Ölçüm zamanı ve yöntemi için sağlık uzmanınızın önerilerine uyun. Kullanmadığınız kutuları boş bırakın. Çizelge sonuçları yorumlamaz.
+
+Adınızı ve ölçümleri basılı kâğıda yazın. Sayfa bu bilgileri istemez. Birkaç haftalık PDF dosyanız varsa randevudan önce [dosyaları birleştirebilirsiniz](../pdf-merger/).

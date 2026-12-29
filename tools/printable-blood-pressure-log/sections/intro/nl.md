@@ -1,11 +1,15 @@
-## Een bloeddrukdagboek voor zeven dagen afdrukken
+## Een bloeddrukdagboek voor een week afdrukken
 
-De startdatum staat standaard op vandaag. Vink ‘Datums leeg laten’ aan om herbruikbare exemplaren af te drukken, of kies de eerste dag waarop je wilt registreren. Het blad beslaat zeven opeenvolgende dagen, ook over een maand- of jaarwisseling heen. Kies A4 of US Letter en stel hetzelfde formaat in het afdrukvenster in. Kies de staande afdrukstand en schakel de kop- en voetteksten van de browser uit. Kies **Opslaan als pdf** als die optie beschikbaar is om een leeg exemplaar te bewaren.
+Kies de eerste dag. Het blad beslaat zeven opeenvolgende dagen, ook als een nieuwe maand of een nieuw jaar begint. Kies ‘**Datums leeg laten**’ voor herbruikbare exemplaren. Kies A4 of US Letter en stel in het afdrukvenster hetzelfde formaat in. Druk het blad af of sla het op als pdf.
 
-## Twee metingen noteren
+## Wat vul je in de twee meetvakken in?
 
-Elke datum heeft een rij voor de ochtend en een voor de avond. Schrijf de tijd met de hand op. Neem bij elke meting beide waarden in mmHg over van de meter: de bovendruk vóór de schuine streep en de onderdruk erna. Geeft de meter bijvoorbeeld eerst 124 over 78 en daarna 121 over 76 aan, schrijf dan **124/78** bij Meting 1 en **121/76** bij Meting 2. Dit zijn voorbeelden van de schrijfwijze.
+Elk vak is voor één volledige meting in millimeter kwik (mmHg). Schrijf eerst de **bovendruk** en dan de **onderdruk** op. Geeft de meter 126 over 78 en daarna 123 over 76 aan, schrijf dan `126/78` in het eerste vak en `123/76` in het tweede. Dit zijn invulvoorbeelden, geen streefwaarden.
 
-Noteer de pols in slagen per minuut. Gebruik de kolom met notities voor omstandigheden of een tweede polswaarde. Volg het schema dat je met je zorgverlener hebt afgesproken en neem het ingevulde blad mee naar je afspraak. De pagina maakt alleen een leeg formulier. Je naam en metingen blijven op papier.
+Noteer je pols in slagen per minuut. Schrijf bij de notities wat je wilt bespreken, bijvoorbeeld een andere manchet of een herhaalde meting.
 
-Druk voor een overzicht van komende afspraken een [maandkalender](../printable-monthly-calendar/) af.
+## Hoe vaak noteer je de bloeddruk?
+
+Voor de ochtend en avond is er elk een rij met ruimte voor twee metingen. Volg voor het tijdstip en de manier van meten de afspraken met je zorgverlener. Laat ongebruikte vakken leeg. Het dagboek beoordeelt de waarden niet.
+
+Schrijf je naam en metingen op de afdruk. De pagina vraagt niet om deze gegevens. Je kunt de pdf’s van meerdere weken vóór je afspraak [samenvoegen](../pdf-merger/).

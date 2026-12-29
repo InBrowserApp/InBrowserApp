@@ -1,11 +1,15 @@
-## In bảng theo dõi huyết áp bảy ngày
+## Cách in bảng theo dõi huyết áp hằng tuần
 
-Ngày bắt đầu mặc định là hôm nay. Chọn “Để trống ngày” để in các bản có thể dùng nhiều lần, hoặc chọn ngày đầu tiên dự định ghi. Bảng gồm bảy ngày liên tiếp, kể cả khi sang tháng hoặc năm mới. Chọn A4 hoặc US Letter và chọn cùng khổ giấy trong hộp thoại in. Chọn hướng dọc và tắt đầu trang, chân trang của trình duyệt. Để giữ một bản trống, chọn **Lưu dưới dạng PDF** nếu có.
+Chọn ngày bắt đầu. Bảng gồm bảy ngày liên tiếp, kể cả khi sang tháng hoặc năm mới. Để dùng mẫu nhiều lần, chọn “**Để trống ngày**”. Chọn khổ A4 hoặc Letter và đặt cùng khổ giấy trong cửa sổ in. In bảng hoặc chọn lưu dưới dạng PDF.
 
-## Cách ghi hai lần đo
+## Ghi gì vào hai ô đo huyết áp?
 
-Mỗi ngày có một dòng buổi sáng và một dòng buổi tối. Ghi giờ trên giấy. Với mỗi lần đo, chép cả hai số trên máy theo đơn vị mmHg, ghi huyết áp tâm thu trước dấu gạch chéo và tâm trương sau dấu đó. Ví dụ, nếu máy lần lượt hiển thị 124 và 78, rồi 121 và 76, hãy ghi **124/78** ở Lần đo 1 và **121/76** ở Lần đo 2. Đây là ví dụ về cách ghi.
+Mỗi ô ghi đầy đủ kết quả của một lần đo, tính bằng milimét thủy ngân (mmHg). Ghi huyết áp **tâm thu** trước, rồi đến huyết áp **tâm trương**. Nếu máy lần lượt hiển thị 126 và 78, sau đó 123 và 76, ghi `126/78` vào ô đầu và `123/76` vào ô thứ hai. Đây chỉ là ví dụ về cách ghi, không phải chỉ số mục tiêu.
 
-Ghi mạch theo số lần mỗi phút. Dùng cột ghi chú để ghi hoàn cảnh hoặc giá trị mạch lần thứ hai. Thực hiện theo lịch đã thống nhất với nhân viên y tế và mang bảng đã điền đến buổi khám. Trang này chỉ tạo biểu mẫu trống. Tên và các kết quả đo của bạn được ghi trên giấy.
+Ghi số nhịp tim mỗi phút vào cột mạch. Cột ghi chú dành cho những điều bạn muốn trao đổi khi đi khám, chẳng hạn như thay vòng bít hoặc đo lại.
 
-Để xem các lịch hẹn sắp tới, hãy in [lịch tháng](../printable-monthly-calendar/).
+## Nên ghi huyết áp bao lâu một lần?
+
+Mỗi ngày có một dòng cho buổi sáng và một dòng cho buổi tối, mỗi dòng đủ chỗ ghi hai lần đo. Hãy làm theo lịch và cách đo do nhân viên y tế hướng dẫn. Để trống các ô không dùng. Bảng chỉ ghi nhận kết quả, không đánh giá chỉ số.
+
+Ghi tên và kết quả lên giấy đã in. Trang này không yêu cầu nhập các thông tin đó. Nếu đã lưu nhiều tuần dưới dạng PDF, bạn có thể [gộp các tệp](../pdf-merger/) trước khi đi khám.

@@ -1,11 +1,15 @@
-## Imprimir un registro de presión arterial de siete días
+## Cómo imprimir un registro semanal de presión arterial
 
-La fecha de inicio es hoy por defecto. Marca «Dejar las fechas en blanco» para imprimir copias reutilizables o elige el primer día que quieras registrar. La hoja abarca siete días consecutivos, incluso cuando cambian el mes o el año. Elige A4 o Carta y selecciona el mismo tamaño en el cuadro de impresión. Usa orientación vertical y desactiva los encabezados y pies de página del navegador. Para conservar una copia en blanco, elige **Guardar como PDF** si está disponible.
+Elige la fecha de inicio. La hoja cubre siete días consecutivos, aunque cambie el mes o el año. Para reutilizar el modelo, selecciona «**Dejar las fechas en blanco**». Elige A4 o carta y usa el mismo tamaño en el cuadro de impresión. Imprime la hoja o selecciona «Guardar como PDF».
 
-## Cómo anotar dos mediciones
+## ¿Qué se anota en las dos casillas de lectura?
 
-Cada fecha tiene una fila para la mañana y otra para la noche. Escribe la hora a mano. En cada medición, copia los dos valores del aparato en mmHg: el sistólico antes de la barra y el diastólico después. Por ejemplo, si el aparato muestra primero 124 sobre 78 y luego 121 sobre 76, escribe **124/78** en Medición 1 y **121/76** en Medición 2. Son ejemplos del formato.
+Cada casilla contiene una medición completa en milímetros de mercurio (mmHg). Anota primero la presión **sistólica** y después la **diastólica**. Si el tensiómetro indica 126 sobre 78 y luego 123 sobre 76, escribe `126/78` en la primera casilla y `123/76` en la segunda. Son ejemplos de anotación, no valores objetivo.
 
-Anota el pulso en latidos por minuto. Usa la columna de notas para indicar circunstancias o un segundo valor de pulso. Sigue el calendario acordado con tu profesional de salud y lleva la hoja completada a tu cita. La página solo prepara un formulario en blanco. Tu nombre y tus mediciones quedan en el papel.
+Anota el pulso en latidos por minuto. Usa las notas para recordar qué comentar en la consulta, por ejemplo un cambio de manguito o una medición repetida.
 
-Para ver tus próximas citas, imprime un [calendario mensual](../printable-monthly-calendar/).
+## ¿Con qué frecuencia debo registrar la presión?
+
+Hay una fila por la mañana y otra por la noche, con espacio para dos lecturas en cada una. Sigue los horarios y las instrucciones de medición de tu profesional de salud. Deja vacías las casillas que no uses. La hoja no interpreta los resultados.
+
+Escribe tu nombre y las lecturas en la hoja impresa. La página no pide esos datos. Si tienes varias semanas en PDF, puedes [unir los archivos](../pdf-merger/) antes de la consulta.
