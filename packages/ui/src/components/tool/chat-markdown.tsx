@@ -44,6 +44,10 @@ type Messages = {
 
 const action = "h-auto min-h-10 max-w-full whitespace-normal"
 const bar = "flex flex-wrap items-center justify-between gap-2"
+function excerpt(text: string, limit: number) {
+  return text.slice(0, limit).replace(/\p{Cs}$/u, "")
+}
+
 function Preview({ file, m }: { file: File; m: Messages }) {
   const [preview, setPreview] = useState<string | null>("")
   const text = preview ?? ""
@@ -93,7 +97,7 @@ function Preview({ file, m }: { file: File; m: Messages }) {
           dir="auto"
           readOnly
           spellCheck={false}
-          value={text.slice(0, limit)}
+          value={excerpt(text, limit)}
           className="field-sizing-fixed h-80 min-w-0 font-mono text-sm"
         />
       )}
@@ -264,7 +268,7 @@ export function ChatMarkdown({
                     >
                       {matches.map(({ file, title }, i) => (
                         <option key={file.name} value={i}>
-                          {file.name.split("-", 1)[0]} · {title.slice(0, 180)}
+                          {file.name.split("-", 1)[0]} · {excerpt(title, 180)}
                         </option>
                       ))}
                     </select>

@@ -57,13 +57,14 @@ function setup() {
 }
 it("filters the active preview only and exports all readable conversations", async () => {
   const { reply } = setup()()
-  const notes = [note("Market"), note("Books", "x".repeat(32001))]
+  const notes = [note("Market"), note("Books", "x".repeat(31999) + "📚")]
   reply({ notes, skipped: 1 })
   await screen.findByDisplayValue("Market")
   click(m.download)
   expect(downloadBlob).toHaveBeenCalledWith(notes[0]!.file, notes[0]!.file.name)
   fireEvent.change(screen.getByLabelText(m.select), { target: { value: "1" } })
   await screen.findByText(m.partial)
+  expect(screen.getByDisplayValue("x".repeat(31999))).toBeTruthy()
   const input = screen.getByRole("searchbox")
   fireEvent.change(input, { target: { value: "zzz" } })
   expect(screen.getByText(m.matches)).toBeTruthy()

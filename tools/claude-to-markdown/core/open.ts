@@ -1,3 +1,4 @@
+import { chatMarkdownName } from "@workspace/ui/lib/chat-markdown-name"
 import { openZipArchive } from "@workspace/archive/zip"
 
 export type Labels = { user: string; untitled: string }
@@ -47,14 +48,9 @@ async function parse(file: Blob, labels: Labels) {
       (typeof chat.name === "string" &&
         chat.name.replace(/\s+/gu, " ").trim()) ||
       labels.untitled
-    const stem = Array.from(title.slice(0, 120))
-      .slice(0, 60)
-      .join("")
-      .replace(/[<>:"/\\|?*\p{Cc}\p{Bidi_Control}]/gu, "-")
-    const name = String(notes.length + 1).padStart(4, "0") + "-" + stem + ".md"
     const file = new File(
       ["# " + title + "\n\n" + parts.join("\n\n") + "\n"],
-      name,
+      chatMarkdownName(title, notes.length + 1),
       { type: "text/markdown;charset=utf-8" }
     )
     notes.push({ title, file })

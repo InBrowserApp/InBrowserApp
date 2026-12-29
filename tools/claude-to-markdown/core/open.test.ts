@@ -138,7 +138,8 @@ it("keeps the legacy text of a message with an empty block list", async () => {
   )
   if (typeof data === "string") throw Error(data)
   const note = data.notes[0]!.file
-  expect(new TextEncoder().encode(note.name).length).toBeLessThanOrEqual(255)
+  expect(new TextEncoder().encode(note.name).length).toBeLessThanOrEqual(244)
+  expect(note.name.endsWith("📚.md")).toBe(true)
   expect(await note.text()).toContain(text)
 })
 it("reports errors without returning the original private data from the worker", async () => {

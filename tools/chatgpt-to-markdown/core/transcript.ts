@@ -1,3 +1,5 @@
+import { chatMarkdownName } from "@workspace/ui/lib/chat-markdown-name"
+
 type ObjectMap = Record<string, unknown>
 export type Labels = { user: string; untitled: string }
 export type Note = { title: string; file: File }
@@ -101,13 +103,10 @@ export function note(
   const result = transcript(chat, labels)
   if (!result) return
   const { title, text } = result
-  const stem = Array.from(title.slice(0, 150))
-    .slice(0, 60)
-    .join("")
-    .replace(/[<>:"/\\|?*\p{Cc}\p{Bidi_Control}]/gu, "-")
-  const name = String(number).padStart(4, "0") + "-" + stem + ".md"
   return {
     title,
-    file: new File([text], name, { type: "text/markdown;charset=utf-8" }),
+    file: new File([text], chatMarkdownName(title, number), {
+      type: "text/markdown;charset=utf-8",
+    }),
   }
 }
