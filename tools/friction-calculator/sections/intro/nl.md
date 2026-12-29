@@ -14,6 +14,6 @@ Pas vlak voordat het blok gaat glijden, bereik je de grens van 40 N. Gebruik voo
 
 ## Van massa naar normaalkracht
 
-De normaalkracht staat loodrecht op het contactvlak. Op een horizontale vloer is ze even groot als de zwaartekracht als er verticaal evenwicht is en er geen andere verticale krachten zijn. Voor een blok van 10 kg geeft de [krachtberekening](../force-calculator/) dan `10 kg × 9,81 m/s² = 98,1 N`.
+De normaalkracht staat loodrecht op het contactvlak. Op een horizontale vloer is ze even groot als de zwaartekracht als er verticaal evenwicht is en er geen andere verticale krachten zijn. Voor een blok van 10 kg geeft de [krachtberekening](../force-calculator/) dan `10 kg × 9,80665 m/s² ≈ 98,07 N`.
 
 Op een [hellend vlak](../inclined-plane-calculator/) telt alleen de component van de zwaartekracht loodrecht op het vlak mee voor de normaalkracht.

@@ -14,6 +14,6 @@ Först när klossen är på väg att börja glida når friktionskraften 40 N. L�
 
 ## Från massa till normalkraft
 
-Normalkraften är vinkelrät mot underlaget. När klossen ligger stilla på ett plant, vågrätt golv och bara tyngdkraften och normalkraften verkar i lodrät riktning är krafterna lika stora. För en massa på 10 kg blir [tyngdkraften](../force-calculator/) `10 kg × 9,81 m/s² = 98,1 N`.
+Normalkraften är vinkelrät mot underlaget. När klossen ligger stilla på ett plant, vågrätt golv och bara tyngdkraften och normalkraften verkar i lodrät riktning är krafterna lika stora. För en massa på 10 kg blir [tyngdkraften](../force-calculator/) `10 kg × 9,80665 m/s² ≈ 98,07 N`.
 
 På ett [lutande plan](../inclined-plane-calculator/) är det bara tyngdkraftens komponent vinkelrätt mot planet som trycker klossen mot underlaget.

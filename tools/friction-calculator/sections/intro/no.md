@@ -14,6 +14,6 @@ Først like før klossen begynner å gli, når friksjonen 40 N. Bruk måleverdie
 
 ## Fra masse til normalkraft
 
-Normalkraften står vinkelrett på underlaget. Når en kloss ligger i ro på et vannrett gulv og bare tyngdekraften og normalkraften virker loddrett, er disse kreftene like store. Med en masse på 10 kg gir [kraftkalkulatoren](../force-calculator/) en tyngdekraft på `10 kg × 9,81 m/s² = 98,1 N`.
+Normalkraften står vinkelrett på underlaget. Når en kloss ligger i ro på et vannrett gulv og bare tyngdekraften og normalkraften virker loddrett, er disse kreftene like store. Med en masse på 10 kg gir [kraftkalkulatoren](../force-calculator/) en tyngdekraft på `10 kg × 9,80665 m/s² ≈ 98,07 N`.
 
 På et [skråplan](../inclined-plane-calculator/) er det bare komponenten av tyngdekraften vinkelrett på planet som presser klossen mot underlaget.
