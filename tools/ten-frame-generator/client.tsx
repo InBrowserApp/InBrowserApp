@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react"
+import { useEffect, useRef, useState } from "react"
 import { createPortal } from "react-dom"
 import { Button } from "@workspace/ui/components/ui/button"
 import { ChevronLeft, ChevronRight, Printer } from "@workspace/ui/icons"
@@ -45,6 +45,8 @@ export default function TenFrameGenerator({
   const [labels, setLabels] = useState(true)
   const [paper, setPaper] = useState("a4")
   const [page, setPage] = useState(0)
+  const previous = useRef<HTMLButtonElement>(null)
+  const next = useRef<HTMLButtonElement>(null)
   const set = mode === "set"
   const blank = mode === "blank"
   const max = double ? 20 : 10
@@ -209,9 +211,13 @@ export default function TenFrameGenerator({
               <Button
                 variant="outline"
                 size="icon"
+                ref={previous}
                 aria-label={m.previous}
                 disabled={!page}
-                onClick={() => setPage(page - 1)}
+                onClick={() => {
+                  if (page - 1 === 0) next.current?.focus()
+                  setPage(page - 1)
+                }}
               >
                 <ChevronLeft className="rtl:rotate-180" />
               </Button>
@@ -223,9 +229,13 @@ export default function TenFrameGenerator({
               <Button
                 variant="outline"
                 size="icon"
+                ref={next}
                 aria-label={m.next}
                 disabled={page === pages - 1}
-                onClick={() => setPage(page + 1)}
+                onClick={() => {
+                  if (page + 1 === pages - 1) previous.current?.focus()
+                  setPage(page + 1)
+                }}
               >
                 <ChevronRight className="rtl:rotate-180" />
               </Button>
