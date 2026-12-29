@@ -60,7 +60,7 @@ it("removes stale printable dates when a week would cross the supported range", 
   const input = screen.getByLabelText(m.start)
   fireEvent.change(input, { target: { value: "9999-12-26" } })
   expect(screen.getByRole("alert").textContent).toBe(m.invalid)
-  expect(document.querySelector(".bp-print")).toBeNull()
+  expect(document.querySelector(".bp-print")?.textContent).toBe(m.invalid)
   expect(screen.getByRole<HTMLButtonElement>("button").disabled).toBe(true)
   fireEvent.change(input, { target: { value: "2025-03-08" } })
   expect(document.querySelectorAll(".bp-print time")).toHaveLength(7)

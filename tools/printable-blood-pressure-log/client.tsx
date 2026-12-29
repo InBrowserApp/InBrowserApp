@@ -157,10 +157,10 @@ export default function BloodPressureLog({
         </p>
       )}
       {sheet && <div className="bp-preview">{sheet}</div>}
-      {sheet &&
+      {date !== undefined &&
         createPortal(
           <div className="bp-print" data-size={paper}>
-            {sheet}
+            {sheet || m.invalid}
           </div>,
           document.body
         )}
