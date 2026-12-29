@@ -8,6 +8,8 @@ Unduh CSV dan buka di Excel atau Google Sheets. Jika semuanya muncul dalam satu 
 
 Cap waktu mencatat waktu pemutaran berakhir dalam UTC. Ekspor standar memiliki ketelitian hingga menit. Durasi adalah waktu yang diputar, bukan panjang penuh lagu. Contohnya, `90000` milidetik adalah 90 detik. Untuk membandingkan waktu mendengarkan menurut artis, jumlahkan milidetik dalam tabel pivot dan bagi dengan `3600000` untuk mendapatkan jam.
 
+## Kolom kosong dan privasi
+
 Sel kosong berarti sumber tidak menyertakan detail tersebut. Rekaman tanpa waktu berakhir yang valid atau jumlah milidetik berupa bilangan bulat nonnegatif dilewati. CSV tidak menyertakan kolom akun, alamat IP, perangkat, dan lokasi. Namun, CSV tetap mengungkap kebiasaan mendengarkan, jadi periksa sebelum membagikannya. Apostrof melindungi teks yang mungkin ditafsirkan spreadsheet sebagai rumus.
 
 Untuk peringkat dan total bulanan, gunakan [Statistik Mendengarkan Spotify](../spotify-listening-stats/). Untuk menyimpan buku kerja Excel, gunakan [CSV ke XLSX](../csv-to-xlsx-converter/).

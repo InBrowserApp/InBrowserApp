@@ -8,6 +8,8 @@ Tải CSV xuống và mở bằng Excel hoặc Google Sheets. Nếu mọi thứ 
 
 Dấu thời gian ghi lại thời điểm kết thúc phát theo UTC. Bản xuất tiêu chuẩn có độ chính xác đến phút. Thời lượng là thời gian đã phát, không phải độ dài đầy đủ của bài hát. Ví dụ, `90000` mili giây là 90 giây. Để so sánh thời gian nghe theo nghệ sĩ, hãy cộng mili giây trong bảng tổng hợp rồi chia cho `3600000` để đổi ra giờ.
 
+## Các trường để trống và quyền riêng tư
+
 Ô trống nghĩa là nguồn không có thông tin đó. Các bản ghi thiếu thời điểm kết thúc hợp lệ hoặc số mili giây nguyên không âm sẽ bị bỏ qua. CSV không chứa các trường tài khoản, địa chỉ IP, thiết bị và vị trí. Tuy nhiên, tệp vẫn tiết lộ thói quen nghe, vì vậy hãy kiểm tra trước khi chia sẻ. Dấu nháy đơn bảo vệ văn bản mà bảng tính có thể hiểu là công thức.
 
 Để xem bảng xếp hạng và tổng theo tháng, hãy dùng [Thống kê nghe Spotify](../spotify-listening-stats/). Để lưu sổ làm việc Excel, hãy dùng [CSV sang XLSX](../csv-to-xlsx-converter/).

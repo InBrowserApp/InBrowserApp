@@ -8,6 +8,8 @@ Ladda ner CSV-filen och öppna den i Excel eller Google Sheets. Om allt visas i 
 
 Tidsstämpeln visar när uppspelningen slutade i UTC. Standardexporten har minutprecision. Tiden är den uppspelade tiden, inte låtens fulla längd. Till exempel är `90000` millisekunder 90 sekunder. För att jämföra lyssningstid per artist kan du summera millisekunderna i en pivottabell och dela med `3600000` för att få timmar.
 
+## Tomma fält och integritet
+
 Tomma celler betyder att källan inte innehöll uppgiften. Poster utan giltig sluttid eller ett icke-negativt heltal millisekunder hoppas över. CSV-filen utelämnar fält för konto, IP-adress, enhet och plats. Den visar ändå lyssningsvanor, så granska den innan du delar den. En apostrof skyddar text som ett kalkylblad kan tolka som en formel.
 
 För rankningar och månadssummor, använd [Spotify lyssningsstatistik](../spotify-listening-stats/). För att spara en Excel-arbetsbok, använd [CSV / TSV till XLSX-konverterare](../csv-to-xlsx-converter/).

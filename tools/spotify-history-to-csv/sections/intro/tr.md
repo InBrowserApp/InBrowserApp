@@ -8,6 +8,8 @@ CSV dosyasını indirin ve Excel veya Google Sheets’te açın. Her şey tek bi
 
 Zaman damgası, oynatmanın UTC olarak ne zaman bittiğini kaydeder. Standart dışa aktarma zamanı dakika hassasiyetinde verir. Süre, şarkının tam uzunluğu değil, dinlenen süredir. Örneğin `90000` milisaniye 90 saniyedir. Sanatçıya göre dinleme süresini karşılaştırmak için bir özet tabloda milisaniyeleri toplayın ve saat cinsinden sonuç için `3600000` değerine bölün.
 
+## Boş alanlar ve gizlilik
+
 Boş hücreler, kaynakta ilgili bilginin bulunmadığı anlamına gelir. Geçerli bir bitiş zamanı veya negatif olmayan tam sayı şeklinde milisaniye değeri bulunmayan kayıtlar atlanır. CSV hesap, IP adresi, cihaz ve konum alanlarını içermez. Yine de dinleme alışkanlıklarını gösterir; bu nedenle paylaşmadan önce dosyayı kontrol edin. Kesme işareti, elektronik tablonun formül olarak yorumlayabileceği metni korur.
 
 Sıralamalar ve aylık toplamlar için [Spotify Dinleme İstatistikleri](../spotify-listening-stats/) aracını kullanın. Excel çalışma kitabı kaydetmek için [CSV’den XLSX’e](../csv-to-xlsx-converter/) aracını kullanın.

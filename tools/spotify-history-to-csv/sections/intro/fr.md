@@ -8,6 +8,8 @@ Téléchargez le CSV et ouvrez-le dans Excel ou Google Sheets. Si tout apparaît
 
 L’horodatage indique la fin de la lecture en UTC. L’export standard a une précision à la minute. La durée correspond au temps écouté, pas à la durée totale du titre. Par exemple, `90000` millisecondes font 90 secondes. Pour comparer le temps d’écoute par artiste, additionnez les millisecondes dans un tableau croisé dynamique et divisez par `3600000` pour obtenir des heures.
 
+## Champs vides et confidentialité
+
 Les cellules vides indiquent que la source ne contenait pas cette information. Les enregistrements sans heure de fin valide ou sans nombre entier non négatif de millisecondes sont ignorés. Le CSV exclut les champs de compte, d’adresse IP, d’appareil et de localisation. Il révèle néanmoins des habitudes d’écoute : vérifiez-le avant de le partager. Une apostrophe protège le texte qu’un tableur pourrait interpréter comme une formule.
 
 Pour les classements et les totaux mensuels, utilisez [Statistiques d’écoute Spotify](../spotify-listening-stats/). Pour enregistrer un classeur Excel, utilisez [Convertisseur CSV / TSV en XLSX](../csv-to-xlsx-converter/).

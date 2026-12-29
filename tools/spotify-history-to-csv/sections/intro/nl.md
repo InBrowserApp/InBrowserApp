@@ -8,6 +8,8 @@ Download de CSV en open deze in Excel of Google Sheets. Als alles in één kolom
 
 De tijdstempel geeft aan wanneer het afspelen eindigde in UTC. De standaardexport is nauwkeurig tot op de minuut. De duur is de afgespeelde tijd, niet de volledige lengte van een track. Bijvoorbeeld: `90000` milliseconden is 90 seconden. Om luistertijd per artiest te vergelijken, tel je de milliseconden op in een draaitabel en deel je door `3600000` voor uren.
 
+## Lege velden en privacy
+
 Lege cellen betekenen dat de bron die informatie niet bevatte. Records zonder geldige eindtijd of een niet-negatief geheel aantal milliseconden worden overgeslagen. De CSV laat velden voor account, IP-adres, apparaat en locatie weg. Het bestand toont nog steeds luistergewoonten, dus controleer het voordat je het deelt. Een apostrof beschermt tekst die een spreadsheet als formule zou kunnen interpreteren.
 
 Gebruik [Spotify luisterstatistieken](../spotify-listening-stats/) voor ranglijsten en maandtotalen. Gebruik [CSV/TSV-naar-XLSX-converter](../csv-to-xlsx-converter/) om een Excel-werkmap op te slaan.

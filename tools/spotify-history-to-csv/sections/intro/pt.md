@@ -8,6 +8,8 @@ Baixe o CSV e abra-o no Excel ou no Google Sheets. Se tudo aparecer em uma colun
 
 A data e hora registram quando a reprodução terminou em UTC. A exportação padrão tem precisão de minutos. A duração é o tempo reproduzido, não a duração total da música. Por exemplo, `90000` milissegundos equivalem a 90 segundos. Para comparar o tempo de escuta por artista, some os milissegundos em uma tabela dinâmica e divida por `3600000` para obter horas.
 
+## Campos vazios e privacidade
+
 Células vazias indicam que a fonte não incluía esse detalhe. Registros sem horário de término válido ou sem um número inteiro não negativo de milissegundos são ignorados. O CSV omite campos de conta, endereço IP, dispositivo e localização. Ele ainda revela hábitos de escuta, portanto revise-o antes de compartilhar. Um apóstrofo protege texto que uma planilha poderia interpretar como fórmula.
 
 Para classificações e totais mensais, use [Estatísticas de audição do Spotify](../spotify-listening-stats/). Para salvar uma pasta de trabalho do Excel, use [Conversor de CSV / TSV para XLSX](../csv-to-xlsx-converter/).

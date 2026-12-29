@@ -8,6 +8,8 @@ Scarica il CSV e aprilo in Excel o Google Sheets. Se tutto appare in una colonna
 
 La data e l’ora indicano quando è terminata la riproduzione in UTC. L’esportazione standard ha precisione al minuto. La durata è il tempo riprodotto, non la lunghezza totale del brano. Per esempio, `90000` millisecondi sono 90 secondi. Per confrontare il tempo di ascolto per artista, somma i millisecondi in una tabella pivot e dividili per `3600000` per ottenere le ore.
 
+## Campi vuoti e privacy
+
 Le celle vuote indicano che il dato non era presente nella fonte. I record senza un’ora di fine valida o un numero intero non negativo di millisecondi vengono ignorati. Il CSV omette i campi relativi ad account, indirizzo IP, dispositivo e posizione. Rivela comunque abitudini di ascolto, quindi controllalo prima di condividerlo. Un apostrofo protegge il testo che un foglio di calcolo potrebbe interpretare come formula.
 
 Per classifiche e totali mensili, usa [Statistiche di ascolto Spotify](../spotify-listening-stats/). Per salvare una cartella di lavoro Excel, usa [Convertitore da CSV / TSV a XLSX](../csv-to-xlsx-converter/).
