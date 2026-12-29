@@ -6849,7 +6849,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "Calculateur de fréquence propre masse-ressort",
+    name: "Calculateur de fréquence propre",
     slug: "spring-mass-calculator",
   },
   {

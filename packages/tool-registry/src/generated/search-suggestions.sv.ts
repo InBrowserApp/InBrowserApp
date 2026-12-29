@@ -6849,7 +6849,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "Kalkylator för fjäder-massa-systemets egenfrekvens",
+    name: "Beräkna egenfrekvens",
     slug: "spring-mass-calculator",
   },
   {

@@ -6849,7 +6849,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "Калькулятор собственной частоты пружинного маятника",
+    name: "Калькулятор собственной частоты",
     slug: "spring-mass-calculator",
   },
   {

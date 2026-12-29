@@ -6849,7 +6849,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "Eigenfrequentie veer-massasysteem berekenen",
+    name: "Eigenfrequentie berekenen",
     slug: "spring-mass-calculator",
   },
   {

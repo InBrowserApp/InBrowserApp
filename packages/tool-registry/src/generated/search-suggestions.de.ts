@@ -6849,7 +6849,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "Feder-Masse-Eigenfrequenz berechnen",
+    name: "Eigenfrequenz berechnen",
     slug: "spring-mass-calculator",
   },
   {

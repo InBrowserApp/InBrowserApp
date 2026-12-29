@@ -1,4 +1,4 @@
 {
-  "name": "Kalkulator częstotliwości własnej układu masa–sprężyna",
-  "description": "Oblicz częstotliwość własną i okres masy na sprężynie lub wyznacz parametry z zadanej częstotliwości."
+  "name": "Kalkulator częstotliwości drgań własnych",
+  "description": "Oblicz częstotliwość i okres drgań ciężarka na sprężynie albo dobierz masę lub stałą sprężystości dla zadanej częstotliwości lub okresu."
 }

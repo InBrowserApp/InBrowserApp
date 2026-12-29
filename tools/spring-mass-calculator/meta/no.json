@@ -1,4 +1,4 @@
 {
-  "name": "Kalkulator for egenfrekvens i fjær-masse-system",
-  "description": "Finn egenfrekvens og periode for en masse på en fjær, eller regn tilbake fra ønsket frekvens."
+  "name": "Beregn egenfrekvens",
+  "description": "Beregn egenfrekvens og periode for en masse i en fjær, eller finn massen eller fjærkonstanten som gir ønsket frekvens eller periode."
 }

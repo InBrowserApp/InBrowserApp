@@ -6849,7 +6849,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "Calculadora de frequência natural massa-mola",
+    name: "Calculadora de frequência natural",
     slug: "spring-mass-calculator",
   },
   {

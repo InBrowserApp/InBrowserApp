@@ -6849,7 +6849,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "เครื่องคำนวณความถี่ธรรมชาติของมวลและสปริง",
+    name: "เครื่องคำนวณความถี่ธรรมชาติ",
     slug: "spring-mass-calculator",
   },
   {

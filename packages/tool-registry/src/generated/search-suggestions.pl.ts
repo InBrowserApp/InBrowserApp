@@ -6849,7 +6849,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "Kalkulator częstotliwości własnej układu masa–sprężyna",
+    name: "Kalkulator częstotliwości drgań własnych",
     slug: "spring-mass-calculator",
   },
   {

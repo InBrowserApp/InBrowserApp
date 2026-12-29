@@ -1,4 +1,4 @@
 {
-  "name": "Feder-Masse-Eigenfrequenz berechnen",
-  "description": "Berechnen Sie Eigenfrequenz und Periodendauer eines Feder-Masse-Systems oder bestimmen Sie Werte aus einer Zielfrequenz."
+  "name": "Eigenfrequenz berechnen",
+  "description": "Berechne Eigenfrequenz und Schwingungsdauer eines Federpendels oder bestimme Masse oder Federkonstante für eine gewünschte Frequenz oder Periodendauer."
 }

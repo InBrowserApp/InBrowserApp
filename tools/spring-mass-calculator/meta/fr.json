@@ -1,4 +1,4 @@
 {
-  "name": "Calculateur de fréquence propre masse-ressort",
-  "description": "Calculez la fréquence propre et la période d’une masse sur ressort. Saisissez la masse et la raideur ou calculez à partir d’une fréquence ou période cible."
+  "name": "Calculateur de fréquence propre",
+  "description": "Calculez la fréquence propre et la période d’un système masse-ressort ou trouvez la masse ou la raideur nécessaire pour une fréquence ou une période donnée."
 }
