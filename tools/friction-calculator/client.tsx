@@ -43,9 +43,8 @@ export default function FrictionCalculator({
   const known = fields.filter((k) => k !== target)
   const { result, errors, error } = calculate(target, input, selected, lang)
   const label = (key: Field) => (key === "friction" ? m[kind] : m[key])
-  const sub = kind === "static" ? "ₛ" : "ₖ"
   const f = kind === "static" ? "fₛ,max" : "fₖ"
-  const mu = "μ" + sub
+  const mu = kind === "static" ? "μₛ" : "μₖ"
   const formula = {
     friction: f + " = " + mu + " × N",
     normal: "N = " + f + " / " + mu,
@@ -65,6 +64,7 @@ export default function FrictionCalculator({
       <select
         className={select + " shrink-0"}
         dir="ltr"
+        disabled={!ready}
         aria-label={m.unit.replace("{field}", label(key))}
         value={selected[key]}
         onChange={(e) => {
