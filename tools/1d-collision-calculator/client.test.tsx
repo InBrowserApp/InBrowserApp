@@ -1,0 +1,43 @@
+import { cleanup, fireEvent, render, screen } from "@testing-library/react"
+import { afterEach, expect, it } from "vitest"
+import CollisionCalculator from "./client"
+import m from "./messages/en.json"
+afterEach(cleanup)
+
+it("updates outcomes, retains custom restitution and restores the example", () => {
+  render(<CollisionCalculator lang="en" messages={m} />)
+  const mode = screen.getByRole("combobox")
+  const choose = (value: string) =>
+    fireEvent.change(mode, { target: { value } })
+  expect(screen.getByText("4 m/s")).toBeTruthy()
+  choose("custom")
+  fireEvent.change(screen.getByLabelText(m.e), { target: { value: "1.2" } })
+  expect(screen.getByText(m.range)).toBeTruthy()
+  choose("stick")
+  expect(screen.getAllByText("2 m/s")).toHaveLength(2)
+  choose("custom")
+  expect(screen.getByText(m.range)).toBeTruthy()
+  fireEvent.click(screen.getByText(m.clear))
+  expect(screen.getByText(m.empty)).toBeTruthy()
+  expect(
+    screen.getByRole("button", { name: m.copy }).hasAttribute("disabled")
+  ).toBe(true)
+  fireEvent.click(screen.getByText(m.example))
+  expect(screen.getByText("4 m/s")).toBeTruthy()
+  expect(document.activeElement).toBe(screen.getByLabelText(/Mass 1/))
+})
+it("withholds results for a widening gap and isolates signed RTL results", () => {
+  render(<CollisionCalculator lang="he" messages={m} />)
+  const velocity = screen.getByLabelText(/Initial velocity 1/)
+  fireEvent.change(velocity, { target: { value: "\u200f-2" } })
+  expect((velocity as HTMLInputElement).value).toBe("-2")
+  expect(screen.getByText(m.closing)).toBeTruthy()
+  fireEvent.change(velocity, { target: { value: "0.00000001" } })
+  const velocityText = new Intl.NumberFormat("he", {
+    notation: "scientific",
+    maximumSignificantDigits: 10,
+  }).format(1e-8 / 3)
+  expect(screen.getByText(velocityText + " m/s").getAttribute("dir")).toBe(
+    "ltr"
+  )
+})
