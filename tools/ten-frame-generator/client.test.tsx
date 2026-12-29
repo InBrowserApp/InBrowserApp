@@ -29,9 +29,9 @@ const view = <TenFrames lang="en" messages={m} />
 it("distinguishes blank templates from zero and prints the chosen paper", () => {
   const print = vi.fn()
   vi.stubGlobal("print", print)
-  render(view)
+  const { container } = render(view)
   expect(pages()).toHaveLength(1)
-  screen.getByRole("img", { name: m.blankSinglePage })
+  within(container).getByRole("img", { name: m.blankSinglePage })
   expect(pages()[0]!.querySelectorAll("path")).toHaveLength(3)
   expect(pages()[0]!.querySelector("text,circle")).toBeNull()
   change(m.content, "one")
@@ -45,10 +45,10 @@ it("distinguishes blank templates from zero and prints the chosen paper", () => 
 })
 
 it("fills both rows in order before starting the next frame", () => {
-  render(view)
+  const { container } = render(view)
   change(m.layout, "double")
   expect(pages()[0]!.querySelectorAll("path")).toHaveLength(4)
-  screen.getByRole("img", { name: m.blankDoublePage })
+  within(container).getByRole("img", { name: m.blankDoublePage })
   change(m.content, "one")
   change(m.number, "17")
   const paths = pages()[0]!.querySelectorAll("path")
