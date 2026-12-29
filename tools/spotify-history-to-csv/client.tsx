@@ -25,11 +25,8 @@ export default function SpotifyHistoryToCsv({
       })
   )
   function open(files: File[]) {
-    setName(
-      files.length > 1
-        ? files[0]!.name + " (+" + num(files.length - 1) + ")"
-        : files[0]!.name
-    )
+    const first = files[0]!.name
+    setName(files.length > 1 ? `(+${num(files.length - 1)}) ${first}` : first)
     setResult(undefined)
     run(files, setResult, () => setResult({ error: "error" }))
   }

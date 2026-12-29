@@ -8,7 +8,7 @@ export type Result =
   | { total: number; skipped: number; preview: string[][]; file: Blob }
 
 function text(value: unknown) {
-  return typeof value === "string" ? value : ""
+  return typeof value === "string" && value.trim() ? value : ""
 }
 
 function play(value: unknown) {

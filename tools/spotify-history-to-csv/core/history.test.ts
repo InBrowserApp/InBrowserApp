@@ -88,6 +88,8 @@ it("ignores malformed and mismatched URIs without losing the track metadata", as
         spotify_track_uri: "spotify:track:123",
         spotify_episode_uri: "bad",
         episode_name: {},
+        episode_show_name: "  ",
+        audiobook_chapter_title: "\t",
         audiobook_title: 42,
         audiobook_chapter_uri: "spotify:track:123",
       },

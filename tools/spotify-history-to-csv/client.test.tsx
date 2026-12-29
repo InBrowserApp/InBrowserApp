@@ -38,6 +38,7 @@ test("exports all rows and removes stale results when replaced", async () => {
     })
   load(JSON.stringify(Array(12).fill(visit)))
   await screen.findByText("12")
+  expect(screen.getByText("(+1) history.json")).toBeTruthy()
   expect(container.querySelectorAll("tbody tr")).toHaveLength(10)
   fireEvent.click(screen.getByText(m.download))
   const [blob, name] = vi.mocked(downloadBlob).mock.calls[0]!
