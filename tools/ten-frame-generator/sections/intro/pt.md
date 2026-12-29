@@ -7,6 +7,7 @@ Um quadro de dez tem duas filas de cinco quadrículas. Coloque uma ficha em cada
 Use os quadros vazios com moedas ou botões, ou coloque-os numa bolsa transparente para escrever com marcadores apagáveis. Escolha um número para obter um exemplo maior ou imprima o conjunto completo e recorte pelas linhas tracejadas. O conjunto inclui o zero, representado por um quadro vazio. Ative os números para distinguir o cartão do zero de um modelo vazio.
 
 Para um jogo de reconhecimento, oculte os números e mostre um cartão por breves instantes. Pergunte: «Quantos viste?» e «Como os viste?». Pode reconhecer-se o nove como um a menos do que dez.
+
 Peça às crianças que formem pares de cartões cuja soma seja dez. Quem tirar o 7 procura o 3. Como cada conjunto tem apenas um cartão com o 5, imprima outra cópia para mostrar `5 + 5 = 10`.
 
 ## Representar números de 11 a 20

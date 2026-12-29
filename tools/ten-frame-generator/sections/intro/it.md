@@ -7,6 +7,7 @@ La griglia ha due righe di cinque caselle. Metti un gettone per casella, complet
 Usa monete o bottoni sulle griglie vuote oppure infila il foglio in una busta trasparente e disegna con un pennarello cancellabile. Scegli un numero per una carta grande o stampa la serie completa e ritaglia lungo le linee tratteggiate. Anche lo zero ha una carta, senza pallini. Mostra i numeri per distinguerla da una griglia vuota.
 
 Nascondi i numeri e mostra una carta per un istante. Chiedi «Quanti pallini hai visto? Come hai fatto a capirlo?». Si può riconoscere il nove perché manca un pallino per arrivare a dieci.
+
 Invita i bambini a formare coppie di carte che insieme danno dieci. Chi pesca il 7 cerca il 3. Per mostrare `5 + 5 = 10`, stampa una seconda copia del mazzo perché c’è una sola carta con il 5.
 
 ## Rappresentare i numeri da 11 a 20

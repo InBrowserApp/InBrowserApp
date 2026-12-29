@@ -7,6 +7,7 @@ Un marco de diez tiene dos filas de cinco casillas. Coloca una ficha en cada cas
 Utiliza los marcos vacíos con monedas o botones, o mételos en una funda transparente para escribir con rotuladores borrables. Elige un número para obtener un ejemplo más grande o imprime la serie completa y recorta por las líneas discontinuas. La serie incluye el cero como un marco vacío. Activa los números para distinguir la tarjeta del cero de una plantilla vacía.
 
 Para un juego de reconocimiento, oculta los números y muestra una tarjeta brevemente. Pregunta: «¿Cuántos has visto?» y «¿Cómo los has visto?». Se puede reconocer el nueve como uno menos que diez.
+
 Propón buscar parejas que sumen diez. Quien saque el 7 tendrá que buscar el 3. Como solo hay un 5 en cada serie, imprime otra copia para formar la pareja `5 + 5 = 10`.
 
 ## Representar números del 11 al 20

@@ -7,6 +7,7 @@ Onluk çerçevede beşer kareden oluşan iki sıra vardır. Her kareye bir sayma
 Boş çerçeveleri bozuk para, düğme veya şeffaf dosya üzerinde silinebilir kalemlerle kullanmak için yazdırın. Daha büyük bir örnek için bir sayı seçin veya tam seti yazdırıp kesikli çizgilerden kesin. Sette sıfır, boş bir çerçeveyle gösterilir. Sıfır kartını boş şablondan ayırmak için sayıları gösterin.
 
 Hızlı bir tanıma oyunu için sayıları gizleyip bir kartı kısa süre gösterin. “Kaç tane gördün?” ve “Nasıl gördün?” diye sorun. Çocuk her noktayı saymadan dokuzun ondan bir eksik olduğunu fark edebilir.
+
 Çocuklardan toplamı on olan kartları eşleştirmelerini isteyin. 7 çeken çocuk 3’ü arar. Her sette yalnızca bir tane 5 kartı olduğu için `5 + 5 = 10` eşleşmesini göstermek üzere bir kopya daha yazdırın.
 
 ## 11 ile 20 arasındaki sayıları gösterme

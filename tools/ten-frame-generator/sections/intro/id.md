@@ -7,6 +7,7 @@ Bingkai sepuluh terdiri atas dua baris, masing-masing lima kotak. Letakkan satu 
 Cetak bingkai kosong untuk digunakan dengan koin, kancing, atau spidol hapus dalam sampul bening. Pilih satu bilangan untuk mencetak contoh yang lebih besar, atau cetak set lengkap dan potong mengikuti garis putus-putus. Set mencakup nol yang ditampilkan sebagai bingkai tanpa titik. Aktifkan label angka untuk membedakan kartu nol dari templat kosong.
 
 Untuk permainan mengenali jumlah, sembunyikan label dan tunjukkan kartu sebentar. Tanyakan berapa yang terlihat dan bagaimana anak mengetahuinya. Misalnya, sembilan dapat dilihat sebagai satu kurang dari sepuluh.
+
 Ajak anak mencari pasangan kartu yang jumlahnya sepuluh. Anak yang mendapat 7 mencari 3. Setiap set hanya memiliki satu kartu 5. Cetak satu set lagi untuk memperagakan `5 + 5 = 10`.
 
 ## Menunjukkan bilangan 11 sampai 20

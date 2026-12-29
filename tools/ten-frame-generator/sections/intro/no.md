@@ -7,6 +7,7 @@ En tierramme har to rader med fem ruter i hver. Legg én tellebrikke i hver rute
 Bruk tomme rammer med mynter eller knapper, eller legg dem i en plastlomme og bruk en penn som kan viskes bort. Velg ett tall for et større eksempel, eller skriv ut hele settet og klipp langs de stiplede linjene. Settet inneholder null som en tom ramme. Vis tallene for å skille nullkortet fra en tom mal.
 
 Skjul tallene og vis et kort en kort stund som en gjenkjenningslek. Spør: «Hvor mange så du?» og «Hvordan så du det?» Et barn kan kjenne igjen ni som én mindre enn ti.
+
 La barna finne kortpar som til sammen blir ti. Den som trekker 7, leter etter 3. Hvert sett har bare ett kort med 5, så skriv ut et sett til for å vise `5 + 5 = 10`.
 
 ## Vis tallene fra 11 til 20

@@ -7,6 +7,7 @@ Bingkai sepuluh mempunyai dua baris, setiap satunya lima petak. Letakkan satu pe
 Cetak bingkai kosong untuk digunakan dengan syiling, butang atau pen boleh padam dalam sarung lutsinar. Pilih satu nombor untuk mencetak contoh yang lebih besar, atau cetak set lengkap dan potong mengikut garisan putus-putus. Set ini merangkumi sifar yang ditunjukkan sebagai bingkai tanpa titik. Hidupkan label nombor untuk membezakan kad sifar daripada templat kosong.
 
 Untuk permainan mengenal kuantiti, sembunyikan label dan tunjukkan kad seketika. Tanya berapa yang dilihat dan bagaimana kanak-kanak mengetahuinya. Contohnya, sembilan boleh dilihat sebagai satu kurang daripada sepuluh.
+
 Minta kanak-kanak mencari pasangan kad yang jumlahnya sepuluh. Jika mendapat 7, cari 3. Setiap set hanya mempunyai satu kad 5. Cetak satu salinan lagi untuk menunjukkan `5 + 5 = 10`.
 
 ## Menunjukkan nombor 11 hingga 20

@@ -7,6 +7,7 @@ Een tienveld heeft twee rijen van vijf vakjes. Leg één fiche per vakje en vul 
 Gebruik lege velden met munten of knopen, of stop ze in een insteekhoes en gebruik uitwisbare stiften. Kies één getal voor een groter voorbeeld of print de complete set en knip langs de stippellijnen. De set bevat nul als leeg veld. Zet de getallen aan om de nulkaart van een leeg sjabloon te onderscheiden.
 
 Verberg voor een herkenningsspel de getallen en laat een kaart kort zien. Vraag: ‘Hoeveel zag je?’ en ‘Hoe zag je dat?’ Een kind kan negen herkennen als één minder dan tien.
+
 Laat de kinderen twee kaarten zoeken die samen tien vormen. Wie de 7 trekt, zoekt de 3. Elke set bevat maar één 5. Druk voor `5 + 5 = 10` een tweede exemplaar af.
 
 ## Getallen van 11 tot 20 laten zien
