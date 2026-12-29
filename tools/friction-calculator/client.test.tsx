@@ -41,3 +41,13 @@ it("uses the static limit and removes stale answers when the load cannot be used
   change(m.normal, "-1")
   screen.getByText(m.invalid)
 })
+
+it("converts a normal load in pounds-force before displaying a long result", () => {
+  render(<FrictionCalculator messages={m} lang="en" />)
+  change(m.normal, "120")
+  change(m.coefficient, "0.25")
+  change("Unit for Normal force", "lbf")
+  expect(screen.getByRole("status").textContent).toBe("133.4466485 N")
+  change("Unit for Kinetic friction", "lbf")
+  expect(screen.getByRole("status").textContent).toBe("30 lbf")
+})
