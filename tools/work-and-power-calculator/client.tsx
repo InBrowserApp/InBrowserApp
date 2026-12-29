@@ -54,12 +54,11 @@ function Diagram({ angle }: { angle: number }) {
       <text x="-8" y="30" textAnchor="end" className="fill-foreground">
         d
       </text>
-      <g
+      <path
+        d="M0 -2H72V-7L85 0L72 7V2H0Z"
         transform={`rotate(${-angle})`}
         className="fill-sky-700 dark:fill-sky-400"
-      >
-        <path d="M0 -2H72V-7L85 0L72 7V2H0Z" />
-      </g>
+      />
       <circle r="4" className="fill-foreground" />
       <text
         x={x}
@@ -101,20 +100,22 @@ export default function WorkAndPowerCalculator({
     )
     .join("\n")
   function field(k: Field) {
+    const fieldId = id + k
+    const error = errors[k]
     return (
       <div className="grid min-w-0 gap-1.5" key={k}>
-        <Label htmlFor={id + k}>{m[k]}</Label>
+        <Label htmlFor={fieldId}>{m[k]}</Label>
         <div className="flex min-w-0 items-center gap-2">
           <Input
-            id={id + k}
+            id={fieldId}
             required={k !== "time"}
             dir="ltr"
             inputMode="decimal"
             autoComplete="off"
             className="h-11 min-w-0 flex-1 tabular-nums md:text-base"
-            aria-invalid={!!errors[k]}
+            aria-invalid={!!error}
             aria-describedby={
-              id + k + "unit" + (errors[k] ? " " + id + k + "error" : "")
+              fieldId + "unit" + (error ? " " + fieldId + "error" : "")
             }
             value={input[k]}
             onChange={(e) =>
@@ -125,12 +126,12 @@ export default function WorkAndPowerCalculator({
             }
           />
           {k === "angle" ? (
-            <span className="w-24 px-3" id={id + k + "unit"}>
+            <span className="w-24 px-3" id={fieldId + "unit"}>
               °
             </span>
           ) : (
             <>
-              <span className="sr-only" id={id + k + "unit"}>
+              <span className="sr-only" id={fieldId + "unit"}>
                 {unit[k]}
               </span>
               <select
@@ -147,13 +148,13 @@ export default function WorkAndPowerCalculator({
             </>
           )}
         </div>
-        {errors[k] && (
+        {error && (
           <p
             role="alert"
-            id={id + k + "error"}
+            id={fieldId + "error"}
             className="text-sm text-destructive"
           >
-            {m[errors[k]]}
+            {m[error]}
           </p>
         )}
       </div>
