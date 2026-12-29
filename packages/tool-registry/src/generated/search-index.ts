@@ -175600,7 +175600,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       ja: {
         name: "芝ロール計算機",
         description:
-          "芝生に必要な芝ロールの数を見積もります。切り余裕を加え、ばら売りとパレット単位で購入した場合の費用と余りを比較できます。",
+          "芝生に必要な芝ロールの数を見積もります。カットロス分を加え、ばら売りとパレット単位で購入した場合の費用と余りを比較できます。",
       },
       ko: {
         name: "잔디 롤 계산기",
@@ -175630,7 +175630,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       pt: {
         name: "Calculadora de relva em rolo",
         description:
-          "Estime quantos rolos de relva precisa. Acrescente uma margem para cortes e compare o custo e a sobra de rolos avulsos ou paletes inteiras.",
+          "Calcule de quantos rolos de relva precisa. Acrescente uma margem para cortes e compare o custo e a sobra de rolos avulsos ou paletes inteiras.",
       },
       ru: {
         name: "Калькулятор рулонного газона",
