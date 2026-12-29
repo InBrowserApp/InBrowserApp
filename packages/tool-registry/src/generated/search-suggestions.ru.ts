@@ -1284,6 +1284,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Чаты Claude в Markdown",
+    slug: "claude-to-markdown",
+  },
+  {
+    category: "document",
     name: "Очистить вывод ячеек Jupyter",
     slug: "clear-notebook-outputs",
   },

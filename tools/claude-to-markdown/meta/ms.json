@@ -1,0 +1,4 @@
+{
+  "name": "Tukar Perbualan Claude kepada Markdown",
+  "description": "Tukar ZIP eksport Claude atau conversations.json kepada Markdown secara setempat. Cari tajuk, salin satu transkrip atau simpan semua perbualan yang boleh dibaca sebagai fail .md."
+}

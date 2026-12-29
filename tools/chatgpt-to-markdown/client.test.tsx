@@ -19,6 +19,7 @@ class Reader {
   postMessage = vi.fn()
   onmessage!: (ev: { data: unknown }) => void
   onerror!: () => void
+  onmessageerror!: () => void
 }
 afterEach(() => {
   cleanup()
@@ -43,9 +44,9 @@ function setup() {
     }
   )
   const { container } = render(<Client messages={m} lang="en" />)
-  return () => {
+  return (filename = "chats.zip") => {
     fireEvent.change(container.querySelector("input")!, {
-      target: { files: [new File([], "chats.zip")] },
+      target: { files: [new File([], filename)] },
     })
     const reader = jobs.at(-1)!
     return {
@@ -56,13 +57,14 @@ function setup() {
 }
 it("filters the active preview only and exports all readable conversations", async () => {
   const { reply } = setup()()
-  const notes = [note("Market"), note("Books", "x".repeat(32001))]
+  const notes = [note("Market"), note("Books", "x".repeat(31999) + "📚")]
   reply({ notes, skipped: 1 })
   await screen.findByDisplayValue("Market")
   click(m.download)
   expect(downloadBlob).toHaveBeenCalledWith(notes[0]!.file, notes[0]!.file.name)
   fireEvent.change(screen.getByLabelText(m.select), { target: { value: "1" } })
   await screen.findByText(m.partial)
+  expect(screen.getByDisplayValue("x".repeat(31999))).toBeTruthy()
   const input = screen.getByRole("searchbox")
   fireEvent.change(input, { target: { value: "zzz" } })
   expect(screen.getByText(m.matches)).toBeTruthy()
@@ -97,6 +99,9 @@ it("ignores late worker events and recovers from invalid input or worker failure
   expect(screen.getByRole("alert").textContent).toBe(m.empty)
   const next = open()
   act(() => next.reader.onerror())
+  expect(screen.getByText(m.invalid)).toBeTruthy()
+  const unreadable = open()
+  act(() => unreadable.reader.onmessageerror())
   expect(screen.getByText(m.invalid)).toBeTruthy()
   vi.stubGlobal("Worker", undefined)
   open()
@@ -137,4 +142,40 @@ it("ignores an abandoned note read when another selection is active", async () =
     fail(Error())
   })
   expect(screen.queryByRole("alert")).toBeNull()
+})
+it("matches equivalent Unicode spellings without rewriting the note", async () => {
+  const { reply } = setup()()
+  const title = "Cafe\u0301"
+  reply({ notes: [note("First"), note(title)], skipped: 0 })
+  fireEvent.change(screen.getByRole("searchbox"), {
+    target: { value: "CAFÉ" },
+  })
+  await screen.findByDisplayValue(title)
+})
+
+it("restores the selected note after a failed replacement and resets on success", async () => {
+  const open = setup()
+  open().reply({ notes: [note("One"), note("Two")], skipped: 0 })
+  fireEvent.change(screen.getByRole("searchbox"), { target: { value: "Two" } })
+  await waitFor(() =>
+    expect(screen.getByLabelText<HTMLTextAreaElement>(m.preview).value).toBe(
+      "Two"
+    )
+  )
+  const bad = open("projects.json")
+  expect(screen.queryByText(m.download)).toBeNull()
+  bad.reply("invalid")
+  expect(screen.getByRole("alert").textContent).toContain("projects.json")
+  expect(screen.getByRole<HTMLInputElement>("searchbox").value).toBe("Two")
+  await waitFor(() =>
+    expect(screen.getByLabelText<HTMLTextAreaElement>(m.preview).value).toBe(
+      "Two"
+    )
+  )
+  open().reply({
+    notes: [note("One", "New content"), note("Three")],
+    skipped: 0,
+  })
+  await screen.findByDisplayValue("New content")
+  expect(screen.getByRole<HTMLInputElement>("searchbox").value).toBe("")
 })

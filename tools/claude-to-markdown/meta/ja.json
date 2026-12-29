@@ -1,0 +1,4 @@
+{
+  "name": "Claude の会話を Markdown に変換",
+  "description": "Claude のエクスポート ZIP または conversations.json をローカルで Markdown に変換。タイトルを検索し、会話をコピーするか、読み取れる全会話を .md ファイルに保存できます。"
+}

@@ -23554,6 +23554,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "claude-to-markdown",
+    language: "ar",
+  },
+  {
+    slug: "claude-to-markdown",
+    language: "de",
+  },
+  {
+    slug: "claude-to-markdown",
+    language: "en",
+  },
+  {
+    slug: "claude-to-markdown",
+    language: "es",
+  },
+  {
+    slug: "claude-to-markdown",
+    language: "fr",
+  },
+  {
+    slug: "claude-to-markdown",
+    language: "he",
+  },
+  {
+    slug: "claude-to-markdown",
+    language: "hi",
+  },
+  {
+    slug: "claude-to-markdown",
+    language: "id",
+  },
+  {
+    slug: "claude-to-markdown",
+    language: "it",
+  },
+  {
+    slug: "claude-to-markdown",
+    language: "ja",
+  },
+  {
+    slug: "claude-to-markdown",
+    language: "ko",
+  },
+  {
+    slug: "claude-to-markdown",
+    language: "ms",
+  },
+  {
+    slug: "claude-to-markdown",
+    language: "nl",
+  },
+  {
+    slug: "claude-to-markdown",
+    language: "no",
+  },
+  {
+    slug: "claude-to-markdown",
+    language: "pl",
+  },
+  {
+    slug: "claude-to-markdown",
+    language: "pt",
+  },
+  {
+    slug: "claude-to-markdown",
+    language: "ru",
+  },
+  {
+    slug: "claude-to-markdown",
+    language: "sv",
+  },
+  {
+    slug: "claude-to-markdown",
+    language: "th",
+  },
+  {
+    slug: "claude-to-markdown",
+    language: "tr",
+  },
+  {
+    slug: "claude-to-markdown",
+    language: "vi",
+  },
+  {
+    slug: "claude-to-markdown",
+    language: "zh-CN",
+  },
+  {
+    slug: "claude-to-markdown",
+    language: "zh-TW",
+  },
+  {
     slug: "clear-notebook-outputs",
     language: "ar",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Konversi Obrolan Claude ke Markdown",
+  "description": "Ubah ZIP ekspor Claude atau conversations.json menjadi Markdown secara lokal. Cari judul chat, salin satu percakapan, atau simpan semua percakapan yang terbaca sebagai berkas .md."
+}

@@ -15,11 +15,12 @@ type ZipEntryLike = Readonly<{
 
 async function openZipArchive(
   file: File,
-  order: "path" | "archive" = "path"
+  order: "path" | "archive" = "path",
+  options?: { checkCrc32: boolean }
 ): Promise<ArchiveHandle> {
   const { BlobReader, BlobWriter, ZipReader } = await import("@zip.js/zip.js")
 
-  const reader = new ZipReader(new BlobReader(file))
+  const reader = new ZipReader(new BlobReader(file), options)
   const zipEntries = (await reader.getEntries()) as ZipEntryLike[]
   const index = buildZipIndex(zipEntries, order)
 
