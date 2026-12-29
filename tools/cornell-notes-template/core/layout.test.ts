@@ -28,10 +28,14 @@ test("keeps a 55 mm cue column and a full-width 50 mm summary inside print margi
           )
         ).toBe(true)
         if (style === "blank") expect(guides).toEqual([])
-        if (style === "lined")
+        if (style === "lined") {
+          const body = guides.filter((line) => line.y1 < divider.y2)
+          expect(body).toHaveLength(paper === "a4" ? 24 : 22)
+          expect(guides.length - body.length).toBe(5)
           expect(guides.every((l) => l.x1 === left && l.x2 === right)).toBe(
             true
           )
+        }
         if (style === "grid") {
           const vertical = guides.filter((l) => l.x1 === l.x2)
           expect(vertical.length).toBe(paper === "a4" ? 25 : 26)

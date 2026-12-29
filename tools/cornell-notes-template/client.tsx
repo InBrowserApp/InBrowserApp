@@ -6,6 +6,12 @@ import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { layout, type Settings } from "./core/layout"
 import type English from "./messages/en.json"
 
+const options = {
+  paper: ["a4", "letter"],
+  style: ["lined", "grid", "blank"],
+  side: ["left", "right"],
+} as const
+
 export default function CornellNotesTemplate({
   messages: m,
   lang,
@@ -28,21 +34,8 @@ export default function CornellNotesTemplate({
   const page = layout(settings)
   const { width, height, frame, guides } = page
   const busy = status === "busy"
-  const options = {
-    paper: [
-      ["a4", "A4"],
-      ["letter", m.letter],
-    ],
-    style: [
-      ["lined", m.lined],
-      ["grid", m.grid],
-      ["blank", m.blank],
-    ],
-    side: [
-      ["left", m.left],
-      ["right", m.right],
-    ],
-  }
+  const label = (value: Settings[keyof Settings]) =>
+    value === "a4" ? "A4" : m[value]
   async function download() {
     setStatus("busy")
     try {
@@ -78,9 +71,9 @@ export default function CornellNotesTemplate({
                 setStatus("ready")
               }}
             >
-              {options[key].map(([value, label]) => (
+              {options[key].map((value) => (
                 <option key={value} value={value}>
-                  {label}
+                  {label(value)}
                 </option>
               ))}
             </select>
@@ -108,7 +101,7 @@ export default function CornellNotesTemplate({
           aria-label={[
             m.preview,
             m[settings.style],
-            settings.paper === "a4" ? "A4" : m.letter,
+            label(settings.paper),
             m.side + " · " + m[settings.side],
           ].join(" · ")}
           viewBox={`0 0 ${width} ${height}`}
