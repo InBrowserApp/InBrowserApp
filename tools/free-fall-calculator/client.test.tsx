@@ -3,6 +3,7 @@ import { afterEach, expect, it, vi } from "vitest"
 import FreeFallCalculator from "./client"
 import he from "./messages/he.json"
 import m from "./messages/en.json"
+import he from "./messages/he.json"
 
 afterEach(() => {
   cleanup()
@@ -67,6 +68,26 @@ it("keeps copied magnitudes and units together in Hebrew after a directional pas
       he.time + " = \u20664 s\u2069",
       he.height + " = \u206678.4532 m\u2069",
       he.speed + " = \u2066141.21576 km/h\u2069",
+    ].join("\n")
+  )
+})
+
+it("copies the selected gravity and mixed units with RTL measurements", async () => {
+  const copy = vi.spyOn(navigator.clipboard, "writeText").mockResolvedValue()
+  render(<FreeFallCalculator lang="he" messages={he} />)
+  change(he.known, "time")
+  change(he.gravity, "moon")
+  change(he.unit.replace("{field}", he.time), "ms")
+  change(he.unit.replace("{field}", he.height), "cm")
+  change(he.time, "\u2066500\u2069")
+  fireEvent.click(button(he.copy))
+  await screen.findByText(he.copied)
+  expect(copy).toHaveBeenCalledWith(
+    [
+      he.moon + " · \u20661.62 m/s²\u2069",
+      he.time + " = \u2066500 ms\u2069",
+      he.height + " = \u206620.25 cm\u2069",
+      he.speed + " = \u20660.81 m/s\u2069",
     ].join("\n")
   )
 })
