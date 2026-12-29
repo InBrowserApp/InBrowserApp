@@ -29,6 +29,20 @@ test("matches both approaches and labels the absolute premium or discount", () =
   })
   expect(run("2,5", "２", "de").result?.ratio).toBe("1,25×")
 })
+test("accepts scaled share counts and preserves the ratio across reporting units", () => {
+  const scaled = calculate(
+    { ...examples.total, equity: "12,5", shares: "0,625" },
+    "total",
+    "de"
+  )
+  const whole = calculate(
+    { ...examples.total, equity: "12500000", shares: "625000" },
+    "total",
+    "de"
+  )
+  expect(scaled.result).toEqual(run("30", "20", "de").result)
+  expect(whole).toEqual(scaled)
+})
 test("preserves parity and small differences before rounding", () => {
   expect(run("20", "20").result).toMatchObject({
     ratio: "1×",
