@@ -49,13 +49,11 @@ export default function SpringMassCalculator({
   )
   const empty = fields.every((key) => !input[key].trim())
   const rtl = lang === "ar" || lang === "he"
-  const copy =
-    rows
-      ?.map(({ key, value, unit }) => {
-        const text = value + " " + unit
-        return m[key] + " · " + (rtl ? "\u2066" + text + "\u2069" : text)
-      })
-      .join("\n") ?? ""
+  const lines = rows?.map(({ key, value, unit }) => {
+    const text = value + " " + unit
+    return m[key] + " · " + (rtl ? "\u2066" + text + "\u2069" : text)
+  })
+  const copy = lines?.join("\n") ?? ""
   function unit(key: Field) {
     return (
       <select
@@ -171,11 +169,10 @@ export default function SpringMassCalculator({
         ))}
       </fieldset>
       <section className={panel + " bg-muted/30"}>
-        <div
-          role="status"
-          aria-atomic="true"
-          className="grid min-w-0 gap-3 tabular-nums"
-        >
+        <span role="status" className="sr-only">
+          {lines?.[0]}
+        </span>
+        <div className="grid min-w-0 gap-3 tabular-nums">
           {rows?.map(({ key, value, unit: symbol }, i) => (
             <div
               key={key}

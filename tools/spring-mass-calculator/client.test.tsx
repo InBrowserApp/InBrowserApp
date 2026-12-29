@@ -87,5 +87,8 @@ it("isolates numbers with Latin units in right-to-left clipboard text", async ()
   render(<Calculator lang="he" messages={m} />)
   fireEvent.click(button(m.copy))
   await screen.findByText(m.copied)
+  expect(screen.getByRole("status").textContent).toBe(
+    "Natural frequency · \u20661.591549431 Hz\u2069"
+  )
   expect(copy.mock.calls[0]?.[0]).toContain("\u206610 rad/s\u2069")
 })
