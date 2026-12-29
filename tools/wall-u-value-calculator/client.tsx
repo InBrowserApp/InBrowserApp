@@ -50,8 +50,11 @@ export default function WallUValueCalculator({
         ? undefined
         : issue
     return (
-      <div className="row-span-3 grid min-w-0 grid-rows-subgrid gap-1.5">
-        <label htmlFor={uid} className="self-end text-sm font-medium">
+      <>
+        <label
+          htmlFor={uid}
+          className="row-start-1 min-w-0 self-end text-sm font-medium"
+        >
           {m[key]} <bdi dir="ltr">({suffix})</bdi>
         </label>
         <Input
@@ -61,7 +64,7 @@ export default function WallUValueCalculator({
           required
           inputMode="decimal"
           autoComplete="off"
-          className="h-11 tabular-nums md:text-base"
+          className="row-start-2 h-11 min-w-0 tabular-nums md:text-base"
           onFocus={(e) => {
             setEditing(uid)
             e.currentTarget.select()
@@ -83,11 +86,11 @@ export default function WallUValueCalculator({
           aria-describedby={error ? uid + "err" : undefined}
         />
         {error && (
-          <p role="alert" id={uid + "err"} className="text-sm text-destructive">
-            {m[error]}
+          <p role="alert" className="col-span-2 text-sm text-destructive">
+            {m[key]} · <span id={uid + "err"}>{m[error]}</span>
           </p>
         )}
-      </div>
+      </>
     )
   }
   const metrics = [
@@ -162,7 +165,7 @@ export default function WallUValueCalculator({
                 )}
               </div>
             </div>
-            <div className="grid grid-cols-[2fr_3fr] gap-3 sm:grid-cols-2">
+            <div className="grid grid-cols-[2fr_3fr] gap-x-3 gap-y-1.5 sm:grid-cols-2">
               {field(i, "thickness", "mm")}
               {field(i, "conductivity", kUnit)}
             </div>
