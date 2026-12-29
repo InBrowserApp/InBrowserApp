@@ -9,7 +9,7 @@
   "moon": "Moon",
   "mars": "Mars",
   "model": "Released from rest under constant gravity, without air resistance.",
-  "invalid": "Enter zero or a positive number without thousands separators.",
+  "invalid": "Enter zero or a positive number without thousands separators or scientific notation.",
   "tooLong": "Use at most 48 characters.",
   "example": "Load example",
   "clear": "Clear",
