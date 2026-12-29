@@ -7,7 +7,7 @@ import {
 import { File, Upload } from "@workspace/ui/icons"
 import { cn } from "@workspace/ui/lib/utils"
 
-type Labels = {
+export type FileDropPickerLabels = {
   chooseFile: string
   changeFile: string
   dropHint: string
@@ -15,8 +15,8 @@ type Labels = {
 }
 
 type FileSelection =
-  | { onFile: (file: File) => void; onFiles?: never }
-  | { onFile?: never; onFiles: (files: File[]) => void }
+  | { onFile: (file: File) => void; onFiles?: never; multiple?: never }
+  | { onFile?: never; onFiles: (files: File[]) => void; multiple?: boolean }
 
 export function FileDropPicker({
   name,
@@ -29,6 +29,7 @@ export function FileDropPicker({
   example,
   onFile,
   onFiles,
+  multiple = Boolean(onFiles),
 }: {
   name: string
   compactName?: boolean
@@ -36,7 +37,7 @@ export function FileDropPicker({
   accept: string
   formats: string
   icon?: typeof File
-  labels: Labels
+  labels: FileDropPickerLabels
   example?: { label: string; onClick: () => void }
 } & FileSelection) {
   const input = useRef<HTMLInputElement>(null)
@@ -77,7 +78,7 @@ export function FileDropPicker({
             ref={input}
             type="file"
             accept={accept}
-            multiple={Boolean(onFiles)}
+            multiple={multiple}
             className="hidden"
             onChange={(event) => {
               pick(event.currentTarget.files)

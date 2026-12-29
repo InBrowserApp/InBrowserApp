@@ -1,6 +1,9 @@
 import { useEffect, useRef, useState } from "react"
 import { createZip } from "@workspace/archive/write-zip"
-import { FileDropPicker } from "@workspace/ui/components/tool/file-drop-picker"
+import {
+  FileDropPicker,
+  type FileDropPickerLabels,
+} from "@workspace/ui/components/tool/file-drop-picker"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
@@ -12,35 +15,28 @@ import { useWorkerTask } from "@workspace/ui/lib/use-worker-task"
 type ChatInput = { files: File[]; labels: Pick<Messages, "untitled" | "user"> }
 type Batch = { notes: { title: string; file: File }[]; skipped: number }
 type Failure = "invalid" | "missing" | "empty" | "large"
-type Messages = {
-  chooseFile: string
-  changeFile: string
-  dropHint: string
-  privacy: string
-  clear: string
-  reading: string
-  packing: string
-  invalid: string
-  missing: string
-  empty: string
-  large: string
-  failed: string
-  chats: string
-  skipped: string
-  search: string
-  select: string
-  matches: string
-  scope: string
-  preview: string
-  partial: string
-  download: string
-  all: string
-  copy: string
-  copied: string
-  copyFailed: string
-  untitled: string
-  user: string
-}
+type Messages = FileDropPickerLabels &
+  Record<Failure, string> & {
+    clear: string
+    reading: string
+    packing: string
+    failed: string
+    chats: string
+    skipped: string
+    search: string
+    select: string
+    matches: string
+    scope: string
+    preview: string
+    partial: string
+    download: string
+    all: string
+    copy: string
+    copied: string
+    copyFailed: string
+    untitled: string
+    user: string
+  }
 
 const action = "h-auto min-h-10 max-w-full whitespace-normal"
 const bar = "flex flex-wrap items-center justify-between gap-2"
@@ -122,7 +118,7 @@ export function ChatMarkdown({
 }) {
   const [name, setName] = useState("")
   const [loaded, setLoaded] = useState<Batch & { name: string }>()
-  const [error, setError] = useState<Failure | "failed">()
+  const [error, setError] = useState<Failure | "failed" | "dropHint">()
   const [busy, setBusy] = useState<"reading" | "packing">()
   const [query, setQuery] = useState("")
   const [index, setIndex] = useState(0)
@@ -137,6 +133,12 @@ export function ChatMarkdown({
     const filename = files.map((f) => f.name).join(", ")
     setError(undefined)
     setName(filename)
+    if (!multiple && files.length > 1) {
+      cancel()
+      setBusy(undefined)
+      setError("dropHint")
+      return
+    }
     setBusy(files.length ? "reading" : undefined)
     if (!files.length) {
       setLoaded(undefined)
@@ -196,9 +198,8 @@ export function ChatMarkdown({
         formats="ZIP · JSON"
         icon={MessagesSquare}
         labels={m}
-        {...(multiple
-          ? { onFiles: open }
-          : { onFile: (file: File) => open([file]) })}
+        multiple={multiple}
+        onFiles={open}
       />
       {name && (
         <div className="grid min-w-0 grid-cols-1 gap-4 rounded-xl border bg-card p-4 sm:p-5">

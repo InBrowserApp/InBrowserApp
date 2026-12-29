@@ -18,6 +18,9 @@ it("opens a single Claude export and cancels reading when cleared", () => {
     const input = container.querySelector("input")!
     expect(input.multiple).toBe(false)
     const file = new File([], "conversations.json")
+    fireEvent.drop(input, { dataTransfer: { files: [file, file] } })
+    expect(screen.getByRole("alert").textContent).toBe(messages.dropHint)
+    expect(send).not.toHaveBeenCalled()
     fireEvent.change(input, { target: { files: [file] } })
     expect(send).toHaveBeenCalledWith({
       files: [file],
