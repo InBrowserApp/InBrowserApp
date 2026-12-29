@@ -15,5 +15,6 @@
   "empty": "Masukkan kedua-dua nilai untuk melihat hasil.",
   "copy": "Salin hasil",
   "copied": "Disalin",
-  "failed": "Gagal menyalin"
+  "failed": "Gagal menyalin",
+  "tooLong": "Gunakan paling banyak 64 aksara."
 }

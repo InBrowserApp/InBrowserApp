@@ -12,7 +12,6 @@ import {
   units,
   targets,
   format,
-  parse,
   factor,
   type Values,
   type Target,
@@ -40,7 +39,7 @@ export default function NaturalFrequencyCalculator({
   const [given, setGiven] = useState<Given>("frequency")
   const [input, setInput] = useState<Values>(example)
   const [selected, setSelected] = useState(initial)
-  const { result, fields, errors } = calculate(
+  const { result, fields, errors, known } = calculate(
     target,
     given,
     input,
@@ -77,11 +76,11 @@ export default function NaturalFrequencyCalculator({
         value={selected[k]}
         onChange={(e) => {
           const next = e.target.value
-          const value = parse(input[k], lang)
+          const value = known[k]
           if (value)
             setInput({
               ...input,
-              [k]: value.times(factor(k, selected[k])).div(factor(k, next)),
+              [k]: value.div(factor(k, next)),
             })
           setSelected({ ...selected, [k]: next })
         }}
@@ -95,14 +94,9 @@ export default function NaturalFrequencyCalculator({
   function change(next: Target, source: Given) {
     const values: Values = { ...blank, ...result }
     for (const k of fields) values[k] = input[k]
-    if (!result && given !== source && !errors[given]) {
-      const measured = parse(input[given], lang)
-      if (measured)
-        values[source] = measured
-          .times(factor(given, selected[given]))
-          .pow(-1)
-          .div(factor(source, selected[source]))
-    }
+    const measured = known[given]
+    if (!result && given !== source && measured)
+      values[source] = measured.pow(-1).div(factor(source, selected[source]))
     setInput(values)
     setTarget(next)
     setGiven(source)

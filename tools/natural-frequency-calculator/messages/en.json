@@ -15,5 +15,6 @@
   "empty": "Fill in both values to see the results.",
   "copy": "Copy results",
   "copied": "Copied",
-  "failed": "Couldn’t copy"
+  "failed": "Couldn’t copy",
+  "tooLong": "Use at most 64 characters."
 }

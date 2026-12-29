@@ -15,5 +15,6 @@
   "empty": "Nhập cả hai giá trị để xem kết quả.",
   "copy": "Sao chép kết quả",
   "copied": "Đã sao chép",
-  "failed": "Sao chép không thành công"
+  "failed": "Sao chép không thành công",
+  "tooLong": "Nhập tối đa 64 ký tự."
 }

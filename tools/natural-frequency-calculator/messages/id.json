@@ -15,5 +15,6 @@
   "empty": "Masukkan kedua nilai untuk melihat hasil.",
   "copy": "Salin hasil",
   "copied": "Tersalin",
-  "failed": "Gagal menyalin"
+  "failed": "Gagal menyalin",
+  "tooLong": "Gunakan maksimal 64 karakter."
 }

@@ -15,5 +15,6 @@
   "empty": "Ange båda värdena för att se resultaten.",
   "copy": "Kopiera resultat",
   "copied": "Kopierat",
-  "failed": "Kopieringen misslyckades"
+  "failed": "Kopieringen misslyckades",
+  "tooLong": "Använd högst 64 tecken."
 }

@@ -15,5 +15,6 @@
   "empty": "Skriv inn begge verdiene for å se resultatene.",
   "copy": "Kopier resultater",
   "copied": "Kopiert",
-  "failed": "Kopiering mislyktes"
+  "failed": "Kopiering mislyktes",
+  "tooLong": "Bruk høyst 64 tegn."
 }

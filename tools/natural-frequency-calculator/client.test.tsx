@@ -54,7 +54,8 @@ test("preserves small frequencies and rejects invalid values", () => {
   expect(format(run("2e20").result!.angular, "en")).toBe("1e-9")
   expect(run(" ").errors).toEqual({})
   expect(run("1e101").errors.mass).toBe("range")
-  for (const n of ["1,000", "zero", "-1", "0", "1".repeat(65)]) {
+  expect(run("1".repeat(65)).errors.mass).toBe("tooLong")
+  for (const n of ["1,000", "zero", "-1", "0"]) {
     expect(run(n).errors.mass).toBe("positive")
     expect(run(n).result).toBeUndefined()
   }

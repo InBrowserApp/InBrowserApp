@@ -15,5 +15,6 @@
   "empty": "Voer beide waarden in om de resultaten te zien.",
   "copy": "Resultaten kopiëren",
   "copied": "Gekopieerd",
-  "failed": "Kopiëren mislukt"
+  "failed": "Kopiëren mislukt",
+  "tooLong": "Gebruik maximaal 64 tekens."
 }

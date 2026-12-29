@@ -15,5 +15,6 @@
   "empty": "Sonuçları görmek için iki değeri de girin.",
   "copy": "Sonuçları kopyala",
   "copied": "Kopyalandı",
-  "failed": "Kopyalanamadı"
+  "failed": "Kopyalanamadı",
+  "tooLong": "En fazla 64 karakter kullanın."
 }

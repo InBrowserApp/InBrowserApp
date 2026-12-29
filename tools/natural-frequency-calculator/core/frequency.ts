@@ -42,17 +42,20 @@ export function format(value: Decimal | string, lang: string) {
     }) + (scientific ? "e" + rounded.e : "")
   )
 }
-export function parse(value: Decimal | string, lang: string) {
+function parse(
+  value: Decimal | string,
+  lang: string
+): Decimal | "positive" | "tooLong" | undefined {
   if (typeof value !== "string") return value
   const raw = value
     .trim()
     .replace(/[０-９．，＋－]/g, (c) => c.normalize("NFKC"))
   if (!raw) return
-  if (raw.length > 64) return null
+  if (raw.length > 64) return "tooLong"
   const parsed = parseDecimalText(raw, lang, { allowGrouping: false })
-  if (parsed.kind !== "valid") return null
+  if (parsed.kind !== "valid") return "positive"
   const n = new Decimal(parsed.value)
-  return n.gt(0) ? n : null
+  return n.gt(0) ? n : "positive"
 }
 export function factor(key: Field, unit: string) {
   return units[key][unit]!
@@ -68,17 +71,16 @@ export function calculate(
     target === "frequency"
       ? ["mass", "stiffness"]
       : [target === "mass" ? "stiffness" : "mass", given]
-  const errors: Partial<Record<Field, "positive" | "range">> = {}
-  function read(key: Field) {
+  const errors: Partial<Record<Field, "positive" | "range" | "tooLong">> = {}
+  const known: Partial<Record<Field, Decimal>> = {}
+  for (const key of fields) {
     const n = parse(input[key], lang)
-    if (n === null) errors[key] = "positive"
+    if (typeof n === "string") errors[key] = n
     else if (n && Math.abs(n.e) > 100) errors[key] = "range"
-    else return n?.times(factor(key, selected[key]))
-    return undefined
+    else if (n) known[key] = n.times(factor(key, selected[key]))
   }
-  const first = read(fields[0]!),
-    second = read(fields[1]!)
-  if (!first || !second) return { fields, errors }
+  const [first, second] = fields.map((key) => known[key])
+  if (!first || !second) return { fields, errors, known }
   const angular =
     target === "frequency"
       ? second.div(first).sqrt()
@@ -99,5 +101,5 @@ export function calculate(
     period: tau.div(angular).div(factor("period", selected.period)),
     angular,
   }
-  return { fields, errors, result }
+  return { fields, errors, known, result }
 }
