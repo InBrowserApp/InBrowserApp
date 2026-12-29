@@ -66,3 +66,24 @@ test("keeps the order while editing a shipment and omits an empty SKU column", (
   expect(slip.querySelectorAll("th")).toHaveLength(2)
   expect(slip.textContent).not.toContain("SKU")
 })
+
+test("updates the printable slip when packing the next box of an order", () => {
+  const { print, button } = open()
+  const edit = (field: HTMLElement, value: string) =>
+    fireEvent.change(field, { target: { value } })
+  fireEvent.click(button(m.remove + " 1"))
+  edit(screen.getByLabelText(m.quantity), "2")
+  edit(screen.getByLabelText(/^Package reference/), "Box 2 of 2")
+  edit(screen.getByLabelText(/^Notes/), "")
+  const slip = document.querySelector(".slip-print")!
+  expect(slip.textContent).toContain("Box 2 of 2")
+  expect(slip.textContent).toContain("Total units 2")
+  expect(slip.textContent).toContain(m.sampleOther)
+  expect(slip.textContent).not.toContain(m.sampleItem)
+  expect(slip.textContent).not.toContain(m.sampleNote)
+  expect(slip.textContent).toContain("PN-02")
+  expect(slip.textContent).not.toContain("NB-01")
+  edit(screen.getByLabelText(m.to), "  ")
+  expect(print.disabled).toBe(true)
+  expect(document.querySelector(".slip-print")).toBeNull()
+})
