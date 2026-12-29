@@ -37726,7 +37726,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "نزّل قالب ملاحظات كورنيل بصيغة PDF للطباعة على ورق A4 أو US Letter. اختر مساحة مسطرة أو مربعة أو فارغة، وضع عمود الأسئلة يمينًا أو يسارًا.",
       },
       de: {
-        name: "Cornell-Notizen Vorlage",
+        name: "Vorlage für Cornell-Notizen",
         description:
           "Drucke eine Cornell-Notizvorlage als PDF für A4 oder US Letter. Wähle liniertes, kariertes oder leeres Papier und platziere die Stichwortspalte links oder rechts.",
       },

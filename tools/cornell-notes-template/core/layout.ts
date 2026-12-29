@@ -29,24 +29,25 @@ export function layout({ paper, style, side }: Settings) {
   const guides: Line[] = []
   const x1 = side === "left" ? divider : left,
     x2 = side === "left" ? right : divider
+  function addRows(from: number, to: number, count: number) {
+    for (let i = 1; i < count; i++) {
+      const y = from + ((to - from) * i) / count
+      guides.push({ x1: left, y1: y, x2: right, y2: y })
+    }
+  }
   if (style === "grid") {
-    for (let x = x1 + 5; x < x2 - 1; x += 5)
+    const columns = Math.round((x2 - x1) / 5)
+    const rows = Math.round((end - start) / 5)
+    for (let i = 1; i < columns; i++) {
+      const x = x1 + 5 * i
       guides.push({ x1: x, y1: start, x2: x, y2: end })
-    for (let y = start + 5; y < end - 1; y += 5)
-      guides.push({ x1, y1: y, x2, y2: y })
-  }
-  if (style === "lined") {
-    const rows = Math.round((end - start) / 8)
+    }
     for (let i = 1; i < rows; i++) {
-      const y = start + ((end - start) * i) / rows
-      guides.push({ x1: left, y1: y, x2: right, y2: y })
+      const y = start + 5 * i
+      guides.push({ x1, y1: y, x2, y2: y })
     }
   }
-  if (style !== "blank") {
-    for (let i = 1; i < 6; i++) {
-      const y = end + (50 * i) / 6
-      guides.push({ x1: left, y1: y, x2: right, y2: y })
-    }
-  }
+  if (style === "lined") addRows(start, end, Math.round((end - start) / 8))
+  if (style !== "blank") addRows(end, bottom, 6)
   return { width, height, frame, guides }
 }

@@ -61,7 +61,7 @@ export default function CornellNotesTemplate({
   return (
     <div className="grid min-w-0 items-start gap-4 [overflow-wrap:anywhere] md:grid-cols-[minmax(16rem,2fr)_3fr]">
       <fieldset
-        disabled={status === "loading" || busy}
+        disabled={status === "loading"}
         className="grid min-w-0 gap-4 rounded-xl border bg-card p-4 sm:p-5"
       >
         {(Object.keys(options) as (keyof Settings)[]).map((key) => (
@@ -70,6 +70,7 @@ export default function CornellNotesTemplate({
             <select
               id={id + key}
               name={key}
+              disabled={busy}
               value={settings[key]}
               className="min-h-11 w-full min-w-0 rounded-lg border border-input bg-background px-3 text-base focus-visible:outline-2 focus-visible:outline-ring sm:text-sm dark:scheme-dark"
               onChange={(event) => {
@@ -88,7 +89,8 @@ export default function CornellNotesTemplate({
         <Button
           type="button"
           className="h-auto min-h-11 w-full whitespace-normal"
-          onClick={download}
+          aria-disabled={busy}
+          onClick={busy ? undefined : download}
         >
           <Download />
           {busy ? m.preparing : m.download}

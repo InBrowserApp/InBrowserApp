@@ -35,13 +35,18 @@ test("updates the preview and downloads the selected page", async () => {
   expect(image.getAttribute("viewBox")).toBe("0 0 215.9 279.4")
   download()
   expect(screen.getByText(m.preparing)).toBeTruthy()
+  const busy = screen.getByRole("button", { name: m.preparing })
+  expect(busy.getAttribute("aria-disabled")).toBe("true")
+  fireEvent.click(busy)
   await waitFor(() =>
     expect(downloadBlob).toHaveBeenCalledWith(
       expect.any(Blob),
       "cornell-notes-letter-grid-right.pdf"
     )
   )
+  expect(downloadBlob).toHaveBeenCalledTimes(1)
 })
+
 test("leaves the download available after failure", async () => {
   vi.mocked(downloadBlob).mockImplementationOnce(() => {
     throw new Error("unavailable")
