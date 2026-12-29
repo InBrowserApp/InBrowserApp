@@ -10,7 +10,7 @@ Tổng động lượng `p = m₁u₁ + m₂u₂` không đổi. Hệ số phụ
 
 - **Đàn hồi** (`e = 1`) bảo toàn tổng động năng. Hai vật cùng khối lượng trao đổi vận tốc.
 - **Hoàn toàn không đàn hồi** (`e = 0`) nghĩa là hai vật cùng chuyển động với vận tốc `p / (m₁ + m₂)`.
-- **Tự đặt** cho phép mô phỏng sự bật lại một phần. Khi `e = 0.5`, tốc độ tách ra bằng một nửa tốc độ tiến lại gần, không có nghĩa là mất một nửa năng lượng.
+- **Tự đặt** cho phép mô phỏng sự bật lại một phần. Khi `e = 0,5`, tốc độ tách ra bằng một nửa tốc độ tiến lại gần, không có nghĩa là mất một nửa năng lượng.
 
 ## Ví dụ hai xe nhỏ
 

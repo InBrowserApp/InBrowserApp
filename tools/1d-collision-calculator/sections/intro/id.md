@@ -10,7 +10,7 @@ Momentum total `p = m₁u₁ + m₂u₂` tetap. Koefisien restitusi e menghubung
 
 - Elastis (`e = 1`) mempertahankan energi kinetik total. Massa yang sama bertukar kecepatan.
 - Tidak elastis sempurna (`e = 0`) berarti kedua benda bergerak bersama pada `p / (m₁ + m₂)`.
-- Kustom memodelkan pantulan sebagian. Pada `e = 0.5`, kelajuan pemisahan setengah kelajuan mendekat. Ini tidak berarti setengah energi hilang.
+- Kustom memodelkan pantulan sebagian. Pada `e = 0,5`, kelajuan pemisahan setengah kelajuan mendekat. Ini tidak berarti setengah energi hilang.
 
 ## Contoh dua kereta
 
