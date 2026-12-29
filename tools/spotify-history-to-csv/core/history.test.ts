@@ -1,0 +1,171 @@
+// @vitest-environment node
+import { expect, it, vi } from "vitest"
+import { createZip } from "@workspace/archive/write-zip"
+import { convert } from "./history"
+
+const file = (rows: unknown) => new File([JSON.stringify(rows)], "history.json")
+const basic = {
+  endTime: "2025-02-28 12:30",
+  trackName: 'Sea, "雨"',
+  artistName: "@Studio",
+  msPlayed: 0,
+}
+const full = {
+  ts: "2024-02-29T23:00:05.600Z",
+  ms_played: 17200,
+  ip_addr: "private",
+  platform: "private",
+  username: "private",
+  conn_country: "private",
+}
+async function read(files: File[]) {
+  const result = await convert(files)
+  if ("error" in result) throw Error(result.error)
+  return { ...result, csv: await result.file.text() }
+}
+it("preserves repeated plays and missing metadata while excluding account and device data", async () => {
+  const data = await read([
+    file([basic, basic]),
+    file([
+      full,
+      {
+        ...full,
+        master_metadata_track_name: "Tune",
+        master_metadata_album_artist_name: "Band",
+        master_metadata_album_album_name: "A;=1",
+        spotify_track_uri: "spotify:track:123",
+      },
+    ]),
+  ])
+  expect(data.total).toBe(4)
+  expect(data.csv.split("\r\n").slice(1)).toEqual([
+    '2025-02-28T12:30:00Z,track,"Sea, ""雨""","\'@Studio",,0,',
+    '2025-02-28T12:30:00Z,track,"Sea, ""雨""","\'@Studio",,0,',
+    full.ts + ",unknown,,,,17200,",
+    full.ts + ",track,Tune,Band,A;'=1,17200,spotify:track:123",
+    "",
+  ])
+  expect(JSON.stringify(data)).not.toContain("private")
+})
+it("identifies standard and extended episodes and audiobook chapters", async () => {
+  const data = await read([
+    file([
+      {
+        endTime: basic.endTime,
+        msPlayed: 0,
+        episodeName: "Pilot",
+        podcastName: "Talk",
+      },
+      {
+        ...full,
+        episode_name: "Next",
+        episode_show_name: "Talk",
+        spotify_episode_uri: "spotify:episode:x",
+      },
+      {
+        ...full,
+        audiobook_title: "Book",
+        audiobook_chapter_title: "Start",
+        audiobook_chapter_uri: "spotify:chapter:x",
+      },
+    ]),
+  ])
+  expect(data.csv).toContain(",episode,Pilot,Talk,,0,")
+  expect(data.csv).toContain(",episode,Next,Talk,,17200,spotify:episode:x")
+  expect(data.csv).toContain(",chapter,Start,,Book,17200,spotify:chapter:x")
+})
+it("counts invalid dates and durations separately from zero plays", async () => {
+  const data = await read([
+    file([
+      null,
+      {},
+      { ...basic, endTime: "2025-02-29 00:00" },
+      { ...full, ts: "2025-01-01T25:00:00Z" },
+      { ...full, ts: "yesterday" },
+      { ...basic, msPlayed: -1 },
+      { ...basic, msPlayed: 0.5 },
+      basic,
+    ]),
+  ])
+  expect(data).toMatchObject({ total: 1, skipped: 7 })
+  expect(await convert([file([])])).toEqual({ error: "empty" })
+  expect(await convert([file({})])).toEqual({ error: "error" })
+})
+it("limits only the preview and preserves records at a batch boundary", async () => {
+  const title = "x".repeat(510) + "🎶abc"
+  const data = await read([
+    file(Array(999).fill({ ...basic, trackName: title })),
+  ])
+  expect(data.preview).toHaveLength(10)
+  expect(data.preview[0]![1]).toBe("x".repeat(510) + "…")
+  expect(data.csv).toContain(title)
+  expect(data.csv.trim().split("\r\n")).toHaveLength(1000)
+})
+it("opens only matching audio history entries from an account archive", async () => {
+  const paths = [
+    "Spotify Extended Streaming History/Streaming_History_Audio_2024-2025_0.json",
+    "MyData/StreamingHistory_music_0.json",
+    "endsong_2.json",
+    "StreamingHistory0.json",
+    "Spotify/Payments.json",
+    "StreamingHistory_podcast_0.json",
+  ]
+  const zip = await createZip(
+    paths.map((path, i) => ({
+      path,
+      file: i !== 4 ? file([basic]) : new File(["private"], "x"),
+    })),
+    0,
+    new AbortController().signal,
+    () => {}
+  )
+  const input = new File([zip], "mydata.zip")
+  const data = await convert([input])
+  expect(data).toMatchObject({ total: 5 })
+  expect(await convert([input, file([])])).toEqual({ error: "error" })
+})
+it("rejects music files that resolve to the same archive path", async () => {
+  const zip = await createZip(
+    [
+      { path: "StreamingHistory_music_0.json", file: file([basic]) },
+      { path: "./StreamingHistory_music_0.json", file: file([full]) },
+    ],
+    0,
+    new AbortController().signal,
+    () => {}
+  )
+  expect(await convert([new File([zip], "mydata.zip")])).toEqual({
+    error: "error",
+  })
+})
+it("limits bytes before reading and bounds the total record count", async () => {
+  function sized(size: number) {
+    const fake = file([])
+    Object.defineProperty(fake, "size", { value: size })
+    return fake
+  }
+  expect(await convert([sized(32 * 1024 * 1024 + 1)])).toEqual({
+    error: "large",
+  })
+  expect(await convert(Array(17).fill(sized(32 * 1024 * 1024)))).toEqual({
+    error: "large",
+  })
+  expect(await convert([file([full]), file(Array(500000).fill(null))])).toEqual(
+    { error: "large" }
+  )
+})
+it("returns a generic worker error for unreadable data", async () => {
+  const job = { postMessage: vi.fn(), onmessage: async (_event: unknown) => {} }
+  vi.stubGlobal("self", job)
+  try {
+    await import("../convert.worker")
+    await job.onmessage({ data: [new File(["secret"], "invalid.json")] })
+    expect(job.postMessage).toHaveBeenCalledWith({ error: "error" })
+    await job.onmessage({ data: [file([basic])] })
+    expect(job.postMessage).toHaveBeenLastCalledWith(
+      expect.objectContaining({ skipped: 0 })
+    )
+  } finally {
+    vi.unstubAllGlobals()
+  }
+})

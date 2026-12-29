@@ -1,0 +1,55 @@
+import { render, screen, fireEvent, cleanup } from "@testing-library/react"
+import { afterEach, expect, test, vi } from "vitest"
+import { downloadBlob } from "@workspace/ui/lib/download-blob"
+import { convert, type Result } from "./core/history"
+import Client from "./client"
+import m from "./messages/en.json"
+vi.mock("@workspace/ui/lib/download-blob", () => ({ downloadBlob: vi.fn() }))
+afterEach(() => {
+  cleanup()
+  vi.unstubAllGlobals()
+})
+const file = (s: string) => new File([s], "history.json")
+const visit = {
+  endTime: "2024-01-01 12:00",
+  trackName: "Example",
+  msPlayed: 42,
+}
+test("exports all rows and removes stale results when replaced", async () => {
+  vi.stubGlobal(
+    "Worker",
+    class {
+      onmessage!: (e: MessageEvent<Result>) => void
+      async postMessage(f: File[]) {
+        this.onmessage(new MessageEvent("message", { data: await convert(f) }))
+      }
+      terminate() {}
+    }
+  )
+  const { container } = render(<Client lang="en" messages={m} />)
+  fireEvent.click(screen.getByText(m.example))
+  await screen.findByText("Inside a Glacier")
+  const load = (s: string) =>
+    fireEvent.change(container.querySelector("input")!, {
+      target: { files: [file(s), file("[]")] },
+    })
+  load(JSON.stringify(Array(12).fill(visit)))
+  await screen.findByText("12")
+  expect(container.querySelectorAll("tbody tr")).toHaveLength(10)
+  fireEvent.click(screen.getByText(m.download))
+  const [blob, name] = vi.mocked(downloadBlob).mock.calls[0]!
+  expect(name).toBe("spotify-streaming-history.csv")
+  expect((await blob.text()).trim().split("\r\n")).toHaveLength(13)
+  expect(screen.getAllByText("—")).toHaveLength(10)
+  load("[]")
+  expect(screen.queryByText(m.download)).toBeNull()
+  await screen.findByText(m.empty)
+  fireEvent.click(screen.getByText(m.clear))
+  expect(screen.getByText(m.chooseFile)).toBeTruthy()
+})
+test("reports an unavailable worker", () => {
+  vi.stubGlobal("Worker", undefined)
+  render(<Client lang="en" messages={m} />)
+  fireEvent.click(screen.getByText(m.example))
+  expect(screen.getByText(m.error)).toBeTruthy()
+})
