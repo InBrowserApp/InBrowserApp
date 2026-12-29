@@ -26,6 +26,9 @@ export default function RoicCalculator({
   const [input, setInput] = useState(blank)
   const [direct, setDirect] = useState(false)
   const [known, setKnown] = useState(false)
+  const profit: Field[] = direct ? ["nopat"] : ["ebit", "tax"]
+  const capital: Field[] = known ? ["average"] : ["start", "end"]
+  const visible: Field[] = [...profit, ...capital, "wacc"]
   const empty = Object.values(input).every((v) => !v.trim())
   const { result, crossing, errors } = calculate(input, direct, known, lang)
   const isolate = (s: string) =>
@@ -78,11 +81,11 @@ export default function RoicCalculator({
       </div>
     )
   }
-  function pair(a: Field, b: Field) {
+  function fields(keys: Field[]) {
+    if (keys.length === 1) return field(keys[0]!)
     return (
       <div className="grid grid-cols-2 gap-x-3 gap-y-1.5 [&>div]:row-span-3 [&>div]:grid-rows-subgrid">
-        {field(a)}
-        {field(b)}
+        {keys.map(field)}
       </div>
     )
   }
@@ -96,19 +99,12 @@ export default function RoicCalculator({
               variant="outline"
               size="sm"
               className={action}
-              disabled={!empty}
-              onClick={() =>
-                fill({
-                  ...blank,
-                  ...(direct
-                    ? { nopat: example.nopat }
-                    : { ebit: example.ebit, tax: example.tax }),
-                  ...(known
-                    ? { average: example.average }
-                    : { start: example.start, end: example.end }),
-                  wacc: example.wacc,
-                })
-              }
+              disabled={visible.some((key) => input[key].trim())}
+              onClick={() => {
+                const next = { ...input }
+                for (const key of visible) next[key] = example[key]
+                fill(next)
+              }}
             >
               <BookOpen />
               {m.example}
@@ -132,7 +128,7 @@ export default function RoicCalculator({
           />
           {m.direct}
         </Label>
-        {direct ? field("nopat") : pair("ebit", "tax")}
+        {fields(profit)}
         <p id={id + "hint"} className="text-sm text-muted-foreground">
           {m.hint}
         </p>
@@ -144,7 +140,7 @@ export default function RoicCalculator({
           />
           {m.known}
         </Label>
-        {known ? field("average") : pair("start", "end")}
+        {fields(capital)}
         {field("wacc")}
       </fieldset>
       <section className={panel + " bg-muted/30"}>

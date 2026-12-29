@@ -231,3 +231,13 @@ test("loads only the visible example and keeps clear and example actions separat
   expect(clear.disabled).toBe(true)
   expect(load.disabled).toBe(false)
 })
+test("an example in an empty view does not overwrite a hidden manual draft", () => {
+  render(<Calculator lang="en" messages={m} />)
+  fireEvent.change(screen.getByLabelText(m.ebit), { target: { value: "-42" } })
+  fireEvent.click(screen.getByLabelText(m.direct))
+  fireEvent.click(screen.getByRole("button", { name: m.example }))
+  screen.getByText("12%")
+  fireEvent.click(screen.getByLabelText(m.direct))
+  expect(screen.getByLabelText<HTMLInputElement>(m.ebit).value).toBe("-42")
+  expect(screen.getByLabelText<HTMLInputElement>(m.tax).value).toBe("")
+})
