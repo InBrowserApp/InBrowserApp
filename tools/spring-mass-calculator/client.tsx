@@ -7,6 +7,7 @@ import { BookOpen, Eraser } from "@workspace/ui/icons"
 import {
   calculate,
   defaults,
+  blank,
   example,
   targets,
   units,
@@ -16,6 +17,7 @@ import {
 } from "./core/oscillation"
 import type english from "./messages/en.json"
 export type Messages = typeof english
+const action = "h-auto min-h-10 max-w-full whitespace-normal"
 const panel = "grid min-w-0 gap-4 rounded-xl border p-4 sm:p-5"
 const select =
   "h-11 min-w-0 rounded-lg border border-input bg-background px-2 text-base dark:scheme-dark"
@@ -32,7 +34,7 @@ export default function SpringMassCalculator({
   useEffect(() => setReady(true), [])
   const [target, setTarget] = useState<Target>("motion")
   const [known, setKnown] = useState<Known>("frequency")
-  const [input, setInput] = useState({ ...example, frequency: "", period: "" })
+  const [input, setInput] = useState(blank)
   const [editing, setEditing] = useState<Field>()
   const [selected, setSelected] = useState(defaults)
   // Changing a result unit must not relabel an input saved in another mode.
@@ -54,6 +56,15 @@ export default function SpringMassCalculator({
     return m[key] + " · " + (rtl ? "\u2066" + text + "\u2069" : text)
   })
   const copy = lines?.join("\n") ?? ""
+  function resetFields(loadExample: boolean) {
+    const [a, b] = fields
+    setInput(
+      loadExample ? { ...input, [a]: example[a], [b]: example[b] } : blank
+    )
+    if (loadExample)
+      setSelected({ ...selected, [a]: defaults[a], [b]: defaults[b] })
+    document.getElementById(id + a)?.focus()
+  }
   function unit(key: Field) {
     return (
       <select
@@ -78,29 +89,7 @@ export default function SpringMassCalculator({
     <div className="grid min-w-0 items-start gap-4 [overflow-wrap:anywhere] md:grid-cols-2">
       <fieldset className={panel} disabled={!ready}>
         <div className="grid gap-1.5">
-          <div className="flex flex-wrap items-center justify-between gap-1">
-            <Label htmlFor={id}>{m.solve}</Label>
-            <Button
-              size="sm"
-              variant="ghost"
-              className="h-auto min-h-10 max-w-full whitespace-normal"
-              onClick={(event) => {
-                if (event.detail > 1) return
-                const next = { ...input },
-                  newUnits = { ...selected }
-                for (const key of fields) {
-                  next[key] = empty ? example[key] : ""
-                  if (empty) newUnits[key] = defaults[key]
-                }
-                setInput(next)
-                setSelected(newUnits)
-                document.getElementById(id + fields[0])?.focus()
-              }}
-            >
-              {empty ? <BookOpen /> : <Eraser />}
-              {empty ? m.example : m.clear}
-            </Button>
-          </div>
+          <Label htmlFor={id}>{m.solve}</Label>
           <select
             className={select}
             id={id}
@@ -167,6 +156,28 @@ export default function SpringMassCalculator({
             )}
           </div>
         ))}
+        <div className="flex flex-wrap gap-2">
+          <Button
+            className={action}
+            variant="outline"
+            disabled={!empty}
+            onClick={() => resetFields(true)}
+          >
+            <BookOpen />
+            {m.example}
+          </Button>
+          <Button
+            className={action}
+            variant="ghost"
+            disabled={empty}
+            // Keep deferred validation from moving Clear on mouse down.
+            onMouseDown={(event) => event.preventDefault()}
+            onClick={() => resetFields(false)}
+          >
+            <Eraser />
+            {m.clear}
+          </Button>
+        </div>
       </fieldset>
       <section className={panel + " bg-muted/30"}>
         <span role="status" className="sr-only">
@@ -213,7 +224,7 @@ export default function SpringMassCalculator({
           key={copy}
           disabled={!ready}
           value={copy}
-          className="h-auto min-h-10 max-w-full justify-self-start whitespace-normal"
+          className={action + " justify-self-start"}
           copyLabel={m.copy}
           copiedLabel={m.copied}
           failedLabel={m.failed}

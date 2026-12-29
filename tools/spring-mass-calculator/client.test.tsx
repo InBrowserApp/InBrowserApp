@@ -14,12 +14,14 @@ const button = (name: string) =>
 it("copies the period and angular frequency, clears results and reloads SI inputs", async () => {
   const copy = vi.spyOn(navigator.clipboard, "writeText").mockResolvedValue()
   render(<Calculator lang="en" messages={m} />)
+  fireEvent.click(button(m.example))
   screen.getByText("10 rad/s")
   fireEvent.click(button(m.copy))
   await screen.findByText(m.copied)
   expect(copy.mock.calls[0]?.[0]).toContain("0.6283185307 s")
   expect(copy.mock.calls[0]?.[0]).not.toMatch(/\p{Bidi_Control}/u)
   edit("Unit for Mass", "g")
+  expect(fireEvent.mouseDown(button(m.clear))).toBe(false)
   fireEvent.click(button(m.clear))
   expect(button(m.copy).disabled).toBe(true)
   expect(document.activeElement).toBe(screen.getByLabelText(m.mass))
@@ -29,6 +31,7 @@ it("copies the period and angular frequency, clears results and reloads SI input
 })
 it("solves for stiffness using milliseconds and keeps drafts when changing modes", () => {
   render(<Calculator lang="en" messages={m} />)
+  fireEvent.click(button(m.example))
   edit(m.solve, "rate")
   edit(m.known, "period")
   edit("Unit for Period", "ms")
@@ -45,6 +48,7 @@ it("solves for stiffness using milliseconds and keeps drafts when changing modes
 })
 it("clears stale results during fractional input and flags zero on blur", () => {
   render(<Calculator lang="en" messages={m} />)
+  fireEvent.click(button(m.example))
   const mass = screen.getByLabelText(m.mass)
   fireEvent.focus(mass)
   edit(m.mass, "0")
@@ -85,10 +89,25 @@ it("describes length and sign errors at their respective inputs", () => {
 it("isolates numbers with Latin units in right-to-left clipboard text", async () => {
   const copy = vi.spyOn(navigator.clipboard, "writeText").mockResolvedValue()
   render(<Calculator lang="he" messages={m} />)
+  fireEvent.click(button(m.example))
   fireEvent.click(button(m.copy))
   await screen.findByText(m.copied)
   expect(screen.getByRole("status").textContent).toBe(
     "Natural frequency · \u20661.591549431 Hz\u2069"
   )
   expect(copy.mock.calls[0]?.[0]).toContain("\u206610 rad/s\u2069")
+})
+
+it("starts without hidden measurements and clears drafts across modes", () => {
+  render(<Calculator lang="en" messages={m} />)
+  edit(m.solve, "rate")
+  edit(m.mass, "2")
+  edit(m.frequency, "5")
+  edit(m.solve, "mass")
+  expect(button(m.copy).disabled).toBe(true)
+  edit(m.rate, "1".repeat(49))
+  screen.getByText(m.tooLong)
+  fireEvent.click(button(m.clear))
+  edit(m.solve, "motion")
+  expect(screen.getByLabelText<HTMLInputElement>(m.mass).value).toBe("")
 })
