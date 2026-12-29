@@ -14,5 +14,6 @@
   "clear": "Tøm",
   "copy": "Kopier resultater",
   "copied": "Kopiert",
-  "failed": "Kopiering mislyktes"
+  "failed": "Kopiering mislyktes",
+  "tooLong": "Bruk høyst 48 tegn."
 }

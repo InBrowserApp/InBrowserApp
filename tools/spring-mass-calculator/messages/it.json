@@ -14,5 +14,6 @@
   "clear": "Cancella",
   "copy": "Copia risultati",
   "copied": "Copiato",
-  "failed": "Copia non riuscita"
+  "failed": "Copia non riuscita",
+  "tooLong": "Usa al massimo 48 caratteri."
 }

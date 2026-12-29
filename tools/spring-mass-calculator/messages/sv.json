@@ -14,5 +14,6 @@
   "clear": "Rensa",
   "copy": "Kopiera resultat",
   "copied": "Kopierat",
-  "failed": "Kopieringen misslyckades"
+  "failed": "Kopieringen misslyckades",
+  "tooLong": "Använd högst 48 tecken."
 }

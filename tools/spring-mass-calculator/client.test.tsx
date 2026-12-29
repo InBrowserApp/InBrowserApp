@@ -18,6 +18,7 @@ it("copies the period and angular frequency, clears results and reloads SI input
   fireEvent.click(button(m.copy))
   await screen.findByText(m.copied)
   expect(copy.mock.calls[0]?.[0]).toContain("0.6283185307 s")
+  expect(copy.mock.calls[0]?.[0]).not.toMatch(/\p{Bidi_Control}/u)
   edit("Unit for Mass", "g")
   fireEvent.click(button(m.clear))
   expect(button(m.copy).disabled).toBe(true)
@@ -64,4 +65,19 @@ it("keeps pasted digits in reading order and stays empty on double clear", () =>
   fireEvent.click(clear, { detail: 2 })
   expect(screen.getByLabelText<HTMLInputElement>(m.mass).value).toBe("")
   expect(button(m.copy).disabled).toBe(true)
+})
+
+it("describes length and sign errors at their respective inputs", () => {
+  render(<Calculator lang="en" messages={m} />)
+  edit(m.mass, "1".repeat(49))
+  edit(m.rate, "-2")
+  for (const [name, message] of [
+    [m.mass, m.tooLong],
+    [m.rate, m.positive],
+  ] as const) {
+    const error = screen.getByText(message)
+    expect(
+      screen.getByLabelText(name).getAttribute("aria-describedby")
+    ).toContain(error.id)
+  }
 })

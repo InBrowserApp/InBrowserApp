@@ -14,5 +14,6 @@
   "clear": "Wissen",
   "copy": "Resultaten kopiëren",
   "copied": "Gekopieerd",
-  "failed": "Kopiëren mislukt"
+  "failed": "Kopiëren mislukt",
+  "tooLong": "Gebruik maximaal 48 tekens."
 }

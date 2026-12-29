@@ -50,10 +50,16 @@ export default function SpringMassCalculator({
   const empty = fields.every((key) => !input[key].trim())
   const copy =
     rows
-      ?.map(
-        ({ key, value, unit }) =>
-          m[key] + " · \u2066" + value + " " + unit + "\u2069"
-      )
+      ?.map(({ key, value, unit }) => {
+        const amount = value + " " + unit
+        return (
+          m[key] +
+          " · " +
+          (lang === "ar" || lang === "he"
+            ? "\u2066" + amount + "\u2069"
+            : amount)
+        )
+      })
       .join("\n") ?? ""
   function unit(key: Field) {
     return (
@@ -138,12 +144,9 @@ export default function SpringMassCalculator({
                 id={id + k}
                 aria-label={m[k]}
                 value={input[k]}
-                aria-invalid={errors.includes(k)}
+                aria-invalid={!!errors[k]}
                 aria-describedby={
-                  id +
-                  k +
-                  "unit" +
-                  (errors.includes(k) ? " " + id + "error" : "")
+                  id + k + "unit" + (errors[k] ? " " + id + k + "error" : "")
                 }
                 onChange={(e) =>
                   setInput({
@@ -159,17 +162,17 @@ export default function SpringMassCalculator({
               </span>
               {unit(k)}
             </div>
+            {errors[k] && (
+              <p
+                role="alert"
+                id={id + k + "error"}
+                className="text-sm text-destructive"
+              >
+                {m[errors[k]]}
+              </p>
+            )}
           </div>
         ))}
-        {errors.length > 0 && (
-          <p
-            role="alert"
-            className="text-sm text-destructive"
-            id={id + "error"}
-          >
-            {m.positive}
-          </p>
-        )}
       </fieldset>
       <section className={panel + " bg-muted/30"}>
         <div
@@ -207,7 +210,7 @@ export default function SpringMassCalculator({
             <>
               <h2 className="font-medium">{m[target]}</h2>
               <span className="text-2xl">—</span>
-              {!errors.length && (
+              {!Object.keys(errors).length && (
                 <p className="text-sm text-muted-foreground">{m.empty}</p>
               )}
             </>

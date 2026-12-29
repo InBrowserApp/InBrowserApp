@@ -65,10 +65,10 @@ it("suppresses partial decimals only while editing and reports every invalid inp
     const input = { ...example, mass }
     expect(
       calculate("motion", "frequency", input, defaults, "en", "mass").errors
-    ).toEqual([])
+    ).toEqual({})
     expect(
       calculate("motion", "frequency", input, defaults, "en").errors
-    ).toEqual(["mass"])
+    ).toEqual({ mass: "positive" })
   }
   for (const rate of ["1e3", "1,000", "1".repeat(49)]) {
     expect(
@@ -80,7 +80,10 @@ it("suppresses partial decimals only while editing and reports every invalid inp
         "en",
         "mass"
       ).errors
-    ).toEqual(["mass", "rate"])
+    ).toEqual({
+      mass: "positive",
+      rate: rate.length > 48 ? "tooLong" : "positive",
+    })
   }
   expect(
     calculate("motion", "frequency", blank, defaults, "en").rows

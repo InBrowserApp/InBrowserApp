@@ -40,17 +40,21 @@ export function calculate(
     target === "motion"
       ? ["mass", "rate"]
       : [target === "mass" ? "rate" : "mass", known]
-  const errors: Field[] = []
+  const errors: Partial<Record<Field, "tooLong" | "positive">> = {}
   const factor = (key: Field) => units[key][selected[key]]!
   function read(key: Field) {
     const text = input[key].trim()
     if (!text) return
-    const raw = text.length <= 48 && readCell(text, lang)
+    if (text.length > 48) {
+      errors[key] = "tooLong"
+      return
+    }
+    const raw = readCell(text, lang)
     const n = raw && new Decimal(raw)
     if (n && n.gt(0)) return n.times(factor(key))
     if (editing === key && ((n && n.isZero()) || /^[.,٫．，]$/.test(text)))
       return
-    errors.push(key)
+    errors[key] = "positive"
     return undefined
   }
   const a = read(fields[0]),
@@ -63,34 +67,22 @@ export function calculate(
         ? tau.div(b)
         : tau.times(b)
   const frequency = angular.div(tau)
-  const values = { frequency, period: frequency.pow(-1), angular }
-  const solved =
-    target === "mass" ? a.div(angular.pow(2)) : a.times(angular.pow(2))
   const format = new Intl.NumberFormat(lang, {
     maximumSignificantDigits: 10,
     useGrouping: false,
   })
-  function display(n: Decimal) {
-    return format.format(n.toFixed() as `${number}`)
+  function row(key: Field | "angular", n: Decimal, unit: string) {
+    return { key, value: format.format(n.toFixed() as `${number}`), unit }
   }
-  const rows = (["frequency", "period", "angular"] as const).map((key) => ({
-    key,
-    value: display(values[key]),
-    unit: key === "angular" ? "rad/s" : key === "frequency" ? "Hz" : "s",
-  }))
-  return {
-    fields,
-    errors,
-    rows:
-      target === "motion"
-        ? rows
-        : [
-            {
-              key: target,
-              value: display(solved.div(factor(target))),
-              unit: selected[target],
-            },
-            ...rows,
-          ],
+  const rows = [
+    row("frequency", frequency, "Hz"),
+    row("period", frequency.pow(-1), "s"),
+    row("angular", angular, "rad/s"),
+  ]
+  if (target !== "motion") {
+    const solved =
+      target === "mass" ? a.div(angular.pow(2)) : a.times(angular.pow(2))
+    rows.unshift(row(target, solved.div(factor(target)), selected[target]))
   }
+  return { fields, errors, rows }
 }

@@ -14,5 +14,6 @@
   "clear": "Leeren",
   "copy": "Ergebnisse kopieren",
   "copied": "Kopiert",
-  "failed": "Kopieren fehlgeschlagen"
+  "failed": "Kopieren fehlgeschlagen",
+  "tooLong": "Verwende höchstens 48 Zeichen."
 }

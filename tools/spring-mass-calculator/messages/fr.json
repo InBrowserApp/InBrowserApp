@@ -14,5 +14,6 @@
   "clear": "Effacer",
   "copy": "Copier les résultats",
   "copied": "Copié",
-  "failed": "Échec de la copie"
+  "failed": "Échec de la copie",
+  "tooLong": "Utilisez au maximum 48 caractères."
 }

@@ -14,5 +14,6 @@
   "clear": "Hapus",
   "copy": "Salin hasil",
   "copied": "Tersalin",
-  "failed": "Gagal menyalin"
+  "failed": "Gagal menyalin",
+  "tooLong": "Gunakan maksimal 48 karakter."
 }
