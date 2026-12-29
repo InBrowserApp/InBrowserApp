@@ -1,0 +1,19 @@
+{
+  "start": "Ngày bắt đầu",
+  "blank": "Để trống ngày",
+  "paper": "Khổ giấy",
+  "print": "In hoặc lưu PDF",
+  "invalid": "Chọn ngày bắt đầu để hiển thị đủ bảy ngày liên tiếp.",
+  "title": "Bảng theo dõi huyết áp",
+  "name": "Họ tên",
+  "date": "Ngày",
+  "time": "Giờ",
+  "morning": "Sáng",
+  "evening": "Tối",
+  "first": "Lần 1",
+  "second": "Lần 2",
+  "pulse": "Mạch",
+  "bpm": "lần/phút",
+  "notes": "Ghi chú",
+  "order": "Trong mỗi ô, ghi huyết áp tâm thu trước, sau đó là huyết áp tâm trương, ngăn cách bằng dấu /."
+}

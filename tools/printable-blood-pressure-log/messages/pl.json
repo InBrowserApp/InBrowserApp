@@ -1,0 +1,19 @@
+{
+  "start": "Data początkowa",
+  "blank": "Pozostaw daty puste",
+  "paper": "Format papieru",
+  "print": "Drukuj lub zapisz jako PDF",
+  "invalid": "Wybierz datę początkową, od której można wyświetlić siedem kolejnych dni.",
+  "title": "Dzienniczek pomiarów ciśnienia",
+  "name": "Imię i nazwisko",
+  "date": "Data",
+  "time": "Godzina",
+  "morning": "Rano",
+  "evening": "Wieczór",
+  "first": "Pomiar 1",
+  "second": "Pomiar 2",
+  "pulse": "Tętno",
+  "bpm": "ud./min",
+  "notes": "Uwagi",
+  "order": "W każdym polu zapisz najpierw ciśnienie skurczowe, a potem rozkurczowe. Oddziel je ukośnikiem (/)."
+}

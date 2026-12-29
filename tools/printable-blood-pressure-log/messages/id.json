@@ -1,0 +1,19 @@
+{
+  "start": "Tanggal mulai",
+  "blank": "Kosongkan tanggal",
+  "paper": "Ukuran kertas",
+  "print": "Cetak atau simpan PDF",
+  "invalid": "Pilih tanggal mulai yang mencakup tujuh hari berturut-turut.",
+  "title": "Catatan tekanan darah",
+  "name": "Nama",
+  "date": "Tanggal",
+  "time": "Waktu",
+  "morning": "Pagi",
+  "evening": "Malam",
+  "first": "Hasil 1",
+  "second": "Hasil 2",
+  "pulse": "Nadi",
+  "bpm": "kali/menit",
+  "notes": "Catatan",
+  "order": "Di setiap kolom hasil, tulis tekanan sistolik lalu diastolik, dipisahkan dengan garis miring (/)."
+}

@@ -1,0 +1,19 @@
+{
+  "start": "Startdatum",
+  "blank": "Datumsfelder leer lassen",
+  "paper": "Papierformat",
+  "print": "Drucken oder als PDF speichern",
+  "invalid": "Wähle ein Startdatum, ab dem sieben aufeinanderfolgende Tage möglich sind.",
+  "title": "Blutdrucktagebuch",
+  "name": "Name",
+  "date": "Datum",
+  "time": "Uhrzeit",
+  "morning": "Morgens",
+  "evening": "Abends",
+  "first": "1. Messung",
+  "second": "2. Messung",
+  "pulse": "Puls",
+  "bpm": "pro Min.",
+  "notes": "Notizen",
+  "order": "Trage in jedes Messfeld zuerst den systolischen und dann den diastolischen Wert ein, getrennt durch /."
+}

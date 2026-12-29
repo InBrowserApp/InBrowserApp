@@ -1,0 +1,19 @@
+{
+  "start": "Tarikh mula",
+  "blank": "Biarkan tarikh kosong",
+  "paper": "Saiz kertas",
+  "print": "Cetak atau simpan PDF",
+  "invalid": "Pilih tarikh mula yang membolehkan tujuh hari berturut-turut dipaparkan.",
+  "title": "Rekod tekanan darah",
+  "name": "Nama",
+  "date": "Tarikh",
+  "time": "Waktu",
+  "morning": "Pagi",
+  "evening": "Petang",
+  "first": "Bacaan 1",
+  "second": "Bacaan 2",
+  "pulse": "Nadi",
+  "bpm": "denyut/min",
+  "notes": "Nota",
+  "order": "Dalam setiap petak, tulis tekanan sistolik dahulu diikuti tekanan diastolik, dipisahkan dengan garis miring (/)."
+}

@@ -1,0 +1,19 @@
+{
+  "start": "Startdato",
+  "blank": "La datofeltene stå tomme",
+  "paper": "Papirformat",
+  "print": "Skriv ut eller lagre som PDF",
+  "invalid": "Velg en startdato som gir plass til sju sammenhengende dager.",
+  "title": "Blodtrykksskjema",
+  "name": "Navn",
+  "date": "Dato",
+  "time": "Tid",
+  "morning": "Morgen",
+  "evening": "Kveld",
+  "first": "Måling 1",
+  "second": "Måling 2",
+  "pulse": "Puls",
+  "bpm": "slag/min",
+  "notes": "Notater",
+  "order": "Skriv overtrykket først og undertrykket etterpå i hvert målefelt, med skråstrek (/) mellom."
+}

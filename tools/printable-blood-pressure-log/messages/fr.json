@@ -1,0 +1,19 @@
+{
+  "start": "Date de début",
+  "blank": "Laisser les dates en blanc",
+  "paper": "Format du papier",
+  "print": "Imprimer ou enregistrer en PDF",
+  "invalid": "Choisissez une date de début qui permet d’inclure sept jours consécutifs.",
+  "title": "Relevé de tension artérielle",
+  "name": "Nom",
+  "date": "Date",
+  "time": "Heure",
+  "morning": "Matin",
+  "evening": "Soir",
+  "first": "Mesure 1",
+  "second": "Mesure 2",
+  "pulse": "Pouls",
+  "bpm": "batt/min",
+  "notes": "Notes",
+  "order": "Dans chaque case, notez la pression systolique puis la diastolique, séparées par une barre oblique (/)."
+}
