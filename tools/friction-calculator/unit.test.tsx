@@ -15,8 +15,12 @@ it.each([
         target: { value },
       })
     const unit = m.unit.replace("{field}", label)
+    select(m.solve, "coefficient")
     fireEvent.click(screen.getByRole("button", { name: m.example }))
     select(m.solve, target)
+    fireEvent.change(screen.getByLabelText(m.coefficient), {
+      target: { value: "0.25" },
+    })
     select(unit, "kN")
     expect(screen.getByRole("status").textContent).toBe(result)
     select(m.solve, "coefficient")

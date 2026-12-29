@@ -164,19 +164,28 @@ export default function FrictionCalculator({
           <Button
             variant="outline"
             className={action}
-            disabled={Object.values(input).some((v) => v.trim())}
+            disabled={known.some((k) => !!input[k].trim())}
             onClick={() => {
-              const decimal = (n: number) => n.toLocaleString(lang)
-              setInput(
+              const example =
                 kind === "static"
-                  ? { friction: "40", normal: "100", coefficient: decimal(0.4) }
+                  ? {
+                      friction: "40",
+                      normal: "100",
+                      coefficient: (0.4).toLocaleString(lang),
+                    }
                   : {
                       friction: "30",
                       normal: "120",
-                      coefficient: decimal(0.25),
+                      coefficient: (0.25).toLocaleString(lang),
                     }
-              )
-              setInputs(defaults)
+              const next = { ...input }
+              const nextUnits = { ...inputs }
+              for (const key of known) {
+                next[key] = example[key]
+                if (key !== "coefficient") nextUnits[key] = "N"
+              }
+              setInput(next)
+              setInputs(nextUnits)
               setOutputs(defaults)
             }}
           >
