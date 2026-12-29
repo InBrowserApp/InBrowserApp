@@ -32,21 +32,24 @@ function message(value: unknown, channel: string) {
   )
 }
 
-// Count top-level separators before allocating a lossless number or object
-// for every item. The parser still validates the complete JSON below.
+// Discord exports a flat array of objects. Include nested arrays in the
+// allocation budget so malformed input cannot hide millions of values.
 function exceedsLimit(text: string, remaining: number) {
   // Each additional item needs at least a comma and one character.
   if (text.length <= 2 * remaining) return false
-  let depth = 0
+  const stack: string[] = []
   let quoted = false
   for (let i = 0; i < text.length; i++) {
     const c = text[i]
     if (quoted && c === "\\") i++
     else if (c === '"') quoted = !quoted
     else if (!quoted) {
-      if (c === "[" || c === "{") depth++
-      if (c === "]" || c === "}") depth--
-      if (depth === 1 && c === "," && --remaining <= 0) return true
+      if (c === "[" || c === "{") {
+        if (stack.length >= 64) return true
+        stack.push(c)
+      }
+      if (c === "]" || c === "}") stack.pop()
+      if (c === "," && stack.at(-1) === "[" && --remaining <= 0) return true
     }
   }
   return false

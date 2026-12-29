@@ -118,6 +118,14 @@ it("counts omitted rows across channel files before parsing dense arrays", async
   })
 })
 
+it("bounds nested arrays before allocating unsupported message values", async () => {
+  for (const source of [
+    "[[" + "0,".repeat(500000) + "0]]",
+    "[".repeat(65) + " ".repeat(1000000) + "]".repeat(65),
+  ])
+    expect(await convert([file(source)])).toEqual({ error: "large" })
+})
+
 it("bounds the archive, individual channel files and number of messages", async () => {
   for (const size of [33, 513]) {
     const input = file("")
