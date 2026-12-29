@@ -16,8 +16,8 @@ it("prints a seven-day log starting today or a blank sheet without losing the da
   vi.stubGlobal("print", vi.fn())
   expect(renderToString(view)).not.toContain("<table")
   const { container, unmount } = render(view)
-  const dates = () =>
-    Array.from(container.querySelectorAll("time"), (t) => t.dateTime)
+  const dates = (root: Element = container) =>
+    Array.from(root.querySelectorAll("time"), (t) => t.dateTime)
   expect(dates()[0]).toBe("2026-12-30")
   expect(dates()[6]).toBe("2027-01-05")
   const days = container.querySelectorAll("tbody")
@@ -49,6 +49,7 @@ it("prints a seven-day log starting today or a blank sheet without losing the da
   expect(window.print).toHaveBeenCalledTimes(1)
   fireEvent.click(blank)
   expect(dates()[0]).toBe("2026-12-30")
+  expect(dates(page)).toEqual(dates())
   unmount()
   expect(document.querySelector(".bp-print")).toBeNull()
 })
