@@ -23,6 +23,7 @@ export default function RoicCalculator({
   const id = useId()
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
+  const [editing, setEditing] = useState<Field>()
   const [input, setInput] = useState(blank)
   const [direct, setDirect] = useState(false)
   const [known, setKnown] = useState(false)
@@ -46,7 +47,9 @@ export default function RoicCalculator({
     document.getElementById(id + (direct ? "nopat" : "ebit"))?.focus()
   }
   function field(key: Field) {
-    const error = errors[key]
+    const pending =
+      editing === key && /^[+−－＋-]?[.,．，٫]?$/.test(input[key].trim())
+    const error = pending ? undefined : errors[key]
     return (
       <div key={key} className="grid min-w-0 gap-1.5">
         <Label htmlFor={id + key} className="self-end leading-snug">
@@ -60,6 +63,8 @@ export default function RoicCalculator({
           autoComplete="off"
           className="h-11 tabular-nums md:text-base"
           value={input[key]}
+          onFocus={() => setEditing(key)}
+          onBlur={() => setEditing(undefined)}
           onChange={(e) =>
             setInput({
               ...input,

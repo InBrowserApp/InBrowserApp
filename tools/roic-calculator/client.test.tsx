@@ -279,3 +279,20 @@ test("shows the applicable length limit when switching input sources", () => {
   paste(m.nopat)
   expect(screen.getByRole("alert").textContent).toContain("64")
 })
+
+test("withholds results during an unfinished rate and reports it on blur", () => {
+  render(<Calculator lang="en" messages={m} />)
+  fireEvent.click(screen.getByRole("button", { name: m.example }))
+  const rate = screen.getByLabelText(m.wacc)
+  fireEvent.focus(rate)
+  fireEvent.change(rate, { target: { value: "-" } })
+  expect(screen.queryByRole("alert")).toBeNull()
+  expect(screen.queryByText("+4")).toBeNull()
+  expect(
+    (screen.getByRole("button", { name: m.copy }) as HTMLButtonElement).disabled
+  ).toBe(true)
+  fireEvent.blur(rate)
+  screen.getByText(m.invalid)
+  fireEvent.change(rate, { target: { value: "-1" } })
+  screen.getByText("+13")
+})

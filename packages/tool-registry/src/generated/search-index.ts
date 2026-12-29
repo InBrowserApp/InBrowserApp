@@ -164711,7 +164711,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       "zh-TW": {
         name: "投入資本報酬率（ROIC）計算機",
         description:
-          "用息稅前盈餘與稅率估算稅後營業淨利，或直接輸入 NOPAT。計算平均投入資本、ROIC，以及報酬率與加權平均資金成本（WACC）相差幾個百分點。",
+          "用息稅前盈餘與稅率估算稅後營業利益，或直接輸入 NOPAT。計算平均投入資本、ROIC，以及報酬率與加權平均資金成本（WACC）相差幾個百分點。",
       },
     },
   },
