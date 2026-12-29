@@ -59,14 +59,14 @@ it("copies the selected gravity and mixed units with RTL measurements", async ()
   change(he.gravity, "moon")
   change(he.unit.replace("{field}", he.time), "ms")
   change(he.unit.replace("{field}", he.height), "cm")
-  change(he.time, "\u2066500\u2069")
-  expect(screen.getByRole<HTMLInputElement>("textbox").value).toBe("500")
+  change(he.time, "\u2066500.0\u2069")
+  expect(screen.getByRole<HTMLInputElement>("textbox").value).toBe("500.0")
   fireEvent.click(button(he.copy))
   await screen.findByText(he.copied)
   expect(copy).toHaveBeenCalledWith(
     [
       he.moon + " · \u20661.62 m/s²\u2069",
-      he.time + " = \u2066500 ms\u2069",
+      he.time + " = \u2066500.0 ms\u2069",
       he.height + " = \u206620.25 cm\u2069",
       he.speed + " = \u20660.81 m/s\u2069",
     ].join("\n")
