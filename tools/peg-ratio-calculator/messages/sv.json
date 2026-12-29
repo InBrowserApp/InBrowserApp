@@ -1,0 +1,22 @@
+{
+  "direct": "Använd P/E",
+  "shares": "Använd kurs och vinst per aktie",
+  "pe": "P/E-tal",
+  "price": "Aktiekurs",
+  "eps": "Vinst per aktie (VPA)",
+  "growth": "Förväntad årlig VPA-tillväxt (%)",
+  "hint": "Ange 15 för 15 % tillväxt.",
+  "peg": "PEG-tal",
+  "empty": "Fyll i alla fält för att beräkna PEG.",
+  "invalid": "Ange ett decimaltal utan tusentalsavgränsare.",
+  "tooLong": "Använd högst 48 tecken.",
+  "positive": "Ange en aktiekurs större än noll.",
+  "earnings": "Vanligt PEG kräver positiv vinst.",
+  "multiple": "Ange ett positivt P/E-tal för att beräkna PEG.",
+  "increase": "PEG är inte meningsfullt vid oförändrad eller minskande vinst.",
+  "example": "Ladda exempel",
+  "clear": "Rensa",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kunde inte kopiera"
+}

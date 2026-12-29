@@ -1,0 +1,4 @@
+{
+  "name": "PEG-kalkylator",
+  "description": "Jämför en akties P/E-tal med förväntad årlig tillväxt i vinst per aktie. Beräkna PEG från ett känt P/E-tal eller från aktiekurs och vinst per aktie."
+}

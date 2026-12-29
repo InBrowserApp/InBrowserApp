@@ -1,0 +1,22 @@
+{
+  "direct": "Znane P/E",
+  "shares": "Cena i EPS",
+  "pe": "Wskaźnik P/E",
+  "price": "Cena akcji",
+  "eps": "Zysk na akcję (EPS)",
+  "growth": "Oczekiwany roczny wzrost EPS (%)",
+  "hint": "Dla rocznego wzrostu o 15% wpisz 15.",
+  "peg": "Wskaźnik PEG",
+  "empty": "Wypełnij wszystkie pola, aby obliczyć PEG.",
+  "invalid": "Wpisz liczbę dziesiętną bez separatorów tysięcy.",
+  "tooLong": "Wpisz maksymalnie 48 znaków.",
+  "positive": "Wpisz cenę akcji większą od zera.",
+  "earnings": "Tradycyjny PEG wymaga dodatniego zysku.",
+  "multiple": "Aby obliczyć PEG, wpisz dodatni wskaźnik P/E.",
+  "increase": "PEG nie ma znaczenia przy stałych lub malejących zyskach.",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

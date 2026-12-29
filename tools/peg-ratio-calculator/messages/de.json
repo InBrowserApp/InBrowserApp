@@ -1,0 +1,22 @@
+{
+  "direct": "KGV verwenden",
+  "shares": "Kurs und Gewinn je Aktie verwenden",
+  "pe": "Kurs-Gewinn-Verhältnis (KGV)",
+  "price": "Aktienkurs",
+  "eps": "Gewinn je Aktie (EPS)",
+  "growth": "Erwartetes jährliches EPS-Wachstum (%)",
+  "hint": "Für 15 % Wachstum 15 eingeben.",
+  "peg": "PEG-Verhältnis",
+  "empty": "Alle Felder ausfüllen, um das PEG zu berechnen.",
+  "invalid": "Eine Dezimalzahl ohne Tausendertrennzeichen eingeben.",
+  "tooLong": "Höchstens 48 Zeichen verwenden.",
+  "positive": "Einen Aktienkurs größer als null eingeben.",
+  "earnings": "Das herkömmliche PEG setzt positive Gewinne voraus.",
+  "multiple": "Ein positives KGV eingeben, um das PEG zu berechnen.",
+  "increase": "Bei stagnierendem oder sinkendem Gewinn ist das PEG nicht aussagekräftig.",
+  "example": "Beispiel laden",
+  "clear": "Leeren",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

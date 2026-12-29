@@ -1,0 +1,4 @@
+{
+  "name": "PEG-Rechner",
+  "description": "Vergleiche das KGV einer Aktie mit dem erwarteten jährlichen Wachstum des Gewinns je Aktie. Berechne das PEG aus einem bekannten KGV oder aus Aktienkurs und Gewinn je Aktie."
+}

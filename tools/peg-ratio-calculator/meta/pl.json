@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator wskaźnika PEG",
+  "description": "Porównaj wskaźnik P/E akcji z oczekiwanym rocznym wzrostem zysku na akcję. Oblicz PEG na podstawie znanego P/E lub ceny i zysku na akcję."
+}

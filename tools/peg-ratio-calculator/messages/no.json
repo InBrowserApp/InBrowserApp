@@ -1,0 +1,22 @@
+{
+  "direct": "Bruk P/E",
+  "shares": "Bruk kurs og EPS",
+  "pe": "P/E-forhold",
+  "price": "Aksjekurs",
+  "eps": "Resultat per aksje (EPS)",
+  "growth": "Forventet årlig EPS-vekst (%)",
+  "hint": "Skriv inn 15 for 15 % vekst.",
+  "peg": "PEG-forhold",
+  "empty": "Fyll ut alle feltene for å beregne PEG.",
+  "invalid": "Skriv inn et desimaltall uten tusenskilletegn.",
+  "tooLong": "Bruk høyst 48 tegn.",
+  "positive": "Skriv inn en aksjekurs større enn null.",
+  "earnings": "Vanlig PEG krever positivt resultat.",
+  "multiple": "Skriv inn en positiv P/E for å beregne PEG.",
+  "increase": "PEG er ikke meningsfullt ved uendret eller fallende resultat.",
+  "example": "Last eksempel",
+  "clear": "Tøm",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

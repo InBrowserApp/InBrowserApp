@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora del ratio PEG",
+  "description": "Compara el PER de una acción con el crecimiento anual previsto del beneficio por acción. Calcula el PEG a partir del PER o del precio y el beneficio por acción."
+}
