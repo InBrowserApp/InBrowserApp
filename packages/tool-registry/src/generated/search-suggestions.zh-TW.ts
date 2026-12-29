@@ -6219,6 +6219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "房租分攤計算機",
+    slug: "rent-split-calculator",
+  },
+  {
+    category: "finance",
     name: "租屋買房比較試算",
     slug: "rent-vs-buy-calculator",
   },

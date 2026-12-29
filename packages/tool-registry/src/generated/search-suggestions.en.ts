@@ -6219,6 +6219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Rent Split Calculator",
+    slug: "rent-split-calculator",
+  },
+  {
+    category: "finance",
     name: "Rent vs. Buy Calculator",
     slug: "rent-vs-buy-calculator",
   },

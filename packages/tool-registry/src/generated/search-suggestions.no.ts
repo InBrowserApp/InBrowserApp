@@ -6219,6 +6219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Fordel husleie etter romstørrelse",
+    slug: "rent-split-calculator",
+  },
+  {
+    category: "finance",
     name: "Eie eller leie bolig? Beregn forskjellen",
     slug: "rent-vs-buy-calculator",
   },

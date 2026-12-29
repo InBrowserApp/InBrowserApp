@@ -6219,6 +6219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calculadora de divisão de aluguel",
+    slug: "rent-split-calculator",
+  },
+  {
+    category: "finance",
     name: "Simulador de aluguel ou compra de imóvel",
     slug: "rent-vs-buy-calculator",
   },

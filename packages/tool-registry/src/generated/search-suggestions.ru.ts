@@ -6219,6 +6219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Калькулятор распределения арендной платы",
+    slug: "rent-split-calculator",
+  },
+  {
+    category: "finance",
     name: "Калькулятор аренды и покупки жилья",
     slug: "rent-vs-buy-calculator",
   },

@@ -6219,6 +6219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator Pembahagian Sewa",
+    slug: "rent-split-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator Sewa atau Beli Rumah",
     slug: "rent-vs-buy-calculator",
   },

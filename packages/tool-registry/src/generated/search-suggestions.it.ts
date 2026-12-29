@@ -6219,6 +6219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calcolatore per dividere l’affitto",
+    slug: "rent-split-calculator",
+  },
+  {
+    category: "finance",
     name: "Affitto o acquisto? Calcola cosa conviene",
     slug: "rent-vs-buy-calculator",
   },

@@ -6219,6 +6219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calculadora para repartir el alquiler",
+    slug: "rent-split-calculator",
+  },
+  {
+    category: "finance",
     name: "Calculadora de alquiler o compra de vivienda",
     slug: "rent-vs-buy-calculator",
   },

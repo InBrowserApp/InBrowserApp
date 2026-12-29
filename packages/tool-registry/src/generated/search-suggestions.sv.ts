@@ -6219,6 +6219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Fördela hyra efter rumsstorlek",
+    slug: "rent-split-calculator",
+  },
+  {
+    category: "finance",
     name: "Hyra eller köpa bostad? Räkna på skillnaden",
     slug: "rent-vs-buy-calculator",
   },

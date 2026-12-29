@@ -6219,6 +6219,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "حاسبة تقسيم الإيجار",
+    slug: "rent-split-calculator",
+  },
+  {
+    category: "finance",
     name: "حاسبة مقارنة الإيجار وشراء المنزل",
     slug: "rent-vs-buy-calculator",
   },
