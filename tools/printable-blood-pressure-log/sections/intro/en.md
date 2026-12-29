@@ -6,7 +6,7 @@ Choose the first day you want to record. The sheet covers seven consecutive days
 
 Each box holds one complete blood pressure measurement in millimeters of mercury (mmHg). Write the **systolic** number first and the **diastolic** number second. If your monitor displays 126 over 78 and then 123 over 76, enter `126/78` in the first box and `123/76` in the second. These are examples of how to record the numbers, not targets.
 
-Use the pulse column for heart rate in beats per minute. The notes column can hold details you want to discuss at an appointment, such as a change of cuff or a repeated measurement.
+Write the actual time below **Morning** or **Evening**, for example, 7:30 AM. Use the pulse column for beats per minute. If the two pulse readings differ, use the notes column to match each one to its measurement, such as “1st 72 bpm, 2nd 70 bpm.”
 
 ## How often should I record readings?
 

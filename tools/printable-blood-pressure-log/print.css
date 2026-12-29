@@ -121,9 +121,6 @@
   .bp-print[data-size="Letter"] {
     page: bp-letter;
   }
-  .bp-sheet table {
-    font-size: 9pt;
-  }
   .bp-sheet tbody tr {
     height: 16mm;
   }
