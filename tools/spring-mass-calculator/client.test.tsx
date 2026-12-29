@@ -119,3 +119,14 @@ it("starts without hidden measurements and clears drafts across modes", () => {
   edit(m.solve, "motion")
   expect(screen.getByLabelText<HTMLInputElement>(m.mass).value).toBe("")
 })
+
+it("uses the same spring example for a one-second period and its frequency", () => {
+  render(<Calculator lang="en" messages={m} />)
+  edit(m.solve, "rate")
+  for (const known of ["frequency", "period"]) {
+    edit(m.known, known)
+    fireEvent.click(button(m.example))
+    screen.getByText("78.95683521")
+    fireEvent.click(button(m.clear))
+  }
+})

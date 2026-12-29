@@ -25,7 +25,7 @@ export const units: Record<Field, Record<string, Decimal.Value>> = {
   period: { s: 1, ms: 0.001 },
 }
 export const blank = { mass: "", rate: "", frequency: "", period: "" }
-export const example = { mass: "2", rate: "200", frequency: "2", period: "1" }
+export const example = { mass: "2", rate: "200", frequency: "1", period: "1" }
 const tau = Decimal.acos(-1).times(2)
 
 export function calculate(
