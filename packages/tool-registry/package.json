@@ -1039,6 +1039,7 @@
     "@tool/oven-temperature-converter": "workspace:*",
     "@tool/oven-to-air-fryer-converter": "workspace:*",
     "@tool/overtime-pay-calculator": "workspace:*",
+    "@tool/packing-slip-generator": "workspace:*",
     "@tool/paint-calculator": "workspace:*",
     "@tool/paired-t-test-calculator": "workspace:*",
     "@tool/pallet-calculator": "workspace:*",

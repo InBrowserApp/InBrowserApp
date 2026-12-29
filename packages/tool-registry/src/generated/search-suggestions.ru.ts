@@ -5163,6 +5163,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "overtime-pay-calculator",
   },
   {
+    category: "document",
+    name: "Генератор упаковочных листов",
+    slug: "packing-slip-generator",
+  },
+  {
     category: "math",
     name: "Калькулятор краски",
     slug: "paint-calculator",

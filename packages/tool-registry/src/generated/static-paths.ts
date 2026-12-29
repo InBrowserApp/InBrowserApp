@@ -94946,6 +94946,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "packing-slip-generator",
+    language: "ar",
+  },
+  {
+    slug: "packing-slip-generator",
+    language: "de",
+  },
+  {
+    slug: "packing-slip-generator",
+    language: "en",
+  },
+  {
+    slug: "packing-slip-generator",
+    language: "es",
+  },
+  {
+    slug: "packing-slip-generator",
+    language: "fr",
+  },
+  {
+    slug: "packing-slip-generator",
+    language: "he",
+  },
+  {
+    slug: "packing-slip-generator",
+    language: "hi",
+  },
+  {
+    slug: "packing-slip-generator",
+    language: "id",
+  },
+  {
+    slug: "packing-slip-generator",
+    language: "it",
+  },
+  {
+    slug: "packing-slip-generator",
+    language: "ja",
+  },
+  {
+    slug: "packing-slip-generator",
+    language: "ko",
+  },
+  {
+    slug: "packing-slip-generator",
+    language: "ms",
+  },
+  {
+    slug: "packing-slip-generator",
+    language: "nl",
+  },
+  {
+    slug: "packing-slip-generator",
+    language: "no",
+  },
+  {
+    slug: "packing-slip-generator",
+    language: "pl",
+  },
+  {
+    slug: "packing-slip-generator",
+    language: "pt",
+  },
+  {
+    slug: "packing-slip-generator",
+    language: "ru",
+  },
+  {
+    slug: "packing-slip-generator",
+    language: "sv",
+  },
+  {
+    slug: "packing-slip-generator",
+    language: "th",
+  },
+  {
+    slug: "packing-slip-generator",
+    language: "tr",
+  },
+  {
+    slug: "packing-slip-generator",
+    language: "vi",
+  },
+  {
+    slug: "packing-slip-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "packing-slip-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "paint-calculator",
     language: "ar",
   },

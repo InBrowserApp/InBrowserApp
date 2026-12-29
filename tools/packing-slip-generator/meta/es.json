@@ -1,0 +1,4 @@
+{
+  "name": "Generador de albaranes",
+  "description": "Crea un albarán sin precios ni impuestos para cada paquete, revisa la vista previa e imprímelo o guárdalo en PDF."
+}

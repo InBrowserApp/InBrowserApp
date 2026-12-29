@@ -1,0 +1,4 @@
+{
+  "name": "Lieferschein-Generator",
+  "description": "Erstelle einen Lieferschein ohne Preise und Steuern für jedes Paket. Prüfe die Vorschau und drucke den Beleg oder speichere ihn als PDF."
+}
