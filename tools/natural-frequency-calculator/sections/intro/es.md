@@ -6,7 +6,7 @@ Para una masa **m** en kilogramos y una constante del resorte **k** en N/m, la f
 
 ## Ejemplo con una masa de 2 kg
 
-Un resorte de 200 N/m (0,2 N/mm) da `ω = √(200/2) = 10 rad/s`. Esto equivale aproximadamente a **1,59155 Hz** o **0,628319 s por oscilación**. Para comprobarlo con un [cronómetro](../stopwatch/), mide diez oscilaciones completas y divide el tiempo entre diez.
+Un resorte de 200 N/m (0,2 N/mm) da `ω = √(200/2) = 10 rad/s`. Esto equivale aproximadamente a **1,59155 Hz** o **0,628319 s por oscilación**. Para comprobarlo con un [cronómetro](../stopwatch/), mide diez oscilaciones completas, desde el primer máximo hasta el undécimo, y divide el tiempo entre diez.
 
 Para elegir un resorte para una frecuencia objetivo, selecciona la constante del resorte e introduce la masa y la frecuencia. Para 2 kg a 2 Hz, `k = m(2πf)²` da aproximadamente **316 N/m**. Si conoces el período, usa `ω = 2π/T`. Para una masa desconocida, usa `m = k/ω²`.
 

@@ -6,7 +6,7 @@ Per una massa **m** in chilogrammi e una costante elastica **k** in N/m, la puls
 
 ## Esempio con una massa di 2 kg
 
-Una molla da 200 N/m (0,2 N/mm) dà `ω = √(200/2) = 10 rad/s`, cioè circa **1,59155 Hz** o **0,628319 s per oscillazione**. Per verificare con un [cronometro](../stopwatch/), misura dieci oscillazioni complete e dividi il tempo per dieci.
+Una molla da 200 N/m (0,2 N/mm) dà `ω = √(200/2) = 10 rad/s`, cioè circa **1,59155 Hz** o **0,628319 s per oscillazione**. Per verificare con un [cronometro](../stopwatch/), misura dieci oscillazioni complete, dal primo massimo all’undicesimo, e dividi il tempo per dieci.
 
 Per scegliere una molla per una frequenza desiderata, seleziona la costante elastica e inserisci massa e frequenza. Per 2 kg a 2 Hz, `k = m(2πf)²` dà circa **316 N/m**. Se conosci invece il periodo, usa `ω = 2π/T`. Per una massa incognita, usa `m = k/ω²`.
 

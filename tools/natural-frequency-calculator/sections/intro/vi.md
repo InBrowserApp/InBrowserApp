@@ -6,7 +6,7 @@ Với khối lượng **m** tính bằng kg và độ cứng lò xo **k** tính 
 
 ## Ví dụ với vật nặng 2 kg
 
-Lò xo có độ cứng 200 N/m (0,2 N/mm) cho `ω = √(200/2) = 10 rad/s`. Giá trị này tương đương khoảng **1,59155 Hz** hay **0,628319 s mỗi chu kỳ**. Để kiểm tra, dùng [đồng hồ bấm giờ](../stopwatch/) đo thời gian của mười dao động toàn phần rồi chia cho mười.
+Lò xo có độ cứng 200 N/m (0,2 N/mm) cho `ω = √(200/2) = 10 rad/s`. Giá trị này tương đương khoảng **1,59155 Hz** hay **0,628319 s mỗi chu kỳ**. Để kiểm tra, dùng [đồng hồ bấm giờ](../stopwatch/) đo thời gian của mười dao động toàn phần từ đỉnh thứ nhất đến đỉnh thứ mười một rồi chia cho mười.
 
 Để chọn lò xo theo tần số mục tiêu, chọn tính độ cứng lò xo rồi nhập khối lượng và tần số. Với 2 kg và 2 Hz, `k = m(2πf)²` cho khoảng **316 N/m**. Nếu biết chu kỳ, dùng `ω = 2π/T`. Nếu cần tìm khối lượng, dùng `m = k/ω²`.
 

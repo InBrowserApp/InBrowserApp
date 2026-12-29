@@ -6,7 +6,7 @@ Pour une masse **m** en kilogrammes et une constante de raideur **k** en N/m, la
 
 ## Exemple avec une masse de 2 kg
 
-Un ressort de raideur 200 N/m (0,2 N/mm) donne `ω = √(200/2) = 10 rad/s`, soit environ **1,59155 Hz** ou **0,628319 s par oscillation**. Pour vérifier avec un [chronomètre](../stopwatch/), mesurez dix oscillations complètes et divisez le temps par dix.
+Un ressort de raideur 200 N/m (0,2 N/mm) donne `ω = √(200/2) = 10 rad/s`, soit environ **1,59155 Hz** ou **0,628319 s par oscillation**. Pour vérifier avec un [chronomètre](../stopwatch/), mesurez dix oscillations complètes, du premier maximum au onzième, et divisez le temps par dix.
 
 Pour choisir un ressort à une fréquence donnée, sélectionnez la constante de raideur et saisissez la masse et la fréquence. Pour 2 kg à 2 Hz, `k = m(2πf)²` donne environ **316 N/m**. Si vous connaissez plutôt la période, utilisez `ω = 2π/T`. Pour une masse inconnue, utilisez `m = k/ω²`.
 

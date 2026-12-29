@@ -6,7 +6,7 @@ Dla masy **m** w kilogramach i sztywności sprężyny **k** w N/m częstość ko
 
 ## Przykład dla obciążenia 2 kg
 
-Sprężyna o sztywności 200 N/m (0,2 N/mm) daje `ω = √(200/2) = 10 rad/s`, czyli około **1,59155 Hz** lub **0,628319 s na drganie**. Aby sprawdzić wynik [stoperem](../stopwatch/), zmierz czas dziesięciu pełnych drgań i podziel go przez dziesięć.
+Sprężyna o sztywności 200 N/m (0,2 N/mm) daje `ω = √(200/2) = 10 rad/s`, czyli około **1,59155 Hz** lub **0,628319 s na drganie**. Aby sprawdzić wynik [stoperem](../stopwatch/), zmierz czas dziesięciu pełnych drgań od pierwszego do jedenastego maksimum i podziel go przez dziesięć.
 
 Aby dobrać sprężynę do zadanej częstotliwości, wybierz sztywność i wpisz masę oraz częstotliwość. Dla 2 kg i 2 Hz wzór `k = m(2πf)²` daje około **316 N/m**. Jeśli znasz okres, użyj `ω = 2π/T`, a dla nieznanej masy — `m = k/ω²`.
 
