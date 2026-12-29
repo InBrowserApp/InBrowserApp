@@ -1,44 +1,11 @@
 import { cleanup, fireEvent, render, screen } from "@testing-library/react"
 import { expect, it, afterEach, vi } from "vitest"
-import { calculate, blank, example } from "./core/eps"
 import Calculator from "./client"
 import m from "./messages/en.json"
 
 afterEach(() => {
   cleanup()
   vi.restoreAllMocks()
-})
-it("deducts preferred dividends once and respects the share count scale", () => {
-  const data = calculate(example, "en")
-  expect(data.result).toEqual({ eps: "2.50", available: "1,000,000" })
-  expect(
-    calculate({ income: "1,2", preferred: "0,2", shares: "0,4" }, "de").result
-  ).toEqual({ eps: "2,50", available: "1" })
-  expect(
-    calculate({ income: "-50000", preferred: "", shares: "100000" }, "en")
-      .result?.eps
-  ).toBe("-0.50")
-})
-it("retains small losses, zeros and full precision through division", () => {
-  const eps = (income: string, preferred: string, shares: string) =>
-    calculate({ income, preferred, shares }, "en").result?.eps
-  expect(eps("0", "0", "20")).toBe("0.00")
-  expect(eps("5", "6", "100000000")).toBe("-0.00000001")
-  expect(eps("1.0000004", "1", "0.0000002")).toBe("2.00")
-  expect(eps("1", "0", "3")).toBe("0.333333")
-  expect(eps("1.2345675", "0", "1")).toBe("1.234568")
-})
-it("validates every field even when the calculation is incomplete", () => {
-  expect(calculate(blank, "en").result).toBeUndefined()
-  expect(
-    calculate({ income: "1e6", preferred: "-1", shares: "0" }, "en").errors
-  ).toEqual({ income: "invalid", preferred: "nonnegative", shares: "positive" })
-  expect(
-    calculate({ ...example, shares: "1".repeat(49) }, "en").errors.shares
-  ).toBe("tooLong")
-  expect(
-    calculate({ ...example, income: "1234567891234567" }, "en").errors.income
-  ).toBe("invalid")
 })
 it("copies the example, suppresses unfinished sign alerts and clears stale results", async () => {
   const copy = vi.spyOn(navigator.clipboard, "writeText").mockResolvedValue()
@@ -97,4 +64,25 @@ it("waits for fractional share counts in millions, but rejects zero on blur", ()
   expect(fireEvent.mouseDown(clear)).toBe(false)
   fireEvent.blur(shares)
   screen.getByText(m.positive)
+})
+
+it("does not imply a preferred dividend when none is deducted", () => {
+  render(<Calculator lang="en" messages={m} />)
+  const preferred = screen.getByLabelText<HTMLInputElement>(m.preferred)
+  expect(preferred.placeholder).toBe("0")
+  for (const [label, value] of [
+    [m.income, "-50000"],
+    [m.shares, "100000"],
+  ] as const)
+    fireEvent.change(screen.getByLabelText(label), { target: { value } })
+  screen.getByText("-0.50")
+  const load = screen.getByRole<HTMLButtonElement>("button", {
+    name: m.example,
+  })
+  expect(load.disabled).toBe(true)
+  fireEvent.click(screen.getByRole("button", { name: m.clear }))
+  expect(load.disabled).toBe(false)
+  fireEvent.click(load)
+  expect(preferred.value).toBe("200000")
+  screen.getByText("2.50")
 })

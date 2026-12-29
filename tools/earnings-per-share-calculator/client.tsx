@@ -25,14 +25,11 @@ export default function EarningsPerShareCalculator({
   const [editing, setEditing] = useState<Field>()
   const empty = Object.values(input).every((v) => !v.trim())
   const { result, errors } = calculate(input, lang, editing)
-  const rows = [
-    [m.eps, result?.eps],
-    [m.available, result?.available],
-  ] as const
+  const rows = ["eps", "available"] as const
   const isolate = (value: string) =>
     lang === "he" || lang === "ar" ? "\u2066" + value + "\u2069" : value
   const copy = result
-    ? rows.map(([label, value]) => label + " · " + isolate(value!)).join("\n")
+    ? rows.map((key) => m[key] + " · " + isolate(result[key])).join("\n")
     : ""
   function field(key: Field) {
     const name = id + key
@@ -119,16 +116,16 @@ export default function EarningsPerShareCalculator({
           aria-atomic="true"
           className="grid gap-4 tabular-nums"
         >
-          {rows.map(([label, value], i) => (
+          {rows.map((key, i) => (
             <div
-              key={label}
+              key={key}
               className={
                 i === 0
                   ? "grid gap-1"
                   : "flex flex-wrap items-center justify-between gap-2 border-t pt-3"
               }
             >
-              <dt className="font-medium">{label}</dt>
+              <dt className="font-medium">{m[key]}</dt>
               <dd
                 className={
                   i === 0
@@ -137,7 +134,7 @@ export default function EarningsPerShareCalculator({
                 }
                 dir="ltr"
               >
-                {value ?? "—"}
+                {result?.[key] ?? "—"}
               </dd>
             </div>
           ))}
