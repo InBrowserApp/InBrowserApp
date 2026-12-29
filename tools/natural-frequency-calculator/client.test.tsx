@@ -90,7 +90,7 @@ test("clears and reloads the example in an RTL locale", () => {
 
 test("keeps the entered precision and accessible unit when switching unknowns", () => {
   render(<Client lang="en" messages={m} />)
-  change(m.mass, "2.123456789123")
+  change(m.mass, "\u202e2.123456789123\u202c")
   change(m.solve, "stiffness")
   const mass = screen.getByRole("textbox", {
     name: m.mass,

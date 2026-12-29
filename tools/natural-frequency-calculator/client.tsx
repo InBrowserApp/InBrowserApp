@@ -173,7 +173,12 @@ export default function NaturalFrequencyCalculator({
                   id + k + "unit" + (errors[k] ? " " + id + k : "")
                 }
                 value={format(input[k], lang)}
-                onChange={(e) => setInput({ ...input, [k]: e.target.value })}
+                onChange={(e) =>
+                  setInput({
+                    ...input,
+                    [k]: e.target.value.replace(/\p{Bidi_Control}/gu, ""),
+                  })
+                }
               />
               <span hidden id={id + k + "unit"}>
                 {selected[k]}
