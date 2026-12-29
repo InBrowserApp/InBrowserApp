@@ -29,6 +29,7 @@ export default function FrictionCalculator({
   messages: Messages
 }) {
   const id = useId()
+  const output = useRef<HTMLOutputElement>(null)
   const first = useRef<HTMLInputElement>(null)
   const output = useRef<HTMLOutputElement>(null)
   const [ready, setReady] = useState(false)
