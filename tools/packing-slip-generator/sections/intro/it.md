@@ -1,11 +1,15 @@
-## Contenuto del pacco
+## Che cosa inserire nella distinta del pacco
 
-Il documento di accompagnamento elenca articoli e quantità spediti senza prezzi. In una spedizione parziale, per esempio, la scatola 1 può contenere 2 quaderni e 1 penna: 3 unità in totale. Inserisci gli indirizzi di mittente e destinatario e il numero d’ordine. Lo SKU è facoltativo.
+Inserisci gli indirizzi del mittente e del destinatario e il numero d’ordine. Per ogni articolo indica la variante e la quantità effettivamente imballata. Il codice SKU aiuta a distinguere taglie e colori. Se lasci vuoti tutti i campi SKU, la colonna scompare dalla distinta.
 
-## Stampa e altri documenti
+## Come gestire una spedizione parziale
 
-Controlla l’anteprima, poi stampa dal browser o salva in PDF. L’etichetta di spedizione va all’esterno del pacco; la fattura riporta gli importi da pagare. Se serve, crea una [fattura o ricevuta](../invoice-receipt-generator/).
+Per un ordine di due quaderni e tre penne, nel primo pacco puoi inserire **due quaderni e una penna**. Scrivi “Collo 1 di 2” nel riferimento del pacco e controlla che il totale sia di **tre pezzi**. Indica nelle note che le altre penne arriveranno separatamente.
 
-## Spedizioni parziali e consigli di stampa
+Stampa la prima distinta prima di modificarla. Mantieni gli indirizzi e il numero d’ordine, scrivi “Collo 2 di 2” ed elenca solo le due penne rimaste. Aggiorna anche le note.
 
-Crea un documento per ogni pacco indicando solo il suo contenuto. Svuota tutti i campi SKU per nascondere la colonna. Prezzi e imposte non vengono mostrati. Se necessario, disattiva intestazioni e piè di pagina nelle impostazioni di stampa del browser.
+## Stampa senza prezzi
+
+La distinta non riporta prezzi né imposte. Per un regalo, controlla che le note non contengano importi. Nella finestra di stampa puoi salvare un PDF e disattivare intestazioni e piè di pagina per eliminare l’indirizzo del sito.
+
+Questa lista serve al destinatario per verificare il contenuto del pacco. Non sostituisce il documento di trasporto (DDT), l’etichetta del corriere o gli eventuali documenti doganali. Per indicare prezzi e imposte usa il [generatore di fatture e ricevute](../invoice-receipt-generator/).
