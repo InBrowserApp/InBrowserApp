@@ -6703,6 +6703,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shapefile-viewer",
   },
   {
+    category: "finance",
+    name: "Kalkulator Nisbah Sharpe",
+    slug: "sharpe-ratio-calculator",
+  },
+  {
     category: "music",
     name: "Penyunting Skor Muzik",
     slug: "sheet-music-editor",

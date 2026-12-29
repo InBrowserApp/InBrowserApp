@@ -123282,6 +123282,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "sharpe-ratio-calculator",
+    language: "ar",
+  },
+  {
+    slug: "sharpe-ratio-calculator",
+    language: "de",
+  },
+  {
+    slug: "sharpe-ratio-calculator",
+    language: "en",
+  },
+  {
+    slug: "sharpe-ratio-calculator",
+    language: "es",
+  },
+  {
+    slug: "sharpe-ratio-calculator",
+    language: "fr",
+  },
+  {
+    slug: "sharpe-ratio-calculator",
+    language: "he",
+  },
+  {
+    slug: "sharpe-ratio-calculator",
+    language: "hi",
+  },
+  {
+    slug: "sharpe-ratio-calculator",
+    language: "id",
+  },
+  {
+    slug: "sharpe-ratio-calculator",
+    language: "it",
+  },
+  {
+    slug: "sharpe-ratio-calculator",
+    language: "ja",
+  },
+  {
+    slug: "sharpe-ratio-calculator",
+    language: "ko",
+  },
+  {
+    slug: "sharpe-ratio-calculator",
+    language: "ms",
+  },
+  {
+    slug: "sharpe-ratio-calculator",
+    language: "nl",
+  },
+  {
+    slug: "sharpe-ratio-calculator",
+    language: "no",
+  },
+  {
+    slug: "sharpe-ratio-calculator",
+    language: "pl",
+  },
+  {
+    slug: "sharpe-ratio-calculator",
+    language: "pt",
+  },
+  {
+    slug: "sharpe-ratio-calculator",
+    language: "ru",
+  },
+  {
+    slug: "sharpe-ratio-calculator",
+    language: "sv",
+  },
+  {
+    slug: "sharpe-ratio-calculator",
+    language: "th",
+  },
+  {
+    slug: "sharpe-ratio-calculator",
+    language: "tr",
+  },
+  {
+    slug: "sharpe-ratio-calculator",
+    language: "vi",
+  },
+  {
+    slug: "sharpe-ratio-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "sharpe-ratio-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "sheet-music-editor",
     language: "ar",
   },

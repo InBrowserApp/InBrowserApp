@@ -6703,6 +6703,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shapefile-viewer",
   },
   {
+    category: "finance",
+    name: "Sharpe-Ratio-Rechner",
+    slug: "sharpe-ratio-calculator",
+  },
+  {
     category: "music",
     name: "Noteneditor",
     slug: "sheet-music-editor",

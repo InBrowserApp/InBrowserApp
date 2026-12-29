@@ -6703,6 +6703,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shapefile-viewer",
   },
   {
+    category: "finance",
+    name: "מחשבון מדד שארפ",
+    slug: "sharpe-ratio-calculator",
+  },
+  {
     category: "music",
     name: "עורך תווים",
     slug: "sheet-music-editor",

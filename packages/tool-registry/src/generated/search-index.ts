@@ -174918,6 +174918,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "sharpe-ratio-calculator",
+    category: "finance",
+    icon: "chart-line",
+    tags: [
+      "Sharpe ratio",
+      "risk adjusted return",
+      "annualized Sharpe ratio",
+      "excess return",
+      "portfolio volatility",
+      "risk free rate",
+      "monthly returns",
+      "sample standard deviation",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نسبة شارب",
+        description:
+          "احسب نسبة شارب السنوية من العائد والتقلب أو الصق العوائد الشهرية. راجع العائد الزائد والانحراف المعياري للعينة ومعدل العائد الخالي من المخاطر.",
+      },
+      de: {
+        name: "Sharpe-Ratio-Rechner",
+        description:
+          "Berechne die Sharpe Ratio aus Jahresrendite und Volatilität oder füge Monatsrenditen ein. Prüfe Überrendite, Stichprobenstandardabweichung und risikofreien Zins.",
+      },
+      en: {
+        name: "Sharpe Ratio Calculator",
+        description:
+          "Calculate the annual Sharpe ratio from return and volatility or paste monthly returns. Check excess return, sample standard deviation and the risk-free rate.",
+      },
+      es: {
+        name: "Calculadora del ratio de Sharpe",
+        description:
+          "Calcula el ratio de Sharpe anual con la rentabilidad y la volatilidad o pega las rentabilidades mensuales. Consulta el exceso de rentabilidad y la desviación estándar muestral.",
+      },
+      fr: {
+        name: "Calculateur de ratio de Sharpe",
+        description:
+          "Calculez le ratio de Sharpe annuel à partir du rendement et de la volatilité ou collez vos rendements mensuels. Vérifiez le rendement excédentaire, l’écart-type et le taux sans risque.",
+      },
+      he: {
+        name: "מחשבון מדד שארפ",
+        description:
+          "חשבו את מדד שארפ השנתי לפי התשואה והתנודתיות או הדביקו תשואות חודשיות. בדקו את התשואה העודפת, סטיית התקן של המדגם והריבית חסרת הסיכון.",
+      },
+      hi: {
+        name: "शार्प रेशियो कैलकुलेटर",
+        description:
+          "रिटर्न और उतार-चढ़ाव से सालाना शार्प रेशियो निकालें या मासिक रिटर्न पेस्ट करें। अतिरिक्त रिटर्न, सैंपल स्टैंडर्ड डेविएशन और जोखिम-मुक्त दर देखें।",
+      },
+      id: {
+        name: "Kalkulator Rasio Sharpe",
+        description:
+          "Hitung rasio Sharpe tahunan dari imbal hasil dan volatilitas atau tempel imbal hasil bulanan. Periksa kelebihan imbal hasil, simpangan baku sampel, dan tingkat bebas risiko.",
+      },
+      it: {
+        name: "Calcolatore dell’indice di Sharpe",
+        description:
+          "Calcola l’indice di Sharpe annuo con rendimento e volatilità o incolla i rendimenti mensili. Verifica il rendimento in eccesso, la deviazione standard campionaria e il tasso privo di rischio.",
+      },
+      ja: {
+        name: "シャープレシオ計算ツール",
+        description:
+          "リターンとボラティリティを入力するか、月次リターンを貼り付けて年率換算のシャープレシオを計算します。超過リターン、標本標準偏差、無リスク金利も確認できます。",
+      },
+      ko: {
+        name: "샤프 지수 계산기",
+        description:
+          "수익률과 변동성을 입력하거나 월별 수익률을 붙여넣어 연환산 샤프 지수를 계산하세요. 초과수익률, 표본 표준편차, 무위험 수익률도 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Nisbah Sharpe",
+        description:
+          "Kira nisbah Sharpe tahunan daripada pulangan dan turun naik atau tampal pulangan bulanan. Semak lebihan pulangan, sisihan piawai sampel dan kadar bebas risiko.",
+      },
+      nl: {
+        name: "Sharpe-ratio berekenen",
+        description:
+          "Bereken de jaarlijkse Sharpe-ratio met rendement en volatiliteit of plak je maandrendementen. Bekijk het overrendement, de standaardafwijking en de risicovrije rente.",
+      },
+      no: {
+        name: "Kalkulator for Sharpe-ratio",
+        description:
+          "Beregn årlig Sharpe-ratio ut fra avkastning og volatilitet, eller lim inn månedsavkastninger. Se meravkastning, standardavvik og risikofri rente.",
+      },
+      pl: {
+        name: "Kalkulator wskaźnika Sharpe’a",
+        description:
+          "Oblicz roczny wskaźnik Sharpe’a na podstawie stopy zwrotu i zmienności lub wklej miesięczne stopy zwrotu. Sprawdź nadwyżkę stopy zwrotu, odchylenie standardowe i stopę wolną od ryzyka.",
+      },
+      pt: {
+        name: "Calculadora do índice de Sharpe",
+        description:
+          "Calcule o índice de Sharpe anual com o retorno e a volatilidade ou cole os retornos mensais. Confira o retorno excedente, o desvio padrão amostral e a taxa livre de risco.",
+      },
+      ru: {
+        name: "Калькулятор коэффициента Шарпа",
+        description:
+          "Рассчитайте годовой коэффициент Шарпа по доходности и волатильности или вставьте доходности по месяцам. Проверьте избыточную доходность, стандартное отклонение и безрисковую ставку.",
+      },
+      sv: {
+        name: "Beräkna Sharpekvoten",
+        description:
+          "Beräkna årlig Sharpekvot utifrån avkastning och volatilitet eller klistra in månadsavkastningar. Se överavkastning, standardavvikelse och riskfri ränta.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราส่วนชาร์ป",
+        description:
+          "คำนวณอัตราส่วนชาร์ปรายปีจากผลตอบแทนและความผันผวน หรือวางผลตอบแทนรายเดือน ดูผลตอบแทนส่วนเกิน ส่วนเบี่ยงเบนมาตรฐานของกลุ่มตัวอย่าง และอัตราผลตอบแทนที่ปราศจากความเสี่ยง",
+      },
+      tr: {
+        name: "Sharpe Oranı Hesaplama",
+        description:
+          "Getiri ve oynaklıkla yıllık Sharpe oranını hesaplayın veya aylık getirileri yapıştırın. Fazla getiriyi, örneklem standart sapmasını ve risksiz faiz oranını inceleyin.",
+      },
+      vi: {
+        name: "Công cụ tính hệ số Sharpe",
+        description:
+          "Tính hệ số Sharpe hằng năm từ tỷ suất sinh lời và độ biến động hoặc dán tỷ suất sinh lời từng tháng. Xem phần lợi suất vượt trội, độ lệch chuẩn mẫu và lãi suất phi rủi ro.",
+      },
+      "zh-CN": {
+        name: "夏普比率计算器",
+        description:
+          "输入年收益率和年化波动率，或粘贴每月收益率，计算年化夏普比率。查看超额收益率、样本标准差和无风险利率。",
+      },
+      "zh-TW": {
+        name: "夏普比率計算機",
+        description:
+          "輸入年報酬率和年化波動率，或貼上每月報酬率，計算年化夏普比率。查看超額報酬率、樣本標準差和無風險利率。",
+      },
+    },
+  },
+  {
     slug: "sheet-music-editor",
     category: "music",
     icon: "file-music",
