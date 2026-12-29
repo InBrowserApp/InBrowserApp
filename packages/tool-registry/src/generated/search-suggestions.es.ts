@@ -8013,6 +8013,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wgs84-gcj02-converter",
   },
   {
+    category: "spreadsheet",
+    name: "Convertidor de chat de WhatsApp a CSV",
+    slug: "whatsapp-chat-to-csv-converter",
+  },
+  {
     category: "document",
     name: "Visor de chats de WhatsApp",
     slug: "whatsapp-chat-viewer",

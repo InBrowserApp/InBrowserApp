@@ -1609,6 +1609,7 @@
     "@tool/welding-heat-input-calculator": "workspace:*",
     "@tool/wet-bulb-calculator": "workspace:*",
     "@tool/wgs84-gcj02-converter": "workspace:*",
+    "@tool/whatsapp-chat-to-csv-converter": "workspace:*",
     "@tool/whatsapp-chat-viewer": "workspace:*",
     "@tool/whatsapp-link-generator": "workspace:*",
     "@tool/wheel-offset-calculator": "workspace:*",

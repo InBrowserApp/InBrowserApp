@@ -1,0 +1,4 @@
+{
+  "name": "WhatsApp Chat to CSV Converter",
+  "description": "Convert a WhatsApp TXT or ZIP export to CSV for Excel or Google Sheets. Preview dates, times, senders and messages locally without uploading your chat."
+}

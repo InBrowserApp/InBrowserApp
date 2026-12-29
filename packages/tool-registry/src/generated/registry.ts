@@ -216153,6 +216153,147 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["dms-coordinate-converter", "epsg-coordinate-transformer"],
   },
   {
+    slug: "whatsapp-chat-to-csv-converter",
+    category: "spreadsheet",
+    secondaryCategories: ["document"],
+    icon: "messages-square",
+    tags: [
+      "WhatsApp chat to CSV",
+      "WhatsApp to Excel",
+      "chat export",
+      "TXT to CSV",
+      "_chat.txt",
+      "WhatsApp ZIP",
+      "message history",
+      "group chat",
+      "Google Sheets",
+    ],
+    locales: {
+      ar: {
+        name: "محول محادثات واتساب إلى CSV",
+        description:
+          "حوّل ملف TXT أو ZIP مُصدّرًا من واتساب إلى CSV لاستخدامه في Excel أو Google Sheets. عاين التواريخ والأوقات والمرسلين والرسائل على جهازك دون رفع المحادثة.",
+      },
+      de: {
+        name: "WhatsApp-Chat in CSV umwandeln",
+        description:
+          "Wandle einen WhatsApp-TXT- oder ZIP-Export für Excel oder Google Sheets in CSV um. Sieh dir Datum, Uhrzeit, Absender und Nachrichten lokal an, ohne den Chat hochzuladen.",
+      },
+      en: {
+        name: "WhatsApp Chat to CSV Converter",
+        description:
+          "Convert a WhatsApp TXT or ZIP export to CSV for Excel or Google Sheets. Preview dates, times, senders and messages locally without uploading your chat.",
+      },
+      es: {
+        name: "Convertidor de chat de WhatsApp a CSV",
+        description:
+          "Convierte una exportación de WhatsApp en TXT o ZIP a CSV para Excel o Google Sheets. Previsualiza fechas, horas, remitentes y mensajes sin subir el chat.",
+      },
+      fr: {
+        name: "Convertisseur de discussion WhatsApp en CSV",
+        description:
+          "Convertissez un export WhatsApp TXT ou ZIP en CSV pour Excel ou Google Sheets. Prévisualisez les dates, heures, expéditeurs et messages localement, sans envoyer votre discussion.",
+      },
+      he: {
+        name: "ממיר שיחות WhatsApp ל־CSV",
+        description:
+          "המרת קובץ TXT או ZIP שיוצא מ־WhatsApp ל־CSV עבור Excel או Google Sheets. אפשר להציג תאריכים, שעות, שולחים והודעות במכשיר בלי להעלות את השיחה.",
+      },
+      hi: {
+        name: "WhatsApp चैट से CSV कन्वर्टर",
+        description:
+          "WhatsApp के TXT या ZIP एक्सपोर्ट को Excel या Google Sheets के लिए CSV में बदलें। चैट अपलोड किए बिना तारीख, समय, भेजने वाले और संदेशों का प्रीव्यू देखें।",
+      },
+      id: {
+        name: "Konverter Chat WhatsApp ke CSV",
+        description:
+          "Ubah ekspor TXT atau ZIP WhatsApp menjadi CSV untuk Excel atau Google Sheets. Pratinjau tanggal, waktu, pengirim, dan pesan di perangkat tanpa mengunggah chat.",
+      },
+      it: {
+        name: "Convertitore da chat WhatsApp a CSV",
+        description:
+          "Converti un’esportazione WhatsApp TXT o ZIP in CSV per Excel o Google Sheets. Visualizza date, orari, mittenti e messaggi in locale senza caricare la chat.",
+      },
+      ja: {
+        name: "WhatsAppチャットをCSVに変換",
+        description:
+          "WhatsAppからエクスポートしたTXTまたはZIPを、ExcelやGoogleスプレッドシート用のCSVに変換します。チャットをアップロードせず、日付、時刻、送信者、メッセージを端末内で確認できます。",
+      },
+      ko: {
+        name: "WhatsApp 채팅 CSV 변환기",
+        description:
+          "WhatsApp TXT 또는 ZIP 내보내기 파일을 Excel이나 Google 스프레드시트용 CSV로 변환합니다. 채팅을 업로드하지 않고 날짜, 시간, 보낸 사람과 메시지를 기기에서 미리 봅니다.",
+      },
+      ms: {
+        name: "Penukar Sembang WhatsApp kepada CSV",
+        description:
+          "Tukar eksport WhatsApp TXT atau ZIP kepada CSV untuk Excel atau Google Sheets. Pratonton tarikh, masa, penghantar dan mesej pada peranti tanpa memuat naik sembang.",
+      },
+      nl: {
+        name: "WhatsApp-chat naar CSV converteren",
+        description:
+          "Converteer een WhatsApp-export als TXT of ZIP naar CSV voor Excel of Google Sheets. Bekijk datums, tijden, afzenders en berichten lokaal zonder je chat te uploaden.",
+      },
+      no: {
+        name: "Konverter WhatsApp-chat til CSV",
+        description:
+          "Konverter en WhatsApp-eksport i TXT eller ZIP til CSV for Excel eller Google Sheets. Forhåndsvis datoer, klokkeslett, avsendere og meldinger lokalt uten å laste opp chatten.",
+      },
+      pl: {
+        name: "Konwerter czatu WhatsApp na CSV",
+        description:
+          "Przekonwertuj eksport WhatsAppa w formacie TXT lub ZIP na CSV do Excela lub Arkuszy Google. Wyświetl daty, godziny, nadawców i wiadomości lokalnie, bez przesyłania czatu.",
+      },
+      pt: {
+        name: "Conversor de conversa do WhatsApp para CSV",
+        description:
+          "Converta uma exportação do WhatsApp em TXT ou ZIP para CSV para usar no Excel ou Google Sheets. Veja datas, horários, remetentes e mensagens localmente, sem enviar a conversa.",
+      },
+      ru: {
+        name: "Конвертер чата WhatsApp в CSV",
+        description:
+          "Преобразуйте экспорт WhatsApp в формате TXT или ZIP в CSV для Excel или Google Sheets. Просматривайте даты, время, отправителей и сообщения на устройстве без загрузки чата.",
+      },
+      sv: {
+        name: "Konvertera WhatsApp-chatt till CSV",
+        description:
+          "Konvertera en WhatsApp-export i TXT eller ZIP till CSV för Excel eller Google Sheets. Förhandsgranska datum, tider, avsändare och meddelanden lokalt utan att ladda upp chatten.",
+      },
+      th: {
+        name: "ตัวแปลงแชท WhatsApp เป็น CSV",
+        description:
+          "แปลงไฟล์ TXT หรือ ZIP ที่ส่งออกจาก WhatsApp เป็น CSV สำหรับ Excel หรือ Google Sheets ดูตัวอย่างวันที่ เวลา ผู้ส่ง และข้อความบนอุปกรณ์โดยไม่ต้องอัปโหลดแชท",
+      },
+      tr: {
+        name: "WhatsApp Sohbetini CSV’ye Dönüştürme",
+        description:
+          "WhatsApp TXT veya ZIP dışa aktarımını Excel ya da Google Sheets için CSV’ye dönüştürün. Sohbeti yüklemeden tarihleri, saatleri, gönderenleri ve mesajları cihazınızda önizleyin.",
+      },
+      vi: {
+        name: "Chuyển cuộc trò chuyện WhatsApp sang CSV",
+        description:
+          "Chuyển bản xuất TXT hoặc ZIP của WhatsApp sang CSV cho Excel hoặc Google Sheets. Xem trước ngày, giờ, người gửi và tin nhắn trên thiết bị mà không tải cuộc trò chuyện lên.",
+      },
+      "zh-CN": {
+        name: "WhatsApp 聊天记录转 CSV",
+        description:
+          "将 WhatsApp TXT 或 ZIP 导出文件转换为适用于 Excel 或 Google 表格的 CSV。在本地预览日期、时间、发送者和消息，无需上传聊天记录。",
+      },
+      "zh-TW": {
+        name: "WhatsApp 對話記錄轉 CSV",
+        description:
+          "將 WhatsApp TXT 或 ZIP 匯出檔轉換為適用於 Excel 或 Google 試算表的 CSV。在本機預覽日期、時間、傳送者與訊息，無須上傳對話。",
+      },
+    },
+    relatedGroups: ["chat-transcripts"],
+    relatedTools: [
+      "whatsapp-chat-viewer",
+      "telegram-chat-to-csv-converter",
+      "csv-editor",
+      "csv-column-redactor",
+    ],
+  },
+  {
     slug: "whatsapp-chat-viewer",
     category: "document",
     icon: "messages-square",
@@ -439064,6 +439205,147 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["coordinate-conversion"],
     relatedTools: ["dms-coordinate-converter", "epsg-coordinate-transformer"],
+  },
+  "whatsapp-chat-to-csv-converter": {
+    slug: "whatsapp-chat-to-csv-converter",
+    category: "spreadsheet",
+    secondaryCategories: ["document"],
+    icon: "messages-square",
+    tags: [
+      "WhatsApp chat to CSV",
+      "WhatsApp to Excel",
+      "chat export",
+      "TXT to CSV",
+      "_chat.txt",
+      "WhatsApp ZIP",
+      "message history",
+      "group chat",
+      "Google Sheets",
+    ],
+    locales: {
+      ar: {
+        name: "محول محادثات واتساب إلى CSV",
+        description:
+          "حوّل ملف TXT أو ZIP مُصدّرًا من واتساب إلى CSV لاستخدامه في Excel أو Google Sheets. عاين التواريخ والأوقات والمرسلين والرسائل على جهازك دون رفع المحادثة.",
+      },
+      de: {
+        name: "WhatsApp-Chat in CSV umwandeln",
+        description:
+          "Wandle einen WhatsApp-TXT- oder ZIP-Export für Excel oder Google Sheets in CSV um. Sieh dir Datum, Uhrzeit, Absender und Nachrichten lokal an, ohne den Chat hochzuladen.",
+      },
+      en: {
+        name: "WhatsApp Chat to CSV Converter",
+        description:
+          "Convert a WhatsApp TXT or ZIP export to CSV for Excel or Google Sheets. Preview dates, times, senders and messages locally without uploading your chat.",
+      },
+      es: {
+        name: "Convertidor de chat de WhatsApp a CSV",
+        description:
+          "Convierte una exportación de WhatsApp en TXT o ZIP a CSV para Excel o Google Sheets. Previsualiza fechas, horas, remitentes y mensajes sin subir el chat.",
+      },
+      fr: {
+        name: "Convertisseur de discussion WhatsApp en CSV",
+        description:
+          "Convertissez un export WhatsApp TXT ou ZIP en CSV pour Excel ou Google Sheets. Prévisualisez les dates, heures, expéditeurs et messages localement, sans envoyer votre discussion.",
+      },
+      he: {
+        name: "ממיר שיחות WhatsApp ל־CSV",
+        description:
+          "המרת קובץ TXT או ZIP שיוצא מ־WhatsApp ל־CSV עבור Excel או Google Sheets. אפשר להציג תאריכים, שעות, שולחים והודעות במכשיר בלי להעלות את השיחה.",
+      },
+      hi: {
+        name: "WhatsApp चैट से CSV कन्वर्टर",
+        description:
+          "WhatsApp के TXT या ZIP एक्सपोर्ट को Excel या Google Sheets के लिए CSV में बदलें। चैट अपलोड किए बिना तारीख, समय, भेजने वाले और संदेशों का प्रीव्यू देखें।",
+      },
+      id: {
+        name: "Konverter Chat WhatsApp ke CSV",
+        description:
+          "Ubah ekspor TXT atau ZIP WhatsApp menjadi CSV untuk Excel atau Google Sheets. Pratinjau tanggal, waktu, pengirim, dan pesan di perangkat tanpa mengunggah chat.",
+      },
+      it: {
+        name: "Convertitore da chat WhatsApp a CSV",
+        description:
+          "Converti un’esportazione WhatsApp TXT o ZIP in CSV per Excel o Google Sheets. Visualizza date, orari, mittenti e messaggi in locale senza caricare la chat.",
+      },
+      ja: {
+        name: "WhatsAppチャットをCSVに変換",
+        description:
+          "WhatsAppからエクスポートしたTXTまたはZIPを、ExcelやGoogleスプレッドシート用のCSVに変換します。チャットをアップロードせず、日付、時刻、送信者、メッセージを端末内で確認できます。",
+      },
+      ko: {
+        name: "WhatsApp 채팅 CSV 변환기",
+        description:
+          "WhatsApp TXT 또는 ZIP 내보내기 파일을 Excel이나 Google 스프레드시트용 CSV로 변환합니다. 채팅을 업로드하지 않고 날짜, 시간, 보낸 사람과 메시지를 기기에서 미리 봅니다.",
+      },
+      ms: {
+        name: "Penukar Sembang WhatsApp kepada CSV",
+        description:
+          "Tukar eksport WhatsApp TXT atau ZIP kepada CSV untuk Excel atau Google Sheets. Pratonton tarikh, masa, penghantar dan mesej pada peranti tanpa memuat naik sembang.",
+      },
+      nl: {
+        name: "WhatsApp-chat naar CSV converteren",
+        description:
+          "Converteer een WhatsApp-export als TXT of ZIP naar CSV voor Excel of Google Sheets. Bekijk datums, tijden, afzenders en berichten lokaal zonder je chat te uploaden.",
+      },
+      no: {
+        name: "Konverter WhatsApp-chat til CSV",
+        description:
+          "Konverter en WhatsApp-eksport i TXT eller ZIP til CSV for Excel eller Google Sheets. Forhåndsvis datoer, klokkeslett, avsendere og meldinger lokalt uten å laste opp chatten.",
+      },
+      pl: {
+        name: "Konwerter czatu WhatsApp na CSV",
+        description:
+          "Przekonwertuj eksport WhatsAppa w formacie TXT lub ZIP na CSV do Excela lub Arkuszy Google. Wyświetl daty, godziny, nadawców i wiadomości lokalnie, bez przesyłania czatu.",
+      },
+      pt: {
+        name: "Conversor de conversa do WhatsApp para CSV",
+        description:
+          "Converta uma exportação do WhatsApp em TXT ou ZIP para CSV para usar no Excel ou Google Sheets. Veja datas, horários, remetentes e mensagens localmente, sem enviar a conversa.",
+      },
+      ru: {
+        name: "Конвертер чата WhatsApp в CSV",
+        description:
+          "Преобразуйте экспорт WhatsApp в формате TXT или ZIP в CSV для Excel или Google Sheets. Просматривайте даты, время, отправителей и сообщения на устройстве без загрузки чата.",
+      },
+      sv: {
+        name: "Konvertera WhatsApp-chatt till CSV",
+        description:
+          "Konvertera en WhatsApp-export i TXT eller ZIP till CSV för Excel eller Google Sheets. Förhandsgranska datum, tider, avsändare och meddelanden lokalt utan att ladda upp chatten.",
+      },
+      th: {
+        name: "ตัวแปลงแชท WhatsApp เป็น CSV",
+        description:
+          "แปลงไฟล์ TXT หรือ ZIP ที่ส่งออกจาก WhatsApp เป็น CSV สำหรับ Excel หรือ Google Sheets ดูตัวอย่างวันที่ เวลา ผู้ส่ง และข้อความบนอุปกรณ์โดยไม่ต้องอัปโหลดแชท",
+      },
+      tr: {
+        name: "WhatsApp Sohbetini CSV’ye Dönüştürme",
+        description:
+          "WhatsApp TXT veya ZIP dışa aktarımını Excel ya da Google Sheets için CSV’ye dönüştürün. Sohbeti yüklemeden tarihleri, saatleri, gönderenleri ve mesajları cihazınızda önizleyin.",
+      },
+      vi: {
+        name: "Chuyển cuộc trò chuyện WhatsApp sang CSV",
+        description:
+          "Chuyển bản xuất TXT hoặc ZIP của WhatsApp sang CSV cho Excel hoặc Google Sheets. Xem trước ngày, giờ, người gửi và tin nhắn trên thiết bị mà không tải cuộc trò chuyện lên.",
+      },
+      "zh-CN": {
+        name: "WhatsApp 聊天记录转 CSV",
+        description:
+          "将 WhatsApp TXT 或 ZIP 导出文件转换为适用于 Excel 或 Google 表格的 CSV。在本地预览日期、时间、发送者和消息，无需上传聊天记录。",
+      },
+      "zh-TW": {
+        name: "WhatsApp 對話記錄轉 CSV",
+        description:
+          "將 WhatsApp TXT 或 ZIP 匯出檔轉換為適用於 Excel 或 Google 試算表的 CSV。在本機預覽日期、時間、傳送者與訊息，無須上傳對話。",
+      },
+    },
+    relatedGroups: ["chat-transcripts"],
+    relatedTools: [
+      "whatsapp-chat-viewer",
+      "telegram-chat-to-csv-converter",
+      "csv-editor",
+      "csv-column-redactor",
+    ],
   },
   "whatsapp-chat-viewer": {
     slug: "whatsapp-chat-viewer",

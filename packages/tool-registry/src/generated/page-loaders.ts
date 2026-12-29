@@ -2088,6 +2088,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/welding-heat-input-calculator/page"),
   "wet-bulb-calculator": () => import("@tool/wet-bulb-calculator/page"),
   "wgs84-gcj02-converter": () => import("@tool/wgs84-gcj02-converter/page"),
+  "whatsapp-chat-to-csv-converter": () =>
+    import("@tool/whatsapp-chat-to-csv-converter/page"),
   "whatsapp-chat-viewer": () => import("@tool/whatsapp-chat-viewer/page"),
   "whatsapp-link-generator": () => import("@tool/whatsapp-link-generator/page"),
   "wheel-offset-calculator": () => import("@tool/wheel-offset-calculator/page"),

@@ -1,0 +1,4 @@
+{
+  "name": "Konverter WhatsApp-chat til CSV",
+  "description": "Konverter en WhatsApp-eksport i TXT eller ZIP til CSV for Excel eller Google Sheets. Forhåndsvis datoer, klokkeslett, avsendere og meldinger lokalt uten å laste opp chatten."
+}

@@ -3,6 +3,33 @@ import { describe, expect, it } from "vitest"
 import { dateOf, preferredDateOrder, readTranscript } from "./transcript"
 
 describe("readTranscript", () => {
+  it("rejects day numbers that would roll into the same month next year", () => {
+    expect(
+      readTranscript("[2026-01-366, 10:00] Alex: Hello!", "dayFirst").messages
+    ).toHaveLength(0)
+  })
+
+  it("keeps long runs of whitespace in continuation lines", () => {
+    const tabs = "\t".repeat(100_000)
+    const body = "first\na" + tabs + "\n[14/05/2026," + tabs + "invalid] text"
+    const chat = readTranscript(
+      "14/05/2026, 09:30   - Sam: " + body,
+      "dayFirst"
+    )
+    expect(chat.messages.map(({ text }) => text)).toEqual([body])
+  })
+
+  it("keeps Unicode line separators inside the original message", () => {
+    const chat = readTranscript(
+      "[14/05/2026, 09:30] Alex: A\u2028B\n14/05/2026, 09:31 - Sam: C\u2029D",
+      "dayFirst"
+    )
+    expect(chat.messages.map((message) => message.text)).toEqual([
+      "A\u2028B",
+      "C\u2029D",
+    ])
+  })
+
   it("keeps Android system notices and multiline messages in source order", () => {
     const transcript = readTranscript(
       [
@@ -77,6 +104,7 @@ describe("readTranscript", () => {
       [
         "[２０２６年５月４日 下午 ８:２０:０１] 阿文: １２３",
         "[٢٤/٥/٢٠٢٦، ٨:٠٥ م] مريم: ١٢٣",
+        "[๒๕๖๙/๕/๑๔, ๑๑:๐๕] Mali: Hi",
         "[๒๔/๕/๒๕๖๙, ๘:๐๕] Mali: สวัสดี",
         "[२६/५/२०२६, ८:०५] Anu: नमस्ते",
         "[۲۷/۵/۲۰۲۶, ۸:۰۵] Sam: سلام",
@@ -96,6 +124,7 @@ describe("readTranscript", () => {
     ).toEqual([
       ["2026-05-04", "20:20:01", "１２３"],
       ["2026-05-24", "20:05", "١٢٣"],
+      ["2026-05-14", "11:05", "Hi"],
       ["2026-05-24", "08:05", "สวัสดี"],
       ["2026-05-26", "08:05", "नमस्ते"],
       ["2026-05-27", "08:05", "سلام"],

@@ -1,0 +1,4 @@
+{
+  "name": "WhatsApp 聊天记录转 CSV",
+  "description": "将 WhatsApp TXT 或 ZIP 导出文件转换为适用于 Excel 或 Google 表格的 CSV。在本地预览日期、时间、发送者和消息，无需上传聊天记录。"
+}
