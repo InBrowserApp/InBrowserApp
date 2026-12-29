@@ -1,0 +1,4 @@
+{
+  "name": "Bảng theo dõi uống thuốc hằng tuần để in",
+  "description": "In bảng theo tuần có 10 dòng ghi tên thuốc, liều và giờ uống, mỗi dòng có 7 ô để đánh dấu. Điền ngày hoặc để trống rồi lưu PDF khổ A4 hoặc US Letter."
+}

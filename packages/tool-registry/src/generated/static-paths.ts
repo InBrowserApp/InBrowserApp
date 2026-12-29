@@ -106998,6 +106998,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "printable-medication-tracker",
+    language: "ar",
+  },
+  {
+    slug: "printable-medication-tracker",
+    language: "de",
+  },
+  {
+    slug: "printable-medication-tracker",
+    language: "en",
+  },
+  {
+    slug: "printable-medication-tracker",
+    language: "es",
+  },
+  {
+    slug: "printable-medication-tracker",
+    language: "fr",
+  },
+  {
+    slug: "printable-medication-tracker",
+    language: "he",
+  },
+  {
+    slug: "printable-medication-tracker",
+    language: "hi",
+  },
+  {
+    slug: "printable-medication-tracker",
+    language: "id",
+  },
+  {
+    slug: "printable-medication-tracker",
+    language: "it",
+  },
+  {
+    slug: "printable-medication-tracker",
+    language: "ja",
+  },
+  {
+    slug: "printable-medication-tracker",
+    language: "ko",
+  },
+  {
+    slug: "printable-medication-tracker",
+    language: "ms",
+  },
+  {
+    slug: "printable-medication-tracker",
+    language: "nl",
+  },
+  {
+    slug: "printable-medication-tracker",
+    language: "no",
+  },
+  {
+    slug: "printable-medication-tracker",
+    language: "pl",
+  },
+  {
+    slug: "printable-medication-tracker",
+    language: "pt",
+  },
+  {
+    slug: "printable-medication-tracker",
+    language: "ru",
+  },
+  {
+    slug: "printable-medication-tracker",
+    language: "sv",
+  },
+  {
+    slug: "printable-medication-tracker",
+    language: "th",
+  },
+  {
+    slug: "printable-medication-tracker",
+    language: "tr",
+  },
+  {
+    slug: "printable-medication-tracker",
+    language: "vi",
+  },
+  {
+    slug: "printable-medication-tracker",
+    language: "zh-CN",
+  },
+  {
+    slug: "printable-medication-tracker",
+    language: "zh-TW",
+  },
+  {
     slug: "printable-monthly-calendar",
     language: "ar",
   },

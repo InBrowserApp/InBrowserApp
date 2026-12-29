@@ -5818,6 +5818,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-hundreds-chart",
   },
   {
+    category: "document",
+    name: "Tabel pemantauan minum obat siap cetak",
+    slug: "printable-medication-tracker",
+  },
+  {
     category: "time",
     name: "Kalender Bulanan Siap Cetak",
     slug: "printable-monthly-calendar",

@@ -1,0 +1,4 @@
+{
+  "name": "Jadual pemantauan pengambilan ubat untuk dicetak",
+  "description": "Cetak rekod mingguan dengan 10 baris untuk ubat, dos dan waktu serta 7 petak setiap baris. Isi tarikh atau biarkan kosong. Simpan PDF bersaiz A4 atau US Letter."
+}

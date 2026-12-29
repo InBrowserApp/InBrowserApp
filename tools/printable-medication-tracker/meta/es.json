@@ -1,0 +1,4 @@
+{
+  "name": "Registro de medicamentos para imprimir",
+  "description": "Imprime un registro semanal con 10 filas para medicamento, dosis y hora y 7 casillas por fila. Añade las fechas o déjalas en blanco. Guarda el PDF en A4 o carta."
+}

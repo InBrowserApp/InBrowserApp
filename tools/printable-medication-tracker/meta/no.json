@@ -1,0 +1,4 @@
+{
+  "name": "Medisinskjema til utskrift",
+  "description": "Skriv ut et ukeskjema med 10 rader for medisin, dose og tid og 7 avkrysningsruter per rad. Lagre som PDF i A4 eller US Letter med eller uten datoer."
+}

@@ -5818,6 +5818,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-hundreds-chart",
   },
   {
+    category: "document",
+    name: "Printable Medication Tracker",
+    slug: "printable-medication-tracker",
+  },
+  {
     category: "time",
     name: "Printable Monthly Calendar",
     slug: "printable-monthly-calendar",

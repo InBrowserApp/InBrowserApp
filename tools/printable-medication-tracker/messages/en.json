@@ -1,0 +1,15 @@
+{
+  "start": "Start date",
+  "blank": "Leave dates blank",
+  "paper": "Paper size",
+  "letter": "US Letter",
+  "print": "Print or save PDF",
+  "invalid": "Choose a start date that allows seven consecutive days.",
+  "title": "Weekly medication tracker",
+  "name": "Name",
+  "medicine": "Medication",
+  "dose": "Dose",
+  "time": "Time",
+  "notes": "Notes",
+  "guide": "In each row, cross out the boxes for days when that dose is not due. Check a box only after taking the dose."
+}

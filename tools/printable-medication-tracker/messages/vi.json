@@ -1,0 +1,15 @@
+{
+  "start": "Ngày bắt đầu",
+  "blank": "Để trống ngày",
+  "paper": "Khổ giấy",
+  "letter": "US Letter",
+  "print": "In hoặc lưu PDF",
+  "invalid": "Chọn ngày bắt đầu để hiển thị đủ bảy ngày liên tiếp.",
+  "title": "Bảng theo dõi uống thuốc hằng tuần",
+  "name": "Họ tên",
+  "medicine": "Tên thuốc",
+  "dose": "Liều dùng",
+  "time": "Giờ",
+  "notes": "Ghi chú",
+  "guide": "Ở mỗi hàng, gạch bỏ ô của những ngày không có liều này theo lịch. Chỉ đánh dấu sau khi đã uống thuốc."
+}

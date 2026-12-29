@@ -1,0 +1,4 @@
+{
+  "name": "Yazdırılabilir ilaç takip çizelgesi",
+  "description": "İlaç, doz ve saat için 10 satır ve her satırda 7 kutu içeren haftalık çizelgeyi yazdırın. Tarihleri ekleyin veya boş bırakın. A4 ya da US Letter boyutunda PDF kaydedin."
+}
