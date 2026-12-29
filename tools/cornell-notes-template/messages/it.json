@@ -11,6 +11,6 @@
   "preview": "Anteprima degli appunti Cornell",
   "download": "Scarica PDF",
   "preparing": "Preparazione del PDF…",
-  "failed": "Impossibile creare il PDF. Riprova.",
+  "failed": "Impossibile scaricare il PDF. Riprova. Se il problema persiste, ricarica la pagina.",
   "hint": "Stampa alle dimensioni effettive (100%). Scegli il numero di copie nella finestra di stampa."
 }

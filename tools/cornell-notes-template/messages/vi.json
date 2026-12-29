@@ -11,6 +11,6 @@
   "preview": "Xem trước ghi chép Cornell",
   "download": "Tải PDF",
   "preparing": "Đang chuẩn bị PDF…",
-  "failed": "Không thể tạo PDF. Vui lòng thử lại.",
+  "failed": "Không tải được tệp PDF. Hãy thử lại. Nếu vẫn gặp lỗi, hãy tải lại trang.",
   "hint": "In ở kích thước thực (100%). Chọn số bản trong hộp thoại in."
 }

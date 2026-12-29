@@ -11,6 +11,6 @@
   "preview": "Aperçu des notes Cornell",
   "download": "Télécharger le PDF",
   "preparing": "Préparation du PDF…",
-  "failed": "Impossible de créer le PDF. Réessayez.",
+  "failed": "Le téléchargement du PDF a échoué. Réessayez. Si le problème persiste, rechargez la page.",
   "hint": "Imprimez à la taille réelle (100 %). Choisissez le nombre de copies dans la fenêtre d’impression."
 }

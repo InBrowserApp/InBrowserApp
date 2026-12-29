@@ -11,6 +11,6 @@
   "preview": "Pratonton nota Cornell",
   "download": "Muat turun PDF",
   "preparing": "Menyediakan PDF…",
-  "failed": "PDF tidak dapat dijana. Cuba lagi.",
+  "failed": "PDF gagal dimuat turun. Cuba lagi. Jika masih gagal, muat semula halaman.",
   "hint": "Cetak pada saiz sebenar (100%). Pilih bilangan salinan dalam dialog cetak."
 }

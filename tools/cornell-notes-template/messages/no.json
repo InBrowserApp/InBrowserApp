@@ -11,6 +11,6 @@
   "preview": "Forhåndsvisning av Cornell-notater",
   "download": "Last ned PDF",
   "preparing": "Klargjør PDF…",
-  "failed": "Kunne ikke opprette PDF-filen. Prøv igjen.",
+  "failed": "Kunne ikke laste ned PDF-filen. Prøv igjen. Last inn siden på nytt hvis problemet vedvarer.",
   "hint": "Skriv ut i faktisk størrelse (100 %). Velg antall kopier i utskriftsdialogen."
 }

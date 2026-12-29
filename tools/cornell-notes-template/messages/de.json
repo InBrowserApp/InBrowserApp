@@ -11,6 +11,6 @@
   "preview": "Vorschau der Cornell-Notizen",
   "download": "PDF herunterladen",
   "preparing": "PDF wird erstellt…",
-  "failed": "Das PDF konnte nicht erstellt werden. Versuche es erneut.",
+  "failed": "Der PDF-Download ist fehlgeschlagen. Versuche es erneut. Lade die Seite neu, falls es wieder fehlschlägt.",
   "hint": "Drucke in tatsächlicher Größe (100 %). Wähle die Anzahl der Exemplare im Druckdialog."
 }

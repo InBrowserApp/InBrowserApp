@@ -11,6 +11,6 @@
   "preview": "Prévia das anotações Cornell",
   "download": "Baixar PDF",
   "preparing": "Preparando PDF…",
-  "failed": "Não foi possível criar o PDF. Tente novamente.",
+  "failed": "Não foi possível baixar o PDF. Tente novamente. Se o problema persistir, recarregue a página.",
   "hint": "Imprima em tamanho real (100%). Escolha o número de cópias na janela de impressão."
 }

@@ -11,6 +11,6 @@
   "preview": "Podgląd notatek Cornella",
   "download": "Pobierz PDF",
   "preparing": "Przygotowywanie PDF…",
-  "failed": "Nie udało się utworzyć pliku PDF. Spróbuj ponownie.",
+  "failed": "Nie udało się pobrać pliku PDF. Spróbuj ponownie. Jeśli problem się powtórzy, odśwież stronę.",
   "hint": "Drukuj w rzeczywistym rozmiarze (100%). Liczbę kopii wybierz w oknie drukowania."
 }

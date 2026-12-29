@@ -11,6 +11,6 @@
   "preview": "Voorbeeld van Cornell-notities",
   "download": "Pdf downloaden",
   "preparing": "Pdf voorbereiden…",
-  "failed": "De pdf kon niet worden gemaakt. Probeer het opnieuw.",
+  "failed": "Het downloaden van de pdf is mislukt. Probeer het opnieuw. Lukt het nog steeds niet, laad dan de pagina opnieuw.",
   "hint": "Druk af op ware grootte (100%). Kies het aantal exemplaren in het afdrukvenster."
 }

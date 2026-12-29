@@ -11,6 +11,6 @@
   "preview": "Förhandsvisning av Cornell-anteckningar",
   "download": "Ladda ner PDF",
   "preparing": "Förbereder PDF…",
-  "failed": "Det gick inte att skapa PDF-filen. Försök igen.",
+  "failed": "Det gick inte att ladda ner PDF-filen. Försök igen. Ladda om sidan om problemet kvarstår.",
   "hint": "Skriv ut i faktisk storlek (100 %). Välj antal kopior i utskriftsdialogen."
 }

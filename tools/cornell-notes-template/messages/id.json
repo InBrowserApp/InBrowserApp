@@ -11,6 +11,6 @@
   "preview": "Pratinjau catatan Cornell",
   "download": "Unduh PDF",
   "preparing": "Menyiapkan PDF…",
-  "failed": "PDF tidak dapat dibuat. Coba lagi.",
+  "failed": "PDF gagal diunduh. Coba lagi. Jika masih gagal, muat ulang halaman.",
   "hint": "Cetak dengan ukuran sebenarnya (100%). Pilih jumlah salinan di dialog cetak."
 }

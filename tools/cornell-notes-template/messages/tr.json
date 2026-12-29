@@ -11,6 +11,6 @@
   "preview": "Cornell notları önizlemesi",
   "download": "PDF indir",
   "preparing": "PDF hazırlanıyor…",
-  "failed": "PDF oluşturulamadı. Yeniden deneyin.",
+  "failed": "PDF indirilemedi. Tekrar deneyin. Sorun devam ederse sayfayı yenileyin.",
   "hint": "Gerçek boyutta (%100) yazdırın. Kopya sayısını yazdırma penceresinde seçin."
 }
