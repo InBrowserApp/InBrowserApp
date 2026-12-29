@@ -2239,6 +2239,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "מחשבון רווח למניה (EPS)",
+    slug: "earnings-per-share-calculator",
+  },
+  {
+    category: "finance",
     name: "מחשבון EBITDA",
     slug: "ebitda-calculator",
   },

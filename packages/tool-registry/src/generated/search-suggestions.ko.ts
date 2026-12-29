@@ -2239,6 +2239,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "주당순이익(EPS) 계산기",
+    slug: "earnings-per-share-calculator",
+  },
+  {
+    category: "finance",
     name: "EBITDA 계산기",
     slug: "ebitda-calculator",
   },

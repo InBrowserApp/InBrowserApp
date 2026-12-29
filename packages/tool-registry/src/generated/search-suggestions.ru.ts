@@ -2239,6 +2239,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Калькулятор прибыли на акцию (EPS)",
+    slug: "earnings-per-share-calculator",
+  },
+  {
+    category: "finance",
     name: "Калькулятор EBITDA",
     slug: "ebitda-calculator",
   },

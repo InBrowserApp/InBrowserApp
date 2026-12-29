@@ -2239,6 +2239,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Resultat per aksje (EPS) kalkulator",
+    slug: "earnings-per-share-calculator",
+  },
+  {
+    category: "finance",
     name: "EBITDA-kalkulator",
     slug: "ebitda-calculator",
   },

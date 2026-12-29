@@ -2239,6 +2239,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "1株当たり利益（EPS）計算機",
+    slug: "earnings-per-share-calculator",
+  },
+  {
+    category: "finance",
     name: "EBITDA計算機",
     slug: "ebitda-calculator",
   },

@@ -2239,6 +2239,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator zysku na akcję (EPS)",
+    slug: "earnings-per-share-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator EBITDA",
     slug: "ebitda-calculator",
   },

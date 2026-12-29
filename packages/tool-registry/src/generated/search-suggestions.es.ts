@@ -2239,6 +2239,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calculadora de beneficio por acción (BPA)",
+    slug: "earnings-per-share-calculator",
+  },
+  {
+    category: "finance",
     name: "Calculadora de EBITDA",
     slug: "ebitda-calculator",
   },

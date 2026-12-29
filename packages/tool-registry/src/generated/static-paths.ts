@@ -41126,6 +41126,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "earnings-per-share-calculator",
+    language: "ar",
+  },
+  {
+    slug: "earnings-per-share-calculator",
+    language: "de",
+  },
+  {
+    slug: "earnings-per-share-calculator",
+    language: "en",
+  },
+  {
+    slug: "earnings-per-share-calculator",
+    language: "es",
+  },
+  {
+    slug: "earnings-per-share-calculator",
+    language: "fr",
+  },
+  {
+    slug: "earnings-per-share-calculator",
+    language: "he",
+  },
+  {
+    slug: "earnings-per-share-calculator",
+    language: "hi",
+  },
+  {
+    slug: "earnings-per-share-calculator",
+    language: "id",
+  },
+  {
+    slug: "earnings-per-share-calculator",
+    language: "it",
+  },
+  {
+    slug: "earnings-per-share-calculator",
+    language: "ja",
+  },
+  {
+    slug: "earnings-per-share-calculator",
+    language: "ko",
+  },
+  {
+    slug: "earnings-per-share-calculator",
+    language: "ms",
+  },
+  {
+    slug: "earnings-per-share-calculator",
+    language: "nl",
+  },
+  {
+    slug: "earnings-per-share-calculator",
+    language: "no",
+  },
+  {
+    slug: "earnings-per-share-calculator",
+    language: "pl",
+  },
+  {
+    slug: "earnings-per-share-calculator",
+    language: "pt",
+  },
+  {
+    slug: "earnings-per-share-calculator",
+    language: "ru",
+  },
+  {
+    slug: "earnings-per-share-calculator",
+    language: "sv",
+  },
+  {
+    slug: "earnings-per-share-calculator",
+    language: "th",
+  },
+  {
+    slug: "earnings-per-share-calculator",
+    language: "tr",
+  },
+  {
+    slug: "earnings-per-share-calculator",
+    language: "vi",
+  },
+  {
+    slug: "earnings-per-share-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "earnings-per-share-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "ebitda-calculator",
     language: "ar",
   },
