@@ -66334,6 +66334,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "instagram-followers-checker",
+    language: "ar",
+  },
+  {
+    slug: "instagram-followers-checker",
+    language: "de",
+  },
+  {
+    slug: "instagram-followers-checker",
+    language: "en",
+  },
+  {
+    slug: "instagram-followers-checker",
+    language: "es",
+  },
+  {
+    slug: "instagram-followers-checker",
+    language: "fr",
+  },
+  {
+    slug: "instagram-followers-checker",
+    language: "he",
+  },
+  {
+    slug: "instagram-followers-checker",
+    language: "hi",
+  },
+  {
+    slug: "instagram-followers-checker",
+    language: "id",
+  },
+  {
+    slug: "instagram-followers-checker",
+    language: "it",
+  },
+  {
+    slug: "instagram-followers-checker",
+    language: "ja",
+  },
+  {
+    slug: "instagram-followers-checker",
+    language: "ko",
+  },
+  {
+    slug: "instagram-followers-checker",
+    language: "ms",
+  },
+  {
+    slug: "instagram-followers-checker",
+    language: "nl",
+  },
+  {
+    slug: "instagram-followers-checker",
+    language: "no",
+  },
+  {
+    slug: "instagram-followers-checker",
+    language: "pl",
+  },
+  {
+    slug: "instagram-followers-checker",
+    language: "pt",
+  },
+  {
+    slug: "instagram-followers-checker",
+    language: "ru",
+  },
+  {
+    slug: "instagram-followers-checker",
+    language: "sv",
+  },
+  {
+    slug: "instagram-followers-checker",
+    language: "th",
+  },
+  {
+    slug: "instagram-followers-checker",
+    language: "tr",
+  },
+  {
+    slug: "instagram-followers-checker",
+    language: "vi",
+  },
+  {
+    slug: "instagram-followers-checker",
+    language: "zh-CN",
+  },
+  {
+    slug: "instagram-followers-checker",
+    language: "zh-TW",
+  },
+  {
     slug: "intel-hex-to-bin",
     language: "ar",
   },

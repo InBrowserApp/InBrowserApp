@@ -1,0 +1,106 @@
+import { openZipArchive } from "@workspace/archive/zip"
+
+export const groups = ["onlyFollowing", "onlyFollowers", "mutual"] as const
+export type Group = (typeof groups)[number]
+export type Report = Record<Group, string[]>
+export type Result = Report | "invalid" | "large" | "missing"
+const maxBytes = 64 * 1024 * 1024
+const listFile = /^(followers|following)(?:_([1-9]\d*))?\.json$/i
+
+function username(record: unknown) {
+  if (!record || typeof record !== "object") return
+  const data =
+    "string_list_data" in record ? record.string_list_data : undefined
+  const item = Array.isArray(data) ? data[0] : undefined
+  const value = item?.value || ("title" in record && record.title)
+  if (typeof value === "string" && /^[A-Za-z0-9._]{1,30}$/.test(value))
+    return value.toLowerCase()
+  return undefined
+}
+
+type Source = { name: string; size: number; read: () => Promise<Blob> }
+async function compare(files: Source[]): Promise<Result> {
+  const followers = new Set<string>(),
+    following = new Set<string>()
+  const parts = new Set<number>()
+  let hasFollowing = false
+  let bytes = 0,
+    count = 0
+  const decoder = new TextDecoder("utf-8", { fatal: true })
+  for (const file of files) {
+    const match = listFile.exec(file.name)
+    if (!match) return "invalid"
+    const isFollowing = match[1]!.toLowerCase() === "following"
+    if (isFollowing) {
+      if (hasFollowing || match[2]) return "invalid"
+      hasFollowing = true
+    } else {
+      const part = Number(match[2] ?? 0)
+      if (parts.has(part)) return "invalid"
+      parts.add(part)
+    }
+    if (bytes + file.size > maxBytes) return "large"
+    const blob = await file.read()
+    bytes += blob.size
+    if (bytes > maxBytes) return "large"
+    const json = JSON.parse(decoder.decode(await blob.arrayBuffer()))
+    const rows = Array.isArray(json)
+      ? json
+      : json?.[
+          isFollowing ? "relationships_following" : "relationships_followers"
+        ]
+    if (!Array.isArray(rows)) return "invalid"
+    count += rows.length
+    if (count > 500000) return "large"
+    const list = isFollowing ? following : followers
+    for (const row of rows) {
+      const name = username(row)
+      if (!name) return "invalid"
+      list.add(name)
+    }
+  }
+  if (!hasFollowing || !parts.size) return "missing"
+  if (parts.has(0) && parts.size !== 1) return "invalid"
+  for (const part of parts) if (part > parts.size) return "missing"
+  const onlyFollowing: string[] = [],
+    mutual: string[] = []
+  for (const name of following)
+    (followers.has(name) ? mutual : onlyFollowing).push(name)
+  const onlyFollowers = Array.from(followers).filter(
+    (name) => !following.has(name)
+  )
+  return {
+    onlyFollowing: onlyFollowing.sort(),
+    onlyFollowers: onlyFollowers.sort(),
+    mutual: mutual.sort(),
+  }
+}
+
+export async function analyze(files: File[]): Promise<Result> {
+  if (files.length !== 1 || !files[0]!.name.toLowerCase().endsWith(".zip"))
+    return compare(
+      files.map((file) => ({
+        name: file.name,
+        size: file.size,
+        read: async () => file,
+      }))
+    )
+  const zip = await openZipArchive(files[0]!)
+  try {
+    const sources: Source[] = []
+    let directory: string | undefined
+    for (const { path, kind, size } of zip.entries) {
+      if (kind !== "file") continue
+      const start = path.lastIndexOf("/") + 1
+      const name = path.slice(start)
+      if (!listFile.test(name)) continue
+      const parent = path.slice(0, start)
+      if (directory !== undefined && directory !== parent) return "invalid"
+      directory = parent
+      sources.push({ name, size, read: () => zip.readEntry(path) })
+    }
+    return await compare(sources)
+  } finally {
+    await zip.dispose()
+  }
+}

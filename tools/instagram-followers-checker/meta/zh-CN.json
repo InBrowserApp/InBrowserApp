@@ -1,0 +1,4 @@
+{
+  "name": "Instagram 粉丝检查工具",
+  "description": "比较 Instagram 粉丝和关注列表，查看谁没有回关你。在本地打开 ZIP 或 JSON 导出文件，搜索用户名并复制列表，无需登录。"
+}

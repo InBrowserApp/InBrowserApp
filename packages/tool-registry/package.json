@@ -728,6 +728,7 @@
     "@tool/impulse-and-momentum-calculator": "workspace:*",
     "@tool/inclined-plane-calculator": "workspace:*",
     "@tool/inflation-calculator": "workspace:*",
+    "@tool/instagram-followers-checker": "workspace:*",
     "@tool/intel-hex-to-bin": "workspace:*",
     "@tool/interest-coverage-ratio-calculator": "workspace:*",
     "@tool/interleave-pdf-pages": "workspace:*",
