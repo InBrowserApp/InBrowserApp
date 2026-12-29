@@ -1,7 +1,7 @@
 {
   "layout": "Rodzaj ramki",
-  "single": "Ramka dziesiątkowa",
-  "double": "Podwójna ramka dziesiątkowa",
+  "single": "Jedna ramka",
+  "double": "Dwie ramki",
   "content": "Drukuj",
   "blank": "Puste ramki",
   "one": "Jedna duża karta",
