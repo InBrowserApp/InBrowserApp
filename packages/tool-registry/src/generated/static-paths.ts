@@ -2,6 +2,98 @@ import type { ToolStaticPathEntry } from "../types"
 
 export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   {
+    slug: "1d-collision-calculator",
+    language: "ar",
+  },
+  {
+    slug: "1d-collision-calculator",
+    language: "de",
+  },
+  {
+    slug: "1d-collision-calculator",
+    language: "en",
+  },
+  {
+    slug: "1d-collision-calculator",
+    language: "es",
+  },
+  {
+    slug: "1d-collision-calculator",
+    language: "fr",
+  },
+  {
+    slug: "1d-collision-calculator",
+    language: "he",
+  },
+  {
+    slug: "1d-collision-calculator",
+    language: "hi",
+  },
+  {
+    slug: "1d-collision-calculator",
+    language: "id",
+  },
+  {
+    slug: "1d-collision-calculator",
+    language: "it",
+  },
+  {
+    slug: "1d-collision-calculator",
+    language: "ja",
+  },
+  {
+    slug: "1d-collision-calculator",
+    language: "ko",
+  },
+  {
+    slug: "1d-collision-calculator",
+    language: "ms",
+  },
+  {
+    slug: "1d-collision-calculator",
+    language: "nl",
+  },
+  {
+    slug: "1d-collision-calculator",
+    language: "no",
+  },
+  {
+    slug: "1d-collision-calculator",
+    language: "pl",
+  },
+  {
+    slug: "1d-collision-calculator",
+    language: "pt",
+  },
+  {
+    slug: "1d-collision-calculator",
+    language: "ru",
+  },
+  {
+    slug: "1d-collision-calculator",
+    language: "sv",
+  },
+  {
+    slug: "1d-collision-calculator",
+    language: "th",
+  },
+  {
+    slug: "1d-collision-calculator",
+    language: "tr",
+  },
+  {
+    slug: "1d-collision-calculator",
+    language: "vi",
+  },
+  {
+    slug: "1d-collision-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "1d-collision-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "2-stroke-mix-calculator",
     language: "ar",
   },

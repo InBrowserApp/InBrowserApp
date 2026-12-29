@@ -4,6 +4,11 @@ import type { ToolSearchSuggestionEntry } from "../types"
 const entries: readonly ToolSearchSuggestionEntry[] = [
   {
     category: "science",
+    name: "1차원 충돌 계산기",
+    slug: "1d-collision-calculator",
+  },
+  {
+    category: "science",
     name: "2행정 혼합유 계산기",
     slug: "2-stroke-mix-calculator",
   },

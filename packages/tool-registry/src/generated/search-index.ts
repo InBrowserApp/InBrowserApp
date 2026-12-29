@@ -2,6 +2,137 @@ import type { ToolSearchIndexEntry } from "../types"
 
 export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   {
+    slug: "1d-collision-calculator",
+    category: "science",
+    icon: "arrow-left-right",
+    tags: [
+      "1D collision",
+      "elastic collision",
+      "inelastic collision",
+      "coefficient of restitution",
+      "conservation of momentum",
+      "final velocity",
+      "kinetic energy loss",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة التصادم في بُعد واحد",
+        description:
+          "احسب السرعتين النهائيتين والزخم الكلي والطاقة الحركية المفقودة في تصادم خطي. اختر تصادمًا مرنًا أو عديم المرونة تمامًا أو حدّد معامل الارتداد.",
+      },
+      de: {
+        name: "Rechner für eindimensionale Stöße",
+        description:
+          "Berechne beide Endgeschwindigkeiten, den Gesamtimpuls und den Verlust an kinetischer Energie bei einem elastischen oder plastischen Stoß oder gib die Stoßzahl an.",
+      },
+      en: {
+        name: "1D Collision Calculator",
+        description:
+          "Find both final velocities, total momentum and kinetic energy lost in a one-dimensional collision. Choose elastic, sticking or a coefficient of restitution.",
+      },
+      es: {
+        name: "Calculadora de colisiones en una dimensión",
+        description:
+          "Calcula ambas velocidades finales, el momento lineal total y la energía cinética perdida en un choque elástico o perfectamente inelástico, o indica el coeficiente de restitución.",
+      },
+      fr: {
+        name: "Calculateur de collision à une dimension",
+        description:
+          "Calculez les deux vitesses finales, la quantité de mouvement totale et la perte d’énergie cinétique. Choisissez un choc élastique, un choc mou ou un coefficient de restitution.",
+      },
+      he: {
+        name: "מחשבון התנגשות בממד אחד",
+        description:
+          "חשבו את שתי המהירויות הסופיות, את התנע הכולל ואת אובדן האנרגיה הקינטית בהתנגשות חד־ממדית. בחרו התנגשות אלסטית או פלסטית, או הזינו מקדם תקומה.",
+      },
+      hi: {
+        name: "एकविमीय टक्कर कैलकुलेटर",
+        description:
+          "एक सीधी रेखा पर टक्कर के बाद दोनों वस्तुओं के अंतिम वेग, कुल संवेग और गतिज ऊर्जा की हानि निकालें। प्रत्यास्थ या पूर्णतः अप्रत्यास्थ टक्कर चुनें या प्रत्यास्थता गुणांक दर्ज करें।",
+      },
+      id: {
+        name: "Kalkulator Tumbukan Satu Dimensi",
+        description:
+          "Hitung kecepatan akhir kedua benda, momentum total, dan energi kinetik yang hilang. Pilih tumbukan lenting sempurna, tidak lenting sama sekali, atau tentukan koefisien restitusi.",
+      },
+      it: {
+        name: "Calcolatore di urti unidimensionali",
+        description:
+          "Calcola le due velocità finali, la quantità di moto totale e l’energia cinetica persa. Scegli un urto elastico o completamente anelastico oppure imposta il coefficiente di restituzione.",
+      },
+      ja: {
+        name: "一次元衝突の計算ツール",
+        description:
+          "一直線上で衝突する2物体の衝突後の速度、全運動量、運動エネルギーの減少量を計算します。弾性衝突と完全非弾性衝突を選べるほか、反発係数も指定できます。",
+      },
+      ko: {
+        name: "1차원 충돌 계산기",
+        description:
+          "한 직선 위에서 충돌한 두 물체의 최종 속도와 총운동량, 운동 에너지 손실량을 계산하세요. 탄성 충돌이나 완전 비탄성 충돌을 선택하거나 반발 계수를 직접 입력할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Perlanggaran Satu Dimensi",
+        description:
+          "Kira halaju akhir kedua-dua objek, jumlah momentum dan tenaga kinetik yang hilang. Pilih perlanggaran kenyal atau tidak kenyal sempurna atau tetapkan pekali restitusi.",
+      },
+      nl: {
+        name: "Eendimensionale botsing berekenen",
+        description:
+          "Bereken beide eindsnelheden, de totale impuls en het verlies aan kinetische energie. Kies een elastische of volkomen onelastische botsing of vul de restitutiecoëfficiënt in.",
+      },
+      no: {
+        name: "Kalkulator for støt i én dimensjon",
+        description:
+          "Beregn begge slutthastighetene, samlet bevegelsesmengde og tap av kinetisk energi. Velg et elastisk eller fullstendig uelastisk støt, eller oppgi støttallet.",
+      },
+      pl: {
+        name: "Kalkulator zderzeń jednowymiarowych",
+        description:
+          "Oblicz obie prędkości końcowe, całkowity pęd i stratę energii kinetycznej. Wybierz zderzenie sprężyste lub doskonale niesprężyste albo podaj współczynnik restytucji.",
+      },
+      pt: {
+        name: "Calculadora de colisão unidimensional",
+        description:
+          "Calcule as duas velocidades finais, a quantidade de movimento total e a perda de energia cinética. Escolha uma colisão elástica ou perfeitamente inelástica ou defina o coeficiente de restituição.",
+      },
+      ru: {
+        name: "Калькулятор одномерных столкновений",
+        description:
+          "Рассчитайте конечные скорости двух тел, суммарный импульс и потерю кинетической энергии. Выберите упругий или абсолютно неупругий удар либо задайте коэффициент восстановления.",
+      },
+      sv: {
+        name: "Beräkna stötar i en dimension",
+        description:
+          "Beräkna båda sluthastigheterna, den totala rörelsemängden och förlusten av rörelseenergi. Välj en elastisk eller fullständigt oelastisk stöt eller ange stöttalet.",
+      },
+      th: {
+        name: "เครื่องคำนวณการชนในหนึ่งมิติ",
+        description:
+          "คำนวณความเร็วหลังชนของวัตถุทั้งสอง โมเมนตัมรวม และพลังงานจลน์ที่สูญเสีย เลือกการชนแบบยืดหยุ่น แบบไม่ยืดหยุ่นสมบูรณ์ หรือกำหนดสัมประสิทธิ์การคืนตัว",
+      },
+      tr: {
+        name: "Tek Boyutlu Çarpışma Hesaplayıcı",
+        description:
+          "İki cismin son hızlarını, toplam momentumu ve kinetik enerji kaybını hesaplayın. Esnek veya tam esnek olmayan çarpışmayı seçin ya da geri verme katsayısını girin.",
+      },
+      vi: {
+        name: "Máy tính va chạm một chiều",
+        description:
+          "Tính vận tốc sau va chạm của hai vật, tổng động lượng và động năng hao hụt. Chọn va chạm đàn hồi, va chạm mềm hoặc nhập hệ số phục hồi.",
+      },
+      "zh-CN": {
+        name: "一维碰撞计算器",
+        description:
+          "计算两个物体沿同一直线碰撞后的速度、系统总动量和动能损失。可选择弹性碰撞、完全非弹性碰撞，或自定义恢复系数。",
+      },
+      "zh-TW": {
+        name: "一維碰撞計算機",
+        description:
+          "計算兩物體在同一直線上碰撞後的速度、系統總動量與動能損失。可選擇彈性碰撞、完全非彈性碰撞，或自行設定恢復係數。",
+      },
+    },
+  },
+  {
     slug: "2-stroke-mix-calculator",
     category: "science",
     icon: "fuel",

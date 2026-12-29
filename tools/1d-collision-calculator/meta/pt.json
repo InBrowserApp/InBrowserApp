@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de colisão unidimensional",
+  "description": "Calcule as duas velocidades finais, a quantidade de movimento total e a perda de energia cinética. Escolha uma colisão elástica ou perfeitamente inelástica ou defina o coeficiente de restituição."
+}

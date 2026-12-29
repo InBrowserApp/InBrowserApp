@@ -4,6 +4,11 @@ import type { ToolSearchSuggestionEntry } from "../types"
 const entries: readonly ToolSearchSuggestionEntry[] = [
   {
     category: "science",
+    name: "Kalkulator for støt i én dimensjon",
+    slug: "1d-collision-calculator",
+  },
+  {
+    category: "science",
     name: "Beregn totaktsblanding",
     slug: "2-stroke-mix-calculator",
   },
