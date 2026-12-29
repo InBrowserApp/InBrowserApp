@@ -51,13 +51,18 @@ export default function FreeFallCalculator({
       gravity[b].toLocaleString(lang, { maximumFractionDigits: 5 }) + " m/s²"
     )
   const unknown = fields.filter((k) => k !== known)
-  const copy = result
+  const measurements = result
+    ? unknown
+        .map(
+          (key) => m[key] + " = " + isolate(result[key] + " " + selected[key])
+        )
+        .join("\n")
+    : ""
+  const copy = measurements
     ? [
         describe(body),
         m[known] + " = " + isolate(draft[known].trim() + " " + selected[known]),
-        ...unknown.map(
-          (key) => m[key] + " = " + isolate(result[key] + " " + selected[key])
-        ),
+        measurements,
       ].join("\n")
     : ""
   function unit(k: Field) {
@@ -179,13 +184,10 @@ export default function FreeFallCalculator({
         </div>
       </fieldset>
       <section className={panel + " bg-muted/30"}>
-        <dl
-          ref={answers}
-          tabIndex={-1}
-          aria-live="polite"
-          aria-atomic="true"
-          className="grid min-w-0 gap-4"
-        >
+        <span role="status" className="sr-only">
+          {measurements}
+        </span>
+        <dl ref={answers} tabIndex={-1} className="grid min-w-0 gap-4">
           {unknown.map((k) => {
             const value = result?.[k]
             return (

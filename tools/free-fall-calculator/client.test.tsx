@@ -25,6 +25,9 @@ it("compares gravity at fixed time and copies the input, gravity and both result
   unit(m.speed, "km/h")
   screen.getByText("3.24")
   screen.getByText("11.664")
+  expect(screen.getByRole("status").textContent).toBe(
+    "Drop height = 3.24 m\nImpact speed = 11.664 km/h"
+  )
   fireEvent.click(button(m.copy))
   await screen.findByText(m.copied)
   expect(copy).toHaveBeenCalledWith(
