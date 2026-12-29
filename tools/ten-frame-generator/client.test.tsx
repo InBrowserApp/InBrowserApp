@@ -1,4 +1,10 @@
-import { cleanup, fireEvent, render, screen } from "@testing-library/react"
+import {
+  cleanup,
+  fireEvent,
+  render,
+  screen,
+  within,
+} from "@testing-library/react"
 import { afterEach, expect, it, vi } from "vitest"
 import TenFrames from "./client"
 import m from "./messages/en.json"
@@ -74,7 +80,7 @@ it("fills both rows in order before starting the next frame", () => {
 })
 
 it("keeps all 21 cards in print while paging through the preview", () => {
-  render(view)
+  const { container } = render(view)
   change(m.content, "set")
   expect(pages().map((p) => p.querySelectorAll("rect").length)).toEqual([11])
   change(m.layout, "double")
@@ -98,7 +104,10 @@ it("keeps all 21 cards in print while paging through the preview", () => {
   screen.getByText("Page 3 of 3")
   expect(pages()).toHaveLength(3)
   fireEvent.click(screen.getByRole("checkbox", { name: m.labels }))
-  const preview = screen.getByRole("img")
+  const preview = within(container).getByRole("img")
+  const last = pages()[2]!
+  expect(last.closest('[aria-hidden="true"]')).toBeNull()
+  expect(last.getAttribute("aria-label")).toContain("Number of dots: 20")
   expect(preview.querySelector("text")).toBeNull()
   expect(preview.querySelectorAll("circle")).toHaveLength(
     16 + 17 + 18 + 19 + 20

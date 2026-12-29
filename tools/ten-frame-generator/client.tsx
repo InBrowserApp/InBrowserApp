@@ -256,11 +256,7 @@ export default function TenFrameGenerator({
       </section>
       {ready &&
         createPortal(
-          <div
-            className="ten-frame-print"
-            data-paper={paper}
-            aria-hidden="true"
-          >
+          <div className="ten-frame-print" data-paper={paper}>
             {Array.from({ length: pages }, (_, i) => sheet(i))}
           </div>,
           document.body
