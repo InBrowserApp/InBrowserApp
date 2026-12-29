@@ -36,6 +36,11 @@ it("updates, copies, validates and resets the monthly breakdown", async () => {
   expect(writeText).toHaveBeenLastCalledWith(
     expect.stringContaining("'\u200b＝1+1\t660.00")
   )
+  change(m.name, '"Office')
+  click(m.copy)
+  expect(writeText).toHaveBeenLastCalledWith(
+    expect.stringContaining('"""Office"\t660.00\t660.00\n')
+  )
   change(m.people, "1", 1)
   expect(screen.getByText("810.00")).toBeTruthy()
   click(m.add)

@@ -15,6 +15,15 @@ const field = "h-11 font-normal tabular-nums md:text-base"
 const action = "h-auto min-h-11 whitespace-normal max-w-full"
 const panel = "grid min-w-0 gap-4 rounded-xl border p-4 sm:p-5"
 
+function roomCell(title: string) {
+  const cell = title.replace(/\t/g, " ")
+  if (cell.startsWith('"')) return `"${cell.replaceAll('"', '""')}"`
+  return cell.replace(
+    /^[\s\p{Default_Ignorable_Code_Point}]*[=+@\-＝＋＠－]/u,
+    "'$&"
+  )
+}
+
 export default function RentSplitCalculator({
   lang,
   messages: m,
@@ -44,16 +53,20 @@ export default function RentSplitCalculator({
     maximumFractionDigits: 2,
   })
   const format = (n: bigint) => money.format(Number(n) / 100)
-  const name = (i: number) =>
-    m.room.replace("{number}", (i + 1).toLocaleString(lang))
+  const rentTotal = cents === undefined ? "" : format(cents)
+  const number = new Intl.NumberFormat(lang).format
+  const occupancyOptions = Array.from({ length: 10 }, (_, i) => (
+    <option key={i} value={i + 1}>
+      {number(i + 1)}
+    </option>
+  ))
+  const name = (i: number) => m.room.replace("{number}", number(i + 1))
   function perPerson(parts: bigint[]) {
     const groups = new Map<bigint, number>()
     for (const part of parts) groups.set(part, (groups.get(part) ?? 0) + 1)
     return [...groups]
       .map(([amount, count]) =>
-        count === 1
-          ? format(amount)
-          : format(amount) + " × " + count.toLocaleString(lang)
+        count === 1 ? format(amount) : format(amount) + " × " + number(count)
       )
       .join(" + ")
   }
@@ -68,15 +81,10 @@ export default function RentSplitCalculator({
   }))
   const copy = results
     ? [
-        [m.rent, isolate(format(cents!))],
+        [m.rent, isolate(rentTotal)],
         [m.name, m.total, m.each],
         ...results.map((row) => [
-          row.title
-            .replace(/\t/g, " ")
-            .replace(
-              /^[\s\p{Default_Ignorable_Code_Point}]*[=+@\-＝＋＠－]/u,
-              "'$&"
-            ),
+          roomCell(row.title),
           isolate(row.total),
           isolate(row.people),
         ]),
@@ -224,11 +232,7 @@ export default function RentSplitCalculator({
                 value={room.people}
                 onChange={(e) => update(i, { people: Number(e.target.value) })}
               >
-                {Array.from({ length: 10 }, (_, j) => (
-                  <option key={j} value={j + 1}>
-                    {(j + 1).toLocaleString(lang)}
-                  </option>
-                ))}
+                {occupancyOptions}
               </select>
             </label>
           </fieldset>
@@ -273,7 +277,7 @@ export default function RentSplitCalculator({
           {results && (
             <div className="flex flex-wrap justify-between gap-2 border-t pt-3 font-semibold">
               {m.rent}
-              <bdi dir="ltr">{format(cents!)}</bdi>
+              <bdi dir="ltr">{rentTotal}</bdi>
             </div>
           )}
         </div>
