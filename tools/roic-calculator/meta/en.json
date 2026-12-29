@@ -1,0 +1,4 @@
+{
+  "name": "ROIC Calculator",
+  "description": "Calculate return on invested capital from EBIT and tax or enter NOPAT. Average opening and closing capital and compare ROIC with WACC in percentage points."
+}

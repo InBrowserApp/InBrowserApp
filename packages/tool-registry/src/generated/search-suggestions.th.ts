@@ -6308,6 +6308,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "roi-calculator",
   },
   {
+    category: "finance",
+    name: "เครื่องคำนวณ ROIC",
+    slug: "roic-calculator",
+  },
+  {
     category: "math",
     name: "เครื่องคำนวณความยาวม้วน",
     slug: "roll-length-calculator",

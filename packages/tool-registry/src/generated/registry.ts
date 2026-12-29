@@ -170023,6 +170023,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "roic-calculator",
+    category: "finance",
+    icon: "chart-no-axes-column-increasing",
+    tags: [
+      "return on invested capital",
+      "ROIC calculator",
+      "NOPAT",
+      "EBIT",
+      "average invested capital",
+      "WACC spread",
+      "capital efficiency",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة العائد على رأس المال المستثمر",
+        description:
+          "احسب العائد على رأس المال المستثمر من الأرباح التشغيلية والضريبة أو أدخل NOPAT. احسب متوسط رأس المال وقارن العائد بتكلفة رأس المال بالنقاط المئوية.",
+      },
+      de: {
+        name: "ROIC-Rechner",
+        description:
+          "Berechnen Sie die Rendite auf das investierte Kapital aus EBIT und Steuersatz oder NOPAT und vergleichen Sie sie mit dem WACC.",
+      },
+      en: {
+        name: "ROIC Calculator",
+        description:
+          "Calculate return on invested capital from EBIT and tax or enter NOPAT. Average opening and closing capital and compare ROIC with WACC in percentage points.",
+      },
+      es: {
+        name: "Calculadora de ROIC",
+        description:
+          "Calcula la rentabilidad del capital invertido a partir del EBIT y el impuesto o introduce el NOPAT. Promedia el capital inicial y final y compara el ROIC con el WACC en puntos porcentuales.",
+      },
+      fr: {
+        name: "Calculateur de ROIC",
+        description:
+          "Calculez la rentabilité du capital investi à partir de l’EBIT et de l’impôt ou saisissez le NOPAT. Faites la moyenne des capitaux initial et final et comparez le ROIC au CMPC en points de pourcentage.",
+      },
+      he: {
+        name: "מחשבון תשואה על הון מושקע",
+        description:
+          "חישוב תשואה על הון מושקע מרווח תפעולי ומס או מהזנת NOPAT. חשבו הון ממוצע והשוו ל-WACC בנקודות אחוז.",
+      },
+      hi: {
+        name: "निवेशित पूंजी पर रिटर्न कैलकुलेटर",
+        description:
+          "EBIT और कर से निवेशित पूंजी पर रिटर्न निकालें या NOPAT दर्ज करें। शुरुआती और अंतिम पूंजी का औसत लेकर WACC से प्रतिशत अंकों में तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator ROIC",
+        description:
+          "Hitung pengembalian modal yang diinvestasikan dari EBIT dan pajak atau masukkan NOPAT. Ratakan modal awal dan akhir lalu bandingkan ROIC dengan WACC dalam poin persentase.",
+      },
+      it: {
+        name: "Calcolatore del ROIC",
+        description:
+          "Calcola la redditività del capitale investito da EBIT e imposte o inserisci il NOPAT. Media il capitale iniziale e finale e confronta ROIC e WACC in punti percentuali.",
+      },
+      ja: {
+        name: "ROIC（投下資本利益率）計算ツール",
+        description:
+          "営業利益と税率、または税引後営業利益（NOPAT）から ROIC を計算。期首と期末の投下資本を平均し、WACC との差をポイントで確認できます。",
+      },
+      ko: {
+        name: "ROIC 계산기 (투하자본이익률)",
+        description:
+          "영업이익과 세율 또는 세후영업이익(NOPAT)을 입력해 투하자본이익률을 계산하세요. 기초·기말 투하자본의 평균과 ROIC가 가중평균자본비용(WACC)보다 몇 %포인트 높거나 낮은지 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator ROIC",
+        description:
+          "Kira pulangan atas modal dilaburkan daripada EBIT dan cukai atau masukkan NOPAT. Puratakan modal awal dan akhir dan bandingkan ROIC dengan WACC dalam mata peratusan.",
+      },
+      nl: {
+        name: "ROIC-calculator",
+        description:
+          "Bereken het rendement op geïnvesteerd vermogen met EBIT en belasting of NOPAT en vergelijk het met WACC.",
+      },
+      no: {
+        name: "ROIC-kalkulator",
+        description:
+          "Beregn avkastning på investert kapital fra EBIT og skatt eller NOPAT og sammenlign med WACC.",
+      },
+      pl: {
+        name: "Kalkulator ROIC",
+        description:
+          "Oblicz rentowność zainwestowanego kapitału z EBIT i podatku lub NOPAT i porównaj ją z WACC.",
+      },
+      pt: {
+        name: "Calculadora de ROIC",
+        description:
+          "Calcule o retorno sobre o capital investido pelo EBIT e imposto ou insira o NOPAT. Tire a média do capital inicial e final e compare ROIC com WACC em pontos percentuais.",
+      },
+      ru: {
+        name: "Калькулятор ROIC",
+        description:
+          "Рассчитайте доходность инвестированного капитала по EBIT и налогу или NOPAT и сравните с WACC.",
+      },
+      sv: {
+        name: "ROIC-kalkylator",
+        description:
+          "Beräkna avkastning på investerat kapital från EBIT och skatt eller NOPAT och jämför med WACC.",
+      },
+      th: {
+        name: "เครื่องคำนวณ ROIC",
+        description:
+          "คำนวณผลตอบแทนจากเงินลงทุนดำเนินงานจาก EBIT และภาษี หรือป้อน NOPAT โดยตรง หาค่าเฉลี่ยเงินลงทุนต้นงวดและปลายงวด แล้วเปรียบเทียบ ROIC กับ WACC เป็นจุดเปอร์เซ็นต์",
+      },
+      tr: {
+        name: "Yatırılan Sermaye Getirisi Hesaplayıcı",
+        description:
+          "FVÖK ve vergiden yatırılan sermaye getirisini (ROIC) hesaplayın veya NOPAT girin. Başlangıç ve bitiş sermayesinin ortalamasını alın, ROIC ile AOSM’yi yüzde puan olarak karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính ROIC",
+        description:
+          "Tính tỷ suất lợi nhuận trên vốn đầu tư từ EBIT và thuế hoặc nhập trực tiếp NOPAT. Lấy bình quân vốn đầu và cuối kỳ, so sánh ROIC với WACC theo điểm phần trăm.",
+      },
+      "zh-CN": {
+        name: "投入资本回报率（ROIC）计算器",
+        description:
+          "输入息税前利润和税率，或直接填写税后经营净利润（NOPAT）。按期初、期末投入资本或平均值计算 ROIC，并查看它比加权平均资本成本（WACC）高或低多少个百分点。",
+      },
+      "zh-TW": {
+        name: "投入資本報酬率（ROIC）計算機",
+        description:
+          "用息稅前盈餘與稅率估算稅後營業利益，或直接輸入 NOPAT。計算平均投入資本、ROIC，以及報酬率與加權平均資金成本（WACC）相差幾個百分點。",
+      },
+    },
+    relatedTools: [
+      "wacc-calculator",
+      "roe-roa-calculator",
+      "roi-calculator",
+      "ebitda-calculator",
+    ],
+  },
+  {
     slug: "roll-length-calculator",
     category: "math",
     secondaryCategories: ["3d-cad"],
@@ -390447,6 +390584,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "xirr-calculator",
       "stock-profit-calculator",
       "roas-calculator",
+    ],
+  },
+  "roic-calculator": {
+    slug: "roic-calculator",
+    category: "finance",
+    icon: "chart-no-axes-column-increasing",
+    tags: [
+      "return on invested capital",
+      "ROIC calculator",
+      "NOPAT",
+      "EBIT",
+      "average invested capital",
+      "WACC spread",
+      "capital efficiency",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة العائد على رأس المال المستثمر",
+        description:
+          "احسب العائد على رأس المال المستثمر من الأرباح التشغيلية والضريبة أو أدخل NOPAT. احسب متوسط رأس المال وقارن العائد بتكلفة رأس المال بالنقاط المئوية.",
+      },
+      de: {
+        name: "ROIC-Rechner",
+        description:
+          "Berechnen Sie die Rendite auf das investierte Kapital aus EBIT und Steuersatz oder NOPAT und vergleichen Sie sie mit dem WACC.",
+      },
+      en: {
+        name: "ROIC Calculator",
+        description:
+          "Calculate return on invested capital from EBIT and tax or enter NOPAT. Average opening and closing capital and compare ROIC with WACC in percentage points.",
+      },
+      es: {
+        name: "Calculadora de ROIC",
+        description:
+          "Calcula la rentabilidad del capital invertido a partir del EBIT y el impuesto o introduce el NOPAT. Promedia el capital inicial y final y compara el ROIC con el WACC en puntos porcentuales.",
+      },
+      fr: {
+        name: "Calculateur de ROIC",
+        description:
+          "Calculez la rentabilité du capital investi à partir de l’EBIT et de l’impôt ou saisissez le NOPAT. Faites la moyenne des capitaux initial et final et comparez le ROIC au CMPC en points de pourcentage.",
+      },
+      he: {
+        name: "מחשבון תשואה על הון מושקע",
+        description:
+          "חישוב תשואה על הון מושקע מרווח תפעולי ומס או מהזנת NOPAT. חשבו הון ממוצע והשוו ל-WACC בנקודות אחוז.",
+      },
+      hi: {
+        name: "निवेशित पूंजी पर रिटर्न कैलकुलेटर",
+        description:
+          "EBIT और कर से निवेशित पूंजी पर रिटर्न निकालें या NOPAT दर्ज करें। शुरुआती और अंतिम पूंजी का औसत लेकर WACC से प्रतिशत अंकों में तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator ROIC",
+        description:
+          "Hitung pengembalian modal yang diinvestasikan dari EBIT dan pajak atau masukkan NOPAT. Ratakan modal awal dan akhir lalu bandingkan ROIC dengan WACC dalam poin persentase.",
+      },
+      it: {
+        name: "Calcolatore del ROIC",
+        description:
+          "Calcola la redditività del capitale investito da EBIT e imposte o inserisci il NOPAT. Media il capitale iniziale e finale e confronta ROIC e WACC in punti percentuali.",
+      },
+      ja: {
+        name: "ROIC（投下資本利益率）計算ツール",
+        description:
+          "営業利益と税率、または税引後営業利益（NOPAT）から ROIC を計算。期首と期末の投下資本を平均し、WACC との差をポイントで確認できます。",
+      },
+      ko: {
+        name: "ROIC 계산기 (투하자본이익률)",
+        description:
+          "영업이익과 세율 또는 세후영업이익(NOPAT)을 입력해 투하자본이익률을 계산하세요. 기초·기말 투하자본의 평균과 ROIC가 가중평균자본비용(WACC)보다 몇 %포인트 높거나 낮은지 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator ROIC",
+        description:
+          "Kira pulangan atas modal dilaburkan daripada EBIT dan cukai atau masukkan NOPAT. Puratakan modal awal dan akhir dan bandingkan ROIC dengan WACC dalam mata peratusan.",
+      },
+      nl: {
+        name: "ROIC-calculator",
+        description:
+          "Bereken het rendement op geïnvesteerd vermogen met EBIT en belasting of NOPAT en vergelijk het met WACC.",
+      },
+      no: {
+        name: "ROIC-kalkulator",
+        description:
+          "Beregn avkastning på investert kapital fra EBIT og skatt eller NOPAT og sammenlign med WACC.",
+      },
+      pl: {
+        name: "Kalkulator ROIC",
+        description:
+          "Oblicz rentowność zainwestowanego kapitału z EBIT i podatku lub NOPAT i porównaj ją z WACC.",
+      },
+      pt: {
+        name: "Calculadora de ROIC",
+        description:
+          "Calcule o retorno sobre o capital investido pelo EBIT e imposto ou insira o NOPAT. Tire a média do capital inicial e final e compare ROIC com WACC em pontos percentuais.",
+      },
+      ru: {
+        name: "Калькулятор ROIC",
+        description:
+          "Рассчитайте доходность инвестированного капитала по EBIT и налогу или NOPAT и сравните с WACC.",
+      },
+      sv: {
+        name: "ROIC-kalkylator",
+        description:
+          "Beräkna avkastning på investerat kapital från EBIT och skatt eller NOPAT och jämför med WACC.",
+      },
+      th: {
+        name: "เครื่องคำนวณ ROIC",
+        description:
+          "คำนวณผลตอบแทนจากเงินลงทุนดำเนินงานจาก EBIT และภาษี หรือป้อน NOPAT โดยตรง หาค่าเฉลี่ยเงินลงทุนต้นงวดและปลายงวด แล้วเปรียบเทียบ ROIC กับ WACC เป็นจุดเปอร์เซ็นต์",
+      },
+      tr: {
+        name: "Yatırılan Sermaye Getirisi Hesaplayıcı",
+        description:
+          "FVÖK ve vergiden yatırılan sermaye getirisini (ROIC) hesaplayın veya NOPAT girin. Başlangıç ve bitiş sermayesinin ortalamasını alın, ROIC ile AOSM’yi yüzde puan olarak karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính ROIC",
+        description:
+          "Tính tỷ suất lợi nhuận trên vốn đầu tư từ EBIT và thuế hoặc nhập trực tiếp NOPAT. Lấy bình quân vốn đầu và cuối kỳ, so sánh ROIC với WACC theo điểm phần trăm.",
+      },
+      "zh-CN": {
+        name: "投入资本回报率（ROIC）计算器",
+        description:
+          "输入息税前利润和税率，或直接填写税后经营净利润（NOPAT）。按期初、期末投入资本或平均值计算 ROIC，并查看它比加权平均资本成本（WACC）高或低多少个百分点。",
+      },
+      "zh-TW": {
+        name: "投入資本報酬率（ROIC）計算機",
+        description:
+          "用息稅前盈餘與稅率估算稅後營業利益，或直接輸入 NOPAT。計算平均投入資本、ROIC，以及報酬率與加權平均資金成本（WACC）相差幾個百分點。",
+      },
+    },
+    relatedTools: [
+      "wacc-calculator",
+      "roe-roa-calculator",
+      "roi-calculator",
+      "ebitda-calculator",
     ],
   },
   "roll-length-calculator": {

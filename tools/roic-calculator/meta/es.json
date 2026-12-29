@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de ROIC",
+  "description": "Calcula la rentabilidad del capital invertido a partir del EBIT y el impuesto o introduce el NOPAT. Promedia el capital inicial y final y compara el ROIC con el WACC en puntos porcentuales."
+}

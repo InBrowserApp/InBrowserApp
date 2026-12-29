@@ -1268,6 +1268,7 @@
     "@tool/robots-txt-tester": "workspace:*",
     "@tool/roe-roa-calculator": "workspace:*",
     "@tool/roi-calculator": "workspace:*",
+    "@tool/roic-calculator": "workspace:*",
     "@tool/roll-length-calculator": "workspace:*",
     "@tool/roman-numeral-converter": "workspace:*",
     "@tool/roof-pitch-calculator": "workspace:*",

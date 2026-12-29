@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del ROIC",
+  "description": "Calcola la redditività del capitale investito da EBIT e imposte o inserisci il NOPAT. Media il capitale iniziale e finale e confronta ROIC e WACC in punti percentuali."
+}

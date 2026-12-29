@@ -6308,6 +6308,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "roi-calculator",
   },
   {
+    category: "finance",
+    name: "ROIC（投下資本利益率）計算ツール",
+    slug: "roic-calculator",
+  },
+  {
     category: "math",
     name: "ロール長さ計算機",
     slug: "roll-length-calculator",

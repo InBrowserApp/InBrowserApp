@@ -1,0 +1,4 @@
+{
+  "name": "Máy tính ROIC",
+  "description": "Tính tỷ suất lợi nhuận trên vốn đầu tư từ EBIT và thuế hoặc nhập trực tiếp NOPAT. Lấy bình quân vốn đầu và cuối kỳ, so sánh ROIC với WACC theo điểm phần trăm."
+}

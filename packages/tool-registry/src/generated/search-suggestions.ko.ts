@@ -6308,6 +6308,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "roi-calculator",
   },
   {
+    category: "finance",
+    name: "ROIC 계산기 (투하자본이익률)",
+    slug: "roic-calculator",
+  },
+  {
     category: "math",
     name: "롤 길이 계산기",
     slug: "roll-length-calculator",
