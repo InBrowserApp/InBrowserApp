@@ -1284,6 +1284,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Claude를 Markdown으로 변환",
+    slug: "claude-to-markdown",
+  },
+  {
+    category: "document",
     name: "Jupyter 노트북 출력 지우기",
     slug: "clear-notebook-outputs",
   },

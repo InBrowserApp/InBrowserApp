@@ -347,6 +347,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/cityhash64-hash-text-or-file/page"),
   "classroom-seating-chart-maker": () =>
     import("@tool/classroom-seating-chart-maker/page"),
+  "claude-to-markdown": () => import("@tool/claude-to-markdown/page"),
   "clear-notebook-outputs": () => import("@tool/clear-notebook-outputs/page"),
   "click-speed-test": () => import("@tool/click-speed-test/page"),
   "clock-out-calculator": () => import("@tool/clock-out-calculator/page"),

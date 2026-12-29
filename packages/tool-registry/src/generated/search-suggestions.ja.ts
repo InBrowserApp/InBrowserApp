@@ -1284,6 +1284,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Claude を Markdown に変換",
+    slug: "claude-to-markdown",
+  },
+  {
+    category: "document",
     name: "Jupyter Notebookの出力をクリア",
     slug: "clear-notebook-outputs",
   },

@@ -1284,6 +1284,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Claude 转 Markdown",
+    slug: "claude-to-markdown",
+  },
+  {
+    category: "document",
     name: "清除 Jupyter Notebook 输出",
     slug: "clear-notebook-outputs",
   },
