@@ -100,6 +100,9 @@ it.each([
     expect(screen.getByRole("status").textContent).toBe("0.25")
     change(m.solve, target)
     expect(screen.getByRole("status").textContent).toBe(result)
+    fireEvent.click(button(m.clear))
+    fireEvent.click(button(m.example))
+    expect(screen.getByRole("status").textContent).toBe(result)
   }
 )
 

@@ -30,7 +30,6 @@ export default function FrictionCalculator({
   const id = useId()
   const output = useRef<HTMLOutputElement>(null)
   const first = useRef<HTMLInputElement>(null)
-  const output = useRef<HTMLOutputElement>(null)
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const [target, setTarget] = useState<Field>("friction")
@@ -192,7 +191,6 @@ export default function FrictionCalculator({
                   ? defaults
                   : { ...defaults, [target]: inputs[target] }
               )
-              setOutputs(defaults)
               output.current?.focus()
             }}
           >
