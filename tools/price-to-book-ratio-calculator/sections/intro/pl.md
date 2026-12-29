@@ -1,6 +1,6 @@
 ## Jak obliczyć wskaźnik cena/wartość księgowa?
 
-Podziel cenę rynkową akcji zwykłej przez wartość księgową na akcję (BVPS). Użyj tej samej waluty i daty wyceny. Z bilansu podziel kapitał przypisany akcjonariuszom zwykłym przez liczbę akcji zwykłych w obrocie na koniec okresu. Odejmij kapitał akcji uprzywilejowanych, jeśli jest uwzględniony w kapitale. Wyłącz udziały niedające kontroli i akcje własne. Użyj liczby akcji na koniec okresu, a nie średniej ważonej stosowanej do zysku na akcję.
+Podziel cenę rynkową akcji zwykłej przez wartość księgową na akcję (BVPS). Użyj tej samej waluty i daty wyceny. Jeśli korzystasz z bilansu, podziel kapitał przypadający na akcjonariuszy zwykłych przez liczbę akcji zwykłych na koniec okresu. Z kapitału własnego wyłącz udziały niedające kontroli i kapitał przypadający na akcje uprzywilejowane, jeśli zostały w nim uwzględnione. Od liczby wyemitowanych akcji zwykłych odejmij akcje własne spółki. Nie używaj średniej ważonej liczby akcji stosowanej do obliczania zysku na akcję.
 
 Załóżmy, że kapitał akcjonariuszy zwykłych wynosi 100 mln, a liczba akcji 5 mln. W zakładce bilansu wpisz **100** i **5**. Wartość księgowa na akcję wynosi **20**. Cena **30** daje C/WK **1,5×** i premię **50%**. Ten sam wynik otrzymasz, dzieląc kapitalizację 150 mln przez kapitał akcjonariuszy zwykłych 100 mln.
 

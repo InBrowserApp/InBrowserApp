@@ -1,6 +1,6 @@
 ## Como calcular o preço sobre valor patrimonial
 
-Divida o preço de mercado de uma ação ordinária pelo seu valor patrimonial por ação. Use a mesma moeda e data de avaliação. Se tiver um balanço, divida o patrimônio atribuível aos acionistas ordinários pelas ações ordinárias em circulação no fim do período. Subtraia o patrimônio atribuível às ações preferenciais, caso esteja incluído. Exclua as participações de não controladores e as ações em tesouraria. Use a quantidade de ações no encerramento, e não a média ponderada usada no lucro por ação.
+Divida o preço de mercado de uma ação ordinária pelo seu valor patrimonial por ação. Use a mesma moeda e data de avaliação. Se tiver um balanço, divida o patrimônio atribuível aos acionistas ordinários pelo número de ações ordinárias no fim do período, descontadas as ações em tesouraria. Subtraia o patrimônio atribuível às ações preferenciais, caso esteja incluído. Exclua também as participações de não controladores do patrimônio. Use a quantidade de ações no encerramento, e não a média ponderada usada no lucro por ação.
 
 Suponha que o patrimônio dos acionistas ordinários seja de 100 milhões e haja 5 milhões de ações. Informe **100** e **5** na aba Balanço. O valor patrimonial é **20** por ação. Um preço de **30** resulta em um P/VP de **1,5×**, um prêmio de **50%**. O mesmo resultado vem da divisão do valor de mercado de 150 milhões pelo patrimônio ordinário de 100 milhões.
 
