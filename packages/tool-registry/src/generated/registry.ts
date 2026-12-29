@@ -74785,7 +74785,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "أدخل ارتفاع السقوط أو زمنه أو سرعة الارتطام لحساب القيمتين الأخريين لجسم يُترك من السكون. قارن السقوط الحر على الأرض والقمر والمريخ دون مقاومة الهواء.",
       },
       de: {
-        name: "Freier Fall berechnen",
+        name: "Rechner für den freien Fall",
         description:
           "Gib Fallhöhe, Fallzeit oder Aufprallgeschwindigkeit ein und berechne die anderen beiden Werte für den freien Fall aus der Ruhe auf Erde, Mond oder Mars.",
       },
@@ -296455,7 +296455,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "أدخل ارتفاع السقوط أو زمنه أو سرعة الارتطام لحساب القيمتين الأخريين لجسم يُترك من السكون. قارن السقوط الحر على الأرض والقمر والمريخ دون مقاومة الهواء.",
       },
       de: {
-        name: "Freier Fall berechnen",
+        name: "Rechner für den freien Fall",
         description:
           "Gib Fallhöhe, Fallzeit oder Aufprallgeschwindigkeit ein und berechne die anderen beiden Werte für den freien Fall aus der Ruhe auf Erde, Mond oder Mars.",
       },

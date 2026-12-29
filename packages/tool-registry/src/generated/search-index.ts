@@ -72358,7 +72358,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "أدخل ارتفاع السقوط أو زمنه أو سرعة الارتطام لحساب القيمتين الأخريين لجسم يُترك من السكون. قارن السقوط الحر على الأرض والقمر والمريخ دون مقاومة الهواء.",
       },
       de: {
-        name: "Freier Fall berechnen",
+        name: "Rechner für den freien Fall",
         description:
           "Gib Fallhöhe, Fallzeit oder Aufprallgeschwindigkeit ein und berechne die anderen beiden Werte für den freien Fall aus der Ruhe auf Erde, Mond oder Mars.",
       },

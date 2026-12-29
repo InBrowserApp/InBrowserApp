@@ -2769,7 +2769,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "Freier Fall berechnen",
+    name: "Rechner für den freien Fall",
     slug: "free-fall-calculator",
   },
   {
