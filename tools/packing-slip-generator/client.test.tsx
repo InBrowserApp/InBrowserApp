@@ -27,6 +27,8 @@ test("prints only this parcel and clears private details", () => {
   fireEvent.click(print)
   expect(window.print).toHaveBeenCalledOnce()
   fireEvent.click(button(m.clear))
+  expect((button(m.clear) as HTMLButtonElement).disabled).toBe(true)
+  expect((button(m.example) as HTMLButtonElement).disabled).toBe(false)
   expect(document.querySelector(".slip-print")?.textContent).toBe(m.hint)
   expect(document.activeElement).toBe(screen.getByLabelText(m.order))
 })

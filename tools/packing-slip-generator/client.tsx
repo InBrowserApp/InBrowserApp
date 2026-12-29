@@ -26,7 +26,7 @@ export default function PackingSlip({
   const blank = { id: 0, item: "", sku: "", quantity: fmt.format(1) }
   const [draft, setDraft] = useState(empty)
   const [rows, setRows] = useState([blank])
-  const canLoadExample =
+  const pristine =
     !Object.values(draft).some(Boolean) &&
     rows.length === 1 &&
     !rows[0]!.item &&
@@ -140,7 +140,7 @@ export default function PackingSlip({
         <div className="flex flex-wrap gap-2">
           <Button
             variant="outline"
-            disabled={!canLoadExample}
+            disabled={!pristine}
             onClick={() => {
               setDraft({
                 order: "A-1042",
@@ -170,6 +170,7 @@ export default function PackingSlip({
           </Button>
           <Button
             variant="ghost"
+            disabled={pristine}
             onClick={() => {
               setDraft(empty)
               setRows([blank])
