@@ -161,7 +161,6 @@ export default function PayoutCalculator({
         )}
         <ToolCopyButton
           key={copy}
-          disabled={!ready}
           className={action + " justify-self-start"}
           variant="default"
           value={copy}
