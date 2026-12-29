@@ -150,7 +150,12 @@ test("ignores invisible-only fields without altering names that use joiners", ()
     expect(document.querySelector(".slip-print")?.textContent).toBe(m.hint)
     edit(el, "نام\u200cخانوادگی")
   }
-  for (const sku of screen.getAllByLabelText(/^SKU/)) edit(sku, invisible)
+  const skus = screen.getAllByLabelText(/^SKU/)
+  edit(skus[0]!, invisible)
+  expect(
+    document.querySelector(".slip-print tbody td:nth-child(2)")?.textContent
+  ).toBe("—")
+  edit(skus[1]!, invisible)
   expect(print.disabled).toBe(false)
   const slip = document.querySelector(".slip-print")!
   expect(slip.querySelectorAll("th")).toHaveLength(2)

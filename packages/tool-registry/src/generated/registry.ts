@@ -139055,7 +139055,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       it: {
         name: "Generatore di distinte di imballaggio",
         description:
-          "Crea una distinta di imballaggio senza prezzi per ogni pacco, controlla l’anteprima e stampalo o salvalo in PDF.",
+          "Crea una distinta di imballaggio senza prezzi per ogni pacco, controlla l’anteprima e stampala o salvala in PDF.",
       },
       ja: {
         name: "梱包明細書作成ツール",
@@ -359482,7 +359482,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       it: {
         name: "Generatore di distinte di imballaggio",
         description:
-          "Crea una distinta di imballaggio senza prezzi per ogni pacco, controlla l’anteprima e stampalo o salvalo in PDF.",
+          "Crea una distinta di imballaggio senza prezzi per ogni pacco, controlla l’anteprima e stampala o salvala in PDF.",
       },
       ja: {
         name: "梱包明細書作成ツール",

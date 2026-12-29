@@ -18,7 +18,7 @@
   "preview": "Vorschau",
   "print": "Drucken oder als PDF speichern",
   "hint": "Gib zum Drucken beide Adressen, eine Bestellnummer sowie für jede Zeile einen Artikelnamen und eine Menge ein.",
-  "invalid": "Geben Sie eine ganze Zahl größer als null ein.",
+  "invalid": "Gib eine ganze Zahl größer als null ein.",
   "sampleParcel": "Karton 1 von 2",
   "sampleItem": "Blaues Notizbuch",
   "sampleOther": "Schwarzer Stift",

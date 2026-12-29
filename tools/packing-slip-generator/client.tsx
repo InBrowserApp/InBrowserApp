@@ -10,6 +10,7 @@ import "./print.css"
 
 export type Messages = typeof import("./messages/en.json")
 const visible = /[^\s\p{Cc}\p{Default_Ignorable_Code_Point}]/u
+const display = (s: string) => (visible.test(s) ? s.trim() : "—")
 const empty = { order: "", parcel: "", from: "", to: "", notes: "" }
 type Props = { messages: Messages; lang: string }
 
@@ -29,11 +30,12 @@ export default function PackingSlip({ messages: m, lang }: Props) {
     !rows[0]!.item &&
     !rows[0]!.sku &&
     rows[0]!.quantity === blank.quantity
-  const quantities = rows.map((r) => {
-    const raw = readCell(r.quantity, lang)
-    return raw && /^\d+$/.test(raw) ? BigInt(raw) : 0n
+  const lines = rows.map((row) => {
+    const raw = readCell(row.quantity, lang)
+    const count = raw && /^\d+$/.test(raw) ? BigInt(raw) : 0n
+    return { row, count, valid: visible.test(row.item) && count > 0n }
   })
-  const complete = rows.every((r, i) => visible.test(r.item) && quantities[i])
+  const complete = lines.every((line) => line.valid)
   const { order, from, to } = draft
   const ready =
     complete && [order, from, to].every((value) => visible.test(value))
@@ -65,7 +67,7 @@ export default function PackingSlip({ messages: m, lang }: Props) {
       </div>
     )
   }
-  const units = quantities.reduce((a, b) => a + b, 0n)
+  const units = lines.reduce((sum, line) => sum + line.count, 0n)
   const paper = (
     <div className="slip-paper grid gap-5 rounded-xl border bg-card p-4 text-sm [overflow-wrap:anywhere] sm:p-6">
       <div className="flex flex-wrap items-start justify-between gap-3 border-b pb-4">
@@ -86,7 +88,7 @@ export default function PackingSlip({ messages: m, lang }: Props) {
           <div key={k} className="min-w-0">
             <p className="text-muted-foreground">{m[k]}</p>
             <p dir="auto" className="whitespace-pre-wrap">
-              {draft[k].trim() || "—"}
+              {display(draft[k])}
             </p>
           </div>
         ))}
@@ -101,17 +103,17 @@ export default function PackingSlip({ messages: m, lang }: Props) {
             ))}
           </tr>
         </thead>
-        {rows.map((r, i) => (
+        {lines.map(({ row: r, count, valid }, i) => (
           <tbody key={r.id}>
             <tr>
               {columns.map((k) => (
                 <td key={k} className="pe-2 last:pe-0 last:text-end">
                   <bdi>
                     {k === "quantity"
-                      ? visible.test(r.item) && quantities[i]
-                        ? fmt.format(quantities[i]!)
+                      ? valid
+                        ? fmt.format(count)
                         : "—"
-                      : r[k].trim() || "—"}
+                      : display(r[k])}
                   </bdi>
                 </td>
               ))}
@@ -185,7 +187,7 @@ export default function PackingSlip({ messages: m, lang }: Props) {
           {field("to")}
         </div>
         <h2 className="font-heading text-lg font-semibold">{m.items}</h2>
-        {rows.map((row, i) => (
+        {lines.map(({ row, count }, i) => (
           <fieldset
             key={row.id}
             aria-labelledby={uid + row.id + "item-label"}
@@ -193,7 +195,7 @@ export default function PackingSlip({ messages: m, lang }: Props) {
           >
             {(["item", "sku", "quantity"] as const).map((k) => {
               const id = uid + row.id + k
-              const invalid = k === "quantity" && !quantities[i]
+              const invalid = k === "quantity" && !count
               return (
                 <div
                   key={k}

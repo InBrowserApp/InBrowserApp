@@ -6,7 +6,7 @@ Count the units you packed. For a sealed set of six glasses sold as one set, ent
 
 ## How do I pack a split order?
 
-List only what is in the box in front of you. If an order contains two notebooks and three pens but only one pen is ready, enter **2 notebooks** and **1 pen**. The first slip should show **3 units** across two rows. Mark the package “Box 1 of 2” and add a note about the remaining pens. Print the slip, then keep the addresses and order number and change the contents to **2 pens** for the second box.
+List only what is in the box in front of you. If an order contains two notebooks and three pens but only one pen is ready, enter **2 notebooks** and **1 pen**. The first slip should show **3 units** across two rows. Mark the package “Box 1 of 2” and add a note about the remaining pens. After printing, keep the addresses and order number. Change the package reference to “Box 2 of 2”, delete the notebook row, set the pen quantity to **2** and clear the note before printing the second slip.
 
 ## Can I print a gift order without prices?
 
