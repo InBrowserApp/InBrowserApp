@@ -104,3 +104,18 @@ it("does not reload the example on the second click of a double clear", () => {
   expect(screen.getAllByRole("textbox")).toHaveLength(2)
   expect(screen.getByText(m.example)).toBeTruthy()
 })
+
+it("waits for a fractional conductivity without showing a stale result", () => {
+  render(<Calculator messages={m} lang="en" />)
+  const input = screen.getAllByRole("textbox")[1]!
+  fireEvent.focus(input)
+  for (const value of ["0", "0.", "0.0", "٠٫٠"]) {
+    fireEvent.change(input, { target: { value } })
+    expect(screen.queryByRole("alert")).toBeNull()
+    expect(screen.queryByText("0.348432")).toBeNull()
+  }
+  fireEvent.blur(input)
+  screen.getByText(m.positive)
+  fireEvent.change(input, { target: { value: "0.04" } })
+  screen.getByText("0.348432")
+})

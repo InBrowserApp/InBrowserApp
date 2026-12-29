@@ -25,6 +25,7 @@ export default function WallUValueCalculator({
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const [layers, setLayers] = useState(() => example(lang))
+  const [editing, setEditing] = useState<string>()
   const next = useRef(2)
   const { rows, inside, outside, result } = calculate(layers, lang)
   const empty = layers.every(
@@ -40,7 +41,14 @@ export default function WallUValueCalculator({
   function field(i: number, key: "thickness" | "conductivity", suffix: string) {
     const layer = layers[i]!
     const uid = id + layer.id + key
-    const error = rows[i]![key]
+    const issue = rows[i]![key]
+    // Conductivities commonly start with 0.0. Keep the form still while typing.
+    const error =
+      issue === "positive" &&
+      editing === uid &&
+      /^[0０٠०๐]*[.,٫．，]?[0０٠०๐]*$/.test(layer[key])
+        ? undefined
+        : issue
     return (
       <div className="row-span-3 grid min-w-0 grid-rows-subgrid gap-1.5">
         <label htmlFor={uid} className="self-end text-sm font-medium">
@@ -54,7 +62,11 @@ export default function WallUValueCalculator({
           inputMode="decimal"
           autoComplete="off"
           className="h-11 tabular-nums md:text-base"
-          onFocus={(e) => e.currentTarget.select()}
+          onFocus={(e) => {
+            setEditing(uid)
+            e.currentTarget.select()
+          }}
+          onBlur={() => setEditing(undefined)}
           onChange={(e) =>
             setLayers(
               layers.map((l) =>
