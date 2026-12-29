@@ -26,48 +26,31 @@ function play(value: unknown) {
   )
     return
 
-  const episodeUri = text(r.spotify_episode_uri).match(
-    /^spotify:episode:[a-zA-Z0-9]+$/
-  )?.[0]
-  const chapterUri = text(r.audiobook_chapter_uri).match(
-    /^spotify:chapter:[a-zA-Z0-9]+$/
-  )?.[0]
-  const trackUri = text(r.spotify_track_uri).match(
-    /^spotify:track:[a-zA-Z0-9]+$/
-  )?.[0]
-  const episode =
-    r.episodeName ||
-    r.podcastName ||
-    r.episode_name ||
-    r.episode_show_name ||
-    episodeUri
-  const book = r.audiobook_title || r.audiobook_chapter_title || chapterUri
-  const title = book
-    ? r.audiobook_chapter_title
-    : episode
-      ? (r.episodeName ?? r.episode_name)
-      : (r.trackName ?? r.master_metadata_track_name)
-  const creator = episode
-    ? (r.podcastName ?? r.episode_show_name)
-    : (r.artistName ?? r.master_metadata_album_artist_name)
-  const album = book ? r.audiobook_title : r.master_metadata_album_album_name
-  const uri = book ? chapterUri : episode ? episodeUri : trackUri
-  const type = book
-    ? "chapter"
-    : episode
-      ? "episode"
-      : title || creator || uri
-        ? "track"
-        : "unknown"
-  return [
-    iso,
-    type,
-    text(title),
-    text(creator),
-    text(album),
-    String(ms),
-    uri ?? "",
-  ] as const
+  const duration = String(ms)
+  const chapter = text(r.audiobook_chapter_title)
+  const book = text(r.audiobook_title)
+  const chapterUri =
+    text(r.audiobook_chapter_uri).match(
+      /^spotify:chapter:[a-zA-Z0-9]+$/
+    )?.[0] ?? ""
+  if (chapter || book || chapterUri)
+    return [iso, "chapter", chapter, "", book, duration, chapterUri] as const
+
+  const episode = text(r.episodeName) || text(r.episode_name)
+  const show = text(r.podcastName) || text(r.episode_show_name)
+  const episodeUri =
+    text(r.spotify_episode_uri).match(/^spotify:episode:[a-zA-Z0-9]+$/)?.[0] ??
+    ""
+  if (episode || show || episodeUri)
+    return [iso, "episode", episode, show, "", duration, episodeUri] as const
+
+  const title = text(r.trackName) || text(r.master_metadata_track_name)
+  const artist = text(r.artistName) || text(r.master_metadata_album_artist_name)
+  const album = text(r.master_metadata_album_album_name)
+  const uri =
+    text(r.spotify_track_uri).match(/^spotify:track:[a-zA-Z0-9]+$/)?.[0] ?? ""
+  const type = title || artist || album || uri ? "track" : "unknown"
+  return [iso, type, title, artist, album, duration, uri] as const
 }
 
 function previewCell(value: string) {
