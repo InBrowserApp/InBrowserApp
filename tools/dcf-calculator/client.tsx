@@ -39,6 +39,7 @@ export default function DcfCalculator({
   )
   const rows = result?.rows.map((r, i) => [yearLabels[i], ...r])
   const invalid = fields.find((k) => errors[k])
+  const primary = result?.perShare ? "perShare" : "equity"
   const summary = result ? metrics.filter((k) => result[k]) : []
   const copy =
     result && rows
@@ -153,8 +154,18 @@ export default function DcfCalculator({
         </p>
       </fieldset>
       <section className={panel + " bg-muted/30 tabular-nums"}>
-        <div role="status">
-          {result ? (
+        <div>
+          <p
+            role="status"
+            className={result ? "sr-only" : "text-sm text-muted-foreground"}
+          >
+            {result
+              ? `${m[primary]} ${result[primary]}`
+              : invalid
+                ? m[invalid] + " · " + m[errors[invalid]!]
+                : m.empty}
+          </p>
+          {result && (
             <dl className="grid min-w-0 gap-2">
               {summary.map((k) => (
                 <div
@@ -173,10 +184,6 @@ export default function DcfCalculator({
                 </div>
               ))}
             </dl>
-          ) : (
-            <p className="text-sm text-muted-foreground">
-              {invalid ? m[invalid] + " · " + m[errors[invalid]!] : m.empty}
-            </p>
           )}
           {result?.negative && <p className="mt-2 text-sm">{m.negative}</p>}
         </div>
