@@ -3,7 +3,7 @@
   "total": "Balanço",
   "price": "Preço da ação",
   "book": "Valor patrimonial por ação (VPA)",
-  "equity": "Patrimônio dos acionistas ordinários",
+  "equity": "Patrimônio líquido atribuível aos acionistas ordinários",
   "shares": "Ações ordinárias no fim do período",
   "hint": "Use a mesma moeda e data para os dois valores.",
   "scale": "Use a mesma data e moeda. Informe o patrimônio e as ações na mesma escala, por exemplo ambos em milhões.",

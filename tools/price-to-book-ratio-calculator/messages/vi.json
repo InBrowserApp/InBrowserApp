@@ -3,7 +3,7 @@
   "total": "Bảng cân đối kế toán",
   "price": "Giá cổ phiếu",
   "book": "Giá trị sổ sách mỗi cổ phiếu",
-  "equity": "Vốn của cổ đông phổ thông",
+  "equity": "Vốn chủ sở hữu thuộc về cổ đông phổ thông",
   "shares": "Số cổ phiếu phổ thông đang lưu hành",
   "hint": "Dùng cùng đơn vị tiền tệ và ngày cho hai giá trị.",
   "scale": "Dùng cùng ngày và đơn vị tiền tệ. Nhập vốn và số cổ phiếu theo cùng quy mô, ví dụ đều tính bằng triệu.",

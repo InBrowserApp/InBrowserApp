@@ -3,7 +3,7 @@
   "total": "Balance",
   "price": "Precio de la acción",
   "book": "Valor contable por acción",
-  "equity": "Patrimonio de accionistas ordinarios",
+  "equity": "Patrimonio neto atribuible a los accionistas ordinarios",
   "shares": "Acciones ordinarias en circulación",
   "hint": "Usa la misma moneda y fecha para ambos importes.",
   "scale": "Usa la misma fecha y moneda. Introduce el patrimonio y las acciones en la misma escala, por ejemplo ambos en millones.",

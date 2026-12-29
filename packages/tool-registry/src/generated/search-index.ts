@@ -149699,7 +149699,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "बुक वैल्यू प्रति शेयर या सामान्य शेयरधारकों की इक्विटी और बकाया शेयरों से P/B तथा बुक वैल्यू पर प्रीमियम या छूट निकालें।",
       },
       id: {
-        name: "Kalkulator Rasio Harga terhadap Nilai Buku",
+        name: "Kalkulator Rasio Harga terhadap Nilai Buku (PBV)",
         description:
           "Hitung rasio P/B dan premi atau diskon terhadap nilai buku. Masukkan nilai buku per saham atau ekuitas pemegang saham biasa dan jumlah saham beredar.",
       },
@@ -149746,7 +149746,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       ru: {
         name: "Калькулятор коэффициента P/B",
         description:
-          "Рассчитайте P/B и премию или дисконт к балансовой стоимости по стоимости на акцию либо по капиталу обыкновенных акционеров и числу акций в обращении.",
+          "Рассчитайте P/B и премию или дисконт к балансовой стоимости по стоимости на акцию либо по капиталу владельцев обыкновенных акций и числу акций в обращении.",
       },
       sv: {
         name: "Beräkna P/B-talet (pris/bokfört värde)",
@@ -149754,7 +149754,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "Beräkna P/B och premien eller rabatten mot bokfört värde. Använd bokfört värde per aktie eller ange eget kapital för stamaktieägare och utestående aktier från balansräkningen.",
       },
       th: {
-        name: "เครื่องคำนวณอัตราส่วนราคาต่อมูลค่าทางบัญชี",
+        name: "เครื่องคำนวณอัตราส่วนราคาต่อมูลค่าทางบัญชี (P/BV)",
         description:
           "คำนวณ P/B และส่วนเพิ่มหรือส่วนลดจากมูลค่าทางบัญชี กรอกมูลค่าทางบัญชีต่อหุ้น หรือส่วนของผู้ถือหุ้นสามัญและจำนวนหุ้นสามัญที่จำหน่ายได้แล้ว",
       },

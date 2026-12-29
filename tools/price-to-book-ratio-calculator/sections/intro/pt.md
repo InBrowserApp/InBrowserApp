@@ -12,4 +12,4 @@ Se o valor patrimonial for zero, a divisão não está definida. Com patrimônio
 
 ## Qual a diferença entre P/VP e P/L?
 
-O P/VP compara o preço com os ativos líquidos em uma data. O [índice preço/lucro](../pe-ratio-calculator/) compara o preço com o lucro de um período. Compare empresas semelhantes, pois softwares e marcas desenvolvidos internamente podem não constar no balanço. Consulte o [retorno sobre o patrimônio líquido](../roe-roa-calculator/) para saber quanto a empresa ganha com seu patrimônio.
+O P/VP compara o preço com o patrimônio líquido por ação em uma data. O [índice preço/lucro](../pe-ratio-calculator/) compara o preço com o lucro de um período. Compare empresas semelhantes, pois softwares e marcas desenvolvidos internamente podem não constar no balanço. Consulte o [retorno sobre o patrimônio líquido](../roe-roa-calculator/) para saber quanto a empresa ganha com seu patrimônio.

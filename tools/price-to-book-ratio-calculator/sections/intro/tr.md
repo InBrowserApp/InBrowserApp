@@ -1,6 +1,6 @@
 ## Piyasa değeri / defter değeri oranı nasıl hesaplanır?
 
-Bir adi hissenin piyasa fiyatını hisse başına defter değerine (BVPS) bölün. Aynı para birimini ve değerleme tarihini kullanın. Bilançoda adi hissedarlara ait özkaynağı dönem sonunda dolaşımdaki adi hisse sayısına bölün. İmtiyazlı paylara ait özkaynak toplama dahilse bunu çıkarın. Kontrol gücü olmayan payları ve şirketin geri aldığı kendi paylarını dışlayın. Dönem sonundaki tüm adi payları hesaba katın. Yalnızca halka açık payları veya hisse başına kâr hesabında kullanılan ağırlıklı ortalamayı kullanmayın.
+Bir adi hissenin piyasa fiyatını hisse başına defter değerine (BVPS) bölün. Aynı para birimini ve değerleme tarihini kullanın. Bilançoda adi hissedarlara ait özkaynağı dönem sonunda dolaşımdaki adi hisse sayısına bölün. İmtiyazlı paylara ait özkaynak toplama dahilse bunu çıkarın. Özkaynaktan kontrol gücü olmayan payları çıkarın. Hisse sayısından şirketin geri aldığı payları çıkarın, ancak büyük ortakların elindeki payları dahil edin. Dönem sonundaki tüm adi payları hesaba katın. Yalnızca halka açık payları veya hisse başına kâr hesabında kullanılan ağırlıklı ortalamayı kullanmayın.
 
 Adi hissedarlara ait özkaynağın 100 milyon ve hisse sayısının 5 milyon olduğunu varsayalım. Bilanço sekmesine **100** ve **5** girin. Hisse başına defter değeri **20** olur. Hisse fiyatı **30** ise PD/DD **1,5×** ve prim **%50** olur. 150 milyonluk piyasa değerini 100 milyonluk adi hissedar özkaynağına bölmek aynı sonucu verir.
 

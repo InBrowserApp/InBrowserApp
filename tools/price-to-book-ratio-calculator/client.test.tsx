@@ -76,6 +76,11 @@ test("preserves parity and small differences before rounding", () => {
     ).result?.kind
   ).toBe("discount")
 })
+test("distinguishes a doubled price from nearby premiums", () => {
+  expect(run("19.9999", "10").result?.difference).toBe("<100%")
+  expect(run("20", "10").result?.difference).toBe("100%")
+  expect(run("20.0001", "10").result?.difference).toBe(">100%")
+})
 test("distinguishes undefined multiples from negative common equity", () => {
   expect(run("2", "0").result).toEqual({ book: "0", note: "zero" })
   expect(

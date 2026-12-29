@@ -5739,7 +5739,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
-    name: "เครื่องคำนวณอัตราส่วนราคาต่อมูลค่าทางบัญชี",
+    name: "เครื่องคำนวณอัตราส่วนราคาต่อมูลค่าทางบัญชี (P/BV)",
     slug: "price-to-book-ratio-calculator",
   },
   {
