@@ -2239,7 +2239,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
-    name: "Resultat per aksje (EPS) kalkulator",
+    name: "Kalkulator for resultat per aksje (EPS)",
     slug: "earnings-per-share-calculator",
   },
   {

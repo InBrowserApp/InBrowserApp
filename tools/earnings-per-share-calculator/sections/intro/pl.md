@@ -1,8 +1,8 @@
 ## Jak obliczyć podstawowy zysk na akcję
 
-Użyj zysku lub straty przypisanej jednostce dominującej za dany okres. Przy prostej strukturze kapitału odejmij dywidendy uprzywilejowane dotyczące tego okresu, a wynik podziel przez średnią ważoną liczbę wyemitowanych akcji zwykłych.
+Użyj zysku lub straty przypisanej jednostce dominującej za dany okres. Przy prostej strukturze kapitału odejmij dywidendy uprzywilejowane dotyczące tego okresu, a wynik podziel przez średnią ważoną liczbę akcji zwykłych w obrocie.
 
-**Podstawowy zysk na akcję = (zysk netto − dywidendy uprzywilejowane) ÷ średnia ważona liczby akcji zwykłych**
+**Podstawowy zysk na akcję = (zysk netto − dywidendy uprzywilejowane) ÷ średnia ważona liczba akcji zwykłych w obrocie**
 
 Jeśli podano już zysk przypadający akcjonariuszom zwykłym, wpisz go jako zysk netto i pozostaw dywidendy uprzywilejowane puste. Nie odejmuj dywidend od akcji zwykłych. W przypadku skumulowanych akcji uprzywilejowanych uwzględnij dywidendę należną za okres, nawet jeśli nie została zadeklarowana.
 

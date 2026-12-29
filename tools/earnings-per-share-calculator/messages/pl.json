@@ -1,7 +1,7 @@
 {
   "income": "Zysk lub strata netto przypisana jednostce dominującej",
   "preferred": "Dywidendy uprzywilejowane (opcjonalnie)",
-  "shares": "Średnia ważona liczby wyemitowanych akcji zwykłych",
+  "shares": "Średnia ważona liczba akcji zwykłych w obrocie",
   "hint": "Dla wszystkich trzech wartości użyj tego samego okresu i tej samej skali, np. milionów. Pozostaw dywidendy puste, jeśli zostały już odjęte.",
   "invalid": "Wprowadź maksymalnie 15 cyfr znaczących bez separatorów tysięcy.",
   "tooLong": "Użyj maksymalnie 48 znaków.",

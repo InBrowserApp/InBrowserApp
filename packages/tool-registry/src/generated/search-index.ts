@@ -58576,7 +58576,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "Bereken de gewone winst per aandeel uit nettowinst, preferent dividend en het gewogen gemiddelde aantal gewone aandelen, ook bij verlies.",
       },
       no: {
-        name: "Resultat per aksje (EPS) kalkulator",
+        name: "Kalkulator for resultat per aksje (EPS)",
         description:
           "Beregn resultat per aksje før utvanning ut fra nettoresultat, utbytte på preferanseaksjer og vektet gjennomsnittlig antall ordinære aksjer. Se resultatet tilgjengelig for ordinære aksjonærer, også ved tap.",
       },
