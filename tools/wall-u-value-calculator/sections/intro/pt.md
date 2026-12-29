@@ -11,6 +11,8 @@ Divida a espessura por 1000 para obter a medida em metros e depois por λ para c
 
 Com as duas superfícies, a resistência total é de **2,87 m²·K/W** e **U ≈ 0,34843 W/(m²·K)**. Ao aumentar apenas a camada isolante para 150 mm, a resistência sobe para 4,12 m²·K/W e U cai para cerca de 0,243 W/(m²·K).
 
+Multiplique U pela área da parede sem portas e janelas e pela diferença de temperatura. Para 20 m² e uma diferença de 20 °C, as perdas de calor são de cerca de 139 W e 97 W, respectivamente.
+
 ## Quando é preciso detalhar o cálculo?
 
 Esta estimativa em regime permanente considera um único caminho para o calor. Montantes, fixações e junções podem formar pontes térmicas. Em câmaras de ar também há radiação e convecção. Usar apenas a condutividade do ar parado superestima a resistência. Coberturas e pisos podem exigir outros valores superficiais. Para verificar a conformidade, siga o método exigido pelas normas locais.

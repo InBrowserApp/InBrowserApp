@@ -11,6 +11,8 @@ Teile die Dicke durch 1000 und dann durch λ. Das ergibt den Wärmedurchlasswide
 
 Inklusive beider Oberflächen ergibt sich ein Gesamtwiderstand von **2,87 m²·K/W** und damit **U ≈ 0,34843 W/(m²·K)**. Erhöhst du nur die Dämmstärke auf 150 mm, steigt der Widerstand auf 4,12 m²·K/W und U sinkt auf rund 0,243 W/(m²·K).
 
+Multipliziere U mit der Außenwandfläche ohne Fenster und Türen und der Temperaturdifferenz. Bei 20 m² und 20 °C Unterschied beträgt die Wärmeverlustleistung rund 139 W bzw. 97 W.
+
 ## Wann reicht die Schichtberechnung nicht aus?
 
 Die stationäre Rechnung setzt einen einzigen Wärmeweg voraus. Ständer, Befestigungen und Anschlüsse können Wärmebrücken bilden. In Luftschichten wirken auch Strahlung und Konvektion. Mit der Wärmeleitfähigkeit ruhender Luft allein überschätzt du den Widerstand. Für Dächer und Böden können andere Oberflächenwerte gelten. Beachte für Nachweise die örtlichen Bauvorschriften.

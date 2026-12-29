@@ -11,6 +11,8 @@ Divisez l’épaisseur par 1000 pour obtenir des mètres, puis par λ pour trouv
 
 Avec les deux surfaces, la résistance atteint **2,87 m²·K/W**, soit **U ≈ 0,34843 W/(m²·K)**. En portant uniquement l’épaisseur de l’isolant à 150 mm, la résistance passe à 4,12 m²·K/W et U descend à environ 0,243 W/(m²·K).
 
+Multipliez U par la surface du mur hors portes et fenêtres, puis par l’écart de température. Pour 20 m² et un écart de 20 °C, les déperditions sont respectivement d’environ 139 W et 97 W.
+
 ## Quand faut-il affiner le calcul ?
 
 Ce calcul en régime permanent suppose un seul trajet thermique. Les montants, fixations et jonctions peuvent former des ponts thermiques. Dans une lame d’air, le rayonnement et la convection interviennent aussi. La conductivité de l’air immobile seule conduit à surestimer la résistance. Les valeurs superficielles peuvent différer pour les toitures et les planchers. Pour vérifier la conformité, suivez la réglementation locale.

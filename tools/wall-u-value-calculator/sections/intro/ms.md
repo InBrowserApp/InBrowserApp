@@ -13,6 +13,8 @@ Bahagikan ketebalan dalam meter dengan kekonduksian untuk mendapatkan rintangan 
 
 R yang lebih tinggi dan U yang lebih rendah menunjukkan penebatan yang lebih baik. Ini ialah nilai R metrik. Jangan masukkan penarafan R penebat AS dalam medan kekonduksian.
 
+Darabkan U dengan luas dinding tanpa tingkap dan pintu serta perbezaan suhu. Bagi luas 20 m² dan perbezaan 20 °C, kadar kehilangan haba masing-masing ialah kira-kira 139 W dan 97 W.
+
 ## Bilakah anggaran ini berguna?
 
 Gunakannya untuk membandingkan lapisan homogen yang berterusan dalam keadaan mantap. Rangka, pengikat dan sambungan mewujudkan laluan haba lain. Rongga udara memerlukan nilai rintangan yang berasingan, dan kelembapan boleh mengubah kekonduksian. Model ini tidak membuktikan pematuhan kod atau meramalkan pemeluwapan.

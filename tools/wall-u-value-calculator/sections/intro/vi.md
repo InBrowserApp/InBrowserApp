@@ -13,6 +13,8 @@ Chia độ dày tính bằng mét cho hệ số dẫn nhiệt để tìm nhiệt
 
 R càng cao và U càng thấp thì cách nhiệt càng tốt. Đây là các giá trị R theo hệ mét. Không nhập chỉ số R cách nhiệt theo hệ Mỹ vào ô hệ số dẫn nhiệt.
 
+Nhân U với diện tích tường đã trừ cửa đi và cửa sổ, rồi nhân với chênh lệch nhiệt độ. Với diện tích 20 m² và chênh lệch 20 °C, công suất nhiệt thất thoát lần lượt khoảng 139 W và 97 W.
+
 ## Khi nào nên dùng kết quả ước tính này?
 
 Dùng để so sánh các lớp liên tục, đồng nhất trong điều kiện ổn định. Thanh khung, vật cố định và các mối nối tạo thêm đường truyền nhiệt. Lớp không khí cần giá trị nhiệt trở riêng, và độ ẩm có thể làm thay đổi hệ số dẫn nhiệt. Mô hình này không xác định sự tuân thủ quy chuẩn hay dự đoán ngưng tụ.

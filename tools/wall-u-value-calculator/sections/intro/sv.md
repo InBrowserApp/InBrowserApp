@@ -13,6 +13,8 @@ Dela tjockleken i meter med värmeledningsförmågan för att få varje skikts v
 
 Ett högre R och ett lägre U visar båda på bättre isolering. Detta är metriska R-värden. Ange inte ett amerikanskt R-värde för isolering i fältet för värmeledningsförmåga.
 
+Multiplicera U-värdet med väggytan utan fönster och dörrar och med temperaturskillnaden. Vid 20 m² och 20 °C skillnad blir värmeförlusten cirka 139 W respektive 97 W.
+
 ## När är uppskattningen användbar?
 
 Använd den för att jämföra sammanhängande, homogena skikt under stationära förhållanden. Reglar, fästdon och anslutningar skapar andra vägar för värmen. Luftspalter kräver separata motståndsvärden och fukt kan ändra värmeledningsförmågan. Modellen visar inte om byggkrav uppfylls och förutsäger inte kondens.

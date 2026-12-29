@@ -13,6 +13,8 @@ Her katmanın ısıl direncini bulmak için metre cinsinden kalınlığı iletke
 
 Daha yüksek R ve daha düşük U daha iyi yalıtımı gösterir. Bunlar metrik R değerleridir. İletkenlik alanına ABD yalıtım R derecesini girmeyin.
 
+U değerini kapı ve pencereler hariç duvar alanıyla ve sıcaklık farkıyla çarpın. 20 m² alan ve 20 °C sıcaklık farkı için ısı kaybı sırasıyla yaklaşık 139 W ve 97 W olur.
+
 ## Bu tahmin ne zaman yararlıdır?
 
 Kararlı koşullarda kesintisiz ve homojen katmanları karşılaştırmak için kullanın. Dikmeler, bağlantı elemanları ve birleşimler başka ısı geçiş yolları oluşturur. Hava boşlukları ayrı direnç değerleri gerektirir ve nem iletkenliği değiştirebilir. Bu model mevzuata uygunluğu kanıtlamaz veya yoğuşmayı tahmin etmez.

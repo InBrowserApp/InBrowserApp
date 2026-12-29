@@ -13,6 +13,8 @@ Podziel grubość w metrach przez przewodność, aby obliczyć opór cieplny ka�
 
 Wyższy R i niższy U oznaczają lepszą izolacyjność. Są to metryczne wartości R. Nie wpisuj amerykańskiej wartości R izolacji w polu przewodności.
 
+Pomnóż U przez powierzchnię ściany bez okien i drzwi oraz przez różnicę temperatur. Dla 20 m² i różnicy 20 °C straty ciepła wynoszą odpowiednio około 139 W i 97 W.
+
 ## Kiedy to oszacowanie jest przydatne?
 
 Służy do porównania ciągłych, jednorodnych warstw w warunkach ustalonych. Słupki, łączniki i połączenia tworzą inne drogi przepływu ciepła. Szczeliny powietrzne wymagają osobnych wartości oporu, a wilgoć może zmienić przewodność. Model nie potwierdza zgodności z przepisami ani nie przewiduje kondensacji.

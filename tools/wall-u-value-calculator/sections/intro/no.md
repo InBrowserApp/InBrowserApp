@@ -13,6 +13,8 @@ Del tykkelsen i meter på varmeledningsevnen for å finne varmemotstanden i hver
 
 Høyere R og lavere U betyr begge bedre isolasjon. Dette er metriske R-verdier. Ikke skriv inn en amerikansk R-verdi for isolasjon i feltet for varmeledningsevne.
 
+Gang U-verdien med veggarealet uten vinduer og dører og med temperaturforskjellen. Ved 20 m² og en forskjell på 20 °C blir varmetapet henholdsvis omtrent 139 W og 97 W.
+
 ## Når er dette overslaget nyttig?
 
 Bruk det til å sammenligne sammenhengende, homogene lag under stasjonære forhold. Stendere, festemidler og overganger gir andre varmeveier. Luftsjikt krever egne motstandsverdier, og fukt kan endre varmeledningsevnen. Modellen dokumenterer ikke at byggekrav er oppfylt, og forutsier ikke kondens.

@@ -15,6 +15,8 @@ Een hogere R en een lagere U wijzen op betere isolatie. Dit zijn metrische R-waa
 
 De **Rc-waarde** van de constructie sluit de overgangsweerstanden aan beide zijden uit. In dit voorbeeld is de som van de laagweerstanden 2,70 m²·K/W. Voor de U-waarde gebruikt u de totale weerstand van 2,87 m²·K/W.
 
+Vermenigvuldig U met het muuroppervlak zonder ramen en deuren en met het temperatuurverschil. Bij 20 m² en een verschil van 20 °C is het warmteverlies respectievelijk ongeveer 139 W en 97 W.
+
 ## Wanneer is deze schatting nuttig?
 
 Gebruik deze schatting om doorlopende homogene lagen onder stationaire omstandigheden te vergelijken. Stijlen, bevestigingen en aansluitingen vormen andere warmteroutes. Luchtspouwen vereisen afzonderlijke weerstandswaarden en vocht kan de warmtegeleiding veranderen. Dit model toont geen naleving van bouwvoorschriften aan en voorspelt geen condensatie.

@@ -11,6 +11,8 @@ Dividi lo spessore per 1000 per convertirlo in metri, poi per λ per ottenere la
 
 Con le due superfici si ottengono **2,87 m²·K/W** e **U ≈ 0,34843 W/(m²·K)**. Portando solo l’isolante a 150 mm, la resistenza sale a 4,12 m²·K/W e U scende a circa 0,243 W/(m²·K).
 
+Moltiplica U per la superficie della parete al netto di porte e finestre e per la differenza di temperatura. Con 20 m² e un salto termico di 20 °C, le dispersioni sono rispettivamente di circa 139 W e 97 W.
+
 ## Quando occorre un calcolo più dettagliato?
 
 Questa stima in regime stazionario considera un unico percorso del calore. Montanti, fissaggi e giunti possono creare ponti termici. Nelle intercapedini d’aria agiscono anche irraggiamento e convezione, quindi la sola conducibilità dell’aria ferma sovrastima la resistenza. Tetti e pavimenti possono richiedere resistenze superficiali diverse. Per le verifiche normative segui il metodo prescritto localmente.

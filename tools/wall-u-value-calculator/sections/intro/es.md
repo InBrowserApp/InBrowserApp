@@ -11,6 +11,8 @@ Divide el espesor entre 1000 para pasarlo a metros y luego entre λ para obtener
 
 Con ambas superficies, la resistencia total es **2,87 m²·K/W** y **U ≈ 0,34843 W/(m²·K)**. Si solo aumentas el aislamiento a 150 mm, la resistencia sube a 4,12 m²·K/W y U baja a unos 0,243 W/(m²·K).
 
+Multiplica U por la superficie del muro sin puertas ni ventanas y por la diferencia de temperatura. Para 20 m² y una diferencia de 20 °C, las pérdidas de calor son de unos 139 W y 97 W, respectivamente.
+
 ## ¿Cuándo hace falta un cálculo más detallado?
 
 Este cálculo en régimen estacionario considera una sola vía de paso del calor. Los montantes, anclajes y encuentros pueden crear puentes térmicos. En una cámara de aire también intervienen la radiación y la convección, por lo que usar solo la conductividad del aire en reposo sobreestima su resistencia. Las cubiertas y los suelos pueden requerir otros valores superficiales. Para justificar el cumplimiento normativo, aplica el método local.
