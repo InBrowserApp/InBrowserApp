@@ -1,0 +1,89 @@
+import { afterEach, expect, test } from "vitest"
+import { cleanup, render, fireEvent, screen } from "@testing-library/react"
+import Client from "./client"
+import m from "./messages/en.json"
+import { calculate, format, initial, example, blank } from "./core/frequency"
+
+afterEach(cleanup)
+
+test("angular frequency, cycles per second and time per cycle", () => {
+  const r = calculate("frequency", "frequency", example, initial, "en").result!
+  expect(r.angular.toNumber()).toBe(10)
+  expect(r.frequency.toNumber()).toBeCloseTo(5 / Math.PI, 14)
+  expect(r.period.toNumber()).toBeCloseTo(Math.PI / 5, 14)
+  for (const target of ["mass", "stiffness"] as const)
+    for (const given of ["period", "frequency"] as const) {
+      const back = calculate(target, given, r, initial, "en").result!
+      expect(back[target].toNumber()).toBe(Number(example[target]))
+    }
+})
+
+test("local decimal comma, fullwidth digits and alternate units", () => {
+  const r = calculate(
+    "stiffness",
+    "period",
+    { ...blank, mass: "２０００", period: "５００，０" },
+    {
+      ...initial,
+      mass: "g",
+      stiffness: "N/mm",
+      period: "ms",
+      frequency: "kHz",
+    },
+    "de"
+  ).result!
+  expect(r.frequency.toNumber()).toBe(0.002)
+  expect(r.stiffness.toNumber()).toBeCloseTo((32 * Math.PI ** 2) / 1000, 14)
+  expect(format(r.stiffness, "de")).toBe("0,3158273408")
+})
+
+test("a one-pound mass and a one-pound-force per inch spring", () => {
+  const r = calculate(
+    "frequency",
+    "frequency",
+    { ...blank, mass: "1", stiffness: "1" },
+    { ...initial, mass: "lb", stiffness: "lbf/in" },
+    "en"
+  ).result!
+  expect(r.angular.toNumber()).toBeCloseTo(Math.sqrt(9.80665 / 0.0254), 13)
+})
+
+test("preserves small frequencies and rejects invalid values", () => {
+  const run = (mass: string) =>
+    calculate("frequency", "frequency", { ...example, mass }, initial, "en")
+  expect(format(run("2e20").result!.angular, "en")).toBe("1e-9")
+  expect(run(" ").errors).toEqual({})
+  expect(run("1e101").errors.mass).toBe("range")
+  for (const n of ["1,000", "zero", "-1", "0", "1".repeat(65)]) {
+    expect(run(n).errors.mass).toBe("positive")
+    expect(run(n).result).toBeUndefined()
+  }
+})
+const change = (label: string, value: string) =>
+  fireEvent.change(screen.getByLabelText(label), { target: { value } })
+test("converts values and carries unrounded results across solve modes", () => {
+  render(<Client lang="en" messages={m} />)
+  change(m.mass + " · " + m.unit, "g")
+  expect(screen.getByDisplayValue("2000")).toBeTruthy()
+  change(m.frequency + " · " + m.unit, "kHz")
+  expect(screen.getByText("0.001591549431")).toBeTruthy()
+  change(m.solve, "mass")
+  expect(screen.getByText("2000")).toBeTruthy()
+  change(m.known, "period")
+  expect(screen.getByDisplayValue("0.6283185307")).toBeTruthy()
+  change(m.solve, "stiffness")
+  expect(screen.getByText("200")).toBeTruthy()
+  change(m.period, "0")
+  expect(screen.getByRole("alert").textContent).toBe(m.positive)
+  expect(screen.queryByText("200")).toBeNull()
+  change(m.solve, "frequency")
+  expect(screen.getByDisplayValue("2000")).toBeTruthy()
+  expect(screen.getByText(m.empty)).toBeTruthy()
+})
+test("clears and reloads the example in an RTL locale", () => {
+  render(<Client lang="ar" messages={m} />)
+  fireEvent.click(screen.getByText(m.clear))
+  expect(screen.getByText(m.empty)).toBeTruthy()
+  fireEvent.click(screen.getByText(m.example))
+  expect(screen.getByText(/rad\/s/)).toBeTruthy()
+})
