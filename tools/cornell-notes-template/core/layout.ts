@@ -8,8 +8,9 @@ export function layout({ paper, style, side }: Settings) {
   const [width, height] =
     paper === "a4" ? ([210, 297] as const) : ([215.9, 279.4] as const)
   // Fit whole 5 mm cells inside a centered frame with at least 12 mm margins.
-  const left = (width - Math.floor((width - 24) / 5) * 5) / 2
-  const top = (height - Math.floor((height - 24) / 5) * 5) / 2
+  const margin = (size: number) => (size - Math.floor((size - 24) / 5) * 5) / 2
+  const left = margin(width)
+  const top = margin(height)
   const right = width - left,
     bottom = height - top
   const start = top + 20,
@@ -27,8 +28,6 @@ export function layout({ paper, style, side }: Settings) {
     { x1: date, y1: top, x2: date, y2: start },
   ]
   const guides: Line[] = []
-  const x1 = side === "left" ? divider : left,
-    x2 = side === "left" ? right : divider
   function addRows(from: number, to: number, count: number) {
     for (let i = 1; i < count; i++) {
       const y = from + ((to - from) * i) / count
@@ -36,6 +35,8 @@ export function layout({ paper, style, side }: Settings) {
     }
   }
   if (style === "grid") {
+    const x1 = side === "left" ? divider : left
+    const x2 = side === "left" ? right : divider
     const columns = Math.round((x2 - x1) / 5)
     const rows = Math.round((end - start) / 5)
     for (let i = 1; i < columns; i++) {
