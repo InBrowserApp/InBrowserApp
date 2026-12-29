@@ -6729,6 +6729,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Rulo çim hesaplama",
+    slug: "sod-calculator",
+  },
+  {
+    category: "math",
     name: "Toprak Hesaplama",
     slug: "soil-calculator",
   },

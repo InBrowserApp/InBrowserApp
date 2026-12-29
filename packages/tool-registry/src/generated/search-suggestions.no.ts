@@ -6729,6 +6729,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Beregn ferdigplen",
+    slug: "sod-calculator",
+  },
+  {
+    category: "math",
     name: "Jordkalkulator",
     slug: "soil-calculator",
   },

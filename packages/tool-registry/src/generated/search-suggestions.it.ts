@@ -6729,6 +6729,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calcolatore di prato a rotoli",
+    slug: "sod-calculator",
+  },
+  {
+    category: "math",
     name: "Calcolatore di terriccio",
     slug: "soil-calculator",
   },

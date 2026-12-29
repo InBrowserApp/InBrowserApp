@@ -6729,6 +6729,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "घास रोल कैलकुलेटर",
+    slug: "sod-calculator",
+  },
+  {
+    category: "math",
     name: "मिट्टी कैलकुलेटर",
     slug: "soil-calculator",
   },

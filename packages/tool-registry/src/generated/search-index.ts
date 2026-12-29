@@ -175540,6 +175540,136 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "sod-calculator",
+    category: "math",
+    icon: "sprout",
+    tags: [
+      "sod calculator",
+      "turf calculator",
+      "lawn area",
+      "rolls of turf",
+      "pallets of sod",
+      "sod cost",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة لفائف العشب",
+        description:
+          "قدّر عدد لفائف العشب اللازمة للمسطح، مع إضافة سماحية للقص ومقارنة التكلفة والفائض عند شراء لفائف منفردة أو منصات كاملة.",
+      },
+      de: {
+        name: "Rollrasen-Rechner",
+        description:
+          "Berechne, wie viele Rollrasenrollen dein Rasen benötigt. Berücksichtige Verschnitt und vergleiche Kosten und Überschuss bei einzelnen Rollen oder ganzen Paletten.",
+      },
+      en: {
+        name: "Sod Calculator",
+        description:
+          "Estimate how many rolls of turf your lawn needs. Allow for cuts and compare the cost and extra sod when buying loose rolls or whole pallets.",
+      },
+      es: {
+        name: "Calculadora de césped en rollos",
+        description:
+          "Calcula cuántos rollos de césped necesita tu jardín. Añade margen para recortes y compara el coste y el sobrante al comprar rollos sueltos o palés completos.",
+      },
+      fr: {
+        name: "Calculateur de gazon en rouleaux",
+        description:
+          "Estimez le nombre de rouleaux de gazon nécessaires. Prévoyez les découpes et comparez le coût et le surplus pour des rouleaux à l’unité ou des palettes entières.",
+      },
+      he: {
+        name: "מחשבון גלילי דשא",
+        description:
+          "הערכת מספר גלילי הדשא הדרושים למדשאה, כולל תוספת לחיתוך, והשוואת העלות והעודף בקניית גלילים בודדים או משטחים שלמים.",
+      },
+      hi: {
+        name: "घास रोल कैलकुलेटर",
+        description:
+          "लॉन के लिए घास के रोल का अनुमान लगाएं। कटाई की अतिरिक्त मात्रा जोड़ें और खुले रोल तथा पूरे पैलेट की लागत और बची घास की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Gulungan Rumput",
+        description:
+          "Perkirakan jumlah gulungan rumput untuk halaman, termasuk cadangan potongan, serta bandingkan biaya dan kelebihan pembelian satuan atau per palet.",
+      },
+      it: {
+        name: "Calcolatore di prato a rotoli",
+        description:
+          "Stima quanti rotoli di prato servono. Aggiungi un margine per i tagli e confronta costo ed eccedenza acquistando rotoli singoli o pallet interi.",
+      },
+      ja: {
+        name: "芝ロール計算機",
+        description:
+          "芝生に必要な芝ロールの数を見積もります。切り余裕を加え、ばら売りとパレット単位で購入した場合の費用と余りを比較できます。",
+      },
+      ko: {
+        name: "잔디 롤 계산기",
+        description:
+          "잔디밭에 필요한 잔디 롤 수를 예상합니다. 재단 여유분을 포함하고 낱개와 팔레트 단위 구매의 비용과 남는 양을 비교합니다.",
+      },
+      ms: {
+        name: "Kalkulator Gulungan Rumput",
+        description:
+          "Anggarkan gulungan rumput yang diperlukan, termasuk lebihan potongan, dan bandingkan kos serta lebihan pembelian satuan atau satu palet penuh.",
+      },
+      nl: {
+        name: "Graszoden berekenen",
+        description:
+          "Bereken hoeveel graszoden je nodig hebt. Houd rekening met snijverlies en vergelijk kosten en overschot bij losse rollen of hele pallets.",
+      },
+      no: {
+        name: "Beregn ferdigplen",
+        description:
+          "Beregn hvor mange ruller ferdigplen du trenger. Legg til for kapp og sammenlign pris og overskudd ved kjøp av løse ruller eller hele paller.",
+      },
+      pl: {
+        name: "Kalkulator trawy z rolki",
+        description:
+          "Oszacuj liczbę rolek trawy potrzebnych na trawnik. Uwzględnij zapas na docinanie i porównaj koszt oraz nadmiar przy zakupie rolek luzem lub całych palet.",
+      },
+      pt: {
+        name: "Calculadora de relva em rolo",
+        description:
+          "Estime quantos rolos de relva precisa. Acrescente uma margem para cortes e compare o custo e a sobra de rolos avulsos ou paletes inteiras.",
+      },
+      ru: {
+        name: "Калькулятор рулонного газона",
+        description:
+          "Рассчитайте количество рулонов газона с запасом на обрезку и сравните стоимость и излишек при покупке отдельных рулонов или целых поддонов.",
+      },
+      sv: {
+        name: "Beräkna rullgräs",
+        description:
+          "Beräkna hur många rullar gräs du behöver. Lägg till marginal för spill och jämför kostnad och överskott vid köp av lösa rullar eller hela pallar.",
+      },
+      th: {
+        name: "เครื่องคำนวณหญ้าม้วน",
+        description:
+          "ประมาณจำนวนหญ้าม้วนสำหรับสนาม เผื่อการตัด และเปรียบเทียบค่าใช้จ่ายกับหญ้าที่เหลือเมื่อซื้อแยกม้วนหรือซื้อเต็มพาเลต",
+      },
+      tr: {
+        name: "Rulo çim hesaplama",
+        description:
+          "Çimleriniz için gereken rulo sayısını tahmin edin. Kesim payı ekleyin; tek tek rulo veya tam palet alımında maliyeti ve artan çimi karşılaştırın.",
+      },
+      vi: {
+        name: "Công cụ tính cuộn cỏ",
+        description:
+          "Ước tính số cuộn cỏ cho bãi cỏ, tính phần cắt hao và so sánh chi phí cùng lượng thừa khi mua lẻ hoặc mua nguyên pallet.",
+      },
+      "zh-CN": {
+        name: "草皮卷计算器",
+        description:
+          "估算草坪需要多少卷草皮。计入裁切余量，比较散卷和整托购买的费用及多余草皮。",
+      },
+      "zh-TW": {
+        name: "草皮捲計算器",
+        description:
+          "估算草坪需要多少捲草皮。計入裁切餘量，比較散捲和整棧板購買的費用及多餘草皮。",
+      },
+    },
+  },
+  {
     slug: "soil-calculator",
     category: "math",
     icon: "sprout",

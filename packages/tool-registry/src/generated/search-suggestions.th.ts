@@ -6729,6 +6729,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "เครื่องคำนวณหญ้าม้วน",
+    slug: "sod-calculator",
+  },
+  {
+    category: "math",
     name: "เครื่องคำนวณปริมาณดิน",
     slug: "soil-calculator",
   },

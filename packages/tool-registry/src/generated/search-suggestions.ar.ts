@@ -6729,6 +6729,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "حاسبة لفائف العشب",
+    slug: "sod-calculator",
+  },
+  {
+    category: "math",
     name: "حاسبة التربة",
     slug: "soil-calculator",
   },

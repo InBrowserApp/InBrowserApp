@@ -6729,6 +6729,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calculadora de césped en rollos",
+    slug: "sod-calculator",
+  },
+  {
+    category: "math",
     name: "Calculadora de tierra",
     slug: "soil-calculator",
   },

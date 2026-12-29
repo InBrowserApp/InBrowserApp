@@ -6729,6 +6729,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calculadora de relva em rolo",
+    slug: "sod-calculator",
+  },
+  {
+    category: "math",
     name: "Calculadora de terra",
     slug: "soil-calculator",
   },

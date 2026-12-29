@@ -123742,6 +123742,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "sod-calculator",
+    language: "ar",
+  },
+  {
+    slug: "sod-calculator",
+    language: "de",
+  },
+  {
+    slug: "sod-calculator",
+    language: "en",
+  },
+  {
+    slug: "sod-calculator",
+    language: "es",
+  },
+  {
+    slug: "sod-calculator",
+    language: "fr",
+  },
+  {
+    slug: "sod-calculator",
+    language: "he",
+  },
+  {
+    slug: "sod-calculator",
+    language: "hi",
+  },
+  {
+    slug: "sod-calculator",
+    language: "id",
+  },
+  {
+    slug: "sod-calculator",
+    language: "it",
+  },
+  {
+    slug: "sod-calculator",
+    language: "ja",
+  },
+  {
+    slug: "sod-calculator",
+    language: "ko",
+  },
+  {
+    slug: "sod-calculator",
+    language: "ms",
+  },
+  {
+    slug: "sod-calculator",
+    language: "nl",
+  },
+  {
+    slug: "sod-calculator",
+    language: "no",
+  },
+  {
+    slug: "sod-calculator",
+    language: "pl",
+  },
+  {
+    slug: "sod-calculator",
+    language: "pt",
+  },
+  {
+    slug: "sod-calculator",
+    language: "ru",
+  },
+  {
+    slug: "sod-calculator",
+    language: "sv",
+  },
+  {
+    slug: "sod-calculator",
+    language: "th",
+  },
+  {
+    slug: "sod-calculator",
+    language: "tr",
+  },
+  {
+    slug: "sod-calculator",
+    language: "vi",
+  },
+  {
+    slug: "sod-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "sod-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "soil-calculator",
     language: "ar",
   },
