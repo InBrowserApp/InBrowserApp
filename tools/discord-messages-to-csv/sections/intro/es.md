@@ -1,11 +1,17 @@
-## Exportar mensajes de Discord a una hoja de cálculo
+## ¿Qué mensajes de Discord puedo exportar?
 
-Solicita tus datos en **Datos y privacidad** de Discord e incluye mensajes. Descarga el ZIP del correo de Discord. La [guía de Discord](https://support.discord.com/hc/es/articles/360004957991) explica la solicitud y las carpetas. Elige el ZIP o abre el `messages.json` de un canal. Revisa la vista previa y descarga el CSV UTF-8. Los archivos se leen en el navegador; el conversor no inicia sesión en Discord ni abre enlaces de adjuntos.
+Tu [paquete de datos de Discord](https://support.discord.com/hc/es/articles/360004957991) contiene los mensajes que **enviaste tú** en conversaciones directas, chats de grupo y canales de servidores. Solicítalos en Ajustes de usuario → Datos y privacidad. Faltan las respuestas de otras personas y los mensajes que eliminaste, por lo que no se puede reconstruir la conversación completa.
 
-## Contenido de cada fila CSV
+## Combinar canales o exportar uno solo
 
-El paquete contiene tus mensajes enviados en servidores, grupos y mensajes directos, pero no los eliminados ni las respuestas ajenas. Se conservan fechas, texto y saltos de línea; los enlaces de adjuntos pueden caducar. `Messages/c123456789012345678/messages.json` proporciona el ID de canal `123456789012345678`; un JSON independiente deja ese campo vacío. Importa ambas columnas de ID como **texto** en Excel o Google Sheets para evitar redondeos. Un apóstrofo protege las celdas que comienzan con caracteres de fórmula.
+Abre el ZIP para combinar las carpetas de los canales. Solo se leen los archivos JSON con mensajes. Para un canal, extrae su archivo `messages.json` y ábrelo por separado. Los paquetes antiguos con `messages.csv` ya están en formato CSV y el conversor no los procesa.
 
-## Límites y privacidad
+Límites: 512 MiB por ZIP o en total, 32 MiB por archivo de mensajes y 500.000 mensajes.
 
-Usa el formato JSON actual; no se admiten paquetes antiguos con solo transcripciones CSV. Límites: 512 MiB por ZIP o en total, 32 MiB por archivo de mensajes y 500.000 mensajes. El CSV puede contener conversaciones privadas y enlaces. Revísalo con el [editor CSV](../csv-editor/) u [oculta columnas](../csv-column-redactor/) antes de compartirlo.
+Cada fila conserva la fecha y hora originales, el ID del mensaje, el texto y los enlaces a los adjuntos. Para un mensaje de `Messages/c123456789012345678/messages.json`, la columna `channel_id` contiene `123456789012345678`. Si abres el JSON por separado, falta la información de la carpeta y esa columna queda vacía. Los enlaces pueden caducar. El CSV los incluye sin descargar los adjuntos.
+
+## Conservar los ID largos en Excel
+
+Elige **Datos → Desde texto/CSV** y asigna el tipo **Texto** a ambas columnas de ID antes de cargar los datos. Al abrir el CSV directamente, Excel puede redondear los ID de más de 15 dígitos. El archivo UTF-8 usa comas como separadores y comillas para conservar los saltos de línea. Un apóstrofo inicial protege las celdas que podrían interpretarse como fórmulas.
+
+Filtra por canal en el [editor de CSV](../csv-editor/). Antes de compartir un extracto, revisa si hay datos privados en el texto y [elimina las columnas sensibles](../csv-column-redactor/), como la de enlaces a los adjuntos.

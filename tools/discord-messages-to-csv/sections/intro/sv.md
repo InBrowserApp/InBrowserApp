@@ -1,11 +1,17 @@
-## Exportera Discord-meddelanden till ett kalkylblad
+## Vilka Discord-meddelanden kan jag exportera?
 
-Begär dina data under **data och integritet** i Discord och inkludera meddelanden. Ladda ner ZIP-filen från Discords mejl. [Discords guide](https://support.discord.com/hc/sv/articles/360004957991) förklarar begäran och mapparna. Välj ZIP-filen eller öppna en kanals `messages.json`. Kontrollera förhandsvisningen och ladda ner CSV i UTF-8. Filerna läses i webbläsaren; konverteraren loggar inte in på Discord och öppnar inte bilagelänkar.
+Ditt [Discord-datapaket](https://support.discord.com/hc/sv/articles/360004957991) innehåller meddelanden som **du själv har skickat** i direktmeddelanden, gruppchattar och serverkanaler. Begär dem under Användarinställningar → Data och integritet. Andras svar och meddelanden som du har raderat saknas, så hela konversationen går inte att återskapa.
 
-## Innehållet i varje CSV-rad
+## Slå ihop kanaler eller exportera en enda
 
-Paketet innehåller dina skickade meddelanden i servrar, grupper och direktmeddelanden, men inte raderade meddelanden eller andras svar. Tidsstämplar, text och radbrytningar bevaras; bilagelänkar kan upphöra att gälla. `Messages/c123456789012345678/messages.json` ger kanal-ID `123456789012345678`; en fristående JSON-fil ger ett tomt fält. Importera båda ID-kolumnerna som **text** i Excel eller Google Sheets för att undvika avrundning. En apostrof skyddar celler som börjar med formeltecken.
+Öppna ZIP-filen för att slå ihop kanalmapparna. Bara JSON-filer med meddelanden läses. För en enskild kanal packar du upp `messages.json` i kanalmappen och öppnar filen separat. Äldre paket med `messages.csv` innehåller redan CSV-filer och behandlas inte.
 
-## Gränser och integritet
+Gränser: 512 MiB per ZIP eller totalt, 32 MiB per meddelandefil och 500 000 meddelanden.
 
-Använd aktuellt JSON-format; äldre paket med enbart CSV-transkript stöds inte. Gränser: 512 MiB per ZIP eller totalt, 32 MiB per meddelandefil och 500 000 meddelanden. CSV-filen kan innehålla privata samtal och länkar. Granska den i [CSV-redigeraren](../csv-editor/) eller [maskera kolumner](../csv-column-redactor/) före delning.
+Varje rad behåller den ursprungliga tidsstämpeln, meddelandets ID, texten och länkarna till bilagor. För ett meddelande i `Messages/c123456789012345678/messages.json` får kolumnen `channel_id` värdet `123456789012345678`. En fristående JSON-fil saknar mappnamn, så kolumnen blir tom. Länkarna kan upphöra att gälla. De sparas i CSV-filen utan att bilagorna hämtas.
+
+## Behåll långa ID:n i Excel
+
+Välj **Data → Från text/CSV** och ange **Text** för båda ID-kolumnerna före inläsningen. Om du öppnar CSV-filen direkt kan Excel avrunda ID:n med fler än 15 siffror. UTF-8-filen använder kommatecken som avgränsare och citattecken för att bevara radbrytningar. En inledande apostrof skyddar celler som kan tolkas som formler.
+
+Filtrera efter kanal i [CSV-redigeraren](../csv-editor/). Kontrollera att texten inte innehåller privata uppgifter och [ta bort känsliga kolumner](../csv-column-redactor/) som länkar till bilagor innan du delar ett utdrag.

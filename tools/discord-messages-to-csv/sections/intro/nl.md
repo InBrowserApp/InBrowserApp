@@ -1,11 +1,17 @@
-## Discord-berichten naar een spreadsheet exporteren
+## Welke Discord-berichten kan ik exporteren?
 
-Vraag je gegevens aan via **Gegevens en privacy** in Discord en neem berichten op. Download de ZIP uit de e-mail van Discord. De [Discord-handleiding](https://support.discord.com/hc/nl/articles/360004957991) legt de aanvraag en mappen uit. Kies de ZIP of open de `messages.json` van een kanaal. Controleer het voorbeeld en download de UTF-8-CSV. Bestanden worden in de browser gelezen; de converter meldt zich niet aan bij Discord en opent geen bijlagelinks.
+Je [Discord-gegevenspakket](https://support.discord.com/hc/nl/articles/360004957991) bevat berichten die **je zelf hebt verzonden** in privégesprekken, groepschats en serverkanalen. Vraag ze aan via Gebruikersinstellingen → Data en privacy. Antwoorden van anderen en berichten die je hebt verwijderd ontbreken, dus je kunt het volledige gesprek niet reconstrueren.
 
-## Inhoud van elke CSV-rij
+## Kanalen samenvoegen of één kanaal exporteren
 
-Het pakket bevat je verzonden berichten in servers, groepen en privégesprekken, maar geen verwijderde berichten of antwoorden van anderen. Tijdstempels, tekst en regeleinden blijven behouden; bijlagelinks kunnen verlopen. `Messages/c123456789012345678/messages.json` geeft kanaal-ID `123456789012345678`; bij een losse JSON blijft dit veld leeg. Importeer beide ID-kolommen als **tekst** in Excel of Google Sheets om afronding te voorkomen. Een apostrof beschermt cellen die met formuletekens beginnen.
+Open het ZIP-bestand om de kanaalmappen samen te voegen. Alleen de JSON-bestanden met berichten worden gelezen. Pak voor één kanaal het bijbehorende bestand `messages.json` uit en open dat apart. Oudere pakketten met `messages.csv` bevatten al CSV-bestanden en worden niet verwerkt.
 
-## Limieten en privacy
+Limieten: 512 MiB per ZIP of totaal, 32 MiB per berichtenbestand en 500.000 berichten.
 
-Gebruik het huidige JSON-formaat; oude pakketten met alleen CSV-transcripten worden niet ondersteund. Limieten: 512 MiB per ZIP of totaal, 32 MiB per berichtenbestand en 500.000 berichten. De CSV kan privégesprekken en links bevatten. Controleer hem met de [CSV-editor](../csv-editor/) of [scherm kolommen af](../csv-column-redactor/) voordat je hem deelt.
+Elke rij bevat de oorspronkelijke tijdstempel, het bericht-ID, de tekst en links naar bijlagen. Voor een bericht in `Messages/c123456789012345678/messages.json` staat `123456789012345678` in de kolom `channel_id`. Een los JSON-bestand mist de mapnaam, dus die kolom blijft leeg. De links kunnen verlopen. Het CSV-bestand neemt ze op zonder de bijlagen te downloaden.
+
+## Lange ID’s behouden in Excel
+
+Kies **Gegevens → Van tekst/CSV** en stel beide ID-kolommen vóór het laden in op **Tekst**. Als je de CSV rechtstreeks opent, kan Excel ID’s van meer dan 15 cijfers afronden. Het UTF-8-bestand gebruikt komma’s als scheidingstekens en aanhalingstekens om regeleinden binnen berichten te behouden. Een apostrof vooraan beschermt cellen die als formule kunnen worden gelezen.
+
+Filter op kanaal in de [CSV-editor](../csv-editor/). Controleer de tekst op privégegevens en [verwijder gevoelige kolommen](../csv-column-redactor/) zoals de links naar bijlagen voordat je een fragment deelt.

@@ -1,11 +1,17 @@
-## Exporter vos messages Discord vers un tableur
+## Quels messages Discord puis-je exporter ?
 
-Demandez vos données dans **Données et confidentialité** sur Discord en incluant les messages. Téléchargez le ZIP depuis le courriel de Discord. Le [guide Discord](https://support.discord.com/hc/fr/articles/360004957991) explique la demande et les dossiers. Choisissez le ZIP ou ouvrez le `messages.json` d’un salon. Vérifiez l’aperçu et téléchargez le CSV UTF-8. Les fichiers sont lus dans le navigateur ; le convertisseur ne se connecte pas à Discord et n’ouvre pas les liens des pièces jointes.
+Votre [pack de données Discord](https://support.discord.com/hc/fr/articles/360004957991) contient les messages que **vous avez envoyés** en privé, dans les discussions de groupe et dans les salons des serveurs. Demandez-les dans Paramètres utilisateur → Données et confidentialité. Les réponses des autres et les messages que vous avez supprimés sont absents. La conversation ne peut donc pas être reconstituée.
 
-## Contenu de chaque ligne CSV
+## Regrouper les salons ou en exporter un seul
 
-Le pack contient vos messages envoyés sur les serveurs, dans les groupes et en privé, mais pas les messages supprimés ni les réponses des autres. Les dates, textes et retours à la ligne sont conservés ; les liens des pièces jointes peuvent expirer. `Messages/c123456789012345678/messages.json` fournit l’ID de salon `123456789012345678` ; un JSON isolé laisse ce champ vide. Importez les deux colonnes d’ID comme **texte** dans Excel ou Google Sheets pour éviter les arrondis. Une apostrophe protège les cellules commençant par des caractères de formule.
+Ouvrez le ZIP pour regrouper les dossiers des salons. Seuls les fichiers JSON de messages sont lus. Pour un seul salon, extrayez son fichier `messages.json` et ouvrez-le séparément. Les anciens packs contenant `messages.csv` fournissent déjà des fichiers CSV que cet outil ne traite pas.
 
-## Limites et confidentialité
+Limites : 512 MiB par ZIP ou au total, 32 MiB par fichier de messages et 500 000 messages.
 
-Utilisez le format JSON actuel ; les anciens packs ne contenant que des transcriptions CSV ne sont pas pris en charge. Limites : 512 MiB par ZIP ou au total, 32 MiB par fichier de messages et 500 000 messages. Le CSV peut contenir des conversations privées et des liens. Vérifiez-le dans l’[éditeur CSV](../csv-editor/) ou [masquez des colonnes](../csv-column-redactor/) avant de le partager.
+Chaque ligne conserve l’horodatage d’origine, l’identifiant du message, le texte et les liens vers les pièces jointes. Pour un message de `Messages/c123456789012345678/messages.json`, la colonne `channel_id` contient `123456789012345678`. Avec un JSON seul, le nom du dossier manque et la colonne reste vide. Les liens peuvent expirer. Le CSV les conserve sans télécharger les pièces jointes.
+
+## Préserver les identifiants longs dans Excel
+
+Choisissez **Données → À partir d’un fichier texte/CSV** et définissez les deux colonnes d’identifiants au format **Texte** avant le chargement. Ouvrir directement le CSV risque d’arrondir les identifiants de plus de 15 chiffres. Le fichier UTF-8 utilise des virgules comme séparateurs et des guillemets pour conserver les sauts de ligne. Une apostrophe initiale protège les cellules susceptibles d’être interprétées comme des formules.
+
+Filtrez par salon dans l’[éditeur CSV](../csv-editor/). Avant de partager un extrait, vérifiez que le texte ne révèle rien de privé et [supprimez les colonnes sensibles](../csv-column-redactor/) comme celle des liens vers les pièces jointes.

@@ -1,17 +1,17 @@
-## Xuất tin nhắn Discord sang bảng tính
+## Tôi có thể xuất những tin nhắn Discord nào?
 
-Trong phần **Dữ liệu và quyền riêng tư** của Discord, yêu cầu dữ liệu và chọn bao gồm Tin nhắn. Khi nhận được email từ Discord, tải tệp ZIP xuống. [Hướng dẫn gói dữ liệu Discord](https://support.discord.com/hc/vi/articles/360004957991) giải thích cách yêu cầu và cấu trúc thư mục.
+[Gói dữ liệu Discord](https://support.discord.com/hc/vi/articles/360004957991) chứa tin nhắn **do chính bạn gửi** trong cuộc trò chuyện riêng, nhóm và các kênh trên máy chủ. Hãy yêu cầu bản sao tin nhắn trong Cài đặt người dùng → Dữ liệu & Bảo mật. Gói này không có phản hồi của người khác hoặc tin nhắn bạn đã xóa, nên không thể khôi phục toàn bộ cuộc trò chuyện.
 
-Chọn ZIP để gộp các kênh, hoặc giải nén `messages.json` của một kênh và mở tại đây. Kiểm tra bản xem trước rồi tải CSV UTF-8. Công cụ đọc tệp trong trình duyệt, không đăng nhập Discord hay mở liên kết tệp đính kèm.
+## Gộp nhiều kênh hoặc chỉ xuất một kênh
 
-## Nội dung mỗi hàng CSV
+Mở ZIP để gộp các thư mục kênh. Công cụ chỉ đọc các tệp JSON chứa tin nhắn. Để xuất riêng một kênh, hãy giải nén `messages.json` từ thư mục kênh đó rồi mở riêng tệp này. Các gói cũ có `messages.csv` đã chứa tệp CSV nên công cụ không xử lý.
 
-Gói dữ liệu gồm tin bạn đã gửi trong máy chủ, nhóm chat và tin nhắn trực tiếp. Bạn không thể khôi phục tin đã xóa hoặc xem câu trả lời của người khác. Công cụ giữ nguyên thời gian và nội dung, kể cả xuống dòng. Liên kết tệp đính kèm chỉ là văn bản và có thể hết hạn.
+Giới hạn là 512 MiB mỗi ZIP, 32 MiB mỗi tệp tin nhắn, tổng 512 MiB tệp tin nhắn và 500.000 tin.
 
-Ví dụ, `Messages/c123456789012345678/messages.json` có ID kênh `123456789012345678`. JSON riêng lẻ không có thông tin thư mục nên cột ID kênh để trống. Nhập cả hai cột ID dưới dạng **văn bản** trong Excel hoặc Google Sheets để tránh làm tròn. Ô bắt đầu bằng ký tự công thức được thêm dấu nháy đơn bảo vệ.
+Mỗi hàng giữ nguyên thời gian gửi, ID tin nhắn, nội dung và liên kết đến tệp đính kèm. Ví dụ, tin nhắn trong `Messages/c123456789012345678/messages.json` có giá trị `123456789012345678` ở cột `channel_id`. Nếu mở riêng tệp JSON, cột này để trống vì không có thông tin thư mục. Liên kết có thể hết hạn. CSV chỉ lưu liên kết mà không tải tệp đính kèm.
 
-## Giới hạn và quyền riêng tư
+## Giữ nguyên ID dài trong Excel
 
-Hãy dùng định dạng JSON hiện tại. Các gói cũ chỉ có bản ghi CSV không được hỗ trợ. Giới hạn là 512 MiB mỗi ZIP, 32 MiB mỗi tệp tin nhắn, tổng 512 MiB tệp tin nhắn và 500.000 tin.
+Chọn **Dữ liệu → Từ Văn bản/CSV** rồi đặt cả hai cột ID thành **Văn bản** trước khi tải dữ liệu. Khi mở CSV trực tiếp, Excel có thể làm tròn ID dài hơn 15 chữ số. Tệp UTF-8 dùng dấu phẩy để phân tách các trường và dấu nháy kép để giữ ngắt dòng trong tin nhắn. Ô có thể bị hiểu là công thức sẽ được thêm dấu nháy đơn ở đầu.
 
-CSV có thể chứa hội thoại riêng tư và liên kết. Hãy kiểm tra bằng [trình sửa CSV](../csv-editor/) hoặc [ẩn cột](../csv-column-redactor/) trước khi chia sẻ.
+Lọc theo kênh trong [trình chỉnh sửa CSV](../csv-editor/). Trước khi chia sẻ một đoạn, hãy kiểm tra thông tin riêng tư trong nội dung và [xóa các cột nhạy cảm](../csv-column-redactor/) như liên kết đến tệp đính kèm.

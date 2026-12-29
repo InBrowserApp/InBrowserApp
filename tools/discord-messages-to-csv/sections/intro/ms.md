@@ -1,17 +1,17 @@
-## Eksport mesej Discord ke hamparan
+## Mesej Discord manakah yang boleh saya eksport?
 
-Minta data dalam tetapan **Data & Privasi** Discord dan sertakan Mesej. Muat turun ZIP daripada e-mel Discord apabila tiba. [Panduan pakej data Discord](https://support.discord.com/hc/en-us/articles/360004957991) menerangkan permintaan dan struktur folder.
+[Pakej data Discord](https://support.discord.com/hc/en-us/articles/360004957991-Your-Discord-Data-Package) mengandungi mesej yang **anda sendiri hantar** dalam mesej langsung, sembang kumpulan dan saluran pelayan. Minta salinan di Tetapan Pengguna → Data & Privasi. Arkib tidak menyertakan balasan orang lain atau mesej yang anda padam, jadi perbualan penuh tidak dapat dibina semula.
 
-Pilih ZIP untuk menggabungkan saluran, atau ekstrak `messages.json` satu saluran dan buka di sini. Semak pratonton, kemudian muat turun CSV UTF-8. Penukar membaca fail dalam pelayar ini tanpa log masuk ke Discord atau membuka pautan lampiran.
+## Gabungkan saluran atau eksport satu saluran
 
-## Kandungan setiap baris CSV
+Buka ZIP untuk menggabungkan folder saluran. Hanya fail JSON yang mengandungi mesej dibaca. Untuk satu saluran, ekstrak `messages.json` daripada foldernya dan buka fail itu sahaja. Pakej lama dengan `messages.csv` sudah mengandungi fail CSV dan tidak diproses oleh alat ini.
 
-Pakej mengandungi mesej yang anda hantar dalam pelayan, sembang kumpulan dan mesej langsung. Mesej yang dipadam tidak dapat dipulihkan dan balasan orang lain tidak disertakan. Cap masa dan teks asal termasuk pemisah baris dikekalkan. Pautan lampiran hanyalah teks dan mungkin tamat tempoh.
+Hadnya ialah 512 MiB setiap ZIP, 32 MiB setiap fail mesej, jumlah 512 MiB fail mesej dan 500,000 mesej.
 
-Contohnya, `Messages/c123456789012345678/messages.json` mempunyai ID saluran `123456789012345678`. JSON berasingan tiada konteks folder, jadi ID saluran kosong. Import kedua-dua lajur ID sebagai **teks** dalam Excel atau Google Sheets untuk mengelakkan pembundaran. Sel yang bermula dengan aksara formula ditambah apostrof pelindung.
+Setiap baris mengekalkan masa penghantaran asal, ID mesej, teks dan pautan lampiran. Contohnya, mesej dalam `Messages/c123456789012345678/messages.json` mempunyai nilai `123456789012345678` dalam lajur `channel_id`. Fail JSON yang dibuka secara berasingan tiada maklumat folder, jadi lajur ini kosong. Pautan boleh tamat tempoh. CSV menyimpan pautan tanpa memuat turun lampiran.
 
-## Had dan privasi
+## Kekalkan ID panjang dalam Excel
 
-Gunakan format JSON semasa. Pakej lama yang hanya mengandungi transkrip CSV tidak disokong. Hadnya ialah 512 MiB setiap ZIP, 32 MiB setiap fail mesej, jumlah 512 MiB fail mesej dan 500,000 mesej.
+Pilih **Data → From Text/CSV** dan tetapkan kedua-dua lajur ID kepada **Text** sebelum memuatkan data. Membuka CSV secara terus boleh menyebabkan Excel membundarkan ID yang melebihi 15 digit. Fail UTF-8 menggunakan koma sebagai pemisah dan tanda petik untuk mengekalkan pemisah baris dalam mesej. Apostrof di awal sel menghalang kandungannya daripada ditafsirkan sebagai formula.
 
-CSV mungkin mengandungi perbualan dan pautan peribadi. Semak dengan [editor CSV](../csv-editor/) atau [sunting keluar lajur](../csv-column-redactor/) sebelum berkongsi.
+Tapis mengikut saluran dalam [editor CSV](../csv-editor/). Sebelum berkongsi petikan, semak jika teks mengandungi maklumat peribadi dan [alih keluar lajur sensitif](../csv-column-redactor/) seperti pautan lampiran.

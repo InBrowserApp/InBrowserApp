@@ -1,11 +1,17 @@
-## Eksport wiadomości Discord do arkusza
+## Które wiadomości z Discorda mogę wyeksportować?
 
-Poproś o dane w ustawieniach Discorda **Dane i prywatność**, uwzględniając wiadomości. Pobierz ZIP z e-maila od Discorda. [Przewodnik Discorda](https://support.discord.com/hc/pl/articles/360004957991) opisuje prośbę i foldery. Wybierz ZIP lub otwórz `messages.json` kanału. Sprawdź podgląd i pobierz CSV UTF-8. Pliki są odczytywane w przeglądarce; konwerter nie loguje się do Discorda ani nie otwiera linków do załączników.
+[Pakiet danych Discorda](https://support.discord.com/hc/pl/articles/360004957991) zawiera wiadomości **wysłane przez Ciebie** w rozmowach prywatnych, czatach grupowych i kanałach serwerów. Poproś o nie w sekcji Ustawienia użytkownika → Dane i prywatność. Brakuje odpowiedzi innych osób i usuniętych przez Ciebie wiadomości, więc nie da się odtworzyć całej rozmowy.
 
-## Zawartość każdego wiersza CSV
+## Łączenie kanałów lub eksport jednego kanału
 
-Pakiet zawiera Twoje wiadomości wysłane na serwerach, w grupach i prywatnie, ale nie usunięte wiadomości ani odpowiedzi innych osób. Daty, tekst i podziały wierszy są zachowane; linki do załączników mogą wygasnąć. `Messages/c123456789012345678/messages.json` podaje ID kanału `123456789012345678`; osobny JSON pozostawia to pole puste. Importuj obie kolumny ID jako **tekst** w Excelu lub Google Sheets, aby uniknąć zaokrągleń. Apostrof chroni komórki zaczynające się od znaków formuły.
+Otwórz ZIP, aby połączyć dane z folderów kanałów. Narzędzie odczytuje tylko pliki JSON z wiadomościami. Aby wybrać jeden kanał, wypakuj z jego folderu plik `messages.json` i otwórz go osobno. Starsze pakiety z `messages.csv` zawierają już pliki CSV i nie są obsługiwane.
 
-## Limity i prywatność
+Limity: 512 MiB na ZIP lub łącznie, 32 MiB na plik wiadomości i 500 000 wiadomości.
 
-Użyj aktualnego formatu JSON; stare pakiety zawierające tylko transkrypcje CSV nie są obsługiwane. Limity: 512 MiB na ZIP lub łącznie, 32 MiB na plik wiadomości i 500 000 wiadomości. CSV może zawierać prywatne rozmowy i linki. Sprawdź go w [edytorze CSV](../csv-editor/) lub [ukryj kolumny](../csv-column-redactor/) przed udostępnieniem.
+Każdy wiersz zachowuje oryginalny znacznik czasu, identyfikator wiadomości, treść i linki do załączników. Dla wiadomości z `Messages/c123456789012345678/messages.json` kolumna `channel_id` zawiera `123456789012345678`. Sam plik JSON nie zawiera nazwy folderu, więc kolumna pozostaje pusta. Linki mogą wygasnąć. Konwerter zapisuje je bez pobierania załączników.
+
+## Jak zachować długie identyfikatory w Excelu?
+
+Wybierz **Dane → Z tekstu/CSV** i przed załadowaniem ustaw typ **Tekst** dla obu kolumn z identyfikatorami. Przy bezpośrednim otwieraniu CSV Excel może zaokrąglić identyfikatory dłuższe niż 15 cyfr. Plik UTF-8 używa przecinków jako separatorów i cudzysłowów, aby zachować podziały wiersza. Początkowy apostrof chroni komórki, które mogłyby zostać odczytane jako formuły.
+
+Filtruj według kanału w [edytorze CSV](../csv-editor/). Zanim udostępnisz fragment, sprawdź tekst pod kątem prywatnych informacji i [usuń kolumny z danymi wrażliwymi](../csv-column-redactor/), np. linki do załączników.

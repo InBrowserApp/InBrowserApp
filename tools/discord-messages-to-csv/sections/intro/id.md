@@ -1,17 +1,17 @@
-## Mengekspor pesan Discord ke spreadsheet
+## Pesan Discord apa saja yang bisa saya ekspor?
 
-Minta data di pengaturan **Data & Privasi** Discord dan sertakan Pesan. Unduh ZIP dari email Discord saat tiba. [Panduan paket data Discord](https://support.discord.com/hc/en-us/articles/360004957991) menjelaskan permintaan dan struktur folder.
+[Paket data Discord](https://support.discord.com/hc/en-us/articles/360004957991-Your-Discord-Data-Package) berisi pesan yang **Anda kirim sendiri** dalam pesan langsung, obrolan grup, dan saluran server. Minta salinannya di Pengaturan Pengguna → Data & Privasi. Arsip tidak memuat balasan orang lain atau pesan yang Anda hapus sehingga tidak bisa memulihkan percakapan lengkap.
 
-Pilih ZIP untuk menggabungkan kanal, atau ekstrak `messages.json` satu kanal dan buka di sini. Periksa pratinjau lalu unduh CSV UTF-8. Konverter membaca file di browser ini, tanpa masuk ke Discord atau membuka tautan lampiran.
+## Menggabungkan saluran atau mengekspor satu saluran
 
-## Isi setiap baris CSV
+Buka ZIP untuk menggabungkan folder saluran. Hanya file JSON berisi pesan yang dibaca. Untuk satu saluran, ekstrak `messages.json` dari foldernya dan buka secara terpisah. Paket lama dengan `messages.csv` sudah berisi file CSV sehingga tidak diproses oleh alat ini.
 
-Paket memuat pesan yang Anda kirim di server, obrolan grup, dan pesan langsung. Pesan yang dihapus tidak dapat dipulihkan dan balasan orang lain tidak tersedia. Waktu dan teks asli, termasuk baris baru, dipertahankan. Tautan lampiran hanya berupa teks dan dapat kedaluwarsa.
+Batasnya 512 MiB per ZIP, 32 MiB per file pesan, total 512 MiB file pesan, dan 500.000 pesan.
 
-Contohnya, `Messages/c123456789012345678/messages.json` memiliki ID kanal `123456789012345678`. JSON terpisah tidak memiliki konteks folder sehingga ID kanal kosong. Impor kedua kolom ID sebagai **teks** di Excel atau Google Sheets agar tidak dibulatkan. Sel yang diawali karakter rumus diberi apostrof pelindung.
+Setiap baris menyimpan waktu pengiriman asli, ID pesan, teks, dan tautan lampiran. Misalnya, pesan dalam `Messages/c123456789012345678/messages.json` memiliki nilai `123456789012345678` di kolom `channel_id`. Jika Anda membuka JSON saja, informasi folder tidak tersedia sehingga kolom ini kosong. Tautan bisa kedaluwarsa. CSV menyimpan tautan tanpa mengunduh lampiran.
 
-## Batas dan privasi
+## Menjaga keutuhan ID panjang di Excel
 
-Gunakan format JSON saat ini. Paket lama yang hanya berisi transkrip CSV tidak didukung. Batasnya 512 MiB per ZIP, 32 MiB per file pesan, total 512 MiB file pesan, dan 500.000 pesan.
+Pilih **Data → Dari Teks/CSV** dan atur kedua kolom ID ke **Teks** sebelum memuat data. Jika CSV dibuka langsung, Excel bisa membulatkan ID yang lebih panjang dari 15 digit. File UTF-8 menggunakan koma sebagai pemisah dan tanda kutip untuk mempertahankan pergantian baris dalam pesan. Apostrof ditambahkan di awal sel yang dapat dibaca sebagai rumus.
 
-CSV dapat berisi percakapan dan tautan pribadi. Periksa dengan [editor CSV](../csv-editor/) atau [samarkan kolom](../csv-column-redactor/) sebelum membagikannya.
+Filter menurut saluran di [editor CSV](../csv-editor/). Sebelum membagikan cuplikan, periksa apakah teks berisi informasi pribadi dan [hapus kolom sensitif](../csv-column-redactor/) seperti tautan lampiran.
