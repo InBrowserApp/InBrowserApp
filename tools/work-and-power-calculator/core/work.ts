@@ -33,7 +33,8 @@ export function calculate(
       .trim()
       .replace(/[０-９．，＋－]/g, (c) => c.normalize("NFKC"))
     const options = { allowGrouping: false }
-    let parsed = parseDecimalText(text, lang, options)
+    let locale = lang
+    let parsed = parseDecimalText(text, locale, options)
     // Accept a pasted decimal point unless it could be a local thousands separator.
     if (
       parsed.kind === "invalid" &&
@@ -42,12 +43,14 @@ export function calculate(
         /^[+-]?[1-9]\d{0,2}\.\d{3}$/.test(text) &&
         parseDecimalText(text, lang).kind === "valid"
       )
-    )
-      parsed = parseDecimalText(text, "en", options)
+    ) {
+      locale = "en"
+      parsed = parseDecimalText(text, locale, options)
+    }
     if (parsed.kind === "empty") continue
     if (
       parsed.kind === "invalid" &&
-      parseDecimalText(text, lang, { ...options, allowOutOfRange: true })
+      parseDecimalText(text, locale, { ...options, allowOutOfRange: true })
         .kind === "valid"
     ) {
       errors[key] = "range"
