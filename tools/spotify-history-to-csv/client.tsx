@@ -35,33 +35,23 @@ export default function SpotifyHistoryToCsv({
   }
   function sample() {
     button.current?.focus()
-    open([
-      new File(
-        [
-          JSON.stringify([
-            {
-              endTime: "2026-01-10 08:15",
-              trackName: "Early Light",
-              artistName: "Glass Harbor",
-              msPlayed: 184000,
-            },
-            {
-              endTime: "2026-01-10 08:39",
-              episodeName: "Inside a Glacier",
-              podcastName: "Field Notes",
-              msPlayed: 1320000,
-            },
-            {
-              endTime: "2026-01-10 08:39",
-              trackName: "Early Light",
-              artistName: "Glass Harbor",
-              msPlayed: 0,
-            },
-          ]),
-        ],
-        "StreamingHistory.json"
-      ),
-    ])
+    const track = {
+      endTime: "2026-01-10 08:15",
+      trackName: "Early Light",
+      artistName: "Glass Harbor",
+      msPlayed: 184000,
+    }
+    const rows = [
+      track,
+      {
+        endTime: "2026-01-10 08:39",
+        episodeName: "Inside a Glacier",
+        podcastName: "Field Notes",
+        msPlayed: 1320000,
+      },
+      { ...track, endTime: "2026-01-10 08:39", msPlayed: 0 },
+    ]
+    open([new File([JSON.stringify(rows)], "StreamingHistory.json")])
   }
   const data = result && "preview" in result ? result : undefined
   const headers = [m.time, m.title, m.creator, m.duration]
