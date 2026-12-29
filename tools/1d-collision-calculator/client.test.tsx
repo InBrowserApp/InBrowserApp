@@ -41,3 +41,16 @@ it("withholds results for a widening gap and isolates signed RTL results", () =>
     "ltr"
   )
 })
+
+it("keeps small rebounds and energy differences visible", () => {
+  render(<CollisionCalculator lang="en" messages={m} />)
+  fireEvent.change(screen.getByRole("combobox"), {
+    target: { value: "custom" },
+  })
+  const coefficient = screen.getByLabelText(m.e)
+  fireEvent.change(coefficient, { target: { value: "0.00000000001" } })
+  expect(screen.getByText("1.99999999999 m/s")).toBeTruthy()
+  expect(screen.getByText("2.00000000002 m/s")).toBeTruthy()
+  fireEvent.change(coefficient, { target: { value: "0.99999999999" } })
+  expect(screen.getByText("8.99999999994 J")).toBeTruthy()
+})

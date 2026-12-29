@@ -43,11 +43,24 @@ export default function CollisionCalculator({
     ([key, v]) => (key === "e" && mode !== "custom") || !v.trim()
   )
   const { errors, apart, result } = calculate(input, mode, lang)
+  // Avoid showing a rebound as sticking or identical energies next to a loss.
+  const closeSpeeds =
+    result &&
+    !result.v1.eq(result.v2) &&
+    result.v1.toSD(10).eq(result.v2.toSD(10))
+  const closeEnergies =
+    result &&
+    !result.lost.isZero() &&
+    result.before.toSD(10).eq(result.after.toSD(10))
   const rows = (Object.keys(units) as Metric[]).map((key) => {
     const v = result?.[key]
     if (!v) return { key, text: "" }
     const text = new Intl.NumberFormat(lang, {
-      maximumSignificantDigits: 10,
+      maximumSignificantDigits:
+        ((key === "v1" || key === "v2") && closeSpeeds) ||
+        ((key === "before" || key === "after") && closeEnergies)
+          ? 21
+          : 10,
       useGrouping: false,
       notation: v.e >= 10 || v.e < -5 ? "scientific" : "standard",
     }).format(v.toFixed() as `${number}`)
