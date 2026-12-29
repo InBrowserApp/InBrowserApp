@@ -18,5 +18,6 @@
   "reset": "Herstellen",
   "copy": "Resultaten kopiëren",
   "copied": "Gekopieerd",
-  "failed": "Kopiëren mislukt"
+  "failed": "Kopiëren mislukt",
+  "range": "Getal buiten bereik. Pas de waarde of de exponent aan."
 }

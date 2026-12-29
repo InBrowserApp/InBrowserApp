@@ -18,5 +18,6 @@
   "reset": "Sıfırla",
   "copy": "Sonuçları kopyala",
   "copied": "Kopyalandı",
-  "failed": "Kopyalama başarısız"
+  "failed": "Kopyalama başarısız",
+  "range": "Sayı aralık dışında. Değeri veya üssü değiştirin."
 }

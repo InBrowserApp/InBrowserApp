@@ -18,5 +18,6 @@
   "reset": "Đặt lại",
   "copy": "Sao chép kết quả",
   "copied": "Đã sao chép",
-  "failed": "Sao chép thất bại"
+  "failed": "Sao chép thất bại",
+  "range": "Số nằm ngoài phạm vi cho phép. Hãy điều chỉnh giá trị hoặc số mũ."
 }

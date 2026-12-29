@@ -18,5 +18,6 @@
   "reset": "Réinitialiser",
   "copy": "Copier les résultats",
   "copied": "Copié",
-  "failed": "Échec de la copie"
+  "failed": "Échec de la copie",
+  "range": "Nombre hors limites. Modifiez la valeur ou l’exposant."
 }

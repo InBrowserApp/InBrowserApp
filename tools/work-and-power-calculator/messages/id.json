@@ -18,5 +18,6 @@
   "reset": "Reset",
   "copy": "Salin hasil",
   "copied": "Tersalin",
-  "failed": "Gagal menyalin"
+  "failed": "Gagal menyalin",
+  "range": "Angka di luar rentang. Sesuaikan nilai atau eksponennya."
 }

@@ -18,5 +18,6 @@
   "reset": "Set semula",
   "copy": "Salin hasil",
   "copied": "Disalin",
-  "failed": "Gagal menyalin"
+  "failed": "Gagal menyalin",
+  "range": "Nombor di luar julat. Laraskan nilai atau eksponen."
 }

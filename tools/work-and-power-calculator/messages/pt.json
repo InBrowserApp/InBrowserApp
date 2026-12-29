@@ -18,5 +18,6 @@
   "reset": "Redefinir",
   "copy": "Copiar resultados",
   "copied": "Copiado",
-  "failed": "Falha ao copiar"
+  "failed": "Falha ao copiar",
+  "range": "Número fora do intervalo. Ajuste o valor ou o expoente."
 }

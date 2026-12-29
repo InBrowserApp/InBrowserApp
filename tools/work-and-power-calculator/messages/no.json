@@ -18,5 +18,6 @@
   "reset": "Tilbakestill",
   "copy": "Kopier resultater",
   "copied": "Kopiert",
-  "failed": "Kopiering mislyktes"
+  "failed": "Kopiering mislyktes",
+  "range": "Tallet er utenfor området. Juster verdien eller eksponenten."
 }

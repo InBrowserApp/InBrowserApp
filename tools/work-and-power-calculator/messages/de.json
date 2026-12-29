@@ -18,5 +18,6 @@
   "reset": "Zurücksetzen",
   "copy": "Ergebnisse kopieren",
   "copied": "Kopiert",
-  "failed": "Kopieren fehlgeschlagen"
+  "failed": "Kopieren fehlgeschlagen",
+  "range": "Zahl außerhalb des gültigen Bereichs. Prüfen Sie den Wert oder den Exponenten."
 }

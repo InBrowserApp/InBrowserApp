@@ -18,5 +18,6 @@
   "reset": "Återställ",
   "copy": "Kopiera resultat",
   "copied": "Kopierat",
-  "failed": "Kopieringen misslyckades"
+  "failed": "Kopieringen misslyckades",
+  "range": "Talet ligger utanför intervallet. Ändra värdet eller exponenten."
 }

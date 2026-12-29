@@ -18,5 +18,6 @@
   "reset": "Restablecer",
   "copy": "Copiar resultados",
   "copied": "Copiado",
-  "failed": "No se pudo copiar"
+  "failed": "No se pudo copiar",
+  "range": "Número fuera de rango. Ajusta el valor o el exponente."
 }

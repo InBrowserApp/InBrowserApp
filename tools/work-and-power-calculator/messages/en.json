@@ -18,5 +18,6 @@
   "reset": "Reset",
   "copy": "Copy results",
   "copied": "Copied",
-  "failed": "Copy failed"
+  "failed": "Copy failed",
+  "range": "Number out of range. Adjust the value or exponent."
 }

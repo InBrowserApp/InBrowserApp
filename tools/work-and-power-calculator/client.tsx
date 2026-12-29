@@ -18,8 +18,11 @@ export type Messages = typeof english
 
 const panel = "grid min-w-0 gap-4 rounded-xl border p-4 sm:p-5"
 const action = "h-auto min-h-10 max-w-full whitespace-normal"
-const labels = { work: "J", power: "W", component: "N" }
-const metrics = Object.keys(labels) as (keyof typeof labels)[]
+const metrics = [
+  ["work", "J"],
+  ["power", "W"],
+  ["component", "N"],
+] as const
 
 function Diagram({ angle }: { angle: number }) {
   const radians = (angle * Math.PI) / 180
@@ -83,9 +86,9 @@ export default function WorkAndPowerCalculator({
   const [input, setInput] = useState(example)
   const [unit, setUnit] = useState(initial)
   const { result, errors, angle } = calculate(input, unit, lang)
-  const rows = metrics.map((k) => {
+  const rows = metrics.map(([k, symbol]) => {
     if (!result || result[k] === undefined) return { k, text: "" }
-    const text = format(result[k], lang) + " " + labels[k]
+    const text = format(result[k], lang) + " " + symbol
     return { k, text }
   })
   const copy = rows

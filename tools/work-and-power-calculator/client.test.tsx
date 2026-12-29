@@ -115,3 +115,10 @@ test("accepts unambiguous decimal points without interpreting grouped numbers as
   expect(project("0").angle).toBeNull()
   expect(project("1").angle).toBe(0)
 })
+
+test("distinguishes out-of-range measurements from invalid syntax and overlong input", () => {
+  for (const force of ["1e310", "1e-325"])
+    expect(calculate({ ...example, force }, initial, "en").errors.force).toBe(
+      "range"
+    )
+})

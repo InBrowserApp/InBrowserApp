@@ -18,5 +18,6 @@
   "reset": "Resetuj",
   "copy": "Kopiuj wyniki",
   "copied": "Skopiowano",
-  "failed": "Nie udało się skopiować"
+  "failed": "Nie udało się skopiować",
+  "range": "Liczba poza zakresem. Zmień wartość lub wykładnik."
 }

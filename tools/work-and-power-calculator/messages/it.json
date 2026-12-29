@@ -18,5 +18,6 @@
   "reset": "Ripristina",
   "copy": "Copia risultati",
   "copied": "Copiato",
-  "failed": "Copia non riuscita"
+  "failed": "Copia non riuscita",
+  "range": "Numero fuori intervallo. Modifica il valore o l’esponente."
 }

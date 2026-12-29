@@ -8,7 +8,7 @@ export const units = {
   distance: { m: 1, cm: 0.01, mm: 0.001, km: 1000, ft: 0.3048, in: 0.0254 },
   time: { s: 1, ms: 0.001, min: 60, h: 3600 },
 }
-export type Selection = { [K in keyof typeof units]: keyof (typeof units)[K] }
+type Selection = { [K in keyof typeof units]: keyof (typeof units)[K] }
 export const initial: Selection = { force: "N", distance: "m", time: "s" }
 export const example = { force: "100", distance: "5", angle: "60", time: "10" }
 export type Field = keyof typeof example
@@ -20,7 +20,7 @@ export function calculate(
   lang: string
 ) {
   const errors: Partial<
-    Record<Field, "nonnegative" | "angleError" | "positive" | "limit">
+    Record<Field, "nonnegative" | "angleError" | "positive" | "limit" | "range">
   > = {}
   const values: Partial<Record<Field, Decimal>> = {}
   for (const key of fields) {
@@ -45,6 +45,14 @@ export function calculate(
     )
       parsed = parseDecimalText(text, "en", options)
     if (parsed.kind === "empty") continue
+    if (
+      parsed.kind === "invalid" &&
+      parseDecimalText(text, lang, { ...options, allowOutOfRange: true })
+        .kind === "valid"
+    ) {
+      errors[key] = "range"
+      continue
+    }
     const n = parsed.kind === "valid" ? new Decimal(parsed.value) : undefined
     if (
       !n ||
