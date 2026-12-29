@@ -5164,7 +5164,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
-    name: "منشئ قائمة التعبئة",
+    name: "إنشاء قائمة محتويات الطرد",
     slug: "packing-slip-generator",
   },
   {

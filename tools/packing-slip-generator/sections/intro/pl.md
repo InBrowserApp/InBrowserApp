@@ -1,6 +1,6 @@
 ## Zawartość paczki
 
-List pakowy zawiera produkty i ich ilości w przesyłce bez cen. Przy częściowej wysyłce paczka 1 może na przykład zawierać 2 notesy i 1 długopis, czyli łącznie 3 sztuki. Wpisz adresy nadawcy i odbiorcy oraz numer zamówienia. SKU jest opcjonalne.
+Lista zawartości paczki wymienia produkty i liczbę sztuk bez podawania cen. Przy częściowej wysyłce paczka 1 może na przykład zawierać 2 notesy i 1 długopis, czyli łącznie 3 sztuki. Wpisz adresy nadawcy i odbiorcy oraz numer zamówienia. SKU jest opcjonalne.
 
 ## Drukowanie i inne dokumenty
 
@@ -10,4 +10,4 @@ Włóż list pakowy do środka, a na zewnątrz przyklej [etykietę adresową](..
 
 ## Wysyłki częściowe i wskazówki drukowania
 
-Utwórz osobny list pakowy dla każdej paczki i wpisz tylko jej zawartość. Wyczyść wszystkie pola SKU, aby ukryć kolumnę SKU. Ceny i podatki nie są wyświetlane. W razie potrzeby wyłącz nagłówki i stopki w ustawieniach drukowania przeglądarki.
+Dla każdej paczki przygotuj osobną listę i wpisz tylko jej zawartość. Wyczyść wszystkie pola SKU, aby ukryć kolumnę SKU. Ceny i podatki nie są wyświetlane. W razie potrzeby wyłącz nagłówki i stopki w ustawieniach drukowania przeglądarki.

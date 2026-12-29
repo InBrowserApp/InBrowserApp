@@ -5164,7 +5164,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
-    name: "Penjana senarai pembungkusan",
+    name: "Penjana Slip Pembungkusan",
     slug: "packing-slip-generator",
   },
   {

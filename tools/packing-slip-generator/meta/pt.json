@@ -1,4 +1,4 @@
 {
-  "name": "Gerador de lista de embalagem",
-  "description": "Crie uma lista de embalagem sem preços nem impostos para cada pacote. Confira a prévia, imprima ou salve em PDF."
+  "name": "Gerador de romaneio de envio",
+  "description": "Crie um romaneio de envio sem preços nem impostos para cada pacote. Confira a prévia, imprima ou salve em PDF."
 }

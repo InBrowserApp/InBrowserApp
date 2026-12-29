@@ -1,4 +1,4 @@
 {
-  "name": "Generator listów pakowych",
-  "description": "Utwórz list pakowy bez cen i podatków dla każdej paczki. Sprawdź podgląd, wydrukuj dokument lub zapisz go jako PDF."
+  "name": "Generator listy zawartości paczki",
+  "description": "Wpisz produkty i liczbę sztuk w każdej paczce. Przygotuj listę zawartości bez cen. Sprawdź podgląd, wydrukuj dokument lub zapisz go jako PDF."
 }

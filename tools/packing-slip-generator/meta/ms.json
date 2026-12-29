@@ -1,4 +1,4 @@
 {
-  "name": "Penjana senarai pembungkusan",
-  "description": "Buat senarai tanpa harga atau cukai, dengan SKU pilihan, untuk dicetak atau disimpan sebagai PDF."
+  "name": "Penjana Slip Pembungkusan",
+  "description": "Senaraikan barang, SKU dan kuantiti dalam setiap bungkusan. Cetak slip pembungkusan tanpa harga atau simpan sebagai PDF."
 }

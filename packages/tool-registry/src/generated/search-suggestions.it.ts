@@ -5164,7 +5164,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
-    name: "Generatore di documenti di accompagnamento",
+    name: "Generatore di distinte di imballaggio",
     slug: "packing-slip-generator",
   },
   {

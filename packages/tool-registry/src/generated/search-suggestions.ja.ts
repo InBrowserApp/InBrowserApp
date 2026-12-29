@@ -5164,7 +5164,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
-    name: "納品書作成ツール",
+    name: "梱包明細書作成ツール",
     slug: "packing-slip-generator",
   },
   {

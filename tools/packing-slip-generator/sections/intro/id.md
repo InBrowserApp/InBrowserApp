@@ -1,4 +1,4 @@
-## Buat daftar kemasan
+## Buat slip pengepakan
 
 Masukkan alamat pengirim dan penerima, nomor pesanan, nama barang, dan jumlahnya. SKU, referensi paket, dan catatan bersifat opsional. Daftar ini tidak memuat harga.
 
@@ -10,6 +10,6 @@ Jika kotak 1 berisi dua buku catatan dan satu pulpen, masukkan 2 dan 1: totalnya
 
 Periksa pratinjau dan cetak dari browser. Memuat ulang halaman akan menghapus data yang dimasukkan. Simpan PDF terlebih dahulu jika Anda memerlukan salinan. Untuk mencantumkan harga pada dokumen terpisah, gunakan [pembuat faktur dan kuitansi](../invoice-receipt-generator/).
 
-Masukkan daftar kemasan ke dalam paket dan tempelkan [label alamat](../mailing-label-printer/) di luar. Gunakan label pengiriman yang diminta jasa ekspedisi. Pengiriman internasional mungkin juga memerlukan dokumen bea cukai.
+Masukkan slip pengepakan ke dalam paket dan tempelkan [label alamat](../mailing-label-printer/) di luar. Gunakan label pengiriman yang diminta jasa ekspedisi. Pengiriman internasional mungkin juga memerlukan dokumen bea cukai.
 
 Kosongkan semua SKU untuk menyembunyikan kolom SKU. Header dan footer dapat dimatikan di pengaturan cetak browser.

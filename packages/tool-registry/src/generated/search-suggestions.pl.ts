@@ -5164,7 +5164,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
-    name: "Generator listów pakowych",
+    name: "Generator listy zawartości paczki",
     slug: "packing-slip-generator",
   },
   {

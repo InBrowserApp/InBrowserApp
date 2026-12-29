@@ -5164,7 +5164,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
-    name: "패킹리스트 생성기",
+    name: "포장 명세서 만들기",
     slug: "packing-slip-generator",
   },
   {

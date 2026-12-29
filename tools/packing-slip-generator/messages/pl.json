@@ -1,5 +1,5 @@
 {
-  "title": "List pakowy",
+  "title": "Lista zawartości paczki",
   "from": "Nadawca",
   "to": "Odbiorca",
   "order": "Numer zamówienia",
@@ -9,7 +9,7 @@
   "items": "Produkty w tej paczce",
   "item": "Produkt",
   "sku": "SKU",
-  "quantity": "Ilość",
+  "quantity": "Liczba sztuk",
   "total": "Łączna liczba sztuk",
   "add": "Dodaj produkt",
   "remove": "Usuń produkt",

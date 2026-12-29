@@ -139013,9 +139013,9 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
     locales: {
       ar: {
-        name: "منشئ قائمة التعبئة",
+        name: "إنشاء قائمة محتويات الطرد",
         description:
-          "أنشئ قائمة تعبئة بلا أسعار أو ضرائب، مع SKU اختياري، واطبعها أو احفظها PDF.",
+          "أنشئ قائمة محتويات الطرد بلا أسعار أو ضرائب، مع SKU اختياري، واطبعها أو احفظها PDF.",
       },
       de: {
         name: "Lieferschein-Generator",
@@ -139048,29 +139048,29 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "बिना कीमत या कर वाली पैकिंग स्लिप बनाएं, वैकल्पिक SKU जोड़ें और प्रिंट करें या PDF सेव करें।",
       },
       id: {
-        name: "Pembuat daftar kemasan",
+        name: "Pembuat Slip Pengepakan",
         description:
-          "Buat daftar kemasan tanpa harga atau pajak, dengan SKU opsional, lalu cetak atau simpan sebagai PDF.",
+          "Buat slip pengepakan tanpa harga atau pajak, dengan SKU opsional, lalu cetak atau simpan sebagai PDF.",
       },
       it: {
-        name: "Generatore di documenti di accompagnamento",
+        name: "Generatore di distinte di imballaggio",
         description:
-          "Crea un documento senza prezzi né imposte per ogni pacco, controlla l’anteprima e stampalo o salvalo in PDF.",
+          "Crea una distinta di imballaggio senza prezzi per ogni pacco, controlla l’anteprima e stampalo o salvalo in PDF.",
       },
       ja: {
-        name: "納品書作成ツール",
+        name: "梱包明細書作成ツール",
         description:
-          "価格や税額を載せず、任意のSKUを追加できる納品書を作成し、印刷またはPDF保存します。",
+          "発送元、お届け先、注文番号と、この荷物に入れる商品・SKU・数量を入力。ギフトや分割発送に使える金額なしの梱包明細書を印刷、または PDF で保存できます。",
       },
       ko: {
-        name: "패킹리스트 생성기",
+        name: "포장 명세서 만들기",
         description:
-          "가격이나 세금 없이 선택 사항인 SKU를 추가해 패킹리스트를 만들고 인쇄하거나 PDF로 저장하세요.",
+          "각 상자에 담은 상품명, 상품 코드와 수량을 입력하세요. 가격이 표시되지 않는 포장 명세서를 인쇄하거나 PDF로 저장할 수 있습니다.",
       },
       ms: {
-        name: "Penjana senarai pembungkusan",
+        name: "Penjana Slip Pembungkusan",
         description:
-          "Buat senarai tanpa harga atau cukai, dengan SKU pilihan, untuk dicetak atau disimpan sebagai PDF.",
+          "Senaraikan barang, SKU dan kuantiti dalam setiap bungkusan. Cetak slip pembungkusan tanpa harga atau simpan sebagai PDF.",
       },
       nl: {
         name: "Pakbon maken",
@@ -139083,14 +139083,14 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "Lag en pakkseddel uten priser og avgifter for hver pakke. Se over den, skriv ut eller lagre som PDF.",
       },
       pl: {
-        name: "Generator listów pakowych",
+        name: "Generator listy zawartości paczki",
         description:
-          "Utwórz list pakowy bez cen i podatków dla każdej paczki. Sprawdź podgląd, wydrukuj dokument lub zapisz go jako PDF.",
+          "Wpisz produkty i liczbę sztuk w każdej paczce. Przygotuj listę zawartości bez cen. Sprawdź podgląd, wydrukuj dokument lub zapisz go jako PDF.",
       },
       pt: {
-        name: "Gerador de lista de embalagem",
+        name: "Gerador de romaneio de envio",
         description:
-          "Crie uma lista de embalagem sem preços nem impostos para cada pacote. Confira a prévia, imprima ou salve em PDF.",
+          "Crie um romaneio de envio sem preços nem impostos para cada pacote. Confira a prévia, imprima ou salve em PDF.",
       },
       ru: {
         name: "Генератор упаковочных листов",
@@ -139120,12 +139120,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       "zh-CN": {
         name: "装箱单生成器",
         description:
-          "创建不含价格和税额的装箱单，可选填 SKU，打印或保存为 PDF。",
+          "按包裹填写收发件信息、订单号、商品、货号和本箱数量，自动合计件数。生成不含价格的装箱单，可直接打印或另存为 PDF，适合赠礼和分箱发货。",
       },
       "zh-TW": {
         name: "裝箱單產生器",
         description:
-          "建立不含價格和稅額的裝箱單，可選填 SKU，列印或儲存為 PDF。",
+          "填入寄件人、收件人、訂單編號與這箱的品項、貨號和數量，自動加總件數。可列印不含價格的裝箱單或另存 PDF，適合送禮和分箱出貨。",
       },
     },
     relatedTools: [
@@ -359440,9 +359440,9 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     ],
     locales: {
       ar: {
-        name: "منشئ قائمة التعبئة",
+        name: "إنشاء قائمة محتويات الطرد",
         description:
-          "أنشئ قائمة تعبئة بلا أسعار أو ضرائب، مع SKU اختياري، واطبعها أو احفظها PDF.",
+          "أنشئ قائمة محتويات الطرد بلا أسعار أو ضرائب، مع SKU اختياري، واطبعها أو احفظها PDF.",
       },
       de: {
         name: "Lieferschein-Generator",
@@ -359475,29 +359475,29 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "बिना कीमत या कर वाली पैकिंग स्लिप बनाएं, वैकल्पिक SKU जोड़ें और प्रिंट करें या PDF सेव करें।",
       },
       id: {
-        name: "Pembuat daftar kemasan",
+        name: "Pembuat Slip Pengepakan",
         description:
-          "Buat daftar kemasan tanpa harga atau pajak, dengan SKU opsional, lalu cetak atau simpan sebagai PDF.",
+          "Buat slip pengepakan tanpa harga atau pajak, dengan SKU opsional, lalu cetak atau simpan sebagai PDF.",
       },
       it: {
-        name: "Generatore di documenti di accompagnamento",
+        name: "Generatore di distinte di imballaggio",
         description:
-          "Crea un documento senza prezzi né imposte per ogni pacco, controlla l’anteprima e stampalo o salvalo in PDF.",
+          "Crea una distinta di imballaggio senza prezzi per ogni pacco, controlla l’anteprima e stampalo o salvalo in PDF.",
       },
       ja: {
-        name: "納品書作成ツール",
+        name: "梱包明細書作成ツール",
         description:
-          "価格や税額を載せず、任意のSKUを追加できる納品書を作成し、印刷またはPDF保存します。",
+          "発送元、お届け先、注文番号と、この荷物に入れる商品・SKU・数量を入力。ギフトや分割発送に使える金額なしの梱包明細書を印刷、または PDF で保存できます。",
       },
       ko: {
-        name: "패킹리스트 생성기",
+        name: "포장 명세서 만들기",
         description:
-          "가격이나 세금 없이 선택 사항인 SKU를 추가해 패킹리스트를 만들고 인쇄하거나 PDF로 저장하세요.",
+          "각 상자에 담은 상품명, 상품 코드와 수량을 입력하세요. 가격이 표시되지 않는 포장 명세서를 인쇄하거나 PDF로 저장할 수 있습니다.",
       },
       ms: {
-        name: "Penjana senarai pembungkusan",
+        name: "Penjana Slip Pembungkusan",
         description:
-          "Buat senarai tanpa harga atau cukai, dengan SKU pilihan, untuk dicetak atau disimpan sebagai PDF.",
+          "Senaraikan barang, SKU dan kuantiti dalam setiap bungkusan. Cetak slip pembungkusan tanpa harga atau simpan sebagai PDF.",
       },
       nl: {
         name: "Pakbon maken",
@@ -359510,14 +359510,14 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "Lag en pakkseddel uten priser og avgifter for hver pakke. Se over den, skriv ut eller lagre som PDF.",
       },
       pl: {
-        name: "Generator listów pakowych",
+        name: "Generator listy zawartości paczki",
         description:
-          "Utwórz list pakowy bez cen i podatków dla każdej paczki. Sprawdź podgląd, wydrukuj dokument lub zapisz go jako PDF.",
+          "Wpisz produkty i liczbę sztuk w każdej paczce. Przygotuj listę zawartości bez cen. Sprawdź podgląd, wydrukuj dokument lub zapisz go jako PDF.",
       },
       pt: {
-        name: "Gerador de lista de embalagem",
+        name: "Gerador de romaneio de envio",
         description:
-          "Crie uma lista de embalagem sem preços nem impostos para cada pacote. Confira a prévia, imprima ou salve em PDF.",
+          "Crie um romaneio de envio sem preços nem impostos para cada pacote. Confira a prévia, imprima ou salve em PDF.",
       },
       ru: {
         name: "Генератор упаковочных листов",
@@ -359547,12 +359547,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "zh-CN": {
         name: "装箱单生成器",
         description:
-          "创建不含价格和税额的装箱单，可选填 SKU，打印或保存为 PDF。",
+          "按包裹填写收发件信息、订单号、商品、货号和本箱数量，自动合计件数。生成不含价格的装箱单，可直接打印或另存为 PDF，适合赠礼和分箱发货。",
       },
       "zh-TW": {
         name: "裝箱單產生器",
         description:
-          "建立不含價格和稅額的裝箱單，可選填 SKU，列印或儲存為 PDF。",
+          "填入寄件人、收件人、訂單編號與這箱的品項、貨號和數量，自動加總件數。可列印不含價格的裝箱單或另存 PDF，適合送禮和分箱出貨。",
       },
     },
     relatedTools: [

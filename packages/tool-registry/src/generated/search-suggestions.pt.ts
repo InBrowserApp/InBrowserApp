@@ -5164,7 +5164,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
-    name: "Gerador de lista de embalagem",
+    name: "Gerador de romaneio de envio",
     slug: "packing-slip-generator",
   },
   {
