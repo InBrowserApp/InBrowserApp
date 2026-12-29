@@ -1,0 +1,18 @@
+{
+  "layout": "Układ",
+  "weekly": "7 dni",
+  "blank": "15 pustych wierszy",
+  "start": "Pierwszy dzień",
+  "paper": "Format papieru",
+  "letter": "US Letter",
+  "print": "Drukuj lub zapisz jako PDF",
+  "invalid": "Wybierz prawidłową datę początkową, od której można wyświetlić siedem kolejnych dni, lub usuń datę.",
+  "title": "Dzienniczek czytania",
+  "name": "Imię i nazwisko",
+  "date": "Data",
+  "book": "Tytuł książki",
+  "pages": "Liczba stron",
+  "minutes": "Minuty",
+  "notes": "Uwagi lub inicjały",
+  "total": "Razem"
+}

@@ -1,0 +1,18 @@
+{
+  "layout": "Mẫu",
+  "weekly": "7 ngày",
+  "blank": "15 dòng trống",
+  "start": "Ngày đầu tiên",
+  "paper": "Khổ giấy",
+  "letter": "US Letter",
+  "print": "In hoặc lưu PDF",
+  "invalid": "Chọn ngày bắt đầu hợp lệ để hiển thị đủ bảy ngày liên tiếp hoặc xóa ngày.",
+  "title": "Nhật ký đọc sách",
+  "name": "Họ tên",
+  "date": "Ngày",
+  "book": "Tên sách",
+  "pages": "Số trang đã đọc",
+  "minutes": "Số phút",
+  "notes": "Ghi chú hoặc ký tắt",
+  "total": "Tổng"
+}

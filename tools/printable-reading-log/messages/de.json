@@ -1,0 +1,18 @@
+{
+  "layout": "Vorlage",
+  "weekly": "7 Tage",
+  "blank": "15 leere Zeilen",
+  "start": "Erster Tag",
+  "paper": "Papierformat",
+  "letter": "US Letter",
+  "print": "Drucken oder als PDF speichern",
+  "invalid": "Wähle ein gültiges Startdatum für sieben aufeinanderfolgende Tage oder lösche das Datum.",
+  "title": "Leseprotokoll",
+  "name": "Name",
+  "date": "Datum",
+  "book": "Buchtitel",
+  "pages": "Gelesene Seiten",
+  "minutes": "Minuten",
+  "notes": "Notizen oder Kürzel",
+  "total": "Gesamt"
+}

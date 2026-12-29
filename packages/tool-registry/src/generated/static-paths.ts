@@ -107550,6 +107550,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "printable-reading-log",
+    language: "ar",
+  },
+  {
+    slug: "printable-reading-log",
+    language: "de",
+  },
+  {
+    slug: "printable-reading-log",
+    language: "en",
+  },
+  {
+    slug: "printable-reading-log",
+    language: "es",
+  },
+  {
+    slug: "printable-reading-log",
+    language: "fr",
+  },
+  {
+    slug: "printable-reading-log",
+    language: "he",
+  },
+  {
+    slug: "printable-reading-log",
+    language: "hi",
+  },
+  {
+    slug: "printable-reading-log",
+    language: "id",
+  },
+  {
+    slug: "printable-reading-log",
+    language: "it",
+  },
+  {
+    slug: "printable-reading-log",
+    language: "ja",
+  },
+  {
+    slug: "printable-reading-log",
+    language: "ko",
+  },
+  {
+    slug: "printable-reading-log",
+    language: "ms",
+  },
+  {
+    slug: "printable-reading-log",
+    language: "nl",
+  },
+  {
+    slug: "printable-reading-log",
+    language: "no",
+  },
+  {
+    slug: "printable-reading-log",
+    language: "pl",
+  },
+  {
+    slug: "printable-reading-log",
+    language: "pt",
+  },
+  {
+    slug: "printable-reading-log",
+    language: "ru",
+  },
+  {
+    slug: "printable-reading-log",
+    language: "sv",
+  },
+  {
+    slug: "printable-reading-log",
+    language: "th",
+  },
+  {
+    slug: "printable-reading-log",
+    language: "tr",
+  },
+  {
+    slug: "printable-reading-log",
+    language: "vi",
+  },
+  {
+    slug: "printable-reading-log",
+    language: "zh-CN",
+  },
+  {
+    slug: "printable-reading-log",
+    language: "zh-TW",
+  },
+  {
     slug: "printable-tape-measure",
     language: "ar",
   },

@@ -5848,6 +5848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-protractor",
   },
   {
+    category: "document",
+    name: "יומן קריאה להדפסה",
+    slug: "printable-reading-log",
+  },
+  {
     category: "pdf",
     name: "סרט מדידה להדפסה",
     slug: "printable-tape-measure",

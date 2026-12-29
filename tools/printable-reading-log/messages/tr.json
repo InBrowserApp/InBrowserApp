@@ -1,0 +1,18 @@
+{
+  "layout": "Şablon",
+  "weekly": "7 gün",
+  "blank": "15 boş satır",
+  "start": "İlk gün",
+  "paper": "Kâğıt boyutu",
+  "letter": "US Letter",
+  "print": "Yazdır veya PDF olarak kaydet",
+  "invalid": "Art arda yedi günü gösterebilecek geçerli bir başlangıç tarihi seçin veya tarihi silin.",
+  "title": "Okuma takip çizelgesi",
+  "name": "Ad soyad",
+  "date": "Tarih",
+  "book": "Kitap adı",
+  "pages": "Okunan sayfa sayısı",
+  "minutes": "Dakika",
+  "notes": "Not veya paraf",
+  "total": "Toplam"
+}

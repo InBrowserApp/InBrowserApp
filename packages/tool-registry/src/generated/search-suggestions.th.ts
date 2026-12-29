@@ -5848,6 +5848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-protractor",
   },
   {
+    category: "document",
+    name: "แบบบันทึกการอ่านสำหรับพิมพ์",
+    slug: "printable-reading-log",
+  },
+  {
     category: "pdf",
     name: "แบบสายวัดกระดาษสำหรับพิมพ์",
     slug: "printable-tape-measure",

@@ -1527,6 +1527,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "printable-name-tag-maker": () =>
     import("@tool/printable-name-tag-maker/page"),
   "printable-protractor": () => import("@tool/printable-protractor/page"),
+  "printable-reading-log": () => import("@tool/printable-reading-log/page"),
   "printable-tape-measure": () => import("@tool/printable-tape-measure/page"),
   "printable-weekly-schedule": () =>
     import("@tool/printable-weekly-schedule/page"),

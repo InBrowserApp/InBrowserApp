@@ -1,0 +1,18 @@
+{
+  "layout": "Formato",
+  "weekly": "7 días",
+  "blank": "15 filas vacías",
+  "start": "Primer día",
+  "paper": "Tamaño de papel",
+  "letter": "Carta (EE. UU.)",
+  "print": "Imprimir o guardar en PDF",
+  "invalid": "Elige una fecha de inicio válida que permita incluir siete días seguidos o borra la fecha.",
+  "title": "Registro de lectura",
+  "name": "Nombre",
+  "date": "Fecha",
+  "book": "Título del libro",
+  "pages": "Páginas leídas",
+  "minutes": "Minutos",
+  "notes": "Notas o iniciales",
+  "total": "Total"
+}

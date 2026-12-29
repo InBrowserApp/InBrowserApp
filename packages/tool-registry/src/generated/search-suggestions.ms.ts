@@ -5848,6 +5848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-protractor",
   },
   {
+    category: "document",
+    name: "Rekod Bacaan untuk Dicetak",
+    slug: "printable-reading-log",
+  },
+  {
     category: "pdf",
     name: "Templat Pita Pengukur Boleh Cetak",
     slug: "printable-tape-measure",
