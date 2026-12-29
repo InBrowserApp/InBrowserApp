@@ -52307,7 +52307,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       nl: {
         name: "Dividenduitkeringsratio berekenen",
         description:
-          "Bereken de uitkeringsratio, inhoudingsratio en dividenddekking met bedragen per aandeel of bedrijfstotalen. Bekijk hoeveel winst na dividend resteert.",
+          "Bereken de uitkeringsratio, het aandeel ingehouden winst en dividenddekking met bedragen per aandeel of bedrijfstotalen. Bekijk hoeveel winst na dividend resteert.",
       },
       no: {
         name: "Beregn utbetalingsgrad for utbytte",
@@ -52332,7 +52332,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       sv: {
         name: "Beräkna utdelningsandel",
         description:
-          "Beräkna utdelningsandel, återinvesteringsgrad och utdelningstäckning med belopp per aktie eller företagets totalsummor. Se hur mycket av periodens vinst som återstår efter utdelning.",
+          "Beräkna utdelningsandel, andel kvarhållen vinst och utdelningstäckning med belopp per aktie eller företagets totalsummor. Se hur mycket av periodens vinst som återstår efter utdelning.",
       },
       th: {
         name: "เครื่องคำนวณอัตราการจ่ายเงินปันผล",
@@ -52352,7 +52352,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       "zh-CN": {
         name: "股利支付率计算器",
         description:
-          "使用每股数据或公司总额计算股利支付率、留存收益率和股利保障倍数，查看本期收益在分红后的剩余金额。",
+          "使用每股数据或公司总额计算股利支付率、盈利留存率和股利保障倍数，查看本期收益在分红后的剩余金额。",
       },
       "zh-TW": {
         name: "股利支付率計算機",

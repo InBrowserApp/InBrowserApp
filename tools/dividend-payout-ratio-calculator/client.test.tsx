@@ -81,6 +81,7 @@ test("preserves the two bases and copies the shortfall explanation", async () =>
   const d = screen.getByLabelText(m.dividends)
   fireEvent.change(d, { target: { value: "-1" } })
   expect(screen.getByRole("alert").textContent).toBe(m.negative)
+  expect(screen.queryByText(m.empty)).toBeNull()
   fireEvent.change(d, { target: { value: "600000" } })
   click(m.copy)
   await screen.findByText(m.copied)

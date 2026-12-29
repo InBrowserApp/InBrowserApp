@@ -34,22 +34,16 @@ export default function PayoutCalculator({
     [m.cover, result?.cover],
   ] as const
   const note = result?.note ? m[result.note] : undefined
+  const isolate = (value: string) =>
+    lang === "he" || lang === "ar" ? "\u2066" + value + "\u2069" : value
   const copy = result
     ? [
         m[mode],
-        ...rows.flatMap(([label, value]) =>
-          value
-            ? [
-                label +
-                  ": " +
-                  (lang === "he" || lang === "ar"
-                    ? "\u2066" + value + "\u2069"
-                    : value),
-              ]
-            : []
-        ),
-        ...(note ? [note] : []),
-      ].join("\n")
+        ...rows.map(([label, value]) => value && label + ": " + isolate(value)),
+        note,
+      ]
+        .filter(Boolean)
+        .join("\n")
     : ""
   function field(key: Field, label: string) {
     const name = id + key,
@@ -160,7 +154,7 @@ export default function PayoutCalculator({
             </div>
           ))}
         </dl>
-        {(!result || note) && (
+        {(note || (!result && !errors.dividend && !errors.earnings)) && (
           <p role="status" className="text-sm text-muted-foreground">
             {note ?? m.empty}
           </p>

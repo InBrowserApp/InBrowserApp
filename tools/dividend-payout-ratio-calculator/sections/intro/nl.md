@@ -10,6 +10,6 @@ Deel voor bedrijfstotalen het dividend op gewone aandelen door de winst die aan 
 
 ## Kan de uitkering hoger zijn dan 100%?
 
-Een dividend van 1,25 bij een winst van 1 geeft een uitkeringsratio van **125%**, een inhoudingsratio van −25% en een dekking van 0,8×. Het tekort is 0,25 per aandeel. De winst over deze periode alleen dekt de uitkering niet. Bekijk de kasstroom, eenmalige dividenden en bijzondere kosten voordat u conclusies trekt.
+Een dividend van 1,25 bij een winst van 1 geeft een uitkeringsratio van **125%**, een aandeel ingehouden winst van −25% en een dekking van 0,8×. Het tekort is 0,25 per aandeel. De winst over deze periode alleen dekt de uitkering niet. Bekijk de kasstroom, eenmalige dividenden en bijzondere kosten voordat u conclusies trekt.
 
 Bij verlies of nul winst toont de tool alleen de winst minus het dividend. Dit bedrag is de verandering door deze twee posten, niet de opgebouwde ingehouden winst op de balans. Bij positieve winst en geen dividend is de uitkering nul en de inhouding 100%; voor de dekking is er geen dividend om door te delen.

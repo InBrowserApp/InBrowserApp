@@ -9,7 +9,7 @@
   "invalid": "Ange högst 15 siffror utan tusentalsavskiljare.",
   "negative": "Ange noll eller en positiv utdelning.",
   "payout": "Utdelningsandel",
-  "retention": "Återinvesteringsgrad",
+  "retention": "Andel kvarhållen vinst",
   "balance": "Kvarvarande vinst per aktie",
   "remaining": "Kvarvarande vinst efter utdelning",
   "cover": "Utdelningstäckning",

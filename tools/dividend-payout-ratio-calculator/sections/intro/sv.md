@@ -10,6 +10,6 @@ För företagets totalsummor delar du utdelningen på stamaktier med vinsten som
 
 ## Kan utdelningsandelen överstiga 100 %?
 
-En utdelning på 1,25 vid en vinst på 1 ger en utdelningsandel på **125 %**, en återinvesteringsgrad på −25 % och en täckning på 0,8×. Underskottet är 0,25 per aktie. Periodens vinst räcker inte ensam till utdelningen. Granska kassaflöde, engångsutdelningar och ovanliga kostnader innan du drar slutsatser.
+En utdelning på 1,25 vid en vinst på 1 ger en utdelningsandel på **125 %**, en andel kvarhållen vinst på −25 % och en täckning på 0,8×. Underskottet är 0,25 per aktie. Periodens vinst räcker inte ensam till utdelningen. Granska kassaflöde, engångsutdelningar och ovanliga kostnader innan du drar slutsatser.
 
-Vid förlust eller noll i vinst visar verktyget bara vinsten minus utdelningen. Beloppet är förändringen från dessa två poster, inte balanserade vinstmedel i balansräkningen. Vid positiv vinst och ingen utdelning är utdelningsandelen noll och återinvesteringsgraden 100 %; det finns ingen utdelning att dividera med för täckningen.
+Vid förlust eller noll i vinst visar verktyget bara vinsten minus utdelningen. Beloppet är förändringen från dessa två poster, inte balanserade vinstmedel i balansräkningen. Vid positiv vinst och ingen utdelning är utdelningsandelen noll. Hela vinsten behålls. Det finns ingen utdelning att dividera med för täckningen.

@@ -43,8 +43,7 @@ export function calculate(input: typeof blank, lang: string) {
   // Keep ratios on the right side of 0%, 100% and 1× after rounding.
   function ratio(n: Decimal, percent = true) {
     const rounded = n.toDecimalPlaces(percent ? 4 : 2)
-    const value =
-      rounded.isZero() && !n.isZero() ? n.toSignificantDigits(2) : rounded
+    const value = rounded.isZero() ? n : rounded
     const mark = rounded.eq(1) && !n.eq(1) ? (n.lt(1) ? "<" : ">") : ""
     const format = new Intl.NumberFormat(lang, {
       style: percent ? "percent" : "decimal",
