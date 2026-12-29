@@ -1,0 +1,19 @@
+{
+  "layout": "Rodzaj ramki",
+  "single": "Ramka dziesiątkowa",
+  "double": "Podwójna ramka dziesiątkowa",
+  "content": "Drukuj",
+  "blank": "Puste ramki",
+  "one": "Jedna duża karta",
+  "set": "Pełny zestaw",
+  "number": "Liczba",
+  "labels": "Pokaż liczby",
+  "paper": "Format papieru",
+  "letter": "US Letter",
+  "print": "Drukuj / Zapisz jako PDF",
+  "previous": "Poprzednia strona",
+  "next": "Następna strona",
+  "preview": "Podgląd wydruku",
+  "page": "Strona {page} z {pages}",
+  "dots": "Liczba kropek: {n}"
+}

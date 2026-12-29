@@ -1,0 +1,15 @@
+## Zo gebruik je een tienveld
+
+Een tienveld heeft twee rijen van vijf vakjes. Leg één fiche per vakje en vul eerst de bovenste rij. Met zeven fiches zien kinderen een groep van vijf en nog twee. Hoeveel vakjes blijven leeg? De drie lege plaatsen laten `7 + 3 = 10` zien.
+
+## Lege velden of stippenkaarten?
+
+Gebruik lege velden met munten of knopen, of stop ze in een insteekhoes en gebruik uitwisbare stiften. Kies één getal voor een groter voorbeeld of print de complete set en knip langs de stippellijnen. De set bevat nul als leeg veld. Zet de getallen aan om de nulkaart van een leeg sjabloon te onderscheiden.
+
+Verberg voor een herkenningsspel de getallen en laat een kaart kort zien. Vraag: ‘Hoeveel zag je?’ en ‘Hoe zag je dat?’ Een kind kan negen herkennen als één minder dan tien.
+
+## Getallen van 11 tot 20 laten zien
+
+Bij twee tienvelden worden eerst de tien vakjes van het eerste veld gevuld. Voor 14 tonen een vol veld en vier extra stippen `14 = 10 + 4`. Er blijven zes plaatsen leeg. Zet 14 op een [getallenlijn](../number-line-generator/) of zoek het op een [honderdveld](../printable-hundreds-chart/).
+
+Kies in het afdrukvenster hetzelfde papierformaat als in het voorbeeld. Sla op als pdf voor een herbruikbare kopie. Als je de complete set afdrukt, worden alle pagina’s afgedrukt, ook als je er maar één bekijkt.

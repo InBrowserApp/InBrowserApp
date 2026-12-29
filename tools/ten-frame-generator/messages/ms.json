@@ -1,0 +1,19 @@
+{
+  "layout": "Jenis bingkai",
+  "single": "Bingkai sepuluh",
+  "double": "Bingkai sepuluh berganda",
+  "content": "Bahan cetakan",
+  "blank": "Bingkai kosong",
+  "one": "Satu kad besar",
+  "set": "Set lengkap",
+  "number": "Nombor",
+  "labels": "Papar label nombor",
+  "paper": "Saiz kertas",
+  "letter": "US Letter",
+  "print": "Cetak / Simpan sebagai PDF",
+  "previous": "Halaman sebelumnya",
+  "next": "Halaman seterusnya",
+  "preview": "Pratonton cetakan",
+  "page": "Halaman {page} daripada {pages}",
+  "dots": "Bilangan titik: {n}"
+}

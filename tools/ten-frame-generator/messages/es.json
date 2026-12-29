@@ -1,0 +1,19 @@
+{
+  "layout": "Tipo de marco",
+  "single": "Marco de diez",
+  "double": "Dos marcos de diez",
+  "content": "Imprimir",
+  "blank": "Marcos vacíos",
+  "one": "Una tarjeta grande",
+  "set": "Serie completa",
+  "number": "Número",
+  "labels": "Mostrar números",
+  "paper": "Tamaño del papel",
+  "letter": "US Letter",
+  "print": "Imprimir / Guardar como PDF",
+  "previous": "Página anterior",
+  "next": "Página siguiente",
+  "preview": "Vista previa de impresión",
+  "page": "Página {page} de {pages}",
+  "dots": "Número de puntos: {n}"
+}

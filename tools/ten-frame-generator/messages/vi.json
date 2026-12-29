@@ -1,0 +1,19 @@
+{
+  "layout": "Loại khung",
+  "single": "Khung mười ô",
+  "double": "Hai khung mười ô",
+  "content": "Nội dung in",
+  "blank": "Khung trống",
+  "one": "Một thẻ lớn",
+  "set": "Bộ đầy đủ",
+  "number": "Số",
+  "labels": "Hiện nhãn số",
+  "paper": "Khổ giấy",
+  "letter": "US Letter",
+  "print": "In / Lưu dưới dạng PDF",
+  "previous": "Trang trước",
+  "next": "Trang sau",
+  "preview": "Xem trước khi in",
+  "page": "Trang {page} / {pages}",
+  "dots": "Số chấm: {n}"
+}

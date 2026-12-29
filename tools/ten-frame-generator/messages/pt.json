@@ -1,0 +1,19 @@
+{
+  "layout": "Tipo de quadro",
+  "single": "Quadro de dez",
+  "double": "Dois quadros de dez",
+  "content": "Imprimir",
+  "blank": "Quadros vazios",
+  "one": "Um cartão grande",
+  "set": "Conjunto completo",
+  "number": "Número",
+  "labels": "Mostrar números",
+  "paper": "Tamanho do papel",
+  "letter": "US Letter",
+  "print": "Imprimir / Guardar como PDF",
+  "previous": "Página anterior",
+  "next": "Página seguinte",
+  "preview": "Pré-visualização de impressão",
+  "page": "Página {page} de {pages}",
+  "dots": "Número de pontos: {n}"
+}
