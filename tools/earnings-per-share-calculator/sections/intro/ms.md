@@ -8,9 +8,9 @@ Jika penyata sudah menunjukkan pendapatan tersedia kepada pemegang saham biasa, 
 
 ## Bilangan saham yang manakah patut digunakan?
 
-Cari purata wajaran dalam nota EPS pada penyata kewangan. Jangan ambil kira saham perbendaharaan. Jika 300,000 saham dalam edaran selama setengah tahun dan 500,000 selama setengah tahun lagi, puratanya ialah **400,000**, bukan 500,000 pada akhir tahun. Gunakan angka yang diselaraskan untuk pecahan saham jika berkenaan.
+Cari purata wajaran dalam nota EPS pada penyata kewangan. Jangan ambil kira saham perbendaharaan. Jika 300000 saham dalam edaran selama setengah tahun dan 500000 selama setengah tahun lagi, puratanya ialah **400000**, bukan 500000 pada akhir tahun. Gunakan angka yang diselaraskan untuk pecahan saham jika berkenaan.
 
-Dengan pendapatan bersih 1,200,000 dan dividen saham keutamaan 200,000, pendapatan tersedia kepada pemegang saham biasa ialah 1,000,000. Dibahagi dengan 400,000 saham, hasilnya **2.50 sesaham**. Input yang sama dalam juta ialah 1.2, 0.2 dan 0.4. Kerugian 50,000 bagi 100,000 saham tanpa dividen saham keutamaan menghasilkan **−0.50 sesaham**.
+Dengan pendapatan bersih 1200000 dan dividen saham keutamaan 200000, pendapatan tersedia kepada pemegang saham biasa ialah 1000000. Dibahagi dengan 400000 saham, hasilnya **2.50 sesaham**. Input yang sama dalam juta ialah 1.2, 0.2 dan 0.4. Kerugian 50000 bagi 100000 saham tanpa dividen saham keutamaan menghasilkan **−0.50 sesaham**.
 
 Jika keuntungan atau bilangan saham dalam penyata kewangan dibundarkan, hasil pengiraan mungkin berbeza sedikit daripada EPS yang dilaporkan. Semak angka dalam nota pendapatan sesaham.
 

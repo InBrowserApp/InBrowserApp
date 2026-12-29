@@ -8,9 +8,9 @@ Hvis regnskapet allerede viser resultatet tilgjengelig for ordinære aksjonærer
 
 ## Hvilket antall aksjer skal jeg bruke?
 
-Finn det vektede gjennomsnittet i noten om resultat per aksje i årsregnskapet. Hvis 300 000 aksjer var utestående halve året og 500 000 den andre halvdelen, er gjennomsnittet **400 000**, ikke 500 000 ved årets slutt. Bruk tall justert for aksjesplitt når det er aktuelt.
+Finn det vektede gjennomsnittet i noten om resultat per aksje i årsregnskapet. Hvis 300000 aksjer var utestående halve året og 500000 den andre halvdelen, er gjennomsnittet **400000**, ikke 500000 ved årets slutt. Bruk tall justert for aksjesplitt når det er aktuelt.
 
-Med et nettoresultat på 1 200 000 og utbytte på preferanseaksjer på 200 000 er resultatet tilgjengelig for ordinære aksjonærer 1 000 000. Delt på 400 000 aksjer gir det **2,50 per aksje**. De samme tallene i millioner er 1,2, 0,2 og 0,4. Et tap på 50 000 fordelt på 100 000 aksjer uten utbytte på preferanseaksjer gir **−0,50 per aksje**.
+Med et nettoresultat på 1200000 og utbytte på preferanseaksjer på 200000 er resultatet tilgjengelig for ordinære aksjonærer 1000000. Delt på 400000 aksjer gir det **2,50 per aksje**. De samme tallene i millioner er 1,2, 0,2 og 0,4. Et tap på 50000 fordelt på 100000 aksjer uten utbytte på preferanseaksjer gir **−0,50 per aksje**.
 
 Hvis resultatet eller antall aksjer er avrundet i regnskapet, kan svaret avvike litt fra det publiserte tallet. Sjekk tallene i noten om resultat per aksje.
 

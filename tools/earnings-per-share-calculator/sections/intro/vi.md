@@ -8,9 +8,9 @@ Nếu báo cáo đã ghi lợi nhuận dành cho cổ đông phổ thông, hãy 
 
 ## Nên dùng số cổ phiếu nào?
 
-Xem số bình quân gia quyền trong thuyết minh EPS của báo cáo tài chính. Nếu 300.000 cổ phiếu lưu hành trong nửa năm và 500.000 cổ phiếu trong nửa năm còn lại, bình quân là **400.000 cổ phiếu**, không phải 500.000 vào cuối năm. Dùng số đã điều chỉnh chia tách cổ phiếu khi áp dụng.
+Xem số bình quân gia quyền trong thuyết minh EPS của báo cáo tài chính. Nếu 300000 cổ phiếu lưu hành trong nửa năm và 500000 cổ phiếu trong nửa năm còn lại, bình quân là **400000 cổ phiếu**, không phải 500000 vào cuối năm. Dùng số đã điều chỉnh chia tách cổ phiếu khi áp dụng.
 
-Với lợi nhuận ròng 1.200.000 và cổ tức ưu đãi 200.000, lợi nhuận dành cho cổ đông phổ thông là 1.000.000. Chia cho 400.000 cổ phiếu được **2,50 mỗi cổ phiếu**. Tính theo đơn vị triệu, các giá trị lần lượt là 1,2; 0,2 và 0,4. Lỗ 50.000 trên 100.000 cổ phiếu, không có cổ tức ưu đãi, cho kết quả **−0,50 mỗi cổ phiếu**.
+Với lợi nhuận ròng 1200000 và cổ tức ưu đãi 200000, lợi nhuận dành cho cổ đông phổ thông là 1000000. Chia cho 400000 cổ phiếu được **2,50 mỗi cổ phiếu**. Tính theo đơn vị triệu, các giá trị lần lượt là 1,2; 0,2 và 0,4. Lỗ 50000 trên 100000 cổ phiếu, không có cổ tức ưu đãi, cho kết quả **−0,50 mỗi cổ phiếu**.
 
 Nếu lợi nhuận hoặc số cổ phiếu trên báo cáo tài chính đã được làm tròn, kết quả có thể chênh lệch nhẹ so với EPS công bố. Hãy đối chiếu với thuyết minh về lãi trên cổ phiếu.
 
