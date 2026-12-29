@@ -18,7 +18,7 @@ it("keeps growth while switching and clears the hidden draft too", async () => {
   render(<PegCalculator messages={m} lang="en" />)
   expect(button(m.copy).disabled).toBe(true)
   fireEvent.click(button(m.example))
-  screen.getByText("1.2")
+  expect(document.activeElement).toBe(screen.getByText("1.2").closest("dl"))
   fireEvent.click(button(m.shares))
   expect(button(m.copy).disabled).toBe(true)
   expect(field(m.growth).value).toBe("15")
@@ -26,7 +26,9 @@ it("keeps growth while switching and clears the hidden draft too", async () => {
   edit(m.eps, "5")
   fireEvent.click(button(m.copy))
   await screen.findByText(m.copied)
-  expect(copy.mock.calls[0]?.[0]).toContain("PEG ratio · 1.2")
+  expect(copy).toHaveBeenCalledWith(
+    `${m.peg} · 1.2\n${m.pe} · 18×\n${m.growth} · 15%`
+  )
   expect(fireEvent.mouseDown(button(m.clear))).toBe(false)
   fireEvent.click(button(m.clear))
   expect(document.activeElement).toBe(field(m.price))

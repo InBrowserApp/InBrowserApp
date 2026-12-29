@@ -25,6 +25,7 @@ export default function PegCalculator({
   messages: Messages
 }) {
   const id = useId()
+  const results = useRef<HTMLDListElement>(null)
   const first = useRef<HTMLInputElement>(null)
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
@@ -34,11 +35,10 @@ export default function PegCalculator({
   const fields = modes[mode]
   const empty = Object.values(input).every((v) => !v.trim())
   const { result, errors } = calculate(input, mode, lang, editing)
-  const rows = ["peg", "pe"] as const
   const isolate = (value: string) =>
     lang === "he" || lang === "ar" ? "\u2066" + value + "\u2069" : value
   const copy = result
-    ? ([...rows, "growth"] as const)
+    ? (["peg", "pe", "growth"] as const)
         .map((key) => m[key] + " · " + isolate(result[key]))
         .join("\n")
     : ""
@@ -114,7 +114,7 @@ export default function PegCalculator({
               const next = { ...input }
               for (const key of fields) next[key] = example[key]
               update(next)
-              first.current?.focus()
+              results.current?.focus()
             }}
           >
             <BookOpen />
@@ -138,32 +138,34 @@ export default function PegCalculator({
       </fieldset>
       <section className={panel + " bg-muted/30"}>
         <dl
+          ref={results}
+          tabIndex={-1}
           aria-live="polite"
           aria-atomic="true"
           className="grid gap-4 tabular-nums"
         >
-          {rows.map((key) => (
-            <div
-              key={key}
+          <div className="grid gap-1">
+            <dt className="font-medium">{m.peg}</dt>
+            <dd
+              dir="ltr"
               className={
-                key === "peg"
-                  ? "grid gap-1"
-                  : "flex flex-wrap items-center justify-between gap-2 border-t pt-3"
+                (result?.peg.length ?? 0) <= 12
+                  ? "text-3xl font-semibold sm:text-4xl"
+                  : "text-base font-semibold text-balance sm:text-xl"
               }
             >
-              <dt className="font-medium">{m[key]}</dt>
-              <dd
-                className={
-                  key === "peg" && (result?.[key].length ?? 0) <= 12
-                    ? "text-3xl font-semibold sm:text-4xl"
-                    : "text-base font-semibold text-balance sm:text-xl"
-                }
-                dir="ltr"
-              >
-                {result?.[key] ?? "—"}
-              </dd>
-            </div>
-          ))}
+              {result?.peg ?? "—"}
+            </dd>
+          </div>
+          <div className="flex flex-wrap items-center justify-between gap-2 border-t pt-3">
+            <dt className="font-medium">{m.pe}</dt>
+            <dd
+              dir="ltr"
+              className="text-base font-semibold text-balance sm:text-xl"
+            >
+              {result?.pe ?? "—"}
+            </dd>
+          </div>
         </dl>
         {!Object.keys(errors).length &&
           fields.some((k) => !input[k].trim()) && (
