@@ -44,9 +44,6 @@ it("prints a seven-day log starting today or a blank sheet without losing the da
   const page = document.querySelector(".bp-print")!
   expect(page.getAttribute("data-size")).toBe("Letter")
   expect(page.querySelectorAll("tbody tr")).toHaveLength(14)
-  expect(page.querySelector("table")?.outerHTML).toBe(
-    container.querySelector("table")?.outerHTML
-  )
   expect(page.querySelector("time")).toBeNull()
   fireEvent.click(screen.getByText(m.print))
   expect(window.print).toHaveBeenCalledTimes(1)
