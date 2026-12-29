@@ -70,7 +70,6 @@ export default function SpringMassCalculator({
       <select
         className={select + " w-24"}
         dir="ltr"
-        disabled={!ready}
         aria-label={m.unit.replace("{field}", m[key])}
         value={active[key]}
         onChange={(e) => {
@@ -222,7 +221,6 @@ export default function SpringMassCalculator({
         </div>
         <ToolCopyButton
           key={copy}
-          disabled={!ready}
           value={copy}
           className={action + " justify-self-start"}
           copyLabel={m.copy}
