@@ -14,7 +14,7 @@
   "skipped": "제외된 기록 수",
   "preview": "처음 10개 행의 미리보기입니다. CSV에는 사용 가능한 경우 유형, 앨범 및 Spotify URI도 포함됩니다.",
   "time": "종료 시각(UTC)",
-  "title": "곡 또는 에피소드",
+  "title": "제목",
   "creator": "아티스트 또는 프로그램",
   "duration": "재생 시간(ms)"
 }

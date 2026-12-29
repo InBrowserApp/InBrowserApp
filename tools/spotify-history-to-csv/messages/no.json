@@ -14,7 +14,7 @@
   "skipped": "Utelatte oppføringer",
   "preview": "Forhåndsvisning av de første 10 radene. CSV-filen inkluderer også type, album og Spotify-URI når dette finnes.",
   "time": "Avsluttet (UTC)",
-  "title": "Låt eller episode",
+  "title": "Tittel",
   "creator": "Artist eller program",
   "duration": "Avspilt (ms)"
 }

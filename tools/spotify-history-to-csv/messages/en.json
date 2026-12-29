@@ -14,7 +14,7 @@
   "skipped": "Records omitted",
   "preview": "Preview of the first 10 rows. The CSV also includes type, album and Spotify URI when available.",
   "time": "Ended (UTC)",
-  "title": "Track or episode",
+  "title": "Title",
   "creator": "Artist or show",
   "duration": "Played (ms)"
 }

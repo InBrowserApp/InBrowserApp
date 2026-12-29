@@ -14,7 +14,7 @@
   "skipped": "Dahil edilmeyen kayıtlar",
   "preview": "İlk 10 satırın önizlemesi. CSV, varsa türü, albümü ve Spotify URI değerini de içerir.",
   "time": "Bitiş (UTC)",
-  "title": "Şarkı veya bölüm",
+  "title": "Başlık",
   "creator": "Sanatçı veya program",
   "duration": "Dinlenen süre (ms)"
 }

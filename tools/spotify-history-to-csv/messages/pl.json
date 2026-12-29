@@ -14,7 +14,7 @@
   "skipped": "Pominięte rekordy",
   "preview": "Podgląd pierwszych 10 wierszy. CSV zawiera też typ, album i Spotify URI, jeśli są dostępne.",
   "time": "Zakończono (UTC)",
-  "title": "Utwór lub odcinek",
+  "title": "Tytuł",
   "creator": "Wykonawca lub program",
   "duration": "Czas odtwarzania (ms)"
 }

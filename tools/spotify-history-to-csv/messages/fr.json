@@ -14,7 +14,7 @@
   "skipped": "Enregistrements omis",
   "preview": "Aperçu des 10 premières lignes. Le CSV contient aussi le type, l’album et l’URI Spotify lorsqu’ils sont disponibles.",
   "time": "Fin (UTC)",
-  "title": "Titre ou épisode",
+  "title": "Titre",
   "creator": "Artiste ou émission",
   "duration": "Durée écoutée (ms)"
 }

@@ -14,7 +14,7 @@
   "skipped": "Ausgelassene Datensätze",
   "preview": "Vorschau der ersten 10 Zeilen. Die CSV enthält, falls vorhanden, auch Typ, Album und Spotify-URI.",
   "time": "Beendet (UTC)",
-  "title": "Titel oder Folge",
+  "title": "Titel",
   "creator": "Künstler oder Sendung",
   "duration": "Gespielt (ms)"
 }

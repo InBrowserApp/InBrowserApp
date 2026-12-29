@@ -14,7 +14,7 @@
   "skipped": "Entri yang tidak disertakan",
   "preview": "Pratinjau 10 baris pertama. CSV juga menyertakan jenis, album, dan URI Spotify jika tersedia.",
   "time": "Berakhir (UTC)",
-  "title": "Lagu atau episode",
+  "title": "Judul",
   "creator": "Artis atau acara",
   "duration": "Diputar (ms)"
 }

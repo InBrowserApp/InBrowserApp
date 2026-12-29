@@ -14,7 +14,7 @@
   "skipped": "未匯出的紀錄",
   "preview": "預覽前 10 列。下載的 CSV 另有類型、專輯和 Spotify URI 三欄，缺少的資料會留白。",
   "time": "播放結束時間（UTC）",
-  "title": "歌曲或單集",
+  "title": "標題",
   "creator": "藝人或節目",
   "duration": "播放時長（毫秒）"
 }

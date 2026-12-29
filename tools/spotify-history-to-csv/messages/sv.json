@@ -14,7 +14,7 @@
   "skipped": "Utelämnade poster",
   "preview": "Förhandsvisning av de första 10 raderna. CSV-filen innehåller även typ, album och Spotify-URI när de finns.",
   "time": "Avslutad (UTC)",
-  "title": "Låt eller avsnitt",
+  "title": "Titel",
   "creator": "Artist eller program",
   "duration": "Spelat (ms)"
 }

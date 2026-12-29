@@ -14,7 +14,7 @@
   "skipped": "Record omessi",
   "preview": "Anteprima delle prime 10 righe. Il CSV include anche tipo, album e URI Spotify, se disponibili.",
   "time": "Fine (UTC)",
-  "title": "Brano o episodio",
+  "title": "Titolo",
   "creator": "Artista o programma",
   "duration": "Riprodotto (ms)"
 }
