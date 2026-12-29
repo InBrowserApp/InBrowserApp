@@ -35,8 +35,13 @@ export default function FrictionCalculator({
   const [target, setTarget] = useState<Field>("friction")
   const [kind, setKind] = useState<"kinetic" | "static">("kinetic")
   const [input, setInput] = useState(blank)
-  const [selected, setSelected] =
+  // Changing a result unit must not relabel a saved input in another mode.
+  const [inputs, setInputs] =
     useState<Record<keyof typeof defaults, Unit>>(defaults)
+  const [outputs, setOutputs] =
+    useState<Record<keyof typeof defaults, Unit>>(defaults)
+  const selected =
+    target === "coefficient" ? inputs : { ...inputs, [target]: outputs[target] }
   const known = fields.filter((k) => k !== target)
   const { result, errors, error } = calculate(target, input, selected, lang)
   const label = (key: Field) => (key === "friction" ? m[kind] : m[key])
@@ -64,7 +69,11 @@ export default function FrictionCalculator({
         dir="ltr"
         aria-label={m.unit.replace("{field}", label(key))}
         value={selected[key]}
-        onChange={(e) => setSelected({ ...selected, [key]: e.target.value })}
+        onChange={(e) => {
+          const update = key === target ? setOutputs : setInputs
+          const value = e.target.value
+          update((prev) => ({ ...prev, [key]: value }))
+        }}
       >
         {Object.keys(units).map((u) => (
           <option key={u}>{u}</option>
@@ -167,7 +176,8 @@ export default function FrictionCalculator({
                       coefficient: decimal(0.25),
                     }
               )
-              setSelected(defaults)
+              setInputs(defaults)
+              setOutputs(defaults)
             }}
           >
             <BookOpen />
