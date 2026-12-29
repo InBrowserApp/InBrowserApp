@@ -1,11 +1,17 @@
 ## PEG oranı nasıl hesaplanır?
 
-[Fiyat/kazanç oranını](../pe-ratio-calculator/), [hisse başına kârın](../earnings-per-share-calculator/) yüzde olarak ifade edilen beklenen yıllık büyüme oranına bölün. %15 büyüme için 0,15 değil, **15** kullanın. Fiyatı 90 ve yıllık hisse başına kârı 5 olan bir hissenin F/K oranı 18'dir. **PEG oranı 18 ÷ 15 = 1,2** olur.
+PEG, yatırımcının şirketin kârı için ödediği bedeli [hisse başına kârda](../earnings-per-share-calculator/) (HBK) beklenen büyümeyle karşılaştırır. [F/K oranını](../pe-ratio-calculator/) HBK’nin yüzde olarak ifade edilen yıllık büyüme oranına bölün.
 
-## Farklı büyüme tahminlerine sahip şirketleri karşılaştırma
+Hisse fiyatı 90 TL, yıllık hisse başına kâr 5 TL ise F/K oranı `90 ÷ 5 = 18` olur. Yıllık %15 büyüme için **15** girin. PEG oranı `18 ÷ 15 = 1,2` çıkar. 0,15 girerseniz hesaplamada %0,15 büyüme kullanılır ve sonuç 120 olur.
 
-F/K oranı daha yüksek, 24 olan ve hisse başına kârında %20 büyüme beklenen benzer bir şirketin PEG oranı da **1,2** olur. Benzer şirketleri aynı kâr esasını (geçmiş veya tahmini) ve aynı tahmin dönemini kullanarak karşılaştırın. Üç yıllık bir tahminde üç yıldaki toplam artış yerine yıllıklandırılmış büyüme oranını kullanın. Başlangıçtaki ve öngörülen hisse başına kâr pozitifse bu oranı [CAGR hesaplayıcısıyla](../cagr-calculator/) hesaplayabilirsiniz.
+## İki hisse nasıl karşılaştırılır?
 
-## PEG oranının 1 olması adil değer anlamına gelir mi?
+F/K oranı 24 olan ve HBK’sinin yılda %24 artması beklenen ikinci bir şirketin PEG oranı 1’dir. F/K oranı daha yüksek olsa da PEG oranı daha düşüktür. F/K 24’te kalırken büyüme tahmini %12’ye düşerse PEG iki katına çıkar ve 2 olur.
 
-PEG oranının 1 olması, F/K oranı ile büyüme yüzdesinin sayısal değerlerinin eşit olduğu anlamına gelir. Bu bir alım veya satım sinyali değildir. İlk şirketin büyüme tahmini %15'ten %10'a düşerse fiyat ve hisse başına kâr değişmese bile PEG oranı **1,8**'e yükselir. Tahminler yanlış çıkabilir ve PEG borçları ve temettüleri hesaba katmaz. Zarar veya kârın sabit kalması ya da azalması, geleneksel PEG karşılaştırmasını yararsız kılar.
+Her iki şirket için de son on iki ayın kârını veya gelecek yılın kâr tahminini kullanın. Aynı dönemi kapsayan büyüme tahminlerini karşılaştırın. Birkaç yıllık tahminlerde pozitif başlangıç ve bitiş HBK değerlerinden [bileşik yıllık büyüme oranını](../cagr-calculator/) hesaplayabilirsiniz.
+
+HBK’nin 5’ten 5,75’e çıkması bekleniyorsa %15 büyümenin başlangıç değeri 5’tir. F/K hesabında 5’i kullanın. 5,75 kullanırsanız aynı büyümeyi iki kez hesaba katarsınız.
+
+## PEG oranının 1 olması ne anlama gelir?
+
+F/K oranı ile yüzde cinsinden büyüme oranı sayısal olarak eşittir. Bu tek başına bir alım sinyali değildir. Tahminler değişebilir ve PEG borçları, riskleri ya da temettüleri hesaba katmaz. Büyüme sıfırsa sıfıra bölme nedeniyle sonuç tanımsızdır. Şirket zarar ediyorsa veya kârı azalıyorsa karşılaştırma yanıltıcı olabilir.

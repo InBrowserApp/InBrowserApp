@@ -1,11 +1,17 @@
-## Zo bereken je de PEG-ratio
+## Hoe bereken je de PEG-ratio?
 
-Deel de [koers-winstverhouding](../pe-ratio-calculator/) door de verwachte jaarlijkse groei van de [winst per aandeel](../earnings-per-share-calculator/), uitgedrukt als percentage. Gebruik voor 15% groei **15**, niet 0,15. Een aandeel met een koers van 90 en een jaarlijkse WPA van 5 heeft een K/W van 18. De **PEG is 18 ÷ 15 = 1,2**.
+De PEG-ratio laat zien hoe de prijs die je voor de winst betaalt zich verhoudt tot de verwachte groei van de [winst per aandeel](../earnings-per-share-calculator/) (WPA). Deel de [koers-winstverhouding](../pe-ratio-calculator/) door het jaarlijkse groeipercentage van de WPA.
 
-## Bedrijven met verschillende groeiprognoses vergelijken
+Bij een koers van € 90 en een jaarwinst van € 5 per aandeel is de K/W `90 ÷ 5 = 18`. Vul voor 15% groei per jaar **15** in. De PEG-ratio is dan `18 ÷ 15 = 1,2`. Vul je 0,15 in, dan reken je met 0,15% groei en krijg je 120.
 
-Een vergelijkbaar bedrijf met een hogere K/W van 24 en een verwachte WPA-groei van 20% heeft ook een PEG van **1,2**. Vergelijk soortgelijke bedrijven op dezelfde winstbasis (historisch of verwacht) en met dezelfde prognosehorizon. Gebruik voor een prognose over drie jaar het jaarlijkse groeipercentage, niet de totale stijging over drie jaar. Je kunt dit berekenen uit een positieve begin-WPA en verwachte WPA met de [CAGR-calculator](../cagr-calculator/).
+## Twee aandelen vergelijken
 
-## Betekent een PEG van 1 een eerlijke waardering?
+Een tweede aandeel met een K/W van 24 en een verwachte groei van 24% per jaar heeft een PEG-ratio van 1. De K/W is hoger, maar de PEG-ratio is lager. Daalt de groeiverwachting naar 12% en blijft de K/W gelijk, dan verdubbelt de PEG-ratio naar 2.
 
-Een PEG van 1 betekent dat de K/W en het groeipercentage dezelfde getalswaarde hebben. Het is geen koop- of verkoopsignaal. Daalt de groeiprognose van het eerste bedrijf van 15% naar 10%, dan stijgt de PEG naar **1,8**, ook als de koers en WPA gelijk blijven. Prognoses kunnen verkeerd uitpakken en de PEG houdt geen rekening met schulden of dividenden. Bij verlies of een gelijkblijvende of dalende winst is een gebruikelijke PEG-vergelijking weinig zinvol.
+Neem voor beide bedrijven de winst van de afgelopen twaalf maanden of de verwachte winst voor volgend jaar. Kies dezelfde prognoseperiode. Bij een meerjarige prognose kun je met een positieve begin- en eindwaarde van de WPA het [samengestelde jaarlijkse groeipercentage](../cagr-calculator/) berekenen.
+
+Stijgt de WPA volgens de prognose van 5 naar 5,75, dan is 5 de basis voor de groei van 15%. Bereken de K/W dus met 5. Met 5,75 zou je dezelfde groei dubbel meetellen.
+
+## Wat betekent een PEG-ratio van 1?
+
+De K/W is dan getalsmatig gelijk aan het groeipercentage. Dat is op zichzelf geen koopsignaal. Prognoses kunnen veranderen en de PEG-ratio houdt geen rekening met schulden, risico en dividend. Zonder groei zou je door nul delen. Bij verlies of dalende winst is de vergelijking misleidend.

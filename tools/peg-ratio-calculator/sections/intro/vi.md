@@ -1,11 +1,15 @@
-## Cách tính tỷ số PEG
+## Cách tính chỉ số PEG
 
-Chia [tỷ số giá trên lợi nhuận (P/E)](../pe-ratio-calculator/) cho mức tăng trưởng hằng năm dự kiến của [lợi nhuận trên mỗi cổ phiếu (EPS)](../earnings-per-share-calculator/), tính theo phần trăm. Với mức tăng trưởng 15%, dùng **15**, không dùng 0,15. Cổ phiếu có giá 90 và EPS hằng năm là 5 có P/E bằng 18. **PEG là 18 ÷ 15 = 1,2**.
+PEG giúp so sánh mức định giá cổ phiếu khi xét đến triển vọng tăng trưởng lợi nhuận. Chia [hệ số P/E](../pe-ratio-calculator/) cho số phần trăm tăng trưởng [lợi nhuận trên mỗi cổ phiếu (EPS)](../earnings-per-share-calculator/) dự kiến mỗi năm.
 
-## So sánh các công ty có dự báo tăng trưởng khác nhau
+Nếu giá cổ phiếu là 90 nghìn đồng và EPS cả năm là 5 nghìn đồng thì P/E bằng `90 ÷ 5 = 18` lần. Nếu dự kiến EPS tăng 15% mỗi năm, nhập **15** để được PEG bằng `18 ÷ 15 = 1,2`. Nhập 0,15 nghĩa là tăng 0,15%, khi đó PEG sẽ là 120.
 
-Một công ty cùng ngành có P/E cao hơn là 24 và mức tăng trưởng EPS dự kiến 20% cũng có PEG bằng **1,2**. Hãy so sánh các doanh nghiệp tương tự bằng cùng cơ sở lợi nhuận (quá khứ hoặc dự phóng) và cùng thời hạn dự báo. Với dự báo ba năm, hãy dùng tỷ lệ tăng trưởng hằng năm, không dùng tổng mức tăng trong ba năm. Nếu EPS ban đầu và EPS dự phóng đều dương, bạn có thể tính tỷ lệ này bằng [máy tính CAGR](../cagr-calculator/).
+## So sánh hai cổ phiếu
 
-## PEG bằng 1 có nghĩa là giá trị hợp lý?
+Một cổ phiếu khác có P/E là 24 lần và EPS dự kiến tăng 24% mỗi năm nên PEG bằng 1. Cổ phiếu này có P/E cao hơn nhưng PEG thấp hơn. Nếu dự báo tăng trưởng giảm xuống 12% và P/E vẫn là 24, PEG sẽ tăng lên 2.
 
-PEG bằng 1 nghĩa là P/E và tỷ lệ tăng trưởng tính theo phần trăm có cùng giá trị số. Đây không phải tín hiệu mua hay bán. Nếu dự báo tăng trưởng của công ty đầu tiên giảm từ 15% xuống 10%, PEG sẽ tăng lên **1,8** dù giá và EPS không đổi. Dự báo có thể sai và PEG không xét đến nợ hay cổ tức. Khi doanh nghiệp thua lỗ hoặc lợi nhuận đi ngang hay giảm, so sánh PEG thông thường ít hữu ích.
+Hãy dùng cùng cơ sở lợi nhuận, chẳng hạn lợi nhuận 12 tháng gần nhất, và cùng kỳ dự báo. Với dự báo nhiều năm, nếu EPS đầu kỳ và cuối kỳ đều dương, hãy tính [tốc độ tăng trưởng kép hằng năm (CAGR)](../cagr-calculator/).
+
+## PEG bằng 1 có ý nghĩa gì?
+
+Khi đó hệ số P/E bằng số phần trăm tăng trưởng. Chỉ riêng PEG không thể xác định giá hợp lý hay thời điểm mua bán. Dự báo có thể thay đổi và PEG không tính đến nợ, rủi ro hay cổ tức. Tăng trưởng bằng 0 khiến phép chia không xác định. Khi doanh nghiệp lỗ hoặc lợi nhuận giảm, so sánh bằng PEG dễ gây hiểu lầm.

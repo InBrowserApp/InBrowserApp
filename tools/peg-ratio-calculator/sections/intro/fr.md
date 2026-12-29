@@ -1,11 +1,17 @@
-## Comment calculer le ratio PEG
+## Comment calculer le ratio PEG ?
 
-Divisez le [ratio cours/bénéfice](../pe-ratio-calculator/) par le taux de croissance annuelle prévu du [bénéfice par action](../earnings-per-share-calculator/), exprimé en pourcentage. Pour une croissance de 15 %, utilisez **15**, et non 0,15. Une action cotée à 90 avec un BPA annuel de 5 a un PER de 18. Son **PEG est de 18 ÷ 15 = 1,2**.
+Le PEG met en regard le prix payé pour les bénéfices d’une entreprise et la croissance attendue de son [bénéfice par action](../earnings-per-share-calculator/) (BPA). Divisez le [PER](../pe-ratio-calculator/) par le taux de croissance annuel du BPA exprimé en pourcentage.
 
-## Comparer des entreprises aux prévisions de croissance différentes
+Pour un cours de 90 € et un BPA annuel de 5 €, le PER vaut `90 ÷ 5 = 18`. Pour une croissance de 15 % par an, saisissez **15**. Le PEG vaut alors `18 ÷ 15 = 1,2`. Saisir 0,15 revient à prévoir une croissance de 0,15 %, ce qui donne un PEG de 120.
 
-Une entreprise comparable dont le PER est plus élevé, à 24, et dont la croissance prévue du BPA est de 20 % a aussi un PEG de **1,2**. Comparez des entreprises similaires sur la même base de bénéfices (passés ou prévisionnels) et sur le même horizon de prévision. Pour une prévision à trois ans, utilisez le taux de croissance annualisé, et non la hausse totale sur trois ans. Vous pouvez le calculer à partir d’un BPA initial et d’un BPA prévu positifs avec le [calculateur de taux de croissance annuel composé](../cagr-calculator/).
+## Comparer deux actions
 
-## Un PEG de 1 signifie-t-il une juste valorisation ?
+Une deuxième action dont le PER est de 24 et la croissance attendue de 24 % par an affiche un PEG de 1. Son PER est plus élevé, mais son PEG est plus faible. Si la prévision passe à 12 % à PER constant, le PEG double et atteint 2.
 
-Un PEG de 1 signifie que le PER et le pourcentage de croissance ont la même valeur numérique. Ce n’est pas un signal d’achat ou de vente. Si la prévision de croissance de la première entreprise passe de 15 % à 10 %, son PEG monte à **1,8**, même si le cours et le BPA restent inchangés. Les prévisions peuvent être erronées et le PEG ne tient compte ni de la dette ni des dividendes. En cas de perte ou de bénéfices stagnants ou en baisse, une comparaison classique du PEG est peu utile.
+Retenez la même période de référence pour les bénéfices des deux entreprises, par exemple les douze derniers mois ou l’année à venir. Comparez des prévisions de même durée. Sur plusieurs années, calculez le [taux de croissance annuel composé](../cagr-calculator/) à partir de deux BPA positifs, initial et final.
+
+Si le BPA doit passer de 5 à 5,75, la croissance de 15 % se mesure par rapport à 5. Utilisez ce montant pour calculer le PER. Avec 5,75, vous compteriez deux fois la même croissance.
+
+## Que signifie un PEG de 1 ?
+
+La valeur du PER correspond au pourcentage de croissance. Cette égalité ne constitue pas un signal d’achat. Les prévisions peuvent évoluer et le PEG ignore la dette, les risques et les dividendes. Une croissance nulle entraîne une division par zéro. En cas de pertes ou de baisse du BPA, la comparaison peut induire en erreur.

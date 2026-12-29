@@ -1,11 +1,17 @@
-## Så beräknar du PEG-talet
+## Hur beräknar man PEG-talet?
 
-Dela [P/E-talet](../pe-ratio-calculator/) med den förväntade årliga tillväxttakten för [vinst per aktie](../earnings-per-share-calculator/), uttryckt i procent. För 15 % tillväxt använder du **15**, inte 0,15. En aktie med kursen 90 och årlig VPA på 5 har ett P/E-tal på 18. Dess **PEG är 18 ÷ 15 = 1,2**.
+PEG-talet visar hur priset du betalar för bolagets vinst förhåller sig till den förväntade tillväxten i [vinst per aktie](../earnings-per-share-calculator/) (VPA). Dela [P/E-talet](../pe-ratio-calculator/) med den årliga tillväxttakten i procent.
 
-## Jämföra bolag med olika tillväxtprognoser
+Med en aktiekurs på 90 kr och en årsvinst på 5 kr per aktie blir P/E-talet `90 ÷ 5 = 18`. Ange **15** för 15 % årlig tillväxt. PEG-talet blir då `18 ÷ 15 = 1,2`. Skriver du 0,15 motsvarar det en tillväxt på 0,15 % och du får 120.
 
-Ett jämförbart bolag med ett högre P/E-tal på 24 och förväntad VPA-tillväxt på 20 % har också ett PEG på **1,2**. Jämför liknande bolag med samma vinstunderlag (historiskt eller prognostiserat) och samma prognosperiod. För en treårsprognos använder du den årliga tillväxttakten, inte den totala ökningen över tre år. Du kan beräkna den från positiv VPA vid start och prognostiserad VPA med [CAGR-kalkylatorn](../cagr-calculator/).
+## Jämför två aktier
 
-## Betyder PEG på 1 att aktien är rätt värderad?
+En annan aktie har ett P/E-tal på 24 och en förväntad vinsttillväxt på 24 % per år. PEG-talet är 1. Trots ett högre P/E-tal är PEG-talet lägre. Om prognosen sänks till 12 % och P/E-talet ligger kvar på 24 fördubblas PEG-talet till 2.
 
-PEG på 1 betyder att P/E-talet och tillväxtprocenten har samma numeriska värde. Det är ingen köp- eller säljsignal. Om det första bolagets tillväxtprognos sjunker från 15 % till 10 % stiger dess PEG till **1,8**, även om kurs och VPA är oförändrade. Prognoser kan vara fel och PEG tar inte hänsyn till skulder eller utdelningar. Vid förlust eller oförändrad eller minskande vinst är en vanlig PEG-jämförelse föga användbar.
+Använd antingen vinsten för de senaste tolv månaderna eller prognosen för nästa år för båda bolagen. Jämför tillväxtprognoser för samma tidsperiod. Vid fleråriga prognoser kan du beräkna [genomsnittlig årlig tillväxt](../cagr-calculator/) från positiva start- och slutvärden för vinsten per aktie.
+
+Om vinsten per aktie väntas öka från 5 till 5,75 utgår tillväxten på 15 % från 5. Använd därför 5 när du beräknar P/E-talet. Med 5,75 skulle du räkna med samma tillväxt två gånger.
+
+## Vad betyder ett PEG-tal på 1?
+
+P/E-talet har då samma siffervärde som tillväxttakten i procent. Det är i sig ingen köpsignal. Prognoser kan ändras och PEG-talet tar inte hänsyn till skulder, risk eller utdelning. Vid nolltillväxt blir det division med noll. Vid förlust eller sjunkande vinst kan jämförelsen bli missvisande.

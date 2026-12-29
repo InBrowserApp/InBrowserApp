@@ -1,11 +1,17 @@
 ## Cómo calcular el ratio PEG
 
-Divide el [ratio precio-beneficio](../pe-ratio-calculator/) entre la tasa de crecimiento anual prevista del [beneficio por acción](../earnings-per-share-calculator/) expresada como porcentaje. Para un crecimiento del 15 %, usa **15**, no 0,15. Una acción con un precio de 90 y un BPA anual de 5 tiene un PER de 18. Su **PEG es 18 ÷ 15 = 1,2**.
+El PEG relaciona el precio que se paga por los beneficios de una empresa con el crecimiento previsto del [beneficio por acción](../earnings-per-share-calculator/) (BPA). Divide el [PER](../pe-ratio-calculator/) entre la tasa anual de crecimiento del BPA expresada en porcentaje.
 
-## Comparar empresas con distintas previsiones de crecimiento
+Si la acción cotiza a 90 € y el BPA anual es de 5 €, el PER es `90 ÷ 5 = 18`. Para un crecimiento del 15 % anual, introduce **15**. El PEG será `18 ÷ 15 = 1,2`. Si escribes 0,15, estarás indicando un crecimiento del 0,15 % y obtendrás 120.
 
-Una empresa comparable con un PER mayor de 24 y un crecimiento previsto del BPA del 20 % también tiene un PEG de **1,2**. Compara empresas similares usando la misma base de beneficios (pasados o previstos) y el mismo horizonte de previsión. Para una previsión a tres años, usa la tasa de crecimiento anualizada, no el aumento total de los tres años. Puedes calcularla a partir de un BPA inicial y uno previsto positivos con la [calculadora CAGR](../cagr-calculator/).
+## Cómo comparar dos acciones
 
-## ¿Un PEG de 1 significa un precio justo?
+Otra empresa con un PER de 24 y un crecimiento previsto del 24 % anual tiene un PEG de 1. Aunque su PER es mayor, su PEG es menor. Si la previsión baja al 12 % y el PER sigue en 24, el PEG se duplica hasta 2.
 
-Un PEG de 1 significa que el PER y el porcentaje de crecimiento tienen el mismo valor numérico. No es una señal de compra ni de venta. Si la previsión de crecimiento de la primera empresa baja del 15 % al 10 %, su PEG sube a **1,8**, aunque el precio y el BPA no cambien. Las previsiones pueden fallar y el PEG no incluye la deuda ni los dividendos. Si hay pérdidas o los beneficios se estancan o disminuyen, una comparación convencional del PEG resulta poco útil.
+Usa la misma base de beneficios en ambos casos, ya sean los últimos doce meses o las previsiones del próximo año. Compara periodos de igual duración. Si tienes un BPA inicial y otro final positivos, calcula la [tasa de crecimiento anual compuesto](../cagr-calculator/) para una proyección de varios años.
+
+Si el BPA pasa de 5 a 5,75, el crecimiento del 15 % parte de 5. Usa ese 5 en el PER. Con 5,75 contarías dos veces el mismo crecimiento.
+
+## ¿Qué significa un PEG de 1?
+
+El PER coincide numéricamente con el porcentaje de crecimiento. Esa coincidencia no indica por sí sola que convenga comprar. Las previsiones pueden cambiar y el PEG omite deuda, riesgo y dividendos. Con crecimiento nulo se dividiría entre cero. Si hay pérdidas o el BPA disminuye, la comparación puede resultar engañosa.

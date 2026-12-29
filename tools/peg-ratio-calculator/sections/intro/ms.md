@@ -1,11 +1,15 @@
 ## Cara mengira nisbah PEG
 
-Bahagikan [nisbah harga kepada pendapatan (P/E)](../pe-ratio-calculator/) dengan jangkaan kadar pertumbuhan tahunan [pendapatan sesaham (EPS)](../earnings-per-share-calculator/) yang dinyatakan sebagai peratusan. Untuk pertumbuhan 15%, gunakan **15**, bukan 0.15. Saham berharga 90 dengan EPS tahunan 5 mempunyai P/E 18. **PEG ialah 18 ÷ 15 = 1.2**.
+Nisbah PEG mengambil kira jangkaan pertumbuhan pendapatan apabila menilai harga saham. Bahagikan [nisbah harga kepada pendapatan (P/E)](../pe-ratio-calculator/) dengan angka peratusan pertumbuhan tahunan [pendapatan sesaham (EPS)](../earnings-per-share-calculator/) yang diunjurkan.
 
-## Membandingkan syarikat dengan unjuran pertumbuhan berbeza
+Jika harga saham RM90 dan EPS tahunan RM5, P/E ialah `90 ÷ 5 = 18` kali. Untuk pertumbuhan 15% setahun, masukkan **15**. PEG ialah `18 ÷ 15 = 1.2`. Jika anda memasukkan 0.15, kadar pertumbuhan menjadi 0.15% dan PEG menjadi 120.
 
-Syarikat setara dengan P/E yang lebih tinggi, iaitu 24, dan jangkaan pertumbuhan EPS 20% juga mempunyai PEG **1.2**. Bandingkan perniagaan yang serupa menggunakan asas pendapatan yang sama (sejarah atau unjuran) dan tempoh ramalan yang sama. Untuk unjuran tiga tahun, gunakan kadar pertumbuhan tahunan, bukan jumlah kenaikan sepanjang tiga tahun. Jika EPS awal dan unjuran kedua-duanya positif, gunakan [kalkulator CAGR](../cagr-calculator/) untuk mengiranya.
+## Membandingkan dua saham
 
-## Adakah PEG 1 bermakna nilai saksama?
+Saham kedua dengan P/E 24 kali dan unjuran pertumbuhan EPS 24% setahun mempunyai PEG 1. Walaupun P/E lebih tinggi, PEG lebih rendah. Jika unjuran pertumbuhan turun kepada 12% dan P/E kekal pada 24, PEG meningkat kepada 2.
 
-PEG 1 bermakna nilai angka P/E dan peratusan pertumbuhan adalah sama. Ia bukan isyarat beli atau jual. Jika unjuran pertumbuhan syarikat pertama turun daripada 15% kepada 10%, PEG meningkat kepada **1.8** walaupun harga dan EPS tidak berubah. Unjuran boleh tersilap, dan PEG tidak mengambil kira hutang dan dividen. Jika syarikat rugi atau pendapatan tidak berubah atau menurun, perbandingan PEG konvensional kurang berguna.
+Gunakan asas pendapatan yang sama, misalnya pendapatan 12 bulan lalu, dan tempoh unjuran yang sama. Bagi unjuran beberapa tahun, gunakan [kadar pertumbuhan tahunan terkompaun (CAGR)](../cagr-calculator/) jika EPS awal dan akhir kedua-duanya positif.
+
+## Apakah maksud PEG bernilai 1?
+
+Angka P/E sama dengan angka peratusan pertumbuhan. Nilai ini sahaja tidak menentukan harga wajar atau masa untuk membeli atau menjual. Unjuran boleh berubah dan PEG tidak mengambil kira hutang, risiko atau dividen. Pembahagian dengan sifar tidak boleh dilakukan. Kerugian atau kemerosotan pendapatan boleh mengelirukan apabila membandingkan saham.

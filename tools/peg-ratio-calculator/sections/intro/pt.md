@@ -1,11 +1,17 @@
-## Como calcular o índice PEG
+## Como calcular o índice PEG?
 
-Divida a [relação preço/lucro](../pe-ratio-calculator/) pela taxa de crescimento anual prevista do [lucro por ação](../earnings-per-share-calculator/), expressa em porcentagem. Para um crescimento de 15%, use **15**, não 0,15. Uma ação com preço de 90 e LPA anual de 5 tem P/L de 18. Seu **PEG é 18 ÷ 15 = 1,2**.
+O PEG compara quanto o investidor paga pelo lucro da empresa com a expectativa de crescimento do [lucro por ação](../earnings-per-share-calculator/) (LPA). Divida o [índice P/L](../pe-ratio-calculator/) pela taxa anual de crescimento do LPA expressa em porcentagem.
 
-## Comparar empresas com diferentes previsões de crescimento
+Se a ação custa R$ 90 e o LPA anual é de R$ 5, o P/L é `90 ÷ 5 = 18`. Para um crescimento de 15% ao ano, digite **15**. O PEG será `18 ÷ 15 = 1,2`. Digitar 0,15 indica crescimento de 0,15% e resulta em um PEG de 120.
 
-Uma empresa comparável com P/L maior, de 24, e crescimento previsto do LPA de 20% também tem PEG de **1,2**. Compare empresas semelhantes usando a mesma base de lucros (passados ou projetados) e o mesmo horizonte de previsão. Para uma previsão de três anos, use a taxa de crescimento anualizada, não o aumento total dos três anos. Você pode calculá-la a partir de um LPA inicial e um projetado positivos com a [calculadora de CAGR](../cagr-calculator/).
+## Como comparar duas ações
 
-## Um PEG de 1 significa preço justo?
+Uma segunda empresa com P/L de 24 e crescimento previsto de 24% ao ano tem PEG de 1. Apesar do P/L mais alto, seu PEG é menor. Se a projeção cair para 12% e o P/L continuar em 24, o PEG dobra e chega a 2.
 
-Um PEG de 1 significa que o P/L e a porcentagem de crescimento têm o mesmo valor numérico. Isso não é um sinal de compra ou venda. Se a previsão de crescimento da primeira empresa cair de 15% para 10%, seu PEG sobe para **1,8**, mesmo com preço e LPA inalterados. As previsões podem estar erradas, e o PEG não considera dívidas nem dividendos. Em caso de prejuízo ou de lucros estáveis ou em queda, uma comparação convencional do PEG é pouco útil.
+Use a mesma base de lucro para as duas empresas, como os últimos doze meses ou a projeção para o próximo ano. Compare estimativas de crescimento para o mesmo prazo. Para vários anos, use a [calculadora de CAGR](../cagr-calculator/) para obter a taxa anual composta a partir de valores positivos do LPA inicial e final.
+
+Se o LPA deve passar de 5 para 5,75, o crescimento de 15% tem como base o valor de 5. Use 5 no cálculo do P/L. Com 5,75 você contaria o mesmo crescimento duas vezes.
+
+## O que significa um PEG de 1?
+
+O P/L tem o mesmo valor numérico da taxa de crescimento em porcentagem. Isso por si só não é um sinal de compra. As projeções podem mudar e o PEG não considera dívidas, riscos ou dividendos. Crescimento zero leva a uma divisão por zero. Com prejuízo ou queda nos lucros, a comparação pode enganar.

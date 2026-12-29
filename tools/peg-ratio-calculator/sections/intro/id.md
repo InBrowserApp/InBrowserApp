@@ -1,11 +1,15 @@
 ## Cara menghitung rasio PEG
 
-Bagi [rasio harga terhadap laba (P/E)](../pe-ratio-calculator/) dengan perkiraan tingkat pertumbuhan tahunan [laba per saham (EPS)](../earnings-per-share-calculator/) dalam persen. Untuk pertumbuhan 15%, gunakan **15**, bukan 0,15. Saham dengan harga 90 dan EPS tahunan 5 memiliki P/E 18. **PEG-nya adalah 18 ÷ 15 = 1,2**.
+Rasio PEG mengaitkan harga yang dibayar investor untuk setiap satuan laba dengan proyeksi pertumbuhan laba. Bagi [rasio P/E](../pe-ratio-calculator/) dengan angka persentase pertumbuhan [laba per saham (EPS)](../earnings-per-share-calculator/) per tahun.
 
-## Membandingkan perusahaan dengan perkiraan pertumbuhan berbeda
+Jika harga saham Rp90 dan EPS tahunan Rp5, P/E adalah `90 ÷ 5 = 18` kali. Untuk pertumbuhan 15% per tahun, masukkan **15**. Hasilnya `18 ÷ 15 = 1,2`. Jika Anda memasukkan 0,15, pertumbuhan dianggap 0,15% dan PEG menjadi 120.
 
-Perusahaan sejenis dengan P/E lebih tinggi, yaitu 24, dan perkiraan pertumbuhan EPS 20% juga memiliki PEG **1,2**. Bandingkan bisnis serupa dengan dasar laba yang sama (historis atau proyeksi) dan periode perkiraan yang sama. Untuk perkiraan tiga tahun, gunakan tingkat pertumbuhan tahunan, bukan kenaikan total selama tiga tahun. Jika EPS awal dan proyeksi sama-sama positif, gunakan [kalkulator CAGR](../cagr-calculator/) untuk menghitungnya.
+## Membandingkan dua saham
 
-## Apakah PEG 1 berarti nilai wajar?
+Saham lain dengan P/E 24 kali dan proyeksi pertumbuhan EPS 24% per tahun memiliki PEG 1. P/E lebih tinggi, tetapi PEG lebih rendah. Jika proyeksi pertumbuhan turun menjadi 12% dan P/E tetap 24, PEG naik menjadi 2.
 
-PEG 1 berarti nilai numerik P/E sama dengan persentase pertumbuhan. Ini bukan sinyal untuk membeli atau menjual. Jika perkiraan pertumbuhan perusahaan pertama turun dari 15% menjadi 10%, PEG naik menjadi **1,8** meskipun harga dan EPS tidak berubah. Perkiraan bisa keliru, dan PEG tidak memperhitungkan utang atau dividen. Saat perusahaan merugi atau labanya tetap atau menurun, perbandingan PEG konvensional kurang bermanfaat.
+Gunakan dasar laba yang sama, misalnya laba 12 bulan terakhir, dan periode proyeksi yang sama untuk kedua saham. Untuk proyeksi beberapa tahun dengan EPS awal dan akhir positif, hitung [tingkat pertumbuhan tahunan majemuk (CAGR)](../cagr-calculator/).
+
+## Apa arti PEG sebesar 1?
+
+Angka P/E sama dengan angka persentase pertumbuhan. Nilai ini saja tidak menentukan harga wajar atau waktu jual beli. Proyeksi bisa berubah dan PEG mengabaikan utang, risiko, serta dividen. Pertumbuhan nol membuat pembagian tidak terdefinisi. Kerugian atau penurunan laba bisa membuat perbandingan menyesatkan.

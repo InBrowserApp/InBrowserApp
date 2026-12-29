@@ -1,11 +1,17 @@
-## So berechnest du das PEG-Verhältnis
+## Wie berechnet man die PEG-Ratio?
 
-Teile das [Kurs-Gewinn-Verhältnis](../pe-ratio-calculator/) durch die erwartete jährliche Wachstumsrate des [Gewinns je Aktie](../earnings-per-share-calculator/) in Prozent. Verwende für 15 % Wachstum **15**, nicht 0,15. Bei einem Aktienkurs von 90 und einem jährlichen Gewinn je Aktie von 5 beträgt das KGV 18. Das **PEG beträgt 18 ÷ 15 = 1,2**.
+Das Kurs-Gewinn-Wachstums-Verhältnis (PEG) setzt das [Kurs-Gewinn-Verhältnis](../pe-ratio-calculator/) ins Verhältnis zum erwarteten jährlichen Wachstum des [Gewinns je Aktie](../earnings-per-share-calculator/). Teile das KGV durch die Wachstumsrate in Prozent.
 
-## Unternehmen mit unterschiedlichen Wachstumsprognosen vergleichen
+Bei 90 € Aktienkurs und 5 € Jahresgewinn je Aktie beträgt das KGV `90 ÷ 5 = 18`. Gib für 15 % Wachstum **15** ein. Damit ergibt sich eine PEG-Ratio von `18 ÷ 15 = 1,2`. Mit 0,15 würdest du nur 0,15 % Wachstum ansetzen und 120 erhalten.
 
-Ein vergleichbares Unternehmen mit einem höheren KGV von 24 und einem erwarteten Gewinnwachstum je Aktie von 20 % hat ebenfalls ein PEG von **1,2**. Vergleiche ähnliche Unternehmen auf derselben Gewinnbasis (vergangenheits- oder zukunftsbezogen) und mit demselben Prognosezeitraum. Verwende bei einer Dreijahresprognose die annualisierte Wachstumsrate, nicht den Gesamtzuwachs über drei Jahre. Du kannst sie aus einem positiven Ausgangswert und einem positiven prognostizierten Gewinn je Aktie mit dem [CAGR-Rechner](../cagr-calculator/) berechnen.
+## Zwei Aktien vergleichen
 
-## Bedeutet ein PEG von 1 eine faire Bewertung?
+Bei einer zweiten Aktie mit KGV 24 und 24 % erwartetem Wachstum liegt die PEG-Ratio bei 1. Trotz höherem KGV fällt sie niedriger aus. Sinkt die Prognose bei gleichem KGV auf 12 %, verdoppelt sich die PEG-Ratio auf 2.
 
-Ein PEG von 1 bedeutet, dass KGV und Wachstumsprozentsatz denselben Zahlenwert haben. Es ist kein Kauf- oder Verkaufssignal. Fällt die Wachstumsprognose des ersten Unternehmens von 15 % auf 10 %, steigt sein PEG bei unverändertem Kurs und Gewinn je Aktie auf **1,8**. Prognosen können falsch sein; zudem berücksichtigt das PEG weder Schulden noch Dividenden. Bei Verlusten oder stagnierenden beziehungsweise sinkenden Gewinnen ist ein herkömmlicher PEG-Vergleich wenig hilfreich.
+Nutze für beide Aktien entweder die Gewinne der letzten zwölf Monate oder die Schätzungen für das nächste Jahr. Vergleiche Prognosen über denselben Zeitraum. Aus positiven Anfangs- und Endwerten lässt sich die jährliche Wachstumsrate mit dem [CAGR-Rechner](../cagr-calculator/) bestimmen.
+
+Soll der Gewinn je Aktie von 5 auf 5,75 steigen, beziehen sich die 15 % auf den Ausgangswert 5. Berechne das KGV daher mit 5. Mit 5,75 würdest du dasselbe Wachstum zweimal berücksichtigen.
+
+## Was bedeutet eine PEG-Ratio von 1?
+
+Das KGV entspricht dann zahlenmäßig der Wachstumsrate in Prozent. Das allein ist kein Kaufsignal. Prognosen können sich ändern, und Verschuldung, Dividenden und Risiken fehlen im Vergleich. Bei null Wachstum ist die Division nicht definiert. Bei Verlusten oder sinkenden Gewinnen führt der Vergleich in die Irre.

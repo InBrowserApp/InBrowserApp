@@ -1,11 +1,17 @@
-## Slik beregner du PEG-forholdet
+## Hvordan beregner du PEG?
 
-Del [P/E-forholdet](../pe-ratio-calculator/) på forventet årlig vekst i [resultat per aksje](../earnings-per-share-calculator/), uttrykt i prosent. For 15 % vekst bruker du **15**, ikke 0,15. En aksje med kurs 90 og årlig EPS på 5 har P/E på 18. **PEG er 18 ÷ 15 = 1,2**.
+PEG viser hvordan prisen du betaler for selskapets inntjening, står i forhold til forventet vekst i [resultat per aksje](../earnings-per-share-calculator/) (EPS). Del [P/E-tallet](../pe-ratio-calculator/) på den årlige veksten i EPS målt i prosent.
 
-## Sammenligne selskaper med ulike vekstanslag
+Med en aksjekurs på 90 kr og et årsresultat på 5 kr per aksje blir P/E `90 ÷ 5 = 18`. Skriv **15** for 15 % årlig vekst. Da blir PEG `18 ÷ 15 = 1,2`. Skriver du 0,15, tilsvarer det en vekst på 0,15 %, og du får 120.
 
-Et sammenlignbart selskap med høyere P/E på 24 og forventet EPS-vekst på 20 % har også PEG på **1,2**. Sammenlign lignende selskaper med samme resultatgrunnlag (historisk eller forventet) og samme prognoseperiode. For en treårsprognose bruker du årlig vekstrate, ikke samlet økning over tre år. Du kan beregne den fra positiv start-EPS og forventet EPS med [CAGR-kalkulatoren](../cagr-calculator/).
+## Sammenlign to aksjer
 
-## Betyr PEG på 1 at aksjen er riktig priset?
+En annen aksje med P/E på 24 og forventet årlig vekst på 24 % har et PEG-tall på 1. P/E er høyere, men PEG er lavere. Hvis vekstanslaget faller til 12 % og P/E fortsatt er 24, dobles PEG til 2.
 
-PEG på 1 betyr at P/E og vekstprosenten har samme tallverdi. Det er ikke et kjøps- eller salgssignal. Hvis vekstanslaget for det første selskapet faller fra 15 % til 10 %, stiger PEG til **1,8** selv om kurs og EPS er uendret. Prognoser kan være feil, og PEG tar ikke hensyn til gjeld eller utbytte. Ved tap eller uendret eller fallende resultat er en vanlig PEG-sammenligning lite nyttig.
+Bruk enten resultatet for de siste tolv månedene eller anslaget for neste år for begge selskapene. Sammenlign prognoser for samme tidsrom. Går prognosen over flere år, kan du finne [årlig sammensatt vekst](../cagr-calculator/) fra positive start- og sluttverdier for EPS.
+
+Hvis EPS ventes å øke fra 5 til 5,75, tar veksten på 15 % utgangspunkt i 5. Bruk derfor 5 når du beregner P/E. Med 5,75 ville du ha regnet med samme vekst to ganger.
+
+## Hva betyr en PEG på 1?
+
+P/E og veksten i prosent har da samme tallverdi. Det er ikke et kjøpssignal i seg selv. Anslag kan endre seg, og PEG tar ikke hensyn til gjeld, risiko eller utbytte. Ved nullvekst må du dele på null. Ved tap eller fallende resultat kan sammenligningen bli misvisende.
