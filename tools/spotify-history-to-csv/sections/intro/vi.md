@@ -10,6 +10,6 @@ Dấu thời gian ghi lại thời điểm kết thúc phát theo UTC. Bản xu�
 
 ## Các trường để trống và quyền riêng tư
 
-Ô trống nghĩa là nguồn không có thông tin đó. Các bản ghi thiếu thời điểm kết thúc hợp lệ hoặc số mili giây nguyên không âm sẽ bị bỏ qua. CSV không chứa các trường tài khoản, địa chỉ IP, thiết bị và vị trí. Tuy nhiên, tệp vẫn tiết lộ thói quen nghe, vì vậy hãy kiểm tra trước khi chia sẻ. Dấu nháy đơn bảo vệ văn bản mà bảng tính có thể hiểu là công thức.
+Ô sẽ để trống nếu thiếu thông tin hoặc thông tin không đúng định dạng. Các bản ghi thiếu thời điểm kết thúc hợp lệ hoặc số mili giây nguyên không âm sẽ bị bỏ qua. CSV không chứa các trường tài khoản, địa chỉ IP, thiết bị và vị trí. Tuy nhiên, tệp vẫn tiết lộ thói quen nghe, vì vậy hãy kiểm tra trước khi chia sẻ. Dấu nháy đơn bảo vệ văn bản mà bảng tính có thể hiểu là công thức.
 
 Để xem bảng xếp hạng và tổng theo tháng, hãy dùng [Thống kê nghe Spotify](../spotify-listening-stats/). Để lưu sổ làm việc Excel, hãy dùng [CSV sang XLSX](../csv-to-xlsx-converter/).

@@ -10,6 +10,6 @@ Cap masa merekodkan waktu main balik tamat dalam UTC. Eksport standard memberika
 
 ## Medan kosong dan privasi
 
-Sel kosong bermakna sumber tidak mengandungi butiran tersebut. Rekod tanpa masa tamat yang sah atau bilangan bulat milisaat yang tidak negatif akan dilangkau. CSV tidak menyertakan medan akaun, alamat IP, peranti dan lokasi. Ia masih mendedahkan tabiat pendengaran, jadi semak sebelum berkongsi. Apostrof melindungi teks yang mungkin ditafsirkan sebagai formula oleh hamparan.
+Sel dibiarkan kosong jika maklumat tiada atau formatnya tidak sah. Rekod tanpa masa tamat yang sah atau bilangan bulat milisaat yang tidak negatif akan dilangkau. CSV tidak menyertakan medan akaun, alamat IP, peranti dan lokasi. Ia masih mendedahkan tabiat pendengaran, jadi semak sebelum berkongsi. Apostrof melindungi teks yang mungkin ditafsirkan sebagai formula oleh hamparan.
 
 Untuk kedudukan dan jumlah bulanan, gunakan [Statistik Pendengaran Spotify](../spotify-listening-stats/). Untuk menyimpan buku kerja Excel, gunakan [CSV ke XLSX](../csv-to-xlsx-converter/).

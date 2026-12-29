@@ -10,6 +10,6 @@ The timestamp records when playback ended in UTC. The standard export gives minu
 
 ## Missing fields and privacy
 
-Blank cells mean the source did not include that detail. Records without a valid end time or a nonnegative whole number of milliseconds are skipped. The CSV omits account, IP address, device and location fields. It still reveals listening habits, so review it before sharing. An apostrophe protects text that a spreadsheet might interpret as a formula.
+A cell stays blank if the detail is missing or has an invalid format. Records without a valid end time or a nonnegative whole number of milliseconds are skipped. The CSV omits account, IP address, device and location fields. It still reveals listening habits, so review it before sharing. An apostrophe protects text that a spreadsheet might interpret as a formula.
 
 For rankings and monthly totals, use [Spotify Listening Stats](../spotify-listening-stats/). To save an Excel workbook, use [CSV to XLSX](../csv-to-xlsx-converter/).

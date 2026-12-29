@@ -10,6 +10,6 @@ Znacznik czasu wskazuje zakończenie odtwarzania w UTC. Standardowy eksport poda
 
 ## Puste pola i prywatność
 
-Puste komórki oznaczają, że źródło nie zawierało danej informacji. Rekordy bez prawidłowego czasu zakończenia lub nieujemnej całkowitej liczby milisekund są pomijane. CSV nie zawiera pól konta, adresu IP, urządzenia ani lokalizacji. Nadal ujawnia jednak zwyczaje słuchania, więc sprawdź go przed udostępnieniem. Apostrof zabezpiecza tekst, który arkusz mógłby zinterpretować jako formułę.
+Jeśli brakuje danych lub mają one nieprawidłowy format, komórka pozostaje pusta. Rekordy bez prawidłowego czasu zakończenia lub nieujemnej całkowitej liczby milisekund są pomijane. CSV nie zawiera pól konta, adresu IP, urządzenia ani lokalizacji. Nadal ujawnia jednak zwyczaje słuchania, więc sprawdź go przed udostępnieniem. Apostrof zabezpiecza tekst, który arkusz mógłby zinterpretować jako formułę.
 
 Rankingi i miesięczne sumy znajdziesz w narzędziu [Statystyki słuchania Spotify](../spotify-listening-stats/). Aby zapisać skoroszyt Excela, użyj [CSV do XLSX](../csv-to-xlsx-converter/).

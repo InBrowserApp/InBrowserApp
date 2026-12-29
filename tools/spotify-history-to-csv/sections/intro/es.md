@@ -10,6 +10,6 @@ La fecha y hora indican cuándo terminó la reproducción en UTC. La exportació
 
 ## Campos vacíos y privacidad
 
-Las celdas vacías indican que el origen no incluía ese dato. Se omiten los registros sin una hora de fin válida o un número entero no negativo de milisegundos. El CSV excluye los campos de cuenta, dirección IP, dispositivo y ubicación. Aun así, revela hábitos de escucha, así que revísalo antes de compartirlo. Un apóstrofo protege el texto que una hoja de cálculo podría interpretar como fórmula.
+La celda queda vacía si falta el dato o su formato no es válido. Se omiten los registros sin una hora de fin válida o un número entero no negativo de milisegundos. El CSV excluye los campos de cuenta, dirección IP, dispositivo y ubicación. Aun así, revela hábitos de escucha, así que revísalo antes de compartirlo. Un apóstrofo protege el texto que una hoja de cálculo podría interpretar como fórmula.
 
 Para clasificaciones y totales mensuales, usa [Estadísticas de escucha de Spotify](../spotify-listening-stats/). Para guardar un libro de Excel, usa [Conversor de CSV / TSV a XLSX](../csv-to-xlsx-converter/).

@@ -10,6 +10,6 @@ Cap waktu mencatat waktu pemutaran berakhir dalam UTC. Ekspor standar memiliki k
 
 ## Kolom kosong dan privasi
 
-Sel kosong berarti sumber tidak menyertakan detail tersebut. Rekaman tanpa waktu berakhir yang valid atau jumlah milidetik berupa bilangan bulat nonnegatif dilewati. CSV tidak menyertakan kolom akun, alamat IP, perangkat, dan lokasi. Namun, CSV tetap mengungkap kebiasaan mendengarkan, jadi periksa sebelum membagikannya. Apostrof melindungi teks yang mungkin ditafsirkan spreadsheet sebagai rumus.
+Sel dibiarkan kosong jika data tidak tersedia atau formatnya tidak valid. Rekaman tanpa waktu berakhir yang valid atau jumlah milidetik berupa bilangan bulat nonnegatif dilewati. CSV tidak menyertakan kolom akun, alamat IP, perangkat, dan lokasi. Namun, CSV tetap mengungkap kebiasaan mendengarkan, jadi periksa sebelum membagikannya. Apostrof melindungi teks yang mungkin ditafsirkan spreadsheet sebagai rumus.
 
 Untuk peringkat dan total bulanan, gunakan [Statistik Mendengarkan Spotify](../spotify-listening-stats/). Untuk menyimpan buku kerja Excel, gunakan [CSV ke XLSX](../csv-to-xlsx-converter/).

@@ -10,6 +10,6 @@ L’horodatage indique la fin de la lecture en UTC. L’export standard a une pr
 
 ## Champs vides et confidentialité
 
-Les cellules vides indiquent que la source ne contenait pas cette information. Les enregistrements sans heure de fin valide ou sans nombre entier non négatif de millisecondes sont ignorés. Le CSV exclut les champs de compte, d’adresse IP, d’appareil et de localisation. Il révèle néanmoins des habitudes d’écoute : vérifiez-le avant de le partager. Une apostrophe protège le texte qu’un tableur pourrait interpréter comme une formule.
+Si une donnée manque ou si son format est incorrect, la cellule reste vide. Les enregistrements sans heure de fin valide ou sans nombre entier non négatif de millisecondes sont ignorés. Le CSV exclut les champs de compte, d’adresse IP, d’appareil et de localisation. Il révèle néanmoins des habitudes d’écoute : vérifiez-le avant de le partager. Une apostrophe protège le texte qu’un tableur pourrait interpréter comme une formule.
 
 Pour les classements et les totaux mensuels, utilisez [Statistiques d’écoute Spotify](../spotify-listening-stats/). Pour enregistrer un classeur Excel, utilisez [Convertisseur CSV / TSV en XLSX](../csv-to-xlsx-converter/).

@@ -10,6 +10,6 @@ A data e hora registram quando a reprodução terminou em UTC. A exportação pa
 
 ## Campos vazios e privacidade
 
-Células vazias indicam que a fonte não incluía esse detalhe. Registros sem horário de término válido ou sem um número inteiro não negativo de milissegundos são ignorados. O CSV omite campos de conta, endereço IP, dispositivo e localização. Ele ainda revela hábitos de escuta, portanto revise-o antes de compartilhar. Um apóstrofo protege texto que uma planilha poderia interpretar como fórmula.
+A célula fica em branco se o dado estiver ausente ou em formato inválido. Registros sem horário de término válido ou sem um número inteiro não negativo de milissegundos são ignorados. O CSV omite campos de conta, endereço IP, dispositivo e localização. Ele ainda revela hábitos de escuta, portanto revise-o antes de compartilhar. Um apóstrofo protege texto que uma planilha poderia interpretar como fórmula.
 
 Para classificações e totais mensais, use [Estatísticas de audição do Spotify](../spotify-listening-stats/). Para salvar uma pasta de trabalho do Excel, use [Conversor de CSV / TSV para XLSX](../csv-to-xlsx-converter/).

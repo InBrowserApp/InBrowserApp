@@ -10,6 +10,6 @@ Zaman damgası, oynatmanın UTC olarak ne zaman bittiğini kaydeder. Standart d�
 
 ## Boş alanlar ve gizlilik
 
-Boş hücreler, kaynakta ilgili bilginin bulunmadığı anlamına gelir. Geçerli bir bitiş zamanı veya negatif olmayan tam sayı şeklinde milisaniye değeri bulunmayan kayıtlar atlanır. CSV hesap, IP adresi, cihaz ve konum alanlarını içermez. Yine de dinleme alışkanlıklarını gösterir; bu nedenle paylaşmadan önce dosyayı kontrol edin. Kesme işareti, elektronik tablonun formül olarak yorumlayabileceği metni korur.
+Bilgi eksikse veya biçimi geçersizse hücre boş kalır. Geçerli bir bitiş zamanı veya negatif olmayan tam sayı şeklinde milisaniye değeri bulunmayan kayıtlar atlanır. CSV hesap, IP adresi, cihaz ve konum alanlarını içermez. Yine de dinleme alışkanlıklarını gösterir; bu nedenle paylaşmadan önce dosyayı kontrol edin. Kesme işareti, elektronik tablonun formül olarak yorumlayabileceği metni korur.
 
 Sıralamalar ve aylık toplamlar için [Spotify Dinleme İstatistikleri](../spotify-listening-stats/) aracını kullanın. Excel çalışma kitabı kaydetmek için [CSV’den XLSX’e](../csv-to-xlsx-converter/) aracını kullanın.
