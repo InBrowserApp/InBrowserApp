@@ -101,11 +101,12 @@ export default function BloodPressureLog({
       </table>
     </div>
   )
-  const invalid = !days && date !== undefined
+  const ready = date !== undefined
+  const invalid = ready && !days
   return (
     <fieldset
       className="grid min-w-0 gap-4 [overflow-wrap:anywhere]"
-      disabled={date === undefined}
+      disabled={!ready}
     >
       <div className="grid min-w-0 items-end gap-3 sm:grid-cols-[1fr_1fr_auto]">
         <label className="grid min-w-0 gap-2 text-sm font-medium">
@@ -157,7 +158,7 @@ export default function BloodPressureLog({
         </p>
       )}
       {sheet && <div className="bp-preview">{sheet}</div>}
-      {date !== undefined &&
+      {ready &&
         createPortal(
           <div className="bp-print" data-size={paper}>
             {sheet ?? <p>{m.invalid}</p>}
