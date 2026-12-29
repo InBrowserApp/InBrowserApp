@@ -1883,6 +1883,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dc-voltage-drop-calculator",
   },
   {
+    category: "finance",
+    name: "Kalkulator DCF",
+    slug: "dcf-calculator",
+  },
+  {
     category: "video",
     name: "Penyemak Pakej DCP",
     slug: "dcp-package-checker",

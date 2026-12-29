@@ -34594,6 +34594,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "dcf-calculator",
+    language: "ar",
+  },
+  {
+    slug: "dcf-calculator",
+    language: "de",
+  },
+  {
+    slug: "dcf-calculator",
+    language: "en",
+  },
+  {
+    slug: "dcf-calculator",
+    language: "es",
+  },
+  {
+    slug: "dcf-calculator",
+    language: "fr",
+  },
+  {
+    slug: "dcf-calculator",
+    language: "he",
+  },
+  {
+    slug: "dcf-calculator",
+    language: "hi",
+  },
+  {
+    slug: "dcf-calculator",
+    language: "id",
+  },
+  {
+    slug: "dcf-calculator",
+    language: "it",
+  },
+  {
+    slug: "dcf-calculator",
+    language: "ja",
+  },
+  {
+    slug: "dcf-calculator",
+    language: "ko",
+  },
+  {
+    slug: "dcf-calculator",
+    language: "ms",
+  },
+  {
+    slug: "dcf-calculator",
+    language: "nl",
+  },
+  {
+    slug: "dcf-calculator",
+    language: "no",
+  },
+  {
+    slug: "dcf-calculator",
+    language: "pl",
+  },
+  {
+    slug: "dcf-calculator",
+    language: "pt",
+  },
+  {
+    slug: "dcf-calculator",
+    language: "ru",
+  },
+  {
+    slug: "dcf-calculator",
+    language: "sv",
+  },
+  {
+    slug: "dcf-calculator",
+    language: "th",
+  },
+  {
+    slug: "dcf-calculator",
+    language: "tr",
+  },
+  {
+    slug: "dcf-calculator",
+    language: "vi",
+  },
+  {
+    slug: "dcf-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "dcf-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "dcp-package-checker",
     language: "ar",
   },

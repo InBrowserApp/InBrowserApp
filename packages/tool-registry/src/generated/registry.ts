@@ -50891,6 +50891,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "dcf-calculator",
+    category: "finance",
+    icon: "chart-line",
+    tags: [
+      "DCF calculator",
+      "discounted cash flow",
+      "FCFF",
+      "terminal value",
+      "intrinsic value",
+      "stock valuation",
+      "enterprise value",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة التدفقات النقدية المخصومة",
+        description:
+          "قدّر قيمة المنشأة وحقوق الملكية وقيمة السهم بالتدفقات النقدية المخصومة (DCF)، واطلع على التوقعات السنوية ومساهمة القيمة النهائية.",
+      },
+      de: {
+        name: "DCF-Rechner",
+        description:
+          "Unternehmenswert, Eigenkapitalwert und Wert je Aktie mit der Discounted-Cashflow-Methode schätzen. Jahresprognosen und den Beitrag des Endwerts ansehen.",
+      },
+      en: {
+        name: "DCF Calculator",
+        description:
+          "Estimate enterprise value, equity value and value per share with discounted cash flow (DCF). See yearly forecasts and how much terminal value contributes.",
+      },
+      es: {
+        name: "Calculadora DCF",
+        description:
+          "Estima el valor empresarial, el valor del patrimonio y el valor por acción mediante flujos de caja descontados. Consulta las previsiones anuales y la aportación del valor terminal.",
+      },
+      fr: {
+        name: "Calculateur DCF",
+        description:
+          "Estimez la valeur d’entreprise, la valeur des capitaux propres et la valeur par action par actualisation des flux de trésorerie. Consultez les prévisions annuelles et la contribution de la valeur terminale.",
+      },
+      he: {
+        name: "מחשבון DCF",
+        description:
+          "הערכת שווי פעילות, שווי הון עצמי ושווי למניה באמצעות תזרים מזומנים מהוון (DCF), עם תחזיות שנתיות ותרומת הערך הסופי.",
+      },
+      hi: {
+        name: "DCF कैलकुलेटर",
+        description:
+          "डिस्काउंटेड कैश फ्लो (DCF) से उद्यम मूल्य, इक्विटी मूल्य और प्रति शेयर मूल्य का अनुमान लगाएँ। वार्षिक पूर्वानुमान और अंतिम मूल्य का योगदान देखें।",
+      },
+      id: {
+        name: "Kalkulator DCF",
+        description:
+          "Perkirakan nilai perusahaan, nilai ekuitas, dan nilai per saham dengan arus kas terdiskonto (DCF). Lihat proyeksi tahunan dan kontribusi nilai terminal.",
+      },
+      it: {
+        name: "Calcolatore DCF",
+        description:
+          "Stima il valore d’impresa, del capitale proprio e per azione con i flussi di cassa scontati. Consulta le previsioni annuali e il contributo del valore terminale.",
+      },
+      ja: {
+        name: "DCF計算機",
+        description:
+          "割引キャッシュフロー（DCF）で企業価値、株主価値、1株当たりの価値を推定し、年別予測と継続価値の寄与を確認します。",
+      },
+      ko: {
+        name: "DCF 계산기",
+        description:
+          "현금흐름할인법(DCF)으로 기업 가치, 지분 가치와 주당 가치를 추정하고 연도별 전망과 잔존가치의 기여도를 확인합니다.",
+      },
+      ms: {
+        name: "Kalkulator DCF",
+        description:
+          "Anggarkan nilai perusahaan, nilai ekuiti dan nilai sesaham dengan aliran tunai terdiskaun (DCF). Lihat unjuran tahunan dan sumbangan nilai terminal.",
+      },
+      nl: {
+        name: "DCF-calculator",
+        description:
+          "Schat ondernemingswaarde, aandelenwaarde en waarde per aandeel met discounted cashflow. Bekijk jaarprognoses en de bijdrage van de eindwaarde.",
+      },
+      no: {
+        name: "DCF-kalkulator",
+        description:
+          "Beregn selskapsverdi, egenkapitalverdi og verdi per aksje med diskonterte kontantstrømmer. Se årsprognoser og bidraget fra terminalverdien.",
+      },
+      pl: {
+        name: "Kalkulator DCF",
+        description:
+          "Oszacuj wartość przedsiębiorstwa, kapitału własnego i wartość na akcję metodą zdyskontowanych przepływów pieniężnych. Sprawdź roczne prognozy i udział wartości rezydualnej.",
+      },
+      pt: {
+        name: "Calculadora DCF",
+        description:
+          "Estime o valor da empresa, do capital próprio e por ação pelo método do fluxo de caixa descontado. Veja as projeções anuais e a contribuição do valor terminal.",
+      },
+      ru: {
+        name: "Калькулятор DCF",
+        description:
+          "Оцените стоимость предприятия, собственного капитала и одной акции методом дисконтированных денежных потоков. Посмотрите прогноз по годам и вклад терминальной стоимости.",
+      },
+      sv: {
+        name: "DCF-kalkylator",
+        description:
+          "Beräkna företagsvärdet, värdet på eget kapital och värdet per aktie med diskonterade kassaflöden. Se årsprognoser och slutvärdets bidrag.",
+      },
+      th: {
+        name: "เครื่องคำนวณ DCF",
+        description:
+          "ประมาณมูลค่ากิจการ มูลค่าส่วนของผู้ถือหุ้น และมูลค่าต่อหุ้นด้วยกระแสเงินสดคิดลด (DCF) พร้อมดูประมาณการรายปีและสัดส่วนมูลค่าปลายงวด",
+      },
+      tr: {
+        name: "DCF Hesaplayıcı",
+        description:
+          "İndirgenmiş nakit akışlarıyla işletme değerini, öz sermaye değerini ve hisse başına değeri tahmin edin. Yıllık tahminleri ve nihai değerin katkısını görün.",
+      },
+      vi: {
+        name: "Máy tính DCF",
+        description:
+          "Ước tính giá trị doanh nghiệp, giá trị vốn chủ sở hữu và giá trị mỗi cổ phiếu bằng dòng tiền chiết khấu (DCF). Xem dự báo từng năm và đóng góp của giá trị cuối kỳ.",
+      },
+      "zh-CN": {
+        name: "DCF 计算器",
+        description:
+          "使用现金流折现法（DCF）估算企业价值、股权价值和每股价值，查看逐年预测和终值的贡献。",
+      },
+      "zh-TW": {
+        name: "DCF 計算機",
+        description:
+          "使用現金流量折現法（DCF）估算企業價值、股權價值和每股價值，查看逐年預測與終值的貢獻。",
+      },
+    },
+    relatedTools: [
+      "wacc-calculator",
+      "enterprise-value-calculator",
+      "npv-calculator",
+      "gordon-growth-model-calculator",
+    ],
+  },
+  {
     slug: "dcp-package-checker",
     category: "video",
     icon: "file-check",
@@ -272696,6 +272833,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "ohms-law-calculator",
       "watts-to-amps-calculator",
       "battery-runtime-calculator",
+    ],
+  },
+  "dcf-calculator": {
+    slug: "dcf-calculator",
+    category: "finance",
+    icon: "chart-line",
+    tags: [
+      "DCF calculator",
+      "discounted cash flow",
+      "FCFF",
+      "terminal value",
+      "intrinsic value",
+      "stock valuation",
+      "enterprise value",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة التدفقات النقدية المخصومة",
+        description:
+          "قدّر قيمة المنشأة وحقوق الملكية وقيمة السهم بالتدفقات النقدية المخصومة (DCF)، واطلع على التوقعات السنوية ومساهمة القيمة النهائية.",
+      },
+      de: {
+        name: "DCF-Rechner",
+        description:
+          "Unternehmenswert, Eigenkapitalwert und Wert je Aktie mit der Discounted-Cashflow-Methode schätzen. Jahresprognosen und den Beitrag des Endwerts ansehen.",
+      },
+      en: {
+        name: "DCF Calculator",
+        description:
+          "Estimate enterprise value, equity value and value per share with discounted cash flow (DCF). See yearly forecasts and how much terminal value contributes.",
+      },
+      es: {
+        name: "Calculadora DCF",
+        description:
+          "Estima el valor empresarial, el valor del patrimonio y el valor por acción mediante flujos de caja descontados. Consulta las previsiones anuales y la aportación del valor terminal.",
+      },
+      fr: {
+        name: "Calculateur DCF",
+        description:
+          "Estimez la valeur d’entreprise, la valeur des capitaux propres et la valeur par action par actualisation des flux de trésorerie. Consultez les prévisions annuelles et la contribution de la valeur terminale.",
+      },
+      he: {
+        name: "מחשבון DCF",
+        description:
+          "הערכת שווי פעילות, שווי הון עצמי ושווי למניה באמצעות תזרים מזומנים מהוון (DCF), עם תחזיות שנתיות ותרומת הערך הסופי.",
+      },
+      hi: {
+        name: "DCF कैलकुलेटर",
+        description:
+          "डिस्काउंटेड कैश फ्लो (DCF) से उद्यम मूल्य, इक्विटी मूल्य और प्रति शेयर मूल्य का अनुमान लगाएँ। वार्षिक पूर्वानुमान और अंतिम मूल्य का योगदान देखें।",
+      },
+      id: {
+        name: "Kalkulator DCF",
+        description:
+          "Perkirakan nilai perusahaan, nilai ekuitas, dan nilai per saham dengan arus kas terdiskonto (DCF). Lihat proyeksi tahunan dan kontribusi nilai terminal.",
+      },
+      it: {
+        name: "Calcolatore DCF",
+        description:
+          "Stima il valore d’impresa, del capitale proprio e per azione con i flussi di cassa scontati. Consulta le previsioni annuali e il contributo del valore terminale.",
+      },
+      ja: {
+        name: "DCF計算機",
+        description:
+          "割引キャッシュフロー（DCF）で企業価値、株主価値、1株当たりの価値を推定し、年別予測と継続価値の寄与を確認します。",
+      },
+      ko: {
+        name: "DCF 계산기",
+        description:
+          "현금흐름할인법(DCF)으로 기업 가치, 지분 가치와 주당 가치를 추정하고 연도별 전망과 잔존가치의 기여도를 확인합니다.",
+      },
+      ms: {
+        name: "Kalkulator DCF",
+        description:
+          "Anggarkan nilai perusahaan, nilai ekuiti dan nilai sesaham dengan aliran tunai terdiskaun (DCF). Lihat unjuran tahunan dan sumbangan nilai terminal.",
+      },
+      nl: {
+        name: "DCF-calculator",
+        description:
+          "Schat ondernemingswaarde, aandelenwaarde en waarde per aandeel met discounted cashflow. Bekijk jaarprognoses en de bijdrage van de eindwaarde.",
+      },
+      no: {
+        name: "DCF-kalkulator",
+        description:
+          "Beregn selskapsverdi, egenkapitalverdi og verdi per aksje med diskonterte kontantstrømmer. Se årsprognoser og bidraget fra terminalverdien.",
+      },
+      pl: {
+        name: "Kalkulator DCF",
+        description:
+          "Oszacuj wartość przedsiębiorstwa, kapitału własnego i wartość na akcję metodą zdyskontowanych przepływów pieniężnych. Sprawdź roczne prognozy i udział wartości rezydualnej.",
+      },
+      pt: {
+        name: "Calculadora DCF",
+        description:
+          "Estime o valor da empresa, do capital próprio e por ação pelo método do fluxo de caixa descontado. Veja as projeções anuais e a contribuição do valor terminal.",
+      },
+      ru: {
+        name: "Калькулятор DCF",
+        description:
+          "Оцените стоимость предприятия, собственного капитала и одной акции методом дисконтированных денежных потоков. Посмотрите прогноз по годам и вклад терминальной стоимости.",
+      },
+      sv: {
+        name: "DCF-kalkylator",
+        description:
+          "Beräkna företagsvärdet, värdet på eget kapital och värdet per aktie med diskonterade kassaflöden. Se årsprognoser och slutvärdets bidrag.",
+      },
+      th: {
+        name: "เครื่องคำนวณ DCF",
+        description:
+          "ประมาณมูลค่ากิจการ มูลค่าส่วนของผู้ถือหุ้น และมูลค่าต่อหุ้นด้วยกระแสเงินสดคิดลด (DCF) พร้อมดูประมาณการรายปีและสัดส่วนมูลค่าปลายงวด",
+      },
+      tr: {
+        name: "DCF Hesaplayıcı",
+        description:
+          "İndirgenmiş nakit akışlarıyla işletme değerini, öz sermaye değerini ve hisse başına değeri tahmin edin. Yıllık tahminleri ve nihai değerin katkısını görün.",
+      },
+      vi: {
+        name: "Máy tính DCF",
+        description:
+          "Ước tính giá trị doanh nghiệp, giá trị vốn chủ sở hữu và giá trị mỗi cổ phiếu bằng dòng tiền chiết khấu (DCF). Xem dự báo từng năm và đóng góp của giá trị cuối kỳ.",
+      },
+      "zh-CN": {
+        name: "DCF 计算器",
+        description:
+          "使用现金流折现法（DCF）估算企业价值、股权价值和每股价值，查看逐年预测和终值的贡献。",
+      },
+      "zh-TW": {
+        name: "DCF 計算機",
+        description:
+          "使用現金流量折現法（DCF）估算企業價值、股權價值和每股價值，查看逐年預測與終值的貢獻。",
+      },
+    },
+    relatedTools: [
+      "wacc-calculator",
+      "enterprise-value-calculator",
+      "npv-calculator",
+      "gordon-growth-model-calculator",
     ],
   },
   "dcp-package-checker": {

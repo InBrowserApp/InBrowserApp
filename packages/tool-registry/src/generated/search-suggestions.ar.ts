@@ -1883,6 +1883,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dc-voltage-drop-calculator",
   },
   {
+    category: "finance",
+    name: "حاسبة التدفقات النقدية المخصومة",
+    slug: "dcf-calculator",
+  },
+  {
     category: "video",
     name: "فاحص حزم السينما الرقمية (DCP)",
     slug: "dcp-package-checker",
