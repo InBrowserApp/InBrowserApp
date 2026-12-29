@@ -38959,6 +38959,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "cornell-notes-template",
+    category: "pdf",
+    secondaryCategories: ["document"],
+    icon: "columns-2",
+    tags: [
+      "Cornell notes template",
+      "Cornell note taking",
+      "Cornell paper",
+      "printable study notes",
+      "cue column",
+      "lecture notes",
+      "summary",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "قالب ملاحظات كورنيل",
+        description:
+          "نزّل قالب ملاحظات كورنيل بصيغة PDF للطباعة على ورق A4 أو US Letter. اختر مساحة مسطرة أو مربعة أو فارغة، وضع عمود الأسئلة يمينًا أو يسارًا.",
+      },
+      de: {
+        name: "Cornell-Notizen Vorlage",
+        description:
+          "Drucke eine Cornell-Notizvorlage als PDF für A4 oder US Letter. Wähle liniertes, kariertes oder leeres Papier und platziere die Stichwortspalte links oder rechts.",
+      },
+      en: {
+        name: "Cornell Notes Template",
+        description:
+          "Download a printable Cornell notes PDF for A4 or US Letter. Choose lined, grid or blank notes and put the cue column on the left or right.",
+      },
+      es: {
+        name: "Plantilla de apuntes Cornell",
+        description:
+          "Descarga una plantilla de apuntes Cornell en PDF para imprimir en A4 o US Letter. Elige notas con líneas, cuadrícula o en blanco y coloca la columna de claves a la izquierda o a la derecha.",
+      },
+      fr: {
+        name: "Modèle de notes Cornell",
+        description:
+          "Téléchargez un modèle de notes Cornell à imprimer en PDF, au format A4 ou US Letter. Choisissez une zone de notes lignée, quadrillée ou vierge et placez la colonne des indices à gauche ou à droite.",
+      },
+      he: {
+        name: "תבנית לסיכום בשיטת קורנל",
+        description:
+          "הורידו תבנית להדפסה בשיטת קורנל כקובץ PDF בגודל A4 או US Letter. בחרו אזור שורות, משבצות או חלק, ומקמו את עמודת השאלות מימין או משמאל.",
+      },
+      hi: {
+        name: "कॉर्नेल नोट्स टेम्पलेट",
+        description:
+          "A4 या US Letter पर प्रिंट करने के लिए कॉर्नेल नोट्स का PDF डाउनलोड करें। लाइन, ग्रिड या खाली नोट्स क्षेत्र चुनें और प्रश्नों का कॉलम बाईं या दाईं ओर रखें।",
+      },
+      id: {
+        name: "Template Catatan Cornell",
+        description:
+          "Unduh PDF catatan Cornell siap cetak untuk kertas A4 atau US Letter. Pilih area catatan bergaris, kotak-kotak, atau kosong dan letakkan kolom petunjuk di kiri atau kanan.",
+      },
+      it: {
+        name: "Modello di appunti Cornell",
+        description:
+          "Scarica un modello di appunti Cornell in PDF da stampare su A4 o US Letter. Scegli righe, quadretti o spazio vuoto e posiziona la colonna delle parole chiave a sinistra o a destra.",
+      },
+      ja: {
+        name: "コーネル式ノートテンプレート",
+        description:
+          "印刷できる A4・US Letter サイズのコーネル式ノートを PDF でダウンロード。ノート欄は罫線・方眼・無地から選べ、キュー欄の左右も変更できます。",
+      },
+      ko: {
+        name: "코넬 노트 양식",
+        description:
+          "인쇄할 수 있는 A4 또는 US Letter 코넬 노트 PDF를 다운로드하세요. 줄, 모눈, 빈 노트 영역을 고르고 단서 칸을 왼쪽이나 오른쪽에 배치할 수 있습니다.",
+      },
+      ms: {
+        name: "Templat Nota Cornell",
+        description:
+          "Muat turun PDF nota Cornell yang boleh dicetak pada kertas A4 atau US Letter. Pilih ruang nota bergaris, berpetak atau kosong dan letakkan lajur petunjuk di kiri atau kanan.",
+      },
+      nl: {
+        name: "Cornell-notitiesjabloon",
+        description:
+          "Download een Cornell-notitiesjabloon als afdrukbare pdf voor A4 of US Letter. Kies lijnen, ruitjes of een leeg notitieveld en plaats de trefwoordenkolom links of rechts.",
+      },
+      no: {
+        name: "Mal for Cornell-notater",
+        description:
+          "Last ned en utskrivbar PDF-mal for Cornell-notater i A4 eller US Letter. Velg linjert, rutet eller blankt notatfelt og plasser stikkordkolonnen til venstre eller høyre.",
+      },
+      pl: {
+        name: "Szablon notatek Cornella",
+        description:
+          "Pobierz notatki Cornella jako PDF do wydruku na papierze A4 lub US Letter. Wybierz linie, kratkę albo puste pole i umieść kolumnę pytań po lewej lub prawej stronie.",
+      },
+      pt: {
+        name: "Modelo de anotações Cornell",
+        description:
+          "Baixe um modelo de anotações Cornell em PDF para imprimir em A4 ou US Letter. Escolha uma área pautada, quadriculada ou em branco e coloque a coluna de palavras-chave à esquerda ou à direita.",
+      },
+      ru: {
+        name: "Шаблон конспекта по методу Корнелла",
+        description:
+          "Скачайте PDF-шаблон конспекта Корнелла для печати на A4 или US Letter. Выберите поле в линейку, клетку или без разметки и расположите колонку вопросов слева или справа.",
+      },
+      sv: {
+        name: "Mall för Cornell-anteckningar",
+        description:
+          "Ladda ner en utskrivbar PDF-mall för Cornell-anteckningar i A4 eller US Letter. Välj linjerat, rutat eller tomt anteckningsfält och placera stödordskolumnen till vänster eller höger.",
+      },
+      th: {
+        name: "เทมเพลตจดโน้ตแบบคอร์เนลล์",
+        description:
+          "ดาวน์โหลด PDF โน้ตแบบคอร์เนลล์สำหรับพิมพ์บนกระดาษ A4 หรือ US Letter เลือกพื้นที่จดแบบมีเส้น ตาราง หรือว่าง และวางคอลัมน์คำใบ้ทางซ้ายหรือขวาได้",
+      },
+      tr: {
+        name: "Cornell Not Şablonu",
+        description:
+          "A4 veya US Letter boyutunda yazdırılabilir Cornell notları PDF dosyası indirin. Çizgili, kareli veya boş not alanı seçin; soru sütununu sağa ya da sola yerleştirin.",
+      },
+      vi: {
+        name: "Mẫu ghi chép Cornell",
+        description:
+          "Tải PDF ghi chép Cornell có thể in trên giấy A4 hoặc US Letter. Chọn vùng ghi chép có dòng kẻ, ô lưới hoặc để trống và đặt cột gợi ý bên trái hoặc phải.",
+      },
+      "zh-CN": {
+        name: "康奈尔笔记模板",
+        description:
+          "下载可打印的 A4 或 US Letter 康奈尔笔记 PDF。选择横线、方格或空白笔记区，并将提示栏放在左侧或右侧。",
+      },
+      "zh-TW": {
+        name: "康乃爾筆記模板",
+        description:
+          "下載可列印的 A4 或 US Letter 康乃爾筆記 PDF。選擇橫線、方格或空白筆記區，並將提示欄放在左側或右側。",
+      },
+    },
+    relatedTools: [
+      "lined-paper-generator",
+      "graph-paper-generator",
+      "printable-flashcard-maker",
+      "printable-weekly-schedule",
+    ],
+  },
+  {
     slug: "correlation-matrix-calculator",
     category: "math",
     secondaryCategories: ["spreadsheet"],
@@ -258969,6 +259108,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "number-line-generator",
       "slope-calculator",
       "dynamic-geometry",
+    ],
+  },
+  "cornell-notes-template": {
+    slug: "cornell-notes-template",
+    category: "pdf",
+    secondaryCategories: ["document"],
+    icon: "columns-2",
+    tags: [
+      "Cornell notes template",
+      "Cornell note taking",
+      "Cornell paper",
+      "printable study notes",
+      "cue column",
+      "lecture notes",
+      "summary",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "قالب ملاحظات كورنيل",
+        description:
+          "نزّل قالب ملاحظات كورنيل بصيغة PDF للطباعة على ورق A4 أو US Letter. اختر مساحة مسطرة أو مربعة أو فارغة، وضع عمود الأسئلة يمينًا أو يسارًا.",
+      },
+      de: {
+        name: "Cornell-Notizen Vorlage",
+        description:
+          "Drucke eine Cornell-Notizvorlage als PDF für A4 oder US Letter. Wähle liniertes, kariertes oder leeres Papier und platziere die Stichwortspalte links oder rechts.",
+      },
+      en: {
+        name: "Cornell Notes Template",
+        description:
+          "Download a printable Cornell notes PDF for A4 or US Letter. Choose lined, grid or blank notes and put the cue column on the left or right.",
+      },
+      es: {
+        name: "Plantilla de apuntes Cornell",
+        description:
+          "Descarga una plantilla de apuntes Cornell en PDF para imprimir en A4 o US Letter. Elige notas con líneas, cuadrícula o en blanco y coloca la columna de claves a la izquierda o a la derecha.",
+      },
+      fr: {
+        name: "Modèle de notes Cornell",
+        description:
+          "Téléchargez un modèle de notes Cornell à imprimer en PDF, au format A4 ou US Letter. Choisissez une zone de notes lignée, quadrillée ou vierge et placez la colonne des indices à gauche ou à droite.",
+      },
+      he: {
+        name: "תבנית לסיכום בשיטת קורנל",
+        description:
+          "הורידו תבנית להדפסה בשיטת קורנל כקובץ PDF בגודל A4 או US Letter. בחרו אזור שורות, משבצות או חלק, ומקמו את עמודת השאלות מימין או משמאל.",
+      },
+      hi: {
+        name: "कॉर्नेल नोट्स टेम्पलेट",
+        description:
+          "A4 या US Letter पर प्रिंट करने के लिए कॉर्नेल नोट्स का PDF डाउनलोड करें। लाइन, ग्रिड या खाली नोट्स क्षेत्र चुनें और प्रश्नों का कॉलम बाईं या दाईं ओर रखें।",
+      },
+      id: {
+        name: "Template Catatan Cornell",
+        description:
+          "Unduh PDF catatan Cornell siap cetak untuk kertas A4 atau US Letter. Pilih area catatan bergaris, kotak-kotak, atau kosong dan letakkan kolom petunjuk di kiri atau kanan.",
+      },
+      it: {
+        name: "Modello di appunti Cornell",
+        description:
+          "Scarica un modello di appunti Cornell in PDF da stampare su A4 o US Letter. Scegli righe, quadretti o spazio vuoto e posiziona la colonna delle parole chiave a sinistra o a destra.",
+      },
+      ja: {
+        name: "コーネル式ノートテンプレート",
+        description:
+          "印刷できる A4・US Letter サイズのコーネル式ノートを PDF でダウンロード。ノート欄は罫線・方眼・無地から選べ、キュー欄の左右も変更できます。",
+      },
+      ko: {
+        name: "코넬 노트 양식",
+        description:
+          "인쇄할 수 있는 A4 또는 US Letter 코넬 노트 PDF를 다운로드하세요. 줄, 모눈, 빈 노트 영역을 고르고 단서 칸을 왼쪽이나 오른쪽에 배치할 수 있습니다.",
+      },
+      ms: {
+        name: "Templat Nota Cornell",
+        description:
+          "Muat turun PDF nota Cornell yang boleh dicetak pada kertas A4 atau US Letter. Pilih ruang nota bergaris, berpetak atau kosong dan letakkan lajur petunjuk di kiri atau kanan.",
+      },
+      nl: {
+        name: "Cornell-notitiesjabloon",
+        description:
+          "Download een Cornell-notitiesjabloon als afdrukbare pdf voor A4 of US Letter. Kies lijnen, ruitjes of een leeg notitieveld en plaats de trefwoordenkolom links of rechts.",
+      },
+      no: {
+        name: "Mal for Cornell-notater",
+        description:
+          "Last ned en utskrivbar PDF-mal for Cornell-notater i A4 eller US Letter. Velg linjert, rutet eller blankt notatfelt og plasser stikkordkolonnen til venstre eller høyre.",
+      },
+      pl: {
+        name: "Szablon notatek Cornella",
+        description:
+          "Pobierz notatki Cornella jako PDF do wydruku na papierze A4 lub US Letter. Wybierz linie, kratkę albo puste pole i umieść kolumnę pytań po lewej lub prawej stronie.",
+      },
+      pt: {
+        name: "Modelo de anotações Cornell",
+        description:
+          "Baixe um modelo de anotações Cornell em PDF para imprimir em A4 ou US Letter. Escolha uma área pautada, quadriculada ou em branco e coloque a coluna de palavras-chave à esquerda ou à direita.",
+      },
+      ru: {
+        name: "Шаблон конспекта по методу Корнелла",
+        description:
+          "Скачайте PDF-шаблон конспекта Корнелла для печати на A4 или US Letter. Выберите поле в линейку, клетку или без разметки и расположите колонку вопросов слева или справа.",
+      },
+      sv: {
+        name: "Mall för Cornell-anteckningar",
+        description:
+          "Ladda ner en utskrivbar PDF-mall för Cornell-anteckningar i A4 eller US Letter. Välj linjerat, rutat eller tomt anteckningsfält och placera stödordskolumnen till vänster eller höger.",
+      },
+      th: {
+        name: "เทมเพลตจดโน้ตแบบคอร์เนลล์",
+        description:
+          "ดาวน์โหลด PDF โน้ตแบบคอร์เนลล์สำหรับพิมพ์บนกระดาษ A4 หรือ US Letter เลือกพื้นที่จดแบบมีเส้น ตาราง หรือว่าง และวางคอลัมน์คำใบ้ทางซ้ายหรือขวาได้",
+      },
+      tr: {
+        name: "Cornell Not Şablonu",
+        description:
+          "A4 veya US Letter boyutunda yazdırılabilir Cornell notları PDF dosyası indirin. Çizgili, kareli veya boş not alanı seçin; soru sütununu sağa ya da sola yerleştirin.",
+      },
+      vi: {
+        name: "Mẫu ghi chép Cornell",
+        description:
+          "Tải PDF ghi chép Cornell có thể in trên giấy A4 hoặc US Letter. Chọn vùng ghi chép có dòng kẻ, ô lưới hoặc để trống và đặt cột gợi ý bên trái hoặc phải.",
+      },
+      "zh-CN": {
+        name: "康奈尔笔记模板",
+        description:
+          "下载可打印的 A4 或 US Letter 康奈尔笔记 PDF。选择横线、方格或空白笔记区，并将提示栏放在左侧或右侧。",
+      },
+      "zh-TW": {
+        name: "康乃爾筆記模板",
+        description:
+          "下載可列印的 A4 或 US Letter 康乃爾筆記 PDF。選擇橫線、方格或空白筆記區，並將提示欄放在左側或右側。",
+      },
+    },
+    relatedTools: [
+      "lined-paper-generator",
+      "graph-paper-generator",
+      "printable-flashcard-maker",
+      "printable-weekly-schedule",
     ],
   },
   "correlation-matrix-calculator": {

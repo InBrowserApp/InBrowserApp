@@ -295,6 +295,7 @@
     "@tool/cooking-time-planner": "workspace:*",
     "@tool/cooper-test-calculator": "workspace:*",
     "@tool/coordinate-plane-generator": "workspace:*",
+    "@tool/cornell-notes-template": "workspace:*",
     "@tool/correlation-matrix-calculator": "workspace:*",
     "@tool/countdown-to-date": "workspace:*",
     "@tool/cpc-cpa-calculator": "workspace:*",

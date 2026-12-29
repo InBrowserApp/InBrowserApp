@@ -1,0 +1,16 @@
+{
+  "paper": "Formato carta",
+  "letter": "US Letter",
+  "style": "Area degli appunti",
+  "lined": "A righe",
+  "grid": "A quadretti",
+  "blank": "Vuota",
+  "side": "Colonna delle parole chiave",
+  "left": "Sinistra",
+  "right": "Destra",
+  "preview": "Anteprima degli appunti Cornell",
+  "download": "Scarica PDF",
+  "preparing": "Preparazione del PDF…",
+  "failed": "Impossibile creare il PDF. Riprova.",
+  "hint": "Stampa alle dimensioni effettive (100%). Scegli il numero di copie nella finestra di stampa."
+}

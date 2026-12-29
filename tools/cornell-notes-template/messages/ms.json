@@ -1,0 +1,16 @@
+{
+  "paper": "Saiz kertas",
+  "letter": "US Letter",
+  "style": "Ruang nota",
+  "lined": "Bergaris",
+  "grid": "Berpetak",
+  "blank": "Kosong",
+  "side": "Lajur petunjuk",
+  "left": "Kiri",
+  "right": "Kanan",
+  "preview": "Pratonton nota Cornell",
+  "download": "Muat turun PDF",
+  "preparing": "Menyediakan PDF…",
+  "failed": "PDF tidak dapat dijana. Cuba lagi.",
+  "hint": "Cetak pada saiz sebenar (100%). Pilih bilangan salinan dalam dialog cetak."
+}

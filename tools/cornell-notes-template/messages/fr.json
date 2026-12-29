@@ -1,0 +1,16 @@
+{
+  "paper": "Format du papier",
+  "letter": "US Letter",
+  "style": "Zone de notes",
+  "lined": "Lignée",
+  "grid": "Quadrillée",
+  "blank": "Vierge",
+  "side": "Colonne des indices",
+  "left": "À gauche",
+  "right": "À droite",
+  "preview": "Aperçu des notes Cornell",
+  "download": "Télécharger le PDF",
+  "preparing": "Préparation du PDF…",
+  "failed": "Impossible de créer le PDF. Réessayez.",
+  "hint": "Imprimez à la taille réelle (100 %). Choisissez le nombre de copies dans la fenêtre d’impression."
+}

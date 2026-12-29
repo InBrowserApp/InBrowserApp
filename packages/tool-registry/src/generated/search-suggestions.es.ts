@@ -1443,6 +1443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "coordinate-plane-generator",
   },
   {
+    category: "pdf",
+    name: "Plantilla de apuntes Cornell",
+    slug: "cornell-notes-template",
+  },
+  {
     category: "math",
     name: "Calculadora de matriz de correlación",
     slug: "correlation-matrix-calculator",

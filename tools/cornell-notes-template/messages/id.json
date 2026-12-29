@@ -1,0 +1,16 @@
+{
+  "paper": "Ukuran kertas",
+  "letter": "US Letter",
+  "style": "Area catatan",
+  "lined": "Bergaris",
+  "grid": "Kotak-kotak",
+  "blank": "Kosong",
+  "side": "Kolom petunjuk",
+  "left": "Kiri",
+  "right": "Kanan",
+  "preview": "Pratinjau catatan Cornell",
+  "download": "Unduh PDF",
+  "preparing": "Menyiapkan PDF…",
+  "failed": "PDF tidak dapat dibuat. Coba lagi.",
+  "hint": "Cetak dengan ukuran sebenarnya (100%). Pilih jumlah salinan di dialog cetak."
+}

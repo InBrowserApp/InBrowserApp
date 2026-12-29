@@ -1,0 +1,16 @@
+{
+  "paper": "Paper size",
+  "letter": "US Letter",
+  "style": "Notes area",
+  "lined": "Lined",
+  "grid": "Grid",
+  "blank": "Blank",
+  "side": "Cue column",
+  "left": "Left",
+  "right": "Right",
+  "preview": "Cornell notes preview",
+  "download": "Download PDF",
+  "preparing": "Preparing PDF…",
+  "failed": "Could not create the PDF. Try again.",
+  "hint": "Print at actual size (100%). Choose the number of copies in the print dialog."
+}

@@ -26498,6 +26498,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "cornell-notes-template",
+    language: "ar",
+  },
+  {
+    slug: "cornell-notes-template",
+    language: "de",
+  },
+  {
+    slug: "cornell-notes-template",
+    language: "en",
+  },
+  {
+    slug: "cornell-notes-template",
+    language: "es",
+  },
+  {
+    slug: "cornell-notes-template",
+    language: "fr",
+  },
+  {
+    slug: "cornell-notes-template",
+    language: "he",
+  },
+  {
+    slug: "cornell-notes-template",
+    language: "hi",
+  },
+  {
+    slug: "cornell-notes-template",
+    language: "id",
+  },
+  {
+    slug: "cornell-notes-template",
+    language: "it",
+  },
+  {
+    slug: "cornell-notes-template",
+    language: "ja",
+  },
+  {
+    slug: "cornell-notes-template",
+    language: "ko",
+  },
+  {
+    slug: "cornell-notes-template",
+    language: "ms",
+  },
+  {
+    slug: "cornell-notes-template",
+    language: "nl",
+  },
+  {
+    slug: "cornell-notes-template",
+    language: "no",
+  },
+  {
+    slug: "cornell-notes-template",
+    language: "pl",
+  },
+  {
+    slug: "cornell-notes-template",
+    language: "pt",
+  },
+  {
+    slug: "cornell-notes-template",
+    language: "ru",
+  },
+  {
+    slug: "cornell-notes-template",
+    language: "sv",
+  },
+  {
+    slug: "cornell-notes-template",
+    language: "th",
+  },
+  {
+    slug: "cornell-notes-template",
+    language: "tr",
+  },
+  {
+    slug: "cornell-notes-template",
+    language: "vi",
+  },
+  {
+    slug: "cornell-notes-template",
+    language: "zh-CN",
+  },
+  {
+    slug: "cornell-notes-template",
+    language: "zh-TW",
+  },
+  {
     slug: "correlation-matrix-calculator",
     language: "ar",
   },

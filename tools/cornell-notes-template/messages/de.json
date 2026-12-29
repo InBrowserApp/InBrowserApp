@@ -1,0 +1,16 @@
+{
+  "paper": "Papierformat",
+  "letter": "US Letter",
+  "style": "Notizbereich",
+  "lined": "Liniert",
+  "grid": "Kariert",
+  "blank": "Leer",
+  "side": "Stichwortspalte",
+  "left": "Links",
+  "right": "Rechts",
+  "preview": "Vorschau der Cornell-Notizen",
+  "download": "PDF herunterladen",
+  "preparing": "PDF wird erstellt…",
+  "failed": "Das PDF konnte nicht erstellt werden. Versuche es erneut.",
+  "hint": "Drucke in tatsächlicher Größe (100 %). Wähle die Anzahl der Exemplare im Druckdialog."
+}

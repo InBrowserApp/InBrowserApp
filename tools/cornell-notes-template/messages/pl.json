@@ -1,0 +1,16 @@
+{
+  "paper": "Rozmiar papieru",
+  "letter": "US Letter",
+  "style": "Pole notatek",
+  "lined": "Linie",
+  "grid": "Kratka",
+  "blank": "Puste",
+  "side": "Kolumna pytań",
+  "left": "Lewa",
+  "right": "Prawa",
+  "preview": "Podgląd notatek Cornella",
+  "download": "Pobierz PDF",
+  "preparing": "Przygotowywanie PDF…",
+  "failed": "Nie udało się utworzyć pliku PDF. Spróbuj ponownie.",
+  "hint": "Drukuj w rzeczywistym rozmiarze (100%). Liczbę kopii wybierz w oknie drukowania."
+}

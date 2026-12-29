@@ -1,0 +1,16 @@
+{
+  "paper": "纸张大小",
+  "letter": "US Letter",
+  "style": "笔记区",
+  "lined": "横线",
+  "grid": "方格",
+  "blank": "空白",
+  "side": "提示栏",
+  "left": "左侧",
+  "right": "右侧",
+  "preview": "康奈尔笔记预览",
+  "download": "下载 PDF",
+  "preparing": "正在生成 PDF…",
+  "failed": "无法生成 PDF，请重试。",
+  "hint": "按实际大小（100%）打印。在打印对话框中选择份数。"
+}

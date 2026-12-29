@@ -1,0 +1,16 @@
+{
+  "paper": "Papierformaat",
+  "letter": "US Letter",
+  "style": "Notitieveld",
+  "lined": "Gelijnd",
+  "grid": "Geruit",
+  "blank": "Leeg",
+  "side": "Trefwoordenkolom",
+  "left": "Links",
+  "right": "Rechts",
+  "preview": "Voorbeeld van Cornell-notities",
+  "download": "Pdf downloaden",
+  "preparing": "Pdf voorbereiden…",
+  "failed": "De pdf kon niet worden gemaakt. Probeer het opnieuw.",
+  "hint": "Druk af op ware grootte (100%). Kies het aantal exemplaren in het afdrukvenster."
+}

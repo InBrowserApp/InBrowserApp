@@ -1,0 +1,16 @@
+{
+  "paper": "Tamaño de papel",
+  "letter": "US Letter",
+  "style": "Área de apuntes",
+  "lined": "Con líneas",
+  "grid": "Cuadrícula",
+  "blank": "En blanco",
+  "side": "Columna de claves",
+  "left": "Izquierda",
+  "right": "Derecha",
+  "preview": "Vista previa de apuntes Cornell",
+  "download": "Descargar PDF",
+  "preparing": "Preparando PDF…",
+  "failed": "No se pudo crear el PDF. Inténtalo de nuevo.",
+  "hint": "Imprime a tamaño real (100 %). Elige el número de copias en el diálogo de impresión."
+}

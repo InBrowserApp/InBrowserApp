@@ -1,0 +1,16 @@
+{
+  "paper": "용지 크기",
+  "letter": "US Letter",
+  "style": "노트 영역",
+  "lined": "줄",
+  "grid": "모눈",
+  "blank": "빈칸",
+  "side": "단서 칸",
+  "left": "왼쪽",
+  "right": "오른쪽",
+  "preview": "코넬 노트 미리보기",
+  "download": "PDF 다운로드",
+  "preparing": "PDF 준비 중…",
+  "failed": "PDF를 만들 수 없습니다. 다시 시도해 주세요.",
+  "hint": "실제 크기(100%)로 인쇄하세요. 인쇄 대화상자에서 부수를 선택할 수 있습니다."
+}
