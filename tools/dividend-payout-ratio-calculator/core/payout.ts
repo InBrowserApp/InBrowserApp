@@ -29,7 +29,7 @@ export function calculate(input: typeof blank, lang: string) {
       errors[key] = "negative"
       return
     }
-    return value.isZero() ? new D(0) : value
+    return value
   }
   const dividend = read("dividend"),
     earnings = read("earnings")
