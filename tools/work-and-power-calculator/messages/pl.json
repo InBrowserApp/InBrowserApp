@@ -1,0 +1,22 @@
+{
+  "force": "Wartość siły",
+  "distance": "Wartość przemieszczenia",
+  "angle": "Kąt między siłą a przemieszczeniem",
+  "time": "Upływ czasu (opcjonalnie)",
+  "forceUnit": "Jednostka siły",
+  "distanceUnit": "Jednostka przemieszczenia",
+  "timeUnit": "Jednostka czasu",
+  "work": "Praca mechaniczna",
+  "power": "Moc średnia",
+  "component": "Składowa siły wzdłuż przemieszczenia",
+  "addTime": "Wpisz czas, aby obliczyć moc.",
+  "nonnegative": "Wpisz zero lub liczbę dodatnią bez separatorów tysięcy.",
+  "angleError": "Wpisz kąt od 0° do 180°.",
+  "positive": "Wpisz czas większy od zera bez separatorów tysięcy.",
+  "limit": "Użyj mniej skrajnych wartości, aby wynik mieścił się w zakresie.",
+  "empty": "Wpisz siłę, przemieszczenie i kąt.",
+  "reset": "Resetuj",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

@@ -1,0 +1,22 @@
+{
+  "force": "Besar gaya",
+  "distance": "Besar perpindahan",
+  "angle": "Sudut antara gaya dan perpindahan",
+  "time": "Waktu berlalu (opsional)",
+  "forceUnit": "Satuan gaya",
+  "distanceUnit": "Satuan perpindahan",
+  "timeUnit": "Satuan waktu",
+  "work": "Usaha mekanis",
+  "power": "Daya rata-rata",
+  "component": "Komponen gaya searah perpindahan",
+  "addTime": "Masukkan waktu untuk menghitung daya.",
+  "nonnegative": "Masukkan nol atau angka positif tanpa pemisah kelompok.",
+  "angleError": "Masukkan sudut dari 0° hingga 180°.",
+  "positive": "Masukkan waktu lebih besar dari nol tanpa pemisah kelompok.",
+  "limit": "Gunakan nilai yang tidak terlalu ekstrem agar hasil tetap dalam rentang.",
+  "empty": "Masukkan gaya, perpindahan, dan sudut.",
+  "reset": "Reset",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

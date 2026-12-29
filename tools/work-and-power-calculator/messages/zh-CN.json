@@ -1,0 +1,22 @@
+{
+  "force": "力的大小",
+  "distance": "位移大小",
+  "angle": "力与位移的夹角",
+  "time": "耗时（可选）",
+  "forceUnit": "力的单位",
+  "distanceUnit": "位移单位",
+  "timeUnit": "时间单位",
+  "work": "机械功",
+  "power": "平均功率",
+  "component": "沿位移方向的分力",
+  "addTime": "输入时间以计算功率。",
+  "nonnegative": "请输入不带千位分隔符的零或正数。",
+  "angleError": "请输入 0° 到 180° 的角度。",
+  "positive": "请输入不带千位分隔符且大于零的时间。",
+  "limit": "输入过长，请减少数字位数。",
+  "empty": "请输入力、位移和角度。",
+  "reset": "重置",
+  "copy": "复制结果",
+  "copied": "已复制",
+  "failed": "复制失败"
+}

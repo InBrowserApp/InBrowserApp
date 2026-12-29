@@ -1,0 +1,22 @@
+{
+  "force": "Kraftens storlek",
+  "distance": "Förflyttningens storlek",
+  "angle": "Vinkel mellan kraft och förflyttning",
+  "time": "Förfluten tid (valfritt)",
+  "forceUnit": "Kraftenhet",
+  "distanceUnit": "Förflyttningsenhet",
+  "timeUnit": "Tidsenhet",
+  "work": "Mekaniskt arbete",
+  "power": "Medeleffekt",
+  "component": "Kraft längs förflyttningen",
+  "addTime": "Ange en tid för att beräkna effekt.",
+  "nonnegative": "Ange noll eller ett positivt tal utan tusentalsavgränsare.",
+  "angleError": "Ange en vinkel från 0° till 180°.",
+  "positive": "Ange en tid större än noll utan tusentalsavgränsare.",
+  "limit": "Använd mindre extrema värden för att hålla resultatet inom intervallet.",
+  "empty": "Ange kraft, förflyttning och vinkel.",
+  "reset": "Återställ",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

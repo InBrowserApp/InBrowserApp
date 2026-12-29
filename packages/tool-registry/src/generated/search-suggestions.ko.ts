@@ -7998,6 +7998,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "word-tracked-changes-extractor",
   },
   {
+    category: "science",
+    name: "일과 일률 계산기",
+    slug: "work-and-power-calculator",
+  },
+  {
     category: "time",
     name: "근무시간 계산기",
     slug: "work-hours-calculator",

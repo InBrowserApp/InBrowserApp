@@ -1,0 +1,22 @@
+{
+  "force": "Intensité de la force",
+  "distance": "Norme du déplacement",
+  "angle": "Angle entre force et déplacement",
+  "time": "Temps écoulé (facultatif)",
+  "forceUnit": "Unité de force",
+  "distanceUnit": "Unité de déplacement",
+  "timeUnit": "Unité de temps",
+  "work": "Travail mécanique",
+  "power": "Puissance moyenne",
+  "component": "Force selon le déplacement",
+  "addTime": "Saisissez une durée pour calculer la puissance.",
+  "nonnegative": "Saisissez zéro ou un nombre positif sans séparateur de milliers.",
+  "angleError": "Saisissez un angle de 0° à 180°.",
+  "positive": "Saisissez une durée supérieure à zéro sans séparateur de milliers.",
+  "limit": "Utilisez des valeurs moins extrêmes pour garder le résultat dans la plage.",
+  "empty": "Saisissez la force, le déplacement et l’angle.",
+  "reset": "Réinitialiser",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

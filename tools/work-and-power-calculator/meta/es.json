@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de trabajo y potencia",
+  "description": "Calcula el trabajo mecánico en julios a partir de fuerza, desplazamiento y ángulo. Introduce el tiempo para hallar la potencia media y ver cuándo el trabajo es negativo."
+}

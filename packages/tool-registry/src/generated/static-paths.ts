@@ -147110,6 +147110,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "work-and-power-calculator",
+    language: "ar",
+  },
+  {
+    slug: "work-and-power-calculator",
+    language: "de",
+  },
+  {
+    slug: "work-and-power-calculator",
+    language: "en",
+  },
+  {
+    slug: "work-and-power-calculator",
+    language: "es",
+  },
+  {
+    slug: "work-and-power-calculator",
+    language: "fr",
+  },
+  {
+    slug: "work-and-power-calculator",
+    language: "he",
+  },
+  {
+    slug: "work-and-power-calculator",
+    language: "hi",
+  },
+  {
+    slug: "work-and-power-calculator",
+    language: "id",
+  },
+  {
+    slug: "work-and-power-calculator",
+    language: "it",
+  },
+  {
+    slug: "work-and-power-calculator",
+    language: "ja",
+  },
+  {
+    slug: "work-and-power-calculator",
+    language: "ko",
+  },
+  {
+    slug: "work-and-power-calculator",
+    language: "ms",
+  },
+  {
+    slug: "work-and-power-calculator",
+    language: "nl",
+  },
+  {
+    slug: "work-and-power-calculator",
+    language: "no",
+  },
+  {
+    slug: "work-and-power-calculator",
+    language: "pl",
+  },
+  {
+    slug: "work-and-power-calculator",
+    language: "pt",
+  },
+  {
+    slug: "work-and-power-calculator",
+    language: "ru",
+  },
+  {
+    slug: "work-and-power-calculator",
+    language: "sv",
+  },
+  {
+    slug: "work-and-power-calculator",
+    language: "th",
+  },
+  {
+    slug: "work-and-power-calculator",
+    language: "tr",
+  },
+  {
+    slug: "work-and-power-calculator",
+    language: "vi",
+  },
+  {
+    slug: "work-and-power-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "work-and-power-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "work-hours-calculator",
     language: "ar",
   },

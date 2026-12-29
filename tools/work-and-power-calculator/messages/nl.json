@@ -1,0 +1,22 @@
+{
+  "force": "Grootte van de kracht",
+  "distance": "Grootte van de verplaatsing",
+  "angle": "Hoek tussen kracht en verplaatsing",
+  "time": "Verstreken tijd (optioneel)",
+  "forceUnit": "Eenheid van kracht",
+  "distanceUnit": "Eenheid van verplaatsing",
+  "timeUnit": "Tijdseenheid",
+  "work": "Mechanische arbeid",
+  "power": "Gemiddeld vermogen",
+  "component": "Kracht langs de verplaatsing",
+  "addTime": "Voer een tijd in om vermogen te berekenen.",
+  "nonnegative": "Voer nul of een positief getal zonder duizendtalscheiding in.",
+  "angleError": "Voer een hoek van 0° tot 180° in.",
+  "positive": "Voer een tijd groter dan nul zonder duizendtalscheiding in.",
+  "limit": "Gebruik minder extreme waarden om het resultaat binnen bereik te houden.",
+  "empty": "Voer kracht, verplaatsing en hoek in.",
+  "reset": "Herstellen",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

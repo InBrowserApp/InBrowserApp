@@ -7998,6 +7998,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "word-tracked-changes-extractor",
   },
   {
+    category: "science",
+    name: "Work and Power Calculator",
+    slug: "work-and-power-calculator",
+  },
+  {
     category: "time",
     name: "Work Hours Calculator",
     slug: "work-hours-calculator",

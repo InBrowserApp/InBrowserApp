@@ -215713,6 +215713,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "work-and-power-calculator",
+    category: "science",
+    icon: "axis-3d",
+    tags: [
+      "work calculator",
+      "mechanical work",
+      "work done by a force",
+      "average power",
+      "force and displacement",
+      "angle",
+      "joules",
+      "watts",
+      "physics",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الشغل والقدرة",
+        description:
+          "احسب الشغل الميكانيكي بالجول من القوة والإزاحة والزاوية. أدخل الزمن لإيجاد متوسط القدرة بالواط ومعرفة متى يكون الشغل سالبًا.",
+      },
+      de: {
+        name: "Rechner für Arbeit und Leistung",
+        description:
+          "Berechnen Sie mechanische Arbeit aus Kraft, Verschiebung und Winkel sowie die mittlere Leistung aus der Zeit.",
+      },
+      en: {
+        name: "Work and Power Calculator",
+        description:
+          "Calculate mechanical work in joules from force, displacement and angle. Enter elapsed time to find average power in watts and see when a force does negative work.",
+      },
+      es: {
+        name: "Calculadora de trabajo y potencia",
+        description:
+          "Calcula el trabajo mecánico en julios a partir de fuerza, desplazamiento y ángulo. Introduce el tiempo para hallar la potencia media y ver cuándo el trabajo es negativo.",
+      },
+      fr: {
+        name: "Calculateur de travail et de puissance",
+        description:
+          "Calculez le travail mécanique en joules à partir de la force, du déplacement et de l’angle. Saisissez la durée pour obtenir la puissance moyenne et voir quand le travail est négatif.",
+      },
+      he: {
+        name: "מחשבון עבודה והספק",
+        description:
+          "חישוב עבודה מכנית בג׳אול לפי כוח, העתק וזווית. הזינו זמן לחישוב הספק ממוצע בוואט ולבדיקת עבודה שלילית.",
+      },
+      hi: {
+        name: "कार्य और शक्ति कैलकुलेटर",
+        description:
+          "बल, विस्थापन और कोण से यांत्रिक कार्य जूल में निकालें। औसत शक्ति वाट में निकालने और ऋणात्मक कार्य देखने के लिए समय दर्ज करें।",
+      },
+      id: {
+        name: "Kalkulator Usaha dan Daya",
+        description:
+          "Hitung usaha mekanis dalam joule dari gaya, perpindahan, dan sudut. Masukkan waktu untuk mencari daya rata-rata dalam watt dan melihat usaha negatif.",
+      },
+      it: {
+        name: "Calcolatore di lavoro e potenza",
+        description:
+          "Calcola il lavoro meccanico in joule da forza, spostamento e angolo. Inserisci il tempo per trovare la potenza media e vedere quando il lavoro è negativo.",
+      },
+      ja: {
+        name: "仕事と仕事率の計算機",
+        description:
+          "力、変位、角度から力学的な仕事をジュールで計算します。経過時間を入力すると平均仕事率をワットで求め、負の仕事も確認できます。",
+      },
+      ko: {
+        name: "일과 일률 계산기",
+        description:
+          "힘, 변위와 각도로 역학적 일을 줄 단위로 계산하세요. 시간을 입력하면 평균 일률을 와트로 구하고 음의 일도 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Kerja dan Kuasa",
+        description:
+          "Kira kerja mekanikal dalam joule daripada daya, sesaran dan sudut. Masukkan masa untuk mencari kuasa purata dalam watt dan melihat kerja negatif.",
+      },
+      nl: {
+        name: "Arbeid en vermogen berekenen",
+        description:
+          "Bereken mechanische arbeid uit kracht, verplaatsing en hoek en het gemiddelde vermogen uit de tijd.",
+      },
+      no: {
+        name: "Kalkulator for arbeid og effekt",
+        description:
+          "Beregn mekanisk arbeid fra kraft, forflytning og vinkel og gjennomsnittlig effekt fra tiden.",
+      },
+      pl: {
+        name: "Kalkulator pracy i mocy",
+        description:
+          "Oblicz pracę mechaniczną z siły, przemieszczenia i kąta oraz moc średnią z czasu.",
+      },
+      pt: {
+        name: "Calculadora de trabalho e potência",
+        description:
+          "Calcule o trabalho mecânico em joules a partir de força, deslocamento e ângulo. Insira o tempo para encontrar a potência média e ver quando o trabalho é negativo.",
+      },
+      ru: {
+        name: "Калькулятор работы и мощности",
+        description:
+          "Рассчитайте механическую работу по силе, перемещению и углу, а среднюю мощность — по времени.",
+      },
+      sv: {
+        name: "Kalkylator för arbete och effekt",
+        description:
+          "Beräkna mekaniskt arbete från kraft, förflyttning och vinkel samt medeleffekt från tiden.",
+      },
+      th: {
+        name: "เครื่องคำนวณงานและกำลัง",
+        description:
+          "คำนวณงานเชิงกลเป็นจูลจากแรง การกระจัด และมุม ป้อนเวลาที่ใช้เพื่อหากำลังเฉลี่ยเป็นวัตต์และดูว่าแรงทำงานเป็นลบเมื่อใด",
+      },
+      tr: {
+        name: "İş ve Güç Hesaplayıcı",
+        description:
+          "Kuvvet, yer değiştirme ve açıdan mekanik işi joule cinsinden hesaplayın. Ortalama gücü bulmak ve işin ne zaman negatif olduğunu görmek için süreyi girin.",
+      },
+      vi: {
+        name: "Máy tính công và công suất",
+        description:
+          "Tính công cơ học theo jun từ lực, độ dời và góc. Nhập thời gian để tìm công suất trung bình theo watt và xem khi nào lực sinh công âm.",
+      },
+      "zh-CN": {
+        name: "功与功率计算器",
+        description:
+          "根据力、位移和夹角计算以焦耳表示的机械功。输入耗时可求平均功率，并查看力何时做负功。",
+      },
+      "zh-TW": {
+        name: "功與功率計算機",
+        description:
+          "根據力、位移和夾角計算以焦耳表示的機械功。輸入耗時可求平均功率，並查看力何時做負功。",
+      },
+    },
+    relatedTools: [
+      "force-calculator",
+      "kinetic-energy-calculator",
+      "torque-calculator",
+      "unit-converter",
+    ],
+  },
+  {
     slug: "work-hours-calculator",
     category: "time",
     icon: "calendar-days",
@@ -435584,6 +435723,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "compare-word-documents",
       "word-document-cleaner",
       "csv-editor",
+    ],
+  },
+  "work-and-power-calculator": {
+    slug: "work-and-power-calculator",
+    category: "science",
+    icon: "axis-3d",
+    tags: [
+      "work calculator",
+      "mechanical work",
+      "work done by a force",
+      "average power",
+      "force and displacement",
+      "angle",
+      "joules",
+      "watts",
+      "physics",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الشغل والقدرة",
+        description:
+          "احسب الشغل الميكانيكي بالجول من القوة والإزاحة والزاوية. أدخل الزمن لإيجاد متوسط القدرة بالواط ومعرفة متى يكون الشغل سالبًا.",
+      },
+      de: {
+        name: "Rechner für Arbeit und Leistung",
+        description:
+          "Berechnen Sie mechanische Arbeit aus Kraft, Verschiebung und Winkel sowie die mittlere Leistung aus der Zeit.",
+      },
+      en: {
+        name: "Work and Power Calculator",
+        description:
+          "Calculate mechanical work in joules from force, displacement and angle. Enter elapsed time to find average power in watts and see when a force does negative work.",
+      },
+      es: {
+        name: "Calculadora de trabajo y potencia",
+        description:
+          "Calcula el trabajo mecánico en julios a partir de fuerza, desplazamiento y ángulo. Introduce el tiempo para hallar la potencia media y ver cuándo el trabajo es negativo.",
+      },
+      fr: {
+        name: "Calculateur de travail et de puissance",
+        description:
+          "Calculez le travail mécanique en joules à partir de la force, du déplacement et de l’angle. Saisissez la durée pour obtenir la puissance moyenne et voir quand le travail est négatif.",
+      },
+      he: {
+        name: "מחשבון עבודה והספק",
+        description:
+          "חישוב עבודה מכנית בג׳אול לפי כוח, העתק וזווית. הזינו זמן לחישוב הספק ממוצע בוואט ולבדיקת עבודה שלילית.",
+      },
+      hi: {
+        name: "कार्य और शक्ति कैलकुलेटर",
+        description:
+          "बल, विस्थापन और कोण से यांत्रिक कार्य जूल में निकालें। औसत शक्ति वाट में निकालने और ऋणात्मक कार्य देखने के लिए समय दर्ज करें।",
+      },
+      id: {
+        name: "Kalkulator Usaha dan Daya",
+        description:
+          "Hitung usaha mekanis dalam joule dari gaya, perpindahan, dan sudut. Masukkan waktu untuk mencari daya rata-rata dalam watt dan melihat usaha negatif.",
+      },
+      it: {
+        name: "Calcolatore di lavoro e potenza",
+        description:
+          "Calcola il lavoro meccanico in joule da forza, spostamento e angolo. Inserisci il tempo per trovare la potenza media e vedere quando il lavoro è negativo.",
+      },
+      ja: {
+        name: "仕事と仕事率の計算機",
+        description:
+          "力、変位、角度から力学的な仕事をジュールで計算します。経過時間を入力すると平均仕事率をワットで求め、負の仕事も確認できます。",
+      },
+      ko: {
+        name: "일과 일률 계산기",
+        description:
+          "힘, 변위와 각도로 역학적 일을 줄 단위로 계산하세요. 시간을 입력하면 평균 일률을 와트로 구하고 음의 일도 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Kerja dan Kuasa",
+        description:
+          "Kira kerja mekanikal dalam joule daripada daya, sesaran dan sudut. Masukkan masa untuk mencari kuasa purata dalam watt dan melihat kerja negatif.",
+      },
+      nl: {
+        name: "Arbeid en vermogen berekenen",
+        description:
+          "Bereken mechanische arbeid uit kracht, verplaatsing en hoek en het gemiddelde vermogen uit de tijd.",
+      },
+      no: {
+        name: "Kalkulator for arbeid og effekt",
+        description:
+          "Beregn mekanisk arbeid fra kraft, forflytning og vinkel og gjennomsnittlig effekt fra tiden.",
+      },
+      pl: {
+        name: "Kalkulator pracy i mocy",
+        description:
+          "Oblicz pracę mechaniczną z siły, przemieszczenia i kąta oraz moc średnią z czasu.",
+      },
+      pt: {
+        name: "Calculadora de trabalho e potência",
+        description:
+          "Calcule o trabalho mecânico em joules a partir de força, deslocamento e ângulo. Insira o tempo para encontrar a potência média e ver quando o trabalho é negativo.",
+      },
+      ru: {
+        name: "Калькулятор работы и мощности",
+        description:
+          "Рассчитайте механическую работу по силе, перемещению и углу, а среднюю мощность — по времени.",
+      },
+      sv: {
+        name: "Kalkylator för arbete och effekt",
+        description:
+          "Beräkna mekaniskt arbete från kraft, förflyttning och vinkel samt medeleffekt från tiden.",
+      },
+      th: {
+        name: "เครื่องคำนวณงานและกำลัง",
+        description:
+          "คำนวณงานเชิงกลเป็นจูลจากแรง การกระจัด และมุม ป้อนเวลาที่ใช้เพื่อหากำลังเฉลี่ยเป็นวัตต์และดูว่าแรงทำงานเป็นลบเมื่อใด",
+      },
+      tr: {
+        name: "İş ve Güç Hesaplayıcı",
+        description:
+          "Kuvvet, yer değiştirme ve açıdan mekanik işi joule cinsinden hesaplayın. Ortalama gücü bulmak ve işin ne zaman negatif olduğunu görmek için süreyi girin.",
+      },
+      vi: {
+        name: "Máy tính công và công suất",
+        description:
+          "Tính công cơ học theo jun từ lực, độ dời và góc. Nhập thời gian để tìm công suất trung bình theo watt và xem khi nào lực sinh công âm.",
+      },
+      "zh-CN": {
+        name: "功与功率计算器",
+        description:
+          "根据力、位移和夹角计算以焦耳表示的机械功。输入耗时可求平均功率，并查看力何时做负功。",
+      },
+      "zh-TW": {
+        name: "功與功率計算機",
+        description:
+          "根據力、位移和夾角計算以焦耳表示的機械功。輸入耗時可求平均功率，並查看力何時做負功。",
+      },
+    },
+    relatedTools: [
+      "force-calculator",
+      "kinetic-energy-calculator",
+      "torque-calculator",
+      "unit-converter",
     ],
   },
   "work-hours-calculator": {

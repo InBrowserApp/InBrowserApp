@@ -1,0 +1,22 @@
+{
+  "force": "Modulo della forza",
+  "distance": "Modulo dello spostamento",
+  "angle": "Angolo tra forza e spostamento",
+  "time": "Tempo trascorso (facoltativo)",
+  "forceUnit": "Unità di forza",
+  "distanceUnit": "Unità di spostamento",
+  "timeUnit": "Unità di tempo",
+  "work": "Lavoro meccanico",
+  "power": "Potenza media",
+  "component": "Forza lungo lo spostamento",
+  "addTime": "Inserisci il tempo per calcolare la potenza.",
+  "nonnegative": "Inserisci zero o un numero positivo senza separatori delle migliaia.",
+  "angleError": "Inserisci un angolo da 0° a 180°.",
+  "positive": "Inserisci un tempo maggiore di zero senza separatori delle migliaia.",
+  "limit": "Usa valori meno estremi per mantenere il risultato nell’intervallo.",
+  "empty": "Inserisci forza, spostamento e angolo.",
+  "reset": "Ripristina",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

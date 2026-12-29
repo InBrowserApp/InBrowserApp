@@ -1,0 +1,4 @@
+{
+  "name": "Work and Power Calculator",
+  "description": "Calculate mechanical work in joules from force, displacement and angle. Enter elapsed time to find average power in watts and see when a force does negative work."
+}

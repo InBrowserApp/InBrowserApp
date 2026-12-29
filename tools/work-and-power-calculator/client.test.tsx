@@ -1,0 +1,90 @@
+import { afterEach, expect, test, vi } from "vitest"
+import { cleanup, render, fireEvent, screen } from "@testing-library/react"
+import Client from "./client"
+import m from "./messages/en.json"
+import { calculate, example, initial, format } from "./core/work"
+
+afterEach(() => {
+  cleanup()
+  vi.unstubAllGlobals()
+})
+
+const solve = (angle: string, force = "100", distance = "5") =>
+  calculate({ ...example, angle, force, distance }, initial, "en").result!
+
+test("projects one force, including opposing and perpendicular directions", () => {
+  expect(solve("60").component.toNumber()).toBeCloseTo(50, 12)
+  expect(solve("0").work.toString()).toBe("500")
+  expect(solve("90").work.toString()).toBe("0")
+  expect(solve("180").power!.toString()).toBe("-50")
+  expect(solve("120", "0").work.toString()).toBe("0")
+  expect(solve("120", "5", "0").work.toString()).toBe("0")
+  expect(solve("89.999999999999999").work.gt(0)).toBe(true)
+  expect(solve("90.000000000000001").work.lt(0)).toBe(true)
+})
+
+test("converts pound-force, feet, minutes and localized decimals", () => {
+  const result = calculate(
+    { force: "１，５", distance: "2", angle: "0", time: "0,5" },
+    { force: "lbf", distance: "ft", time: "min" },
+    "de"
+  ).result!
+  expect(result.work.toNumber()).toBeCloseTo(3 * 1.3558179483314, 11)
+  expect(result.power!.toNumber()).toBeCloseTo(0.13558179483314, 12)
+  expect(format(solve("0", "1e-90", "2e-90").work, "en")).toBe("2e-180")
+  expect(format(solve("180", "1e210", "2e210").work, "en")).toBe("-2e+420")
+})
+
+test("rejects invalid inputs and distinguishes optional time from zero", () => {
+  expect(
+    calculate(
+      { force: "-1", distance: "?", angle: "-1", time: "0" },
+      initial,
+      "en"
+    ).errors
+  ).toEqual({
+    force: "nonnegative",
+    distance: "nonnegative",
+    angle: "angleError",
+    time: "positive",
+  })
+  expect(
+    calculate({ ...example, time: "bad" }, initial, "en").result
+  ).toBeUndefined()
+  expect(
+    calculate({ ...example, angle: "" }, initial, "en").result
+  ).toBeUndefined()
+})
+
+function change(label: string, value: string) {
+  fireEvent.change(screen.getByLabelText(label), { target: { value } })
+}
+test("updates on unit changes, hides stale results and resets", () => {
+  render(<Client lang="en" messages={m} />)
+  screen.getByText("250 J")
+  screen.getByText("25 W")
+  change(m.distanceUnit, "cm")
+  screen.getByText("2.5 J")
+  change(m.force, "")
+  screen.getByText(m.empty)
+  change(m.force, "100")
+  change(m.angle, "181")
+  screen.getByText(m.angleError)
+  expect(screen.getByText(m.copy).closest("button")?.disabled).toBe(true)
+  change(m.angle, "1".repeat(1025))
+  screen.getByText(m.limit)
+  fireEvent.click(screen.getByText(m.reset))
+  expect(document.activeElement).toBe(screen.getByLabelText(m.force))
+  screen.getByText("250 J")
+})
+test("copies only calculated quantities with isolated units for RTL", async () => {
+  const writeText = vi.fn()
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<Client lang="he" messages={m} />)
+  change(m.time, "")
+  screen.getByText(m.addTime)
+  fireEvent.click(screen.getByText(m.copy))
+  await screen.findByText(m.copied)
+  expect(writeText.mock.calls[0]![0]).toContain("\u2066250 J\u2069")
+  expect(writeText.mock.calls[0]![0]).not.toContain(m.power)
+})
