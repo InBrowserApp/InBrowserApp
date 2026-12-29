@@ -19,9 +19,9 @@ it("adds both surface films once and inverts the unrounded resistance", () => {
   const output = calculate(layers, "en")
   expect(output.rows.map((r) => r.r)).toEqual(["2.5", "0.2"])
   expect(output.result).toEqual({ total: "2.87", u: "0.348432" })
-  expect(calculate(layers.reverse(), "en")).toEqual({
+  expect(calculate(layers.slice().reverse(), "en")).toEqual({
     ...output,
-    rows: output.rows.reverse(),
+    rows: output.rows.slice().reverse(),
   })
   expect(calculate(example("de"), "de").result?.u).toBe("0,348432")
   layers[0]!.conductivity = "0"
