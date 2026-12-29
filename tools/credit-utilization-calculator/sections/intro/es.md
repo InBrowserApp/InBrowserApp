@@ -2,6 +2,8 @@
 
 Introduce el saldo pendiente y el límite de cada cuenta de crédito renovable. Incluye las tarjetas abiertas con saldo cero. Si un reembolso deja saldo a favor, usa cero para esa tarjeta. Excluye los préstamos a plazos y las tarjetas sin límite definido.
 
+Si varias tarjetas de una misma cuenta comparten límite, como la principal y una adicional, introduce en una sola fila la suma de los saldos pendientes y el límite común una sola vez.
+
 Divide la suma de los saldos entre la suma de los límites y multiplica por 100. **No hagas la media de los porcentajes.** Una tarjeta con mayor límite tiene más peso.
 
 ## Dos tarjetas con límites distintos

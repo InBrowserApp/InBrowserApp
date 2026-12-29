@@ -2,6 +2,8 @@
 
 Masukkan saldo terutang dan limit setiap rekening kredit bergulir. Sertakan kartu yang masih aktif dengan saldo nol. Jika pengembalian dana membuat saldo kartu menjadi kredit, masukkan nol. Jangan sertakan pinjaman cicilan atau kartu tanpa limit yang dinyatakan.
 
+Jika beberapa kartu pada satu rekening berbagi limit yang sama, misalnya kartu utama dan kartu tambahan, masukkan total saldo terutang dan limit bersama hanya sekali dalam satu baris.
+
 Bagi jumlah saldo dengan jumlah limit, lalu kalikan 100. **Jangan merata-ratakan persentasenya.** Kartu dengan limit lebih besar memiliki bobot lebih besar.
 
 ## Dua kartu dengan limit berbeda

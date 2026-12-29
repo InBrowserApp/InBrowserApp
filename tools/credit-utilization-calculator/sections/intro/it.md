@@ -2,6 +2,8 @@
 
 Inserisci il saldo dovuto e il limite di ogni conto di credito revolving. Includi le carte aperte con saldo zero. Se un rimborso lascia un saldo a credito, inserisci zero per quella carta. Escludi i prestiti rateali e le carte senza limite indicato.
 
+Se più carte dello stesso conto condividono un unico limite, come la carta principale e quella aggiuntiva, inserisci in una sola riga la somma dei saldi dovuti e il limite condiviso.
+
 Dividi la somma dei saldi per la somma dei limiti e moltiplica per 100. **Non fare la media delle percentuali.** Una carta con limite maggiore ha più peso.
 
 ## Due carte con limiti diversi

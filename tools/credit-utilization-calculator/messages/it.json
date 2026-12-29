@@ -17,7 +17,7 @@
   "totalBalance": "Saldo totale",
   "totalLimit": "Limite di credito totale",
   "payment": "Pagamento per raggiungere l’obiettivo",
-  "met": "Hai già raggiunto o superato l’obiettivo.",
+  "met": "L’utilizzo complessivo è già pari o inferiore all’obiettivo.",
   "note": "L’obiettivo riguarda tutte le carte insieme. Le singole carte possono superarlo.",
   "copy": "Copia dettaglio",
   "copied": "Copiato",

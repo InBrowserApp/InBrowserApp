@@ -2,6 +2,8 @@
 
 Wpisz zadłużenie i limit każdego odnawialnego rachunku kredytowego. Uwzględnij otwarte karty z zerowym saldem. Jeśli zwrot spowodował nadpłatę, wpisz dla tej karty zero. Pomiń kredyty ratalne i karty bez określonego limitu.
 
+Jeśli kilka kart do tego samego rachunku, na przykład karta główna i dodatkowa, ma wspólny limit, wpisz łączne zadłużenie i wspólny limit tylko raz, w jednym wierszu.
+
 Podziel sumę zadłużenia przez sumę limitów i pomnóż przez 100. **Nie obliczaj średniej procentów.** Karta z wyższym limitem ma większą wagę.
 
 ## Dwie karty z różnymi limitami

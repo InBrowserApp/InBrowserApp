@@ -14,7 +14,7 @@
   "targetError": "請輸入 0 至 100 之間的數字，最多兩位小數。",
   "overall": "整體額度使用率",
   "empty": "輸入每張卡的餘額與額度。",
-  "totalBalance": "總餘額",
+  "totalBalance": "欠款總額",
   "totalLimit": "總信用額度",
   "payment": "達到目標需償還",
   "met": "已達到或低於目標。",

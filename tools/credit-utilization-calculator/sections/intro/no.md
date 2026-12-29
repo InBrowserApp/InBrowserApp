@@ -2,6 +2,8 @@
 
 Skriv inn utestående saldo og kredittgrense for hver rullerende kredittkonto. Ta med åpne kort med saldo null. Hvis en refusjon gir tilgodebeløp, bruk null for kortet. Utelat nedbetalingslån og kort uten angitt grense.
 
+Hvis flere kort på samme konto deler en kredittgrense, for eksempel et hovedkort og et tilleggskort, fører du samlet utestående beløp og felles kredittgrense på én rad.
+
 Del summen av saldoene på summen av grensene og gang med 100. **Ikke ta gjennomsnittet av prosentene.** Et kort med høyere grense teller mer.
 
 ## To kort med ulike grenser

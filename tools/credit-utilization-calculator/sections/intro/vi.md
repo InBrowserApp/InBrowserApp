@@ -2,6 +2,8 @@
 
 Nhập dư nợ và hạn mức của từng tài khoản tín dụng tuần hoàn. Bao gồm các thẻ còn hoạt động có dư nợ bằng 0. Nếu khoản hoàn tiền khiến thẻ có số dư có, hãy nhập 0 cho thẻ đó. Không tính khoản vay trả góp hoặc thẻ không có hạn mức được nêu rõ.
 
+Nếu nhiều thẻ thuộc cùng một tài khoản dùng chung hạn mức, chẳng hạn như thẻ chính và thẻ phụ, hãy nhập tổng dư nợ và hạn mức chung một lần duy nhất trên cùng một dòng.
+
 Chia tổng dư nợ cho tổng hạn mức rồi nhân với 100. **Không lấy trung bình các tỷ lệ phần trăm.** Thẻ có hạn mức lớn hơn có trọng số lớn hơn.
 
 ## Hai thẻ có hạn mức khác nhau

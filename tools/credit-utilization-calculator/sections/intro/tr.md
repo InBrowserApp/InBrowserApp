@@ -2,6 +2,8 @@
 
 Her döner kredi hesabının borcunu ve limitini girin. Bakiyesi sıfır olan açık kartları da ekleyin. İade sonucunda kartta alacak oluşursa o kart için sıfır girin. Taksitli kredileri ve limiti belirtilmeyen kartları dahil etmeyin.
 
+Aynı hesaba bağlı kartlar, örneğin asıl kart ve ek kart, ortak bir limit kullanıyorsa toplam borcu ve ortak limiti tek satırda yalnızca bir kez girin.
+
 Toplam borcu toplam limite bölüp 100 ile çarpın. **Yüzdelerin ortalamasını almayın.** Limiti yüksek kartın ağırlığı daha fazladır.
 
 ## Limitleri farklı iki kart

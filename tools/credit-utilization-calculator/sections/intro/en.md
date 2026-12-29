@@ -2,6 +2,8 @@
 
 Enter the amount owed and the credit limit for each revolving account. Include open cards with a zero balance. If a refund leaves a card in credit, use zero for that card. Leave out installment loans and cards without a stated limit.
 
+If two cards share one account limit, enter their combined balance and the shared limit in a single row.
+
 Divide the sum of the balances by the sum of the limits and multiply by 100. **Don’t average the percentages.** A card with a higher limit carries more weight.
 
 ## Two cards with different limits

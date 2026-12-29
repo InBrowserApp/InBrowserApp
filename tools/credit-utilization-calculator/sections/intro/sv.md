@@ -2,6 +2,8 @@
 
 Ange utestående saldo och kreditgräns för varje konto med löpande kredit. Ta med öppna kort med saldo noll. Om en återbetalning ger ett tillgodohavande, ange noll för kortet. Utelämna avbetalningslån och kort utan angiven gräns.
 
+Om flera kort på samma konto delar kreditgräns, till exempel ett huvudkort och ett extrakort, anger du den sammanlagda skulden och den gemensamma kreditgränsen på en enda rad.
+
 Dela summan av saldona med summan av gränserna och multiplicera med 100. **Ta inte medelvärdet av procentsatserna.** Ett kort med högre gräns väger tyngre.
 
 ## Två kort med olika gränser

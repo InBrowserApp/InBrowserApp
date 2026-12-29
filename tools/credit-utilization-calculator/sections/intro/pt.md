@@ -2,6 +2,8 @@
 
 Introduza o saldo em dívida e o limite de cada conta de crédito renovável. Inclua os cartões abertos com saldo zero. Se um reembolso deixar um saldo a seu favor, use zero para esse cartão. Exclua empréstimos a prestações e cartões sem limite definido.
 
+Se vários cartões da mesma conta partilharem um limite, por exemplo o cartão principal e um adicional, introduza numa única linha a soma dos saldos em dívida e o limite comum.
+
 Divida a soma dos saldos pela soma dos limites e multiplique por 100. **Não faça a média das percentagens.** Um cartão com limite maior tem mais peso.
 
 ## Dois cartões com limites diferentes

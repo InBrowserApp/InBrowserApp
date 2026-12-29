@@ -2,6 +2,8 @@
 
 Saisissez le solde dû et le plafond de chaque crédit renouvelable. Incluez les cartes ouvertes dont le solde est nul. Si un remboursement laisse un solde en votre faveur, indiquez zéro pour cette carte. Excluez les prêts à tempérament et les cartes sans plafond indiqué.
 
+Si plusieurs cartes d’un même compte partagent un plafond, par exemple une carte principale et une carte supplémentaire, saisissez sur une seule ligne le total des sommes dues et le plafond commun.
+
 Divisez la somme des soldes par celle des plafonds, puis multipliez par 100. **Ne faites pas la moyenne des pourcentages.** Une carte au plafond plus élevé pèse davantage.
 
 ## Deux cartes aux plafonds différents

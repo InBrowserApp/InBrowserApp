@@ -2,6 +2,8 @@
 
 Masukkan baki tertunggak dan had bagi setiap akaun kredit pusingan. Sertakan kad yang masih aktif dengan baki sifar. Jika bayaran balik menyebabkan kad mempunyai baki kredit, masukkan sifar. Jangan sertakan pinjaman ansuran atau kad tanpa had yang dinyatakan.
 
+Jika beberapa kad dalam akaun yang sama berkongsi had kredit, seperti kad utama dan kad tambahan, masukkan jumlah baki tertunggak dan had bersama sekali sahaja dalam satu baris.
+
 Bahagikan jumlah baki dengan jumlah had dan darabkan dengan 100. **Jangan puratakan peratusan setiap kad.** Kad dengan had lebih tinggi mempunyai lebih berat.
 
 ## Dua kad dengan had berbeza

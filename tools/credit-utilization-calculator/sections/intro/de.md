@@ -2,6 +2,8 @@
 
 Geben Sie den offenen Saldo und das Kreditlimit jedes revolvierenden Kontos ein. Berücksichtigen Sie auch offene Karten mit Saldo null. Bei einem Guthaben nach einer Erstattung geben Sie null ein. Ratenkredite und Karten ohne festes Limit bleiben außen vor.
 
+Nutzen mehrere Karten eines Kontos dasselbe Kreditlimit, etwa eine Haupt- und eine Zusatzkarte, geben Sie den gesamten offenen Betrag und das gemeinsame Limit nur einmal in einer Zeile ein.
+
 Teilen Sie die Summe der Salden durch die Summe der Limits und multiplizieren Sie mit 100. **Bilden Sie keinen Durchschnitt der Prozentsätze.** Ein höheres Limit hat mehr Gewicht.
 
 ## Zwei Karten mit unterschiedlichen Limits

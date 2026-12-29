@@ -2,6 +2,8 @@
 
 Vul het openstaande saldo en de kredietlimiet van elke doorlopende kredietrekening in. Neem ook open kaarten met saldo nul mee. Gebruik nul als een terugbetaling een tegoed oplevert. Laat leningen op afbetaling en kaarten zonder opgegeven limiet buiten beschouwing.
 
+Als meerdere kaarten van dezelfde rekening één kredietlimiet delen, zoals een hoofdkaart en een extra kaart, vul dan het totale openstaande bedrag en de gedeelde limiet samen op één regel in.
+
 Deel de som van de saldi door de som van de limieten en vermenigvuldig met 100. **Neem niet het gemiddelde van de percentages.** Een kaart met een hogere limiet weegt zwaarder.
 
 ## Twee kaarten met verschillende limieten
