@@ -6,7 +6,7 @@
   "volatility": "Yıllık oynaklık (%)",
   "risk": "Yıllık risksiz faiz oranı (%)",
   "series": "Aylık getiriler (%)",
-  "hint": "Getirileri tarih sırasıyla her satıra bir değer gelecek şekilde yapıştırın. %2 kazanç için 2 veya 2% girin.",
+  "hint": "Getirileri tarih sırasıyla her satıra bir değer gelecek şekilde yapıştırın. %2 kazanç için 2 veya %2 girin.",
   "example": "Örneği yükle",
   "clear": "Temizle",
   "invalid": "Geçerli bir yüzde girin.",
