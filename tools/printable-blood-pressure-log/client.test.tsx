@@ -3,6 +3,7 @@ import { renderToString } from "react-dom/server"
 import { afterEach, expect, it, vi } from "vitest"
 import BloodPressureLog from "./client"
 import m from "./messages/en.json"
+import thai from "./messages/th.json"
 
 afterEach(() => {
   cleanup()
@@ -73,4 +74,17 @@ it("removes stale printable dates when a week would cross the supported range", 
   fireEvent.change(input, { target: { value: "2025-03-08" } })
   expect(document.querySelectorAll(".bp-print time")).toHaveLength(7)
   expect(screen.queryByRole("alert")).toBeNull()
+})
+
+it("shows the same Gregorian year change on the Thai preview and printout", () => {
+  const { container } = render(<BloodPressureLog lang="th" messages={thai} />)
+  fireEvent.change(screen.getByLabelText(thai.start), {
+    target: { value: "2026-12-30" },
+  })
+  for (const root of [container, document.querySelector(".bp-print")!]) {
+    expect(root.querySelector(".bp-head")?.textContent).toMatch(/2026.*2027/)
+    const dates = root.querySelectorAll("time")
+    expect(dates[0]?.textContent).toContain("30/12")
+    expect(dates[6]?.textContent).toContain("5/1")
+  }
 })
