@@ -1,3 +1,4 @@
+/// <reference lib="es2023.intl" />
 import { useEffect, useId, useRef, useState } from "react"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
@@ -84,14 +85,13 @@ export default function SharpeRatioCalculator({
     )
   }
   function format(value: Decimal, percent = false) {
-    const n = value.isZero() ? 0 : value.toNumber()
-    const tiny = n !== 0 && Math.abs(n) < 0.0001
+    const display = percent ? value.div(100) : value
     return new Intl.NumberFormat(lang, {
       style: percent ? "percent" : "decimal",
-      notation: tiny || Math.abs(n) >= 1e10 ? "scientific" : "standard",
+      notation: value.e < -4 || value.e >= 10 ? "scientific" : "standard",
       minimumFractionDigits: percent ? 0 : 2,
       maximumFractionDigits: 4,
-    }).format(percent ? n / 100 : n)
+    }).format(display.toFixed() as `${number}`)
   }
   const ratio = result && format(result.ratio)
   const details: [string, string][] = []
@@ -155,30 +155,30 @@ export default function SharpeRatioCalculator({
       </fieldset>
       <section className={panel + " bg-muted/30 tabular-nums"}>
         <h2 className="font-medium">{m.ratio}</h2>
-        <div role="status" className="grid gap-4">
-          {ratio ? (
-            <>
-              <bdi dir="ltr" className="text-3xl font-semibold">
-                {ratio}
-              </bdi>
-              <dl className="grid gap-3 text-sm">
-                {details.map(([key, text]) => (
-                  <div
-                    key={key}
-                    className="flex flex-wrap justify-between gap-2 border-t pt-3"
-                  >
-                    <dt>{key}</dt>
-                    <dd className="font-medium">
-                      <bdi dir="ltr">{text}</bdi>
-                    </dd>
-                  </div>
-                ))}
-              </dl>
-            </>
+        <div role="status">
+          {ratio || Object.keys(errors).length ? (
+            <bdi dir="ltr" className="text-3xl font-semibold">
+              {ratio ?? "—"}
+            </bdi>
           ) : (
             <p className="text-sm text-muted-foreground">{m.empty}</p>
           )}
         </div>
+        {result && (
+          <dl className="grid gap-3 text-sm">
+            {details.map(([key, text]) => (
+              <div
+                key={key}
+                className="flex flex-wrap justify-between gap-2 border-t pt-3"
+              >
+                <dt>{key}</dt>
+                <dd className="font-medium">
+                  <bdi dir="ltr">{text}</bdi>
+                </dd>
+              </div>
+            ))}
+          </dl>
+        )}
         <ToolCopyButton
           className={action + " justify-self-start"}
           key={copy}

@@ -40,11 +40,15 @@ export function calculate(values: Inputs, mode: Mode, lang: string) {
   const sample: Decimal[] = []
   for (const [i, line] of rows.entries()) {
     if (!line.trim()) continue
-    if (sample.length === 1200)
-      return { errors: { ...errors, series: "large" as const } }
+    if (sample.length === 1200) {
+      errors.series = "large"
+      return { errors }
+    }
     const value = read(line, lang)
-    if (!value)
-      return { errors: { ...errors, series: "line" as const }, line: i + 1 }
+    if (!value) {
+      errors.series = "line"
+      return { errors, line: i + 1 }
+    }
     sample.push(value)
   }
   const count = sample.length

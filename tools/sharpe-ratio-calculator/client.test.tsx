@@ -90,6 +90,7 @@ it("keeps both sets of inputs and copies the current breakdown", () => {
   fill(m.series, "3\n?\n1")
   expect(screen.getByRole("alert").textContent).toContain("2")
   expect(screen.queryByText("1.7321")).toBeNull()
+  expect(screen.queryByText(m.empty)).toBeNull()
   click(m.clear)
   expect(document.activeElement).toBe(screen.getByLabelText(m.series))
   fill(m.mode, "annual")
@@ -100,4 +101,20 @@ it("keeps both sets of inputs and copies the current breakdown", () => {
   expect(screen.getByText(/9.00E10/)).toBeTruthy()
   fill(m.volatility, "1000000")
   expect(screen.getByText(/9.00E-6/)).toBeTruthy()
+})
+
+it("rounds the ratio and percentage from decimal values for display and copy", () => {
+  const writeText = vi.fn().mockResolvedValue(undefined)
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<Client lang="en" messages={m} />)
+  fill(m.volatility, "1")
+  fill(m.risk, "0")
+  fill(m.returns, "10.00005")
+  expect(screen.getByText("10.0001%")).toBeTruthy()
+  click(m.copy)
+  expect(writeText.mock.calls[0]?.[0]).toContain(
+    "Annual excess return · 10.0001%"
+  )
+  fill(m.returns, "1.234549999999999999")
+  expect(screen.getByText("1.2345")).toBeTruthy()
 })
