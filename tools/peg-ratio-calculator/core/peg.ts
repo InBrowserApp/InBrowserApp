@@ -39,7 +39,11 @@ export function calculate(
     }
     if (key === editing && /^[+−－＋-]?[.,٫．，]?$/.test(text)) return
     const raw = readCell(
-      key === "growth" ? text.replace(/[%％٪]$/u, "") : text,
+      key === "growth"
+        ? text.replace(/^[%％٪]|[%％٪]$/u, "")
+        : key === "pe"
+          ? text.replace(/[x×]$/i, "")
+          : text,
       lang
     )
     if (!raw) {
@@ -65,7 +69,11 @@ export function calculate(
     result: {
       peg: format(price.div(eps.times(growth))),
       pe: format(price.div(eps)) + "×",
-      growth: format(growth) + "%",
+      growth: new Intl.NumberFormat(lang, {
+        style: "percent",
+        maximumSignificantDigits: 10,
+        useGrouping: false,
+      }).format(growth.div(100).toFixed() as `${number}`),
     },
   }
 }
