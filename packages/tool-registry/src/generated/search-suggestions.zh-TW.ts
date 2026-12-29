@@ -1999,7 +1999,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
-    name: "股利支付率計算機",
+    name: "股利發放率計算機",
     slug: "dividend-payout-ratio-calculator",
   },
   {
