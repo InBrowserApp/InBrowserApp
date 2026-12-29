@@ -11,6 +11,7 @@
   "average": "Capital investi moyen",
   "wacc": "CMPC (%, facultatif)",
   "hint": "Utilisez des données annuelles dans la même devise et les mêmes unités. Saisissez les pertes en négatif.",
+  "tooLong": "Utilisez au maximum 48 caractères.",
   "invalid": "Saisissez un nombre de 15 chiffres significatifs au maximum, sans séparateur de milliers.",
   "rate": "Saisissez un taux d’impôt de 0 à 100.",
   "positive": "Le capital investi moyen doit être supérieur à zéro.",

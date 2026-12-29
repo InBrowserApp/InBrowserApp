@@ -30,11 +30,17 @@ export function calculate(
   known: boolean,
   lang: string
 ) {
-  const errors: Partial<Record<Field, "invalid" | "rate" | "positive">> = {}
+  const errors: Partial<
+    Record<Field, "tooLong" | "invalid" | "rate" | "positive">
+  > = {}
   function read(key: Field) {
     const text = input[key].trim()
     if (!text) return
-    const raw = text.length <= 48 && readCell(text, lang)
+    if (text.length > 48) {
+      errors[key] = "tooLong"
+      return
+    }
+    const raw = readCell(text, lang)
     const value = raw ? new D(raw) : undefined
     if (!value || value.sd() > 15) {
       errors[key] = "invalid"

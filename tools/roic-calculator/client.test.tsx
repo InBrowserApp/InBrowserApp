@@ -39,8 +39,10 @@ test("uses annual operating profit and opening and closing balances", () => {
   expect(run({ start: "0" }).crossing).toBe(true)
   expect(run({ end: "0" }).crossing).toBe(true)
   for (const tax of ["101", "-1"]) expect(run({ tax }).errors.tax).toBe("rate")
-  for (const wacc of ["1e3", "one", "9".repeat(49), "9".repeat(16)])
+  for (const wacc of ["1e3", "one", "9".repeat(16)])
     expect(run({ wacc }).errors.wacc).toBe("invalid")
+  expect(run({ wacc: "1" + "0".repeat(48) }).errors.wacc).toBe("tooLong")
+  expect(run({ wacc: "1" + "0".repeat(47) }).result).toBeDefined()
   for (const key of ["ebit", "tax", "start", "end"])
     expect(run({ [key]: "" }).result).toBeUndefined()
   expect(
@@ -84,12 +86,6 @@ test("shows a signed spread in points and removes stale results on invalid input
 
 test("allows the displayed small fractional amounts to be reused as direct inputs", () => {
   for (const lang of ["en", "de", "fr", "ar", "hi", "zh-CN"]) {
-    const original = calculate(
-      { ...example, ebit: "1", tax: "0", start: "1", end: "2" },
-      false,
-      false,
-      lang
-    ).result!
     const localized = (n: number) =>
       new Intl.NumberFormat(lang, {
         useGrouping: false,
@@ -113,8 +109,8 @@ test("allows the displayed small fractional amounts to be reused as direct input
       true,
       lang
     ).result
-    expect(again?.roic).toBe(original.roic)
-    expect(again?.spread).toBe(original.spread)
+    expect(again?.roic).toBe(result.roic)
+    expect(again?.spread).toBe(result.spread)
   }
 })
 test("keeps an exact WACC comparison for near-equal and very small rates", () => {

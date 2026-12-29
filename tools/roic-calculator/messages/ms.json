@@ -11,6 +11,7 @@
   "average": "Purata modal dilaburkan",
   "wacc": "WACC (%, pilihan)",
   "hint": "Gunakan angka tahunan dalam mata wang dan unit yang sama. Masukkan kerugian sebagai amaun negatif.",
+  "tooLong": "Gunakan maksimum 48 aksara.",
   "invalid": "Masukkan nombor dengan sehingga 15 digit bererti, tanpa pemisah ribu.",
   "rate": "Masukkan kadar cukai dari 0 hingga 100.",
   "positive": "Purata modal dilaburkan mesti lebih besar daripada sifar.",

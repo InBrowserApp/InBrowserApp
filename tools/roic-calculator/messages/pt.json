@@ -11,6 +11,7 @@
   "average": "Capital investido médio",
   "wacc": "WACC (%, opcional)",
   "hint": "Use valores anuais na mesma moeda e unidades. Insira prejuízos como valores negativos.",
+  "tooLong": "Use no máximo 48 caracteres.",
   "invalid": "Informe um número com até 15 algarismos significativos, sem separadores de milhares.",
   "rate": "Insira uma alíquota de 0 a 100.",
   "positive": "O capital investido médio deve ser maior que zero.",

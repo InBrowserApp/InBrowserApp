@@ -11,6 +11,7 @@
   "average": "Genomsnittligt investerat kapital",
   "wacc": "WACC (%, valfritt)",
   "hint": "Använd årsbelopp i samma valuta och enheter. Ange förluster som negativa belopp.",
+  "tooLong": "Använd högst 48 tecken.",
   "invalid": "Ange ett tal med högst 15 signifikanta siffror, utan tusentalsavgränsare.",
   "rate": "Ange en skattesats från 0 till 100.",
   "positive": "Genomsnittligt investerat kapital måste vara större än noll.",
