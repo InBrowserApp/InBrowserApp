@@ -1,0 +1,4 @@
+{
+  "name": "Wall U-Value Calculator",
+  "description": "Calculate the U-value and total thermal resistance of an external wall. Enter layer thicknesses in mm and thermal conductivities to compare insulation choices."
+}
