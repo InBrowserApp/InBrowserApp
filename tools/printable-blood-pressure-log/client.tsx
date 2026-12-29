@@ -8,7 +8,7 @@ import {
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { Printer } from "@workspace/ui/icons"
-import { week } from "./core/week"
+import { MAX_START, week } from "./core/week"
 import type english from "./messages/en.json"
 import "./print.css"
 export type Messages = typeof english
@@ -101,11 +101,12 @@ export default function BloodPressureLog({
       </table>
     </div>
   )
-  const invalid = !days && date !== undefined
+  const ready = date !== undefined
+  const invalid = ready && !days
   return (
     <fieldset
       className="grid min-w-0 gap-4 [overflow-wrap:anywhere]"
-      disabled={date === undefined}
+      disabled={!ready}
     >
       <div className="grid min-w-0 items-end gap-3 sm:grid-cols-[1fr_1fr_auto]">
         <label className="grid min-w-0 gap-2 text-sm font-medium">
@@ -114,7 +115,7 @@ export default function BloodPressureLog({
             className="h-11 w-full min-w-0 text-base font-normal md:text-base dark:scheme-dark"
             type="date"
             min={MIN_ISO_DATE}
-            max="9999-12-25"
+            max={MAX_START}
             value={date ?? ""}
             disabled={blank}
             onChange={(e) => setDate(e.target.value)}
@@ -157,7 +158,7 @@ export default function BloodPressureLog({
         </p>
       )}
       {sheet && <div className="bp-preview">{sheet}</div>}
-      {date !== undefined &&
+      {ready &&
         createPortal(
           <div className="bp-print" data-size={paper}>
             {sheet ?? <p>{m.invalid}</p>}
