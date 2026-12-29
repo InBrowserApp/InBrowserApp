@@ -1,0 +1,4 @@
+{
+  "name": "Rechner für Arbeit und Leistung",
+  "description": "Berechne die Arbeit einer konstanten Kraft in Joule aus Kraft, Verschiebung und Winkel. Gib die Zeit ein, um die mittlere Leistung in Watt zu ermitteln."
+}

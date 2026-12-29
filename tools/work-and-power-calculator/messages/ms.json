@@ -1,0 +1,23 @@
+{
+  "force": "Magnitud daya",
+  "distance": "Magnitud sesaran",
+  "angle": "Sudut antara daya dan sesaran",
+  "time": "Masa berlalu (pilihan)",
+  "forceUnit": "Unit daya",
+  "distanceUnit": "Unit sesaran",
+  "timeUnit": "Unit masa",
+  "work": "Kerja mekanikal",
+  "power": "Kuasa purata",
+  "component": "Komponen daya sepanjang arah sesaran",
+  "addTime": "Masukkan masa untuk mengira kuasa.",
+  "nonnegative": "Masukkan sifar atau nombor positif tanpa pemisah kumpulan.",
+  "angleError": "Masukkan sudut dari 0° hingga 180°.",
+  "positive": "Masukkan masa lebih besar daripada sifar tanpa pemisah kumpulan.",
+  "limit": "Masukkan maksimum 1,024 aksara.",
+  "empty": "Masukkan daya, sesaran dan sudut.",
+  "reset": "Set semula",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "range": "Nombor di luar julat. Laraskan nilai atau eksponen."
+}

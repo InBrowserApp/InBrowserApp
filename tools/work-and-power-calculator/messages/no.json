@@ -1,0 +1,23 @@
+{
+  "force": "Kraftens størrelse",
+  "distance": "Forflytningens størrelse",
+  "angle": "Vinkel mellom kraft og forflytning",
+  "time": "Medgått tid (valgfritt)",
+  "forceUnit": "Kraftenhet",
+  "distanceUnit": "Forflytningsenhet",
+  "timeUnit": "Tidsenhet",
+  "work": "Mekanisk arbeid",
+  "power": "Gjennomsnittlig effekt",
+  "component": "Kraftkomponent i forflytningsretningen",
+  "addTime": "Skriv inn en tid for å beregne effekt.",
+  "nonnegative": "Skriv inn null eller et positivt tall uten tusenskilletegn.",
+  "angleError": "Skriv inn en vinkel fra 0° til 180°.",
+  "positive": "Skriv inn en tid større enn null uten tusenskilletegn.",
+  "limit": "Skriv inn maksimalt 1 024 tegn.",
+  "empty": "Skriv inn kraft, forflytning og vinkel.",
+  "reset": "Tilbakestill",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes",
+  "range": "Tallet er utenfor området. Juster verdien eller eksponenten."
+}

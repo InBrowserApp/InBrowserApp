@@ -1,0 +1,23 @@
+{
+  "force": "Módulo da força",
+  "distance": "Módulo do deslocamento",
+  "angle": "Ângulo entre força e deslocamento",
+  "time": "Tempo decorrido (opcional)",
+  "forceUnit": "Unidade de força",
+  "distanceUnit": "Unidade de deslocamento",
+  "timeUnit": "Unidade de tempo",
+  "work": "Trabalho mecânico",
+  "power": "Potência média",
+  "component": "Componente da força na direção do deslocamento",
+  "addTime": "Insira o tempo para calcular a potência.",
+  "nonnegative": "Insira zero ou um número positivo sem separadores de milhar.",
+  "angleError": "Insira um ângulo de 0° a 180°.",
+  "positive": "Insira um tempo maior que zero sem separadores de milhar.",
+  "limit": "Digite no máximo 1.024 caracteres.",
+  "empty": "Insira força, deslocamento e ângulo.",
+  "reset": "Redefinir",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar",
+  "range": "Número fora do intervalo. Ajuste o valor ou o expoente."
+}

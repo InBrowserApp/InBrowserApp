@@ -1,0 +1,23 @@
+{
+  "force": "Force magnitude",
+  "distance": "Displacement magnitude",
+  "angle": "Angle between force and displacement",
+  "time": "Elapsed time (optional)",
+  "forceUnit": "Force unit",
+  "distanceUnit": "Displacement unit",
+  "timeUnit": "Time unit",
+  "work": "Mechanical work",
+  "power": "Average power",
+  "component": "Force along displacement",
+  "addTime": "Enter a time to calculate power.",
+  "nonnegative": "Enter zero or a positive number without grouping separators.",
+  "angleError": "Enter an angle from 0° to 180°.",
+  "positive": "Enter a time greater than zero without grouping separators.",
+  "limit": "Enter up to 1,024 characters.",
+  "empty": "Enter the force, displacement and angle.",
+  "reset": "Reset",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "range": "Number out of range. Adjust the value or exponent."
+}

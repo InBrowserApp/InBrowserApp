@@ -1,0 +1,23 @@
+{
+  "force": "Betrag der Kraft",
+  "distance": "Betrag der Verschiebung",
+  "angle": "Winkel zwischen Kraft und Verschiebung",
+  "time": "Verstrichene Zeit (optional)",
+  "forceUnit": "Krafteinheit",
+  "distanceUnit": "Einheit der Verschiebung",
+  "timeUnit": "Zeiteinheit",
+  "work": "Mechanische Arbeit",
+  "power": "Mittlere Leistung",
+  "component": "Kraftkomponente in Wegrichtung",
+  "addTime": "Geben Sie eine Zeit ein, um die Leistung zu berechnen.",
+  "nonnegative": "Geben Sie null oder eine positive Zahl ohne Tausendertrennzeichen ein.",
+  "angleError": "Geben Sie einen Winkel von 0° bis 180° ein.",
+  "positive": "Geben Sie eine Zeit größer als null ohne Tausendertrennzeichen ein.",
+  "limit": "Geben Sie höchstens 1024 Zeichen ein.",
+  "empty": "Geben Sie Kraft, Verschiebung und Winkel ein.",
+  "reset": "Zurücksetzen",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "range": "Zahl außerhalb des gültigen Bereichs. Prüfen Sie den Wert oder den Exponenten."
+}

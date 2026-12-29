@@ -2083,6 +2083,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "word-template-filler": () => import("@tool/word-template-filler/page"),
   "word-tracked-changes-extractor": () =>
     import("@tool/word-tracked-changes-extractor/page"),
+  "work-and-power-calculator": () =>
+    import("@tool/work-and-power-calculator/page"),
   "work-hours-calculator": () => import("@tool/work-hours-calculator/page"),
   "world-clock": () => import("@tool/world-clock/page"),
   "wps-to-pdf-converter": () => import("@tool/wps-to-pdf-converter/page"),

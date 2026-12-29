@@ -1,0 +1,23 @@
+{
+  "force": "Magnitud de la fuerza",
+  "distance": "Magnitud del desplazamiento",
+  "angle": "Ángulo entre fuerza y desplazamiento",
+  "time": "Tiempo transcurrido (opcional)",
+  "forceUnit": "Unidad de fuerza",
+  "distanceUnit": "Unidad de desplazamiento",
+  "timeUnit": "Unidad de tiempo",
+  "work": "Trabajo mecánico",
+  "power": "Potencia media",
+  "component": "Componente de la fuerza en la dirección del desplazamiento",
+  "addTime": "Introduce el tiempo para calcular la potencia.",
+  "nonnegative": "Introduce cero o un número positivo sin separadores de miles.",
+  "angleError": "Introduce un ángulo de 0° a 180°.",
+  "positive": "Introduce un tiempo mayor que cero sin separadores de miles.",
+  "limit": "Introduce un máximo de 1024 caracteres.",
+  "empty": "Introduce la fuerza, el desplazamiento y el ángulo.",
+  "reset": "Restablecer",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar",
+  "range": "Número fuera de rango. Ajusta el valor o el exponente."
+}

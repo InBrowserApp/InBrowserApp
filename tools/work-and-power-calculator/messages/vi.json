@@ -1,0 +1,23 @@
+{
+  "force": "Độ lớn lực",
+  "distance": "Độ lớn độ dời",
+  "angle": "Góc giữa lực và độ dời",
+  "time": "Thời gian (không bắt buộc)",
+  "forceUnit": "Đơn vị lực",
+  "distanceUnit": "Đơn vị độ dời",
+  "timeUnit": "Đơn vị thời gian",
+  "work": "Công cơ học",
+  "power": "Công suất trung bình",
+  "component": "Thành phần lực theo phương độ dời",
+  "addTime": "Nhập thời gian để tính công suất.",
+  "nonnegative": "Nhập 0 hoặc số dương không có dấu phân cách hàng nghìn.",
+  "angleError": "Nhập góc từ 0° đến 180°.",
+  "positive": "Nhập thời gian lớn hơn 0 không có dấu phân cách hàng nghìn.",
+  "limit": "Nhập tối đa 1.024 ký tự.",
+  "empty": "Nhập lực, độ dời và góc.",
+  "reset": "Đặt lại",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại",
+  "range": "Số nằm ngoài phạm vi cho phép. Hãy điều chỉnh giá trị hoặc số mũ."
+}

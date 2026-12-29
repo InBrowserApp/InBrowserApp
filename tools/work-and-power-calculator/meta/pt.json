@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de trabalho e potência",
+  "description": "Calcule em joules o trabalho realizado por uma força constante a partir da força, do deslocamento e do ângulo. Informe o tempo para obter a potência média em watts."
+}
