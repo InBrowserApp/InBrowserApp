@@ -15,8 +15,13 @@ it("does not imply a preferred dividend when none is deducted", () => {
   ] as const)
     fireEvent.change(screen.getByLabelText(label), { target: { value } })
   screen.getByText("-0.50")
+  const load = screen.getByRole<HTMLButtonElement>("button", {
+    name: m.example,
+  })
+  expect(load.disabled).toBe(true)
   fireEvent.click(screen.getByRole("button", { name: m.clear }))
-  fireEvent.click(screen.getByRole("button", { name: m.example }))
+  expect(load.disabled).toBe(false)
+  fireEvent.click(load)
   expect(preferred.value).toBe("200000")
   screen.getByText("2.50")
 })
