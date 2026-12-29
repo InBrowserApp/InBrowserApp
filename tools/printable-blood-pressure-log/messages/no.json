@@ -2,6 +2,7 @@
   "start": "Startdato",
   "blank": "La datofeltene stå tomme",
   "paper": "Papirformat",
+  "letter": "US Letter",
   "print": "Skriv ut eller lagre som PDF",
   "invalid": "Velg en startdato som gir plass til sju sammenhengende dager.",
   "title": "Blodtrykksskjema",

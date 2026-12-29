@@ -2,6 +2,7 @@
   "start": "Startdatum",
   "blank": "Datumsfelder leer lassen",
   "paper": "Papierformat",
+  "letter": "US Letter",
   "print": "Drucken oder als PDF speichern",
   "invalid": "Wähle ein Startdatum, ab dem sieben aufeinanderfolgende Tage möglich sind.",
   "title": "Blutdrucktagebuch",

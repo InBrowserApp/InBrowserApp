@@ -2,6 +2,7 @@
   "start": "Tanggal mulai",
   "blank": "Kosongkan tanggal",
   "paper": "Ukuran kertas",
+  "letter": "US Letter",
   "print": "Cetak atau simpan PDF",
   "invalid": "Pilih tanggal mulai yang mencakup tujuh hari berturut-turut.",
   "title": "Catatan tekanan darah",

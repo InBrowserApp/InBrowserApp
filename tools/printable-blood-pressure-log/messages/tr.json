@@ -2,6 +2,7 @@
   "start": "Başlangıç tarihi",
   "blank": "Tarihleri boş bırak",
   "paper": "Kâğıt boyutu",
+  "letter": "US Letter",
   "print": "Yazdır veya PDF olarak kaydet",
   "invalid": "Art arda yedi günün gösterilebileceği bir başlangıç tarihi seçin.",
   "title": "Tansiyon takip çizelgesi",

@@ -2,6 +2,7 @@
   "start": "Date de début",
   "blank": "Laisser les dates en blanc",
   "paper": "Format du papier",
+  "letter": "US Letter",
   "print": "Imprimer ou enregistrer en PDF",
   "invalid": "Choisissez une date de début qui permet d’inclure sept jours consécutifs.",
   "title": "Relevé de tension artérielle",

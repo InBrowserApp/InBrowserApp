@@ -2,6 +2,7 @@
   "start": "Data di inizio",
   "blank": "Lascia vuote le date",
   "paper": "Formato carta",
+  "letter": "US Letter",
   "print": "Stampa o salva in PDF",
   "invalid": "Scegli una data di inizio che consenta di includere sette giorni consecutivi.",
   "title": "Diario della pressione arteriosa",
@@ -12,7 +13,7 @@
   "evening": "Sera",
   "first": "Misura 1",
   "second": "Misura 2",
-  "pulse": "Battiti",
+  "pulse": "Polso",
   "bpm": "bpm",
   "notes": "Note",
   "order": "In ogni casella scrivi prima la pressione sistolica e poi la diastolica, separate da una barra (/)."

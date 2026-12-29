@@ -130,7 +130,7 @@ export default function BloodPressureLog({
             onChange={(e) => setPaper(e.target.value)}
           >
             <option>A4</option>
-            <option value="Letter">US Letter</option>
+            <option value="Letter">{m.letter}</option>
           </select>
         </label>
         <Button
@@ -160,7 +160,7 @@ export default function BloodPressureLog({
       {date !== undefined &&
         createPortal(
           <div className="bp-print" data-size={paper}>
-            {sheet || m.invalid}
+            {sheet ?? <p>{m.invalid}</p>}
           </div>,
           document.body
         )}

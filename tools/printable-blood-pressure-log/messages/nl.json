@@ -2,6 +2,7 @@
   "start": "Startdatum",
   "blank": "Datums leeg laten",
   "paper": "Papierformaat",
+  "letter": "US Letter",
   "print": "Afdrukken of opslaan als pdf",
   "invalid": "Kies een startdatum waarmee zeven opeenvolgende dagen mogelijk zijn.",
   "title": "Bloeddrukdagboek",
