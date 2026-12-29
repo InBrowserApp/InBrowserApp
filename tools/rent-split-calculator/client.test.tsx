@@ -31,6 +31,11 @@ it("updates, copies, validates and resets the monthly breakdown", async () => {
   expect(writeText.mock.calls[0]?.[0]).toContain(
     "'=Garden View\t660.00\t660.00"
   )
+  change(m.name, "\u200b＝1+1")
+  click(m.copy)
+  expect(writeText).toHaveBeenLastCalledWith(
+    expect.stringContaining("'\u200b＝1+1\t660.00")
+  )
   change(m.people, "1", 1)
   expect(screen.getByText("810.00")).toBeTruthy()
   click(m.add)

@@ -71,7 +71,12 @@ export default function RentSplitCalculator({
         [m.rent, isolate(format(cents!))],
         [m.name, m.total, m.each],
         ...results.map((row) => [
-          row.title.replace(/\t/g, " ").replace(/^[=+@-]/, "'$&"),
+          row.title
+            .replace(/\t/g, " ")
+            .replace(
+              /^[\s\p{Default_Ignorable_Code_Point}]*[=+@\-＝＋＠－]/u,
+              "'$&"
+            ),
           isolate(row.total),
           isolate(row.people),
         ]),
