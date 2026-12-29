@@ -8,7 +8,7 @@
   "nonnegative": "Enter zero or a positive amount.",
   "positive": "Enter a share count greater than zero.",
   "eps": "Basic earnings per share",
-  "available": "Earnings available to common shareholders",
+  "available": "Earnings available to common shareholders (in input units)",
   "empty": "Enter net income and the weighted average share count.",
   "example": "Load example",
   "clear": "Clear",

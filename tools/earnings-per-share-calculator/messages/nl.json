@@ -8,7 +8,7 @@
   "nonnegative": "Voer nul of een positief bedrag in.",
   "positive": "Voer een aantal aandelen groter dan nul in.",
   "eps": "Gewone winst per aandeel",
-  "available": "Winst beschikbaar voor gewone aandeelhouders",
+  "available": "Winst beschikbaar voor gewone aandeelhouders (in de ingevoerde eenheid)",
   "empty": "Voer de nettowinst en het gewogen gemiddelde aantal aandelen in.",
   "example": "Voorbeeld laden",
   "clear": "Wissen",

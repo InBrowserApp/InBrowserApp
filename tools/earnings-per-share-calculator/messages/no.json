@@ -8,7 +8,7 @@
   "nonnegative": "Skriv inn null eller et positivt beløp.",
   "positive": "Skriv inn et antall aksjer større enn null.",
   "eps": "Resultat per aksje før utvanning",
-  "available": "Resultat tilgjengelig for ordinære aksjonærer",
+  "available": "Resultat tilgjengelig for ordinære aksjonærer (i samme enhet som inndataene)",
   "empty": "Skriv inn nettoresultat og vektet gjennomsnittlig antall aksjer.",
   "example": "Last inn eksempel",
   "clear": "Tøm",

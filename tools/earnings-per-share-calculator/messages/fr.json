@@ -8,7 +8,7 @@
   "nonnegative": "Les dividendes ne peuvent pas être négatifs.",
   "positive": "Le nombre d’actions doit être supérieur à zéro.",
   "eps": "Résultat de base par action",
-  "available": "Résultat attribuable aux actionnaires ordinaires",
+  "available": "Résultat attribuable aux actionnaires ordinaires (dans l’unité saisie)",
   "empty": "Indiquez le résultat net et le nombre moyen pondéré d’actions.",
   "example": "Charger un exemple",
   "clear": "Effacer",

@@ -17,7 +17,9 @@ it("copies the example, suppresses unfinished sign alerts and clears stale resul
   expect(document.activeElement).toBe(income)
   click(m.copy)
   await screen.findByText(m.copied)
-  expect(copy.mock.calls[0]![0]).toContain("2.50")
+  expect(copy).toHaveBeenCalledWith(
+    `${m.eps} · 2.50\n${m.available} · 1,000,000`
+  )
   fireEvent.change(income, { target: { value: "-" } })
   expect(screen.queryByRole("alert")).toBeNull()
   expect(screen.queryByText("2.50")).toBeNull()
@@ -32,7 +34,9 @@ it("isolates amounts in RTL clipboard text", async () => {
   fireEvent.click(screen.getByText(m.example))
   fireEvent.click(screen.getByText(m.copy))
   await screen.findByText(m.copied)
-  expect(copy.mock.calls[0]![0]).toContain("\u20662.50\u2069")
+  expect(copy).toHaveBeenCalledWith(
+    `${m.eps} · \u20662.50\u2069\n${m.available} · \u20661,000,000\u2069`
+  )
 })
 
 it("waits for fractional share counts in millions, but rejects zero on blur", () => {

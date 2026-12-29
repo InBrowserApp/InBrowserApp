@@ -8,7 +8,7 @@
   "nonnegative": "Los dividendos preferentes no pueden ser negativos.",
   "positive": "El número de acciones debe ser mayor que cero.",
   "eps": "Beneficio básico por acción (BPA)",
-  "available": "Resultado atribuible a los accionistas ordinarios",
+  "available": "Resultado atribuible a los accionistas ordinarios (en las unidades introducidas)",
   "empty": "Introduce el resultado neto y el promedio ponderado de acciones.",
   "example": "Cargar ejemplo",
   "clear": "Borrar",

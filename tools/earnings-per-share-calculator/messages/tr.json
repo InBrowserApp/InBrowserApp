@@ -8,7 +8,7 @@
   "nonnegative": "Sıfır veya pozitif bir tutar girin.",
   "positive": "Sıfırdan büyük bir hisse sayısı girin.",
   "eps": "Temel hisse başına kazanç",
-  "available": "Adi hisse sahiplerine düşen kazanç",
+  "available": "Adi hisse sahiplerine düşen kazanç (girilen birimle)",
   "empty": "Net kârı ve ağırlıklı ortalama hisse sayısını girin.",
   "example": "Örneği yükle",
   "clear": "Temizle",

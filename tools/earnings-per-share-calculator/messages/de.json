@@ -8,7 +8,7 @@
   "nonnegative": "Vorzugsdividenden dürfen nicht negativ sein.",
   "positive": "Die Aktienzahl muss größer als null sein.",
   "eps": "Unverwässertes Ergebnis je Aktie (EPS)",
-  "available": "Ergebnis der Stammaktionäre",
+  "available": "Ergebnis der Stammaktionäre (in der eingegebenen Einheit)",
   "empty": "Gib das Konzernergebnis und die gewichtete Aktienzahl ein.",
   "example": "Beispiel laden",
   "clear": "Leeren",

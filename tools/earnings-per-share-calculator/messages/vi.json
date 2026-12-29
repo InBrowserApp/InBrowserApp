@@ -8,7 +8,7 @@
   "nonnegative": "Nhập số không hoặc số dương.",
   "positive": "Nhập số cổ phiếu lớn hơn không.",
   "eps": "Lãi cơ bản trên cổ phiếu",
-  "available": "Lợi nhuận dành cho cổ đông phổ thông",
+  "available": "Lợi nhuận dành cho cổ đông phổ thông (theo đơn vị đã nhập)",
   "empty": "Nhập lợi nhuận ròng và số cổ phiếu bình quân gia quyền.",
   "example": "Tải ví dụ",
   "clear": "Xóa",

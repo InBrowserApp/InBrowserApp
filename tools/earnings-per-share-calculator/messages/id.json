@@ -8,7 +8,7 @@
   "nonnegative": "Masukkan nol atau jumlah positif.",
   "positive": "Masukkan jumlah saham lebih besar dari nol.",
   "eps": "Laba per saham dasar",
-  "available": "Laba yang tersedia bagi pemegang saham biasa",
+  "available": "Laba yang tersedia bagi pemegang saham biasa (dalam satuan yang dimasukkan)",
   "empty": "Masukkan laba bersih dan jumlah saham rata-rata tertimbang.",
   "example": "Muat contoh",
   "clear": "Hapus",

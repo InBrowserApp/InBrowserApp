@@ -8,7 +8,7 @@
   "nonnegative": "I dividendi privilegiati non possono essere negativi.",
   "positive": "Il numero di azioni deve essere maggiore di zero.",
   "eps": "Utile base per azione (EPS)",
-  "available": "Utile attribuibile agli azionisti ordinari",
+  "available": "Utile attribuibile agli azionisti ordinari (nella stessa unità dei dati inseriti)",
   "empty": "Inserisci il risultato netto e la media ponderata delle azioni.",
   "example": "Carica esempio",
   "clear": "Cancella",

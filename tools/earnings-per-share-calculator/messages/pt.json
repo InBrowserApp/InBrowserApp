@@ -8,7 +8,7 @@
   "nonnegative": "Os dividendos preferenciais não podem ser negativos.",
   "positive": "A quantidade de ações deve ser maior que zero.",
   "eps": "Lucro básico por ação (LPA)",
-  "available": "Resultado atribuível aos acionistas ordinários",
+  "available": "Resultado atribuível aos acionistas ordinários (na unidade informada)",
   "empty": "Informe o resultado líquido e a média ponderada de ações.",
   "example": "Carregar exemplo",
   "clear": "Limpar",

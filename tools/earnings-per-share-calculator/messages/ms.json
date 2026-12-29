@@ -8,7 +8,7 @@
   "nonnegative": "Masukkan sifar atau jumlah positif.",
   "positive": "Masukkan bilangan saham yang lebih besar daripada sifar.",
   "eps": "Pendapatan sesaham asas",
-  "available": "Pendapatan tersedia kepada pemegang saham biasa",
+  "available": "Pendapatan tersedia kepada pemegang saham biasa (dalam unit yang dimasukkan)",
   "empty": "Masukkan pendapatan bersih dan purata wajaran bilangan saham.",
   "example": "Muatkan contoh",
   "clear": "Kosongkan",

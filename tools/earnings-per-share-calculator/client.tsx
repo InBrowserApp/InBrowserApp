@@ -116,11 +116,11 @@ export default function EarningsPerShareCalculator({
           aria-atomic="true"
           className="grid gap-4 tabular-nums"
         >
-          {rows.map((key, i) => (
+          {rows.map((key) => (
             <div
               key={key}
               className={
-                i === 0
+                key === "eps"
                   ? "grid gap-1"
                   : "flex flex-wrap items-center justify-between gap-2 border-t pt-3"
               }
@@ -128,7 +128,7 @@ export default function EarningsPerShareCalculator({
               <dt className="font-medium">{m[key]}</dt>
               <dd
                 className={
-                  i === 0 && (result?.[key].length ?? 0) <= 12
+                  key === "eps" && (result?.[key].length ?? 0) <= 12
                     ? "text-3xl font-semibold sm:text-4xl"
                     : "text-xl font-semibold"
                 }

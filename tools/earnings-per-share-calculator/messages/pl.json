@@ -8,7 +8,7 @@
   "nonnegative": "Wprowadź zero lub kwotę dodatnią.",
   "positive": "Wprowadź liczbę akcji większą od zera.",
   "eps": "Podstawowy zysk na akcję",
-  "available": "Zysk przypadający akcjonariuszom zwykłym",
+  "available": "Zysk przypadający akcjonariuszom zwykłym (w podanej jednostce)",
   "empty": "Wprowadź zysk netto i średnią ważoną liczbę akcji.",
   "example": "Wczytaj przykład",
   "clear": "Wyczyść",
