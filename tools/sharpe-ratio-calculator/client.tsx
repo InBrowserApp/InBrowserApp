@@ -38,6 +38,7 @@ export default function SharpeRatioCalculator({
   }
   function field(key: keyof Inputs) {
     const error = errors[key]
+    const hint = key === "series" ? id + "hint" : undefined
     const props = {
       id: id + key,
       dir: "ltr",
@@ -46,7 +47,7 @@ export default function SharpeRatioCalculator({
       spellCheck: false,
       value: values[key],
       "aria-invalid": !!error,
-      "aria-describedby": error ? id + key + "-error" : undefined,
+      "aria-describedby": error ? id + key + "-error" : hint,
       onChange: (
         e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
       ) => setForms({ ...forms, [mode]: { ...values, [key]: e.target.value } }),
@@ -62,9 +63,8 @@ export default function SharpeRatioCalculator({
               {...props}
               className="field-sizing-fixed tabular-nums md:text-base"
               rows={6}
-              aria-describedby={error ? props["aria-describedby"] : id + "hint"}
             />
-            <p id={id + "hint"} className="text-muted-foreground">
+            <p id={hint} className="text-muted-foreground">
               {m.hint}
             </p>
           </>
