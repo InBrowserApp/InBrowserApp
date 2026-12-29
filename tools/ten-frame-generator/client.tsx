@@ -59,6 +59,10 @@ export default function TenFrameGenerator({
   const size =
     paper === "a4" ? ([210, 297] as const) : ([215.9, 279.4] as const)
   const fmt = (n: number) => n.toLocaleString(lang)
+  function range(end: number) {
+    const text = fmt(0) + "–" + fmt(end)
+    return lang === "ar" || lang === "he" ? "\u2066" + text + "\u2069" : text
+  }
   function sheet(index: number) {
     const height = 252 / rows
     const width = set ? 90 : 180
@@ -143,10 +147,10 @@ export default function TenFrameGenerator({
             }}
           >
             <option value="single">
-              {m.single} · {"\u20660–10\u2069"}
+              {m.single} · {range(10)}
             </option>
             <option value="double">
-              {m.double} · {"\u20660–20\u2069"}
+              {m.double} · {range(20)}
             </option>
           </select>
         </label>

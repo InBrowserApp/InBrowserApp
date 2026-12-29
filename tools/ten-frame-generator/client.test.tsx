@@ -107,3 +107,12 @@ it("keeps all 21 cards in print while paging through the preview", () => {
   change(m.content, "set")
   screen.getByText("Page 1 of 3")
 })
+
+it("keeps the numeric range in ascending order in RTL frame options", () => {
+  render(<TenFrames lang="he" messages={m} />)
+  const options = screen.getByRole<HTMLSelectElement>("combobox", {
+    name: m.layout,
+  }).options
+  expect(options[0]?.textContent).toContain("\u20660–10\u2069")
+  expect(options[1]?.textContent).toContain("\u20660–20\u2069")
+})
