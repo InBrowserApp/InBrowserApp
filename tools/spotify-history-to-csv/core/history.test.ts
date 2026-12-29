@@ -1,5 +1,6 @@
 // @vitest-environment node
 import { expect, it, vi } from "vitest"
+import { readCsvRows } from "@workspace/record-csv"
 import { createZip } from "@workspace/archive/write-zip"
 import { convert } from "./history"
 
@@ -91,8 +92,11 @@ it("ignores malformed and mismatched URIs without losing the track metadata", as
       { ...track, spotify_track_uri: "spotify:episode:abc" },
     ]),
   ])
-  expect(csv).toContain(",track,Tune,Band,,17200,spotify:track:123\r\n")
-  expect(csv).toContain(",track,Tune,Band,,17200,\r\n")
+  const [, ...plays] = readCsvRows(csv)
+  expect(plays).toEqual([
+    [full.ts, "track", "Tune", "Band", "", "17200", "spotify:track:123"],
+    [full.ts, "track", "Tune", "Band", "", "17200", ""],
+  ])
 })
 it("counts invalid dates and durations separately from zero plays", async () => {
   const data = await read([

@@ -70,6 +70,12 @@ function play(value: unknown) {
   ] as const
 }
 
+function previewCell(value: string) {
+  return value.length > 512
+    ? value.slice(0, 511).replace(/[\uD800-\uDBFF]$/, "") + "…"
+    : value
+}
+
 const historyFile =
   /(?:^|\/)(?:StreamingHistory(?:_music|_podcast)?_?\d*|Streaming_History_Audio(?:_[\d_-]+)?|endsong_\d+)\.json$/i
 export async function convert(files: File[]): Promise<Result> {
@@ -145,13 +151,7 @@ export async function convert(files: File[]): Promise<Result> {
           continue
         }
         if (total < 10)
-          preview.push(
-            [row[0], row[2], row[3], row[5]].map((s) =>
-              s.length > 512
-                ? s.slice(0, 511).replace(/[\uD800-\uDBFF]$/, "") + "…"
-                : s
-            )
-          )
+          preview.push([row[0], row[2], row[3], row[5]].map(previewCell))
         total++
         batch.push(row.map(guardCsvDelimiters))
         if (batch.length === 1000) flush()
