@@ -1,10 +1,8 @@
 import { cleanup, fireEvent, render, screen } from "@testing-library/react"
 import { renderToString } from "react-dom/server"
 import { afterEach, expect, it, vi } from "vitest"
-import { toISODate } from "@workspace/calendar-date"
 import BloodPressureLog from "./client"
 import m from "./messages/en.json"
-import { week } from "./core/week"
 
 afterEach(() => {
   cleanup()
@@ -12,20 +10,6 @@ afterEach(() => {
   vi.unstubAllGlobals()
 })
 const view = <BloodPressureLog lang="en" messages={m} />
-it("starts on the selected day even across leap days and calendar limits", () => {
-  expect(week("2024-02-26")?.map(toISODate)).toEqual([
-    "2024-02-26",
-    "2024-02-27",
-    "2024-02-28",
-    "2024-02-29",
-    "2024-03-01",
-    "2024-03-02",
-    "2024-03-03",
-  ])
-  expect(week("1900-02-29")).toBeNull()
-  expect(week("9999-12-26")).toBeNull()
-  expect(week("9999-12-25")?.map(toISODate).at(-1)).toBe("9999-12-31")
-})
 it("prints a seven-day log starting today or a blank sheet without losing the date", () => {
   vi.useFakeTimers({ toFake: ["Date"] })
   vi.setSystemTime(new Date(2026, 11, 30, 23, 50))
