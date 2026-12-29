@@ -14,7 +14,7 @@
   "inside": "Overgangsweerstand binnen",
   "outside": "Overgangsweerstand buiten",
   "hint": "Voor doorlopende lagen in een verticale buitenmuur. Oppervlakteweerstanden worden eenmaal meegerekend. Koudebruggen en luchtspouwen zijn uitgesloten.",
-  "empty": "Vul de dikte en warmtegeleidingscoëfficiënt van elke laag in om het muurtotaal te zien.",
+  "empty": "Vul voor elke laag de dikte en de warmtegeleidingscoëfficiënt in.",
   "copy": "Resultaten kopiëren",
   "copied": "Gekopieerd",
   "failed": "Kopiëren mislukt"

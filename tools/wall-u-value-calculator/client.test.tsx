@@ -95,3 +95,12 @@ it("keeps U unchanged when insulation is split into two layers", () => {
   const split = calculate([half, { ...half, id: 2 }, masonry], "de")
   expect(split.result).toEqual(whole.result)
 })
+
+it("does not reload the example on the second click of a double clear", () => {
+  render(<Calculator messages={m} lang="en" />)
+  const button = screen.getByRole("button", { name: m.clear })
+  fireEvent.click(button, { detail: 1 })
+  fireEvent.click(button, { detail: 2 })
+  expect(screen.getAllByRole("textbox")).toHaveLength(2)
+  expect(screen.getByText(m.example)).toBeTruthy()
+})

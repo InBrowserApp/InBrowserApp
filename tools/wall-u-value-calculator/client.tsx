@@ -108,7 +108,8 @@ export default function WallUValueCalculator({
             variant="outline"
             size="sm"
             className={action}
-            onClick={() => {
+            onClick={(event) => {
+              if (event.detail > 1) return
               const data = empty ? example(lang) : [{ id: 0, ...blank }]
               setLayers(data)
               focus(data[0]!)
@@ -144,7 +145,7 @@ export default function WallUValueCalculator({
                 )}
               </div>
             </div>
-            <div className="grid grid-cols-2 gap-3">
+            <div className="grid grid-cols-[2fr_3fr] gap-3 sm:grid-cols-2">
               {field(i, "thickness", "mm")}
               {field(i, "conductivity", kUnit)}
             </div>
