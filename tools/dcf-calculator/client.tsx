@@ -57,6 +57,11 @@ export default function DcfCalculator({
           .map((r) => r.join("\t"))
           .join("\n")
       : ""
+  function reset(values: typeof blank) {
+    set(values)
+    setYears(5)
+    first.current?.focus()
+  }
   function field(k: Field) {
     const error = errors[k]
     return (
@@ -105,20 +110,28 @@ export default function DcfCalculator({
           <h2 id={id} className="font-medium">
             {m.inputs}
           </h2>
-          <Button
-            variant="ghost"
-            size="sm"
-            className={action}
-            onClick={(event) => {
-              if (event.detail > 1) return
-              set(empty ? example : blank)
-              setYears(5)
-              first.current?.focus()
-            }}
-          >
-            {empty ? <BookOpen /> : <Eraser />}
-            {empty ? m.example : m.clear}
-          </Button>
+          <div className="flex flex-wrap gap-1">
+            <Button
+              variant="ghost"
+              size="sm"
+              className={action}
+              disabled={!empty}
+              onClick={() => reset(example)}
+            >
+              <BookOpen />
+              {m.example}
+            </Button>
+            <Button
+              variant="ghost"
+              size="sm"
+              className={action}
+              disabled={empty && years === 5}
+              onClick={() => reset(blank)}
+            >
+              <Eraser />
+              {m.clear}
+            </Button>
+          </div>
         </div>
         {field("cash")}
         <div className="grid min-w-0 grid-cols-2 gap-4 gap-y-1.5 [&>div]:row-span-3 [&>div]:grid-rows-subgrid">
