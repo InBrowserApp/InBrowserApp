@@ -97,3 +97,18 @@ it("keeps the exact percentage when a balance exceeds the limit", () => {
   change(m.target, "100")
   expect(screen.getByText("999,999,999,999.98")).toBeTruthy()
 })
+
+it("shows when rounding hides an excess above the target or limit", () => {
+  render(<CreditUtilizationCalculator lang="en" messages={m} />)
+  change(m.limit, "1000")
+  change(m.balance, "1000.01")
+  const status = screen.getByRole("status")
+  expect(status.textContent).toContain(">100%")
+  change(m.balance, "300.01")
+  change(m.target, "30")
+  expect(status.textContent).toContain(">30%")
+  expect(screen.getByText("0.01")).toBeTruthy()
+  change(m.balance, "300")
+  expect(status.textContent).not.toContain(">30%")
+  expect(screen.getByText(m.met)).toBeTruthy()
+})

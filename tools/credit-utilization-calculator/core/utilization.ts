@@ -33,5 +33,9 @@ export function calculate(cards: Card[], target: string, lang: string) {
   const allowed = rate === null || targetError ? null : (limit * rate) / 10000n
   const payment =
     allowed === null ? null : balance > allowed ? balance - allowed : 0n
-  return { rows, targetError, total: { balance, limit, payment, rate } }
+  return {
+    rows,
+    targetError,
+    total: { balance, limit, payment, rate: targetError ? null : rate },
+  }
 }

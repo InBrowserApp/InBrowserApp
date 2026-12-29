@@ -35,16 +35,16 @@ export default function CreditUtilizationCalculator({
     style: "percent",
     maximumFractionDigits: 2,
   })
-  const amount = (cents: bigint) =>
-    money.format(
-      `${cents / 100n}.${String(cents % 100n).padStart(2, "0")}` as `${number}`
-    )
+  const amount = (cents: bigint) => money.format(`${cents}e-2` as `${number}`)
   function ratio(balance: bigint, limit: bigint) {
     const points = (balance * 10000n + limit / 2n) / limit
     if (balance && !points) return "<" + percent.format(0.0001)
-    return percent.format(
-      `${points / 10000n}.${String(points % 10000n).padStart(4, "0")}` as `${number}`
-    )
+    const formatted = percent.format(`${points}e-4` as `${number}`)
+    // Rounding must not imply that the target or the credit limit was met.
+    return (points === total?.rate || points === 10000n) &&
+      balance * 10000n > points * limit
+      ? ">" + formatted
+      : formatted
   }
   const name = (i: number) =>
     m.card.replace("{number}", (i + 1).toLocaleString(lang))
@@ -52,18 +52,19 @@ export default function CreditUtilizationCalculator({
     balance !== null && limit ? ratio(balance, limit) : ""
   )
   const overall = total && ratio(total.balance, total.limit)
-  const details = total
-    ? ([
-        [m.totalBalance, amount(total.balance)],
-        [m.totalLimit, amount(total.limit)],
-        ...(total.payment === null
-          ? []
-          : [
-              [m.target, percent.format(Number(total.rate) / 10000)],
-              [m.payment, amount(total.payment)],
-            ]),
-      ] as [string, string][])
-    : []
+  const details: [string, string][] = []
+  if (total) {
+    details.push(
+      [m.totalBalance, amount(total.balance)],
+      [m.totalLimit, amount(total.limit)]
+    )
+    if (total.payment !== null) {
+      details.push(
+        [m.target, percent.format(Number(total.rate) / 10000)],
+        [m.payment, amount(total.payment)]
+      )
+    }
+  }
   const copy = overall
     ? [
         [m.overall, overall],
@@ -123,7 +124,11 @@ export default function CreditUtilizationCalculator({
           }}
         />
         {invalid && (
-          <span id={keyId + "error"} role="alert" className="text-destructive">
+          <span
+            id={keyId + "error"}
+            aria-live="polite"
+            className="text-destructive"
+          >
             {m[`${key}Error`]}
           </span>
         )}
@@ -199,7 +204,6 @@ export default function CreditUtilizationCalculator({
         <Button
           variant="outline"
           className={action}
-          disabled={cards.length >= 20}
           onClick={() => replace([...cards, blank], cards.length)}
         >
           <Plus />
