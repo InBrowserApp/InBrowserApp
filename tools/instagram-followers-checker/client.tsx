@@ -186,7 +186,9 @@ function Results({ data, lang, messages: m }: Props & { data: Report }) {
         <ul
           key={group + search}
           aria-label={m[group]}
-          className="grid max-h-80 grid-cols-1 gap-x-5 gap-y-2 overflow-auto rounded-lg border p-3 sm:grid-cols-2 lg:grid-cols-3"
+          // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- Allow keyboard scrolling in browsers that skip scroll containers.
+          tabIndex={0}
+          className="grid max-h-80 grid-cols-1 gap-x-5 gap-y-2 overflow-auto rounded-lg border p-3 focus-visible:ring-2 focus-visible:ring-ring sm:grid-cols-2 lg:grid-cols-3"
         >
           {names.slice(0, limit).map((name) => (
             <li key={name}>
