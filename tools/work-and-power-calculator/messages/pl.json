@@ -13,7 +13,7 @@
   "nonnegative": "Wpisz zero lub liczbę dodatnią bez separatorów tysięcy.",
   "angleError": "Wpisz kąt od 0° do 180°.",
   "positive": "Wpisz czas większy od zera bez separatorów tysięcy.",
-  "limit": "Użyj mniej skrajnych wartości, aby wynik mieścił się w zakresie.",
+  "limit": "Wpisz maksymalnie 1024 znaki.",
   "empty": "Wpisz siłę, przemieszczenie i kąt.",
   "reset": "Resetuj",
   "copy": "Kopiuj wyniki",

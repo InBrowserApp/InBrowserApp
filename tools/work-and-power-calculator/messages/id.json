@@ -13,7 +13,7 @@
   "nonnegative": "Masukkan nol atau angka positif tanpa pemisah kelompok.",
   "angleError": "Masukkan sudut dari 0° hingga 180°.",
   "positive": "Masukkan waktu lebih besar dari nol tanpa pemisah kelompok.",
-  "limit": "Gunakan nilai yang tidak terlalu ekstrem agar hasil tetap dalam rentang.",
+  "limit": "Masukkan maksimal 1.024 karakter.",
   "empty": "Masukkan gaya, perpindahan, dan sudut.",
   "reset": "Reset",
   "copy": "Salin hasil",

@@ -13,7 +13,7 @@
   "nonnegative": "Nhập 0 hoặc số dương không có dấu phân cách hàng nghìn.",
   "angleError": "Nhập góc từ 0° đến 180°.",
   "positive": "Nhập thời gian lớn hơn 0 không có dấu phân cách hàng nghìn.",
-  "limit": "Dùng giá trị bớt cực đoan để kết quả nằm trong phạm vi.",
+  "limit": "Nhập tối đa 1.024 ký tự.",
   "empty": "Nhập lực, độ dời và góc.",
   "reset": "Đặt lại",
   "copy": "Sao chép kết quả",

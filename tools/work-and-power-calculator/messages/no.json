@@ -13,7 +13,7 @@
   "nonnegative": "Skriv inn null eller et positivt tall uten tusenskilletegn.",
   "angleError": "Skriv inn en vinkel fra 0° til 180°.",
   "positive": "Skriv inn en tid større enn null uten tusenskilletegn.",
-  "limit": "Bruk mindre ekstreme verdier for å holde resultatet innenfor området.",
+  "limit": "Skriv inn maksimalt 1 024 tegn.",
   "empty": "Skriv inn kraft, forflytning og vinkel.",
   "reset": "Tilbakestill",
   "copy": "Kopier resultater",

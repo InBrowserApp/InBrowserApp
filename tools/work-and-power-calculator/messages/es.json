@@ -13,7 +13,7 @@
   "nonnegative": "Introduce cero o un número positivo sin separadores de miles.",
   "angleError": "Introduce un ángulo de 0° a 180°.",
   "positive": "Introduce un tiempo mayor que cero sin separadores de miles.",
-  "limit": "Usa valores menos extremos para mantener el resultado dentro del rango.",
+  "limit": "Introduce un máximo de 1024 caracteres.",
   "empty": "Introduce la fuerza, el desplazamiento y el ángulo.",
   "reset": "Restablecer",
   "copy": "Copiar resultados",

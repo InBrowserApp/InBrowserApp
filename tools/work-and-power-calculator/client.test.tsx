@@ -72,7 +72,15 @@ test("updates on unit changes, hides stale results and resets", () => {
   screen.getByText(m.angleError)
   expect(screen.getByText(m.copy).closest("button")?.disabled).toBe(true)
   change(m.angle, "1".repeat(1025))
-  screen.getByText(m.limit)
+  const warning = screen.getByText(m.limit)
+  const angle = screen.getByLabelText(m.angle)
+  expect(angle.getAttribute("aria-invalid")).toBe("true")
+  expect(angle.getAttribute("aria-describedby")?.split(" ")).toContain(
+    warning.id
+  )
+  change(m.angle, "60")
+  expect(screen.queryByText(m.limit)).toBeNull()
+  screen.getByText("2.5 J")
   fireEvent.click(screen.getByText(m.reset))
   expect(document.activeElement).toBe(screen.getByLabelText(m.force))
   screen.getByText("250 J")

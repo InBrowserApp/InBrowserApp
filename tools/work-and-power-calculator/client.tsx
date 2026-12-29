@@ -33,7 +33,7 @@ export default function WorkAndPowerCalculator({
   useEffect(() => setReady(true), [])
   const [input, setInput] = useState(example)
   const [unit, setUnit] = useState(initial)
-  const { result, errors, limit } = calculate(input, unit, lang)
+  const { result, errors } = calculate(input, unit, lang)
   const rows = metrics.map((k) => {
     if (!result || result[k] === undefined) return { k, text: "" }
     const text = format(result[k], lang) + " " + labels[k]
@@ -157,15 +157,8 @@ export default function WorkAndPowerCalculator({
               </div>
             ))}
           </dl>
-          {limit ? (
-            <p role="alert" className="text-sm text-destructive">
-              {m.limit}
-            </p>
-          ) : (
-            !result &&
-            !Object.keys(errors).length && (
-              <p className="text-sm text-muted-foreground">{m.empty}</p>
-            )
+          {!result && !Object.keys(errors).length && (
+            <p className="text-sm text-muted-foreground">{m.empty}</p>
           )}
         </div>
         <ToolCopyButton

@@ -13,7 +13,7 @@
   "nonnegative": "Inserisci zero o un numero positivo senza separatori delle migliaia.",
   "angleError": "Inserisci un angolo da 0° a 180°.",
   "positive": "Inserisci un tempo maggiore di zero senza separatori delle migliaia.",
-  "limit": "Usa valori meno estremi per mantenere il risultato nell’intervallo.",
+  "limit": "Inserisci al massimo 1024 caratteri.",
   "empty": "Inserisci forza, spostamento e angolo.",
   "reset": "Ripristina",
   "copy": "Copia risultati",

@@ -13,7 +13,7 @@
   "nonnegative": "Saisissez zéro ou un nombre positif sans séparateur de milliers.",
   "angleError": "Saisissez un angle de 0° à 180°.",
   "positive": "Saisissez une durée supérieure à zéro sans séparateur de milliers.",
-  "limit": "Utilisez des valeurs moins extrêmes pour garder le résultat dans la plage.",
+  "limit": "Saisissez au maximum 1 024 caractères.",
   "empty": "Saisissez la force, le déplacement et l’angle.",
   "reset": "Réinitialiser",
   "copy": "Copier les résultats",

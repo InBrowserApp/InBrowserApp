@@ -13,7 +13,7 @@
   "nonnegative": "Binlik ayırıcı olmadan sıfır veya pozitif bir sayı girin.",
   "angleError": "0° ile 180° arasında bir açı girin.",
   "positive": "Binlik ayırıcı olmadan sıfırdan büyük bir süre girin.",
-  "limit": "Sonucu aralıkta tutmak için daha az uç değerler kullanın.",
+  "limit": "En fazla 1.024 karakter girin.",
   "empty": "Kuvveti, yer değiştirmeyi ve açıyı girin.",
   "reset": "Sıfırla",
   "copy": "Sonuçları kopyala",

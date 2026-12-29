@@ -13,7 +13,7 @@
   "nonnegative": "Geben Sie null oder eine positive Zahl ohne Tausendertrennzeichen ein.",
   "angleError": "Geben Sie einen Winkel von 0° bis 180° ein.",
   "positive": "Geben Sie eine Zeit größer als null ohne Tausendertrennzeichen ein.",
-  "limit": "Verwenden Sie weniger extreme Werte, damit das Ergebnis im zulässigen Bereich bleibt.",
+  "limit": "Geben Sie höchstens 1024 Zeichen ein.",
   "empty": "Geben Sie Kraft, Verschiebung und Winkel ein.",
   "reset": "Zurücksetzen",
   "copy": "Ergebnisse kopieren",

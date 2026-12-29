@@ -13,7 +13,7 @@
   "nonnegative": "Enter zero or a positive number without grouping separators.",
   "angleError": "Enter an angle from 0° to 180°.",
   "positive": "Enter a time greater than zero without grouping separators.",
-  "limit": "Use less extreme values to keep the result in range.",
+  "limit": "Enter up to 1,024 characters.",
   "empty": "Enter the force, displacement and angle.",
   "reset": "Reset",
   "copy": "Copy results",

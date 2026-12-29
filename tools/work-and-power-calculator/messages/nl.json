@@ -13,7 +13,7 @@
   "nonnegative": "Voer nul of een positief getal zonder duizendtalscheiding in.",
   "angleError": "Voer een hoek van 0° tot 180° in.",
   "positive": "Voer een tijd groter dan nul zonder duizendtalscheiding in.",
-  "limit": "Gebruik minder extreme waarden om het resultaat binnen bereik te houden.",
+  "limit": "Voer maximaal 1024 tekens in.",
   "empty": "Voer kracht, verplaatsing en hoek in.",
   "reset": "Herstellen",
   "copy": "Resultaten kopiëren",

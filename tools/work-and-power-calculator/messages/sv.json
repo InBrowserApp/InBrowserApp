@@ -13,7 +13,7 @@
   "nonnegative": "Ange noll eller ett positivt tal utan tusentalsavgränsare.",
   "angleError": "Ange en vinkel från 0° till 180°.",
   "positive": "Ange en tid större än noll utan tusentalsavgränsare.",
-  "limit": "Använd mindre extrema värden för att hålla resultatet inom intervallet.",
+  "limit": "Ange högst 1 024 tecken.",
   "empty": "Ange kraft, förflyttning och vinkel.",
   "reset": "Återställ",
   "copy": "Kopiera resultat",

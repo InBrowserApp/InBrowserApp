@@ -13,7 +13,7 @@
   "nonnegative": "Masukkan sifar atau nombor positif tanpa pemisah kumpulan.",
   "angleError": "Masukkan sudut dari 0° hingga 180°.",
   "positive": "Masukkan masa lebih besar daripada sifar tanpa pemisah kumpulan.",
-  "limit": "Gunakan nilai kurang ekstrem supaya hasil kekal dalam julat.",
+  "limit": "Masukkan maksimum 1,024 aksara.",
   "empty": "Masukkan daya, sesaran dan sudut.",
   "reset": "Set semula",
   "copy": "Salin hasil",

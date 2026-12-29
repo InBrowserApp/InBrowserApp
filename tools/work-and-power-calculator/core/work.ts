@@ -18,12 +18,15 @@ export function calculate(
   lang: string
 ) {
   const errors: Partial<
-    Record<Field, "nonnegative" | "angleError" | "positive">
+    Record<Field, "nonnegative" | "angleError" | "positive" | "limit">
   > = {}
   const values: Partial<Record<Field, Decimal>> = {}
   for (const key of fields) {
     const raw = input[key]
-    if (raw.length > 1024) return { errors, limit: true }
+    if (raw.length > 1024) {
+      errors[key] = "limit"
+      continue
+    }
     const parsed = parseDecimalText(
       raw.replace(/[０-９．，＋－]/g, (c) => c.normalize("NFKC")),
       lang,
