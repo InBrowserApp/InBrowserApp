@@ -5848,6 +5848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-protractor",
   },
   {
+    category: "document",
+    name: "Yazdırılabilir Kitap Okuma Takip Çizelgesi",
+    slug: "printable-reading-log",
+  },
+  {
     category: "pdf",
     name: "Yazdırılabilir mezura",
     slug: "printable-tape-measure",

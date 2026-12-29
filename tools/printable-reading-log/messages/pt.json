@@ -1,0 +1,18 @@
+{
+  "layout": "Modelo",
+  "weekly": "7 dias",
+  "blank": "15 linhas vazias",
+  "start": "Primeiro dia",
+  "paper": "Tamanho do papel",
+  "letter": "Carta dos EUA",
+  "print": "Imprimir ou salvar em PDF",
+  "invalid": "Escolha uma data inicial válida que permita incluir sete dias seguidos ou apague a data.",
+  "title": "Diário de leitura",
+  "name": "Nome",
+  "date": "Data",
+  "book": "Título do livro",
+  "pages": "Páginas lidas",
+  "minutes": "Minutos",
+  "notes": "Notas ou rubrica",
+  "total": "Total"
+}

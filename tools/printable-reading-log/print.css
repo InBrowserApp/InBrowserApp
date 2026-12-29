@@ -1,0 +1,128 @@
+.reading-print {
+  display: none;
+}
+.reading-sheet {
+  font-variant-numeric: tabular-nums;
+}
+.reading-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.25em 1em;
+  flex-wrap: wrap;
+}
+.reading-heading h2 {
+  font-size: 1.45em;
+  font-weight: 600;
+}
+.reading-line {
+  display: flex;
+  gap: 0.7em;
+  align-items: end;
+  margin-block: 0.7em;
+}
+.reading-line::after {
+  content: "";
+  flex: 1;
+  max-width: 25em;
+  border-bottom: 1px solid currentColor;
+}
+
+.reading-sheet table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  text-align: center;
+  line-height: 1.25;
+}
+@media print, (min-width: 541px) {
+  .reading-sheet thead th:first-child {
+    width: 18%;
+  }
+  .reading-sheet thead th:nth-child(2) {
+    width: 30%;
+  }
+  .reading-sheet thead th:is(:nth-child(3), :nth-child(4)) {
+    width: 14%;
+  }
+}
+.reading-sheet :is(th, td) {
+  border: 1px solid var(--border);
+}
+.reading-sheet th {
+  background: var(--muted);
+  font-weight: 600;
+  padding: 0.45em 0.1em;
+}
+.reading-sheet tbody td {
+  height: 3.2em;
+}
+.reading-sheet[data-blank="true"] tbody td,
+.reading-sheet tfoot td {
+  height: 2.15em;
+}
+.reading-sheet time span {
+  display: block;
+}
+@media screen {
+  .reading-preview {
+    border: 1px solid var(--border);
+    padding: clamp(8px, 2vw, 24px);
+    border-radius: 0.75rem;
+    font-size: clamp(12px, 2vw, 15px);
+  }
+  @media (max-width: 540px) {
+    .reading-sheet table {
+      table-layout: auto;
+      overflow-wrap: normal;
+      font-size: 11px;
+    }
+    .reading-sheet th {
+      padding-inline: 1px;
+    }
+  }
+}
+@media print {
+  @page reading-a4 {
+    size: A4 portrait;
+    margin: 10mm;
+  }
+  @page reading-letter {
+    size: letter portrait;
+    margin: 10mm;
+  }
+  body:has(> .reading-print) {
+    display: block !important;
+    margin: 0 !important;
+    background: white !important;
+  }
+  body:has(> .reading-print) > :not(.reading-print) {
+    display: none !important;
+  }
+  .reading-print {
+    display: block;
+    page: reading-a4;
+    color: #111;
+    background: white;
+    --border: #888;
+    --muted: white;
+    font-size: 11pt;
+    overflow-wrap: anywhere;
+  }
+  .reading-print[data-size="Letter"] {
+    page: reading-letter;
+  }
+  .reading-sheet tbody td {
+    height: 28mm;
+  }
+  .reading-sheet[data-blank="true"] tbody td,
+  .reading-sheet tfoot td {
+    height: 13.5mm;
+  }
+  .reading-print[data-size="A4"] tbody td {
+    height: 30mm;
+  }
+  .reading-print[data-size="A4"] .reading-sheet[data-blank="true"] tbody td {
+    height: 14.5mm;
+  }
+}

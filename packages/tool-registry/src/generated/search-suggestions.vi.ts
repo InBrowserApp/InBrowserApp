@@ -5848,6 +5848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-protractor",
   },
   {
+    category: "document",
+    name: "Nhật ký đọc sách để in",
+    slug: "printable-reading-log",
+  },
+  {
     category: "pdf",
     name: "Mẫu thước dây để in",
     slug: "printable-tape-measure",

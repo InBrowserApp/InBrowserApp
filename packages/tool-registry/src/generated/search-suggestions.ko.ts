@@ -5848,6 +5848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-protractor",
   },
   {
+    category: "document",
+    name: "인쇄용 독서 기록표",
+    slug: "printable-reading-log",
+  },
+  {
     category: "pdf",
     name: "인쇄용 종이 줄자 만들기",
     slug: "printable-tape-measure",

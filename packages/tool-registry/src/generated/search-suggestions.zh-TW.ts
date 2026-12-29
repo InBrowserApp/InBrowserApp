@@ -5848,6 +5848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-protractor",
   },
   {
+    category: "document",
+    name: "可列印閱讀紀錄表",
+    slug: "printable-reading-log",
+  },
+  {
     category: "pdf",
     name: "可列印的布尺範本",
     slug: "printable-tape-measure",

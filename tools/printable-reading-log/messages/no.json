@@ -1,0 +1,18 @@
+{
+  "layout": "Oppsett",
+  "weekly": "7 dager",
+  "blank": "15 tomme rader",
+  "start": "Første dag",
+  "paper": "Papirformat",
+  "letter": "US Letter",
+  "print": "Skriv ut eller lagre som PDF",
+  "invalid": "Velg en gyldig startdato som gir plass til sju dager på rad, eller fjern datoen.",
+  "title": "Leselogg",
+  "name": "Navn",
+  "date": "Dato",
+  "book": "Boktittel",
+  "pages": "Leste sider",
+  "minutes": "Minutter",
+  "notes": "Notat eller initialer",
+  "total": "Totalt"
+}

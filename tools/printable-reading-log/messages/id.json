@@ -1,0 +1,18 @@
+{
+  "layout": "Format",
+  "weekly": "7 hari",
+  "blank": "15 baris kosong",
+  "start": "Hari pertama",
+  "paper": "Ukuran kertas",
+  "letter": "US Letter",
+  "print": "Cetak atau simpan PDF",
+  "invalid": "Pilih tanggal mulai yang valid untuk tujuh hari berturut-turut atau hapus tanggalnya.",
+  "title": "Jurnal membaca",
+  "name": "Nama",
+  "date": "Tanggal",
+  "book": "Judul buku",
+  "pages": "Halaman dibaca",
+  "minutes": "Menit",
+  "notes": "Catatan atau paraf",
+  "total": "Total"
+}

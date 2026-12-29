@@ -5848,6 +5848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-protractor",
   },
   {
+    category: "document",
+    name: "Carnet de lecture à imprimer",
+    slug: "printable-reading-log",
+  },
+  {
     category: "pdf",
     name: "Mètre ruban à imprimer",
     slug: "printable-tape-measure",
