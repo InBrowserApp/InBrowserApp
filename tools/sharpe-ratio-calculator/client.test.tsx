@@ -23,6 +23,7 @@ it("uses consistent percentage points, including negative excess returns", () =>
     volatility: "positive",
     risk: "invalid",
   })
+  expect(annual("1", "abc").errors.volatility).toBe("invalid")
   expect(annual("1e3", "-1").result).toBeUndefined()
   expect(annual("12", "5", "").result).toBeUndefined()
 })
@@ -82,8 +83,10 @@ it("keeps both sets of inputs and copies the current breakdown", () => {
   expect(document.activeElement).toBe(screen.getByLabelText(m.returns))
   expect(screen.getByText("0.60")).toBeTruthy()
   click(m.copy)
-  expect(writeText.mock.calls[0]?.[0]).toContain("Annual excess return · 9%")
+  expect(writeText.mock.calls[0]?.[0]).toContain("Annual excess return\t9%")
   fill(m.mode, "monthly")
+  screen.getByLabelText(m.effective)
+  fill(m.series, "  \n")
   expect(screen.getByText(m.empty)).toBeTruthy()
   click(m.example)
   expect(screen.getByText("1.7321")).toBeTruthy()
@@ -113,7 +116,7 @@ it("rounds the ratio and percentage from decimal values for display and copy", (
   expect(screen.getByText("10.0001%")).toBeTruthy()
   click(m.copy)
   expect(writeText.mock.calls[0]?.[0]).toContain(
-    "Annual excess return · 10.0001%"
+    "Annual excess return\t10.0001%"
   )
   fill(m.returns, "1.234549999999999999")
   expect(screen.getByText("1.2345")).toBeTruthy()

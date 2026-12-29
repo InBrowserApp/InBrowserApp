@@ -30,7 +30,7 @@ export default function SharpeRatioCalculator({
   const [forms, setForms] = useState({ annual: empty, monthly: empty })
   const form = useRef<HTMLFieldSetElement>(null)
   const values = forms[mode]
-  const blank = Object.values(values).every((v) => !v)
+  const blank = Object.values(values).every((v) => !v.trim())
   const { errors, result, line } = calculate(values, mode, lang)
   function replace(next: Inputs) {
     setForms({ ...forms, [mode]: next })
@@ -47,7 +47,9 @@ export default function SharpeRatioCalculator({
       spellCheck: false,
       value: values[key],
       "aria-invalid": !!error,
-      "aria-describedby": error ? id + key + "-error" : hint,
+      "aria-describedby":
+        [hint, error && id + key + "-error"].filter(Boolean).join(" ") ||
+        undefined,
       onChange: (
         e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
       ) => setForms({ ...forms, [mode]: { ...values, [key]: e.target.value } }),
@@ -55,7 +57,7 @@ export default function SharpeRatioCalculator({
     return (
       <div className="grid min-w-0 gap-1.5 text-sm">
         <label className="font-medium" htmlFor={id + key}>
-          {m[key]}
+          {key === "risk" && mode === "monthly" ? m.effective : m[key]}
         </label>
         {key === "series" ? (
           <>
@@ -108,7 +110,7 @@ export default function SharpeRatioCalculator({
       )
   }
   const copy = ratio
-    ? [[m.ratio, ratio], ...details].map((row) => row.join(" · ")).join("\n")
+    ? [[m.ratio, ratio], ...details].map((row) => row.join("\t")).join("\n")
     : ""
   return (
     <div className="grid min-w-0 items-start gap-4 [overflow-wrap:anywhere] lg:grid-cols-2">

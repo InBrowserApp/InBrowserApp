@@ -29,8 +29,8 @@ export function calculate(values: Inputs, mode: Mode, lang: string) {
     const returns = read(values.returns, lang)
     const volatility = read(values.volatility, lang)
     if (!returns && values.returns.trim()) errors.returns = "invalid"
-    if (values.volatility.trim() && (!volatility || volatility.lte(0)))
-      errors.volatility = "positive"
+    if (!volatility && values.volatility.trim()) errors.volatility = "invalid"
+    if (volatility?.lte(0)) errors.volatility = "positive"
     if (!returns || !risk || !volatility || errors.volatility) return { errors }
     const excess = returns.minus(risk)
     return { errors, result: { ratio: excess.div(volatility), excess } }
