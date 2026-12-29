@@ -20,6 +20,7 @@ export function calculate(input: typeof blank, lang: string, editing?: Field) {
   function read(key: Field) {
     const text = input[key].trim()
     if (!text) return key === "preferred" ? new D(0) : undefined
+    if (editing === key && /^[+−－＋-]?[.,٫．，]?$/.test(text)) return
     if (text.length > 48) {
       errors[key] = "tooLong"
       return

@@ -36,9 +36,7 @@ export default function EarningsPerShareCalculator({
     : ""
   function field(key: Field) {
     const name = id + key
-    const pending =
-      editing === key && /^[+−－＋-]?[.,٫．，]?$/.test(input[key].trim())
-    const error = pending ? undefined : errors[key]
+    const error = errors[key]
     return (
       <div className="grid min-w-0 gap-2">
         <Label htmlFor={name} className="leading-snug">
@@ -142,7 +140,7 @@ export default function EarningsPerShareCalculator({
             </div>
           ))}
         </dl>
-        {!result && !Object.keys(errors).length && (
+        {(!input.income.trim() || !input.shares.trim()) && (
           <p role="status" className="text-sm text-muted-foreground">
             {m.empty}
           </p>
