@@ -81,6 +81,15 @@ test("distinguishes a doubled price from nearby premiums", () => {
   expect(run("20", "10").result?.difference).toBe("100%")
   expect(run("20.0001", "10").result?.difference).toBe(">100%")
 })
+test("keeps two significant digits for small ratios and percentage gaps", () => {
+  expect(run("49", "10000").result?.ratio).toBe("0.0049×")
+  expect(run("50", "10000").result?.ratio).toBe("0.005×")
+  expect(run("51", "10000").result?.ratio).toBe("0.0051×")
+  expect(run("20001", "20000").result?.difference).toBe("0.005%")
+  expect(run("19999", "20000").result?.difference).toBe("0.005%")
+  expect(run("1", "10").result?.ratio).toBe("0.1×")
+  expect(run("1001", "1000").result?.difference).toBe("0.1%")
+})
 test("distinguishes undefined multiples from negative common equity", () => {
   expect(run("2", "0").result).toEqual({ book: "0", note: "zero" })
   expect(

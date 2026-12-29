@@ -55,19 +55,19 @@ export function calculate(input: typeof blank, mode: Mode, lang: string) {
       ? ("premium" as const)
       : ("discount" as const)
   function format(value: Decimal, percent: boolean) {
+    // Below 0.1× or 0.1%, two decimal places can double a small result.
+    const small = value.lt(percent ? 0.001 : 0.1)
     const rounded = value.toDecimalPlaces(percent ? 4 : 2)
     const mark = rounded.eq(1) && !value.eq(1) ? (value.lt(1) ? "<" : ">") : ""
     const formatter = new Intl.NumberFormat(lang, {
       style: percent ? "percent" : "decimal",
-      ...(rounded.isZero()
+      ...(small
         ? { maximumSignificantDigits: 2 }
         : { maximumFractionDigits: 2 }),
     })
     return (
       mark +
-      formatter.format(
-        (rounded.isZero() ? value : rounded).toFixed() as `${number}`
-      ) +
+      formatter.format(value.toFixed() as `${number}`) +
       (percent ? "" : "×")
     )
   }
