@@ -1,0 +1,20 @@
+{
+  "layers": "Warstwy ściany",
+  "layer": "Warstwa {n}",
+  "thickness": "Grubość",
+  "conductivity": "Współczynnik przewodzenia ciepła λ",
+  "positive": "Wpisz liczbę większą od zera bez separatorów tysięcy.",
+  "add": "Dodaj warstwę",
+  "remove": "Usuń warstwę {n}",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "u": "Współczynnik U ściany",
+  "total": "Całkowity opór cieplny",
+  "inside": "Powierzchnia wewnętrzna",
+  "outside": "Powierzchnia zewnętrzna",
+  "hint": "Dla ciągłych warstw pionowej ściany zewnętrznej. Opory przejmowania ciepła są uwzględniane jednokrotnie. Mostki cieplne i szczeliny powietrzne są pominięte.",
+  "empty": "Wpisz grubość i przewodność każdej warstwy, aby zobaczyć wynik dla ściany.",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

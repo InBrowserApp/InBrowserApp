@@ -1,0 +1,20 @@
+{
+  "layers": "Các lớp tường",
+  "layer": "Lớp {n}",
+  "thickness": "Độ dày",
+  "conductivity": "Hệ số dẫn nhiệt λ",
+  "positive": "Nhập số lớn hơn không, không dùng dấu phân cách hàng nghìn.",
+  "add": "Thêm lớp",
+  "remove": "Xóa lớp {n}",
+  "clear": "Xóa",
+  "example": "Tải ví dụ",
+  "u": "Hệ số U của tường",
+  "total": "Tổng nhiệt trở",
+  "inside": "Bề mặt trong",
+  "outside": "Bề mặt ngoài",
+  "hint": "Dành cho tường ngoài thẳng đứng có các lớp liên tục và dòng nhiệt nằm ngang.",
+  "empty": "Nhập độ dày và hệ số dẫn nhiệt của từng lớp để xem tổng của tường.",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép"
+}

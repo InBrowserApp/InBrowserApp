@@ -7838,6 +7838,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wall-stud-calculator",
   },
   {
+    category: "science",
+    name: "מחשבון מקדם מעבר חום לקיר",
+    slug: "wall-u-value-calculator",
+  },
+  {
     category: "math",
     name: "מחשבון טפטים",
     slug: "wallpaper-calculator",

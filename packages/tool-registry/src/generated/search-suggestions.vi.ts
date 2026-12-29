@@ -7838,6 +7838,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wall-stud-calculator",
   },
   {
+    category: "science",
+    name: "Máy tính hệ số truyền nhiệt U của tường",
+    slug: "wall-u-value-calculator",
+  },
+  {
     category: "math",
     name: "Máy tính giấy dán tường",
     slug: "wallpaper-calculator",

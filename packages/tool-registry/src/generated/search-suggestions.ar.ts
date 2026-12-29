@@ -7838,6 +7838,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wall-stud-calculator",
   },
   {
+    category: "science",
+    name: "حاسبة معامل انتقال الحرارة للجدار",
+    slug: "wall-u-value-calculator",
+  },
+  {
     category: "math",
     name: "حاسبة ورق الحائط",
     slug: "wallpaper-calculator",

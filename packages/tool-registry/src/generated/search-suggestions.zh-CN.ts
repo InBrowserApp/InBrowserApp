@@ -7838,6 +7838,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wall-stud-calculator",
   },
   {
+    category: "science",
+    name: "墙体传热系数计算器",
+    slug: "wall-u-value-calculator",
+  },
+  {
     category: "math",
     name: "壁纸用量计算器",
     slug: "wallpaper-calculator",

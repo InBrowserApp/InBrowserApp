@@ -7838,6 +7838,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wall-stud-calculator",
   },
   {
+    category: "science",
+    name: "Duvar U Değeri Hesaplayıcı",
+    slug: "wall-u-value-calculator",
+  },
+  {
     category: "math",
     name: "Duvar Kâğıdı Hesaplayıcı",
     slug: "wallpaper-calculator",

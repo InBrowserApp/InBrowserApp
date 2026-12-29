@@ -7838,6 +7838,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wall-stud-calculator",
   },
   {
+    category: "science",
+    name: "Калькулятор коэффициента теплопередачи стены",
+    slug: "wall-u-value-calculator",
+  },
+  {
     category: "math",
     name: "Калькулятор обоев",
     slug: "wallpaper-calculator",

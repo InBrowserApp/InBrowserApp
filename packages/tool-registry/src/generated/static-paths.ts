@@ -144166,6 +144166,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "wall-u-value-calculator",
+    language: "ar",
+  },
+  {
+    slug: "wall-u-value-calculator",
+    language: "de",
+  },
+  {
+    slug: "wall-u-value-calculator",
+    language: "en",
+  },
+  {
+    slug: "wall-u-value-calculator",
+    language: "es",
+  },
+  {
+    slug: "wall-u-value-calculator",
+    language: "fr",
+  },
+  {
+    slug: "wall-u-value-calculator",
+    language: "he",
+  },
+  {
+    slug: "wall-u-value-calculator",
+    language: "hi",
+  },
+  {
+    slug: "wall-u-value-calculator",
+    language: "id",
+  },
+  {
+    slug: "wall-u-value-calculator",
+    language: "it",
+  },
+  {
+    slug: "wall-u-value-calculator",
+    language: "ja",
+  },
+  {
+    slug: "wall-u-value-calculator",
+    language: "ko",
+  },
+  {
+    slug: "wall-u-value-calculator",
+    language: "ms",
+  },
+  {
+    slug: "wall-u-value-calculator",
+    language: "nl",
+  },
+  {
+    slug: "wall-u-value-calculator",
+    language: "no",
+  },
+  {
+    slug: "wall-u-value-calculator",
+    language: "pl",
+  },
+  {
+    slug: "wall-u-value-calculator",
+    language: "pt",
+  },
+  {
+    slug: "wall-u-value-calculator",
+    language: "ru",
+  },
+  {
+    slug: "wall-u-value-calculator",
+    language: "sv",
+  },
+  {
+    slug: "wall-u-value-calculator",
+    language: "th",
+  },
+  {
+    slug: "wall-u-value-calculator",
+    language: "tr",
+  },
+  {
+    slug: "wall-u-value-calculator",
+    language: "vi",
+  },
+  {
+    slug: "wall-u-value-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "wall-u-value-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "wallpaper-calculator",
     language: "ar",
   },

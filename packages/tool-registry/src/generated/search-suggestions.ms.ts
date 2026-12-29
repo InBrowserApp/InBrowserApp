@@ -7838,6 +7838,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wall-stud-calculator",
   },
   {
+    category: "science",
+    name: "Kalkulator Nilai U Dinding",
+    slug: "wall-u-value-calculator",
+  },
+  {
     category: "math",
     name: "Kalkulator Kertas Dinding",
     slug: "wallpaper-calculator",

@@ -7838,6 +7838,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wall-stud-calculator",
   },
   {
+    category: "science",
+    name: "Calculateur de coefficient U des murs",
+    slug: "wall-u-value-calculator",
+  },
+  {
     category: "math",
     name: "Calculateur de papier peint",
     slug: "wallpaper-calculator",
