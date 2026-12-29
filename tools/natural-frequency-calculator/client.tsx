@@ -93,9 +93,9 @@ export default function NaturalFrequencyCalculator({
     )
   }
   function change(next: Target, source: Given) {
-    const values = { ...blank }
-    for (const k of fields) values[k] = format(input[k], lang)
-    setInput(result ? { ...input, ...result } : values)
+    const values: Values = { ...blank, ...result }
+    for (const k of fields) values[k] = input[k]
+    setInput(values)
     setTarget(next)
     setGiven(source)
   }
@@ -169,10 +169,15 @@ export default function NaturalFrequencyCalculator({
                 autoComplete="off"
                 className="h-11 min-w-0 flex-1 tabular-nums md:text-base"
                 aria-invalid={!!errors[k]}
-                aria-describedby={errors[k] ? id + k : undefined}
+                aria-describedby={
+                  id + k + "unit" + (errors[k] ? " " + id + k : "")
+                }
                 value={format(input[k], lang)}
                 onChange={(e) => setInput({ ...input, [k]: e.target.value })}
               />
+              <span hidden id={id + k + "unit"}>
+                {selected[k]}
+              </span>
               {unit(k)}
             </div>
             {errors[k] && (

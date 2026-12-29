@@ -87,3 +87,21 @@ test("clears and reloads the example in an RTL locale", () => {
   fireEvent.click(screen.getByText(m.example))
   expect(screen.getByText(/rad\/s/)).toBeTruthy()
 })
+
+test("keeps the entered precision and accessible unit when switching unknowns", () => {
+  render(<Client lang="en" messages={m} />)
+  change(m.mass, "2.123456789123")
+  change(m.solve, "stiffness")
+  const mass = screen.getByRole("textbox", {
+    name: m.mass,
+    description: "kg",
+  }) as HTMLInputElement
+  expect(mass.value).toBe("2.123456789123")
+  change(m.mass + " · " + m.unit, "g")
+  screen.getByRole("textbox", { name: m.mass, description: "g" })
+  change(m.frequency, "")
+  change(m.solve, "frequency")
+  change(m.mass + " · " + m.unit, "kg")
+  expect(screen.getByDisplayValue("2.123456789")).toBeTruthy()
+  expect(screen.getByText(m.empty)).toBeTruthy()
+})
