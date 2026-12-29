@@ -1,4 +1,4 @@
-import { useId, useState } from "react"
+import { useEffect, useId, useState } from "react"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
@@ -18,6 +18,8 @@ export default function SodCalculator({
   messages: Messages
 }) {
   const id = useId()
+  const [ready, setReady] = useState(false)
+  useEffect(() => setReady(true), [])
   const [unit, setUnit] = useState<Unit>("m")
   const [mode, setMode] = useState<Mode>("area")
   const [plans, setPlans] = useState(() => ({
@@ -135,6 +137,7 @@ export default function SodCalculator({
   return (
     <div className="grid min-w-0 items-start gap-4 [overflow-wrap:anywhere] md:grid-cols-2">
       <fieldset
+        disabled={!ready}
         aria-label={m.lawn}
         className="grid min-w-0 gap-4 rounded-xl border p-4 sm:p-5"
       >
@@ -201,6 +204,7 @@ export default function SodCalculator({
         ))}
         <ToolCopyButton
           key={copy}
+          disabled={!ready}
           value={copy}
           className={action + " justify-self-start"}
           variant="default"
