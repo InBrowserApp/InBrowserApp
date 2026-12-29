@@ -1,4 +1,4 @@
-import { useState, useId } from "react"
+import { useState, useId, useEffect } from "react"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
@@ -23,6 +23,8 @@ export default function RentSplitCalculator({
   messages: Messages
 }) {
   const id = useId()
+  const [ready, setReady] = useState(false)
+  useEffect(() => setReady(true), [])
   const [rent, setRent] = useState("")
   const [common, setCommon] = useState("")
   const [rooms, setRooms] = useState(start)
@@ -121,7 +123,7 @@ export default function RentSplitCalculator({
   }
   return (
     <div className="grid min-w-0 items-start gap-4 lg:grid-cols-[6fr_5fr]">
-      <div className={panel}>
+      <fieldset className={panel} disabled={!ready}>
         <div className="flex flex-wrap justify-between gap-2">
           <Button
             variant="ghost"
@@ -238,7 +240,7 @@ export default function RentSplitCalculator({
           <Plus />
           {m.add}
         </Button>
-      </div>
+      </fieldset>
       <section className={panel + " bg-muted/30 tabular-nums"}>
         <h2 className="font-semibold">{m.breakdown}</h2>
         <div role="status" className="grid min-w-0 gap-3">

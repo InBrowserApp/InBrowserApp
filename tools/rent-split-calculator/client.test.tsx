@@ -1,3 +1,4 @@
+import { renderToString } from "react-dom/server"
 import { afterEach, expect, it, vi } from "vitest"
 import {
   cleanup,
@@ -64,4 +65,16 @@ it("groups equal shares and isolates copied amounts in RTL text", () => {
   fireEvent.change(screen.getByLabelText(m.rent), { target: { value: "100" } })
   fireEvent.click(screen.getByText(m.copy))
   expect(writeText.mock.calls[0]?.[0]).toContain("\u206622.50 × 3\u2069")
+})
+
+it("only enables the form when the first click can be handled", () => {
+  const calculator = <RentSplitCalculator lang="en" messages={m} />
+  const page = document.createElement("div")
+  page.innerHTML = renderToString(calculator)
+  expect(page.querySelector("button")?.closest("fieldset")?.disabled).toBe(true)
+  render(calculator)
+  expect(
+    screen.getByRole("button", { name: m.example }).closest("fieldset")
+      ?.disabled
+  ).toBe(false)
 })
