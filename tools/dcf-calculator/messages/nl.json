@@ -5,7 +5,7 @@
   "years": "Prognosejaren",
   "rate": "Disconteringsvoet (WACC, %)",
   "terminal": "Eeuwigdurende groei (%)",
-  "debt": "Nettoschuld (standaard 0)",
+  "debt": "Nettoschuld (leeg = 0)",
   "shares": "Uitstaande aandelen (optioneel)",
   "hint": "Gebruik dezelfde schaal voor bedragen en aandelen, bijvoorbeeld miljoenen. Voer een nettokaspositie in als negatieve schuld.",
   "clear": "Wissen",

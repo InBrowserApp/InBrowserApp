@@ -12,4 +12,4 @@ For example, with annual FCFF of 100, zero growth and a 10% discount rate, the f
 
 ## How sensitive is the estimate?
 
-Keep the example unchanged except for perpetual growth. Raising it to 2% lifts the estimate to about **24.27 per share**. As growth approaches WACC, a small change can dominate the result. Test a range of assumptions. This simplified model omits adjustments such as preferred stock and minority interests. For irregular cash flows over a fixed period, use the [NPV calculator](../npv-calculator/).
+Keep the example unchanged except for perpetual growth. Raising it to 2% lifts the estimate to about **24.27 per share**. As growth approaches WACC, a small change can dominate the result. Test a range of assumptions. This simplified model omits adjustments such as preferred stock and minority interests. If cash flows vary in amount but occur at regular intervals, use the [NPV calculator](../npv-calculator/).

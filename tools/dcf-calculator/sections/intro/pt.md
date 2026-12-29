@@ -12,4 +12,4 @@ Com FCFF anual de 100, crescimento zero e taxa de 10%, os primeiros cinco anos v
 
 ## Qual é a sensibilidade da estimativa?
 
-Ao elevar apenas o crescimento perpétuo para 2%, a estimativa sobe para cerca de **24,27 por ação**. Quando o crescimento se aproxima do WACC, uma pequena mudança pode dominar o resultado. Teste diferentes premissas. O modelo simplificado omite ajustes como ações preferenciais e participações minoritárias. Para fluxos irregulares em um período fixo, use a [calculadora de VPL](../npv-calculator/).
+Ao elevar apenas o crescimento perpétuo para 2%, a estimativa sobe para cerca de **24,27 por ação**. Quando o crescimento se aproxima do WACC, uma pequena mudança pode dominar o resultado. Teste diferentes premissas. O modelo simplificado omite ajustes como ações preferenciais e participações minoritárias. Para fluxos de caixa de valores diferentes em intervalos regulares, use a [calculadora de VPL](../npv-calculator/).

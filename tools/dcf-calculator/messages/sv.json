@@ -5,7 +5,7 @@
   "years": "Prognosår",
   "rate": "Diskonteringsränta (WACC, %)",
   "terminal": "Evig tillväxt (%)",
-  "debt": "Nettoskuld (standard 0)",
+  "debt": "Nettoskuld (tomt fält = 0)",
   "shares": "Utestående aktier (valfritt)",
   "hint": "Använd samma skala för belopp och aktier, till exempel miljoner. Ange nettokassa som negativ skuld.",
   "clear": "Rensa",

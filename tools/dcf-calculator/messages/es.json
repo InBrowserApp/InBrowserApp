@@ -5,7 +5,7 @@
   "years": "Años de previsión",
   "rate": "Tasa de descuento (WACC, %)",
   "terminal": "Crecimiento perpetuo (%)",
-  "debt": "Deuda neta (0 por defecto)",
+  "debt": "Deuda neta (en blanco = 0)",
   "shares": "Acciones en circulación (opcional)",
   "hint": "Usa la misma escala para importes y acciones, por ejemplo millones. Introduce la caja neta como deuda negativa.",
   "clear": "Borrar",

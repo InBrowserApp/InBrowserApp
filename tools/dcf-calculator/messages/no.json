@@ -5,7 +5,7 @@
   "years": "Prognoseår",
   "rate": "Diskonteringsrente (WACC, %)",
   "terminal": "Evig vekst (%)",
-  "debt": "Netto gjeld (standard 0)",
+  "debt": "Netto gjeld (tomt felt = 0)",
   "shares": "Utestående aksjer (valgfritt)",
   "hint": "Bruk samme skala for beløp og aksjer, for eksempel millioner. Angi netto kontantbeholdning som negativ gjeld.",
   "clear": "Tøm",

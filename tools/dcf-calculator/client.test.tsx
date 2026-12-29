@@ -73,12 +73,13 @@ test("requires valid assumptions and distinguishes an unusable growth spread", (
   expect(run({ cash: " " }).result).toBeUndefined()
   expect(run({ shares: "-2" }).result).toBeUndefined()
 })
-test("copies the assumptions, shortfall and selected schedule, then removes stale outputs", async () => {
+test("copies the assumptions, shortfall and selected schedule, then removes stale outputs", () => {
   const writeText = vi.fn().mockResolvedValue(undefined)
   vi.stubGlobal("navigator", { clipboard: { writeText } })
   render(<DcfCalculator lang="en" messages={m} />)
   const edit = (label: string, value: string) =>
     fireEvent.change(screen.getByLabelText(label), { target: { value } })
+  expect(screen.getByText(m.copy).closest("button")?.disabled).toBe(true)
   expect(screen.queryByRole("table")).toBeNull()
   fireEvent.click(screen.getByText(m.example))
   edit(m.years, "2")

@@ -5,7 +5,7 @@
   "years": "Années de prévision",
   "rate": "Taux d’actualisation (CMPC ou WACC, %)",
   "terminal": "Croissance perpétuelle (%)",
-  "debt": "Dette nette (0 par défaut)",
+  "debt": "Dette nette (champ vide = 0)",
   "shares": "Actions en circulation (facultatif)",
   "hint": "Utilisez la même échelle pour les montants et les actions, par exemple en millions. Saisissez une trésorerie nette sous forme de dette négative.",
   "clear": "Effacer",

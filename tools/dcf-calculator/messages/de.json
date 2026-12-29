@@ -5,7 +5,7 @@
   "years": "Prognosejahre",
   "rate": "Kapitalkosten (WACC, %)",
   "terminal": "Ewiges Wachstum (%)",
-  "debt": "Nettoverschuldung (Standard 0)",
+  "debt": "Nettoverschuldung (leer = 0)",
   "shares": "Ausstehende Aktien (optional)",
   "hint": "Beträge und Aktienzahl in derselben Größenordnung eingeben, etwa in Millionen. Netto-Cash als negative Verschuldung eingeben.",
   "clear": "Leeren",

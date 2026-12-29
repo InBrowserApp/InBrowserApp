@@ -12,4 +12,4 @@ Avec un FCFF annuel de 100, une croissance nulle et un taux de 10 %, les cinq pr
 
 ## Quelle est la sensibilité de l’estimation ?
 
-Si seule la croissance perpétuelle passe à 2 %, l’estimation atteint environ **24,27 par action**. Quand la croissance se rapproche du WACC, une petite variation peut dominer le résultat. Testez plusieurs hypothèses. Ce modèle simplifié omet notamment les actions privilégiées et les participations minoritaires. Pour des flux irréguliers sur une période définie, utilisez le [calculateur de VAN](../npv-calculator/).
+Si seule la croissance perpétuelle passe à 2 %, l’estimation atteint environ **24,27 par action**. Quand la croissance se rapproche du WACC, une petite variation peut dominer le résultat. Testez plusieurs hypothèses. Ce modèle simplifié omet notamment les actions privilégiées et les participations minoritaires. Pour des flux de montants variables à intervalles réguliers, utilisez le [calculateur de VAN](../npv-calculator/).

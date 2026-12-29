@@ -5,7 +5,7 @@
   "years": "Anos de projeção",
   "rate": "Taxa de desconto (WACC, %)",
   "terminal": "Crescimento perpétuo (%)",
-  "debt": "Dívida líquida (padrão 0)",
+  "debt": "Dívida líquida (em branco = 0)",
   "shares": "Ações em circulação (opcional)",
   "hint": "Use a mesma escala para valores e ações, como milhões. Informe caixa líquido como dívida negativa.",
   "clear": "Limpar",

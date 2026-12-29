@@ -12,4 +12,4 @@ Misalnya, dengan FCFF tahunan 100, pertumbuhan nol dan tingkat diskonto 10%, nil
 
 ## Seberapa sensitif perkiraannya?
 
-Jika asumsi lain pada contoh tetap, kenaikan pertumbuhan perpetuitas menjadi 2% menaikkan perkiraan menjadi sekitar **24,27 per saham**. Saat pertumbuhan mendekati WACC, perubahan kecil dapat sangat memengaruhi hasil. Uji berbagai asumsi. Model sederhana ini tidak mencakup penyesuaian seperti saham preferen dan kepentingan minoritas. Untuk arus kas tidak teratur selama periode tertentu, gunakan [kalkulator NPV](../npv-calculator/).
+Jika asumsi lain pada contoh tetap, kenaikan pertumbuhan perpetuitas menjadi 2% menaikkan perkiraan menjadi sekitar **24,27 per saham**. Saat pertumbuhan mendekati WACC, perubahan kecil dapat sangat memengaruhi hasil. Uji berbagai asumsi. Model sederhana ini tidak mencakup penyesuaian seperti saham preferen dan kepentingan minoritas. Untuk arus kas dengan jumlah berbeda pada interval waktu yang sama, gunakan [kalkulator NPV](../npv-calculator/).

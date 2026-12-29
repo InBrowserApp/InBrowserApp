@@ -5,7 +5,7 @@
   "years": "Tahun proyeksi",
   "rate": "Tingkat diskonto (WACC, %)",
   "terminal": "Pertumbuhan perpetuitas (%)",
-  "debt": "Utang bersih (bawaan 0)",
+  "debt": "Utang bersih (kosong = 0)",
   "shares": "Saham beredar (opsional)",
   "hint": "Gunakan skala yang sama untuk jumlah dan saham, misalnya jutaan. Masukkan kas bersih sebagai utang negatif.",
   "clear": "Bersihkan",

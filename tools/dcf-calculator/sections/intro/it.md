@@ -12,4 +12,4 @@ Con FCFF annuo di 100, crescita zero e tasso del 10%, i primi cinque anni valgon
 
 ## Quanto è sensibile la stima?
 
-Portando solo la crescita perpetua al 2%, la stima sale a circa **24,27 per azione**. Quando la crescita si avvicina al WACC, una piccola variazione può dominare il risultato. Prova diverse ipotesi. Il modello semplificato esclude rettifiche come azioni privilegiate e interessi di minoranza. Per flussi irregolari su un periodo fisso usa il [calcolatore VAN](../npv-calculator/).
+Portando solo la crescita perpetua al 2%, la stima sale a circa **24,27 per azione**. Quando la crescita si avvicina al WACC, una piccola variazione può dominare il risultato. Prova diverse ipotesi. Il modello semplificato esclude rettifiche come azioni privilegiate e interessi di minoranza. Per flussi di importo diverso a intervalli regolari usa il [calcolatore VAN](../npv-calculator/).

@@ -12,4 +12,4 @@ Con un FCFF anual de 100, crecimiento cero y descuento del 10 %, los primeros ci
 
 ## ¿Qué sensibilidad tiene la estimación?
 
-Si solo elevas el crecimiento perpetuo al 2 %, la estimación sube a unos **24,27 por acción**. Al acercarse el crecimiento al WACC, un pequeño cambio puede dominar el resultado. Prueba distintas hipótesis. Este modelo simplificado omite ajustes como acciones preferentes y participaciones minoritarias. Para flujos irregulares durante un periodo fijo, usa la [calculadora de VAN](../npv-calculator/).
+Si solo elevas el crecimiento perpetuo al 2 %, la estimación sube a unos **24,27 por acción**. Al acercarse el crecimiento al WACC, un pequeño cambio puede dominar el resultado. Prueba distintas hipótesis. Este modelo simplificado omite ajustes como acciones preferentes y participaciones minoritarias. Para flujos de distinto importe a intervalos regulares, usa la [calculadora de VAN](../npv-calculator/).

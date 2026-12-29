@@ -5,7 +5,7 @@
   "years": "Số năm dự báo",
   "rate": "Tỷ lệ chiết khấu (WACC, %)",
   "terminal": "Tăng trưởng vĩnh viễn (%)",
-  "debt": "Nợ ròng (mặc định 0)",
+  "debt": "Nợ ròng (để trống tính là 0)",
   "shares": "Số cổ phiếu lưu hành (không bắt buộc)",
   "hint": "Dùng cùng đơn vị cho số tiền và số cổ phiếu, chẳng hạn triệu. Nhập tiền mặt ròng dưới dạng nợ âm.",
   "clear": "Xóa",

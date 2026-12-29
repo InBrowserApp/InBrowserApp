@@ -12,4 +12,4 @@ Ví dụ, với FCFF hằng năm là 100, tăng trưởng bằng không và tỷ
 
 ## Ước tính nhạy cảm đến mức nào?
 
-Giữ nguyên các giả định khác trong ví dụ, tăng tỷ lệ tăng trưởng vĩnh viễn lên 2% sẽ nâng ước tính lên khoảng **24,27 mỗi cổ phiếu**. Khi tăng trưởng tiến gần WACC, một thay đổi nhỏ có thể ảnh hưởng rất lớn đến kết quả. Hãy thử nhiều giả định. Mô hình đơn giản này không bao gồm các điều chỉnh như cổ phiếu ưu đãi và lợi ích cổ đông thiểu số. Với dòng tiền không đều trong một khoảng thời gian cố định, hãy dùng [máy tính NPV](../npv-calculator/).
+Giữ nguyên các giả định khác trong ví dụ, tăng tỷ lệ tăng trưởng vĩnh viễn lên 2% sẽ nâng ước tính lên khoảng **24,27 mỗi cổ phiếu**. Khi tăng trưởng tiến gần WACC, một thay đổi nhỏ có thể ảnh hưởng rất lớn đến kết quả. Hãy thử nhiều giả định. Mô hình đơn giản này không bao gồm các điều chỉnh như cổ phiếu ưu đãi và lợi ích cổ đông thiểu số. Với các dòng tiền có giá trị khác nhau và cách đều nhau về thời gian, hãy dùng [máy tính NPV](../npv-calculator/).

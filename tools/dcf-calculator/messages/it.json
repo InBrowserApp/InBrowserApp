@@ -5,7 +5,7 @@
   "years": "Anni di previsione",
   "rate": "Tasso di sconto (WACC, %)",
   "terminal": "Crescita perpetua (%)",
-  "debt": "Debito netto (predefinito 0)",
+  "debt": "Debito netto (campo vuoto = 0)",
   "shares": "Azioni in circolazione (facoltativo)",
   "hint": "Usa la stessa scala per importi e azioni, per esempio milioni. Inserisci la cassa netta come debito negativo.",
   "clear": "Cancella",
