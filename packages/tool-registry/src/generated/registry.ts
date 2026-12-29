@@ -146523,6 +146523,142 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "peg-ratio-calculator",
+    category: "finance",
+    icon: "chart-no-axes-column-increasing",
+    tags: [
+      "PEG ratio",
+      "price earnings to growth",
+      "P/E ratio",
+      "earnings growth",
+      "EPS growth",
+      "stock valuation",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نسبة PEG",
+        description:
+          "قارن مكرر ربحية السهم بالنمو السنوي المتوقع لربحية السهم. احسب PEG من مكرر ربحية معروف أو من سعر السهم وربحيته.",
+      },
+      de: {
+        name: "PEG-Rechner",
+        description:
+          "Vergleiche das KGV einer Aktie mit dem erwarteten jährlichen Wachstum des Gewinns je Aktie. Berechne das PEG aus einem bekannten KGV oder aus Aktienkurs und Gewinn je Aktie.",
+      },
+      en: {
+        name: "PEG Ratio Calculator",
+        description:
+          "Calculate the price/earnings-to-growth ratio from a P/E multiple or from share price and EPS. See how expected annual earnings growth affects PEG.",
+      },
+      es: {
+        name: "Calculadora del ratio PEG",
+        description:
+          "Compara el PER de una acción con el crecimiento anual previsto del beneficio por acción. Calcula el PEG a partir del PER o del precio y el beneficio por acción.",
+      },
+      fr: {
+        name: "Calculateur du ratio PEG",
+        description:
+          "Comparez le PER d’une action à la croissance annuelle prévue du bénéfice par action. Calculez le PEG à partir du PER ou du cours et du bénéfice par action.",
+      },
+      he: {
+        name: "מחשבון יחס PEG",
+        description:
+          "השוואת מכפיל הרווח של מניה לצמיחה השנתית הצפויה ברווח למניה. אפשר לחשב PEG ממכפיל ידוע או ממחיר המניה והרווח למניה.",
+      },
+      hi: {
+        name: "PEG अनुपात कैलकुलेटर",
+        description:
+          "शेयर के P/E अनुपात की तुलना प्रति शेयर आय की अपेक्षित वार्षिक वृद्धि से करें। ज्ञात P/E या शेयर मूल्य और प्रति शेयर आय से PEG निकालें।",
+      },
+      id: {
+        name: "Kalkulator Rasio PEG",
+        description:
+          "Bandingkan rasio P/E saham dengan perkiraan pertumbuhan EPS tahunan. Hitung PEG dari P/E yang diketahui atau dari harga dan laba per saham.",
+      },
+      it: {
+        name: "Calcolatore del rapporto PEG",
+        description:
+          "Confronta il P/E di un’azione con la crescita annua prevista dell’utile per azione. Calcola il PEG dal P/E oppure dal prezzo e dall’utile per azione.",
+      },
+      ja: {
+        name: "PEGレシオ計算機",
+        description:
+          "株価収益率（PER）と予想年間EPS成長率を比較します。PER、または株価と1株当たり利益からPEGを計算します。",
+      },
+      ko: {
+        name: "PEG 비율 계산기",
+        description:
+          "주식의 PER과 예상 연간 EPS 성장률을 비교합니다. 알려진 PER 또는 주가와 주당순이익으로 PEG를 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Nisbah PEG",
+        description:
+          "Bandingkan nisbah P/E saham dengan jangkaan pertumbuhan EPS tahunan. Kira PEG daripada P/E yang diketahui atau harga dan pendapatan sesaham.",
+      },
+      nl: {
+        name: "PEG-ratio berekenen",
+        description:
+          "Vergelijk de koers-winstverhouding van een aandeel met de verwachte jaarlijkse groei van de winst per aandeel. Bereken de PEG uit de K/W of uit de koers en winst per aandeel.",
+      },
+      no: {
+        name: "PEG-kalkulator",
+        description:
+          "Sammenlign en aksjes P/E med forventet årlig vekst i resultat per aksje. Beregn PEG fra kjent P/E eller fra aksjekurs og resultat per aksje.",
+      },
+      pl: {
+        name: "Kalkulator wskaźnika PEG",
+        description:
+          "Porównaj wskaźnik P/E akcji z oczekiwanym rocznym wzrostem zysku na akcję. Oblicz PEG na podstawie znanego P/E lub ceny i zysku na akcję.",
+      },
+      pt: {
+        name: "Calculadora de PEG",
+        description:
+          "Compare o P/L de uma ação com o crescimento anual previsto do lucro por ação. Calcule o PEG a partir do P/L ou do preço e do lucro por ação.",
+      },
+      ru: {
+        name: "Калькулятор коэффициента PEG",
+        description:
+          "Сравните P/E акции с ожидаемым годовым ростом прибыли на акцию. Рассчитайте PEG по известному P/E или по цене и прибыли на акцию.",
+      },
+      sv: {
+        name: "PEG-kalkylator",
+        description:
+          "Jämför en akties P/E-tal med förväntad årlig tillväxt i vinst per aktie. Beräkna PEG från ett känt P/E-tal eller från aktiekurs och vinst per aktie.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราส่วน PEG",
+        description:
+          "เปรียบเทียบ P/E ของหุ้นกับอัตราการเติบโตของ EPS รายปีที่คาดการณ์ คำนวณ PEG จาก P/E ที่ทราบ หรือจากราคาหุ้นและกำไรต่อหุ้น",
+      },
+      tr: {
+        name: "PEG Oranı Hesaplayıcı",
+        description:
+          "Bir hissenin F/K oranını hisse başına kârın beklenen yıllık büyümesiyle karşılaştırın. PEG oranını bilinen F/K ile veya hisse fiyatı ve hisse başına kâr ile hesaplayın.",
+      },
+      vi: {
+        name: "Máy tính tỷ số PEG",
+        description:
+          "So sánh tỷ số P/E của cổ phiếu với mức tăng trưởng EPS hằng năm dự kiến. Tính PEG từ P/E đã biết hoặc từ giá và lợi nhuận trên mỗi cổ phiếu.",
+      },
+      "zh-CN": {
+        name: "PEG 比率计算器",
+        description:
+          "比较股票市盈率与预计年度每股收益增长率。输入已知市盈率，或输入股价和每股收益来计算 PEG。",
+      },
+      "zh-TW": {
+        name: "本益成長比計算機（PEG）",
+        description:
+          "輸入本益比與預估每股盈餘年成長率，計算本益成長比（PEG）。也能從股價和每股盈餘（EPS）算出本益比，再比較不同成長預測下的 PEG。",
+      },
+    },
+    relatedTools: [
+      "pe-ratio-calculator",
+      "earnings-per-share-calculator",
+      "cagr-calculator",
+      "price-to-book-ratio-calculator",
+    ],
+  },
+  {
     slug: "percent-error-calculator",
     category: "science",
     secondaryCategories: ["math"],
@@ -367780,6 +367916,142 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "stock-profit-calculator",
       "roe-roa-calculator",
       "debt-to-equity-ratio-calculator",
+    ],
+  },
+  "peg-ratio-calculator": {
+    slug: "peg-ratio-calculator",
+    category: "finance",
+    icon: "chart-no-axes-column-increasing",
+    tags: [
+      "PEG ratio",
+      "price earnings to growth",
+      "P/E ratio",
+      "earnings growth",
+      "EPS growth",
+      "stock valuation",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نسبة PEG",
+        description:
+          "قارن مكرر ربحية السهم بالنمو السنوي المتوقع لربحية السهم. احسب PEG من مكرر ربحية معروف أو من سعر السهم وربحيته.",
+      },
+      de: {
+        name: "PEG-Rechner",
+        description:
+          "Vergleiche das KGV einer Aktie mit dem erwarteten jährlichen Wachstum des Gewinns je Aktie. Berechne das PEG aus einem bekannten KGV oder aus Aktienkurs und Gewinn je Aktie.",
+      },
+      en: {
+        name: "PEG Ratio Calculator",
+        description:
+          "Calculate the price/earnings-to-growth ratio from a P/E multiple or from share price and EPS. See how expected annual earnings growth affects PEG.",
+      },
+      es: {
+        name: "Calculadora del ratio PEG",
+        description:
+          "Compara el PER de una acción con el crecimiento anual previsto del beneficio por acción. Calcula el PEG a partir del PER o del precio y el beneficio por acción.",
+      },
+      fr: {
+        name: "Calculateur du ratio PEG",
+        description:
+          "Comparez le PER d’une action à la croissance annuelle prévue du bénéfice par action. Calculez le PEG à partir du PER ou du cours et du bénéfice par action.",
+      },
+      he: {
+        name: "מחשבון יחס PEG",
+        description:
+          "השוואת מכפיל הרווח של מניה לצמיחה השנתית הצפויה ברווח למניה. אפשר לחשב PEG ממכפיל ידוע או ממחיר המניה והרווח למניה.",
+      },
+      hi: {
+        name: "PEG अनुपात कैलकुलेटर",
+        description:
+          "शेयर के P/E अनुपात की तुलना प्रति शेयर आय की अपेक्षित वार्षिक वृद्धि से करें। ज्ञात P/E या शेयर मूल्य और प्रति शेयर आय से PEG निकालें।",
+      },
+      id: {
+        name: "Kalkulator Rasio PEG",
+        description:
+          "Bandingkan rasio P/E saham dengan perkiraan pertumbuhan EPS tahunan. Hitung PEG dari P/E yang diketahui atau dari harga dan laba per saham.",
+      },
+      it: {
+        name: "Calcolatore del rapporto PEG",
+        description:
+          "Confronta il P/E di un’azione con la crescita annua prevista dell’utile per azione. Calcola il PEG dal P/E oppure dal prezzo e dall’utile per azione.",
+      },
+      ja: {
+        name: "PEGレシオ計算機",
+        description:
+          "株価収益率（PER）と予想年間EPS成長率を比較します。PER、または株価と1株当たり利益からPEGを計算します。",
+      },
+      ko: {
+        name: "PEG 비율 계산기",
+        description:
+          "주식의 PER과 예상 연간 EPS 성장률을 비교합니다. 알려진 PER 또는 주가와 주당순이익으로 PEG를 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Nisbah PEG",
+        description:
+          "Bandingkan nisbah P/E saham dengan jangkaan pertumbuhan EPS tahunan. Kira PEG daripada P/E yang diketahui atau harga dan pendapatan sesaham.",
+      },
+      nl: {
+        name: "PEG-ratio berekenen",
+        description:
+          "Vergelijk de koers-winstverhouding van een aandeel met de verwachte jaarlijkse groei van de winst per aandeel. Bereken de PEG uit de K/W of uit de koers en winst per aandeel.",
+      },
+      no: {
+        name: "PEG-kalkulator",
+        description:
+          "Sammenlign en aksjes P/E med forventet årlig vekst i resultat per aksje. Beregn PEG fra kjent P/E eller fra aksjekurs og resultat per aksje.",
+      },
+      pl: {
+        name: "Kalkulator wskaźnika PEG",
+        description:
+          "Porównaj wskaźnik P/E akcji z oczekiwanym rocznym wzrostem zysku na akcję. Oblicz PEG na podstawie znanego P/E lub ceny i zysku na akcję.",
+      },
+      pt: {
+        name: "Calculadora de PEG",
+        description:
+          "Compare o P/L de uma ação com o crescimento anual previsto do lucro por ação. Calcule o PEG a partir do P/L ou do preço e do lucro por ação.",
+      },
+      ru: {
+        name: "Калькулятор коэффициента PEG",
+        description:
+          "Сравните P/E акции с ожидаемым годовым ростом прибыли на акцию. Рассчитайте PEG по известному P/E или по цене и прибыли на акцию.",
+      },
+      sv: {
+        name: "PEG-kalkylator",
+        description:
+          "Jämför en akties P/E-tal med förväntad årlig tillväxt i vinst per aktie. Beräkna PEG från ett känt P/E-tal eller från aktiekurs och vinst per aktie.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราส่วน PEG",
+        description:
+          "เปรียบเทียบ P/E ของหุ้นกับอัตราการเติบโตของ EPS รายปีที่คาดการณ์ คำนวณ PEG จาก P/E ที่ทราบ หรือจากราคาหุ้นและกำไรต่อหุ้น",
+      },
+      tr: {
+        name: "PEG Oranı Hesaplayıcı",
+        description:
+          "Bir hissenin F/K oranını hisse başına kârın beklenen yıllık büyümesiyle karşılaştırın. PEG oranını bilinen F/K ile veya hisse fiyatı ve hisse başına kâr ile hesaplayın.",
+      },
+      vi: {
+        name: "Máy tính tỷ số PEG",
+        description:
+          "So sánh tỷ số P/E của cổ phiếu với mức tăng trưởng EPS hằng năm dự kiến. Tính PEG từ P/E đã biết hoặc từ giá và lợi nhuận trên mỗi cổ phiếu.",
+      },
+      "zh-CN": {
+        name: "PEG 比率计算器",
+        description:
+          "比较股票市盈率与预计年度每股收益增长率。输入已知市盈率，或输入股价和每股收益来计算 PEG。",
+      },
+      "zh-TW": {
+        name: "本益成長比計算機（PEG）",
+        description:
+          "輸入本益比與預估每股盈餘年成長率，計算本益成長比（PEG）。也能從股價和每股盈餘（EPS）算出本益比，再比較不同成長預測下的 PEG。",
+      },
+    },
+    relatedTools: [
+      "pe-ratio-calculator",
+      "earnings-per-share-calculator",
+      "cagr-calculator",
+      "price-to-book-ratio-calculator",
     ],
   },
   "percent-error-calculator": {

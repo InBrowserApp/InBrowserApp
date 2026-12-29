@@ -1414,6 +1414,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "pdf-viewer": () => import("@tool/pdf-viewer/page"),
   "pdf-watermark": () => import("@tool/pdf-watermark/page"),
   "pe-ratio-calculator": () => import("@tool/pe-ratio-calculator/page"),
+  "peg-ratio-calculator": () => import("@tool/peg-ratio-calculator/page"),
   "percent-error-calculator": () =>
     import("@tool/percent-error-calculator/page"),
   "percentage-calculator": () => import("@tool/percentage-calculator/page"),

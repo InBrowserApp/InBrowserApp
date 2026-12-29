@@ -5443,6 +5443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pe-ratio-calculator",
   },
   {
+    category: "finance",
+    name: "PEG 비율 계산기",
+    slug: "peg-ratio-calculator",
+  },
+  {
     category: "science",
     name: "백분율 오차 계산기",
     slug: "percent-error-calculator",

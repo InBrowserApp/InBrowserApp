@@ -5443,6 +5443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pe-ratio-calculator",
   },
   {
+    category: "finance",
+    name: "Kalkulator Nisbah PEG",
+    slug: "peg-ratio-calculator",
+  },
+  {
     category: "science",
     name: "Kalkulator Peratus Ralat",
     slug: "percent-error-calculator",
