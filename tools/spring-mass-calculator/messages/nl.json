@@ -8,7 +8,7 @@
   "rate": "Veerconstante",
   "known": "Bekende grootheid",
   "unit": "Eenheid voor {field}",
-  "positive": "Voer een positief getal zonder duizendtalscheiding in.",
+  "positive": "Voer een positief getal in zonder scheidingsteken voor duizendtallen, zoals 1000 of 0,5.",
   "empty": "Voer beide waarden in om resultaten te zien.",
   "example": "Voorbeeld laden",
   "clear": "Wissen",

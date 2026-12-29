@@ -8,7 +8,7 @@
   "rate": "Độ cứng lò xo",
   "known": "Đại lượng đã biết",
   "unit": "Đơn vị của {field}",
-  "positive": "Nhập số dương không có dấu phân cách hàng nghìn.",
+  "positive": "Nhập số dương không có dấu phân cách hàng nghìn, chẳng hạn 1000 hoặc 0,5.",
   "empty": "Nhập cả hai giá trị để xem kết quả.",
   "example": "Tải ví dụ",
   "clear": "Xóa",

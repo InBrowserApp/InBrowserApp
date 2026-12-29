@@ -2,6 +2,8 @@
 import Decimal from "decimal.js"
 import { readCell } from "@workspace/localized-number/cells"
 
+// Keep all 48 input digits through unit conversion before rounding for display.
+const D = Decimal.clone({ precision: 64 })
 export const targets = ["motion", "rate", "mass"] as const
 export type Target = (typeof targets)[number]
 export type Known = "frequency" | "period"
@@ -19,14 +21,14 @@ export const units: Record<Field, Record<string, Decimal.Value>> = {
     "N/mm": 1000,
     "N/cm": 100,
     "kN/m": 1000,
-    "lbf/in": new Decimal("4.4482216152605").div("0.0254"),
+    "lbf/in": new D("4.4482216152605").div("0.0254"),
   },
   frequency: { Hz: 1, kHz: 1000 },
   period: { s: 1, ms: 0.001 },
 }
 export const blank = { mass: "", rate: "", frequency: "", period: "" }
 export const example = { mass: "2", rate: "200", frequency: "1", period: "1" }
-const tau = Decimal.acos(-1).times(2)
+const tau = D.acos(-1).times(2)
 
 export function calculate(
   target: Target,
@@ -50,7 +52,7 @@ export function calculate(
       return
     }
     const raw = readCell(text, lang)
-    const n = raw && new Decimal(raw)
+    const n = raw && new D(raw)
     if (n && n.gt(0)) return n.times(factor(key))
     if (editing === key && ((n && n.isZero()) || /^[.,٫．，]$/.test(text)))
       return

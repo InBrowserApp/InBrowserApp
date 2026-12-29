@@ -8,7 +8,7 @@
   "rate": "Costante elastica",
   "known": "Grandezza nota",
   "unit": "Unità per {field}",
-  "positive": "Inserisci un numero positivo senza separatori delle migliaia.",
+  "positive": "Inserisci un numero positivo senza separatori delle migliaia, ad esempio 1000 o 0,5.",
   "empty": "Inserisci entrambi i valori per vedere i risultati.",
   "example": "Carica esempio",
   "clear": "Cancella",

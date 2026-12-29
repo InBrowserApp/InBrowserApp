@@ -8,7 +8,7 @@
   "rate": "Federkonstante",
   "known": "Bekannte Größe",
   "unit": "Einheit für {field}",
-  "positive": "Geben Sie eine positive Zahl ohne Tausendertrennzeichen ein.",
+  "positive": "Geben Sie eine positive Zahl ohne Tausendertrennzeichen ein, z. B. 1000 oder 0,5.",
   "empty": "Geben Sie beide Werte ein, um die Ergebnisse zu sehen.",
   "example": "Beispiel laden",
   "clear": "Leeren",

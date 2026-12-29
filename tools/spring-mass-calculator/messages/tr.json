@@ -8,7 +8,7 @@
   "rate": "Yay sabiti",
   "known": "Bilinen büyüklük",
   "unit": "{field} için birim",
-  "positive": "Binlik ayırıcı olmadan pozitif bir sayı girin.",
+  "positive": "Binlik ayırıcı kullanmadan 1000 veya 0,5 gibi pozitif bir sayı girin.",
   "empty": "Sonuçları görmek için iki değeri de girin.",
   "example": "Örneği yükle",
   "clear": "Temizle",

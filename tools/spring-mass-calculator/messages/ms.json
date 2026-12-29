@@ -8,7 +8,7 @@
   "rate": "Pemalar spring",
   "known": "Kuantiti diketahui",
   "unit": "Unit untuk {field}",
-  "positive": "Masukkan nombor positif tanpa pemisah ribu.",
+  "positive": "Masukkan nombor positif tanpa pemisah ribu, contohnya 1000 atau 0.5.",
   "empty": "Masukkan kedua-dua nilai untuk melihat hasil.",
   "example": "Muat contoh",
   "clear": "Kosongkan",

@@ -8,7 +8,7 @@
   "rate": "Raideur du ressort",
   "known": "Grandeur connue",
   "unit": "Unité pour {field}",
-  "positive": "Saisissez un nombre positif sans séparateur de milliers.",
+  "positive": "Saisissez un nombre supérieur à zéro sans séparateur de milliers, par exemple 1000 ou 0,5.",
   "empty": "Saisissez les deux valeurs pour voir les résultats.",
   "example": "Charger un exemple",
   "clear": "Effacer",

@@ -93,6 +93,7 @@ it("suppresses partial decimals only while editing and reports every invalid inp
 it("rounds the measured value directly at a display midpoint", () => {
   for (const [known, value, expected] of [
     ["frequency", "1.5930000005", "1.593000001"],
+    ["frequency", "1.59300000049999999999999", "1.593"],
     ["period", "2.1450000005", "2.145000001"],
   ] as const) {
     const { rows } = calculate(

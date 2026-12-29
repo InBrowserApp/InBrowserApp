@@ -8,7 +8,7 @@
   "rate": "Constante del muelle",
   "known": "Magnitud conocida",
   "unit": "Unidad de {field}",
-  "positive": "Introduce un número positivo sin separadores de miles.",
+  "positive": "Introduce un número positivo sin separadores de miles, como 1000 o 0,5.",
   "empty": "Introduce ambos valores para ver los resultados.",
   "example": "Cargar ejemplo",
   "clear": "Borrar",

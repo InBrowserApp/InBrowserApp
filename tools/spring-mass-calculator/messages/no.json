@@ -8,7 +8,7 @@
   "rate": "Fjærkonstant",
   "known": "Kjent størrelse",
   "unit": "Enhet for {field}",
-  "positive": "Skriv inn et positivt tall uten tusenskilletegn.",
+  "positive": "Skriv inn et positivt tall uten tusenskilletegn, for eksempel 1000 eller 0,5.",
   "empty": "Skriv inn begge verdiene for å se resultatene.",
   "example": "Last inn eksempel",
   "clear": "Tøm",

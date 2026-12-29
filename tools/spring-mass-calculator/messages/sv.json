@@ -8,7 +8,7 @@
   "rate": "Fjäderkonstant",
   "known": "Känd storhet",
   "unit": "Enhet för {field}",
-  "positive": "Ange ett positivt tal utan tusentalsavgränsare.",
+  "positive": "Ange ett positivt tal utan tusentalsavgränsare, till exempel 1000 eller 0,5.",
   "empty": "Ange båda värdena för att se resultatet.",
   "example": "Ladda exempel",
   "clear": "Rensa",

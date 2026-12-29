@@ -8,7 +8,7 @@
   "rate": "Konstanta pegas",
   "known": "Besaran diketahui",
   "unit": "Satuan untuk {field}",
-  "positive": "Masukkan angka positif tanpa pemisah ribuan.",
+  "positive": "Masukkan angka positif tanpa pemisah ribuan, misalnya 1000 atau 0,5.",
   "empty": "Masukkan kedua nilai untuk melihat hasil.",
   "example": "Muat contoh",
   "clear": "Hapus",

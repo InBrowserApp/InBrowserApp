@@ -8,7 +8,7 @@
   "rate": "Spring constant",
   "known": "Known quantity",
   "unit": "Unit for {field}",
-  "positive": "Enter a positive number without thousands separators.",
+  "positive": "Enter a positive number like 1000 or 0.5 without commas or exponents.",
   "empty": "Enter both values to see the results.",
   "example": "Load example",
   "clear": "Clear",
