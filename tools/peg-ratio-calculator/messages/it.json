@@ -1,6 +1,6 @@
 {
-  "direct": "Usa il P/E",
-  "shares": "Usa prezzo e EPS",
+  "direct": "P/E noto",
+  "shares": "Prezzo ed EPS",
   "pe": "Rapporto prezzo/utili (P/E)",
   "price": "Prezzo dell’azione",
   "eps": "Utile per azione (EPS)",

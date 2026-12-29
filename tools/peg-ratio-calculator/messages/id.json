@@ -1,6 +1,6 @@
 {
-  "direct": "Gunakan P/E",
-  "shares": "Gunakan harga dan EPS",
+  "direct": "P/E diketahui",
+  "shares": "Harga dan EPS",
   "pe": "Rasio P/E",
   "price": "Harga saham",
   "eps": "Laba per saham (EPS)",

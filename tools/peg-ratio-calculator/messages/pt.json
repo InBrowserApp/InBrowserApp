@@ -1,6 +1,6 @@
 {
-  "direct": "Usar P/L",
-  "shares": "Usar preço e lucro por ação",
+  "direct": "P/L conhecido",
+  "shares": "Preço e LPA",
   "pe": "Relação preço/lucro (P/L)",
   "price": "Preço da ação",
   "eps": "Lucro por ação (LPA)",

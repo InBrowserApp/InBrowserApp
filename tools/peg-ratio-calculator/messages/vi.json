@@ -1,6 +1,6 @@
 {
-  "direct": "Dùng P/E",
-  "shares": "Dùng giá và EPS",
+  "direct": "Đã biết P/E",
+  "shares": "Giá và EPS",
   "pe": "Tỷ số P/E",
   "price": "Giá cổ phiếu",
   "eps": "Lợi nhuận trên mỗi cổ phiếu (EPS)",

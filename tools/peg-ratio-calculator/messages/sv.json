@@ -1,6 +1,6 @@
 {
-  "direct": "Använd P/E",
-  "shares": "Använd kurs och vinst per aktie",
+  "direct": "Känt P/E-tal",
+  "shares": "Kurs och EPS",
   "pe": "P/E-tal",
   "price": "Aktiekurs",
   "eps": "Vinst per aktie (VPA)",

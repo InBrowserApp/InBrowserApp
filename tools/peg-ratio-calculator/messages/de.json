@@ -1,6 +1,6 @@
 {
-  "direct": "KGV verwenden",
-  "shares": "Kurs und Gewinn je Aktie verwenden",
+  "direct": "KGV bekannt",
+  "shares": "Kurs und EPS",
   "pe": "Kurs-Gewinn-Verhältnis (KGV)",
   "price": "Aktienkurs",
   "eps": "Gewinn je Aktie (EPS)",

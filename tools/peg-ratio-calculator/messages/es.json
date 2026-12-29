@@ -1,6 +1,6 @@
 {
-  "direct": "Usar PER",
-  "shares": "Usar precio y BPA",
+  "direct": "PER conocido",
+  "shares": "Precio y BPA",
   "pe": "Ratio precio-beneficio (PER)",
   "price": "Precio de la acción",
   "eps": "Beneficio por acción (BPA)",

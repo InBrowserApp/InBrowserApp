@@ -1,6 +1,6 @@
 {
-  "direct": "PER 사용",
-  "shares": "주가와 EPS 사용",
+  "direct": "PER 직접 입력",
+  "shares": "주가와 EPS",
   "pe": "주가수익비율(PER)",
   "price": "주가",
   "eps": "주당순이익(EPS)",

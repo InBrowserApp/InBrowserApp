@@ -1,6 +1,6 @@
 {
-  "direct": "Bilinen F/K",
-  "shares": "Fiyat ve hisse başına kâr",
+  "direct": "F/K biliniyor",
+  "shares": "Fiyat ve EPS",
   "pe": "F/K oranı",
   "price": "Hisse fiyatı",
   "eps": "Hisse başına kâr (EPS)",

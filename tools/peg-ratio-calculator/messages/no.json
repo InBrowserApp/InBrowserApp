@@ -1,6 +1,6 @@
 {
-  "direct": "Bruk P/E",
-  "shares": "Bruk kurs og EPS",
+  "direct": "Kjent P/E",
+  "shares": "Kurs og EPS",
   "pe": "P/E-forhold",
   "price": "Aksjekurs",
   "eps": "Resultat per aksje (EPS)",

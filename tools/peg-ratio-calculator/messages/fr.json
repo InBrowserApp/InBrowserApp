@@ -1,6 +1,6 @@
 {
-  "direct": "Utiliser le PER",
-  "shares": "Utiliser le cours et le BPA",
+  "direct": "PER connu",
+  "shares": "Cours et BPA",
   "pe": "Ratio cours/bénéfice (PER)",
   "price": "Cours de l’action",
   "eps": "Bénéfice par action (BPA)",

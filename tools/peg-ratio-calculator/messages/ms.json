@@ -1,6 +1,6 @@
 {
-  "direct": "Guna P/E",
-  "shares": "Guna harga dan EPS",
+  "direct": "P/E diketahui",
+  "shares": "Harga dan EPS",
   "pe": "Nisbah P/E",
   "price": "Harga saham",
   "eps": "Pendapatan sesaham (EPS)",
