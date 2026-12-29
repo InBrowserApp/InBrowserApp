@@ -67,12 +67,11 @@ export default function TenFrameGenerator({
   function sheet(index: number) {
     const height = 252 / rows
     const width = 180 / columns
+    const frameHeight = double ? 88 : 40
+    const cardHeight = frameHeight + (show ? 14 : 0)
     // Leave more space between blank pairs than between the two frames in a pair.
     const gap = blank && double ? 22 : 10
-    const scale = Math.min(
-      (width - 12) / 100,
-      (height - gap) / ((double ? 88 : 40) + (show ? 14 : 0))
-    )
+    const scale = Math.min((width - 12) / 100, (height - gap) / cardHeight)
     const cards = set
       ? numbers.slice(index * perPage, (index + 1) * perPage)
       : Array.from({ length: rows }, () => (blank ? 0 : number))
@@ -85,7 +84,7 @@ export default function TenFrameGenerator({
         role="img"
         aria-label={
           blank
-            ? m.blank
+            ? `${m.blank} · ${fmt(rows)} × ${double ? m.double : m.single}`
             : cards.map((n) => m.dots.replace("{n}", fmt(n))).join(", ")
         }
       >
@@ -109,7 +108,7 @@ export default function TenFrameGenerator({
                 />
               )}
               <g
-                transform={`translate(${width / 2} ${height / 2}) scale(${scale}) translate(-50 ${-(double ? 44 : 20) - (show ? 7 : 0)})`}
+                transform={`translate(${width / 2} ${height / 2}) scale(${scale}) translate(-50 ${-cardHeight / 2})`}
               >
                 <Frame n={Math.min(n, 10)} offset={0} />
                 {double && <Frame n={Math.max(n - 10, 0)} offset={48} />}
