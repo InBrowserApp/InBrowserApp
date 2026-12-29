@@ -6,7 +6,7 @@ Use a single currency and scale. If cash flow and net debt are in millions, ente
 
 ## How the two stages fit together
 
-Each forecast year grows from the previous year. Discount each year-end cash flow by dividing it by `(1 + WACC)^year`. For later years, multiply the last forecast cash flow by `1 + g` and divide by `WACC − g`, where g is perpetual growth. This gives terminal value at the end of the forecast. Discount it back to today before adding it to the forecast present value.
+Multiply the previous year’s FCFF by one plus the annual growth rate. For example, a 5% decline turns 100 into 95 in year one. Discount each year-end cash flow by dividing it by `(1 + WACC)^year`. For later years, multiply the last forecast cash flow by `1 + g` and divide by `WACC − g`, where g is perpetual growth. This gives terminal value at the end of the forecast. Discount it back to today before adding it to the forecast present value.
 
 For example, with annual FCFF of 100, zero growth and a 10% discount rate, the first five years are worth 379.08 today. The remaining years contribute 620.92. Enterprise value is 1,000. Subtract net debt of 200 and divide the remaining 800 by 40 shares to get **20 per share**.
 

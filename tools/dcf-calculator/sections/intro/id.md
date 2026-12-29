@@ -6,7 +6,7 @@ Gunakan satu mata uang dan skala. Jika arus kas dan utang bersih dalam jutaan, m
 
 ## Cara kedua tahap saling melengkapi
 
-Arus kas setiap tahun proyeksi tumbuh dari tahun sebelumnya. Diskontokan arus kas akhir setiap tahun dengan membaginya dengan `(1 + WACC)^year`. Untuk tahun-tahun berikutnya, kalikan arus kas proyeksi terakhir dengan `1 + g` dan bagi dengan `WACC − g`, dengan g sebagai pertumbuhan perpetuitas. Hasilnya adalah nilai terminal pada akhir periode proyeksi. Diskontokan ke saat ini sebelum menambahkannya ke nilai kini proyeksi.
+Terapkan tingkat pertumbuhan tahunan pada FCFF tahun sebelumnya. Jika turun 5%, arus kas pada tahun pertama berubah dari 100 menjadi 95. Diskontokan arus kas akhir setiap tahun dengan membaginya dengan `(1 + WACC)^year`. Untuk tahun-tahun berikutnya, kalikan arus kas proyeksi terakhir dengan `1 + g` dan bagi dengan `WACC − g`, dengan g sebagai pertumbuhan perpetuitas. Hasilnya adalah nilai terminal pada akhir periode proyeksi. Diskontokan ke saat ini sebelum menambahkannya ke nilai kini proyeksi.
 
 Misalnya, dengan FCFF tahunan 100, pertumbuhan nol dan tingkat diskonto 10%, nilai kini lima tahun pertama adalah 379,08. Tahun-tahun berikutnya menyumbang 620,92. Nilai perusahaan adalah 1.000. Kurangi utang bersih 200 dan bagi sisa 800 dengan 40 saham untuk memperoleh **20 per saham**.
 

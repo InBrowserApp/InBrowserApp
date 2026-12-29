@@ -6,7 +6,7 @@ Gebruik één valuta en schaal. Staan kasstroom en nettoschuld in miljoenen, voe
 
 ## Hoe sluiten de twee fasen op elkaar aan?
 
-Elk prognosejaar groeit ten opzichte van het vorige. Deel elke kasstroom aan het jaareinde door `(1 + WACC)^jaar`. Vermenigvuldig voor de jaren daarna de laatste prognosekasstroom met `1 + g` en deel door `WACC − g`, waarbij g de eeuwigdurende groei is. Disconteer de eindwaarde aan het einde van de prognose naar vandaag en tel die bij de contante waarde van de prognose op.
+Vermenigvuldig de FCFF van het vorige jaar met één plus het jaarlijkse groeipercentage. Bij een daling van 5% daalt de kasstroom in het eerste jaar van 100 naar 95. Deel elke kasstroom aan het jaareinde door `(1 + WACC)^jaar`. Vermenigvuldig voor de jaren daarna de laatste prognosekasstroom met `1 + g` en deel door `WACC − g`, waarbij g de eeuwigdurende groei is. Disconteer de eindwaarde aan het einde van de prognose naar vandaag en tel die bij de contante waarde van de prognose op.
 
 Bij een jaarlijkse FCFF van 100, nul groei en een disconteringsvoet van 10% zijn de eerste vijf jaar vandaag 379,08 waard en de volgende jaren 620,92. De ondernemingswaarde is 1.000. Trek 200 nettoschuld af en deel de resterende 800 door 40 aandelen voor **20 per aandeel**.
 

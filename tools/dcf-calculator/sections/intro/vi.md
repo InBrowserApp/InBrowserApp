@@ -6,7 +6,7 @@ Dùng cùng một loại tiền tệ và đơn vị. Nếu dòng tiền và nợ
 
 ## Hai giai đoạn kết hợp như thế nào
 
-Dòng tiền mỗi năm dự báo tăng từ năm trước đó. Chiết khấu dòng tiền cuối mỗi năm bằng cách chia cho `(1 + WACC)^year`. Với những năm sau, nhân dòng tiền dự báo cuối cùng với `1 + g` rồi chia cho `WACC − g`, trong đó g là tỷ lệ tăng trưởng vĩnh viễn. Kết quả là giá trị cuối kỳ tại cuối giai đoạn dự báo. Chiết khấu giá trị này về hiện tại trước khi cộng vào giá trị hiện tại của các dòng tiền dự báo.
+Áp dụng tốc độ tăng trưởng hằng năm cho FCFF của năm trước. Nếu giảm 5%, dòng tiền năm đầu tiên sẽ giảm từ 100 xuống 95. Chiết khấu dòng tiền cuối mỗi năm bằng cách chia cho `(1 + WACC)^year`. Với những năm sau, nhân dòng tiền dự báo cuối cùng với `1 + g` rồi chia cho `WACC − g`, trong đó g là tỷ lệ tăng trưởng vĩnh viễn. Kết quả là giá trị cuối kỳ tại cuối giai đoạn dự báo. Chiết khấu giá trị này về hiện tại trước khi cộng vào giá trị hiện tại của các dòng tiền dự báo.
 
 Ví dụ, với FCFF hằng năm là 100, tăng trưởng bằng không và tỷ lệ chiết khấu 10%, năm năm đầu có giá trị hiện tại là 379,08. Các năm còn lại đóng góp 620,92. Giá trị doanh nghiệp là 1.000. Trừ nợ ròng 200 và chia 800 còn lại cho 40 cổ phiếu để được **20 mỗi cổ phiếu**.
 
