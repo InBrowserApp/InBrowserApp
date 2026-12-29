@@ -1,4 +1,4 @@
 {
   "name": "Calculateur de travail et de puissance",
-  "description": "Calculez le travail mécanique en joules à partir de la force, du déplacement et de l’angle. Saisissez la durée pour obtenir la puissance moyenne et voir quand le travail est négatif."
+  "description": "Calculez en joules le travail d’une force constante à partir de la force, du déplacement et de l’angle. Indiquez la durée pour obtenir la puissance moyenne en watts."
 }

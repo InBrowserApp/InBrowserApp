@@ -20,7 +20,7 @@ export function calculate(
   lang: string
 ) {
   const errors: Partial<
-    Record<Field, "nonnegative" | "angleError" | "positive" | "limit">
+    Record<Field, "nonnegative" | "angleError" | "positive" | "limit" | "limit">
   > = {}
   const values: Partial<Record<Field, Decimal>> = {}
   for (const key of fields) {
@@ -81,12 +81,13 @@ export function calculate(
 }
 
 export function format(value: Decimal, lang: string) {
-  const scientific = !value.isZero() && (value.e < -5 || value.e >= 9)
+  const rounded = value.toSignificantDigits(9)
+  const scientific = rounded.e < -5 || rounded.e >= 9
   const [mantissa, exponent] = (
-    scientific ? value.toExponential(8) : value.toFixed()
+    scientific ? rounded.toExponential() : rounded.toFixed()
   ).split("e")
   return (
-    Number(mantissa).toLocaleString(lang, {
+    (Number(mantissa) || 0).toLocaleString(lang, {
       useGrouping: false,
       maximumSignificantDigits: 9,
     }) + (exponent ? "e" + exponent : "")

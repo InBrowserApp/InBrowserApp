@@ -35,6 +35,14 @@ test("converts pound-force, feet, minutes and localized decimals", () => {
   expect(format(solve("180", "1e210", "2e210").work, "en")).toBe("-2e+420")
 })
 
+test("rounds the decimal once before formatting and selecting notation", () => {
+  expect(format(solve("0", "1.23456789499999999", "1").work, "en")).toBe(
+    "1.23456789"
+  )
+  expect(format(solve("0", "999999999.9", "1").work, "en")).toBe("1e+9")
+  expect(format(solve("180", "0").work, "en")).toBe("0")
+})
+
 test("rejects invalid inputs and distinguishes optional time from zero", () => {
   expect(
     calculate(

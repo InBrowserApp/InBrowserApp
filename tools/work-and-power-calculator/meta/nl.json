@@ -1,4 +1,4 @@
 {
   "name": "Arbeid en vermogen berekenen",
-  "description": "Bereken mechanische arbeid uit kracht, verplaatsing en hoek en het gemiddelde vermogen uit de tijd."
+  "description": "Bereken de arbeid van een constante kracht in joule uit de kracht, verplaatsing en hoek. Vul de verstreken tijd in voor het gemiddelde vermogen in watt."
 }

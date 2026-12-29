@@ -1,4 +1,4 @@
 {
   "name": "Kalkylator för arbete och effekt",
-  "description": "Beräkna mekaniskt arbete från kraft, förflyttning och vinkel samt medeleffekt från tiden."
+  "description": "Beräkna arbetet som en konstant kraft utför i joule utifrån kraft, förflyttning och vinkel. Ange tiden för att få medeleffekten i watt."
 }

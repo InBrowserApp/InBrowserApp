@@ -1,4 +1,4 @@
 {
   "name": "Calcolatore di lavoro e potenza",
-  "description": "Calcola il lavoro meccanico in joule da forza, spostamento e angolo. Inserisci il tempo per trovare la potenza media e vedere quando il lavoro è negativo."
+  "description": "Calcola in joule il lavoro di una forza costante a partire da forza, spostamento e angolo. Inserisci il tempo per ottenere la potenza media in watt."
 }
