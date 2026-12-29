@@ -54,3 +54,14 @@ it("clears stale results during fractional input and flags zero on blur", () => 
   edit(m.mass, "0.5")
   screen.getByText("20 rad/s")
 })
+
+it("keeps pasted digits in reading order and stays empty on double clear", () => {
+  render(<Calculator lang="en" messages={m} />)
+  edit(m.mass, "\u202e20\u202c")
+  expect(screen.getByLabelText<HTMLInputElement>(m.mass).value).toBe("20")
+  const clear = button(m.clear)
+  fireEvent.click(clear, { detail: 1 })
+  fireEvent.click(clear, { detail: 2 })
+  expect(screen.getByLabelText<HTMLInputElement>(m.mass).value).toBe("")
+  expect(button(m.copy).disabled).toBe(true)
+})

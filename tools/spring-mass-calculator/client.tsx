@@ -84,7 +84,8 @@ export default function SpringMassCalculator({
               size="sm"
               variant="ghost"
               className="h-auto min-h-10 max-w-full whitespace-normal"
-              onClick={() => {
+              onClick={(event) => {
+                if (event.detail > 1) return
                 const next = { ...input },
                   newUnits = { ...selected }
                 for (const key of fields) {
@@ -144,7 +145,12 @@ export default function SpringMassCalculator({
                   "unit" +
                   (errors.includes(k) ? " " + id + "error" : "")
                 }
-                onChange={(e) => setInput({ ...input, [k]: e.target.value })}
+                onChange={(e) =>
+                  setInput({
+                    ...input,
+                    [k]: e.target.value.replace(/\p{Bidi_Control}/gu, ""),
+                  })
+                }
                 onFocus={() => setEditing(k)}
                 onBlur={() => setEditing(undefined)}
               />
@@ -209,6 +215,7 @@ export default function SpringMassCalculator({
         </div>
         <ToolCopyButton
           key={copy}
+          disabled={!ready}
           value={copy}
           className="h-auto min-h-10 max-w-full justify-self-start whitespace-normal"
           copyLabel={m.copy}
