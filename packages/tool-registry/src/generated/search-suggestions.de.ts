@@ -7838,6 +7838,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wall-stud-calculator",
   },
   {
+    category: "science",
+    name: "U-Wert-Rechner für Außenwände",
+    slug: "wall-u-value-calculator",
+  },
+  {
     category: "math",
     name: "Tapetenrechner",
     slug: "wallpaper-calculator",

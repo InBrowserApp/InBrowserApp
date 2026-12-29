@@ -1,0 +1,21 @@
+{
+  "layers": "Väggskikt",
+  "layer": "Skikt {n}",
+  "thickness": "Tjocklek",
+  "conductivity": "Värmelednings\u00adförmåga λ",
+  "tooLong": "Använd högst 24 tecken.",
+  "positive": "Ange ett tal över 0 utan att gruppera siffrorna.",
+  "add": "Lägg till skikt",
+  "remove": "Ta bort skikt {n}",
+  "clear": "Rensa",
+  "example": "Ladda exempel",
+  "u": "Väggens U-värde",
+  "total": "Totalt värmemotstånd",
+  "inside": "Invändig yta",
+  "outside": "Utvändig yta",
+  "hint": "För sammanhängande skikt i en vertikal yttervägg. Ytmotstånden räknas med en gång. Köldbryggor och luftspalter ingår inte.",
+  "empty": "Ange tjocklek och värmeledningsförmåga för varje skikt för att se väggens totalvärde.",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

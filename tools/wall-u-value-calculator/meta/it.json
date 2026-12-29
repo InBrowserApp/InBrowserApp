@@ -1,0 +1,4 @@
+{
+  "name": "Calcolo della trasmittanza termica di una parete esterna",
+  "description": "Calcola la trasmittanza termica e la resistenza totale di una parete esterna. Inserisci spessori in mm e conducibilità per confrontare gli isolanti."
+}

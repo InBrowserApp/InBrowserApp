@@ -7838,6 +7838,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wall-stud-calculator",
   },
   {
+    category: "science",
+    name: "U-verdikalkulator for yttervegg",
+    slug: "wall-u-value-calculator",
+  },
+  {
     category: "math",
     name: "Tapetkalkulator",
     slug: "wallpaper-calculator",

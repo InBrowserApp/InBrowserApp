@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator współczynnika U ściany",
+  "description": "Oblicz współczynnik przenikania ciepła U i całkowity opór cieplny ściany na podstawie grubości i przewodności cieplnej warstw. Porównaj grubości izolacji i sprawdź opór R każdej warstwy."
+}

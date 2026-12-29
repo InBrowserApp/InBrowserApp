@@ -1574,6 +1574,7 @@
     "@tool/waist-to-height-ratio-calculator": "workspace:*",
     "@tool/wall-paneling-calculator": "workspace:*",
     "@tool/wall-stud-calculator": "workspace:*",
+    "@tool/wall-u-value-calculator": "workspace:*",
     "@tool/wallpaper-calculator": "workspace:*",
     "@tool/warc-viewer": "workspace:*",
     "@tool/water-boiling-point-calculator": "workspace:*",

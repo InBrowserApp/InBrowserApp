@@ -7838,6 +7838,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wall-stud-calculator",
   },
   {
+    category: "science",
+    name: "Calculadora de transmitância térmica de paredes externas",
+    slug: "wall-u-value-calculator",
+  },
+  {
     category: "math",
     name: "Calculadora de papel de parede",
     slug: "wallpaper-calculator",

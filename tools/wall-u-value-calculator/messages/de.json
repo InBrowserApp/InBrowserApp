@@ -1,0 +1,21 @@
+{
+  "layers": "Wandaufbau",
+  "layer": "Schicht {n}",
+  "thickness": "Dicke",
+  "conductivity": "Wärmeleitfähigkeit λ",
+  "tooLong": "Verwende höchstens 24 Zeichen.",
+  "positive": "Gib eine Zahl über 0 ohne Trennzeichen für Tausender ein.",
+  "add": "Schicht hinzufügen",
+  "remove": "Schicht {n} entfernen",
+  "clear": "Leeren",
+  "example": "Beispiel laden",
+  "u": "U-Wert der Außenwand",
+  "total": "Wärmedurchgangswiderstand",
+  "inside": "Übergangswiderstand innen",
+  "outside": "Übergangswiderstand außen",
+  "hint": "Für senkrechte Außenwände mit durchgehenden Schichten und waagerechtem Wärmestrom.",
+  "empty": "Gib für jede Schicht Dicke und Wärmeleitfähigkeit ein.",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

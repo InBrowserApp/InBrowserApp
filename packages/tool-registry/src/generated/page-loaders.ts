@@ -2040,6 +2040,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "wall-paneling-calculator": () =>
     import("@tool/wall-paneling-calculator/page"),
   "wall-stud-calculator": () => import("@tool/wall-stud-calculator/page"),
+  "wall-u-value-calculator": () => import("@tool/wall-u-value-calculator/page"),
   "wallpaper-calculator": () => import("@tool/wallpaper-calculator/page"),
   "warc-viewer": () => import("@tool/warc-viewer/page"),
   "water-boiling-point-calculator": () =>

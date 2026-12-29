@@ -7838,6 +7838,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wall-stud-calculator",
   },
   {
+    category: "science",
+    name: "U-waarde van een buitenmuur berekenen",
+    slug: "wall-u-value-calculator",
+  },
+  {
     category: "math",
     name: "Behangcalculator",
     slug: "wallpaper-calculator",

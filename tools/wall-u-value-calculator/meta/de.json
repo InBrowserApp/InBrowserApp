@@ -1,0 +1,4 @@
+{
+  "name": "U-Wert-Rechner für Außenwände",
+  "description": "Berechne U-Wert und Gesamtwärmewiderstand einer Außenwand. Gib Schichtdicken in mm und Wärmeleitfähigkeiten ein und vergleiche Dämmstärken."
+}

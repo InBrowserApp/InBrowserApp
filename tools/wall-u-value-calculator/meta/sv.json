@@ -1,0 +1,4 @@
+{
+  "name": "U-värdeskalkylator för vägg",
+  "description": "Beräkna väggens U-värde och totala värmemotstånd utifrån skiktens tjocklek och värmeledningsförmåga. Jämför isoleringstjocklekar och se varje skikts R-värde."
+}

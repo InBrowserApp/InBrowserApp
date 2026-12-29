@@ -7838,6 +7838,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wall-stud-calculator",
   },
   {
+    category: "science",
+    name: "外壁の熱貫流率（U値）計算ツール",
+    slug: "wall-u-value-calculator",
+  },
+  {
     category: "math",
     name: "壁紙必要量計算機",
     slug: "wallpaper-calculator",

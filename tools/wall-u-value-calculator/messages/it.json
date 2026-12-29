@@ -1,0 +1,21 @@
+{
+  "layers": "Strati della parete",
+  "layer": "Strato {n}",
+  "thickness": "Spessore",
+  "conductivity": "Conducibilità termica λ",
+  "tooLong": "Usa al massimo 24 caratteri.",
+  "positive": "Inserisci un numero maggiore di zero senza separatori delle migliaia.",
+  "add": "Aggiungi strato",
+  "remove": "Rimuovi strato {n}",
+  "clear": "Cancella",
+  "example": "Carica esempio",
+  "u": "Trasmittanza della parete (U)",
+  "total": "Resistenza termica totale",
+  "inside": "Superficie interna",
+  "outside": "Superficie esterna",
+  "hint": "Per pareti esterne verticali con strati continui e flusso termico orizzontale.",
+  "empty": "Indica spessore e conducibilità di ogni strato.",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

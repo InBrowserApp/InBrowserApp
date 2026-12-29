@@ -1,0 +1,21 @@
+{
+  "layers": "Duvar katmanları",
+  "layer": "Katman {n}",
+  "thickness": "Kalınlık",
+  "conductivity": "Isıl iletkenlik λ",
+  "tooLong": "En fazla 24 karakter kullanın.",
+  "positive": "Binlik ayırıcı kullanmadan sıfırdan büyük bir sayı girin.",
+  "add": "Katman ekle",
+  "remove": "{n}. katmanı kaldır",
+  "clear": "Temizle",
+  "example": "Örneği yükle",
+  "u": "Duvar U değeri",
+  "total": "Toplam ısıl direnç",
+  "inside": "İç yüzey",
+  "outside": "Dış yüzey",
+  "hint": "Düşey dış duvardaki kesintisiz katmanlar içindir. Yüzey dirençleri bir kez eklenir. Isı köprüleri ve hava boşlukları hesaba katılmaz.",
+  "empty": "Duvarın toplamını görmek için her katmanın kalınlığını ve iletkenliğini girin.",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

@@ -1,0 +1,21 @@
+{
+  "layers": "Muurlagen",
+  "layer": "Laag {n}",
+  "thickness": "Dikte",
+  "conductivity": "Warmtegeleidings\u00adcoëfficiënt λ",
+  "tooLong": "Gebruik maximaal 24 tekens.",
+  "positive": "Vul een getal boven 0 in zonder de cijfers te groeperen.",
+  "add": "Laag toevoegen",
+  "remove": "Laag {n} verwijderen",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "u": "U-waarde van de muur",
+  "total": "Totale warmteweerstand",
+  "inside": "Overgangsweerstand binnen",
+  "outside": "Overgangsweerstand buiten",
+  "hint": "Voor doorlopende lagen in een verticale buitenmuur. Oppervlakteweerstanden worden eenmaal meegerekend. Koudebruggen en luchtspouwen zijn uitgesloten.",
+  "empty": "Vul voor elke laag de dikte en de warmtegeleidingscoëfficiënt in.",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

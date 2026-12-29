@@ -1,0 +1,21 @@
+{
+  "layers": "Vegglag",
+  "layer": "Lag {n}",
+  "thickness": "Tykkelse",
+  "conductivity": "Varmeledningsevne λ",
+  "tooLong": "Bruk maksimalt 24 tegn.",
+  "positive": "Skriv inn et tall større enn null uten tusenskilletegn.",
+  "add": "Legg til lag",
+  "remove": "Fjern lag {n}",
+  "clear": "Tøm",
+  "example": "Last inn eksempel",
+  "u": "Veggens U-verdi",
+  "total": "Samlet varmemotstand",
+  "inside": "Innvendig overflate",
+  "outside": "Utvendig overflate",
+  "hint": "For sammenhengende lag i en vertikal yttervegg. Overflatemotstandene tas med én gang. Kuldebroer og luftspalter er ikke med.",
+  "empty": "Skriv inn tykkelse og varmeledningsevne for hvert lag for å se totalen for veggen.",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

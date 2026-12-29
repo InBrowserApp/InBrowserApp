@@ -1,0 +1,21 @@
+{
+  "layers": "Lapisan dinding",
+  "layer": "Lapisan {n}",
+  "thickness": "Ketebalan",
+  "conductivity": "Konduktivitas termal λ",
+  "tooLong": "Gunakan maksimal 24 karakter.",
+  "positive": "Masukkan angka lebih dari nol tanpa pemisah ribuan.",
+  "add": "Tambah lapisan",
+  "remove": "Hapus lapisan {n}",
+  "clear": "Bersihkan",
+  "example": "Muat contoh",
+  "u": "Nilai U dinding",
+  "total": "Hambatan termal total",
+  "inside": "Permukaan dalam",
+  "outside": "Permukaan luar",
+  "hint": "Untuk dinding luar vertikal dengan lapisan kontinu dan aliran panas horizontal.",
+  "empty": "Masukkan ketebalan dan konduktivitas setiap lapisan untuk melihat total dinding.",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

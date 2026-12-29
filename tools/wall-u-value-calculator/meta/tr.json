@@ -1,0 +1,4 @@
+{
+  "name": "Duvar U Değeri Hesaplayıcı",
+  "description": "Katman kalınlıklarından ve ısıl iletkenliklerinden duvarın U değerini ve toplam ısıl direncini hesaplayın. Yalıtım kalınlıklarını karşılaştırın ve her katmanın R değerini görün."
+}

@@ -1,0 +1,21 @@
+{
+  "layers": "Capas del muro",
+  "layer": "Capa {n}",
+  "thickness": "Espesor",
+  "conductivity": "Conductividad térmica λ",
+  "tooLong": "Usa un máximo de 24 caracteres.",
+  "positive": "Introduce un número mayor que cero sin separadores de miles.",
+  "add": "Añadir capa",
+  "remove": "Eliminar capa {n}",
+  "clear": "Borrar",
+  "example": "Cargar ejemplo",
+  "u": "Transmitancia del muro (U)",
+  "total": "Resistencia térmica total",
+  "inside": "Superficie interior",
+  "outside": "Superficie exterior",
+  "hint": "Para muros exteriores verticales con capas continuas y flujo de calor horizontal.",
+  "empty": "Indica el espesor y la conductividad de cada capa.",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

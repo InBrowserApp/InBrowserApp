@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Nilai U Dinding",
+  "description": "Hitung nilai U dan hambatan termal total dinding dari ketebalan dan konduktivitas termal tiap lapisan. Bandingkan ketebalan insulasi dan lihat nilai R tiap lapisan."
+}

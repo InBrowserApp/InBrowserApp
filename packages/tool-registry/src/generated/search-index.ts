@@ -204573,6 +204573,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "wall-u-value-calculator",
+    category: "science",
+    secondaryCategories: ["math"],
+    icon: "layers",
+    tags: [
+      "wall U-value",
+      "thermal transmittance",
+      "thermal resistance",
+      "R-value",
+      "insulation thickness",
+      "thermal conductivity",
+      "building physics",
+      "lambda",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة معامل انتقال الحرارة للجدار",
+        description:
+          "احسب معامل انتقال الحرارة U والمقاومة الحرارية الكلية للجدار من سمك الطبقات وموصليتها الحرارية. قارن سماكات العزل واعرف قيمة R لكل طبقة.",
+      },
+      de: {
+        name: "U-Wert-Rechner für Außenwände",
+        description:
+          "Berechne U-Wert und Gesamtwärmewiderstand einer Außenwand. Gib Schichtdicken in mm und Wärmeleitfähigkeiten ein und vergleiche Dämmstärken.",
+      },
+      en: {
+        name: "Wall U-Value Calculator",
+        description:
+          "Calculate the U-value and total thermal resistance of an external wall. Enter layer thicknesses in mm and thermal conductivities to compare insulation choices.",
+      },
+      es: {
+        name: "Calculadora de transmitancia térmica de muros exteriores",
+        description:
+          "Calcula la transmitancia térmica y la resistencia total de un muro exterior. Introduce espesores en mm y conductividades para comparar distintos aislamientos.",
+      },
+      fr: {
+        name: "Calcul du coefficient U d’un mur extérieur",
+        description:
+          "Calculez le coefficient U et la résistance thermique totale d’un mur extérieur. Saisissez les épaisseurs en mm et les conductivités pour comparer les isolants.",
+      },
+      he: {
+        name: "מחשבון מקדם מעבר חום לקיר",
+        description:
+          "חשבו את מקדם מעבר החום U ואת ההתנגדות התרמית הכוללת של קיר לפי עובי השכבות והמוליכות התרמית שלהן. השוו עוביי בידוד וראו את ערך R של כל שכבה.",
+      },
+      hi: {
+        name: "दीवार U-वैल्यू कैलकुलेटर",
+        description:
+          "परतों की मोटाई और ऊष्मीय चालकता से दीवार की U-वैल्यू और कुल ऊष्मीय प्रतिरोध निकालें। इन्सुलेशन की मोटाई की तुलना करें और हर परत की R-वैल्यू देखें।",
+      },
+      id: {
+        name: "Kalkulator Nilai U Dinding",
+        description:
+          "Hitung nilai U dan hambatan termal total dinding dari ketebalan dan konduktivitas termal tiap lapisan. Bandingkan ketebalan insulasi dan lihat nilai R tiap lapisan.",
+      },
+      it: {
+        name: "Calcolo della trasmittanza termica di una parete esterna",
+        description:
+          "Calcola la trasmittanza termica e la resistenza totale di una parete esterna. Inserisci spessori in mm e conducibilità per confrontare gli isolanti.",
+      },
+      ja: {
+        name: "外壁の熱貫流率（U値）計算ツール",
+        description:
+          "外壁を構成する各層の厚さと熱伝導率から、熱貫流率（U値）と各層の熱抵抗を計算します。断熱材の厚さを変えて、壁全体の断熱性能を比較できます。",
+      },
+      ko: {
+        name: "외벽 열관류율 계산기",
+        description:
+          "외벽을 구성하는 각 층의 두께와 열전도율로 열관류율(U값)과 총 열저항을 계산합니다. 단열재 두께를 바꿔 외벽의 단열 성능을 비교해 보세요.",
+      },
+      ms: {
+        name: "Kalkulator Nilai U Dinding",
+        description:
+          "Kira nilai U dan jumlah rintangan haba dinding daripada ketebalan dan kekonduksian haba lapisan. Bandingkan ketebalan penebat dan lihat nilai R setiap lapisan.",
+      },
+      nl: {
+        name: "U-waarde van een buitenmuur berekenen",
+        description:
+          "Bereken de U-waarde en totale warmteweerstand van een muur op basis van de laagdikte en warmtegeleidingscoëfficiënt. Vergelijk isolatiediktes en bekijk de R-waarde van elke laag.",
+      },
+      no: {
+        name: "U-verdikalkulator for yttervegg",
+        description:
+          "Beregn veggens U-verdi og samlede varmemotstand ut fra lagenes tykkelse og varmeledningsevne. Sammenlign isolasjonstykkelser og se R-verdien for hvert lag.",
+      },
+      pl: {
+        name: "Kalkulator współczynnika U ściany",
+        description:
+          "Oblicz współczynnik przenikania ciepła U i całkowity opór cieplny ściany na podstawie grubości i przewodności cieplnej warstw. Porównaj grubości izolacji i sprawdź opór R każdej warstwy.",
+      },
+      pt: {
+        name: "Calculadora de transmitância térmica de paredes externas",
+        description:
+          "Calcule a transmitância térmica e a resistência total de uma parede externa. Informe espessuras em mm e condutividades para comparar opções de isolamento.",
+      },
+      ru: {
+        name: "Калькулятор коэффициента теплопередачи стены",
+        description:
+          "Рассчитайте коэффициент теплопередачи U и общее термическое сопротивление стены по толщине и теплопроводности слоёв. Сравните толщину утеплителя и узнайте сопротивление R каждого слоя.",
+      },
+      sv: {
+        name: "U-värdeskalkylator för vägg",
+        description:
+          "Beräkna väggens U-värde och totala värmemotstånd utifrån skiktens tjocklek och värmeledningsförmåga. Jämför isoleringstjocklekar och se varje skikts R-värde.",
+      },
+      th: {
+        name: "เครื่องคำนวณค่า U ของผนัง",
+        description:
+          "คำนวณค่า U และความต้านทานความร้อนรวมของผนังจากความหนาและค่าการนำความร้อนของแต่ละชั้น เปรียบเทียบความหนาฉนวนและดูค่า R ของแต่ละชั้น",
+      },
+      tr: {
+        name: "Duvar U Değeri Hesaplayıcı",
+        description:
+          "Katman kalınlıklarından ve ısıl iletkenliklerinden duvarın U değerini ve toplam ısıl direncini hesaplayın. Yalıtım kalınlıklarını karşılaştırın ve her katmanın R değerini görün.",
+      },
+      vi: {
+        name: "Máy tính hệ số truyền nhiệt U của tường",
+        description:
+          "Tính hệ số U và tổng nhiệt trở của tường từ độ dày và hệ số dẫn nhiệt từng lớp. So sánh độ dày cách nhiệt và xem giá trị R của từng lớp.",
+      },
+      "zh-CN": {
+        name: "墙体传热系数计算器",
+        description:
+          "逐层输入外墙材料的厚度和导热系数，计算各层热阻、总热阻和传热系数（U 值）。调整保温层厚度，比较不同方案的传热效果。",
+      },
+      "zh-TW": {
+        name: "牆體熱傳透率計算機",
+        description:
+          "逐層輸入外牆材料的厚度與熱傳導率，計算各層熱阻、總熱阻與熱傳透率（U 值）。調整隔熱層厚度，比較不同方案的隔熱效果。",
+      },
+    },
+  },
+  {
     slug: "wallpaper-calculator",
     category: "math",
     secondaryCategories: ["3d-cad"],

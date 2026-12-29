@@ -1,0 +1,21 @@
+{
+  "layers": "Lapisan dinding",
+  "layer": "Lapisan {n}",
+  "thickness": "Ketebalan",
+  "conductivity": "Kekonduksian haba λ",
+  "tooLong": "Gunakan maksimum 24 aksara.",
+  "positive": "Masukkan nombor lebih besar daripada sifar tanpa pemisah ribu.",
+  "add": "Tambah lapisan",
+  "remove": "Buang lapisan {n}",
+  "clear": "Kosongkan",
+  "example": "Muatkan contoh",
+  "u": "Nilai U dinding",
+  "total": "Jumlah rintangan haba",
+  "inside": "Permukaan dalam",
+  "outside": "Permukaan luar",
+  "hint": "Untuk lapisan berterusan dalam dinding luar menegak. Rintangan permukaan disertakan sekali. Jambatan haba dan ruang udara tidak disertakan.",
+  "empty": "Masukkan ketebalan dan kekonduksian setiap lapisan untuk melihat jumlah dinding.",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}
