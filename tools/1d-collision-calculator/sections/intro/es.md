@@ -1,19 +1,19 @@
-## Cómo introducir las dos velocidades
+## Cómo introducir las velocidades
 
-La calculadora considera dos objetos sobre una recta y desprecia el impulso externo durante el contacto. Coloca el objeto 1 a la izquierda y el 2 a la derecha. Introduce las masas en kilogramos y las velocidades en metros por segundo. Usa 0 para el reposo.
+Usa dos cuerpos sobre una recta con impulso externo despreciable durante el contacto. Sitúa el cuerpo 1 a la izquierda y el 2 a la derecha. Introduce las masas en kg y las velocidades en m/s. Para el reposo, escribe 0.
 
-Para un choque frontal prueba `u₁ = 3` y `u₂ = −2`. Para un alcance, `u₁ = 5` y `u₂ = 2`. En ambos casos el objeto izquierdo se acerca porque `u₁ > u₂`. Una velocidad final negativa indica movimiento hacia la izquierda.
+Prueba `u₁ = 3` y `u₂ = −2` para un choque frontal o `u₁ = 5` y `u₂ = 2` para un choque por alcance. En ambos casos `u₁ > u₂` y la distancia disminuye. Una velocidad final negativa indica movimiento hacia la izquierda.
 
-## Colisiones elásticas e inelásticas
+## Choques elásticos e inelásticos
 
-La cantidad de movimiento total `p = m₁u₁ + m₂u₂` se conserva. El coeficiente de restitución e relaciona la rapidez relativa de separación con la de aproximación. Las velocidades finales cumplen `v₂ − v₁ = e(u₁ − u₂)`.
+El momento lineal total `p = m₁u₁ + m₂u₂` se conserva. El coeficiente de restitución e divide la rapidez relativa de separación entre la de acercamiento. Las velocidades finales cumplen `v₂ − v₁ = e(u₁ − u₂)`.
 
-- **Elástica** (`e = 1`): se conserva la energía cinética total. Masas iguales intercambian velocidades.
-- **Perfectamente inelástica** (`e = 0`): ambos objetos se mueven juntos a `p / (m₁ + m₂)`.
-- **Personalizada**: permite un rebote parcial. Con `e = 0,5`, la rapidez de separación es la mitad de la de aproximación. Esto no significa que se pierda la mitad de la energía.
+- **Elástico** (`e = 1`) Se conserva la energía cinética total. Si las masas son iguales, intercambian velocidades.
+- **Perfectamente inelástico** (`e = 0`) Los cuerpos quedan unidos y su velocidad común es `p / (m₁ + m₂)`.
+- **Definir coeficiente** Con `e = 0,5`, la rapidez de separación es la mitad de la de acercamiento. Esto no implica perder la mitad de la energía.
 
 ## Ejemplo con dos carritos
 
-Un carrito de 2 kg que se mueve a la derecha a 3 m/s choca con otro de 1 kg en reposo. Su cantidad de movimiento total es 6 kg·m/s. En una colisión elástica salen a 1 m/s y 4 m/s. Si quedan unidos, ambos se mueven a 2 m/s. La energía cinética total baja de 9 J a 6 J, una pérdida de **3 J**.
+Un carrito de 2 kg avanza a 3 m/s hacia la derecha y choca con otro de 1 kg en reposo. El momento total es 6 kg·m/s. Tras un choque elástico salen a 1 m/s y 4 m/s. Si quedan unidos, ambos avanzan a 2 m/s. La energía cinética baja de 9 J a 6 J, una pérdida de **3 J**.
 
-La energía cinética perdida puede transformarse en calor, sonido o deformación. Comprueba cada carrito con la [calculadora de energía cinética](../kinetic-energy-calculator/) o usa la [calculadora de impulso y cantidad de movimiento](../impulse-and-momentum-calculator/) para hallar el cambio de cantidad de movimiento de uno de ellos.
+La energía perdida puede transformarse en calor, sonido o deformación. Comprueba cada carrito con la [calculadora de energía cinética](../kinetic-energy-calculator/) o calcula su cambio de momento con la [calculadora de impulso y momento lineal](../impulse-and-momentum-calculator/).

@@ -1,19 +1,19 @@
 ## De twee snelheden invoeren
 
-Gebruik de calculator voor twee voorwerpen op één lijn met verwaarloosbare externe impuls tijdens contact. Plaats voorwerp 1 links en 2 rechts. Voer massa in kilogram en snelheid in meter per seconde in. Gebruik 0 voor een stilstaand voorwerp.
+De voorwerpen bewegen langs één lijn en de uitwendige stoot tijdens het contact is verwaarloosbaar. Plaats voorwerp 1 links en 2 rechts. Geef massa’s op in kg en snelheden in m/s. Vul bij stilstand 0 in.
 
-Probeer voor een frontale botsing `u₁ = 3` en `u₂ = −2`. Probeer voor inhalen `u₁ = 5` en `u₂ = 2`. In beide gevallen haalt het linker voorwerp in omdat `u₁ > u₂`. Een negatieve eindsnelheid betekent beweging naar links.
+Probeer `u₁ = 3` en `u₂ = −2` voor een frontale botsing of `u₁ = 5` en `u₂ = 2` voor een aanrijding van achteren. In beide gevallen geldt `u₁ > u₂` en neemt de afstand af. Een negatieve eindsnelheid betekent beweging naar links.
 
-## Elastische en inelastische botsingen
+## Elastische en onelastische botsingen
 
-De totale impuls `p = m₁u₁ + m₂u₂` blijft constant. Restitutiecoëfficiënt e relateert de relatieve snelheid na contact aan de naderingssnelheid ervoor. De eindsnelheden voldoen aan `v₂ − v₁ = e(u₁ − u₂)`.
+De totale impuls `p = m₁u₁ + m₂u₂` blijft behouden. De restitutiecoëfficiënt e is de verhouding tussen de relatieve snelheid waarmee de voorwerpen uit elkaar gaan en die waarmee ze elkaar naderen. Voor de eindsnelheden geldt `v₂ − v₁ = e(u₁ − u₂)`.
 
-- **Elastisch** (`e = 1`) behoudt de totale kinetische energie. Gelijke massa’s wisselen snelheden uit.
-- **Volledig inelastisch** (`e = 0`) betekent dat beide voorwerpen samen bewegen met `p / (m₁ + m₂)`.
-- **Eigen waarde** modelleert gedeeltelijk terugveren. Bij `e = 0,5` is de scheidingssnelheid de helft van de naderingssnelheid. Dat betekent niet dat de helft van de energie verloren gaat.
+- **Elastisch** (`e = 1`) De totale kinetische energie blijft behouden. Bij gelijke massa’s wisselen de voorwerpen van snelheid.
+- **Volkomen onelastisch** (`e = 0`) De voorwerpen blijven aan elkaar vastzitten met gezamenlijke snelheid `p / (m₁ + m₂)`.
+- **Eigen coëfficiënt** Bij `e = 0,5` gaan de voorwerpen half zo snel uit elkaar als ze elkaar naderden. Dat betekent niet dat de helft van de energie verloren gaat.
 
 ## Voorbeeld met twee karretjes
 
-Een karretje van 2 kg rijdt met 3 m/s naar rechts tegen een stilstaand karretje van 1 kg. De totale impuls is 6 kg·m/s. Bij een elastische botsing vertrekken ze met 1 m/s en 4 m/s. Als ze samen blijven, bewegen beide met 2 m/s. De totale kinetische energie daalt van 9 J naar 6 J, een verlies van **3 J**.
+Een karretje van 2 kg rijdt met 3 m/s naar rechts en botst tegen een stilstaand karretje van 1 kg. De totale impuls is 6 kg·m/s. Na een elastische botsing rijden ze met 1 m/s en 4 m/s. Blijven ze aan elkaar vastzitten, dan rijden beide met 2 m/s. De kinetische energie daalt van 9 J naar 6 J, een verlies van **3 J**.
 
-De verloren kinetische energie kan warmte, geluid of vervorming worden. Controleer elk karretje met de [calculator voor kinetische energie](../kinetic-energy-calculator/) of bereken de impulsverandering met de [impulscalculator](../impulse-and-momentum-calculator/).
+De energie kan overgaan in warmte, geluid of vervorming. Controleer elk karretje met de [calculator voor kinetische energie](../kinetic-energy-calculator/) of bepaal de impulsverandering met de [calculator voor stoot en impuls](../impulse-and-momentum-calculator/).

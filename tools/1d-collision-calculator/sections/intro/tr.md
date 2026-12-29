@@ -1,19 +1,19 @@
-## İki hız nasıl girilir?
+## İki cismin hızını girme
 
-Hesaplayıcı, tek doğru üzerinde hareket eden ve temas sırasında dış itmenin ihmal edildiği iki cisim içindir. 1. cismi sola, 2. cismi sağa yerleştirin. Kütleleri kilogram, hızları metre/saniye cinsinden girin. 0 durma anlamına gelir.
+Cisimler aynı doğru üzerinde hareket etmeli ve temas sırasında dış kuvvetlerin itmesi ihmal edilebilmelidir. 1. cismi sola, 2. cismi sağa yerleştirin. Kütleleri kg, hızları m/s cinsinden girin. Duran cisim için 0 yazın.
 
-Kafa kafaya çarpışma için `u₁ = 3` ve `u₂ = −2`, arkadan yetişme için `u₁ = 5` ve `u₂ = 2` deneyin. Her iki durumda soldaki cisim yaklaşır çünkü `u₁ > u₂`. Negatif son hız sola hareket demektir.
+Karşılıklı çarpışma için `u₁ = 3` ve `u₂ = −2`, arkadan çarpma için `u₁ = 5` ve `u₂ = 2` değerlerini deneyin. Her iki durumda da `u₁ > u₂` olduğu için aradaki mesafe azalır. Negatif son hız sola hareketi gösterir.
 
 ## Esnek ve esnek olmayan çarpışmalar
 
-Toplam momentum `p = m₁u₁ + m₂u₂` korunur. Geri verme katsayısı e, temas sonrası bağıl ayrılma hızını temas öncesi yaklaşma hızına oranlar. Son hızlar `v₂ − v₁ = e(u₁ − u₂)` bağıntısını sağlar.
+Toplam momentum `p = m₁u₁ + m₂u₂` korunur. Geri verme katsayısı e, çarpışma sonrası uzaklaşma süratinin çarpışma öncesi yaklaşma süratine oranıdır. Son hızlar `v₂ − v₁ = e(u₁ − u₂)` eşitliğini sağlar.
 
-- **Esnek** (`e = 1`): Toplam kinetik enerji korunur. Eşit kütleler hızlarını değiş tokuş eder.
-- **Tam esnek olmayan** (`e = 0`): İki cisim birlikte `p / (m₁ + m₂)` hızıyla hareket eder.
-- **Özel**: Kısmi geri sıçramayı modeller. `e = 0,5` için ayrılma hızı yaklaşma hızının yarısıdır. Bu, enerjinin yarısının kaybolduğu anlamına gelmez.
+- **Esnek** (`e = 1`) Toplam kinetik enerji korunur. Kütleler eşitse cisimler hızlarını değiş tokuş eder.
+- **Tam esnek olmayan** (`e = 0`) Cisimler birbirine yapışır ve ortak hızları `p / (m₁ + m₂)` olur.
+- **Katsayıyı belirle** `e = 0,5` olduğunda uzaklaşma sürati yaklaşma süratinin yarısıdır. Bu, enerjinin yarısının kaybolduğu anlamına gelmez.
 
 ## İki araba örneği
 
-Sağa 3 m/s hızla giden 2 kg’lık bir araba, duran 1 kg’lık arabaya çarpar. Toplam momentum 6 kg·m/s’dir. Esnek çarpışmada sırasıyla 1 m/s ve 4 m/s hızlarla ayrılırlar. Birleşirlerse ikisi de 2 m/s ile hareket eder. Toplam kinetik enerji 9 J’den 6 J’ye düşer. Kayıp **3 J**’dür.
+Sağa doğru 3 m/s hızla giden 2 kg kütleli araba, duran 1 kg kütleli arabaya çarpar. Toplam momentum 6 kg·m/s olur. Esnek çarpışmadan sonra hızlar 1 m/s ve 4 m/s olur. Arabalar yapışırsa ikisi de 2 m/s hızla gider. Kinetik enerji 9 J değerinden 6 J değerine düşer ve kayıp **3 J** olur.
 
-Kaybolan enerji ısıya, sese veya şekil değiştirmeye dönüşebilir. Her arabayı [kinetik enerji hesaplayıcısıyla](../kinetic-energy-calculator/) kontrol edin veya bir arabanın momentum değişimini bulmak için [itme ve momentum hesaplayıcısını](../impulse-and-momentum-calculator/) kullanın.
+Kayıp enerji ısıya, sese veya şekil değiştirme enerjisine dönüşebilir. Her arabayı [kinetik enerji hesaplayıcıyla](../kinetic-energy-calculator/) kontrol edin veya bir arabanın momentum değişimini [itme ve momentum hesaplayıcıyla](../impulse-and-momentum-calculator/) bulun.
