@@ -16,4 +16,4 @@ Textblock prioriteras framför det äldre fältet med ren text så att svar inte
 
 Bearbetningen stannar i webbläsaren. Förhandsgranskningen visar Markdown som ren text och laddar inte länkade bilder. En annan app kan följa externa länkar eller visa inbäddad HTML. Granska privata uppgifter och länkar innan du importerar eller delar en anteckning.
 
-Gränsen är **64 MiB för uppackad JSON** och **10 000 konversationer**. Använd [arkivvisaren](../archive-viewer/) för att hitta JSON-filen vid behov. För en OpenAI-export använder du [ChatGPT to Markdown](../chatgpt-to-markdown/). Prova [Markdown to PDF](../markdown-to-pdf-converter/) för att skriva ut en anteckning.
+Gränsen är **64 MiB för uppackad JSON** och **10 000 konversationer**. Använd [arkivvisaren](../archive-viewer/) för att hitta JSON-filen vid behov. För en OpenAI-export använder du [ChatGPT till Markdown](../chatgpt-to-markdown/). Prova [Markdown till PDF](../markdown-to-pdf-converter/) för att skriva ut en anteckning.

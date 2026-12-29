@@ -16,4 +16,4 @@ Textblöcke haben Vorrang vor dem älteren Klartextfeld, damit Antworten nicht d
 
 Die Verarbeitung erfolgt im Browser. Die Vorschau zeigt Markdown als Klartext und lädt keine verlinkten Bilder. Andere Apps können externe Links öffnen oder eingebettetes HTML darstellen. Prüfe private Details und Links vor dem Import oder Teilen.
 
-Das Limit beträgt **64 MiB für das entpackte JSON** und **10.000 Konversationen**. Mit dem [Archivbetrachter](../archive-viewer/) findest du bei Bedarf das JSON. Für OpenAI-Exporte nutze [ChatGPT to Markdown](../chatgpt-to-markdown/). Zum Drucken einer Notiz eignet sich [Markdown to PDF](../markdown-to-pdf-converter/).
+Das Limit beträgt **64 MiB für das entpackte JSON** und **10.000 Konversationen**. Mit dem [Archivbetrachter](../archive-viewer/) findest du bei Bedarf das JSON. Für OpenAI-Exporte nutze [ChatGPT in Markdown](../chatgpt-to-markdown/). Zum Drucken kannst du die Notiz von [Markdown in PDF umwandeln](../markdown-to-pdf-converter/).

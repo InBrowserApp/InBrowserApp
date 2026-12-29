@@ -16,4 +16,4 @@ Les blocs de texte priment sur l’ancien champ de texte brut pour éviter les d
 
 Le traitement reste dans ce navigateur. L’aperçu affiche le Markdown en texte brut sans charger les images liées. Une autre application peut suivre les liens externes ou afficher le HTML intégré. Vérifiez les informations privées et les liens avant d’importer ou de partager une note.
 
-La limite est de **64 MiB pour le JSON décompressé** et de **10 000 conversations**. Utilisez le [visualiseur d’archives](../archive-viewer/) pour trouver le JSON si nécessaire. Pour un export OpenAI, utilisez [ChatGPT to Markdown](../chatgpt-to-markdown/). Pour imprimer une note, essayez [Markdown to PDF](../markdown-to-pdf-converter/).
+La limite est de **64 MiB pour le JSON décompressé** et de **10 000 conversations**. Utilisez le [visualiseur d’archives](../archive-viewer/) pour trouver le JSON si nécessaire. Pour un export OpenAI, utilisez [ChatGPT vers Markdown](../chatgpt-to-markdown/). Pour imprimer une note, essayez [Markdown en PDF](../markdown-to-pdf-converter/).

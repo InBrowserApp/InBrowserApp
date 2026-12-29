@@ -16,4 +16,4 @@ I blocchi di testo hanno priorità sul vecchio campo di testo semplice per evita
 
 L’elaborazione rimane nel browser. L’anteprima mostra Markdown come testo semplice e non carica immagini collegate. Un’altra app può seguire link esterni o mostrare HTML incorporato. Controlla dati privati e link prima di importare o condividere una nota.
 
-Il limite è di **64 MiB per il JSON decompresso** e **10.000 conversazioni**. Usa il [visualizzatore di archivi](../archive-viewer/) per trovare il JSON se necessario. Per un’esportazione OpenAI usa [ChatGPT to Markdown](../chatgpt-to-markdown/). Per stampare una nota prova [Markdown to PDF](../markdown-to-pdf-converter/).
+Il limite è di **64 MiB per il JSON decompresso** e **10.000 conversazioni**. Usa il [visualizzatore di archivi](../archive-viewer/) per trovare il JSON se necessario. Per un’esportazione OpenAI usa [Da ChatGPT a Markdown](../chatgpt-to-markdown/). Per stampare una nota prova [Da Markdown a PDF](../markdown-to-pdf-converter/).

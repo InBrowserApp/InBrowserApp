@@ -16,4 +16,4 @@ Los bloques de texto tienen prioridad sobre el campo antiguo de texto sin format
 
 El procesamiento permanece en este navegador. La vista previa muestra Markdown como texto sin formato y no carga imágenes enlazadas. Otra aplicación puede seguir enlaces externos o mostrar HTML incrustado. Revisa los datos privados y enlaces antes de importar o compartir una nota.
 
-El límite es de **64 MiB para el JSON descomprimido** y **10.000 conversaciones**. Usa el [visor de archivos](../archive-viewer/) para localizar el JSON si hace falta. Para una exportación de OpenAI, usa [ChatGPT to Markdown](../chatgpt-to-markdown/). Para imprimir una nota, prueba [Markdown to PDF](../markdown-to-pdf-converter/).
+El límite es de **64 MiB para el JSON descomprimido** y **10.000 conversaciones**. Usa el [visor de archivos](../archive-viewer/) para localizar el JSON si hace falta. Para una exportación de OpenAI, usa [ChatGPT a Markdown](../chatgpt-to-markdown/). Para imprimir una nota, prueba [Markdown a PDF](../markdown-to-pdf-converter/).

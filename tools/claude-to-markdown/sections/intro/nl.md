@@ -16,4 +16,4 @@ Tekstblokken krijgen voorrang op het oudere veld met platte tekst, zodat een ant
 
 De verwerking blijft in deze browser. Het voorbeeld toont Markdown als platte tekst en laadt geen gekoppelde afbeeldingen. Een andere app kan externe links volgen of ingesloten HTML weergeven. Controleer privégegevens en links voordat je een notitie importeert of deelt.
 
-De limiet is **64 MiB voor de uitgepakte JSON** en **10.000 gesprekken**. Gebruik zo nodig de [archiefviewer](../archive-viewer/) om de JSON te vinden. Gebruik voor een OpenAI-export [ChatGPT to Markdown](../chatgpt-to-markdown/). Probeer [Markdown to PDF](../markdown-to-pdf-converter/) om een notitie af te drukken.
+De limiet is **64 MiB voor de uitgepakte JSON** en **10.000 gesprekken**. Gebruik zo nodig de [archiefviewer](../archive-viewer/) om de JSON te vinden. Gebruik voor een OpenAI-export [ChatGPT naar Markdown](../chatgpt-to-markdown/). Probeer [Markdown naar PDF](../markdown-to-pdf-converter/) om een notitie af te drukken.

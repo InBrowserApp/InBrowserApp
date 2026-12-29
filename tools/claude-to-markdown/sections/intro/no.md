@@ -16,4 +16,4 @@ Tekstblokker prioriteres foran det eldre feltet med ren tekst, slik at svar ikke
 
 Behandlingen skjer i denne nettleseren. Forhåndsvisningen viser Markdown som ren tekst og laster ikke inn lenkede bilder. En annen app kan følge eksterne lenker eller vise innebygd HTML. Kontroller private opplysninger og lenker før du importerer eller deler et notat.
 
-Grensen er **64 MiB for utpakket JSON** og **10 000 samtaler**. Bruk [arkivviseren](../archive-viewer/) til å finne JSON-filen ved behov. For en OpenAI-eksport bruker du [ChatGPT to Markdown](../chatgpt-to-markdown/). Prøv [Markdown to PDF](../markdown-to-pdf-converter/) for å skrive ut et notat.
+Grensen er **64 MiB for utpakket JSON** og **10 000 samtaler**. Bruk [arkivviseren](../archive-viewer/) til å finne JSON-filen ved behov. For en OpenAI-eksport bruker du [ChatGPT til Markdown](../chatgpt-to-markdown/). Prøv [Markdown til PDF](../markdown-to-pdf-converter/) for å skrive ut et notat.
