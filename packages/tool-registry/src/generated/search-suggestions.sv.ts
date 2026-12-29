@@ -6848,6 +6848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spreadsheet-data-export",
   },
   {
+    category: "science",
+    name: "Beräkna egenfrekvens",
+    slug: "spring-mass-calculator",
+  },
+  {
     category: "math",
     name: "Kalkylator för bevattningstid",
     slug: "sprinkler-run-time-calculator",

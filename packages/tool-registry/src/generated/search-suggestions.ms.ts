@@ -6848,6 +6848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spreadsheet-data-export",
   },
   {
+    category: "science",
+    name: "Kalkulator Frekuensi Asli Jisim-Spring",
+    slug: "spring-mass-calculator",
+  },
+  {
     category: "math",
     name: "Kalkulator Tempoh Siraman",
     slug: "sprinkler-run-time-calculator",

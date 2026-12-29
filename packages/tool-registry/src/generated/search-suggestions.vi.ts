@@ -6848,6 +6848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spreadsheet-data-export",
   },
   {
+    category: "science",
+    name: "Máy tính tần số riêng con lắc lò xo",
+    slug: "spring-mass-calculator",
+  },
+  {
     category: "math",
     name: "Công cụ tính thời gian tưới phun",
     slug: "sprinkler-run-time-calculator",

@@ -1,0 +1,19 @@
+{
+  "solve": "Calculer",
+  "motion": "Fréquence et période",
+  "frequency": "Fréquence propre",
+  "period": "Période",
+  "angular": "Pulsation",
+  "mass": "Masse",
+  "rate": "Raideur du ressort",
+  "known": "Grandeur connue",
+  "unit": "Unité pour {field}",
+  "positive": "Saisissez un nombre supérieur à zéro sans séparateur de milliers, par exemple 1000 ou 0,5.",
+  "empty": "Saisissez les deux valeurs pour voir les résultats.",
+  "example": "Charger un exemple",
+  "clear": "Effacer",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "tooLong": "Utilisez au maximum 48 caractères."
+}

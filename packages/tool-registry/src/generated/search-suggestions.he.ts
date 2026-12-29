@@ -6848,6 +6848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spreadsheet-data-export",
   },
   {
+    category: "science",
+    name: "מחשבון תדירות טבעית למסה וקפיץ",
+    slug: "spring-mass-calculator",
+  },
+  {
     category: "math",
     name: "מחשבון זמן הפעלת ממטרות",
     slug: "sprinkler-run-time-calculator",

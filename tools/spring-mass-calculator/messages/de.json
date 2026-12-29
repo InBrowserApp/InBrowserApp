@@ -1,0 +1,19 @@
+{
+  "solve": "Berechnen",
+  "motion": "Frequenz und Periode",
+  "frequency": "Eigenfrequenz",
+  "period": "Periodendauer",
+  "angular": "Kreisfrequenz",
+  "mass": "Masse",
+  "rate": "Federkonstante",
+  "known": "Bekannte Größe",
+  "unit": "Einheit für {field}",
+  "positive": "Geben Sie eine positive Zahl ohne Tausendertrennzeichen ein, z. B. 1000 oder 0,5.",
+  "empty": "Geben Sie beide Werte ein, um die Ergebnisse zu sehen.",
+  "example": "Beispiel laden",
+  "clear": "Leeren",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "tooLong": "Verwenden Sie höchstens 48 Zeichen."
+}

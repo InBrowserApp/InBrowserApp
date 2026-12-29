@@ -1,0 +1,19 @@
+{
+  "solve": "Hitung",
+  "motion": "Frekuensi dan periode",
+  "frequency": "Frekuensi alami",
+  "period": "Periode",
+  "angular": "Frekuensi sudut",
+  "mass": "Massa",
+  "rate": "Konstanta pegas",
+  "known": "Besaran diketahui",
+  "unit": "Satuan untuk {field}",
+  "positive": "Masukkan angka positif tanpa pemisah ribuan, misalnya 1000 atau 0,5.",
+  "empty": "Masukkan kedua nilai untuk melihat hasil.",
+  "example": "Muat contoh",
+  "clear": "Hapus",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin",
+  "tooLong": "Gunakan maksimal 48 karakter."
+}

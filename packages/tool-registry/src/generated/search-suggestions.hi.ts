@@ -6848,6 +6848,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spreadsheet-data-export",
   },
   {
+    category: "science",
+    name: "प्राकृतिक आवृत्ति कैलकुलेटर",
+    slug: "spring-mass-calculator",
+  },
+  {
     category: "math",
     name: "स्प्रिंकलर चलाने का समय कैलकुलेटर",
     slug: "sprinkler-run-time-calculator",

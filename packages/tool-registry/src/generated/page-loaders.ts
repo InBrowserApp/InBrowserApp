@@ -1796,6 +1796,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "spoke-length-calculator": () => import("@tool/spoke-length-calculator/page"),
   "spotify-listening-stats": () => import("@tool/spotify-listening-stats/page"),
   "spreadsheet-data-export": () => import("@tool/spreadsheet-data-export/page"),
+  "spring-mass-calculator": () => import("@tool/spring-mass-calculator/page"),
   "sprinkler-run-time-calculator": () =>
     import("@tool/sprinkler-run-time-calculator/page"),
   "sprite-sheet-tool": () => import("@tool/sprite-sheet-tool/page"),
