@@ -35,8 +35,10 @@ async function parse(file: Blob, labels: Labels) {
   if (!Array.isArray(data)) return "invalid"
   if (data.length > 10000) return "large"
   const notes: { title: string; file: File }[] = []
+  let recognized = false
   for (const chat of data) {
     if (!record(chat) || !Array.isArray(chat.chat_messages)) continue
+    recognized = true
     const parts = chat.chat_messages
       .map((item: unknown) => message(item, labels.user))
       .filter(Boolean)
@@ -57,6 +59,7 @@ async function parse(file: Blob, labels: Labels) {
     )
     notes.push({ title, file })
   }
+  if (data.length && !recognized) return "invalid"
   return notes.length ? { notes, skipped: data.length - notes.length } : "empty"
 }
 

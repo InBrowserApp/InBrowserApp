@@ -73,6 +73,11 @@ it("prefers the export root and rejects ambiguous folders", async () => {
 it("rejects oversized, unrelated or unreadable exports", async () => {
   expect(await openFiles([file(Array(10001).fill(null))], labels)).toBe("large")
   expect(await openFiles([file({})], labels)).toBe("invalid")
+  // ChatGPT backups also use the filename conversations.json.
+  expect(
+    await openFiles([file([{ title: "Other", mapping: {} }])], labels)
+  ).toBe("invalid")
+  expect(await openFiles([file([])], labels)).toBe("empty")
   expect(await openFiles([file([{ chat_messages: [] }])], labels)).toBe("empty")
   await expect(
     openFiles([new File(["{"], "data.json")], labels)
