@@ -57,11 +57,16 @@ export function calculate(
   }
   const fmt = new Intl.NumberFormat(lang, options)
   const format = (n: Decimal) => fmt.format(n.toFixed() as `${number}`)
+  const ratio = price.div(eps.times(growth))
+  const peg = format(ratio)
+  // Preserve which side of PEG 1 the estimate falls on after rounding.
+  const mark =
+    !ratio.eq(1) && peg === fmt.format(1) ? (ratio.lt(1) ? "<" : ">") : ""
   const percent = new Intl.NumberFormat(lang, { style: "percent", ...options })
   return {
     errors,
     result: {
-      peg: format(price.div(eps.times(growth))),
+      peg: mark + peg,
       pe: format(price.div(eps)) + "×",
       growth: percent.format(growth.div(100).toFixed() as `${number}`),
     },

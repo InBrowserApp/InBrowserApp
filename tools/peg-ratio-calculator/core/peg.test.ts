@@ -25,6 +25,16 @@ it("uses unrounded earnings multiples and keeps tiny ratios nonzero", () => {
   ).toBe("0.00000000001")
 })
 
+it.each([
+  ["9.9999999999", "<1"],
+  ["10", "1"],
+  ["10.000000001", ">1"],
+])("distinguishes rounded PEG from equality for P/E %s", (pe, peg) => {
+  expect(
+    calculate({ ...blank, pe, growth: "10" }, "direct", "en").result?.peg
+  ).toBe(peg)
+})
+
 it("rejects nonpositive values and invalid formats in active fields only", () => {
   expect(
     calculate(
