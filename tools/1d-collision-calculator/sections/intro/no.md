@@ -10,7 +10,7 @@ Samlet bevegelsesmengde `p = m₁u₁ + m₂u₂` er konstant. Restitusjonskoeff
 
 - **Elastisk** (`e = 1`) bevarer total kinetisk energi. Like masser bytter hastighet.
 - **Fullstendig uelastisk** (`e = 0`) betyr at begge beveger seg sammen med `p / (m₁ + m₂)`.
-- **Egendefinert** modellerer delvis tilbakesprett. Ved `e = 0.5` er separasjonshastigheten halvparten av tilnærmingshastigheten. Det betyr ikke at halvparten av energien går tapt.
+- **Egendefinert** modellerer delvis tilbakesprett. Ved `e = 0,5` er separasjonshastigheten halvparten av tilnærmingshastigheten. Det betyr ikke at halvparten av energien går tapt.
 
 ## Eksempel med to vogner
 

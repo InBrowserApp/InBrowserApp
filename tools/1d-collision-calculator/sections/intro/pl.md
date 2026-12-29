@@ -10,7 +10,7 @@ Całkowity pęd `p = m₁u₁ + m₂u₂` jest stały. Współczynnik restytucji
 
 - **Sprężyste** (`e = 1`) zachowuje całkowitą energię kinetyczną. Równe masy wymieniają się prędkościami.
 - **Całkowicie niesprężyste** (`e = 0`) oznacza wspólny ruch z prędkością `p / (m₁ + m₂)`.
-- **Własny współczynnik** modeluje częściowe odbicie. Przy `e = 0.5` prędkość oddalania jest połową prędkości zbliżania. Nie oznacza to utraty połowy energii.
+- **Własny współczynnik** modeluje częściowe odbicie. Przy `e = 0,5` prędkość oddalania jest połową prędkości zbliżania. Nie oznacza to utraty połowy energii.
 
 ## Przykład dwóch wózków
 

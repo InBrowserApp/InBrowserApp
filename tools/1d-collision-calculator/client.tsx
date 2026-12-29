@@ -79,7 +79,13 @@ export default function CollisionCalculator({
   function field(key: Field, unit: string) {
     const error = errors[key]
     return (
-      <div className="grid min-w-0 grid-rows-[1fr_auto] gap-1.5">
+      <div
+        className={
+          unit
+            ? "row-span-2 grid min-w-0 grid-rows-subgrid gap-1.5"
+            : "grid min-w-0 gap-1.5"
+        }
+      >
         <Label htmlFor={id + key} className="flex-wrap">
           {m[key]}
           {unit && (

@@ -10,7 +10,7 @@ Den totala rörelsemängden `p = m₁u₁ + m₂u₂` är konstant. Restitutions
 
 - **Elastisk** (`e = 1`) bevarar total kinetisk energi. Lika massor byter hastighet.
 - **Fullständigt oelastisk** (`e = 0`) betyder att båda rör sig tillsammans med `p / (m₁ + m₂)`.
-- **Eget värde** modellerar delvis återstuds. Vid `e = 0.5` är separationshastigheten hälften av närmandehastigheten. Det betyder inte att halva energin förloras.
+- **Eget värde** modellerar delvis återstuds. Vid `e = 0,5` är separationshastigheten hälften av närmandehastigheten. Det betyder inte att halva energin förloras.
 
 ## Exempel med två vagnar
 

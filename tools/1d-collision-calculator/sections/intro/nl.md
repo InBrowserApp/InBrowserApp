@@ -10,7 +10,7 @@ De totale impuls `p = m₁u₁ + m₂u₂` blijft constant. Restitutiecoëffici�
 
 - **Elastisch** (`e = 1`) behoudt de totale kinetische energie. Gelijke massa’s wisselen snelheden uit.
 - **Volledig inelastisch** (`e = 0`) betekent dat beide voorwerpen samen bewegen met `p / (m₁ + m₂)`.
-- **Eigen waarde** modelleert gedeeltelijk terugveren. Bij `e = 0.5` is de scheidingssnelheid de helft van de naderingssnelheid. Dat betekent niet dat de helft van de energie verloren gaat.
+- **Eigen waarde** modelleert gedeeltelijk terugveren. Bij `e = 0,5` is de scheidingssnelheid de helft van de naderingssnelheid. Dat betekent niet dat de helft van de energie verloren gaat.
 
 ## Voorbeeld met twee karretjes
 

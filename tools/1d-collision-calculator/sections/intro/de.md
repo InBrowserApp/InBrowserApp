@@ -10,7 +10,7 @@ Der Gesamtimpuls `p = m₁u₁ + m₂u₂` bleibt konstant. Die Stoßzahl e verk
 
 - **Elastisch** (`e = 1`) erhält die gesamte kinetische Energie. Gleiche Massen tauschen ihre Geschwindigkeiten.
 - **Vollständig unelastisch** (`e = 0`) bedeutet gemeinsame Bewegung mit `p / (m₁ + m₂)`.
-- **Eigene Stoßzahl** modelliert teilweises Abprallen. Bei `e = 0.5` ist die Trennungsgeschwindigkeit halb so groß wie die Annäherungsgeschwindigkeit. Das bedeutet nicht, dass die Hälfte der Energie verloren geht.
+- **Eigene Stoßzahl** modelliert teilweises Abprallen. Bei `e = 0,5` ist die Trennungsgeschwindigkeit halb so groß wie die Annäherungsgeschwindigkeit. Das bedeutet nicht, dass die Hälfte der Energie verloren geht.
 
 ## Beispiel mit zwei Wagen
 
