@@ -1,6 +1,7 @@
 import { cleanup, fireEvent, render, screen } from "@testing-library/react"
 import { afterEach, expect, it, vi } from "vitest"
 import FreeFallCalculator from "./client"
+import he from "./messages/he.json"
 import m from "./messages/en.json"
 
 afterEach(() => {
@@ -51,15 +52,21 @@ it("keeps saved measurements independent from display units and clears every dra
   expect(screen.getByRole<HTMLInputElement>("textbox").value).toBe("")
 })
 
-it("keeps pasted numbers and speed units in reading order in RTL text", async () => {
+it("keeps copied magnitudes and units together in Hebrew after a directional paste", async () => {
   const copy = vi.spyOn(navigator.clipboard, "writeText").mockResolvedValue()
-  render(<FreeFallCalculator lang="he" messages={m} />)
-  change(m.known, "time")
-  change(m.time, "\u20662\u2069")
-  unit(m.speed, "km/h")
-  fireEvent.click(button(m.copy))
-  await screen.findByText(m.copied)
+  render(<FreeFallCalculator lang="he" messages={he} />)
+  change(he.known, "time")
+  change(he.unit.replace("{field}", he.speed), "km/h")
+  change(he.time, "\u20664\u2069")
+  expect(screen.getByRole<HTMLInputElement>("textbox").value).toBe("4")
+  fireEvent.click(button(he.copy))
+  await screen.findByText(he.copied)
   expect(copy).toHaveBeenCalledWith(
-    expect.stringContaining("\u206670.60788 km/h\u2069")
+    [
+      he.earth + " · \u20669.80665 m/s²\u2069",
+      he.time + " = \u20664 s\u2069",
+      he.height + " = \u206678.4532 m\u2069",
+      he.speed + " = \u2066141.21576 km/h\u2069",
+    ].join("\n")
   )
 })
