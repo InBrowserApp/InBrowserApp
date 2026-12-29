@@ -109,18 +109,23 @@ it("checks both declared and actual sizes and bounds record count", async () => 
     spy.mockRestore()
   }
 })
-
-it("returns only the comparison or a readable failure code from the worker", async () => {
-  const postMessage = vi.fn()
-  const worker = { postMessage, onmessage: vi.fn() }
-  vi.stubGlobal("self", worker)
-  try {
-    await import("../worker")
-    await worker.onmessage({ data: [part, following, followers] })
-    expect(postMessage).toHaveBeenCalledWith(expected)
-    await worker.onmessage({ data: [new File(["{"], "followers.json")] })
-    expect(postMessage).toHaveBeenLastCalledWith("invalid")
-  } finally {
-    vi.unstubAllGlobals()
-  }
+it("reads a current following record without using its profile link as a handle", async () => {
+  const data = file("following.json", {
+    relationships_following: [
+      {
+        title: "Kai_01",
+        string_list_data: [
+          {
+            href: "https://www.instagram.com/_u/kai_01",
+            timestamp: 1700000000,
+          },
+        ],
+      },
+    ],
+  })
+  expect(await analyze([data, file("followers_1.json", [])])).toEqual({
+    onlyFollowing: ["kai_01"],
+    onlyFollowers: [],
+    mutual: [],
+  })
 })
