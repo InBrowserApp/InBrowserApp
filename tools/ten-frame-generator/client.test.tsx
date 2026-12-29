@@ -42,11 +42,11 @@ it("fills both rows in order before starting the next frame", () => {
   change(m.layout, "double")
   expect(pages()[0]!.querySelectorAll("path")).toHaveLength(4)
   change(m.content, "one")
-  change(m.number, "14")
+  change(m.number, "17")
   const paths = pages()[0]!.querySelectorAll("path")
   expect(
     [...paths].map((p) => p.parentElement!.querySelectorAll("circle").length)
-  ).toEqual([10, 4])
+  ).toEqual([10, 7])
   expect(
     [...paths[1]!.parentElement!.querySelectorAll("circle")].map((c) => [
       c.getAttribute("cx"),
@@ -57,6 +57,9 @@ it("fills both rows in order before starting the next frame", () => {
     ["30", "10"],
     ["50", "10"],
     ["70", "10"],
+    ["90", "10"],
+    ["10", "30"],
+    ["30", "30"],
   ])
   fireEvent.click(screen.getByText(m.labels))
   expect(pages()[0]!.querySelector("text")).toBeNull()
@@ -64,8 +67,8 @@ it("fills both rows in order before starting the next frame", () => {
   expect(pages()[0]!.querySelectorAll("circle")).toHaveLength(10)
   screen.getByDisplayValue("10")
   change(m.layout, "double")
-  screen.getByDisplayValue("14")
-  expect(pages()[0]!.querySelectorAll("circle")).toHaveLength(14)
+  screen.getByDisplayValue("17")
+  expect(pages()[0]!.querySelectorAll("circle")).toHaveLength(17)
 })
 
 it("keeps all 21 cards in print while paging through the preview", () => {

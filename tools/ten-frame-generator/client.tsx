@@ -53,7 +53,8 @@ export default function TenFrameGenerator({
   const number = Math.min(selectedNumber, max)
   const numbers = Array.from({ length: max + 1 }, (_, n) => n)
   const rows = set ? (double ? 4 : 6) : blank ? (double ? 2 : 3) : 1
-  const perPage = rows * (set ? 2 : 1)
+  const columns = set ? 2 : 1
+  const perPage = rows * columns
   const pages = set ? Math.ceil(numbers.length / perPage) : 1
   const show = !blank && labels
   const size =
@@ -65,7 +66,7 @@ export default function TenFrameGenerator({
   }
   function sheet(index: number) {
     const height = 252 / rows
-    const width = set ? 90 : 180
+    const width = 180 / columns
     // Leave more space between blank pairs than between the two frames in a pair.
     const gap = blank && double ? 22 : 10
     const scale = Math.min(
@@ -94,7 +95,7 @@ export default function TenFrameGenerator({
           {cards.map((n, i) => (
             <g
               key={i}
-              transform={`translate(${set ? (i % 2) * width : 0} ${Math.floor(i / (set ? 2 : 1)) * height})`}
+              transform={`translate(${(i % columns) * width} ${Math.floor(i / columns) * height})`}
             >
               {set && (
                 <rect
