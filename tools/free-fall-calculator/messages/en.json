@@ -1,0 +1,19 @@
+{
+  "known": "Known value",
+  "height": "Drop height",
+  "time": "Fall time",
+  "speed": "Impact speed",
+  "unit": "Unit for {field}",
+  "gravity": "Gravity",
+  "earth": "Earth",
+  "moon": "Moon",
+  "mars": "Mars",
+  "model": "Released from rest under constant gravity, without air resistance.",
+  "invalid": "Enter zero or a positive number without thousands separators.",
+  "tooLong": "Use at most 48 characters.",
+  "example": "Load example",
+  "clear": "Clear",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}
