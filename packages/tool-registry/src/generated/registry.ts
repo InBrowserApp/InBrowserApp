@@ -170082,14 +170082,14 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "Calcola la redditività del capitale investito da EBIT e imposte o inserisci il NOPAT. Media il capitale iniziale e finale e confronta ROIC e WACC in punti percentuali.",
       },
       ja: {
-        name: "ROIC（投下資本利益率）計算機",
+        name: "ROIC（投下資本利益率）計算ツール",
         description:
-          "EBITと税率から投下資本利益率を計算、またはNOPATを直接入力。期首・期末資本を平均し、ROICとWACCの差をパーセントポイントで比較します。",
+          "営業利益と税率、または税引後営業利益（NOPAT）から ROIC を計算。期首と期末の投下資本を平均し、WACC との差をポイントで確認できます。",
       },
       ko: {
-        name: "투하자본이익률 계산기",
+        name: "ROIC 계산기 (투하자본이익률)",
         description:
-          "EBIT와 세율로 투하자본이익률을 계산하거나 NOPAT를 직접 입력하세요. 기초·기말 자본을 평균하고 ROIC와 WACC의 차이를 %포인트로 비교합니다.",
+          "영업이익과 세율 또는 세후영업이익(NOPAT)을 입력해 투하자본이익률을 계산하세요. 기초·기말 투하자본의 평균과 ROIC가 가중평균자본비용(WACC)보다 몇 %포인트 높거나 낮은지 확인할 수 있습니다.",
       },
       ms: {
         name: "Kalkulator ROIC",
@@ -170142,14 +170142,14 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "Tính tỷ suất lợi nhuận trên vốn đầu tư từ EBIT và thuế hoặc nhập trực tiếp NOPAT. Lấy bình quân vốn đầu và cuối kỳ, so sánh ROIC với WACC theo điểm phần trăm.",
       },
       "zh-CN": {
-        name: "投入资本回报率计算器",
+        name: "投入资本回报率（ROIC）计算器",
         description:
-          "根据息税前利润和税率计算投入资本回报率，或直接输入税后净营业利润。平均期初和期末资本，并以百分点比较 ROIC 与 WACC。",
+          "输入息税前利润和税率，或直接填写税后经营净利润（NOPAT）。按期初、期末投入资本或平均值计算 ROIC，并查看它比加权平均资本成本（WACC）高或低多少个百分点。",
       },
       "zh-TW": {
-        name: "投入資本報酬率計算機",
+        name: "投入資本報酬率（ROIC）計算機",
         description:
-          "根據息稅前利潤和稅率計算投入資本報酬率，或直接輸入稅後淨營業利益。平均期初與期末資本，並以百分點比較 ROIC 與 WACC。",
+          "用息稅前盈餘與稅率估算稅後營業淨利，或直接輸入 NOPAT。計算平均投入資本、ROIC，以及報酬率與加權平均資金成本（WACC）相差幾個百分點。",
       },
     },
     relatedTools: [
@@ -390646,14 +390646,14 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "Calcola la redditività del capitale investito da EBIT e imposte o inserisci il NOPAT. Media il capitale iniziale e finale e confronta ROIC e WACC in punti percentuali.",
       },
       ja: {
-        name: "ROIC（投下資本利益率）計算機",
+        name: "ROIC（投下資本利益率）計算ツール",
         description:
-          "EBITと税率から投下資本利益率を計算、またはNOPATを直接入力。期首・期末資本を平均し、ROICとWACCの差をパーセントポイントで比較します。",
+          "営業利益と税率、または税引後営業利益（NOPAT）から ROIC を計算。期首と期末の投下資本を平均し、WACC との差をポイントで確認できます。",
       },
       ko: {
-        name: "투하자본이익률 계산기",
+        name: "ROIC 계산기 (투하자본이익률)",
         description:
-          "EBIT와 세율로 투하자본이익률을 계산하거나 NOPAT를 직접 입력하세요. 기초·기말 자본을 평균하고 ROIC와 WACC의 차이를 %포인트로 비교합니다.",
+          "영업이익과 세율 또는 세후영업이익(NOPAT)을 입력해 투하자본이익률을 계산하세요. 기초·기말 투하자본의 평균과 ROIC가 가중평균자본비용(WACC)보다 몇 %포인트 높거나 낮은지 확인할 수 있습니다.",
       },
       ms: {
         name: "Kalkulator ROIC",
@@ -390706,14 +390706,14 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "Tính tỷ suất lợi nhuận trên vốn đầu tư từ EBIT và thuế hoặc nhập trực tiếp NOPAT. Lấy bình quân vốn đầu và cuối kỳ, so sánh ROIC với WACC theo điểm phần trăm.",
       },
       "zh-CN": {
-        name: "投入资本回报率计算器",
+        name: "投入资本回报率（ROIC）计算器",
         description:
-          "根据息税前利润和税率计算投入资本回报率，或直接输入税后净营业利润。平均期初和期末资本，并以百分点比较 ROIC 与 WACC。",
+          "输入息税前利润和税率，或直接填写税后经营净利润（NOPAT）。按期初、期末投入资本或平均值计算 ROIC，并查看它比加权平均资本成本（WACC）高或低多少个百分点。",
       },
       "zh-TW": {
-        name: "投入資本報酬率計算機",
+        name: "投入資本報酬率（ROIC）計算機",
         description:
-          "根據息稅前利潤和稅率計算投入資本報酬率，或直接輸入稅後淨營業利益。平均期初與期末資本，並以百分點比較 ROIC 與 WACC。",
+          "用息稅前盈餘與稅率估算稅後營業淨利，或直接輸入 NOPAT。計算平均投入資本、ROIC，以及報酬率與加權平均資金成本（WACC）相差幾個百分點。",
       },
     },
     relatedTools: [

@@ -6309,7 +6309,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
-    name: "투하자본이익률 계산기",
+    name: "ROIC 계산기 (투하자본이익률)",
     slug: "roic-calculator",
   },
   {

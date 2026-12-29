@@ -3,7 +3,7 @@
   "direct": "NOPAT 직접 입력",
   "ebit": "영업이익 (EBIT)",
   "tax": "세율 (%)",
-  "nopat": "세후 순영업이익 (NOPAT)",
+  "nopat": "세후영업이익 (NOPAT)",
   "capital": "투하자본",
   "known": "평균 투하자본 직접 입력",
   "start": "기초 투하자본",

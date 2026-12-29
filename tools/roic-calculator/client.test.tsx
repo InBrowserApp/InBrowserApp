@@ -154,3 +154,41 @@ test("distinguishes an omitted WACC from zero and parity across input sources", 
     expect(calculate(draft, true, true, "en").result).toEqual(result)
   }
 })
+
+test("uses the unrounded average when the cost of capital nearly matches ROIC", () => {
+  const values = {
+    ...example,
+    nopat: "1",
+    start: "99.9999999999999",
+    end: "100",
+    wacc: "1",
+  }
+  const { result } = calculate(values, true, false, "en")
+  expect(result).toMatchObject({
+    average: "100",
+    roic: "1%",
+    spread: "+0.0000000000000005",
+  })
+  const reversed = calculate(
+    { ...values, start: "100.000000000001" },
+    true,
+    false,
+    "en"
+  )
+  expect(reversed.result?.spread).toBe("-0.000000000000005")
+})
+
+test("carries the warning into copied results when capital crosses zero", async () => {
+  const copy = vi.spyOn(navigator.clipboard, "writeText").mockResolvedValue()
+  render(<Calculator lang="en" messages={m} />)
+  fireEvent.click(screen.getByRole("button", { name: m.example }))
+  fireEvent.change(screen.getByLabelText(m.start), {
+    target: { value: "-100" },
+  })
+  fireEvent.click(screen.getByRole("button", { name: m.copy }))
+  await screen.findByText(m.copied)
+  const text = copy.mock.calls[0]![0]
+  expect(text).toContain(m.crossing)
+  expect(text).toContain("24%")
+  expect(text).toContain("+16")
+})

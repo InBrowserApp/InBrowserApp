@@ -6309,7 +6309,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
-    name: "投入資本報酬率計算機",
+    name: "投入資本報酬率（ROIC）計算機",
     slug: "roic-calculator",
   },
   {
