@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del lavoro meccanico",
+  "description": "Calcola il lavoro in joule da forza, spostamento e angolo. Visualizza la componente della forza lungo il movimento e inserisci il tempo per ottenere la potenza media in watt."
+}

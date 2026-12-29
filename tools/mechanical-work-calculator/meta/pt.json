@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de trabalho mecânico",
+  "description": "Calcule o trabalho em joules a partir da força, do deslocamento e do ângulo. Veja a componente da força na direção do movimento e informe o tempo para obter a potência média em watts."
+}

@@ -1,0 +1,17 @@
+{
+  "force": "Kraft",
+  "distance": "Förflyttning",
+  "angle": "Vinkel mellan kraft och förflyttning",
+  "time": "Förfluten tid (valfritt)",
+  "unit": "Enhet för {field}",
+  "work": "Arbete som kraften utför",
+  "component": "Kraft längs förflyttningen",
+  "power": "Medeleffekt",
+  "invalid": "Ange icke-negativa tal med högst 20 tecken. Använd en vinkel från 0° till 180° och en positiv tid eller lämna tiden tom.",
+  "empty": "Ange kraft, förflyttning och vinkel för att beräkna arbetet.",
+  "clear": "Rensa",
+  "example": "Ladda exempel",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

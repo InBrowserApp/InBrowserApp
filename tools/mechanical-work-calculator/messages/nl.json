@@ -1,0 +1,17 @@
+{
+  "force": "Kracht",
+  "distance": "Verplaatsing",
+  "angle": "Hoek tussen kracht en verplaatsing",
+  "time": "Verstreken tijd (optioneel)",
+  "unit": "Eenheid voor {field}",
+  "work": "Arbeid door de kracht",
+  "component": "Kracht langs de verplaatsing",
+  "power": "Gemiddeld vermogen",
+  "invalid": "Vul niet-negatieve getallen van maximaal 20 tekens in. Gebruik een hoek van 0° tot 180° en een positieve tijd, of laat de tijd leeg.",
+  "empty": "Vul kracht, verplaatsing en hoek in om de arbeid te berekenen.",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

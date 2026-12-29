@@ -1,0 +1,17 @@
+{
+  "force": "Daya",
+  "distance": "Sesaran",
+  "angle": "Sudut antara daya dan sesaran",
+  "time": "Masa berlalu (pilihan)",
+  "unit": "Unit untuk {field}",
+  "work": "Kerja oleh daya",
+  "component": "Daya searah sesaran",
+  "power": "Kuasa purata",
+  "invalid": "Masukkan nombor bukan negatif sehingga 20 aksara. Gunakan sudut dari 0° hingga 180° dan masa positif atau biarkan masa kosong.",
+  "empty": "Masukkan daya, sesaran dan sudut untuk mengira kerja.",
+  "clear": "Kosongkan",
+  "example": "Muat contoh",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

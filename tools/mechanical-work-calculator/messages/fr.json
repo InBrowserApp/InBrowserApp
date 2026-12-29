@@ -1,0 +1,17 @@
+{
+  "force": "Force",
+  "distance": "Déplacement",
+  "angle": "Angle entre la force et le déplacement",
+  "time": "Durée écoulée (facultatif)",
+  "unit": "Unité pour {field}",
+  "work": "Travail de la force",
+  "component": "Force selon le déplacement",
+  "power": "Puissance moyenne",
+  "invalid": "Saisissez des nombres positifs ou nuls de 20 caractères maximum. Utilisez un angle de 0° à 180° et une durée positive, ou laissez la durée vide.",
+  "empty": "Saisissez la force, le déplacement et l’angle pour calculer le travail.",
+  "clear": "Effacer",
+  "example": "Charger un exemple",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

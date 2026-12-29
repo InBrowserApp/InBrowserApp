@@ -1,0 +1,17 @@
+{
+  "force": "Force",
+  "distance": "Displacement",
+  "angle": "Angle between force and displacement",
+  "time": "Elapsed time (optional)",
+  "unit": "Unit for {field}",
+  "work": "Work done by the force",
+  "component": "Force along the displacement",
+  "power": "Average power",
+  "invalid": "Enter nonnegative numbers of up to 20 characters. Use an angle from 0° to 180° and a positive time or leave time blank.",
+  "empty": "Enter force, displacement and angle to calculate work.",
+  "clear": "Clear",
+  "example": "Load example",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

@@ -81974,6 +81974,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "mechanical-work-calculator",
+    language: "ar",
+  },
+  {
+    slug: "mechanical-work-calculator",
+    language: "de",
+  },
+  {
+    slug: "mechanical-work-calculator",
+    language: "en",
+  },
+  {
+    slug: "mechanical-work-calculator",
+    language: "es",
+  },
+  {
+    slug: "mechanical-work-calculator",
+    language: "fr",
+  },
+  {
+    slug: "mechanical-work-calculator",
+    language: "he",
+  },
+  {
+    slug: "mechanical-work-calculator",
+    language: "hi",
+  },
+  {
+    slug: "mechanical-work-calculator",
+    language: "id",
+  },
+  {
+    slug: "mechanical-work-calculator",
+    language: "it",
+  },
+  {
+    slug: "mechanical-work-calculator",
+    language: "ja",
+  },
+  {
+    slug: "mechanical-work-calculator",
+    language: "ko",
+  },
+  {
+    slug: "mechanical-work-calculator",
+    language: "ms",
+  },
+  {
+    slug: "mechanical-work-calculator",
+    language: "nl",
+  },
+  {
+    slug: "mechanical-work-calculator",
+    language: "no",
+  },
+  {
+    slug: "mechanical-work-calculator",
+    language: "pl",
+  },
+  {
+    slug: "mechanical-work-calculator",
+    language: "pt",
+  },
+  {
+    slug: "mechanical-work-calculator",
+    language: "ru",
+  },
+  {
+    slug: "mechanical-work-calculator",
+    language: "sv",
+  },
+  {
+    slug: "mechanical-work-calculator",
+    language: "th",
+  },
+  {
+    slug: "mechanical-work-calculator",
+    language: "tr",
+  },
+  {
+    slug: "mechanical-work-calculator",
+    language: "vi",
+  },
+  {
+    slug: "mechanical-work-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "mechanical-work-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "media-info-viewer",
     language: "ar",
   },

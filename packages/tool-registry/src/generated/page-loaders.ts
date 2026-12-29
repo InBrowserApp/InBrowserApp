@@ -1171,6 +1171,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "md5-hash-text-or-file": () => import("@tool/md5-hash-text-or-file/page"),
   "mdf-to-iso-converter": () => import("@tool/mdf-to-iso-converter/page"),
   "mdf-viewer": () => import("@tool/mdf-viewer/page"),
+  "mechanical-work-calculator": () =>
+    import("@tool/mechanical-work-calculator/page"),
   "media-info-viewer": () => import("@tool/media-info-viewer/page"),
   "meeting-cost-calculator": () => import("@tool/meeting-cost-calculator/page"),
   "meeting-time-planner": () => import("@tool/meeting-time-planner/page"),

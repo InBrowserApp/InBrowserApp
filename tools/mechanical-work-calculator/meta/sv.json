@@ -1,0 +1,4 @@
+{
+  "name": "Kalkylator för mekaniskt arbete",
+  "description": "Beräkna arbete i joule utifrån kraft, förflyttning och vinkel. Se kraftkomponenten längs rörelsen och ange tid för att få medeleffekten i watt."
+}

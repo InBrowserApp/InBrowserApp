@@ -4458,6 +4458,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "mdf-viewer",
   },
   {
+    category: "science",
+    name: "Calculateur de travail mécanique",
+    slug: "mechanical-work-calculator",
+  },
+  {
     category: "video",
     name: "Visionneuse d’informations multimédias",
     slug: "media-info-viewer",

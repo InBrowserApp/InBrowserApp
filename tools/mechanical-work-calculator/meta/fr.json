@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de travail mécanique",
+  "description": "Calculez le travail en joules à partir de la force, du déplacement et de l’angle. Observez la composante de la force selon le mouvement et saisissez le temps pour obtenir la puissance moyenne en watts."
+}

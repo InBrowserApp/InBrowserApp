@@ -1,0 +1,17 @@
+{
+  "force": "Kuvvet",
+  "distance": "Yer değiştirme",
+  "angle": "Kuvvet ile yer değiştirme arasındaki açı",
+  "time": "Geçen süre (isteğe bağlı)",
+  "unit": "{field} için birim",
+  "work": "Kuvvetin yaptığı iş",
+  "component": "Kuvvetin yer değiştirme yönündeki bileşeni",
+  "power": "Ortalama güç",
+  "invalid": "En fazla 20 karakterlik negatif olmayan sayılar girin. Açıyı 0° ile 180° arasında, süreyi pozitif girin veya süreyi boş bırakın.",
+  "empty": "İşi hesaplamak için kuvvet, yer değiştirme ve açıyı girin.",
+  "clear": "Temizle",
+  "example": "Örnek yükle",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

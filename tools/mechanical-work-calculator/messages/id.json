@@ -1,0 +1,17 @@
+{
+  "force": "Gaya",
+  "distance": "Perpindahan",
+  "angle": "Sudut antara gaya dan perpindahan",
+  "time": "Waktu yang berlalu (opsional)",
+  "unit": "Satuan untuk {field}",
+  "work": "Usaha oleh gaya",
+  "component": "Gaya searah perpindahan",
+  "power": "Daya rata-rata",
+  "invalid": "Masukkan angka tidak negatif dengan maksimal 20 karakter. Gunakan sudut 0° hingga 180° dan waktu positif atau kosongkan waktu.",
+  "empty": "Masukkan gaya, perpindahan, dan sudut untuk menghitung usaha.",
+  "clear": "Hapus",
+  "example": "Muat contoh",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de trabajo mecánico",
+  "description": "Calcula el trabajo en julios a partir de la fuerza, el desplazamiento y el ángulo. Consulta la componente de la fuerza en la dirección del movimiento e introduce el tiempo para obtener la potencia media en vatios."
+}

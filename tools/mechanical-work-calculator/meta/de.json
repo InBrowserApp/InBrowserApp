@@ -1,0 +1,4 @@
+{
+  "name": "Rechner für mechanische Arbeit",
+  "description": "Berechne die Arbeit in Joule aus Kraft, Weg und Winkel. Sieh die Kraftkomponente entlang der Bewegung und berechne mit der Zeit die mittlere Leistung in Watt."
+}

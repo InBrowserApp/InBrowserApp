@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator for mekanisk arbeid",
+  "description": "Beregn arbeid i joule ut fra kraft, forflytning og vinkel. Se kraftkomponenten langs bevegelsen og angi tid for å finne gjennomsnittlig effekt i watt."
+}

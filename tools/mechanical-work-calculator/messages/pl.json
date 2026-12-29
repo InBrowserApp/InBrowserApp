@@ -1,0 +1,17 @@
+{
+  "force": "Siła",
+  "distance": "Przemieszczenie",
+  "angle": "Kąt między siłą a przemieszczeniem",
+  "time": "Czas trwania (opcjonalnie)",
+  "unit": "Jednostka: {field}",
+  "work": "Praca wykonana przez siłę",
+  "component": "Składowa siły w kierunku przemieszczenia",
+  "power": "Średnia moc",
+  "invalid": "Wpisz nieujemne liczby o długości do 20 znaków. Podaj kąt od 0° do 180° oraz dodatni czas lub pozostaw czas pusty.",
+  "empty": "Podaj siłę, przemieszczenie i kąt, aby obliczyć pracę.",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

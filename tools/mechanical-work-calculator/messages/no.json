@@ -1,0 +1,17 @@
+{
+  "force": "Kraft",
+  "distance": "Forflytning",
+  "angle": "Vinkel mellom kraft og forflytning",
+  "time": "Medgått tid (valgfritt)",
+  "unit": "Enhet for {field}",
+  "work": "Arbeid utført av kraften",
+  "component": "Kraft langs forflytningen",
+  "power": "Gjennomsnittlig effekt",
+  "invalid": "Skriv inn ikke-negative tall på opptil 20 tegn. Bruk en vinkel fra 0° til 180° og en positiv tid, eller la tiden stå tom.",
+  "empty": "Angi kraft, forflytning og vinkel for å beregne arbeidet.",
+  "clear": "Tøm",
+  "example": "Last inn eksempel",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

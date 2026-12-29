@@ -1,0 +1,17 @@
+{
+  "force": "Forza",
+  "distance": "Spostamento",
+  "angle": "Angolo tra forza e spostamento",
+  "time": "Tempo trascorso (facoltativo)",
+  "unit": "Unità per {field}",
+  "work": "Lavoro compiuto dalla forza",
+  "component": "Forza lungo lo spostamento",
+  "power": "Potenza media",
+  "invalid": "Inserisci numeri non negativi di massimo 20 caratteri. Usa un angolo da 0° a 180° e un tempo positivo oppure lascia vuoto il tempo.",
+  "empty": "Inserisci forza, spostamento e angolo per calcolare il lavoro.",
+  "clear": "Cancella",
+  "example": "Carica esempio",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

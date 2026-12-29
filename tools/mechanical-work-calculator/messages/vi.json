@@ -1,0 +1,17 @@
+{
+  "force": "Lực",
+  "distance": "Độ dịch chuyển",
+  "angle": "Góc giữa lực và độ dịch chuyển",
+  "time": "Thời gian trôi qua (tùy chọn)",
+  "unit": "Đơn vị của {field}",
+  "work": "Công của lực",
+  "component": "Lực theo hướng dịch chuyển",
+  "power": "Công suất trung bình",
+  "invalid": "Nhập các số không âm, tối đa 20 ký tự. Góc từ 0° đến 180°; thời gian phải dương hoặc để trống.",
+  "empty": "Nhập lực, độ dịch chuyển và góc để tính công.",
+  "clear": "Xóa",
+  "example": "Tải ví dụ",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}
