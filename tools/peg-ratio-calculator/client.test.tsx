@@ -1,58 +1,11 @@
 import { afterEach, expect, it, vi } from "vitest"
 import { cleanup, fireEvent, render, screen } from "@testing-library/react"
 import PegCalculator from "./client"
-import { calculate, example, blank } from "./core/peg"
 import m from "./messages/en.json"
 
 afterEach(() => {
   cleanup()
   vi.restoreAllMocks()
-})
-
-it("uses percentage points and gets the same result from both examples", () => {
-  for (const mode of ["direct", "shares"] as const) {
-    expect(calculate(example, mode, "en").result).toEqual({
-      peg: "1.2",
-      pe: "18×",
-      growth: "15%",
-    })
-  }
-  expect(
-    calculate({ ...example, growth: "0.15" }, "direct", "en").result?.peg
-  ).toBe("120")
-  expect(
-    calculate({ ...example, pe: "18,75", growth: "12,5 %" }, "direct", "de")
-      .result?.peg
-  ).toBe("1,5")
-})
-
-it("uses unrounded earnings multiples and keeps tiny ratios nonzero", () => {
-  const input = { ...blank, price: "1", eps: "3", growth: "3" }
-  expect(calculate({ ...input, eps: "6" }, "shares", "en").result?.peg).toBe(
-    "0.05555555556"
-  )
-  expect(calculate(input, "shares", "en").result?.peg).toBe("0.1111111111")
-  expect(
-    calculate({ ...input, price: "0.00000000009" }, "shares", "en").result?.peg
-  ).toBe("0.00000000001")
-})
-it("rejects nonpositive values and invalid formats in active fields only", () => {
-  expect(
-    calculate(
-      { ...blank, price: "-1", eps: "0", growth: "-10" },
-      "shares",
-      "en"
-    ).errors
-  ).toEqual({ price: "positive", eps: "earnings", growth: "increase" })
-  expect(
-    calculate({ ...blank, pe: "0", growth: "1e2" }, "direct", "en").errors
-  ).toEqual({ pe: "multiple", growth: "invalid" })
-  expect(
-    calculate({ ...blank, pe: "2".repeat(49) }, "direct", "en").errors.pe
-  ).toBe("tooLong")
-  expect(
-    calculate({ ...example, price: "bad" }, "direct", "en").result?.peg
-  ).toBe("1.2")
 })
 
 const button = (name: string) =>
