@@ -6,7 +6,7 @@ Download de CSV en open deze in Excel of Google Sheets. Als alles in één kolom
 
 ## Wat betekent een rij?
 
-De tijdstempel geeft aan wanneer het afspelen eindigde in UTC. De standaardexport is nauwkeurig tot op de minuut. De duur is de afgespeelde tijd, niet de volledige lengte van een track. Bijvoorbeeld: `90000` milliseconden is 90 seconden. Om luistertijd per artiest te vergelijken, tel je de milliseconden op in een draaitabel en deel je door `3600000` voor uren.
+Het tijdstip geeft in UTC aan wanneer het afspelen stopte. De standaardexport is tot op de minuut nauwkeurig. De luistertijd geeft aan hoelang je daadwerkelijk hebt geluisterd, ongeacht de lengte van het nummer. Zo is `90000` milliseconden gelijk aan 90 seconden. Filter voor een vergelijking per artiest de kolom `type` op `track` om podcasts uit te sluiten. Groepeer in een draaitabel op `artist_or_show`, tel de waarden van `ms_played` op en deel door `3600000` voor de luistertijd in uren.
 
 ## Lege velden en privacy
 

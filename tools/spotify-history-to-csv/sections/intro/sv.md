@@ -6,7 +6,7 @@ Ladda ner CSV-filen och öppna den i Excel eller Google Sheets. Om allt visas i 
 
 ## Vad betyder en rad?
 
-Tidsstämpeln visar när uppspelningen slutade i UTC. Standardexporten har minutprecision. Tiden är den uppspelade tiden, inte låtens fulla längd. Till exempel är `90000` millisekunder 90 sekunder. För att jämföra lyssningstid per artist kan du summera millisekunderna i en pivottabell och dela med `3600000` för att få timmar.
+Tidsstämpeln visar när uppspelningen avslutades i UTC. Standardexporten anger tiden på minuten. Lyssningstiden visar hur länge du faktiskt lyssnade, oavsett låtens längd. Till exempel är `90000` millisekunder 90 sekunder. Välj bara `track` i kolumnen `type` för att utesluta poddar när du jämför artister. Gruppera efter `artist_or_show` i en pivottabell, summera `ms_played` och dela med `3600000` för att få timmar.
 
 ## Tomma fält och integritet
 

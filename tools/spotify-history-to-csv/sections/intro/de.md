@@ -6,7 +6,7 @@ Lade die CSV-Datei herunter und öffne sie in Excel oder Google Tabellen. Falls 
 
 ## Was bedeutet eine Zeile?
 
-Der Zeitstempel gibt das Ende der Wiedergabe in UTC an. Der Standardexport ist minutengenau. Die Dauer ist die gespielte Zeit, nicht die volle Länge eines Titels. Beispiel: `90000` Millisekunden sind 90 Sekunden. Um die Hörzeit nach Künstler zu vergleichen, summiere die Millisekunden in einer Pivot-Tabelle und teile sie für Stunden durch `3600000`.
+Der Zeitstempel gibt das Ende der Wiedergabe in UTC an, beim Standardexport auf die Minute genau. Die Dauer beschreibt die tatsächlich gehörte Zeit. Bei `90000` Millisekunden sind das 90 Sekunden, unabhängig von der Titellänge. Für einen Vergleich nach Künstler filterst du die Spalte `type` auf `track`, um Podcasts auszuschließen. Gruppiere in einer Pivot-Tabelle nach `artist_or_show`, summiere `ms_played` und teile die Summe durch `3600000`, um Stunden zu erhalten.
 
 ## Leere Felder und Datenschutz
 

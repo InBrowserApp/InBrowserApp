@@ -6,7 +6,7 @@ Descarga el CSV y ábrelo en Excel o Google Sheets. Si todo aparece en una colum
 
 ## ¿Qué significa una fila?
 
-La fecha y hora indican cuándo terminó la reproducción en UTC. La exportación estándar tiene precisión de minutos. La duración es el tiempo reproducido, no la duración completa de la canción. Por ejemplo, `90000` milisegundos son 90 segundos. Para comparar el tiempo de escucha por artista, suma los milisegundos en una tabla dinámica y divídelos entre `3600000` para obtener horas.
+La marca de tiempo indica cuándo terminó la reproducción en UTC. La exportación estándar tiene precisión de minutos. La duración refleja el tiempo que escuchaste, independientemente de la duración total de la canción. Por ejemplo, `90000` milisegundos equivalen a 90 segundos. Para comparar artistas, filtra la columna `type` por `track` para excluir los pódcasts. En una tabla dinámica, agrupa por `artist_or_show`, suma `ms_played` y divide entre `3600000` para obtener las horas.
 
 ## Campos vacíos y privacidad
 

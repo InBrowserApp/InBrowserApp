@@ -6,7 +6,7 @@ Baixe o CSV e abra-o no Excel ou no Google Sheets. Se tudo aparecer em uma colun
 
 ## O que significa uma linha?
 
-A data e hora registram quando a reprodução terminou em UTC. A exportação padrão tem precisão de minutos. A duração é o tempo reproduzido, não a duração total da música. Por exemplo, `90000` milissegundos equivalem a 90 segundos. Para comparar o tempo de escuta por artista, some os milissegundos em uma tabela dinâmica e divida por `3600000` para obter horas.
+A data e a hora indicam quando a reprodução terminou em UTC, com precisão de minutos na exportação padrão. A duração mostra quanto tempo você ouviu, independentemente da duração total da faixa. Por exemplo, `90000` milissegundos equivalem a 90 segundos. Para comparar artistas, filtre a coluna `type` pelo valor `track` para excluir os podcasts. Em uma tabela dinâmica, agrupe por `artist_or_show`, some os valores de `ms_played` e divida por `3600000` para obter as horas.
 
 ## Campos vazios e privacidade
 

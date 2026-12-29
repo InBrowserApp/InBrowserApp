@@ -6,7 +6,7 @@ Tải CSV xuống và mở bằng Excel hoặc Google Sheets. Nếu mọi thứ 
 
 ## Mỗi hàng có nghĩa là gì?
 
-Dấu thời gian ghi lại thời điểm kết thúc phát theo UTC. Bản xuất tiêu chuẩn có độ chính xác đến phút. Thời lượng là thời gian đã phát, không phải độ dài đầy đủ của bài hát. Ví dụ, `90000` mili giây là 90 giây. Để so sánh thời gian nghe theo nghệ sĩ, hãy cộng mili giây trong bảng tổng hợp rồi chia cho `3600000` để đổi ra giờ.
+Dấu thời gian cho biết thời điểm kết thúc phát theo UTC. Bản xuất thông thường ghi thời điểm chính xác đến phút. Thời lượng là khoảng thời gian thực tế bạn đã nghe, không phải độ dài cả bài hát. Ví dụ, `90000` mili giây bằng 90 giây. Để so sánh các nghệ sĩ, hãy lọc cột `type` để chỉ giữ `track` và loại podcast. Trong bảng tổng hợp, nhóm theo `artist_or_show`, cộng các giá trị `ms_played` rồi chia cho `3600000` để đổi sang giờ.
 
 ## Các trường để trống và quyền riêng tư
 

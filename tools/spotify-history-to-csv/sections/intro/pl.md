@@ -6,7 +6,7 @@ Pobierz CSV i otwórz go w Excelu lub Google Sheets. Jeśli wszystko pojawia si�
 
 ## Co oznacza wiersz?
 
-Znacznik czasu wskazuje zakończenie odtwarzania w UTC. Standardowy eksport podaje czas z dokładnością do minuty. Czas odtwarzania oznacza czas faktycznie odtworzony, a nie pełną długość utworu. Na przykład `90000` milisekund to 90 sekund. Aby porównać czas słuchania według wykonawców, zsumuj milisekundy w tabeli przestawnej i podziel przez `3600000`, by otrzymać godziny.
+Znacznik czasu określa koniec odtwarzania w UTC. Standardowy eksport podaje czas z dokładnością do minuty. Czas słuchania oznacza faktycznie odsłuchany fragment, niezależnie od długości utworu. Na przykład `90000` milisekund to 90 sekund. Aby porównać wykonawców, w kolumnie `type` wybierz tylko `track`, co wykluczy podcasty. W tabeli przestawnej pogrupuj dane według `artist_or_show`, zsumuj wartości `ms_played` i podziel przez `3600000`, aby uzyskać godziny.
 
 ## Puste pola i prywatność
 

@@ -6,7 +6,7 @@ Last ned CSV-filen og åpne den i Excel eller Google Sheets. Hvis alt vises i é
 
 ## Hva betyr en rad?
 
-Tidsstempelet viser når avspillingen sluttet i UTC. Standardeksporten har minuttnøyaktighet. Varigheten er tiden som ble spilt, ikke hele lengden på låten. For eksempel er `90000` millisekunder 90 sekunder. For å sammenligne lyttetid per artist kan du summere millisekundene i en pivottabell og dele på `3600000` for å få timer.
+Tidsstempelet viser når avspillingen sluttet i UTC. Standardeksporten angir tiden på minuttet. Varigheten viser hvor lenge du faktisk lyttet, uavhengig av lengden på låten. For eksempel er `90000` millisekunder 90 sekunder. For å sammenligne artister velger du bare `track` i kolonnen `type` for å utelate podkaster. Grupper etter `artist_or_show` i en pivottabell, summer `ms_played` og del på `3600000` for å få timer.
 
 ## Tomme felt og personvern
 

@@ -6,7 +6,7 @@ Scarica il CSV e aprilo in Excel o Google Sheets. Se tutto appare in una colonna
 
 ## Che cosa significa una riga?
 
-La data e l’ora indicano quando è terminata la riproduzione in UTC. L’esportazione standard ha precisione al minuto. La durata è il tempo riprodotto, non la lunghezza totale del brano. Per esempio, `90000` millisecondi sono 90 secondi. Per confrontare il tempo di ascolto per artista, somma i millisecondi in una tabella pivot e dividili per `3600000` per ottenere le ore.
+La data e l’ora indicano quando è finito l’ascolto in UTC, con precisione al minuto nell’esportazione standard. La durata indica il tempo effettivo di ascolto, indipendentemente dalla lunghezza del brano. Ad esempio, `90000` millisecondi equivalgono a 90 secondi. Per confrontare gli artisti, filtra la colonna `type` per `track` così da escludere i podcast. In una tabella pivot raggruppa per `artist_or_show`, somma i valori di `ms_played` e dividi per `3600000` per ottenere le ore.
 
 ## Campi vuoti e privacy
 

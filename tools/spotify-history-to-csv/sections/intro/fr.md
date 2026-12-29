@@ -6,7 +6,7 @@ Téléchargez le CSV et ouvrez-le dans Excel ou Google Sheets. Si tout apparaît
 
 ## Que signifie une ligne ?
 
-L’horodatage indique la fin de la lecture en UTC. L’export standard a une précision à la minute. La durée correspond au temps écouté, pas à la durée totale du titre. Par exemple, `90000` millisecondes font 90 secondes. Pour comparer le temps d’écoute par artiste, additionnez les millisecondes dans un tableau croisé dynamique et divisez par `3600000` pour obtenir des heures.
+L’horodatage indique la fin de l’écoute en UTC, à la minute près dans l’export standard. La durée indique le temps réellement écouté, indépendamment de la longueur du titre. Par exemple, `90000` millisecondes correspondent à 90 secondes. Pour comparer les artistes, ne gardez que les lignes où `type` vaut `track` afin d’exclure les podcasts. Dans un tableau croisé dynamique, regroupez les lignes par `artist_or_show`, additionnez les valeurs de `ms_played` et divisez par `3600000` pour obtenir des heures.
 
 ## Champs vides et confidentialité
 

@@ -6,7 +6,7 @@ CSV dosyasını indirin ve Excel veya Google Sheets’te açın. Her şey tek bi
 
 ## Bir satır ne anlama gelir?
 
-Zaman damgası, oynatmanın UTC olarak ne zaman bittiğini kaydeder. Standart dışa aktarma zamanı dakika hassasiyetinde verir. Süre, şarkının tam uzunluğu değil, dinlenen süredir. Örneğin `90000` milisaniye 90 saniyedir. Sanatçıya göre dinleme süresini karşılaştırmak için bir özet tabloda milisaniyeleri toplayın ve saat cinsinden sonuç için `3600000` değerine bölün.
+Zaman damgası, oynatmanın UTC’ye göre ne zaman bittiğini gösterir. Standart dışa aktarımda saat dakika hassasiyetindedir. Süre, parçanın uzunluğundan bağımsız olarak ne kadar dinlediğinizi gösterir. Örneğin `90000` milisaniye 90 saniyedir. Sanatçıları karşılaştırırken podcast’leri hariç tutmak için `type` sütununda yalnızca `track` değerini seçin. Özet tabloda `artist_or_show` alanına göre gruplandırın, `ms_played` değerlerini toplayın ve sonucu saate çevirmek için `3600000` sayısına bölün.
 
 ## Boş alanlar ve gizlilik
 

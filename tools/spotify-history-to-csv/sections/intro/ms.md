@@ -6,7 +6,7 @@ Muat turun CSV dan bukanya dalam Excel atau Google Sheets. Jika semuanya muncul 
 
 ## Apakah maksud satu baris?
 
-Cap masa merekodkan waktu main balik tamat dalam UTC. Eksport standard memberikan ketepatan hingga minit. Tempoh ialah masa yang dimainkan, bukan panjang penuh lagu. Contohnya, `90000` milisaat ialah 90 saat. Untuk membandingkan masa mendengar mengikut artis, jumlahkan milisaat dalam jadual pangsi dan bahagikan dengan `3600000` untuk mendapatkan jam.
+Cap masa menunjukkan waktu main balik tamat dalam UTC. Eksport biasa merekodkan waktu hingga ke minit. Tempoh merujuk kepada masa sebenar anda mendengar tanpa mengira panjang lagu. Contohnya, `90000` milisaat bersamaan dengan 90 saat. Untuk membandingkan artis tanpa menyertakan podcast, pilih `track` sahaja dalam lajur `type`. Dalam jadual pangsi, kumpulkan data mengikut `artist_or_show`, jumlahkan nilai `ms_played` dan bahagi dengan `3600000` untuk memperoleh jumlah jam.
 
 ## Medan kosong dan privasi
 

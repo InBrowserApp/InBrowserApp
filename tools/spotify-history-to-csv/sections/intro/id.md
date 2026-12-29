@@ -6,7 +6,7 @@ Unduh CSV dan buka di Excel atau Google Sheets. Jika semuanya muncul dalam satu 
 
 ## Apa arti setiap baris?
 
-Cap waktu mencatat waktu pemutaran berakhir dalam UTC. Ekspor standar memiliki ketelitian hingga menit. Durasi adalah waktu yang diputar, bukan panjang penuh lagu. Contohnya, `90000` milidetik adalah 90 detik. Untuk membandingkan waktu mendengarkan menurut artis, jumlahkan milidetik dalam tabel pivot dan bagi dengan `3600000` untuk mendapatkan jam.
+Stempel waktu menunjukkan kapan pemutaran selesai dalam UTC. Ekspor standar mencatat waktu hingga menit. Durasi menunjukkan waktu yang benar-benar kamu habiskan untuk mendengarkan, terlepas dari panjang lagu. Misalnya, `90000` milidetik sama dengan 90 detik. Untuk membandingkan artis tanpa menyertakan podcast, pilih hanya `track` di kolom `type`. Di tabel pivot, kelompokkan berdasarkan `artist_or_show`, jumlahkan nilai `ms_played`, lalu bagi dengan `3600000` untuk mendapatkan jumlah jam.
 
 ## Kolom kosong dan privasi
 
