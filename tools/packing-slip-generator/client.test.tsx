@@ -21,7 +21,10 @@ test("prints only this parcel and clears private details", () => {
   vi.stubGlobal("print", vi.fn())
   const { button, print } = open()
   const slip = document.querySelector(".slip-print")!
-  expect(slip.textContent).toContain("Total units 3")
+  const lastGroup = slip.querySelector("tbody:last-child")!
+  expect(lastGroup.querySelectorAll("tr").length).toBe(2)
+  expect(lastGroup.textContent).toContain(m.sampleOther)
+  expect(lastGroup.textContent).toContain("Total units 3")
   expect(slip.textContent).toContain(m.sampleNote)
   expect(slip.textContent).not.toMatch(/price|tax|payment/i)
   fireEvent.click(print)

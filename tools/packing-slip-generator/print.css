@@ -38,7 +38,8 @@
     margin-block-start: 5mm;
   }
 
-  .slip-print :is(.slip-addresses, tr) {
+  /* The last item and the total share one row group. */
+  .slip-print :is(.slip-addresses, tbody) {
     break-inside: avoid;
   }
 

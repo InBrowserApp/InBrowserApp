@@ -65,6 +65,7 @@ export default function PackingSlip({ messages: m, lang }: Props) {
       </div>
     )
   }
+  const units = quantities.reduce((a, b) => a + b, 0n)
   const paper = (
     <div className="slip-paper grid gap-5 rounded-xl border bg-card p-4 text-sm [overflow-wrap:anywhere] sm:p-6">
       <div className="flex flex-wrap items-start justify-between gap-3 border-b pb-4">
@@ -100,9 +101,9 @@ export default function PackingSlip({ messages: m, lang }: Props) {
             ))}
           </tr>
         </thead>
-        <tbody>
-          {rows.map((r, i) => (
-            <tr key={r.id}>
+        {rows.map((r, i) => (
+          <tbody key={r.id}>
+            <tr>
               {columns.map((k) => (
                 <td key={k} className="pe-2 last:pe-0 last:text-end">
                   <bdi>
@@ -115,13 +116,16 @@ export default function PackingSlip({ messages: m, lang }: Props) {
                 </td>
               ))}
             </tr>
-          ))}
-        </tbody>
+            {i === rows.length - 1 && (
+              <tr>
+                <td colSpan={columns.length} className="text-end font-semibold">
+                  {m.total} {complete ? fmt.format(units) : "—"}
+                </td>
+              </tr>
+            )}
+          </tbody>
+        ))}
       </table>
-      <p className="text-end font-semibold">
-        {m.total}{" "}
-        {complete ? fmt.format(quantities.reduce((a, b) => a + b, 0n)) : "—"}
-      </p>
       {visible.test(draft.notes) && (
         <div>
           <p className="font-medium">{m.notes}</p>
@@ -147,19 +151,15 @@ export default function PackingSlip({ messages: m, lang }: Props) {
                 to: "Alex Lee\n48 Pine Street\nSeattle, WA 98101",
                 notes: m.sampleNote,
               })
+              const id = next.current++
               setRows([
                 {
-                  ...blank,
+                  id: 0,
                   item: m.sampleItem,
                   sku: "NB-01",
                   quantity: fmt.format(2),
                 },
-                {
-                  ...blank,
-                  id: next.current++,
-                  item: m.sampleOther,
-                  sku: "PN-02",
-                },
+                { ...blank, id, item: m.sampleOther, sku: "PN-02" },
               ])
               focusOrder()
             }}
