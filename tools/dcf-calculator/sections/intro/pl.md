@@ -6,7 +6,7 @@ Stosuj jedną walutę i skalę. Jeśli przepływy i dług netto podajesz w milio
 
 ## Jak łączą się dwa etapy?
 
-Każdy rok prognozy rośnie względem poprzedniego. Podziel przepływ na koniec każdego roku przez `(1 + WACC)^rok`. Dla kolejnych lat pomnóż ostatni prognozowany przepływ przez `1 + g` i podziel przez `WACC − g`, gdzie g oznacza wzrost wieczysty. Otrzymaną na koniec prognozy wartość rezydualną zdyskontuj do dziś i dodaj do wartości bieżącej prognozy.
+Zacznij od FCFF z roku bazowego. Dla każdego roku prognozy pomnóż FCFF z poprzedniego roku przez `1 + roczna stopa wzrostu`. Podziel przepływ na koniec każdego roku przez `(1 + WACC)^rok`. Dla kolejnych lat pomnóż ostatni prognozowany przepływ przez `1 + g` i podziel przez `WACC − g`, gdzie g oznacza wzrost wieczysty. Otrzymaną na koniec prognozy wartość rezydualną zdyskontuj do dziś i dodaj do wartości bieżącej prognozy.
 
 Przy rocznym FCFF równym 100, zerowym wzroście i stopie 10% pierwsze pięć lat jest dziś warte 379,08, a kolejne lata 620,92. Wartość przedsiębiorstwa wynosi 1000. Po odjęciu długu netto 200 i podzieleniu pozostałych 800 przez 40 akcji otrzymujemy **20 na akcję**.
 

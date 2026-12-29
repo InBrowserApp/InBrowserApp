@@ -6,7 +6,7 @@ Tek bir para birimi ve ölçek kullanın. Nakit akışı ve net borç milyon cin
 
 ## İki aşama nasıl birleşir?
 
-Her tahmin yılı bir önceki yıldan büyür. Her yıl sonu nakit akışını `(1 + WACC)^yıl` değerine bölün. Sonraki yıllar için son tahmini nakit akışını `1 + g` ile çarpıp `WACC − g` değerine bölün; g sonsuz büyümedir. Tahmin dönemi sonundaki nihai değeri bugüne indirgeyip tahminlerin bugünkü değerine ekleyin.
+Her yılın nakit akışını, önceki yılın tutarına tahmini büyüme oranını uygulayarak hesaplayın. Her yıl sonu nakit akışını `(1 + WACC)^yıl` değerine bölün. Sonraki yıllar için son tahmini nakit akışını `1 + g` ile çarpıp `WACC − g` değerine bölün; g sonsuz büyümedir. Tahmin dönemi sonundaki nihai değeri bugüne indirgeyip tahminlerin bugünkü değerine ekleyin.
 
 Yıllık FCFF 100, büyüme sıfır ve iskonto oranı %10 ise ilk beş yılın bugünkü değeri 379,08, sonraki yılların katkısı 620,92 olur. İşletme değeri 1.000’dir. 200 net borç çıkarılıp kalan 800, 40 hisseye bölündüğünde **hisse başına 20** elde edilir.
 

@@ -5793,6 +5793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-3d-shape-nets",
   },
   {
+    category: "document",
+    name: "Blodtrykksskjema til utskrift",
+    slug: "printable-blood-pressure-log",
+  },
+  {
     category: "pdf",
     name: "Sirkelmaler til utskrift",
     slug: "printable-circle-templates",

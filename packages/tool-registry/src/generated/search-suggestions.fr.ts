@@ -5793,6 +5793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-3d-shape-nets",
   },
   {
+    category: "document",
+    name: "Relevé de tension artérielle à imprimer",
+    slug: "printable-blood-pressure-log",
+  },
+  {
     category: "pdf",
     name: "Gabarits de cercles à imprimer",
     slug: "printable-circle-templates",

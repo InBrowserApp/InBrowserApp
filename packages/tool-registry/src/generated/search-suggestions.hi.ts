@@ -5793,6 +5793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-3d-shape-nets",
   },
   {
+    category: "document",
+    name: "प्रिंट करने योग्य ब्लड प्रेशर चार्ट",
+    slug: "printable-blood-pressure-log",
+  },
+  {
     category: "pdf",
     name: "प्रिंट करने योग्य गोल टेम्पलेट",
     slug: "printable-circle-templates",

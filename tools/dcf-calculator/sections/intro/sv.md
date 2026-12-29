@@ -6,7 +6,7 @@ Använd en valuta och samma skala. Om kassaflöde och nettoskuld anges i miljone
 
 ## Hur hänger de två faserna ihop?
 
-Varje prognosår växer från föregående år. Dividera varje kassaflöde vid årets slut med `(1 + WACC)^år`. För senare år multiplicerar du det sista prognostiserade kassaflödet med `1 + g` och dividerar med `WACC − g`, där g är evig tillväxt. Diskontera slutvärdet från prognosens slut till i dag och lägg det till prognosens nuvärde.
+Utgå från basårets FCFF. För varje prognosår multiplicerar du föregående års FCFF med `1 + årlig tillväxttakt`. Dividera varje kassaflöde vid årets slut med `(1 + WACC)^år`. För senare år multiplicerar du det sista prognostiserade kassaflödet med `1 + g` och dividerar med `WACC − g`, där g är evig tillväxt. Diskontera slutvärdet från prognosens slut till i dag och lägg det till prognosens nuvärde.
 
 Med årligt FCFF på 100, noll tillväxt och 10 % diskonteringsränta är de första fem åren värda 379,08 i dag och de följande åren 620,92. Företagsvärdet är 1 000. Dra av nettoskuld på 200 och dela återstående 800 med 40 aktier för **20 per aktie**.
 

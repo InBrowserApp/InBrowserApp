@@ -5793,6 +5793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-3d-shape-nets",
   },
   {
+    category: "document",
+    name: "Blutdrucktagebuch zum Ausdrucken",
+    slug: "printable-blood-pressure-log",
+  },
+  {
     category: "pdf",
     name: "Kreisvorlagen zum Ausdrucken",
     slug: "printable-circle-templates",

@@ -1,6 +1,6 @@
 {
   "inputs": "Bewertungsannahmen",
-  "cash": "Freier Cashflow an das Unternehmen im Basisjahr (FCFF)",
+  "cash": "Freier Cashflow des Unternehmens im Basisjahr (FCFF)",
   "growth": "Jährliches FCFF-Wachstum (%)",
   "years": "Prognosejahre",
   "rate": "Kapitalkosten (WACC, %)",

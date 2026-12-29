@@ -5793,6 +5793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-3d-shape-nets",
   },
   {
+    category: "document",
+    name: "Bảng theo dõi huyết áp để in",
+    slug: "printable-blood-pressure-log",
+  },
+  {
     category: "pdf",
     name: "Mẫu hình tròn để in",
     slug: "printable-circle-templates",

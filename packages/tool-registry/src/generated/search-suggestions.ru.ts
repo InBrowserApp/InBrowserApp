@@ -5793,6 +5793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-3d-shape-nets",
   },
   {
+    category: "document",
+    name: "Дневник артериального давления для печати",
+    slug: "printable-blood-pressure-log",
+  },
+  {
     category: "pdf",
     name: "Шаблоны кругов для печати",
     slug: "printable-circle-templates",

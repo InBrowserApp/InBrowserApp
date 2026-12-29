@@ -5793,6 +5793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-3d-shape-nets",
   },
   {
+    category: "document",
+    name: "Registro de presión arterial para imprimir",
+    slug: "printable-blood-pressure-log",
+  },
+  {
     category: "pdf",
     name: "Plantillas de círculos para imprimir",
     slug: "printable-circle-templates",

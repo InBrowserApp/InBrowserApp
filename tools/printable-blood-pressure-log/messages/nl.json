@@ -1,0 +1,20 @@
+{
+  "start": "Startdatum",
+  "blank": "Datums leeg laten",
+  "paper": "Papierformaat",
+  "letter": "US Letter",
+  "print": "Afdrukken of opslaan als pdf",
+  "invalid": "Kies een startdatum waarmee zeven opeenvolgende dagen mogelijk zijn.",
+  "title": "Bloeddrukdagboek",
+  "name": "Naam",
+  "date": "Datum",
+  "time": "Tijd",
+  "morning": "Ochtend",
+  "evening": "Avond",
+  "first": "Meting 1",
+  "second": "Meting 2",
+  "pulse": "Hartslag",
+  "bpm": "sl/min",
+  "notes": "Notities",
+  "order": "Noteer in elk meetvak eerst de bovendruk en dan de onderdruk, met een schuine streep (/) ertussen."
+}

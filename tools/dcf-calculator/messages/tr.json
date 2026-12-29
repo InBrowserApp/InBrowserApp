@@ -2,7 +2,7 @@
   "inputs": "Değerleme varsayımları",
   "cash": "Baz yıl firmaya serbest nakit akışı (FCFF)",
   "growth": "Yıllık FCFF büyümesi (%)",
-  "years": "Tahmin yılı",
+  "years": "Tahmin süresi (yıl)",
   "rate": "İskonto oranı (WACC, %)",
   "terminal": "Sonsuz büyüme (%)",
   "debt": "Net borç (varsayılan 0)",

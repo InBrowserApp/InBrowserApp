@@ -6,7 +6,7 @@
   "rate": "Stopa dyskontowa (WACC, %)",
   "terminal": "Wzrost wieczysty (%)",
   "debt": "Dług netto (domyślnie 0)",
-  "shares": "Akcje w obrocie (opcjonalnie)",
+  "shares": "Liczba akcji (opcjonalnie)",
   "hint": "Użyj tej samej skali dla kwot i liczby akcji, np. milionów. Gotówkę netto wpisz jako ujemny dług.",
   "clear": "Wyczyść",
   "example": "Wczytaj przykład",

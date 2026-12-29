@@ -20,7 +20,7 @@
   "perShare": "Nilai per saham",
   "negative": "Utang bersih melebihi nilai perusahaan. Sisa negatif menunjukkan kekurangan, bukan harga saham negatif.",
   "forecast": "Nilai kini arus kas proyeksi",
-  "continuing": "Nilai kini nilai terminal",
+  "continuing": "Nilai terminal setelah didiskontokan",
   "weight": "Porsi nilai terminal terhadap nilai perusahaan",
   "year": "Tahun",
   "flow": "FCFF proyeksi",

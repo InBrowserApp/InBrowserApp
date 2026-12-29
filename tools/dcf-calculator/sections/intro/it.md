@@ -6,7 +6,7 @@ Usa una sola valuta e la stessa scala. Se flussi e debito netto sono in milioni,
 
 ## Come si collegano le due fasi?
 
-Ogni anno di previsione cresce rispetto al precedente. Dividi ogni flusso di fine anno per `(1 + WACC)^anno`. Per gli anni successivi moltiplica l’ultimo flusso previsto per `1 + g` e dividi per `WACC − g`, dove g è la crescita perpetua. Attualizza il valore terminale ottenuto alla fine delle previsioni e sommalo al valore attuale dei flussi previsti.
+Parti dal FCFF dell’anno base. Per ogni anno di previsione, moltiplica il FCFF dell’anno precedente per `1 + tasso di crescita annuo`. Dividi ogni flusso di fine anno per `(1 + WACC)^anno`. Per gli anni successivi moltiplica l’ultimo flusso previsto per `1 + g` e dividi per `WACC − g`, dove g è la crescita perpetua. Attualizza il valore terminale ottenuto alla fine delle previsioni e sommalo al valore attuale dei flussi previsti.
 
 Con FCFF annuo di 100, crescita zero e tasso del 10%, i primi cinque anni valgono oggi 379,08 e quelli successivi 620,92. Il valore d’impresa è 1.000. Sottraendo 200 di debito netto e dividendo gli 800 rimanenti per 40 azioni si ottengono **20 per azione**.
 

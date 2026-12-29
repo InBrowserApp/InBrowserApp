@@ -20,7 +20,7 @@
   "perShare": "Valeur par action",
   "negative": "La dette nette dépasse la valeur d’entreprise. Le solde négatif représente un déficit, pas un cours de Bourse négatif.",
   "forecast": "Valeur actualisée des flux prévisionnels",
-  "continuing": "Valeur actualisée de la valeur terminale",
+  "continuing": "Valeur terminale actualisée",
   "weight": "Part de la valeur terminale dans la valeur d’entreprise",
   "year": "Année",
   "flow": "FCFF prévisionnel",

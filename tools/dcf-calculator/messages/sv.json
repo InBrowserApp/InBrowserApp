@@ -16,7 +16,7 @@
   "spread": "WACC måste vara högre än den eviga tillväxten.",
   "empty": "Ange FCFF, båda tillväxttakterna och WACC för att beräkna värdet.",
   "enterprise": "Företagsvärde",
-  "equity": "Eget kapitalvärde",
+  "equity": "Värde på eget kapital",
   "perShare": "Värde per aktie",
   "negative": "Nettoskulden överstiger företagsvärdet. Det negativa restbeloppet är ett underskott, inte en negativ aktiekurs.",
   "forecast": "Nuvärde av prognostiserade kassaflöden",

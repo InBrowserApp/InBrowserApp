@@ -49261,7 +49261,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       hi: {
         name: "DCF कैलकुलेटर",
         description:
-          "रियायती नकदी प्रवाह (DCF) से उद्यम मूल्य, इक्विटी मूल्य और प्रति शेयर मूल्य का अनुमान लगाएँ। वार्षिक पूर्वानुमान और अंतिम मूल्य का योगदान देखें।",
+          "डिस्काउंटेड कैश फ्लो (DCF) से उद्यम मूल्य, इक्विटी मूल्य और प्रति शेयर मूल्य का अनुमान लगाएँ। वार्षिक पूर्वानुमान और अंतिम मूल्य का योगदान देखें।",
       },
       id: {
         name: "Kalkulator DCF",
@@ -49281,7 +49281,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       ko: {
         name: "DCF 계산기",
         description:
-          "할인현금흐름(DCF)으로 기업 가치, 지분 가치와 주당 가치를 추정하고 연도별 전망과 잔존가치의 기여도를 확인합니다.",
+          "현금흐름할인법(DCF)으로 기업 가치, 지분 가치와 주당 가치를 추정하고 연도별 전망과 잔존가치의 기여도를 확인합니다.",
       },
       ms: {
         name: "Kalkulator DCF",
@@ -49306,7 +49306,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       pt: {
         name: "Calculadora DCF",
         description:
-          "Estime o valor da empresa, do patrimônio e por ação com fluxos de caixa descontados. Veja as projeções anuais e a contribuição do valor terminal.",
+          "Estime o valor da empresa, do capital próprio e por ação pelo método do fluxo de caixa descontado. Veja as projeções anuais e a contribuição do valor terminal.",
       },
       ru: {
         name: "Калькулятор DCF",
@@ -49316,7 +49316,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       sv: {
         name: "DCF-kalkylator",
         description:
-          "Beräkna företagsvärde, eget kapitalvärde och värde per aktie med diskonterade kassaflöden. Se årsprognoser och slutvärdets bidrag.",
+          "Beräkna företagsvärdet, värdet på eget kapital och värdet per aktie med diskonterade kassaflöden. Se årsprognoser och slutvärdets bidrag.",
       },
       th: {
         name: "เครื่องคำนวณ DCF",
@@ -151095,6 +151095,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         name: "可列印的立體圖形展開圖",
         description:
           "製作正方體、正四面體、正八面體、四角錐或三角柱紙模型。下載附有摺線的 A4 或美規 Letter 尺寸 PDF，也可加上黏貼片。",
+      },
+    },
+  },
+  {
+    slug: "printable-blood-pressure-log",
+    category: "document",
+    secondaryCategories: ["pdf"],
+    icon: "activity",
+    tags: [
+      "blood pressure log",
+      "printable blood pressure chart",
+      "home blood pressure diary",
+      "BP recording sheet",
+      "morning and evening",
+      "pulse",
+      "weekly log",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "جدول متابعة ضغط الدم للطباعة",
+        description:
+          "اطبع جدولًا أسبوعيًا لمتابعة ضغط الدم أو احفظه بصيغة PDF. أضف التواريخ أو اتركها فارغة وسجّل قراءتين والنبض والملاحظات صباحًا ومساءً.",
+      },
+      de: {
+        name: "Blutdrucktagebuch zum Ausdrucken",
+        description:
+          "Drucke ein Blutdrucktagebuch für sieben Tage oder speichere es als PDF. Mit oder ohne Datum, mit Platz für je zwei Messungen, Puls und Notizen morgens und abends.",
+      },
+      en: {
+        name: "Printable Blood Pressure Log",
+        description:
+          "Print a weekly blood pressure log or save it as a PDF. Add dates or leave them blank, with space for two readings, pulse and notes each morning and evening.",
+      },
+      es: {
+        name: "Registro de presión arterial para imprimir",
+        description:
+          "Imprime un registro semanal de presión arterial o guárdalo en PDF. Con o sin fechas, incluye dos lecturas, pulso y notas por la mañana y por la noche.",
+      },
+      fr: {
+        name: "Relevé de tension artérielle à imprimer",
+        description:
+          "Imprimez un relevé hebdomadaire de tension ou enregistrez-le en PDF. Avec ou sans dates, notez deux mesures, le pouls et vos remarques matin et soir.",
+      },
+      he: {
+        name: "טבלת מעקב לחץ דם להדפסה",
+        description:
+          "הדפיסו טבלת לחץ דם שבועית או שמרו אותה כקובץ PDF, עם תאריכים או בלעדיהם. בכל בוקר וערב יש מקום לשתי מדידות, לדופק ולהערות.",
+      },
+      hi: {
+        name: "प्रिंट करने योग्य ब्लड प्रेशर चार्ट",
+        description:
+          "साप्ताहिक ब्लड प्रेशर चार्ट प्रिंट करें या PDF में सहेजें। तारीखें भरें या खाली छोड़ें। सुबह और शाम दो-दो रीडिंग, नाड़ी की दर और नोट लिखने की जगह है।",
+      },
+      id: {
+        name: "Tabel pemantauan tekanan darah siap cetak",
+        description:
+          "Cetak tabel tekanan darah mingguan atau simpan sebagai PDF. Sertakan tanggal atau biarkan kosong. Catat dua hasil pengukuran, denyut nadi, dan catatan setiap pagi dan malam.",
+      },
+      it: {
+        name: "Diario della pressione arteriosa da stampare",
+        description:
+          "Stampa il diario settimanale della pressione o salvalo in PDF. Con o senza date, lascia spazio a due misurazioni, pulsazioni e note al mattino e alla sera.",
+      },
+      ja: {
+        name: "印刷用の血圧記録表",
+        description:
+          "1週間分の家庭血圧記録表を印刷、またはPDFで保存できます。日付入りと空欄を選べ、朝晩それぞれ2回分の血圧、脈拍、メモを書き込めます。",
+      },
+      ko: {
+        name: "인쇄용 혈압 기록표",
+        description:
+          "일주일치 가정혈압 기록표를 인쇄하거나 PDF로 저장하세요. 날짜를 넣거나 비워 두고 아침과 저녁마다 혈압 측정값 두 개, 맥박, 메모를 기록할 수 있습니다.",
+      },
+      ms: {
+        name: "Jadual rekod tekanan darah untuk dicetak",
+        description:
+          "Cetak rekod tekanan darah mingguan atau simpan sebagai PDF. Sertakan tarikh atau biarkan kosong. Catat dua bacaan, nadi dan nota setiap pagi dan petang.",
+      },
+      nl: {
+        name: "Bloeddrukdagboek om af te drukken",
+        description:
+          "Print een bloeddrukdagboek voor een week of bewaar het als pdf. Kies met of zonder datums, met elke ochtend en avond ruimte voor twee metingen, pols en notities.",
+      },
+      no: {
+        name: "Blodtrykksskjema til utskrift",
+        description:
+          "Skriv ut et ukeskjema for blodtrykk eller lagre det som PDF. Velg med eller uten datoer, med plass til to målinger, puls og notater morgen og kveld.",
+      },
+      pl: {
+        name: "Dzienniczek pomiarów ciśnienia do druku",
+        description:
+          "Wydrukuj tygodniowy dzienniczek ciśnienia lub zapisz PDF. Wybierz wersję z datami lub bez. Rano i wieczorem jest miejsce na dwa pomiary, tętno i uwagi.",
+      },
+      pt: {
+        name: "Tabela de pressão arterial para imprimir",
+        description:
+          "Imprima a tabela semanal de pressão arterial ou salve em PDF. Com ou sem datas, há espaço para duas medições, pulso e anotações de manhã e à noite.",
+      },
+      ru: {
+        name: "Дневник артериального давления для печати",
+        description:
+          "Распечатайте дневник давления на неделю или сохраните в PDF. С датами или без них, с местом для двух измерений, пульса и заметок утром и вечером.",
+      },
+      sv: {
+        name: "Blodtrycksdagbok att skriva ut",
+        description:
+          "Skriv ut en blodtrycksdagbok för en vecka eller spara som PDF. Välj med eller utan datum. Det finns plats för två mätningar, puls och anteckningar morgon och kväll.",
+      },
+      th: {
+        name: "ตารางบันทึกความดันโลหิตสำหรับพิมพ์",
+        description:
+          "พิมพ์ตารางบันทึกความดันโลหิตรายสัปดาห์หรือบันทึกเป็น PDF เลือกใส่วันที่หรือเว้นว่าง มีช่องจดค่าที่วัดได้สองครั้ง ชีพจร และหมายเหตุทั้งเช้าและเย็น",
+      },
+      tr: {
+        name: "Yazdırılabilir tansiyon takip çizelgesi",
+        description:
+          "Haftalık tansiyon takip çizelgesini tarihli veya tarihsiz yazdırın ya da PDF olarak kaydedin. Sabah ve akşam ikişer ölçüm, nabız ve not alanları bulunur.",
+      },
+      vi: {
+        name: "Bảng theo dõi huyết áp để in",
+        description:
+          "In bảng theo dõi huyết áp hằng tuần hoặc lưu dưới dạng PDF. Có thể điền hoặc để trống ngày, ghi hai lần đo, mạch và ghi chú vào mỗi buổi sáng và tối.",
+      },
+      "zh-CN": {
+        name: "可打印的家庭血压记录表",
+        description:
+          "打印一周的家庭血压记录表或保存为 PDF。可自动填入日期，也可留空。每天早晚各留出两次血压读数、脉搏和备注的填写位置。",
+      },
+      "zh-TW": {
+        name: "可列印的居家血壓紀錄表",
+        description:
+          "列印一週的居家血壓紀錄表或另存為 PDF。日期可自動填入或留白，每天早晚各有兩次血壓測量值、脈搏與備註的欄位。",
       },
     },
   },

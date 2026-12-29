@@ -6,7 +6,7 @@ Use uma única moeda e escala. Se fluxo e dívida líquida estiverem em milhões
 
 ## Como as duas etapas se relacionam?
 
-Cada ano projetado cresce a partir do anterior. Divida cada fluxo de fim de ano por `(1 + WACC)^ano`. Para os anos seguintes, multiplique o último fluxo projetado por `1 + g` e divida por `WACC − g`, em que g é o crescimento perpétuo. Desconte o valor terminal, calculado no fim da projeção, até hoje e some-o ao valor presente dos fluxos projetados.
+Comece com o FCFF do ano-base. Para cada ano da projeção, multiplique o FCFF do ano anterior por `1 + taxa de crescimento anual`. Divida cada fluxo de fim de ano por `(1 + WACC)^ano`. Para os anos seguintes, multiplique o último fluxo projetado por `1 + g` e divida por `WACC − g`, em que g é o crescimento perpétuo. Desconte o valor terminal, calculado no fim da projeção, até hoje e some-o ao valor presente dos fluxos projetados.
 
 Com FCFF anual de 100, crescimento zero e taxa de 10%, os primeiros cinco anos valem hoje 379,08 e os demais contribuem com 620,92. O valor da empresa é 1.000. Subtraindo dívida líquida de 200 e dividindo os 800 restantes por 40 ações, obtêm-se **20 por ação**.
 

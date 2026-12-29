@@ -106538,6 +106538,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "printable-blood-pressure-log",
+    language: "ar",
+  },
+  {
+    slug: "printable-blood-pressure-log",
+    language: "de",
+  },
+  {
+    slug: "printable-blood-pressure-log",
+    language: "en",
+  },
+  {
+    slug: "printable-blood-pressure-log",
+    language: "es",
+  },
+  {
+    slug: "printable-blood-pressure-log",
+    language: "fr",
+  },
+  {
+    slug: "printable-blood-pressure-log",
+    language: "he",
+  },
+  {
+    slug: "printable-blood-pressure-log",
+    language: "hi",
+  },
+  {
+    slug: "printable-blood-pressure-log",
+    language: "id",
+  },
+  {
+    slug: "printable-blood-pressure-log",
+    language: "it",
+  },
+  {
+    slug: "printable-blood-pressure-log",
+    language: "ja",
+  },
+  {
+    slug: "printable-blood-pressure-log",
+    language: "ko",
+  },
+  {
+    slug: "printable-blood-pressure-log",
+    language: "ms",
+  },
+  {
+    slug: "printable-blood-pressure-log",
+    language: "nl",
+  },
+  {
+    slug: "printable-blood-pressure-log",
+    language: "no",
+  },
+  {
+    slug: "printable-blood-pressure-log",
+    language: "pl",
+  },
+  {
+    slug: "printable-blood-pressure-log",
+    language: "pt",
+  },
+  {
+    slug: "printable-blood-pressure-log",
+    language: "ru",
+  },
+  {
+    slug: "printable-blood-pressure-log",
+    language: "sv",
+  },
+  {
+    slug: "printable-blood-pressure-log",
+    language: "th",
+  },
+  {
+    slug: "printable-blood-pressure-log",
+    language: "tr",
+  },
+  {
+    slug: "printable-blood-pressure-log",
+    language: "vi",
+  },
+  {
+    slug: "printable-blood-pressure-log",
+    language: "zh-CN",
+  },
+  {
+    slug: "printable-blood-pressure-log",
+    language: "zh-TW",
+  },
+  {
     slug: "printable-circle-templates",
     language: "ar",
   },

@@ -5793,6 +5793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-3d-shape-nets",
   },
   {
+    category: "document",
+    name: "可打印的家庭血压记录表",
+    slug: "printable-blood-pressure-log",
+  },
+  {
     category: "pdf",
     name: "可打印圆形模板",
     slug: "printable-circle-templates",

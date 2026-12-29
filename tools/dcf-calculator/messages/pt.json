@@ -16,7 +16,7 @@
   "spread": "O WACC deve superar o crescimento perpétuo.",
   "empty": "Informe o FCFF, as duas taxas de crescimento e o WACC para estimar o valor.",
   "enterprise": "Valor da empresa",
-  "equity": "Valor do patrimônio",
+  "equity": "Valor do capital próprio",
   "perShare": "Valor por ação",
   "negative": "A dívida líquida supera o valor da empresa. O saldo negativo representa uma insuficiência, não um preço negativo da ação.",
   "forecast": "Valor presente dos fluxos projetados",

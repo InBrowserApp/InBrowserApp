@@ -6,7 +6,7 @@ Gunakan satu mata wang dan skala. Jika aliran tunai dan hutang bersih dalam juta
 
 ## Bagaimana kedua-dua peringkat berkait
 
-Aliran tunai setiap tahun unjuran berkembang daripada tahun sebelumnya. Diskaunkan aliran tunai pada akhir setiap tahun dengan membahagikannya dengan `(1 + WACC)^year`. Bagi tahun berikutnya, darabkan aliran tunai unjuran terakhir dengan `1 + g` dan bahagikan dengan `WACC − g`, dengan g ialah pertumbuhan kekal. Hasilnya ialah nilai terminal pada akhir unjuran. Diskaunkannya kepada nilai hari ini sebelum menambahkannya kepada nilai kini unjuran.
+Bagi setiap tahun unjuran, darabkan FCFF tahun sebelumnya dengan `1 + kadar pertumbuhan tahunan`. Diskaunkan aliran tunai pada akhir setiap tahun dengan membahagikannya dengan `(1 + WACC)^year`. Bagi tahun berikutnya, darabkan aliran tunai unjuran terakhir dengan `1 + g` dan bahagikan dengan `WACC − g`, dengan g ialah pertumbuhan kekal. Hasilnya ialah nilai terminal pada akhir unjuran. Diskaunkannya kepada nilai hari ini sebelum menambahkannya kepada nilai kini unjuran.
 
 Contohnya, dengan FCFF tahunan 100, pertumbuhan sifar dan kadar diskaun 10%, nilai kini lima tahun pertama ialah 379.08. Tahun selebihnya menyumbang 620.92. Nilai perusahaan ialah 1,000. Tolak hutang bersih 200 dan bahagikan baki 800 dengan 40 saham untuk mendapat **20 sesaham**.
 

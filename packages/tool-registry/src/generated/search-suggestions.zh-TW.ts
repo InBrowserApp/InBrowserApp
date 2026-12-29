@@ -5793,6 +5793,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-3d-shape-nets",
   },
   {
+    category: "document",
+    name: "可列印的居家血壓紀錄表",
+    slug: "printable-blood-pressure-log",
+  },
+  {
     category: "pdf",
     name: "可列印的圓形範本",
     slug: "printable-circle-templates",

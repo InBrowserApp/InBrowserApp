@@ -6,7 +6,7 @@ Utilisez une seule devise et la même échelle. Si les flux et la dette nette so
 
 ## Comment les deux phases s’articulent-elles ?
 
-Chaque année de prévision croît à partir de la précédente. Divisez chaque flux de fin d’année par `(1 + WACC)^année`. Pour les années suivantes, multipliez le dernier flux prévu par `1 + g` et divisez par `WACC − g`, où g est la croissance perpétuelle. La valeur terminale obtenue à la fin des prévisions est actualisée à aujourd’hui puis ajoutée à la valeur actualisée des prévisions.
+Partez du FCFF de l’année de référence. Pour chaque année de prévision, multipliez le FCFF de l’année précédente par `1 + taux de croissance annuel`. Divisez chaque flux de fin d’année par `(1 + WACC)^année`. Pour les années suivantes, multipliez le dernier flux prévu par `1 + g` et divisez par `WACC − g`, où g est la croissance perpétuelle. La valeur terminale obtenue à la fin des prévisions est actualisée à aujourd’hui puis ajoutée à la valeur actualisée des prévisions.
 
 Avec un FCFF annuel de 100, une croissance nulle et un taux de 10 %, les cinq premières années valent aujourd’hui 379,08 et les suivantes 620,92. La valeur d’entreprise est de 1 000. Après déduction d’une dette nette de 200, les 800 restants divisés par 40 actions donnent **20 par action**.
 

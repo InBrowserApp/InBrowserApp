@@ -1,0 +1,20 @@
+{
+  "start": "Başlangıç tarihi",
+  "blank": "Tarihleri boş bırak",
+  "paper": "Kâğıt boyutu",
+  "letter": "US Letter",
+  "print": "Yazdır veya PDF olarak kaydet",
+  "invalid": "Art arda yedi günün gösterilebileceği bir başlangıç tarihi seçin.",
+  "title": "Tansiyon takip çizelgesi",
+  "name": "Ad soyad",
+  "date": "Tarih",
+  "time": "Saat",
+  "morning": "Sabah",
+  "evening": "Akşam",
+  "first": "1. ölçüm",
+  "second": "2. ölçüm",
+  "pulse": "Nabız",
+  "bpm": "atım/dk",
+  "notes": "Notlar",
+  "order": "Her kutuya önce büyük, ardından küçük tansiyonu yazın. Aralarına eğik çizgi (/) koyun."
+}
