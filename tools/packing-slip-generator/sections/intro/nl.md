@@ -1,0 +1,11 @@
+## Inhoud van het pakket
+
+Een pakbon vermeldt de artikelen en aantallen in een zending zonder prijzen. Bij een deellevering kunnen bijvoorbeeld 2 notitieboeken en 1 pen in doos 1 zitten: samen 3 stuks. Vul het adres van de afzender en ontvanger en het bestelnummer in. Een SKU is optioneel.
+
+## Afdrukken en andere documenten
+
+Controleer het voorbeeld en druk de pakbon af via de browser of sla deze op als pdf. Een verzendlabel komt op de buitenkant van het pakket; een factuur vermeldt de te betalen bedragen. Maak zo nodig een [factuur of kwitantie](../invoice-receipt-generator/).
+
+## Deelleveringen en afdruktips
+
+Maak voor elk pakket een aparte pakbon met alleen de inhoud van dat pakket. Maak alle SKU-velden leeg om de SKU-kolom te verbergen. Prijzen en belasting worden niet getoond. Schakel zo nodig kop- en voetteksten uit in de afdrukinstellingen van de browser.

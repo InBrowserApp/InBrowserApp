@@ -1,0 +1,11 @@
+## Contenido del paquete
+
+Un albarán enumera los artículos y cantidades de un envío sin precios. En un envío parcial, por ejemplo, la caja 1 puede contener 2 cuadernos y 1 bolígrafo: 3 unidades en total. Introduce las direcciones del remitente y del destinatario y el número de pedido. El SKU es opcional.
+
+## Imprimir y otros documentos
+
+Revisa la vista previa e imprime el albarán desde el navegador o guárdalo como PDF. La etiqueta de envío se coloca en el exterior del paquete; la factura detalla el cobro. Si la necesitas, crea una [factura o recibo](../invoice-receipt-generator/).
+
+## Envíos parciales y consejos de impresión
+
+Crea un albarán para cada paquete e incluye solo su contenido. Borra todos los campos SKU para ocultar esa columna. No se muestran precios ni impuestos. Si es necesario, desactiva los encabezados y pies de página en las opciones de impresión del navegador.

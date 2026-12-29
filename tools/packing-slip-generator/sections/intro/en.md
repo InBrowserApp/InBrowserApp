@@ -1,0 +1,13 @@
+## What goes on a packing slip?
+
+A packing slip goes inside a parcel so the recipient can check what arrived. Enter the sender and delivery addresses, including names, and the order number. Add one row per product or variant. A stock keeping unit (SKU) helps distinguish similar items such as two sizes of the same shirt. Leave every SKU blank to omit that column.
+
+## How do I pack a split order?
+
+List only what is in the box in front of you. If an order contains two notebooks and three pens but only one pen is ready, enter **2 notebooks** and **1 pen**. The first slip should show **3 units** across two rows. Mark the package “Box 1 of 2” and add a note about the remaining pens. Print the slip, then keep the addresses and order number and change the contents to **2 pens** for the second box.
+
+## Can I print a gift order without prices?
+
+Yes. The slip leaves out prices, taxes and payment details. Check your notes for anything you want to keep private. For a priced record, create an [invoice or receipt](../invoice-receipt-generator/) separately. You still need a carrier label on the outside and any required customs paperwork.
+
+Review the preview and choose **Print or save as PDF**. Select your printer or the PDF destination in the print dialog. Turn off browser headers and footers if you see the page URL. The form runs locally and reloading the page clears the shipment details.

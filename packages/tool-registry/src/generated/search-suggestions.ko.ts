@@ -5163,6 +5163,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "overtime-pay-calculator",
   },
   {
+    category: "document",
+    name: "패킹리스트 생성기",
+    slug: "packing-slip-generator",
+  },
+  {
     category: "math",
     name: "페인트 계산기",
     slug: "paint-calculator",

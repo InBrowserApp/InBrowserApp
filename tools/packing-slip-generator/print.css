@@ -1,0 +1,52 @@
+.slip-print {
+  display: none;
+}
+
+@media print {
+  @page slip-document {
+    margin: 14mm;
+  }
+
+  body:has(> .slip-print) {
+    display: block !important;
+    margin: 0 !important;
+    background: white !important;
+  }
+
+  body:has(> .slip-print) > :not(.slip-print) {
+    display: none !important;
+  }
+
+  .slip-print {
+    --card: white;
+    --border: #ccc;
+    --muted-foreground: #444;
+    display: block;
+    page: slip-document;
+    color: #171717;
+    background: white;
+  }
+
+  .slip-print .slip-paper {
+    display: block;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+  }
+
+  .slip-print .slip-paper > * + * {
+    margin-block-start: 5mm;
+  }
+
+  .slip-print :is(.slip-addresses, tr) {
+    break-inside: avoid;
+  }
+
+  .slip-print thead {
+    display: table-header-group;
+  }
+
+  .slip-print td {
+    padding-block: 1.2mm;
+  }
+}

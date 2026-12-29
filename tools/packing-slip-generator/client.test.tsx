@@ -1,0 +1,53 @@
+import { cleanup, fireEvent, render, screen } from "@testing-library/react"
+import { afterEach, expect, test, vi } from "vitest"
+import Client from "./client"
+import m from "./messages/en.json"
+afterEach(() => {
+  cleanup()
+  vi.unstubAllGlobals()
+})
+function open(lang = "en") {
+  render(<Client lang={lang} messages={m} />)
+  const button = (name: string) => screen.getByRole("button", { name })
+  const print = button(m.print) as HTMLButtonElement
+  expect(print.disabled).toBe(true)
+  fireEvent.click(button(m.example))
+  expect(print.disabled).toBe(false)
+  return { button, print }
+}
+test("prints only this parcel and clears private details", () => {
+  vi.stubGlobal("print", vi.fn())
+  const { button, print } = open()
+  const slip = document.querySelector(".slip-print")!
+  expect(slip.textContent).toContain("Total units 3")
+  expect(slip.textContent).toContain(m.sampleNote)
+  expect(slip.textContent).not.toMatch(/price|tax|payment/i)
+  fireEvent.click(print)
+  expect(window.print).toHaveBeenCalledOnce()
+  fireEvent.click(button(m.clear))
+  expect(document.querySelector(".slip-print")).toBeNull()
+  expect(document.activeElement).toBe(screen.getByLabelText(m.order))
+})
+test("requires complete lines and supports localized whole units", () => {
+  const { print, button } = open("ar")
+  const qty = screen.getAllByLabelText(m.quantity)[0]!
+  for (const value of [
+    "",
+    "0",
+    "1.1",
+    "1.0000000000000000001",
+    "-2",
+    "1e2",
+    "1000000000",
+  ]) {
+    fireEvent.change(qty, { target: { value } })
+    expect(print.disabled).toBe(true)
+    expect(screen.getByText(m.invalid)).toBeDefined()
+  }
+  fireEvent.change(qty, { target: { value: "٣" } })
+  expect(print.disabled).toBe(false)
+  fireEvent.click(button(m.add))
+  expect(print.disabled).toBe(true)
+  fireEvent.click(screen.getAllByRole("button", { name: /Remove item/ })[2]!)
+  expect(print.disabled).toBe(false)
+})

@@ -1348,6 +1348,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "oven-to-air-fryer-converter": () =>
     import("@tool/oven-to-air-fryer-converter/page"),
   "overtime-pay-calculator": () => import("@tool/overtime-pay-calculator/page"),
+  "packing-slip-generator": () => import("@tool/packing-slip-generator/page"),
   "paint-calculator": () => import("@tool/paint-calculator/page"),
   "paired-t-test-calculator": () =>
     import("@tool/paired-t-test-calculator/page"),

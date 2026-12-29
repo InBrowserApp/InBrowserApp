@@ -1,0 +1,4 @@
+{
+  "name": "Packing Slip Generator",
+  "description": "Create a price-free packing slip for each shipment. Add addresses, SKUs and quantities, check the total units, then print or save a PDF in your browser."
+}
