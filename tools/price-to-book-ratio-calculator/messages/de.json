@@ -7,7 +7,7 @@
   "shares": "Ausstehende Stammaktien am Stichtag",
   "hint": "Verwende für beide Beträge dieselbe Währung und denselben Stichtag.",
   "scale": "Verwende denselben Stichtag und dieselbe Währung. Gib Eigenkapital und Aktienzahl in derselben Größenordnung ein, zum Beispiel beide in Millionen.",
-  "invalid": "Gib höchstens 15 Ziffern ohne Tausendertrennzeichen ein.",
+  "invalid": "Gib höchstens 15 signifikante Stellen ohne Tausendertrennzeichen ein.",
   "positive": "Gib eine Zahl größer als null ein.",
   "ratio": "Kurs-Buchwert-Verhältnis (KBV)",
   "premium": "Aufschlag auf den Buchwert",

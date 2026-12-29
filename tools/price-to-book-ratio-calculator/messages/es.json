@@ -7,7 +7,7 @@
   "shares": "Acciones ordinarias en circulación al cierre del período",
   "hint": "Usa la misma moneda y fecha para ambos importes.",
   "scale": "Usa la misma fecha y moneda. Introduce el patrimonio y las acciones en la misma escala, por ejemplo ambos en millones.",
-  "invalid": "Introduce hasta 15 dígitos sin separadores de miles.",
+  "invalid": "Introduce hasta 15 cifras significativas sin separadores de miles.",
   "positive": "Introduce un número mayor que cero.",
   "ratio": "Precio/valor contable (P/B)",
   "premium": "Prima sobre el valor contable",

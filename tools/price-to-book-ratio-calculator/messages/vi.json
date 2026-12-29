@@ -7,7 +7,7 @@
   "shares": "Số cổ phiếu phổ thông đang lưu hành cuối kỳ",
   "hint": "Dùng cùng đơn vị tiền tệ và ngày cho hai giá trị.",
   "scale": "Dùng cùng ngày và đơn vị tiền tệ. Nhập vốn và số cổ phiếu theo cùng quy mô, ví dụ đều tính bằng triệu.",
-  "invalid": "Nhập tối đa 15 chữ số, không dùng dấu phân cách hàng nghìn.",
+  "invalid": "Nhập tối đa 15 chữ số có nghĩa, không dùng dấu phân cách hàng nghìn.",
   "positive": "Nhập số lớn hơn 0.",
   "ratio": "Hệ số giá trên giá trị sổ sách (P/B)",
   "premium": "Mức cao hơn giá trị sổ sách",

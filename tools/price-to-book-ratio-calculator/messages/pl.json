@@ -7,7 +7,7 @@
   "shares": "Liczba akcji zwykłych na koniec okresu",
   "hint": "Użyj tej samej waluty i daty dla obu kwot.",
   "scale": "Użyj tej samej daty i waluty. Podaj kapitał i liczbę akcji w tej samej skali, np. w milionach.",
-  "invalid": "Wpisz maksymalnie 15 cyfr bez separatorów tysięcy.",
+  "invalid": "Wpisz maksymalnie 15 cyfr znaczących bez separatorów tysięcy.",
   "positive": "Wpisz liczbę większą od zera.",
   "ratio": "Wskaźnik cena/wartość księgowa (C/WK)",
   "premium": "Premia do wartości księgowej",

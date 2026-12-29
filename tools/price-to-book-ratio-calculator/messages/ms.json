@@ -7,7 +7,7 @@
   "shares": "Saham biasa dalam edaran pada akhir tempoh",
   "hint": "Gunakan mata wang dan tarikh yang sama bagi kedua-dua amaun.",
   "scale": "Gunakan tarikh dan mata wang yang sama. Masukkan ekuiti dan saham pada skala yang sama, contohnya kedua-duanya dalam juta.",
-  "invalid": "Masukkan maksimum 15 digit tanpa pemisah ribu.",
+  "invalid": "Masukkan maksimum 15 angka bererti tanpa pemisah ribu.",
   "positive": "Masukkan nombor yang lebih besar daripada sifar.",
   "ratio": "Nisbah harga kepada nilai buku (P/B)",
   "premium": "Premium kepada nilai buku",

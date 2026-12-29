@@ -7,7 +7,7 @@
   "shares": "Jumlah saham biasa beredar pada akhir periode",
   "hint": "Gunakan mata uang dan tanggal yang sama untuk kedua nilai.",
   "scale": "Gunakan tanggal dan mata uang yang sama. Masukkan ekuitas dan saham dalam skala yang sama, misalnya keduanya dalam jutaan.",
-  "invalid": "Masukkan maksimal 15 digit tanpa pemisah ribuan.",
+  "invalid": "Masukkan maksimal 15 angka penting tanpa pemisah ribuan.",
   "positive": "Masukkan angka lebih besar dari nol.",
   "ratio": "Rasio harga terhadap nilai buku (P/B)",
   "premium": "Premi terhadap nilai buku",

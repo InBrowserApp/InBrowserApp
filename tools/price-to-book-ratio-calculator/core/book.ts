@@ -16,15 +16,12 @@ export function calculate(input: typeof blank, mode: Mode, lang: string) {
   function read(key: Field) {
     const text = input[key].trim()
     if (!text) return
-    const raw =
-      text.length <= 48 &&
-      text.replace(/\P{Nd}/gu, "").length <= 15 &&
-      readCell(text, lang)
-    if (!raw) {
+    const raw = text.length <= 48 && readCell(text, lang)
+    const n = raw ? new D(raw) : undefined
+    if (!n || n.sd() > 15) {
       errors[key] = "invalid"
       return
     }
-    const n = new D(raw)
     if ((key === "price" || key === "shares") && n.lte(0)) {
       errors[key] = "positive"
       return
@@ -37,6 +34,7 @@ export function calculate(input: typeof blank, mode: Mode, lang: string) {
   if (!price || !equity || !shares) return { errors }
   const book = new Intl.NumberFormat(lang, {
     maximumSignificantDigits: 15,
+    useGrouping: false,
   }).format(equity.div(shares).toFixed() as `${number}`)
   if (equity.lte(0))
     return {

@@ -7,7 +7,7 @@
   "shares": "Utestående ordinære aksjer ved periodens slutt",
   "hint": "Bruk samme valuta og dato for begge beløpene.",
   "scale": "Bruk samme dato og valuta. Oppgi egenkapital og aksjer i samme skala, for eksempel begge i millioner.",
-  "invalid": "Skriv inn opptil 15 sifre uten tusenskilletegn.",
+  "invalid": "Skriv inn opptil 15 gjeldende sifre uten tusenskilletegn.",
   "positive": "Skriv inn et tall større enn null.",
   "ratio": "Pris/bokført verdi (P/B)",
   "premium": "Premie mot bokført verdi",

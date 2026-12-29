@@ -7,7 +7,7 @@
   "shares": "Common shares outstanding at period end",
   "hint": "Use the same currency and date for both amounts.",
   "scale": "Use the same date and currency. Enter equity and shares on the same scale, for example both in millions.",
-  "invalid": "Use up to 15 digits without thousands separators.",
+  "invalid": "Use up to 15 significant digits without thousands separators.",
   "positive": "Enter a number greater than zero.",
   "ratio": "Price-to-book ratio (P/B)",
   "premium": "Premium to book value",

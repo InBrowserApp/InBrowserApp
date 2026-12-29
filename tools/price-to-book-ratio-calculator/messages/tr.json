@@ -7,7 +7,7 @@
   "shares": "Dönem sonundaki adi hisse sayısı",
   "hint": "İki tutar için aynı para birimini ve tarihi kullanın.",
   "scale": "Aynı tarih ve para birimini kullanın. Özkaynak ve hisse sayısını aynı ölçekte, örneğin milyon olarak girin.",
-  "invalid": "Binlik ayırıcı kullanmadan en fazla 15 rakam girin.",
+  "invalid": "Binlik ayırıcı kullanmadan en fazla 15 anlamlı basamak girin.",
   "positive": "Sıfırdan büyük bir sayı girin.",
   "ratio": "Piyasa değeri / defter değeri (PD/DD)",
   "premium": "Defter değerine göre prim",

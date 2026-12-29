@@ -7,7 +7,7 @@
   "shares": "Ações ordinárias no fim do período",
   "hint": "Use a mesma moeda e data para os dois valores.",
   "scale": "Use a mesma data e moeda. Informe o patrimônio e as ações na mesma escala, por exemplo ambos em milhões.",
-  "invalid": "Informe até 15 dígitos sem separadores de milhar.",
+  "invalid": "Informe até 15 algarismos significativos sem separadores de milhar.",
   "positive": "Informe um número maior que zero.",
   "ratio": "Preço sobre valor patrimonial (P/VP)",
   "premium": "Prêmio sobre o valor patrimonial",

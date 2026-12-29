@@ -145,3 +145,19 @@ test("isolates copied amounts in right-to-left text", async () => {
   await screen.findByText(m.copied)
   expect(copy.mock.calls[0]![0]).toContain("\u20661.5×\u2069")
 })
+
+test("accepts the displayed book value in the per-share form", () => {
+  for (const [equity, shares, expected] of [
+    ["3000000", "2000", "1500"],
+    ["1", "3", "0.333333333333333"],
+    ["1", "200000000000000", "0.000000000000005"],
+  ] as const) {
+    const result = calculate(
+      { ...examples.total, equity, shares },
+      "total",
+      "en"
+    ).result!
+    expect(result.book).toBe(expected)
+    expect(run("30", result.book).result?.book).toBe(expected)
+  }
+})

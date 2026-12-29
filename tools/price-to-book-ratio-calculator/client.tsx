@@ -60,6 +60,11 @@ export default function PriceToBookCalculator({
           inputMode={key === "price" || key === "shares" ? "decimal" : "text"}
           required
           autoComplete="off"
+          placeholder={
+            key === "price"
+              ? (30).toLocaleString(lang, { minimumFractionDigits: 2 })
+              : examples[mode][key]
+          }
           value={input[key]}
           onChange={(e) =>
             update({
