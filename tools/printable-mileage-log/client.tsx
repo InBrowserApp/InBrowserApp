@@ -29,7 +29,10 @@ export default function MileageLog({ messages: m }: { messages: Messages }) {
           <col className="mileage-date" />
           <col className="mileage-route" />
           <col />
-          <col span={3} className="mileage-number" />
+        </colgroup>
+        <colgroup span={2} className="mileage-number" />
+        <colgroup>
+          <col className="mileage-number" />
         </colgroup>
         <thead>
           <tr>
