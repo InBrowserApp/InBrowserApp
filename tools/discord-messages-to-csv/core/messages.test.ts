@@ -107,3 +107,26 @@ it("bounds the archive, individual channel files and number of messages", async 
     { error: "large" }
   )
 })
+
+it("ignores metadata and preserves attachment-only messages in localized exports", async () => {
+  const path = "Nachrichten/c123456789012345678/messages.json"
+  const row = {
+    ...message,
+    Contents: "",
+    Attachments: "https://example.org/a https://example.org/b",
+  }
+  const zip = await archive({
+    ["__MACOSX/" + path]: "unrelated",
+    [path]: JSON.stringify([row]),
+  })
+  const result = await convert([zip])
+  if ("error" in result) throw Error(result.error)
+  expect(result.preview).toEqual([[row.Timestamp, "", row.Attachments]])
+  expect(readCsvRows(await result.file.text())[1]).toEqual([
+    "123456789012345678",
+    row.ID,
+    row.Timestamp,
+    "",
+    row.Attachments,
+  ])
+})
