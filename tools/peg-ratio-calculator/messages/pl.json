@@ -1,7 +1,7 @@
 {
-  "direct": "Znane P/E",
+  "direct": "Znany C/Z",
   "shares": "Cena i EPS",
-  "pe": "Wskaźnik P/E",
+  "pe": "Wskaźnik C/Z (P/E)",
   "price": "Cena akcji",
   "eps": "Zysk na akcję (EPS)",
   "growth": "Oczekiwany roczny wzrost EPS (%)",
@@ -12,7 +12,7 @@
   "tooLong": "Wpisz maksymalnie 48 znaków.",
   "positive": "Wpisz cenę akcji większą od zera.",
   "earnings": "Tradycyjny PEG wymaga dodatniego zysku.",
-  "multiple": "Aby obliczyć PEG, wpisz dodatni wskaźnik P/E.",
+  "multiple": "Aby obliczyć PEG, wpisz dodatni wskaźnik C/Z.",
   "increase": "PEG nie ma znaczenia przy stałych lub malejących zyskach.",
   "example": "Wczytaj przykład",
   "clear": "Wyczyść",
