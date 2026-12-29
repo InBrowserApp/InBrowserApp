@@ -1493,6 +1493,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "credit-card-validator",
   },
   {
+    category: "finance",
+    name: "Calculadora de utilización de crédito",
+    slug: "credit-utilization-calculator",
+  },
+  {
     category: "games",
     name: "Calculadora de ritmo de carreras en críquet",
     slug: "cricket-run-rate-calculator",
