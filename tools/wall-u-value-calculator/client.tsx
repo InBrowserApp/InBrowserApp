@@ -31,6 +31,9 @@ export default function WallUValueCalculator({
   const empty = layers.every(
     (l) => !l.thickness.trim() && !l.conductivity.trim()
   )
+  const incomplete = layers.some(
+    (l) => !l.thickness.trim() || !l.conductivity.trim()
+  )
   const label = (s: string, i: number) =>
     s.replace("{n}", (i + 1).toLocaleString(lang))
   function focus(row: Layer) {
@@ -201,7 +204,7 @@ export default function WallUValueCalculator({
               </div>
             ))}
           </dl>
-          {!result && (
+          {incomplete && (
             <p className="text-sm text-muted-foreground">{m.empty}</p>
           )}
         </div>
