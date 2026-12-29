@@ -60,6 +60,7 @@ export default function PackingSlip({
           )}
         </Label>
         <Control
+          spellCheck={false}
           id={uid + k}
           dir="auto"
           required={!optional}
@@ -233,6 +234,7 @@ export default function PackingSlip({
                     )}
                   </div>
                   <Input
+                    spellCheck={false}
                     id={id}
                     dir="auto"
                     inputMode={k === "quantity" ? "numeric" : "text"}
