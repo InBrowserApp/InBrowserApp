@@ -1505,6 +1505,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/prime-factorization-calculator/page"),
   "print-size-calculator": () => import("@tool/print-size-calculator/page"),
   "printable-3d-shape-nets": () => import("@tool/printable-3d-shape-nets/page"),
+  "printable-blood-pressure-log": () =>
+    import("@tool/printable-blood-pressure-log/page"),
   "printable-circle-templates": () =>
     import("@tool/printable-circle-templates/page"),
   "printable-flashcard-maker": () =>

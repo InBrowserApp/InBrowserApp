@@ -5788,6 +5788,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-3d-shape-nets",
   },
   {
+    category: "document",
+    name: "Dzienniczek pomiarów ciśnienia do druku",
+    slug: "printable-blood-pressure-log",
+  },
+  {
     category: "pdf",
     name: "Szablony kół do wydruku",
     slug: "printable-circle-templates",

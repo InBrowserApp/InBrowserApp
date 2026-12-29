@@ -5788,6 +5788,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-3d-shape-nets",
   },
   {
+    category: "document",
+    name: "Yazdırılabilir tansiyon takip çizelgesi",
+    slug: "printable-blood-pressure-log",
+  },
+  {
     category: "pdf",
     name: "Yazdırılabilir daire şablonları",
     slug: "printable-circle-templates",

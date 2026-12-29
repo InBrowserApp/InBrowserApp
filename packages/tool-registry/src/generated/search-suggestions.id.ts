@@ -5788,6 +5788,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-3d-shape-nets",
   },
   {
+    category: "document",
+    name: "Tabel pemantauan tekanan darah siap cetak",
+    slug: "printable-blood-pressure-log",
+  },
+  {
     category: "pdf",
     name: "Templat Lingkaran Siap Cetak",
     slug: "printable-circle-templates",

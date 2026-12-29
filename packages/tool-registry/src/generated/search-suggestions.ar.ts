@@ -5788,6 +5788,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-3d-shape-nets",
   },
   {
+    category: "document",
+    name: "جدول متابعة ضغط الدم للطباعة",
+    slug: "printable-blood-pressure-log",
+  },
+  {
     category: "pdf",
     name: "قوالب دوائر جاهزة للطباعة",
     slug: "printable-circle-templates",

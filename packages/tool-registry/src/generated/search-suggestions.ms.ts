@@ -5788,6 +5788,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-3d-shape-nets",
   },
   {
+    category: "document",
+    name: "Jadual rekod tekanan darah untuk dicetak",
+    slug: "printable-blood-pressure-log",
+  },
+  {
     category: "pdf",
     name: "Templat Bulatan Boleh Cetak",
     slug: "printable-circle-templates",
