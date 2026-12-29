@@ -2778,6 +2778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fret-calculator",
   },
   {
+    category: "science",
+    name: "Kalkulator siły tarcia",
+    slug: "friction-calculator",
+  },
+  {
     category: "math",
     name: "Kalkulator testu Friedmana",
     slug: "friedman-test-calculator",

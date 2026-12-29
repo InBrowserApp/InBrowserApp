@@ -2778,6 +2778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fret-calculator",
   },
   {
+    category: "science",
+    name: "Calculateur de force de frottement",
+    slug: "friction-calculator",
+  },
+  {
     category: "math",
     name: "Calculateur du test de Friedman",
     slug: "friedman-test-calculator",

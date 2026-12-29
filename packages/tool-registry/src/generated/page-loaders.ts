@@ -743,6 +743,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "freelance-rate-calculator": () =>
     import("@tool/freelance-rate-calculator/page"),
   "fret-calculator": () => import("@tool/fret-calculator/page"),
+  "friction-calculator": () => import("@tool/friction-calculator/page"),
   "friedman-test-calculator": () =>
     import("@tool/friedman-test-calculator/page"),
   "fuel-cost-calculator": () => import("@tool/fuel-cost-calculator/page"),

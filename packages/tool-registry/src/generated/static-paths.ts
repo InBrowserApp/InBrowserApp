@@ -51062,6 +51062,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "friction-calculator",
+    language: "ar",
+  },
+  {
+    slug: "friction-calculator",
+    language: "de",
+  },
+  {
+    slug: "friction-calculator",
+    language: "en",
+  },
+  {
+    slug: "friction-calculator",
+    language: "es",
+  },
+  {
+    slug: "friction-calculator",
+    language: "fr",
+  },
+  {
+    slug: "friction-calculator",
+    language: "he",
+  },
+  {
+    slug: "friction-calculator",
+    language: "hi",
+  },
+  {
+    slug: "friction-calculator",
+    language: "id",
+  },
+  {
+    slug: "friction-calculator",
+    language: "it",
+  },
+  {
+    slug: "friction-calculator",
+    language: "ja",
+  },
+  {
+    slug: "friction-calculator",
+    language: "ko",
+  },
+  {
+    slug: "friction-calculator",
+    language: "ms",
+  },
+  {
+    slug: "friction-calculator",
+    language: "nl",
+  },
+  {
+    slug: "friction-calculator",
+    language: "no",
+  },
+  {
+    slug: "friction-calculator",
+    language: "pl",
+  },
+  {
+    slug: "friction-calculator",
+    language: "pt",
+  },
+  {
+    slug: "friction-calculator",
+    language: "ru",
+  },
+  {
+    slug: "friction-calculator",
+    language: "sv",
+  },
+  {
+    slug: "friction-calculator",
+    language: "th",
+  },
+  {
+    slug: "friction-calculator",
+    language: "tr",
+  },
+  {
+    slug: "friction-calculator",
+    language: "vi",
+  },
+  {
+    slug: "friction-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "friction-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "friedman-test-calculator",
     language: "ar",
   },
