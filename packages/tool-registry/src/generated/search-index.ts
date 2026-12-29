@@ -55183,7 +55183,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "Создайте точечную диаграмму со стопками по числам или таблице частот. Разместите точки или крестики на числовой оси, подпишите ось и скачайте PNG или SVG для рабочего листа.",
       },
       sv: {
-        name: "Skapa punktdiagram",
+        name: "Skapa ett staplat punktdiagram",
         description:
           "Skapa ett staplat punktdiagram från tal eller en frekvenstabell. Rita punkter eller kryss på en tallinje, märk axeln och ladda ner PNG eller SVG till arbetsbladet.",
       },

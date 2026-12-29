@@ -2109,7 +2109,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
-    name: "Skapa punktdiagram",
+    name: "Skapa ett staplat punktdiagram",
     slug: "dot-plot-maker",
   },
   {

@@ -41,6 +41,11 @@ test("centers a single value and preserves missing integer ticks", () => {
     plot(sample.pairs, "pairs", "en")
   )
 })
+test("leaves room for adjacent three-digit stack counts", () => {
+  const result = plot("0 100\n1 100\n12 1", "pairs", "en")
+  if (typeof result === "string") throw new Error(result)
+  expect(result.rows[1]!.x - result.rows[0]!.x).toBeGreaterThanOrEqual(48)
+})
 test("checks input precision, counts, missing cells and density", () => {
   for (const s of ["1.0001", "12345678", "1e3", "abc"])
     expect(plot(s, "list", "en")).toBe("invalid")

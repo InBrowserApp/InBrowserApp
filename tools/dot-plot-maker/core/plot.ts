@@ -54,10 +54,13 @@ export function plot(text: string, mode: keyof typeof sample, lang: string) {
       ? Array.from({ length: span / 1000 + 1 }, (_, i) => min + i * 1000)
       : keys
   const labels = ticks.map((k) => format(k / 1000))
-  const spacing = Math.max(
-    38,
-    Math.max(...labels.map((l) => l.length)) * 13 + 12
+  const peak = Math.max(...counts.values())
+  const digits = Math.max(
+    2,
+    String(peak).length,
+    ...labels.map((l) => l.length)
   )
+  const spacing = digits * 13 + 12
   const gap = Math.min(...ticks.slice(1).map((k, i) => k - ticks[i]!))
   const padding = Math.max(36, spacing / 2)
   const width = Math.max(480, Math.ceil((span / gap) * spacing + 2 * padding))
@@ -67,5 +70,5 @@ export function plot(text: string, mode: keyof typeof sample, lang: string) {
     count: counts.get(k) ?? 0,
     x: span ? padding + ((k - min) / span) * (width - 2 * padding) : width / 2,
   }))
-  return { rows, width, total, peak: Math.max(...counts.values()) }
+  return { rows, width, total, peak }
 }
