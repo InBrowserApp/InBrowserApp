@@ -8,11 +8,11 @@ Ziehe den jährlichen risikofreien Zinssatz von der arithmetisch gemittelten Jah
 
 ## Berechnung aus monatlichen Renditen
 
-Füge eine Spalte aufeinanderfolgender monatlicher Renditen in Prozent ein, einschließlich Verlusten und Monaten ohne Rendite. Verwende Gesamtrenditen mit wiederangelegten Ausschüttungen, keine Kurse oder Kontostände. Leerzeilen werden ignoriert; prüfe daher, ob Monate fehlen. Alle Berechnungen erfolgen im Browser.
+Füge aufeinanderfolgende Monatsrenditen in Prozent ein, eine pro Zeile. Berücksichtige Dividenden und Gebühren einheitlich. Gib für unveränderte Monate 0 ein. Leerzeilen zählen nicht, prüfe daher die Monatszahl. Aus dem effektiven risikofreien Jahreszins r als Dezimalzahl folgt der Monatszins `(1 + r)^(1/12) − 1`.
 
-Der Rechner wandelt einen konstanten effektiven jährlichen risikofreien Zinssatz in einen Monatszins um: Er zieht die zwölfte Wurzel aus eins plus dem dezimalen Zinssatz und zieht eins ab. Diesen Monatszins zieht er von der durchschnittlichen Monatsrendite ab, teilt durch die Stichprobenstandardabweichung (mit `n − 1`) und multipliziert zur Annualisierung mit `√12`.
+Ziehe den Monatszins vom arithmetischen Mittel ab und teile durch die Stichprobenstandardabweichung (Varianz mit Nenner n − 1). Sind die Monatsrenditen unabhängig und stabil verteilt, ergibt die Multiplikation mit √12 einen Schätzwert auf Jahresbasis.
 
-Bei monatlichen Renditen von 3 %, −1 % und 1 % und einem risikofreien Zinssatz von null beträgt der Mittelwert 1 % und die Stichprobenstandardabweichung 2 %. Der annualisierte Quotient beträgt etwa 1,732. Drei Monate veranschaulichen die Rechnung, liefern aber eine sehr unsichere Schätzung. Die Skalierung mit der Quadratwurzel setzt unkorrelierte Monatsrenditen mit stabiler Varianz voraus.
+1 %, −1 % und 3 % ergeben im Mittel 1 % bei einer Stichprobenstandardabweichung von 2 %. Bei null Zins liegt die annualisierte Sharpe Ratio bei rund **1,73**. Drei Monate veranschaulichen die Rechnung, liefern aber eine sehr unsichere Schätzung.
 
 ## Kann die Sharpe-Ratio negativ sein?
 

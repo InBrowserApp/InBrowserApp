@@ -8,11 +8,11 @@ Odejmij roczną stopę wolną od ryzyka od średniej arytmetycznej rocznej stopy
 
 ## Obliczanie na podstawie miesięcznych stóp zwrotu
 
-Wklej jedną kolumnę procentowych stóp zwrotu z kolejnych miesięcy, uwzględniając straty i miesiące z zerową stopą zwrotu. Użyj całkowitych stóp zwrotu z reinwestowanymi wypłatami, a nie cen ani sald rachunku. Puste wiersze są pomijane, więc sprawdź, czy nie brakuje miesięcy. Wszystkie obliczenia odbywają się w przeglądarce.
+Wklej wartości procentowe z kolejnych miesięcy, po jednej w wierszu. Jednolicie uwzględniaj dywidendy i opłaty. Wpisz 0 za miesiąc bez zmian. Puste wiersze są pomijane, więc sprawdź liczbę miesięcy. Dla efektywnej rocznej stopy wolnej od ryzyka r w zapisie dziesiętnym stopa miesięczna wynosi `(1 + r)^(1/12) − 1`.
 
-Kalkulator przelicza stałą efektywną roczną stopę wolną od ryzyka na odpowiednik miesięczny: wyciąga pierwiastek dwunastego stopnia z jedności powiększonej o stopę w zapisie dziesiętnym, a następnie odejmuje jeden. Odejmuje tę miesięczną stopę od średniej miesięcznej stopy zwrotu, dzieli przez odchylenie standardowe z próby (z użyciem `n − 1`) i mnoży przez `√12`, aby uzyskać wynik roczny.
+Od średniej arytmetycznej odejmij stopę miesięczną i podziel wynik przez odchylenie standardowe z próby (mianownik wariancji to n − 1). Jeśli miesięczne stopy zwrotu są niezależne i mają stabilny rozkład, pomnóż wynik przez √12, aby oszacować wskaźnik roczny.
 
-Dla miesięcznych stóp zwrotu 3%, −1% i 1% oraz zerowej stopy wolnej od ryzyka średnia wynosi 1%, a odchylenie standardowe z próby 2%. Wskaźnik roczny wynosi około 1,732. Trzy miesiące ilustrują obliczenia, ale dają bardzo niepewny szacunek. Skalowanie pierwiastkiem kwadratowym zakłada brak korelacji miesięcznych stóp zwrotu i stałą wariancję.
+Dla 1%, −1% i 3% średnia wynosi 1%, a odchylenie standardowe z próby 2%. Przy zerowej stopie odniesienia roczny wskaźnik wynosi około **1,73**. Trzy miesiące ilustrują obliczenia, ale dają bardzo niepewne oszacowanie.
 
 ## Czy wskaźnik Sharpe’a może być ujemny?
 

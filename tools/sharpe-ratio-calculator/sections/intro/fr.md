@@ -8,11 +8,11 @@ Soustrayez le taux annuel sans risque du rendement annuel moyen arithmétique, p
 
 ## Le calculer à partir de rendements mensuels
 
-Collez une colonne de rendements mensuels consécutifs en pourcentage, y compris les pertes et les mois sans rendement. Utilisez les rendements totaux avec distributions réinvesties, et non les prix ou les soldes. Les lignes vides sont ignorées : vérifiez donc qu’aucun mois ne manque. Tous les calculs sont effectués dans votre navigateur.
+Collez les rendements en pourcentage de mois consécutifs, un par ligne. Traitez dividendes et frais de façon uniforme. Saisissez 0 pour un mois sans variation. Les lignes vides sont ignorées, vérifiez donc le nombre de mois. Pour un taux sans risque annuel effectif r en décimal, le taux mensuel vaut `(1 + r)^(1/12) − 1`.
 
-Le calculateur convertit un taux annuel effectif sans risque constant en taux mensuel équivalent en prenant la racine douzième de un plus le taux décimal, puis en soustrayant un. Il soustrait ce taux mensuel du rendement mensuel moyen, divise par l’écart-type de l’échantillon (avec `n − 1`) et multiplie par `√12` pour annualiser.
+Soustrayez ce taux de la moyenne arithmétique et divisez par l’écart-type de l’échantillon (variance calculée avec n − 1 au dénominateur). Si les rendements mensuels sont indépendants et leur distribution stable, multipliez par √12 pour estimer le ratio annualisé.
 
-Avec des rendements mensuels de 3 %, −1 % et 1 % et un taux sans risque nul, la moyenne est de 1 % et l’écart-type de l’échantillon de 2 %. Le ratio annualisé est d’environ 1,732. Trois mois illustrent le calcul, mais donnent une estimation très incertaine. La mise à l’échelle par racine carrée suppose des rendements mensuels non corrélés et une variance stable.
+Avec 1 %, −1 % et 3 %, la moyenne vaut 1 % et l’écart-type de l’échantillon 2 %. À taux sans risque nul, le ratio annualisé vaut environ **1,73**. Trois mois illustrent le calcul mais donnent une estimation très incertaine.
 
 ## Le ratio de Sharpe peut-il être négatif ?
 

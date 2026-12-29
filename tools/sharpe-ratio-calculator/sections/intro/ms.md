@@ -8,11 +8,11 @@ Tolak kadar bebas risiko tahunan daripada purata aritmetik pulangan tahunan dan 
 
 ## Kira daripada pulangan bulanan
 
-Tampal satu lajur peratusan pulangan bagi bulan berturut-turut, termasuk kerugian dan bulan dengan pulangan sifar. Gunakan jumlah pulangan dengan agihan dilaburkan semula, bukan harga atau baki akaun. Baris kosong diabaikan, jadi periksa bulan yang tertinggal. Semua pengiraan dijalankan dalam pelayar anda.
+Tampal peratus pulangan bulan berturut-turut, satu bulan setiap baris. Ambil kira dividen dan fi secara konsisten. Masukkan 0 jika tiada perubahan. Baris kosong diabaikan, jadi semak bilangan bulan. Jika kadar bebas risiko tahunan efektif dalam bentuk perpuluhan ialah r, kadar bulanannya ialah `(1 + r)^(1/12) − 1`.
 
-Kalkulator menukar kadar bebas risiko tahunan efektif yang tetap kepada kadar bulanan dengan mengambil punca kuasa dua belas bagi satu ditambah kadar dalam bentuk perpuluhan, kemudian menolak satu. Kadar bulanan ini ditolak daripada purata pulangan bulanan, dibahagi dengan sisihan piawai sampel (menggunakan `n − 1`), dan didarab dengan `√12` untuk ditahunkan.
+Tolak kadar bulanan daripada min aritmetik, kemudian bahagikan dengan sisihan piawai sampel. Penyebut varians sampel ialah n − 1. Jika pulangan setiap bulan tidak bergantung antara satu sama lain dan taburannya stabil, darabkan dengan √12 untuk menganggarkan nisbah tahunan.
 
-Bagi pulangan bulanan 3%, −1% dan 1% dengan kadar bebas risiko sifar, purata ialah 1% dan sisihan piawai sampel ialah 2%. Nisbah tahunan kira-kira 1.732. Tiga bulan menunjukkan pengiraan tetapi menghasilkan anggaran yang sangat tidak pasti. Penskalaan punca kuasa dua mengandaikan pulangan bulanan tidak berkorelasi dan varians stabil.
+Pulangan 1%, −1% dan 3% memberikan min 1% dan sisihan piawai sampel 2%. Jika kadar rujukan sifar, nisbah tahunan kira-kira **1.73**. Tiga bulan menunjukkan kaedah pengiraan tetapi anggarannya sangat tidak pasti.
 
 ## Bolehkah nisbah Sharpe menjadi negatif?
 

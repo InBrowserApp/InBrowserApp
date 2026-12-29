@@ -8,11 +8,11 @@ Sottrai il tasso annuo privo di rischio dal rendimento annuo medio aritmetico e 
 
 ## Calcolo dai rendimenti mensili
 
-Incolla una colonna di rendimenti percentuali mensili consecutivi, comprese le perdite e i mesi con rendimento zero. Usa rendimenti totali con distribuzioni reinvestite, non prezzi o saldi. Le righe vuote vengono ignorate: controlla che non manchino mesi. Tutti i calcoli avvengono nel browser.
+Incolla le percentuali di mesi consecutivi, una per riga. Tratta dividendi e commissioni in modo uniforme. Inserisci 0 per un mese senza variazioni. Le righe vuote vengono ignorate, quindi controlla il numero di mesi. Se r è il tasso annuo effettivo privo di rischio in forma decimale, il tasso mensile è `(1 + r)^(1/12) − 1`.
 
-Il calcolatore converte un tasso annuo effettivo privo di rischio costante nel tasso mensile equivalente calcolando la radice dodicesima di uno più il tasso decimale e sottraendo uno. Sottrae questo tasso mensile dal rendimento mensile medio, divide per la deviazione standard campionaria (con `n − 1`) e moltiplica per `√12` per annualizzare.
+Sottrai il tasso mensile dalla media aritmetica e dividi per la deviazione standard campionaria (varianza con denominatore n − 1). Se i rendimenti mensili sono indipendenti e la distribuzione è stabile, moltiplica per √12 per stimare l’indice annualizzato.
 
-Con rendimenti mensili del 3%, −1% e 1% e un tasso privo di rischio pari a zero, la media è 1% e la deviazione standard campionaria è 2%. L’indice annualizzato è circa 1,732. Tre mesi illustrano il calcolo ma producono una stima molto incerta. La conversione con la radice quadrata presuppone rendimenti mensili non correlati e varianza stabile.
+Con 1%, −1% e 3%, la media è 1% e la deviazione standard campionaria è 2%. Con tasso di riferimento nullo, l’indice annualizzato è circa **1,73**. Tre mesi illustrano il calcolo ma danno una stima molto incerta.
 
 ## L’indice di Sharpe può essere negativo?
 

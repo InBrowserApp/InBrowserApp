@@ -8,11 +8,11 @@ Trek de jaarlijkse risicovrije rente af van het rekenkundig gemiddelde jaarrende
 
 ## Berekenen met maandrendementen
 
-Plak één kolom met procentuele rendementen van opeenvolgende maanden, inclusief verliezen en maanden zonder rendement. Gebruik totaalrendementen met herbelegde uitkeringen, geen prijzen of rekeningsaldi. Lege regels worden genegeerd; controleer dus of er geen maanden ontbreken. Alle berekeningen gebeuren in je browser.
+Plak de percentages van opeenvolgende maanden, één per regel. Verwerk dividend en kosten steeds op dezelfde manier. Vul 0 in voor een maand zonder verandering. Lege regels tellen niet mee, dus controleer het aantal maanden. Bij een effectieve risicovrije jaarrente r als decimaal getal is de maandrente `(1 + r)^(1/12) − 1`.
 
-De calculator zet een constante effectieve jaarlijkse risicovrije rente om naar een equivalente maandrente door de twaalfde wortel te nemen van één plus de rente als decimaal getal en daar één van af te trekken. Hij trekt deze maandrente af van het gemiddelde maandrendement, deelt door de steekproefstandaarddeviatie (met `n − 1`) en vermenigvuldigt met `√12` om te annualiseren.
+Trek de maandrente af van het rekenkundig gemiddelde en deel door de standaardafwijking van de steekproef (variantie met deler n − 1). Bij onafhankelijke maandrendementen met een stabiele verdeling geeft vermenigvuldigen met √12 een schatting op jaarbasis.
 
-Bij maandrendementen van 3%, −1% en 1% en een risicovrije rente van nul is het gemiddelde 1% en de steekproefstandaarddeviatie 2%. De ratio op jaarbasis is ongeveer 1,732. Drie maanden illustreren de berekening, maar leveren een zeer onzekere schatting op. De schaling met de vierkantswortel veronderstelt ongecorreleerde maandrendementen met een stabiele variantie.
+Bij 1%, −1% en 3% is het gemiddelde 1% en de standaardafwijking van de steekproef 2%. Bij nul rente is de ratio op jaarbasis ongeveer **1,73**. Drie maanden laten de berekening zien maar geven een erg onzekere schatting.
 
 ## Kan de Sharpe-ratio negatief zijn?
 

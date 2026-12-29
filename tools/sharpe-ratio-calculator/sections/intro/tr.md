@@ -8,11 +8,11 @@ Yıllık risksiz faiz oranını aritmetik ortalama yıllık getiriden çıkarın
 
 ## Aylık getirilerle hesaplama
 
-Kayıplar ve sıfır getirili aylar dahil, ardışık aylık yüzde getirilerini tek sütun halinde yapıştırın. Fiyatları veya hesap bakiyelerini değil, dağıtımların yeniden yatırıldığı toplam getirileri kullanın. Boş satırlar yok sayılır; eksik ay olup olmadığını kontrol edin. Tüm hesaplamalar tarayıcınızda yapılır.
+Ardışık ayların yüzdelik getirilerini her satıra bir değer gelecek şekilde yapıştırın. Temettü ve ücretleri tutarlı biçimde hesaba katın. Değişim olmayan ay için 0 girin. Boş satırlar atlandığından ay sayısını kontrol edin. Efektif yıllık risksiz faiz oranı ondalık biçimde r ise aylık oran `(1 + r)^(1/12) − 1` olur.
 
-Hesaplayıcı sabit efektif yıllık risksiz faiz oranını aylık eşdeğerine dönüştürür: Ondalık biçimdeki orana bir ekleyip on ikinci dereceden kökünü alır ve bir çıkarır. Bu aylık oranı ortalama aylık getiriden çıkarır, örneklem standart sapmasına (`n − 1` kullanarak) böler ve yıllıklandırmak için `√12` ile çarpar.
+Aritmetik ortalamadan aylık oranı çıkarıp sonucu örneklem standart sapmasına bölün. Örneklem varyansının paydası n − 1 olur. Aylık getiriler bağımsızsa ve dağılımları zamanla değişmiyorsa √12 ile çarparak yıllık oranı tahmin edebilirsiniz.
 
-Risksiz faiz oranı sıfırken aylık getiriler %3, −%1 ve %1 ise ortalama %1, örneklem standart sapması %2 olur. Yıllıklandırılmış oran yaklaşık 1,732’dir. Üç ay hesabı gösterir ancak çok belirsiz bir tahmin sağlar. Karekök ile ölçekleme, aylık getirilerin ilişkisiz ve varyansın sabit olduğunu varsayar.
+%1, −%1 ve %3 getirilerin ortalaması %1, örneklem standart sapması %2 olur. Risksiz faiz sıfırsa yıllık oran yaklaşık **1,73** çıkar. Üç ay hesabı örnekler ancak tahminin belirsizliği yüksektir.
 
 ## Sharpe oranı negatif olabilir mi?
 

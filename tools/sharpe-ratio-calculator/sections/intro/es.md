@@ -8,11 +8,11 @@ Resta la tasa anual libre de riesgo del rendimiento anual medio aritmético y di
 
 ## Calcularlo con rendimientos mensuales
 
-Pega una columna de rendimientos porcentuales de meses consecutivos, incluidas las pérdidas y los meses con rendimiento cero. Usa rendimientos totales con las distribuciones reinvertidas, no precios ni saldos. Se ignoran las líneas vacías, así que comprueba que no falten meses. Todos los cálculos se realizan en el navegador.
+Pega los porcentajes de meses consecutivos, uno por línea. Aplica el mismo criterio a dividendos y comisiones. Escribe 0 si no hubo variación. Las líneas vacías se omiten, así que revisa el número de meses. Para una tasa anual efectiva libre de riesgo r en forma decimal, la tasa mensual es `(1 + r)^(1/12) − 1`.
 
-La calculadora convierte una tasa anual efectiva libre de riesgo constante en su equivalente mensual: calcula la raíz duodécima de uno más la tasa expresada en decimal y resta uno. Resta esa tasa mensual del rendimiento mensual medio, divide entre la desviación estándar muestral (con `n − 1`) y multiplica por `√12` para anualizar.
+Resta esa tasa de la media aritmética y divide por la desviación estándar muestral (varianza con denominador n − 1). Si las rentabilidades mensuales son independientes y su distribución es estable, multiplica por √12 para estimar el ratio anualizado.
 
-Con rendimientos mensuales del 3 %, −1 % y 1 % y una tasa libre de riesgo de cero, la media es 1 % y la desviación estándar muestral es 2 %. El ratio anualizado es aproximadamente 1,732. Tres meses ilustran el cálculo, pero producen una estimación muy incierta. El escalado por raíz cuadrada supone rendimientos mensuales no correlacionados y varianza estable.
+Con 1 %, −1 % y 3 %, la media es del 1 % y la desviación estándar muestral del 2 %. Si la tasa de referencia es cero, el ratio anualizado es aproximadamente **1,73**. Tres meses ilustran el cálculo, pero la estimación es muy incierta.
 
 ## ¿Puede ser negativo el ratio de Sharpe?
 

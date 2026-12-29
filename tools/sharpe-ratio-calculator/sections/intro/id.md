@@ -8,11 +8,11 @@ Kurangi rata-rata aritmetika imbal hasil tahunan dengan tingkat bebas risiko tah
 
 ## Hitung dari imbal hasil bulanan
 
-Tempel satu kolom persentase imbal hasil bulan berturut-turut, termasuk kerugian dan bulan dengan imbal hasil nol. Gunakan imbal hasil total dengan distribusi diinvestasikan kembali, bukan harga atau saldo akun. Baris kosong diabaikan, jadi periksa bulan yang hilang. Semua perhitungan berjalan di browser Anda.
+Tempel persentase imbal hasil bulan-bulan berurutan, satu per baris. Perlakukan dividen dan biaya secara konsisten. Masukkan 0 jika tidak ada perubahan. Baris kosong dilewati, jadi periksa jumlah bulan. Jika tingkat bebas risiko efektif tahunan dalam desimal adalah r, tingkat bulanannya adalah `(1 + r)^(1/12) − 1`.
 
-Kalkulator mengubah tingkat bebas risiko tahunan efektif yang konstan menjadi tingkat bulanan dengan mengambil akar pangkat dua belas dari satu ditambah tingkat dalam bentuk desimal, lalu mengurangi satu. Tingkat bulanan ini dikurangkan dari rata-rata imbal hasil bulanan, dibagi standar deviasi sampel (menggunakan `n − 1`), lalu dikalikan `√12` untuk tahunanisasi.
+Kurangi rata-rata aritmetika dengan tingkat bulanan, lalu bagi dengan simpangan baku sampel. Penyebut varians sampel adalah n − 1. Jika imbal hasil bulanan saling independen dan distribusinya stabil, kalikan dengan √12 untuk memperkirakan rasio tahunan.
 
-Untuk imbal hasil bulanan 3%, −1%, dan 1% dengan tingkat bebas risiko nol, rata-ratanya 1% dan standar deviasi sampelnya 2%. Rasio tahunan sekitar 1.732. Tiga bulan menggambarkan perhitungan tetapi menghasilkan estimasi yang sangat tidak pasti. Penskalaan akar kuadrat mengasumsikan imbal hasil bulanan tidak berkorelasi dan varians stabil.
+Imbal hasil 1%, −1%, dan 3% memiliki rata-rata 1% dan simpangan baku sampel 2%. Jika tingkat acuan nol, rasio tahunan sekitar **1,73**. Tiga bulan cukup untuk contoh perhitungan, tetapi estimasinya sangat tidak pasti.
 
 ## Bisakah rasio Sharpe negatif?
 

@@ -8,11 +8,11 @@ Dra av den årliga riskfria räntan från den aritmetiska genomsnittliga årsavk
 
 ## Beräkna med månadsavkastning
 
-Klistra in en kolumn med procentuell avkastning för månader i följd, inklusive förluster och månader med noll avkastning. Använd totalavkastning med återinvesterade utdelningar, inte priser eller kontosaldon. Tomma rader ignoreras, så kontrollera att inga månader saknas. Alla beräkningar sker i webbläsaren.
+Klistra in procenttalen för månader i följd, ett per rad. Behandla utdelningar och avgifter på samma sätt varje månad. Ange 0 för en oförändrad månad. Tomma rader hoppas över, så kontrollera antalet månader. Med effektiv riskfri årsränta r i decimalform blir månadsräntan `(1 + r)^(1/12) − 1`.
 
-Kalkylatorn omvandlar en konstant effektiv årlig riskfri ränta till motsvarande månadsränta genom att ta tolfte roten ur ett plus räntan i decimalform och sedan dra av ett. Den drar av månadsräntan från den genomsnittliga månadsavkastningen, dividerar med stickprovets standardavvikelse (med `n − 1`) och multiplicerar med `√12` för att annualisera.
+Dra av månadsräntan från det aritmetiska medelvärdet och dela med stickprovets standardavvikelse (variansen beräknas med nämnaren n − 1). Om månadsavkastningarna är oberoende och fördelningen är stabil ger multiplikation med √12 en uppskattning på årsbasis.
 
-Med månadsavkastningarna 3 %, −1 % och 1 % och riskfri ränta noll är medelvärdet 1 % och stickprovets standardavvikelse 2 %. Den annualiserade kvoten är cirka 1,732. Tre månader illustrerar beräkningen men ger en mycket osäker uppskattning. Skalningen med kvadratroten förutsätter okorrelerad månadsavkastning med stabil varians.
+För 1 %, −1 % och 3 % är medelvärdet 1 % och stickprovets standardavvikelse 2 %. Vid nollränta blir Sharpekvoten på årsbasis cirka **1,73**. Tre månader visar beräkningen men ger en mycket osäker uppskattning.
 
 ## Kan Sharpekvoten vara negativ?
 

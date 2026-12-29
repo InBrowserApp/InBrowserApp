@@ -8,11 +8,11 @@ Subtraia a taxa anual livre de risco do retorno anual médio aritmético e divid
 
 ## Calcular com retornos mensais
 
-Cole uma coluna de retornos percentuais de meses consecutivos, incluindo perdas e meses com retorno zero. Use retornos totais com distribuições reinvestidas, não preços ou saldos. Linhas vazias são ignoradas, portanto confira se não faltam meses. Todos os cálculos são feitos no navegador.
+Cole os percentuais de meses consecutivos, um por linha. Trate dividendos e taxas de forma consistente. Digite 0 para meses sem variação. Linhas vazias são ignoradas, então confira a quantidade de meses. Para uma taxa livre de risco efetiva anual r em formato decimal, a taxa mensal é `(1 + r)^(1/12) − 1`.
 
-A calculadora converte uma taxa anual efetiva livre de risco constante em seu equivalente mensal, calculando a raiz duodécima de um mais a taxa decimal e subtraindo um. Ela subtrai essa taxa mensal do retorno mensal médio, divide pelo desvio padrão amostral (usando `n − 1`) e multiplica por `√12` para anualizar.
+Subtraia essa taxa da média aritmética e divida pelo desvio padrão amostral (variância com denominador n − 1). Se os retornos mensais forem independentes e a distribuição for estável, multiplique por √12 para estimar o índice anualizado.
 
-Com retornos mensais de 3%, −1% e 1% e taxa livre de risco zero, a média é 1% e o desvio padrão amostral é 2%. O índice anualizado é aproximadamente 1,732. Três meses ilustram o cálculo, mas geram uma estimativa muito incerta. A escala pela raiz quadrada pressupõe retornos mensais não correlacionados e variância estável.
+Com 1%, −1% e 3%, a média é 1% e o desvio padrão amostral é 2%. Com taxa de referência zero, o índice anualizado é aproximadamente **1,73**. Três meses ilustram o cálculo, mas a estimativa é muito incerta.
 
 ## O índice de Sharpe pode ser negativo?
 

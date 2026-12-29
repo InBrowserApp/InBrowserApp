@@ -8,11 +8,11 @@ Subtract the annual risk-free rate from the arithmetic mean annual return and di
 
 ## Calculate it from monthly returns
 
-Paste a single column of consecutive monthly percentage returns, including losses and months with zero return. Use total returns with distributions reinvested, not prices or account balances. Blank lines are ignored, so check for missing months. All calculations run in your browser.
+Paste consecutive monthly percentage returns, one per line. Use returns, not prices or balances. Include dividends and fees consistently. Enter 0 for a flat month. Blank lines are ignored, so check the month count for gaps. Use an effective annual risk-free rate. For an annual rate r written as a decimal, the equivalent monthly rate is `(1 + r)^(1/12) − 1`.
 
-The calculator converts a constant effective annual risk-free rate to its monthly equivalent by taking the twelfth root of one plus the rate as a decimal, then subtracting one. It subtracts this monthly rate from the average monthly return, divides by the sample standard deviation (using `n − 1`), and multiplies by `√12` to annualize.
+The calculator subtracts that monthly rate from the arithmetic mean and divides by the sample standard deviation (using n − 1). Multiplying by √12 estimates an annual ratio when monthly returns are independent and their distribution is stable.
 
-For monthly returns of 3%, −1% and 1% with a zero risk-free rate, the mean is 1% and the sample standard deviation is 2%. The annualized ratio is about 1.732. Three months illustrate the math but give a very uncertain estimate. The square-root scaling assumes uncorrelated monthly returns with stable variance.
+For example, monthly returns of 1%, −1% and 3% have a mean of 1% and a sample standard deviation of 2%. With a zero benchmark, the annualized ratio is **1.73**. Three months illustrate the math but give a very uncertain estimate.
 
 ## Can the Sharpe ratio be negative?
 

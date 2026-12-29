@@ -8,11 +8,11 @@ Lấy lợi suất trung bình số học năm trừ lãi suất phi rủi ro n�
 
 ## Tính từ lợi suất tháng
 
-Dán một cột lợi suất phần trăm của các tháng liên tiếp, kể cả tháng lỗ và tháng có lợi suất bằng không. Dùng tổng lợi suất với khoản phân phối được tái đầu tư, không dùng giá hoặc số dư tài khoản. Dòng trống bị bỏ qua, vì vậy hãy kiểm tra tháng bị thiếu. Mọi phép tính chạy trong trình duyệt.
+Dán tỷ suất sinh lời theo phần trăm của các tháng liên tiếp, mỗi tháng một dòng. Xử lý cổ tức và phí nhất quán. Nhập 0 cho tháng không có thay đổi. Dòng trống bị bỏ qua nên hãy kiểm tra số tháng. Nếu lãi suất phi rủi ro hiệu dụng năm ở dạng thập phân là r thì lãi suất tháng tương đương là `(1 + r)^(1/12) − 1`.
 
-Công cụ chuyển lãi suất phi rủi ro năm hiệu dụng cố định sang mức tháng bằng cách lấy căn bậc mười hai của một cộng lãi suất dạng thập phân, rồi trừ một. Công cụ trừ mức tháng này khỏi lợi suất trung bình tháng, chia cho độ lệch chuẩn mẫu (dùng `n − 1`), rồi nhân `√12` để quy đổi năm.
+Lấy trung bình cộng trừ lãi suất tháng rồi chia cho độ lệch chuẩn mẫu. Mẫu số khi tính phương sai mẫu là n − 1. Nếu tỷ suất sinh lời các tháng độc lập với nhau và có phân phối ổn định, hãy nhân với √12 để ước tính hệ số theo năm.
 
-Với lợi suất tháng 3%, −1% và 1% cùng lãi suất phi rủi ro bằng không, trung bình là 1% và độ lệch chuẩn mẫu là 2%. Tỷ lệ quy đổi năm khoảng 1.732. Ba tháng minh họa phép tính nhưng tạo ra ước lượng rất không chắc chắn. Quy đổi bằng căn bậc hai giả định lợi suất tháng không tương quan và phương sai ổn định.
+Với 1%, −1% và 3%, trung bình là 1% và độ lệch chuẩn mẫu là 2%. Khi lãi suất tham chiếu bằng 0, hệ số quy đổi theo năm xấp xỉ **1,73**. Ba tháng chỉ minh họa cách tính, độ bất định của ước tính còn rất lớn.
 
 ## Hệ số Sharpe có thể âm không?
 

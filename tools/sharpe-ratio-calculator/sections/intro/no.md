@@ -8,11 +8,11 @@ Trekk den årlige risikofrie renten fra aritmetisk gjennomsnittlig årsavkastnin
 
 ## Beregn med månedlig avkastning
 
-Lim inn én kolonne med prosentvis avkastning for påfølgende måneder, inkludert tap og måneder uten avkastning. Bruk totalavkastning med reinvesterte utdelinger, ikke priser eller kontosaldoer. Tomme linjer ignoreres, så kontroller at ingen måneder mangler. Alle beregninger skjer i nettleseren.
+Lim inn prosentene for sammenhengende måneder, én per linje. Behandle utbytte og gebyrer likt hver måned. Skriv 0 for en måned uten endring. Tomme linjer hoppes over, så sjekk antall måneder. For en effektiv risikofri årsrente r som desimaltall er månedsrenten `(1 + r)^(1/12) − 1`.
 
-Kalkulatoren omregner en konstant effektiv årlig risikofri rente til månedlig rente ved å ta tolvteroten av én pluss renten som desimaltall og deretter trekke fra én. Den trekker månedsrenten fra gjennomsnittlig månedlig avkastning, deler på utvalgets standardavvik (med `n − 1`) og multipliserer med `√12` for å annualisere.
+Trekk månedsrenten fra det aritmetiske gjennomsnittet og del på utvalgets standardavvik (varians med nevner n − 1). Hvis månedsavkastningene er uavhengige og fordelingen er stabil, kan du gange med √12 for å anslå årlig Sharpe-ratio.
 
-Med månedlig avkastning på 3 %, −1 % og 1 % og null risikofri rente er gjennomsnittet 1 % og utvalgets standardavvik 2 %. Annualisert forholdstall er omtrent 1,732. Tre måneder illustrerer beregningen, men gir et svært usikkert estimat. Skaleringen med kvadratroten forutsetter ukorrelerte månedlige avkastninger med stabil varians.
+Med 1 %, −1 % og 3 % er gjennomsnittet 1 % og utvalgets standardavvik 2 %. Ved null rente er årlig Sharpe-ratio omtrent **1,73**. Tre måneder viser regnemåten, men gir et svært usikkert anslag.
 
 ## Kan Sharpe-ratioen være negativ?
 

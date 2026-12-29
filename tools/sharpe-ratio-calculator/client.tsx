@@ -10,8 +10,7 @@ import type english from "./messages/en.json"
 
 export type Messages = typeof english
 const panel = "grid min-w-0 gap-4 rounded-xl border p-4 sm:p-5"
-const action =
-  "h-auto min-h-11 max-w-full whitespace-normal disabled:pointer-events-auto"
+const action = "h-auto min-h-11 max-w-full whitespace-normal"
 const examples = {
   annual: { ...empty, returns: "12", volatility: "15", risk: "3" },
   monthly: { ...empty, series: "1\n-1\n3", risk: "0" },
