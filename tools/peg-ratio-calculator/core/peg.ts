@@ -59,21 +59,19 @@ export function calculate(
   const price = mode === "direct" ? read("pe") : read("price")
   const eps = mode === "direct" ? new D(1) : read("eps")
   if (!price || !eps || !growth) return { errors }
-  const fmt = new Intl.NumberFormat(lang, {
+  const options = {
     maximumSignificantDigits: 10,
     useGrouping: false,
-  })
+  }
+  const fmt = new Intl.NumberFormat(lang, options)
   const format = (n: Decimal) => fmt.format(n.toFixed() as `${number}`)
+  const percent = new Intl.NumberFormat(lang, { style: "percent", ...options })
   return {
     errors,
     result: {
       peg: format(price.div(eps.times(growth))),
       pe: format(price.div(eps)) + "×",
-      growth: new Intl.NumberFormat(lang, {
-        style: "percent",
-        maximumSignificantDigits: 10,
-        useGrouping: false,
-      }).format(growth.div(100).toFixed() as `${number}`),
+      growth: percent.format(growth.div(100).toFixed() as `${number}`),
     },
   }
 }
