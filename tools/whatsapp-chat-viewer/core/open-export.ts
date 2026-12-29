@@ -1,3 +1,4 @@
+import { normalizeArchivePath } from "@workspace/archive/path"
 import { openZipArchive } from "@workspace/archive/zip"
 
 import { readTranscript } from "./transcript"
@@ -12,27 +13,34 @@ async function openExport(file: File, order: DateOrder, maxBytes = Infinity) {
     return chat.messages.length ? chat : ("unrecognized" satisfies ImportError)
   }
 
-  const archive = await openZipArchive(file)
+  const archive = await openZipArchive(file, "path", { checkCrc32: true })
   try {
     const transcripts = archive.entries.filter(
       ({ kind, path, extension }) =>
         kind === "file" &&
         extension === "txt" &&
+        normalizeArchivePath(path) === path &&
         !path.startsWith("__MACOSX/") &&
         !path.split("/").at(-1)!.startsWith("._")
     )
     if (!transcripts.length) return "noTranscript" satisfies ImportError
-    const chatFile = transcripts.find(({ path }) =>
+    // Match readEntry's last entry for each normalized path, including its size.
+    const entries = [
+      ...new Map(transcripts.map((entry) => [entry.path, entry])).values(),
+    ]
+    const chatFile = entries.find(({ path }) =>
       /(?:^|\/)_chat\.txt$/iu.test(path)
     )
-    for (const { path, size } of chatFile ? [chatFile] : transcripts) {
-      if (size > maxBytes) throw new RangeError()
+    const candidates = chatFile ? [chatFile] : entries
+    for (const { path, size } of candidates) {
+      if (size > maxBytes) continue
       const chat = readTranscript(
         await (await archive.readEntry(path)).text(),
         order
       )
       if (chat.messages.length) return chat
     }
+    if (candidates.some(({ size }) => size > maxBytes)) throw new RangeError()
     return "unrecognized" satisfies ImportError
   } finally {
     await archive.dispose()

@@ -49,12 +49,13 @@ describe("openExport", () => {
       {
         "__MACOSX/Chat.txt": transcript.replace("Hello!", "ignored"),
         "._metadata.txt": transcript.replace("Hello!", "ignored"),
+        "aa.txt": "x".repeat(100),
         "aaa.txt": "not a transcript",
         "WhatsApp Chat with Alex.TXT": transcript,
       },
       "export"
     )
-    await expect(openExport(file, "monthFirst")).resolves.toMatchObject({
+    await expect(openExport(file, "monthFirst", 64)).resolves.toMatchObject({
       messages: [{ text: "Hello!" }],
     })
   })
@@ -66,6 +67,22 @@ describe("openExport", () => {
     await expect(
       openExport(await zip({ "_chat.txt": "unrelated" }), "dayFirst")
     ).resolves.toBe("unrecognized")
+  })
+
+  it("checks the size of the entry that a duplicate path resolves to", async () => {
+    const file = await zip({
+      "_chat.txt": transcript,
+      "./_chat.txt": transcript.repeat(10),
+    })
+    await expect(openExport(file, "dayFirst", 64)).rejects.toThrow(RangeError)
+  })
+
+  it("does not read a different file when a path would normalize twice", async () => {
+    const file = await zip({
+      "././_chat.txt": transcript,
+      "_chat.txt": transcript.repeat(10),
+    })
+    await expect(openExport(file, "dayFirst", 64)).rejects.toThrow(RangeError)
   })
 
   it("rejects a broken ZIP so the viewer can offer a retry", async () => {

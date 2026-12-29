@@ -3,6 +3,17 @@ import { describe, expect, it } from "vitest"
 import { dateOf, preferredDateOrder, readTranscript } from "./transcript"
 
 describe("readTranscript", () => {
+  it("keeps Unicode line separators inside the original message", () => {
+    const chat = readTranscript(
+      "[14/05/2026, 09:30] Alex: A\u2028B\n14/05/2026, 09:31 - Sam: C\u2029D",
+      "dayFirst"
+    )
+    expect(chat.messages.map((message) => message.text)).toEqual([
+      "A\u2028B",
+      "C\u2029D",
+    ])
+  })
+
   it("keeps Android system notices and multiline messages in source order", () => {
     const transcript = readTranscript(
       [

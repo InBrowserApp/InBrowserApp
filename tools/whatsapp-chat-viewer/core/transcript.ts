@@ -91,8 +91,8 @@ function readTimestamp(raw: string) {
 function readLine(raw: string, id: number): Message | null {
   const line = raw.replace(leadingMarks, "")
   const header =
-    /^\s*\[([^\]]+)\]\s?(.*)$/u.exec(line) ??
-    /^(.+?)(?:\s+[-–]|:)\s(.*)$/u.exec(line)
+    /^\s*\[([^\]]+)\]\s?(.*)$/su.exec(line) ??
+    /^(.+?)(?:\s+[-–]|:)\s(.*)$/su.exec(line)
   if (!header) return null
   const timestamp = readTimestamp(header[1]!)
   if (!timestamp) return null
