@@ -132,7 +132,7 @@ it("reads a current following record without using its profile link as a handle"
         title: "Kai_01",
         string_list_data: [
           {
-            href: "https://www.instagram.com/_u/kai_01",
+            href: "https://www.instagram.com/_u/old_handle",
             timestamp: 1700000000,
           },
         ],
@@ -144,4 +144,44 @@ it("reads a current following record without using its profile link as a handle"
     onlyFollowers: [],
     mutual: [],
   })
+})
+it("reads plain and /_u/ profile links when a record has no usable username field", async () => {
+  const linked = (path: string) => ({
+    title: "Display name",
+    string_list_data: [
+      { href: "https://www.instagram.com/" + path, timestamp: 1730000000 },
+    ],
+  })
+  const result = await analyze([
+    file("followers_1.json", [linked("maple_park/"), linked("cobalt.design/")]),
+    file("following.json", {
+      relationships_following: [
+        linked("_u/Maple_Park/?hl=en"),
+        linked("_u/pine.forest"),
+      ],
+    }),
+  ])
+  expect(result).toMatchObject({
+    mutual: ["maple_park"],
+    onlyFollowers: ["cobalt.design"],
+    onlyFollowing: ["pine.forest"],
+  })
+})
+it("does not turn unrelated links into Instagram handles", async () => {
+  for (const href of [
+    "https://www.instagram.com/_u/",
+    "https://www.instagram.com/explore/",
+    "https://www.instagram.com/..",
+    "https://www.instagram.com/foo..bar/",
+    "https://example.org/other",
+    "https://www.instagram.com/p/example/",
+    "https://instagram.com.example.org/fake",
+  ]) {
+    expect(
+      await analyze([
+        file("followers_1.json", [{ string_list_data: [{ href }] }]),
+        following,
+      ])
+    ).toBe("invalid")
+  }
 })

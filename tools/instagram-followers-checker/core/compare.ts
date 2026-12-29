@@ -7,14 +7,35 @@ export type Result = Report | "invalid" | "large" | "missing"
 const maxBytes = 64 * 1024 * 1024
 const listFile = /^(followers|following)(?:_(\d+))?\.json$/i
 
+function handle(value: unknown) {
+  if (
+    typeof value === "string" &&
+    value.length <= 30 &&
+    /^\w+(?:\.\w+)*$/.test(value)
+  )
+    return value.toLowerCase()
+  return undefined
+}
+
 function username(record: unknown) {
   if (!record || typeof record !== "object") return
   const data =
     "string_list_data" in record ? record.string_list_data : undefined
   if (data !== undefined && (!Array.isArray(data) || data.length > 1)) return
-  const value = data?.[0]?.value || ("title" in record && record.title)
-  if (typeof value === "string" && /^[A-Za-z0-9._]{1,30}$/.test(value))
-    return value.toLowerCase()
+  const item = data?.[0]
+  const name = handle(item?.value) ?? handle("title" in record && record.title)
+  if (name || typeof item?.href !== "string") return name
+
+  const match =
+    /^https:\/\/(?:www\.)?instagram\.com\/(?:_u\/)?([\w.]+)\/?(?:[?#].*)?$/i.exec(
+      item.href
+    )
+  const profile = handle(match?.[1])
+  if (
+    profile &&
+    !/^(?:_u|explore|accounts|direct|stories|reels|p|reel|tv)$/.test(profile)
+  )
+    return profile
   return undefined
 }
 
