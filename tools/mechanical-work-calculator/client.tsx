@@ -22,17 +22,17 @@ function Diagram({ angle }: { angle: number }) {
       direction="ltr"
     >
       <path
-        d="M-100 0H105"
+        d="M-100 8H105"
         strokeDasharray="4 4"
         className="stroke-muted-foreground"
       />
       <path
-        d={`M${x} ${y}V0`}
+        d={`M${x} ${y}V8`}
         strokeDasharray="4 3"
         className="stroke-muted-foreground"
       />
       <path
-        d={`M0 0H${x}`}
+        d={`M0 8H${x}`}
         strokeWidth="5"
         className="stroke-amber-600 dark:stroke-amber-400"
       />

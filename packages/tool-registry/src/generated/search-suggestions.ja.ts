@@ -4459,7 +4459,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "仕事の計算機",
+    name: "力がする仕事の計算機",
     slug: "mechanical-work-calculator",
   },
   {

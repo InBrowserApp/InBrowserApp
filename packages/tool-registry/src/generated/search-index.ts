@@ -116208,7 +116208,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "Calcola il lavoro in joule da forza, spostamento e angolo. Visualizza la componente della forza lungo il movimento e inserisci il tempo per ottenere la potenza media in watt.",
       },
       ja: {
-        name: "仕事の計算機",
+        name: "力がする仕事の計算機",
         description:
           "力、変位、角度から仕事をジュールで計算。変位方向の力の成分を確認し、時間を入力すると平均仕事率も求められます。",
       },
