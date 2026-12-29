@@ -30,3 +30,19 @@ it("keeps the preview and the one-page print form in sync", () => {
   view.unmount()
   expect(document.querySelector(".mileage-print")).toBeNull()
 })
+
+it("labels both odometer readings and keeps every trip cell blank", () => {
+  render(<MileageLog messages={m} />)
+  const preview = screen.getByRole("region", { name: m.title })
+  const readings = preview.querySelector('th[scope="colgroup"]')
+  expect(readings?.textContent).toContain(m.odometer)
+  expect(readings?.getAttribute("colspan")).toBe("2")
+  expect(
+    Array.from(
+      preview.querySelectorAll("thead tr:last-child th"),
+      (cell) => cell.textContent
+    )
+  ).toEqual([m.start, m.end])
+  expect(preview.querySelector("tbody")?.textContent).toBe("")
+  expect(preview.querySelector("tfoot td")?.textContent).toBe("")
+})

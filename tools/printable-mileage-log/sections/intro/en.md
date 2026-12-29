@@ -8,7 +8,7 @@ Each sheet has room for 12 trips. Keep a copy in the vehicle and write the drive
 
 Write down the date, start and end locations and a specific purpose, such as “Deliver samples to a client.” Record the odometer before leaving and again on arrival. Subtract the starting reading from the ending reading to get the distance.
 
-For example, a reading of 24,180 miles at the office and 24,207 miles at the client’s address gives **27 miles**. If you record the return journey on another row, include each leg only once. The same subtraction works in kilometers.
+For example, a reading of 12,480 miles at the office and 12,507 miles at the client’s address gives **27 miles**. A 25-mile return trip on a different route brings the total to **52 miles**. If you record each leg separately, leave the round-trip option off when calculating reimbursement. The same subtraction works in kilometers.
 
 ## Total the distance for reimbursement
 
