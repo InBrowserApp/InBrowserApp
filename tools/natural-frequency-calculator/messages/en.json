@@ -1,0 +1,19 @@
+{
+  "solve": "Solve for",
+  "frequency": "Natural frequency",
+  "period": "Period",
+  "angular": "Angular frequency",
+  "stiffness": "Spring constant",
+  "mass": "Mass",
+  "known": "Given",
+  "unit": "Unit",
+  "hint": "Assumes a linear spring with negligible mass and no damping.",
+  "example": "Load example",
+  "clear": "Clear",
+  "positive": "Enter a number greater than zero without grouping separators.",
+  "range": "These values are outside the calculation range.",
+  "empty": "Fill in both values to see the results.",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Couldn’t copy"
+}

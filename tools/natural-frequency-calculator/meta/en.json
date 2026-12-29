@@ -1,0 +1,4 @@
+{
+  "name": "Natural Frequency Calculator",
+  "description": "Calculate the natural frequency and period of a mass on a spring, or find the mass or spring constant needed for a target frequency or period."
+}

@@ -973,6 +973,7 @@
     "@tool/name-tracing-worksheet-generator": "workspace:*",
     "@tool/nanoid-generator": "workspace:*",
     "@tool/nato-phonetic-alphabet-translator": "workspace:*",
+    "@tool/natural-frequency-calculator": "workspace:*",
     "@tool/nd-filter-calculator": "workspace:*",
     "@tool/net-promoter-score-calculator": "workspace:*",
     "@tool/net-worth-calculator": "workspace:*",
