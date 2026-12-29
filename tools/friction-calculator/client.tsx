@@ -178,14 +178,12 @@ export default function FrictionCalculator({
                       normal: "120",
                       coefficient: (0.25).toLocaleString(lang),
                     }
-              const next = { ...input }
-              const nextUnits = { ...inputs }
-              for (const key of known) {
-                next[key] = example[key]
-                if (key !== "coefficient") nextUnits[key] = "N"
-              }
-              setInput(next)
-              setInputs(nextUnits)
+              setInput({ ...example, [target]: input[target] })
+              setInputs(
+                target === "coefficient"
+                  ? defaults
+                  : { ...defaults, [target]: inputs[target] }
+              )
               setOutputs(defaults)
             }}
           >
@@ -196,7 +194,6 @@ export default function FrictionCalculator({
             variant="ghost"
             className={action}
             disabled={!Object.values(input).some(Boolean)}
-            onMouseDown={(e) => e.preventDefault()}
             onClick={() => {
               setInput(blank)
               first.current?.focus()

@@ -1,6 +1,7 @@
 import { afterEach, expect, it, vi } from "vitest"
 import { cleanup, fireEvent, render, screen } from "@testing-library/react"
 import FrictionCalculator from "./client"
+import he from "./messages/he.json"
 import m from "./messages/en.json"
 afterEach(() => {
   cleanup()
@@ -21,7 +22,6 @@ it("changes the result unit, copies the force and clears all drafts", async () =
   fireEvent.click(button(m.copy))
   await screen.findByText(m.copied)
   expect(copy).toHaveBeenCalledWith("Kinetic friction = 0.03 kN")
-  expect(fireEvent.mouseDown(button(m.clear))).toBe(false)
   fireEvent.click(button(m.clear))
   expect(document.activeElement).toBe(screen.getByLabelText(m.normal))
   change(m.solve, "coefficient")
@@ -75,4 +75,40 @@ it("recalculates the coefficient when the two input forces use different units",
   change(m.unit.replace("{field}", m.normal), "kgf")
   change(m.unit.replace("{field}", m.kinetic), "lbf")
   expect(screen.getByRole("status").textContent).toBe("0.45359237")
+})
+
+it.each([
+  ["normal", m.normal, "0.12 kN"],
+  ["friction", m.kinetic, "0.03 kN"],
+])(
+  "keeps the %s input and output units separate when switching targets",
+  (target, label, result) => {
+    render(<FrictionCalculator lang="en" messages={m} />)
+    const unit = m.unit.replace("{field}", label)
+    change(m.solve, "coefficient")
+    fireEvent.click(button(m.example))
+    change(m.solve, target)
+    change(m.coefficient, "0.25")
+    change(unit, "kN")
+    expect(screen.getByRole("status").textContent).toBe(result)
+    change(m.solve, "coefficient")
+    expect(
+      screen.getByRole<HTMLSelectElement>("combobox", { name: unit }).value
+    ).toBe("N")
+    expect(screen.getByRole("status").textContent).toBe("0.25")
+    change(m.solve, target)
+    expect(screen.getByRole("status").textContent).toBe(result)
+  }
+)
+
+it("keeps the number and unit together in RTL notes and strips pasted bidi controls", async () => {
+  const copy = vi.spyOn(navigator.clipboard, "writeText").mockResolvedValue()
+  render(<FrictionCalculator lang="he" messages={he} />)
+  const normal = screen.getByLabelText<HTMLInputElement>(he.normal)
+  fireEvent.change(normal, { target: { value: "\u2066120\u2069" } })
+  expect(normal.value).toBe("120")
+  change(he.coefficient, "0.25")
+  fireEvent.click(button(he.copy))
+  await screen.findByText(he.copied)
+  expect(copy).toHaveBeenCalledWith(he.kinetic + " = \u206630 N\u2069")
 })
