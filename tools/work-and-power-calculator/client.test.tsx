@@ -96,3 +96,14 @@ test("copies only calculated quantities with isolated units for RTL", async () =
   expect(writeText.mock.calls[0]![0]).toContain("\u2066250 J\u2069")
   expect(writeText.mock.calls[0]![0]).not.toContain(m.power)
 })
+
+test("accepts unambiguous decimal points without interpreting grouped numbers as fractions", () => {
+  const project = (force: string) =>
+    calculate({ ...example, force, angle: "0" }, initial, "de")
+  expect(project("1.5").result?.work.toNumber()).toBe(7.5)
+  expect(project("0.125").result?.work.toNumber()).toBe(0.625)
+  expect(project("1.234").errors.force).toBe("nonnegative")
+  expect(project("1,234").result?.work.toNumber()).toBe(6.17)
+  expect(project("0").angle).toBeNull()
+  expect(project("1").angle).toBe(0)
+})

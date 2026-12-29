@@ -1,6 +1,8 @@
 import { parseDecimalText } from "@workspace/localized-number"
 import { Decimal } from "decimal.js"
 
+const toRadians = Decimal.acos(-1).div(180)
+
 export const units = {
   force: { N: 1, kN: 1000, lbf: 4.4482216152605 },
   distance: { m: 1, cm: 0.01, mm: 0.001, km: 1000, ft: 0.3048, in: 0.0254 },
@@ -27,11 +29,21 @@ export function calculate(
       errors[key] = "limit"
       continue
     }
-    const parsed = parseDecimalText(
-      raw.replace(/[０-９．，＋－]/g, (c) => c.normalize("NFKC")),
-      lang,
-      { allowGrouping: false }
+    const text = raw
+      .trim()
+      .replace(/[０-９．，＋－]/g, (c) => c.normalize("NFKC"))
+    const options = { allowGrouping: false }
+    let parsed = parseDecimalText(text, lang, options)
+    // Accept a pasted decimal point unless it could be a local thousands separator.
+    if (
+      parsed.kind === "invalid" &&
+      text.includes(".") &&
+      !(
+        /^[+-]?[1-9]\d{0,2}\.\d{3}$/.test(text) &&
+        parseDecimalText(text, lang).kind === "valid"
+      )
     )
+      parsed = parseDecimalText(text, "en", options)
     if (parsed.kind === "empty") continue
     const n = parsed.kind === "valid" ? new Decimal(parsed.value) : undefined
     if (
@@ -57,11 +69,15 @@ export function calculate(
   const { force, distance, angle, time } = values
   if (!force || !distance || !angle || errors.time) return { errors }
   // A complementary angle preserves the sign near 90° and makes the perpendicular case exact.
-  const radians = new Decimal(90).minus(angle).times(Decimal.acos(-1)).div(180)
+  const radians = new Decimal(90).minus(angle).times(toRadians)
   const component = force.times(radians.sin())
   const work = component.times(distance)
   const result = { work, power: time && work.div(time), component }
-  return { errors, result }
+  return {
+    errors,
+    result,
+    angle: force.isZero() || distance.isZero() ? null : angle.toNumber(),
+  }
 }
 
 export function format(value: Decimal, lang: string) {

@@ -21,6 +21,55 @@ const action = "h-auto min-h-10 max-w-full whitespace-normal"
 const labels = { work: "J", power: "W", component: "N" }
 const metrics = Object.keys(labels) as (keyof typeof labels)[]
 
+function Diagram({ angle }: { angle: number }) {
+  const radians = (angle * Math.PI) / 180
+  const x = 85 * Math.cos(radians),
+    y = -85 * Math.sin(radians)
+  return (
+    <svg
+      aria-hidden="true"
+      className="h-36 w-full"
+      viewBox="-125 -116 250 156"
+      direction="ltr"
+    >
+      <path
+        d="M-100 8H105"
+        strokeDasharray="4 4"
+        className="stroke-muted-foreground"
+      />
+      <path
+        d={`M${x} ${y}V8`}
+        strokeDasharray="4 3"
+        className="stroke-muted-foreground"
+      />
+      <path
+        d={`M0 8H${x}`}
+        strokeWidth="5"
+        className="stroke-amber-600 dark:stroke-amber-400"
+      />
+      <path d="M0 23H97V18L110 25L97 32V27H0Z" className="fill-foreground" />
+      <text x="-8" y="30" textAnchor="end" className="fill-foreground">
+        d
+      </text>
+      <g
+        transform={`rotate(${-angle})`}
+        className="fill-sky-700 dark:fill-sky-400"
+      >
+        <path d="M0 -2H72V-7L85 0L72 7V2H0Z" />
+      </g>
+      <circle r="4" className="fill-foreground" />
+      <text
+        x={x}
+        y={y - 10}
+        textAnchor="middle"
+        className="fill-sky-700 dark:fill-sky-400"
+      >
+        F
+      </text>
+    </svg>
+  )
+}
+
 export default function WorkAndPowerCalculator({
   lang,
   messages: m,
@@ -33,7 +82,7 @@ export default function WorkAndPowerCalculator({
   useEffect(() => setReady(true), [])
   const [input, setInput] = useState(example)
   const [unit, setUnit] = useState(initial)
-  const { result, errors } = calculate(input, unit, lang)
+  const { result, errors, angle } = calculate(input, unit, lang)
   const rows = metrics.map((k) => {
     if (!result || result[k] === undefined) return { k, text: "" }
     const text = format(result[k], lang) + " " + labels[k]
@@ -135,7 +184,15 @@ export default function WorkAndPowerCalculator({
                 aria-atomic="true"
                 className="flex flex-wrap items-center justify-between gap-2 border-b pb-3"
               >
-                <dt className="text-sm font-medium">{m[k]}</dt>
+                <dt className="text-sm font-medium">
+                  {k === "component" && angle != null && (
+                    <span
+                      aria-hidden="true"
+                      className="me-2 inline-block h-1 w-4 bg-amber-600 align-middle dark:bg-amber-400"
+                    />
+                  )}
+                  {m[k]}
+                </dt>
                 <dd>
                   {k === "power" && result && !text ? (
                     <span className="text-sm text-muted-foreground">
@@ -169,6 +226,7 @@ export default function WorkAndPowerCalculator({
           copiedLabel={m.copied}
           failedLabel={m.failed}
         />
+        {angle != null && <Diagram angle={angle} />}
       </section>
     </div>
   )
