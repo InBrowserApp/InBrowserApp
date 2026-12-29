@@ -264,7 +264,7 @@ export function ChatMarkdown({
                     >
                       {matches.map(({ file, title }, i) => (
                         <option key={file.name} value={i}>
-                          {file.name.split("-")[0]} · {title.slice(0, 180)}
+                          {file.name.split("-", 1)[0]} · {title.slice(0, 180)}
                         </option>
                       ))}
                     </select>
