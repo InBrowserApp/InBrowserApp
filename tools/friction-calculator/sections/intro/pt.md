@@ -1,6 +1,6 @@
 ## Como calcular a força de atrito
 
-A força normal N comprime duas superfícies perpendicularmente ao contato. O atrito atua ao longo da superfície. No modelo de atrito seco, multiplique a força normal pelo coeficiente adimensional μ para obter a força de deslizamento ou o limite do atrito estático. Use o coeficiente correspondente aos materiais e ao estado das superfícies. Ele pode ser maior que 1.
+A força normal N atua perpendicularmente à superfície de contato. O atrito atua ao longo da superfície. No modelo de atrito seco, multiplique a força normal pelo coeficiente adimensional μ para obter a força de deslizamento ou o limite do atrito estático. Use o coeficiente correspondente aos materiais e ao estado das superfícies. Ele pode ser maior que 1.
 
 ## Por que o atrito estático pode ser menor que μₛN
 

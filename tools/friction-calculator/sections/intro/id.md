@@ -1,6 +1,6 @@
 ## Cara menghitung gaya gesek
 
-Gaya normal N menekan dua permukaan satu sama lain, tegak lurus terhadap bidang kontak. Gaya gesek bekerja sejajar permukaan. Dalam model gesekan kering, kalikan gaya normal dengan koefisien tanpa satuan μ untuk mencari gaya gesek saat meluncur atau batas gaya gesek statis. Gunakan koefisien yang sesuai dengan pasangan bahan dan kondisi permukaannya. Nilainya dapat melebihi 1.
+Gaya normal N bekerja tegak lurus terhadap bidang kontak. Gaya gesek bekerja sejajar permukaan. Dalam model gesekan kering, kalikan gaya normal dengan koefisien tanpa satuan μ untuk mencari gaya gesek saat meluncur atau batas gaya gesek statis. Gunakan koefisien yang sesuai dengan pasangan bahan dan kondisi permukaannya. Nilainya dapat melebihi 1.
 
 ## Mengapa gaya gesek statis dapat lebih kecil daripada μₛN
 

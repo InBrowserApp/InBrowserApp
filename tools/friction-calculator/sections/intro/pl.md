@@ -1,6 +1,6 @@
 ## Jak obliczyć siłę tarcia
 
-Siła nacisku N dociska powierzchnie prostopadle do ich styku. Tarcie działa wzdłuż powierzchni. W modelu tarcia suchego pomnóż siłę nacisku przez bezwymiarowy współczynnik μ, aby otrzymać siłę tarcia kinetycznego lub granicę tarcia statycznego. Dobierz współczynnik do materiałów i stanu powierzchni; może przekraczać 1.
+Siła normalna N działa prostopadle do powierzchni styku. Tarcie działa wzdłuż powierzchni. W modelu tarcia suchego pomnóż siłę normalną przez bezwymiarowy współczynnik μ, aby otrzymać siłę tarcia kinetycznego lub granicę tarcia statycznego. Dobierz współczynnik do materiałów i stanu powierzchni; może przekraczać 1.
 
 ## Dlaczego tarcie statyczne może być mniejsze niż μₛN
 

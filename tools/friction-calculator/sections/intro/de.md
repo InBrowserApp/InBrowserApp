@@ -1,6 +1,6 @@
 ## Reibungskraft berechnen
 
-Die Normalkraft N presst zwei Flächen senkrecht zur Kontaktfläche zusammen. Die Reibung wirkt entlang der Fläche. Im Modell der trockenen Reibung ergibt das Produkt aus Normalkraft und dimensionslosem Koeffizienten μ die Gleitreibungskraft oder die Grenze der Haftreibung. Verwende den Koeffizienten für die Materialpaarung und den Oberflächenzustand. Er kann größer als 1 sein.
+Die Normalkraft N wirkt senkrecht zur Kontaktfläche. Die Reibung wirkt entlang der Fläche. Im Modell der trockenen Reibung ergibt das Produkt aus Normalkraft und dimensionslosem Koeffizienten μ die Gleitreibungskraft oder die Grenze der Haftreibung. Verwende den Koeffizienten für die Materialpaarung und den Oberflächenzustand. Er kann größer als 1 sein.
 
 ## Warum die Haftreibung kleiner als μₛN sein kann
 

@@ -1,6 +1,6 @@
 ## Come calcolare la forza di attrito
 
-La forza normale N preme due superfici l’una contro l’altra, perpendicolarmente al contatto. L’attrito agisce lungo la superficie. Nel modello di attrito secco, moltiplica la forza normale per il coefficiente adimensionale μ per ottenere la forza di scorrimento o il limite dell’attrito statico. Usa il coefficiente relativo ai materiali e allo stato delle superfici. Può essere maggiore di 1.
+La forza normale N agisce perpendicolarmente alla superficie di contatto. L’attrito agisce lungo la superficie. Nel modello di attrito secco, moltiplica la forza normale per il coefficiente adimensionale μ per ottenere la forza di scorrimento o il limite dell’attrito statico. Usa il coefficiente relativo ai materiali e allo stato delle superfici. Può essere maggiore di 1.
 
 ## Perché l’attrito statico può essere minore di μₛN
 

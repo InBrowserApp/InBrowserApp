@@ -1,6 +1,6 @@
 ## Cara mengira daya geseran
 
-Daya normal N menekan dua permukaan antara satu sama lain, serenjang dengan permukaan sentuhan. Daya geseran bertindak sepanjang permukaan. Dalam model geseran kering, darabkan daya normal dengan pekali tanpa dimensi μ untuk mencari daya semasa menggelongsor atau had geseran statik. Gunakan pekali bagi pasangan bahan dan keadaan permukaannya. Nilainya boleh melebihi 1.
+Daya normal N bertindak serenjang dengan permukaan sentuhan. Daya geseran bertindak sepanjang permukaan. Dalam model geseran kering, darabkan daya normal dengan pekali tanpa dimensi μ untuk mencari daya semasa menggelongsor atau had geseran statik. Gunakan pekali bagi pasangan bahan dan keadaan permukaannya. Nilainya boleh melebihi 1.
 
 ## Mengapa geseran statik boleh lebih kecil daripada μₛN
 

@@ -1,6 +1,6 @@
 ## Sürtünme kuvveti nasıl hesaplanır
 
-Normal kuvvet N iki yüzeyi temas yüzeyine dik olarak birbirine bastırır. Sürtünme yüzey boyunca etki eder. Kuru sürtünme modelinde normal kuvveti boyutsuz μ katsayısıyla çarparak kayma kuvvetini veya statik sürtünme sınırını bulun. Malzeme çiftine ve yüzeylerin durumuna uygun katsayıyı kullanın; bu katsayı 1 değerini aşabilir.
+Normal kuvvet N temas yüzeyine dik etki eder. Sürtünme yüzey boyunca etki eder. Kuru sürtünme modelinde normal kuvveti boyutsuz μ katsayısıyla çarparak kayma kuvvetini veya statik sürtünme sınırını bulun. Malzeme çiftine ve yüzeylerin durumuna uygun katsayıyı kullanın; bu katsayı 1 değerini aşabilir.
 
 ## Statik sürtünme neden μₛN değerinden küçük olabilir?
 

@@ -1,6 +1,6 @@
 ## Cách tính lực ma sát
 
-Phản lực pháp tuyến N ép hai bề mặt vào nhau theo phương vuông góc với mặt tiếp xúc. Lực ma sát tác dụng dọc theo bề mặt. Trong mô hình ma sát khô, nhân phản lực pháp tuyến với hệ số không thứ nguyên μ để tìm lực ma sát trượt hoặc giới hạn của ma sát nghỉ. Chọn hệ số theo cặp vật liệu và tình trạng bề mặt; hệ số này có thể lớn hơn 1.
+Phản lực pháp tuyến N có phương vuông góc với mặt tiếp xúc. Lực ma sát tác dụng dọc theo bề mặt. Trong mô hình ma sát khô, nhân phản lực pháp tuyến với hệ số không thứ nguyên μ để tìm lực ma sát trượt hoặc giới hạn của ma sát nghỉ. Chọn hệ số theo cặp vật liệu và tình trạng bề mặt; hệ số này có thể lớn hơn 1.
 
 ## Vì sao ma sát nghỉ có thể nhỏ hơn μₛN
 

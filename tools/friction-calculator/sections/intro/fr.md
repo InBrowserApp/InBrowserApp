@@ -1,6 +1,6 @@
 ## Comment calculer la force de frottement
 
-La force normale N presse deux surfaces l’une contre l’autre, perpendiculairement à leur contact. Le frottement agit le long de la surface. Dans le modèle du frottement sec, multipliez la force normale par le coefficient sans dimension μ pour obtenir la force de glissement ou la limite du frottement statique. Utilisez le coefficient correspondant aux matériaux et à l’état de leurs surfaces. Il peut dépasser 1.
+La force normale N s’exerce perpendiculairement à la surface de contact. Le frottement agit le long de la surface. Dans le modèle du frottement sec, multipliez la force normale par le coefficient sans dimension μ pour obtenir la force de glissement ou la limite du frottement statique. Utilisez le coefficient correspondant aux matériaux et à l’état de leurs surfaces. Il peut dépasser 1.
 
 ## Pourquoi le frottement statique peut être inférieur à μₛN
 
