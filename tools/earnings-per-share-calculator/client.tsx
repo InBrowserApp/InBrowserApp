@@ -139,11 +139,12 @@ export default function EarningsPerShareCalculator({
             </div>
           ))}
         </dl>
-        {(!input.income.trim() || !input.shares.trim()) && (
-          <p role="status" className="text-sm text-muted-foreground">
-            {m.empty}
-          </p>
-        )}
+        {!Object.keys(errors).length &&
+          (!input.income.trim() || !input.shares.trim()) && (
+            <p role="status" className="text-sm text-muted-foreground">
+              {m.empty}
+            </p>
+          )}
         <ToolCopyButton
           key={copy}
           className={action + " justify-self-start"}

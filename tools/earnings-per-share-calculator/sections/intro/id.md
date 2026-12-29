@@ -8,7 +8,7 @@ Jika laporan sudah menunjukkan laba yang tersedia bagi pemegang saham biasa, mas
 
 ## Jumlah saham mana yang digunakan?
 
-Cari rata-rata tertimbang dalam catatan laba per saham pada laporan keuangan. Jika 300.000 saham beredar selama setengah tahun dan 500.000 selama setengah tahun lainnya, rata-ratanya **400.000 saham**, bukan 500.000 pada akhir tahun. Gunakan angka yang disesuaikan dengan pemecahan saham jika berlaku.
+Cari rata-rata tertimbang dalam catatan laba per saham pada laporan keuangan. Jika 300000 saham beredar selama setengah tahun dan 500000 selama setengah tahun lainnya, rata-ratanya **400000 saham**, bukan 500000 pada akhir tahun. Gunakan angka yang disesuaikan dengan pemecahan saham jika berlaku.
 
 Laba bersih 1200000 dikurangi dividen preferen 200000 menyisakan 1000000. Dibagi 400000 saham, hasilnya **2,50** per saham. Dalam jutaan, masukkan 1,2, 0,2 dan 0,4. Jika rugi dimasukkan sebagai `-50000` tanpa dividen preferen dan ada 100000 saham, EPS menjadi **-0,50**.
 

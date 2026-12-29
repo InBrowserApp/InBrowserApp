@@ -40,6 +40,9 @@ it("retains small losses, zeros and full precision through division", () => {
     calculate({ income, preferred, shares }, "en").result?.eps
   expect(eps("0", "0", "20")).toBe("0.00")
   expect(eps("5", "6", "100000000")).toBe("-0.00000001")
+  expect(eps("." + "0".repeat(46) + "1", "", "3" + "0".repeat(47))).toBe(
+    "0." + "0".repeat(94) + "3".repeat(15)
+  )
   expect(eps("1.0000004", "1", "0.0000002")).toBe("2.00")
   expect(eps("1", "0", "3")).toBe("0.333333")
   expect(eps("1.2345675", "0", "1")).toBe("1.234568")

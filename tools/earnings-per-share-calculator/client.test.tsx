@@ -64,10 +64,26 @@ it("waits for fractional share counts in millions, but rejects zero on blur", ()
   fireEvent.focus(shares)
   edit(m.shares, "0,0")
   expect(screen.queryByText("2,50")).toBeNull()
-  const clear = screen.getByRole("button", { name: m.clear })
-  expect(fireEvent.mouseDown(clear)).toBe(false)
   fireEvent.blur(shares)
   screen.getByText(m.positive)
+})
+
+it("clears a pending zero share count without moving the button on blur", () => {
+  render(<Calculator lang="en" messages={m} />)
+  const shares = screen.getByLabelText<HTMLInputElement>(m.shares)
+  shares.focus()
+  fireEvent.change(shares, { target: { value: "0" } })
+  const clear = screen.getByRole("button", { name: m.clear })
+  expect(fireEvent.mouseDown(clear)).toBe(false)
+  fireEvent.click(clear)
+  expect(shares.value).toBe("")
+  expect(document.activeElement).toBe(screen.getByLabelText(m.income))
+  expect(
+    screen.getByRole<HTMLButtonElement>("button", { name: m.copy }).disabled
+  ).toBe(true)
+  fireEvent.change(shares, { target: { value: "-1" } })
+  screen.getByText(m.positive)
+  expect(screen.queryByText(m.empty)).toBeNull()
 })
 
 it("does not imply a preferred dividend when none is deducted", () => {
