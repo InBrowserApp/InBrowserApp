@@ -191,7 +191,7 @@ export default function DcfCalculator({
                       key={h}
                       className={
                         "pe-1 pb-2 text-end font-medium " +
-                        (i === 0 ? "w-1/5 text-start" : "")
+                        (i === 0 ? "w-1/5 min-w-12 text-start" : "")
                       }
                     >
                       {h}
