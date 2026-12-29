@@ -65,7 +65,7 @@ export default function FrictionCalculator({
     if (key === "coefficient") return null
     return (
       <select
-        className={select}
+        className={select + " shrink-0"}
         dir="ltr"
         aria-label={m.unit.replace("{field}", label(key))}
         value={selected[key]}
