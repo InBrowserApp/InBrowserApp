@@ -130,3 +130,14 @@ it("uses the same spring example for a one-second period and its frequency", () 
     fireEvent.click(button(m.clear))
   }
 })
+
+it("keeps keyboard focus on the known quantity when switching between frequency and period", () => {
+  render(<Calculator lang="en" messages={m} />)
+  edit(m.solve, "rate")
+  const known = screen.getByLabelText(m.known)
+  known.focus()
+  edit(m.known, "period")
+  expect(document.activeElement).toBe(known)
+  edit(m.known, "frequency")
+  expect(document.activeElement).toBe(known)
+})

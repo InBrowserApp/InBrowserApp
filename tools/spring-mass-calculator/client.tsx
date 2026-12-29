@@ -104,7 +104,7 @@ export default function SpringMassCalculator({
           </select>
         </div>
         {fields.map((k) => (
-          <div className="grid min-w-0 gap-1.5" key={k}>
+          <div className="grid min-w-0 gap-1.5" key={k === known ? "known" : k}>
             {k === known ? (
               <select
                 className={select}
