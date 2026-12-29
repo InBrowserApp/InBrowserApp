@@ -8,7 +8,9 @@ For a share price of 90 and annual EPS of 5 in the same currency, the P/E ratio 
 
 A second company trading at 24 times earnings with 24% expected annual EPS growth has a PEG of 1. Its P/E is higher, but its PEG is lower. If the growth forecast falls to 12% while the P/E stays at 24, its PEG doubles to 2.
 
-Use the same earnings basis for both companies, such as trailing twelve months or next year’s forecast. Compare annual growth estimates over the same horizon. For a multiyear projection, use the [CAGR calculator](../cagr-calculator/) to find the annualized rate from positive starting and ending EPS.
+Compare companies using the same earnings basis and forecast horizon. If EPS is 5 this year and analysts expect 5.75 next year, that 15% increase starts from 5. Pair it with the P/E based on 5. Using 5.75 in the P/E would count the same growth twice.
+
+For a multiyear projection, use the [CAGR calculator](../cagr-calculator/) to find the annualized rate from positive starting and ending EPS.
 
 ## What does a PEG of 1 mean?
 
