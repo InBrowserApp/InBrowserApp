@@ -1,6 +1,8 @@
-## Slik beregner du glidefriksjon
+## Slik måler du friksjonstallet
 
 Trekk en kloss bortover et bord med jevn fart og hold kraftmåleren vannrett. Hvis trekkraften og friksjonskraften er de eneste vannrette kreftene, er de like store. Viser måleren 30 N og normalkraften er 120 N, blir friksjonstallet ved glidning `μₖ = 30 N ÷ 120 N = 0,25`. Friksjonstallet kalles også friksjonskoeffisienten og har ingen enhet.
+
+## Beregn friksjonskraft eller normalkraft
 
 Gang friksjonstallet med normalkraften for å finne friksjonskraften. Hvis friksjonstallet er større enn null, kan du dele friksjonskraften på det for å finne normalkraften.
 

@@ -1,6 +1,8 @@
-## Så beräknar du glidfriktionen
+## Så mäter du friktionstalet
 
 Dra en kloss över ett bord med konstant hastighet och håll dynamometern vågrätt. Om dragkraften och friktionskraften är de enda horisontella krafterna är de lika stora. Visar dynamometern 30 N och normalkraften är 120 N blir friktionstalet vid glidning `μₖ = 30 N ÷ 120 N = 0,25`. Friktionstalet kallas också friktionskoefficienten och saknar enhet.
+
+## Beräkna friktionskraft eller normalkraft
 
 Multiplicera friktionstalet med normalkraften för att få friktionskraften. Om friktionstalet är positivt kan du i stället dela friktionskraften med det för att få normalkraften.
 

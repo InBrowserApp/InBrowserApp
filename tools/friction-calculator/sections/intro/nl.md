@@ -1,6 +1,8 @@
-## Hoe bereken je de wrijvingskracht bij het glijden?
+## De wrijvingscoëfficiënt meten
 
 Trek een blok met constante snelheid over een tafel en houd de krachtmeter horizontaal. Als alleen de trekkracht en de wrijvingskracht horizontaal werken, zijn ze even groot. Bij een trekkracht van 30 N en een normaalkracht van 120 N is de dynamische wrijvingscoëfficiënt `μₖ = 30 N ÷ 120 N = 0,25`. De eenheden vallen tegen elkaar weg.
+
+## Wrijvingskracht of normaalkracht berekenen
 
 Vermenigvuldig de coëfficiënt met de normaalkracht om de wrijvingskracht te vinden. Deel de wrijvingskracht door de coëfficiënt om de normaalkracht te berekenen, mits de coëfficiënt positief is.
 
