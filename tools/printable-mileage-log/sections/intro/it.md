@@ -1,17 +1,17 @@
-## Stampa un registro chilometrico per il tuo veicolo
+## Tieni un registro chilometrico nel veicolo
 
-Scegli miglia o chilometri in base al contachilometri. Seleziona A4 o US Letter, poi stampa il foglio o scegli **Salva come PDF** nella finestra di stampa del browser. Usa l’orientamento orizzontale e lo stesso formato carta. Disattiva intestazioni e piè di pagina del browser se compare la data o l’URL.
+Scegli chilometri o miglia in base al contachilometri. Stampa il foglio in orizzontale su A4 o US Letter oppure salva il PDF vuoto. Usa un foglio per veicolo e indica in alto conducente, veicolo e periodo. Compila il registro a mano senza condividere la posizione. Il foglio ha 12 righe, una per viaggio.
 
-Ogni foglio ha spazio per 12 viaggi. Conservane una copia nel veicolo e indica in alto conducente, veicolo e periodo. Usa un foglio separato per ogni veicolo per mantenere le letture in ordine.
+## Calcola la distanza di ogni viaggio
 
-## Come registrare un viaggio
+Annota data, partenza, destinazione e motivo, ad esempio «Ufficio → Officina» e «Ritiro ricambi». Leggi il contachilometri prima di partire e all’arrivo. Sottrai la lettura iniziale da quella finale.
 
-Annota la data, la partenza, la destinazione e un motivo specifico, ad esempio «Consegnare campioni a un cliente». Registra il contachilometri prima di partire e all’arrivo. Sottrai la lettura iniziale da quella finale per ottenere la distanza.
+Se il contachilometri passa da 12.480 a 12.507 km, scrivi **27 km** nella colonna della distanza. Se annoti il ritorno di 25 km su un’altra riga, il totale è **52 km**. La sottrazione è la stessa in miglia.
 
-Per esempio, una lettura di 24.180 miglia in ufficio e 24.207 miglia presso il cliente dà **27 miglia**. Se registri il ritorno su un’altra riga, conta ogni tratta una sola volta. La stessa sottrazione vale per i chilometri.
+## Somma solo i viaggi registrati
 
-## Somma le distanze per il rimborso
+Somma le distanze delle singole righe per escludere gli spostamenti privati tra le trasferte di lavoro. La differenza tra la prima e l’ultima lettura del mese comprende tutti i viaggi del veicolo.
 
-Somma le distanze nell’ultima colonna. Se usi il veicolo per viaggi di lavoro e personali, identifica chiaramente ogni viaggio e somma solo le righe ammissibili alla richiesta. Verifica quali registrazioni richiedono il datore di lavoro o le autorità locali.
+Usa il [calcolatore del rimborso chilometrico](../mileage-reimbursement-calculator/) per applicare una tariffa per chilometro o miglio. Se hai registrato i due tragitti separatamente, lascia disattivata l’opzione «Andata e ritorno». Verifica i dati richiesti dal datore di lavoro prima di chiedere il rimborso.
 
-Inserisci le distanze ammissibili e la tariffa nel [calcolatore del rimborso chilometrico](../mileage-reimbursement-calculator/) per calcolare l’importo e scaricare un CSV dettagliato. Per stimare separatamente il costo del viaggio usa il [calcolatore del costo del carburante](../fuel-cost-calculator/).
+Per stimare separatamente il costo del viaggio usa il [calcolatore del costo del carburante](../fuel-cost-calculator/).

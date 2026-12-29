@@ -1,17 +1,17 @@
-## Wydrukuj ewidencję przebiegu pojazdu
+## Miej ewidencję przebiegu pojazdu pod ręką
 
-Wybierz mile lub kilometry zgodnie z licznikiem. Wybierz A4 lub US Letter i wydrukuj arkusz albo wybierz **Zapisz jako PDF** w oknie drukowania. Ustaw orientację poziomą i ten sam rozmiar papieru. Wyłącz nagłówki i stopki, jeśli pojawia się data lub adres strony.
+Wybierz kilometry lub mile zgodnie z licznikiem. Wydrukuj arkusz poziomo na papierze A4 lub US Letter albo zapisz pusty PDF. Dla każdego pojazdu użyj osobnego arkusza. Nad tabelą wpisz kierowcę, pojazd i zakres dat. Formularz wypełniasz ręcznie, bez udostępniania lokalizacji. Arkusz ma 12 wierszy, po jednym na przejazd.
 
-Każdy arkusz mieści 12 podróży. Przechowuj kopię w pojeździe i wpisz u góry kierowcę, pojazd oraz zakres dat. Użyj osobnego arkusza dla każdego pojazdu, aby zachować kolejność wskazań.
+## Oblicz dystans każdego przejazdu
 
-## Jak zapisać podróż
+Wpisz datę, miejsce wyjazdu i przyjazdu oraz cel, np. „Biuro → Warsztat” i „Odbiór części”. Zapisz stan licznika przed wyjazdem i po dotarciu na miejsce. Od stanu końcowego odejmij początkowy.
 
-Wpisz datę, miejsce rozpoczęcia i zakończenia oraz konkretny cel, na przykład „Dostarczenie próbek klientowi”. Zapisz stan licznika przed wyjazdem i po przyjeździe. Odejmij stan początkowy od końcowego, aby uzyskać odległość.
+Jeśli licznik wskazywał 12 480 km, a po przyjeździe 12 507 km, wpisz **27 km** w kolumnie dystansu. Gdy w osobnym wierszu dopiszesz powrót na odcinku 25 km, otrzymasz łącznie **52 km**. W milach obliczenia wyglądają tak samo.
 
-Na przykład 24 180 mil w biurze i 24 207 mil u klienta daje **27 mil**. Jeśli podróż powrotną zapisujesz w innym wierszu, uwzględnij każdy odcinek tylko raz. To samo odejmowanie działa dla kilometrów.
+## Sumuj tylko zapisane przejazdy
 
-## Zsumuj odległość do zwrotu kosztów
+Sumowanie dystansów pozwala pominąć prywatne przejazdy między podróżami służbowymi. Różnica między pierwszym i ostatnim odczytem w miesiącu obejmuje wszystkie przejazdy pojazdu.
 
-Dodaj odległości w ostatniej kolumnie. Jeśli pojazd służy do podróży służbowych i prywatnych, oznacz każdą trasę i zsumuj tylko kwalifikujące się wiersze. Sprawdź wymagania pracodawcy lub lokalnego urzędu.
+W [kalkulatorze zwrotu kosztów przejazdu](../mileage-reimbursement-calculator/) zastosuj stawkę za kilometr lub milę. Jeśli każdy kierunek ma osobny wpis, pozostaw opcję „Podróż w obie strony” wyłączoną. Przed złożeniem wniosku sprawdź wymagania pracodawcy dotyczące dokumentacji.
 
-Wpisz kwalifikujące się odległości i stawkę w [kalkulatorze zwrotu kosztów przebiegu](../mileage-reimbursement-calculator/), aby obliczyć kwotę i pobrać szczegółowy CSV. Do osobnego oszacowania kosztu użyj [kalkulatora kosztów paliwa](../fuel-cost-calculator/).
+Do osobnego oszacowania kosztu użyj [kalkulatora kosztów paliwa](../fuel-cost-calculator/).

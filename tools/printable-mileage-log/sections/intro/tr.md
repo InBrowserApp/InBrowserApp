@@ -1,17 +1,17 @@
-## Aracınız için kilometre çizelgesi yazdırın
+## Aracınızda kilometre takip formu bulundurun
 
-Kilometre sayacınıza uygun olarak mil veya kilometre seçin. A4 ya da US Letter seçip sayfayı yazdırın veya tarayıcının yazdırma penceresinde **PDF olarak kaydet** seçeneğini kullanın. Yatay yönlendirmeyi ve aynı kağıt boyutunu seçin. Tarih veya sayfa URL’si görünüyorsa tarayıcı üst ve alt bilgilerini kapatın.
+Aracın sayacına göre kilometre veya mil seçin. Formu A4 ya da US Letter kâğıda yatay olarak yazdırın veya boş PDF’yi kaydedin. Her araç için ayrı bir sayfa kullanıp üst kısma sürücüyü, aracı ve tarih aralığını yazın. Formu elle doldurmak için konumunuzu paylaşmanız gerekmez. Formda her yolculuk için bir satır olmak üzere 12 satır vardır.
 
-Her sayfada 12 yolculuk için yer vardır. Bir kopyayı araçta tutun ve üst kısma sürücüyü, aracı ve tarih aralığını yazın. Sayaç değerlerinin sırasını korumak için her araçta ayrı sayfa kullanın.
+## Her yolculuğun mesafesini hesaplayın
 
-## Yolculuk nasıl kaydedilir?
+Tarihi, çıkış ve varış yerlerini, yolculuğun amacını yazın. Örneğin “Ofis → Atölye” ve “Yedek parça teslim almak”. Sayacı yola çıkarken ve vardığınızda okuyun. Son değerden başlangıç değerini çıkarın.
 
-Tarihi, başlangıç ve varış noktalarını ve «Müşteriye numune teslimi» gibi belirli bir amacı yazın. Yola çıkmadan ve varışta sayaç değerini kaydedin. Mesafeyi bulmak için başlangıç değerini bitiş değerinden çıkarın.
+Sayaç 12.480 km’den 12.507 km’ye çıktıysa mesafe sütununa **27 km** yazın. Dönüşteki 25 km’yi başka bir satıra kaydederseniz iki satırın toplamı **52 km** olur. Mil için de aynı çıkarma işlemi geçerlidir.
 
-Örneğin ofiste 24.180 mil ve müşterinin adresinde 24.207 mil okunursa mesafe **27 mil** olur. Dönüşü başka bir satıra kaydederseniz her yolculuk bölümünü yalnızca bir kez sayın. Aynı çıkarma işlemi kilometre için de geçerlidir.
+## Yalnızca kaydettiğiniz yolculukları toplayın
 
-## Geri ödeme için mesafeyi toplayın
+Satırlardaki mesafeleri toplayarak iş yolculukları arasındaki kişisel gezileri dışarıda bırakabilirsiniz. Ayın ilk ve son sayaç değerleri arasındaki fark aracın tüm yolculuklarını kapsar.
 
-Son sütundaki mesafeleri toplayın. Aracı hem iş hem de kişisel yolculuklar için kullanıyorsanız her yolculuğu açıkça işaretleyin ve talebiniz için yalnızca uygun satırları toplayın. İşvereninizin veya yerel makamların hangi kayıtları istediğini kontrol edin.
+[Kilometre geri ödeme hesaplayıcısında](../mileage-reimbursement-calculator/) kilometre veya mil başına ücreti uygulayın. İki yönü ayrı kaydettiyseniz “Gidiş dönüş” seçeneğini kapalı bırakın. Ödeme talebinden önce işvereninizin hangi kayıtları istediğini kontrol edin.
 
-Tutarı hesaplamak ve ayrıntılı CSV indirmek için uygun mesafeleri ve birim ücreti [kilometre geri ödeme hesaplayıcısına](../mileage-reimbursement-calculator/) girin. Yolculuk maliyetini ayrıca tahmin etmek için [yakıt maliyeti hesaplayıcısını](../fuel-cost-calculator/) kullanın.
+Yolculuk maliyetini ayrıca tahmin etmek için [yakıt maliyeti hesaplayıcısını](../fuel-cost-calculator/) kullanın.

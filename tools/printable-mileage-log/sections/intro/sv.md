@@ -1,17 +1,17 @@
-## Skriv ut en körjournal för fordonet
+## Ha en körjournal i bilen
 
-Välj miles eller kilometer som passar vägmätaren. Välj A4 eller US Letter och skriv ut bladet eller välj **Spara som PDF** i utskriftsdialogen. Använd liggande format och samma pappersstorlek. Stäng av sidhuvud och sidfot om datum eller webbadress visas.
+Välj kilometer eller engelska miles efter bilens mätare. Skriv ut i liggande format på A4 eller US Letter eller spara en tom PDF. Använd ett blad per fordon och skriv förare, fordon och period överst. Du fyller i för hand och behöver inte dela din position. Bladet har 12 rader, en för varje resa.
 
-Varje blad rymmer 12 resor. Förvara en kopia i fordonet och skriv förare, fordon och datumintervall överst. Använd ett separat blad för varje fordon så att mätarställningarna följer ordningen.
+## Beräkna körsträckan för varje resa
 
-## Så registrerar du en resa
+Skriv datum, startplats, destination och syfte, till exempel ”Kontor → Verkstad” och ”Hämta reservdelar”. Läs av mätaren före avfärd och vid ankomst. Dra av startvärdet från slutvärdet.
 
-Skriv datum, start och mål samt ett tydligt syfte, till exempel ”Leverera prover till en kund”. Notera mätarställningen före avfärd och vid ankomst. Dra startvärdet från slutvärdet för att få sträckan.
+Om mätarställningen går från 12 480 till 12 507 km skriver du **27 km** i kolumnen för sträcka. För du in återresan på 25 km på en egen rad blir summan **52 km**. Samma beräkning gäller för engelska miles.
 
-Exempelvis ger 24 180 miles vid kontoret och 24 207 miles hos kunden **27 miles**. Om återresan anges på en annan rad ska varje delsträcka bara räknas en gång. Samma subtraktion fungerar i kilometer.
+## Summera bara de resor du har antecknat
 
-## Summera sträckan för ersättning
+Genom att summera körsträckorna undviker du att räkna med privata resor mellan tjänsteresor. Skillnaden mellan månadens första och sista mätarställning omfattar alla resor med bilen.
 
-Addera sträckorna i sista kolumnen. Om fordonet används både i tjänsten och privat, märk varje resa tydligt och summera bara ersättningsberättigade rader. Kontrollera vilka uppgifter arbetsgivaren eller lokal myndighet kräver.
+Använd [kalkylatorn för milersättning](../mileage-reimbursement-calculator/) med en ersättning per kilometer eller engelsk mile. Låt ”Tur och retur” vara avstängt om du har registrerat utresan och hemresan var för sig. Kontrollera arbetsgivarens krav på underlag innan du begär ersättning.
 
-Ange ersättningsberättigade sträckor och belopp per enhet i [milersättningskalkylatorn](../mileage-reimbursement-calculator/) för belopp och en specificerad CSV. För en separat kostnadsuppskattning, använd [bränslekostnadskalkylatorn](../fuel-cost-calculator/).
+För en separat kostnadsuppskattning, använd [bränslekostnadskalkylatorn](../fuel-cost-calculator/).

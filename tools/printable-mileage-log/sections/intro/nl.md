@@ -1,17 +1,17 @@
-## Rittenregistratie voor je voertuig afdrukken
+## Bewaar een rittenregistratie in je voertuig
 
-Kies mijlen of kilometers passend bij je kilometerteller. Selecteer A4 of US Letter en druk het blad af of kies **Opslaan als pdf** in het afdrukvenster. Gebruik liggende stand en hetzelfde papierformaat. Schakel kop- en voetteksten uit als de datum of pagina-URL verschijnt.
+Kies kilometers of mijlen volgens de teller. Druk het formulier liggend af op A4 of US Letter of bewaar de lege pdf. Gebruik voor elk voertuig een apart blad en schrijf bovenaan de bestuurder, het voertuig en de periode. Je vult alles met de hand in en hoeft je locatie niet te delen. Het blad heeft 12 regels, één per rit.
 
-Elk blad biedt ruimte voor 12 ritten. Bewaar een kopie in het voertuig en schrijf bestuurder, voertuig en datumbereik bovenaan. Gebruik voor elk voertuig een apart blad zodat de standen op volgorde blijven.
+## Bereken de afstand per rit
 
-## Een rit registreren
+Noteer de datum, vertrekplaats, bestemming en het doel, bijvoorbeeld ‘Kantoor → Werkplaats’ en ‘Onderdelen ophalen’. Lees de teller voor vertrek en bij aankomst af. Trek de beginstand af van de eindstand.
 
-Noteer datum, vertrek- en aankomstplaats en een specifiek doel, zoals ‘Monsters bij een klant afleveren’. Noteer de tellerstand vóór vertrek en bij aankomst. Trek de beginstand af van de eindstand voor de afstand.
+Gaat de teller van 12.480 naar 12.507 km, vul dan **27 km** in bij afstand. Noteer je de terugrit van 25 km op een aparte regel, dan is het totaal **52 km**. Bij mijlen werkt de berekening hetzelfde.
 
-Bijvoorbeeld 24.180 mijl op kantoor en 24.207 mijl bij de klant geeft **27 mijl**. Noteer je de terugrit op een andere regel, tel dan elk traject maar eenmaal. Dezelfde aftrekking werkt in kilometers.
+## Tel alleen de genoteerde ritten op
 
-## Afstand optellen voor vergoeding
+Door de afstanden op te tellen laat je privéritten tussen zakelijke ritten buiten beschouwing. Het verschil tussen de eerste en laatste tellerstand van de maand omvat alle ritten met dat voertuig.
 
-Tel de afstanden in de laatste kolom op. Gebruik je het voertuig zakelijk en privé, markeer elke rit duidelijk en tel alleen de toegestane regels voor je declaratie. Controleer welke gegevens je werkgever of lokale instantie vereist.
+Met de [calculator voor kilometervergoeding](../mileage-reimbursement-calculator/) pas je een tarief per kilometer of mijl toe. Laat ‘Retourrit’ uit als je heen en terug apart hebt genoteerd. Controleer vóór het declareren welke gegevens je werkgever verlangt.
 
-Voer de toegestane afstanden en het tarief in de [kilometervergoedingscalculator](../mileage-reimbursement-calculator/) in voor het bedrag en een gespecificeerde CSV. Gebruik voor een aparte schatting de [brandstofkostencalculator](../fuel-cost-calculator/).
+Gebruik voor een aparte schatting de [brandstofkostencalculator](../fuel-cost-calculator/).

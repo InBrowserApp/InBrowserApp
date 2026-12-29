@@ -1,17 +1,17 @@
-## In bảng ghi quãng đường cho xe
+## Để sẵn nhật ký hành trình trên xe
 
-Chọn dặm hoặc kilômét theo công tơ mét. Chọn A4 hoặc US Letter, rồi in biểu mẫu hoặc chọn **Lưu dưới dạng PDF** trong hộp thoại in của trình duyệt. Chọn hướng ngang và cùng khổ giấy trong hộp thoại. Tắt đầu trang và chân trang nếu ngày hoặc URL xuất hiện.
+Chọn kilômét hoặc dặm theo đồng hồ đo quãng đường. In ngang trên giấy A4 hoặc US Letter hay lưu bản PDF trống. Dùng một tờ riêng cho mỗi xe và ghi tên lái xe, thông tin xe cùng khoảng ngày ở đầu trang. Bạn có thể viết tay mà không cần chia sẻ vị trí. Mỗi tờ có 12 dòng, mỗi dòng ghi một chuyến.
 
-Mỗi tờ ghi được 12 chuyến. Để một bản trên xe và ghi người lái, xe cùng khoảng ngày ở đầu trang. Dùng tờ riêng cho mỗi xe để các số chỉ liên tục theo thứ tự.
+## Tính quãng đường từng chuyến
 
-## Cách ghi một chuyến đi
+Ghi ngày, điểm đi, điểm đến và mục đích, chẳng hạn “Văn phòng → Xưởng” và “Nhận phụ tùng”. Ghi số công tơ mét trước khi đi và khi đến. Lấy số cuối chuyến trừ số đầu chuyến.
 
-Ghi ngày, điểm đi và điểm đến cùng mục đích cụ thể, chẳng hạn “Giao mẫu cho khách hàng”. Ghi số công tơ mét trước khi đi và khi đến nơi. Lấy số cuối trừ số đầu để tính quãng đường.
+Nếu chỉ số tăng từ 12.480 lên 12.507 km, hãy ghi **27 km** vào cột quãng đường. Nếu ghi lượt về 25 km ở dòng khác, tổng hai dòng là **52 km**. Phép trừ cũng áp dụng cho dặm.
 
-Ví dụ số chỉ tại văn phòng là 24,180 dặm và tại địa chỉ khách hàng là 24,207 dặm thì quãng đường là **27 dặm**. Nếu ghi lượt về ở hàng khác, chỉ tính mỗi chặng một lần. Phép trừ tương tự áp dụng cho kilômét.
+## Chỉ cộng các chuyến đã ghi
 
-## Tổng quãng đường để hoàn chi phí
+Cộng từng dòng giúp loại trừ những chuyến đi riêng xen giữa các chuyến công tác. Chênh lệch giữa số công tơ mét đầu và cuối tháng bao gồm mọi chuyến đi của xe.
 
-Cộng quãng đường ở cột cuối. Nếu dùng xe cho cả công việc và cá nhân, hãy ghi rõ từng chuyến và chỉ cộng các hàng đủ điều kiện yêu cầu hoàn chi phí. Kiểm tra loại chứng từ mà người sử dụng lao động hoặc cơ quan địa phương yêu cầu.
+Dùng [công cụ tính hoàn trả chi phí theo quãng đường](../mileage-reimbursement-calculator/) để áp dụng đơn giá theo kilômét hoặc dặm. Nếu đã ghi riêng hai lượt, hãy tắt tùy chọn “Khứ hồi”. Kiểm tra yêu cầu ghi chép của đơn vị trước khi đề nghị thanh toán.
 
-Nhập quãng đường đủ điều kiện và đơn giá vào [máy tính hoàn chi phí quãng đường](../mileage-reimbursement-calculator/) để tính số tiền và tải CSV chi tiết. Để ước tính riêng chi phí lái xe, dùng [máy tính chi phí nhiên liệu](../fuel-cost-calculator/).
+Để ước tính riêng chi phí lái xe, dùng [máy tính chi phí nhiên liệu](../fuel-cost-calculator/).

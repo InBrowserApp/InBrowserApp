@@ -1,17 +1,17 @@
-## Cetak catatan jarak tempuh kendaraan
+## Simpan lembar catatan perjalanan di kendaraan
 
-Pilih mil atau kilometer sesuai odometer. Pilih A4 atau US Letter, lalu cetak lembar atau pilih Simpan sebagai PDF di dialog cetak browser. Gunakan orientasi lanskap dan ukuran kertas yang sama di dialog. Matikan header dan footer browser jika tanggal atau URL halaman muncul.
+Pilih kilometer atau mil sesuai odometer. Cetak pada kertas A4 atau US Letter dengan orientasi mendatar atau simpan PDF kosong. Gunakan lembar terpisah untuk setiap kendaraan dan tulis pengemudi, kendaraan, serta rentang tanggal di bagian atas. Isi dengan tangan tanpa membagikan lokasi. Tersedia 12 baris, satu untuk setiap perjalanan.
 
-Setiap lembar memuat 12 perjalanan. Simpan salinan di kendaraan dan tulis pengemudi, kendaraan, dan rentang tanggal di atas. Gunakan lembar terpisah untuk setiap kendaraan agar pembacaan tetap berurutan.
+## Hitung jarak setiap perjalanan
 
-## Cara mencatat perjalanan
+Catat tanggal, titik awal, tujuan, dan keperluan, misalnya “Kantor → Bengkel” dan “Mengambil suku cadang”. Baca odometer sebelum berangkat dan saat tiba. Kurangi angka akhir dengan angka awal.
 
-Tulis tanggal, lokasi awal dan akhir, serta tujuan spesifik seperti “Mengantar sampel ke klien”. Catat odometer sebelum berangkat dan saat tiba. Kurangi pembacaan akhir dengan pembacaan awal untuk mendapatkan jarak.
+Jika odometer berubah dari 12.480 menjadi 12.507 km, tulis **27 km** pada kolom jarak. Jika perjalanan pulang sejauh 25 km dicatat di baris lain, totalnya **52 km**. Cara pengurangannya sama untuk mil.
 
-Misalnya, pembacaan 24.180 mil di kantor dan 24.207 mil di alamat klien menghasilkan **27 mil**. Jika perjalanan pulang dicatat pada baris lain, sertakan setiap bagian sekali saja. Pengurangan yang sama berlaku dalam kilometer.
+## Jumlahkan hanya perjalanan yang dicatat
 
-## Jumlahkan jarak untuk penggantian biaya
+Menjumlahkan jarak setiap baris menghindari penghitungan perjalanan pribadi di sela perjalanan dinas. Selisih angka odometer pertama dan terakhir dalam sebulan mencakup semua perjalanan kendaraan tersebut.
 
-Jumlahkan jarak di kolom terakhir. Jika kendaraan digunakan untuk perjalanan bisnis dan pribadi, tandai setiap perjalanan dengan jelas dan jumlahkan hanya baris yang memenuhi syarat untuk klaim. Periksa catatan yang diwajibkan pemberi kerja atau otoritas setempat.
+Gunakan [kalkulator penggantian biaya jarak tempuh](../mileage-reimbursement-calculator/) untuk menerapkan tarif per kilometer atau mil. Jika setiap arah sudah dicatat terpisah, biarkan opsi “Pulang pergi” nonaktif. Periksa ketentuan pencatatan dari perusahaan sebelum mengajukan klaim.
 
-Masukkan jarak yang memenuhi syarat dan tarif di [kalkulator penggantian jarak tempuh](../mileage-reimbursement-calculator/) untuk menghitung jumlah dan mengunduh CSV terperinci. Untuk memperkirakan biaya berkendara secara terpisah, gunakan [kalkulator biaya bahan bakar](../fuel-cost-calculator/).
+Untuk memperkirakan biaya berkendara secara terpisah, gunakan [kalkulator biaya bahan bakar](../fuel-cost-calculator/).

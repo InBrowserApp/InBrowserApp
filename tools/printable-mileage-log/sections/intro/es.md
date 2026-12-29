@@ -1,17 +1,17 @@
-## Imprime un registro de kilometraje para tu vehículo
+## Lleva un registro de kilometraje en el vehículo
 
-Elige millas o kilómetros según tu odómetro. Selecciona A4 o carta de EE. UU. e imprime la hoja o elige **Guardar como PDF** en el diálogo de impresión del navegador. Usa orientación horizontal y el mismo tamaño de papel. Desactiva los encabezados y pies del navegador si aparece la fecha o la URL.
+Elige kilómetros o millas según el odómetro. Imprime la hoja en horizontal en A4 o Carta o guarda el PDF en blanco. Usa una hoja por vehículo e indica arriba el conductor, el vehículo y las fechas de inicio y fin. Se rellena a mano sin compartir la ubicación. La hoja tiene 12 filas, una por viaje.
 
-Cada hoja tiene espacio para 12 viajes. Guarda una copia en el vehículo y anota arriba el conductor, el vehículo y el período. Usa una hoja por vehículo para mantener las lecturas en orden.
+## Calcula la distancia de cada viaje
 
-## Cómo registrar un viaje
+Anota la fecha, el origen, el destino y el motivo. Por ejemplo, «Oficina → Taller» y «Recoger repuestos». Lee el odómetro antes de salir y al llegar. Resta la lectura inicial de la final.
 
-Anota la fecha, el origen, el destino y un motivo concreto, como «Entregar muestras a un cliente». Registra el odómetro antes de salir y al llegar. Resta la lectura inicial de la final para obtener la distancia.
+Si el odómetro pasa de 12 480 a 12 507 km, escribe **27 km** en la columna de distancia. Si anotas los 25 km de vuelta en otra fila, ambas suman **52 km**. La resta es la misma en millas.
 
-Por ejemplo, una lectura de 24.180 millas en la oficina y 24.207 millas en la dirección del cliente da **27 millas**. Si registras el regreso en otra fila, incluye cada trayecto una sola vez. La misma resta funciona en kilómetros.
+## Suma solo los viajes registrados
 
-## Suma la distancia para solicitar el reembolso
+Sumar las distancias evita incluir trayectos personales entre viajes de trabajo. La diferencia entre la primera y la última lectura del mes incluye todos los desplazamientos del vehículo.
 
-Suma las distancias de la última columna. Si usas el vehículo para viajes profesionales y personales, identifica cada viaje claramente y suma solo las filas que correspondan a tu solicitud. Comprueba qué registros exige tu empleador o la autoridad local.
+Usa la [calculadora de reembolso por kilometraje](../mileage-reimbursement-calculator/) para aplicar una tarifa por kilómetro o milla. Si registraste cada sentido por separado, deja desactivada la opción «Ida y vuelta». Antes de solicitar el reembolso, comprueba qué datos exige tu empresa.
 
-Introduce las distancias admitidas y la tarifa en la [calculadora de reembolso por kilometraje](../mileage-reimbursement-calculator/) para calcular el importe y descargar un CSV detallado. Para estimar por separado el coste del trayecto, usa la [calculadora de coste de combustible](../fuel-cost-calculator/).
+Para estimar por separado el coste del trayecto, usa la [calculadora de coste de combustible](../fuel-cost-calculator/).

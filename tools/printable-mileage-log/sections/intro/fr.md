@@ -1,17 +1,17 @@
-## Imprimer un carnet kilométrique pour votre véhicule
+## Garder un carnet de kilométrage dans le véhicule
 
-Choisissez les miles ou les kilomètres selon votre compteur. Sélectionnez A4 ou US Letter, puis imprimez la feuille ou choisissez **Enregistrer au format PDF** dans la fenêtre d’impression du navigateur. Sélectionnez le mode paysage et le même format de papier. Désactivez les en-têtes et pieds de page du navigateur si la date ou l’URL apparaît.
+Choisissez les kilomètres ou les miles selon le compteur. Imprimez la feuille en mode paysage sur du papier A4 ou US Letter, ou enregistrez le PDF vierge. Prévoyez une feuille par véhicule et indiquez en haut le conducteur, le véhicule et les dates de début et de fin. Remplissez-la à la main sans partager votre position. La feuille comprend 12 lignes, une par trajet.
 
-Chaque feuille permet de noter 12 trajets. Gardez-en une copie dans le véhicule et indiquez en haut le conducteur, le véhicule et la période. Utilisez une feuille distincte par véhicule pour garder les relevés dans l’ordre.
+## Calculer la distance de chaque trajet
 
-## Comment noter un trajet
+Notez la date, le départ, la destination et le motif, par exemple « Bureau → Atelier » et « Récupérer des pièces ». Relevez le compteur avant de partir et à l’arrivée. Soustrayez le relevé de départ du relevé d’arrivée.
 
-Indiquez la date, le départ, l’arrivée et un motif précis, par exemple « Livrer des échantillons à un client ». Relevez le compteur avant le départ et à l’arrivée. Soustrayez le relevé initial du relevé final pour obtenir la distance.
+Si le compteur passe de 12 480 à 12 507 km, inscrivez **27 km** dans la colonne Distance. Si vous notez les 25 km du retour sur une autre ligne, les deux lignes totalisent **52 km**. La soustraction est identique en miles.
 
-Par exemple, un relevé de 24 180 miles au bureau et de 24 207 miles chez le client donne **27 miles**. Si vous notez le retour sur une autre ligne, comptez chaque trajet une seule fois. La même soustraction fonctionne en kilomètres.
+## Additionner uniquement les trajets inscrits
 
-## Totaliser les distances pour un remboursement
+Additionner les distances évite de compter les déplacements privés entre deux trajets professionnels. La différence entre le premier et le dernier relevé du mois englobe tous les trajets du véhicule.
 
-Additionnez les distances de la dernière colonne. Si vous utilisez le véhicule à titre professionnel et personnel, identifiez chaque trajet clairement et additionnez seulement les lignes admissibles à votre demande. Vérifiez les justificatifs exigés par votre employeur ou les autorités locales.
+Le [calculateur de remboursement kilométrique](../mileage-reimbursement-calculator/) permet d’appliquer un tarif par kilomètre ou par mile. Laissez « Aller-retour » désactivé si vous avez inscrit les deux trajets séparément. Vérifiez les justificatifs demandés par votre employeur avant de soumettre votre demande.
 
-Saisissez les distances admissibles et le tarif dans la [calculatrice de remboursement kilométrique](../mileage-reimbursement-calculator/) pour calculer le montant et télécharger un CSV détaillé. Pour estimer séparément le coût du trajet, utilisez la [calculatrice de coût du carburant](../fuel-cost-calculator/).
+Pour estimer séparément le coût du trajet, utilisez la [calculatrice de coût du carburant](../fuel-cost-calculator/).

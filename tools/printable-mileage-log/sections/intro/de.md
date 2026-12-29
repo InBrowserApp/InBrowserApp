@@ -1,17 +1,17 @@
-## Fahrtenbuch für dein Fahrzeug drucken
+## Ein Fahrtenbuch im Fahrzeug führen
 
-Wähle Meilen oder Kilometer passend zum Kilometerzähler. Wähle A4 oder US Letter und drucke das Blatt oder wähle **Als PDF speichern** im Druckdialog. Verwende Querformat und dasselbe Papierformat im Dialog. Deaktiviere Kopf- und Fußzeilen, falls Datum oder Seitenadresse erscheinen.
+Wähle passend zum Kilometerzähler Kilometer oder Meilen. Drucke das Blatt im Querformat auf A4 oder US Letter oder speichere die leere Vorlage als PDF. Nutze pro Fahrzeug ein eigenes Blatt und trage oben Fahrer, Fahrzeug und Zeitraum ein. Du füllst das Blatt von Hand aus und musst keinen Standort teilen. Die 12 Zeilen bieten Platz für je eine Fahrt.
 
-Jedes Blatt bietet Platz für 12 Fahrten. Bewahre eine Kopie im Fahrzeug auf und trage Fahrer, Fahrzeug und Zeitraum oben ein. Verwende für jedes Fahrzeug ein eigenes Blatt, damit die Stände in Reihenfolge bleiben.
+## Strecke pro Fahrt berechnen
 
-## Eine Fahrt erfassen
+Notiere Datum, Start, Ziel und Fahrtzweck, etwa „Büro → Werkstatt“ und „Ersatzteile abholen“. Lies den Zähler vor der Abfahrt und bei der Ankunft ab. Ziehe den Anfangsstand vom Endstand ab.
 
-Notiere Datum, Start und Ziel sowie einen konkreten Zweck, etwa „Muster an Kunden liefern“. Notiere den Kilometerstand vor der Abfahrt und bei Ankunft. Ziehe den Anfangsstand vom Endstand ab, um die Strecke zu erhalten.
+Steigt der Zählerstand von 12.480 auf 12.507 km, trägst du **27 km** als Strecke ein. Steht die Rückfahrt mit 25 km in einer eigenen Zeile, ergeben beide Zeilen zusammen **52 km**. In Meilen rechnest du genauso.
 
-Beispiel: 24.180 Meilen am Büro und 24.207 Meilen beim Kunden ergeben **27 Meilen**. Trägst du die Rückfahrt in einer anderen Zeile ein, erfasse jeden Weg nur einmal. Dieselbe Subtraktion gilt für Kilometer.
+## Nur die erfassten Fahrten addieren
 
-## Strecke für die Erstattung summieren
+Addiere die einzelnen Strecken, damit private Fahrten zwischen Dienstfahrten außen vor bleiben. Die Differenz der Zählerstände am Monatsanfang und Monatsende umfasst alle Fahrten mit diesem Fahrzeug.
 
-Addiere die Strecken der letzten Spalte. Nutzt du das Fahrzeug beruflich und privat, kennzeichne jede Fahrt deutlich und summiere für deinen Antrag nur berechtigte Zeilen. Prüfe die Anforderungen deines Arbeitgebers oder der zuständigen Behörde.
+Mit dem [Kilometergeld-Rechner](../mileage-reimbursement-calculator/) kannst du einen Satz pro Kilometer oder Meile anwenden. Hast du beide Richtungen getrennt erfasst, lass „Hin- und Rückfahrt“ ausgeschaltet. Prüfe vor der Abrechnung, welche Angaben dein Arbeitgeber verlangt.
 
-Gib berechtigte Strecken und Satz im [Fahrtkostenerstattungsrechner](../mileage-reimbursement-calculator/) ein, um Betrag und Einzelposten-CSV zu erhalten. Für separate Fahrtkosten nutze den [Kraftstoffkostenrechner](../fuel-cost-calculator/).
+Für separate Fahrtkosten nutze den [Kraftstoffkostenrechner](../fuel-cost-calculator/).

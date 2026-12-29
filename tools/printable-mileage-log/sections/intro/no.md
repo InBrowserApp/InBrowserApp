@@ -1,17 +1,17 @@
-## Skriv ut en kjørebok for kjøretøyet
+## Ha en kjørebok i bilen
 
-Velg miles eller kilometer slik at det passer med kilometertelleren. Velg A4 eller US Letter og skriv ut arket eller velg **Lagre som PDF** i utskriftsdialogen. Bruk liggende format og samme papirstørrelse. Slå av topp- og bunntekst hvis dato eller sideadresse vises.
+Velg kilometer eller engelske miles etter måleren i bilen. Skriv ut i liggende format på A4 eller US Letter, eller lagre en tom PDF. Bruk ett ark per kjøretøy og fyll inn sjåfør, kjøretøy og periode øverst. Du skriver for hånd og trenger ikke dele posisjonen din. Arket har 12 linjer, én for hver tur.
 
-Hvert ark har plass til 12 turer. Oppbevar en kopi i kjøretøyet og skriv sjåfør, kjøretøy og datoperiode øverst. Bruk et eget ark per kjøretøy slik at målerstandene følger rekkefølgen.
+## Beregn avstanden for hver tur
 
-## Slik registrerer du en tur
+Skriv dato, startsted, reisemål og formål, for eksempel «Kontor → Verksted» og «Hente deler». Les av måleren før avreise og ved ankomst. Trekk startverdien fra sluttverdien.
 
-Skriv dato, start og mål og et konkret formål, for eksempel «Lever prøver til en kunde». Noter målerstanden før avreise og ved ankomst. Trekk startstanden fra sluttstanden for å finne avstanden.
+Går måleren fra 12 480 til 12 507 km, skriver du **27 km** i avstandskolonnen. Fører du returen på 25 km på en egen linje, blir summen **52 km**. Regnestykket er det samme i miles.
 
-For eksempel gir 24 180 miles på kontoret og 24 207 miles hos kunden **27 miles**. Registrerer du returen på en annen rad, ta med hver etappe bare én gang. Samme subtraksjon fungerer i kilometer.
+## Summer bare turene du har ført
 
-## Summer avstanden for refusjon
+Når du legger sammen avstandene, unngår du å telle med private turer mellom jobbreiser. Forskjellen mellom første og siste målerstand i måneden inkluderer alle turene med bilen.
 
-Legg sammen avstandene i siste kolonne. Brukes kjøretøyet både i arbeid og privat, merk hver tur tydelig og summer bare berettigede rader for kravet. Kontroller kravene hos arbeidsgiver eller lokale myndigheter.
+Bruk [kalkulatoren for kjøregodtgjørelse](../mileage-reimbursement-calculator/) til å beregne beløpet med en sats per kilometer eller engelsk mile. La «Tur-retur» være avslått hvis du har ført turene hver for seg. Sjekk arbeidsgiverens krav til dokumentasjon før du sender inn kravet.
 
-Oppgi berettigede avstander og sats i [kilometergodtgjørelseskalkulatoren](../mileage-reimbursement-calculator/) for beløp og spesifisert CSV. For et eget kostnadsanslag, bruk [drivstoffkalkulatoren](../fuel-cost-calculator/).
+For et eget kostnadsanslag, bruk [drivstoffkalkulatoren](../fuel-cost-calculator/).

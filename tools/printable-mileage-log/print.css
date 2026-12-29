@@ -101,6 +101,9 @@
     page: mileage-letter;
   }
   .mileage-sheet td {
-    height: 11mm;
+    height: 11.5mm;
+  }
+  .mileage-print[data-size="Letter"] td {
+    height: 12mm;
   }
 }
