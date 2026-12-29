@@ -192,3 +192,14 @@ test("carries the warning into copied results when capital crosses zero", async 
   expect(text).toContain("24%")
   expect(text).toContain("+16")
 })
+
+test("uses unrounded average capital for reported NOPAT", () => {
+  // Target 2024 annual report, Item 7, prior-year ROIC reconciliation (millions).
+  const input = { ...blank, nopat: "4624", start: "28076", end: "29273" }
+  expect(calculate(input, true, false, "en").result).toEqual({
+    nopat: "4624",
+    average: "28674.5",
+    roic: "16.13%",
+    spread: undefined,
+  })
+})
