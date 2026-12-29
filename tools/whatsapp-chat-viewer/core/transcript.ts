@@ -23,8 +23,9 @@ const zeroDigits = [0x660, 0x6f0, 0x966, 0xe50]
 const eveningPeriods = new Set(["pm", "下午", "오후", "午後", "م", "אחה״צ"])
 const periodPattern =
   /^(a\.?\s*m\.?|p\.?\s*m\.?|上午|下午|오전|오후|午前|午後|ص|م|לפנה["״]צ|אחה["״]צ)$/iu
+// Bound the AM/PM fields so whitespace in malformed timestamps cannot cause excessive backtracking.
 const dateAndTime =
-  /^(\d{1,4})\s*[./年년-]\s*(\d{1,2})\s*[./月월-]\s*(\d{1,4})[.日일]?[\s,،]+(?:(?:klo|kl\.|à)\s+)?(.*?)\s*(\d{1,2})[:.](\d{2})(?:[:.](\d{2}))?\s*(.*?)$/u
+  /^(\d{1,4})\s*[./年년-]\s*(\d{1,2})\s*[./月월-]\s*(\d{1,4})[.日일]?[\s,،]+(?:(?:klo|kl\.|à)\s+)?(\D{0,16})(\d{1,2})[:.](\d{2})(?:[:.](\d{2}))?(\D{0,16})$/u
 
 function dateKey(year: number, month: number, day: number) {
   if (month < 1 || month > 12 || day < 1) return null
@@ -60,13 +61,15 @@ function readTimestamp(raw: string) {
   const match = dateAndTime.exec(normalized)
   if (!match) return null
 
-  const [, first, second, third, before, hourString, minute, seconds, after] =
+  const [, first, second, third, prefix, hourString, minute, seconds, suffix] =
     match
   const dates = readDates(first!, second!, third!)
   if (!dates.dayFirst && !dates.monthFirst) return null
 
   let hour = Number(hourString)
   if (hour > 23 || Number(minute) > 59 || Number(seconds) > 59) return null
+  const before = prefix!.trim()
+  const after = suffix!.trim()
   const period = before || after
   if (period) {
     if (
@@ -92,9 +95,9 @@ function readLine(raw: string, id: number): Message | null {
   const line = raw.replace(leadingMarks, "")
   const header =
     /^\s*\[([^\]]+)\]\s?(.*)$/su.exec(line) ??
-    /^(.+?)(?:\s+[-–]|:)\s(.*)$/su.exec(line)
+    /^(.+?)(?:\s[-–]|:)\s(.*)$/su.exec(line)
   if (!header) return null
-  const timestamp = readTimestamp(header[1]!)
+  const timestamp = readTimestamp(header[1]!.trimEnd())
   if (!timestamp) return null
   const content = header[2]!.replace(leadingMarks, "")
   const sender = /^([^:]+):(?: |$)/u.exec(content)

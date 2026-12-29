@@ -3,6 +3,16 @@ import { describe, expect, it } from "vitest"
 import { dateOf, preferredDateOrder, readTranscript } from "./transcript"
 
 describe("readTranscript", () => {
+  it("keeps long runs of whitespace in continuation lines", () => {
+    const tabs = "\t".repeat(100_000)
+    const body = "first\na" + tabs + "\n[14/05/2026," + tabs + "invalid] text"
+    const chat = readTranscript(
+      "14/05/2026, 09:30   - Sam: " + body,
+      "dayFirst"
+    )
+    expect(chat.messages.map(({ text }) => text)).toEqual([body])
+  })
+
   it("keeps Unicode line separators inside the original message", () => {
     const chat = readTranscript(
       "[14/05/2026, 09:30] Alex: A\u2028B\n14/05/2026, 09:31 - Sam: C\u2029D",
