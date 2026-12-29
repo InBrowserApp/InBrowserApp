@@ -1,15 +1,12 @@
 import { writeCsv } from "@workspace/record-csv"
-import { guardCsvDelimiters } from "@workspace/record-csv/preview"
+import {
+  guardCsvDelimiters,
+  previewCell,
+  type HistoryCsvResult as Result,
+} from "@workspace/record-csv/preview"
 
-export type Result =
-  | { error: "large" | "invalid" | "error" | "empty" }
-  | { total: number; sites: number; preview: string[][]; file: Blob }
+export type { Result }
 
-function previewCell(value: string) {
-  return value.length > 512
-    ? value.slice(0, 511).replace(/[\uD800-\uDBFF]$/, "") + "…"
-    : value
-}
 function row(
   visit: unknown
 ):

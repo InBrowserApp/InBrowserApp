@@ -1,0 +1,4 @@
+{
+  "name": "ブラウザーの履歴をCSVに変換",
+  "description": "Firefoxのplaces.sqliteやChrome、EdgeのHistoryデータベースをExcel用CSVに変換します。各訪問のUTC時刻、タイトル、URLを保持し、ファイルはブラウザー内にとどまります。"
+}

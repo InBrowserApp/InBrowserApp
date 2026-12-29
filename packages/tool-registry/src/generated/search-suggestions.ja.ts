@@ -908,6 +908,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "brine-calculator",
   },
   {
+    category: "web",
+    name: "ブラウザーの履歴をCSVに変換",
+    slug: "browser-history-to-csv",
+  },
+  {
     category: "video",
     name: "ブラウザーのメディアコーデック対応チェック",
     slug: "browser-media-codec-test",

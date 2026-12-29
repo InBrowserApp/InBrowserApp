@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Chọn cơ sở dữ liệu lịch sử",
+  "changeFile": "Đổi tệp",
+  "dropHint": "Thả bản sao History hoặc places.sqlite vào đây",
+  "privacy": "Xử lý trên thiết bị. Không mở bất kỳ trang nào trong lịch sử.",
+  "example": "Dùng thử ví dụ",
+  "clear": "Xóa",
+  "download": "Tải CSV",
+  "busy": "Đang đọc lượt truy cập…",
+  "error": "Không thể đọc cơ sở dữ liệu. Hãy đóng trình duyệt đã tạo tệp và thử với bản sao mới.",
+  "large": "Dùng cơ sở dữ liệu tối đa 100 MiB và 250,000 lượt truy cập. CSV cũng không được vượt quá 100 MiB.",
+  "invalid": "Chọn tệp SQLite History của Chrome hoặc Edge, hoặc places.sqlite của Firefox. Không hỗ trợ tệp JSON và ZIP.",
+  "empty": "Không tìm thấy lượt truy cập trong cơ sở dữ liệu này.",
+  "total": "Lượt truy cập",
+  "sites": "Tên máy chủ riêng biệt",
+  "preview": "Hiển thị tối đa 10 lượt truy cập gần đây. CSV chứa URL đầy đủ, có thể bao gồm từ khóa tìm kiếm riêng tư.",
+  "time": "Thời gian truy cập (UTC)",
+  "host": "Tên máy chủ",
+  "title": "Tiêu đề trang",
+  "sampleArticle": "Bản đồ công viên",
+  "sampleBook": "Giờ mở cửa thư viện"
+}

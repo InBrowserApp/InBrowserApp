@@ -1,0 +1,4 @@
+{
+  "name": "Tarayıcı Geçmişini CSV’ye Dönüştür",
+  "description": "Firefox places.sqlite veya Chrome ya da Edge History veritabanını Excel için CSV’ye aktarın. Her ziyareti, UTC zamanını, başlığı ve URL’yi tarayıcınızda koruyun."
+}

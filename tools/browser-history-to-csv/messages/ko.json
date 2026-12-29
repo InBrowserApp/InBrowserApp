@@ -1,0 +1,22 @@
+{
+  "chooseFile": "기록 데이터베이스 선택",
+  "changeFile": "파일 변경",
+  "dropHint": "History 또는 places.sqlite 사본을 여기에 놓으세요",
+  "privacy": "로컬에서 처리합니다. 기록에 있는 페이지를 열지 않습니다.",
+  "example": "예시 사용",
+  "clear": "지우기",
+  "download": "CSV 다운로드",
+  "busy": "방문 기록을 읽는 중…",
+  "error": "데이터베이스를 읽을 수 없습니다. 해당 브라우저를 종료하고 새 사본으로 다시 시도하세요.",
+  "large": "데이터베이스는 최대 100 MiB, 방문 기록은 최대 250,000개입니다. CSV도 100 MiB 이내여야 합니다.",
+  "invalid": "Chrome 또는 Edge의 History SQLite 파일이나 Firefox의 places.sqlite를 선택하세요. JSON과 ZIP은 지원하지 않습니다.",
+  "empty": "이 데이터베이스에 방문 기록이 없습니다.",
+  "total": "방문 횟수",
+  "sites": "고유 호스트 이름",
+  "preview": "최근 방문을 최대 10개 표시합니다. CSV에는 개인 검색어가 포함될 수 있는 전체 URL이 들어 있습니다.",
+  "time": "방문 시간 (UTC)",
+  "host": "호스트 이름",
+  "title": "페이지 제목",
+  "sampleArticle": "도시 공원 지도",
+  "sampleBook": "도서관 운영 시간"
+}

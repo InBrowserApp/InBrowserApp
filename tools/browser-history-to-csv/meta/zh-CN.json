@@ -1,0 +1,4 @@
+{
+  "name": "浏览器历史记录转 CSV",
+  "description": "将 Firefox places.sqlite 或 Chrome、Edge 的 History 数据库导出为适用于 Excel 的 CSV，保留每次访问、UTC 时间、标题和网址。文件留在浏览器中。"
+}

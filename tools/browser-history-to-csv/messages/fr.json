@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Choisir la base d’historique",
+  "changeFile": "Changer de fichier",
+  "dropHint": "Déposez ici une copie de History ou places.sqlite",
+  "privacy": "Traitement local. Aucune page de l’historique n’est ouverte.",
+  "example": "Essayer un exemple",
+  "clear": "Effacer",
+  "download": "Télécharger le CSV",
+  "busy": "Lecture des visites…",
+  "error": "Impossible de lire la base. Fermez le navigateur qui l’a créée et essayez une nouvelle copie.",
+  "large": "Utilisez une base de 100 Mio et 250 000 visites maximum. Le CSV doit aussi tenir dans 100 Mio.",
+  "invalid": "Choisissez le fichier SQLite History de Chrome ou Edge, ou places.sqlite de Firefox. JSON et ZIP ne sont pas pris en charge.",
+  "empty": "Aucune visite trouvée dans cette base.",
+  "total": "Visites",
+  "sites": "Noms d’hôte distincts",
+  "preview": "10 visites récentes maximum sont affichées. Le CSV contient les URL complètes, y compris les recherches privées.",
+  "time": "Visite (UTC)",
+  "host": "Nom d’hôte",
+  "title": "Titre de la page",
+  "sampleArticle": "Carte du parc urbain",
+  "sampleBook": "Horaires de la bibliothèque"
+}

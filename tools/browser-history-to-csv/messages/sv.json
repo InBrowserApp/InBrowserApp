@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Välj historikdatabas",
+  "changeFile": "Byt fil",
+  "dropHint": "Släpp en kopia av History eller places.sqlite här",
+  "privacy": "Bearbetas lokalt. Inga sidor från historiken öppnas.",
+  "example": "Prova ett exempel",
+  "clear": "Rensa",
+  "download": "Ladda ner CSV",
+  "busy": "Läser besök…",
+  "error": "Databasen kunde inte läsas. Stäng webbläsaren som skapade den och försök med en ny kopia.",
+  "large": "Använd en databas på högst 100 MiB med högst 250 000 besök. Även CSV-filen måste rymmas inom 100 MiB.",
+  "invalid": "Välj SQLite-filen History från Chrome eller Edge eller places.sqlite från Firefox. JSON och ZIP stöds inte.",
+  "empty": "Inga besök hittades i databasen.",
+  "total": "Besök",
+  "sites": "Unika värdnamn",
+  "preview": "Högst 10 senaste besök visas. CSV-filen innehåller fullständiga URL:er, även eventuella privata sökord.",
+  "time": "Besökt (UTC)",
+  "host": "Värdnamn",
+  "title": "Sidtitel",
+  "sampleArticle": "Karta över stadsparken",
+  "sampleBook": "Bibliotekets öppettider"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Riwayat Browser ke CSV",
+  "description": "Ekspor places.sqlite Firefox atau basis data History Chrome atau Edge ke CSV untuk Excel. Simpan setiap kunjungan, waktu UTC, judul, dan URL di browser."
+}

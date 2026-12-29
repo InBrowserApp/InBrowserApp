@@ -1,0 +1,4 @@
+{
+  "name": "تحويل سجل المتصفح إلى CSV",
+  "description": "صدّر places.sqlite من Firefox أو قاعدة History من Chrome أو Edge إلى CSV لبرنامج Excel. احتفظ بكل زيارة ووقتها بتوقيت UTC وعنوانها ورابطها محليًا."
+}

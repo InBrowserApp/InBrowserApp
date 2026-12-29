@@ -908,6 +908,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "brine-calculator",
   },
   {
+    category: "web",
+    name: "Sejarah Pelayar ke CSV",
+    slug: "browser-history-to-csv",
+  },
+  {
     category: "video",
     name: "Ujian Kodek Media Pelayar",
     slug: "browser-media-codec-test",

@@ -1,0 +1,4 @@
+{
+  "name": "המרת היסטוריית דפדפן ל-CSV",
+  "description": "ייצוא places.sqlite של Firefox או מסד History של Chrome או Edge ל-CSV עבור Excel. שמרו כל ביקור, זמן UTC, כותרת וכתובת בדפדפן."
+}

@@ -1,0 +1,22 @@
+{
+  "chooseFile": "选择历史记录数据库",
+  "changeFile": "更换文件",
+  "dropHint": "将 History 或 places.sqlite 的副本拖到这里",
+  "privacy": "在本地处理，不会打开历史记录中的任何页面。",
+  "example": "试用示例",
+  "clear": "清除",
+  "download": "下载 CSV",
+  "busy": "正在读取访问记录…",
+  "error": "无法读取数据库。请关闭创建该数据库的浏览器，然后重新复制并重试。",
+  "large": "数据库最多 100 MiB，访问记录最多 250,000 条。CSV 也不能超过 100 MiB。",
+  "invalid": "请选择 Chrome 或 Edge 的 History SQLite 文件，或 Firefox 的 places.sqlite。不支持 JSON 和 ZIP 文件。",
+  "empty": "数据库中没有访问记录。",
+  "total": "访问次数",
+  "sites": "不同主机名",
+  "preview": "最多显示最近 10 次访问。CSV 包含完整网址，可能含有私人搜索词。",
+  "time": "访问时间（UTC）",
+  "host": "主机名",
+  "title": "页面标题",
+  "sampleArticle": "城市公园地图",
+  "sampleBook": "图书馆开放时间"
+}

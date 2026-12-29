@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Verlaufsdatenbank wählen",
+  "changeFile": "Datei ändern",
+  "dropHint": "Kopie von History oder places.sqlite hier ablegen",
+  "privacy": "Lokale Verarbeitung. Es werden keine Seiten aus deinem Verlauf geöffnet.",
+  "example": "Beispiel testen",
+  "clear": "Leeren",
+  "download": "CSV herunterladen",
+  "busy": "Besuche werden gelesen…",
+  "error": "Datenbank konnte nicht gelesen werden. Schließe den Browser, der sie erstellt hat, und versuche eine neue Kopie.",
+  "large": "Nutze eine Datenbank bis 100 MiB mit höchstens 250.000 Besuchen. Auch die CSV darf höchstens 100 MiB groß sein.",
+  "invalid": "Wähle die SQLite-Datei History aus Chrome oder Edge oder places.sqlite aus Firefox. JSON und ZIP werden nicht unterstützt.",
+  "empty": "Keine Besuche in dieser Datenbank gefunden.",
+  "total": "Besuche",
+  "sites": "Eindeutige Hostnamen",
+  "preview": "Bis zu 10 neueste Besuche. Die CSV enthält vollständige URLs einschließlich privater Suchbegriffe.",
+  "time": "Besucht (UTC)",
+  "host": "Hostname",
+  "title": "Seitentitel",
+  "sampleArticle": "Stadtparkplan",
+  "sampleBook": "Öffnungszeiten der Bibliothek"
+}

@@ -1,0 +1,22 @@
+{
+  "chooseFile": "履歴データベースを選択",
+  "changeFile": "ファイルを変更",
+  "dropHint": "Historyまたはplaces.sqliteのコピーをここにドロップ",
+  "privacy": "ローカルで処理します。履歴のページは開きません。",
+  "example": "サンプルを試す",
+  "clear": "クリア",
+  "download": "CSVをダウンロード",
+  "busy": "訪問履歴を読み込み中…",
+  "error": "データベースを読み込めませんでした。作成元のブラウザーを終了し、新しいコピーでお試しください。",
+  "large": "データベースは最大100 MiB、訪問履歴は最大250,000件です。CSVも100 MiB以内にしてください。",
+  "invalid": "ChromeまたはEdgeのHistory SQLiteファイル、またはFirefoxのplaces.sqliteを選択してください。JSONとZIPには対応していません。",
+  "empty": "このデータベースに訪問履歴はありません。",
+  "total": "訪問数",
+  "sites": "異なるホスト名",
+  "preview": "最近の訪問を最大10件表示します。CSVには個人的な検索語を含む可能性のある完全なURLが含まれます。",
+  "time": "訪問時刻（UTC）",
+  "host": "ホスト名",
+  "title": "ページタイトル",
+  "sampleArticle": "市立公園の地図",
+  "sampleBook": "図書館の開館時間"
+}

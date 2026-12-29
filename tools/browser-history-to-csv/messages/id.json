@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Pilih basis data riwayat",
+  "changeFile": "Ganti berkas",
+  "dropHint": "Letakkan salinan History atau places.sqlite di sini",
+  "privacy": "Diproses secara lokal. Tidak ada halaman riwayat yang dibuka.",
+  "example": "Coba contoh",
+  "clear": "Hapus",
+  "download": "Unduh CSV",
+  "busy": "Membaca kunjungan…",
+  "error": "Basis data tidak dapat dibaca. Tutup browser pembuatnya dan coba salinan baru.",
+  "large": "Gunakan basis data hingga 100 MiB dengan maksimal 250.000 kunjungan. CSV juga harus muat dalam 100 MiB.",
+  "invalid": "Pilih berkas SQLite History dari Chrome atau Edge, atau places.sqlite dari Firefox. JSON dan ZIP tidak didukung.",
+  "empty": "Tidak ada kunjungan dalam basis data ini.",
+  "total": "Kunjungan",
+  "sites": "Hostname unik",
+  "preview": "Maksimal 10 kunjungan terbaru ditampilkan. CSV berisi URL lengkap termasuk istilah pencarian pribadi.",
+  "time": "Dikunjungi UTC",
+  "host": "Hostname",
+  "title": "Judul halaman",
+  "sampleArticle": "Peta taman kota",
+  "sampleBook": "Jam buka perpustakaan"
+}

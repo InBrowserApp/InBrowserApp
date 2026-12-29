@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Choose history database",
+  "changeFile": "Change file",
+  "dropHint": "Drop a copy of History or places.sqlite here",
+  "privacy": "Processed locally. No pages from your history are opened.",
+  "example": "Try an example",
+  "clear": "Clear",
+  "download": "Download CSV",
+  "busy": "Reading visits…",
+  "error": "Could not read the database. Close the browser that created it and try a fresh copy.",
+  "large": "Use a database up to 100 MiB with at most 250,000 visits. The CSV must also fit within 100 MiB.",
+  "invalid": "Choose the History SQLite file from Chrome or Edge, or places.sqlite from Firefox. JSON and ZIP files are not supported.",
+  "empty": "No visits found in this database.",
+  "total": "Visits",
+  "sites": "Unique hostnames",
+  "preview": "Up to 10 recent visits are shown. The CSV contains full URLs, including any private search terms.",
+  "time": "Visited (UTC)",
+  "host": "Hostname",
+  "title": "Page title",
+  "sampleArticle": "City park map",
+  "sampleBook": "Library opening hours"
+}
