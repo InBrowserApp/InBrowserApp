@@ -3,7 +3,7 @@
   "friction": "Friktionskraft",
   "normal": "Normalkraft",
   "coefficient": "Friktionskoefficient",
-  "kinetic": "Kinetisk friktion",
+  "kinetic": "Glidfriktion",
   "static": "Maximal statisk friktion",
   "type": "Typ av friktion",
   "limit": "Använd kraften precis innan föremålet börjar glida. I vila kan den statiska friktionen vara mindre.",

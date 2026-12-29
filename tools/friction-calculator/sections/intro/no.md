@@ -1,15 +1,17 @@
-## Slik beregner du friksjonskraften
+## Slik beregner du glidefriksjon
 
-Normalkraften N presser to flater mot hverandre, vinkelrett på kontaktflaten. Friksjonen virker langs flaten. I modellen for tørr friksjon multipliserer du normalkraften med den dimensjonsløse koeffisienten μ for å finne glidefriksjonskraften eller grensen for statisk friksjon. Bruk koeffisienten for materialparet og overflatenes tilstand. Den kan være større enn 1.
+Trekk en kloss bortover et bord med jevn fart og hold kraftmåleren vannrett. Hvis trekkraften og friksjonskraften er de eneste vannrette kreftene, er de like store. Viser måleren 30 N og normalkraften er 120 N, blir friksjonstallet ved glidning `μₖ = 30 N ÷ 120 N = 0,25`. Friksjonstallet kalles også friksjonskoeffisienten og har ingen enhet.
 
-## Hvorfor statisk friksjon kan være mindre enn μₛN
+Gang friksjonstallet med normalkraften for å finne friksjonskraften. Hvis friksjonstallet er større enn null, kan du dele friksjonskraften på det for å finne normalkraften.
 
-Med 100 N normalkraft og en statisk koeffisient på 0,4 er maksimal statisk friksjon `0,4 × 100 N = 40 N`. Hvis du skyver vannrett med 15 N og klossen står stille uten andre vannrette krefter, gir friksjonen bare **15 N** i motsatt retning. For å måle den statiske koeffisienten registrerer du maksimal trekkraft rett før glidingen begynner.
+## Når er den statiske friksjonen størst?
 
-## Finn koeffisienten med en trekktest
+Med en normalkraft på 100 N og et statisk friksjonstall på 0,4 er grensen `0,4 × 100 N = 40 N`. Skyver du på klossen med 15 N uten at den flytter seg, virker friksjonen med 15 N i motsatt retning, så lenge ingen andre vannrette krefter virker.
 
-Trekk en kloss vannrett med konstant fart. Hvis friksjon er den eneste motvirkende vannrette kraften, balanserer en trekkraft på 30 N en glidefriksjon på 30 N. Med normalkraft på 120 N er glidefriksjonskoeffisienten `μₖ = 30 ÷ 120 = 0,25`. For å finne normalkraften deler du 30 N på 0,25. Ved ulike kraftenheter må begge omregnes til samme enhet før divisjonen.
+Først like før klossen begynner å gli, når friksjonen 40 N. Bruk måleverdien fra dette øyeblikket for å beregne det statiske friksjonstallet.
 
-## Kan jeg skrive inn masse i stedet for normalkraft?
+## Fra masse til normalkraft
 
-En kloss på 10 kg på en vannrett flate uten andre vertikale laster eller vertikal akselerasjon har en normalkraft lik tyngden. Med standard tyngdeakselerasjon er `10 × 9,80665 ≈ 98,07 N`. Bruk [kalkulatoren for skråplan](../inclined-plane-calculator/) for den vinkelrette komponenten i en skråning. Bruk [kraftkalkulatoren](../force-calculator/) for resultantkraften eller [kalkulatoren for arbeid og effekt](../work-and-power-calculator/) for arbeid over en strekning.
+Normalkraften står vinkelrett på underlaget. Når en kloss ligger i ro på et vannrett gulv og bare tyngdekraften og normalkraften virker loddrett, er disse kreftene like store. Med en masse på 10 kg gir [kraftkalkulatoren](../force-calculator/) en tyngdekraft på `10 kg × 9,81 m/s² = 98,1 N`.
+
+På et [skråplan](../inclined-plane-calculator/) er det bare komponenten av tyngdekraften vinkelrett på planet som presser klossen mot underlaget.

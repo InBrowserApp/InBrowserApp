@@ -1,15 +1,17 @@
-## De wrijvingskracht berekenen
+## Hoe bereken je de wrijvingskracht bij het glijden?
 
-De normaalkracht N drukt twee oppervlakken loodrecht op het contactvlak tegen elkaar. Wrijving werkt langs het oppervlak. Vermenigvuldig in het model voor droge wrijving de normaalkracht met de dimensieloze coëfficiënt μ voor de glijwrijvingskracht of de grens van statische wrijving. Gebruik de coëfficiënt voor de materialen en hun oppervlaktetoestand. Die kan groter zijn dan 1.
+Trek een blok met constante snelheid over een tafel en houd de krachtmeter horizontaal. Als alleen de trekkracht en de wrijvingskracht horizontaal werken, zijn ze even groot. Bij een trekkracht van 30 N en een normaalkracht van 120 N is de dynamische wrijvingscoëfficiënt `μₖ = 30 N ÷ 120 N = 0,25`. De eenheden vallen tegen elkaar weg.
 
-## Waarom statische wrijving kleiner kan zijn dan μₛN
+Vermenigvuldig de coëfficiënt met de normaalkracht om de wrijvingskracht te vinden. Deel de wrijvingskracht door de coëfficiënt om de normaalkracht te berekenen, mits de coëfficiënt positief is.
 
-Bij een normaalkracht van 100 N en een statische coëfficiënt van 0,4 is de maximale statische wrijving `0,4 × 100 N = 40 N`. Duw je horizontaal met 15 N en blijft het blok zonder andere horizontale krachten stilstaan, dan levert de wrijving slechts **15 N** in tegengestelde richting. Meet voor de statische coëfficiënt de maximale trekkracht vlak voor het glijden begint.
+## Wanneer is de statische wrijving maximaal?
 
-## De coëfficiënt bepalen met een trekproef
+Bij een normaalkracht van 100 N en een statische wrijvingscoëfficiënt van 0,4 is de maximale wrijvingskracht `0,4 × 100 N = 40 N`. Duw je met 15 N tegen het stilstaande blok en werken er verder geen horizontale krachten, dan werkt de wrijvingskracht met 15 N in de andere richting.
 
-Trek een blok horizontaal met constante snelheid. Als wrijving de enige tegenwerkende horizontale kracht is, brengt een trekkracht van 30 N de glijwrijving van 30 N in evenwicht. Bij een normaalkracht van 120 N is de glijwrijvingscoëfficiënt `μₖ = 30 ÷ 120 = 0,25`. Deel 30 N door 0,25 om de normaalkracht te vinden. Reken verschillende krachteenheden vóór het delen om naar dezelfde eenheid.
+Pas vlak voordat het blok gaat glijden, bereik je de grens van 40 N. Gebruik voor de statische wrijvingscoëfficiënt dus de piekwaarde die je op dat moment afleest.
 
-## Kan ik massa invoeren in plaats van normaalkracht?
+## Van massa naar normaalkracht
 
-Een blok van 10 kg op een horizontaal vlak zonder andere verticale belasting of verticale versnelling heeft een normaalkracht gelijk aan zijn gewicht. Bij standaardzwaartekracht is dat `10 × 9,80665 ≈ 98,07 N`. Gebruik op een helling de [hellendvlakcalculator](../inclined-plane-calculator/) voor de loodrechte component. Gebruik de [krachtcalculator](../force-calculator/) voor de nettokracht of de [arbeid- en vermogencalculator](../work-and-power-calculator/) voor arbeid over een afstand.
+De normaalkracht staat loodrecht op het contactvlak. Op een horizontale vloer is ze even groot als de zwaartekracht als er verticaal evenwicht is en er geen andere verticale krachten zijn. Voor een blok van 10 kg geeft de [krachtberekening](../force-calculator/) dan `10 kg × 9,81 m/s² = 98,1 N`.
+
+Op een [hellend vlak](../inclined-plane-calculator/) telt alleen de component van de zwaartekracht loodrecht op het vlak mee voor de normaalkracht.

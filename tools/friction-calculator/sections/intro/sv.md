@@ -1,15 +1,17 @@
-## Så beräknas friktionskraften
+## Så beräknar du glidfriktionen
 
-Normalkraften N pressar två ytor mot varandra vinkelrätt mot kontaktytan. Friktionen verkar längs ytan. I modellen för torr friktion multipliceras normalkraften med den dimensionslösa koefficienten μ för att få glidfriktionskraften eller gränsen för vilofriktion. Använd koefficienten för materialparet och ytornas tillstånd. Den kan vara större än 1.
+Dra en kloss över ett bord med konstant hastighet och håll dynamometern vågrätt. Om dragkraften och friktionskraften är de enda horisontella krafterna är de lika stora. Visar dynamometern 30 N och normalkraften är 120 N blir friktionstalet vid glidning `μₖ = 30 N ÷ 120 N = 0,25`. Friktionstalet kallas också friktionskoefficienten och saknar enhet.
 
-## Varför vilofriktionen kan vara mindre än μₛN
+Multiplicera friktionstalet med normalkraften för att få friktionskraften. Om friktionstalet är positivt kan du i stället dela friktionskraften med det för att få normalkraften.
 
-Med normalkraften 100 N och vilofriktionskoefficienten 0,4 är den maximala vilofriktionen `0,4 × 100 N = 40 N`. Om du trycker horisontellt med 15 N och blocket står stilla utan andra horisontella krafter ger friktionen bara **15 N** i motsatt riktning. Mät vilofriktionskoefficienten genom att registrera den största dragkraften precis innan glidningen börjar.
+## När är den statiska friktionen som störst?
 
-## Bestäm koefficienten med ett dragprov
+Med normalkraften 100 N och det statiska friktionstalet 0,4 är den största möjliga statiska friktionskraften `0,4 × 100 N = 40 N`. Trycker du på den stillastående klossen med 15 N verkar friktionen med 15 N åt motsatt håll, förutsatt att inga andra horisontella krafter verkar.
 
-Dra ett block horisontellt med konstant hastighet. Om friktionen är den enda motverkande horisontella kraften balanserar en dragkraft på 30 N glidfriktionen på 30 N. Med normalkraften 120 N är glidfriktionskoefficienten `μₖ = 30 ÷ 120 = 0,25`. För att få normalkraften, dividera 30 N med 0,25. Om krafterna har olika enheter, omvandla dem till samma enhet före divisionen.
+Först när klossen är på väg att börja glida når friktionskraften 40 N. Läs av dynamometern precis före glidningen för att bestämma det statiska friktionstalet.
 
-## Kan jag ange massa i stället för normalkraft?
+## Från massa till normalkraft
 
-Ett block på 10 kg på ett horisontellt underlag utan andra vertikala laster eller vertikal acceleration har en normalkraft som är lika stor som tyngdkraften. Med standardgravitation är `10 × 9,80665 ≈ 98,07 N`. På ett lutande plan kan du använda [räknaren för lutande plan](../inclined-plane-calculator/) för den vinkelräta komponenten. Använd [krafträknaren](../force-calculator/) för resulterande kraft eller [räknaren för arbete och effekt](../work-and-power-calculator/) för arbete över en sträcka.
+Normalkraften är vinkelrät mot underlaget. När klossen ligger stilla på ett plant, vågrätt golv och bara tyngdkraften och normalkraften verkar i lodrät riktning är krafterna lika stora. För en massa på 10 kg blir [tyngdkraften](../force-calculator/) `10 kg × 9,81 m/s² = 98,1 N`.
+
+På ett [lutande plan](../inclined-plane-calculator/) är det bara tyngdkraftens komponent vinkelrätt mot planet som trycker klossen mot underlaget.

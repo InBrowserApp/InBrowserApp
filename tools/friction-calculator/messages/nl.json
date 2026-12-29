@@ -3,7 +3,7 @@
   "friction": "Wrijvingskracht",
   "normal": "Normaalkracht",
   "coefficient": "Wrijvingscoëfficiënt",
-  "kinetic": "Dynamische wrijving",
+  "kinetic": "Glijwrijving",
   "static": "Maximale statische wrijving",
   "type": "Soort wrijving",
   "limit": "Gebruik de kracht vlak voordat het voorwerp gaat glijden. In rust kan de statische wrijving kleiner zijn.",
