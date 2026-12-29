@@ -1,6 +1,6 @@
 /// <reference lib="es2023.intl" />
 import { Decimal } from "decimal.js"
-import { parseDecimalText } from "@workspace/localized-number"
+import { readCell } from "@workspace/localized-number/cells"
 
 export type Unit = "m" | "ft"
 export type Mode = "area" | "rectangle"
@@ -39,20 +39,12 @@ export function estimate(plan: Plan, mode: Mode, lang: string) {
     const text = plan[key].trim()
     const optional = key === "extra" || key === "price"
     if (!text) return optional ? new D(0) : undefined
-    const parsed = parseDecimalText(
-      text.replace(/[０-９．，]/g, (c) => c.normalize("NFKC")),
-      lang,
-      { allowGrouping: false }
-    )
-    if (
-      parsed.kind !== "valid" ||
-      /e/i.test(parsed.value) ||
-      parsed.value.replace(/\D/g, "").length > 12
-    ) {
+    const value = readCell(text, lang)
+    if (!value || value.replace(/\D/g, "").length > 12) {
       errors[key] = "invalid"
       return
     }
-    const n = new D(parsed.value)
+    const n = new D(value)
     if (key === "pack" && (!n.isInteger() || n.lte(0))) errors[key] = "integer"
     else if (optional ? n.lt(0) : n.lte(0))
       errors[key] = optional ? "negative" : "positive"

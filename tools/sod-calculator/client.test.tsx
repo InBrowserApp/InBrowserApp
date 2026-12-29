@@ -39,7 +39,7 @@ test("rounds only once, even at decimal pallet boundaries", () => {
     rolls: "13",
   })
   expect(
-    calc({ area: "０．２８", coverage: "0.01", extra: "", pack: "28" }).result
+    calc({ area: "＋０．２８", coverage: "0.01", extra: "", pack: "28" }).result
       ?.rolls
   ).toBe("28")
 })

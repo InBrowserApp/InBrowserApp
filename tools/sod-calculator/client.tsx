@@ -200,7 +200,6 @@ export default function SodCalculator({
         <ToolCopyButton
           key={copy}
           value={copy}
-          disabled={!r}
           className={action + " justify-self-start"}
           variant="default"
           copyLabel={m.copy}

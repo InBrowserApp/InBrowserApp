@@ -6,7 +6,7 @@
   "width": "Width",
   "extra": "Extra for cuts",
   "supply": "Supplier details",
-  "hint": "Check the roll size and pallet count with your supplier. Each unit system has its own example.",
+  "hint": "Ask your supplier how much each roll covers and how many rolls come on a pallet. Each unit system has its own example.",
   "coverage": "Area per roll",
   "pack": "Rolls per pallet",
   "price": "Price per roll (optional)",
