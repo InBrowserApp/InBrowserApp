@@ -5738,6 +5738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prettier-code-formatter",
   },
   {
+    category: "finance",
+    name: "Kalkulator Rasio Harga terhadap Nilai Buku (PBV)",
+    slug: "price-to-book-ratio-calculator",
+  },
+  {
     category: "math",
     name: "Kalkulator Faktorisasi Prima",
     slug: "prime-factorization-calculator",

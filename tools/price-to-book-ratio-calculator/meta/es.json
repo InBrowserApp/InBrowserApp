@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de precio sobre valor contable",
+  "description": "Calcula la relación precio/valor contable y la prima o el descuento. Usa el valor contable por acción o introduce el patrimonio atribuible a accionistas ordinarios y las acciones en circulación del balance."
+}

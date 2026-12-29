@@ -5738,6 +5738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prettier-code-formatter",
   },
   {
+    category: "finance",
+    name: "Калькулятор коэффициента P/B",
+    slug: "price-to-book-ratio-calculator",
+  },
+  {
     category: "math",
     name: "Калькулятор разложения на простые множители",
     slug: "prime-factorization-calculator",

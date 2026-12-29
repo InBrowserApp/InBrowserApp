@@ -5738,6 +5738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prettier-code-formatter",
   },
   {
+    category: "finance",
+    name: "股價淨值比計算機",
+    slug: "price-to-book-ratio-calculator",
+  },
+  {
     category: "math",
     name: "質因數分解計算機",
     slug: "prime-factorization-calculator",

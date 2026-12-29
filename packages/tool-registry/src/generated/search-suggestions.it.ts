@@ -5738,6 +5738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prettier-code-formatter",
   },
   {
+    category: "finance",
+    name: "Calcolatore prezzo/valore contabile",
+    slug: "price-to-book-ratio-calculator",
+  },
+  {
     category: "math",
     name: "Calcolatore di scomposizione in fattori primi",
     slug: "prime-factorization-calculator",

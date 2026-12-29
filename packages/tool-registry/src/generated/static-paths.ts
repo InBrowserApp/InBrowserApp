@@ -105526,6 +105526,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "price-to-book-ratio-calculator",
+    language: "ar",
+  },
+  {
+    slug: "price-to-book-ratio-calculator",
+    language: "de",
+  },
+  {
+    slug: "price-to-book-ratio-calculator",
+    language: "en",
+  },
+  {
+    slug: "price-to-book-ratio-calculator",
+    language: "es",
+  },
+  {
+    slug: "price-to-book-ratio-calculator",
+    language: "fr",
+  },
+  {
+    slug: "price-to-book-ratio-calculator",
+    language: "he",
+  },
+  {
+    slug: "price-to-book-ratio-calculator",
+    language: "hi",
+  },
+  {
+    slug: "price-to-book-ratio-calculator",
+    language: "id",
+  },
+  {
+    slug: "price-to-book-ratio-calculator",
+    language: "it",
+  },
+  {
+    slug: "price-to-book-ratio-calculator",
+    language: "ja",
+  },
+  {
+    slug: "price-to-book-ratio-calculator",
+    language: "ko",
+  },
+  {
+    slug: "price-to-book-ratio-calculator",
+    language: "ms",
+  },
+  {
+    slug: "price-to-book-ratio-calculator",
+    language: "nl",
+  },
+  {
+    slug: "price-to-book-ratio-calculator",
+    language: "no",
+  },
+  {
+    slug: "price-to-book-ratio-calculator",
+    language: "pl",
+  },
+  {
+    slug: "price-to-book-ratio-calculator",
+    language: "pt",
+  },
+  {
+    slug: "price-to-book-ratio-calculator",
+    language: "ru",
+  },
+  {
+    slug: "price-to-book-ratio-calculator",
+    language: "sv",
+  },
+  {
+    slug: "price-to-book-ratio-calculator",
+    language: "th",
+  },
+  {
+    slug: "price-to-book-ratio-calculator",
+    language: "tr",
+  },
+  {
+    slug: "price-to-book-ratio-calculator",
+    language: "vi",
+  },
+  {
+    slug: "price-to-book-ratio-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "price-to-book-ratio-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "prime-factorization-calculator",
     language: "ar",
   },

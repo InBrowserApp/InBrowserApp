@@ -5738,6 +5738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prettier-code-formatter",
   },
   {
+    category: "finance",
+    name: "Công cụ tính P/B",
+    slug: "price-to-book-ratio-calculator",
+  },
+  {
     category: "math",
     name: "Máy tính phân tích thừa số nguyên tố",
     slug: "prime-factorization-calculator",

@@ -5738,6 +5738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prettier-code-formatter",
   },
   {
+    category: "finance",
+    name: "Koers-boekwaardeverhouding berekenen",
+    slug: "price-to-book-ratio-calculator",
+  },
+  {
     category: "math",
     name: "Ontbinden in priemfactoren",
     slug: "prime-factorization-calculator",

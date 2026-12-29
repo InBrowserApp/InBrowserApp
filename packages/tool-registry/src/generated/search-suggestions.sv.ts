@@ -5738,6 +5738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prettier-code-formatter",
   },
   {
+    category: "finance",
+    name: "Beräkna P/B-talet (pris/bokfört värde)",
+    slug: "price-to-book-ratio-calculator",
+  },
+  {
     category: "math",
     name: "Kalkylator för primtalsfaktorisering",
     slug: "prime-factorization-calculator",
