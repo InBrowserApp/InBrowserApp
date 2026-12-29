@@ -19,6 +19,7 @@ class Reader {
   postMessage = vi.fn()
   onmessage!: (ev: { data: unknown }) => void
   onerror!: () => void
+  onmessageerror!: () => void
 }
 afterEach(() => {
   cleanup()
@@ -97,6 +98,9 @@ it("ignores late worker events and recovers from invalid input or worker failure
   expect(screen.getByRole("alert").textContent).toBe(m.empty)
   const next = open()
   act(() => next.reader.onerror())
+  expect(screen.getByText(m.invalid)).toBeTruthy()
+  const unreadable = open()
+  act(() => unreadable.reader.onmessageerror())
   expect(screen.getByText(m.invalid)).toBeTruthy()
   vi.stubGlobal("Worker", undefined)
   open()

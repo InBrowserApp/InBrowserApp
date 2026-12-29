@@ -7,6 +7,9 @@ import { Input } from "@workspace/ui/components/ui/input"
 import { Textarea } from "@workspace/ui/components/ui/textarea"
 import { Download, MessagesSquare } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
+import { useWorkerTask } from "@workspace/ui/lib/use-worker-task"
+
+type ChatInput = { files: File[]; labels: Pick<Messages, "untitled" | "user"> }
 type Batch = { notes: { title: string; file: File }[]; skipped: number }
 type Failure = "invalid" | "missing" | "empty" | "large"
 type Messages = {
@@ -120,42 +123,32 @@ export function ChatMarkdown({
   const [query, setQuery] = useState("")
   const [index, setIndex] = useState(0)
   const picker = useRef<HTMLButtonElement>(null)
-  const worker = useRef<Worker | null>(null)
+  const { run, cancel } = useWorkerTask<ChatInput, Batch | Failure>(
+    createWorker
+  )
   const packing = useRef<AbortController | null>(null)
-  function stop() {
-    worker.current?.terminate()
-    worker.current = null
-    packing.current?.abort()
-  }
-  useEffect(() => stop, [])
+  useEffect(() => () => packing.current?.abort(), [])
   function open(files: File[]) {
-    stop()
+    packing.current?.abort()
     setBatch(undefined)
     setQuery("")
     setIndex(0)
     setError(undefined)
     setName(files.map((f) => f.name).join(", "))
     setBusy(files.length ? "reading" : undefined)
-    if (!files.length) return
+    if (!files.length) {
+      cancel()
+      picker.current?.focus()
+      return
+    }
     function finish(data: Batch | Failure) {
-      stop()
       setBusy(undefined)
       if (typeof data === "string") setError(data)
       else setBatch(data)
     }
-    try {
-      const job = createWorker()
-      worker.current = job
-      job.onmessage = ({ data }: MessageEvent<Batch | Failure>) => {
-        if (worker.current === job) finish(data)
-      }
-      job.onerror = () => {
-        if (worker.current === job) finish("invalid")
-      }
-      job.postMessage({ files, labels: { untitled: m.untitled, user: m.user } })
-    } catch {
+    run({ files, labels: { untitled: m.untitled, user: m.user } }, finish, () =>
       finish("invalid")
-    }
+    )
   }
   async function saveAll(data: Batch) {
     const controller = new AbortController()
@@ -233,10 +226,7 @@ export function ChatMarkdown({
               <Button
                 variant="ghost"
                 className={action}
-                onClick={() => {
-                  open([])
-                  picker.current?.focus()
-                }}
+                onClick={() => open([])}
               >
                 {m.clear}
               </Button>
