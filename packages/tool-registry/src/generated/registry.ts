@@ -34641,12 +34641,12 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
     locales: {
       ar: {
-        name: "تحويل Claude إلى Markdown",
+        name: "تحويل محادثات Claude إلى Markdown",
         description:
           "حوّل ملف ZIP لتصدير Claude أو conversations.json إلى Markdown محليًا. ابحث في العناوين وانسخ محادثة أو احفظ جميع المحادثات المقروءة كملفات .md.",
       },
       de: {
-        name: "Claude to Markdown",
+        name: "Claude-Chats in Markdown umwandeln",
         description:
           "Claude-Export oder conversations.json lokal in Markdown umwandeln. Titel durchsuchen, ein Transkript kopieren oder alle lesbaren Konversationen als .md-Dateien speichern.",
       },
@@ -34656,102 +34656,102 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "Convert a Claude export ZIP or conversations.json to Markdown in your browser. Search titles, copy one chat or download all conversations as separate .md files.",
       },
       es: {
-        name: "Claude to Markdown",
+        name: "Conversaciones de Claude a Markdown",
         description:
           "Convierte localmente un ZIP de exportación de Claude o conversations.json a Markdown. Busca títulos, copia una transcripción o guarda todas las conversaciones legibles como archivos .md.",
       },
       fr: {
-        name: "Claude to Markdown",
+        name: "Conversations Claude en Markdown",
         description:
           "Convertissez localement un ZIP d’export Claude ou conversations.json en Markdown. Recherchez des titres, copiez une transcription ou enregistrez toutes les conversations lisibles en fichiers .md.",
       },
       he: {
-        name: "המרת Claude ל־Markdown",
+        name: "המרת שיחות Claude ל־Markdown",
         description:
           "המרת קובץ ZIP של ייצוא Claude או conversations.json ל־Markdown במחשב. אפשר לחפש כותרות, להעתיק שיחה או לשמור את כל השיחות הקריאות כקובצי .md.",
       },
       hi: {
-        name: "Claude से Markdown",
+        name: "Claude की चैट को Markdown में बदलें",
         description:
           "Claude के निर्यात ZIP या conversations.json को अपने डिवाइस पर Markdown में बदलें। चैट शीर्षक खोजें, एक बातचीत कॉपी करें या सभी पढ़ने योग्य बातचीत .md फ़ाइलों में सहेजें।",
       },
       id: {
-        name: "Claude ke Markdown",
+        name: "Konversi Obrolan Claude ke Markdown",
         description:
           "Ubah ZIP ekspor Claude atau conversations.json menjadi Markdown secara lokal. Cari judul chat, salin satu percakapan, atau simpan semua percakapan yang terbaca sebagai berkas .md.",
       },
       it: {
-        name: "Claude to Markdown",
+        name: "Conversazioni di Claude in Markdown",
         description:
           "Converti localmente uno ZIP di esportazione Claude o conversations.json in Markdown. Cerca i titoli, copia una trascrizione o salva tutte le conversazioni leggibili come file .md.",
       },
       ja: {
-        name: "Claude を Markdown に変換",
+        name: "Claude の会話を Markdown に変換",
         description:
           "Claude のエクスポート ZIP または conversations.json をローカルで Markdown に変換。タイトルを検索し、会話をコピーするか、読み取れる全会話を .md ファイルに保存できます。",
       },
       ko: {
-        name: "Claude를 Markdown으로 변환",
+        name: "Claude 대화를 Markdown으로 변환",
         description:
           "Claude 내보내기 ZIP 또는 conversations.json을 로컬에서 Markdown으로 변환합니다. 대화 제목을 검색하고 한 대화를 복사하거나 읽을 수 있는 모든 대화를 .md 파일로 저장하세요.",
       },
       ms: {
-        name: "Claude ke Markdown",
+        name: "Tukar Perbualan Claude kepada Markdown",
         description:
           "Tukar ZIP eksport Claude atau conversations.json kepada Markdown secara setempat. Cari tajuk, salin satu transkrip atau simpan semua perbualan yang boleh dibaca sebagai fail .md.",
       },
       nl: {
-        name: "Claude to Markdown",
+        name: "Claude-chats naar Markdown",
         description:
           "Zet een Claude-export-ZIP of conversations.json lokaal om naar Markdown. Doorzoek titels, kopieer een transcript of sla alle leesbare gesprekken op als .md-bestanden.",
       },
       no: {
-        name: "Claude to Markdown",
+        name: "Claude-samtaler til Markdown",
         description:
           "Konverter en Claude-eksport som ZIP eller conversations.json til Markdown lokalt. Søk i titler, kopier ett transkript eller lagre alle lesbare samtaler som .md-filer.",
       },
       pl: {
-        name: "Claude do Markdown",
+        name: "Rozmowy z Claude do Markdown",
         description:
           "Konwertuj lokalnie plik ZIP z eksportem Claude lub conversations.json na Markdown. Wyszukaj tytuł, skopiuj rozmowę lub zapisz wszystkie czytelne rozmowy jako pliki .md.",
       },
       pt: {
-        name: "Claude to Markdown",
+        name: "Conversas do Claude em Markdown",
         description:
           "Converta localmente um ZIP de exportação do Claude ou conversations.json em Markdown. Pesquise títulos, copie uma transcrição ou salve todas as conversas legíveis em arquivos .md.",
       },
       ru: {
-        name: "Claude в Markdown",
+        name: "Чаты Claude в Markdown",
         description:
           "Преобразуйте ZIP с экспортом Claude или conversations.json в Markdown локально. Ищите по названиям, копируйте отдельные беседы или сохраняйте все доступные для чтения беседы в файлы .md.",
       },
       sv: {
-        name: "Claude to Markdown",
+        name: "Claude-chattar till Markdown",
         description:
           "Konvertera en Claude-export som ZIP eller conversations.json till Markdown lokalt. Sök i titlar, kopiera ett transkript eller spara alla läsbara konversationer som .md-filer.",
       },
       th: {
-        name: "Claude เป็น Markdown",
+        name: "แปลงแชท Claude เป็น Markdown",
         description:
           "แปลง ZIP ส่งออกจาก Claude หรือ conversations.json เป็น Markdown ในเครื่อง ค้นหาชื่อแชต คัดลอกหนึ่งบทสนทนา หรือบันทึกทุกบทสนทนาที่อ่านได้เป็นไฟล์ .md",
       },
       tr: {
-        name: "Claude’dan Markdown’a",
+        name: "Claude sohbetlerini Markdown’a dönüştürme",
         description:
           "Claude dışa aktarım ZIP dosyasını veya conversations.json dosyasını yerel olarak Markdown’a dönüştürün. Başlıklarda arayın, bir konuşmayı kopyalayın veya okunabilir tüm konuşmaları .md dosyaları olarak kaydedin.",
       },
       vi: {
-        name: "Claude sang Markdown",
+        name: "Chuyển cuộc trò chuyện Claude sang Markdown",
         description:
           "Chuyển ZIP xuất từ Claude hoặc conversations.json sang Markdown ngay trên máy. Tìm tiêu đề, sao chép một cuộc trò chuyện hoặc lưu tất cả cuộc trò chuyện đọc được thành tệp .md.",
       },
       "zh-CN": {
-        name: "Claude 转 Markdown",
+        name: "Claude 对话转 Markdown",
         description:
           "在浏览器本地将 Claude 导出的 ZIP 或 conversations.json 转为 Markdown。按标题搜索并复制对话，或将全部对话分别保存为 .md 文件，打包下载。",
       },
       "zh-TW": {
-        name: "Claude 轉 Markdown",
+        name: "Claude 對話轉 Markdown",
         description:
           "在瀏覽器中將 Claude 匯出的 ZIP 或 conversations.json 轉成 Markdown。依標題搜尋並複製對話，或將每則對話各存成一個 .md 檔，一次打包下載。",
       },
@@ -255346,12 +255346,12 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     ],
     locales: {
       ar: {
-        name: "تحويل Claude إلى Markdown",
+        name: "تحويل محادثات Claude إلى Markdown",
         description:
           "حوّل ملف ZIP لتصدير Claude أو conversations.json إلى Markdown محليًا. ابحث في العناوين وانسخ محادثة أو احفظ جميع المحادثات المقروءة كملفات .md.",
       },
       de: {
-        name: "Claude to Markdown",
+        name: "Claude-Chats in Markdown umwandeln",
         description:
           "Claude-Export oder conversations.json lokal in Markdown umwandeln. Titel durchsuchen, ein Transkript kopieren oder alle lesbaren Konversationen als .md-Dateien speichern.",
       },
@@ -255361,102 +255361,102 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "Convert a Claude export ZIP or conversations.json to Markdown in your browser. Search titles, copy one chat or download all conversations as separate .md files.",
       },
       es: {
-        name: "Claude to Markdown",
+        name: "Conversaciones de Claude a Markdown",
         description:
           "Convierte localmente un ZIP de exportación de Claude o conversations.json a Markdown. Busca títulos, copia una transcripción o guarda todas las conversaciones legibles como archivos .md.",
       },
       fr: {
-        name: "Claude to Markdown",
+        name: "Conversations Claude en Markdown",
         description:
           "Convertissez localement un ZIP d’export Claude ou conversations.json en Markdown. Recherchez des titres, copiez une transcription ou enregistrez toutes les conversations lisibles en fichiers .md.",
       },
       he: {
-        name: "המרת Claude ל־Markdown",
+        name: "המרת שיחות Claude ל־Markdown",
         description:
           "המרת קובץ ZIP של ייצוא Claude או conversations.json ל־Markdown במחשב. אפשר לחפש כותרות, להעתיק שיחה או לשמור את כל השיחות הקריאות כקובצי .md.",
       },
       hi: {
-        name: "Claude से Markdown",
+        name: "Claude की चैट को Markdown में बदलें",
         description:
           "Claude के निर्यात ZIP या conversations.json को अपने डिवाइस पर Markdown में बदलें। चैट शीर्षक खोजें, एक बातचीत कॉपी करें या सभी पढ़ने योग्य बातचीत .md फ़ाइलों में सहेजें।",
       },
       id: {
-        name: "Claude ke Markdown",
+        name: "Konversi Obrolan Claude ke Markdown",
         description:
           "Ubah ZIP ekspor Claude atau conversations.json menjadi Markdown secara lokal. Cari judul chat, salin satu percakapan, atau simpan semua percakapan yang terbaca sebagai berkas .md.",
       },
       it: {
-        name: "Claude to Markdown",
+        name: "Conversazioni di Claude in Markdown",
         description:
           "Converti localmente uno ZIP di esportazione Claude o conversations.json in Markdown. Cerca i titoli, copia una trascrizione o salva tutte le conversazioni leggibili come file .md.",
       },
       ja: {
-        name: "Claude を Markdown に変換",
+        name: "Claude の会話を Markdown に変換",
         description:
           "Claude のエクスポート ZIP または conversations.json をローカルで Markdown に変換。タイトルを検索し、会話をコピーするか、読み取れる全会話を .md ファイルに保存できます。",
       },
       ko: {
-        name: "Claude를 Markdown으로 변환",
+        name: "Claude 대화를 Markdown으로 변환",
         description:
           "Claude 내보내기 ZIP 또는 conversations.json을 로컬에서 Markdown으로 변환합니다. 대화 제목을 검색하고 한 대화를 복사하거나 읽을 수 있는 모든 대화를 .md 파일로 저장하세요.",
       },
       ms: {
-        name: "Claude ke Markdown",
+        name: "Tukar Perbualan Claude kepada Markdown",
         description:
           "Tukar ZIP eksport Claude atau conversations.json kepada Markdown secara setempat. Cari tajuk, salin satu transkrip atau simpan semua perbualan yang boleh dibaca sebagai fail .md.",
       },
       nl: {
-        name: "Claude to Markdown",
+        name: "Claude-chats naar Markdown",
         description:
           "Zet een Claude-export-ZIP of conversations.json lokaal om naar Markdown. Doorzoek titels, kopieer een transcript of sla alle leesbare gesprekken op als .md-bestanden.",
       },
       no: {
-        name: "Claude to Markdown",
+        name: "Claude-samtaler til Markdown",
         description:
           "Konverter en Claude-eksport som ZIP eller conversations.json til Markdown lokalt. Søk i titler, kopier ett transkript eller lagre alle lesbare samtaler som .md-filer.",
       },
       pl: {
-        name: "Claude do Markdown",
+        name: "Rozmowy z Claude do Markdown",
         description:
           "Konwertuj lokalnie plik ZIP z eksportem Claude lub conversations.json na Markdown. Wyszukaj tytuł, skopiuj rozmowę lub zapisz wszystkie czytelne rozmowy jako pliki .md.",
       },
       pt: {
-        name: "Claude to Markdown",
+        name: "Conversas do Claude em Markdown",
         description:
           "Converta localmente um ZIP de exportação do Claude ou conversations.json em Markdown. Pesquise títulos, copie uma transcrição ou salve todas as conversas legíveis em arquivos .md.",
       },
       ru: {
-        name: "Claude в Markdown",
+        name: "Чаты Claude в Markdown",
         description:
           "Преобразуйте ZIP с экспортом Claude или conversations.json в Markdown локально. Ищите по названиям, копируйте отдельные беседы или сохраняйте все доступные для чтения беседы в файлы .md.",
       },
       sv: {
-        name: "Claude to Markdown",
+        name: "Claude-chattar till Markdown",
         description:
           "Konvertera en Claude-export som ZIP eller conversations.json till Markdown lokalt. Sök i titlar, kopiera ett transkript eller spara alla läsbara konversationer som .md-filer.",
       },
       th: {
-        name: "Claude เป็น Markdown",
+        name: "แปลงแชท Claude เป็น Markdown",
         description:
           "แปลง ZIP ส่งออกจาก Claude หรือ conversations.json เป็น Markdown ในเครื่อง ค้นหาชื่อแชต คัดลอกหนึ่งบทสนทนา หรือบันทึกทุกบทสนทนาที่อ่านได้เป็นไฟล์ .md",
       },
       tr: {
-        name: "Claude’dan Markdown’a",
+        name: "Claude sohbetlerini Markdown’a dönüştürme",
         description:
           "Claude dışa aktarım ZIP dosyasını veya conversations.json dosyasını yerel olarak Markdown’a dönüştürün. Başlıklarda arayın, bir konuşmayı kopyalayın veya okunabilir tüm konuşmaları .md dosyaları olarak kaydedin.",
       },
       vi: {
-        name: "Claude sang Markdown",
+        name: "Chuyển cuộc trò chuyện Claude sang Markdown",
         description:
           "Chuyển ZIP xuất từ Claude hoặc conversations.json sang Markdown ngay trên máy. Tìm tiêu đề, sao chép một cuộc trò chuyện hoặc lưu tất cả cuộc trò chuyện đọc được thành tệp .md.",
       },
       "zh-CN": {
-        name: "Claude 转 Markdown",
+        name: "Claude 对话转 Markdown",
         description:
           "在浏览器本地将 Claude 导出的 ZIP 或 conversations.json 转为 Markdown。按标题搜索并复制对话，或将全部对话分别保存为 .md 文件，打包下载。",
       },
       "zh-TW": {
-        name: "Claude 轉 Markdown",
+        name: "Claude 對話轉 Markdown",
         description:
           "在瀏覽器中將 Claude 匯出的 ZIP 或 conversations.json 轉成 Markdown。依標題搜尋並複製對話，或將每則對話各存成一個 .md 檔，一次打包下載。",
       },

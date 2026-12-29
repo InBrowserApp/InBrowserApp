@@ -1,4 +1,4 @@
 {
-  "name": "Claude’dan Markdown’a",
+  "name": "Claude sohbetlerini Markdown’a dönüştürme",
   "description": "Claude dışa aktarım ZIP dosyasını veya conversations.json dosyasını yerel olarak Markdown’a dönüştürün. Başlıklarda arayın, bir konuşmayı kopyalayın veya okunabilir tüm konuşmaları .md dosyaları olarak kaydedin."
 }

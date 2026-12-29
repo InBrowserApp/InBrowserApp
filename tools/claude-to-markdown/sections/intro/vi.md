@@ -2,7 +2,7 @@
 
 Trong Claude trên web hoặc máy tính, mở **Settings → Privacy** và yêu cầu xuất dữ liệu. Khi sẵn sàng, tải ZIP từ email. Mở ZIP tại đây hoặc giải nén và chỉ chọn `conversations.json`. Nhật ký phiên Claude Code và liên kết trò chuyện được chia sẻ có định dạng khác.
 
-Nếu chỉ tải được tệp `manifest.json`, hãy dùng các liên kết trong tệp đó để tải dữ liệu. Mở từng tệp ZIP tại đây.
+Nếu bạn chỉ nhận được `manifest.json`, hãy tải các tệp ZIP theo liên kết trong đó. Mở từng tệp ZIP và giải nén từng bộ ghi chú vào thư mục riêng để tránh ghi đè các tệp trùng tên.
 
 Tìm theo tiêu đề, chọn cuộc trò chuyện rồi sao chép Markdown hoặc lưu một tệp **.md**. ZIP tải xuống chứa tất cả cuộc trò chuyện đọc được, kể cả khi đang tìm kiếm. Tên tệp đánh số giúp phân biệt các cuộc trò chuyện trùng tiêu đề. Để dùng ghi chú trong Obsidian, giải nén ZIP vào một thư mục trong kho của bạn.
 

@@ -1,4 +1,4 @@
 {
-  "name": "Claude to Markdown",
+  "name": "Claude-chattar till Markdown",
   "description": "Konvertera en Claude-export som ZIP eller conversations.json till Markdown lokalt. Sök i titlar, kopiera ett transkript eller spara alla läsbara konversationer som .md-filer."
 }

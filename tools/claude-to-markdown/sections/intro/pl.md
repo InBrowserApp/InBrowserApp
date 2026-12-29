@@ -2,7 +2,7 @@
 
 W Claude w przeglądarce lub aplikacji komputerowej otwórz **Ustawienia → Prywatność** i poproś o eksport danych. Gdy będzie gotowy, pobierz plik ZIP z wiadomości e-mail. Otwórz go tutaj albo rozpakuj i wybierz tylko `conversations.json`. Dziennik sesji Claude Code i link do udostępnionej rozmowy mają inny format.
 
-Jeśli pobrany został tylko plik `manifest.json`, skorzystaj z zawartych w nim linków, aby pobrać dane. Każde archiwum ZIP otwórz tutaj osobno.
+Jeśli pobrany został tylko plik `manifest.json`, skorzystaj z zawartych w nim linków do archiwów ZIP. Otwórz każde archiwum osobno i rozpakuj notatki do oddzielnych folderów, aby uniknąć nadpisania plików o tej samej nazwie.
 
 Wyszukaj tytuł, wybierz rozmowę i skopiuj jej Markdown lub zapisz pojedynczy plik **.md**. Pobrany ZIP zawiera wszystkie czytelne rozmowy, nawet podczas wyszukiwania. Ponumerowane nazwy plików rozdzielają rozmowy o tych samych tytułach. Aby użyć notatek w Obsidianie, rozpakuj ZIP do folderu w swoim sejfie.
 

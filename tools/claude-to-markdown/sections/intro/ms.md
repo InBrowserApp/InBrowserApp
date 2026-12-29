@@ -2,7 +2,7 @@
 
 Dalam Claude di web atau desktop, buka **Tetapan → Privasi** dan minta eksport data. Muat turun ZIP daripada e-mel apabila siap. Buka ZIP itu di sini, atau ekstraknya dan pilih `conversations.json` sahaja. Log sesi Claude Code dan pautan sembang dikongsi menggunakan format lain.
 
-Jika anda hanya menerima fail `manifest.json`, muat turun data melalui pautan di dalamnya. Buka fail ZIP satu demi satu di sini.
+Jika anda hanya menerima `manifest.json`, muat turun fail ZIP melalui pautan dalam fail tersebut. Buka satu demi satu dan ekstrak nota daripada setiap fail ZIP ke folder berasingan supaya fail dengan nama yang sama tidak ditimpa.
 
 Cari tajuk, pilih perbualan dan salin Markdown atau simpan satu fail **.md**. ZIP yang dimuat turun mengandungi semua perbualan yang boleh dibaca walaupun carian aktif. Nama fail bernombor memisahkan perbualan dengan tajuk yang sama. Untuk menggunakan nota dalam Obsidian, ekstrak ZIP ke folder dalam vault anda.
 

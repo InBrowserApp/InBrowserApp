@@ -2,7 +2,7 @@
 
 Dans Claude sur le Web ou sur ordinateur, ouvrez **Paramètres → Confidentialité** et demandez un export de données. Téléchargez le ZIP reçu par e-mail lorsqu’il est prêt. Ouvrez ce ZIP ici, ou extrayez-le et sélectionnez uniquement `conversations.json`. Les journaux de session Claude Code et les liens de chat partagé utilisent un autre format.
 
-Si vous n’avez reçu que le fichier `manifest.json`, suivez les liens qu’il contient pour télécharger vos données. Ouvrez ensuite chaque archive ZIP séparément.
+Si vous obtenez uniquement `manifest.json`, suivez les liens de ce fichier pour télécharger les archives ZIP. Ouvrez-les une par une et décompressez chaque lot de notes dans un dossier distinct pour éviter d’écraser des fichiers du même nom.
 
 Recherchez un titre, choisissez une conversation et copiez son Markdown ou enregistrez un fichier **.md**. Le ZIP téléchargé contient toutes les conversations lisibles, même si une recherche est active. Les noms de fichiers numérotés distinguent les chats de même titre. Pour Obsidian, extrayez le ZIP dans un dossier de votre coffre.
 

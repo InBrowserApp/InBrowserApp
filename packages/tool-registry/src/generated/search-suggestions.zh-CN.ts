@@ -1284,7 +1284,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
-    name: "Claude 转 Markdown",
+    name: "Claude 对话转 Markdown",
     slug: "claude-to-markdown",
   },
   {

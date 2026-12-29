@@ -1,4 +1,4 @@
 {
-  "name": "Claude sang Markdown",
+  "name": "Chuyển cuộc trò chuyện Claude sang Markdown",
   "description": "Chuyển ZIP xuất từ Claude hoặc conversations.json sang Markdown ngay trên máy. Tìm tiêu đề, sao chép một cuộc trò chuyện hoặc lưu tất cả cuộc trò chuyện đọc được thành tệp .md."
 }

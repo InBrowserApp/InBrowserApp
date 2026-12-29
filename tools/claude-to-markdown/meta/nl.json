@@ -1,4 +1,4 @@
 {
-  "name": "Claude to Markdown",
+  "name": "Claude-chats naar Markdown",
   "description": "Zet een Claude-export-ZIP of conversations.json lokaal om naar Markdown. Doorzoek titels, kopieer een transcript of sla alle leesbare gesprekken op als .md-bestanden."
 }
