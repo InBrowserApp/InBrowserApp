@@ -132,3 +132,25 @@ test("keeps an exact WACC comparison for near-equal and very small rates", () =>
   expect(result?.spread).toBe("0")
   expect(result?.roic).toBe("0.000000000000000012%")
 })
+test("distinguishes an omitted WACC from zero and parity across input sources", () => {
+  const input = {
+    ...example,
+    ebit: "10",
+    tax: "25",
+    start: "50",
+    end: "70",
+    nopat: "7.5",
+    average: "60",
+  }
+  for (const [wacc, spread] of [
+    ["", undefined],
+    ["0", "+12.5"],
+    ["12.5", "0"],
+  ] as const) {
+    const draft = { ...input, wacc }
+    const result = calculate(draft, false, false, "en").result
+    expect(result?.roic).toBe("12.5%")
+    expect(result?.spread).toBe(spread)
+    expect(calculate(draft, true, true, "en").result).toEqual(result)
+  }
+})
