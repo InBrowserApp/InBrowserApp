@@ -2,7 +2,9 @@
 
 Pull a mass a short distance from equilibrium and release it. Its natural frequency tells you how many complete cycles it makes each second. Enter the moving mass and spring constant to find that frequency. If you know the time for several cycles, divide by the cycle count to get the period. Choose mass or spring constant as the unknown and enter that period.
 
-For a mass of **2 kg** and a spring constant of **200 N/m**, the angular frequency is `ω = √(k/m) = 10 rad/s`. Divide by `2π` to get **1.59155 Hz**. One complete cycle takes **0.628319 s**. Try timing ten cycles with a [stopwatch](../stopwatch/). Expect about 6.28 seconds. A trip from one extreme to the other takes only half a cycle.
+For a mass of **2 kg** and a spring constant of **200 N/m**, the angular frequency is `ω = √(k/m) = 10 rad/s`. Divide by `2π` to get **1.59155 Hz**. One complete cycle takes **0.628319 s**. A trip from one extreme to the other takes only half a cycle.
+
+To check a spring in the lab, use a [stopwatch](../stopwatch/) to time ten complete cycles. If they take 6.28 s, select spring constant and enter a mass of 2 kg and a period of **0.628 s** (628 ms). The measured stiffness is `k = 4π²m/T² ≈ 200.2 N/m`. Include the hanger in the moving mass.
 
 ## Choosing a spring for a target frequency
 
