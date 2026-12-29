@@ -1,6 +1,6 @@
 ## ¿Qué flujo usar en una valoración DCF?
 
-Parte de un flujo de caja libre para la empresa (FCFF) representativo. Una estimación habitual suma las amortizaciones al beneficio operativo después de impuestos y resta las inversiones y el aumento del capital de trabajo operativo. Este flujo corresponde tanto a acreedores como a accionistas. Un flujo posterior a intereses o amortizaciones de deuda debe ajustarse antes de descontarlo al [coste medio ponderado de capital](../wacc-calculator/).
+Parte de un flujo de caja libre para la empresa (FCFF) representativo. Una estimación habitual suma la depreciación y la amortización al beneficio operativo después de impuestos y resta las inversiones y el aumento del capital de trabajo operativo. Este flujo corresponde tanto a acreedores como a accionistas. Un flujo posterior a intereses o amortizaciones de deuda debe ajustarse antes de descontarlo al [coste medio ponderado de capital](../wacc-calculator/).
 
 Usa una sola moneda y escala. Si los flujos y la deuda neta están en millones, introduce también las acciones en millones. Si la caja supera la deuda, la deuda neta es negativa.
 

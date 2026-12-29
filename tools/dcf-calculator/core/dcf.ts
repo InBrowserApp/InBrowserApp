@@ -89,10 +89,18 @@ export function calculate(input: Inputs, years: number, lang: string) {
   const tail = flow.mul(terminal.plus(100))
   const total = accumulated.mul(spread).plus(tail)
   const residual = total.minus(denominator.mul(debt ?? 0))
-  const weight = new Intl.NumberFormat(lang, {
+  const percent = new Intl.NumberFormat(lang, {
     style: "percent",
     maximumFractionDigits: 2,
-  }).format(tail.div(total).toFixed() as `${number}`)
+  })
+  // Both stages are strictly positive, even if the rounded share hits an endpoint.
+  const share = percent.format(tail.div(total).toFixed() as `${number}`)
+  const weight =
+    share === percent.format(0)
+      ? "<" + percent.format(0.0001)
+      : share === percent.format(1)
+        ? ">" + percent.format(0.9999)
+        : share
   return {
     errors,
     result: {

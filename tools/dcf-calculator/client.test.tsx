@@ -118,3 +118,13 @@ test("rounds the terminal share only after applying percentage scaling", () => {
     "50.01%"
   )
 })
+
+test("keeps both stages visible when the terminal share rounds to an endpoint", () => {
+  const weight = (terminal: string) =>
+    run({ rate: "100", terminal }, 1).result?.weight
+  expect(weight("-99.9901")).toBe("<0.01%")
+  expect(weight("-99.99")).toBe("0.01%")
+  expect(weight("99.9899")).toBe("99.99%")
+  expect(weight("99.99")).toBe(">99.99%")
+  expect(run({ growth: "-75" }, 10, "de").result?.weight).toBe("<0,01 %")
+})
