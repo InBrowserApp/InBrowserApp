@@ -29,12 +29,15 @@ export default function DcfCalculator({
   const first = useRef<HTMLInputElement>(null)
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
-  const [input, set] = useState(example)
+  const [input, set] = useState(blank)
   const [years, setYears] = useState(5)
   const { result, errors } = calculate(input, years, lang)
   const empty = fields.every((k) => !input[k].trim())
   const headings = [m.year, m.flow, m.present]
-  const rows = result?.rows.map((r, i) => [(i + 1).toLocaleString(lang), ...r])
+  const yearLabels = Array.from({ length: 10 }, (_, i) =>
+    (i + 1).toLocaleString(lang)
+  )
+  const rows = result?.rows.map((r, i) => [yearLabels[i], ...r])
   const invalid = fields.find((k) => errors[k])
   const summary = result ? metrics.filter((k) => result[k]) : []
   const copy =
@@ -43,7 +46,7 @@ export default function DcfCalculator({
           ...fields
             .filter((k) => input[k].trim())
             .map((k) => [m[k], input[k].trim()]),
-          [m.years, years.toLocaleString(lang)],
+          [m.years, yearLabels[years - 1]],
           [],
           ...summary.map((k) => [m[k], result[k]]),
           ...(result.negative ? [[m.negative]] : []),
@@ -88,11 +91,7 @@ export default function DcfCalculator({
           }
         />
         {error && (
-          <p
-            role="alert"
-            id={id + k + "error"}
-            className="text-sm text-destructive"
-          >
+          <p id={id + k + "error"} className="text-sm text-destructive">
             {m[error]}
           </p>
         )}
@@ -136,9 +135,9 @@ export default function DcfCalculator({
               onChange={(e) => setYears(Number(e.target.value))}
               className="h-11 w-full rounded-md border border-input bg-background px-3 focus-visible:ring-2 focus-visible:ring-ring"
             >
-              {Array.from({ length: 10 }, (_, i) => (
+              {yearLabels.map((label, i) => (
                 <option key={i} value={i + 1}>
-                  {(i + 1).toLocaleString(lang)}
+                  {label}
                 </option>
               ))}
             </select>
@@ -218,7 +217,7 @@ export default function DcfCalculator({
         )}
         <ToolCopyButton
           key={copy}
-          disabled={!ready || !copy}
+          disabled={!ready}
           value={copy}
           className={action + " justify-self-start"}
           copyLabel={m.copy}

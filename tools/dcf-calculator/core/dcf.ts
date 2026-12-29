@@ -92,7 +92,7 @@ export function calculate(input: Inputs, years: number, lang: string) {
   const weight = new Intl.NumberFormat(lang, {
     style: "percent",
     maximumFractionDigits: 2,
-  }).format(tail.div(total).toNumber())
+  }).format(tail.div(total).toFixed() as `${number}`)
   return {
     errors,
     result: {

@@ -19,6 +19,9 @@ test("reconciles both stages with a level perpetuity and an exact zero residual"
     continuing: "620.92",
     weight: "62.09%",
   })
+  expect(
+    run({ cash: "999999999999998", rate: "3", debt: "0" }).result?.enterprise
+  ).toBe("33,333,333,333,333,266.67")
   for (let years = 1; years <= 10; years++) {
     expect(run({ debt: "1000" }, years).result).toMatchObject({
       equity: "0.00",
@@ -76,6 +79,8 @@ test("copies the assumptions, shortfall and selected schedule, then removes stal
   render(<DcfCalculator lang="en" messages={m} />)
   const edit = (label: string, value: string) =>
     fireEvent.change(screen.getByLabelText(label), { target: { value } })
+  expect(screen.queryByRole("table")).toBeNull()
+  fireEvent.click(screen.getByText(m.example))
   edit(m.years, "2")
   edit(m.debt, "1050")
   expect(screen.getByText(m.negative)).toBeTruthy()
@@ -83,11 +88,22 @@ test("copies the assumptions, shortfall and selected schedule, then removes stal
   expect(writeText.mock.calls[0]?.[0]).toContain(m.negative)
   expect(writeText.mock.calls[0]?.[0]).toContain("2\t100.00\t82.64")
   edit(m.terminal, "11")
-  expect(screen.getByRole("alert").textContent).toBe(m.spread)
+  expect(screen.getByRole("status").textContent).toContain(m.spread)
+  expect(screen.getByLabelText(m.terminal).getAttribute("aria-invalid")).toBe(
+    "true"
+  )
   expect(screen.queryByRole("table")).toBeNull()
   expect(screen.getByText(m.copy).closest("button")?.disabled).toBe(true)
   fireEvent.click(screen.getByText(m.clear))
   expect(document.activeElement).toBe(screen.getByLabelText(m.cash))
   fireEvent.click(screen.getByText(m.example))
   expect(screen.getAllByRole("row")).toHaveLength(6)
+})
+test("rounds the terminal share only after applying percentage scaling", () => {
+  expect(
+    run({ rate: "100", terminal: "0.00999999999999" }, 1).result?.weight
+  ).toBe("50%")
+  expect(run({ rate: "100", terminal: "0.01" }, 1).result?.weight).toBe(
+    "50.01%"
+  )
 })

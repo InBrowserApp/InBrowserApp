@@ -5,7 +5,7 @@
   "years": "Forecast years",
   "rate": "Discount rate (WACC, %)",
   "terminal": "Perpetual growth (%)",
-  "debt": "Net debt (default 0)",
+  "debt": "Net debt (blank = 0)",
   "shares": "Shares outstanding (optional)",
   "hint": "Use the same scale for amounts and shares, such as millions. Enter net cash as negative debt.",
   "clear": "Clear",
