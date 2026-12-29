@@ -6,6 +6,8 @@ Your [Discord data package](https://support.discord.com/hc/en-us/articles/360004
 
 Open the ZIP to combine the channel folders. Only the message JSON files are read. For one channel, extract its `messages.json` and open that file instead. Older packages with `messages.csv` already contain CSV files and are outside the scope of this converter.
 
+Choose a ZIP of up to 512 MiB. The converter accepts up to 32 MiB per message file, 512 MiB of message files in total and 500,000 records. For a larger archive, extract one channel first.
+
 Each row keeps the original timestamp, message ID, text and attachment links. For example, a message in `Messages/c123456789012345678/messages.json` gets `123456789012345678` in the `channel_id` column. A standalone JSON file has no folder information, so that column stays blank. Attachment links can expire. The CSV includes the links without downloading any files.
 
 ## Keep long IDs intact in Excel
