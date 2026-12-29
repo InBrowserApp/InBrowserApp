@@ -3,6 +3,7 @@
   "layer": "第 {n} 层",
   "thickness": "厚度",
   "conductivity": "导热系数 λ",
+  "tooLong": "最多输入 24 个字符。",
   "positive": "请输入大于零的数，不使用千位分隔符。",
   "add": "添加一层",
   "remove": "删除第 {n} 层",

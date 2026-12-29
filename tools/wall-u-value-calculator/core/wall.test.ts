@@ -20,6 +20,6 @@ it("reads native digits and full-width decimal points", () => {
     ["ja", "０．０４"],
   ] as const) {
     expect(wall(lang, k).result).toEqual(wall(lang, "0.04").result)
-    expect(wall(lang, k).rows[0]?.conductivity).toBe(false)
+    expect(wall(lang, k).rows[0]?.conductivity).toBeUndefined()
   }
 })

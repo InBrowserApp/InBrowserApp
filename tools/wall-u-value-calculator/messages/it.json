@@ -3,6 +3,7 @@
   "layer": "Strato {n}",
   "thickness": "Spessore",
   "conductivity": "Conducibilità termica λ",
+  "tooLong": "Usa al massimo 24 caratteri.",
   "positive": "Inserisci un numero maggiore di zero senza separatori delle migliaia.",
   "add": "Aggiungi strato",
   "remove": "Rimuovi strato {n}",

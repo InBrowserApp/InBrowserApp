@@ -3,6 +3,7 @@
   "layer": "{n}번 층",
   "thickness": "두께",
   "conductivity": "열전도율 λ",
+  "tooLong": "24자 이내로 입력하세요.",
   "positive": "천 단위 구분 기호 없이 0보다 큰 숫자를 입력하세요.",
   "add": "층 추가",
   "remove": "{n}번 층 삭제",

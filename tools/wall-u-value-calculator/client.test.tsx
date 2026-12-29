@@ -25,7 +25,7 @@ it("adds both surface films once and inverts the unrounded resistance", () => {
   })
   expect(calculate(example("de"), "de").result?.u).toBe("0,348432")
   layers[0]!.conductivity = "0"
-  expect(calculate(layers, "en").rows[0]?.conductivity).toBe(true)
+  expect(calculate(layers, "en").rows[0]?.conductivity).toBe("positive")
 })
 it("keeps repeating layer resistances precise until the final reciprocal", () => {
   const layers = example("en")
@@ -49,6 +49,11 @@ it("never silently drops a blank or invalid layer, and copies the corrected resu
     expect(document.activeElement).toBe(screen.getAllByRole("textbox")[4])
   )
   expect(screen.queryByText("0.348432")).toBeNull()
+  edit(4, "1".repeat(25))
+  const lengthError = screen.getByText(m.tooLong)
+  expect(
+    screen.getAllByRole("textbox")[4]!.getAttribute("aria-describedby")
+  ).toBe(lengthError.id)
   edit(4, "-25")
   screen.getByText(m.positive)
   edit(4, "50")

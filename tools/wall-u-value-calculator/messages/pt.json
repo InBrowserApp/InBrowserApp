@@ -3,6 +3,7 @@
   "layer": "Camada {n}",
   "thickness": "Espessura",
   "conductivity": "Condutividade térmica λ",
+  "tooLong": "Use no máximo 24 caracteres.",
   "positive": "Digite um número maior que zero sem separador de milhares.",
   "add": "Adicionar camada",
   "remove": "Remover camada {n}",

@@ -3,6 +3,7 @@
   "layer": "Lapisan {n}",
   "thickness": "Ketebalan",
   "conductivity": "Konduktivitas termal λ",
+  "tooLong": "Gunakan maksimal 24 karakter.",
   "positive": "Masukkan angka lebih dari nol tanpa pemisah ribuan.",
   "add": "Tambah lapisan",
   "remove": "Hapus lapisan {n}",

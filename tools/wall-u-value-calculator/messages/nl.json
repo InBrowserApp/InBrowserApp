@@ -3,6 +3,7 @@
   "layer": "Laag {n}",
   "thickness": "Dikte",
   "conductivity": "Warmtegeleidingscoëfficiënt λ",
+  "tooLong": "Gebruik maximaal 24 tekens.",
   "positive": "Voer een getal groter dan nul in zonder scheidingstekens voor duizendtallen.",
   "add": "Laag toevoegen",
   "remove": "Laag {n} verwijderen",

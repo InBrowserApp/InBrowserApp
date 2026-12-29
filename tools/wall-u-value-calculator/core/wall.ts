@@ -16,14 +16,18 @@ export function calculate(layers: Layer[], lang: string) {
     useGrouping: false,
   })
   const format = (n: Decimal) => fmt.format(n.toFixed() as `${number}`)
-  function read(value: string) {
+  function read(value: string): {
+    value?: Decimal
+    error?: "positive" | "tooLong"
+  } {
     const text = value.trim()
-    if (!text) return
+    if (!text) return {}
+    if (text.length > 24) return { error: "tooLong" }
     // Product sheets often use 0.040 even in comma locales. Never guess at 1.234.
     const locale = /^0?\.\d+$/.test(text) ? "en" : lang
-    const raw = text.length <= 24 && readCell(text, locale)
+    const raw = readCell(text, locale)
     const n = raw && new Decimal(raw)
-    return n && n.gt(0) ? n : null
+    return n && n.gt(0) ? { value: n } : { error: "positive" }
   }
   const inside = new Decimal("0.13"),
     outside = new Decimal("0.04")
@@ -31,11 +35,11 @@ export function calculate(layers: Layer[], lang: string) {
   const rows = layers.map((layer) => {
     const d = read(layer.thickness),
       k = read(layer.conductivity)
-    const r = d && k && d.div(1000).div(k)
+    const r = d.value && k.value && d.value.div(1000).div(k.value)
     if (r) total = total.plus(r)
     return {
-      thickness: d === null,
-      conductivity: k === null,
+      thickness: d.error,
+      conductivity: k.error,
       r: r && format(r),
     }
   })

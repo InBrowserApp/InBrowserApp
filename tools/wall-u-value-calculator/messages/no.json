@@ -3,6 +3,7 @@
   "layer": "Lag {n}",
   "thickness": "Tykkelse",
   "conductivity": "Varmeledningsevne λ",
+  "tooLong": "Bruk maksimalt 24 tegn.",
   "positive": "Skriv inn et tall større enn null uten tusenskilletegn.",
   "add": "Legg til lag",
   "remove": "Fjern lag {n}",

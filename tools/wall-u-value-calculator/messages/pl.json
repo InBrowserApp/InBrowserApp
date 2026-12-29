@@ -3,6 +3,7 @@
   "layer": "Warstwa {n}",
   "thickness": "Grubość",
   "conductivity": "Współczynnik przewodzenia ciepła λ",
+  "tooLong": "Użyj maksymalnie 24 znaków.",
   "positive": "Wpisz liczbę większą od zera bez separatorów tysięcy.",
   "add": "Dodaj warstwę",
   "remove": "Usuń warstwę {n}",

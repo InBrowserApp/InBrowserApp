@@ -3,6 +3,7 @@
   "layer": "層 {n}",
   "thickness": "厚さ",
   "conductivity": "熱伝導率 λ",
+  "tooLong": "24文字以内で入力してください。",
   "positive": "桁区切りを使わず、ゼロより大きい数を入力してください。",
   "add": "層を追加",
   "remove": "層 {n} を削除",

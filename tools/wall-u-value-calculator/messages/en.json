@@ -3,6 +3,7 @@
   "layer": "Layer {n}",
   "thickness": "Thickness",
   "conductivity": "Thermal conductivity λ",
+  "tooLong": "Use no more than 24 characters.",
   "positive": "Enter a number greater than zero without thousands separators.",
   "add": "Add layer",
   "remove": "Remove layer {n}",

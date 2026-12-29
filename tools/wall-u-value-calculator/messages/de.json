@@ -3,6 +3,7 @@
   "layer": "Schicht {n}",
   "thickness": "Dicke",
   "conductivity": "Wärmeleitfähigkeit λ",
+  "tooLong": "Verwende höchstens 24 Zeichen.",
   "positive": "Gib eine Zahl größer als null ohne Tausendertrennzeichen ein.",
   "add": "Schicht hinzufügen",
   "remove": "Schicht {n} entfernen",

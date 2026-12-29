@@ -3,6 +3,7 @@
   "layer": "Katman {n}",
   "thickness": "Kalınlık",
   "conductivity": "Isıl iletkenlik λ",
+  "tooLong": "En fazla 24 karakter kullanın.",
   "positive": "Binlik ayırıcı kullanmadan sıfırdan büyük bir sayı girin.",
   "add": "Katman ekle",
   "remove": "{n}. katmanı kaldır",

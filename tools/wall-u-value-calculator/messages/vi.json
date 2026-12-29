@@ -3,6 +3,7 @@
   "layer": "Lớp {n}",
   "thickness": "Độ dày",
   "conductivity": "Hệ số dẫn nhiệt λ",
+  "tooLong": "Nhập tối đa 24 ký tự.",
   "positive": "Nhập số lớn hơn không, không dùng dấu phân cách hàng nghìn.",
   "add": "Thêm lớp",
   "remove": "Xóa lớp {n}",

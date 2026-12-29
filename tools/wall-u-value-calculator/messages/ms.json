@@ -3,6 +3,7 @@
   "layer": "Lapisan {n}",
   "thickness": "Ketebalan",
   "conductivity": "Kekonduksian haba λ",
+  "tooLong": "Gunakan maksimum 24 aksara.",
   "positive": "Masukkan nombor lebih besar daripada sifar tanpa pemisah ribu.",
   "add": "Tambah lapisan",
   "remove": "Buang lapisan {n}",

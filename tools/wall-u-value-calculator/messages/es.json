@@ -3,6 +3,7 @@
   "layer": "Capa {n}",
   "thickness": "Espesor",
   "conductivity": "Conductividad térmica λ",
+  "tooLong": "Usa un máximo de 24 caracteres.",
   "positive": "Introduce un número mayor que cero sin separadores de miles.",
   "add": "Añadir capa",
   "remove": "Eliminar capa {n}",

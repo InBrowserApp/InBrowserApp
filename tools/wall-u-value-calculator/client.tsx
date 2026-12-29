@@ -67,12 +67,12 @@ export default function WallUValueCalculator({
               )
             )
           }
-          aria-invalid={error}
+          aria-invalid={!!error}
           aria-describedby={error ? uid + "err" : undefined}
         />
         {error && (
           <p role="alert" id={uid + "err"} className="text-sm text-destructive">
-            {m.positive}
+            {m[error]}
           </p>
         )}
       </div>

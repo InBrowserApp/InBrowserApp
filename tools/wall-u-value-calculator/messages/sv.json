@@ -3,6 +3,7 @@
   "layer": "Skikt {n}",
   "thickness": "Tjocklek",
   "conductivity": "Värmeledningsförmåga λ",
+  "tooLong": "Använd högst 24 tecken.",
   "positive": "Ange ett tal större än noll utan tusentalsavgränsare.",
   "add": "Lägg till skikt",
   "remove": "Ta bort skikt {n}",

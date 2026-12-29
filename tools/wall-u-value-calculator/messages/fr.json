@@ -3,6 +3,7 @@
   "layer": "Couche {n}",
   "thickness": "Épaisseur",
   "conductivity": "Conductivité thermique λ",
+  "tooLong": "Utilisez au maximum 24 caractères.",
   "positive": "Saisissez un nombre supérieur à zéro sans séparateur de milliers.",
   "add": "Ajouter une couche",
   "remove": "Supprimer la couche {n}",
