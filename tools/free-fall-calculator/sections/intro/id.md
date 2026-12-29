@@ -1,6 +1,6 @@
 ## Seberapa jauh benda jatuh dalam dua detik?
 
-Mulai hitung waktu saat benda dilepas dari keadaan diam. Hentikan saat benda pertama kali menyentuh tanah. Dengan percepatan gravitasi standar Bumi `g = 9,80665 m/s²`, benda jatuh sejauh **19,6133 m** dalam 2 detik. Kecepatannya saat menyentuh tanah mencapai **19,6133 m/s**. Angkanya kebetulan sama pada detik kedua, tetapi jarak dan kecepatan memiliki satuan berbeda.
+Mulai hitung waktu saat benda dilepas dari keadaan diam. Hentikan saat benda pertama kali menyentuh tanah. Dengan percepatan gravitasi standar Bumi `g = 9,80665 m/s²`, benda jatuh sejauh **19,6133 m** dalam 2 detik. Kelajuan saat tumbukan mencapai **19,6133 m/s**. Angkanya kebetulan sama pada detik kedua, tetapi jarak dan kecepatan memiliki satuan berbeda.
 
 ## Cara menghitung tinggi, waktu, dan kelajuan saat tumbukan
 
