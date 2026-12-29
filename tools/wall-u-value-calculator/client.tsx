@@ -66,7 +66,7 @@ export default function WallUValueCalculator({
           required
           inputMode="decimal"
           autoComplete="off"
-          className="row-start-2 h-11 min-w-0 tabular-nums md:text-base"
+          className="row-start-2 h-11 tabular-nums md:text-base"
           onFocus={(e) => {
             setEditing(uid)
             e.currentTarget.select()
