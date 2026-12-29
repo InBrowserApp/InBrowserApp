@@ -66,7 +66,7 @@ function play(value: unknown) {
     text(album),
     String(ms),
     uri ?? "",
-  ]
+  ] as const
 }
 
 const historyFile =
@@ -140,7 +140,7 @@ export async function convert(files: File[]): Promise<Result> {
         }
         if (total < 10)
           preview.push(
-            [row[0]!, row[2]!, row[3]!, row[5]!].map((s) =>
+            [row[0], row[2], row[3], row[5]].map((s) =>
               s.length > 512
                 ? s.slice(0, 511).replace(/[\uD800-\uDBFF]$/, "") + "…"
                 : s
