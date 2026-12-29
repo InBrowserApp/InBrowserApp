@@ -13,8 +13,8 @@ export function plot(text: string, mode: keyof typeof sample, lang: string) {
   if (
     mode === "list" &&
     !decimalComma &&
-    /(?:^|[\s;؛；])[-+−]?\p{Nd}{1,3}(?:[,，]\p{Nd}{2,3})*[,，]\p{Nd}{3}(?:[.．]\p{Nd}+)?(?=$|[\s;؛；])/u.test(
-      text
+    /(?:^|[\s;؛；])[-+−＋－]?\p{Nd}{1,3}(?:[,，]\p{Nd}{2,3})*[,，]\p{Nd}{3}(?:[.．٫]\p{Nd}*)?(?=$|[\s;؛；])/u.test(
+      text.replace(/\p{Bidi_Control}/gu, "")
     )
   )
     return "grouping"
@@ -36,8 +36,7 @@ export function plot(text: string, mode: keyof typeof sample, lang: string) {
       frequency = Number(n)
     }
     const value = readCell(raw, lang)
-    if (!value || !/^[-+]?(?:\d{1,7}(?:\.\d{0,3})?|\.\d{1,3})$/.test(value))
-      return "invalid"
+    if (!value || !/^[-+]?\d{1,7}(?:\.\d{0,3})?$/.test(value)) return "invalid"
     if (!frequency) continue
     // Thousandths keep positions and gaps exact when decimals repeat.
     const key = Math.round(Number(value) * 1000)
