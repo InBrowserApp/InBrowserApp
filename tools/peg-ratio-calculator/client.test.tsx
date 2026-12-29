@@ -63,3 +63,14 @@ it("allows an example on a blank form without losing a hidden P/E", () => {
   expect(field(m.pe).value).toBe("24")
   screen.getByText("1.6")
 })
+
+it("retains very small positive ratios in both the display and copied result", async () => {
+  const copy = vi.spyOn(navigator.clipboard, "writeText").mockResolvedValue()
+  render(<PegCalculator messages={m} lang="en" />)
+  edit(m.pe, "0.00000000001")
+  edit(m.growth, "10")
+  screen.getByText("0.000000000001")
+  fireEvent.click(button(m.copy))
+  await screen.findByText(m.copied)
+  expect(copy.mock.calls[0]?.[0]).toContain("PEG ratio · 0.000000000001")
+})
