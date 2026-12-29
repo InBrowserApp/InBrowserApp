@@ -123,7 +123,7 @@ test("keeps independent drafts, copies valid amounts and clears stale results", 
   click(m.example)
   click(m.copy)
   await screen.findByText(m.copied)
-  expect(copy.mock.calls[0]![0]).toContain("1.5×")
+  expect(copy).toHaveBeenLastCalledWith(expect.stringContaining("1.5×"))
   edit(m.shares, "0")
   screen.getByText(m.positive)
   expect(screen.queryByText("1.5×")).toBeNull()
@@ -135,7 +135,9 @@ test("keeps independent drafts, copies valid amounts and clears stale results", 
   screen.getByText(m.negative)
   click(m.copy)
   await screen.findByText(m.copied)
-  expect(copy.mock.calls[1]![0]).not.toContain("×")
+  expect(copy).toHaveBeenLastCalledWith(
+    [m.share, `${m.book}: -5`, m.negative].join("\n")
+  )
 })
 test("isolates copied amounts in right-to-left text", async () => {
   const copy = vi.spyOn(navigator.clipboard, "writeText").mockResolvedValue()
@@ -143,7 +145,9 @@ test("isolates copied amounts in right-to-left text", async () => {
   for (const name of [m.example, m.copy])
     fireEvent.click(screen.getByRole("button", { name }))
   await screen.findByText(m.copied)
-  expect(copy.mock.calls[0]![0]).toContain("\u20661.5×\u2069")
+  expect(copy).toHaveBeenLastCalledWith(
+    expect.stringContaining("\u20661.5×\u2069")
+  )
 })
 
 test("accepts the displayed book value in the per-share form", () => {
