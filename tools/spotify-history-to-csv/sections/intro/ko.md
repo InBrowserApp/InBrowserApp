@@ -1,6 +1,6 @@
 ## Spotify 청취 기록을 Excel로 내보내는 방법
 
-Spotify 계정 개인정보 설정에서 데이터를 요청하세요. 계정 데이터에는 최근 스트리밍 기록이 포함됩니다. 더 오래된 재생은 확장 스트리밍 기록을 요청하세요. 다운로드한 ZIP을 여기서 열거나 기록 JSON 파일을 함께 선택하세요. 파일 이름의 예로 `StreamingHistory_music_0.json`, `StreamingHistory_podcast_0.json`, `Streaming_History_Audio_2023-2024_0.json`이 있습니다.
+Spotify 계정 개인정보 설정에서 데이터를 요청하세요. 계정 데이터에는 최근 스트리밍 기록이 포함됩니다. 이전 재생 기록까지 보려면 ‘전체 스트리밍 내역’을 요청하세요. 다운로드한 ZIP을 여기서 열거나 기록 JSON 파일을 함께 선택하세요. 파일 이름의 예로 `StreamingHistory_music_0.json`, `StreamingHistory_podcast_0.json`, `Streaming_History_Audio_2023-2024_0.json`이 있습니다.
 
 CSV를 다운로드해 Excel이나 Google 스프레드시트에서 여세요. 모든 내용이 한 열에 표시되면 UTF-8과 쉼표 구분자로 가져오세요. 반복 재생과 0밀리초 재생을 포함하여 재생마다 한 행이 생성됩니다. 중복된 다운로드를 두 번 집계하지 않도록 한 번에 하나의 내보내기를 사용하세요.
 

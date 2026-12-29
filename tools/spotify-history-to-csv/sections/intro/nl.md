@@ -1,6 +1,6 @@
 ## Spotify-luistergeschiedenis exporteren naar Excel
 
-Vraag je gegevens aan via de privacyinstellingen van je Spotify-account. Accountgegevens bevatten de recente luistergeschiedenis. Vraag voor oudere afspeelbeurten de uitgebreide luistergeschiedenis aan. Open de gedownloade ZIP hier of selecteer de JSON-bestanden met geschiedenis samen. Zoek naar namen zoals `StreamingHistory_music_0.json`, `StreamingHistory_podcast_0.json` en `Streaming_History_Audio_2023-2024_0.json`.
+Vraag je gegevens aan via de privacyinstellingen van je Spotify-account. Accountgegevens bevatten de recente luistergeschiedenis. Vraag voor oudere afspeelbeurten de uitgebreide streaminggeschiedenis aan. Open de gedownloade ZIP hier of selecteer de JSON-bestanden met geschiedenis samen. Zoek naar namen zoals `StreamingHistory_music_0.json`, `StreamingHistory_podcast_0.json` en `Streaming_History_Audio_2023-2024_0.json`.
 
 Download de CSV en open deze in Excel of Google Sheets. Als alles in één kolom staat, importeer je het bestand als UTF-8 met een komma als scheidingsteken. Elke afspeelbeurt krijgt een eigen rij, ook herhalingen en afspeelbeurten van nul milliseconden. Gebruik één export tegelijk om dubbele telling van overlappende downloads te voorkomen.
 
