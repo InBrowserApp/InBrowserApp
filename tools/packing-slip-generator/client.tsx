@@ -216,7 +216,10 @@ export default function PackingSlip({
                         aria-label={m.remove + " " + fmt.format(i + 1)}
                         onClick={() => {
                           setRows(rows.filter((r) => r !== row))
-                          document.getElementById(uid + "add")?.focus()
+                          const neighbor = rows[i + 1] ?? rows[i - 1]!
+                          document
+                            .getElementById(uid + neighbor.id + "item")
+                            ?.focus()
                         }}
                       >
                         <Trash2 />
@@ -250,7 +253,6 @@ export default function PackingSlip({
           </fieldset>
         ))}
         <Button
-          id={uid + "add"}
           variant="outline"
           onClick={() => {
             const id = next.current++

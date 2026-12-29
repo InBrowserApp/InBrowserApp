@@ -87,3 +87,13 @@ test("updates the printable slip when packing the next box of an order", () => {
   expect(print.disabled).toBe(true)
   expect(document.querySelector(".slip-print")).toBeNull()
 })
+
+test("keeps keyboard focus near the removed item on a long slip", () => {
+  const { button } = open()
+  fireEvent.click(button(m.add))
+  const items = screen.getAllByLabelText(/^Item \d+$/)
+  fireEvent.click(button("Remove item 2"))
+  expect(document.activeElement).toBe(items[2])
+  fireEvent.click(button("Remove item 2"))
+  expect(document.activeElement).toBe(items[0])
+})
