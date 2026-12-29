@@ -1,0 +1,46 @@
+.ten-frame-print {
+  display: none;
+}
+.ten-frame-page {
+  display: block;
+  width: 100%;
+  background: white;
+  color: #151515;
+  font-family: Arial, sans-serif;
+}
+@media print {
+  @page frames-a4 {
+    size: A4 portrait;
+    margin: 0;
+  }
+  @page frames-letter {
+    size: letter portrait;
+    margin: 0;
+  }
+  body:has(> .ten-frame-print) {
+    display: block !important;
+    margin: 0 !important;
+    background: white !important;
+  }
+  body:has(> .ten-frame-print) > :not(.ten-frame-print) {
+    display: none !important;
+  }
+  .ten-frame-print {
+    display: block;
+    page: frames-a4;
+  }
+  .ten-frame-print[data-paper="letter"] {
+    page: frames-letter;
+  }
+  .ten-frame-page {
+    width: 100%;
+    height: 296mm;
+    break-inside: avoid;
+  }
+  .ten-frame-print[data-paper="letter"] .ten-frame-page {
+    height: 279mm;
+  }
+  .ten-frame-page + .ten-frame-page {
+    break-before: page;
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "layout": "Typ av ram",
+  "single": "Tioram",
+  "double": "Två tioramar",
+  "content": "Skriv ut",
+  "blank": "Tomma ramar",
+  "blankSinglePage": "Tre tomma tioramar",
+  "blankDoublePage": "Två par tomma tioramar",
+  "one": "Ett stort kort",
+  "set": "Komplett uppsättning",
+  "number": "Tal",
+  "labels": "Visa tal",
+  "paper": "Pappersstorlek",
+  "letter": "US Letter",
+  "print": "Skriv ut / Spara som PDF",
+  "previous": "Föregående sida",
+  "next": "Nästa sida",
+  "preview": "Förhandsgranska utskrift",
+  "page": "Sida {page} av {pages}",
+  "dots": "Antal prickar: {n}"
+}

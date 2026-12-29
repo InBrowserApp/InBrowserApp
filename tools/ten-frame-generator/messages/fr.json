@@ -1,0 +1,21 @@
+{
+  "layout": "Type de cadre",
+  "single": "Cadre de dix",
+  "double": "Deux cadres de dix",
+  "content": "Imprimer",
+  "blank": "Cadres vides",
+  "blankSinglePage": "Trois cadres de dix vides",
+  "blankDoublePage": "Deux paires de cadres de dix vides",
+  "one": "Une grande carte",
+  "set": "Série complète",
+  "number": "Nombre",
+  "labels": "Afficher les nombres",
+  "paper": "Format du papier",
+  "letter": "US Letter",
+  "print": "Imprimer / Enregistrer en PDF",
+  "previous": "Page précédente",
+  "next": "Page suivante",
+  "preview": "Aperçu avant impression",
+  "page": "Page {page} sur {pages}",
+  "dots": "Nombre de points : {n}"
+}

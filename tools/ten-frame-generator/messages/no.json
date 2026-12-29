@@ -1,0 +1,21 @@
+{
+  "layout": "Rammetype",
+  "single": "Tierramme",
+  "double": "To tierrammer",
+  "content": "Skriv ut",
+  "blank": "Tomme rammer",
+  "blankSinglePage": "Tre tomme tierrammer",
+  "blankDoublePage": "To par med tomme tierrammer",
+  "one": "Ett stort kort",
+  "set": "Komplett sett",
+  "number": "Tall",
+  "labels": "Vis tall",
+  "paper": "Papirstørrelse",
+  "letter": "US Letter",
+  "print": "Skriv ut / Lagre som PDF",
+  "previous": "Forrige side",
+  "next": "Neste side",
+  "preview": "Forhåndsvisning",
+  "page": "Side {page} av {pages}",
+  "dots": "Antall prikker: {n}"
+}

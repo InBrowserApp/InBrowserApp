@@ -132482,6 +132482,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "ten-frame-generator",
+    language: "ar",
+  },
+  {
+    slug: "ten-frame-generator",
+    language: "de",
+  },
+  {
+    slug: "ten-frame-generator",
+    language: "en",
+  },
+  {
+    slug: "ten-frame-generator",
+    language: "es",
+  },
+  {
+    slug: "ten-frame-generator",
+    language: "fr",
+  },
+  {
+    slug: "ten-frame-generator",
+    language: "he",
+  },
+  {
+    slug: "ten-frame-generator",
+    language: "hi",
+  },
+  {
+    slug: "ten-frame-generator",
+    language: "id",
+  },
+  {
+    slug: "ten-frame-generator",
+    language: "it",
+  },
+  {
+    slug: "ten-frame-generator",
+    language: "ja",
+  },
+  {
+    slug: "ten-frame-generator",
+    language: "ko",
+  },
+  {
+    slug: "ten-frame-generator",
+    language: "ms",
+  },
+  {
+    slug: "ten-frame-generator",
+    language: "nl",
+  },
+  {
+    slug: "ten-frame-generator",
+    language: "no",
+  },
+  {
+    slug: "ten-frame-generator",
+    language: "pl",
+  },
+  {
+    slug: "ten-frame-generator",
+    language: "pt",
+  },
+  {
+    slug: "ten-frame-generator",
+    language: "ru",
+  },
+  {
+    slug: "ten-frame-generator",
+    language: "sv",
+  },
+  {
+    slug: "ten-frame-generator",
+    language: "th",
+  },
+  {
+    slug: "ten-frame-generator",
+    language: "tr",
+  },
+  {
+    slug: "ten-frame-generator",
+    language: "vi",
+  },
+  {
+    slug: "ten-frame-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "ten-frame-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "tennis-scoreboard",
     language: "ar",
   },

@@ -1,0 +1,21 @@
+{
+  "layout": "Feldtyp",
+  "single": "Zehnerfeld",
+  "double": "Zwei Zehnerfelder",
+  "content": "Drucken",
+  "blank": "Leere Felder",
+  "blankSinglePage": "Drei leere Zehnerfelder",
+  "blankDoublePage": "Zwei Paare leerer Zehnerfelder",
+  "one": "Eine große Karte",
+  "set": "Vollständiger Satz",
+  "number": "Zahl",
+  "labels": "Zahlenbeschriftung anzeigen",
+  "paper": "Papierformat",
+  "letter": "US Letter",
+  "print": "Drucken / Als PDF speichern",
+  "previous": "Vorherige Seite",
+  "next": "Nächste Seite",
+  "preview": "Druckvorschau",
+  "page": "Seite {page} von {pages}",
+  "dots": "Anzahl der Punkte: {n}"
+}

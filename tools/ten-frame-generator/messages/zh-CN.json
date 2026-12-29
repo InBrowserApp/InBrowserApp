@@ -1,0 +1,21 @@
+{
+  "layout": "框的类型",
+  "single": "十格框",
+  "double": "双十格框",
+  "content": "打印内容",
+  "blank": "空白框",
+  "blankSinglePage": "三个空白十格框",
+  "blankDoublePage": "两组空白双十格框",
+  "one": "单张大卡",
+  "set": "整套卡片",
+  "number": "数字",
+  "labels": "显示数字标签",
+  "paper": "纸张大小",
+  "letter": "美国信纸（Letter）",
+  "print": "打印 / 保存为 PDF",
+  "previous": "上一页",
+  "next": "下一页",
+  "preview": "打印预览",
+  "page": "第 {page} 页，共 {pages} 页",
+  "dots": "点数：{n}"
+}

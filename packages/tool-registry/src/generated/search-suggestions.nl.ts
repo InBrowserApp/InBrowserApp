@@ -7203,6 +7203,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "telling-time-worksheet-generator",
   },
   {
+    category: "math",
+    name: "Tienvelden om af te drukken",
+    slug: "ten-frame-generator",
+  },
+  {
     category: "games",
     name: "Tennisscorebord",
     slug: "tennis-scoreboard",

@@ -1,0 +1,21 @@
+{
+  "layout": "Soort veld",
+  "single": "Tienveld",
+  "double": "Twee tienvelden",
+  "content": "Afdrukken",
+  "blank": "Lege velden",
+  "blankSinglePage": "Drie lege tienvelden",
+  "blankDoublePage": "Twee paren lege tienvelden",
+  "one": "Eén grote kaart",
+  "set": "Complete set",
+  "number": "Getal",
+  "labels": "Getallen tonen",
+  "paper": "Papierformaat",
+  "letter": "US Letter",
+  "print": "Afdrukken / Opslaan als pdf",
+  "previous": "Vorige pagina",
+  "next": "Volgende pagina",
+  "preview": "Afdrukvoorbeeld",
+  "page": "Pagina {page} van {pages}",
+  "dots": "Aantal stippen: {n}"
+}

@@ -1,0 +1,21 @@
+{
+  "layout": "Jenis bingkai",
+  "single": "Bingkai sepuluh",
+  "double": "Bingkai ganda",
+  "content": "Yang dicetak",
+  "blank": "Bingkai kosong",
+  "blankSinglePage": "Tiga bingkai sepuluh kosong",
+  "blankDoublePage": "Dua pasang bingkai sepuluh kosong",
+  "one": "Satu kartu besar",
+  "set": "Set lengkap",
+  "number": "Bilangan",
+  "labels": "Tampilkan label angka",
+  "paper": "Ukuran kertas",
+  "letter": "US Letter",
+  "print": "Cetak / Simpan sebagai PDF",
+  "previous": "Halaman sebelumnya",
+  "next": "Halaman berikutnya",
+  "preview": "Pratinjau cetak",
+  "page": "Halaman {page} dari {pages}",
+  "dots": "Jumlah titik: {n}"
+}

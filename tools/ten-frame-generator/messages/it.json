@@ -1,0 +1,21 @@
+{
+  "layout": "Tipo di griglia",
+  "single": "Ten frame",
+  "double": "Ten frame doppia",
+  "content": "Contenuto",
+  "blank": "Griglie vuote",
+  "blankSinglePage": "Tre griglie vuote da dieci caselle",
+  "blankDoublePage": "Due coppie di griglie vuote da dieci caselle",
+  "one": "Una carta grande",
+  "set": "Serie completa",
+  "number": "Numero",
+  "labels": "Mostra i numeri",
+  "paper": "Formato carta",
+  "letter": "Lettera USA",
+  "print": "Stampa / Salva come PDF",
+  "previous": "Pagina precedente",
+  "next": "Pagina successiva",
+  "preview": "Anteprima di stampa",
+  "page": "Pagina {page} di {pages}",
+  "dots": "Numero di pallini: {n}"
+}

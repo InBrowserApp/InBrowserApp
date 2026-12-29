@@ -7203,6 +7203,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "telling-time-worksheet-generator",
   },
   {
+    category: "math",
+    name: "إطارات العشرة للطباعة",
+    slug: "ten-frame-generator",
+  },
+  {
     category: "games",
     name: "لوحة نتائج التنس",
     slug: "tennis-scoreboard",

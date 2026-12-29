@@ -1,0 +1,21 @@
+{
+  "layout": "Çerçeve türü",
+  "single": "Onluk çerçeve",
+  "double": "Çift onluk çerçeve",
+  "content": "Yazdır",
+  "blank": "Boş çerçeveler",
+  "blankSinglePage": "Üç boş onluk çerçeve",
+  "blankDoublePage": "İki çift boş onluk çerçeve",
+  "one": "Tek büyük kart",
+  "set": "Tam set",
+  "number": "Sayı",
+  "labels": "Sayıları göster",
+  "paper": "Kâğıt boyutu",
+  "letter": "US Letter",
+  "print": "Yazdır / PDF olarak kaydet",
+  "previous": "Önceki sayfa",
+  "next": "Sonraki sayfa",
+  "preview": "Baskı önizleme",
+  "page": "Sayfa {page} / {pages}",
+  "dots": "Nokta sayısı: {n}"
+}

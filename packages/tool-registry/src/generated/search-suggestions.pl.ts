@@ -7203,6 +7203,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "telling-time-worksheet-generator",
   },
   {
+    category: "math",
+    name: "Ramki dziesiątkowe do druku",
+    slug: "ten-frame-generator",
+  },
+  {
     category: "games",
     name: "Tablica wyników tenisa",
     slug: "tennis-scoreboard",
