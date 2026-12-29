@@ -29,7 +29,8 @@ it("copies the period and angular frequency, clears results and reloads SI input
   fireEvent.click(button(m.example))
   screen.getByText("1.591549431 Hz")
 })
-it("solves for stiffness using milliseconds and keeps drafts when changing modes", () => {
+it("solves for stiffness using milliseconds and keeps drafts when changing modes", async () => {
+  const copy = vi.spyOn(navigator.clipboard, "writeText").mockResolvedValue()
   render(<Calculator lang="en" messages={m} />)
   fireEvent.click(button(m.example))
   edit(m.solve, "rate")
@@ -39,11 +40,18 @@ it("solves for stiffness using milliseconds and keeps drafts when changing modes
   screen.getByText("78.95683521")
   edit("Unit for Spring constant", "N/mm")
   screen.getByText("0.07895683521")
+  fireEvent.click(button(m.copy))
+  await screen.findByText(m.copied)
+  expect(copy.mock.calls[0]?.[0]).toContain("0.07895683521 N/mm")
   edit(m.known, "frequency")
   screen.getByText(m.empty)
   edit(m.known, "period")
   screen.getByText("0.07895683521")
   edit(m.solve, "motion")
+  expect(screen.getByLabelText<HTMLInputElement>(m.rate).value).toBe("200")
+  expect(
+    screen.getByLabelText<HTMLSelectElement>("Unit for Spring constant").value
+  ).toBe("N/m")
   screen.getByText("10 rad/s")
 })
 it("clears stale results during fractional input and flags zero on blur", () => {
