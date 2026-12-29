@@ -21,7 +21,7 @@
   "negative": "净债务超过企业价值。负的剩余价值表示缺口，并非负股价。",
   "forecast": "预测现金流现值",
   "continuing": "终值现值",
-  "weight": "终值占企业价值的比例",
+  "weight": "终值现值占企业价值的比例",
   "year": "年份",
   "flow": "预测 FCFF",
   "present": "现值",

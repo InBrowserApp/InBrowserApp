@@ -12,4 +12,4 @@ Bei einem jährlichen FCFF von 100, null Wachstum und 10 % Diskontierungszinssat
 
 ## Wie empfindlich ist die Schätzung?
 
-Steigt im Beispiel nur das ewige Wachstum auf 2 %, ergibt sich ein Wert von etwa **24,27 je Aktie**. Nähert sich das Wachstum dem WACC, können kleine Änderungen das Ergebnis stark beeinflussen. Prüfe mehrere Annahmen. Das vereinfachte Modell berücksichtigt beispielsweise weder Vorzugsaktien noch Minderheitsanteile. Für unregelmäßige Cashflows über einen festen Zeitraum nutze den [Kapitalwertrechner](../npv-calculator/).
+Steigt im Beispiel nur das ewige Wachstum auf 2 %, ergibt sich ein Wert von etwa **24,27 je Aktie**. Nähert sich das Wachstum dem WACC, können kleine Änderungen das Ergebnis stark beeinflussen. Prüfe mehrere Annahmen. Das vereinfachte Modell berücksichtigt beispielsweise weder Vorzugsaktien noch Minderheitsanteile. Für unterschiedlich hohe Zahlungen in gleichen Zeitabständen nutze den [Kapitalwertrechner](../npv-calculator/).

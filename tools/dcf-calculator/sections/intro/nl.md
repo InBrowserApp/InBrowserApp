@@ -12,4 +12,4 @@ Bij een jaarlijkse FCFF van 100, nul groei en een disconteringsvoet van 10% zijn
 
 ## Hoe gevoelig is de schatting?
 
-Verhoog alleen de eeuwigdurende groei naar 2% en de schatting stijgt naar ongeveer **24,27 per aandeel**. Als de groei de WACC nadert, kan een kleine wijziging het resultaat sterk bepalen. Test verschillende aannames. Dit vereenvoudigde model laat onder meer preferente aandelen en minderheidsbelangen buiten beschouwing. Gebruik voor onregelmatige kasstromen over een vaste periode de [NCW-calculator](../npv-calculator/).
+Verhoog alleen de eeuwigdurende groei naar 2% en de schatting stijgt naar ongeveer **24,27 per aandeel**. Als de groei de WACC nadert, kan een kleine wijziging het resultaat sterk bepalen. Test verschillende aannames. Dit vereenvoudigde model laat onder meer preferente aandelen en minderheidsbelangen buiten beschouwing. Gebruik voor wisselende bedragen op vaste tijdstippen de [NCW-calculator](../npv-calculator/).

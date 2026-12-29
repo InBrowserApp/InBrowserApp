@@ -12,4 +12,4 @@ Przy rocznym FCFF równym 100, zerowym wzroście i stopie 10% pierwsze pięć la
 
 ## Jak wrażliwy jest wynik?
 
-Zmieniając tylko wzrost wieczysty na 2%, otrzymujemy około **24,27 na akcję**. Gdy wzrost zbliża się do WACC, niewielka zmiana może zdominować wynik. Sprawdź różne założenia. Model uproszczony pomija m.in. akcje uprzywilejowane i udziały mniejszościowe. Dla nieregularnych przepływów w określonym okresie użyj [kalkulatora NPV](../npv-calculator/).
+Zmieniając tylko wzrost wieczysty na 2%, otrzymujemy około **24,27 na akcję**. Gdy wzrost zbliża się do WACC, niewielka zmiana może zdominować wynik. Sprawdź różne założenia. Model uproszczony pomija m.in. akcje uprzywilejowane i udziały mniejszościowe. Dla przepływów o różnych kwotach w równych odstępach czasu użyj [kalkulatora NPV](../npv-calculator/).

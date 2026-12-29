@@ -39,6 +39,7 @@ export default function DcfCalculator({
   )
   const rows = result?.rows.map((r, i) => [yearLabels[i], ...r])
   const invalid = fields.find((k) => errors[k])
+  const primary = result?.perShare ? "perShare" : "equity"
   const summary = result ? metrics.filter((k) => result[k]) : []
   const copy =
     result && rows
@@ -109,7 +110,8 @@ export default function DcfCalculator({
             variant="ghost"
             size="sm"
             className={action}
-            onClick={() => {
+            onClick={(event) => {
+              if (event.detail > 1) return
               set(empty ? example : blank)
               setYears(5)
               first.current?.focus()
@@ -152,8 +154,18 @@ export default function DcfCalculator({
         </p>
       </fieldset>
       <section className={panel + " bg-muted/30 tabular-nums"}>
-        <div role="status">
-          {result ? (
+        <div>
+          <p
+            role="status"
+            className={result ? "sr-only" : "text-sm text-muted-foreground"}
+          >
+            {result
+              ? `${m[primary]} ${result[primary]}`
+              : invalid
+                ? m[invalid] + " · " + m[errors[invalid]!]
+                : m.empty}
+          </p>
+          {result && (
             <dl className="grid min-w-0 gap-2">
               {summary.map((k) => (
                 <div
@@ -172,10 +184,6 @@ export default function DcfCalculator({
                 </div>
               ))}
             </dl>
-          ) : (
-            <p className="text-sm text-muted-foreground">
-              {invalid ? m[invalid] + " · " + m[errors[invalid]!] : m.empty}
-            </p>
           )}
           {result?.negative && <p className="mt-2 text-sm">{m.negative}</p>}
         </div>
@@ -189,7 +197,7 @@ export default function DcfCalculator({
                       scope="col"
                       key={h}
                       className={
-                        "pe-1 pb-2 text-end font-medium " +
+                        "pe-1 pb-2 text-end font-medium [overflow-wrap:normal] " +
                         (i === 0 ? "w-1/5 min-w-12 text-start" : "")
                       }
                     >
@@ -217,7 +225,6 @@ export default function DcfCalculator({
         )}
         <ToolCopyButton
           key={copy}
-          disabled={!ready}
           value={copy}
           className={action + " justify-self-start"}
           copyLabel={m.copy}

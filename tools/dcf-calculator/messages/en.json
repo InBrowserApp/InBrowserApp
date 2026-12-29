@@ -21,7 +21,7 @@
   "negative": "Net debt exceeds enterprise value. The negative residual represents a shortfall, not a negative stock price.",
   "forecast": "Present value of forecast cash flows",
   "continuing": "Present value of terminal value",
-  "weight": "Terminal value as a share of enterprise value",
+  "weight": "Discounted terminal value as a share of enterprise value",
   "year": "Year",
   "flow": "Projected FCFF",
   "present": "Present value",

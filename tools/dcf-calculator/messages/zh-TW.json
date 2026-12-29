@@ -21,7 +21,7 @@
   "negative": "淨負債超過企業價值。負的剩餘價值代表缺口，並非負股價。",
   "forecast": "預測現金流量現值",
   "continuing": "終值現值",
-  "weight": "終值占企業價值的比例",
+  "weight": "終值現值占企業價值的比例",
   "year": "年份",
   "flow": "預測 FCFF",
   "present": "現值",

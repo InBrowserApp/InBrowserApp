@@ -12,4 +12,4 @@ Med årligt FCFF på 100, noll tillväxt och 10 % diskonteringsränta är de fö
 
 ## Hur känslig är uppskattningen?
 
-Om bara den eviga tillväxten höjs till 2 % blir uppskattningen cirka **24,27 per aktie**. När tillväxten närmar sig WACC kan en liten ändring dominera resultatet. Testa olika antaganden. Den förenklade modellen utelämnar bland annat preferensaktier och minoritetsintressen. För oregelbundna kassaflöden under en bestämd period, använd [nuvärdeskalkylatorn](../npv-calculator/).
+Om bara den eviga tillväxten höjs till 2 % blir uppskattningen cirka **24,27 per aktie**. När tillväxten närmar sig WACC kan en liten ändring dominera resultatet. Testa olika antaganden. Den förenklade modellen utelämnar bland annat preferensaktier och minoritetsintressen. För kassaflöden med olika belopp och jämna tidsintervall kan du använda [nuvärdeskalkylatorn](../npv-calculator/).

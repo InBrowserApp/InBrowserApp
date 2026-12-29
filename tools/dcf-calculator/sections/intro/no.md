@@ -12,4 +12,4 @@ Med årlig FCFF på 100, null vekst og 10 % diskonteringsrente er de første fem
 
 ## Hvor følsomt er anslaget?
 
-Hvis bare evig vekst økes til 2 %, stiger anslaget til omtrent **24,27 per aksje**. Når veksten nærmer seg WACC, kan en liten endring dominere resultatet. Test ulike forutsetninger. Den forenklede modellen utelater blant annet preferanseaksjer og minoritetsinteresser. For ujevne kontantstrømmer over en fast periode, bruk [nåverdikalkulatoren](../npv-calculator/).
+Hvis bare evig vekst økes til 2 %, stiger anslaget til omtrent **24,27 per aksje**. Når veksten nærmer seg WACC, kan en liten endring dominere resultatet. Test ulike forutsetninger. Den forenklede modellen utelater blant annet preferanseaksjer og minoritetsinteresser. For kontantstrømmer med ulike beløp og like lange perioder kan du bruke [nåverdikalkulatoren](../npv-calculator/).

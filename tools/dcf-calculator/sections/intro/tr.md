@@ -12,4 +12,4 @@ Yıllık FCFF 100, büyüme sıfır ve iskonto oranı %10 ise ilk beş yılın b
 
 ## Tahmin ne kadar duyarlı?
 
-Yalnızca sonsuz büyüme %2’ye çıkarılırsa tahmin yaklaşık **hisse başına 24,27** olur. Büyüme WACC’ye yaklaştıkça küçük bir değişiklik sonucu belirleyebilir. Farklı varsayımları deneyin. Bu basitleştirilmiş model imtiyazlı paylar ve azınlık payları gibi düzeltmeleri içermez. Sabit bir dönemdeki düzensiz nakit akışları için [NBD hesaplayıcısını](../npv-calculator/) kullanın.
+Yalnızca sonsuz büyüme %2’ye çıkarılırsa tahmin yaklaşık **hisse başına 24,27** olur. Büyüme WACC’ye yaklaştıkça küçük bir değişiklik sonucu belirleyebilir. Farklı varsayımları deneyin. Bu basitleştirilmiş model imtiyazlı paylar ve azınlık payları gibi düzeltmeleri içermez. Eşit aralıklarla gerçekleşen farklı tutarlardaki nakit akışları için [NBD hesaplayıcısını](../npv-calculator/) kullanın.

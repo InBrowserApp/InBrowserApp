@@ -12,4 +12,4 @@ Contohnya, dengan FCFF tahunan 100, pertumbuhan sifar dan kadar diskaun 10%, nil
 
 ## Sejauh mana sensitifnya anggaran ini?
 
-Jika andaian lain dalam contoh dikekalkan, menaikkan pertumbuhan kekal kepada 2% meningkatkan anggaran kepada kira-kira **24.27 sesaham**. Apabila pertumbuhan menghampiri WACC, perubahan kecil boleh memberi kesan besar kepada hasil. Uji pelbagai andaian. Model ringkas ini tidak merangkumi pelarasan seperti saham keutamaan dan kepentingan minoriti. Untuk aliran tunai tidak teratur dalam tempoh tetap, gunakan [kalkulator NPV](../npv-calculator/).
+Jika andaian lain dalam contoh dikekalkan, menaikkan pertumbuhan kekal kepada 2% meningkatkan anggaran kepada kira-kira **24.27 sesaham**. Apabila pertumbuhan menghampiri WACC, perubahan kecil boleh memberi kesan besar kepada hasil. Uji pelbagai andaian. Model ringkas ini tidak merangkumi pelarasan seperti saham keutamaan dan kepentingan minoriti. Untuk aliran tunai yang berbeza jumlahnya pada selang masa yang sama, gunakan [kalkulator NPV](../npv-calculator/).
