@@ -134,7 +134,7 @@ export default function DcfCalculator({
           </div>
         </div>
         {field("cash")}
-        <div className="grid min-w-0 grid-cols-2 gap-4 gap-y-1.5 [&>div]:row-span-3 [&>div]:grid-rows-subgrid">
+        <div className="grid min-w-0 gap-4 min-[360px]:grid-cols-2 min-[360px]:gap-y-1.5 min-[360px]:[&>div]:row-span-3 min-[360px]:[&>div]:grid-rows-subgrid">
           {field("growth")}
           <div className="grid min-w-0 gap-1.5">
             <Label
