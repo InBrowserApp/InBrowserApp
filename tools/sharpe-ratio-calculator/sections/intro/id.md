@@ -12,7 +12,7 @@ Tempel persentase imbal hasil bulan-bulan berurutan, satu per baris. Perlakukan 
 
 Kurangi rata-rata aritmetika dengan tingkat bulanan, lalu bagi dengan simpangan baku sampel. Penyebut varians sampel adalah n − 1. Jika imbal hasil bulanan saling independen dan distribusinya stabil, kalikan dengan √12 untuk memperkirakan rasio tahunan.
 
-Imbal hasil 1%, −1%, dan 3% memiliki rata-rata 1% dan simpangan baku sampel 2%. Jika tingkat acuan nol, rasio tahunan sekitar **1,73**. Tiga bulan cukup untuk contoh perhitungan, tetapi estimasinya sangat tidak pasti.
+Imbal hasil 1%, −1%, dan 3% memiliki rata-rata 1% dan simpangan baku sampel 2%. Jika tingkat acuan nol, rasio tahunan sekitar **1,7321**. Tiga bulan cukup untuk contoh perhitungan, tetapi estimasinya sangat tidak pasti.
 
 ## Bisakah rasio Sharpe negatif?
 

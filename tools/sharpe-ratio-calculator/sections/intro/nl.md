@@ -12,7 +12,7 @@ Plak de percentages van opeenvolgende maanden, één per regel. Verwerk dividend
 
 Trek de maandrente af van het rekenkundig gemiddelde en deel door de standaardafwijking van de steekproef (variantie met deler n − 1). Bij onafhankelijke maandrendementen met een stabiele verdeling geeft vermenigvuldigen met √12 een schatting op jaarbasis.
 
-Bij 1%, −1% en 3% is het gemiddelde 1% en de standaardafwijking van de steekproef 2%. Bij nul rente is de ratio op jaarbasis ongeveer **1,73**. Drie maanden laten de berekening zien maar geven een erg onzekere schatting.
+Bij 1%, −1% en 3% is het gemiddelde 1% en de standaardafwijking van de steekproef 2%. Bij nul rente is de ratio op jaarbasis ongeveer **1,7321**. Drie maanden laten de berekening zien maar geven een erg onzekere schatting.
 
 ## Kan de Sharpe-ratio negatief zijn?
 

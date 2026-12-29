@@ -12,7 +12,7 @@ Collez les rendements en pourcentage de mois consécutifs, un par ligne. Traitez
 
 Soustrayez ce taux de la moyenne arithmétique et divisez par l’écart-type de l’échantillon (variance calculée avec n − 1 au dénominateur). Si les rendements mensuels sont indépendants et leur distribution stable, multipliez par √12 pour estimer le ratio annualisé.
 
-Avec 1 %, −1 % et 3 %, la moyenne vaut 1 % et l’écart-type de l’échantillon 2 %. À taux sans risque nul, le ratio annualisé vaut environ **1,73**. Trois mois illustrent le calcul mais donnent une estimation très incertaine.
+Avec 1 %, −1 % et 3 %, la moyenne vaut 1 % et l’écart-type de l’échantillon 2 %. À taux sans risque nul, le ratio annualisé vaut environ **1,7321**. Trois mois illustrent le calcul mais donnent une estimation très incertaine.
 
 ## Le ratio de Sharpe peut-il être négatif ?
 

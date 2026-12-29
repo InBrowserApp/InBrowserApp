@@ -12,7 +12,7 @@ Paste consecutive monthly percentage returns, one per line. Use returns, not pri
 
 The calculator subtracts that monthly rate from the arithmetic mean and divides by the sample standard deviation (using n − 1). Multiplying by √12 estimates an annual ratio when monthly returns are independent and their distribution is stable.
 
-For example, monthly returns of 1%, −1% and 3% have a mean of 1% and a sample standard deviation of 2%. With a zero benchmark, the annualized ratio is **1.73**. Three months illustrate the math but give a very uncertain estimate.
+For example, monthly returns of 1%, −1% and 3% have a mean of 1% and a sample standard deviation of 2%. With a zero benchmark, the annualized ratio is **1.7321**. Three months illustrate the math but give a very uncertain estimate.
 
 ## Can the Sharpe ratio be negative?
 

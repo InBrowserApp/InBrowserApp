@@ -12,7 +12,7 @@ Dán tỷ suất sinh lời theo phần trăm của các tháng liên tiếp, m�
 
 Lấy trung bình cộng trừ lãi suất tháng rồi chia cho độ lệch chuẩn mẫu. Mẫu số khi tính phương sai mẫu là n − 1. Nếu tỷ suất sinh lời các tháng độc lập với nhau và có phân phối ổn định, hãy nhân với √12 để ước tính hệ số theo năm.
 
-Với 1%, −1% và 3%, trung bình là 1% và độ lệch chuẩn mẫu là 2%. Khi lãi suất tham chiếu bằng 0, hệ số quy đổi theo năm xấp xỉ **1,73**. Ba tháng chỉ minh họa cách tính, độ bất định của ước tính còn rất lớn.
+Với 1%, −1% và 3%, trung bình là 1% và độ lệch chuẩn mẫu là 2%. Khi lãi suất tham chiếu bằng 0, hệ số quy đổi theo năm xấp xỉ **1,7321**. Ba tháng chỉ minh họa cách tính, độ bất định của ước tính còn rất lớn.
 
 ## Hệ số Sharpe có thể âm không?
 

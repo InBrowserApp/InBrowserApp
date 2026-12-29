@@ -12,7 +12,7 @@ Pega los porcentajes de meses consecutivos, uno por línea. Aplica el mismo crit
 
 Resta esa tasa de la media aritmética y divide por la desviación estándar muestral (varianza con denominador n − 1). Si las rentabilidades mensuales son independientes y su distribución es estable, multiplica por √12 para estimar el ratio anualizado.
 
-Con 1 %, −1 % y 3 %, la media es del 1 % y la desviación estándar muestral del 2 %. Si la tasa de referencia es cero, el ratio anualizado es aproximadamente **1,73**. Tres meses ilustran el cálculo, pero la estimación es muy incierta.
+Con 1 %, −1 % y 3 %, la media es del 1 % y la desviación estándar muestral del 2 %. Si la tasa de referencia es cero, el ratio anualizado es aproximadamente **1,7321**. Tres meses ilustran el cálculo, pero la estimación es muy incierta.
 
 ## ¿Puede ser negativo el ratio de Sharpe?
 

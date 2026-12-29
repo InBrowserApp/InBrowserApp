@@ -12,7 +12,7 @@ Klistra in procenttalen för månader i följd, ett per rad. Behandla utdelninga
 
 Dra av månadsräntan från det aritmetiska medelvärdet och dela med stickprovets standardavvikelse (variansen beräknas med nämnaren n − 1). Om månadsavkastningarna är oberoende och fördelningen är stabil ger multiplikation med √12 en uppskattning på årsbasis.
 
-För 1 %, −1 % och 3 % är medelvärdet 1 % och stickprovets standardavvikelse 2 %. Vid nollränta blir Sharpekvoten på årsbasis cirka **1,73**. Tre månader visar beräkningen men ger en mycket osäker uppskattning.
+För 1 %, −1 % och 3 % är medelvärdet 1 % och stickprovets standardavvikelse 2 %. Vid nollränta blir Sharpekvoten på årsbasis cirka **1,7321**. Tre månader visar beräkningen men ger en mycket osäker uppskattning.
 
 ## Kan Sharpekvoten vara negativ?
 

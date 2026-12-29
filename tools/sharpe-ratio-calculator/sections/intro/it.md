@@ -12,7 +12,7 @@ Incolla le percentuali di mesi consecutivi, una per riga. Tratta dividendi e com
 
 Sottrai il tasso mensile dalla media aritmetica e dividi per la deviazione standard campionaria (varianza con denominatore n − 1). Se i rendimenti mensili sono indipendenti e la distribuzione è stabile, moltiplica per √12 per stimare l’indice annualizzato.
 
-Con 1%, −1% e 3%, la media è 1% e la deviazione standard campionaria è 2%. Con tasso di riferimento nullo, l’indice annualizzato è circa **1,73**. Tre mesi illustrano il calcolo ma danno una stima molto incerta.
+Con 1%, −1% e 3%, la media è 1% e la deviazione standard campionaria è 2%. Con tasso di riferimento nullo, l’indice annualizzato è circa **1,7321**. Tre mesi illustrano il calcolo ma danno una stima molto incerta.
 
 ## L’indice di Sharpe può essere negativo?
 

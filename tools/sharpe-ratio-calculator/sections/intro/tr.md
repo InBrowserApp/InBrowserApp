@@ -12,7 +12,7 @@ Ardışık ayların yüzdelik getirilerini her satıra bir değer gelecek şekil
 
 Aritmetik ortalamadan aylık oranı çıkarıp sonucu örneklem standart sapmasına bölün. Örneklem varyansının paydası n − 1 olur. Aylık getiriler bağımsızsa ve dağılımları zamanla değişmiyorsa √12 ile çarparak yıllık oranı tahmin edebilirsiniz.
 
-%1, −%1 ve %3 getirilerin ortalaması %1, örneklem standart sapması %2 olur. Risksiz faiz sıfırsa yıllık oran yaklaşık **1,73** çıkar. Üç ay hesabı örnekler ancak tahminin belirsizliği yüksektir.
+%1, −%1 ve %3 getirilerin ortalaması %1, örneklem standart sapması %2 olur. Risksiz faiz sıfırsa yıllık oran yaklaşık **1,7321** çıkar. Üç ay hesabı örnekler ancak tahminin belirsizliği yüksektir.
 
 ## Sharpe oranı negatif olabilir mi?
 

@@ -12,7 +12,7 @@ Wklej wartości procentowe z kolejnych miesięcy, po jednej w wierszu. Jednolici
 
 Od średniej arytmetycznej odejmij stopę miesięczną i podziel wynik przez odchylenie standardowe z próby (mianownik wariancji to n − 1). Jeśli miesięczne stopy zwrotu są niezależne i mają stabilny rozkład, pomnóż wynik przez √12, aby oszacować wskaźnik roczny.
 
-Dla 1%, −1% i 3% średnia wynosi 1%, a odchylenie standardowe z próby 2%. Przy zerowej stopie odniesienia roczny wskaźnik wynosi około **1,73**. Trzy miesiące ilustrują obliczenia, ale dają bardzo niepewne oszacowanie.
+Dla 1%, −1% i 3% średnia wynosi 1%, a odchylenie standardowe z próby 2%. Przy zerowej stopie odniesienia roczny wskaźnik wynosi około **1,7321**. Trzy miesiące ilustrują obliczenia, ale dają bardzo niepewne oszacowanie.
 
 ## Czy wskaźnik Sharpe’a może być ujemny?
 

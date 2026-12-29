@@ -12,7 +12,7 @@ Lim inn prosentene for sammenhengende måneder, én per linje. Behandle utbytte 
 
 Trekk månedsrenten fra det aritmetiske gjennomsnittet og del på utvalgets standardavvik (varians med nevner n − 1). Hvis månedsavkastningene er uavhengige og fordelingen er stabil, kan du gange med √12 for å anslå årlig Sharpe-ratio.
 
-Med 1 %, −1 % og 3 % er gjennomsnittet 1 % og utvalgets standardavvik 2 %. Ved null rente er årlig Sharpe-ratio omtrent **1,73**. Tre måneder viser regnemåten, men gir et svært usikkert anslag.
+Med 1 %, −1 % og 3 % er gjennomsnittet 1 % og utvalgets standardavvik 2 %. Ved null rente er årlig Sharpe-ratio omtrent **1,7321**. Tre måneder viser regnemåten, men gir et svært usikkert anslag.
 
 ## Kan Sharpe-ratioen være negativ?
 

@@ -12,7 +12,7 @@ Füge aufeinanderfolgende Monatsrenditen in Prozent ein, eine pro Zeile. Berück
 
 Ziehe den Monatszins vom arithmetischen Mittel ab und teile durch die Stichprobenstandardabweichung (Varianz mit Nenner n − 1). Sind die Monatsrenditen unabhängig und stabil verteilt, ergibt die Multiplikation mit √12 einen Schätzwert auf Jahresbasis.
 
-1 %, −1 % und 3 % ergeben im Mittel 1 % bei einer Stichprobenstandardabweichung von 2 %. Bei null Zins liegt die annualisierte Sharpe Ratio bei rund **1,73**. Drei Monate veranschaulichen die Rechnung, liefern aber eine sehr unsichere Schätzung.
+1 %, −1 % und 3 % ergeben im Mittel 1 % bei einer Stichprobenstandardabweichung von 2 %. Bei null Zins liegt die annualisierte Sharpe Ratio bei rund **1,7321**. Drei Monate veranschaulichen die Rechnung, liefern aber eine sehr unsichere Schätzung.
 
 ## Kann die Sharpe-Ratio negativ sein?
 

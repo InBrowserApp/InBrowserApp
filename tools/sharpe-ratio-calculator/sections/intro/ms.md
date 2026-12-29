@@ -12,7 +12,7 @@ Tampal peratus pulangan bulan berturut-turut, satu bulan setiap baris. Ambil kir
 
 Tolak kadar bulanan daripada min aritmetik, kemudian bahagikan dengan sisihan piawai sampel. Penyebut varians sampel ialah n − 1. Jika pulangan setiap bulan tidak bergantung antara satu sama lain dan taburannya stabil, darabkan dengan √12 untuk menganggarkan nisbah tahunan.
 
-Pulangan 1%, −1% dan 3% memberikan min 1% dan sisihan piawai sampel 2%. Jika kadar rujukan sifar, nisbah tahunan kira-kira **1.73**. Tiga bulan menunjukkan kaedah pengiraan tetapi anggarannya sangat tidak pasti.
+Pulangan 1%, −1% dan 3% memberikan min 1% dan sisihan piawai sampel 2%. Jika kadar rujukan sifar, nisbah tahunan kira-kira **1.7321**. Tiga bulan menunjukkan kaedah pengiraan tetapi anggarannya sangat tidak pasti.
 
 ## Bolehkah nisbah Sharpe menjadi negatif?
 

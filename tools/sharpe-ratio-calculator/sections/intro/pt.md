@@ -12,7 +12,7 @@ Cole os percentuais de meses consecutivos, um por linha. Trate dividendos e taxa
 
 Subtraia essa taxa da média aritmética e divida pelo desvio padrão amostral (variância com denominador n − 1). Se os retornos mensais forem independentes e a distribuição for estável, multiplique por √12 para estimar o índice anualizado.
 
-Com 1%, −1% e 3%, a média é 1% e o desvio padrão amostral é 2%. Com taxa de referência zero, o índice anualizado é aproximadamente **1,73**. Três meses ilustram o cálculo, mas a estimativa é muito incerta.
+Com 1%, −1% e 3%, a média é 1% e o desvio padrão amostral é 2%. Com taxa de referência zero, o índice anualizado é aproximadamente **1,7321**. Três meses ilustram o cálculo, mas a estimativa é muito incerta.
 
 ## O índice de Sharpe pode ser negativo?
 
