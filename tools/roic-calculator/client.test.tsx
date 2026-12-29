@@ -81,3 +81,54 @@ test("shows a signed spread in points and removes stale results on invalid input
   expect(screen.queryByText("+4")).toBeNull()
   screen.getByText(m.invalid)
 })
+
+test("allows the displayed small fractional amounts to be reused as direct inputs", () => {
+  for (const lang of ["en", "de", "fr", "ar", "hi", "zh-CN"]) {
+    const original = calculate(
+      { ...example, ebit: "1", tax: "0", start: "1", end: "2" },
+      false,
+      false,
+      lang
+    ).result!
+    const localized = (n: number) =>
+      new Intl.NumberFormat(lang, {
+        useGrouping: false,
+        maximumSignificantDigits: 15,
+      }).format(n)
+    const result = calculate(
+      {
+        ...example,
+        ebit: localized(0.123456789012345),
+        tax: "0",
+        start: localized(0.123456789012345),
+        end: localized(0.24691357802469),
+      },
+      false,
+      false,
+      lang
+    ).result!
+    const again = calculate(
+      { ...blank, nopat: result.nopat, average: result.average, wacc: "8" },
+      true,
+      true,
+      lang
+    ).result
+    expect(again?.roic).toBe(original.roic)
+    expect(again?.spread).toBe(original.spread)
+  }
+})
+test("keeps an exact WACC comparison for near-equal and very small rates", () => {
+  const result = calculate(
+    {
+      ...example,
+      nopat: "0.000000000000000012",
+      average: "100",
+      wacc: "0.000000000000000012",
+    },
+    true,
+    true,
+    "en"
+  ).result
+  expect(result?.spread).toBe("0")
+  expect(result?.roic).toBe("0.000000000000000012%")
+})

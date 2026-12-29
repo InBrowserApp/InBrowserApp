@@ -11,7 +11,7 @@
   "average": "Vốn đầu tư bình quân",
   "wacc": "WACC (%, không bắt buộc)",
   "hint": "Dùng số liệu năm cùng loại tiền và đơn vị. Nhập lỗ bằng số âm.",
-  "invalid": "Nhập tối đa 15 chữ số, không có dấu phân cách hàng nghìn.",
+  "invalid": "Nhập số có tối đa 15 chữ số có nghĩa, không dùng dấu phân cách hàng nghìn.",
   "rate": "Nhập thuế suất từ 0 đến 100.",
   "positive": "Vốn đầu tư bình quân phải lớn hơn 0.",
   "crossing": "Vốn bằng 0 hoặc âm tại một hay cả hai thời điểm. Giá trị bình quân có thể làm sai lệch ROIC.",

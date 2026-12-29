@@ -2,7 +2,8 @@
 import { Decimal } from "decimal.js"
 import { readCell } from "@workspace/localized-number/cells"
 
-const D = Decimal.clone({ precision: 96 })
+// Allow 48-character amounts at opposite scales and preserve the spread before rounding.
+const D = Decimal.clone({ precision: 200 })
 export const blank = {
   ebit: "",
   tax: "",
@@ -33,15 +34,12 @@ export function calculate(
   function read(key: Field) {
     const text = input[key].trim()
     if (!text) return
-    const raw =
-      text.length <= 48 &&
-      text.replace(/\P{Nd}/gu, "").length <= 15 &&
-      readCell(text, lang)
-    if (!raw) {
+    const raw = text.length <= 48 && readCell(text, lang)
+    const value = raw ? new D(raw) : undefined
+    if (!value || value.sd() > 15) {
       errors[key] = "invalid"
       return
     }
-    const value = new D(raw)
     if (key === "tax" && (value.lt(0) || value.gt(100))) {
       errors.tax = "rate"
       return

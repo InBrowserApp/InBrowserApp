@@ -48,6 +48,7 @@ export default function RoicCalculator({
         <Input
           id={id + key}
           required={key !== "wacc"}
+          placeholder={example[key]}
           dir="ltr"
           inputMode={key === "tax" ? "decimal" : "text"}
           autoComplete="off"

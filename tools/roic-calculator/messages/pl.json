@@ -11,7 +11,7 @@
   "average": "Średni zainwestowany kapitał",
   "wacc": "WACC (%, opcjonalnie)",
   "hint": "Użyj danych rocznych w tej samej walucie i jednostkach. Straty wpisuj jako wartości ujemne.",
-  "invalid": "Wpisz najwyżej 15 cyfr bez separatorów tysięcy.",
+  "invalid": "Wpisz liczbę o maksymalnie 15 cyfrach znaczących, bez separatorów tysięcy.",
   "rate": "Wpisz stawkę podatku od 0 do 100.",
   "positive": "Średni zainwestowany kapitał musi być większy od zera.",
   "crossing": "Kapitał był zerowy lub ujemny na jedną lub obie daty. Średnia może zniekształcić ROIC.",

@@ -11,7 +11,7 @@
   "average": "Ortalama yatırılan sermaye",
   "wacc": "AOSM (%, isteğe bağlı)",
   "hint": "Yıllık değerleri aynı para birimi ve birimlerle kullanın. Zararları negatif girin.",
-  "invalid": "Binlik ayırıcı olmadan en fazla 15 basamak girin.",
+  "invalid": "Binlik ayırıcı kullanmadan en fazla 15 anlamlı basamaklı bir sayı girin.",
   "rate": "0 ile 100 arasında vergi oranı girin.",
   "positive": "Ortalama yatırılan sermaye sıfırdan büyük olmalıdır.",
   "crossing": "Sermaye tarihlerden birinde veya ikisinde sıfır ya da negatifti. Ortalama ROIC’yi çarpıtabilir.",

@@ -11,7 +11,7 @@
   "average": "Capital investido médio",
   "wacc": "WACC (%, opcional)",
   "hint": "Use valores anuais na mesma moeda e unidades. Insira prejuízos como valores negativos.",
-  "invalid": "Insira até 15 dígitos sem separadores de milhar.",
+  "invalid": "Informe um número com até 15 algarismos significativos, sem separadores de milhares.",
   "rate": "Insira uma alíquota de 0 a 100.",
   "positive": "O capital investido médio deve ser maior que zero.",
   "crossing": "O capital era zero ou negativo em uma ou ambas as datas. A média pode distorcer o ROIC.",

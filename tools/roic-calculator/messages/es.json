@@ -11,7 +11,7 @@
   "average": "Capital invertido medio",
   "wacc": "WACC (%, opcional)",
   "hint": "Usa cifras anuales en la misma moneda y unidades. Introduce pérdidas como importes negativos.",
-  "invalid": "Introduce hasta 15 dígitos sin separadores de miles.",
+  "invalid": "Introduce un número de hasta 15 cifras significativas, sin separadores de miles.",
   "rate": "Introduce un tipo impositivo de 0 a 100.",
   "positive": "El capital invertido medio debe ser mayor que cero.",
   "crossing": "El capital era cero o negativo en una o ambas fechas. La media puede distorsionar el ROIC.",

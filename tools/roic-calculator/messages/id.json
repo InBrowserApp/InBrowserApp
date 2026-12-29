@@ -11,7 +11,7 @@
   "average": "Rata-rata modal yang diinvestasikan",
   "wacc": "WACC (%, opsional)",
   "hint": "Gunakan angka tahunan dalam mata uang dan satuan yang sama. Masukkan rugi sebagai nilai negatif.",
-  "invalid": "Masukkan hingga 15 digit tanpa pemisah ribuan.",
+  "invalid": "Masukkan angka dengan maksimal 15 digit signifikan tanpa pemisah ribuan.",
   "rate": "Masukkan tarif pajak dari 0 hingga 100.",
   "positive": "Rata-rata modal yang diinvestasikan harus lebih besar dari nol.",
   "crossing": "Modal nol atau negatif pada satu atau kedua tanggal. Rata-rata dapat mendistorsi ROIC.",

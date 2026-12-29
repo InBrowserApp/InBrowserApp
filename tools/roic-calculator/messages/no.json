@@ -11,7 +11,7 @@
   "average": "Gjennomsnittlig investert kapital",
   "wacc": "WACC (%, valgfritt)",
   "hint": "Bruk årstall i samme valuta og enheter. Oppgi tap som negative beløp.",
-  "invalid": "Skriv inn opptil 15 sifre uten tusenskilletegn.",
+  "invalid": "Oppgi et tall med høyst 15 signifikante sifre, uten tusenskilletegn.",
   "rate": "Oppgi en skattesats fra 0 til 100.",
   "positive": "Gjennomsnittlig investert kapital må være større enn null.",
   "crossing": "Kapitalen var null eller negativ på én eller begge datoene. Gjennomsnittet kan forvrenge ROIC.",
