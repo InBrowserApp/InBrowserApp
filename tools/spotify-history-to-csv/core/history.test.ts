@@ -129,6 +129,10 @@ it("opens only matching audio history entries from an account archive", async ()
     },
     { path: "MyData/StreamingHistory_music_0.json", file: file([basic, null]) },
     { path: "endsong_2.json", file: file([full]) },
+    {
+      path: "Streaming_History_Video_2024_0.json",
+      file: file([{ ...full, episode_name: "Video only" }]),
+    },
     { path: "StreamingHistory0.json", file: file([basic]) },
     {
       path: "StreamingHistory_podcast_0.json",
@@ -146,7 +150,9 @@ it("opens only matching audio history entries from an account archive", async ()
   )
   const input = new File([zip], "mydata.zip")
   const data = await read([input])
-  const direct = await read(history.map((entry) => entry.file))
+  const direct = await read(
+    history.map(({ file, path }) => new File([file], path.split("/").pop()!))
+  )
   expect(data).toMatchObject({
     total: 5,
     skipped: 1,

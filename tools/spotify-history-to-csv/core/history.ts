@@ -92,7 +92,12 @@ export async function convert(files: File[]): Promise<Result> {
         sources.push({ size, read: () => zip.readEntry(path) })
       }
     } else {
-      for (const f of files) sources.push({ size: f.size, read: () => f })
+      for (const f of files) {
+        // Video events have the same fields as audio episodes.
+        if (/^Streaming_?History_Video(?:_[\d_-]+)?\.json$/i.test(f.name))
+          continue
+        sources.push({ size: f.size, read: () => f })
+      }
     }
     if (
       sources.some((f) => f.size > 32 * mib) ||
