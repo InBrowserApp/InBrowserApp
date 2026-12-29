@@ -106,3 +106,15 @@ it("removes stale results while typing and validates zero on blur", () => {
   edit(m.growth, "\u206615%\u2069")
   screen.getByText("1.2")
 })
+
+it("allows an example on a blank form without losing a hidden P/E", () => {
+  render(<PegCalculator messages={m} lang="en" />)
+  edit(m.pe, "24")
+  expect(button(m.example).disabled).toBe(true)
+  fireEvent.click(button(m.shares))
+  fireEvent.click(button(m.example))
+  screen.getByText("1.2")
+  fireEvent.click(button(m.direct))
+  expect(field(m.pe).value).toBe("24")
+  screen.getByText("1.6")
+})

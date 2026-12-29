@@ -110,9 +110,11 @@ export default function PegCalculator({
           <Button
             variant="outline"
             className={action}
-            disabled={!empty}
+            disabled={fields.some((key) => !!input[key].trim())}
             onClick={() => {
-              update(example[mode])
+              const next = { ...input }
+              for (const key of fields) next[key] = example[mode][key]
+              update(next)
               first.current?.focus()
             }}
           >
