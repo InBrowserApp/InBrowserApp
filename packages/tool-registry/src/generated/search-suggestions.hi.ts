@@ -6308,6 +6308,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "roi-calculator",
   },
   {
+    category: "finance",
+    name: "निवेशित पूंजी पर रिटर्न कैलकुलेटर",
+    slug: "roic-calculator",
+  },
+  {
     category: "math",
     name: "रोल लंबाई कैलकुलेटर",
     slug: "roll-length-calculator",

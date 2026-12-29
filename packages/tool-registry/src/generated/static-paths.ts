@@ -116014,6 +116014,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "roic-calculator",
+    language: "ar",
+  },
+  {
+    slug: "roic-calculator",
+    language: "de",
+  },
+  {
+    slug: "roic-calculator",
+    language: "en",
+  },
+  {
+    slug: "roic-calculator",
+    language: "es",
+  },
+  {
+    slug: "roic-calculator",
+    language: "fr",
+  },
+  {
+    slug: "roic-calculator",
+    language: "he",
+  },
+  {
+    slug: "roic-calculator",
+    language: "hi",
+  },
+  {
+    slug: "roic-calculator",
+    language: "id",
+  },
+  {
+    slug: "roic-calculator",
+    language: "it",
+  },
+  {
+    slug: "roic-calculator",
+    language: "ja",
+  },
+  {
+    slug: "roic-calculator",
+    language: "ko",
+  },
+  {
+    slug: "roic-calculator",
+    language: "ms",
+  },
+  {
+    slug: "roic-calculator",
+    language: "nl",
+  },
+  {
+    slug: "roic-calculator",
+    language: "no",
+  },
+  {
+    slug: "roic-calculator",
+    language: "pl",
+  },
+  {
+    slug: "roic-calculator",
+    language: "pt",
+  },
+  {
+    slug: "roic-calculator",
+    language: "ru",
+  },
+  {
+    slug: "roic-calculator",
+    language: "sv",
+  },
+  {
+    slug: "roic-calculator",
+    language: "th",
+  },
+  {
+    slug: "roic-calculator",
+    language: "tr",
+  },
+  {
+    slug: "roic-calculator",
+    language: "vi",
+  },
+  {
+    slug: "roic-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "roic-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "roll-length-calculator",
     language: "ar",
   },

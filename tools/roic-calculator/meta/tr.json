@@ -1,0 +1,4 @@
+{
+  "name": "Yatırılan Sermaye Getirisi Hesaplayıcı",
+  "description": "FVÖK ve vergiden yatırılan sermaye getirisini (ROIC) hesaplayın veya NOPAT girin. Başlangıç ve bitiş sermayesinin ortalamasını alın, ROIC ile AOSM’yi yüzde puan olarak karşılaştırın."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de ROIC",
+  "description": "Calcule o retorno sobre o capital investido pelo EBIT e imposto ou insira o NOPAT. Tire a média do capital inicial e final e compare ROIC com WACC em pontos percentuais."
+}

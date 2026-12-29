@@ -1,0 +1,83 @@
+import { cleanup, fireEvent, render, screen } from "@testing-library/react"
+import { afterEach, test, expect, vi } from "vitest"
+import Calculator from "./client"
+import { blank, calculate, example } from "./core/roic"
+import m from "./messages/en.json"
+afterEach(() => {
+  cleanup()
+  vi.restoreAllMocks()
+})
+
+test("uses annual operating profit and opening and closing balances", () => {
+  for (const direct of [true, false])
+    for (const known of [true, false]) {
+      expect(calculate(example, direct, known, "en").result).toEqual({
+        roic: "12%",
+        nopat: "120",
+        average: "1000",
+        spread: "+4",
+      })
+    }
+  const run = (changes: Partial<typeof blank>) =>
+    calculate({ ...example, ...changes }, false, false, "en")
+  expect(run({ ebit: "-150" }).result).toMatchObject({
+    roic: "-12%",
+    spread: "-20",
+  })
+  expect(run({ ebit: "-150", tax: "100", wacc: "0" }).result).toMatchObject({
+    roic: "0%",
+    spread: "0",
+  })
+  expect(run({ tax: "0", wacc: "" }).result).toMatchObject({
+    roic: "15%",
+    spread: undefined,
+  })
+  expect(run({ tax: "20", wacc: "12.0000001" }).result?.spread).toBe(
+    "-0.0000001"
+  )
+  expect(run({ start: "-100", end: "100" }).errors.end).toBe("positive")
+  expect(run({ start: "0" }).crossing).toBe(true)
+  expect(run({ end: "0" }).crossing).toBe(true)
+  for (const tax of ["101", "-1"]) expect(run({ tax }).errors.tax).toBe("rate")
+  for (const wacc of ["1e3", "one", "9".repeat(49), "9".repeat(16)])
+    expect(run({ wacc }).errors.wacc).toBe("invalid")
+  for (const key of ["ebit", "tax", "start", "end"])
+    expect(run({ [key]: "" }).result).toBeUndefined()
+  expect(
+    calculate({ ...example, average: "0" }, true, true, "en").errors.average
+  ).toBe("positive")
+  expect(
+    calculate({ ...example, nopat: "1,5", average: "12" }, true, true, "de")
+      .result?.roic
+  ).toBe("12,5 %")
+})
+test("switches between independent sources and copies only the active results", async () => {
+  const copy = vi.spyOn(navigator.clipboard, "writeText").mockResolvedValue()
+  render(<Calculator lang="he" messages={m} />)
+  const button = (name: string) => screen.getByRole("button", { name })
+  const edit = (name: string, value: string) =>
+    fireEvent.change(screen.getByLabelText(name), { target: { value } })
+  fireEvent.click(button(m.example))
+  edit(m.start, "0")
+  screen.getByText(m.crossing)
+  edit(m.tax, "123")
+  screen.getByText(m.rate)
+  fireEvent.click(screen.getByLabelText(m.direct))
+  fireEvent.click(screen.getByLabelText(m.known))
+  edit(m.wacc, "")
+  fireEvent.click(button(m.copy))
+  await screen.findByText(m.copied)
+  expect(copy.mock.calls[0]![0]).toContain("\u206612%\u2069")
+  expect(copy.mock.calls[0]![0]).not.toContain(m.spread)
+  fireEvent.click(button(m.clear))
+  expect(document.activeElement).toBe(screen.getByLabelText(m.nopat))
+  screen.getByText(m.empty)
+})
+test("shows a signed spread in points and removes stale results on invalid input", () => {
+  render(<Calculator lang="en" messages={m} />)
+  fireEvent.click(screen.getByRole("button", { name: m.example }))
+  screen.getByText("+4")
+  fireEvent.change(screen.getByLabelText(m.wacc), { target: { value: "1e3" } })
+  expect(screen.queryByText("+4")).toBeNull()
+  screen.getByText(m.invalid)
+})

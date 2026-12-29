@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de ROIC",
+  "description": "Calculez la rentabilité du capital investi à partir de l’EBIT et de l’impôt ou saisissez le NOPAT. Faites la moyenne des capitaux initial et final et comparez le ROIC au CMPC en points de pourcentage."
+}
