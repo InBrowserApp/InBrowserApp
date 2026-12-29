@@ -52,6 +52,8 @@ it("fails closed on malformed records and non-JSON data", async () => {
     null,
     7,
     {},
+    { string_list_data: [{ value: "Amy" }, { value: "Lee" }] },
+    { title: "Lee", string_list_data: "Amy" },
     { title: "=formula" },
     { title: "abc def" },
     { title: "a".repeat(31) },

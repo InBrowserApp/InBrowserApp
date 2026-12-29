@@ -11,8 +11,8 @@ function username(record: unknown) {
   if (!record || typeof record !== "object") return
   const data =
     "string_list_data" in record ? record.string_list_data : undefined
-  const item = Array.isArray(data) ? data[0] : undefined
-  const value = item?.value || ("title" in record && record.title)
+  if (data !== undefined && (!Array.isArray(data) || data.length > 1)) return
+  const value = data?.[0]?.value || ("title" in record && record.title)
   if (typeof value === "string" && /^[A-Za-z0-9._]{1,30}$/.test(value))
     return value.toLowerCase()
   return undefined
@@ -64,14 +64,12 @@ async function compare(files: Source[]): Promise<Result> {
   for (const part of parts) if (part > parts.size) return "missing"
   const onlyFollowing: string[] = [],
     mutual: string[] = []
+  // Removing mutuals leaves just the followers you don't follow back.
   for (const name of following)
-    (followers.has(name) ? mutual : onlyFollowing).push(name)
-  const onlyFollowers = Array.from(followers).filter(
-    (name) => !following.has(name)
-  )
+    (followers.delete(name) ? mutual : onlyFollowing).push(name)
   return {
     onlyFollowing: onlyFollowing.sort(),
-    onlyFollowers: onlyFollowers.sort(),
+    onlyFollowers: [...followers].sort(),
     mutual: mutual.sort(),
   }
 }
