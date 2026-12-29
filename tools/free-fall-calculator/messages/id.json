@@ -1,0 +1,19 @@
+{
+  "known": "Nilai diketahui",
+  "height": "Ketinggian jatuh",
+  "time": "Waktu jatuh",
+  "speed": "Kelajuan saat tumbukan",
+  "gravity": "Percepatan gravitasi",
+  "earth": "Bumi",
+  "moon": "Bulan",
+  "mars": "Mars",
+  "unit": "Satuan untuk {field}",
+  "model": "Benda dilepas dari keadaan diam tanpa hambatan udara.",
+  "invalid": "Masukkan nol atau angka positif tanpa pemisah ribuan atau notasi eksponen.",
+  "tooLong": "Gunakan maksimal 48 karakter.",
+  "example": "Muat contoh",
+  "clear": "Hapus semua",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

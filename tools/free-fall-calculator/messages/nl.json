@@ -1,0 +1,19 @@
+{
+  "known": "Bekende waarde",
+  "height": "Valhoogte",
+  "time": "Valtijd",
+  "speed": "Snelheid bij inslag",
+  "gravity": "Zwaartekrachtsversnelling",
+  "earth": "Aarde",
+  "moon": "Maan",
+  "mars": "Mars",
+  "unit": "Eenheid voor {field}",
+  "model": "Het voorwerp valt vanuit stilstand, zonder luchtweerstand.",
+  "invalid": "Vul nul of een positief getal in zonder scheidingstekens voor duizendtallen of exponenten.",
+  "tooLong": "Gebruik maximaal 48 tekens.",
+  "example": "Voorbeeld laden",
+  "clear": "Alles wissen",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

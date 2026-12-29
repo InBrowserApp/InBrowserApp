@@ -2768,6 +2768,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "free-cash-flow-calculator",
   },
   {
+    category: "science",
+    name: "自由落下計算機",
+    slug: "free-fall-calculator",
+  },
+  {
     category: "finance",
     name: "フリーランスの時間単価計算ツール",
     slug: "freelance-rate-calculator",

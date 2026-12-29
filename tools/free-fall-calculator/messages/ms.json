@@ -1,0 +1,19 @@
+{
+  "known": "Nilai diketahui",
+  "height": "Ketinggian jatuh",
+  "time": "Masa jatuh",
+  "speed": "Kelajuan hentaman",
+  "gravity": "Pecutan graviti",
+  "earth": "Bumi",
+  "moon": "Bulan",
+  "mars": "Marikh",
+  "unit": "Unit untuk {field}",
+  "model": "Objek dilepaskan daripada keadaan pegun dan rintangan udara diabaikan.",
+  "invalid": "Masukkan sifar atau nombor positif tanpa pemisah ribu atau eksponen.",
+  "tooLong": "Gunakan paling banyak 48 aksara.",
+  "example": "Muat contoh",
+  "clear": "Kosongkan semua",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

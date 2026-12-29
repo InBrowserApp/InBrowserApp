@@ -1,0 +1,19 @@
+{
+  "known": "Valeur connue",
+  "height": "Hauteur de chute",
+  "time": "Temps de chute",
+  "speed": "Vitesse à l’impact",
+  "gravity": "Accélération de la pesanteur",
+  "earth": "Terre",
+  "moon": "Lune",
+  "mars": "Mars",
+  "unit": "Unité pour {field}",
+  "model": "L’objet est lâché sans vitesse initiale. La résistance de l’air est négligée.",
+  "invalid": "Saisissez zéro ou un nombre positif sans séparateur de milliers ni exposant.",
+  "tooLong": "Utilisez au maximum 48 caractères.",
+  "example": "Charger un exemple",
+  "clear": "Tout effacer",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

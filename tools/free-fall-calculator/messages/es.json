@@ -1,0 +1,19 @@
+{
+  "known": "Valor conocido",
+  "height": "Altura de caída",
+  "time": "Tiempo de caída",
+  "speed": "Velocidad de impacto",
+  "gravity": "Aceleración gravitatoria",
+  "earth": "Tierra",
+  "moon": "Luna",
+  "mars": "Marte",
+  "unit": "Unidad de {field}",
+  "model": "El objeto se suelta desde el reposo y se desprecia la resistencia del aire.",
+  "invalid": "Introduce cero o un número positivo sin separadores de miles ni exponentes.",
+  "tooLong": "Usa un máximo de 48 caracteres.",
+  "example": "Cargar ejemplo",
+  "clear": "Borrar todo",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

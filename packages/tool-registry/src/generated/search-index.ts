@@ -72339,6 +72339,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "free-fall-calculator",
+    category: "science",
+    icon: "timer",
+    tags: [
+      "free fall",
+      "gravity",
+      "fall time",
+      "drop height",
+      "impact speed",
+      "falling object",
+      "kinematics",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة السقوط الحر",
+        description:
+          "أدخل ارتفاع السقوط أو زمنه أو سرعة الارتطام لحساب القيمتين الأخريين لجسم يُترك من السكون. قارن السقوط الحر على الأرض والقمر والمريخ دون مقاومة الهواء.",
+      },
+      de: {
+        name: "Rechner für den freien Fall",
+        description:
+          "Gib Fallhöhe, Fallzeit oder Aufprallgeschwindigkeit ein und berechne die anderen beiden Werte für den freien Fall aus der Ruhe auf Erde, Mond oder Mars.",
+      },
+      en: {
+        name: "Free Fall Calculator",
+        description:
+          "Calculate drop height, time of fall or impact speed from one known value. Compare gravity settings for an object dropped from rest without air resistance.",
+      },
+      es: {
+        name: "Calculadora de caída libre",
+        description:
+          "Introduce la altura, el tiempo de caída o la velocidad de impacto para hallar los otros dos valores. Compara la caída libre desde el reposo en la Tierra, la Luna y Marte.",
+      },
+      fr: {
+        name: "Calculateur de chute libre",
+        description:
+          "Saisissez la hauteur, le temps de chute ou la vitesse à l’impact pour trouver les deux autres valeurs. Comparez la chute libre sans vitesse initiale sur Terre, sur la Lune et sur Mars.",
+      },
+      he: {
+        name: "מחשבון נפילה חופשית",
+        description:
+          "הזינו גובה נפילה, זמן נפילה או מהירות פגיעה כדי לחשב את שני הערכים האחרים. השוו נפילה חופשית ממנוחה בכדור הארץ, בירח ובמאדים.",
+      },
+      hi: {
+        name: "मुक्त पतन कैलकुलेटर",
+        description:
+          "गिरने की ऊँचाई, समय या टकराने की चाल में से एक दर्ज करके बाकी दो निकालें। पृथ्वी, चंद्रमा और मंगल पर विराम से शुरू होने वाले मुक्त पतन की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator gerak jatuh bebas",
+        description:
+          "Masukkan ketinggian, waktu jatuh, atau kecepatan saat menyentuh tanah untuk mencari dua nilai lainnya. Bandingkan jatuh bebas dari keadaan diam di Bumi, Bulan, dan Mars.",
+      },
+      it: {
+        name: "Calcolatore di caduta libera",
+        description:
+          "Inserisci altezza, tempo di caduta o velocità d’impatto per ricavare gli altri due valori. Confronta la caduta libera da fermo sulla Terra, sulla Luna e su Marte.",
+      },
+      ja: {
+        name: "自由落下計算機",
+        description:
+          "落下距離、落下時間、衝突直前の速さのうち1つを入力すると、残りの2つを計算できます。空気抵抗を無視し、静止状態からの自由落下を地球・月・火星で比較できます。",
+      },
+      ko: {
+        name: "자유 낙하 계산기",
+        description:
+          "낙하 높이, 낙하 시간, 충돌 직전 속력 중 하나를 입력하면 나머지 두 값을 계산합니다. 공기 저항 없이 정지 상태에서 시작한 자유 낙하를 지구, 달, 화성에서 비교하세요.",
+      },
+      ms: {
+        name: "Kalkulator jatuh bebas",
+        description:
+          "Masukkan ketinggian, masa jatuh atau kelajuan hentaman untuk mencari dua nilai lain. Bandingkan jatuh bebas dari keadaan pegun di Bumi, Bulan dan Marikh.",
+      },
+      nl: {
+        name: "Vrije val berekenen",
+        description:
+          "Vul valhoogte, valtijd of snelheid bij inslag in om de andere twee te berekenen. Vergelijk vrije val vanuit stilstand op aarde, de maan en Mars.",
+      },
+      no: {
+        name: "Kalkulator for fritt fall",
+        description:
+          "Oppgi fallhøyde, falltid eller fart ved treff for å finne de to andre verdiene. Sammenlign fritt fall fra ro på jorda, månen og Mars.",
+      },
+      pl: {
+        name: "Kalkulator spadku swobodnego",
+        description:
+          "Podaj wysokość, czas spadku lub prędkość przy uderzeniu, aby obliczyć pozostałe dwie wartości. Porównaj spadek swobodny na Ziemi, Księżycu i Marsie.",
+      },
+      pt: {
+        name: "Calculadora de queda livre",
+        description:
+          "Informe a altura, o tempo de queda ou a velocidade de impacto para calcular os outros dois valores. Compare a queda livre a partir do repouso na Terra, na Lua e em Marte.",
+      },
+      ru: {
+        name: "Калькулятор свободного падения",
+        description:
+          "Введите высоту, время падения или скорость перед ударом и найдите две другие величины. Сравните свободное падение без начальной скорости на Земле, Луне и Марсе.",
+      },
+      sv: {
+        name: "Beräkna fritt fall",
+        description:
+          "Ange fallhöjd, falltid eller hastighet vid nedslag för att beräkna de andra två värdena. Jämför fritt fall från vila på jorden, månen och Mars.",
+      },
+      th: {
+        name: "เครื่องคำนวณการตกแบบเสรี",
+        description:
+          "กรอกความสูง เวลาที่ใช้ตก หรืออัตราเร็วก่อนกระทบพื้นเพื่อหาอีกสองค่า เปรียบเทียบการตกแบบเสรีจากหยุดนิ่งบนโลก ดวงจันทร์ และดาวอังคาร",
+      },
+      tr: {
+        name: "Serbest düşme hesaplama",
+        description:
+          "Düşme yüksekliği, süresi veya çarpma hızından birini girip diğer ikisini hesaplayın. Dünya, Ay ve Mars’ta ilk hızsız serbest düşmeyi karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính rơi tự do",
+        description:
+          "Nhập độ cao thả vật, thời gian rơi hoặc tốc độ chạm đất để tìm hai giá trị còn lại. So sánh sự rơi tự do trên Trái Đất, Mặt Trăng và Sao Hỏa.",
+      },
+      "zh-CN": {
+        name: "自由落体计算器",
+        description:
+          "输入下落高度、下落时间或落地速度中的任意一项，计算其余两项。比较物体从静止释放、忽略空气阻力时在地球、月球和火星上的自由落体运动。",
+      },
+      "zh-TW": {
+        name: "自由落體計算機",
+        description:
+          "輸入落下高度、落下時間或落地速率其中一項，計算另外兩項。比較物體從靜止狀態釋放、忽略空氣阻力時，在地球、月球及火星上的自由落體運動。",
+      },
+    },
+  },
+  {
     slug: "freelance-rate-calculator",
     category: "finance",
     icon: "receipt-text",
