@@ -74,6 +74,26 @@ it("identifies standard and extended episodes and audiobook chapters", async () 
   expect(data.csv).toContain(",episode,Next,Talk,,17200,spotify:episode:x")
   expect(data.csv).toContain(",chapter,Start,,Book,17200,spotify:chapter:x")
 })
+it("ignores malformed and mismatched URIs without losing the track metadata", async () => {
+  const track = {
+    ...full,
+    master_metadata_track_name: "Tune",
+    master_metadata_album_artist_name: "Band",
+  }
+  const { csv } = await read([
+    file([
+      {
+        ...track,
+        spotify_track_uri: "spotify:track:123",
+        spotify_episode_uri: "bad",
+        audiobook_chapter_uri: "spotify:track:123",
+      },
+      { ...track, spotify_track_uri: "spotify:episode:abc" },
+    ]),
+  ])
+  expect(csv).toContain(",track,Tune,Band,,17200,spotify:track:123\r\n")
+  expect(csv).toContain(",track,Tune,Band,,17200,\r\n")
+})
 it("counts invalid dates and durations separately from zero plays", async () => {
   const data = await read([
     file([

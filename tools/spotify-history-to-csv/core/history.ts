@@ -25,16 +25,22 @@ function play(value: unknown) {
   )
     return
 
-  const episode = Boolean(
+  const episodeUri = text(r.spotify_episode_uri).match(
+    /^spotify:episode:[a-zA-Z0-9]+$/
+  )?.[0]
+  const chapterUri = text(r.audiobook_chapter_uri).match(
+    /^spotify:chapter:[a-zA-Z0-9]+$/
+  )?.[0]
+  const trackUri = text(r.spotify_track_uri).match(
+    /^spotify:track:[a-zA-Z0-9]+$/
+  )?.[0]
+  const episode =
     r.episodeName ||
     r.podcastName ||
     r.episode_name ||
     r.episode_show_name ||
-    r.spotify_episode_uri
-  )
-  const book = Boolean(
-    r.audiobook_title || r.audiobook_chapter_title || r.audiobook_chapter_uri
-  )
+    episodeUri
+  const book = r.audiobook_title || r.audiobook_chapter_title || chapterUri
   const title = book
     ? r.audiobook_chapter_title
     : episode
@@ -44,13 +50,7 @@ function play(value: unknown) {
     ? (r.podcastName ?? r.episode_show_name)
     : (r.artistName ?? r.master_metadata_album_artist_name)
   const album = book ? r.audiobook_title : r.master_metadata_album_album_name
-  const uri = text(
-    book
-      ? r.audiobook_chapter_uri
-      : episode
-        ? r.spotify_episode_uri
-        : r.spotify_track_uri
-  )
+  const uri = book ? chapterUri : episode ? episodeUri : trackUri
   const type = book
     ? "chapter"
     : episode
@@ -65,7 +65,7 @@ function play(value: unknown) {
     text(creator),
     text(album),
     String(ms),
-    /^spotify:(?:track|episode|chapter):[a-zA-Z0-9]+$/.test(uri) ? uri : "",
+    uri ?? "",
   ]
 }
 
