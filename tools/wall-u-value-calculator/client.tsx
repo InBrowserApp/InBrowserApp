@@ -70,18 +70,12 @@ export default function WallUValueCalculator({
             e.currentTarget.select()
           }}
           onBlur={() => setEditing(undefined)}
-          onChange={(e) =>
+          onChange={(e) => {
+            const value = e.target.value.replace(/\p{Bidi_Control}/gu, "")
             setLayers(
-              layers.map((l) =>
-                l === layer
-                  ? {
-                      ...l,
-                      [key]: e.target.value.replace(/\p{Bidi_Control}/gu, ""),
-                    }
-                  : l
-              )
+              layers.map((l) => (l === layer ? { ...l, [key]: value } : l))
             )
-          }
+          }}
           aria-invalid={!!error}
           aria-describedby={error ? uid + "err" : undefined}
         />

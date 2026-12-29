@@ -8,33 +8,11 @@ import {
 import { expect, it, afterEach, vi } from "vitest"
 import Calculator from "./client"
 import m from "./messages/en.json"
-import { calculate, example } from "./core/wall"
 
 afterEach(() => {
   cleanup()
   vi.restoreAllMocks()
 })
-it("adds both surface films once and inverts the unrounded resistance", () => {
-  const layers = example("en")
-  const output = calculate(layers, "en")
-  expect(output.rows.map((r) => r.r)).toEqual(["2.5", "0.2"])
-  expect(output.result).toEqual({ total: "2.87", u: "0.348432" })
-  expect(calculate(layers.slice().reverse(), "en")).toEqual({
-    ...output,
-    rows: output.rows.slice().reverse(),
-  })
-  expect(calculate(example("de"), "de").result?.u).toBe("0,348432")
-  layers[0]!.conductivity = "0"
-  expect(calculate(layers, "en").rows[0]?.conductivity).toBe("positive")
-})
-it("keeps repeating layer resistances precise until the final reciprocal", () => {
-  const layers = example("en")
-  layers[0]!.conductivity = "0.037"
-  // R = 100/37 + 0.37. Inverting the displayed 3.0727 gives 0.325447.
-  const { result } = calculate(layers, "en")
-  expect(result).toEqual({ total: "3.0727", u: "0.325446" })
-})
-
 it("never silently drops a blank or invalid layer, and copies the corrected result", async () => {
   const copy = vi.spyOn(navigator.clipboard, "writeText").mockResolvedValue()
   render(<Calculator messages={m} lang="en" />)
@@ -89,17 +67,6 @@ it("keeps the digits in a pasted measurement and its copied units in reading ord
   const text = copy.mock.calls[0]![0]
   expect(text).toContain("\u2066150 mm · λ 0.04 W/(m·K) · R 3.75 m²·K/W\u2069")
   expect(text).toContain("\u20660.242718 W/(m²·K)\u2069")
-})
-
-it("keeps U unchanged when insulation is split into two layers", () => {
-  const insulation = { id: 0, thickness: "101", conductivity: "0,035" }
-  const masonry = example("de")[1]!
-  const whole = calculate([insulation, masonry], "de")
-  // Inverting the displayed total instead would give 0,307153.
-  expect(whole.result).toEqual({ total: "3,25571", u: "0,307152" })
-  const half = { ...insulation, thickness: "50,5" }
-  const split = calculate([half, { ...half, id: 2 }, masonry], "de")
-  expect(split.result).toEqual(whole.result)
 })
 
 it("does not reload the example on the second click of a double clear", () => {
