@@ -5818,6 +5818,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-hundreds-chart",
   },
   {
+    category: "document",
+    name: "Tabela przyjmowania leków do wydruku",
+    slug: "printable-medication-tracker",
+  },
+  {
     category: "time",
     name: "Kalendarz miesięczny do druku",
     slug: "printable-monthly-calendar",

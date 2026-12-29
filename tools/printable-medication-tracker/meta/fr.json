@@ -1,0 +1,4 @@
+{
+  "name": "Fiche de suivi des médicaments à imprimer",
+  "description": "Imprimez une fiche hebdomadaire de 10 lignes avec médicament, dose, heure et 7 cases par ligne. Avec ou sans dates, enregistrez le PDF au format A4 ou Lettre US."
+}

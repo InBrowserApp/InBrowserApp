@@ -1,0 +1,4 @@
+{
+  "name": "Medikamentenliste zum Abhaken und Ausdrucken",
+  "description": "Drucke eine Wochenliste mit 10 Zeilen für Medikament, Dosis und Uhrzeit und je 7 Kästchen zum Abhaken. Mit oder ohne Datum als PDF auf A4 oder US Letter speichern."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Printable Medication Tracker",
+  "description": "Print a weekly medication chart with 10 rows for medicine, dose and time, plus seven daily checkboxes per row. Add dates or leave them blank. Save as PDF on A4 or US Letter."
+}

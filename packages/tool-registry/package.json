@@ -1170,6 +1170,7 @@
     "@tool/printable-flashcard-maker": "workspace:*",
     "@tool/printable-fraction-strips": "workspace:*",
     "@tool/printable-hundreds-chart": "workspace:*",
+    "@tool/printable-medication-tracker": "workspace:*",
     "@tool/printable-monthly-calendar": "workspace:*",
     "@tool/printable-name-tag-maker": "workspace:*",
     "@tool/printable-protractor": "workspace:*",

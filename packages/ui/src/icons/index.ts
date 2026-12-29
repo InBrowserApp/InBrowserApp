@@ -202,6 +202,7 @@ export {
   Percent,
   PiggyBank,
   Piano,
+  Pill,
   Palette,
   Paintbrush,
   PaintBucket,

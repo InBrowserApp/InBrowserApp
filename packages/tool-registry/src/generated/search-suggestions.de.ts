@@ -5818,6 +5818,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-hundreds-chart",
   },
   {
+    category: "document",
+    name: "Medikamentenliste zum Abhaken und Ausdrucken",
+    slug: "printable-medication-tracker",
+  },
+  {
     category: "time",
     name: "Monatskalender zum Ausdrucken",
     slug: "printable-monthly-calendar",

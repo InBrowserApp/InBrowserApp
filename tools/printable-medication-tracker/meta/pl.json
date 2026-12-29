@@ -1,0 +1,4 @@
+{
+  "name": "Tabela przyjmowania leków do wydruku",
+  "description": "Wydrukuj tygodniową tabelę z 10 wierszami na lek, dawkę i godzinę oraz 7 polami w każdym wierszu. Zapisz PDF z datami lub bez nich w formacie A4 albo US Letter."
+}

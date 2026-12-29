@@ -1,0 +1,15 @@
+{
+  "start": "Fecha de inicio",
+  "blank": "Dejar las fechas en blanco",
+  "paper": "Tamaño de papel",
+  "letter": "Carta (EE. UU.)",
+  "print": "Imprimir o guardar en PDF",
+  "invalid": "Elige una fecha de inicio que permita incluir siete días consecutivos.",
+  "title": "Registro semanal de medicamentos",
+  "name": "Nombre",
+  "medicine": "Medicamento",
+  "dose": "Dosis",
+  "time": "Hora",
+  "notes": "Notas",
+  "guide": "Tacha los días en que no corresponda esa dosis. Marca la casilla solo después de tomar el medicamento."
+}

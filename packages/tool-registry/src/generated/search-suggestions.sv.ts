@@ -5818,6 +5818,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-hundreds-chart",
   },
   {
+    category: "document",
+    name: "Utskrivbar checklista för läkemedel",
+    slug: "printable-medication-tracker",
+  },
+  {
     category: "time",
     name: "Månadskalender att skriva ut",
     slug: "printable-monthly-calendar",

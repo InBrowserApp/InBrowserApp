@@ -1,0 +1,15 @@
+{
+  "start": "Data di inizio",
+  "blank": "Lascia vuote le date",
+  "paper": "Formato carta",
+  "letter": "US Letter",
+  "print": "Stampa o salva in PDF",
+  "invalid": "Scegli una data di inizio che consenta di includere sette giorni consecutivi.",
+  "title": "Registro settimanale dei farmaci",
+  "name": "Nome",
+  "medicine": "Farmaco",
+  "dose": "Dose",
+  "time": "Ora",
+  "notes": "Note",
+  "guide": "Barra i giorni in cui la dose non è prevista. Spunta la casella solo dopo aver preso il farmaco."
+}

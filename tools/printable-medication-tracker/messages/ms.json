@@ -1,0 +1,15 @@
+{
+  "start": "Tarikh mula",
+  "blank": "Biarkan tarikh kosong",
+  "paper": "Saiz kertas",
+  "letter": "US Letter",
+  "print": "Cetak atau simpan PDF",
+  "invalid": "Pilih tarikh mula yang membolehkan tujuh hari berturut-turut dipaparkan.",
+  "title": "Rekod pengambilan ubat mingguan",
+  "name": "Nama",
+  "medicine": "Ubat",
+  "dose": "Dos",
+  "time": "Waktu",
+  "notes": "Nota",
+  "guide": "Potong petak hari tanpa dos berjadual. Tandakan petak hanya selepas mengambil ubat."
+}

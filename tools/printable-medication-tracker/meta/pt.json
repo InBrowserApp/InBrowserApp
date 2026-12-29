@@ -1,0 +1,4 @@
+{
+  "name": "Tabela de controle de medicamentos para imprimir",
+  "description": "Imprima uma tabela semanal com 10 linhas para medicamento, dose e horário e 7 caixas por linha. Preencha as datas ou deixe em branco. Salve em PDF A4 ou carta."
+}

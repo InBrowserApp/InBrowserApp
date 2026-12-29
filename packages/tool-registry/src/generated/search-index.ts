@@ -151764,6 +151764,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "printable-medication-tracker",
+    category: "document",
+    secondaryCategories: ["pdf"],
+    icon: "pill",
+    tags: [
+      "printable medication tracker",
+      "weekly medication chart",
+      "medicine checklist",
+      "medication log",
+      "pill tracker",
+      "medication schedule template",
+      "caregiver",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "جدول متابعة الأدوية للطباعة",
+        description:
+          "اطبع جدولًا أسبوعيًا من 10 صفوف لاسم الدواء والجرعة والوقت، مع 7 خانات يومية في كل صف. أضف التواريخ أو اتركها فارغة واحفظ الجدول بصيغة PDF بمقاس A4 أو US Letter.",
+      },
+      de: {
+        name: "Medikamentenliste zum Abhaken und Ausdrucken",
+        description:
+          "Drucke eine Wochenliste mit 10 Zeilen für Medikament, Dosis und Uhrzeit und je 7 Kästchen zum Abhaken. Mit oder ohne Datum als PDF auf A4 oder US Letter speichern.",
+      },
+      en: {
+        name: "Printable Medication Tracker",
+        description:
+          "Print a weekly medication chart with 10 rows for medicine, dose and time, plus seven daily checkboxes per row. Add dates or leave them blank. Save as PDF on A4 or US Letter.",
+      },
+      es: {
+        name: "Registro de medicamentos para imprimir",
+        description:
+          "Imprime un registro semanal con 10 filas para medicamento, dosis y hora y 7 casillas por fila. Añade las fechas o déjalas en blanco. Guarda el PDF en A4 o carta.",
+      },
+      fr: {
+        name: "Fiche de suivi des médicaments à imprimer",
+        description:
+          "Imprimez une fiche hebdomadaire de 10 lignes avec médicament, dose, heure et 7 cases par ligne. Avec ou sans dates, enregistrez le PDF au format A4 ou Lettre US.",
+      },
+      he: {
+        name: "טבלת מעקב תרופות להדפסה",
+        description:
+          "הדפיסו טבלה שבועית עם 10 שורות לתרופה, למינון ולשעה ו־7 תיבות סימון בכל שורה. הוסיפו תאריכים או השאירו אותם ריקים ושמרו כקובץ PDF בגודל A4 או US Letter.",
+      },
+      hi: {
+        name: "दवा लेने का साप्ताहिक चार्ट प्रिंट करें",
+        description:
+          "दवा, खुराक और समय के लिए 10 पंक्तियों वाला साप्ताहिक चार्ट प्रिंट करें। हर पंक्ति में 7 खाने हैं। तारीखें भरें या खाली छोड़ें और A4 या US Letter आकार में PDF सेव करें।",
+      },
+      id: {
+        name: "Tabel pemantauan minum obat siap cetak",
+        description:
+          "Cetak tabel mingguan berisi 10 baris untuk obat, dosis, dan waktu, dengan 7 kotak per baris. Isi tanggal atau biarkan kosong, lalu simpan PDF ukuran A4 atau US Letter.",
+      },
+      it: {
+        name: "Scheda per il controllo dei farmaci da stampare",
+        description:
+          "Stampa una scheda settimanale con 10 righe per farmaco, dose e ora e 7 caselle per riga. Con o senza date, salva il PDF in formato A4 o US Letter.",
+      },
+      ja: {
+        name: "印刷用の週間服薬チェック表",
+        description:
+          "薬の名前、1回量、時刻を記入する10行と、各行に7日分のチェック欄がある服薬記録表です。日付入りでも空欄でも、A4・レターサイズで印刷またはPDF保存できます。",
+      },
+      ko: {
+        name: "인쇄용 주간 복약 체크표",
+        description:
+          "약 이름, 1회 용량, 시간을 적는 10개 행에 각각 7일치 확인란이 있는 주간 복약 기록표입니다. 날짜를 넣거나 비워 두고 A4 또는 미국 레터 크기로 인쇄하거나 PDF로 저장하세요.",
+      },
+      ms: {
+        name: "Jadual pemantauan pengambilan ubat untuk dicetak",
+        description:
+          "Cetak rekod mingguan dengan 10 baris untuk ubat, dos dan waktu serta 7 petak setiap baris. Isi tarikh atau biarkan kosong. Simpan PDF bersaiz A4 atau US Letter.",
+      },
+      nl: {
+        name: "Afvinklijst voor medicijnen om te printen",
+        description:
+          "Print een weeklijst met 10 regels voor medicijn, dosis en tijd en 7 vakjes per regel. Vul de datums in of laat ze leeg. Sla de lijst op als pdf op A4 of US Letter.",
+      },
+      no: {
+        name: "Medisinskjema til utskrift",
+        description:
+          "Skriv ut et ukeskjema med 10 rader for medisin, dose og tid og 7 avkrysningsruter per rad. Lagre som PDF i A4 eller US Letter med eller uten datoer.",
+      },
+      pl: {
+        name: "Tabela przyjmowania leków do wydruku",
+        description:
+          "Wydrukuj tygodniową tabelę z 10 wierszami na lek, dawkę i godzinę oraz 7 polami w każdym wierszu. Zapisz PDF z datami lub bez nich w formacie A4 albo US Letter.",
+      },
+      pt: {
+        name: "Tabela de controle de medicamentos para imprimir",
+        description:
+          "Imprima uma tabela semanal com 10 linhas para medicamento, dose e horário e 7 caixas por linha. Preencha as datas ou deixe em branco. Salve em PDF A4 ou carta.",
+      },
+      ru: {
+        name: "Таблица приёма лекарств для печати",
+        description:
+          "Распечатайте таблицу на неделю с 10 строками для лекарства, дозы и времени и 7 ячейками в каждой строке. Сохраните PDF с датами или без них в формате A4 или US Letter.",
+      },
+      sv: {
+        name: "Utskrivbar checklista för läkemedel",
+        description:
+          "Skriv ut ett veckoschema med 10 rader för läkemedel, dos och tid samt 7 kryssrutor per rad. Spara som PDF i A4 eller US Letter med eller utan datum.",
+      },
+      th: {
+        name: "ตารางบันทึกการกินยารายสัปดาห์สำหรับพิมพ์",
+        description:
+          "พิมพ์ตารางรายสัปดาห์ 10 แถวสำหรับชื่อยา ขนาดยา และเวลา พร้อมช่องทำเครื่องหมาย 7 วันต่อแถว ใส่วันที่หรือเว้นว่าง แล้วบันทึกเป็น PDF ขนาด A4 หรือ US Letter",
+      },
+      tr: {
+        name: "Yazdırılabilir ilaç takip çizelgesi",
+        description:
+          "İlaç, doz ve saat için 10 satır ve her satırda 7 kutu içeren haftalık çizelgeyi yazdırın. Tarihleri ekleyin veya boş bırakın. A4 ya da US Letter boyutunda PDF kaydedin.",
+      },
+      vi: {
+        name: "Bảng theo dõi uống thuốc hằng tuần để in",
+        description:
+          "In bảng theo tuần có 10 dòng ghi tên thuốc, liều và giờ uống, mỗi dòng có 7 ô để đánh dấu. Điền ngày hoặc để trống rồi lưu PDF khổ A4 hoặc US Letter.",
+      },
+      "zh-CN": {
+        name: "每周用药记录表（可打印）",
+        description:
+          "打印一周用药记录表，10 行可手写药名、剂量和时间，每行有 7 个每日勾选框。可填入日期或留空，支持 A4 和美式信纸，也可保存为 PDF。",
+      },
+      "zh-TW": {
+        name: "每週用藥紀錄表（可列印）",
+        description:
+          "列印一週用藥紀錄表，共 10 列可手寫藥名、劑量和時間，每列有 7 天的勾選欄。可填入日期或留白，支援 A4 和美式信紙，也可另存為 PDF。",
+      },
+    },
+  },
+  {
     slug: "printable-monthly-calendar",
     category: "time",
     secondaryCategories: ["pdf"],

@@ -1,0 +1,15 @@
+{
+  "start": "Startdatum",
+  "blank": "Datums leeg laten",
+  "paper": "Papierformaat",
+  "letter": "US Letter",
+  "print": "Afdrukken of opslaan als pdf",
+  "invalid": "Kies een startdatum waarmee zeven opeenvolgende dagen mogelijk zijn.",
+  "title": "Medicijnen afvinken per week",
+  "name": "Naam",
+  "medicine": "Medicijn",
+  "dose": "Dosis",
+  "time": "Tijd",
+  "notes": "Notities",
+  "guide": "Streep dagen zonder geplande dosis door. Vink het vakje pas na inname aan."
+}

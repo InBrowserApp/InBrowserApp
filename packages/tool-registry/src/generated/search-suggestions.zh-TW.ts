@@ -5818,6 +5818,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-hundreds-chart",
   },
   {
+    category: "document",
+    name: "每週用藥紀錄表（可列印）",
+    slug: "printable-medication-tracker",
+  },
+  {
     category: "time",
     name: "可列印月曆",
     slug: "printable-monthly-calendar",

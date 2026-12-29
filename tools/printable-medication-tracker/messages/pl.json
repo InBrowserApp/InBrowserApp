@@ -1,0 +1,15 @@
+{
+  "start": "Data początkowa",
+  "blank": "Pozostaw daty puste",
+  "paper": "Format papieru",
+  "letter": "US Letter",
+  "print": "Drukuj lub zapisz jako PDF",
+  "invalid": "Wybierz datę początkową, od której można wyświetlić siedem kolejnych dni.",
+  "title": "Tygodniowy rejestr przyjmowania leków",
+  "name": "Imię i nazwisko",
+  "medicine": "Lek",
+  "dose": "Dawka",
+  "time": "Godzina",
+  "notes": "Uwagi",
+  "guide": "Przekreśl dni, na które nie zaplanowano dawki. Zaznacz pole dopiero po przyjęciu leku."
+}

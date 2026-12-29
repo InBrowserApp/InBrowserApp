@@ -1,0 +1,15 @@
+{
+  "start": "Tanggal mulai",
+  "blank": "Kosongkan tanggal",
+  "paper": "Ukuran kertas",
+  "letter": "US Letter",
+  "print": "Cetak atau simpan PDF",
+  "invalid": "Pilih tanggal mulai yang mencakup tujuh hari berturut-turut.",
+  "title": "Catatan minum obat mingguan",
+  "name": "Nama",
+  "medicine": "Obat",
+  "dose": "Dosis",
+  "time": "Waktu",
+  "notes": "Catatan",
+  "guide": "Coret hari tanpa jadwal untuk dosis ini. Centang kotak hanya setelah minum obat."
+}
