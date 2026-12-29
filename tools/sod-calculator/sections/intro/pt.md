@@ -1,11 +1,11 @@
-## De quanta relva preciso?
+## Quantos rolos de grama preciso comprar?
 
-Introduza a área do relvado ou meça o comprimento e a largura de um retângulo. Para uma área irregular, use a [calculadora de áreas](../area-calculator/) para medir as secções, somá-las e subtrair canteiros e caminhos. Acrescente a margem para cortes uma só vez, antes de arredondar para o número inteiro de rolos superior. Bordas curvas e faixas estreitas podem exigir mais cortes.
+Digite a área do gramado ou informe o comprimento e a largura de um retângulo. Para um terreno irregular, use a [calculadora de área](../area-calculator/) para medir cada parte. Some as áreas e desconte os canteiros e caminhos. Acrescente a margem para recortes uma única vez, antes de arredondar o número de rolos para cima. Bordas curvas podem exigir mais cortes.
 
-Para **100 m² de relvado** com **5% extra**, a área necessária é 105 m². Divida pela área de um rolo e arredonde para cima. Com rolos de 1 m² precisa de **105 rolos**. Um rolo com 0,5 m de largura e 2 m de comprimento cobre 1 m². Use as dimensões da relva estendida.
+Para um **gramado de 100 m²** com **5% de margem**, a meta é cobrir 105 m². Um rolo de 0,5 m de largura por 2 m de comprimento cobre 1 m². Nesse caso, você precisa de **105 rolos**.
 
-## Devo encomendar paletes inteiras?
+## Vale a pena comprar paletes inteiros?
 
-Com 40 rolos por palete, peça **2 paletes e 25 rolos avulsos**. Se o fornecedor só vender paletes inteiras, encomende **3 paletes**. Esses 120 rolos cobrem mais 15 m² do que a área necessária com margem, ou mais 20 m² do que o relvado sem margem.
+Com 40 rolos por palete, peça **2 paletes e 25 rolos avulsos**. Se o fornecedor só vender paletes inteiros, compre **3 paletes**. Os 120 rolos cobrem 15 m² além da meta, ou 20 m² a mais que a área original do gramado.
 
-Introduza o preço por rolo para comparar as duas encomendas na sua moeda. A 4 por rolo, custam 420 e 480. Confirme separadamente descontos por palete, entrega e instalação. Se preferir semear, estime as [sementes necessárias](../grass-seed-calculator/).
+Informe o preço por rolo para comparar os pedidos. A R$ 4 por rolo, os totais são R$ 420 e R$ 480. Confira à parte os descontos por palete, o frete e a instalação. Se preferir semear, calcule a [quantidade de sementes de grama](../grass-seed-calculator/).

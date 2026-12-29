@@ -175542,7 +175542,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   {
     slug: "sod-calculator",
     category: "math",
-    icon: "sprout",
+    icon: "layers",
     tags: [
       "sod calculator",
       "turf calculator",
@@ -175628,9 +175628,9 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "Oszacuj liczbę rolek trawy potrzebnych na trawnik. Uwzględnij zapas na docinanie i porównaj koszt oraz nadmiar przy zakupie rolek luzem lub całych palet.",
       },
       pt: {
-        name: "Calculadora de relva em rolo",
+        name: "Calculadora de grama em rolos",
         description:
-          "Calcule de quantos rolos de relva precisa. Acrescente uma margem para cortes e compare o custo e a sobra de rolos avulsos ou paletes inteiras.",
+          "Calcule quantos rolos de grama são necessários para cobrir o gramado com margem para recortes. Compare custos e sobras ao comprar rolos avulsos ou paletes inteiros.",
       },
       ru: {
         name: "Калькулятор рулонного газона",

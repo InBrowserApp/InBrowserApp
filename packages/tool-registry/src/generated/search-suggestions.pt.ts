@@ -6729,7 +6729,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
-    name: "Calculadora de relva em rolo",
+    name: "Calculadora de grama em rolos",
     slug: "sod-calculator",
   },
   {

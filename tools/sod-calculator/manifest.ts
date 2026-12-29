@@ -2,7 +2,7 @@ import { defineTool } from "@workspace/tool-sdk"
 
 export const tool = defineTool({
   category: "math",
-  icon: "sprout",
+  icon: "layers",
   tags: [
     "sod calculator",
     "turf calculator",
