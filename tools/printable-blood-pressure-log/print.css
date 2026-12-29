@@ -1,0 +1,133 @@
+.bp-print {
+  display: none;
+}
+.bp-sheet {
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.bp-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.25em 1em;
+}
+.bp-head h2 {
+  font-size: 1.45em;
+  font-weight: 600;
+}
+.bp-name {
+  display: flex;
+  align-items: end;
+  gap: 0.75em;
+  margin: 0.75em 0;
+}
+.bp-name::after {
+  content: "";
+  border-bottom: 1px solid currentColor;
+  flex: 1;
+  max-width: 24em;
+}
+.bp-sheet table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  text-align: center;
+  line-height: 1.2;
+  margin-top: 0.75em;
+}
+.bp-sheet :is(th, td) {
+  border: 1px solid var(--border);
+  padding: 0.3em 0.12em;
+}
+.bp-sheet th {
+  font-weight: 500;
+}
+.bp-sheet thead {
+  background: var(--muted);
+}
+.bp-sheet thead th {
+  padding-block: 0.65em;
+}
+.bp-sheet span {
+  display: block;
+  font-weight: 400;
+  margin-top: 0.2em;
+}
+.bp-sheet tbody + tbody {
+  border-top: 2px solid var(--border);
+}
+.bp-sheet th[scope="row"] {
+  vertical-align: top;
+}
+.bp-sheet td {
+  font-size: 1.25em;
+  color: var(--muted-foreground);
+}
+@media screen {
+  .bp-preview {
+    container-type: inline-size;
+    min-width: 0;
+  }
+  .bp-sheet {
+    font-size: clamp(11px, 2cqi, 14px);
+  }
+  .bp-sheet table {
+    font-size: clamp(10px, 1.95cqi, 14px);
+  }
+  @container (max-width: 460px) {
+    .bp-sheet table {
+      table-layout: auto;
+      overflow-wrap: normal;
+    }
+    .bp-sheet col {
+      width: auto !important;
+    }
+    .bp-sheet th {
+      padding-inline: 1px;
+    }
+  }
+  .bp-sheet tbody tr {
+    height: clamp(40px, 6cqi, 54px);
+  }
+}
+@media print {
+  @page bp-a4 {
+    size: A4 portrait;
+    margin: 10mm;
+  }
+  @page bp-letter {
+    size: letter portrait;
+    margin: 10mm;
+  }
+  body:has(> .bp-print) {
+    display: block !important;
+    margin: 0 !important;
+    background: white !important;
+  }
+  body:has(> .bp-print) > :not(.bp-print) {
+    display: none !important;
+  }
+  .bp-print {
+    display: block;
+    page: bp-a4;
+    color: #111;
+    background: white;
+    --border: #777;
+    --muted: white;
+    --muted-foreground: #666;
+    font-size: 10pt;
+  }
+  .bp-print[data-size="Letter"] {
+    page: bp-letter;
+  }
+  .bp-sheet tbody tr {
+    height: 16mm;
+  }
+  .bp-print[data-size="Letter"] tbody tr {
+    height: 15mm;
+  }
+  .bp-sheet th[scope="row"] {
+    padding-top: 1.2mm;
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "start": "Data inicial",
+  "blank": "Deixar as datas em branco",
+  "paper": "Tamanho do papel",
+  "letter": "Carta dos EUA",
+  "print": "Imprimir ou salvar em PDF",
+  "invalid": "Escolha uma data inicial que permita incluir sete dias consecutivos.",
+  "title": "Registro de pressão arterial",
+  "name": "Nome",
+  "date": "Data",
+  "time": "Hora",
+  "morning": "Manhã",
+  "evening": "Noite",
+  "first": "Medição 1",
+  "second": "Medição 2",
+  "pulse": "Pulso",
+  "bpm": "bpm",
+  "notes": "Notas",
+  "order": "Em cada campo, anote primeiro a pressão sistólica e depois a diastólica, separadas por uma barra (/)."
+}

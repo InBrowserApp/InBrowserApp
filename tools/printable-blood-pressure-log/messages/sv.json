@@ -1,0 +1,20 @@
+{
+  "start": "Startdatum",
+  "blank": "Lämna datumfälten tomma",
+  "paper": "Pappersformat",
+  "letter": "US Letter",
+  "print": "Skriv ut eller spara som PDF",
+  "invalid": "Välj ett startdatum som gör det möjligt att visa sju dagar i följd.",
+  "title": "Blodtrycksdagbok",
+  "name": "Namn",
+  "date": "Datum",
+  "time": "Tid",
+  "morning": "Morgon",
+  "evening": "Kväll",
+  "first": "Mätning 1",
+  "second": "Mätning 2",
+  "pulse": "Puls",
+  "bpm": "slag/min",
+  "notes": "Noteringar",
+  "order": "Skriv övertrycket först och sedan undertrycket i varje ruta, med ett snedstreck (/) emellan."
+}

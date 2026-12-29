@@ -1,0 +1,4 @@
+{
+  "name": "Registro de presión arterial para imprimir",
+  "description": "Imprime un registro semanal de presión arterial o guárdalo en PDF. Con o sin fechas, incluye dos lecturas, pulso y notas por la mañana y por la noche."
+}

@@ -1,0 +1,20 @@
+{
+  "start": "Start date",
+  "blank": "Leave dates blank",
+  "paper": "Paper size",
+  "letter": "US Letter",
+  "print": "Print or save PDF",
+  "invalid": "Choose a start date that allows seven consecutive days.",
+  "title": "Blood pressure log",
+  "name": "Name",
+  "date": "Date",
+  "time": "Time",
+  "morning": "Morning",
+  "evening": "Evening",
+  "first": "Reading 1",
+  "second": "Reading 2",
+  "pulse": "Pulse",
+  "bpm": "beats/min",
+  "notes": "Notes",
+  "order": "Write systolic / diastolic in each reading box."
+}

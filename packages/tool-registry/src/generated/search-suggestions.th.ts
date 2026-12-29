@@ -5788,6 +5788,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-3d-shape-nets",
   },
   {
+    category: "document",
+    name: "ตารางบันทึกความดันโลหิตสำหรับพิมพ์",
+    slug: "printable-blood-pressure-log",
+  },
+  {
     category: "pdf",
     name: "แม่แบบวงกลมสำหรับพิมพ์",
     slug: "printable-circle-templates",
