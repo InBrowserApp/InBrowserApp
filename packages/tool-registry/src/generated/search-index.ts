@@ -141936,7 +141936,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "Comparez le PER d’une action à la croissance annuelle prévue du bénéfice par action. Calculez le PEG à partir du PER ou du cours et du bénéfice par action.",
       },
       he: {
-        name: "מחשבון יחס PEG",
+        name: "מחשבון מכפיל PEG",
         description:
           "השוואת מכפיל הרווח של מניה לצמיחה השנתית הצפויה ברווח למניה. אפשר לחשב PEG ממכפיל ידוע או ממחיר המניה והרווח למניה.",
       },
@@ -141983,7 +141983,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       pl: {
         name: "Kalkulator wskaźnika PEG",
         description:
-          "Porównaj wskaźnik P/E akcji z oczekiwanym rocznym wzrostem zysku na akcję. Oblicz PEG na podstawie znanego P/E lub ceny i zysku na akcję.",
+          "Porównaj wskaźnik C/Z (P/E) z oczekiwanym rocznym wzrostem zysku na akcję. Oblicz PEG na podstawie znanego C/Z lub ceny i zysku na akcję.",
       },
       pt: {
         name: "Calculadora de PEG",

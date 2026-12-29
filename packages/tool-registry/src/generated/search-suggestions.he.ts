@@ -5444,7 +5444,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
-    name: "מחשבון יחס PEG",
+    name: "מחשבון מכפיל PEG",
     slug: "peg-ratio-calculator",
   },
   {
