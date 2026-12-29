@@ -7204,7 +7204,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
-    name: "Quadri del dieci da stampare",
+    name: "Ten frame da stampare",
     slug: "ten-frame-generator",
   },
   {

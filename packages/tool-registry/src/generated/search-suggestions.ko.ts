@@ -7204,7 +7204,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
-    name: "인쇄용 십 칸 틀",
+    name: "인쇄용 열 칸 틀과 점 카드",
     slug: "ten-frame-generator",
   },
   {

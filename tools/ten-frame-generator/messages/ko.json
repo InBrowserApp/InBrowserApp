@@ -1,19 +1,19 @@
 {
   "layout": "틀 종류",
-  "single": "십 칸 틀",
-  "double": "십 칸 틀 두 개",
+  "single": "열 칸 틀",
+  "double": "열 칸 틀 두 개",
   "content": "인쇄할 내용",
   "blank": "빈 틀",
   "one": "큰 카드 한 장",
   "set": "전체 카드 세트",
   "number": "수",
-  "labels": "숫자 라벨 표시",
+  "labels": "숫자 표시",
   "paper": "용지 크기",
-  "letter": "US Letter",
+  "letter": "미국 레터",
   "print": "인쇄 / PDF로 저장",
   "previous": "이전 페이지",
   "next": "다음 페이지",
   "preview": "인쇄 미리보기",
-  "page": "{page} / {pages} 페이지",
-  "dots": "점의 개수: {n}"
+  "page": "{page} / {pages}페이지",
+  "dots": "점 개수: {n}개"
 }

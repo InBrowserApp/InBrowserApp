@@ -7204,7 +7204,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
-    name: "印刷できるテンフレーム",
+    name: "10のわく（テンフレーム）印刷用カード",
     slug: "ten-frame-generator",
   },
   {

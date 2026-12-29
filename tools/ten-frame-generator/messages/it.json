@@ -1,19 +1,19 @@
 {
-  "layout": "Tipo di quadro",
-  "single": "Quadro del dieci",
-  "double": "Due quadri del dieci",
-  "content": "Stampa",
-  "blank": "Quadri vuoti",
+  "layout": "Tipo di griglia",
+  "single": "Ten frame",
+  "double": "Ten frame doppia",
+  "content": "Contenuto",
+  "blank": "Griglie vuote",
   "one": "Una carta grande",
   "set": "Serie completa",
   "number": "Numero",
   "labels": "Mostra i numeri",
   "paper": "Formato carta",
-  "letter": "US Letter",
+  "letter": "Lettera USA",
   "print": "Stampa / Salva come PDF",
   "previous": "Pagina precedente",
   "next": "Pagina successiva",
   "preview": "Anteprima di stampa",
   "page": "Pagina {page} di {pages}",
-  "dots": "Numero di punti: {n}"
+  "dots": "Numero di pallini: {n}"
 }

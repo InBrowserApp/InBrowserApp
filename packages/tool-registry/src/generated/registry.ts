@@ -194323,19 +194323,19 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "Cetak bingkai sepuluh kosong, kartu titik untuk satu bilangan, atau set lengkap dari 0 sampai 10 atau 20. Tambahkan label angka dan simpan sebagai PDF di kertas A4 atau US Letter.",
       },
       it: {
-        name: "Quadri del dieci da stampare",
+        name: "Ten frame da stampare",
         description:
-          "Stampa quadri del dieci vuoti, una carta con punti o una serie da 0 a 10 o 20. Aggiungi i numeri e salva in PDF su A4 o US Letter.",
+          "Stampa griglie vuote, una carta grande con i pallini o la serie completa da 0 a 10 o a 20. Aggiungi i numeri e salva un PDF in formato A4 o Letter.",
       },
       ja: {
-        name: "印刷できるテンフレーム",
+        name: "10のわく（テンフレーム）印刷用カード",
         description:
-          "空のテンフレーム、1つの数の点カード、0〜10または0〜20の全種類のカードを印刷。数字ラベルを付け、A4またはUSレターでPDFに保存できます。",
+          "空の10のわくや大きなドットカードを印刷。0〜10または0〜20のカード一式も作れます。数字の表示を選び、A4・レターサイズのPDFに保存できます。",
       },
       ko: {
-        name: "인쇄용 십 칸 틀",
+        name: "인쇄용 열 칸 틀과 점 카드",
         description:
-          "빈 십 칸 틀, 한 수의 점 카드 또는 0부터 10이나 20까지의 전체 세트를 인쇄하세요. 숫자 라벨을 추가하고 A4 또는 US Letter 크기의 PDF로 저장할 수 있습니다.",
+          "빈 열 칸 틀이나 큰 점 카드 한 장을 인쇄하세요. 0부터 10 또는 20까지의 카드 세트에 숫자를 표시하고 A4나 미국 레터 크기의 PDF로 저장할 수도 있습니다.",
       },
       ms: {
         name: "Bingkai Sepuluh untuk Dicetak",
@@ -415583,19 +415583,19 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "Cetak bingkai sepuluh kosong, kartu titik untuk satu bilangan, atau set lengkap dari 0 sampai 10 atau 20. Tambahkan label angka dan simpan sebagai PDF di kertas A4 atau US Letter.",
       },
       it: {
-        name: "Quadri del dieci da stampare",
+        name: "Ten frame da stampare",
         description:
-          "Stampa quadri del dieci vuoti, una carta con punti o una serie da 0 a 10 o 20. Aggiungi i numeri e salva in PDF su A4 o US Letter.",
+          "Stampa griglie vuote, una carta grande con i pallini o la serie completa da 0 a 10 o a 20. Aggiungi i numeri e salva un PDF in formato A4 o Letter.",
       },
       ja: {
-        name: "印刷できるテンフレーム",
+        name: "10のわく（テンフレーム）印刷用カード",
         description:
-          "空のテンフレーム、1つの数の点カード、0〜10または0〜20の全種類のカードを印刷。数字ラベルを付け、A4またはUSレターでPDFに保存できます。",
+          "空の10のわくや大きなドットカードを印刷。0〜10または0〜20のカード一式も作れます。数字の表示を選び、A4・レターサイズのPDFに保存できます。",
       },
       ko: {
-        name: "인쇄용 십 칸 틀",
+        name: "인쇄용 열 칸 틀과 점 카드",
         description:
-          "빈 십 칸 틀, 한 수의 점 카드 또는 0부터 10이나 20까지의 전체 세트를 인쇄하세요. 숫자 라벨을 추가하고 A4 또는 US Letter 크기의 PDF로 저장할 수 있습니다.",
+          "빈 열 칸 틀이나 큰 점 카드 한 장을 인쇄하세요. 0부터 10 또는 20까지의 카드 세트에 숫자를 표시하고 A4나 미국 레터 크기의 PDF로 저장할 수도 있습니다.",
       },
       ms: {
         name: "Bingkai Sepuluh untuk Dicetak",

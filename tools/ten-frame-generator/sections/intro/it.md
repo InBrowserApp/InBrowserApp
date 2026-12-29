@@ -1,15 +1,15 @@
-## Come usare il quadro del dieci
+## Come si usa la ten frame?
 
-Un quadro del dieci ha due righe di cinque caselle. Metti un gettone per casella, riempiendo prima la riga superiore. Con sette gettoni i bambini vedono un gruppo di cinque e altri due. Quante caselle restano vuote? I tre spazi mostrano `7 + 3 = 10`.
+La griglia ha due righe di cinque caselle. Metti un gettone per casella, completando prima la riga in alto. Con sette gettoni si vedono cinque sopra e due sotto. Chiedi quante caselle restano vuote. Le tre caselle libere aiutano a scoprire gli amici del 10, come in `7 + 3 = 10`.
 
-## Quadri vuoti o carte con punti?
+## Griglie vuote o carte con i pallini?
 
-Usa i quadri vuoti con monete o bottoni, oppure inseriscili in una busta trasparente e scrivi con pennarelli cancellabili. Scegli un numero per un esempio più grande o stampa la serie completa e ritaglia lungo le linee tratteggiate. La serie include lo zero, rappresentato da un quadro vuoto. Mostra i numeri per distinguere la carta dello zero da un modello vuoto.
+Usa monete o bottoni sulle griglie vuote oppure infila il foglio in una busta trasparente e disegna con un pennarello cancellabile. Scegli un numero per una carta grande o stampa la serie completa e ritaglia lungo le linee tratteggiate. Anche lo zero ha una carta, senza pallini. Mostra i numeri per distinguerla da una griglia vuota.
 
-Per un gioco di riconoscimento, nascondi i numeri e mostra una carta brevemente. Chiedi: «Quanti ne hai visti?» e «Come li hai riconosciuti?» Si può riconoscere il nove come uno in meno di dieci.
+Nascondi i numeri e mostra una carta per un istante. Chiedi «Quanti pallini hai visto? Come hai fatto a capirlo?». Si può riconoscere il nove perché manca un pallino per arrivare a dieci.
 
 ## Rappresentare i numeri da 11 a 20
 
-Con due quadri si riempiono le prime dieci caselle prima di passare al secondo. Per 14, un quadro pieno e altri quattro punti mostrano `14 = 10 + 4`. Restano sei spazi vuoti. Segna 14 su una [linea dei numeri](../number-line-generator/) o cercalo nella [tabella dei numeri fino a 100](../printable-hundreds-chart/).
+Nella ten frame doppia si completa la prima griglia prima di iniziare la seconda. Una griglia piena e altri quattro pallini mostrano `14 = 10 + 4`. Restano sei caselle libere. Segna il 14 sulla [linea dei numeri](../number-line-generator/) o cercalo nella [tabella del 100](../printable-hundreds-chart/).
 
-Nella finestra di stampa scegli lo stesso formato carta dell’anteprima. Salva in PDF per conservare una copia riutilizzabile. La stampa della serie completa comprende tutte le pagine, anche quando l’anteprima ne mostra una sola.
+Seleziona lo stesso formato di carta dell’anteprima. Salva un PDF per riutilizzare il materiale. La serie completa include tutte le pagine anche se ne visualizzi solo una.
