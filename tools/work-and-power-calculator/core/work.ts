@@ -1,7 +1,7 @@
 import { parseDecimalText } from "@workspace/localized-number"
 import { Decimal } from "decimal.js"
 
-const toRadians = Decimal.acos(-1).div(180)
+const pi = Decimal.acos(-1)
 
 export const units = {
   force: { N: 1, kN: 1000, lbf: 4.4482216152605 },
@@ -80,7 +80,7 @@ export function calculate(
   const { force, distance, angle, time } = values
   if (!force || !distance || !angle || errors.time) return { errors }
   // A complementary angle preserves the sign near 90° and makes the perpendicular case exact.
-  const radians = new Decimal(90).minus(angle).times(toRadians)
+  const radians = new Decimal(90).minus(angle).times(pi).div(180)
   const component = force.times(radians.sin())
   const work = component.times(distance)
   const result = { work, power: time && work.div(time), component }

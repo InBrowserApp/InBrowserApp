@@ -36,6 +36,8 @@ test("converts pound-force, feet, minutes and localized decimals", () => {
 })
 
 test("rounds the decimal once before formatting and selecting notation", () => {
+  expect(format(solve("60", "9.99999999", "1").work, "en")).toBe("5")
+  expect(format(solve("120", "9.99999999", "1").work, "en")).toBe("-5")
   expect(format(solve("0", "1.23456789499999999", "1").work, "en")).toBe(
     "1.23456789"
   )
