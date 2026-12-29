@@ -193,7 +193,7 @@ export default function FrictionCalculator({
                   ? defaults
                   : { ...defaults, [target]: inputUnits[target] }
               )
-              output.current?.focus()
+              requestAnimationFrame(() => output.current?.focus())
             }}
           >
             <BookOpen />

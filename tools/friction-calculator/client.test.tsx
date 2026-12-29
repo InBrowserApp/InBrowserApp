@@ -1,5 +1,11 @@
 import { afterEach, expect, it, vi } from "vitest"
-import { cleanup, fireEvent, render, screen } from "@testing-library/react"
+import {
+  cleanup,
+  fireEvent,
+  render,
+  screen,
+  waitFor,
+} from "@testing-library/react"
 import FrictionCalculator from "./client"
 import he from "./messages/he.json"
 import m from "./messages/en.json"
@@ -16,8 +22,14 @@ it("changes the result unit, copies the force and clears all drafts", async () =
   render(<FrictionCalculator messages={m} lang="en" />)
   expect(button(m.copy).disabled).toBe(true)
   change("Unit for Kinetic friction", "kN")
+  const output = screen.getByRole("status")
+  let focusedValue = ""
+  output.addEventListener("focus", () => {
+    focusedValue = output.textContent ?? ""
+  })
   fireEvent.click(button(m.example))
-  expect(document.activeElement).toBe(screen.getByRole("status"))
+  await waitFor(() => expect(focusedValue).toBe("0.03 kN"))
+  expect(document.activeElement).toBe(output)
   screen.getByText("0.03")
   fireEvent.click(button(m.copy))
   await screen.findByText(m.copied)
