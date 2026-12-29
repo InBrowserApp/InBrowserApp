@@ -6,8 +6,8 @@ Teile die Dicke durch 1000 und dann durch λ. Das ergibt den Wärmedurchlasswide
 
 ## Was bringen 50 mm mehr Dämmung?
 
-100 mm (λ = 0,040 W/(m·K)) → R = 2,5 m²·K/W  
-200 mm (λ = 1,0 W/(m·K)) → R = 0,2 m²·K/W
+- 100 mm (λ = 0,040 W/(m·K)) → R = 2,5 m²·K/W
+- 200 mm (λ = 1,0 W/(m·K)) → R = 0,2 m²·K/W
 
 Inklusive beider Oberflächen ergibt sich ein Gesamtwiderstand von **2,87 m²·K/W** und damit **U ≈ 0,34843 W/(m²·K)**. Erhöhst du nur die Dämmstärke auf 150 mm, steigt der Widerstand auf 4,12 m²·K/W und U sinkt auf rund 0,243 W/(m²·K).
 

@@ -6,8 +6,8 @@ Divida a espessura por 1000 para obter a medida em metros e depois por λ para c
 
 ## O que muda com mais 50 mm de isolamento?
 
-100 mm (λ = 0,040 W/(m·K)) → R = 2,5 m²·K/W  
-200 mm (λ = 1,0 W/(m·K)) → R = 0,2 m²·K/W
+- 100 mm (λ = 0,040 W/(m·K)) → R = 2,5 m²·K/W
+- 200 mm (λ = 1,0 W/(m·K)) → R = 0,2 m²·K/W
 
 Com as duas superfícies, a resistência total é de **2,87 m²·K/W** e **U ≈ 0,34843 W/(m²·K)**. Ao aumentar apenas a camada isolante para 150 mm, a resistência sobe para 4,12 m²·K/W e U cai para cerca de 0,243 W/(m²·K).
 

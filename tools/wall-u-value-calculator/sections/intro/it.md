@@ -6,8 +6,8 @@ Dividi lo spessore per 1000 per convertirlo in metri, poi per λ per ottenere la
 
 ## Cosa cambia con 50 mm di isolante in più?
 
-100 mm (λ = 0,040 W/(m·K)) → R = 2,5 m²·K/W  
-200 mm (λ = 1,0 W/(m·K)) → R = 0,2 m²·K/W
+- 100 mm (λ = 0,040 W/(m·K)) → R = 2,5 m²·K/W
+- 200 mm (λ = 1,0 W/(m·K)) → R = 0,2 m²·K/W
 
 Con le due superfici si ottengono **2,87 m²·K/W** e **U ≈ 0,34843 W/(m²·K)**. Portando solo l’isolante a 150 mm, la resistenza sale a 4,12 m²·K/W e U scende a circa 0,243 W/(m²·K).
 

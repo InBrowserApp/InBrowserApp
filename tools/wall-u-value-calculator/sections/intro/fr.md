@@ -6,8 +6,8 @@ Divisez l’épaisseur par 1000 pour obtenir des mètres, puis par λ pour trouv
 
 ## Quel est l’effet de 50 mm d’isolant supplémentaires ?
 
-100 mm (λ = 0,040 W/(m·K)) → R = 2,5 m²·K/W  
-200 mm (λ = 1,0 W/(m·K)) → R = 0,2 m²·K/W
+- 100 mm (λ = 0,040 W/(m·K)) → R = 2,5 m²·K/W
+- 200 mm (λ = 1,0 W/(m·K)) → R = 0,2 m²·K/W
 
 Avec les deux surfaces, la résistance atteint **2,87 m²·K/W**, soit **U ≈ 0,34843 W/(m²·K)**. En portant uniquement l’épaisseur de l’isolant à 150 mm, la résistance passe à 4,12 m²·K/W et U descend à environ 0,243 W/(m²·K).
 

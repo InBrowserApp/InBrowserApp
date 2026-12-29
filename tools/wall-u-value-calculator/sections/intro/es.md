@@ -6,8 +6,8 @@ Divide el espesor entre 1000 para pasarlo a metros y luego entre λ para obtener
 
 ## ¿Qué cambia al añadir 50 mm de aislamiento?
 
-100 mm (λ = 0,040 W/(m·K)) → R = 2,5 m²·K/W  
-200 mm (λ = 1,0 W/(m·K)) → R = 0,2 m²·K/W
+- 100 mm (λ = 0,040 W/(m·K)) → R = 2,5 m²·K/W
+- 200 mm (λ = 1,0 W/(m·K)) → R = 0,2 m²·K/W
 
 Con ambas superficies, la resistencia total es **2,87 m²·K/W** y **U ≈ 0,34843 W/(m²·K)**. Si solo aumentas el aislamiento a 150 mm, la resistencia sube a 4,12 m²·K/W y U baja a unos 0,243 W/(m²·K).
 
