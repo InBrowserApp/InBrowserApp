@@ -10,7 +10,7 @@ Søk etter tittel, velg en samtale og kopier Markdown eller lagre én **.md**-fi
 
 En samtale kalt «Hageplan» begynner med `# Hageplan`. Meldingene dine og svarene fra Claude vises under egne overskrifter i eksportrekkefølge. Lister, linjeskift og kodeblokker i meldingsteksten bevares. Flere versjoner av et svar kan vises sammen; konvertereren gjenskaper ikke en valgt gren.
 
-Tekstblokker prioriteres foran det eldre feltet med ren tekst, slik at svar ikke gjentas. Samtaler uten lesbare meldinger hoppes over. Behold originaleksporten hvis du trenger vedlegg, bilder, verktøyaktivitet eller andre data utenfor tekstutskriften.
+Tekstblokker prioriteres foran det eldre feltet med ren tekst, slik at svar ikke gjentas. Samtaler uten lesbare meldinger hoppes over. Ta vare på filene du lastet opp til Claude. Originalfilene følger verken med i eksporten eller i Markdown-notatene.
 
 ## Personvern og filgrenser
 

@@ -10,7 +10,7 @@ Cari berdasarkan judul, pilih percakapan, lalu salin Markdown atau simpan satu b
 
 Percakapan bernama “Garden plan” dimulai dengan `# Garden plan`. Pesan Anda dan jawaban Claude muncul di bawah judul terpisah sesuai urutan dalam ekspor. Daftar, pergantian baris, dan blok kode berpagar dalam pesan dipertahankan. Jika ekspor berisi beberapa versi jawaban, versi tersebut dapat muncul bersama. Konverter tidak menyusun ulang cabang yang dipilih.
 
-Blok teks diprioritaskan daripada bidang teks biasa lama agar jawaban tidak berulang. Percakapan tanpa pesan yang terbaca dilewati. Simpan ekspor asli jika Anda memerlukan lampiran, gambar, aktivitas alat, atau data lain di luar transkrip teks.
+Blok teks diprioritaskan daripada bidang teks biasa lama agar jawaban tidak berulang. Percakapan tanpa pesan yang terbaca dilewati. Simpan salinan terpisah dari file yang Anda unggah ke Claude. File asli tidak disertakan dalam ekspor data maupun catatan Markdown.
 
 ## Privasi dan batas berkas
 

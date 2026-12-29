@@ -10,7 +10,7 @@ Tìm theo tiêu đề, chọn cuộc trò chuyện rồi sao chép Markdown ho�
 
 Cuộc trò chuyện tên “Garden plan” bắt đầu bằng `# Garden plan`. Tin nhắn của bạn và câu trả lời của Claude nằm dưới các tiêu đề riêng theo thứ tự lưu trong bản xuất. Danh sách, ngắt dòng và khối mã có dấu phân cách trong tin nhắn được giữ nguyên. Nếu bản xuất chứa nhiều phiên bản câu trả lời, chúng có thể xuất hiện cùng nhau. Công cụ không dựng lại nhánh đã chọn.
 
-Khối văn bản được ưu tiên hơn trường văn bản thuần cũ để tránh lặp câu trả lời. Các cuộc trò chuyện không có tin nhắn đọc được sẽ bị bỏ qua. Hãy giữ bản xuất gốc nếu cần tệp đính kèm, hình ảnh, hoạt động công cụ hoặc dữ liệu khác ngoài bản ghi văn bản.
+Khối văn bản được ưu tiên hơn trường văn bản thuần cũ để tránh lặp câu trả lời. Các cuộc trò chuyện không có tin nhắn đọc được sẽ bị bỏ qua. Hãy lưu riêng các tệp bạn đã tải lên Claude. Cả bản xuất dữ liệu lẫn ghi chú Markdown đều không chứa các tệp gốc này.
 
 ## Quyền riêng tư và giới hạn tệp
 

@@ -10,7 +10,7 @@ Recherchez un titre, choisissez une conversation et copiez son Markdown ou enreg
 
 Une conversation intitulée « Plan du jardin » commence par `# Plan du jardin`. Vos messages et les réponses de Claude apparaissent sous des titres distincts, dans l’ordre de l’export. Les listes, sauts de ligne et blocs de code du texte sont conservés. Plusieurs versions d’une réponse peuvent apparaître ensemble ; le convertisseur ne reconstitue pas une branche sélectionnée.
 
-Les blocs de texte priment sur l’ancien champ de texte brut pour éviter les doublons. Les conversations sans messages lisibles sont ignorées. Conservez l’export original si vous avez besoin des pièces jointes, images, activités des outils ou autres données hors transcription.
+Les blocs de texte priment sur l’ancien champ de texte brut pour éviter les doublons. Les conversations sans messages lisibles sont ignorées. Conservez à part les fichiers que vous avez envoyés à Claude. Les originaux ne figurent ni dans l’export ni dans les notes Markdown.
 
 ## Confidentialité et limites des fichiers
 

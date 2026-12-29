@@ -10,7 +10,7 @@ Sök på titel, välj en konversation och kopiera dess Markdown eller spara en *
 
 En konversation med namnet ”Trädgårdsplan” börjar med `# Trädgårdsplan`. Dina meddelanden och Claudes svar visas under separata rubriker i exportens ordning. Listor, radbrytningar och kodblock i meddelandetexten bevaras. Flera versioner av ett svar kan visas tillsammans; konverteraren återskapar inte en vald gren.
 
-Textblock prioriteras framför det äldre fältet med ren text så att svar inte upprepas. Konversationer utan läsbara meddelanden hoppas över. Behåll originalexporten om du behöver bilagor, bilder, verktygsaktivitet eller andra data utanför texttranskriptet.
+Textblock prioriteras framför det äldre fältet med ren text så att svar inte upprepas. Konversationer utan läsbara meddelanden hoppas över. Spara filerna som du laddade upp till Claude separat. Originalfilerna ingår varken i exporten eller i Markdown-anteckningarna.
 
 ## Integritet och filgränser
 

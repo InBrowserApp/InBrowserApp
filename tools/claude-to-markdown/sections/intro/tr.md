@@ -10,7 +10,7 @@ Başlığa göre arayın, bir konuşma seçin ve Markdown metnini kopyalayın ve
 
 “Bahçe planı” adlı bir konuşma `# Bahçe planı` ile başlar. Mesajlarınız ve Claude'un yanıtları, dışa aktarımda saklandıkları sırayla ayrı başlıklar altında görünür. Mesaj metnindeki listeler, satır sonları ve sınırlandırılmış kod blokları korunur. Dışa aktarım bir yanıtın birden fazla sürümünü içeriyorsa bunlar birlikte görünebilir. Dönüştürücü seçili bir dalı yeniden oluşturmaz.
 
-Aynı yanıtın tekrarlanmaması için metin blokları eski düz metin alanına göre önceliklidir. Okunabilir mesaj içermeyen konuşmalar atlanır. Eklere, görsellere, araç etkinliğine veya metin dökümü dışındaki verilere ihtiyacınız varsa orijinal dışa aktarımı saklayın.
+Aynı yanıtın tekrarlanmaması için metin blokları eski düz metin alanına göre önceliklidir. Okunabilir mesaj içermeyen konuşmalar atlanır. Claude’a yüklediğiniz dosyaları ayrıca saklayın. Dosyaların asılları ne dışa aktarılan verilerde ne de Markdown notlarında yer alır.
 
 ## Gizlilik ve dosya sınırları
 

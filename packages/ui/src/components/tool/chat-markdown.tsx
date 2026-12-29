@@ -45,16 +45,16 @@ type Messages = {
 const action = "h-auto min-h-10 max-w-full whitespace-normal"
 const bar = "flex flex-wrap items-center justify-between gap-2"
 function Preview({ file, m }: { file: File; m: Messages }) {
-  const [text, setText] = useState("")
-  const [error, setError] = useState(false)
+  const [preview, setPreview] = useState<string | null>("")
+  const text = preview ?? ""
   useEffect(() => {
     let active = true
     file.text().then(
       (t) => {
-        if (active) setText(t)
+        if (active) setPreview(t)
       },
       () => {
-        if (active) setError(true)
+        if (active) setPreview(null)
       }
     )
     return () => {
@@ -83,7 +83,7 @@ function Preview({ file, m }: { file: File; m: Messages }) {
           </Button>
         </div>
       </div>
-      {error ? (
+      {preview === null ? (
         <p role="alert" className="text-destructive">
           {m.invalid}
         </p>

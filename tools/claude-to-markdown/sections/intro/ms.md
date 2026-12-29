@@ -10,7 +10,7 @@ Cari tajuk, pilih perbualan dan salin Markdown atau simpan satu fail **.md**. ZI
 
 Perbualan bernama “Pelan taman” bermula dengan `# Pelan taman`. Mesej anda dan jawapan Claude muncul di bawah tajuk berasingan mengikut urutan dalam eksport. Senarai, pemisah baris dan blok kod berpagar dalam teks mesej dikekalkan. Jika eksport mengandungi beberapa versi jawapan, semuanya mungkin muncul bersama. Penukar tidak membina semula cabang yang dipilih.
 
-Blok teks diutamakan berbanding medan teks biasa yang lama supaya jawapan tidak berulang. Perbualan tanpa mesej yang boleh dibaca dilangkau. Simpan eksport asal jika anda memerlukan lampiran, imej, aktiviti alat atau data lain di luar transkrip teks.
+Blok teks diutamakan berbanding medan teks biasa yang lama supaya jawapan tidak berulang. Perbualan tanpa mesej yang boleh dibaca dilangkau. Simpan salinan berasingan bagi fail yang anda muat naik ke Claude. Fail asal tidak disertakan dalam eksport data atau nota Markdown.
 
 ## Privasi dan had fail
 

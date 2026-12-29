@@ -10,7 +10,7 @@ Search by conversation title and select a match. Copy the Markdown into a note, 
 
 A chat named **Trip plan** becomes a note headed `# Trip plan`. Your question appears under `## You` and the answer under `## Claude`. Each filename starts with a number so two chats with the same name stay separate. Line breaks, lists and fenced code blocks remain in the text.
 
-Messages follow the order in `chat_messages`. The converter uses text blocks from `content` or the older `text` field, without repeating both. It does not reconstruct branches. Attachments, thinking blocks and tool calls are excluded. Conversations without readable messages are skipped.
+Messages follow the order in `chat_messages`. The converter uses text blocks from `content` or the older `text` field, without repeating both. It does not reconstruct branches. Attachments, thinking blocks and tool calls are excluded. Conversations without readable messages are skipped. Keep separate copies of the files you uploaded to Claude. Neither the data export nor the Markdown notes include those originals.
 
 ## Privacy and file limits
 

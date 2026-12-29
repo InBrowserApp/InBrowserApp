@@ -10,7 +10,7 @@ Suche nach einem Titel, wähle eine Konversation und kopiere ihr Markdown oder s
 
 Eine Konversation namens „Gartenplan“ beginnt mit `# Gartenplan`. Deine Nachrichten und Claudes Antworten stehen unter eigenen Überschriften in der Reihenfolge des Exports. Listen, Zeilenumbrüche und Codeblöcke im Nachrichtentext bleiben erhalten. Mehrere Versionen einer Antwort können zusammen erscheinen; ein ausgewählter Zweig wird nicht rekonstruiert.
 
-Textblöcke haben Vorrang vor dem älteren Klartextfeld, damit Antworten nicht doppelt erscheinen. Konversationen ohne lesbare Nachrichten werden übersprungen. Bewahre den Originalexport auf, wenn du Anhänge, Bilder, Tool-Aktivitäten oder andere Daten außerhalb des Texttranskripts benötigst.
+Textblöcke haben Vorrang vor dem älteren Klartextfeld, damit Antworten nicht doppelt erscheinen. Konversationen ohne lesbare Nachrichten werden übersprungen. Bewahre die hochgeladenen Originaldateien separat auf. Sie sind weder im Claude-Export noch in den Markdown-Notizen enthalten.
 
 ## Datenschutz und Dateigrenzen
 

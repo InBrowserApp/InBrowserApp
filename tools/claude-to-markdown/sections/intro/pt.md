@@ -10,7 +10,7 @@ Pesquise por título, selecione uma conversa e copie o Markdown ou salve um arqu
 
 Uma conversa chamada “Plano do jardim” começa com `# Plano do jardim`. Suas mensagens e as respostas do Claude aparecem sob títulos separados, na ordem da exportação. Listas, quebras de linha e blocos de código no texto são preservados. Se houver várias versões de uma resposta, elas podem aparecer juntas; o conversor não reconstrói um ramo selecionado.
 
-Blocos de texto têm prioridade sobre o campo antigo de texto simples para evitar respostas duplicadas. Conversas sem mensagens legíveis são ignoradas. Guarde a exportação original se precisar de anexos, imagens, atividades de ferramentas ou outros dados fora da transcrição.
+Blocos de texto têm prioridade sobre o campo antigo de texto simples para evitar respostas duplicadas. Conversas sem mensagens legíveis são ignoradas. Guarde uma cópia separada dos arquivos enviados ao Claude. Nem a exportação nem as notas em Markdown incluem os arquivos originais.
 
 ## Privacidade e limites de arquivos
 

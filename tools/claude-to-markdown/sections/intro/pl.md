@@ -10,7 +10,7 @@ Wyszukaj tytuł, wybierz rozmowę i skopiuj jej Markdown lub zapisz pojedynczy p
 
 Rozmowa o nazwie „Plan ogrodu” zaczyna się od `# Plan ogrodu`. Twoje wiadomości i odpowiedzi Claude pojawiają się pod osobnymi nagłówkami w kolejności zapisanej w eksporcie. Listy, podziały wierszy i wydzielone bloki kodu w wiadomościach są zachowywane. Jeśli eksport zawiera kilka wersji odpowiedzi, mogą pojawić się razem. Konwerter nie odtwarza wybranej gałęzi.
 
-Bloki tekstu mają pierwszeństwo przed starszym polem zwykłego tekstu, aby odpowiedź się nie powtarzała. Rozmowy bez czytelnych wiadomości są pomijane. Zachowaj oryginalny eksport, jeśli potrzebujesz załączników, obrazów, działań narzędzi lub innych danych poza transkrypcją tekstową.
+Bloki tekstu mają pierwszeństwo przed starszym polem zwykłego tekstu, aby odpowiedź się nie powtarzała. Rozmowy bez czytelnych wiadomości są pomijane. Zachowaj osobne kopie plików przesłanych do Claude. Oryginałów nie ma ani w wyeksportowanych danych, ani w notatkach Markdown.
 
 ## Prywatność i limity plików
 

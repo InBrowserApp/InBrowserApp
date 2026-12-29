@@ -10,7 +10,7 @@ Cerca per titolo, seleziona una conversazione e copia il Markdown o salva un fil
 
 Una conversazione chiamata «Piano del giardino» inizia con `# Piano del giardino`. I tuoi messaggi e le risposte di Claude compaiono sotto titoli separati, nell’ordine dell’esportazione. Elenchi, interruzioni di riga e blocchi di codice nel testo vengono conservati. Più versioni di una risposta possono apparire insieme; il convertitore non ricostruisce un ramo selezionato.
 
-I blocchi di testo hanno priorità sul vecchio campo di testo semplice per evitare duplicati. Le conversazioni senza messaggi leggibili vengono saltate. Conserva l’esportazione originale se servono allegati, immagini, attività degli strumenti o altri dati esterni alla trascrizione.
+I blocchi di testo hanno priorità sul vecchio campo di testo semplice per evitare duplicati. Le conversazioni senza messaggi leggibili vengono saltate. Conserva a parte i file originali che hai caricato su Claude. Non sono inclusi né nell’esportazione né nelle note Markdown.
 
 ## Privacy e limiti dei file
 

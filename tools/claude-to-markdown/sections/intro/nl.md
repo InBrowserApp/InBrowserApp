@@ -10,7 +10,7 @@ Zoek op titel, selecteer een gesprek en kopieer de Markdown of sla één **.md**
 
 Een gesprek met de naam ‘Tuinplan’ begint met `# Tuinplan`. Je berichten en de antwoorden van Claude staan onder aparte koppen in de volgorde van de export. Lijsten, regeleinden en codeblokken in de berichttekst blijven behouden. Meerdere versies van een antwoord kunnen samen verschijnen; de omzetter reconstrueert geen geselecteerde tak.
 
-Tekstblokken krijgen voorrang op het oudere veld met platte tekst, zodat een antwoord niet wordt herhaald. Gesprekken zonder leesbare berichten worden overgeslagen. Bewaar de oorspronkelijke export als je bijlagen, afbeeldingen, toolactiviteit of andere gegevens buiten het teksttranscript nodig hebt.
+Tekstblokken krijgen voorrang op het oudere veld met platte tekst, zodat een antwoord niet wordt herhaald. Gesprekken zonder leesbare berichten worden overgeslagen. Bewaar de bestanden die je naar Claude hebt geüpload apart. De originele bestanden ontbreken zowel in de export als in de Markdown-notities.
 
 ## Privacy en bestandslimieten
 
