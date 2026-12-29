@@ -52,7 +52,9 @@ export default function Client({ lang, messages: m }: Props) {
   function open(files: File[]) {
     const name =
       files[0]!.name +
-      (files.length > 1 ? " (+" + (files.length - 1) + ")" : "")
+      (files.length > 1
+        ? " (+" + (files.length - 1).toLocaleString(lang) + ")"
+        : "")
     setState({ name, data: "loading" })
     run(
       files,
@@ -156,6 +158,8 @@ function Results({ data, lang, messages: m }: Props & { data: Report }) {
       <div className="flex flex-wrap items-center gap-2">
         <Input
           type="search"
+          autoComplete="off"
+          spellCheck={false}
           dir="auto"
           className="min-h-10 min-w-0 flex-[1_1_14rem] md:text-base"
           aria-label={m.search}

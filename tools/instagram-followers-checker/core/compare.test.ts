@@ -109,3 +109,18 @@ it("checks both declared and actual sizes and bounds record count", async () => 
     spy.mockRestore()
   }
 })
+
+it("returns only the comparison or a readable failure code from the worker", async () => {
+  const postMessage = vi.fn()
+  const worker = { postMessage, onmessage: vi.fn() }
+  vi.stubGlobal("self", worker)
+  try {
+    await import("../worker")
+    await worker.onmessage({ data: [part, following, followers] })
+    expect(postMessage).toHaveBeenCalledWith(expected)
+    await worker.onmessage({ data: [new File(["{"], "followers.json")] })
+    expect(postMessage).toHaveBeenLastCalledWith("invalid")
+  } finally {
+    vi.unstubAllGlobals()
+  }
+})
