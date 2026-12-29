@@ -36,13 +36,14 @@ export default function WhatsAppChatToCsv({
     run(
       { file, order: choice ?? preferredDateOrder(lang) },
       (res) => {
-        setOrder("ambiguous" in res && res.ambiguous ? res.order : undefined)
+        setOrder("order" in res ? res.order : undefined)
         setResult(res)
       },
       () => setResult({ error: "readError" })
     )
   }
   function sample() {
+    button.current?.focus()
     open(
       new File(
         [

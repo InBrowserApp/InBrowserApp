@@ -13,7 +13,7 @@ Date,Time,Sender,Message
 2026-05-14,09:30,Alex,Hi!
 ```
 
-Les heures restent dans le fuseau local de l’export. Si une date comme `04/05/2026` est ambiguë, choisissez avant le téléchargement l’ordre utilisé par le téléphone d’origine. Comparez les premières lignes à la discussion.
+Le CSV conserve l’heure locale du fichier exporté. Le choix du format de date ne s’affiche que si les dates du fichier ne permettent pas de déterminer l’ordre du jour et du mois. Par exemple, `04/05/2026` peut désigner le 4 mai ou le 5 avril. Dans ce cas, choisissez le format du téléphone avant de télécharger le CSV. Comparez les premières lignes à la discussion d’origine.
 
 Les sauts de ligne d’un message restent dans une cellule. Pour une notification système sans expéditeur, cette cellule est vide. Une apostrophe est ajoutée au début du texte susceptible de déclencher une formule. Utilisez l’[éditeur CSV](../csv-editor/) pour vérifier les lignes ou [masquer des colonnes](../csv-column-redactor/) avant le partage.
 

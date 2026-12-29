@@ -13,7 +13,7 @@ Date,Time,Sender,Message
 2026-05-14,09:30,Alex,Hi!
 ```
 
-Godziny pozostają w lokalnym czasie eksportu. Jeśli data taka jak `04/05/2026` jest niejednoznaczna, przed pobraniem wybierz kolejność używaną w pierwotnym telefonie. Porównaj pierwsze wiersze z czatem.
+Godziny są podawane według czasu lokalnego zapisanego w pliku. Opcja wyboru kolejności dnia i miesiąca pojawia się tylko wtedy, gdy nie da się jej ustalić na podstawie dat w pliku. Na przykład `04/05/2026` może oznaczać 4 maja lub 5 kwietnia. W takim przypadku przed pobraniem wybierz format używany w telefonie. Porównaj pierwsze wiersze z oryginalnym czatem.
 
 Podziały wierszy w wiadomości pozostają w jednej komórce. Komunikaty systemowe bez nadawcy pozostawiają tę komórkę pustą. Tekst, który mógłby uruchomić formułę arkusza, otrzymuje na początku apostrof. Użyj [edytora CSV](../csv-editor/), aby sprawdzić wiersze lub [ukryć kolumny](../csv-column-redactor/) przed udostępnieniem.
 

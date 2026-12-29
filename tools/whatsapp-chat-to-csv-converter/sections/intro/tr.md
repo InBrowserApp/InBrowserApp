@@ -13,7 +13,7 @@ Date,Time,Sender,Message
 2026-05-14,09:30,Alex,Hi!
 ```
 
-Saatler dışa aktarımın yerel saatinde kalır. `04/05/2026` gibi bir tarih belirsizse indirmeden önce asıl telefonun tarih sırasını seçin. İlk satırları sohbetle karşılaştırın.
+Saatler, dışa aktarılan dosyadaki yerel saate göre gösterilir. Tarih sırası seçeneği yalnızca dosyadaki tarihlerden günün mü yoksa ayın mı önce geldiği anlaşılamadığında görünür. Örneğin `04/05/2026`, 4 Mayıs veya 5 Nisan anlamına gelebilir. Bu durumda CSV’yi indirmeden önce telefonda kullanılan biçimi seçin. İlk birkaç satırı asıl sohbetle karşılaştırın.
 
 Mesaj içindeki satır sonları tek hücrede kalır. Göndereni olmayan sistem bildirimlerinde ilgili hücre boş kalır. Elektronik tablo formülü başlatabilecek metnin başına kesme işareti eklenir. Paylaşmadan önce satırları incelemek için [CSV düzenleyiciyi](../csv-editor/) kullanın veya [sütunları gizleyin](../csv-column-redactor/).
 

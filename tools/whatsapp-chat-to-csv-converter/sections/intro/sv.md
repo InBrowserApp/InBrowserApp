@@ -13,7 +13,7 @@ Date,Time,Sender,Message
 2026-05-14,09:30,Alex,Hi!
 ```
 
-Tiderna behåller exportens lokala tid. Om ett datum som `04/05/2026` är tvetydigt, välj datumordningen från den ursprungliga telefonen före nedladdning. Jämför de första raderna med chatten.
+Klockslagen följer den lokala tiden i exportfilen. Valet av datumformat visas bara om det inte framgår av datumen i filen om dagen eller månaden står först. Till exempel kan `04/05/2026` betyda 4 maj eller 5 april. Välj i så fall det format som användes på telefonen innan du laddar ner CSV-filen. Jämför de första raderna med den ursprungliga chatten.
 
 Radbrytningar i ett meddelande stannar i en cell. Systemmeddelanden utan avsändare lämnar den cellen tom. Text som kan starta en kalkylbladsformel får en inledande apostrof. Använd [CSV-redigeraren](../csv-editor/) för att granska raderna eller [maskera kolumner](../csv-column-redactor/) innan du delar.
 

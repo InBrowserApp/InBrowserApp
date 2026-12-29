@@ -13,7 +13,7 @@ Date,Time,Sender,Message
 2026-05-14,09:30,Alex,Hi!
 ```
 
-Die Uhrzeiten bleiben in der lokalen Zeit des Exports. Wenn ein Datum wie `04/05/2026` mehrdeutig ist, wähle vor dem Download die Datumsreihenfolge des ursprünglichen Telefons. Vergleiche die ersten Zeilen mit dem Chat.
+Die Ortszeit aus dem Export bleibt erhalten. Die Auswahl für das Datumsformat erscheint nur, wenn die Reihenfolge von Tag und Monat aus dem Export nicht eindeutig hervorgeht. So kann `04/05/2026` den 4. Mai oder den 5. April meinen. Wähle in diesem Fall vor dem Download das Format des Telefons und vergleiche die ersten Zeilen mit dem ursprünglichen Chat.
 
 Zeilenumbrüche innerhalb einer Nachricht bleiben in einer Zelle. Bei Systemmeldungen ohne Absender bleibt die Absenderzelle leer. Text, der eine Tabellenformel auslösen könnte, erhält ein führendes Apostroph. Mit dem [CSV-Editor](../csv-editor/) kannst du die Zeilen prüfen oder vor dem Teilen [Spalten schwärzen](../csv-column-redactor/).
 

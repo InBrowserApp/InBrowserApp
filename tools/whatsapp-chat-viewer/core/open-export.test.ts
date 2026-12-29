@@ -60,6 +60,29 @@ describe("openExport", () => {
     })
   })
 
+  it.each([
+    ["Conversación con Ana.zip", "chat/Conversación con Ana.TXT"],
+    ["export.zip", "WhatsApp Chat with Alex.txt"],
+  ])(
+    "prefers the Android transcript in %s over a timestamped attachment",
+    async (name, path) => {
+      const file = await zip(
+        {
+          "export.txt": "read me",
+          "DOC-20260323-WA0001.txt": transcript.replace("Hello!", "note"),
+          [path]: transcript + "\nsecond line",
+        },
+        name
+      )
+      await expect(openExport(file, "dayFirst")).resolves.toMatchObject({
+        messages: [{ text: "Hello!\nsecond line" }],
+      })
+      await expect(
+        openExport(file, "dayFirst", transcript.length)
+      ).rejects.toThrow(RangeError)
+    }
+  )
+
   it("distinguishes missing and unrecognized transcripts in ZIP files", async () => {
     await expect(
       openExport(await zip({ "image.jpg": "" }), "dayFirst")

@@ -13,12 +13,12 @@ Date,Time,Sender,Message
 2026-05-14,09:30,Alex,Hi!
 ```
 
-Klokkeslettene beholder eksportens lokale tid. Hvis en dato som `04/05/2026` er tvetydig, velger du datorekkefølgen på den opprinnelige telefonen før nedlasting. Sammenlign de første radene med chatten.
+Klokkeslettene følger lokal tid i eksportfilen. Valget for datorekkefølge vises bare hvis det er uklart om dagen eller måneden kommer først i filen. For eksempel kan `04/05/2026` bety 4. mai eller 5. april. Velg i så fall formatet som ble brukt på telefonen før du laster ned CSV-filen. Sammenlign de første radene med den opprinnelige chatten.
 
 Linjeskift i en melding blir i én celle. Systemmeldinger uten avsender lar den cellen stå tom. Tekst som kan starte en regnearkformel, får en apostrof foran. Bruk [CSV-redigeringen](../csv-editor/) til å kontrollere radene eller [sladde kolonner](../csv-column-redactor/) før du deler.
 
 ## Hvilke filer kan jeg konvertere?
 
-Behandle én eksportert samtale om gangen. En ZIP-fil kan inneholde medier, men konvertereren leser bare chatteksten. Henvisninger til vedlegg forblir tekst. Den kan ikke åpne krypterte sikkerhetskopier eller gjenopprette slettede meldinger. Uvanlige tidsstempelformater og innlimte meldingshoder kan påvirke gruppering av linjer.
+Behandle én eksportert samtale om gangen. En ZIP-fil kan inneholde medier, men konverteren leser bare chatteksten. Henvisninger til vedlegg forblir tekst. Den kan ikke åpne krypterte sikkerhetskopier eller gjenopprette slettede meldinger. Uvanlige tidsstempelformater og innlimte meldingshoder kan påvirke gruppering av linjer.
 
 Konverteringen skjer i nettleseren. Den nedlastede filen kan inneholde private meldinger og telefonnumre. Åpne [WhatsApp-chatviseren](../whatsapp-chat-viewer/) for å søke i samtalen eller skrive ut et utdrag.

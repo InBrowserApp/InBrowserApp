@@ -209181,12 +209181,12 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "Chuyển bản xuất TXT hoặc ZIP của WhatsApp sang CSV cho Excel hoặc Google Sheets. Xem trước ngày, giờ, người gửi và tin nhắn trên thiết bị mà không tải cuộc trò chuyện lên.",
       },
       "zh-CN": {
-        name: "WhatsApp 聊天记录转 CSV 转换器",
+        name: "WhatsApp 聊天记录转 CSV",
         description:
           "将 WhatsApp TXT 或 ZIP 导出文件转换为适用于 Excel 或 Google 表格的 CSV。在本地预览日期、时间、发送者和消息，无需上传聊天记录。",
       },
       "zh-TW": {
-        name: "WhatsApp 對話記錄轉 CSV 轉換器",
+        name: "WhatsApp 對話記錄轉 CSV",
         description:
           "將 WhatsApp TXT 或 ZIP 匯出檔轉換為適用於 Excel 或 Google 試算表的 CSV。在本機預覽日期、時間、傳送者與訊息，無須上傳對話。",
       },

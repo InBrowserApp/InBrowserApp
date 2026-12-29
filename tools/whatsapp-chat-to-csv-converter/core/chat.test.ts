@@ -23,7 +23,7 @@ test("preserves local times, Unicode, multiline messages and notices in zipped t
     )
   )
   if ("error" in result) throw Error(result.error)
-  expect(result.ambiguous).toBe(false)
+  expect(result.order).toBeUndefined()
   expect(result.preview).toEqual([
     ["2026-05-14", "21:30:02", "Alex", 'Hello, "Sam"\n🌻'],
     ["2026-05-14", "21:40:00", "", "Sam joined"],

@@ -13,7 +13,7 @@ Date,Time,Sender,Message
 2026-05-14,09:30,Alex,Hi!
 ```
 
-Times stay in the export’s local time. If a date such as `04/05/2026` could mean 4 May or April 5, choose the date order used by the phone before downloading. Check the first rows against the original chat.
+Times stay in the export’s local time. The date order selector appears only when the file leaves the order of day and month unclear. For example, `04/05/2026` could mean 4 May or 5 April. If the selector appears, choose the order used by the phone before downloading. Check the first rows against the original chat.
 
 Line breaks within a message stay in one cell. System notices without a sender leave that cell blank. Text that could start a spreadsheet formula gets a leading apostrophe. Use the [CSV editor](../csv-editor/) to inspect the rows or [redact columns](../csv-column-redactor/) before sharing.
 

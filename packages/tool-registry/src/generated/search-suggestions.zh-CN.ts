@@ -8009,7 +8009,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
-    name: "WhatsApp 聊天记录转 CSV 转换器",
+    name: "WhatsApp 聊天记录转 CSV",
     slug: "whatsapp-chat-to-csv-converter",
   },
   {

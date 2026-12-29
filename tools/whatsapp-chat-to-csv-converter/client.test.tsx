@@ -23,6 +23,9 @@ test("updates ambiguous dates and removes stale downloads on replacement and cle
   const { container } = render(<Client lang="en" messages={m} />)
   fireEvent.click(screen.getByText(m.example))
   await screen.findByText(m.sampleTwo)
+  expect(document.activeElement).toBe(
+    screen.getByRole("button", { name: m.changeFile })
+  )
   expect(screen.getAllByText("2026-04-05")).toHaveLength(2)
   fireEvent.change(screen.getByRole("combobox"), {
     target: { value: "dayFirst" },

@@ -28,8 +28,9 @@ const dateAndTime =
   /^(\d{1,4})\s*[./年년-]\s*(\d{1,2})\s*[./月월-]\s*(\d{1,4})[.日일]?[\s,،]+(?:(?:klo|kl\.|à)\s+)?(\D{0,16})(\d{1,2})[:.](\d{2})(?:[:.](\d{2}))?(\D{0,16})$/u
 
 function dateKey(year: number, month: number, day: number) {
-  if (month < 1 || month > 12 || day < 1) return null
-  const date = new Date(Date.UTC(year, month - 1, day))
+  if (month < 1 || month > 12 || day < 1 || day > 31) return null
+  const gregorianYear = year >= 2500 && year <= 2599 ? year - 543 : year
+  const date = new Date(Date.UTC(gregorianYear, month - 1, day))
   return date.getUTCMonth() === month - 1
     ? date.toISOString().slice(0, 10)
     : null
@@ -41,10 +42,9 @@ function readDates(first: string, second: string, third: string): Dates {
     return { dayFirst: date, monthFirst: date }
   }
   const year = third.length === 2 ? +third + 2000 : +third
-  const gregorianYear = year >= 2500 && year <= 2599 ? year - 543 : year
   return {
-    dayFirst: dateKey(gregorianYear, +second, +first),
-    monthFirst: dateKey(gregorianYear, +first, +second),
+    dayFirst: dateKey(year, +second, +first),
+    monthFirst: dateKey(year, +first, +second),
   }
 }
 

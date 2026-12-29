@@ -3,6 +3,12 @@ import { describe, expect, it } from "vitest"
 import { dateOf, preferredDateOrder, readTranscript } from "./transcript"
 
 describe("readTranscript", () => {
+  it("rejects day numbers that would roll into the same month next year", () => {
+    expect(
+      readTranscript("[2026-01-366, 10:00] Alex: Hello!", "dayFirst").messages
+    ).toHaveLength(0)
+  })
+
   it("keeps long runs of whitespace in continuation lines", () => {
     const tabs = "\t".repeat(100_000)
     const body = "first\na" + tabs + "\n[14/05/2026," + tabs + "invalid] text"
@@ -98,6 +104,7 @@ describe("readTranscript", () => {
       [
         "[２０２６年５月４日 下午 ８:２０:０１] 阿文: １２３",
         "[٢٤/٥/٢٠٢٦، ٨:٠٥ م] مريم: ١٢٣",
+        "[๒๕๖๙/๕/๑๔, ๑๑:๐๕] Mali: Hi",
         "[๒๔/๕/๒๕๖๙, ๘:๐๕] Mali: สวัสดี",
         "[२६/५/२०२६, ८:०५] Anu: नमस्ते",
         "[۲۷/۵/۲۰۲۶, ۸:۰۵] Sam: سلام",
@@ -117,6 +124,7 @@ describe("readTranscript", () => {
     ).toEqual([
       ["2026-05-04", "20:20:01", "１２３"],
       ["2026-05-24", "20:05", "١٢٣"],
+      ["2026-05-14", "11:05", "Hi"],
       ["2026-05-24", "08:05", "สวัสดี"],
       ["2026-05-26", "08:05", "नमस्ते"],
       ["2026-05-27", "08:05", "سلام"],

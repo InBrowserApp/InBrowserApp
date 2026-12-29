@@ -13,7 +13,7 @@ Date,Time,Sender,Message
 2026-05-14,09:30,Alex,Hi!
 ```
 
-Os horários permanecem na hora local da exportação. Se uma data como `04/05/2026` for ambígua, escolha antes do download a ordem usada pelo celular original. Compare as primeiras linhas com a conversa.
+Os horários seguem a hora local registrada no arquivo exportado. A opção de escolher a ordem do dia e do mês só aparece quando as datas do arquivo não permitem determinar essa ordem. Por exemplo, `04/05/2026` pode ser 4 de maio ou 5 de abril. Nesse caso, escolha o formato usado no celular antes de baixar o CSV. Compare as primeiras linhas com a conversa original.
 
 Quebras de linha dentro de uma mensagem permanecem em uma célula. Avisos do sistema sem remetente deixam essa célula vazia. Um apóstrofo é adicionado ao início de texto que poderia iniciar uma fórmula. Use o [editor de CSV](../csv-editor/) para conferir as linhas ou [ocultar colunas](../csv-column-redactor/) antes de compartilhar.
 

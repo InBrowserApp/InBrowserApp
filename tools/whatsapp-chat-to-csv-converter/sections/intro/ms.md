@@ -13,7 +13,7 @@ Date,Time,Sender,Message
 2026-05-14,09:30,Alex,Hi!
 ```
 
-Masa kekal dalam waktu setempat eksport. Jika `04/05/2026` boleh bermaksud 4 Mei atau 5 April, pilih susunan tarikh telefon asal sebelum memuat turun. Semak baris pertama dengan sembang asal.
+Masa kekal mengikut waktu tempatan dalam fail eksport. Pilihan susunan tarikh hanya dipaparkan jika susunan hari dan bulan tidak dapat ditentukan daripada tarikh dalam fail. Contohnya, `04/05/2026` boleh bermaksud 4 Mei atau 5 April. Jika pilihan ini dipaparkan, pilih format yang digunakan pada telefon sebelum memuat turun CSV. Bandingkan beberapa baris pertama dengan sembang asal.
 
 Pemisah baris dalam mesej kekal dalam satu sel. Notis sistem tanpa penghantar membiarkan sel itu kosong. Teks yang boleh memulakan formula hamparan diberi tanda apostrof di hadapan. Gunakan [editor CSV](../csv-editor/) untuk menyemak baris atau [padam lajur](../csv-column-redactor/) sebelum berkongsi.
 

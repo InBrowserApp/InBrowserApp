@@ -10,8 +10,7 @@ export type Result =
       file: Blob
       total: number
       preview: string[][]
-      order: DateOrder
-      ambiguous: boolean
+      order: DateOrder | undefined
     }
 
 function shorten(value: string) {
@@ -57,7 +56,6 @@ export async function convert({ file, order }: Request): Promise<Result> {
     file: new Blob(chunks, { type: "text/csv;charset=utf-8" }),
     total: messages.length,
     preview,
-    order: dateOrder,
-    ambiguous,
+    order: ambiguous ? dateOrder : undefined,
   }
 }

@@ -13,7 +13,7 @@ Date,Time,Sender,Message
 2026-05-14,09:30,Alex,Hi!
 ```
 
-Tijden blijven in de lokale tijd van de export. Is een datum zoals `04/05/2026` dubbelzinnig, kies dan vóór het downloaden de datumvolgorde van de oorspronkelijke telefoon. Vergelijk de eerste rijen met de chat.
+De tijden blijven in de lokale tijd van het exportbestand staan. Je ziet de keuze voor de datumvolgorde alleen als uit de datums in het bestand niet blijkt of de dag of de maand vooropstaat. Zo kan `04/05/2026` 4 mei of 5 april betekenen. Kies in dat geval vóór het downloaden de volgorde die de telefoon gebruikte. Vergelijk de eerste rijen met de oorspronkelijke chat.
 
 Regelafbrekingen binnen een bericht blijven in één cel. Bij systeemberichten zonder afzender blijft die cel leeg. Tekst die een spreadsheetformule kan starten krijgt een apostrof vooraan. Gebruik de [CSV-editor](../csv-editor/) om de rijen te controleren of [kolommen af te schermen](../csv-column-redactor/) vóór het delen.
 

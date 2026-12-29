@@ -13,7 +13,7 @@
   "large": "Le texte de la discussion est trop volumineux. Choisissez un fichier de 16 MiB maximum.",
   "total": "Messages",
   "preview": "Aperçu de 10 messages maximum. Le CSV contient tous les messages reconnus.",
-  "dateOrder": "Ordre des dates dans l’export",
+  "dateOrder": "Format de date du fichier",
   "dayFirst": "Jour / mois / année",
   "monthFirst": "Mois / jour / année",
   "date": "Date",

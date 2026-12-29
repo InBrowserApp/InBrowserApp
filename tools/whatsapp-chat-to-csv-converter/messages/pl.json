@@ -13,7 +13,7 @@
   "large": "Tekst czatu jest za duży. Wybierz plik o rozmiarze do 16 MiB.",
   "total": "Wiadomości",
   "preview": "Podgląd maksymalnie 10 wiadomości. CSV zawiera wszystkie rozpoznane wiadomości.",
-  "dateOrder": "Kolejność dat w eksporcie",
+  "dateOrder": "Format daty w pliku",
   "dayFirst": "Dzień / miesiąc / rok",
   "monthFirst": "Miesiąc / dzień / rok",
   "date": "Data",

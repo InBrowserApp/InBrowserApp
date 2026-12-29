@@ -13,7 +13,7 @@ Date,Time,Sender,Message
 2026-05-14,09:30,Alex,Hi!
 ```
 
-Gli orari restano nell’ora locale dell’esportazione. Se una data come `04/05/2026` è ambigua, scegli prima del download l’ordine usato dal telefono originale. Confronta le prime righe con la chat.
+Il CSV conserva l’ora locale del file esportato. Puoi scegliere l’ordine di giorno e mese solo quando le date del file non permettono di determinarlo con certezza. Ad esempio, `04/05/2026` può indicare il 4 maggio o il 5 aprile. Se compare il selettore, scegli il formato del telefono prima di scaricare il CSV. Confronta le prime righe con la chat originale.
 
 Le interruzioni di riga di un messaggio rimangono in una sola cella. Gli avvisi di sistema senza mittente lasciano vuota quella cella. Al testo che potrebbe avviare una formula viene aggiunto un apostrofo iniziale. Usa l’[editor CSV](../csv-editor/) per controllare le righe o [oscurare colonne](../csv-column-redactor/) prima di condividere.
 
