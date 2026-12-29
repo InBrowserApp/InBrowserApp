@@ -1,6 +1,6 @@
-## Så beräknar du pris/bokfört värde
+## Så beräknar du P/B-talet
 
-Dela marknadspriset för en stamaktie med bokfört värde per aktie. Använd samma valuta och värderingsdatum. Om du har en balansräkning delar du eget kapital som tillhör stamaktieägarna med antalet utestående stamaktier vid periodens slut. Dra bort eget kapital som tillhör preferensaktier om det ingår. Exkludera innehav utan bestämmande inflytande och egna aktier. Använd antalet aktier vid periodens slut i stället för det vägda genomsnitt som används för resultat per aktie.
+Dela marknadspriset för en stamaktie med bokfört värde per aktie. Använd samma valuta och värderingsdatum. Om du har en balansräkning delar du eget kapital som tillhör stamaktieägarna med antalet utestående stamaktier vid periodens slut. Dra bort eget kapital som tillhör preferensaktier om det ingår. Räkna bort innehav utan bestämmande inflytande från eget kapital. Ta inte med bolagets egna aktier i antalet utestående aktier. Använd antalet aktier vid periodens slut i stället för det vägda genomsnitt som används för resultat per aktie.
 
 Anta att eget kapital för stamaktieägare är 100 miljoner och att det finns 5 miljoner aktier. Ange **100** och **5** på fliken Balansräkning. Bokfört värde är **20** per aktie. En aktiekurs på **30** ger P/B **1,5×**, en premie på **50 %**. Samma resultat får du genom att dela börsvärdet 150 miljoner med eget kapital för stamaktieägare på 100 miljoner.
 

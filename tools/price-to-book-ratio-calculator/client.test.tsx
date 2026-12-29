@@ -43,6 +43,17 @@ test("accepts scaled share counts and preserves the ratio across reporting units
   expect(scaled.result).toEqual(run("30", "20", "de").result)
   expect(whole).toEqual(scaled)
 })
+test("accepts a four-digit book value copied from the balance sheet", () => {
+  for (const lang of ["en", "de", "fr"]) {
+    const total = calculate(
+      { ...examples.total, price: "2501", equity: "12505", shares: "10" },
+      "total",
+      lang
+    )
+    expect(total.result?.ratio).toBe("2×")
+    expect(run("2501", total.result!.book, lang)).toEqual(total)
+  }
+})
 test("preserves parity and small differences before rounding", () => {
   expect(run("20", "20").result).toMatchObject({
     ratio: "1×",

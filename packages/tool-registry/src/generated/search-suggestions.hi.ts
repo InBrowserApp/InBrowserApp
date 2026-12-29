@@ -5739,7 +5739,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
-    name: "प्राइस-टू-बुक अनुपात कैलकुलेटर",
+    name: "प्राइस-टू-बुक (P/B) रेशियो कैलकुलेटर",
     slug: "price-to-book-ratio-calculator",
   },
   {
