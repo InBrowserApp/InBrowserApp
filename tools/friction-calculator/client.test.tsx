@@ -66,3 +66,13 @@ it("does not use a hidden sample answer when solving for another quantity", () =
   change(m.kinetic, "50")
   screen.getByText("0.25")
 })
+
+it("recalculates the coefficient when the two input forces use different units", () => {
+  render(<FrictionCalculator messages={m} lang="en" />)
+  change(m.solve, "coefficient")
+  change(m.kinetic, "1")
+  change(m.normal, "1")
+  change(m.unit.replace("{field}", m.normal), "kgf")
+  change(m.unit.replace("{field}", m.kinetic), "lbf")
+  expect(screen.getByRole("status").textContent).toBe("0.45359237")
+})
