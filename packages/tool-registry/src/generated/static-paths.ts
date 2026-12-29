@@ -36710,6 +36710,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "dividend-payout-ratio-calculator",
+    language: "ar",
+  },
+  {
+    slug: "dividend-payout-ratio-calculator",
+    language: "de",
+  },
+  {
+    slug: "dividend-payout-ratio-calculator",
+    language: "en",
+  },
+  {
+    slug: "dividend-payout-ratio-calculator",
+    language: "es",
+  },
+  {
+    slug: "dividend-payout-ratio-calculator",
+    language: "fr",
+  },
+  {
+    slug: "dividend-payout-ratio-calculator",
+    language: "he",
+  },
+  {
+    slug: "dividend-payout-ratio-calculator",
+    language: "hi",
+  },
+  {
+    slug: "dividend-payout-ratio-calculator",
+    language: "id",
+  },
+  {
+    slug: "dividend-payout-ratio-calculator",
+    language: "it",
+  },
+  {
+    slug: "dividend-payout-ratio-calculator",
+    language: "ja",
+  },
+  {
+    slug: "dividend-payout-ratio-calculator",
+    language: "ko",
+  },
+  {
+    slug: "dividend-payout-ratio-calculator",
+    language: "ms",
+  },
+  {
+    slug: "dividend-payout-ratio-calculator",
+    language: "nl",
+  },
+  {
+    slug: "dividend-payout-ratio-calculator",
+    language: "no",
+  },
+  {
+    slug: "dividend-payout-ratio-calculator",
+    language: "pl",
+  },
+  {
+    slug: "dividend-payout-ratio-calculator",
+    language: "pt",
+  },
+  {
+    slug: "dividend-payout-ratio-calculator",
+    language: "ru",
+  },
+  {
+    slug: "dividend-payout-ratio-calculator",
+    language: "sv",
+  },
+  {
+    slug: "dividend-payout-ratio-calculator",
+    language: "th",
+  },
+  {
+    slug: "dividend-payout-ratio-calculator",
+    language: "tr",
+  },
+  {
+    slug: "dividend-payout-ratio-calculator",
+    language: "vi",
+  },
+  {
+    slug: "dividend-payout-ratio-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "dividend-payout-ratio-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "dividend-reinvestment-calculator",
     language: "ar",
   },

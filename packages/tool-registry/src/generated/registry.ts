@@ -54006,6 +54006,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "dividend-payout-ratio-calculator",
+    category: "finance",
+    icon: "badge-percent",
+    tags: [
+      "dividend payout ratio",
+      "DPR",
+      "retention ratio",
+      "plowback ratio",
+      "earnings per share",
+      "dividend cover",
+      "dividends per share",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة معدل توزيع الأرباح",
+        description:
+          "احسب معدل توزيع الأرباح ونسبة الاحتجاز وتغطية التوزيعات باستخدام قيم السهم أو إجماليات الشركة. اعرف ما تبقى من أرباح الفترة بعد التوزيعات.",
+      },
+      de: {
+        name: "Ausschüttungsquote berechnen",
+        description:
+          "Berechnen Sie Ausschüttungsquote, Thesaurierungsquote und Dividendendeckung anhand von Werten je Aktie oder Unternehmenssummen. Sehen Sie, wie viel Gewinn nach Dividenden verbleibt.",
+      },
+      en: {
+        name: "Dividend Payout Ratio Calculator",
+        description:
+          "Calculate dividend payout, retention and dividend cover using per-share figures or company totals. See how much of the period’s earnings remains after dividends.",
+      },
+      es: {
+        name: "Calculadora de ratio de reparto de dividendos",
+        description:
+          "Calcule el ratio de reparto, la retención y la cobertura del dividendo con cifras por acción o totales de la empresa. Consulte el beneficio que queda tras los dividendos.",
+      },
+      fr: {
+        name: "Calculateur du taux de distribution des dividendes",
+        description:
+          "Calculez le taux de distribution, le taux de rétention et la couverture du dividende à partir des montants par action ou des totaux de l’entreprise. Découvrez le bénéfice restant après dividendes.",
+      },
+      he: {
+        name: "מחשבון יחס חלוקת דיבידנד",
+        description:
+          "חישוב יחס חלוקת הדיבידנד, שיעור הרווח הנותר וכיסוי הדיבידנד לפי נתונים למניה או סכומי החברה. הצגת רווחי התקופה שנותרו לאחר הדיבידנדים.",
+      },
+      hi: {
+        name: "लाभांश भुगतान अनुपात कैलकुलेटर",
+        description:
+          "प्रति शेयर आँकड़ों या कंपनी के कुल से लाभांश भुगतान, प्रतिधारण और लाभांश कवरेज की गणना करें। देखें कि लाभांश के बाद अवधि की कितनी आय बचती है।",
+      },
+      id: {
+        name: "Kalkulator Rasio Pembayaran Dividen",
+        description:
+          "Hitung rasio pembayaran dividen, laba ditahan, dan cakupan dividen dari angka per saham atau total perusahaan. Lihat sisa laba periode setelah dividen.",
+      },
+      it: {
+        name: "Calcolatore del rapporto di distribuzione dei dividendi",
+        description:
+          "Calcola distribuzione, ritenzione e copertura dei dividendi usando valori per azione o totali aziendali. Scopri quanto utile del periodo rimane dopo i dividendi.",
+      },
+      ja: {
+        name: "配当性向計算機",
+        description:
+          "1株当たりの数値または会社全体の金額から配当性向、内部留保率、配当カバー倍率を計算し、配当後に残る当期利益を確認できます。",
+      },
+      ko: {
+        name: "배당성향 계산기",
+        description:
+          "주당 수치 또는 회사 전체 금액으로 배당성향, 이익 유보율과 배당 커버리지를 계산하고 배당 후 남는 당기 이익을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Nisbah Pembayaran Dividen",
+        description:
+          "Kira nisbah pembayaran dividen, pengekalan pendapatan dan liputan dividen menggunakan angka sesaham atau jumlah syarikat. Lihat baki pendapatan tempoh selepas dividen.",
+      },
+      nl: {
+        name: "Dividenduitkeringsratio berekenen",
+        description:
+          "Bereken de uitkeringsratio, inhoudingsratio en dividenddekking met bedragen per aandeel of bedrijfstotalen. Bekijk hoeveel winst na dividend resteert.",
+      },
+      no: {
+        name: "Beregn utbetalingsgrad for utbytte",
+        description:
+          "Beregn utbetalingsgrad, tilbakeholdelsesgrad og utbyttedekning med tall per aksje eller selskapets totaltall. Se hvor mye av periodens resultat som gjenstår etter utbytte.",
+      },
+      pl: {
+        name: "Kalkulator wskaźnika wypłaty dywidendy",
+        description:
+          "Oblicz wskaźnik wypłaty, zatrzymania zysku i pokrycia dywidendy na podstawie danych na akcję lub kwot dla całej spółki. Sprawdź, ile zysku za okres pozostało po dywidendzie.",
+      },
+      pt: {
+        name: "Calculadora de índice de distribuição de dividendos",
+        description:
+          "Calcule os índices de distribuição, retenção e cobertura de dividendos usando valores por ação ou totais da empresa. Veja quanto do lucro do período resta após os dividendos.",
+      },
+      ru: {
+        name: "Калькулятор коэффициента выплаты дивидендов",
+        description:
+          "Рассчитайте коэффициенты выплаты, удержания прибыли и покрытия дивидендов по данным на акцию или итогам компании. Узнайте, сколько прибыли за период осталось после дивидендов.",
+      },
+      sv: {
+        name: "Beräkna utdelningsandel",
+        description:
+          "Beräkna utdelningsandel, återinvesteringsgrad och utdelningstäckning med belopp per aktie eller företagets totalsummor. Se hur mycket av periodens vinst som återstår efter utdelning.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราการจ่ายเงินปันผล",
+        description:
+          "คำนวณอัตราการจ่ายเงินปันผล อัตรากำไรสะสม และอัตราส่วนกำไรต่อเงินปันผลจากตัวเลขต่อหุ้นหรือยอดรวมบริษัท พร้อมดูกำไรของงวดที่เหลือหลังจ่ายเงินปันผล",
+      },
+      tr: {
+        name: "Temettü Dağıtım Oranı Hesaplama",
+        description:
+          "Hisse başına değerlerle veya şirket toplamlarıyla temettü dağıtımını, elde tutma ve karşılama oranlarını hesaplayın. Dönem kazancından temettü sonrası ne kadar kaldığını görün.",
+      },
+      vi: {
+        name: "Công cụ tính tỷ lệ chi trả cổ tức",
+        description:
+          "Tính tỷ lệ chi trả cổ tức, tỷ lệ lợi nhuận giữ lại và hệ số đảm bảo cổ tức từ số liệu trên mỗi cổ phiếu hoặc tổng của công ty. Xem lợi nhuận kỳ còn lại sau cổ tức.",
+      },
+      "zh-CN": {
+        name: "股利支付率计算器",
+        description:
+          "使用每股数据或公司总额计算股利支付率、留存收益率和股利保障倍数，查看本期收益在分红后的剩余金额。",
+      },
+      "zh-TW": {
+        name: "股利支付率計算機",
+        description:
+          "使用每股數據或公司總額計算股利支付率、盈餘保留率和股利保障倍數，查看本期盈餘在配息後的剩餘金額。",
+      },
+    },
+    relatedTools: [
+      "dividend-yield-calculator",
+      "pe-ratio-calculator",
+      "dividend-reinvestment-calculator",
+      "stock-profit-calculator",
+    ],
+  },
+  {
     slug: "dividend-reinvestment-calculator",
     category: "finance",
     icon: "chart-line",
@@ -273601,6 +273738,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "right-triangle-calculator",
       "coordinate-plane-generator",
       "dynamic-geometry",
+    ],
+  },
+  "dividend-payout-ratio-calculator": {
+    slug: "dividend-payout-ratio-calculator",
+    category: "finance",
+    icon: "badge-percent",
+    tags: [
+      "dividend payout ratio",
+      "DPR",
+      "retention ratio",
+      "plowback ratio",
+      "earnings per share",
+      "dividend cover",
+      "dividends per share",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة معدل توزيع الأرباح",
+        description:
+          "احسب معدل توزيع الأرباح ونسبة الاحتجاز وتغطية التوزيعات باستخدام قيم السهم أو إجماليات الشركة. اعرف ما تبقى من أرباح الفترة بعد التوزيعات.",
+      },
+      de: {
+        name: "Ausschüttungsquote berechnen",
+        description:
+          "Berechnen Sie Ausschüttungsquote, Thesaurierungsquote und Dividendendeckung anhand von Werten je Aktie oder Unternehmenssummen. Sehen Sie, wie viel Gewinn nach Dividenden verbleibt.",
+      },
+      en: {
+        name: "Dividend Payout Ratio Calculator",
+        description:
+          "Calculate dividend payout, retention and dividend cover using per-share figures or company totals. See how much of the period’s earnings remains after dividends.",
+      },
+      es: {
+        name: "Calculadora de ratio de reparto de dividendos",
+        description:
+          "Calcule el ratio de reparto, la retención y la cobertura del dividendo con cifras por acción o totales de la empresa. Consulte el beneficio que queda tras los dividendos.",
+      },
+      fr: {
+        name: "Calculateur du taux de distribution des dividendes",
+        description:
+          "Calculez le taux de distribution, le taux de rétention et la couverture du dividende à partir des montants par action ou des totaux de l’entreprise. Découvrez le bénéfice restant après dividendes.",
+      },
+      he: {
+        name: "מחשבון יחס חלוקת דיבידנד",
+        description:
+          "חישוב יחס חלוקת הדיבידנד, שיעור הרווח הנותר וכיסוי הדיבידנד לפי נתונים למניה או סכומי החברה. הצגת רווחי התקופה שנותרו לאחר הדיבידנדים.",
+      },
+      hi: {
+        name: "लाभांश भुगतान अनुपात कैलकुलेटर",
+        description:
+          "प्रति शेयर आँकड़ों या कंपनी के कुल से लाभांश भुगतान, प्रतिधारण और लाभांश कवरेज की गणना करें। देखें कि लाभांश के बाद अवधि की कितनी आय बचती है।",
+      },
+      id: {
+        name: "Kalkulator Rasio Pembayaran Dividen",
+        description:
+          "Hitung rasio pembayaran dividen, laba ditahan, dan cakupan dividen dari angka per saham atau total perusahaan. Lihat sisa laba periode setelah dividen.",
+      },
+      it: {
+        name: "Calcolatore del rapporto di distribuzione dei dividendi",
+        description:
+          "Calcola distribuzione, ritenzione e copertura dei dividendi usando valori per azione o totali aziendali. Scopri quanto utile del periodo rimane dopo i dividendi.",
+      },
+      ja: {
+        name: "配当性向計算機",
+        description:
+          "1株当たりの数値または会社全体の金額から配当性向、内部留保率、配当カバー倍率を計算し、配当後に残る当期利益を確認できます。",
+      },
+      ko: {
+        name: "배당성향 계산기",
+        description:
+          "주당 수치 또는 회사 전체 금액으로 배당성향, 이익 유보율과 배당 커버리지를 계산하고 배당 후 남는 당기 이익을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Nisbah Pembayaran Dividen",
+        description:
+          "Kira nisbah pembayaran dividen, pengekalan pendapatan dan liputan dividen menggunakan angka sesaham atau jumlah syarikat. Lihat baki pendapatan tempoh selepas dividen.",
+      },
+      nl: {
+        name: "Dividenduitkeringsratio berekenen",
+        description:
+          "Bereken de uitkeringsratio, inhoudingsratio en dividenddekking met bedragen per aandeel of bedrijfstotalen. Bekijk hoeveel winst na dividend resteert.",
+      },
+      no: {
+        name: "Beregn utbetalingsgrad for utbytte",
+        description:
+          "Beregn utbetalingsgrad, tilbakeholdelsesgrad og utbyttedekning med tall per aksje eller selskapets totaltall. Se hvor mye av periodens resultat som gjenstår etter utbytte.",
+      },
+      pl: {
+        name: "Kalkulator wskaźnika wypłaty dywidendy",
+        description:
+          "Oblicz wskaźnik wypłaty, zatrzymania zysku i pokrycia dywidendy na podstawie danych na akcję lub kwot dla całej spółki. Sprawdź, ile zysku za okres pozostało po dywidendzie.",
+      },
+      pt: {
+        name: "Calculadora de índice de distribuição de dividendos",
+        description:
+          "Calcule os índices de distribuição, retenção e cobertura de dividendos usando valores por ação ou totais da empresa. Veja quanto do lucro do período resta após os dividendos.",
+      },
+      ru: {
+        name: "Калькулятор коэффициента выплаты дивидендов",
+        description:
+          "Рассчитайте коэффициенты выплаты, удержания прибыли и покрытия дивидендов по данным на акцию или итогам компании. Узнайте, сколько прибыли за период осталось после дивидендов.",
+      },
+      sv: {
+        name: "Beräkna utdelningsandel",
+        description:
+          "Beräkna utdelningsandel, återinvesteringsgrad och utdelningstäckning med belopp per aktie eller företagets totalsummor. Se hur mycket av periodens vinst som återstår efter utdelning.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราการจ่ายเงินปันผล",
+        description:
+          "คำนวณอัตราการจ่ายเงินปันผล อัตรากำไรสะสม และอัตราส่วนกำไรต่อเงินปันผลจากตัวเลขต่อหุ้นหรือยอดรวมบริษัท พร้อมดูกำไรของงวดที่เหลือหลังจ่ายเงินปันผล",
+      },
+      tr: {
+        name: "Temettü Dağıtım Oranı Hesaplama",
+        description:
+          "Hisse başına değerlerle veya şirket toplamlarıyla temettü dağıtımını, elde tutma ve karşılama oranlarını hesaplayın. Dönem kazancından temettü sonrası ne kadar kaldığını görün.",
+      },
+      vi: {
+        name: "Công cụ tính tỷ lệ chi trả cổ tức",
+        description:
+          "Tính tỷ lệ chi trả cổ tức, tỷ lệ lợi nhuận giữ lại và hệ số đảm bảo cổ tức từ số liệu trên mỗi cổ phiếu hoặc tổng của công ty. Xem lợi nhuận kỳ còn lại sau cổ tức.",
+      },
+      "zh-CN": {
+        name: "股利支付率计算器",
+        description:
+          "使用每股数据或公司总额计算股利支付率、留存收益率和股利保障倍数，查看本期收益在分红后的剩余金额。",
+      },
+      "zh-TW": {
+        name: "股利支付率計算機",
+        description:
+          "使用每股數據或公司總額計算股利支付率、盈餘保留率和股利保障倍數，查看本期盈餘在配息後的剩餘金額。",
+      },
+    },
+    relatedTools: [
+      "dividend-yield-calculator",
+      "pe-ratio-calculator",
+      "dividend-reinvestment-calculator",
+      "stock-profit-calculator",
     ],
   },
   "dividend-reinvestment-calculator": {

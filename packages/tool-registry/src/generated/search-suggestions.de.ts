@@ -1999,6 +1999,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Ausschüttungsquote berechnen",
+    slug: "dividend-payout-ratio-calculator",
+  },
+  {
+    category: "finance",
     name: "Dividenden-Wiederanlage-Rechner (DRIP)",
     slug: "dividend-reinvestment-calculator",
   },

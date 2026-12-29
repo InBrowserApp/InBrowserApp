@@ -1999,6 +1999,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Temettü Dağıtım Oranı Hesaplama",
+    slug: "dividend-payout-ratio-calculator",
+  },
+  {
+    category: "finance",
     name: "Temettü Yeniden Yatırım Hesaplayıcı (DRIP)",
     slug: "dividend-reinvestment-calculator",
   },

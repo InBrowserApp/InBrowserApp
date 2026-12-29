@@ -1999,6 +1999,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "股利支付率计算器",
+    slug: "dividend-payout-ratio-calculator",
+  },
+  {
+    category: "finance",
     name: "股息再投资计算器（DRIP）",
     slug: "dividend-reinvestment-calculator",
   },

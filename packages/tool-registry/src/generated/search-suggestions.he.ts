@@ -1999,6 +1999,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "מחשבון יחס חלוקת דיבידנד",
+    slug: "dividend-payout-ratio-calculator",
+  },
+  {
+    category: "finance",
     name: "מחשבון השקעה מחדש של דיבידנדים (DRIP)",
     slug: "dividend-reinvestment-calculator",
   },

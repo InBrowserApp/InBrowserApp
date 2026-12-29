@@ -1999,6 +1999,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Калькулятор коэффициента выплаты дивидендов",
+    slug: "dividend-payout-ratio-calculator",
+  },
+  {
+    category: "finance",
     name: "Калькулятор реинвестирования дивидендов (DRIP)",
     slug: "dividend-reinvestment-calculator",
   },

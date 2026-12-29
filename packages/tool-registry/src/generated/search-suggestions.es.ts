@@ -1999,6 +1999,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calculadora de ratio de reparto de dividendos",
+    slug: "dividend-payout-ratio-calculator",
+  },
+  {
+    category: "finance",
     name: "Calculadora de reinversión de dividendos (DRIP)",
     slug: "dividend-reinvestment-calculator",
   },

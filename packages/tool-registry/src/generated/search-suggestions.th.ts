@@ -1999,6 +1999,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "เครื่องคำนวณอัตราการจ่ายเงินปันผล",
+    slug: "dividend-payout-ratio-calculator",
+  },
+  {
+    category: "finance",
     name: "เครื่องคำนวณการนำเงินปันผลไปลงทุนซ้ำ (DRIP)",
     slug: "dividend-reinvestment-calculator",
   },

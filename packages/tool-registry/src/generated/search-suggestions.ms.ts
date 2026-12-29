@@ -1999,6 +1999,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator Nisbah Pembayaran Dividen",
+    slug: "dividend-payout-ratio-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator Pelaburan Semula Dividen (DRIP)",
     slug: "dividend-reinvestment-calculator",
   },
