@@ -149739,7 +149739,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "Oblicz wskaźnik C/WK oraz premię lub dyskonto wobec wartości księgowej na podstawie wartości na akcję albo kapitału przypisanego akcjonariuszom i liczby akcji.",
       },
       pt: {
-        name: "Calculadora de preço sobre valor contábil",
+        name: "Calculadora de P/VP (preço sobre valor patrimonial)",
         description:
           "Calcule o índice P/VP e o prêmio ou desconto sobre o valor patrimonial. Use o valor patrimonial por ação ou informe o patrimônio dos acionistas ordinários e as ações em circulação do balanço.",
       },
@@ -149749,7 +149749,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "Рассчитайте P/B и премию или дисконт к балансовой стоимости по стоимости на акцию либо по капиталу обыкновенных акционеров и числу акций в обращении.",
       },
       sv: {
-        name: "Kalkylator för pris/eget kapital",
+        name: "Beräkna P/B-talet (pris/bokfört värde)",
         description:
           "Beräkna P/B och premien eller rabatten mot bokfört värde. Använd bokfört värde per aktie eller ange eget kapital för stamaktieägare och utestående aktier från balansräkningen.",
       },

@@ -5739,7 +5739,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
-    name: "Calculadora de preço sobre valor contábil",
+    name: "Calculadora de P/VP (preço sobre valor patrimonial)",
     slug: "price-to-book-ratio-calculator",
   },
   {

@@ -5739,7 +5739,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
-    name: "Kalkylator för pris/eget kapital",
+    name: "Beräkna P/B-talet (pris/bokfört värde)",
     slug: "price-to-book-ratio-calculator",
   },
   {
