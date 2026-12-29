@@ -1,0 +1,18 @@
+{
+  "income": "Lợi nhuận hoặc lỗ ròng thuộc về công ty mẹ",
+  "preferred": "Cổ tức ưu đãi (không bắt buộc)",
+  "shares": "Số cổ phiếu phổ thông lưu hành bình quân gia quyền",
+  "hint": "Dùng cùng kỳ và cùng đơn vị cho cả ba số, chẳng hạn đơn vị triệu. Để trống cổ tức nếu đã trừ.",
+  "invalid": "Nhập tối đa 15 chữ số có nghĩa, không dùng dấu phân cách hàng nghìn.",
+  "tooLong": "Nhập tối đa 48 ký tự.",
+  "nonnegative": "Nhập số không hoặc số dương.",
+  "positive": "Nhập số cổ phiếu lớn hơn không.",
+  "eps": "Lãi cơ bản trên cổ phiếu",
+  "available": "Lợi nhuận dành cho cổ đông phổ thông",
+  "empty": "Nhập lợi nhuận ròng và số cổ phiếu bình quân gia quyền.",
+  "example": "Tải ví dụ",
+  "clear": "Xóa",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}

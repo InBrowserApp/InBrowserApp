@@ -1,0 +1,18 @@
+{
+  "income": "Nettowinst of -verlies toerekenbaar aan de moedermaatschappij",
+  "preferred": "Dividend op preferente aandelen (optioneel)",
+  "shares": "Gewogen gemiddeld aantal uitstaande gewone aandelen",
+  "hint": "Gebruik voor alle drie de cijfers dezelfde periode en schaal, bijvoorbeeld miljoenen. Laat dividend leeg als het al is afgetrokken.",
+  "invalid": "Voer maximaal 15 significante cijfers in zonder scheidingstekens voor duizendtallen.",
+  "tooLong": "Gebruik maximaal 48 tekens.",
+  "nonnegative": "Voer nul of een positief bedrag in.",
+  "positive": "Voer een aantal aandelen groter dan nul in.",
+  "eps": "Gewone winst per aandeel",
+  "available": "Winst beschikbaar voor gewone aandeelhouders",
+  "empty": "Voer de nettowinst en het gewogen gemiddelde aantal aandelen in.",
+  "example": "Voorbeeld laden",
+  "clear": "Wissen",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

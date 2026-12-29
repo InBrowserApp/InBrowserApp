@@ -1,0 +1,18 @@
+{
+  "income": "Ana ortaklığa ait net kâr veya zarar",
+  "preferred": "İmtiyazlı hisse temettüleri (isteğe bağlı)",
+  "shares": "Tedavüldeki adi hisselerin ağırlıklı ortalaması",
+  "hint": "Üç rakam için aynı dönemi ve ölçeği kullanın; örneğin milyon. Temettüler zaten düşülmüşse alanı boş bırakın.",
+  "invalid": "Binlik ayırıcı kullanmadan en fazla 15 anlamlı basamak girin.",
+  "tooLong": "En fazla 48 karakter kullanın.",
+  "nonnegative": "Sıfır veya pozitif bir tutar girin.",
+  "positive": "Sıfırdan büyük bir hisse sayısı girin.",
+  "eps": "Temel hisse başına kazanç",
+  "available": "Adi hisse sahiplerine düşen kazanç",
+  "empty": "Net kârı ve ağırlıklı ortalama hisse sayısını girin.",
+  "example": "Örneği yükle",
+  "clear": "Temizle",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

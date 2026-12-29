@@ -1,0 +1,18 @@
+{
+  "income": "Nettoresultat tilordnet morselskapets eiere",
+  "preferred": "Utbytte på preferanseaksjer (valgfritt)",
+  "shares": "Vektet gjennomsnittlig antall utestående ordinære aksjer",
+  "hint": "Bruk samme periode og skala for alle tre tall, for eksempel millioner. La utbyttet stå tomt hvis det allerede er trukket fra.",
+  "invalid": "Skriv inn høyst 15 gjeldende sifre uten tusenskilletegn.",
+  "tooLong": "Bruk høyst 48 tegn.",
+  "nonnegative": "Skriv inn null eller et positivt beløp.",
+  "positive": "Skriv inn et antall aksjer større enn null.",
+  "eps": "Resultat per aksje før utvanning",
+  "available": "Resultat tilgjengelig for ordinære aksjonærer",
+  "empty": "Skriv inn nettoresultat og vektet gjennomsnittlig antall aksjer.",
+  "example": "Last inn eksempel",
+  "clear": "Tøm",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}
