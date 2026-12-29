@@ -88,11 +88,12 @@ it.each([
   (target, label, result) => {
     render(<FrictionCalculator lang="en" messages={m} />)
     const unit = m.unit.replace("{field}", label)
+    change(m.solve, target)
+    change(unit, "kN")
     change(m.solve, "coefficient")
     fireEvent.click(button(m.example))
     change(m.solve, target)
     change(m.coefficient, "0.25")
-    change(unit, "kN")
     expect(screen.getByRole("status").textContent).toBe(result)
     change(m.solve, "coefficient")
     expect(
