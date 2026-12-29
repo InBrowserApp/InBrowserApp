@@ -3608,6 +3608,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "inflation-calculator",
   },
   {
+    category: "web",
+    name: "Comprobador de seguidores de Instagram",
+    slug: "instagram-followers-checker",
+  },
+  {
     category: "developer",
     name: "Conversor de Intel HEX y S-record a BIN",
     slug: "intel-hex-to-bin",

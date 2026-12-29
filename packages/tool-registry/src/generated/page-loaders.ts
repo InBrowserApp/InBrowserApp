@@ -943,6 +943,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "inclined-plane-calculator": () =>
     import("@tool/inclined-plane-calculator/page"),
   "inflation-calculator": () => import("@tool/inflation-calculator/page"),
+  "instagram-followers-checker": () =>
+    import("@tool/instagram-followers-checker/page"),
   "intel-hex-to-bin": () => import("@tool/intel-hex-to-bin/page"),
   "interest-coverage-ratio-calculator": () =>
     import("@tool/interest-coverage-ratio-calculator/page"),

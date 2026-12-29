@@ -94164,6 +94164,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "instagram-followers-checker",
+    category: "web",
+    secondaryCategories: ["json"],
+    icon: "users-round",
+    tags: [
+      "Instagram followers",
+      "who doesn't follow me back",
+      "following list",
+      "mutual followers",
+      "Instagram data export",
+      "followers_1.json",
+      "following.json",
+      "Accounts Center",
+    ],
+    locales: {
+      ar: {
+        name: "أداة فحص متابعي Instagram",
+        description:
+          "قارن متابعي Instagram بالحسابات التي تتابعها لمعرفة من لا يتابعك بالمقابل. افتح ملف التصدير ZIP أو JSON محليًا، وابحث عن أسماء المستخدمين وانسخ القوائم دون تسجيل الدخول.",
+      },
+      de: {
+        name: "Instagram-Follower prüfen",
+        description:
+          "Vergleiche deine Instagram-Follower mit den Konten, denen du folgst, und finde heraus, wer dir nicht zurückfolgt. Öffne deinen ZIP- oder JSON-Export lokal, suche nach Benutzernamen und kopiere Listen ohne Anmeldung.",
+      },
+      en: {
+        name: "Instagram Followers Checker",
+        description:
+          "Compare Instagram followers and following to see who doesn’t follow you back. Open your ZIP or JSON export locally, search usernames and copy lists without signing in.",
+      },
+      es: {
+        name: "Comprobador de seguidores de Instagram",
+        description:
+          "Compara tus seguidores con las cuentas que sigues en Instagram para saber quién no te sigue de vuelta. Abre tu exportación ZIP o JSON localmente, busca usuarios y copia listas sin iniciar sesión.",
+      },
+      fr: {
+        name: "Vérifier ses abonnés Instagram",
+        description:
+          "Comparez vos abonnés Instagram aux comptes que vous suivez pour voir qui ne vous suit pas en retour. Ouvrez votre export ZIP ou JSON localement, recherchez des noms et copiez des listes sans connexion.",
+      },
+      he: {
+        name: "בודק עוקבים באינסטגרם",
+        description:
+          "השוו בין העוקבים באינסטגרם לבין החשבונות שאתם עוקבים אחריהם כדי לראות מי לא עוקב אחריכם בחזרה. פתחו ייצוא ZIP או JSON מקומית, חפשו שמות משתמשים והעתיקו רשימות ללא התחברות.",
+      },
+      hi: {
+        name: "Instagram फ़ॉलोअर्स चेकर",
+        description:
+          "Instagram के फ़ॉलोअर्स और फ़ॉलोइंग की तुलना करके देखें कि कौन आपको वापस फ़ॉलो नहीं करता। बिना साइन इन किए अपना ZIP या JSON एक्सपोर्ट अपने ब्राउज़र में खोलें, यूज़रनेम खोजें और सूचियाँ कॉपी करें।",
+      },
+      id: {
+        name: "Pemeriksa Pengikut Instagram",
+        description:
+          "Bandingkan pengikut dan akun yang Anda ikuti di Instagram untuk melihat siapa yang tidak mengikuti Anda kembali. Buka ekspor ZIP atau JSON secara lokal, cari nama pengguna, dan salin daftar tanpa masuk.",
+      },
+      it: {
+        name: "Controllo follower Instagram",
+        description:
+          "Confronta i follower di Instagram con gli account che segui per scoprire chi non ti segue a sua volta. Apri localmente l’esportazione ZIP o JSON, cerca i nomi utente e copia gli elenchi senza accedere.",
+      },
+      ja: {
+        name: "Instagram フォローチェッカー",
+        description:
+          "Instagram のフォロワーとフォロー中の一覧を比較し、フォローバックされていない相手を確認。ZIP または JSON のエクスポートを端末内で開き、ログインせずにユーザーネームの検索や一覧のコピーができます。",
+      },
+      ko: {
+        name: "Instagram 팔로워 확인기",
+        description:
+          "Instagram 팔로워와 팔로잉 목록을 비교해 나를 맞팔로우하지 않는 계정을 확인하세요. ZIP 또는 JSON 내보내기 파일을 기기에서 열고 로그인 없이 사용자 이름을 검색하고 목록을 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Penyemak Pengikut Instagram",
+        description:
+          "Bandingkan pengikut dan akaun yang anda ikuti di Instagram untuk melihat siapa yang tidak mengikuti anda kembali. Buka eksport ZIP atau JSON secara setempat, cari nama pengguna dan salin senarai tanpa log masuk.",
+      },
+      nl: {
+        name: "Instagram-volgers controleren",
+        description:
+          "Vergelijk je Instagram-volgers met de accounts die je volgt en ontdek wie je niet terugvolgt. Open je ZIP- of JSON-export lokaal, zoek gebruikersnamen en kopieer lijsten zonder in te loggen.",
+      },
+      no: {
+        name: "Sjekk Instagram-følgere",
+        description:
+          "Sammenlign Instagram-følgerne dine med kontoene du følger, og se hvem som ikke følger deg tilbake. Åpne ZIP- eller JSON-eksporten lokalt, søk etter brukernavn og kopier lister uten å logge inn.",
+      },
+      pl: {
+        name: "Sprawdzanie obserwujących na Instagramie",
+        description:
+          "Porównaj obserwujących i obserwowane konta na Instagramie, aby sprawdzić, kto nie obserwuje Cię w odpowiedzi. Otwórz eksport ZIP lub JSON lokalnie, wyszukuj nazwy użytkowników i kopiuj listy bez logowania.",
+      },
+      pt: {
+        name: "Verificador de seguidores do Instagram",
+        description:
+          "Compare seus seguidores com as contas que você segue no Instagram para descobrir quem não segue você de volta. Abra sua exportação ZIP ou JSON localmente, pesquise usuários e copie listas sem fazer login.",
+      },
+      ru: {
+        name: "Проверка подписчиков Instagram",
+        description:
+          "Сравните подписчиков и подписки Instagram, чтобы узнать, кто не подписан на вас в ответ. Откройте экспорт ZIP или JSON локально, ищите имена пользователей и копируйте списки без входа в аккаунт.",
+      },
+      sv: {
+        name: "Kontrollera Instagram-följare",
+        description:
+          "Jämför dina Instagram-följare med kontona du följer och se vem som inte följer dig tillbaka. Öppna din ZIP- eller JSON-export lokalt, sök efter användarnamn och kopiera listor utan att logga in.",
+      },
+      th: {
+        name: "เครื่องมือตรวจสอบผู้ติดตาม Instagram",
+        description:
+          "เปรียบเทียบผู้ติดตามกับบัญชีที่คุณติดตามบน Instagram เพื่อดูว่าใครไม่ได้ติดตามคุณกลับ เปิดไฟล์ส่งออก ZIP หรือ JSON ในเครื่อง ค้นหาชื่อผู้ใช้และคัดลอกรายการได้โดยไม่ต้องเข้าสู่ระบบ",
+      },
+      tr: {
+        name: "Instagram Takipçi Kontrol Aracı",
+        description:
+          "Sizi geri takip etmeyenleri görmek için Instagram takipçilerinizi ve takip ettiklerinizi karşılaştırın. ZIP veya JSON dışa aktarımınızı yerel olarak açın, kullanıcı adlarını arayın ve giriş yapmadan listeleri kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ kiểm tra người theo dõi Instagram",
+        description:
+          "So sánh người theo dõi và tài khoản bạn theo dõi trên Instagram để xem ai không theo dõi lại bạn. Mở bản xuất ZIP hoặc JSON ngay trên thiết bị, tìm tên người dùng và sao chép danh sách mà không cần đăng nhập.",
+      },
+      "zh-CN": {
+        name: "Instagram 粉丝检查工具",
+        description:
+          "比较 Instagram 粉丝和关注列表，查看谁没有回关你。在本地打开 ZIP 或 JSON 导出文件，搜索用户名并复制列表，无需登录。",
+      },
+      "zh-TW": {
+        name: "Instagram 粉絲檢查工具",
+        description:
+          "比較 Instagram 粉絲和追蹤中名單，查看誰沒有回追你。在本機開啟 ZIP 或 JSON 匯出檔，搜尋用戶名稱並複製清單，無須登入。",
+      },
+    },
+  },
+  {
     slug: "intel-hex-to-bin",
     category: "developer",
     icon: "cpu",
