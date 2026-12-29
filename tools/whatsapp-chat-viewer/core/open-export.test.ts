@@ -83,6 +83,52 @@ describe("openExport", () => {
     }
   )
 
+  it("matches the archive name when a second chat is attached", async () => {
+    const chats = {
+      "WhatsApp Chat with Alex.txt": transcript,
+      "WhatsApp Chat with Bob.txt": transcript.replace("Hello!", "Bye!"),
+    }
+    const file = await zip(chats, "WhatsApp Chat with Bob.zip")
+    await expect(openExport(file, "dayFirst")).resolves.toMatchObject({
+      messages: [{ text: "Bye!" }],
+    })
+    await expect(openExport(await zip(chats), "dayFirst")).rejects.toThrow(
+      /multiple/i
+    )
+  })
+
+  it("does not guess between two localized transcripts in a renamed ZIP", async () => {
+    const file = await zip({
+      "Chat de WhatsApp con Ana.txt": transcript,
+      "Chat de WhatsApp con María.txt": transcript + " María",
+    })
+    await expect(openExport(file, "dayFirst")).rejects.toThrow(/multiple/i)
+  })
+
+  it("rejects duplicate matching filenames in different folders", async () => {
+    const file = await zip({
+      "a/export.txt": transcript,
+      "b/export.txt": transcript,
+    })
+    await expect(openExport(file, "dayFirst")).rejects.toThrow(/multiple/i)
+  })
+
+  it("matches a localized export before an attached English chat", async () => {
+    const file = await zip(
+      {
+        "WhatsApp Chat with Alex.txt": transcript,
+        "Conversación con Ana.txt": transcript + " Ana",
+      },
+      "Conversación con Ana.zip"
+    )
+    await expect(openExport(file, "dayFirst")).resolves.toMatchObject({
+      messages: [{ text: "Hello! Ana" }],
+    })
+    await expect(
+      openExport(file, "dayFirst", transcript.length)
+    ).rejects.toThrow(RangeError)
+  })
+
   it("distinguishes missing and unrecognized transcripts in ZIP files", async () => {
     await expect(
       openExport(await zip({ "image.jpg": "" }), "dayFirst")
