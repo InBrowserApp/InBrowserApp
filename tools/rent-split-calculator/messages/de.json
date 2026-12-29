@@ -4,7 +4,7 @@
   "hint": "Verwende durchgehend dieselbe Flächeneinheit. Schlafzimmer gehören nicht zur Gemeinschaftsfläche. Gib 0 ein, wenn es keine gibt.",
   "name": "Zimmername",
   "room": "Zimmer {number}",
-  "area": "Schlafzimmerfläche",
+  "area": "Zimmerfläche",
   "people": "Personen im Zimmer",
   "add": "Zimmer hinzufügen",
   "remove": "{room} entfernen",
