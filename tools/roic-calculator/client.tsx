@@ -32,13 +32,14 @@ export default function RoicCalculator({
   const visible: Field[] = [...profit, ...capital, "wacc"]
   const empty = Object.values(input).every((v) => !v.trim())
   const { result, crossing, errors } = calculate(input, direct, known, lang)
+  const rows = metrics
+    .filter((k) => k !== "spread" || result?.spread)
+    .map((key) => ({ key, value: result?.[key] ?? "—" }))
   const isolate = (s: string) =>
     lang === "ar" || lang === "he" ? "\u2066" + s + "\u2069" : s
   const copy = result
     ? [
-        ...metrics.flatMap((k) =>
-          result[k] ? [m[k] + " · " + isolate(result[k])] : []
-        ),
+        ...rows.map(({ key, value }) => m[key] + " · " + isolate(value)),
         ...(crossing ? [m.crossing] : []),
       ].join("\n")
     : ""
@@ -170,30 +171,28 @@ export default function RoicCalculator({
       <section className={panel + " bg-muted/30"}>
         <div role="status" className="grid gap-3 tabular-nums">
           <dl className="grid gap-4">
-            {metrics.map((k) =>
-              k !== "spread" || result?.spread ? (
-                <div
-                  key={k}
+            {rows.map(({ key: k, value }) => (
+              <div
+                key={k}
+                className={
+                  k === "roic"
+                    ? "grid gap-1"
+                    : "flex flex-wrap items-baseline justify-between gap-2 border-t pt-3"
+                }
+              >
+                <dt className="font-medium">{m[k]}</dt>
+                <dd
+                  dir="ltr"
                   className={
                     k === "roic"
-                      ? "grid gap-1"
-                      : "flex flex-wrap items-baseline justify-between gap-2 border-t pt-3"
+                      ? "text-3xl font-semibold sm:text-4xl"
+                      : "text-xl font-semibold"
                   }
                 >
-                  <dt className="font-medium">{m[k]}</dt>
-                  <dd
-                    dir="ltr"
-                    className={
-                      k === "roic"
-                        ? "text-3xl font-semibold sm:text-4xl"
-                        : "text-xl font-semibold"
-                    }
-                  >
-                    {result?.[k] ?? "—"}
-                  </dd>
-                </div>
-              ) : null
-            )}
+                  {value}
+                </dd>
+              </div>
+            ))}
           </dl>
           {crossing && <p className="text-sm">{m.crossing}</p>}
           {!result && !Object.keys(errors).length && (
