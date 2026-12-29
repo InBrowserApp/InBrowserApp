@@ -7,7 +7,7 @@
   "reading": "Odczytywanie rozmów…",
   "packing": "Przygotowywanie pliku ZIP…",
   "invalid": "Nie udało się odczytać eksportu. Wybierz jeden plik ZIP z Claude lub jego plik conversations.json.",
-  "missing": "W pliku ZIP nie znaleziono conversations.json. Spróbuj najpierw rozpakować eksport Claude.",
+  "missing": "W archiwum ZIP brakuje conversations.json. Sprawdź, czy to eksport danych z Claude.",
   "empty": "Nie znaleziono czytelnych rozmów. Sprawdź, czy eksport zawiera tekst użytkownika lub asystenta.",
   "large": "Użyj pliku conversations.json o rozmiarze do 64 MiB, zawierającego maksymalnie 10 000 rozmów.",
   "failed": "Nie udało się utworzyć pliku ZIP. Spróbuj pobrać pojedynczą notatkę.",

@@ -16,7 +16,7 @@
   "search": "搜索标题",
   "select": "对话",
   "matches": "没有匹配的标题。",
-  "scope": "按导出顺序保留你的提问和 Claude 的回复，不包含附件、思考过程或工具调用。",
+  "scope": "按导出顺序保留你的消息和 Claude 的回复，不包含附件、思考过程或工具调用。",
   "preview": "Markdown 预览",
   "partial": "这里只显示开头。复制或下载以获取全文。",
   "download": "下载 .md",

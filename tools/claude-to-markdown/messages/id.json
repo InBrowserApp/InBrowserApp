@@ -7,7 +7,7 @@
   "reading": "Membaca percakapan…",
   "packing": "Menyiapkan ZIP…",
   "invalid": "Ekspor ini tidak dapat dibaca. Pilih satu ZIP Claude atau berkas conversations.json di dalamnya.",
-  "missing": "conversations.json tidak ditemukan di ZIP ini. Coba ekstrak ekspor Claude terlebih dahulu.",
+  "missing": "ZIP ini tidak berisi conversations.json. Pastikan Anda memilih ekspor data Claude.",
   "empty": "Tidak ada percakapan yang dapat dibaca. Pastikan ekspor berisi teks pengguna atau asisten.",
   "large": "Gunakan conversations.json berukuran hingga 64 MiB dengan maksimal 10.000 percakapan.",
   "failed": "ZIP tidak dapat dibuat. Coba unduh satu catatan.",

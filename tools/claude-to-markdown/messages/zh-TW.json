@@ -16,7 +16,7 @@
   "search": "搜尋標題",
   "select": "對話",
   "matches": "沒有符合的標題。",
-  "scope": "依匯出順序保留你的提問和 Claude 的回覆，不含附件、思考過程或工具呼叫。",
+  "scope": "依匯出順序保留你的訊息和 Claude 的回覆，不含附件、思考過程或工具呼叫。",
   "preview": "Markdown 預覽",
   "partial": "此處只顯示開頭。複製或下載以取得全文。",
   "download": "下載 .md",
