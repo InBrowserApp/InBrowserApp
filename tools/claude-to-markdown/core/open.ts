@@ -75,11 +75,10 @@ export async function openFiles([file]: File[], labels: Labels) {
         /^(?:[^/]+\/)?conversations\.json$/i.test(e.path) &&
         !e.path.startsWith("__MACOSX/")
     )
-    if (!entries.length) return "missing"
-    const entry =
-      entries.find((e) => !e.path.includes("/")) ??
-      (entries.length === 1 ? entries[0] : undefined)
-    if (!entry) return "invalid"
+    const roots = entries.filter((e) => !e.path.includes("/"))
+    const [entry, other] = roots.length ? roots : entries
+    if (!entry) return "missing"
+    if (other) return "invalid"
     if (entry.size > limit) return "large"
     return parse(await zip.readEntry(entry.path), labels)
   } finally {

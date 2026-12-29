@@ -49,7 +49,7 @@ it("keeps visible text once, in export order, with unique safe filenames", async
     "# Trip/Plan\n\n## You\n\nQuestion\n\n## Claude\n\nAnswer\n\n    code\n    123\n"
   )
 })
-it("prefers the export root and rejects ambiguous folders", async () => {
+it("prefers the export root and rejects ambiguous conversation files", async () => {
   const nested = { "backup/conversations.json": [chat] }
   expect(await openFiles([await zip(nested)], labels)).toMatchObject({
     skipped: 0,
@@ -63,6 +63,12 @@ it("prefers the export root and rejects ambiguous folders", async () => {
   expect(
     await openFiles(
       [await zip({ ...nested, "extra/conversations.json": [] })],
+      labels
+    )
+  ).toBe("invalid")
+  expect(
+    await openFiles(
+      [await zip({ "conversations.json": [chat], "Conversations.json": [] })],
       labels
     )
   ).toBe("invalid")
