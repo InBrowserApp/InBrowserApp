@@ -1,0 +1,4 @@
+{
+  "name": "Konverter Pesan Discord ke CSV",
+  "description": "Gabungkan pesan yang Anda kirim di Discord dari paket data ZIP atau messages.json ke satu CSV. ID, stempel waktu, teks pesan, dan tautan lampiran tetap tersimpan."
+}

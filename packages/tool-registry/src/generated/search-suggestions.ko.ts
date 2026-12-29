@@ -2008,6 +2008,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "dipole-antenna-length-calculator",
   },
   {
+    category: "spreadsheet",
+    name: "Discord 메시지 CSV 변환기",
+    slug: "discord-messages-to-csv",
+  },
+  {
     category: "time",
     name: "Discord 타임스탬프 생성기",
     slug: "discord-timestamp-generator",

@@ -541,6 +541,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/dimensional-weight-calculator/page"),
   "dipole-antenna-length-calculator": () =>
     import("@tool/dipole-antenna-length-calculator/page"),
+  "discord-messages-to-csv": () => import("@tool/discord-messages-to-csv/page"),
   "discord-timestamp-generator": () =>
     import("@tool/discord-timestamp-generator/page"),
   "discount-calculator": () => import("@tool/discount-calculator/page"),

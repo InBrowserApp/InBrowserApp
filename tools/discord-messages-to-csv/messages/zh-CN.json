@@ -1,0 +1,19 @@
+{
+  "chooseFile": "打开 Discord 导出文件",
+  "changeFile": "替换文件",
+  "dropHint": "将 Discord 数据包 ZIP 或单个 messages.json 文件拖到这里。",
+  "privacy": "消息仅在此浏览器中处理，不会打开任何附件链接。",
+  "example": "加载示例",
+  "clear": "清除",
+  "download": "下载 CSV",
+  "busy": "正在转换消息…",
+  "error": "请选择可读取且包含 JSON 格式消息的 Discord ZIP 文件，或单个 messages.json 文件。",
+  "large": "总大小不能超过 512 MiB，单个 JSON 文件不能超过 32 MiB，最多支持 50 万条记录。ZIP 过大时可尝试单个频道。请将过大的 JSON 拆分为较小的消息数组。",
+  "empty": "没有找到你发送的消息。请检查数据包是否包含 JSON 格式的消息。",
+  "total": "消息数",
+  "skipped": "未导出的记录",
+  "preview": "最多预览 10 条消息。CSV 包含消息 ID。频道 ID 仅在 ZIP 文件中可用。",
+  "time": "发送时间",
+  "content": "消息",
+  "attachments": "附件链接"
+}

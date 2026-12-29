@@ -1,0 +1,4 @@
+{
+  "name": "DiscordのメッセージをCSVに変換",
+  "description": "Discordのデータパッケージ（ZIP）またはmessages.jsonから、自分が送信したメッセージを1つのCSVにまとめます。ID、送信日時、本文、添付ファイルのリンクも残せます。"
+}

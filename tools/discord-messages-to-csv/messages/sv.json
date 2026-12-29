@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Öppna Discord-export",
+  "changeFile": "Byt fil",
+  "dropHint": "Släpp Discord-datapaketets ZIP-fil eller en enda messages.json-fil här.",
+  "privacy": "Dina meddelanden stannar i webbläsaren. Länkar till bilagor öppnas aldrig.",
+  "example": "Prova ett exempel",
+  "clear": "Rensa",
+  "download": "Ladda ner CSV",
+  "busy": "Konverterar meddelanden…",
+  "error": "Välj en läsbar ZIP-fil från Discord med meddelanden i JSON-format eller en enda messages.json-fil.",
+  "large": "Gränser: 512 MiB totalt, 32 MiB per JSON-fil, 500 000 poster. Prova en kanal för stora ZIP-filer. Dela för stora JSON-filer i mindre meddelandearrayer.",
+  "empty": "Inga skickade meddelanden hittades. Kontrollera att paketet innehåller meddelanden i JSON-format.",
+  "total": "Meddelanden",
+  "skipped": "Utelämnade poster",
+  "preview": "Förhandsvisning av högst 10 meddelanden. CSV-filen innehåller meddelande-ID:n. Kanal-ID:n är bara tillgängliga från ZIP-filer.",
+  "time": "Tidsstämpel",
+  "content": "Meddelande",
+  "attachments": "Länkar till bilagor"
+}

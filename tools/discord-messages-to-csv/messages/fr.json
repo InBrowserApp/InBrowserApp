@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Ouvrir un export Discord",
+  "changeFile": "Remplacer le fichier",
+  "dropHint": "Déposez le pack de données Discord au format ZIP ou un seul fichier messages.json.",
+  "privacy": "Vos messages restent dans ce navigateur. Les liens vers les pièces jointes ne sont jamais ouverts.",
+  "example": "Essayer un exemple",
+  "clear": "Effacer",
+  "download": "Télécharger le CSV",
+  "busy": "Conversion des messages…",
+  "error": "Choisissez un ZIP Discord lisible contenant des messages au format JSON ou un seul fichier messages.json.",
+  "large": "Limites : 512 MiB au total, 32 MiB par fichier JSON, 500 000 entrées. Pour les gros ZIP, essayez un seul salon. Divisez les JSON trop volumineux en tableaux de messages plus petits.",
+  "empty": "Aucun message envoyé trouvé. Vérifiez que le pack contient des messages au format JSON.",
+  "total": "Messages",
+  "skipped": "Enregistrements omis",
+  "preview": "Aperçu de 10 messages maximum. Le CSV contient les ID des messages. Les ID des salons ne sont disponibles que depuis les fichiers ZIP.",
+  "time": "Horodatage",
+  "content": "Message",
+  "attachments": "Liens vers les pièces jointes"
+}

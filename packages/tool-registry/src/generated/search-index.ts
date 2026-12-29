@@ -52500,6 +52500,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "discord-messages-to-csv",
+    category: "spreadsheet",
+    secondaryCategories: ["web", "json"],
+    icon: "messages-square",
+    tags: [
+      "Discord data package",
+      "Discord messages to CSV",
+      "messages.json",
+      "sent messages",
+      "DM",
+      "channel ID",
+      "Excel",
+      "ZIP",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل رسائل Discord إلى CSV",
+        description:
+          "اجمع الرسائل التي أرسلتها على Discord من حزمة بيانات ZIP أو ملف messages.json في ملف CSV واحد مع المعرّفات والطوابع الزمنية ونصوص الرسائل وروابط المرفقات.",
+      },
+      de: {
+        name: "Discord-Nachrichten in CSV umwandeln",
+        description:
+          "Fasse deine gesendeten Discord-Nachrichten aus dem ZIP-Datenpaket oder einer messages.json in einer CSV-Datei zusammen. IDs, Zeitstempel, Texte und Anhangslinks bleiben erhalten.",
+      },
+      en: {
+        name: "Discord Messages to CSV",
+        description:
+          "Combine your sent Discord messages from a data package ZIP or messages.json into one CSV. Keep IDs, timestamps, message text and attachment links.",
+      },
+      es: {
+        name: "Convertidor de mensajes de Discord a CSV",
+        description:
+          "Reúne los mensajes que enviaste en Discord en un CSV a partir del ZIP de datos o de messages.json. Conserva los ID, las fechas, las horas, el texto y los enlaces a los adjuntos.",
+      },
+      fr: {
+        name: "Convertisseur de messages Discord en CSV",
+        description:
+          "Regroupez vos messages envoyés sur Discord dans un CSV à partir du pack de données ZIP ou de messages.json. Conservez identifiants, horodatages, textes et liens vers les pièces jointes.",
+      },
+      he: {
+        name: "המרת הודעות Discord ל־CSV",
+        description:
+          "רכזו בקובץ CSV אחד את ההודעות ששלחתם ב־Discord מתוך חבילת הנתונים בפורמט ZIP או מקובץ messages.json. המזהים, חותמות הזמן, הטקסט והקישורים לקבצים המצורפים נשמרים.",
+      },
+      hi: {
+        name: "Discord मैसेज से CSV कन्वर्टर",
+        description:
+          "Discord पर भेजे अपने मैसेज डेटा पैकेज की ZIP फ़ाइल या messages.json से एक CSV में जोड़ें। आईडी, टाइमस्टैम्प, मैसेज का टेक्स्ट और अटैचमेंट के लिंक बनाए रखें।",
+      },
+      id: {
+        name: "Konverter Pesan Discord ke CSV",
+        description:
+          "Gabungkan pesan yang Anda kirim di Discord dari paket data ZIP atau messages.json ke satu CSV. ID, stempel waktu, teks pesan, dan tautan lampiran tetap tersimpan.",
+      },
+      it: {
+        name: "Convertitore di messaggi Discord in CSV",
+        description:
+          "Riunisci i messaggi che hai inviato su Discord in un CSV dal pacchetto dati ZIP o da messages.json. Conserva ID, data e ora, testo e link agli allegati.",
+      },
+      ja: {
+        name: "DiscordのメッセージをCSVに変換",
+        description:
+          "Discordのデータパッケージ（ZIP）またはmessages.jsonから、自分が送信したメッセージを1つのCSVにまとめます。ID、送信日時、本文、添付ファイルのリンクも残せます。",
+      },
+      ko: {
+        name: "Discord 메시지 CSV 변환기",
+        description:
+          "Discord 데이터 패키지 ZIP 또는 messages.json에서 내가 보낸 메시지를 하나의 CSV로 합치세요. ID, 전송 시각, 메시지 본문, 첨부 파일 링크가 유지됩니다.",
+      },
+      ms: {
+        name: "Penukar Mesej Discord kepada CSV",
+        description:
+          "Gabungkan mesej yang anda hantar di Discord daripada pakej data ZIP atau messages.json ke dalam satu CSV. Kekalkan ID, cap masa, teks mesej dan pautan lampiran.",
+      },
+      nl: {
+        name: "Discord-berichten naar CSV converteren",
+        description:
+          "Bundel je verzonden Discord-berichten uit het ZIP-gegevenspakket of messages.json in één CSV-bestand. Behoud ID’s, tijdstempels, berichttekst en links naar bijlagen.",
+      },
+      no: {
+        name: "Konverter Discord-meldinger til CSV",
+        description:
+          "Samle meldinger du har sendt på Discord, fra datapakkens ZIP-fil eller messages.json i én CSV-fil. Behold ID-er, tidsstempler, meldingstekst og lenker til vedlegg.",
+      },
+      pl: {
+        name: "Konwerter wiadomości z Discorda na CSV",
+        description:
+          "Połącz wysłane przez siebie wiadomości z Discorda w jeden plik CSV z pakietu danych ZIP lub messages.json. Zachowaj identyfikatory, znaczniki czasu, treść i linki do załączników.",
+      },
+      pt: {
+        name: "Conversor de mensagens do Discord para CSV",
+        description:
+          "Reúna as mensagens que você enviou no Discord em um CSV a partir do pacote de dados ZIP ou de messages.json. Mantenha IDs, datas, horários, textos e links dos anexos.",
+      },
+      ru: {
+        name: "Конвертер сообщений Discord в CSV",
+        description:
+          "Соберите отправленные вами сообщения Discord из ZIP-архива с данными или файла messages.json в один CSV. Сохраните идентификаторы, время отправки, текст и ссылки на вложения.",
+      },
+      sv: {
+        name: "Konvertera Discord-meddelanden till CSV",
+        description:
+          "Samla meddelanden som du skickat på Discord från datapaketets ZIP-fil eller messages.json i en CSV-fil. Behåll ID:n, tidsstämplar, text och länkar till bilagor.",
+      },
+      th: {
+        name: "แปลงข้อความ Discord เป็น CSV",
+        description:
+          "รวมข้อความที่คุณส่งใน Discord จากแพ็กเกจข้อมูล ZIP หรือ messages.json เป็น CSV ไฟล์เดียว เก็บรหัส วันเวลาที่ส่ง เนื้อหาข้อความ และลิงก์ไฟล์แนบ",
+      },
+      tr: {
+        name: "Discord Mesajlarını CSV’ye Dönüştürme",
+        description:
+          "Discord’da gönderdiğiniz mesajları ZIP veri paketinden veya messages.json dosyasından tek bir CSV’ye aktarın. Kimlikler, zaman damgaları, metinler ve ek bağlantıları korunur.",
+      },
+      vi: {
+        name: "Chuyển tin nhắn Discord sang CSV",
+        description:
+          "Gộp tin nhắn bạn đã gửi trên Discord từ gói dữ liệu ZIP hoặc tệp messages.json vào một tệp CSV. Giữ lại ID, thời gian gửi, nội dung và liên kết đến tệp đính kèm.",
+      },
+      "zh-CN": {
+        name: "Discord 消息转 CSV",
+        description:
+          "从 Discord 数据包 ZIP 或 messages.json 文件中提取你发送的消息，合并为一个 CSV 文件。保留 ID、发送时间、消息正文和附件链接。",
+      },
+      "zh-TW": {
+        name: "Discord 訊息轉 CSV",
+        description:
+          "從 Discord 數據包 ZIP 或 messages.json 檔案擷取你傳送的訊息，合併成一個 CSV 檔。保留 ID、傳送時間、訊息內容和附件連結。",
+      },
+    },
+  },
+  {
     slug: "discord-timestamp-generator",
     category: "time",
     icon: "messages-square",

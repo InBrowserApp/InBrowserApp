@@ -1,0 +1,4 @@
+{
+  "name": "Discord 訊息轉 CSV",
+  "description": "從 Discord 數據包 ZIP 或 messages.json 檔案擷取你傳送的訊息，合併成一個 CSV 檔。保留 ID、傳送時間、訊息內容和附件連結。"
+}
