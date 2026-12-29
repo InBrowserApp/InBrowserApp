@@ -92,7 +92,9 @@ test("copies the assumptions, shortfall and selected schedule, then removes stal
   edit(m.shares, "40")
   edit(m.years, "2")
   edit(m.debt, "1050")
-  expect(screen.getByText(m.negative)).toBeTruthy()
+  expect(status.textContent).toBe(m.negative)
+  expect(status.classList.contains("sr-only")).toBe(false)
+  expect(screen.getByText("-1.25")).toBeTruthy()
   fireEvent.click(screen.getByText(m.copy))
   const copied = writeText.mock.calls[0]?.[0]
   expect(copied).toContain(m.debt + "\t1050")

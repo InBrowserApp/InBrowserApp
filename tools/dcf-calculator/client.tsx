@@ -7,6 +7,7 @@ import { BookOpen, Eraser } from "@workspace/ui/icons"
 import { blank, example, calculate, fields, type Field } from "./core/dcf"
 import type english from "./messages/en.json"
 export type Messages = typeof english
+const defaultYears = 5
 const panel = "grid min-w-0 gap-4 rounded-xl border p-4 sm:p-5"
 const action = "h-auto min-h-10 max-w-full whitespace-normal"
 const metrics = [
@@ -30,7 +31,7 @@ export default function DcfCalculator({
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const [input, set] = useState(blank)
-  const [years, setYears] = useState(5)
+  const [years, setYears] = useState(defaultYears)
   const { result, errors } = calculate(input, years, lang)
   const empty = fields.every((k) => !input[k].trim())
   const headings = [m.year, m.flow, m.present]
@@ -59,7 +60,7 @@ export default function DcfCalculator({
       : ""
   function reset(values: typeof blank) {
     set(values)
-    setYears(5)
+    setYears(defaultYears)
     first.current?.focus()
   }
   function field(k: Field) {
@@ -125,7 +126,7 @@ export default function DcfCalculator({
               variant="ghost"
               size="sm"
               className={action}
-              disabled={empty && years === 5}
+              disabled={empty && years === defaultYears}
               onClick={() => reset(blank)}
             >
               <Eraser />
@@ -166,39 +167,42 @@ export default function DcfCalculator({
         </p>
       </fieldset>
       <section className={panel + " bg-muted/30 tabular-nums"}>
-        <div>
-          <p
-            role="status"
-            className={result ? "sr-only" : "text-sm text-muted-foreground"}
-          >
-            {result
-              ? `${m[primary]} ${result[primary]}`
-              : invalid
-                ? m[invalid] + " · " + m[errors[invalid]!]
-                : m.empty}
-          </p>
-          {result && (
-            <dl className="grid min-w-0 gap-2">
-              {summary.map((k) => (
-                <div
-                  key={k}
-                  className={
-                    "flex flex-wrap justify-between gap-x-3 " +
-                    (k === "enterprise" || k === "equity" || k === "perShare"
-                      ? "font-medium"
-                      : "text-sm text-muted-foreground")
-                  }
-                >
-                  <dt>{m[k]}</dt>
-                  <dd>
-                    <bdi dir="ltr">{result[k]}</bdi>
-                  </dd>
-                </div>
-              ))}
-            </dl>
-          )}
-          {result?.negative && <p className="mt-2 text-sm">{m.negative}</p>}
-        </div>
+        <p
+          role="status"
+          className={
+            result && !result.negative
+              ? "sr-only"
+              : "text-sm text-muted-foreground"
+          }
+        >
+          {result
+            ? result.negative
+              ? m.negative
+              : `${m[primary]} ${result[primary]}`
+            : invalid
+              ? m[invalid] + " · " + m[errors[invalid]!]
+              : m.empty}
+        </p>
+        {result && (
+          <dl className="grid min-w-0 gap-2">
+            {summary.map((k) => (
+              <div
+                key={k}
+                className={
+                  "flex flex-wrap justify-between gap-x-3 " +
+                  (k === "enterprise" || k === "equity" || k === "perShare"
+                    ? "font-medium"
+                    : "text-sm text-muted-foreground")
+                }
+              >
+                <dt>{m[k]}</dt>
+                <dd>
+                  <bdi dir="ltr">{result[k]}</bdi>
+                </dd>
+              </div>
+            ))}
+          </dl>
+        )}
         {rows && (
           <div className="min-w-0 overflow-x-auto">
             <table className="w-full text-end text-sm">
