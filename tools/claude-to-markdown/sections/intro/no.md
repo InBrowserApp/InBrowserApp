@@ -2,6 +2,8 @@
 
 Åpne Claude på nettet eller skrivebordet og be om en dataeksport under **Settings → Privacy**. Last ned ZIP-filen fra e-posten når den er klar. Åpne ZIP-filen her, eller pakk den ut og velg bare `conversations.json`. En Claude Code-øktlogg eller en delt samtalelenke bruker et annet format.
 
+Hvis du bare fikk `manifest.json`, laster du ned dataene dine via lenkene i filen. Åpne én ZIP-fil om gangen her.
+
 Søk etter tittel, velg en samtale og kopier Markdown eller lagre én **.md**-fil. ZIP-filen du laster ned, inneholder alle lesbare samtaler, også når et søk er aktivt. Nummererte filnavn holder samtaler med samme tittel atskilt. For Obsidian kan du pakke ut ZIP-filen i en mappe i hvelvet ditt.
 
 ## Hva finnes i hvert notat?

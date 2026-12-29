@@ -2,6 +2,8 @@
 
 Claude'un web veya masaüstü sürümünde **Ayarlar → Gizlilik** bölümünü açıp veri dışa aktarımı isteyin. Hazır olduğunda e-postadaki ZIP dosyasını indirin. ZIP dosyasını burada açın veya çıkarıp yalnızca `conversations.json` dosyasını seçin. Claude Code oturum günlüğü ve paylaşılan sohbet bağlantısı farklı biçimler kullanır.
 
+Yalnızca `manifest.json` dosyası indiyse içindeki bağlantılardan verilerinizi indirin. ZIP dosyalarını burada tek tek açın.
+
 Başlığa göre arayın, bir konuşma seçin ve Markdown metnini kopyalayın veya tek bir **.md** dosyası kaydedin. İndirilen ZIP, arama etkin olsa bile okunabilir tüm konuşmaları içerir. Numaralı dosya adları, aynı başlıklı konuşmaları ayrı tutar. Notları Obsidian'da kullanmak için ZIP'i kasanızdaki bir klasöre çıkarın.
 
 ## Her notta neler bulunur?

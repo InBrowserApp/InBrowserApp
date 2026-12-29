@@ -2,6 +2,8 @@
 
 Open Claude op het web of op de desktop en vraag onder **Settings → Privacy** een gegevensexport aan. Download de ZIP uit de e-mail zodra die klaar is. Open de ZIP hier, of pak hem uit en selecteer alleen `conversations.json`. Een Claude Code-sessielog of gedeelde chatlink heeft een ander formaat.
 
+Heb je alleen `manifest.json` ontvangen? Download je gegevens via de links in dat bestand en open de ZIP-bestanden hier een voor een.
+
 Zoek op titel, selecteer een gesprek en kopieer de Markdown of sla één **.md**-bestand op. De gedownloade ZIP bevat alle leesbare chats, ook als er een zoekopdracht actief is. Genummerde bestandsnamen houden chats met dezelfde titel apart. Pak de ZIP voor Obsidian uit in een map in je vault.
 
 ## Wat staat er in elke notitie?

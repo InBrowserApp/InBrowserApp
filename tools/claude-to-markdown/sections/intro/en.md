@@ -2,6 +2,8 @@
 
 In Claude’s privacy settings, request a data export. When the download is ready, save the ZIP and open it here. If you already unpacked it, choose `conversations.json`. The converter reads that file in your browser. Your chat history stays on your device.
 
+If Claude gives you only `manifest.json`, follow the links in that file to download your data. Open each ZIP separately here.
+
 Search by conversation title and select a match. Copy the Markdown into a note, or save the conversation as a `.md` file. Download all as ZIP saves every readable conversation, even when a search is active. Extract the notes into an Obsidian vault or a folder you can search offline.
 
 ## What ends up in each file?

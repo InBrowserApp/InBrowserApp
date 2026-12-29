@@ -2,6 +2,8 @@
 
 No Claude na web ou no desktop, abra **Configurações → Privacidade** e solicite uma exportação de dados. Baixe o ZIP do email quando estiver pronto. Abra o ZIP aqui ou extraia-o e selecione apenas `conversations.json`. Um registro de sessão do Claude Code ou um link de conversa compartilhada usa outro formato.
 
+Se você recebeu apenas o arquivo `manifest.json`, use os links nele para baixar seus dados. Abra aqui um arquivo ZIP por vez.
+
 Pesquise por título, selecione uma conversa e copie o Markdown ou salve um arquivo **.md**. O ZIP baixado inclui todas as conversas legíveis, mesmo com uma pesquisa ativa. Nomes numerados mantêm separadas conversas com o mesmo título. Para usar as notas no Obsidian, extraia o ZIP em uma pasta do seu cofre.
 
 ## O que aparece em cada nota?

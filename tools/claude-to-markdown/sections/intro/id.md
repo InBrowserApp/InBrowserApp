@@ -2,6 +2,8 @@
 
 Di Claude versi web atau desktop, buka **Pengaturan → Privasi** dan minta ekspor data. Setelah siap, unduh ZIP dari email. Buka ZIP di sini, atau ekstrak dan pilih hanya `conversations.json`. Log sesi Claude Code dan tautan chat bersama menggunakan format yang berbeda.
 
+Jika Anda hanya mendapatkan `manifest.json`, gunakan tautan di dalamnya untuk mengunduh data. Buka berkas ZIP satu per satu di sini.
+
 Cari berdasarkan judul, pilih percakapan, lalu salin Markdown atau simpan satu berkas **.md**. ZIP yang diunduh mencakup semua chat yang terbaca, bahkan saat pencarian aktif. Nama berkas bernomor memisahkan chat dengan judul yang sama. Untuk memakai catatan di Obsidian, ekstrak ZIP ke folder di vault Anda.
 
 ## Apa isi setiap catatan?
