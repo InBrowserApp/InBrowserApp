@@ -6,7 +6,7 @@ Chọn ngày bắt đầu. Bảng gồm bảy ngày liên tiếp, kể cả khi 
 
 Mỗi ô ghi đầy đủ kết quả của một lần đo, tính bằng milimét thủy ngân (mmHg). Ghi huyết áp **tâm thu** trước, rồi đến huyết áp **tâm trương**. Nếu máy lần lượt hiển thị 126 và 78, sau đó 123 và 76, ghi `126/78` vào ô đầu và `123/76` vào ô thứ hai. Đây chỉ là ví dụ về cách ghi, không phải chỉ số mục tiêu.
 
-Ghi số nhịp tim mỗi phút vào cột mạch. Cột ghi chú dành cho những điều bạn muốn trao đổi khi đi khám, chẳng hạn như thay vòng bít hoặc đo lại.
+Ghi giờ đo thực tế dưới chữ “Sáng” hoặc “Tối”, ví dụ 7 giờ 30 sáng. Ghi số nhịp tim mỗi phút vào cột mạch. Cột ghi chú dành cho những điều bạn muốn trao đổi khi đi khám, chẳng hạn như thay vòng bít hoặc đo lại.
 
 ## Nên ghi huyết áp bao lâu một lần?
 

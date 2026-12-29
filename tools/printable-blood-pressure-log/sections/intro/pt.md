@@ -6,7 +6,7 @@ Escolha a data inicial. A tabela cobre sete dias seguidos, mesmo na virada do m�
 
 Cada campo recebe uma medida completa em milímetros de mercúrio (mmHg). Anote primeiro a pressão **sistólica** e depois a **diastólica**. Se o aparelho mostrar 126 por 78 e depois 123 por 76, escreva `126/78` no primeiro campo e `123/76` no segundo. São exemplos de preenchimento, não metas.
 
-Anote o pulso em batimentos por minuto. Use as notas para lembrar o que deseja comentar na consulta, como uma troca de braçadeira ou uma medição repetida.
+Escreva o horário da medição abaixo de “Manhã” ou “Noite”, por exemplo, 7h30. Anote o pulso em batimentos por minuto. Use as notas para lembrar o que deseja comentar na consulta, como uma troca de braçadeira ou uma medição repetida.
 
 ## Com que frequência registrar a pressão?
 

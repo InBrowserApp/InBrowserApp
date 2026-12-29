@@ -6,7 +6,7 @@ Velg startdato. Skjemaet dekker sju dager på rad, også over et måneds- eller 
 
 Hvert felt rommer én fullstendig måling i millimeter kvikksølv (mmHg). Skriv først **overtrykket** (systolisk) og så **undertrykket** (diastolisk). Viser apparatet 126 over 78 og deretter 123 over 76, skriver du `126/78` i første felt og `123/76` i andre. Tallene er eksempler på utfylling, ikke målverdier.
 
-Noter pulsen i slag per minutt. I notatfeltet kan du skrive det du vil ta opp på timen, som bytte av mansjett eller en ny måling.
+Skriv klokkeslettet for målingen under «Morgen» eller «Kveld», for eksempel kl. 07.30. Noter pulsen i slag per minutt. I notatfeltet kan du skrive det du vil ta opp på timen, som bytte av mansjett eller en ny måling.
 
 ## Hvor ofte skal jeg notere blodtrykket?
 
