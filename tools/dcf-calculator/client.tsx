@@ -34,9 +34,8 @@ export default function DcfCalculator({
   const { result, errors } = calculate(input, years, lang)
   const empty = fields.every((k) => !input[k].trim())
   const headings = [m.year, m.flow, m.present]
-  const yearLabels = Array.from({ length: 10 }, (_, i) =>
-    (i + 1).toLocaleString(lang)
-  )
+  const year = new Intl.NumberFormat(lang).format
+  const yearLabels = Array.from({ length: 10 }, (_, i) => year(i + 1))
   const rows = result?.rows.map((r, i) => [yearLabels[i], ...r])
   const invalid = fields.find((k) => errors[k])
   const primary = result?.perShare ? "perShare" : "equity"
