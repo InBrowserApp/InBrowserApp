@@ -1,0 +1,15 @@
+{
+  "title": "Tajuk (pilihan)",
+  "items": "Item senarai semak",
+  "hint": "Satu item setiap baris. Biarkan kosong untuk helaian kosong.",
+  "paper": "Saiz kertas",
+  "letter": "US Letter",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "print": "Cetak atau simpan sebagai PDF",
+  "preview": "Pratonton",
+  "blank": "Senarai semak kosong",
+  "sampleTitle": "Sebelum keluar rumah",
+  "sample": "Bawa pengecas\nSiram pokok\nTutup tingkap\nBawa kunci",
+  "large": "Bahagikan senarai kepada beberapa kumpulan dengan maksimum 500 item dan 100,000 aksara setiap kumpulan."
+}

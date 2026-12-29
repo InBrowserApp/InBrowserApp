@@ -5798,6 +5798,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-blood-pressure-log",
   },
   {
+    category: "document",
+    name: "Kreator list kontrolnych do druku",
+    slug: "printable-checklist-maker",
+  },
+  {
     category: "pdf",
     name: "Szablony kół do wydruku",
     slug: "printable-circle-templates",

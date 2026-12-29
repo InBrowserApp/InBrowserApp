@@ -1,0 +1,15 @@
+{
+  "title": "Titel (optioneel)",
+  "items": "Punten op de checklist",
+  "hint": "Eén punt per regel. Laat leeg voor een blanco blad.",
+  "paper": "Papierformaat",
+  "letter": "US Letter",
+  "example": "Voorbeeld proberen",
+  "clear": "Wissen",
+  "print": "Afdrukken of opslaan als pdf",
+  "preview": "Voorbeeld",
+  "blank": "Blanco checklist",
+  "sampleTitle": "Voor vertrek",
+  "sample": "Opladers inpakken\nPlanten water geven\nRamen sluiten\nSleutels meenemen",
+  "large": "Verdeel de lijst in kleinere delen van maximaal 500 punten en 100.000 tekens per deel."
+}

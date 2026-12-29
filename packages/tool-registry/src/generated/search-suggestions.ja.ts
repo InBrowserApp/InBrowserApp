@@ -5798,6 +5798,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-blood-pressure-log",
   },
   {
+    category: "document",
+    name: "印刷用チェックリスト作成ツール",
+    slug: "printable-checklist-maker",
+  },
+  {
     category: "pdf",
     name: "印刷用の円形型紙作成ツール",
     slug: "printable-circle-templates",

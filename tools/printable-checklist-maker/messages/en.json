@@ -1,0 +1,15 @@
+{
+  "title": "Title (optional)",
+  "items": "Checklist items",
+  "hint": "One item per line. Leave empty for a blank sheet.",
+  "paper": "Paper size",
+  "letter": "US Letter",
+  "example": "Try an example",
+  "clear": "Clear",
+  "print": "Print or save as PDF",
+  "preview": "Preview",
+  "blank": "Blank checklist",
+  "sampleTitle": "Before leaving home",
+  "sample": "Pack chargers\nWater the plants\nClose the windows\nTake the keys",
+  "large": "Split the list into smaller batches of up to 500 items and 100,000 characters each."
+}

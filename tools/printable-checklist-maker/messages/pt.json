@@ -1,0 +1,15 @@
+{
+  "title": "Título (opcional)",
+  "items": "Itens da lista",
+  "hint": "Um item por linha. Deixe em branco para obter uma folha vazia.",
+  "paper": "Tamanho do papel",
+  "letter": "US Letter",
+  "example": "Testar um exemplo",
+  "clear": "Limpar",
+  "print": "Imprimir ou salvar como PDF",
+  "preview": "Prévia",
+  "blank": "Lista de verificação em branco",
+  "sampleTitle": "Antes de sair de casa",
+  "sample": "Guardar os carregadores\nRegar as plantas\nFechar as janelas\nPegar as chaves",
+  "large": "Divida a lista em grupos de até 500 itens e 100.000 caracteres cada."
+}

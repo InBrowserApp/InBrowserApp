@@ -1,0 +1,15 @@
+{
+  "title": "Tytuł (opcjonalnie)",
+  "items": "Pozycje listy kontrolnej",
+  "hint": "Jedna pozycja w wierszu. Pozostaw pole puste, aby otrzymać pusty arkusz.",
+  "paper": "Rozmiar papieru",
+  "letter": "US Letter",
+  "example": "Wypróbuj przykład",
+  "clear": "Wyczyść",
+  "print": "Drukuj lub zapisz jako PDF",
+  "preview": "Podgląd",
+  "blank": "Pusta lista kontrolna",
+  "sampleTitle": "Przed wyjściem z domu",
+  "sample": "Spakuj ładowarki\nPodlej rośliny\nZamknij okna\nWeź klucze",
+  "large": "Podziel listę na mniejsze części zawierające maksymalnie 500 pozycji i 100 000 znaków każda."
+}

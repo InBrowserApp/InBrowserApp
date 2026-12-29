@@ -1,0 +1,15 @@
+{
+  "title": "Titre (facultatif)",
+  "items": "Éléments de la liste",
+  "hint": "Un élément par ligne. Laissez vide pour obtenir une feuille vierge.",
+  "paper": "Format du papier",
+  "letter": "US Letter",
+  "example": "Essayer un exemple",
+  "clear": "Effacer",
+  "print": "Imprimer ou enregistrer en PDF",
+  "preview": "Aperçu",
+  "blank": "Liste à cocher vierge",
+  "sampleTitle": "Avant de quitter la maison",
+  "sample": "Ranger les chargeurs\nArroser les plantes\nFermer les fenêtres\nPrendre les clés",
+  "large": "Divisez la liste en lots de 500 éléments et de 100 000 caractères maximum."
+}

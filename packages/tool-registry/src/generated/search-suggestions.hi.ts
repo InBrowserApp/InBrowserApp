@@ -5798,6 +5798,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-blood-pressure-log",
   },
   {
+    category: "document",
+    name: "प्रिंट करने योग्य चेकलिस्ट बनाने का टूल",
+    slug: "printable-checklist-maker",
+  },
+  {
     category: "pdf",
     name: "प्रिंट करने योग्य गोल टेम्पलेट",
     slug: "printable-circle-templates",

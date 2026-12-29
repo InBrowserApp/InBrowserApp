@@ -1,0 +1,15 @@
+{
+  "title": "Titel (optional)",
+  "items": "Punkte der Checkliste",
+  "hint": "Ein Punkt pro Zeile. Für ein leeres Blatt das Feld frei lassen.",
+  "paper": "Papierformat",
+  "letter": "US Letter",
+  "example": "Beispiel ausprobieren",
+  "clear": "Leeren",
+  "print": "Drucken oder als PDF speichern",
+  "preview": "Vorschau",
+  "blank": "Leere Checkliste",
+  "sampleTitle": "Vor dem Verlassen des Hauses",
+  "sample": "Ladegeräte einpacken\nPflanzen gießen\nFenster schließen\nSchlüssel mitnehmen",
+  "large": "Teile die Liste in kleinere Abschnitte mit jeweils höchstens 500 Punkten und 100.000 Zeichen auf."
+}

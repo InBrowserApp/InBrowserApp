@@ -1,0 +1,15 @@
+{
+  "title": "Tiêu đề (không bắt buộc)",
+  "items": "Các mục trong danh sách",
+  "hint": "Mỗi dòng một mục. Để trống để tạo mẫu trống.",
+  "paper": "Khổ giấy",
+  "letter": "US Letter",
+  "example": "Dùng thử ví dụ",
+  "clear": "Xóa",
+  "print": "In hoặc lưu dưới dạng PDF",
+  "preview": "Xem trước",
+  "blank": "Danh sách kiểm tra trống",
+  "sampleTitle": "Trước khi ra khỏi nhà",
+  "sample": "Mang theo bộ sạc\nTưới cây\nĐóng cửa sổ\nMang theo chìa khóa",
+  "large": "Chia danh sách thành các phần, mỗi phần tối đa 500 mục và 100.000 ký tự."
+}
