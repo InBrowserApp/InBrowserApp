@@ -115,7 +115,7 @@ export default function TenFrameGenerator({
                 {show && (
                   <text
                     x="50"
-                    y={double ? 100 : 52}
+                    y={frameHeight + 12}
                     textAnchor="middle"
                     fontWeight="bold"
                     fontSize="11"
