@@ -14,6 +14,6 @@ Für insgesamt 20 % darf der Saldo höchstens 400 betragen. Eine Zahlung von 100
 
 ## Welchen Saldo sollten Sie verwenden?
 
-Für die Sicht möglicher Kreditgeber nutzen Sie die Salden Ihrer Kreditauskunft. Anbieter melden oft den Abrechnungssaldo; eine kürzliche Zahlung kann daher verzögert erscheinen. Für die Zahlungsplanung nutzen Sie aktuelle Salden und setzen voraus, dass keine neuen Umsätze, Zinsen oder Limitänderungen hinzukommen.
+Enthält Ihre Kreditauskunft offene Salden und Kreditlimits, können Sie damit die Auslastung aus Sicht eines Kreditgebers schätzen. Je nach Meldetermin fehlen eventuell noch kürzlich geleistete Zahlungen. Planen Sie Ihre Zahlung mit den aktuellen Salden und Limits, sofern keine weiteren Belastungen, Zinsen oder Limitänderungen hinzukommen.
 
 Ein Zielwert dient der Planung. Kein bestimmter Prozentsatz garantiert eine Kreditwürdigkeit; Schulden oder Zinsen sind dafür nicht notwendig. Die berechnete Zahlung ersetzt nicht den fälligen Rechnungsbetrag. Vergleichen Sie die [Kosten von Mindestzahlungen](../credit-card-minimum-payment-calculator/) oder [planen Sie die Tilgung mehrerer Schulden](../debt-payoff-calculator/).

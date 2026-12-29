@@ -14,6 +14,6 @@ Untuk mencapai 20% secara keseluruhan, total saldo harus paling banyak 400. Baya
 
 ## Saldo mana yang digunakan?
 
-Gunakan saldo pada laporan kredit untuk memperkirakan apa yang mungkin dilihat pemberi pinjaman. Penerbit sering melaporkan saldo tagihan, sehingga pembayaran terbaru mungkin belum langsung terlihat. Untuk merencanakan pembayaran, gunakan saldo saat ini dengan asumsi tidak ada transaksi baru, bunga, atau perubahan limit.
+Jika laporan kredit Anda mencantumkan saldo terutang dan limit kredit, gunakan keduanya untuk memperkirakan rasio penggunaan yang mungkin dilihat pemberi pinjaman. Jadwal pelaporan berbeda-beda, jadi pembayaran terbaru mungkin belum terlihat. Untuk merencanakan pembayaran, gunakan saldo terutang dan limit saat ini dengan asumsi tidak ada transaksi baru, tambahan bunga, atau perubahan limit.
 
 Target adalah pilihan untuk perencanaan. Persentase tertentu tidak menjamin skor kredit, dan Anda tidak perlu menyisakan utang atau membayar bunga untuk membangun kredit. Hasil pembayaran tidak menggantikan jumlah tagihan yang jatuh tempo. Bandingkan [biaya membayar minimum](../credit-card-minimum-payment-calculator/) atau [rencanakan pembayaran beberapa utang](../debt-payoff-calculator/).

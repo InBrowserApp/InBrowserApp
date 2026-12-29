@@ -14,6 +14,6 @@ Thẻ đầu có dư nợ 400 và hạn mức 500, tỷ lệ sử dụng là 80%
 
 ## Nên dùng số dư nào?
 
-Dùng số dư trong báo cáo tín dụng để kiểm tra thông tin bên cho vay có thể thấy. Tổ chức phát hành thường báo cáo số dư trên sao kê, nên khoản thanh toán gần đây có thể mất thời gian mới xuất hiện. Để lập kế hoạch trả nợ, hãy dùng dư nợ hiện tại và giả định không phát sinh giao dịch, lãi hoặc thay đổi hạn mức.
+Nếu báo cáo tín dụng có cả dư nợ và hạn mức tín dụng, hãy dùng các số liệu này để ước tính tỷ lệ sử dụng mà bên cho vay có thể thấy. Thời điểm báo cáo khác nhau nên các khoản vừa thanh toán có thể chưa được cập nhật. Để lập kế hoạch trả nợ, hãy dùng dư nợ và hạn mức hiện tại, giả định không phát sinh giao dịch mới hoặc tiền lãi và hạn mức không thay đổi.
 
 Mục tiêu là lựa chọn để lập kế hoạch. Không có tỷ lệ cụ thể nào đảm bảo điểm tín dụng; bạn cũng không cần duy trì nợ hay trả lãi để xây dựng tín dụng. Số tiền tính được không thay thế khoản phải trả trên sao kê. Hãy so sánh [chi phí chỉ trả mức tối thiểu](../credit-card-minimum-payment-calculator/) hoặc [lập kế hoạch trả nhiều khoản nợ](../debt-payoff-calculator/).

@@ -91,10 +91,7 @@ export default function CreditUtilizationCalculator({
   function field(key: keyof Card | "target", i = 0) {
     const value = key === "target" ? target : cards[i]![key]
     const invalid =
-      key === "target"
-        ? targetError
-        : !!value.trim() &&
-          (key === "limit" ? !rows[i]!.limit : rows[i]!.balance === null)
+      key === "target" ? targetError : !!value.trim() && rows[i]![key] === null
     const keyId = id + key + i
     return (
       <div className="row-span-3 grid min-w-0 grid-rows-subgrid gap-1.5 text-sm">

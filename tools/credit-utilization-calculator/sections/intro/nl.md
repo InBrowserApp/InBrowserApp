@@ -14,6 +14,6 @@ Voor 20% totaal mag het gezamenlijke saldo hoogstens 400 zijn. Een betaling van 
 
 ## Welk saldo gebruik je?
 
-Gebruik de saldi uit je kredietrapport om te zien wat een kredietverstrekker mogelijk ziet. Aanbieders melden vaak het saldo van het afschrift, waardoor een recente betaling later kan verschijnen. Gebruik actuele saldi om een betaling te plannen, ervan uitgaande dat er geen nieuwe uitgaven, rente of limietwijzigingen zijn.
+Staan de openstaande bedragen en kredietlimieten in je kredietoverzicht? Daarmee kun je inschatten welke kredietbenutting een kredietverstrekker mogelijk ziet. De rapportagedatum verschilt per aanbieder, waardoor recente betalingen nog kunnen ontbreken. Gebruik voor je aflosplan de huidige bedragen en limieten. De berekening gaat uit van geen nieuwe uitgaven, rente of wijzigingen in de limieten.
 
 Een doel is een keuze voor je planning. Geen enkel percentage garandeert een kredietscore en je hoeft geen schuld aan te houden of rente te betalen om een kredietgeschiedenis op te bouwen. De berekende betaling vervangt niet het verschuldigde bedrag op je afschrift. Vergelijk de [kosten van minimale betalingen](../credit-card-minimum-payment-calculator/) of [plan de aflossing van meerdere schulden](../debt-payoff-calculator/).

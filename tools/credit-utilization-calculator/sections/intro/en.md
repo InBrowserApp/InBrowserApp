@@ -14,6 +14,6 @@ To reach 20% overall, the combined balance must be at most 400. Paying 100 on th
 
 ## Which balance should you use?
 
-Use the balances on your credit report to check what a lender might see. Issuers often report a statement balance, so a recent payment may take time to appear. Use current balances to plan a payment, assuming no new charges, interest or limit changes.
+If your credit report lists balances and credit limits, use them to estimate the utilization a lender might see. Reporting dates vary, so recent payments may not appear yet. To plan a payment, use current balances and limits, assuming no new charges, interest or changes to your limits.
 
 A target is a planning choice. No particular percentage guarantees a credit score, and you don’t need to carry debt or pay interest to build credit. The calculated payment doesn’t replace the amount due on your statement. Compare the [cost of making minimum payments](../credit-card-minimum-payment-calculator/) or [plan payments across several debts](../debt-payoff-calculator/).

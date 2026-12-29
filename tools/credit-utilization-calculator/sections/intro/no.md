@@ -14,6 +14,6 @@ For å nå 20 % samlet må saldoen være høyst 400. En betaling på 100 på det
 
 ## Hvilken saldo bør du bruke?
 
-Bruk saldoene i kredittrapporten for å se hva en långiver kan se. Utstedere rapporterer ofte saldoen på kontoutskriften, så en nylig betaling kan vises senere. Bruk gjeldende saldoer til å planlegge betaling, forutsatt ingen nye kjøp, renter eller grenseendringer.
+Hvis kredittrapporten din viser utestående saldoer og kredittgrenser, kan du bruke dem til å anslå hvilken kredittutnyttelse en långiver kan se. Rapporteringstidspunktene varierer, så nylige innbetalinger vises kanskje ikke ennå. Bruk dagens saldoer og grenser når du planlegger en betaling. Beregningen forutsetter at det ikke kommer nye belastninger, renter eller endringer i grensene.
 
 Målet er et planleggingsvalg. Ingen bestemt prosent garanterer en kredittscore, og du trenger ikke beholde gjeld eller betale renter for å bygge kreditthistorikk. Beregnet betaling erstatter ikke beløpet som forfaller på kontoutskriften. Sammenlign [kostnaden ved minstebetalinger](../credit-card-minimum-payment-calculator/) eller [planlegg betaling av flere gjeldsposter](../debt-payoff-calculator/).

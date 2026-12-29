@@ -4,7 +4,7 @@ Masukkan baki tertunggak dan had bagi setiap akaun kredit pusingan. Sertakan kad
 
 Jika beberapa kad dalam akaun yang sama berkongsi had kredit, seperti kad utama dan kad tambahan, masukkan jumlah baki tertunggak dan had bersama sekali sahaja dalam satu baris.
 
-Bahagikan jumlah baki dengan jumlah had dan darabkan dengan 100. **Jangan puratakan peratusan setiap kad.** Kad dengan had lebih tinggi mempunyai lebih berat.
+Bahagikan jumlah baki dengan jumlah had dan darabkan dengan 100. **Jangan puratakan peratusan setiap kad.** Kad dengan had kredit yang lebih tinggi memberi kesan yang lebih besar kepada nisbah keseluruhan.
 
 ## Dua kad dengan had berbeza
 
@@ -14,6 +14,6 @@ Untuk mencapai 20% secara keseluruhan, jumlah baki mestilah tidak melebihi 400. 
 
 ## Baki manakah patut digunakan?
 
-Gunakan baki dalam laporan kredit untuk melihat apa yang mungkin dilihat pemberi pinjaman. Pengeluar kad sering melaporkan baki penyata, jadi bayaran terkini mungkin mengambil masa untuk muncul. Untuk merancang bayaran, gunakan baki semasa dengan andaian tiada caj baharu, faedah atau perubahan had.
+Jika laporan kredit anda menyatakan baki tertunggak dan had kredit, gunakan kedua-duanya untuk menganggarkan nisbah penggunaan yang mungkin dilihat oleh pemberi pinjaman. Tarikh pelaporan berbeza-beza, jadi bayaran terkini mungkin belum dipaparkan. Untuk merancang bayaran, gunakan baki dan had semasa dengan andaian tiada caj baharu, faedah tambahan atau perubahan had.
 
 Sasaran ialah pilihan perancangan. Tiada peratus tertentu menjamin skor kredit, dan anda tidak perlu menyimpan hutang atau membayar faedah untuk membina kredit. Bayaran yang dikira tidak menggantikan amaun yang perlu dibayar pada penyata. Bandingkan [kos bayaran minimum](../credit-card-minimum-payment-calculator/) atau [rancang bayaran beberapa hutang](../debt-payoff-calculator/).

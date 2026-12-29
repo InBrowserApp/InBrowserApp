@@ -14,6 +14,6 @@ Para chegar a 20% no total, o saldo conjunto deve ser no máximo 400. Pagar 100 
 
 ## Que saldo deve usar?
 
-Use os saldos do seu relatório de crédito para verificar o que um credor poderá ver. Os emissores comunicam frequentemente o saldo do extrato, pelo que um pagamento recente pode demorar a aparecer. Para planear um pagamento, use os saldos atuais, supondo que não há novos encargos, juros ou alterações de limite.
+Se o seu relatório de crédito indicar os saldos em dívida e os limites de crédito, use esses valores para estimar a taxa de utilização que um credor poderá ver. As datas de comunicação variam, pelo que os pagamentos recentes podem ainda não constar do relatório. Para planear um pagamento, use os saldos e limites atuais, supondo que não há novos encargos, juros ou alterações dos limites.
 
 O objetivo é uma opção de planeamento. Nenhuma percentagem garante uma pontuação de crédito e não é necessário manter dívida ou pagar juros para criar histórico. O pagamento calculado não substitui o montante devido no extrato. Compare o [custo dos pagamentos mínimos](../credit-card-minimum-payment-calculator/) ou [planeie o pagamento de várias dívidas](../debt-payoff-calculator/).

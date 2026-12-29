@@ -14,6 +14,6 @@ Pour atteindre 20 % au total, le solde combiné doit être au plus de 400. Payer
 
 ## Quel solde utiliser ?
 
-Utilisez les soldes de votre dossier de crédit pour estimer ce qu’un prêteur pourrait voir. Les émetteurs déclarent souvent le solde du relevé : un paiement récent peut donc mettre du temps à apparaître. Pour planifier un paiement, utilisez les soldes actuels en supposant qu’il n’y aura ni nouveaux frais, ni intérêts, ni changement de plafond.
+Si votre dossier de crédit indique les soldes dus et les limites de crédit, utilisez ces chiffres pour estimer le taux d’utilisation qu’un prêteur pourrait voir. Les dates de transmission varient, si bien qu’un paiement récent peut ne pas encore apparaître. Pour planifier un paiement, utilisez les soldes et les limites actuels en supposant qu’il n’y aura ni nouveaux débits, ni intérêts, ni changement de limite.
 
 L’objectif sert à planifier. Aucun pourcentage ne garantit une cote de crédit et il n’est pas nécessaire de conserver une dette ni de payer des intérêts pour bâtir son crédit. Le paiement calculé ne remplace pas la somme due sur le relevé. Comparez le [coût des paiements minimums](../credit-card-minimum-payment-calculator/) ou [planifiez le remboursement de plusieurs dettes](../debt-payoff-calculator/).

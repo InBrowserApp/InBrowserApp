@@ -14,6 +14,6 @@ Para alcanzar el 20 % total, el saldo conjunto debe ser como máximo 400. Pagar 
 
 ## ¿Qué saldo debes usar?
 
-Usa los saldos de tu informe crediticio para comprobar lo que podría ver un prestamista. Las entidades suelen comunicar el saldo del extracto, por lo que un pago reciente puede tardar en aparecer. Para planificar un pago, usa los saldos actuales suponiendo que no haya nuevos cargos, intereses ni cambios de límite.
+Si tu informe de crédito incluye saldos pendientes y límites de crédito, úsalos para estimar la utilización que podría ver un prestamista. Las fechas de actualización varían, por lo que quizá aún no aparezcan los pagos recientes. Para planificar un pago, usa los saldos y límites actuales suponiendo que no haya nuevos cargos, intereses ni cambios de límite.
 
 El objetivo es una herramienta de planificación. Ningún porcentaje garantiza una puntuación crediticia y no necesitas mantener deudas ni pagar intereses para crear historial. El pago calculado no sustituye al importe exigido en el extracto. Compara el [coste de los pagos mínimos](../credit-card-minimum-payment-calculator/) o [planifica el pago de varias deudas](../debt-payoff-calculator/).

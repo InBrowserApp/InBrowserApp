@@ -14,6 +14,6 @@ Per arrivare al 20% complessivo, il saldo totale deve essere al massimo 400. Pag
 
 ## Quale saldo usare?
 
-Usa i saldi del tuo rapporto creditizio per verificare cosa potrebbe vedere un finanziatore. Gli emittenti comunicano spesso il saldo dell’estratto conto, quindi un pagamento recente potrebbe comparire più tardi. Per pianificare un pagamento usa i saldi attuali, ipotizzando che non vi siano nuovi addebiti, interessi o variazioni dei limiti.
+Se il rapporto di credito riporta i saldi dovuti e i limiti di credito, usali per stimare il tasso di utilizzo che potrebbe vedere un finanziatore. Le date di segnalazione variano, quindi i pagamenti recenti potrebbero non risultare ancora. Per pianificare un pagamento, usa i saldi e i limiti attuali, ipotizzando che non ci siano nuovi addebiti, interessi o variazioni dei limiti.
 
 L’obiettivo è una scelta di pianificazione. Nessuna percentuale garantisce un punteggio creditizio e non è necessario mantenere debiti o pagare interessi per costruire una storia creditizia. Il pagamento calcolato non sostituisce l’importo dovuto nell’estratto conto. Confronta il [costo dei pagamenti minimi](../credit-card-minimum-payment-calculator/) o [pianifica il rimborso di più debiti](../debt-payoff-calculator/).

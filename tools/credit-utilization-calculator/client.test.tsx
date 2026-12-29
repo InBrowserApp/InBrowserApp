@@ -36,6 +36,18 @@ it("weights by limit and rounds a payment up to the nearest cent", () => {
   expect(calculate(example, "bad", "en").targetError).toBe(true)
 })
 
+it("includes paid-off cards in the limit and rejects a zero limit", () => {
+  const paidOff = { balance: "0", limit: "1500" }
+  expect(calculate([example[0]!, paidOff], "20", "en").total).toMatchObject({
+    balance: 40000n,
+    limit: 200000n,
+    payment: 0n,
+  })
+  expect(
+    calculate([{ ...paidOff, limit: "0" }], "", "en").total
+  ).toBeUndefined()
+})
+
 const click = (name: string) =>
   fireEvent.click(screen.getByRole("button", { name }))
 const field = (label: string, i = 0) => screen.getAllByLabelText(label)[i]!

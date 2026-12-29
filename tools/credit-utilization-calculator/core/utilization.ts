@@ -19,7 +19,7 @@ export function calculate(cards: Card[], target: string, lang: string) {
   }
   const rows = cards.map((card) => ({
     balance: read(card.balance),
-    limit: read(card.limit),
+    limit: read(card.limit) || null,
   }))
   const rate = read(target, false)
   const targetError = !!target.trim() && (rate === null || rate > 10000n)

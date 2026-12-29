@@ -14,6 +14,6 @@ Aby osiągnąć łącznie 20%, zadłużenie nie może przekraczać 400. Wystarcz
 
 ## Jakiego salda użyć?
 
-Użyj sald z raportu kredytowego, aby sprawdzić, co może widzieć kredytodawca. Wydawcy często przekazują saldo z wyciągu, więc ostatnia wpłata może pojawić się później. Do planowania płatności użyj bieżących sald, zakładając brak nowych transakcji, odsetek i zmian limitów.
+Jeśli raport kredytowy zawiera kwoty zadłużenia i limity kredytowe, możesz na ich podstawie oszacować poziom wykorzystania limitów widoczny dla kredytodawcy. Terminy przekazywania danych są różne, więc ostatnie wpłaty mogą jeszcze nie być widoczne. Planując spłatę, użyj bieżących kwot zadłużenia i limitów, zakładając brak nowych obciążeń, odsetek i zmian limitów.
 
 Cel służy do planowania. Żaden konkretny procent nie gwarantuje oceny kredytowej, a budowanie historii nie wymaga utrzymywania długu ani płacenia odsetek. Obliczona wpłata nie zastępuje kwoty należnej z wyciągu. Porównaj [koszt płatności minimalnych](../credit-card-minimum-payment-calculator/) lub [zaplanuj spłatę kilku długów](../debt-payoff-calculator/).

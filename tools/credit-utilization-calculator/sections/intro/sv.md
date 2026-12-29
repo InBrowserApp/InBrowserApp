@@ -14,6 +14,6 @@ För att nå 20 % totalt får det sammanlagda saldot vara högst 400. En betalni
 
 ## Vilket saldo ska du använda?
 
-Använd saldona i din kreditupplysning för att se vad en långivare kan se. Utgivare rapporterar ofta saldot på kontoutdraget, så en nylig betalning kan synas senare. Använd aktuella saldon för att planera en betalning och anta att inga nya köp, räntor eller gränsändringar tillkommer.
+Om din kreditupplysning visar utestående skulder och kreditgränser kan du använda dem för att uppskatta vilket kreditutnyttjande en långivare kan se. Rapporteringstidpunkterna varierar, så nya betalningar syns kanske inte ännu. Använd aktuella skulder och kreditgränser när du planerar en betalning. Beräkningen förutsätter att inga nya köp eller räntor tillkommer och att kreditgränserna inte ändras.
 
 Ett mål är ett sätt att planera. Ingen viss procentsats garanterar ett kreditbetyg, och du behöver inte ha kvar skuld eller betala ränta för att bygga kredithistorik. Den beräknade betalningen ersätter inte beloppet som förfaller på kontoutdraget. Jämför [kostnaden för minimibetalningar](../credit-card-minimum-payment-calculator/) eller [planera betalningar för flera skulder](../debt-payoff-calculator/).

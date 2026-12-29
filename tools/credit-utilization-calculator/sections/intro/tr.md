@@ -14,6 +14,6 @@ Toplamda %20’ye ulaşmak için borç en fazla 400 olmalıdır. İlk karta 100 
 
 ## Hangi bakiyeyi kullanmalısınız?
 
-Bir kredi verenin görebileceği durumu incelemek için kredi raporunuzdaki bakiyeleri kullanın. Kart kuruluşları sıklıkla ekstre bakiyesini bildirir; bu nedenle son ödeme daha sonra görünebilir. Ödeme planlamak için güncel bakiyeleri kullanın ve yeni harcama, faiz veya limit değişikliği olmadığını varsayın.
+Kredi raporunuzda borç bakiyeleri ve kredi limitleri yer alıyorsa bu bilgilerle kredi verenin görebileceği limit kullanım oranını tahmin edebilirsiniz. Bildirim tarihleri değiştiği için son ödemeler henüz rapora yansımamış olabilir. Ödeme planlarken güncel borç ve limitleri kullanın. Hesaplamada yeni harcama yapılmadığı, faiz işlemediği ve limitlerin değişmediği varsayılır.
 
 Hedef, planlama için bir seçimdir. Belirli bir oran kredi puanını garanti etmez; kredi geçmişi oluşturmak için borç taşımak veya faiz ödemek gerekmez. Hesaplanan ödeme, ekstrede ödenmesi gereken tutarın yerine geçmez. [Asgari ödeme maliyetini](../credit-card-minimum-payment-calculator/) karşılaştırın veya [birden fazla borcun ödemesini planlayın](../debt-payoff-calculator/).
