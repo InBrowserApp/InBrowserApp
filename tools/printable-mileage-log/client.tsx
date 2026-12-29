@@ -13,8 +13,8 @@ export default function MileageLog({ messages: m }: { messages: Messages }) {
   useEffect(() => setReady(true), [])
   const [paper, setPaper] = useState("A4")
   const [unit, setUnit] = useState("km")
-  const sheet = (
-    <div className="mileage-sheet">
+  const heading = (
+    <>
       <div className="mileage-heading">
         <h2>{m.title}</h2>
         <span>{unit === "km" ? m.km : m.miles}</span>
@@ -24,57 +24,59 @@ export default function MileageLog({ messages: m }: { messages: Messages }) {
           <div key={label}>{label}</div>
         ))}
       </div>
-      <table aria-label={m.title}>
-        <colgroup>
-          <col className="mileage-date" />
-          <col className="mileage-route" />
-          <col />
-        </colgroup>
-        <colgroup span={2} className="mileage-number" />
-        <colgroup>
-          <col className="mileage-number" />
-        </colgroup>
-        <thead>
-          <tr>
-            {[m.date, m.route, m.purpose].map((label) => (
-              <th key={label} scope="col" rowSpan={2}>
-                {label}
-              </th>
-            ))}
-            <th scope="colgroup" colSpan={2}>
-              {m.odometer}
+    </>
+  )
+  const table = (
+    <table aria-label={m.title}>
+      <colgroup>
+        <col className="mileage-date" />
+        <col className="mileage-route" />
+        <col />
+      </colgroup>
+      <colgroup span={2} className="mileage-number" />
+      <colgroup>
+        <col className="mileage-number" />
+      </colgroup>
+      <thead>
+        <tr>
+          {[m.date, m.route, m.purpose].map((label) => (
+            <th key={label} scope="col" rowSpan={2}>
+              {label}
             </th>
-            <th scope="col" rowSpan={2}>
-              {m.distance} <bdi>({unit})</bdi>
-            </th>
-          </tr>
-          <tr>
-            <th scope="col">{m.start}</th>
-            <th scope="col">{m.end}</th>
-          </tr>
-        </thead>
-        <tbody>
-          {Array.from({ length: 12 }, (_, i) => (
-            <tr key={i}>
-              <td />
-              <td />
-              <td />
-              <td />
-              <td />
-              <td />
-            </tr>
           ))}
-        </tbody>
-        <tfoot>
-          <tr>
-            <th scope="row" colSpan={5}>
-              {m.total} <bdi>({unit})</bdi>
-            </th>
+          <th scope="colgroup" colSpan={2}>
+            {m.odometer}
+          </th>
+          <th scope="col" rowSpan={2}>
+            {m.distance} <bdi>({unit})</bdi>
+          </th>
+        </tr>
+        <tr>
+          <th scope="col">{m.start}</th>
+          <th scope="col">{m.end}</th>
+        </tr>
+      </thead>
+      <tbody>
+        {Array.from({ length: 12 }, (_, i) => (
+          <tr key={i}>
+            <td />
+            <td />
+            <td />
+            <td />
+            <td />
             <td />
           </tr>
-        </tfoot>
-      </table>
-    </div>
+        ))}
+      </tbody>
+      <tfoot>
+        <tr>
+          <th scope="row" colSpan={5}>
+            {m.total} <bdi>({unit})</bdi>
+          </th>
+          <td />
+        </tr>
+      </tfoot>
+    </table>
   )
   return (
     <fieldset
@@ -112,19 +114,23 @@ export default function MileageLog({ messages: m }: { messages: Messages }) {
           {m.print}
         </Button>
       </div>
-      <div
-        className="mileage-preview"
-        role="region"
-        aria-label={m.title}
-        // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- Allow keyboard scrolling on narrow screens.
-        tabIndex={0}
-      >
-        {sheet}
+      <div className="mileage-preview mileage-sheet">
+        {heading}
+        <div
+          className="mileage-scroll"
+          role="region"
+          aria-label={m.title}
+          // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- Allow keyboard scrolling on narrow screens.
+          tabIndex={0}
+        >
+          {table}
+        </div>
       </div>
       {ready &&
         createPortal(
-          <div className="mileage-print" data-size={paper}>
-            {sheet}
+          <div className="mileage-print mileage-sheet" data-size={paper}>
+            {heading}
+            {table}
           </div>,
           document.body
         )}

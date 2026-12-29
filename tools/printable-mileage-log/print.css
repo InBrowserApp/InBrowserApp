@@ -38,6 +38,7 @@
   width: 26%;
 }
 .mileage-date,
+.mileage-date,
 .mileage-number {
   width: 12%;
 }
@@ -58,14 +59,27 @@
 }
 @media screen {
   .mileage-preview {
-    overflow: auto;
+    min-width: 0;
     border-radius: 0.75rem;
     border: 1px solid var(--border);
     padding: clamp(12px, 2vw, 24px);
     font-size: clamp(12px, 1.4vw, 15px);
   }
-  .mileage-sheet {
+  .mileage-scroll {
+    overflow-x: auto;
+  }
+  .mileage-scroll table {
     min-width: 640px;
+  }
+  @media (max-width: 540px) {
+    .mileage-info {
+      display: grid;
+      gap: 0.5em;
+    }
+    .mileage-heading {
+      flex-wrap: wrap;
+      row-gap: 0.25em;
+    }
   }
 }
 @media print {
