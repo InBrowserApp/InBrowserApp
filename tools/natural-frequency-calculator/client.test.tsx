@@ -132,3 +132,14 @@ test("keeps the measured timing when switching with mass still missing", () => {
   change(m.mass, "2")
   expect(screen.getByText("315.8273408")).toBeTruthy()
 })
+
+test("converting an accepted measurement to grams cannot put it out of range", () => {
+  render(<Client lang="en" messages={m} />)
+  change(m.mass, "2e100")
+  screen.getByText("1e-49 rad/s")
+  change(m.mass + " · " + m.unit, "g")
+  screen.getByDisplayValue("2e103")
+  screen.getByText("1e-49 rad/s")
+  change(m.mass + " · " + m.unit, "kg")
+  screen.getByDisplayValue("2e100")
+})

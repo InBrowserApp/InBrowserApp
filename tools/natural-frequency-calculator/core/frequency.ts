@@ -45,7 +45,7 @@ export function format(value: Decimal | string, lang: string) {
 function parse(
   value: Decimal | string,
   lang: string
-): Decimal | "positive" | "tooLong" | undefined {
+): Decimal | "positive" | "tooLong" | "range" | undefined {
   if (typeof value !== "string") return value
   const raw = value
     .trim()
@@ -55,7 +55,8 @@ function parse(
   const parsed = parseDecimalText(raw, lang, { allowGrouping: false })
   if (parsed.kind !== "valid") return "positive"
   const n = new Decimal(parsed.value)
-  return n.gt(0) ? n : "positive"
+  if (!n.gt(0)) return "positive"
+  return Math.abs(n.e) > 100 ? "range" : n
 }
 export function factor(key: Field, unit: string) {
   return units[key][unit]!
@@ -76,7 +77,6 @@ export function calculate(
   for (const key of fields) {
     const n = parse(input[key], lang)
     if (typeof n === "string") errors[key] = n
-    else if (n && Math.abs(n.e) > 100) errors[key] = "range"
     else if (n) known[key] = n.times(factor(key, selected[key]))
   }
   const [first, second] = fields.map((key) => known[key])
