@@ -47,9 +47,10 @@ export async function convert(files: File[]): Promise<Result> {
       const seen = new Set<string>()
       for (const { path, kind, size } of zip.entries) {
         const channel = path.match(
-          /(?:^|\/)c?(\d{1,20})\/messages\.json$/i
+          /^(?:(?:[^/]+\/)?messages\/)?c?(\d{1,20})\/messages\.json$/i
         )?.[1]
-        if (kind !== "file" || !channel) continue
+        if (kind !== "file" || !channel || path.startsWith("__MACOSX/"))
+          continue
         if (seen.has(channel)) return { error: "error" }
         seen.add(channel)
         sources.push({ channel, size, read: () => zip.readEntry(path) })

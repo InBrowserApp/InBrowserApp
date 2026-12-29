@@ -41,6 +41,24 @@ it("combines channel folders without rounding IDs or loading account data", asyn
   ])
 })
 
+it("only reads channel exports from the messages folder or its extracted root", async () => {
+  const json = JSON.stringify([message])
+  const result = await convert([
+    await archive({
+      "Account/456/messages.json": json,
+      "__MACOSX/Messages/c123/messages.json": "unrelated",
+      "package/Messages/c123/messages.json": json,
+      "c789/messages.json": json,
+    }),
+  ])
+  if ("error" in result) throw Error(result.error)
+  expect(
+    readCsvRows(await result.file.text())
+      .slice(1)
+      .map((row) => row[0])
+  ).toEqual(["123", "789"])
+})
+
 it("protects formula prefixes across batches while retaining original text beyond the preview", async () => {
   const rows = Array(2000).fill({ ...message, Contents: "\u200b＝1;=A1" })
   rows[0] = { ...message, Contents: "x".repeat(900) }
@@ -65,8 +83,8 @@ it("protects formula prefixes across batches while retaining original text beyon
 
 it("does not export duplicate channels, unsupported files or partial archives", async () => {
   const duplicate = await archive({
-    "a/c123/messages.json": "[]",
-    "b/123/messages.json": "[]",
+    "Messages/c123/messages.json": "[]",
+    "Messages/123/messages.json": "[]",
   })
   for (const input of [
     [duplicate],
