@@ -55,6 +55,7 @@ test("leaves the download available after failure", async () => {
   const button = screen.getByRole("button")
   button.focus()
   download()
+  expect(button.matches(":disabled")).toBe(false)
   expect((await screen.findByRole("alert")).textContent).toBe(m.failed)
   expect(document.activeElement).toBe(button)
   download()
