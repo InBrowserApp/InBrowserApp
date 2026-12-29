@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de transmitância térmica de paredes externas",
+  "description": "Calcule a transmitância térmica e a resistência total de uma parede externa. Informe espessuras em mm e condutividades para comparar opções de isolamento."
+}

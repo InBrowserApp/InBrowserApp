@@ -1,0 +1,20 @@
+{
+  "layers": "Couches du mur",
+  "layer": "Couche {n}",
+  "thickness": "Épaisseur",
+  "conductivity": "Conductivité thermique λ",
+  "positive": "Saisissez un nombre supérieur à zéro sans séparateur de milliers.",
+  "add": "Ajouter une couche",
+  "remove": "Supprimer la couche {n}",
+  "clear": "Effacer",
+  "example": "Charger un exemple",
+  "u": "Coefficient U du mur",
+  "total": "Résistance thermique totale",
+  "inside": "Surface intérieure",
+  "outside": "Surface extérieure",
+  "hint": "Pour un mur extérieur vertical à couches continues avec un flux de chaleur horizontal.",
+  "empty": "Indiquez l’épaisseur et la conductivité de chaque couche.",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

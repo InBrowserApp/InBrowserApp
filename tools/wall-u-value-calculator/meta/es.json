@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de transmitancia térmica de muros exteriores",
+  "description": "Calcula la transmitancia térmica y la resistencia total de un muro exterior. Introduce espesores en mm y conductividades para comparar distintos aislamientos."
+}

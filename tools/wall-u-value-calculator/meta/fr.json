@@ -1,0 +1,4 @@
+{
+  "name": "Calcul du coefficient U d’un mur extérieur",
+  "description": "Calculez le coefficient U et la résistance thermique totale d’un mur extérieur. Saisissez les épaisseurs en mm et les conductivités pour comparer les isolants."
+}

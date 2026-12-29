@@ -1,0 +1,20 @@
+{
+  "layers": "Camadas da parede",
+  "layer": "Camada {n}",
+  "thickness": "Espessura",
+  "conductivity": "Condutividade térmica λ",
+  "positive": "Digite um número maior que zero sem separador de milhares.",
+  "add": "Adicionar camada",
+  "remove": "Remover camada {n}",
+  "clear": "Limpar",
+  "example": "Carregar exemplo",
+  "u": "Transmitância da parede (U)",
+  "total": "Resistência térmica total",
+  "inside": "Superfície interna",
+  "outside": "Superfície externa",
+  "hint": "Para paredes externas verticais com camadas contínuas e fluxo de calor horizontal.",
+  "empty": "Informe a espessura e a condutividade de cada camada.",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}
