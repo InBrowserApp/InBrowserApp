@@ -130,7 +130,7 @@ export default function EarningsPerShareCalculator({
                 className={
                   key === "eps" && (result?.[key].length ?? 0) <= 12
                     ? "text-3xl font-semibold sm:text-4xl"
-                    : "text-xl font-semibold"
+                    : "text-base font-semibold text-balance sm:text-xl"
                 }
                 dir="ltr"
               >
