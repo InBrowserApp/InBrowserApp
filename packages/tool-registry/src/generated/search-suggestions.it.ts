@@ -6703,6 +6703,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "shapefile-viewer",
   },
   {
+    category: "finance",
+    name: "Calcolatore dell’indice di Sharpe",
+    slug: "sharpe-ratio-calculator",
+  },
+  {
     category: "music",
     name: "Editor di spartiti",
     slug: "sheet-music-editor",

@@ -1756,6 +1756,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/shapefile-geojson-converter/page"),
   "shapefile-reprojector": () => import("@tool/shapefile-reprojector/page"),
   "shapefile-viewer": () => import("@tool/shapefile-viewer/page"),
+  "sharpe-ratio-calculator": () => import("@tool/sharpe-ratio-calculator/page"),
   "sheet-music-editor": () => import("@tool/sheet-music-editor/page"),
   "shopify-product-csv-validator": () =>
     import("@tool/shopify-product-csv-validator/page"),

@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator for Sharpe-ratio",
+  "description": "Beregn årlig Sharpe-ratio ut fra avkastning og volatilitet, eller lim inn månedsavkastninger. Se meravkastning, standardavvik og risikofri rente."
+}

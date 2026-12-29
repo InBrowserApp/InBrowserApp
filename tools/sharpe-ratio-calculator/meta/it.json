@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore dell’indice di Sharpe",
+  "description": "Calcola l’indice di Sharpe annuo con rendimento e volatilità o incolla i rendimenti mensili. Verifica il rendimento in eccesso, la deviazione standard campionaria e il tasso privo di rischio."
+}

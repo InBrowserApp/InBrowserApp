@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora del ratio de Sharpe",
+  "description": "Calcula el ratio de Sharpe anual con la rentabilidad y la volatilidad o pega las rentabilidades mensuales. Consulta el exceso de rentabilidad y la desviación estándar muestral."
+}

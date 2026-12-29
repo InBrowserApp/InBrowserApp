@@ -1,0 +1,4 @@
+{
+  "name": "Sharpe Ratio Calculator",
+  "description": "Calculate the annual Sharpe ratio from return and volatility or paste monthly returns. Check excess return, sample standard deviation and the risk-free rate."
+}

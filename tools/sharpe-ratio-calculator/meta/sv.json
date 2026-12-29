@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna Sharpekvoten",
+  "description": "Beräkna årlig Sharpekvot utifrån avkastning och volatilitet eller klistra in månadsavkastningar. Se överavkastning, standardavvikelse och riskfri ränta."
+}

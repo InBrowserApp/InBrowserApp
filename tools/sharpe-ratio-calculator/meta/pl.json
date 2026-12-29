@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator wskaźnika Sharpe’a",
+  "description": "Oblicz roczny wskaźnik Sharpe’a na podstawie stopy zwrotu i zmienności lub wklej miesięczne stopy zwrotu. Sprawdź nadwyżkę stopy zwrotu, odchylenie standardowe i stopę wolną od ryzyka."
+}
