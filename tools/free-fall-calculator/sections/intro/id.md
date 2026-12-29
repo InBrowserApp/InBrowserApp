@@ -10,6 +10,8 @@ Pada detik pertama benda jatuh sekitar 4,90 m. Pada detik berikutnya benda jatuh
 
 ## Mengapa pengukuran waktu jatuh dapat menghasilkan tinggi berbeda?
 
+Karena ketinggian sebanding dengan kuadrat waktu, jika waktu yang terukur 10% lebih lama, perkiraan ketinggian akan 21% lebih besar dari nilai sebenarnya.
+
 Jika waktu diukur sampai suara tumbukan terdengar, selang itu juga mencakup waktu yang dibutuhkan suara untuk kembali. Menggunakan seluruh selang tersebut akan menghasilkan perkiraan tinggi yang terlalu besar. Dalam video, hitung jumlah interval bingkai dari pelepasan hingga sentuhan pertama, lalu bagi dengan laju bingkai.
 
 Massa saling menghilangkan dalam persamaan ideal. Di udara, hambatan bergantung pada bentuk, luas, dan kelajuan, sehingga jatuh dari ketinggian besar dan benda ringan dapat menghasilkan hasil yang jauh berbeda dari perkiraan ini. Untuk bola yang dilempar miring, gunakan [kalkulator gerak parabola](../projectile-motion-calculator/). Untuk benda yang sudah bergerak, [kalkulator percepatan](../acceleration-calculator/) menghubungkan kecepatan awal dan akhir dengan waktu yang berlalu.

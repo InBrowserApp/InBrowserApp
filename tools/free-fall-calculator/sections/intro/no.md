@@ -10,6 +10,8 @@ Etter 1 sekund har objektet falt omtrent 4,90 m. I det neste sekundet faller det
 
 ## Hvorfor kan en målt falltid gi en annen høyde?
 
+Fallhøyden er proporsjonal med kvadratet av falltiden. Måler du 10 % for lang tid, blir den beregnede høyden 21 % for stor.
+
 Måler du til du hører nedslaget, inkluderer intervallet også tiden lyden bruker tilbake. Bruker du hele intervallet, blir høyden overvurdert. I en video teller du bildeintervallene fra slipp til første kontakt og deler på bildefrekvensen.
 
 Massen forkortes bort i de idealiserte ligningene. I luft avhenger luftmotstanden av form, areal og fart, så lange fall og lette objekter kan avvike mye fra dette anslaget. For en ball som kastes på skrå, bruk [kalkulatoren for kastebevegelse](../projectile-motion-calculator/). For et objekt som allerede er i bevegelse, viser [akselerasjonskalkulatoren](../acceleration-calculator/) sammenhengen mellom start- og slutthastighet og tiden som har gått.

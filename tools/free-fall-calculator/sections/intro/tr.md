@@ -10,6 +10,8 @@ Cisim ilk saniyede yaklaşık 4,90 m düşer. Sonraki saniyede yaklaşık 14,71 
 
 ## Süre ölçümünden bulunan yükseklik neden farklı olabilir?
 
+Yükseklik sürenin karesiyle doğru orantılıdır. Düşme süresini gerçekte olduğundan %10 daha uzun ölçerseniz hesaplanan yükseklik %21 fazla çıkar.
+
 Çarpma sesini duyana kadar süre tutarsanız sesin geri ulaşma süresi de ölçüme girer. Bu sürenin tamamını kullanmak yüksekliği olduğundan fazla gösterir. Videoda bırakılma anından ilk temasa kadar kare aralıklarını sayın ve kare hızına bölün.
 
 İdeal denklemlerde kütle sadeleşir. Havada direnç şekle, alana ve hıza bağlıdır; bu nedenle uzun düşüşler ve hafif cisimler bu tahminden önemli ölçüde sapabilir. Açılı atılan bir top için [eğik atış hesaplayıcısını](../projectile-motion-calculator/) kullanın. Zaten hareket eden bir cisim için [ivme hesaplayıcısı](../acceleration-calculator/) ilk ve son hızları geçen süreyle ilişkilendirir.

@@ -10,6 +10,8 @@ Après 1 seconde, l’objet a chuté d’environ 4,90 m. Durant la seconde suiva
 
 ## Pourquoi une chute chronométrée peut-elle donner une autre hauteur ?
 
+La hauteur est proportionnelle au carré du temps. Si la durée mesurée dépasse de 10 % la durée réelle, la hauteur calculée sera trop élevée de 21 %.
+
 Si vous mesurez jusqu’au bruit de l’impact, l’intervalle comprend aussi le temps de retour du son. Utiliser tout cet intervalle surestime la hauteur. Dans une vidéo, comptez les intervalles entre images du lâcher au premier contact, puis divisez par la fréquence d’images.
 
 La masse s’élimine des équations idéales. Dans l’air, la traînée dépend de la forme, de la surface et de la vitesse : les longues chutes et les objets légers peuvent donc s’écarter fortement de cette estimation. Pour une balle lancée en biais, utilisez le [calculateur de mouvement parabolique](../projectile-motion-calculator/). Pour un objet déjà en mouvement, le [calculateur d’accélération](../acceleration-calculator/) relie les vitesses initiale et finale au temps écoulé.

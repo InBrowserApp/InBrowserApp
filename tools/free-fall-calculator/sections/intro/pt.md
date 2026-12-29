@@ -10,6 +10,8 @@ Após 1 segundo, o objeto caiu cerca de 4,90 m. No segundo seguinte, cai cerca d
 
 ## Por que uma queda cronometrada pode indicar outra altura?
 
+Como a altura é proporcional ao quadrado do tempo, se o tempo medido for 10% maior que o real, a altura calculada será 21% maior que a real.
+
 Se você medir até ouvir o impacto, o intervalo também inclui o tempo que o som leva para voltar. Usar todo o intervalo superestima a altura. Em um vídeo, conte os intervalos entre quadros desde a soltura até o primeiro contato e divida pela taxa de quadros.
 
 A massa se cancela nas equações ideais. No ar, o arrasto depende da forma, da área e da velocidade; por isso, quedas longas e objetos leves podem diferir bastante desta estimativa. Para uma bola lançada em ângulo, use a [calculadora de movimento de projétil](../projectile-motion-calculator/). Para um objeto já em movimento, a [calculadora de aceleração](../acceleration-calculator/) relaciona as velocidades inicial e final ao tempo decorrido.

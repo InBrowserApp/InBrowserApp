@@ -10,6 +10,8 @@ Nach 1 Sekunde ist der Körper etwa 4,90 m gefallen. In der nächsten Sekunde fa
 
 ## Warum kann eine Zeitmessung eine andere Höhe ergeben?
 
+Da die Fallzeit quadratisch in die Berechnung eingeht, führt eine um 10 % zu lange Zeit zu einer um 21 % zu großen Fallhöhe.
+
 Misst du bis zum hörbaren Aufprall, enthält die Zeit auch den Rückweg des Schalls. Wird die ganze Zeit verwendet, wird die Höhe überschätzt. Zähle in einem Video die Bildintervalle vom Loslassen bis zum ersten Kontakt und teile sie durch die Bildrate.
 
 Die Masse kürzt sich in den idealisierten Gleichungen heraus. In Luft hängt der Luftwiderstand von Form, Fläche und Geschwindigkeit ab; lange Fallstrecken und leichte Körper können daher deutlich von dieser Schätzung abweichen. Für einen schräg geworfenen Ball verwende den [Rechner für den schiefen Wurf](../projectile-motion-calculator/). Für einen bereits bewegten Körper setzt der [Beschleunigungsrechner](../acceleration-calculator/) Anfangs- und Endgeschwindigkeit mit der verstrichenen Zeit in Beziehung.

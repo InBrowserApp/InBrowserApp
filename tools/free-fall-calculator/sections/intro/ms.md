@@ -10,6 +10,8 @@ Selepas 1 saat objek telah jatuh kira-kira 4.90 m. Dalam saat berikutnya ia jatu
 
 ## Mengapa masa jatuh yang diukur boleh memberikan ketinggian berbeza?
 
+Ketinggian jatuh berkadar terus dengan kuasa dua masa. Jika masa yang diukur 10% lebih lama daripada masa sebenar, anggaran ketinggian akan menjadi 21% lebih tinggi.
+
 Jika masa diukur sehingga bunyi hentaman didengar, selang itu juga merangkumi masa untuk bunyi bergerak kembali. Menggunakan seluruh selang itu akan memberikan anggaran ketinggian yang terlalu besar. Dalam video, kira bilangan selang bingkai dari pelepasan hingga sentuhan pertama dan bahagikan dengan kadar bingkai.
 
 Jisim saling terhapus dalam persamaan ideal. Di udara, rintangan bergantung pada bentuk, luas dan kelajuan, jadi jatuhan yang panjang dan objek ringan boleh menghasilkan keputusan yang jauh berbeza daripada anggaran ini. Untuk bola yang dilempar pada sudut, gunakan [kalkulator gerakan peluru](../projectile-motion-calculator/). Untuk objek yang sudah bergerak, [kalkulator pecutan](../acceleration-calculator/) menghubungkan halaju awal dan akhir dengan masa yang berlalu.

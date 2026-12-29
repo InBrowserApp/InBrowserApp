@@ -10,6 +10,8 @@ Po pierwszej sekundzie ciało spadło o około 4,90 m. W następnej sekundzie 
 
 ## Dlaczego pomiar czasu może dać inną wysokość?
 
+Wysokość jest proporcjonalna do kwadratu czasu. Jeśli zmierzony czas jest o 10% za długi, obliczona wysokość będzie zawyżona o 21%.
+
 Jeśli mierzysz czas do usłyszenia uderzenia, obejmuje on także czas powrotu dźwięku. Użycie całego tego czasu zawyża obliczoną wysokość. Na filmie policz odstępy między klatkami od puszczenia ciała do pierwszego kontaktu i podziel ich liczbę przez liczbę klatek na sekundę.
 
 Masa skraca się w równaniach idealnych. W powietrzu opór zależy od kształtu, powierzchni i prędkości, dlatego długie spadanie i lekkie ciała mogą znacznie odbiegać od tego oszacowania. Dla piłki rzuconej pod kątem użyj [kalkulatora rzutu ukośnego](../projectile-motion-calculator/). Dla ciała, które już się porusza, [kalkulator przyspieszenia](../acceleration-calculator/) wiąże prędkość początkową i końcową z czasem ruchu.

@@ -10,6 +10,8 @@ Dopo 1 secondo l’oggetto è caduto di circa 4,90 m. Nel secondo successivo cad
 
 ## Perché una caduta cronometrata può dare un’altezza diversa?
 
+Poiché l’altezza è proporzionale al quadrato del tempo, se il tempo misurato supera del 10% quello reale, l’altezza calcolata sarà superiore del 21% a quella effettiva.
+
 Se misuri il tempo fino a sentire l’impatto, l’intervallo include anche il tempo impiegato dal suono per tornare. Usare tutto l’intervallo sovrastima l’altezza. In un video conta gli intervalli tra fotogrammi dal rilascio al primo contatto e dividili per la frequenza dei fotogrammi.
 
 La massa si semplifica nelle equazioni ideali. Nell’aria la resistenza dipende da forma, superficie e velocità, quindi cadute lunghe e oggetti leggeri possono discostarsi molto da questa stima. Per una palla lanciata in obliquo usa il [calcolatore del moto parabolico](../projectile-motion-calculator/). Per un oggetto già in movimento, il [calcolatore di accelerazione](../acceleration-calculator/) mette in relazione velocità iniziale e finale e tempo trascorso.

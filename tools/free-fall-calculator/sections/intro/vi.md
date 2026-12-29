@@ -10,6 +10,8 @@ Trong giây đầu tiên vật rơi khoảng 4,90 m. Trong giây tiếp theo v�
 
 ## Vì sao thời gian rơi đo được có thể cho độ cao khác?
 
+Độ cao tỉ lệ thuận với bình phương thời gian. Nếu thời gian đo được dài hơn thực tế 10% thì độ cao tính được sẽ lớn hơn thực tế 21%.
+
 Nếu đo đến khi nghe thấy tiếng va chạm, khoảng thời gian đó còn bao gồm thời gian âm thanh truyền trở lại. Dùng toàn bộ khoảng thời gian sẽ làm độ cao bị ước tính quá lớn. Với video, hãy đếm số khoảng giữa các khung hình từ lúc thả đến lần chạm đầu tiên rồi chia cho tốc độ khung hình.
 
 Khối lượng được triệt tiêu trong các phương trình lý tưởng. Trong không khí, lực cản phụ thuộc vào hình dạng, diện tích và tốc độ, nên khi rơi từ độ cao lớn hoặc với vật nhẹ, kết quả có thể khác đáng kể so với ước tính. Với quả bóng được ném xiên, hãy dùng [máy tính chuyển động ném](../projectile-motion-calculator/). Với vật đã chuyển động, [máy tính gia tốc](../acceleration-calculator/) liên hệ vận tốc đầu, vận tốc cuối và thời gian đã trôi qua.

@@ -10,6 +10,8 @@ Después de 1 segundo el objeto ha caído unos 4,90 m. Durante el segundo siguie
 
 ## ¿Por qué puede dar otra altura una caída cronometrada?
 
+Como la altura es proporcional al cuadrado del tiempo, si mides un tiempo un 10 % mayor que el real, sobreestimas la altura en un 21 %.
+
 Si mides hasta oír el impacto, el intervalo también incluye el tiempo que tarda el sonido en regresar. Usar todo ese intervalo sobreestima la altura. En un vídeo, cuenta los intervalos entre fotogramas desde que se suelta el objeto hasta el primer contacto y divídelos por la frecuencia de fotogramas.
 
 La masa se cancela en las ecuaciones ideales. En el aire, la resistencia depende de la forma, el área y la velocidad, por lo que las caídas largas y los objetos ligeros pueden diferir mucho de esta estimación. Para una pelota lanzada en ángulo, usa la [calculadora de movimiento parabólico](../projectile-motion-calculator/). Para un objeto que ya se mueve, la [calculadora de aceleración](../acceleration-calculator/) relaciona las velocidades inicial y final con el tiempo transcurrido.
