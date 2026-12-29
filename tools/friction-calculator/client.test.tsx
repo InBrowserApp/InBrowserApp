@@ -118,3 +118,17 @@ it("keeps the number and unit together in RTL notes and strips pasted bidi contr
   await screen.findByText(he.copied)
   expect(copy).toHaveBeenCalledWith(he.kinetic + " = \u206630 N\u2069")
 })
+
+it("preserves a hidden measurement and its unit when loading an example", () => {
+  render(<FrictionCalculator messages={m} lang="en" />)
+  const loadUnit = m.unit.replace("{field}", m.normal)
+  change(m.normal, "2")
+  change(loadUnit, "kN")
+  change(m.solve, "normal")
+  fireEvent.click(button(m.example))
+  screen.getByText("120")
+  change(m.solve, "friction")
+  expect(screen.getByLabelText<HTMLInputElement>(m.normal).value).toBe("2")
+  expect(screen.getByLabelText<HTMLSelectElement>(loadUnit).value).toBe("kN")
+  screen.getByText("500")
+})

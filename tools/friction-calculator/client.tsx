@@ -36,10 +36,12 @@ export default function FrictionCalculator({
   const [kind, setKind] = useState<"kinetic" | "static">("kinetic")
   const [input, setInput] = useState(blank)
   // Changing a result unit must not relabel a saved input in another mode.
-  const [inputs, setInputs] = useState(defaults)
-  const [outputs, setOutputs] = useState(defaults)
+  const [inputUnits, setInputUnits] = useState(defaults)
+  const [outputUnits, setOutputUnits] = useState(defaults)
   const selected =
-    target === "coefficient" ? inputs : { ...inputs, [target]: outputs[target] }
+    target === "coefficient"
+      ? inputUnits
+      : { ...inputUnits, [target]: outputUnits[target] }
   const known = fields.filter((k) => k !== target)
   const { result, errors, error } = calculate(target, input, selected, lang)
   const label = (key: Field) => (key === "friction" ? m[kind] : m[key])
@@ -68,7 +70,7 @@ export default function FrictionCalculator({
         aria-label={m.unit.replace("{field}", label(key))}
         value={selected[key]}
         onChange={(e) => {
-          const update = key === target ? setOutputs : setInputs
+          const update = key === target ? setOutputUnits : setInputUnits
           const value = e.target.value
           update((prev) => ({ ...prev, [key]: value }))
         }}
@@ -186,10 +188,10 @@ export default function FrictionCalculator({
                       coefficient: (0.25).toLocaleString(lang),
                     }
               setInput({ ...example, [target]: input[target] })
-              setInputs(
+              setInputUnits(
                 target === "coefficient"
                   ? defaults
-                  : { ...defaults, [target]: inputs[target] }
+                  : { ...defaults, [target]: inputUnits[target] }
               )
               output.current?.focus()
             }}
