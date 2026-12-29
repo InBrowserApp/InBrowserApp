@@ -10,7 +10,7 @@ function read(raw: string, lang: string) {
   const text = raw
     .trim()
     .replace(/\p{Bidi_Control}/gu, "")
-    .replace(/^[%٪％]|[%٪％]$/u, "")
+    .replace(/^([+−-]?)[%٪％]|[%٪％]$/u, "$1")
     .trim()
   const value = text.length <= 20 && readCell(text, lang)
   return value ? new D(value) : null

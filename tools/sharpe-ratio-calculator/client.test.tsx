@@ -49,6 +49,10 @@ it("accepts full-width input and a leading Turkish percent sign without allowing
   expect(
     monthly("%1,5\n%−0,5", "%0", "tr").result?.ratio.toNumber()
   ).toBeCloseTo(Math.sqrt(1.5), 12)
+  const percent = new Intl.NumberFormat("tr", { style: "percent" })
+  const series = [-0.01, 0.01, 0.03].map(percent.format).join("\n")
+  expect(monthly(series, "%0", "tr").result?.mean?.toString()).toBe("1")
+  expect(monthly("-%1%\n%2", "%0", "tr").line).toBe(1)
   expect(monthly("1,000\n2").errors.series).toBe("line")
   expect(annual("1".repeat(21), "3").errors.returns).toBe("invalid")
 })
