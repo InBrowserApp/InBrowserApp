@@ -1,0 +1,20 @@
+{
+  "solve": "Calculate",
+  "friction": "Friction force",
+  "normal": "Normal force",
+  "coefficient": "Coefficient of friction",
+  "kinetic": "Kinetic friction",
+  "static": "Maximum static friction",
+  "type": "Type of friction",
+  "limit": "Use the force just before sliding begins. Static friction can be smaller while the object is at rest.",
+  "unit": "Unit for {field}",
+  "invalid": "Enter zero or a positive number without grouping separators or exponents.",
+  "tooLong": "Use at most 48 characters.",
+  "unknown": "Both values are zero. The missing value cannot be determined.",
+  "impossible": "Nonzero friction requires a positive normal force and a positive coefficient.",
+  "example": "Load example",
+  "clear": "Clear",
+  "copy": "Copy result",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}
