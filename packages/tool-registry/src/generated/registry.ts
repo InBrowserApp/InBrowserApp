@@ -184711,7 +184711,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       de: {
         name: "Eigenfrequenz berechnen",
         description:
-          "Berechne Eigenfrequenz und Schwingungsdauer eines Federpendels oder bestimme Masse oder Federkonstante für eine gewünschte Frequenz oder Periodendauer.",
+          "Berechnen Sie Eigenfrequenz und Periodendauer eines Federpendels oder bestimmen Sie die Masse oder Federkonstante für eine vorgegebene Frequenz.",
       },
       en: {
         name: "Spring-Mass Natural Frequency Calculator",
@@ -405832,7 +405832,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       de: {
         name: "Eigenfrequenz berechnen",
         description:
-          "Berechne Eigenfrequenz und Schwingungsdauer eines Federpendels oder bestimme Masse oder Federkonstante für eine gewünschte Frequenz oder Periodendauer.",
+          "Berechnen Sie Eigenfrequenz und Periodendauer eines Federpendels oder bestimmen Sie die Masse oder Federkonstante für eine vorgegebene Frequenz.",
       },
       en: {
         name: "Spring-Mass Natural Frequency Calculator",
