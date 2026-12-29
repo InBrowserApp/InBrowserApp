@@ -6,7 +6,7 @@ Para uma massa **m** em quilogramas e uma constante da mola **k** em N/m, a freq
 
 ## Exemplo com uma massa de 2 kg
 
-Uma mola de 200 N/m (0,2 N/mm) dá `ω = √(200/2) = 10 rad/s`, ou cerca de **1,59 Hz** ou **0,628 s por oscilação**. Para verificar com um [cronómetro](../stopwatch/), meça dez oscilações completas e divida o tempo por dez.
+Uma mola de 200 N/m (0,2 N/mm) dá `ω = √(200/2) = 10 rad/s`, ou cerca de **1,59155 Hz** ou **0,628319 s por oscilação**. Para verificar com um [cronómetro](../stopwatch/), meça dez oscilações completas e divida o tempo por dez.
 
 Para escolher uma mola para uma frequência pretendida, selecione a constante da mola e introduza a massa e a frequência. Para 2 kg a 2 Hz, `k = m(2πf)²` dá cerca de **316 N/m**. Se conhecer o período, use `ω = 2π/T`. Para uma massa desconhecida, use `m = k/ω²`.
 

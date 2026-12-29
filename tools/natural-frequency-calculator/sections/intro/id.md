@@ -6,7 +6,7 @@ Untuk massa **m** dalam kg dan konstanta pegas **k** dalam N/m, frekuensi sudutn
 
 ## Contoh beban 2 kg
 
-Pegas dengan konstanta 200 N/m (0,2 N/mm) menghasilkan `ω = √(200/2) = 10 rad/s`, yaitu sekitar **1,59 Hz** atau **0,628 s per siklus**. Untuk memeriksa hasil, ukur waktu sepuluh siklus lengkap dengan [stopwatch](../stopwatch/) lalu bagi waktu tersebut dengan sepuluh.
+Pegas dengan konstanta 200 N/m (0,2 N/mm) menghasilkan `ω = √(200/2) = 10 rad/s`, yaitu sekitar **1,59155 Hz** atau **0,628319 s per siklus**. Untuk memeriksa hasil, ukur waktu sepuluh siklus lengkap dengan [stopwatch](../stopwatch/) lalu bagi waktu tersebut dengan sepuluh.
 
 Untuk memilih pegas sesuai frekuensi target, pilih konstanta pegas sebagai nilai yang dicari lalu masukkan massa dan frekuensi. Untuk 2 kg pada 2 Hz, `k = m(2πf)²` menghasilkan sekitar **316 N/m**. Jika periode diketahui, gunakan `ω = 2π/T`. Jika massa belum diketahui, gunakan `m = k/ω²`.
 

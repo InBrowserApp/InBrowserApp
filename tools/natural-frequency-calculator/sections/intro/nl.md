@@ -6,7 +6,7 @@ Voor massa **m** in kilogram en veerconstante **k** in N/m is de hoekfrequentie 
 
 ## Voorbeeld met een massa van 2 kg
 
-Een veer van 200 N/m (0,2 N/mm) geeft `ω = √(200/2) = 10 rad/s`, oftewel ongeveer **1,59 Hz** of **0,628 s per trilling**. Controleer dit met een [stopwatch](../stopwatch/) door tien volledige trillingen te meten en de tijd door tien te delen.
+Een veer van 200 N/m (0,2 N/mm) geeft `ω = √(200/2) = 10 rad/s`, oftewel ongeveer **1,59155 Hz** of **0,628319 s per trilling**. Controleer dit met een [stopwatch](../stopwatch/) door tien volledige trillingen te meten en de tijd door tien te delen.
 
 Kies voor een gewenste frequentie de veerconstante en voer de massa en frequentie in. Voor 2 kg bij 2 Hz geeft `k = m(2πf)²` ongeveer **316 N/m**. Als de periode bekend is, gebruik je `ω = 2π/T`. Voor een onbekende massa gebruik je `m = k/ω²`.
 

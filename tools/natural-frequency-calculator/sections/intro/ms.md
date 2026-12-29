@@ -6,7 +6,7 @@ Bagi jisim **m** dalam kg dan pemalar spring **k** dalam N/m, frekuensi sudut ia
 
 ## Contoh beban 2 kg
 
-Spring dengan pemalar 200 N/m (0.2 N/mm) memberikan `ω = √(200/2) = 10 rad/s`, iaitu kira-kira **1.59 Hz** atau **0.628 s setiap kitaran**. Untuk menyemak, gunakan [jam randik](../stopwatch/) bagi mengukur masa sepuluh kitaran lengkap dan bahagikan masa itu dengan sepuluh.
+Spring dengan pemalar 200 N/m (0.2 N/mm) memberikan `ω = √(200/2) = 10 rad/s`, iaitu kira-kira **1.59155 Hz** atau **0.628319 s setiap kitaran**. Untuk menyemak, gunakan [jam randik](../stopwatch/) bagi mengukur masa sepuluh kitaran lengkap dan bahagikan masa itu dengan sepuluh.
 
 Untuk memilih spring bagi frekuensi sasaran, pilih pemalar spring sebagai nilai yang hendak dicari dan masukkan jisim serta frekuensi. Bagi 2 kg pada 2 Hz, `k = m(2πf)²` memberikan kira-kira **316 N/m**. Jika tempoh diketahui, gunakan `ω = 2π/T`. Jika jisim tidak diketahui, gunakan `m = k/ω²`.
 

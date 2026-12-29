@@ -6,7 +6,7 @@ För massan **m** i kilogram och fjäderkonstanten **k** i N/m är vinkelfrekven
 
 ## Exempel med en massa på 2 kg
 
-En fjäder med 200 N/m (0,2 N/mm) ger `ω = √(200/2) = 10 rad/s`, alltså cirka **1,59 Hz** eller **0,628 s per svängning**. Kontrollera med ett [tidtagarur](../stopwatch/) genom att mäta tio hela svängningar och dela tiden med tio.
+En fjäder med 200 N/m (0,2 N/mm) ger `ω = √(200/2) = 10 rad/s`, alltså cirka **1,59155 Hz** eller **0,628319 s per svängning**. Kontrollera med ett [tidtagarur](../stopwatch/) genom att mäta tio hela svängningar och dela tiden med tio.
 
 För att välja en fjäder för en önskad frekvens, välj fjäderkonstanten och ange massa och frekvens. För 2 kg vid 2 Hz ger `k = m(2πf)²` cirka **316 N/m**. Om du i stället känner periodtiden, använd `ω = 2π/T`. För en okänd massa, använd `m = k/ω²`.
 

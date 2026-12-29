@@ -6,7 +6,7 @@ Für die Masse **m** in Kilogramm und die Federkonstante **k** in N/m gilt für 
 
 ## Beispiel mit 2 kg Masse
 
-Eine Feder mit 200 N/m (0,2 N/mm) ergibt `ω = √(200/2) = 10 rad/s`. Das entspricht etwa **1,59 Hz** oder **0,628 s pro Schwingung**. Zur Kontrolle messen Sie mit einer [Stoppuhr](../stopwatch/) zehn vollständige Schwingungen und teilen die Zeit durch zehn.
+Eine Feder mit 200 N/m (0,2 N/mm) ergibt `ω = √(200/2) = 10 rad/s`. Das entspricht etwa **1,59155 Hz** oder **0,628319 s pro Schwingung**. Zur Kontrolle messen Sie mit einer [Stoppuhr](../stopwatch/) zehn vollständige Schwingungen und teilen die Zeit durch zehn.
 
 Um eine Feder für eine Zielfrequenz auszuwählen, wählen Sie die Federkonstante und geben Masse und Frequenz ein. Für 2 kg bei 2 Hz ergibt `k = m(2πf)²` etwa **316 N/m**. Ist stattdessen die Periodendauer bekannt, verwenden Sie `ω = 2π/T`. Für eine unbekannte Masse gilt `m = k/ω²`.
 

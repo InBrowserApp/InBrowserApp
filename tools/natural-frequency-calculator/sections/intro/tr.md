@@ -6,7 +6,7 @@ Kilogram cinsinden **m** kütlesi ve N/m cinsinden **k** yay sabiti için açıs
 
 ## 2 kg yük örneği
 
-Yay sabiti 200 N/m (0,2 N/mm) olan bir yay için `ω = √(200/2) = 10 rad/s` bulunur. Bu, yaklaşık **1,59 Hz** veya **çevrim başına 0,628 s** demektir. Sonucu [kronometreyle](../stopwatch/) kontrol etmek için on tam çevrimin süresini ölçüp ona bölün.
+Yay sabiti 200 N/m (0,2 N/mm) olan bir yay için `ω = √(200/2) = 10 rad/s` bulunur. Bu, yaklaşık **1,59155 Hz** veya **çevrim başına 0,628319 s** demektir. Sonucu [kronometreyle](../stopwatch/) kontrol etmek için on tam çevrimin süresini ölçüp ona bölün.
 
 Hedef frekansa uygun yay seçmek için yay sabitini seçin, kütleyi ve frekansı girin. 2 kg ve 2 Hz için `k = m(2πf)²` yaklaşık **316 N/m** verir. Periyot biliniyorsa `ω = 2π/T`, kütle bilinmiyorsa `m = k/ω²` kullanın.
 

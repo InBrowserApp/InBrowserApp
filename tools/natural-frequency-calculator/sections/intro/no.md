@@ -6,7 +6,7 @@ For massen **m** i kilogram og fjærkonstanten **k** i N/m er vinkelfrekvensen `
 
 ## Eksempel med en masse på 2 kg
 
-En fjær på 200 N/m (0,2 N/mm) gir `ω = √(200/2) = 10 rad/s`, altså omtrent **1,59 Hz** eller **0,628 s per svingning**. Kontroller med en [stoppeklokke](../stopwatch/) ved å måle ti hele svingninger og dele tiden på ti.
+En fjær på 200 N/m (0,2 N/mm) gir `ω = √(200/2) = 10 rad/s`, altså omtrent **1,59155 Hz** eller **0,628319 s per svingning**. Kontroller med en [stoppeklokke](../stopwatch/) ved å måle ti hele svingninger og dele tiden på ti.
 
 For å velge en fjær til en ønsket frekvens, velg fjærkonstanten og skriv inn masse og frekvens. For 2 kg ved 2 Hz gir `k = m(2πf)²` omtrent **316 N/m**. Hvis du kjenner perioden i stedet, bruk `ω = 2π/T`. For en ukjent masse, bruk `m = k/ω²`.
 
