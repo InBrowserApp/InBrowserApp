@@ -62,6 +62,10 @@ it("fills both rows in order before starting the next frame", () => {
   expect(pages()[0]!.querySelector("text")).toBeNull()
   change(m.layout, "single")
   expect(pages()[0]!.querySelectorAll("circle")).toHaveLength(10)
+  screen.getByDisplayValue("10")
+  change(m.layout, "double")
+  screen.getByDisplayValue("14")
+  expect(pages()[0]!.querySelectorAll("circle")).toHaveLength(14)
 })
 
 it("keeps all 21 cards in print while paging through the preview", () => {
