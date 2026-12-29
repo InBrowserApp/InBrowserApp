@@ -10,6 +10,8 @@ After 1 second the object has fallen about 4.90 m. During the next second it fal
 
 ## Why might a timed drop give a different height?
 
-If you time the fall until you hear the impact, the interval also includes the time sound takes to travel back. Using that whole interval overestimates the height. In a video, count the frame intervals from release to first contact and divide by the frame rate.
+If you time the fall until you hear the impact, the interval also includes the time sound takes to travel back. Using that whole interval overestimates the height. For a constant-frame-rate recording, subtract the release frame number from the first contact frame number and divide by the capture rate.
+
+For example, a ball released at frame 20 and landing at frame 35 travels for **15 intervals**. At 30 frames per second, the elapsed time is `(35 − 20) / 30 = 0.5` seconds. On Earth, that gives a drop of about **1.23 m**. For slow-motion footage, use the original capture rate even if playback is slower.
 
 Mass cancels from the ideal equations. In air, drag depends on shape, area and speed, so long drops and light objects can differ substantially from this estimate. For a ball thrown at an angle, use the [projectile motion calculator](../projectile-motion-calculator/). For an object already moving, the [acceleration calculator](../acceleration-calculator/) relates initial and final velocity to elapsed time.
