@@ -102,3 +102,20 @@ test("keeps keyboard focus near the removed item on a long slip", () => {
   fireEvent.click(button("Remove item 2"))
   expect(document.activeElement).toBe(items[0])
 })
+
+test("creates a minimal slip without loading sample or optional details", () => {
+  render(<Client lang="en" messages={m} />)
+  const edit = (name: string, value: string) =>
+    fireEvent.change(screen.getByRole("textbox", { name }), {
+      target: { value },
+    })
+  edit(m.order, "Ref-42")
+  edit(m.from, "Paper Studio")
+  edit(m.to, "Alex Lee\nSeattle")
+  edit(m.item + " 1", "Blue notebook")
+  const slip = document.querySelector(".slip-print")!
+  expect(slip.textContent).toContain("Alex Lee\nSeattle")
+  expect(slip.textContent).toContain("Total units 1")
+  for (const label of [m.sku, m.parcel, m.notes])
+    expect(slip.textContent).not.toContain(label)
+})
