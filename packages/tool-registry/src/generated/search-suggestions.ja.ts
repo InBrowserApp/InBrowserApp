@@ -4834,7 +4834,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "ばね・質量系の固有振動数計算機",
+    name: "固有振動数計算機",
     slug: "natural-frequency-calculator",
   },
   {

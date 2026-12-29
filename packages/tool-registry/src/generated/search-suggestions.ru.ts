@@ -4834,7 +4834,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "Калькулятор собственной частоты системы груз–пружина",
+    name: "Калькулятор собственной частоты",
     slug: "natural-frequency-calculator",
   },
   {

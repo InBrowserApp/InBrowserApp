@@ -4834,7 +4834,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "스프링 질량계 고유진동수 계산기",
+    name: "고유진동수 계산기",
     slug: "natural-frequency-calculator",
   },
   {

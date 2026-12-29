@@ -4834,7 +4834,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "Calculadora de frequência natural de massa e mola",
+    name: "Calculadora de frequência natural",
     slug: "natural-frequency-calculator",
   },
   {

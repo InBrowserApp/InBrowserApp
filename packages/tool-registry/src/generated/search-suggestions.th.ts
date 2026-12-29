@@ -4834,7 +4834,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "เครื่องคำนวณความถี่ธรรมชาติของระบบสปริงและมวล",
+    name: "เครื่องคำนวณความถี่ธรรมชาติ",
     slug: "natural-frequency-calculator",
   },
   {

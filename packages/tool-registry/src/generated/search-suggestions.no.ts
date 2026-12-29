@@ -4834,7 +4834,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "Beregn egenfrekvens for masse og fjær",
+    name: "Beregn egenfrekvens",
     slug: "natural-frequency-calculator",
   },
   {

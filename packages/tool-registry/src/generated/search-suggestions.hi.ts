@@ -4834,7 +4834,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "स्प्रिंग–द्रव्यमान प्राकृतिक आवृत्ति कैलकुलेटर",
+    name: "प्राकृतिक आवृत्ति कैलकुलेटर",
     slug: "natural-frequency-calculator",
   },
   {

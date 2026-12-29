@@ -4834,7 +4834,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "Kalkulator Frekuensi Asli Sistem Spring dan Jisim",
+    name: "Kalkulator frekuensi asli",
     slug: "natural-frequency-calculator",
   },
   {

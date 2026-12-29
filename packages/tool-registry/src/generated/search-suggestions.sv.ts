@@ -4834,7 +4834,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "Beräkna egenfrekvens för massa och fjäder",
+    name: "Beräkna egenfrekvens",
     slug: "natural-frequency-calculator",
   },
   {

@@ -1,4 +1,4 @@
 {
-  "name": "Calcolatore della frequenza naturale massa-molla",
-  "description": "Calcola frequenza naturale, periodo e pulsazione dalla massa e dalla costante elastica. Trova la rigidezza o la massa necessaria per una frequenza o un periodo desiderati."
+  "name": "Calcolatore della frequenza naturale",
+  "description": "Calcola la frequenza naturale e il periodo di un sistema massa-molla o ricava la massa o la costante elastica per una frequenza o un periodo desiderati."
 }

@@ -4834,7 +4834,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "Eigenfrequenz-Rechner für ein Feder-Masse-System",
+    name: "Eigenfrequenz berechnen",
     slug: "natural-frequency-calculator",
   },
   {

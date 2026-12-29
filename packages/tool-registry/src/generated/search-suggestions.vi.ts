@@ -4834,7 +4834,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "Máy tính tần số riêng của hệ lò xo – vật nặng",
+    name: "Máy tính tần số riêng",
     slug: "natural-frequency-calculator",
   },
   {

@@ -4834,7 +4834,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "Eigenfrequentie van een massa-veersysteem berekenen",
+    name: "Eigenfrequentie berekenen",
     slug: "natural-frequency-calculator",
   },
   {

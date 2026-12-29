@@ -130081,14 +130081,14 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
     locales: {
       ar: {
-        name: "حاسبة التردد الطبيعي لنظام الكتلة والنابض",
+        name: "حاسبة التردد الطبيعي",
         description:
-          "احسب التردد الطبيعي والزمن الدوري والتردد الزاوي من الكتلة وثابت النابض، أو احسب الصلابة أو الكتلة اللازمة لتردد أو زمن دوري مستهدف.",
+          "احسب التردد الطبيعي والزمن الدوري لكتلة متصلة بنابض، أو أوجد الكتلة أو ثابت النابض اللازم للوصول إلى تردد أو زمن دوري محدد.",
       },
       de: {
-        name: "Eigenfrequenz-Rechner für ein Feder-Masse-System",
+        name: "Eigenfrequenz berechnen",
         description:
-          "Berechnen Sie Eigenfrequenz, Periodendauer und Kreisfrequenz aus Masse und Federkonstante. Bestimmen Sie die nötige Federkonstante oder Masse für eine gewünschte Frequenz oder Periodendauer.",
+          "Berechne Eigenfrequenz und Schwingungsdauer eines Federpendels oder bestimme Masse oder Federkonstante für eine gewünschte Frequenz oder Periodendauer.",
       },
       en: {
         name: "Natural Frequency Calculator",
@@ -130096,104 +130096,104 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "Calculate the natural frequency and period of a mass on a spring, or find the mass or spring constant needed for a target frequency or period.",
       },
       es: {
-        name: "Calculadora de frecuencia natural de masa y resorte",
+        name: "Calculadora de frecuencia natural",
         description:
-          "Calcula la frecuencia natural, el período y la frecuencia angular a partir de la masa y la constante del resorte. Determina la rigidez o masa necesaria para una frecuencia o período deseados.",
+          "Calcula la frecuencia natural y el periodo de un sistema masa-resorte o encuentra la masa o la constante elástica para una frecuencia o un periodo dados.",
       },
       fr: {
-        name: "Calculateur de fréquence propre d’un système masse-ressort",
+        name: "Calculateur de fréquence propre",
         description:
-          "Calculez la fréquence propre, la période et la pulsation à partir de la masse et de la raideur du ressort. Déterminez la raideur ou la masse nécessaire pour une fréquence ou une période donnée.",
+          "Calculez la fréquence propre et la période d’un système masse-ressort ou trouvez la masse ou la raideur nécessaire pour une fréquence ou une période donnée.",
       },
       he: {
-        name: "מחשבון תדירות עצמית של מסה וקפיץ",
+        name: "מחשבון תדירות עצמית",
         description:
           "חישוב תדירות עצמית, זמן מחזור ותדירות זוויתית לפי מסה וקבוע הקפיץ, או חישוב הקשיחות או המסה הדרושה לתדירות או לזמן מחזור נתונים.",
       },
       hi: {
-        name: "स्प्रिंग–द्रव्यमान प्राकृतिक आवृत्ति कैलकुलेटर",
+        name: "प्राकृतिक आवृत्ति कैलकुलेटर",
         description:
           "द्रव्यमान और स्प्रिंग नियतांक से प्राकृतिक आवृत्ति, आवर्तकाल और कोणीय आवृत्ति निकालें। वांछित आवृत्ति या आवर्तकाल के लिए आवश्यक कठोरता या द्रव्यमान भी जानें।",
       },
       id: {
-        name: "Kalkulator Frekuensi Alami Sistem Pegas dan Massa",
+        name: "Kalkulator frekuensi alami",
         description:
-          "Hitung frekuensi alami, periode, dan frekuensi sudut dari massa dan konstanta pegas. Cari kekakuan atau massa yang dibutuhkan untuk frekuensi atau periode target.",
+          "Hitung frekuensi alami dan periode sistem massa-pegas atau cari massa maupun konstanta pegas yang diperlukan untuk frekuensi atau periode tertentu.",
       },
       it: {
-        name: "Calcolatore della frequenza naturale massa-molla",
+        name: "Calcolatore della frequenza naturale",
         description:
-          "Calcola frequenza naturale, periodo e pulsazione dalla massa e dalla costante elastica. Trova la rigidezza o la massa necessaria per una frequenza o un periodo desiderati.",
+          "Calcola la frequenza naturale e il periodo di un sistema massa-molla o ricava la massa o la costante elastica per una frequenza o un periodo desiderati.",
       },
       ja: {
-        name: "ばね・質量系の固有振動数計算機",
+        name: "固有振動数計算機",
         description:
           "質量とばね定数から固有振動数、周期、角振動数を計算。目標の振動数や周期に必要なばね定数または質量も求められます。",
       },
       ko: {
-        name: "스프링 질량계 고유진동수 계산기",
+        name: "고유진동수 계산기",
         description:
           "질량과 스프링 상수로 고유진동수, 주기, 각진동수를 계산하고 목표 진동수나 주기에 필요한 강성 또는 질량을 구합니다.",
       },
       ms: {
-        name: "Kalkulator Frekuensi Asli Sistem Spring dan Jisim",
+        name: "Kalkulator frekuensi asli",
         description:
-          "Kira frekuensi asli, tempoh dan frekuensi sudut daripada jisim dan pemalar spring. Cari kekakuan atau jisim yang diperlukan untuk frekuensi atau tempoh sasaran.",
+          "Kira frekuensi asli dan tempoh ayunan sistem jisim-spring atau cari jisim atau pemalar spring bagi frekuensi atau tempoh yang dikehendaki.",
       },
       nl: {
-        name: "Eigenfrequentie van een massa-veersysteem berekenen",
+        name: "Eigenfrequentie berekenen",
         description:
-          "Bereken eigenfrequentie, periode en hoekfrequentie uit de massa en veerconstante. Bepaal de benodigde veerstijfheid of massa voor een gewenste frequentie of periode.",
+          "Bereken de eigenfrequentie en trillingstijd van een massa aan een veer of bepaal de massa of veerconstante voor een gewenste frequentie of periode.",
       },
       no: {
-        name: "Beregn egenfrekvens for masse og fjær",
+        name: "Beregn egenfrekvens",
         description:
           "Beregn egenfrekvens, periode og vinkelfrekvens fra masse og fjærkonstant. Finn nødvendig fjærstivhet eller masse for en ønsket frekvens eller periode.",
       },
       pl: {
-        name: "Kalkulator częstotliwości własnej układu masa–sprężyna",
+        name: "Kalkulator częstotliwości drgań własnych",
         description:
           "Oblicz częstotliwość własną, okres i częstość kołową z masy i sztywności sprężyny. Wyznacz sztywność lub masę dla zadanej częstotliwości albo okresu.",
       },
       pt: {
-        name: "Calculadora de frequência natural de massa e mola",
+        name: "Calculadora de frequência natural",
         description:
-          "Calcule a frequência natural, o período e a frequência angular a partir da massa e da constante da mola. Determine a rigidez ou a massa necessária para uma frequência ou período pretendidos.",
+          "Calcule a frequência natural e o período de um sistema massa-mola ou encontre a massa ou a constante elástica para uma frequência ou um período desejado.",
       },
       ru: {
-        name: "Калькулятор собственной частоты системы груз–пружина",
+        name: "Калькулятор собственной частоты",
         description:
           "Рассчитайте собственную и угловую частоты и период по массе и жёсткости пружины. Найдите жёсткость или массу для заданной частоты или периода.",
       },
       sv: {
-        name: "Beräkna egenfrekvens för massa och fjäder",
+        name: "Beräkna egenfrekvens",
         description:
-          "Beräkna egenfrekvens, periodtid och vinkelfrekvens utifrån massa och fjäderkonstant. Bestäm fjäderkonstanten eller massan för en önskad frekvens eller periodtid.",
+          "Beräkna egenfrekvens och period för en massa i en fjäder eller hitta den massa eller fjäderkonstant som ger önskad frekvens eller period.",
       },
       th: {
-        name: "เครื่องคำนวณความถี่ธรรมชาติของระบบสปริงและมวล",
+        name: "เครื่องคำนวณความถี่ธรรมชาติ",
         description:
           "คำนวณความถี่ธรรมชาติ คาบ และความถี่เชิงมุมจากมวลและค่าคงที่สปริง หรือหาความแข็งและมวลที่ต้องใช้สำหรับความถี่หรือคาบเป้าหมาย",
       },
       tr: {
-        name: "Yay–Kütle Doğal Frekans Hesaplayıcı",
+        name: "Doğal frekans hesaplama",
         description:
           "Kütle ve yay sabitinden doğal frekansı, periyodu ve açısal frekansı hesaplayın. Hedef frekans veya periyot için gereken yay sabitini ya da kütleyi bulun.",
       },
       vi: {
-        name: "Máy tính tần số riêng của hệ lò xo – vật nặng",
+        name: "Máy tính tần số riêng",
         description:
           "Tính tần số riêng, chu kỳ và tần số góc từ khối lượng và độ cứng lò xo. Tìm độ cứng hoặc khối lượng cần thiết cho tần số hay chu kỳ mục tiêu.",
       },
       "zh-CN": {
-        name: "弹簧质量系统固有频率计算器",
+        name: "固有频率计算器",
         description:
-          "根据质量和弹簧劲度系数计算固有频率、周期和角频率，也可根据目标频率或周期求所需刚度或质量。",
+          "输入质量和弹簧劲度系数，计算弹簧振子的固有频率、角频率和周期，也可根据目标频率或周期反求质量或弹簧劲度系数。",
       },
       "zh-TW": {
-        name: "彈簧質量系統自然頻率計算機",
+        name: "自然頻率計算機",
         description:
-          "根據質量和彈簧常數計算自然頻率、週期與角頻率，也可根據目標頻率或週期求所需剛度或質量。",
+          "輸入質量與彈簧常數，計算彈簧質量系統的自然頻率、角頻率與週期，也能依目標頻率或週期反求質量或彈簧常數。",
       },
     },
     relatedTools: [
@@ -351202,14 +351202,14 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     ],
     locales: {
       ar: {
-        name: "حاسبة التردد الطبيعي لنظام الكتلة والنابض",
+        name: "حاسبة التردد الطبيعي",
         description:
-          "احسب التردد الطبيعي والزمن الدوري والتردد الزاوي من الكتلة وثابت النابض، أو احسب الصلابة أو الكتلة اللازمة لتردد أو زمن دوري مستهدف.",
+          "احسب التردد الطبيعي والزمن الدوري لكتلة متصلة بنابض، أو أوجد الكتلة أو ثابت النابض اللازم للوصول إلى تردد أو زمن دوري محدد.",
       },
       de: {
-        name: "Eigenfrequenz-Rechner für ein Feder-Masse-System",
+        name: "Eigenfrequenz berechnen",
         description:
-          "Berechnen Sie Eigenfrequenz, Periodendauer und Kreisfrequenz aus Masse und Federkonstante. Bestimmen Sie die nötige Federkonstante oder Masse für eine gewünschte Frequenz oder Periodendauer.",
+          "Berechne Eigenfrequenz und Schwingungsdauer eines Federpendels oder bestimme Masse oder Federkonstante für eine gewünschte Frequenz oder Periodendauer.",
       },
       en: {
         name: "Natural Frequency Calculator",
@@ -351217,104 +351217,104 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "Calculate the natural frequency and period of a mass on a spring, or find the mass or spring constant needed for a target frequency or period.",
       },
       es: {
-        name: "Calculadora de frecuencia natural de masa y resorte",
+        name: "Calculadora de frecuencia natural",
         description:
-          "Calcula la frecuencia natural, el período y la frecuencia angular a partir de la masa y la constante del resorte. Determina la rigidez o masa necesaria para una frecuencia o período deseados.",
+          "Calcula la frecuencia natural y el periodo de un sistema masa-resorte o encuentra la masa o la constante elástica para una frecuencia o un periodo dados.",
       },
       fr: {
-        name: "Calculateur de fréquence propre d’un système masse-ressort",
+        name: "Calculateur de fréquence propre",
         description:
-          "Calculez la fréquence propre, la période et la pulsation à partir de la masse et de la raideur du ressort. Déterminez la raideur ou la masse nécessaire pour une fréquence ou une période donnée.",
+          "Calculez la fréquence propre et la période d’un système masse-ressort ou trouvez la masse ou la raideur nécessaire pour une fréquence ou une période donnée.",
       },
       he: {
-        name: "מחשבון תדירות עצמית של מסה וקפיץ",
+        name: "מחשבון תדירות עצמית",
         description:
           "חישוב תדירות עצמית, זמן מחזור ותדירות זוויתית לפי מסה וקבוע הקפיץ, או חישוב הקשיחות או המסה הדרושה לתדירות או לזמן מחזור נתונים.",
       },
       hi: {
-        name: "स्प्रिंग–द्रव्यमान प्राकृतिक आवृत्ति कैलकुलेटर",
+        name: "प्राकृतिक आवृत्ति कैलकुलेटर",
         description:
           "द्रव्यमान और स्प्रिंग नियतांक से प्राकृतिक आवृत्ति, आवर्तकाल और कोणीय आवृत्ति निकालें। वांछित आवृत्ति या आवर्तकाल के लिए आवश्यक कठोरता या द्रव्यमान भी जानें।",
       },
       id: {
-        name: "Kalkulator Frekuensi Alami Sistem Pegas dan Massa",
+        name: "Kalkulator frekuensi alami",
         description:
-          "Hitung frekuensi alami, periode, dan frekuensi sudut dari massa dan konstanta pegas. Cari kekakuan atau massa yang dibutuhkan untuk frekuensi atau periode target.",
+          "Hitung frekuensi alami dan periode sistem massa-pegas atau cari massa maupun konstanta pegas yang diperlukan untuk frekuensi atau periode tertentu.",
       },
       it: {
-        name: "Calcolatore della frequenza naturale massa-molla",
+        name: "Calcolatore della frequenza naturale",
         description:
-          "Calcola frequenza naturale, periodo e pulsazione dalla massa e dalla costante elastica. Trova la rigidezza o la massa necessaria per una frequenza o un periodo desiderati.",
+          "Calcola la frequenza naturale e il periodo di un sistema massa-molla o ricava la massa o la costante elastica per una frequenza o un periodo desiderati.",
       },
       ja: {
-        name: "ばね・質量系の固有振動数計算機",
+        name: "固有振動数計算機",
         description:
           "質量とばね定数から固有振動数、周期、角振動数を計算。目標の振動数や周期に必要なばね定数または質量も求められます。",
       },
       ko: {
-        name: "스프링 질량계 고유진동수 계산기",
+        name: "고유진동수 계산기",
         description:
           "질량과 스프링 상수로 고유진동수, 주기, 각진동수를 계산하고 목표 진동수나 주기에 필요한 강성 또는 질량을 구합니다.",
       },
       ms: {
-        name: "Kalkulator Frekuensi Asli Sistem Spring dan Jisim",
+        name: "Kalkulator frekuensi asli",
         description:
-          "Kira frekuensi asli, tempoh dan frekuensi sudut daripada jisim dan pemalar spring. Cari kekakuan atau jisim yang diperlukan untuk frekuensi atau tempoh sasaran.",
+          "Kira frekuensi asli dan tempoh ayunan sistem jisim-spring atau cari jisim atau pemalar spring bagi frekuensi atau tempoh yang dikehendaki.",
       },
       nl: {
-        name: "Eigenfrequentie van een massa-veersysteem berekenen",
+        name: "Eigenfrequentie berekenen",
         description:
-          "Bereken eigenfrequentie, periode en hoekfrequentie uit de massa en veerconstante. Bepaal de benodigde veerstijfheid of massa voor een gewenste frequentie of periode.",
+          "Bereken de eigenfrequentie en trillingstijd van een massa aan een veer of bepaal de massa of veerconstante voor een gewenste frequentie of periode.",
       },
       no: {
-        name: "Beregn egenfrekvens for masse og fjær",
+        name: "Beregn egenfrekvens",
         description:
           "Beregn egenfrekvens, periode og vinkelfrekvens fra masse og fjærkonstant. Finn nødvendig fjærstivhet eller masse for en ønsket frekvens eller periode.",
       },
       pl: {
-        name: "Kalkulator częstotliwości własnej układu masa–sprężyna",
+        name: "Kalkulator częstotliwości drgań własnych",
         description:
           "Oblicz częstotliwość własną, okres i częstość kołową z masy i sztywności sprężyny. Wyznacz sztywność lub masę dla zadanej częstotliwości albo okresu.",
       },
       pt: {
-        name: "Calculadora de frequência natural de massa e mola",
+        name: "Calculadora de frequência natural",
         description:
-          "Calcule a frequência natural, o período e a frequência angular a partir da massa e da constante da mola. Determine a rigidez ou a massa necessária para uma frequência ou período pretendidos.",
+          "Calcule a frequência natural e o período de um sistema massa-mola ou encontre a massa ou a constante elástica para uma frequência ou um período desejado.",
       },
       ru: {
-        name: "Калькулятор собственной частоты системы груз–пружина",
+        name: "Калькулятор собственной частоты",
         description:
           "Рассчитайте собственную и угловую частоты и период по массе и жёсткости пружины. Найдите жёсткость или массу для заданной частоты или периода.",
       },
       sv: {
-        name: "Beräkna egenfrekvens för massa och fjäder",
+        name: "Beräkna egenfrekvens",
         description:
-          "Beräkna egenfrekvens, periodtid och vinkelfrekvens utifrån massa och fjäderkonstant. Bestäm fjäderkonstanten eller massan för en önskad frekvens eller periodtid.",
+          "Beräkna egenfrekvens och period för en massa i en fjäder eller hitta den massa eller fjäderkonstant som ger önskad frekvens eller period.",
       },
       th: {
-        name: "เครื่องคำนวณความถี่ธรรมชาติของระบบสปริงและมวล",
+        name: "เครื่องคำนวณความถี่ธรรมชาติ",
         description:
           "คำนวณความถี่ธรรมชาติ คาบ และความถี่เชิงมุมจากมวลและค่าคงที่สปริง หรือหาความแข็งและมวลที่ต้องใช้สำหรับความถี่หรือคาบเป้าหมาย",
       },
       tr: {
-        name: "Yay–Kütle Doğal Frekans Hesaplayıcı",
+        name: "Doğal frekans hesaplama",
         description:
           "Kütle ve yay sabitinden doğal frekansı, periyodu ve açısal frekansı hesaplayın. Hedef frekans veya periyot için gereken yay sabitini ya da kütleyi bulun.",
       },
       vi: {
-        name: "Máy tính tần số riêng của hệ lò xo – vật nặng",
+        name: "Máy tính tần số riêng",
         description:
           "Tính tần số riêng, chu kỳ và tần số góc từ khối lượng và độ cứng lò xo. Tìm độ cứng hoặc khối lượng cần thiết cho tần số hay chu kỳ mục tiêu.",
       },
       "zh-CN": {
-        name: "弹簧质量系统固有频率计算器",
+        name: "固有频率计算器",
         description:
-          "根据质量和弹簧劲度系数计算固有频率、周期和角频率，也可根据目标频率或周期求所需刚度或质量。",
+          "输入质量和弹簧劲度系数，计算弹簧振子的固有频率、角频率和周期，也可根据目标频率或周期反求质量或弹簧劲度系数。",
       },
       "zh-TW": {
-        name: "彈簧質量系統自然頻率計算機",
+        name: "自然頻率計算機",
         description:
-          "根據質量和彈簧常數計算自然頻率、週期與角頻率，也可根據目標頻率或週期求所需剛度或質量。",
+          "輸入質量與彈簧常數，計算彈簧質量系統的自然頻率、角頻率與週期，也能依目標頻率或週期反求質量或彈簧常數。",
       },
     },
     relatedTools: [

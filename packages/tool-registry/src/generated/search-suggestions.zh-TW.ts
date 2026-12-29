@@ -4834,7 +4834,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "彈簧質量系統自然頻率計算機",
+    name: "自然頻率計算機",
     slug: "natural-frequency-calculator",
   },
   {

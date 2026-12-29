@@ -4834,7 +4834,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "弹簧质量系统固有频率计算器",
+    name: "固有频率计算器",
     slug: "natural-frequency-calculator",
   },
   {

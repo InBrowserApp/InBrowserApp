@@ -1,4 +1,4 @@
 {
-  "name": "Eigenfrequentie van een massa-veersysteem berekenen",
-  "description": "Bereken eigenfrequentie, periode en hoekfrequentie uit de massa en veerconstante. Bepaal de benodigde veerstijfheid of massa voor een gewenste frequentie of periode."
+  "name": "Eigenfrequentie berekenen",
+  "description": "Bereken de eigenfrequentie en trillingstijd van een massa aan een veer of bepaal de massa of veerconstante voor een gewenste frequentie of periode."
 }

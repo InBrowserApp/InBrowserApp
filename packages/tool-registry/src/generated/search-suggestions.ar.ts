@@ -4834,7 +4834,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "حاسبة التردد الطبيعي لنظام الكتلة والنابض",
+    name: "حاسبة التردد الطبيعي",
     slug: "natural-frequency-calculator",
   },
   {

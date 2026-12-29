@@ -4834,7 +4834,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "Calculateur de fréquence propre d’un système masse-ressort",
+    name: "Calculateur de fréquence propre",
     slug: "natural-frequency-calculator",
   },
   {

@@ -1,4 +1,4 @@
 {
-  "name": "Calculadora de frequência natural de massa e mola",
-  "description": "Calcule a frequência natural, o período e a frequência angular a partir da massa e da constante da mola. Determine a rigidez ou a massa necessária para uma frequência ou período pretendidos."
+  "name": "Calculadora de frequência natural",
+  "description": "Calcule a frequência natural e o período de um sistema massa-mola ou encontre a massa ou a constante elástica para uma frequência ou um período desejado."
 }

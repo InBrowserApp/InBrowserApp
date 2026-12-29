@@ -1,4 +1,4 @@
 {
-  "name": "Kalkulator częstotliwości własnej układu masa–sprężyna",
+  "name": "Kalkulator częstotliwości drgań własnych",
   "description": "Oblicz częstotliwość własną, okres i częstość kołową z masy i sztywności sprężyny. Wyznacz sztywność lub masę dla zadanej częstotliwości albo okresu."
 }

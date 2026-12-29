@@ -4834,7 +4834,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "Kalkulator Frekuensi Alami Sistem Pegas dan Massa",
+    name: "Kalkulator frekuensi alami",
     slug: "natural-frequency-calculator",
   },
   {

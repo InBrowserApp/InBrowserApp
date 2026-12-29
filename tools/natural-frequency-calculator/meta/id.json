@@ -1,4 +1,4 @@
 {
-  "name": "Kalkulator Frekuensi Alami Sistem Pegas dan Massa",
-  "description": "Hitung frekuensi alami, periode, dan frekuensi sudut dari massa dan konstanta pegas. Cari kekakuan atau massa yang dibutuhkan untuk frekuensi atau periode target."
+  "name": "Kalkulator frekuensi alami",
+  "description": "Hitung frekuensi alami dan periode sistem massa-pegas atau cari massa maupun konstanta pegas yang diperlukan untuk frekuensi atau periode tertentu."
 }

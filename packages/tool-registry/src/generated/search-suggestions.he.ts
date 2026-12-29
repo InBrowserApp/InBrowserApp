@@ -4834,7 +4834,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "מחשבון תדירות עצמית של מסה וקפיץ",
+    name: "מחשבון תדירות עצמית",
     slug: "natural-frequency-calculator",
   },
   {

@@ -1,4 +1,4 @@
 {
-  "name": "Kalkulator Frekuensi Asli Sistem Spring dan Jisim",
-  "description": "Kira frekuensi asli, tempoh dan frekuensi sudut daripada jisim dan pemalar spring. Cari kekakuan atau jisim yang diperlukan untuk frekuensi atau tempoh sasaran."
+  "name": "Kalkulator frekuensi asli",
+  "description": "Kira frekuensi asli dan tempoh ayunan sistem jisim-spring atau cari jisim atau pemalar spring bagi frekuensi atau tempoh yang dikehendaki."
 }

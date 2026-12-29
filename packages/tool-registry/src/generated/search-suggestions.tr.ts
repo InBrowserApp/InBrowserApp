@@ -4834,7 +4834,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "Yay–Kütle Doğal Frekans Hesaplayıcı",
+    name: "Doğal frekans hesaplama",
     slug: "natural-frequency-calculator",
   },
   {
