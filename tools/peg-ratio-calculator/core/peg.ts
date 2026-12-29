@@ -31,21 +31,16 @@ export function calculate(
     Record<Field, (typeof nonpositive)[Field] | "invalid" | "tooLong">
   > = {}
   function read(key: Field) {
-    const text = input[key].trim()
+    let text = input[key].trim()
     if (!text) return
     if (text.length > 48) {
       errors[key] = "tooLong"
       return
     }
     if (key === editing && /^[+−－＋-]?[.,٫．，]?$/.test(text)) return
-    const raw = readCell(
-      key === "growth"
-        ? text.replace(/^[%％٪]|[%％٪]$/u, "")
-        : key === "pe"
-          ? text.replace(/[x×]$/i, "")
-          : text,
-      lang
-    )
+    if (key === "growth") text = text.replace(/^[%％٪]|[%％٪]$/u, "")
+    if (key === "pe") text = text.replace(/[×xX]$/, "")
+    const raw = readCell(text, lang)
     if (!raw) {
       errors[key] = "invalid"
       return
