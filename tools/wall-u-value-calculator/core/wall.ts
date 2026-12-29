@@ -19,7 +19,9 @@ export function calculate(layers: Layer[], lang: string) {
   function read(value: string) {
     const text = value.trim()
     if (!text) return
-    const raw = text.length <= 24 && readCell(text, lang)
+    // Product sheets often use 0.040 even in comma locales. Never guess at 1.234.
+    const locale = /^0?\.\d+$/.test(text) ? "en" : lang
+    const raw = text.length <= 24 && readCell(text, locale)
     const n = raw && new Decimal(raw)
     return n && n.gt(0) ? n : null
   }
