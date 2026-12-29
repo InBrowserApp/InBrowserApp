@@ -1518,6 +1518,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/printable-fraction-strips/page"),
   "printable-hundreds-chart": () =>
     import("@tool/printable-hundreds-chart/page"),
+  "printable-medication-tracker": () =>
+    import("@tool/printable-medication-tracker/page"),
   "printable-monthly-calendar": () =>
     import("@tool/printable-monthly-calendar/page"),
   "printable-name-tag-maker": () =>
@@ -1622,6 +1624,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "rename-photos-by-date": () => import("@tool/rename-photos-by-date/page"),
   "rent-affordability-calculator": () =>
     import("@tool/rent-affordability-calculator/page"),
+  "rent-split-calculator": () => import("@tool/rent-split-calculator/page"),
   "rent-vs-buy-calculator": () => import("@tool/rent-vs-buy-calculator/page"),
   "rental-yield-calculator": () => import("@tool/rental-yield-calculator/page"),
   "reorder-point-calculator": () =>

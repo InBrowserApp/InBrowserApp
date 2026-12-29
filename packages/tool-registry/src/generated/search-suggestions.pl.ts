@@ -5823,6 +5823,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-hundreds-chart",
   },
   {
+    category: "document",
+    name: "Tabela przyjmowania leków do wydruku",
+    slug: "printable-medication-tracker",
+  },
+  {
     category: "time",
     name: "Kalendarz miesięczny do druku",
     slug: "printable-monthly-calendar",
@@ -6216,6 +6221,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "Kalkulator budżetu na najem",
     slug: "rent-affordability-calculator",
+  },
+  {
+    category: "finance",
+    name: "Kalkulator podziału czynszu",
+    slug: "rent-split-calculator",
   },
   {
     category: "finance",

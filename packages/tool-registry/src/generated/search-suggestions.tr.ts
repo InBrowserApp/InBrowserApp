@@ -5823,6 +5823,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-hundreds-chart",
   },
   {
+    category: "document",
+    name: "Yazdırılabilir ilaç takip çizelgesi",
+    slug: "printable-medication-tracker",
+  },
+  {
     category: "time",
     name: "Yazdırılabilir Aylık Takvim",
     slug: "printable-monthly-calendar",
@@ -6216,6 +6221,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "Kira Bütçesi Hesaplayıcı",
     slug: "rent-affordability-calculator",
+  },
+  {
+    category: "finance",
+    name: "Kira Paylaşımı Hesaplayıcı",
+    slug: "rent-split-calculator",
   },
   {
     category: "finance",

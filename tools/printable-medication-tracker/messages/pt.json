@@ -1,0 +1,15 @@
+{
+  "start": "Data inicial",
+  "blank": "Deixar as datas em branco",
+  "paper": "Tamanho do papel",
+  "letter": "Carta dos EUA",
+  "print": "Imprimir ou salvar em PDF",
+  "invalid": "Escolha uma data inicial que permita incluir sete dias consecutivos.",
+  "title": "Controle semanal de medicamentos",
+  "name": "Nome",
+  "medicine": "Medicamento",
+  "dose": "Dose",
+  "time": "Hora",
+  "notes": "Notas",
+  "guide": "Em cada linha, risque as caixas dos dias em que a dose não está prevista. Marque a caixa só depois de tomar o medicamento."
+}

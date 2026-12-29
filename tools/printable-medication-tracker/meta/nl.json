@@ -1,0 +1,4 @@
+{
+  "name": "Afvinklijst voor medicijnen om te printen",
+  "description": "Print een weeklijst met 10 regels voor medicijn, dosis en tijd en 7 vakjes per regel. Vul de datums in of laat ze leeg. Sla de lijst op als pdf op A4 of US Letter."
+}

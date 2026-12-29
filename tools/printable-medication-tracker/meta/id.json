@@ -1,0 +1,4 @@
+{
+  "name": "Tabel pemantauan minum obat siap cetak",
+  "description": "Cetak tabel mingguan berisi 10 baris untuk obat, dosis, dan waktu, dengan 7 kotak per baris. Isi tanggal atau biarkan kosong, lalu simpan PDF ukuran A4 atau US Letter."
+}

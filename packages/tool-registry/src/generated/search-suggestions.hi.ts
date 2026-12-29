@@ -5823,6 +5823,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-hundreds-chart",
   },
   {
+    category: "document",
+    name: "दवा लेने का साप्ताहिक चार्ट प्रिंट करें",
+    slug: "printable-medication-tracker",
+  },
+  {
     category: "time",
     name: "प्रिंट करने योग्य मासिक कैलेंडर",
     slug: "printable-monthly-calendar",
@@ -6216,6 +6221,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "किराया वहन क्षमता कैलकुलेटर",
     slug: "rent-affordability-calculator",
+  },
+  {
+    category: "finance",
+    name: "किराया बांटने का कैलकुलेटर",
+    slug: "rent-split-calculator",
   },
   {
     category: "finance",

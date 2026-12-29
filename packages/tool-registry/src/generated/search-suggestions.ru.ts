@@ -5823,6 +5823,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-hundreds-chart",
   },
   {
+    category: "document",
+    name: "Таблица приёма лекарств для печати",
+    slug: "printable-medication-tracker",
+  },
+  {
     category: "time",
     name: "Месячный календарь для печати",
     slug: "printable-monthly-calendar",
@@ -6216,6 +6221,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "Калькулятор бюджета аренды",
     slug: "rent-affordability-calculator",
+  },
+  {
+    category: "finance",
+    name: "Калькулятор распределения арендной платы",
+    slug: "rent-split-calculator",
   },
   {
     category: "finance",

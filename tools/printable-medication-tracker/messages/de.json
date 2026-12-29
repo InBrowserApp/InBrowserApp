@@ -1,0 +1,15 @@
+{
+  "start": "Startdatum",
+  "blank": "Datumsfelder leer lassen",
+  "paper": "Papierformat",
+  "letter": "US Letter",
+  "print": "Drucken oder als PDF speichern",
+  "invalid": "Wähle ein Startdatum, ab dem sieben aufeinanderfolgende Tage möglich sind.",
+  "title": "Medikamentenliste für die Woche",
+  "name": "Name",
+  "medicine": "Medikament",
+  "dose": "Dosis",
+  "time": "Uhrzeit",
+  "notes": "Notizen",
+  "guide": "Streiche in jeder Zeile die Kästchen für Tage ohne diese Dosis durch. Hake das Kästchen erst nach der Einnahme ab."
+}

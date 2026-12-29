@@ -1,0 +1,4 @@
+{
+  "name": "Scheda per il controllo dei farmaci da stampare",
+  "description": "Stampa una scheda settimanale con 10 righe per farmaco, dose e ora e 7 caselle per riga. Con o senza date, salva il PDF in formato A4 o US Letter."
+}

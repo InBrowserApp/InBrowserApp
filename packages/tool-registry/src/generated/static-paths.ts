@@ -107090,6 +107090,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "printable-medication-tracker",
+    language: "ar",
+  },
+  {
+    slug: "printable-medication-tracker",
+    language: "de",
+  },
+  {
+    slug: "printable-medication-tracker",
+    language: "en",
+  },
+  {
+    slug: "printable-medication-tracker",
+    language: "es",
+  },
+  {
+    slug: "printable-medication-tracker",
+    language: "fr",
+  },
+  {
+    slug: "printable-medication-tracker",
+    language: "he",
+  },
+  {
+    slug: "printable-medication-tracker",
+    language: "hi",
+  },
+  {
+    slug: "printable-medication-tracker",
+    language: "id",
+  },
+  {
+    slug: "printable-medication-tracker",
+    language: "it",
+  },
+  {
+    slug: "printable-medication-tracker",
+    language: "ja",
+  },
+  {
+    slug: "printable-medication-tracker",
+    language: "ko",
+  },
+  {
+    slug: "printable-medication-tracker",
+    language: "ms",
+  },
+  {
+    slug: "printable-medication-tracker",
+    language: "nl",
+  },
+  {
+    slug: "printable-medication-tracker",
+    language: "no",
+  },
+  {
+    slug: "printable-medication-tracker",
+    language: "pl",
+  },
+  {
+    slug: "printable-medication-tracker",
+    language: "pt",
+  },
+  {
+    slug: "printable-medication-tracker",
+    language: "ru",
+  },
+  {
+    slug: "printable-medication-tracker",
+    language: "sv",
+  },
+  {
+    slug: "printable-medication-tracker",
+    language: "th",
+  },
+  {
+    slug: "printable-medication-tracker",
+    language: "tr",
+  },
+  {
+    slug: "printable-medication-tracker",
+    language: "vi",
+  },
+  {
+    slug: "printable-medication-tracker",
+    language: "zh-CN",
+  },
+  {
+    slug: "printable-medication-tracker",
+    language: "zh-TW",
+  },
+  {
     slug: "printable-monthly-calendar",
     language: "ar",
   },
@@ -114355,6 +114447,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
   },
   {
     slug: "rent-affordability-calculator",
+    language: "zh-TW",
+  },
+  {
+    slug: "rent-split-calculator",
+    language: "ar",
+  },
+  {
+    slug: "rent-split-calculator",
+    language: "de",
+  },
+  {
+    slug: "rent-split-calculator",
+    language: "en",
+  },
+  {
+    slug: "rent-split-calculator",
+    language: "es",
+  },
+  {
+    slug: "rent-split-calculator",
+    language: "fr",
+  },
+  {
+    slug: "rent-split-calculator",
+    language: "he",
+  },
+  {
+    slug: "rent-split-calculator",
+    language: "hi",
+  },
+  {
+    slug: "rent-split-calculator",
+    language: "id",
+  },
+  {
+    slug: "rent-split-calculator",
+    language: "it",
+  },
+  {
+    slug: "rent-split-calculator",
+    language: "ja",
+  },
+  {
+    slug: "rent-split-calculator",
+    language: "ko",
+  },
+  {
+    slug: "rent-split-calculator",
+    language: "ms",
+  },
+  {
+    slug: "rent-split-calculator",
+    language: "nl",
+  },
+  {
+    slug: "rent-split-calculator",
+    language: "no",
+  },
+  {
+    slug: "rent-split-calculator",
+    language: "pl",
+  },
+  {
+    slug: "rent-split-calculator",
+    language: "pt",
+  },
+  {
+    slug: "rent-split-calculator",
+    language: "ru",
+  },
+  {
+    slug: "rent-split-calculator",
+    language: "sv",
+  },
+  {
+    slug: "rent-split-calculator",
+    language: "th",
+  },
+  {
+    slug: "rent-split-calculator",
+    language: "tr",
+  },
+  {
+    slug: "rent-split-calculator",
+    language: "vi",
+  },
+  {
+    slug: "rent-split-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "rent-split-calculator",
     language: "zh-TW",
   },
   {

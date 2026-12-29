@@ -151895,6 +151895,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "printable-medication-tracker",
+    category: "document",
+    secondaryCategories: ["pdf"],
+    icon: "pill",
+    tags: [
+      "printable medication tracker",
+      "weekly medication chart",
+      "medicine checklist",
+      "medication log",
+      "pill tracker",
+      "medication schedule template",
+      "caregiver",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "جدول متابعة الأدوية للطباعة",
+        description:
+          "اطبع جدولًا أسبوعيًا من 10 صفوف لاسم الدواء والجرعة والوقت، مع 7 خانات يومية في كل صف. أضف التواريخ أو اتركها فارغة واحفظ الجدول بصيغة PDF بمقاس A4 أو US Letter.",
+      },
+      de: {
+        name: "Medikamentenliste zum Abhaken und Ausdrucken",
+        description:
+          "Drucke eine Wochenliste mit 10 Zeilen für Medikament, Dosis und Uhrzeit und je 7 Kästchen zum Abhaken. Mit oder ohne Datum als PDF auf A4 oder US Letter speichern.",
+      },
+      en: {
+        name: "Printable Medication Tracker",
+        description:
+          "Print a weekly medication chart with 10 rows for medicine, dose and time, plus seven daily checkboxes per row. Add dates or leave them blank. Save as PDF on A4 or US Letter.",
+      },
+      es: {
+        name: "Registro de medicamentos para imprimir",
+        description:
+          "Imprime un registro semanal con 10 filas para medicamento, dosis y hora y 7 casillas por fila. Añade las fechas o déjalas en blanco. Guarda el PDF en A4 o carta.",
+      },
+      fr: {
+        name: "Fiche de suivi des médicaments à imprimer",
+        description:
+          "Imprimez une fiche hebdomadaire de 10 lignes avec médicament, dose, heure et 7 cases par ligne. Avec ou sans dates, enregistrez le PDF au format A4 ou Lettre US.",
+      },
+      he: {
+        name: "טבלת מעקב תרופות להדפסה",
+        description:
+          "הדפיסו טבלה שבועית עם 10 שורות לתרופה, למינון ולשעה ו־7 תיבות סימון בכל שורה. הוסיפו תאריכים או השאירו אותם ריקים ושמרו כקובץ PDF בגודל A4 או US Letter.",
+      },
+      hi: {
+        name: "दवा लेने का साप्ताहिक चार्ट प्रिंट करें",
+        description:
+          "दवा, खुराक और समय के लिए 10 पंक्तियों वाला साप्ताहिक चार्ट प्रिंट करें। हर पंक्ति में 7 खाने हैं। तारीखें भरें या खाली छोड़ें और A4 या US Letter आकार में PDF सेव करें।",
+      },
+      id: {
+        name: "Tabel pemantauan minum obat siap cetak",
+        description:
+          "Cetak tabel mingguan berisi 10 baris untuk obat, dosis, dan waktu, dengan 7 kotak per baris. Isi tanggal atau biarkan kosong, lalu simpan PDF ukuran A4 atau US Letter.",
+      },
+      it: {
+        name: "Scheda per il controllo dei farmaci da stampare",
+        description:
+          "Stampa una scheda settimanale con 10 righe per farmaco, dose e ora e 7 caselle per riga. Con o senza date, salva il PDF in formato A4 o US Letter.",
+      },
+      ja: {
+        name: "印刷用の週間服薬チェック表",
+        description:
+          "薬の名前、1回量、時刻を記入する10行と、各行に7日分のチェック欄がある服薬記録表です。日付入りでも空欄でも、A4・レターサイズで印刷またはPDF保存できます。",
+      },
+      ko: {
+        name: "인쇄용 주간 복약 체크표",
+        description:
+          "약 이름, 1회 용량, 시간을 적는 10개 행에 각각 7일치 확인란이 있는 주간 복약 기록표입니다. 날짜를 넣거나 비워 두고 A4 또는 미국 레터 크기로 인쇄하거나 PDF로 저장하세요.",
+      },
+      ms: {
+        name: "Jadual pemantauan pengambilan ubat untuk dicetak",
+        description:
+          "Cetak rekod mingguan dengan 10 baris untuk ubat, dos dan waktu serta 7 petak setiap baris. Isi tarikh atau biarkan kosong. Simpan PDF bersaiz A4 atau US Letter.",
+      },
+      nl: {
+        name: "Afvinklijst voor medicijnen om te printen",
+        description:
+          "Print een weeklijst met 10 regels voor medicijn, dosis en tijd en 7 vakjes per regel. Vul de datums in of laat ze leeg. Sla de lijst op als pdf op A4 of US Letter.",
+      },
+      no: {
+        name: "Medisinskjema til utskrift",
+        description:
+          "Skriv ut et ukeskjema med 10 rader for medisin, dose og tid og 7 avkrysningsruter per rad. Lagre som PDF i A4 eller US Letter med eller uten datoer.",
+      },
+      pl: {
+        name: "Tabela przyjmowania leków do wydruku",
+        description:
+          "Wydrukuj tygodniową tabelę z 10 wierszami na lek, dawkę i godzinę oraz 7 polami w każdym wierszu. Zapisz PDF z datami lub bez nich w formacie A4 albo US Letter.",
+      },
+      pt: {
+        name: "Tabela de controle de medicamentos para imprimir",
+        description:
+          "Imprima uma tabela semanal com 10 linhas para medicamento, dose e horário e 7 caixas por linha. Preencha as datas ou deixe em branco. Salve em PDF A4 ou carta.",
+      },
+      ru: {
+        name: "Таблица приёма лекарств для печати",
+        description:
+          "Распечатайте таблицу на неделю с 10 строками для лекарства, дозы и времени и 7 ячейками в каждой строке. Сохраните PDF с датами или без них в формате A4 или US Letter.",
+      },
+      sv: {
+        name: "Utskrivbar checklista för läkemedel",
+        description:
+          "Skriv ut ett veckoschema med 10 rader för läkemedel, dos och tid samt 7 kryssrutor per rad. Spara som PDF i A4 eller US Letter med eller utan datum.",
+      },
+      th: {
+        name: "ตารางบันทึกการกินยารายสัปดาห์สำหรับพิมพ์",
+        description:
+          "พิมพ์ตารางรายสัปดาห์ 10 แถวสำหรับชื่อยา ขนาดยา และเวลา พร้อมช่องทำเครื่องหมาย 7 วันต่อแถว ใส่วันที่หรือเว้นว่าง แล้วบันทึกเป็น PDF ขนาด A4 หรือ US Letter",
+      },
+      tr: {
+        name: "Yazdırılabilir ilaç takip çizelgesi",
+        description:
+          "İlaç, doz ve saat için 10 satır ve her satırda 7 kutu içeren haftalık çizelgeyi yazdırın. Tarihleri ekleyin veya boş bırakın. A4 ya da US Letter boyutunda PDF kaydedin.",
+      },
+      vi: {
+        name: "Bảng theo dõi uống thuốc hằng tuần để in",
+        description:
+          "In bảng theo tuần có 10 dòng ghi tên thuốc, liều và giờ uống, mỗi dòng có 7 ô để đánh dấu. Điền ngày hoặc để trống rồi lưu PDF khổ A4 hoặc US Letter.",
+      },
+      "zh-CN": {
+        name: "每周用药记录表（可打印）",
+        description:
+          "打印一周用药记录表，10 行可手写药名、剂量和时间，每行有 7 个每日勾选框。可填入日期或留空，支持 A4 和美式信纸，也可保存为 PDF。",
+      },
+      "zh-TW": {
+        name: "每週用藥紀錄表（可列印）",
+        description:
+          "列印一週用藥紀錄表，共 10 列可手寫藥名、劑量和時間，每列有 7 天的勾選欄。可填入日期或留白，支援 A4 和美式信紙，也可另存為 PDF。",
+      },
+    },
+  },
+  {
     slug: "printable-monthly-calendar",
     category: "time",
     secondaryCategories: ["pdf"],
@@ -162209,6 +162342,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
         name: "租金負擔能力計算機",
         description:
           "依稅前收入、每月實領收入與儲蓄目標試算月租上限。扣除另付的水電費等雜費後，確認物件租金是否超出預算。",
+      },
+    },
+  },
+  {
+    slug: "rent-split-calculator",
+    category: "finance",
+    icon: "house",
+    tags: [
+      "rent split calculator",
+      "split rent by room size",
+      "roommates",
+      "couples",
+      "shared apartment",
+      "bedroom area",
+      "rent per person",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تقسيم الإيجار",
+        description:
+          "قسّم الإيجار حسب مساحة غرف النوم وعدد الساكنين. وزّع المساحات المشتركة بالتساوي لكل شخص واعرف حصة كل غرفة وساكن شهريًا.",
+      },
+      de: {
+        name: "Miete nach Zimmergröße aufteilen",
+        description:
+          "Teile die Miete nach Zimmergröße und Personenzahl. Gemeinschaftsflächen werden pro Person gleich verteilt.",
+      },
+      en: {
+        name: "Rent Split Calculator",
+        description:
+          "Split rent by bedroom size and number of roommates. Share common areas equally per person and see what each room and each resident pays per month.",
+      },
+      es: {
+        name: "Calculadora para repartir el alquiler",
+        description:
+          "Reparte el alquiler según el tamaño de las habitaciones y el número de personas. Distribuye las zonas comunes por igual y consulta cuánto paga cada habitación y residente al mes.",
+      },
+      fr: {
+        name: "Calculateur de partage du loyer",
+        description:
+          "Répartissez le loyer selon la taille des chambres et le nombre de colocataires. Partagez les espaces communs à parts égales et voyez le montant mensuel par chambre et personne.",
+      },
+      he: {
+        name: "מחשבון חלוקת שכר דירה",
+        description:
+          "חלקו שכר דירה לפי שטח חדרי השינה ומספר הדיירים. חלקו שטחים משותפים בשווה לאדם וראו את התשלום החודשי לחדר ולדייר.",
+      },
+      hi: {
+        name: "किराया बांटने का कैलकुलेटर",
+        description:
+          "बेडरूम के क्षेत्रफल और रहने वालों की संख्या से किराया बांटें। साझा क्षेत्र हर व्यक्ति में बराबर बांटकर हर कमरे और निवासी का मासिक भुगतान देखें।",
+      },
+      id: {
+        name: "Kalkulator Pembagian Sewa",
+        description:
+          "Bagi sewa berdasarkan luas kamar tidur dan jumlah penghuni. Bagikan area bersama sama rata per orang dan lihat pembayaran bulanan tiap kamar dan penghuni.",
+      },
+      it: {
+        name: "Calcolatore per dividere l’affitto",
+        description:
+          "Dividi l’affitto in base alla dimensione delle camere e al numero di coinquilini. Ripartisci gli spazi comuni in parti uguali e vedi quanto paga ogni camera e persona al mese.",
+      },
+      ja: {
+        name: "家賃分担計算機",
+        description:
+          "寝室の広さと人数に応じて家賃を分担します。共用部分を人数で等分し、各部屋と各人の月額を確認できます。",
+      },
+      ko: {
+        name: "월세 분담 계산기",
+        description:
+          "침실 크기와 거주 인원에 따라 월세를 나눕니다. 공용 공간은 인원별로 균등하게 나누고 방별 및 개인별 월 부담액을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Pembahagian Sewa",
+        description:
+          "Bahagikan sewa mengikut luas bilik tidur dan bilangan penghuni. Bahagikan ruang bersama sama rata setiap orang dan lihat bayaran bulanan setiap bilik dan penghuni.",
+      },
+      nl: {
+        name: "Huur verdelen op kamergrootte",
+        description:
+          "Verdeel de huur naar slaapkamergrootte en aantal huisgenoten. Gemeenschappelijke ruimte wordt gelijk per persoon gedeeld.",
+      },
+      no: {
+        name: "Fordel husleie etter romstørrelse",
+        description:
+          "Fordel husleien etter soveromsstørrelse og antall beboere. Fellesarealet deles likt per person.",
+      },
+      pl: {
+        name: "Kalkulator podziału czynszu",
+        description:
+          "Podziel czynsz według wielkości sypialni i liczby współlokatorów. Powierzchnia wspólna jest dzielona równo na osoby.",
+      },
+      pt: {
+        name: "Calculadora de divisão de aluguel",
+        description:
+          "Divida o aluguel pelo tamanho dos quartos e número de moradores. Reparta as áreas comuns igualmente e veja quanto cada quarto e pessoa paga por mês.",
+      },
+      ru: {
+        name: "Калькулятор распределения арендной платы",
+        description:
+          "Разделите плату за квартиру по площади комнат и числу жильцов. Узнайте, сколько платить за каждую комнату и с человека с учётом общих зон.",
+      },
+      sv: {
+        name: "Fördela hyra efter rumsstorlek",
+        description:
+          "Fördela hyran efter sovrummens storlek och antal boende. Gemensamma ytor delas lika per person.",
+      },
+      th: {
+        name: "เครื่องคำนวณแบ่งค่าเช่า",
+        description:
+          "แบ่งค่าเช่าตามขนาดห้องนอนและจำนวนผู้อยู่อาศัย แบ่งพื้นที่ส่วนกลางเท่ากันต่อคนและดูยอดรายเดือนต่อห้องและต่อคน",
+      },
+      tr: {
+        name: "Kira Paylaşımı Hesaplayıcı",
+        description:
+          "Kirayı oda büyüklüğüne ve ev arkadaşı sayısına göre bölüştürün. Ortak alanları kişi başına eşit paylaşın ve her odanın ve kişinin aylık ödemesini görün.",
+      },
+      vi: {
+        name: "Máy tính chia tiền thuê nhà",
+        description:
+          "Chia tiền thuê theo diện tích phòng ngủ và số người ở. Chia đều diện tích chung theo đầu người và xem số tiền hàng tháng cho từng phòng và từng người.",
+      },
+      "zh-CN": {
+        name: "房租分摊计算器",
+        description:
+          "按卧室面积和室友人数分摊房租。公共面积按人数平分，查看每间房和每人每月应付金额。",
+      },
+      "zh-TW": {
+        name: "房租分攤計算機",
+        description:
+          "依臥室面積和室友人數分攤房租。共用面積按人數均分，查看每間房及每人每月應付金額。",
       },
     },
   },

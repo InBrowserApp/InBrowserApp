@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora para repartir el alquiler",
+  "description": "Reparte el alquiler según el tamaño de las habitaciones y el número de personas. Distribuye las zonas comunes por igual y consulta cuánto paga cada habitación y residente al mes."
+}

@@ -5823,6 +5823,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-hundreds-chart",
   },
   {
+    category: "document",
+    name: "Medikamentenliste zum Abhaken und Ausdrucken",
+    slug: "printable-medication-tracker",
+  },
+  {
     category: "time",
     name: "Monatskalender zum Ausdrucken",
     slug: "printable-monthly-calendar",
@@ -6216,6 +6221,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "Mietbudget-Rechner",
     slug: "rent-affordability-calculator",
+  },
+  {
+    category: "finance",
+    name: "Miete nach Zimmergröße aufteilen",
+    slug: "rent-split-calculator",
   },
   {
     category: "finance",

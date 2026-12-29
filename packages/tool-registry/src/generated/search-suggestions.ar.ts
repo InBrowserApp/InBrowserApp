@@ -5823,6 +5823,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-hundreds-chart",
   },
   {
+    category: "document",
+    name: "جدول متابعة الأدوية للطباعة",
+    slug: "printable-medication-tracker",
+  },
+  {
     category: "time",
     name: "تقويم شهري للطباعة",
     slug: "printable-monthly-calendar",
@@ -6216,6 +6221,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "حاسبة القدرة على دفع الإيجار",
     slug: "rent-affordability-calculator",
+  },
+  {
+    category: "finance",
+    name: "حاسبة تقسيم الإيجار",
+    slug: "rent-split-calculator",
   },
   {
     category: "finance",

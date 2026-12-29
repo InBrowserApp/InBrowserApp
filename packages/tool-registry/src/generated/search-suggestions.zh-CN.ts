@@ -5823,6 +5823,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-hundreds-chart",
   },
   {
+    category: "document",
+    name: "每周用药记录表（可打印）",
+    slug: "printable-medication-tracker",
+  },
+  {
     category: "time",
     name: "可打印月历",
     slug: "printable-monthly-calendar",
@@ -6216,6 +6221,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "租金负担能力计算器",
     slug: "rent-affordability-calculator",
+  },
+  {
+    category: "finance",
+    name: "房租分摊计算器",
+    slug: "rent-split-calculator",
   },
   {
     category: "finance",

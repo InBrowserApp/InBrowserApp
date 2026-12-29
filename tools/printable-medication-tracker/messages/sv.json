@@ -1,0 +1,15 @@
+{
+  "start": "Startdatum",
+  "blank": "Lämna datumfälten tomma",
+  "paper": "Pappersformat",
+  "letter": "US Letter",
+  "print": "Skriv ut eller spara som PDF",
+  "invalid": "Välj ett startdatum som gör det möjligt att visa sju dagar i följd.",
+  "title": "Checklista för veckans läkemedel",
+  "name": "Namn",
+  "medicine": "Läkemedel",
+  "dose": "Dos",
+  "time": "Tid",
+  "notes": "Noteringar",
+  "guide": "Stryk på varje rad över rutorna för dagar utan planerad dos. Bocka av först när läkemedlet har tagits."
+}

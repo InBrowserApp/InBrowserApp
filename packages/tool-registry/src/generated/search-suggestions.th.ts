@@ -5823,6 +5823,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-hundreds-chart",
   },
   {
+    category: "document",
+    name: "ตารางบันทึกการกินยารายสัปดาห์สำหรับพิมพ์",
+    slug: "printable-medication-tracker",
+  },
+  {
     category: "time",
     name: "ปฏิทินรายเดือนสำหรับพิมพ์",
     slug: "printable-monthly-calendar",
@@ -6216,6 +6221,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "เครื่องคำนวณงบค่าเช่าที่จ่ายไหว",
     slug: "rent-affordability-calculator",
+  },
+  {
+    category: "finance",
+    name: "เครื่องคำนวณแบ่งค่าเช่า",
+    slug: "rent-split-calculator",
   },
   {
     category: "finance",

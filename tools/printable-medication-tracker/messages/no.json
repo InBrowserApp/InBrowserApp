@@ -1,0 +1,15 @@
+{
+  "start": "Startdato",
+  "blank": "La datofeltene stå tomme",
+  "paper": "Papirformat",
+  "letter": "US Letter",
+  "print": "Skriv ut eller lagre som PDF",
+  "invalid": "Velg en startdato som gir plass til sju sammenhengende dager.",
+  "title": "Ukeskjema for medisinbruk",
+  "name": "Navn",
+  "medicine": "Medisin",
+  "dose": "Dose",
+  "time": "Tid",
+  "notes": "Notater",
+  "guide": "Stryk over rutene for dager uten planlagt dose i hver rad. Kryss av først etter at medisinen er tatt."
+}

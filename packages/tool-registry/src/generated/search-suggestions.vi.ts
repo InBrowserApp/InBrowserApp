@@ -5823,6 +5823,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-hundreds-chart",
   },
   {
+    category: "document",
+    name: "Bảng theo dõi uống thuốc hằng tuần để in",
+    slug: "printable-medication-tracker",
+  },
+  {
     category: "time",
     name: "Lịch tháng có thể in",
     slug: "printable-monthly-calendar",
@@ -6216,6 +6221,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     category: "finance",
     name: "Máy tính khả năng trả tiền thuê nhà",
     slug: "rent-affordability-calculator",
+  },
+  {
+    category: "finance",
+    name: "Máy tính chia tiền thuê nhà",
+    slug: "rent-split-calculator",
   },
   {
     category: "finance",
