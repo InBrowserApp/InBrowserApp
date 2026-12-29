@@ -77,6 +77,7 @@ test("switches between independent sources and copies only the active results", 
 })
 test("shows a signed spread in points and removes stale results on invalid input", () => {
   render(<Calculator lang="en" messages={m} />)
+  expect(screen.getByLabelText(m.wacc).hasAttribute("placeholder")).toBe(false)
   fireEvent.click(screen.getByRole("button", { name: m.example }))
   screen.getByText("+4")
   fireEvent.change(screen.getByLabelText(m.wacc), { target: { value: "1e3" } })
