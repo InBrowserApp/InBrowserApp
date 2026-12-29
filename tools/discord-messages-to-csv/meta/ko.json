@@ -1,0 +1,4 @@
+{
+  "name": "Discord 메시지 CSV 변환기",
+  "description": "Discord 데이터 패키지 ZIP 또는 messages.json에서 내가 보낸 메시지를 하나의 CSV로 합치세요. ID, 전송 시각, 메시지 본문, 첨부 파일 링크가 유지됩니다."
+}

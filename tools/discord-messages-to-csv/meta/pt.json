@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de mensagens do Discord para CSV",
+  "description": "Reúna as mensagens que você enviou no Discord em um CSV a partir do pacote de dados ZIP ou de messages.json. Mantenha IDs, datas, horários, textos e links dos anexos."
+}

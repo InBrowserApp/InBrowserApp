@@ -1,0 +1,4 @@
+{
+  "name": "Discord-berichten naar CSV converteren",
+  "description": "Bundel je verzonden Discord-berichten uit het ZIP-gegevenspakket of messages.json in één CSV-bestand. Behoud ID’s, tijdstempels, berichttekst en links naar bijlagen."
+}

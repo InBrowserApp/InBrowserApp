@@ -1,0 +1,91 @@
+// @vitest-environment node
+import { expect, it } from "vitest"
+import { createZip } from "@workspace/archive/write-zip"
+import { readCsvRows } from "@workspace/record-csv"
+import { convert } from "./messages"
+
+const file = (body: string) => new File([body], "messages.json")
+const message = {
+  ID: "1234567890123456789",
+  Timestamp: "2025-05-04 16:11:00",
+  Contents: 'Hi, "Ada"\n☕',
+}
+async function archive(entries: Record<string, string>) {
+  const blob = await createZip(
+    Object.entries(entries).map(([path, json]) => ({ path, file: file(json) })),
+    0,
+    new AbortController().signal,
+    () => {}
+  )
+  return new File([blob], "package.zip")
+}
+
+it("combines channel folders without rounding IDs or loading account data", async () => {
+  const json = JSON.stringify([message])
+  const result = await convert([
+    await archive({
+      "Account/user.json": "not JSON",
+      "Messages/c123456789012345678/messages.json": json.replace(
+        '"1234567890123456789"',
+        "1234567890123456789"
+      ),
+      "Messages/456/messages.json": JSON.stringify([
+        { ...message, Contents: "", Attachments: "https://example.org/a" },
+      ]),
+    }),
+  ])
+  if ("error" in result) throw Error(result.error)
+  expect(readCsvRows(await result.file.text()).slice(1)).toEqual([
+    ["123456789012345678", message.ID, message.Timestamp, message.Contents, ""],
+    ["456", message.ID, message.Timestamp, "", "https://example.org/a"],
+  ])
+})
+
+it("protects formula prefixes across batches while retaining original text beyond the preview", async () => {
+  const rows = Array(2000).fill({ ...message, Contents: "\u200b＝1;=A1" })
+  rows[0] = { ...message, Contents: "x".repeat(900) }
+  const result = await convert([
+    file(JSON.stringify([...rows, null, { ...message, Attachments: 5 }])),
+  ])
+  if ("error" in result) throw Error(result.error)
+  expect(result.skipped).toBe(2)
+  expect(result.preview).toHaveLength(10)
+  expect(result.preview[0]![1]).toHaveLength(512)
+  const csv = readCsvRows(await result.file.text())
+  expect(csv).toHaveLength(2001)
+  expect(csv[1]![3]).toHaveLength(900)
+  expect(csv[1001]).toEqual([
+    "",
+    message.ID,
+    message.Timestamp,
+    "'\u200b＝1;'=A1",
+    "",
+  ])
+})
+
+it("does not export duplicate channels, unsupported files or partial archives", async () => {
+  const duplicate = await archive({
+    "a/c123/messages.json": "[]",
+    "b/123/messages.json": "[]",
+  })
+  for (const input of [
+    [duplicate],
+    [new File([], "x.csv")],
+    [file("{}")],
+    [file("[]"), file("[]")],
+  ])
+    expect(await convert(input)).toEqual({ error: "error" })
+  expect(await convert([file("[]")])).toEqual({ error: "empty", skipped: 0 })
+  await expect(convert([file("[")])).rejects.toThrow(SyntaxError)
+})
+
+it("bounds the archive, individual channel files and number of messages", async () => {
+  for (const size of [33, 513]) {
+    const input = file("")
+    Object.defineProperty(input, "size", { value: size * 1024 * 1024 })
+    expect(await convert([input])).toEqual({ error: "large" })
+  }
+  expect(await convert([file("[" + "null,".repeat(500000) + "null]")])).toEqual(
+    { error: "large" }
+  )
+})

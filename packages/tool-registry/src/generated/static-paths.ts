@@ -36894,6 +36894,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "discord-messages-to-csv",
+    language: "ar",
+  },
+  {
+    slug: "discord-messages-to-csv",
+    language: "de",
+  },
+  {
+    slug: "discord-messages-to-csv",
+    language: "en",
+  },
+  {
+    slug: "discord-messages-to-csv",
+    language: "es",
+  },
+  {
+    slug: "discord-messages-to-csv",
+    language: "fr",
+  },
+  {
+    slug: "discord-messages-to-csv",
+    language: "he",
+  },
+  {
+    slug: "discord-messages-to-csv",
+    language: "hi",
+  },
+  {
+    slug: "discord-messages-to-csv",
+    language: "id",
+  },
+  {
+    slug: "discord-messages-to-csv",
+    language: "it",
+  },
+  {
+    slug: "discord-messages-to-csv",
+    language: "ja",
+  },
+  {
+    slug: "discord-messages-to-csv",
+    language: "ko",
+  },
+  {
+    slug: "discord-messages-to-csv",
+    language: "ms",
+  },
+  {
+    slug: "discord-messages-to-csv",
+    language: "nl",
+  },
+  {
+    slug: "discord-messages-to-csv",
+    language: "no",
+  },
+  {
+    slug: "discord-messages-to-csv",
+    language: "pl",
+  },
+  {
+    slug: "discord-messages-to-csv",
+    language: "pt",
+  },
+  {
+    slug: "discord-messages-to-csv",
+    language: "ru",
+  },
+  {
+    slug: "discord-messages-to-csv",
+    language: "sv",
+  },
+  {
+    slug: "discord-messages-to-csv",
+    language: "th",
+  },
+  {
+    slug: "discord-messages-to-csv",
+    language: "tr",
+  },
+  {
+    slug: "discord-messages-to-csv",
+    language: "vi",
+  },
+  {
+    slug: "discord-messages-to-csv",
+    language: "zh-CN",
+  },
+  {
+    slug: "discord-messages-to-csv",
+    language: "zh-TW",
+  },
+  {
     slug: "discord-timestamp-generator",
     language: "ar",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Discord Mesajlarını CSV’ye Dönüştürme",
+  "description": "Discord’da gönderdiğiniz mesajları ZIP veri paketinden veya messages.json dosyasından tek bir CSV’ye aktarın. Kimlikler, zaman damgaları, metinler ve ek bağlantıları korunur."
+}

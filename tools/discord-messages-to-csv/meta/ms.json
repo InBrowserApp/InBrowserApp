@@ -1,0 +1,4 @@
+{
+  "name": "Penukar Mesej Discord kepada CSV",
+  "description": "Gabungkan mesej yang anda hantar di Discord daripada pakej data ZIP atau messages.json ke dalam satu CSV. Kekalkan ID, cap masa, teks mesej dan pautan lampiran."
+}

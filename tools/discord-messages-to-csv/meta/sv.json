@@ -1,0 +1,4 @@
+{
+  "name": "Konvertera Discord-meddelanden till CSV",
+  "description": "Samla meddelanden som du skickat på Discord från datapaketets ZIP-fil eller messages.json i en CSV-fil. Behåll ID:n, tidsstämplar, text och länkar till bilagor."
+}

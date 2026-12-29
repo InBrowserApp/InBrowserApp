@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển tin nhắn Discord sang CSV",
+  "description": "Gộp tin nhắn bạn đã gửi trên Discord từ gói dữ liệu ZIP hoặc tệp messages.json vào một tệp CSV. Giữ lại ID, thời gian gửi, nội dung và liên kết đến tệp đính kèm."
+}
