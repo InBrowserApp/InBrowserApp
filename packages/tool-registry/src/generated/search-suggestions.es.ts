@@ -2109,6 +2109,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Creador de diagramas de puntos",
+    slug: "dot-plot-maker",
+  },
+  {
+    category: "math",
     name: "Calculadora DOTS",
     slug: "dots-calculator",
   },

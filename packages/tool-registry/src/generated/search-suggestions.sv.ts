@@ -2109,6 +2109,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Skapa ett staplat punktdiagram",
+    slug: "dot-plot-maker",
+  },
+  {
+    category: "math",
     name: "DOTS-kalkylator",
     slug: "dots-calculator",
   },

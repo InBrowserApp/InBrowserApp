@@ -2109,6 +2109,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Создать точечную диаграмму",
+    slug: "dot-plot-maker",
+  },
+  {
+    category: "math",
     name: "Калькулятор DOTS",
     slug: "dots-calculator",
   },
