@@ -4,7 +4,7 @@
   "price": "Hisse fiyatı",
   "book": "Hisse başına defter değeri",
   "equity": "Adi hissedarlara ait özkaynak",
-  "shares": "Dolaşımdaki adi hisseler",
+  "shares": "Dönem sonundaki adi hisse sayısı",
   "hint": "İki tutar için aynı para birimini ve tarihi kullanın.",
   "scale": "Aynı tarih ve para birimini kullanın. Özkaynak ve hisse sayısını aynı ölçekte, örneğin milyon olarak girin.",
   "invalid": "Binlik ayırıcı kullanmadan en fazla 15 rakam girin.",
