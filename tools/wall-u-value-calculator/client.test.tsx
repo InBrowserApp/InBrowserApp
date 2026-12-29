@@ -58,3 +58,13 @@ it("never silently drops a blank or invalid layer, and copies the corrected resu
   click(m.example)
   screen.getByText("0.348432")
 })
+
+it("keeps units and numeric values together in right-to-left clipboard text", async () => {
+  const copy = vi.spyOn(navigator.clipboard, "writeText").mockResolvedValue()
+  render(<Calculator messages={m} lang="he" />)
+  fireEvent.click(screen.getByRole("button", { name: m.copy }))
+  await screen.findByText(m.copied)
+  expect(copy.mock.calls[0]![0]).toContain(
+    "\u2066100 mm · λ 0.04 W/(m·K) · R 2.5 m²·K/W\u2069"
+  )
+})

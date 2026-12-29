@@ -78,24 +78,20 @@ export default function WallUValueCalculator({
     [m.outside, outside],
     [m.total, result?.total],
   ] as const
+  function line(title: string, value: string) {
+    const rtl = lang === "ar" || lang === "he"
+    return title + " · " + (rtl ? "\u2066" + value + "\u2069" : value)
+  }
   const copy = result
     ? [
-        m.u + " · " + result.u + " " + uUnit,
-        ...layers.map(
-          (l, i) =>
-            label(m.layer, i) +
-            " · " +
-            l.thickness +
-            " mm · λ " +
-            l.conductivity +
-            " " +
-            kUnit +
-            " · R " +
-            rows[i]!.r +
-            " " +
-            unit
+        line(m.u, `${result.u} ${uUnit}`),
+        ...layers.map((l, i) =>
+          line(
+            label(m.layer, i),
+            `${l.thickness.trim()} mm · λ ${l.conductivity.trim()} ${kUnit} · R ${rows[i]!.r} ${unit}`
+          )
         ),
-        ...metrics.map(([k, v]) => k + " · " + v + " " + unit),
+        ...metrics.map(([k, v]) => line(k, `${v} ${unit}`)),
       ].join("\n")
     : ""
   return (
