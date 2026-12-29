@@ -1,0 +1,22 @@
+{
+  "direct": "Known P/E",
+  "shares": "Price and EPS",
+  "pe": "P/E ratio",
+  "price": "Share price",
+  "eps": "Earnings per share (EPS)",
+  "growth": "Expected annual EPS growth (%)",
+  "hint": "Enter 15 for 15% annual growth.",
+  "peg": "PEG ratio",
+  "empty": "Fill in all fields to calculate PEG.",
+  "invalid": "Enter a decimal number without thousands separators.",
+  "tooLong": "Use at most 48 characters.",
+  "positive": "Enter a share price greater than zero.",
+  "earnings": "Conventional PEG requires positive earnings.",
+  "multiple": "Use a positive P/E ratio to calculate PEG.",
+  "increase": "PEG is not meaningful for flat or declining earnings.",
+  "example": "Load example",
+  "clear": "Clear",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Couldn’t copy"
+}
