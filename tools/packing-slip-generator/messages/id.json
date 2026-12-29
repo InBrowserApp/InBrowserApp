@@ -18,9 +18,10 @@
   "preview": "Pratinjau",
   "print": "Cetak atau simpan sebagai PDF",
   "hint": "Untuk mencetak, masukkan kedua alamat, nomor pesanan, serta nama dan jumlah setiap barang.",
-  "invalid": "Masukkan bilangan bulat dari 1 hingga 999999999.",
+  "invalid": "Masukkan bilangan bulat yang lebih besar dari nol.",
   "sampleParcel": "Kotak 1 dari 2",
   "sampleItem": "Buku catatan biru",
   "sampleOther": "Pulpen hitam",
-  "sampleNote": "Barang lainnya akan tiba secara terpisah."
+  "sampleNote": "Barang lainnya akan tiba secara terpisah.",
+  "address": "Nama dan alamat"
 }

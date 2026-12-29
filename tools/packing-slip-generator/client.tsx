@@ -34,16 +34,11 @@ export default function PackingSlip({
     rows[0]!.quantity === blank.quantity
   const quantities = rows.map((r) => {
     const raw = readCell(r.quantity, lang)
-    const n = raw && /^\d+$/.test(raw) ? Number(raw) : 0
-    return n <= 999_999_999 ? n : 0
+    return raw && /^\d+$/.test(raw) ? BigInt(raw) : 0n
   })
   const complete = rows.every((r, i) => r.item.trim() && quantities[i])
-  const ready = !!(
-    complete &&
-    draft.order.trim() &&
-    draft.from.trim() &&
-    draft.to.trim()
-  )
+  const { order, from, to } = draft
+  const ready = complete && order.trim() && from.trim() && to.trim()
   const showSku = rows.some((r) => r.sku.trim())
   const columns = showSku
     ? (["item", "sku", "quantity"] as const)
@@ -51,6 +46,7 @@ export default function PackingSlip({
   function field(k: keyof typeof draft) {
     const Control = k === "order" || k === "parcel" ? Input : Textarea
     const optional = k === "parcel" || k === "notes"
+    const address = k === "from" || k === "to"
     return (
       <div key={k} className="grid content-start gap-2">
         <Label htmlFor={uid + k}>
@@ -64,6 +60,7 @@ export default function PackingSlip({
           id={uid + k}
           dir="auto"
           required={!optional}
+          placeholder={address ? m.address : undefined}
           value={draft[k]}
           onChange={(e) => setDraft({ ...draft, [k]: e.target.value })}
         />
@@ -85,7 +82,7 @@ export default function PackingSlip({
           )}
         </div>
       </div>
-      <div className="slip-addresses grid grid-cols-2 gap-5">
+      <div className="slip-addresses grid gap-5 sm:grid-cols-2 print:grid-cols-2">
         {(["from", "to"] as const).map((k) => (
           <div key={k} className="min-w-0">
             <p className="text-muted-foreground">{m[k]}</p>
@@ -125,7 +122,7 @@ export default function PackingSlip({
       </table>
       <p className="text-end font-semibold">
         {m.total}{" "}
-        {complete ? fmt.format(quantities.reduce((a, b) => a + b, 0)) : "—"}
+        {complete ? fmt.format(quantities.reduce((a, b) => a + b, 0n)) : "—"}
       </p>
       {draft.notes.trim() && (
         <div>
@@ -251,7 +248,11 @@ export default function PackingSlip({
                     }
                   />
                   {invalid && (
-                    <p className="text-sm text-destructive" id={id + "error"}>
+                    <p
+                      role="alert"
+                      className="text-sm text-destructive"
+                      id={id + "error"}
+                    >
                       {m.invalid}
                     </p>
                   )}

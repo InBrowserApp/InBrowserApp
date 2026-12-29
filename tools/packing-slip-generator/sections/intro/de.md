@@ -2,6 +2,8 @@
 
 Ein Lieferschein listet die Artikel und Mengen einer Sendung ohne Preise auf. Bei einer Teillieferung können zum Beispiel 2 Notizbücher und 1 Stift in Karton 1 liegen: insgesamt 3 Stück. Gib Absender- und Empfängeradresse sowie die Bestellnummer ein. Eine SKU ist optional.
 
+Zähle die Einheiten, die du verpackt hast. Verkaufst du sechs Gläser als Set, trage „6er-Set Gläser“ mit der Menge 1 ein. Verkaufst du die Gläser einzeln, gib 6 ein. Vergleiche vor dem Verschließen die Gesamtstückzahl mit dem Inhalt des Pakets.
+
 ## Drucken und weitere Belege
 
 Prüfe die Vorschau und drucke den Lieferschein über den Browser. Beim Neuladen werden alle Eingaben gelöscht. Speichere den Lieferschein vorher als PDF, wenn du eine Kopie brauchst. Für die Abrechnung kannst du eine [Rechnung oder Quittung](../invoice-receipt-generator/) erstellen.

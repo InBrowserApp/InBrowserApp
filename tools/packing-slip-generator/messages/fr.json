@@ -18,9 +18,10 @@
   "preview": "Aperçu",
   "print": "Imprimer ou enregistrer en PDF",
   "hint": "Pour imprimer, saisissez les deux adresses, un numéro de commande ainsi que le nom et la quantité de chaque article.",
-  "invalid": "Saisissez un nombre entier compris entre 1 et 999999999.",
+  "invalid": "Saisissez un nombre entier supérieur à zéro.",
   "sampleParcel": "Colis 1 sur 2",
   "sampleItem": "Carnet bleu",
   "sampleOther": "Stylo noir",
-  "sampleNote": "Les articles restants arriveront séparément."
+  "sampleNote": "Les articles restants arriveront séparément.",
+  "address": "Nom et adresse"
 }

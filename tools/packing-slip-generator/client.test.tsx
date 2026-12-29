@@ -33,15 +33,7 @@ test("prints only this parcel and clears private details", () => {
 test("requires complete lines and supports localized whole units", () => {
   const { print, button } = open("ar")
   const qty = screen.getAllByLabelText(m.quantity)[0]!
-  for (const value of [
-    "",
-    "0",
-    "1.1",
-    "1.0000000000000000001",
-    "-2",
-    "1e2",
-    "1000000000",
-  ]) {
+  for (const value of ["", "0", "1.1", "1.0000000000000000001", "-2", "1e2"]) {
     fireEvent.change(qty, { target: { value } })
     expect(print.disabled).toBe(true)
     expect(screen.getByText(m.invalid)).toBeDefined()
@@ -119,4 +111,20 @@ test("creates a minimal slip without loading sample or optional details", () => 
   expect(slip.textContent).toContain("Total units 1")
   for (const label of [m.sku, m.parcel, m.notes])
     expect(slip.textContent).not.toContain(label)
+})
+
+test("totals whole units exactly and keeps a blank row out of print", () => {
+  const { print, button } = open()
+  fireEvent.change(screen.getAllByLabelText(m.quantity)[0]!, {
+    target: { value: "9007199254740992" },
+  })
+  expect(document.querySelector(".slip-print")?.textContent).toContain(
+    "Total units 9007199254740993"
+  )
+  fireEvent.click(button(m.add))
+  expect(document.querySelector(".slip-print table")).toBeNull()
+  fireEvent.change(screen.getByLabelText("Item 3", { selector: "input" }), {
+    target: { value: "Extra mug" },
+  })
+  expect(print.disabled).toBe(false)
 })

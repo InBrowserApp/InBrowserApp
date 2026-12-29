@@ -18,9 +18,10 @@
   "preview": "Forhåndsvisning",
   "print": "Skriv ut eller lagre som PDF",
   "hint": "For å skrive ut må du fylle inn begge adressene, et ordrenummer og varenavn og antall på hver linje.",
-  "invalid": "Skriv inn et helt tall fra 1 til 999999999.",
+  "invalid": "Skriv inn et heltall større enn null.",
   "sampleParcel": "Eske 1 av 2",
   "sampleItem": "Blå notatbok",
   "sampleOther": "Svart penn",
-  "sampleNote": "De resterende varene kommer separat."
+  "sampleNote": "De resterende varene kommer separat.",
+  "address": "Navn og adresse"
 }

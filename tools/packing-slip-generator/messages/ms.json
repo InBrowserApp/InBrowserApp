@@ -18,9 +18,10 @@
   "preview": "Pratonton",
   "print": "Cetak atau simpan sebagai PDF",
   "hint": "Untuk mencetak, masukkan kedua-dua alamat, nombor pesanan serta nama dan kuantiti setiap item.",
-  "invalid": "Masukkan nombor bulat dari 1 hingga 999999999.",
+  "invalid": "Masukkan nombor bulat yang lebih besar daripada sifar.",
   "sampleParcel": "Kotak 1 daripada 2",
   "sampleItem": "Buku nota biru",
   "sampleOther": "Pen hitam",
-  "sampleNote": "Item selebihnya akan tiba secara berasingan."
+  "sampleNote": "Item selebihnya akan tiba secara berasingan.",
+  "address": "Nama dan alamat"
 }

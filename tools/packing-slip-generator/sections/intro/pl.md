@@ -2,6 +2,8 @@
 
 Lista zawartości paczki wymienia produkty i liczbę sztuk bez podawania cen. Przy częściowej wysyłce paczka 1 może na przykład zawierać 2 notesy i 1 długopis, czyli łącznie 3 sztuki. Wpisz adresy nadawcy i odbiorcy oraz numer zamówienia. SKU jest opcjonalne.
 
+Policz spakowane sztuki. Jeśli zamknięty zestaw sześciu szklanek jest sprzedawany jako całość, wpisz „Zestaw 6 szklanek” i ilość 1. Jeśli sześć szklanek sprzedano pojedynczo, wpisz 6. Przed zamknięciem paczki porównaj łączną liczbę sztuk w podglądzie z jej zawartością.
+
 ## Drukowanie i inne dokumenty
 
 Sprawdź podgląd i wydrukuj dokument z przeglądarki. Odświeżenie strony usuwa wpisane dane. Jeśli potrzebujesz kopii, zapisz wcześniej plik PDF. Aby podać kwoty, wystaw osobno [fakturę lub pokwitowanie](../invoice-receipt-generator/).

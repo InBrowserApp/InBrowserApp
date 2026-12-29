@@ -18,9 +18,10 @@
   "preview": "預覽",
   "print": "列印或儲存為 PDF",
   "hint": "列印前請填寫雙方地址、訂單編號，以及每列商品名稱和數量。",
-  "invalid": "請輸入 1 到 999999999 之間的整數。",
+  "invalid": "請輸入大於零的整數。",
   "sampleParcel": "第 1 箱，共 2 箱",
   "sampleItem": "藍色筆記本",
   "sampleOther": "黑色筆",
-  "sampleNote": "其餘商品將另行送達。"
+  "sampleNote": "其餘商品將另行送達。",
+  "address": "姓名和地址"
 }

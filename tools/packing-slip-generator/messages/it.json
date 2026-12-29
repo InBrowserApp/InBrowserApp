@@ -18,9 +18,10 @@
   "preview": "Anteprima",
   "print": "Stampa o salva in PDF",
   "hint": "Per stampare, inserisci entrambi gli indirizzi, un numero d’ordine e il nome e la quantità di ogni articolo.",
-  "invalid": "Inserisci un numero intero da 1 a 999999999.",
+  "invalid": "Inserisci un numero intero maggiore di zero.",
   "sampleParcel": "Scatola 1 di 2",
   "sampleItem": "Quaderno blu",
   "sampleOther": "Penna nera",
-  "sampleNote": "Gli articoli rimanenti arriveranno separatamente."
+  "sampleNote": "Gli articoli rimanenti arriveranno separatamente.",
+  "address": "Nome e indirizzo"
 }

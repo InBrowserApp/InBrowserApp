@@ -2,6 +2,8 @@
 
 Inserisci gli indirizzi del mittente e del destinatario e il numero d’ordine. Per ogni articolo indica la variante e la quantità effettivamente imballata. Il codice SKU aiuta a distinguere taglie e colori. Se lasci vuoti tutti i campi SKU, la colonna scompare dalla distinta.
 
+Conta le unità imballate. Per un set sigillato di sei bicchieri venduto come un unico set, inserisci «Set di 6 bicchieri» e quantità 1. Per sei bicchieri venduti singolarmente, inserisci 6. Prima di chiudere il pacco, confronta il totale nell’anteprima con il contenuto.
+
 ## Come gestire una spedizione parziale
 
 Per un ordine di due quaderni e tre penne, nel primo pacco puoi inserire **due quaderni e una penna**. Scrivi “Collo 1 di 2” nel riferimento del pacco e controlla che il totale sia di **tre pezzi**. Indica nelle note che le altre penne arriveranno separatamente.

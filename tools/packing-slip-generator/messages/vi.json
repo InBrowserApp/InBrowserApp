@@ -18,9 +18,10 @@
   "preview": "Xem trước",
   "print": "In hoặc lưu PDF",
   "hint": "Để in, hãy nhập cả hai địa chỉ, mã đơn hàng, tên và số lượng của từng sản phẩm.",
-  "invalid": "Nhập số nguyên từ 1 đến 999999999.",
+  "invalid": "Nhập số nguyên lớn hơn không.",
   "sampleParcel": "Hộp 1 trên 2",
   "sampleItem": "Sổ tay màu xanh",
   "sampleOther": "Bút màu đen",
-  "sampleNote": "Các sản phẩm còn lại sẽ được giao riêng."
+  "sampleNote": "Các sản phẩm còn lại sẽ được giao riêng.",
+  "address": "Tên và địa chỉ"
 }

@@ -2,6 +2,8 @@
 
 A packing slip goes inside a parcel so the recipient can check what arrived. Enter the sender and delivery addresses, including names, and the order number. Add one row per product or variant. A stock keeping unit (SKU) helps distinguish similar items such as two sizes of the same shirt. Leave every SKU blank to omit that column.
 
+Count the units you packed. For a sealed set of six glasses sold as one set, enter “Set of 6 glasses” and a quantity of 1. For six glasses sold individually, enter 6. Compare the total units in the preview with the contents before sealing the box.
+
 ## How do I pack a split order?
 
 List only what is in the box in front of you. If an order contains two notebooks and three pens but only one pen is ready, enter **2 notebooks** and **1 pen**. The first slip should show **3 units** across two rows. Mark the package “Box 1 of 2” and add a note about the remaining pens. Print the slip, then keep the addresses and order number and change the contents to **2 pens** for the second box.

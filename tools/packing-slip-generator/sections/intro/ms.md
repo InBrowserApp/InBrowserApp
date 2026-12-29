@@ -2,6 +2,8 @@
 
 Masukkan alamat pengirim dan penerima, nombor pesanan, nama item dan kuantiti. SKU, rujukan bungkusan dan nota adalah pilihan. Senarai ini tidak mengandungi harga.
 
+Kira unit yang dibungkus. Untuk set enam gelas tertutup yang dijual sebagai satu set, masukkan “Set 6 gelas” dengan kuantiti 1. Jika enam gelas dijual satu demi satu, masukkan 6. Bandingkan jumlah unit dalam pratonton dengan kandungan kotak sebelum menutupnya.
+
 ## Penghantaran berasingan
 
 Jika kotak 1 mengandungi dua buku nota dan satu pen, masukkan 2 dan 1: jumlahnya 3 unit dalam kotak ini. Baki pesanan boleh tiba dalam bungkusan lain.

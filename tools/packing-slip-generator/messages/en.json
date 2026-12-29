@@ -18,9 +18,10 @@
   "preview": "Preview",
   "print": "Print or save as PDF",
   "hint": "To print, enter both addresses, an order number and an item name and quantity for each row.",
-  "invalid": "Enter a whole number from 1 to 999999999.",
+  "invalid": "Enter a whole number greater than zero.",
   "sampleParcel": "Box 1 of 2",
   "sampleItem": "Blue notebook",
   "sampleOther": "Black pen",
-  "sampleNote": "The remaining items will arrive separately."
+  "sampleNote": "The remaining items will arrive separately.",
+  "address": "Name and address"
 }

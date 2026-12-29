@@ -18,9 +18,10 @@
   "preview": "Prévia",
   "print": "Imprimir ou salvar como PDF",
   "hint": "Para imprimir, informe os dois endereços, o número do pedido e o nome e a quantidade de cada item.",
-  "invalid": "Informe um número inteiro de 1 a 999999999.",
+  "invalid": "Informe um número inteiro maior que zero.",
   "sampleParcel": "Caixa 1 de 2",
   "sampleItem": "Caderno azul",
   "sampleOther": "Caneta preta",
-  "sampleNote": "Os itens restantes chegarão separadamente."
+  "sampleNote": "Os itens restantes chegarão separadamente.",
+  "address": "Nome e endereço"
 }

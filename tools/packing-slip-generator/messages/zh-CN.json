@@ -18,9 +18,10 @@
   "preview": "预览",
   "print": "打印或保存为 PDF",
   "hint": "打印前请填写双方地址、订单号以及每行商品名称和数量。",
-  "invalid": "请输入 1 到 999999999 之间的整数。",
+  "invalid": "请输入大于零的整数。",
   "sampleParcel": "第 1 箱，共 2 箱",
   "sampleItem": "蓝色笔记本",
   "sampleOther": "黑色笔",
-  "sampleNote": "其余商品将另行送达。"
+  "sampleNote": "其余商品将另行送达。",
+  "address": "姓名和地址"
 }

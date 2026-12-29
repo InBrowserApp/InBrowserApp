@@ -2,6 +2,8 @@
 
 Nhập địa chỉ người gửi và người nhận, mã đơn hàng, tên sản phẩm và số lượng. SKU, mã tham chiếu kiện hàng và ghi chú là tùy chọn. Phiếu không có giá.
 
+Đếm số đơn vị đã đóng gói. Nếu sáu chiếc ly được bán thành một bộ, hãy ghi “Bộ 6 ly” với số lượng 1. Nếu sáu chiếc được bán lẻ, ghi số lượng 6. Trước khi niêm phong kiện, đối chiếu tổng số đơn vị trong bản xem trước với hàng bên trong.
+
 ## Ví dụ giao nhiều kiện
 
 Nếu hộp 1 có hai cuốn sổ và một cây bút, nhập 2 và 1: tổng cộng 3 đơn vị trong hộp này. Phần còn lại có thể được giao trong kiện khác.

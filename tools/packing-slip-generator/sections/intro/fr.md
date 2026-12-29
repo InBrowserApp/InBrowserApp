@@ -2,6 +2,8 @@
 
 Un bon de livraison répertorie les articles et les quantités d’un envoi sans prix. Pour une livraison partielle, le colis 1 peut par exemple contenir 2 carnets et 1 stylo, soit 3 unités. Saisissez les adresses de l’expéditeur et du destinataire ainsi que le numéro de commande. Le SKU est facultatif.
 
+Comptez les unités emballées. Pour un lot fermé de six verres vendu comme un seul lot, indiquez « Lot de 6 verres » et une quantité de 1. Pour six verres vendus individuellement, indiquez 6. Comparez le total de l’aperçu au contenu avant de fermer le colis.
+
 ## Impression et autres documents
 
 Vérifiez l’aperçu et imprimez le bon depuis le navigateur. Le rechargement de la page efface les données saisies. Enregistrez d’abord le PDF pour en garder une copie. Pour indiquer les montants, créez une [facture ou un reçu](../invoice-receipt-generator/) séparément.

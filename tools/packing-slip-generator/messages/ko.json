@@ -18,9 +18,10 @@
   "preview": "미리보기",
   "print": "인쇄 또는 PDF로 저장",
   "hint": "인쇄하려면 두 주소와 주문 번호, 각 행의 상품명과 수량을 입력하세요.",
-  "invalid": "1부터 999999999까지의 정수를 입력하세요.",
+  "invalid": "0보다 큰 정수를 입력하세요.",
   "sampleParcel": "상자 1 / 2",
   "sampleItem": "파란색 노트",
   "sampleOther": "검은색 펜",
-  "sampleNote": "나머지 상품은 별도로 배송됩니다."
+  "sampleNote": "나머지 상품은 별도로 배송됩니다.",
+  "address": "이름 및 주소"
 }

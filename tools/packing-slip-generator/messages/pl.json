@@ -18,9 +18,10 @@
   "preview": "Podgląd",
   "print": "Drukuj lub zapisz jako PDF",
   "hint": "Aby wydrukować, wpisz oba adresy, numer zamówienia oraz nazwę i ilość produktu w każdym wierszu.",
-  "invalid": "Wpisz liczbę całkowitą od 1 do 999999999.",
+  "invalid": "Podaj liczbę całkowitą większą od zera.",
   "sampleParcel": "Paczka 1 z 2",
   "sampleItem": "Niebieski notes",
   "sampleOther": "Czarny długopis",
-  "sampleNote": "Pozostałe produkty dotrą osobno."
+  "sampleNote": "Pozostałe produkty dotrą osobno.",
+  "address": "Nazwa i adres"
 }

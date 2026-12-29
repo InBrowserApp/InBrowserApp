@@ -18,9 +18,10 @@
   "preview": "Önizleme",
   "print": "Yazdır veya PDF olarak kaydet",
   "hint": "Yazdırmak için iki adresi, sipariş numarasını ve her satırın ürün adı ile adedini girin.",
-  "invalid": "1 ile 999999999 arasında bir tam sayı girin.",
+  "invalid": "Sıfırdan büyük bir tam sayı girin.",
   "sampleParcel": "Kutu 1 / 2",
   "sampleItem": "Mavi defter",
   "sampleOther": "Siyah kalem",
-  "sampleNote": "Kalan ürünler ayrı olarak ulaşacaktır."
+  "sampleNote": "Kalan ürünler ayrı olarak ulaşacaktır.",
+  "address": "Ad ve adres"
 }
