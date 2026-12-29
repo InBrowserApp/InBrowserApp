@@ -1,4 +1,4 @@
-## Miete nach Zimmergröße aufteilen
+## Wie wird die Gemeinschaftsfläche aufgeteilt?
 
 Gib die Monatsmiete und die gemeinsam genutzte Fläche ein, etwa Küche, Flur und Wohnzimmer. Ist die Gesamtfläche bekannt, ziehe die privaten Zimmer ab. Verwende durchgehend Quadratmeter oder Quadratfuß. Füge jedes Schlafzimmer einmal hinzu und gib die Personenzahl darin an.
 

@@ -1,4 +1,4 @@
-## Huur verdelen op kamergrootte
+## Hoe verdeel je de gemeenschappelijke ruimte?
 
 Voer de maandhuur en de gedeelde oppervlakte in, zoals keuken, hal en woonkamer. Trek privékamers af van de totale vloeroppervlakte als die bekend is. Gebruik steeds vierkante meters of vierkante voet. Voeg elke slaapkamer eenmaal toe en voer het aantal bewoners in.
 

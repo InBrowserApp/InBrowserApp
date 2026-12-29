@@ -5,7 +5,7 @@
   "name": "Nome do quarto",
   "room": "Quarto {number}",
   "area": "Área do quarto",
-  "people": "Moradores",
+  "people": "Pessoas no quarto",
   "add": "Adicionar quarto",
   "remove": "Remover {room}",
   "example": "Carregar exemplo",
@@ -17,7 +17,7 @@
   "moneyError": "Insira um aluguel positivo com até duas casas decimais.",
   "areaError": "Insira uma área positiva com até três casas decimais.",
   "commonError": "Insira zero ou uma área positiva com até três casas decimais.",
-  "rounding": "Os cêntimos restantes são atribuídos aos maiores restos fracionários. Em caso de empate, segue-se a ordem dos quartos.",
+  "rounding": "Quem tiver as maiores sobras após o arredondamento para baixo paga um centavo a mais. Em caso de empate, vale a ordem dos quartos.",
   "copy": "Copiar divisão",
   "copied": "Copiado",
   "failed": "Falha ao copiar"

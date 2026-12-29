@@ -5,7 +5,7 @@
   "name": "Nom de la chambre",
   "room": "Chambre {number}",
   "area": "Surface de la chambre",
-  "people": "Occupants",
+  "people": "Occupants de la chambre",
   "add": "Ajouter une chambre",
   "remove": "Supprimer {room}",
   "example": "Charger un exemple",

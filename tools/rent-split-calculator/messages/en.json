@@ -5,7 +5,7 @@
   "name": "Room name",
   "room": "Room {number}",
   "area": "Bedroom area",
-  "people": "Residents",
+  "people": "People in room",
   "add": "Add room",
   "remove": "Remove {room}",
   "example": "Load example",
@@ -17,7 +17,7 @@
   "moneyError": "Enter positive rent with up to two decimal places.",
   "areaError": "Enter a positive area with up to three decimal places.",
   "commonError": "Enter zero or a positive area with up to three decimal places.",
-  "rounding": "The extra cents go to the largest fractional remainders. Ties follow room order.",
+  "rounding": "People with the largest fractional remainders pay one cent more each. Ties follow room order.",
   "copy": "Copy breakdown",
   "copied": "Copied",
   "failed": "Copy failed"

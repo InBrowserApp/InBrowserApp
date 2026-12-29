@@ -5,7 +5,7 @@
   "name": "Zimmername",
   "room": "Zimmer {number}",
   "area": "Schlafzimmerfläche",
-  "people": "Bewohner",
+  "people": "Personen im Zimmer",
   "add": "Zimmer hinzufügen",
   "remove": "{room} entfernen",
   "example": "Beispiel laden",
@@ -17,7 +17,7 @@
   "moneyError": "Gib eine positive Miete mit höchstens zwei Nachkommastellen ein.",
   "areaError": "Gib eine positive Fläche mit höchstens drei Nachkommastellen ein.",
   "commonError": "Gib null oder eine positive Fläche mit höchstens drei Nachkommastellen ein.",
-  "rounding": "Zusätzliche Cent gehen an die größten Nachkommareste. Bei Gleichstand gilt die Zimmerreihenfolge.",
+  "rounding": "Wer beim Abrunden die größten Reste hat, zahlt jeweils einen Cent mehr. Bei Gleichstand entscheidet die Reihenfolge der Zimmer.",
   "copy": "Aufteilung kopieren",
   "copied": "Kopiert",
   "failed": "Kopieren fehlgeschlagen"

@@ -5,7 +5,7 @@
   "name": "Rummets namn",
   "room": "Rum {number}",
   "area": "Sovrummets yta",
-  "people": "Boende",
+  "people": "Personer i rummet",
   "add": "Lägg till rum",
   "remove": "Ta bort {room}",
   "example": "Ladda exempel",

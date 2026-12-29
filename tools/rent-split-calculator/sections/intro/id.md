@@ -6,7 +6,7 @@ Masukkan sewa bulanan dan area yang digunakan bersama, seperti dapur, lorong, da
 
 Setiap orang membayar bagian sama dari area bersama ditambah bagiannya atas kamar tidur. Misalnya, tiga orang menyewa apartemen 60 m² seharga 1800 per bulan. Area bersama 30 m². Satu orang memiliki kamar 12 m² dan dua orang berbagi kamar 18 m².
 
-Setiap orang mendapat 10 m² area bersama. Penghuni pertama membayar untuk 22 m², yaitu **660**. Masing-masing dari dua lainnya membayar untuk 19 m², yaitu **570**. Total kamar mereka 1140.
+Setiap orang mendapat 10 m² area bersama. Penghuni pertama membayar untuk 22 m², yaitu **660**. Masing-masing dari dua lainnya membayar untuk 19 m², yaitu **570**. Total sewa kamar mereka adalah 1140.
 
 Setelah pembulatan ke bawah, penghuni dengan sisa terbesar membayar tambahan 0,01. Jika sisanya sama, urutan dalam daftar yang menentukan. Jika 100 dibagi rata untuk tiga orang, masing-masing membayar 33,34, 33,33, dan 33,33.
 

@@ -5,7 +5,7 @@
   "name": "Romnavn",
   "room": "Rom {number}",
   "area": "Soveromsareal",
-  "people": "Beboere",
+  "people": "Personer på rommet",
   "add": "Legg til rom",
   "remove": "Fjern {room}",
   "example": "Last inn eksempel",

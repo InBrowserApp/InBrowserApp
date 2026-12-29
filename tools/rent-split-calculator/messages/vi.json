@@ -5,7 +5,7 @@
   "name": "Tên phòng",
   "room": "Phòng {number}",
   "area": "Diện tích phòng ngủ",
-  "people": "Số người ở",
+  "people": "Số người trong phòng",
   "add": "Thêm phòng",
   "remove": "Xóa {room}",
   "example": "Tải ví dụ",
@@ -17,7 +17,7 @@
   "moneyError": "Nhập tiền thuê dương với tối đa hai chữ số thập phân.",
   "areaError": "Nhập diện tích dương với tối đa ba chữ số thập phân.",
   "commonError": "Nhập diện tích bằng không hoặc dương với tối đa ba chữ số thập phân.",
-  "rounding": "Các xu còn lại được phân theo phần dư thập phân từ lớn đến nhỏ; nếu bằng nhau thì theo thứ tự phòng.",
+  "rounding": "Người có phần dư lớn hơn được tính thêm 0,01 trước. Nếu phần dư bằng nhau, ưu tiên phòng đứng trước trong danh sách.",
   "copy": "Sao chép chi tiết",
   "copied": "Đã sao chép",
   "failed": "Sao chép thất bại"

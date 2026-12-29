@@ -5,7 +5,7 @@
   "name": "Kamernaam",
   "room": "Kamer {number}",
   "area": "Oppervlakte slaapkamer",
-  "people": "Bewoners",
+  "people": "Personen in de kamer",
   "add": "Kamer toevoegen",
   "remove": "{room} verwijderen",
   "example": "Voorbeeld laden",
