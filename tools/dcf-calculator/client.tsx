@@ -109,7 +109,8 @@ export default function DcfCalculator({
             variant="ghost"
             size="sm"
             className={action}
-            onClick={() => {
+            onClick={(event) => {
+              if (event.detail > 1) return
               set(empty ? example : blank)
               setYears(5)
               first.current?.focus()
@@ -189,7 +190,7 @@ export default function DcfCalculator({
                       scope="col"
                       key={h}
                       className={
-                        "pe-1 pb-2 text-end font-medium " +
+                        "pe-1 pb-2 text-end font-medium [overflow-wrap:normal] " +
                         (i === 0 ? "w-1/5 min-w-12 text-start" : "")
                       }
                     >

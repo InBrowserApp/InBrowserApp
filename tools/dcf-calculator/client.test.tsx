@@ -95,6 +95,8 @@ test("copies the assumptions, shortfall and selected schedule, then removes stal
   expect(screen.queryByRole("table")).toBeNull()
   expect(screen.getByText(m.copy).closest("button")?.disabled).toBe(true)
   fireEvent.click(screen.getByText(m.clear))
+  fireEvent.click(screen.getByText(m.example), { detail: 2 })
+  expect(screen.queryByRole("table")).toBeNull()
   expect(document.activeElement).toBe(screen.getByLabelText(m.cash))
   fireEvent.click(screen.getByText(m.example))
   expect(screen.getAllByRole("row")).toHaveLength(6)
