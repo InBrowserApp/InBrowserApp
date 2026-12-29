@@ -11,6 +11,11 @@ function text(value: unknown) {
   return typeof value === "string" && value.trim() ? value : ""
 }
 
+function mediaUri(value: unknown, kind: "chapter" | "episode" | "track") {
+  const uri = text(value)
+  return uri.match(/^spotify:(\w+):[a-zA-Z0-9]+$/)?.[1] === kind ? uri : ""
+}
+
 function play(value: unknown) {
   if (!value || typeof value !== "object") return
   const r = value as Record<string, unknown>
@@ -29,26 +34,20 @@ function play(value: unknown) {
   const duration = String(ms)
   const chapter = text(r.audiobook_chapter_title)
   const book = text(r.audiobook_title)
-  const chapterUri =
-    text(r.audiobook_chapter_uri).match(
-      /^spotify:chapter:[a-zA-Z0-9]+$/
-    )?.[0] ?? ""
+  const chapterUri = mediaUri(r.audiobook_chapter_uri, "chapter")
   if (chapter || book || chapterUri)
     return [iso, "chapter", chapter, "", book, duration, chapterUri] as const
 
   const episode = text(r.episodeName) || text(r.episode_name)
   const show = text(r.podcastName) || text(r.episode_show_name)
-  const episodeUri =
-    text(r.spotify_episode_uri).match(/^spotify:episode:[a-zA-Z0-9]+$/)?.[0] ??
-    ""
+  const episodeUri = mediaUri(r.spotify_episode_uri, "episode")
   if (episode || show || episodeUri)
     return [iso, "episode", episode, show, "", duration, episodeUri] as const
 
   const title = text(r.trackName) || text(r.master_metadata_track_name)
   const artist = text(r.artistName) || text(r.master_metadata_album_artist_name)
   const album = text(r.master_metadata_album_album_name)
-  const uri =
-    text(r.spotify_track_uri).match(/^spotify:track:[a-zA-Z0-9]+$/)?.[0] ?? ""
+  const uri = mediaUri(r.spotify_track_uri, "track")
   const type = title || artist || album || uri ? "track" : "unknown"
   return [iso, type, title, artist, album, duration, uri] as const
 }
@@ -111,6 +110,7 @@ export async function convert(files: File[]): Promise<Result> {
       ],
     ]
     function flush() {
+      // Only the first batch starts with column names. Later batches start with a play.
       const [first, ...rest] = batch
       chunks.push(new Blob([writeCsv(first!, rest, formula)]))
       batch.length = 0
