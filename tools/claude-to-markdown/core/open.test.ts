@@ -1,6 +1,7 @@
 // @vitest-environment node
-import { expect, it } from "vitest"
+import { expect, it, vi } from "vitest"
 import { createZip } from "@workspace/archive/write-zip"
+import * as archive from "@workspace/archive/zip"
 import { openFiles } from "./open"
 
 const labels = { user: "You", untitled: "Untitled" }
@@ -88,4 +89,25 @@ it("rejects oversized, unrelated or unreadable exports", async () => {
   await expect(
     openFiles([new File(["{"], "data.json")], labels)
   ).rejects.toThrow(SyntaxError)
+})
+
+it("checks the size of both loose JSON and ZIP entries before reading", async () => {
+  expect(await openFiles([], labels)).toBe("invalid")
+  expect(await openFiles([new File([], "notes.md")], labels)).toBe("invalid")
+  const over = 64 * 1024 * 1024 + 1
+  const input = file([])
+  Object.defineProperty(input, "size", { value: over })
+  expect(await openFiles([input], labels)).toBe("large")
+
+  const packed = await zip({ "conversations.json": [chat] })
+  const handle = await archive.openZipArchive(packed)
+  const readEntry = vi.fn(handle.readEntry)
+  const open = vi.spyOn(archive, "openZipArchive").mockResolvedValueOnce({
+    ...handle,
+    entries: handle.entries.map((entry) => ({ ...entry, size: over })),
+    readEntry,
+  })
+  expect(await openFiles([packed], labels)).toBe("large")
+  open.mockRestore()
+  expect(readEntry).not.toHaveBeenCalled()
 })
