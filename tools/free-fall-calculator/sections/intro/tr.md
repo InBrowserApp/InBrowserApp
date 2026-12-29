@@ -1,12 +1,12 @@
 ## Bir cisim iki saniyede ne kadar düşer?
 
-Cisim durgun hâlden bırakıldığında süreyi başlatın ve ilk temasta durdurun. Standart Dünya yerçekiminde, `g = 9,80665 m/s²` iken, 2 saniyelik düşüşte **19,6133 m** yol alınır. Çarpma hızı **19,6133 m/s** olur. Sayısal değerler yalnızca süre iki saniye olduğu için aynıdır; birimler farklı büyüklükleri belirtir.
+Cisim durgun hâlden bırakıldığında süreyi başlatın ve ilk temasta durdurun. Dünya’da standart yer çekimi ivmesi `g = 9,80665 m/s²` alındığında 2 saniyelik düşüşte **19,6133 m** yol alınır. Çarpma hızı **19,6133 m/s** olur. Sayısal değerler yalnızca süre iki saniye olduğu için aynıdır; birimler farklı büyüklükleri belirtir.
 
 ## Yükseklik, süre ve çarpma hızı nasıl hesaplanır?
 
-Dikey düşme mesafesini, geçen süreyi veya çarpmadan hemen önceki hızı girin. Sabit yerçekiminde ve hava direnci olmadan `h = gt² / 2` ve `v = gt` olur. Yükseklikten düşme süresini bulmak için `t = √(2h / g)` kullanın. Hız biliniyorsa `t = v / g` ve `h = v² / (2g)` kullanın. Buradaki hız, aşağı yönlü hız vektörünün büyüklüğüdür.
+Dikey düşme mesafesini, geçen süreyi veya çarpmadan hemen önceki hızı girin. Yer çekimi ivmesi sabitse ve hava direnci ihmal edilirse `h = gt² / 2` ve `v = gt` olur. Yükseklikten düşme süresini bulmak için `t = √(2h / g)` kullanın. Hız biliniyorsa `t = v / g` ve `h = v² / (2g)` kullanın. Buradaki hız, aşağı yönlü hız vektörünün büyüklüğüdür.
 
-Cisim ilk saniyede yaklaşık 4,90 m düşer. Sonraki saniyede yaklaşık 14,71 m daha düşer. Düşme süresini iki katına çıkarmak düşme yüksekliğini dört katına çıkarır. Yerçekimi daha zayıf bir gök cisminde aynı mesafeden düşüş daha uzun sürer ve daha düşük hızla sona erer.
+Cisim ilk saniyede yaklaşık 4,90 m düşer. Sonraki saniyede yaklaşık 14,71 m daha düşer. Düşme süresini iki katına çıkarmak düşme yüksekliğini dört katına çıkarır. Yer çekimi ivmesinin daha düşük olduğu bir gök cisminde aynı yükseklikten düşmek daha uzun sürer ve çarpma hızı daha düşük olur.
 
 ## Süre ölçümünden bulunan yükseklik neden farklı olabilir?
 

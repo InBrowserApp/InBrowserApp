@@ -3,7 +3,7 @@
   "height": "Fallhöhe",
   "time": "Fallzeit",
   "speed": "Aufprallgeschwindigkeit",
-  "gravity": "Schwerebeschleunigung",
+  "gravity": "Fallbeschleunigung",
   "earth": "Erde",
   "moon": "Mond",
   "mars": "Mars",
