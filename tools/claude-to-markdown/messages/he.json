@@ -1,7 +1,7 @@
 {
   "chooseFile": "פתיחת ייצוא של Claude",
   "changeFile": "החלפה",
-  "dropHint": "יש לגרור לכאן קובץ ZIP של Claude או conversations.json.",
+  "dropHint": "יש לגרור לכאן קובץ ZIP אחד של Claude או את conversations.json.",
   "privacy": "הקבצים נשארים בדפדפן שלך.",
   "clear": "ניקוי",
   "reading": "השיחות נקראות…",

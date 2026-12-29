@@ -1,7 +1,7 @@
 {
   "chooseFile": "Claude dışa aktarımını aç",
   "changeFile": "Değiştir",
-  "dropHint": "Claude ZIP dosyasını veya conversations.json dosyasını buraya bırakın.",
+  "dropHint": "Buraya Claude’dan dışa aktardığınız tek bir ZIP dosyasını veya conversations.json dosyasını bırakın.",
   "privacy": "Dosyalar tarayıcınızda kalır.",
   "clear": "Temizle",
   "reading": "Konuşmalar okunuyor…",

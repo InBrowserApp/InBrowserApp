@@ -1,7 +1,7 @@
 {
   "chooseFile": "Claude 내보내기 열기",
   "changeFile": "바꾸기",
-  "dropHint": "Claude ZIP 또는 conversations.json을 여기에 놓으세요.",
+  "dropHint": "Claude ZIP 파일 또는 conversations.json을 하나씩 여기에 놓으세요.",
   "privacy": "파일은 브라우저에서만 처리됩니다.",
   "clear": "지우기",
   "reading": "대화를 읽는 중…",

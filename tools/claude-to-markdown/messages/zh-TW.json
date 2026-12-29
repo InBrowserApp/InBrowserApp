@@ -1,7 +1,7 @@
 {
   "chooseFile": "開啟 Claude 匯出檔",
   "changeFile": "取代",
-  "dropHint": "將 Claude 匯出的 ZIP 或 conversations.json 拖曳到這裡。",
+  "dropHint": "每次拖入一個 Claude 匯出的 ZIP 檔或 conversations.json。",
   "privacy": "檔案會留在瀏覽器中。",
   "clear": "清除",
   "reading": "正在讀取對話…",

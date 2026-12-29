@@ -1,7 +1,7 @@
 {
   "chooseFile": "Buka ekspor Claude",
   "changeFile": "Ganti",
-  "dropHint": "Letakkan ZIP Claude atau conversations.json di sini.",
+  "dropHint": "Letakkan satu file ZIP ekspor Claude atau conversations.json di sini.",
   "privacy": "File tetap berada di browser Anda.",
   "clear": "Hapus",
   "reading": "Membaca percakapan…",

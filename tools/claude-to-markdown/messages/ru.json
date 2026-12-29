@@ -1,7 +1,7 @@
 {
   "chooseFile": "Открыть экспорт Claude",
   "changeFile": "Заменить",
-  "dropHint": "Перетащите сюда ZIP из Claude или conversations.json.",
+  "dropHint": "Перетащите сюда один ZIP-архив из Claude или файл conversations.json.",
   "privacy": "Файлы остаются в браузере.",
   "clear": "Очистить",
   "reading": "Чтение бесед…",

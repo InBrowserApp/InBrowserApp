@@ -1,7 +1,7 @@
 {
   "chooseFile": "Claude のエクスポートを開く",
   "changeFile": "置き換える",
-  "dropHint": "Claude の ZIP または conversations.json をここにドロップしてください。",
+  "dropHint": "Claude の ZIP または conversations.json を 1 ファイルずつここにドロップしてください。",
   "privacy": "ファイルはブラウザー内に留まります。",
   "clear": "クリア",
   "reading": "会話を読み込み中…",

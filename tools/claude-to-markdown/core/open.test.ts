@@ -107,9 +107,12 @@ it("checks the size of both loose JSON and ZIP entries before reading", async ()
     entries: handle.entries.map((entry) => ({ ...entry, size: over })),
     readEntry,
   })
-  expect(await openFiles([packed], labels)).toBe("large")
-  open.mockRestore()
-  expect(readEntry).not.toHaveBeenCalled()
+  try {
+    expect(await openFiles([packed], labels)).toBe("large")
+    expect(readEntry).not.toHaveBeenCalled()
+  } finally {
+    open.mockRestore()
+  }
 })
 
 it("ignores macOS metadata when locating conversations", async () => {

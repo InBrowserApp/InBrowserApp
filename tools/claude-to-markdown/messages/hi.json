@@ -1,7 +1,7 @@
 {
   "chooseFile": "Claude निर्यात खोलें",
   "changeFile": "बदलें",
-  "dropHint": "Claude ZIP या conversations.json यहाँ छोड़ें।",
+  "dropHint": "यहाँ Claude की एक ZIP फ़ाइल या conversations.json छोड़ें।",
   "privacy": "फ़ाइलें आपके ब्राउज़र में रहती हैं।",
   "clear": "साफ़ करें",
   "reading": "बातचीत पढ़ी जा रही है…",

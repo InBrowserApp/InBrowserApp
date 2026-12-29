@@ -1,7 +1,7 @@
 {
   "chooseFile": "Buka eksport Claude",
   "changeFile": "Ganti",
-  "dropHint": "Letakkan ZIP Claude atau conversations.json di sini.",
+  "dropHint": "Letakkan satu fail ZIP eksport Claude atau conversations.json di sini.",
   "privacy": "Fail kekal dalam pelayar anda.",
   "clear": "Kosongkan",
   "reading": "Membaca perbualan…",

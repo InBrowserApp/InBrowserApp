@@ -1,7 +1,7 @@
 {
   "chooseFile": "เปิดไฟล์ส่งออก Claude",
   "changeFile": "แทนที่",
-  "dropHint": "วาง ZIP ของ Claude หรือ conversations.json ที่นี่",
+  "dropHint": "วางไฟล์ ZIP จาก Claude หรือ conversations.json ที่นี่ทีละไฟล์",
   "privacy": "ไฟล์จะอยู่ในเบราว์เซอร์ของคุณ",
   "clear": "ล้าง",
   "reading": "กำลังอ่านบทสนทนา…",

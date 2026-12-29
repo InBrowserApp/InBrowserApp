@@ -1,7 +1,7 @@
 {
   "chooseFile": "Mở bản xuất Claude",
   "changeFile": "Thay thế",
-  "dropHint": "Thả ZIP Claude hoặc conversations.json vào đây.",
+  "dropHint": "Thả một tệp ZIP xuất từ Claude hoặc conversations.json vào đây.",
   "privacy": "Các tệp được giữ trong trình duyệt của bạn.",
   "clear": "Xóa",
   "reading": "Đang đọc hội thoại…",
