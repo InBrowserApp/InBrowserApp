@@ -177,7 +177,11 @@ export default function WallUValueCalculator({
         </Button>
       </fieldset>
       <section className={panel + " bg-muted/30"}>
-        <dl role="status" className="grid gap-4 tabular-nums">
+        <dl
+          aria-live="polite"
+          aria-atomic="true"
+          className="grid gap-4 tabular-nums"
+        >
           <div className="grid gap-1">
             <dt className="font-medium">{m.u}</dt>
             <dd>
