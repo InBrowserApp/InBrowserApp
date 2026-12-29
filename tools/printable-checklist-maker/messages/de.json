@@ -1,7 +1,7 @@
 {
   "title": "Titel (optional)",
   "items": "Punkte der Checkliste",
-  "hint": "Ein Punkt pro Zeile. Für ein leeres Blatt das Feld frei lassen.",
+  "hint": "Ein Punkt pro Zeile. Lass das Feld für 22 leere Zeilen mit Kästchen frei.",
   "paper": "Papierformat",
   "letter": "US Letter",
   "example": "Beispiel ausprobieren",

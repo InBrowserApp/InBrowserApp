@@ -1,7 +1,7 @@
 {
   "title": "Titre (facultatif)",
   "items": "Éléments de la liste",
-  "hint": "Un élément par ligne. Laissez vide pour obtenir une feuille vierge.",
+  "hint": "Un élément par ligne. Laissez le champ vide pour imprimer 22 lignes avec des cases à cocher.",
   "paper": "Format du papier",
   "letter": "US Letter",
   "example": "Essayer un exemple",
@@ -11,5 +11,5 @@
   "blank": "Liste à cocher vierge",
   "sampleTitle": "Avant de quitter la maison",
   "sample": "Ranger les chargeurs\nArroser les plantes\nFermer les fenêtres\nPrendre les clés",
-  "large": "Divisez la liste en lots de 500 éléments et de 100 000 caractères maximum."
+  "large": "Répartissez la liste en plusieurs lots. Chaque lot peut contenir au maximum 500 éléments et 100 000 caractères au total."
 }

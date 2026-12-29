@@ -1,7 +1,7 @@
 {
   "title": "Titolo (facoltativo)",
   "items": "Voci della checklist",
-  "hint": "Una voce per riga. Lascia vuoto per ottenere un foglio vuoto.",
+  "hint": "Una voce per riga. Lascia il campo vuoto per stampare 22 righe con caselle da spuntare.",
   "paper": "Formato carta",
   "letter": "US Letter",
   "example": "Prova un esempio",

@@ -1,7 +1,7 @@
 {
   "title": "Judul (opsional)",
   "items": "Item daftar periksa",
-  "hint": "Satu item per baris. Kosongkan untuk lembar kosong.",
+  "hint": "Satu item per baris. Biarkan kosong untuk mencetak 22 baris dengan kotak centang.",
   "paper": "Ukuran kertas",
   "letter": "US Letter",
   "example": "Coba contoh",

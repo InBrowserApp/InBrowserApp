@@ -1,7 +1,7 @@
 {
   "title": "Tytuł (opcjonalnie)",
   "items": "Pozycje listy kontrolnej",
-  "hint": "Jedna pozycja w wierszu. Pozostaw pole puste, aby otrzymać pusty arkusz.",
+  "hint": "Jedna pozycja w wierszu. Zostaw pole puste, aby wydrukować 22 wiersze z polami do zaznaczenia.",
   "paper": "Rozmiar papieru",
   "letter": "US Letter",
   "example": "Wypróbuj przykład",

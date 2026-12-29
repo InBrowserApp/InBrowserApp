@@ -1,7 +1,7 @@
 {
   "title": "Tiêu đề (không bắt buộc)",
   "items": "Các mục trong danh sách",
-  "hint": "Mỗi dòng một mục. Để trống để tạo mẫu trống.",
+  "hint": "Mỗi dòng một mục. Để trống để in 22 dòng kẻ có ô đánh dấu.",
   "paper": "Khổ giấy",
   "letter": "US Letter",
   "example": "Dùng thử ví dụ",

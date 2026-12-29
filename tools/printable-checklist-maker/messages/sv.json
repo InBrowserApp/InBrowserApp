@@ -1,7 +1,7 @@
 {
   "title": "Titel (valfritt)",
   "items": "Punkter på checklistan",
-  "hint": "En punkt per rad. Lämna tomt för ett tomt blad.",
+  "hint": "En punkt per rad. Lämna fältet tomt för att få 22 rader med kryssrutor.",
   "paper": "Pappersstorlek",
   "letter": "US Letter",
   "example": "Prova ett exempel",

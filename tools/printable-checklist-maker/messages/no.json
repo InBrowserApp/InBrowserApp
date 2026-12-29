@@ -1,7 +1,7 @@
 {
   "title": "Tittel (valgfritt)",
   "items": "Punkter på sjekklisten",
-  "hint": "Ett punkt per linje. La feltet stå tomt for et blankt ark.",
+  "hint": "Ett punkt per linje. La feltet stå tomt for å få 22 linjer med avkrysningsbokser.",
   "paper": "Papirstørrelse",
   "letter": "US Letter",
   "example": "Prøv et eksempel",
