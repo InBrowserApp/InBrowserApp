@@ -157,3 +157,14 @@ it("reports errors without returning the original private data from the worker",
     vi.unstubAllGlobals()
   }
 })
+
+it("rejects corrupted ZIP data even when the conversation JSON still parses", async () => {
+  const packed = await zip({ "conversations.json": [chat] })
+  const bytes = new Uint8Array(await packed.arrayBuffer())
+  const offset = new TextDecoder("latin1").decode(bytes).indexOf("Question")
+  expect(offset).toBeGreaterThan(0)
+  bytes[offset] = "X".charCodeAt(0)
+  await expect(
+    openFiles([new File([bytes], "export.zip")], labels)
+  ).rejects.toThrow("Invalid CRC32")
+})
