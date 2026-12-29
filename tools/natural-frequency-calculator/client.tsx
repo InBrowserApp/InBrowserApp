@@ -211,7 +211,7 @@ export default function NaturalFrequencyCalculator({
                     dir="ltr"
                     className={
                       k === target
-                        ? "text-2xl font-semibold"
+                        ? "text-xl font-semibold sm:text-2xl"
                         : "text-lg font-medium"
                     }
                   >
