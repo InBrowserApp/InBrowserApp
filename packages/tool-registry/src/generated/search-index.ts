@@ -204594,9 +204594,9 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "احسب معامل انتقال الحرارة U والمقاومة الحرارية الكلية للجدار من سمك الطبقات وموصليتها الحرارية. قارن سماكات العزل واعرف قيمة R لكل طبقة.",
       },
       de: {
-        name: "U-Wert-Rechner für Wände",
+        name: "U-Wert-Rechner für Außenwände",
         description:
-          "Berechnen Sie den U-Wert und den gesamten Wärmewiderstand einer Wand aus Schichtdicke und Wärmeleitfähigkeit. Vergleichen Sie Dämmstärken und sehen Sie den R-Wert jeder Schicht.",
+          "Berechne U-Wert und Gesamtwärmewiderstand einer Außenwand. Gib Schichtdicken in mm und Wärmeleitfähigkeiten ein und vergleiche Dämmstärken.",
       },
       en: {
         name: "Wall U-Value Calculator",
@@ -204604,14 +204604,14 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "Calculate the U-value and total thermal resistance of an external wall. Enter layer thicknesses in mm and thermal conductivities to compare insulation choices.",
       },
       es: {
-        name: "Calculadora de transmitancia térmica de paredes",
+        name: "Calculadora de transmitancia térmica de muros exteriores",
         description:
-          "Calcula la transmitancia térmica U y la resistencia térmica total de una pared a partir del espesor y la conductividad de sus capas. Compara espesores de aislamiento y consulta el valor R de cada capa.",
+          "Calcula la transmitancia térmica y la resistencia total de un muro exterior. Introduce espesores en mm y conductividades para comparar distintos aislamientos.",
       },
       fr: {
-        name: "Calculateur de coefficient U des murs",
+        name: "Calcul du coefficient U d’un mur extérieur",
         description:
-          "Calculez le coefficient U et la résistance thermique totale d’un mur à partir de l’épaisseur et de la conductivité thermique des couches. Comparez les épaisseurs d’isolant et consultez la valeur R de chaque couche.",
+          "Calculez le coefficient U et la résistance thermique totale d’un mur extérieur. Saisissez les épaisseurs en mm et les conductivités pour comparer les isolants.",
       },
       he: {
         name: "מחשבון מקדם מעבר חום לקיר",
@@ -204629,9 +204629,9 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "Hitung nilai U dan hambatan termal total dinding dari ketebalan dan konduktivitas termal tiap lapisan. Bandingkan ketebalan insulasi dan lihat nilai R tiap lapisan.",
       },
       it: {
-        name: "Calcolatore della trasmittanza termica delle pareti",
+        name: "Calcolo della trasmittanza termica di una parete esterna",
         description:
-          "Calcola la trasmittanza U e la resistenza termica totale di una parete dallo spessore e dalla conducibilità termica degli strati. Confronta gli spessori isolanti e visualizza il valore R di ogni strato.",
+          "Calcola la trasmittanza termica e la resistenza totale di una parete esterna. Inserisci spessori in mm e conducibilità per confrontare gli isolanti.",
       },
       ja: {
         name: "壁のU値計算機",
@@ -204664,9 +204664,9 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "Oblicz współczynnik przenikania ciepła U i całkowity opór cieplny ściany na podstawie grubości i przewodności cieplnej warstw. Porównaj grubości izolacji i sprawdź opór R każdej warstwy.",
       },
       pt: {
-        name: "Calculadora de transmitância térmica de paredes",
+        name: "Calculadora de transmitância térmica de paredes externas",
         description:
-          "Calcule a transmitância térmica U e a resistência térmica total de uma parede a partir da espessura e da condutividade térmica das camadas. Compare espessuras de isolamento e veja o valor R de cada camada.",
+          "Calcule a transmitância térmica e a resistência total de uma parede externa. Informe espessuras em mm e condutividades para comparar opções de isolamento.",
       },
       ru: {
         name: "Калькулятор коэффициента теплопередачи стены",

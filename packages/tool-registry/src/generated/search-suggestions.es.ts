@@ -7839,7 +7839,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "Calculadora de transmitancia térmica de paredes",
+    name: "Calculadora de transmitancia térmica de muros exteriores",
     slug: "wall-u-value-calculator",
   },
   {

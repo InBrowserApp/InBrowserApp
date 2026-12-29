@@ -7839,7 +7839,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "Calculateur de coefficient U des murs",
+    name: "Calcul du coefficient U d’un mur extérieur",
     slug: "wall-u-value-calculator",
   },
   {

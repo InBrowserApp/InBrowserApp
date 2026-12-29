@@ -7839,7 +7839,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "Calcolatore della trasmittanza termica delle pareti",
+    name: "Calcolo della trasmittanza termica di una parete esterna",
     slug: "wall-u-value-calculator",
   },
   {

@@ -7839,7 +7839,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "U-Wert-Rechner für Wände",
+    name: "U-Wert-Rechner für Außenwände",
     slug: "wall-u-value-calculator",
   },
   {
