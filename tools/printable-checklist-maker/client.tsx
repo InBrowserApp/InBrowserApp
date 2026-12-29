@@ -18,7 +18,10 @@ function readItems(text: string) {
     .map((line) =>
       line
         .trim()
-        .replace(/^(?:(?:[-*+]\s+)?\[[ xX]\]\s+|[-*•]\s+|[☐☑]\uFE0F?\s*)/u, "")
+        .replace(
+          /^(?:(?:[-*+•]\s+)?(?:\[[ xX]\](?:\s+|$)|[☐☑]\uFE0F?\s*)|[-*•]\s+)/u,
+          ""
+        )
     )
     .filter(Boolean)
   if (items.length > 500) return null

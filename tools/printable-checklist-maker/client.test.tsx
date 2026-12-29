@@ -50,8 +50,10 @@ it("resets pasted checkboxes while preserving order, duplicates and meaningful p
   expect(
     screen.getByRole<HTMLButtonElement>("button", { name: m.example }).disabled
   ).toBe(true)
+  fill("[ ]\n- [x]\n☐")
+  expect(container.querySelectorAll("li")).toHaveLength(22)
   fill(
-    " - [x] Pack\r\n\n* [ ] Keys\n☑ Water\n☑️ Wallet\n• Pack\n[ ] Key\n-10°C\n[ID] 4\n- Tape\n+ [x] Cable\n☐鍵\n+44 123"
+    " - [x] Pack\r\n\n* [ ] Keys\n- ☑ Water\n☑️ Wallet\n• Pack\n[ ] Key\n-10°C\n[ID] 4\n- Tape\n+ [x] Cable\n☐鍵\n+44 123\n• [x] Sleep\n- [ ]\n☑\n+ ☐鍵\n[x]ray"
   )
   expect(container.querySelector("h2")!.textContent).toBe("Departure")
   expect(
@@ -69,6 +71,9 @@ it("resets pasted checkboxes while preserving order, duplicates and meaningful p
     "Cable",
     "鍵",
     "+44 123",
+    "Sleep",
+    "鍵",
+    "[x]ray",
   ])
 })
 
