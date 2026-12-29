@@ -1444,7 +1444,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
-    name: "康乃爾筆記模板",
+    name: "康乃爾筆記範本",
     slug: "cornell-notes-template",
   },
   {

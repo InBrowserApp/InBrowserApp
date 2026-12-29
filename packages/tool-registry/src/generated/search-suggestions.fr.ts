@@ -1444,7 +1444,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "pdf",
-    name: "Modèle de notes Cornell",
+    name: "Modèle de prise de notes Cornell",
     slug: "cornell-notes-template",
   },
   {

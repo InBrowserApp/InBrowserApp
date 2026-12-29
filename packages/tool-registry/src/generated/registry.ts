@@ -38995,7 +38995,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "Crea una plantilla de apuntes Cornell en PDF para imprimir en A4 o carta. Elige una hoja rayada, cuadriculada o en blanco y coloca las preguntas a la izquierda o a la derecha.",
       },
       fr: {
-        name: "Modèle de notes Cornell",
+        name: "Modèle de prise de notes Cornell",
         description:
           "Créez une fiche de notes Cornell à imprimer en PDF au format A4 ou US Letter. Choisissez un fond ligné, quadrillé ou vierge et le côté de la colonne de mots-clés.",
       },
@@ -39085,7 +39085,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "下载可打印的 A4 或 US Letter 康奈尔笔记 PDF。选择横线、方格或空白笔记区，并将提示栏放在左侧或右侧。",
       },
       "zh-TW": {
-        name: "康乃爾筆記模板",
+        name: "康乃爾筆記範本",
         description:
           "下載可列印的 A4 或 US Letter 康乃爾筆記 PDF。選擇橫線、方格或空白筆記區，並將提示欄放在左側或右側。",
       },
@@ -259147,7 +259147,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "Crea una plantilla de apuntes Cornell en PDF para imprimir en A4 o carta. Elige una hoja rayada, cuadriculada o en blanco y coloca las preguntas a la izquierda o a la derecha.",
       },
       fr: {
-        name: "Modèle de notes Cornell",
+        name: "Modèle de prise de notes Cornell",
         description:
           "Créez une fiche de notes Cornell à imprimer en PDF au format A4 ou US Letter. Choisissez un fond ligné, quadrillé ou vierge et le côté de la colonne de mots-clés.",
       },
@@ -259237,7 +259237,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "下载可打印的 A4 或 US Letter 康奈尔笔记 PDF。选择横线、方格或空白笔记区，并将提示栏放在左侧或右侧。",
       },
       "zh-TW": {
-        name: "康乃爾筆記模板",
+        name: "康乃爾筆記範本",
         description:
           "下載可列印的 A4 或 US Letter 康乃爾筆記 PDF。選擇橫線、方格或空白筆記區，並將提示欄放在左側或右側。",
       },
