@@ -4,7 +4,9 @@ Un bon de livraison répertorie les articles et les quantités d’un envoi sans
 
 ## Impression et autres documents
 
-Vérifiez l’aperçu, puis imprimez le bon depuis le navigateur ou enregistrez-le en PDF. L’étiquette d’expédition se place sur le colis ; la facture détaille la somme à payer. Vous pouvez créer une [facture ou un reçu](../invoice-receipt-generator/).
+Vérifiez l’aperçu et imprimez le bon depuis le navigateur. Le rechargement de la page efface les données saisies. Enregistrez d’abord le PDF pour en garder une copie. Pour indiquer les montants, créez une [facture ou un reçu](../invoice-receipt-generator/) séparément.
+
+Glissez le bon dans le colis et collez l’[étiquette d’adresse](../mailing-label-printer/) à l’extérieur. Utilisez l’étiquette d’expédition exigée par le transporteur. À l’international, des documents douaniers peuvent aussi être nécessaires.
 
 ## Envois partiels et conseils d’impression
 

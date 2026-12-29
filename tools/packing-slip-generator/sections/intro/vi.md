@@ -8,6 +8,8 @@ Nếu hộp 1 có hai cuốn sổ và một cây bút, nhập 2 và 1: tổng c�
 
 ## In và các chứng từ khác
 
-Kiểm tra bản xem trước rồi in hoặc lưu PDF bằng trình duyệt. Phiếu đóng gói cho biết nội dung, nhãn vận chuyển dùng để giao hàng và hóa đơn ghi số tiền. Tạo hóa đơn bằng [công cụ tạo hóa đơn và biên lai](../invoice-receipt-generator/).
+Kiểm tra bản xem trước và in từ trình duyệt. Khi tải lại trang, dữ liệu đã nhập sẽ bị xóa. Nếu cần giữ bản sao, hãy lưu PDF trước. Để ghi số tiền trên chứng từ riêng, hãy dùng [công cụ tạo hóa đơn và biên lai](../invoice-receipt-generator/).
+
+Đặt phiếu trong hộp và dán [nhãn địa chỉ](../mailing-label-printer/) bên ngoài. Dùng nhãn vận chuyển theo yêu cầu của đơn vị giao hàng. Đơn hàng quốc tế có thể cần thêm chứng từ hải quan.
 
 Để ẩn cột SKU, hãy để trống tất cả các ô SKU. Có thể tắt đầu trang và chân trang trong cài đặt in của trình duyệt.

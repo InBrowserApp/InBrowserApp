@@ -4,7 +4,9 @@ A lista de embalagem relaciona os itens e as quantidades de uma remessa sem pre�
 
 ## Impressão e outros documentos
 
-Confira a prévia e imprima pelo navegador ou salve em PDF. A etiqueta de envio fica na parte externa do pacote; a fatura detalha os valores a pagar. Se necessário, crie uma [fatura ou recibo](../invoice-receipt-generator/).
+Confira a prévia e imprima pelo navegador. Ao recarregar a página, os dados serão apagados. Salve antes o PDF se quiser guardar uma cópia. Para indicar os valores, crie uma [fatura ou recibo](../invoice-receipt-generator/) à parte.
+
+Coloque a lista dentro do pacote e a [etiqueta de endereço](../mailing-label-printer/) por fora. Use a etiqueta de envio exigida pela transportadora. Remessas internacionais também podem exigir documentos aduaneiros.
 
 ## Envios parciais e dicas de impressão
 

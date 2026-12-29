@@ -4,7 +4,9 @@ List pakowy zawiera produkty i ich ilości w przesyłce bez cen. Przy częściow
 
 ## Drukowanie i inne dokumenty
 
-Sprawdź podgląd i wydrukuj dokument z przeglądarki lub zapisz go jako PDF. Etykietę wysyłkową umieszcza się na paczce; faktura przedstawia kwoty do zapłaty. W razie potrzeby utwórz [fakturę lub pokwitowanie](../invoice-receipt-generator/).
+Sprawdź podgląd i wydrukuj dokument z przeglądarki. Odświeżenie strony usuwa wpisane dane. Jeśli potrzebujesz kopii, zapisz wcześniej plik PDF. Aby podać kwoty, wystaw osobno [fakturę lub pokwitowanie](../invoice-receipt-generator/).
+
+Włóż list pakowy do środka, a na zewnątrz przyklej [etykietę adresową](../mailing-label-printer/). Użyj etykiety wysyłkowej wymaganej przez przewoźnika. Przesyłki zagraniczne mogą też wymagać dokumentów celnych.
 
 ## Wysyłki częściowe i wskazówki drukowania
 

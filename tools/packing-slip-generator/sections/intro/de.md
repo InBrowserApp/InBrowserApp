@@ -4,7 +4,9 @@ Ein Lieferschein listet die Artikel und Mengen einer Sendung ohne Preise auf. Be
 
 ## Drucken und weitere Belege
 
-Prüfe die Vorschau und drucke den Lieferschein über den Browser oder speichere ihn als PDF. Ein Versandetikett gehört außen auf das Paket und dient dem Versand; eine Rechnung dokumentiert die Berechnung. Erstelle bei Bedarf eine [Rechnung oder Quittung](../invoice-receipt-generator/).
+Prüfe die Vorschau und drucke den Lieferschein über den Browser. Beim Neuladen werden alle Eingaben gelöscht. Speichere den Lieferschein vorher als PDF, wenn du eine Kopie brauchst. Für die Abrechnung kannst du eine [Rechnung oder Quittung](../invoice-receipt-generator/) erstellen.
+
+Lege den Lieferschein ins Paket und klebe das [Adressetikett](../mailing-label-printer/) außen auf. Beachte die Vorgaben des Versanddienstleisters zum Versandlabel. Bei internationalen Sendungen können zusätzlich Zolldokumente nötig sein.
 
 ## Tipps für Teillieferung und Druck
 

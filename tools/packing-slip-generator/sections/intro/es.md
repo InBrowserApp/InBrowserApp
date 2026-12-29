@@ -4,7 +4,9 @@ Un albarán enumera los artículos y cantidades de un envío sin precios. En un 
 
 ## Imprimir y otros documentos
 
-Revisa la vista previa e imprime el albarán desde el navegador o guárdalo como PDF. La etiqueta de envío se coloca en el exterior del paquete; la factura detalla el cobro. Si la necesitas, crea una [factura o recibo](../invoice-receipt-generator/).
+Revisa la vista previa e imprime el albarán desde el navegador. Al recargar la página se borran los datos. Guarda antes el PDF si necesitas una copia. Para indicar los importes, crea una [factura o recibo](../invoice-receipt-generator/) aparte.
+
+Coloca el albarán dentro del paquete y la [etiqueta con la dirección](../mailing-label-printer/) por fuera. Usa la etiqueta de envío que exija el transportista. Los envíos internacionales pueden requerir además documentos de aduana.
 
 ## Envíos parciales y consejos de impresión
 

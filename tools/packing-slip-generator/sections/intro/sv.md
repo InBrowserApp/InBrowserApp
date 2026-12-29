@@ -4,7 +4,9 @@ En följesedel listar artiklar och antal i en försändelse utan priser. Vid en 
 
 ## Utskrift och andra dokument
 
-Kontrollera förhandsvisningen och skriv ut från webbläsaren eller spara som PDF. En fraktetikett fästs på paketets utsida; en faktura visar beloppen som ska betalas. Skapa vid behov en [faktura eller ett kvitto](../invoice-receipt-generator/).
+Kontrollera förhandsvisningen och skriv ut från webbläsaren. Uppgifterna raderas när du laddar om sidan. Spara en PDF först om du vill behålla en kopia. Ange beloppen på en separat [faktura eller ett kvitto](../invoice-receipt-generator/).
+
+Lägg följesedeln i paketet och fäst en [adressetikett](../mailing-label-printer/) på utsidan. Använd den fraktetikett som transportören kräver. För utlandsförsändelser kan du även behöva tulldokument.
 
 ## Delleveranser och utskriftstips
 

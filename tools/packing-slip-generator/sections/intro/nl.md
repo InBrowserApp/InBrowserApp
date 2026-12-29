@@ -4,7 +4,9 @@ Een pakbon vermeldt de artikelen en aantallen in een zending zonder prijzen. Bij
 
 ## Afdrukken en andere documenten
 
-Controleer het voorbeeld en druk de pakbon af via de browser of sla deze op als pdf. Een verzendlabel komt op de buitenkant van het pakket; een factuur vermeldt de te betalen bedragen. Maak zo nodig een [factuur of kwitantie](../invoice-receipt-generator/).
+Controleer het afdrukvoorbeeld en druk de pakbon af via de browser. Als je de pagina opnieuw laadt, worden je gegevens gewist. Sla de pakbon eerst op als pdf als je een kopie wilt bewaren. Maak voor de bedragen een aparte [factuur of kwitantie](../invoice-receipt-generator/).
+
+Leg de pakbon in het pakket en plak het [adresetiket](../mailing-label-printer/) op de buitenkant. Gebruik het verzendlabel dat de vervoerder vereist. Voor internationale zendingen kunnen ook douanedocumenten nodig zijn.
 
 ## Deelleveringen en afdruktips
 

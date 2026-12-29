@@ -4,7 +4,9 @@ En pakkseddel viser varer og antall i en sending uten priser. Ved en dellevering
 
 ## Utskrift og andre dokumenter
 
-Kontroller forhåndsvisningen og skriv ut fra nettleseren eller lagre som PDF. En fraktetikett festes utenpå pakken; en faktura viser beløpet som skal betales. Lag en [faktura eller kvittering](../invoice-receipt-generator/) ved behov.
+Kontroller forhåndsvisningen og skriv ut fra nettleseren. Opplysningene slettes når du laster siden på nytt. Lagre først en PDF hvis du vil beholde en kopi. Oppgi beløpene på en egen [faktura eller kvittering](../invoice-receipt-generator/).
+
+Legg pakkseddelen i pakken og fest en [adresseetikett](../mailing-label-printer/) utenpå. Bruk fraktetiketten transportøren krever. Ved sending til utlandet kan du også trenge tolldokumenter.
 
 ## Delleveringer og utskriftstips
 

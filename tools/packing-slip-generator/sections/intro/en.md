@@ -8,6 +8,8 @@ List only what is in the box in front of you. If an order contains two notebooks
 
 ## Can I print a gift order without prices?
 
-Yes. The slip leaves out prices, taxes and payment details. Check your notes for anything you want to keep private. For a priced record, create an [invoice or receipt](../invoice-receipt-generator/) separately. You still need a carrier label on the outside and any required customs paperwork.
+Yes. The slip leaves out prices, taxes and payment details. Check your notes for anything you want to keep private. For a priced record, create an [invoice or receipt](../invoice-receipt-generator/) separately.
 
-Review the preview and choose **Print or save as PDF**. Select your printer or the PDF destination in the print dialog. Turn off browser headers and footers if you see the page URL. The form runs locally and reloading the page clears the shipment details.
+Place the slip inside the box. A [mailing address label](../mailing-label-printer/) goes outside. Use the carrier’s required shipping label and include any customs documents needed for international delivery.
+
+Review the preview and choose **Print or save as PDF**. Select your printer or the PDF destination in the print dialog. Turn off browser headers and footers if you see the page URL. The form runs locally. Save a PDF first if you need a copy, as refreshing the page clears the shipment details.

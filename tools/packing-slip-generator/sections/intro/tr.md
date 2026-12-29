@@ -13,3 +13,5 @@ Gönderici ve alıcı adreslerini, ardından sipariş numarasını girin. Her sa
 Hediye gönderirken notlara fiyat veya ödeme bilgisi eklemediğinizi kontrol edin. Tarayıcının yazdırma penceresinde PDF olarak kaydedebilir, sayfa adresini kaldırmak için üstbilgi ve altbilgileri kapatabilirsiniz.
 
 Bu liste paketin içindekileri alıcıya bildirir. Sevk irsaliyesi, e-İrsaliye, kargo etiketi veya gümrük belgesi yerine geçmez. Tutar ve vergi bilgileri için [fatura ve makbuz oluşturucuyu](../invoice-receipt-generator/) kullanabilirsiniz.
+
+Paketin dışına bir [adres etiketi](../mailing-label-printer/) yapıştırabilirsiniz. Sayfayı yenilediğinizde bilgiler silinir. Bir kopyasını saklamak için önce PDF olarak kaydedin.

@@ -8,6 +8,8 @@ Jika kotak 1 berisi dua buku catatan dan satu pulpen, masukkan 2 dan 1: totalnya
 
 ## Cetak dan dokumen lain
 
-Periksa pratinjau lalu cetak atau simpan sebagai PDF melalui browser. Daftar kemasan menjelaskan isi, label pengiriman membantu pengiriman, dan faktur mencatat tagihan. Buat faktur dengan [pembuat faktur dan kuitansi](../invoice-receipt-generator/).
+Periksa pratinjau dan cetak dari browser. Memuat ulang halaman akan menghapus data yang dimasukkan. Simpan PDF terlebih dahulu jika Anda memerlukan salinan. Untuk mencantumkan harga pada dokumen terpisah, gunakan [pembuat faktur dan kuitansi](../invoice-receipt-generator/).
+
+Masukkan daftar kemasan ke dalam paket dan tempelkan [label alamat](../mailing-label-printer/) di luar. Gunakan label pengiriman yang diminta jasa ekspedisi. Pengiriman internasional mungkin juga memerlukan dokumen bea cukai.
 
 Kosongkan semua SKU untuk menyembunyikan kolom SKU. Header dan footer dapat dimatikan di pengaturan cetak browser.
