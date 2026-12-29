@@ -10,6 +10,6 @@ En metod utgår från räntebärande skulder och eget kapital och drar av övers
 
 ## Exempel: ROIC jämfört med WACC
 
-Med EBIT på 150 och skattesats på 20 % är NOPAT **120**. Ingående kapital på 900 och utgående kapital på 1 100 ger ett genomsnitt på **1 000**. ROIC är **12 %**. Dra av årlig [vägd genomsnittlig kapitalkostnad](../wacc-calculator/) på 8 % för en skillnad på **4 procentenheter**.
+Med EBIT på 150 och skattesats på 20 % är NOPAT **120**. Ingående kapital på 900 och utgående kapital på 1100 ger ett genomsnitt på **1000**. ROIC är **12 %**. Dra av årlig [vägd genomsnittlig kapitalkostnad](../wacc-calculator/) på 8 % för en skillnad på **4 procentenheter**.
 
 En positiv skillnad betyder att rörelsens avkastning översteg den uppskattade kapitalkostnaden under perioden. Den förutsäger inte avkastningen på nya projekt. Mycket litet eller negativt kapital kan göra jämförelser missvisande. [ROE och ROA](../roe-roa-calculator/) jämför i stället nettoresultat med eget kapital eller totala tillgångar.

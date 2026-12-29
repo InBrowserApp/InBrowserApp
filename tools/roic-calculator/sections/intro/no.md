@@ -10,6 +10,6 @@ Del NOPAT på gjennomsnittlig investert kapital og multipliser med 100. Bruk gje
 
 ## Eksempel: ROIC mot WACC
 
-Med EBIT på 150 og skattesats på 20 % er NOPAT **120**. Inngående kapital på 900 og utgående kapital på 1 100 gir et gjennomsnitt på **1 000**. ROIC er **12 %**. Trekk fra årlig [vektet gjennomsnittlig kapitalkostnad](../wacc-calculator/) på 8 % for en differanse på **4 prosentpoeng**.
+Med EBIT på 150 og skattesats på 20 % er NOPAT **120**. Inngående kapital på 900 og utgående kapital på 1100 gir et gjennomsnitt på **1000**. ROIC er **12 %**. Trekk fra årlig [vektet gjennomsnittlig kapitalkostnad](../wacc-calculator/) på 8 % for en differanse på **4 prosentpoeng**.
 
 En positiv differanse betyr at driftsavkastningen oversteg anslått kapitalkostnad i perioden. Den forutsier ikke avkastningen på nye prosjekter. Svært liten eller negativ kapital kan gjøre sammenligninger misvisende. [ROE og ROA](../roe-roa-calculator/) sammenligner i stedet nettoresultat med egenkapital eller totale eiendeler.

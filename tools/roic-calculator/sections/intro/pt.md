@@ -10,6 +10,6 @@ Uma abordagem soma dívida com juros e patrimônio líquido e subtrai caixa exce
 
 ## Exemplo de ROIC versus WACC
 
-Com EBIT de 150 e imposto de 20%, o NOPAT é **120**. Capital inicial de 900 e final de 1.100 dão média de **1.000**. O ROIC é **12%**. Subtraia um [custo médio ponderado de capital](../wacc-calculator/) anual de 8% para obter uma diferença de **4 pontos percentuais**.
+Com EBIT de 150 e imposto de 20%, o NOPAT é **120**. Capital inicial de 900 e final de 1100 dão média de **1000**. O ROIC é **12%**. Subtraia um [custo médio ponderado de capital](../wacc-calculator/) anual de 8% para obter uma diferença de **4 pontos percentuais**.
 
 Uma diferença positiva significa que os retornos operacionais superaram o custo estimado de capital naquele período. Ela não prevê o retorno de novos projetos. Capital muito pequeno ou negativo pode tornar comparações enganosas. [ROE e ROA](../roe-roa-calculator/) usam resultado líquido e o comparam ao patrimônio líquido ou aos ativos totais.

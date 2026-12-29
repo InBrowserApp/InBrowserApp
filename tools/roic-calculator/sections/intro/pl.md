@@ -10,6 +10,6 @@ Jedna metoda zaczyna od oprocentowanego długu i kapitału własnego, a odejmuje
 
 ## Przykład ROIC i WACC
 
-Przy EBIT 150 i podatku 20% NOPAT wynosi **120**. Kapitał początkowy 900 i końcowy 1 100 dają średnią **1 000**. ROIC wynosi **12%**. Odejmij roczny [średni ważony koszt kapitału](../wacc-calculator/) 8%, aby uzyskać różnicę **4 punktów procentowych**.
+Przy EBIT 150 i podatku 20% NOPAT wynosi **120**. Kapitał początkowy 900 i końcowy 1100 dają średnią **1000**. ROIC wynosi **12%**. Odejmij roczny [średni ważony koszt kapitału](../wacc-calculator/) 8%, aby uzyskać różnicę **4 punktów procentowych**.
 
 Dodatnia różnica oznacza, że rentowność operacyjna przewyższyła szacowany koszt kapitału w tym okresie. Nie przewiduje ona zwrotu z nowych projektów. Bardzo mały lub ujemny kapitał może zniekształcać porównania. [ROE i ROA](../roe-roa-calculator/) porównują natomiast zysk netto z kapitałem własnym lub aktywami ogółem.

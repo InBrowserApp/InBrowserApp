@@ -10,6 +10,6 @@ Salah satu pendekatan dimulai dengan utang berbunga dan ekuitas pemegang saham, 
 
 ## Contoh ROIC dibanding WACC
 
-Dengan EBIT 150 dan tarif pajak 20%, NOPAT adalah **120**. Modal awal 900 dan akhir 1.100 menghasilkan rata-rata **1.000**. ROIC adalah **12%**. Kurangi [biaya modal rata-rata tertimbang](../wacc-calculator/) tahunan 8% untuk memperoleh selisih **4 poin persentase**.
+Dengan EBIT 150 dan tarif pajak 20%, NOPAT adalah **120**. Modal awal 900 dan akhir 1100 menghasilkan rata-rata **1000**. ROIC adalah **12%**. Kurangi [biaya modal rata-rata tertimbang](../wacc-calculator/) tahunan 8% untuk memperoleh selisih **4 poin persentase**.
 
 Selisih positif berarti pengembalian operasi melebihi estimasi biaya modal pada periode tersebut. Ini tidak memprediksi pengembalian proyek baru. Modal sangat kecil atau negatif dapat membuat perbandingan menyesatkan. [ROE dan ROA](../roe-roa-calculator/) menggunakan laba bersih dan membandingkannya dengan ekuitas atau total aset.

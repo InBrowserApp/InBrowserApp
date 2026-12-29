@@ -10,6 +10,6 @@ Một cách là cộng nợ chịu lãi với vốn chủ sở hữu rồi trừ
 
 ## Ví dụ so sánh ROIC với WACC
 
-Với EBIT 150 và thuế suất 20%, NOPAT là **120**. Vốn đầu kỳ 900 và cuối kỳ 1.100 cho bình quân **1.000**, ROIC là **12%**. Trừ [chi phí sử dụng vốn bình quân gia quyền](../wacc-calculator/) hằng năm 8% để được chênh lệch **4 điểm phần trăm**.
+Với EBIT 150 và thuế suất 20%, NOPAT là **120**. Vốn đầu kỳ 900 và cuối kỳ 1100 cho bình quân **1000**, ROIC là **12%**. Trừ [chi phí sử dụng vốn bình quân gia quyền](../wacc-calculator/) hằng năm 8% để được chênh lệch **4 điểm phần trăm**.
 
 Chênh lệch dương nghĩa là lợi nhuận hoạt động vượt chi phí vốn ước tính trong kỳ đó, không dự báo lợi nhuận dự án mới. Vốn rất nhỏ hoặc âm có thể khiến so sánh gây hiểu nhầm. [ROE và ROA](../roe-roa-calculator/) dùng lợi nhuận ròng so với vốn chủ sở hữu hoặc tổng tài sản.

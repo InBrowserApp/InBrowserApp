@@ -10,6 +10,6 @@ Bir yaklaşım faizli borç ve öz kaynakları toplar, fazla nakit ve diğer faa
 
 ## ROIC ve AOSM örneği
 
-FVÖK 150 ve vergi oranı %20 ise NOPAT **120** olur. Başlangıç sermayesi 900 ve bitiş sermayesi 1.100 ise ortalama **1.000** olur. ROIC **%12**’dir. Yıllık [ağırlıklı ortalama sermaye maliyeti](../wacc-calculator/) %8 çıkarıldığında fark **4 yüzde puan** olur.
+FVÖK 150 ve vergi oranı %20 ise NOPAT **120** olur. Başlangıç sermayesi 900 ve bitiş sermayesi 1100 ise ortalama **1000** olur. ROIC **%12**’dir. Yıllık [ağırlıklı ortalama sermaye maliyeti](../wacc-calculator/) %8 çıkarıldığında fark **4 yüzde puan** olur.
 
 Pozitif fark, faaliyet getirisinin o dönemde tahmini sermaye maliyetini aştığını gösterir. Yeni projelerin getirisini öngörmez. Çok küçük veya negatif sermaye karşılaştırmaları yanıltabilir. [ROE ve ROA](../roe-roa-calculator/) ise net kârı öz kaynak veya toplam varlıklarla karşılaştırır.

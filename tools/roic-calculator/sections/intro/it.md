@@ -10,6 +10,6 @@ Un metodo somma debito oneroso e patrimonio netto e sottrae liquidità in eccess
 
 ## Esempio di ROIC rispetto al WACC
 
-Con EBIT di 150 e aliquota del 20%, il NOPAT è **120**. Capitale iniziale di 900 e finale di 1.100 danno una media di **1.000**. Il ROIC è **12%**. Sottrai un [costo medio ponderato del capitale](../wacc-calculator/) annuo dell’8% per ottenere un divario di **4 punti percentuali**.
+Con EBIT di 150 e aliquota del 20%, il NOPAT è **120**. Capitale iniziale di 900 e finale di 1100 danno una media di **1000**. Il ROIC è **12%**. Sottrai un [costo medio ponderato del capitale](../wacc-calculator/) annuo dell’8% per ottenere un divario di **4 punti percentuali**.
 
 Un divario positivo indica che i rendimenti operativi hanno superato il costo stimato del capitale nel periodo. Non prevede il rendimento di nuovi progetti. Un capitale molto piccolo o negativo può rendere fuorvianti i confronti. [ROE e ROA](../roe-roa-calculator/) usano invece il risultato netto e lo confrontano con patrimonio netto o attività totali.

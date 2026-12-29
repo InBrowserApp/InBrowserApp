@@ -10,6 +10,6 @@ Un método suma la deuda con intereses y el patrimonio y resta el exceso de efec
 
 ## Ejemplo de ROIC frente a WACC
 
-Con EBIT de 150 y un impuesto del 20 %, el NOPAT es **120**. Un capital inicial de 900 y final de 1.100 dan una media de **1.000**. El ROIC es **12 %**. Resta un [coste medio ponderado de capital](../wacc-calculator/) anual del 8 % para obtener una diferencia de **4 puntos porcentuales**.
+Con EBIT de 150 y un impuesto del 20 %, el NOPAT es **120**. Un capital inicial de 900 y final de 1100 dan una media de **1000**. El ROIC es **12 %**. Resta un [coste medio ponderado de capital](../wacc-calculator/) anual del 8 % para obtener una diferencia de **4 puntos porcentuales**.
 
 Una diferencia positiva indica que la rentabilidad operativa superó el coste estimado de capital en ese periodo. No predice el rendimiento de nuevos proyectos. Un capital muy pequeño o negativo puede hacer engañosas las comparaciones. [ROE y ROA](../roe-roa-calculator/) usan el resultado neto y lo comparan con patrimonio o activos totales.

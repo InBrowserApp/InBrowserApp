@@ -10,6 +10,6 @@ Satu pendekatan bermula dengan hutang berfaedah dan ekuiti pemegang saham, kemud
 
 ## Contoh ROIC berbanding WACC
 
-Dengan EBIT 150 dan kadar cukai 20%, NOPAT ialah **120**. Modal awal 900 dan akhir 1,100 memberikan purata **1,000**. ROIC ialah **12%**. Tolak [kos modal purata berwajaran](../wacc-calculator/) tahunan 8% untuk mendapatkan jurang **4 mata peratusan**.
+Dengan EBIT 150 dan kadar cukai 20%, NOPAT ialah **120**. Modal awal 900 dan akhir 1100 memberikan purata **1000**. ROIC ialah **12%**. Tolak [kos modal purata berwajaran](../wacc-calculator/) tahunan 8% untuk mendapatkan jurang **4 mata peratusan**.
 
 Jurang positif bermaksud pulangan operasi melebihi anggaran kos modal bagi tempoh itu. Ia tidak meramalkan pulangan projek baharu. Modal yang sangat kecil atau negatif boleh menjadikan perbandingan mengelirukan. [ROE dan ROA](../roe-roa-calculator/) menggunakan pendapatan bersih dan membandingkannya dengan ekuiti atau jumlah aset.

@@ -10,6 +10,6 @@ One approach starts with interest-bearing debt and shareholders’ equity and su
 
 ## Example of ROIC versus WACC
 
-With EBIT of 150 and a tax rate of 20%, NOPAT is **120**. Opening capital of 900 and closing capital of 1,100 give an average of **1,000**. ROIC is **12%**. Subtract an annual [weighted average cost of capital](../wacc-calculator/) of 8% to get a spread of **4 percentage points**.
+With EBIT of 150 and a tax rate of 20%, NOPAT is **120**. Opening capital of 900 and closing capital of 1100 give an average of **1000**. ROIC is **12%**. Subtract an annual [weighted average cost of capital](../wacc-calculator/) of 8% to get a spread of **4 percentage points**.
 
 A positive spread means operating returns exceeded the estimated cost of capital for that period. It does not predict the return on new projects. Very small or negative capital can make comparisons misleading. [ROE and ROA](../roe-roa-calculator/) use net income and compare it with equity or total assets instead.

@@ -10,6 +10,6 @@ Een methode begint met rentedragende schulden en eigen vermogen en trekt overtol
 
 ## Voorbeeld: ROIC en WACC
 
-Bij EBIT van 150 en een belastingtarief van 20% is NOPAT **120**. Beginvermogen 900 en eindvermogen 1.100 geven gemiddeld **1.000**. ROIC is **12%**. Trek de jaarlijkse [gewogen gemiddelde vermogenskosten](../wacc-calculator/) van 8% af voor een verschil van **4 procentpunten**.
+Bij EBIT van 150 en een belastingtarief van 20% is NOPAT **120**. Beginvermogen 900 en eindvermogen 1100 geven gemiddeld **1000**. ROIC is **12%**. Trek de jaarlijkse [gewogen gemiddelde vermogenskosten](../wacc-calculator/) van 8% af voor een verschil van **4 procentpunten**.
 
 Een positief verschil betekent dat het operationele rendement in die periode hoger was dan de geschatte vermogenskosten. Het voorspelt geen rendement op nieuwe projecten. Zeer klein of negatief vermogen kan vergelijkingen misleidend maken. [ROE en ROA](../roe-roa-calculator/) vergelijken daarentegen de nettowinst met eigen vermogen of totale activa.
