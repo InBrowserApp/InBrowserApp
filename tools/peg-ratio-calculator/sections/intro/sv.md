@@ -10,6 +10,8 @@ En annan aktie har ett P/E-tal på 24 och en förväntad vinsttillväxt på 24 %
 
 Använd antingen vinsten för de senaste tolv månaderna eller prognosen för nästa år för båda bolagen. Jämför tillväxtprognoser för samma tidsperiod. Vid fleråriga prognoser kan du beräkna [genomsnittlig årlig tillväxt](../cagr-calculator/) från positiva start- och slutvärden för vinsten per aktie.
 
+Om vinsten per aktie stiger från 5 till 6,655 på tre år är den totala ökningen 33,1 %. Ange den årliga tillväxttakten på **10 %**.
+
 Om vinsten per aktie väntas öka från 5 till 5,75 utgår tillväxten på 15 % från 5. Använd därför 5 när du beräknar P/E-talet. Med 5,75 skulle du räkna med samma tillväxt två gånger.
 
 ## Vad betyder ett PEG-tal på 1?

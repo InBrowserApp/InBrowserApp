@@ -12,6 +12,8 @@ Compare companies using the same earnings basis and forecast horizon. If EPS is 
 
 For a multiyear projection, use the [CAGR calculator](../cagr-calculator/) to find the annualized rate from positive starting and ending EPS.
 
+If EPS rises from 5 to 6.655 over three years, the total increase is 33.1%, but the annual rate to enter is **10%**.
+
 ## What does a PEG of 1 mean?
 
 A PEG of 1 means the P/E multiple equals the growth percentage numerically. It cannot establish fair value or tell you when to buy or sell. Forecasts can change, and PEG leaves out debt, risk and dividends. Zero growth makes the division undefined. Losses or declining earnings make the conventional comparison misleading.

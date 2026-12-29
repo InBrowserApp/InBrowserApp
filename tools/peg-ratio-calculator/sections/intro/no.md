@@ -10,6 +10,8 @@ En annen aksje med P/E på 24 og forventet årlig vekst på 24 % har et PEG-tall
 
 Bruk enten resultatet for de siste tolv månedene eller anslaget for neste år for begge selskapene. Sammenlign prognoser for samme tidsrom. Går prognosen over flere år, kan du finne [årlig sammensatt vekst](../cagr-calculator/) fra positive start- og sluttverdier for EPS.
 
+Hvis resultatet per aksje øker fra 5 til 6,655 på tre år, er den samlede veksten 33,1 %. Skriv inn den årlige vekstraten på **10 %**.
+
 Hvis EPS ventes å øke fra 5 til 5,75, tar veksten på 15 % utgangspunkt i 5. Bruk derfor 5 når du beregner P/E. Med 5,75 ville du ha regnet med samme vekst to ganger.
 
 ## Hva betyr en PEG på 1?

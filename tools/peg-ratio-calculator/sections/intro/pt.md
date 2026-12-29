@@ -10,6 +10,8 @@ Uma segunda empresa com P/L de 24 e crescimento previsto de 24% ao ano tem PEG d
 
 Use a mesma base de lucro para as duas empresas, como os últimos doze meses ou a projeção para o próximo ano. Compare estimativas de crescimento para o mesmo prazo. Para vários anos, use a [calculadora de CAGR](../cagr-calculator/) para obter a taxa anual composta a partir de valores positivos do LPA inicial e final.
 
+Se o lucro por ação passar de 5 para 6,655 em três anos, o crescimento acumulado será de 33,1%. Insira a taxa de crescimento anual composta de **10%**.
+
 Se o LPA deve passar de 5 para 5,75, o crescimento de 15% tem como base o valor de 5. Use 5 no cálculo do P/L. Com 5,75 você contaria o mesmo crescimento duas vezes.
 
 ## O que significa um PEG de 1?

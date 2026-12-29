@@ -10,6 +10,8 @@ Un secondo titolo con un P/E di 24 e una crescita attesa del 24% annuo ha un PEG
 
 Per entrambi i titoli usa gli utili degli ultimi dodici mesi oppure le stime per il prossimo anno. Confronta previsioni sullo stesso orizzonte temporale. Per più anni puoi ricavare il [tasso annuo composto](../cagr-calculator/) da un EPS iniziale e uno finale entrambi positivi.
 
+Se l’utile per azione passa da 5 a 6,655 in tre anni, l’aumento complessivo è del 33,1%. Inserisci il tasso annuo composto del **10%**.
+
 Se l’EPS previsto sale da 5 a 5,75, la crescita del 15% parte da 5. Usa 5 per calcolare il P/E. Con 5,75 conteresti due volte la stessa crescita.
 
 ## Cosa significa un PEG pari a 1?

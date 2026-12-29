@@ -10,6 +10,8 @@ Một cổ phiếu khác có P/E là 24 lần và EPS dự kiến tăng 24% mỗ
 
 Hãy dùng cùng cơ sở lợi nhuận, chẳng hạn lợi nhuận 12 tháng gần nhất, và cùng kỳ dự báo. Với dự báo nhiều năm, nếu EPS đầu kỳ và cuối kỳ đều dương, hãy tính [tốc độ tăng trưởng kép hằng năm (CAGR)](../cagr-calculator/).
 
+Nếu EPS tăng từ 5 lên 6,655 sau ba năm, mức tăng lũy kế là 33,1%. Hãy nhập tốc độ tăng trưởng kép hằng năm là **10%**.
+
 ## PEG bằng 1 có ý nghĩa gì?
 
 Khi đó hệ số P/E bằng số phần trăm tăng trưởng. Chỉ riêng PEG không thể xác định giá hợp lý hay thời điểm mua bán. Dự báo có thể thay đổi và PEG không tính đến nợ, rủi ro hay cổ tức. Tăng trưởng bằng 0 khiến phép chia không xác định. Khi doanh nghiệp lỗ hoặc lợi nhuận giảm, so sánh bằng PEG dễ gây hiểu lầm.

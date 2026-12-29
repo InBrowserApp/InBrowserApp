@@ -10,6 +10,8 @@ F/K oranı 24 olan ve HBK’sinin yılda %24 artması beklenen ikinci bir şirke
 
 Her iki şirket için de son on iki ayın kârını veya gelecek yılın kâr tahminini kullanın. Aynı dönemi kapsayan büyüme tahminlerini karşılaştırın. Birkaç yıllık tahminlerde pozitif başlangıç ve bitiş HBK değerlerinden [bileşik yıllık büyüme oranını](../cagr-calculator/) hesaplayabilirsiniz.
 
+Hisse başına kâr üç yılda 5’ten 6,655’e çıkarsa toplam artış %33,1 olur. Yıllık bileşik büyüme oranı olarak **%10** girin.
+
 HBK’nin 5’ten 5,75’e çıkması bekleniyorsa %15 büyümenin başlangıç değeri 5’tir. F/K hesabında 5’i kullanın. 5,75 kullanırsanız aynı büyümeyi iki kez hesaba katarsınız.
 
 ## PEG oranının 1 olması ne anlama gelir?

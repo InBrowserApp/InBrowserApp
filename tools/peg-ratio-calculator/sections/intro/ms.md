@@ -10,6 +10,8 @@ Saham kedua dengan P/E 24 kali dan unjuran pertumbuhan EPS 24% setahun mempunyai
 
 Gunakan asas pendapatan yang sama, misalnya pendapatan 12 bulan lalu, dan tempoh unjuran yang sama. Bagi unjuran beberapa tahun, gunakan [kadar pertumbuhan tahunan terkompaun (CAGR)](../cagr-calculator/) jika EPS awal dan akhir kedua-duanya positif.
 
+Jika EPS meningkat daripada 5 kepada 6.655 dalam tiga tahun, jumlah peningkatan ialah 33.1%. Masukkan kadar pertumbuhan tahunan terkompaun sebanyak **10%**.
+
 ## Apakah maksud PEG bernilai 1?
 
 Angka P/E sama dengan angka peratusan pertumbuhan. Nilai ini sahaja tidak menentukan harga wajar atau masa untuk membeli atau menjual. Unjuran boleh berubah dan PEG tidak mengambil kira hutang, risiko atau dividen. Pembahagian dengan sifar tidak boleh dilakukan. Kerugian atau kemerosotan pendapatan boleh mengelirukan apabila membandingkan saham.

@@ -10,6 +10,8 @@ Otra empresa con un PER de 24 y un crecimiento previsto del 24 % anual tiene un 
 
 Usa la misma base de beneficios en ambos casos, ya sean los últimos doce meses o las previsiones del próximo año. Compara periodos de igual duración. Si tienes un BPA inicial y otro final positivos, calcula la [tasa de crecimiento anual compuesto](../cagr-calculator/) para una proyección de varios años.
 
+Si el BPA pasa de 5 a 6,655 en tres años, el crecimiento acumulado es del 33,1 %. Introduce la tasa anual compuesta del **10 %**.
+
 Si el BPA pasa de 5 a 5,75, el crecimiento del 15 % parte de 5. Usa ese 5 en el PER. Con 5,75 contarías dos veces el mismo crecimiento.
 
 ## ¿Qué significa un PEG de 1?

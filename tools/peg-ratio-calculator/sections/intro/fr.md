@@ -10,6 +10,8 @@ Une deuxième action dont le PER est de 24 et la croissance attendue de 24 % par
 
 Retenez la même période de référence pour les bénéfices des deux entreprises, par exemple les douze derniers mois ou l’année à venir. Comparez des prévisions de même durée. Sur plusieurs années, calculez le [taux de croissance annuel composé](../cagr-calculator/) à partir de deux BPA positifs, initial et final.
 
+Si le BPA passe de 5 à 6,655 en trois ans, la hausse cumulée atteint 33,1 %. Saisissez le taux de croissance annuel composé de **10 %**.
+
 Si le BPA doit passer de 5 à 5,75, la croissance de 15 % se mesure par rapport à 5. Utilisez ce montant pour calculer le PER. Avec 5,75, vous compteriez deux fois la même croissance.
 
 ## Que signifie un PEG de 1 ?

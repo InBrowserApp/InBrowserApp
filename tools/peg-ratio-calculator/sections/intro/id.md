@@ -10,6 +10,8 @@ Saham lain dengan P/E 24 kali dan proyeksi pertumbuhan EPS 24% per tahun memilik
 
 Gunakan dasar laba yang sama, misalnya laba 12 bulan terakhir, dan periode proyeksi yang sama untuk kedua saham. Untuk proyeksi beberapa tahun dengan EPS awal dan akhir positif, hitung [tingkat pertumbuhan tahunan majemuk (CAGR)](../cagr-calculator/).
 
+Jika EPS naik dari 5 menjadi 6,655 dalam tiga tahun, kenaikan totalnya 33,1%. Masukkan tingkat pertumbuhan majemuk tahunan sebesar **10%**.
+
 ## Apa arti PEG sebesar 1?
 
 Angka P/E sama dengan angka persentase pertumbuhan. Nilai ini saja tidak menentukan harga wajar atau waktu jual beli. Proyeksi bisa berubah dan PEG mengabaikan utang, risiko, serta dividen. Pertumbuhan nol membuat pembagian tidak terdefinisi. Kerugian atau penurunan laba bisa membuat perbandingan menyesatkan.

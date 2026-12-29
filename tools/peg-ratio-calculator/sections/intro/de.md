@@ -10,6 +10,8 @@ Bei einer zweiten Aktie mit KGV 24 und 24 % erwartetem Wachstum liegt die PEG-Ra
 
 Nutze für beide Aktien entweder die Gewinne der letzten zwölf Monate oder die Schätzungen für das nächste Jahr. Vergleiche Prognosen über denselben Zeitraum. Aus positiven Anfangs- und Endwerten lässt sich die jährliche Wachstumsrate mit dem [CAGR-Rechner](../cagr-calculator/) bestimmen.
 
+Steigt der Gewinn je Aktie in drei Jahren von 5 auf 6,655, beträgt der gesamte Zuwachs 33,1 %. Gib als jährliche Wachstumsrate **10 %** ein.
+
 Soll der Gewinn je Aktie von 5 auf 5,75 steigen, beziehen sich die 15 % auf den Ausgangswert 5. Berechne das KGV daher mit 5. Mit 5,75 würdest du dasselbe Wachstum zweimal berücksichtigen.
 
 ## Was bedeutet eine PEG-Ratio von 1?

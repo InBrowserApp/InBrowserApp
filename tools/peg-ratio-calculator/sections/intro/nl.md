@@ -10,6 +10,8 @@ Een tweede aandeel met een K/W van 24 en een verwachte groei van 24% per jaar he
 
 Neem voor beide bedrijven de winst van de afgelopen twaalf maanden of de verwachte winst voor volgend jaar. Kies dezelfde prognoseperiode. Bij een meerjarige prognose kun je met een positieve begin- en eindwaarde van de WPA het [samengestelde jaarlijkse groeipercentage](../cagr-calculator/) berekenen.
 
+Stijgt de winst per aandeel in drie jaar van 5 naar 6,655, dan is de totale groei 33,1%. Vul de samengestelde jaarlijkse groei van **10%** in.
+
 Stijgt de WPA volgens de prognose van 5 naar 5,75, dan is 5 de basis voor de groei van 15%. Bereken de K/W dus met 5. Met 5,75 zou je dezelfde groei dubbel meetellen.
 
 ## Wat betekent een PEG-ratio van 1?
