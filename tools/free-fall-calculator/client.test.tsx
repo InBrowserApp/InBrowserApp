@@ -50,3 +50,16 @@ it("keeps saved measurements independent from display units and clears every dra
   change(m.known, "speed")
   expect(screen.getByRole<HTMLInputElement>("textbox").value).toBe("")
 })
+
+it("keeps pasted numbers and speed units in reading order in RTL text", async () => {
+  const copy = vi.spyOn(navigator.clipboard, "writeText").mockResolvedValue()
+  render(<FreeFallCalculator lang="he" messages={m} />)
+  change(m.known, "time")
+  change(m.time, "\u20662\u2069")
+  unit(m.speed, "km/h")
+  fireEvent.click(button(m.copy))
+  await screen.findByText(m.copied)
+  expect(copy).toHaveBeenCalledWith(
+    expect.stringContaining("\u206670.60788 km/h\u2069")
+  )
+})

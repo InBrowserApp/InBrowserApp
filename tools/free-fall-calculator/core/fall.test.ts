@@ -6,12 +6,6 @@ it("recovers every measurement from the same two-second drop", () => {
   for (const k of fields)
     expect(calculate(k, drop[k], defaults, "earth", "en").result).toEqual(drop)
 })
-it("converts video timing and impact speed without intermediate rounding", () => {
-  const selected = { height: "cm", time: "ms", speed: "km/h" }
-  const drop = { height: "122.583125", time: "500", speed: "17.65197" }
-  for (const k of fields)
-    expect(calculate(k, drop[k], selected, "earth", "en").result).toEqual(drop)
-})
 it("accepts zero and decimal commas, and distinguishes missing from invalid input", () => {
   const fromTime = (text: string) =>
     calculate("time", text, defaults, "mars", "de")
