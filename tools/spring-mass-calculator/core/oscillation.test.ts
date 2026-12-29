@@ -89,3 +89,19 @@ it("suppresses partial decimals only while editing and reports every invalid inp
     calculate("motion", "frequency", blank, defaults, "en").rows
   ).toBeUndefined()
 })
+
+it("rounds the measured value directly at a display midpoint", () => {
+  for (const [known, value, expected] of [
+    ["frequency", "1.5930000005", "1.593000001"],
+    ["period", "2.1450000005", "2.145000001"],
+  ] as const) {
+    const { rows } = calculate(
+      "rate",
+      known,
+      { ...example, [known]: value },
+      defaults,
+      "en"
+    )
+    expect(rows?.find((row) => row.key === known)?.value).toBe(expected)
+  }
+})

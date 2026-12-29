@@ -66,7 +66,15 @@ export function calculate(
       : known === "period"
         ? tau.div(b)
         : tau.times(b)
-  const frequency = angular.div(tau)
+  // Avoid a round trip through 2π at a rounding midpoint.
+  const frequency =
+    target === "motion"
+      ? angular.div(tau)
+      : known === "frequency"
+        ? b
+        : b.pow(-1)
+  const period =
+    target === "motion" ? tau.div(angular) : known === "period" ? b : b.pow(-1)
   const format = new Intl.NumberFormat(lang, {
     maximumSignificantDigits: 10,
     useGrouping: false,
@@ -75,8 +83,8 @@ export function calculate(
     return { key, value: format.format(n.toFixed() as `${number}`), unit }
   }
   const rows = [
-    row("frequency", frequency, "Hz"),
-    row("period", frequency.pow(-1), "s"),
+    row("frequency", frequency, defaults.frequency),
+    row("period", period, defaults.period),
     row("angular", angular, "rad/s"),
   ]
   if (target !== "motion") {
