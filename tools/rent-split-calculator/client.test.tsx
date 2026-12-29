@@ -1,0 +1,43 @@
+import { afterEach, expect, it, vi } from "vitest"
+import { cleanup, fireEvent, render, screen } from "@testing-library/react"
+import RentSplitCalculator from "./client"
+import m from "./messages/en.json"
+
+afterEach(() => {
+  cleanup()
+  vi.unstubAllGlobals()
+})
+it("updates, copies, validates and resets the monthly breakdown", () => {
+  const writeText = vi.fn().mockResolvedValue(undefined)
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<RentSplitCalculator lang="en" messages={m} />)
+  const click = (name: string) =>
+    fireEvent.click(screen.getByRole("button", { name }))
+  const change = (label: string, value: string, i = 0) =>
+    fireEvent.change(screen.getAllByLabelText(label)[i]!, { target: { value } })
+  change(m.area, "12")
+  change(m.area, "")
+  click(m.example)
+  expect(screen.getByRole("status").textContent).toContain("570.00 + 570.00")
+  change(m.name, "Garden")
+  click(m.copy)
+  expect(writeText.mock.calls[0]?.[0]).toContain("Garden\t660.00\t660.00")
+  change(m.people, "1", 1)
+  expect(screen.getByText("810.00")).toBeTruthy()
+  click(m.add)
+  expect(screen.getByText(m.empty)).toBeTruthy()
+  change(m.area, "0", 2)
+  expect(screen.getByText(m.areaError)).toBeTruthy()
+  change(m.area, "4.5", 2)
+  click("Remove Room 3")
+  change(m.common, "-1")
+  expect(screen.getByText(m.commonError)).toBeTruthy()
+  change(m.common, "0")
+  change(m.rent, "bad")
+  expect(screen.getByText(m.moneyError)).toBeTruthy()
+  change(m.people, "2", 1)
+  change(m.rent, "0.02")
+  expect(screen.getByText(m.rounding)).toBeTruthy()
+  click(m.clear)
+  expect(screen.getByText(m.empty)).toBeTruthy()
+})

@@ -6214,6 +6214,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "किराया बांटने का कैलकुलेटर",
+    slug: "rent-split-calculator",
+  },
+  {
+    category: "finance",
     name: "घर किराए पर लें या खरीदें? तुलना कैलकुलेटर",
     slug: "rent-vs-buy-calculator",
   },

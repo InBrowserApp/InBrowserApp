@@ -6214,6 +6214,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "מחשבון חלוקת שכר דירה",
+    slug: "rent-split-calculator",
+  },
+  {
+    category: "finance",
     name: "מחשבון שכירות מול רכישת דירה",
     slug: "rent-vs-buy-calculator",
   },

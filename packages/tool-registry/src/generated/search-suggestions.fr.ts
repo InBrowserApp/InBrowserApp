@@ -6214,6 +6214,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calculateur de partage du loyer",
+    slug: "rent-split-calculator",
+  },
+  {
+    category: "finance",
     name: "Acheter ou louer ? Simulateur immobilier",
     slug: "rent-vs-buy-calculator",
   },

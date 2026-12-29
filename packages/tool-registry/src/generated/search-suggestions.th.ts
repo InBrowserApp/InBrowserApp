@@ -6214,6 +6214,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "เครื่องคำนวณแบ่งค่าเช่า",
+    slug: "rent-split-calculator",
+  },
+  {
+    category: "finance",
     name: "เครื่องคำนวณเปรียบเทียบเช่าหรือซื้อบ้าน",
     slug: "rent-vs-buy-calculator",
   },

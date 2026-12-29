@@ -6214,6 +6214,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator podziału czynszu",
+    slug: "rent-split-calculator",
+  },
+  {
+    category: "finance",
     name: "Wynajem czy kupno mieszkania? Kalkulator",
     slug: "rent-vs-buy-calculator",
   },

@@ -6214,6 +6214,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Huur verdelen op kamergrootte",
+    slug: "rent-split-calculator",
+  },
+  {
+    category: "finance",
     name: "Huren of kopen? Bereken het verschil",
     slug: "rent-vs-buy-calculator",
   },

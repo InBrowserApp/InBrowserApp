@@ -6214,6 +6214,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "월세 분담 계산기",
+    slug: "rent-split-calculator",
+  },
+  {
+    category: "finance",
     name: "월세 vs 매매 비교 계산기",
     slug: "rent-vs-buy-calculator",
   },

@@ -6214,6 +6214,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Máy tính chia tiền thuê nhà",
+    slug: "rent-split-calculator",
+  },
+  {
+    category: "finance",
     name: "Công cụ so sánh thuê và mua nhà",
     slug: "rent-vs-buy-calculator",
   },

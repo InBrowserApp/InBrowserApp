@@ -114266,6 +114266,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "rent-split-calculator",
+    language: "ar",
+  },
+  {
+    slug: "rent-split-calculator",
+    language: "de",
+  },
+  {
+    slug: "rent-split-calculator",
+    language: "en",
+  },
+  {
+    slug: "rent-split-calculator",
+    language: "es",
+  },
+  {
+    slug: "rent-split-calculator",
+    language: "fr",
+  },
+  {
+    slug: "rent-split-calculator",
+    language: "he",
+  },
+  {
+    slug: "rent-split-calculator",
+    language: "hi",
+  },
+  {
+    slug: "rent-split-calculator",
+    language: "id",
+  },
+  {
+    slug: "rent-split-calculator",
+    language: "it",
+  },
+  {
+    slug: "rent-split-calculator",
+    language: "ja",
+  },
+  {
+    slug: "rent-split-calculator",
+    language: "ko",
+  },
+  {
+    slug: "rent-split-calculator",
+    language: "ms",
+  },
+  {
+    slug: "rent-split-calculator",
+    language: "nl",
+  },
+  {
+    slug: "rent-split-calculator",
+    language: "no",
+  },
+  {
+    slug: "rent-split-calculator",
+    language: "pl",
+  },
+  {
+    slug: "rent-split-calculator",
+    language: "pt",
+  },
+  {
+    slug: "rent-split-calculator",
+    language: "ru",
+  },
+  {
+    slug: "rent-split-calculator",
+    language: "sv",
+  },
+  {
+    slug: "rent-split-calculator",
+    language: "th",
+  },
+  {
+    slug: "rent-split-calculator",
+    language: "tr",
+  },
+  {
+    slug: "rent-split-calculator",
+    language: "vi",
+  },
+  {
+    slug: "rent-split-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "rent-split-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "rent-vs-buy-calculator",
     language: "ar",
   },

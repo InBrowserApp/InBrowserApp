@@ -6214,6 +6214,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Miete nach Zimmergröße aufteilen",
+    slug: "rent-split-calculator",
+  },
+  {
+    category: "finance",
     name: "Mieten oder kaufen? Vergleichsrechner",
     slug: "rent-vs-buy-calculator",
   },

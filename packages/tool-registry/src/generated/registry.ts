@@ -167433,6 +167433,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "rent-split-calculator",
+    category: "finance",
+    icon: "house",
+    tags: [
+      "rent split calculator",
+      "split rent by room size",
+      "roommates",
+      "couples",
+      "shared apartment",
+      "bedroom area",
+      "rent per person",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تقسيم الإيجار",
+        description:
+          "قسّم الإيجار حسب مساحة غرف النوم وعدد الساكنين. وزّع المساحات المشتركة بالتساوي لكل شخص واعرف حصة كل غرفة وساكن شهريًا.",
+      },
+      de: {
+        name: "Miete nach Zimmergröße aufteilen",
+        description:
+          "Teile die Miete nach Zimmergröße und Personenzahl. Gemeinschaftsflächen werden pro Person gleich verteilt.",
+      },
+      en: {
+        name: "Rent Split Calculator",
+        description:
+          "Split rent by bedroom size and number of roommates. Share common areas equally per person and see what each room and each resident pays per month.",
+      },
+      es: {
+        name: "Calculadora para repartir el alquiler",
+        description:
+          "Reparte el alquiler según el tamaño de las habitaciones y el número de personas. Distribuye las zonas comunes por igual y consulta cuánto paga cada habitación y residente al mes.",
+      },
+      fr: {
+        name: "Calculateur de partage du loyer",
+        description:
+          "Répartissez le loyer selon la taille des chambres et le nombre de colocataires. Partagez les espaces communs à parts égales et voyez le montant mensuel par chambre et personne.",
+      },
+      he: {
+        name: "מחשבון חלוקת שכר דירה",
+        description:
+          "חלקו שכר דירה לפי שטח חדרי השינה ומספר הדיירים. חלקו שטחים משותפים בשווה לאדם וראו את התשלום החודשי לחדר ולדייר.",
+      },
+      hi: {
+        name: "किराया बांटने का कैलकुलेटर",
+        description:
+          "बेडरूम के क्षेत्रफल और रहने वालों की संख्या से किराया बांटें। साझा क्षेत्र हर व्यक्ति में बराबर बांटकर हर कमरे और निवासी का मासिक भुगतान देखें।",
+      },
+      id: {
+        name: "Kalkulator Pembagian Sewa",
+        description:
+          "Bagi sewa berdasarkan luas kamar tidur dan jumlah penghuni. Bagikan area bersama sama rata per orang dan lihat pembayaran bulanan tiap kamar dan penghuni.",
+      },
+      it: {
+        name: "Calcolatore per dividere l’affitto",
+        description:
+          "Dividi l’affitto in base alla dimensione delle camere e al numero di coinquilini. Ripartisci gli spazi comuni in parti uguali e vedi quanto paga ogni camera e persona al mese.",
+      },
+      ja: {
+        name: "家賃分担計算機",
+        description:
+          "寝室の広さと人数に応じて家賃を分担します。共用部分を人数で等分し、各部屋と各人の月額を確認できます。",
+      },
+      ko: {
+        name: "월세 분담 계산기",
+        description:
+          "침실 크기와 거주 인원에 따라 월세를 나눕니다. 공용 공간은 인원별로 균등하게 나누고 방별 및 개인별 월 부담액을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Pembahagian Sewa",
+        description:
+          "Bahagikan sewa mengikut luas bilik tidur dan bilangan penghuni. Bahagikan ruang bersama sama rata setiap orang dan lihat bayaran bulanan setiap bilik dan penghuni.",
+      },
+      nl: {
+        name: "Huur verdelen op kamergrootte",
+        description:
+          "Verdeel de huur naar slaapkamergrootte en aantal huisgenoten. Gemeenschappelijke ruimte wordt gelijk per persoon gedeeld.",
+      },
+      no: {
+        name: "Fordel husleie etter romstørrelse",
+        description:
+          "Fordel husleien etter soveromsstørrelse og antall beboere. Fellesarealet deles likt per person.",
+      },
+      pl: {
+        name: "Kalkulator podziału czynszu",
+        description:
+          "Podziel czynsz według wielkości sypialni i liczby współlokatorów. Powierzchnia wspólna jest dzielona równo na osoby.",
+      },
+      pt: {
+        name: "Calculadora de divisão de aluguel",
+        description:
+          "Divida o aluguel pelo tamanho dos quartos e número de moradores. Reparta as áreas comuns igualmente e veja quanto cada quarto e pessoa paga por mês.",
+      },
+      ru: {
+        name: "Калькулятор распределения арендной платы",
+        description:
+          "Разделите плату за квартиру по площади комнат и числу жильцов. Узнайте, сколько платить за каждую комнату и с человека с учётом общих зон.",
+      },
+      sv: {
+        name: "Fördela hyra efter rumsstorlek",
+        description:
+          "Fördela hyran efter sovrummens storlek och antal boende. Gemensamma ytor delas lika per person.",
+      },
+      th: {
+        name: "เครื่องคำนวณแบ่งค่าเช่า",
+        description:
+          "แบ่งค่าเช่าตามขนาดห้องนอนและจำนวนผู้อยู่อาศัย แบ่งพื้นที่ส่วนกลางเท่ากันต่อคนและดูยอดรายเดือนต่อห้องและต่อคน",
+      },
+      tr: {
+        name: "Kira Paylaşımı Hesaplayıcı",
+        description:
+          "Kirayı oda büyüklüğüne ve ev arkadaşı sayısına göre bölüştürün. Ortak alanları kişi başına eşit paylaşın ve her odanın ve kişinin aylık ödemesini görün.",
+      },
+      vi: {
+        name: "Máy tính chia tiền thuê nhà",
+        description:
+          "Chia tiền thuê theo diện tích phòng ngủ và số người ở. Chia đều diện tích chung theo đầu người và xem số tiền hàng tháng cho từng phòng và từng người.",
+      },
+      "zh-CN": {
+        name: "房租分摊计算器",
+        description:
+          "按卧室面积和室友人数分摊房租。公共面积按人数平分，查看每间房和每人每月应付金额。",
+      },
+      "zh-TW": {
+        name: "房租分攤計算機",
+        description:
+          "依臥室面積和室友人數分攤房租。共用面積按人數均分，查看每間房及每人每月應付金額。",
+      },
+    },
+    relatedTools: [
+      "bill-splitter",
+      "prorated-rent-calculator",
+      "rent-affordability-calculator",
+      "room-layout-planner",
+    ],
+  },
+  {
     slug: "rent-vs-buy-calculator",
     category: "finance",
     icon: "house",
@@ -389515,6 +389652,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "prorated-rent-calculator",
       "debt-to-income-ratio-calculator",
       "home-affordability-calculator",
+    ],
+  },
+  "rent-split-calculator": {
+    slug: "rent-split-calculator",
+    category: "finance",
+    icon: "house",
+    tags: [
+      "rent split calculator",
+      "split rent by room size",
+      "roommates",
+      "couples",
+      "shared apartment",
+      "bedroom area",
+      "rent per person",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تقسيم الإيجار",
+        description:
+          "قسّم الإيجار حسب مساحة غرف النوم وعدد الساكنين. وزّع المساحات المشتركة بالتساوي لكل شخص واعرف حصة كل غرفة وساكن شهريًا.",
+      },
+      de: {
+        name: "Miete nach Zimmergröße aufteilen",
+        description:
+          "Teile die Miete nach Zimmergröße und Personenzahl. Gemeinschaftsflächen werden pro Person gleich verteilt.",
+      },
+      en: {
+        name: "Rent Split Calculator",
+        description:
+          "Split rent by bedroom size and number of roommates. Share common areas equally per person and see what each room and each resident pays per month.",
+      },
+      es: {
+        name: "Calculadora para repartir el alquiler",
+        description:
+          "Reparte el alquiler según el tamaño de las habitaciones y el número de personas. Distribuye las zonas comunes por igual y consulta cuánto paga cada habitación y residente al mes.",
+      },
+      fr: {
+        name: "Calculateur de partage du loyer",
+        description:
+          "Répartissez le loyer selon la taille des chambres et le nombre de colocataires. Partagez les espaces communs à parts égales et voyez le montant mensuel par chambre et personne.",
+      },
+      he: {
+        name: "מחשבון חלוקת שכר דירה",
+        description:
+          "חלקו שכר דירה לפי שטח חדרי השינה ומספר הדיירים. חלקו שטחים משותפים בשווה לאדם וראו את התשלום החודשי לחדר ולדייר.",
+      },
+      hi: {
+        name: "किराया बांटने का कैलकुलेटर",
+        description:
+          "बेडरूम के क्षेत्रफल और रहने वालों की संख्या से किराया बांटें। साझा क्षेत्र हर व्यक्ति में बराबर बांटकर हर कमरे और निवासी का मासिक भुगतान देखें।",
+      },
+      id: {
+        name: "Kalkulator Pembagian Sewa",
+        description:
+          "Bagi sewa berdasarkan luas kamar tidur dan jumlah penghuni. Bagikan area bersama sama rata per orang dan lihat pembayaran bulanan tiap kamar dan penghuni.",
+      },
+      it: {
+        name: "Calcolatore per dividere l’affitto",
+        description:
+          "Dividi l’affitto in base alla dimensione delle camere e al numero di coinquilini. Ripartisci gli spazi comuni in parti uguali e vedi quanto paga ogni camera e persona al mese.",
+      },
+      ja: {
+        name: "家賃分担計算機",
+        description:
+          "寝室の広さと人数に応じて家賃を分担します。共用部分を人数で等分し、各部屋と各人の月額を確認できます。",
+      },
+      ko: {
+        name: "월세 분담 계산기",
+        description:
+          "침실 크기와 거주 인원에 따라 월세를 나눕니다. 공용 공간은 인원별로 균등하게 나누고 방별 및 개인별 월 부담액을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Pembahagian Sewa",
+        description:
+          "Bahagikan sewa mengikut luas bilik tidur dan bilangan penghuni. Bahagikan ruang bersama sama rata setiap orang dan lihat bayaran bulanan setiap bilik dan penghuni.",
+      },
+      nl: {
+        name: "Huur verdelen op kamergrootte",
+        description:
+          "Verdeel de huur naar slaapkamergrootte en aantal huisgenoten. Gemeenschappelijke ruimte wordt gelijk per persoon gedeeld.",
+      },
+      no: {
+        name: "Fordel husleie etter romstørrelse",
+        description:
+          "Fordel husleien etter soveromsstørrelse og antall beboere. Fellesarealet deles likt per person.",
+      },
+      pl: {
+        name: "Kalkulator podziału czynszu",
+        description:
+          "Podziel czynsz według wielkości sypialni i liczby współlokatorów. Powierzchnia wspólna jest dzielona równo na osoby.",
+      },
+      pt: {
+        name: "Calculadora de divisão de aluguel",
+        description:
+          "Divida o aluguel pelo tamanho dos quartos e número de moradores. Reparta as áreas comuns igualmente e veja quanto cada quarto e pessoa paga por mês.",
+      },
+      ru: {
+        name: "Калькулятор распределения арендной платы",
+        description:
+          "Разделите плату за квартиру по площади комнат и числу жильцов. Узнайте, сколько платить за каждую комнату и с человека с учётом общих зон.",
+      },
+      sv: {
+        name: "Fördela hyra efter rumsstorlek",
+        description:
+          "Fördela hyran efter sovrummens storlek och antal boende. Gemensamma ytor delas lika per person.",
+      },
+      th: {
+        name: "เครื่องคำนวณแบ่งค่าเช่า",
+        description:
+          "แบ่งค่าเช่าตามขนาดห้องนอนและจำนวนผู้อยู่อาศัย แบ่งพื้นที่ส่วนกลางเท่ากันต่อคนและดูยอดรายเดือนต่อห้องและต่อคน",
+      },
+      tr: {
+        name: "Kira Paylaşımı Hesaplayıcı",
+        description:
+          "Kirayı oda büyüklüğüne ve ev arkadaşı sayısına göre bölüştürün. Ortak alanları kişi başına eşit paylaşın ve her odanın ve kişinin aylık ödemesini görün.",
+      },
+      vi: {
+        name: "Máy tính chia tiền thuê nhà",
+        description:
+          "Chia tiền thuê theo diện tích phòng ngủ và số người ở. Chia đều diện tích chung theo đầu người và xem số tiền hàng tháng cho từng phòng và từng người.",
+      },
+      "zh-CN": {
+        name: "房租分摊计算器",
+        description:
+          "按卧室面积和室友人数分摊房租。公共面积按人数平分，查看每间房和每人每月应付金额。",
+      },
+      "zh-TW": {
+        name: "房租分攤計算機",
+        description:
+          "依臥室面積和室友人數分攤房租。共用面積按人數均分，查看每間房及每人每月應付金額。",
+      },
+    },
+    relatedTools: [
+      "bill-splitter",
+      "prorated-rent-calculator",
+      "rent-affordability-calculator",
+      "room-layout-planner",
     ],
   },
   "rent-vs-buy-calculator": {

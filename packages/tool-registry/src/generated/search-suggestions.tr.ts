@@ -6214,6 +6214,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kira Paylaşımı Hesaplayıcı",
+    slug: "rent-split-calculator",
+  },
+  {
+    category: "finance",
     name: "Ev almak mı, kiralamak mı? Maliyet hesaplama",
     slug: "rent-vs-buy-calculator",
   },

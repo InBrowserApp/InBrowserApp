@@ -1,0 +1,31 @@
+import { apportion, parseDecimal } from "@tool/bill-splitter/split"
+
+export type Room = { name: string; area: string; people: number }
+
+export function splitRent(rent: string, common: string, rooms: Room[]) {
+  const cents = parseDecimal(rent, 2)
+  const shared = parseDecimal(common, 3)
+  const areas = rooms.map((room) => parseDecimal(room.area, 3))
+  const errors = {
+    rent: !!rent.trim() && !cents,
+    common: !!common.trim() && shared === null,
+    areas: areas.map((area, i) => !!rooms[i]!.area.trim() && !area),
+  }
+  if (!cents || shared === null || !areas.every(Boolean)) return { errors }
+
+  // Scale every person's share of floor space by the same denominator.
+  const count = BigInt(rooms.reduce((sum, r) => sum + r.people, 0))
+  const scale = rooms.reduce((n, r) => n * BigInt(r.people), 1n)
+  const weights = rooms.flatMap(({ people }, i) => {
+    const weight = shared * scale + areas[i]! * count * (scale / BigInt(people))
+    return Array<bigint>(people).fill(weight)
+  })
+  const amounts = apportion(cents, weights)
+  let offset = 0
+  const shares = rooms.map(({ people }) => {
+    const residents = amounts.slice(offset, offset + people)
+    offset += people
+    return { residents, total: residents.reduce((sum, n) => sum + n, 0n) }
+  })
+  return { errors, shares, cents }
+}
