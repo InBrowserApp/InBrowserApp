@@ -185089,7 +185089,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     slug: "spotify-history-to-csv",
     category: "audio",
     secondaryCategories: ["spreadsheet", "json"],
-    icon: "headphones",
+    icon: "list-music",
     tags: [
       "Spotify history to CSV",
       "Spotify streaming history",
@@ -407174,7 +407174,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     slug: "spotify-history-to-csv",
     category: "audio",
     secondaryCategories: ["spreadsheet", "json"],
-    icon: "headphones",
+    icon: "list-music",
     tags: [
       "Spotify history to CSV",
       "Spotify streaming history",

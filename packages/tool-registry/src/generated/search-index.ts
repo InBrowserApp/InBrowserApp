@@ -179103,7 +179103,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     slug: "spotify-history-to-csv",
     category: "audio",
     secondaryCategories: ["spreadsheet", "json"],
-    icon: "headphones",
+    icon: "list-music",
     tags: [
       "Spotify history to CSV",
       "Spotify streaming history",

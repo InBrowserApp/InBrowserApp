@@ -3,7 +3,7 @@ import { defineTool } from "@workspace/tool-sdk"
 export const tool = defineTool({
   category: "audio",
   secondaryCategories: ["spreadsheet", "json"],
-  icon: "headphones",
+  icon: "list-music",
   tags: [
     "Spotify history to CSV",
     "Spotify streaming history",
