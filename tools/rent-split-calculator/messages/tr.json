@@ -17,7 +17,7 @@
   "moneyError": "En fazla iki ondalık basamaklı pozitif kira girin.",
   "areaError": "En fazla üç ondalık basamaklı pozitif alan girin.",
   "commonError": "Sıfır veya en fazla üç ondalık basamaklı pozitif alan girin.",
-  "rounding": "Toplam kiraya eşit olsun diye kişi payları bir kuruş farklı olabilir.",
+  "rounding": "Kalan kuruşlar en büyük kesirli kalıntılara verilir. Eşitlikte oda sırası esas alınır.",
   "copy": "Dökümü kopyala",
   "copied": "Kopyalandı",
   "failed": "Kopyalama başarısız"

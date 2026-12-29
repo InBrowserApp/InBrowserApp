@@ -17,7 +17,7 @@
   "moneyError": "Enter positive rent with up to two decimal places.",
   "areaError": "Enter a positive area with up to three decimal places.",
   "commonError": "Enter zero or a positive area with up to three decimal places.",
-  "rounding": "Individual shares may differ by one cent so the total matches the rent.",
+  "rounding": "The extra cents go to the largest fractional remainders. Ties follow room order.",
   "copy": "Copy breakdown",
   "copied": "Copied",
   "failed": "Copy failed"

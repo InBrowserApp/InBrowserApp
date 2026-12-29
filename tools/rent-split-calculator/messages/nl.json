@@ -17,7 +17,7 @@
   "moneyError": "Voer positieve huur met maximaal twee decimalen in.",
   "areaError": "Voer een positieve oppervlakte met maximaal drie decimalen in.",
   "commonError": "Voer nul of een positieve oppervlakte met maximaal drie decimalen in.",
-  "rounding": "Aandelen kunnen één cent verschillen zodat het totaal overeenkomt met de huur.",
+  "rounding": "Extra centen gaan naar de grootste fractionele resten. Bij gelijke resten geldt de kamervolgorde.",
   "copy": "Verdeling kopiëren",
   "copied": "Gekopieerd",
   "failed": "Kopiëren mislukt"

@@ -17,7 +17,7 @@
   "moneyError": "Masukkan sewa positif sehingga dua tempat perpuluhan.",
   "areaError": "Masukkan luas positif sehingga tiga tempat perpuluhan.",
   "commonError": "Masukkan sifar atau luas positif sehingga tiga tempat perpuluhan.",
-  "rounding": "Bahagian individu boleh berbeza satu sen supaya jumlah sepadan dengan sewa.",
+  "rounding": "Sen tambahan diagihkan mengikut baki pecahan terbesar dahulu. Jika sama, ikut susunan bilik.",
   "copy": "Salin pecahan",
   "copied": "Disalin",
   "failed": "Gagal menyalin"

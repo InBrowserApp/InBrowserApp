@@ -26,7 +26,7 @@ export default function RentSplitCalculator({
   const [rent, setRent] = useState("")
   const [common, setCommon] = useState("")
   const [rooms, setRooms] = useState(start)
-  const { errors, shares, cents } = splitRent(rent, common, rooms)
+  const { errors, shares, cents, rounded } = splitRent(rent, common, rooms)
   const empty =
     !rent &&
     !common &&
@@ -39,23 +39,46 @@ export default function RentSplitCalculator({
   const format = (n: bigint) => money.format(Number(n) / 100)
   const name = (i: number) =>
     m.room.replace("{number}", (i + 1).toLocaleString(lang))
-  const titles = rooms.map((room, i) => room.name.trim() || name(i))
+  function perPerson(parts: bigint[]) {
+    const groups = new Map<bigint, number>()
+    for (const part of parts) groups.set(part, (groups.get(part) ?? 0) + 1)
+    return [...groups]
+      .map(([amount, count]) =>
+        count === 1
+          ? format(amount)
+          : format(amount) + " × " + count.toLocaleString(lang)
+      )
+      .join(" + ")
+  }
+  function isolate(s: string) {
+    return lang === "ar" || lang === "he" ? "\u2066" + s + "\u2069" : s
+  }
   const results = shares?.map(({ residents, total }, i) => ({
-    title: titles[i]!,
+    title: rooms[i]!.name.trim() || name(i),
+    showPerPerson: residents.length > 1,
     total: format(total),
-    people: residents.map(format).join(" + "),
+    people: perPerson(residents),
   }))
   const copy = results
     ? [
-        [m.rent, format(cents!)],
+        [m.rent, isolate(format(cents!))],
         [m.name, m.total, m.each],
-        ...results.map((row) => [row.title, row.total, row.people]),
+        ...results.map((row) => [
+          row.title.replace(/\t/g, " ").replace(/^[=+@-]/, "'$&"),
+          isolate(row.total),
+          isolate(row.people),
+        ]),
       ]
         .map((row) => row.join("\t"))
         .join("\n")
     : ""
   function update(i: number, patch: Partial<Room>) {
     setRooms(rooms.map((room, j) => (i === j ? { ...room, ...patch } : room)))
+  }
+  function focusInput(key: string) {
+    requestAnimationFrame(() =>
+      document.getElementById(id + "input" + key)?.focus()
+    )
   }
   function amount(
     title: string,
@@ -73,13 +96,17 @@ export default function RentSplitCalculator({
             className={field}
             dir="ltr"
             inputMode="decimal"
+            autoComplete="off"
+            required
             value={value}
-            onChange={(e) => change(e.target.value)}
+            onChange={(e) =>
+              change(e.target.value.replace(/\p{Bidi_Control}/gu, ""))
+            }
             aria-invalid={!!error}
             aria-describedby={error ? id + key : undefined}
           />
           {error && (
-            <span className="text-destructive" id={id + key}>
+            <span role="alert" className="text-destructive" id={id + key}>
               {error}
             </span>
           )}
@@ -88,7 +115,7 @@ export default function RentSplitCalculator({
     )
   }
   return (
-    <div className="grid min-w-0 items-start gap-4 [overflow-wrap:anywhere] lg:grid-cols-[6fr_5fr]">
+    <div className="grid min-w-0 items-start gap-4 lg:grid-cols-[6fr_5fr]">
       <div className={panel}>
         <div className="flex flex-wrap justify-between gap-2">
           <Button
@@ -96,6 +123,7 @@ export default function RentSplitCalculator({
             className={action}
             disabled={!empty}
             onClick={() => {
+              focusInput("rent")
               setRent("1800")
               setCommon("30")
               setRooms([
@@ -112,6 +140,7 @@ export default function RentSplitCalculator({
             className={action}
             disabled={empty}
             onClick={() => {
+              focusInput("rent")
               setRent("")
               setCommon("")
               setRooms(start)
@@ -143,9 +172,16 @@ export default function RentSplitCalculator({
                 {m.name}
                 <Input
                   className={field}
+                  dir="auto"
+                  maxLength={60}
+                  autoComplete="off"
                   value={room.name}
                   placeholder={name(i)}
-                  onChange={(e) => update(i, { name: e.target.value })}
+                  onChange={(e) =>
+                    update(i, {
+                      name: e.target.value.replace(/\p{Bidi_Control}/gu, ""),
+                    })
+                  }
                 />
               </label>
               {rooms.length > 2 && (
@@ -153,7 +189,10 @@ export default function RentSplitCalculator({
                   variant="ghost"
                   className="size-11"
                   aria-label={m.remove.replace("{room}", name(i))}
-                  onClick={() => setRooms(rooms.filter((_, j) => i !== j))}
+                  onClick={() => {
+                    setRooms(rooms.filter((_, j) => i !== j))
+                    focusInput(String(Math.min(i, rooms.length - 2)))
+                  }}
                 >
                   <Trash2 />
                 </Button>
@@ -186,7 +225,10 @@ export default function RentSplitCalculator({
           className={action}
           variant="outline"
           disabled={rooms.length >= 20}
-          onClick={() => setRooms([...rooms, blank])}
+          onClick={() => {
+            setRooms([...rooms, blank])
+            focusInput(String(rooms.length))
+          }}
         >
           <Plus />
           {m.add}
@@ -205,7 +247,7 @@ export default function RentSplitCalculator({
                   {m.total}
                   <bdi dir="ltr">{row.total}</bdi>
                 </div>
-                {rooms[i]!.people > 1 && (
+                {row.showPerPerson && (
                   <div className="flex flex-wrap justify-between gap-2 text-sm text-muted-foreground">
                     {m.each}
                     <bdi dir="ltr">{row.people}</bdi>
@@ -223,11 +265,12 @@ export default function RentSplitCalculator({
             </div>
           )}
         </div>
-        {shares?.some(({ residents }) => residents[0] !== residents.at(-1)) && (
+        {rounded && (
           <p className="text-sm text-muted-foreground">{m.rounding}</p>
         )}
         <ToolCopyButton
           className={action + " justify-self-start"}
+          key={copy}
           value={copy}
           copyLabel={m.copy}
           copiedLabel={m.copied}

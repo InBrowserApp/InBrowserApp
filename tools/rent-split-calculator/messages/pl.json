@@ -17,7 +17,7 @@
   "moneyError": "Wpisz dodatni czynsz z maksymalnie dwoma miejscami po przecinku.",
   "areaError": "Wpisz dodatnią powierzchnię z maksymalnie trzema miejscami po przecinku.",
   "commonError": "Wpisz zero lub dodatnią powierzchnię z maksymalnie trzema miejscami po przecinku.",
-  "rounding": "Udziały mogą różnić się o jeden cent, aby suma zgadzała się z czynszem.",
+  "rounding": "Pozostałe grosze przypadają największym resztom ułamkowym. Przy remisie decyduje kolejność pokoi.",
   "copy": "Kopiuj podział",
   "copied": "Skopiowano",
   "failed": "Nie udało się skopiować"

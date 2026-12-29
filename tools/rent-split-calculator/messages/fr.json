@@ -17,7 +17,7 @@
   "moneyError": "Saisissez un loyer positif avec deux décimales au maximum.",
   "areaError": "Saisissez une surface positive avec trois décimales au maximum.",
   "commonError": "Saisissez zéro ou une surface positive avec trois décimales au maximum.",
-  "rounding": "Les parts individuelles peuvent différer d’un centime pour que le total corresponde au loyer.",
+  "rounding": "Les centimes restants vont aux plus grands restes fractionnaires. En cas d’égalité, l’ordre des chambres prévaut.",
   "copy": "Copier la répartition",
   "copied": "Copié",
   "failed": "Échec de la copie"

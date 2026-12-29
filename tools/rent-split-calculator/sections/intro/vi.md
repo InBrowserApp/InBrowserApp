@@ -2,11 +2,11 @@
 
 Nhập tiền thuê hàng tháng và diện tích mọi người dùng chung như bếp, hành lang và phòng khách. Nếu biết tổng diện tích sàn, hãy trừ diện tích các phòng riêng để tính diện tích chung. Dùng thống nhất mét vuông hoặc feet vuông. Thêm mỗi phòng ngủ một lần và nhập số người ở chung phòng đó.
 
-## Hai người ở chung một phòng trả bao nhiêu
+## Hai người ở chung một phòng trả bao nhiêu?
 
-Mỗi người trả phần diện tích chung bằng nhau cộng với phần phòng ngủ của mình. Ví dụ ba người thuê căn hộ 60 m² với giá 1,800 mỗi tháng. Diện tích chung là 30 m². Một người ở phòng 12 m² và hai người ở chung phòng 18 m².
+Mỗi người trả phần diện tích chung bằng nhau cộng với phần phòng ngủ của mình. Ví dụ ba người thuê căn hộ 60 m² với giá 1800 mỗi tháng. Diện tích chung là 30 m². Một người ở phòng 12 m² và hai người ở chung phòng 18 m².
 
-Mỗi người được tính 10 m² diện tích chung. Người đầu tiên trả **660** cho 22 m². Hai người còn lại mỗi người trả **570** cho 19 m². Tổng tiền phòng của hai người là 1,140. Nếu tiền thuê không chia hết, các phần có số dư thập phân lớn nhất sẽ nhận thêm cent.
+Mỗi người được tính 10 m² diện tích chung. Người đầu tiên trả **660** cho 22 m². Hai người còn lại mỗi người trả **570** cho 19 m². Tổng tiền phòng của hai người là 1140. Nếu tiền thuê không chia hết, các phần có số dư thập phân lớn nhất sẽ nhận thêm cent.
 
 ## Khi nào nên điều chỉnh cách chia
 

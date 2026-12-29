@@ -17,7 +17,7 @@
   "moneyError": "Introduce un alquiler positivo con hasta dos decimales.",
   "areaError": "Introduce una superficie positiva con hasta tres decimales.",
   "commonError": "Introduce cero o una superficie positiva con hasta tres decimales.",
-  "rounding": "Las cuotas individuales pueden variar un céntimo para que el total coincida con el alquiler.",
+  "rounding": "Los céntimos sobrantes se asignan a los mayores restos fraccionarios. En caso de empate, se sigue el orden de las habitaciones.",
   "copy": "Copiar desglose",
   "copied": "Copiado",
   "failed": "No se pudo copiar"

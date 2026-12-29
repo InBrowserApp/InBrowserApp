@@ -33,3 +33,11 @@ it("does not price incomplete or invalid rooms", () => {
     splitRent("15", "0", [{ ...pair[1]!, area: "" }]).shares
   ).toBeUndefined()
 })
+
+it("explains the extra cent even across separate single rooms", () => {
+  const rooms = Array(3).fill(pair[0])
+  const split = splitRent("100", "0", rooms)
+  expect(split.shares?.map((room) => room.total)).toEqual([3334n, 3333n, 3333n])
+  expect(split.rounded).toBe(true)
+  expect(splitRent("99", "0", rooms).rounded).toBe(false)
+})

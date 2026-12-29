@@ -27,5 +27,7 @@ export function splitRent(rent: string, common: string, rooms: Room[]) {
     offset += people
     return { residents, total: residents.reduce((sum, n) => sum + n, 0n) }
   })
-  return { errors, shares, cents }
+  const totalWeight = weights.reduce((a, b) => a + b)
+  const rounded = weights.some((w) => (w * cents) % totalWeight !== 0n)
+  return { errors, shares, cents, rounded }
 }

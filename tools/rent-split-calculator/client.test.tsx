@@ -1,5 +1,11 @@
 import { afterEach, expect, it, vi } from "vitest"
-import { cleanup, fireEvent, render, screen } from "@testing-library/react"
+import {
+  cleanup,
+  fireEvent,
+  render,
+  screen,
+  waitFor,
+} from "@testing-library/react"
 import RentSplitCalculator from "./client"
 import m from "./messages/en.json"
 
@@ -7,7 +13,7 @@ afterEach(() => {
   cleanup()
   vi.unstubAllGlobals()
 })
-it("updates, copies, validates and resets the monthly breakdown", () => {
+it("updates, copies, validates and resets the monthly breakdown", async () => {
   const writeText = vi.fn().mockResolvedValue(undefined)
   vi.stubGlobal("navigator", { clipboard: { writeText } })
   render(<RentSplitCalculator lang="en" messages={m} />)
@@ -18,13 +24,18 @@ it("updates, copies, validates and resets the monthly breakdown", () => {
   change(m.area, "12")
   change(m.area, "")
   click(m.example)
-  expect(screen.getByRole("status").textContent).toContain("570.00 + 570.00")
-  change(m.name, "Garden")
+  expect(screen.getByRole("status").textContent).toContain("570.00 × 2")
+  change(m.name, "=Garden\tView")
   click(m.copy)
-  expect(writeText.mock.calls[0]?.[0]).toContain("Garden\t660.00\t660.00")
+  expect(writeText.mock.calls[0]?.[0]).toContain(
+    "'=Garden View\t660.00\t660.00"
+  )
   change(m.people, "1", 1)
   expect(screen.getByText("810.00")).toBeTruthy()
   click(m.add)
+  await waitFor(() =>
+    expect(document.activeElement).toBe(screen.getAllByLabelText(m.area)[2])
+  )
   expect(screen.getByText(m.empty)).toBeTruthy()
   change(m.area, "0", 2)
   expect(screen.getByText(m.areaError)).toBeTruthy()
@@ -40,4 +51,17 @@ it("updates, copies, validates and resets the monthly breakdown", () => {
   expect(screen.getByText(m.rounding)).toBeTruthy()
   click(m.clear)
   expect(screen.getByText(m.empty)).toBeTruthy()
+})
+
+it("groups equal shares and isolates copied amounts in RTL text", () => {
+  const writeText = vi.fn().mockResolvedValue(undefined)
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<RentSplitCalculator lang="he" messages={m} />)
+  fireEvent.click(screen.getByText(m.example))
+  fireEvent.change(screen.getAllByLabelText(m.people)[1]!, {
+    target: { value: "3" },
+  })
+  fireEvent.change(screen.getByLabelText(m.rent), { target: { value: "100" } })
+  fireEvent.click(screen.getByText(m.copy))
+  expect(writeText.mock.calls[0]?.[0]).toContain("\u206622.50 × 3\u2069")
 })

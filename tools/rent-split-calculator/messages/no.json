@@ -17,7 +17,7 @@
   "moneyError": "Oppgi positiv husleie med høyst to desimaler.",
   "areaError": "Oppgi positivt areal med høyst tre desimaler.",
   "commonError": "Oppgi null eller positivt areal med høyst tre desimaler.",
-  "rounding": "Andeler kan avvike med én cent slik at summen stemmer med husleien.",
+  "rounding": "Ekstra øre går til de største desimalrestene. Ved lik rest gjelder rommenes rekkefølge.",
   "copy": "Kopier fordeling",
   "copied": "Kopiert",
   "failed": "Kopiering mislyktes"

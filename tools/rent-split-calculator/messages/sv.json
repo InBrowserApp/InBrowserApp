@@ -17,7 +17,7 @@
   "moneyError": "Ange positiv hyra med högst två decimaler.",
   "areaError": "Ange positiv yta med högst tre decimaler.",
   "commonError": "Ange noll eller positiv yta med högst tre decimaler.",
-  "rounding": "Andelar kan skilja en cent så att summan stämmer med hyran.",
+  "rounding": "Extra ören går till de största decimalresterna. Vid lika rester gäller rummens ordning.",
   "copy": "Kopiera fördelning",
   "copied": "Kopierat",
   "failed": "Kopieringen misslyckades"

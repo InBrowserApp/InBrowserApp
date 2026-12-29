@@ -17,7 +17,7 @@
   "moneyError": "Masukkan sewa positif hingga dua tempat desimal.",
   "areaError": "Masukkan luas positif hingga tiga tempat desimal.",
   "commonError": "Masukkan nol atau luas positif hingga tiga tempat desimal.",
-  "rounding": "Bagian individu dapat berbeda satu sen agar total sesuai sewa.",
+  "rounding": "Sen tersisa dibagikan berdasarkan sisa pecahan terbesar dahulu. Jika sama, ikuti urutan kamar.",
   "copy": "Salin rincian",
   "copied": "Tersalin",
   "failed": "Gagal menyalin"

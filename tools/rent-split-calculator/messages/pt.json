@@ -17,7 +17,7 @@
   "moneyError": "Insira um aluguel positivo com até duas casas decimais.",
   "areaError": "Insira uma área positiva com até três casas decimais.",
   "commonError": "Insira zero ou uma área positiva com até três casas decimais.",
-  "rounding": "As parcelas individuais podem diferir em um centavo para que o total corresponda ao aluguel.",
+  "rounding": "Os cêntimos restantes são atribuídos aos maiores restos fracionários. Em caso de empate, segue-se a ordem dos quartos.",
   "copy": "Copiar divisão",
   "copied": "Copiado",
   "failed": "Falha ao copiar"

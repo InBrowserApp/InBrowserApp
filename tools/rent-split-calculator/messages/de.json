@@ -17,7 +17,7 @@
   "moneyError": "Gib eine positive Miete mit höchstens zwei Nachkommastellen ein.",
   "areaError": "Gib eine positive Fläche mit höchstens drei Nachkommastellen ein.",
   "commonError": "Gib null oder eine positive Fläche mit höchstens drei Nachkommastellen ein.",
-  "rounding": "Einzelne Anteile können um einen Cent abweichen, damit die Summe der Miete entspricht.",
+  "rounding": "Zusätzliche Cent gehen an die größten Nachkommareste. Bei Gleichstand gilt die Zimmerreihenfolge.",
   "copy": "Aufteilung kopieren",
   "copied": "Kopiert",
   "failed": "Kopieren fehlgeschlagen"
