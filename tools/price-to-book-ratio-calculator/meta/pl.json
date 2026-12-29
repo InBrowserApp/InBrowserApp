@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator wskaźnika cena/wartość księgowa",
+  "description": "Oblicz wskaźnik C/WK oraz premię lub dyskonto wobec wartości księgowej na podstawie wartości na akcję albo kapitału przypisanego akcjonariuszom i liczby akcji."
+}

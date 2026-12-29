@@ -5738,6 +5738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prettier-code-formatter",
   },
   {
+    category: "finance",
+    name: "Kalkulator wskaźnika cena/wartość księgowa",
+    slug: "price-to-book-ratio-calculator",
+  },
+  {
     category: "math",
     name: "Kalkulator rozkładu na czynniki pierwsze",
     slug: "prime-factorization-calculator",

@@ -1492,6 +1492,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "pregnancy-due-date-calculator": () =>
     import("@tool/pregnancy-due-date-calculator/page"),
   "prettier-code-formatter": () => import("@tool/prettier-code-formatter/page"),
+  "price-to-book-ratio-calculator": () =>
+    import("@tool/price-to-book-ratio-calculator/page"),
   "prime-factorization-calculator": () =>
     import("@tool/prime-factorization-calculator/page"),
   "print-size-calculator": () => import("@tool/print-size-calculator/page"),

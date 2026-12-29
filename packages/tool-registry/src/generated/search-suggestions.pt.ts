@@ -5738,6 +5738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prettier-code-formatter",
   },
   {
+    category: "finance",
+    name: "Calculadora de preço sobre valor contábil",
+    slug: "price-to-book-ratio-calculator",
+  },
+  {
     category: "math",
     name: "Calculadora de fatoração em números primos",
     slug: "prime-factorization-calculator",

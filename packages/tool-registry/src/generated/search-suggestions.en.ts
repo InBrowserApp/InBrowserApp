@@ -5738,6 +5738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prettier-code-formatter",
   },
   {
+    category: "finance",
+    name: "Price-to-Book Ratio Calculator",
+    slug: "price-to-book-ratio-calculator",
+  },
+  {
     category: "math",
     name: "Prime Factorization Calculator",
     slug: "prime-factorization-calculator",

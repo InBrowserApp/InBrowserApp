@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore prezzo/valore contabile",
+  "description": "Calcola il rapporto P/B e il premio o lo sconto sul valore contabile. Usa il valore contabile per azione oppure inserisci il patrimonio degli azionisti ordinari e le azioni in circolazione dal bilancio."
+}

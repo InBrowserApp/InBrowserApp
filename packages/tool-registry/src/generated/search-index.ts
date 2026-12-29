@@ -149649,6 +149649,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "price-to-book-ratio-calculator",
+    category: "finance",
+    icon: "landmark",
+    tags: [
+      "P/B ratio",
+      "PB ratio",
+      "price to book value",
+      "book value per share",
+      "BVPS",
+      "common equity",
+      "market to book ratio",
+      "stock valuation",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة نسبة السعر إلى القيمة الدفترية",
+        description:
+          "احسب نسبة السعر إلى القيمة الدفترية والعلاوة أو الخصم عن القيمة الدفترية باستخدام القيمة للسهم أو حقوق المساهمين العاديين وعدد الأسهم القائمة.",
+      },
+      de: {
+        name: "Kurs-Buchwert-Verhältnis berechnen",
+        description:
+          "Berechne das KBV und den Auf- oder Abschlag auf den Buchwert. Verwende den Buchwert je Aktie oder das Eigenkapital der Stammaktionäre und die ausstehenden Aktien aus der Bilanz.",
+      },
+      en: {
+        name: "Price-to-Book Ratio Calculator",
+        description:
+          "Calculate the P/B ratio and premium or discount to book value. Use book value per share or enter common equity and shares outstanding from a balance sheet.",
+      },
+      es: {
+        name: "Calculadora de precio sobre valor contable",
+        description:
+          "Calcula la relación precio/valor contable y la prima o el descuento. Usa el valor contable por acción o introduce el patrimonio atribuible a accionistas ordinarios y las acciones en circulación del balance.",
+      },
+      fr: {
+        name: "Calculateur du ratio cours/valeur comptable",
+        description:
+          "Calculez le ratio cours/valeur comptable et la prime ou la décote par rapport à la valeur comptable. Utilisez la valeur comptable par action ou les capitaux propres ordinaires et les actions en circulation du bilan.",
+      },
+      he: {
+        name: "מחשבון מכפיל הון",
+        description:
+          "חישוב מכפיל ההון והפרמיה או ההנחה ביחס לערך בספרים, לפי ערך למניה או הון המיוחס לבעלי מניות רגילות ומספר המניות שבמחזור.",
+      },
+      hi: {
+        name: "प्राइस-टू-बुक अनुपात कैलकुलेटर",
+        description:
+          "बुक वैल्यू प्रति शेयर या सामान्य शेयरधारकों की इक्विटी और बकाया शेयरों से P/B तथा बुक वैल्यू पर प्रीमियम या छूट निकालें।",
+      },
+      id: {
+        name: "Kalkulator Rasio Harga terhadap Nilai Buku",
+        description:
+          "Hitung rasio P/B dan premi atau diskon terhadap nilai buku. Masukkan nilai buku per saham atau ekuitas pemegang saham biasa dan jumlah saham beredar.",
+      },
+      it: {
+        name: "Calcolatore prezzo/valore contabile",
+        description:
+          "Calcola il rapporto P/B e il premio o lo sconto sul valore contabile. Usa il valore contabile per azione oppure inserisci il patrimonio degli azionisti ordinari e le azioni in circolazione dal bilancio.",
+      },
+      ja: {
+        name: "PBR（株価純資産倍率）計算機",
+        description:
+          "PBRと簿価に対するプレミアム・ディスカウントを計算します。1株当たり純資産、または普通株主に帰属する資本と発行済株式数を入力します。",
+      },
+      ko: {
+        name: "주가순자산비율(PBR) 계산기",
+        description:
+          "PBR과 장부가치 대비 할증률 또는 할인율을 계산합니다. 주당순자산이나 보통주주 지분과 유통 보통주 수를 입력하세요.",
+      },
+      ms: {
+        name: "Kalkulator Nisbah Harga kepada Nilai Buku",
+        description:
+          "Kira nisbah P/B dan premium atau diskaun kepada nilai buku. Masukkan nilai buku sesaham atau ekuiti pemegang saham biasa dan jumlah saham beredar.",
+      },
+      nl: {
+        name: "Koers-boekwaardeverhouding berekenen",
+        description:
+          "Bereken de koers-boekwaardeverhouding en de premie of korting op de boekwaarde. Gebruik de boekwaarde per aandeel of voer het eigen vermogen voor gewone aandeelhouders en de uitstaande aandelen uit de balans in.",
+      },
+      no: {
+        name: "Kalkulator for pris/bokført verdi",
+        description:
+          "Beregn P/B og premie eller rabatt mot bokført verdi. Bruk bokført verdi per aksje eller oppgi egenkapital for ordinære aksjonærer og utestående aksjer fra balansen.",
+      },
+      pl: {
+        name: "Kalkulator wskaźnika cena/wartość księgowa",
+        description:
+          "Oblicz wskaźnik C/WK oraz premię lub dyskonto wobec wartości księgowej na podstawie wartości na akcję albo kapitału przypisanego akcjonariuszom i liczby akcji.",
+      },
+      pt: {
+        name: "Calculadora de preço sobre valor contábil",
+        description:
+          "Calcule o índice P/VP e o prêmio ou desconto sobre o valor patrimonial. Use o valor patrimonial por ação ou informe o patrimônio dos acionistas ordinários e as ações em circulação do balanço.",
+      },
+      ru: {
+        name: "Калькулятор коэффициента P/B",
+        description:
+          "Рассчитайте P/B и премию или дисконт к балансовой стоимости по стоимости на акцию либо по капиталу обыкновенных акционеров и числу акций в обращении.",
+      },
+      sv: {
+        name: "Kalkylator för pris/eget kapital",
+        description:
+          "Beräkna P/B och premien eller rabatten mot bokfört värde. Använd bokfört värde per aktie eller ange eget kapital för stamaktieägare och utestående aktier från balansräkningen.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราส่วนราคาต่อมูลค่าทางบัญชี",
+        description:
+          "คำนวณ P/B และส่วนเพิ่มหรือส่วนลดจากมูลค่าทางบัญชี กรอกมูลค่าทางบัญชีต่อหุ้น หรือส่วนของผู้ถือหุ้นสามัญและจำนวนหุ้นสามัญที่จำหน่ายได้แล้ว",
+      },
+      tr: {
+        name: "Piyasa Değeri / Defter Değeri Oranı Hesaplama",
+        description:
+          "Hisse başına defter değeriyle veya adi hissedarlara ait özkaynak ve dolaşımdaki hisse sayısıyla PD/DD oranını ve defter değerine göre prim ya da iskontoyu hesaplayın.",
+      },
+      vi: {
+        name: "Công cụ tính P/B",
+        description:
+          "Tính P/B và mức cao hơn hoặc thấp hơn giá trị sổ sách. Nhập giá trị sổ sách mỗi cổ phiếu hoặc vốn cổ đông phổ thông và số cổ phiếu đang lưu hành.",
+      },
+      "zh-CN": {
+        name: "市净率计算器",
+        description:
+          "根据股价和每股净资产计算市净率（P/B）及溢价率或折价率。也可输入资产负债表中的普通股股东权益和期末股数，推算每股净资产。",
+      },
+      "zh-TW": {
+        name: "股價淨值比計算機",
+        description:
+          "輸入股價與每股淨值，計算股價淨值比（P/B）及溢價或折價幅度。也可用普通股股東權益和期末流通在外股數算出每股淨值。",
+      },
+    },
+  },
+  {
     slug: "prime-factorization-calculator",
     category: "math",
     icon: "network",

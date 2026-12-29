@@ -5738,6 +5738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prettier-code-formatter",
   },
   {
+    category: "finance",
+    name: "Piyasa Değeri / Defter Değeri Oranı Hesaplama",
+    slug: "price-to-book-ratio-calculator",
+  },
+  {
     category: "math",
     name: "Asal Çarpanlara Ayırma Hesaplayıcı",
     slug: "prime-factorization-calculator",

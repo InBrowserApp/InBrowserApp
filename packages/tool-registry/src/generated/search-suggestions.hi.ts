@@ -5738,6 +5738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prettier-code-formatter",
   },
   {
+    category: "finance",
+    name: "प्राइस-टू-बुक अनुपात कैलकुलेटर",
+    slug: "price-to-book-ratio-calculator",
+  },
+  {
     category: "math",
     name: "अभाज्य गुणनखंड कैलकुलेटर",
     slug: "prime-factorization-calculator",

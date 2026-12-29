@@ -1,0 +1,119 @@
+import { cleanup, fireEvent, render, screen } from "@testing-library/react"
+import { afterEach, expect, test, vi } from "vitest"
+import Client from "./client"
+import { blank, calculate, examples } from "./core/book"
+import m from "./messages/en.json"
+
+afterEach(() => {
+  cleanup()
+  vi.restoreAllMocks()
+})
+function run(price: string, book: string, lang = "en") {
+  return calculate({ ...blank, price, book }, "share", lang)
+}
+test("matches both approaches and labels the absolute premium or discount", () => {
+  expect(calculate(examples.total, "total", "en").result).toEqual(
+    run("30", "20").result
+  )
+  expect(run("30", "20").result).toEqual({
+    ratio: "1.5×",
+    book: "20",
+    kind: "premium",
+    difference: "50%",
+  })
+  expect(run("15", "20").result).toEqual({
+    ratio: "0.75×",
+    book: "20",
+    kind: "discount",
+    difference: "25%",
+  })
+  expect(run("2,5", "２", "de").result?.ratio).toBe("1,25×")
+})
+test("preserves parity and small differences before rounding", () => {
+  expect(run("20", "20").result).toMatchObject({
+    ratio: "1×",
+    kind: "difference",
+    difference: "0%",
+  })
+  expect(run("99999", "100000").result).toMatchObject({
+    ratio: "<1×",
+    kind: "discount",
+    difference: "0.001%",
+  })
+  expect(run("100001", "100000").result).toMatchObject({
+    ratio: ">1×",
+    kind: "premium",
+    difference: "0.001%",
+  })
+  expect(run("1", "1000000").result).toMatchObject({
+    ratio: "0.000001×",
+    difference: "<100%",
+  })
+  expect(
+    calculate(
+      {
+        ...examples.total,
+        price: "3.33333333333333",
+        equity: "10",
+        shares: "3",
+      },
+      "total",
+      "en"
+    ).result?.kind
+  ).toBe("discount")
+})
+test("distinguishes undefined multiples from negative common equity", () => {
+  expect(run("2", "0").result).toEqual({ book: "0", note: "zero" })
+  expect(
+    calculate({ ...examples.total, equity: "−10" }, "total", "en").result
+  ).toEqual({ book: "-2", note: "negative" })
+})
+test("rejects malformed inputs and nonpositive prices or counts", () => {
+  expect(
+    calculate({ ...examples.total, price: "-1", shares: "0" }, "total", "en")
+  ).toEqual({ errors: { price: "positive", shares: "positive" } })
+  for (const book of ["1e5", "1,000", "9".repeat(16), "1".repeat(49)])
+    expect(run("30", book).errors.book).toBe("invalid")
+  expect(run("", "5").result).toBeUndefined()
+  expect(run("30", "").result).toBeUndefined()
+  expect(
+    calculate({ ...examples.total, shares: "" }, "total", "en").result
+  ).toBeUndefined()
+})
+test("keeps independent drafts, copies valid amounts and clears stale results", async () => {
+  const copy = vi.spyOn(navigator.clipboard, "writeText").mockResolvedValue()
+  render(<Client lang="en" messages={m} />)
+  const click = (name: string) =>
+    fireEvent.click(screen.getByRole("button", { name }))
+  const edit = (label: string, value: string) =>
+    fireEvent.change(screen.getByLabelText(label), { target: { value } })
+  click(m.example)
+  edit(m.price, "15")
+  screen.getByText("25%")
+  click(m.total)
+  screen.getByText(m.empty)
+  click(m.example)
+  click(m.copy)
+  await screen.findByText(m.copied)
+  expect(copy.mock.calls[0]![0]).toContain("1.5×")
+  edit(m.shares, "0")
+  screen.getByText(m.positive)
+  expect(screen.queryByText("1.5×")).toBeNull()
+  click(m.clear)
+  expect(document.activeElement).toBe(screen.getByLabelText(m.price))
+  click(m.share)
+  screen.getByText("25%")
+  edit(m.book, "-5")
+  screen.getByText(m.negative)
+  click(m.copy)
+  await screen.findByText(m.copied)
+  expect(copy.mock.calls[1]![0]).not.toContain("×")
+})
+test("isolates copied amounts in right-to-left text", async () => {
+  const copy = vi.spyOn(navigator.clipboard, "writeText").mockResolvedValue()
+  render(<Client lang="he" messages={m} />)
+  for (const name of [m.example, m.copy])
+    fireEvent.click(screen.getByRole("button", { name }))
+  await screen.findByText(m.copied)
+  expect(copy.mock.calls[0]![0]).toContain("\u20661.5×\u2069")
+})

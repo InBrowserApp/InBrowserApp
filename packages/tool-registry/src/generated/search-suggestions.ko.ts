@@ -5738,6 +5738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prettier-code-formatter",
   },
   {
+    category: "finance",
+    name: "주가순자산비율(PBR) 계산기",
+    slug: "price-to-book-ratio-calculator",
+  },
+  {
     category: "math",
     name: "소인수분해 계산기",
     slug: "prime-factorization-calculator",

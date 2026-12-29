@@ -5738,6 +5738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prettier-code-formatter",
   },
   {
+    category: "finance",
+    name: "เครื่องคำนวณอัตราส่วนราคาต่อมูลค่าทางบัญชี",
+    slug: "price-to-book-ratio-calculator",
+  },
+  {
     category: "math",
     name: "เครื่องคำนวณแยกตัวประกอบเฉพาะ",
     slug: "prime-factorization-calculator",

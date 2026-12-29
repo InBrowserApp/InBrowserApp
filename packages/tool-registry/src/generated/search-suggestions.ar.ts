@@ -5738,6 +5738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prettier-code-formatter",
   },
   {
+    category: "finance",
+    name: "حاسبة نسبة السعر إلى القيمة الدفترية",
+    slug: "price-to-book-ratio-calculator",
+  },
+  {
     category: "math",
     name: "حاسبة التحليل إلى العوامل الأولية",
     slug: "prime-factorization-calculator",

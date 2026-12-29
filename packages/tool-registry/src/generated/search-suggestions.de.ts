@@ -5738,6 +5738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prettier-code-formatter",
   },
   {
+    category: "finance",
+    name: "Kurs-Buchwert-Verhältnis berechnen",
+    slug: "price-to-book-ratio-calculator",
+  },
+  {
     category: "math",
     name: "Rechner für die Primfaktorzerlegung",
     slug: "prime-factorization-calculator",

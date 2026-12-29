@@ -5738,6 +5738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "prettier-code-formatter",
   },
   {
+    category: "finance",
+    name: "Kalkulator Nisbah Harga kepada Nilai Buku",
+    slug: "price-to-book-ratio-calculator",
+  },
+  {
     category: "math",
     name: "Kalkulator Pemfaktoran Perdana",
     slug: "prime-factorization-calculator",
