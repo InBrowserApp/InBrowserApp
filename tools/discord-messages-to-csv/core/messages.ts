@@ -35,6 +35,8 @@ function message(value: unknown, channel: string) {
 // Count top-level separators before allocating a lossless number or object
 // for every item. The parser still validates the complete JSON below.
 function exceedsLimit(text: string, remaining: number) {
+  // Each additional item needs at least a comma and one character.
+  if (text.length <= 2 * remaining) return false
   let depth = 0
   let quoted = false
   for (let i = 0; i < text.length; i++) {

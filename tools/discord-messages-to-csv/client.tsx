@@ -51,6 +51,11 @@ export default function DiscordMessagesToCsv({
   const data = result && "preview" in result ? result : undefined
   const headers = [m.time, m.content, m.attachments]
   const num = new Intl.NumberFormat(lang).format
+  const omitted = result && "skipped" in result && result.skipped > 0 && (
+    <span className="block">
+      {m.skipped} <bdi>{num(result.skipped)}</bdi>
+    </span>
+  )
   return (
     <div className="grid min-w-0 grid-cols-1 gap-4">
       <FileDropPicker
@@ -72,20 +77,12 @@ export default function DiscordMessagesToCsv({
                 <h2 className="font-semibold">
                   {m.total} <bdi>{num(data.total)}</bdi>
                 </h2>
-                {data.skipped > 0 && (
-                  <span>
-                    {m.skipped} <bdi>{num(data.skipped)}</bdi>
-                  </span>
-                )}
+                {omitted}
               </div>
             ) : result && "error" in result ? (
               <p role="alert" className="text-destructive">
                 {m[result.error]}
-                {result.error === "empty" && result.skipped > 0 && (
-                  <span className="block">
-                    {m.skipped} <bdi>{num(result.skipped)}</bdi>
-                  </span>
-                )}
+                {omitted}
               </p>
             ) : (
               <p role="status">{m.busy}</p>
