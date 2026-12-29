@@ -5843,6 +5843,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-medication-tracker",
   },
   {
+    category: "document",
+    name: "แบบบันทึกระยะทางรถยนต์สำหรับพิมพ์",
+    slug: "printable-mileage-log",
+  },
+  {
     category: "time",
     name: "ปฏิทินรายเดือนสำหรับพิมพ์",
     slug: "printable-monthly-calendar",

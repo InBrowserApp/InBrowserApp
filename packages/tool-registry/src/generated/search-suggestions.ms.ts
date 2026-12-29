@@ -5843,6 +5843,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-medication-tracker",
   },
   {
+    category: "document",
+    name: "Buku Log Perjalanan Kenderaan untuk Dicetak",
+    slug: "printable-mileage-log",
+  },
+  {
     category: "time",
     name: "Kalendar Bulanan Boleh Cetak",
     slug: "printable-monthly-calendar",

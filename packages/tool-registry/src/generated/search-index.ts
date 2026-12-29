@@ -152427,6 +152427,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "printable-mileage-log",
+    category: "document",
+    secondaryCategories: ["pdf"],
+    icon: "car",
+    tags: [
+      "printable mileage log",
+      "mileage log template",
+      "vehicle logbook",
+      "business mileage tracker",
+      "trip log",
+      "odometer readings",
+      "mileage record sheet",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "سجل المسافات المقطوعة للطباعة",
+        description:
+          "اطبع سجلًا فارغًا للمسافات على ورق A4 أو US Letter أو احفظه بصيغة PDF. دوّن مسار كل رحلة وغرضها وقراءتي عداد المسافة والمسافة بالأميال أو الكيلومترات.",
+      },
+      de: {
+        name: "Fahrtenbuch zum Ausdrucken",
+        description:
+          "Drucke eine leere Fahrtenbuchvorlage auf A4 oder US Letter oder speichere sie als PDF. Trage Strecke, Fahrtzweck, Zählerstände und Entfernung in Kilometern oder Meilen ein.",
+      },
+      en: {
+        name: "Printable Mileage Log",
+        description:
+          "Print a blank mileage log or save it as a PDF. Record 12 trips with dates, routes, purposes and odometer readings in miles or kilometers on A4 or US Letter.",
+      },
+      es: {
+        name: "Registro de kilometraje para imprimir",
+        description:
+          "Imprime una plantilla de kilometraje en A4 o Carta o guárdala en PDF. Anota la ruta, el motivo, las lecturas del odómetro y la distancia en kilómetros o millas.",
+      },
+      fr: {
+        name: "Carnet de kilométrage à imprimer",
+        description:
+          "Imprimez un carnet vierge au format A4 ou US Letter ou enregistrez-le en PDF. Notez le trajet, le motif, les relevés du compteur et la distance en kilomètres ou en miles.",
+      },
+      he: {
+        name: "יומן נסיעות להדפסה",
+        description:
+          "הדפיסו יומן נסיעות ריק בגודל A4 או US Letter או שמרו קובץ PDF. רשמו מסלול, מטרת נסיעה, קריאות מד המרחק ומרחק בקילומטרים או במיילים.",
+      },
+      hi: {
+        name: "प्रिंट करने योग्य वाहन लॉग बुक",
+        description:
+          "A4 या US Letter पर खाली वाहन लॉग बुक प्रिंट करें या PDF सहेजें। हर यात्रा का रास्ता, उद्देश्य, ओडोमीटर रीडिंग और दूरी किलोमीटर या मील में लिखें।",
+      },
+      id: {
+        name: "Lembar Catatan Perjalanan Kendaraan Siap Cetak",
+        description:
+          "Cetak lembar kosong ukuran A4 atau US Letter atau simpan sebagai PDF. Catat rute, tujuan perjalanan, angka odometer, dan jarak dalam kilometer atau mil.",
+      },
+      it: {
+        name: "Registro chilometrico da stampare",
+        description:
+          "Stampa un registro chilometrico vuoto in A4 o US Letter oppure salvalo in PDF. Annota percorso, motivo, letture del contachilometri e distanza in chilometri o miglia.",
+      },
+      ja: {
+        name: "印刷用の走行距離記録表",
+        description:
+          "A4またはレターサイズで空欄の走行距離記録表を印刷したり、PDFで保存したりできます。経路、運転目的、出発時と到着時の積算距離計の値、走行距離をキロメートルまたはマイルで記録できます。",
+      },
+      ko: {
+        name: "인쇄용 차량 운행일지",
+        description:
+          "빈 차량 운행일지를 A4 또는 미국 레터 용지에 인쇄하거나 PDF로 저장하세요. 운행 경로와 목적, 출발·도착 시 주행거리계 수치, 주행거리를 킬로미터나 마일 단위로 기록할 수 있습니다.",
+      },
+      ms: {
+        name: "Buku Log Perjalanan Kenderaan untuk Dicetak",
+        description:
+          "Cetak borang log perjalanan kosong pada kertas A4 atau US Letter atau simpan sebagai PDF. Catat laluan, tujuan, bacaan odometer dan jarak dalam kilometer atau batu.",
+      },
+      nl: {
+        name: "Rittenregistratie om af te drukken",
+        description:
+          "Druk een lege rittenregistratie af op A4 of US Letter of sla deze op als pdf. Noteer per rit de route, het doel, de tellerstanden en de afstand in kilometers of mijlen.",
+      },
+      no: {
+        name: "Kjørebok til utskrift",
+        description:
+          "Skriv ut en tom kjørebok på A4 eller US Letter, eller lagre den som PDF. Før opp rute, formål, kilometerstand ved start og slutt og avstand i kilometer eller miles.",
+      },
+      pl: {
+        name: "Ewidencja przebiegu pojazdu do druku",
+        description:
+          "Wydrukuj pustą ewidencję przebiegu pojazdu na A4 lub US Letter albo zapisz PDF. Wpisuj trasę, cel, stany licznika i dystans w kilometrach lub milach.",
+      },
+      pt: {
+        name: "Controle de quilometragem para imprimir",
+        description:
+          "Imprima uma ficha em branco em A4 ou Carta ou salve em PDF. Registre o trajeto, o motivo, as leituras do hodômetro e a distância em quilômetros ou milhas.",
+      },
+      ru: {
+        name: "Журнал учёта пробега для печати",
+        description:
+          "Распечатайте пустой журнал пробега на листе A4 или US Letter или сохраните в PDF. Записывайте маршрут, цель поездки, показания одометра и расстояние в километрах или милях.",
+      },
+      sv: {
+        name: "Körjournal för utskrift",
+        description:
+          "Skriv ut en tom körjournal på A4 eller US Letter eller spara som PDF. Fyll i resväg, syfte, mätarställning vid start och slut samt körsträcka i kilometer eller miles.",
+      },
+      th: {
+        name: "แบบบันทึกระยะทางรถยนต์สำหรับพิมพ์",
+        description:
+          "พิมพ์แบบบันทึกระยะทางเปล่าบนกระดาษ A4 หรือ US Letter หรือบันทึกเป็น PDF จดเส้นทาง จุดประสงค์ เลขไมล์ต้นทางและปลายทาง และระยะทางเป็นกิโลเมตรหรือไมล์",
+      },
+      tr: {
+        name: "Yazdırılabilir Araç Kilometre Takip Formu",
+        description:
+          "Boş araç kilometre takip formunu A4 veya US Letter boyutunda yazdırın ya da PDF olarak kaydedin. Güzergâhı, amacı, sayaç değerlerini ve mesafeyi kilometre veya mil olarak kaydedin.",
+      },
+      vi: {
+        name: "Mẫu nhật ký hành trình xe để in",
+        description:
+          "In mẫu nhật ký hành trình trống trên giấy A4 hoặc US Letter hay lưu dưới dạng PDF. Ghi lộ trình, mục đích, số công tơ mét đầu và cuối chuyến, quãng đường theo km hoặc dặm.",
+      },
+      "zh-CN": {
+        name: "可打印的车辆行驶里程记录表",
+        description:
+          "打印 A4 或美式信纸尺寸的空白车辆行驶里程记录表，或保存为 PDF。逐次记录起止地点、用车事由、出发和到达时的里程表读数，以及按公里或英里计算的行驶里程。",
+      },
+      "zh-TW": {
+        name: "可列印的行車里程紀錄表",
+        description:
+          "列印 A4 或美式信紙尺寸的空白行車里程紀錄表，或儲存為 PDF。逐趟記錄起訖地點、用車事由、出發及抵達時的里程表讀數，以及以公里或英里計算的行駛里程。",
+      },
+    },
+  },
+  {
     slug: "printable-monthly-calendar",
     category: "time",
     secondaryCategories: ["pdf"],

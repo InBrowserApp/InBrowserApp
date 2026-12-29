@@ -5843,6 +5843,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-medication-tracker",
   },
   {
+    category: "document",
+    name: "Registro de kilometraje para imprimir",
+    slug: "printable-mileage-log",
+  },
+  {
     category: "time",
     name: "Calendario mensual para imprimir",
     slug: "printable-monthly-calendar",

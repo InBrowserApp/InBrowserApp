@@ -5843,6 +5843,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-medication-tracker",
   },
   {
+    category: "document",
+    name: "인쇄용 차량 운행일지",
+    slug: "printable-mileage-log",
+  },
+  {
     category: "time",
     name: "인쇄용 월간 달력",
     slug: "printable-monthly-calendar",

@@ -1524,6 +1524,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/printable-hundreds-chart/page"),
   "printable-medication-tracker": () =>
     import("@tool/printable-medication-tracker/page"),
+  "printable-mileage-log": () => import("@tool/printable-mileage-log/page"),
   "printable-monthly-calendar": () =>
     import("@tool/printable-monthly-calendar/page"),
   "printable-name-tag-maker": () =>

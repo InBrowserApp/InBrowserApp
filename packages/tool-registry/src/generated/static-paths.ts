@@ -107458,6 +107458,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "printable-mileage-log",
+    language: "ar",
+  },
+  {
+    slug: "printable-mileage-log",
+    language: "de",
+  },
+  {
+    slug: "printable-mileage-log",
+    language: "en",
+  },
+  {
+    slug: "printable-mileage-log",
+    language: "es",
+  },
+  {
+    slug: "printable-mileage-log",
+    language: "fr",
+  },
+  {
+    slug: "printable-mileage-log",
+    language: "he",
+  },
+  {
+    slug: "printable-mileage-log",
+    language: "hi",
+  },
+  {
+    slug: "printable-mileage-log",
+    language: "id",
+  },
+  {
+    slug: "printable-mileage-log",
+    language: "it",
+  },
+  {
+    slug: "printable-mileage-log",
+    language: "ja",
+  },
+  {
+    slug: "printable-mileage-log",
+    language: "ko",
+  },
+  {
+    slug: "printable-mileage-log",
+    language: "ms",
+  },
+  {
+    slug: "printable-mileage-log",
+    language: "nl",
+  },
+  {
+    slug: "printable-mileage-log",
+    language: "no",
+  },
+  {
+    slug: "printable-mileage-log",
+    language: "pl",
+  },
+  {
+    slug: "printable-mileage-log",
+    language: "pt",
+  },
+  {
+    slug: "printable-mileage-log",
+    language: "ru",
+  },
+  {
+    slug: "printable-mileage-log",
+    language: "sv",
+  },
+  {
+    slug: "printable-mileage-log",
+    language: "th",
+  },
+  {
+    slug: "printable-mileage-log",
+    language: "tr",
+  },
+  {
+    slug: "printable-mileage-log",
+    language: "vi",
+  },
+  {
+    slug: "printable-mileage-log",
+    language: "zh-CN",
+  },
+  {
+    slug: "printable-mileage-log",
+    language: "zh-TW",
+  },
+  {
     slug: "printable-monthly-calendar",
     language: "ar",
   },

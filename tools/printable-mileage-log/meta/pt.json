@@ -1,0 +1,4 @@
+{
+  "name": "Controle de quilometragem para imprimir",
+  "description": "Imprima uma ficha em branco em A4 ou Carta ou salve em PDF. Registre o trajeto, o motivo, as leituras do hodômetro e a distância em quilômetros ou milhas."
+}
