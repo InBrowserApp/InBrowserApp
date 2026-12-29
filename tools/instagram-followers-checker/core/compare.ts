@@ -5,7 +5,7 @@ export type Group = (typeof groups)[number]
 export type Report = Record<Group, string[]>
 export type Result = Report | "invalid" | "large" | "missing"
 const maxBytes = 64 * 1024 * 1024
-const listFile = /^(followers|following)(?:_([1-9]\d*))?\.json$/i
+const listFile = /^(followers|following)(?:_(\d+))?\.json$/i
 
 function username(record: unknown) {
   if (!record || typeof record !== "object") return
@@ -29,7 +29,7 @@ async function compare(files: Source[]): Promise<Result> {
   const decoder = new TextDecoder("utf-8", { fatal: true })
   for (const file of files) {
     const match = listFile.exec(file.name)
-    if (!match) return "invalid"
+    if (!match || match[2]?.startsWith("0")) return "invalid"
     const isFollowing = match[1]!.toLowerCase() === "following"
     if (isFollowing) {
       if (hasFollowing || match[2]) return "invalid"

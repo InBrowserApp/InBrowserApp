@@ -88,6 +88,20 @@ it("ignores unrelated ZIP data and rejects mixed directories", async () => {
     await analyze([await zip([followers, file("other/following.json", [])])])
   ).toBe("invalid")
 })
+it("does not silently skip malformed part numbers in ZIP files", async () => {
+  for (const name of [
+    "followers_0.json",
+    "followers_01.json",
+    "following_01.json",
+  ]) {
+    const archive = await zip([
+      followers,
+      following,
+      file(name, [{ title: "Lee" }]),
+    ])
+    expect(await analyze([archive])).toBe("invalid")
+  }
+})
 it("checks both declared and actual sizes and bounds record count", async () => {
   const huge = file("followers.json", [])
   Object.defineProperty(huge, "size", { value: 64 * 1024 * 1024 + 1 })
