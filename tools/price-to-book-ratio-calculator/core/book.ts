@@ -9,7 +9,8 @@ export const examples = {
 }
 export type Mode = keyof typeof examples
 export type Field = keyof typeof blank
-const D = Decimal.clone({ precision: 64 })
+// Allow three 48-character inputs to span opposite scales, plus guard digits for division.
+const D = Decimal.clone({ precision: 192 })
 
 export function calculate(input: typeof blank, mode: Mode, lang: string) {
   const errors: Partial<Record<Field, "invalid" | "positive">> = {}

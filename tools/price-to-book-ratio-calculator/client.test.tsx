@@ -87,6 +87,18 @@ test("preserves parity and small differences before rounding", () => {
     ).result?.kind
   ).toBe("discount")
 })
+test("preserves the book value deduction across widely different scales", () => {
+  const amount = "1" + "0".repeat(22)
+  const equity = "0." + "0".repeat(21) + "1"
+  const { result } = calculate(
+    { ...blank, price: amount, shares: amount, equity },
+    "total",
+    "en"
+  )
+  expect(result?.difference?.replaceAll(",", "")).toBe(
+    (10n ** 68n - 100n).toString() + "%"
+  )
+})
 test("distinguishes a doubled price from nearby premiums", () => {
   expect(run("19.9999", "10").result?.difference).toBe("<100%")
   expect(run("20", "10").result?.difference).toBe("100%")
