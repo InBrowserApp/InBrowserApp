@@ -36,7 +36,7 @@ async function openExport(file: File, order: DateOrder, maxBytes = Infinity) {
     // iPhone filename or Android export name before inspecting other text.
     const expected = stripSuffix(file.name, ".zip").toLowerCase() + ".txt"
     const named = entries.filter(({ path }) =>
-      /^(?:_chat|WhatsApp Chat with .+)\.txt$/iu.test(safeDownloadName(path))
+      /^_chat\.txt$|whatsapp/iu.test(safeDownloadName(path))
     )
     const matches = entries.filter(
       ({ path }) => safeDownloadName(path).toLowerCase() === expected

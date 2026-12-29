@@ -97,13 +97,16 @@ describe("openExport", () => {
     )
   })
 
-  it("does not guess between two localized transcripts in a renamed ZIP", async () => {
-    const file = await zip({
-      "Chat de WhatsApp con Ana.txt": transcript,
-      "Chat de WhatsApp con María.txt": transcript + " María",
-    })
-    await expect(openExport(file, "dayFirst")).rejects.toThrow(/multiple/i)
-  })
+  it.each(["Chat de WhatsApp con María.txt", "WhatsApp Chat with Bob.txt"])(
+    "does not guess between a Spanish export and %s in a renamed ZIP",
+    async (path) => {
+      const file = await zip({
+        "Chat de WhatsApp con Ana.txt": transcript,
+        [path]: transcript + " more",
+      })
+      await expect(openExport(file, "dayFirst")).rejects.toThrow(/multiple/i)
+    }
+  )
 
   it("rejects duplicate matching filenames in different folders", async () => {
     const file = await zip({
