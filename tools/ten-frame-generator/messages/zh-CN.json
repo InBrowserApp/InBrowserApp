@@ -4,6 +4,8 @@
   "double": "双十格框",
   "content": "打印内容",
   "blank": "空白框",
+  "blankSinglePage": "三个空白十格框",
+  "blankDoublePage": "两组空白双十格框",
   "one": "单张大卡",
   "set": "整套卡片",
   "number": "数字",

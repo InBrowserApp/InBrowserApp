@@ -4,6 +4,8 @@
   "double": "Hai khung mười ô",
   "content": "Nội dung in",
   "blank": "Khung trống",
+  "blankSinglePage": "Ba khung mười ô trống",
+  "blankDoublePage": "Hai cặp khung mười ô trống",
   "one": "Một thẻ lớn",
   "set": "Bộ đầy đủ",
   "number": "Số",

@@ -4,6 +4,8 @@
   "double": "Dois quadros",
   "content": "Imprimir",
   "blank": "Quadros vazios",
+  "blankSinglePage": "Três quadros de dez vazios",
+  "blankDoublePage": "Dois pares de quadros de dez vazios",
   "one": "Um cartão grande",
   "set": "Conjunto completo",
   "number": "Número",

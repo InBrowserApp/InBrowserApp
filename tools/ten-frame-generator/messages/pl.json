@@ -4,6 +4,8 @@
   "double": "Dwie ramki",
   "content": "Drukuj",
   "blank": "Puste ramki",
+  "blankSinglePage": "Trzy puste ramki dziesiątkowe",
+  "blankDoublePage": "Dwie pary pustych ramek dziesiątkowych",
   "one": "Jedna duża karta",
   "set": "Pełny zestaw",
   "number": "Liczba",

@@ -4,6 +4,8 @@
   "double": "Dua bingkai",
   "content": "Bahan cetakan",
   "blank": "Bingkai kosong",
+  "blankSinglePage": "Tiga bingkai sepuluh kosong",
+  "blankDoublePage": "Dua pasang bingkai sepuluh kosong",
   "one": "Satu kad besar",
   "set": "Set lengkap",
   "number": "Nombor",

@@ -4,6 +4,8 @@
   "double": "열 칸 틀 두 개",
   "content": "인쇄할 내용",
   "blank": "빈 틀",
+  "blankSinglePage": "빈 열 칸 틀 세 개",
+  "blankDoublePage": "빈 열 칸 틀 두 개씩 두 쌍",
   "one": "큰 카드 한 장",
   "set": "전체 카드 세트",
   "number": "수",

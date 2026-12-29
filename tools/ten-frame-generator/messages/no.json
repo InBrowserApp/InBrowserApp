@@ -4,6 +4,8 @@
   "double": "To tierrammer",
   "content": "Skriv ut",
   "blank": "Tomme rammer",
+  "blankSinglePage": "Tre tomme tierrammer",
+  "blankDoublePage": "To par med tomme tierrammer",
   "one": "Ett stort kort",
   "set": "Komplett sett",
   "number": "Tall",

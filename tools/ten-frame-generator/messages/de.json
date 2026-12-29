@@ -4,6 +4,8 @@
   "double": "Zwei Zehnerfelder",
   "content": "Drucken",
   "blank": "Leere Felder",
+  "blankSinglePage": "Drei leere Zehnerfelder",
+  "blankDoublePage": "Zwei Paare leerer Zehnerfelder",
   "one": "Eine große Karte",
   "set": "Vollständiger Satz",
   "number": "Zahl",

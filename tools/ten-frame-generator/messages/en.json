@@ -4,6 +4,8 @@
   "double": "Double ten frame",
   "content": "What to print",
   "blank": "Blank frames",
+  "blankSinglePage": "Three blank ten frames",
+  "blankDoublePage": "Two pairs of blank ten frames",
   "one": "One large card",
   "set": "Full set",
   "number": "Number",

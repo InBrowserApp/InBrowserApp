@@ -4,6 +4,8 @@
   "double": "Två tioramar",
   "content": "Skriv ut",
   "blank": "Tomma ramar",
+  "blankSinglePage": "Tre tomma tioramar",
+  "blankDoublePage": "Två par tomma tioramar",
   "one": "Ett stort kort",
   "set": "Komplett uppsättning",
   "number": "Tal",

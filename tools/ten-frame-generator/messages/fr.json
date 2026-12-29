@@ -4,6 +4,8 @@
   "double": "Deux cadres de dix",
   "content": "Imprimer",
   "blank": "Cadres vides",
+  "blankSinglePage": "Trois cadres de dix vides",
+  "blankDoublePage": "Deux paires de cadres de dix vides",
   "one": "Une grande carte",
   "set": "Série complète",
   "number": "Nombre",

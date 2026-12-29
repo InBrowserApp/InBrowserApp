@@ -4,6 +4,8 @@
   "double": "10のわくを2つ",
   "content": "印刷する内容",
   "blank": "空のわく",
+  "blankSinglePage": "空の10のわくが3つ",
+  "blankDoublePage": "空の10のわくが2つずつ、2組",
   "one": "大きなカード1枚",
   "set": "カード一式",
   "number": "数",

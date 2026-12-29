@@ -4,6 +4,8 @@
   "double": "Dos marcos",
   "content": "Imprimir",
   "blank": "Marcos vacíos",
+  "blankSinglePage": "Tres marcos de diez vacíos",
+  "blankDoublePage": "Dos pares de marcos de diez vacíos",
   "one": "Una tarjeta grande",
   "set": "Serie completa",
   "number": "Número",

@@ -4,6 +4,8 @@
   "double": "Çift onluk çerçeve",
   "content": "Yazdır",
   "blank": "Boş çerçeveler",
+  "blankSinglePage": "Üç boş onluk çerçeve",
+  "blankDoublePage": "İki çift boş onluk çerçeve",
   "one": "Tek büyük kart",
   "set": "Tam set",
   "number": "Sayı",

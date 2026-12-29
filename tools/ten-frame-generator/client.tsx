@@ -84,7 +84,9 @@ export default function TenFrameGenerator({
         role="img"
         aria-label={
           blank
-            ? `${m.blank} · ${fmt(rows)} × ${double ? m.double : m.single}`
+            ? double
+              ? m.blankDoublePage
+              : m.blankSinglePage
             : cards.map((n) => m.dots.replace("{n}", fmt(n))).join(", ")
         }
       >
