@@ -17,10 +17,10 @@ De **Rc-waarde** van de constructie sluit de overgangsweerstanden aan beide zijd
 
 Vermenigvuldig U met het muuroppervlak zonder ramen en deuren en met het temperatuurverschil. Bij 20 m² en een verschil van 20 °C is het warmteverlies respectievelijk ongeveer 139 W en 97 W.
 
-## Wanneer is deze schatting nuttig?
+## Wanneer is een uitgebreidere berekening nodig?
 
-Gebruik deze schatting om doorlopende homogene lagen onder stationaire omstandigheden te vergelijken. Stijlen, bevestigingen en aansluitingen vormen andere warmteroutes. Luchtspouwen vereisen afzonderlijke weerstandswaarden en vocht kan de warmtegeleiding veranderen. Dit model toont geen naleving van bouwvoorschriften aan en voorspelt geen condensatie.
+De berekening gaat uit van doorlopende, homogene lagen en een constante warmtestroom. Stijlen, bevestigingen en aansluitingen kunnen warmte langs de isolatie geleiden. Vocht beïnvloedt de warmtegeleiding. Vul voor een luchtspouw geen λ van stilstaande lucht in. Door straling en luchtstroming kan de werkelijke warmteweerstand veel lager liggen.
 
-Gebruik voor materiaalhoeveelheden de [baksteencalculator](../brick-calculator/) of de [gipsplaatcalculator](../drywall-calculator/).
+Voor daken en vloeren gelden soms andere overgangsweerstanden. De uitkomst voorspelt geen condensatie. Gebruik de voorgeschreven rekenmethode om een ontwerp aan de lokale bouwregels te toetsen.
 
-De warmtegeleiding van stilstaande lucht kan de weerstand van een spouw sterk overschatten, omdat ook straling en convectie warmte overdragen. Voor daken en vloeren kunnen andere oppervlakteweerstanden nodig zijn. Gebruik voor toetsing aan lokale bouwvoorschriften de voorgeschreven methode. Gebruik voor stijlen de [wandstijlcalculator](../wall-stud-calculator/).
+Bereken ook hoeveel [bakstenen](../brick-calculator/), [gipsplaten](../drywall-calculator/) of [wandstijlen](../wall-stud-calculator/) u nodig hebt.

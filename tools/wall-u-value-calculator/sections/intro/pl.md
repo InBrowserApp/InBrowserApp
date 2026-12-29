@@ -15,10 +15,10 @@ Wyższy R i niższy U oznaczają lepszą izolacyjność. Są to metryczne warto�
 
 Pomnóż U przez powierzchnię ściany bez okien i drzwi oraz przez różnicę temperatur. Dla 20 m² i różnicy 20 °C straty ciepła wynoszą odpowiednio około 139 W i 97 W.
 
-## Kiedy to oszacowanie jest przydatne?
+## Kiedy potrzebne są dokładniejsze obliczenia?
 
-Służy do porównania ciągłych, jednorodnych warstw w warunkach ustalonych. Słupki, łączniki i połączenia tworzą inne drogi przepływu ciepła. Szczeliny powietrzne wymagają osobnych wartości oporu, a wilgoć może zmienić przewodność. Model nie potwierdza zgodności z przepisami ani nie przewiduje kondensacji.
+Model zakłada ustalony przepływ ciepła przez ciągłe, jednorodne warstwy. Słupki, łączniki i połączenia mogą tworzyć mostki cieplne. Wilgoć wpływa na przewodność materiałów. Dla szczeliny powietrznej nie wpisuj współczynnika λ nieruchomego powietrza. Pominięcie konwekcji i promieniowania może znacznie zawyżyć opór cieplny szczeliny.
 
-Do obliczenia ilości materiałów użyj [kalkulatora cegieł](../brick-calculator/) lub [kalkulatora płyt gipsowo-kartonowych](../drywall-calculator/).
+Dla dachów i podłóg mogą obowiązywać inne wartości oporu przejmowania ciepła. Kalkulator nie ocenia ryzyka kondensacji pary wodnej. Zgodność z przepisami sprawdź metodą wskazaną w lokalnych wymaganiach.
 
-Przewodność nieruchomego powietrza może znacznie zawyżyć opór szczeliny, ponieważ ciepło jest przekazywane także przez promieniowanie i konwekcję. Dachy i podłogi mogą wymagać innych oporów powierzchniowych. Do sprawdzenia zgodności użyj metody wymaganej przez lokalne przepisy. Liczbę słupków pomoże obliczyć [kalkulator słupków ściennych](../wall-stud-calculator/).
+Do oszacowania ilości materiałów służą kalkulatory [cegieł](../brick-calculator/), [płyt gipsowo-kartonowych](../drywall-calculator/) i [słupków ściennych](../wall-stud-calculator/).
