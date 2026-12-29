@@ -12,7 +12,7 @@
   "invalid": "Inserisci zero o un numero positivo senza separatori delle migliaia né esponenti.",
   "tooLong": "Usa al massimo 48 caratteri.",
   "example": "Carica esempio",
-  "clear": "Cancella",
+  "clear": "Cancella tutto",
   "copy": "Copia risultati",
   "copied": "Copiato",
   "failed": "Copia non riuscita"

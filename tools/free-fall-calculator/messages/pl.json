@@ -12,7 +12,7 @@
   "invalid": "Wpisz zero lub liczbę dodatnią bez separatorów tysięcy i bez wykładnika.",
   "tooLong": "Użyj maksymalnie 48 znaków.",
   "example": "Wczytaj przykład",
-  "clear": "Wyczyść",
+  "clear": "Wyczyść wszystko",
   "copy": "Kopiuj wyniki",
   "copied": "Skopiowano",
   "failed": "Kopiowanie nie powiodło się"

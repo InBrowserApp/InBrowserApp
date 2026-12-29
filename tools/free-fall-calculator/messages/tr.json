@@ -12,7 +12,7 @@
   "invalid": "Binlik ayırıcı veya üslü gösterim kullanmadan sıfır ya da pozitif bir sayı girin.",
   "tooLong": "En fazla 48 karakter kullanın.",
   "example": "Örneği yükle",
-  "clear": "Temizle",
+  "clear": "Tümünü temizle",
   "copy": "Sonuçları kopyala",
   "copied": "Kopyalandı",
   "failed": "Kopyalama başarısız"

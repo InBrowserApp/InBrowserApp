@@ -12,7 +12,7 @@
   "invalid": "Gib null oder eine positive Zahl ohne Tausendertrennzeichen und ohne Exponenten ein.",
   "tooLong": "Verwende höchstens 48 Zeichen.",
   "example": "Beispiel laden",
-  "clear": "Löschen",
+  "clear": "Alles löschen",
   "copy": "Ergebnisse kopieren",
   "copied": "Kopiert",
   "failed": "Kopieren fehlgeschlagen"

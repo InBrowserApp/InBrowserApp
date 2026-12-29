@@ -12,7 +12,7 @@
   "invalid": "Ange noll eller ett positivt tal utan tusentalsavgränsare eller exponent.",
   "tooLong": "Använd högst 48 tecken.",
   "example": "Ladda exempel",
-  "clear": "Rensa",
+  "clear": "Rensa allt",
   "copy": "Kopiera resultat",
   "copied": "Kopierat",
   "failed": "Kopieringen misslyckades"

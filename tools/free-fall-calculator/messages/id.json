@@ -12,7 +12,7 @@
   "invalid": "Masukkan nol atau angka positif tanpa pemisah ribuan atau notasi eksponen.",
   "tooLong": "Gunakan maksimal 48 karakter.",
   "example": "Muat contoh",
-  "clear": "Hapus",
+  "clear": "Hapus semua",
   "copy": "Salin hasil",
   "copied": "Tersalin",
   "failed": "Gagal menyalin"

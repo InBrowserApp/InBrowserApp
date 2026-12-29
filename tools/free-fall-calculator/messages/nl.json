@@ -12,7 +12,7 @@
   "invalid": "Vul nul of een positief getal in zonder scheidingstekens voor duizendtallen of exponenten.",
   "tooLong": "Gebruik maximaal 48 tekens.",
   "example": "Voorbeeld laden",
-  "clear": "Wissen",
+  "clear": "Alles wissen",
   "copy": "Resultaten kopiëren",
   "copied": "Gekopieerd",
   "failed": "Kopiëren mislukt"

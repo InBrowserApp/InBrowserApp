@@ -12,7 +12,7 @@
   "invalid": "Skriv inn null eller et positivt tall uten tusenskilletegn eller eksponent.",
   "tooLong": "Bruk høyst 48 tegn.",
   "example": "Last inn eksempel",
-  "clear": "Tøm",
+  "clear": "Tøm alt",
   "copy": "Kopier resultater",
   "copied": "Kopiert",
   "failed": "Kopiering mislyktes"

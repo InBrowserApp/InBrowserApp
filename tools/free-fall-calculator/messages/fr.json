@@ -12,7 +12,7 @@
   "invalid": "Saisissez zéro ou un nombre positif sans séparateur de milliers ni exposant.",
   "tooLong": "Utilisez au maximum 48 caractères.",
   "example": "Charger un exemple",
-  "clear": "Effacer",
+  "clear": "Tout effacer",
   "copy": "Copier les résultats",
   "copied": "Copié",
   "failed": "Échec de la copie"
