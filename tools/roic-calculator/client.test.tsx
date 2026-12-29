@@ -296,3 +296,20 @@ test("withholds results during an unfinished rate and reports it on blur", () =>
   fireEvent.change(rate, { target: { value: "-1" } })
   screen.getByText("+13")
 })
+
+test("associates a nonpositive average with both balances", () => {
+  render(<Calculator lang="en" messages={m} />)
+  fireEvent.click(screen.getByRole("button", { name: m.example }))
+  fireEvent.change(screen.getByLabelText(m.start), {
+    target: { value: "-1100" },
+  })
+  const alert = screen.getByText(m.positive)
+  for (const label of [m.start, m.end]) {
+    const field = screen.getByLabelText(label)
+    expect(field.getAttribute("aria-invalid")).toBe("true")
+    expect(field.getAttribute("aria-describedby")).toBe(alert.id)
+  }
+  fireEvent.change(screen.getByLabelText(m.end), { target: { value: "1200" } })
+  expect(screen.queryByText(m.positive)).toBeNull()
+  screen.getByText(m.crossing)
+})

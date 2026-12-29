@@ -50,6 +50,8 @@ export default function RoicCalculator({
     const pending =
       editing === key && /^[+−－＋-]?[.,．，٫]?$/.test(input[key].trim())
     const error = pending ? undefined : errors[key]
+    const shared =
+      (key === "start" || key === "end") && errors.end === "positive"
     return (
       <div key={key} className="grid min-w-0 gap-1.5">
         <Label htmlFor={id + key} className="self-end leading-snug">
@@ -71,10 +73,16 @@ export default function RoicCalculator({
               [key]: e.target.value.replace(/\p{Bidi_Control}/gu, ""),
             })
           }
-          aria-invalid={!!error}
-          aria-describedby={error ? id + key + "error" : id + "hint"}
+          aria-invalid={shared || !!error}
+          aria-describedby={
+            shared
+              ? id + "balance-error"
+              : error
+                ? id + key + "error"
+                : id + "hint"
+          }
         />
-        {error && (
+        {error && !shared && (
           <p
             id={id + key + "error"}
             role="alert"
@@ -148,6 +156,15 @@ export default function RoicCalculator({
           {m.known}
         </Label>
         {fields(capital)}
+        {errors.end === "positive" && (
+          <p
+            role="alert"
+            id={id + "balance-error"}
+            className="text-sm text-destructive"
+          >
+            {m.positive}
+          </p>
+        )}
         {field("wacc")}
       </fieldset>
       <section className={panel + " bg-muted/30"}>
