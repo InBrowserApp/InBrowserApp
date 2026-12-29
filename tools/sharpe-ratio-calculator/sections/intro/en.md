@@ -1,19 +1,19 @@
-## How to calculate the Sharpe ratio
+## What does the Sharpe ratio measure?
 
-The Sharpe ratio compares the return above a risk-free benchmark with the volatility of that excess return. It has no units. Use returns and a benchmark in the same currency over the same period.
+The Sharpe ratio tells you how much return an investment earned above a risk-free alternative per unit of volatility. Compare funds using the same dates, currency and risk-free benchmark. A higher ratio means more excess return per unit of risk when both ratios are positive.
 
-Choose **Annual figures** when you know the arithmetic annual return and annual standard deviation. With a constant risk-free rate, subtracting it does not change volatility. A 12% return, 3% risk-free rate and 15% volatility give **(12 − 3) ÷ 15 = 0.60**. If the return falls below the benchmark, the ratio is negative. At zero volatility it is undefined.
+## Calculate it from annual figures
 
-## Calculate from monthly returns
+Subtract the annual risk-free rate from the arithmetic mean annual return and divide by the annual standard deviation of returns. For a fund averaging 12% with 15% volatility and a 3% risk-free rate, the ratio is `(12 − 3) / 15 = 0.60`. The result has no units. The [compound annual growth rate](../cagr-calculator/) measures compounded growth and can differ from the arithmetic mean.
 
-Paste consecutive monthly percentage returns, one per line. Include dividends and fees consistently. Enter 0 for a flat month. Blank lines are ignored, so check the month count for gaps. Use an effective annual risk-free rate. For an annual rate r written as a decimal, the equivalent monthly rate is `(1 + r)^(1/12) − 1`.
+## Calculate it from monthly returns
 
-The calculator subtracts that monthly rate from the arithmetic mean and divides by the sample standard deviation (using n − 1). Multiplying by √12 estimates an annual ratio when monthly returns are independent and their distribution is stable.
+Paste a single column of consecutive monthly percentage returns, including losses and months with zero return. Use total returns with distributions reinvested, not prices or account balances. Blank lines are ignored, so check for missing months. All calculations run in your browser.
 
-For example, monthly returns of 1%, −1% and 3% have a mean of 1% and a sample standard deviation of 2%. With a zero benchmark, the annualized ratio is **1.73**. Three months illustrate the math but give a very uncertain estimate.
+The calculator converts a constant effective annual risk-free rate to its monthly equivalent by taking the twelfth root of one plus the rate as a decimal, then subtracting one. It subtracts this monthly rate from the average monthly return, divides by the sample standard deviation (using `n − 1`), and multiplies by `√12` to annualize.
 
-## Comparing two investments
+For monthly returns of 3%, −1% and 1% with a zero risk-free rate, the mean is 1% and the sample standard deviation is 2%. The annualized ratio is about 1.732. Three months illustrate the math but give a very uncertain estimate. The square-root scaling assumes uncorrelated monthly returns with stable variance.
 
-Use the same time span, frequency and benchmark. Volatility counts both upward and downward moves. When excess returns are negative, higher volatility alone can move the ratio closer to zero. A higher value does not guarantee a better outcome.
+## Can the Sharpe ratio be negative?
 
-Use the [CAGR calculator](../cagr-calculator/) for compounded growth between two values. CAGR cannot tell you how much returns fluctuated along the way. To adjust portfolio weights, use the [portfolio rebalancing calculator](../portfolio-rebalancing-calculator/).
+Yes. A negative ratio means the investment earned less than the risk-free benchmark. With the same negative excess return, more volatility moves the ratio closer to zero, so compare the underlying returns and risks separately. With zero volatility the ratio is undefined. To measure your own return with deposits and withdrawals on different dates, use the [XIRR calculator](../xirr-calculator/).
