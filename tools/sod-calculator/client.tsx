@@ -93,6 +93,8 @@ export default function SodCalculator({
     )
   }
   const area = (n?: string) => n && n + " " + square
+  const cost = (value?: string): [string, string][] =>
+    value ? [[m.cost, value]] : []
   const sections = [
     {
       title: m.rolls,
@@ -101,7 +103,7 @@ export default function SodCalculator({
         [m.full, r?.full],
         [m.loose, r?.loose],
         [m.surplus, area(r?.mixed.surplus)],
-        ...(r?.mixed.cost ? [[m.cost, r.mixed.cost]] : []),
+        ...cost(r?.mixed.cost),
       ],
     },
     {
@@ -111,20 +113,22 @@ export default function SodCalculator({
         [m.pallets, r?.pallets],
         [m.quantity, r?.quantity],
         [m.surplus, area(r?.whole.surplus)],
-        ...(r?.whole.cost ? [[m.cost, r.whole.cost]] : []),
+        ...cost(r?.whole.cost),
       ],
     },
-  ]
-  const line = (label: string, value: string) =>
-    label +
-    ": " +
-    (lang === "ar" || lang === "he" ? "\u2066" + value + "\u2069" : value)
+  ] as const
+  const line = (label: string, value?: string) =>
+    !value
+      ? label
+      : label +
+        ": " +
+        (lang === "ar" || lang === "he" ? "\u2066" + value + "\u2069" : value)
   const copy = r
     ? [
-        line(m.target, area(r.target)!),
+        line(m.target, area(r.target)),
         ...sections.flatMap((s) => [
-          s.value ? line(s.title, s.value) : s.title,
-          ...s.rows.map(([label, v]) => line(label!, v!)),
+          line(s.title, s.value),
+          ...s.rows.map(([label, v]) => line(label, v)),
         ]),
       ].join("\n")
     : ""

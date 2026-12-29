@@ -175610,7 +175610,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       ms: {
         name: "Kalkulator Gulungan Rumput",
         description:
-          "Anggarkan gulungan rumput yang diperlukan, termasuk lebihan potongan, dan bandingkan kos serta lebihan pembelian satuan atau satu palet penuh.",
+          "Anggarkan gulungan rumput yang diperlukan, termasuk lebihan potongan, dan bandingkan kos serta lebihan pembelian mengikut gulungan atau palet penuh.",
       },
       nl: {
         name: "Graszoden berekenen",

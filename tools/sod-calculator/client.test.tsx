@@ -83,6 +83,11 @@ test("keeps unit drafts separate and copies the active rectangle estimate", asyn
   expect(writeText.mock.calls[0]![0]).toContain("Cost at roll price: 80")
   edit(/^Price/, "0")
   expect(screen.getAllByText(m.cost)).toHaveLength(2)
+  click(m.copy)
+  await screen.findByText(m.copied)
+  expect(
+    writeText.mock.calls[1]![0].match(/Cost at roll price: 0/g)
+  ).toHaveLength(2)
   click(m.reset)
   expect(screen.getByText("105")).toBeTruthy()
   expect(screen.queryByText(m.cost)).toBeNull()
