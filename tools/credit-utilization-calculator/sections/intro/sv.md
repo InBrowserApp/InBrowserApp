@@ -8,7 +8,7 @@ Dela summan av saldona med summan av gränserna och multiplicera med 100. **Ta i
 
 ## Två kort med olika gränser
 
-Ett saldo på 400 av en gräns på 500 motsvarar 80 %. Det andra kortet har saldo 100 och gräns 1 500, alltså cirka 6,67 %. Tillsammans är skulden 500 av en kredit på 2 000. Det totala utnyttjandet är **25 %**.
+Ett saldo på 400 av en gräns på 500 motsvarar 80 %. Det andra kortet har saldo 100 och gräns 1500, alltså cirka 6,67 %. Tillsammans är skulden 500 av en kredit på 2000. Det totala utnyttjandet är **25 %**.
 
 För att nå 20 % totalt får det sammanlagda saldot vara högst 400. En betalning på 100 på det första kortet räcker, även om kortet fortfarande utnyttjar 60 % av sin gräns. Kalkylatorn avrundar vid behov betalningen uppåt till nästa hundradel och använder exakta saldon innan de visade procentsatserna avrundas.
 

@@ -8,7 +8,7 @@ Del summen av saldoene på summen av grensene og gang med 100. **Ikke ta gjennom
 
 ## To kort med ulike grenser
 
-En saldo på 400 av en grense på 500 gir 80 %. Det andre kortet har saldo 100 og grense 1 500, altså omtrent 6,67 %. Til sammen skylder du 500 av en kreditt på 2 000. Samlet utnyttelse er **25 %**.
+En saldo på 400 av en grense på 500 gir 80 %. Det andre kortet har saldo 100 og grense 1500, altså omtrent 6,67 %. Til sammen skylder du 500 av en kreditt på 2000. Samlet utnyttelse er **25 %**.
 
 For å nå 20 % samlet må saldoen være høyst 400. En betaling på 100 på det første kortet er nok, selv om kortet fortsatt bruker 60 % av grensen. Kalkulatoren runder ved behov betalingen opp til neste hundredel og bruker eksakte saldoer før de viste prosentene rundes av.
 

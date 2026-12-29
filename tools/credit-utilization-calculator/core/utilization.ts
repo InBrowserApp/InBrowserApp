@@ -9,18 +9,19 @@ export const example = [
 ]
 
 export function calculate(cards: Card[], target: string, lang: string) {
-  function read(text: string) {
-    const parsed = parseDecimalText(
-      text.replace(/[０-９．，]/g, (c) => c.normalize("NFKC")),
-      lang
-    )
+  function read(raw: string, allowGrouping = true) {
+    if (raw.length > 48) return null
+    const text = raw.trim().replace(/[０-９．，]/g, (c) => c.normalize("NFKC"))
+    const parsed = parseDecimalText(text, lang, {
+      allowGrouping: allowGrouping && !/^[0٠०๐]/u.test(text),
+    })
     return parsed.kind === "valid" ? parseDecimal(parsed.value, 2) : null
   }
   const rows = cards.map((card) => ({
     balance: read(card.balance),
     limit: read(card.limit),
   }))
-  const rate = read(target)
+  const rate = read(target, false)
   const targetError = !!target.trim() && (rate === null || rate > 10000n)
   let balance = 0n
   let limit = 0n

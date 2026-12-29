@@ -36,12 +36,12 @@ export default function CreditUtilizationCalculator({
     maximumFractionDigits: 2,
   })
   const amount = (cents: bigint) => money.format(`${cents}e-2` as `${number}`)
-  function ratio(balance: bigint, limit: bigint) {
+  function ratio(balance: bigint, limit: bigint, goal?: bigint | null) {
     const points = (balance * 10000n + limit / 2n) / limit
     if (balance && !points) return "<" + percent.format(0.0001)
     const formatted = percent.format(`${points}e-4` as `${number}`)
     // Rounding must not imply that the target or the credit limit was met.
-    return (points === total?.rate || points === 10000n) &&
+    return (points === goal || points === 10000n) &&
       balance * 10000n > points * limit
       ? ">" + formatted
       : formatted
@@ -51,7 +51,7 @@ export default function CreditUtilizationCalculator({
   const rates = rows.map(({ balance, limit }) =>
     balance !== null && limit ? ratio(balance, limit) : ""
   )
-  const overall = total && ratio(total.balance, total.limit)
+  const overall = total && ratio(total.balance, total.limit, total.rate)
   const details: [string, string][] = []
   if (total) {
     details.push(

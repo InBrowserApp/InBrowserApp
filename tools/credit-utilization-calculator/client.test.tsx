@@ -4,6 +4,7 @@ import {
   render,
   screen,
   waitFor,
+  within,
 } from "@testing-library/react"
 import { afterEach, expect, it, vi } from "vitest"
 import CreditUtilizationCalculator from "./client"
@@ -107,8 +108,30 @@ it("shows when rounding hides an excess above the target or limit", () => {
   change(m.balance, "300.01")
   change(m.target, "30")
   expect(status.textContent).toContain(">30%")
+  const card = screen.getByRole("group", { name: "Card 1" })
+  expect(within(card).getByText("30%")).toBeTruthy()
   expect(screen.getByText("0.01")).toBeTruthy()
   change(m.balance, "300")
   expect(status.textContent).not.toContain(">30%")
   expect(screen.getByText(m.met)).toBeTruthy()
+})
+
+it("rejects ambiguous zero-leading groups and grouped targets while accepting grouped limits", () => {
+  for (const [lang, sep] of [
+    ["en", ","],
+    ["de", "."],
+    ["ja", "，"],
+  ] as const) {
+    const limit = "1" + sep + "000"
+    const card = { balance: "0" + sep + "010", limit }
+    expect(calculate([card], "", lang).total).toBeUndefined()
+    const result = calculate(
+      [{ balance: "100", limit }],
+      "0" + sep + "030",
+      lang
+    )
+    expect(result.targetError).toBe(true)
+    expect(result.total?.limit).toBe(100000n)
+  }
+  expect(calculate(example, "0".repeat(1000), "en").targetError).toBe(true)
 })

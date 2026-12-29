@@ -5,7 +5,7 @@
   "balance": "Borç bakiyesi",
   "limit": "Kredi limiti",
   "add": "Kart ekle",
-  "remove": "{card} kartını kaldır",
+  "remove": "{card} kaldır",
   "target": "Toplam hedef (%)",
   "optional": "İsteğe bağlı",
   "hint": "Bakiyeler ve limitler için aynı para birimini kullanın. Borcu biten kart için 0 girin.",
