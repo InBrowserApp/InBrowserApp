@@ -75,7 +75,7 @@ export function calculate(
         : small
           ? { maximumSignificantDigits: 3 }
           : { maximumFractionDigits: 2 }),
-    }).format(n.isZero() ? 0 : (n.toFixed() as `${number}`))
+    }).format(n.toFixed() as `${number}`)
   }
   // Compare returns before division. Rounding ROIC first can hide a small spread.
   const spread =

@@ -78,6 +78,11 @@ test("switches between independent sources and copies only the active results", 
   fireEvent.click(button(m.clear))
   expect(document.activeElement).toBe(screen.getByLabelText(m.nopat))
   screen.getByText(m.empty)
+  fireEvent.click(button(m.example))
+  screen.getByText("12%")
+  fireEvent.click(screen.getByLabelText(m.direct))
+  fireEvent.click(screen.getByLabelText(m.known))
+  screen.getByText(m.empty)
 })
 test("shows a signed spread in points and removes stale results on invalid input", () => {
   render(<Calculator lang="en" messages={m} />)
