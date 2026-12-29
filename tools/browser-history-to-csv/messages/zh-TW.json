@@ -1,0 +1,22 @@
+{
+  "chooseFile": "選擇瀏覽紀錄資料庫",
+  "changeFile": "更換檔案",
+  "dropHint": "將 History 或 places.sqlite 的副本拖曳到這裡",
+  "privacy": "在本機處理，不會開啟瀏覽紀錄中的任何頁面。",
+  "example": "試用範例",
+  "clear": "清除",
+  "download": "下載 CSV",
+  "busy": "正在讀取瀏覽紀錄…",
+  "error": "無法讀取資料庫。請關閉建立該資料庫的瀏覽器，重新複製後再試。",
+  "large": "資料庫最多 100 MiB，瀏覽紀錄最多 250,000 筆。CSV 也不能超過 100 MiB。",
+  "invalid": "請選擇 Chrome 或 Edge 的 History SQLite 檔案，或 Firefox 的 places.sqlite。不支援 JSON 和 ZIP 檔案。",
+  "empty": "資料庫中沒有瀏覽紀錄。",
+  "total": "瀏覽次數",
+  "sites": "不同主機名稱",
+  "preview": "最多顯示最近 10 次瀏覽。CSV 包含完整網址，可能含有私人搜尋詞。",
+  "time": "瀏覽時間（UTC）",
+  "host": "主機名稱",
+  "title": "網頁標題",
+  "sampleArticle": "城市公園地圖",
+  "sampleBook": "圖書館開放時間"
+}

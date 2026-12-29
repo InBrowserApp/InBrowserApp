@@ -1,0 +1,4 @@
+{
+  "name": "브라우저 기록을 CSV로 변환",
+  "description": "Firefox places.sqlite 또는 Chrome이나 Edge의 History 데이터베이스를 Excel용 CSV로 내보냅니다. 각 방문의 UTC 시간, 제목과 URL을 보존하며 파일은 브라우저에 남습니다."
+}

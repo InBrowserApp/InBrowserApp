@@ -16654,6 +16654,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "browser-history-to-csv",
+    language: "ar",
+  },
+  {
+    slug: "browser-history-to-csv",
+    language: "de",
+  },
+  {
+    slug: "browser-history-to-csv",
+    language: "en",
+  },
+  {
+    slug: "browser-history-to-csv",
+    language: "es",
+  },
+  {
+    slug: "browser-history-to-csv",
+    language: "fr",
+  },
+  {
+    slug: "browser-history-to-csv",
+    language: "he",
+  },
+  {
+    slug: "browser-history-to-csv",
+    language: "hi",
+  },
+  {
+    slug: "browser-history-to-csv",
+    language: "id",
+  },
+  {
+    slug: "browser-history-to-csv",
+    language: "it",
+  },
+  {
+    slug: "browser-history-to-csv",
+    language: "ja",
+  },
+  {
+    slug: "browser-history-to-csv",
+    language: "ko",
+  },
+  {
+    slug: "browser-history-to-csv",
+    language: "ms",
+  },
+  {
+    slug: "browser-history-to-csv",
+    language: "nl",
+  },
+  {
+    slug: "browser-history-to-csv",
+    language: "no",
+  },
+  {
+    slug: "browser-history-to-csv",
+    language: "pl",
+  },
+  {
+    slug: "browser-history-to-csv",
+    language: "pt",
+  },
+  {
+    slug: "browser-history-to-csv",
+    language: "ru",
+  },
+  {
+    slug: "browser-history-to-csv",
+    language: "sv",
+  },
+  {
+    slug: "browser-history-to-csv",
+    language: "th",
+  },
+  {
+    slug: "browser-history-to-csv",
+    language: "tr",
+  },
+  {
+    slug: "browser-history-to-csv",
+    language: "vi",
+  },
+  {
+    slug: "browser-history-to-csv",
+    language: "zh-CN",
+  },
+  {
+    slug: "browser-history-to-csv",
+    language: "zh-TW",
+  },
+  {
     slug: "browser-media-codec-test",
     language: "ar",
   },

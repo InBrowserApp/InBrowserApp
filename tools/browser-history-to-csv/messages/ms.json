@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Pilih pangkalan data sejarah",
+  "changeFile": "Tukar fail",
+  "dropHint": "Lepaskan salinan History atau places.sqlite di sini",
+  "privacy": "Diproses secara setempat. Tiada halaman sejarah dibuka.",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "download": "Muat turun CSV",
+  "busy": "Membaca lawatan…",
+  "error": "Pangkalan data tidak dapat dibaca. Tutup pelayar yang menciptanya dan cuba salinan baharu.",
+  "large": "Gunakan pangkalan data sehingga 100 MiB dengan maksimum 250,000 lawatan. CSV juga mesti muat dalam 100 MiB.",
+  "invalid": "Pilih fail SQLite History daripada Chrome atau Edge, atau places.sqlite daripada Firefox. JSON dan ZIP tidak disokong.",
+  "empty": "Tiada lawatan dalam pangkalan data ini.",
+  "total": "Lawatan",
+  "sites": "Nama hos unik",
+  "preview": "Sehingga 10 lawatan terkini dipaparkan. CSV mengandungi URL penuh termasuk istilah carian peribadi.",
+  "time": "Dilawati UTC",
+  "host": "Nama hos",
+  "title": "Tajuk halaman",
+  "sampleArticle": "Peta taman bandar",
+  "sampleBook": "Waktu buka perpustakaan"
+}

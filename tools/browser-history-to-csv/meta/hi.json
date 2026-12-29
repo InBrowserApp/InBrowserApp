@@ -1,0 +1,4 @@
+{
+  "name": "ब्राउज़र इतिहास से CSV",
+  "description": "Firefox places.sqlite या Chrome या Edge की History डेटाबेस को Excel के लिए CSV में निर्यात करें। हर विज़िट, UTC समय, शीर्षक और URL ब्राउज़र में रखें।"
+}

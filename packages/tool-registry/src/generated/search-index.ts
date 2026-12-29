@@ -23711,6 +23711,141 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "browser-history-to-csv",
+    category: "web",
+    secondaryCategories: ["spreadsheet"],
+    icon: "database",
+    tags: [
+      "browser history to CSV",
+      "Firefox history",
+      "places.sqlite",
+      "Chrome History database",
+      "Edge history",
+      "Chromium",
+      "browsing history export",
+      "SQLite",
+      "Excel",
+      "visit timestamps",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل سجل المتصفح إلى CSV",
+        description:
+          "صدّر places.sqlite من Firefox أو قاعدة History من Chrome أو Edge إلى CSV لبرنامج Excel. احتفظ بكل زيارة ووقتها بتوقيت UTC وعنوانها ورابطها محليًا.",
+      },
+      de: {
+        name: "Browserverlauf als CSV exportieren",
+        description:
+          "Exportiere Firefox places.sqlite oder die History-Datenbank von Chrome oder Edge als CSV für Excel mit Besuchen, UTC-Zeit, Titel und URL.",
+      },
+      en: {
+        name: "Browser History to CSV",
+        description:
+          "Export Firefox places.sqlite or the Chrome or Edge History database to CSV for Excel. Keep each visit, UTC time, title and URL. Files stay in your browser.",
+      },
+      es: {
+        name: "Historial del navegador a CSV",
+        description:
+          "Exporta places.sqlite de Firefox o la base History de Chrome o Edge a CSV para Excel. Conserva visitas, hora UTC, título y URL en el navegador.",
+      },
+      fr: {
+        name: "Historique du navigateur en CSV",
+        description:
+          "Exportez places.sqlite de Firefox ou la base History de Chrome ou Edge en CSV pour Excel. Conservez chaque visite, son heure UTC, son titre et son URL dans le navigateur.",
+      },
+      he: {
+        name: "המרת היסטוריית דפדפן ל-CSV",
+        description:
+          "ייצוא places.sqlite של Firefox או מסד History של Chrome או Edge ל-CSV עבור Excel. שמרו כל ביקור, זמן UTC, כותרת וכתובת בדפדפן.",
+      },
+      hi: {
+        name: "ब्राउज़र इतिहास से CSV",
+        description:
+          "Firefox places.sqlite या Chrome या Edge की History डेटाबेस को Excel के लिए CSV में निर्यात करें। हर विज़िट, UTC समय, शीर्षक और URL ब्राउज़र में रखें।",
+      },
+      id: {
+        name: "Riwayat Browser ke CSV",
+        description:
+          "Ekspor places.sqlite Firefox atau basis data History Chrome atau Edge ke CSV untuk Excel. Simpan setiap kunjungan, waktu UTC, judul, dan URL di browser.",
+      },
+      it: {
+        name: "Cronologia browser in CSV",
+        description:
+          "Esporta places.sqlite di Firefox o il database History di Chrome o Edge in CSV per Excel. Conserva ogni visita, ora UTC, titolo e URL nel browser.",
+      },
+      ja: {
+        name: "ブラウザーの履歴をCSVに変換",
+        description:
+          "Firefoxのplaces.sqliteやChrome、EdgeのHistoryデータベースをExcel用CSVに変換します。各訪問のUTC時刻、タイトル、URLを保持し、ファイルはブラウザー内にとどまります。",
+      },
+      ko: {
+        name: "브라우저 기록을 CSV로 변환",
+        description:
+          "Firefox places.sqlite 또는 Chrome이나 Edge의 History 데이터베이스를 Excel용 CSV로 내보냅니다. 각 방문의 UTC 시간, 제목과 URL을 보존하며 파일은 브라우저에 남습니다.",
+      },
+      ms: {
+        name: "Sejarah Pelayar ke CSV",
+        description:
+          "Eksport places.sqlite Firefox atau pangkalan data History Chrome atau Edge kepada CSV untuk Excel. Kekalkan setiap lawatan, masa UTC, tajuk dan URL dalam pelayar.",
+      },
+      nl: {
+        name: "Browsergeschiedenis naar CSV",
+        description:
+          "Exporteer Firefox places.sqlite of de History-database van Chrome of Edge naar CSV voor Excel met bezoeken, UTC-tijd, titel en URL.",
+      },
+      no: {
+        name: "Nettleserhistorikk til CSV",
+        description:
+          "Eksporter Firefox places.sqlite eller History-databasen fra Chrome eller Edge til CSV for Excel med besøk, UTC-tid, tittel og URL.",
+      },
+      pl: {
+        name: "Historia przeglądarki do CSV",
+        description:
+          "Eksportuj places.sqlite Firefoksa lub bazę History Chrome albo Edge do CSV dla Excela z wizytami, czasem UTC, tytułem i adresem URL.",
+      },
+      pt: {
+        name: "Histórico do navegador para CSV",
+        description:
+          "Exporte places.sqlite do Firefox ou o banco History do Chrome ou Edge para CSV no Excel. Mantenha cada visita, horário UTC, título e URL no navegador.",
+      },
+      ru: {
+        name: "История браузера в CSV",
+        description:
+          "Экспортируйте places.sqlite Firefox или базу History Chrome либо Edge в CSV для Excel с посещениями, временем UTC, заголовками и URL.",
+      },
+      sv: {
+        name: "Webbhistorik till CSV",
+        description:
+          "Exportera Firefox places.sqlite eller History-databasen från Chrome eller Edge till CSV för Excel med besök, UTC-tid, titel och URL.",
+      },
+      th: {
+        name: "แปลงประวัติเบราว์เซอร์เป็น CSV",
+        description:
+          "ส่งออก places.sqlite ของ Firefox หรือฐานข้อมูล History ของ Chrome หรือ Edge เป็น CSV สำหรับ Excel เก็บทุกการเข้าชม เวลา UTC ชื่อหน้า และ URL โดยไฟล์อยู่ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Tarayıcı Geçmişini CSV’ye Dönüştür",
+        description:
+          "Firefox places.sqlite veya Chrome ya da Edge History veritabanını Excel için CSV’ye aktarın. Her ziyareti, UTC zamanını, başlığı ve URL’yi tarayıcınızda koruyun.",
+      },
+      vi: {
+        name: "Chuyển lịch sử trình duyệt sang CSV",
+        description:
+          "Xuất places.sqlite của Firefox hoặc cơ sở dữ liệu History của Chrome hay Edge sang CSV cho Excel. Giữ từng lượt truy cập, giờ UTC, tiêu đề và URL. Tệp ở lại trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "浏览器历史记录转 CSV",
+        description:
+          "将 Firefox places.sqlite 或 Chrome、Edge 的 History 数据库导出为适用于 Excel 的 CSV，保留每次访问、UTC 时间、标题和网址。文件留在浏览器中。",
+      },
+      "zh-TW": {
+        name: "瀏覽紀錄轉 CSV",
+        description:
+          "將 Firefox places.sqlite 或 Chrome、Edge 的 History 資料庫匯出為適用於 Excel 的 CSV，保留每次瀏覽、UTC 時間、標題和網址。檔案留在瀏覽器中。",
+      },
+    },
+  },
+  {
     slug: "browser-media-codec-test",
     category: "video",
     secondaryCategories: ["audio"],

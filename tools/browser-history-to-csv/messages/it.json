@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Scegli database cronologia",
+  "changeFile": "Cambia file",
+  "dropHint": "Trascina qui una copia di History o places.sqlite",
+  "privacy": "Elaborazione locale. Nessuna pagina della cronologia viene aperta.",
+  "example": "Prova un esempio",
+  "clear": "Cancella",
+  "download": "Scarica CSV",
+  "busy": "Lettura visite…",
+  "error": "Impossibile leggere il database. Chiudi il browser che l’ha creato e prova una nuova copia.",
+  "large": "Usa un database fino a 100 MiB con massimo 250.000 visite. Anche il CSV deve rientrare in 100 MiB.",
+  "invalid": "Scegli il file SQLite History di Chrome o Edge oppure places.sqlite di Firefox. JSON e ZIP non sono supportati.",
+  "empty": "Nessuna visita trovata nel database.",
+  "total": "Visite",
+  "sites": "Nomi host distinti",
+  "preview": "Mostrate fino a 10 visite recenti. Il CSV contiene URL completi, inclusi termini di ricerca privati.",
+  "time": "Visita (UTC)",
+  "host": "Nome host",
+  "title": "Titolo pagina",
+  "sampleArticle": "Mappa del parco cittadino",
+  "sampleBook": "Orari della biblioteca"
+}

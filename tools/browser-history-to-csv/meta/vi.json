@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển lịch sử trình duyệt sang CSV",
+  "description": "Xuất places.sqlite của Firefox hoặc cơ sở dữ liệu History của Chrome hay Edge sang CSV cho Excel. Giữ từng lượt truy cập, giờ UTC, tiêu đề và URL. Tệp ở lại trong trình duyệt."
+}

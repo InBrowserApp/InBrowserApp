@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Geçmiş veritabanını seç",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": "History veya places.sqlite kopyasını buraya bırakın",
+  "privacy": "Yerel olarak işlenir. Geçmişinizdeki sayfalar açılmaz.",
+  "example": "Örneği dene",
+  "clear": "Temizle",
+  "download": "CSV indir",
+  "busy": "Ziyaretler okunuyor…",
+  "error": "Veritabanı okunamadı. Oluşturan tarayıcıyı kapatıp yeni bir kopya deneyin.",
+  "large": "En fazla 100 MiB ve 250.000 ziyaret içeren veritabanı kullanın. CSV de 100 MiB içine sığmalıdır.",
+  "invalid": "Chrome veya Edge History SQLite dosyasını ya da Firefox places.sqlite dosyasını seçin. JSON ve ZIP desteklenmez.",
+  "empty": "Bu veritabanında ziyaret bulunamadı.",
+  "total": "Ziyaretler",
+  "sites": "Benzersiz ana bilgisayar adları",
+  "preview": "En fazla 10 son ziyaret gösterilir. CSV, özel arama terimleri dahil tam URL’leri içerir.",
+  "time": "Ziyaret (UTC)",
+  "host": "Ana bilgisayar adı",
+  "title": "Sayfa başlığı",
+  "sampleArticle": "Şehir parkı haritası",
+  "sampleBook": "Kütüphane çalışma saatleri"
+}

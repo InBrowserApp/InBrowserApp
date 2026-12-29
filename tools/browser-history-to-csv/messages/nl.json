@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Geschiedenisdatabase kiezen",
+  "changeFile": "Bestand wijzigen",
+  "dropHint": "Sleep een kopie van History of places.sqlite hierheen",
+  "privacy": "Lokaal verwerkt. Er worden geen pagina’s uit je geschiedenis geopend.",
+  "example": "Voorbeeld proberen",
+  "clear": "Wissen",
+  "download": "CSV downloaden",
+  "busy": "Bezoeken lezen…",
+  "error": "De database kon niet worden gelezen. Sluit de browser die deze maakte en probeer een nieuwe kopie.",
+  "large": "Gebruik een database tot 100 MiB met maximaal 250.000 bezoeken. Ook de CSV mag maximaal 100 MiB zijn.",
+  "invalid": "Kies het SQLite-bestand History van Chrome of Edge of places.sqlite van Firefox. JSON en ZIP worden niet ondersteund.",
+  "empty": "Geen bezoeken in deze database gevonden.",
+  "total": "Bezoeken",
+  "sites": "Unieke hostnamen",
+  "preview": "Maximaal 10 recente bezoeken. De CSV bevat volledige URL’s, inclusief eventuele privézoektermen.",
+  "time": "Bezocht (UTC)",
+  "host": "Hostnaam",
+  "title": "Paginatitel",
+  "sampleArticle": "Kaart van het stadspark",
+  "sampleBook": "Openingstijden bibliotheek"
+}
