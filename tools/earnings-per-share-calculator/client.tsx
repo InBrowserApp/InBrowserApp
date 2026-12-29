@@ -101,6 +101,8 @@ export default function EarningsPerShareCalculator({
             variant="ghost"
             className={action}
             disabled={empty}
+            // Blur validation could move Clear between mouse down and click.
+            onMouseDown={(event) => event.preventDefault()}
             onClick={() => {
               update(blank)
               first.current?.focus()
