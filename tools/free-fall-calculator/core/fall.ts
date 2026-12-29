@@ -35,21 +35,30 @@ export function calculate(
   const factor = (key: Field) => units[key][selected[key]]!
   const x = input.mul(factor(field))
   const kmhPerMps = new D(3.6)
-  const time =
-    field === "height"
-      ? x.mul(2).div(g).sqrt()
-      : field === "speed"
-        ? x.div(g.mul(kmhPerMps))
-        : x
-  const height =
-    field === "time"
-      ? g.mul(x.pow(2)).div(2)
-      : field === "speed"
-        ? x.pow(2).div(g.mul(2).mul(kmhPerMps.pow(2)))
-        : x
-  const speedSI = field === "height" ? x.mul(2).mul(g).sqrt() : g.mul(time)
-  const speed =
-    field === "speed" ? input : speedSI.mul(kmhPerMps).div(factor("speed"))
+  const toSpeed = (mps: Decimal) => mps.mul(kmhPerMps).div(factor("speed"))
+
+  // Derive each result directly. Rounding an intermediate time can change
+  // which way a speed at a rounding midpoint is displayed.
+  let height: Decimal, time: Decimal, speed: Decimal
+  switch (field) {
+    case "height":
+      height = input
+      time = x.mul(2).div(g).sqrt().div(factor("time"))
+      speed = toSpeed(x.mul(2).mul(g).sqrt())
+      break
+    case "time":
+      height = g.mul(x.pow(2)).div(2).div(factor("height"))
+      time = input
+      speed = toSpeed(g.mul(x))
+      break
+    case "speed":
+      height = x
+        .pow(2)
+        .div(g.mul(2).mul(kmhPerMps.pow(2)).mul(factor("height")))
+      time = x.div(g.mul(kmhPerMps).mul(factor("time")))
+      speed = input
+      break
+  }
 
   const formatter = new Intl.NumberFormat(lang, {
     maximumSignificantDigits: 10,
@@ -59,8 +68,8 @@ export function calculate(
     formatter.format(value.toFixed() as `${number}`)
   return {
     result: {
-      height: format(height.div(factor("height"))),
-      time: format(time.div(factor("time"))),
+      height: format(height),
+      time: format(time),
       speed: format(speed),
     },
   }

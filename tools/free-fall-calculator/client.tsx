@@ -51,17 +51,15 @@ export default function FreeFallCalculator({
       gravity[b].toLocaleString(lang, { maximumFractionDigits: 5 }) + " m/s²"
     )
   const unknown = fields.filter((k) => k !== known)
+  const measurement = (key: Field, value: string) =>
+    m[key] + " = " + isolate(value + " " + selected[key])
   const measurements = result
-    ? unknown
-        .map(
-          (key) => m[key] + " = " + isolate(result[key] + " " + selected[key])
-        )
-        .join("\n")
+    ? unknown.map((key) => measurement(key, result[key])).join("\n")
     : ""
   const copy = measurements
     ? [
         describe(body),
-        m[known] + " = " + isolate(draft[known].trim() + " " + selected[known]),
+        measurement(known, draft[known].trim()),
         measurements,
       ].join("\n")
     : ""
