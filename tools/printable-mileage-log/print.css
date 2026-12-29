@@ -1,0 +1,120 @@
+.mileage-print {
+  display: none;
+}
+.mileage-heading,
+.mileage-info,
+.mileage-info > div {
+  display: flex;
+  align-items: baseline;
+  gap: 1em;
+}
+.mileage-heading {
+  justify-content: space-between;
+}
+.mileage-heading h2 {
+  font-weight: 600;
+  font-size: 1.5em;
+}
+.mileage-info {
+  margin-block: 1em;
+}
+.mileage-info > div {
+  flex: 1;
+  gap: 0.6em;
+}
+.mileage-info > div:after {
+  content: "";
+  flex: 1;
+  border-bottom: 1px solid currentColor;
+}
+.mileage-sheet table {
+  border-collapse: collapse;
+  width: 100%;
+  table-layout: fixed;
+  text-align: center;
+  line-height: 1.22;
+}
+.mileage-route {
+  width: 26%;
+}
+.mileage-date,
+.mileage-number {
+  width: 12%;
+}
+.mileage-sheet :is(th, td) {
+  border: 1px solid var(--border);
+}
+.mileage-sheet th {
+  padding: 0.35em;
+  background: var(--muted);
+  font-weight: 600;
+}
+.mileage-sheet td {
+  height: 2.8em;
+}
+.mileage-sheet tfoot th {
+  text-align: end;
+  padding-inline: 1em;
+}
+@media screen {
+  .mileage-preview {
+    min-width: 0;
+    border-radius: 0.75rem;
+    border: 1px solid var(--border);
+    padding: clamp(12px, 2vw, 24px);
+    font-size: clamp(12px, 1.4vw, 15px);
+  }
+  .mileage-scroll {
+    overflow-x: auto;
+  }
+  .mileage-scroll table {
+    min-width: 640px;
+  }
+  @media (max-width: 540px) {
+    .mileage-info {
+      display: grid;
+      gap: 0.5em;
+    }
+    .mileage-heading {
+      flex-wrap: wrap;
+      row-gap: 0.25em;
+    }
+  }
+}
+@media print {
+  @page mileage-a4 {
+    size: A4 landscape;
+    margin: 10mm;
+  }
+  @page mileage-letter {
+    size: letter landscape;
+    margin: 10mm;
+  }
+  body:has(> .mileage-print) {
+    display: block !important;
+    margin: 0 !important;
+    background: white !important;
+  }
+  body:has(> .mileage-print) > :not(.mileage-print) {
+    display: none !important;
+  }
+  .mileage-print {
+    display: block;
+    page: mileage-a4;
+    color: #111;
+    background: white;
+    --border: #777;
+    --muted: white;
+    font-size: 10pt;
+    overflow-wrap: anywhere;
+  }
+  .mileage-print[data-size="Letter"] {
+    page: mileage-letter;
+  }
+  .mileage-sheet td {
+    height: 11.5mm;
+  }
+  .mileage-print[data-size="Letter"] td {
+    height: 12mm;
+  }
+}

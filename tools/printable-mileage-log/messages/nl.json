@@ -1,0 +1,20 @@
+{
+  "unit": "Afstandseenheid",
+  "miles": "Mijl",
+  "km": "Kilometer",
+  "paper": "Papierformaat",
+  "letter": "US Letter",
+  "print": "Afdrukken of opslaan als pdf",
+  "title": "Rittenregistratie",
+  "driver": "Bestuurder",
+  "vehicle": "Voertuig",
+  "period": "Periode",
+  "date": "Datum",
+  "route": "Van / Naar",
+  "purpose": "Doel van de rit",
+  "odometer": "Tellerstand",
+  "start": "Begin",
+  "end": "Eind",
+  "distance": "Afstand",
+  "total": "Totale afstand"
+}

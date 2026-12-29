@@ -1,0 +1,20 @@
+{
+  "unit": "Unit jarak",
+  "miles": "Batu",
+  "km": "Kilometer",
+  "paper": "Saiz kertas",
+  "letter": "US Letter",
+  "print": "Cetak atau simpan PDF",
+  "title": "Buku log perjalanan kenderaan",
+  "driver": "Pemandu",
+  "vehicle": "Kenderaan",
+  "period": "Tempoh",
+  "date": "Tarikh",
+  "route": "Dari / Ke",
+  "purpose": "Tujuan",
+  "odometer": "Odometer",
+  "start": "Awal",
+  "end": "Akhir",
+  "distance": "Jarak",
+  "total": "Jumlah jarak"
+}

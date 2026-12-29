@@ -1,0 +1,20 @@
+{
+  "unit": "Entfernungseinheit",
+  "miles": "Meilen",
+  "km": "Kilometer",
+  "paper": "Papierformat",
+  "letter": "US Letter",
+  "print": "Drucken oder als PDF speichern",
+  "title": "Fahrtenbuch",
+  "driver": "Fahrer",
+  "vehicle": "Fahrzeug",
+  "period": "Zeitraum",
+  "date": "Datum",
+  "route": "Von / Nach",
+  "purpose": "Fahrtzweck",
+  "odometer": "Zählerstand",
+  "start": "Start",
+  "end": "Ende",
+  "distance": "Strecke",
+  "total": "Gesamtstrecke"
+}

@@ -5843,6 +5843,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-medication-tracker",
   },
   {
+    category: "document",
+    name: "Rittenregistratie om af te drukken",
+    slug: "printable-mileage-log",
+  },
+  {
     category: "time",
     name: "Maandkalender om af te drukken",
     slug: "printable-monthly-calendar",

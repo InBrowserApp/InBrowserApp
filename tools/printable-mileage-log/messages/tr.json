@@ -1,0 +1,20 @@
+{
+  "unit": "Mesafe birimi",
+  "miles": "Mil",
+  "km": "Kilometre",
+  "paper": "Kâğıt boyutu",
+  "letter": "US Letter",
+  "print": "Yazdır veya PDF olarak kaydet",
+  "title": "Araç kilometre takip formu",
+  "driver": "Sürücü",
+  "vehicle": "Araç",
+  "period": "Dönem",
+  "date": "Tarih",
+  "route": "Nereden / Nereye",
+  "purpose": "Yolculuk amacı",
+  "odometer": "Araç sayacı",
+  "start": "Başlangıç",
+  "end": "Bitiş",
+  "distance": "Mesafe",
+  "total": "Toplam mesafe"
+}

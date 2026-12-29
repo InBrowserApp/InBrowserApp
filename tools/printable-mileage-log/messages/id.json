@@ -1,0 +1,20 @@
+{
+  "unit": "Satuan jarak",
+  "miles": "Mil",
+  "km": "Kilometer",
+  "paper": "Ukuran kertas",
+  "letter": "US Letter",
+  "print": "Cetak atau simpan PDF",
+  "title": "Catatan perjalanan kendaraan",
+  "driver": "Pengemudi",
+  "vehicle": "Kendaraan",
+  "period": "Periode",
+  "date": "Tanggal",
+  "route": "Dari / Ke",
+  "purpose": "Keperluan",
+  "odometer": "Odometer",
+  "start": "Awal",
+  "end": "Akhir",
+  "distance": "Jarak",
+  "total": "Total jarak"
+}

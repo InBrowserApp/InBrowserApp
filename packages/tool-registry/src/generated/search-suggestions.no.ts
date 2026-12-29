@@ -5843,6 +5843,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-medication-tracker",
   },
   {
+    category: "document",
+    name: "Kjørebok til utskrift",
+    slug: "printable-mileage-log",
+  },
+  {
     category: "time",
     name: "Månedskalender til utskrift",
     slug: "printable-monthly-calendar",

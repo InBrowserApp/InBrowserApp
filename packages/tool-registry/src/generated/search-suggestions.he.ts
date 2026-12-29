@@ -5843,6 +5843,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-medication-tracker",
   },
   {
+    category: "document",
+    name: "יומן נסיעות להדפסה",
+    slug: "printable-mileage-log",
+  },
+  {
     category: "time",
     name: "לוח שנה חודשי להדפסה",
     slug: "printable-monthly-calendar",

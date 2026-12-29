@@ -1,0 +1,20 @@
+{
+  "unit": "距离单位",
+  "miles": "英里",
+  "km": "公里",
+  "paper": "纸张大小",
+  "letter": "美式信纸",
+  "print": "打印或保存为 PDF",
+  "title": "车辆行驶里程记录表",
+  "driver": "驾驶员",
+  "vehicle": "车辆",
+  "period": "记录期间",
+  "date": "日期",
+  "route": "起点 / 终点",
+  "purpose": "用车事由",
+  "odometer": "里程表读数",
+  "start": "出发时",
+  "end": "到达时",
+  "distance": "行驶里程",
+  "total": "总里程"
+}

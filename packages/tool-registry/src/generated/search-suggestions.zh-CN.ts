@@ -5843,6 +5843,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-medication-tracker",
   },
   {
+    category: "document",
+    name: "可打印的车辆行驶里程记录表",
+    slug: "printable-mileage-log",
+  },
+  {
     category: "time",
     name: "可打印月历",
     slug: "printable-monthly-calendar",

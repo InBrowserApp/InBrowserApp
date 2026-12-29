@@ -1,0 +1,20 @@
+{
+  "unit": "距離の単位",
+  "miles": "マイル",
+  "km": "キロメートル",
+  "paper": "用紙サイズ",
+  "letter": "レター",
+  "print": "印刷・PDF保存",
+  "title": "走行距離記録表",
+  "driver": "運転者",
+  "vehicle": "車両",
+  "period": "期間",
+  "date": "日付",
+  "route": "出発地 / 到着地",
+  "purpose": "運転目的",
+  "odometer": "積算距離計",
+  "start": "出発時",
+  "end": "到着時",
+  "distance": "走行距離",
+  "total": "合計距離"
+}

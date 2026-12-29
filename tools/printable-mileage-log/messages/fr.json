@@ -1,0 +1,20 @@
+{
+  "unit": "Unité de distance",
+  "miles": "Miles",
+  "km": "Kilomètres",
+  "paper": "Format du papier",
+  "letter": "US Letter",
+  "print": "Imprimer ou enregistrer en PDF",
+  "title": "Carnet de kilométrage",
+  "driver": "Conducteur",
+  "vehicle": "Véhicule",
+  "period": "Période",
+  "date": "Date",
+  "route": "Départ / Arrivée",
+  "purpose": "Motif du trajet",
+  "odometer": "Compteur",
+  "start": "Départ",
+  "end": "Arrivée",
+  "distance": "Distance",
+  "total": "Distance totale"
+}

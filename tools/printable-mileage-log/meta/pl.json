@@ -1,0 +1,4 @@
+{
+  "name": "Ewidencja przebiegu pojazdu do druku",
+  "description": "Wydrukuj pustą ewidencję przebiegu pojazdu na A4 lub US Letter albo zapisz PDF. Wpisuj trasę, cel, stany licznika i dystans w kilometrach lub milach."
+}

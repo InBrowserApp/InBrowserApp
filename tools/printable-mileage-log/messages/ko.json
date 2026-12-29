@@ -1,0 +1,20 @@
+{
+  "unit": "거리 단위",
+  "miles": "마일",
+  "km": "킬로미터",
+  "paper": "용지 크기",
+  "letter": "미국 레터",
+  "print": "인쇄 또는 PDF 저장",
+  "title": "차량 운행일지",
+  "driver": "운전자",
+  "vehicle": "차량",
+  "period": "기간",
+  "date": "날짜",
+  "route": "출발지 / 도착지",
+  "purpose": "운행 목적",
+  "odometer": "주행거리계",
+  "start": "출발",
+  "end": "도착",
+  "distance": "주행거리",
+  "total": "총 주행거리"
+}
