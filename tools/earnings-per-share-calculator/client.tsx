@@ -22,6 +22,8 @@ export default function EarningsPerShareCalculator({
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const [input, update] = useState(blank)
+  const [editing, setEditing] = useState<Field>()
+  const empty = Object.values(input).every((v) => !v.trim())
   const { result, errors } = calculate(input, lang)
   const rows = [
     [m.eps, result?.eps],
@@ -33,8 +35,10 @@ export default function EarningsPerShareCalculator({
     ? rows.map(([label, value]) => label + " · " + isolate(value!)).join("\n")
     : ""
   function field(key: Field) {
-    const name = id + key,
-      error = errors[key]
+    const name = id + key
+    const pending =
+      editing === key && /^[+−－＋-]?[.,٫．，]?$/.test(input[key].trim())
+    const error = pending ? undefined : errors[key]
     return (
       <div className="grid min-w-0 gap-2">
         <Label htmlFor={name} className="leading-snug">
@@ -48,7 +52,9 @@ export default function EarningsPerShareCalculator({
           inputMode={key === "income" ? "text" : "decimal"}
           required={key !== "preferred"}
           autoComplete="off"
-          placeholder={key === "preferred" ? "0" : example[key]}
+          placeholder={key === "preferred" ? "0" : undefined}
+          onFocus={() => setEditing(key)}
+          onBlur={() => setEditing(undefined)}
           value={input[key]}
           onChange={(e) =>
             update({
@@ -84,7 +90,11 @@ export default function EarningsPerShareCalculator({
           <Button
             variant="outline"
             className={action}
-            onClick={() => update(example)}
+            disabled={!empty}
+            onClick={() => {
+              update(example)
+              first.current?.focus()
+            }}
           >
             <BookOpen />
             {m.example}
@@ -92,7 +102,7 @@ export default function EarningsPerShareCalculator({
           <Button
             variant="ghost"
             className={action}
-            disabled={!Object.values(input).some(Boolean)}
+            disabled={empty}
             onClick={() => {
               update(blank)
               first.current?.focus()

@@ -30,6 +30,7 @@ export function calculate(input: typeof blank, lang: string) {
     else if (key === "preferred" && n.lt(0)) errors[key] = "nonnegative"
     else if (key === "shares" && n.lte(0)) errors[key] = "positive"
     else return n
+    return undefined
   }
   const income = read("income"),
     preferred = read("preferred"),
