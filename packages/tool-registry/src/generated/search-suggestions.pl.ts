@@ -1443,6 +1443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "coordinate-plane-generator",
   },
   {
+    category: "pdf",
+    name: "Szablon notatek Cornella",
+    slug: "cornell-notes-template",
+  },
+  {
     category: "math",
     name: "Kalkulator macierzy korelacji",
     slug: "correlation-matrix-calculator",

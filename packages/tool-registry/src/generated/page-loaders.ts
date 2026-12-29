@@ -389,6 +389,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "cooper-test-calculator": () => import("@tool/cooper-test-calculator/page"),
   "coordinate-plane-generator": () =>
     import("@tool/coordinate-plane-generator/page"),
+  "cornell-notes-template": () => import("@tool/cornell-notes-template/page"),
   "correlation-matrix-calculator": () =>
     import("@tool/correlation-matrix-calculator/page"),
   "countdown-to-date": () => import("@tool/countdown-to-date/page"),

@@ -1443,6 +1443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "coordinate-plane-generator",
   },
   {
+    category: "pdf",
+    name: "قالب ملاحظات كورنيل",
+    slug: "cornell-notes-template",
+  },
+  {
     category: "math",
     name: "حاسبة مصفوفة الارتباط",
     slug: "correlation-matrix-calculator",

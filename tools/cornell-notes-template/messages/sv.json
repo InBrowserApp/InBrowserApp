@@ -1,0 +1,16 @@
+{
+  "paper": "Pappersstorlek",
+  "letter": "US Letter",
+  "style": "Anteckningsfält",
+  "lined": "Linjerat",
+  "grid": "Rutat",
+  "blank": "Tomt",
+  "side": "Stödordskolumn",
+  "left": "Vänster",
+  "right": "Höger",
+  "preview": "Förhandsvisning av Cornell-anteckningar",
+  "download": "Ladda ner PDF",
+  "preparing": "Förbereder PDF…",
+  "failed": "Det gick inte att ladda ner PDF-filen. Försök igen. Ladda om sidan om problemet kvarstår.",
+  "hint": "Skriv ut i faktisk storlek (100 %). Välj antal kopior i utskriftsdialogen."
+}

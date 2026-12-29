@@ -1,0 +1,16 @@
+{
+  "paper": "紙張大小",
+  "letter": "US Letter",
+  "style": "筆記區",
+  "lined": "橫線",
+  "grid": "方格",
+  "blank": "空白",
+  "side": "提示欄",
+  "left": "左側",
+  "right": "右側",
+  "preview": "康乃爾筆記預覽",
+  "download": "下載 PDF",
+  "preparing": "正在產生 PDF…",
+  "failed": "PDF 下載失敗，請再試一次。若仍無法下載，請重新整理頁面。",
+  "hint": "以實際大小（100%）列印，在列印對話方塊中選擇份數。"
+}

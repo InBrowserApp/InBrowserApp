@@ -1443,6 +1443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "coordinate-plane-generator",
   },
   {
+    category: "pdf",
+    name: "Шаблон конспекта по методу Корнелла",
+    slug: "cornell-notes-template",
+  },
+  {
     category: "math",
     name: "Калькулятор корреляционной матрицы",
     slug: "correlation-matrix-calculator",

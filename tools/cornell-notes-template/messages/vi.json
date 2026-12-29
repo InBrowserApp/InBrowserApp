@@ -1,0 +1,16 @@
+{
+  "paper": "Khổ giấy",
+  "letter": "US Letter",
+  "style": "Vùng ghi chép",
+  "lined": "Dòng kẻ",
+  "grid": "Ô lưới",
+  "blank": "Để trống",
+  "side": "Cột gợi ý",
+  "left": "Bên trái",
+  "right": "Bên phải",
+  "preview": "Xem trước ghi chép Cornell",
+  "download": "Tải PDF",
+  "preparing": "Đang chuẩn bị PDF…",
+  "failed": "Không tải được tệp PDF. Hãy thử lại. Nếu vẫn gặp lỗi, hãy tải lại trang.",
+  "hint": "In ở kích thước thực (100%). Chọn số bản trong hộp thoại in."
+}
