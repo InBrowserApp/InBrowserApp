@@ -36,3 +36,13 @@ export const guardCsvDelimiters = (value: string) =>
     /([;\t\r\n])(?=[\p{Default_Ignorable_Code_Point}\p{Zs}]*[=+@\-＝＋＠－])/gu,
     "$1'"
   )
+
+export type HistoryCsvResult =
+  | { error: "large" | "invalid" | "error" | "empty" }
+  | { total: number; sites: number; preview: string[][]; file: Blob }
+
+export function previewCell(value: string) {
+  return value.length > 512
+    ? value.slice(0, 511).replace(/[\uD800-\uDBFF]$/, "") + "…"
+    : value
+}

@@ -108,7 +108,11 @@ test("rejects unrelated or malformed databases without returning partial data", 
     expect(await run(file(sql))).toEqual({ error: "invalid" })
   }
   expect(
-    await run(file("CREATE TABLE visits(id);CREATE TABLE urls(id)"))
+    await run(
+      file(
+        "CREATE TABLE visits(id INTEGER PRIMARY KEY);CREATE TABLE urls(id INTEGER PRIMARY KEY)"
+      )
+    )
   ).toEqual({ error: "error" })
 })
 
@@ -129,3 +133,24 @@ test("stops at visit and CSV byte limits without a partial download", async () =
     expect(await run(source)).toEqual({ error: "large" })
   }
 })
+
+test.each([
+  ["urls", "visits", "url", "visit_time", "13348540800123456"],
+  [
+    "moz_places",
+    "moz_historyvisits",
+    "place_id",
+    "visit_date",
+    "1704067200123456",
+  ],
+])(
+  "rejects duplicate page IDs in %s instead of inventing visits",
+  async (pages, visits, key, time, value) => {
+    const source = file(`
+ CREATE TABLE ${pages}(id INTEGER,url TEXT,title TEXT, PRIMARY KEY(id,url));
+ INSERT INTO ${pages} VALUES(1,'https://one.example/','One'),(1,'https://two.example/','Two');
+ CREATE TABLE ${visits}(id INTEGER PRIMARY KEY,${key} INTEGER,${time} INTEGER);
+ INSERT INTO ${visits} VALUES(1,1,${value});`)
+    expect(await run(source)).toEqual({ error: "invalid" })
+  }
+)

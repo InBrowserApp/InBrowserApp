@@ -1,28 +1,41 @@
 import { maxBytes, maxVisits } from "../limits"
 import type { Database, SqlJsStatic } from "sql.js"
 import { writeCsv } from "@workspace/record-csv"
-import { guardCsvDelimiters } from "@workspace/record-csv/preview"
+import {
+  guardCsvDelimiters,
+  previewCell,
+  type HistoryCsvResult as Result,
+} from "@workspace/record-csv/preview"
 
 export type Source = File | { titles: [string, string] }
-export type Result =
-  | { error: "large" | "invalid" | "error" | "empty" }
-  | { total: number; sites: number; preview: string[][]; file: Blob }
+export type { Result }
 
 const chromiumEpoch = 11644473600000000n
 const headers = ["visited_utc", "hostname", "title", "url"]
 const formula = /^[\s\p{Default_Ignorable_Code_Point}]*[=+@\-＝＋＠－]/u
 
 function exportVisits(db: Database): Result {
+  // Both formats use a single integer primary key. A duplicate page ID
+  // would multiply visits in the join.
   const tables = new Set(
     db
       .exec(
-        "SELECT name FROM pragma_table_list WHERE schema='main' AND type='table'"
+        `SELECT t.name
+         FROM pragma_table_list AS t JOIN pragma_table_info(t.name) AS c
+         WHERE t.schema='main' AND t.type='table'
+           AND t.name IN ('moz_places','moz_historyvisits','urls','visits')
+           AND c.pk > 0
+         GROUP BY t.name
+         HAVING count(*)=1 AND c.name='id' AND c.type='INTEGER'`
       )[0]
       ?.values.flat()
   )
   const firefox = tables.has("moz_historyvisits") && tables.has("moz_places")
   if (!firefox && !(tables.has("visits") && tables.has("urls")))
     return { error: "invalid" }
+  const visits = firefox ? "moz_historyvisits" : "visits"
+  const count = db.exec(`SELECT count(*) FROM ${visits}`)[0]!.values[0]![0]
+  if (Number(count) > maxVisits) return { error: "large" }
   // Chromium microseconds exceed Number.MAX_SAFE_INTEGER. Read the integer as text.
   const query = firefox
     ? "SELECT CAST(v.visit_date AS TEXT), p.url, p.title FROM moz_historyvisits v LEFT JOIN moz_places p ON p.id=v.place_id ORDER BY v.visit_date DESC, v.id DESC"
@@ -45,7 +58,7 @@ function exportVisits(db: Database): Result {
   }
   try {
     while (stmt.step()) {
-      if (++total > maxVisits) return { error: "large" }
+      total++
       const [time, url, title] = stmt.get()
       if (
         typeof time !== "string" ||
@@ -69,16 +82,7 @@ function exportVisits(db: Database): Result {
       }
       if (host) hosts.add(host)
       const row = [utc, host, title ?? "", url]
-      if (total <= 10)
-        preview.push(
-          row
-            .slice(0, 3)
-            .map((value) =>
-              value.length > 512
-                ? value.slice(0, 511).replace(/[\uD800-\uDBFF]$/, "") + "…"
-                : value
-            )
-        )
+      if (total <= 10) preview.push(row.slice(0, 3).map(previewCell))
       length += url.length + host.length + (title?.length ?? 0) + utc.length
       if (length + bytes > maxBytes) return { error: "large" }
       batch.push(row.map(guardCsvDelimiters))
