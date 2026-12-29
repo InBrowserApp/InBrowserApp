@@ -20,7 +20,7 @@ export function calculate(
   lang: string
 ) {
   const errors: Partial<
-    Record<Field, "nonnegative" | "angleError" | "positive" | "limit" | "limit">
+    Record<Field, "nonnegative" | "angleError" | "positive" | "limit">
   > = {}
   const values: Partial<Record<Field, Decimal>> = {}
   for (const key of fields) {
