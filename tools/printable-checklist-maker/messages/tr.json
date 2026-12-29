@@ -1,0 +1,15 @@
+{
+  "title": "Başlık (isteğe bağlı)",
+  "items": "Kontrol listesi maddeleri",
+  "hint": "Her satıra bir madde yazın. Kutucuklu 22 boş satır için alanı boş bırakın.",
+  "paper": "Kağıt boyutu",
+  "letter": "US Letter",
+  "example": "Örneği dene",
+  "clear": "Temizle",
+  "print": "Yazdır veya PDF olarak kaydet",
+  "preview": "Önizleme",
+  "blank": "Boş kontrol listesi",
+  "sampleTitle": "Evden çıkmadan önce",
+  "sample": "Şarj cihazlarını çantaya koy\nBitkileri sula\nPencereleri kapat\nAnahtarları al",
+  "large": "Listeyi her biri en fazla 500 madde ve 100.000 karakter içeren küçük gruplara ayırın."
+}

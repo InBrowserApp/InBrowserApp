@@ -1,0 +1,15 @@
+{
+  "title": "Tittel (valgfritt)",
+  "items": "Punkter på sjekklisten",
+  "hint": "Ett punkt per linje. La feltet stå tomt for å få 22 linjer med avkrysningsbokser.",
+  "paper": "Papirstørrelse",
+  "letter": "US Letter",
+  "example": "Prøv et eksempel",
+  "clear": "Tøm",
+  "print": "Skriv ut eller lagre som PDF",
+  "preview": "Forhåndsvisning",
+  "blank": "Tom sjekkliste",
+  "sampleTitle": "Før du drar hjemmefra",
+  "sample": "Pakk ladere\nVann plantene\nLukk vinduene\nTa med nøklene",
+  "large": "Del listen i mindre deler med opptil 500 punkter og 100 000 tegn i hver."
+}

@@ -156192,6 +156192,142 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "printable-checklist-maker",
+    category: "document",
+    secondaryCategories: ["pdf"],
+    icon: "list-todo",
+    tags: [
+      "printable checklist",
+      "blank checklist template",
+      "checklist maker",
+      "packing list",
+      "checkboxes",
+      "to-do list PDF",
+    ],
+    locales: {
+      ar: {
+        name: "أداة إنشاء قوائم تحقق قابلة للطباعة",
+        description:
+          "اطبع قائمة تحقق فارغة أو الصق مهمة في كل سطر لإنشاء قائمة مخصصة بمربعات اختيار. اختر A4 أو Letter الأمريكي واطبع القائمة أو احفظها بتنسيق PDF من متصفحك.",
+      },
+      de: {
+        name: "Checkliste zum Ausdrucken erstellen",
+        description:
+          "Drucke eine leere Checkliste aus oder füge eine Aufgabe pro Zeile ein, um eine eigene Checkliste mit Kästchen zu erstellen. Wähle A4 oder US Letter und drucke sie im Browser aus oder speichere sie als PDF.",
+      },
+      en: {
+        name: "Printable Checklist Maker",
+        description:
+          "Print a blank checklist or paste one task per line to make a custom checklist with boxes. Choose A4 or US Letter and print or save as PDF in your browser.",
+      },
+      es: {
+        name: "Crear lista de verificación para imprimir",
+        description:
+          "Imprime una lista de verificación en blanco o pega una tarea por línea para crear una lista personalizada con casillas. Elige A4 o Carta (EE. UU.) e imprime o guarda como PDF desde el navegador.",
+      },
+      fr: {
+        name: "Créer une liste à cocher à imprimer",
+        description:
+          "Imprimez une liste à cocher vierge ou collez une tâche par ligne pour créer une liste personnalisée avec des cases. Choisissez le format A4 ou US Letter et imprimez ou enregistrez en PDF dans votre navigateur.",
+      },
+      he: {
+        name: "יוצר רשימות בדיקה להדפסה",
+        description:
+          "הדפיסו רשימת בדיקה ריקה או הדביקו משימה אחת בכל שורה כדי ליצור רשימה מותאמת עם תיבות סימון. בחרו A4 או Letter אמריקאי והדפיסו או שמרו כקובץ PDF בדפדפן.",
+      },
+      hi: {
+        name: "प्रिंट करने योग्य चेकलिस्ट बनाने का टूल",
+        description:
+          "खाली चेकलिस्ट प्रिंट करें या हर पंक्ति में एक काम पेस्ट करके चेकबॉक्स वाली अपनी चेकलिस्ट बनाएँ। A4 या US Letter चुनें और ब्राउज़र में प्रिंट करें या PDF के रूप में सेव करें।",
+      },
+      id: {
+        name: "Pembuat Daftar Periksa untuk Dicetak",
+        description:
+          "Cetak daftar periksa kosong atau tempel satu tugas per baris untuk membuat daftar khusus dengan kotak centang. Pilih A4 atau US Letter lalu cetak atau simpan sebagai PDF di browser.",
+      },
+      it: {
+        name: "Crea checklist da stampare",
+        description:
+          "Stampa una checklist vuota o incolla un’attività per riga per creare una lista personalizzata con caselle. Scegli A4 o US Letter e stampa o salva in PDF dal browser.",
+      },
+      ja: {
+        name: "印刷用チェックリスト作成ツール",
+        description:
+          "空白のチェックリストを印刷したり、1行に1項目ずつ貼り付けてチェックボックス付きのリストを作成したりできます。A4またはUSレターを選び、ブラウザから印刷またはPDFで保存できます。",
+      },
+      ko: {
+        name: "인쇄용 체크리스트 만들기",
+        description:
+          "빈 체크리스트를 인쇄하거나 한 줄에 한 작업씩 붙여 넣어 체크박스가 있는 맞춤 목록을 만드세요. A4 또는 미국 레터 용지를 선택하고 브라우저에서 인쇄하거나 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Pembuat Senarai Semak untuk Dicetak",
+        description:
+          "Cetak senarai semak kosong atau tampal satu tugas setiap baris untuk membuat senarai semak tersuai dengan kotak tanda. Pilih A4 atau US Letter dan cetak atau simpan sebagai PDF dalam pelayar anda.",
+      },
+      nl: {
+        name: "Checklist maken om af te drukken",
+        description:
+          "Druk een blanco checklist af of plak één taak per regel om een eigen checklist met vakjes te maken. Kies A4 of US Letter en druk de lijst af of sla deze op als pdf in je browser.",
+      },
+      no: {
+        name: "Lag sjekkliste til utskrift",
+        description:
+          "Skriv ut en tom sjekkliste eller lim inn én oppgave per linje for å lage en egen sjekkliste med avkrysningsbokser. Velg A4 eller US Letter og skriv ut eller lagre som PDF i nettleseren.",
+      },
+      pl: {
+        name: "Kreator list kontrolnych do druku",
+        description:
+          "Wydrukuj pustą listę kontrolną lub wklej po jednym zadaniu w wierszu, aby utworzyć własną listę z polami do zaznaczania. Wybierz A4 lub US Letter i wydrukuj listę albo zapisz ją jako PDF w przeglądarce.",
+      },
+      pt: {
+        name: "Criador de lista de verificação para imprimir",
+        description:
+          "Imprima uma lista de verificação em branco ou cole uma tarefa por linha para criar uma lista personalizada com caixas de seleção. Escolha A4 ou Carta dos EUA e imprima ou salve como PDF no navegador.",
+      },
+      ru: {
+        name: "Создать чек-лист для печати",
+        description:
+          "Распечатайте пустой чек-лист или вставьте по одной задаче в строку, чтобы создать свой список с полями для отметок. Выберите A4 или US Letter и распечатайте список либо сохраните его в PDF в браузере.",
+      },
+      sv: {
+        name: "Skapa checklista att skriva ut",
+        description:
+          "Skriv ut en tom checklista eller klistra in en uppgift per rad för att skapa en egen checklista med rutor. Välj A4 eller US Letter och skriv ut eller spara som PDF i webbläsaren.",
+      },
+      th: {
+        name: "เครื่องมือสร้างเช็กลิสต์สำหรับพิมพ์",
+        description:
+          "พิมพ์เช็กลิสต์เปล่าหรือวางงานหนึ่งอย่างต่อบรรทัดเพื่อสร้างเช็กลิสต์พร้อมช่องทำเครื่องหมาย เลือกกระดาษ A4 หรือ US Letter แล้วพิมพ์หรือบันทึกเป็น PDF ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Yazdırılabilir Kontrol Listesi Oluşturucu",
+        description:
+          "Boş bir kontrol listesi yazdırın veya her satıra bir görev yapıştırarak kutucuklu bir liste oluşturun. A4 ya da US Letter seçin ve tarayıcınızda yazdırın veya PDF olarak kaydedin.",
+      },
+      vi: {
+        name: "Công cụ tạo danh sách kiểm tra để in",
+        description:
+          "In danh sách kiểm tra trống hoặc dán mỗi công việc trên một dòng để tạo danh sách tùy chỉnh có ô đánh dấu. Chọn khổ A4 hoặc US Letter rồi in hoặc lưu dưới dạng PDF ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "可打印清单制作工具",
+        description:
+          "打印空白清单，或每行粘贴一项任务，制作带复选框的自定义清单。选择 A4 或美式信纸，在浏览器中打印或保存为 PDF。",
+      },
+      "zh-TW": {
+        name: "可列印清單製作工具",
+        description:
+          "列印空白清單，或每行貼上一項任務，製作附有核取方塊的自訂清單。選擇 A4 或美式信紙，在瀏覽器中列印或儲存為 PDF。",
+      },
+    },
+    relatedTools: [
+      "online-to-do-list",
+      "printable-weekly-schedule",
+      "printable-monthly-calendar",
+    ],
+  },
+  {
     slug: "printable-circle-templates",
     category: "pdf",
     secondaryCategories: ["math"],
@@ -378549,6 +378685,142 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "pdf-merger",
       "printable-monthly-calendar",
       "apple-health-to-csv-converter",
+    ],
+  },
+  "printable-checklist-maker": {
+    slug: "printable-checklist-maker",
+    category: "document",
+    secondaryCategories: ["pdf"],
+    icon: "list-todo",
+    tags: [
+      "printable checklist",
+      "blank checklist template",
+      "checklist maker",
+      "packing list",
+      "checkboxes",
+      "to-do list PDF",
+    ],
+    locales: {
+      ar: {
+        name: "أداة إنشاء قوائم تحقق قابلة للطباعة",
+        description:
+          "اطبع قائمة تحقق فارغة أو الصق مهمة في كل سطر لإنشاء قائمة مخصصة بمربعات اختيار. اختر A4 أو Letter الأمريكي واطبع القائمة أو احفظها بتنسيق PDF من متصفحك.",
+      },
+      de: {
+        name: "Checkliste zum Ausdrucken erstellen",
+        description:
+          "Drucke eine leere Checkliste aus oder füge eine Aufgabe pro Zeile ein, um eine eigene Checkliste mit Kästchen zu erstellen. Wähle A4 oder US Letter und drucke sie im Browser aus oder speichere sie als PDF.",
+      },
+      en: {
+        name: "Printable Checklist Maker",
+        description:
+          "Print a blank checklist or paste one task per line to make a custom checklist with boxes. Choose A4 or US Letter and print or save as PDF in your browser.",
+      },
+      es: {
+        name: "Crear lista de verificación para imprimir",
+        description:
+          "Imprime una lista de verificación en blanco o pega una tarea por línea para crear una lista personalizada con casillas. Elige A4 o Carta (EE. UU.) e imprime o guarda como PDF desde el navegador.",
+      },
+      fr: {
+        name: "Créer une liste à cocher à imprimer",
+        description:
+          "Imprimez une liste à cocher vierge ou collez une tâche par ligne pour créer une liste personnalisée avec des cases. Choisissez le format A4 ou US Letter et imprimez ou enregistrez en PDF dans votre navigateur.",
+      },
+      he: {
+        name: "יוצר רשימות בדיקה להדפסה",
+        description:
+          "הדפיסו רשימת בדיקה ריקה או הדביקו משימה אחת בכל שורה כדי ליצור רשימה מותאמת עם תיבות סימון. בחרו A4 או Letter אמריקאי והדפיסו או שמרו כקובץ PDF בדפדפן.",
+      },
+      hi: {
+        name: "प्रिंट करने योग्य चेकलिस्ट बनाने का टूल",
+        description:
+          "खाली चेकलिस्ट प्रिंट करें या हर पंक्ति में एक काम पेस्ट करके चेकबॉक्स वाली अपनी चेकलिस्ट बनाएँ। A4 या US Letter चुनें और ब्राउज़र में प्रिंट करें या PDF के रूप में सेव करें।",
+      },
+      id: {
+        name: "Pembuat Daftar Periksa untuk Dicetak",
+        description:
+          "Cetak daftar periksa kosong atau tempel satu tugas per baris untuk membuat daftar khusus dengan kotak centang. Pilih A4 atau US Letter lalu cetak atau simpan sebagai PDF di browser.",
+      },
+      it: {
+        name: "Crea checklist da stampare",
+        description:
+          "Stampa una checklist vuota o incolla un’attività per riga per creare una lista personalizzata con caselle. Scegli A4 o US Letter e stampa o salva in PDF dal browser.",
+      },
+      ja: {
+        name: "印刷用チェックリスト作成ツール",
+        description:
+          "空白のチェックリストを印刷したり、1行に1項目ずつ貼り付けてチェックボックス付きのリストを作成したりできます。A4またはUSレターを選び、ブラウザから印刷またはPDFで保存できます。",
+      },
+      ko: {
+        name: "인쇄용 체크리스트 만들기",
+        description:
+          "빈 체크리스트를 인쇄하거나 한 줄에 한 작업씩 붙여 넣어 체크박스가 있는 맞춤 목록을 만드세요. A4 또는 미국 레터 용지를 선택하고 브라우저에서 인쇄하거나 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Pembuat Senarai Semak untuk Dicetak",
+        description:
+          "Cetak senarai semak kosong atau tampal satu tugas setiap baris untuk membuat senarai semak tersuai dengan kotak tanda. Pilih A4 atau US Letter dan cetak atau simpan sebagai PDF dalam pelayar anda.",
+      },
+      nl: {
+        name: "Checklist maken om af te drukken",
+        description:
+          "Druk een blanco checklist af of plak één taak per regel om een eigen checklist met vakjes te maken. Kies A4 of US Letter en druk de lijst af of sla deze op als pdf in je browser.",
+      },
+      no: {
+        name: "Lag sjekkliste til utskrift",
+        description:
+          "Skriv ut en tom sjekkliste eller lim inn én oppgave per linje for å lage en egen sjekkliste med avkrysningsbokser. Velg A4 eller US Letter og skriv ut eller lagre som PDF i nettleseren.",
+      },
+      pl: {
+        name: "Kreator list kontrolnych do druku",
+        description:
+          "Wydrukuj pustą listę kontrolną lub wklej po jednym zadaniu w wierszu, aby utworzyć własną listę z polami do zaznaczania. Wybierz A4 lub US Letter i wydrukuj listę albo zapisz ją jako PDF w przeglądarce.",
+      },
+      pt: {
+        name: "Criador de lista de verificação para imprimir",
+        description:
+          "Imprima uma lista de verificação em branco ou cole uma tarefa por linha para criar uma lista personalizada com caixas de seleção. Escolha A4 ou Carta dos EUA e imprima ou salve como PDF no navegador.",
+      },
+      ru: {
+        name: "Создать чек-лист для печати",
+        description:
+          "Распечатайте пустой чек-лист или вставьте по одной задаче в строку, чтобы создать свой список с полями для отметок. Выберите A4 или US Letter и распечатайте список либо сохраните его в PDF в браузере.",
+      },
+      sv: {
+        name: "Skapa checklista att skriva ut",
+        description:
+          "Skriv ut en tom checklista eller klistra in en uppgift per rad för att skapa en egen checklista med rutor. Välj A4 eller US Letter och skriv ut eller spara som PDF i webbläsaren.",
+      },
+      th: {
+        name: "เครื่องมือสร้างเช็กลิสต์สำหรับพิมพ์",
+        description:
+          "พิมพ์เช็กลิสต์เปล่าหรือวางงานหนึ่งอย่างต่อบรรทัดเพื่อสร้างเช็กลิสต์พร้อมช่องทำเครื่องหมาย เลือกกระดาษ A4 หรือ US Letter แล้วพิมพ์หรือบันทึกเป็น PDF ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "Yazdırılabilir Kontrol Listesi Oluşturucu",
+        description:
+          "Boş bir kontrol listesi yazdırın veya her satıra bir görev yapıştırarak kutucuklu bir liste oluşturun. A4 ya da US Letter seçin ve tarayıcınızda yazdırın veya PDF olarak kaydedin.",
+      },
+      vi: {
+        name: "Công cụ tạo danh sách kiểm tra để in",
+        description:
+          "In danh sách kiểm tra trống hoặc dán mỗi công việc trên một dòng để tạo danh sách tùy chỉnh có ô đánh dấu. Chọn khổ A4 hoặc US Letter rồi in hoặc lưu dưới dạng PDF ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "可打印清单制作工具",
+        description:
+          "打印空白清单，或每行粘贴一项任务，制作带复选框的自定义清单。选择 A4 或美式信纸，在浏览器中打印或保存为 PDF。",
+      },
+      "zh-TW": {
+        name: "可列印清單製作工具",
+        description:
+          "列印空白清單，或每行貼上一項任務，製作附有核取方塊的自訂清單。選擇 A4 或美式信紙，在瀏覽器中列印或儲存為 PDF。",
+      },
+    },
+    relatedTools: [
+      "online-to-do-list",
+      "printable-weekly-schedule",
+      "printable-monthly-calendar",
     ],
   },
   "printable-circle-templates": {

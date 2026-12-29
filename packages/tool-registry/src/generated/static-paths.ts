@@ -106630,6 +106630,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "printable-checklist-maker",
+    language: "ar",
+  },
+  {
+    slug: "printable-checklist-maker",
+    language: "de",
+  },
+  {
+    slug: "printable-checklist-maker",
+    language: "en",
+  },
+  {
+    slug: "printable-checklist-maker",
+    language: "es",
+  },
+  {
+    slug: "printable-checklist-maker",
+    language: "fr",
+  },
+  {
+    slug: "printable-checklist-maker",
+    language: "he",
+  },
+  {
+    slug: "printable-checklist-maker",
+    language: "hi",
+  },
+  {
+    slug: "printable-checklist-maker",
+    language: "id",
+  },
+  {
+    slug: "printable-checklist-maker",
+    language: "it",
+  },
+  {
+    slug: "printable-checklist-maker",
+    language: "ja",
+  },
+  {
+    slug: "printable-checklist-maker",
+    language: "ko",
+  },
+  {
+    slug: "printable-checklist-maker",
+    language: "ms",
+  },
+  {
+    slug: "printable-checklist-maker",
+    language: "nl",
+  },
+  {
+    slug: "printable-checklist-maker",
+    language: "no",
+  },
+  {
+    slug: "printable-checklist-maker",
+    language: "pl",
+  },
+  {
+    slug: "printable-checklist-maker",
+    language: "pt",
+  },
+  {
+    slug: "printable-checklist-maker",
+    language: "ru",
+  },
+  {
+    slug: "printable-checklist-maker",
+    language: "sv",
+  },
+  {
+    slug: "printable-checklist-maker",
+    language: "th",
+  },
+  {
+    slug: "printable-checklist-maker",
+    language: "tr",
+  },
+  {
+    slug: "printable-checklist-maker",
+    language: "vi",
+  },
+  {
+    slug: "printable-checklist-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "printable-checklist-maker",
+    language: "zh-TW",
+  },
+  {
     slug: "printable-circle-templates",
     language: "ar",
   },
