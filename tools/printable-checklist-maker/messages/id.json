@@ -1,0 +1,15 @@
+{
+  "title": "Judul (opsional)",
+  "items": "Item daftar periksa",
+  "hint": "Satu item per baris. Biarkan kosong untuk mencetak 22 baris dengan kotak centang.",
+  "paper": "Ukuran kertas",
+  "letter": "US Letter",
+  "example": "Coba contoh",
+  "clear": "Hapus",
+  "print": "Cetak atau simpan sebagai PDF",
+  "preview": "Pratinjau",
+  "blank": "Daftar periksa kosong",
+  "sampleTitle": "Sebelum keluar rumah",
+  "sample": "Bawa pengisi daya\nSiram tanaman\nTutup jendela\nBawa kunci",
+  "large": "Bagi daftar menjadi beberapa bagian dengan maksimal 500 item dan 100.000 karakter per bagian."
+}

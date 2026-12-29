@@ -5803,6 +5803,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-blood-pressure-log",
   },
   {
+    category: "document",
+    name: "Checkliste zum Ausdrucken erstellen",
+    slug: "printable-checklist-maker",
+  },
+  {
     category: "pdf",
     name: "Kreisvorlagen zum Ausdrucken",
     slug: "printable-circle-templates",

@@ -1,0 +1,15 @@
+{
+  "title": "Titolo (facoltativo)",
+  "items": "Voci della checklist",
+  "hint": "Una voce per riga. Lascia il campo vuoto per stampare 22 righe con caselle da spuntare.",
+  "paper": "Formato carta",
+  "letter": "US Letter",
+  "example": "Prova un esempio",
+  "clear": "Cancella",
+  "print": "Stampa o salva come PDF",
+  "preview": "Anteprima",
+  "blank": "Checklist vuota",
+  "sampleTitle": "Prima di uscire di casa",
+  "sample": "Mettere in valigia i caricabatterie\nAnnaffiare le piante\nChiudere le finestre\nPrendere le chiavi",
+  "large": "Dividi la lista in gruppi di massimo 500 voci e 100.000 caratteri ciascuno."
+}

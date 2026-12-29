@@ -1,0 +1,15 @@
+{
+  "title": "Título (opcional)",
+  "items": "Elementos de la lista",
+  "hint": "Una tarea por línea. Deja el campo vacío para imprimir 22 renglones con casillas.",
+  "paper": "Tamaño del papel",
+  "letter": "Carta (EE. UU.)",
+  "example": "Probar un ejemplo",
+  "clear": "Borrar",
+  "print": "Imprimir o guardar como PDF",
+  "preview": "Vista previa",
+  "blank": "Lista de verificación en blanco",
+  "sampleTitle": "Antes de salir de casa",
+  "sample": "Guardar los cargadores\nRegar las plantas\nCerrar las ventanas\nLlevar las llaves",
+  "large": "Divide la lista en grupos de hasta 500 elementos y 100.000 caracteres cada uno."
+}

@@ -5803,6 +5803,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-blood-pressure-log",
   },
   {
+    category: "document",
+    name: "เครื่องมือสร้างเช็กลิสต์สำหรับพิมพ์",
+    slug: "printable-checklist-maker",
+  },
+  {
     category: "pdf",
     name: "แม่แบบวงกลมสำหรับพิมพ์",
     slug: "printable-circle-templates",

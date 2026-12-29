@@ -1,0 +1,15 @@
+{
+  "title": "Titel (valfritt)",
+  "items": "Punkter på checklistan",
+  "hint": "En punkt per rad. Lämna fältet tomt för att få 22 rader med kryssrutor.",
+  "paper": "Pappersstorlek",
+  "letter": "US Letter",
+  "example": "Prova ett exempel",
+  "clear": "Rensa",
+  "print": "Skriv ut eller spara som PDF",
+  "preview": "Förhandsvisning",
+  "blank": "Tom checklista",
+  "sampleTitle": "Innan du lämnar hemmet",
+  "sample": "Packa laddare\nVattna växterna\nStäng fönstren\nTa med nycklarna",
+  "large": "Dela upp listan i mindre delar med högst 500 punkter och 100 000 tecken i varje."
+}
