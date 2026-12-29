@@ -44,13 +44,13 @@ export default function PriceToBookCalculator({
         .filter(Boolean)
         .join("\n")
     : ""
-  function field(key: Field, label: string) {
+  function field(key: Field) {
     const name = id + key,
       error = errors[key]
     return (
       <div className="grid min-w-0 gap-2">
         <Label htmlFor={name} className="leading-snug">
-          {label}
+          {m[key]}
         </Label>
         <Input
           id={name}
@@ -99,13 +99,13 @@ export default function PriceToBookCalculator({
             </Button>
           ))}
         </div>
-        {field("price", m.price)}
+        {field("price")}
         {share ? (
-          field("book", m.book)
+          field("book")
         ) : (
           <>
-            {field("equity", m.equity)}
-            {field("shares", m.shares)}
+            {field("equity")}
+            {field("shares")}
           </>
         )}
         <p id={id + "hint"} className="text-sm text-muted-foreground">
@@ -135,11 +135,14 @@ export default function PriceToBookCalculator({
         </div>
       </fieldset>
       <section className={panel + " bg-muted/30"}>
-        <dl className="grid gap-4 tabular-nums">
+        <dl
+          aria-live="polite"
+          aria-atomic="true"
+          className="grid gap-4 tabular-nums"
+        >
           {rows.map(([label, value], i) => (
             <div
               key={label}
-              aria-live={i === 0 ? "polite" : undefined}
               className={
                 i === 0
                   ? "grid gap-1"
