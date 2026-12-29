@@ -54,6 +54,7 @@ it("never silently drops a blank or invalid layer, and copies the corrected resu
   expect(
     screen.getAllByRole("textbox")[4]!.getAttribute("aria-describedby")
   ).toBe(lengthError.id)
+  expect(screen.getByRole("status").textContent).toContain(m.empty)
   edit(4, "-25")
   screen.getByText(m.positive)
   edit(4, "50")

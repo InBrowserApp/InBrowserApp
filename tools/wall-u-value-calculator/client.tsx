@@ -177,31 +177,32 @@ export default function WallUValueCalculator({
         </Button>
       </fieldset>
       <section className={panel + " bg-muted/30"}>
-        <dl
-          aria-live="polite"
-          aria-atomic="true"
-          className="grid gap-4 tabular-nums"
-        >
-          <div className="grid gap-1">
-            <dt className="font-medium">{m.u}</dt>
-            <dd>
-              <bdi dir="ltr">
-                <strong className="text-3xl">{result?.u ?? "—"}</strong> {uUnit}
-              </bdi>
-            </dd>
-          </div>
-          {metrics.map(([k, v]) => (
-            <div className={bar + " border-t pt-3"} key={k}>
-              <dt>{k}</dt>
-              <dd className="font-medium">
+        <div role="status" className="grid gap-4">
+          <dl className="grid gap-4 tabular-nums">
+            <div className="grid gap-1">
+              <dt className="font-medium">{m.u}</dt>
+              <dd>
                 <bdi dir="ltr">
-                  {v ?? "—"} {unit}
+                  <strong className="text-3xl">{result?.u ?? "—"}</strong>{" "}
+                  {uUnit}
                 </bdi>
               </dd>
             </div>
-          ))}
-        </dl>
-        {!result && <p className="text-sm text-muted-foreground">{m.empty}</p>}
+            {metrics.map(([k, v]) => (
+              <div className={bar + " border-t pt-3"} key={k}>
+                <dt>{k}</dt>
+                <dd className="font-medium">
+                  <bdi dir="ltr">
+                    {v ?? "—"} {unit}
+                  </bdi>
+                </dd>
+              </div>
+            ))}
+          </dl>
+          {!result && (
+            <p className="text-sm text-muted-foreground">{m.empty}</p>
+          )}
+        </div>
         <p className="text-sm text-muted-foreground">{m.hint}</p>
         <ToolCopyButton
           key={copy}
