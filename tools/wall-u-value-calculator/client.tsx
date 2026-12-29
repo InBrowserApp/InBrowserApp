@@ -179,7 +179,7 @@ export default function WallUValueCalculator({
         </Button>
       </fieldset>
       <section className={panel + " bg-muted/30"}>
-        <div role="status" className="grid gap-4">
+        <div role="status" aria-atomic="false" className="grid gap-4">
           <dl className="grid gap-4 tabular-nums">
             <div className="grid gap-1">
               <dt className="font-medium">{m.u}</dt>
@@ -208,6 +208,7 @@ export default function WallUValueCalculator({
         <p className="text-sm text-muted-foreground">{m.hint}</p>
         <ToolCopyButton
           key={copy}
+          disabled={!ready}
           className={action + " justify-self-start"}
           value={copy}
           copyLabel={m.copy}
