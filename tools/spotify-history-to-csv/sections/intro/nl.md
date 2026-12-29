@@ -10,4 +10,4 @@ De tijdstempel geeft aan wanneer het afspelen eindigde in UTC. De standaardexpor
 
 Lege cellen betekenen dat de bron die informatie niet bevatte. Records zonder geldige eindtijd of een niet-negatief geheel aantal milliseconden worden overgeslagen. De CSV laat velden voor account, IP-adres, apparaat en locatie weg. Het bestand toont nog steeds luistergewoonten, dus controleer het voordat je het deelt. Een apostrof beschermt tekst die een spreadsheet als formule zou kunnen interpreteren.
 
-Gebruik [Spotify Listening Stats](../spotify-listening-stats/) voor ranglijsten en maandtotalen. Gebruik [CSV to XLSX](../csv-to-xlsx-converter/) om een Excel-werkmap op te slaan.
+Gebruik [Spotify luisterstatistieken](../spotify-listening-stats/) voor ranglijsten en maandtotalen. Gebruik [CSV/TSV-naar-XLSX-converter](../csv-to-xlsx-converter/) om een Excel-werkmap op te slaan.

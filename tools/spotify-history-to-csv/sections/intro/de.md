@@ -10,4 +10,4 @@ Der Zeitstempel gibt das Ende der Wiedergabe in UTC an. Der Standardexport ist m
 
 Leere Zellen bedeuten, dass die Quelle diese Angabe nicht enthielt. Datensätze ohne gültige Endzeit oder ohne nicht negative ganze Millisekundenzahl werden übersprungen. Die CSV lässt Konto-, IP-Adress-, Geräte- und Standortfelder aus. Sie zeigt dennoch Hörgewohnheiten; prüfe sie daher vor dem Teilen. Ein Apostroph schützt Text, den eine Tabellenkalkulation als Formel interpretieren könnte.
 
-Für Ranglisten und monatliche Summen nutze [Spotify Listening Stats](../spotify-listening-stats/). Um eine Excel-Arbeitsmappe zu speichern, nutze [CSV to XLSX](../csv-to-xlsx-converter/).
+Für Ranglisten und monatliche Summen nutze [Spotify Hörstatistiken](../spotify-listening-stats/). Um eine Excel-Arbeitsmappe zu speichern, nutze [CSV/TSV-zu-XLSX-Konverter](../csv-to-xlsx-converter/).

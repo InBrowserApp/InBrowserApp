@@ -10,4 +10,4 @@ Tidsstempelet viser når avspillingen sluttet i UTC. Standardeksporten har minut
 
 Tomme celler betyr at kilden ikke inneholdt opplysningen. Oppføringer uten gyldig sluttid eller et ikke-negativt heltall millisekunder hoppes over. CSV-filen utelater felter for konto, IP-adresse, enhet og plassering. Den viser likevel lyttevaner, så se gjennom den før du deler den. En apostrof beskytter tekst som et regneark kan tolke som en formel.
 
-For rangeringer og månedlige summer, bruk [Spotify Listening Stats](../spotify-listening-stats/). For å lagre en Excel-arbeidsbok, bruk [CSV to XLSX](../csv-to-xlsx-converter/).
+For rangeringer og månedlige summer, bruk [Spotify lyttestatistikk](../spotify-listening-stats/). For å lagre en Excel-arbeidsbok, bruk [CSV / TSV til XLSX-konverterer](../csv-to-xlsx-converter/).

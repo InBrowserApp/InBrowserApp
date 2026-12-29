@@ -10,4 +10,4 @@ La data e l’ora indicano quando è terminata la riproduzione in UTC. L’espor
 
 Le celle vuote indicano che il dato non era presente nella fonte. I record senza un’ora di fine valida o un numero intero non negativo di millisecondi vengono ignorati. Il CSV omette i campi relativi ad account, indirizzo IP, dispositivo e posizione. Rivela comunque abitudini di ascolto, quindi controllalo prima di condividerlo. Un apostrofo protegge il testo che un foglio di calcolo potrebbe interpretare come formula.
 
-Per classifiche e totali mensili, usa [Spotify Listening Stats](../spotify-listening-stats/). Per salvare una cartella di lavoro Excel, usa [CSV to XLSX](../csv-to-xlsx-converter/).
+Per classifiche e totali mensili, usa [Statistiche di ascolto Spotify](../spotify-listening-stats/). Per salvare una cartella di lavoro Excel, usa [Convertitore da CSV / TSV a XLSX](../csv-to-xlsx-converter/).
