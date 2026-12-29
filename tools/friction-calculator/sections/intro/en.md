@@ -2,7 +2,9 @@
 
 For dry surfaces sliding against each other, the kinetic friction force is approximately `fₖ = μₖ × N`. The normal force `N` acts perpendicular to the contact surface. Friction acts along it, opposing relative motion. Enter both forces as magnitudes.
 
-To measure the coefficient, pull a block horizontally at constant speed. If the pull is 30 N and friction is the only other horizontal force, the friction force is 30 N. With a normal force of 120 N, the coefficient is `30 / 120 = 0.25`. It has no units and can exceed 1. If the block accelerates, account for the [net force](../force-calculator/) first.
+## How do I measure the coefficient of friction?
+
+Pull a block horizontally at constant speed. If the pull is 30 N and friction is the only other horizontal force, the friction force is 30 N. With a normal force of 120 N, the coefficient is `30 / 120 = 0.25`. The coefficient has no units and can exceed 1. To find the normal force, divide the friction force by the coefficient. Use the same units for both forces when checking the calculation by hand. If the block accelerates, account for the [net force](../force-calculator/) first.
 
 ## Why is static friction sometimes smaller?
 
