@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Discord-export openen",
+  "changeFile": "Bestand vervangen",
+  "dropHint": "Sleep het ZIP-bestand van je Discord-gegevenspakket of één bestand messages.json hierheen.",
+  "privacy": "Je berichten blijven in deze browser. Links naar bijlagen worden nooit geopend.",
+  "example": "Voorbeeld proberen",
+  "clear": "Wissen",
+  "download": "CSV downloaden",
+  "busy": "Berichten converteren…",
+  "error": "Kies een leesbaar Discord-ZIP-bestand met berichten in JSON-formaat of één bestand messages.json.",
+  "large": "Gebruik maximaal 512 MiB in totaal, 32 MiB per JSON-bestand en 500.000 records. Pak bij grotere pakketten eerst één kanaal uit.",
+  "empty": "Geen verzonden berichten gevonden. Controleer of het pakket berichten in JSON-formaat bevat.",
+  "total": "Berichten",
+  "skipped": "Weggelaten records",
+  "preview": "De eerste 10 berichten. De CSV bevat ook bericht-ID’s en de kanaal-ID’s uit de mappen in het ZIP-bestand.",
+  "time": "Tijdstempel",
+  "content": "Bericht",
+  "attachments": "Links naar bijlagen"
+}

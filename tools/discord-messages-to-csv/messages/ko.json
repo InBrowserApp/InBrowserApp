@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Discord 내보내기 파일 열기",
+  "changeFile": "파일 바꾸기",
+  "dropHint": "Discord 데이터 패키지 ZIP 또는 messages.json 파일 하나를 여기에 놓으세요.",
+  "privacy": "메시지는 이 브라우저에서만 처리되며 첨부 파일 링크를 열지 않습니다.",
+  "example": "예제 사용",
+  "clear": "지우기",
+  "download": "CSV 다운로드",
+  "busy": "메시지 변환 중…",
+  "error": "JSON 형식의 메시지가 포함된 읽을 수 있는 Discord ZIP 또는 messages.json 파일 하나를 선택하세요.",
+  "large": "총 512 MiB, JSON 파일당 32 MiB, 500,000개 레코드까지 사용할 수 있습니다. 패키지가 더 크면 먼저 채널 하나만 압축을 푸세요.",
+  "empty": "보낸 메시지를 찾을 수 없습니다. 패키지에 JSON 형식의 메시지가 있는지 확인하세요.",
+  "total": "메시지",
+  "skipped": "제외된 기록 수",
+  "preview": "처음 10개 메시지입니다. CSV에는 메시지 ID와 ZIP 폴더명에서 가져온 채널 ID도 포함됩니다.",
+  "time": "전송 시각",
+  "content": "메시지",
+  "attachments": "첨부 파일 링크"
+}

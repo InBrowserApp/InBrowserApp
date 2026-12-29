@@ -2009,7 +2009,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "spreadsheet",
-    name: "Discord Messages to CSV Converter",
+    name: "Discord Messages to CSV",
     slug: "discord-messages-to-csv",
   },
   {

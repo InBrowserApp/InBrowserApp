@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Åpne Discord-eksport",
+  "changeFile": "Bytt fil",
+  "dropHint": "Slipp ZIP-filen med Discord-datapakken eller én messages.json-fil her.",
+  "privacy": "Meldingene blir i denne nettleseren. Lenker til vedlegg åpnes aldri.",
+  "example": "Prøv et eksempel",
+  "clear": "Tøm",
+  "download": "Last ned CSV",
+  "busy": "Konverterer meldinger…",
+  "error": "Velg en lesbar ZIP-fil fra Discord med meldinger i JSON-format eller én messages.json-fil.",
+  "large": "Bruk opptil 512 MiB totalt, 32 MiB per JSON-fil og 500 000 oppføringer. For større pakker kan du først pakke ut én kanal.",
+  "empty": "Fant ingen sendte meldinger. Sjekk at pakken inneholder meldinger i JSON-format.",
+  "total": "Meldinger",
+  "skipped": "Utelatte oppføringer",
+  "preview": "De første 10 meldingene. CSV-filen inneholder også meldings-ID-er og kanal-ID-er fra mappene i ZIP-filen.",
+  "time": "Tidsstempel",
+  "content": "Melding",
+  "attachments": "Lenker til vedlegg"
+}

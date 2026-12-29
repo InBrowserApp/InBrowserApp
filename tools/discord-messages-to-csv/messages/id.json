@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Buka ekspor Discord",
+  "changeFile": "Ganti file",
+  "dropHint": "Letakkan paket data Discord dalam format ZIP atau satu file messages.json di sini.",
+  "privacy": "Pesan hanya diproses di browser ini. Tautan lampiran tidak pernah dibuka.",
+  "example": "Coba contoh",
+  "clear": "Hapus",
+  "download": "Unduh CSV",
+  "busy": "Mengonversi pesan…",
+  "error": "Pilih ZIP Discord yang dapat dibaca dan berisi pesan dalam format JSON atau satu file messages.json.",
+  "large": "Gunakan maksimal 512 MiB total, 32 MiB per file JSON, dan 500.000 rekaman. Untuk paket yang lebih besar, ekstrak satu saluran terlebih dahulu.",
+  "empty": "Tidak ditemukan pesan yang Anda kirim. Pastikan paket berisi pesan dalam format JSON.",
+  "total": "Pesan",
+  "skipped": "Entri yang tidak disertakan",
+  "preview": "10 pesan pertama. CSV juga memuat ID pesan dan ID saluran dari nama folder dalam ZIP.",
+  "time": "Waktu pengiriman",
+  "content": "Pesan",
+  "attachments": "Tautan lampiran"
+}

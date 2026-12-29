@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Buka eksport Discord",
+  "changeFile": "Gantikan fail",
+  "dropHint": "Letakkan pakej data Discord dalam format ZIP atau satu fail messages.json di sini.",
+  "privacy": "Mesej anda hanya diproses dalam pelayar ini. Pautan lampiran tidak pernah dibuka.",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "download": "Muat turun CSV",
+  "busy": "Menukar mesej…",
+  "error": "Pilih ZIP Discord yang boleh dibaca dan mengandungi mesej dalam format JSON atau satu fail messages.json.",
+  "large": "Gunakan sehingga 512 MiB keseluruhan, 32 MiB setiap fail JSON dan 500,000 rekod. Untuk pakej lebih besar, ekstrak satu saluran dahulu.",
+  "empty": "Tiada mesej yang anda hantar ditemui. Pastikan pakej mengandungi mesej dalam format JSON.",
+  "total": "Mesej",
+  "skipped": "Rekod yang tidak disertakan",
+  "preview": "10 mesej pertama. CSV turut menyertakan ID mesej dan ID saluran daripada nama folder dalam ZIP.",
+  "time": "Masa dihantar",
+  "content": "Mesej",
+  "attachments": "Pautan lampiran"
+}

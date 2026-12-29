@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Discord dışa aktarımını aç",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": "Discord veri paketinizi ZIP olarak veya tek bir messages.json dosyasını buraya bırakın.",
+  "privacy": "Mesajlarınız bu tarayıcıda kalır. Ek bağlantıları asla açılmaz.",
+  "example": "Örneği deneyin",
+  "clear": "Temizle",
+  "download": "CSV indir",
+  "busy": "Mesajlar dönüştürülüyor…",
+  "error": "JSON biçiminde mesajlar içeren okunabilir bir Discord ZIP dosyası veya tek bir messages.json dosyası seçin.",
+  "large": "Toplamda en fazla 512 MiB, JSON dosyası başına 32 MiB ve 500.000 kayıt kullanın. Daha büyük paketlerde önce tek bir kanalı arşivden çıkarın.",
+  "empty": "Gönderilen mesaj bulunamadı. Pakette JSON biçiminde mesajlar olduğunu kontrol edin.",
+  "total": "Mesajlar",
+  "skipped": "Dahil edilmeyen kayıtlar",
+  "preview": "İlk 10 mesaj. CSV dosyasında mesaj kimlikleri ve ZIP klasörlerinden alınan kanal kimlikleri de yer alır.",
+  "time": "Zaman damgası",
+  "content": "Mesaj",
+  "attachments": "Ek bağlantıları"
+}

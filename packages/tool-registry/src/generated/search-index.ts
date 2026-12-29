@@ -52526,7 +52526,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "Fasse deine gesendeten Discord-Nachrichten aus dem ZIP-Datenpaket oder einer messages.json in einer CSV-Datei zusammen. IDs, Zeitstempel, Texte und Anhangslinks bleiben erhalten.",
       },
       en: {
-        name: "Discord Messages to CSV Converter",
+        name: "Discord Messages to CSV",
         description:
           "Combine your sent Discord messages from a data package ZIP or messages.json into one CSV. Keep IDs, timestamps, message text and attachment links.",
       },

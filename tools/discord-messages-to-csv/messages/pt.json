@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Abrir exportação do Discord",
+  "changeFile": "Substituir arquivo",
+  "dropHint": "Solte aqui o pacote de dados do Discord em ZIP ou um único arquivo messages.json.",
+  "privacy": "Suas mensagens ficam neste navegador. Os links dos anexos nunca são abertos.",
+  "example": "Experimentar um exemplo",
+  "clear": "Limpar",
+  "download": "Baixar CSV",
+  "busy": "Convertendo mensagens…",
+  "error": "Escolha um ZIP legível do Discord com mensagens em JSON ou um único arquivo messages.json.",
+  "large": "Use até 512 MiB no total, 32 MiB por arquivo JSON e 500.000 registros. Se o pacote for maior, extraia primeiro apenas um canal.",
+  "empty": "Nenhuma mensagem enviada foi encontrada. Confira se o pacote inclui mensagens em formato JSON.",
+  "total": "Mensagens",
+  "skipped": "Registros omitidos",
+  "preview": "Primeiras 10 mensagens. O CSV também inclui os IDs das mensagens e os IDs dos canais obtidos das pastas do ZIP.",
+  "time": "Data e hora",
+  "content": "Mensagem",
+  "attachments": "Links dos anexos"
+}

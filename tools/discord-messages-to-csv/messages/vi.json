@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Mở tệp xuất từ Discord",
+  "changeFile": "Thay tệp",
+  "dropHint": "Thả gói dữ liệu Discord dạng ZIP hoặc một tệp messages.json vào đây.",
+  "privacy": "Tin nhắn chỉ được xử lý trong trình duyệt này. Công cụ không mở liên kết đến tệp đính kèm.",
+  "example": "Thử ví dụ",
+  "clear": "Xóa",
+  "download": "Tải CSV",
+  "busy": "Đang chuyển đổi tin nhắn…",
+  "error": "Chọn tệp ZIP Discord đọc được có chứa tin nhắn dạng JSON hoặc một tệp messages.json.",
+  "large": "Tối đa tổng cộng 512 MiB, 32 MiB mỗi tệp JSON và 500.000 bản ghi. Với gói lớn hơn, trước tiên hãy giải nén dữ liệu của một kênh.",
+  "empty": "Không tìm thấy tin nhắn bạn đã gửi. Kiểm tra xem gói có chứa tin nhắn dạng JSON không.",
+  "total": "Tin nhắn",
+  "skipped": "Bản ghi bị loại",
+  "preview": "10 tin nhắn đầu tiên. Tệp CSV còn có ID tin nhắn và ID kênh lấy từ tên thư mục trong ZIP.",
+  "time": "Thời gian gửi",
+  "content": "Tin nhắn",
+  "attachments": "Liên kết đến tệp đính kèm"
+}
