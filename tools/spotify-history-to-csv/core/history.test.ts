@@ -180,11 +180,14 @@ it("rejects music files that resolve to the same archive path", async () => {
   })
 })
 it("limits bytes before reading and bounds the total record count", async () => {
-  function sized(size: number) {
-    const fake = file([])
+  function sized(size: number, name = "history.json") {
+    const fake = new File([], name)
     Object.defineProperty(fake, "size", { value: size })
     return fake
   }
+  expect(await convert([sized(512 * 1024 * 1024 + 1, "history.zip")])).toEqual({
+    error: "large",
+  })
   expect(await convert([sized(32 * 1024 * 1024 + 1)])).toEqual({
     error: "large",
   })
