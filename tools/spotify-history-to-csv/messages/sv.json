@@ -11,7 +11,7 @@
   "large": "Använd högst 512 MiB totalt, 32 MiB per JSON-fil och 500 000 poster. För större exporter, välj färre JSON-filer åt gången.",
   "empty": "Inga uppspelningar hittades. Kontrollera att exporten innehåller strömningshistorik för ljud.",
   "total": "CSV-rader",
-  "skipped": "Överhoppade poster",
+  "skipped": "Utelämnade poster",
   "preview": "Förhandsvisning av de första 10 raderna. CSV-filen innehåller även typ, album och Spotify-URI när de finns.",
   "time": "Avslutad (UTC)",
   "title": "Låt eller avsnitt",

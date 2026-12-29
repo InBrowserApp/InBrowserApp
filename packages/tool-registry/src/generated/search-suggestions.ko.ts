@@ -6864,6 +6864,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Spotify 청취 기록을 CSV로 변환",
+    slug: "spotify-history-to-csv",
+  },
+  {
+    category: "audio",
     name: "Spotify 청취 통계",
     slug: "spotify-listening-stats",
   },

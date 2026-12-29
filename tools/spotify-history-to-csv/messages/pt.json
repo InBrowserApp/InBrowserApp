@@ -11,7 +11,7 @@
   "large": "Use até 512 MiB no total, 32 MiB por arquivo JSON e 500.000 registros. Para exportações maiores, selecione menos arquivos JSON por vez.",
   "empty": "Nenhuma reprodução encontrada. Verifique se a exportação inclui o histórico de reprodução de áudio.",
   "total": "Linhas do CSV",
-  "skipped": "Registros ignorados",
+  "skipped": "Registros omitidos",
   "preview": "Prévia das primeiras 10 linhas. O CSV também inclui tipo, álbum e URI do Spotify quando disponíveis.",
   "time": "Término (UTC)",
   "title": "Música ou episódio",

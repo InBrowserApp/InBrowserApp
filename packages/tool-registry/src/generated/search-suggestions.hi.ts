@@ -6864,6 +6864,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Spotify सुनने का इतिहास CSV में बदलें",
+    slug: "spotify-history-to-csv",
+  },
+  {
+    category: "audio",
     name: "Spotify सुनने के आँकड़े",
     slug: "spotify-listening-stats",
   },

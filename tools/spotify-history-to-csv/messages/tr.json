@@ -11,7 +11,7 @@
   "large": "Toplamda en fazla 512 MiB, JSON dosyası başına 32 MiB ve 500.000 kayıt kullanın. Daha büyük dışa aktarmalar için aynı anda daha az JSON dosyası seçin.",
   "empty": "Dinleme bulunamadı. Dışa aktarmanızın ses dinleme geçmişini içerdiğinden emin olun.",
   "total": "CSV satırları",
-  "skipped": "Atlanan kayıtlar",
+  "skipped": "Dahil edilmeyen kayıtlar",
   "preview": "İlk 10 satırın önizlemesi. CSV, varsa türü, albümü ve Spotify URI değerini de içerir.",
   "time": "Bitiş (UTC)",
   "title": "Şarkı veya bölüm",

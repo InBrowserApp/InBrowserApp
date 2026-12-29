@@ -11,7 +11,7 @@
   "large": "Gunakan sehingga 512 MiB keseluruhan, 32 MiB setiap fail JSON dan 500,000 rekod. Untuk eksport lebih besar, pilih lebih sedikit fail JSON setiap kali.",
   "empty": "Tiada mainan ditemui. Pastikan eksport anda merangkumi sejarah penstriman audio.",
   "total": "Baris CSV",
-  "skipped": "Rekod dilangkau",
+  "skipped": "Rekod yang tidak disertakan",
   "preview": "Pratonton 10 baris pertama. CSV turut merangkumi jenis, album dan Spotify URI jika tersedia.",
   "time": "Tamat (UTC)",
   "title": "Lagu atau episod",

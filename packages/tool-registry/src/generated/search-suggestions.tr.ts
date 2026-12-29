@@ -6864,6 +6864,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Spotify Dinleme Geçmişini CSV’ye Dönüştür",
+    slug: "spotify-history-to-csv",
+  },
+  {
+    category: "audio",
     name: "Spotify Dinleme İstatistikleri",
     slug: "spotify-listening-stats",
   },

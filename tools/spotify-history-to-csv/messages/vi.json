@@ -11,7 +11,7 @@
   "large": "Tối đa tổng cộng 512 MiB, 32 MiB mỗi tệp JSON và 500.000 bản ghi. Với bản xuất lớn hơn, hãy chọn ít tệp JSON hơn mỗi lần.",
   "empty": "Không tìm thấy lượt phát. Hãy kiểm tra bản xuất có chứa lịch sử phát âm thanh.",
   "total": "Số hàng CSV",
-  "skipped": "Bản ghi đã bỏ qua",
+  "skipped": "Bản ghi bị loại",
   "preview": "Xem trước 10 hàng đầu. CSV cũng chứa loại, album và URI Spotify khi có.",
   "time": "Kết thúc (UTC)",
   "title": "Bài hát hoặc tập",

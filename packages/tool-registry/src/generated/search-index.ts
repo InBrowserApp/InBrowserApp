@@ -179100,6 +179100,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "spotify-history-to-csv",
+    category: "audio",
+    secondaryCategories: ["spreadsheet", "json"],
+    icon: "headphones",
+    tags: [
+      "Spotify history to CSV",
+      "Spotify streaming history",
+      "extended streaming history",
+      "StreamingHistory",
+      "endsong",
+      "listening data",
+      "podcasts",
+      "JSON",
+      "Excel",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل سجل الاستماع في Spotify إلى CSV",
+        description:
+          "حوّل ملف ZIP من Spotify أو عدة ملفات JSON لسجل الاستماع إلى ملف CSV واحد لفتحه في Excel. احتفظ بكل تشغيل للأغاني والبودكاست ووقت انتهائه بتوقيت UTC ومدة تشغيله بالمللي ثانية.",
+      },
+      de: {
+        name: "Spotify-Hörverlauf als CSV",
+        description:
+          "Eine Spotify-ZIP-Datei oder mehrere JSON-Dateien mit dem Streamingverlauf in eine CSV-Datei für Excel umwandeln. Jeder Titel- und Podcastabruf bleibt mit UTC-Endzeit und gespielten Millisekunden erhalten.",
+      },
+      en: {
+        name: "Spotify Listening History to CSV",
+        description:
+          "Turn a Spotify ZIP or multiple streaming history JSON files into one CSV for Excel. Keep each track and podcast play, its UTC end time and milliseconds played.",
+      },
+      es: {
+        name: "Historial de reproducción de Spotify a CSV",
+        description:
+          "Convierte un ZIP de Spotify o varios archivos JSON del historial de reproducción en un CSV para Excel. Conserva cada reproducción de canciones y pódcast, su hora de finalización UTC y los milisegundos reproducidos.",
+      },
+      fr: {
+        name: "Historique d’écoute Spotify en CSV",
+        description:
+          "Transformez un ZIP Spotify ou plusieurs fichiers JSON de votre historique de lecture en un CSV pour Excel. Conservez chaque lecture de titre et de podcast, son heure de fin UTC et sa durée en millisecondes.",
+      },
+      he: {
+        name: "המרת היסטוריית ההאזנה ב-Spotify ל-CSV",
+        description:
+          "המרת קובץ ZIP של Spotify או כמה קובצי JSON של היסטוריית ההאזנה לקובץ CSV אחד עבור Excel. שמירת כל השמעה של שיר או פודקאסט, זמן הסיום ב-UTC ומשך ההשמעה באלפיות שנייה.",
+      },
+      hi: {
+        name: "Spotify सुनने का इतिहास CSV में बदलें",
+        description:
+          "Spotify ZIP या स्ट्रीमिंग इतिहास की कई JSON फ़ाइलों को Excel के लिए एक CSV में बदलें। हर गाने और पॉडकास्ट का प्ले, उसका UTC समाप्ति समय और मिलीसेकंड में प्ले समय रखें।",
+      },
+      id: {
+        name: "Riwayat Mendengarkan Spotify ke CSV",
+        description:
+          "Ubah ZIP Spotify atau beberapa file JSON riwayat streaming menjadi satu CSV untuk Excel. Simpan setiap pemutaran lagu dan podcast, waktu berakhir UTC, dan durasi pemutaran dalam milidetik.",
+      },
+      it: {
+        name: "Cronologia di ascolto di Spotify in CSV",
+        description:
+          "Converti uno ZIP Spotify o più file JSON della cronologia di ascolto in un CSV per Excel. Conserva ogni riproduzione di brani e podcast, l’ora di fine UTC e i millisecondi riprodotti.",
+      },
+      ja: {
+        name: "Spotify の再生履歴を CSV に変換",
+        description:
+          "Spotify の ZIP または複数の再生履歴 JSON ファイルを Excel 用の CSV にまとめます。曲やポッドキャストの各再生、UTC の終了時刻と再生ミリ秒を保持します。",
+      },
+      ko: {
+        name: "Spotify 청취 기록을 CSV로 변환",
+        description:
+          "Spotify ZIP 또는 여러 스트리밍 기록 JSON 파일을 Excel용 CSV 하나로 변환합니다. 각 곡과 팟캐스트 재생, UTC 종료 시각 및 재생 밀리초를 보존합니다.",
+      },
+      ms: {
+        name: "Sejarah Pendengaran Spotify ke CSV",
+        description:
+          "Tukarkan ZIP Spotify atau beberapa fail JSON sejarah penstriman kepada satu CSV untuk Excel. Simpan setiap mainan lagu dan podcast, masa tamat UTC dan tempoh mainan dalam milisaat.",
+      },
+      nl: {
+        name: "Spotify-luistergeschiedenis naar CSV",
+        description:
+          "Zet een Spotify-ZIP of meerdere JSON-bestanden met luistergeschiedenis om naar één CSV voor Excel. Bewaar elke afgespeelde track en podcast, de eindtijd in UTC en het aantal afgespeelde milliseconden.",
+      },
+      no: {
+        name: "Lyttehistorikk fra Spotify til CSV",
+        description:
+          "Gjør en Spotify-ZIP eller flere JSON-filer med strømmehistorikk om til én CSV-fil for Excel. Behold hver avspilling av låter og podkaster, sluttidspunkt i UTC og avspilte millisekunder.",
+      },
+      pl: {
+        name: "Historia słuchania w Spotify do CSV",
+        description:
+          "Zamień archiwum ZIP Spotify lub wiele plików JSON historii odtwarzania w jeden plik CSV do Excela. Zachowaj każde odtworzenie utworu i podcastu, czas zakończenia UTC oraz czas odtwarzania w milisekundach.",
+      },
+      pt: {
+        name: "Histórico de reprodução do Spotify para CSV",
+        description:
+          "Converta um ZIP do Spotify ou vários arquivos JSON do histórico de reprodução em um CSV para Excel. Preserve cada reprodução de música e podcast, o horário de término em UTC e os milissegundos reproduzidos.",
+      },
+      ru: {
+        name: "История прослушиваний Spotify в CSV",
+        description:
+          "Преобразуйте ZIP-архив Spotify или несколько файлов JSON с историей прослушиваний в один CSV для Excel. Сохраните каждое прослушивание трека и подкаста, время окончания в UTC и длительность в миллисекундах.",
+      },
+      sv: {
+        name: "Lyssningshistorik från Spotify till CSV",
+        description:
+          "Omvandla en Spotify-ZIP eller flera JSON-filer med strömningshistorik till en CSV-fil för Excel. Behåll varje uppspelning av låtar och poddar, sluttiden i UTC och antalet spelade millisekunder.",
+      },
+      th: {
+        name: "แปลงประวัติการฟัง Spotify เป็น CSV",
+        description:
+          "แปลง ZIP ของ Spotify หรือไฟล์ JSON ประวัติการสตรีมหลายไฟล์เป็น CSV เดียวสำหรับ Excel โดยเก็บการเล่นเพลงและพอดแคสต์แต่ละครั้ง เวลาสิ้นสุด UTC และเวลาที่เล่นเป็นมิลลิวินาที",
+      },
+      tr: {
+        name: "Spotify Dinleme Geçmişini CSV’ye Dönüştür",
+        description:
+          "Bir Spotify ZIP arşivini veya birden fazla dinleme geçmişi JSON dosyasını Excel için tek bir CSV dosyasına dönüştürün. Her şarkı ve podcast dinlemesini, UTC bitiş zamanını ve milisaniye cinsinden dinleme süresini koruyun.",
+      },
+      vi: {
+        name: "Chuyển lịch sử nghe Spotify sang CSV",
+        description:
+          "Chuyển ZIP Spotify hoặc nhiều tệp JSON lịch sử phát thành một CSV cho Excel. Giữ mỗi lượt phát bài hát và podcast, thời điểm kết thúc UTC và thời gian phát tính bằng mili giây.",
+      },
+      "zh-CN": {
+        name: "Spotify 收听历史转 CSV",
+        description:
+          "将 Spotify ZIP 或多个播放历史 JSON 文件转换为一个可在 Excel 中使用的 CSV，保留每次歌曲和播客播放、UTC 结束时间和播放毫秒数。",
+      },
+      "zh-TW": {
+        name: "Spotify 聆聽紀錄轉 CSV",
+        description:
+          "將 Spotify ZIP 或多個播放紀錄 JSON 檔案轉成一個適用於 Excel 的 CSV，保留每次歌曲及 Podcast 播放、UTC 結束時間和播放毫秒數。",
+      },
+    },
+  },
+  {
     slug: "spotify-listening-stats",
     category: "audio",
     secondaryCategories: ["json"],

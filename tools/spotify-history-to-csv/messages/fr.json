@@ -11,7 +11,7 @@
   "large": "Utilisez au maximum 512 MiB au total, 32 MiB par fichier JSON et 500 000 enregistrements. Pour les exports plus volumineux, sélectionnez moins de fichiers JSON à la fois.",
   "empty": "Aucune lecture trouvée. Vérifiez que votre export contient l’historique de lecture audio.",
   "total": "Lignes CSV",
-  "skipped": "Enregistrements ignorés",
+  "skipped": "Enregistrements omis",
   "preview": "Aperçu des 10 premières lignes. Le CSV contient aussi le type, l’album et l’URI Spotify lorsqu’ils sont disponibles.",
   "time": "Fin (UTC)",
   "title": "Titre ou épisode",

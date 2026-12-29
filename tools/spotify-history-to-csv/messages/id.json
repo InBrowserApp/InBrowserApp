@@ -11,7 +11,7 @@
   "large": "Gunakan maksimal 512 MiB total, 32 MiB per file JSON, dan 500.000 rekaman. Untuk ekspor yang lebih besar, pilih lebih sedikit file JSON sekaligus.",
   "empty": "Tidak ditemukan pemutaran. Pastikan ekspor menyertakan riwayat streaming audio.",
   "total": "Baris CSV",
-  "skipped": "Rekaman dilewati",
+  "skipped": "Entri yang tidak disertakan",
   "preview": "Pratinjau 10 baris pertama. CSV juga menyertakan jenis, album, dan URI Spotify jika tersedia.",
   "time": "Berakhir (UTC)",
   "title": "Lagu atau episode",
