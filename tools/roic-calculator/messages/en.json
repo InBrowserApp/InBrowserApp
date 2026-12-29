@@ -11,7 +11,7 @@
   "average": "Average invested capital",
   "wacc": "WACC (%, optional)",
   "hint": "Use annual figures in the same currency and units. Enter losses as negative amounts.",
-  "tooLong": "Use no more than 48 characters.",
+  "tooLong": "Use no more than {limit} characters.",
   "invalid": "Enter a number with up to 15 significant digits, without thousands separators.",
   "rate": "Enter a tax rate from 0 to 100.",
   "positive": "Average invested capital must be greater than zero.",

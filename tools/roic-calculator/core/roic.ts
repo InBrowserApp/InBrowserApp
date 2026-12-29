@@ -2,7 +2,7 @@
 import { Decimal } from "decimal.js"
 import { readCell } from "@workspace/localized-number/cells"
 
-// Allow 48-character amounts at opposite scales and preserve the spread before rounding.
+// Allow amounts at opposite scales and preserve the spread before rounding.
 const D = Decimal.clone({ precision: 200 })
 export const blank = {
   ebit: "",
@@ -14,6 +14,11 @@ export const blank = {
   wacc: "",
 }
 export type Field = keyof typeof blank
+// Tax and averaging can add decimal places to the displayed amounts.
+export function inputLimit(key: Field) {
+  return key === "nopat" || key === "average" ? 64 : 48
+}
+
 export const example = {
   ebit: "150",
   tax: "20",
@@ -36,7 +41,7 @@ export function calculate(
   function read(key: Field) {
     const text = input[key].trim()
     if (!text) return
-    if (text.length > 48) {
+    if (text.length > inputLimit(key)) {
       errors[key] = "tooLong"
       return
     }

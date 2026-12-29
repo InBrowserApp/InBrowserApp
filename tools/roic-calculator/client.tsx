@@ -5,7 +5,7 @@ import { Checkbox } from "@workspace/ui/components/ui/checkbox"
 import { Input } from "@workspace/ui/components/ui/input"
 import { Label } from "@workspace/ui/components/ui/label"
 import { BookOpen, Eraser } from "@workspace/ui/icons"
-import { blank, calculate, example, type Field } from "./core/roic"
+import { blank, calculate, example, inputLimit, type Field } from "./core/roic"
 import type english from "./messages/en.json"
 
 export type Messages = typeof english
@@ -75,7 +75,9 @@ export default function RoicCalculator({
             role="alert"
             className="text-sm text-destructive"
           >
-            {m[error]}
+            {error === "tooLong"
+              ? m.tooLong.replace("{limit}", String(inputLimit(key)))
+              : m[error]}
           </p>
         )}
       </div>

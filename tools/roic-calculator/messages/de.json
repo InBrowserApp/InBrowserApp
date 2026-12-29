@@ -11,7 +11,7 @@
   "average": "Durchschnittliches investiertes Kapital",
   "wacc": "WACC (%, optional)",
   "hint": "Verwenden Sie Jahreswerte in derselben Währung und Einheit. Geben Sie Verluste negativ ein.",
-  "tooLong": "Verwenden Sie höchstens 48 Zeichen.",
+  "tooLong": "Verwenden Sie höchstens {limit} Zeichen.",
   "invalid": "Geben Sie eine Zahl mit höchstens 15 signifikanten Stellen ohne Tausendertrennzeichen ein.",
   "rate": "Geben Sie einen Steuersatz von 0 bis 100 ein.",
   "positive": "Das durchschnittliche investierte Kapital muss größer als null sein.",

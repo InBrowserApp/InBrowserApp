@@ -11,7 +11,7 @@
   "average": "Średni zainwestowany kapitał",
   "wacc": "WACC (%, opcjonalnie)",
   "hint": "Użyj danych rocznych w tej samej walucie i jednostkach. Straty wpisuj jako wartości ujemne.",
-  "tooLong": "Użyj maksymalnie 48 znaków.",
+  "tooLong": "Użyj maksymalnie {limit} znaków.",
   "invalid": "Wpisz liczbę o maksymalnie 15 cyfrach znaczących, bez separatorów tysięcy.",
   "rate": "Wpisz stawkę podatku od 0 do 100.",
   "positive": "Średni zainwestowany kapitał musi być większy od zera.",

@@ -241,3 +241,41 @@ test("an example in an empty view does not overwrite a hidden manual draft", () 
   expect(screen.getByLabelText<HTMLInputElement>(m.ebit).value).toBe("-42")
   expect(screen.getByLabelText<HTMLInputElement>(m.tax).value).toBe("")
 })
+
+test("accepts the longest derived NOPAT and average as direct inputs", () => {
+  const smallest = "." + "0".repeat(46) + "1"
+  const { result } = calculate(
+    {
+      ...blank,
+      ebit: smallest,
+      tax: "99.9999999999999",
+      start: smallest,
+      end: "0",
+    },
+    false,
+    false,
+    "en"
+  )
+  expect(result?.nopat).toBe("0." + "0".repeat(61) + "1")
+  expect(result?.average).toBe("0." + "0".repeat(47) + "5")
+  const direct = calculate(
+    { ...blank, nopat: result!.nopat, average: result!.average },
+    true,
+    true,
+    "en"
+  )
+  expect(direct.result).toEqual(result)
+})
+
+test("shows the applicable length limit when switching input sources", () => {
+  render(<Calculator lang="en" messages={m} />)
+  const paste = (label: string) =>
+    fireEvent.change(screen.getByLabelText(label), {
+      target: { value: "1".repeat(65) },
+    })
+  paste(m.ebit)
+  expect(screen.getByRole("alert").textContent).toContain("48")
+  fireEvent.click(screen.getByLabelText(m.direct))
+  paste(m.nopat)
+  expect(screen.getByRole("alert").textContent).toContain("64")
+})

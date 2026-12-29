@@ -11,7 +11,7 @@
   "average": "Gjennomsnittlig investert kapital",
   "wacc": "WACC (%, valgfritt)",
   "hint": "Bruk årstall i samme valuta og enheter. Oppgi tap som negative beløp.",
-  "tooLong": "Bruk maksimalt 48 tegn.",
+  "tooLong": "Bruk maksimalt {limit} tegn.",
   "invalid": "Oppgi et tall med høyst 15 signifikante sifre, uten tusenskilletegn.",
   "rate": "Oppgi en skattesats fra 0 til 100.",
   "positive": "Gjennomsnittlig investert kapital må være større enn null.",
