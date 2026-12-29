@@ -26,6 +26,9 @@ it("opens a single Claude export and cancels reading when cleared", () => {
     screen.getByText(messages.reading)
     fireEvent.click(screen.getByRole("button", { name: messages.clear }))
     expect(terminate).toHaveBeenCalledOnce()
+    expect(document.activeElement).toBe(
+      screen.getByRole("button", { name: messages.chooseFile })
+    )
     expect(screen.queryByText(messages.reading)).toBeNull()
   } finally {
     cleanup()

@@ -119,6 +119,7 @@ export function ChatMarkdown({
   const [busy, setBusy] = useState<"reading" | "packing">()
   const [query, setQuery] = useState("")
   const [index, setIndex] = useState(0)
+  const picker = useRef<HTMLButtonElement>(null)
   const worker = useRef<Worker | null>(null)
   const packing = useRef<AbortController | null>(null)
   function stop() {
@@ -185,6 +186,7 @@ export function ChatMarkdown({
   return (
     <div className="grid min-w-0 grid-cols-1 gap-4 text-sm [overflow-wrap:anywhere]">
       <FileDropPicker
+        buttonRef={picker}
         compactName
         name={name}
         accept=".zip,.json"
@@ -231,7 +233,10 @@ export function ChatMarkdown({
               <Button
                 variant="ghost"
                 className={action}
-                onClick={() => open([])}
+                onClick={() => {
+                  open([])
+                  picker.current?.focus()
+                }}
               >
                 {m.clear}
               </Button>
