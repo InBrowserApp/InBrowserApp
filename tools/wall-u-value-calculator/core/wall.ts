@@ -2,6 +2,9 @@
 import { readCell } from "@workspace/localized-number/cells"
 import Decimal from "decimal.js"
 
+// Keep guard digits for repeating resistances and their reciprocal.
+const Value = Decimal.clone({ precision: 40 })
+
 export type Layer = { id: number; thickness: string; conductivity: string }
 export function example(lang: string) {
   return [
@@ -15,7 +18,8 @@ export function calculate(layers: Layer[], lang: string) {
     maximumSignificantDigits: 6,
     useGrouping: false,
   })
-  const format = (n: Decimal) => fmt.format(n.toFixed() as `${number}`)
+  const format = (n: Decimal) =>
+    fmt.format(n.toSignificantDigits(30).toFixed() as `${number}`)
   function read(value: string): {
     value?: Decimal
     error?: "positive" | "tooLong"
@@ -27,11 +31,11 @@ export function calculate(layers: Layer[], lang: string) {
     const raw = /^0?[.,]\d+$/.test(text)
       ? text.replace(",", ".")
       : readCell(text, lang)
-    const n = raw && new Decimal(raw)
+    const n = raw && new Value(raw)
     return n && n.gt(0) ? { value: n } : { error: "positive" }
   }
-  const inside = new Decimal("0.13"),
-    outside = new Decimal("0.04")
+  const inside = new Value("0.13"),
+    outside = new Value("0.04")
   let total = inside.plus(outside)
   const rows = layers.map((layer) => {
     const d = read(layer.thickness),
@@ -49,7 +53,7 @@ export function calculate(layers: Layer[], lang: string) {
     inside: format(inside),
     outside: format(outside),
     result: rows.every((row) => row.r)
-      ? { total: format(total), u: format(new Decimal(1).div(total)) }
+      ? { total: format(total), u: format(new Value(1).div(total)) }
       : undefined,
   }
 }

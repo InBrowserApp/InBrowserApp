@@ -25,3 +25,15 @@ it("reads native digits and full-width decimal points", () => {
     expect(wall(lang, k).rows[0]?.conductivity).toBeUndefined()
   }
 })
+
+it("rounds the exact midpoint U = 75/128 consistently for split masonry", () => {
+  const insulation = { id: 0, thickness: "50", conductivity: "0.04" }
+  for (const parts of [["215"], ["100", "115"]]) {
+    const masonry = parts.map((thickness, i) => ({
+      id: i + 1,
+      thickness,
+      conductivity: "0.75",
+    }))
+    expect(calculate([insulation, ...masonry], "en").result?.u).toBe("0.585938")
+  }
+})
