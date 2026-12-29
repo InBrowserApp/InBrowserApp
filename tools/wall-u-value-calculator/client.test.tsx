@@ -59,12 +59,15 @@ it("never silently drops a blank or invalid layer, and copies the corrected resu
   screen.getByText("0.348432")
 })
 
-it("keeps units and numeric values together in right-to-left clipboard text", async () => {
+it("keeps the digits in a pasted measurement and its copied units in reading order", async () => {
   const copy = vi.spyOn(navigator.clipboard, "writeText").mockResolvedValue()
   render(<Calculator messages={m} lang="he" />)
+  const thickness = screen.getAllByRole<HTMLInputElement>("textbox")[0]!
+  fireEvent.change(thickness, { target: { value: "\u202e150\u202c" } })
+  expect(thickness.value).toBe("150")
   fireEvent.click(screen.getByRole("button", { name: m.copy }))
   await screen.findByText(m.copied)
-  expect(copy.mock.calls[0]![0]).toContain(
-    "\u2066100 mm · λ 0.04 W/(m·K) · R 2.5 m²·K/W\u2069"
-  )
+  const text = copy.mock.calls[0]![0]
+  expect(text).toContain("\u2066150 mm · λ 0.04 W/(m·K) · R 3.75 m²·K/W\u2069")
+  expect(text).toContain("\u20660.242718 W/(m²·K)\u2069")
 })

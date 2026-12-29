@@ -58,7 +58,12 @@ export default function WallUValueCalculator({
           onChange={(e) =>
             setLayers(
               layers.map((l) =>
-                l === layer ? { ...l, [key]: e.target.value } : l
+                l === layer
+                  ? {
+                      ...l,
+                      [key]: e.target.value.replace(/\p{Bidi_Control}/gu, ""),
+                    }
+                  : l
               )
             )
           }
