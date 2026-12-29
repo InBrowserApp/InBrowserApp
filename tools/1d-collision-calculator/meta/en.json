@@ -1,0 +1,4 @@
+{
+  "name": "1D Collision Calculator",
+  "description": "Find both final velocities, total momentum and kinetic energy lost in a one-dimensional collision. Choose elastic, sticking or a coefficient of restitution."
+}
