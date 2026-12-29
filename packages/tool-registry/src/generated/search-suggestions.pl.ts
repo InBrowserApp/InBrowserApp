@@ -1999,6 +1999,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator wskaźnika wypłaty dywidendy",
+    slug: "dividend-payout-ratio-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator reinwestycji dywidend (DRIP)",
     slug: "dividend-reinvestment-calculator",
   },

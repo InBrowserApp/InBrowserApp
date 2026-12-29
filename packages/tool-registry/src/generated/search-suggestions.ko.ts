@@ -1999,6 +1999,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "배당성향 계산기",
+    slug: "dividend-payout-ratio-calculator",
+  },
+  {
+    category: "finance",
     name: "배당 재투자 계산기 (DRIP)",
     slug: "dividend-reinvestment-calculator",
   },

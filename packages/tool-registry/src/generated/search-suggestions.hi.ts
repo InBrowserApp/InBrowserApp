@@ -1999,6 +1999,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "लाभांश भुगतान अनुपात कैलकुलेटर",
+    slug: "dividend-payout-ratio-calculator",
+  },
+  {
+    category: "finance",
     name: "लाभांश पुनर्निवेश कैलकुलेटर (DRIP)",
     slug: "dividend-reinvestment-calculator",
   },

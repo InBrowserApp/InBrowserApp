@@ -1999,6 +1999,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Dividenduitkeringsratio berekenen",
+    slug: "dividend-payout-ratio-calculator",
+  },
+  {
+    category: "finance",
     name: "Calculator voor herbelegging van dividend (DRIP)",
     slug: "dividend-reinvestment-calculator",
   },

@@ -1999,6 +1999,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Beräkna utdelningsandel",
+    slug: "dividend-payout-ratio-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkylator för återinvestering av utdelning (DRIP)",
     slug: "dividend-reinvestment-calculator",
   },

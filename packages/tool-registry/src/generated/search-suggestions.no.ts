@@ -1999,6 +1999,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Beregn utbetalingsgrad for utbytte",
+    slug: "dividend-payout-ratio-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator for reinvestering av utbytte (DRIP)",
     slug: "dividend-reinvestment-calculator",
   },

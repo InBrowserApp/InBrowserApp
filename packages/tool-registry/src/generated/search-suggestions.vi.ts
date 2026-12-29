@@ -1999,6 +1999,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Công cụ tính tỷ lệ chi trả cổ tức",
+    slug: "dividend-payout-ratio-calculator",
+  },
+  {
+    category: "finance",
     name: "Máy tính tái đầu tư cổ tức (DRIP)",
     slug: "dividend-reinvestment-calculator",
   },
