@@ -41,13 +41,14 @@ export default function TenFrameGenerator({
   useEffect(() => setReady(true), [])
   const [double, setDouble] = useState(false)
   const [mode, setMode] = useState("blank")
-  const [number, setNumber] = useState(7)
+  const [selectedNumber, setNumber] = useState(7)
   const [labels, setLabels] = useState(true)
   const [paper, setPaper] = useState("a4")
   const [page, setPage] = useState(0)
   const set = mode === "set"
   const blank = mode === "blank"
   const max = double ? 20 : 10
+  const number = Math.min(selectedNumber, max)
   const numbers = Array.from({ length: max + 1 }, (_, n) => n)
   const rows = set ? (double ? 4 : 6) : blank ? (double ? 2 : 3) : 1
   const perPage = rows * (set ? 2 : 1)
@@ -132,9 +133,7 @@ export default function TenFrameGenerator({
           <select
             value={double ? "double" : "single"}
             onChange={(e) => {
-              const next = e.target.value === "double"
-              setDouble(next)
-              if (!next) setNumber(Math.min(number, 10))
+              setDouble(e.target.value === "double")
               setPage(0)
             }}
           >
