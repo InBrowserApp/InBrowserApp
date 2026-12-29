@@ -58,3 +58,24 @@ test("reports an unavailable worker", () => {
   fireEvent.click(screen.getByText(m.example))
   expect(screen.getByText(m.error)).toBeTruthy()
 })
+
+test("clearing an active import stops its worker and returns to the file picker", () => {
+  const terminate = vi.fn()
+  vi.stubGlobal(
+    "Worker",
+    class {
+      postMessage() {}
+      terminate = terminate
+    }
+  )
+  render(<Client lang="en" messages={m} />)
+  fireEvent.click(screen.getByText(m.example))
+  expect(screen.getByRole("status").textContent).toBe(m.busy)
+  fireEvent.click(screen.getByText(m.clear))
+  expect(terminate).toHaveBeenCalledOnce()
+  expect(screen.queryByRole("status")).toBeNull()
+  expect(screen.queryByText(m.download)).toBeNull()
+  expect(document.activeElement).toBe(
+    screen.getByRole("button", { name: m.chooseFile })
+  )
+})
