@@ -14,4 +14,6 @@ Wysokość jest proporcjonalna do kwadratu czasu. Jeśli zmierzony czas jest o 1
 
 Jeśli mierzysz czas do usłyszenia uderzenia, obejmuje on także czas powrotu dźwięku. Użycie całego tego czasu zawyża obliczoną wysokość. Na filmie policz odstępy między klatkami od puszczenia ciała do pierwszego kontaktu i podziel ich liczbę przez liczbę klatek na sekundę.
 
+Przy stałej liczbie klatek na sekundę od puszczenia piłki w klatce 20 do kontaktu w klatce 35 mija **15 odstępów**. Przy 30 klatkach na sekundę czas wynosi `(35 − 20) / 30 = 0,5` s, co na Ziemi odpowiada około 1,23 m. Dla zwolnionego tempa użyj pierwotnej częstotliwości nagrania.
+
 Masa skraca się w równaniach idealnych. W powietrzu opór zależy od kształtu, powierzchni i prędkości, dlatego długie spadanie i lekkie ciała mogą znacznie odbiegać od tego oszacowania. Dla piłki rzuconej pod kątem użyj [kalkulatora rzutu ukośnego](../projectile-motion-calculator/). Dla ciała, które już się porusza, [kalkulator przyspieszenia](../acceleration-calculator/) wiąże prędkość początkową i końcową z czasem ruchu.

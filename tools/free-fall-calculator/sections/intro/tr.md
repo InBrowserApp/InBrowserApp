@@ -14,4 +14,6 @@ Yükseklik sürenin karesiyle doğru orantılıdır. Düşme süresini gerçekte
 
 Çarpma sesini duyana kadar süre tutarsanız sesin geri ulaşma süresi de ölçüme girer. Bu sürenin tamamını kullanmak yüksekliği olduğundan fazla gösterir. Videoda bırakılma anından ilk temasa kadar kare aralıklarını sayın ve kare hızına bölün.
 
+Sabit kare hızlı kayıtta topun bırakıldığı 20. kare ile yere değdiği 35. kare arasında **15 aralık** vardır. Saniyede 30 karede süre `(35 − 20) / 30 = 0,5` saniye, Dünya’daki düşme yüksekliği yaklaşık 1,23 m olur. Ağır çekimde asıl kayıt hızını kullanın.
+
 İdeal denklemlerde kütle sadeleşir. Havada direnç şekle, alana ve hıza bağlıdır; bu nedenle uzun düşüşler ve hafif cisimler bu tahminden önemli ölçüde sapabilir. Açılı atılan bir top için [eğik atış hesaplayıcısını](../projectile-motion-calculator/) kullanın. Zaten hareket eden bir cisim için [ivme hesaplayıcısı](../acceleration-calculator/) ilk ve son hızları geçen süreyle ilişkilendirir.

@@ -14,4 +14,6 @@ Como a altura é proporcional ao quadrado do tempo, se o tempo medido for 10% ma
 
 Se você medir até ouvir o impacto, o intervalo também inclui o tempo que o som leva para voltar. Usar todo o intervalo superestima a altura. Em um vídeo, conte os intervalos entre quadros desde a soltura até o primeiro contato e divida pela taxa de quadros.
 
+Em um vídeo com taxa constante, da soltura no quadro 20 ao contato no quadro 35 há **15 intervalos**. A 30 quadros por segundo, são `(35 − 20) / 30 = 0,5` segundos, cerca de 1,23 m de queda na Terra. Em câmera lenta, use a taxa original de captura.
+
 A massa se cancela nas equações ideais. No ar, o arrasto depende da forma, da área e da velocidade; por isso, quedas longas e objetos leves podem diferir bastante desta estimativa. Para uma bola lançada em ângulo, use a [calculadora de movimento de projétil](../projectile-motion-calculator/). Para um objeto já em movimento, a [calculadora de aceleração](../acceleration-calculator/) relaciona as velocidades inicial e final ao tempo decorrido.

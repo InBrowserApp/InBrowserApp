@@ -14,4 +14,6 @@ De valhoogte is evenredig met het kwadraat van de valtijd. Meet je een tijd die 
 
 Meet je tot je de inslag hoort, dan bevat de tijd ook de terugweg van het geluid. Met die hele tijd overschat je de hoogte. Tel in een video de beeldintervallen van loslaten tot het eerste contact en deel door de beeldfrequentie.
 
+Bij een vaste beeldsnelheid liggen er tussen het loslaten in beeld 20 en de inslag in beeld 35 **15 intervallen**. Bij 30 beelden per seconde is dat `(35 − 20) / 30 = 0,5` seconde, op aarde ongeveer 1,23 m. Gebruik bij vertraagde beelden de oorspronkelijke opnamesnelheid.
+
 De massa valt weg uit de ideale vergelijkingen. In lucht hangt de weerstand af van vorm, oppervlakte en snelheid; lange vallen en lichte voorwerpen kunnen daardoor sterk afwijken van deze schatting. Gebruik voor een schuin geworpen bal de [calculator voor worpbeweging](../projectile-motion-calculator/). Voor een voorwerp dat al beweegt, legt de [versnellingscalculator](../acceleration-calculator/) het verband tussen begin- en eindsnelheid en de verstreken tijd.

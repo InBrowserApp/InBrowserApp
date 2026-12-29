@@ -14,4 +14,6 @@ Fallhøyden er proporsjonal med kvadratet av falltiden. Måler du 10 % for lang 
 
 Måler du til du hører nedslaget, inkluderer intervallet også tiden lyden bruker tilbake. Bruker du hele intervallet, blir høyden overvurdert. I en video teller du bildeintervallene fra slipp til første kontakt og deler på bildefrekvensen.
 
+Ved fast bildefrekvens er det **15 intervaller** fra slipp i bilde 20 til treff i bilde 35. Med 30 bilder per sekund tar det `(35 − 20) / 30 = 0,5` sekunder, omtrent 1,23 m fall på jorda. Bruk bildefrekvensen fra opptaket ved sakte avspilling.
+
 Massen forkortes bort i de idealiserte ligningene. I luft avhenger luftmotstanden av form, areal og fart, så lange fall og lette objekter kan avvike mye fra dette anslaget. For en ball som kastes på skrå, bruk [kalkulatoren for kastebevegelse](../projectile-motion-calculator/). For et objekt som allerede er i bevegelse, viser [akselerasjonskalkulatoren](../acceleration-calculator/) sammenhengen mellom start- og slutthastighet og tiden som har gått.

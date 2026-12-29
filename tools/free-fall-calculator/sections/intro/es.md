@@ -14,4 +14,6 @@ Como la altura es proporcional al cuadrado del tiempo, si mides un tiempo un 10 
 
 Si mides hasta oír el impacto, el intervalo también incluye el tiempo que tarda el sonido en regresar. Usar todo ese intervalo sobreestima la altura. En un vídeo, cuenta los intervalos entre fotogramas desde que se suelta el objeto hasta el primer contacto y divídelos por la frecuencia de fotogramas.
 
+Con una grabación a velocidad de captura constante, del fotograma 20 al 35 hay **15 intervalos**. A 30 fotogramas por segundo, la caída dura `(35 − 20) / 30 = 0,5` segundos y en la Tierra equivale a unos 1,23 m. Para cámara lenta, usa la frecuencia de captura original.
+
 La masa se cancela en las ecuaciones ideales. En el aire, la resistencia depende de la forma, el área y la velocidad, por lo que las caídas largas y los objetos ligeros pueden diferir mucho de esta estimación. Para una pelota lanzada en ángulo, usa la [calculadora de movimiento parabólico](../projectile-motion-calculator/). Para un objeto que ya se mueve, la [calculadora de aceleración](../acceleration-calculator/) relaciona las velocidades inicial y final con el tiempo transcurrido.

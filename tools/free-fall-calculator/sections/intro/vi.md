@@ -14,4 +14,6 @@ Trong giây đầu tiên vật rơi khoảng 4,90 m. Trong giây tiếp theo v�
 
 Nếu đo đến khi nghe thấy tiếng va chạm, khoảng thời gian đó còn bao gồm thời gian âm thanh truyền trở lại. Dùng toàn bộ khoảng thời gian sẽ làm độ cao bị ước tính quá lớn. Với video, hãy đếm số khoảng giữa các khung hình từ lúc thả đến lần chạm đầu tiên rồi chia cho tốc độ khung hình.
 
+Với video có tốc độ khung hình cố định, từ lúc thả bóng ở khung hình 20 đến khi chạm đất ở khung hình 35 có **15 khoảng**. Ở 30 khung hình mỗi giây, thời gian là `(35 − 20) / 30 = 0,5` giây, tương ứng khoảng 1,23 m trên Trái Đất. Với video quay chậm, dùng tốc độ khung hình khi quay.
+
 Khối lượng được triệt tiêu trong các phương trình lý tưởng. Trong không khí, lực cản phụ thuộc vào hình dạng, diện tích và tốc độ, nên khi rơi từ độ cao lớn hoặc với vật nhẹ, kết quả có thể khác đáng kể so với ước tính. Với quả bóng được ném xiên, hãy dùng [máy tính chuyển động ném](../projectile-motion-calculator/). Với vật đã chuyển động, [máy tính gia tốc](../acceleration-calculator/) liên hệ vận tốc đầu, vận tốc cuối và thời gian đã trôi qua.

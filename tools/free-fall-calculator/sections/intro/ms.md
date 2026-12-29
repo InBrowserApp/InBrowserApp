@@ -14,4 +14,6 @@ Ketinggian jatuh berkadar terus dengan kuasa dua masa. Jika masa yang diukur 10%
 
 Jika masa diukur sehingga bunyi hentaman didengar, selang itu juga merangkumi masa untuk bunyi bergerak kembali. Menggunakan seluruh selang itu akan memberikan anggaran ketinggian yang terlalu besar. Dalam video, kira bilangan selang bingkai dari pelepasan hingga sentuhan pertama dan bahagikan dengan kadar bingkai.
 
+Bagi rakaman pada kadar bingkai tetap, dari bingkai 20 ketika bola dilepaskan hingga bingkai 35 ketika bola menyentuh tanah terdapat **15 sela**. Pada 30 bingkai sesaat, tempohnya `(35 − 20) / 30 = 0.5` saat, bersamaan kira-kira 1.23 m di Bumi. Untuk gerak perlahan, gunakan kadar rakaman asal.
+
 Jisim saling terhapus dalam persamaan ideal. Di udara, rintangan bergantung pada bentuk, luas dan kelajuan, jadi jatuhan yang panjang dan objek ringan boleh menghasilkan keputusan yang jauh berbeza daripada anggaran ini. Untuk bola yang dilempar pada sudut, gunakan [kalkulator gerakan peluru](../projectile-motion-calculator/). Untuk objek yang sudah bergerak, [kalkulator pecutan](../acceleration-calculator/) menghubungkan halaju awal dan akhir dengan masa yang berlalu.

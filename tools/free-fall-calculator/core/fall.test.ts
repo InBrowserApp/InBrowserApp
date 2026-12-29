@@ -16,3 +16,9 @@ it("accepts zero and decimal commas, and distinguishes missing from invalid inpu
     expect(fromTime(text).error).toBe("invalid")
   expect(fromTime("1".repeat(49)).error).toBe("tooLong")
 })
+it("converts video timing and impact speed without intermediate rounding", () => {
+  const selected = { height: "cm", time: "ms", speed: "km/h" }
+  const drop = { height: "122.583125", time: "500", speed: "17.65197" }
+  for (const k of fields)
+    expect(calculate(k, drop[k], selected, "earth", "en").result).toEqual(drop)
+})

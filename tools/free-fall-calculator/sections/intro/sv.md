@@ -14,4 +14,6 @@ Fallhöjden är proportionell mot falltiden i kvadrat. Om du mäter en 10 % för
 
 Om du mäter tills du hör nedslaget ingår även tiden det tar för ljudet att färdas tillbaka. Hela intervallet ger därför en överskattad höjd. I en video räknar du bildintervallen från släppet till första kontakten och delar med bildfrekvensen.
 
+Med konstant bildfrekvens är det **15 intervall** från släppet i bild 20 till nedslaget i bild 35. Vid 30 bilder per sekund blir tiden `(35 − 20) / 30 = 0,5` sekunder, vilket motsvarar cirka 1,23 m på jorden. Använd inspelningens ursprungliga bildfrekvens för slowmotion.
+
 Massan förkortas bort i de idealiserade ekvationerna. I luft beror luftmotståndet på form, area och hastighet, så långa fall och lätta föremål kan avvika mycket från uppskattningen. För en boll som kastas snett, använd [kaströrelsekalkylatorn](../projectile-motion-calculator/). För ett föremål som redan rör sig visar [accelerationskalkylatorn](../acceleration-calculator/) sambandet mellan start- och sluthastighet och förfluten tid.
