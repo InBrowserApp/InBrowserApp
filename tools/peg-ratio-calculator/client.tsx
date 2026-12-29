@@ -58,7 +58,6 @@ export default function PegCalculator({
           inputMode="decimal"
           required
           autoComplete="off"
-          placeholder={key === "growth" ? "15" : undefined}
           onFocus={() => setEditing(key)}
           onBlur={() => setEditing(undefined)}
           value={input[key]}
