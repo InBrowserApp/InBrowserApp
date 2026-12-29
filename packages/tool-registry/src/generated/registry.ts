@@ -185160,7 +185160,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
       ms: {
         name: "Sejarah Pendengaran Spotify ke CSV",
         description:
-          "Tukarkan ZIP Spotify atau beberapa fail JSON sejarah penstriman kepada satu CSV untuk Excel. Simpan setiap mainan lagu dan podcast, masa tamat UTC dan tempoh mainan dalam milisaat.",
+          "Gabungkan fail JSON sejarah penstriman atau buka fail ZIP Spotify untuk menghasilkan satu CSV bagi Excel. Semak waktu tamat (UTC) dan tempoh setiap lagu atau episod dimainkan.",
       },
       nl: {
         name: "Spotify-luistergeschiedenis naar CSV",
@@ -407245,7 +407245,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       ms: {
         name: "Sejarah Pendengaran Spotify ke CSV",
         description:
-          "Tukarkan ZIP Spotify atau beberapa fail JSON sejarah penstriman kepada satu CSV untuk Excel. Simpan setiap mainan lagu dan podcast, masa tamat UTC dan tempoh mainan dalam milisaat.",
+          "Gabungkan fail JSON sejarah penstriman atau buka fail ZIP Spotify untuk menghasilkan satu CSV bagi Excel. Semak waktu tamat (UTC) dan tempoh setiap lagu atau episod dimainkan.",
       },
       nl: {
         name: "Spotify-luistergeschiedenis naar CSV",

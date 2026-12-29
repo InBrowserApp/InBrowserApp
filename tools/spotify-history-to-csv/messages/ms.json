@@ -6,15 +6,15 @@
   "example": "Cuba contoh",
   "clear": "Kosongkan",
   "download": "Muat turun CSV",
-  "busy": "Menukar sejarah…",
+  "busy": "Menukar rekod kepada CSV…",
   "error": "Eksport ini tidak dapat dibaca. Pilih satu ZIP Spotify atau fail JSON sejarah yang diekstrak.",
   "large": "Gunakan sehingga 512 MiB keseluruhan, 32 MiB setiap fail JSON dan 500,000 rekod. Untuk eksport lebih besar, pilih lebih sedikit fail JSON setiap kali.",
-  "empty": "Tiada mainan ditemui. Pastikan eksport anda merangkumi sejarah penstriman audio.",
+  "empty": "Tiada rekod ditemui. Pastikan fail yang anda pilih mengandungi sejarah penstriman audio.",
   "total": "Baris CSV",
   "skipped": "Rekod yang tidak disertakan",
-  "preview": "Pratonton 10 baris pertama. CSV turut merangkumi jenis, album dan Spotify URI jika tersedia.",
-  "time": "Tamat (UTC)",
+  "preview": "Pratonton 10 baris pertama. Fail CSV turut menyertakan jenis kandungan, album dan URI Spotify jika tersedia.",
+  "time": "Waktu tamat (UTC)",
   "title": "Lagu atau episod",
   "creator": "Artis atau rancangan",
-  "duration": "Dimainkan (ms)"
+  "duration": "Tempoh dimainkan (ms)"
 }
