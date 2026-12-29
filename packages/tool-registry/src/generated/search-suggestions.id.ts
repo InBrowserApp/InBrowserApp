@@ -6864,6 +6864,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Riwayat Mendengarkan Spotify ke CSV",
+    slug: "spotify-history-to-csv",
+  },
+  {
+    category: "audio",
     name: "Statistik Mendengarkan Spotify",
     slug: "spotify-listening-stats",
   },

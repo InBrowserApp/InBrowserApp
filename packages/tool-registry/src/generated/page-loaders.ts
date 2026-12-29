@@ -1800,6 +1800,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "split-excel-by-column": () => import("@tool/split-excel-by-column/page"),
   "split-pdf-pages-in-half": () => import("@tool/split-pdf-pages-in-half/page"),
   "spoke-length-calculator": () => import("@tool/spoke-length-calculator/page"),
+  "spotify-history-to-csv": () => import("@tool/spotify-history-to-csv/page"),
   "spotify-listening-stats": () => import("@tool/spotify-listening-stats/page"),
   "spreadsheet-data-export": () => import("@tool/spreadsheet-data-export/page"),
   "spring-mass-calculator": () => import("@tool/spring-mass-calculator/page"),

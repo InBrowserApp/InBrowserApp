@@ -1,0 +1,4 @@
+{
+  "name": "Spotify Dinleme Geçmişini CSV’ye Dönüştür",
+  "description": "Bir Spotify ZIP arşivini veya birden fazla dinleme geçmişi JSON dosyasını Excel için tek bir CSV dosyasına dönüştürün. Her şarkı ve podcast dinlemesini, UTC bitiş zamanını ve milisaniye cinsinden dinleme süresini koruyun."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Lyssningshistorik från Spotify till CSV",
+  "description": "Omvandla en Spotify-ZIP eller flera JSON-filer med strömningshistorik till en CSV-fil för Excel. Behåll varje uppspelning av låtar och poddar, sluttiden i UTC och antalet spelade millisekunder."
+}

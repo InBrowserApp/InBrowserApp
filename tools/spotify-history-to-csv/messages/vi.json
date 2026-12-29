@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Mở lịch sử Spotify",
+  "changeFile": "Thay tệp",
+  "dropHint": "Thả một ZIP Spotify hoặc các tệp JSON lịch sử phát từ cùng một bản xuất.",
+  "privacy": "Tệp của bạn ở lại trong trình duyệt này. Không cần đăng nhập Spotify.",
+  "example": "Thử ví dụ",
+  "clear": "Xóa",
+  "download": "Tải CSV",
+  "busy": "Đang chuyển đổi lịch sử…",
+  "error": "Không thể đọc bản xuất này. Hãy chọn một ZIP Spotify hoặc các tệp JSON lịch sử đã giải nén.",
+  "large": "Tối đa tổng cộng 512 MiB, 32 MiB mỗi tệp JSON và 500.000 bản ghi. Với bản xuất lớn hơn, hãy chọn ít tệp JSON hơn mỗi lần.",
+  "empty": "Không tìm thấy lượt phát. Hãy kiểm tra bản xuất có chứa lịch sử phát âm thanh.",
+  "total": "Số hàng CSV",
+  "skipped": "Bản ghi bị loại",
+  "preview": "Xem trước 10 hàng đầu. CSV cũng chứa loại, album và URI Spotify khi có.",
+  "time": "Kết thúc (UTC)",
+  "title": "Tiêu đề",
+  "creator": "Nghệ sĩ hoặc chương trình",
+  "duration": "Thời gian phát (ms)"
+}

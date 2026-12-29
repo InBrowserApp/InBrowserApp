@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Apri cronologia Spotify",
+  "changeFile": "Sostituisci file",
+  "dropHint": "Trascina uno ZIP Spotify o i file JSON della cronologia di ascolto di una sola esportazione.",
+  "privacy": "I tuoi file restano in questo browser. Non serve accedere a Spotify.",
+  "example": "Prova un esempio",
+  "clear": "Cancella",
+  "download": "Scarica CSV",
+  "busy": "Conversione della cronologia…",
+  "error": "Impossibile leggere questa esportazione. Scegli uno ZIP Spotify o i file JSON della cronologia estratti.",
+  "large": "Usa al massimo 512 MiB in totale, 32 MiB per file JSON e 500.000 record. Per esportazioni più grandi, seleziona meno file JSON alla volta.",
+  "empty": "Nessuna riproduzione trovata. Controlla che l’esportazione includa la cronologia di ascolto audio.",
+  "total": "Righe CSV",
+  "skipped": "Record omessi",
+  "preview": "Anteprima delle prime 10 righe. Il CSV include anche tipo, album e URI Spotify, se disponibili.",
+  "time": "Fine (UTC)",
+  "title": "Titolo",
+  "creator": "Artista o programma",
+  "duration": "Riprodotto (ms)"
+}

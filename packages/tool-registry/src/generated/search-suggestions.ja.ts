@@ -6864,6 +6864,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Spotify の再生履歴を CSV に変換",
+    slug: "spotify-history-to-csv",
+  },
+  {
+    category: "audio",
     name: "Spotify 再生統計",
     slug: "spotify-listening-stats",
   },

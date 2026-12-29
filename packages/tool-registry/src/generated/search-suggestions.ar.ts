@@ -6864,6 +6864,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "تحويل سجل الاستماع في Spotify إلى CSV",
+    slug: "spotify-history-to-csv",
+  },
+  {
+    category: "audio",
     name: "إحصاءات الاستماع على Spotify",
     slug: "spotify-listening-stats",
   },

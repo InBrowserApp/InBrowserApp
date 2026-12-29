@@ -1,0 +1,4 @@
+{
+  "name": "Spotify-Hörverlauf als CSV",
+  "description": "Eine Spotify-ZIP-Datei oder mehrere JSON-Dateien mit dem Streamingverlauf in eine CSV-Datei für Excel umwandeln. Jeder Titel- und Podcastabruf bleibt mit UTC-Endzeit und gespielten Millisekunden erhalten."
+}

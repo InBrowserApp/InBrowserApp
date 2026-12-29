@@ -1,0 +1,4 @@
+{
+  "name": "Spotify 聆聽紀錄轉 CSV",
+  "description": "將 Spotify ZIP 或多個播放紀錄 JSON 檔案轉成一個適用於 Excel 的 CSV，保留每次歌曲及 Podcast 播放、UTC 結束時間和播放毫秒數。"
+}

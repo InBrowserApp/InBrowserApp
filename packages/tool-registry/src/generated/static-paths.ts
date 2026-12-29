@@ -126226,6 +126226,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "spotify-history-to-csv",
+    language: "ar",
+  },
+  {
+    slug: "spotify-history-to-csv",
+    language: "de",
+  },
+  {
+    slug: "spotify-history-to-csv",
+    language: "en",
+  },
+  {
+    slug: "spotify-history-to-csv",
+    language: "es",
+  },
+  {
+    slug: "spotify-history-to-csv",
+    language: "fr",
+  },
+  {
+    slug: "spotify-history-to-csv",
+    language: "he",
+  },
+  {
+    slug: "spotify-history-to-csv",
+    language: "hi",
+  },
+  {
+    slug: "spotify-history-to-csv",
+    language: "id",
+  },
+  {
+    slug: "spotify-history-to-csv",
+    language: "it",
+  },
+  {
+    slug: "spotify-history-to-csv",
+    language: "ja",
+  },
+  {
+    slug: "spotify-history-to-csv",
+    language: "ko",
+  },
+  {
+    slug: "spotify-history-to-csv",
+    language: "ms",
+  },
+  {
+    slug: "spotify-history-to-csv",
+    language: "nl",
+  },
+  {
+    slug: "spotify-history-to-csv",
+    language: "no",
+  },
+  {
+    slug: "spotify-history-to-csv",
+    language: "pl",
+  },
+  {
+    slug: "spotify-history-to-csv",
+    language: "pt",
+  },
+  {
+    slug: "spotify-history-to-csv",
+    language: "ru",
+  },
+  {
+    slug: "spotify-history-to-csv",
+    language: "sv",
+  },
+  {
+    slug: "spotify-history-to-csv",
+    language: "th",
+  },
+  {
+    slug: "spotify-history-to-csv",
+    language: "tr",
+  },
+  {
+    slug: "spotify-history-to-csv",
+    language: "vi",
+  },
+  {
+    slug: "spotify-history-to-csv",
+    language: "zh-CN",
+  },
+  {
+    slug: "spotify-history-to-csv",
+    language: "zh-TW",
+  },
+  {
     slug: "spotify-listening-stats",
     language: "ar",
   },

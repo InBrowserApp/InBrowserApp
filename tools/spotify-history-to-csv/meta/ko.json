@@ -1,0 +1,4 @@
+{
+  "name": "Spotify 청취 기록을 CSV로 변환",
+  "description": "Spotify ZIP 또는 여러 스트리밍 기록 JSON 파일을 Excel용 CSV 하나로 변환합니다. 각 곡과 팟캐스트 재생, UTC 종료 시각 및 재생 밀리초를 보존합니다."
+}

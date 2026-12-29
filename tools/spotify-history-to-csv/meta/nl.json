@@ -1,0 +1,4 @@
+{
+  "name": "Spotify-luistergeschiedenis naar CSV",
+  "description": "Zet een Spotify-ZIP of meerdere JSON-bestanden met luistergeschiedenis om naar één CSV voor Excel. Bewaar elke afgespeelde track en podcast, de eindtijd in UTC en het aantal afgespeelde milliseconden."
+}

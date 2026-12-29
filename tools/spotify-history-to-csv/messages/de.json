@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Spotify-Verlauf öffnen",
+  "changeFile": "Dateien ersetzen",
+  "dropHint": "Eine Spotify-ZIP-Datei oder die JSON-Dateien des Streamingverlaufs aus einem Export ablegen.",
+  "privacy": "Deine Dateien bleiben in diesem Browser. Keine Spotify-Anmeldung nötig.",
+  "example": "Beispiel ausprobieren",
+  "clear": "Leeren",
+  "download": "CSV herunterladen",
+  "busy": "Verlauf wird umgewandelt…",
+  "error": "Dieser Export konnte nicht gelesen werden. Wähle eine Spotify-ZIP-Datei oder die entpackten JSON-Dateien des Verlaufs.",
+  "large": "Verwende insgesamt höchstens 512 MiB, 32 MiB pro JSON-Datei und 500.000 Datensätze. Wähle bei größeren Exporten jeweils weniger JSON-Dateien.",
+  "empty": "Keine Wiedergaben gefunden. Prüfe, ob dein Export den Audio-Streamingverlauf enthält.",
+  "total": "CSV-Zeilen",
+  "skipped": "Ausgelassene Datensätze",
+  "preview": "Vorschau der ersten 10 Zeilen. Die CSV enthält, falls vorhanden, auch Typ, Album und Spotify-URI.",
+  "time": "Beendet (UTC)",
+  "title": "Titel",
+  "creator": "Künstler oder Sendung",
+  "duration": "Gespielt (ms)"
+}
