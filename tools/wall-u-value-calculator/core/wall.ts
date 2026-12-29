@@ -27,10 +27,14 @@ export function calculate(layers: Layer[], lang: string) {
     const text = value.trim()
     if (!text) return {}
     if (text.length > 24) return { error: "tooLong" }
-    // 0.040 and 0,040 on product sheets are unambiguous. Keep 1,234 locale-specific.
-    const raw = /^0?[.,]\d+$/.test(text)
-      ? text.replace(",", ".")
-      : readCell(text, lang)
+    // Accept product-sheet decimals, leaving possible grouping (1,234) to the locale.
+    const normalized = text.replace(/[０-９．，]/g, (c) => c.normalize("NFKC"))
+    const fraction = /^(\d*)[.,](\d+)$/.exec(normalized)
+    const raw =
+      fraction &&
+      (!fraction[1] || fraction[1] === "0" || fraction[2]!.length !== 3)
+        ? normalized.replace(",", ".")
+        : readCell(normalized, lang)
     const n = raw && new Value(raw)
     return n && n.gt(0) ? { value: n } : { error: "positive" }
   }

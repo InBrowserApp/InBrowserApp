@@ -6,10 +6,20 @@ function wall(lang: string, conductivity: string) {
 }
 
 it("accepts unambiguous decimals from product sheets", () => {
-  for (const value of ["0,040", "0.040", ".04", ",04"]) {
+  for (const value of [
+    "0,040",
+    "0.040",
+    ".04",
+    ",04",
+    "０．０４０",
+    "０，０４０",
+  ]) {
     expect(wall("de", value).result?.total).toBe("2,67")
     expect(wall("en", value).result?.total).toBe("2.67")
   }
+  expect(wall("de", "1.0").result?.total).toBe("0,27")
+  expect(wall("en", "1,00").result?.total).toBe("0.27")
+  expect(wall("en", "１，２３４").result).toBeUndefined()
   expect(wall("de", "1.234").result).toBeUndefined()
   expect(wall("en", "1,234").result).toBeUndefined()
 })
