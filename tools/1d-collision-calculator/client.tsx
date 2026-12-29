@@ -7,7 +7,7 @@ import { Label } from "@workspace/ui/components/ui/label"
 import { RotateCcw, Trash2 } from "@workspace/ui/icons"
 import {
   calculate,
-  example,
+  example as sample,
   blank,
   type Inputs,
   type Mode,
@@ -37,6 +37,7 @@ export default function CollisionCalculator({
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const [mode, setMode] = useState<Mode>("elastic")
+  const example = { ...sample, e: Number(sample.e).toLocaleString(lang) }
   const [input, setInput] = useState(example)
   const { errors, apart, result } = calculate(input, mode, lang)
   const rows = (Object.keys(units) as Metric[]).map((key) => {
