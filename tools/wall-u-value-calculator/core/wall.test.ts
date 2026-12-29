@@ -5,11 +5,13 @@ function wall(lang: string, conductivity: string) {
   return calculate([{ id: 0, thickness: "100", conductivity }], lang)
 }
 
-it("accepts unambiguous decimal points from product sheets in comma locales", () => {
-  for (const value of ["0,040", "0.040", ".04"]) {
+it("accepts unambiguous decimals from product sheets", () => {
+  for (const value of ["0,040", "0.040", ".04", ",04"]) {
     expect(wall("de", value).result?.total).toBe("2,67")
+    expect(wall("en", value).result?.total).toBe("2.67")
   }
   expect(wall("de", "1.234").result).toBeUndefined()
+  expect(wall("en", "1,234").result).toBeUndefined()
 })
 
 it("reads native digits and full-width decimal points", () => {

@@ -23,9 +23,10 @@ export function calculate(layers: Layer[], lang: string) {
     const text = value.trim()
     if (!text) return {}
     if (text.length > 24) return { error: "tooLong" }
-    // Product sheets often use 0.040 even in comma locales. Never guess at 1.234.
-    const locale = /^0?\.\d+$/.test(text) ? "en" : lang
-    const raw = readCell(text, locale)
+    // 0.040 and 0,040 on product sheets are unambiguous. Keep 1,234 locale-specific.
+    const raw = /^0?[.,]\d+$/.test(text)
+      ? text.replace(",", ".")
+      : readCell(text, lang)
     const n = raw && new Decimal(raw)
     return n && n.gt(0) ? { value: n } : { error: "positive" }
   }
