@@ -27,6 +27,14 @@ it("adds both surface films once and inverts the unrounded resistance", () => {
   layers[0]!.conductivity = "0"
   expect(calculate(layers, "en").rows[0]?.conductivity).toBe(true)
 })
+it("keeps repeating layer resistances precise until the final reciprocal", () => {
+  const layers = example("en")
+  layers[0]!.conductivity = "0.037"
+  // R = 100/37 + 0.37. Inverting the displayed 3.0727 gives 0.325447.
+  const { result } = calculate(layers, "en")
+  expect(result).toEqual({ total: "3.0727", u: "0.325446" })
+})
+
 it("never silently drops a blank or invalid layer, and copies the corrected result", async () => {
   const copy = vi.spyOn(navigator.clipboard, "writeText").mockResolvedValue()
   render(<Calculator messages={m} lang="en" />)
