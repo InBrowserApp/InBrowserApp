@@ -159,13 +159,11 @@ export default function SpotifyHistoryToCsv({
                             >
                               {headers[j]}
                             </span>
-                            <bdi
-                              dir={j === 0 ? "ltr" : "auto"}
-                              className="line-clamp-3"
-                              title={cell}
-                            >
-                              {cell || "—"}
-                            </bdi>
+                            <div className="line-clamp-3" title={cell}>
+                              <bdi dir={j === 0 ? "ltr" : "auto"}>
+                                {cell || "—"}
+                              </bdi>
+                            </div>
                           </td>
                         ))}
                       </tr>
