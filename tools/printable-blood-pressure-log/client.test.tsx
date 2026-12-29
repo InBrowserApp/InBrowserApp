@@ -20,8 +20,21 @@ it("prints a seven-day log starting today or a blank sheet without losing the da
     Array.from(container.querySelectorAll("time"), (t) => t.dateTime)
   expect(dates()[0]).toBe("2026-12-30")
   expect(dates()[6]).toBe("2027-01-05")
-  expect(container.querySelectorAll("tbody tr")).toHaveLength(14)
-  expect(container.querySelectorAll("tbody td")).toHaveLength(56)
+  const days = container.querySelectorAll("tbody")
+  expect(days).toHaveLength(7)
+  for (const day of days) {
+    expect(
+      Array.from(
+        day.querySelectorAll('th[scope="row"]'),
+        (th) => th.textContent
+      )
+    ).toEqual([m.morning, m.evening])
+    for (const row of day.querySelectorAll("tr")) {
+      expect(
+        Array.from(row.querySelectorAll("td"), (cell) => cell.textContent)
+      ).toEqual(["/", "/", "", ""])
+    }
+  }
   fireEvent.change(screen.getByLabelText(m.paper), {
     target: { value: "Letter" },
   })
