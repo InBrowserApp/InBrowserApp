@@ -11,7 +11,6 @@ import {
   fields,
   units,
   type Field,
-  type Unit,
 } from "./core/friction"
 import type english from "./messages/en.json"
 export type Messages = typeof english
@@ -38,10 +37,8 @@ export default function FrictionCalculator({
   const [kind, setKind] = useState<"kinetic" | "static">("kinetic")
   const [input, setInput] = useState(blank)
   // Changing a result unit must not relabel a saved input in another mode.
-  const [inputs, setInputs] =
-    useState<Record<keyof typeof defaults, Unit>>(defaults)
-  const [outputs, setOutputs] =
-    useState<Record<keyof typeof defaults, Unit>>(defaults)
+  const [inputs, setInputs] = useState(defaults)
+  const [outputs, setOutputs] = useState(defaults)
   const selected =
     target === "coefficient" ? inputs : { ...inputs, [target]: outputs[target] }
   const known = fields.filter((k) => k !== target)

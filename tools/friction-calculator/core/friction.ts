@@ -13,13 +13,16 @@ export const units = {
 }
 export type Unit = keyof typeof units
 export const blank = { friction: "", normal: "", coefficient: "" }
-export const defaults = { friction: "N", normal: "N" } as const
+export const defaults: Record<Exclude<Field, "coefficient">, Unit> = {
+  friction: "N",
+  normal: "N",
+}
 const D = Decimal.clone({ precision: 120 })
 
 export function calculate(
   target: Field,
   input: typeof blank,
-  selected: Record<keyof typeof defaults, Unit>,
+  selected: typeof defaults,
   lang: string
 ) {
   const errors: Partial<Record<Field, "invalid" | "tooLong">> = {}
