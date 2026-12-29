@@ -6729,6 +6729,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "芝ロール計算機",
+    slug: "sod-calculator",
+  },
+  {
+    category: "math",
     name: "土の量計算機",
     slug: "soil-calculator",
   },

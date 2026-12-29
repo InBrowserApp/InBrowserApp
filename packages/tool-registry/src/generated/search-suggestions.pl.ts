@@ -6729,6 +6729,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator trawy z rolki",
+    slug: "sod-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator ziemi",
     slug: "soil-calculator",
   },

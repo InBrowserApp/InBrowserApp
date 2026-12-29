@@ -6729,6 +6729,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "잔디 롤 계산기",
+    slug: "sod-calculator",
+  },
+  {
+    category: "math",
     name: "흙 양 계산기",
     slug: "soil-calculator",
   },

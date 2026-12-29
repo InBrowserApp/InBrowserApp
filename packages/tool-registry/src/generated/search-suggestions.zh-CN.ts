@@ -6729,6 +6729,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "草皮卷计算器",
+    slug: "sod-calculator",
+  },
+  {
+    category: "math",
     name: "土壤用量计算器",
     slug: "soil-calculator",
   },

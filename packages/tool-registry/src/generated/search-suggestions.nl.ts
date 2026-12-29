@@ -6729,6 +6729,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Graszoden berekenen",
+    slug: "sod-calculator",
+  },
+  {
+    category: "math",
     name: "Potgrondcalculator",
     slug: "soil-calculator",
   },

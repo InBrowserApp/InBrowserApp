@@ -6729,6 +6729,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Калькулятор рулонного газона",
+    slug: "sod-calculator",
+  },
+  {
+    category: "math",
     name: "Калькулятор грунта",
     slug: "soil-calculator",
   },

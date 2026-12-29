@@ -6729,6 +6729,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator Gulungan Rumput",
+    slug: "sod-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator Tanah",
     slug: "soil-calculator",
   },

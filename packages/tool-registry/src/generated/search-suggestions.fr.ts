@@ -6729,6 +6729,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calculateur de gazon en rouleaux",
+    slug: "sod-calculator",
+  },
+  {
+    category: "math",
     name: "Calculateur de terreau",
     slug: "soil-calculator",
   },

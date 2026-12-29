@@ -6729,6 +6729,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Beräkna rullgräs",
+    slug: "sod-calculator",
+  },
+  {
+    category: "math",
     name: "Jordkalkylator",
     slug: "soil-calculator",
   },

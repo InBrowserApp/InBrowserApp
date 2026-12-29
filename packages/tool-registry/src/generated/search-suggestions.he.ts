@@ -6729,6 +6729,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "מחשבון גלילי דשא",
+    slug: "sod-calculator",
+  },
+  {
+    category: "math",
     name: "מחשבון אדמה",
     slug: "soil-calculator",
   },

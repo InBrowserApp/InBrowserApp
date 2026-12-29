@@ -6729,6 +6729,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Công cụ tính cuộn cỏ",
+    slug: "sod-calculator",
+  },
+  {
+    category: "math",
     name: "Công cụ tính lượng đất",
     slug: "soil-calculator",
   },
