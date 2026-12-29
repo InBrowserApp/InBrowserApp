@@ -1,6 +1,6 @@
 ## Turn a Claude export into Markdown notes
 
-In Claude’s privacy settings, request a data export. When the download is ready, save the ZIP and open it here. If you already unpacked it, choose `conversations.json`. The converter reads that file in your browser. Your chat history stays on your device. The uncompressed `conversations.json` can contain up to 10,000 conversations and must fit within 64 MiB.
+In Claude’s privacy settings, request a data export. When the download is ready, save the ZIP and open it here. If you already unpacked it, choose `conversations.json`. The converter reads that file in your browser. Your chat history stays on your device.
 
 If Claude gives you only `manifest.json`, follow the links in that file to download your data. Open each ZIP separately here.
 
