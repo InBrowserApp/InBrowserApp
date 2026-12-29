@@ -1,0 +1,19 @@
+{
+  "layout": "Frame type",
+  "single": "Ten frame",
+  "double": "Double ten frame",
+  "content": "Print",
+  "blank": "Blank frames",
+  "one": "One number",
+  "set": "Full set",
+  "number": "Number",
+  "labels": "Show number labels",
+  "paper": "Paper size",
+  "letter": "US Letter",
+  "print": "Print / Save as PDF",
+  "previous": "Previous page",
+  "next": "Next page",
+  "preview": "Print preview",
+  "page": "Page {page} of {pages}",
+  "dots": "Number of dots: {n}"
+}

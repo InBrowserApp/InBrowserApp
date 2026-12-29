@@ -1447,6 +1447,7 @@
     "@tool/telegram-chat-to-csv-converter": "workspace:*",
     "@tool/telescope-magnification-calculator": "workspace:*",
     "@tool/telling-time-worksheet-generator": "workspace:*",
+    "@tool/ten-frame-generator": "workspace:*",
     "@tool/tennis-scoreboard": "workspace:*",
     "@tool/ternary-plot-maker": "workspace:*",
     "@tool/test-email-address-generator": "workspace:*",
