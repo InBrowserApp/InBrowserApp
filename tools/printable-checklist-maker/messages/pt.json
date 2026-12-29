@@ -1,9 +1,9 @@
 {
   "title": "Título (opcional)",
   "items": "Itens da lista",
-  "hint": "Um item por linha. Deixe em branco para obter uma folha vazia.",
+  "hint": "Uma tarefa por linha. Deixe o campo em branco para imprimir 22 linhas com caixas de seleção.",
   "paper": "Tamanho do papel",
-  "letter": "US Letter",
+  "letter": "Carta dos EUA",
   "example": "Testar um exemplo",
   "clear": "Limpar",
   "print": "Imprimir ou salvar como PDF",

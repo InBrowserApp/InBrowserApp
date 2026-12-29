@@ -16,7 +16,9 @@ function readItems(text: string) {
   const items = text
     .split("\n")
     .map((line) =>
-      line.trim().replace(/^(?:[-*]\s+)?\[[ xX]\]\s+|^[-*•☐☑]\uFE0F?\s+/u, "")
+      line
+        .trim()
+        .replace(/^(?:(?:[-*+]\s+)?\[[ xX]\]\s+|[-*•]\s+|[☐☑]\uFE0F?\s*)/u, "")
     )
     .filter(Boolean)
   if (items.length > 500) return null
@@ -59,6 +61,8 @@ export default function Checklist({ messages: m }: { messages: Messages }) {
             dir="auto"
             className="h-11 font-normal md:text-base"
             maxLength={80}
+            autoComplete="off"
+            spellCheck={false}
             value={title}
             onChange={(e) => setTitle(e.target.value)}
           />
@@ -71,6 +75,7 @@ export default function Checklist({ messages: m }: { messages: Messages }) {
               dir="auto"
               className="field-sizing-fixed min-h-40 font-normal md:text-base"
               rows={7}
+              spellCheck={false}
               value={text}
               onChange={(e) => setText(e.target.value)}
               aria-invalid={!items}
@@ -88,17 +93,32 @@ export default function Checklist({ messages: m }: { messages: Messages }) {
           >
             {items ? m.hint : m.large}
           </p>
-          <Button
-            variant="outline"
-            className={action + " justify-self-start"}
-            onClick={() => {
-              setText(empty ? m.sample : "")
-              setTitle(empty ? m.sampleTitle : "")
-              input.current?.focus()
-            }}
-          >
-            {empty ? m.example : m.clear}
-          </Button>
+          <div className="flex flex-wrap gap-2">
+            <Button
+              variant="outline"
+              className={action}
+              disabled={!empty}
+              onClick={() => {
+                setText(m.sample)
+                setTitle(m.sampleTitle)
+                input.current?.focus()
+              }}
+            >
+              {m.example}
+            </Button>
+            <Button
+              variant="ghost"
+              className={action}
+              disabled={empty}
+              onClick={() => {
+                setText("")
+                setTitle("")
+                input.current?.focus()
+              }}
+            >
+              {m.clear}
+            </Button>
+          </div>
         </div>
         <label className="grid gap-2 text-sm font-medium">
           {m.paper}

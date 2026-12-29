@@ -10,4 +10,4 @@ Tanto `- [ ] Guardar os carregadores` quanto `- [x] Guardar os carregadores` sã
 
 ## Salvar uma lista de verificação em PDF
 
-Escolha A4 ou US Letter e selecione o mesmo tamanho de papel na janela de impressão. Se estiver disponível, selecione **Salvar como PDF**. Desative os cabeçalhos e rodapés do navegador para remover o endereço e a data. Para tarefas com horários fixos, experimente o [planejamento semanal para imprimir](../printable-weekly-schedule/).
+Escolha A4 ou Carta dos EUA e selecione o mesmo tamanho de papel na janela de impressão. Se estiver disponível, selecione **Salvar como PDF**. Desative os cabeçalhos e rodapés do navegador para remover o endereço e a data. Para tarefas com horários fixos, experimente o [planejamento semanal para imprimir](../printable-weekly-schedule/).

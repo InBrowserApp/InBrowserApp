@@ -1,7 +1,7 @@
 {
   "title": "Title (optional)",
   "items": "Checklist items",
-  "hint": "One item per line. Leave empty for a blank sheet.",
+  "hint": "One item per line. Leave empty for 22 blank rows with checkboxes.",
   "paper": "Paper size",
   "letter": "US Letter",
   "example": "Try an example",

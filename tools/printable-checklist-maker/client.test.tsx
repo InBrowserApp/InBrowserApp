@@ -35,6 +35,7 @@ it("starts with a blank page, prints the selected paper and clears the example",
     document.querySelector('.checklist-print[data-size="Letter"] ul')?.innerHTML
   ).toBe(container.querySelector("ul")!.innerHTML)
   click(m.clear)
+  click(m.clear)
   expect(container.querySelector("h2")!.textContent).toBe("")
   expect(container.querySelector("ul")!.children).toHaveLength(22)
   unmount()
@@ -46,9 +47,11 @@ it("resets pasted checkboxes while preserving order, duplicates and meaningful p
   fireEvent.change(screen.getByLabelText(m.title), {
     target: { value: "  Departure  " },
   })
-  expect(screen.queryByText(m.example)).toBeNull()
+  expect(
+    screen.getByRole<HTMLButtonElement>("button", { name: m.example }).disabled
+  ).toBe(true)
   fill(
-    " - [x] Pack\r\n\n* [ ] Keys\n☑ Water\n☑️ Wallet\n• Pack\n[ ] Key\n-10°C\n[ID] 4\n- Tape"
+    " - [x] Pack\r\n\n* [ ] Keys\n☑ Water\n☑️ Wallet\n• Pack\n[ ] Key\n-10°C\n[ID] 4\n- Tape\n+ [x] Cable\n☐鍵\n+44 123"
   )
   expect(container.querySelector("h2")!.textContent).toBe("Departure")
   expect(
@@ -63,6 +66,9 @@ it("resets pasted checkboxes while preserving order, duplicates and meaningful p
     "-10°C",
     "[ID] 4",
     "Tape",
+    "Cable",
+    "鍵",
+    "+44 123",
   ])
 })
 

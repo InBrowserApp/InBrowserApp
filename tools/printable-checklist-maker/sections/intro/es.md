@@ -10,4 +10,4 @@ Tanto `- [ ] Guardar los cargadores` como `- [x] Guardar los cargadores` se impr
 
 ## Guardar una lista de verificación como PDF
 
-Elige A4 o US Letter y selecciona el mismo tamaño de papel en el cuadro de impresión. Selecciona **Guardar como PDF** si está disponible. Desactiva los encabezados y pies de página del navegador para quitar la dirección y la fecha. Para tareas con horarios fijos, prueba el [horario semanal para imprimir](../printable-weekly-schedule/).
+Elige A4 o Carta (EE. UU.) y selecciona el mismo tamaño de papel en el cuadro de impresión. Selecciona **Guardar como PDF** si está disponible. Desactiva los encabezados y pies de página del navegador para quitar la dirección y la fecha. Para tareas con horarios fijos, prueba el [horario semanal para imprimir](../printable-weekly-schedule/).

@@ -151263,7 +151263,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       es: {
         name: "Crear lista de verificación para imprimir",
         description:
-          "Imprime una lista de verificación en blanco o pega una tarea por línea para crear una lista personalizada con casillas. Elige A4 o US Letter e imprime o guarda como PDF desde el navegador.",
+          "Imprime una lista de verificación en blanco o pega una tarea por línea para crear una lista personalizada con casillas. Elige A4 o Carta (EE. UU.) e imprime o guarda como PDF desde el navegador.",
       },
       fr: {
         name: "Créer une liste à cocher à imprimer",
@@ -151323,7 +151323,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       pt: {
         name: "Criador de lista de verificação para imprimir",
         description:
-          "Imprima uma lista de verificação em branco ou cole uma tarefa por linha para criar uma lista personalizada com caixas de seleção. Escolha A4 ou US Letter e imprima ou salve como PDF no navegador.",
+          "Imprima uma lista de verificação em branco ou cole uma tarefa por linha para criar uma lista personalizada com caixas de seleção. Escolha A4 ou Carta dos EUA e imprima ou salve como PDF no navegador.",
       },
       ru: {
         name: "Создать чек-лист для печати",
@@ -151353,12 +151353,12 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       "zh-CN": {
         name: "可打印清单制作工具",
         description:
-          "打印空白清单，或每行粘贴一项任务，制作带复选框的自定义清单。选择 A4 或美式 Letter 纸张，在浏览器中打印或保存为 PDF。",
+          "打印空白清单，或每行粘贴一项任务，制作带复选框的自定义清单。选择 A4 或美式信纸，在浏览器中打印或保存为 PDF。",
       },
       "zh-TW": {
         name: "可列印清單製作工具",
         description:
-          "列印空白清單，或每行貼上一項任務，製作附有核取方塊的自訂清單。選擇 A4 或美式 Letter 紙張，在瀏覽器中列印或儲存為 PDF。",
+          "列印空白清單，或每行貼上一項任務，製作附有核取方塊的自訂清單。選擇 A4 或美式信紙，在瀏覽器中列印或儲存為 PDF。",
       },
     },
   },
