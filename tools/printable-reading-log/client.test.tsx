@@ -78,3 +78,27 @@ it("removes stale print content for an invalid week and lets the user recover", 
   fireEvent.change(input, { target: { value: "9999-12-25" } })
   expect(dates(paper)[6]).toBe("9999-12-31")
 })
+
+it.each(["keyUp", "blur"] as const)(
+  "recovers from an incomplete native date on %s after clearing every segment",
+  (event) => {
+    render(view)
+    const input = screen.getByLabelText<HTMLInputElement>(m.start)
+    const print = screen.getByRole<HTMLButtonElement>("button")
+    const validity = { badInput: true }
+    Object.defineProperty(input, "validity", { value: validity })
+    fireEvent.change(input, { target: { value: "" } })
+    expect(print.disabled).toBe(true)
+    fireEvent.change(screen.getByLabelText(m.layout), {
+      target: { value: "blank" },
+    })
+    expect(print.disabled).toBe(false)
+    fireEvent.change(screen.getByLabelText(m.layout), {
+      target: { value: "weekly" },
+    })
+    expect(print.disabled).toBe(true)
+    validity.badInput = false
+    fireEvent[event](input)
+    expect(print.disabled).toBe(false)
+  }
+)

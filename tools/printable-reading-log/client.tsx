@@ -25,7 +25,8 @@ export default function ReadingLog({
   lang: string
   messages: Messages
 }) {
-  const [date, setDate] = useState<string>()
+  // undefined before hydration, null for incomplete input, "" for a cleared date.
+  const [date, setDate] = useState<string | null>()
   useEffect(() => setDate(toLocalISODate(new Date())), [])
   const [blank, setBlank] = useState(false)
   const [paper, setPaper] = useState("A4")
@@ -33,7 +34,11 @@ export default function ReadingLog({
   const ready = date !== undefined
   const start = blank ? null : parseISODateInput(date ?? "")
   const end = start && shiftCalendarDays(start, 6)
-  const invalid = !blank && !!date && !end
+  const invalid = ready && !blank && date !== "" && !end
+  // Clearing the final date segment can change badInput without a change event.
+  function readDate({ currentTarget }: React.SyntheticEvent<HTMLInputElement>) {
+    setDate(currentTarget.validity.badInput ? null : currentTarget.value)
+  }
   const options = { calendar: "gregory", timeZone: "UTC" }
   const range = new Intl.DateTimeFormat(lang, {
     ...options,
@@ -127,7 +132,9 @@ export default function ReadingLog({
             max={MAX_START}
             value={blank ? "" : (date ?? "")}
             disabled={blank}
-            onChange={(e) => setDate(e.target.value)}
+            onChange={readDate}
+            onKeyUp={readDate}
+            onBlur={readDate}
             aria-invalid={invalid}
             aria-describedby={invalid ? errorId : undefined}
           />
