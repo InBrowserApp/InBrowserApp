@@ -113,3 +113,18 @@ test("keeps the entered precision and accessible unit when switching unknowns", 
   expect(screen.getByDisplayValue("2.123456789")).toBeTruthy()
   expect(screen.getByText(m.empty)).toBeTruthy()
 })
+
+test("keeps the measured timing when switching with mass still missing", () => {
+  render(<Client lang="en" messages={m} />)
+  fireEvent.click(screen.getByText(m.clear))
+  change(m.solve, "stiffness")
+  change(m.frequency + " · " + m.unit, "kHz")
+  change(m.frequency, "0.002")
+  change(m.known, "period")
+  expect(screen.getByDisplayValue("0.5")).toBeTruthy()
+  change(m.period + " · " + m.unit, "ms")
+  change(m.known, "frequency")
+  expect(screen.getByDisplayValue("0.002")).toBeTruthy()
+  change(m.mass, "2")
+  expect(screen.getByText("315.8273408")).toBeTruthy()
+})
