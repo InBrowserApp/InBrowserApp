@@ -7,7 +7,7 @@
   "reading": "Đang đọc hội thoại…",
   "packing": "Đang chuẩn bị ZIP…",
   "invalid": "Không thể đọc bản xuất này. Chọn một ZIP Claude hoặc tệp conversations.json của bản xuất.",
-  "missing": "Không có conversations.json trong ZIP. Kiểm tra xem bạn đã chọn đúng bản xuất dữ liệu Claude chưa.",
+  "missing": "Không tìm thấy tệp hội thoại. Hãy giải nén tệp ZIP rồi chọn trực tiếp conversations.json.",
   "empty": "Không tìm thấy cuộc trò chuyện đọc được. Hãy kiểm tra bản xuất có văn bản của người dùng hoặc trợ lý.",
   "large": "Dùng tệp conversations.json tối đa 64 MiB và không quá 10.000 cuộc trò chuyện.",
   "failed": "Không thể tạo ZIP. Hãy thử tải một ghi chú riêng lẻ.",

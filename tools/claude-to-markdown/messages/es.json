@@ -7,7 +7,7 @@
   "reading": "Leyendo conversaciones…",
   "packing": "Preparando ZIP…",
   "invalid": "No se pudo leer la exportación. Selecciona un ZIP de Claude o su archivo conversations.json.",
-  "missing": "El ZIP no contiene conversations.json. Comprueba que sea la exportación de datos de Claude.",
+  "missing": "No se encontró el archivo de conversaciones. Descomprime el ZIP y selecciona conversations.json directamente.",
   "empty": "No hay conversaciones legibles. Comprueba que chat_messages contenga texto tuyo o de Claude.",
   "large": "Usa un archivo conversations.json de hasta 64 MiB y 10.000 conversaciones como máximo.",
   "failed": "No se pudo crear el ZIP. Prueba a descargar una nota individual.",

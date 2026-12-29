@@ -7,7 +7,7 @@
   "reading": "Konuşmalar okunuyor…",
   "packing": "ZIP hazırlanıyor…",
   "invalid": "Bu dışa aktarım okunamadı. Bir Claude ZIP dosyası veya içindeki conversations.json dosyasını seçin.",
-  "missing": "ZIP’te conversations.json bulunamadı. Claude veri aktarımını seçtiğinizi kontrol edin.",
+  "missing": "Sohbet dosyası bulunamadı. ZIP dosyasını açıp içeriğini çıkarın ve doğrudan conversations.json dosyasını seçin.",
   "empty": "Okunabilir konuşma yok. chat_messages içinde size veya Claude’a ait metin olup olmadığını kontrol edin.",
   "large": "En fazla 64 MiB boyutunda, en çok 10.000 konuşma içeren bir conversations.json dosyası kullanın.",
   "failed": "ZIP oluşturulamadı. Tek bir not indirmeyi deneyin.",

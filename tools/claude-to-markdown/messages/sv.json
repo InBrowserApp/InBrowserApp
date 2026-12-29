@@ -7,7 +7,7 @@
   "reading": "Läser konversationer…",
   "packing": "Förbereder ZIP…",
   "invalid": "Det gick inte att läsa exporten. Välj en Claude-ZIP eller dess conversations.json-fil.",
-  "missing": "ZIP-filen saknar conversations.json. Kontrollera att du valt dataexporten från Claude.",
+  "missing": "Det gick inte att hitta konversationsfilen. Packa upp ZIP-filen och välj conversations.json direkt.",
   "empty": "Inga läsbara konversationer hittades. Kontrollera att chat_messages innehåller text från dig eller Claude.",
   "large": "Använd en conversations.json-fil på högst 64 MiB med högst 10 000 konversationer.",
   "failed": "Det gick inte att skapa ZIP-filen. Prova att ladda ner en enskild anteckning.",

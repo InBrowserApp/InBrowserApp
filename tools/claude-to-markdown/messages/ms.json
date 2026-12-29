@@ -7,7 +7,7 @@
   "reading": "Membaca perbualan…",
   "packing": "Menyediakan ZIP…",
   "invalid": "Eksport ini tidak dapat dibaca. Pilih satu ZIP Claude atau fail conversations.json daripadanya.",
-  "missing": "ZIP ini tidak mengandungi conversations.json. Pastikan anda memilih eksport data Claude.",
+  "missing": "Fail perbualan tidak ditemui. Ekstrak fail ZIP dan pilih conversations.json secara langsung.",
   "empty": "Tiada perbualan yang boleh dibaca. Semak sama ada chat_messages mengandungi teks anda atau Claude.",
   "large": "Gunakan fail conversations.json sehingga 64 MiB dengan maksimum 10,000 perbualan.",
   "failed": "ZIP tidak dapat dibuat. Cuba muat turun satu nota.",

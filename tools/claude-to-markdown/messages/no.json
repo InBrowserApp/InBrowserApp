@@ -7,7 +7,7 @@
   "reading": "Leser samtaler…",
   "packing": "Klargjør ZIP…",
   "invalid": "Kunne ikke lese eksporten. Velg én Claude-ZIP eller dens conversations.json-fil.",
-  "missing": "ZIP-filen inneholder ikke conversations.json. Sjekk at du har valgt dataeksporten fra Claude.",
+  "missing": "Fant ikke samtalefilen. Pakk ut ZIP-filen og velg conversations.json direkte.",
   "empty": "Ingen lesbare samtaler. Sjekk om chat_messages inneholder tekst fra deg eller Claude.",
   "large": "Bruk en conversations.json-fil på opptil 64 MiB med høyst 10 000 samtaler.",
   "failed": "Kunne ikke opprette ZIP-filen. Prøv å laste ned ett enkelt notat.",
