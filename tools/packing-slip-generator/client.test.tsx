@@ -51,3 +51,18 @@ test("requires complete lines and supports localized whole units", () => {
   fireEvent.click(screen.getAllByRole("button", { name: /Remove item/ })[2]!)
   expect(print.disabled).toBe(false)
 })
+
+test("keeps the order while editing a shipment and omits an empty SKU column", () => {
+  const { print } = open()
+  const order = screen.getByLabelText(m.order)
+  fireEvent.change(order, { target: { value: "   " } })
+  expect(print.disabled).toBe(true)
+  fireEvent.change(order, { target: { value: "G-120" } })
+  for (const sku of screen.getAllByLabelText(/SKU/)) {
+    fireEvent.change(sku, { target: { value: "" } })
+  }
+  const slip = document.querySelector(".slip-print")!
+  expect(slip.textContent).toContain("G-120")
+  expect(slip.querySelectorAll("th")).toHaveLength(2)
+  expect(slip.textContent).not.toContain("SKU")
+})
