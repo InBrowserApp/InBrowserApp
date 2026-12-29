@@ -6,7 +6,7 @@ import { convert } from "./history"
 it("exports one header and every play in order across CSV batches and source files", async () => {
   const plays = Array.from({ length: 2017 }, (_, i) => ({
     endTime: "2024-02-29 23:59",
-    artistName: "雨",
+    artistName: i === 999 ? "\u200b＝1+1" : "雨",
     trackName: `Part "${i}", live`,
     msPlayed: i,
   }))
@@ -18,6 +18,8 @@ it("exports one header and every play in order across CSV batches and source fil
   ])
   if ("error" in result) throw Error(result.error)
   const [header, ...rows] = readCsvRows(await result.file.text())
+  // The first play after a flush is passed to the CSV writer as its header.
+  expect(rows[999]?.[header!.indexOf("artist_or_show")]).toBe("'\u200b＝1+1")
   const title = header!.indexOf("title")
   expect(rows.map((row) => row[title])).toEqual(
     plays.map((play) => play.trackName)
