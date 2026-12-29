@@ -38,6 +38,10 @@ export default function RoicCalculator({
         ...(crossing ? [m.crossing] : []),
       ].join("\n")
     : ""
+  function fill(values: typeof blank) {
+    setInput(values)
+    document.getElementById(id + (direct ? "nopat" : "ebit"))?.focus()
+  }
   function field(key: Field) {
     const error = errors[key]
     return (
@@ -48,7 +52,6 @@ export default function RoicCalculator({
         <Input
           id={id + key}
           required={key !== "wacc"}
-          placeholder={key === "wacc" ? undefined : example[key]}
           dir="ltr"
           inputMode={key === "tax" ? "decimal" : "text"}
           autoComplete="off"
@@ -88,18 +91,39 @@ export default function RoicCalculator({
       <fieldset disabled={!ready} className={panel}>
         <div className={bar}>
           <h2 className="font-medium">{m.profit}</h2>
-          <Button
-            variant="outline"
-            size="sm"
-            className={action}
-            onClick={() => {
-              setInput(empty ? example : blank)
-              document.getElementById(id + (direct ? "nopat" : "ebit"))?.focus()
-            }}
-          >
-            {empty ? <BookOpen /> : <Eraser />}
-            {empty ? m.example : m.clear}
-          </Button>
+          <div className="flex flex-wrap gap-2">
+            <Button
+              variant="outline"
+              size="sm"
+              className={action}
+              disabled={!empty}
+              onClick={() =>
+                fill({
+                  ...blank,
+                  ...(direct
+                    ? { nopat: example.nopat }
+                    : { ebit: example.ebit, tax: example.tax }),
+                  ...(known
+                    ? { average: example.average }
+                    : { start: example.start, end: example.end }),
+                  wacc: example.wacc,
+                })
+              }
+            >
+              <BookOpen />
+              {m.example}
+            </Button>
+            <Button
+              variant="ghost"
+              size="sm"
+              className={action}
+              disabled={empty}
+              onClick={() => fill(blank)}
+            >
+              <Eraser />
+              {m.clear}
+            </Button>
+          </div>
         </div>
         <Label className="min-h-9 cursor-pointer justify-self-start leading-snug">
           <Checkbox

@@ -66,6 +66,10 @@ test("switches between independent sources and copies only the active results", 
   screen.getByText(m.rate)
   fireEvent.click(screen.getByLabelText(m.direct))
   fireEvent.click(screen.getByLabelText(m.known))
+  expect((screen.getByLabelText(m.nopat) as HTMLInputElement).value).toBe("")
+  expect((screen.getByLabelText(m.average) as HTMLInputElement).value).toBe("")
+  edit(m.nopat, "120")
+  edit(m.average, "1000")
   edit(m.wacc, "")
   fireEvent.click(button(m.copy))
   await screen.findByText(m.copied)
@@ -199,4 +203,26 @@ test("uses unrounded average capital for reported NOPAT", () => {
     roic: "16.13%",
     spread: undefined,
   })
+})
+
+test("loads only the visible example and keeps clear and example actions separate", () => {
+  render(<Calculator lang="en" messages={m} />)
+  const button = (name: string) =>
+    screen.getByRole("button", { name }) as HTMLButtonElement
+  fireEvent.click(screen.getByLabelText(m.direct))
+  fireEvent.click(screen.getByLabelText(m.known))
+  const load = button(m.example)
+  const clear = button(m.clear)
+  expect(clear.disabled).toBe(true)
+  fireEvent.click(load)
+  screen.getByText("+4")
+  expect(load.disabled).toBe(true)
+  fireEvent.click(screen.getByLabelText(m.direct))
+  fireEvent.click(screen.getByLabelText(m.known))
+  for (const key of ["ebit", "tax", "start", "end"] as const) {
+    expect((screen.getByLabelText(m[key]) as HTMLInputElement).value).toBe("")
+  }
+  fireEvent.click(clear)
+  expect(clear.disabled).toBe(true)
+  expect(load.disabled).toBe(false)
 })
