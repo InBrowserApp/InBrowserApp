@@ -8,9 +8,9 @@ Noteer de datum, vertrekplaats, bestemming en het doel, bijvoorbeeld ‘Kantoor 
 
 Gaat de teller van 12.480 naar 12.507 km, vul dan **27 km** in bij afstand. Noteer je de terugrit van 25 km op een aparte regel, dan is het totaal **52 km**. Bij mijlen werkt de berekening hetzelfde.
 
-## Tel alleen de genoteerde ritten op
+## Bereken de afstand voor de vergoeding
 
-Door de afstanden op te tellen laat je privéritten tussen zakelijke ritten buiten beschouwing. Het verschil tussen de eerste en laatste tellerstand van de maand omvat alle ritten met dat voertuig.
+Markeer privéritten en tel alleen de afstanden op van ritten waarvoor je een vergoeding kunt aanvragen. Het verschil tussen de eerste en laatste tellerstand van de maand omvat alle ritten met dat voertuig.
 
 Met de [calculator voor kilometervergoeding](../mileage-reimbursement-calculator/) pas je een tarief per kilometer of mijl toe. Laat ‘Retourrit’ uit als je heen en terug apart hebt genoteerd. Controleer vóór het declareren welke gegevens je werkgever verlangt.
 

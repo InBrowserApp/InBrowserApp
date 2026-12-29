@@ -8,9 +8,9 @@ Anote a data, a origem, o destino e o motivo, por exemplo, “Escritório → Of
 
 Se o hodômetro passar de 12.480 para 12.507 km, preencha a distância com **27 km**. Se registrar os 25 km da volta em outra linha, a soma será de **52 km**. A mesma subtração vale para milhas.
 
-## Some apenas as viagens registradas
+## Calcule a distância para o reembolso
 
-Somar as distâncias de cada linha evita incluir viagens pessoais entre deslocamentos a trabalho. A diferença entre a primeira e a última leitura do mês inclui todas as viagens do veículo.
+Identifique as viagens pessoais e some apenas as distâncias dos trajetos que dão direito a reembolso. A diferença entre a primeira e a última leitura do mês inclui todas as viagens do veículo.
 
 Use a [calculadora de reembolso por quilometragem](../mileage-reimbursement-calculator/) para aplicar uma tarifa por quilômetro ou milha. Se registrou cada sentido separadamente, deixe a opção “Ida e volta” desmarcada. Confira as exigências da empresa antes de solicitar o reembolso.
 

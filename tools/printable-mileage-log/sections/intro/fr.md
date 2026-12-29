@@ -8,9 +8,9 @@ Notez la date, le départ, la destination et le motif, par exemple « Bureau →
 
 Si le compteur passe de 12 480 à 12 507 km, inscrivez **27 km** dans la colonne Distance. Si vous notez les 25 km du retour sur une autre ligne, les deux lignes totalisent **52 km**. La soustraction est identique en miles.
 
-## Additionner uniquement les trajets inscrits
+## Calculer la distance à rembourser
 
-Additionner les distances évite de compter les déplacements privés entre deux trajets professionnels. La différence entre le premier et le dernier relevé du mois englobe tous les trajets du véhicule.
+Identifiez les trajets privés et additionnez uniquement les distances des trajets qui ouvrent droit à un remboursement. La différence entre le premier et le dernier relevé du mois englobe tous les trajets du véhicule.
 
 Le [calculateur de remboursement kilométrique](../mileage-reimbursement-calculator/) permet d’appliquer un tarif par kilomètre ou par mile. Laissez « Aller-retour » désactivé si vous avez inscrit les deux trajets séparément. Vérifiez les justificatifs demandés par votre employeur avant de soumettre votre demande.
 

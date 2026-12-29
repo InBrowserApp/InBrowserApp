@@ -8,9 +8,9 @@ Tarihi, çıkış ve varış yerlerini, yolculuğun amacını yazın. Örneğin 
 
 Sayaç 12.480 km’den 12.507 km’ye çıktıysa mesafe sütununa **27 km** yazın. Dönüşteki 25 km’yi başka bir satıra kaydederseniz iki satırın toplamı **52 km** olur. Mil için de aynı çıkarma işlemi geçerlidir.
 
-## Yalnızca kaydettiğiniz yolculukları toplayın
+## Geri ödeme için mesafeleri toplayın
 
-Satırlardaki mesafeleri toplayarak iş yolculukları arasındaki kişisel gezileri dışarıda bırakabilirsiniz. Ayın ilk ve son sayaç değerleri arasındaki fark aracın tüm yolculuklarını kapsar.
+Kişisel yolculukları işaretleyin ve yalnızca geri ödeme alabileceğiniz yolculukların mesafelerini toplayın. Ayın ilk ve son sayaç değerleri arasındaki fark aracın tüm yolculuklarını kapsar.
 
 [Kilometre geri ödeme hesaplayıcısında](../mileage-reimbursement-calculator/) kilometre veya mil başına ücreti uygulayın. İki yönü ayrı kaydettiyseniz “Gidiş dönüş” seçeneğini kapalı bırakın. Ödeme talebinden önce işvereninizin hangi kayıtları istediğini kontrol edin.
 

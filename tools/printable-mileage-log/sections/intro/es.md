@@ -8,9 +8,9 @@ Anota la fecha, el origen, el destino y el motivo. Por ejemplo, «Oficina → Ta
 
 Si el odómetro pasa de 12 480 a 12 507 km, escribe **27 km** en la columna de distancia. Si anotas los 25 km de vuelta en otra fila, ambas suman **52 km**. La resta es la misma en millas.
 
-## Suma solo los viajes registrados
+## Calcula la distancia para el reembolso
 
-Sumar las distancias evita incluir trayectos personales entre viajes de trabajo. La diferencia entre la primera y la última lectura del mes incluye todos los desplazamientos del vehículo.
+Marca los trayectos personales y suma solo las distancias de los viajes que dan derecho a reembolso. La diferencia entre la primera y la última lectura del mes incluye todos los desplazamientos del vehículo.
 
 Usa la [calculadora de reembolso por kilometraje](../mileage-reimbursement-calculator/) para aplicar una tarifa por kilómetro o milla. Si registraste cada sentido por separado, deja desactivada la opción «Ida y vuelta». Antes de solicitar el reembolso, comprueba qué datos exige tu empresa.
 

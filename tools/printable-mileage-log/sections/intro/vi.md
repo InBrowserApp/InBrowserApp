@@ -8,9 +8,9 @@ Ghi ngày, điểm đi, điểm đến và mục đích, chẳng hạn “Văn p
 
 Nếu chỉ số tăng từ 12.480 lên 12.507 km, hãy ghi **27 km** vào cột quãng đường. Nếu ghi lượt về 25 km ở dòng khác, tổng hai dòng là **52 km**. Phép trừ cũng áp dụng cho dặm.
 
-## Chỉ cộng các chuyến đã ghi
+## Tính tổng quãng đường để đề nghị thanh toán
 
-Cộng từng dòng giúp loại trừ những chuyến đi riêng xen giữa các chuyến công tác. Chênh lệch giữa số công tơ mét đầu và cuối tháng bao gồm mọi chuyến đi của xe.
+Đánh dấu các chuyến đi riêng và chỉ cộng quãng đường của những chuyến đủ điều kiện thanh toán. Chênh lệch giữa số công tơ mét đầu và cuối tháng bao gồm mọi chuyến đi của xe.
 
 Dùng [công cụ tính hoàn trả chi phí theo quãng đường](../mileage-reimbursement-calculator/) để áp dụng đơn giá theo kilômét hoặc dặm. Nếu đã ghi riêng hai lượt, hãy tắt tùy chọn “Khứ hồi”. Kiểm tra yêu cầu ghi chép của đơn vị trước khi đề nghị thanh toán.
 

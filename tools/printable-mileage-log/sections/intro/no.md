@@ -8,9 +8,9 @@ Skriv dato, startsted, reisemål og formål, for eksempel «Kontor → Verksted�
 
 Går måleren fra 12 480 til 12 507 km, skriver du **27 km** i avstandskolonnen. Fører du returen på 25 km på en egen linje, blir summen **52 km**. Regnestykket er det samme i miles.
 
-## Summer bare turene du har ført
+## Summer kjørelengden for reiseregningen
 
-Når du legger sammen avstandene, unngår du å telle med private turer mellom jobbreiser. Forskjellen mellom første og siste målerstand i måneden inkluderer alle turene med bilen.
+Merk private turer og legg bare sammen avstandene for turer du kan kreve godtgjørelse for. Forskjellen mellom første og siste målerstand i måneden inkluderer alle turene med bilen.
 
 Bruk [kalkulatoren for kjøregodtgjørelse](../mileage-reimbursement-calculator/) til å beregne beløpet med en sats per kilometer eller engelsk mile. La «Tur-retur» være avslått hvis du har ført turene hver for seg. Sjekk arbeidsgiverens krav til dokumentasjon før du sender inn kravet.
 

@@ -8,9 +8,9 @@ Wpisz datę, miejsce wyjazdu i przyjazdu oraz cel, np. „Biuro → Warsztat” 
 
 Jeśli licznik wskazywał 12 480 km, a po przyjeździe 12 507 km, wpisz **27 km** w kolumnie dystansu. Gdy w osobnym wierszu dopiszesz powrót na odcinku 25 km, otrzymasz łącznie **52 km**. W milach obliczenia wyglądają tak samo.
 
-## Sumuj tylko zapisane przejazdy
+## Oblicz dystans do rozliczenia
 
-Sumowanie dystansów pozwala pominąć prywatne przejazdy między podróżami służbowymi. Różnica między pierwszym i ostatnim odczytem w miesiącu obejmuje wszystkie przejazdy pojazdu.
+Oznacz przejazdy prywatne i zsumuj tylko odległości przejazdów, za które przysługuje zwrot kosztów. Różnica między pierwszym i ostatnim odczytem w miesiącu obejmuje wszystkie przejazdy pojazdu.
 
 W [kalkulatorze zwrotu kosztów przejazdu](../mileage-reimbursement-calculator/) zastosuj stawkę za kilometr lub milę. Jeśli każdy kierunek ma osobny wpis, pozostaw opcję „Podróż w obie strony” wyłączoną. Przed złożeniem wniosku sprawdź wymagania pracodawcy dotyczące dokumentacji.
 

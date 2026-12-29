@@ -8,9 +8,9 @@ Skriv datum, startplats, destination och syfte, till exempel ”Kontor → Verks
 
 Om mätarställningen går från 12 480 till 12 507 km skriver du **27 km** i kolumnen för sträcka. För du in återresan på 25 km på en egen rad blir summan **52 km**. Samma beräkning gäller för engelska miles.
 
-## Summera bara de resor du har antecknat
+## Summera körsträckan för milersättning
 
-Genom att summera körsträckorna undviker du att räkna med privata resor mellan tjänsteresor. Skillnaden mellan månadens första och sista mätarställning omfattar alla resor med bilen.
+Markera privata resor och lägg bara ihop körsträckorna för de resor som ger rätt till ersättning. Skillnaden mellan månadens första och sista mätarställning omfattar alla resor med bilen.
 
 Använd [kalkylatorn för milersättning](../mileage-reimbursement-calculator/) med en ersättning per kilometer eller engelsk mile. Låt ”Tur och retur” vara avstängt om du har registrerat utresan och hemresan var för sig. Kontrollera arbetsgivarens krav på underlag innan du begär ersättning.
 

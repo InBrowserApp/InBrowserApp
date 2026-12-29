@@ -38,6 +38,9 @@ it("labels both odometer readings and keeps every trip cell blank", () => {
   expect(readings?.textContent).toContain(m.odometer)
   expect(readings?.getAttribute("colspan")).toBe("2")
   expect(
+    preview.querySelector("colgroup:nth-of-type(2)")?.getAttribute("span")
+  ).toBe("2")
+  expect(
     Array.from(
       preview.querySelectorAll("thead tr:last-child th"),
       (cell) => cell.textContent

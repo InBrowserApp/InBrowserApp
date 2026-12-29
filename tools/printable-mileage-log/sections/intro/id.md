@@ -8,9 +8,9 @@ Catat tanggal, titik awal, tujuan, dan keperluan, misalnya “Kantor → Bengkel
 
 Jika odometer berubah dari 12.480 menjadi 12.507 km, tulis **27 km** pada kolom jarak. Jika perjalanan pulang sejauh 25 km dicatat di baris lain, totalnya **52 km**. Cara pengurangannya sama untuk mil.
 
-## Jumlahkan hanya perjalanan yang dicatat
+## Hitung jarak untuk penggantian biaya
 
-Menjumlahkan jarak setiap baris menghindari penghitungan perjalanan pribadi di sela perjalanan dinas. Selisih angka odometer pertama dan terakhir dalam sebulan mencakup semua perjalanan kendaraan tersebut.
+Tandai perjalanan pribadi dan jumlahkan hanya jarak perjalanan yang biayanya dapat diganti. Selisih angka odometer pertama dan terakhir dalam sebulan mencakup semua perjalanan kendaraan tersebut.
 
 Gunakan [kalkulator penggantian biaya jarak tempuh](../mileage-reimbursement-calculator/) untuk menerapkan tarif per kilometer atau mil. Jika setiap arah sudah dicatat terpisah, biarkan opsi “Pulang pergi” nonaktif. Periksa ketentuan pencatatan dari perusahaan sebelum mengajukan klaim.
 

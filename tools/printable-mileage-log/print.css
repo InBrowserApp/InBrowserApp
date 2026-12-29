@@ -34,12 +34,10 @@
   text-align: center;
   line-height: 1.22;
 }
-.mileage-date {
-  width: 12%;
-}
 .mileage-route {
   width: 26%;
 }
+.mileage-date,
 .mileage-number {
   width: 12%;
 }
