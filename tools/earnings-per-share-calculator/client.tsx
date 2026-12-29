@@ -128,7 +128,7 @@ export default function EarningsPerShareCalculator({
               <dt className="font-medium">{m[key]}</dt>
               <dd
                 className={
-                  i === 0
+                  i === 0 && (result?.[key].length ?? 0) <= 12
                     ? "text-3xl font-semibold sm:text-4xl"
                     : "text-xl font-semibold"
                 }

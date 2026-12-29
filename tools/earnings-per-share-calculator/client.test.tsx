@@ -86,3 +86,15 @@ it("does not imply a preferred dividend when none is deducted", () => {
   expect(preferred.value).toBe("200000")
   screen.getByText("2.50")
 })
+
+it("displays the full EPS when a small dividend changes a large amount", () => {
+  render(<Calculator lang="de" messages={m} />)
+  for (const [label, value] of [
+    [m.income, "999999999999999"],
+    [m.preferred, "0,01"],
+    [m.shares, "1"],
+  ] as const) {
+    fireEvent.change(screen.getByLabelText(label), { target: { value } })
+  }
+  screen.getByText("999999999999998,99")
+})
