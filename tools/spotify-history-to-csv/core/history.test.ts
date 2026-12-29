@@ -215,3 +215,34 @@ it("returns a generic worker error for unreadable data", async () => {
     vi.unstubAllGlobals()
   }
 })
+it("uses only the metadata of the selected playback type", async () => {
+  const { csv, preview } = await read([
+    file([
+      {
+        ...full,
+        audiobook_title: "Book",
+        audiobook_chapter_title: "Start",
+        episode_show_name: "Other",
+        artistName: "Other",
+      },
+      {
+        ...full,
+        episode_name: "=Episode",
+        episode_show_name: "Show;@name",
+        master_metadata_album_album_name: "Other",
+      },
+      {
+        ...full,
+        episodeName: true,
+        audiobook_title: 42,
+        spotify_track_uri: "spotify:track:x",
+      },
+      { ...basic, trackName: false, artistName: null },
+    ]),
+  ])
+  expect(csv).not.toContain("Other")
+  expect(csv).toContain(",chapter,Start,,Book,17200,")
+  expect(csv).toContain(",track,,,,17200,spotify:track:x")
+  expect(csv).toContain(",unknown,,,,0,")
+  expect(preview[1]).toEqual([full.ts, "'=Episode", "Show;'@name", "17200"])
+})

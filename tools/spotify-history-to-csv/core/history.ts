@@ -53,10 +53,14 @@ function play(value: unknown) {
   return [iso, type, title, artist, album, duration, uri] as const
 }
 
-function previewCell(value: string) {
-  return value.length > 512
-    ? value.slice(0, 511).replace(/[\uD800-\uDBFF]$/, "") + "…"
-    : value
+const formula = /^[\s\p{Default_Ignorable_Code_Point}]*[=+@\-＝＋＠－]/u
+
+function previewCell(source: string) {
+  const value = guardCsvDelimiters(source)
+  const display = formula.test(value) ? "'" + value : value
+  return display.length > 512
+    ? display.slice(0, 511).replace(/[\uD800-\uDBFF]$/, "") + "…"
+    : display
 }
 
 const historyFile =
@@ -108,15 +112,7 @@ export async function convert(files: File[]): Promise<Result> {
     ]
     function flush() {
       const [first, ...rest] = batch
-      chunks.push(
-        new Blob([
-          writeCsv(
-            first!,
-            rest,
-            /^[\s\p{Default_Ignorable_Code_Point}]*[=+@\-＝＋＠－]/u
-          ),
-        ])
-      )
+      chunks.push(new Blob([writeCsv(first!, rest, formula)]))
       batch.length = 0
     }
     let total = 0,
