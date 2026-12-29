@@ -12,4 +12,6 @@ In khung trống để dùng với đồng xu, cúc áo hoặc đặt trong bìa
 
 Hai khung mười ô được điền đầy khung đầu trước khi chuyển sang khung thứ hai. Với 14, một khung đầy và thêm bốn chấm cho thấy `14 = 10 + 4`; còn sáu ô trống. Hãy đánh dấu 14 trên [tia số](../number-line-generator/) hoặc tìm số đó trên [bảng số từ 1 đến 100](../printable-hundreds-chart/).
 
+Để tính 8 + 5, đặt tám vật đếm vào khung thứ nhất rồi thêm năm vật nữa. Hai vật lấp đầy khung thứ nhất, ba vật còn lại được đặt vào khung thứ hai. Trẻ sẽ thấy `8 + 5 = 10 + 3 = 13`.
+
 Chọn khổ giấy trong hộp thoại in khớp với bản xem trước. Lưu dưới dạng PDF để dùng lại. Khi in bộ đầy đủ, tất cả các trang đều được in dù bạn chỉ xem trước một trang.

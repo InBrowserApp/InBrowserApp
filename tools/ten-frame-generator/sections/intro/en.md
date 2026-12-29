@@ -14,4 +14,6 @@ For a make-ten matching game, ask children to pair cards that add to ten. A chil
 
 A double ten frame fills the first ten squares before the next frame starts. For 14, one full frame and four more dots show `14 = 10 + 4`. Six spaces are still empty. Try marking 14 on a [number line](../number-line-generator/) or locating it on a [hundreds chart](../printable-hundreds-chart/).
 
+Try adding 8 and 5 on a blank double frame. Start with eight counters, then add five more. Two fill the gaps in the first frame and three go in the second. Ask the child to explain why `8 + 5 = 10 + 3 = 13`.
+
 Match the paper size in the print dialog to the preview. Choose Save as PDF to keep a reusable copy. Printing the full set includes every page, even when you are previewing just one.

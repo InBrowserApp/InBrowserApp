@@ -12,4 +12,6 @@ Pour un jeu de reconnaissance, masquez les nombres et montrez brièvement une ca
 
 Avec deux cadres, on remplit les dix premières cases avant de passer au second. Pour 14, un cadre plein et quatre points montrent `14 = 10 + 4`. Six cases restent vides. Placez 14 sur une [droite numérique](../number-line-generator/) ou cherchez-le dans un [tableau des nombres jusqu’à 100](../printable-hundreds-chart/).
 
+Pour calculer 8 + 5, placez huit jetons dans le premier cadre, puis ajoutez-en cinq. Deux complètent le premier cadre et les trois autres vont dans le second. On voit ainsi que `8 + 5 = 10 + 3 = 13`.
+
 Choisissez dans la fenêtre d’impression le même format de papier que dans l’aperçu. Enregistrez en PDF pour conserver une copie réutilisable. L’impression de la série complète comprend toutes les pages, même si l’aperçu n’en affiche qu’une.

@@ -12,4 +12,6 @@ Para um jogo de reconhecimento, oculte os números e mostre um cartão por breve
 
 Com dois quadros, preenchem-se as primeiras dez quadrículas antes de passar ao segundo. Para 14, um quadro cheio e mais quatro pontos mostram `14 = 10 + 4`. Ficam seis espaços vazios. Marque 14 numa [reta numérica](../number-line-generator/) ou procure-o numa [tabela dos números até 100](../printable-hundreds-chart/).
 
+Para somar 8 e 5, coloque oito fichas no primeiro quadro e acrescente mais cinco. Duas completam o primeiro quadro e as outras três ficam no segundo. Assim, a criança vê que `8 + 5 = 10 + 3 = 13`.
+
 Selecione na janela de impressão o mesmo formato de papel da pré-visualização. Guarde em PDF para conservar uma cópia reutilizável. A impressão do conjunto completo inclui todas as páginas, mesmo quando só pré-visualiza uma.

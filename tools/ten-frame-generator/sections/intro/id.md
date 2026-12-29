@@ -12,4 +12,6 @@ Untuk permainan mengenali jumlah, sembunyikan label dan tunjukkan kartu sebentar
 
 Bingkai sepuluh ganda diisi dengan memenuhi bingkai pertama sebelum mengisi bingkai berikutnya. Untuk 14, satu bingkai penuh dan empat titik lagi menunjukkan `14 = 10 + 4`; enam kotak masih kosong. Coba tandai 14 pada [garis bilangan](../number-line-generator/) atau cari pada [tabel seratus](../printable-hundreds-chart/).
 
+Untuk menjumlahkan 8 dan 5, letakkan delapan keping di bingkai pertama, lalu tambahkan lima lagi. Dua keping melengkapi bingkai pertama dan tiga sisanya masuk ke bingkai kedua. Jadi, `8 + 5 = 10 + 3 = 13`.
+
 Samakan ukuran kertas di dialog cetak dengan pratinjau. Pilih Simpan sebagai PDF agar dapat digunakan kembali. Saat mencetak set lengkap, semua halaman akan dicetak meskipun hanya satu halaman yang sedang dipratinjau.

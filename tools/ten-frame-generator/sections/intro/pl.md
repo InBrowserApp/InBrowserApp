@@ -12,4 +12,6 @@ W zabawie w szybkie rozpoznawanie ukryj liczby i pokaż kartę na chwilę. Zapyt
 
 W podwójnej ramce dziesiątkowej najpierw wypełnia się dziesięć pól, a potem kolejną ramkę. Dla 14 pełna ramka i cztery dodatkowe kropki pokazują, że `14 = 10 + 4`. Sześć pól pozostaje pustych. Spróbuj zaznaczyć 14 na [osi liczbowej](../number-line-generator/) lub znaleźć je na [tablicy liczb do stu](../printable-hundreds-chart/).
 
+Aby dodać 8 i 5, ułóż osiem żetonów w pierwszej ramce, a potem dołóż pięć. Dwa żetony wypełnią wolne pola w pierwszej ramce, a pozostałe trzy trafią do drugiej. Widać wtedy, że `8 + 5 = 10 + 3 = 13`.
+
 Dopasuj format papieru w oknie drukowania do podglądu. Zapisz jako PDF, aby zachować kopię do ponownego użycia. Drukowanie pełnego zestawu obejmuje wszystkie strony, nawet gdy w podglądzie widoczna jest tylko jedna.

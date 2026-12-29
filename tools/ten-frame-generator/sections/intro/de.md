@@ -12,4 +12,6 @@ Blenden Sie für ein Erkennungsspiel die Zahlen aus und zeigen Sie eine Karte ku
 
 Bei zwei Zehnerfeldern werden zuerst die zehn Kästchen des ersten gefüllt. Für 14 zeigen ein volles Feld und vier weitere Punkte `14 = 10 + 4`. Sechs Plätze bleiben leer. Markieren Sie 14 auf einem [Zahlenstrahl](../number-line-generator/) oder suchen Sie die Zahl auf einer [Hundertertafel](../printable-hundreds-chart/).
 
+Lassen Sie ein Kind die Aufgabe 8 + 5 auf zwei leeren Zehnerfeldern legen. Zu den acht Plättchen kommen fünf hinzu. Zwei füllen das erste Feld auf, drei liegen im zweiten. So wird aus `8 + 5` die Aufgabe `10 + 3 = 13`.
+
 Wählen Sie im Druckdialog dasselbe Papierformat wie in der Vorschau. Speichern Sie bei Bedarf eine wiederverwendbare PDF. Beim Drucken des vollständigen Satzes werden alle Seiten gedruckt, auch wenn nur eine Seite in der Vorschau zu sehen ist.

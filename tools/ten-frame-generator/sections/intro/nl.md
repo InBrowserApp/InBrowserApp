@@ -12,4 +12,6 @@ Verberg voor een herkenningsspel de getallen en laat een kaart kort zien. Vraag:
 
 Bij twee tienvelden worden eerst de tien vakjes van het eerste veld gevuld. Voor 14 tonen een vol veld en vier extra stippen `14 = 10 + 4`. Er blijven zes plaatsen leeg. Zet 14 op een [getallenlijn](../number-line-generator/) of zoek het op een [honderdveld](../printable-hundreds-chart/).
 
+Leg voor de som 8 + 5 acht fiches in het eerste tienveld en voeg er vijf toe. Met twee fiches maak je het eerste veld vol. De overige drie komen in het tweede veld. Zo zie je dat `8 + 5 = 10 + 3 = 13`.
+
 Kies in het afdrukvenster hetzelfde papierformaat als in het voorbeeld. Sla op als pdf voor een herbruikbare kopie. Als je de complete set afdrukt, worden alle pagina’s afgedrukt, ook als je er maar één bekijkt.

@@ -12,4 +12,6 @@ Para un juego de reconocimiento, oculta los números y muestra una tarjeta breve
 
 Con dos marcos se llenan las primeras diez casillas antes de pasar al segundo. Para 14, un marco lleno y cuatro puntos más muestran `14 = 10 + 4`. Quedan seis espacios vacíos. Marca el 14 en una [recta numérica](../number-line-generator/) o búscalo en una [tabla del cien](../printable-hundreds-chart/).
 
+Para sumar 8 y 5, coloca ocho fichas en el primer marco y añade cinco más. Dos completan el primer marco y las otras tres van en el segundo. Así se ve por qué `8 + 5 = 10 + 3 = 13`.
+
 Selecciona en el diálogo de impresión el mismo tamaño de papel que en la vista previa. Guarda como PDF para conservar una copia reutilizable. Al imprimir la serie completa se imprimen todas las páginas, aunque solo se previsualice una.

@@ -12,4 +12,6 @@ Hızlı bir tanıma oyunu için sayıları gizleyip bir kartı kısa süre göst
 
 Çift onluk çerçevede ikinci çerçeveye geçmeden ilk on kare doldurulur. 14 için dolu bir çerçeve ve dört nokta daha `14 = 10 + 4` olduğunu gösterir. Altı kare boş kalır. 14’ü [sayı doğrusunda](../number-line-generator/) işaretlemeyi veya [yüzlük tabloda](../printable-hundreds-chart/) bulmayı deneyin.
 
+8 ile 5’i toplamak için ilk çerçeveye sekiz pul yerleştirin ve beş pul daha ekleyin. İki pul ilk çerçeveyi tamamlar, kalan üç pul ikinci çerçeveye geçer. Böylece çocuk `8 + 5 = 10 + 3 = 13` eşitliğini görebilir.
+
 Yazdırma penceresindeki kâğıt boyutunu önizlemeyle eşleştirin. Yeniden kullanabileceğiniz bir kopya için PDF olarak kaydedin. Tam set yazdırıldığında, önizlemede yalnızca bir sayfa açık olsa bile tüm sayfalar yazdırılır.

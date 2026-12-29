@@ -12,4 +12,6 @@ Nascondi i numeri e mostra una carta per un istante. Chiedi «Quanti pallini hai
 
 Nella ten frame doppia si completa la prima griglia prima di iniziare la seconda. Una griglia piena e altri quattro pallini mostrano `14 = 10 + 4`. Restano sei caselle libere. Segna il 14 sulla [linea dei numeri](../number-line-generator/) o cercalo nella [tabella del 100](../printable-hundreds-chart/).
 
+Per sommare 8 e 5, metti otto gettoni nel primo quadro e aggiungine altri cinque. Due completano il primo quadro e gli altri tre vanno nel secondo. Si vede così che `8 + 5 = 10 + 3 = 13`.
+
 Seleziona lo stesso formato di carta dell’anteprima. Salva un PDF per riutilizzare il materiale. La serie completa include tutte le pagine anche se ne visualizzi solo una.

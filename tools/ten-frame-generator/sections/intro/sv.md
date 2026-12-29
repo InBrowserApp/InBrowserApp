@@ -12,4 +12,6 @@ Dölj talen och visa ett kort en kort stund som en igenkänningslek. Fråga: ”
 
 Med två ramar fylls de första tio rutorna innan nästa ram börjar. För 14 visar en full ram och fyra prickar till `14 = 10 + 4`. Sex platser är tomma. Markera 14 på en [tallinje](../number-line-generator/) eller hitta det i en [hundraruta](../printable-hundreds-chart/).
 
+Lägg åtta brickor i den första ramen och lägg till fem till. Två brickor fyller de tomma rutorna i den första ramen och de tre andra hamnar i den andra. Då ser barnet att `8 + 5 = 10 + 3 = 13`.
+
 Välj samma pappersstorlek i utskriftsdialogen som i förhandsvisningen. Spara som PDF för att behålla en kopia att använda igen. När hela uppsättningen skrivs ut ingår alla sidor, även om du bara förhandsgranskar en.
