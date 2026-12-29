@@ -199,14 +199,26 @@ function Results({ data, lang, messages: m }: Props & { data: Report }) {
           {term ? m.noMatch : m.empty}
         </p>
       )}
-      {limit < names.length && (
-        <Button
-          variant="outline"
-          className={action + " justify-self-center"}
-          onClick={() => setLimit(limit + pageSize)}
-        >
-          {m.more}
-        </Button>
+      {names.length > pageSize && (
+        <div className="flex flex-wrap items-center justify-center gap-3">
+          <bdi
+            dir="ltr"
+            role="status"
+            className="text-muted-foreground tabular-nums"
+          >
+            {Math.min(limit, names.length).toLocaleString(lang)} /{" "}
+            {names.length.toLocaleString(lang)}
+          </bdi>
+          {limit < names.length && (
+            <Button
+              variant="outline"
+              className={action}
+              onClick={() => setLimit(limit + pageSize)}
+            >
+              {m.more}
+            </Button>
+          )}
+        </div>
       )}
       <p className="text-sm text-muted-foreground">{m.note}</p>
     </>
