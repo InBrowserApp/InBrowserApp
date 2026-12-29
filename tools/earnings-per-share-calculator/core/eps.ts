@@ -13,7 +13,7 @@ export type Field = keyof typeof blank
 // Preserve the difference between amounts at opposite scales before dividing.
 const D = Decimal.clone({ precision: 128 })
 
-export function calculate(input: typeof blank, lang: string) {
+export function calculate(input: typeof blank, lang: string, editing?: Field) {
   const errors: Partial<
     Record<Field, "invalid" | "tooLong" | "nonnegative" | "positive">
   > = {}
@@ -28,6 +28,7 @@ export function calculate(input: typeof blank, lang: string) {
     const n = raw && new D(raw)
     if (!n || n.sd() > 15) errors[key] = "invalid"
     else if (key === "preferred" && n.lt(0)) errors[key] = "nonnegative"
+    else if (key === "shares" && editing === key && n.isZero()) return
     else if (key === "shares" && n.lte(0)) errors[key] = "positive"
     else return n
     return undefined

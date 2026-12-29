@@ -67,3 +67,23 @@ it("isolates amounts in RTL clipboard text", async () => {
   await screen.findByText(m.copied)
   expect(copy.mock.calls[0]![0]).toContain("\u20662.50\u2069")
 })
+
+it("waits for fractional share counts in millions, but rejects zero on blur", () => {
+  render(<Calculator lang="de" messages={m} />)
+  const edit = (label: string, value: string) =>
+    fireEvent.change(screen.getByLabelText(label), { target: { value } })
+  edit(m.income, "1")
+  const shares = screen.getByLabelText(m.shares)
+  fireEvent.focus(shares)
+  edit(m.shares, "0")
+  expect(screen.queryByRole("alert")).toBeNull()
+  expect(
+    screen.getByRole<HTMLButtonElement>("button", { name: m.copy }).disabled
+  ).toBe(true)
+  edit(m.shares, "0,4")
+  screen.getByText("2,50")
+  edit(m.shares, "0,0")
+  expect(screen.queryByText("2,50")).toBeNull()
+  fireEvent.blur(shares)
+  screen.getByText(m.positive)
+})
