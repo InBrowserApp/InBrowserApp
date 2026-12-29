@@ -70,7 +70,7 @@ export default function SharpeRatioCalculator({
           <Input
             {...props}
             className="h-11 tabular-nums md:text-base"
-            inputMode="decimal"
+            inputMode={key === "volatility" ? "decimal" : "text"}
           />
         )}
         {error && (
@@ -123,15 +123,6 @@ export default function SharpeRatioCalculator({
             <option value="monthly">{m.monthly}</option>
           </select>
         </label>
-        {mode === "annual" ? (
-          <>
-            {field("returns")}
-            {field("volatility")}
-          </>
-        ) : (
-          field("series")
-        )}
-        {field("risk")}
         <div className="flex flex-wrap gap-2">
           <Button
             className={action}
@@ -152,6 +143,15 @@ export default function SharpeRatioCalculator({
             {m.clear}
           </Button>
         </div>
+        {mode === "annual" ? (
+          <>
+            {field("returns")}
+            {field("volatility")}
+          </>
+        ) : (
+          field("series")
+        )}
+        {field("risk")}
       </fieldset>
       <section className={panel + " bg-muted/30 tabular-nums"}>
         <h2 className="font-medium">{m.ratio}</h2>
