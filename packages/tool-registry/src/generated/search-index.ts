@@ -39031,9 +39031,9 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "احسب نسبة استخدام الائتمان لكل بطاقة ولجميع البطاقات، والمبلغ اللازم سداده للوصول إلى النسبة المستهدفة.",
       },
       de: {
-        name: "Kreditkartenauslastung berechnen",
+        name: "Auslastung des Kreditlimits berechnen",
         description:
-          "Berechnen Sie die Auslastung jeder Kreditkarte und aller Karten zusammen und den nötigen Betrag für Ihren Zielwert.",
+          "Wie viel Ihres Kreditlimits nutzen Sie? Prüfen Sie jede Karte und den Gesamtwert. Ermitteln Sie die Rückzahlung für Ihren Zielwert.",
       },
       en: {
         name: "Credit Utilization Calculator",
@@ -39066,14 +39066,14 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "Hitung rasio penggunaan setiap kartu dan seluruh kartu, serta pembayaran untuk mencapai persentase target.",
       },
       it: {
-        name: "Calcolatore utilizzo del credito",
+        name: "Calcolo del tasso di utilizzo del credito",
         description:
-          "Calcola l’utilizzo del credito per ogni carta e complessivo e quanto pagare per raggiungere il tuo obiettivo.",
+          "Calcola la percentuale di credito utilizzata su ogni carta e in totale. Scopri quanto rimborsare per raggiungere la percentuale desiderata.",
       },
       ja: {
-        name: "クレジットカード利用率計算機",
+        name: "クレジットカード利用枠の使用率計算ツール",
         description:
-          "各カードと全カード合計の利用率を計算し、目標の割合まで残高を減らすための返済額を確認します。",
+          "カードごとの利用残高と利用限度額から、各カードと全体の利用枠の使用率を計算します。目標の割合まで下げるために必要な返済額もわかります。",
       },
       ko: {
         name: "신용카드 한도 사용률 계산기",
@@ -39086,9 +39086,9 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
           "Kira penggunaan kredit bagi setiap kad dan semua kad, serta jumlah bayaran untuk mencapai peratus sasaran.",
       },
       nl: {
-        name: "Calculator kredietbenutting",
+        name: "Kredietbenutting berekenen",
         description:
-          "Bereken de kredietbenutting per kaart en voor alle kaarten samen en hoeveel je moet aflossen voor je doel.",
+          "Bereken welk deel van je kredietlimiet je per kaart en in totaal gebruikt. Bekijk hoeveel je moet aflossen om je doelpercentage te bereiken.",
       },
       no: {
         name: "Kalkulator for kredittutnyttelse",

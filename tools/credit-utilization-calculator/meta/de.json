@@ -1,4 +1,4 @@
 {
-  "name": "Kreditkartenauslastung berechnen",
-  "description": "Berechnen Sie die Auslastung jeder Kreditkarte und aller Karten zusammen und den nötigen Betrag für Ihren Zielwert."
+  "name": "Auslastung des Kreditlimits berechnen",
+  "description": "Wie viel Ihres Kreditlimits nutzen Sie? Prüfen Sie jede Karte und den Gesamtwert. Ermitteln Sie die Rückzahlung für Ihren Zielwert."
 }

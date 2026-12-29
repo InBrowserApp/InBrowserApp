@@ -1494,7 +1494,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
-    name: "Kreditkartenauslastung berechnen",
+    name: "Auslastung des Kreditlimits berechnen",
     slug: "credit-utilization-calculator",
   },
   {

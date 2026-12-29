@@ -1494,7 +1494,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
-    name: "Calculator kredietbenutting",
+    name: "Kredietbenutting berekenen",
     slug: "credit-utilization-calculator",
   },
   {

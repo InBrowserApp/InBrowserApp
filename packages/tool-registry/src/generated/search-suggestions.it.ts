@@ -1494,7 +1494,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
-    name: "Calcolatore utilizzo del credito",
+    name: "Calcolo del tasso di utilizzo del credito",
     slug: "credit-utilization-calculator",
   },
   {

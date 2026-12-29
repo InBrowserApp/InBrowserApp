@@ -1494,7 +1494,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
-    name: "クレジットカード利用率計算機",
+    name: "クレジットカード利用枠の使用率計算ツール",
     slug: "credit-utilization-calculator",
   },
   {
