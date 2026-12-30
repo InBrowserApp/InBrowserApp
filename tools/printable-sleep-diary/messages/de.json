@@ -1,0 +1,23 @@
+{
+  "start": "Datum des ersten Morgens",
+  "blank": "Datumsfelder leer lassen",
+  "paper": "Papierformat",
+  "letter": "US Letter",
+  "print": "Drucken oder als PDF speichern",
+  "invalid": "Wähle ein Datum, ab dem sieben aufeinanderfolgende Tage möglich sind.",
+  "title": "Schlaftagebuch für eine Woche",
+  "hint": "Fülle jeden Morgen eine Spalte aus. Nimm das Datum, an dem du aufgewacht bist.",
+  "date": "Datum beim Aufwachen",
+  "bed": "Ins Bett gegangen",
+  "attempt": "Versucht zu schlafen ab",
+  "latency": "Einschlafdauer (Min.)",
+  "count": "Nachts aufgewacht (Anzahl)",
+  "awake": "Nachts wach (Min.)",
+  "wake": "Zuletzt aufgewacht",
+  "rise": "Aufgestanden",
+  "duration": "Schlafdauer (Std., Min.)",
+  "quality": "Schlafqualität",
+  "rest": "Wie erholt war ich?",
+  "nap": "Nickerchen am Vortag (Uhrzeit, Dauer)",
+  "notes": "Notizen zu Koffein, Sport und anderem"
+}

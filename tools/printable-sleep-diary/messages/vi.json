@@ -1,0 +1,23 @@
+{
+  "start": "Ngày thức dậy đầu tiên",
+  "blank": "Để trống ngày",
+  "paper": "Khổ giấy",
+  "letter": "US Letter",
+  "print": "In hoặc lưu PDF",
+  "invalid": "Chọn ngày bắt đầu để hiển thị đủ bảy ngày liên tiếp.",
+  "title": "Nhật ký giấc ngủ hằng tuần",
+  "hint": "Mỗi sáng, điền một cột theo ngày bạn thức dậy.",
+  "date": "Ngày thức dậy",
+  "bed": "Giờ lên giường",
+  "attempt": "Giờ bắt đầu cố ngủ",
+  "latency": "Thời gian để ngủ được (phút)",
+  "count": "Số lần thức giấc",
+  "awake": "Tổng thời gian thức giữa đêm (phút)",
+  "wake": "Giờ tỉnh giấc lần cuối",
+  "rise": "Giờ ra khỏi giường",
+  "duration": "Tổng thời gian ngủ (giờ, phút)",
+  "quality": "Chất lượng giấc ngủ",
+  "rest": "Cảm giác được nghỉ ngơi",
+  "nap": "Giấc ngủ ngắn hôm trước (giờ, thời lượng)",
+  "notes": "Ghi chú về caffeine, tập luyện và yếu tố khác"
+}

@@ -1,0 +1,23 @@
+{
+  "start": "Datum van de eerste ochtend",
+  "blank": "Datums leeg laten",
+  "paper": "Papierformaat",
+  "letter": "US Letter",
+  "print": "Afdrukken of opslaan als pdf",
+  "invalid": "Kies een datum waarmee je zeven opeenvolgende ochtenden kunt weergeven.",
+  "title": "Slaapdagboek voor een week",
+  "hint": "Vul elke ochtend één kolom in met de datum waarop je wakker werd.",
+  "date": "Datum bij ontwaken",
+  "bed": "Naar bed om",
+  "attempt": "Geprobeerd te slapen vanaf",
+  "latency": "Tijd tot inslapen (min.)",
+  "count": "Aantal keren wakker",
+  "awake": "’s Nachts wakker (min.)",
+  "wake": "Definitief wakker om",
+  "rise": "Uit bed om",
+  "duration": "Totale slaap (u, min.)",
+  "quality": "Slaapkwaliteit",
+  "rest": "Hoe uitgerust voelde ik me?",
+  "nap": "Dutjes vorige dag (tijdstip, duur)",
+  "notes": "Notities over cafeïne, sport en andere factoren"
+}

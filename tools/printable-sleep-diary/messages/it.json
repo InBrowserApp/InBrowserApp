@@ -1,0 +1,23 @@
+{
+  "start": "Data del primo risveglio mattutino",
+  "blank": "Lascia vuote le date",
+  "paper": "Formato carta",
+  "letter": "US Letter",
+  "print": "Stampa o salva in PDF",
+  "invalid": "Scegli una data che consenta di includere sette mattine consecutive.",
+  "title": "Diario settimanale del sonno",
+  "hint": "Compila una colonna ogni mattina con la data del risveglio.",
+  "date": "Data del risveglio",
+  "bed": "A letto alle",
+  "attempt": "Ho provato a dormire alle",
+  "latency": "Tempo per addormentarsi (min)",
+  "count": "N. risvegli notturni",
+  "awake": "Veglia notturna (min)",
+  "wake": "Risveglio finale",
+  "rise": "Fuori dal letto alle",
+  "duration": "Sonno totale (h, min)",
+  "quality": "Qualità del sonno",
+  "rest": "Sensazione di riposo",
+  "nap": "Sonnellini del giorno prima (ora, durata)",
+  "notes": "Note su caffeina, sport o altri fattori"
+}

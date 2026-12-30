@@ -1,0 +1,23 @@
+{
+  "start": "Data da primeira manhã",
+  "blank": "Deixar as datas em branco",
+  "paper": "Tamanho do papel",
+  "letter": "Carta dos EUA",
+  "print": "Imprimir ou salvar em PDF",
+  "invalid": "Escolha uma data que permita incluir sete manhãs consecutivas.",
+  "title": "Diário do sono semanal",
+  "hint": "Preencha uma coluna por manhã com a data em que acordou.",
+  "date": "Data ao acordar",
+  "bed": "Deitei às",
+  "attempt": "Tentei dormir às",
+  "latency": "Tempo até dormir (min)",
+  "count": "Nº de despertares noturnos",
+  "awake": "Tempo acordado à noite (min)",
+  "wake": "Último despertar",
+  "rise": "Saí da cama às",
+  "duration": "Sono total (h, min)",
+  "quality": "Qualidade do sono",
+  "rest": "Sensação de descanso",
+  "nap": "Cochilos do dia anterior (hora e duração)",
+  "notes": "Notas sobre cafeína, exercícios ou outros fatores"
+}

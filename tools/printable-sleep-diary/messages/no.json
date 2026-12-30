@@ -1,0 +1,23 @@
+{
+  "start": "Dato for første morgen",
+  "blank": "La datofeltene stå tomme",
+  "paper": "Papirformat",
+  "letter": "US Letter",
+  "print": "Skriv ut eller lagre som PDF",
+  "invalid": "Velg en dato som gir plass til sju morgener på rad.",
+  "title": "Søvndagbok for en uke",
+  "hint": "Fyll ut én kolonne hver morgen. Bruk datoen du våknet.",
+  "date": "Dato ved oppvåkning",
+  "bed": "La meg kl.",
+  "attempt": "Prøvde å sovne kl.",
+  "latency": "Tid før jeg sovnet (min)",
+  "count": "Antall oppvåkninger",
+  "awake": "Våken om natten (min)",
+  "wake": "Våknet siste gang kl.",
+  "rise": "Sto opp kl.",
+  "duration": "Søvn totalt (t, min)",
+  "quality": "Søvnkvalitet",
+  "rest": "Hvor uthvilt var jeg?",
+  "nap": "Blunder dagen før (tidspunkt, varighet)",
+  "notes": "Notater om koffein, trening og annet"
+}
