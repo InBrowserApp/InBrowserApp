@@ -82,3 +82,20 @@ it("bounds compressed and expanded sizes before reading or allocating", async ()
     )
   ).toEqual(large)
 })
+
+it("limits metadata before parsing but ignores brackets inside titles", async () => {
+  const data = {
+    root: "placesRoot",
+    children: [{ ...link, title: '"['.repeat(200) }],
+  }
+  expect(await convert(json(data))).toMatchObject({ total: 1 })
+  const metadata = new Blob([
+    '{"metadata":',
+    "[".repeat(5000),
+    "]".repeat(5000),
+    "}",
+  ])
+  expect(await convert(metadata)).toEqual({ error: "large" })
+  const many = new Blob(["[", "{},".repeat(500000), "null]"])
+  expect(await convert(many)).toEqual({ error: "large" })
+})

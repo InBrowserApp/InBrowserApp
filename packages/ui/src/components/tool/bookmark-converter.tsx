@@ -5,7 +5,7 @@ import { Download, Eraser } from "../../icons"
 import { downloadBlob } from "../../lib/download-blob"
 import { useWorkerTask } from "../../lib/use-worker-task"
 import type { Result } from "../../lib/bookmark-html"
-export type BookmarkMessages = Required<FileDropPickerLabels> & {
+type BookmarkMessages = Required<FileDropPickerLabels> & {
   example: string
   clear: string
   download: string

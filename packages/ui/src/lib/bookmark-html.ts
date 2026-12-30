@@ -3,6 +3,24 @@ export type Result =
   | { error: "empty"; skipped: number }
   | { file: Blob; total: number; skipped: number; preview: string[][] }
 
+// Check structure before JSON.parse allocates arrays and objects, even in
+// ignored metadata. Each folder normally takes a node and a children array.
+export function exceedsBookmarkLimits(text: string) {
+  let depth = 0
+  let containers = 0
+  let quoted = false
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i]
+    if (c === '"') quoted = !quoted
+    else if (quoted) {
+      if (c === "\\") i++
+    } else if (c === "[" || c === "{") {
+      if (++depth > 128 || ++containers > 500_000) return true
+    } else if (c === "]" || c === "}") depth--
+  }
+  return false
+}
+
 function previewCell(value: string) {
   return value.length > 512
     ? value.slice(0, 511).replace(/[\uD800-\uDBFF]$/, "") + "…"
