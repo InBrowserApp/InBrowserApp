@@ -4,7 +4,7 @@
 
 ## Ölçümleri nereye yazmalıyım?
 
-Her gün için öğünlere ait iki satır bulunur. Öğle yemeğinden önceki ölçümü **Öğle** sütununda **Önce** satırına yazın. Öğle yemeğinden sonraki ölçüm hemen altına yazılır. Yatmadan önceki ölçüm için ayrı kutuyu kullanın. Notlara örneğin “13.00’te öğle yemeği, 14.00’te yürüyüş” yazabilirsiniz.
+Her gün için öğünlere ait iki satır bulunur. Öğle yemeğinden önceki ölçümü **Öğle yemeği** sütununda **Önce** satırına yazın. Öğle yemeğinden sonraki ölçüm hemen altına yazılır. Yatmadan önceki ölçüm için ayrı kutuyu kullanın. Notlara örneğin “13.00’te öğle yemeği, 14.00’te yürüyüş” yazabilirsiniz.
 
 Sağlık uzmanınızla belirlediğiniz ölçüm programını izleyin. Kullanmadığınız alanları boş bırakın. Çizelgede önceden belirlenmiş hedefler yoktur ve ölçümler yorumlanmaz.
 
