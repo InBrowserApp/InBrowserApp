@@ -1,0 +1,4 @@
+{
+  "name": "MBOX to CSV Converter",
+  "description": "Export email headers from Gmail Takeout, Thunderbird or Apple Mail to CSV. Preview dates, senders, recipients, subjects and message IDs locally."
+}

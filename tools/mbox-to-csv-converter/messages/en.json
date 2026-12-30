@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Choose MBOX file",
+  "changeFile": "Choose another file",
+  "dropHint": "or drop a mailbox here",
+  "privacy": "Your mailbox stays on your device.",
+  "sample": "Try a sample",
+  "indexing": "Reading mailbox…",
+  "cancel": "Cancel",
+  "messageCount": "Total messages",
+  "preview": "Preview",
+  "limited": "Showing the first 10 messages. The CSV includes all messages.",
+  "download": "Download CSV",
+  "date": "Date",
+  "from": "From",
+  "to": "To",
+  "subject": "Subject",
+  "messageId": "Message ID",
+  "invalid": "No MBOX messages found. Extract ZIP files first. For Thunderbird, choose the mailbox file without the .msf extension.",
+  "failed": "Couldn’t create the CSV. Try a smaller mailbox or close other tabs and try again."
+}
