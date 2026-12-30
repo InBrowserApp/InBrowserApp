@@ -26,5 +26,6 @@
   "failed": "Copia non riuscita",
   "order": "Quale ordine delle date usa il file?",
   "mdy": "Mese prima",
-  "dmy": "Giorno prima"
+  "dmy": "Giorno prima",
+  "dateHint": "Alcune date di visione mancano o non sono valide. Usa il file diary.csv originale con date come 2025-12-31."
 }

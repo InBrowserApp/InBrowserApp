@@ -26,5 +26,6 @@
   "failed": "Échec de la copie",
   "order": "Quel ordre de date utilise votre fichier ?",
   "mdy": "Mois en premier",
-  "dmy": "Jour en premier"
+  "dmy": "Jour en premier",
+  "dateHint": "Certaines dates de visionnage sont absentes ou incorrectes. Utilisez le fichier diary.csv d’origine avec des dates comme 2025-12-31."
 }

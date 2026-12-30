@@ -131,7 +131,7 @@ function Report({ diary, messages: m, lang }: Props & { diary: Diary }) {
     undated
       ? [m.views, number(stats.views), m.undated, number(undated)]
       : [m.views, number(stats.views)],
-    [m.days, number(stats.days)],
+    [m.days, stats.days ? number(stats.days) : "—"],
     [m.rewatches, number(stats.rewatches)],
     [
       m.rating,
@@ -198,8 +198,10 @@ function Report({ diary, messages: m, lang }: Props & { diary: Diary }) {
             </div>
           ))}
         </dl>
-        {key === "all" && (
-          <p className="text-sm text-muted-foreground">{m.note}</p>
+        {(key === "all" || key === "undated") && (
+          <p className="text-sm text-muted-foreground">
+            {undated || key === "undated" ? m.dateHint : m.note}
+          </p>
         )}
       </section>
       <div className="grid grid-cols-1 items-start gap-4 md:grid-cols-2">

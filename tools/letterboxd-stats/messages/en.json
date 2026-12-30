@@ -26,5 +26,6 @@
   "failed": "Copy failed",
   "order": "Which date order does your file use?",
   "mdy": "Month first",
-  "dmy": "Day first"
+  "dmy": "Day first",
+  "dateHint": "Some viewing dates are missing or invalid. Use the original diary.csv with dates like 2025-12-31."
 }

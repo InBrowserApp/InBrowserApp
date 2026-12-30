@@ -26,5 +26,6 @@
   "failed": "Kopyalama başarısız",
   "order": "Dosyanız hangi tarih sırasını kullanıyor?",
   "mdy": "Önce ay",
-  "dmy": "Önce gün"
+  "dmy": "Önce gün",
+  "dateHint": "Bazı izleme tarihleri eksik veya geçersiz. Tarihlerin 2025-12-31 biçiminde olduğu özgün diary.csv dosyasını kullanın."
 }

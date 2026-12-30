@@ -62,6 +62,7 @@ test("drills down to months, resets a replaced file and ignores cancelled work",
   fireEvent.change(screen.getByRole("combobox"), {
     target: { value: "undated" },
   })
+  screen.getByText(m.dateHint)
   screen.getByText(m.none)
   expect(screen.queryByText(m.months)).toBeNull()
   fireEvent.click(screen.getByText(m.copy))

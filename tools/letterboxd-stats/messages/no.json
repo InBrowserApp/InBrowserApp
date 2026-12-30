@@ -26,5 +26,6 @@
   "failed": "Kopiering mislyktes",
   "order": "Hvilken datorekkefølge bruker filen?",
   "mdy": "Måned først",
-  "dmy": "Dag først"
+  "dmy": "Dag først",
+  "dateHint": "Noen visningsdatoer mangler eller er ugyldige. Bruk den opprinnelige diary.csv med datoer som 2025-12-31."
 }

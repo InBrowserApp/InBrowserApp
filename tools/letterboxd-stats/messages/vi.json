@@ -26,5 +26,6 @@
   "failed": "Sao chép thất bại",
   "order": "Tệp của bạn dùng thứ tự ngày nào?",
   "mdy": "Tháng trước",
-  "dmy": "Ngày trước"
+  "dmy": "Ngày trước",
+  "dateHint": "Một số ngày xem bị thiếu hoặc không hợp lệ. Hãy dùng tệp diary.csv gốc có ngày ở dạng 2025-12-31."
 }

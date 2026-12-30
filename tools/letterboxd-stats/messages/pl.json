@@ -26,5 +26,6 @@
   "failed": "Kopiowanie nie powiodło się",
   "order": "Jaką kolejność dat ma plik?",
   "mdy": "Najpierw miesiąc",
-  "dmy": "Najpierw dzień"
+  "dmy": "Najpierw dzień",
+  "dateHint": "Niektórych dat seansów brakuje lub są nieprawidłowe. Użyj oryginalnego pliku diary.csv z datami w formacie 2025-12-31."
 }
