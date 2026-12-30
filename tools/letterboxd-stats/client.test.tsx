@@ -23,7 +23,7 @@ test("drills down to months, resets a replaced file and ignores cancelled work",
       terminate() {}
     }
   )
-  const { container } = render(<Client lang="de" messages={m} />)
+  const { container, rerender } = render(<Client lang="de" messages={m} />)
   const pick = () =>
     fireEvent.change(container.querySelector("input[type=file]")!, {
       target: { files: [new File([], "diary.csv")] },
@@ -42,6 +42,12 @@ test("drills down to months, resets a replaced file and ignores cancelled work",
   screen.getByText(m.months)
   fireEvent.click(screen.getByText(m.copy))
   expect(copy).toHaveBeenCalledWith(expect.stringContaining("3,75 / 5"))
+  rerender(<Client lang="he" messages={m} />)
+  fireEvent.change(screen.getByRole("combobox"), { target: { value: "all" } })
+  fireEvent.click(screen.getByText(m.copy))
+  expect(copy).toHaveBeenLastCalledWith(
+    expect.stringContaining("\u20664.2 / 5\u2069")
+  )
   pick()
   act(() => workers.at(-1)!.onerror!(new ErrorEvent("error")))
   screen.getByText(m.invalid)
@@ -69,6 +75,9 @@ test("drills down to months, resets a replaced file and ignores cancelled work",
   expect(copy).toHaveBeenCalledWith(expect.stringContaining(m.none))
   pick()
   fireEvent.click(screen.getByText(m.clear))
+  expect(document.activeElement).toBe(
+    screen.getByText(m.open).closest("button")
+  )
   reply("invalid")
   expect(screen.queryByRole("alert")).toBeNull()
 })

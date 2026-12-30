@@ -1,14 +1,16 @@
-import { useRef } from "react"
+import { type Ref, useRef } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
 import { FolderInput } from "@workspace/ui/icons"
 
 export function ToolOpenTextFile({
   accept,
+  buttonRef,
   label,
   onFile,
   size,
 }: {
   accept: string
+  buttonRef?: Ref<HTMLButtonElement>
   label: string
   onFile: (file: File) => void
   size?: "default" | "sm"
@@ -28,6 +30,7 @@ export function ToolOpenTextFile({
         }}
       />
       <Button
+        ref={buttonRef}
         type="button"
         variant="outline"
         size={size}

@@ -120,10 +120,10 @@ test("asks before interpreting spreadsheet dates and normalizes them with ISO da
   expect(eu.get("undated")?.views).toBe(1)
 })
 
-test("keeps an impossible date out of the timeline without losing its rating", () => {
+test("keeps impossible slash dates undated without asking for an order", () => {
   const source = [
     "\uFEFFName,Watched Date,Rewatch,Rating,Year,Tags,Date,Letterboxd URI",
-    '"Film, ""Part 2""",2021-04-31,Yes,4.5,1999,"home, family",2021-04-03,',
+    '"Film, ""Part 2""",31/02/2024,Yes,4.5,1999,"home, family",2021-04-03,',
     '"Film, ""Part 2""",2020-12-31,,3,1999,,2021-01-03,',
   ].join("\r\n")
   const diary = parse(source)

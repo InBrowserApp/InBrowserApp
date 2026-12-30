@@ -1,4 +1,4 @@
-import { useState } from "react"
+import { useRef, useState } from "react"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { ToolOpenTextFile } from "@workspace/ui/components/tool/tool-open-text-file"
 import { Button } from "@workspace/ui/components/ui/button"
@@ -15,6 +15,7 @@ const actions =
 type Props = { messages: Messages; lang: string }
 
 export default function LetterboxdStats({ messages: m, lang }: Props) {
+  const openButton = useRef<HTMLButtonElement>(null)
   const [result, setResult] = useState<Result | "loading">()
   const [file, setFile] = useState<File>()
   const [order, setOrder] = useState<Order>()
@@ -39,6 +40,7 @@ export default function LetterboxdStats({ messages: m, lang }: Props) {
         )}
         <div className={actions}>
           <ToolOpenTextFile
+            buttonRef={openButton}
             accept=".csv,text/csv"
             onFile={open}
             label={m.open}
@@ -54,6 +56,7 @@ export default function LetterboxdStats({ messages: m, lang }: Props) {
               variant="ghost"
               onClick={() => {
                 cancel()
+                openButton.current?.focus()
                 setResult(undefined)
                 setFile(undefined)
                 setOrder(undefined)
@@ -152,7 +155,11 @@ function Report({ diary, messages: m, lang }: Props & { diary: Diary }) {
     [
       label(key),
       ...metrics.flatMap(([name, value, detail, count]) => [
-        name + ": " + value,
+        name +
+          ": " +
+          (lang === "ar" || lang === "he"
+            ? "\u2066" + value + "\u2069"
+            : value),
         ...(detail ? [detail + ": " + count] : []),
       ]),
       ...(trend.length ? [title] : []),

@@ -82,26 +82,22 @@ export function parse(source: string, order?: Order): Result {
       const parts = /^(\d{1,2})\/(\d{1,2})\/(\d{2}|\d{4})$/.exec(watched)
       if (parts) {
         const year = parts[3]!
-        if (year.length === 2) shortYear = true
         const first = parts[1]!.padStart(2, "0")
         const second = parts[2]!.padStart(2, "0")
         const yyyy = year.length === 2 ? "20" + year : year
         if (!order) {
           // Prefer a valid example like 2/29/24 over 3/4/24 for the prompt.
           const [month, day] = [first, second].sort()
-          if (
-            !sample ||
-            (Number(day) > 12 &&
-              parseISODateInput(yyyy + "-" + month + "-" + day))
-          )
-            sample = watched
-          all.views++
-          return
+          if (parseISODateInput(yyyy + "-" + month + "-" + day)) {
+            if (!sample || Number(day) > 12) sample = watched
+            if (year.length === 2) shortYear = true
+          }
+        } else {
+          watched =
+            yyyy +
+            "-" +
+            (order === "mdy" ? first + "-" + second : second + "-" + first)
         }
-        watched =
-          yyyy +
-          "-" +
-          (order === "mdy" ? first + "-" + second : second + "-" + first)
       }
       const date = parseISODateInput(watched)
       const year = date ? watched.slice(0, 4) : "undated"
