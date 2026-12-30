@@ -57778,6 +57778,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "gravitational-force-calculator",
+    language: "ar",
+  },
+  {
+    slug: "gravitational-force-calculator",
+    language: "de",
+  },
+  {
+    slug: "gravitational-force-calculator",
+    language: "en",
+  },
+  {
+    slug: "gravitational-force-calculator",
+    language: "es",
+  },
+  {
+    slug: "gravitational-force-calculator",
+    language: "fr",
+  },
+  {
+    slug: "gravitational-force-calculator",
+    language: "he",
+  },
+  {
+    slug: "gravitational-force-calculator",
+    language: "hi",
+  },
+  {
+    slug: "gravitational-force-calculator",
+    language: "id",
+  },
+  {
+    slug: "gravitational-force-calculator",
+    language: "it",
+  },
+  {
+    slug: "gravitational-force-calculator",
+    language: "ja",
+  },
+  {
+    slug: "gravitational-force-calculator",
+    language: "ko",
+  },
+  {
+    slug: "gravitational-force-calculator",
+    language: "ms",
+  },
+  {
+    slug: "gravitational-force-calculator",
+    language: "nl",
+  },
+  {
+    slug: "gravitational-force-calculator",
+    language: "no",
+  },
+  {
+    slug: "gravitational-force-calculator",
+    language: "pl",
+  },
+  {
+    slug: "gravitational-force-calculator",
+    language: "pt",
+  },
+  {
+    slug: "gravitational-force-calculator",
+    language: "ru",
+  },
+  {
+    slug: "gravitational-force-calculator",
+    language: "sv",
+  },
+  {
+    slug: "gravitational-force-calculator",
+    language: "th",
+  },
+  {
+    slug: "gravitational-force-calculator",
+    language: "tr",
+  },
+  {
+    slug: "gravitational-force-calculator",
+    language: "vi",
+  },
+  {
+    slug: "gravitational-force-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "gravitational-force-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "gross-margin-markup-calculator",
     language: "ar",
   },

@@ -829,6 +829,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "graphviz-dot-previewer": () => import("@tool/graphviz-dot-previewer/page"),
   "grass-seed-calculator": () => import("@tool/grass-seed-calculator/page"),
   "gravel-calculator": () => import("@tool/gravel-calculator/page"),
+  "gravitational-force-calculator": () =>
+    import("@tool/gravitational-force-calculator/page"),
   "gross-margin-markup-calculator": () =>
     import("@tool/gross-margin-markup-calculator/page"),
   "group-expense-calculator": () =>

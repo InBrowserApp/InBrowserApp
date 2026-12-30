@@ -3143,6 +3143,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gravel-calculator",
   },
   {
+    category: "science",
+    name: "Calculateur de force gravitationnelle",
+    slug: "gravitational-force-calculator",
+  },
+  {
     category: "finance",
     name: "Calculateur de taux de marque et de taux de marge",
     slug: "gross-margin-markup-calculator",

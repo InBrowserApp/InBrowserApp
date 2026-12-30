@@ -3143,6 +3143,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gravel-calculator",
   },
   {
+    category: "science",
+    name: "เครื่องคำนวณแรงโน้มถ่วง",
+    slug: "gravitational-force-calculator",
+  },
+  {
     category: "finance",
     name: "คำนวณอัตรากำไรขั้นต้นและมาร์กอัป",
     slug: "gross-margin-markup-calculator",

@@ -3143,6 +3143,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gravel-calculator",
   },
   {
+    category: "science",
+    name: "만유인력 계산기",
+    slug: "gravitational-force-calculator",
+  },
+  {
     category: "finance",
     name: "마진율·마크업 계산기",
     slug: "gross-margin-markup-calculator",

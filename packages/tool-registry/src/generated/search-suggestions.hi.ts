@@ -3143,6 +3143,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gravel-calculator",
   },
   {
+    category: "science",
+    name: "गुरुत्वाकर्षण बल कैलकुलेटर",
+    slug: "gravitational-force-calculator",
+  },
+  {
     category: "finance",
     name: "सकल लाभ मार्जिन और मार्कअप कैलकुलेटर",
     slug: "gross-margin-markup-calculator",

@@ -3143,6 +3143,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gravel-calculator",
   },
   {
+    category: "science",
+    name: "Kalkulator Gaya Gravitasi",
+    slug: "gravitational-force-calculator",
+  },
+  {
     category: "finance",
     name: "Kalkulator Margin Laba Kotor dan Markup",
     slug: "gross-margin-markup-calculator",

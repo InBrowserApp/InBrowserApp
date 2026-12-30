@@ -3143,6 +3143,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gravel-calculator",
   },
   {
+    category: "science",
+    name: "Beräkna gravitationskraft",
+    slug: "gravitational-force-calculator",
+  },
+  {
     category: "finance",
     name: "Räkna ut bruttomarginal och pålägg",
     slug: "gross-margin-markup-calculator",

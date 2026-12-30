@@ -3143,6 +3143,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gravel-calculator",
   },
   {
+    category: "science",
+    name: "Kütle Çekim Kuvveti Hesaplayıcı",
+    slug: "gravitational-force-calculator",
+  },
+  {
     category: "finance",
     name: "Brüt Kâr Marjı ve Markup Hesaplayıcı",
     slug: "gross-margin-markup-calculator",

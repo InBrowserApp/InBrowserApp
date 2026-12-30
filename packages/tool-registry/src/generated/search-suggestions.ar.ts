@@ -3143,6 +3143,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gravel-calculator",
   },
   {
+    category: "science",
+    name: "حاسبة قوة الجاذبية",
+    slug: "gravitational-force-calculator",
+  },
+  {
     category: "finance",
     name: "حاسبة هامش الربح الإجمالي ونسبة الزيادة على التكلفة",
     slug: "gross-margin-markup-calculator",
