@@ -72,7 +72,6 @@ export default function SlackExportToCsv({
         buttonRef={button}
         accept=".zip,.json"
         formats="ZIP · JSON"
-        multiple
         onFiles={open}
         example={{ label: m.example, onClick: sample }}
       />

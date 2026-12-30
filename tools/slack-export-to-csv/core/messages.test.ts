@@ -51,10 +51,11 @@ it(
       [new File(["[".repeat(129) + "]".repeat(129)], "deep.json")],
       [new File(["[" + "{},".repeat(500000) + "0]"], "wide.json")],
       [new File(["[" + "0,".repeat(1000001) + "0]"], "dense.json")],
-      [
+      // Exceed the byte limit in the final partial batch or in a full batch.
+      ...[537, 540].map((count) => [
         file([{ id: "U01", name: '字"'.repeat(50000) }], "users.json"),
-        file(Array(540).fill(msg)),
-      ],
+        file(Array(count).fill(msg)),
+      ]),
     ])
       expect(await run(...files)).toEqual({ error: "large" })
   }
@@ -147,4 +148,35 @@ it("checks input structure and handles missing profile names", async () => {
     [await zip(["2024-01-01.json", " 2024-01-01.json"])],
   ])
     expect(await run(...files)).toEqual({ error: "error" })
+})
+
+it("uses bot profile names and legacy file metadata without duplicating modern files", async () => {
+  const r = await run(
+    file([
+      {
+        type: "message",
+        ts: "1",
+        subtype: "bot_message",
+        bot_id: "B123",
+        bot_profile: { name: "Deploy" },
+      },
+      { ...msg, subtype: "file_share", file: { name: "report.csv" } },
+      { ...msg, subtype: "file_share", files: [], file: { title: "旧版" } },
+      {
+        ...msg,
+        subtype: "file_share",
+        files: [{ name: "new.png" }],
+        file: { name: "old.png" },
+      },
+    ])
+  )
+  if ("error" in r) throw Error(r.error)
+  const rows = readCsvRows(await r.file.text()).slice(1)
+  expect(rows[0]?.slice(2, 5)).toEqual(["Deploy", "", "B123"])
+  expect(rows.map((row) => row[7])).toEqual([
+    "",
+    "report.csv",
+    "旧版",
+    "new.png",
+  ])
 })

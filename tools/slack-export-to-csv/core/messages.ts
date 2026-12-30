@@ -31,7 +31,13 @@ function text(value: unknown) {
 }
 
 function message(
-  raw: Record<string, unknown> | null,
+  raw:
+    | (Record<string, unknown> & {
+        user_profile?: { display_name?: unknown; real_name?: unknown }
+        bot_profile?: { name?: unknown }
+        file?: { name?: unknown; title?: unknown }
+      })
+    | null,
   folder: string,
   users: Map<string, string>
 ) {
@@ -48,14 +54,12 @@ function message(
     Number(seconds) * 1000 + Number(fraction.padEnd(3, "0").slice(0, 3))
   ).toISOString()
   const id = text(raw.user) || text(raw.bot_id)
-  const profile = raw.user_profile as
-    | { display_name?: unknown; real_name?: unknown }
-    | undefined
   const sender =
     users.get(id) ||
     text(raw.username) ||
-    text(profile?.display_name) ||
-    text(profile?.real_name) ||
+    text(raw.user_profile?.display_name) ||
+    text(raw.user_profile?.real_name) ||
+    text(raw.bot_profile?.name) ||
     id
   const names = Array.isArray(raw.files)
     ? raw.files.map((f) => text(f?.name) || text(f?.title)).filter(Boolean)
@@ -68,7 +72,7 @@ function message(
     id,
     ts,
     text(raw.thread_ts),
-    names.join("\n"),
+    names.join("\n") || text(raw.file?.name) || text(raw.file?.title),
     text(raw.subtype),
   ]
 }
@@ -137,7 +141,7 @@ export async function convert({ files }: Request): Promise<Result> {
       (a, b) => Number(profiles.test(b.path)) - Number(profiles.test(a.path))
     )
     let records = 0
-    sourcesLoop: for (const source of sources) {
+    for (const source of sources) {
       const blob = await source.read()
       const json = decoder.decode(await blob.arrayBuffer())
       if (exceedsJsonLimits(json, 1_000_000)) return { error: "large" }
@@ -172,7 +176,7 @@ export async function convert({ files }: Request): Promise<Result> {
         batchLength += cells.reduce((sum, c) => sum + c.length, 0)
         if (batch.length === 500 || batchLength >= mib) {
           flush()
-          if (output > 128 * mib) break sourcesLoop
+          if (output > 128 * mib) return { error: "large" }
         }
       }
     }
