@@ -16,5 +16,6 @@
   "subject": "Subjek",
   "messageId": "ID mesej",
   "invalid": "Tiada mesej MBOX ditemui. Ekstrak fail ZIP dahulu. Untuk Thunderbird, pilih fail peti mel tanpa sambungan .msf.",
-  "failed": "CSV tidak dapat dicipta. Cuba peti mel yang lebih kecil atau tutup tab lain dan cuba lagi."
+  "failed": "CSV tidak dapat dicipta. Cuba peti mel yang lebih kecil atau tutup tab lain dan cuba lagi.",
+  "clear": "Kosongkan"
 }

@@ -16,5 +16,6 @@
   "subject": "Oggetto",
   "messageId": "ID messaggio",
   "invalid": "Nessun messaggio MBOX trovato. Estrai prima i file ZIP. Per Thunderbird seleziona il file della casella di posta senza estensione .msf.",
-  "failed": "Impossibile creare il file CSV. Prova con un file MBOX più piccolo, oppure chiudi le altre schede e riprova."
+  "failed": "Impossibile creare il file CSV. Prova con un file MBOX più piccolo, oppure chiudi le altre schede e riprova.",
+  "clear": "Cancella"
 }

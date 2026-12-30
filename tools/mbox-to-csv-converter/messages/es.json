@@ -16,5 +16,6 @@
   "subject": "Asunto",
   "messageId": "ID del mensaje",
   "invalid": "No se encontraron mensajes MBOX. Descomprime primero los archivos ZIP. En Thunderbird, elige el archivo del buzón sin la extensión .msf.",
-  "failed": "No se pudo crear el CSV. Prueba con un buzón más pequeño o cierra otras pestañas y vuelve a intentarlo."
+  "failed": "No se pudo crear el CSV. Prueba con un buzón más pequeño o cierra otras pestañas y vuelve a intentarlo.",
+  "clear": "Limpiar"
 }

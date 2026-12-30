@@ -16,5 +16,6 @@
   "subject": "Onderwerp",
   "messageId": "Bericht-ID",
   "invalid": "Geen MBOX-berichten gevonden. Pak ZIP-bestanden eerst uit. Kies voor Thunderbird het postvakbestand zonder de extensie .msf.",
-  "failed": "Het CSV-bestand kon niet worden gemaakt. Probeer een kleiner postvakbestand of sluit andere tabbladen en probeer het opnieuw."
+  "failed": "Het CSV-bestand kon niet worden gemaakt. Probeer een kleiner postvakbestand of sluit andere tabbladen en probeer het opnieuw.",
+  "clear": "Wissen"
 }

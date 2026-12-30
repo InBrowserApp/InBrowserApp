@@ -62,6 +62,11 @@ test("converts the sample and downloads the resulting CSV", () => {
   expect(screen.getByText("Hello")).toBeTruthy()
   fireEvent.click(screen.getByRole("button", { name: messages.download }))
   expect(downloadBlob).toHaveBeenCalledWith(csv, "museum.csv")
+  fireEvent.click(screen.getByRole("button", { name: messages.clear }))
+  expect(screen.queryByText("Hello")).toBeNull()
+  expect(document.activeElement).toBe(
+    screen.getByRole("button", { name: messages.chooseFile })
+  )
 })
 
 test("can retry with an extensionless mailbox and cancel conversion", () => {

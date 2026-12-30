@@ -16,5 +16,6 @@
   "subject": "Temat",
   "messageId": "ID wiadomości",
   "invalid": "Nie znaleziono wiadomości MBOX. Najpierw rozpakuj pliki ZIP. W przypadku Thunderbirda wybierz plik skrzynki bez rozszerzenia .msf.",
-  "failed": "Nie udało się utworzyć pliku CSV. Wybierz mniejszy plik skrzynki lub zamknij inne karty i spróbuj ponownie."
+  "failed": "Nie udało się utworzyć pliku CSV. Wybierz mniejszy plik skrzynki lub zamknij inne karty i spróbuj ponownie.",
+  "clear": "Wyczyść"
 }

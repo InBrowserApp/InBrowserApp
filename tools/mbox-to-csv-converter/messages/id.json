@@ -16,5 +16,6 @@
   "subject": "Subjek",
   "messageId": "ID pesan",
   "invalid": "Tidak ada pesan MBOX yang ditemukan. Ekstrak file ZIP terlebih dahulu. Untuk Thunderbird, pilih file kotak surat tanpa ekstensi .msf.",
-  "failed": "File CSV gagal dibuat. Coba gunakan file kotak surat yang lebih kecil atau tutup tab lain, lalu coba lagi."
+  "failed": "File CSV gagal dibuat. Coba gunakan file kotak surat yang lebih kecil atau tutup tab lain, lalu coba lagi.",
+  "clear": "Hapus"
 }

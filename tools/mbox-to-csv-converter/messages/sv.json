@@ -16,5 +16,6 @@
   "subject": "Ämne",
   "messageId": "Meddelande-ID",
   "invalid": "Inga MBOX-meddelanden hittades. Packa upp ZIP-filer först. För Thunderbird väljer du brevlådefilen utan filändelsen .msf.",
-  "failed": "Det gick inte att skapa CSV-filen. Prova med en mindre brevlåda eller stäng andra flikar och försök igen."
+  "failed": "Det gick inte att skapa CSV-filen. Prova med en mindre brevlåda eller stäng andra flikar och försök igen.",
+  "clear": "Rensa"
 }

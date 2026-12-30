@@ -16,5 +16,6 @@
   "subject": "Emne",
   "messageId": "Meldings-ID",
   "invalid": "Fant ingen MBOX-meldinger. Pakk ut ZIP-filer først. For Thunderbird velger du postkassefilen uten filtypen .msf.",
-  "failed": "Kunne ikke lage CSV-filen. Prøv med en mindre postkasse, eller lukk andre faner og prøv igjen."
+  "failed": "Kunne ikke lage CSV-filen. Prøv med en mindre postkasse, eller lukk andre faner og prøv igjen.",
+  "clear": "Tøm"
 }

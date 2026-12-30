@@ -16,5 +16,6 @@
   "subject": "主旨",
   "messageId": "郵件 ID",
   "invalid": "找不到 MBOX 郵件。請先解壓縮 ZIP 檔案。使用 Thunderbird 時，請選擇沒有 .msf 副檔名的信箱檔案。",
-  "failed": "無法建立 CSV。請換用較小的信箱檔案，或關閉其他分頁後再試一次。"
+  "failed": "無法建立 CSV。請換用較小的信箱檔案，或關閉其他分頁後再試一次。",
+  "clear": "清除"
 }

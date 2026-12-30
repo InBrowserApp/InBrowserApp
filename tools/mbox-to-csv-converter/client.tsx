@@ -7,7 +7,7 @@ import {
 import { Alert, AlertDescription } from "@workspace/ui/components/ui/alert"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Spinner } from "@workspace/ui/components/ui/spinner"
-import { Download, Mails } from "@workspace/ui/icons"
+import { Download, Eraser, Mails } from "@workspace/ui/icons"
 import { useWorkerTask } from "@workspace/ui/lib/use-worker-task"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { sampleMailbox } from "./sample"
@@ -35,6 +35,11 @@ export default function Client({
     job?.kind === "ready"
       ? `${m.messageCount} (${new Intl.NumberFormat(lang).format(job.count)})`
       : ""
+  function clear() {
+    cancel()
+    setJob(null)
+    picker.current?.focus()
+  }
   function choose(file: File) {
     setJob({ file, kind: "indexing" })
     run(
@@ -71,14 +76,7 @@ export default function Client({
             <Spinner aria-hidden="true" />
             {m.indexing}
           </p>
-          <Button
-            variant="outline"
-            onClick={() => {
-              cancel()
-              setJob(null)
-              picker.current?.focus()
-            }}
-          >
+          <Button variant="outline" onClick={clear}>
             {m.cancel}
           </Button>
         </div>
@@ -87,18 +85,28 @@ export default function Client({
           <ToolPanelCardContent className="gap-4">
             <div className="flex flex-wrap items-center justify-between gap-3">
               <p className="font-medium">{messageCount}</p>
-              <Button
-                className="min-h-11 w-full sm:w-auto"
-                onClick={() =>
-                  downloadBlob(
-                    job.csv,
-                    `${job.file.name.replace(/\.mbox$/i, "") || "mailbox"}.csv`
-                  )
-                }
-              >
-                <Download aria-hidden="true" />
-                {m.download}
-              </Button>
+              <div className="flex flex-wrap gap-2">
+                <Button
+                  className="h-auto min-h-11 whitespace-normal"
+                  variant="ghost"
+                  onClick={clear}
+                >
+                  <Eraser aria-hidden="true" />
+                  {m.clear}
+                </Button>
+                <Button
+                  className="h-auto min-h-11 whitespace-normal"
+                  onClick={() =>
+                    downloadBlob(
+                      job.csv,
+                      `${job.file.name.replace(/\.mbox$/i, "") || "mailbox"}.csv`
+                    )
+                  }
+                >
+                  <Download aria-hidden="true" />
+                  {m.download}
+                </Button>
+              </div>
             </div>
             <div>
               <h2 className="font-medium">{m.preview}</h2>
