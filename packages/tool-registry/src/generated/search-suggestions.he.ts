@@ -119,6 +119,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "מחשבון לחות מוחלטת",
+    slug: "absolute-humidity-calculator",
+  },
+  {
+    category: "science",
     name: "מחשבון אחוז אלכוהול בנפח",
     slug: "abv-calculator",
   },

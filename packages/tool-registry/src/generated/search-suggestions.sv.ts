@@ -119,6 +119,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Beräkna absolut luftfuktighet",
+    slug: "absolute-humidity-calculator",
+  },
+  {
+    category: "science",
     name: "Beräkna alkoholhalt",
     slug: "abv-calculator",
   },

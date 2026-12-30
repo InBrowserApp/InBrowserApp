@@ -1,0 +1,4 @@
+{
+  "name": "Beregn absolutt luftfuktighet",
+  "description": "Beregn antall gram vanndamp per kubikkmeter luft ut fra temperatur og relativ luftfuktighet. Anslå hvor mye fuktighet du må tilføre eller fjerne for å nå ønsket luftfuktighet i rommet."
+}

@@ -119,6 +119,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Máy tính độ ẩm tuyệt đối",
+    slug: "absolute-humidity-calculator",
+  },
+  {
+    category: "science",
     name: "Công cụ tính ABV",
     slug: "abv-calculator",
   },

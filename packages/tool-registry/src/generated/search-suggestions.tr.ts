@@ -119,6 +119,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Mutlak Nem Hesaplayıcı",
+    slug: "absolute-humidity-calculator",
+  },
+  {
+    category: "science",
     name: "ABV Hesaplayıcı",
     slug: "abv-calculator",
   },

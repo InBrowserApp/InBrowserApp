@@ -119,6 +119,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "निरपेक्ष आर्द्रता कैलकुलेटर",
+    slug: "absolute-humidity-calculator",
+  },
+  {
+    category: "science",
     name: "ABV कैलकुलेटर",
     slug: "abv-calculator",
   },

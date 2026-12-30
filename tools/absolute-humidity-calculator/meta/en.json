@@ -1,0 +1,4 @@
+{
+  "name": "Absolute Humidity Calculator",
+  "description": "Convert temperature and relative humidity to grams of water vapor per cubic meter. Estimate how much moisture a room contains and the change needed for a target humidity."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de humedad absoluta",
+  "description": "Convierte temperatura y humedad relativa en gramos de vapor de agua por metro cúbico. Estima la humedad del aire de una habitación y el cambio para alcanzar un objetivo."
+}

@@ -3021,6 +3021,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "absolute-humidity-calculator",
+    category: "science",
+    icon: "droplets",
+    tags: [
+      "absolute humidity calculator",
+      "relative to absolute humidity",
+      "water vapor density",
+      "grams per cubic meter",
+      "vapor pressure",
+      "room humidity",
+      "humidification",
+      "g/m³",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الرطوبة المطلقة",
+        description:
+          "احسب كتلة بخار الماء بالغرام لكل متر مكعب من الهواء من درجة الحرارة والرطوبة النسبية. قدّر كمية بخار الماء في الغرفة ومقدار التغيير اللازم لبلوغ الرطوبة المطلوبة.",
+      },
+      de: {
+        name: "Absolute Luftfeuchtigkeit berechnen",
+        description:
+          "Berechne aus Temperatur und relativer Luftfeuchtigkeit, wie viel Gramm Wasserdampf ein Kubikmeter Luft enthält und wie viel Wasser bis zur gewünschten Raumluftfeuchte zu- oder abgeführt werden muss.",
+      },
+      en: {
+        name: "Absolute Humidity Calculator",
+        description:
+          "Convert temperature and relative humidity to grams of water vapor per cubic meter. Estimate how much moisture a room contains and the change needed for a target humidity.",
+      },
+      es: {
+        name: "Calculadora de humedad absoluta",
+        description:
+          "Convierte temperatura y humedad relativa en gramos de vapor de agua por metro cúbico. Estima la humedad del aire de una habitación y el cambio para alcanzar un objetivo.",
+      },
+      fr: {
+        name: "Calculateur d’humidité absolue",
+        description:
+          "Convertissez température et humidité relative en grammes de vapeur d’eau par mètre cube. Estimez l’humidité de l’air d’une pièce et la variation nécessaire pour une cible.",
+      },
+      he: {
+        name: "מחשבון לחות מוחלטת",
+        description:
+          "חשבו כמה גרמים של אדי מים יש במטר מעוקב של אוויר לפי הטמפרטורה והלחות היחסית. העריכו את כמות אדי המים בחדר וכמה צריך להוסיף או להסיר כדי להגיע ללחות הרצויה.",
+      },
+      hi: {
+        name: "निरपेक्ष आर्द्रता कैलकुलेटर",
+        description:
+          "तापमान और सापेक्ष आर्द्रता से पता करें कि एक घन मीटर हवा में कितने ग्राम जलवाष्प है। कमरे में नमी की मात्रा और वांछित आर्द्रता के लिए ज़रूरी बदलाव का अनुमान लगाएँ।",
+      },
+      id: {
+        name: "Kalkulator Kelembapan Absolut",
+        description:
+          "Hitung jumlah gram uap air per meter kubik udara dari suhu dan kelembapan relatif. Perkirakan kandungan uap air di ruangan dan perubahan yang diperlukan untuk mencapai target kelembapan.",
+      },
+      it: {
+        name: "Calcolatore di umidità assoluta",
+        description:
+          "Converti temperatura e umidità relativa in grammi di vapore acqueo per metro cubo. Stima l’umidità dell’aria di una stanza e la variazione per raggiungere un obiettivo.",
+      },
+      ja: {
+        name: "容積絶対湿度計算機",
+        description:
+          "気温と相対湿度から空気1立方メートル当たりの水蒸気量をグラムで計算。部屋の水蒸気量と目標湿度に必要な変化を推定します。",
+      },
+      ko: {
+        name: "용적 절대습도 계산기",
+        description:
+          "온도와 상대습도로 공기 1세제곱미터당 수증기 질량을 그램으로 계산합니다. 방의 수분량과 목표 습도에 필요한 변화를 추정하세요.",
+      },
+      ms: {
+        name: "Kalkulator Kelembapan Mutlak",
+        description:
+          "Kira jumlah gram wap air bagi setiap meter padu udara berdasarkan suhu dan kelembapan relatif. Anggarkan kandungan wap air di dalam bilik dan perubahan yang diperlukan untuk mencapai kelembapan sasaran.",
+      },
+      nl: {
+        name: "Absolute luchtvochtigheid berekenen",
+        description:
+          "Bereken uit de temperatuur en relatieve luchtvochtigheid hoeveel gram waterdamp er per kubieke meter lucht aanwezig is. Schat hoeveel vocht je in een kamer moet toevoegen of verwijderen.",
+      },
+      no: {
+        name: "Beregn absolutt luftfuktighet",
+        description:
+          "Beregn antall gram vanndamp per kubikkmeter luft ut fra temperatur og relativ luftfuktighet. Anslå hvor mye fuktighet du må tilføre eller fjerne for å nå ønsket luftfuktighet i rommet.",
+      },
+      pl: {
+        name: "Kalkulator wilgotności bezwzględnej powietrza",
+        description:
+          "Oblicz, ile gramów pary wodnej zawiera metr sześcienny powietrza przy danej temperaturze i wilgotności względnej. Oszacuj, ile wody dodać lub usunąć, aby uzyskać żądaną wilgotność w pomieszczeniu.",
+      },
+      pt: {
+        name: "Calculadora de umidade absoluta",
+        description:
+          "Converta temperatura e umidade relativa em gramas de vapor de água por metro cúbico. Estime a umidade do ar de um cômodo e a variação necessária para uma meta.",
+      },
+      ru: {
+        name: "Калькулятор абсолютной влажности воздуха",
+        description:
+          "Узнайте по температуре и относительной влажности, сколько граммов водяного пара содержится в кубометре воздуха. Оцените, сколько влаги нужно добавить или удалить, чтобы достичь нужной влажности в комнате.",
+      },
+      sv: {
+        name: "Beräkna absolut luftfuktighet",
+        description:
+          "Beräkna mängden vattenånga i gram per kubikmeter luft utifrån temperatur och relativ luftfuktighet. Uppskatta hur mycket fukt du behöver tillföra eller ta bort för att nå önskad luftfuktighet i rummet.",
+      },
+      th: {
+        name: "เครื่องคำนวณความชื้นสัมบูรณ์",
+        description:
+          "แปลงอุณหภูมิและความชื้นสัมพัทธ์เป็นกรัมไอน้ำต่อลูกบาศก์เมตร ประมาณความชื้นในห้องและการเปลี่ยนแปลงที่จำเป็นเพื่อถึงเป้าหมาย",
+      },
+      tr: {
+        name: "Mutlak Nem Hesaplayıcı",
+        description:
+          "Sıcaklık ve bağıl nemi metreküp başına gram su buharına dönüştürün. Oda havasındaki nemi ve hedef neme ulaşmak için gereken değişimi tahmin edin.",
+      },
+      vi: {
+        name: "Máy tính độ ẩm tuyệt đối",
+        description:
+          "Chuyển nhiệt độ và độ ẩm tương đối thành gam hơi nước trên mét khối. Ước tính lượng ẩm trong phòng và mức thay đổi cần thiết để đạt độ ẩm mục tiêu.",
+      },
+      "zh-CN": {
+        name: "绝对湿度计算器",
+        description:
+          "根据温度和相对湿度计算每立方米空气中的水蒸气克数，估算房间含湿量及达到目标湿度所需的变化。",
+      },
+      "zh-TW": {
+        name: "絕對濕度計算機",
+        description:
+          "根據溫度和相對濕度計算每立方公尺空氣中的水蒸氣克數，估算房間含濕量及達到目標濕度所需的變化。",
+      },
+    },
+  },
+  {
     slug: "abv-calculator",
     category: "science",
     icon: "flask-conical",

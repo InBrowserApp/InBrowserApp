@@ -119,6 +119,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Absolute luchtvochtigheid berekenen",
+    slug: "absolute-humidity-calculator",
+  },
+  {
+    category: "science",
     name: "Alcoholpercentage berekenen",
     slug: "abv-calculator",
   },
