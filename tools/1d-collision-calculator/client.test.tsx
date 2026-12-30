@@ -64,3 +64,15 @@ it("keeps small rebounds and energy differences visible", () => {
   expect(screen.getByText("≈ 9 J")).toBeTruthy()
   expect(screen.getByText("≈ 9 J (ΔK ≈ −6E-22 J)")).toBeTruthy()
 })
+
+it("keeps custom restitution localized when reloading the example", () => {
+  render(<CollisionCalculator lang="de" messages={m} />)
+  fireEvent.change(screen.getByRole("combobox"), {
+    target: { value: "custom" },
+  })
+  expect(screen.getByLabelText(m.e)).toHaveProperty("value", "0,5")
+  fireEvent.click(screen.getByText(m.clear))
+  fireEvent.click(screen.getByText(m.example))
+  expect(screen.getByLabelText(m.e)).toHaveProperty("value", "0,5")
+  expect(screen.getByText("2,25 J")).toBeTruthy()
+})
