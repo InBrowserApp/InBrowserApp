@@ -1,4 +1,4 @@
 {
   "name": "Printable Weekly Timesheet",
-  "description": "Print a weekly timesheet with clock-in and clock-out times, unpaid breaks, hours, notes and signatures. Pick a start date or save a blank A4 or US Letter PDF."
+  "description": "Print a weekly timesheet or save it as an A4 or US Letter PDF, with or without dates. Record shifts, unpaid breaks and hours, then sign for approval."
 }

@@ -1,4 +1,4 @@
 {
   "name": "Wochenstundenzettel zum Ausdrucken",
-  "description": "Drucke einen Stundenzettel für eine Woche mit Beginn, Ende, unbezahlten Pausen, Arbeitszeit, Notizen und Unterschriften. Wähle ein Startdatum oder speichere ein leeres PDF in A4 oder US Letter."
+  "description": "Drucke einen Wochenstundenzettel mit oder ohne Datum oder speichere ihn als PDF in A4 oder US Letter. Trage Arbeitszeiten, unbezahlte Pausen und die Wochenstunden ein."
 }

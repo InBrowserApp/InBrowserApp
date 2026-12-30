@@ -1,4 +1,4 @@
 {
   "name": "Folha de ponto semanal para imprimir",
-  "description": "Imprima uma folha de ponto com entrada, saída, pausas não remuneradas, horas trabalhadas, notas e assinaturas. Escolha a data inicial ou salve um PDF em branco em A4 ou Carta."
+  "description": "Imprima uma folha de ponto semanal com ou sem datas ou salve em PDF no formato A4 ou Carta. Registre entradas, saídas, pausas não remuneradas e horas trabalhadas."
 }

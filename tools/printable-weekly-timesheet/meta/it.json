@@ -1,4 +1,4 @@
 {
   "name": "Foglio presenze settimanale da stampare",
-  "description": "Stampa un foglio presenze con entrata, uscita, pause non retribuite, ore lavorate, note e firme. Scegli la data di inizio o salva un PDF vuoto in formato A4 o US Letter."
+  "description": "Stampa un foglio presenze settimanale con o senza date o salvalo in PDF in formato A4 o US Letter. Annota entrate, uscite, pause non retribuite e ore lavorate."
 }

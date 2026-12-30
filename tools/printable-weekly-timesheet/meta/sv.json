@@ -1,4 +1,4 @@
 {
   "name": "Tidrapport för en vecka att skriva ut",
-  "description": "Skriv ut en tidrapport med starttid, sluttid, obetalda raster, arbetstid, anteckningar och underskrifter. Välj startdatum eller spara en tom pdf i A4 eller US Letter."
+  "description": "Skriv ut en tidrapport för veckan med eller utan datum eller spara som pdf i A4 eller US Letter. Fyll i start- och sluttider, obetalda raster och arbetade timmar."
 }

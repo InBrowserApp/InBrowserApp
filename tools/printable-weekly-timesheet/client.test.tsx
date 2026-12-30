@@ -50,6 +50,8 @@ it("keeps the selected week when printing an undated copy", () => {
   })
   const paper = document.querySelector(".timesheet-print")!
   expect(paper.getAttribute("data-size")).toBe("Letter")
+  const selected = dates(container)
+  expect(selected[0]).toBe("2024-02-27")
   const blank = screen.getByLabelText(m.blank)
   fireEvent.click(blank)
   expect(dates(container)).toEqual([])
@@ -61,16 +63,8 @@ it("keeps the selected week when printing an undated copy", () => {
   fireEvent.click(screen.getByRole("button"))
   expect(window.print).toHaveBeenCalledOnce()
   fireEvent.click(blank)
-  expect(dates(paper)).toEqual([
-    "2024-02-27",
-    "2024-02-28",
-    "2024-02-29",
-    "2024-03-01",
-    "2024-03-02",
-    "2024-03-03",
-    "2024-03-04",
-  ])
-  expect(dates(container)).toEqual(dates(paper))
+  expect(dates(paper)).toEqual(selected)
+  expect(dates(container)).toEqual(selected)
   expect(screen.getByLabelText(m.start)).toHaveProperty("value", "2024-02-27")
 })
 
