@@ -1,0 +1,20 @@
+{
+  "paper": "Khổ giấy",
+  "letter": "US Letter",
+  "print": "In hoặc lưu dưới dạng PDF",
+  "title": "Sổ bảo dưỡng xe",
+  "vehicle": "Xe",
+  "name": "Xe (không bắt buộc)",
+  "hint": "Nhập mẫu xe hoặc tên gọi, hoặc để trống để viết tay.",
+  "long": "Tên xe tối đa 32 ký tự.",
+  "unit": "Đơn vị khoảng cách",
+  "km": "Kilômét",
+  "miles": "Dặm",
+  "date": "Ngày",
+  "odometer": "Công tơ mét",
+  "work": "Bảo dưỡng, sửa chữa và phụ tùng",
+  "shop": "Xưởng hoặc hóa đơn",
+  "cost": "Chi phí",
+  "due": "Lần tiếp theo",
+  "when": "Ngày hoặc số công tơ mét"
+}

@@ -1,0 +1,20 @@
+{
+  "paper": "Rozmiar papieru",
+  "letter": "US Letter",
+  "print": "Drukuj lub zapisz PDF",
+  "title": "Rejestr serwisowy pojazdu",
+  "vehicle": "Pojazd",
+  "name": "Pojazd (opcjonalnie)",
+  "hint": "Wpisz model lub nazwę albo pozostaw puste do wpisania ręcznie.",
+  "long": "Użyj do 32 znaków dla pojazdu.",
+  "unit": "Jednostka odległości",
+  "km": "Kilometry",
+  "miles": "Mile",
+  "date": "Data",
+  "odometer": "Stan licznika",
+  "work": "Serwis, naprawy i części",
+  "shop": "Warsztat lub rachunek",
+  "cost": "Koszt",
+  "due": "Następny termin",
+  "when": "Data lub stan"
+}

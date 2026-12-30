@@ -1557,6 +1557,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "printable-reading-log": () => import("@tool/printable-reading-log/page"),
   "printable-sleep-diary": () => import("@tool/printable-sleep-diary/page"),
   "printable-tape-measure": () => import("@tool/printable-tape-measure/page"),
+  "printable-vehicle-maintenance-log": () =>
+    import("@tool/printable-vehicle-maintenance-log/page"),
   "printable-weekly-schedule": () =>
     import("@tool/printable-weekly-schedule/page"),
   "printable-weekly-timesheet": () =>

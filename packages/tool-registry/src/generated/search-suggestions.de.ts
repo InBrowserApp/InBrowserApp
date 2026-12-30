@@ -5953,6 +5953,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-tape-measure",
   },
   {
+    category: "document",
+    name: "Fahrzeug-Wartungsprotokoll zum Ausdrucken",
+    slug: "printable-vehicle-maintenance-log",
+  },
+  {
     category: "time",
     name: "Wochenplan zum Ausdrucken",
     slug: "printable-weekly-schedule",

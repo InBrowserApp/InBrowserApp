@@ -5953,6 +5953,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-tape-measure",
   },
   {
+    category: "document",
+    name: "Carnet d’entretien automobile à imprimer",
+    slug: "printable-vehicle-maintenance-log",
+  },
+  {
     category: "time",
     name: "Emploi du temps hebdomadaire à imprimer",
     slug: "printable-weekly-schedule",

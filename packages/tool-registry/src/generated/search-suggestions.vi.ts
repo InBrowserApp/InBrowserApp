@@ -5953,6 +5953,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-tape-measure",
   },
   {
+    category: "document",
+    name: "Sổ bảo dưỡng xe có thể in",
+    slug: "printable-vehicle-maintenance-log",
+  },
+  {
     category: "time",
     name: "Thời gian biểu tuần để in",
     slug: "printable-weekly-schedule",

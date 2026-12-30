@@ -5953,6 +5953,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-tape-measure",
   },
   {
+    category: "document",
+    name: "Onderhoudslogboek voor je auto afdrukken",
+    slug: "printable-vehicle-maintenance-log",
+  },
+  {
     category: "time",
     name: "Weekplanner om af te drukken",
     slug: "printable-weekly-schedule",

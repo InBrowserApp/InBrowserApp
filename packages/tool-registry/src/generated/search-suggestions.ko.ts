@@ -5953,6 +5953,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-tape-measure",
   },
   {
+    category: "document",
+    name: "인쇄용 차량 정비 기록표",
+    slug: "printable-vehicle-maintenance-log",
+  },
+  {
     category: "time",
     name: "인쇄용 주간 시간표",
     slug: "printable-weekly-schedule",

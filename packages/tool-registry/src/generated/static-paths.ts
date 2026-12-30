@@ -109482,6 +109482,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "printable-vehicle-maintenance-log",
+    language: "ar",
+  },
+  {
+    slug: "printable-vehicle-maintenance-log",
+    language: "de",
+  },
+  {
+    slug: "printable-vehicle-maintenance-log",
+    language: "en",
+  },
+  {
+    slug: "printable-vehicle-maintenance-log",
+    language: "es",
+  },
+  {
+    slug: "printable-vehicle-maintenance-log",
+    language: "fr",
+  },
+  {
+    slug: "printable-vehicle-maintenance-log",
+    language: "he",
+  },
+  {
+    slug: "printable-vehicle-maintenance-log",
+    language: "hi",
+  },
+  {
+    slug: "printable-vehicle-maintenance-log",
+    language: "id",
+  },
+  {
+    slug: "printable-vehicle-maintenance-log",
+    language: "it",
+  },
+  {
+    slug: "printable-vehicle-maintenance-log",
+    language: "ja",
+  },
+  {
+    slug: "printable-vehicle-maintenance-log",
+    language: "ko",
+  },
+  {
+    slug: "printable-vehicle-maintenance-log",
+    language: "ms",
+  },
+  {
+    slug: "printable-vehicle-maintenance-log",
+    language: "nl",
+  },
+  {
+    slug: "printable-vehicle-maintenance-log",
+    language: "no",
+  },
+  {
+    slug: "printable-vehicle-maintenance-log",
+    language: "pl",
+  },
+  {
+    slug: "printable-vehicle-maintenance-log",
+    language: "pt",
+  },
+  {
+    slug: "printable-vehicle-maintenance-log",
+    language: "ru",
+  },
+  {
+    slug: "printable-vehicle-maintenance-log",
+    language: "sv",
+  },
+  {
+    slug: "printable-vehicle-maintenance-log",
+    language: "th",
+  },
+  {
+    slug: "printable-vehicle-maintenance-log",
+    language: "tr",
+  },
+  {
+    slug: "printable-vehicle-maintenance-log",
+    language: "vi",
+  },
+  {
+    slug: "printable-vehicle-maintenance-log",
+    language: "zh-CN",
+  },
+  {
+    slug: "printable-vehicle-maintenance-log",
+    language: "zh-TW",
+  },
+  {
     slug: "printable-weekly-schedule",
     language: "ar",
   },

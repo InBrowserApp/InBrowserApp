@@ -1,0 +1,20 @@
+{
+  "paper": "Papierformat",
+  "letter": "US Letter",
+  "print": "Drucken oder PDF speichern",
+  "title": "Fahrzeug-Wartungsprotokoll",
+  "vehicle": "Fahrzeug",
+  "name": "Fahrzeug (optional)",
+  "hint": "Gib das Modell oder einen Spitznamen ein. Zum Ausfüllen von Hand lass das Feld leer.",
+  "long": "Verwende höchstens 32 Zeichen für das Fahrzeug.",
+  "unit": "Entfernungseinheit",
+  "km": "Kilometer",
+  "miles": "Meilen",
+  "date": "Datum",
+  "odometer": "Zählerstand",
+  "work": "Wartung, Reparaturen und Teile",
+  "shop": "Werkstatt oder Beleg",
+  "cost": "Kosten",
+  "due": "Nächster Termin",
+  "when": "Datum oder Stand"
+}

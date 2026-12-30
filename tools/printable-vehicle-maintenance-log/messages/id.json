@@ -1,0 +1,20 @@
+{
+  "paper": "Ukuran kertas",
+  "letter": "US Letter",
+  "print": "Cetak atau simpan PDF",
+  "title": "Catatan perawatan kendaraan",
+  "vehicle": "Kendaraan",
+  "name": "Kendaraan (opsional)",
+  "hint": "Masukkan model atau nama panggilan kendaraan. Kosongkan jika ingin menulis tangan.",
+  "long": "Gunakan maksimal 32 karakter untuk nama kendaraan.",
+  "unit": "Satuan jarak",
+  "km": "Kilometer",
+  "miles": "Mil",
+  "date": "Tanggal",
+  "odometer": "Odometer",
+  "work": "Servis, perbaikan, dan suku cadang",
+  "shop": "Bengkel atau nota",
+  "cost": "Biaya",
+  "due": "Servis berikutnya",
+  "when": "Tgl. atau odometer"
+}
