@@ -7623,6 +7623,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "transparent-image-trimmer",
   },
   {
+    category: "finance",
+    name: "Resebudgetkalkylator",
+    slug: "travel-budget-calculator",
+  },
+  {
     category: "math",
     name: "Beräkna höjdmeter på löpband",
     slug: "treadmill-elevation-gain-calculator",

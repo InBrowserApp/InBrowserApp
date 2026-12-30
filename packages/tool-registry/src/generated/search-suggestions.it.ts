@@ -7623,6 +7623,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "transparent-image-trimmer",
   },
   {
+    category: "finance",
+    name: "Calcolatore budget di viaggio",
+    slug: "travel-budget-calculator",
+  },
+  {
     category: "math",
     name: "Calcolatore del dislivello positivo sul tapis roulant",
     slug: "treadmill-elevation-gain-calculator",

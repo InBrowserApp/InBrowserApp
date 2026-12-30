@@ -198997,6 +198997,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "travel-budget-calculator",
+    category: "finance",
+    icon: "map",
+    tags: [
+      "travel budget calculator",
+      "trip cost calculator",
+      "vacation budget",
+      "holiday budget",
+      "trip expenses",
+      "daily travel costs",
+      "cost per person",
+      "group travel",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة ميزانية السفر",
+        description:
+          "قدّر تكلفة الرحلة لشخص واحد أو لمجموعة. أضف أسعار التذاكر والإقامة لكل ليلة والوجبات والأنشطة لمعرفة الإجمالي والتكلفة اليومية لكل مسافر والمتبقي من الميزانية.",
+      },
+      de: {
+        name: "Reisebudget berechnen",
+        description:
+          "Schätze Reisekosten für Einzelne oder Gruppen mit Fahrt, Unterkunft, Essen und Aktivitäten.",
+      },
+      en: {
+        name: "Travel Budget Calculator",
+        description:
+          "Estimate trip costs for one person or a group. Add fares, nightly lodging, meals and activities to see the total, daily cost per traveler and budget left.",
+      },
+      es: {
+        name: "Calculadora de presupuesto de viaje",
+        description:
+          "Estima los costos de un viaje individual o en grupo. Añade pasajes, alojamiento por noche, comidas y actividades para ver el total, costo diario por viajero y presupuesto restante.",
+      },
+      fr: {
+        name: "Calculateur de budget voyage",
+        description:
+          "Estimez les coûts d’un voyage seul ou en groupe. Ajoutez transport, hébergement par nuit, repas et activités pour voir le total, le coût quotidien par voyageur et le budget restant.",
+      },
+      he: {
+        name: "מחשבון תקציב לטיול",
+        description:
+          "העריכו את עלות הטיול ליחיד או לקבוצה. הזינו מחירי נסיעות, לינה ללילה, ארוחות ופעילויות כדי לראות את העלות הכוללת, העלות היומית לאדם ויתרת התקציב.",
+      },
+      hi: {
+        name: "यात्रा बजट कैलकुलेटर",
+        description:
+          "अकेले या समूह में यात्रा का खर्च निकालें। आने-जाने का किराया, प्रति रात ठहरने का खर्च, भोजन और गतिविधियों की लागत जोड़कर कुल खर्च, हर यात्री का रोज़ का खर्च और बचा बजट देखें।",
+      },
+      id: {
+        name: "Kalkulator Anggaran Perjalanan",
+        description:
+          "Perkirakan biaya perjalanan sendiri atau bersama rombongan. Masukkan ongkos, penginapan per malam, makan, dan aktivitas untuk melihat total biaya, biaya harian per orang, dan sisa anggaran.",
+      },
+      it: {
+        name: "Calcolatore budget di viaggio",
+        description:
+          "Stima i costi di un viaggio individuale o di gruppo. Aggiungi trasporti, alloggio per notte, pasti e attività per vedere totale, costo giornaliero per viaggiatore e budget residuo.",
+      },
+      ja: {
+        name: "旅行予算計算機",
+        description:
+          "個人やグループの旅行費用を見積もります。運賃、1泊当たりの宿泊費、食事、アクティビティから合計、1人1日当たりの費用、予算残額を確認できます。",
+      },
+      ko: {
+        name: "여행 예산 계산기",
+        description:
+          "개인 또는 그룹 여행 비용을 추정합니다. 교통비, 1박 숙박비, 식사와 활동 비용을 더해 총액, 여행자 1인당 하루 비용과 남은 예산을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Bajet Perjalanan",
+        description:
+          "Anggarkan kos perjalanan solo atau berkumpulan. Masukkan tambang, penginapan semalam, makanan dan aktiviti untuk melihat jumlah kos, kos harian seorang dan baki bajet.",
+      },
+      nl: {
+        name: "Reisbudget berekenen",
+        description:
+          "Schat reiskosten voor één persoon of een groep met vervoer, overnachtingen, eten en activiteiten.",
+      },
+      no: {
+        name: "Reisebudsjettkalkulator",
+        description:
+          "Anslå reisekostnader for én person eller en gruppe med transport, overnatting, mat og aktiviteter.",
+      },
+      pl: {
+        name: "Kalkulator budżetu podróży",
+        description:
+          "Oszacuj koszty podróży jednej osoby lub grupy, uwzględniając przejazdy, noclegi, posiłki i atrakcje.",
+      },
+      pt: {
+        name: "Calculadora de orçamento de viagem",
+        description:
+          "Estime os custos de uma viagem individual ou em grupo. Adicione passagens, hospedagem por noite, refeições e atividades para ver o total, custo diário por viajante e orçamento restante.",
+      },
+      ru: {
+        name: "Калькулятор бюджета поездки",
+        description:
+          "Оцените расходы одного человека или группы на дорогу, проживание, еду и развлечения.",
+      },
+      sv: {
+        name: "Resebudgetkalkylator",
+        description:
+          "Uppskatta resekostnader för en person eller grupp med resor, boende, mat och aktiviteter.",
+      },
+      th: {
+        name: "เครื่องคำนวณงบเดินทาง",
+        description:
+          "ประมาณค่าเดินทางสำหรับหนึ่งคนหรือกลุ่ม เพิ่มค่าโดยสาร ที่พักต่อคืน อาหาร และกิจกรรม เพื่อดูยอดรวม ค่าใช้จ่ายต่อคนต่อวัน และงบคงเหลือ",
+      },
+      tr: {
+        name: "Seyahat Bütçesi Hesaplayıcı",
+        description:
+          "Tek kişi veya grup için seyahat maliyetlerini tahmin edin. Ulaşım, gecelik konaklama, yemek ve etkinlikleri ekleyerek toplamı, gezgin başına günlük maliyeti ve kalan bütçeyi görün.",
+      },
+      vi: {
+        name: "Máy tính ngân sách du lịch",
+        description:
+          "Ước tính chi phí chuyến đi cho một người hoặc nhóm. Thêm vé, lưu trú mỗi đêm, bữa ăn và hoạt động để xem tổng, chi phí mỗi người mỗi ngày và ngân sách còn lại.",
+      },
+      "zh-CN": {
+        name: "旅行预算计算器",
+        description:
+          "估算个人或团体旅行费用。添加票价、每晚住宿、餐饮和活动，查看总额、每人每日费用及预算结余。",
+      },
+      "zh-TW": {
+        name: "旅遊預算計算機",
+        description:
+          "估算個人或團體旅費。加入票價、每晚住宿、餐飲和活動，查看總額、每人每日費用及預算結餘。",
+      },
+    },
+  },
+  {
     slug: "treadmill-elevation-gain-calculator",
     category: "math",
     secondaryCategories: ["games"],

@@ -7623,6 +7623,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "transparent-image-trimmer",
   },
   {
+    category: "finance",
+    name: "여행 예산 계산기",
+    slug: "travel-budget-calculator",
+  },
+  {
     category: "math",
     name: "러닝머신 누적 상승 고도 계산기",
     slug: "treadmill-elevation-gain-calculator",

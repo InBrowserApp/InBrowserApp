@@ -7623,6 +7623,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "transparent-image-trimmer",
   },
   {
+    category: "finance",
+    name: "Kalkulator Bajet Perjalanan",
+    slug: "travel-budget-calculator",
+  },
+  {
     category: "math",
     name: "Kalkulator Kenaikan Altitud Treadmill",
     slug: "treadmill-elevation-gain-calculator",
