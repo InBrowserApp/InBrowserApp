@@ -1,0 +1,38 @@
+import { cleanup, render, fireEvent, screen } from "@testing-library/react"
+import { afterEach, expect, it, vi } from "vitest"
+import Client from "./client"
+import m from "./messages/en.json"
+afterEach(() => {
+  cleanup()
+  vi.unstubAllGlobals()
+})
+const press = (name: string) =>
+  fireEvent.click(screen.getByRole("button", { name }))
+const edit = (label: string, value: string) =>
+  fireEvent.change(screen.getByLabelText(label), { target: { value } })
+it("updates the monthly increase, removes stale totals and restores focus on reset", () => {
+  render(<Client lang="en" messages={m} />)
+  screen.getByText(m.empty)
+  press(m.example)
+  screen.getByText("346.32")
+  edit(m.only, "360")
+  expect(screen.getByRole("alert").textContent).toBe(m.onlyError)
+  expect(screen.queryByText("346.32")).toBeNull()
+  edit(m.only, "60")
+  edit(m.amount, "3600")
+  edit(m.rate, "0")
+  expect(screen.getAllByText("12.00")).toHaveLength(2)
+  press(m.clear)
+  expect(document.activeElement).toBe(screen.getByLabelText(m.amount))
+})
+it("copies both periods and isolates amounts in RTL", () => {
+  const writeText = vi.fn().mockResolvedValue(undefined)
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<Client lang="he" messages={m} />)
+  press(m.example)
+  press(m.copy)
+  for (const value of ["360", "60", "346.32"])
+    expect(writeText).toHaveBeenCalledWith(
+      expect.stringContaining("\u2068" + value + "\u2069")
+    )
+})

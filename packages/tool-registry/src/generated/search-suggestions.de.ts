@@ -3718,6 +3718,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "interest-coverage-ratio-calculator",
   },
   {
+    category: "finance",
+    name: "Rechner für Darlehen mit tilgungsfreier Zeit",
+    slug: "interest-only-loan-calculator",
+  },
+  {
     category: "pdf",
     name: "PDF-Seiten abwechselnd zusammenfügen",
     slug: "interleave-pdf-pages",

@@ -68358,6 +68358,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "interest-only-loan-calculator",
+    language: "ar",
+  },
+  {
+    slug: "interest-only-loan-calculator",
+    language: "de",
+  },
+  {
+    slug: "interest-only-loan-calculator",
+    language: "en",
+  },
+  {
+    slug: "interest-only-loan-calculator",
+    language: "es",
+  },
+  {
+    slug: "interest-only-loan-calculator",
+    language: "fr",
+  },
+  {
+    slug: "interest-only-loan-calculator",
+    language: "he",
+  },
+  {
+    slug: "interest-only-loan-calculator",
+    language: "hi",
+  },
+  {
+    slug: "interest-only-loan-calculator",
+    language: "id",
+  },
+  {
+    slug: "interest-only-loan-calculator",
+    language: "it",
+  },
+  {
+    slug: "interest-only-loan-calculator",
+    language: "ja",
+  },
+  {
+    slug: "interest-only-loan-calculator",
+    language: "ko",
+  },
+  {
+    slug: "interest-only-loan-calculator",
+    language: "ms",
+  },
+  {
+    slug: "interest-only-loan-calculator",
+    language: "nl",
+  },
+  {
+    slug: "interest-only-loan-calculator",
+    language: "no",
+  },
+  {
+    slug: "interest-only-loan-calculator",
+    language: "pl",
+  },
+  {
+    slug: "interest-only-loan-calculator",
+    language: "pt",
+  },
+  {
+    slug: "interest-only-loan-calculator",
+    language: "ru",
+  },
+  {
+    slug: "interest-only-loan-calculator",
+    language: "sv",
+  },
+  {
+    slug: "interest-only-loan-calculator",
+    language: "th",
+  },
+  {
+    slug: "interest-only-loan-calculator",
+    language: "tr",
+  },
+  {
+    slug: "interest-only-loan-calculator",
+    language: "vi",
+  },
+  {
+    slug: "interest-only-loan-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "interest-only-loan-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "interleave-pdf-pages",
     language: "ar",
   },

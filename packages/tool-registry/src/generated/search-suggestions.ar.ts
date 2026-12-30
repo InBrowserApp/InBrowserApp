@@ -3718,6 +3718,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "interest-coverage-ratio-calculator",
   },
   {
+    category: "finance",
+    name: "حاسبة القرض بفترة سداد الفائدة فقط",
+    slug: "interest-only-loan-calculator",
+  },
+  {
     category: "pdf",
     name: "دمج صفحات PDF بالتناوب",
     slug: "interleave-pdf-pages",

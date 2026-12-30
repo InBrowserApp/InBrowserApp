@@ -3718,6 +3718,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "interest-coverage-ratio-calculator",
   },
   {
+    category: "finance",
+    name: "Kalkulator Pinjaman Faedah Sahaja",
+    slug: "interest-only-loan-calculator",
+  },
+  {
     category: "pdf",
     name: "Selang-selikan Halaman PDF",
     slug: "interleave-pdf-pages",
