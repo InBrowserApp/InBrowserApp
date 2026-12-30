@@ -1189,6 +1189,7 @@
     "@tool/printable-reading-log": "workspace:*",
     "@tool/printable-tape-measure": "workspace:*",
     "@tool/printable-weekly-schedule": "workspace:*",
+    "@tool/printable-weekly-timesheet": "workspace:*",
     "@tool/printable-yearly-calendar": "workspace:*",
     "@tool/printer-test-page-generator": "workspace:*",
     "@tool/probability-distribution-calculator": "workspace:*",
