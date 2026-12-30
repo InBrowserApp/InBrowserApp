@@ -5879,6 +5879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Pelacak Tagihan Siap Cetak",
+    slug: "printable-bill-tracker",
+  },
+  {
+    category: "document",
     name: "Tabel pemantauan tekanan darah siap cetak",
     slug: "printable-blood-pressure-log",
   },

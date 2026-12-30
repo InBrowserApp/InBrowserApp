@@ -5879,6 +5879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Jahresübersicht für Rechnungen",
+    slug: "printable-bill-tracker",
+  },
+  {
+    category: "document",
     name: "Blutdrucktagebuch zum Ausdrucken",
     slug: "printable-blood-pressure-log",
   },

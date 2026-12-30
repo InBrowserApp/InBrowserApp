@@ -5879,6 +5879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Printable Bill Tracker",
+    slug: "printable-bill-tracker",
+  },
+  {
+    category: "document",
     name: "Printable Blood Pressure Log",
     slug: "printable-blood-pressure-log",
   },

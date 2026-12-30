@@ -1,0 +1,18 @@
+{
+  "paper": "Papierformat",
+  "letter": "US Letter",
+  "print": "Drucken oder PDF speichern",
+  "title": "Jahresübersicht Rechnungen",
+  "year": "Jahr",
+  "names": "Rechnungen (optional)",
+  "hint": "Eine Rechnung pro Zeile, höchstens 12. Leer lassen für handschriftliche Einträge.",
+  "example": "Beispiel laden",
+  "clear": "Liste leeren",
+  "sample": "Miete\nStrom\nInternet\nAutoversicherung",
+  "long": "Verwende höchstens 24 Zeichen pro Rechnungsname.",
+  "many": "Gib höchstens 12 Rechnungen pro Blatt ein.",
+  "bill": "Rechnung",
+  "day": "Fällig am",
+  "amount": "Betrag",
+  "legend": "Hake auf Papier jeden bezahlten Monat ab. Setze einen Strich, wenn nichts fällig ist."
+}

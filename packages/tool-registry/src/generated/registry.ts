@@ -158409,6 +158409,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "printable-bill-tracker",
+    category: "document",
+    secondaryCategories: ["finance", "pdf"],
+    icon: "receipt-text",
+    tags: [
+      "printable bill tracker",
+      "bill payment checklist",
+      "monthly bills",
+      "yearly bill organizer",
+      "recurring payments",
+      "due dates",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "جدول متابعة سداد الفواتير للطباعة",
+        description:
+          "تابع سداد الفواتير المتكررة طوال العام في صفحة واحدة. أضف أسماء الفواتير أو اطبع جدولًا شهريًا فارغًا بخانات لأيام الاستحقاق والمبالغ على ورق A4 أو US Letter.",
+      },
+      de: {
+        name: "Jahresübersicht für Rechnungen",
+        description:
+          "Behalte wiederkehrende Rechnungen auf einer Seite im Blick. Drucke eine Zahlungsliste mit Fälligkeit und Beträgen auf A4 oder US Letter.",
+      },
+      en: {
+        name: "Printable Bill Tracker",
+        description:
+          "Track recurring bills for a full year on one page. Add bill names or print a blank monthly payment checklist with due days and amounts on A4 or US Letter.",
+      },
+      es: {
+        name: "Control de facturas imprimible",
+        description:
+          "Controla facturas recurrentes de todo un año en una página. Añade nombres o imprime una lista mensual en blanco con vencimientos e importes en A4 o Carta EE. UU.",
+      },
+      fr: {
+        name: "Suivi des factures à imprimer",
+        description:
+          "Suivez les factures récurrentes sur une année en une page. Ajoutez leurs noms ou imprimez une liste mensuelle vierge avec échéances et montants sur A4 ou Lettre US.",
+      },
+      he: {
+        name: "טבלת מעקב אחר תשלום חשבונות להדפסה",
+        description:
+          "עקבו אחר חשבונות קבועים במשך שנה שלמה בדף אחד. הוסיפו שמות חשבונות או הדפיסו טבלת תשלומים חודשית ריקה עם מקום לימי התשלום ולסכומים בגודל A4 או US Letter.",
+      },
+      hi: {
+        name: "प्रिंट करने योग्य बिल ट्रैकर",
+        description:
+          "पूरे साल के नियमित बिलों का हिसाब एक पेज पर रखें। बिलों के नाम भरें या A4 या US Letter पर खाली मासिक भुगतान चेकलिस्ट प्रिंट करें, जिसमें देय तारीख और रकम लिखने की जगह है।",
+      },
+      id: {
+        name: "Pelacak Tagihan Siap Cetak",
+        description:
+          "Pantau tagihan rutin selama setahun dalam satu halaman. Isi nama tagihan atau cetak daftar periksa pembayaran bulanan kosong dengan kolom tanggal jatuh tempo dan jumlah pada kertas A4 atau US Letter.",
+      },
+      it: {
+        name: "Registro delle spese ricorrenti da stampare",
+        description:
+          "Tieni traccia delle spese ricorrenti per un anno su una pagina. Aggiungi i nomi o stampa una lista mensile vuota con scadenze e importi su A4 o Letter USA.",
+      },
+      ja: {
+        name: "印刷用支払い記録表",
+        description:
+          "定期的な支払いを1枚で1年分管理。項目名を入力するか空白の月別チェック表を印刷し、支払日と金額を記録できます。A4とUSレターに対応。",
+      },
+      ko: {
+        name: "인쇄용 청구서 기록표",
+        description:
+          "한 장에서 연간 정기 청구서를 관리하세요. 청구서 이름을 추가하거나 빈 월별 납부 확인표를 인쇄해 납부일과 금액을 기록합니다. A4와 US 레터를 지원합니다.",
+      },
+      ms: {
+        name: "Penjejak Bil untuk Dicetak",
+        description:
+          "Pantau bil berkala sepanjang tahun pada satu halaman. Masukkan nama bil atau cetak senarai semak bayaran bulanan yang kosong dengan ruang untuk tarikh akhir dan amaun pada kertas A4 atau US Letter.",
+      },
+      nl: {
+        name: "Jaaroverzicht rekeningen afdrukken",
+        description:
+          "Houd terugkerende rekeningen op één pagina bij met vervaldagen en bedragen op A4 of US Letter.",
+      },
+      no: {
+        name: "Årlig regningsoversikt til utskrift",
+        description:
+          "Hold oversikt over faste regninger på én side med forfallsdager og beløp på A4 eller US Letter.",
+      },
+      pl: {
+        name: "Roczna lista rachunków do druku",
+        description:
+          "Śledź stałe rachunki na jednej stronie z terminami i kwotami na A4 lub US Letter.",
+      },
+      pt: {
+        name: "Controle de contas para imprimir",
+        description:
+          "Acompanhe contas recorrentes de um ano em uma página. Adicione nomes ou imprima uma lista mensal em branco com vencimentos e valores em A4 ou Carta EUA.",
+      },
+      ru: {
+        name: "Годовой список счетов для печати",
+        description:
+          "Отслеживайте регулярные счета на одной странице с днями оплаты и суммами на A4 или US Letter.",
+      },
+      sv: {
+        name: "Årsöversikt över räkningar för utskrift",
+        description:
+          "Håll koll på återkommande räkningar på en sida med förfallodagar och belopp på A4 eller US Letter.",
+      },
+      th: {
+        name: "แบบติดตามบิลสำหรับพิมพ์",
+        description:
+          "ติดตามบิลประจำตลอดปีในหน้าเดียว เพิ่มชื่อบิลหรือพิมพ์รายการตรวจการชำระรายเดือนเปล่าพร้อมวันครบกำหนดและจำนวนเงินบน A4 หรือ US Letter",
+      },
+      tr: {
+        name: "Yazdırılabilir Fatura Takip Çizelgesi",
+        description:
+          "Düzenli faturaları bir yıl boyunca tek sayfada takip edin. Fatura adları ekleyin veya son ödeme günleri ve tutarları içeren boş aylık listeyi A4 ya da ABD Letter olarak yazdırın.",
+      },
+      vi: {
+        name: "Bảng theo dõi hóa đơn có thể in",
+        description:
+          "Theo dõi hóa đơn định kỳ cả năm trên một trang. Thêm tên hóa đơn hoặc in bảng kiểm thanh toán hàng tháng trống với ngày đến hạn và số tiền trên A4 hay US Letter.",
+      },
+      "zh-CN": {
+        name: "可打印账单记录表",
+        description:
+          "在一页上跟踪全年定期账单。添加账单名称，或打印空白月度付款清单，记录到期日和金额，支持 A4 或美式 Letter。",
+      },
+      "zh-TW": {
+        name: "可列印帳單紀錄表",
+        description:
+          "在一頁上追蹤全年定期帳單。加入帳單名稱，或列印空白每月付款清單，記錄到期日和金額，支援 A4 或美式 Letter。",
+      },
+    },
+    relatedTools: [
+      "monthly-budget-calculator",
+      "printable-expense-tracker",
+      "payday-calendar-generator",
+      "printable-yearly-calendar",
+    ],
+  },
+  {
     slug: "printable-blood-pressure-log",
     category: "document",
     secondaryCategories: ["pdf"],
@@ -385058,6 +385196,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "printable-protractor",
       "printable-circle-templates",
       "dynamic-geometry",
+    ],
+  },
+  "printable-bill-tracker": {
+    slug: "printable-bill-tracker",
+    category: "document",
+    secondaryCategories: ["finance", "pdf"],
+    icon: "receipt-text",
+    tags: [
+      "printable bill tracker",
+      "bill payment checklist",
+      "monthly bills",
+      "yearly bill organizer",
+      "recurring payments",
+      "due dates",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "جدول متابعة سداد الفواتير للطباعة",
+        description:
+          "تابع سداد الفواتير المتكررة طوال العام في صفحة واحدة. أضف أسماء الفواتير أو اطبع جدولًا شهريًا فارغًا بخانات لأيام الاستحقاق والمبالغ على ورق A4 أو US Letter.",
+      },
+      de: {
+        name: "Jahresübersicht für Rechnungen",
+        description:
+          "Behalte wiederkehrende Rechnungen auf einer Seite im Blick. Drucke eine Zahlungsliste mit Fälligkeit und Beträgen auf A4 oder US Letter.",
+      },
+      en: {
+        name: "Printable Bill Tracker",
+        description:
+          "Track recurring bills for a full year on one page. Add bill names or print a blank monthly payment checklist with due days and amounts on A4 or US Letter.",
+      },
+      es: {
+        name: "Control de facturas imprimible",
+        description:
+          "Controla facturas recurrentes de todo un año en una página. Añade nombres o imprime una lista mensual en blanco con vencimientos e importes en A4 o Carta EE. UU.",
+      },
+      fr: {
+        name: "Suivi des factures à imprimer",
+        description:
+          "Suivez les factures récurrentes sur une année en une page. Ajoutez leurs noms ou imprimez une liste mensuelle vierge avec échéances et montants sur A4 ou Lettre US.",
+      },
+      he: {
+        name: "טבלת מעקב אחר תשלום חשבונות להדפסה",
+        description:
+          "עקבו אחר חשבונות קבועים במשך שנה שלמה בדף אחד. הוסיפו שמות חשבונות או הדפיסו טבלת תשלומים חודשית ריקה עם מקום לימי התשלום ולסכומים בגודל A4 או US Letter.",
+      },
+      hi: {
+        name: "प्रिंट करने योग्य बिल ट्रैकर",
+        description:
+          "पूरे साल के नियमित बिलों का हिसाब एक पेज पर रखें। बिलों के नाम भरें या A4 या US Letter पर खाली मासिक भुगतान चेकलिस्ट प्रिंट करें, जिसमें देय तारीख और रकम लिखने की जगह है।",
+      },
+      id: {
+        name: "Pelacak Tagihan Siap Cetak",
+        description:
+          "Pantau tagihan rutin selama setahun dalam satu halaman. Isi nama tagihan atau cetak daftar periksa pembayaran bulanan kosong dengan kolom tanggal jatuh tempo dan jumlah pada kertas A4 atau US Letter.",
+      },
+      it: {
+        name: "Registro delle spese ricorrenti da stampare",
+        description:
+          "Tieni traccia delle spese ricorrenti per un anno su una pagina. Aggiungi i nomi o stampa una lista mensile vuota con scadenze e importi su A4 o Letter USA.",
+      },
+      ja: {
+        name: "印刷用支払い記録表",
+        description:
+          "定期的な支払いを1枚で1年分管理。項目名を入力するか空白の月別チェック表を印刷し、支払日と金額を記録できます。A4とUSレターに対応。",
+      },
+      ko: {
+        name: "인쇄용 청구서 기록표",
+        description:
+          "한 장에서 연간 정기 청구서를 관리하세요. 청구서 이름을 추가하거나 빈 월별 납부 확인표를 인쇄해 납부일과 금액을 기록합니다. A4와 US 레터를 지원합니다.",
+      },
+      ms: {
+        name: "Penjejak Bil untuk Dicetak",
+        description:
+          "Pantau bil berkala sepanjang tahun pada satu halaman. Masukkan nama bil atau cetak senarai semak bayaran bulanan yang kosong dengan ruang untuk tarikh akhir dan amaun pada kertas A4 atau US Letter.",
+      },
+      nl: {
+        name: "Jaaroverzicht rekeningen afdrukken",
+        description:
+          "Houd terugkerende rekeningen op één pagina bij met vervaldagen en bedragen op A4 of US Letter.",
+      },
+      no: {
+        name: "Årlig regningsoversikt til utskrift",
+        description:
+          "Hold oversikt over faste regninger på én side med forfallsdager og beløp på A4 eller US Letter.",
+      },
+      pl: {
+        name: "Roczna lista rachunków do druku",
+        description:
+          "Śledź stałe rachunki na jednej stronie z terminami i kwotami na A4 lub US Letter.",
+      },
+      pt: {
+        name: "Controle de contas para imprimir",
+        description:
+          "Acompanhe contas recorrentes de um ano em uma página. Adicione nomes ou imprima uma lista mensal em branco com vencimentos e valores em A4 ou Carta EUA.",
+      },
+      ru: {
+        name: "Годовой список счетов для печати",
+        description:
+          "Отслеживайте регулярные счета на одной странице с днями оплаты и суммами на A4 или US Letter.",
+      },
+      sv: {
+        name: "Årsöversikt över räkningar för utskrift",
+        description:
+          "Håll koll på återkommande räkningar på en sida med förfallodagar och belopp på A4 eller US Letter.",
+      },
+      th: {
+        name: "แบบติดตามบิลสำหรับพิมพ์",
+        description:
+          "ติดตามบิลประจำตลอดปีในหน้าเดียว เพิ่มชื่อบิลหรือพิมพ์รายการตรวจการชำระรายเดือนเปล่าพร้อมวันครบกำหนดและจำนวนเงินบน A4 หรือ US Letter",
+      },
+      tr: {
+        name: "Yazdırılabilir Fatura Takip Çizelgesi",
+        description:
+          "Düzenli faturaları bir yıl boyunca tek sayfada takip edin. Fatura adları ekleyin veya son ödeme günleri ve tutarları içeren boş aylık listeyi A4 ya da ABD Letter olarak yazdırın.",
+      },
+      vi: {
+        name: "Bảng theo dõi hóa đơn có thể in",
+        description:
+          "Theo dõi hóa đơn định kỳ cả năm trên một trang. Thêm tên hóa đơn hoặc in bảng kiểm thanh toán hàng tháng trống với ngày đến hạn và số tiền trên A4 hay US Letter.",
+      },
+      "zh-CN": {
+        name: "可打印账单记录表",
+        description:
+          "在一页上跟踪全年定期账单。添加账单名称，或打印空白月度付款清单，记录到期日和金额，支持 A4 或美式 Letter。",
+      },
+      "zh-TW": {
+        name: "可列印帳單紀錄表",
+        description:
+          "在一頁上追蹤全年定期帳單。加入帳單名稱，或列印空白每月付款清單，記錄到期日和金額，支援 A4 或美式 Letter。",
+      },
+    },
+    relatedTools: [
+      "monthly-budget-calculator",
+      "printable-expense-tracker",
+      "payday-calendar-generator",
+      "printable-yearly-calendar",
     ],
   },
   "printable-blood-pressure-log": {

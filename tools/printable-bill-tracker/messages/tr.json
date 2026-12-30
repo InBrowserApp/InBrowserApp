@@ -1,0 +1,18 @@
+{
+  "paper": "Kağıt boyutu",
+  "letter": "ABD Letter",
+  "print": "Yazdır veya PDF olarak kaydet",
+  "title": "Yıllık fatura takip çizelgesi",
+  "year": "Yıl",
+  "names": "Faturalar (isteğe bağlı)",
+  "hint": "Her satıra bir fatura, en fazla 12. Elle yazmak için boş bırakın.",
+  "example": "Örneği yükle",
+  "clear": "Listeyi temizle",
+  "sample": "Kira\nElektrik\nİnternet\nAraç sigortası",
+  "long": "Her fatura adı en fazla 24 karakter olmalıdır.",
+  "many": "Sayfa başına en fazla 12 fatura girin.",
+  "bill": "Fatura",
+  "day": "Son ödeme günü",
+  "amount": "Tutar",
+  "legend": "Kağıtta, ödeme yapıldıktan sonra ayı işaretleyin. Ödeme yoksa çizgi kullanın."
+}

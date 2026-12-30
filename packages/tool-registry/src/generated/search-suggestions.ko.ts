@@ -5879,6 +5879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "인쇄용 청구서 기록표",
+    slug: "printable-bill-tracker",
+  },
+  {
+    category: "document",
     name: "인쇄용 혈압 기록표",
     slug: "printable-blood-pressure-log",
   },

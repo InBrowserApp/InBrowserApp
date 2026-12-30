@@ -5879,6 +5879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "טבלת מעקב אחר תשלום חשבונות להדפסה",
+    slug: "printable-bill-tracker",
+  },
+  {
+    category: "document",
     name: "טבלת מעקב לחץ דם להדפסה",
     slug: "printable-blood-pressure-log",
   },

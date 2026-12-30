@@ -108102,6 +108102,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "printable-bill-tracker",
+    language: "ar",
+  },
+  {
+    slug: "printable-bill-tracker",
+    language: "de",
+  },
+  {
+    slug: "printable-bill-tracker",
+    language: "en",
+  },
+  {
+    slug: "printable-bill-tracker",
+    language: "es",
+  },
+  {
+    slug: "printable-bill-tracker",
+    language: "fr",
+  },
+  {
+    slug: "printable-bill-tracker",
+    language: "he",
+  },
+  {
+    slug: "printable-bill-tracker",
+    language: "hi",
+  },
+  {
+    slug: "printable-bill-tracker",
+    language: "id",
+  },
+  {
+    slug: "printable-bill-tracker",
+    language: "it",
+  },
+  {
+    slug: "printable-bill-tracker",
+    language: "ja",
+  },
+  {
+    slug: "printable-bill-tracker",
+    language: "ko",
+  },
+  {
+    slug: "printable-bill-tracker",
+    language: "ms",
+  },
+  {
+    slug: "printable-bill-tracker",
+    language: "nl",
+  },
+  {
+    slug: "printable-bill-tracker",
+    language: "no",
+  },
+  {
+    slug: "printable-bill-tracker",
+    language: "pl",
+  },
+  {
+    slug: "printable-bill-tracker",
+    language: "pt",
+  },
+  {
+    slug: "printable-bill-tracker",
+    language: "ru",
+  },
+  {
+    slug: "printable-bill-tracker",
+    language: "sv",
+  },
+  {
+    slug: "printable-bill-tracker",
+    language: "th",
+  },
+  {
+    slug: "printable-bill-tracker",
+    language: "tr",
+  },
+  {
+    slug: "printable-bill-tracker",
+    language: "vi",
+  },
+  {
+    slug: "printable-bill-tracker",
+    language: "zh-CN",
+  },
+  {
+    slug: "printable-bill-tracker",
+    language: "zh-TW",
+  },
+  {
     slug: "printable-blood-pressure-log",
     language: "ar",
   },

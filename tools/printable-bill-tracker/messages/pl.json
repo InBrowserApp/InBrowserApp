@@ -1,0 +1,18 @@
+{
+  "paper": "Rozmiar papieru",
+  "letter": "US Letter",
+  "print": "Drukuj lub zapisz PDF",
+  "title": "Roczna lista rachunków",
+  "year": "Rok",
+  "names": "Rachunki (opcjonalnie)",
+  "hint": "Jeden rachunek w wierszu, do 12. Zostaw puste do wpisania ręcznie.",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść listę",
+  "sample": "Czynsz\nPrąd\nInternet\nUbezpieczenie auta",
+  "long": "Użyj do 24 znaków na nazwę rachunku.",
+  "many": "Wpisz do 12 rachunków na arkusz.",
+  "bill": "Rachunek",
+  "day": "Dzień płatności",
+  "amount": "Kwota",
+  "legend": "Na papierze zaznaczaj każdy opłacony miesiąc. Wstaw kreskę, gdy płatność nie przypada."
+}

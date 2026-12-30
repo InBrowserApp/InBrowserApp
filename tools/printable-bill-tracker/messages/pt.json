@@ -1,0 +1,18 @@
+{
+  "paper": "Tamanho do papel",
+  "letter": "Carta EUA",
+  "print": "Imprimir ou salvar como PDF",
+  "title": "Controle anual de contas",
+  "year": "Ano",
+  "names": "Contas (opcional)",
+  "hint": "Uma conta por linha, até 12. Deixe em branco para escrever à mão.",
+  "example": "Carregar exemplo",
+  "clear": "Limpar lista",
+  "sample": "Aluguel\nEnergia elétrica\nInternet\nSeguro do carro",
+  "long": "Use até 24 caracteres por conta.",
+  "many": "Insira até 12 contas por folha.",
+  "bill": "Conta",
+  "day": "Dia do vencimento",
+  "amount": "Valor",
+  "legend": "No papel, marque cada mês após pagar. Use um traço quando não houver pagamento."
+}

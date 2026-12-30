@@ -1,0 +1,18 @@
+{
+  "paper": "Khổ giấy",
+  "letter": "US Letter",
+  "print": "In hoặc lưu dưới dạng PDF",
+  "title": "Bảng theo dõi hóa đơn năm",
+  "year": "Năm",
+  "names": "Hóa đơn (không bắt buộc)",
+  "hint": "Mỗi dòng một hóa đơn, tối đa 12. Để trống để viết tay.",
+  "example": "Tải ví dụ",
+  "clear": "Xóa danh sách",
+  "sample": "Tiền thuê\nTiền điện\nInternet\nBảo hiểm xe",
+  "long": "Tên mỗi hóa đơn tối đa 24 ký tự.",
+  "many": "Nhập tối đa 12 hóa đơn mỗi tờ.",
+  "bill": "Hóa đơn",
+  "day": "Ngày đến hạn",
+  "amount": "Số tiền",
+  "legend": "Đánh dấu tháng đã thanh toán trên giấy. Dùng dấu gạch khi không đến hạn thanh toán."
+}

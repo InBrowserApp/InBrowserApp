@@ -1,0 +1,138 @@
+.bill-tracker-print {
+  display: none;
+}
+.bill-tracker-sheet h2 {
+  font-weight: 600;
+  font-size: 1.5em;
+}
+.bill-tracker-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.4em;
+}
+.bill-tracker-year {
+  display: flex;
+  gap: 0.6em;
+}
+.bill-tracker-year::after {
+  content: "";
+  width: 6em;
+  border-bottom: 1px solid currentColor;
+}
+.bill-tracker-sheet p {
+  margin-block: 0.6em 1em;
+}
+.bill-tracker-sheet table {
+  border-collapse: collapse;
+  width: 100%;
+  table-layout: fixed;
+  text-align: center;
+  line-height: 1.22;
+}
+.bill-tracker-sheet thead th:first-child {
+  width: 24%;
+}
+.bill-tracker-sheet thead th:nth-child(2) {
+  width: 9%;
+}
+.bill-tracker-sheet thead th:nth-child(3) {
+  width: 11%;
+}
+.bill-tracker-sheet :is(th, td) {
+  border: 1px solid var(--border);
+}
+.bill-tracker-sheet th {
+  padding: 0.5em 0.15em;
+  background: var(--muted);
+  font-weight: 600;
+}
+.bill-tracker-sheet td {
+  height: 2.8em;
+}
+.bill-tracker-sheet tbody th {
+  font-weight: 400;
+  background: var(--background);
+  text-align: start;
+  padding-inline: 0.6em;
+}
+@media screen {
+  .bill-tracker-preview {
+    min-width: 0;
+    border-radius: 0.75rem;
+    border: 1px solid var(--border);
+    padding: clamp(12px, 2vw, 24px);
+    font-size: clamp(12px, 1.4vw, 15px);
+  }
+  .bill-tracker-scroll {
+    overflow-x: auto;
+  }
+  .bill-tracker-scroll table {
+    min-width: 960px;
+  }
+
+  @media (max-width: 639px) {
+    .bill-tracker-scroll table {
+      min-width: 810px;
+    }
+    .bill-tracker-scroll thead th:first-child {
+      width: 13%;
+    }
+    .bill-tracker-scroll thead th:nth-child(2) {
+      width: 10%;
+    }
+  }
+  .bill-tracker-preview thead th:nth-child(n + 4) {
+    padding-inline: 0;
+    font-size: 12px;
+  }
+  .bill-tracker-sheet tr th:first-child {
+    position: sticky;
+    inset-inline-start: 0;
+    box-shadow: inset 0 0 0 0.5px var(--border);
+  }
+}
+@media print {
+  @page bill-tracker-a4 {
+    size: A4 landscape;
+    margin: 12mm;
+  }
+  @page bill-tracker-letter {
+    size: letter landscape;
+    margin: 12mm;
+  }
+  body:has(> .bill-tracker-print) {
+    display: block !important;
+    margin: 0 !important;
+    background: white !important;
+  }
+  body:has(> .bill-tracker-print) > :not(.bill-tracker-print) {
+    display: none !important;
+  }
+  .bill-tracker-print {
+    display: block;
+    page: bill-tracker-a4;
+    color: #111;
+    background: white;
+    --border: #777;
+    --muted: white;
+    --background: white;
+    font-size: 9pt;
+    padding: 1mm;
+    overflow-wrap: anywhere;
+  }
+  .bill-tracker-print[data-size="Letter"] {
+    page: bill-tracker-letter;
+  }
+  .bill-tracker-print td {
+    height: 11mm;
+  }
+  .bill-tracker-print th {
+    font-size: 8.5pt;
+  }
+  .bill-tracker-print thead th:nth-child(n + 4) {
+    padding-inline: 0;
+    font-size: 8pt;
+  }
+}

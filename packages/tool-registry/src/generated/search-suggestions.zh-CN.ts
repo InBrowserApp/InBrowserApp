@@ -5879,6 +5879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "可打印账单记录表",
+    slug: "printable-bill-tracker",
+  },
+  {
+    category: "document",
     name: "可打印的家庭血压记录表",
     slug: "printable-blood-pressure-log",
   },

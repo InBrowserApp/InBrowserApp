@@ -5879,6 +5879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Jaaroverzicht rekeningen afdrukken",
+    slug: "printable-bill-tracker",
+  },
+  {
+    category: "document",
     name: "Bloeddrukdagboek om af te drukken",
     slug: "printable-blood-pressure-log",
   },

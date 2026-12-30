@@ -1,0 +1,18 @@
+{
+  "paper": "Format du papier",
+  "letter": "Lettre US",
+  "print": "Imprimer ou enregistrer en PDF",
+  "title": "Suivi annuel des factures",
+  "year": "Année",
+  "names": "Factures (facultatif)",
+  "hint": "Une facture par ligne, 12 maximum. Laissez vide pour écrire à la main.",
+  "example": "Charger un exemple",
+  "clear": "Effacer la liste",
+  "sample": "Loyer\nÉlectricité\nInternet\nAssurance auto",
+  "long": "Utilisez 24 caractères maximum par facture.",
+  "many": "Saisissez 12 factures maximum par feuille.",
+  "bill": "Facture",
+  "day": "Jour d’échéance",
+  "amount": "Montant",
+  "legend": "Sur papier, cochez chaque mois une fois payé. Mettez un tiret si aucun paiement n’est dû."
+}

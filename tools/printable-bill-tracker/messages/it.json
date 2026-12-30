@@ -1,0 +1,18 @@
+{
+  "paper": "Formato carta",
+  "letter": "Letter USA",
+  "print": "Stampa o salva come PDF",
+  "title": "Registro annuale delle spese",
+  "year": "Anno",
+  "names": "Spese (facoltativo)",
+  "hint": "Una spesa per riga, massimo 12. Lascia vuoto per scrivere a mano.",
+  "example": "Carica esempio",
+  "clear": "Cancella elenco",
+  "sample": "Affitto\nElettricità\nInternet\nAssicurazione auto",
+  "long": "Usa al massimo 24 caratteri per nome.",
+  "many": "Inserisci fino a 12 spese per foglio.",
+  "bill": "Spesa",
+  "day": "Giorno di scadenza",
+  "amount": "Importo",
+  "legend": "Sulla carta, segna ogni mese dopo il pagamento. Usa un trattino se non è dovuto alcun pagamento."
+}

@@ -1,0 +1,18 @@
+{
+  "paper": "Tamaño de papel",
+  "letter": "Carta EE. UU.",
+  "print": "Imprimir o guardar en PDF",
+  "title": "Control anual de facturas",
+  "year": "Año",
+  "names": "Facturas (opcional)",
+  "hint": "Una factura por línea, hasta 12. Deja en blanco para escribir a mano.",
+  "example": "Cargar ejemplo",
+  "clear": "Borrar lista",
+  "sample": "Alquiler\nElectricidad\nInternet\nSeguro del coche",
+  "long": "Usa hasta 24 caracteres por factura.",
+  "many": "Introduce hasta 12 facturas por hoja.",
+  "bill": "Factura",
+  "day": "Día de vencimiento",
+  "amount": "Importe",
+  "legend": "En papel, marca cada mes una vez pagado. Usa un guion cuando no haya pago."
+}

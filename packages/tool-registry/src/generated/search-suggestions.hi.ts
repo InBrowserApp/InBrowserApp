@@ -5879,6 +5879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "प्रिंट करने योग्य बिल ट्रैकर",
+    slug: "printable-bill-tracker",
+  },
+  {
+    category: "document",
     name: "प्रिंट करने योग्य ब्लड प्रेशर चार्ट",
     slug: "printable-blood-pressure-log",
   },
