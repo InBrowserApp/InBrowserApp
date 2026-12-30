@@ -44,12 +44,19 @@ export default function GravitationalForceCalculator({
     const scientific = power < -4 || power >= 8
     const coefficient = scientific ? value.div("1e" + power) : value
     const number = format.format(coefficient.toNumber())
+    const suffix = k === "force" ? " N" : " m/s²"
     return {
       k,
-      text:
-        number +
-        (scientific ? " × 10^" + power : "") +
-        (k === "force" ? " N" : " m/s²"),
+      text: number + (scientific ? "e" + power : "") + suffix,
+      display: scientific ? (
+        <>
+          {number}{" "}
+          <span className="whitespace-nowrap">
+            × 10<sup>{power}</sup>
+            {suffix}
+          </span>
+        </>
+      ) : undefined,
     }
   })
   const copy = result
@@ -147,7 +154,7 @@ export default function GravitationalForceCalculator({
       </fieldset>
       <section className={panel + " bg-muted/30"}>
         <dl className="grid min-w-0 gap-4 tabular-nums" aria-live="polite">
-          {rows.map(({ k, text }) => (
+          {rows.map(({ k, text, display }) => (
             <div key={k} className="grid gap-1 border-b pb-3">
               <dt className="text-sm font-medium">{m[k]}</dt>
               <dd
@@ -157,7 +164,7 @@ export default function GravitationalForceCalculator({
                     : "text-lg font-medium"
                 }
               >
-                <bdi dir="ltr">{text}</bdi>
+                <bdi dir="ltr">{display ?? text}</bdi>
               </dd>
             </div>
           ))}

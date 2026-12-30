@@ -18,6 +18,10 @@ it("converts units, copies the result and removes stale output while editing", (
   const force = () => screen.getAllByRole("definition")[0]!.textContent
   click(m.example)
   expect(force()).toContain("1.001145")
+  click(m.copy)
+  expect(writeText).toHaveBeenCalledWith(
+    expect.stringContaining("1.001145e-10 N")
+  )
   change(m.first, "5.972e")
   expect(screen.queryByRole("alert")).toBeNull()
   expect(force()).toBe("—")
