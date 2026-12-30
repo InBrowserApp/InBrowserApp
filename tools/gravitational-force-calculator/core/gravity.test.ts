@@ -91,13 +91,13 @@ it("reads powers copied from a textbook, with the same exponent bounds", () => {
   expect(read("2 × 10⁻").errors.first).toBe("invalid")
 })
 
-const examples = import.meta.glob<{ hint: string }>("../messages/*.json", {
-  eager: true,
-  import: "default",
-})
+const examples = import.meta.glob<{ default: { hint: string } }>(
+  "../messages/*.json"
+)
 it.each(Object.entries(examples))(
   "accepts each prefix of the mass example in %s",
-  (path, { hint }) => {
+  async (path, load) => {
+    const { hint } = (await load()).default
     const lang = path.split("/").pop()!.replace(".json", "")
     const example = hint.match(/5[.,]972e24/)![0]
     for (let i = 1; i <= example.length; i++) {
