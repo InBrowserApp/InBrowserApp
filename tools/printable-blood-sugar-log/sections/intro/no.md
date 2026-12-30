@@ -1,13 +1,13 @@
-## Slik skriver du ut et ukentlig blodsukkerskjema
+## Slik skriver du ut en blodsukkerdagbok for én uke
 
-Velg enheten blodsukkermåleren viser, **mg/dL** eller **mmol/L**. Velg første dag i uken eller la datoene stå tomme for kopier som kan brukes flere ganger. Velg A4 eller US Letter, og skriv ut eller velg **Lagre som PDF** i nettleseren. Velg samme papirformat i utskriftsvinduet.
+Velg enheten på blodsukkerapparatet, **mg/dL** eller **mmol/L**. Velg første dag i uken eller la datoene stå tomme for å lage kopier du kan bruke flere ganger. Velg A4 eller US Letter og skriv ut eller velg **Lagre som PDF** i nettleseren. Bruk samme papirstørrelse i utskriftsvinduet.
 
-## Hvor skriver jeg målingene?
+## Hvor fører jeg målingene?
 
-Hver dag har to rader for måltider. Skriv en måling før lunsj i kolonnen **Lunsj** på raden **Før**. En måling etter lunsj føres rett under. Bruk det separate feltet for måling ved leggetid. I notatene kan du legge til for eksempel «Lunsj kl. 13, tur kl. 14».
+Hver dag har to rader for måltidene. Skriv verdien før lunsj i kolonnen **Lunsj** på raden **Før**. Verdien etter lunsj føres rett under. Bruk det egne feltet for målingen ved sengetid. I notatfeltet kan du for eksempel skrive «Lunsj kl. 13, gåtur kl. 14».
 
-Følg måleplanen du har avtalt med helsepersonell. La ubrukte felt stå tomme. Skjemaet har ingen forhåndsutfylte målverdier og tolker ikke målingene.
+Følg måletidene du har avtalt med helsepersonell. La ubrukte felt stå tomme. Arket har ingen forhåndsdefinerte målverdier og tolker ikke målingene.
 
-## Før en konsekvent oversikt
+## Før målingene på samme måte
 
-Bruk én enhet per ark. For å sammenligne målinger i ulike enheter kan du bruke [blodsukkeromregneren](../blood-sugar-converter/). Skriv navn og målinger på papiret; nettsiden ber ikke om dem. Du kan også skrive ut et [blodtrykksskjema](../printable-blood-pressure-log/) for samme uke.
+Bruk én enhet per ark. Med [blodsukkeromregneren](../blood-sugar-converter/) kan du sammenligne verdier i ulike enheter. Skriv navn og målinger på papiret. Nettsiden ber ikke om dem. Du kan også skrive ut et [blodtrykksskjema](../printable-blood-pressure-log/) for samme uke.

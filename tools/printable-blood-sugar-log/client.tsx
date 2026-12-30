@@ -125,8 +125,8 @@ export default function BloodSugarLog({
       className="grid min-w-0 gap-4 [overflow-wrap:anywhere]"
       disabled={!ready}
     >
-      <div className="grid min-w-0 items-end gap-3 sm:grid-cols-2 lg:grid-cols-[auto_1fr_1fr_1fr_auto]">
-        <label className="grid min-w-0 gap-2 text-sm font-medium">
+      <div className="grid min-w-0 grid-cols-[1fr_1.25fr] items-end gap-3 sm:grid-cols-2 lg:grid-cols-[auto_1fr_1fr_1fr_auto]">
+        <label className="grid min-w-0 gap-2 text-sm font-medium max-sm:col-span-2">
           {m.start}
           <Input
             className="h-11 font-normal md:text-base dark:scheme-dark"
@@ -140,7 +140,7 @@ export default function BloodSugarLog({
             aria-describedby={invalid ? errorId : undefined}
           />
         </label>
-        <label className="flex min-h-11 w-fit items-center gap-2 text-sm font-medium">
+        <label className="flex min-h-11 w-fit items-center gap-2 text-sm font-medium max-sm:col-span-2">
           <input
             className="size-5 shrink-0"
             type="checkbox"
@@ -174,7 +174,7 @@ export default function BloodSugarLog({
         </label>
         <Button
           disabled={!sheet}
-          className="h-auto min-h-11 max-w-full whitespace-normal"
+          className="h-auto min-h-11 max-w-full whitespace-normal max-lg:col-span-2"
           onClick={() => window.print()}
         >
           <Printer />

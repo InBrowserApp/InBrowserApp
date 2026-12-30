@@ -1,13 +1,13 @@
-## Cara mencetak catatan gula darah mingguan
+## Cara mencetak lembar catatan gula darah mingguan
 
-Pilih satuan yang ditampilkan alat ukur gula darah Anda, **mg/dL** atau **mmol/L**. Pilih tanggal pertama dalam minggu atau kosongkan tanggal agar salinannya dapat digunakan kembali. Pilih A4 atau US Letter, lalu cetak atau pilih **Simpan sebagai PDF** di browser. Samakan ukuran kertas pada dialog cetak.
+Pilih satuan yang tertera pada alat ukur gula darah, **mg/dL** atau **mmol/L**. Tentukan tanggal awal minggu atau kosongkan kolom tanggal agar salinan lembar bisa dipakai untuk minggu lain. Pilih A4 atau US Letter, lalu cetak atau pilih **Simpan sebagai PDF** di peramban. Pastikan ukuran kertas di jendela cetak sama.
 
-## Di mana setiap hasil dicatat?
+## Di mana saya mencatat setiap hasil pengukuran?
 
-Setiap hari memiliki dua baris untuk waktu makan. Misalnya, tulis hasil sebelum makan siang di kolom **Makan siang** pada baris **Sebelum**. Hasil sesudah makan siang ditulis tepat di bawahnya. Gunakan kotak terpisah untuk hasil sebelum tidur. Di kolom catatan, Anda dapat menambahkan konteks seperti “Makan siang pukul 13.00, jalan kaki pukul 14.00.”
+Setiap hari tersedia dua baris untuk pengukuran sebelum dan sesudah makan. Tulis hasil sebelum makan siang di kolom **Makan siang** pada baris **Sebelum**. Tulis hasil sesudah makan siang tepat di bawahnya. Gunakan kotak terpisah untuk hasil sebelum tidur. Di kolom catatan, Anda bisa menulis misalnya “Makan siang pukul 13.00, jalan kaki pukul 14.00”.
 
-Ikuti jadwal pemeriksaan yang disepakati dengan tenaga kesehatan Anda. Biarkan ruang yang tidak digunakan kosong. Lembar ini tidak memiliki target bawaan dan tidak menafsirkan hasil.
+Ikuti jadwal pengukuran yang disepakati dengan tenaga kesehatan. Biarkan kotak yang tidak digunakan tetap kosong. Lembar ini tidak menetapkan target atau menafsirkan hasil pengukuran.
 
-## Mencatat secara konsisten
+## Menjaga konsistensi catatan
 
-Gunakan satu satuan per lembar. Untuk membandingkan hasil dalam satuan yang berbeda, gunakan [konverter gula darah](../blood-sugar-converter/). Tulis nama dan hasil pada kertas; halaman ini tidak memintanya. Anda juga dapat mencetak [catatan tekanan darah](../printable-blood-pressure-log/) untuk minggu yang sama.
+Gunakan satu satuan per lembar. Untuk membandingkan hasil dalam satuan berbeda, gunakan [konverter gula darah](../blood-sugar-converter/). Tulis nama dan hasil pengukuran di kertas. Halaman ini tidak meminta data tersebut. Anda juga bisa mencetak [lembar catatan tekanan darah](../printable-blood-pressure-log/) untuk minggu yang sama.

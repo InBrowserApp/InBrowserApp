@@ -1,13 +1,13 @@
-## Haftalık kan şekeri çizelgesi nasıl yazdırılır?
+## Haftalık kan şekeri takip çizelgesi nasıl yazdırılır?
 
-Ölçüm cihazınızda görünen **mg/dL** veya **mmol/L** birimini seçin. Haftanın ilk gününü seçin veya tekrar kullanılabilecek kopyalar için tarihleri boş bırakın. A4 veya US Letter seçin; ardından yazdırın ya da tarayıcıda **PDF olarak kaydet** seçeneğini kullanın. Yazdırma penceresinde aynı kâğıt boyutunu seçin.
+Kan şekeri ölçüm cihazınızda görünen birimi seçin (**mg/dL** veya **mmol/L**). Haftanın başlangıç tarihini belirleyin veya çizelgenin kopyalarını farklı haftalarda kullanmak için tarih alanlarını boş bırakın. A4 ya da US Letter seçip yazdırın veya tarayıcınızda **PDF olarak kaydet** seçeneğini kullanın. Yazdırma penceresinde de aynı kâğıt boyutunu seçin.
 
-## Ölçümleri nereye yazmalıyım?
+## Hangi ölçümü nereye yazmalıyım?
 
-Her gün için öğünlere ait iki satır bulunur. Öğle yemeğinden önceki ölçümü **Öğle yemeği** sütununda **Önce** satırına yazın. Öğle yemeğinden sonraki ölçüm hemen altına yazılır. Yatmadan önceki ölçüm için ayrı kutuyu kullanın. Notlara örneğin “13.00’te öğle yemeği, 14.00’te yürüyüş” yazabilirsiniz.
+Her gün için öğün öncesi ve sonrası ölçümlere ayrılmış iki satır vardır. Öğle yemeğinden önceki değeri **Öğle yemeği** sütununun **Önce** satırına, yemekten sonraki değeri ise hemen altına yazın. Yatmadan önceki ölçüm için ayrı bir kutu bulunur. Notlar bölümüne örneğin “13.00’te öğle yemeği, 14.00’te yürüyüş” yazabilirsiniz.
 
-Sağlık uzmanınızla belirlediğiniz ölçüm programını izleyin. Kullanmadığınız alanları boş bırakın. Çizelgede önceden belirlenmiş hedefler yoktur ve ölçümler yorumlanmaz.
+Sağlık ekibinizle birlikte belirlediğiniz ölçüm saatlerine uyun. Kullanmadığınız kutuları boş bırakın. Çizelgede önceden belirlenmiş hedef değerler yoktur ve ölçüm sonuçları yorumlanmaz.
 
-## Düzenli kayıt tutun
+## Ölçümleri aynı birimde kaydetme
 
-Her sayfada tek bir birim kullanın. Farklı birimlerdeki değerleri karşılaştırmak için [kan şekeri dönüştürücüsünü](../blood-sugar-converter/) kullanın. Adınızı ve ölçümlerinizi kâğıda yazın; sayfa bunları istemez. Aynı hafta için bir [tansiyon takip çizelgesi](../printable-blood-pressure-log/) de yazdırabilirsiniz.
+Her sayfada tek bir birim kullanın. Farklı birimlerdeki değerleri karşılaştırmak için [kan şekeri birim dönüştürücüsünü](../blood-sugar-converter/) kullanabilirsiniz. Adınızı ve ölçümlerinizi kâğıda yazın. Bu sayfada sizden bu bilgiler istenmez. Aynı hafta için bir [tansiyon takip çizelgesi](../printable-blood-pressure-log/) de yazdırabilirsiniz.
