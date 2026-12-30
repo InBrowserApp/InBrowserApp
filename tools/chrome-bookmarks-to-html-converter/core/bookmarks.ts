@@ -3,10 +3,6 @@ export type Result =
   | { error: "empty"; skipped: number }
   | { file: Blob; total: number; skipped: number; preview: string[][] }
 
-function label(value: unknown) {
-  return typeof value === "string" ? value.replace(/\p{Cc}+/gu, " ").trim() : ""
-}
-
 function previewCell(value: string) {
   return value.length > 512
     ? value.slice(0, 511).replace(/[\uD800-\uDBFF]$/, "") + "…"
@@ -62,15 +58,19 @@ export async function convert(file: Blob): Promise<Result> {
   function visit(value: unknown): boolean {
     if (++count > 100000) return false
     if (value && typeof value === "object" && "type" in value) {
-      const name = label("name" in value && value.name)
+      const name =
+        "name" in value && typeof value.name === "string"
+          ? value.name.replace(/\p{Cc}+/gu, " ")
+          : undefined
       if (
         value.type === "folder" &&
         "children" in value &&
         Array.isArray(value.children)
       ) {
         if (path.length >= 50) return false
-        lines.push(`<DT><H3>${escapeHtml(name)}</H3>`, "<DL><p>")
-        path.push(previewCell(name))
+        const folder = name ?? ""
+        lines.push(`<DT><H3>${escapeHtml(folder)}</H3>`, "<DL><p>")
+        path.push(previewCell(folder))
         if (!value.children.every(visit)) return false
         path.pop()
         lines.push("</DL><p>")
@@ -79,8 +79,7 @@ export async function convert(file: Blob): Promise<Result> {
       const url =
         value.type === "url" && "url" in value && webAddress(value.url)
       if (url) {
-        const title =
-          "name" in value && typeof value.name === "string" ? name : url
+        const title = name ?? url
         lines.push(`<DT><A HREF="${escapeHtml(url)}">${escapeHtml(title)}</A>`)
         total++
         if (preview.length < 20)

@@ -54,24 +54,6 @@ test("reports skipped entries and falls back to the URL for unnamed links", asyn
     preview: [["https://example.test/", "https://example.test/", "UI/UX"]],
   })
 })
-test("keeps intentionally blank titles and truncates previews between characters", async () => {
-  const name = "a".repeat(510) + "📚 more"
-  const result = await convert(
-    backup(folder({ ...link, name: "" }, { ...link, name }))
-  )
-  if ("error" in result) throw Error(result.error)
-  expect(result.preview.map((row) => row[0])).toEqual([
-    "",
-    "a".repeat(510) + "…",
-  ])
-  const html = await result.file.text()
-  expect(html).toContain('"></A>')
-  expect(html).toContain(name)
-  expect(await convert(backup(folder(null)))).toEqual({
-    error: "empty",
-    skipped: 1,
-  })
-})
 test("bounds preview only, including a large folder name", async () => {
   const result = await convert(
     backup({ ...folder(...Array(21).fill(link)), name: "長".repeat(700) })
@@ -87,6 +69,10 @@ test("distinguishes wrong formats, empty folders and excessive sizes", async () 
   expect(await convert(backup(folder()))).toEqual({
     error: "empty",
     skipped: 0,
+  })
+  expect(await convert(backup(folder(null)))).toEqual({
+    error: "empty",
+    skipped: 1,
   })
   expect(await convert({ size: 20 * 1024 * 1024 + 1 } as Blob)).toEqual({
     error: "large",
@@ -119,4 +105,29 @@ test("worker returns a readable error for malformed JSON and invalid UTF-8", asy
   } finally {
     vi.unstubAllGlobals()
   }
+})
+
+test("keeps icon-only titles and trims only the preview at a Unicode boundary", async () => {
+  const title = "x".repeat(510) + "🌏🌏"
+  const root = {
+    type: "folder",
+    children: [
+      { ...link, name: "" },
+      { ...link, name: title },
+      { ...link, name: "  X  " },
+    ],
+  }
+  const result = await convert(
+    backup({ ...folder(root), name: "x".repeat(511) + "🌏" })
+  )
+  if ("error" in result) throw Error(result.error)
+  expect(result.preview.map((row) => row[0])).toEqual([
+    "",
+    "x".repeat(510) + "…",
+    "  X  ",
+  ])
+  expect(result.preview[0]![2]).toBe("x".repeat(511) + "…")
+  const html = await result.file.text()
+  expect(html).toContain('HREF="https://example.test/?a=1&amp;b=2"></A>')
+  expect(html).toContain(title)
 })
