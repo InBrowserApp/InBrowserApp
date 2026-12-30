@@ -8,7 +8,7 @@ Pilih satu tahun atau lihat semua tahun bersama. Setiap entri diari dikira sebag
 
 Dua filem pada hari yang sama dikira sebagai dua tontonan dan satu hari menonton. Ulangan hanya dikira sebagai tontonan semula jika lajur `Rewatch` menyatakan `Yes`.
 
-Jika hamparan menukar tarikh kepada format seperti `03/04/21`, buka CSV asal daripada ZIP. Entri tanpa tarikh yang sah dikira dalam jumlah tontonan tetapi tidak menambah bilangan hari menonton.
+Jika hamparan menukar tarikh kepada format seperti `03/04/21`, pilih susunan bulan/hari atau hari/bulan yang digunakan dalam fail anda. Tahun dua digit bermaksud 2000–2099. Jika tidak pasti, buka semula CSV asal daripada ZIP. Entri tanpa tarikh yang sah dikira dalam jumlah tontonan tetapi tidak menambah bilangan hari menonton.
 
 ## Cara purata penarafan berfungsi
 

@@ -8,7 +8,7 @@ Wybierz rok lub zobacz wszystkie lata razem. Każdy wpis dziennika to jeden sean
 
 Dwa filmy jednego dnia to dwa seanse i jeden dzień oglądania. Powtórka liczy się jako ponowny seans tylko wtedy, gdy `Rewatch` ma wartość `Yes`.
 
-Jeśli arkusz zmienił zapis dat na przykład na `03/04/21`, otwórz oryginalny plik CSV z archiwum ZIP. Wpisy bez prawidłowej daty wliczają się do łącznej liczby seansów, ale nie zwiększają liczby dni oglądania.
+W przypadku dat takich jak `03/04/21` wskaż, czy najpierw podano miesiąc, czy dzień. Rok zapisany dwiema cyframi jest odczytywany jako rok z zakresu 2000–2099. W razie wątpliwości otwórz oryginalny plik CSV z archiwum ZIP. Wpisy bez prawidłowej daty wliczają się do łącznej liczby seansów, ale nie zwiększają liczby dni oglądania.
 
 ## Jak działa średnia ocena
 

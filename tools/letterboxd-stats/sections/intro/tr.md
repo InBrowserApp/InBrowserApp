@@ -4,7 +4,7 @@ Letterboxd hesabınızda Settings bölümünü açın, Data bölümüne gidin ve
 
 ## Film hangi yıla sayılır?
 
-Bir yıl seçin veya tüm yılları birlikte görüntüleyin. Her günlük kaydı bir izleme sayılır. Ay ve yıl, filmin çıkış yılından veya kaydedildiği günden değil, `Watched Date` alanından alınır. 31 Aralık'ta izlenip 2 Ocak'ta kaydedilen film Aralık ayına aittir. `YYYY-MM-DD` biçimindeki özgün tarihleri kullanın. Bir elektronik tablo tarihleri 03/04/21 gibi belirsiz bir biçime dönüştürürse özgün `diary.csv` dosyasını yeniden açın.
+Bir yıl seçin veya tüm yılları birlikte görüntüleyin. Her günlük kaydı bir izleme sayılır. Ay ve yıl, filmin çıkış yılından veya kaydedildiği günden değil, `Watched Date` alanından alınır. 31 Aralık'ta izlenip 2 Ocak'ta kaydedilen film Aralık ayına aittir. `YYYY-MM-DD` biçimindeki özgün tarihleri kullanın. `03/04/21` gibi tarihler için önce ayın mı yoksa günün mü yazıldığını seçin. İki basamaklı yıllar 2000–2099 aralığında yorumlanır. Emin değilseniz ZIP arşivindeki özgün `diary.csv` dosyasını açın.
 
 Aynı gün izlenen iki film, iki izleme ve bir izleme günü sayılır. Tekrar izleme yalnızca `Rewatch` sütununda `Yes` yazıyorsa yeniden izleme sayılır.
 

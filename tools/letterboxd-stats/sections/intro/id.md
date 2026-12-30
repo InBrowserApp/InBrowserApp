@@ -8,7 +8,7 @@ Pilih satu tahun atau lihat semua tahun bersama. Setiap entri diary dihitung seb
 
 Dua film pada hari yang sama dihitung sebagai dua tontonan dan satu hari menonton. Tontonan ulang hanya dihitung jika kolom `Rewatch` berisi `Yes`.
 
-Jika aplikasi spreadsheet mengubah tanggal menjadi seperti `03/04/21`, buka CSV asli dari ZIP. Entri tanpa tanggal yang valid tetap dihitung dalam total, tetapi tidak menambah jumlah hari menonton.
+Jika aplikasi spreadsheet mengubah tanggal menjadi seperti `03/04/21`, pilih urutan bulan/hari atau hari/bulan yang digunakan dalam berkas Anda. Tahun dua digit berarti 2000–2099. Jika ragu, buka kembali CSV asli dari ZIP. Entri tanpa tanggal yang valid tetap dihitung dalam total, tetapi tidak menambah jumlah hari menonton.
 
 ## Cara kerja rating rata-rata
 

@@ -8,7 +8,7 @@ Kies een jaar of bekijk alle jaren samen. Elke dagboekvermelding telt als één 
 
 Twee films op één dag tellen als twee kijkbeurten en één kijkdag. Een herhaling telt alleen als herkijkbeurt als `Rewatch` de waarde `Yes` heeft.
 
-Als een spreadsheet datums heeft omgezet naar bijvoorbeeld `03/04/21`, open dan het oorspronkelijke CSV-bestand uit de zip. Vermeldingen zonder geldige datum tellen mee voor het totaal, maar leveren geen extra kijkdagen op.
+Geef voor datums zoals `03/04/21` aan of de maand of de dag vooropstaat. Jaartallen van twee cijfers vallen in de periode 2000–2099. Open bij twijfel het oorspronkelijke CSV-bestand uit de zip. Vermeldingen zonder geldige datum tellen mee voor het totaal, maar leveren geen extra kijkdagen op.
 
 ## Hoe werkt de gemiddelde beoordeling
 

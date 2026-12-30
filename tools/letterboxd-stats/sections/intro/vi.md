@@ -8,7 +8,7 @@ Chọn một năm hoặc xem tất cả các năm. Mỗi mục nhật ký đư�
 
 Xem hai phim trong cùng một ngày được tính là hai lượt xem và một ngày xem. Một lần xem lại chỉ được tính khi cột `Rewatch` ghi `Yes`.
 
-Nếu bảng tính đổi ngày thành dạng như `03/04/21`, hãy mở lại tệp CSV gốc trong tệp ZIP. Các mục không có ngày hợp lệ vẫn được tính vào tổng lượt xem nhưng không làm tăng số ngày xem.
+Nếu bảng tính đổi ngày thành dạng như `03/04/21`, hãy chọn thứ tự tháng/ngày hoặc ngày/tháng được dùng trong tệp. Năm có hai chữ số được hiểu là từ 2000 đến 2099. Nếu không chắc, hãy mở lại tệp CSV gốc trong tệp ZIP. Các mục không có ngày hợp lệ vẫn được tính vào tổng lượt xem nhưng không làm tăng số ngày xem.
 
 ## Điểm trung bình được tính thế nào?
 

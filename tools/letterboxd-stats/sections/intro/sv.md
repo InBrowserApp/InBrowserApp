@@ -8,7 +8,7 @@ Välj ett år eller visa alla år tillsammans. Varje dagbokspost räknas som en 
 
 Två filmer samma dag räknas som två visningar och en visningsdag. En upprepning räknas bara som omtittning om `Rewatch` är `Yes`.
 
-Om ett kalkylprogram har ändrat datumen till exempelvis `03/04/21`, öppna den ursprungliga CSV-filen från zip-arkivet. Poster utan giltigt datum räknas med i totalsumman men ger inga extra filmdagar.
+För datum som `03/04/21` väljer du om månaden eller dagen står först. Tvåsiffriga årtal tolkas som år i perioden 2000–2099. Öppna den ursprungliga CSV-filen från zip-arkivet om du är osäker. Poster utan giltigt datum räknas med i totalsumman men ger inga extra filmdagar.
 
 ## Så fungerar genomsnittsbetyget
 

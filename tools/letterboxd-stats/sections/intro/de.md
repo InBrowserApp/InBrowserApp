@@ -8,7 +8,7 @@ Wähle ein Jahr oder alle Jahre zusammen. Jeder Tagebucheintrag zählt als eine 
 
 Zwei Filme am selben Tag zählen als zwei Sichtungen und ein Sehtag. Eine Wiederholung zählt nur, wenn die Spalte `Rewatch` den Wert `Yes` enthält.
 
-Wenn ein Tabellenprogramm die Daten etwa in `03/04/21` umgewandelt hat, öffne die ursprüngliche CSV-Datei aus dem ZIP-Archiv. Einträge ohne gültiges Datum zählen zur Gesamtzahl der Sichtungen, aber nicht zu den Filmtagen.
+Gib bei Daten wie `03/04/21` an, ob der Monat oder der Tag zuerst steht. Zweistellige Jahreszahlen stehen für 2000–2099. Öffne im Zweifel die ursprüngliche CSV-Datei aus dem ZIP-Archiv. Einträge ohne gültiges Datum zählen zur Gesamtzahl der Sichtungen, aber nicht zu den Filmtagen.
 
 ## So funktioniert die Durchschnittsbewertung
 

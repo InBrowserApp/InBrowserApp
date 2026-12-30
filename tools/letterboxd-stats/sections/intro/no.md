@@ -8,7 +8,7 @@ Velg ett år eller se alle år samlet. Hver dagbokoppføring teller som én visn
 
 To filmer samme dag teller som to visninger og én visningsdag. En gjentakelse teller bare som gjensyn hvis `Rewatch` er `Yes`.
 
-Hvis et regneark har endret datoene til for eksempel `03/04/21`, åpner du den opprinnelige CSV-filen fra ZIP-arkivet. Oppføringer uten gyldig dato teller med i totalen, men gir ingen ekstra visningsdager.
+For datoer som `03/04/21` velger du om måneden eller dagen står først. Årstall med to sifre tolkes som år i perioden 2000–2099. Er du usikker, åpner du den opprinnelige CSV-filen fra ZIP-arkivet. Oppføringer uten gyldig dato teller med i totalen, men gir ingen ekstra visningsdager.
 
 ## Slik fungerer gjennomsnittsvurderingen
 

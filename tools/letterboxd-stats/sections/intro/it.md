@@ -4,7 +4,7 @@ Nel tuo account Letterboxd, apri Settings, vai a Data ed esporta i dati. Decompr
 
 ## A quale anno viene attribuito un film?
 
-Scegli un anno o visualizza tutti gli anni insieme. Ogni voce del diario conta come una visione. Il mese e l’anno provengono da `Watched Date`, non dall’anno di uscita o dal giorno di registrazione. Un film visto il 31 dicembre e registrato il 2 gennaio appartiene a dicembre. Usa le date originali nel formato `YYYY-MM-DD`. Se un foglio di calcolo trasforma le date in un formato ambiguo come 03/04/21, riapri il `diary.csv` originale.
+Scegli un anno o visualizza tutti gli anni insieme. Ogni voce del diario conta come una visione. Il mese e l’anno provengono da `Watched Date`, non dall’anno di uscita o dal giorno di registrazione. Un film visto il 31 dicembre e registrato il 2 gennaio appartiene a dicembre. Usa le date originali nel formato `YYYY-MM-DD`. Per date come `03/04/21`, indica se viene prima il mese o il giorno. Gli anni a due cifre sono interpretati come anni dal 2000 al 2099. In caso di dubbi, apri il file `diary.csv` originale dello ZIP.
 
 Due film nello stesso giorno contano come due visioni e un giorno di visione. Una ripetizione conta come revisione solo se la colonna `Rewatch` indica `Yes`.
 
