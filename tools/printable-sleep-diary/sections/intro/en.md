@@ -6,7 +6,7 @@ Each morning, fill in one column from memory. For a night that starts on Monday 
 
 ## How to estimate total sleep
 
-Suppose you got into bed at 22:30, tried to sleep at 23:00 and fell asleep about 20 minutes later. You were awake for 15 minutes during the night, woke for the last time at 06:45 and got up at 07:00. From 23:00 to 06:45 is 7 hours 45 minutes. Subtract 20 minutes and 15 minutes to get **7 hours 10 minutes of sleep**. Keep naps separate. If the clocks changed overnight, use the actual elapsed time.
+Suppose you got into bed at 22:30, tried to sleep at 23:00 and fell asleep about 20 minutes later. You woke twice for 10 and 15 minutes, woke for the last time at 07:00 and got up at 07:15. The [interval from 23:00 to 07:00](../duration-calculator/) is 8 hours. Subtract 20 minutes to fall asleep and 25 minutes awake overnight to get **7 hours 15 minutes of sleep**. Keep naps separate. If the clocks changed overnight, use the actual elapsed time.
 
 Use a short word such as “restful” or “poor” for sleep quality. Separately, note how rested you felt on waking. Record the time and length of any naps the previous day. Leave a note for details such as a late coffee or a different work shift. After a week, compare your notes with the nights you felt rested. A diary can help you describe patterns to a clinician. It cannot diagnose a sleep disorder.
 
