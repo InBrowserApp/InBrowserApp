@@ -25,7 +25,9 @@ export default function CapmCalculator({
   const [input, setInput] = useState(blank)
   const [editing, setEditing] = useState<Field>()
   const { result, errors, other } = calculate(input, mode, lang, editing)
-  const empty = Object.values(input).every((v) => !v.trim())
+  const empty = [input.riskFree, input.beta, input[mode]].every(
+    (v) => !v.trim()
+  )
   const needsRate = !input[mode].trim() && !errors.length
   const format = new Intl.NumberFormat(lang, {
     style: "percent",
@@ -59,7 +61,7 @@ export default function CapmCalculator({
         .format(other.toFixed() as `${number}`)
         .replace(/\p{Bidi_Control}/gu, "")
       // Never replace a precise assumption with a rounded conversion.
-      setInput({ ...input, [next]: value.length <= 16 ? value : "" })
+      if (value.length <= 16) setInput({ ...input, [mode]: "", [next]: value })
     }
     setMode(next)
   }
@@ -86,9 +88,9 @@ export default function CapmCalculator({
           value={input[key]}
           onChange={(e) => {
             const value = e.target.value.replace(/\p{Bidi_Control}/gu, "")
-            // Changing either rate invalidates the conversion in the other mode.
+            // Only one market assumption can be active or saved as a draft.
             const next = { ...input, [key]: value }
-            if (key !== "beta")
+            if (key === mode)
               next[mode === "market" ? "premium" : "market"] = ""
             setInput(next)
           }}
@@ -147,10 +149,10 @@ export default function CapmCalculator({
             disabled={!empty}
             onClick={() =>
               reset({
+                ...blank,
                 riskFree: "4",
                 beta: new Intl.NumberFormat(lang).format(1.2),
-                market: "9",
-                premium: "5",
+                [mode]: mode === "market" ? "9" : "5",
               })
             }
           >

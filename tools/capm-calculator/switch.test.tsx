@@ -77,3 +77,22 @@ it("clears stale results while typing and distinguishes a partial sign from an i
   expect(document.activeElement).toBe(risk)
   expect(beta!.value).toBe("")
 })
+
+it("keeps a missing risk-free rate from restoring a stale market return", () => {
+  render(<Client lang="en" messages={m} />)
+  const change = (i: number, value: string) =>
+    fireEvent.change(screen.getAllByRole("textbox")[i]!, { target: { value } })
+  const example = screen.getByRole<HTMLButtonElement>("button", {
+    name: m.example,
+  })
+  change(2, "9")
+  fireEvent.click(screen.getByRole("radio", { name: m.premium }))
+  expect(example.disabled).toBe(false)
+  fireEvent.click(example)
+  change(0, "5")
+  screen.getByText("11%")
+  change(0, "")
+  fireEvent.click(screen.getByRole("radio", { name: m.market }))
+  change(0, "5")
+  expect(screen.getAllByRole("definition")[0]!.textContent).toBe("—")
+})
