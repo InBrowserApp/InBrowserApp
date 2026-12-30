@@ -1,28 +1,28 @@
 import { parseDecimalText } from "@workspace/localized-number"
 export const presets = {
-  C6: [162, 114],
-  "US A2": [5.75 * 25.4, 4.375 * 25.4],
-  "US A7": [7.25 * 25.4, 5.25 * 25.4],
+  C6: { width: 162, height: 114 },
+  "US A2": { width: 146.05, height: 111.125 },
+  "US A7": { width: 184.15, height: 133.35 },
 } as const
+export const scaleBar = "M0 0 H50 M0 -1.5 V1.5 M50 -1.5 V1.5"
 export const pages = { A4: [210, 297], "US Letter": [215.9, 279.4] } as const
-export const units = { mm: 1, in: 25.4 }
+const units = { mm: 1, in: 25.4 }
 export type Unit = keyof typeof units
 export type Paper = keyof typeof pages
 export type Size = keyof typeof presets
 export const fields = ["width", "height"] as const
-export type Values = Record<(typeof fields)[number], string>
-export function format(
-  n: number,
-  unit: Unit,
-  lang: string,
-  maximumFractionDigits = 10
-) {
+// Keep edited text until a unit change. Numeric values are always millimeters.
+export type Values = Record<(typeof fields)[number], string | number>
+export function format(n: number | string, unit: Unit, lang: string) {
+  if (typeof n === "string") return n
   return (n / units[unit]).toLocaleString(lang, {
     useGrouping: false,
-    maximumFractionDigits,
+    maximumFractionDigits: 3,
   })
 }
-function read(text: string, unit: Unit, lang: string) {
+function read(text: string | number, unit: Unit, lang: string) {
+  if (typeof text === "number") return text
+  if (text.length > 64) return NaN
   const parsed = parseDecimalText(
     text
       .trim()
@@ -35,11 +35,11 @@ function read(text: string, unit: Unit, lang: string) {
     ? Number((Number(parsed.value) * units[unit]).toPrecision(9))
     : NaN
 }
-export function convert(values: Values, from: Unit, to: Unit, lang: string) {
+export function millimeters(values: Values, from: Unit, lang: string) {
   const next = { ...values }
   for (const k of fields) {
     const n = read(values[k], from, lang)
-    if (Number.isFinite(n)) next[k] = format(n, to, lang)
+    if (Number.isFinite(n)) next[k] = n
   }
   return next
 }

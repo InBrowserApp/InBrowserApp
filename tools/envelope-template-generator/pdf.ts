@@ -1,4 +1,4 @@
-import type { Pattern } from "./core/pattern"
+import { scaleBar, type Pattern } from "./core/pattern"
 export async function pdfFile(p: Pattern) {
   const { PDFDocument, rgb } = await import("pdf-lib")
   const doc = await PDFDocument.create()
@@ -21,7 +21,7 @@ export async function pdfFile(p: Pattern) {
     borderColor: rgb(0.13, 0.3, 0.6),
     borderDashArray: [2, 1.5],
   })
-  page.drawSvgPath("M0 0 H50 M0 -1.5 V1.5 M50 -1.5 V1.5", {
+  page.drawSvgPath(scaleBar, {
     x: (p.pageWidth / 2 - 25) * scale,
     y: 8 * scale,
     scale,

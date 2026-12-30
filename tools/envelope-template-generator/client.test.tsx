@@ -8,7 +8,7 @@ import {
 } from "@testing-library/react"
 import { afterEach, expect, test, vi } from "vitest"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
-import { calculate, convert } from "./core/pattern"
+import { calculate, millimeters } from "./core/pattern"
 import { pdfFile } from "./pdf"
 import Tool from "./client"
 import m from "./messages/en.json"
@@ -60,14 +60,17 @@ test("uses landscape when possible, then full-size custom paper, within PDF limi
   expect(page("60", "").errors.height).toBe(true)
 })
 test("converts localized dimensions without changing the pattern or invalid fields", () => {
-  expect(convert({ width: "５０，８", height: "" }, "mm", "in", "de")).toEqual({
-    width: "2",
+  expect(millimeters({ width: "５０，８", height: "" }, "mm", "de")).toEqual({
+    width: 50.8,
     height: "",
   })
-  const original = { width: "162", height: "114" }
   expect(
-    convert(convert(original, "mm", "in", "en"), "in", "mm", "en")
-  ).toEqual(original)
+    calculate({ width: "0".repeat(100) + "162", height: 114 }, "mm", "A4", "en")
+      .errors.width
+  ).toBe(true)
+  const limits = millimeters({ width: "5046", height: "40" }, "mm", "en")
+  expect(calculate(limits, "in", "A4", "en").pattern?.pageWidth).toBe(5080)
+  expect(millimeters(limits, "in", "en")).toEqual({ width: 5046, height: 40 })
   expect(
     calculate({ width: "๔๐", height: "๔๐" }, "mm", "A4", "th").pattern
   ).toBeDefined()
@@ -93,6 +96,12 @@ test("changes presets, handles custom inputs and resets the sheet", () => {
   fireEvent.click(screen.getByText(m.reset))
   screen.getByDisplayValue("162")
   screen.getByDisplayValue("A4")
+  fireEvent.click(inches)
+  screen.getByDisplayValue("6.378")
+  edit(screen.getByLabelText(m.height), "4.5")
+  fireEvent.click(screen.getByRole("button", { name: "mm" }))
+  screen.getByDisplayValue("162")
+  screen.getByDisplayValue("114.3")
   screen.getByRole("img")
 })
 test("allows retry after a failed download", async () => {

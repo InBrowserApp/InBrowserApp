@@ -5,7 +5,9 @@ import { Download, RotateCcw } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import {
   calculate,
-  convert,
+  millimeters,
+  scaleBar,
+  type Values,
   fields,
   format,
   pages,
@@ -33,12 +35,8 @@ export default function EnvelopeTemplateGenerator({
   const id = useId()
   const [unit, setUnit] = useState<Unit>("mm")
   const [paper, setPaper] = useState<Paper>("A4")
-  const [size, setSize] = useState<Size | "custom">("C6")
-  function dimensions(size: Size, unit: Unit) {
-    const [w, h] = presets[size]
-    return { width: format(w, unit, lang), height: format(h, unit, lang) }
-  }
-  const [values, setValues] = useState(() => dimensions("C6", "mm"))
+  const [size, setSize] = useState<Size | Values>("C6")
+  const values = typeof size === "string" ? presets[size] : size
   const { errors, large, pattern: p } = calculate(values, unit, paper, lang)
   const [status, setStatus] = useState<"idle" | "busy" | "failed">("idle")
   const [before, after] = m.oversize.split("{tool}")
@@ -57,7 +55,7 @@ export default function EnvelopeTemplateGenerator({
               setUnit("mm")
               setPaper("A4")
               setSize("C6")
-              setValues(dimensions("C6", "mm"))
+
               setStatus("idle")
             }}
           >
@@ -69,11 +67,10 @@ export default function EnvelopeTemplateGenerator({
           {m.preset}
           <select
             className={selectClass}
-            value={size}
+            value={typeof size === "string" ? size : "custom"}
             onChange={(e) => {
               const next = e.target.value as Size | "custom"
-              setSize(next)
-              if (next !== "custom") setValues(dimensions(next, unit))
+              setSize(next === "custom" ? values : next)
             }}
           >
             {Object.keys(presets).map((k) => (
@@ -93,7 +90,8 @@ export default function EnvelopeTemplateGenerator({
               aria-pressed={u === unit}
               onClick={() => {
                 if (u !== unit) {
-                  setValues(convert(values, unit, u, lang))
+                  if (typeof size !== "string")
+                    setSize(millimeters(size, unit, lang))
                   setUnit(u)
                 }
               }}
@@ -120,10 +118,9 @@ export default function EnvelopeTemplateGenerator({
                   id={id + k}
                   aria-invalid={errors[k]}
                   aria-describedby={errors[k] ? id + k + "error" : undefined}
-                  value={values[k]}
+                  value={format(values[k], unit, lang)}
                   onChange={(e) => {
-                    setSize("custom")
-                    setValues({
+                    setSize({
                       ...values,
                       [k]: e.target.value.replace(/\p{Bidi_Control}/gu, ""),
                     })
@@ -211,7 +208,7 @@ export default function EnvelopeTemplateGenerator({
                 <path d={p.glue} fill="#94a3b8" />
               </g>
               <path
-                d="M0 0 H50 M0 -1.5 V1.5 M50 -1.5 V1.5"
+                d={scaleBar}
                 transform={`translate(${p.pageWidth / 2 - 25} ${p.pageHeight - 8})`}
                 stroke="#18181b"
                 strokeWidth=".7"
@@ -223,8 +220,8 @@ export default function EnvelopeTemplateGenerator({
               <span>{m.page}</span>
               <bdi dir="ltr">
                 {!p.oversized && paper + " · "}
-                {format(p.pageWidth, unit, lang, 3)} ×{" "}
-                {format(p.pageHeight, unit, lang, 3)} {unit}
+                {format(p.pageWidth, unit, lang)} ×{" "}
+                {format(p.pageHeight, unit, lang)} {unit}
               </bdi>
             </div>
             {p.oversized && (
