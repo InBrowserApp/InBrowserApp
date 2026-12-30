@@ -23,5 +23,8 @@
   "note": "Tekrar izlemeler dâhil her kayıt bir kez sayılır. Yıl ve ay için Watched Date alanı kullanılır.",
   "copy": "Özeti kopyala",
   "copied": "Kopyalandı",
-  "failed": "Kopyalama başarısız"
+  "failed": "Kopyalama başarısız",
+  "order": "Dosyanız hangi tarih sırasını kullanıyor?",
+  "mdy": "Önce ay",
+  "dmy": "Önce gün"
 }

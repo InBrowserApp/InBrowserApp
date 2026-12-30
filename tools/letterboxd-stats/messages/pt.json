@@ -23,5 +23,8 @@
   "note": "Cada registro conta uma vez, inclusive quando você revê um filme. O ano e o mês vêm do campo Watched Date.",
   "copy": "Copiar resumo",
   "copied": "Copiado",
-  "failed": "Falha ao copiar"
+  "failed": "Falha ao copiar",
+  "order": "Qual ordem de data o arquivo usa?",
+  "mdy": "Mês primeiro",
+  "dmy": "Dia primeiro"
 }

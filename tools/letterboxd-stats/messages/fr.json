@@ -23,5 +23,8 @@
   "note": "Chaque entrée compte une fois, y compris les revisionnages. L’année et le mois proviennent du champ Watched Date.",
   "copy": "Copier le résumé",
   "copied": "Copié",
-  "failed": "Échec de la copie"
+  "failed": "Échec de la copie",
+  "order": "Quel ordre de date utilise votre fichier ?",
+  "mdy": "Mois en premier",
+  "dmy": "Jour en premier"
 }

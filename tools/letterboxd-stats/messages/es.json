@@ -23,5 +23,8 @@
   "note": "Cada entrada cuenta una vez, incluidos los revisionados. El año y el mes se toman de Watched Date.",
   "copy": "Copiar resumen",
   "copied": "Copiado",
-  "failed": "No se pudo copiar"
+  "failed": "No se pudo copiar",
+  "order": "¿Qué orden de fecha usa el archivo?",
+  "mdy": "Mes primero",
+  "dmy": "Día primero"
 }

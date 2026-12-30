@@ -23,5 +23,8 @@
   "note": "Elke dagboekregel telt één keer, ook als je een film opnieuw bekijkt. Het jaar en de maand komen uit Watched Date.",
   "copy": "Samenvatting kopiëren",
   "copied": "Gekopieerd",
-  "failed": "Kopiëren mislukt"
+  "failed": "Kopiëren mislukt",
+  "order": "Welke datumvolgorde gebruikt je bestand?",
+  "mdy": "Maand eerst",
+  "dmy": "Dag eerst"
 }

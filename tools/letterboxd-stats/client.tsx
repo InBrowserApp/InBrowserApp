@@ -3,7 +3,7 @@ import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { ToolOpenTextFile } from "@workspace/ui/components/tool/tool-open-text-file"
 import { Button } from "@workspace/ui/components/ui/button"
 import { useWorkerTask } from "@workspace/ui/lib/use-worker-task"
-import type { Diary, Result } from "./core/diary"
+import type { Diary, Result, Request, Order } from "./core/diary"
 import { example } from "./example"
 import type english from "./messages/en.json"
 export type Messages = typeof english
@@ -16,15 +16,19 @@ type Props = { messages: Messages; lang: string }
 
 export default function LetterboxdStats({ messages: m, lang }: Props) {
   const [result, setResult] = useState<Result | "loading">()
-  const [name, setName] = useState("")
-  const { run, cancel } = useWorkerTask<File, Result>(
+  const [file, setFile] = useState<File>()
+  const [order, setOrder] = useState<Order>()
+  const { run, cancel } = useWorkerTask<Request, Result>(
     () =>
       new Worker(new URL("./worker.ts", import.meta.url), { type: "module" })
   )
-  function open(file: File) {
-    setName(file.name)
+  const prompt =
+    typeof result === "object" && "sample" in result ? result : undefined
+  function open(file: File, order?: Order) {
+    setFile(file)
+    setOrder(order)
     setResult("loading")
-    run(file, setResult, () => setResult("invalid"))
+    run({ file, order }, setResult, () => setResult("invalid"))
   }
   return (
     <div className="grid grid-cols-1 gap-4">
@@ -51,14 +55,37 @@ export default function LetterboxdStats({ messages: m, lang }: Props) {
               onClick={() => {
                 cancel()
                 setResult(undefined)
-                setName("")
+                setFile(undefined)
+                setOrder(undefined)
               }}
             >
               {m.clear}
             </Button>
           )}
         </div>
-        {name && <bdi className="text-sm text-muted-foreground">{name}</bdi>}
+        {file && (
+          <bdi className="text-sm text-muted-foreground">{file.name}</bdi>
+        )}
+        {file && (order || prompt) && (
+          <div className={actions}>
+            <p className="text-sm font-medium">
+              {m.order} {prompt && <bdi dir="ltr">{prompt.sample}</bdi>}
+              {prompt?.shortYear && <bdi dir="ltr"> (00–99 → 2000–2099)</bdi>}
+            </p>
+            {(["mdy", "dmy"] as const).map((value) => (
+              <Button
+                key={value}
+                variant={order === value ? "default" : "outline"}
+                aria-pressed={order === value}
+                onClick={() => {
+                  if (value !== order) open(file, value)
+                }}
+              >
+                {m[value]}
+              </Button>
+            ))}
+          </div>
+        )}
         {typeof result === "string" &&
           (result === "loading" ? (
             <p role="status">{m.loading}</p>

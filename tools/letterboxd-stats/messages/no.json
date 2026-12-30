@@ -23,5 +23,8 @@
   "note": "Hver oppføring teller én gang, også når du ser en film om igjen. År og måned hentes fra Watched Date.",
   "copy": "Kopier sammendrag",
   "copied": "Kopiert",
-  "failed": "Kopiering mislyktes"
+  "failed": "Kopiering mislyktes",
+  "order": "Hvilken datorekkefølge bruker filen?",
+  "mdy": "Måned først",
+  "dmy": "Dag først"
 }

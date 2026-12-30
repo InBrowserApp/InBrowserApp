@@ -23,5 +23,8 @@
   "note": "Each diary entry counts once, including rewatches. Years and months use Watched Date.",
   "copy": "Copy summary",
   "copied": "Copied",
-  "failed": "Copy failed"
+  "failed": "Copy failed",
+  "order": "Which date order does your file use?",
+  "mdy": "Month first",
+  "dmy": "Day first"
 }

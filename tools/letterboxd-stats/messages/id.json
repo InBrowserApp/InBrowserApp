@@ -23,5 +23,8 @@
   "note": "Setiap entri dihitung sekali, termasuk saat menonton ulang. Tahun dan bulan diambil dari Watched Date.",
   "copy": "Salin ringkasan",
   "copied": "Tersalin",
-  "failed": "Gagal menyalin"
+  "failed": "Gagal menyalin",
+  "order": "Urutan tanggal apa yang digunakan file Anda?",
+  "mdy": "Bulan dahulu",
+  "dmy": "Hari dahulu"
 }

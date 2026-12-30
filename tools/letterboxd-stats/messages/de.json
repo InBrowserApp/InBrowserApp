@@ -23,5 +23,8 @@
   "note": "Jeder Eintrag zählt einmal, auch bei erneuter Sichtung. Jahr und Monat richten sich nach Watched Date.",
   "copy": "Zusammenfassung kopieren",
   "copied": "Kopiert",
-  "failed": "Kopieren fehlgeschlagen"
+  "failed": "Kopieren fehlgeschlagen",
+  "order": "Welche Datumsreihenfolge verwendet deine Datei?",
+  "mdy": "Monat zuerst",
+  "dmy": "Tag zuerst"
 }

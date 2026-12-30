@@ -23,5 +23,8 @@
   "note": "Varje post räknas en gång, även omtittningar. År och månad hämtas från Watched Date.",
   "copy": "Kopiera sammanfattning",
   "copied": "Kopierat",
-  "failed": "Kunde inte kopiera"
+  "failed": "Kunde inte kopiera",
+  "order": "Vilken datumordning använder filen?",
+  "mdy": "Månad först",
+  "dmy": "Dag först"
 }

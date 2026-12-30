@@ -23,5 +23,8 @@
   "note": "Ogni voce conta una volta, anche se hai rivisto il film. L’anno e il mese si ricavano da Watched Date.",
   "copy": "Copia riepilogo",
   "copied": "Copiato",
-  "failed": "Copia non riuscita"
+  "failed": "Copia non riuscita",
+  "order": "Quale ordine delle date usa il file?",
+  "mdy": "Mese prima",
+  "dmy": "Giorno prima"
 }

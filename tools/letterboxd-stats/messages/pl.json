@@ -23,5 +23,8 @@
   "note": "Każdy wpis liczy się raz, także przy ponownym obejrzeniu filmu. Rok i miesiąc pochodzą z pola Watched Date.",
   "copy": "Kopiuj podsumowanie",
   "copied": "Skopiowano",
-  "failed": "Kopiowanie nie powiodło się"
+  "failed": "Kopiowanie nie powiodło się",
+  "order": "Jaką kolejność dat ma plik?",
+  "mdy": "Najpierw miesiąc",
+  "dmy": "Najpierw dzień"
 }

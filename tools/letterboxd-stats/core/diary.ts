@@ -24,14 +24,23 @@ function bucket() {
   }
 }
 export type Diary = Map<string, ReturnType<typeof bucket>>
-export type Result = Diary | "empty" | "invalid" | "limit"
+export type Order = "mdy" | "dmy"
+export type Request = { file: File; order?: Order }
+export type Result =
+  | Diary
+  | "empty"
+  | "invalid"
+  | "limit"
+  | { sample: string; shortYear: boolean }
 
-export function parse(source: string): Result {
+export function parse(source: string, order?: Order): Result {
   const all = bucket()
   const groups: Diary = new Map()
   const days = new Set<string>()
   const indices = new Map<string, number>()
   let width = 0
+  let sample = ""
+  let shortYear = false
   let error: "invalid" | "limit" | undefined
   Papa.parse<string[]>(source, {
     delimiter: ",",
@@ -68,7 +77,18 @@ export function parse(source: string): Result {
         error = "invalid"
         return parser.abort()
       }
-      const watched = get("Watched Date")
+      let watched = get("Watched Date")
+      // Spreadsheet programs can rewrite the original ISO dates. Never guess the order.
+      const parts = /^(\d{1,2})\/(\d{1,2})\/(\d{2}|\d{4})$/.exec(watched)
+      if (parts) {
+        sample ||= watched
+        const year = parts[3]!
+        if (year.length === 2) shortYear = true
+        const month = parts[order === "mdy" ? 1 : 2]!.padStart(2, "0")
+        const day = parts[order === "mdy" ? 2 : 1]!.padStart(2, "0")
+        watched =
+          (year.length === 2 ? "20" + year : year) + "-" + month + "-" + day
+      }
       const date = parseISODateInput(watched)
       const year = date ? watched.slice(0, 4) : "undated"
       const group = groups.get(year) ?? bucket()
@@ -98,6 +118,7 @@ export function parse(source: string): Result {
   if (error) return error
   if (!width) return "invalid"
   if (!all.views) return "empty"
+  if (sample && !order) return { sample, shortYear }
   const diary: Diary = new Map([["all", all]])
   for (const year of [...groups.keys()].sort(
     (a, b) => (Number(b) || 0) - (Number(a) || 0)

@@ -23,5 +23,8 @@
   "note": "Mỗi mục nhật ký được tính một lần, kể cả khi xem lại. Năm và tháng được lấy từ cột Watched Date.",
   "copy": "Sao chép tóm tắt",
   "copied": "Đã sao chép",
-  "failed": "Sao chép thất bại"
+  "failed": "Sao chép thất bại",
+  "order": "Tệp của bạn dùng thứ tự ngày nào?",
+  "mdy": "Tháng trước",
+  "dmy": "Ngày trước"
 }

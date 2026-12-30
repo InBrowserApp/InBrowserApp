@@ -5,7 +5,7 @@ import { example } from "../example"
 const header = example.split("\n")[0]!
 test("uses viewing dates, counts repeated films and separates unrated entries", () => {
   const result = parse("\uFEFF" + example.replaceAll("\n", "\r\n"))
-  if (!(result instanceof Map)) throw Error(result)
+  if (!(result instanceof Map)) throw Error(String(result))
   expect([...result.keys()]).toEqual(["all", "2025", "2024"])
   expect(result.get("all")).toMatchObject({
     views: 6,
@@ -39,7 +39,7 @@ South",1990,,${score},,tag,${date}`
       row("0", "2024-01-01"),
     ].join("\n")
   )
-  if (!(result instanceof Map)) throw Error(result)
+  if (!(result instanceof Map)) throw Error(String(result))
   expect([...result.keys()]).toEqual(["all", "2025", "2024", "undated"])
   expect(result.get("undated")).toMatchObject({
     views: 2,
@@ -74,31 +74,52 @@ test("rejects other exports, malformed rows and excessive diaries without partia
 
 test("reports decoding errors and oversized files in the worker", async () => {
   const worker = {
-    onmessage: async (_event: { data: Blob }) => {},
+    onmessage: async (_event: { data: { file: Blob } }) => {},
     postMessage: vi.fn(),
   }
   vi.stubGlobal("self", worker)
   try {
     await import("../worker")
-    await worker.onmessage({ data: new Blob([example]) })
+    await worker.onmessage({ data: { file: new Blob([example]) } })
     expect(worker.postMessage).toHaveBeenLastCalledWith(parse(example))
-    await worker.onmessage({ data: new Blob([new Uint8Array([255])]) })
+    await worker.onmessage({
+      data: { file: new Blob([new Uint8Array([255])]) },
+    })
     expect(worker.postMessage).toHaveBeenLastCalledWith("invalid")
-    await worker.onmessage({ data: { size: 16 * 1024 * 1024 + 1 } as Blob })
+    await worker.onmessage({
+      data: { file: { size: 16 * 1024 * 1024 + 1 } as Blob },
+    })
     expect(worker.postMessage).toHaveBeenLastCalledWith("limit")
   } finally {
     vi.unstubAllGlobals()
   }
 })
 
-test("keeps a spreadsheet-formatted date out of the timeline without losing its rating", () => {
+test("asks before interpreting spreadsheet dates and normalizes them with ISO dates", () => {
+  const rows = [
+    header,
+    ",Film,,,,,,03/04/2024",
+    ",Film,,,,,,2/29/24",
+    ",Film,,,,,,2024-02-29",
+  ].join("\n")
+  expect(parse(rows)).toEqual({ sample: "03/04/2024", shortYear: true })
+  const us = parse(rows, "mdy")
+  const eu = parse(rows, "dmy")
+  if (!(us instanceof Map && eu instanceof Map)) throw Error()
+  expect(us.get("all")?.days).toBe(2)
+  expect(us.get("2024")?.months.slice(1, 4)).toEqual([2, 1, 0])
+  expect(eu.get("2024")?.months.slice(1, 4)).toEqual([1, 0, 1])
+  expect(eu.get("undated")?.views).toBe(1)
+})
+
+test("keeps an impossible date out of the timeline without losing its rating", () => {
   const source = [
     "\uFEFFName,Watched Date,Rewatch,Rating,Year,Tags,Date,Letterboxd URI",
-    '"Film, ""Part 2""",03/04/21,Yes,4.5,1999,"home, family",2021-04-03,',
+    '"Film, ""Part 2""",2021-04-31,Yes,4.5,1999,"home, family",2021-04-03,',
     '"Film, ""Part 2""",2020-12-31,,3,1999,,2021-01-03,',
   ].join("\r\n")
   const diary = parse(source)
-  if (!(diary instanceof Map)) throw Error(diary)
+  if (!(diary instanceof Map)) throw Error(String(diary))
   expect([...diary.keys()]).toEqual(["all", "2020", "undated"])
   expect(diary.get("all")).toMatchObject({
     views: 2,
