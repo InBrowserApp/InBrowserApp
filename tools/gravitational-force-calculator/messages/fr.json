@@ -6,7 +6,7 @@
   "force": "Force gravitationnelle",
   "a1": "Accélération du corps 1",
   "a2": "Accélération du corps 2",
-  "hint": "En notation scientifique, saisissez 5.972e24 pour la masse de la Terre en kg.",
+  "hint": "En notation scientifique, saisissez 5,972e24 pour la masse de la Terre en kg.",
   "model": "Les forces ont la même intensité et des sens opposés. L’accélération de chaque corps est dirigée vers l’autre.",
   "invalid": "Saisissez un nombre positif sans séparateur de milliers.",
   "limit": "Utilisez au maximum 48 caractères et un exposant compris entre −100 et 100.",

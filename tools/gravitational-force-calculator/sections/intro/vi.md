@@ -10,6 +10,6 @@ Hai vật hút nhau bằng hai lực có cùng độ lớn. Chia độ lớn c�
 
 ## Ví dụ về vệ tinh ở độ cao 400 km
 
-Với vệ tinh có khối lượng 1000 kg, lấy khối lượng Trái Đất xấp xỉ `5.972e24` kg. Cộng độ cao 400 km với bán kính trung bình của Trái Đất là 6371 km rồi nhập khoảng cách **6771 km**. Lực hấp dẫn xấp xỉ 8694 N và gia tốc của vệ tinh xấp xỉ 8,694 m/s².
+Với vệ tinh có khối lượng 1000 kg, lấy khối lượng Trái Đất xấp xỉ `5,972e24` kg. Cộng độ cao 400 km với bán kính trung bình của Trái Đất là 6371 km rồi nhập khoảng cách **6771 km**. Lực hấp dẫn xấp xỉ 8694 N và gia tốc của vệ tinh xấp xỉ 8,694 m/s².
 
 Công thức cho biết lực hút ở khoảng cách đã chọn giữa các chất điểm hoặc các vật không chồng lấn có phân bố khối lượng đối xứng cầu. Với quãng rơi ngắn gần mặt đất và gia tốc gần như không đổi, hãy dùng [máy tính rơi tự do](../free-fall-calculator/).

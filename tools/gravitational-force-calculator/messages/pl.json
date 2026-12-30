@@ -6,7 +6,7 @@
   "force": "Siła grawitacji",
   "a1": "Przyspieszenie ciała 1",
   "a2": "Przyspieszenie ciała 2",
-  "hint": "Aby podać masę Ziemi w kg w notacji naukowej, wpisz 5.972e24.",
+  "hint": "Aby podać masę Ziemi w kg w notacji naukowej, wpisz 5,972e24.",
   "model": "Siły mają tę samą wartość i przeciwne zwroty. Przyspieszenie każdego ciała jest skierowane ku drugiemu.",
   "invalid": "Wpisz liczbę dodatnią bez separatorów tysięcy.",
   "limit": "Użyj do 48 znaków i wykładnika od −100 do 100.",

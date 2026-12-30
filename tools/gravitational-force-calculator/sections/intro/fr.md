@@ -10,6 +10,6 @@ Les deux corps s’attirent avec des forces de même intensité. En divisant la 
 
 ## Exemple d’un satellite à 400 km d’altitude
 
-Pour un satellite de 1 000 kg, prenez une masse terrestre d’environ `5.972e24` kg. Ajoutez les 400 km d’altitude au rayon moyen de la Terre de 6 371 km et saisissez **6 771 km** comme distance. La force vaut environ 8 694 N et l’accélération du satellite environ 8,694 m/s².
+Pour un satellite de 1000 kg, prenez une masse terrestre d’environ `5,972e24` kg. Ajoutez les 400 km d’altitude au rayon moyen de la Terre de 6371 km et saisissez **6771 km** comme distance. La force vaut environ 8694 N et l’accélération du satellite environ 8,694 m/s².
 
 La formule donne l’attraction à la distance indiquée pour des masses ponctuelles ou des corps sans chevauchement dont la répartition de masse présente une symétrie sphérique. Pour une chute courte près du sol à accélération quasi constante, utilisez le [calculateur de chute libre](../free-fall-calculator/).

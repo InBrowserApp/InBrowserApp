@@ -10,6 +10,6 @@ Ciała przyciągają się siłami o tej samej wartości. Dzieląc siłę przez m
 
 ## Przykład satelity na wysokości 400 km
 
-Dla satelity o masie 1000 kg przyjmij masę Ziemi równą około `5.972e24` kg. Dodaj wysokość 400 km do średniego promienia Ziemi 6371 km i wpisz odległość **6771 km**. Siła wynosi około 8694 N, a przyspieszenie satelity około 8,694 m/s².
+Dla satelity o masie 1000 kg przyjmij masę Ziemi równą około `5,972e24` kg. Dodaj wysokość 400 km do średniego promienia Ziemi 6371 km i wpisz odległość **6771 km**. Siła wynosi około 8694 N, a przyspieszenie satelity około 8,694 m/s².
 
 Wzór określa siłę przyciągania przy danej odległości dla mas punktowych lub nienakładających się ciał o sferycznie symetrycznym rozkładzie masy. Dla krótkich spadków blisko powierzchni Ziemi przy niemal stałym przyspieszeniu użyj [kalkulatora spadku swobodnego](../free-fall-calculator/).

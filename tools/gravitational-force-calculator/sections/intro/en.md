@@ -10,6 +10,6 @@ Each body feels a force of the same magnitude toward the other. Dividing that fo
 
 ## Satellite example — radius plus altitude
 
-For a 1,000 kg satellite 400 km above Earth, use Earth’s approximate mass of `5.972e24` kg and add the altitude to the mean radius of 6,371 km. Enter **6,771 km** as the distance. The force is about 8,694 N and the satellite’s acceleration is about 8.694 m/s².
+For a 1000 kg satellite 400 km above Earth, use Earth’s approximate mass of `5.972e24` kg and add the altitude to the mean radius of 6371 km. Enter **6771 km** as the distance. The force is about 8694 N and the satellite’s acceleration is about 8.694 m/s².
 
 The formula applies to point masses or non-overlapping bodies with spherically symmetric mass distributions. It gives the attraction at the specified separation. For short drops near Earth’s surface with nearly constant acceleration, use the [Free Fall Calculator](../free-fall-calculator/).

@@ -10,6 +10,6 @@ Beide Körper ziehen sich mit gleich großen Kräften an. Teilt man die Kraft du
 
 ## Satellit als Beispiel: Erdradius plus Höhe
 
-Ein Satellit mit 1000 kg befindet sich 400 km über der Erde. Verwende für die Erdmasse etwa `5.972e24` kg und addiere die Höhe zum mittleren Erdradius von 6371 km. Gib **6771 km** als Abstand ein. Die Kraft beträgt rund 8694 N und die Beschleunigung des Satelliten etwa 8,694 m/s².
+Ein Satellit mit 1000 kg befindet sich 400 km über der Erde. Verwende für die Erdmasse etwa `5,972e24` kg und addiere die Höhe zum mittleren Erdradius von 6371 km. Gib **6771 km** als Abstand ein. Die Kraft beträgt rund 8694 N und die Beschleunigung des Satelliten etwa 8,694 m/s².
 
 Die Formel liefert die Anziehung bei diesem Abstand für Punktmassen oder für Körper mit kugelsymmetrischer Massenverteilung, die sich nicht überschneiden. Für kurze Fallstrecken nahe der Erdoberfläche mit nahezu konstanter Beschleunigung nutze den [Rechner für den freien Fall](../free-fall-calculator/).

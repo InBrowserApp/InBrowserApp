@@ -10,6 +10,6 @@ Cisimler birbirini eşit büyüklükte kuvvetlerle çeker. Kuvveti her cismin ke
 
 ## 400 km yükseklikteki uydu örneği
 
-1000 kg kütleli bir uydu için Dünya’nın kütlesini yaklaşık `5.972e24` kg alın. Dünya’nın ortalama yarıçapı olan 6371 km’ye 400 km ekleyip uzaklığı **6771 km** girin. Kuvvet yaklaşık 8694 N, uydunun ivmesi yaklaşık 8,694 m/s² olur.
+1000 kg kütleli bir uydu için Dünya’nın kütlesini yaklaşık `5,972e24` kg alın. Dünya’nın ortalama yarıçapı olan 6371 km’ye 400 km ekleyip uzaklığı **6771 km** girin. Kuvvet yaklaşık 8694 N, uydunun ivmesi yaklaşık 8,694 m/s² olur.
 
 Formül, noktasal kütleler veya kütle dağılımı küresel simetrik olan ve örtüşmeyen cisimler arasındaki çekimi verilen uzaklıkta hesaplar. Yere yakın, ivmenin yaklaşık sabit olduğu kısa düşüşler için [serbest düşüş hesaplama aracını](../free-fall-calculator/) kullanın.

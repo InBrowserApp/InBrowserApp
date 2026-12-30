@@ -6,7 +6,7 @@
   "force": "Gravitationskraft",
   "a1": "Beschleunigung von Körper 1",
   "a2": "Beschleunigung von Körper 2",
-  "hint": "Die Erdmasse in kg gibst du in wissenschaftlicher Schreibweise als 5.972e24 ein.",
+  "hint": "Die Erdmasse in kg gibst du in wissenschaftlicher Schreibweise als 5,972e24 ein.",
   "model": "Die Kräfte sind gleich groß und entgegengesetzt gerichtet. Jeder Körper wird zum anderen hin beschleunigt.",
   "invalid": "Gib eine positive Zahl ohne Tausendertrennzeichen ein.",
   "limit": "Verwende höchstens 48 Zeichen und einen Exponenten von −100 bis 100.",

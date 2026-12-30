@@ -10,6 +10,6 @@ Kropparna drar i varandra med lika stora krafter. Dividera kraften med respektiv
 
 ## Exempel med en satellit på 400 km höjd
 
-För en satellit på 1000 kg använder du jordens massa på ungefär `5.972e24` kg. Lägg till höjden 400 km till jordens medelradie på 6371 km och ange **6771 km** som avstånd. Kraften är cirka 8694 N och satellitens acceleration cirka 8,694 m/s².
+För en satellit på 1000 kg använder du jordens massa på ungefär `5,972e24` kg. Lägg till höjden 400 km till jordens medelradie på 6371 km och ange **6771 km** som avstånd. Kraften är cirka 8694 N och satellitens acceleration cirka 8,694 m/s².
 
 Formeln ger attraktionskraften vid angivet avstånd för punktmassor eller kroppar som inte överlappar och har sfäriskt symmetrisk massfördelning. För korta fall nära marken med nästan konstant acceleration kan du använda [kalkylatorn för fritt fall](../free-fall-calculator/).

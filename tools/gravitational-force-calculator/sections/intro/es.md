@@ -10,6 +10,6 @@ Ambos cuerpos se atraen con fuerzas de igual magnitud. Al dividir la fuerza por 
 
 ## Ejemplo de un satélite a una altura de 400 km
 
-Para un satélite de 1000 kg, usa una masa terrestre aproximada de `5.972e24` kg. Suma los 400 km de altura al radio medio de la Tierra de 6371 km e introduce **6771 km** como distancia. La fuerza es de unos 8694 N y la aceleración del satélite es de aproximadamente 8,694 m/s².
+Para un satélite de 1000 kg, usa una masa terrestre aproximada de `5,972e24` kg. Suma los 400 km de altura al radio medio de la Tierra de 6371 km e introduce **6771 km** como distancia. La fuerza es de unos 8694 N y la aceleración del satélite es de aproximadamente 8,694 m/s².
 
 La fórmula da la atracción a la distancia indicada para masas puntuales o cuerpos que no se solapan y cuya masa se distribuye con simetría esférica. Para recorridos cortos cerca de la superficie terrestre con aceleración casi constante, usa la [calculadora de caída libre](../free-fall-calculator/).

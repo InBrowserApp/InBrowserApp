@@ -10,6 +10,6 @@ Legemene trekker på hverandre med like store krefter. Deler du kraften på mass
 
 ## Eksempel med en satellitt 400 km over jorda
 
-For en satellitt på 1000 kg bruker du jordas masse på omtrent `5.972e24` kg. Legg høyden på 400 km til jordas middelradius på 6371 km og oppgi **6771 km** som avstand. Kraften er omtrent 8694 N og satellittens akselerasjon omtrent 8,694 m/s².
+For en satellitt på 1000 kg bruker du jordas masse på omtrent `5,972e24` kg. Legg høyden på 400 km til jordas middelradius på 6371 km og oppgi **6771 km** som avstand. Kraften er omtrent 8694 N og satellittens akselerasjon omtrent 8,694 m/s².
 
 Formelen gir tiltrekningen ved angitt avstand for punktmasser eller legemer som ikke overlapper og har kulesymmetrisk massefordeling. For korte fall nær bakken med nesten konstant akselerasjon kan du bruke [kalkulatoren for fritt fall](../free-fall-calculator/).

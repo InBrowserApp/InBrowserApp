@@ -10,6 +10,6 @@ I corpi si attraggono con forze di uguale intensità. Dividendo la forza per cia
 
 ## Esempio di un satellite a 400 km di quota
 
-Per un satellite di 1000 kg usa come massa della Terra circa `5.972e24` kg. Somma i 400 km di quota al raggio medio terrestre di 6371 km e inserisci **6771 km** come distanza. La forza è circa 8694 N e l’accelerazione del satellite circa 8,694 m/s².
+Per un satellite di 1000 kg usa come massa della Terra circa `5,972e24` kg. Somma i 400 km di quota al raggio medio terrestre di 6371 km e inserisci **6771 km** come distanza. La forza è circa 8694 N e l’accelerazione del satellite circa 8,694 m/s².
 
 La formula fornisce l’attrazione alla distanza indicata per masse puntiformi o corpi non sovrapposti con distribuzione di massa a simmetria sferica. Per brevi cadute vicino al suolo con accelerazione quasi costante, usa il [calcolatore della caduta libera](../free-fall-calculator/).

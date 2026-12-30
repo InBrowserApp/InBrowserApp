@@ -10,6 +10,6 @@ Kedua benda saling menarik dengan gaya yang sama besar. Membagi gaya dengan mass
 
 ## Contoh satelit pada ketinggian 400 km
 
-Untuk satelit bermassa 1000 kg, gunakan massa Bumi sekitar `5.972e24` kg. Tambahkan ketinggian 400 km pada jari-jari rata-rata Bumi sebesar 6371 km, lalu masukkan jarak **6771 km**. Gaya gravitasi sekitar 8694 N dan percepatan satelit sekitar 8,694 m/s².
+Untuk satelit bermassa 1000 kg, gunakan massa Bumi sekitar `5,972e24` kg. Tambahkan ketinggian 400 km pada jari-jari rata-rata Bumi sebesar 6371 km, lalu masukkan jarak **6771 km**. Gaya gravitasi sekitar 8694 N dan percepatan satelit sekitar 8,694 m/s².
 
 Rumus ini menghitung gaya tarik pada jarak tertentu antara massa titik atau benda yang tidak saling tumpang tindih dan distribusi massanya simetris bola. Untuk benda yang jatuh dari ketinggian rendah dekat permukaan Bumi dengan percepatan hampir konstan, gunakan [kalkulator jatuh bebas](../free-fall-calculator/).

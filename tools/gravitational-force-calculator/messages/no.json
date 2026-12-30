@@ -6,7 +6,7 @@
   "force": "Gravitasjonskraft",
   "a1": "Akselerasjon til legeme 1",
   "a2": "Akselerasjon til legeme 2",
-  "hint": "Skriv 5.972e24 for jordas masse i kg på standardform.",
+  "hint": "Skriv 5,972e24 for jordas masse i kg på standardform.",
   "model": "Kreftene er like store og motsatt rettet. Hvert legeme akselererer mot det andre.",
   "invalid": "Oppgi et positivt tall uten tusenskilletegn.",
   "limit": "Bruk høyst 48 tegn og en eksponent fra −100 til 100.",
