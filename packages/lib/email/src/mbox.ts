@@ -9,6 +9,7 @@ type Entry = MailSummary & {
   recordStart: number
   recordEnd: number
   byteCounted: boolean
+  headersTruncated?: boolean
   messageId?: string
   replyIds?: string[]
 }
@@ -87,6 +88,7 @@ export async function indexMbox(file: Blob, { threadHeaders = false } = {}) {
   let start = -1
   let headers = emptyHeaders(threadHeaders)
   let header: Header | undefined
+  let headersTruncated = false
   let hasHeaders = false
   let contentLength: number | undefined
   let bodyEnd = 0
@@ -102,6 +104,7 @@ export async function indexMbox(file: Blob, { threadHeaders = false } = {}) {
       recordStart,
       recordEnd: end,
       byteCounted: bodyEnd > 0,
+      ...(headersTruncated && { headersTruncated }),
       ...(threadHeaders
         ? {
             messageId: messageIds(headers["message-id"] ?? "")[0],
@@ -125,6 +128,7 @@ export async function indexMbox(file: Blob, { threadHeaders = false } = {}) {
       start = offset + length
       headers = emptyHeaders(threadHeaders)
       header = undefined
+      headersTruncated = false
       hasHeaders = false
       contentLength = undefined
       bodyEnd = 0
@@ -133,6 +137,7 @@ export async function indexMbox(file: Blob, { threadHeaders = false } = {}) {
     }
     if (!readingHeaders) return
     if (offset + length - start > headerLimit) {
+      headersTruncated = true
       readingHeaders = false
       return
     }

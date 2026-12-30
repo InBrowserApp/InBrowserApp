@@ -17,5 +17,6 @@
   "messageId": "邮件 ID",
   "invalid": "未找到 MBOX 邮件。请先解压 ZIP 文件。如果使用 Thunderbird，请选择不带 .msf 扩展名的邮箱文件。",
   "failed": "无法创建 CSV。请尝试使用较小的邮箱文件，或关闭其他标签页后重试。",
-  "clear": "清除"
+  "clear": "清除",
+  "headerLimit": "每封邮件的邮件头最多读取前 64 KiB。超出这一范围的字段在 CSV 中可能会留空。"
 }

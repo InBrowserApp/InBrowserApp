@@ -17,5 +17,6 @@
   "messageId": "Meddelande-ID",
   "invalid": "Inga MBOX-meddelanden hittades. Packa upp ZIP-filer först. För Thunderbird väljer du brevlådefilen utan filändelsen .msf.",
   "failed": "Det gick inte att skapa CSV-filen. Prova med en mindre brevlåda eller stäng andra flikar och försök igen.",
-  "clear": "Rensa"
+  "clear": "Rensa",
+  "headerLimit": "Verktyget läser högst 64 KiB av varje meddelandehuvud. Fält som ligger utanför den gränsen kan bli tomma i CSV-filen."
 }

@@ -17,5 +17,6 @@
   "messageId": "Bericht-ID",
   "invalid": "Geen MBOX-berichten gevonden. Pak ZIP-bestanden eerst uit. Kies voor Thunderbird het postvakbestand zonder de extensie .msf.",
   "failed": "Het CSV-bestand kon niet worden gemaakt. Probeer een kleiner postvakbestand of sluit andere tabbladen en probeer het opnieuw.",
-  "clear": "Wissen"
+  "clear": "Wissen",
+  "headerLimit": "De converter leest per bericht maximaal 64 KiB aan berichtkoppen. Velden voorbij die grens kunnen in het CSV-bestand leeg blijven."
 }

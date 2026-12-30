@@ -17,5 +17,6 @@
   "messageId": "ID da mensagem",
   "invalid": "Nenhuma mensagem MBOX encontrada. Extraia os arquivos ZIP primeiro. Para o Thunderbird, escolha o arquivo da caixa de correio sem a extensão .msf.",
   "failed": "Não foi possível criar o CSV. Tente usar uma caixa de correio menor ou feche outras abas e tente novamente.",
-  "clear": "Limpar"
+  "clear": "Limpar",
+  "headerLimit": "O conversor lê até 64 KiB de cabeçalhos por mensagem. Os campos que ultrapassarem esse limite podem ficar em branco no CSV."
 }

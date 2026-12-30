@@ -17,5 +17,6 @@
   "messageId": "Identifiant du message",
   "invalid": "Aucun message MBOX trouvé. Décompressez d’abord les fichiers ZIP. Pour Thunderbird, choisissez le fichier de boîte aux lettres sans l’extension .msf.",
   "failed": "Impossible de créer le CSV. Essayez une boîte aux lettres plus petite ou fermez d’autres onglets avant de réessayer.",
-  "clear": "Effacer"
+  "clear": "Effacer",
+  "headerLimit": "Le convertisseur lit jusqu’à 64 KiB d’en-têtes par message. Les champs situés au-delà de cette limite peuvent rester vides dans le CSV."
 }

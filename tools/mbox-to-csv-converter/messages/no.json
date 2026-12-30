@@ -17,5 +17,6 @@
   "messageId": "Meldings-ID",
   "invalid": "Fant ingen MBOX-meldinger. Pakk ut ZIP-filer først. For Thunderbird velger du postkassefilen uten filtypen .msf.",
   "failed": "Kunne ikke lage CSV-filen. Prøv med en mindre postkasse, eller lukk andre faner og prøv igjen.",
-  "clear": "Tøm"
+  "clear": "Tøm",
+  "headerLimit": "Verktøyet leser opptil 64 KiB av meldingshodet i hver e-post. Felt utover denne grensen kan bli stående tomme i CSV-filen."
 }

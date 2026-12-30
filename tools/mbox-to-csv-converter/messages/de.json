@@ -17,5 +17,6 @@
   "messageId": "Nachrichten-ID",
   "invalid": "Keine MBOX-Nachrichten gefunden. Entpacke ZIP-Dateien zuerst. Wähle bei Thunderbird die Postfachdatei ohne die Endung .msf.",
   "failed": "Die CSV-Datei konnte nicht erstellt werden. Versuche es mit einem kleineren Postfach oder schließe andere Tabs und versuche es erneut.",
-  "clear": "Leeren"
+  "clear": "Leeren",
+  "headerLimit": "Der Konverter liest pro Nachricht bis zu 64 KiB an Kopfzeilen. Felder jenseits dieser Grenze können in der CSV-Datei leer bleiben."
 }

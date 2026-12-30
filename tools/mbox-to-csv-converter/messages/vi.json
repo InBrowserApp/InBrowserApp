@@ -17,5 +17,6 @@
   "messageId": "ID thư",
   "invalid": "Không tìm thấy thư MBOX. Hãy giải nén tệp ZIP trước. Với Thunderbird, chọn tệp hộp thư không có đuôi .msf.",
   "failed": "Không thể tạo tệp CSV. Hãy chọn hộp thư nhỏ hơn hoặc đóng các thẻ khác trong trình duyệt rồi thử lại.",
-  "clear": "Xóa"
+  "clear": "Xóa",
+  "headerLimit": "Công cụ đọc tối đa 64 KiB dữ liệu ở phần đầu mỗi thư. Các trường nằm ngoài giới hạn này có thể bị bỏ trống trong tệp CSV."
 }

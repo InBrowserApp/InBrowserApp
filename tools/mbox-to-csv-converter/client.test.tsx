@@ -52,12 +52,14 @@ test("converts the sample and downloads the resulting CSV", () => {
   worker.reply({
     kind: "ready",
     count: 12,
+    headersTruncated: true,
     csv,
     preview: [["", "", "", "Hello", ""]],
   })
   expect(screen.getByRole("status").textContent).toContain(
     "Total messages (12)"
   )
+  expect(screen.getByRole("alert").textContent).toBe(messages.headerLimit)
   expect(screen.getByText(messages.limited)).toBeTruthy()
   expect(screen.getByText("Hello")).toBeTruthy()
   fireEvent.click(screen.getByRole("button", { name: messages.download }))
@@ -89,7 +91,13 @@ test("can retry with an extensionless mailbox and cancel conversion", () => {
   const last = workers.at(-1)!
   fireEvent.click(screen.getByRole("button", { name: messages.cancel }))
   expect(last.terminate).toHaveBeenCalled()
-  last.reply({ kind: "ready", count: 1, preview: [], csv: new Blob() })
+  last.reply({
+    kind: "ready",
+    count: 1,
+    headersTruncated: false,
+    preview: [],
+    csv: new Blob(),
+  })
   expect(screen.queryByRole("button", { name: messages.download })).toBeNull()
 })
 
@@ -102,6 +110,7 @@ test("names the download when the source is just .mbox", () => {
   workers[0]!.reply({
     kind: "ready",
     count: 1,
+    headersTruncated: false,
     preview: [["", "", "", "Hello", ""]],
     csv,
   })

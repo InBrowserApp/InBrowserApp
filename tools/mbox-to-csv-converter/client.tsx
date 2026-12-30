@@ -14,7 +14,7 @@ import { sampleMailbox } from "./sample"
 import type messages from "./messages/en.json"
 import type { Reply } from "./worker"
 
-type Job = { file: File } & (Reply | { kind: "indexing" })
+type Job = { name: string } & (Reply | { kind: "indexing" })
 
 export default function Client({
   lang,
@@ -41,11 +41,12 @@ export default function Client({
     picker.current?.focus()
   }
   function choose(file: File) {
-    setJob({ file, kind: "indexing" })
+    const { name } = file
+    setJob({ name, kind: "indexing" })
     run(
       file,
-      (reply) => setJob({ file, ...reply }),
-      () => setJob({ file, kind: "failed" })
+      (reply) => setJob({ name, ...reply }),
+      () => setJob({ name, kind: "failed" })
     )
   }
 
@@ -55,7 +56,7 @@ export default function Client({
         {busy ? m.indexing : messageCount}
       </p>
       <FileDropPicker
-        name={job?.file.name ?? ""}
+        name={job?.name ?? ""}
         buttonRef={picker}
         accept=""
         formats=".mbox"
@@ -99,7 +100,7 @@ export default function Client({
                   onClick={() =>
                     downloadBlob(
                       job.csv,
-                      `${job.file.name.replace(/\.mbox$/i, "") || "mailbox"}.csv`
+                      `${job.name.replace(/\.mbox$/i, "") || "mailbox"}.csv`
                     )
                   }
                 >
@@ -108,6 +109,11 @@ export default function Client({
                 </Button>
               </div>
             </div>
+            {job.headersTruncated && (
+              <Alert>
+                <AlertDescription>{m.headerLimit}</AlertDescription>
+              </Alert>
+            )}
             <div>
               <h2 className="font-medium">{m.preview}</h2>
               {job.count > job.preview.length && (

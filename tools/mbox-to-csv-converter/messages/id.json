@@ -17,5 +17,6 @@
   "messageId": "ID pesan",
   "invalid": "Tidak ada pesan MBOX yang ditemukan. Ekstrak file ZIP terlebih dahulu. Untuk Thunderbird, pilih file kotak surat tanpa ekstensi .msf.",
   "failed": "File CSV gagal dibuat. Coba gunakan file kotak surat yang lebih kecil atau tutup tab lain, lalu coba lagi.",
-  "clear": "Hapus"
+  "clear": "Hapus",
+  "headerLimit": "Konverter membaca hingga 64 KiB data header per pesan. Kolom untuk data di luar batas tersebut bisa kosong di CSV."
 }

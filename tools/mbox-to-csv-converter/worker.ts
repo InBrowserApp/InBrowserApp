@@ -6,7 +6,13 @@ import {
 } from "@workspace/record-csv/preview"
 
 export type Reply =
-  | { kind: "ready"; count: number; preview: string[][]; csv: Blob }
+  | {
+      kind: "ready"
+      count: number
+      headersTruncated: boolean
+      preview: string[][]
+      csv: Blob
+    }
   | { kind: "invalid" | "failed" }
 
 self.onmessage = async ({ data }: MessageEvent<File>) => {
@@ -39,6 +45,7 @@ self.onmessage = async ({ data }: MessageEvent<File>) => {
     reply = {
       kind: "ready",
       count: entries.length,
+      headersTruncated: entries.some((entry) => entry.headersTruncated),
       preview,
       csv: new Blob(parts, { type: "text/csv;charset=utf-8" }),
     }

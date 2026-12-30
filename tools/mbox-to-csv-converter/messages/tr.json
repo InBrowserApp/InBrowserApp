@@ -17,5 +17,6 @@
   "messageId": "İleti kimliği",
   "invalid": "MBOX iletisi bulunamadı. Önce ZIP dosyalarını çıkarın. Thunderbird için .msf uzantısı olmayan posta kutusu dosyasını seçin.",
   "failed": "CSV dosyası oluşturulamadı. Daha küçük bir posta kutusu seçin veya diğer sekmeleri kapatıp yeniden deneyin.",
-  "clear": "Temizle"
+  "clear": "Temizle",
+  "headerLimit": "Dönüştürücü her iletinin üst bilgilerinin ilk 64 KiB’lık bölümünü okur. Bu sınırın ötesindeki alanlar CSV’de boş kalabilir."
 }
