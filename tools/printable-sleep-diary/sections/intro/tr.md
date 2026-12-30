@@ -10,7 +10,7 @@ Bu gece başlamak için yarının tarihini seçin. Gece çalışıyorsanız ana 
 
 Saat 22:30'da yatağa girdiğinizi, 23:00'e kadar okuduğunuzu ve uykuya dalmanızın 20 dakika sürdüğünü varsayın. İki kez, 10 ve 15 dakika boyunca uyandınız; son kez 07:00'de uyandınız ve 07:15'te kalktınız.
 
-- 23:00 ile 07:00 arası 8 saattir. [Süre hesaplayıcı](../duration-calculator/) bu aralığı hesaplamanıza yardımcı olabilir.
+- 23:00 ile 07:00 arası 8 saattir. [Süre hesaplayıcı](../time-diff-calculator/) bu aralığı hesaplamanıza yardımcı olabilir.
 - Uykuya dalmak için geçen 20 dakika ile gece uyanık kaldığınız 25 dakikayı çıkarın. Tahmini uyku süresi **7 saat 15 dakikadır**.
 - Okuma süresi ve uyandıktan sonraki 15 dakika uyku değil, yatakta geçirilen süredir. Kestirmeleri ayrıca not edin. Gece saatler değiştiyse gerçekten geçen süreyi kullanın.
 

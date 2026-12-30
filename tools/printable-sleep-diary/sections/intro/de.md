@@ -10,7 +10,7 @@ Wenn du heute Nacht anfangen möchtest, wähle das morgige Datum. Bei Nachtarbei
 
 Angenommen, du gehst um 22:30 ins Bett, liest bis 23:00 und brauchst 20 Minuten zum Einschlafen. Du wachst zweimal für 10 und 15 Minuten auf, erwachst endgültig um 07:00 und stehst um 07:15 auf.
 
-- Von 23:00 bis 07:00 sind es 8 Stunden. Der [Dauerrechner](../duration-calculator/) hilft bei diesem Zeitraum.
+- Von 23:00 bis 07:00 sind es 8 Stunden. Der [Dauerrechner](../time-diff-calculator/) hilft bei diesem Zeitraum.
 - Ziehe 20 Minuten Einschlafzeit und 25 Minuten nächtliches Wachsein ab. Der geschätzte Schlaf beträgt **7 Stunden 15 Minuten**.
 - Die Lesezeit und die 15 Minuten nach dem Aufwachen zählen zur Bettzeit, nicht zum Schlaf. Notiere Nickerchen separat. Bei einer Zeitumstellung verwende die tatsächlich verstrichene Zeit.
 

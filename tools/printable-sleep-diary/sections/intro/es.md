@@ -10,7 +10,7 @@ Para empezar esta noche, elige la fecha de mañana. Si trabajas de noche, usa la
 
 Supongamos que te acostaste a las 22:30, leíste hasta las 23:00 y tardaste 20 minutos en dormirte. Despertaste dos veces durante 10 y 15 minutos, despertaste por última vez a las 07:00 y te levantaste a las 07:15.
 
-- De 23:00 a 07:00 hay 8 horas. La [calculadora de duración](../duration-calculator/) puede ayudarte con este intervalo.
+- De 23:00 a 07:00 hay 8 horas. La [calculadora de duración](../time-diff-calculator/) puede ayudarte con este intervalo.
 - Resta los 20 minutos hasta dormirte y los 25 minutos despierto durante la noche. El sueño estimado fue de **7 horas y 15 minutos**.
 - El tiempo de lectura y los 15 minutos después de despertar cuentan como tiempo en cama, no como sueño. Anota las siestas por separado. Si cambió la hora durante la noche, usa el tiempo transcurrido.
 

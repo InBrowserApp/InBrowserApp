@@ -10,7 +10,7 @@ Velg morgendagens dato for å begynne i natt. Jobber du om natten, bruker du dat
 
 Tenk deg at du la deg kl. 22:30, leste til 23:00 og brukte 20 minutter på å sovne. Du våknet to ganger i 10 og 15 minutter, våknet for siste gang kl. 07:00 og sto opp kl. 07:15.
 
-- Fra 23:00 til 07:00 er det 8 timer. [Varighetskalkulatoren](../duration-calculator/) kan hjelpe med dette intervallet.
+- Fra 23:00 til 07:00 er det 8 timer. [Varighetskalkulatoren](../time-diff-calculator/) kan hjelpe med dette intervallet.
 - Trekk fra de 20 minuttene det tok å sovne og 25 minutter våken om natten. Anslått søvn var **7 timer og 15 minutter**.
 - Lesetiden og de 15 minuttene etter oppvåkning regnes som tid i sengen, ikke søvn. Noter høneblunder separat. Hvis klokken ble stilt om natten, bruk faktisk medgått tid.
 

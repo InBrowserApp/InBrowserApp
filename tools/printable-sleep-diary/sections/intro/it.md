@@ -10,7 +10,7 @@ Per iniziare stanotte, scegli la data di domani. Se lavori di notte, usa la data
 
 Supponi di andare a letto alle 22:30, leggere fino alle 23:00 e impiegare 20 minuti per addormentarti. Ti svegli due volte per 10 e 15 minuti, ti svegli definitivamente alle 07:00 e ti alzi alle 07:15.
 
-- Dalle 23:00 alle 07:00 sono 8 ore. Il [calcolatore di durata](../duration-calculator/) può aiutarti con questo intervallo.
+- Dalle 23:00 alle 07:00 sono 8 ore. Il [calcolatore di durata](../time-diff-calculator/) può aiutarti con questo intervallo.
 - Sottrai i 20 minuti per addormentarti e i 25 minuti di veglia notturna. Il sonno stimato è di **7 ore e 15 minuti**.
 - Il tempo di lettura e i 15 minuti dopo il risveglio sono tempo a letto, non sonno. Annota i sonnellini separatamente. Se durante la notte cambia l’ora, usa il tempo trascorso.
 

@@ -10,7 +10,7 @@ Untuk bermula malam ini, pilih tarikh esok. Jika anda bekerja syif malam, gunaka
 
 Katakan anda masuk ke katil pada 22:30, membaca hingga 23:00 dan mengambil 20 minit untuk tertidur. Anda terjaga dua kali selama 10 dan 15 minit, bangun buat kali terakhir pada 07:00 dan keluar dari katil pada 07:15.
 
-- Dari 23:00 hingga 07:00 ialah 8 jam. [Kalkulator tempoh](../duration-calculator/) boleh membantu mengira selang ini.
+- Dari 23:00 hingga 07:00 ialah 8 jam. [Kalkulator tempoh](../time-diff-calculator/) boleh membantu mengira selang ini.
 - Tolak 20 minit untuk tertidur dan 25 minit berjaga pada waktu malam. Anggaran tidur ialah **7 jam 15 minit**.
 - Masa membaca dan 15 minit selepas bangun dikira sebagai masa di katil, bukan tidur. Catat tidur sebentar secara berasingan. Jika jam berubah semalaman, gunakan masa sebenar yang berlalu.
 

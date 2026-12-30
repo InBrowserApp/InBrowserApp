@@ -8,7 +8,7 @@ To start tonight, choose tomorrow’s date. If you work nights, use the date you
 
 ## How to estimate total sleep
 
-Suppose you got into bed at 22:30, tried to sleep at 23:00 and fell asleep about 20 minutes later. You woke twice for 10 and 15 minutes, woke for the last time at 07:00 and got up at 07:15. The [interval from 23:00 to 07:00](../duration-calculator/) is 8 hours. Subtract 20 minutes to fall asleep and 25 minutes awake overnight to get **7 hours 15 minutes of sleep**. Keep naps separate. If the clocks changed overnight, use the actual elapsed time.
+Suppose you got into bed at 22:30, tried to sleep at 23:00 and fell asleep about 20 minutes later. You woke twice for 10 and 15 minutes, woke for the last time at 07:00 and got up at 07:15. The [interval from 23:00 to 07:00](../time-diff-calculator/) is 8 hours. Subtract 20 minutes to fall asleep and 25 minutes awake overnight to get **7 hours 15 minutes of sleep**. Keep naps separate. If the clocks changed overnight, use the actual elapsed time.
 
 ## What to write each morning
 
