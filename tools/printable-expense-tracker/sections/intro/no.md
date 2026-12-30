@@ -12,4 +12,4 @@ Har du ført kortkjøpet, lar du betalingen av kredittkortregningen stå utenfor
 
 ## Sammenlign utgiftene med budsjettet
 
-Bruk de samme kategoriene på alle ark. Legg sammen summene for perioden og sammenlign hver kategori med planen i [kalkulatoren for månedsbudsjett](../monthly-budget-calculator/). På en fellestur kan hver person føre sitt eget ark. Legg inn det hver har betalt i [kalkulatoren for deling av utgifter](../group-expense-calculator/).
+Bruk de samme kategoriene på alle ark. Legg sammen summene for perioden og sammenlign hver kategori med planen i [kalkulatoren for månedsbudsjett](../monthly-budget-calculator/). På en fellestur kan hver person føre sitt eget ark. Ta bare med utgifter som alle har blitt enige om å dele likt. Legg inn det hver har betalt i [kalkulatoren for deling av utgifter](../group-expense-calculator/).

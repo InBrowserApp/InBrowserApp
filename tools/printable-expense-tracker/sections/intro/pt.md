@@ -12,4 +12,4 @@ Se já registrou a compra no cartão, não conte também o pagamento da fatura. 
 
 ## Compare os gastos com o orçamento
 
-Use as mesmas categorias em todas as páginas. Some os totais das páginas do período e compare os gastos por categoria com os valores planejados na [calculadora de orçamento mensal](../monthly-budget-calculator/). Em viagens em grupo, use uma folha por pessoa e informe o total pago por cada uma na [calculadora de divisão de despesas](../group-expense-calculator/).
+Use as mesmas categorias em todas as páginas. Some os totais das páginas do período e compare os gastos por categoria com os valores planejados na [calculadora de orçamento mensal](../monthly-budget-calculator/). Em viagens em grupo, use uma folha por pessoa. Some apenas as despesas que todos concordaram em dividir igualmente. Informe o total pago por cada uma na [calculadora de divisão de despesas](../group-expense-calculator/).

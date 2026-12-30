@@ -12,4 +12,4 @@ Heb je de aankoop met je creditcard al genoteerd? Laat de aflossing van de kaart
 
 ## Je uitgaven vergelijken met je budget
 
-Gebruik overal dezelfde categorieën. Tel de paginatotalen voor de periode op en vergelijk de uitgaven per categorie met je planning in de [maandbudgetcalculator](../monthly-budget-calculator/). Gebruik op een groepsreis één blad per persoon en vul ieders betaalde totaal in om [gezamenlijke uitgaven te verdelen](../group-expense-calculator/).
+Gebruik overal dezelfde categorieën. Tel de paginatotalen voor de periode op en vergelijk de uitgaven per categorie met je planning in de [maandbudgetcalculator](../monthly-budget-calculator/). Gebruik op een groepsreis één blad per persoon. Tel alleen kosten mee als iedereen ermee heeft ingestemd ze gelijk te verdelen. Vul per persoon het totaalbedrag in dat diegene heeft betaald om [gezamenlijke uitgaven te verdelen](../group-expense-calculator/).

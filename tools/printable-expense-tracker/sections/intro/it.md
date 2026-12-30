@@ -12,4 +12,4 @@ Se hai già registrato l’acquisto con la carta di credito, escludi il pagament
 
 ## Confronta le spese con il budget
 
-Mantieni le stesse categorie su ogni pagina. Somma i totali delle pagine del periodo e confronta le spese per categoria con le cifre previste nel [calcolatore del budget mensile](../monthly-budget-calculator/). Per un viaggio in gruppo, usa un foglio a testa e inserisci il totale pagato da ciascuno nel [calcolatore delle spese condivise](../group-expense-calculator/).
+Mantieni le stesse categorie su ogni pagina. Somma i totali delle pagine del periodo e confronta le spese per categoria con le cifre previste nel [calcolatore del budget mensile](../monthly-budget-calculator/). Per un viaggio in gruppo, usa un foglio a testa. Somma solo le spese che tutti hanno concordato di dividere in parti uguali. Inserisci il totale pagato da ciascuno nel [calcolatore delle spese condivise](../group-expense-calculator/).

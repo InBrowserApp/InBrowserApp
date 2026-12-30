@@ -12,4 +12,4 @@ Om du redan har noterat kortköpet ska du inte ta med betalningen av kreditkorts
 
 ## Jämför utgifterna med budgeten
 
-Använd samma kategorier på alla sidor. Lägg ihop sidornas summor för perioden och jämför utgifterna per kategori med planen i [månadskalkylen](../monthly-budget-calculator/). På en gemensam resa kan varje person ha ett eget ark. Ange vad var och en har betalat i [kalkylatorn för delade utgifter](../group-expense-calculator/).
+Använd samma kategorier på alla sidor. Lägg ihop sidornas summor för perioden och jämför utgifterna per kategori med planen i [månadskalkylen](../monthly-budget-calculator/). På en gemensam resa kan varje person ha ett eget ark. Räkna bara med utgifter som alla har kommit överens om att dela lika på. Ange vad var och en har betalat i [kalkylatorn för delade utgifter](../group-expense-calculator/).

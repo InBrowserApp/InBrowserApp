@@ -12,4 +12,4 @@ Jeśli zakup kartą został już zapisany, pomiń spłatę karty kredytowej, aby
 
 ## Porównanie wydatków z budżetem
 
-Na każdej stronie stosuj te same kategorie. Dodaj sumy stron z danego okresu i porównaj wydatki w każdej kategorii z planem w [kalkulatorze budżetu miesięcznego](../monthly-budget-calculator/). Na wspólny wyjazd przygotuj osobny arkusz dla każdej osoby i wpisz sumy zapłacone przez poszczególne osoby do [kalkulatora podziału wydatków](../group-expense-calculator/).
+Na każdej stronie stosuj te same kategorie. Dodaj sumy stron z danego okresu i porównaj wydatki w każdej kategorii z planem w [kalkulatorze budżetu miesięcznego](../monthly-budget-calculator/). Na wspólny wyjazd przygotuj osobny arkusz dla każdej osoby. Uwzględnij tylko wydatki, które wszyscy zgodzili się podzielić po równo. Wpisz sumy zapłacone przez poszczególne osoby do [kalkulatora podziału wydatków](../group-expense-calculator/).

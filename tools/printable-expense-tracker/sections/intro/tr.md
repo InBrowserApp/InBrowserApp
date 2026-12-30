@@ -12,4 +12,4 @@ Kartla yapılan alışverişi kaydettiyseniz kredi kartı borcunun ödemesini te
 
 ## Giderleri bütçeyle karşılaştırma
 
-Her sayfada aynı kategorileri kullanın. Döneme ait sayfa toplamlarını toplayıp kategori giderlerini [aylık bütçe hesaplayıcıda](../monthly-budget-calculator/) planladığınız tutarlarla karşılaştırın. Birlikte çıktığınız gezilerde her kişi için ayrı sayfa kullanıp ödenen tutarları [masraf paylaşım aracına](../group-expense-calculator/) kişi bazında girin.
+Her sayfada aynı kategorileri kullanın. Döneme ait sayfa toplamlarını toplayıp kategori giderlerini [aylık bütçe hesaplayıcıda](../monthly-budget-calculator/) planladığınız tutarlarla karşılaştırın. Birlikte çıktığınız gezilerde her kişi için ayrı sayfa kullanın. Yalnızca herkesin eşit paylaşmayı kabul ettiği masrafları toplayın. Ödenen tutarları [masraf paylaşım aracına](../group-expense-calculator/) kişi bazında girin.

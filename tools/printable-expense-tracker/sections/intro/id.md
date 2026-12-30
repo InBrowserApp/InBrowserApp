@@ -12,4 +12,4 @@ Jika pembelian dengan kartu sudah dicatat, jangan masukkan lagi pembayaran tagih
 
 ## Membandingkan pengeluaran dengan anggaran
 
-Gunakan kategori yang sama di setiap halaman. Jumlahkan total semua halaman untuk periode tersebut, lalu bandingkan pengeluaran per kategori dengan rencana di [kalkulator anggaran bulanan](../monthly-budget-calculator/). Untuk perjalanan bersama, gunakan satu lembar per orang dan masukkan total yang dibayar masing-masing ke [kalkulator pembagian pengeluaran](../group-expense-calculator/).
+Gunakan kategori yang sama di setiap halaman. Jumlahkan total semua halaman untuk periode tersebut, lalu bandingkan pengeluaran per kategori dengan rencana di [kalkulator anggaran bulanan](../monthly-budget-calculator/). Untuk perjalanan bersama, gunakan satu lembar per orang. Hitung hanya pengeluaran yang disepakati semua orang untuk dibagi rata. Masukkan total yang dibayar masing-masing ke [kalkulator pembagian pengeluaran](../group-expense-calculator/).

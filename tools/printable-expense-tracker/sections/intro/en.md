@@ -12,4 +12,4 @@ If you already recorded the card purchase, leave the credit card repayment off t
 
 ## Compare your spending with your budget
 
-Use the same categories on each page. Add the page totals for the period, then compare category totals with the amounts you planned in the [monthly budget calculator](../monthly-budget-calculator/). For a shared trip, keep a separate sheet for each person and enter each person’s total in the [group expense calculator](../group-expense-calculator/).
+Use the same categories on each page. Add the page totals for the period, then compare category totals with the amounts you planned in the [monthly budget calculator](../monthly-budget-calculator/). For a group trip, include only costs everyone agreed to split equally. Leave out personal purchases and costs shared by just a few people. Enter the amount each person paid toward those shared costs in the [group expense calculator](../group-expense-calculator/).

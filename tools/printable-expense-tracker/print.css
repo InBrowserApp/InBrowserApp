@@ -1,21 +1,19 @@
 .expense-tracker-print {
   display: none;
 }
-.expense-tracker-info,
-.expense-tracker-info > div {
-  display: flex;
-  align-items: baseline;
-  gap: 1em;
-}
 .expense-tracker-sheet h2 {
   font-weight: 600;
   font-size: 1.5em;
 }
 .expense-tracker-info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18em), 1fr));
+  gap: 0.5em 1em;
   margin-block: 1em;
 }
 .expense-tracker-info > div {
-  flex: 1;
+  display: flex;
+  align-items: baseline;
   gap: 0.6em;
 }
 .expense-tracker-info > div:after {
@@ -67,12 +65,6 @@
   }
   .expense-tracker-scroll table {
     min-width: 640px;
-  }
-  @media (max-width: 540px) {
-    .expense-tracker-info {
-      display: grid;
-      gap: 0.5em;
-    }
   }
 }
 @media print {

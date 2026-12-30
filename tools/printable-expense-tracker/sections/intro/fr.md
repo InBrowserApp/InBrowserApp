@@ -12,4 +12,4 @@ Si vous avez déjà inscrit l’achat par carte de crédit, ne comptez pas aussi
 
 ## Comparer les dépenses au budget
 
-Gardez les mêmes catégories sur chaque page. Additionnez les totaux des pages de la période et comparez les dépenses par catégorie aux montants prévus dans le [calculateur de budget mensuel](../monthly-budget-calculator/). Pour un voyage en groupe, gardez une feuille par personne et reportez le total payé par chacun dans le [calculateur de dépenses partagées](../group-expense-calculator/).
+Gardez les mêmes catégories sur chaque page. Additionnez les totaux des pages de la période et comparez les dépenses par catégorie aux montants prévus dans le [calculateur de budget mensuel](../monthly-budget-calculator/). Pour un voyage en groupe, gardez une feuille par personne. Ne comptez que les dépenses que tout le groupe a convenu de partager à parts égales. Reportez le total payé par chacun dans le [calculateur de dépenses partagées](../group-expense-calculator/).

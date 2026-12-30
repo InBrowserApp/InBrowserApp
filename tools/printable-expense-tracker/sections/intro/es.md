@@ -12,4 +12,4 @@ Si ya registraste la compra con tarjeta, no anotes el pago de la deuda de la tar
 
 ## Comparar los gastos con el presupuesto
 
-Usa las mismas categorías en todas las páginas. Suma los totales de las páginas del periodo y compara el gasto por categoría con lo previsto en la [calculadora de presupuesto mensual](../monthly-budget-calculator/). En un viaje en grupo, usa una hoja por persona e introduce lo que pagó cada una en la [calculadora de gastos compartidos](../group-expense-calculator/).
+Usa las mismas categorías en todas las páginas. Suma los totales de las páginas del periodo y compara el gasto por categoría con lo previsto en la [calculadora de presupuesto mensual](../monthly-budget-calculator/). En un viaje en grupo, usa una hoja por persona. Suma solo los gastos que todos hayan acordado repartir a partes iguales e introduce lo que pagó cada una en la [calculadora de gastos compartidos](../group-expense-calculator/).

@@ -12,4 +12,4 @@ Nếu đã ghi khoản mua bằng thẻ, hãy bỏ qua khoản thanh toán dư n
 
 ## So sánh chi tiêu với ngân sách
 
-Dùng cùng danh mục trên mọi trang. Cộng tổng các trang trong kỳ rồi so sánh từng danh mục với số tiền đã dự trù trong [máy tính ngân sách hằng tháng](../monthly-budget-calculator/). Khi đi du lịch theo nhóm, dùng một tờ cho mỗi người và nhập tổng số tiền từng người đã trả vào [máy tính chia chi phí nhóm](../group-expense-calculator/).
+Dùng cùng danh mục trên mọi trang. Cộng tổng các trang trong kỳ rồi so sánh từng danh mục với số tiền đã dự trù trong [máy tính ngân sách hằng tháng](../monthly-budget-calculator/). Khi đi du lịch theo nhóm, dùng một tờ cho mỗi người. Chỉ cộng những khoản mà cả nhóm đã thống nhất chia đều. Nhập tổng số tiền từng người đã trả vào [máy tính chia chi phí nhóm](../group-expense-calculator/).

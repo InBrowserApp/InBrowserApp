@@ -12,4 +12,4 @@ Jika pembelian menggunakan kad sudah dicatat, jangan masukkan bayaran bil kad kr
 
 ## Bandingkan perbelanjaan dengan bajet
 
-Gunakan kategori yang sama pada setiap halaman. Tambahkan jumlah semua halaman bagi tempoh tersebut dan bandingkan perbelanjaan setiap kategori dengan perancangan dalam [kalkulator bajet bulanan](../monthly-budget-calculator/). Untuk perjalanan berkumpulan, sediakan satu helaian bagi setiap orang dan masukkan jumlah yang dibayar oleh setiap orang dalam [kalkulator perkongsian perbelanjaan](../group-expense-calculator/).
+Gunakan kategori yang sama pada setiap halaman. Tambahkan jumlah semua halaman bagi tempoh tersebut dan bandingkan perbelanjaan setiap kategori dengan perancangan dalam [kalkulator bajet bulanan](../monthly-budget-calculator/). Untuk perjalanan berkumpulan, sediakan satu helaian bagi setiap orang. Kira hanya perbelanjaan yang dipersetujui semua ahli kumpulan untuk dikongsi sama rata. Masukkan jumlah yang dibayar oleh setiap orang dalam [kalkulator perkongsian perbelanjaan](../group-expense-calculator/).

@@ -12,4 +12,4 @@ Wenn du den Kartenkauf schon erfasst hast, lasse den Ausgleich der Kreditkartena
 
 ## Ausgaben mit dem Budget vergleichen
 
-Nutze auf jeder Seite dieselben Kategorien. Addiere die Seitensummen für den Zeitraum und vergleiche die Ausgaben je Kategorie mit den geplanten Beträgen im [Monatsbudgetrechner](../monthly-budget-calculator/). Bei einer gemeinsamen Reise führt jede Person ein eigenes Blatt. Gib die jeweils gezahlten Summen in den [Rechner für Gruppenausgaben](../group-expense-calculator/) ein.
+Nutze auf jeder Seite dieselben Kategorien. Addiere die Seitensummen für den Zeitraum und vergleiche die Ausgaben je Kategorie mit den geplanten Beträgen im [Monatsbudgetrechner](../monthly-budget-calculator/). Bei einer gemeinsamen Reise führt jede Person ein eigenes Blatt. Berücksichtige nur Ausgaben, auf deren gleichmäßige Aufteilung sich alle geeinigt haben. Gib die jeweils gezahlten Summen in den [Rechner für Gruppenausgaben](../group-expense-calculator/) ein.
