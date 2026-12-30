@@ -55,6 +55,7 @@ test("drills down to months, resets a replaced file and ignores cancelled work",
   expect(copy).toHaveBeenLastCalledWith(
     expect.stringContaining("\u200e / \u200e")
   )
+  expect(copy).toHaveBeenLastCalledWith(expect.stringContaining("★: \u200e"))
   pick()
   act(() => workers.at(-1)!.onerror!(new ErrorEvent("error")))
   screen.getByText(m.invalid)
