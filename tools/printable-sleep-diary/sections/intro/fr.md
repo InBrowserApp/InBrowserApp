@@ -1,10 +1,12 @@
-## Quelle date inscrire dans un agenda du sommeil ?
+## Tenir un agenda du sommeil sur sept nuits
 
-Utilisez une colonne par nuit. Si vous vous couchez dimanche et vous réveillez lundi, inscrivez cette nuit sous **lundi**. Pour une semaine commençant ce soir, choisissez demain comme première date de réveil. Pour les horaires de travail se terminant le matin, utilisez la date du réveil après votre sommeil principal.
+Choisissez la date du réveil après la première nuit ou laissez les dates vierges pour réutiliser le modèle. Sélectionnez A4 ou Lettre US et vérifiez le format dans la fenêtre d’impression. Désactivez les en-têtes et pieds de page du navigateur, puis imprimez ou choisissez **Enregistrer au format PDF**. Remplissez la feuille à la main.
 
-Choisissez une date de début ou laissez les dates vierges pour réutiliser le formulaire. Sélectionnez A4 ou US Letter et imprimez, ou choisissez **Enregistrer en PDF** si votre navigateur le propose. Toutes les données sont à écrire à la main. La page ne conserve pas d’historique de sommeil.
+Chaque matin, complétez une colonne de mémoire. Pour la nuit du lundi au mardi, utilisez la **colonne du mardi**. Distinguez l’heure du coucher de celle où vous avez essayé de dormir. Estimez le délai d’endormissement et le total des minutes d’éveil entre l’endormissement et le dernier réveil.
 
-## Estimer le sommeil après minuit
+Pour commencer ce soir, choisissez la date de demain. Si vous travaillez de nuit, indiquez la date de votre réveil après votre principale période de sommeil.
+
+## Estimer la durée totale de sommeil
 
 Supposons que vous vous couchiez à 22:30, lisiez jusqu’à 23:00 et mettiez 20 minutes à vous endormir. Vous vous réveillez deux fois pendant 10 et 15 minutes, une dernière fois à 07:00, puis vous levez à 07:15.
 
@@ -14,4 +16,6 @@ Supposons que vous vous couchiez à 22:30, lisiez jusqu’à 23:00 et mettiez 20
 
 ## Que noter chaque matin ?
 
-Estimez les horaires de mémoire. Inutile de regarder l’heure pendant la nuit. Décrivez brièvement la qualité du sommeil et votre sensation de repos. Notez les siestes, la caféine ou l’exercice de la journée précédant ce sommeil. Après sept matins, comparez les tendances à votre [horaire de sommeil prévu](../sleep-calculator/). L’agenda peut vous aider à parler de vos préoccupations à un professionnel de santé, mais ne permet pas de diagnostiquer un trouble du sommeil.
+Notez la qualité du sommeil (« bon », « mauvais ») et votre sensation de repos au réveil. Inscrivez à part l’heure et la durée des siestes de la veille. Mentionnez un café tardif ou un changement d’horaires. Après une semaine, relisez vos notes pour les nuits réparatrices. L’agenda facilite le dialogue avec un médecin sans établir de diagnostic.
+
+Prévoyez votre coucher avec le [calculateur de sommeil](../sleep-calculator/). Le [calculateur de demi-vie de la caféine](../caffeine-half-life-calculator/) estime la quantité de caféine encore présente à cette heure.

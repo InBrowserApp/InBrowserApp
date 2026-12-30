@@ -1,10 +1,12 @@
-## Welches Datum gehört ins Schlaftagebuch?
+## So führst du sieben Nächte lang ein Schlaftagebuch
 
-Verwende eine Spalte pro Nacht. Wenn du am Sonntag ins Bett gehst und am Montag aufwachst, trage die Nacht unter **Montag** ein. Für eine Woche ab heute Nacht wähle morgen als erstes Aufwachdatum. Bei Schichten, die morgens enden, verwende das Datum, an dem du aus deinem Hauptschlaf aufgewacht bist.
+Wähle das Datum des Morgens nach der ersten Nacht. Für eine wiederverwendbare Vorlage lässt du die Datumsfelder leer. Wähle A4 oder US Letter und stelle im Druckdialog dasselbe Format ein. Schalte die Kopf- und Fußzeilen des Browsers aus. Drucke das Blatt oder wähle **Als PDF speichern**. Die Felder sind zum Ausfüllen von Hand gedacht.
 
-Wähle ein Startdatum oder lasse die Daten für ein wiederverwendbares Formular leer. Wähle A4 oder US Letter und drucke die Seite oder wähle **Als PDF speichern**, falls dein Browser dies anbietet. Alle Schlafangaben werden von Hand eingetragen. Die Seite speichert keinen Schlafverlauf.
+Fülle jeden Morgen eine Spalte aus dem Gedächtnis aus. Für die Nacht von Montag auf Dienstag gehören alle Zeiten in die **Spalte für Dienstag**. Notiere getrennt, wann du ins Bett gegangen bist und wann du versucht hast einzuschlafen. Schätze die Einschlafdauer und die gesamten Wachminuten zwischen dem Einschlafen und dem letzten Aufwachen.
 
-## Schlaf über Mitternacht schätzen
+Wenn du heute Nacht anfangen möchtest, wähle das morgige Datum. Bei Nachtarbeit zählt der Tag, an dem du nach deiner Hauptschlafphase aufwachst.
+
+## So schätzt du deine Schlafdauer
 
 Angenommen, du gehst um 22:30 ins Bett, liest bis 23:00 und brauchst 20 Minuten zum Einschlafen. Du wachst zweimal für 10 und 15 Minuten auf, erwachst endgültig um 07:00 und stehst um 07:15 auf.
 
@@ -14,4 +16,6 @@ Angenommen, du gehst um 22:30 ins Bett, liest bis 23:00 und brauchst 20 Minuten 
 
 ## Was jeden Morgen eintragen?
 
-Schätze die Zeiten aus der Erinnerung. Du musst nachts nicht auf die Uhr schauen. Beschreibe Schlafqualität und Erholung mit je einem kurzen Wort. Notiere Nickerchen, Koffein oder Bewegung vom Tag vor dem Schlaf. Vergleiche nach sieben Morgen die Muster mit deinem [geplanten Schlafrhythmus](../sleep-calculator/). Ein Tagebuch kann beim Gespräch mit medizinischem Fachpersonal helfen, aber keine Schlafstörung diagnostizieren.
+Für die Schlafqualität reicht ein Wort wie „erholsam“ oder „schlecht“. Halte außerdem fest, wie erholt du aufgewacht bist. Trage Uhrzeit und Dauer der Nickerchen vom Vortag ein und notiere etwa späten Kaffee oder einen Schichtwechsel. Vergleiche nach einer Woche die Notizen zu Nächten, nach denen du ausgeruht warst. Das Tagebuch hilft beim Arztgespräch, kann aber keine Schlafstörung diagnostizieren.
+
+Mit dem [Schlafrechner](../sleep-calculator/) planst du deine nächste Schlafenszeit. Der [Koffein-Halbwertszeitrechner](../caffeine-half-life-calculator/) schätzt, wie viel Koffein dann noch im Körper ist.

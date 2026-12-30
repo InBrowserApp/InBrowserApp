@@ -1,10 +1,12 @@
-## Vilket datum ska stå i en sömndagbok?
+## Så för du sömndagbok i sju nätter
 
-Använd en kolumn per natt. Om du lade dig på söndagen och vaknade på måndagen, för in natten under **måndag**. För en vecka som börjar i natt, välj morgondagen som första uppvakningsdatum. Vid arbetspass som slutar på morgonen, använd datumet då du vaknade från din huvudsömn.
+Välj datumet då du vaknar efter första natten eller lämna datumfälten tomma för att kunna återanvända mallen. Välj A4 eller US Letter och kontrollera formatet i utskriftsfönstret. Stäng av webbläsarens sidhuvud och sidfot. Skriv ut eller välj **Spara som PDF**. Fyll i för hand.
 
-Välj ett startdatum eller lämna datumen tomma för en återanvändbar blankett. Välj A4 eller US Letter och skriv ut, eller välj **Spara som PDF** om webbläsaren erbjuder det. Alla sömnuppgifter fylls i för hand. Sidan lagrar ingen sömnhistorik.
+Fyll i en kolumn ur minnet varje morgon. Natten mellan måndag och tisdag hör till **tisdagens kolumn**. Anteckna när du lade dig och när du försökte somna. Uppskatta hur lång tid det tog att somna och hur många minuter du var vaken mellan insomnandet och sista uppvaknandet.
 
-## Uppskatta sömn över midnatt
+Välj morgondagens datum om du vill börja i natt. Om du jobbar natt använder du datumet då du vaknar efter din huvudsakliga sömnperiod.
+
+## Så uppskattar du den totala sömntiden
 
 Anta att du lade dig 22:30, läste till 23:00 och behövde 20 minuter för att somna. Du vaknade två gånger i 10 och 15 minuter, vaknade för sista gången 07:00 och steg upp 07:15.
 
@@ -14,4 +16,6 @@ Anta att du lade dig 22:30, läste till 23:00 och behövde 20 minuter för att s
 
 ## Vad ska du skriva varje morgon?
 
-Uppskatta tiderna ur minnet. Du behöver inte titta på klockan under natten. Använd ett kort ord för sömnkvaliteten och hur utvilad du känner dig. Notera tupplurar, koffein eller motion från dagen före sömnen. Jämför efter sju morgnar mönstren med ditt [planerade sömnschema](../sleep-calculator/). En dagbok kan hjälpa dig att diskutera oro med vårdpersonal, men kan inte diagnostisera en sömnstörning.
+Beskriv sömnkvaliteten som ”bra” eller ”dålig” och ange hur utvilad du kände dig. Notera gårdagens tupplurar separat med tid och längd. Skriv upp sent kaffe eller ändrade arbetspass. Jämför efter en vecka anteckningarna för nätter som gav god vila. Dagboken hjälper dig att beskriva mönster för vårdpersonal men kan inte ge en diagnos.
+
+Använd [sömnkalkylatorn](../sleep-calculator/) för att planera läggdags och [kalkylatorn för koffeinets halveringstid](../caffeine-half-life-calculator/) för att uppskatta hur mycket koffein som då finns kvar i kroppen.

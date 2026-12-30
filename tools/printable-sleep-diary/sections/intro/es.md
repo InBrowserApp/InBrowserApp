@@ -1,10 +1,12 @@
-## ¿Qué fecha va en el diario de sueño?
+## Cómo llevar un diario de sueño durante siete noches
 
-Usa una columna por noche. Si te acostaste el domingo y despertaste el lunes, anota esa noche bajo **lunes**. Para una semana que empieza esta noche, elige mañana como primera fecha de despertar. Si trabajas en turnos que terminan por la mañana, usa la fecha en que despertaste de tu sueño principal.
+Elige la fecha en que despertaste tras la primera noche. Deja las fechas en blanco para reutilizar la plantilla. Elige A4 o carta y confirma el mismo tamaño al imprimir. Desactiva los encabezados y pies del navegador e imprime o elige **Guardar como PDF**. Rellena la hoja a mano.
 
-Elige una fecha inicial o deja las fechas en blanco para reutilizar el formulario. Selecciona A4 o Carta e imprime, o elige **Guardar como PDF** si tu navegador lo ofrece. Todos los datos se escriben a mano. La página no guarda un historial de sueño.
+Cada mañana completa una columna de memoria. Anota la noche del lunes al martes en la **columna del martes**. Distingue la hora de acostarte de la hora en que intentaste dormir. Estima cuánto tardaste en dormirte y los minutos que pasaste en vela desde que te dormiste hasta el último despertar.
 
-## Estimar el sueño al pasar la medianoche
+Para empezar esta noche, elige la fecha de mañana. Si trabajas de noche, usa la fecha en que despiertas tras tu periodo principal de sueño.
+
+## Cómo estimar el sueño total
 
 Supongamos que te acostaste a las 22:30, leíste hasta las 23:00 y tardaste 20 minutos en dormirte. Despertaste dos veces durante 10 y 15 minutos, despertaste por última vez a las 07:00 y te levantaste a las 07:15.
 
@@ -14,4 +16,6 @@ Supongamos que te acostaste a las 22:30, leíste hasta las 23:00 y tardaste 20 m
 
 ## Qué anotar cada mañana
 
-Estima las horas de memoria. No hace falta mirar el reloj durante la noche. Usa una palabra breve para la calidad del sueño y cómo de descansado te sientes. Anota las siestas, la cafeína o el ejercicio del día anterior a ese sueño. Tras siete mañanas, compara los patrones con tu [horario de sueño previsto](../sleep-calculator/). Un diario puede ayudarte a hablar de tus inquietudes con un profesional sanitario, pero no diagnostica trastornos del sueño.
+Describe la calidad del sueño como «buena» o «mala» y cómo te sentiste al despertar. Anota aparte la hora y duración de las siestas del día anterior. Apunta detalles como un café tardío o un cambio de turno. Tras una semana, compara las notas con los días en que descansaste bien. El diario ayuda a explicar patrones en consulta, pero no diagnostica trastornos del sueño.
+
+Planifica cuándo acostarte con la [calculadora de sueño](../sleep-calculator/) y estima cuánta cafeína te quedará entonces con la [calculadora de vida media de la cafeína](../caffeine-half-life-calculator/).

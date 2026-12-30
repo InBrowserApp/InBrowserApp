@@ -63,7 +63,10 @@
     font-size: 14px;
   }
   .sleep-diary-sheet table {
-    min-width: 690px;
+    min-width: 644px;
+  }
+  .sleep-diary-sheet col:first-child {
+    width: 128px;
   }
   .sleep-diary-sheet tr > :first-child {
     position: sticky;
@@ -73,6 +76,9 @@
   }
 }
 @media print {
+  .sleep-diary-sheet col:first-child {
+    width: 25%;
+  }
   @page sleep-diary-a4 {
     size: A4 portrait;
     margin: 12mm;
@@ -103,15 +109,15 @@
     page: sleep-diary-letter;
   }
   .sleep-diary-sheet tbody tr {
-    height: 17.5mm;
+    height: 18mm;
   }
   .sleep-diary-sheet tbody tr:last-child {
-    height: 28mm;
+    height: 33mm;
   }
   .sleep-diary-print[data-size="Letter"] tbody tr {
-    height: 16.5mm;
+    height: 17mm;
   }
   .sleep-diary-print[data-size="Letter"] tbody tr:last-child {
-    height: 25mm;
+    height: 29mm;
   }
 }

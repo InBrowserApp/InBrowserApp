@@ -74,7 +74,7 @@ export default function SleepDiary({
       >
         <table aria-label={m.title}>
           <colgroup>
-            <col style={{ width: "25%" }} />
+            <col />
             <col span={7} />
           </colgroup>
           <thead>

@@ -1,10 +1,12 @@
-## Welke datum hoort in een slaapdagboek?
+## Een slaapdagboek voor zeven nachten bijhouden
 
-Gebruik één kolom per nacht. Als je zondag naar bed ging en maandag wakker werd, noteer die nacht dan onder **maandag**. Kies voor een week vanaf vannacht morgen als eerste ontwaakdatum. Gebruik bij diensten die ’s ochtends eindigen de datum waarop je uit je belangrijkste slaap wakker werd.
+Kies de datum waarop je na de eerste nacht wakker wordt of laat de datums leeg voor een herbruikbare versie. Kies A4 of US Letter en controleer het papierformaat in het afdrukvenster. Zet de kop- en voetteksten van de browser uit en druk af of kies **Opslaan als pdf**. Vul de vakken met de hand in.
 
-Kies een begindatum of laat de datums leeg voor een herbruikbaar formulier. Kies A4 of US Letter en druk af, of kies **Opslaan als pdf** als je browser dat aanbiedt. Alle slaapgegevens vul je met de hand in. De pagina bewaart geen slaapgeschiedenis.
+Vul elke ochtend één kolom uit je hoofd in. De nacht van maandag op dinsdag hoort in de **kolom van dinsdag**. Noteer wanneer je naar bed ging en wanneer je probeerde te slapen. Schat hoelang het inslapen duurde en hoeveel minuten je daarna wakker lag tot je definitief wakker werd.
 
-## Slaap over middernacht schatten
+Wil je vannacht beginnen, kies dan de datum van morgen. Werk je ’s nachts, gebruik dan de datum waarop je na je belangrijkste slaapperiode wakker wordt.
+
+## Je totale slaapduur schatten
 
 Stel dat je om 22:30 naar bed ging, tot 23:00 las en 20 minuten nodig had om in slaap te vallen. Je werd twee keer wakker, 10 en 15 minuten lang, werd voor het laatst wakker om 07:00 en stond op om 07:15.
 
@@ -14,4 +16,6 @@ Stel dat je om 22:30 naar bed ging, tot 23:00 las en 20 minuten nodig had om in 
 
 ## Wat noteer je elke ochtend?
 
-Schat de tijden uit je geheugen. Je hoeft ’s nachts niet op de klok te kijken. Beschrijf kort de slaapkwaliteit en hoe uitgerust je je voelt. Noteer dutjes, cafeïne of beweging van de dag vóór die slaap. Vergelijk na zeven ochtenden patronen met je [geplande slaapschema](../sleep-calculator/). Een dagboek kan helpen zorgen met een zorgverlener te bespreken, maar kan geen slaapstoornis vaststellen.
+Noteer de slaapkwaliteit als ‘goed’ of ‘slecht’ en hoe uitgerust je je voelde. Schrijf tijdstip en duur van dutjes van de vorige dag apart op. Vermeld late koffie of een andere dienst. Vergelijk na een week je notities bij nachten waarna je uitgerust was. Het dagboek helpt je patronen met je arts te bespreken, maar stelt geen diagnose.
+
+Plan je bedtijd met de [slaapcalculator](../sleep-calculator/) en schat hoeveel cafeïne je dan nog in je lichaam hebt met de [calculator voor de halfwaardetijd van cafeïne](../caffeine-half-life-calculator/).

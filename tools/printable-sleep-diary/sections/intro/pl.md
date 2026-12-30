@@ -1,10 +1,12 @@
-## Jaką datę wpisać w dzienniczku snu?
+## Jak prowadzić dzienniczek snu przez siedem nocy?
 
-Użyj jednej kolumny na każdą noc. Jeśli kładziesz się w niedzielę i budzisz w poniedziałek, wpisz tę noc pod **poniedziałkiem**. Dla tygodnia zaczynającego się tej nocy wybierz jutro jako pierwszą datę przebudzenia. Przy zmianach kończących się rano użyj daty przebudzenia z głównego snu.
+Wybierz datę poranka po pierwszej nocy lub pozostaw daty puste, aby ponownie użyć szablonu. Wybierz A4 albo US Letter i sprawdź format w oknie drukowania. Wyłącz nagłówki i stopki przeglądarki, a potem wydrukuj arkusz lub wybierz **Zapisz jako PDF**. Pola wypełniaj ręcznie.
 
-Wybierz datę początkową lub pozostaw daty puste, aby ponownie używać formularza. Wybierz A4 lub US Letter i wydrukuj stronę albo wybierz **Zapisz jako PDF**, jeśli przeglądarka to umożliwia. Wszystkie dane o śnie wpisuje się ręcznie. Strona nie zapisuje historii snu.
+Co rano wypełnij z pamięci jedną kolumnę. Noc z poniedziałku na wtorek wpisz w **kolumnie wtorkowej**. Oddziel godzinę położenia się do łóżka od rozpoczęcia próby zaśnięcia. Oszacuj czas zasypiania i łączną liczbę minut czuwania od zaśnięcia do ostatniej pobudki.
 
-## Szacowanie snu po północy
+Aby zacząć dziś wieczorem, wybierz jutrzejszą datę. Jeśli pracujesz w nocy, wpisz datę pobudki po głównym okresie snu.
+
+## Jak oszacować łączny czas snu?
 
 Załóżmy, że kładziesz się o 22:30, czytasz do 23:00 i zasypiasz po 20 minutach. Budzisz się dwa razy na 10 i 15 minut, ostatni raz o 07:00, a wstajesz o 07:15.
 
@@ -14,4 +16,6 @@ Załóżmy, że kładziesz się o 22:30, czytasz do 23:00 i zasypiasz po 20 minu
 
 ## Co zapisywać każdego ranka?
 
-Oszacuj godziny z pamięci. Nie trzeba patrzeć na zegar w nocy. Krótko opisz jakość snu i poczucie wypoczęcia. Zanotuj drzemki, kofeinę lub ćwiczenia z dnia poprzedzającego sen. Po siedmiu porankach porównaj wzorce ze swoim [planowanym harmonogramem snu](../sleep-calculator/). Dzienniczek może pomóc omówić obawy z pracownikiem ochrony zdrowia, ale nie służy do diagnozowania zaburzeń snu.
+Oceń jakość snu słowem „dobra” lub „słaba” i zapisz, czy czujesz się wypoczęty. Osobno podaj godzinę i długość drzemek poprzedniego dnia. Odnotuj późną kawę lub zmianę godzin pracy. Po tygodniu porównaj zapiski z nocy, po których czujesz wypoczęcie. Dzienniczek ułatwia rozmowę z lekarzem, ale nie służy do diagnozowania zaburzeń snu.
+
+[Kalkulator snu](../sleep-calculator/) pomoże zaplanować porę snu, a [kalkulator okresu półtrwania kofeiny](../caffeine-half-life-calculator/) oszacuje, ile kofeiny pozostanie wtedy w organizmie.

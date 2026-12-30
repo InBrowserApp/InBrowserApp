@@ -1,10 +1,12 @@
-## Tarikh manakah perlu dicatat?
+## Cara mengisi diari tidur selama tujuh malam
 
-Gunakan satu lajur bagi setiap malam. Jika anda masuk tidur pada Ahad dan bangun pada Isnin, catat di bawah **Isnin**. Untuk seminggu bermula malam ini, pilih esok sebagai tarikh bangun pertama. Jika syif berakhir pada waktu pagi, gunakan tarikh anda bangun daripada tidur utama.
+Pilih tarikh anda bangun selepas malam pertama atau kosongkan tarikh untuk menggunakan semula templat. Pilih A4 atau US Letter dan pastikan saiznya sama dalam tetingkap cetakan. Matikan pengepala dan pengaki pelayar, kemudian cetak atau pilih **Simpan sebagai PDF**. Isi dengan tulisan tangan.
 
-Pilih tarikh mula atau biarkan kosong supaya borang boleh digunakan semula. Pilih A4 atau US Letter dan cetak, atau pilih **Simpan sebagai PDF** jika pelayar menawarkannya. Semua butiran tidur ditulis tangan. Halaman ini tidak menyimpan sejarah tidur.
+Isi satu lajur setiap pagi berdasarkan ingatan. Untuk tempoh dari malam Isnin hingga pagi Selasa, gunakan **lajur Selasa**. Bezakan waktu naik ke katil dengan waktu mula cuba tidur. Anggarkan tempoh untuk lena dan jumlah minit anda terjaga antara mula tidur dengan kali terakhir anda terjaga.
 
-## Anggarkan tidur yang melangkaui tengah malam
+Untuk bermula malam ini, pilih tarikh esok. Jika anda bekerja syif malam, gunakan tarikh anda bangun selepas tempoh tidur utama.
+
+## Cara menganggarkan jumlah tidur
 
 Katakan anda masuk ke katil pada 22:30, membaca hingga 23:00 dan mengambil 20 minit untuk tertidur. Anda terjaga dua kali selama 10 dan 15 minit, bangun buat kali terakhir pada 07:00 dan keluar dari katil pada 07:15.
 
@@ -14,4 +16,6 @@ Katakan anda masuk ke katil pada 22:30, membaca hingga 23:00 dan mengambil 20 mi
 
 ## Apa yang dicatat setiap pagi
 
-Anggarkan masa berdasarkan ingatan; tidak perlu melihat jam pada waktu malam. Gunakan perkataan ringkas untuk kualiti tidur dan rasa segar. Catat tidur sebentar, kafein atau senaman pada hari sebelum tidur itu. Selepas tujuh pagi, bandingkan corak dengan [jadual tidur yang dirancang](../sleep-calculator/). Diari membantu anda membincangkan kebimbangan dengan profesional kesihatan tetapi tidak dapat mendiagnosis gangguan tidur.
+Nyatakan kualiti tidur seperti “baik” atau “kurang baik” dan tahap kesegaran apabila bangun. Catat waktu dan tempoh tidur siang hari sebelumnya secara berasingan. Catat juga jika anda minum kopi lewat atau bertukar syif. Selepas seminggu, bandingkan nota bagi malam yang memberikan rehat mencukupi. Diari membantu anda menerangkan corak tidur kepada doktor tetapi tidak mendiagnosis gangguan tidur.
+
+Rancang waktu tidur dengan [kalkulator tidur](../sleep-calculator/) dan anggarkan baki kafein dalam badan pada waktu itu dengan [kalkulator separuh hayat kafein](../caffeine-half-life-calculator/).

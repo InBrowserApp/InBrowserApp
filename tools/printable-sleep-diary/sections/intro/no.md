@@ -1,10 +1,12 @@
-## Hvilken dato skal stå i søvndagboken?
+## Slik fører du søvndagbok i sju netter
 
-Bruk én kolonne per natt. Hvis du la deg søndag og våknet mandag, fører du natten under **mandag**. For en uke som starter i natt, velg i morgen som første oppvåkningsdato. Ved skift som slutter om morgenen, bruk datoen du våknet fra hovedsøvnen.
+Velg datoen du våkner etter første natt, eller la datoene stå tomme for å bruke malen flere ganger. Velg A4 eller US Letter og sjekk formatet i utskriftsvinduet. Slå av topp- og bunntekst i nettleseren og skriv ut eller velg **Lagre som PDF**. Fyll ut for hånd.
 
-Velg en startdato eller la datoene stå tomme for et skjema som kan brukes flere ganger. Velg A4 eller US Letter og skriv ut, eller velg **Lagre som PDF** hvis nettleseren tilbyr det. Alle søvnopplysninger fylles inn for hånd. Siden lagrer ingen søvnhistorikk.
+Fyll ut én kolonne etter hukommelsen hver morgen. Natten fra mandag til tirsdag føres i **kolonnen for tirsdag**. Noter når du la deg og når du prøvde å sovne. Anslå hvor lang tid det tok å sovne og hvor mange minutter du var våken mellom innsovning og siste oppvåkning.
 
-## Beregn søvn over midnatt
+Velg morgendagens dato for å begynne i natt. Jobber du om natten, bruker du datoen du våkner etter hovedsøvnen.
+
+## Slik anslår du samlet søvntid
 
 Tenk deg at du la deg kl. 22:30, leste til 23:00 og brukte 20 minutter på å sovne. Du våknet to ganger i 10 og 15 minutter, våknet for siste gang kl. 07:00 og sto opp kl. 07:15.
 
@@ -14,4 +16,6 @@ Tenk deg at du la deg kl. 22:30, leste til 23:00 og brukte 20 minutter på å so
 
 ## Hva skal du notere hver morgen?
 
-Anslå tidene etter hukommelsen. Du trenger ikke se på klokken om natten. Bruk et kort ord om søvnkvaliteten og hvor uthvilt du føler deg. Noter høneblunder, koffein eller trening fra dagen før denne søvnen. Etter sju morgener kan du sammenligne mønstre med din [planlagte søvnplan](../sleep-calculator/). En dagbok kan hjelpe deg å diskutere bekymringer med helsepersonell, men kan ikke diagnostisere en søvnforstyrrelse.
+Skriv «god» eller «dårlig» om søvnkvaliteten og noter hvor uthvilt du var. Før tidspunkt og varighet for blunder dagen før separat. Noter sen kaffe eller endret arbeidsskift. Etter en uke kan du sammenligne notatene for nettene du sov godt. Dagboken hjelper deg å beskrive mønstre for legen, men kan ikke gi en diagnose.
+
+Planlegg leggetiden med [søvnkalkulatoren](../sleep-calculator/). [Kalkulatoren for koffeinets halveringstid](../caffeine-half-life-calculator/) anslår hvor mye koffein som er igjen i kroppen da.

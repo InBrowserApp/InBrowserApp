@@ -1,10 +1,12 @@
-## Tanggal mana yang ditulis?
+## Cara mencatat tidur selama tujuh malam
 
-Gunakan satu kolom per malam. Jika Anda tidur pada Minggu dan bangun pada Senin, catat di kolom **Senin**. Untuk seminggu mulai malam ini, pilih besok sebagai tanggal bangun pertama. Jika giliran kerja berakhir pagi hari, gunakan tanggal bangun dari tidur utama.
+Pilih tanggal saat Anda bangun setelah malam pertama atau kosongkan tanggal agar formulir bisa dipakai lagi. Pilih A4 atau US Letter dan samakan ukurannya di jendela cetak. Nonaktifkan header dan footer peramban, lalu cetak atau pilih **Simpan sebagai PDF**. Isi kolom dengan tulisan tangan.
 
-Pilih tanggal awal atau kosongkan tanggal agar formulir dapat digunakan kembali. Pilih A4 atau US Letter lalu cetak, atau pilih **Simpan sebagai PDF** jika tersedia di peramban. Semua rincian tidur ditulis tangan. Halaman ini tidak menyimpan riwayat tidur.
+Setiap pagi, isi satu kolom berdasarkan ingatan. Untuk Senin malam hingga Selasa pagi, gunakan **kolom Selasa**. Bedakan waktu naik ke tempat tidur dan waktu mulai mencoba tidur. Perkirakan berapa lama hingga tertidur dan total menit terjaga antara mulai tidur dan terakhir kali terbangun.
 
-## Memperkirakan tidur melewati tengah malam
+Untuk mulai malam ini, pilih tanggal besok. Jika Anda bekerja malam, gunakan tanggal saat Anda bangun dari tidur utama.
+
+## Cara memperkirakan total waktu tidur
 
 Misalnya Anda mulai berbaring pukul 22:30, membaca sampai 23:00, dan perlu 20 menit untuk tertidur. Anda terbangun dua kali selama 10 dan 15 menit, bangun terakhir pukul 07:00, dan beranjak dari tempat tidur pukul 07:15.
 
@@ -14,4 +16,6 @@ Misalnya Anda mulai berbaring pukul 22:30, membaca sampai 23:00, dan perlu 20 me
 
 ## Apa yang dicatat setiap pagi
 
-Perkirakan waktu dari ingatan; tidak perlu melihat jam pada malam hari. Gunakan kata singkat untuk kualitas tidur dan rasa segar. Catat tidur siang, kafein, atau olahraga dari hari sebelum tidur tersebut. Setelah tujuh pagi, bandingkan polanya dengan [jadwal tidur yang direncanakan](../sleep-calculator/). Buku harian membantu membahas keluhan dengan tenaga kesehatan, tetapi tidak dapat mendiagnosis gangguan tidur.
+Nilai kualitas tidur dengan kata “baik” atau “buruk” dan catat seberapa segar Anda saat bangun. Catat waktu mulai dan durasi tidur siang kemarin secara terpisah. Tambahkan keterangan seperti minum kopi malam hari atau pergantian sif. Setelah seminggu, bandingkan catatan malam saat Anda cukup beristirahat. Catatan ini membantu menjelaskan pola tidur kepada dokter, tetapi tidak mendiagnosis gangguan tidur.
+
+Gunakan [kalkulator tidur](../sleep-calculator/) untuk merencanakan waktu tidur dan [kalkulator waktu paruh kafein](../caffeine-half-life-calculator/) untuk memperkirakan sisa kafein dalam tubuh saat itu.

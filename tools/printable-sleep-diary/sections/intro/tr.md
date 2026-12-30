@@ -1,10 +1,12 @@
-## Uyku günlüğüne hangi tarih yazılır?
+## Yedi gecelik uyku günlüğü nasıl tutulur?
 
-Her gece için bir sütun kullanın. Pazar günü yatıp pazartesi uyandıysanız o geceyi **pazartesi** sütununa yazın. Bu gece başlayan bir hafta için ilk uyanma tarihi olarak yarını seçin. Sabah biten vardiyalarda ana uykunuzdan uyandığınız tarihi kullanın.
+İlk geceden sonra uyandığınız tarihi seçin veya şablonu tekrar kullanmak için tarihleri boş bırakın. A4 ya da US Letter seçip yazdırma penceresinde aynı boyutu ayarlayın. Tarayıcının üst ve alt bilgilerini kapatıp yazdırın ya da **PDF olarak kaydet** seçeneğini kullanın. Alanları elle doldurun.
 
-Bir başlangıç tarihi seçin veya tekrar kullanılabilir bir form için tarihleri boş bırakın. A4 ya da US Letter seçip yazdırın veya tarayıcınız sunuyorsa **PDF olarak kaydet** seçeneğini kullanın. Tüm uyku bilgileri elle doldurulur. Sayfa uyku geçmişini saklamaz.
+Her sabah hatırladığınız kadarıyla bir sütunu doldurun. Pazartesiyi salıya bağlayan geceyi **salı sütununa** yazın. Yatağa girdiğiniz saatle uyumaya çalıştığınız saati ayrı kaydedin. Uykuya dalmanın kaç dakika sürdüğünü ve son kez uyanana kadar gece toplam kaç dakika uyanık kaldığınızı tahmin edin.
 
-## Gece yarısını aşan uykuyu tahmin edin
+Bu gece başlamak için yarının tarihini seçin. Gece çalışıyorsanız ana uykunuzdan uyandığınız tarihi kullanın.
+
+## Toplam uyku süresi nasıl hesaplanır?
 
 Saat 22:30'da yatağa girdiğinizi, 23:00'e kadar okuduğunuzu ve uykuya dalmanızın 20 dakika sürdüğünü varsayın. İki kez, 10 ve 15 dakika boyunca uyandınız; son kez 07:00'de uyandınız ve 07:15'te kalktınız.
 
@@ -14,4 +16,6 @@ Saat 22:30'da yatağa girdiğinizi, 23:00'e kadar okuduğunuzu ve uykuya dalman�
 
 ## Her sabah ne yazılmalı?
 
-Saatleri hatırladığınız kadarıyla tahmin edin. Gece saate bakmanız gerekmez. Uyku kalitesini ve ne kadar dinlenmiş hissettiğinizi kısa birer kelimeyle belirtin. Bu uykudan önceki gün yaptığınız kestirmeleri, aldığınız kafeini veya yaptığınız egzersizi not edin. Yedi sabahın ardından örüntüleri [planladığınız uyku düzeniyle](../sleep-calculator/) karşılaştırın. Günlük, endişelerinizi bir sağlık uzmanıyla görüşmenize yardımcı olabilir ancak uyku bozukluğu tanısı koyamaz.
+Uyku kalitesini “iyi” veya “kötü” diye belirtin ve ne kadar dinlendiğinizi yazın. Önceki günkü kısa uykuların saatini ve süresini ayrı kaydedin. Geç içilen kahveyi veya vardiya değişikliğini not edin. Bir hafta sonra dinlenmiş uyandığınız gecelerin notlarını karşılaştırın. Günlük, doktorunuza bilgi vermenize yardımcı olur ancak uyku bozukluklarına tanı koymaz.
+
+Yatış saatinizi [uyku hesaplama aracıyla](../sleep-calculator/) planlayın. [Kafein yarı ömür hesaplayıcısı](../caffeine-half-life-calculator/) o saatte vücudunuzda kalabilecek kafeini tahmin eder.

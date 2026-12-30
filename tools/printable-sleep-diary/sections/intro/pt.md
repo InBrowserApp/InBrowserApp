@@ -1,10 +1,12 @@
-## Que data colocar no diário do sono?
+## Como preencher o diário por sete noites
 
-Use uma coluna por noite. Se se deitou no domingo e acordou na segunda-feira, registe essa noite em **segunda-feira**. Para uma semana a começar esta noite, escolha amanhã como primeira data de despertar. Em turnos que terminam de manhã, use a data em que acordou do sono principal.
+Escolha a data em que acordou após a primeira noite ou deixe as datas em branco para reutilizar o modelo. Selecione A4 ou Carta e confira o formato na janela de impressão. Desative os cabeçalhos e rodapés do navegador e imprima ou escolha **Salvar como PDF**. Preencha à mão.
 
-Escolha uma data inicial ou deixe as datas em branco para reutilizar o formulário. Selecione A4 ou US Letter e imprima, ou escolha **Guardar como PDF** se o navegador o permitir. Todos os dados são preenchidos à mão. A página não guarda um histórico do sono.
+Toda manhã, preencha uma coluna de memória. A noite de segunda para terça vai na **coluna de terça-feira**. Anote a hora em que se deitou e a hora em que tentou dormir. Estime quanto demorou para pegar no sono e quantos minutos passou acordado entre adormecer e o último despertar.
 
-## Estimar o sono depois da meia-noite
+Para começar hoje à noite, escolha a data de amanhã. Se você trabalha à noite, use a data em que acordou após o período principal de sono.
+
+## Como estimar o tempo total de sono
 
 Suponha que se deitou às 22:30, leu até às 23:00 e demorou 20 minutos a adormecer. Acordou duas vezes durante 10 e 15 minutos, acordou pela última vez às 07:00 e levantou-se às 07:15.
 
@@ -14,4 +16,6 @@ Suponha que se deitou às 22:30, leu até às 23:00 e demorou 20 minutos a adorm
 
 ## O que anotar todas as manhãs
 
-Estime os horários de memória. Não precisa de olhar para o relógio durante a noite. Use uma palavra breve para a qualidade do sono e o descanso sentido. Anote sestas, cafeína ou exercício do dia anterior a esse sono. Após sete manhãs, compare os padrões com o seu [horário de sono planeado](../sleep-calculator/). Um diário pode ajudar a falar das suas preocupações com um profissional de saúde, mas não diagnostica uma perturbação do sono.
+Avalie o sono como “bom” ou “ruim” e registre a sensação de descanso. Anote à parte o horário e a duração dos cochilos do dia anterior. Registre um café tardio ou uma mudança de turno. Após uma semana, reveja as notas das noites em que descansou bem. O diário ajuda a descrever padrões na consulta, mas não diagnostica distúrbios do sono.
+
+Use a [calculadora do sono](../sleep-calculator/) para planejar a hora de dormir e a [calculadora da meia-vida da cafeína](../caffeine-half-life-calculator/) para estimar quanta cafeína ainda haverá no organismo.

@@ -1,10 +1,12 @@
-## Quale data inserire nel diario del sonno?
+## Come compilare il diario per sette notti
 
-Usa una colonna per notte. Se vai a letto domenica e ti svegli lunedì, registra la notte sotto **lunedì**. Per una settimana che inizia stanotte, scegli domani come prima data di risveglio. Per turni che finiscono al mattino, usa la data del risveglio dal sonno principale.
+Scegli la data del risveglio dopo la prima notte o lascia le date vuote per riutilizzare il modello. Seleziona A4 o US Letter e verifica il formato nella finestra di stampa. Disattiva intestazioni e piè di pagina del browser, quindi stampa o scegli **Salva come PDF**. Compila gli spazi a mano.
 
-Scegli una data iniziale o lascia le date vuote per riutilizzare il modulo. Seleziona A4 o US Letter e stampa, oppure scegli **Salva come PDF** se il browser lo consente. Tutti i dati si scrivono a mano. La pagina non conserva una cronologia del sonno.
+Ogni mattina ricostruisci la notte a memoria. Per la notte tra lunedì e martedì compila la **colonna di martedì**. Distingui l’ora in cui vai a letto da quella in cui provi a dormire. Stima il tempo per addormentarti e i minuti di veglia tra l’addormentamento e il risveglio finale.
 
-## Stimare il sonno oltre la mezzanotte
+Per iniziare stanotte, scegli la data di domani. Se lavori di notte, usa la data del risveglio dopo il periodo di sonno principale.
+
+## Come stimare il sonno totale
 
 Supponi di andare a letto alle 22:30, leggere fino alle 23:00 e impiegare 20 minuti per addormentarti. Ti svegli due volte per 10 e 15 minuti, ti svegli definitivamente alle 07:00 e ti alzi alle 07:15.
 
@@ -14,4 +16,6 @@ Supponi di andare a letto alle 22:30, leggere fino alle 23:00 e impiegare 20 min
 
 ## Cosa annotare ogni mattina
 
-Stima gli orari a memoria. Non serve guardare l’orologio durante la notte. Usa una breve parola per la qualità del sonno e quanto ti senti riposato. Annota sonnellini, caffeina o esercizio del giorno precedente al sonno. Dopo sette mattine confronta gli schemi con il tuo [orario di sonno previsto](../sleep-calculator/). Il diario può aiutarti a parlare dei tuoi dubbi con un professionista sanitario, ma non può diagnosticare un disturbo del sonno.
+Descrivi il sonno con una parola come «buono» o «scarso» e annota quanto ti senti riposato. Segna a parte orario e durata dei sonnellini del giorno prima. Annota un caffè preso tardi o un cambio di turno. Dopo una settimana confronta le note con le notti riposanti. Il diario aiuta a descrivere le abitudini al medico, ma non diagnostica disturbi del sonno.
+
+Usa il [calcolatore del sonno](../sleep-calculator/) per pianificare quando coricarti e il [calcolatore dell’emivita della caffeina](../caffeine-half-life-calculator/) per stimare quanta caffeina rimarrà in corpo a quell’ora.
