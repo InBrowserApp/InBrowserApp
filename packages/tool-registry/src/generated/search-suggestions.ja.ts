@@ -4834,6 +4834,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "マルチ材計算機",
+    slug: "mulch-calculator",
+  },
+  {
+    category: "math",
     name: "掛け算表",
     slug: "multiplication-chart",
   },

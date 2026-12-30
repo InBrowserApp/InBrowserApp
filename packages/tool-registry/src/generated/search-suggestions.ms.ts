@@ -4834,6 +4834,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator Sungkup",
+    slug: "mulch-calculator",
+  },
+  {
+    category: "math",
     name: "Jadual Sifir",
     slug: "multiplication-chart",
   },

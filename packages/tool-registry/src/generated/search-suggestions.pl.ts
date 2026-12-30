@@ -4834,6 +4834,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator ściółki",
+    slug: "mulch-calculator",
+  },
+  {
+    category: "math",
     name: "Tabliczka mnożenia",
     slug: "multiplication-chart",
   },

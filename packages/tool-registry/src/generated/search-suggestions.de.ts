@@ -4834,6 +4834,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Mulch-Rechner",
+    slug: "mulch-calculator",
+  },
+  {
+    category: "math",
     name: "Einmaleins-Tabelle",
     slug: "multiplication-chart",
   },

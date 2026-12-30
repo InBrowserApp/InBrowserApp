@@ -4834,6 +4834,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calculadora de cobertura morta",
+    slug: "mulch-calculator",
+  },
+  {
+    category: "math",
     name: "Tabuada de multiplicação",
     slug: "multiplication-chart",
   },

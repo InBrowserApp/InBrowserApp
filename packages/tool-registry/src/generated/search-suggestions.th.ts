@@ -4834,6 +4834,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "เครื่องคำนวณวัสดุคลุมดิน",
+    slug: "mulch-calculator",
+  },
+  {
+    category: "math",
     name: "ตารางสูตรคูณ",
     slug: "multiplication-chart",
   },

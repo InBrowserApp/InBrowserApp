@@ -4834,6 +4834,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "園藝覆蓋物用量計算機",
+    slug: "mulch-calculator",
+  },
+  {
+    category: "math",
     name: "乘法表",
     slug: "multiplication-chart",
   },

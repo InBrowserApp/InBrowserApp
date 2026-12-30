@@ -130112,6 +130112,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "mulch-calculator",
+    category: "math",
+    icon: "sprout",
+    tags: [
+      "mulch calculator",
+      "bark mulch",
+      "wood chips",
+      "garden beds",
+      "mulch depth",
+      "cubic yards",
+      "bags of mulch",
+      "landscaping",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مهاد التربة",
+        description:
+          "احسب كمية المهاد التي تحتاج إلى إضافتها بعد خصم سماكة الطبقة الحالية. اعرف الحجم بالياردة المكعبة والمتر المكعب وعدد الأكياس الكاملة، وقارن تكلفة شراء المهاد معبأً وسائبًا.",
+      },
+      de: {
+        name: "Mulch-Rechner",
+        description:
+          "Berechne den Mulchbedarf nach Abzug der vorhandenen Schicht und vergleiche Säcke mit loser Ware.",
+      },
+      en: {
+        name: "Mulch Calculator",
+        description:
+          "Find how much mulch to add after subtracting the existing layer. Get cubic yards, cubic meters and whole bags, then compare bagged and bulk costs.",
+      },
+      es: {
+        name: "Calculadora de acolchado",
+        description:
+          "Calcula cuánto acolchado añadir tras descontar la capa existente. Obtén yardas cúbicas, metros cúbicos y bolsas enteras, y compara costos en bolsas y a granel.",
+      },
+      fr: {
+        name: "Calculateur de paillis",
+        description:
+          "Calculez la quantité de paillis à ajouter après déduction de la couche existante. Obtenez des verges cubes, mètres cubes et sacs entiers, puis comparez les coûts en sacs et en vrac.",
+      },
+      he: {
+        name: "מחשבון חיפוי קרקע",
+        description:
+          "חשבו כמה חיפוי להוסיף בהתחשב בעובי השכבה הקיימת. קבלו את הנפח ביארדים מעוקבים ובמטרים מעוקבים ואת מספר השקים השלמים, והשוו בין קנייה בשקים לקנייה בתפזורת.",
+      },
+      hi: {
+        name: "मल्च कैलकुलेटर",
+        description:
+          "मौजूदा परत की मोटाई घटाकर पता करें कि कितना मल्च और डालना है। मात्रा घन गज और घन मीटर में देखें, पूरे बैग की संख्या जानें और बैग में व खुला मल्च खरीदने की लागत की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Kebutuhan Mulsa",
+        description:
+          "Hitung tambahan mulsa setelah memperhitungkan lapisan yang ada. Lihat volume dalam yard kubik dan meter kubik serta jumlah kantong utuh, lalu bandingkan biaya mulsa kemasan dan curah.",
+      },
+      it: {
+        name: "Calcolatore di pacciamatura",
+        description:
+          "Calcola quanta pacciamatura aggiungere sottraendo lo strato esistente. Ottieni iarde cubiche, metri cubi e sacchi interi e confronta i costi in sacchi e sfusi.",
+      },
+      ja: {
+        name: "マルチ材計算機",
+        description:
+          "既存の層を差し引いて必要なマルチ材を計算。立方ヤード、立方メートル、必要な袋数を確認し、袋入りとばら売りの費用を比較できます。",
+      },
+      ko: {
+        name: "멀칭재 계산기",
+        description:
+          "기존 층을 뺀 뒤 추가할 멀칭재를 계산합니다. 세제곱야드, 세제곱미터와 필요한 포대 수를 확인하고 포대와 벌크 비용을 비교하세요.",
+      },
+      ms: {
+        name: "Kalkulator Sungkup",
+        description:
+          "Kira jumlah sungkup yang perlu ditambah setelah menolak ketebalan lapisan sedia ada. Lihat isi padu dalam ela padu dan meter padu serta bilangan beg penuh. Bandingkan kos belian mengikut beg dan secara pukal.",
+      },
+      nl: {
+        name: "Mulchcalculator",
+        description:
+          "Bereken hoeveel mulch je aanvult na aftrek van de bestaande laag en vergelijk zakken met losse levering.",
+      },
+      no: {
+        name: "Kalkulator for jorddekke",
+        description:
+          "Beregn hvor mye jorddekke du trenger etter fratrekk for eksisterende lag og sammenlign sekker og løs levering.",
+      },
+      pl: {
+        name: "Kalkulator ściółki",
+        description:
+          "Oblicz potrzebną ściółkę po odjęciu istniejącej warstwy i porównaj worki z dostawą luzem.",
+      },
+      pt: {
+        name: "Calculadora de cobertura morta",
+        description:
+          "Calcule quanta cobertura morta adicionar após descontar a camada existente. Obtenha jardas cúbicas, metros cúbicos e sacos inteiros e compare custos em sacos e a granel.",
+      },
+      ru: {
+        name: "Калькулятор мульчи",
+        description:
+          "Рассчитайте объём мульчи с учётом существующего слоя и сравните стоимость мешков и доставки навалом.",
+      },
+      sv: {
+        name: "Kalkylator för marktäckning",
+        description:
+          "Beräkna mängden täckmaterial efter avdrag för befintligt lager och jämför säckar med lösvikt.",
+      },
+      th: {
+        name: "เครื่องคำนวณวัสดุคลุมดิน",
+        description:
+          "หาปริมาณวัสดุคลุมดินที่ต้องเติมหลังหักชั้นเดิม ดูลูกบาศก์หลา ลูกบาศก์เมตร และจำนวนถุงเต็ม พร้อมเปรียบเทียบค่าใช้จ่ายแบบถุงและเทกอง",
+      },
+      tr: {
+        name: "Malç Hesaplayıcı",
+        description:
+          "Mevcut katmanı çıkararak eklenecek malç miktarını bulun. Metreküp, yarda küp ve tam torba sayısını görün; torbalı ve dökme maliyetleri karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính vật liệu phủ đất",
+        description:
+          "Tính lượng vật liệu phủ cần thêm sau khi trừ lớp hiện có. Xem mét khối, yard khối và số bao nguyên, rồi so sánh chi phí mua bao và mua rời.",
+      },
+      "zh-CN": {
+        name: "园艺覆盖物用量计算器",
+        description:
+          "按花坛面积和需要补铺的厚度计算树皮、木屑等覆盖物的体积和购买袋数，并比较袋装与散装费用。",
+      },
+      "zh-TW": {
+        name: "園藝覆蓋物用量計算機",
+        description:
+          "依花圃面積與需要補鋪的厚度，計算樹皮、木屑等覆蓋物的體積和購買袋數，並比較袋裝與散裝費用。",
+      },
+    },
+    relatedTools: [
+      "soil-calculator",
+      "area-calculator",
+      "plant-spacing-calculator",
+      "gravel-calculator",
+    ],
+  },
+  {
     slug: "multiplication-chart",
     category: "math",
     secondaryCategories: ["pdf"],
@@ -355788,6 +355926,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "ofx-to-excel",
       "qif-to-csv-converter",
       "csv-to-xlsx-converter",
+    ],
+  },
+  "mulch-calculator": {
+    slug: "mulch-calculator",
+    category: "math",
+    icon: "sprout",
+    tags: [
+      "mulch calculator",
+      "bark mulch",
+      "wood chips",
+      "garden beds",
+      "mulch depth",
+      "cubic yards",
+      "bags of mulch",
+      "landscaping",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مهاد التربة",
+        description:
+          "احسب كمية المهاد التي تحتاج إلى إضافتها بعد خصم سماكة الطبقة الحالية. اعرف الحجم بالياردة المكعبة والمتر المكعب وعدد الأكياس الكاملة، وقارن تكلفة شراء المهاد معبأً وسائبًا.",
+      },
+      de: {
+        name: "Mulch-Rechner",
+        description:
+          "Berechne den Mulchbedarf nach Abzug der vorhandenen Schicht und vergleiche Säcke mit loser Ware.",
+      },
+      en: {
+        name: "Mulch Calculator",
+        description:
+          "Find how much mulch to add after subtracting the existing layer. Get cubic yards, cubic meters and whole bags, then compare bagged and bulk costs.",
+      },
+      es: {
+        name: "Calculadora de acolchado",
+        description:
+          "Calcula cuánto acolchado añadir tras descontar la capa existente. Obtén yardas cúbicas, metros cúbicos y bolsas enteras, y compara costos en bolsas y a granel.",
+      },
+      fr: {
+        name: "Calculateur de paillis",
+        description:
+          "Calculez la quantité de paillis à ajouter après déduction de la couche existante. Obtenez des verges cubes, mètres cubes et sacs entiers, puis comparez les coûts en sacs et en vrac.",
+      },
+      he: {
+        name: "מחשבון חיפוי קרקע",
+        description:
+          "חשבו כמה חיפוי להוסיף בהתחשב בעובי השכבה הקיימת. קבלו את הנפח ביארדים מעוקבים ובמטרים מעוקבים ואת מספר השקים השלמים, והשוו בין קנייה בשקים לקנייה בתפזורת.",
+      },
+      hi: {
+        name: "मल्च कैलकुलेटर",
+        description:
+          "मौजूदा परत की मोटाई घटाकर पता करें कि कितना मल्च और डालना है। मात्रा घन गज और घन मीटर में देखें, पूरे बैग की संख्या जानें और बैग में व खुला मल्च खरीदने की लागत की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Kebutuhan Mulsa",
+        description:
+          "Hitung tambahan mulsa setelah memperhitungkan lapisan yang ada. Lihat volume dalam yard kubik dan meter kubik serta jumlah kantong utuh, lalu bandingkan biaya mulsa kemasan dan curah.",
+      },
+      it: {
+        name: "Calcolatore di pacciamatura",
+        description:
+          "Calcola quanta pacciamatura aggiungere sottraendo lo strato esistente. Ottieni iarde cubiche, metri cubi e sacchi interi e confronta i costi in sacchi e sfusi.",
+      },
+      ja: {
+        name: "マルチ材計算機",
+        description:
+          "既存の層を差し引いて必要なマルチ材を計算。立方ヤード、立方メートル、必要な袋数を確認し、袋入りとばら売りの費用を比較できます。",
+      },
+      ko: {
+        name: "멀칭재 계산기",
+        description:
+          "기존 층을 뺀 뒤 추가할 멀칭재를 계산합니다. 세제곱야드, 세제곱미터와 필요한 포대 수를 확인하고 포대와 벌크 비용을 비교하세요.",
+      },
+      ms: {
+        name: "Kalkulator Sungkup",
+        description:
+          "Kira jumlah sungkup yang perlu ditambah setelah menolak ketebalan lapisan sedia ada. Lihat isi padu dalam ela padu dan meter padu serta bilangan beg penuh. Bandingkan kos belian mengikut beg dan secara pukal.",
+      },
+      nl: {
+        name: "Mulchcalculator",
+        description:
+          "Bereken hoeveel mulch je aanvult na aftrek van de bestaande laag en vergelijk zakken met losse levering.",
+      },
+      no: {
+        name: "Kalkulator for jorddekke",
+        description:
+          "Beregn hvor mye jorddekke du trenger etter fratrekk for eksisterende lag og sammenlign sekker og løs levering.",
+      },
+      pl: {
+        name: "Kalkulator ściółki",
+        description:
+          "Oblicz potrzebną ściółkę po odjęciu istniejącej warstwy i porównaj worki z dostawą luzem.",
+      },
+      pt: {
+        name: "Calculadora de cobertura morta",
+        description:
+          "Calcule quanta cobertura morta adicionar após descontar a camada existente. Obtenha jardas cúbicas, metros cúbicos e sacos inteiros e compare custos em sacos e a granel.",
+      },
+      ru: {
+        name: "Калькулятор мульчи",
+        description:
+          "Рассчитайте объём мульчи с учётом существующего слоя и сравните стоимость мешков и доставки навалом.",
+      },
+      sv: {
+        name: "Kalkylator för marktäckning",
+        description:
+          "Beräkna mängden täckmaterial efter avdrag för befintligt lager och jämför säckar med lösvikt.",
+      },
+      th: {
+        name: "เครื่องคำนวณวัสดุคลุมดิน",
+        description:
+          "หาปริมาณวัสดุคลุมดินที่ต้องเติมหลังหักชั้นเดิม ดูลูกบาศก์หลา ลูกบาศก์เมตร และจำนวนถุงเต็ม พร้อมเปรียบเทียบค่าใช้จ่ายแบบถุงและเทกอง",
+      },
+      tr: {
+        name: "Malç Hesaplayıcı",
+        description:
+          "Mevcut katmanı çıkararak eklenecek malç miktarını bulun. Metreküp, yarda küp ve tam torba sayısını görün; torbalı ve dökme maliyetleri karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính vật liệu phủ đất",
+        description:
+          "Tính lượng vật liệu phủ cần thêm sau khi trừ lớp hiện có. Xem mét khối, yard khối và số bao nguyên, rồi so sánh chi phí mua bao và mua rời.",
+      },
+      "zh-CN": {
+        name: "园艺覆盖物用量计算器",
+        description:
+          "按花坛面积和需要补铺的厚度计算树皮、木屑等覆盖物的体积和购买袋数，并比较袋装与散装费用。",
+      },
+      "zh-TW": {
+        name: "園藝覆蓋物用量計算機",
+        description:
+          "依花圃面積與需要補鋪的厚度，計算樹皮、木屑等覆蓋物的體積和購買袋數，並比較袋裝與散裝費用。",
+      },
+    },
+    relatedTools: [
+      "soil-calculator",
+      "area-calculator",
+      "plant-spacing-calculator",
+      "gravel-calculator",
     ],
   },
   "multiplication-chart": {

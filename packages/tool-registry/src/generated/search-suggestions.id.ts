@@ -4834,6 +4834,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator Kebutuhan Mulsa",
+    slug: "mulch-calculator",
+  },
+  {
+    category: "math",
     name: "Tabel Perkalian",
     slug: "multiplication-chart",
   },

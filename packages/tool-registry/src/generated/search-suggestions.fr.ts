@@ -4834,6 +4834,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calculateur de paillis",
+    slug: "mulch-calculator",
+  },
+  {
+    category: "math",
     name: "Table de multiplication",
     slug: "multiplication-chart",
   },

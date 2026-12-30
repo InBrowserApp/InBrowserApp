@@ -1266,6 +1266,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "msg-emlx-to-eml-converter": () =>
     import("@tool/msg-emlx-to-eml-converter/page"),
   "mt940-to-csv-converter": () => import("@tool/mt940-to-csv-converter/page"),
+  "mulch-calculator": () => import("@tool/mulch-calculator/page"),
   "multiplication-chart": () => import("@tool/multiplication-chart/page"),
   "multitouch-test": () => import("@tool/multitouch-test/page"),
   "murmurhash3-x64-128-hash-text-or-file": () =>

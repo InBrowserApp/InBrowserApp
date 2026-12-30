@@ -4834,6 +4834,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "מחשבון חיפוי קרקע",
+    slug: "mulch-calculator",
+  },
+  {
+    category: "math",
     name: "לוח הכפל",
     slug: "multiplication-chart",
   },

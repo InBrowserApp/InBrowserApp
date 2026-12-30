@@ -4834,6 +4834,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Malç Hesaplayıcı",
+    slug: "mulch-calculator",
+  },
+  {
+    category: "math",
     name: "Çarpım Tablosu",
     slug: "multiplication-chart",
   },
