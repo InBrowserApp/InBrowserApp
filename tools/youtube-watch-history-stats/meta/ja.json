@@ -1,0 +1,4 @@
+{
+  "name": "YouTube 再生履歴の統計",
+  "description": "Google Takeout から書き出した YouTube の再生履歴を端末内で分析。よく見るチャンネルや動画、繰り返し再生した回数、視聴した動画の本数がわかります。"
+}

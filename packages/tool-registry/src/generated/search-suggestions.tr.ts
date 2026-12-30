@@ -8303,6 +8303,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "yarn-calculator",
   },
   {
+    category: "video",
+    name: "YouTube İzleme Geçmişi İstatistikleri",
+    slug: "youtube-watch-history-stats",
+  },
+  {
     category: "web",
     name: "YouTube İzleme Geçmişini CSV’ye Dönüştür",
     slug: "youtube-watch-history-to-csv",

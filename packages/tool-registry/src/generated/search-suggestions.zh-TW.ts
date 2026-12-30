@@ -8303,6 +8303,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "yarn-calculator",
   },
   {
+    category: "video",
+    name: "YouTube 觀看記錄統計",
+    slug: "youtube-watch-history-stats",
+  },
+  {
     category: "web",
     name: "YouTube 觀看記錄轉 CSV",
     slug: "youtube-watch-history-to-csv",
