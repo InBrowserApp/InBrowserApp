@@ -1,5 +1,6 @@
 import Decimal from "decimal.js"
 import { parseDecimalText } from "@workspace/localized-number"
+import { normalizePower } from "@workspace/localized-number/power"
 
 const D = Decimal.clone({ precision: 120 })
 const G = new D("6.67430e-11")
@@ -28,10 +29,11 @@ export function calculate(
       errors[key] = "limit"
       return
     }
-    const text = raw
-      .replace(/[０-９Ｅｅ＋－．，]/g, (c) => c.normalize("NFKC"))
-      .replaceAll("−", "-")
-    if (key === editing && /^[+-]?[.,٫]?$/.test(text)) return
+    const text =
+      normalizePower(
+        raw.replace(/[０-９Ｅｅ＋－．，]/g, (c) => c.normalize("NFKC"))
+      ) ?? ""
+    if (key === editing && /^(?:[+-][.,٫]?|[.,٫])$/.test(text)) return
     const partial = key === editing && /[eE][+-]?$/.test(text)
     const parsed = parseDecimalText(partial ? text + "0" : text, lang, {
       allowGrouping: false,

@@ -1,5 +1,6 @@
 import { useEffect, useId, useState } from "react"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
+import { superscript } from "@workspace/localized-number/power"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { Label } from "@workspace/ui/components/ui/label"
@@ -17,14 +18,6 @@ export type Messages = typeof english
 const panel = "grid min-w-0 gap-4 rounded-xl border p-4 sm:p-5"
 const action = "h-auto min-h-11 max-w-full whitespace-normal"
 const metrics = ["force", "a1", "a2"] as const
-
-// Keep powers intact when a single result is selected and pasted as plain text.
-function superscript(power: number) {
-  return String(power).replace(
-    /[0-9-]/g,
-    (c) => "⁰¹²³⁴⁵⁶⁷⁸⁹⁻"["0123456789-".indexOf(c)]!
-  )
-}
 
 export default function GravitationalForceCalculator({
   lang,

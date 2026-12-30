@@ -1,23 +1,5 @@
 import { parseDecimalText } from "@workspace/localized-number"
-
-const raised = "⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺"
-const plain = "0123456789-+"
-
-function normalizePower(text: string) {
-  const normalized = text.replaceAll("−", "-")
-  const [base = "", power, extra] = normalized.split(/[×xX*·]/, 3)
-  if (extra !== undefined) return null
-  const match =
-    /^([+-]?)(?:10|١٠|१०)(?:\s*\^\s*([+-]?\p{Nd}+)|([⁺⁻]?[⁰¹²³⁴⁵⁶⁷⁸⁹]+))$/u.exec(
-      (power ?? base).trim()
-    )
-  if (!match) return power === undefined ? base : null
-  if (power !== undefined && (match[1] || /[eE]/.test(base))) return null
-  const coefficient = power === undefined ? match[1] + "1" : base.trim()
-  const exponent =
-    match[2] ?? Array.from(match[3]!, (c) => plain[raised.indexOf(c)]).join("")
-  return coefficient + "e" + exponent
-}
+import { normalizePower, superscript } from "@workspace/localized-number/power"
 
 export function decimalMark(lang: string) {
   return new Intl.NumberFormat(lang)
@@ -58,10 +40,7 @@ export function convert(input: string, lang: string) {
     return sign + digits.slice(0, point) + separator + digits.slice(point)
   }
   function scientific(power: number) {
-    const sup = Array.from(String(power), (c) => raised[plain.indexOf(c)]).join(
-      ""
-    )
-    return place(exponent - power + 1) + " × 10" + sup
+    return place(exponent - power + 1) + " × 10" + superscript(power)
   }
   return {
     decimal: place(exponent + 1),

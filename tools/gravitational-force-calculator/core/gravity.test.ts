@@ -79,3 +79,13 @@ it("rejects grouping and out-of-bounds exponents before evaluating the power", (
     distance: "limit",
   })
 })
+
+it("reads powers copied from a textbook, with the same exponent bounds", () => {
+  const read = (first: string) =>
+    calculate({ ...input, first }, defaults, "en", "first")
+  expect(read("5.972 × 10²⁴")).toEqual(read("5.972e24"))
+  expect(read("5.972 × 10^24")).toEqual(read("5.972e24"))
+  expect(read("2 × 10⁻³")).toEqual(read("2e-3"))
+  expect(read("10¹⁰¹").errors.first).toBe("limit")
+  expect(read("2 × 10⁻").errors.first).toBe("invalid")
+})
