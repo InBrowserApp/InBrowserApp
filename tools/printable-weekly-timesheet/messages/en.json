@@ -1,0 +1,19 @@
+{
+  "start": "Start date",
+  "blank": "Leave dates blank",
+  "paper": "Paper size",
+  "letter": "US Letter",
+  "print": "Print or save PDF",
+  "invalid": "Choose a start date that allows seven consecutive days.",
+  "title": "Weekly timesheet",
+  "name": "Name",
+  "date": "Date",
+  "in": "Clock in",
+  "out": "Clock out",
+  "break": "Unpaid break (min)",
+  "hours": "Hours worked",
+  "notes": "Notes",
+  "total": "Weekly total",
+  "employee": "Employee signature",
+  "supervisor": "Supervisor signature"
+}

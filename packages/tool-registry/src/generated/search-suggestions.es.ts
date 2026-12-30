@@ -5913,6 +5913,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-weekly-schedule",
   },
   {
+    category: "document",
+    name: "Registro horario semanal para imprimir",
+    slug: "printable-weekly-timesheet",
+  },
+  {
     category: "time",
     name: "Calendario anual para imprimir",
     slug: "printable-yearly-calendar",

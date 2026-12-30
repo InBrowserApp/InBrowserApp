@@ -1,0 +1,19 @@
+{
+  "start": "Startdatum",
+  "blank": "Datums leeg laten",
+  "paper": "Papierformaat",
+  "letter": "US Letter",
+  "print": "Afdrukken of opslaan als pdf",
+  "invalid": "Kies een startdatum waarmee zeven opeenvolgende dagen mogelijk zijn.",
+  "title": "Urenstaat per week",
+  "name": "Naam",
+  "date": "Datum",
+  "in": "Begintijd",
+  "out": "Eindtijd",
+  "break": "Onbetaalde pauze (min.)",
+  "hours": "Gewerkte uren",
+  "notes": "Notities",
+  "total": "Weektotaal",
+  "employee": "Handtekening medewerker",
+  "supervisor": "Handtekening leidinggevende"
+}

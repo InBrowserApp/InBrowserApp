@@ -1,0 +1,4 @@
+{
+  "name": "Registro horario semanal para imprimir",
+  "description": "Imprime un registro horario semanal con o sin fechas o guárdalo en PDF en tamaño A4 o carta. Anota entradas, salidas, pausas no pagadas y el total de horas."
+}

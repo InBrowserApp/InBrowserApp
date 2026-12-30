@@ -5913,6 +5913,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-weekly-schedule",
   },
   {
+    category: "document",
+    name: "Lembar Jam Kerja Mingguan Siap Cetak",
+    slug: "printable-weekly-timesheet",
+  },
+  {
     category: "time",
     name: "Kalender Tahunan Siap Cetak",
     slug: "printable-yearly-calendar",

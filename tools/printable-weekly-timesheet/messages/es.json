@@ -1,0 +1,19 @@
+{
+  "start": "Fecha de inicio",
+  "blank": "Dejar las fechas en blanco",
+  "paper": "Tamaño de papel",
+  "letter": "Carta (EE. UU.)",
+  "print": "Imprimir o guardar en PDF",
+  "invalid": "Elige una fecha de inicio que permita incluir siete días consecutivos.",
+  "title": "Registro horario semanal",
+  "name": "Nombre",
+  "date": "Fecha",
+  "in": "Entrada",
+  "out": "Salida",
+  "break": "Pausa no pagada (min)",
+  "hours": "Horas trabajadas",
+  "notes": "Notas",
+  "total": "Total semanal",
+  "employee": "Firma del empleado",
+  "supervisor": "Firma del supervisor"
+}

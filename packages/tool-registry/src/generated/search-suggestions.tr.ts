@@ -5913,6 +5913,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-weekly-schedule",
   },
   {
+    category: "document",
+    name: "Yazdırılabilir Haftalık Puantaj Cetveli",
+    slug: "printable-weekly-timesheet",
+  },
+  {
     category: "time",
     name: "Yazdırılabilir Yıllık Takvim",
     slug: "printable-yearly-calendar",

@@ -1,0 +1,19 @@
+{
+  "start": "Tanggal mulai",
+  "blank": "Kosongkan tanggal",
+  "paper": "Ukuran kertas",
+  "letter": "US Letter",
+  "print": "Cetak atau simpan PDF",
+  "invalid": "Pilih tanggal mulai yang mencakup tujuh hari berturut-turut.",
+  "title": "Lembar jam kerja mingguan",
+  "name": "Nama",
+  "date": "Tanggal",
+  "in": "Masuk",
+  "out": "Pulang",
+  "break": "Istirahat tanpa upah (mnt)",
+  "hours": "Jam kerja",
+  "notes": "Catatan",
+  "total": "Total mingguan",
+  "employee": "Tanda tangan karyawan",
+  "supervisor": "Tanda tangan atasan"
+}

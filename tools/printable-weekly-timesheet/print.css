@@ -1,0 +1,133 @@
+.timesheet-print {
+  display: none;
+}
+.timesheet-sheet {
+  min-width: 0;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.timesheet-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.25em 1em;
+}
+.timesheet-head h2 {
+  font-size: 1.45em;
+  font-weight: 600;
+}
+.timesheet-name {
+  display: flex;
+  align-items: end;
+  gap: 0.75em;
+  margin: 0.75em 0;
+}
+.timesheet-name::after {
+  content: "";
+  border-bottom: 1px solid currentColor;
+  flex: 1;
+  max-width: 24em;
+}
+.timesheet-sheet table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  text-align: center;
+  line-height: 1.2;
+  margin-top: 0.75em;
+}
+.timesheet-sheet :is(th, td) {
+  border: 1px solid var(--border);
+  padding: 0.3em 0.12em;
+}
+.timesheet-sheet th {
+  font-weight: 500;
+}
+.timesheet-sheet thead {
+  background: var(--muted);
+}
+.timesheet-sheet thead th {
+  padding-block: 0.65em;
+}
+.timesheet-sheet span {
+  display: block;
+  font-weight: 400;
+  margin-top: 0.2em;
+}
+.timesheet-sheet tfoot th {
+  text-align: end;
+  padding-inline: 1em;
+  height: 3em;
+}
+.timesheet-signatures {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16em), 1fr));
+  gap: 1em 3em;
+}
+.timesheet-signatures > div {
+  margin-top: 3em;
+  border-top: 1px solid currentColor;
+  padding-top: 0.4em;
+}
+@media screen {
+  .timesheet-scroll {
+    min-width: 0;
+    overflow-x: auto;
+  }
+  .timesheet-sheet {
+    font-size: 14px;
+  }
+  .timesheet-sheet table {
+    min-width: 680px;
+  }
+  .timesheet-sheet tbody tr {
+    height: 56px;
+  }
+}
+@media print {
+  @page timesheet-a4 {
+    size: A4 portrait;
+    margin: 12mm;
+  }
+  @page timesheet-letter {
+    size: letter portrait;
+    margin: 12mm;
+  }
+  body:has(> .timesheet-print) {
+    display: block !important;
+    margin: 0 !important;
+    background: white !important;
+  }
+  body:has(> .timesheet-print) > :not(.timesheet-print) {
+    display: none !important;
+  }
+  .timesheet-print {
+    display: block;
+    page: timesheet-a4;
+    color: #111;
+    background: white;
+    --border: #777;
+    --muted: white;
+    font-size: 10pt;
+    padding: 3mm 1mm 0;
+  }
+  .timesheet-name {
+    margin-block: 8mm 6mm;
+  }
+  .timesheet-signatures > div {
+    margin-top: 20mm;
+  }
+  .timesheet-sheet tfoot th {
+    height: 15mm;
+  }
+  .timesheet-print[data-size="Letter"] {
+    page: timesheet-letter;
+  }
+  .timesheet-sheet tbody tr {
+    height: 25mm;
+  }
+  .timesheet-print[data-size="Letter"] tbody tr {
+    height: 22mm;
+  }
+}

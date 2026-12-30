@@ -1,0 +1,19 @@
+{
+  "start": "Ngày bắt đầu",
+  "blank": "Để trống ngày",
+  "paper": "Khổ giấy",
+  "letter": "US Letter",
+  "print": "In hoặc lưu PDF",
+  "invalid": "Chọn ngày bắt đầu để hiển thị đủ bảy ngày liên tiếp.",
+  "title": "Bảng chấm công tuần",
+  "name": "Họ tên",
+  "date": "Ngày",
+  "in": "Giờ vào",
+  "out": "Giờ ra",
+  "break": "Giờ nghỉ không tính lương (phút)",
+  "hours": "Giờ làm",
+  "notes": "Ghi chú",
+  "total": "Tổng giờ trong tuần",
+  "employee": "Chữ ký nhân viên",
+  "supervisor": "Chữ ký quản lý"
+}

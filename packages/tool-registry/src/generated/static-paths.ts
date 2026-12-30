@@ -108746,6 +108746,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "printable-weekly-timesheet",
+    language: "ar",
+  },
+  {
+    slug: "printable-weekly-timesheet",
+    language: "de",
+  },
+  {
+    slug: "printable-weekly-timesheet",
+    language: "en",
+  },
+  {
+    slug: "printable-weekly-timesheet",
+    language: "es",
+  },
+  {
+    slug: "printable-weekly-timesheet",
+    language: "fr",
+  },
+  {
+    slug: "printable-weekly-timesheet",
+    language: "he",
+  },
+  {
+    slug: "printable-weekly-timesheet",
+    language: "hi",
+  },
+  {
+    slug: "printable-weekly-timesheet",
+    language: "id",
+  },
+  {
+    slug: "printable-weekly-timesheet",
+    language: "it",
+  },
+  {
+    slug: "printable-weekly-timesheet",
+    language: "ja",
+  },
+  {
+    slug: "printable-weekly-timesheet",
+    language: "ko",
+  },
+  {
+    slug: "printable-weekly-timesheet",
+    language: "ms",
+  },
+  {
+    slug: "printable-weekly-timesheet",
+    language: "nl",
+  },
+  {
+    slug: "printable-weekly-timesheet",
+    language: "no",
+  },
+  {
+    slug: "printable-weekly-timesheet",
+    language: "pl",
+  },
+  {
+    slug: "printable-weekly-timesheet",
+    language: "pt",
+  },
+  {
+    slug: "printable-weekly-timesheet",
+    language: "ru",
+  },
+  {
+    slug: "printable-weekly-timesheet",
+    language: "sv",
+  },
+  {
+    slug: "printable-weekly-timesheet",
+    language: "th",
+  },
+  {
+    slug: "printable-weekly-timesheet",
+    language: "tr",
+  },
+  {
+    slug: "printable-weekly-timesheet",
+    language: "vi",
+  },
+  {
+    slug: "printable-weekly-timesheet",
+    language: "zh-CN",
+  },
+  {
+    slug: "printable-weekly-timesheet",
+    language: "zh-TW",
+  },
+  {
     slug: "printable-yearly-calendar",
     language: "ar",
   },

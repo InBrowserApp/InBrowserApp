@@ -5913,6 +5913,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-weekly-schedule",
   },
   {
+    category: "document",
+    name: "سجل الدوام الأسبوعي للطباعة",
+    slug: "printable-weekly-timesheet",
+  },
+  {
     category: "time",
     name: "تقويم سنوي للطباعة",
     slug: "printable-yearly-calendar",
