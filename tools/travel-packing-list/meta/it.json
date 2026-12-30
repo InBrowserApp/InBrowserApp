@@ -1,0 +1,4 @@
+{
+  "name": "Generatore lista bagagli",
+  "description": "Crea una lista in base a durata, meteo e attività del viaggio. Adatta le quantità ai lavaggi, aggiungi articoli, spuntali e stampa o copia la lista."
+}

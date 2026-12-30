@@ -7638,6 +7638,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "travel-budget-calculator",
   },
   {
+    category: "document",
+    name: "Generator listy rzeczy na wyjazd",
+    slug: "travel-packing-list",
+  },
+  {
     category: "math",
     name: "Kalkulator przewyższenia na bieżni",
     slug: "treadmill-elevation-gain-calculator",

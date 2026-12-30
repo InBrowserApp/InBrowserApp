@@ -2006,6 +2006,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/transparent-image-trimmer/page"),
   "travel-budget-calculator": () =>
     import("@tool/travel-budget-calculator/page"),
+  "travel-packing-list": () => import("@tool/travel-packing-list/page"),
   "treadmill-elevation-gain-calculator": () =>
     import("@tool/treadmill-elevation-gain-calculator/page"),
   "treemap-maker": () => import("@tool/treemap-maker/page"),

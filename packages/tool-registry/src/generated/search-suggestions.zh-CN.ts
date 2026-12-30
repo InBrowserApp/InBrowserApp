@@ -7638,6 +7638,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "travel-budget-calculator",
   },
   {
+    category: "document",
+    name: "旅行打包清单生成器",
+    slug: "travel-packing-list",
+  },
+  {
     category: "math",
     name: "跑步机爬升高度计算器",
     slug: "treadmill-elevation-gain-calculator",
