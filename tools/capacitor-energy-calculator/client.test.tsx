@@ -20,6 +20,9 @@ it("converts both outputs independently and preserves input units", () => {
   change("Unit for " + m.energy, "mJ")
   change("Unit for " + m.charge, "mC")
   expect(results()).toEqual(["72", "12"])
+  expect(
+    screen.getByRole("status", { name: m.charge + " (mC)" }).textContent
+  ).toBe("12")
   change("Unit for " + m.capacitance, "nF")
   expect(results()).toEqual(["0.072", "0.012"])
   change("Unit for " + m.capacitance, "µF")

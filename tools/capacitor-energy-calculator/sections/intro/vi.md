@@ -2,7 +2,7 @@
 
 Với tụ điện lý tưởng, năng lượng tích trữ là `E = ½CV²`. Dùng điện dung C theo fara và điện áp V theo vôn để được kết quả theo jun. Hai bản mang điện tích bằng nhau về độ lớn và trái dấu. Độ lớn điện tích trên mỗi bản là `Q = CV` theo culông.
 
-Tụ 1000 µF có điện dung 0.001 F. Ở 12 V, tụ tích trữ **0.072 J** (72 mJ) và độ lớn điện tích mỗi bản là **0.012 C** (12 mC). Tăng gấp đôi điện áp lên 24 V làm năng lượng gấp bốn và điện tích gấp đôi.
+Tụ 1000 µF có điện dung 0,001 F. Ở 12 V, tụ tích trữ **0,072 J** (72 mJ) và độ lớn điện tích mỗi bản là **0,012 C** (12 mC). Tăng gấp đôi điện áp lên 24 V làm năng lượng gấp bốn và điện tích gấp đôi.
 
 ## Tìm điện dung hoặc điện áp
 

@@ -31,7 +31,7 @@ export default function CapacitorEnergyCalculator({
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const number = new Intl.NumberFormat(lang, {
-    maximumFractionDigits: 10,
+    maximumSignificantDigits: 10,
     useGrouping: false,
   })
   const blank: Draft = {
@@ -63,10 +63,7 @@ export default function CapacitorEnergyCalculator({
     const scientific = rounded.e < -5 || rounded.e >= 12
     const amount = scientific ? rounded.div("1e" + rounded.e) : rounded
     return (
-      amount.toNumber().toLocaleString(lang, {
-        useGrouping: false,
-        maximumSignificantDigits: 10,
-      }) + (scientific ? "E" + rounded.e : "")
+      number.format(amount.toNumber()) + (scientific ? "E" + rounded.e : "")
     )
   }
   const result = format(value)
@@ -207,7 +204,7 @@ export default function CapacitorEnergyCalculator({
             <h2 className="font-medium">{m[k]}</h2>
             <div className="flex flex-wrap items-center justify-between gap-2">
               <output
-                aria-label={m[k]}
+                aria-label={m[k] + " (" + selected[k] + ")"}
                 dir="ltr"
                 className="text-3xl font-semibold tabular-nums"
               >

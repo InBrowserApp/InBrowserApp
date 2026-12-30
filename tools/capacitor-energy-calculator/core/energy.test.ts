@@ -64,3 +64,25 @@ it("reports invalid inputs and allows unfinished numbers during editing", () => 
       .voltage
   ).toBe("nonnegative")
 })
+
+it.each([
+  ["capacitance", "14.0000000035", "2.0000000005"],
+  ["voltage", "0.277777778388888889225", "5.0000000055"],
+] as const)(
+  "keeps charge at the exact rounding midpoint when solving for %s",
+  (target, energy, expected) => {
+    const r = calculate(
+      target,
+      { energy, voltage: "14", capacitance: "45" },
+      { ...defaults, capacitance: "F" },
+      "en"
+    )
+    expect(r.charge?.toString()).toBe(expected)
+  }
+)
+
+it("waits for voltage when only energy is available", () => {
+  expect(
+    calculate("capacitance", { ...example, voltage: "" }, defaults, "en")
+  ).toEqual({ errors: {} })
+})

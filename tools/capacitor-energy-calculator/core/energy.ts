@@ -24,17 +24,24 @@ export const formula = {
   voltage: "V = √(2E / C)",
   charge: "Q = CV",
 }
+type Calculation = {
+  errors: Partial<
+    Record<Target, "invalid" | "positive" | "nonnegative" | "limit">
+  >
+  issue?: "indeterminate" | "impossible"
+  result?: Decimal
+  charge?: Decimal
+}
+
 export function calculate(
   target: Target,
   draft: Draft,
   selected: Record<Field, string>,
   lang: string,
   editing?: Target
-) {
+): Calculation {
   const known: Partial<Record<Target, Decimal>> = {}
-  const errors: Partial<
-    Record<Target, "invalid" | "positive" | "nonnegative" | "limit">
-  > = {}
+  const errors: Calculation["errors"] = {}
   const factor = (k: Field) => units[k][selected[k]]!
   for (const k of fields) {
     const raw = draft[k].trim()
@@ -50,25 +57,37 @@ export function calculate(
     } else if (value.lt(0)) errors[k] = "nonnegative"
     else known[k] = value.abs()
   }
-  if (Object.keys(known).length !== 2) return { errors }
   const { energy, capacitance, voltage } = known
-  if (target === "capacitance" && (voltage!.isZero() || energy!.isZero())) {
+  function convert(result: Decimal, charge: Decimal) {
+    return {
+      errors,
+      result: result.div(factor(target)),
+      charge: charge.div(factor("charge")),
+    }
+  }
+
+  // Use the known quantities directly to avoid rounding the charge twice.
+  if (capacitance && voltage) {
+    const charge = capacitance.mul(voltage)
+    return convert(charge.mul(voltage).div(2), charge)
+  }
+  if (!energy) return { errors }
+  const twiceEnergy = energy.mul(2)
+  if (capacitance) {
+    return convert(
+      twiceEnergy.div(capacitance).sqrt(),
+      twiceEnergy.mul(capacitance).sqrt()
+    )
+  }
+  if (!voltage) return { errors }
+  if (voltage.isZero() || twiceEnergy.isZero()) {
     return {
       errors,
       issue:
-        voltage!.isZero() && energy!.isZero()
-          ? ("indeterminate" as const)
-          : ("impossible" as const),
+        voltage.isZero() && twiceEnergy.isZero()
+          ? "indeterminate"
+          : "impossible",
     }
   }
-  const c = capacitance ?? energy!.mul(2).div(voltage!.pow(2))
-  const v = voltage ?? energy!.mul(2).div(c).sqrt()
-  const q = c.mul(v)
-  const result =
-    target === "energy" ? q.mul(v).div(2) : target === "voltage" ? v : c
-  return {
-    errors,
-    result: result.div(factor(target)),
-    charge: q.div(factor("charge")),
-  }
+  return convert(twiceEnergy.div(voltage.pow(2)), twiceEnergy.div(voltage))
 }
