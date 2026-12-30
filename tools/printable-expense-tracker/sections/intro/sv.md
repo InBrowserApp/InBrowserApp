@@ -1,15 +1,15 @@
-## Skriv ut en utgiftslista för en månad, resa eller ett projekt
+## Så använder du utgiftslistan
 
-Välj A4 eller US Letter och välj **Skriv ut eller spara som PDF**. Välj samma pappersstorlek i utskriftsdialogen. För att behålla ett tomt exemplar kan du välja Spara som PDF om alternativet finns. Skriv datum eller projektnamn och valuta högst upp. Alla uppgifter om köpen stannar på papperet.
+Välj A4 eller US Letter och skriv ut arket eller välj **Spara som PDF** i webbläsaren. Kontrollera pappersformatet i utskriftsfönstret och stäng av sidhuvud och sidfot. Fyll i raderna för hand och spara arket med kvittona utan att registrera köp på nätet.
 
-## Så registrerar du köp och återbetalningar
+Skriv period, resa eller projekt överst. Använd en valuta per ark. Ange datum, vara eller butik, kategori, betalsätt och belopp för varje köp. Kategorin visar vad pengarna gick till, exempelvis resor. Betalsättet visar var du kan kontrollera beloppet, till exempel på kortfakturan.
 
-Använd en rad per utgift. Skriv datum, vara eller butik, kategori, betalsätt och belopp. Använd korta kategorier som du kan summera senare, till exempel mat, transport och material.
+## Summera köp och återbetalningar
 
 På ett blad i kronor kan du till exempel skriva **12,50** för en kontant betald lunch och **36,00** för material betalt med kort. Om du lämnar tillbaka en vara för **8,00**, skriv **−8,00** i kategorin material. Sidsumman är **40,50**. Använd separata blad för olika valutor om du inte räknar om alla belopp till samma valuta.
 
-## Undvik att räkna en betalning två gånger
+Om du redan har noterat kortköpet ska du inte ta med betalningen av kreditkortsfakturan. Då räknas köpet två gånger. Utelämna också bankomatuttag om du antecknar varje kontantköp.
 
-Om du har registrerat de enskilda kortköpen ska du inte ta med betalningen av kortsaldot. Ett kontantuttag flyttar också bara pengar mellan kontot och plånboken. Registrera köpen du gör med kontanterna.
+## Jämför utgifterna med budgeten
 
-Vid periodens slut summerar du sidsummorna en gång och jämför varje kategori med din [månadsbudget](../monthly-budget-calculator/). För en gemensam resa kan du använda [kalkylatorn för grupputgifter](../group-expense-calculator/) för att räkna ut vem som är skyldig vem pengar.
+Använd samma kategorier på alla sidor. Lägg ihop sidornas summor för perioden och jämför utgifterna per kategori med planen i [månadskalkylen](../monthly-budget-calculator/). På en gemensam resa kan varje person ha ett eget ark. Ange vad var och en har betalat i [kalkylatorn för delade utgifter](../group-expense-calculator/).

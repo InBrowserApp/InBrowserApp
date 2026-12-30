@@ -1,15 +1,15 @@
-## Druk een uitgavenoverzicht af voor een maand, reis of project
+## Zo gebruik je het uitgavenoverzicht
 
-Kies A4 of US Letter en selecteer **Afdrukken of opslaan als pdf**. Kies hetzelfde papierformaat in het afdrukvenster. Wil je een leeg exemplaar bewaren, kies dan Opslaan als pdf als die optie beschikbaar is. Schrijf bovenaan de datums of projectnaam en de valuta. Alle aankoopgegevens blijven op papier.
+Kies A4 of US Letter en druk het blad af of kies **Opslaan als pdf** in je browser. Controleer het papierformaat in het afdrukvenster en schakel kop- en voetteksten uit. Vul de regels met de hand in en bewaar het blad bij je bonnetjes zonder transacties online in te voeren.
 
-## Aankopen en terugbetalingen noteren
+Zet bovenaan de periode, reis of het project. Gebruik één valuta per blad. Noteer per aankoop de datum, het artikel of de winkel, de categorie, de betaalmethode en het bedrag. De categorie geeft het doel aan, zoals vervoer. De betaalmethode laat zien waar je de betaling kunt controleren, bijvoorbeeld op je creditcardoverzicht.
 
-Gebruik één regel per uitgave. Noteer de datum, het artikel of de winkel, de categorie, de betaalwijze en het bedrag. Gebruik korte categorieën die je later kunt optellen, zoals voeding, vervoer en benodigdheden.
+## Aankopen en terugbetalingen optellen
 
 Noteer bijvoorbeeld op een blad in euro **12,50** voor een contant betaalde lunch en **36,00** voor benodigdheden die je met een kaart betaalde. Geef je een artikel van **8,00** terug, noteer dan **−8,00** bij benodigdheden. Het paginatotaal is **40,50**. Gebruik voor verschillende valuta aparte bladen, tenzij je elk bedrag naar dezelfde valuta omrekent.
 
-## Voorkom dat je een betaling dubbel telt
+Heb je de aankoop met je creditcard al genoteerd? Laat de aflossing van de kaart dan weg om dubbeltelling te voorkomen. Laat ook de geldopname bij de automaat weg als je alle contante aankopen afzonderlijk noteert.
 
-Heb je de afzonderlijke kaartaankopen genoteerd, laat dan de betaling van het kaartsaldo weg. Ook een geldopname verplaatst alleen geld van je rekening naar je portemonnee. Noteer de aankopen die je met dat contante geld doet.
+## Je uitgaven vergelijken met je budget
 
-Tel aan het einde van de periode de paginatotalen één keer op en vergelijk elke categorie met je [maandbudget](../monthly-budget-calculator/). Gebruik voor een gezamenlijke reis de [groepskostenrekenaar](../group-expense-calculator/) om te bepalen wie wie moet betalen.
+Gebruik overal dezelfde categorieën. Tel de paginatotalen voor de periode op en vergelijk de uitgaven per categorie met je planning in de [maandbudgetcalculator](../monthly-budget-calculator/). Gebruik op een groepsreis één blad per persoon en vul ieders betaalde totaal in om [gezamenlijke uitgaven te verdelen](../group-expense-calculator/).

@@ -1,15 +1,15 @@
-## Imprima um registo de despesas para um mês, viagem ou projeto
+## Como usar a planilha de gastos
 
-Escolha A4 ou US Letter e selecione **Imprimir ou guardar PDF**. Escolha o mesmo tamanho na janela de impressão. Para guardar uma cópia em branco, escolha Guardar como PDF, se disponível. Escreva no topo as datas ou o nome do projeto e a moeda. Os detalhes das compras ficam no papel.
+Escolha A4 ou Carta e imprima a folha ou selecione **Salvar como PDF** no navegador. Confira o formato na janela de impressão e desative cabeçalhos e rodapés. Preencha as linhas à mão e guarde a folha com os recibos sem informar as transações na internet.
 
-## Como registar compras e reembolsos
+Anote no alto o período, a viagem ou o projeto. Use uma moeda por folha. Para cada compra, registre data, item ou loja, categoria, forma de pagamento e valor. A categoria indica a finalidade, como transporte. A forma de pagamento mostra onde conferir a cobrança, como na fatura do cartão.
 
-Use uma linha por despesa. Anote a data, o artigo ou a loja, a categoria, o método de pagamento e o valor. Use categorias curtas que possa somar depois, como alimentação, transportes e materiais.
+## Como somar compras e reembolsos
 
 Por exemplo, numa folha em euros, registe **12,50** por um almoço pago em dinheiro e **36,00** por materiais pagos com cartão. Se devolver um artigo de **8,00**, registe **−8,00** na categoria de materiais. O total da página é **40,50**. Use folhas separadas para moedas diferentes, a menos que converta todos os valores para a mesma moeda.
 
-## Evite contar um pagamento duas vezes
+Se já registrou a compra no cartão, não conte também o pagamento da fatura. A compra entraria duas vezes. Se anotar cada compra em dinheiro, deixe o saque no caixa eletrônico de fora.
 
-Se registou cada compra com cartão, não inclua o pagamento do saldo do cartão. Da mesma forma, um levantamento de dinheiro apenas transfere dinheiro entre a conta e a carteira. Registe as compras feitas com esse dinheiro.
+## Compare os gastos com o orçamento
 
-No fim do período, some os totais das páginas uma só vez e compare cada categoria com o seu [orçamento mensal](../monthly-budget-calculator/). Para uma viagem em grupo, use a [calculadora de despesas de grupo](../group-expense-calculator/) para saber quem deve a quem.
+Use as mesmas categorias em todas as páginas. Some os totais das páginas do período e compare os gastos por categoria com os valores planejados na [calculadora de orçamento mensal](../monthly-budget-calculator/). Em viagens em grupo, use uma folha por pessoa e informe o total pago por cada uma na [calculadora de divisão de despesas](../group-expense-calculator/).

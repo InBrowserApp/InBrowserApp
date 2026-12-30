@@ -1,15 +1,15 @@
-## In bảng chi tiêu cho tháng, chuyến đi hoặc dự án
+## Cách dùng bảng theo dõi chi tiêu
 
-Chọn A4 hoặc US Letter rồi chọn **In hoặc lưu PDF**. Chọn cùng khổ giấy trong hộp thoại in. Để giữ một bản trống, hãy chọn lưu thành PDF nếu có. Ghi khoảng thời gian hoặc tên dự án và loại tiền ở đầu trang. Mọi chi tiết mua sắm đều nằm trên giấy.
+Chọn A4 hoặc US Letter, rồi in hoặc chọn **Lưu dưới dạng PDF** trong trình duyệt. Kiểm tra khổ giấy trong hộp thoại in và tắt đầu trang, chân trang. Bạn có thể viết tay vào các dòng trống và giữ bảng cùng hóa đơn mà không cần nhập giao dịch lên mạng.
 
-## Cách ghi khoản mua và tiền hoàn
+Ghi khoảng thời gian, chuyến đi hoặc dự án ở đầu trang. Mỗi tờ chỉ dùng một loại tiền. Với mỗi lần mua, ghi ngày, mặt hàng hoặc cửa hàng, danh mục, cách thanh toán và số tiền. Danh mục cho biết mục đích chi tiêu, chẳng hạn đi lại. Cách thanh toán giúp bạn biết nơi đối chiếu khoản chi, chẳng hạn sao kê thẻ.
 
-Dùng một dòng cho mỗi khoản chi. Ghi ngày, món hàng hoặc cửa hàng, danh mục, cách thanh toán và số tiền. Dùng tên danh mục ngắn, dễ cộng sau này, như ăn uống, đi lại và vật dụng.
+## Cách cộng tiền mua hàng và tiền hoàn
 
 Ví dụ, trên bảng dùng đô la Mỹ, ghi **12,50** cho bữa trưa trả bằng tiền mặt và **36,00** cho vật dụng mua bằng thẻ. Nếu trả lại món hàng trị giá **8,00**, ghi **−8,00** vào danh mục vật dụng. Tổng trang là **40,50**. Dùng bảng riêng cho từng loại tiền, trừ khi bạn quy đổi từng khoản về cùng một loại tiền.
 
-## Tránh tính một khoản thanh toán hai lần
+Nếu đã ghi khoản mua bằng thẻ, hãy bỏ qua khoản thanh toán dư nợ thẻ tín dụng để tránh tính hai lần. Tương tự, nếu đã ghi từng khoản mua bằng tiền mặt thì không tính thêm tiền rút ở ATM.
 
-Nếu đã ghi từng khoản mua bằng thẻ, đừng ghi thêm khoản thanh toán dư nợ thẻ. Tương tự, rút tiền mặt chỉ là chuyển tiền từ tài khoản sang ví. Hãy ghi những khoản mua được trả bằng tiền mặt đó.
+## So sánh chi tiêu với ngân sách
 
-Cuối kỳ, cộng tổng các trang một lần và so sánh từng danh mục với [ngân sách hằng tháng](../monthly-budget-calculator/). Với chuyến đi chung, dùng [công cụ tính chi phí nhóm](../group-expense-calculator/) để tính ai nợ ai bao nhiêu.
+Dùng cùng danh mục trên mọi trang. Cộng tổng các trang trong kỳ rồi so sánh từng danh mục với số tiền đã dự trù trong [máy tính ngân sách hằng tháng](../monthly-budget-calculator/). Khi đi du lịch theo nhóm, dùng một tờ cho mỗi người và nhập tổng số tiền từng người đã trả vào [máy tính chia chi phí nhóm](../group-expense-calculator/).

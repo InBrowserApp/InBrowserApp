@@ -1,15 +1,15 @@
-## Cetak catatan pengeluaran bulanan, perjalanan, atau proyek
+## Cara menggunakan tabel pengeluaran
 
-Pilih A4 atau US Letter, lalu pilih **Cetak atau simpan PDF**. Pilih ukuran kertas yang sama di dialog cetak. Untuk menyimpan salinan kosong, pilih simpan sebagai PDF jika tersedia. Tulis periode atau nama proyek dan mata uang di bagian atas lembar. Semua rincian pembelian tetap berada di kertas.
+Pilih A4 atau US Letter, lalu cetak atau pilih **Simpan sebagai PDF** di peramban. Pastikan ukuran kertas sama di jendela cetak dan nonaktifkan header serta footer. Isi baris kosong dengan tulisan tangan. Simpan lembar bersama struk tanpa memasukkan transaksi secara daring.
 
-## Cara mencatat pembelian dan pengembalian dana
+Tulis periode, perjalanan, atau proyek di bagian atas. Gunakan satu mata uang per lembar. Catat tanggal, barang atau toko, kategori, metode pembayaran, dan jumlah tiap pembelian. Kategori menjelaskan tujuan pengeluaran, misalnya transportasi. Metode pembayaran menunjukkan tempat memeriksa tagihan, misalnya laporan kartu kredit.
 
-Gunakan satu baris untuk setiap pengeluaran. Tulis tanggal, barang yang dibeli atau toko, kategori, metode pembayaran, dan jumlah. Gunakan kategori singkat yang mudah dijumlahkan nanti, seperti makanan, transportasi, dan perlengkapan.
+## Menjumlahkan pembelian dan pengembalian dana
 
 Misalnya, pada lembar dalam dolar AS, masukkan **12,50** untuk makan siang yang dibayar tunai dan **36,00** untuk perlengkapan yang dibeli dengan kartu. Jika mengembalikan barang senilai **8,00**, masukkan **−8,00** dalam kategori perlengkapan. Total halaman adalah **40,50**. Gunakan lembar terpisah untuk setiap mata uang kecuali setiap jumlah dikonversi ke mata uang yang sama.
 
-## Hindari menghitung pembayaran dua kali
+Jika pembelian dengan kartu sudah dicatat, jangan masukkan lagi pembayaran tagihan kartu kredit agar belanja yang sama tidak dihitung dua kali. Jika pembelian tunai dicatat satu per satu, jangan sertakan penarikan uang di ATM.
 
-Jika setiap pembelian dengan kartu sudah dicatat, jangan catat pembayaran tagihan kartu. Begitu pula, penarikan tunai hanya memindahkan uang dari rekening ke dompet. Catat pembelian yang dibayar dengan uang tunai tersebut.
+## Membandingkan pengeluaran dengan anggaran
 
-Pada akhir periode, jumlahkan total setiap halaman satu kali dan bandingkan setiap kategori dengan [anggaran bulanan](../monthly-budget-calculator/). Untuk perjalanan bersama, gunakan [kalkulator pengeluaran kelompok](../group-expense-calculator/) untuk menghitung siapa berutang kepada siapa.
+Gunakan kategori yang sama di setiap halaman. Jumlahkan total semua halaman untuk periode tersebut, lalu bandingkan pengeluaran per kategori dengan rencana di [kalkulator anggaran bulanan](../monthly-budget-calculator/). Untuk perjalanan bersama, gunakan satu lembar per orang dan masukkan total yang dibayar masing-masing ke [kalkulator pembagian pengeluaran](../group-expense-calculator/).

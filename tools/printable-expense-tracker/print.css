@@ -107,9 +107,9 @@
     page: expense-tracker-letter;
   }
   .expense-tracker-sheet td {
-    height: 10.6mm;
+    height: 11mm;
   }
   .expense-tracker-print[data-size="Letter"] td {
-    height: 9.8mm;
+    height: 10.2mm;
   }
 }
