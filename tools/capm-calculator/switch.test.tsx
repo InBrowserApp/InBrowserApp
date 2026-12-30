@@ -39,3 +39,29 @@ it("accepts a single percent sign only for rates", () => {
       .errors
   ).toEqual(["riskFree", "beta"])
 })
+
+it("clears stale results while typing and distinguishes a partial sign from an invalid rate", () => {
+  render(<Client lang="he" messages={m} />)
+  const click = (name: string) =>
+    fireEvent.click(screen.getByRole("button", { name }))
+  click(m.example)
+  const [risk, beta] = screen.getAllByRole<HTMLInputElement>("textbox")
+  expect(document.activeElement).toBe(risk)
+  const type = (value: string) => fireEvent.change(beta!, { target: { value } })
+  fireEvent.focus(beta!)
+  type("−")
+  expect(screen.queryByRole("alert")).toBeNull()
+  expect(
+    screen.getByRole<HTMLButtonElement>("button", { name: m.copy }).disabled
+  ).toBe(true)
+  fireEvent.blur(beta!)
+  screen.getByRole("alert")
+  type("1".repeat(17))
+  screen.getByRole("alert")
+  type("1.12345678912345")
+  fireEvent.change(risk!, { target: { value: "0.12345678912345" } })
+  expect(screen.getAllByRole("definition")[0]!.textContent).toContain("≈")
+  click(m.clear)
+  expect(document.activeElement).toBe(risk)
+  expect(beta!.value).toBe("")
+})
