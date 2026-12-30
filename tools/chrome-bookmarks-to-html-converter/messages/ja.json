@@ -1,0 +1,20 @@
+{
+  "chooseFile": "ブックマークファイルを選択",
+  "changeFile": "別のファイルを選択",
+  "dropHint": "またはBookmarksかBookmarks.bakのコピーをここにドロップ",
+  "privacy": "ブックマークはこの端末内にとどまり、保存されたページは開かれません。",
+  "example": "サンプルを試す",
+  "sampleFolder": "読書",
+  "sampleChild": "Web標準",
+  "busy": "ブックマークを読み込み中…",
+  "total": "Webブックマーク",
+  "skipped": "スキップした項目",
+  "preview": "先頭の20件を表示します。ダウンロードには受け付けたすべてのリンクが含まれます。",
+  "title": "タイトル",
+  "folder": "フォルダー",
+  "clear": "クリア",
+  "download": "HTMLをダウンロード",
+  "empty": "使用できるHTTPまたはHTTPSのブックマークが見つかりません。別のバックアップをお試しください。",
+  "large": "ファイルは20 MiB、項目は100,000件、フォルダーは50階層までです。",
+  "error": "ChromeまたはEdgeのプロファイルにあるBookmarksかBookmarks.bakのJSONファイルを選択してください。"
+}

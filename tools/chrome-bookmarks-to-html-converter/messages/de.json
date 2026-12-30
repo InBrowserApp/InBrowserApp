@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Lesezeichendatei wählen",
+  "changeFile": "Andere Datei wählen",
+  "dropHint": "oder eine Kopie von Bookmarks oder Bookmarks.bak hier ablegen",
+  "privacy": "Deine Lesezeichen bleiben auf diesem Gerät. Gespeicherte Seiten werden nie geöffnet.",
+  "example": "Beispiel testen",
+  "sampleFolder": "Lesen",
+  "sampleChild": "Webstandards",
+  "busy": "Lesezeichen werden gelesen…",
+  "total": "Web-Lesezeichen",
+  "skipped": "Übersprungene Einträge",
+  "preview": "Die ersten 20 Lesezeichen werden angezeigt. Der Download enthält alle akzeptierten Links.",
+  "title": "Titel",
+  "folder": "Ordner",
+  "clear": "Leeren",
+  "download": "HTML herunterladen",
+  "empty": "Keine verwendbaren HTTP- oder HTTPS-Lesezeichen gefunden. Versuche eine andere Sicherung.",
+  "large": "Nutze eine Datei bis 20 MiB mit höchstens 100.000 Einträgen und 50 Ordnerebenen.",
+  "error": "Wähle die JSON-Datei Bookmarks oder Bookmarks.bak aus einem Chrome- oder Edge-Profil."
+}

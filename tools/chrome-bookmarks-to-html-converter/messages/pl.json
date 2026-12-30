@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Wybierz plik zakładek",
+  "changeFile": "Wybierz inny plik",
+  "dropHint": "lub upuść tutaj kopię Bookmarks albo Bookmarks.bak",
+  "privacy": "Zakładki pozostają na tym urządzeniu. Zapisane strony nigdy nie są otwierane.",
+  "example": "Wypróbuj przykład",
+  "sampleFolder": "Czytanie",
+  "sampleChild": "Standardy sieci",
+  "busy": "Odczytywanie zakładek…",
+  "total": "Zakładki internetowe",
+  "skipped": "Pominięte wpisy",
+  "preview": "Wyświetlanych jest pierwszych 20 zakładek. Pobierany plik zawiera wszystkie zaakceptowane linki.",
+  "title": "Tytuł",
+  "folder": "Folder",
+  "clear": "Wyczyść",
+  "download": "Pobierz HTML",
+  "empty": "Nie znaleziono użytecznych zakładek HTTP ani HTTPS. Spróbuj innej kopii.",
+  "large": "Użyj pliku do 20 MiB, maksymalnie 100 000 wpisów i 50 poziomów folderów.",
+  "error": "Wybierz plik JSON Bookmarks lub Bookmarks.bak z profilu Chrome albo Edge."
+}

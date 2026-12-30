@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Velg bokmerkefil",
+  "changeFile": "Velg en annen fil",
+  "dropHint": "eller slipp en kopi av Bookmarks eller Bookmarks.bak her",
+  "privacy": "Bokmerkene blir på enheten. Lagrede sider åpnes aldri.",
+  "example": "Prøv et eksempel",
+  "sampleFolder": "Lesing",
+  "sampleChild": "Nettstandarder",
+  "busy": "Leser bokmerker…",
+  "total": "Nettbokmerker",
+  "skipped": "Utelatte oppføringer",
+  "preview": "De første 20 bokmerkene vises. Nedlastingen inneholder alle godkjente lenker.",
+  "title": "Tittel",
+  "folder": "Mappe",
+  "clear": "Tøm",
+  "download": "Last ned HTML",
+  "empty": "Fant ingen brukbare HTTP- eller HTTPS-bokmerker. Prøv en annen sikkerhetskopi.",
+  "large": "Bruk en fil på opptil 20 MiB med høyst 100 000 oppføringer og 50 mappenivåer.",
+  "error": "Velg JSON-filen Bookmarks eller Bookmarks.bak fra en Chrome- eller Edge-profil."
+}

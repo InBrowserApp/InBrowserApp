@@ -1,0 +1,20 @@
+{
+  "chooseFile": "選擇書籤檔案",
+  "changeFile": "選擇其他檔案",
+  "dropHint": "或將 Bookmarks 或 Bookmarks.bak 的副本拖曳至此",
+  "privacy": "書籤留在此裝置上，不會開啟儲存的網頁。",
+  "example": "試用範例",
+  "sampleFolder": "閱讀",
+  "sampleChild": "網頁標準",
+  "busy": "正在讀取書籤…",
+  "total": "網頁書籤",
+  "skipped": "已略過的項目",
+  "preview": "顯示前 20 個書籤。下載檔包含所有接受的連結。",
+  "title": "標題",
+  "folder": "資料夾",
+  "clear": "清除",
+  "download": "下載 HTML",
+  "empty": "找不到可用的 HTTP 或 HTTPS 書籤。請試用其他備份。",
+  "large": "檔案最多 20 MiB、100,000 個項目和 50 層資料夾。",
+  "error": "請選擇 Chrome 或 Edge 設定檔中的 Bookmarks 或 Bookmarks.bak JSON 檔案。"
+}

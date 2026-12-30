@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Välj bokmärkesfil",
+  "changeFile": "Välj en annan fil",
+  "dropHint": "eller släpp en kopia av Bookmarks eller Bookmarks.bak här",
+  "privacy": "Dina bokmärken stannar på enheten. Sparade sidor öppnas aldrig.",
+  "example": "Prova ett exempel",
+  "sampleFolder": "Läsning",
+  "sampleChild": "Webbstandarder",
+  "busy": "Läser bokmärken…",
+  "total": "Webbokmärken",
+  "skipped": "Överhoppade poster",
+  "preview": "De första 20 bokmärkena visas. Nedladdningen innehåller alla godkända länkar.",
+  "title": "Titel",
+  "folder": "Mapp",
+  "clear": "Rensa",
+  "download": "Ladda ner HTML",
+  "empty": "Inga användbara HTTP- eller HTTPS-bokmärken hittades. Prova en annan säkerhetskopia.",
+  "large": "Använd en fil på högst 20 MiB med högst 100 000 poster och 50 mappnivåer.",
+  "error": "Välj JSON-filen Bookmarks eller Bookmarks.bak från en Chrome- eller Edge-profil."
+}

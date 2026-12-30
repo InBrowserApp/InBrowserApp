@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Elegir archivo de marcadores",
+  "changeFile": "Elegir otro archivo",
+  "dropHint": "o arrastra aquí una copia de Bookmarks o Bookmarks.bak",
+  "privacy": "Tus marcadores permanecen en este dispositivo. Las páginas guardadas nunca se abren.",
+  "example": "Probar un ejemplo",
+  "sampleFolder": "Lectura",
+  "sampleChild": "Estándares web",
+  "busy": "Leyendo marcadores…",
+  "total": "Marcadores web",
+  "skipped": "Entradas omitidas",
+  "preview": "Se muestran los primeros 20 marcadores. La descarga incluye todos los enlaces aceptados.",
+  "title": "Título",
+  "folder": "Carpeta",
+  "clear": "Borrar",
+  "download": "Descargar HTML",
+  "empty": "No se encontraron marcadores HTTP o HTTPS utilizables. Prueba otra copia de seguridad.",
+  "large": "Usa un archivo de hasta 20 MiB con un máximo de 100.000 entradas y 50 niveles de carpetas.",
+  "error": "Elige el archivo JSON Bookmarks o Bookmarks.bak de un perfil de Chrome o Edge."
+}

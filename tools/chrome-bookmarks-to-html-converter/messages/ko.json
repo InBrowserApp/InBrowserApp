@@ -1,0 +1,20 @@
+{
+  "chooseFile": "북마크 파일 선택",
+  "changeFile": "다른 파일 선택",
+  "dropHint": "또는 Bookmarks나 Bookmarks.bak 사본을 여기에 놓으세요",
+  "privacy": "북마크는 이 기기에 남으며 저장된 페이지는 열지 않습니다.",
+  "example": "예시 사용",
+  "sampleFolder": "읽을거리",
+  "sampleChild": "웹 표준",
+  "busy": "북마크를 읽는 중…",
+  "total": "웹 북마크",
+  "skipped": "건너뛴 항목",
+  "preview": "처음 20개 북마크를 표시합니다. 다운로드에는 허용된 모든 링크가 포함됩니다.",
+  "title": "제목",
+  "folder": "폴더",
+  "clear": "지우기",
+  "download": "HTML 다운로드",
+  "empty": "사용할 수 있는 HTTP 또는 HTTPS 북마크가 없습니다. 다른 백업을 사용해 보세요.",
+  "large": "파일은 최대 20 MiB, 항목은 100,000개, 폴더는 50단계까지 사용할 수 있습니다.",
+  "error": "Chrome 또는 Edge 프로필의 Bookmarks나 Bookmarks.bak JSON 파일을 선택하세요."
+}

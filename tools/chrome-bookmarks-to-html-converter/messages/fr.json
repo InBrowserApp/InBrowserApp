@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Choisir un fichier de favoris",
+  "changeFile": "Choisir un autre fichier",
+  "dropHint": "ou déposez ici une copie de Bookmarks ou Bookmarks.bak",
+  "privacy": "Vos favoris restent sur cet appareil. Les pages enregistrées ne sont jamais ouvertes.",
+  "example": "Essayer un exemple",
+  "sampleFolder": "Lecture",
+  "sampleChild": "Standards du Web",
+  "busy": "Lecture des favoris…",
+  "total": "Favoris Web",
+  "skipped": "Entrées ignorées",
+  "preview": "Affichage des 20 premiers favoris. Le téléchargement contient tous les liens acceptés.",
+  "title": "Titre",
+  "folder": "Dossier",
+  "clear": "Effacer",
+  "download": "Télécharger le HTML",
+  "empty": "Aucun favori HTTP ou HTTPS utilisable trouvé. Essayez une autre sauvegarde.",
+  "large": "Utilisez un fichier de 20 MiB maximum avec au plus 100 000 entrées et 50 niveaux de dossiers.",
+  "error": "Choisissez le fichier JSON Bookmarks ou Bookmarks.bak d’un profil Chrome ou Edge."
+}

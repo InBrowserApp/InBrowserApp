@@ -1,0 +1,20 @@
+{
+  "chooseFile": "选择书签文件",
+  "changeFile": "选择其他文件",
+  "dropHint": "或将 Bookmarks 或 Bookmarks.bak 的副本拖到这里",
+  "privacy": "书签保留在此设备上，不会打开已保存的网页。",
+  "example": "试用示例",
+  "sampleFolder": "阅读",
+  "sampleChild": "Web 标准",
+  "busy": "正在读取书签…",
+  "total": "网页书签",
+  "skipped": "已跳过的条目",
+  "preview": "显示前 20 个书签。下载文件包含所有接受的链接。",
+  "title": "标题",
+  "folder": "文件夹",
+  "clear": "清除",
+  "download": "下载 HTML",
+  "empty": "未找到可用的 HTTP 或 HTTPS 书签。请尝试其他备份。",
+  "large": "文件最多 20 MiB、100,000 个条目和 50 层文件夹。",
+  "error": "请选择 Chrome 或 Edge 配置文件中的 Bookmarks 或 Bookmarks.bak JSON 文件。"
+}

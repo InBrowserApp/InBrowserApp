@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Bladwijzerbestand kiezen",
+  "changeFile": "Ander bestand kiezen",
+  "dropHint": "of sleep een kopie van Bookmarks of Bookmarks.bak hierheen",
+  "privacy": "Je bladwijzers blijven op dit apparaat. Opgeslagen pagina’s worden nooit geopend.",
+  "example": "Voorbeeld proberen",
+  "sampleFolder": "Lezen",
+  "sampleChild": "Webstandaarden",
+  "busy": "Bladwijzers lezen…",
+  "total": "Webbladwijzers",
+  "skipped": "Overgeslagen items",
+  "preview": "De eerste 20 bladwijzers worden getoond. De download bevat alle geaccepteerde links.",
+  "title": "Titel",
+  "folder": "Map",
+  "clear": "Wissen",
+  "download": "HTML downloaden",
+  "empty": "Geen bruikbare HTTP- of HTTPS-bladwijzers gevonden. Probeer een andere back-up.",
+  "large": "Gebruik een bestand tot 20 MiB met maximaal 100.000 items en 50 mapniveaus.",
+  "error": "Kies het JSON-bestand Bookmarks of Bookmarks.bak uit een Chrome- of Edge-profiel."
+}

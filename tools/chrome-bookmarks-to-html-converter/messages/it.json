@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Scegli un file di preferiti",
+  "changeFile": "Scegli un altro file",
+  "dropHint": "oppure trascina qui una copia di Bookmarks o Bookmarks.bak",
+  "privacy": "I preferiti rimangono su questo dispositivo. Le pagine salvate non vengono mai aperte.",
+  "example": "Prova un esempio",
+  "sampleFolder": "Letture",
+  "sampleChild": "Standard web",
+  "busy": "Lettura dei preferiti…",
+  "total": "Preferiti web",
+  "skipped": "Elementi ignorati",
+  "preview": "Sono mostrati i primi 20 preferiti. Il download include tutti i link accettati.",
+  "title": "Titolo",
+  "folder": "Cartella",
+  "clear": "Cancella",
+  "download": "Scarica HTML",
+  "empty": "Nessun preferito HTTP o HTTPS utilizzabile trovato. Prova un altro backup.",
+  "large": "Usa un file fino a 20 MiB con massimo 100.000 elementi e 50 livelli di cartelle.",
+  "error": "Scegli il file JSON Bookmarks o Bookmarks.bak di un profilo Chrome o Edge."
+}

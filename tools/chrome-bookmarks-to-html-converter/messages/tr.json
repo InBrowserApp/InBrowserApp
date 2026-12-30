@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Yer işaretleri dosyası seç",
+  "changeFile": "Başka bir dosya seç",
+  "dropHint": "veya Bookmarks ya da Bookmarks.bak kopyasını buraya bırakın",
+  "privacy": "Yer işaretleriniz bu cihazda kalır. Kaydedilen sayfalar hiçbir zaman açılmaz.",
+  "example": "Örneği dene",
+  "sampleFolder": "Okuma",
+  "sampleChild": "Web standartları",
+  "busy": "Yer işaretleri okunuyor…",
+  "total": "Web yer işaretleri",
+  "skipped": "Atlanan kayıtlar",
+  "preview": "İlk 20 yer işareti gösteriliyor. İndirilen dosya kabul edilen tüm bağlantıları içerir.",
+  "title": "Başlık",
+  "folder": "Klasör",
+  "clear": "Temizle",
+  "download": "HTML indir",
+  "empty": "Kullanılabilir HTTP veya HTTPS yer işareti bulunamadı. Başka bir yedek deneyin.",
+  "large": "En fazla 20 MiB boyutunda, 100.000 kayıt ve 50 klasör düzeyi içeren bir dosya kullanın.",
+  "error": "Chrome veya Edge profilindeki Bookmarks ya da Bookmarks.bak JSON dosyasını seçin."
+}

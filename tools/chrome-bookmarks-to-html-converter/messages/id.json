@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Pilih cadangan bookmark",
+  "changeFile": "Ganti berkas",
+  "dropHint": "atau letakkan Bookmarks atau Bookmarks.bak di sini",
+  "privacy": "Berkas tetap di browser ini. Tautan dan ikon tidak pernah dibuka.",
+  "example": "Coba contoh",
+  "clear": "Hapus",
+  "download": "Unduh HTML",
+  "busy": "Membaca bookmark…",
+  "error": "Pilih berkas JSON Bookmarks atau Bookmarks.bak dari profil Chrome atau Edge. Ekspor HTML dapat diimpor langsung.",
+  "large": "Pilih cadangan lebih kecil dengan maksimal 20 MiB, 100.000 entri, dan 50 tingkat folder.",
+  "empty": "Tidak ada tautan didukung. Pilih cadangan dengan tautan HTTP atau HTTPS tanpa detail login tertanam.",
+  "total": "Bookmark",
+  "skipped": "Entri dilewati",
+  "preview": "Menampilkan 20 bookmark pertama. HTML mencakup semua tautan yang didukung.",
+  "folder": "Folder",
+  "title": "Judul",
+  "sampleFolder": "Bacaan",
+  "sampleChild": "Standar web"
+}
