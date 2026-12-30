@@ -73,10 +73,6 @@ export default function SleepDiary({
         tabIndex={0}
       >
         <table aria-label={m.title}>
-          <colgroup>
-            <col />
-            <col span={7} />
-          </colgroup>
           <thead>
             <tr>
               <th scope="col">{m.date}</th>

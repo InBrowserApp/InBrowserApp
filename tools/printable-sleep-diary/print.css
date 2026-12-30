@@ -49,10 +49,10 @@
   padding-inline: 0.5em;
 }
 .sleep-diary-sheet tbody tr {
-  height: 3em;
+  height: var(--diary-row-height, 3em);
 }
 .sleep-diary-sheet tbody tr:last-child {
-  height: 5em;
+  height: var(--diary-notes-height, 5em);
 }
 @media screen {
   .sleep-diary-scroll {
@@ -65,7 +65,7 @@
   .sleep-diary-sheet table {
     min-width: 644px;
   }
-  .sleep-diary-sheet col:first-child {
+  .sleep-diary-sheet thead th:first-child {
     width: 128px;
   }
   .sleep-diary-sheet tr > :first-child {
@@ -76,7 +76,7 @@
   }
 }
 @media print {
-  .sleep-diary-sheet col:first-child {
+  .sleep-diary-sheet thead th:first-child {
     width: 25%;
   }
   @page sleep-diary-a4 {
@@ -102,22 +102,14 @@
     background: white;
     --border: #777;
     --muted: white;
+    --diary-row-height: 18mm;
+    --diary-notes-height: 33mm;
     font-size: 10pt;
     padding: 3mm 1mm 0;
   }
   .sleep-diary-print[data-size="Letter"] {
     page: sleep-diary-letter;
-  }
-  .sleep-diary-sheet tbody tr {
-    height: 18mm;
-  }
-  .sleep-diary-sheet tbody tr:last-child {
-    height: 33mm;
-  }
-  .sleep-diary-print[data-size="Letter"] tbody tr {
-    height: 17mm;
-  }
-  .sleep-diary-print[data-size="Letter"] tbody tr:last-child {
-    height: 29mm;
+    --diary-row-height: 17mm;
+    --diary-notes-height: 29mm;
   }
 }
