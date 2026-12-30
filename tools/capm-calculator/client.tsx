@@ -84,12 +84,14 @@ export default function CapmCalculator({
           onFocus={() => setEditing(key)}
           onBlur={() => setEditing(undefined)}
           value={input[key]}
-          onChange={(e) =>
-            setInput({
-              ...input,
-              [key]: e.target.value.replace(/\p{Bidi_Control}/gu, ""),
-            })
-          }
+          onChange={(e) => {
+            const value = e.target.value.replace(/\p{Bidi_Control}/gu, "")
+            // Editing an assumption invalidates the previous value in the other mode.
+            const next = { ...input, [key]: value }
+            if (key === mode)
+              next[mode === "market" ? "premium" : "market"] = ""
+            setInput(next)
+          }}
           aria-invalid={error}
           aria-describedby={
             error
