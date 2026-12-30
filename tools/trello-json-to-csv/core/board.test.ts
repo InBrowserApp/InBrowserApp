@@ -89,3 +89,45 @@ it("checks file, structure, count and expanded output limits", async () => {
   ])
     expect(await convert([large])).toEqual({ error: "large" })
 })
+
+it("merges partial and reversed label arrays by ID, keeping equally named labels distinct", async () => {
+  const result = await convert([
+    file({
+      lists: [],
+      labels: [
+        { id: "a", name: "Review" },
+        { id: "b", name: "Important" },
+        { id: "b2", name: "Important" },
+      ],
+      cards: [
+        {
+          name: "Partial",
+          labels: [null, { id: "a" }],
+          idLabels: ["a", "b", "orphan"],
+        },
+        {
+          name: "Reversed",
+          labels: ["x", "b", "b2"],
+          idLabels: [{ id: "x", name: "Overdue", color: "yellow" }],
+        },
+        { name: "No IDs", labels: [{ name: "One" }, { color: "blue" }] },
+        {
+          name: "Both",
+          labels: [{ id: "c", name: "Done" }],
+          idLabels: ["c", "c"],
+        },
+      ],
+    }),
+  ])
+  if (!("file" in result)) throw Error()
+  expect(
+    readCsvRows(await result.file.text(), [","])
+      .slice(1)
+      .map((row) => row[4])
+  ).toEqual([
+    "Review; Important; orphan",
+    "Overdue; Important; Important",
+    "One; blue",
+    "Done",
+  ])
+})

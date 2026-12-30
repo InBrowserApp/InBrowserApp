@@ -65,6 +65,11 @@ export default function TrelloJsonToCsv({
   const data = result && "preview" in result ? result : undefined
   const headers = [m.card, m.list, m.members, m.due]
   const num = new Intl.NumberFormat(lang).format
+  const skipped = result && "skipped" in result && result.skipped > 0 && (
+    <span className="block">
+      {m.skipped} <bdi>{num(result.skipped)}</bdi>
+    </span>
+  )
   return (
     <div className="grid min-w-0 grid-cols-1 gap-4">
       <FileDropPicker
@@ -86,18 +91,12 @@ export default function TrelloJsonToCsv({
                 <h2 className="font-semibold">
                   {m.total} <bdi>{num(data.total)}</bdi>
                 </h2>
-                <span>
-                  {m.skipped} <bdi>{num(data.skipped)}</bdi>
-                </span>
+                {skipped}
               </div>
             ) : result && "error" in result ? (
               <p role="alert" className="text-destructive">
                 {m[result.error]}
-                {result.error === "empty" && result.skipped > 0 && (
-                  <span className="block">
-                    {m.skipped} <bdi>{num(result.skipped)}</bdi>
-                  </span>
-                )}
+                {skipped}
               </p>
             ) : (
               <p role="status">{m.busy}</p>

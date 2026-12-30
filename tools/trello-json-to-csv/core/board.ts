@@ -38,8 +38,24 @@ function index<T>(items: unknown, value: (item: Item) => T) {
     }
   return map
 }
-function label(item: Item | undefined) {
-  return text(item?.name).trim() || text(item?.color) || text(item?.id)
+function cardLabels(card: Item, labels: Map<string, string>) {
+  // Both arrays can contain IDs or objects. Keep first-seen order and
+  // let embedded names enrich ID-only references from either array.
+  const tags = new Map<string | Item, string>()
+  for (const entries of [card.labels, card.idLabels]) {
+    if (!Array.isArray(entries)) continue
+    for (const entry of entries) {
+      const id = text(entry) || text(entry?.id)
+      const key = id || entry
+      const value =
+        text(entry?.name).trim() ||
+        labels.get(id) ||
+        tags.get(key) ||
+        text(entry?.color)
+      if (value || id) tags.set(key, value || "")
+    }
+  }
+  return Array.from(tags, ([key, value]) => value || text(key))
 }
 
 function resolveIds(ids: unknown, names: Map<string, string>) {
@@ -66,7 +82,10 @@ export async function convert(files: File[]): Promise<Result> {
       board.members,
       (item) => text(item.fullName).trim() || text(item.username)
     ),
-    labels = index(board.labels, label)
+    labels = index(
+      board.labels,
+      (item) => text(item.name).trim() || text(item.color)
+    )
   const rows: string[][] = []
   // Many cards can reference the same long names. Bound expansion before joining.
   let remaining = 16 * 1024 * 1024
@@ -76,10 +95,7 @@ export async function convert(files: File[]): Promise<Result> {
     const listId = text(card.idList)
     const list = lists.get(listId)
     const people = resolveIds(card.idMembers, members)
-    const tags: string[] =
-      Array.isArray(card.labels) && card.labels.length
-        ? card.labels.map(label).filter(Boolean)
-        : resolveIds(card.idLabels, labels)
+    const tags = cardLabels(card, labels)
     const row = [
       name,
       text(list?.name) || listId,

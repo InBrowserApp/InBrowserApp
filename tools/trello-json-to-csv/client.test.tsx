@@ -26,6 +26,7 @@ test("exports all rows and removes stale results when replaced", async () => {
   const { container } = render(<Client lang="en" messages={m} />)
   fireEvent.click(screen.getByText(m.example))
   await screen.findByText("Ana; Sam")
+  expect(screen.queryByText(m.skipped)).toBeNull()
   expect(document.activeElement).toBe(
     screen.getByRole("button", { name: m.changeFile })
   )
