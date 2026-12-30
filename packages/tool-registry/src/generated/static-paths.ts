@@ -88874,6 +88874,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "mulch-calculator",
+    language: "ar",
+  },
+  {
+    slug: "mulch-calculator",
+    language: "de",
+  },
+  {
+    slug: "mulch-calculator",
+    language: "en",
+  },
+  {
+    slug: "mulch-calculator",
+    language: "es",
+  },
+  {
+    slug: "mulch-calculator",
+    language: "fr",
+  },
+  {
+    slug: "mulch-calculator",
+    language: "he",
+  },
+  {
+    slug: "mulch-calculator",
+    language: "hi",
+  },
+  {
+    slug: "mulch-calculator",
+    language: "id",
+  },
+  {
+    slug: "mulch-calculator",
+    language: "it",
+  },
+  {
+    slug: "mulch-calculator",
+    language: "ja",
+  },
+  {
+    slug: "mulch-calculator",
+    language: "ko",
+  },
+  {
+    slug: "mulch-calculator",
+    language: "ms",
+  },
+  {
+    slug: "mulch-calculator",
+    language: "nl",
+  },
+  {
+    slug: "mulch-calculator",
+    language: "no",
+  },
+  {
+    slug: "mulch-calculator",
+    language: "pl",
+  },
+  {
+    slug: "mulch-calculator",
+    language: "pt",
+  },
+  {
+    slug: "mulch-calculator",
+    language: "ru",
+  },
+  {
+    slug: "mulch-calculator",
+    language: "sv",
+  },
+  {
+    slug: "mulch-calculator",
+    language: "th",
+  },
+  {
+    slug: "mulch-calculator",
+    language: "tr",
+  },
+  {
+    slug: "mulch-calculator",
+    language: "vi",
+  },
+  {
+    slug: "mulch-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "mulch-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "multiplication-chart",
     language: "ar",
   },

@@ -4834,6 +4834,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calcolatore di pacciamatura",
+    slug: "mulch-calculator",
+  },
+  {
+    category: "math",
     name: "Tavola pitagorica",
     slug: "multiplication-chart",
   },

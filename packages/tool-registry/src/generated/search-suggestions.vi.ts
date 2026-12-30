@@ -4834,6 +4834,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Máy tính vật liệu phủ đất",
+    slug: "mulch-calculator",
+  },
+  {
+    category: "math",
     name: "Bảng cửu chương",
     slug: "multiplication-chart",
   },

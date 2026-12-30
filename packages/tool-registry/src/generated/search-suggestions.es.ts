@@ -4834,6 +4834,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calculadora de acolchado",
+    slug: "mulch-calculator",
+  },
+  {
+    category: "math",
     name: "Tabla de multiplicar",
     slug: "multiplication-chart",
   },

@@ -4834,6 +4834,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator for jorddekke",
+    slug: "mulch-calculator",
+  },
+  {
+    category: "math",
     name: "Gangetabell",
     slug: "multiplication-chart",
   },

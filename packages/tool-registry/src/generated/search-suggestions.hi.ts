@@ -4834,6 +4834,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "मल्च कैलकुलेटर",
+    slug: "mulch-calculator",
+  },
+  {
+    category: "math",
     name: "गुणा तालिका",
     slug: "multiplication-chart",
   },

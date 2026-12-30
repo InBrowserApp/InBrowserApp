@@ -4834,6 +4834,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "حاسبة مهاد التربة",
+    slug: "mulch-calculator",
+  },
+  {
+    category: "math",
     name: "جدول الضرب",
     slug: "multiplication-chart",
   },
