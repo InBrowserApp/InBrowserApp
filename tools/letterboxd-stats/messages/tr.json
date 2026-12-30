@@ -24,7 +24,7 @@
   "copy": "Özeti kopyala",
   "copied": "Kopyalandı",
   "failed": "Kopyalama başarısız",
-  "order": "Dosyanız hangi tarih sırasını kullanıyor?",
+  "order": "Dosyadaki tarihler ayla mı günle mi başlıyor?",
   "mdy": "Önce ay",
   "dmy": "Önce gün",
   "dateHint": "Bazı izleme tarihleri eksik veya geçersiz. Tarihlerin 2025-12-31 biçiminde olduğu özgün diary.csv dosyasını kullanın."

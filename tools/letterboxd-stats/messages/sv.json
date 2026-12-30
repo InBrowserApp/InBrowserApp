@@ -24,7 +24,7 @@
   "copy": "Kopiera sammanfattning",
   "copied": "Kopierat",
   "failed": "Kunde inte kopiera",
-  "order": "Vilken datumordning använder filen?",
+  "order": "Står månad eller dag först i filens datum?",
   "mdy": "Månad först",
   "dmy": "Dag först",
   "dateHint": "Vissa visningsdatum saknas eller är ogiltiga. Använd den ursprungliga filen diary.csv med datum som 2025-12-31."

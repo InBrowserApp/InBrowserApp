@@ -24,8 +24,8 @@
   "copy": "Sao chép tóm tắt",
   "copied": "Đã sao chép",
   "failed": "Sao chép thất bại",
-  "order": "Tệp của bạn dùng thứ tự ngày nào?",
-  "mdy": "Tháng trước",
-  "dmy": "Ngày trước",
+  "order": "Ngày tháng trong tệp được ghi theo định dạng nào?",
+  "mdy": "Tháng/ngày/năm",
+  "dmy": "Ngày/tháng/năm",
   "dateHint": "Một số ngày xem bị thiếu hoặc không hợp lệ. Hãy dùng tệp diary.csv gốc có ngày ở dạng 2025-12-31."
 }

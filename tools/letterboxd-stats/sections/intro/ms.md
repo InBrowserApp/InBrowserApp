@@ -1,15 +1,17 @@
-## Cara mencari diari Letterboxd
+## Cara melihat statistik Letterboxd
 
-Dalam akaun Letterboxd, buka Tetapan, pergi ke Data dan eksport data. Ekstrak muat turun dan pilih `diary.csv`. Fail senarai ditonton dan penarafan tidak mengandungi entri berasingan bagi setiap tontonan. Alat ini membaca fail secara setempat tanpa membuka profil atau mengambil poster filem.
+Eksport data melalui [tetapan data Letterboxd](https://letterboxd.com/settings/data/). Ekstrak fail ZIP dan pilih `diary.csv` dalam folder utama. Fail kekal dalam pelayar anda. Muatkan contoh untuk mencuba carta tanpa akaun.
 
-## Tontonan filem dikira dalam tahun mana?
+Pilih tahun untuk melihat kesemua 12 bulan, termasuk bulan tanpa tontonan. Salin ringkasan bilangan tontonan dan penilaian ke dalam diari filem anda. Tajuk filem dan tag tidak disertakan.
 
-Pilih satu tahun atau lihat semua tahun bersama. Setiap entri diari dikira sebagai satu tontonan. Bulan dan tahun berasal daripada `Watched Date`, bukan tahun keluaran filem atau hari anda mencatatnya. Filem yang ditonton pada 31 Disember dan dicatat pada 2 Januari termasuk dalam Disember. Gunakan tarikh asal dalam format `YYYY-MM-DD`.
+## Apakah yang dikira sebagai satu tontonan?
 
-Dua filem pada hari yang sama dikira sebagai dua tontonan dan satu hari menonton. Ulangan hanya dikira sebagai tontonan semula jika lajur `Rewatch` menyatakan `Yes`.
+Setiap catatan dikira sekali. Dua filem pada hari Sabtu dan tontonan semula salah satunya pada hari Ahad menjadikan jumlahnya tiga tontonan dalam dua hari. Hanya catatan dengan nilai `Yes` dalam lajur `Rewatch` dikira sebagai tontonan semula.
 
-Jika hamparan menukar tarikh kepada format seperti `03/04/21`, pilih susunan bulan/hari atau hari/bulan yang digunakan dalam fail anda. Tahun dua digit bermaksud 2000–2099. Jika tidak pasti, buka semula CSV asal daripada ZIP. Entri tanpa tarikh yang sah dikira dalam jumlah tontonan tetapi tidak menambah bilangan hari menonton.
+Carta menggunakan `Watched Date` dalam format `YYYY-MM-DD`. Jika hamparan menukar tarikh kepada bentuk seperti `03/04/21`, pilih sama ada bulan atau hari ditulis dahulu. Tahun dua digit ditafsirkan sebagai 2000–2099. Jika ragu-ragu, buka semula CSV asal daripada ZIP. Filem yang ditonton pada 31 Disember dan dicatat pada 2 Januari dikira dalam bulan Disember. `Date` ialah tarikh catatan dan `Year` ialah tahun filem ditayangkan buat kali pertama. Catatan tanpa tarikh tontonan yang sah dikira dalam jumlah tontonan tanpa menambah bilangan hari.
 
-## Cara purata penarafan berfungsi
+## Cara purata penilaian dikira
 
-Penarafan berjulat daripada setengah hingga lima bintang dalam kenaikan setengah bintang. Jika dua filem diberi 3 dan 4 bintang dan filem ketiga tidak dinilai, purata ialah 3.5 bintang bagi dua penarafan. Ketiga-tiga tontonan dikira. Ringkasan mengandungi jumlah tanpa tajuk filem. Untuk sejarah lain, cuba [statistik tontonan Netflix](../netflix-viewing-stats/).
+Hanya penilaian daripada setengah hingga lima bintang dengan kenaikan setengah bintang dikira. Bagi 4 bintang, 3½ bintang dan satu tontonan tanpa penilaian, purata dua penilaian ialah 3.75. Taburan menunjukkan berapa kali anda memberikan setiap penilaian.
+
+`watched.csv` dan `ratings.csv` tidak mengandungi sejarah tontonan yang sama dengan diari. Untuk data aktiviti Netflix, gunakan [Statistik Tontonan Netflix](../netflix-viewing-stats/).

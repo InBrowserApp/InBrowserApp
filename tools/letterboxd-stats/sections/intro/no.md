@@ -1,15 +1,17 @@
-## Finn Letterboxd-dagboken
+## Slik ser du Letterboxd-statistikken din
 
-Åpne Settings på Letterboxd-kontoen, gå til Data og eksporter dataene. Pakk ut nedlastingen og velg `diary.csv`. Sett-listen og vurderingsfilene har ikke en egen oppføring for hver visning. Verktøyet leser filen lokalt uten å åpne profilen eller hente filmplakater.
+Eksporter dataene fra [datainnstillingene på Letterboxd](https://letterboxd.com/settings/data/). Pakk ut ZIP-filen og velg `diary.csv` i hovedmappen. Filen blir i nettleseren. Prøv diagrammene uten konto ved å laste inn eksemplet.
 
-## Hvilket år teller en film i?
+Velg et år for å vise alle tolv måneder, også de uten filmvisninger. Kopier sammendraget til filmdagboken din. Det inneholder tall og karakterer uten filmtitler eller emneknagger.
 
-Velg ett år eller se alle år samlet. Hver dagbokoppføring teller som én visning. Måned og år kommer fra `Watched Date`, ikke filmens utgivelsesår eller registreringsdagen. En film sett 31. desember og registrert 2. januar hører til desember. Bruk originaldatoene i `YYYY-MM-DD`-format.
+## Hva teller som en visning?
 
-To filmer samme dag teller som to visninger og én visningsdag. En gjentakelse teller bare som gjensyn hvis `Rewatch` er `Yes`.
+Hver oppføring teller én gang. To filmer på lørdag og et gjensyn med én av dem på søndag gir tre visninger på to dager. Bare `Yes` i `Rewatch` teller som gjensyn.
 
-For datoer som `03/04/21` velger du om måneden eller dagen står først. Årstall med to sifre tolkes som år i perioden 2000–2099. Er du usikker, åpner du den opprinnelige CSV-filen fra ZIP-arkivet. Oppføringer uten gyldig dato teller med i totalen, men gir ingen ekstra visningsdager.
+Diagrammene bruker `Watched Date` i formatet `YYYY-MM-DD`. Hvis et regneark har endret datoene til for eksempel `03/04/21`, velger du om måned eller dag står først. Tosifrede årstall tolkes som 2000–2099. Åpne den originale CSV-filen fra ZIP-arkivet hvis du er usikker. En film sett 31. desember og registrert 2. januar teller i desember. `Date` er registreringsdatoen og `Year` er filmens utgivelsesår. En oppføring uten gyldig visningsdato teller med i totalen, men gir ingen ekstra filmdag.
 
-## Slik fungerer gjennomsnittsvurderingen
+## Slik beregnes snittkarakteren
 
-Vurderinger går fra en halv til fem stjerner i halve trinn. Gir du to filmer 3 og 4 stjerner og lar en tredje være uvurdert, er gjennomsnittet 3,5 stjerner fra to vurderinger. Alle tre visninger teller. Sammendraget inneholder totaler uten filmtitler. For annen visningshistorikk, prøv [Netflix viewing stats](../netflix-viewing-stats/).
+Bare karakterer fra en halv til fem stjerner i trinn på en halv stjerne teller. Med 4 stjerner, 3½ stjerner og en visning uten karakter blir snittet av de to karakterene 3,75. Fordelingen viser hvor ofte du ga hver karakter.
+
+`watched.csv` og `ratings.csv` inneholder ikke samme historikk. Bruk [Netflix-seerstatistikk](../netflix-viewing-stats/) for data fra Netflix.

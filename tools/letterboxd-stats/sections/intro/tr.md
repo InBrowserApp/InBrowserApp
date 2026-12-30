@@ -1,13 +1,17 @@
-## Letterboxd günlüğünüzü bulma
+## Letterboxd istatistiklerinizi nasıl görürsünüz?
 
-Letterboxd hesabınızda Settings bölümünü açın, Data bölümüne gidin ve verilerinizi dışa aktarın. İndirdiğiniz arşivi çıkarıp `diary.csv` dosyasını seçin. İzlenenler listesi ve puan dosyaları her izleme için ayrı bir kayıt içermez. Bu araç, profilinizi açmadan veya film afişlerini indirmeden dosyayı yerel olarak okur.
+[Letterboxd veri ayarlarından](https://letterboxd.com/settings/data/) verilerinizi dışa aktarın. ZIP dosyasını ayıklayın ve ana klasördeki `diary.csv` dosyasını seçin. Dosya tarayıcınızda kalır. Hesabınız olmadan grafikleri denemek için örneği yükleyin.
 
-## Film hangi yıla sayılır?
+Tüm ayları görmek için bir yıl seçin. Film izlemediğiniz aylar da gösterilir. Sayıları ve puanları içeren özeti film günlüğünüze kopyalayabilirsiniz. Film adları ve etiketler özette yer almaz.
 
-Bir yıl seçin veya tüm yılları birlikte görüntüleyin. Her günlük kaydı bir izleme sayılır. Ay ve yıl, filmin çıkış yılından veya kaydedildiği günden değil, `Watched Date` alanından alınır. 31 Aralık'ta izlenip 2 Ocak'ta kaydedilen film Aralık ayına aittir. `YYYY-MM-DD` biçimindeki özgün tarihleri kullanın. `03/04/21` gibi tarihler için önce ayın mı yoksa günün mü yazıldığını seçin. İki basamaklı yıllar 2000–2099 aralığında yorumlanır. Emin değilseniz ZIP arşivindeki özgün `diary.csv` dosyasını açın.
+## İzlemeler nasıl sayılır?
 
-Aynı gün izlenen iki film, iki izleme ve bir izleme günü sayılır. Tekrar izleme yalnızca `Rewatch` sütununda `Yes` yazıyorsa yeniden izleme sayılır.
+Her kayıt bir izleme sayılır. Cumartesi iki film izleyip pazar günü birini tekrar izlerseniz iki günde toplam üç izleme kaydetmiş olursunuz. Yalnızca `Rewatch` alanında `Yes` yazan kayıtlar tekrar izleme sayılır.
+
+Grafikler `YYYY-MM-DD` biçimindeki `Watched Date` alanını kullanır. Elektronik tablo tarihleri `03/04/21` gibi bir biçime dönüştürdüyse dosyada ayın mı günün mü önce geldiğini seçin. İki basamaklı yıllar 2000–2099 aralığında yorumlanır. Emin değilseniz ZIP içindeki özgün CSV dosyasını açın. 31 Aralık’ta izleyip 2 Ocak’ta kaydettiğiniz film aralık ayına sayılır. `Date` kayıt tarihini, `Year` filmin çıkış yılını gösterir. Geçerli izleme tarihi olmayan kayıtlar toplam izleme sayısına eklenir, gün sayısını artırmaz.
 
 ## Ortalama puan nasıl hesaplanır?
 
-Puanlar yarım yıldızlık aralıklarla yarım yıldızdan beş yıldıza kadar değişir. İki filme 3 ve 4 yıldız verip üçüncüsünü puanlamadıysanız iki puanın ortalaması 3,5 yıldızdır. Üç izleme de sayılır. Özette film adları olmadan toplamlar bulunur. Başka bir izleme geçmişi için [Netflix izleme istatistiklerini](../netflix-viewing-stats/) deneyin.
+Yarım yıldızdan beş yıldıza kadar yarım yıldız aralıklarla verilen puanlar sayılır. 4 yıldız, 3½ yıldız ve puansız bir izleme için iki puanın ortalaması 3,75’tir. Dağılım her puanı kaç kez verdiğinizi gösterir.
+
+`watched.csv` ve `ratings.csv` günlükle aynı izleme geçmişini içermez. Netflix verileriniz için [Netflix İzleme İstatistikleri](../netflix-viewing-stats/) aracını kullanın.

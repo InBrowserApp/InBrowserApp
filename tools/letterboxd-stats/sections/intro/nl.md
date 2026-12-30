@@ -1,15 +1,17 @@
-## Je Letterboxd-dagboek vinden
+## Je Letterboxd-statistieken bekijken
 
-Open Settings in je Letterboxd-account, ga naar Data en exporteer je gegevens. Pak de download uit en kies `diary.csv`. De lijst met bekeken films en beoordelingsbestanden bevatten niet voor elke kijkbeurt een aparte vermelding. De tool leest het bestand lokaal zonder je profiel te openen of filmposters op te halen.
+Exporteer je gegevens via de [gegevensinstellingen van Letterboxd](https://letterboxd.com/settings/data/). Pak het ZIP-bestand uit en open `diary.csv` in de hoofdmap. Het bestand blijft in je browser. Probeer de grafieken zonder account met het voorbeeld.
 
-## Bij welk jaar telt een film?
+Kies een jaar voor alle twaalf maanden, ook die zonder kijkbeurten. Kopieer de samenvatting met aantallen en scores voor je filmdagboek. Titels en tags blijven weg.
 
-Kies een jaar of bekijk alle jaren samen. Elke dagboekvermelding telt als één kijkbeurt. Maand en jaar komen uit `Watched Date`, niet uit het verschijningsjaar of de registratiedag. Een film bekeken op 31 december en ingevoerd op 2 januari hoort bij december. Gebruik de originele datums in `YYYY-MM-DD`-formaat.
+## Wat telt als kijkbeurt?
 
-Twee films op één dag tellen als twee kijkbeurten en één kijkdag. Een herhaling telt alleen als herkijkbeurt als `Rewatch` de waarde `Yes` heeft.
+Elke dagboekregel telt één keer. Twee films op zaterdag en een van beide nog eens op zondag leveren drie kijkbeurten op twee dagen op. Alleen `Yes` bij `Rewatch` telt als opnieuw bekeken.
 
-Geef voor datums zoals `03/04/21` aan of de maand of de dag vooropstaat. Jaartallen van twee cijfers vallen in de periode 2000–2099. Open bij twijfel het oorspronkelijke CSV-bestand uit de zip. Vermeldingen zonder geldige datum tellen mee voor het totaal, maar leveren geen extra kijkdagen op.
+De grafieken gebruiken `Watched Date` in het formaat `YYYY-MM-DD`. Heeft een spreadsheet de datums veranderd in bijvoorbeeld `03/04/21`? Kies of de maand of de dag vooraan staat. Jaartallen van twee cijfers vallen in 2000–2099. Open bij twijfel de originele CSV uit het ZIP-bestand. Een film van 31 december die je op 2 januari invoert, telt voor december. `Date` is de invoerdatum en `Year` het jaar van uitgave. Zonder geldige kijkdatum telt de kijkbeurt wel mee in het totaal, maar niet als extra kijkdag.
 
-## Hoe werkt de gemiddelde beoordeling
+## Hoe wordt de gemiddelde score berekend?
 
-Beoordelingen lopen van een halve tot vijf sterren in stappen van een halve ster. Geef je twee films 3 en 4 sterren en een derde geen beoordeling, dan is het gemiddelde 3,5 sterren over twee beoordelingen. Alle drie kijkbeurten tellen mee. Het overzicht bevat totalen zonder filmtitels. Probeer voor een andere kijkgeschiedenis [Netflix viewing stats](../netflix-viewing-stats/).
+Alleen halve tot vijf sterren in stappen van een halve ster tellen mee. Bij 4 sterren, 3½ sterren en een kijkbeurt zonder score is het gemiddelde van de twee scores 3,75. De verdeling toont hoe vaak je elke score gaf.
+
+`watched.csv` en `ratings.csv` bevatten niet dezelfde kijkgeschiedenis. Gebruik voor een Netflix-export [Netflix-kijkstatistieken](../netflix-viewing-stats/).

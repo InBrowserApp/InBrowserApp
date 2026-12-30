@@ -24,8 +24,8 @@
   "copy": "Samenvatting kopiëren",
   "copied": "Gekopieerd",
   "failed": "Kopiëren mislukt",
-  "order": "Welke datumvolgorde gebruikt je bestand?",
-  "mdy": "Maand eerst",
-  "dmy": "Dag eerst",
+  "order": "Wat staat er vooraan in de datums van je bestand?",
+  "mdy": "Eerst de maand",
+  "dmy": "Eerst de dag",
   "dateHint": "Sommige kijkdatums ontbreken of zijn ongeldig. Gebruik de originele diary.csv met datums zoals 2025-12-31."
 }

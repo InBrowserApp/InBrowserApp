@@ -1,13 +1,17 @@
-## Come trovare il diario Letterboxd
+## Come vedere le tue statistiche di Letterboxd
 
-Nel tuo account Letterboxd, apri Settings, vai a Data ed esporta i dati. Decomprimi il download e scegli `diary.csv`. L’elenco dei film visti e i file delle valutazioni non contengono una voce separata per ogni visione. Lo strumento legge il file localmente senza aprire il profilo o scaricare le locandine.
+Esporta i dati dalle [impostazioni dei dati di Letterboxd](https://letterboxd.com/settings/data/). Estrai lo ZIP e scegli `diary.csv` nella cartella principale. Il file rimane nel browser. Puoi caricare l’esempio per provare i grafici anche senza account.
 
-## A quale anno viene attribuito un film?
+Seleziona un anno per vedere tutti i dodici mesi, compresi quelli senza visioni. Copia il riepilogo per il tuo diario di cinema. Contiene conteggi e voti, senza titoli o tag.
 
-Scegli un anno o visualizza tutti gli anni insieme. Ogni voce del diario conta come una visione. Il mese e l’anno provengono da `Watched Date`, non dall’anno di uscita o dal giorno di registrazione. Un film visto il 31 dicembre e registrato il 2 gennaio appartiene a dicembre. Usa le date originali nel formato `YYYY-MM-DD`. Per date come `03/04/21`, indica se viene prima il mese o il giorno. Gli anni a due cifre sono interpretati come anni dal 2000 al 2099. In caso di dubbi, apri il file `diary.csv` originale dello ZIP.
+## Che cosa conta come visione?
 
-Due film nello stesso giorno contano come due visioni e un giorno di visione. Una ripetizione conta come revisione solo se la colonna `Rewatch` indica `Yes`.
+Ogni voce conta una volta. Se registri due film sabato, hai due visioni in un giorno. Se domenica rivedi uno dei due e lo registri, arrivi a tre visioni in due giorni. Una visione conta come ripetuta solo se nella colonna `Rewatch` compare `Yes`.
 
-## Come funziona la valutazione media
+I grafici usano `Watched Date` nel formato `YYYY-MM-DD`. Se un foglio di calcolo ha trasformato le date in valori come `03/04/21`, indica se viene prima il giorno o il mese. Gli anni a due cifre rientrano nel periodo 2000–2099. Se hai dubbi, riapri il CSV originale dello ZIP. Un film visto il 31 dicembre e registrato il 2 gennaio rientra in dicembre. `Date` è la data di registrazione e `Year` l’anno di uscita del film. Le voci senza una data di visione valida aumentano il totale delle visioni ma non i giorni.
 
-Le valutazioni vanno da mezza stella a cinque stelle, a intervalli di mezza stella. Se hai assegnato 3 e 4 stelle a due film e non hai valutato un terzo, la media è 3,5 stelle su due valutazioni. Contano tutte e tre le visioni. Il riepilogo contiene totali senza titoli. Per un’altra cronologia, prova le [statistiche di visione Netflix](../netflix-viewing-stats/).
+## Come si calcola il voto medio
+
+Contano solo i voti da mezza stella a cinque stelle, a intervalli di mezza stella. Con 4 stelle, 3½ stelle e una visione senza voto, la media dei due voti è 3,75. La distribuzione mostra quante volte hai dato ciascun voto.
+
+`watched.csv` e `ratings.csv` non contengono la stessa cronologia del diario. Per i dati delle attività esportati da Netflix usa [Statistiche di visione Netflix](../netflix-viewing-stats/).

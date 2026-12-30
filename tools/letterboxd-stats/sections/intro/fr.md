@@ -1,13 +1,17 @@
-## Trouver votre journal Letterboxd
+## Consulter vos statistiques Letterboxd
 
-Dans votre compte Letterboxd, ouvrez Settings, puis Data et exportez vos données. Décompressez le téléchargement et choisissez `diary.csv`. La liste des films vus et les fichiers de notes ne contiennent pas une entrée distincte par visionnage. Cet outil lit le fichier localement sans ouvrir votre profil ni récupérer d’affiches.
+Exportez vos données depuis les [paramètres de données de Letterboxd](https://letterboxd.com/settings/data/). Décompressez le ZIP et choisissez `diary.csv` dans le dossier principal. Le fichier reste dans votre navigateur. Chargez l’exemple pour essayer les graphiques sans compte.
 
-## À quelle année un film est-il attribué ?
+Sélectionnez une année pour afficher les douze mois, même ceux sans visionnage. Vous pouvez copier le résumé dans votre carnet de cinéma. Il contient les décomptes et les notes, sans les titres ni les mots-clés.
 
-Choisissez une année ou consultez toutes les années ensemble. Chaque entrée du journal compte pour un visionnage. Le mois et l’année proviennent de `Watched Date`, et non de l’année de sortie ou du jour de saisie. Un film vu le 31 décembre et enregistré le 2 janvier appartient à décembre. Utilisez les dates d’origine au format `YYYY-MM-DD`. Pour une date comme `03/04/21`, indiquez si le mois ou le jour vient en premier. Les années à deux chiffres correspondent à la période 2000–2099. En cas de doute, ouvrez le fichier `diary.csv` d’origine dans l’archive ZIP.
+## Qu’est-ce qui compte comme un visionnage ?
 
-Deux films vus le même jour comptent pour deux visionnages et un jour de visionnage. Une répétition compte comme revisionnage uniquement si la colonne `Rewatch` indique `Yes`.
+Chaque entrée compte une fois. Deux films enregistrés le samedi donnent deux visionnages sur une journée. Si vous revoyez l’un des films le dimanche et l’enregistrez, le total passe à trois visionnages sur deux jours. Seules les lignes où `Rewatch` indique `Yes` comptent comme revisionnages.
+
+Les graphiques utilisent `Watched Date` au format `YYYY-MM-DD`. Si un tableur a remplacé les dates par des valeurs comme `03/04/21`, indiquez si le jour ou le mois vient en premier. Les années à deux chiffres correspondent à la période 2000–2099. En cas de doute, rouvrez le CSV d’origine du ZIP. Un film vu le 31 décembre et enregistré le 2 janvier compte pour décembre. `Date` indique la date de saisie et `Year` l’année de sortie du film. Une entrée sans date de visionnage valide s’ajoute au total des visionnages sans ajouter de jour.
 
 ## Calcul de la note moyenne
 
-Les notes vont d’une demi-étoile à cinq étoiles, par demi-étoile. Si vous avez donné 3 et 4 étoiles à deux films sans noter un troisième, la moyenne est de 3,5 étoiles sur deux notes. Les trois visionnages comptent. Le résumé contient des totaux sans titres. Pour un autre historique, essayez les [statistiques de visionnage Netflix](../netflix-viewing-stats/).
+Seules les notes de ½ à 5 étoiles par paliers d’une demi-étoile comptent. Avec 4 étoiles, 3½ étoiles et un visionnage sans note, la moyenne des deux notes est de 3,75. La répartition indique combien de fois vous avez donné chaque note.
+
+`watched.csv` et `ratings.csv` ne reprennent pas le même historique que le journal. Pour un export de votre activité Netflix, utilisez [Statistiques de visionnage Netflix](../netflix-viewing-stats/).

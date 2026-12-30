@@ -24,7 +24,7 @@
   "copy": "Salin ringkasan",
   "copied": "Disalin",
   "failed": "Gagal menyalin",
-  "order": "Apakah susunan tarikh dalam fail anda?",
+  "order": "Dalam fail anda, tarikh bermula dengan bulan atau hari?",
   "mdy": "Bulan dahulu",
   "dmy": "Hari dahulu",
   "dateHint": "Sesetengah tarikh tontonan tiada atau tidak sah. Gunakan fail diary.csv asal dengan tarikh seperti 2025-12-31."

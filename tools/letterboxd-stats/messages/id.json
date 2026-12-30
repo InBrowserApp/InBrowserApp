@@ -24,8 +24,8 @@
   "copy": "Salin ringkasan",
   "copied": "Tersalin",
   "failed": "Gagal menyalin",
-  "order": "Urutan tanggal apa yang digunakan file Anda?",
-  "mdy": "Bulan dahulu",
-  "dmy": "Hari dahulu",
+  "order": "Mana yang ditulis lebih dulu dalam tanggal di berkas Anda?",
+  "mdy": "Bulan dulu",
+  "dmy": "Hari dulu",
   "dateHint": "Beberapa tanggal menonton tidak ada atau tidak valid. Gunakan diary.csv asli dengan tanggal seperti 2025-12-31."
 }

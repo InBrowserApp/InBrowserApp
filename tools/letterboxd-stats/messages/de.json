@@ -24,7 +24,7 @@
   "copy": "Zusammenfassung kopieren",
   "copied": "Kopiert",
   "failed": "Kopieren fehlgeschlagen",
-  "order": "Welche Datumsreihenfolge verwendet deine Datei?",
+  "order": "Steht in deiner Datei der Monat oder der Tag zuerst?",
   "mdy": "Monat zuerst",
   "dmy": "Tag zuerst",
   "dateHint": "Einige Sichtungsdaten fehlen oder sind ungültig. Verwende die ursprüngliche diary.csv mit Datumsangaben wie 2025-12-31."

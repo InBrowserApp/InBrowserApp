@@ -24,7 +24,7 @@
   "copy": "Copiar resumo",
   "copied": "Copiado",
   "failed": "Falha ao copiar",
-  "order": "Qual ordem de data o arquivo usa?",
+  "order": "O que vem primeiro nas datas do arquivo?",
   "mdy": "Mês primeiro",
   "dmy": "Dia primeiro",
   "dateHint": "Algumas datas de exibição estão ausentes ou são inválidas. Use o arquivo diary.csv original com datas como 2025-12-31."

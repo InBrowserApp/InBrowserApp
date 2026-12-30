@@ -1,15 +1,17 @@
-## Hitta din Letterboxd-dagbok
+## Så ser du din Letterboxd-statistik
 
-Öppna Settings på ditt Letterboxd-konto, gå till Data och exportera dina data. Packa upp nedladdningen och välj `diary.csv`. Listan över sedda filmer och betygsfilerna innehåller inte en separat post för varje visning. Verktyget läser filen lokalt utan att öppna din profil eller hämta filmaffischer.
+Exportera dina uppgifter från [datainställningarna på Letterboxd](https://letterboxd.com/settings/data/). Packa upp ZIP-filen och välj `diary.csv` i huvudmappen. Filen stannar i webbläsaren. Ladda exemplet för att testa diagrammen utan konto.
 
-## Vilket år räknas en film till?
+Välj ett år för att se alla tolv månader, även de utan visningar. Kopiera sammanfattningen med antal och betyg till din filmdagbok. Filmtitlar och taggar utelämnas.
 
-Välj ett år eller visa alla år tillsammans. Varje dagbokspost räknas som en visning. Månad och år kommer från `Watched Date`, inte filmens premiärår eller registreringsdagen. En film som ses den 31 december och registreras den 2 januari hör till december. Använd originaldatumen i `YYYY-MM-DD`-format.
+## Vad räknas som en visning?
 
-Två filmer samma dag räknas som två visningar och en visningsdag. En upprepning räknas bara som omtittning om `Rewatch` är `Yes`.
+Varje post räknas en gång. Två filmer på lördagen och en omtittning av den ena på söndagen ger tre visningar på två dagar. Endast `Yes` i `Rewatch` räknas som omtittning.
 
-För datum som `03/04/21` väljer du om månaden eller dagen står först. Tvåsiffriga årtal tolkas som år i perioden 2000–2099. Öppna den ursprungliga CSV-filen från zip-arkivet om du är osäker. Poster utan giltigt datum räknas med i totalsumman men ger inga extra filmdagar.
+Diagrammen använder `Watched Date` i formatet `YYYY-MM-DD`. Om ett kalkylprogram ändrat datumen till exempelvis `03/04/21` väljer du om månad eller dag står först. Tvåsiffriga årtal tolkas som 2000–2099. Öppna originalfilen i ZIP-arkivet om du är osäker. En film som du såg den 31 december men registrerade den 2 januari räknas till december. `Date` är registreringsdatumet och `Year` filmens premiärår. En post utan giltigt visningsdatum ingår i totalen men ger ingen extra filmdag.
 
-## Så fungerar genomsnittsbetyget
+## Så beräknas snittbetyget
 
-Betygen går från en halv till fem stjärnor i halva steg. Om du ger två filmer 3 och 4 stjärnor och lämnar en tredje utan betyg blir genomsnittet 3,5 stjärnor för två betyg. Alla tre visningar räknas. Sammanfattningen innehåller totalsummor utan filmtitlar. För annan visningshistorik, prova [Netflix viewing stats](../netflix-viewing-stats/).
+Endast betyg från en halv till fem stjärnor i steg om en halv stjärna räknas. Med 4 stjärnor, 3½ stjärnor och en visning utan betyg blir snittet av de två betygen 3,75. Fördelningen visar hur ofta du gav varje betyg.
+
+`watched.csv` och `ratings.csv` innehåller inte samma historik. För uppgifter från Netflix använder du [Netflix-visningsstatistik](../netflix-viewing-stats/).

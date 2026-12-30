@@ -24,8 +24,8 @@
   "copy": "Copier le résumé",
   "copied": "Copié",
   "failed": "Échec de la copie",
-  "order": "Quel ordre de date utilise votre fichier ?",
-  "mdy": "Mois en premier",
-  "dmy": "Jour en premier",
+  "order": "Quel élément vient en premier dans les dates du fichier ?",
+  "mdy": "Le mois",
+  "dmy": "Le jour",
   "dateHint": "Certaines dates de visionnage sont absentes ou incorrectes. Utilisez le fichier diary.csv d’origine avec des dates comme 2025-12-31."
 }

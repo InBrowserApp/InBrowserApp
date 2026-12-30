@@ -164,7 +164,7 @@ function Report({ diary, messages: m, lang }: Props & { diary: Diary }) {
     <>
       <section className={panel}>
         <div className={actions + " justify-between"}>
-          <label className="flex flex-wrap items-center gap-2 font-medium">
+          <label className="flex max-w-full min-w-0 flex-wrap items-center gap-2 font-medium">
             {m.period}
             <select
               className="h-11 max-w-full min-w-0 rounded-lg border border-input bg-background px-2 font-normal dark:scheme-dark"

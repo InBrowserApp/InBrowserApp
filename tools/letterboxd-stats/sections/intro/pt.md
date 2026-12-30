@@ -1,13 +1,17 @@
-## Como encontrar seu diário do Letterboxd
+## Como ver suas estatísticas do Letterboxd
 
-Na sua conta do Letterboxd, abra Settings, acesse Data e exporte seus dados. Descompacte o download e escolha `diary.csv`. A lista de filmes vistos e os arquivos de avaliações não incluem uma entrada separada para cada visualização. Esta ferramenta lê o arquivo localmente sem abrir seu perfil ou buscar pôsteres.
+Exporte seus dados nas [configurações de dados do Letterboxd](https://letterboxd.com/settings/data/). Descompacte o ZIP e escolha `diary.csv` na pasta principal. O arquivo fica no navegador. Você também pode carregar o exemplo e testar os gráficos sem uma conta.
 
-## Em qual ano um filme é contabilizado?
+Escolha um ano para ver os doze meses, inclusive aqueles sem sessões. Copie o resumo para o seu diário de cinema. Ele traz contagens e notas, sem títulos de filmes nem tags.
 
-Escolha um ano ou veja todos juntos. Cada entrada do diário conta como uma visualização. O mês e o ano vêm de `Watched Date`, não do ano de lançamento ou do dia do registro. Um filme visto em 31 de dezembro e registrado em 2 de janeiro pertence a dezembro. Use as datas originais no formato `YYYY-MM-DD`. Para datas como `03/04/21`, indique se o mês ou o dia vem primeiro. Os anos com dois dígitos são interpretados como anos entre 2000 e 2099. Em caso de dúvida, abra o arquivo `diary.csv` original do ZIP.
+## O que conta como uma sessão?
 
-Dois filmes no mesmo dia contam como duas visualizações e um dia de visualização. Uma repetição conta como reprise somente se a coluna `Rewatch` indicar `Yes`.
+Cada registro conta uma vez. Dois filmes registrados no sábado somam duas sessões em um dia. Se você rever um deles no domingo e registrar a sessão, o total passa a três sessões em dois dias. Só conta como filme revisto quando a coluna `Rewatch` contém `Yes`.
 
-## Como funciona a avaliação média
+Os gráficos usam `Watched Date` no formato `YYYY-MM-DD`. Se uma planilha mudou as datas para valores como `03/04/21`, indique se o mês ou o dia vem primeiro. Anos com dois dígitos correspondem ao período de 2000–2099. Na dúvida, reabra o CSV original do ZIP. Um filme visto em 31 de dezembro e registrado em 2 de janeiro entra em dezembro. `Date` indica a data do registro e `Year` o ano de lançamento do filme. Registros sem data de exibição válida entram no total de sessões, mas não somam dias.
 
-As avaliações vão de meia estrela a cinco estrelas, em incrementos de meia estrela. Se você deu 3 e 4 estrelas a dois filmes e deixou um terceiro sem avaliação, a média é 3,5 estrelas em duas avaliações. As três visualizações contam. O resumo contém totais sem títulos. Para outro histórico, experimente as [estatísticas de visualização da Netflix](../netflix-viewing-stats/).
+## Como a nota média é calculada
+
+Só contam notas de meia estrela a cinco estrelas em intervalos de meia estrela. Com 4 estrelas, 3½ estrelas e uma sessão sem nota, a média das duas notas é 3,75. A distribuição mostra quantas vezes você deu cada nota.
+
+`watched.csv` e `ratings.csv` não contêm o mesmo histórico do diário. Para analisar a atividade exportada da Netflix, use [Estatísticas de visualização Netflix](../netflix-viewing-stats/).
