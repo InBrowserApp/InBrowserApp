@@ -248,6 +248,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "annotate-pdf",
   },
   {
+    category: "finance",
+    name: "Máy tính niên kim",
+    slug: "annuity-calculator",
+  },
+  {
     category: "document",
     name: "Tạo phiếu trả lời trắc nghiệm",
     slug: "answer-sheet-generator",

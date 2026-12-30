@@ -248,6 +248,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "annotate-pdf",
   },
   {
+    category: "finance",
+    name: "Rentenrechner für regelmäßige Zahlungen",
+    slug: "annuity-calculator",
+  },
+  {
     category: "document",
     name: "Antwortbogen erstellen",
     slug: "answer-sheet-generator",

@@ -248,6 +248,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "annotate-pdf",
   },
   {
+    category: "finance",
+    name: "Calculateur de rente",
+    slug: "annuity-calculator",
+  },
+  {
     category: "document",
     name: "Générateur de feuille de réponses",
     slug: "answer-sheet-generator",

@@ -248,6 +248,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "annotate-pdf",
   },
   {
+    category: "finance",
+    name: "حاسبة الدفعات الدورية الثابتة",
+    slug: "annuity-calculator",
+  },
+  {
     category: "document",
     name: "منشئ ورقة الإجابة",
     slug: "answer-sheet-generator",

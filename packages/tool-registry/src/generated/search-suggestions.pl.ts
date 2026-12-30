@@ -248,6 +248,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "annotate-pdf",
   },
   {
+    category: "finance",
+    name: "Kalkulator renty płatnej okresowo",
+    slug: "annuity-calculator",
+  },
+  {
     category: "document",
     name: "Generator kart odpowiedzi",
     slug: "answer-sheet-generator",

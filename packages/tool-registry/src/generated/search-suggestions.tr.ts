@@ -248,6 +248,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "annotate-pdf",
   },
   {
+    category: "finance",
+    name: "Anüite Hesaplayıcı",
+    slug: "annuity-calculator",
+  },
+  {
     category: "document",
     name: "Cevap Kâğıdı Oluşturucu",
     slug: "answer-sheet-generator",
