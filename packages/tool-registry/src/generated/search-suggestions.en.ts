@@ -5913,6 +5913,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-weekly-schedule",
   },
   {
+    category: "document",
+    name: "Printable Weekly Timesheet",
+    slug: "printable-weekly-timesheet",
+  },
+  {
     category: "time",
     name: "Printable Yearly Calendar",
     slug: "printable-yearly-calendar",

@@ -5913,6 +5913,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-weekly-schedule",
   },
   {
+    category: "document",
+    name: "Bảng chấm công tuần để in",
+    slug: "printable-weekly-timesheet",
+  },
+  {
     category: "time",
     name: "Lịch năm có thể in",
     slug: "printable-yearly-calendar",

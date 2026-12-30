@@ -5913,6 +5913,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-weekly-schedule",
   },
   {
+    category: "document",
+    name: "인쇄용 주간 근무시간표",
+    slug: "printable-weekly-timesheet",
+  },
+  {
     category: "time",
     name: "인쇄용 연간 달력",
     slug: "printable-yearly-calendar",

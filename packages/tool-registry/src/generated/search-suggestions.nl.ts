@@ -5913,6 +5913,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-weekly-schedule",
   },
   {
+    category: "document",
+    name: "Urenstaat per week om af te drukken",
+    slug: "printable-weekly-timesheet",
+  },
+  {
     category: "time",
     name: "Jaarkalender om af te drukken",
     slug: "printable-yearly-calendar",

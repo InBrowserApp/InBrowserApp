@@ -1544,6 +1544,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "printable-tape-measure": () => import("@tool/printable-tape-measure/page"),
   "printable-weekly-schedule": () =>
     import("@tool/printable-weekly-schedule/page"),
+  "printable-weekly-timesheet": () =>
+    import("@tool/printable-weekly-timesheet/page"),
   "printable-yearly-calendar": () =>
     import("@tool/printable-yearly-calendar/page"),
   "printer-test-page-generator": () =>

@@ -5913,6 +5913,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-weekly-schedule",
   },
   {
+    category: "document",
+    name: "Wochenstundenzettel zum Ausdrucken",
+    slug: "printable-weekly-timesheet",
+  },
+  {
     category: "time",
     name: "Jahreskalender zum Ausdrucken",
     slug: "printable-yearly-calendar",

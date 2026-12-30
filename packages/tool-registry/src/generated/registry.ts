@@ -159373,6 +159373,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "printable-weekly-timesheet",
+    category: "document",
+    secondaryCategories: ["pdf"],
+    icon: "clock3",
+    tags: [
+      "weekly timesheet",
+      "printable time card",
+      "time sheet template",
+      "employee hours",
+      "unpaid break",
+      "clock in",
+      "clock out",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "سجل الدوام الأسبوعي للطباعة",
+        description:
+          "اطبع سجلًا أسبوعيًا للحضور والانصراف والاستراحات غير المدفوعة وساعات العمل والملاحظات والتوقيعات. اختر تاريخ البدء أو احفظ نموذجًا فارغًا بصيغة PDF بمقاس A4 أو US Letter.",
+      },
+      de: {
+        name: "Wochenstundenzettel zum Ausdrucken",
+        description:
+          "Drucke einen Stundenzettel für eine Woche mit Beginn, Ende, unbezahlten Pausen, Arbeitszeit, Notizen und Unterschriften. Wähle ein Startdatum oder speichere ein leeres PDF in A4 oder US Letter.",
+      },
+      en: {
+        name: "Printable Weekly Timesheet",
+        description:
+          "Print a weekly timesheet with clock-in and clock-out times, unpaid breaks, hours, notes and signatures. Pick a start date or save a blank A4 or US Letter PDF.",
+      },
+      es: {
+        name: "Registro horario semanal para imprimir",
+        description:
+          "Imprime una hoja semanal con entrada, salida, pausas no pagadas, horas trabajadas, notas y firmas. Elige la fecha de inicio o guarda un PDF en blanco en A4 o carta.",
+      },
+      fr: {
+        name: "Feuille d’heures hebdomadaire à imprimer",
+        description:
+          "Imprimez une feuille d’heures avec arrivées, départs, pauses non payées, heures travaillées, notes et signatures. Choisissez une date de début ou enregistrez un PDF vierge en A4 ou Lettre US.",
+      },
+      he: {
+        name: "דוח שעות שבועי להדפסה",
+        description:
+          "הדפיסו דוח שבועי עם שעות כניסה ויציאה, הפסקות ללא תשלום, שעות עבודה, הערות וחתימות. בחרו תאריך התחלה או שמרו טופס ריק כקובץ PDF בגודל A4 או US Letter.",
+      },
+      hi: {
+        name: "प्रिंट करने योग्य साप्ताहिक टाइमशीट",
+        description:
+          "आने और जाने का समय, बिना वेतन के ब्रेक, काम के घंटे, नोट और हस्ताक्षर दर्ज करने के लिए साप्ताहिक टाइमशीट प्रिंट करें। शुरुआती तारीख चुनें या A4 या US Letter में खाली PDF सहेजें।",
+      },
+      id: {
+        name: "Lembar Jam Kerja Mingguan Siap Cetak",
+        description:
+          "Cetak lembar jam kerja mingguan dengan jam masuk dan pulang, istirahat tanpa upah, jam kerja, catatan, dan tanda tangan. Pilih tanggal mulai atau simpan PDF kosong berukuran A4 atau US Letter.",
+      },
+      it: {
+        name: "Foglio presenze settimanale da stampare",
+        description:
+          "Stampa un foglio presenze con entrata, uscita, pause non retribuite, ore lavorate, note e firme. Scegli la data di inizio o salva un PDF vuoto in formato A4 o US Letter.",
+      },
+      ja: {
+        name: "印刷用の週間勤務時間表",
+        description:
+          "出退勤時刻、無給の休憩時間、実働時間、メモ、本人と上長の署名欄がある1週間分の勤務表です。開始日を指定するか、日付を空欄にしてA4またはレターサイズのPDFで保存できます。",
+      },
+      ko: {
+        name: "인쇄용 주간 근무시간표",
+        description:
+          "출퇴근 시각, 무급 휴게시간, 실근무 시간, 메모와 서명란이 있는 주간 근무시간표를 인쇄하세요. 시작일을 지정하거나 날짜를 비워 A4 또는 US Letter 크기의 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Rekod Waktu Kerja Mingguan untuk Dicetak",
+        description:
+          "Cetak rekod waktu masuk dan keluar, rehat tanpa bayaran, jam bekerja, nota dan tandatangan. Pilih tarikh mula atau simpan borang kosong sebagai PDF bersaiz A4 atau US Letter.",
+      },
+      nl: {
+        name: "Urenstaat per week om af te drukken",
+        description:
+          "Druk een urenstaat af met begin- en eindtijd, onbetaalde pauzes, gewerkte uren, notities en handtekeningen. Kies een startdatum of bewaar een blanco pdf op A4 of US Letter.",
+      },
+      no: {
+        name: "Timeliste for én uke til utskrift",
+        description:
+          "Skriv ut en timeliste med start- og sluttider, ubetalte pauser, arbeidstimer, notater og signaturer. Velg startdato eller lagre en tom PDF i A4 eller US Letter.",
+      },
+      pl: {
+        name: "Tygodniowa karta czasu pracy do druku",
+        description:
+          "Wydrukuj kartę z godzinami rozpoczęcia i zakończenia pracy, niepłatnymi przerwami, czasem pracy, uwagami i podpisami. Wybierz datę początkową lub zapisz pusty PDF w formacie A4 lub US Letter.",
+      },
+      pt: {
+        name: "Folha de ponto semanal para imprimir",
+        description:
+          "Imprima uma folha de ponto com entrada, saída, pausas não remuneradas, horas trabalhadas, notas e assinaturas. Escolha a data inicial ou salve um PDF em branco em A4 ou Carta.",
+      },
+      ru: {
+        name: "Табель рабочего времени на неделю для печати",
+        description:
+          "Распечатайте табель с началом и окончанием работы, неоплачиваемыми перерывами, часами работы, заметками и подписями. Выберите дату начала или сохраните пустой PDF формата A4 или US Letter.",
+      },
+      sv: {
+        name: "Tidrapport för en vecka att skriva ut",
+        description:
+          "Skriv ut en tidrapport med starttid, sluttid, obetalda raster, arbetstid, anteckningar och underskrifter. Välj startdatum eller spara en tom pdf i A4 eller US Letter.",
+      },
+      th: {
+        name: "ตารางบันทึกเวลาทำงานรายสัปดาห์สำหรับพิมพ์",
+        description:
+          "พิมพ์ตารางบันทึกเวลาเข้าออกงาน เวลาพักที่ไม่คิดค่าจ้าง ชั่วโมงทำงาน หมายเหตุและลายเซ็น เลือกวันเริ่มต้นหรือบันทึกแบบฟอร์มเปล่าเป็น PDF ขนาด A4 หรือ US Letter",
+      },
+      tr: {
+        name: "Yazdırılabilir Haftalık Puantaj Cetveli",
+        description:
+          "Giriş ve çıkış saatleri, ücretsiz molalar, çalışma süresi, notlar ve imzalar için haftalık puantaj cetveli yazdırın. Başlangıç tarihi seçin veya boş formu A4 ya da US Letter boyutunda PDF olarak kaydedin.",
+      },
+      vi: {
+        name: "Bảng chấm công tuần để in",
+        description:
+          "In bảng chấm công tuần có giờ vào, giờ ra, thời gian nghỉ không lương, giờ làm, ghi chú và chữ ký. Chọn ngày bắt đầu hoặc lưu mẫu trống dưới dạng PDF khổ A4 hoặc US Letter.",
+      },
+      "zh-CN": {
+        name: "可打印的每周工时表",
+        description:
+          "打印每周工时记录表，填写上下班时间、无薪休息分钟数、实际工时和备注，供员工与主管签字。可选择开始日期，也可保存日期留空的 A4 或 US Letter 版 PDF。",
+      },
+      "zh-TW": {
+        name: "可列印的每週工時表",
+        description:
+          "列印每週工時紀錄表，填寫上下班時間、無薪休息分鐘數、實際工時和備註，供員工與主管簽名。可指定開始日期，或將日期留白並另存為 A4 或 US Letter 尺寸的 PDF。",
+      },
+    },
+    relatedTools: [
+      "work-hours-calculator",
+      "clock-out-calculator",
+      "printable-weekly-schedule",
+    ],
+  },
+  {
     slug: "printable-yearly-calendar",
     category: "time",
     secondaryCategories: ["pdf"],
@@ -383806,6 +383944,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "printable-monthly-calendar",
       "rotating-shift-schedule-generator",
       "online-to-do-list",
+    ],
+  },
+  "printable-weekly-timesheet": {
+    slug: "printable-weekly-timesheet",
+    category: "document",
+    secondaryCategories: ["pdf"],
+    icon: "clock3",
+    tags: [
+      "weekly timesheet",
+      "printable time card",
+      "time sheet template",
+      "employee hours",
+      "unpaid break",
+      "clock in",
+      "clock out",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "سجل الدوام الأسبوعي للطباعة",
+        description:
+          "اطبع سجلًا أسبوعيًا للحضور والانصراف والاستراحات غير المدفوعة وساعات العمل والملاحظات والتوقيعات. اختر تاريخ البدء أو احفظ نموذجًا فارغًا بصيغة PDF بمقاس A4 أو US Letter.",
+      },
+      de: {
+        name: "Wochenstundenzettel zum Ausdrucken",
+        description:
+          "Drucke einen Stundenzettel für eine Woche mit Beginn, Ende, unbezahlten Pausen, Arbeitszeit, Notizen und Unterschriften. Wähle ein Startdatum oder speichere ein leeres PDF in A4 oder US Letter.",
+      },
+      en: {
+        name: "Printable Weekly Timesheet",
+        description:
+          "Print a weekly timesheet with clock-in and clock-out times, unpaid breaks, hours, notes and signatures. Pick a start date or save a blank A4 or US Letter PDF.",
+      },
+      es: {
+        name: "Registro horario semanal para imprimir",
+        description:
+          "Imprime una hoja semanal con entrada, salida, pausas no pagadas, horas trabajadas, notas y firmas. Elige la fecha de inicio o guarda un PDF en blanco en A4 o carta.",
+      },
+      fr: {
+        name: "Feuille d’heures hebdomadaire à imprimer",
+        description:
+          "Imprimez une feuille d’heures avec arrivées, départs, pauses non payées, heures travaillées, notes et signatures. Choisissez une date de début ou enregistrez un PDF vierge en A4 ou Lettre US.",
+      },
+      he: {
+        name: "דוח שעות שבועי להדפסה",
+        description:
+          "הדפיסו דוח שבועי עם שעות כניסה ויציאה, הפסקות ללא תשלום, שעות עבודה, הערות וחתימות. בחרו תאריך התחלה או שמרו טופס ריק כקובץ PDF בגודל A4 או US Letter.",
+      },
+      hi: {
+        name: "प्रिंट करने योग्य साप्ताहिक टाइमशीट",
+        description:
+          "आने और जाने का समय, बिना वेतन के ब्रेक, काम के घंटे, नोट और हस्ताक्षर दर्ज करने के लिए साप्ताहिक टाइमशीट प्रिंट करें। शुरुआती तारीख चुनें या A4 या US Letter में खाली PDF सहेजें।",
+      },
+      id: {
+        name: "Lembar Jam Kerja Mingguan Siap Cetak",
+        description:
+          "Cetak lembar jam kerja mingguan dengan jam masuk dan pulang, istirahat tanpa upah, jam kerja, catatan, dan tanda tangan. Pilih tanggal mulai atau simpan PDF kosong berukuran A4 atau US Letter.",
+      },
+      it: {
+        name: "Foglio presenze settimanale da stampare",
+        description:
+          "Stampa un foglio presenze con entrata, uscita, pause non retribuite, ore lavorate, note e firme. Scegli la data di inizio o salva un PDF vuoto in formato A4 o US Letter.",
+      },
+      ja: {
+        name: "印刷用の週間勤務時間表",
+        description:
+          "出退勤時刻、無給の休憩時間、実働時間、メモ、本人と上長の署名欄がある1週間分の勤務表です。開始日を指定するか、日付を空欄にしてA4またはレターサイズのPDFで保存できます。",
+      },
+      ko: {
+        name: "인쇄용 주간 근무시간표",
+        description:
+          "출퇴근 시각, 무급 휴게시간, 실근무 시간, 메모와 서명란이 있는 주간 근무시간표를 인쇄하세요. 시작일을 지정하거나 날짜를 비워 A4 또는 US Letter 크기의 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Rekod Waktu Kerja Mingguan untuk Dicetak",
+        description:
+          "Cetak rekod waktu masuk dan keluar, rehat tanpa bayaran, jam bekerja, nota dan tandatangan. Pilih tarikh mula atau simpan borang kosong sebagai PDF bersaiz A4 atau US Letter.",
+      },
+      nl: {
+        name: "Urenstaat per week om af te drukken",
+        description:
+          "Druk een urenstaat af met begin- en eindtijd, onbetaalde pauzes, gewerkte uren, notities en handtekeningen. Kies een startdatum of bewaar een blanco pdf op A4 of US Letter.",
+      },
+      no: {
+        name: "Timeliste for én uke til utskrift",
+        description:
+          "Skriv ut en timeliste med start- og sluttider, ubetalte pauser, arbeidstimer, notater og signaturer. Velg startdato eller lagre en tom PDF i A4 eller US Letter.",
+      },
+      pl: {
+        name: "Tygodniowa karta czasu pracy do druku",
+        description:
+          "Wydrukuj kartę z godzinami rozpoczęcia i zakończenia pracy, niepłatnymi przerwami, czasem pracy, uwagami i podpisami. Wybierz datę początkową lub zapisz pusty PDF w formacie A4 lub US Letter.",
+      },
+      pt: {
+        name: "Folha de ponto semanal para imprimir",
+        description:
+          "Imprima uma folha de ponto com entrada, saída, pausas não remuneradas, horas trabalhadas, notas e assinaturas. Escolha a data inicial ou salve um PDF em branco em A4 ou Carta.",
+      },
+      ru: {
+        name: "Табель рабочего времени на неделю для печати",
+        description:
+          "Распечатайте табель с началом и окончанием работы, неоплачиваемыми перерывами, часами работы, заметками и подписями. Выберите дату начала или сохраните пустой PDF формата A4 или US Letter.",
+      },
+      sv: {
+        name: "Tidrapport för en vecka att skriva ut",
+        description:
+          "Skriv ut en tidrapport med starttid, sluttid, obetalda raster, arbetstid, anteckningar och underskrifter. Välj startdatum eller spara en tom pdf i A4 eller US Letter.",
+      },
+      th: {
+        name: "ตารางบันทึกเวลาทำงานรายสัปดาห์สำหรับพิมพ์",
+        description:
+          "พิมพ์ตารางบันทึกเวลาเข้าออกงาน เวลาพักที่ไม่คิดค่าจ้าง ชั่วโมงทำงาน หมายเหตุและลายเซ็น เลือกวันเริ่มต้นหรือบันทึกแบบฟอร์มเปล่าเป็น PDF ขนาด A4 หรือ US Letter",
+      },
+      tr: {
+        name: "Yazdırılabilir Haftalık Puantaj Cetveli",
+        description:
+          "Giriş ve çıkış saatleri, ücretsiz molalar, çalışma süresi, notlar ve imzalar için haftalık puantaj cetveli yazdırın. Başlangıç tarihi seçin veya boş formu A4 ya da US Letter boyutunda PDF olarak kaydedin.",
+      },
+      vi: {
+        name: "Bảng chấm công tuần để in",
+        description:
+          "In bảng chấm công tuần có giờ vào, giờ ra, thời gian nghỉ không lương, giờ làm, ghi chú và chữ ký. Chọn ngày bắt đầu hoặc lưu mẫu trống dưới dạng PDF khổ A4 hoặc US Letter.",
+      },
+      "zh-CN": {
+        name: "可打印的每周工时表",
+        description:
+          "打印每周工时记录表，填写上下班时间、无薪休息分钟数、实际工时和备注，供员工与主管签字。可选择开始日期，也可保存日期留空的 A4 或 US Letter 版 PDF。",
+      },
+      "zh-TW": {
+        name: "可列印的每週工時表",
+        description:
+          "列印每週工時紀錄表，填寫上下班時間、無薪休息分鐘數、實際工時和備註，供員工與主管簽名。可指定開始日期，或將日期留白並另存為 A4 或 US Letter 尺寸的 PDF。",
+      },
+    },
+    relatedTools: [
+      "work-hours-calculator",
+      "clock-out-calculator",
+      "printable-weekly-schedule",
     ],
   },
   "printable-yearly-calendar": {

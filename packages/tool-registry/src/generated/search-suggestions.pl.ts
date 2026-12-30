@@ -5913,6 +5913,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-weekly-schedule",
   },
   {
+    category: "document",
+    name: "Tygodniowa karta czasu pracy do druku",
+    slug: "printable-weekly-timesheet",
+  },
+  {
     category: "time",
     name: "Kalendarz roczny do druku",
     slug: "printable-yearly-calendar",
