@@ -10,7 +10,7 @@
   "empty": "Aucune entrée trouvée. Choisissez un fichier diary.csv contenant des films enregistrés.",
   "period": "Période de visionnage",
   "all": "Toutes les années",
-  "undated": "Sans date de visionnage valide",
+  "undated": "Sans date",
   "views": "Visionnages",
   "days": "Jours de visionnage",
   "rewatches": "Revisionnages",

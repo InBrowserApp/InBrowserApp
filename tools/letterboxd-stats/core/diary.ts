@@ -128,7 +128,7 @@ export function parse(source: string, order?: Order): Result {
   if (error) return error
   if (!width) return "invalid"
   if (!all.views) return "empty"
-  if (sample && !order) return { sample, shortYear }
+  if (sample) return { sample, shortYear }
   const diary: Diary = new Map([["all", all]])
   for (const year of [...groups.keys()].sort(
     (a, b) => (Number(b) || 0) - (Number(a) || 0)

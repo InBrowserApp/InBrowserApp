@@ -17,8 +17,8 @@ type Props = { messages: Messages; lang: string }
 export default function LetterboxdStats({ messages: m, lang }: Props) {
   const openButton = useRef<HTMLButtonElement>(null)
   const [result, setResult] = useState<Result | "loading">()
-  const [file, setFile] = useState<File>()
-  const [order, setOrder] = useState<Order>()
+  const [request, setRequest] = useState<Request>()
+  const { file, order } = request ?? {}
   const { run, cancel } = useWorkerTask<Request, Result>(
     () =>
       new Worker(new URL("./worker.ts", import.meta.url), { type: "module" })
@@ -26,10 +26,10 @@ export default function LetterboxdStats({ messages: m, lang }: Props) {
   const prompt =
     typeof result === "object" && "sample" in result ? result : undefined
   function open(file: File, order?: Order) {
-    setFile(file)
-    setOrder(order)
+    const next = { file, order }
+    setRequest(next)
     setResult("loading")
-    run({ file, order }, setResult, () => setResult("invalid"))
+    run(next, setResult, () => setResult("invalid"))
   }
   return (
     <div className="grid grid-cols-1 gap-4">
@@ -58,8 +58,7 @@ export default function LetterboxdStats({ messages: m, lang }: Props) {
                 cancel()
                 openButton.current?.focus()
                 setResult(undefined)
-                setFile(undefined)
-                setOrder(undefined)
+                setRequest(undefined)
               }}
             >
               {m.clear}

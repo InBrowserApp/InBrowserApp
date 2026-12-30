@@ -145,3 +145,16 @@ test("keeps impossible slash dates undated without asking for an order", () => {
   })
   expect(diary.get("2020")?.months[11]).toBe(1)
 })
+
+test("skips the date order question when neither order is valid", () => {
+  const rows = [header, ",Film,,,,,,31/04/24", ",Film,,,,,,29/2/2023"].join(
+    "\n"
+  )
+  const diary = parse(rows)
+  if (!(diary instanceof Map)) throw Error()
+  expect(diary.get("undated")?.views).toBe(2)
+  expect(parse(rows + "\n,Film,,,,,,2/3/2024")).toEqual({
+    sample: "2/3/2024",
+    shortYear: false,
+  })
+})

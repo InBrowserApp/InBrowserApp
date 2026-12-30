@@ -10,7 +10,7 @@
   "empty": "Günlükte kayıt bulunamadı. Film kayıtları içeren bir diary.csv dosyası seçin.",
   "period": "İzleme dönemi",
   "all": "Tüm yıllar",
-  "undated": "Geçerli izleme tarihi yok",
+  "undated": "Tarih bilinmiyor",
   "views": "İzleme sayısı",
   "days": "Film izlenen günler",
   "rewatches": "Tekrar izlemeler",

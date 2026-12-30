@@ -10,7 +10,7 @@
   "empty": "No hay entradas en el diario. Elige un archivo diary.csv con películas registradas.",
   "period": "Periodo de visionado",
   "all": "Todos los años",
-  "undated": "Sin fecha de visionado válida",
+  "undated": "Sin fecha",
   "views": "Visionados",
   "days": "Días con visionados",
   "rewatches": "Revisionados",
