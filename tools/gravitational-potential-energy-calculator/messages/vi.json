@@ -15,5 +15,6 @@
   "example": "Thử ví dụ",
   "copy": "Sao chép phép tính",
   "copied": "Đã sao chép",
-  "failed": "Sao chép thất bại"
+  "failed": "Sao chép thất bại",
+  "limit": "Dùng tối đa 24 ký tự và số mũ từ −100 đến 100."
 }

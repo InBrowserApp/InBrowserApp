@@ -56,5 +56,21 @@ it("rejects invalid inputs and defers zero while editing a decimal", () => {
       defaults,
       "en"
     )
-  ).toEqual({ errors: { mass: "invalid", gravity: "positive" } })
+  ).toEqual({ errors: { mass: "limit", gravity: "positive" } })
+})
+
+it("reads localized powers and bounds exponents before doing arithmetic", () => {
+  const read = (height: string) =>
+    calculate(
+      "energy",
+      { ...data, height, gravity: "1" },
+      defaults,
+      "sv",
+      "height"
+    )
+  expect(read("−1,23×10^−7").result?.toString()).toBe("-2.46e-7")
+  expect(read("１Ｅ－７").result?.toString()).toBe("2e-7")
+  expect(read("1e-")).toEqual({ errors: {} })
+  expect(read("1×2").errors.height).toBe("invalid")
+  expect(read("1e101").errors.height).toBe("limit")
 })

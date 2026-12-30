@@ -61,11 +61,14 @@ export default function GravitationalPotentialEnergyCalculator({
     issue: error,
   } = calculate(target, draft, selected, lang, editing)
   const rounded = value?.toSignificantDigits(10)
-  const result = rounded?.toNumber().toLocaleString(lang, {
-    useGrouping: false,
-    maximumSignificantDigits: 10,
-    notation: rounded.e < -5 || rounded.e >= 12 ? "scientific" : "standard",
-  })
+  const scientific = rounded && (rounded.e < -5 || rounded.e >= 12)
+  const amount = scientific ? rounded.div("1e" + rounded.e) : rounded
+  const result = amount
+    ? amount.toNumber().toLocaleString(lang, {
+        useGrouping: false,
+        maximumSignificantDigits: 10,
+      }) + (scientific ? "E" + rounded.e : "")
+    : ""
   function line(k: Field, amount: string) {
     const measurement = amount + " " + selected[k]
     return (
@@ -157,9 +160,6 @@ export default function GravitationalPotentialEnergyCalculator({
                   className="h-11 min-w-0 flex-1 tabular-nums md:text-base"
                   value={input[k]}
                   autoComplete="off"
-                  inputMode={
-                    k === "mass" || k === "gravity" ? "decimal" : "text"
-                  }
                   onFocus={() => setEditing(k)}
                   onBlur={() => setEditing(undefined)}
                   onChange={(e) =>
@@ -201,7 +201,7 @@ export default function GravitationalPotentialEnergyCalculator({
         <h2 className="font-medium">{m[target]}</h2>
         <div className="flex flex-wrap items-center justify-between gap-2">
           <output dir="ltr" className="text-3xl font-semibold tabular-nums">
-            {result ?? "—"}
+            {result || "—"}
           </output>
           {picker(target)}
         </div>

@@ -15,5 +15,6 @@
   "example": "Cuba contoh",
   "copy": "Salin pengiraan",
   "copied": "Disalin",
-  "failed": "Gagal menyalin"
+  "failed": "Gagal menyalin",
+  "limit": "Gunakan maksimum 24 aksara dan eksponen antara −100 hingga 100."
 }

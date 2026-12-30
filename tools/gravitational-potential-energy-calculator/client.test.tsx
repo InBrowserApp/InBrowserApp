@@ -96,3 +96,18 @@ it("keeps standard gravity exact at a rounding boundary and allows a blank value
   change(m.gravity, "")
   expect(result()).toBe("—")
 })
+
+it("reuses the displayed energy as input without overflowing large products", () => {
+  render(<Client lang="en" messages={m} />)
+  change(m.mass, "1")
+  change(m.height, "-1e-7")
+  change(m.gravity, "1")
+  const energy = result()!
+  expect(energy).toBe("-1E-7")
+  change(m.solve, "height")
+  change(m.energy, energy)
+  expect(result()).toBe("-1E-7")
+  change(m.solve, "energy")
+  for (const label of [m.mass, m.height, m.gravity]) change(label, "10000e100")
+  expect(result()).toBe("1E312")
+})

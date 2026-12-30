@@ -15,5 +15,6 @@
   "example": "Prova ett exempel",
   "copy": "Kopiera beräkning",
   "copied": "Kopierat",
-  "failed": "Kopieringen misslyckades"
+  "failed": "Kopieringen misslyckades",
+  "limit": "Använd högst 24 tecken och en exponent från −100 till 100."
 }

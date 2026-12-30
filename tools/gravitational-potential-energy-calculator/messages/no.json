@@ -15,5 +15,6 @@
   "example": "Prøv et eksempel",
   "copy": "Kopier beregning",
   "copied": "Kopiert",
-  "failed": "Kopiering mislyktes"
+  "failed": "Kopiering mislyktes",
+  "limit": "Bruk høyst 24 tegn og en eksponent fra −100 til 100."
 }

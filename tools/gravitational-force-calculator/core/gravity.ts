@@ -1,6 +1,5 @@
 import Decimal from "decimal.js"
-import { parseDecimalText } from "@workspace/localized-number"
-import { normalizePower } from "@workspace/localized-number/power"
+import { parsePowerField } from "@workspace/localized-number/power"
 
 const D = Decimal.clone({ precision: 120 })
 const G = new D("6.67430e-11")
@@ -25,28 +24,9 @@ export function calculate(
   function read(key: Field) {
     const raw = input[key].trim()
     if (!raw) return
-    if (raw.length > 48) {
-      errors[key] = "limit"
-      return
-    }
-    const text =
-      normalizePower(
-        raw.replace(/[０-９Ｅｅ＋－．，]/g, (c) => c.normalize("NFKC"))
-      ) ?? ""
-    if (key === editing && /^(?:[+-][.,٫]?|[.,٫])$/.test(text)) return
-    const partial = key === editing && /[eE][+-]?$/.test(text)
-    const parsed = parseDecimalText(partial ? text + "0" : text, lang, {
-      allowGrouping: false,
-      allowOutOfRange: true,
-    })
+    const parsed = parsePowerField(raw, lang, key === editing, 48)
     if (parsed.kind !== "valid") {
-      errors[key] = "invalid"
-      return
-    }
-    if (partial) return
-    const exponent = parsed.value.split(/[Ee]/)[1]
-    if (exponent && Math.abs(Number(exponent)) > 100) {
-      errors[key] = "limit"
+      if (parsed.kind !== "partial") errors[key] = parsed.kind
       return
     }
     const value = new D(parsed.value)

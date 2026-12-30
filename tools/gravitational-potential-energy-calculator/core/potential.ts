@@ -1,5 +1,5 @@
 import Decimal from "decimal.js"
-import { readCell } from "@workspace/localized-number/cells"
+import { parsePowerField } from "@workspace/localized-number/power"
 
 const D = Decimal.clone({ precision: 90 })
 export const fields = ["energy", "mass", "height"] as const
@@ -33,20 +33,19 @@ export function calculate(
   lang: string,
   editing?: Field
 ) {
-  const errors: Partial<Record<Field, "invalid" | "positive">> = {}
+  const errors: Partial<Record<Field, "invalid" | "limit" | "positive">> = {}
   const known: Partial<Record<Field, Decimal>> = {}
   // The displayed value in ft/s² is rounded. Keep standard gravity exact in SI.
   if (values.gravity === undefined) known.gravity = new D(standardGravity)
   for (const key of [...fields, "gravity"] as const) {
     const raw = values[key]?.trim()
     if (key === target || !raw) continue
-    const text = raw.length <= 24 && readCell(raw, lang)
-    if (!text) {
-      if (key !== editing || !/^[+−-]?[.,٫]?$/.test(raw))
-        errors[key] = "invalid"
+    const parsed = parsePowerField(raw, lang, key === editing, 24)
+    if (parsed.kind !== "valid") {
+      if (parsed.kind !== "partial") errors[key] = parsed.kind
       continue
     }
-    const v = new D(text).mul(units[key][selected[key]]!)
+    const v = new D(parsed.value).mul(units[key][selected[key]]!)
     if ((key === "mass" || key === "gravity") && !v.gt(0)) {
       if (key !== editing || !v.isZero()) errors[key] = "positive"
     } else known[key] = v

@@ -15,5 +15,6 @@
   "example": "Coba contoh",
   "copy": "Salin perhitungan",
   "copied": "Tersalin",
-  "failed": "Gagal menyalin"
+  "failed": "Gagal menyalin",
+  "limit": "Gunakan maksimal 24 karakter dan eksponen dari −100 hingga 100."
 }

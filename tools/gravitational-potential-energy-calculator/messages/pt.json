@@ -15,5 +15,6 @@
   "example": "Testar um exemplo",
   "copy": "Copiar cálculo",
   "copied": "Copiado",
-  "failed": "Falha ao copiar"
+  "failed": "Falha ao copiar",
+  "limit": "Use no máximo 24 caracteres e um expoente entre −100 e 100."
 }

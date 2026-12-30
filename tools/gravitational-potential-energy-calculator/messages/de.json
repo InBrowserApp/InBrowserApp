@@ -15,5 +15,6 @@
   "example": "Beispiel ausprobieren",
   "copy": "Berechnung kopieren",
   "copied": "Kopiert",
-  "failed": "Kopieren fehlgeschlagen"
+  "failed": "Kopieren fehlgeschlagen",
+  "limit": "Verwende höchstens 24 Zeichen und einen Exponenten von −100 bis 100."
 }

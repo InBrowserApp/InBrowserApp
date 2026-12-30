@@ -15,5 +15,6 @@
   "example": "Örnek dene",
   "copy": "Hesaplamayı kopyala",
   "copied": "Kopyalandı",
-  "failed": "Kopyalama başarısız"
+  "failed": "Kopyalama başarısız",
+  "limit": "En fazla 24 karakter kullanın. Üs −100 ile 100 arasında olmalıdır."
 }

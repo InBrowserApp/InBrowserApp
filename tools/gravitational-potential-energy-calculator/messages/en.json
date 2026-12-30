@@ -15,5 +15,6 @@
   "impossible": "To find a positive mass, both changes must be nonzero and have the same sign.",
   "copy": "Copy calculation",
   "copied": "Copied",
-  "failed": "Could not copy"
+  "failed": "Could not copy",
+  "limit": "Use at most 24 characters and an exponent from −100 to 100."
 }
