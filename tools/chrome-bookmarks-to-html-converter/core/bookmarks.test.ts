@@ -54,6 +54,24 @@ test("reports skipped entries and falls back to the URL for unnamed links", asyn
     preview: [["https://example.test/", "https://example.test/", "UI/UX"]],
   })
 })
+test("keeps intentionally blank titles and truncates previews between characters", async () => {
+  const name = "a".repeat(510) + "📚 more"
+  const result = await convert(
+    backup(folder({ ...link, name: "" }, { ...link, name }))
+  )
+  if ("error" in result) throw Error(result.error)
+  expect(result.preview.map((row) => row[0])).toEqual([
+    "",
+    "a".repeat(510) + "…",
+  ])
+  const html = await result.file.text()
+  expect(html).toContain('"></A>')
+  expect(html).toContain(name)
+  expect(await convert(backup(folder(null)))).toEqual({
+    error: "empty",
+    skipped: 1,
+  })
+})
 test("bounds preview only, including a large folder name", async () => {
   const result = await convert(
     backup({ ...folder(...Array(21).fill(link)), name: "長".repeat(700) })
@@ -66,7 +84,10 @@ test("bounds preview only, including a large folder name", async () => {
 test("distinguishes wrong formats, empty folders and excessive sizes", async () => {
   for (const data of ["null", "{}", '{"roots":[]}', '{"roots":1}'])
     expect(await convert(new Blob([data]))).toEqual({ error: "error" })
-  expect(await convert(backup(folder()))).toEqual({ error: "empty" })
+  expect(await convert(backup(folder()))).toEqual({
+    error: "empty",
+    skipped: 0,
+  })
   expect(await convert({ size: 20 * 1024 * 1024 + 1 } as Blob)).toEqual({
     error: "large",
   })

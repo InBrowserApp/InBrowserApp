@@ -58,6 +58,11 @@ export default function ChromeBookmarksToHtml({
   const data = result && "preview" in result ? result : undefined
   const headers = [m.title, "URL", m.folder]
   const num = new Intl.NumberFormat(lang).format
+  const skipped = result && "skipped" in result && result.skipped > 0 && (
+    <span>
+      {m.skipped} <bdi>{num(result.skipped)}</bdi>
+    </span>
+  )
   return (
     <div className="grid min-w-0 grid-cols-1 gap-4">
       <FileDropPicker
@@ -77,15 +82,12 @@ export default function ChromeBookmarksToHtml({
                 <h2 className="font-semibold">
                   {m.total} <bdi>{num(data.total)}</bdi>
                 </h2>
-                {data.skipped > 0 && (
-                  <span>
-                    {m.skipped} <bdi>{num(data.skipped)}</bdi>
-                  </span>
-                )}
+                {skipped}
               </div>
             ) : result && "error" in result ? (
-              <p role="alert" className="text-destructive">
+              <p role="alert" className="grid gap-1 text-destructive">
                 {m[result.error]}
+                {skipped}
               </p>
             ) : (
               <p role="status">{m.busy}</p>

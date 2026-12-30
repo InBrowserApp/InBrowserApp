@@ -1,9 +1,16 @@
 export type Result =
-  | { error: "error" | "empty" | "large" }
+  | { error: "error" | "large" }
+  | { error: "empty"; skipped: number }
   | { file: Blob; total: number; skipped: number; preview: string[][] }
 
 function label(value: unknown) {
   return typeof value === "string" ? value.replace(/\p{Cc}+/gu, " ").trim() : ""
+}
+
+function previewCell(value: string) {
+  return value.length > 512
+    ? value.slice(0, 511).replace(/[\uD800-\uDBFF]$/, "") + "…"
+    : value
 }
 
 function escapeHtml(value: string) {
@@ -63,7 +70,7 @@ export async function convert(file: Blob): Promise<Result> {
       ) {
         if (path.length >= 50) return false
         lines.push(`<DT><H3>${escapeHtml(name)}</H3>`, "<DL><p>")
-        path.push(name.slice(0, 512))
+        path.push(previewCell(name))
         if (!value.children.every(visit)) return false
         path.pop()
         lines.push("</DL><p>")
@@ -72,13 +79,12 @@ export async function convert(file: Blob): Promise<Result> {
       const url =
         value.type === "url" && "url" in value && webAddress(value.url)
       if (url) {
-        const title = name || url
+        const title =
+          "name" in value && typeof value.name === "string" ? name : url
         lines.push(`<DT><A HREF="${escapeHtml(url)}">${escapeHtml(title)}</A>`)
         total++
         if (preview.length < 20)
-          preview.push(
-            [title, url, path.join(" / ")].map((cell) => cell.slice(0, 512))
-          )
+          preview.push([title, url, path.join(" / ")].map(previewCell))
         return true
       }
     }
@@ -86,7 +92,7 @@ export async function convert(file: Blob): Promise<Result> {
     return true
   }
   if (!Object.values(roots).every(visit)) return { error: "large" }
-  if (!total) return { error: "empty" }
+  if (!total) return { error: "empty", skipped }
   lines.push("</DL><p>", "")
   return {
     file: new Blob([lines.join("\n")], { type: "text/html;charset=utf-8" }),
