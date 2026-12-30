@@ -1,0 +1,4 @@
+{
+  "name": "Analyseur de discussion WhatsApp",
+  "description": "Analysez localement une exportation WhatsApp TXT ou ZIP. Comparez les messages par expéditeur, mois et heure, consultez les jours actifs et trouvez la date la plus active sans téléverser votre discussion."
+}

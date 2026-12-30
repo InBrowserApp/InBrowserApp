@@ -1,0 +1,4 @@
+{
+  "name": "Analizzatore chat WhatsApp",
+  "description": "Analizza localmente un’esportazione WhatsApp TXT o ZIP. Confronta i messaggi per mittente, mese e ora, visualizza i giorni attivi e trova la data più attiva senza caricare la chat."
+}

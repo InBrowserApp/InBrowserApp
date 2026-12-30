@@ -1,0 +1,4 @@
+{
+  "name": "WhatsApp Chat Analyzer",
+  "description": "Analyze a WhatsApp TXT or ZIP export locally. Compare message counts by sender, month and hour, see active days and find the busiest date without uploading your chat."
+}

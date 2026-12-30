@@ -1,0 +1,4 @@
+{
+  "name": "Analisador de conversas do WhatsApp",
+  "description": "Analise localmente uma exportação TXT ou ZIP do WhatsApp. Compare mensagens por remetente, mês e hora, veja dias ativos e encontre a data mais movimentada sem enviar sua conversa."
+}

@@ -8093,6 +8093,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "wgs84-gcj02-converter",
   },
   {
+    category: "document",
+    name: "WhatsApp 채팅 분석기",
+    slug: "whatsapp-chat-analyzer",
+  },
+  {
     category: "spreadsheet",
     name: "WhatsApp 채팅 CSV 변환기",
     slug: "whatsapp-chat-to-csv-converter",

@@ -211307,6 +211307,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "whatsapp-chat-analyzer",
+    category: "document",
+    secondaryCategories: ["spreadsheet"],
+    icon: "messages-square",
+    tags: [
+      "WhatsApp chat analyzer",
+      "WhatsApp statistics",
+      "chat stats",
+      "message count",
+      "group activity",
+      "TXT",
+      "ZIP",
+      "_chat.txt",
+    ],
+    locales: {
+      ar: {
+        name: "محلل محادثات واتساب",
+        description:
+          "حلّل تصدير واتساب TXT أو ZIP محليًا. قارن أعداد الرسائل حسب المرسل والشهر والساعة واعرف الأيام النشطة وأكثرها نشاطًا دون رفع المحادثة.",
+      },
+      de: {
+        name: "WhatsApp-Chat analysieren",
+        description:
+          "Analysiere einen WhatsApp-TXT- oder ZIP-Export lokal und vergleiche Nachrichten nach Absender, Monat und Stunde.",
+      },
+      en: {
+        name: "WhatsApp Chat Analyzer",
+        description:
+          "Analyze a WhatsApp TXT or ZIP export locally. Compare message counts by sender, month and hour, see active days and find the busiest date without uploading your chat.",
+      },
+      es: {
+        name: "Analizador de chats de WhatsApp",
+        description:
+          "Analiza localmente una exportación TXT o ZIP de WhatsApp. Compara mensajes por remitente, mes y hora, consulta días activos y encuentra la fecha más activa sin subir tu chat.",
+      },
+      fr: {
+        name: "Analyseur de discussion WhatsApp",
+        description:
+          "Analysez localement une exportation WhatsApp TXT ou ZIP. Comparez les messages par expéditeur, mois et heure, consultez les jours actifs et trouvez la date la plus active sans téléverser votre discussion.",
+      },
+      he: {
+        name: "מנתח שיחות WhatsApp",
+        description:
+          "נתחו ייצוא TXT או ZIP של WhatsApp מקומית. השוו מספרי הודעות לפי שולח, חודש ושעה וראו ימים פעילים ואת היום העמוס בלי להעלות את השיחה.",
+      },
+      hi: {
+        name: "WhatsApp चैट एनालाइज़र",
+        description:
+          "WhatsApp TXT या ZIP निर्यात स्थानीय रूप से विश्लेषित करें। भेजने वाले, महीने और घंटे के संदेश, सक्रिय दिन और सबसे व्यस्त तारीख बिना चैट अपलोड किए देखें।",
+      },
+      id: {
+        name: "Penganalisis Chat WhatsApp",
+        description:
+          "Analisis ekspor TXT atau ZIP WhatsApp secara lokal. Bandingkan jumlah pesan menurut pengirim, bulan, dan jam, lihat hari aktif serta tanggal tersibuk tanpa mengunggah chat.",
+      },
+      it: {
+        name: "Analizzatore chat WhatsApp",
+        description:
+          "Analizza localmente un’esportazione WhatsApp TXT o ZIP. Confronta i messaggi per mittente, mese e ora, visualizza i giorni attivi e trova la data più attiva senza caricare la chat.",
+      },
+      ja: {
+        name: "WhatsAppチャット分析ツール",
+        description:
+          "WhatsAppのTXTまたはZIPをローカルで分析。送信者、月、時間帯別のメッセージ数、やり取りのあった日数や最も多い日を、アップロードせずに確認できます。",
+      },
+      ko: {
+        name: "WhatsApp 채팅 분석기",
+        description:
+          "WhatsApp TXT 또는 ZIP 내보내기 파일을 로컬에서 분석합니다. 채팅을 업로드하지 않고 보낸 사람, 월, 시간대별 메시지 수와 활동한 날, 가장 활발한 날짜를 확인하세요.",
+      },
+      ms: {
+        name: "Penganalisis Sembang WhatsApp",
+        description:
+          "Analisis eksport TXT atau ZIP WhatsApp secara setempat. Bandingkan bilangan mesej mengikut penghantar, bulan dan jam, lihat hari aktif dan tarikh paling sibuk tanpa memuat naik sembang.",
+      },
+      nl: {
+        name: "WhatsApp-chat analyseren",
+        description:
+          "Analyseer een WhatsApp-TXT- of ZIP-export lokaal en vergelijk berichten per afzender, maand en uur.",
+      },
+      no: {
+        name: "WhatsApp-chatanalyse",
+        description:
+          "Analyser en WhatsApp-TXT- eller ZIP-eksport lokalt og sammenlign meldinger etter avsender, måned og time.",
+      },
+      pl: {
+        name: "Analizator czatu WhatsApp",
+        description:
+          "Analizuj lokalnie eksport WhatsApp TXT lub ZIP i porównuj wiadomości według nadawcy, miesiąca i godziny.",
+      },
+      pt: {
+        name: "Analisador de conversas do WhatsApp",
+        description:
+          "Analise localmente uma exportação TXT ou ZIP do WhatsApp. Compare mensagens por remetente, mês e hora, veja dias ativos e encontre a data mais movimentada sem enviar sua conversa.",
+      },
+      ru: {
+        name: "Анализатор чата WhatsApp",
+        description:
+          "Анализируйте экспорт WhatsApp TXT или ZIP локально и сравнивайте число сообщений по отправителю, месяцу и часу.",
+      },
+      sv: {
+        name: "WhatsApp-chattanalys",
+        description:
+          "Analysera en WhatsApp-export i TXT eller ZIP lokalt och jämför meddelanden per avsändare, månad och timme.",
+      },
+      th: {
+        name: "เครื่องมือวิเคราะห์แชท WhatsApp",
+        description:
+          "วิเคราะห์ไฟล์ TXT หรือ ZIP ที่ส่งออกจาก WhatsApp ในเครื่อง เปรียบเทียบจำนวนข้อความตามผู้ส่ง เดือน และชั่วโมง ดูวันที่มีกิจกรรมและวันที่มีข้อความมากที่สุดโดยไม่อัปโหลดแชท",
+      },
+      tr: {
+        name: "WhatsApp Sohbet Analiz Aracı",
+        description:
+          "WhatsApp TXT veya ZIP dışa aktarımını yerel olarak analiz edin. Sohbetinizi yüklemeden gönderen, ay ve saate göre mesaj sayılarını, aktif günleri ve en yoğun tarihi görün.",
+      },
+      vi: {
+        name: "Phân tích cuộc trò chuyện WhatsApp",
+        description:
+          "Phân tích bản xuất TXT hoặc ZIP WhatsApp trên thiết bị. So sánh số tin nhắn theo người gửi, tháng và giờ, xem ngày hoạt động và ngày nhiều tin nhất mà không tải cuộc trò chuyện lên.",
+      },
+      "zh-CN": {
+        name: "WhatsApp 聊天记录分析器",
+        description:
+          "在本地分析 WhatsApp TXT 或 ZIP 导出文件。按发送者、月份和小时比较消息数量，查看活跃天数和消息最多的日期，无需上传聊天记录。",
+      },
+      "zh-TW": {
+        name: "WhatsApp 對話記錄分析器",
+        description:
+          "在本機分析 WhatsApp TXT 或 ZIP 匯出檔。依傳送者、月份和小時比較訊息數，查看活躍天數及訊息最多的日期，無須上傳對話。",
+      },
+    },
+  },
+  {
     slug: "whatsapp-chat-to-csv-converter",
     category: "spreadsheet",
     secondaryCategories: ["document"],

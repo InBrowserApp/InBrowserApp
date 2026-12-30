@@ -1,0 +1,4 @@
+{
+  "name": "WhatsApp-chatanalyse",
+  "description": "Analyser en WhatsApp-TXT- eller ZIP-eksport lokalt og sammenlign meldinger etter avsender, måned og time."
+}
