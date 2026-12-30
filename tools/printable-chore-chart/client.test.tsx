@@ -44,9 +44,25 @@ it("keeps overlong text editable and prevents printing until corrected", () => {
     "disabled",
     true
   )
+  press("Row 1 · Chore")
+  expect(document.activeElement).toBe(chore)
   change(chore!, "洗".repeat(24))
   change(name!, "x".repeat(13))
   screen.getByRole("alert")
+  press("Row 1 · Assigned to")
+  expect(document.activeElement).toBe(name)
   change(name!, "x".repeat(12))
   expect(screen.queryByRole("alert")).toBeNull()
+})
+it("counts Unicode line separators and keeps invalid text out of print and day labels", () => {
+  render(<ChoreChart lang="en" messages={m} />)
+  const [chore, name] = screen.getAllByRole("textbox")
+  change(chore!, "a\u2028" + "x".repeat(23))
+  change(name!, "a\u2029" + "x".repeat(11))
+  const alert = screen.getByRole("alert")
+  for (const input of [chore, name]) {
+    expect(input!.getAttribute("aria-describedby")).toBe(alert.id)
+  }
+  screen.getByRole("button", { name: "Row 1 · Monday" })
+  expect(document.querySelector(".chore-print")!.textContent).toBe(m.limits)
 })

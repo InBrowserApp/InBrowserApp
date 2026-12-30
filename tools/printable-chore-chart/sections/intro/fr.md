@@ -1,6 +1,6 @@
 ## Créer un tableau hebdomadaire des tâches
 
-Imprimez le tableau vierge pour le remplir à la main ou saisissez jusqu’à **10 tâches** et le nom de la personne responsable de chacune. Laissez les noms vides si vous prévoyez une rotation. Utilisez des tâches courtes et précises comme « Essuyer les plans de travail » pour que chacun sache quand elles sont terminées.
+Imprimez le tableau vierge pour le remplir à la main ou saisissez jusqu’à **10 tâches** et le nom de la personne responsable de chacune. Laissez les noms vides si vous prévoyez une rotation. Utilisez des tâches courtes et précises comme « Essuyer la table » pour que chacun sache quand elles sont terminées.
 
 Chaque jour commence par une case. Sélectionnez une cellule pour la remplacer par un tiret pour un jour libre. Sélectionnez-la à nouveau pour rétablir la case. Modifier le premier jour de la semaine déplace les colonnes et conserve chaque tâche aux mêmes jours.
 

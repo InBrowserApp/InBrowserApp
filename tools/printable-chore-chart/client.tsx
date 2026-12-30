@@ -1,8 +1,8 @@
-import { useEffect, useState, useRef } from "react"
+import { useEffect, useId, useMemo, useRef, useState } from "react"
 import { createPortal } from "react-dom"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
-import { Printer, BookOpen, Eraser } from "@workspace/ui/icons"
+import { Printer, BookOpen, Eraser, TriangleAlert } from "@workspace/ui/icons"
 import type english from "./messages/en.json"
 import "./print.css"
 export type Messages = typeof english
@@ -16,9 +16,6 @@ type Row = (typeof blank)[number]
 const action = "h-auto min-h-11 max-w-full whitespace-normal"
 const select =
   "h-11 min-w-0 w-full rounded-lg border border-input bg-background px-2 text-base font-normal dark:scheme-dark"
-function tooLong(key: "chore" | "who", value: string) {
-  return key === "chore" ? /^.{25}/u.test(value) : /^.{13}/u.test(value)
-}
 export default function ChoreChart({
   lang,
   messages: m,
@@ -33,19 +30,27 @@ export default function ChoreChart({
   const [start, setStart] = useState(1)
   const first = useRef<HTMLInputElement>(null)
   const empty = rows.every((r) => !r.chore && !r.who && r.days.length === 7)
-  const error = rows.some(
-    (r) => tooLong("chore", r.chore) || tooLong("who", r.who)
-  )
-  function day(i: number, weekday: "short" | "long") {
-    return new Date(Date.UTC(2024, 0, 7 + i)).toLocaleDateString(lang, {
-      weekday,
-      timeZone: "UTC",
+  const id = useId()
+  const errors = rows.map((row) => ({
+    chore: /^.{25}/su.test(row.chore),
+    who: /^.{13}/su.test(row.who),
+  }))
+  const firstError = errors.findIndex((r) => r.chore || r.who)
+  const error = firstError !== -1
+  const field = errors[firstError]?.chore ? "chore" : "who"
+  const rowLabel = (i: number) =>
+    m.row.replace("{n}", (i + 1).toLocaleString(lang))
+  const weekdays = useMemo(() => {
+    const format = (weekday: "short" | "long") =>
+      new Intl.DateTimeFormat(lang, { weekday, timeZone: "UTC" })
+    const short = format("short")
+    const long = format("long")
+    return every.map((id) => {
+      const date = Date.UTC(2024, 0, 7 + id)
+      return { id, name: short.format(date), full: long.format(date) }
     })
-  }
-  const days = every.map((i) => {
-    const id = (start + i) % 7
-    return { id, name: day(id, "short"), full: day(id, "long") }
-  })
+  }, [lang])
+  const days = [...weekdays.slice(start), ...weekdays.slice(0, start)]
   function edit(i: number, patch: Partial<Row>) {
     setRows(rows.map((row, j) => (j === i ? { ...row, ...patch } : row)))
   }
@@ -72,7 +77,7 @@ export default function ChoreChart({
           >
             {[1, 0, 6].map((i) => (
               <option key={i} value={i}>
-                {day(i, "long")}
+                {weekdays[i]!.full}
               </option>
             ))}
           </select>
@@ -109,14 +114,20 @@ export default function ChoreChart({
           {m.print}
         </Button>
       </div>
-      <p
-        className={
-          error ? "text-sm text-destructive" : "text-sm text-muted-foreground"
-        }
-        role={error ? "alert" : undefined}
-      >
-        {error ? m.limits : m.hint}
-      </p>
+      {error ? (
+        <button
+          type="button"
+          className="flex min-h-9 w-fit cursor-pointer items-center gap-2 text-sm text-destructive underline"
+          onClick={() =>
+            document.getElementById(`${id}-${firstError}-${field}`)?.focus()
+          }
+        >
+          <TriangleAlert aria-hidden="true" className="size-4" />
+          {rowLabel(firstError)} · {m[field]}
+        </button>
+      ) : (
+        <p className="text-sm text-muted-foreground">{m.hint}</p>
+      )}
       <div className="grid min-w-0 divide-y rounded-xl border bg-card">
         <div
           aria-hidden="true"
@@ -131,7 +142,9 @@ export default function ChoreChart({
           ))}
         </div>
         {rows.map((row, i) => {
-          const label = m.row.replace("{n}", (i + 1).toLocaleString(lang))
+          const invalid = errors[i]!
+          const errorId = id + "-" + i
+          const label = rowLabel(i)
           return (
             <fieldset
               key={i}
@@ -142,12 +155,14 @@ export default function ChoreChart({
                 <label key={key} className="grid min-w-0 gap-1 text-sm">
                   <span className="md:sr-only">{m[key]}</span>
                   <Input
+                    id={errorId + "-" + key}
                     ref={key === "chore" && i === 0 ? first : undefined}
                     className="h-11 min-w-0 md:text-base"
                     dir="auto"
                     value={row[key]}
                     autoComplete="off"
-                    aria-invalid={tooLong(key, row[key])}
+                    aria-invalid={invalid[key]}
+                    aria-describedby={invalid[key] ? errorId : undefined}
                     onChange={(e) => edit(i, { [key]: e.target.value })}
                   />
                 </label>
@@ -159,7 +174,11 @@ export default function ChoreChart({
                     <button
                       key={d.id}
                       type="button"
-                      aria-label={(row.chore || label) + " · " + d.full}
+                      aria-label={
+                        (invalid.chore || !row.chore ? label : row.chore) +
+                        " · " +
+                        d.full
+                      }
                       aria-pressed={due}
                       className="grid min-h-11 cursor-pointer place-items-center gap-1 rounded-md py-1 hover:bg-muted focus-visible:ring-2 focus-visible:ring-ring"
                       onClick={() =>
@@ -185,6 +204,15 @@ export default function ChoreChart({
                   )
                 })}
               </div>
+              {(invalid.chore || invalid.who) && (
+                <p
+                  id={errorId}
+                  role="alert"
+                  className="col-span-full text-sm text-destructive"
+                >
+                  {m.limits}
+                </p>
+              )}
             </fieldset>
           )
         })}
