@@ -40,6 +40,10 @@ test("prints eight blank or partially filled cards and clears personal details",
   expect(document.body.textContent).not.toContain("+49 123 456")
   fireEvent.click(screen.getByText(m.sample))
   expect(sheet.textContent).toContain(m.samplePlace)
+  edit(m.holder, "Real name")
+  expect(sheet.textContent).not.toContain("555")
+  expect(sheet.textContent).not.toContain(m.samplePlace)
+  expect(screen.getByLabelText(m.phone1)).toHaveProperty("value", "")
   view.unmount()
   expect(document.querySelector(".ice-print")).toBeNull()
 })
@@ -71,4 +75,24 @@ test("blocks lines too wide to print and allows correction", () => {
   edit(m.meeting, "Gate")
   expect(printButton()).toHaveProperty("disabled", false)
   expect(screen.queryByRole("alert")).toBeNull()
+})
+
+test("preserves the order and spacing of international phone groups in both fields", () => {
+  render(tool)
+  edit(m.holder, "ليلى ١")
+  edit(m.phone1, "+٩٧١ ٥٠ ١٢٣ ٤٥٦٧")
+  edit(m.phone2, "۰۱۲ ۳۴۵ ۶۷۸۹ ")
+  expect(screen.getByLabelText(m.phone1)).toHaveProperty(
+    "value",
+    "+971 50 123 4567"
+  )
+  expect(screen.getByLabelText(m.phone2)).toHaveProperty(
+    "value",
+    "012 345 6789 "
+  )
+  for (const card of document.querySelectorAll(".ice-card")) {
+    expect(card.textContent).toContain("ليلى ١")
+    expect(card.textContent).toContain("+971 50 123 4567")
+    expect(card.textContent).toContain("012 345 6789")
+  }
 })

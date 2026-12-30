@@ -1,6 +1,7 @@
 import { useEffect, useId, useLayoutEffect, useRef, useState } from "react"
 import { createPortal } from "react-dom"
 import { Button } from "@workspace/ui/components/ui/button"
+import { normalizeDigits } from "@workspace/ui/lib/file-size-input"
 import { Input } from "@workspace/ui/components/ui/input"
 import { BookOpen, Eraser, Printer } from "@workspace/ui/icons"
 import type english from "./messages/en.json"
@@ -32,11 +33,20 @@ export default function EmergencyContactCardMaker({
 }: {
   messages: Messages
 }) {
-  const [values, setValues] = useState(blank)
+  // The example is a preview. Starting a real card discards all sample contacts.
+  const [details, setDetails] = useState<typeof blank | null>(blank)
+  const values = details ?? {
+    holder: "Alex Lee",
+    first: "Sam Lee",
+    phone1: "+1 202 555 0142",
+    second: "Jo Kim",
+    phone2: "+1 202 555 0168",
+    meeting: m.samplePlace,
+  }
   const [paper, setPaper] = useState("A4")
   const [ready, setReady] = useState(false)
   const [overflow, setOverflow] = useState<string[]>([])
-  const sheet = useRef<HTMLDivElement>(null)
+  const firstCard = useRef<HTMLDivElement>(null)
   const firstInput = useRef<HTMLInputElement>(null)
   const id = useId()
   const empty = fields.every((k) => !values[k].trim())
@@ -45,7 +55,7 @@ export default function EmergencyContactCardMaker({
   const errors = [...oversized, ...overflow]
   useEffect(() => setReady(true), [])
   useLayoutEffect(() => {
-    const first = sheet.current?.firstElementChild
+    const first = firstCard.current
     if (!first) return
     const lines = first.querySelectorAll<HTMLElement>("[data-line]")
     setOverflow(
@@ -57,7 +67,7 @@ export default function EmergencyContactCardMaker({
         )
         .map((line) => line.dataset.line!)
     )
-  }, [ready, values])
+  }, [ready, details])
   const card = (
     <div className="ice-card">
       <strong>{m.title}</strong>
@@ -87,18 +97,7 @@ export default function EmergencyContactCardMaker({
             variant="ghost"
             className="h-auto min-h-10 max-w-full whitespace-normal"
             onClick={() => {
-              setValues(
-                empty
-                  ? {
-                      holder: "Alex Lee",
-                      first: "Sam Lee",
-                      phone1: "+1 202 555 0142",
-                      second: "Jo Kim",
-                      phone2: "+1 202 555 0168",
-                      meeting: m.samplePlace,
-                    }
-                  : blank
-              )
+              setDetails(empty ? null : blank)
               firstInput.current?.focus()
             }}
           >
@@ -122,15 +121,20 @@ export default function EmergencyContactCardMaker({
                 autoComplete="off"
                 inputMode={phone(k) ? "tel" : undefined}
                 dir={phone(k) ? "ltr" : "auto"}
-                value={values[k]}
+                value={details?.[k] ?? ""}
+                placeholder={details ? undefined : values[k]}
                 aria-invalid={error}
                 aria-describedby={error ? id + k + "error" : undefined}
-                onChange={(e) =>
-                  setValues({
-                    ...values,
-                    [k]: e.target.value.replace(/\p{Bidi_Control}/gu, ""),
+                onChange={(e) => {
+                  const value = e.target.value.replace(/\p{Bidi_Control}/gu, "")
+                  // Arabic-Indic digits can reorder space-separated groups even in LTR text.
+                  setDetails({
+                    ...(details ?? blank),
+                    [k]: phone(k)
+                      ? value.replace(/[٠-٩۰-۹]+/gu, normalizeDigits)
+                      : value,
                   })
-                }
+                }}
               />
               {error && (
                 <p
@@ -177,9 +181,11 @@ export default function EmergencyContactCardMaker({
             data-invalid={!!errors.length}
             aria-hidden="true"
           >
-            <div className="ice-sheet" ref={sheet}>
+            <div className="ice-sheet">
               {Array.from({ length: 8 }, (_, i) => (
-                <div key={i}>{card}</div>
+                <div key={i} ref={i === 0 ? firstCard : undefined}>
+                  {card}
+                </div>
               ))}
             </div>
             {errors.length > 0 && <p>{m.long}</p>}
