@@ -5918,6 +5918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-reading-log",
   },
   {
+    category: "document",
+    name: "可列印的睡眠日誌",
+    slug: "printable-sleep-diary",
+  },
+  {
     category: "pdf",
     name: "可列印的布尺範本",
     slug: "printable-tape-measure",

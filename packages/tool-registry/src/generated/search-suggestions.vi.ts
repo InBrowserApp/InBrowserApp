@@ -5918,6 +5918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-reading-log",
   },
   {
+    category: "document",
+    name: "Nhật ký giấc ngủ để in",
+    slug: "printable-sleep-diary",
+  },
+  {
     category: "pdf",
     name: "Mẫu thước dây để in",
     slug: "printable-tape-measure",

@@ -5918,6 +5918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-reading-log",
   },
   {
+    category: "document",
+    name: "Diari Tidur untuk Dicetak",
+    slug: "printable-sleep-diary",
+  },
+  {
     category: "pdf",
     name: "Templat Pita Pengukur Boleh Cetak",
     slug: "printable-tape-measure",

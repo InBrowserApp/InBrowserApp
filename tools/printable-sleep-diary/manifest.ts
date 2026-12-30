@@ -14,7 +14,7 @@ export const tool = defineTool({
   ],
   relatedTools: [
     "sleep-calculator",
-    "duration-calculator",
+    "caffeine-half-life-calculator",
     "printable-weekly-schedule",
   ],
 })

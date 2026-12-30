@@ -5918,6 +5918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-reading-log",
   },
   {
+    category: "document",
+    name: "인쇄용 수면 일지",
+    slug: "printable-sleep-diary",
+  },
+  {
     category: "pdf",
     name: "인쇄용 종이 줄자 만들기",
     slug: "printable-tape-measure",

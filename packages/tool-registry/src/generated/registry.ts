@@ -159508,6 +159508,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "printable-sleep-diary",
+    category: "document",
+    secondaryCategories: ["pdf"],
+    icon: "moon",
+    tags: [
+      "printable sleep diary",
+      "sleep log",
+      "sleep tracker",
+      "sleep journal",
+      "sleep quality",
+      "weekly sleep chart",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "مفكرة النوم للطباعة",
+        description:
+          "اطبع مفكرة أسبوعية للنوم أو احفظها بصيغة PDF بمقاس A4 أو US Letter. حدّد تواريخ الاستيقاظ لسبعة أيام أو اتركها فارغة لتسجيل مدة النوم والاستيقاظ ليلًا والقيلولة وجودة النوم.",
+      },
+      de: {
+        name: "Schlaftagebuch zum Ausdrucken",
+        description:
+          "Drucke ein Schlaftagebuch für sieben Nächte oder speichere es als PDF in A4 oder US Letter. Halte Schlafdauer, nächtliches Aufwachen, Nickerchen und Schlafqualität mit oder ohne Datum fest.",
+      },
+      en: {
+        name: "Printable Sleep Diary",
+        description:
+          "Print a seven-night sleep log with dates or blank columns. Record sleep times, awakenings, naps and sleep quality on one A4 or US Letter page, or save as PDF.",
+      },
+      es: {
+        name: "Diario de sueño para imprimir",
+        description:
+          "Imprime un diario de sueño semanal o guárdalo en PDF en A4 o carta. Incluye las fechas de siete mañanas o déjalas en blanco para anotar el sueño, los despertares, las siestas y la calidad del sueño.",
+      },
+      fr: {
+        name: "Agenda du sommeil à imprimer",
+        description:
+          "Imprimez votre agenda du sommeil sur une semaine ou enregistrez-le en PDF au format A4 ou Lettre US. Avec ou sans dates, suivez vos nuits, réveils nocturnes, siestes et la qualité de votre sommeil.",
+      },
+      he: {
+        name: "יומן שינה להדפסה",
+        description:
+          "הדפיסו יומן שינה שבועי או שמרו אותו כקובץ PDF בגודל A4 או US Letter. אפשר למלא שבעה תאריכי יקיצה או להשאיר אותם ריקים ולתעד שינה, יקיצות בלילה, תנומות ואיכות השינה.",
+      },
+      hi: {
+        name: "प्रिंट करने योग्य नींद की डायरी",
+        description:
+          "एक हफ़्ते की नींद की डायरी A4 या US Letter पर प्रिंट करें या PDF सहेजें। सात सुबह की तारीखें भरें या खाली छोड़ें। नींद, रात में जागना, झपकियाँ और नींद की गुणवत्ता दर्ज करें।",
+      },
+      id: {
+        name: "Catatan Tidur Mingguan Siap Cetak",
+        description:
+          "Cetak catatan tidur mingguan atau simpan sebagai PDF berukuran A4 atau US Letter. Isi tanggal bangun selama tujuh hari atau biarkan kosong untuk mencatat tidur, terbangun malam hari, tidur siang, dan kualitas tidur.",
+      },
+      it: {
+        name: "Diario del sonno da stampare",
+        description:
+          "Stampa un diario settimanale del sonno o salvalo in PDF in formato A4 o US Letter. Inserisci le date di sette risvegli o lasciale vuote per annotare sonno, risvegli notturni, sonnellini e qualità del sonno.",
+      },
+      ja: {
+        name: "印刷用の睡眠日誌",
+        description:
+          "1週間分の睡眠日誌を印刷またはPDFで保存できます。目覚めた日付を7日分入れるか空欄にして、睡眠時間、夜中の目覚め、昼寝、睡眠の質を記録できます。A4・レターサイズ対応。",
+      },
+      ko: {
+        name: "인쇄용 수면 일지",
+        description:
+          "일주일 수면 일지를 인쇄하거나 PDF로 저장하세요. 잠에서 깬 날짜를 7일간 표시하거나 비워 두고 수면 시간, 야간 각성, 낮잠, 수면의 질을 기록하세요. A4와 US Letter를 지원합니다.",
+      },
+      ms: {
+        name: "Diari Tidur untuk Dicetak",
+        description:
+          "Cetak diari tidur mingguan atau simpan sebagai PDF bersaiz A4 atau US Letter. Isi tarikh bangun untuk tujuh hari atau biarkan kosong. Catat tempoh dan kualiti tidur, kekerapan terjaga serta tidur siang.",
+      },
+      nl: {
+        name: "Slaapdagboek om af te drukken",
+        description:
+          "Druk een slaapdagboek voor een week af of bewaar het als pdf op A4 of US Letter. Houd met of zonder datums je slaapduur, nachtelijk ontwaken, dutjes en slaapkwaliteit bij.",
+      },
+      no: {
+        name: "Søvndagbok til utskrift",
+        description:
+          "Skriv ut en søvndagbok for en uke eller lagre som PDF i A4 eller US Letter. Fyll inn datoer for sju morgener eller la dem stå tomme. Noter søvn, oppvåkninger, høneblunder og søvnkvalitet.",
+      },
+      pl: {
+        name: "Dzienniczek snu do wydruku",
+        description:
+          "Wydrukuj tygodniowy dzienniczek snu lub zapisz go jako PDF w formacie A4 lub US Letter. Wybierz daty siedmiu poranków lub zostaw puste pola. Notuj czas i jakość snu, wybudzenia oraz drzemki.",
+      },
+      pt: {
+        name: "Diário do sono para imprimir",
+        description:
+          "Imprima um diário do sono semanal ou salve em PDF em A4 ou Carta. Preencha as datas de sete manhãs ou deixe-as em branco para registrar sono, despertares noturnos, cochilos e qualidade do sono.",
+      },
+      ru: {
+        name: "Дневник сна для печати",
+        description:
+          "Распечатайте дневник сна на неделю или сохраните PDF в формате A4 или US Letter. Укажите даты семи пробуждений или оставьте их пустыми. Отмечайте ночные пробуждения, дневной сон и качество сна.",
+      },
+      sv: {
+        name: "Sömndagbok att skriva ut",
+        description:
+          "Skriv ut en sömndagbok för en vecka eller spara som pdf i A4 eller US Letter. Välj datum för sju morgnar eller lämna dem tomma. Anteckna sömn, uppvaknanden, tupplurar och sömnkvalitet.",
+      },
+      th: {
+        name: "สมุดบันทึกการนอนหลับสำหรับพิมพ์",
+        description:
+          "พิมพ์บันทึกการนอนหลับรายสัปดาห์หรือบันทึกเป็น PDF ขนาด A4 หรือ US Letter ระบุวันที่ตื่น 7 วันหรือเว้นว่างไว้ จดเวลานอน การตื่นกลางดึก การงีบ และคุณภาพการนอน",
+      },
+      tr: {
+        name: "Yazdırılabilir Uyku Günlüğü",
+        description:
+          "Haftalık uyku günlüğünü A4 veya US Letter boyutunda yazdırın ya da PDF olarak kaydedin. Yedi sabahın tarihini ekleyin veya boş bırakın. Uykunuzu, gece uyanmalarını ve gündüz uykularını kaydedin.",
+      },
+      vi: {
+        name: "Nhật ký giấc ngủ để in",
+        description:
+          "In nhật ký giấc ngủ hằng tuần hoặc lưu dưới dạng PDF khổ A4 hay US Letter. Điền ngày thức dậy cho bảy ngày hoặc để trống để ghi giấc ngủ, số lần thức giấc, giấc ngủ ngắn và chất lượng giấc ngủ.",
+      },
+      "zh-CN": {
+        name: "可打印的睡眠日记",
+        description:
+          "打印一周睡眠日记或保存为 PDF，记录每晚睡眠、夜醒、小睡和睡眠质量。可预填连续七天的醒来日期，也可留空，支持 A4 和 US Letter 纸张。",
+      },
+      "zh-TW": {
+        name: "可列印的睡眠日誌",
+        description:
+          "列印一週睡眠日誌或另存為 PDF，記錄每晚睡眠、夜間醒來次數、小睡和睡眠品質。可預填連續七天的醒來日期或留白，支援 A4 和 US Letter 紙張。",
+      },
+    },
+    relatedTools: [
+      "sleep-calculator",
+      "caffeine-half-life-calculator",
+      "printable-weekly-schedule",
+    ],
+  },
+  {
     slug: "printable-tape-measure",
     category: "pdf",
     secondaryCategories: ["math"],
@@ -384629,6 +384766,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     relatedTools: [
       "reading-plan-calculator",
       "reading-speed-test",
+      "printable-weekly-schedule",
+    ],
+  },
+  "printable-sleep-diary": {
+    slug: "printable-sleep-diary",
+    category: "document",
+    secondaryCategories: ["pdf"],
+    icon: "moon",
+    tags: [
+      "printable sleep diary",
+      "sleep log",
+      "sleep tracker",
+      "sleep journal",
+      "sleep quality",
+      "weekly sleep chart",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "مفكرة النوم للطباعة",
+        description:
+          "اطبع مفكرة أسبوعية للنوم أو احفظها بصيغة PDF بمقاس A4 أو US Letter. حدّد تواريخ الاستيقاظ لسبعة أيام أو اتركها فارغة لتسجيل مدة النوم والاستيقاظ ليلًا والقيلولة وجودة النوم.",
+      },
+      de: {
+        name: "Schlaftagebuch zum Ausdrucken",
+        description:
+          "Drucke ein Schlaftagebuch für sieben Nächte oder speichere es als PDF in A4 oder US Letter. Halte Schlafdauer, nächtliches Aufwachen, Nickerchen und Schlafqualität mit oder ohne Datum fest.",
+      },
+      en: {
+        name: "Printable Sleep Diary",
+        description:
+          "Print a seven-night sleep log with dates or blank columns. Record sleep times, awakenings, naps and sleep quality on one A4 or US Letter page, or save as PDF.",
+      },
+      es: {
+        name: "Diario de sueño para imprimir",
+        description:
+          "Imprime un diario de sueño semanal o guárdalo en PDF en A4 o carta. Incluye las fechas de siete mañanas o déjalas en blanco para anotar el sueño, los despertares, las siestas y la calidad del sueño.",
+      },
+      fr: {
+        name: "Agenda du sommeil à imprimer",
+        description:
+          "Imprimez votre agenda du sommeil sur une semaine ou enregistrez-le en PDF au format A4 ou Lettre US. Avec ou sans dates, suivez vos nuits, réveils nocturnes, siestes et la qualité de votre sommeil.",
+      },
+      he: {
+        name: "יומן שינה להדפסה",
+        description:
+          "הדפיסו יומן שינה שבועי או שמרו אותו כקובץ PDF בגודל A4 או US Letter. אפשר למלא שבעה תאריכי יקיצה או להשאיר אותם ריקים ולתעד שינה, יקיצות בלילה, תנומות ואיכות השינה.",
+      },
+      hi: {
+        name: "प्रिंट करने योग्य नींद की डायरी",
+        description:
+          "एक हफ़्ते की नींद की डायरी A4 या US Letter पर प्रिंट करें या PDF सहेजें। सात सुबह की तारीखें भरें या खाली छोड़ें। नींद, रात में जागना, झपकियाँ और नींद की गुणवत्ता दर्ज करें।",
+      },
+      id: {
+        name: "Catatan Tidur Mingguan Siap Cetak",
+        description:
+          "Cetak catatan tidur mingguan atau simpan sebagai PDF berukuran A4 atau US Letter. Isi tanggal bangun selama tujuh hari atau biarkan kosong untuk mencatat tidur, terbangun malam hari, tidur siang, dan kualitas tidur.",
+      },
+      it: {
+        name: "Diario del sonno da stampare",
+        description:
+          "Stampa un diario settimanale del sonno o salvalo in PDF in formato A4 o US Letter. Inserisci le date di sette risvegli o lasciale vuote per annotare sonno, risvegli notturni, sonnellini e qualità del sonno.",
+      },
+      ja: {
+        name: "印刷用の睡眠日誌",
+        description:
+          "1週間分の睡眠日誌を印刷またはPDFで保存できます。目覚めた日付を7日分入れるか空欄にして、睡眠時間、夜中の目覚め、昼寝、睡眠の質を記録できます。A4・レターサイズ対応。",
+      },
+      ko: {
+        name: "인쇄용 수면 일지",
+        description:
+          "일주일 수면 일지를 인쇄하거나 PDF로 저장하세요. 잠에서 깬 날짜를 7일간 표시하거나 비워 두고 수면 시간, 야간 각성, 낮잠, 수면의 질을 기록하세요. A4와 US Letter를 지원합니다.",
+      },
+      ms: {
+        name: "Diari Tidur untuk Dicetak",
+        description:
+          "Cetak diari tidur mingguan atau simpan sebagai PDF bersaiz A4 atau US Letter. Isi tarikh bangun untuk tujuh hari atau biarkan kosong. Catat tempoh dan kualiti tidur, kekerapan terjaga serta tidur siang.",
+      },
+      nl: {
+        name: "Slaapdagboek om af te drukken",
+        description:
+          "Druk een slaapdagboek voor een week af of bewaar het als pdf op A4 of US Letter. Houd met of zonder datums je slaapduur, nachtelijk ontwaken, dutjes en slaapkwaliteit bij.",
+      },
+      no: {
+        name: "Søvndagbok til utskrift",
+        description:
+          "Skriv ut en søvndagbok for en uke eller lagre som PDF i A4 eller US Letter. Fyll inn datoer for sju morgener eller la dem stå tomme. Noter søvn, oppvåkninger, høneblunder og søvnkvalitet.",
+      },
+      pl: {
+        name: "Dzienniczek snu do wydruku",
+        description:
+          "Wydrukuj tygodniowy dzienniczek snu lub zapisz go jako PDF w formacie A4 lub US Letter. Wybierz daty siedmiu poranków lub zostaw puste pola. Notuj czas i jakość snu, wybudzenia oraz drzemki.",
+      },
+      pt: {
+        name: "Diário do sono para imprimir",
+        description:
+          "Imprima um diário do sono semanal ou salve em PDF em A4 ou Carta. Preencha as datas de sete manhãs ou deixe-as em branco para registrar sono, despertares noturnos, cochilos e qualidade do sono.",
+      },
+      ru: {
+        name: "Дневник сна для печати",
+        description:
+          "Распечатайте дневник сна на неделю или сохраните PDF в формате A4 или US Letter. Укажите даты семи пробуждений или оставьте их пустыми. Отмечайте ночные пробуждения, дневной сон и качество сна.",
+      },
+      sv: {
+        name: "Sömndagbok att skriva ut",
+        description:
+          "Skriv ut en sömndagbok för en vecka eller spara som pdf i A4 eller US Letter. Välj datum för sju morgnar eller lämna dem tomma. Anteckna sömn, uppvaknanden, tupplurar och sömnkvalitet.",
+      },
+      th: {
+        name: "สมุดบันทึกการนอนหลับสำหรับพิมพ์",
+        description:
+          "พิมพ์บันทึกการนอนหลับรายสัปดาห์หรือบันทึกเป็น PDF ขนาด A4 หรือ US Letter ระบุวันที่ตื่น 7 วันหรือเว้นว่างไว้ จดเวลานอน การตื่นกลางดึก การงีบ และคุณภาพการนอน",
+      },
+      tr: {
+        name: "Yazdırılabilir Uyku Günlüğü",
+        description:
+          "Haftalık uyku günlüğünü A4 veya US Letter boyutunda yazdırın ya da PDF olarak kaydedin. Yedi sabahın tarihini ekleyin veya boş bırakın. Uykunuzu, gece uyanmalarını ve gündüz uykularını kaydedin.",
+      },
+      vi: {
+        name: "Nhật ký giấc ngủ để in",
+        description:
+          "In nhật ký giấc ngủ hằng tuần hoặc lưu dưới dạng PDF khổ A4 hay US Letter. Điền ngày thức dậy cho bảy ngày hoặc để trống để ghi giấc ngủ, số lần thức giấc, giấc ngủ ngắn và chất lượng giấc ngủ.",
+      },
+      "zh-CN": {
+        name: "可打印的睡眠日记",
+        description:
+          "打印一周睡眠日记或保存为 PDF，记录每晚睡眠、夜醒、小睡和睡眠质量。可预填连续七天的醒来日期，也可留空，支持 A4 和 US Letter 纸张。",
+      },
+      "zh-TW": {
+        name: "可列印的睡眠日誌",
+        description:
+          "列印一週睡眠日誌或另存為 PDF，記錄每晚睡眠、夜間醒來次數、小睡和睡眠品質。可預填連續七天的醒來日期或留白，支援 A4 和 US Letter 紙張。",
+      },
+    },
+    relatedTools: [
+      "sleep-calculator",
+      "caffeine-half-life-calculator",
       "printable-weekly-schedule",
     ],
   },

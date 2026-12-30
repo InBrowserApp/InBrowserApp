@@ -5918,6 +5918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-reading-log",
   },
   {
+    category: "document",
+    name: "Дневник сна для печати",
+    slug: "printable-sleep-diary",
+  },
+  {
     category: "pdf",
     name: "Сантиметровая лента для печати",
     slug: "printable-tape-measure",

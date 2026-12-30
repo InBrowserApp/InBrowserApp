@@ -108838,6 +108838,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "printable-sleep-diary",
+    language: "ar",
+  },
+  {
+    slug: "printable-sleep-diary",
+    language: "de",
+  },
+  {
+    slug: "printable-sleep-diary",
+    language: "en",
+  },
+  {
+    slug: "printable-sleep-diary",
+    language: "es",
+  },
+  {
+    slug: "printable-sleep-diary",
+    language: "fr",
+  },
+  {
+    slug: "printable-sleep-diary",
+    language: "he",
+  },
+  {
+    slug: "printable-sleep-diary",
+    language: "hi",
+  },
+  {
+    slug: "printable-sleep-diary",
+    language: "id",
+  },
+  {
+    slug: "printable-sleep-diary",
+    language: "it",
+  },
+  {
+    slug: "printable-sleep-diary",
+    language: "ja",
+  },
+  {
+    slug: "printable-sleep-diary",
+    language: "ko",
+  },
+  {
+    slug: "printable-sleep-diary",
+    language: "ms",
+  },
+  {
+    slug: "printable-sleep-diary",
+    language: "nl",
+  },
+  {
+    slug: "printable-sleep-diary",
+    language: "no",
+  },
+  {
+    slug: "printable-sleep-diary",
+    language: "pl",
+  },
+  {
+    slug: "printable-sleep-diary",
+    language: "pt",
+  },
+  {
+    slug: "printable-sleep-diary",
+    language: "ru",
+  },
+  {
+    slug: "printable-sleep-diary",
+    language: "sv",
+  },
+  {
+    slug: "printable-sleep-diary",
+    language: "th",
+  },
+  {
+    slug: "printable-sleep-diary",
+    language: "tr",
+  },
+  {
+    slug: "printable-sleep-diary",
+    language: "vi",
+  },
+  {
+    slug: "printable-sleep-diary",
+    language: "zh-CN",
+  },
+  {
+    slug: "printable-sleep-diary",
+    language: "zh-TW",
+  },
+  {
     slug: "printable-tape-measure",
     language: "ar",
   },
