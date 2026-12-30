@@ -78,6 +78,11 @@ test("uses ID labels or exact names and caps lists without cutting surrogate pai
       { label: "UCabc", count: 1 },
     ],
   })
+  expect(
+    await read([{ titleUrl, subtitles: [{ url: url + "x".repeat(10000) }] }])
+  ).toMatchObject({
+    channels: [{ label: "UCabc" + "x".repeat(194) + "…", count: 1 }],
+  })
   const rows = Array.from({ length: 12 }, (_, i) => ({
     titleUrl: "https://youtu.be/" + String(i).padStart(11, "0"),
     title: "x".repeat(198) + "🙂more",

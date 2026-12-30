@@ -8,15 +8,17 @@ function count(items: Map<string, Item>, key: string, label: string) {
     item.label ||= label
   } else items.set(key, { label, count: 1 })
 }
+function shortLabel(label: string) {
+  return label.length > 200
+    ? label.slice(0, 199).replace(/[\uD800-\uDBFF]$/, "") + "…"
+    : label
+}
 function top(items: Map<string, Item>) {
   return [...items.entries()]
     .sort(([, a], [, b]) => b.count - a.count)
     .slice(0, 10)
     .map(([id, { label, count }]) => ({
-      label:
-        label.length > 200
-          ? label.slice(0, 199).replace(/[\uD800-\uDBFF]$/, "") + "…"
-          : label || id,
+      label: shortLabel(label || id),
       count,
     }))
 }
