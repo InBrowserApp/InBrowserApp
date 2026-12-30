@@ -37,6 +37,7 @@
 }
 .sleep-diary-sheet thead th {
   padding-block: 0.65em;
+  height: 4em;
 }
 .sleep-diary-sheet span {
   display: block;
@@ -46,9 +47,6 @@
 .sleep-diary-sheet tr > :first-child {
   text-align: start;
   padding-inline: 0.5em;
-}
-.sleep-diary-sheet thead th {
-  height: 4em;
 }
 .sleep-diary-sheet tbody tr {
   height: 3em;
@@ -105,13 +103,13 @@
     page: sleep-diary-letter;
   }
   .sleep-diary-sheet tbody tr {
-    height: 16mm;
+    height: 17.5mm;
   }
   .sleep-diary-sheet tbody tr:last-child {
     height: 28mm;
   }
   .sleep-diary-print[data-size="Letter"] tbody tr {
-    height: 15mm;
+    height: 16.5mm;
   }
   .sleep-diary-print[data-size="Letter"] tbody tr:last-child {
     height: 25mm;
