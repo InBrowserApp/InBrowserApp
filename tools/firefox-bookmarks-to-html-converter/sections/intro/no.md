@@ -6,7 +6,7 @@ Hvis du fortsatt har Firefox-profilen, åpner du `about:support` og profilmappen
 
 Velg eller slipp sikkerhetskopien, kontroller antallet og forhåndsvisningen og last ned HTML-filen. Forhåndsvisningen viser opptil 20 lenker; alle støttede lenker, duplikater og mappehierarkiet inkluderes.
 
-Åpne **Behandle bokmerker → Import og sikkerhetskopi → Importer bokmerker fra HTML** i Firefox. [HTML-import](https://support.mozilla.org/nb-NO/kb/import-bookmarks-html-file) legger til bokmerker; [Gjenopprett](https://support.mozilla.org/nb-NO/kb/restore-bookmarks-from-backup-or-move-them) erstatter den nåværende samlingen. Importerer du to ganger, kan du få duplikater. HTML-filen kan også importeres i Chrome eller Edge.
+Åpne **Behandle bokmerker → Importer og sikkerhetskopier → Importer bokmerker fra HTML** i Firefox. [HTML-import](https://support.mozilla.org/nb-NO/kb/import-bookmarks-html-file) legger til bokmerker; [Gjenopprett](https://support.mozilla.org/nb-NO/kb/restore-bookmarks-from-backup-or-move-them) erstatter den nåværende samlingen. Importerer du to ganger, kan du få duplikater. HTML-filen kan også importeres i Chrome eller Edge.
 
 ## Innhold og personvern
 

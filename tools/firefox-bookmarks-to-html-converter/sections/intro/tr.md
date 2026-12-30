@@ -6,7 +6,7 @@ Firefox profili hâlâ sizdeyse `about:support` sayfasını ve profil klasörün
 
 Yedeği seçin veya bırakın, sayıyı ve önizlemeyi kontrol edip HTML dosyasını indirin. Önizleme en fazla 20 bağlantı gösterir; desteklenen tüm bağlantılar, kopyalar ve klasör hiyerarşisi dosyaya dahil edilir.
 
-Firefox’ta **Yer imlerini yönet → İçe aktar ve yedekle → Yer imlerini HTML’den içe aktar** yolunu açın. [HTML içe aktarma](https://support.mozilla.org/tr/kb/import-bookmarks-html-file) yer imlerini ekler; [Geri yükleme](https://support.mozilla.org/tr/kb/restore-bookmarks-from-backup-or-move-them) mevcut koleksiyonun üzerine yazar. İki kez içe aktarmak kopyalar oluşturabilir. HTML dosyasını Chrome veya Edge’e de aktarabilirsiniz.
+Firefox’ta **Yer imlerini yönet → İçe aktarma ve yedekleme → Yer imlerini HTML’den içe aktar** yolunu açın. [HTML içe aktarma](https://support.mozilla.org/tr/kb/import-bookmarks-html-file) yer imlerini ekler; [Geri yükleme](https://support.mozilla.org/tr/kb/restore-bookmarks-from-backup-or-move-them) mevcut koleksiyonun üzerine yazar. İki kez içe aktarmak kopyalar oluşturabilir. HTML dosyasını Chrome veya Edge’e de aktarabilirsiniz.
 
 ## İçerik ve gizlilik
 

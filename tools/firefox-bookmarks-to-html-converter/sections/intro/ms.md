@@ -4,7 +4,7 @@ Buka folder profil Firefox melalui `about:support`, dan cari fail seperti `bookm
 
 ## Tukar dan import
 
-Pilih atau lepaskan sandaran, semak bilangan dan pratonton, kemudian muat turun HTML. Pratonton menunjukkan sehingga 20 pautan; semua pautan yang disokong termasuk pendua dan hierarki folder dikekalkan. Dalam Firefox pilih **Urus Penanda Halaman → Import dan Sandaran → Import Penanda Halaman daripada HTML**. [Import HTML](https://support.mozilla.org/ms/kb/import-bookmarks-html-file) menambah penanda halaman; [Pulihkan](https://support.mozilla.org/ms/kb/restore-bookmarks-from-backup-or-move-them) menggantikan koleksi semasa. Import dua kali boleh menghasilkan pendua. HTML juga boleh diimport dalam Chrome atau Edge.
+Pilih atau lepaskan sandaran, semak bilangan dan pratonton, kemudian muat turun HTML. Pratonton menunjukkan sehingga 20 pautan; semua pautan yang disokong termasuk pendua dan hierarki folder dikekalkan. Dalam Firefox pilih **Urus Tandabuku → Import dan Sandaran → Import Tandabuku dari HTML**. [Import HTML](https://support.mozilla.org/ms/kb/import-bookmarks-html-file) menambah penanda halaman; [Pulihkan](https://support.mozilla.org/ms/kb/restore-bookmarks-from-backup-or-move-them) menggantikan koleksi semasa. Import dua kali boleh menghasilkan pendua. HTML juga boleh diimport dalam Chrome atau Edge.
 
 ## Kandungan yang dikekalkan
 

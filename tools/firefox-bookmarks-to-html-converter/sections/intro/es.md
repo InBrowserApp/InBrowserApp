@@ -6,7 +6,7 @@ Si conservas el perfil de Firefox, abre `about:support` y la carpeta del perfil.
 
 Selecciona o arrastra la copia, comprueba el número y la vista previa y descarga el HTML. La vista previa muestra hasta 20 enlaces; se incluyen todos los enlaces compatibles, duplicados y jerarquía de carpetas.
 
-En Firefox, abre **Administrar marcadores → Importar y respaldar → Importar marcadores desde HTML**. [Importar HTML](https://support.mozilla.org/es/kb/import-bookmarks-html-file) añade marcadores; [Restaurar](https://support.mozilla.org/es/kb/restore-bookmarks-from-backup-or-move-them) reemplaza la colección actual. Importar dos veces puede crear duplicados. También puedes importar el HTML en Chrome o Edge.
+En Firefox, abre **Administrar marcadores → Importar y respaldar → Importar marcadores**. [Importar HTML](https://support.mozilla.org/es/kb/import-bookmarks-html-file) añade marcadores; [Restaurar](https://support.mozilla.org/es/kb/restore-bookmarks-from-backup-or-move-them) reemplaza la colección actual. Importar dos veces puede crear duplicados. También puedes importar el HTML en Chrome o Edge.
 
 ## Contenido y privacidad
 

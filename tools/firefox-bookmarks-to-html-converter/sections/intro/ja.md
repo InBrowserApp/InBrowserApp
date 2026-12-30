@@ -4,7 +4,7 @@ Firefox の `about:support` からプロファイルフォルダーを開き、`
 
 ## 変換とインポート
 
-バックアップを選択またはドロップし、件数とプレビューを確認して HTML をダウンロードします。プレビューは最大 20 件ですが、対応するリンクは重複も含め、フォルダー階層とともにすべて保持されます。Firefox の **ブックマークを管理 → インポートとバックアップ → HTML からブックマークをインポート**を選択します。[HTML のインポート](https://support.mozilla.org/ja/kb/import-bookmarks-html-file)は追加ですが、[復元](https://support.mozilla.org/ja/kb/restore-bookmarks-from-backup-or-move-them)は現在のブックマークを置き換えます。再インポートすると重複することがあります。Chrome や Edge にもインポートできます。
+バックアップを選択またはドロップし、件数とプレビューを確認して HTML をダウンロードします。プレビューは最大 20 件ですが、対応するリンクは重複も含め、フォルダー階層とともにすべて保持されます。Firefox の **ブックマークを管理 → インポートとバックアップ → HTML からインポート**を選択します。[HTML のインポート](https://support.mozilla.org/ja/kb/import-bookmarks-html-file)は追加ですが、[復元](https://support.mozilla.org/ja/kb/restore-bookmarks-from-backup-or-move-them)は現在のブックマークを置き換えます。再インポートすると重複することがあります。Chrome や Edge にもインポートできます。
 
 ## 保持される内容
 

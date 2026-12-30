@@ -4,7 +4,7 @@
 
 ## המרה וייבוא
 
-בחרו או גררו את הגיבוי, בדקו את המספר והתצוגה המקדימה והורידו HTML. התצוגה מציגה עד 20 קישורים; כל הקישורים הנתמכים, כולל כפילויות ומבנה התיקיות, נשמרים. ב־Firefox בחרו **ניהול סימניות ← ייבוא וגיבוי ← ייבוא סימניות מ־HTML**. [ייבוא HTML](https://support.mozilla.org/he/kb/import-bookmarks-html-file) מוסיף סימניות ואילו [שחזור](https://support.mozilla.org/he/kb/restore-bookmarks-from-backup-or-move-them) מחליף את האוסף הנוכחי. ייבוא חוזר עלול ליצור כפילויות. אפשר לייבא גם ל־Chrome או ל־Edge.
+בחרו או גררו את הגיבוי, בדקו את המספר והתצוגה המקדימה והורידו HTML. התצוגה מציגה עד 20 קישורים; כל הקישורים הנתמכים, כולל כפילויות ומבנה התיקיות, נשמרים. ב־Firefox בחרו **ניהול סימניות ← ייבוא וגיבוי ← ייבוא סימניות מקובץ HTML**. [ייבוא HTML](https://support.mozilla.org/he/kb/import-bookmarks-html-file) מוסיף סימניות ואילו [שחזור](https://support.mozilla.org/he/kb/restore-bookmarks-from-backup-or-move-them) מחליף את האוסף הנוכחי. ייבוא חוזר עלול ליצור כפילויות. אפשר לייבא גם ל־Chrome או ל־Edge.
 
 ## מה נשמר
 

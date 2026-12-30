@@ -4,7 +4,7 @@
 
 ## 轉換與匯入
 
-選擇或拖入備份，檢查數量和預覽，下載 HTML。預覽最多顯示 20 個連結；所有支援的連結、重複項目和資料夾層級均保留。在 Firefox 選擇 **管理書籤 → 匯入及備份 → 從 HTML 匯入書籤**。[匯入 HTML](https://support.mozilla.org/zh-TW/kb/import-bookmarks-html-file)會新增書籤；[還原](https://support.mozilla.org/zh-TW/kb/restore-bookmarks-from-backup-or-move-them)會取代現有書籤。重複匯入可能產生重複項目。Chrome 和 Edge 也可匯入 HTML。
+選擇或拖入備份，檢查數量和預覽，下載 HTML。預覽最多顯示 20 個連結；所有支援的連結、重複項目和資料夾層級均保留。在 Firefox 選擇 **管理書籤 → 匯入及備份 → 自 HTML 匯入書籤**。[匯入 HTML](https://support.mozilla.org/zh-TW/kb/import-bookmarks-html-file)會新增書籤；[還原](https://support.mozilla.org/zh-TW/kb/restore-bookmarks-from-backup-or-move-them)會取代現有書籤。重複匯入可能產生重複項目。Chrome 和 Edge 也可匯入 HTML。
 
 ## 保留的內容
 

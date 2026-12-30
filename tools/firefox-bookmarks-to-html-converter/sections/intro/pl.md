@@ -6,7 +6,7 @@ Jeśli masz profil Firefoksa, otwórz `about:support` i folder profilu. W `bookm
 
 Wybierz lub upuść kopię, sprawdź liczbę i podgląd, a następnie pobierz HTML. Podgląd pokazuje do 20 linków; plik zawiera wszystkie obsługiwane linki, duplikaty i hierarchię folderów.
 
-W Firefoksie otwórz **Zarządzaj zakładkami → Importowanie i kopie zapasowe → Importuj zakładki z pliku HTML**. [Import HTML](https://support.mozilla.org/pl/kb/import-bookmarks-html-file) dodaje zakładki; [Przywracanie](https://support.mozilla.org/pl/kb/restore-bookmarks-from-backup-or-move-them) zastępuje obecną kolekcję. Dwukrotny import może utworzyć duplikaty. HTML można też zaimportować w Chrome lub Edge.
+W Firefoksie otwórz **Zarządzaj zakładkami → Importowanie i kopie zapasowe → Importuj zakładki z pliku HTML**. [Import HTML](https://support.mozilla.org/pl/kb/import-bookmarks-html-file) dodaje zakładki; [Przywracanie](https://support.mozilla.org/pl/kb/restore-bookmarks-from-backup-or-move-them) zastępuje obecną kolekcję. Dwukrotny import może utworzyć duplikaty. HTML można też zaimportować w Chrome lub Edge.
 
 ## Zawartość i prywatność
 

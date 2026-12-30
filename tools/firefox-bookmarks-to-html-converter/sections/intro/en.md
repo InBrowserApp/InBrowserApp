@@ -4,7 +4,7 @@ If you still have the Firefox profile, open `about:support` and open the profile
 
 ## Convert JSONLZ4 to HTML and import the bookmarks
 
-Choose or drop the backup, check the bookmark count and preview, then download the HTML. The preview shows up to 20 links. For example, a link inside **Reading → Science** stays in that folder hierarchy. All supported links are included, including duplicates.
+Choose or drop the backup, check the bookmark count and preview, then download the HTML. The preview shows up to 20 links. For example, a link inside **Reading → Web standards** stays in that folder hierarchy. The HTML contains every supported link, even if it appears more than once.
 
 In Firefox, open **Manage Bookmarks → Import and Backup → Import Bookmarks from HTML**. [Importing HTML](https://support.mozilla.org/en-US/kb/import-bookmarks-html-file) adds bookmarks. Firefox’s [Restore command](https://support.mozilla.org/en-US/kb/restore-bookmarks-from-backup-or-move-them) replaces your current collection. Importing twice can create duplicates. You can also import the HTML in Chrome or Edge.
 

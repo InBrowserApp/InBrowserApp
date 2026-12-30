@@ -4,7 +4,7 @@
 
 ## 转换与导入
 
-选择或拖入备份，检查数量和预览，下载 HTML。预览最多显示 20 个链接；所有支持的链接、重复项和文件夹层级均保留。在 Firefox 中选择 **管理书签 → 导入与备份 → 从 HTML 文件导入书签**。[导入 HTML](https://support.mozilla.org/zh-CN/kb/import-bookmarks-html-file)会添加书签；[恢复](https://support.mozilla.org/zh-CN/kb/restore-bookmarks-from-backup-or-move-them)会替换现有书签。重复导入可能产生重复项。Chrome 和 Edge 也可导入 HTML。
+选择或拖入备份，检查数量和预览，下载 HTML。预览最多显示 20 个链接；所有支持的链接、重复项和文件夹层级均保留。在 Firefox 中选择 **管理书签 → 导入和备份 → 从 HTML 文件导入书签**。[导入 HTML](https://support.mozilla.org/zh-CN/kb/import-bookmarks-html-file)会添加书签；[恢复](https://support.mozilla.org/zh-CN/kb/restore-bookmarks-from-backup-or-move-them)会替换现有书签。重复导入可能产生重复项。Chrome 和 Edge 也可导入 HTML。
 
 ## 保留的内容
 

@@ -6,7 +6,7 @@ Si vous avez encore le profil Firefox, ouvrez `about:support`, puis le dossier d
 
 Choisissez ou déposez la sauvegarde, vérifiez le nombre et l’aperçu, puis téléchargez le HTML. L’aperçu montre jusqu’à 20 liens ; tous les liens pris en charge, les doublons et la hiérarchie des dossiers sont inclus.
 
-Dans Firefox, ouvrez **Gérer les marque-pages → Importation et sauvegarde → Importer des marque-pages au format HTML**. L’[importation HTML](https://support.mozilla.org/fr/kb/import-bookmarks-html-file) ajoute les marque-pages ; [Restaurer](https://support.mozilla.org/fr/kb/restore-bookmarks-from-backup-or-move-them) remplace la collection actuelle. Deux importations peuvent créer des doublons. Chrome et Edge peuvent aussi importer le HTML.
+Dans Firefox, ouvrez **Organiser les marque-pages → Importation et sauvegarde → Importer des marque-pages au format HTML**. L’[importation HTML](https://support.mozilla.org/fr/kb/import-bookmarks-html-file) ajoute les marque-pages ; [Restaurer](https://support.mozilla.org/fr/kb/restore-bookmarks-from-backup-or-move-them) remplace la collection actuelle. Deux importations peuvent créer des doublons. Chrome et Edge peuvent aussi importer le HTML.
 
 ## Contenu et confidentialité
 

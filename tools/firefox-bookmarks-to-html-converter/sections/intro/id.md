@@ -4,7 +4,7 @@ Buka folder profil Firefox melalui `about:support`, lalu cari berkas seperti `bo
 
 ## Konversi dan impor
 
-Pilih atau letakkan cadangan, periksa jumlah dan pratinjau, lalu unduh HTML. Pratinjau menampilkan hingga 20 tautan; semua tautan yang didukung, termasuk duplikat dan hierarki folder, dipertahankan. Di Firefox pilih **Atur markah → Impor dan cadangkan → Impor markah dari HTML**. [Impor HTML](https://support.mozilla.org/id/kb/import-bookmarks-html-file) menambahkan markah, sedangkan [Pulihkan](https://support.mozilla.org/id/kb/restore-bookmarks-from-backup-or-move-them) mengganti kumpulan saat ini. Impor dua kali dapat membuat duplikat. HTML juga dapat diimpor di Chrome atau Edge.
+Pilih atau letakkan cadangan, periksa jumlah dan pratinjau, lalu unduh HTML. Pratinjau menampilkan hingga 20 tautan; semua tautan yang didukung, termasuk duplikat dan hierarki folder, dipertahankan. Di Firefox pilih **Kelola Markah → Impor dan Cadangan → Impor Markah dari HTML**. [Impor HTML](https://support.mozilla.org/id/kb/import-bookmarks-html-file) menambahkan markah, sedangkan [Pulihkan](https://support.mozilla.org/id/kb/restore-bookmarks-from-backup-or-move-them) mengganti kumpulan saat ini. Impor dua kali dapat membuat duplikat. HTML juga dapat diimpor di Chrome atau Edge.
 
 ## Isi yang dipertahankan
 

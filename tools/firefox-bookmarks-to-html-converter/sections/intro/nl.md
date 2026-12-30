@@ -6,7 +6,7 @@ Heb je het Firefox-profiel nog, open dan `about:support` en de profielmap. Zoek 
 
 Kies of sleep de back-up, controleer het aantal en de voorvertoning en download de HTML. De voorvertoning toont maximaal 20 links; alle ondersteunde links, duplicaten en de mapstructuur worden opgenomen.
 
-Open in Firefox **Bladwijzers beheren → Importeren en reservekopie maken → Bladwijzers importeren uit HTML**. [HTML importeren](https://support.mozilla.org/nl/kb/import-bookmarks-html-file) voegt bladwijzers toe; [Terugzetten](https://support.mozilla.org/nl/kb/restore-bookmarks-from-backup-or-move-them) vervangt de huidige verzameling. Tweemaal importeren kan duplicaten opleveren. Je kunt HTML ook in Chrome of Edge importeren.
+Open in Firefox **Bladwijzers beheren → Importeren en reservekopie maken → Bladwijzers importeren vanuit HTML**. [HTML importeren](https://support.mozilla.org/nl/kb/import-bookmarks-html-file) voegt bladwijzers toe; [Terugzetten](https://support.mozilla.org/nl/kb/restore-bookmarks-from-backup-or-move-them) vervangt de huidige verzameling. Tweemaal importeren kan duplicaten opleveren. Je kunt HTML ook in Chrome of Edge importeren.
 
 ## Inhoud en privacy
 
