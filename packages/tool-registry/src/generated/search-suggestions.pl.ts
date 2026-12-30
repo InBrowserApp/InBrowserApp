@@ -3718,6 +3718,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "interest-coverage-ratio-calculator",
   },
   {
+    category: "finance",
+    name: "Kalkulator okresu spłaty samych odsetek",
+    slug: "interest-only-loan-calculator",
+  },
+  {
     category: "pdf",
     name: "Przeplatanie stron PDF",
     slug: "interleave-pdf-pages",

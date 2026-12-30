@@ -3718,6 +3718,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "interest-coverage-ratio-calculator",
   },
   {
+    category: "finance",
+    name: "Калькулятор кредита с периодом выплаты процентов",
+    slug: "interest-only-loan-calculator",
+  },
+  {
     category: "pdf",
     name: "Чередование страниц PDF",
     slug: "interleave-pdf-pages",

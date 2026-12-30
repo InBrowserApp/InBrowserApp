@@ -3718,6 +3718,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "interest-coverage-ratio-calculator",
   },
   {
+    category: "finance",
+    name: "利息のみのローン計算機",
+    slug: "interest-only-loan-calculator",
+  },
+  {
     category: "pdf",
     name: "PDFページを交互に結合",
     slug: "interleave-pdf-pages",

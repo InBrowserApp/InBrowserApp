@@ -3718,6 +3718,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "interest-coverage-ratio-calculator",
   },
   {
+    category: "finance",
+    name: "Interest-Only Loan Calculator",
+    slug: "interest-only-loan-calculator",
+  },
+  {
     category: "pdf",
     name: "Interleave PDF Pages",
     slug: "interleave-pdf-pages",

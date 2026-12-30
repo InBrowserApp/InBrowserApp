@@ -3718,6 +3718,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "interest-coverage-ratio-calculator",
   },
   {
+    category: "finance",
+    name: "Máy tính khoản vay chỉ trả lãi",
+    slug: "interest-only-loan-calculator",
+  },
+  {
     category: "pdf",
     name: "Xen kẽ trang PDF",
     slug: "interleave-pdf-pages",

@@ -3718,6 +3718,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "interest-coverage-ratio-calculator",
   },
   {
+    category: "finance",
+    name: "贷款只付息期月供计算器",
+    slug: "interest-only-loan-calculator",
+  },
+  {
     category: "pdf",
     name: "交替合并 PDF 页面",
     slug: "interleave-pdf-pages",

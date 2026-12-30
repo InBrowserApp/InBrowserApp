@@ -97072,6 +97072,136 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "interest-only-loan-calculator",
+    category: "finance",
+    icon: "landmark",
+    tags: [
+      "interest-only loan calculator",
+      "interest only mortgage",
+      "interest-only period",
+      "monthly payment increase",
+      "principal and interest",
+      "amortization",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة القرض بفترة سداد الفائدة فقط",
+        description:
+          "قارن الأقساط الشهرية للقرض العقاري أو غيره خلال فترة سداد الفائدة فقط وبعدها. اعرف مقدار الزيادة في القسط وإجمالي الفائدة والتكلفة الإضافية طوال مدة القرض.",
+      },
+      de: {
+        name: "Rechner für Darlehen mit tilgungsfreier Zeit",
+        description:
+          "Vergleiche Monatsraten in der tilgungsfreien Zeit und danach und berechne Zinsen und Mehrkosten.",
+      },
+      en: {
+        name: "Interest-Only Loan Calculator",
+        description:
+          "Compare monthly payments during and after the interest-only period of a mortgage or loan. See the payment increase, total interest and extra cost over the full term.",
+      },
+      es: {
+        name: "Calculadora de préstamo con solo intereses",
+        description:
+          "Compara las cuotas mensuales durante y después de un período de solo intereses en una hipoteca o préstamo. Consulta el aumento, el interés total y el costo adicional durante todo el plazo.",
+      },
+      fr: {
+        name: "Calculateur de prêt à intérêts seuls",
+        description:
+          "Comparez les mensualités pendant et après une période à intérêts seuls d’un prêt ou crédit immobilier. Découvrez la hausse, les intérêts totaux et le surcoût sur toute la durée.",
+      },
+      he: {
+        name: "מחשבון הלוואה עם גרייס חלקי",
+        description:
+          "השוו את ההחזר החודשי במשכנתה או בהלוואה בתקופת תשלום ריבית בלבד ואחריה. בדקו בכמה יגדל ההחזר, מה סך הריבית ומה העלות הנוספת לאורך כל התקופה.",
+      },
+      hi: {
+        name: "इंटरेस्ट-ओनली लोन कैलकुलेटर",
+        description:
+          "होम लोन या दूसरे लोन में केवल ब्याज चुकाने की अवधि के दौरान और उसके बाद की मासिक किस्तों की तुलना करें। किस्त में बढ़ोतरी, कुल ब्याज और पूरी अवधि का अतिरिक्त खर्च देखें।",
+      },
+      id: {
+        name: "Kalkulator Pinjaman Bunga Saja",
+        description:
+          "Bandingkan angsuran bulanan KPR atau pinjaman lain selama dan setelah masa pembayaran bunga saja. Lihat kenaikan angsuran, total bunga, dan biaya tambahan selama tenor pinjaman.",
+      },
+      it: {
+        name: "Calcolatore prestito con soli interessi",
+        description:
+          "Confronta le rate mensili durante e dopo un periodo di soli interessi di un mutuo o prestito. Scopri aumento, interessi totali e costo aggiuntivo sull’intera durata.",
+      },
+      ja: {
+        name: "利息のみのローン計算機",
+        description:
+          "住宅ローンなどの利息のみを支払う期間中と終了後の月額返済を比較。全期間の返済額の増加、利息合計、追加費用を確認できます。",
+      },
+      ko: {
+        name: "이자만 내는 대출 계산기",
+        description:
+          "주택담보대출 등의 이자만 내는 거치 기간과 그 이후의 월 납입액을 비교합니다. 전체 기간의 납입액 증가, 총 이자와 추가 비용을 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Pinjaman Faedah Sahaja",
+        description:
+          "Bandingkan ansuran bulanan pinjaman perumahan atau pinjaman lain semasa dan selepas tempoh bayaran faedah sahaja. Semak kenaikan ansuran, jumlah faedah dan kos tambahan sepanjang tempoh pinjaman.",
+      },
+      nl: {
+        name: "Calculator voor aflossingsvrije periode",
+        description:
+          "Vergelijk maandbetalingen tijdens en na een aflossingsvrije periode en bekijk rente en extra kosten.",
+      },
+      no: {
+        name: "Kalkulator for avdragsfri periode",
+        description:
+          "Sammenlign månedlige betalinger i og etter den avdragsfrie perioden og se renter og merkostnad.",
+      },
+      pl: {
+        name: "Kalkulator okresu spłaty samych odsetek",
+        description:
+          "Porównaj miesięczne raty w okresie karencji w spłacie kapitału i po jego zakończeniu oraz sprawdź odsetki i dodatkowy koszt.",
+      },
+      pt: {
+        name: "Calculadora de empréstimo com juros apenas",
+        description:
+          "Compare as parcelas mensais durante e depois de um período de pagamento apenas de juros em um financiamento ou empréstimo. Veja o aumento, os juros totais e o custo adicional no prazo completo.",
+      },
+      ru: {
+        name: "Калькулятор кредита с периодом выплаты процентов",
+        description:
+          "Сравните ежемесячные платежи в период выплаты только процентов и после него и оцените дополнительные проценты.",
+      },
+      sv: {
+        name: "Kalkylator för amorteringsfri period",
+        description:
+          "Jämför månadsbetalningar under och efter en amorteringsfri period samt ränta och merkostnad.",
+      },
+      th: {
+        name: "เครื่องคำนวณเงินกู้จ่ายเฉพาะดอกเบี้ย",
+        description:
+          "เปรียบเทียบค่างวดระหว่างและหลังช่วงจ่ายเฉพาะดอกเบี้ยของสินเชื่อบ้านหรือเงินกู้ ดูค่างวดที่เพิ่ม ดอกเบี้ยรวม และต้นทุนเพิ่มตลอดอายุเงินกู้",
+      },
+      tr: {
+        name: "Yalnızca Faiz Ödemeli Kredi Hesaplayıcı",
+        description:
+          "Konut kredisi veya kredide yalnızca faiz ödenen dönemdeki ve sonraki aylık ödemeleri karşılaştırın. Artışı, toplam faizi ve vade boyunca ek maliyeti görün.",
+      },
+      vi: {
+        name: "Máy tính khoản vay chỉ trả lãi",
+        description:
+          "So sánh khoản trả hàng tháng trong và sau giai đoạn chỉ trả lãi của khoản vay hoặc vay mua nhà. Xem mức tăng hàng tháng, tổng lãi và chi phí tăng thêm trong toàn kỳ hạn.",
+      },
+      "zh-CN": {
+        name: "贷款只付息期月供计算器",
+        description:
+          "计算贷款前期只付利息、后期等额本息还款时的月供变化。查看每月要多还多少钱，以及与首月开始还本相比多付的利息。",
+      },
+      "zh-TW": {
+        name: "貸款寬限期試算",
+        description:
+          "試算寬限期內只繳利息、期滿後本息平均攤還的每月還款金額，查看月付額增加多少，以及跟首月就還本金相比多付的利息。",
+      },
+    },
+  },
+  {
     slug: "interleave-pdf-pages",
     category: "pdf",
     icon: "merge",

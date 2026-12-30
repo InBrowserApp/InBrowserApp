@@ -3718,6 +3718,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "interest-coverage-ratio-calculator",
   },
   {
+    category: "finance",
+    name: "מחשבון הלוואה עם גרייס חלקי",
+    slug: "interest-only-loan-calculator",
+  },
+  {
     category: "pdf",
     name: "שילוב דפי PDF לסירוגין",
     slug: "interleave-pdf-pages",

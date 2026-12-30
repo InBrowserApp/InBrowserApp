@@ -3718,6 +3718,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "interest-coverage-ratio-calculator",
   },
   {
+    category: "finance",
+    name: "이자만 내는 대출 계산기",
+    slug: "interest-only-loan-calculator",
+  },
+  {
     category: "pdf",
     name: "PDF 페이지 교차 결합",
     slug: "interleave-pdf-pages",

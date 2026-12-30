@@ -976,6 +976,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "intel-hex-to-bin": () => import("@tool/intel-hex-to-bin/page"),
   "interest-coverage-ratio-calculator": () =>
     import("@tool/interest-coverage-ratio-calculator/page"),
+  "interest-only-loan-calculator": () =>
+    import("@tool/interest-only-loan-calculator/page"),
   "interleave-pdf-pages": () => import("@tool/interleave-pdf-pages/page"),
   "interval-ear-training": () => import("@tool/interval-ear-training/page"),
   "interval-timer": () => import("@tool/interval-timer/page"),

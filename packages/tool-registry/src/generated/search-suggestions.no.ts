@@ -3718,6 +3718,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "interest-coverage-ratio-calculator",
   },
   {
+    category: "finance",
+    name: "Kalkulator for avdragsfri periode",
+    slug: "interest-only-loan-calculator",
+  },
+  {
     category: "pdf",
     name: "Flett PDF-sider annenhver gang",
     slug: "interleave-pdf-pages",

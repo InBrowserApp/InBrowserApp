@@ -3718,6 +3718,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "interest-coverage-ratio-calculator",
   },
   {
+    category: "finance",
+    name: "Calcolatore prestito con soli interessi",
+    slug: "interest-only-loan-calculator",
+  },
+  {
     category: "pdf",
     name: "Alterna pagine PDF",
     slug: "interleave-pdf-pages",
