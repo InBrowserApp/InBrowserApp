@@ -116314,6 +116314,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
   {
     slug: "mbox-to-csv-converter",
     category: "document",
+    secondaryCategories: ["spreadsheet"],
     icon: "mails",
     tags: [
       "mbox to csv",

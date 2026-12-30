@@ -120140,6 +120140,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
   {
     slug: "mbox-to-csv-converter",
     category: "document",
+    secondaryCategories: ["spreadsheet"],
     icon: "mails",
     tags: [
       "mbox to csv",
@@ -343883,6 +343884,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
   "mbox-to-csv-converter": {
     slug: "mbox-to-csv-converter",
     category: "document",
+    secondaryCategories: ["spreadsheet"],
     icon: "mails",
     tags: [
       "mbox to csv",
