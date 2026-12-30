@@ -52,7 +52,7 @@ export default function CapmCalculator({
     if (other) {
       const value = new Intl.NumberFormat(lang, {
         useGrouping: false,
-        maximumSignificantDigits: 21,
+        maximumFractionDigits: 16,
       })
         .format(other.toFixed() as `${number}`)
         .replace(/\p{Bidi_Control}/gu, "")

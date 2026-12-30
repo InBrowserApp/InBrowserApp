@@ -21,6 +21,7 @@ export function calculate(
     const value = raw.length <= 16 && readCell(text, lang)
     if (value) return new D(value)
     if (key !== editing || !/^[+＋−－-]?[.,٫．，]?$/.test(raw)) errors.push(key)
+    return undefined
   }
   const free = read("riskFree")
   const beta = read("beta")
