@@ -18,6 +18,6 @@
   "duration": "Total sleep (h, min)",
   "quality": "Sleep quality",
   "rest": "How rested I felt",
-  "nap": "Naps before bed (time, length)",
+  "nap": "Previous day’s naps (time, length)",
   "notes": "Notes about caffeine, exercise or other factors"
 }
