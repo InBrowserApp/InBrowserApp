@@ -24,7 +24,14 @@ it("prints a weekly total and seven rows starting on the local date", () => {
     expect(dates(root)[6]).toBe("2027-01-05")
     expect(root.querySelectorAll("tbody tr")).toHaveLength(7)
     expect(root.querySelectorAll("tbody td")).toHaveLength(35)
-    expect(root.querySelector("tfoot th")?.textContent).toBe(m.total)
+    const headers = Array.from(
+      root.querySelectorAll("thead th"),
+      (th) => th.textContent
+    )
+    expect(headers).toEqual([m.date, m.in, m.out, m.break, m.hours, m.notes])
+    const total = root.querySelector<HTMLTableCellElement>("tfoot th")
+    expect(total?.textContent).toBe(m.total)
+    expect(total?.colSpan).toBe(headers.indexOf(m.hours))
     for (const signature of [m.employee, m.supervisor])
       expect(root.textContent).toContain(signature)
   }
@@ -49,7 +56,7 @@ it("keeps the selected week when printing an undated copy", () => {
   expect(screen.getByLabelText(m.start)).toHaveProperty("value", "")
   expect(dates(paper)).toEqual([])
   for (const root of [container, paper]) {
-    expect(root.querySelectorAll("thead th")).toHaveLength(6)
+    expect(root.querySelectorAll("tbody tr")).toHaveLength(7)
   }
   fireEvent.click(screen.getByRole("button"))
   expect(window.print).toHaveBeenCalledOnce()
