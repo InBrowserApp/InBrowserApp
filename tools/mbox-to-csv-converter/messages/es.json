@@ -6,9 +6,9 @@
   "sample": "Probar con un ejemplo",
   "indexing": "Leyendo el buzón…",
   "cancel": "Cancelar",
-  "messageCount": "Total de mensajes",
+  "messageCount": "Mensajes detectados",
   "preview": "Vista previa",
-  "limited": "Se muestran los primeros 10 mensajes. El CSV incluye todos los mensajes.",
+  "limited": "Vista previa de los 10 primeros mensajes detectados.",
   "download": "Descargar CSV",
   "date": "Fecha",
   "from": "De",
@@ -18,5 +18,5 @@
   "invalid": "No se encontraron mensajes MBOX. Descomprime primero los archivos ZIP. En Thunderbird, elige el archivo del buzón sin la extensión .msf.",
   "failed": "No se pudo crear el CSV. Prueba con un buzón más pequeño o cierra otras pestañas y vuelve a intentarlo.",
   "clear": "Limpiar",
-  "headerLimit": "El convertidor lee hasta 64 KiB de encabezados por mensaje. Los campos que queden fuera de ese límite pueden aparecer en blanco en el CSV."
+  "headerLimit": "Algunas cabeceras superan el límite de lectura de 64 KiB. Pueden faltar mensajes o campos en el CSV."
 }

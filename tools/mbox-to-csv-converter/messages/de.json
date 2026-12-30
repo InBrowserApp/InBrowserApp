@@ -6,9 +6,9 @@
   "sample": "Beispiel ausprobieren",
   "indexing": "Postfach wird eingelesen …",
   "cancel": "Abbrechen",
-  "messageCount": "Nachrichten insgesamt",
+  "messageCount": "Erkannte Nachrichten",
   "preview": "Vorschau",
-  "limited": "Die ersten 10 Nachrichten werden angezeigt. Die CSV-Datei enthält alle Nachrichten.",
+  "limited": "Die Vorschau zeigt die ersten 10 erkannten Nachrichten.",
   "download": "CSV herunterladen",
   "date": "Datum",
   "from": "Von",
@@ -18,5 +18,5 @@
   "invalid": "Keine MBOX-Nachrichten gefunden. Entpacke ZIP-Dateien zuerst. Wähle bei Thunderbird die Postfachdatei ohne die Endung .msf.",
   "failed": "Die CSV-Datei konnte nicht erstellt werden. Versuche es mit einem kleineren Postfach oder schließe andere Tabs und versuche es erneut.",
   "clear": "Leeren",
-  "headerLimit": "Der Konverter liest pro Nachricht bis zu 64 KiB an Kopfzeilen. Felder jenseits dieser Grenze können in der CSV-Datei leer bleiben."
+  "headerLimit": "Einige Kopfzeilen überschreiten die Lesegrenze von 64 KiB. In der CSV-Datei können Nachrichten oder Felder fehlen."
 }

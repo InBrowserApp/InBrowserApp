@@ -6,9 +6,9 @@
   "sample": "Essayer un exemple",
   "indexing": "Lecture de la boîte aux lettres…",
   "cancel": "Annuler",
-  "messageCount": "Nombre de messages",
+  "messageCount": "Messages reconnus",
   "preview": "Aperçu",
-  "limited": "Seuls les 10 premiers messages sont affichés. Le CSV les contient tous.",
+  "limited": "Aperçu des 10 premiers messages reconnus.",
   "download": "Télécharger le CSV",
   "date": "Date",
   "from": "De",
@@ -18,5 +18,5 @@
   "invalid": "Aucun message MBOX trouvé. Décompressez d’abord les fichiers ZIP. Pour Thunderbird, choisissez le fichier de boîte aux lettres sans l’extension .msf.",
   "failed": "Impossible de créer le CSV. Essayez une boîte aux lettres plus petite ou fermez d’autres onglets avant de réessayer.",
   "clear": "Effacer",
-  "headerLimit": "Le convertisseur lit jusqu’à 64 KiB d’en-têtes par message. Les champs situés au-delà de cette limite peuvent rester vides dans le CSV."
+  "headerLimit": "Certains en-têtes dépassent la limite de lecture de 64 Kio. Il peut manquer des messages ou des champs dans le CSV."
 }

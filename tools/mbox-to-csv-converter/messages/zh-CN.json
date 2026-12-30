@@ -6,9 +6,9 @@
   "sample": "试用示例",
   "indexing": "正在读取邮箱…",
   "cancel": "取消",
-  "messageCount": "邮件总数",
+  "messageCount": "已识别邮件",
   "preview": "预览",
-  "limited": "仅显示前 10 封邮件。CSV 包含所有邮件的邮件头信息。",
+  "limited": "仅预览前 10 封已识别的邮件。",
   "download": "下载 CSV",
   "date": "日期",
   "from": "发件人",
@@ -18,5 +18,5 @@
   "invalid": "未找到 MBOX 邮件。请先解压 ZIP 文件。如果使用 Thunderbird，请选择不带 .msf 扩展名的邮箱文件。",
   "failed": "无法创建 CSV。请尝试使用较小的邮箱文件，或关闭其他标签页后重试。",
   "clear": "清除",
-  "headerLimit": "每封邮件的邮件头最多读取前 64 KiB。超出这一范围的字段在 CSV 中可能会留空。"
+  "headerLimit": "部分邮件头超过了 64 KiB 的读取上限，CSV 中可能缺少邮件或部分字段。"
 }

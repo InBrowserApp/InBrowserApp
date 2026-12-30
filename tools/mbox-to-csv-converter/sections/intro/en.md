@@ -1,6 +1,6 @@
 ## Export a mailbox to a spreadsheet
 
-Choose one MBOX file to create a searchable index of your mail. The preview shows up to ten messages. Download the CSV to filter the entire mailbox by sender or find every reply with a particular subject. Each message gets its own row in file order, even when several belong to the same conversation.
+Choose one MBOX file to create a searchable index of your mail. The preview shows up to ten messages. Download the CSV to filter the entire mailbox by sender or find every reply with a particular subject. Each recognized message gets its own row in file order, even when several belong to the same conversation.
 
 - **Gmail:** Extract the Google Takeout archive and choose a `.mbox` file in the Mail folder.
 - **Thunderbird:** For an MBOX folder, select the file named, for example, `Inbox`. The matching `Inbox.msf` is only an index.

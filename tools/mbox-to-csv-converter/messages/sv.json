@@ -6,9 +6,9 @@
   "sample": "Prova ett exempel",
   "indexing": "Läser in brevlådan…",
   "cancel": "Avbryt",
-  "messageCount": "Antal meddelanden",
+  "messageCount": "Identifierade meddelanden",
   "preview": "Förhandsgranskning",
-  "limited": "De första 10 meddelandena visas. CSV-filen innehåller alla meddelanden.",
+  "limited": "Förhandsvisning av de 10 första identifierade meddelandena.",
   "download": "Ladda ner CSV",
   "date": "Datum",
   "from": "Från",
@@ -18,5 +18,5 @@
   "invalid": "Inga MBOX-meddelanden hittades. Packa upp ZIP-filer först. För Thunderbird väljer du brevlådefilen utan filändelsen .msf.",
   "failed": "Det gick inte att skapa CSV-filen. Prova med en mindre brevlåda eller stäng andra flikar och försök igen.",
   "clear": "Rensa",
-  "headerLimit": "Verktyget läser högst 64 KiB av varje meddelandehuvud. Fält som ligger utanför den gränsen kan bli tomma i CSV-filen."
+  "headerLimit": "Vissa meddelandehuvuden överskrider läsgränsen på 64 KiB. Meddelanden eller fält kan saknas i CSV-filen."
 }

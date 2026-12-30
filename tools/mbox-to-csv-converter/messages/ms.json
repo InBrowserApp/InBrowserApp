@@ -6,9 +6,9 @@
   "sample": "Cuba fail contoh",
   "indexing": "Membaca peti mel…",
   "cancel": "Batal",
-  "messageCount": "Jumlah mesej",
+  "messageCount": "Mesej yang dikenal pasti",
   "preview": "Pratonton",
-  "limited": "10 mesej pertama dipaparkan. CSV merangkumi semua mesej.",
+  "limited": "Pratonton 10 mesej pertama yang dikenal pasti.",
   "download": "Muat turun CSV",
   "date": "Tarikh",
   "from": "Daripada",
@@ -18,5 +18,5 @@
   "invalid": "Tiada mesej MBOX ditemui. Ekstrak fail ZIP dahulu. Untuk Thunderbird, pilih fail peti mel tanpa sambungan .msf.",
   "failed": "CSV tidak dapat dicipta. Cuba peti mel yang lebih kecil atau tutup tab lain dan cuba lagi.",
   "clear": "Kosongkan",
-  "headerLimit": "Penukar membaca sehingga 64 KiB data pengepala bagi setiap mesej. Medan di luar had ini mungkin kosong dalam fail CSV."
+  "headerLimit": "Sesetengah pengepala melebihi had bacaan 64 KiB. Sesetengah mesej atau medan mungkin tiada dalam CSV."
 }

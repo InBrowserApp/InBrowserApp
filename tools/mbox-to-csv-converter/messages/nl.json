@@ -6,9 +6,9 @@
   "sample": "Voorbeeld proberen",
   "indexing": "Postvak lezen…",
   "cancel": "Annuleren",
-  "messageCount": "Totaal aantal berichten",
+  "messageCount": "Herkende berichten",
   "preview": "Voorbeeld",
-  "limited": "Je ziet de eerste 10 berichten. Het CSV-bestand bevat alle berichten.",
+  "limited": "Voorbeeld van de eerste 10 herkende berichten.",
   "download": "CSV downloaden",
   "date": "Datum",
   "from": "Van",
@@ -18,5 +18,5 @@
   "invalid": "Geen MBOX-berichten gevonden. Pak ZIP-bestanden eerst uit. Kies voor Thunderbird het postvakbestand zonder de extensie .msf.",
   "failed": "Het CSV-bestand kon niet worden gemaakt. Probeer een kleiner postvakbestand of sluit andere tabbladen en probeer het opnieuw.",
   "clear": "Wissen",
-  "headerLimit": "De converter leest per bericht maximaal 64 KiB aan berichtkoppen. Velden voorbij die grens kunnen in het CSV-bestand leeg blijven."
+  "headerLimit": "Sommige berichtkoppen zijn groter dan de leeslimiet van 64 KiB. Er kunnen berichten of velden ontbreken in het CSV-bestand."
 }

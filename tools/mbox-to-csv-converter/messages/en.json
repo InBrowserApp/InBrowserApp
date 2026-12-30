@@ -6,9 +6,9 @@
   "sample": "Try a sample",
   "indexing": "Reading mailbox…",
   "cancel": "Cancel",
-  "messageCount": "Total messages",
+  "messageCount": "Recognized messages",
   "preview": "Preview",
-  "limited": "Showing the first 10 messages. The CSV includes all messages.",
+  "limited": "Previewing the first 10 recognized messages.",
   "download": "Download CSV",
   "date": "Date",
   "from": "From",
@@ -18,5 +18,5 @@
   "invalid": "No MBOX messages found. Extract ZIP files first. For Thunderbird, choose the mailbox file without the .msf extension.",
   "failed": "Couldn’t create the CSV. Try a smaller mailbox or close other tabs and try again.",
   "clear": "Clear",
-  "headerLimit": "The converter reads up to 64 KiB of headers per message. Fields beyond that limit may be blank in the CSV."
+  "headerLimit": "Some headers exceed the 64 KiB scan limit. Messages or fields may be missing from the CSV."
 }

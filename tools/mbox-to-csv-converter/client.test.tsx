@@ -57,7 +57,7 @@ test("converts the sample and downloads the resulting CSV", () => {
     preview: [["", "", "", "Hello", ""]],
   })
   expect(screen.getByRole("status").textContent).toContain(
-    "Total messages (12)"
+    "Recognized messages (12)"
   )
   expect(screen.getByRole("alert").textContent).toBe(messages.headerLimit)
   expect(screen.getByText(messages.limited)).toBeTruthy()

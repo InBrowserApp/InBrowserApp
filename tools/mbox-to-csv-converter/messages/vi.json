@@ -6,9 +6,9 @@
   "sample": "Thử với tệp mẫu",
   "indexing": "Đang đọc hộp thư…",
   "cancel": "Hủy",
-  "messageCount": "Tổng số thư",
+  "messageCount": "Thư đã nhận diện",
   "preview": "Xem trước",
-  "limited": "Hiển thị 10 thư đầu tiên. Tệp CSV có tất cả các thư.",
+  "limited": "Xem trước 10 thư đầu tiên đã nhận diện.",
   "download": "Tải CSV",
   "date": "Ngày",
   "from": "Người gửi",
@@ -18,5 +18,5 @@
   "invalid": "Không tìm thấy thư MBOX. Hãy giải nén tệp ZIP trước. Với Thunderbird, chọn tệp hộp thư không có đuôi .msf.",
   "failed": "Không thể tạo tệp CSV. Hãy chọn hộp thư nhỏ hơn hoặc đóng các thẻ khác trong trình duyệt rồi thử lại.",
   "clear": "Xóa",
-  "headerLimit": "Công cụ đọc tối đa 64 KiB dữ liệu ở phần đầu mỗi thư. Các trường nằm ngoài giới hạn này có thể bị bỏ trống trong tệp CSV."
+  "headerLimit": "Một số phần đầu thư vượt quá giới hạn đọc 64 KiB. Tệp CSV có thể thiếu thư hoặc một số trường."
 }

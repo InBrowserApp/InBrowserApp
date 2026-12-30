@@ -6,9 +6,9 @@
   "sample": "Prova un esempio",
   "indexing": "Lettura della casella di posta…",
   "cancel": "Annulla",
-  "messageCount": "Messaggi totali",
+  "messageCount": "Messaggi riconosciuti",
   "preview": "Anteprima",
-  "limited": "Sono mostrati i primi 10 messaggi. Il CSV li include tutti.",
+  "limited": "Anteprima dei primi 10 messaggi riconosciuti.",
   "download": "Scarica CSV",
   "date": "Data",
   "from": "Da",
@@ -18,5 +18,5 @@
   "invalid": "Nessun messaggio MBOX trovato. Estrai prima i file ZIP. Per Thunderbird seleziona il file della casella di posta senza estensione .msf.",
   "failed": "Impossibile creare il file CSV. Prova con un file MBOX più piccolo, oppure chiudi le altre schede e riprova.",
   "clear": "Cancella",
-  "headerLimit": "Il convertitore legge fino a 64 KiB di intestazioni per messaggio. I campi oltre questo limite possono rimanere vuoti nel CSV."
+  "headerLimit": "Alcune intestazioni superano il limite di lettura di 64 KiB. Nel CSV potrebbero mancare messaggi o campi."
 }

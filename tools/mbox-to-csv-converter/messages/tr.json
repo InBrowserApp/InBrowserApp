@@ -6,9 +6,9 @@
   "sample": "Örnek dosyayı dene",
   "indexing": "Posta kutusu okunuyor…",
   "cancel": "İptal et",
-  "messageCount": "Toplam ileti",
+  "messageCount": "Algılanan iletiler",
   "preview": "Önizleme",
-  "limited": "İlk 10 ileti gösteriliyor. CSV tüm iletileri içerir.",
+  "limited": "Algılanan ilk 10 ileti gösteriliyor.",
   "download": "CSV indir",
   "date": "Tarih",
   "from": "Gönderen",
@@ -18,5 +18,5 @@
   "invalid": "MBOX iletisi bulunamadı. Önce ZIP dosyalarını çıkarın. Thunderbird için .msf uzantısı olmayan posta kutusu dosyasını seçin.",
   "failed": "CSV dosyası oluşturulamadı. Daha küçük bir posta kutusu seçin veya diğer sekmeleri kapatıp yeniden deneyin.",
   "clear": "Temizle",
-  "headerLimit": "Dönüştürücü her iletinin üst bilgilerinin ilk 64 KiB’lık bölümünü okur. Bu sınırın ötesindeki alanlar CSV’de boş kalabilir."
+  "headerLimit": "Bazı ileti üst bilgileri 64 KiB okuma sınırını aşıyor. CSV dosyasında bazı iletiler veya alanlar eksik olabilir."
 }
