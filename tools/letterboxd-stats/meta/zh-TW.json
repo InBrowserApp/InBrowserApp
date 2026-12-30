@@ -1,0 +1,4 @@
+{
+  "name": "Letterboxd 觀影統計",
+  "description": "開啟從 Letterboxd 匯出的 diary.csv，查看每年、每月的觀影次數、觀影天數、重看次數、平均評分與星等分布。觀影日誌只在本機處理。"
+}

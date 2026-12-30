@@ -1,0 +1,4 @@
+{
+  "name": "Letterboxd 观影统计",
+  "description": "打开 Letterboxd 导出的 diary.csv，按年、月查看观影次数，统计观影天数、重看次数、平均分和星级分布。观影日记仅在本地处理。"
+}

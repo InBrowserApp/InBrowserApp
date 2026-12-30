@@ -1092,6 +1092,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "led-resistor-calculator": () => import("@tool/led-resistor-calculator/page"),
   "legacy-motorola-system-key-generator": () =>
     import("@tool/legacy-motorola-system-key-generator/page"),
+  "letterboxd-stats": () => import("@tool/letterboxd-stats/page"),
   "lighting-diagram-editor": () => import("@tool/lighting-diagram-editor/page"),
   "line-animated-sticker-checker": () =>
     import("@tool/line-animated-sticker-checker/page"),
