@@ -1,0 +1,4 @@
+{
+  "name": "Firefox Bookmarks to HTML Converter",
+  "description": "Convert a Firefox JSONLZ4 or JSON bookmark backup to importable HTML. Preview folders and links locally without restoring over your current bookmarks."
+}

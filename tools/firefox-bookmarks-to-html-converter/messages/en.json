@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Choose a bookmarks backup",
+  "changeFile": "Change file",
+  "dropHint": "or drop a Firefox .jsonlz4 or .json backup here",
+  "privacy": "Your file stays in this browser. Links and icons are never opened.",
+  "example": "Try an example",
+  "clear": "Clear",
+  "download": "Download HTML",
+  "busy": "Reading bookmarks…",
+  "error": "Choose a Firefox bookmarks backup (.jsonlz4 or .json). Firefox can import HTML files directly.",
+  "large": "Use a backup up to 20 MiB before and after decompression, with at most 100,000 entries and 50 folder levels.",
+  "empty": "No supported links found. Choose a backup containing HTTP or HTTPS links without embedded login details.",
+  "total": "Bookmarks",
+  "skipped": "Skipped entries",
+  "preview": "Showing the first 20 bookmarks. The HTML includes all supported links.",
+  "folder": "Folder",
+  "title": "Title",
+  "sampleFolder": "Reading",
+  "sampleChild": "Web standards"
+}

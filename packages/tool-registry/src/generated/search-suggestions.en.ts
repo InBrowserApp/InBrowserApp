@@ -2683,6 +2683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fire-calculator",
   },
   {
+    category: "web",
+    name: "Firefox Bookmarks to HTML Converter",
+    slug: "firefox-bookmarks-to-html-converter",
+  },
+  {
     category: "math",
     name: "Firewood Cord Calculator",
     slug: "firewood-cord-calculator",

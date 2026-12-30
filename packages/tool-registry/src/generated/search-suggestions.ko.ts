@@ -2683,6 +2683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fire-calculator",
   },
   {
+    category: "web",
+    name: "Firefox 북마크 HTML 변환기",
+    slug: "firefox-bookmarks-to-html-converter",
+  },
+  {
     category: "math",
     name: "장작 부피 계산기",
     slug: "firewood-cord-calculator",

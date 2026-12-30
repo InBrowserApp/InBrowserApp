@@ -1,0 +1,4 @@
+{
+  "name": "Firefox 书签转 HTML 转换器",
+  "description": "将 Firefox JSONLZ4 或 JSON 书签备份转换为可导入的 HTML。在本地预览文件夹和链接，无需覆盖现有书签。"
+}

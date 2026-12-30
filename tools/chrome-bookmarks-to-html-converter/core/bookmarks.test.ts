@@ -131,3 +131,13 @@ test("keeps icon-only titles and trims only the preview at a Unicode boundary", 
   expect(html).toContain('HREF="https://example.test/?a=1&amp;b=2"></A>')
   expect(html).toContain(title)
 })
+
+test("bounds deeply nested metadata outside the bookmark tree", async () => {
+  const data = new Blob([
+    '{"metadata":',
+    "[".repeat(5000),
+    "]".repeat(5000),
+    "}",
+  ])
+  expect(await convert(data)).toEqual({ error: "large" })
+})

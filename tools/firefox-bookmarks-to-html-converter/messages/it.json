@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Scegli un backup dei segnalibri",
+  "changeFile": "Cambia file",
+  "dropHint": "oppure trascina qui una copia di Firefox .jsonlz4 o .json",
+  "privacy": "Il file rimane in questo browser. Link e icone non vengono mai aperti.",
+  "example": "Prova un esempio",
+  "clear": "Cancella",
+  "download": "Scarica HTML",
+  "busy": "Lettura segnalibri…",
+  "error": "Scegli una copia dei segnalibri di Firefox (.jsonlz4 o .json). Firefox può importare direttamente i file HTML.",
+  "large": "Usa una copia di massimo 20 MiB prima e dopo la decompressione, con non più di 100.000 elementi e 50 livelli di cartelle.",
+  "empty": "Nessun link supportato. Scegli un backup con link HTTP o HTTPS senza credenziali incorporate.",
+  "total": "Segnalibri",
+  "skipped": "Voci ignorate",
+  "preview": "Sono mostrati i primi 20 segnalibri. Il file HTML include tutti i link supportati.",
+  "folder": "Cartella",
+  "title": "Titolo",
+  "sampleFolder": "Letture",
+  "sampleChild": "Standard web"
+}

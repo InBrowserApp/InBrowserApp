@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Välj en säkerhetskopia av bokmärken",
+  "changeFile": "Byt fil",
+  "dropHint": "eller släpp en Firefox-säkerhetskopia i .jsonlz4- eller .json-format här",
+  "privacy": "Filen stannar i webbläsaren. Länkar och ikoner öppnas aldrig.",
+  "example": "Prova ett exempel",
+  "clear": "Rensa",
+  "download": "Ladda ner HTML",
+  "busy": "Läser bokmärken…",
+  "error": "Välj en säkerhetskopia av Firefox-bokmärken (.jsonlz4 eller .json). Firefox kan importera HTML-filer direkt.",
+  "large": "Använd en säkerhetskopia på högst 20 MiB före och efter dekomprimering, med högst 100 000 poster och 50 mappnivåer.",
+  "empty": "Inga länkar som stöds hittades. Välj en säkerhetskopia med HTTP- eller HTTPS-länkar utan inbäddade inloggningsuppgifter.",
+  "total": "Bokmärken",
+  "skipped": "Överhoppade poster",
+  "preview": "De första 20 bokmärkena visas. HTML-filen innehåller alla länkar som stöds.",
+  "folder": "Mapp",
+  "title": "Titel",
+  "sampleFolder": "Läsning",
+  "sampleChild": "Webbstandarder"
+}

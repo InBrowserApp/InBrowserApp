@@ -2683,6 +2683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fire-calculator",
   },
   {
+    category: "web",
+    name: "Penukar Penanda Halaman Firefox kepada HTML",
+    slug: "firefox-bookmarks-to-html-converter",
+  },
+  {
     category: "math",
     name: "Kalkulator Kord Kayu Api",
     slug: "firewood-cord-calculator",

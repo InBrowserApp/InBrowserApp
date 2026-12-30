@@ -1,0 +1,4 @@
+{
+  "name": "Convertidor de marcadores de Firefox a HTML",
+  "description": "Convierte una copia de marcadores de Firefox JSONLZ4 o JSON a HTML importable. Previsualiza carpetas y enlaces localmente sin sobrescribir tus marcadores actuales."
+}

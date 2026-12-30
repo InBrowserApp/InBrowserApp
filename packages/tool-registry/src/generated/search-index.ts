@@ -70122,6 +70122,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "firefox-bookmarks-to-html-converter",
+    category: "web",
+    icon: "bookmark",
+    tags: [
+      "Firefox bookmarks recovery",
+      "JSONLZ4",
+      "JSON to HTML bookmarks",
+      "Mozilla Places",
+      "mozLz4",
+      "Netscape bookmarks",
+      "browser migration",
+    ],
+    locales: {
+      ar: {
+        name: "محول علامات Firefox إلى HTML",
+        description:
+          "حوّل نسخة احتياطية من علامات Firefox بصيغة JSONLZ4 أو JSON إلى HTML قابل للاستيراد. عاين المجلدات والروابط محليًا دون استبدال علاماتك الحالية.",
+      },
+      de: {
+        name: "Firefox-Lesezeichen in HTML umwandeln",
+        description:
+          "Wandle eine Firefox-Lesezeichen-Sicherung im JSONLZ4- oder JSON-Format in importierbares HTML um. Sieh dir Ordner und Links lokal an, ohne deine aktuellen Lesezeichen zu überschreiben.",
+      },
+      en: {
+        name: "Firefox Bookmarks to HTML Converter",
+        description:
+          "Convert a Firefox JSONLZ4 or JSON bookmark backup to importable HTML. Preview folders and links locally without restoring over your current bookmarks.",
+      },
+      es: {
+        name: "Convertidor de marcadores de Firefox a HTML",
+        description:
+          "Convierte una copia de marcadores de Firefox JSONLZ4 o JSON a HTML importable. Previsualiza carpetas y enlaces localmente sin sobrescribir tus marcadores actuales.",
+      },
+      fr: {
+        name: "Convertisseur de marque-pages Firefox en HTML",
+        description:
+          "Convertissez une sauvegarde de marque-pages Firefox JSONLZ4 ou JSON en HTML importable. Prévisualisez les dossiers et les liens localement sans écraser vos marque-pages actuels.",
+      },
+      he: {
+        name: "ממיר סימניות Firefox ל־HTML",
+        description:
+          "המרת גיבוי סימניות Firefox בפורמט JSONLZ4 או JSON לקובץ HTML שניתן לייבא. אפשר לצפות בתיקיות ובקישורים מקומית בלי להחליף את הסימניות הנוכחיות.",
+      },
+      hi: {
+        name: "Firefox बुकमार्क से HTML कन्वर्टर",
+        description:
+          "Firefox के JSONLZ4 या JSON बुकमार्क बैकअप को आयात योग्य HTML में बदलें। मौजूदा बुकमार्क बदले बिना फ़ोल्डर और लिंक का पूर्वावलोकन अपने डिवाइस पर करें।",
+      },
+      id: {
+        name: "Konverter Markah Firefox ke HTML",
+        description:
+          "Ubah cadangan markah Firefox JSONLZ4 atau JSON menjadi HTML yang dapat diimpor. Pratinjau folder dan tautan secara lokal tanpa menimpa markah saat ini.",
+      },
+      it: {
+        name: "Convertitore di segnalibri Firefox in HTML",
+        description:
+          "Converti una copia dei segnalibri Firefox JSONLZ4 o JSON in HTML importabile. Visualizza cartelle e link in locale senza sovrascrivere i segnalibri attuali.",
+      },
+      ja: {
+        name: "Firefox ブックマーク HTML 変換",
+        description:
+          "Firefox の JSONLZ4 または JSON ブックマークバックアップをインポート可能な HTML に変換します。現在のブックマークを上書きせず、フォルダーとリンクをローカルでプレビューできます。",
+      },
+      ko: {
+        name: "Firefox 북마크 HTML 변환기",
+        description:
+          "Firefox JSONLZ4 또는 JSON 북마크 백업을 가져올 수 있는 HTML로 변환합니다. 현재 북마크를 덮어쓰지 않고 폴더와 링크를 로컬에서 미리 봅니다.",
+      },
+      ms: {
+        name: "Penukar Penanda Halaman Firefox kepada HTML",
+        description:
+          "Tukar sandaran penanda halaman Firefox JSONLZ4 atau JSON kepada HTML yang boleh diimport. Pratonton folder dan pautan secara setempat tanpa menulis ganti penanda halaman semasa.",
+      },
+      nl: {
+        name: "Firefox-bladwijzers naar HTML converteren",
+        description:
+          "Zet een Firefox-bladwijzerback-up in JSONLZ4- of JSON-formaat om naar importeerbare HTML. Bekijk mappen en links lokaal zonder je huidige bladwijzers te overschrijven.",
+      },
+      no: {
+        name: "Konverter Firefox-bokmerker til HTML",
+        description:
+          "Konverter en Firefox-bokmerkekopi i JSONLZ4- eller JSON-format til HTML som kan importeres. Forhåndsvis mapper og lenker lokalt uten å overskrive de nåværende bokmerkene.",
+      },
+      pl: {
+        name: "Konwerter zakładek Firefox do HTML",
+        description:
+          "Przekształć kopię zakładek Firefox w formacie JSONLZ4 lub JSON na plik HTML do importu. Przeglądaj foldery i linki lokalnie bez nadpisywania obecnych zakładek.",
+      },
+      pt: {
+        name: "Conversor de favoritos do Firefox para HTML",
+        description:
+          "Converta um backup de favoritos do Firefox em JSONLZ4 ou JSON para HTML importável. Visualize pastas e links localmente sem sobrescrever seus favoritos atuais.",
+      },
+      ru: {
+        name: "Конвертер закладок Firefox в HTML",
+        description:
+          "Преобразуйте резервную копию закладок Firefox в формате JSONLZ4 или JSON в HTML для импорта. Просматривайте папки и ссылки локально, не перезаписывая текущие закладки.",
+      },
+      sv: {
+        name: "Konvertera Firefox-bokmärken till HTML",
+        description:
+          "Konvertera en Firefox-bokmärkesbackup i JSONLZ4- eller JSON-format till importerbar HTML. Förhandsvisa mappar och länkar lokalt utan att skriva över dina nuvarande bokmärken.",
+      },
+      th: {
+        name: "ตัวแปลงที่คั่นหน้า Firefox เป็น HTML",
+        description:
+          "แปลงข้อมูลสำรองที่คั่นหน้า Firefox แบบ JSONLZ4 หรือ JSON เป็น HTML ที่นำเข้าได้ ดูตัวอย่างโฟลเดอร์และลิงก์ในเครื่องโดยไม่เขียนทับที่คั่นหน้าปัจจุบัน",
+      },
+      tr: {
+        name: "Firefox Yer İmlerini HTML’ye Dönüştürme",
+        description:
+          "Firefox JSONLZ4 veya JSON yer imi yedeğini içe aktarılabilir HTML’ye dönüştürün. Mevcut yer imlerinizin üzerine yazmadan klasörleri ve bağlantıları yerel olarak önizleyin.",
+      },
+      vi: {
+        name: "Chuyển dấu trang Firefox sang HTML",
+        description:
+          "Chuyển bản sao lưu dấu trang Firefox JSONLZ4 hoặc JSON sang HTML có thể nhập. Xem trước thư mục và liên kết ngay trên thiết bị mà không ghi đè dấu trang hiện tại.",
+      },
+      "zh-CN": {
+        name: "Firefox 书签转 HTML 转换器",
+        description:
+          "将 Firefox JSONLZ4 或 JSON 书签备份转换为可导入的 HTML。在本地预览文件夹和链接，无需覆盖现有书签。",
+      },
+      "zh-TW": {
+        name: "Firefox 書籤轉 HTML 轉換器",
+        description:
+          "將 Firefox JSONLZ4 或 JSON 書籤備份轉換為可匯入的 HTML。在本機預覽資料夾和連結，無須覆寫現有書籤。",
+      },
+    },
+  },
+  {
     slug: "firewood-cord-calculator",
     category: "math",
     icon: "layers",

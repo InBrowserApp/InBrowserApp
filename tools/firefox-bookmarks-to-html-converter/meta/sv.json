@@ -1,0 +1,4 @@
+{
+  "name": "Konvertera Firefox-bokmärken till HTML",
+  "description": "Konvertera en Firefox-bokmärkesbackup i JSONLZ4- eller JSON-format till importerbar HTML. Förhandsvisa mappar och länkar lokalt utan att skriva över dina nuvarande bokmärken."
+}

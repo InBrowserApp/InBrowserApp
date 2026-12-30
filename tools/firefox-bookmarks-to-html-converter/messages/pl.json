@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Wybierz kopię zakładek",
+  "changeFile": "Zmień plik",
+  "dropHint": "lub upuść tutaj kopię zapasową Firefox .jsonlz4 albo .json",
+  "privacy": "Plik pozostaje w tej przeglądarce. Linki i ikony nie są otwierane.",
+  "example": "Wypróbuj przykład",
+  "clear": "Wyczyść",
+  "download": "Pobierz HTML",
+  "busy": "Odczytywanie zakładek…",
+  "error": "Wybierz kopię zapasową zakładek Firefox (.jsonlz4 lub .json). Firefox może bezpośrednio importować pliki HTML.",
+  "large": "Użyj kopii o rozmiarze do 20 MiB przed dekompresją i po niej, zawierającej najwyżej 100 000 wpisów i 50 poziomów folderów.",
+  "empty": "Nie znaleziono obsługiwanych linków. Wybierz kopię zawierającą linki HTTP lub HTTPS bez osadzonych danych logowania.",
+  "total": "Zakładki",
+  "skipped": "Pominięte wpisy",
+  "preview": "Widać pierwszych 20 zakładek. Plik HTML zawiera wszystkie obsługiwane linki.",
+  "folder": "Folder",
+  "title": "Tytuł",
+  "sampleFolder": "Czytanie",
+  "sampleChild": "Standardy sieciowe"
+}

@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Escolher backup de favoritos",
+  "changeFile": "Alterar arquivo",
+  "dropHint": "ou solte aqui um backup do Firefox .jsonlz4 ou .json",
+  "privacy": "O arquivo permanece neste navegador. Links e ícones nunca são abertos.",
+  "example": "Experimentar um exemplo",
+  "clear": "Limpar",
+  "download": "Baixar HTML",
+  "busy": "Lendo favoritos…",
+  "error": "Escolha um backup de favoritos do Firefox (.jsonlz4 ou .json). O Firefox pode importar arquivos HTML diretamente.",
+  "large": "Use um backup de até 20 MiB antes e depois da descompactação, com no máximo 100.000 entradas e 50 níveis de pastas.",
+  "empty": "Nenhum link compatível encontrado. Escolha um backup com links HTTP ou HTTPS sem dados de login incorporados.",
+  "total": "Favoritos",
+  "skipped": "Itens ignorados",
+  "preview": "A prévia mostra os primeiros 20 favoritos. O HTML inclui todos os links compatíveis.",
+  "folder": "Pasta",
+  "title": "Título",
+  "sampleFolder": "Leitura",
+  "sampleChild": "Padrões da web"
+}

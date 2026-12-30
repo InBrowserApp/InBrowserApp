@@ -49314,6 +49314,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "firefox-bookmarks-to-html-converter",
+    language: "ar",
+  },
+  {
+    slug: "firefox-bookmarks-to-html-converter",
+    language: "de",
+  },
+  {
+    slug: "firefox-bookmarks-to-html-converter",
+    language: "en",
+  },
+  {
+    slug: "firefox-bookmarks-to-html-converter",
+    language: "es",
+  },
+  {
+    slug: "firefox-bookmarks-to-html-converter",
+    language: "fr",
+  },
+  {
+    slug: "firefox-bookmarks-to-html-converter",
+    language: "he",
+  },
+  {
+    slug: "firefox-bookmarks-to-html-converter",
+    language: "hi",
+  },
+  {
+    slug: "firefox-bookmarks-to-html-converter",
+    language: "id",
+  },
+  {
+    slug: "firefox-bookmarks-to-html-converter",
+    language: "it",
+  },
+  {
+    slug: "firefox-bookmarks-to-html-converter",
+    language: "ja",
+  },
+  {
+    slug: "firefox-bookmarks-to-html-converter",
+    language: "ko",
+  },
+  {
+    slug: "firefox-bookmarks-to-html-converter",
+    language: "ms",
+  },
+  {
+    slug: "firefox-bookmarks-to-html-converter",
+    language: "nl",
+  },
+  {
+    slug: "firefox-bookmarks-to-html-converter",
+    language: "no",
+  },
+  {
+    slug: "firefox-bookmarks-to-html-converter",
+    language: "pl",
+  },
+  {
+    slug: "firefox-bookmarks-to-html-converter",
+    language: "pt",
+  },
+  {
+    slug: "firefox-bookmarks-to-html-converter",
+    language: "ru",
+  },
+  {
+    slug: "firefox-bookmarks-to-html-converter",
+    language: "sv",
+  },
+  {
+    slug: "firefox-bookmarks-to-html-converter",
+    language: "th",
+  },
+  {
+    slug: "firefox-bookmarks-to-html-converter",
+    language: "tr",
+  },
+  {
+    slug: "firefox-bookmarks-to-html-converter",
+    language: "vi",
+  },
+  {
+    slug: "firefox-bookmarks-to-html-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "firefox-bookmarks-to-html-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "firewood-cord-calculator",
     language: "ar",
   },

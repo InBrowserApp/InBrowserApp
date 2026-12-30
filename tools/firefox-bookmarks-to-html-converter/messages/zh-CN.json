@@ -1,0 +1,20 @@
+{
+  "chooseFile": "选择书签备份",
+  "changeFile": "更换文件",
+  "dropHint": "或将 Firefox .jsonlz4 或 .json 备份拖到这里",
+  "privacy": "文件仅在浏览器内处理，不会打开书签网址或加载图标。",
+  "example": "试用示例",
+  "clear": "清空",
+  "download": "下载 HTML",
+  "busy": "正在读取书签…",
+  "error": "请选择 Firefox 书签备份（.jsonlz4 或 .json）。Firefox 可直接导入 HTML 文件。",
+  "large": "备份在解压前后均不能超过 20 MiB，最多包含 100,000 个条目和 50 层文件夹。",
+  "empty": "未找到支持的链接。请选择含有 HTTP 或 HTTPS 链接的备份，链接中不能包含登录信息。",
+  "total": "书签数",
+  "skipped": "已跳过的条目",
+  "preview": "仅显示前 20 个书签。HTML 文件包含所有支持的链接。",
+  "folder": "文件夹",
+  "title": "标题",
+  "sampleFolder": "阅读清单",
+  "sampleChild": "网页标准"
+}

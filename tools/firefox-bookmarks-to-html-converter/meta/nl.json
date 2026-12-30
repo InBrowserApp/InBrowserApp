@@ -1,0 +1,4 @@
+{
+  "name": "Firefox-bladwijzers naar HTML converteren",
+  "description": "Zet een Firefox-bladwijzerback-up in JSONLZ4- of JSON-formaat om naar importeerbare HTML. Bekijk mappen en links lokaal zonder je huidige bladwijzers te overschrijven."
+}

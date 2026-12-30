@@ -1,0 +1,4 @@
+{
+  "name": "Konwerter zakładek Firefox do HTML",
+  "description": "Przekształć kopię zakładek Firefox w formacie JSONLZ4 lub JSON na plik HTML do importu. Przeglądaj foldery i linki lokalnie bez nadpisywania obecnych zakładek."
+}
