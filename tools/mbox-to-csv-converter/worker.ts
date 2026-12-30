@@ -13,9 +13,14 @@ self.onmessage = async ({ data }: MessageEvent<File>) => {
   let reply: Reply
   try {
     // A stored ZIP member can contain valid-looking messages after the first one.
-    const prefix = await data.slice(0, 512).text()
-    if (!/^(?:\r?\n)*From /.test(prefix)) throw new Error("invalid")
-    const entries = await indexMbox(data, { threadHeaders: true })
+    const prefix = new TextDecoder("utf-8", { ignoreBOM: true }).decode(
+      await data.slice(0, 512).arrayBuffer()
+    )
+    const start = /^\uFEFF?(?:\r?\n)*(?=From )/.exec(prefix)
+    if (!start) throw new Error("invalid")
+    const offset = new TextEncoder().encode(start[0]).length
+    const entries = await indexMbox(data.slice(offset), { threadHeaders: true })
+    if (entries[0]!.recordStart !== 0) throw new Error("invalid")
     const parts: BlobPart[] = ["\uFEFFDate,From,To,Subject,Message-ID\r\n"]
     let preview: string[][] = []
     // Encode in batches to avoid a single string as large as the full export.
