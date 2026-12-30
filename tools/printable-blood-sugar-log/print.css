@@ -58,7 +58,7 @@
   border-top: 2px solid var(--border);
 }
 @media screen {
-  .glucose-preview {
+  .glucose-scroll {
     min-width: 0;
     overflow-x: auto;
   }

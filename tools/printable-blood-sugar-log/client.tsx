@@ -55,59 +55,67 @@ export default function BloodSugarLog({
         )}
       </div>
       <div className="glucose-name">{m.name}</div>
-      <table aria-label={m.title}>
-        <colgroup>
-          <col style={{ width: "14%" }} />
-          <col style={{ width: "12%" }} />
-          <col span={4} style={{ width: "13%" }} />
-          <col />
-        </colgroup>
-        <thead>
-          <tr>
-            {[
-              m.date,
-              m.timing,
-              m.breakfast,
-              m.lunch,
-              m.dinner,
-              m.bedtime,
-              m.notes,
-            ].map((label) => (
-              <th key={label} scope="col">
-                {label}
-              </th>
-            ))}
-          </tr>
-        </thead>
-        {days.map((day, i) => (
-          <tbody key={i}>
-            {[m.before, m.after].map((period, j) => (
-              <tr key={period}>
-                {j === 0 && (
-                  <th rowSpan={2} scope="rowgroup">
-                    {day && (
-                      <time dateTime={toISODate(day)}>
-                        {weekday.format(day)}
-                        <span>{short.format(day)}</span>
-                      </time>
-                    )}
-                  </th>
-                )}
-                <th scope="row">{period}</th>
-                <td />
-                <td />
-                <td />
-                {j === 0 && (
-                  <>
-                    <td rowSpan={2} />
-                    <td rowSpan={2} />
-                  </>
-                )}
-              </tr>
-            ))}
-          </tbody>
-        ))}
-      </table>
+      <div
+        className="glucose-scroll"
+        role="region"
+        aria-label={m.title}
+        // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- Allow keyboard scrolling on narrow screens.
+        tabIndex={0}
+      >
+        <table aria-label={m.title}>
+          <colgroup>
+            <col style={{ width: "14%" }} />
+            <col style={{ width: "12%" }} />
+            <col span={4} style={{ width: "13%" }} />
+            <col />
+          </colgroup>
+          <thead>
+            <tr>
+              {[
+                m.date,
+                m.timing,
+                m.breakfast,
+                m.lunch,
+                m.dinner,
+                m.bedtime,
+                m.notes,
+              ].map((label) => (
+                <th key={label} scope="col">
+                  {label}
+                </th>
+              ))}
+            </tr>
+          </thead>
+          {days.map((day, i) => (
+            <tbody key={i}>
+              {[m.before, m.after].map((period, j) => (
+                <tr key={period}>
+                  {j === 0 && (
+                    <th rowSpan={2} scope="rowgroup">
+                      {day && (
+                        <time dateTime={toISODate(day)}>
+                          {weekday.format(day)}
+                          <span>{short.format(day)}</span>
+                        </time>
+                      )}
+                    </th>
+                  )}
+                  <th scope="row">{period}</th>
+                  <td />
+                  <td />
+                  <td />
+                  {j === 0 && (
+                    <>
+                      <td rowSpan={2} />
+                      <td rowSpan={2} />
+                    </>
+                  )}
+                </tr>
+              ))}
+            </tbody>
+          ))}
+        </table>
+      </div>
     </div>
   )
   const ready = date !== undefined
@@ -178,17 +186,7 @@ export default function BloodSugarLog({
           {m.invalid}
         </p>
       )}
-      {sheet && (
-        <div
-          className="glucose-preview"
-          role="region"
-          aria-label={m.title}
-          // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- Allow keyboard scrolling on narrow screens.
-          tabIndex={0}
-        >
-          {sheet}
-        </div>
-      )}
+      {sheet}
       {ready &&
         createPortal(
           <div className="glucose-print" data-size={paper}>
