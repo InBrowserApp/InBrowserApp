@@ -30,6 +30,7 @@ function digits(v: unknown) {
     return String(v)
   return typeof v === "string" && /^\d{1,20}$/.test(v) ? v : ""
 }
+const months = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(" ")
 function utc(raw: string) {
   // Convert the archive's English month and numeric offset to an ISO timestamp.
   const match =
@@ -38,13 +39,11 @@ function utc(raw: string) {
     )
   if (!match) return ""
   const [, month, day, time, hours, minutes, year] = match
-  const n =
-    "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec"
-      .split(" ")
-      .indexOf(month!) + 1
-  const value = Date.parse(
-    `${year}-${String(n).padStart(2, "0")}-${day}T${time}${hours}:${minutes}`
-  )
+  const n = months.indexOf(month!) + 1
+  const local = `${year}-${String(n).padStart(2, "0")}-${day}T${time}`
+  // Date.parse normalizes impossible days and 24:00 into the following day.
+  if (new Date(local + "Z").getUTCDate() !== Number(day)) return ""
+  const value = Date.parse(`${local}${hours}:${minutes}`)
   return Number.isFinite(value) ? new Date(value).toISOString() : ""
 }
 function entries(list: unknown, key: string) {
@@ -56,17 +55,36 @@ function entries(list: unknown, key: string) {
     : ""
 }
 
-export async function convert(files: File[]): Promise<Result> {
+const mib = 1024 * 1024
+export async function convert(
+  files: File[],
+  maxOutputBytes = 128 * mib
+): Promise<Result> {
   if (
     !files.length ||
     files.some((f) => !/^tweets?(?:-part\d+)?\.js$/i.test(f.name))
   )
     return { error: "error" }
-  if (files.reduce((n, f) => n + f.size, 0) > 128 * 1024 * 1024)
+  if (files.reduce((n, f) => n + f.size, 0) > 128 * mib)
     return { error: "large" }
-  const rows: string[][] = []
-  let skipped = 0
-  let remaining = 32 * 1024 * 1024
+  const first = new Blob(["\uFEFF", header.join(","), "\r\n"])
+  const chunks = [first]
+  const preview: string[][] = []
+  const batch: string[][] = []
+  let total = 0,
+    skipped = 0,
+    batchLength = 0,
+    output = first.size
+  function flush() {
+    const data = csvPreview(batch)
+    for (const row of data.preview.slice(0, 10 - preview.length))
+      preview.push(row.slice(0, 4).map(previewCell))
+    const chunk = new Blob([data.csv, "\r\n"])
+    chunks.push(chunk)
+    output += chunk.size
+    batch.length = 0
+    batchLength = 0
+  }
   for (const file of files) {
     const raw = new TextDecoder("utf-8", { fatal: true })
       .decode(await file.arrayBuffer())
@@ -77,9 +95,9 @@ export async function convert(files: File[]): Promise<Result> {
     if (exceedsJsonLimits(json, 3_000_000)) return { error: "large" }
     const items = JSON.parse(json)
     if (!Array.isArray(items)) return { error: "error" }
-    if (rows.length + skipped + items.length > 100000) return { error: "large" }
+    if (total + skipped + items.length > 100000) return { error: "large" }
     for (const item of items) {
-      const post = item?.tweet
+      const post = item?.tweet ?? item
       const id = digits(post?.id_str) || digits(post?.id)
       if (!id || typeof post.full_text !== "string") {
         skipped++
@@ -101,19 +119,24 @@ export async function convert(files: File[]): Promise<Result> {
         entries(post.entities?.urls, "expanded_url"),
         created,
       ]
-      for (const cell of row) remaining -= cell.length + 3
-      if (remaining < 0) return { error: "large" }
-      rows.push(row.map(guardCsvDelimiters))
+      const length = row.reduce((size, cell) => size + cell.length, 0)
+      if (length > mib) return { error: "large" }
+      batch.push(row.map(guardCsvDelimiters))
+      batchLength += length
+      total++
+      if (batch.length === 500 || batchLength >= mib) {
+        flush()
+        if (output > maxOutputBytes) return { error: "large" }
+      }
     }
   }
-  if (!rows.length) return { error: "empty", skipped }
-  const data = csvPreview(rows)
+  if (!total) return { error: "empty", skipped }
+  if (batch.length) flush()
+  if (output > maxOutputBytes) return { error: "large" }
   return {
-    total: rows.length,
+    total,
     skipped,
-    preview: data.preview.map((row) => row.slice(0, 4).map(previewCell)),
-    file: new Blob(["\uFEFF", header.join(","), "\r\n", data.csv, "\r\n"], {
-      type: "text/csv;charset=utf-8",
-    }),
+    preview,
+    file: new Blob(chunks, { type: "text/csv;charset=utf-8" }),
   }
 }

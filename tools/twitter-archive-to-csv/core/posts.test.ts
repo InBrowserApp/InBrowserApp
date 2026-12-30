@@ -1,3 +1,4 @@
+// @vitest-environment node
 import { expect, it } from "vitest"
 import { readCsvRows } from "@workspace/record-csv"
 import { convert } from "./posts"
@@ -118,11 +119,48 @@ it("bounds file size, nesting, output and combined record count", async () => {
     [huge],
     [deep],
     [archive(Array(100000).fill(null)), archive([null])],
-    [
-      archive([
-        { tweet: { id: "1", full_text: "X".repeat(32 * 1024 * 1024) } },
-      ]),
-    ],
+    [archive([{ tweet: { id: "1", full_text: "X".repeat(1024 * 1024) } }])],
   ])
     expect(await convert(files)).toEqual({ error: "large" })
+})
+
+it("reads flat legacy posts and rejects impossible dates without losing the original", async () => {
+  const dates = [
+    "Wed Mar 01 24:00:00 +0000 2023",
+    "Wed Feb 29 12:00:00 +0000 2023",
+    "Thu Feb 29 12:00:00 +2500 2024",
+    "Thu Feb 29 23:15:00 -0130 2024",
+  ]
+  const result = await convert([
+    archive(
+      dates.map((created_at, i) => ({
+        created_at,
+        id_str: String(i + 1),
+        full_text: "flat",
+      }))
+    ),
+  ])
+  if (!("file" in result)) throw Error()
+  const rows = readCsvRows(await result.file.text(), [","]).slice(1)
+  expect(rows.map((r) => r[0])).toEqual([
+    "",
+    "",
+    "",
+    "2024-03-01T00:45:00.000Z",
+  ])
+  expect(rows.map((r) => r.at(-1))).toEqual(dates)
+})
+it("limits encoded CSV size and includes every row across batch boundaries", async () => {
+  const post = { id: 1, full_text: "☕" }
+  const batch = archive(Array(500).fill(post))
+  const result = await convert([batch])
+  if (!("file" in result)) throw Error()
+  expect(result.preview).toHaveLength(10)
+  expect(readCsvRows(await result.file.text(), [","])).toHaveLength(501)
+  expect(await convert([batch], result.file.size - 1)).toEqual({
+    error: "large",
+  })
+  expect(await convert([batch, archive([post])], result.file.size)).toEqual({
+    error: "large",
+  })
 })
