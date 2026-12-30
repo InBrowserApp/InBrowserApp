@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de pago global",
+  "description": "Calcula el pago global final de un préstamo a tasa fija. Consulta la cuota mensual, el capital pendiente y el interés total cuando el préstamo vence anticipadamente."
+}

@@ -543,6 +543,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "balance-transfer-calculator",
   },
   {
+    category: "finance",
+    name: "Calcolo della maxi rata finale",
+    slug: "balloon-payment-calculator",
+  },
+  {
     category: "math",
     name: "Calcolo della distanza tra le barre della ringhiera",
     slug: "baluster-spacing-calculator",

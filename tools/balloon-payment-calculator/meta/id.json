@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Pembayaran Balon",
+  "description": "Hitung angsuran terakhir yang lebih besar pada pinjaman berbunga tetap. Lihat angsuran bulanan, sisa pokok, dan total bunga saat pinjaman jatuh tempo sebelum masa amortisasi berakhir."
+}

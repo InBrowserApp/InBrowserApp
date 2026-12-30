@@ -543,6 +543,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "balance-transfer-calculator",
   },
   {
+    category: "finance",
+    name: "Slottermijn lening berekenen",
+    slug: "balloon-payment-calculator",
+  },
+  {
     category: "math",
     name: "Afstand tussen spijlen berekenen",
     slug: "baluster-spacing-calculator",

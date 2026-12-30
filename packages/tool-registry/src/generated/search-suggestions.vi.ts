@@ -543,6 +543,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "balance-transfer-calculator",
   },
   {
+    category: "finance",
+    name: "Máy tính khoản thanh toán cuối lớn",
+    slug: "balloon-payment-calculator",
+  },
+  {
     category: "math",
     name: "Máy tính khoảng cách song lan can",
     slug: "baluster-spacing-calculator",

@@ -543,6 +543,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "balance-transfer-calculator",
   },
   {
+    category: "finance",
+    name: "बलून पेमेंट कैलकुलेटर",
+    slug: "balloon-payment-calculator",
+  },
+  {
     category: "math",
     name: "रेलिंग की छड़ों के बीच की दूरी का कैलकुलेटर",
     slug: "baluster-spacing-calculator",
