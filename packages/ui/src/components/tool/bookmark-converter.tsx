@@ -1,15 +1,11 @@
 import { useRef, useState } from "react"
-import { FileDropPicker } from "./file-drop-picker"
+import { FileDropPicker, type FileDropPickerLabels } from "./file-drop-picker"
 import { Button } from "../ui/button"
 import { Download, Eraser } from "../../icons"
 import { downloadBlob } from "../../lib/download-blob"
 import { useWorkerTask } from "../../lib/use-worker-task"
 import type { Result } from "../../lib/bookmark-html"
-export type BookmarkMessages = {
-  chooseFile: string
-  changeFile: string
-  dropHint: string
-  privacy: string
+export type BookmarkMessages = Required<FileDropPickerLabels> & {
   example: string
   clear: string
   download: string
@@ -116,6 +112,9 @@ export function BookmarkConverter({
           </div>
           {data && (
             <>
+              {data.total > data.preview.length && (
+                <p className="text-sm text-muted-foreground">{m.preview}</p>
+              )}
               <div
                 // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- Allow keyboard scrolling through the preview.
                 tabIndex={0}
@@ -164,9 +163,6 @@ export function BookmarkConverter({
                   </tbody>
                 </table>
               </div>
-              {data.total > data.preview.length && (
-                <p className="text-sm text-muted-foreground">{m.preview}</p>
-              )}
             </>
           )}
         </section>

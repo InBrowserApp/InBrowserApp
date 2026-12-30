@@ -25,7 +25,12 @@ it("keeps order, dates and duplicates while skipping non-web entries", async () 
         },
         { ...folder, root: "tagsFolder" },
         { type: "text/x-moz-place-container", title: "Empty" },
-        { typeCode: 1, uri: "https://example.org" },
+        {
+          typeCode: 1,
+          uri: "https://example.org",
+          dateAdded: "bad",
+          lastModified: 1700000000000000,
+        },
         { typeCode: 3 },
       ],
     })
@@ -42,6 +47,9 @@ it("keeps order, dates and duplicates while skipping non-web entries", async () 
   expect(html).toContain('ADD_DATE="1700000000" LAST_MODIFIED="1700000080">猫')
   expect(html).toContain("猫 &amp; &lt;x&gt;")
   expect(html).toContain("<H3>Empty</H3>\n<DL><p>\n</DL><p>")
+  expect(html).toContain(
+    '<A HREF="https://example.org/" LAST_MODIFIED="1700000000">'
+  )
   expect(html).not.toContain("place:")
 })
 it("recognizes a raw Mozilla LZ4 block and rejects session data", async () => {
