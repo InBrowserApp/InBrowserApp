@@ -78662,6 +78662,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "linear-thermal-expansion-calculator",
+    language: "ar",
+  },
+  {
+    slug: "linear-thermal-expansion-calculator",
+    language: "de",
+  },
+  {
+    slug: "linear-thermal-expansion-calculator",
+    language: "en",
+  },
+  {
+    slug: "linear-thermal-expansion-calculator",
+    language: "es",
+  },
+  {
+    slug: "linear-thermal-expansion-calculator",
+    language: "fr",
+  },
+  {
+    slug: "linear-thermal-expansion-calculator",
+    language: "he",
+  },
+  {
+    slug: "linear-thermal-expansion-calculator",
+    language: "hi",
+  },
+  {
+    slug: "linear-thermal-expansion-calculator",
+    language: "id",
+  },
+  {
+    slug: "linear-thermal-expansion-calculator",
+    language: "it",
+  },
+  {
+    slug: "linear-thermal-expansion-calculator",
+    language: "ja",
+  },
+  {
+    slug: "linear-thermal-expansion-calculator",
+    language: "ko",
+  },
+  {
+    slug: "linear-thermal-expansion-calculator",
+    language: "ms",
+  },
+  {
+    slug: "linear-thermal-expansion-calculator",
+    language: "nl",
+  },
+  {
+    slug: "linear-thermal-expansion-calculator",
+    language: "no",
+  },
+  {
+    slug: "linear-thermal-expansion-calculator",
+    language: "pl",
+  },
+  {
+    slug: "linear-thermal-expansion-calculator",
+    language: "pt",
+  },
+  {
+    slug: "linear-thermal-expansion-calculator",
+    language: "ru",
+  },
+  {
+    slug: "linear-thermal-expansion-calculator",
+    language: "sv",
+  },
+  {
+    slug: "linear-thermal-expansion-calculator",
+    language: "th",
+  },
+  {
+    slug: "linear-thermal-expansion-calculator",
+    language: "tr",
+  },
+  {
+    slug: "linear-thermal-expansion-calculator",
+    language: "vi",
+  },
+  {
+    slug: "linear-thermal-expansion-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "linear-thermal-expansion-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "lined-paper-generator",
     language: "ar",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore di dilatazione termica lineare",
+  "description": "Stima quanto si dilata o contrae una rotaia, un tubo o una barra con la temperatura. Ottieni la variazione in mm e pollici e la lunghezza finale per il materiale."
+}

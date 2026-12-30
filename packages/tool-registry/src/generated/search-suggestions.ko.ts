@@ -4278,6 +4278,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "linear-system-solver",
   },
   {
+    category: "science",
+    name: "선열팽창 계산기",
+    slug: "linear-thermal-expansion-calculator",
+  },
+  {
     category: "pdf",
     name: "줄노트 만들기",
     slug: "lined-paper-generator",

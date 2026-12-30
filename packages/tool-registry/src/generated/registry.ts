@@ -115231,6 +115231,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "linear-thermal-expansion-calculator",
+    category: "science",
+    icon: "thermometer",
+    tags: [
+      "linear thermal expansion",
+      "thermal contraction",
+      "coefficient of thermal expansion",
+      "CTE",
+      "length change",
+      "pipe expansion",
+      "steel",
+      "temperature difference",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة التمدد الحراري الخطي",
+        description:
+          "قدّر مقدار التمدد أو الانكماش في سكة حديدية أو أنبوب أو قضيب عند تغيّر درجة الحرارة. اعرف التغيّر في الطول بالملليمتر والبوصة والطول النهائي حسب المادة.",
+      },
+      de: {
+        name: "Lineare Wärmeausdehnung berechnen",
+        description:
+          "Schätze Ausdehnung oder Schrumpfung von Schienen, Rohren und Stäben und erhalte Längenänderung und Endlänge.",
+      },
+      en: {
+        name: "Linear Thermal Expansion Calculator",
+        description:
+          "Estimate how much a rail, pipe or rod expands or contracts with temperature. Get the change in mm and inches and the final length for your material.",
+      },
+      es: {
+        name: "Calculadora de dilatación térmica lineal",
+        description:
+          "Estima cuánto se dilata o contrae un raíl, tubo o varilla con la temperatura. Obtén el cambio en mm y pulgadas y la longitud final para tu material.",
+      },
+      fr: {
+        name: "Calculateur de dilatation thermique linéaire",
+        description:
+          "Estimez la dilatation ou la contraction d’un rail, tuyau ou barre avec la température. Obtenez la variation en mm et pouces et la longueur finale selon le matériau.",
+      },
+      he: {
+        name: "מחשבון התפשטות תרמית ליניארית",
+        description:
+          "העריכו בכמה תתארך או תתקצר מסילת רכבת, צינור או מוט בעקבות שינוי בטמפרטורה. קבלו את השינוי במילימטרים ובאינצ׳ים ואת האורך הסופי לפי החומר.",
+      },
+      hi: {
+        name: "रैखिक तापीय प्रसार कैलकुलेटर",
+        description:
+          "तापमान बदलने पर रेल की पटरी, पाइप या छड़ कितनी फैलती या सिकुड़ती है, इसका अनुमान लगाएँ। सामग्री के अनुसार लंबाई में बदलाव मिलीमीटर और इंच में देखें और अंतिम लंबाई जानें।",
+      },
+      id: {
+        name: "Kalkulator Pemuaian Panjang",
+        description:
+          "Perkirakan seberapa besar rel, pipa, atau batang memuai atau menyusut saat suhu berubah. Lihat perubahan panjang dalam mm dan inci serta panjang akhir sesuai bahan.",
+      },
+      it: {
+        name: "Calcolatore di dilatazione termica lineare",
+        description:
+          "Stima quanto si dilata o contrae una rotaia, un tubo o una barra con la temperatura. Ottieni la variazione in mm e pollici e la lunghezza finale per il materiale.",
+      },
+      ja: {
+        name: "線膨張計算機",
+        description:
+          "レール、管、棒が温度によってどれだけ伸縮するかを推定。材料の長さの変化をmmとインチで、最終長さとともに確認できます。",
+      },
+      ko: {
+        name: "선열팽창 계산기",
+        description:
+          "레일, 파이프 또는 막대가 온도에 따라 얼마나 팽창하거나 수축하는지 추정합니다. 재료의 길이 변화를 mm와 인치로, 최종 길이와 함께 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Pengembangan Terma Linear",
+        description:
+          "Anggarkan pengembangan atau pengecutan rel, paip atau rod apabila suhu berubah. Lihat perubahan panjang dalam mm dan inci serta panjang akhir mengikut bahan.",
+      },
+      nl: {
+        name: "Lineaire thermische uitzetting berekenen",
+        description:
+          "Schat uitzetting of krimp van rails, buizen en staven en krijg de lengteverandering en eindlengte.",
+      },
+      no: {
+        name: "Kalkulator for lineær varmeutvidelse",
+        description:
+          "Anslå utvidelse eller sammentrekning av skinne, rør eller stang og få lengdeendring og sluttlengde.",
+      },
+      pl: {
+        name: "Kalkulator liniowej rozszerzalności cieplnej",
+        description:
+          "Oszacuj rozszerzenie lub skurcz szyny, rury albo pręta i poznaj zmianę długości oraz długość końcową.",
+      },
+      pt: {
+        name: "Calculadora de dilatação térmica linear",
+        description:
+          "Estime quanto um trilho, tubo ou barra se dilata ou contrai com a temperatura. Veja a variação em mm e polegadas e o comprimento final do material.",
+      },
+      ru: {
+        name: "Калькулятор линейного теплового расширения",
+        description:
+          "Оцените расширение или сжатие рельса, трубы или стержня и получите изменение и конечную длину.",
+      },
+      sv: {
+        name: "Kalkylator för linjär värmeutvidgning",
+        description:
+          "Uppskatta utvidgning eller krympning av räls, rör eller stång och få längdändring och slutlängd.",
+      },
+      th: {
+        name: "เครื่องคำนวณการขยายตัวเชิงเส้นจากความร้อน",
+        description:
+          "ประมาณการขยายหรือหดตัวของราง ท่อ หรือแท่งตามอุณหภูมิ ดูความยาวที่เปลี่ยนเป็นมิลลิเมตรและนิ้ว พร้อมความยาวสุดท้ายของวัสดุ",
+      },
+      tr: {
+        name: "Doğrusal Isıl Genleşme Hesaplayıcı",
+        description:
+          "Bir rayın, borunun veya çubuğun sıcaklıkla ne kadar genleştiğini ya da büzüldüğünü tahmin edin. Malzemeniz için mm ve inç cinsinden değişimi ve son uzunluğu görün.",
+      },
+      vi: {
+        name: "Máy tính giãn nở dài vì nhiệt",
+        description:
+          "Ước tính độ giãn hoặc co của đường ray, ống hay thanh khi nhiệt độ thay đổi. Xem độ thay đổi theo mm và inch cùng chiều dài cuối của vật liệu.",
+      },
+      "zh-CN": {
+        name: "线性热膨胀计算器",
+        description:
+          "估算钢轨、管道或杆件随温度膨胀或收缩的程度，查看所选材料的长度变化（毫米和英寸）及最终长度。",
+      },
+      "zh-TW": {
+        name: "線性熱膨脹計算機",
+        description:
+          "估算鋼軌、管道或桿件隨溫度膨脹或收縮的程度，查看所選材料的長度變化（毫米和英吋）及最終長度。",
+      },
+    },
+    relatedGroups: ["unit-conversion"],
+    relatedTools: [
+      "specific-heat-calculator",
+      "metal-weight-calculator",
+      "unit-converter",
+      "hookes-law-calculator",
+    ],
+  },
+  {
     slug: "lined-paper-generator",
     category: "pdf",
     secondaryCategories: ["document"],
@@ -342431,6 +342570,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "quadratic-equation-solver",
       "fraction-calculator",
       "equation-editor",
+    ],
+  },
+  "linear-thermal-expansion-calculator": {
+    slug: "linear-thermal-expansion-calculator",
+    category: "science",
+    icon: "thermometer",
+    tags: [
+      "linear thermal expansion",
+      "thermal contraction",
+      "coefficient of thermal expansion",
+      "CTE",
+      "length change",
+      "pipe expansion",
+      "steel",
+      "temperature difference",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة التمدد الحراري الخطي",
+        description:
+          "قدّر مقدار التمدد أو الانكماش في سكة حديدية أو أنبوب أو قضيب عند تغيّر درجة الحرارة. اعرف التغيّر في الطول بالملليمتر والبوصة والطول النهائي حسب المادة.",
+      },
+      de: {
+        name: "Lineare Wärmeausdehnung berechnen",
+        description:
+          "Schätze Ausdehnung oder Schrumpfung von Schienen, Rohren und Stäben und erhalte Längenänderung und Endlänge.",
+      },
+      en: {
+        name: "Linear Thermal Expansion Calculator",
+        description:
+          "Estimate how much a rail, pipe or rod expands or contracts with temperature. Get the change in mm and inches and the final length for your material.",
+      },
+      es: {
+        name: "Calculadora de dilatación térmica lineal",
+        description:
+          "Estima cuánto se dilata o contrae un raíl, tubo o varilla con la temperatura. Obtén el cambio en mm y pulgadas y la longitud final para tu material.",
+      },
+      fr: {
+        name: "Calculateur de dilatation thermique linéaire",
+        description:
+          "Estimez la dilatation ou la contraction d’un rail, tuyau ou barre avec la température. Obtenez la variation en mm et pouces et la longueur finale selon le matériau.",
+      },
+      he: {
+        name: "מחשבון התפשטות תרמית ליניארית",
+        description:
+          "העריכו בכמה תתארך או תתקצר מסילת רכבת, צינור או מוט בעקבות שינוי בטמפרטורה. קבלו את השינוי במילימטרים ובאינצ׳ים ואת האורך הסופי לפי החומר.",
+      },
+      hi: {
+        name: "रैखिक तापीय प्रसार कैलकुलेटर",
+        description:
+          "तापमान बदलने पर रेल की पटरी, पाइप या छड़ कितनी फैलती या सिकुड़ती है, इसका अनुमान लगाएँ। सामग्री के अनुसार लंबाई में बदलाव मिलीमीटर और इंच में देखें और अंतिम लंबाई जानें।",
+      },
+      id: {
+        name: "Kalkulator Pemuaian Panjang",
+        description:
+          "Perkirakan seberapa besar rel, pipa, atau batang memuai atau menyusut saat suhu berubah. Lihat perubahan panjang dalam mm dan inci serta panjang akhir sesuai bahan.",
+      },
+      it: {
+        name: "Calcolatore di dilatazione termica lineare",
+        description:
+          "Stima quanto si dilata o contrae una rotaia, un tubo o una barra con la temperatura. Ottieni la variazione in mm e pollici e la lunghezza finale per il materiale.",
+      },
+      ja: {
+        name: "線膨張計算機",
+        description:
+          "レール、管、棒が温度によってどれだけ伸縮するかを推定。材料の長さの変化をmmとインチで、最終長さとともに確認できます。",
+      },
+      ko: {
+        name: "선열팽창 계산기",
+        description:
+          "레일, 파이프 또는 막대가 온도에 따라 얼마나 팽창하거나 수축하는지 추정합니다. 재료의 길이 변화를 mm와 인치로, 최종 길이와 함께 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Pengembangan Terma Linear",
+        description:
+          "Anggarkan pengembangan atau pengecutan rel, paip atau rod apabila suhu berubah. Lihat perubahan panjang dalam mm dan inci serta panjang akhir mengikut bahan.",
+      },
+      nl: {
+        name: "Lineaire thermische uitzetting berekenen",
+        description:
+          "Schat uitzetting of krimp van rails, buizen en staven en krijg de lengteverandering en eindlengte.",
+      },
+      no: {
+        name: "Kalkulator for lineær varmeutvidelse",
+        description:
+          "Anslå utvidelse eller sammentrekning av skinne, rør eller stang og få lengdeendring og sluttlengde.",
+      },
+      pl: {
+        name: "Kalkulator liniowej rozszerzalności cieplnej",
+        description:
+          "Oszacuj rozszerzenie lub skurcz szyny, rury albo pręta i poznaj zmianę długości oraz długość końcową.",
+      },
+      pt: {
+        name: "Calculadora de dilatação térmica linear",
+        description:
+          "Estime quanto um trilho, tubo ou barra se dilata ou contrai com a temperatura. Veja a variação em mm e polegadas e o comprimento final do material.",
+      },
+      ru: {
+        name: "Калькулятор линейного теплового расширения",
+        description:
+          "Оцените расширение или сжатие рельса, трубы или стержня и получите изменение и конечную длину.",
+      },
+      sv: {
+        name: "Kalkylator för linjär värmeutvidgning",
+        description:
+          "Uppskatta utvidgning eller krympning av räls, rör eller stång och få längdändring och slutlängd.",
+      },
+      th: {
+        name: "เครื่องคำนวณการขยายตัวเชิงเส้นจากความร้อน",
+        description:
+          "ประมาณการขยายหรือหดตัวของราง ท่อ หรือแท่งตามอุณหภูมิ ดูความยาวที่เปลี่ยนเป็นมิลลิเมตรและนิ้ว พร้อมความยาวสุดท้ายของวัสดุ",
+      },
+      tr: {
+        name: "Doğrusal Isıl Genleşme Hesaplayıcı",
+        description:
+          "Bir rayın, borunun veya çubuğun sıcaklıkla ne kadar genleştiğini ya da büzüldüğünü tahmin edin. Malzemeniz için mm ve inç cinsinden değişimi ve son uzunluğu görün.",
+      },
+      vi: {
+        name: "Máy tính giãn nở dài vì nhiệt",
+        description:
+          "Ước tính độ giãn hoặc co của đường ray, ống hay thanh khi nhiệt độ thay đổi. Xem độ thay đổi theo mm và inch cùng chiều dài cuối của vật liệu.",
+      },
+      "zh-CN": {
+        name: "线性热膨胀计算器",
+        description:
+          "估算钢轨、管道或杆件随温度膨胀或收缩的程度，查看所选材料的长度变化（毫米和英寸）及最终长度。",
+      },
+      "zh-TW": {
+        name: "線性熱膨脹計算機",
+        description:
+          "估算鋼軌、管道或桿件隨溫度膨脹或收縮的程度，查看所選材料的長度變化（毫米和英吋）及最終長度。",
+      },
+    },
+    relatedGroups: ["unit-conversion"],
+    relatedTools: [
+      "specific-heat-calculator",
+      "metal-weight-calculator",
+      "unit-converter",
+      "hookes-law-calculator",
     ],
   },
   "lined-paper-generator": {

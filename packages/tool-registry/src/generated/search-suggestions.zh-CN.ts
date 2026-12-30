@@ -4278,6 +4278,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "linear-system-solver",
   },
   {
+    category: "science",
+    name: "线性热膨胀计算器",
+    slug: "linear-thermal-expansion-calculator",
+  },
+  {
     category: "pdf",
     name: "横线纸生成器",
     slug: "lined-paper-generator",

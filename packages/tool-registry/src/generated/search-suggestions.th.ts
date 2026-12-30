@@ -4278,6 +4278,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "linear-system-solver",
   },
   {
+    category: "science",
+    name: "เครื่องคำนวณการขยายตัวเชิงเส้นจากความร้อน",
+    slug: "linear-thermal-expansion-calculator",
+  },
+  {
     category: "pdf",
     name: "เครื่องสร้างกระดาษมีเส้นบรรทัด",
     slug: "lined-paper-generator",
