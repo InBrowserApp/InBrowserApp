@@ -31,6 +31,7 @@ export default function InterestOnlyLoanCalculator({
   const empty = !Object.values(input).some((s) => s.trim())
   function field(k: keyof typeof blank) {
     const problem = errors[k]
+    const isPeriod = k === "months" || k === "only"
     return (
       <div className="grid min-w-0 gap-1.5">
         <div className="flex flex-wrap items-center justify-between gap-2">
@@ -57,14 +58,11 @@ export default function InterestOnlyLoanCalculator({
           dir="ltr"
           className="h-11 tabular-nums md:text-base"
           value={input[k]}
-          inputMode={k === "months" || k === "only" ? "numeric" : "decimal"}
+          inputMode={isPeriod ? "numeric" : "decimal"}
           autoComplete="off"
           aria-invalid={!!problem}
           aria-describedby={
-            [
-              (k === "months" || k === "only") && id + "hint",
-              problem && id + k + "error",
-            ]
+            [isPeriod && id + "hint", problem && id + k + "error"]
               .filter(Boolean)
               .join(" ") || undefined
           }
