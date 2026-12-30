@@ -1172,6 +1172,7 @@
     "@tool/print-size-calculator": "workspace:*",
     "@tool/printable-3d-shape-nets": "workspace:*",
     "@tool/printable-blood-pressure-log": "workspace:*",
+    "@tool/printable-blood-sugar-log": "workspace:*",
     "@tool/printable-checklist-maker": "workspace:*",
     "@tool/printable-circle-templates": "workspace:*",
     "@tool/printable-flashcard-maker": "workspace:*",

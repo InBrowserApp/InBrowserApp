@@ -1,0 +1,110 @@
+.glucose-print {
+  display: none;
+}
+.glucose-sheet {
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.glucose-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.25em 1em;
+}
+.glucose-head h2 {
+  font-size: 1.45em;
+  font-weight: 600;
+}
+.glucose-name {
+  display: flex;
+  align-items: end;
+  gap: 0.75em;
+  margin: 0.75em 0;
+}
+.glucose-name::after {
+  content: "";
+  border-bottom: 1px solid currentColor;
+  flex: 1;
+  max-width: 24em;
+}
+.glucose-sheet table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  text-align: center;
+  line-height: 1.2;
+  margin-top: 0.75em;
+}
+.glucose-sheet :is(th, td) {
+  border: 1px solid var(--border);
+  padding: 0.3em 0.12em;
+}
+.glucose-sheet th {
+  font-weight: 500;
+}
+.glucose-sheet thead {
+  background: var(--muted);
+}
+.glucose-sheet thead th {
+  padding-block: 0.65em;
+}
+.glucose-sheet span {
+  display: block;
+  font-weight: 400;
+  margin-top: 0.2em;
+}
+.glucose-sheet tbody + tbody {
+  border-top: 2px solid var(--border);
+}
+@media screen {
+  .glucose-preview {
+    min-width: 0;
+    overflow-x: auto;
+  }
+  .glucose-sheet {
+    font-size: 14px;
+  }
+  .glucose-sheet table {
+    min-width: 680px;
+  }
+  .glucose-sheet tbody tr {
+    height: 46px;
+  }
+}
+@media print {
+  @page glucose-a4 {
+    size: A4 portrait;
+    margin: 10mm;
+  }
+  @page glucose-letter {
+    size: letter portrait;
+    margin: 10mm;
+  }
+  body:has(> .glucose-print) {
+    display: block !important;
+    margin: 0 !important;
+    background: white !important;
+  }
+  body:has(> .glucose-print) > :not(.glucose-print) {
+    display: none !important;
+  }
+  .glucose-print {
+    display: block;
+    page: glucose-a4;
+    color: #111;
+    background: white;
+    --border: #777;
+    --muted: white;
+    font-size: 10pt;
+  }
+  .glucose-print[data-size="Letter"] {
+    page: glucose-letter;
+  }
+  .glucose-sheet tbody tr {
+    height: 16mm;
+  }
+  .glucose-print[data-size="Letter"] tbody tr {
+    height: 15mm;
+  }
+}
