@@ -1,0 +1,14 @@
+{
+  "paper": "Ukuran kertas",
+  "letter": "US Letter",
+  "print": "Cetak atau simpan PDF",
+  "title": "Catatan pengeluaran",
+  "period": "Periode atau proyek",
+  "currency": "Mata uang",
+  "date": "Tanggal",
+  "item": "Barang atau toko",
+  "category": "Kategori",
+  "method": "Metode pembayaran",
+  "amount": "Jumlah",
+  "total": "Total halaman"
+}

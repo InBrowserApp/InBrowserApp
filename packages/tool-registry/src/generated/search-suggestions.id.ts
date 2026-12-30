@@ -5874,6 +5874,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Tabel Catatan Pengeluaran Siap Cetak",
+    slug: "printable-expense-tracker",
+  },
+  {
+    category: "document",
     name: "Pembuat Kartu Belajar Siap Cetak",
     slug: "printable-flashcard-maker",
   },

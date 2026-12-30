@@ -1,0 +1,14 @@
+{
+  "paper": "纸张大小",
+  "letter": "美式信纸",
+  "print": "打印或保存为 PDF",
+  "title": "支出记录表",
+  "period": "日期范围或项目",
+  "currency": "币种",
+  "date": "日期",
+  "item": "商品或商家",
+  "category": "类别",
+  "method": "付款方式",
+  "amount": "金额",
+  "total": "本页合计"
+}

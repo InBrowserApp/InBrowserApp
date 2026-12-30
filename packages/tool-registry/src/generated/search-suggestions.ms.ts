@@ -5874,6 +5874,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Jadual Rekod Perbelanjaan untuk Dicetak",
+    slug: "printable-expense-tracker",
+  },
+  {
+    category: "document",
     name: "Penjana Kad Imbas Boleh Cetak",
     slug: "printable-flashcard-maker",
   },

@@ -5874,6 +5874,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Tabela wydatków do wydruku",
+    slug: "printable-expense-tracker",
+  },
+  {
+    category: "document",
     name: "Generator fiszek do druku",
     slug: "printable-flashcard-maker",
   },

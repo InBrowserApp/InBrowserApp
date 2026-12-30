@@ -5874,6 +5874,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Utgiftslista att skriva ut",
+    slug: "printable-expense-tracker",
+  },
+  {
+    category: "document",
     name: "Skapa utskrivbara flashkort",
     slug: "printable-flashcard-maker",
   },

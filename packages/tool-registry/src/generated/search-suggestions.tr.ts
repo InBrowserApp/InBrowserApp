@@ -5874,6 +5874,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Yazdırılabilir Gider Takip Tablosu",
+    slug: "printable-expense-tracker",
+  },
+  {
+    category: "document",
     name: "Yazdırılabilir Çalışma Kartı Oluşturucu",
     slug: "printable-flashcard-maker",
   },

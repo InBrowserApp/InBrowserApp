@@ -1,0 +1,14 @@
+{
+  "paper": "Tamaño de papel",
+  "letter": "Carta (EE. UU.)",
+  "print": "Imprimir o guardar en PDF",
+  "title": "Registro de gastos",
+  "period": "Periodo o proyecto",
+  "currency": "Moneda",
+  "date": "Fecha",
+  "item": "Artículo o comercio",
+  "category": "Categoría",
+  "method": "Forma de pago",
+  "amount": "Importe",
+  "total": "Total de la página"
+}

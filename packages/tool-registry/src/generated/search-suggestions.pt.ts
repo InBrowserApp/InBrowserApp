@@ -5874,6 +5874,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Planilha de controle de gastos para imprimir",
+    slug: "printable-expense-tracker",
+  },
+  {
+    category: "document",
     name: "Criador de flashcards para imprimir",
     slug: "printable-flashcard-maker",
   },

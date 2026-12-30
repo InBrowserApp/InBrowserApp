@@ -5874,6 +5874,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "印刷用の支出管理表",
+    slug: "printable-expense-tracker",
+  },
+  {
+    category: "document",
     name: "印刷用フラッシュカード作成ツール",
     slug: "printable-flashcard-maker",
   },

@@ -5874,6 +5874,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Ausgabenliste zum Ausdrucken",
+    slug: "printable-expense-tracker",
+  },
+  {
+    category: "document",
     name: "Karteikarten zum Ausdrucken erstellen",
     slug: "printable-flashcard-maker",
   },

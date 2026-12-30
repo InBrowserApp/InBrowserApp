@@ -5874,6 +5874,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Tableau de suivi des dépenses à imprimer",
+    slug: "printable-expense-tracker",
+  },
+  {
+    category: "document",
     name: "Créateur de cartes mémo à imprimer",
     slug: "printable-flashcard-maker",
   },

@@ -5874,6 +5874,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "טבלת מעקב הוצאות להדפסה",
+    slug: "printable-expense-tracker",
+  },
+  {
+    category: "document",
     name: "יצירת כרטיסיות לימוד להדפסה",
     slug: "printable-flashcard-maker",
   },

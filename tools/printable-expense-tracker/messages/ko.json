@@ -1,0 +1,14 @@
+{
+  "paper": "용지 크기",
+  "letter": "미국 레터",
+  "print": "인쇄 또는 PDF 저장",
+  "title": "지출 기록표",
+  "period": "기간 또는 프로젝트",
+  "currency": "통화",
+  "date": "날짜",
+  "item": "품목 또는 상호명",
+  "category": "분류",
+  "method": "결제 수단",
+  "amount": "금액",
+  "total": "페이지 합계"
+}

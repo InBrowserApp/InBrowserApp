@@ -1,0 +1,14 @@
+{
+  "paper": "Pappersformat",
+  "letter": "US Letter",
+  "print": "Skriv ut eller spara som PDF",
+  "title": "Utgiftslista",
+  "period": "Period eller projekt",
+  "currency": "Valuta",
+  "date": "Datum",
+  "item": "Vara eller butik",
+  "category": "Kategori",
+  "method": "Betalsätt",
+  "amount": "Belopp",
+  "total": "Summa för sidan"
+}

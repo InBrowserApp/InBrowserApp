@@ -1,0 +1,14 @@
+{
+  "paper": "Papierformaat",
+  "letter": "US Letter",
+  "print": "Afdrukken of opslaan als pdf",
+  "title": "Uitgavenoverzicht",
+  "period": "Periode of project",
+  "currency": "Valuta",
+  "date": "Datum",
+  "item": "Artikel of winkel",
+  "category": "Categorie",
+  "method": "Betaalmethode",
+  "amount": "Bedrag",
+  "total": "Paginatotaal"
+}

@@ -1,0 +1,14 @@
+{
+  "paper": "Format du papier",
+  "letter": "US Letter",
+  "print": "Imprimer ou enregistrer en PDF",
+  "title": "Suivi des dépenses",
+  "period": "Période ou projet",
+  "currency": "Devise",
+  "date": "Date",
+  "item": "Article ou commerce",
+  "category": "Catégorie",
+  "method": "Mode de paiement",
+  "amount": "Montant",
+  "total": "Total de la page"
+}

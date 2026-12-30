@@ -5874,6 +5874,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Bảng theo dõi chi tiêu để in",
+    slug: "printable-expense-tracker",
+  },
+  {
+    category: "document",
     name: "Công cụ tạo thẻ ghi nhớ để in",
     slug: "printable-flashcard-maker",
   },

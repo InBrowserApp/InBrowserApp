@@ -1,0 +1,14 @@
+{
+  "paper": "Tamanho do papel",
+  "letter": "Carta dos EUA",
+  "print": "Imprimir ou salvar em PDF",
+  "title": "Controle de gastos",
+  "period": "Período ou projeto",
+  "currency": "Moeda",
+  "date": "Data",
+  "item": "Item ou loja",
+  "category": "Categoria",
+  "method": "Forma de pagamento",
+  "amount": "Valor",
+  "total": "Total da página"
+}

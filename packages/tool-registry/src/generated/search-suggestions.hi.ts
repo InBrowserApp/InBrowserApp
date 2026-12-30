@@ -5874,6 +5874,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "प्रिंट करने योग्य खर्च का हिसाब",
+    slug: "printable-expense-tracker",
+  },
+  {
+    category: "document",
     name: "प्रिंट करने योग्य फ़्लैशकार्ड मेकर",
     slug: "printable-flashcard-maker",
   },

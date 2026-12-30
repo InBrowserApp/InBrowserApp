@@ -5874,6 +5874,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Таблица расходов для печати",
+    slug: "printable-expense-tracker",
+  },
+  {
+    category: "document",
     name: "Создание карточек для печати",
     slug: "printable-flashcard-maker",
   },

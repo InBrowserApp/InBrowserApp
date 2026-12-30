@@ -5874,6 +5874,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "인쇄용 지출 기록표",
+    slug: "printable-expense-tracker",
+  },
+  {
+    category: "document",
     name: "인쇄용 플래시카드 만들기",
     slug: "printable-flashcard-maker",
   },
