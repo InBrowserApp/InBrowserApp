@@ -6,7 +6,7 @@ Write a date range, trip or project at the top. Use one currency per sheet. For 
 
 ## How to total purchases and refunds
 
-For example, you spend 24.50 on groceries by card and 8.00 on a train ticket in cash. You later return an item and receive 4.50 back. Record the refund as **−4.50** in the grocery category. The page total is **24.50 + 8.00 − 4.50 = 28.00**.
+For example, use a sheet in USD to record **12.50** for lunch in cash and **36.00** for supplies bought by card. If you return an item for **8.00**, enter **−8.00** in the supplies category. Supplies now total **28.00**, and the page total is **12.50 + 36.00 − 8.00 = 40.50**.
 
 If you already recorded the card purchase, leave the credit card repayment off this spending sheet. Counting both would include the same purchase twice. Similarly, if you record cash purchases individually, leave out the ATM withdrawal.
 

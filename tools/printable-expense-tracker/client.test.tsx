@@ -1,4 +1,5 @@
 import { cleanup, fireEvent, render, screen } from "@testing-library/react"
+import { renderToString } from "react-dom/server"
 import { afterEach, expect, it, vi } from "vitest"
 import ExpenseTracker from "./client"
 import m from "./messages/en.json"
@@ -35,4 +36,18 @@ it("keeps the preview and the one-page print form in sync", () => {
   expect(print).toHaveBeenCalledOnce()
   view.unmount()
   expect(document.querySelector(".expense-tracker-print")).toBeNull()
+})
+
+it("keeps the blank preview available before hydration and print controls off the page", () => {
+  const tracker = <ExpenseTracker messages={m} />
+  const html = renderToString(tracker)
+  expect(html).toContain("<table")
+  expect(html).not.toContain("expense-tracker-print")
+  const { container } = render(tracker)
+  const region = container.querySelector<HTMLElement>('[role="region"]')!
+  expect(region.tabIndex).toBe(0)
+  expect(region.getAttribute("aria-label")).toBe(m.title)
+  expect(
+    document.querySelector(".expense-tracker-print :is(button, select)")
+  ).toBeNull()
 })
