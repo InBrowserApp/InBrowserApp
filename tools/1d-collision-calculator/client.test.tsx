@@ -53,4 +53,12 @@ it("keeps small rebounds and energy differences visible", () => {
   expect(screen.getByText("2.00000000002 m/s")).toBeTruthy()
   fireEvent.change(coefficient, { target: { value: "0.99999999999" } })
   expect(screen.getByText("8.99999999994 J")).toBeTruthy()
+  fireEvent.change(coefficient, {
+    target: { value: "0.0000000000000000000001" },
+  })
+  expect(screen.getByText("≈ 2 m/s (v₂ − v₁ ≈ 3E-22 m/s)")).toBeTruthy()
+  fireEvent.change(coefficient, {
+    target: { value: "0.9999999999999999999999" },
+  })
+  expect(screen.getByText("≈ 9 J (ΔK ≈ −6E-22 J)")).toBeTruthy()
 })

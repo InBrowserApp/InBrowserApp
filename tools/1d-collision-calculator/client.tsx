@@ -1,4 +1,5 @@
 /// <reference lib="es2023.intl" />
+import type Decimal from "decimal.js"
 import { useEffect, useId, useState } from "react"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
@@ -17,15 +18,6 @@ export type Messages = typeof english
 const panel = "grid min-w-0 gap-4 rounded-xl border p-4 sm:p-5"
 const action = "h-auto min-h-10 max-w-full whitespace-normal"
 type Field = keyof Inputs
-const units = {
-  v1: "m/s",
-  v2: "m/s",
-  momentum: "kg·m/s",
-  before: "J",
-  after: "J",
-  lost: "J",
-}
-type Metric = keyof typeof units
 export default function CollisionCalculator({
   lang,
   messages: m,
@@ -43,29 +35,64 @@ export default function CollisionCalculator({
     ([key, v]) => (key === "e" && mode !== "custom") || !v.trim()
   )
   const { errors, apart, result } = calculate(input, mode, lang)
-  // Avoid showing a rebound as sticking or identical energies next to a loss.
-  const closeSpeeds =
-    result &&
-    !result.v1.eq(result.v2) &&
-    result.v1.toSD(10).eq(result.v2.toSD(10))
-  const closeEnergies =
-    result &&
-    !result.lost.isZero() &&
-    result.before.toSD(10).eq(result.after.toSD(10))
-  const rows = (Object.keys(units) as Metric[]).map((key) => {
-    const v = result?.[key]
-    if (!v) return { key, text: "" }
-    const text = new Intl.NumberFormat(lang, {
-      maximumSignificantDigits:
-        ((key === "v1" || key === "v2") && closeSpeeds) ||
-        ((key === "before" || key === "after") && closeEnergies)
-          ? 21
-          : 10,
+  function format(v: Decimal, digits = 10) {
+    return new Intl.NumberFormat(lang, {
+      maximumSignificantDigits: digits,
       useGrouping: false,
       notation: v.e >= 10 || v.e < -5 ? "scientific" : "standard",
     }).format(v.toFixed() as `${number}`)
-    return { key, text: text + " " + units[key] }
-  })
+  }
+  // Increase precision only when rounding hides a real difference.
+  function pair(
+    a: Decimal,
+    b: Decimal,
+    unit: string,
+    difference: () => string
+  ): [string, string] {
+    let first = format(a)
+    let second = format(b)
+    if (!a.eq(b) && first === second) {
+      first = format(a, 21)
+      second = format(b, 21)
+      if (first === second) {
+        return [
+          first + " " + unit,
+          `≈ ${second} ${unit} (${difference()} ${unit})`,
+        ]
+      }
+    }
+    return [first + " " + unit, second + " " + unit]
+  }
+  function outcomes() {
+    if (!result)
+      return { v1: "", v2: "", momentum: "", before: "", after: "", lost: "" }
+    const { v1, v2, momentum, before, after, lost } = result
+    const [left, right] = pair(
+      v1,
+      v2,
+      "m/s",
+      () => "v₂ − v₁ ≈ " + format(v2.minus(v1))
+    )
+    const [initial, final] = pair(
+      before,
+      after,
+      "J",
+      () => "ΔK ≈ −" + format(lost)
+    )
+    return {
+      v1: left,
+      v2: right,
+      momentum: format(momentum) + " kg·m/s",
+      before: initial,
+      after: final,
+      lost: format(lost) + " J",
+    }
+  }
+  const values = outcomes()
+  const rows = (Object.keys(values) as (keyof typeof values)[]).map((key) => ({
+    key,
+    text: values[key],
+  }))
   const copy = result
     ? rows
         .map(
