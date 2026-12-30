@@ -3143,6 +3143,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gravel-calculator",
   },
   {
+    category: "science",
+    name: "Máy tính lực hấp dẫn",
+    slug: "gravitational-force-calculator",
+  },
+  {
     category: "finance",
     name: "Tính biên lợi nhuận gộp và tỷ lệ cộng giá",
     slug: "gross-margin-markup-calculator",

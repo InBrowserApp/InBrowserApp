@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de force gravitationnelle",
+  "description": "Calculez la force gravitationnelle entre deux corps et leurs accélérations. Entrez la distance entre les centres de masse et utilisez la notation scientifique pour les grandes masses."
+}

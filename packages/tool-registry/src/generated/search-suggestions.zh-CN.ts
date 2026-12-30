@@ -3143,6 +3143,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gravel-calculator",
   },
   {
+    category: "science",
+    name: "万有引力计算器",
+    slug: "gravitational-force-calculator",
+  },
+  {
     category: "finance",
     name: "毛利率与加价率计算器",
     slug: "gross-margin-markup-calculator",

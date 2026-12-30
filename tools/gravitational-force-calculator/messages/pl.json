@@ -1,0 +1,18 @@
+{
+  "first": "Masa ciała 1",
+  "second": "Masa ciała 2",
+  "distance": "Odległość między środkami masy",
+  "unit": "Jednostka dla {field}",
+  "force": "Siła grawitacji",
+  "a1": "Przyspieszenie ciała 1",
+  "a2": "Przyspieszenie ciała 2",
+  "hint": "Aby podać masę Ziemi w kg w notacji naukowej, wpisz 5,972e24.",
+  "model": "Siły mają tę samą wartość i przeciwne zwroty. Przyspieszenie każdego ciała jest skierowane ku drugiemu.",
+  "invalid": "Wpisz liczbę dodatnią bez separatorów tysięcy.",
+  "limit": "Użyj do 48 znaków i wykładnika od −100 do 100.",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść wszystko",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Kopiowanie nie powiodło się"
+}

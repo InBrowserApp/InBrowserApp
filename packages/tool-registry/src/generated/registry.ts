@@ -84918,6 +84918,142 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "gravitational-force-calculator",
+    category: "science",
+    icon: "globe",
+    tags: [
+      "gravitational force",
+      "Newton's law of universal gravitation",
+      "gravity",
+      "inverse square law",
+      "two masses",
+      "gravitational acceleration",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة قوة الجاذبية",
+        description:
+          "احسب قوة التجاذب بين جسمين وتسارع كل منهما. أدخل المسافة بين مركزي الكتلة واستخدم الصيغة العلمية للكتل الكبيرة.",
+      },
+      de: {
+        name: "Gravitationskraft-Rechner",
+        description:
+          "Berechne die Gravitationskraft zwischen zwei Körpern und ihre jeweilige Beschleunigung. Gib den Abstand der Schwerpunkte und große Massen in wissenschaftlicher Schreibweise ein.",
+      },
+      en: {
+        name: "Gravitational Force Calculator",
+        description:
+          "Calculate the gravitational force between two masses and the acceleration of each body. Enter their center-to-center distance and use scientific notation for large masses.",
+      },
+      es: {
+        name: "Calculadora de fuerza gravitatoria",
+        description:
+          "Calcula la fuerza gravitatoria entre dos cuerpos y la aceleración de cada uno. Introduce la distancia entre sus centros de masa y usa notación científica para masas grandes.",
+      },
+      fr: {
+        name: "Calculateur de force gravitationnelle",
+        description:
+          "Calculez la force gravitationnelle entre deux corps et leurs accélérations. Entrez la distance entre les centres de masse et utilisez la notation scientifique pour les grandes masses.",
+      },
+      he: {
+        name: "מחשבון כוח הכבידה",
+        description:
+          "חשבו את כוח הכבידה בין שני גופים ואת התאוצה של כל אחד מהם. הזינו את המרחק בין מרכזי המסה והשתמשו בכתיב מדעי למסות גדולות.",
+      },
+      hi: {
+        name: "गुरुत्वाकर्षण बल कैलकुलेटर",
+        description:
+          "दो पिंडों के बीच गुरुत्वाकर्षण बल और हर पिंड का त्वरण निकालें। उनके द्रव्यमान केंद्रों की दूरी दर्ज करें। बड़े द्रव्यमान के लिए वैज्ञानिक संकेतन इस्तेमाल करें।",
+      },
+      id: {
+        name: "Kalkulator Gaya Gravitasi",
+        description:
+          "Hitung gaya gravitasi antara dua benda dan percepatan masing-masing. Masukkan jarak antara pusat massa kedua benda dan gunakan notasi ilmiah untuk massa yang besar.",
+      },
+      it: {
+        name: "Calcolatore della forza gravitazionale",
+        description:
+          "Calcola la forza gravitazionale tra due corpi e le rispettive accelerazioni. Inserisci la distanza tra i centri di massa e usa la notazione scientifica per le grandi masse.",
+      },
+      ja: {
+        name: "万有引力計算ツール",
+        description:
+          "2つの物体の質量と重心間の距離から、物体間に働く万有引力とそれぞれの加速度を計算します。大きな質量は指数表記で入力できます。",
+      },
+      ko: {
+        name: "만유인력 계산기",
+        description:
+          "두 물체의 질량과 질량 중심 사이의 거리로 만유인력과 각 물체의 가속도를 계산하세요. 큰 질량은 과학적 표기법으로 입력할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Daya Graviti",
+        description:
+          "Hitung daya graviti antara dua jasad dan pecutan setiap jasad. Masukkan jarak antara pusat jisim kedua-duanya. Gunakan bentuk piawai untuk jisim yang besar.",
+      },
+      nl: {
+        name: "Gravitatiekracht berekenen",
+        description:
+          "Bereken de gravitatiekracht tussen twee voorwerpen en de versnelling van elk voorwerp. Vul de afstand tussen de massamiddelpunten in. Gebruik voor grote massa’s de wetenschappelijke notatie.",
+      },
+      no: {
+        name: "Kalkulator for gravitasjonskraft",
+        description:
+          "Beregn gravitasjonskraften mellom to legemer og akselerasjonen til hvert av dem. Oppgi avstanden mellom massesentrene og bruk standardform for store masser.",
+      },
+      pl: {
+        name: "Kalkulator siły grawitacji",
+        description:
+          "Oblicz siłę grawitacji między dwoma ciałami i przyspieszenie każdego z nich. Podaj odległość między środkami masy. Duże masy możesz zapisać w notacji naukowej.",
+      },
+      pt: {
+        name: "Calculadora de força gravitacional",
+        description:
+          "Calcule a força gravitacional entre dois corpos e a aceleração de cada um. Informe a distância entre os centros de massa e use notação científica para massas grandes.",
+      },
+      ru: {
+        name: "Калькулятор силы тяготения",
+        description:
+          "Рассчитайте силу гравитационного притяжения двух тел и ускорение каждого из них. Укажите расстояние между центрами масс. Большие массы можно вводить в научной записи.",
+      },
+      sv: {
+        name: "Beräkna gravitationskraft",
+        description:
+          "Beräkna gravitationskraften mellan två kroppar och deras respektive acceleration. Ange avståndet mellan masscentrumen och använd grundpotensform för stora massor.",
+      },
+      th: {
+        name: "เครื่องคำนวณแรงโน้มถ่วง",
+        description:
+          "คำนวณแรงโน้มถ่วงระหว่างวัตถุสองชิ้นและความเร่งของแต่ละชิ้น ระบุระยะห่างระหว่างจุดศูนย์กลางมวล และใช้สัญกรณ์วิทยาศาสตร์เมื่อมวลมีค่ามาก",
+      },
+      tr: {
+        name: "Kütle Çekim Kuvveti Hesaplayıcı",
+        description:
+          "İki cisim arasındaki kütle çekim kuvvetini ve her cismin ivmesini hesaplayın. Kütle merkezleri arasındaki uzaklığı girin. Büyük kütleler için bilimsel gösterim kullanabilirsiniz.",
+      },
+      vi: {
+        name: "Máy tính lực hấp dẫn",
+        description:
+          "Tính lực hấp dẫn giữa hai vật và gia tốc của từng vật. Nhập khoảng cách giữa hai khối tâm và dùng ký hiệu khoa học cho khối lượng lớn.",
+      },
+      "zh-CN": {
+        name: "万有引力计算器",
+        description:
+          "输入两个物体的质量和质心间距，计算它们之间的万有引力及各自的加速度。质量很大时可用科学计数法输入。",
+      },
+      "zh-TW": {
+        name: "萬有引力計算機",
+        description:
+          "輸入兩物體的質量及質心間距，計算彼此的萬有引力與各自的加速度。質量很大時可用科學記號輸入。",
+      },
+    },
+    relatedTools: [
+      "force-calculator",
+      "free-fall-calculator",
+      "centripetal-force-calculator",
+      "acceleration-calculator",
+    ],
+  },
+  {
     slug: "gross-margin-markup-calculator",
     category: "finance",
     icon: "chart-no-axes-column-increasing",
@@ -309489,6 +309625,142 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "concrete-calculator",
       "density-calculator",
       "unit-converter",
+    ],
+  },
+  "gravitational-force-calculator": {
+    slug: "gravitational-force-calculator",
+    category: "science",
+    icon: "globe",
+    tags: [
+      "gravitational force",
+      "Newton's law of universal gravitation",
+      "gravity",
+      "inverse square law",
+      "two masses",
+      "gravitational acceleration",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة قوة الجاذبية",
+        description:
+          "احسب قوة التجاذب بين جسمين وتسارع كل منهما. أدخل المسافة بين مركزي الكتلة واستخدم الصيغة العلمية للكتل الكبيرة.",
+      },
+      de: {
+        name: "Gravitationskraft-Rechner",
+        description:
+          "Berechne die Gravitationskraft zwischen zwei Körpern und ihre jeweilige Beschleunigung. Gib den Abstand der Schwerpunkte und große Massen in wissenschaftlicher Schreibweise ein.",
+      },
+      en: {
+        name: "Gravitational Force Calculator",
+        description:
+          "Calculate the gravitational force between two masses and the acceleration of each body. Enter their center-to-center distance and use scientific notation for large masses.",
+      },
+      es: {
+        name: "Calculadora de fuerza gravitatoria",
+        description:
+          "Calcula la fuerza gravitatoria entre dos cuerpos y la aceleración de cada uno. Introduce la distancia entre sus centros de masa y usa notación científica para masas grandes.",
+      },
+      fr: {
+        name: "Calculateur de force gravitationnelle",
+        description:
+          "Calculez la force gravitationnelle entre deux corps et leurs accélérations. Entrez la distance entre les centres de masse et utilisez la notation scientifique pour les grandes masses.",
+      },
+      he: {
+        name: "מחשבון כוח הכבידה",
+        description:
+          "חשבו את כוח הכבידה בין שני גופים ואת התאוצה של כל אחד מהם. הזינו את המרחק בין מרכזי המסה והשתמשו בכתיב מדעי למסות גדולות.",
+      },
+      hi: {
+        name: "गुरुत्वाकर्षण बल कैलकुलेटर",
+        description:
+          "दो पिंडों के बीच गुरुत्वाकर्षण बल और हर पिंड का त्वरण निकालें। उनके द्रव्यमान केंद्रों की दूरी दर्ज करें। बड़े द्रव्यमान के लिए वैज्ञानिक संकेतन इस्तेमाल करें।",
+      },
+      id: {
+        name: "Kalkulator Gaya Gravitasi",
+        description:
+          "Hitung gaya gravitasi antara dua benda dan percepatan masing-masing. Masukkan jarak antara pusat massa kedua benda dan gunakan notasi ilmiah untuk massa yang besar.",
+      },
+      it: {
+        name: "Calcolatore della forza gravitazionale",
+        description:
+          "Calcola la forza gravitazionale tra due corpi e le rispettive accelerazioni. Inserisci la distanza tra i centri di massa e usa la notazione scientifica per le grandi masse.",
+      },
+      ja: {
+        name: "万有引力計算ツール",
+        description:
+          "2つの物体の質量と重心間の距離から、物体間に働く万有引力とそれぞれの加速度を計算します。大きな質量は指数表記で入力できます。",
+      },
+      ko: {
+        name: "만유인력 계산기",
+        description:
+          "두 물체의 질량과 질량 중심 사이의 거리로 만유인력과 각 물체의 가속도를 계산하세요. 큰 질량은 과학적 표기법으로 입력할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Daya Graviti",
+        description:
+          "Hitung daya graviti antara dua jasad dan pecutan setiap jasad. Masukkan jarak antara pusat jisim kedua-duanya. Gunakan bentuk piawai untuk jisim yang besar.",
+      },
+      nl: {
+        name: "Gravitatiekracht berekenen",
+        description:
+          "Bereken de gravitatiekracht tussen twee voorwerpen en de versnelling van elk voorwerp. Vul de afstand tussen de massamiddelpunten in. Gebruik voor grote massa’s de wetenschappelijke notatie.",
+      },
+      no: {
+        name: "Kalkulator for gravitasjonskraft",
+        description:
+          "Beregn gravitasjonskraften mellom to legemer og akselerasjonen til hvert av dem. Oppgi avstanden mellom massesentrene og bruk standardform for store masser.",
+      },
+      pl: {
+        name: "Kalkulator siły grawitacji",
+        description:
+          "Oblicz siłę grawitacji między dwoma ciałami i przyspieszenie każdego z nich. Podaj odległość między środkami masy. Duże masy możesz zapisać w notacji naukowej.",
+      },
+      pt: {
+        name: "Calculadora de força gravitacional",
+        description:
+          "Calcule a força gravitacional entre dois corpos e a aceleração de cada um. Informe a distância entre os centros de massa e use notação científica para massas grandes.",
+      },
+      ru: {
+        name: "Калькулятор силы тяготения",
+        description:
+          "Рассчитайте силу гравитационного притяжения двух тел и ускорение каждого из них. Укажите расстояние между центрами масс. Большие массы можно вводить в научной записи.",
+      },
+      sv: {
+        name: "Beräkna gravitationskraft",
+        description:
+          "Beräkna gravitationskraften mellan två kroppar och deras respektive acceleration. Ange avståndet mellan masscentrumen och använd grundpotensform för stora massor.",
+      },
+      th: {
+        name: "เครื่องคำนวณแรงโน้มถ่วง",
+        description:
+          "คำนวณแรงโน้มถ่วงระหว่างวัตถุสองชิ้นและความเร่งของแต่ละชิ้น ระบุระยะห่างระหว่างจุดศูนย์กลางมวล และใช้สัญกรณ์วิทยาศาสตร์เมื่อมวลมีค่ามาก",
+      },
+      tr: {
+        name: "Kütle Çekim Kuvveti Hesaplayıcı",
+        description:
+          "İki cisim arasındaki kütle çekim kuvvetini ve her cismin ivmesini hesaplayın. Kütle merkezleri arasındaki uzaklığı girin. Büyük kütleler için bilimsel gösterim kullanabilirsiniz.",
+      },
+      vi: {
+        name: "Máy tính lực hấp dẫn",
+        description:
+          "Tính lực hấp dẫn giữa hai vật và gia tốc của từng vật. Nhập khoảng cách giữa hai khối tâm và dùng ký hiệu khoa học cho khối lượng lớn.",
+      },
+      "zh-CN": {
+        name: "万有引力计算器",
+        description:
+          "输入两个物体的质量和质心间距，计算它们之间的万有引力及各自的加速度。质量很大时可用科学计数法输入。",
+      },
+      "zh-TW": {
+        name: "萬有引力計算機",
+        description:
+          "輸入兩物體的質量及質心間距，計算彼此的萬有引力與各自的加速度。質量很大時可用科學記號輸入。",
+      },
+    },
+    relatedTools: [
+      "force-calculator",
+      "free-fall-calculator",
+      "centripetal-force-calculator",
+      "acceleration-calculator",
     ],
   },
   "gross-margin-markup-calculator": {

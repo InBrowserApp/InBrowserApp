@@ -3143,6 +3143,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gravel-calculator",
   },
   {
+    category: "science",
+    name: "Калькулятор силы тяготения",
+    slug: "gravitational-force-calculator",
+  },
+  {
     category: "finance",
     name: "Калькулятор валовой маржи и наценки",
     slug: "gross-margin-markup-calculator",

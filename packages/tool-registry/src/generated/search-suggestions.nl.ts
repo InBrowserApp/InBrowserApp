@@ -3143,6 +3143,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gravel-calculator",
   },
   {
+    category: "science",
+    name: "Gravitatiekracht berekenen",
+    slug: "gravitational-force-calculator",
+  },
+  {
     category: "finance",
     name: "Brutomarge en opslag berekenen",
     slug: "gross-margin-markup-calculator",

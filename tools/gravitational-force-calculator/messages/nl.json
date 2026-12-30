@@ -1,0 +1,18 @@
+{
+  "first": "Massa van voorwerp 1",
+  "second": "Massa van voorwerp 2",
+  "distance": "Afstand tussen massamiddelpunten",
+  "unit": "Eenheid voor {field}",
+  "force": "Gravitatiekracht",
+  "a1": "Versnelling van voorwerp 1",
+  "a2": "Versnelling van voorwerp 2",
+  "hint": "Voer de aardmassa in kg in wetenschappelijke notatie in als 5,972e24.",
+  "model": "De krachten zijn even groot en tegengesteld gericht. De versnelling van elk voorwerp is naar het andere gericht.",
+  "invalid": "Voer een positief getal in zonder scheidingstekens voor duizendtallen.",
+  "limit": "Gebruik maximaal 48 tekens en een exponent van −100 tot en met 100.",
+  "example": "Voorbeeld laden",
+  "clear": "Alles wissen",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

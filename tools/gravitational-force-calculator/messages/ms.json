@@ -1,0 +1,18 @@
+{
+  "first": "Jisim jasad 1",
+  "second": "Jisim jasad 2",
+  "distance": "Jarak antara pusat jisim",
+  "unit": "Unit untuk {field}",
+  "force": "Daya graviti",
+  "a1": "Pecutan jasad 1",
+  "a2": "Pecutan jasad 2",
+  "hint": "Masukkan 5.972e24 untuk jisim Bumi dalam kg menggunakan bentuk piawai.",
+  "model": "Kedua-dua daya sama magnitudnya tetapi berlawanan arah. Setiap jasad memecut ke arah jasad yang satu lagi.",
+  "invalid": "Masukkan nombor positif tanpa pemisah ribu.",
+  "limit": "Gunakan maksimum 48 aksara dan eksponen antara −100 hingga 100.",
+  "example": "Muat contoh",
+  "clear": "Kosongkan semua",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

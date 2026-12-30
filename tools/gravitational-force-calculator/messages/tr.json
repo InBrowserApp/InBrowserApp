@@ -1,0 +1,18 @@
+{
+  "first": "1. cismin kütlesi",
+  "second": "2. cismin kütlesi",
+  "distance": "Kütle merkezleri arasındaki uzaklık",
+  "unit": "{field} için birim",
+  "force": "Kütle çekim kuvveti",
+  "a1": "1. cismin ivmesi",
+  "a2": "2. cismin ivmesi",
+  "hint": "Dünya’nın kg cinsinden kütlesini bilimsel gösterimle 5,972e24 olarak girin.",
+  "model": "Kuvvetler eşit büyüklükte ve zıt yönlüdür. Her cismin ivmesi diğer cisme doğrudur.",
+  "invalid": "Binlik ayırıcı kullanmadan pozitif bir sayı girin.",
+  "limit": "En fazla 48 karakter kullanın. Üs −100 ile 100 arasında olmalıdır.",
+  "example": "Örneği yükle",
+  "clear": "Tümünü temizle",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

@@ -1,0 +1,18 @@
+{
+  "first": "Massa benda 1",
+  "second": "Massa benda 2",
+  "distance": "Jarak antara pusat massa",
+  "unit": "Satuan untuk {field}",
+  "force": "Gaya gravitasi",
+  "a1": "Percepatan benda 1",
+  "a2": "Percepatan benda 2",
+  "hint": "Masukkan 5,972e24 untuk menyatakan massa Bumi dalam kg dengan notasi ilmiah.",
+  "model": "Kedua gaya sama besar dan berlawanan arah. Percepatan setiap benda mengarah ke benda lainnya.",
+  "invalid": "Masukkan bilangan positif tanpa pemisah ribuan.",
+  "limit": "Gunakan maksimal 48 karakter dan eksponen dari −100 hingga 100.",
+  "example": "Muat contoh",
+  "clear": "Hapus semua",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

@@ -1,0 +1,18 @@
+{
+  "first": "Khối lượng vật 1",
+  "second": "Khối lượng vật 2",
+  "distance": "Khoảng cách giữa hai khối tâm",
+  "unit": "Đơn vị của {field}",
+  "force": "Lực hấp dẫn",
+  "a1": "Gia tốc của vật 1",
+  "a2": "Gia tốc của vật 2",
+  "hint": "Để nhập khối lượng Trái Đất theo kg bằng ký hiệu khoa học, hãy nhập 5,972e24.",
+  "model": "Hai lực có cùng độ lớn và ngược chiều. Gia tốc của mỗi vật hướng về phía vật kia.",
+  "invalid": "Nhập số dương không có dấu phân cách hàng nghìn.",
+  "limit": "Dùng tối đa 48 ký tự và số mũ từ −100 đến 100.",
+  "example": "Tải ví dụ",
+  "clear": "Xóa tất cả",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại"
+}
