@@ -1033,6 +1033,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "capacitor-code-calculator",
   },
   {
+    category: "finance",
+    name: "Calculateur MEDAF (CAPM)",
+    slug: "capm-calculator",
+  },
+  {
     category: "music",
     name: "Transposition d’accords avec capodastre",
     slug: "capo-chord-transposer",

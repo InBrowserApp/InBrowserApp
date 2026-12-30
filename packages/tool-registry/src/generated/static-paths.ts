@@ -18954,6 +18954,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "capm-calculator",
+    language: "ar",
+  },
+  {
+    slug: "capm-calculator",
+    language: "de",
+  },
+  {
+    slug: "capm-calculator",
+    language: "en",
+  },
+  {
+    slug: "capm-calculator",
+    language: "es",
+  },
+  {
+    slug: "capm-calculator",
+    language: "fr",
+  },
+  {
+    slug: "capm-calculator",
+    language: "he",
+  },
+  {
+    slug: "capm-calculator",
+    language: "hi",
+  },
+  {
+    slug: "capm-calculator",
+    language: "id",
+  },
+  {
+    slug: "capm-calculator",
+    language: "it",
+  },
+  {
+    slug: "capm-calculator",
+    language: "ja",
+  },
+  {
+    slug: "capm-calculator",
+    language: "ko",
+  },
+  {
+    slug: "capm-calculator",
+    language: "ms",
+  },
+  {
+    slug: "capm-calculator",
+    language: "nl",
+  },
+  {
+    slug: "capm-calculator",
+    language: "no",
+  },
+  {
+    slug: "capm-calculator",
+    language: "pl",
+  },
+  {
+    slug: "capm-calculator",
+    language: "pt",
+  },
+  {
+    slug: "capm-calculator",
+    language: "ru",
+  },
+  {
+    slug: "capm-calculator",
+    language: "sv",
+  },
+  {
+    slug: "capm-calculator",
+    language: "th",
+  },
+  {
+    slug: "capm-calculator",
+    language: "tr",
+  },
+  {
+    slug: "capm-calculator",
+    language: "vi",
+  },
+  {
+    slug: "capm-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "capm-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "capo-chord-transposer",
     language: "ar",
   },

@@ -27015,6 +27015,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "capm-calculator",
+    category: "finance",
+    icon: "chart-line",
+    tags: [
+      "CAPM",
+      "capital asset pricing model",
+      "cost of equity",
+      "required return",
+      "beta",
+      "risk-free rate",
+      "market risk premium",
+      "expected market return",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة CAPM",
+        description:
+          "قدّر تكلفة حقوق الملكية بنموذج تسعير الأصول الرأسمالية. أدخل معدل العائد الخالي من المخاطر ومعامل بيتا للسهم وعائد السوق المتوقع أو علاوة مخاطر السوق.",
+      },
+      de: {
+        name: "CAPM-Rechner",
+        description:
+          "Schätze die Eigenkapitalkosten mit dem Capital Asset Pricing Model. Gib den risikofreien Zinssatz, das Aktienbeta und die erwartete Marktrendite oder die Marktrisikoprämie ein.",
+      },
+      en: {
+        name: "CAPM Calculator",
+        description:
+          "Estimate the cost of equity with the capital asset pricing model. Enter the risk-free rate, beta and either an expected market return or a market risk premium.",
+      },
+      es: {
+        name: "Calculadora CAPM",
+        description:
+          "Estima el coste de los fondos propios con el CAPM. Introduce la tasa libre de riesgo, la beta de la acción y la rentabilidad esperada del mercado o la prima de riesgo de mercado.",
+      },
+      fr: {
+        name: "Calculateur MEDAF (CAPM)",
+        description:
+          "Estimez le coût des fonds propres avec le MEDAF. Saisissez le taux sans risque, le bêta de l’action et le rendement attendu du marché ou la prime de risque du marché.",
+      },
+      he: {
+        name: "מחשבון CAPM",
+        description:
+          "העריכו את עלות ההון העצמי לפי מודל תמחור נכסי הון. הזינו ריבית חסרת סיכון, בטא של המניה ואת תשואת השוק הצפויה או את פרמיית הסיכון של השוק.",
+      },
+      hi: {
+        name: "CAPM कैलकुलेटर",
+        description:
+          "कैपिटल एसेट प्राइसिंग मॉडल से इक्विटी की लागत का अनुमान लगाएँ। जोखिम-मुक्त दर, शेयर का बीटा और बाज़ार का अपेक्षित रिटर्न या बाज़ार जोखिम प्रीमियम दर्ज करें।",
+      },
+      id: {
+        name: "Kalkulator CAPM",
+        description:
+          "Estimasi biaya ekuitas dengan CAPM. Masukkan tingkat bebas risiko, beta saham, serta ekspektasi imbal hasil pasar atau premi risiko pasar.",
+      },
+      it: {
+        name: "Calcolatore CAPM",
+        description:
+          "Stima il costo del capitale proprio con il CAPM. Inserisci il tasso privo di rischio, il beta dell’azione e il rendimento atteso del mercato o il premio per il rischio di mercato.",
+      },
+      ja: {
+        name: "CAPM計算ツール",
+        description:
+          "資本資産価格モデル（CAPM）で株主資本コストを推定します。無リスク金利と株式ベータに加え、市場の期待収益率か市場リスクプレミアムを入力してください。",
+      },
+      ko: {
+        name: "CAPM 계산기",
+        description:
+          "자본자산가격결정모형으로 자기자본비용을 추정하세요. 무위험 수익률과 주식 베타를 입력하고 시장 기대수익률과 시장 위험 프리미엄 중 하나를 선택하세요.",
+      },
+      ms: {
+        name: "Kalkulator CAPM",
+        description:
+          "Anggarkan kos ekuiti dengan model penentuan harga aset modal. Masukkan kadar bebas risiko, beta saham dan jangkaan pulangan pasaran atau premium risiko pasaran.",
+      },
+      nl: {
+        name: "CAPM-calculator",
+        description:
+          "Schat de kosten van het eigen vermogen met het CAPM. Vul de risicovrije rente, de bèta van het aandeel en het verwachte marktrendement of de marktrisicopremie in.",
+      },
+      no: {
+        name: "CAPM-kalkulator",
+        description:
+          "Beregn egenkapitalkostnaden med kapitalverdimodellen. Oppgi risikofri rente, aksjens beta og enten forventet markedsavkastning eller markedets risikopremie.",
+      },
+      pl: {
+        name: "Kalkulator CAPM",
+        description:
+          "Oszacuj koszt kapitału własnego metodą CAPM. Podaj stopę wolną od ryzyka, współczynnik beta akcji oraz oczekiwaną stopę zwrotu z rynku lub rynkową premię za ryzyko.",
+      },
+      pt: {
+        name: "Calculadora CAPM",
+        description:
+          "Estime o custo do capital próprio pelo CAPM. Informe a taxa livre de risco, o beta da ação e o retorno esperado do mercado ou o prêmio de risco de mercado.",
+      },
+      ru: {
+        name: "Калькулятор CAPM",
+        description:
+          "Оцените стоимость собственного капитала по модели CAPM. Укажите безрисковую ставку, бета-коэффициент акции и ожидаемую доходность рынка или рыночную премию за риск.",
+      },
+      sv: {
+        name: "CAPM-kalkylator",
+        description:
+          "Beräkna kostnaden för eget kapital med CAPM. Ange riskfri ränta, aktiens betavärde och antingen förväntad marknadsavkastning eller marknadens riskpremie.",
+      },
+      th: {
+        name: "เครื่องคำนวณ CAPM",
+        description:
+          "ประมาณต้นทุนส่วนของผู้ถือหุ้นด้วย CAPM กรอกอัตราผลตอบแทนไร้ความเสี่ยง ค่าเบต้าของหุ้น และผลตอบแทนตลาดที่คาดหวังหรือส่วนชดเชยความเสี่ยงของตลาด",
+      },
+      tr: {
+        name: "CAPM Hesaplayıcı",
+        description:
+          "Finansal varlıkları fiyatlama modeliyle öz kaynak maliyetini tahmin edin. Risksiz faiz oranını, hisse betasını ve beklenen piyasa getirisini veya piyasa risk primini girin.",
+      },
+      vi: {
+        name: "Máy tính CAPM",
+        description:
+          "Ước tính chi phí vốn chủ sở hữu bằng mô hình định giá tài sản vốn. Nhập lãi suất phi rủi ro, hệ số beta của cổ phiếu và tỷ suất sinh lời kỳ vọng của thị trường hoặc phần bù rủi ro thị trường.",
+      },
+      "zh-CN": {
+        name: "CAPM 计算器",
+        description:
+          "用资本资产定价模型估算股权资本成本。输入无风险利率、股票贝塔系数，以及市场预期收益率或市场风险溢价。",
+      },
+      "zh-TW": {
+        name: "CAPM 計算機",
+        description:
+          "用資本資產定價模型估算權益資金成本。輸入無風險利率、股票貝他係數，以及市場預期報酬率或市場風險溢酬。",
+      },
+    },
+  },
+  {
     slug: "capo-chord-transposer",
     category: "music",
     icon: "arrow-left-right",
