@@ -49,6 +49,12 @@ test("drills down to months, resets a replaced file and ignores cancelled work",
   expect(summary).toContain("\u20664.2 / 5\u2069")
   expect(summary).toContain("\u20662025: 3\u2069")
   expect(summary).toContain("\u20663.5 ★: 1\u2069")
+  rerender(<Client lang="ar" messages={m} />)
+  fireEvent.change(screen.getByRole("combobox"), { target: { value: "2025" } })
+  fireEvent.click(screen.getByText(m.copy))
+  expect(copy).toHaveBeenLastCalledWith(
+    expect.stringContaining("\u200e / \u200e")
+  )
   pick()
   act(() => workers.at(-1)!.onerror!(new ErrorEvent("error")))
   screen.getByText(m.invalid)

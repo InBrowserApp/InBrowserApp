@@ -137,6 +137,8 @@ function Report({ diary, messages: m, lang }: Props & { diary: Diary }) {
   const distribution: [string, number][] = stats.rated
     ? stats.ratings.map((n, i) => [number((i + 1) / 2) + " ★", n])
     : []
+  // Arabic-Indic digits can reverse the operands even inside an LTR isolate.
+  const separator = lang === "ar" ? "\u200e / \u200e" : " / "
   const metrics = [
     undated
       ? [m.views, number(stats.views), m.undated, number(undated)]
@@ -145,7 +147,9 @@ function Report({ diary, messages: m, lang }: Props & { diary: Diary }) {
     [m.rewatches, number(stats.rewatches)],
     [
       m.rating,
-      stats.rated ? number(stats.stars / stats.rated) + " / " + number(5) : "—",
+      stats.rated
+        ? number(stats.stars / stats.rated) + separator + number(5)
+        : "—",
       m.rated,
       number(stats.rated),
     ],
