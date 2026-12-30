@@ -24,5 +24,6 @@
   "copy": "Schätzung kopieren",
   "copied": "Kopiert",
   "failed": "Kopieren fehlgeschlagen",
-  "invalid": "Gib eine Zahl mit höchstens 12 Zeichen ohne Tausendertrennzeichen ein."
+  "invalid": "Gib eine Zahl mit höchstens 12 Zeichen ohne Tausendertrennzeichen ein.",
+  "rounding": "Die Sackzahl wird mit dem ungerundeten Volumen berechnet."
 }

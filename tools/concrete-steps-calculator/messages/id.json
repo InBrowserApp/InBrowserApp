@@ -24,5 +24,6 @@
   "copy": "Salin perkiraan",
   "copied": "Disalin",
   "failed": "Gagal menyalin",
-  "invalid": "Masukkan angka maksimal 12 karakter tanpa pemisah ribuan."
+  "invalid": "Masukkan angka maksimal 12 karakter tanpa pemisah ribuan.",
+  "rounding": "Jumlah kantong dihitung dari volume sebelum pembulatan."
 }

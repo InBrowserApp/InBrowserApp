@@ -24,5 +24,6 @@
   "copy": "Sao chép ước tính",
   "copied": "Đã sao chép",
   "failed": "Sao chép thất bại",
-  "invalid": "Nhập số tối đa 12 ký tự, không dùng dấu phân cách hàng nghìn."
+  "invalid": "Nhập số tối đa 12 ký tự, không dùng dấu phân cách hàng nghìn.",
+  "rounding": "Số bao được tính theo thể tích trước khi làm tròn."
 }

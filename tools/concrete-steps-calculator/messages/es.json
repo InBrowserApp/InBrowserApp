@@ -24,5 +24,6 @@
   "copy": "Copiar estimación",
   "copied": "Copiado",
   "failed": "Error al copiar",
-  "invalid": "Introduce un número de hasta 12 caracteres sin separadores de agrupación."
+  "invalid": "Introduce un número de hasta 12 caracteres sin separadores de agrupación.",
+  "rounding": "El número de bolsas se calcula con el volumen sin redondear."
 }

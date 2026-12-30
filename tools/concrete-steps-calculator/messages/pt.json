@@ -24,5 +24,6 @@
   "copy": "Copiar estimativa",
   "copied": "Copiado",
   "failed": "Falha ao copiar",
-  "invalid": "Insira um número de até 12 caracteres sem separadores de agrupamento."
+  "invalid": "Insira um número de até 12 caracteres sem separadores de agrupamento.",
+  "rounding": "O número de sacos é calculado com o volume antes do arredondamento."
 }

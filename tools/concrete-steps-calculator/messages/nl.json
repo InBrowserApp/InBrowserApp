@@ -24,5 +24,6 @@
   "copy": "Schatting kopiëren",
   "copied": "Gekopieerd",
   "failed": "Kopiëren mislukt",
-  "invalid": "Vul een getal in van maximaal 12 tekens zonder scheidingstekens voor duizendtallen."
+  "invalid": "Vul een getal in van maximaal 12 tekens zonder scheidingstekens voor duizendtallen.",
+  "rounding": "Het aantal zakken wordt berekend met het onafgeronde volume."
 }

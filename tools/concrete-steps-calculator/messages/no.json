@@ -24,5 +24,6 @@
   "copy": "Kopier anslag",
   "copied": "Kopiert",
   "failed": "Kopiering mislyktes",
-  "invalid": "Oppgi et tall med høyst 12 tegn uten tusenskilletegn."
+  "invalid": "Oppgi et tall med høyst 12 tegn uten tusenskilletegn.",
+  "rounding": "Antall sekker beregnes ut fra volumet før avrunding."
 }

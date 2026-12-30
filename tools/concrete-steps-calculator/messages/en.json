@@ -24,5 +24,6 @@
   "copy": "Copy estimate",
   "copied": "Copied",
   "failed": "Copy failed",
-  "invalid": "Enter a number of up to 12 characters without grouping separators."
+  "invalid": "Enter a number of up to 12 characters without grouping separators.",
+  "rounding": "Bag counts use the volume before rounding."
 }

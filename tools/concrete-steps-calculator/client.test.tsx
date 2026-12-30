@@ -30,3 +30,14 @@ it("copies the order, responds to mixed units and clears stale totals on invalid
   press(m.example)
   screen.getByText("25")
 })
+it("isolates RTL clipboard quantities and explains the bag count", () => {
+  const writeText = vi.fn().mockResolvedValue(undefined)
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<Client lang="he" messages={m} />)
+  fireEvent.click(screen.getByRole("button", { name: m.example }))
+  fireEvent.click(screen.getByRole("button", { name: m.copy }))
+  expect(writeText).toHaveBeenCalledWith(
+    expect.stringContaining("\u20660.495 m³\u2069")
+  )
+  screen.getByText(m.rounding)
+})

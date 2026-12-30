@@ -36,20 +36,34 @@ export default function ConcreteStepsCalculator({
     !input.top &&
     !input.yield &&
     input.extra === "0"
-  const lines =
-    result?.rows.map(
-      ({ unit, net, order }) =>
-        `${m.net}: ${net} ${unit} · ${m.order}: ${order} ${unit}`
-    ) ?? []
-  if (result?.bags) lines.push(m.bags + ": " + result.bags)
-  if (result)
-    lines.unshift(
-      m.height + ": " + result.height + " m",
-      m.run + ": " + result.run + " m"
+  const dimensions = result
+    ? ([
+        [m.height, result.height],
+        [m.run, result.run],
+      ] as const)
+    : []
+  function measurement(n: string, unit: string) {
+    const value = n + " " + unit
+    return lang === "ar" || lang === "he" ? "\u2066" + value + "\u2069" : value
+  }
+  const lines = dimensions.map(
+    ([label, v]) => label + ": " + measurement(v, "m")
+  )
+  for (const { unit, net, order } of result?.rows ?? [])
+    lines.push(
+      m.net +
+        ": " +
+        measurement(net, unit) +
+        " · " +
+        m.order +
+        ": " +
+        measurement(order, unit)
     )
+  if (result?.bags) lines.push(m.bags + ": " + result.bags, m.rounding)
   const copy = lines.join("\n")
   function field(key: Field) {
     const error = errors[key]
+    const hint = key === "top" ? m.same : key === "yield" ? m.hint : null
     const unit = key === "count" || key === "extra" ? null : input.units[key]
     return (
       <div className="grid min-w-0 gap-1.5">
@@ -65,8 +79,17 @@ export default function ConcreteStepsCalculator({
             inputMode={key === "count" ? "numeric" : "decimal"}
             value={input[key]}
             aria-invalid={!!error}
-            aria-describedby={error ? id + key + "error" : undefined}
-            onChange={(e) => setInput({ ...input, [key]: e.target.value })}
+            aria-describedby={
+              [hint && id + key + "hint", error && id + key + "error"]
+                .filter(Boolean)
+                .join(" ") || undefined
+            }
+            onChange={(e) =>
+              setInput({
+                ...input,
+                [key]: e.target.value.replace(/\p{Bidi_Control}/gu, ""),
+              })
+            }
           />
           {unit && (
             <select
@@ -87,6 +110,11 @@ export default function ConcreteStepsCalculator({
             </select>
           )}
         </div>
+        {hint && (
+          <p id={id + key + "hint"} className="text-sm text-muted-foreground">
+            {hint}
+          </p>
+        )}
         {error && (
           <p
             id={id + key + "error"}
@@ -127,12 +155,8 @@ export default function ConcreteStepsCalculator({
         {field("rise")}
         {field("tread")}
         {field("width")}
-        <div className="grid gap-1">
-          {field("top")}
-          <p className="text-sm text-muted-foreground">{m.same}</p>
-        </div>
+        {field("top")}
         {field("yield")}
-        <p className="text-sm text-muted-foreground">{m.hint}</p>
       </fieldset>
       <div className="grid min-w-0 gap-5 rounded-xl border bg-card p-4 sm:p-5">
         {result && (
@@ -157,10 +181,7 @@ export default function ConcreteStepsCalculator({
               />
             </svg>
             <dl className="grid gap-1 text-sm">
-              {[
-                [m.height, result.height],
-                [m.run, result.run],
-              ].map(([label, value]) => (
+              {dimensions.map(([label, value]) => (
                 <div
                   key={label}
                   className="flex flex-wrap justify-between gap-1"
@@ -214,6 +235,11 @@ export default function ConcreteStepsCalculator({
               <strong className="text-2xl tabular-nums">
                 {result?.bags ?? "—"}
               </strong>
+              {result && (
+                <p className="basis-full text-sm text-muted-foreground">
+                  {m.rounding}
+                </p>
+              )}
             </div>
           )}
         </div>

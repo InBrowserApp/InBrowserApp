@@ -24,5 +24,6 @@
   "copy": "Kopiera uppskattning",
   "copied": "Kopierat",
   "failed": "Kopiering misslyckades",
-  "invalid": "Ange ett tal med högst 12 tecken utan tusentalsavgränsare."
+  "invalid": "Ange ett tal med högst 12 tecken utan tusentalsavgränsare.",
+  "rounding": "Antalet säckar beräknas på volymen före avrundning."
 }

@@ -24,5 +24,6 @@
   "copy": "Tahmini kopyala",
   "copied": "Kopyalandı",
   "failed": "Kopyalama başarısız",
-  "invalid": "Gruplama ayırıcıları olmadan en fazla 12 karakterlik sayı girin."
+  "invalid": "Gruplama ayırıcıları olmadan en fazla 12 karakterlik sayı girin.",
+  "rounding": "Torba sayısı, hacim yuvarlanmadan önce hesaplanır."
 }

@@ -24,5 +24,6 @@
   "copy": "Kopiuj szacunek",
   "copied": "Skopiowano",
   "failed": "Nie udało się skopiować",
-  "invalid": "Wpisz liczbę o długości do 12 znaków bez separatorów tysięcy."
+  "invalid": "Wpisz liczbę o długości do 12 znaków bez separatorów tysięcy.",
+  "rounding": "Liczbę worków obliczamy na podstawie objętości przed zaokrągleniem."
 }
