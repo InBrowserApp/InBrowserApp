@@ -45,9 +45,10 @@ test("drills down to months, resets a replaced file and ignores cancelled work",
   rerender(<Client lang="he" messages={m} />)
   fireEvent.change(screen.getByRole("combobox"), { target: { value: "all" } })
   fireEvent.click(screen.getByText(m.copy))
-  expect(copy).toHaveBeenLastCalledWith(
-    expect.stringContaining("\u20664.2 / 5\u2069")
-  )
+  const summary = copy.mock.calls.at(-1)![0] as string
+  expect(summary).toContain("\u20664.2 / 5\u2069")
+  expect(summary).toContain("\u20662025: 3\u2069")
+  expect(summary).toContain("\u20663.5 ★: 1\u2069")
   pick()
   act(() => workers.at(-1)!.onerror!(new ErrorEvent("error")))
   screen.getByText(m.invalid)

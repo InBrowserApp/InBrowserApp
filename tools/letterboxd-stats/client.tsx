@@ -149,22 +149,23 @@ function Report({ diary, messages: m, lang }: Props & { diary: Diary }) {
       m.rated,
       number(stats.rated),
     ],
-  ]
+  ] as const
+  const ltr = (text: string) =>
+    lang === "ar" || lang === "he" ? "\u2066" + text + "\u2069" : text
   const copy = () =>
     [
       label(key),
       ...metrics.flatMap(([name, value, detail, count]) => [
-        name +
-          ": " +
-          (lang === "ar" || lang === "he"
-            ? "\u2066" + value + "\u2069"
-            : value),
+        name + ": " + ltr(value),
         ...(detail ? [detail + ": " + count] : []),
       ]),
       ...(trend.length ? [title] : []),
-      ...trend.map(([period, n]) => period + ": " + number(n)),
+      ...trend.map(([period, n]) => {
+        const row = period + ": " + number(n)
+        return key === "all" ? ltr(row) : row
+      }),
       distribution.length ? m.stars : m.none,
-      ...distribution.map(([stars, n]) => stars + ": " + number(n)),
+      ...distribution.map(([stars, n]) => ltr(stars + ": " + number(n))),
     ].join("\n")
   return (
     <>
