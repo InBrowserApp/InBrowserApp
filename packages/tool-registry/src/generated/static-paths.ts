@@ -152814,6 +152814,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "youtube-watch-history-stats",
+    language: "ar",
+  },
+  {
+    slug: "youtube-watch-history-stats",
+    language: "de",
+  },
+  {
+    slug: "youtube-watch-history-stats",
+    language: "en",
+  },
+  {
+    slug: "youtube-watch-history-stats",
+    language: "es",
+  },
+  {
+    slug: "youtube-watch-history-stats",
+    language: "fr",
+  },
+  {
+    slug: "youtube-watch-history-stats",
+    language: "he",
+  },
+  {
+    slug: "youtube-watch-history-stats",
+    language: "hi",
+  },
+  {
+    slug: "youtube-watch-history-stats",
+    language: "id",
+  },
+  {
+    slug: "youtube-watch-history-stats",
+    language: "it",
+  },
+  {
+    slug: "youtube-watch-history-stats",
+    language: "ja",
+  },
+  {
+    slug: "youtube-watch-history-stats",
+    language: "ko",
+  },
+  {
+    slug: "youtube-watch-history-stats",
+    language: "ms",
+  },
+  {
+    slug: "youtube-watch-history-stats",
+    language: "nl",
+  },
+  {
+    slug: "youtube-watch-history-stats",
+    language: "no",
+  },
+  {
+    slug: "youtube-watch-history-stats",
+    language: "pl",
+  },
+  {
+    slug: "youtube-watch-history-stats",
+    language: "pt",
+  },
+  {
+    slug: "youtube-watch-history-stats",
+    language: "ru",
+  },
+  {
+    slug: "youtube-watch-history-stats",
+    language: "sv",
+  },
+  {
+    slug: "youtube-watch-history-stats",
+    language: "th",
+  },
+  {
+    slug: "youtube-watch-history-stats",
+    language: "tr",
+  },
+  {
+    slug: "youtube-watch-history-stats",
+    language: "vi",
+  },
+  {
+    slug: "youtube-watch-history-stats",
+    language: "zh-CN",
+  },
+  {
+    slug: "youtube-watch-history-stats",
+    language: "zh-TW",
+  },
+  {
     slug: "youtube-watch-history-to-csv",
     language: "ar",
   },

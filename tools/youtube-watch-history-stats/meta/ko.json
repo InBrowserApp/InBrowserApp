@@ -1,0 +1,4 @@
+{
+  "name": "YouTube 시청 기록 통계",
+  "description": "Google Takeout으로 내보낸 YouTube 시청 기록을 기기에서 분석하세요. 가장 많이 본 채널과 동영상, 반복 재생 횟수, 중복을 제외한 동영상 수를 확인할 수 있습니다."
+}

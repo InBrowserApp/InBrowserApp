@@ -1,0 +1,4 @@
+{
+  "name": "YouTube 觀看記錄統計",
+  "description": "在本機分析 Google Takeout 匯出的 YouTube 觀看記錄，查看你最常看的頻道和影片，統計看過幾部不同的影片及重複播放次數。"
+}

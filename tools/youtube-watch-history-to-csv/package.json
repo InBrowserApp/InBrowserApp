@@ -11,7 +11,7 @@
     "@workspace/record-csv": "workspace:*",
     "@workspace/tool-sdk": "workspace:*",
     "@workspace/ui": "workspace:*",
-    "parse5": "catalog:"
+    "@workspace/youtube-history": "workspace:*"
   },
   "peerDependencies": {
     "astro": "catalog:",

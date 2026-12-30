@@ -216910,6 +216910,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "youtube-watch-history-stats",
+    category: "video",
+    secondaryCategories: ["web"],
+    icon: "chart-bar",
+    tags: [
+      "YouTube watch history analyzer",
+      "Google Takeout",
+      "YouTube Wrapped",
+      "YouTube recap",
+      "most watched channels",
+      "repeat views",
+      "watch-history.json",
+      "watch-history.html",
+    ],
+    locales: {
+      ar: {
+        name: "إحصاءات سجلّ المشاهدة على YouTube",
+        description:
+          "حلّل ملف Google Takeout على جهازك لمعرفة القنوات والفيديوهات التي شاهدتها أكثر من غيرها على YouTube وعدد الفيديوهات المختلفة ومرات إعادة التشغيل.",
+      },
+      de: {
+        name: "Statistik zum YouTube-Wiedergabeverlauf",
+        description:
+          "Analysiere deinen Google-Takeout-Export lokal. Sieh dir deine meistgesehenen YouTube-Kanäle und Videos an und zähle unterschiedliche Videos und wiederholte Wiedergaben.",
+      },
+      en: {
+        name: "YouTube Watch History Stats",
+        description:
+          "Find your most watched YouTube channels and videos, count repeat plays and see how many different videos you watched. Analyze Google Takeout files locally.",
+      },
+      es: {
+        name: "Estadísticas del historial de YouTube",
+        description:
+          "Analiza tu historial de reproducciones de YouTube en tu dispositivo con los archivos de Google Takeout. Consulta tus canales y vídeos más vistos, vídeos distintos y repeticiones.",
+      },
+      fr: {
+        name: "Statistiques de l’historique YouTube",
+        description:
+          "Analysez votre export Google Takeout en local. Retrouvez vos chaînes et vidéos YouTube les plus regardées et comptez les vidéos distinctes et les visionnages répétés.",
+      },
+      he: {
+        name: "נתוני היסטוריית הצפייה ב־YouTube",
+        description:
+          "נתחו את קובץ Google Takeout במכשיר שלכם. גלו באילו ערוצים וסרטונים צפיתם הכי הרבה ב־YouTube, בכמה סרטונים שונים צפיתם וכמה צפיות חוזרות נרשמו.",
+      },
+      hi: {
+        name: "YouTube पर देखे गए वीडियो के आँकड़े",
+        description:
+          "अपने डिवाइस पर Google Takeout की फ़ाइल का विश्लेषण करें। देखें कि आपने YouTube पर कौन से चैनल और वीडियो सबसे ज़्यादा देखे, कितने अलग-अलग वीडियो देखे और कितनी बार दोबारा चलाए।",
+      },
+      id: {
+        name: "Statistik Histori Tontonan YouTube",
+        description:
+          "Analisis berkas Google Takeout di perangkat Anda. Lihat channel dan video YouTube yang paling sering ditonton, jumlah video berbeda, dan jumlah pemutaran ulang.",
+      },
+      it: {
+        name: "Statistiche della cronologia di YouTube",
+        description:
+          "Analizza in locale i file di Google Takeout. Scopri i canali e i video di YouTube che guardi più spesso e conta i video distinti e le riproduzioni ripetute.",
+      },
+      ja: {
+        name: "YouTube 再生履歴の統計",
+        description:
+          "Google Takeout から書き出した YouTube の再生履歴を端末内で分析。よく見るチャンネルや動画、繰り返し再生した回数、視聴した動画の本数がわかります。",
+      },
+      ko: {
+        name: "YouTube 시청 기록 통계",
+        description:
+          "Google Takeout으로 내보낸 YouTube 시청 기록을 기기에서 분석하세요. 가장 많이 본 채널과 동영상, 반복 재생 횟수, 중복을 제외한 동영상 수를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Statistik Sejarah Tontonan YouTube",
+        description:
+          "Analisis fail Google Takeout pada peranti anda. Lihat saluran dan video YouTube yang paling kerap anda tonton, bilangan video berbeza dan jumlah main balik berulang.",
+      },
+      nl: {
+        name: "Statistieken van je YouTube-kijkgeschiedenis",
+        description:
+          "Analyseer je Google Takeout-bestand lokaal. Bekijk je meest bekeken YouTube-kanalen en video’s, het aantal verschillende video’s en hoe vaak je ze opnieuw afspeelde.",
+      },
+      no: {
+        name: "Statistikk for YouTube-seerloggen",
+        description:
+          "Analyser Google Takeout-filen lokalt. Finn dine mest sette YouTube-kanaler og videoer, hvor mange ulike videoer du har sett, og hvor ofte du har sett dem om igjen.",
+      },
+      pl: {
+        name: "Statystyki historii oglądania w YouTube",
+        description:
+          "Przeanalizuj lokalnie plik z Google Takeout. Sprawdź, które kanały i filmy w YouTube oglądasz najczęściej, ile różnych filmów zawiera historia i ile było powtórnych odtworzeń.",
+      },
+      pt: {
+        name: "Estatísticas do histórico do YouTube",
+        description:
+          "Analise os arquivos do Google Takeout no seu dispositivo. Veja os canais e vídeos do YouTube que você mais assiste, quantos vídeos diferentes viu e quantas vezes os repetiu.",
+      },
+      ru: {
+        name: "Статистика истории просмотров YouTube",
+        description:
+          "Проанализируйте файл Google Архиватора на своём устройстве. Узнайте, какие каналы и видео YouTube вы смотрите чаще всего, сколько разных видео в истории и сколько было повторов.",
+      },
+      sv: {
+        name: "Statistik för visningshistoriken på YouTube",
+        description:
+          "Analysera Google Takeout-filen lokalt. Se vilka YouTube-kanaler och videor du oftast tittar på, hur många olika videor du sett och hur ofta du spelat upp dem igen.",
+      },
+      th: {
+        name: "สถิติประวัติการดู YouTube",
+        description:
+          "วิเคราะห์ไฟล์ Google Takeout ในอุปกรณ์ของคุณ ดูช่องและวิดีโอ YouTube ที่คุณดูบ่อยที่สุด จำนวนวิดีโอที่ไม่ซ้ำกัน และจำนวนครั้งที่เล่นซ้ำ",
+      },
+      tr: {
+        name: "YouTube İzleme Geçmişi İstatistikleri",
+        description:
+          "Google Takeout dosyanızı cihazınızda analiz edin. En çok izlediğiniz YouTube kanallarını ve videolarını, kaç farklı video izlediğinizi ve tekrar oynatma sayısını görün.",
+      },
+      vi: {
+        name: "Thống kê nhật ký xem YouTube",
+        description:
+          "Phân tích tệp Google Takeout ngay trên thiết bị. Xem kênh và video YouTube bạn xem nhiều nhất, số video khác nhau đã xem và số lần phát lại.",
+      },
+      "zh-CN": {
+        name: "YouTube 观看记录统计",
+        description:
+          "在本地分析 Google Takeout 导出的 YouTube 观看记录，查看你最常看的频道和视频，统计看过多少个不同的视频以及重复播放次数。",
+      },
+      "zh-TW": {
+        name: "YouTube 觀看記錄統計",
+        description:
+          "在本機分析 Google Takeout 匯出的 YouTube 觀看記錄，查看你最常看的頻道和影片，統計看過幾部不同的影片及重複播放次數。",
+      },
+    },
+  },
+  {
     slug: "youtube-watch-history-to-csv",
     category: "web",
     secondaryCategories: ["spreadsheet"],
