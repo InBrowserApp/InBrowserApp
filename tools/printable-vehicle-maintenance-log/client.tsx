@@ -107,7 +107,7 @@ export default function VehicleMaintenanceLog({
             {invalid ? m.long : m.hint}
           </p>
         </div>
-        <label className="grid min-w-0 content-start gap-2 self-end text-sm font-medium md:row-span-3 md:grid-rows-subgrid">
+        <label className="grid min-w-0 content-start gap-2 text-sm font-medium md:row-span-2 md:grid-rows-subgrid">
           {m.unit}
           <select
             className={selectStyle}
@@ -118,7 +118,7 @@ export default function VehicleMaintenanceLog({
             <option value="mi">{m.miles} (mi)</option>
           </select>
         </label>
-        <label className="grid min-w-0 content-start gap-2 self-end text-sm font-medium md:row-span-3 md:grid-rows-subgrid">
+        <label className="grid min-w-0 content-start gap-2 text-sm font-medium md:row-span-2 md:grid-rows-subgrid">
           {m.paper}
           <select
             className={selectStyle}

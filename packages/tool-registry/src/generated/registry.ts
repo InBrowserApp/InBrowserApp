@@ -160479,6 +160479,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "printable-vehicle-maintenance-log",
+    category: "document",
+    secondaryCategories: ["pdf"],
+    icon: "wrench",
+    tags: [
+      "vehicle maintenance log",
+      "car maintenance log template",
+      "service history",
+      "repair records",
+      "oil change log",
+      "odometer",
+      "printable",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "سجل صيانة السيارة للطباعة",
+        description:
+          "اطبع سجل صيانة السيارة في صفحة واحدة أو احفظه بصيغة PDF بمقاس A4 أو US Letter. دوّن الإصلاحات وقراءات عداد المسافة بالأميال أو الكيلومترات والتكاليف وموعد الصيانة القادمة.",
+      },
+      de: {
+        name: "Fahrzeug-Wartungsprotokoll zum Ausdrucken",
+        description:
+          "Drucke ein Wartungsprotokoll für Reparaturen, Kilometerstände, Kosten und nächste Termine auf A4 oder US Letter.",
+      },
+      en: {
+        name: "Printable Vehicle Maintenance Log",
+        description:
+          "Print a one-page car maintenance log or save it as a PDF. Track repairs, odometer readings, costs and the next service in miles or kilometers on A4 or US Letter.",
+      },
+      es: {
+        name: "Registro de mantenimiento del vehículo imprimible",
+        description:
+          "Imprime un registro de mantenimiento del automóvil de una página o guárdalo en PDF. Anota reparaciones, lecturas del odómetro, costos y próximo servicio en millas o kilómetros, en A4 o Carta EE. UU.",
+      },
+      fr: {
+        name: "Carnet d’entretien automobile à imprimer",
+        description:
+          "Imprimez un carnet d’entretien sur une page ou enregistrez-le en PDF. Suivez réparations, relevés du compteur, coûts et prochaine échéance en milles ou kilomètres sur A4 ou Lettre US.",
+      },
+      he: {
+        name: "יומן טיפולים לרכב להדפסה",
+        description:
+          "הדפיסו יומן טיפולים לרכב על דף אחד או שמרו אותו כקובץ PDF בגודל A4 או US Letter. רשמו תיקונים, קריאות מד מרחק בקילומטרים או במיילים, עלויות ומועד הטיפול הבא.",
+      },
+      hi: {
+        name: "प्रिंट करने योग्य वाहन सर्विस लॉग",
+        description:
+          "कार की सर्विस का एक पेज का रिकॉर्ड A4 या US Letter पर प्रिंट करें या PDF में सहेजें। मरम्मत, मील या किलोमीटर में ओडोमीटर रीडिंग, खर्च और अगली सर्विस का ब्योरा रखें।",
+      },
+      id: {
+        name: "Catatan Perawatan Kendaraan Siap Cetak",
+        description:
+          "Cetak catatan perawatan mobil satu halaman atau simpan sebagai PDF ukuran A4 atau US Letter. Catat perbaikan, angka odometer dalam mil atau kilometer, biaya, dan jadwal servis berikutnya.",
+      },
+      it: {
+        name: "Registro manutenzione auto da stampare",
+        description:
+          "Stampa un registro di manutenzione auto di una pagina o salvalo in PDF. Annota riparazioni, letture del contachilometri, costi e prossima manutenzione in miglia o chilometri su A4 o Letter USA.",
+      },
+      ja: {
+        name: "印刷用車両整備記録表",
+        description:
+          "1ページの車両整備記録表を印刷またはPDF保存。修理、オドメーター値、費用、次回整備をマイルまたはキロメートルで記録できます。A4とUSレターに対応。",
+      },
+      ko: {
+        name: "인쇄용 차량 정비 기록표",
+        description:
+          "한 장짜리 차량 정비 기록표를 인쇄하거나 PDF로 저장하세요. 수리, 주행 거리계 수치, 비용과 다음 정비를 마일 또는 킬로미터로 기록합니다. A4와 US 레터를 지원합니다.",
+      },
+      ms: {
+        name: "Rekod Penyelenggaraan Kenderaan untuk Dicetak",
+        description:
+          "Cetak rekod penyelenggaraan kereta satu halaman atau simpan sebagai PDF bersaiz A4 atau US Letter. Catat pembaikan, bacaan odometer dalam batu atau kilometer, kos dan jadual servis seterusnya.",
+      },
+      nl: {
+        name: "Onderhoudslogboek voor je auto afdrukken",
+        description:
+          "Druk een onderhoudslogboek af voor reparaties, kilometerstanden, kosten en de volgende onderhoudsbeurt op A4 of US Letter.",
+      },
+      no: {
+        name: "Vedlikeholdslogg for kjøretøy til utskrift",
+        description:
+          "Skriv ut en vedlikeholdslogg for reparasjoner, kilometerstand, kostnader og neste service på A4 eller US Letter.",
+      },
+      pl: {
+        name: "Rejestr serwisowy pojazdu do druku",
+        description:
+          "Wydrukuj jednostronicowy rejestr napraw, stanu licznika, kosztów i następnego serwisu na A4 lub US Letter.",
+      },
+      pt: {
+        name: "Registro de manutenção de veículo para imprimir",
+        description:
+          "Imprima um registro de manutenção de uma página ou salve em PDF. Acompanhe reparos, leituras do odômetro, custos e próxima manutenção em milhas ou quilômetros no A4 ou Carta EUA.",
+      },
+      ru: {
+        name: "Журнал обслуживания автомобиля для печати",
+        description:
+          "Распечатайте журнал ремонтов, показаний одометра, затрат и следующего обслуживания на A4 или US Letter.",
+      },
+      sv: {
+        name: "Servicejournal för fordon att skriva ut",
+        description:
+          "Skriv ut en servicejournal för reparationer, mätarställning, kostnader och nästa service på A4 eller US Letter.",
+      },
+      th: {
+        name: "บันทึกบำรุงรักษารถสำหรับพิมพ์",
+        description:
+          "พิมพ์บันทึกบำรุงรักษารถหนึ่งหน้าหรือบันทึกเป็น PDF ติดตามการซ่อม เลขมาตรระยะทาง ค่าใช้จ่าย และกำหนดบริการครั้งถัดไปเป็นไมล์หรือกิโลเมตรบน A4 หรือ US Letter",
+      },
+      tr: {
+        name: "Yazdırılabilir Araç Bakım Çizelgesi",
+        description:
+          "Tek sayfalık araç bakım çizelgesini yazdırın veya PDF kaydedin. Onarımları, kilometre sayacı değerlerini, maliyetleri ve sonraki bakımı mil veya kilometre olarak A4 ya da ABD Letter sayfasında takip edin.",
+      },
+      vi: {
+        name: "Sổ bảo dưỡng xe có thể in",
+        description:
+          "In sổ bảo dưỡng xe một trang hoặc lưu PDF. Theo dõi sửa chữa, số công tơ mét, chi phí và lần bảo dưỡng tiếp theo theo dặm hoặc kilômét trên A4 hay US Letter.",
+      },
+      "zh-CN": {
+        name: "可打印车辆保养记录表",
+        description:
+          "打印单页汽车保养记录表或保存为 PDF。以英里或公里记录维修、里程表读数、费用和下次保养，支持 A4 或美式 Letter。",
+      },
+      "zh-TW": {
+        name: "可列印車輛保養紀錄表",
+        description:
+          "列印單頁汽車保養紀錄表或儲存為 PDF。以英里或公里記錄維修、里程表讀數、費用及下次保養，支援 A4 或美式 Letter。",
+      },
+    },
+    relatedTools: [
+      "printable-mileage-log",
+      "fuel-economy-calculator",
+      "fuel-cost-calculator",
+      "printable-expense-tracker",
+    ],
+  },
+  {
     slug: "printable-weekly-schedule",
     category: "time",
     secondaryCategories: ["pdf"],
@@ -386712,6 +386851,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "printer-test-page-generator",
       "feet-and-inches-calculator",
       "graph-paper-generator",
+    ],
+  },
+  "printable-vehicle-maintenance-log": {
+    slug: "printable-vehicle-maintenance-log",
+    category: "document",
+    secondaryCategories: ["pdf"],
+    icon: "wrench",
+    tags: [
+      "vehicle maintenance log",
+      "car maintenance log template",
+      "service history",
+      "repair records",
+      "oil change log",
+      "odometer",
+      "printable",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "سجل صيانة السيارة للطباعة",
+        description:
+          "اطبع سجل صيانة السيارة في صفحة واحدة أو احفظه بصيغة PDF بمقاس A4 أو US Letter. دوّن الإصلاحات وقراءات عداد المسافة بالأميال أو الكيلومترات والتكاليف وموعد الصيانة القادمة.",
+      },
+      de: {
+        name: "Fahrzeug-Wartungsprotokoll zum Ausdrucken",
+        description:
+          "Drucke ein Wartungsprotokoll für Reparaturen, Kilometerstände, Kosten und nächste Termine auf A4 oder US Letter.",
+      },
+      en: {
+        name: "Printable Vehicle Maintenance Log",
+        description:
+          "Print a one-page car maintenance log or save it as a PDF. Track repairs, odometer readings, costs and the next service in miles or kilometers on A4 or US Letter.",
+      },
+      es: {
+        name: "Registro de mantenimiento del vehículo imprimible",
+        description:
+          "Imprime un registro de mantenimiento del automóvil de una página o guárdalo en PDF. Anota reparaciones, lecturas del odómetro, costos y próximo servicio en millas o kilómetros, en A4 o Carta EE. UU.",
+      },
+      fr: {
+        name: "Carnet d’entretien automobile à imprimer",
+        description:
+          "Imprimez un carnet d’entretien sur une page ou enregistrez-le en PDF. Suivez réparations, relevés du compteur, coûts et prochaine échéance en milles ou kilomètres sur A4 ou Lettre US.",
+      },
+      he: {
+        name: "יומן טיפולים לרכב להדפסה",
+        description:
+          "הדפיסו יומן טיפולים לרכב על דף אחד או שמרו אותו כקובץ PDF בגודל A4 או US Letter. רשמו תיקונים, קריאות מד מרחק בקילומטרים או במיילים, עלויות ומועד הטיפול הבא.",
+      },
+      hi: {
+        name: "प्रिंट करने योग्य वाहन सर्विस लॉग",
+        description:
+          "कार की सर्विस का एक पेज का रिकॉर्ड A4 या US Letter पर प्रिंट करें या PDF में सहेजें। मरम्मत, मील या किलोमीटर में ओडोमीटर रीडिंग, खर्च और अगली सर्विस का ब्योरा रखें।",
+      },
+      id: {
+        name: "Catatan Perawatan Kendaraan Siap Cetak",
+        description:
+          "Cetak catatan perawatan mobil satu halaman atau simpan sebagai PDF ukuran A4 atau US Letter. Catat perbaikan, angka odometer dalam mil atau kilometer, biaya, dan jadwal servis berikutnya.",
+      },
+      it: {
+        name: "Registro manutenzione auto da stampare",
+        description:
+          "Stampa un registro di manutenzione auto di una pagina o salvalo in PDF. Annota riparazioni, letture del contachilometri, costi e prossima manutenzione in miglia o chilometri su A4 o Letter USA.",
+      },
+      ja: {
+        name: "印刷用車両整備記録表",
+        description:
+          "1ページの車両整備記録表を印刷またはPDF保存。修理、オドメーター値、費用、次回整備をマイルまたはキロメートルで記録できます。A4とUSレターに対応。",
+      },
+      ko: {
+        name: "인쇄용 차량 정비 기록표",
+        description:
+          "한 장짜리 차량 정비 기록표를 인쇄하거나 PDF로 저장하세요. 수리, 주행 거리계 수치, 비용과 다음 정비를 마일 또는 킬로미터로 기록합니다. A4와 US 레터를 지원합니다.",
+      },
+      ms: {
+        name: "Rekod Penyelenggaraan Kenderaan untuk Dicetak",
+        description:
+          "Cetak rekod penyelenggaraan kereta satu halaman atau simpan sebagai PDF bersaiz A4 atau US Letter. Catat pembaikan, bacaan odometer dalam batu atau kilometer, kos dan jadual servis seterusnya.",
+      },
+      nl: {
+        name: "Onderhoudslogboek voor je auto afdrukken",
+        description:
+          "Druk een onderhoudslogboek af voor reparaties, kilometerstanden, kosten en de volgende onderhoudsbeurt op A4 of US Letter.",
+      },
+      no: {
+        name: "Vedlikeholdslogg for kjøretøy til utskrift",
+        description:
+          "Skriv ut en vedlikeholdslogg for reparasjoner, kilometerstand, kostnader og neste service på A4 eller US Letter.",
+      },
+      pl: {
+        name: "Rejestr serwisowy pojazdu do druku",
+        description:
+          "Wydrukuj jednostronicowy rejestr napraw, stanu licznika, kosztów i następnego serwisu na A4 lub US Letter.",
+      },
+      pt: {
+        name: "Registro de manutenção de veículo para imprimir",
+        description:
+          "Imprima um registro de manutenção de uma página ou salve em PDF. Acompanhe reparos, leituras do odômetro, custos e próxima manutenção em milhas ou quilômetros no A4 ou Carta EUA.",
+      },
+      ru: {
+        name: "Журнал обслуживания автомобиля для печати",
+        description:
+          "Распечатайте журнал ремонтов, показаний одометра, затрат и следующего обслуживания на A4 или US Letter.",
+      },
+      sv: {
+        name: "Servicejournal för fordon att skriva ut",
+        description:
+          "Skriv ut en servicejournal för reparationer, mätarställning, kostnader och nästa service på A4 eller US Letter.",
+      },
+      th: {
+        name: "บันทึกบำรุงรักษารถสำหรับพิมพ์",
+        description:
+          "พิมพ์บันทึกบำรุงรักษารถหนึ่งหน้าหรือบันทึกเป็น PDF ติดตามการซ่อม เลขมาตรระยะทาง ค่าใช้จ่าย และกำหนดบริการครั้งถัดไปเป็นไมล์หรือกิโลเมตรบน A4 หรือ US Letter",
+      },
+      tr: {
+        name: "Yazdırılabilir Araç Bakım Çizelgesi",
+        description:
+          "Tek sayfalık araç bakım çizelgesini yazdırın veya PDF kaydedin. Onarımları, kilometre sayacı değerlerini, maliyetleri ve sonraki bakımı mil veya kilometre olarak A4 ya da ABD Letter sayfasında takip edin.",
+      },
+      vi: {
+        name: "Sổ bảo dưỡng xe có thể in",
+        description:
+          "In sổ bảo dưỡng xe một trang hoặc lưu PDF. Theo dõi sửa chữa, số công tơ mét, chi phí và lần bảo dưỡng tiếp theo theo dặm hoặc kilômét trên A4 hay US Letter.",
+      },
+      "zh-CN": {
+        name: "可打印车辆保养记录表",
+        description:
+          "打印单页汽车保养记录表或保存为 PDF。以英里或公里记录维修、里程表读数、费用和下次保养，支持 A4 或美式 Letter。",
+      },
+      "zh-TW": {
+        name: "可列印車輛保養紀錄表",
+        description:
+          "列印單頁汽車保養紀錄表或儲存為 PDF。以英里或公里記錄維修、里程表讀數、費用及下次保養，支援 A4 或美式 Letter。",
+      },
+    },
+    relatedTools: [
+      "printable-mileage-log",
+      "fuel-economy-calculator",
+      "fuel-cost-calculator",
+      "printable-expense-tracker",
     ],
   },
   "printable-weekly-schedule": {

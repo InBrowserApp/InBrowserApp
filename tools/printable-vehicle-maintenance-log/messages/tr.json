@@ -1,0 +1,20 @@
+{
+  "paper": "Kağıt boyutu",
+  "letter": "ABD Letter",
+  "print": "Yazdır veya PDF olarak kaydet",
+  "title": "Araç bakım çizelgesi",
+  "vehicle": "Araç",
+  "name": "Araç (isteğe bağlı)",
+  "hint": "Model veya takma ad girin ya da elle yazmak için boş bırakın.",
+  "long": "Araç için en fazla 32 karakter kullanın.",
+  "unit": "Mesafe birimi",
+  "km": "Kilometre",
+  "miles": "Mil",
+  "date": "Tarih",
+  "odometer": "Kilometre sayacı",
+  "work": "Bakım, onarım ve parçalar",
+  "shop": "Servis veya fiş",
+  "cost": "Maliyet",
+  "due": "Sonraki bakım",
+  "when": "Tarih veya sayaç değeri"
+}

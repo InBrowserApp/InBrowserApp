@@ -1,0 +1,20 @@
+{
+  "paper": "Papierformaat",
+  "letter": "US Letter",
+  "print": "Afdrukken of opslaan als pdf",
+  "title": "Onderhoudslogboek auto",
+  "vehicle": "Voertuig",
+  "name": "Voertuig (optioneel)",
+  "hint": "Voer een model of bijnaam in of laat leeg om met de hand te schrijven.",
+  "long": "Gebruik maximaal 32 tekens voor het voertuig.",
+  "unit": "Afstandseenheid",
+  "km": "Kilometers",
+  "miles": "Mijlen",
+  "date": "Datum",
+  "odometer": "Kilometerstand",
+  "work": "Onderhoud, reparaties en onderdelen",
+  "shop": "Garage of bon",
+  "cost": "Kosten",
+  "due": "Volgende beurt",
+  "when": "Datum of stand"
+}

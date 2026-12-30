@@ -25,13 +25,13 @@
   line-height: 1.22;
 }
 .service-log-sheet th:first-child {
-  width: 14%;
+  width: 13%;
 }
 .service-log-sheet th:nth-child(2) {
-  width: 15%;
+  width: 17%;
 }
 .service-log-sheet th:nth-child(3) {
-  width: 26%;
+  width: 25%;
 }
 .service-log-sheet th:nth-child(4) {
   width: 16%;
@@ -43,9 +43,12 @@
   border: 1px solid var(--border);
 }
 .service-log-sheet th {
-  padding: 0.35em;
+  padding: 0.45em 0.2em;
   background: var(--muted);
   font-weight: 600;
+}
+.service-log-sheet:lang(ko) th {
+  word-break: keep-all;
 }
 .service-log-sheet td {
   height: 3.5em;
@@ -62,18 +65,7 @@
     overflow-x: auto;
   }
   .service-log-scroll table {
-    min-width: 670px;
-  }
-
-  .service-log-sheet tr > :first-child {
-    position: sticky;
-    inset-inline-start: 0;
-    box-shadow: inset 0 0 0 0.5px var(--border);
-  }
-}
-@media screen {
-  .service-log-sheet td:first-child {
-    background: var(--background);
+    min-width: max(680px, 49em);
   }
 }
 @media print {
@@ -107,6 +99,9 @@
   }
   .service-log-print[data-size="Letter"] {
     page: service-log-letter;
+  }
+  .service-log-sheet th {
+    font-size: 9.5pt;
   }
   .service-log-sheet td {
     height: 21mm;

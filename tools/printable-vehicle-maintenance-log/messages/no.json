@@ -1,0 +1,20 @@
+{
+  "paper": "Papirstørrelse",
+  "letter": "US Letter",
+  "print": "Skriv ut eller lagre PDF",
+  "title": "Vedlikeholdslogg for kjøretøy",
+  "vehicle": "Kjøretøy",
+  "name": "Kjøretøy (valgfritt)",
+  "hint": "Oppgi modell eller kallenavn, eller la feltet stå tomt for håndskrift.",
+  "long": "Bruk høyst 32 tegn for kjøretøyet.",
+  "unit": "Avstandsenhet",
+  "km": "Kilometer",
+  "miles": "Miles",
+  "date": "Dato",
+  "odometer": "Kilometerstand",
+  "work": "Service, reparasjoner og deler",
+  "shop": "Verksted eller kvittering",
+  "cost": "Kostnad",
+  "due": "Neste frist",
+  "when": "Dato eller målerstand"
+}

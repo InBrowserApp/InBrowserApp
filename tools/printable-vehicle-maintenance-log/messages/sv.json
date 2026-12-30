@@ -1,0 +1,20 @@
+{
+  "paper": "Pappersstorlek",
+  "letter": "US Letter",
+  "print": "Skriv ut eller spara PDF",
+  "title": "Servicejournal för fordon",
+  "vehicle": "Fordon",
+  "name": "Fordon (valfritt)",
+  "hint": "Ange modell eller smeknamn eller lämna tomt för handskrift.",
+  "long": "Använd högst 32 tecken för fordonet.",
+  "unit": "Avståndsenhet",
+  "km": "Kilometer",
+  "miles": "Miles",
+  "date": "Datum",
+  "odometer": "Mätarställning",
+  "work": "Service, reparationer och delar",
+  "shop": "Verkstad eller kvitto",
+  "cost": "Kostnad",
+  "due": "Nästa service",
+  "when": "Datum eller mätarställning"
+}

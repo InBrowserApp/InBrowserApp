@@ -1,0 +1,20 @@
+{
+  "paper": "Tamanho do papel",
+  "letter": "Carta EUA",
+  "print": "Imprimir ou salvar como PDF",
+  "title": "Registro de manutenção do veículo",
+  "vehicle": "Veículo",
+  "name": "Veículo (opcional)",
+  "hint": "Insira um modelo ou apelido ou deixe em branco para escrever à mão.",
+  "long": "Use até 32 caracteres para o veículo.",
+  "unit": "Unidade de distância",
+  "km": "Quilômetros",
+  "miles": "Milhas",
+  "date": "Data",
+  "odometer": "Odômetro",
+  "work": "Serviços, reparos e peças",
+  "shop": "Oficina ou recibo",
+  "cost": "Custo",
+  "due": "Próxima manutenção",
+  "when": "Data ou leitura"
+}

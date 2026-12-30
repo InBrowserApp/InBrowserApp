@@ -5953,6 +5953,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-tape-measure",
   },
   {
+    category: "document",
+    name: "Catatan Perawatan Kendaraan Siap Cetak",
+    slug: "printable-vehicle-maintenance-log",
+  },
+  {
     category: "time",
     name: "Jadwal Mingguan Siap Cetak",
     slug: "printable-weekly-schedule",

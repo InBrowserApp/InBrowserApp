@@ -1,0 +1,20 @@
+{
+  "paper": "Format du papier",
+  "letter": "Lettre US",
+  "print": "Imprimer ou enregistrer en PDF",
+  "title": "Carnet d’entretien du véhicule",
+  "vehicle": "Véhicule",
+  "name": "Véhicule (facultatif)",
+  "hint": "Saisissez un modèle ou un surnom, ou laissez vide pour écrire à la main.",
+  "long": "Utilisez au maximum 32 caractères pour le véhicule.",
+  "unit": "Unité de distance",
+  "km": "Kilomètres",
+  "miles": "Milles",
+  "date": "Date",
+  "odometer": "Compteur",
+  "work": "Entretien, réparations et pièces",
+  "shop": "Garage ou reçu",
+  "cost": "Coût",
+  "due": "Prochaine échéance",
+  "when": "Date ou relevé"
+}

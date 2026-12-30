@@ -1,0 +1,20 @@
+{
+  "paper": "Formato carta",
+  "letter": "Letter USA",
+  "print": "Stampa o salva come PDF",
+  "title": "Registro manutenzione veicolo",
+  "vehicle": "Veicolo",
+  "name": "Veicolo (facoltativo)",
+  "hint": "Inserisci un modello o un soprannome oppure lascia vuoto per scrivere a mano.",
+  "long": "Usa al massimo 32 caratteri per il veicolo.",
+  "unit": "Unità di distanza",
+  "km": "Chilometri",
+  "miles": "Miglia",
+  "date": "Data",
+  "odometer": "Contachilometri",
+  "work": "Manutenzione, riparazioni e ricambi",
+  "shop": "Officina o ricevuta",
+  "cost": "Costo",
+  "due": "Prossima scadenza",
+  "when": "Data o lettura"
+}

@@ -5953,6 +5953,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-tape-measure",
   },
   {
+    category: "document",
+    name: "Servicejournal för fordon att skriva ut",
+    slug: "printable-vehicle-maintenance-log",
+  },
+  {
     category: "time",
     name: "Veckoschema att skriva ut",
     slug: "printable-weekly-schedule",
