@@ -1453,6 +1453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "concrete-calculator",
   },
   {
+    category: "math",
+    name: "Калькулятор бетона для лестницы",
+    slug: "concrete-steps-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Генератор развёртки конуса",
     slug: "cone-template-generator",

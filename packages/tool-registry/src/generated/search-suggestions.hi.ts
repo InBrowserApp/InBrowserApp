@@ -1453,6 +1453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "concrete-calculator",
   },
   {
+    category: "math",
+    name: "सीढ़ियों के लिए कंक्रीट कैलकुलेटर",
+    slug: "concrete-steps-calculator",
+  },
+  {
     category: "3d-cad",
     name: "शंकु टेम्पलेट जनरेटर",
     slug: "cone-template-generator",

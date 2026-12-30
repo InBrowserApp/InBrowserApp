@@ -1453,6 +1453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "concrete-calculator",
   },
   {
+    category: "math",
+    name: "Calculadora de degraus de concreto",
+    slug: "concrete-steps-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Gerador de moldes de cone",
     slug: "cone-template-generator",

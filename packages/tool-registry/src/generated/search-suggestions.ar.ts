@@ -1453,6 +1453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "concrete-calculator",
   },
   {
+    category: "math",
+    name: "حاسبة كمية الخرسانة للدرج",
+    slug: "concrete-steps-calculator",
+  },
+  {
     category: "3d-cad",
     name: "مولّد قالب المخروط",
     slug: "cone-template-generator",

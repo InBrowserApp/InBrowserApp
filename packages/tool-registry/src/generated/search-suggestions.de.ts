@@ -1453,6 +1453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "concrete-calculator",
   },
   {
+    category: "math",
+    name: "Betonbedarf für Treppen berechnen",
+    slug: "concrete-steps-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Kegelvorlage erstellen",
     slug: "cone-template-generator",

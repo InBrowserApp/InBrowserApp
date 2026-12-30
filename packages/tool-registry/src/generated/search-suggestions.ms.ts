@@ -1453,6 +1453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "concrete-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator Konkrit Tangga",
+    slug: "concrete-steps-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Penjana Templat Kon",
     slug: "cone-template-generator",

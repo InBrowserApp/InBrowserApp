@@ -1453,6 +1453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "concrete-calculator",
   },
   {
+    category: "math",
+    name: "Calcolatore gradini in calcestruzzo",
+    slug: "concrete-steps-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Generatore di sagome per cono",
     slug: "cone-template-generator",

@@ -1453,6 +1453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "concrete-calculator",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณคอนกรีตขั้นบันได",
+    slug: "concrete-steps-calculator",
+  },
+  {
     category: "3d-cad",
     name: "เครื่องมือสร้างแบบกรวย",
     slug: "cone-template-generator",

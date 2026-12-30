@@ -1453,6 +1453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "concrete-calculator",
   },
   {
+    category: "math",
+    name: "Beräkna betongåtgång för en trappa",
+    slug: "concrete-steps-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Konmallsgenerator",
     slug: "cone-template-generator",

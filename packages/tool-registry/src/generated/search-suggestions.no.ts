@@ -1453,6 +1453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "concrete-calculator",
   },
   {
+    category: "math",
+    name: "Beregn betongmengde til trapp",
+    slug: "concrete-steps-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Kjeglemalgenerator",
     slug: "cone-template-generator",

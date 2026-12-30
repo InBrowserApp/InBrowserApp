@@ -1453,6 +1453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "concrete-calculator",
   },
   {
+    category: "math",
+    name: "Calculateur de marches en béton",
+    slug: "concrete-steps-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Générateur de patron de cône",
     slug: "cone-template-generator",
