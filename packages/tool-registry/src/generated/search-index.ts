@@ -6417,6 +6417,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "annuity-calculator",
+    category: "finance",
+    icon: "landmark",
+    tags: [
+      "annuity calculator",
+      "ordinary annuity",
+      "annuity due",
+      "present value",
+      "future value",
+      "annuity payment",
+      "PV",
+      "FV",
+      "PMT",
+      "fixed payments",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الدفعات الدورية الثابتة",
+        description:
+          "احسب القيمة الحالية أو المستقبلية لسلسلة من الدفعات المتساوية أو مبلغ كل دفعة. قارن بين الدفع في بداية كل شهر أو ربع سنة أو سنة والدفع في نهايتها.",
+      },
+      de: {
+        name: "Rentenrechner für regelmäßige Zahlungen",
+        description:
+          "Berechne Barwert, Endwert oder Zahlung einer festen Zahlungsreihe am Anfang oder Ende jedes Zeitraums.",
+      },
+      en: {
+        name: "Annuity Calculator",
+        description:
+          "Calculate the present value, future value or payment of a fixed annuity. Compare payments at the beginning or end of each month, quarter or year.",
+      },
+      es: {
+        name: "Calculadora de anualidades",
+        description:
+          "Calcula el valor actual, valor futuro o pago de una anualidad fija. Compara pagos al inicio o final de cada mes, trimestre o año.",
+      },
+      fr: {
+        name: "Calculateur de rente",
+        description:
+          "Calculez la valeur actuelle, la valeur future ou le paiement d’une rente fixe. Comparez les paiements en début ou fin de mois, trimestre ou année.",
+      },
+      he: {
+        name: "מחשבון אנונה",
+        description:
+          "חשבו ערך נוכחי, ערך עתידי או סכום תשלום תקופתי בסדרת תשלומים קבועים. השוו בין תשלום בתחילת כל חודש, רבעון או שנה לבין תשלום בסוף התקופה.",
+      },
+      hi: {
+        name: "एन्युइटी कैलकुलेटर",
+        description:
+          "निश्चित एन्युइटी का वर्तमान मूल्य, भविष्य मूल्य या हर भुगतान की राशि निकालें। हर महीने, तिमाही या साल की शुरुआत और अंत में भुगतान करने पर मिलने वाले परिणामों की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Anuitas",
+        description:
+          "Hitung nilai sekarang, nilai masa depan, atau pembayaran berkala untuk anuitas tetap. Bandingkan pembayaran pada awal dan akhir setiap bulan, triwulan, atau tahun.",
+      },
+      it: {
+        name: "Calcolatore di rendita",
+        description:
+          "Calcola valore attuale, valore futuro o pagamento di una rendita costante. Confronta pagamenti all’inizio o alla fine di ogni mese, trimestre o anno.",
+      },
+      ja: {
+        name: "年金計算機",
+        description:
+          "定額年金の現在価値、将来価値、定期支払額を計算。毎月、四半期、毎年の期首払いと期末払いを比較できます。",
+      },
+      ko: {
+        name: "연금 계산기",
+        description:
+          "고정 연금의 현재가치, 미래가치 또는 기간별 지급액을 계산합니다. 매월, 분기 또는 연 단위의 기초 지급과 기말 지급을 비교하세요.",
+      },
+      ms: {
+        name: "Kalkulator Anuiti",
+        description:
+          "Kira nilai kini, nilai masa depan atau bayaran berkala bagi anuiti tetap. Bandingkan bayaran pada awal dan akhir setiap bulan, suku tahun atau tahun.",
+      },
+      nl: {
+        name: "Lijfrentecalculator",
+        description:
+          "Bereken de contante waarde, eindwaarde of betaling van een vaste reeks aan het begin of einde van elke periode.",
+      },
+      no: {
+        name: "Annuitetskalkulator",
+        description:
+          "Beregn nåverdi, fremtidsverdi eller betaling for en fast betalingsrekke ved begynnelsen eller slutten av perioden.",
+      },
+      pl: {
+        name: "Kalkulator renty płatnej okresowo",
+        description:
+          "Oblicz wartość bieżącą, przyszłą lub płatność stałej serii na początku albo końcu okresu.",
+      },
+      pt: {
+        name: "Calculadora de anuidade",
+        description:
+          "Calcule o valor presente, valor futuro ou pagamento de uma anuidade fixa. Compare pagamentos no início ou fim de cada mês, trimestre ou ano.",
+      },
+      ru: {
+        name: "Калькулятор аннуитета",
+        description:
+          "Рассчитайте текущую или будущую стоимость либо платёж равномерной серии в начале или конце периода.",
+      },
+      sv: {
+        name: "Annuitetskalkylator",
+        description:
+          "Beräkna nuvärde, slutvärde eller betalning för en fast betalningsserie i början eller slutet av varje period.",
+      },
+      th: {
+        name: "เครื่องคำนวณเงินงวด",
+        description:
+          "คำนวณมูลค่าปัจจุบัน มูลค่าอนาคต หรือเงินชำระของเงินงวดคงที่ เปรียบเทียบการชำระต้นงวดและสิ้นงวดรายเดือน รายไตรมาส หรือรายปี",
+      },
+      tr: {
+        name: "Anüite Hesaplayıcı",
+        description:
+          "Sabit bir anüitenin bugünkü değerini, gelecekteki değerini veya ödemesini hesaplayın. Her ay, üç ay veya yılın başındaki ve sonundaki ödemeleri karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính niên kim",
+        description:
+          "Tính giá trị hiện tại, giá trị tương lai hoặc khoản thanh toán của niên kim cố định. So sánh thanh toán đầu kỳ và cuối kỳ theo tháng, quý hoặc năm.",
+      },
+      "zh-CN": {
+        name: "年金计算器",
+        description:
+          "计算固定年金的现值、终值或每期付款额，比较每月、每季度或每年期初和期末付款。",
+      },
+      "zh-TW": {
+        name: "年金計算機",
+        description:
+          "計算固定年金的現值、終值或每期付款額，比較每月、每季或每年期初和期末付款。",
+      },
+    },
+  },
+  {
     slug: "answer-sheet-generator",
     category: "document",
     secondaryCategories: ["pdf"],

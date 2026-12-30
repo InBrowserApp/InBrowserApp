@@ -248,6 +248,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "annotate-pdf",
   },
   {
+    category: "finance",
+    name: "एन्युइटी कैलकुलेटर",
+    slug: "annuity-calculator",
+  },
+  {
     category: "document",
     name: "उत्तर पत्रक जनरेटर",
     slug: "answer-sheet-generator",

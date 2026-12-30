@@ -248,6 +248,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "annotate-pdf",
   },
   {
+    category: "finance",
+    name: "מחשבון אנונה",
+    slug: "annuity-calculator",
+  },
+  {
     category: "document",
     name: "מחולל דפי תשובות",
     slug: "answer-sheet-generator",

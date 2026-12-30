@@ -4510,6 +4510,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "annuity-calculator",
+    language: "ar",
+  },
+  {
+    slug: "annuity-calculator",
+    language: "de",
+  },
+  {
+    slug: "annuity-calculator",
+    language: "en",
+  },
+  {
+    slug: "annuity-calculator",
+    language: "es",
+  },
+  {
+    slug: "annuity-calculator",
+    language: "fr",
+  },
+  {
+    slug: "annuity-calculator",
+    language: "he",
+  },
+  {
+    slug: "annuity-calculator",
+    language: "hi",
+  },
+  {
+    slug: "annuity-calculator",
+    language: "id",
+  },
+  {
+    slug: "annuity-calculator",
+    language: "it",
+  },
+  {
+    slug: "annuity-calculator",
+    language: "ja",
+  },
+  {
+    slug: "annuity-calculator",
+    language: "ko",
+  },
+  {
+    slug: "annuity-calculator",
+    language: "ms",
+  },
+  {
+    slug: "annuity-calculator",
+    language: "nl",
+  },
+  {
+    slug: "annuity-calculator",
+    language: "no",
+  },
+  {
+    slug: "annuity-calculator",
+    language: "pl",
+  },
+  {
+    slug: "annuity-calculator",
+    language: "pt",
+  },
+  {
+    slug: "annuity-calculator",
+    language: "ru",
+  },
+  {
+    slug: "annuity-calculator",
+    language: "sv",
+  },
+  {
+    slug: "annuity-calculator",
+    language: "th",
+  },
+  {
+    slug: "annuity-calculator",
+    language: "tr",
+  },
+  {
+    slug: "annuity-calculator",
+    language: "vi",
+  },
+  {
+    slug: "annuity-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "annuity-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "answer-sheet-generator",
     language: "ar",
   },

@@ -248,6 +248,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "annotate-pdf",
   },
   {
+    category: "finance",
+    name: "Calculadora de anualidades",
+    slug: "annuity-calculator",
+  },
+  {
     category: "document",
     name: "Generador de hojas de respuestas",
     slug: "answer-sheet-generator",

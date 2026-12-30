@@ -248,6 +248,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "annotate-pdf",
   },
   {
+    category: "finance",
+    name: "연금 계산기",
+    slug: "annuity-calculator",
+  },
+  {
     category: "document",
     name: "답안지 생성기",
     slug: "answer-sheet-generator",

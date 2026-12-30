@@ -248,6 +248,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "annotate-pdf",
   },
   {
+    category: "finance",
+    name: "Kalkulator Anuitas",
+    slug: "annuity-calculator",
+  },
+  {
     category: "document",
     name: "Pembuat Lembar Jawaban",
     slug: "answer-sheet-generator",

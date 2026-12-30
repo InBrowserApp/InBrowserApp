@@ -248,6 +248,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "annotate-pdf",
   },
   {
+    category: "finance",
+    name: "เครื่องคำนวณเงินงวด",
+    slug: "annuity-calculator",
+  },
+  {
     category: "document",
     name: "เครื่องมือสร้างกระดาษคำตอบ",
     slug: "answer-sheet-generator",

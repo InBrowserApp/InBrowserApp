@@ -71,6 +71,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "animation-frame-extractor": () =>
     import("@tool/animation-frame-extractor/page"),
   "annotate-pdf": () => import("@tool/annotate-pdf/page"),
+  "annuity-calculator": () => import("@tool/annuity-calculator/page"),
   "answer-sheet-generator": () => import("@tool/answer-sheet-generator/page"),
   "apk-manifest-viewer": () => import("@tool/apk-manifest-viewer/page"),
   "apk-permission-comparison": () =>
