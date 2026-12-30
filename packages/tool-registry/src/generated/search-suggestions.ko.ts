@@ -7638,6 +7638,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "travel-budget-calculator",
   },
   {
+    category: "document",
+    name: "여행 준비물 목록 생성기",
+    slug: "travel-packing-list",
+  },
+  {
     category: "math",
     name: "러닝머신 누적 상승 고도 계산기",
     slug: "treadmill-elevation-gain-calculator",

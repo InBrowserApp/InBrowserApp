@@ -1534,6 +1534,7 @@
     "@tool/transformer-turns-ratio-calculator": "workspace:*",
     "@tool/transparent-image-trimmer": "workspace:*",
     "@tool/travel-budget-calculator": "workspace:*",
+    "@tool/travel-packing-list": "workspace:*",
     "@tool/treadmill-elevation-gain-calculator": "workspace:*",
     "@tool/treemap-maker": "workspace:*",
     "@tool/trello-json-to-csv": "workspace:*",

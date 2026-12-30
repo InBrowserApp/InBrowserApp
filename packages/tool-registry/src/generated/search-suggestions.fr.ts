@@ -7638,6 +7638,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "travel-budget-calculator",
   },
   {
+    category: "document",
+    name: "Générateur de liste de bagages",
+    slug: "travel-packing-list",
+  },
+  {
     category: "math",
     name: "Calcul du dénivelé positif sur tapis de course",
     slug: "treadmill-elevation-gain-calculator",

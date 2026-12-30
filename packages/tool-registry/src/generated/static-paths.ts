@@ -140486,6 +140486,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "travel-packing-list",
+    language: "ar",
+  },
+  {
+    slug: "travel-packing-list",
+    language: "de",
+  },
+  {
+    slug: "travel-packing-list",
+    language: "en",
+  },
+  {
+    slug: "travel-packing-list",
+    language: "es",
+  },
+  {
+    slug: "travel-packing-list",
+    language: "fr",
+  },
+  {
+    slug: "travel-packing-list",
+    language: "he",
+  },
+  {
+    slug: "travel-packing-list",
+    language: "hi",
+  },
+  {
+    slug: "travel-packing-list",
+    language: "id",
+  },
+  {
+    slug: "travel-packing-list",
+    language: "it",
+  },
+  {
+    slug: "travel-packing-list",
+    language: "ja",
+  },
+  {
+    slug: "travel-packing-list",
+    language: "ko",
+  },
+  {
+    slug: "travel-packing-list",
+    language: "ms",
+  },
+  {
+    slug: "travel-packing-list",
+    language: "nl",
+  },
+  {
+    slug: "travel-packing-list",
+    language: "no",
+  },
+  {
+    slug: "travel-packing-list",
+    language: "pl",
+  },
+  {
+    slug: "travel-packing-list",
+    language: "pt",
+  },
+  {
+    slug: "travel-packing-list",
+    language: "ru",
+  },
+  {
+    slug: "travel-packing-list",
+    language: "sv",
+  },
+  {
+    slug: "travel-packing-list",
+    language: "th",
+  },
+  {
+    slug: "travel-packing-list",
+    language: "tr",
+  },
+  {
+    slug: "travel-packing-list",
+    language: "vi",
+  },
+  {
+    slug: "travel-packing-list",
+    language: "zh-CN",
+  },
+  {
+    slug: "travel-packing-list",
+    language: "zh-TW",
+  },
+  {
     slug: "treadmill-elevation-gain-calculator",
     language: "ar",
   },

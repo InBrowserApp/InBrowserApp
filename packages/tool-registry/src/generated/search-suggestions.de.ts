@@ -7638,6 +7638,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "travel-budget-calculator",
   },
   {
+    category: "document",
+    name: "Packliste für die Reise erstellen",
+    slug: "travel-packing-list",
+  },
+  {
     category: "math",
     name: "Höhenmeter auf dem Laufband berechnen",
     slug: "treadmill-elevation-gain-calculator",

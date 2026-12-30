@@ -7638,6 +7638,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "travel-budget-calculator",
   },
   {
+    category: "document",
+    name: "Lag en pakkeliste for reisen",
+    slug: "travel-packing-list",
+  },
+  {
     category: "math",
     name: "Beregn høydemeter på tredemølle",
     slug: "treadmill-elevation-gain-calculator",

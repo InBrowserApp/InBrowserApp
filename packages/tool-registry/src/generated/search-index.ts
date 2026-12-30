@@ -199393,6 +199393,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "travel-packing-list",
+    category: "document",
+    secondaryCategories: ["pdf"],
+    icon: "backpack",
+    tags: [
+      "travel packing list",
+      "packing list generator",
+      "vacation packing checklist",
+      "what to pack",
+      "printable packing list",
+      "travel essentials",
+      "holiday checklist",
+      "suitcase",
+    ],
+    locales: {
+      ar: {
+        name: "أداة إعداد قائمة أمتعة السفر",
+        description:
+          "أعدّ قائمة أمتعة تناسب مدة رحلتك والطقس والأنشطة. عدّل كميات الملابس حسب مواعيد الغسيل، وأضف أغراضك وحدّد ما حزمته ثم اطبع القائمة أو انسخها.",
+      },
+      de: {
+        name: "Packliste für die Reise erstellen",
+        description:
+          "Erstelle eine Packliste passend zu Reisedauer, Wetter und Aktivitäten. Plane Waschtage ein, ergänze eigene Dinge und hake sie ab. Drucke oder kopiere die Liste.",
+      },
+      en: {
+        name: "Travel Packing List Generator",
+        description:
+          "Make a packing checklist for your trip length, weather and activities. Adjust clothing counts for laundry, add your own items, check them off and print or copy the list.",
+      },
+      es: {
+        name: "Generador de lista de equipaje",
+        description:
+          "Crea una lista para la duración, clima y actividades de tu viaje. Ajusta cantidades según el lavado, añade artículos, márcalos e imprime o copia la lista.",
+      },
+      fr: {
+        name: "Générateur de liste de bagages",
+        description:
+          "Créez une liste selon la durée, la météo et les activités du voyage. Ajustez les vêtements selon les lessives, ajoutez des articles, cochez-les et imprimez ou copiez la liste.",
+      },
+      he: {
+        name: "מחולל רשימת אריזה לנסיעה",
+        description:
+          "הכינו רשימת אריזה לפי משך הנסיעה, מזג האוויר והפעילויות. התאימו את כמויות הבגדים לתדירות הכביסה, הוסיפו פריטים משלכם, סמנו מה ארזתם והדפיסו או העתיקו את הרשימה.",
+      },
+      hi: {
+        name: "यात्रा पैकिंग लिस्ट जनरेटर",
+        description:
+          "यात्रा की अवधि, मौसम और गतिविधियों के हिसाब से पैकिंग लिस्ट बनाएँ। कपड़े धोने के हिसाब से उनकी संख्या बदलें, अपना सामान जोड़ें, पैक की हुई चीज़ों पर निशान लगाएँ और सूची प्रिंट या कॉपी करें।",
+      },
+      id: {
+        name: "Pembuat Daftar Barang Bawaan untuk Perjalanan",
+        description:
+          "Buat daftar barang bawaan sesuai lama perjalanan, cuaca, dan aktivitas. Sesuaikan jumlah pakaian dengan jadwal mencuci, tambahkan barang pribadi, centang yang sudah dikemas, lalu cetak atau salin daftar.",
+      },
+      it: {
+        name: "Generatore lista bagagli",
+        description:
+          "Crea una lista in base a durata, meteo e attività del viaggio. Adatta le quantità ai lavaggi, aggiungi articoli, spuntali e stampa o copia la lista.",
+      },
+      ja: {
+        name: "旅行の持ち物リスト作成ツール",
+        description:
+          "旅行日数、天気、予定に合わせた持ち物チェックリストを作成。洗濯に合わせて衣類の枚数を調整し、項目の追加、チェック、印刷やコピーができます。",
+      },
+      ko: {
+        name: "여행 준비물 목록 생성기",
+        description:
+          "여행 기간, 날씨와 활동에 맞는 짐 꾸리기 목록을 만드세요. 세탁 일정에 따라 옷 수량을 조정하고 물품을 추가하거나 체크한 뒤 인쇄 또는 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Senarai Barang untuk Perjalanan",
+        description:
+          "Sediakan senarai barang mengikut tempoh perjalanan, cuaca dan aktiviti. Laraskan bilangan pakaian mengikut jadual membasuh, tambah barang sendiri, tandakan barang yang sudah dikemas dan cetak atau salin senarai.",
+      },
+      nl: {
+        name: "Paklijst voor je reis maken",
+        description:
+          "Maak een paklijst op basis van je reisduur, het weer en je plannen. Pas de hoeveelheid kleding aan als je onderweg wast, voeg spullen toe, vink ze af en print of kopieer de lijst.",
+      },
+      no: {
+        name: "Lag en pakkeliste for reisen",
+        description:
+          "Lag en pakkeliste ut fra reiselengde, vær og aktiviteter. Tilpass mengden klær etter hvor ofte du kan vaske, legg til egne ting, kryss av og skriv ut eller kopier listen.",
+      },
+      pl: {
+        name: "Generator listy rzeczy na wyjazd",
+        description:
+          "Przygotuj listę rzeczy do spakowania na podstawie długości wyjazdu, pogody i planów. Uwzględnij pranie, dodaj własne rzeczy, odhaczaj spakowane i wydrukuj lub skopiuj listę.",
+      },
+      pt: {
+        name: "Gerador de lista de bagagem",
+        description:
+          "Crie uma lista conforme duração, clima e atividades da viagem. Ajuste roupas conforme as lavagens, adicione itens, marque-os e imprima ou copie a lista.",
+      },
+      ru: {
+        name: "Составить список вещей в поездку",
+        description:
+          "Составьте список вещей с учётом длительности поездки, погоды и планов. Учтите стирку, добавьте свои вещи, отметьте собранные и распечатайте или скопируйте список.",
+      },
+      sv: {
+        name: "Skapa en packlista för resan",
+        description:
+          "Gör en packlista efter resans längd, väder och aktiviteter. Anpassa mängden kläder efter hur ofta du kan tvätta, lägg till egna saker, bocka av och skriv ut eller kopiera listan.",
+      },
+      th: {
+        name: "เครื่องมือสร้างรายการจัดกระเป๋าเดินทาง",
+        description:
+          "สร้างเช็กลิสต์ตามจำนวนวัน อากาศ และกิจกรรม ปรับจำนวนเสื้อผ้าตามการซัก เพิ่มของเอง ทำเครื่องหมาย แล้วพิมพ์หรือคัดลอกรายการ",
+      },
+      tr: {
+        name: "Seyahat Valiz Listesi Oluşturucu",
+        description:
+          "Seyahat süresi, hava ve etkinliklere göre liste oluşturun. Çamaşır yıkamaya göre giysi sayılarını ayarlayın, eşya ekleyip işaretleyin ve listeyi yazdırın veya kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ tạo danh sách hành lý du lịch",
+        description:
+          "Tạo danh sách hành lý theo số ngày, thời tiết và hoạt động. Điều chỉnh số quần áo theo lịch giặt, thêm đồ, đánh dấu rồi in hoặc sao chép danh sách.",
+      },
+      "zh-CN": {
+        name: "旅行打包清单生成器",
+        description:
+          "根据旅行天数、天气和活动制作打包清单。按洗衣安排调整衣物数量，添加物品、逐项勾选并打印或复制清单。",
+      },
+      "zh-TW": {
+        name: "旅遊打包清單產生器",
+        description:
+          "根據旅遊天數、天氣和活動製作打包清單。依洗衣安排調整衣物數量，新增物品、逐項勾選並列印或複製清單。",
+      },
+    },
+  },
+  {
     slug: "treadmill-elevation-gain-calculator",
     category: "math",
     secondaryCategories: ["games"],
