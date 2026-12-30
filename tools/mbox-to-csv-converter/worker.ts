@@ -25,8 +25,12 @@ self.onmessage = async ({ data }: MessageEvent<File>) => {
     const start = /^\uFEFF?(?:\r?\n)*(?=From )/.exec(prefix)
     if (!start) throw new Error("invalid")
     const offset = new TextEncoder().encode(start[0]).length
+    let headersTruncated = false
     const entries = await indexMbox(offset ? data.slice(offset) : data, {
-      threadHeaders: true,
+      includeId: true,
+      onHeaderLimit: () => {
+        headersTruncated = true
+      },
     })
     if (entries[0]!.recordStart !== 0) throw new Error("invalid")
     const parts: BlobPart[] = ["\uFEFFDate,From,To,Subject,Message-ID\r\n"]
@@ -45,7 +49,7 @@ self.onmessage = async ({ data }: MessageEvent<File>) => {
     reply = {
       kind: "ready",
       count: entries.length,
-      headersTruncated: entries.some((entry) => entry.headersTruncated),
+      headersTruncated,
       preview,
       csv: new Blob(parts, { type: "text/csv;charset=utf-8" }),
     }

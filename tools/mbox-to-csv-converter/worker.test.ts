@@ -122,3 +122,16 @@ Body
     headersTruncated: true,
   })
 })
+
+test("reports an oversized first header even when that record cannot be indexed", async () => {
+  const skipped =
+    "From - Mon Jun 15 10:00:00 2026\nX-Long: " +
+    "x".repeat(65536) +
+    "\nSubject: late\n\n"
+  const reply = await run(new Blob([sampleMailbox(), skipped, sampleMailbox()]))
+  expect(reply).toMatchObject({
+    kind: "ready",
+    count: 4,
+    headersTruncated: true,
+  })
+})

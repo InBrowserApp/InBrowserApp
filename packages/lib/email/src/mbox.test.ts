@@ -153,3 +153,12 @@ describe("MBOX indexing and reading", () => {
     ).rejects.toThrow("invalid")
   })
 })
+
+it("can index message IDs without collecting thread references", async () => {
+  const file = new Blob([
+    "From - Sat Jan  1 12:30:00 2022\nMessage-ID: <message@example.test>\nReferences: <a@example.test> <b@example.test>\n\n",
+  ])
+  const [entry] = await indexMbox(file, { includeId: true })
+  expect(entry?.messageId).toBe("<message@example.test>")
+  expect(entry?.replyIds).toBeUndefined()
+})

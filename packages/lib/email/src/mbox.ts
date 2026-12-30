@@ -9,20 +9,18 @@ type Entry = MailSummary & {
   recordStart: number
   recordEnd: number
   byteCounted: boolean
-  headersTruncated?: boolean
   messageId?: string
   replyIds?: string[]
 }
 
-function emptyHeaders(threadHeaders: boolean) {
+function emptyHeaders(threadHeaders: boolean, includeId: boolean) {
   return {
     subject: "",
     from: "",
     to: "",
     date: "",
-    ...(threadHeaders
-      ? { "message-id": "", references: "", "in-reply-to": "" }
-      : {}),
+    ...(includeId ? { "message-id": "" } : {}),
+    ...(threadHeaders ? { references: "", "in-reply-to": "" } : {}),
   }
 }
 
@@ -82,13 +80,24 @@ function messageIds(value: string) {
   return ids
 }
 
-export async function indexMbox(file: Blob, { threadHeaders = false } = {}) {
+export async function indexMbox(
+  file: Blob,
+  {
+    threadHeaders = false,
+    includeId = false,
+    onHeaderLimit,
+  }: {
+    threadHeaders?: boolean
+    includeId?: boolean
+    onHeaderLimit?: () => void
+  } = {}
+) {
+  const readId = includeId || threadHeaders
   const entries: Entry[] = []
   let recordStart = 0
   let start = -1
-  let headers = emptyHeaders(threadHeaders)
+  let headers = emptyHeaders(threadHeaders, readId)
   let header: Header | undefined
-  let headersTruncated = false
   let hasHeaders = false
   let contentLength: number | undefined
   let bodyEnd = 0
@@ -104,10 +113,11 @@ export async function indexMbox(file: Blob, { threadHeaders = false } = {}) {
       recordStart,
       recordEnd: end,
       byteCounted: bodyEnd > 0,
-      ...(headersTruncated && { headersTruncated }),
+      ...(readId
+        ? { messageId: messageIds(headers["message-id"] ?? "")[0] }
+        : {}),
       ...(threadHeaders
         ? {
-            messageId: messageIds(headers["message-id"] ?? "")[0],
             replyIds: [
               ...messageIds(headers.references ?? ""),
               ...messageIds(headers["in-reply-to"] ?? ""),
@@ -126,9 +136,8 @@ export async function indexMbox(file: Blob, { threadHeaders = false } = {}) {
       finish(offset)
       recordStart = offset
       start = offset + length
-      headers = emptyHeaders(threadHeaders)
+      headers = emptyHeaders(threadHeaders, readId)
       header = undefined
-      headersTruncated = false
       hasHeaders = false
       contentLength = undefined
       bodyEnd = 0
@@ -137,7 +146,7 @@ export async function indexMbox(file: Blob, { threadHeaders = false } = {}) {
     }
     if (!readingHeaders) return
     if (offset + length - start > headerLimit) {
-      headersTruncated = true
+      onHeaderLimit?.()
       readingHeaders = false
       return
     }
