@@ -21,8 +21,13 @@ function webAddress(value: unknown) {
     /[\s\p{Cc}\\]/u.test(value)
   )
     return
-  const url = URL.parse(value)
-  return url && !url.username && !url.password ? url.href : undefined
+  try {
+    const url = new URL(value)
+    if (url.username || url.password || /[,;]/.test(url.hostname)) return
+    return url.href
+  } catch {
+    return
+  }
 }
 
 export async function convert(file: Blob): Promise<Result> {
