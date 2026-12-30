@@ -2000,6 +2000,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/transformer-turns-ratio-calculator/page"),
   "transparent-image-trimmer": () =>
     import("@tool/transparent-image-trimmer/page"),
+  "travel-budget-calculator": () =>
+    import("@tool/travel-budget-calculator/page"),
   "treadmill-elevation-gain-calculator": () =>
     import("@tool/treadmill-elevation-gain-calculator/page"),
   "treemap-maker": () => import("@tool/treemap-maker/page"),

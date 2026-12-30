@@ -140210,6 +140210,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "travel-budget-calculator",
+    language: "ar",
+  },
+  {
+    slug: "travel-budget-calculator",
+    language: "de",
+  },
+  {
+    slug: "travel-budget-calculator",
+    language: "en",
+  },
+  {
+    slug: "travel-budget-calculator",
+    language: "es",
+  },
+  {
+    slug: "travel-budget-calculator",
+    language: "fr",
+  },
+  {
+    slug: "travel-budget-calculator",
+    language: "he",
+  },
+  {
+    slug: "travel-budget-calculator",
+    language: "hi",
+  },
+  {
+    slug: "travel-budget-calculator",
+    language: "id",
+  },
+  {
+    slug: "travel-budget-calculator",
+    language: "it",
+  },
+  {
+    slug: "travel-budget-calculator",
+    language: "ja",
+  },
+  {
+    slug: "travel-budget-calculator",
+    language: "ko",
+  },
+  {
+    slug: "travel-budget-calculator",
+    language: "ms",
+  },
+  {
+    slug: "travel-budget-calculator",
+    language: "nl",
+  },
+  {
+    slug: "travel-budget-calculator",
+    language: "no",
+  },
+  {
+    slug: "travel-budget-calculator",
+    language: "pl",
+  },
+  {
+    slug: "travel-budget-calculator",
+    language: "pt",
+  },
+  {
+    slug: "travel-budget-calculator",
+    language: "ru",
+  },
+  {
+    slug: "travel-budget-calculator",
+    language: "sv",
+  },
+  {
+    slug: "travel-budget-calculator",
+    language: "th",
+  },
+  {
+    slug: "travel-budget-calculator",
+    language: "tr",
+  },
+  {
+    slug: "travel-budget-calculator",
+    language: "vi",
+  },
+  {
+    slug: "travel-budget-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "travel-budget-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "treadmill-elevation-gain-calculator",
     language: "ar",
   },
