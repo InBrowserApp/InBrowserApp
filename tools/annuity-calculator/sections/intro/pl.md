@@ -14,4 +14,4 @@ Przy płatności na początek pierwsza następuje dziś. Każda płatność zara
 
 Dla płatności P, stopy okresowej r w zapisie dziesiętnym i n płatności na koniec okresu wartość przyszła wynosi `FV = P × ((1 + r)^n − 1) / r`. Dla płatności na początku pomnóż przez `1 + r`. W obu przypadkach `PV = FV / (1 + r)^n`. Kalkulator używa niezaokrąglonych kwot przed zaokrągleniem wyników do dwóch miejsc.
 
-Okres i stopa są stałe. Opłaty, podatki, inflacja i dożywotnie świadczenia ubezpieczeniowe są pominięte. Dla nieregularnych płatności użyj [kalkulatora NPV](../npv-calculator/). Dla wpłaty początkowej i regularnego oszczędzania użyj [kalkulatora procentu składanego](../compound-interest-calculator/).
+Okres i stopa są stałe. Opłaty, podatki, inflacja i dożywotnie świadczenia ubezpieczeniowe są pominięte. W przypadku różnych kwot płaconych w równych odstępach użyj [kalkulatora NPV](../npv-calculator/). Za każdy okres bez płatności wpisz 0. Dla wpłaty początkowej i regularnego oszczędzania użyj [kalkulatora procentu składanego](../compound-interest-calculator/).

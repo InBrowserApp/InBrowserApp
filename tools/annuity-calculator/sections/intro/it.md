@@ -14,4 +14,4 @@ In una rendita anticipata il primo pagamento avviene oggi. Ogni pagamento matura
 
 Per un pagamento P, un tasso periodale r espresso come decimale e n pagamenti a fine periodo, il valore futuro è `FV = P × ((1 + r)^n − 1) / r`. Per pagamenti a inizio periodo, moltiplica per `1 + r`. In entrambi i casi `PV = FV / (1 + r)^n`. Il calcolatore usa importi non arrotondati prima di arrotondare ogni risultato a due decimali.
 
-Durata e tasso sono fissi. Sono esclusi commissioni, imposte, inflazione e prestazioni assicurative vitalizie. Per pagamenti irregolari usa il [calcolatore VAN](../npv-calculator/). Per combinare un deposito iniziale con risparmi regolari usa il [calcolatore di interesse composto](../compound-interest-calculator/).
+Durata e tasso sono fissi. Sono esclusi commissioni, imposte, inflazione e prestazioni assicurative vitalizie. Per importi variabili a intervalli regolari usa il [calcolatore VAN](../npv-calculator/). Inserisci 0 per ogni periodo senza pagamenti. Per combinare un deposito iniziale con risparmi regolari usa il [calcolatore di interesse composto](../compound-interest-calculator/).

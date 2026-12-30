@@ -14,4 +14,4 @@ Peşin anüitede ilk ödeme bugün yapılır. Her ödeme bir dönem daha fazla f
 
 P ödemesi, ondalık gösterilen dönemlik r oranı ve dönem sonunda yapılan n ödeme için gelecekteki değer `FV = P × ((1 + r)^n − 1) / r` olur. Dönem başı ödemelerde `1 + r` ile çarpın. Her iki durumda `PV = FV / (1 + r)^n` olur. Hesaplayıcı, her sonucu iki ondalık basamağa yuvarlamadan önce yuvarlanmamış tutarları kullanır.
 
-Vade ve oran sabittir. Ücretler, vergiler, enflasyon ve ömür boyu sigorta faydaları dahil değildir. Düzensiz ödemeler için [NPV hesaplayıcısını](../npv-calculator/) kullanın. Başlangıç mevduatını düzenli birikimle birleştirmek için [bileşik faiz hesaplayıcısını](../compound-interest-calculator/) kullanın.
+Vade ve oran sabittir. Ücretler, vergiler, enflasyon ve ömür boyu sigorta faydaları dahil değildir. Eşit aralıklarla yapılan farklı tutarlardaki ödemeler için [NPV hesaplayıcısını](../npv-calculator/) kullanın. Ödeme olmayan dönemler için 0 girin. Başlangıç mevduatını düzenli birikimle birleştirmek için [bileşik faiz hesaplayıcısını](../compound-interest-calculator/) kullanın.

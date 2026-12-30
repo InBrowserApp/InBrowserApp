@@ -14,4 +14,4 @@ Pour une rente à terme à échoir, le premier paiement intervient aujourd’hui
 
 Pour un paiement P, un taux par période r exprimé en décimal et n paiements en fin de période, la valeur future est `FV = P × ((1 + r)^n − 1) / r`. Pour des paiements en début de période, multipliez par `1 + r`. Dans les deux cas, `PV = FV / (1 + r)^n`. Le calculateur utilise les montants non arrondis avant d’arrondir chaque résultat à deux décimales.
 
-La durée et le taux sont fixes. Les frais, impôts, inflation et prestations d’assurance viagère sont exclus. Pour des paiements irréguliers, utilisez le [calculateur de VAN](../npv-calculator/). Pour associer un dépôt initial à une épargne régulière, utilisez le [calculateur d’intérêts composés](../compound-interest-calculator/).
+La durée et le taux sont fixes. Les frais, impôts, inflation et prestations d’assurance viagère sont exclus. Pour des montants variables à intervalles réguliers, utilisez le [calculateur de VAN](../npv-calculator/). Saisissez 0 pour chaque période sans paiement. Pour associer un dépôt initial à une épargne régulière, utilisez le [calculateur d’intérêts composés](../compound-interest-calculator/).

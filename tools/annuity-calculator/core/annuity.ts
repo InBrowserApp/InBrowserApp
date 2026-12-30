@@ -1,7 +1,7 @@
 import { fixed, rounded, moneyFormatter } from "@workspace/cash-flows"
 export const frequencies = { monthly: 12, quarterly: 4, annual: 1 }
 export const amounts = ["payment", "present", "future"] as const
-export type Amount = (typeof amounts)[number]
+type Amount = (typeof amounts)[number]
 export type Inputs = {
   known: Amount
   amount: string
@@ -63,19 +63,16 @@ export function calculate(input: Inputs, lang: string) {
     const cents = rounded(n, d)
     return cents ? money(cents) : "< " + money(1n)
   }
-  const paymentKnown = input.known === "payment"
-  const numerator = paymentKnown
-    ? amount
-    : amount * (input.known === "present" ? growth : scale)
-  const denominator = paymentKnown ? 1n : sum
-  const value = paymentKnown ? amount * sum : numerator
+  // Each equivalent amount times its denominator gives the same numerator.
+  const value =
+    amount * { payment: sum, present: growth, future: scale }[input.known]
   return {
     errors,
     result: {
-      payment: format(numerator, denominator),
+      payment: format(value, sum),
       present: format(value, growth),
       future: format(value, scale),
-      total: format(numerator * count, denominator),
+      total: format(value * count, sum),
     },
   }
 }

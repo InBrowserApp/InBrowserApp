@@ -14,4 +14,4 @@ Bij betaling vooraf is de eerste betaling vandaag. Elke betaling ontvangt één 
 
 Voor betaling P, perioderente r als decimaal en n betalingen aan het einde is de eindwaarde `FV = P × ((1 + r)^n − 1) / r`. Vermenigvuldig bij betaling aan het begin met `1 + r`. In beide gevallen is `PV = FV / (1 + r)^n`. De calculator gebruikt onafgeronde bedragen en rondt elk resultaat af op twee decimalen.
 
-De looptijd en rente zijn vast. Kosten, belasting, inflatie en levenslange verzekeringsuitkeringen zijn uitgesloten. Gebruik voor onregelmatige betalingen de [NCW-calculator](../npv-calculator/). Voor een begininleg met regelmatig sparen gebruik je de [rente-op-rentecalculator](../compound-interest-calculator/).
+De looptijd en rente zijn vast. Kosten, belasting, inflatie en levenslange verzekeringsuitkeringen zijn uitgesloten. Gebruik voor wisselende bedragen met vaste tussenpozen de [NCW-calculator](../npv-calculator/). Vul 0 in voor elke periode zonder betaling. Voor een begininleg met regelmatig sparen gebruik je de [rente-op-rentecalculator](../compound-interest-calculator/).

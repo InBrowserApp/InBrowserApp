@@ -14,4 +14,4 @@ Với niên kim đầu kỳ, khoản đầu tiên được thanh toán hôm nay.
 
 Với khoản thanh toán P, lãi suất mỗi kỳ r ở dạng thập phân và n khoản thanh toán cuối kỳ, giá trị tương lai là `FV = P × ((1 + r)^n − 1) / r`. Với thanh toán đầu kỳ, nhân với `1 + r`. Cả hai trường hợp đều có `PV = FV / (1 + r)^n`. Công cụ dùng số tiền chưa làm tròn trước khi làm tròn riêng mỗi kết quả đến hai chữ số thập phân.
 
-Kỳ hạn và lãi suất cố định. Phí, thuế, lạm phát và quyền lợi bảo hiểm trọn đời không được tính. Với khoản thanh toán không đều, dùng [máy tính NPV](../npv-calculator/). Để kết hợp khoản gửi ban đầu với tiết kiệm định kỳ, dùng [máy tính lãi kép](../compound-interest-calculator/).
+Kỳ hạn và lãi suất cố định. Phí, thuế, lạm phát và quyền lợi bảo hiểm trọn đời không được tính. Nếu các kỳ dài bằng nhau nhưng số tiền mỗi kỳ khác nhau, dùng [máy tính NPV](../npv-calculator/). Nhập 0 cho kỳ không thanh toán. Để kết hợp khoản gửi ban đầu với tiết kiệm định kỳ, dùng [máy tính lãi kép](../compound-interest-calculator/).

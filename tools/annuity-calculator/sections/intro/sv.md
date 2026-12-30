@@ -14,4 +14,4 @@ Vid betalning i förskott sker den första i dag. Varje betalning får ränta en
 
 För betalning P, periodränta r som decimaltal och n betalningar vid periodens slut är slutvärdet `FV = P × ((1 + r)^n − 1) / r`. För betalning i början multiplicera med `1 + r`. I båda fallen gäller `PV = FV / (1 + r)^n`. Kalkylatorn använder oavrundade belopp innan varje resultat avrundas till två decimaler.
 
-Löptid och ränta är fasta. Avgifter, skatt, inflation och livslånga försäkringsförmåner ingår inte. För oregelbundna betalningar, använd [nuvärdeskalkylatorn](../npv-calculator/). För en startinsättning med regelbundet sparande, använd [ränta-på-ränta-kalkylatorn](../compound-interest-calculator/).
+Löptid och ränta är fasta. Avgifter, skatt, inflation och livslånga försäkringsförmåner ingår inte. För varierande belopp med jämna mellanrum, använd [nuvärdeskalkylatorn](../npv-calculator/). Ange 0 för perioder utan betalningar. För en startinsättning med regelbundet sparande, använd [ränta-på-ränta-kalkylatorn](../compound-interest-calculator/).

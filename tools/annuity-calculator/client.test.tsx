@@ -20,6 +20,7 @@ it("updates timing, frequency and the active amount and resets", () => {
   edit(m.known, "future")
   edit(m.future, "364.10")
   screen.getByText("100.00")
+  screen.getByRole("textbox", { name: m.count, description: m.hint })
   edit(m.count, "101")
   expect(screen.getByRole("alert").textContent).toBe(
     m.countError.replace("{max}", "100")

@@ -49,7 +49,11 @@ export default function AnnuityCalculator({
           inputMode={k === "count" ? "numeric" : "decimal"}
           autoComplete="off"
           aria-invalid={!!problem}
-          aria-describedby={problem ? id + k + "error" : undefined}
+          aria-describedby={
+            [k === "count" && id + "hint", problem && id + k + "error"]
+              .filter(Boolean)
+              .join(" ") || undefined
+          }
           onChange={(e) =>
             setInput({
               ...input,
@@ -148,7 +152,9 @@ export default function AnnuityCalculator({
           </select>
         </label>
         {field("count")}
-        <p className="text-sm text-muted-foreground">{m.hint}</p>
+        <p id={id + "hint"} className="text-sm text-muted-foreground">
+          {m.hint}
+        </p>
         <fieldset className="grid min-w-0 gap-1">
           <legend className="mb-1 text-sm font-medium">{m.timing}</legend>
           {(["end", "begin"] as const).map((k) => (

@@ -14,4 +14,4 @@ Ved forskuddsvis betaling skjer den første i dag. Hver betaling får én ekstra
 
 For betaling P, perioderente r som desimaltall og n betalinger ved periodeslutt er fremtidsverdien `FV = P × ((1 + r)^n − 1) / r`. Ved betaling ved starten multipliserer du med `1 + r`. I begge tilfeller er `PV = FV / (1 + r)^n`. Kalkulatoren bruker uavrundede beløp før hvert resultat avrundes til to desimaler.
 
-Løpetid og rente er faste. Gebyrer, skatt, inflasjon og livsvarige forsikringsytelser er utelatt. For uregelmessige betalinger, bruk [nettonåverdikalkulatoren](../npv-calculator/). For startinnskudd og regelmessig sparing, bruk [rentesrentekalkulatoren](../compound-interest-calculator/).
+Løpetid og rente er faste. Gebyrer, skatt, inflasjon og livsvarige forsikringsytelser er utelatt. Hvis beløpene varierer og intervallene er like lange, bruk [nettonåverdikalkulatoren](../npv-calculator/). Skriv 0 for perioder uten betaling. For startinnskudd og regelmessig sparing, bruk [rentesrentekalkulatoren](../compound-interest-calculator/).

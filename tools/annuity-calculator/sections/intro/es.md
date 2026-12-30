@@ -14,4 +14,4 @@ En una anualidad anticipada, el primer pago es hoy. Cada pago genera intereses d
 
 Para un pago P, una tasa por período r expresada como decimal y n pagos al final del período, el valor futuro es `FV = P × ((1 + r)^n − 1) / r`. Para pagos al inicio, multiplica por `1 + r`. En ambos casos `PV = FV / (1 + r)^n`. La calculadora usa importes sin redondear antes de redondear cada resultado a dos decimales.
 
-El plazo y la tasa son fijos. Se excluyen comisiones, impuestos, inflación y prestaciones de seguros vitalicios. Para pagos irregulares, usa la [calculadora de VAN](../npv-calculator/). Para combinar un depósito inicial con ahorros periódicos, usa la [calculadora de interés compuesto](../compound-interest-calculator/).
+El plazo y la tasa son fijos. Se excluyen comisiones, impuestos, inflación y prestaciones de seguros vitalicios. Para pagos de distinto importe a intervalos regulares, usa la [calculadora de VAN](../npv-calculator/). Escribe 0 en los periodos sin pagos. Para combinar un depósito inicial con ahorros periódicos, usa la [calculadora de interés compuesto](../compound-interest-calculator/).

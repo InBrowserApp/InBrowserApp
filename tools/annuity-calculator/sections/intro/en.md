@@ -14,4 +14,4 @@ With an annuity due the first payment is today. Each payment earns one extra per
 
 For a payment P, a rate per period r written as a decimal and n payments at period end, the future value is `FV = P × ((1 + r)^n − 1) / r`. For payments at the start, multiply by `1 + r`. In both cases `PV = FV / (1 + r)^n`. The calculator uses unrounded amounts before rounding each result to two decimal places.
 
-The term and rate are fixed. Fees, taxes, inflation and lifetime insurance benefits are excluded. For irregular payments, use the [NPV calculator](../npv-calculator/). To combine an opening deposit with regular savings, use the [compound interest calculator](../compound-interest-calculator/).
+The term and rate are fixed. Fees, taxes, inflation and lifetime insurance benefits are excluded. For varying amounts at regular intervals, use the [NPV calculator](../npv-calculator/). Enter 0 for periods without payments. To combine an opening deposit with regular savings, use the [compound interest calculator](../compound-interest-calculator/).

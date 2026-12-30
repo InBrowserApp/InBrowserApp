@@ -14,4 +14,4 @@ Bei einer vorschüssigen Rente erfolgt die erste Zahlung heute. Jede Zahlung wir
 
 Für Zahlung P, Periodenzins r als Dezimalzahl und n Zahlungen am Periodenende ist der Endwert `FV = P × ((1 + r)^n − 1) / r`. Bei Zahlung am Anfang multipliziere mit `1 + r`. In beiden Fällen gilt `PV = FV / (1 + r)^n`. Der Rechner verwendet ungerundete Beträge und rundet jedes Ergebnis auf zwei Nachkommastellen.
 
-Laufzeit und Zins sind fest. Gebühren, Steuern, Inflation und lebenslange Versicherungsleistungen sind ausgeschlossen. Für unregelmäßige Zahlungen nutze den [Kapitalwertrechner](../npv-calculator/). Für eine Einlage mit regelmäßigem Sparen nutze den [Zinseszinsrechner](../compound-interest-calculator/).
+Laufzeit und Zins sind fest. Gebühren, Steuern, Inflation und lebenslange Versicherungsleistungen sind ausgeschlossen. Für wechselnde Beträge in gleichen Abständen nutze den [Kapitalwertrechner](../npv-calculator/). Gib für Zeiträume ohne Zahlung jeweils 0 ein. Für eine Einlage mit regelmäßigem Sparen nutze den [Zinseszinsrechner](../compound-interest-calculator/).
