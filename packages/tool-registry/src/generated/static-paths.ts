@@ -141038,6 +141038,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "twitter-archive-to-csv",
+    language: "ar",
+  },
+  {
+    slug: "twitter-archive-to-csv",
+    language: "de",
+  },
+  {
+    slug: "twitter-archive-to-csv",
+    language: "en",
+  },
+  {
+    slug: "twitter-archive-to-csv",
+    language: "es",
+  },
+  {
+    slug: "twitter-archive-to-csv",
+    language: "fr",
+  },
+  {
+    slug: "twitter-archive-to-csv",
+    language: "he",
+  },
+  {
+    slug: "twitter-archive-to-csv",
+    language: "hi",
+  },
+  {
+    slug: "twitter-archive-to-csv",
+    language: "id",
+  },
+  {
+    slug: "twitter-archive-to-csv",
+    language: "it",
+  },
+  {
+    slug: "twitter-archive-to-csv",
+    language: "ja",
+  },
+  {
+    slug: "twitter-archive-to-csv",
+    language: "ko",
+  },
+  {
+    slug: "twitter-archive-to-csv",
+    language: "ms",
+  },
+  {
+    slug: "twitter-archive-to-csv",
+    language: "nl",
+  },
+  {
+    slug: "twitter-archive-to-csv",
+    language: "no",
+  },
+  {
+    slug: "twitter-archive-to-csv",
+    language: "pl",
+  },
+  {
+    slug: "twitter-archive-to-csv",
+    language: "pt",
+  },
+  {
+    slug: "twitter-archive-to-csv",
+    language: "ru",
+  },
+  {
+    slug: "twitter-archive-to-csv",
+    language: "sv",
+  },
+  {
+    slug: "twitter-archive-to-csv",
+    language: "th",
+  },
+  {
+    slug: "twitter-archive-to-csv",
+    language: "tr",
+  },
+  {
+    slug: "twitter-archive-to-csv",
+    language: "vi",
+  },
+  {
+    slug: "twitter-archive-to-csv",
+    language: "zh-CN",
+  },
+  {
+    slug: "twitter-archive-to-csv",
+    language: "zh-TW",
+  },
+  {
     slug: "two-sample-t-test-calculator",
     language: "ar",
   },

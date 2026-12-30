@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Apri file dei post",
+  "changeFile": "Sostituisci file",
+  "dropHint": "Estrai prima lo ZIP dell’archivio X. Trascina tweets.js o seleziona insieme tutti i file dei post nella cartella data.",
+  "privacy": "I file rimangono nel browser. Il convertitore legge i dati senza eseguire script o aprire link.",
+  "example": "Prova un esempio",
+  "clear": "Cancella",
+  "download": "Scarica CSV",
+  "busy": "Conversione dei post…",
+  "error": "Seleziona tweets.js, tweet.js o i file tweets-part dall’archivio estratto. Verifica che siano completi.",
+  "large": "Seleziona meno file. Usa fino a 128 MiB e 100.000 record totali. File molto complessi o risultati grandi possono superare il limite.",
+  "empty": "Nessun post leggibile trovato in questi file.",
+  "total": "Post",
+  "skipped": "Record omessi",
+  "preview": "Primi 10 post. Importa le colonne ID come testo nel foglio di calcolo per conservare tutte le cifre.",
+  "time": "Ora (UTC)",
+  "content": "Testo del post",
+  "likes": "Mi piace",
+  "reposts": "Repost"
+}

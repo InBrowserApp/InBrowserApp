@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Gönderi dosyalarını aç",
+  "changeFile": "Dosyaları değiştir",
+  "dropHint": "Önce X arşivi ZIP dosyasını çıkarın. tweets.js dosyasını bırakın veya data klasöründeki tüm gönderi dosyalarını birlikte seçin.",
+  "privacy": "Dosyalar tarayıcınızda kalır. Dönüştürücü betikleri çalıştırmadan veya bağlantıları açmadan verileri okur.",
+  "example": "Örneği dene",
+  "clear": "Temizle",
+  "download": "CSV indir",
+  "busy": "Gönderiler dönüştürülüyor…",
+  "error": "Çıkarılan arşivden tweets.js, tweet.js veya tweets-part dosyalarını seçin. Dosyaların eksiksiz olduğunu kontrol edin.",
+  "large": "Daha az dosya seçin. Toplamda en fazla 128 MiB ve 100.000 kayıt kullanın. Çok karmaşık dosyalar veya büyük sonuçlar sınırı aşabilir.",
+  "empty": "Bu dosyalarda okunabilir gönderi bulunamadı.",
+  "total": "Gönderiler",
+  "skipped": "Atlanan kayıtlar",
+  "preview": "İlk 10 gönderi. Tüm rakamları korumak için elektronik tabloda kimlik sütunlarını metin olarak içe aktarın.",
+  "time": "Saat (UTC)",
+  "content": "Gönderi metni",
+  "likes": "Beğeniler",
+  "reposts": "Yeniden gönderiler"
+}

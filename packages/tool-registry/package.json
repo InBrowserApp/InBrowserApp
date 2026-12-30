@@ -1540,6 +1540,7 @@
     "@tool/truth-table-generator": "workspace:*",
     "@tool/tuck-end-box-dieline-generator": "workspace:*",
     "@tool/tv-size-distance-calculator": "workspace:*",
+    "@tool/twitter-archive-to-csv": "workspace:*",
     "@tool/two-sample-t-test-calculator": "workspace:*",
     "@tool/txt-to-docx-converter": "workspace:*",
     "@tool/txt-to-epub-converter": "workspace:*",

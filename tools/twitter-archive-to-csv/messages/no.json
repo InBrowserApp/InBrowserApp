@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Åpne innleggsfiler",
+  "changeFile": "Erstatt filer",
+  "dropHint": "Pakk først ut X-arkivets ZIP. Slipp tweets.js eller velg alle innleggsfiler fra data-mappen samlet.",
+  "privacy": "Filene blir i nettleseren. Konvertereren leser data uten å kjøre skript eller åpne lenker.",
+  "example": "Prøv et eksempel",
+  "clear": "Tøm",
+  "download": "Last ned CSV",
+  "busy": "Konverterer innlegg…",
+  "error": "Velg tweets.js, tweet.js eller tweets-part-filer fra utpakket arkiv. Kontroller at filene er komplette.",
+  "large": "Velg færre filer. Bruk opptil 128 MiB og 100 000 poster totalt. Svært komplekse filer eller store resultater kan overskride grensen.",
+  "empty": "Fant ingen lesbare innlegg.",
+  "total": "Innlegg",
+  "skipped": "Utelatte poster",
+  "preview": "De første 10 innleggene. Importer ID-kolonner som tekst for å bevare alle sifre.",
+  "time": "Tid (UTC)",
+  "content": "Innleggstekst",
+  "likes": "Likerklikk",
+  "reposts": "Reposter"
+}

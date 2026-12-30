@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Post-Dateien öffnen",
+  "changeFile": "Dateien ersetzen",
+  "dropHint": "Entpacke zuerst das X-Archiv. Lege tweets.js ab oder wähle alle Post-Dateien im Ordner data zusammen.",
+  "privacy": "Dateien bleiben im Browser. Der Konverter liest Daten ohne Skripte auszuführen oder Links zu öffnen.",
+  "example": "Beispiel testen",
+  "clear": "Leeren",
+  "download": "CSV herunterladen",
+  "busy": "Posts werden umgewandelt…",
+  "error": "Wähle tweets.js, tweet.js oder tweets-part-Dateien aus dem entpackten Archiv. Prüfe, ob die Dateien vollständig sind.",
+  "large": "Wähle weniger Dateien. Nutze insgesamt höchstens 128 MiB und 100.000 Datensätze. Sehr komplexe Dateien oder große Ergebnisse können das Limit überschreiten.",
+  "empty": "Keine lesbaren Posts gefunden.",
+  "total": "Posts",
+  "skipped": "Ausgelassene Datensätze",
+  "preview": "Erste 10 Posts. Importiere ID-Spalten als Text, um alle Ziffern zu erhalten.",
+  "time": "Zeit (UTC)",
+  "content": "Posttext",
+  "likes": "Likes",
+  "reposts": "Reposts"
+}

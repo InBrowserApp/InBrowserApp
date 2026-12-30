@@ -1,0 +1,4 @@
+{
+  "name": "แปลงคลัง Twitter เป็น CSV",
+  "description": "แปลง tweets.js จากคลัง X (เดิมคือ Twitter) เป็น CSV สำหรับ Excel หรือ Google Sheets รวมไฟล์โพสต์พร้อมเวลา ข้อความ ID ยอดถูกใจ รีโพสต์ และลิงก์ในเครื่อง"
+}

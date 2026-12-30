@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Abrir arquivos de posts",
+  "changeFile": "Substituir arquivos",
+  "dropHint": "Extraia primeiro o ZIP do arquivo do X. Solte tweets.js ou selecione juntos todos os arquivos de posts da pasta data.",
+  "privacy": "Os arquivos permanecem no navegador. O conversor lê os dados sem executar scripts ou abrir links.",
+  "example": "Experimentar um exemplo",
+  "clear": "Limpar",
+  "download": "Baixar CSV",
+  "busy": "Convertendo posts…",
+  "error": "Selecione tweets.js, tweet.js ou arquivos tweets-part do arquivo extraído. Verifique se estão completos.",
+  "large": "Selecione menos arquivos. Use até 128 MiB e 100.000 registros no total. Arquivos muito complexos ou resultados grandes podem exceder o limite.",
+  "empty": "Nenhum post legível encontrado nesses arquivos.",
+  "total": "Posts",
+  "skipped": "Registros omitidos",
+  "preview": "Primeiros 10 posts. Importe colunas de ID como texto na planilha para preservar todos os dígitos.",
+  "time": "Hora (UTC)",
+  "content": "Texto do post",
+  "likes": "Curtidas",
+  "reposts": "Reposts"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Twitter Arşivini CSV’ye Dönüştür",
+  "description": "X (Twitter) arşivindeki tweets.js dosyasını Excel veya Google Sheets için CSV’ye dönüştürün. Gönderi dosyalarını zaman damgaları, metin, kimlikler, beğeniler ve bağlantılarla yerel olarak birleştirin."
+}

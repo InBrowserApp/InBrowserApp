@@ -1,0 +1,4 @@
+{
+  "name": "TwitterアーカイブをCSVに変換",
+  "description": "X（旧Twitter）のアーカイブのtweets.jsをExcelやGoogleスプレッドシート用CSVに変換。時刻、本文、ID、いいね、リポスト、リンクを含むファイルをローカルでまとめます。"
+}

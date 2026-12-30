@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Öppna inläggsfiler",
+  "changeFile": "Ersätt filer",
+  "dropHint": "Packa först upp X-arkivets ZIP. Släpp tweets.js eller välj alla inläggsfiler från mappen data tillsammans.",
+  "privacy": "Filerna stannar i webbläsaren. Konverteraren läser data utan att köra skript eller öppna länkar.",
+  "example": "Prova ett exempel",
+  "clear": "Rensa",
+  "download": "Ladda ner CSV",
+  "busy": "Konverterar inlägg…",
+  "error": "Välj tweets.js, tweet.js eller tweets-part-filer från det uppackade arkivet. Kontrollera att filerna är fullständiga.",
+  "large": "Välj färre filer. Använd högst 128 MiB och 100 000 poster totalt. Mycket komplexa filer eller stora resultat kan överskrida gränsen.",
+  "empty": "Inga läsbara inlägg hittades.",
+  "total": "Inlägg",
+  "skipped": "Utelämnade poster",
+  "preview": "De första 10 inläggen. Importera ID-kolumner som text för att behålla alla siffror.",
+  "time": "Tid (UTC)",
+  "content": "Inläggstext",
+  "likes": "Gilla-markeringar",
+  "reposts": "Återpubliceringar"
+}

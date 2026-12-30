@@ -1,0 +1,4 @@
+{
+  "name": "Twitter 档案转 CSV",
+  "description": "将 X（Twitter）档案中的 tweets.js 转换为适用于 Excel 或 Google 表格的 CSV。在本地合并帖子文件，保留时间戳、文本、ID、点赞、转发和链接。"
+}
