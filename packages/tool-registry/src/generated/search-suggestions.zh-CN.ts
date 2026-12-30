@@ -4464,6 +4464,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "MBOX 转 CSV",
+    slug: "mbox-to-csv-converter",
+  },
+  {
+    category: "document",
     name: "MBOX 转 EML 转换器",
     slug: "mbox-to-eml-converter",
   },
