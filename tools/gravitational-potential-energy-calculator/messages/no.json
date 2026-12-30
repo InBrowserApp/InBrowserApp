@@ -1,0 +1,19 @@
+{
+  "solve": "Finn",
+  "energy": "Endring i potensiell energi",
+  "mass": "Masse",
+  "height": "Høydeendring",
+  "gravity": "Tyngdeakselerasjon",
+  "unit": "Enhet for {field}",
+  "hint": "Bruk positiv høydeendring ved løft og negativ ved senking.",
+  "invalid": "Skriv inn et desimaltall uten tusenskilletegn.",
+  "positive": "Masse og tyngdeakselerasjon må være større enn null.",
+  "impossible": "For positiv masse må energi- og høydeendringen ha samme fortegn og begge være ulike null.",
+  "indeterminate": "Uten endring i høyde eller energi kan massen ikke bestemmes.",
+  "empty": "Fyll inn de kjente verdiene for å se resultatet.",
+  "clear": "Tøm",
+  "example": "Prøv et eksempel",
+  "copy": "Kopier beregning",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

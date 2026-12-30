@@ -1,0 +1,19 @@
+{
+  "solve": "Oblicz",
+  "energy": "Zmiana energii potencjalnej",
+  "mass": "Masa",
+  "height": "Zmiana wysokości",
+  "gravity": "Przyspieszenie grawitacyjne",
+  "unit": "Jednostka: {field}",
+  "hint": "Dla podnoszenia podaj dodatnią, a dla opuszczania ujemną zmianę wysokości.",
+  "invalid": "Wpisz liczbę dziesiętną bez separatorów tysięcy.",
+  "positive": "Masa i przyspieszenie grawitacyjne muszą być większe od zera.",
+  "impossible": "Dla dodatniej masy zmiany energii i wysokości muszą mieć ten sam znak i być różne od zera.",
+  "indeterminate": "Bez zmiany wysokości i energii nie można wyznaczyć masy.",
+  "empty": "Wpisz znane wartości, aby zobaczyć wynik.",
+  "clear": "Wyczyść",
+  "example": "Wypróbuj przykład",
+  "copy": "Kopiuj obliczenie",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

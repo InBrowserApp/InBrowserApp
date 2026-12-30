@@ -1,0 +1,19 @@
+{
+  "solve": "Cari",
+  "energy": "Perubahan energi potensial",
+  "mass": "Massa",
+  "height": "Perubahan ketinggian",
+  "gravity": "Percepatan gravitasi",
+  "unit": "Satuan {field}",
+  "hint": "Gunakan perubahan ketinggian positif untuk naik dan negatif untuk turun.",
+  "invalid": "Masukkan angka desimal tanpa pemisah ribuan.",
+  "positive": "Massa dan percepatan gravitasi harus lebih besar dari nol.",
+  "impossible": "Untuk massa positif, perubahan energi dan ketinggian harus bertanda sama dan keduanya bukan nol.",
+  "indeterminate": "Massa tidak dapat ditentukan jika ketinggian dan energi tidak berubah.",
+  "empty": "Isi nilai yang diketahui untuk melihat hasil.",
+  "clear": "Hapus",
+  "example": "Coba contoh",
+  "copy": "Salin perhitungan",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin"
+}

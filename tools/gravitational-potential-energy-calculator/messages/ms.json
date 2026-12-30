@@ -1,0 +1,19 @@
+{
+  "solve": "Cari",
+  "energy": "Perubahan tenaga keupayaan",
+  "mass": "Jisim",
+  "height": "Perubahan ketinggian",
+  "gravity": "Pecutan graviti",
+  "unit": "Unit untuk {field}",
+  "hint": "Gunakan perubahan ketinggian positif untuk naik dan negatif untuk turun.",
+  "invalid": "Masukkan nombor perpuluhan tanpa pemisah ribu.",
+  "positive": "Jisim dan pecutan graviti mesti lebih besar daripada sifar.",
+  "impossible": "Bagi jisim positif, perubahan tenaga dan ketinggian mesti sama tanda dan kedua-duanya bukan sifar.",
+  "indeterminate": "Jisim tidak dapat ditentukan jika ketinggian dan tenaga tidak berubah.",
+  "empty": "Isi nilai yang diketahui untuk melihat hasil.",
+  "clear": "Kosongkan",
+  "example": "Cuba contoh",
+  "copy": "Salin pengiraan",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

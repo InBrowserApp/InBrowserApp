@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore dell’energia potenziale gravitazionale",
+  "description": "Calcola la variazione di energia potenziale gravitazionale con ΔU = mgΔh, oppure ricava la massa o la variazione di altezza. Usa la gravità terrestre o inserisci un altro valore."
+}

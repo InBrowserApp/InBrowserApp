@@ -1,0 +1,19 @@
+{
+  "solve": "Calculer",
+  "energy": "Variation d’énergie potentielle",
+  "mass": "Masse",
+  "height": "Variation de hauteur",
+  "gravity": "Pesanteur",
+  "unit": "Unité de {field}",
+  "hint": "Utilisez une variation de hauteur positive pour une montée et négative pour une descente.",
+  "invalid": "Saisissez un nombre décimal sans séparateur de milliers.",
+  "positive": "La masse et la pesanteur doivent être supérieures à zéro.",
+  "impossible": "Pour une masse positive, les variations d’énergie et de hauteur doivent être non nulles et de même signe.",
+  "indeterminate": "Sans variation de hauteur ni d’énergie, la masse ne peut pas être déterminée.",
+  "empty": "Saisissez les valeurs connues pour voir le résultat.",
+  "clear": "Effacer",
+  "example": "Essayer un exemple",
+  "copy": "Copier le calcul",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

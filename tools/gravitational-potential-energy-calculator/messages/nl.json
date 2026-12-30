@@ -1,0 +1,19 @@
+{
+  "solve": "Bereken",
+  "energy": "Verandering in zwaarte-energie",
+  "mass": "Massa",
+  "height": "Hoogteverandering",
+  "gravity": "Valversnelling",
+  "unit": "Eenheid voor {field}",
+  "hint": "Gebruik een positieve hoogteverandering bij stijgen en een negatieve bij dalen.",
+  "invalid": "Vul een decimaal getal zonder duizendtalscheiding in.",
+  "positive": "Massa en valversnelling moeten groter zijn dan nul.",
+  "impossible": "Bij een positieve massa moeten de energie- en hoogteverandering hetzelfde teken hebben en beide ongelijk zijn aan nul.",
+  "indeterminate": "Zonder hoogte- of energieverandering kan de massa niet worden bepaald.",
+  "empty": "Vul de bekende waarden in om het resultaat te zien.",
+  "clear": "Wissen",
+  "example": "Probeer een voorbeeld",
+  "copy": "Berekening kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

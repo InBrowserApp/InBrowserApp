@@ -1,0 +1,19 @@
+{
+  "solve": "Beräkna",
+  "energy": "Ändring i potentiell energi",
+  "mass": "Massa",
+  "height": "Höjdändring",
+  "gravity": "Tyngdacceleration",
+  "unit": "Enhet för {field}",
+  "hint": "Ange en positiv höjdändring vid lyft och en negativ vid sänkning.",
+  "invalid": "Ange ett decimaltal utan tusentalsavgränsare.",
+  "positive": "Massa och tyngdacceleration måste vara större än noll.",
+  "impossible": "För en positiv massa måste energi- och höjdändringen ha samma tecken och båda vara skilda från noll.",
+  "indeterminate": "Utan ändring i höjd eller energi kan massan inte bestämmas.",
+  "empty": "Fyll i de kända värdena för att se resultatet.",
+  "clear": "Rensa",
+  "example": "Prova ett exempel",
+  "copy": "Kopiera beräkning",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}
