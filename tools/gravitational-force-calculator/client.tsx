@@ -18,6 +18,14 @@ const panel = "grid min-w-0 gap-4 rounded-xl border p-4 sm:p-5"
 const action = "h-auto min-h-11 max-w-full whitespace-normal"
 const metrics = ["force", "a1", "a2"] as const
 
+// Keep powers intact when a single result is selected and pasted as plain text.
+function superscript(power: number) {
+  return String(power).replace(
+    /[0-9-]/g,
+    (c) => "⁰¹²³⁴⁵⁶⁷⁸⁹⁻"["0123456789-".indexOf(c)]!
+  )
+}
+
 export default function GravitationalForceCalculator({
   lang,
   messages: m,
@@ -52,7 +60,7 @@ export default function GravitationalForceCalculator({
         <>
           {number}{" "}
           <span className="whitespace-nowrap">
-            × 10<sup>{power}</sup>
+            × 10{superscript(power)}
             {suffix}
           </span>
         </>

@@ -17,7 +17,7 @@ it("converts units, copies the result and removes stale output while editing", (
     fireEvent.change(screen.getByLabelText(name), { target: { value } })
   const force = () => screen.getAllByRole("definition")[0]!.textContent
   click(m.example)
-  expect(force()).toContain("1.001145")
+  expect(force()).toBe("1.001145 × 10⁻¹⁰ N")
   click(m.copy)
   expect(writeText).toHaveBeenCalledWith(
     expect.stringContaining("1.001145e-10 N")
