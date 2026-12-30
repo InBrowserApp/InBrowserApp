@@ -56,7 +56,7 @@ export default function CollisionCalculator({
       second = format(b, 21)
       if (first === second) {
         return [
-          first + " " + unit,
+          `≈ ${first} ${unit}`,
           `≈ ${second} ${unit} (${difference()} ${unit})`,
         ]
       }
@@ -113,7 +113,7 @@ export default function CollisionCalculator({
             : "grid min-w-0 gap-1.5"
         }
       >
-        <Label htmlFor={id + key} className="flex-wrap">
+        <Label htmlFor={id + key} className="flex-wrap gap-y-1 leading-snug">
           {m[key]}
           {unit && (
             <bdi dir="ltr" className="text-muted-foreground">
@@ -176,7 +176,7 @@ export default function CollisionCalculator({
         </div>
         {mode === "custom" && field("e", "")}
         <p className="text-sm text-muted-foreground">{m.direction}</p>
-        <div className="grid min-w-0 grid-cols-2 gap-3">
+        <div className="grid min-w-0 grid-cols-[minmax(0,2fr)_minmax(0,3fr)] gap-3 sm:grid-cols-2">
           {field("m1", "kg")}
           {field("u1", "m/s")}
           {field("m2", "kg")}
