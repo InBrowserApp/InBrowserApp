@@ -1,12 +1,15 @@
 import { parseDecimalText } from "@workspace/localized-number"
 
 export const fields = ["air", "humidity", "volume", "target"] as const
-export type Field = (typeof fields)[number]
+const cubicFoot = 0.028316846592
 export const options = { air: ["°C", "°F"], volume: ["m³", "ft³"] } as const
 export const defaults = { air: "°C", volume: "m³" }
 export const blank = { air: "", humidity: "", volume: "", target: "" }
 export const example = { air: "20", humidity: "50", volume: "50", target: "30" }
-export type Values = Record<Field, string | number>
+export type Values = Record<keyof typeof defaults, string | number> & {
+  humidity: string
+  target: string
+}
 
 function read(value: string | number, lang: string) {
   if (typeof value === "number") return value
@@ -21,7 +24,10 @@ function read(value: string | number, lang: string) {
     lang,
     { allowGrouping: false }
   )
-  return parsed.kind === "valid" ? Number(parsed.value) : NaN
+  if (parsed.kind !== "valid") return NaN
+  // Leave a guard digit for temperature conversion near the range limits.
+  const digits = parsed.value.replace(/\D/g, "").replace(/^0+|0+$/g, "")
+  return digits.length <= 14 ? Number(parsed.value) : NaN
 }
 // Store converted readings in base units so switching units never compounds rounding.
 function base(
@@ -34,10 +40,10 @@ function base(
   const n = read(value, lang)
   if (n === null || typeof value === "number" || units[k] === defaults[k])
     return n
-  return k === "air" ? ((n - 32) * 5) / 9 : n * 0.028316846592
+  return k === "air" ? ((n - 32) * 5) / 9 : n * cubicFoot
 }
 export function display(
-  k: Field,
+  k: keyof typeof defaults,
   input: Values,
   units: typeof defaults,
   lang: string
@@ -48,10 +54,10 @@ export function display(
     k === "air" && units.air === "°F"
       ? (n * 9) / 5 + 32
       : k === "volume" && units.volume === "ft³"
-        ? n / 0.028316846592
+        ? n / cubicFoot
         : n
   return value.toLocaleString(lang, {
-    maximumSignificantDigits: 10,
+    maximumSignificantDigits: k === "air" ? 15 : 10,
     useGrouping: false,
   })
 }

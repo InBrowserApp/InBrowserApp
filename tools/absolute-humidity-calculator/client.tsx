@@ -32,7 +32,11 @@ export default function AbsoluteHumidityCalculator({
   const [units, setUnits] = useState(defaults)
   const { errors, converted, result } = calculate(input, units, lang)
   const empty = fields.every((k) => !String(input[k]).trim())
-  const value = (k: (typeof fields)[number]) => display(k, input, units, lang)
+  const values = {
+    ...input,
+    air: display("air", input, units, lang),
+    volume: display("volume", input, units, lang),
+  }
   function format(n: number, unit: string) {
     return (
       Math.abs(n).toLocaleString(
@@ -62,13 +66,18 @@ export default function AbsoluteHumidityCalculator({
   const copy = result
     ? [
         ...fields
-          .filter((k) => value(k).trim())
-          .map((k) => [
-            m[k],
-            value(k).trim() +
-              " " +
-              (k === "volume" || k === "air" ? units[k] : "%"),
-          ]),
+          .filter((k) => values[k].trim())
+          .map((k) => {
+            const v = values[k].trim()
+            return [
+              m[k],
+              k === "air" || k === "volume"
+                ? v + " " + units[k]
+                : lang === "tr"
+                  ? "%" + v
+                  : v + " %",
+            ]
+          }),
         [m.result, format(result.density, "g/m³")],
         ...rows,
       ]
@@ -114,7 +123,7 @@ export default function AbsoluteHumidityCalculator({
                   className="h-11 tabular-nums md:text-base"
                   inputMode="decimal"
                   ref={k === "air" ? first : undefined}
-                  value={value(k)}
+                  value={values[k]}
                   autoComplete="off"
                   aria-invalid={errors[k]}
                   aria-describedby={errors[k] ? id + k + "error" : undefined}

@@ -57,3 +57,23 @@ it("validates the readings before calculating", () => {
   for (const air of ["?", "9".repeat(30), "2e1"])
     expect(calculate({ ...example, air }, defaults, "en").errors.air).toBe(true)
 })
+it("keeps out-of-range readings distinct from rounded endpoints", () => {
+  const input = {
+    ...example,
+    air: "60.000000000001",
+    humidity: "100.000000000000001",
+    target: "49.9999999999999999",
+  }
+  const { errors, converted } = calculate(input, defaults, "en")
+  expect(errors).toMatchObject({ air: true, humidity: true, target: true })
+  expect(
+    Number(
+      display(
+        "air",
+        { ...input, air: converted.air! },
+        { ...defaults, air: "°F" },
+        "en"
+      )
+    )
+  ).toBeGreaterThan(140)
+})

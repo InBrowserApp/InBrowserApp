@@ -54,3 +54,11 @@ it("copies the readings and signed intent in RTL and displays tiny quantities", 
   edit(m.humidity + " (%)", "25")
   edit(m.target + " (%)", "")
 })
+it("places the percent sign before Turkish readings", () => {
+  const writeText = vi.fn().mockResolvedValue(undefined)
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<Client lang="tr" messages={m} />)
+  press(m.example)
+  press(m.copy)
+  expect(writeText).toHaveBeenCalledWith(expect.stringContaining("%50"))
+})
