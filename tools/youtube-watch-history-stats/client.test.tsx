@@ -52,6 +52,18 @@ test("reads equivalent Takeout exports and groups by ID across URL changes", asy
     ],
   })
 })
+test("uses the first available title and channel name in either order", async () => {
+  const sparse = { titleUrl, subtitles: [{ url }] }
+  for (const rows of [
+    [sparse, entry],
+    [entry, sparse],
+  ]) {
+    expect(await read(rows)).toMatchObject({
+      videos: [{ label: "X & Y", count: 2 }],
+      channels: [{ label: "A", count: 2 }],
+    })
+  }
+})
 test("uses ID labels or exact names and caps lists without cutting surrogate pairs", async () => {
   expect(
     await read([

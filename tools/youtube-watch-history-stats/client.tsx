@@ -107,7 +107,7 @@ function Report({
   return (
     <>
       <section className={panel}>
-        <dl role="status" className="grid gap-4 sm:grid-cols-3">
+        <dl aria-live="polite" className="grid gap-4 sm:grid-cols-3">
           {metrics.map((k) => (
             <div
               key={k}

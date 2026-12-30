@@ -1,14 +1,9 @@
 import { writeCsv } from "@workspace/record-csv"
-import { guardCsvDelimiters } from "@workspace/record-csv/preview"
+import { guardCsvDelimiters, previewCell } from "@workspace/record-csv/preview"
 import { readHistory } from "@workspace/youtube-history"
 export type Result =
   | { error: "large" | "error" | "empty" }
   | { total: number; skipped: number; preview: string[][]; file: Blob }
-function previewCell(value: string) {
-  return value.length > 512
-    ? value.slice(0, 511).replace(/[\uD800-\uDBFF]$/, "") + "…"
-    : value
-}
 
 export async function convert(file: File): Promise<Result> {
   const chunks: BlobPart[] = ["\uFEFF"]
