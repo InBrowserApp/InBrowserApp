@@ -24,7 +24,7 @@ export default function CapmCalculator({
   const [mode, setMode] = useState<Mode>("market")
   const [input, setInput] = useState(blank)
   const [editing, setEditing] = useState<Field>()
-  const { result, errors } = calculate(input, mode, lang, editing)
+  const { result, errors, other } = calculate(input, mode, lang, editing)
   const empty = Object.values(input).every((v) => !v.trim())
   const format = new Intl.NumberFormat(lang, {
     style: "percent",
@@ -48,6 +48,19 @@ export default function CapmCalculator({
         )
         .join("\n")
     : ""
+  function switchMode(next: Mode) {
+    if (other) {
+      const value = new Intl.NumberFormat(lang, {
+        useGrouping: false,
+        maximumSignificantDigits: 21,
+      })
+        .format(other.toFixed() as `${number}`)
+        .replace(/\p{Bidi_Control}/gu, "")
+      // Never replace a precise assumption with a rounded conversion.
+      setInput({ ...input, [next]: value.length <= 16 ? value : "" })
+    }
+    setMode(next)
+  }
   function reset(next: typeof blank) {
     setInput(next)
     document.getElementById(id + "riskFree")?.focus()
@@ -110,7 +123,7 @@ export default function CapmCalculator({
                   className="size-4 shrink-0"
                   name={id}
                   checked={mode === key}
-                  onChange={() => setMode(key)}
+                  onChange={() => switchMode(key)}
                 />
                 {m[key]}
               </label>

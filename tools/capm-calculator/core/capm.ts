@@ -16,17 +16,21 @@ export function calculate(
   function read(key: Field) {
     const raw = input[key].trim()
     if (!raw) return
-    const value = raw.length <= 16 && readCell(raw, lang)
+    const text =
+      key === "beta" ? raw : raw.replace(/^[%％٪]|[%％٪]$/u, "").trim()
+    const value = raw.length <= 16 && readCell(text, lang)
     if (value) return new D(value)
     if (key !== editing || !/^[+＋−－-]?[.,٫．，]?$/.test(raw)) errors.push(key)
   }
   const free = read("riskFree")
   const beta = read("beta")
   const assumption = read(mode)
-  if (!free || !beta || !assumption) return { errors }
+  if (!free || !assumption) return { errors }
   const premium = mode === "market" ? assumption.minus(free) : assumption
   const market = free.plus(premium)
+  const other = mode === "market" ? premium : market
+  if (!beta) return { errors, other }
   const extra = beta.times(premium)
   const cost = free.plus(extra)
-  return { errors, result: { cost, extra, premium, market } }
+  return { errors, other, result: { cost, extra, premium, market } }
 }
