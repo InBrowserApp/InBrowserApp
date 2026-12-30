@@ -90,7 +90,10 @@ it("removes stale print content for an invalid week and lets the user recover", 
   fireEvent.click(screen.getByLabelText(m.blank))
   expect(print.disabled).toBe(false)
   fireEvent.click(screen.getByLabelText(m.blank))
-  fireEvent.change(input, { target: { value: "9999-12-25" } })
+  expect(print.disabled).toBe(true)
+  fireEvent.change(screen.getByLabelText(m.start), {
+    target: { value: "9999-12-25" },
+  })
   expect(print.disabled).toBe(false)
   expect(dates(document.querySelector(".timesheet-print")!)[6]).toBe(
     "9999-12-31"

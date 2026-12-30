@@ -123,7 +123,9 @@ export default function WeeklyTimesheet({
       <div className="grid min-w-0 grid-cols-1 items-end gap-3 sm:grid-cols-2 lg:grid-cols-[auto_1fr_1fr_auto]">
         <label className="grid min-w-0 gap-2 text-sm font-medium">
           {m.start}
+          {/* Reset native date segments that can remain visible for an invalid date. */}
           <Input
+            key={blank ? "blank" : "dated"}
             className="h-11 font-normal md:text-base dark:scheme-dark"
             type="date"
             min={MIN_ISO_DATE}
