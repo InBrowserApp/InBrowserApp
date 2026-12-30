@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Elegir copia de marcadores",
+  "changeFile": "Cambiar archivo",
+  "dropHint": "o arrastra aquí una copia de Firefox .jsonlz4 o .json",
+  "privacy": "El archivo permanece en este navegador. Nunca se abren enlaces ni iconos.",
+  "example": "Probar un ejemplo",
+  "clear": "Borrar",
+  "download": "Descargar HTML",
+  "busy": "Leyendo marcadores…",
+  "error": "Elige una copia de marcadores de Firefox (.jsonlz4 o .json). Firefox puede importar archivos HTML directamente.",
+  "large": "Usa una copia de hasta 20 MiB antes y después de descomprimir, con un máximo de 100.000 entradas y 50 niveles de carpetas.",
+  "empty": "No se encontraron enlaces compatibles. Elige una copia con enlaces HTTP o HTTPS sin credenciales incrustadas.",
+  "total": "Marcadores",
+  "skipped": "Entradas omitidas",
+  "preview": "Se muestran los primeros 20 marcadores. El HTML incluye todos los enlaces compatibles.",
+  "folder": "Carpeta",
+  "title": "Título",
+  "sampleFolder": "Lectura",
+  "sampleChild": "Estándares web"
+}

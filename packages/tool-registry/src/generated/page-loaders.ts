@@ -718,6 +718,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "finger-joint-box-generator": () =>
     import("@tool/finger-joint-box-generator/page"),
   "fire-calculator": () => import("@tool/fire-calculator/page"),
+  "firefox-bookmarks-to-html-converter": () =>
+    import("@tool/firefox-bookmarks-to-html-converter/page"),
   "firewood-cord-calculator": () =>
     import("@tool/firewood-cord-calculator/page"),
   "fishers-exact-test-calculator": () =>

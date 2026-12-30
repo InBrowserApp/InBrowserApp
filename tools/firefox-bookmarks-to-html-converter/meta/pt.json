@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de favoritos do Firefox para HTML",
+  "description": "Converta um backup de favoritos do Firefox em JSONLZ4 ou JSON para HTML importável. Visualize pastas e links localmente sem sobrescrever seus favoritos atuais."
+}

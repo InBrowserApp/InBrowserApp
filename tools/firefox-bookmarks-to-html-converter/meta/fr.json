@@ -1,0 +1,4 @@
+{
+  "name": "Convertisseur de marque-pages Firefox en HTML",
+  "description": "Convertissez une sauvegarde de marque-pages Firefox JSONLZ4 ou JSON en HTML importable. Prévisualisez les dossiers et les liens localement sans écraser vos marque-pages actuels."
+}

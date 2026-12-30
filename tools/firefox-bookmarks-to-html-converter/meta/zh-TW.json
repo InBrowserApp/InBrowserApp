@@ -1,0 +1,4 @@
+{
+  "name": "Firefox 書籤轉 HTML 轉換器",
+  "description": "將 Firefox JSONLZ4 或 JSON 書籤備份轉換為可匯入的 HTML。在本機預覽資料夾和連結，無須覆寫現有書籤。"
+}

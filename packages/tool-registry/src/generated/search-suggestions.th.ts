@@ -2683,6 +2683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fire-calculator",
   },
   {
+    category: "web",
+    name: "ตัวแปลงที่คั่นหน้า Firefox เป็น HTML",
+    slug: "firefox-bookmarks-to-html-converter",
+  },
+  {
     category: "math",
     name: "เครื่องคำนวณคอร์ดฟืน",
     slug: "firewood-cord-calculator",

@@ -1,0 +1,4 @@
+{
+  "name": "Convertitore di segnalibri Firefox in HTML",
+  "description": "Converti una copia dei segnalibri Firefox JSONLZ4 o JSON in HTML importabile. Visualizza cartelle e link in locale senza sovrascrivere i segnalibri attuali."
+}

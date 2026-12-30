@@ -1,0 +1,4 @@
+{
+  "name": "Firefox-Lesezeichen in HTML umwandeln",
+  "description": "Wandle eine Firefox-Lesezeichen-Sicherung im JSONLZ4- oder JSON-Format in importierbares HTML um. Sieh dir Ordner und Links lokal an, ohne deine aktuellen Lesezeichen zu überschreiben."
+}

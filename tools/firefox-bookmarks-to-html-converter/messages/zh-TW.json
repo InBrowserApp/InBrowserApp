@@ -1,0 +1,20 @@
+{
+  "chooseFile": "選擇書籤備份",
+  "changeFile": "更換檔案",
+  "dropHint": "或將 Firefox .jsonlz4 或 .json 備份拖放到這裡",
+  "privacy": "檔案留在此瀏覽器中，不會開啟連結或圖示。",
+  "example": "試用範例",
+  "clear": "清除",
+  "download": "下載 HTML",
+  "busy": "正在讀取書籤…",
+  "error": "請選擇 Firefox 書籤備份（.jsonlz4 或 .json）。Firefox 可直接匯入 HTML 檔案。",
+  "large": "備份解壓縮前後均不得超過 20 MiB，最多包含 100,000 個項目及 50 層資料夾。",
+  "empty": "找不到支援的連結。請選擇含有 HTTP 或 HTTPS 連結的備份，連結中不得包含登入資訊。",
+  "total": "書籤",
+  "skipped": "略過的項目",
+  "preview": "只顯示前 20 個書籤。HTML 檔包含所有支援的連結。",
+  "folder": "資料夾",
+  "title": "標題",
+  "sampleFolder": "閱讀",
+  "sampleChild": "網頁標準"
+}

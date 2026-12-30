@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Yer imi yedeği seç",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": "veya bir Firefox .jsonlz4 ya da .json yedeğini buraya bırakın",
+  "privacy": "Dosyanız bu tarayıcıda kalır. Bağlantılar ve simgeler açılmaz.",
+  "example": "Örneği deneyin",
+  "clear": "Temizle",
+  "download": "HTML indir",
+  "busy": "Yer imleri okunuyor…",
+  "error": "Bir Firefox yer imi yedeği (.jsonlz4 veya .json) seçin. Firefox HTML dosyalarını doğrudan içe aktarabilir.",
+  "large": "Sıkıştırma açılmadan önce ve açıldıktan sonra en fazla 20 MiB olan, en çok 100.000 kayıt ve 50 klasör düzeyi içeren bir yedek kullanın.",
+  "empty": "Desteklenen bağlantı bulunamadı. Gömülü oturum açma bilgileri içermeyen HTTP veya HTTPS bağlantılarına sahip bir yedek seçin.",
+  "total": "Yer imleri",
+  "skipped": "Atlanan öğeler",
+  "preview": "İlk 20 yer imi gösteriliyor. HTML dosyası desteklenen tüm bağlantıları içerir.",
+  "folder": "Klasör",
+  "title": "Başlık",
+  "sampleFolder": "Okuma",
+  "sampleChild": "Web standartları"
+}

@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Velg en sikkerhetskopi av bokmerker",
+  "changeFile": "Bytt fil",
+  "dropHint": "eller slipp en Firefox-sikkerhetskopi i .jsonlz4- eller .json-format her",
+  "privacy": "Filen blir i nettleseren. Lenker og ikoner åpnes aldri.",
+  "example": "Prøv et eksempel",
+  "clear": "Tøm",
+  "download": "Last ned HTML",
+  "busy": "Leser bokmerker…",
+  "error": "Velg en sikkerhetskopi av Firefox-bokmerker (.jsonlz4 eller .json). Firefox kan importere HTML-filer direkte.",
+  "large": "Bruk en sikkerhetskopi på opptil 20 MiB før og etter dekomprimering, med høyst 100 000 oppføringer og 50 mappenivåer.",
+  "empty": "Fant ingen støttede lenker. Velg en sikkerhetskopi med HTTP- eller HTTPS-lenker uten innebygde påloggingsopplysninger.",
+  "total": "Bokmerker",
+  "skipped": "Utelatte oppføringer",
+  "preview": "Viser de første 20 bokmerkene. HTML-filen inneholder alle støttede lenker.",
+  "folder": "Mappe",
+  "title": "Tittel",
+  "sampleFolder": "Lesing",
+  "sampleChild": "Nettstandarder"
+}

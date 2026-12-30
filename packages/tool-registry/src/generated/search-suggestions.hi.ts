@@ -2683,6 +2683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fire-calculator",
   },
   {
+    category: "web",
+    name: "Firefox बुकमार्क से HTML कन्वर्टर",
+    slug: "firefox-bookmarks-to-html-converter",
+  },
+  {
     category: "math",
     name: "जलाऊ लकड़ी का आयतन कैलकुलेटर",
     slug: "firewood-cord-calculator",

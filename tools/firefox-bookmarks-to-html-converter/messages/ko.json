@@ -1,0 +1,20 @@
+{
+  "chooseFile": "북마크 백업 선택",
+  "changeFile": "파일 변경",
+  "dropHint": "또는 Firefox .jsonlz4 또는 .json 백업을 여기에 놓으세요",
+  "privacy": "파일은 이 브라우저에 남습니다. 링크와 아이콘은 열지 않습니다.",
+  "example": "예시 사용",
+  "clear": "지우기",
+  "download": "HTML 다운로드",
+  "busy": "북마크 읽는 중…",
+  "error": "Firefox 북마크 백업(.jsonlz4 또는 .json)을 선택하세요. Firefox는 HTML 파일을 직접 가져올 수 있습니다.",
+  "large": "압축 해제 전후 모두 20 MiB 이하이고 항목이 최대 100,000개, 폴더 깊이가 최대 50단계인 백업을 사용하세요.",
+  "empty": "지원되는 링크를 찾을 수 없습니다. 로그인 정보가 포함되지 않은 HTTP 또는 HTTPS 링크가 있는 백업을 선택하세요.",
+  "total": "북마크",
+  "skipped": "건너뛴 항목",
+  "preview": "처음 20개 북마크가 표시됩니다. HTML에는 지원되는 모든 링크가 포함됩니다.",
+  "folder": "폴더",
+  "title": "제목",
+  "sampleFolder": "읽을거리",
+  "sampleChild": "웹 표준"
+}

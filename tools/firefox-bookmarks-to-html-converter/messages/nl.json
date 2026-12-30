@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Back-up van bladwijzers kiezen",
+  "changeFile": "Bestand wijzigen",
+  "dropHint": "of zet hier een Firefox-back-up .jsonlz4 of .json neer",
+  "privacy": "Je bestand blijft in deze browser. Links en pictogrammen worden nooit geopend.",
+  "example": "Voorbeeld proberen",
+  "clear": "Wissen",
+  "download": "HTML downloaden",
+  "busy": "Bladwijzers lezen…",
+  "error": "Kies een Firefox-bladwijzerback-up (.jsonlz4 of .json). Firefox kan HTML-bestanden rechtstreeks importeren.",
+  "large": "Gebruik een back-up van maximaal 20 MiB vóór en na decompressie, met maximaal 100.000 items en 50 mapniveaus.",
+  "empty": "Geen ondersteunde links gevonden. Kies een back-up met HTTP- of HTTPS-links zonder ingesloten inloggegevens.",
+  "total": "Bladwijzers",
+  "skipped": "Overgeslagen items",
+  "preview": "Je ziet de eerste 20 bladwijzers. Het HTML-bestand bevat alle ondersteunde links.",
+  "folder": "Map",
+  "title": "Titel",
+  "sampleFolder": "Lezen",
+  "sampleChild": "Webstandaarden"
+}

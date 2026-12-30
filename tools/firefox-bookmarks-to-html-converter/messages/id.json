@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Pilih cadangan bookmark",
+  "changeFile": "Ganti file",
+  "dropHint": "atau letakkan cadangan Firefox .jsonlz4 atau .json di sini",
+  "privacy": "File tetap di browser ini. Tautan dan ikon tidak pernah dibuka.",
+  "example": "Coba contoh",
+  "clear": "Hapus",
+  "download": "Unduh HTML",
+  "busy": "Membaca bookmark…",
+  "error": "Pilih cadangan markah Firefox (.jsonlz4 atau .json). Firefox dapat mengimpor berkas HTML secara langsung.",
+  "large": "Gunakan cadangan hingga 20 MiB sebelum dan sesudah dekompresi, dengan maksimal 100.000 entri dan 50 tingkat folder.",
+  "empty": "Tidak ada tautan yang didukung. Pilih cadangan berisi tautan HTTP atau HTTPS tanpa informasi login yang disematkan.",
+  "total": "Bookmark",
+  "skipped": "Entri yang dilewati",
+  "preview": "20 bookmark pertama ditampilkan. HTML berisi semua tautan yang didukung.",
+  "folder": "Folder",
+  "title": "Judul",
+  "sampleFolder": "Bacaan",
+  "sampleChild": "Standar web"
+}

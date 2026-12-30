@@ -2683,6 +2683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fire-calculator",
   },
   {
+    category: "web",
+    name: "Firefox Yer İmlerini HTML’ye Dönüştürme",
+    slug: "firefox-bookmarks-to-html-converter",
+  },
+  {
     category: "math",
     name: "Yakacak Odun Hacmi Hesaplama",
     slug: "firewood-cord-calculator",

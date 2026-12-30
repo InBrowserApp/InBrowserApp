@@ -1,0 +1,4 @@
+{
+  "name": "Firefox 북마크 HTML 변환기",
+  "description": "Firefox JSONLZ4 또는 JSON 북마크 백업을 가져올 수 있는 HTML로 변환합니다. 현재 북마크를 덮어쓰지 않고 폴더와 링크를 로컬에서 미리 봅니다."
+}
