@@ -132,7 +132,7 @@ export default function BloodSugarLog({
             type="date"
             min={MIN_ISO_DATE}
             max={MAX_WEEK_START}
-            value={date ?? ""}
+            value={blank ? "" : (date ?? "")}
             disabled={blank}
             onChange={(e) => setDate(e.target.value)}
             aria-invalid={invalid}

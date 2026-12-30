@@ -57,6 +57,7 @@ it("keeps the selected week when printing an undated copy", () => {
   const blank = screen.getByLabelText(m.blank)
   fireEvent.click(blank)
   expect(dates(container)).toEqual([])
+  expect(screen.getByLabelText(m.start)).toHaveProperty("value", "")
   expect(dates(paper)).toEqual([])
   for (const root of [container, paper]) {
     expect(root.querySelector("h2")?.textContent).toContain("(mmol/L)")
@@ -75,6 +76,7 @@ it("keeps the selected week when printing an undated copy", () => {
     "2024-03-04",
   ])
   expect(dates(container)).toEqual(dates(paper))
+  expect(screen.getByLabelText(m.start)).toHaveProperty("value", "2024-02-27")
 })
 
 it("removes stale print content for an invalid week and lets the user recover", () => {
