@@ -68,9 +68,17 @@ export default function LetterboxdStats({ messages: m, lang }: Props) {
         )}
         {file && (order || prompt) && (
           <div className={actions}>
-            <p className="text-sm font-medium">
-              {m.order} {prompt && <bdi dir="ltr">{prompt.sample}</bdi>}
-              {prompt?.shortYear && <bdi dir="ltr"> (00–99 → 2000–2099)</bdi>}
+            <p className="flex min-w-0 flex-wrap gap-x-2 text-sm font-medium">
+              {m.order}
+              {prompt && <bdi dir="ltr">{prompt.sample}</bdi>}
+              {prompt?.shortYear && (
+                <bdi
+                  dir="ltr"
+                  className="whitespace-nowrap text-muted-foreground"
+                >
+                  00–99 → 2000–2099
+                </bdi>
+              )}
             </p>
             {(["mdy", "dmy"] as const).map((value) => (
               <Button
