@@ -1,0 +1,20 @@
+{
+  "start": "开始日期",
+  "blank": "日期留空",
+  "paper": "纸张大小",
+  "letter": "美式信纸",
+  "print": "打印或保存为 PDF",
+  "invalid": "请选择能连续显示七天的开始日期。",
+  "unit": "血糖单位",
+  "title": "血糖记录表",
+  "name": "姓名",
+  "date": "日期",
+  "timing": "测量时间",
+  "before": "餐前",
+  "after": "餐后",
+  "breakfast": "早餐",
+  "lunch": "午餐",
+  "dinner": "晚餐",
+  "bedtime": "睡前",
+  "notes": "备注"
+}

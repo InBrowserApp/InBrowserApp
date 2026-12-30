@@ -1,0 +1,20 @@
+{
+  "start": "Startdatum",
+  "blank": "Lämna datumfälten tomma",
+  "paper": "Pappersformat",
+  "letter": "US Letter",
+  "print": "Skriv ut eller spara som PDF",
+  "invalid": "Välj ett startdatum som gör det möjligt att visa sju dagar i följd.",
+  "unit": "Blodsockerenhet",
+  "title": "Blodsockerdagbok",
+  "name": "Namn",
+  "date": "Datum",
+  "timing": "Mätning",
+  "before": "Före",
+  "after": "Efter",
+  "breakfast": "Frukost",
+  "lunch": "Lunch",
+  "dinner": "Middag",
+  "bedtime": "Vid läggdags",
+  "notes": "Noteringar"
+}

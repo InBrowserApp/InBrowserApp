@@ -1,0 +1,20 @@
+{
+  "start": "Startdatum",
+  "blank": "Datums leeg laten",
+  "paper": "Papierformaat",
+  "letter": "US Letter",
+  "print": "Afdrukken of opslaan als pdf",
+  "invalid": "Kies een startdatum waarmee zeven opeenvolgende dagen mogelijk zijn.",
+  "unit": "Eenheid bloedsuiker",
+  "title": "Bloedsuikerdagboek",
+  "name": "Naam",
+  "date": "Datum",
+  "timing": "Meetmoment",
+  "before": "Voor",
+  "after": "Na",
+  "breakfast": "Ontbijt",
+  "lunch": "Lunch",
+  "dinner": "Avondeten",
+  "bedtime": "Voor het slapen",
+  "notes": "Notities"
+}

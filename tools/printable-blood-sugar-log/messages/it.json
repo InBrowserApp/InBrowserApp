@@ -1,0 +1,20 @@
+{
+  "start": "Data di inizio",
+  "blank": "Lascia vuote le date",
+  "paper": "Formato carta",
+  "letter": "US Letter",
+  "print": "Stampa o salva in PDF",
+  "invalid": "Scegli una data di inizio che consenta di includere sette giorni consecutivi.",
+  "unit": "Unità di misura",
+  "title": "Diario glicemico",
+  "name": "Nome",
+  "date": "Data",
+  "timing": "Momento",
+  "before": "Prima",
+  "after": "Dopo",
+  "breakfast": "Colazione",
+  "lunch": "Pranzo",
+  "dinner": "Cena",
+  "bedtime": "Prima di dormire",
+  "notes": "Note"
+}

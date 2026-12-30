@@ -1,0 +1,4 @@
+{
+  "name": "Registro de glucosa para imprimir",
+  "description": "Imprime un registro semanal de glucosa en sangre en mg/dL o mmol/L o guárdalo en PDF. Anota los valores antes y después de las comidas y al acostarte, con espacio para notas diarias."
+}

@@ -1,0 +1,20 @@
+{
+  "start": "Data początkowa",
+  "blank": "Pozostaw daty puste",
+  "paper": "Format papieru",
+  "letter": "US Letter",
+  "print": "Drukuj lub zapisz jako PDF",
+  "invalid": "Wybierz datę początkową, od której można wyświetlić siedem kolejnych dni.",
+  "unit": "Jednostka glikemii",
+  "title": "Dzienniczek pomiarów glikemii",
+  "name": "Imię i nazwisko",
+  "date": "Data",
+  "timing": "Pomiar",
+  "before": "Przed",
+  "after": "Po",
+  "breakfast": "Śniadanie",
+  "lunch": "Obiad",
+  "dinner": "Kolacja",
+  "bedtime": "Przed snem",
+  "notes": "Uwagi"
+}

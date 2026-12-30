@@ -1,0 +1,20 @@
+{
+  "start": "Tanggal mulai",
+  "blank": "Kosongkan tanggal",
+  "paper": "Ukuran kertas",
+  "letter": "US Letter",
+  "print": "Cetak atau simpan PDF",
+  "invalid": "Pilih tanggal mulai yang mencakup tujuh hari berturut-turut.",
+  "unit": "Satuan gula darah",
+  "title": "Catatan gula darah",
+  "name": "Nama",
+  "date": "Tanggal",
+  "timing": "Waktu",
+  "before": "Sebelum",
+  "after": "Sesudah",
+  "breakfast": "Sarapan",
+  "lunch": "Makan siang",
+  "dinner": "Makan malam",
+  "bedtime": "Sebelum tidur",
+  "notes": "Catatan"
+}

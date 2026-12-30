@@ -1,0 +1,20 @@
+{
+  "start": "Ngày bắt đầu",
+  "blank": "Để trống ngày",
+  "paper": "Khổ giấy",
+  "letter": "US Letter",
+  "print": "In hoặc lưu PDF",
+  "invalid": "Chọn ngày bắt đầu để hiển thị đủ bảy ngày liên tiếp.",
+  "unit": "Đơn vị đường huyết",
+  "title": "Bảng theo dõi đường huyết",
+  "name": "Họ tên",
+  "date": "Ngày",
+  "timing": "Thời điểm",
+  "before": "Trước ăn",
+  "after": "Sau ăn",
+  "breakfast": "Bữa sáng",
+  "lunch": "Bữa trưa",
+  "dinner": "Bữa tối",
+  "bedtime": "Trước khi ngủ",
+  "notes": "Ghi chú"
+}
