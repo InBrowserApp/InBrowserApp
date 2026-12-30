@@ -98,6 +98,8 @@ it("merges partial and reversed label arrays by ID, keeping equally named labels
         { id: "a", name: "Review" },
         { id: "b", name: "Important" },
         { id: "b2", name: "Important" },
+        { id: "c", color: "red" },
+        { id: "x", color: "yellow" },
       ],
       cards: [
         {

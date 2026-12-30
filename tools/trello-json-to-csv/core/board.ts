@@ -49,10 +49,10 @@ function cardLabels(card: Item, labels: Map<string, string>) {
       const key = id || entry
       const value =
         text(entry?.name).trim() ||
-        labels.get(id) ||
         tags.get(key) ||
+        labels.get(id) ||
         text(entry?.color)
-      if (value || id) tags.set(key, value || "")
+      if (value || id) tags.set(key, value)
     }
   }
   return Array.from(tags, ([key, value]) => value || text(key))
