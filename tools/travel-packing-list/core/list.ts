@@ -43,7 +43,7 @@ export function restore(raw: string | null): Trip {
 export function daysOf(raw: string) {
   const text = raw
     .trim()
-    .normalize("NFKC")
+    .replace(/[０-９]/g, (c) => c.normalize("NFKC"))
     .replace(/[٠-٩۰-۹०-९๐-๙]/g, (c) =>
       String((c.charCodeAt(0) % 16) - (c >= "०" && c <= "९" ? 6 : 0))
     )
@@ -59,6 +59,7 @@ export function checklist(trip: Trip, m: Messages, lang: string) {
   const days = daysOf(trip.days)
   const wash = trip.wash.trim() ? daysOf(trip.wash) : days
   const n = Math.min(days, wash)
+  if (!n) return { days, wash, groups: [] }
   const counts: Partial<Record<keyof Messages, number>> = {
     tops: n,
     underwear: n,
@@ -97,5 +98,5 @@ export function checklist(trip: Trip, m: Messages, lang: string) {
       items: trip.personal.map((label) => ({ id: "custom:" + label, label })),
     },
   ].filter((g) => g.items.length)
-  return { days, wash, groups: n ? groups : [] }
+  return { days, wash, groups }
 }

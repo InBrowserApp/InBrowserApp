@@ -24,7 +24,7 @@ it("sets quantities for the shorter of the trip or laundry interval", () => {
 })
 it("handles localized whole days and rejects invalid intervals", () => {
   for (const s of ["๗", "७", "７", "٧", "۷"]) expect(daysOf(s)).toBe(7)
-  for (const s of ["0", "366", "1e2", "-1", "", "1.2"])
+  for (const s of ["0", "5²", "366", "1e2", "-1", "", "1.2"])
     expect(daysOf(s)).toBe(0)
   expect(daysOf("365")).toBe(365)
   expect(toggle(toggle([], "sun"), "sun")).toEqual([])

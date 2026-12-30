@@ -35,7 +35,8 @@ export default function PackingList({
   const { days, wash, groups } = checklist(trip, m, lang)
   const entries = groups.flatMap((g) => g.items)
   const total = entries.length
-  const done = entries.filter((e) => trip.done.includes(e.id)).length
+  const checked = new Set(trip.done)
+  const done = entries.filter((e) => checked.has(e.id)).length
   const progress = m.progress
     .replace("{done}", done.toLocaleString(lang))
     .replace("{total}", total.toLocaleString(lang))
@@ -44,7 +45,7 @@ export default function PackingList({
       [
         g.title,
         ...g.items.map(
-          (e) => (trip.done.includes(e.id) ? "- [x] " : "- [ ] ") + e.label
+          (e) => (checked.has(e.id) ? "- [x] " : "- [ ] ") + e.label
         ),
       ].join("\n")
     )
@@ -69,6 +70,10 @@ export default function PackingList({
   }
   const name = item.trim()
   const valid = !!days && !!wash
+  const canAdd =
+    valid &&
+    /[^\s\p{Default_Ignorable_Code_Point}]/u.test(name) &&
+    !trip.personal.includes(name)
   return (
     <fieldset
       disabled={!ready}
@@ -122,8 +127,8 @@ export default function PackingList({
           className="grid gap-2 border-t pt-4"
           onSubmit={(e) => {
             e.preventDefault()
-            if (!name || trip.personal.includes(name)) return
-            update({ ...trip, personal: [...trip.personal, name] })
+            if (!canAdd) return
+            if (!update({ ...trip, personal: [...trip.personal, name] })) return
             setItem("")
             input.current?.focus()
           }}
@@ -143,7 +148,7 @@ export default function PackingList({
             type="submit"
             variant="outline"
             className={action}
-            disabled={!valid || !name || trip.personal.includes(name)}
+            disabled={!canAdd}
           >
             <Plus />
             {m.add}
@@ -153,8 +158,9 @@ export default function PackingList({
           <Button
             variant="ghost"
             className={action}
+            disabled={trip === initial && !item}
             onClick={() => {
-              update(initial, true)
+              if (trip !== initial) update(initial, true)
               setItem("")
             }}
           >
@@ -220,7 +226,7 @@ export default function PackingList({
             </h3>
             <ul>
               {g.items.map((e) => {
-                const packed = trip.done.includes(e.id)
+                const packed = checked.has(e.id)
                 return (
                   <li key={e.id} className="flex items-center gap-2 border-t">
                     <label className="flex min-h-11 min-w-0 flex-1 cursor-pointer items-center gap-3 py-1">
@@ -267,7 +273,7 @@ export default function PackingList({
                   <ul>
                     {g.items.map((e) => (
                       <li key={e.id}>
-                        <span>{trip.done.includes(e.id) ? "✓" : ""}</span>
+                        <span>{checked.has(e.id) ? "✓" : ""}</span>
                         <bdi>{e.label}</bdi>
                       </li>
                     ))}

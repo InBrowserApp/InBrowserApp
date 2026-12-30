@@ -65,3 +65,51 @@ it("works without storage", () => {
   tick(m.wallet)
   screen.getByText(m.storage)
 })
+it("retains Undo on a second reset and rejects invisible items", () => {
+  show()
+  edit(m.newItem, "\u200b")
+  expect(screen.getByRole("button", { name: m.add })).toHaveProperty(
+    "disabled",
+    true
+  )
+  edit(m.newItem, "Spare shoes")
+  press(m.add)
+  press(m.reset)
+  press(m.reset)
+  press(m.undo)
+  screen.getByRole("checkbox", { name: "Spare shoes" })
+})
+it("syncs resets and protects against stale writes before storage events arrive", () => {
+  show()
+  tick(m.id)
+  localStorage.clear()
+  tick(m.wallet)
+  expect(localStorage.length).toBe(0)
+  expect(screen.getByRole("checkbox", { name: m.id })).toHaveProperty(
+    "checked",
+    false
+  )
+  tick(m.phone)
+  localStorage.clear()
+  fireEvent(window, new StorageEvent("storage", { key: "other" }))
+  expect(screen.getByRole("checkbox", { name: m.phone })).toHaveProperty(
+    "checked",
+    true
+  )
+  fireEvent(window, new StorageEvent("storage"))
+  expect(screen.getByRole("checkbox", { name: m.phone })).toHaveProperty(
+    "checked",
+    false
+  )
+  fireEvent(window, new StorageEvent("storage"))
+})
+it("retains an unsent name when the saved list changed", () => {
+  show()
+  edit(m.newItem, "Hat")
+  press(m.reset)
+  edit(m.newItem, "Hat")
+  tick(m.id)
+  localStorage.clear()
+  press(m.add)
+  expect(screen.getByLabelText(m.newItem)).toHaveProperty("value", "Hat")
+})
