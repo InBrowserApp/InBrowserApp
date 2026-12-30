@@ -1,0 +1,4 @@
+{
+  "name": "Analizator czatu WhatsApp",
+  "description": "Analizuj lokalnie eksport WhatsApp TXT lub ZIP i porównuj wiadomości według nadawcy, miesiąca i godziny."
+}

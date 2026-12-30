@@ -148858,6 +148858,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "whatsapp-chat-analyzer",
+    language: "ar",
+  },
+  {
+    slug: "whatsapp-chat-analyzer",
+    language: "de",
+  },
+  {
+    slug: "whatsapp-chat-analyzer",
+    language: "en",
+  },
+  {
+    slug: "whatsapp-chat-analyzer",
+    language: "es",
+  },
+  {
+    slug: "whatsapp-chat-analyzer",
+    language: "fr",
+  },
+  {
+    slug: "whatsapp-chat-analyzer",
+    language: "he",
+  },
+  {
+    slug: "whatsapp-chat-analyzer",
+    language: "hi",
+  },
+  {
+    slug: "whatsapp-chat-analyzer",
+    language: "id",
+  },
+  {
+    slug: "whatsapp-chat-analyzer",
+    language: "it",
+  },
+  {
+    slug: "whatsapp-chat-analyzer",
+    language: "ja",
+  },
+  {
+    slug: "whatsapp-chat-analyzer",
+    language: "ko",
+  },
+  {
+    slug: "whatsapp-chat-analyzer",
+    language: "ms",
+  },
+  {
+    slug: "whatsapp-chat-analyzer",
+    language: "nl",
+  },
+  {
+    slug: "whatsapp-chat-analyzer",
+    language: "no",
+  },
+  {
+    slug: "whatsapp-chat-analyzer",
+    language: "pl",
+  },
+  {
+    slug: "whatsapp-chat-analyzer",
+    language: "pt",
+  },
+  {
+    slug: "whatsapp-chat-analyzer",
+    language: "ru",
+  },
+  {
+    slug: "whatsapp-chat-analyzer",
+    language: "sv",
+  },
+  {
+    slug: "whatsapp-chat-analyzer",
+    language: "th",
+  },
+  {
+    slug: "whatsapp-chat-analyzer",
+    language: "tr",
+  },
+  {
+    slug: "whatsapp-chat-analyzer",
+    language: "vi",
+  },
+  {
+    slug: "whatsapp-chat-analyzer",
+    language: "zh-CN",
+  },
+  {
+    slug: "whatsapp-chat-analyzer",
+    language: "zh-TW",
+  },
+  {
     slug: "whatsapp-chat-to-csv-converter",
     language: "ar",
   },
