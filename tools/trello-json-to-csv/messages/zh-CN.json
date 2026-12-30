@@ -1,0 +1,20 @@
+{
+  "chooseFile": "打开 Trello JSON",
+  "changeFile": "替换文件",
+  "dropHint": "将一个 Trello 看板的 JSON 导出文件拖到这里。",
+  "privacy": "看板数据保留在此浏览器中，无需登录 Trello。",
+  "example": "试用示例",
+  "clear": "清除",
+  "download": "下载 CSV",
+  "busy": "正在转换卡片…",
+  "error": "请选择包含卡片和列表的单个 Trello 看板 JSON 文件。",
+  "large": "此看板过大或过于复杂。请使用不超过 32 MiB、最多包含 50,000 张卡片的 JSON 文件。",
+  "empty": "此看板中没有可读取的卡片。",
+  "total": "CSV 行数",
+  "skipped": "已省略的卡片",
+  "preview": "前 10 张卡片。CSV 还包含标签、描述、链接和归档状态。",
+  "card": "卡片",
+  "list": "列表",
+  "members": "成员",
+  "due": "截止日期"
+}

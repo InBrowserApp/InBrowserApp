@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Trello-JSON openen",
+  "changeFile": "Bestand vervangen",
+  "dropHint": "Sleep de JSON-export van één Trello-bord hierheen.",
+  "privacy": "Je bord blijft in deze browser. Inloggen bij Trello is niet nodig.",
+  "example": "Voorbeeld proberen",
+  "clear": "Wissen",
+  "download": "CSV downloaden",
+  "busy": "Kaarten converteren…",
+  "error": "Kies één Trello-bordbestand in JSON met kaarten en lijsten.",
+  "large": "Dit bord is te groot of complex. Gebruik een JSON-bestand tot 32 MiB met maximaal 50.000 kaarten.",
+  "empty": "Geen leesbare kaarten in dit bord gevonden.",
+  "total": "CSV-rijen",
+  "skipped": "Overgeslagen kaarten",
+  "preview": "Eerste 10 kaarten. De CSV bevat ook labels, beschrijvingen, links en archiefstatus.",
+  "card": "Kaart",
+  "list": "Lijst",
+  "members": "Leden",
+  "due": "Vervaldatum"
+}

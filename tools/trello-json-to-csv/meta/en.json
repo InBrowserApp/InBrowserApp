@@ -1,0 +1,4 @@
+{
+  "name": "Trello JSON to CSV",
+  "description": "Convert a Trello board JSON export to CSV for Excel or Google Sheets. Get one row per card with list names, members, labels, due dates and archive status."
+}

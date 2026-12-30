@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Abrir JSON do Trello",
+  "changeFile": "Substituir arquivo",
+  "dropHint": "Solte aqui a exportação JSON de um quadro do Trello.",
+  "privacy": "Seu quadro permanece neste navegador. Não é necessário entrar no Trello.",
+  "example": "Experimentar um exemplo",
+  "clear": "Limpar",
+  "download": "Baixar CSV",
+  "busy": "Convertendo cartões…",
+  "error": "Escolha um arquivo JSON de quadro do Trello que contenha cartões e listas.",
+  "large": "Este quadro é grande ou complexo demais. Use um JSON de até 32 MiB com no máximo 50.000 cartões.",
+  "empty": "Nenhum cartão legível encontrado neste quadro.",
+  "total": "Linhas CSV",
+  "skipped": "Cartões omitidos",
+  "preview": "Primeiros 10 cartões. O CSV também inclui etiquetas, descrições, links e status de arquivamento.",
+  "card": "Cartão",
+  "list": "Lista",
+  "members": "Membros",
+  "due": "Data de entrega"
+}

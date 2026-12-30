@@ -7598,6 +7598,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "treemap-maker",
   },
   {
+    category: "spreadsheet",
+    name: "Trello JSON in CSV",
+    slug: "trello-json-to-csv",
+  },
+  {
     category: "math",
     name: "Calcolatore di triangoli",
     slug: "triangle-calculator",

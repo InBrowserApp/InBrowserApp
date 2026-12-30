@@ -1,0 +1,4 @@
+{
+  "name": "Tukar JSON Trello kepada CSV",
+  "description": "Tukar fail JSON yang dieksport daripada papan Trello kepada CSV untuk Excel atau Google Sheets. Setiap kad dipaparkan dalam satu baris dengan nama senarai, ahli, label, tarikh akhir dan status arkib."
+}

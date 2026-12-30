@@ -1,0 +1,4 @@
+{
+  "name": "Konversi JSON Trello ke CSV",
+  "description": "Ubah file JSON hasil ekspor papan Trello menjadi CSV untuk Excel atau Google Sheets. Tiap kartu mendapat satu baris berisi nama daftar, anggota, label, tanggal jatuh tempo, dan status arsip."
+}

@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Trello-JSON öffnen",
+  "changeFile": "Datei ersetzen",
+  "dropHint": "JSON-Export eines Trello-Boards hier ablegen.",
+  "privacy": "Dein Board bleibt im Browser. Keine Trello-Anmeldung nötig.",
+  "example": "Beispiel testen",
+  "clear": "Leeren",
+  "download": "CSV herunterladen",
+  "busy": "Karten werden umgewandelt…",
+  "error": "Wähle eine Trello-Board-JSON-Datei mit Karten und Listen.",
+  "large": "Das Board ist zu groß oder komplex. Nutze eine JSON-Datei bis 32 MiB mit höchstens 50.000 Karten.",
+  "empty": "Keine lesbaren Karten in diesem Board gefunden.",
+  "total": "CSV-Zeilen",
+  "skipped": "Ausgelassene Karten",
+  "preview": "Erste 10 Karten. Die CSV enthält auch Labels, Beschreibungen, Links und Archivstatus.",
+  "card": "Karte",
+  "list": "Liste",
+  "members": "Mitglieder",
+  "due": "Fälligkeitsdatum"
+}

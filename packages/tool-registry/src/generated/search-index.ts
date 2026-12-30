@@ -198339,6 +198339,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "trello-json-to-csv",
+    category: "spreadsheet",
+    secondaryCategories: ["json"],
+    icon: "columns-2",
+    tags: [
+      "Trello board export",
+      "Trello JSON to CSV",
+      "cards",
+      "lists",
+      "members",
+      "Kanban",
+      "Excel",
+      "Google Sheets",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل ملفات Trello من JSON إلى CSV",
+        description:
+          "حوّل ملف JSON المصدّر من لوحة Trello إلى CSV لفتحه في Excel أو جداول بيانات Google. لكل بطاقة صف يتضمن اسم القائمة والأعضاء والتسميات وتاريخ الاستحقاق وحالة الأرشفة.",
+      },
+      de: {
+        name: "Trello JSON in CSV",
+        description:
+          "Konvertiere einen Trello-Board-Export als JSON in CSV mit einer Zeile pro Karte, Listen, Mitgliedern und Archivstatus.",
+      },
+      en: {
+        name: "Trello JSON to CSV",
+        description:
+          "Convert a Trello board JSON export to CSV for Excel or Google Sheets. Get one row per card with list names, members, labels, due dates and archive status.",
+      },
+      es: {
+        name: "Trello JSON a CSV",
+        description:
+          "Convierte una exportación JSON de un tablero Trello a CSV para Excel o Google Sheets. Obtén una fila por tarjeta con listas, miembros, etiquetas, vencimientos y estado de archivo.",
+      },
+      fr: {
+        name: "Trello JSON en CSV",
+        description:
+          "Convertissez l’export JSON d’un tableau Trello en CSV pour Excel ou Google Sheets. Obtenez une ligne par carte avec listes, membres, étiquettes, échéances et état d’archivage.",
+      },
+      he: {
+        name: "המרת JSON של Trello ל־CSV",
+        description:
+          "המירו קובץ JSON שיוצא מלוח Trello לקובץ CSV עבור Excel או Google Sheets. כל כרטיס מקבל שורה עם שם הרשימה, חברי הצוות, התוויות, תאריך היעד ומצב הארכוב.",
+      },
+      hi: {
+        name: "Trello JSON को CSV में बदलें",
+        description:
+          "Trello बोर्ड से एक्सपोर्ट की गई JSON फ़ाइल को Excel या Google Sheets के लिए CSV में बदलें। हर कार्ड की अलग पंक्ति में लिस्ट का नाम, सदस्य, लेबल, नियत तारीख और आर्काइव की स्थिति देखें।",
+      },
+      id: {
+        name: "Konversi JSON Trello ke CSV",
+        description:
+          "Ubah file JSON hasil ekspor papan Trello menjadi CSV untuk Excel atau Google Sheets. Tiap kartu mendapat satu baris berisi nama daftar, anggota, label, tanggal jatuh tempo, dan status arsip.",
+      },
+      it: {
+        name: "Trello JSON in CSV",
+        description:
+          "Converti l’esportazione JSON di una bacheca Trello in CSV per Excel o Google Sheets. Ottieni una riga per scheda con liste, membri, etichette, scadenze e stato di archiviazione.",
+      },
+      ja: {
+        name: "Trello JSONをCSVに変換",
+        description:
+          "TrelloボードのJSONエクスポートをExcelやGoogleスプレッドシート用のCSVに変換。カードごとに1行で、リスト名、メンバー、ラベル、期限、アーカイブ状態を含みます。",
+      },
+      ko: {
+        name: "Trello JSON을 CSV로 변환",
+        description:
+          "Trello 보드 JSON 내보내기를 Excel 또는 Google 스프레드시트용 CSV로 변환합니다. 카드마다 한 행에 목록 이름, 멤버, 라벨, 마감일과 보관 상태를 담습니다.",
+      },
+      ms: {
+        name: "Tukar JSON Trello kepada CSV",
+        description:
+          "Tukar fail JSON yang dieksport daripada papan Trello kepada CSV untuk Excel atau Google Sheets. Setiap kad dipaparkan dalam satu baris dengan nama senarai, ahli, label, tarikh akhir dan status arkib.",
+      },
+      nl: {
+        name: "Trello JSON naar CSV",
+        description:
+          "Converteer een Trello-bordexport in JSON naar CSV met één rij per kaart, lijsten, leden en archiefstatus.",
+      },
+      no: {
+        name: "Trello JSON til CSV",
+        description:
+          "Konverter en Trello-tavle i JSON til CSV med én rad per kort, lister, medlemmer og arkivstatus.",
+      },
+      pl: {
+        name: "Trello JSON do CSV",
+        description:
+          "Konwertuj eksport tablicy Trello JSON do CSV z jednym wierszem na kartę, listami, członkami i statusem archiwizacji.",
+      },
+      pt: {
+        name: "Trello JSON para CSV",
+        description:
+          "Converta uma exportação JSON de quadro do Trello em CSV para Excel ou Google Sheets. Obtenha uma linha por cartão com listas, membros, etiquetas, prazos e status de arquivamento.",
+      },
+      ru: {
+        name: "Trello JSON в CSV",
+        description:
+          "Преобразуйте экспорт доски Trello в JSON в CSV с одной строкой на карточку, списками, участниками и статусом архива.",
+      },
+      sv: {
+        name: "Trello JSON till CSV",
+        description:
+          "Konvertera en Trello-tavla i JSON till CSV med en rad per kort, listor, medlemmar och arkivstatus.",
+      },
+      th: {
+        name: "แปลง Trello JSON เป็น CSV",
+        description:
+          "แปลง JSON ที่ส่งออกจากบอร์ด Trello เป็น CSV สำหรับ Excel หรือ Google Sheets การ์ดละหนึ่งแถวพร้อมชื่อรายการ สมาชิก ป้ายกำกับ วันครบกำหนด และสถานะจัดเก็บ",
+      },
+      tr: {
+        name: "Trello JSON CSV Dönüştürücü",
+        description:
+          "Trello panosu JSON dışa aktarımını Excel veya Google Sheets için CSV’ye dönüştürün. Liste, üye, etiket, bitiş tarihi ve arşiv durumu ile her kart için bir satır elde edin.",
+      },
+      vi: {
+        name: "Chuyển Trello JSON sang CSV",
+        description:
+          "Chuyển bản xuất JSON của bảng Trello sang CSV cho Excel hoặc Google Sheets. Mỗi thẻ một hàng với tên danh sách, thành viên, nhãn, ngày đến hạn và trạng thái lưu trữ.",
+      },
+      "zh-CN": {
+        name: "Trello JSON 转 CSV",
+        description:
+          "将 Trello 看板 JSON 导出文件转换为适用于 Excel 或 Google 表格的 CSV。每张卡片一行，包含列表名称、成员、标签、截止日期和归档状态。",
+      },
+      "zh-TW": {
+        name: "Trello JSON 轉 CSV",
+        description:
+          "將 Trello 看板 JSON 匯出檔轉換為適用於 Excel 或 Google 試算表的 CSV。每張卡片一列，包含清單名稱、成員、標籤、截止日期和封存狀態。",
+      },
+    },
+  },
+  {
     slug: "triangle-calculator",
     category: "math",
     icon: "triangle",

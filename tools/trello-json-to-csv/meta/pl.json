@@ -1,0 +1,4 @@
+{
+  "name": "Trello JSON do CSV",
+  "description": "Konwertuj eksport tablicy Trello JSON do CSV z jednym wierszem na kartę, listami, członkami i statusem archiwizacji."
+}

@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Ouvrir le JSON Trello",
+  "changeFile": "Remplacer le fichier",
+  "dropHint": "Déposez ici l’export JSON d’un tableau Trello.",
+  "privacy": "Votre tableau reste dans ce navigateur. Aucune connexion à Trello n’est nécessaire.",
+  "example": "Essayer un exemple",
+  "clear": "Effacer",
+  "download": "Télécharger le CSV",
+  "busy": "Conversion des cartes…",
+  "error": "Choisissez un fichier JSON de tableau Trello contenant des cartes et des listes.",
+  "large": "Ce tableau est trop volumineux ou complexe. Utilisez un JSON de 32 MiB et 50 000 cartes maximum.",
+  "empty": "Aucune carte lisible trouvée dans ce tableau.",
+  "total": "Lignes CSV",
+  "skipped": "Cartes omises",
+  "preview": "10 premières cartes. Le CSV contient aussi les étiquettes, descriptions, liens et état d’archivage.",
+  "card": "Carte",
+  "list": "Liste",
+  "members": "Membres",
+  "due": "Date limite"
+}

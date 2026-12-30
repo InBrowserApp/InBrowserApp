@@ -1,0 +1,4 @@
+{
+  "name": "Trello JSON을 CSV로 변환",
+  "description": "Trello 보드 JSON 내보내기를 Excel 또는 Google 스프레드시트용 CSV로 변환합니다. 카드마다 한 행에 목록 이름, 멤버, 라벨, 마감일과 보관 상태를 담습니다."
+}

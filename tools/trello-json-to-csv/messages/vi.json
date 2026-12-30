@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Mở JSON Trello",
+  "changeFile": "Thay tệp",
+  "dropHint": "Thả bản xuất JSON của một bảng Trello vào đây.",
+  "privacy": "Bảng ở trong trình duyệt này. Không cần đăng nhập Trello.",
+  "example": "Dùng thử ví dụ",
+  "clear": "Xóa",
+  "download": "Tải CSV",
+  "busy": "Đang chuyển đổi thẻ…",
+  "error": "Chọn một tệp JSON bảng Trello có chứa thẻ và danh sách.",
+  "large": "Bảng quá lớn hoặc phức tạp. Dùng JSON tối đa 32 MiB và 50,000 thẻ.",
+  "empty": "Không tìm thấy thẻ đọc được trong bảng này.",
+  "total": "Số hàng CSV",
+  "skipped": "Thẻ bị bỏ qua",
+  "preview": "10 thẻ đầu tiên. CSV còn chứa nhãn, mô tả, liên kết và trạng thái lưu trữ.",
+  "card": "Thẻ",
+  "list": "Danh sách",
+  "members": "Thành viên",
+  "due": "Ngày đến hạn"
+}

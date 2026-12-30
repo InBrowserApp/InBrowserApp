@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Trello JSON 열기",
+  "changeFile": "파일 바꾸기",
+  "dropHint": "Trello 보드 하나의 JSON 내보내기 파일을 여기에 놓으세요.",
+  "privacy": "보드는 이 브라우저에 남으며 Trello 로그인이 필요하지 않습니다.",
+  "example": "예시 사용",
+  "clear": "지우기",
+  "download": "CSV 다운로드",
+  "busy": "카드를 변환하는 중…",
+  "error": "카드와 목록이 포함된 Trello 보드 JSON 파일 하나를 선택하세요.",
+  "large": "보드가 너무 크거나 복잡합니다. 32 MiB 이하, 카드 50,000개 이하의 JSON을 사용하세요.",
+  "empty": "이 보드에서 읽을 수 있는 카드가 없습니다.",
+  "total": "CSV 행",
+  "skipped": "제외된 카드",
+  "preview": "처음 10개 카드입니다. CSV에는 라벨, 설명, 링크와 보관 상태도 포함됩니다.",
+  "card": "카드",
+  "list": "목록",
+  "members": "멤버",
+  "due": "마감일"
+}

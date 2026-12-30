@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển Trello JSON sang CSV",
+  "description": "Chuyển bản xuất JSON của bảng Trello sang CSV cho Excel hoặc Google Sheets. Mỗi thẻ một hàng với tên danh sách, thành viên, nhãn, ngày đến hạn và trạng thái lưu trữ."
+}
