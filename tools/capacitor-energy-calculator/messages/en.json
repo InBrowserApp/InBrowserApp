@@ -1,0 +1,21 @@
+{
+  "solve": "Calculate",
+  "energy": "Stored energy",
+  "capacitance": "Capacitance",
+  "voltage": "Voltage",
+  "charge": "Charge per plate",
+  "unit": "Unit for {field}",
+  "hint": "Use the voltage magnitude across the capacitor. The rated voltage is a limit.",
+  "example": "Load example",
+  "empty": "Enter both known values to see the results.",
+  "clear": "Reset",
+  "invalid": "Enter a number without thousands separators.",
+  "positive": "Enter a capacitance greater than zero.",
+  "nonnegative": "Enter zero or a positive number.",
+  "indeterminate": "Zero voltage and zero energy cannot determine capacitance.",
+  "impossible": "For positive capacitance, voltage and energy must both be positive or both be zero.",
+  "copy": "Copy calculation",
+  "copied": "Copied",
+  "failed": "Could not copy",
+  "limit": "Use at most 24 characters and an exponent from −100 to 100."
+}

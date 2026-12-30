@@ -1033,6 +1033,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "capacitor-code-calculator",
   },
   {
+    category: "science",
+    name: "Calculadora de energía de condensadores",
+    slug: "capacitor-energy-calculator",
+  },
+  {
     category: "finance",
     name: "Calculadora CAPM",
     slug: "capm-calculator",

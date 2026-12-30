@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de energía de condensadores",
+  "description": "Calcula la energía almacenada en julios o vatios-hora y la carga en culombios. Encuentra la capacitancia o tensión para una energía objetivo con E = ½CV²."
+}

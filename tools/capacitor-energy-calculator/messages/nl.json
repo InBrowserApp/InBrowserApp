@@ -1,0 +1,21 @@
+{
+  "solve": "Berekenen",
+  "energy": "Opgeslagen energie",
+  "capacitance": "Capaciteit",
+  "voltage": "Spanning",
+  "charge": "Lading per plaat",
+  "unit": "Eenheid voor {field}",
+  "hint": "Gebruik de grootte van de spanning over de condensator. De nominale spanning is een grens.",
+  "example": "Voorbeeld laden",
+  "empty": "Voer beide bekende waarden in.",
+  "clear": "Herstellen",
+  "invalid": "Voer een getal zonder duizendtalscheiding in.",
+  "positive": "Voer een capaciteit groter dan nul in.",
+  "nonnegative": "Voer nul of een positief getal in.",
+  "indeterminate": "Nul spanning en nul energie bepalen de capaciteit niet.",
+  "impossible": "Voor positieve capaciteit moeten spanning en energie beide positief of beide nul zijn.",
+  "copy": "Berekening kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "limit": "Gebruik maximaal 24 tekens en een exponent van −100 tot 100."
+}

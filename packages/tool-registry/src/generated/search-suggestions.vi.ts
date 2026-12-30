@@ -1033,6 +1033,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "capacitor-code-calculator",
   },
   {
+    category: "science",
+    name: "Máy tính năng lượng tụ điện",
+    slug: "capacitor-energy-calculator",
+  },
+  {
     category: "finance",
     name: "Máy tính CAPM",
     slug: "capm-calculator",

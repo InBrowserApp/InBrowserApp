@@ -1,0 +1,21 @@
+{
+  "solve": "Calcular",
+  "energy": "Energía almacenada",
+  "capacitance": "Capacitancia",
+  "voltage": "Tensión",
+  "charge": "Carga por placa",
+  "unit": "Unidad de {field}",
+  "hint": "Usa la magnitud de la tensión entre los terminales del condensador. La tensión nominal es un límite.",
+  "example": "Cargar ejemplo",
+  "empty": "Introduce los dos valores conocidos para ver los resultados.",
+  "clear": "Restablecer",
+  "invalid": "Introduce un número sin separadores de miles.",
+  "positive": "Introduce una capacitancia mayor que cero.",
+  "nonnegative": "Introduce cero o un número positivo.",
+  "indeterminate": "Una tensión y energía nulas no permiten determinar la capacitancia.",
+  "impossible": "Para una capacitancia positiva, la tensión y la energía deben ser ambas positivas o ambas nulas.",
+  "copy": "Copiar cálculo",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar",
+  "limit": "Usa como máximo 24 caracteres y un exponente entre −100 y 100."
+}

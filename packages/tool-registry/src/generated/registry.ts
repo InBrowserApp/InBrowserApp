@@ -27923,6 +27923,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "capacitor-energy-calculator",
+    category: "science",
+    secondaryCategories: ["developer"],
+    icon: "zap",
+    tags: [
+      "capacitor energy",
+      "stored energy",
+      "capacitor charge",
+      "capacitance",
+      "farads",
+      "joules",
+      "coulombs",
+      "supercapacitor",
+      "watt-hours",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة طاقة المكثف",
+        description:
+          "احسب الطاقة المخزنة بالجول أو بالواط ساعة والشحنة بالكولوم. استخدم المعادلة ⁦E = ½CV²⁩ لإيجاد السعة أو الجهد اللازم لتخزين طاقة محددة.",
+      },
+      de: {
+        name: "Kondensatorenergie berechnen",
+        description:
+          "Berechne gespeicherte Energie und Ladung oder die für eine Zielenergie erforderliche Kapazität oder Spannung mit E = ½CV².",
+      },
+      en: {
+        name: "Capacitor Energy Calculator",
+        description:
+          "Calculate stored energy in joules or watt-hours and charge in coulombs. Find the capacitance or voltage needed for a target energy using E = ½CV².",
+      },
+      es: {
+        name: "Calculadora de energía de condensadores",
+        description:
+          "Calcula la energía almacenada en julios o vatios-hora y la carga en culombios. Encuentra la capacitancia o tensión para una energía objetivo con E = ½CV².",
+      },
+      fr: {
+        name: "Calculateur d’énergie d’un condensateur",
+        description:
+          "Calculez l’énergie stockée en joules ou wattheures et la charge en coulombs. Trouvez la capacité ou la tension pour une énergie cible avec E = ½CV².",
+      },
+      he: {
+        name: "מחשבון אנרגיה בקבל",
+        description:
+          "חישוב האנרגיה האגורה בקבל בג׳ול או בוואט־שעה והמטען בקולון. בעזרת הנוסחה ⁦E = ½CV²⁩ אפשר למצוא את הקיבול או המתח הדרוש לאגירת כמות נתונה של אנרגיה.",
+      },
+      hi: {
+        name: "संधारित्र ऊर्जा कैलकुलेटर",
+        description:
+          "संचित ऊर्जा जूल या वाट-घंटे में और आवेश कूलॉम में निकालें। E = ½CV² से पता करें कि दी गई ऊर्जा संचित करने के लिए कितनी धारिता या कितना वोल्टेज चाहिए।",
+      },
+      id: {
+        name: "Kalkulator Energi Kapasitor",
+        description:
+          "Hitung energi tersimpan dalam joule atau watt-jam dan muatan dalam coulomb. Gunakan E = ½CV² untuk mencari kapasitansi atau tegangan yang diperlukan agar energi mencapai nilai tertentu.",
+      },
+      it: {
+        name: "Calcolatore di energia del condensatore",
+        description:
+          "Calcola l’energia immagazzinata in joule o wattora e la carica in coulomb. Trova la capacità o la tensione per un’energia desiderata con E = ½CV².",
+      },
+      ja: {
+        name: "コンデンサのエネルギー計算機",
+        description:
+          "蓄積エネルギーをジュールまたはワット時、電荷をクーロンで計算。E = ½CV² を使い、目標エネルギーに必要な静電容量や電圧も求めます。",
+      },
+      ko: {
+        name: "축전기 에너지 계산기",
+        description:
+          "저장 에너지를 줄 또는 와트시로, 전하량을 쿨롱으로 계산합니다. E = ½CV²로 목표 에너지에 필요한 전기용량이나 전압도 구합니다.",
+      },
+      ms: {
+        name: "Kalkulator Tenaga Kapasitor",
+        description:
+          "Kira tenaga yang tersimpan dalam joule atau watt-jam dan cas dalam coulomb. Gunakan E = ½CV² untuk mencari kemuatan atau voltan yang diperlukan bagi menyimpan sejumlah tenaga tertentu.",
+      },
+      nl: {
+        name: "Condensatorenergie berekenen",
+        description:
+          "Bereken opgeslagen energie en lading of de capaciteit of spanning voor een doelenergie met E = ½CV².",
+      },
+      no: {
+        name: "Kondensatorenergi kalkulator",
+        description:
+          "Beregn lagret energi og ladning eller kapasitans eller spenning for en ønsket energi med E = ½CV².",
+      },
+      pl: {
+        name: "Kalkulator energii kondensatora",
+        description:
+          "Oblicz zgromadzoną energię i ładunek albo pojemność lub napięcie dla zadanej energii ze wzoru E = ½CV².",
+      },
+      pt: {
+        name: "Calculadora de energia do capacitor",
+        description:
+          "Calcule a energia armazenada em joules ou watts-hora e a carga em coulombs. Encontre a capacitância ou tensão para uma energia desejada com E = ½CV².",
+      },
+      ru: {
+        name: "Калькулятор энергии конденсатора",
+        description:
+          "Рассчитайте запасённую энергию и заряд или ёмкость либо напряжение для заданной энергии по E = ½CV².",
+      },
+      sv: {
+        name: "Kalkylator för kondensatorenergi",
+        description:
+          "Beräkna lagrad energi och laddning eller kapacitans eller spänning för önskad energi med E = ½CV².",
+      },
+      th: {
+        name: "เครื่องคำนวณพลังงานตัวเก็บประจุ",
+        description:
+          "คำนวณพลังงานสะสมเป็นจูลหรือวัตต์ชั่วโมงและประจุเป็นคูลอมบ์ หาความจุไฟฟ้าหรือแรงดันสำหรับพลังงานเป้าหมายด้วย E = ½CV²",
+      },
+      tr: {
+        name: "Kondansatör Enerjisi Hesaplayıcı",
+        description:
+          "Depolanan enerjiyi joule veya watt-saat, yükü coulomb cinsinden hesaplayın. Hedef enerji için gereken sığa veya gerilimi E = ½CV² ile bulun.",
+      },
+      vi: {
+        name: "Máy tính năng lượng tụ điện",
+        description:
+          "Tính năng lượng tích trữ theo jun hoặc oát giờ và điện tích theo culông. Tìm điện dung hoặc điện áp cần cho năng lượng mục tiêu bằng E = ½CV².",
+      },
+      "zh-CN": {
+        name: "电容储能计算器",
+        description:
+          "计算储存能量（焦耳或瓦时）和电荷量（库仑），也可用 E = ½CV² 求目标能量所需的电容或电压。",
+      },
+      "zh-TW": {
+        name: "電容儲能計算機",
+        description:
+          "計算儲存能量（焦耳或瓦時）和電荷量（庫侖），也可用 E = ½CV² 求目標能量所需的電容或電壓。",
+      },
+    },
+    relatedGroups: ["analog-circuits"],
+    relatedTools: [
+      "series-parallel-capacitor-calculator",
+      "capacitor-code-calculator",
+      "rc-time-constant-calculator",
+    ],
+  },
+  {
     slug: "capm-calculator",
     category: "finance",
     icon: "chart-line",
@@ -253459,6 +253599,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "555-timer-calculator",
       "smd-resistor-code-calculator",
       "rc-rlc-bode-plot",
+    ],
+  },
+  "capacitor-energy-calculator": {
+    slug: "capacitor-energy-calculator",
+    category: "science",
+    secondaryCategories: ["developer"],
+    icon: "zap",
+    tags: [
+      "capacitor energy",
+      "stored energy",
+      "capacitor charge",
+      "capacitance",
+      "farads",
+      "joules",
+      "coulombs",
+      "supercapacitor",
+      "watt-hours",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة طاقة المكثف",
+        description:
+          "احسب الطاقة المخزنة بالجول أو بالواط ساعة والشحنة بالكولوم. استخدم المعادلة ⁦E = ½CV²⁩ لإيجاد السعة أو الجهد اللازم لتخزين طاقة محددة.",
+      },
+      de: {
+        name: "Kondensatorenergie berechnen",
+        description:
+          "Berechne gespeicherte Energie und Ladung oder die für eine Zielenergie erforderliche Kapazität oder Spannung mit E = ½CV².",
+      },
+      en: {
+        name: "Capacitor Energy Calculator",
+        description:
+          "Calculate stored energy in joules or watt-hours and charge in coulombs. Find the capacitance or voltage needed for a target energy using E = ½CV².",
+      },
+      es: {
+        name: "Calculadora de energía de condensadores",
+        description:
+          "Calcula la energía almacenada en julios o vatios-hora y la carga en culombios. Encuentra la capacitancia o tensión para una energía objetivo con E = ½CV².",
+      },
+      fr: {
+        name: "Calculateur d’énergie d’un condensateur",
+        description:
+          "Calculez l’énergie stockée en joules ou wattheures et la charge en coulombs. Trouvez la capacité ou la tension pour une énergie cible avec E = ½CV².",
+      },
+      he: {
+        name: "מחשבון אנרגיה בקבל",
+        description:
+          "חישוב האנרגיה האגורה בקבל בג׳ול או בוואט־שעה והמטען בקולון. בעזרת הנוסחה ⁦E = ½CV²⁩ אפשר למצוא את הקיבול או המתח הדרוש לאגירת כמות נתונה של אנרגיה.",
+      },
+      hi: {
+        name: "संधारित्र ऊर्जा कैलकुलेटर",
+        description:
+          "संचित ऊर्जा जूल या वाट-घंटे में और आवेश कूलॉम में निकालें। E = ½CV² से पता करें कि दी गई ऊर्जा संचित करने के लिए कितनी धारिता या कितना वोल्टेज चाहिए।",
+      },
+      id: {
+        name: "Kalkulator Energi Kapasitor",
+        description:
+          "Hitung energi tersimpan dalam joule atau watt-jam dan muatan dalam coulomb. Gunakan E = ½CV² untuk mencari kapasitansi atau tegangan yang diperlukan agar energi mencapai nilai tertentu.",
+      },
+      it: {
+        name: "Calcolatore di energia del condensatore",
+        description:
+          "Calcola l’energia immagazzinata in joule o wattora e la carica in coulomb. Trova la capacità o la tensione per un’energia desiderata con E = ½CV².",
+      },
+      ja: {
+        name: "コンデンサのエネルギー計算機",
+        description:
+          "蓄積エネルギーをジュールまたはワット時、電荷をクーロンで計算。E = ½CV² を使い、目標エネルギーに必要な静電容量や電圧も求めます。",
+      },
+      ko: {
+        name: "축전기 에너지 계산기",
+        description:
+          "저장 에너지를 줄 또는 와트시로, 전하량을 쿨롱으로 계산합니다. E = ½CV²로 목표 에너지에 필요한 전기용량이나 전압도 구합니다.",
+      },
+      ms: {
+        name: "Kalkulator Tenaga Kapasitor",
+        description:
+          "Kira tenaga yang tersimpan dalam joule atau watt-jam dan cas dalam coulomb. Gunakan E = ½CV² untuk mencari kemuatan atau voltan yang diperlukan bagi menyimpan sejumlah tenaga tertentu.",
+      },
+      nl: {
+        name: "Condensatorenergie berekenen",
+        description:
+          "Bereken opgeslagen energie en lading of de capaciteit of spanning voor een doelenergie met E = ½CV².",
+      },
+      no: {
+        name: "Kondensatorenergi kalkulator",
+        description:
+          "Beregn lagret energi og ladning eller kapasitans eller spenning for en ønsket energi med E = ½CV².",
+      },
+      pl: {
+        name: "Kalkulator energii kondensatora",
+        description:
+          "Oblicz zgromadzoną energię i ładunek albo pojemność lub napięcie dla zadanej energii ze wzoru E = ½CV².",
+      },
+      pt: {
+        name: "Calculadora de energia do capacitor",
+        description:
+          "Calcule a energia armazenada em joules ou watts-hora e a carga em coulombs. Encontre a capacitância ou tensão para uma energia desejada com E = ½CV².",
+      },
+      ru: {
+        name: "Калькулятор энергии конденсатора",
+        description:
+          "Рассчитайте запасённую энергию и заряд или ёмкость либо напряжение для заданной энергии по E = ½CV².",
+      },
+      sv: {
+        name: "Kalkylator för kondensatorenergi",
+        description:
+          "Beräkna lagrad energi och laddning eller kapacitans eller spänning för önskad energi med E = ½CV².",
+      },
+      th: {
+        name: "เครื่องคำนวณพลังงานตัวเก็บประจุ",
+        description:
+          "คำนวณพลังงานสะสมเป็นจูลหรือวัตต์ชั่วโมงและประจุเป็นคูลอมบ์ หาความจุไฟฟ้าหรือแรงดันสำหรับพลังงานเป้าหมายด้วย E = ½CV²",
+      },
+      tr: {
+        name: "Kondansatör Enerjisi Hesaplayıcı",
+        description:
+          "Depolanan enerjiyi joule veya watt-saat, yükü coulomb cinsinden hesaplayın. Hedef enerji için gereken sığa veya gerilimi E = ½CV² ile bulun.",
+      },
+      vi: {
+        name: "Máy tính năng lượng tụ điện",
+        description:
+          "Tính năng lượng tích trữ theo jun hoặc oát giờ và điện tích theo culông. Tìm điện dung hoặc điện áp cần cho năng lượng mục tiêu bằng E = ½CV².",
+      },
+      "zh-CN": {
+        name: "电容储能计算器",
+        description:
+          "计算储存能量（焦耳或瓦时）和电荷量（库仑），也可用 E = ½CV² 求目标能量所需的电容或电压。",
+      },
+      "zh-TW": {
+        name: "電容儲能計算機",
+        description:
+          "計算儲存能量（焦耳或瓦時）和電荷量（庫侖），也可用 E = ½CV² 求目標能量所需的電容或電壓。",
+      },
+    },
+    relatedGroups: ["analog-circuits"],
+    relatedTools: [
+      "series-parallel-capacitor-calculator",
+      "capacitor-code-calculator",
+      "rc-time-constant-calculator",
     ],
   },
   "capm-calculator": {

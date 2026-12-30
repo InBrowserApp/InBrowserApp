@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur d’énergie d’un condensateur",
+  "description": "Calculez l’énergie stockée en joules ou wattheures et la charge en coulombs. Trouvez la capacité ou la tension pour une énergie cible avec E = ½CV²."
+}

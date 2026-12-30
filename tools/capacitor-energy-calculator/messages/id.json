@@ -1,0 +1,21 @@
+{
+  "solve": "Hitung",
+  "energy": "Energi tersimpan",
+  "capacitance": "Kapasitansi",
+  "voltage": "Tegangan",
+  "charge": "Muatan tiap keping",
+  "unit": "Satuan untuk {field}",
+  "hint": "Gunakan besar tegangan antara kedua terminal kapasitor. Tegangan nominal adalah batas operasi.",
+  "example": "Muat contoh",
+  "empty": "Masukkan kedua nilai yang diketahui untuk melihat hasilnya.",
+  "clear": "Atur ulang",
+  "invalid": "Masukkan angka tanpa pemisah ribuan.",
+  "positive": "Masukkan kapasitansi yang lebih besar dari nol.",
+  "nonnegative": "Masukkan nol atau bilangan positif.",
+  "indeterminate": "Kapasitansi tidak dapat ditentukan jika tegangan dan energi sama-sama nol.",
+  "impossible": "Jika kapasitansi positif, tegangan dan energi harus sama-sama positif atau sama-sama nol.",
+  "copy": "Salin perhitungan",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "limit": "Gunakan maksimal 24 karakter dan eksponen antara −100 dan 100."
+}

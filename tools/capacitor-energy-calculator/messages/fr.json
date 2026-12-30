@@ -1,0 +1,21 @@
+{
+  "solve": "Calculer",
+  "energy": "Énergie stockée",
+  "capacitance": "Capacité",
+  "voltage": "Tension",
+  "charge": "Charge par armature",
+  "unit": "Unité pour {field}",
+  "hint": "Utilisez la valeur absolue de la tension aux bornes du condensateur. La tension nominale est une limite.",
+  "example": "Charger un exemple",
+  "empty": "Saisissez les deux valeurs connues pour voir les résultats.",
+  "clear": "Réinitialiser",
+  "invalid": "Saisissez un nombre sans séparateur de milliers.",
+  "positive": "Saisissez une capacité supérieure à zéro.",
+  "nonnegative": "Saisissez zéro ou un nombre positif.",
+  "indeterminate": "Une tension et une énergie nulles ne permettent pas de déterminer la capacité.",
+  "impossible": "Pour une capacité positive, la tension et l’énergie doivent être toutes deux positives ou toutes deux nulles.",
+  "copy": "Copier le calcul",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "limit": "Utilisez au maximum 24 caractères et un exposant compris entre −100 et 100."
+}

@@ -1,0 +1,21 @@
+{
+  "solve": "Kira",
+  "energy": "Tenaga tersimpan",
+  "capacitance": "Kemuatan",
+  "voltage": "Voltan",
+  "charge": "Cas pada setiap plat",
+  "unit": "Unit untuk {field}",
+  "hint": "Gunakan magnitud voltan merentasi kapasitor. Voltan terkadar ialah had operasi.",
+  "example": "Muatkan contoh",
+  "empty": "Masukkan kedua-dua nilai yang diketahui untuk melihat hasilnya.",
+  "clear": "Tetapkan semula",
+  "invalid": "Masukkan nombor tanpa pemisah ribu.",
+  "positive": "Masukkan kemuatan yang lebih besar daripada sifar.",
+  "nonnegative": "Masukkan sifar atau nombor positif.",
+  "indeterminate": "Kemuatan tidak dapat ditentukan jika voltan dan tenaga kedua-duanya sifar.",
+  "impossible": "Jika kemuatan positif, voltan dan tenaga mestilah kedua-duanya positif atau kedua-duanya sifar.",
+  "copy": "Salin pengiraan",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "limit": "Gunakan maksimum 24 aksara dan eksponen antara −100 hingga 100."
+}

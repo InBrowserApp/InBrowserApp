@@ -1,0 +1,21 @@
+{
+  "solve": "Hesapla",
+  "energy": "Depolanan enerji",
+  "capacitance": "Sığa",
+  "voltage": "Gerilim",
+  "charge": "Levha başına yük",
+  "unit": "{field} birimi",
+  "hint": "Kondansatörün uçları arasındaki gerilimin büyüklüğünü kullanın. Anma gerilimi bir sınırdır.",
+  "example": "Örneği yükle",
+  "empty": "Sonuçları görmek için bilinen iki değeri girin.",
+  "clear": "Sıfırla",
+  "invalid": "Binlik ayırıcı kullanmadan bir sayı girin.",
+  "positive": "Sıfırdan büyük bir sığa girin.",
+  "nonnegative": "Sıfır veya pozitif bir sayı girin.",
+  "indeterminate": "Sıfır gerilim ve sıfır enerji sığayı belirlemez.",
+  "impossible": "Pozitif sığa için gerilim ve enerji ya ikisi de pozitif ya da ikisi de sıfır olmalıdır.",
+  "copy": "Hesaplamayı kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız",
+  "limit": "En fazla 24 karakter ve −100 ile 100 arasında bir üs kullanın."
+}

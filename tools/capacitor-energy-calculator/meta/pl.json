@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator energii kondensatora",
+  "description": "Oblicz zgromadzoną energię i ładunek albo pojemność lub napięcie dla zadanej energii ze wzoru E = ½CV²."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de energia do capacitor",
+  "description": "Calcule a energia armazenada em joules ou watts-hora e a carga em coulombs. Encontre a capacitância ou tensão para uma energia desejada com E = ½CV²."
+}
