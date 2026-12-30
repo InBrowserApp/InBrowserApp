@@ -34,7 +34,11 @@ export default function LinearThermalExpansionCalculator({
   const [settings, setSettings] = useState(defaults)
   const { lengthUnit, temperature, material } = settings
   const { errors, result, range } = calculate(input, settings, lang)
-  const empty = !Object.values(input).some(Boolean) && settings === defaults
+  const empty =
+    !Object.values(input).some(Boolean) &&
+    material === defaults.material &&
+    lengthUnit === defaults.lengthUnit &&
+    temperature === defaults.temperature
   function select(k: keyof Settings, options: string[]) {
     return (
       <select
@@ -200,7 +204,7 @@ export default function LinearThermalExpansionCalculator({
               dir="ltr"
               className={
                 k === "change"
-                  ? "text-xl font-semibold tabular-nums"
+                  ? "text-xl font-semibold text-balance tabular-nums"
                   : "text-lg font-medium tabular-nums"
               }
             >

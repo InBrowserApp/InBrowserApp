@@ -26,12 +26,12 @@ export const defaults: Settings = {
 }
 
 function read(raw: string, lang: string) {
-  const text = raw
-    .trim()
+  const trimmed = raw.trim()
+  if (trimmed.length > 16) return null
+  const text = trimmed
     .replace(/[０-９．，＋－]/g, (c) => c.normalize("NFKC"))
     .replace(/[๐-๙]/g, (c) => String(c.charCodeAt(0) - 0xe50))
     .replaceAll("−", "-")
-  if (text.length > 16) return null
   const parsed = parseDecimalText(text, lang, { allowGrouping: false })
   if (parsed.kind !== "valid") return null
   const value = new D(parsed.value)
@@ -76,12 +76,13 @@ export function calculate(
   if (final.lte(0)) return { errors, range: true }
   const metric = change.times(mm[lengthUnit])
   function format(v: Decimal, unit: string, signed = true) {
+    const rounded = v.toSignificantDigits(12)
     return (
-      (v.toNumber() || 0).toLocaleString(lang, {
+      (rounded.toNumber() || 0).toLocaleString(lang, {
         useGrouping: false,
         maximumSignificantDigits: 12,
         signDisplay: signed ? "exceptZero" : "auto",
-        notation: v.e < -5 || v.e >= 12 ? "scientific" : "standard",
+        notation: rounded.e < -5 || rounded.e >= 12 ? "scientific" : "standard",
       }) +
       " " +
       unit

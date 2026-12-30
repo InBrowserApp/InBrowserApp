@@ -73,3 +73,19 @@ it("reports only actionable errors and rejects nonphysical lengths", () => {
     ).range
   ).toBe(true)
 })
+it("rounds the decimal result before converting it to a localized number", () => {
+  const result = calculate(
+    { length: "1", coefficient: "1000", start: "1e-16", end: "1.234567890125" },
+    custom,
+    "en"
+  ).result
+  expect(
+    calculate(
+      { length: "1", coefficient: "0.00000499999999", start: "0", end: "1" },
+      custom,
+      "en"
+    ).result?.final
+  ).toBe("1 m")
+  expect(result?.difference).toBe("+1.23456789012 K")
+  expect(result?.change).toContain("+1.23456789012 mm")
+})

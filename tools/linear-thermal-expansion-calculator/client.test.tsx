@@ -13,6 +13,9 @@ const edit = (label: string, value: string) =>
 it("recalculates when units and materials change, resets the form and focuses length", () => {
   render(<Client lang="en" messages={m} />)
   screen.getByText(m.empty)
+  edit(m.lengthUnit, "ft")
+  screen.getByText(m.clear)
+  edit(m.lengthUnit, "m")
   press(m.example)
   screen.getByText("10.006 m")
   edit(m.lengthUnit, "cm")
