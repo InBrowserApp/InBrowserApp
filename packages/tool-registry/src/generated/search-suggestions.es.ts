@@ -5879,6 +5879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Control de facturas imprimible",
+    slug: "printable-bill-tracker",
+  },
+  {
+    category: "document",
     name: "Registro de presión arterial para imprimir",
     slug: "printable-blood-pressure-log",
   },

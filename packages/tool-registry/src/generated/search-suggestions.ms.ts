@@ -5879,6 +5879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Penjejak Bil untuk Dicetak",
+    slug: "printable-bill-tracker",
+  },
+  {
+    category: "document",
     name: "Jadual rekod tekanan darah untuk dicetak",
     slug: "printable-blood-pressure-log",
   },

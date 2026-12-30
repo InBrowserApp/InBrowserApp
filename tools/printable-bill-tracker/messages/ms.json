@@ -1,0 +1,18 @@
+{
+  "paper": "Saiz kertas",
+  "letter": "US Letter",
+  "print": "Cetak atau simpan PDF",
+  "title": "Rekod bayaran bil tahunan",
+  "year": "Tahun",
+  "names": "Bil (pilihan)",
+  "hint": "Masukkan satu bil setiap baris, sehingga 12 bil. Biarkan kosong jika anda mahu menulis dengan tangan.",
+  "example": "Muatkan contoh",
+  "clear": "Kosongkan senarai",
+  "sample": "Sewa rumah\nElektrik\nInternet\nInsurans kereta",
+  "long": "Hadkan nama setiap bil kepada 24 aksara.",
+  "many": "Masukkan sehingga 12 bil setiap helaian.",
+  "bill": "Bil",
+  "day": "Tarikh akhir",
+  "amount": "Amaun",
+  "legend": "Tandakan petak bulan pada helaian bercetak selepas membayar. Letakkan tanda sempang jika tiada bayaran perlu dibuat."
+}

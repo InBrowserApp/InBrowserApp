@@ -5879,6 +5879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Suivi des factures à imprimer",
+    slug: "printable-bill-tracker",
+  },
+  {
+    category: "document",
     name: "Relevé de tension artérielle à imprimer",
     slug: "printable-blood-pressure-log",
   },

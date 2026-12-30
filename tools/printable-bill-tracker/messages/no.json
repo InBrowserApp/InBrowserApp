@@ -1,0 +1,18 @@
+{
+  "paper": "Papirstørrelse",
+  "letter": "US Letter",
+  "print": "Skriv ut eller lagre PDF",
+  "title": "Årlig regningsoversikt",
+  "year": "År",
+  "names": "Regninger (valgfritt)",
+  "hint": "Én regning per linje, opptil 12. La stå tomt for håndskrift.",
+  "example": "Last inn eksempel",
+  "clear": "Tøm listen",
+  "sample": "Husleie\nStrøm\nInternett\nBilforsikring",
+  "long": "Bruk høyst 24 tegn per regningsnavn.",
+  "many": "Oppgi høyst 12 regninger per ark.",
+  "bill": "Regning",
+  "day": "Forfallsdag",
+  "amount": "Beløp",
+  "legend": "Kryss av på papiret når måneden er betalt. Bruk en strek når ingenting forfaller."
+}

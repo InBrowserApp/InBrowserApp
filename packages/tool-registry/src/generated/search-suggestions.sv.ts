@@ -5879,6 +5879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Årlig räkningöversikt att skriva ut",
+    slug: "printable-bill-tracker",
+  },
+  {
+    category: "document",
     name: "Blodtrycksdagbok att skriva ut",
     slug: "printable-blood-pressure-log",
   },

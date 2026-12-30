@@ -72,12 +72,22 @@
     min-width: 960px;
   }
 
-  @media (min-width: 480px) {
-    .bill-tracker-sheet tr th:first-child {
-      position: sticky;
-      inset-inline-start: 0;
-      box-shadow: inset 0 0 0 0.5px var(--border);
+  @media (max-width: 639px) {
+    .bill-tracker-scroll table {
+      min-width: 810px;
     }
+    .bill-tracker-scroll thead th:first-child {
+      width: 14%;
+    }
+  }
+  .bill-tracker-preview thead th:nth-child(n + 4) {
+    padding-inline: 0;
+    font-size: 12px;
+  }
+  .bill-tracker-sheet tr th:first-child {
+    position: sticky;
+    inset-inline-start: 0;
+    box-shadow: inset 0 0 0 0.5px var(--border);
   }
 }
 @media print {
@@ -117,5 +127,9 @@
   }
   .bill-tracker-print th {
     font-size: 8.5pt;
+  }
+  .bill-tracker-print thead th:nth-child(n + 4) {
+    padding-inline: 0;
+    font-size: 8pt;
   }
 }

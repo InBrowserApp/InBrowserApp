@@ -5879,6 +5879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Registro delle spese ricorrenti da stampare",
+    slug: "printable-bill-tracker",
+  },
+  {
+    category: "document",
     name: "Diario della pressione arteriosa da stampare",
     slug: "printable-blood-pressure-log",
   },

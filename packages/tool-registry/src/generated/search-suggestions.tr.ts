@@ -5879,6 +5879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Yazdırılabilir Fatura Takip Çizelgesi",
+    slug: "printable-bill-tracker",
+  },
+  {
+    category: "document",
     name: "Yazdırılabilir tansiyon takip çizelgesi",
     slug: "printable-blood-pressure-log",
   },

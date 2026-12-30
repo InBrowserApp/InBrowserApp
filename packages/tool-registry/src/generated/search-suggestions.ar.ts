@@ -5879,6 +5879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "جدول متابعة سداد الفواتير للطباعة",
+    slug: "printable-bill-tracker",
+  },
+  {
+    category: "document",
     name: "جدول متابعة ضغط الدم للطباعة",
     slug: "printable-blood-pressure-log",
   },

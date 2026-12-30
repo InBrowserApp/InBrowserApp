@@ -5879,6 +5879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "印刷用支払い記録表",
+    slug: "printable-bill-tracker",
+  },
+  {
+    category: "document",
     name: "印刷用の血圧記録表",
     slug: "printable-blood-pressure-log",
   },

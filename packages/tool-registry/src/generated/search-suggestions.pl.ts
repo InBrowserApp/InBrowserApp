@@ -5879,6 +5879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Roczna lista rachunków do druku",
+    slug: "printable-bill-tracker",
+  },
+  {
+    category: "document",
     name: "Dzienniczek pomiarów ciśnienia do druku",
     slug: "printable-blood-pressure-log",
   },

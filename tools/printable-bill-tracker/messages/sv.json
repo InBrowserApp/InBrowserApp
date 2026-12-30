@@ -1,0 +1,18 @@
+{
+  "paper": "Pappersstorlek",
+  "letter": "US Letter",
+  "print": "Skriv ut eller spara PDF",
+  "title": "Årlig räkningöversikt",
+  "year": "År",
+  "names": "Räkningar (valfritt)",
+  "hint": "En räkning per rad, högst 12. Lämna tomt för handskrift.",
+  "example": "Ladda exempel",
+  "clear": "Rensa listan",
+  "sample": "Hyra\nEl\nInternet\nBilförsäkring",
+  "long": "Använd högst 24 tecken per räkningsnamn.",
+  "many": "Ange högst 12 räkningar per blad.",
+  "bill": "Räkning",
+  "day": "Förfallodag",
+  "amount": "Belopp",
+  "legend": "Bocka av varje betald månad på papperet. Använd ett streck när inget förfaller."
+}

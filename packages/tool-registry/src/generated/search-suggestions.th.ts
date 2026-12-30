@@ -5879,6 +5879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "แบบติดตามบิลสำหรับพิมพ์",
+    slug: "printable-bill-tracker",
+  },
+  {
+    category: "document",
     name: "ตารางบันทึกความดันโลหิตสำหรับพิมพ์",
     slug: "printable-blood-pressure-log",
   },

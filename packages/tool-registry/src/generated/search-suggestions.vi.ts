@@ -5879,6 +5879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Bảng theo dõi hóa đơn có thể in",
+    slug: "printable-bill-tracker",
+  },
+  {
+    category: "document",
     name: "Bảng theo dõi huyết áp để in",
     slug: "printable-blood-pressure-log",
   },

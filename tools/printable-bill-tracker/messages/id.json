@@ -1,0 +1,18 @@
+{
+  "paper": "Ukuran kertas",
+  "letter": "US Letter",
+  "print": "Cetak atau simpan PDF",
+  "title": "Catatan tagihan tahunan",
+  "year": "Tahun",
+  "names": "Tagihan (opsional)",
+  "hint": "Masukkan satu tagihan per baris, maksimal 12 tagihan. Kosongkan jika ingin menulis tangan.",
+  "example": "Muat contoh",
+  "clear": "Kosongkan daftar",
+  "sample": "Sewa rumah\nListrik\nInternet\nAsuransi mobil",
+  "long": "Batasi nama tiap tagihan hingga 24 karakter.",
+  "many": "Masukkan maksimal 12 tagihan per lembar.",
+  "bill": "Tagihan",
+  "day": "Jatuh tempo",
+  "amount": "Jumlah",
+  "legend": "Centang kolom bulan pada lembar cetak setelah membayar. Beri tanda strip jika tidak ada tagihan bulan itu."
+}

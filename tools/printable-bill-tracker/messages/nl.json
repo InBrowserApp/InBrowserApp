@@ -1,0 +1,18 @@
+{
+  "paper": "Papierformaat",
+  "letter": "US Letter",
+  "print": "Afdrukken of opslaan als pdf",
+  "title": "Jaaroverzicht rekeningen",
+  "year": "Jaar",
+  "names": "Rekeningen (optioneel)",
+  "hint": "Eén rekening per regel, maximaal 12. Laat leeg om met de hand te schrijven.",
+  "example": "Voorbeeld laden",
+  "clear": "Lijst wissen",
+  "sample": "Huur\nElektriciteit\nInternet\nAutoverzekering",
+  "long": "Gebruik maximaal 24 tekens per rekeningnaam.",
+  "many": "Voer maximaal 12 rekeningen per blad in.",
+  "bill": "Rekening",
+  "day": "Vervaldag",
+  "amount": "Bedrag",
+  "legend": "Vink op papier elke betaalde maand af. Gebruik een streepje als niets verschuldigd is."
+}

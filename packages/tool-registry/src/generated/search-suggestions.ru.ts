@@ -5879,6 +5879,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Годовой список счетов для печати",
+    slug: "printable-bill-tracker",
+  },
+  {
+    category: "document",
     name: "Дневник артериального давления для печати",
     slug: "printable-blood-pressure-log",
   },
