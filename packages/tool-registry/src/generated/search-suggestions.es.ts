@@ -2418,6 +2418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "envelope-printer",
   },
   {
+    category: "pdf",
+    name: "Generador de plantillas de sobres",
+    slug: "envelope-template-generator",
+  },
+  {
     category: "finance",
     name: "Calculadora de cantidad económica de pedido (EOQ)",
     slug: "eoq-calculator",

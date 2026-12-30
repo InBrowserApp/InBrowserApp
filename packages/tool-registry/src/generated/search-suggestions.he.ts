@@ -2418,6 +2418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "envelope-printer",
   },
   {
+    category: "pdf",
+    name: "מחולל תבניות למעטפות",
+    slug: "envelope-template-generator",
+  },
+  {
     category: "finance",
     name: "מחשבון כמות הזמנה כלכלית (EOQ)",
     slug: "eoq-calculator",

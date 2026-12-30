@@ -2418,6 +2418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "envelope-printer",
   },
   {
+    category: "pdf",
+    name: "Lag konvoluttmal",
+    slug: "envelope-template-generator",
+  },
+  {
     category: "finance",
     name: "Kalkulator for økonomisk bestillingsmengde (EOQ)",
     slug: "eoq-calculator",

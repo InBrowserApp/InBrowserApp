@@ -2418,6 +2418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "envelope-printer",
   },
   {
+    category: "pdf",
+    name: "Công cụ tạo mẫu phong bì",
+    slug: "envelope-template-generator",
+  },
+  {
     category: "finance",
     name: "Công cụ tính lượng đặt hàng kinh tế (EOQ)",
     slug: "eoq-calculator",

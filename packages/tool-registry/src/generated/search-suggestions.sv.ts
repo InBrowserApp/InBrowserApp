@@ -2418,6 +2418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "envelope-printer",
   },
   {
+    category: "pdf",
+    name: "Skapa kuvertmall",
+    slug: "envelope-template-generator",
+  },
+  {
     category: "finance",
     name: "Kalkylator för ekonomisk orderkvantitet (EOQ)",
     slug: "eoq-calculator",

@@ -2418,6 +2418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "envelope-printer",
   },
   {
+    category: "pdf",
+    name: "Penjana Templat Sampul Surat",
+    slug: "envelope-template-generator",
+  },
+  {
     category: "finance",
     name: "Kalkulator Kuantiti Pesanan Ekonomi (EOQ)",
     slug: "eoq-calculator",

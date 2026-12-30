@@ -2418,6 +2418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "envelope-printer",
   },
   {
+    category: "pdf",
+    name: "Zarf Şablonu Oluşturucu",
+    slug: "envelope-template-generator",
+  },
+  {
     category: "finance",
     name: "Ekonomik Sipariş Miktarı (EOQ) Hesaplayıcı",
     slug: "eoq-calculator",

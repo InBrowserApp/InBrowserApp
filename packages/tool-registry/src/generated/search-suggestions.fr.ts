@@ -2418,6 +2418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "envelope-printer",
   },
   {
+    category: "pdf",
+    name: "Générateur de patrons d’enveloppe",
+    slug: "envelope-template-generator",
+  },
+  {
     category: "finance",
     name: "Calculateur de quantité économique de commande (EOQ)",
     slug: "eoq-calculator",

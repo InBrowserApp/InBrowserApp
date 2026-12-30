@@ -2418,6 +2418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "envelope-printer",
   },
   {
+    category: "pdf",
+    name: "信封模板產生器",
+    slug: "envelope-template-generator",
+  },
+  {
     category: "finance",
     name: "經濟訂購量（EOQ）計算機",
     slug: "eoq-calculator",

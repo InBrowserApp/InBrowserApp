@@ -2418,6 +2418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "envelope-printer",
   },
   {
+    category: "pdf",
+    name: "Envelopsjabloon maken",
+    slug: "envelope-template-generator",
+  },
+  {
     category: "finance",
     name: "Economische bestelhoeveelheid (EOQ) berekenen",
     slug: "eoq-calculator",

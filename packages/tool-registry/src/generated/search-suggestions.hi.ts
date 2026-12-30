@@ -2418,6 +2418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "envelope-printer",
   },
   {
+    category: "pdf",
+    name: "लिफाफा टेम्पलेट जनरेटर",
+    slug: "envelope-template-generator",
+  },
+  {
     category: "finance",
     name: "आर्थिक ऑर्डर मात्रा (EOQ) कैलकुलेटर",
     slug: "eoq-calculator",

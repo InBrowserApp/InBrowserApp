@@ -2418,6 +2418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "envelope-printer",
   },
   {
+    category: "pdf",
+    name: "Pembuat Pola Amplop",
+    slug: "envelope-template-generator",
+  },
+  {
     category: "finance",
     name: "Kalkulator Kuantitas Pesanan Ekonomis (EOQ)",
     slug: "eoq-calculator",

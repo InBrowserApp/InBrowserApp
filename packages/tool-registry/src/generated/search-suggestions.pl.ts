@@ -2418,6 +2418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "envelope-printer",
   },
   {
+    category: "pdf",
+    name: "Generator szablonu koperty",
+    slug: "envelope-template-generator",
+  },
+  {
     category: "finance",
     name: "Kalkulator ekonomicznej wielkości zamówienia (EOQ)",
     slug: "eoq-calculator",
