@@ -3693,6 +3693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "instagram-followers-checker",
   },
   {
+    category: "spreadsheet",
+    name: "Tukar Mesej Instagram kepada CSV",
+    slug: "instagram-messages-to-csv",
+  },
+  {
     category: "developer",
     name: "Tukar Intel HEX dan S-record kepada BIN",
     slug: "intel-hex-to-bin",

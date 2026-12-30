@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Instagram-export openen",
+  "changeFile": "Bestanden vervangen",
+  "dropHint": "Sleep één Instagram-ZIP hierheen of selecteer één of meer bestanden zoals message_1.json en message_2.json.",
+  "privacy": "Je berichten blijven in deze browser. Links en media worden nooit geopend.",
+  "example": "Voorbeeld proberen",
+  "clear": "Wissen",
+  "download": "CSV downloaden",
+  "busy": "Berichten converteren…",
+  "error": "Kies één leesbare Instagram-ZIP met JSON-berichten of selecteer JSON-berichtbestanden samen.",
+  "large": "Gebruik een ZIP tot 512 MiB, maximaal 16 MiB per JSON, 128 MiB JSON totaal en 250.000 records. Selecteer minder bestanden als de uitvoer te groot is.",
+  "empty": "Geen berichten gevonden. Controleer of je export berichten in JSON-formaat bevat.",
+  "total": "Berichten",
+  "skipped": "Overgeslagen records",
+  "preview": "Maximaal de eerste 10 berichten. De CSV bevat ook gedeelde links, mediapaden en het bronbestand.",
+  "time": "Tijd (UTC)",
+  "chat": "Gesprek",
+  "sender": "Afzender",
+  "content": "Bericht",
+  "repair": "Verminkte tekst en emoji herstellen"
+}

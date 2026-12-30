@@ -1,0 +1,4 @@
+{
+  "name": "Instagram 메시지를 CSV로 변환",
+  "description": "Instagram DM 내보내기 ZIP 또는 message_1.json을 Excel용 CSV로 변환합니다. 보낸 사람, UTC 타임스탬프, 텍스트와 미디어 경로가 있는 채팅 파일을 로컬에서 합칩니다."
+}

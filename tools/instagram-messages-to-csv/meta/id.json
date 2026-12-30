@@ -1,0 +1,4 @@
+{
+  "name": "Konversi Pesan Instagram ke CSV",
+  "description": "Ubah ekspor DM Instagram dari ZIP atau message_1.json menjadi CSV untuk Excel. Gabungkan file obrolan di perangkat Anda beserta pengirim, waktu dalam UTC, teks, dan lokasi file media."
+}

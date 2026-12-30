@@ -968,6 +968,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "inflation-calculator": () => import("@tool/inflation-calculator/page"),
   "instagram-followers-checker": () =>
     import("@tool/instagram-followers-checker/page"),
+  "instagram-messages-to-csv": () =>
+    import("@tool/instagram-messages-to-csv/page"),
   "intel-hex-to-bin": () => import("@tool/intel-hex-to-bin/page"),
   "interest-coverage-ratio-calculator": () =>
     import("@tool/interest-coverage-ratio-calculator/page"),

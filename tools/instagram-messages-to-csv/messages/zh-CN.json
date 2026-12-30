@@ -1,0 +1,21 @@
+{
+  "chooseFile": "打开 Instagram 导出文件",
+  "changeFile": "替换文件",
+  "dropHint": "拖入一个 Instagram ZIP，或同时选择一个或多个 message_1.json、message_2.json 等文件。",
+  "privacy": "消息保留在此浏览器中，不会打开链接或媒体。",
+  "example": "试用示例",
+  "clear": "清除",
+  "download": "下载 CSV",
+  "busy": "正在转换消息…",
+  "error": "请选择包含 JSON 消息且可读取的 Instagram ZIP，或同时选择消息 JSON 文件。",
+  "large": "ZIP 最多 512 MiB，每个 JSON 最多 16 MiB，JSON 总计最多 128 MiB，记录最多 250,000 条。如果输出过大，请减少所选文件。",
+  "empty": "未找到消息。请检查导出文件是否包含 JSON 格式的消息。",
+  "total": "消息数",
+  "skipped": "已省略的记录",
+  "preview": "最多显示前 10 条消息。CSV 还包含分享链接、媒体路径和来源文件。",
+  "time": "时间（UTC）",
+  "chat": "对话",
+  "sender": "发送者",
+  "content": "消息",
+  "repair": "修复乱码和表情符号"
+}

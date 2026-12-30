@@ -3693,6 +3693,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "instagram-followers-checker",
   },
   {
+    category: "spreadsheet",
+    name: "Wiadomości Instagram do CSV",
+    slug: "instagram-messages-to-csv",
+  },
+  {
     category: "developer",
     name: "Konwerter Intel HEX i S-record na BIN",
     slug: "intel-hex-to-bin",

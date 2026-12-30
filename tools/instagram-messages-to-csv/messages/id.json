@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Buka ekspor Instagram",
+  "changeFile": "Ganti file",
+  "dropHint": "Letakkan satu file ZIP Instagram di sini atau pilih satu atau beberapa file seperti message_1.json dan message_2.json.",
+  "privacy": "Pesan Anda tetap di peramban ini. Alat ini tidak pernah membuka tautan atau media.",
+  "example": "Coba contoh",
+  "clear": "Bersihkan",
+  "download": "Unduh CSV",
+  "busy": "Mengonversi pesan…",
+  "error": "Pilih satu file ZIP Instagram yang dapat dibaca dan berisi pesan dalam format JSON, atau pilih file JSON pesan sekaligus.",
+  "large": "Batas ukuran ZIP adalah 512 MiB, setiap file JSON 16 MiB, dan seluruh file JSON 128 MiB. Jumlah data maksimal 250.000 entri. Jika hasilnya terlalu besar, pilih lebih sedikit file.",
+  "empty": "Tidak ada pesan yang ditemukan. Pastikan ekspor Anda menyertakan pesan dalam format JSON.",
+  "total": "Pesan",
+  "skipped": "Entri yang dilewati",
+  "preview": "Pratinjau menampilkan hingga 10 pesan pertama. CSV juga memuat tautan yang dibagikan, lokasi file media, dan file sumber.",
+  "time": "Waktu (UTC)",
+  "chat": "Percakapan",
+  "sender": "Pengirim",
+  "content": "Pesan",
+  "repair": "Perbaiki teks dan emoji yang rusak"
+}

@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Abrir exportação do Instagram",
+  "changeFile": "Substituir arquivos",
+  "dropHint": "Solte um ZIP do Instagram ou selecione um ou mais arquivos message_1.json, message_2.json e similares.",
+  "privacy": "Suas mensagens permanecem neste navegador. Links e mídias nunca são abertos.",
+  "example": "Experimentar um exemplo",
+  "clear": "Limpar",
+  "download": "Baixar CSV",
+  "busy": "Convertendo mensagens…",
+  "error": "Escolha um ZIP legível do Instagram com mensagens JSON ou selecione os arquivos JSON de mensagens juntos.",
+  "large": "Use um ZIP de até 512 MiB, até 16 MiB por JSON, 128 MiB de JSON no total e 250.000 registros. Se o resultado for grande demais, selecione menos arquivos.",
+  "empty": "Nenhuma mensagem encontrada. Verifique se a exportação inclui mensagens em formato JSON.",
+  "total": "Mensagens",
+  "skipped": "Registros omitidos",
+  "preview": "No máximo as primeiras 10 mensagens. O CSV também inclui links compartilhados, caminhos de mídia e arquivo de origem.",
+  "time": "Hora (UTC)",
+  "chat": "Conversa",
+  "sender": "Remetente",
+  "content": "Mensagem",
+  "repair": "Corrigir texto e emojis corrompidos"
+}

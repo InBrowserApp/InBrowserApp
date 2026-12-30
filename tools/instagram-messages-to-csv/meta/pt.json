@@ -1,0 +1,4 @@
+{
+  "name": "Mensagens do Instagram para CSV",
+  "description": "Converta exportações de mensagens do Instagram em ZIP ou message_1.json para CSV no Excel. Combine arquivos com remetentes, horários UTC, texto e caminhos de mídia localmente."
+}

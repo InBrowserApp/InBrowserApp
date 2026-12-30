@@ -1,0 +1,4 @@
+{
+  "name": "Tukar Mesej Instagram kepada CSV",
+  "description": "Tukar mesej langsung Instagram yang dieksport dalam ZIP atau message_1.json kepada CSV untuk Excel. Gabungkan fail sembang pada peranti anda bersama nama pengirim, cap masa UTC, teks dan laluan fail media."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Instagram Mesajlarını CSV’ye Dönüştür",
+  "description": "Instagram mesajlarının ZIP veya message_1.json dışa aktarımlarını Excel için CSV’ye dönüştürün. Sohbet dosyalarını gönderen, UTC zaman damgası, metin ve medya yollarıyla yerel olarak birleştirin."
+}

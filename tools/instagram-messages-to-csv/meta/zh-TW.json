@@ -1,0 +1,4 @@
+{
+  "name": "Instagram 訊息轉 CSV",
+  "description": "將 Instagram 私訊 ZIP 或 message_1.json 匯出檔轉為適用於 Excel 的 CSV。在本機合併聊天檔案，保留傳送者、UTC 時間戳記、文字和媒體路徑。"
+}

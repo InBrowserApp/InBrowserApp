@@ -1,0 +1,4 @@
+{
+  "name": "Instagram 消息转 CSV",
+  "description": "将 Instagram 私信 ZIP 或 message_1.json 导出文件转为适用于 Excel 的 CSV。在本地合并聊天文件，保留发送者、UTC 时间戳、文本和媒体路径。"
+}

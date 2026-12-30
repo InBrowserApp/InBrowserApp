@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Buka eksport Instagram",
+  "changeFile": "Gantikan fail",
+  "dropHint": "Lepaskan satu fail ZIP Instagram di sini atau pilih satu atau beberapa fail seperti message_1.json dan message_2.json.",
+  "privacy": "Mesej anda kekal dalam pelayar ini. Alat ini tidak pernah membuka pautan atau media.",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "download": "Muat turun CSV",
+  "busy": "Menukar mesej…",
+  "error": "Pilih satu fail ZIP Instagram yang boleh dibaca dan mengandungi mesej dalam format JSON, atau pilih semua fail JSON mesej yang dikehendaki serentak.",
+  "large": "Had saiz ialah 512 MiB untuk ZIP, 16 MiB bagi setiap fail JSON dan 128 MiB untuk semua fail JSON. Had bilangan rekod ialah 250,000. Jika hasilnya terlalu besar, pilih lebih sedikit fail.",
+  "empty": "Tiada mesej ditemukan. Pastikan eksport anda mengandungi mesej dalam format JSON.",
+  "total": "Mesej",
+  "skipped": "Rekod yang dilangkau",
+  "preview": "Pratonton memaparkan sehingga 10 mesej pertama. CSV turut menyertakan pautan yang dikongsi, laluan fail media dan fail sumber.",
+  "time": "Masa (UTC)",
+  "chat": "Perbualan",
+  "sender": "Pengirim",
+  "content": "Mesej",
+  "repair": "Baiki teks dan emoji yang rosak"
+}
