@@ -1,3 +1,4 @@
+import { readCsvRows } from "@workspace/record-csv"
 import { afterEach, expect, test, vi } from "vitest"
 import type { Reply } from "./worker"
 import { sampleMailbox } from "./sample"
@@ -63,4 +64,42 @@ test("rejects a stored ZIP instead of exporting a partial mailbox", async () => 
   expect(await run(new Blob(["PK\x03\x04", sampleMailbox()]))).toEqual([
     { kind: "invalid" },
   ])
+})
+
+test("retains the first message after a UTF-8 BOM and blank lines", async () => {
+  expect(await run(new Blob(["\uFEFF\r\n", sampleMailbox()]))).toMatchObject([
+    { kind: "ready", count: 2 },
+  ])
+})
+test("refuses a partial index if the first envelope is unrecognized", async () => {
+  expect(
+    await run(
+      new Blob(["From malformed\nSubject: Missed\n\n", sampleMailbox()])
+    )
+  ).toEqual([{ kind: "invalid" }])
+})
+
+test("bounds preview cells without losing headers at CSV batch boundaries", async () => {
+  const subject = "長".repeat(511) + "🌏"
+  const records = Array.from(
+    { length: 2001 },
+    (_, i) => `From user@example.test Mon Jun 15 10:00:00 2026
+Subject: ${i === 0 ? subject : i === 1000 ? "=1+1; @x" : i}
+Message-ID: <${i}@example.test>
+
+private body
+`
+  )
+  const [reply] = await run(new File(records, "Inbox"))
+  if (reply?.kind !== "ready") throw new Error("expected CSV")
+  expect(reply.count).toBe(records.length)
+  expect(reply.preview).toHaveLength(10)
+  expect(reply.preview[0]![3]).toBe("長".repeat(511) + "…")
+  const rows = readCsvRows(await reply.csv.text())
+  expect(rows).toHaveLength(2002)
+  expect(rows[1]![3]).toBe(subject)
+  expect(rows[1001]![3]).toBe("'=1+1;' @x")
+  expect(rows.slice(1).map((row) => row[4])).toEqual(
+    records.map((_, i) => `<${i}@example.test>`)
+  )
 })

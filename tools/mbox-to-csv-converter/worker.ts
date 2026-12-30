@@ -19,7 +19,9 @@ self.onmessage = async ({ data }: MessageEvent<File>) => {
     const start = /^\uFEFF?(?:\r?\n)*(?=From )/.exec(prefix)
     if (!start) throw new Error("invalid")
     const offset = new TextEncoder().encode(start[0]).length
-    const entries = await indexMbox(data.slice(offset), { threadHeaders: true })
+    const entries = await indexMbox(offset ? data.slice(offset) : data, {
+      threadHeaders: true,
+    })
     if (entries[0]!.recordStart !== 0) throw new Error("invalid")
     const parts: BlobPart[] = ["\uFEFFDate,From,To,Subject,Message-ID\r\n"]
     let preview: string[][] = []
