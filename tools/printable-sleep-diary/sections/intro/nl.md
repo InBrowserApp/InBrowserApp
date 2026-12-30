@@ -10,7 +10,7 @@ Wil je vannacht beginnen, kies dan de datum van morgen. Werk je ’s nachts, geb
 
 Stel dat je om 22:30 naar bed ging, tot 23:00 las en 20 minuten nodig had om in slaap te vallen. Je werd twee keer wakker, 10 en 15 minuten lang, werd voor het laatst wakker om 07:00 en stond op om 07:15.
 
-- Van 23:00 tot 07:00 is 8 uur. De [duurcalculator](../time-diff-calculator/) kan helpen bij dit interval.
+- Van 23:00 tot 07:00 is 8 uur. De [tijdsverschilcalculator](../time-diff-calculator/) kan helpen bij dit interval.
 - Trek de 20 minuten tot het inslapen en de 25 minuten wakker in de nacht af. De geschatte slaap was **7 uur en 15 minuten**.
 - Het lezen en de 15 minuten na het ontwaken tellen als tijd in bed, niet als slaap. Noteer dutjes apart. Gebruik de verstreken tijd als de klok ’s nachts is verzet.
 

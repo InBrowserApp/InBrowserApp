@@ -10,7 +10,7 @@ Välj morgondagens datum om du vill börja i natt. Om du jobbar natt använder d
 
 Anta att du lade dig 22:30, läste till 23:00 och behövde 20 minuter för att somna. Du vaknade två gånger i 10 och 15 minuter, vaknade för sista gången 07:00 och steg upp 07:15.
 
-- Från 23:00 till 07:00 är det 8 timmar. [Tidslängdskalkylatorn](../time-diff-calculator/) kan hjälpa till med intervallet.
+- Från 23:00 till 07:00 är det 8 timmar. [Tidsdifferenskalkylatorn](../time-diff-calculator/) kan hjälpa till med intervallet.
 - Dra bort de 20 minuterna det tog att somna och 25 minuter vaken under natten. Uppskattad sömn var **7 timmar och 15 minuter**.
 - Lästiden och de 15 minuterna efter uppvaknandet räknas som tid i sängen, inte sömn. Anteckna tupplurar separat. Om klockan ställdes om under natten, använd den faktiskt förflutna tiden.
 

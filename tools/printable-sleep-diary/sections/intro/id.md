@@ -10,7 +10,7 @@ Untuk mulai malam ini, pilih tanggal besok. Jika Anda bekerja malam, gunakan tan
 
 Misalnya Anda mulai berbaring pukul 22:30, membaca sampai 23:00, dan perlu 20 menit untuk tertidur. Anda terbangun dua kali selama 10 dan 15 menit, bangun terakhir pukul 07:00, dan beranjak dari tempat tidur pukul 07:15.
 
-- Dari 23:00 sampai 07:00 adalah 8 jam. [Kalkulator durasi](../time-diff-calculator/) dapat membantu menghitung selang ini.
+- Dari 23:00 sampai 07:00 adalah 8 jam. [Kalkulator selisih waktu](../time-diff-calculator/) dapat membantu menghitung selang ini.
 - Kurangi 20 menit hingga tertidur dan 25 menit terjaga pada malam hari. Perkiraan tidur adalah **7 jam 15 menit**.
 - Waktu membaca dan 15 menit setelah bangun termasuk waktu di tempat tidur, bukan tidur. Catat tidur siang terpisah. Jika jam berubah pada malam hari, gunakan waktu yang benar-benar berlalu.
 

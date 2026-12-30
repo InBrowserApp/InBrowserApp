@@ -10,7 +10,7 @@ Pour commencer ce soir, choisissez la date de demain. Si vous travaillez de nuit
 
 Supposons que vous vous couchiez à 22:30, lisiez jusqu’à 23:00 et mettiez 20 minutes à vous endormir. Vous vous réveillez deux fois pendant 10 et 15 minutes, une dernière fois à 07:00, puis vous levez à 07:15.
 
-- De 23:00 à 07:00, il y a 8 heures. Le [calculateur de durée](../time-diff-calculator/) peut aider à calculer cet intervalle.
+- De 23:00 à 07:00, il y a 8 heures. Le [calculateur de différence de temps](../time-diff-calculator/) peut aider à calculer cet intervalle.
 - Soustrayez les 20 minutes d’endormissement et les 25 minutes d’éveil nocturne. Le sommeil estimé est de **7 heures 15 minutes**.
 - La lecture et les 15 minutes après le réveil comptent comme temps au lit, pas comme sommeil. Notez les siestes séparément. En cas de changement d’heure, utilisez le temps écoulé.
 

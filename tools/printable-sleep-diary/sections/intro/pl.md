@@ -10,7 +10,7 @@ Aby zacząć dziś wieczorem, wybierz jutrzejszą datę. Jeśli pracujesz w nocy
 
 Załóżmy, że kładziesz się o 22:30, czytasz do 23:00 i zasypiasz po 20 minutach. Budzisz się dwa razy na 10 i 15 minut, ostatni raz o 07:00, a wstajesz o 07:15.
 
-- Od 23:00 do 07:00 mija 8 godzin. W obliczeniu tego przedziału pomoże [kalkulator czasu trwania](../time-diff-calculator/).
+- Od 23:00 do 07:00 mija 8 godzin. W obliczeniu tego przedziału pomoże [kalkulator różnicy czasu](../time-diff-calculator/).
 - Odejmij 20 minut potrzebnych na zaśnięcie i 25 minut czuwania w nocy. Szacowany sen wynosi **7 godzin i 15 minut**.
 - Czas czytania i 15 minut po przebudzeniu to czas w łóżku, a nie sen. Drzemki zapisuj osobno. Jeśli w nocy zmieniono czas, użyj rzeczywistego czasu, który upłynął.
 

@@ -10,7 +10,7 @@ Para começar hoje à noite, escolha a data de amanhã. Se você trabalha à noi
 
 Suponha que se deitou às 22:30, leu até às 23:00 e demorou 20 minutos a adormecer. Acordou duas vezes durante 10 e 15 minutos, acordou pela última vez às 07:00 e levantou-se às 07:15.
 
-- Das 23:00 às 07:00 são 8 horas. A [calculadora de duração](../time-diff-calculator/) pode ajudar com este intervalo.
+- Das 23:00 às 07:00 são 8 horas. A [calculadora de diferença de tempo](../time-diff-calculator/) pode ajudar com este intervalo.
 - Subtraia os 20 minutos até adormecer e os 25 minutos acordado durante a noite. O sono estimado foi de **7 horas e 15 minutos**.
 - O tempo de leitura e os 15 minutos após acordar contam como tempo na cama, não como sono. Anote as sestas separadamente. Se a hora mudou durante a noite, use o tempo decorrido.
 
