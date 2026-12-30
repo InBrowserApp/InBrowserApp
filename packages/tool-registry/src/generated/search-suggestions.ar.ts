@@ -5874,6 +5874,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "جدول تتبّع المصروفات للطباعة",
+    slug: "printable-expense-tracker",
+  },
+  {
+    category: "document",
     name: "إنشاء بطاقات تعليمية قابلة للطباعة",
     slug: "printable-flashcard-maker",
   },

@@ -1,0 +1,14 @@
+{
+  "paper": "Khổ giấy",
+  "letter": "US Letter",
+  "print": "In hoặc lưu PDF",
+  "title": "Bảng theo dõi chi tiêu",
+  "period": "Thời gian hoặc dự án",
+  "currency": "Đơn vị tiền tệ",
+  "date": "Ngày",
+  "item": "Mặt hàng hoặc cửa hàng",
+  "category": "Danh mục",
+  "method": "Cách thanh toán",
+  "amount": "Số tiền",
+  "total": "Tổng trang này"
+}

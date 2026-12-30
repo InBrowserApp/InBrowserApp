@@ -5874,6 +5874,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Registro de gastos para imprimir",
+    slug: "printable-expense-tracker",
+  },
+  {
+    category: "document",
     name: "Creador de fichas de estudio para imprimir",
     slug: "printable-flashcard-maker",
   },

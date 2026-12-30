@@ -1,0 +1,14 @@
+{
+  "paper": "紙張大小",
+  "letter": "美式信紙",
+  "print": "列印或另存為 PDF",
+  "title": "支出記帳表",
+  "period": "期間或專案",
+  "currency": "幣別",
+  "date": "日期",
+  "item": "品項或店家",
+  "category": "類別",
+  "method": "付款方式",
+  "amount": "金額",
+  "total": "本頁合計"
+}

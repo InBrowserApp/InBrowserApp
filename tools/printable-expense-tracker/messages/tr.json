@@ -1,0 +1,14 @@
+{
+  "paper": "Kâğıt boyutu",
+  "letter": "US Letter",
+  "print": "Yazdır veya PDF olarak kaydet",
+  "title": "Gider takip tablosu",
+  "period": "Dönem veya proje",
+  "currency": "Para birimi",
+  "date": "Tarih",
+  "item": "Ürün veya mağaza",
+  "category": "Kategori",
+  "method": "Ödeme yöntemi",
+  "amount": "Tutar",
+  "total": "Sayfa toplamı"
+}

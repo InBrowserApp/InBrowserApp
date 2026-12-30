@@ -1,0 +1,14 @@
+{
+  "paper": "Format papieru",
+  "letter": "US Letter",
+  "print": "Drukuj lub zapisz jako PDF",
+  "title": "Ewidencja wydatków",
+  "period": "Okres lub projekt",
+  "currency": "Waluta",
+  "date": "Data",
+  "item": "Produkt lub sklep",
+  "category": "Kategoria",
+  "method": "Sposób płatności",
+  "amount": "Kwota",
+  "total": "Suma na stronie"
+}

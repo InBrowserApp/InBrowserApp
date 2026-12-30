@@ -5874,6 +5874,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Uitgavenoverzicht om af te drukken",
+    slug: "printable-expense-tracker",
+  },
+  {
+    category: "document",
     name: "Afdrukbare flashcards maken",
     slug: "printable-flashcard-maker",
   },

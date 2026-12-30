@@ -1,0 +1,14 @@
+{
+  "paper": "Papirformat",
+  "letter": "US Letter",
+  "print": "Skriv ut eller lagre som PDF",
+  "title": "Utgiftsoversikt",
+  "period": "Periode eller prosjekt",
+  "currency": "Valuta",
+  "date": "Dato",
+  "item": "Vare eller butikk",
+  "category": "Kategori",
+  "method": "Betalingsmåte",
+  "amount": "Beløp",
+  "total": "Sum for siden"
+}

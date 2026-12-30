@@ -5874,6 +5874,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Printable Expense Tracker",
+    slug: "printable-expense-tracker",
+  },
+  {
+    category: "document",
     name: "Printable Flashcard Maker",
     slug: "printable-flashcard-maker",
   },

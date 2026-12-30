@@ -158264,6 +158264,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "printable-expense-tracker",
+    category: "document",
+    secondaryCategories: ["finance", "pdf"],
+    icon: "receipt-text",
+    tags: [
+      "printable expense tracker",
+      "spending log",
+      "daily expense sheet",
+      "expense tracker PDF",
+      "purchase log",
+      "travel expenses",
+      "budget planner",
+    ],
+    locales: {
+      ar: {
+        name: "جدول تتبّع المصروفات للطباعة",
+        description:
+          "اطبع جدول مصروفات فارغًا أو احفظه بصيغة PDF. سجّل المشتريات حسب التاريخ والفئة وطريقة الدفع واجمع المصروفات في ورقة واحدة بمقاس A4 أو US Letter.",
+      },
+      de: {
+        name: "Ausgabenliste zum Ausdrucken",
+        description:
+          "Drucke eine leere Ausgabenliste oder speichere sie als PDF. Erfasse Einkäufe nach Datum, Kategorie und Zahlungsart und addiere die Beträge auf einem Blatt in A4 oder US Letter.",
+      },
+      en: {
+        name: "Printable Expense Tracker",
+        description:
+          "Print a blank expense tracker or save it as a PDF. Log purchases by date, category and payment method, then total your spending on one A4 or US Letter sheet.",
+      },
+      es: {
+        name: "Registro de gastos para imprimir",
+        description:
+          "Imprime una plantilla de gastos en blanco o guárdala en PDF. Anota las compras por fecha, categoría y forma de pago y suma los gastos en una hoja A4 o carta.",
+      },
+      fr: {
+        name: "Tableau de suivi des dépenses à imprimer",
+        description:
+          "Imprimez une fiche vierge ou enregistrez-la en PDF. Notez vos achats par date, catégorie et mode de paiement, puis additionnez vos dépenses sur une feuille A4 ou Lettre US.",
+      },
+      he: {
+        name: "טבלת מעקב הוצאות להדפסה",
+        description:
+          "הדפיסו טבלת הוצאות ריקה או שמרו אותה כקובץ PDF. רשמו קניות לפי תאריך, קטגוריה ואמצעי תשלום וסכמו את ההוצאות בדף אחד בגודל A4 או US Letter.",
+      },
+      hi: {
+        name: "प्रिंट करने योग्य खर्च का हिसाब",
+        description:
+          "खर्च लिखने के लिए खाली शीट प्रिंट करें या PDF सहेजें। A4 या US Letter के एक पन्ने पर हर खरीद की तारीख, श्रेणी और भुगतान का तरीका लिखें और कुल खर्च जोड़ें।",
+      },
+      id: {
+        name: "Tabel Catatan Pengeluaran Siap Cetak",
+        description:
+          "Cetak tabel pengeluaran kosong atau simpan sebagai PDF. Catat pembelian menurut tanggal, kategori, dan metode pembayaran, lalu jumlahkan pengeluaran pada satu lembar A4 atau US Letter.",
+      },
+      it: {
+        name: "Registro delle spese da stampare",
+        description:
+          "Stampa un registro delle spese vuoto o salvalo in PDF. Annota gli acquisti per data, categoria e metodo di pagamento e somma le spese su un foglio A4 o US Letter.",
+      },
+      ja: {
+        name: "印刷用の支出管理表",
+        description:
+          "空欄の支出管理表を印刷するか、PDFで保存できます。日付、費目、支払方法ごとに買い物を記録し、A4またはレターサイズの用紙1枚で支出を集計できます。",
+      },
+      ko: {
+        name: "인쇄용 지출 기록표",
+        description:
+          "빈 지출 기록표를 인쇄하거나 PDF로 저장하세요. A4 또는 US Letter 용지 한 장에 날짜, 분류, 결제 수단별로 구매 내역을 적고 지출을 합산할 수 있습니다.",
+      },
+      ms: {
+        name: "Jadual Rekod Perbelanjaan untuk Dicetak",
+        description:
+          "Cetak jadual perbelanjaan kosong atau simpan sebagai PDF. Catat pembelian mengikut tarikh, kategori dan kaedah bayaran, kemudian jumlahkan perbelanjaan pada sehelai kertas A4 atau US Letter.",
+      },
+      nl: {
+        name: "Uitgavenoverzicht om af te drukken",
+        description:
+          "Druk een leeg uitgavenoverzicht af of sla het op als pdf. Noteer aankopen per datum, categorie en betaalmethode en tel je uitgaven op één vel A4 of US Letter op.",
+      },
+      no: {
+        name: "Utgiftsoversikt til utskrift",
+        description:
+          "Skriv ut en tom utgiftsoversikt eller lagre den som PDF. Før kjøp etter dato, kategori og betalingsmåte og summer utgiftene på ett ark i A4 eller US Letter.",
+      },
+      pl: {
+        name: "Tabela wydatków do wydruku",
+        description:
+          "Wydrukuj pustą tabelę wydatków lub zapisz ją jako PDF. Zanotuj datę, kategorię i sposób płatności przy każdym zakupie, a następnie podsumuj wydatki na jednej stronie A4 lub US Letter.",
+      },
+      pt: {
+        name: "Planilha de controle de gastos para imprimir",
+        description:
+          "Imprima uma planilha de gastos em branco ou salve em PDF. Anote as compras por data, categoria e forma de pagamento e some os gastos em uma folha A4 ou Carta.",
+      },
+      ru: {
+        name: "Таблица расходов для печати",
+        description:
+          "Распечатайте пустую таблицу расходов или сохраните её в PDF. Записывайте покупки по датам, категориям и способам оплаты и подводите итог на одном листе A4 или US Letter.",
+      },
+      sv: {
+        name: "Utgiftslista att skriva ut",
+        description:
+          "Skriv ut en tom utgiftslista eller spara den som pdf. Anteckna köp efter datum, kategori och betalsätt och summera utgifterna på ett ark i A4 eller US Letter.",
+      },
+      th: {
+        name: "ตารางบันทึกรายจ่ายสำหรับพิมพ์",
+        description:
+          "พิมพ์ตารางรายจ่ายเปล่าหรือบันทึกเป็น PDF จดรายการซื้อแยกตามวันที่ หมวดหมู่ และวิธีชำระเงิน แล้วรวมยอดรายจ่ายในกระดาษ A4 หรือ US Letter แผ่นเดียว",
+      },
+      tr: {
+        name: "Yazdırılabilir Gider Takip Tablosu",
+        description:
+          "Boş gider takip tablosunu yazdırın veya PDF olarak kaydedin. Alışverişlerinizi tarih, kategori ve ödeme yöntemine göre kaydedip tek bir A4 veya US Letter sayfasında toplayın.",
+      },
+      vi: {
+        name: "Bảng theo dõi chi tiêu để in",
+        description:
+          "In bảng chi tiêu trống hoặc lưu dưới dạng PDF. Ghi từng khoản mua theo ngày, danh mục và cách thanh toán rồi cộng chi tiêu trên một tờ A4 hoặc US Letter.",
+      },
+      "zh-CN": {
+        name: "可打印的支出记录表",
+        description:
+          "打印空白支出记录表或保存为 PDF。在一张 A4 或 US Letter 纸上按日期、类别和付款方式记录每笔消费，汇总本页支出。",
+      },
+      "zh-TW": {
+        name: "可列印的支出記帳表",
+        description:
+          "列印空白支出記帳表或另存為 PDF。在一張 A4 或 US Letter 紙上按日期、類別和付款方式記錄每筆消費，再加總本頁支出。",
+      },
+    },
+    relatedTools: [
+      "monthly-budget-calculator",
+      "group-expense-calculator",
+      "printable-mileage-log",
+      "cash-counter",
+    ],
+  },
+  {
     slug: "printable-flashcard-maker",
     category: "document",
     secondaryCategories: ["pdf"],
@@ -383523,6 +383661,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "printable-protractor",
       "printable-tape-measure",
       "graph-paper-generator",
+    ],
+  },
+  "printable-expense-tracker": {
+    slug: "printable-expense-tracker",
+    category: "document",
+    secondaryCategories: ["finance", "pdf"],
+    icon: "receipt-text",
+    tags: [
+      "printable expense tracker",
+      "spending log",
+      "daily expense sheet",
+      "expense tracker PDF",
+      "purchase log",
+      "travel expenses",
+      "budget planner",
+    ],
+    locales: {
+      ar: {
+        name: "جدول تتبّع المصروفات للطباعة",
+        description:
+          "اطبع جدول مصروفات فارغًا أو احفظه بصيغة PDF. سجّل المشتريات حسب التاريخ والفئة وطريقة الدفع واجمع المصروفات في ورقة واحدة بمقاس A4 أو US Letter.",
+      },
+      de: {
+        name: "Ausgabenliste zum Ausdrucken",
+        description:
+          "Drucke eine leere Ausgabenliste oder speichere sie als PDF. Erfasse Einkäufe nach Datum, Kategorie und Zahlungsart und addiere die Beträge auf einem Blatt in A4 oder US Letter.",
+      },
+      en: {
+        name: "Printable Expense Tracker",
+        description:
+          "Print a blank expense tracker or save it as a PDF. Log purchases by date, category and payment method, then total your spending on one A4 or US Letter sheet.",
+      },
+      es: {
+        name: "Registro de gastos para imprimir",
+        description:
+          "Imprime una plantilla de gastos en blanco o guárdala en PDF. Anota las compras por fecha, categoría y forma de pago y suma los gastos en una hoja A4 o carta.",
+      },
+      fr: {
+        name: "Tableau de suivi des dépenses à imprimer",
+        description:
+          "Imprimez une fiche vierge ou enregistrez-la en PDF. Notez vos achats par date, catégorie et mode de paiement, puis additionnez vos dépenses sur une feuille A4 ou Lettre US.",
+      },
+      he: {
+        name: "טבלת מעקב הוצאות להדפסה",
+        description:
+          "הדפיסו טבלת הוצאות ריקה או שמרו אותה כקובץ PDF. רשמו קניות לפי תאריך, קטגוריה ואמצעי תשלום וסכמו את ההוצאות בדף אחד בגודל A4 או US Letter.",
+      },
+      hi: {
+        name: "प्रिंट करने योग्य खर्च का हिसाब",
+        description:
+          "खर्च लिखने के लिए खाली शीट प्रिंट करें या PDF सहेजें। A4 या US Letter के एक पन्ने पर हर खरीद की तारीख, श्रेणी और भुगतान का तरीका लिखें और कुल खर्च जोड़ें।",
+      },
+      id: {
+        name: "Tabel Catatan Pengeluaran Siap Cetak",
+        description:
+          "Cetak tabel pengeluaran kosong atau simpan sebagai PDF. Catat pembelian menurut tanggal, kategori, dan metode pembayaran, lalu jumlahkan pengeluaran pada satu lembar A4 atau US Letter.",
+      },
+      it: {
+        name: "Registro delle spese da stampare",
+        description:
+          "Stampa un registro delle spese vuoto o salvalo in PDF. Annota gli acquisti per data, categoria e metodo di pagamento e somma le spese su un foglio A4 o US Letter.",
+      },
+      ja: {
+        name: "印刷用の支出管理表",
+        description:
+          "空欄の支出管理表を印刷するか、PDFで保存できます。日付、費目、支払方法ごとに買い物を記録し、A4またはレターサイズの用紙1枚で支出を集計できます。",
+      },
+      ko: {
+        name: "인쇄용 지출 기록표",
+        description:
+          "빈 지출 기록표를 인쇄하거나 PDF로 저장하세요. A4 또는 US Letter 용지 한 장에 날짜, 분류, 결제 수단별로 구매 내역을 적고 지출을 합산할 수 있습니다.",
+      },
+      ms: {
+        name: "Jadual Rekod Perbelanjaan untuk Dicetak",
+        description:
+          "Cetak jadual perbelanjaan kosong atau simpan sebagai PDF. Catat pembelian mengikut tarikh, kategori dan kaedah bayaran, kemudian jumlahkan perbelanjaan pada sehelai kertas A4 atau US Letter.",
+      },
+      nl: {
+        name: "Uitgavenoverzicht om af te drukken",
+        description:
+          "Druk een leeg uitgavenoverzicht af of sla het op als pdf. Noteer aankopen per datum, categorie en betaalmethode en tel je uitgaven op één vel A4 of US Letter op.",
+      },
+      no: {
+        name: "Utgiftsoversikt til utskrift",
+        description:
+          "Skriv ut en tom utgiftsoversikt eller lagre den som PDF. Før kjøp etter dato, kategori og betalingsmåte og summer utgiftene på ett ark i A4 eller US Letter.",
+      },
+      pl: {
+        name: "Tabela wydatków do wydruku",
+        description:
+          "Wydrukuj pustą tabelę wydatków lub zapisz ją jako PDF. Zanotuj datę, kategorię i sposób płatności przy każdym zakupie, a następnie podsumuj wydatki na jednej stronie A4 lub US Letter.",
+      },
+      pt: {
+        name: "Planilha de controle de gastos para imprimir",
+        description:
+          "Imprima uma planilha de gastos em branco ou salve em PDF. Anote as compras por data, categoria e forma de pagamento e some os gastos em uma folha A4 ou Carta.",
+      },
+      ru: {
+        name: "Таблица расходов для печати",
+        description:
+          "Распечатайте пустую таблицу расходов или сохраните её в PDF. Записывайте покупки по датам, категориям и способам оплаты и подводите итог на одном листе A4 или US Letter.",
+      },
+      sv: {
+        name: "Utgiftslista att skriva ut",
+        description:
+          "Skriv ut en tom utgiftslista eller spara den som pdf. Anteckna köp efter datum, kategori och betalsätt och summera utgifterna på ett ark i A4 eller US Letter.",
+      },
+      th: {
+        name: "ตารางบันทึกรายจ่ายสำหรับพิมพ์",
+        description:
+          "พิมพ์ตารางรายจ่ายเปล่าหรือบันทึกเป็น PDF จดรายการซื้อแยกตามวันที่ หมวดหมู่ และวิธีชำระเงิน แล้วรวมยอดรายจ่ายในกระดาษ A4 หรือ US Letter แผ่นเดียว",
+      },
+      tr: {
+        name: "Yazdırılabilir Gider Takip Tablosu",
+        description:
+          "Boş gider takip tablosunu yazdırın veya PDF olarak kaydedin. Alışverişlerinizi tarih, kategori ve ödeme yöntemine göre kaydedip tek bir A4 veya US Letter sayfasında toplayın.",
+      },
+      vi: {
+        name: "Bảng theo dõi chi tiêu để in",
+        description:
+          "In bảng chi tiêu trống hoặc lưu dưới dạng PDF. Ghi từng khoản mua theo ngày, danh mục và cách thanh toán rồi cộng chi tiêu trên một tờ A4 hoặc US Letter.",
+      },
+      "zh-CN": {
+        name: "可打印的支出记录表",
+        description:
+          "打印空白支出记录表或保存为 PDF。在一张 A4 或 US Letter 纸上按日期、类别和付款方式记录每笔消费，汇总本页支出。",
+      },
+      "zh-TW": {
+        name: "可列印的支出記帳表",
+        description:
+          "列印空白支出記帳表或另存為 PDF。在一張 A4 或 US Letter 紙上按日期、類別和付款方式記錄每筆消費，再加總本頁支出。",
+      },
+    },
+    relatedTools: [
+      "monthly-budget-calculator",
+      "group-expense-calculator",
+      "printable-mileage-log",
+      "cash-counter",
     ],
   },
   "printable-flashcard-maker": {

@@ -5874,6 +5874,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Registro delle spese da stampare",
+    slug: "printable-expense-tracker",
+  },
+  {
+    category: "document",
     name: "Creatore di flashcard stampabili",
     slug: "printable-flashcard-maker",
   },

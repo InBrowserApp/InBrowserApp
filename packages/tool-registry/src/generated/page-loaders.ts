@@ -1532,6 +1532,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/printable-checklist-maker/page"),
   "printable-circle-templates": () =>
     import("@tool/printable-circle-templates/page"),
+  "printable-expense-tracker": () =>
+    import("@tool/printable-expense-tracker/page"),
   "printable-flashcard-maker": () =>
     import("@tool/printable-flashcard-maker/page"),
   "printable-fraction-strips": () =>

@@ -1,0 +1,14 @@
+{
+  "paper": "Formato carta",
+  "letter": "US Letter",
+  "print": "Stampa o salva in PDF",
+  "title": "Registro delle spese",
+  "period": "Periodo o progetto",
+  "currency": "Valuta",
+  "date": "Data",
+  "item": "Articolo o negozio",
+  "category": "Categoria",
+  "method": "Metodo di pagamento",
+  "amount": "Importo",
+  "total": "Totale pagina"
+}

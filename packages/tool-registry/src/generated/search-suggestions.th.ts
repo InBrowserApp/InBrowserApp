@@ -5874,6 +5874,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "ตารางบันทึกรายจ่ายสำหรับพิมพ์",
+    slug: "printable-expense-tracker",
+  },
+  {
+    category: "document",
     name: "เครื่องมือสร้างแฟลชการ์ดสำหรับพิมพ์",
     slug: "printable-flashcard-maker",
   },

@@ -1,0 +1,14 @@
+{
+  "paper": "Papierformat",
+  "letter": "US Letter",
+  "print": "Drucken oder als PDF speichern",
+  "title": "Ausgabenliste",
+  "period": "Zeitraum oder Projekt",
+  "currency": "Währung",
+  "date": "Datum",
+  "item": "Artikel oder Geschäft",
+  "category": "Kategorie",
+  "method": "Zahlungsart",
+  "amount": "Betrag",
+  "total": "Seitensumme"
+}

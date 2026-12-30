@@ -108010,6 +108010,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "printable-expense-tracker",
+    language: "ar",
+  },
+  {
+    slug: "printable-expense-tracker",
+    language: "de",
+  },
+  {
+    slug: "printable-expense-tracker",
+    language: "en",
+  },
+  {
+    slug: "printable-expense-tracker",
+    language: "es",
+  },
+  {
+    slug: "printable-expense-tracker",
+    language: "fr",
+  },
+  {
+    slug: "printable-expense-tracker",
+    language: "he",
+  },
+  {
+    slug: "printable-expense-tracker",
+    language: "hi",
+  },
+  {
+    slug: "printable-expense-tracker",
+    language: "id",
+  },
+  {
+    slug: "printable-expense-tracker",
+    language: "it",
+  },
+  {
+    slug: "printable-expense-tracker",
+    language: "ja",
+  },
+  {
+    slug: "printable-expense-tracker",
+    language: "ko",
+  },
+  {
+    slug: "printable-expense-tracker",
+    language: "ms",
+  },
+  {
+    slug: "printable-expense-tracker",
+    language: "nl",
+  },
+  {
+    slug: "printable-expense-tracker",
+    language: "no",
+  },
+  {
+    slug: "printable-expense-tracker",
+    language: "pl",
+  },
+  {
+    slug: "printable-expense-tracker",
+    language: "pt",
+  },
+  {
+    slug: "printable-expense-tracker",
+    language: "ru",
+  },
+  {
+    slug: "printable-expense-tracker",
+    language: "sv",
+  },
+  {
+    slug: "printable-expense-tracker",
+    language: "th",
+  },
+  {
+    slug: "printable-expense-tracker",
+    language: "tr",
+  },
+  {
+    slug: "printable-expense-tracker",
+    language: "vi",
+  },
+  {
+    slug: "printable-expense-tracker",
+    language: "zh-CN",
+  },
+  {
+    slug: "printable-expense-tracker",
+    language: "zh-TW",
+  },
+  {
     slug: "printable-flashcard-maker",
     language: "ar",
   },

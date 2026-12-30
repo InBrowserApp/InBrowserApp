@@ -5874,6 +5874,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "可打印的支出记录表",
+    slug: "printable-expense-tracker",
+  },
+  {
+    category: "document",
     name: "可打印闪卡制作工具",
     slug: "printable-flashcard-maker",
   },

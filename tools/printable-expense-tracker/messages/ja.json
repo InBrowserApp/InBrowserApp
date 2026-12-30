@@ -1,0 +1,14 @@
+{
+  "paper": "用紙サイズ",
+  "letter": "レター",
+  "print": "印刷・PDF保存",
+  "title": "支出管理表",
+  "period": "期間・プロジェクト",
+  "currency": "通貨",
+  "date": "日付",
+  "item": "品名・購入先",
+  "category": "費目",
+  "method": "支払方法",
+  "amount": "金額",
+  "total": "ページ合計"
+}
