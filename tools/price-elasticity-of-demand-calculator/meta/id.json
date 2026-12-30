@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Elastisitas Harga Permintaan",
+  "description": "Hitung elastisitas harga permintaan dengan metode titik tengah. Bandingkan dua harga dan jumlah, tentukan jenis elastisitas, dan lihat perubahan penerimaan total."
+}

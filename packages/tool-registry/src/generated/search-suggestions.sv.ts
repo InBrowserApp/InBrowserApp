@@ -5799,6 +5799,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkylator för efterfrågans priselasticitet",
+    slug: "price-elasticity-of-demand-calculator",
+  },
+  {
+    category: "finance",
     name: "Beräkna P/B-talet (pris/bokfört värde)",
     slug: "price-to-book-ratio-calculator",
   },

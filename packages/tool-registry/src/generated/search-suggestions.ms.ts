@@ -5799,6 +5799,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator Keanjalan Harga Permintaan",
+    slug: "price-elasticity-of-demand-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator Nisbah Harga kepada Nilai Buku",
     slug: "price-to-book-ratio-calculator",
   },

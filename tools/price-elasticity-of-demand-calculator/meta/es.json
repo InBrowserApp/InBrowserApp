@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de elasticidad precio de la demanda",
+  "description": "Calcula la elasticidad precio de la demanda con el método del punto medio. Compara dos precios y cantidades, clasifica la demanda y observa cómo cambian los ingresos totales."
+}

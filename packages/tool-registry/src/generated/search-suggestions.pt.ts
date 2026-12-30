@@ -5799,6 +5799,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calculadora da elasticidade-preço da procura",
+    slug: "price-elasticity-of-demand-calculator",
+  },
+  {
+    category: "finance",
     name: "Calculadora de P/VP (preço sobre valor patrimonial)",
     slug: "price-to-book-ratio-calculator",
   },

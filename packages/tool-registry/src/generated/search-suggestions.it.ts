@@ -5799,6 +5799,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calcolatore dell’elasticità della domanda rispetto al prezzo",
+    slug: "price-elasticity-of-demand-calculator",
+  },
+  {
+    category: "finance",
     name: "Calcolatore prezzo/valore contabile",
     slug: "price-to-book-ratio-calculator",
   },

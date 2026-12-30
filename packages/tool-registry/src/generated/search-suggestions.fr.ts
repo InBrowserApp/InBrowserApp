@@ -5799,6 +5799,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calculateur d’élasticité-prix de la demande",
+    slug: "price-elasticity-of-demand-calculator",
+  },
+  {
+    category: "finance",
     name: "Calculateur du ratio cours/valeur comptable",
     slug: "price-to-book-ratio-calculator",
   },

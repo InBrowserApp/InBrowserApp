@@ -5799,6 +5799,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "मांग की कीमत लोच कैलकुलेटर",
+    slug: "price-elasticity-of-demand-calculator",
+  },
+  {
+    category: "finance",
     name: "प्राइस-टू-बुक (P/B) रेशियो कैलकुलेटर",
     slug: "price-to-book-ratio-calculator",
   },

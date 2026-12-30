@@ -5799,6 +5799,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "需要の価格弾力性計算機",
+    slug: "price-elasticity-of-demand-calculator",
+  },
+  {
+    category: "finance",
     name: "PBR（株価純資産倍率）計算機",
     slug: "price-to-book-ratio-calculator",
   },

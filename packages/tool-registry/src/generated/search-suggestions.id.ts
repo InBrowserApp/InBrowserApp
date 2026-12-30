@@ -5799,6 +5799,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator Elastisitas Harga Permintaan",
+    slug: "price-elasticity-of-demand-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator Rasio Harga terhadap Nilai Buku (PBV)",
     slug: "price-to-book-ratio-calculator",
   },

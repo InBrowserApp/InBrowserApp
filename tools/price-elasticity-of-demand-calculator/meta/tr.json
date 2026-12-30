@@ -1,0 +1,4 @@
+{
+  "name": "Talebin fiyat esnekliği hesaplayıcı",
+  "description": "Orta nokta yöntemiyle talebin fiyat esnekliğini hesaplayın. İki fiyatı ve miktarı karşılaştırın, talebi sınıflandırın ve toplam hasılatın nasıl değiştiğini görün."
+}
