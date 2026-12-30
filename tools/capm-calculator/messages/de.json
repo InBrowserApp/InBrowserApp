@@ -1,0 +1,19 @@
+{
+  "riskFree": "Risikofreier Zinssatz (%)",
+  "beta": "Aktienbeta (β)",
+  "mode": "Marktdaten",
+  "market": "Erwartete Marktrendite",
+  "premium": "Marktrisikoprämie",
+  "hint": "Verwende Jahreswerte in derselben Währung. Gib das Beta als Zahl ohne Prozentzeichen ein.",
+  "cost": "Eigenkapitalkosten (CAPM)",
+  "extra": "Risikoprämie der Aktie",
+  "empty": "Gib den risikofreien Zinssatz, das Beta und eine Marktannahme ein.",
+  "invalid": "Gib eine Zahl mit höchstens 16 Zeichen ohne Tausendertrennzeichen oder Exponenten ein.",
+  "example": "Beispiel laden",
+  "clear": "Leeren",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "marketHint": "Gib die gesamte erwartete Marktrendite einschließlich des risikofreien Zinssatzes ein.",
+  "premiumHint": "Gib die erwartete Marktrendite abzüglich des risikofreien Zinssatzes ein."
+}

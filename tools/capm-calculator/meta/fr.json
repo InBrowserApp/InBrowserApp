@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur MEDAF (CAPM)",
+  "description": "Estimez le coût des fonds propres avec le MEDAF. Saisissez le taux sans risque, le bêta de l’action et le rendement attendu du marché ou la prime de risque du marché."
+}

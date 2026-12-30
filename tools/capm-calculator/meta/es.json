@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora CAPM",
+  "description": "Estima el coste de los fondos propios con el CAPM. Introduce la tasa libre de riesgo, la beta de la acción y la rentabilidad esperada del mercado o la prima de riesgo de mercado."
+}

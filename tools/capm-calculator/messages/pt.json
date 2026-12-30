@@ -1,0 +1,19 @@
+{
+  "riskFree": "Taxa livre de risco (%)",
+  "beta": "Beta da ação (β)",
+  "mode": "Dado de mercado",
+  "market": "Retorno esperado do mercado",
+  "premium": "Prêmio de risco de mercado",
+  "hint": "Use taxas anuais na mesma moeda. Informe o beta como número, sem converter em porcentagem.",
+  "cost": "Custo do capital próprio (CAPM)",
+  "extra": "Prêmio de risco da ação",
+  "empty": "Informe a taxa livre de risco, o beta e um dado de mercado.",
+  "invalid": "Insira um número de até 16 caracteres, sem separadores de milhar nem expoentes.",
+  "example": "Carregar exemplo",
+  "clear": "Limpar",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar",
+  "marketHint": "Informe o retorno total esperado do mercado, incluindo a taxa livre de risco.",
+  "premiumHint": "Informe o retorno esperado do mercado menos a taxa livre de risco."
+}

@@ -1,0 +1,19 @@
+{
+  "riskFree": "Tingkat bebas risiko (%)",
+  "beta": "Beta saham (β)",
+  "mode": "Data pasar",
+  "market": "Ekspektasi imbal hasil pasar",
+  "premium": "Premi risiko pasar",
+  "hint": "Gunakan tingkat tahunan dalam mata uang yang sama. Masukkan beta sebagai angka, bukan persentase.",
+  "cost": "Biaya ekuitas (CAPM)",
+  "extra": "Premi risiko saham ini",
+  "empty": "Masukkan tingkat bebas risiko, beta, dan salah satu asumsi pasar.",
+  "invalid": "Masukkan angka maksimal 16 karakter tanpa pemisah ribuan atau notasi eksponensial.",
+  "example": "Muat contoh",
+  "clear": "Hapus",
+  "copy": "Salin hasil",
+  "copied": "Tersalin",
+  "failed": "Gagal menyalin",
+  "marketHint": "Masukkan seluruh ekspektasi imbal hasil pasar, termasuk tingkat bebas risiko.",
+  "premiumHint": "Masukkan ekspektasi imbal hasil pasar dikurangi tingkat bebas risiko."
+}

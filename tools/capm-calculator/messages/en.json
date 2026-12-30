@@ -1,0 +1,19 @@
+{
+  "riskFree": "Risk-free rate (%)",
+  "beta": "Equity beta (β)",
+  "mode": "Market input",
+  "market": "Expected market return",
+  "premium": "Market risk premium",
+  "hint": "Use annual rates in the same currency. Enter beta as a number, not a percentage.",
+  "cost": "Cost of equity (CAPM)",
+  "extra": "Risk premium for this equity",
+  "empty": "Enter the risk-free rate, beta and one market assumption.",
+  "invalid": "Enter a number of up to 16 characters without grouping or exponents.",
+  "example": "Load example",
+  "clear": "Clear",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "marketHint": "Enter the full expected market return, including the risk-free rate.",
+  "premiumHint": "Enter the expected market return minus the risk-free rate."
+}

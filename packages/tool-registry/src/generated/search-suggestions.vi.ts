@@ -1033,6 +1033,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "capacitor-code-calculator",
   },
   {
+    category: "finance",
+    name: "Máy tính CAPM",
+    slug: "capm-calculator",
+  },
+  {
     category: "music",
     name: "Đổi hợp âm guitar theo capo",
     slug: "capo-chord-transposer",

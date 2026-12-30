@@ -1,0 +1,19 @@
+{
+  "riskFree": "Risicovrije rente (%)",
+  "beta": "Bèta van het aandeel (β)",
+  "mode": "Marktgegevens",
+  "market": "Verwacht marktrendement",
+  "premium": "Marktrisicopremie",
+  "hint": "Gebruik jaarpercentages in dezelfde valuta. Vul de bèta in als getal, niet als percentage.",
+  "cost": "Kosten van het eigen vermogen (CAPM)",
+  "extra": "Risicopremie van het aandeel",
+  "empty": "Vul de risicovrije rente, de bèta en één marktgegeven in.",
+  "invalid": "Voer een getal van maximaal 16 tekens in zonder scheidingstekens voor duizendtallen of exponenten.",
+  "example": "Voorbeeld laden",
+  "clear": "Wissen",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "marketHint": "Vul het volledige verwachte marktrendement in, inclusief de risicovrije rente.",
+  "premiumHint": "Vul het verwachte marktrendement min de risicovrije rente in."
+}

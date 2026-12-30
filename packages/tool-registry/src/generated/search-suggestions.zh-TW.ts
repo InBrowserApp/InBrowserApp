@@ -1033,6 +1033,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "capacitor-code-calculator",
   },
   {
+    category: "finance",
+    name: "CAPM 計算機",
+    slug: "capm-calculator",
+  },
+  {
     category: "music",
     name: "移調夾和弦換算",
     slug: "capo-chord-transposer",

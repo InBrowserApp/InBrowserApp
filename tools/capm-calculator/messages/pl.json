@@ -1,0 +1,19 @@
+{
+  "riskFree": "Stopa wolna od ryzyka (%)",
+  "beta": "Współczynnik beta akcji (β)",
+  "mode": "Dane rynkowe",
+  "market": "Oczekiwana stopa zwrotu z rynku",
+  "premium": "Rynkowa premia za ryzyko",
+  "hint": "Użyj rocznych stóp w tej samej walucie. Podaj betę jako liczbę, a nie procent.",
+  "cost": "Koszt kapitału własnego (CAPM)",
+  "extra": "Premia za ryzyko akcji",
+  "empty": "Podaj stopę wolną od ryzyka, betę i jeden z parametrów rynkowych.",
+  "invalid": "Wpisz liczbę o długości do 16 znaków bez separatorów tysięcy i wykładników.",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "marketHint": "Podaj pełną oczekiwaną stopę zwrotu z rynku, w tym stopę wolną od ryzyka.",
+  "premiumHint": "Podaj oczekiwaną stopę zwrotu z rynku pomniejszoną o stopę wolną od ryzyka."
+}

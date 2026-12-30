@@ -1,0 +1,4 @@
+{
+  "name": "CAPM-Rechner",
+  "description": "Schätze die Eigenkapitalkosten mit dem Capital Asset Pricing Model. Gib den risikofreien Zinssatz, das Aktienbeta und die erwartete Marktrendite oder die Marktrisikoprämie ein."
+}

@@ -1033,6 +1033,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "capacitor-code-calculator",
   },
   {
+    category: "finance",
+    name: "Calculadora CAPM",
+    slug: "capm-calculator",
+  },
+  {
     category: "music",
     name: "Transpositor de acordes com capotraste",
     slug: "capo-chord-transposer",

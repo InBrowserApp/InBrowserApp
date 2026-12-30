@@ -1,0 +1,4 @@
+{
+  "name": "CAPM-kalkylator",
+  "description": "Beräkna kostnaden för eget kapital med CAPM. Ange riskfri ränta, aktiens betavärde och antingen förväntad marknadsavkastning eller marknadens riskpremie."
+}

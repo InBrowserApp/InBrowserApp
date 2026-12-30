@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora CAPM",
+  "description": "Estime o custo do capital próprio pelo CAPM. Informe a taxa livre de risco, o beta da ação e o retorno esperado do mercado ou o prêmio de risco de mercado."
+}
