@@ -1,15 +1,15 @@
-## Znajdź kopię zakładek Chrome lub Edge
+## Jak zamienić kopię profilu przeglądarki w plik do importu
 
-Użyj konwertera, gdy masz kopię starego profilu przeglądarki, ale nie możesz otworzyć jej w oryginalnej przeglądarce. Odczytuje linki nadal obecne w pliku. Nie odzyska wpisów już usuniętych z tej kopii.
+Jeśli masz kopię starego profilu Chrome lub Edge, możesz przenieść zakładki bez otwierania profilu. Wybierz jeden plik `Bookmarks` lub `Bookmarks.bak`, sprawdź podgląd i pobierz `bookmarks.html`. Konwersja odbywa się lokalnie.
 
-W Chrome otwórz `chrome://version`, a w Edge `edge://version`. Znajdź ścieżkę profilu i otwórz folder w menedżerze plików. W skopiowanym profilu szukaj w `Default` lub folderze takim jak `Profile 1`.
+### Który plik wybrać?
 
-Przed pracą skopiuj `Bookmarks` lub `Bookmarks.bak` do osobnego folderu. Pierwszy plik może nie mieć rozszerzenia. Jeśli są oba, porównaj podgląd i liczbę. Kopia może zawierać inne linki.
+- Pracuj na kopii. W folderze profilu Chromium, takim jak `Default` lub `Profile 1`, znajdź plik `Bookmarks` bez rozszerzenia. W uruchomionej przeglądarce ścieżkę profilu sprawdzisz na stronie `chrome://version` lub `edge://version`.
+- Jeśli istnieje plik `Bookmarks.bak`, może zawierać wcześniejszą wersję. Otwórz oba pliki osobno i porównaj. Można odzyskać tylko linki, które nadal znajdują się w wybranym pliku.
+- Eksport HTML można zaimportować bezpośrednio. Do listy adresów URL lub arkusza kalkulacyjnego użyj [generatora zakładek HTML](../bookmarks-html-generator/).
 
-## Import pliku HTML
+### Importowanie pliku HTML
 
-Wybierz kopię, sprawdź podgląd i pobierz `bookmarks.html`. W menedżerze zakładek lub ulubionych przeglądarki docelowej wybierz import zakładek z pliku HTML. Dwukrotny import może utworzyć duplikaty.
+W przeglądarce docelowej otwórz menedżera zakładek lub ulubionych. Wybierz import z pliku HTML i wskaż pobrany plik. Powtórzenie importu może utworzyć duplikaty.
 
-Na przykład link w Czytanie → Standardy sieci pozostaje w tych zagnieżdżonych folderach. Powtórzone linki zachowują kolejność pliku. Bookmarklety, pliki lokalne, strony przeglądarki i adresy URL z danymi logowania są pomijane. Sprawdź prywatne linki przed udostępnieniem HTML.
-
-Jeśli masz już eksport HTML, użyj [Bookmarks to CSV](../bookmarks-to-csv-converter/). Aby utworzyć zakładki z listy URL, użyj [Bookmarks HTML Generator](../bookmarks-html-generator/).
+Plik zachowuje strukturę folderów i kolejność linków. Ten sam link w dwóch folderach pozostanie w obu. Uwzględniane są tylko linki HTTP i HTTPS. Błędne wpisy, polecenia przeglądarki, pliki lokalne i linki z osadzoną nazwą użytkownika lub hasłem są pomijane. Chroń plik, bo tytuły i adresy mogą zawierać prywatne dane. Do analizy w arkuszu użyj [konwertera zakładek na CSV](../bookmarks-to-csv-converter/).

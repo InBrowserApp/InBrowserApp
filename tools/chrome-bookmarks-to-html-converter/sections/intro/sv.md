@@ -1,15 +1,15 @@
-## Hitta en säkerhetskopia av bokmärken från Chrome eller Edge
+## Gör en säkerhetskopia av webbläsaren till en importfil
 
-Använd konverteraren när du har en kopia av en gammal webbläsarprofil men inte kan öppna den i den ursprungliga webbläsaren. Den läser länkar som finns kvar i filen. Poster som redan tagits bort från kopian kan inte återställas.
+Med en kopia av en gammal Chrome- eller Edge-profil kan du flytta bokmärken utan att öppna profilen. Välj en fil med namnet `Bookmarks` eller `Bookmarks.bak`, granska förhandsvisningen och ladda ner `bookmarks.html`. Konverteringen sker lokalt.
 
-Öppna `chrome://version` i Chrome eller `edge://version` i Edge. Hitta profilsökvägen och öppna mappen i filhanteraren. I en kopierad profil letar du i `Default` eller en mapp som `Profile 1`.
+### Vilken fil ska jag välja?
 
-Kopiera `Bookmarks` eller `Bookmarks.bak` till en separat mapp innan du börjar. Den första filen kan sakna filändelse. Om båda finns, jämför förhandsvisning och antal. Säkerhetskopian kan innehålla andra länkar.
+- Arbeta med en kopia. I en Chromium-profilmapp som `Default` eller `Profile 1` letar du efter `Bookmarks` utan filändelse. Om webbläsaren körs hittar du profilsökvägen på `chrome://version` eller `edge://version`.
+- Om `Bookmarks.bak` finns kan den innehålla en tidigare version. Öppna filerna var för sig och jämför dem. Det går bara att återställa länkar som finns kvar i den valda filen.
+- En HTML-export kan importeras direkt. För en lista med webbadresser eller ett kalkylblad använder du [HTML-generatorn för bokmärken](../bookmarks-html-generator/).
 
-## Importera HTML-filen
+### Importera HTML-filen
 
-Välj en kopia, kontrollera förhandsvisningen och ladda ner `bookmarks.html`. Välj import från HTML i målwebbläsarens bokmärkes- eller favorithanterare. Import två gånger kan skapa dubbletter.
+Öppna hanteraren för bokmärken eller favoriter i den nya webbläsaren. Välj att importera från en HTML-fil och välj filen du laddade ner. Två importer kan skapa dubbletter.
 
-En länk i Läsning → Webbstandarder stannar exempelvis i dessa undermappar. Upprepade länkar behålls i filordning. Bokmärkesprogram, lokala filer, webbläsarsidor och URL:er med inbäddade inloggningsuppgifter hoppas över. Granska privata länkar innan du delar HTML-filen.
-
-Har du redan en HTML-export, använd [Bookmarks to CSV](../bookmarks-to-csv-converter/). För att skapa bokmärken från en URL-lista, använd [Bookmarks HTML Generator](../bookmarks-html-generator/).
+Mappstrukturen och länkarnas ordning bevaras. Samma länk i två mappar finns kvar i båda. Endast HTTP- och HTTPS-länkar tas med. Felaktiga poster, webbläsarkommandon, lokala filer och länkar med inbäddade användarnamn eller lösenord hoppas över. Förvara filen säkert eftersom titlar och webbadresser kan innehålla privata uppgifter. För granskning i ett kalkylblad kan du [konvertera bokmärken till CSV](../bookmarks-to-csv-converter/).

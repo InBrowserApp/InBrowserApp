@@ -1,15 +1,15 @@
-## Finn en sikkerhetskopi av bokmerker fra Chrome eller Edge
+## Gjør en sikkerhetskopi om til en importfil
 
-Bruk konvertereren når du har en kopi av en gammel nettleserprofil, men ikke kan åpne den i den opprinnelige nettleseren. Den leser lenker som fortsatt finnes i filen. Den kan ikke gjenopprette oppføringer som allerede er fjernet fra kopien.
+Med en kopi av en gammel Chrome- eller Edge-profil kan du flytte bokmerkene uten å åpne profilen. Velg én fil med navnet `Bookmarks` eller `Bookmarks.bak`, sjekk forhåndsvisningen og last ned `bookmarks.html`. Konverteringen skjer lokalt.
 
-Åpne `chrome://version` i Chrome eller `edge://version` i Edge. Finn profilstien og åpne mappen i filbehandleren. I en kopiert profil ser du i `Default` eller en mappe som `Profile 1`.
+### Hvilken fil skal jeg velge?
 
-Kopier `Bookmarks` eller `Bookmarks.bak` til en egen mappe før du begynner. Den første filen kan mangle filendelse. Hvis begge finnes, sammenlign forhåndsvisning og antall. Sikkerhetskopien kan inneholde andre lenker.
+- Bruk en kopi. I en Chromium-profilmappe som `Default` eller `Profile 1` ser du etter `Bookmarks` uten filtype. Hvis nettleseren kjører, finner du profilbanen på `chrome://version` eller `edge://version`.
+- Hvis `Bookmarks.bak` finnes, kan den inneholde en tidligere versjon. Åpne filene hver for seg og sammenlign. Bare lenker som fortsatt finnes i den valgte filen, kan gjenopprettes.
+- En HTML-eksport kan importeres direkte. For en liste med nettadresser eller et regneark bruker du [HTML-generatoren for bokmerker](../bookmarks-html-generator/).
 
-## Importer HTML-filen
+### Importer HTML-filen
 
-Velg en kopi, kontroller forhåndsvisningen og last ned `bookmarks.html`. Velg import fra HTML i bokmerke- eller favorittbehandleren i målnettleseren. Import to ganger kan gi duplikater.
+Åpne bokmerke- eller favorittbehandlingen i den nye nettleseren. Velg import fra en HTML-fil og finn filen du lastet ned. Importerer du to ganger, kan du få duplikater.
 
-En lenke i Lesing → Nettstandarder blir for eksempel i disse undermappene. Gjentatte lenker beholdes i filrekkefølge. Bokmerkeprogrammer, lokale filer, nettlesersider og URL-er med innebygde innloggingsdetaljer hoppes over. Kontroller private lenker før du deler HTML-filen.
-
-Har du allerede en HTML-eksport, bruk [Bookmarks to CSV](../bookmarks-to-csv-converter/). For å lage bokmerker fra en URL-liste, bruk [Bookmarks HTML Generator](../bookmarks-html-generator/).
+Mappestruktur og rekkefølge bevares. En lenke som ligger i to mapper, blir stående i begge. Bare HTTP- og HTTPS-lenker tas med. Ugyldige oppføringer, nettleserkommandoer, lokale filer og lenker med innebygd brukernavn eller passord utelates. Oppbevar filen trygt siden titler og nettadresser kan inneholde private opplysninger. For å se dem i et regneark kan du [konvertere bokmerker til CSV](../bookmarks-to-csv-converter/).

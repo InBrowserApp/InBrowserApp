@@ -1,15 +1,15 @@
-## Tukar sandaran pelayar kepada fail import
+## Tukar sandaran pelayar kepada fail untuk diimport
 
-Jika anda mempunyai salinan profil Chrome atau Edge lama, anda boleh memindahkan penanda halamannya ke pelayar lain tanpa membuka profil itu. Pilih satu fail `Bookmarks` atau `Bookmarks.bak`, semak pratonton dan muat turun `bookmarks.html`. Penukaran berlaku secara setempat.
+Jika anda mempunyai salinan profil Chrome atau Edge lama, anda boleh memindahkan penanda halaman tanpa membuka profil tersebut. Pilih satu fail `Bookmarks` atau `Bookmarks.bak`, semak pratonton dan muat turun `bookmarks.html`. Penukaran berlaku pada peranti anda.
 
-### Fail manakah perlu dipilih?
+### Fail manakah yang perlu dipilih?
 
-- Gunakan salinan. Dalam folder profil Chromium seperti `Default` atau `Profile 1`, cari `Bookmarks` tanpa sambungan. Untuk pelayar yang sedang berjalan, laluan profil muncul di `chrome://version` atau `edge://version`.
-- Fail `Bookmarks.bak` mungkin mengandungi keadaan terdahulu. Bandingkan kedua-dua fail secara berasingan. Hanya pautan yang masih ada dalam fail dipilih boleh dipulihkan.
+- Gunakan salinan. Dalam folder profil Chromium seperti `Default` atau `Profile 1`, cari fail `Bookmarks` tanpa sambungan. Jika pelayar sedang berjalan, semak laluan profil di `chrome://version` atau `edge://version`.
+- Jika ada, fail `Bookmarks.bak` mungkin mengandungi versi terdahulu. Buka kedua-dua fail secara berasingan untuk membandingkannya. Hanya pautan yang masih ada dalam fail yang dipilih boleh dipulihkan.
 - Eksport HTML boleh diimport terus. Untuk senarai URL atau hamparan, gunakan [penjana HTML penanda halaman](../bookmarks-html-generator/).
 
 ### Import HTML
 
-Dalam pelayar destinasi, buka pengurus penanda halaman atau kegemaran dan pilih pilihan untuk mengimport penanda halaman daripada fail HTML. Pilih fail yang dimuat turun. Mengimport dua kali boleh menghasilkan pendua.
+Buka pengurus penanda halaman atau kegemaran dalam pelayar destinasi. Pilih pilihan untuk mengimport daripada fail HTML dan pilih fail yang dimuat turun. Import dua kali boleh menghasilkan pendua.
 
-HTML mengekalkan susunan folder bersarang dan urutan pautan. Contohnya, dua salinan pautan yang sama dalam folder berbeza kekal berasingan. Penukar melangkau entri rosak, arahan pelayar, fail setempat dan pautan dengan nama pengguna atau kata laluan terbenam. Hanya pautan HTTP dan HTTPS disertakan. Tajuk dan URL boleh mengandungi maklumat peribadi, jadi simpan fail dengan selamat. Untuk memeriksanya dalam hamparan, gunakan [penanda halaman ke CSV](../bookmarks-to-csv-converter/).
+Struktur folder dan susunan pautan dikekalkan. Pautan yang sama dalam dua folder kekal dalam kedua-duanya. Hanya pautan HTTP dan HTTPS disertakan. Entri tidak sah, arahan pelayar, fail setempat dan pautan yang mengandungi nama pengguna atau kata laluan dilangkau. Simpan fail dengan selamat kerana tajuk dan URL mungkin mengandungi maklumat peribadi. Untuk menyemaknya dalam hamparan, gunakan [penukar penanda halaman kepada CSV](../bookmarks-to-csv-converter/).

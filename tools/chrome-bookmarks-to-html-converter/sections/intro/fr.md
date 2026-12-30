@@ -1,15 +1,15 @@
-## Trouver une sauvegarde des favoris Chrome ou Edge
+## Transformer une sauvegarde du navigateur en fichier à importer
 
-Utilisez ce convertisseur si vous possédez une copie d’un ancien profil sans pouvoir l’ouvrir dans le navigateur d’origine. Il lit les liens encore présents dans le fichier et ne peut pas récupérer les entrées déjà supprimées de cette copie.
+Avec une copie d’un ancien profil Chrome ou Edge, vous pouvez transférer vos favoris sans ouvrir ce profil. Choisissez un fichier `Bookmarks` ou `Bookmarks.bak`, vérifiez l’aperçu puis téléchargez `bookmarks.html`. La conversion s’effectue en local.
 
-Dans Chrome, ouvrez `chrome://version`. Dans Edge, ouvrez `edge://version`. Repérez le chemin du profil et ouvrez ce dossier dans votre gestionnaire de fichiers. Dans un profil copié, cherchez dans `Default` ou dans un dossier tel que `Profile 1`.
+### Quel fichier choisir ?
 
-Copiez `Bookmarks` ou `Bookmarks.bak` dans un dossier séparé avant de travailler dessus. Le premier fichier peut ne pas avoir d’extension. Si les deux existent, comparez leurs aperçus et leurs nombres de favoris. La sauvegarde peut contenir d’autres liens.
+- Travaillez sur une copie. Dans un dossier de profil Chromium tel que `Default` ou `Profile 1`, cherchez le fichier `Bookmarks` sans extension. Si le navigateur est ouvert, consultez le chemin du profil sur `chrome://version` ou `edge://version`.
+- Le fichier `Bookmarks.bak`, s’il existe, peut contenir une version antérieure. Ouvrez les deux fichiers séparément pour les comparer. Seuls les liens encore présents dans le fichier choisi sont récupérables.
+- Un export HTML peut être importé directement. Pour une liste d’URL ou un tableur, utilisez le [générateur HTML de favoris](../bookmarks-html-generator/).
 
-## Importer le fichier HTML
+### Importer le fichier HTML
 
-Choisissez une copie, vérifiez l’aperçu et téléchargez `bookmarks.html`. Dans le gestionnaire de favoris du navigateur de destination, choisissez l’option d’importation depuis un fichier HTML. Une double importation peut créer des doublons.
+Dans le navigateur de destination, ouvrez le gestionnaire de favoris ou de marque-pages. Choisissez l’importation depuis un fichier HTML puis sélectionnez le fichier téléchargé. Un second import peut créer des doublons.
 
-Par exemple, un lien dans Lecture → Standards du Web reste dans ces dossiers imbriqués. L’export conserve les liens répétés dans l’ordre du fichier. Il ignore les bookmarklets, fichiers locaux, pages du navigateur et URL contenant des identifiants. Vérifiez les liens privés avant de partager le HTML.
-
-Si vous avez déjà un export HTML, utilisez [Favoris vers CSV](../bookmarks-to-csv-converter/) pour le consulter dans un tableur. Pour créer des favoris à partir d’une liste d’URL, utilisez le [générateur HTML de favoris](../bookmarks-html-generator/).
+La hiérarchie des dossiers et l’ordre des liens sont conservés. Un lien placé dans deux dossiers reste présent dans chacun. Seuls les liens HTTP et HTTPS sont inclus. Les entrées mal formées, les commandes du navigateur, les fichiers locaux et les liens contenant un identifiant ou un mot de passe sont ignorés. Gardez le fichier en lieu sûr, car les titres et URL peuvent être privés. Pour les examiner dans un tableur, [convertissez les favoris en CSV](../bookmarks-to-csv-converter/).

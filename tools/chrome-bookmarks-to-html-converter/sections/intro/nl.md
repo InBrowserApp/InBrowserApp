@@ -1,15 +1,15 @@
-## Een back-up van Chrome- of Edge-bladwijzers vinden
+## Van een browserback-up naar een importbestand
 
-Gebruik deze converter als je een kopie van een oud browserprofiel hebt maar het niet in de oorspronkelijke browser kunt openen. Hij leest links die nog in het bestand staan. Verwijderde items uit die kopie kunnen niet worden hersteld.
+Met een kopie van een oud Chrome- of Edge-profiel kun je bladwijzers overzetten zonder het profiel te openen. Kies één bestand `Bookmarks` of `Bookmarks.bak`, controleer het voorbeeld en download `bookmarks.html`. De omzetting gebeurt lokaal.
 
-Open in Chrome `chrome://version` en in Edge `edge://version`. Zoek het profielpad en open de map in je bestandsbeheer. Kijk in een gekopieerd profiel in `Default` of een map zoals `Profile 1`.
+### Welk bestand kies ik?
 
-Kopieer `Bookmarks` of `Bookmarks.bak` vóór gebruik naar een aparte map. Het eerste bestand heeft mogelijk geen extensie. Vergelijk de voorbeelden en aantallen als beide bestaan. De back-up kan andere links bevatten.
+- Werk met een kopie. Zoek in een Chromium-profielmap zoals `Default` of `Profile 1` naar `Bookmarks` zonder extensie. Als de browser actief is, vind je het profielpad op `chrome://version` of `edge://version`.
+- Als `Bookmarks.bak` bestaat, kan dit bestand een oudere versie bevatten. Open beide bestanden apart om ze te vergelijken. Alleen links die nog in het gekozen bestand staan, zijn te herstellen.
+- Een HTML-export kun je direct importeren. Gebruik voor een lijst met URL’s of een spreadsheet de [HTML-generator voor bladwijzers](../bookmarks-html-generator/).
 
-## Het HTML-bestand importeren
+### Het HTML-bestand importeren
 
-Kies een kopie, controleer het voorbeeld en download `bookmarks.html`. Kies in het bladwijzer- of favorietenbeheer van de doelbrowser de optie om bladwijzers uit een HTML-bestand te importeren. Tweemaal importeren kan duplicaten maken.
+Open in de doelbrowser het beheer van bladwijzers of favorieten. Kies de optie om uit een HTML-bestand te importeren en selecteer het gedownloade bestand. Tweemaal importeren kan dubbele vermeldingen opleveren.
 
-Een link in Lezen → Webstandaarden blijft bijvoorbeeld in die geneste mappen. Herhaalde links blijven in bestandsvolgorde. Bookmarklets, lokale bestanden, browserpagina’s en URL’s met ingebedde aanmeldgegevens worden overgeslagen. Controleer privélinks voordat je HTML deelt.
-
-Gebruik [Bookmarks to CSV](../bookmarks-to-csv-converter/) voor een bestaande HTML-export. Gebruik de [Bookmarks HTML Generator](../bookmarks-html-generator/) om bladwijzers uit een URL-lijst te maken.
+De mapstructuur en linkvolgorde blijven behouden. Dezelfde link in twee mappen blijft in beide staan. Alleen HTTP- en HTTPS-links worden opgenomen. Ongeldige items, browseropdrachten, lokale bestanden en links met een ingesloten gebruikersnaam of wachtwoord worden overgeslagen. Bewaar het bestand veilig, want titels en URL’s kunnen privégegevens bevatten. Voor een spreadsheet kun je [bladwijzers naar CSV converteren](../bookmarks-to-csv-converter/).
