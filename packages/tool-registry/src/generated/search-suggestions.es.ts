@@ -5834,6 +5834,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Registro de glucosa para imprimir",
+    slug: "printable-blood-sugar-log",
+  },
+  {
+    category: "document",
     name: "Crear lista de verificación para imprimir",
     slug: "printable-checklist-maker",
   },

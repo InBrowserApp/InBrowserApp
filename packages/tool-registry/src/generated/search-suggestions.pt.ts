@@ -5834,6 +5834,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Diário de glicemia para imprimir",
+    slug: "printable-blood-sugar-log",
+  },
+  {
+    category: "document",
     name: "Criador de lista de verificação para imprimir",
     slug: "printable-checklist-maker",
   },

@@ -5834,6 +5834,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Jadual Rekod Gula Darah untuk Dicetak",
+    slug: "printable-blood-sugar-log",
+  },
+  {
+    category: "document",
     name: "Pembuat Senarai Semak untuk Dicetak",
     slug: "printable-checklist-maker",
   },

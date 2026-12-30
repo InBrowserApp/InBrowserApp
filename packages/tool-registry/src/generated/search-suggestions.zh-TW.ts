@@ -5834,6 +5834,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "可列印的血糖紀錄表",
+    slug: "printable-blood-sugar-log",
+  },
+  {
+    category: "document",
     name: "可列印清單製作工具",
     slug: "printable-checklist-maker",
   },

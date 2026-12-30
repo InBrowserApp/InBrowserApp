@@ -5834,6 +5834,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "سجل سكر الدم للطباعة",
+    slug: "printable-blood-sugar-log",
+  },
+  {
+    category: "document",
     name: "أداة إنشاء قوائم تحقق قابلة للطباعة",
     slug: "printable-checklist-maker",
   },

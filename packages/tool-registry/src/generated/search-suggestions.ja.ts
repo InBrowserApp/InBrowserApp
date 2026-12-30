@@ -5834,6 +5834,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "印刷用の血糖値記録表",
+    slug: "printable-blood-sugar-log",
+  },
+  {
+    category: "document",
     name: "印刷用チェックリスト作成ツール",
     slug: "printable-checklist-maker",
   },

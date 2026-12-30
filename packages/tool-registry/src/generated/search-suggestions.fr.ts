@@ -5834,6 +5834,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Carnet de glycémie à imprimer",
+    slug: "printable-blood-sugar-log",
+  },
+  {
+    category: "document",
     name: "Créer une liste à cocher à imprimer",
     slug: "printable-checklist-maker",
   },

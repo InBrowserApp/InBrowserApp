@@ -5834,6 +5834,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "인쇄용 혈당 기록표",
+    slug: "printable-blood-sugar-log",
+  },
+  {
+    category: "document",
     name: "인쇄용 체크리스트 만들기",
     slug: "printable-checklist-maker",
   },

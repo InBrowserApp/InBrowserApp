@@ -5834,6 +5834,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "יומן סוכר בדם להדפסה",
+    slug: "printable-blood-sugar-log",
+  },
+  {
+    category: "document",
     name: "יוצר רשימות בדיקה להדפסה",
     slug: "printable-checklist-maker",
   },

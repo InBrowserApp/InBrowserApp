@@ -5834,6 +5834,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Yazdırılabilir Kan Şekeri Takip Çizelgesi",
+    slug: "printable-blood-sugar-log",
+  },
+  {
+    category: "document",
     name: "Yazdırılabilir Kontrol Listesi Oluşturucu",
     slug: "printable-checklist-maker",
   },

@@ -5834,6 +5834,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Lembar Catatan Gula Darah Siap Cetak",
+    slug: "printable-blood-sugar-log",
+  },
+  {
+    category: "document",
     name: "Pembuat Daftar Periksa untuk Dicetak",
     slug: "printable-checklist-maker",
   },

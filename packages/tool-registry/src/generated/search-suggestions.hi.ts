@@ -5834,6 +5834,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "प्रिंट करने योग्य ब्लड शुगर चार्ट",
+    slug: "printable-blood-sugar-log",
+  },
+  {
+    category: "document",
     name: "प्रिंट करने योग्य चेकलिस्ट बनाने का टूल",
     slug: "printable-checklist-maker",
   },
