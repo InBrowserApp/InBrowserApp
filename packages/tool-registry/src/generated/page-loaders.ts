@@ -1560,6 +1560,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/printable-weekly-schedule/page"),
   "printable-weekly-timesheet": () =>
     import("@tool/printable-weekly-timesheet/page"),
+  "printable-workout-log": () => import("@tool/printable-workout-log/page"),
   "printable-yearly-calendar": () =>
     import("@tool/printable-yearly-calendar/page"),
   "printer-test-page-generator": () =>

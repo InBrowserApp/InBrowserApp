@@ -5958,6 +5958,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-weekly-timesheet",
   },
   {
+    category: "document",
+    name: "Trainingslogboek afdrukken",
+    slug: "printable-workout-log",
+  },
+  {
     category: "time",
     name: "Jaarkalender om af te drukken",
     slug: "printable-yearly-calendar",

@@ -5958,6 +5958,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-weekly-timesheet",
   },
   {
+    category: "document",
+    name: "可打印训练记录表",
+    slug: "printable-workout-log",
+  },
+  {
     category: "time",
     name: "可打印年历",
     slug: "printable-yearly-calendar",

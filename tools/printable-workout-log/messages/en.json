@@ -1,0 +1,20 @@
+{
+  "paper": "Paper size",
+  "letter": "US Letter",
+  "print": "Print or save as PDF",
+  "title": "Workout log",
+  "unit": "Weight unit",
+  "names": "Exercises (optional)",
+  "hint": "One per line, up to 10 exercises. Leave blank to write by hand.",
+  "example": "Load example",
+  "clear": "Clear list",
+  "sample": "Squat\nBench press\nBarbell row",
+  "long": "Keep each exercise name to 28 characters or fewer.",
+  "many": "Enter up to 10 exercises per sheet.",
+  "date": "Date",
+  "session": "Session",
+  "exercise": "Exercise",
+  "set": "Set {n}",
+  "legend": "Weight ({unit}) × reps",
+  "notes": "Notes for next time"
+}

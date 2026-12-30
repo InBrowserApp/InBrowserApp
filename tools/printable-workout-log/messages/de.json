@@ -1,0 +1,20 @@
+{
+  "paper": "Papierformat",
+  "letter": "US Letter",
+  "print": "Drucken oder PDF speichern",
+  "title": "Trainingsprotokoll",
+  "unit": "Gewichtseinheit",
+  "names": "Übungen (optional)",
+  "hint": "Eine pro Zeile, höchstens 10 Übungen. Leer lassen für handschriftliche Einträge.",
+  "example": "Beispiel laden",
+  "clear": "Liste leeren",
+  "sample": "Kniebeuge\nBankdrücken\nLanghantelrudern",
+  "long": "Jeder Übungsname darf höchstens 28 Zeichen haben.",
+  "many": "Gib höchstens 10 Übungen pro Blatt ein.",
+  "date": "Datum",
+  "session": "Einheit",
+  "exercise": "Übung",
+  "set": "Satz {n}",
+  "legend": "Gewicht ({unit}) × Wdh.",
+  "notes": "Notizen fürs nächste Mal"
+}

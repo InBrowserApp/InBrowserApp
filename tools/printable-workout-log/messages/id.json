@@ -1,0 +1,20 @@
+{
+  "paper": "Ukuran kertas",
+  "letter": "US Letter",
+  "print": "Cetak atau simpan PDF",
+  "title": "Catatan latihan",
+  "unit": "Satuan berat",
+  "names": "Gerakan (opsional)",
+  "hint": "Masukkan satu gerakan per baris, maksimal 10 gerakan. Biarkan kosong jika ingin menulis tangan.",
+  "example": "Muat contoh",
+  "clear": "Kosongkan daftar",
+  "sample": "Squat\nBench press\nBarbell row",
+  "long": "Batasi nama tiap gerakan hingga 28 karakter.",
+  "many": "Masukkan maksimal 10 gerakan per lembar.",
+  "date": "Tanggal",
+  "session": "Sesi",
+  "exercise": "Gerakan",
+  "set": "Set {n}",
+  "legend": "Beban ({unit}) × repetisi",
+  "notes": "Catatan untuk sesi berikutnya"
+}

@@ -1,0 +1,20 @@
+{
+  "paper": "Tamaño de papel",
+  "letter": "Carta EE. UU.",
+  "print": "Imprimir o guardar en PDF",
+  "title": "Registro de entrenamiento",
+  "unit": "Unidad de peso",
+  "names": "Ejercicios (opcional)",
+  "hint": "Uno por línea, hasta 10 ejercicios. Deja en blanco para escribir a mano.",
+  "example": "Cargar ejemplo",
+  "clear": "Borrar lista",
+  "sample": "Sentadilla\nPress de banca\nRemo con barra",
+  "long": "Limita cada nombre a 28 caracteres.",
+  "many": "Introduce hasta 10 ejercicios por hoja.",
+  "date": "Fecha",
+  "session": "Sesión",
+  "exercise": "Ejercicio",
+  "set": "Serie {n}",
+  "legend": "Peso ({unit}) × repeticiones",
+  "notes": "Notas para la próxima vez"
+}

@@ -1,0 +1,20 @@
+{
+  "paper": "Papirstørrelse",
+  "letter": "US Letter",
+  "print": "Skriv ut eller lagre PDF",
+  "title": "Treningslogg",
+  "unit": "Vektenhet",
+  "names": "Øvelser (valgfritt)",
+  "hint": "Én per linje, opptil 10 øvelser. La stå tomt for håndskrift.",
+  "example": "Last inn eksempel",
+  "clear": "Tøm listen",
+  "sample": "Knebøy\nBenkpress\nStangroing",
+  "long": "Hold hvert øvelsesnavn på høyst 28 tegn.",
+  "many": "Oppgi høyst 10 øvelser per ark.",
+  "date": "Dato",
+  "session": "Økt",
+  "exercise": "Øvelse",
+  "set": "Sett {n}",
+  "legend": "Vekt ({unit}) × reps",
+  "notes": "Notater til neste gang"
+}

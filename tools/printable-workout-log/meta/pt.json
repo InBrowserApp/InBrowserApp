@@ -1,0 +1,4 @@
+{
+  "name": "Registro de treino para imprimir",
+  "description": "Imprima um registro de treino de força para 10 exercícios e cinco séries cada. Adicione nomes ou deixe em branco, escolha kg ou lb e salve um PDF A4 ou Carta EUA."
+}
