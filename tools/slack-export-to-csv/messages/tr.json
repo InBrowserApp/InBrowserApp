@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Slack dışa aktarımını aç",
+  "changeFile": "Dosyaları değiştir",
+  "dropHint": "Bir Slack ZIP dosyası bırakın veya günlük JSON dosyalarını birlikte seçin. Gönderen adları için users.json dosyasını ekleyin.",
+  "privacy": "Mesajlarınız bu tarayıcıda kalır. Bağlantılar ve medya hiçbir zaman açılmaz.",
+  "example": "Örneği dene",
+  "clear": "Temizle",
+  "download": "CSV indir",
+  "busy": "Mesajlar dönüştürülüyor…",
+  "error": "Bir Slack ZIP dosyası veya aynı çalışma alanından okunabilir JSON dizileri seçin.",
+  "large": "En fazla 512 MiB ZIP, JSON başına 16 MiB, toplam 128 MiB JSON ve 250.000 kayıt kullanın. Çıktı çok büyükse daha az dosya seçin.",
+  "empty": "Mesaj bulunamadı. 2024-01-01.json gibi günlük JSON dosyalarını kontrol edin.",
+  "total": "Mesajlar",
+  "skipped": "Atlanan kayıtlar",
+  "preview": "En fazla 10 mesaj. CSV ayrıca kimlikleri, ileti dizisi zaman damgalarını, dosya adlarını ve kaynak yollarını içerir.",
+  "time": "Saat (UTC)",
+  "chat": "Kanal veya kimlik",
+  "sender": "Gönderen",
+  "content": "Mesaj"
+}

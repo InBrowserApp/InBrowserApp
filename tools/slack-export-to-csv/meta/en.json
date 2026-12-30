@@ -1,0 +1,4 @@
+{
+  "name": "Slack Export to CSV",
+  "description": "Combine Slack channel history from a workspace ZIP or daily JSON files into one CSV for Excel. Keep sender names, message text, UTC times and thread timestamps."
+}

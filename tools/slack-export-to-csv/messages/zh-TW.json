@@ -1,0 +1,20 @@
+{
+  "chooseFile": "開啟 Slack 匯出檔",
+  "changeFile": "更換檔案",
+  "dropHint": "拖入 Slack ZIP，或同時選擇每日 JSON 檔案。加入 users.json 可取得傳送者姓名。",
+  "privacy": "訊息留在此瀏覽器中，不會開啟連結或媒體。",
+  "example": "試用範例",
+  "clear": "清除",
+  "download": "下載 CSV",
+  "busy": "正在轉換訊息…",
+  "error": "請選擇一個 Slack ZIP，或同一工作區中一組可讀取的 JSON 陣列。",
+  "large": "ZIP 最多 512 MiB，每個 JSON 最多 16 MiB，JSON 總計最多 128 MiB，記錄最多 250,000 筆。若輸出過大，請減少所選檔案。",
+  "empty": "找不到訊息。請檢查是否有 2024-01-01.json 等每日 JSON 檔案。",
+  "total": "訊息數",
+  "skipped": "已省略的記錄",
+  "preview": "最多顯示 10 則訊息。CSV 也包含 ID、討論串時間戳記、檔名和來源路徑。",
+  "time": "時間（UTC）",
+  "chat": "頻道或 ID",
+  "sender": "傳送者",
+  "content": "訊息"
+}

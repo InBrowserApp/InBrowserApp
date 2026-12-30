@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Buka ekspor Slack",
+  "changeFile": "Ganti file",
+  "dropHint": "Letakkan ZIP Slack di sini atau pilih beberapa file JSON harian sekaligus. Sertakan users.json untuk menampilkan nama pengirim.",
+  "privacy": "Pesan Anda tetap di peramban ini. Alat ini tidak pernah membuka tautan atau media.",
+  "example": "Coba contoh",
+  "clear": "Bersihkan",
+  "download": "Unduh CSV",
+  "busy": "Mengonversi pesan…",
+  "error": "Pilih satu ZIP Slack atau sekumpulan larik JSON yang dapat dibaca dari satu ruang kerja.",
+  "large": "Batas ukuran ZIP adalah 512 MiB, setiap file JSON 16 MiB, dan seluruh file JSON 128 MiB. Jumlah data maksimal 250.000 entri. Jika hasilnya terlalu besar, pilih lebih sedikit file.",
+  "empty": "Tidak ada pesan yang ditemukan. Cari file JSON harian seperti 2024-01-01.json.",
+  "total": "Pesan",
+  "skipped": "Entri yang dilewati",
+  "preview": "Pratinjau menampilkan hingga 10 pesan. CSV juga memuat ID, stempel waktu utas, nama file, dan lokasi file sumber.",
+  "time": "Waktu (UTC)",
+  "chat": "Saluran atau ID",
+  "sender": "Pengirim",
+  "content": "Pesan"
+}

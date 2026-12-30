@@ -1817,6 +1817,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "sitemap-compare": () => import("@tool/sitemap-compare/page"),
   "sitemap-xml-generator": () => import("@tool/sitemap-xml-generator/page"),
   "sla-uptime-calculator": () => import("@tool/sla-uptime-calculator/page"),
+  "slack-export-to-csv": () => import("@tool/slack-export-to-csv/page"),
   "sleep-calculator": () => import("@tool/sleep-calculator/page"),
   "slope-calculator": () => import("@tool/slope-calculator/page"),
   "slug-generator": () => import("@tool/slug-generator/page"),

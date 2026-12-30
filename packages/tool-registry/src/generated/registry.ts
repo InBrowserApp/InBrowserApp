@@ -186369,6 +186369,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "slack-export-to-csv",
+    category: "spreadsheet",
+    secondaryCategories: ["json"],
+    icon: "messages-square",
+    tags: [
+      "Slack export to CSV",
+      "Slack JSON",
+      "workspace ZIP",
+      "channel history",
+      "thread replies",
+      "Excel",
+      "messages",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل بيانات Slack المصدّرة إلى CSV",
+        description:
+          "اجمع سجل رسائل قنوات Slack من أرشيف ZIP لمساحة العمل أو ملفات JSON اليومية في ملف CSV واحد لبرنامج Excel، مع أسماء المرسلين ونصوص الرسائل وأوقاتها بتوقيت UTC والطوابع الزمنية لسلاسل المحادثات.",
+      },
+      de: {
+        name: "Slack-Export in CSV",
+        description:
+          "Wandle deinen Slack-Export aus einer ZIP-Datei oder täglichen JSON-Dateien in eine CSV für Excel um. Übernimm Channels, Absender, Nachrichten und Thread-Zeitstempel.",
+      },
+      en: {
+        name: "Slack Export to CSV",
+        description:
+          "Combine Slack channel history from a workspace ZIP or daily JSON files into one CSV for Excel. Keep sender names, message text, UTC times and thread timestamps.",
+      },
+      es: {
+        name: "Exportación de Slack a CSV",
+        description:
+          "Combina el historial de canales de Slack de un ZIP o archivos JSON diarios en un CSV para Excel. Conserva remitentes, texto, horas UTC y marcas de hilos.",
+      },
+      fr: {
+        name: "Export Slack en CSV",
+        description:
+          "Combinez l’historique des canaux Slack d’un ZIP ou de fichiers JSON quotidiens dans un CSV pour Excel. Conservez expéditeurs, texte, heures UTC et horodatages des fils.",
+      },
+      he: {
+        name: "המרת נתוני ייצוא מ־Slack ל־CSV",
+        description:
+          "אחדו את היסטוריית הערוצים ב־Slack מקובץ ZIP של סביבת העבודה או מקובצי JSON יומיים לקובץ CSV אחד עבור Excel. הקובץ כולל שמות שולחים, תוכן הודעות, שעות לפי UTC וחותמות זמן של שרשורים.",
+      },
+      hi: {
+        name: "Slack एक्सपोर्ट को CSV में बदलें",
+        description:
+          "Slack वर्कस्पेस की ZIP या रोज़ की JSON फ़ाइलों से चैनल के मैसेज Excel के लिए एक CSV में जोड़ें। भेजने वालों के नाम, मैसेज का टेक्स्ट, UTC समय और थ्रेड के टाइमस्टैम्प भी रखें।",
+      },
+      id: {
+        name: "Konversi Ekspor Slack ke CSV",
+        description:
+          "Gabungkan riwayat saluran Slack dari ZIP ruang kerja atau file JSON harian ke satu CSV untuk Excel. Nama pengirim, teks pesan, waktu UTC, dan stempel waktu utas tetap tersimpan.",
+      },
+      it: {
+        name: "Esportazione Slack in CSV",
+        description:
+          "Combina la cronologia dei canali Slack da uno ZIP o file JSON giornalieri in un CSV per Excel. Conserva mittenti, testo, orari UTC e timestamp dei thread.",
+      },
+      ja: {
+        name: "SlackエクスポートをCSVに変換",
+        description:
+          "ワークスペースのZIPや日別JSONからSlackチャンネル履歴をExcel用CSVにまとめます。送信者名、本文、UTC時刻、スレッドのタイムスタンプを保持します。",
+      },
+      ko: {
+        name: "Slack 내보내기를 CSV로 변환",
+        description:
+          "워크스페이스 ZIP 또는 일별 JSON 파일의 Slack 채널 기록을 Excel용 CSV 하나로 합칩니다. 보낸 사람 이름, 메시지 텍스트, UTC 시간과 스레드 타임스탬프를 유지합니다.",
+      },
+      ms: {
+        name: "Tukar Eksport Slack kepada CSV",
+        description:
+          "Gabungkan sejarah saluran Slack daripada ZIP ruang kerja atau fail JSON harian ke dalam satu CSV untuk Excel. Nama pengirim, teks mesej, masa UTC dan cap masa bebenang dikekalkan.",
+      },
+      nl: {
+        name: "Slack-export naar CSV",
+        description:
+          "Combineer Slack-kanaalgeschiedenis uit een workspace-ZIP of dagelijkse JSON-bestanden in één CSV voor Excel.",
+      },
+      no: {
+        name: "Slack-eksport til CSV",
+        description:
+          "Samle Slack-kanalhistorikk fra en arbeidsområde-ZIP eller daglige JSON-filer i én CSV for Excel.",
+      },
+      pl: {
+        name: "Eksport Slack do CSV",
+        description:
+          "Połącz historię kanałów Slack z ZIP obszaru roboczego lub dziennych plików JSON w jeden CSV dla Excela.",
+      },
+      pt: {
+        name: "Exportação do Slack para CSV",
+        description:
+          "Combine o histórico de canais do Slack de um ZIP ou arquivos JSON diários em um CSV para Excel. Mantenha remetentes, texto, horários UTC e timestamps de threads.",
+      },
+      ru: {
+        name: "Экспорт Slack в CSV",
+        description:
+          "Объедините историю каналов Slack из ZIP рабочего пространства или ежедневных JSON-файлов в один CSV для Excel.",
+      },
+      sv: {
+        name: "Slack-export till CSV",
+        description:
+          "Samla Slack-kanalhistorik från en arbetsyte-ZIP eller dagliga JSON-filer i en CSV för Excel.",
+      },
+      th: {
+        name: "แปลงไฟล์ส่งออก Slack เป็น CSV",
+        description:
+          "รวมประวัติช่อง Slack จาก ZIP ของเวิร์กสเปซหรือไฟล์ JSON รายวันเป็น CSV สำหรับ Excel โดยเก็บชื่อผู้ส่ง ข้อความ เวลา UTC และเวลาของเธรด",
+      },
+      tr: {
+        name: "Slack Dışa Aktarımını CSV’ye Dönüştür",
+        description:
+          "Çalışma alanı ZIP dosyasından veya günlük JSON dosyalarından Slack kanal geçmişini Excel için tek CSV’de birleştirin. Gönderenleri, metni, UTC saatlerini ve ileti dizisi zaman damgalarını koruyun.",
+      },
+      vi: {
+        name: "Chuyển bản xuất Slack sang CSV",
+        description:
+          "Gộp lịch sử kênh Slack từ ZIP không gian làm việc hoặc tệp JSON hàng ngày thành một CSV cho Excel. Giữ tên người gửi, văn bản, giờ UTC và dấu thời gian luồng.",
+      },
+      "zh-CN": {
+        name: "Slack 导出文件转 CSV",
+        description:
+          "将工作区 ZIP 或每日 JSON 文件中的 Slack 频道历史合并为适用于 Excel 的 CSV，保留发送者姓名、消息文本、UTC 时间和线程时间戳。",
+      },
+      "zh-TW": {
+        name: "Slack 匯出檔轉 CSV",
+        description:
+          "將工作區 ZIP 或每日 JSON 檔案中的 Slack 頻道歷史合併為適用於 Excel 的 CSV，保留傳送者姓名、訊息文字、UTC 時間和討論串時間戳記。",
+      },
+    },
+    relatedTools: [
+      "csv-column-redactor",
+      "csv-editor",
+      "discord-messages-to-csv",
+      "json-to-csv-converter",
+    ],
+  },
+  {
     slug: "sleep-calculator",
     category: "time",
     icon: "moon",
@@ -413293,6 +413431,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "time-adder",
       "time-diff-calculator",
       "business-hours-calculator",
+    ],
+  },
+  "slack-export-to-csv": {
+    slug: "slack-export-to-csv",
+    category: "spreadsheet",
+    secondaryCategories: ["json"],
+    icon: "messages-square",
+    tags: [
+      "Slack export to CSV",
+      "Slack JSON",
+      "workspace ZIP",
+      "channel history",
+      "thread replies",
+      "Excel",
+      "messages",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل بيانات Slack المصدّرة إلى CSV",
+        description:
+          "اجمع سجل رسائل قنوات Slack من أرشيف ZIP لمساحة العمل أو ملفات JSON اليومية في ملف CSV واحد لبرنامج Excel، مع أسماء المرسلين ونصوص الرسائل وأوقاتها بتوقيت UTC والطوابع الزمنية لسلاسل المحادثات.",
+      },
+      de: {
+        name: "Slack-Export in CSV",
+        description:
+          "Wandle deinen Slack-Export aus einer ZIP-Datei oder täglichen JSON-Dateien in eine CSV für Excel um. Übernimm Channels, Absender, Nachrichten und Thread-Zeitstempel.",
+      },
+      en: {
+        name: "Slack Export to CSV",
+        description:
+          "Combine Slack channel history from a workspace ZIP or daily JSON files into one CSV for Excel. Keep sender names, message text, UTC times and thread timestamps.",
+      },
+      es: {
+        name: "Exportación de Slack a CSV",
+        description:
+          "Combina el historial de canales de Slack de un ZIP o archivos JSON diarios en un CSV para Excel. Conserva remitentes, texto, horas UTC y marcas de hilos.",
+      },
+      fr: {
+        name: "Export Slack en CSV",
+        description:
+          "Combinez l’historique des canaux Slack d’un ZIP ou de fichiers JSON quotidiens dans un CSV pour Excel. Conservez expéditeurs, texte, heures UTC et horodatages des fils.",
+      },
+      he: {
+        name: "המרת נתוני ייצוא מ־Slack ל־CSV",
+        description:
+          "אחדו את היסטוריית הערוצים ב־Slack מקובץ ZIP של סביבת העבודה או מקובצי JSON יומיים לקובץ CSV אחד עבור Excel. הקובץ כולל שמות שולחים, תוכן הודעות, שעות לפי UTC וחותמות זמן של שרשורים.",
+      },
+      hi: {
+        name: "Slack एक्सपोर्ट को CSV में बदलें",
+        description:
+          "Slack वर्कस्पेस की ZIP या रोज़ की JSON फ़ाइलों से चैनल के मैसेज Excel के लिए एक CSV में जोड़ें। भेजने वालों के नाम, मैसेज का टेक्स्ट, UTC समय और थ्रेड के टाइमस्टैम्प भी रखें।",
+      },
+      id: {
+        name: "Konversi Ekspor Slack ke CSV",
+        description:
+          "Gabungkan riwayat saluran Slack dari ZIP ruang kerja atau file JSON harian ke satu CSV untuk Excel. Nama pengirim, teks pesan, waktu UTC, dan stempel waktu utas tetap tersimpan.",
+      },
+      it: {
+        name: "Esportazione Slack in CSV",
+        description:
+          "Combina la cronologia dei canali Slack da uno ZIP o file JSON giornalieri in un CSV per Excel. Conserva mittenti, testo, orari UTC e timestamp dei thread.",
+      },
+      ja: {
+        name: "SlackエクスポートをCSVに変換",
+        description:
+          "ワークスペースのZIPや日別JSONからSlackチャンネル履歴をExcel用CSVにまとめます。送信者名、本文、UTC時刻、スレッドのタイムスタンプを保持します。",
+      },
+      ko: {
+        name: "Slack 내보내기를 CSV로 변환",
+        description:
+          "워크스페이스 ZIP 또는 일별 JSON 파일의 Slack 채널 기록을 Excel용 CSV 하나로 합칩니다. 보낸 사람 이름, 메시지 텍스트, UTC 시간과 스레드 타임스탬프를 유지합니다.",
+      },
+      ms: {
+        name: "Tukar Eksport Slack kepada CSV",
+        description:
+          "Gabungkan sejarah saluran Slack daripada ZIP ruang kerja atau fail JSON harian ke dalam satu CSV untuk Excel. Nama pengirim, teks mesej, masa UTC dan cap masa bebenang dikekalkan.",
+      },
+      nl: {
+        name: "Slack-export naar CSV",
+        description:
+          "Combineer Slack-kanaalgeschiedenis uit een workspace-ZIP of dagelijkse JSON-bestanden in één CSV voor Excel.",
+      },
+      no: {
+        name: "Slack-eksport til CSV",
+        description:
+          "Samle Slack-kanalhistorikk fra en arbeidsområde-ZIP eller daglige JSON-filer i én CSV for Excel.",
+      },
+      pl: {
+        name: "Eksport Slack do CSV",
+        description:
+          "Połącz historię kanałów Slack z ZIP obszaru roboczego lub dziennych plików JSON w jeden CSV dla Excela.",
+      },
+      pt: {
+        name: "Exportação do Slack para CSV",
+        description:
+          "Combine o histórico de canais do Slack de um ZIP ou arquivos JSON diários em um CSV para Excel. Mantenha remetentes, texto, horários UTC e timestamps de threads.",
+      },
+      ru: {
+        name: "Экспорт Slack в CSV",
+        description:
+          "Объедините историю каналов Slack из ZIP рабочего пространства или ежедневных JSON-файлов в один CSV для Excel.",
+      },
+      sv: {
+        name: "Slack-export till CSV",
+        description:
+          "Samla Slack-kanalhistorik från en arbetsyte-ZIP eller dagliga JSON-filer i en CSV för Excel.",
+      },
+      th: {
+        name: "แปลงไฟล์ส่งออก Slack เป็น CSV",
+        description:
+          "รวมประวัติช่อง Slack จาก ZIP ของเวิร์กสเปซหรือไฟล์ JSON รายวันเป็น CSV สำหรับ Excel โดยเก็บชื่อผู้ส่ง ข้อความ เวลา UTC และเวลาของเธรด",
+      },
+      tr: {
+        name: "Slack Dışa Aktarımını CSV’ye Dönüştür",
+        description:
+          "Çalışma alanı ZIP dosyasından veya günlük JSON dosyalarından Slack kanal geçmişini Excel için tek CSV’de birleştirin. Gönderenleri, metni, UTC saatlerini ve ileti dizisi zaman damgalarını koruyun.",
+      },
+      vi: {
+        name: "Chuyển bản xuất Slack sang CSV",
+        description:
+          "Gộp lịch sử kênh Slack từ ZIP không gian làm việc hoặc tệp JSON hàng ngày thành một CSV cho Excel. Giữ tên người gửi, văn bản, giờ UTC và dấu thời gian luồng.",
+      },
+      "zh-CN": {
+        name: "Slack 导出文件转 CSV",
+        description:
+          "将工作区 ZIP 或每日 JSON 文件中的 Slack 频道历史合并为适用于 Excel 的 CSV，保留发送者姓名、消息文本、UTC 时间和线程时间戳。",
+      },
+      "zh-TW": {
+        name: "Slack 匯出檔轉 CSV",
+        description:
+          "將工作區 ZIP 或每日 JSON 檔案中的 Slack 頻道歷史合併為適用於 Excel 的 CSV，保留傳送者姓名、訊息文字、UTC 時間和討論串時間戳記。",
+      },
+    },
+    relatedTools: [
+      "csv-column-redactor",
+      "csv-editor",
+      "discord-messages-to-csv",
+      "json-to-csv-converter",
     ],
   },
   "sleep-calculator": {

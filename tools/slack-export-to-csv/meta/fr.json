@@ -1,0 +1,4 @@
+{
+  "name": "Export Slack en CSV",
+  "description": "Combinez l’historique des canaux Slack d’un ZIP ou de fichiers JSON quotidiens dans un CSV pour Excel. Conservez expéditeurs, texte, heures UTC et horodatages des fils."
+}

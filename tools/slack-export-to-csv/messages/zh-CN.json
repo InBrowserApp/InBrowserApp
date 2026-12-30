@@ -1,0 +1,20 @@
+{
+  "chooseFile": "打开 Slack 导出文件",
+  "changeFile": "替换文件",
+  "dropHint": "拖入 Slack 导出的 ZIP 文件，或同时选择每日 JSON 文件。同时选中 users.json 可匹配发送者姓名。",
+  "privacy": "消息保留在此浏览器中，不会打开链接或媒体。",
+  "example": "加载示例",
+  "clear": "清除",
+  "download": "下载 CSV",
+  "busy": "正在转换消息…",
+  "error": "请选择一个 Slack ZIP 或同一工作区中一组可读取的 JSON 数组。",
+  "large": "ZIP 最多 512 MiB，每个 JSON 最多 16 MiB，JSON 总计最多 128 MiB，记录最多 250,000 条。如果输出过大，请减少所选文件。",
+  "empty": "未找到消息。请检查是否有 2024-01-01.json 等每日 JSON 文件。",
+  "total": "消息数",
+  "skipped": "已省略的记录",
+  "preview": "最多显示 10 条消息。CSV 还包含 ID、消息串时间戳、文件名和来源路径。",
+  "time": "时间（UTC）",
+  "chat": "频道或 ID",
+  "sender": "发送者",
+  "content": "消息"
+}

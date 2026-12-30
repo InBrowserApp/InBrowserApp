@@ -1,0 +1,4 @@
+{
+  "name": "Slack 匯出檔轉 CSV",
+  "description": "將工作區 ZIP 或每日 JSON 檔案中的 Slack 頻道歷史合併為適用於 Excel 的 CSV，保留傳送者姓名、訊息文字、UTC 時間和討論串時間戳記。"
+}

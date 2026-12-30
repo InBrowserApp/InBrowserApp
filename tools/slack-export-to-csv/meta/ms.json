@@ -1,0 +1,4 @@
+{
+  "name": "Tukar Eksport Slack kepada CSV",
+  "description": "Gabungkan sejarah saluran Slack daripada ZIP ruang kerja atau fail JSON harian ke dalam satu CSV untuk Excel. Nama pengirim, teks mesej, masa UTC dan cap masa bebenang dikekalkan."
+}
