@@ -21,11 +21,11 @@ export default function WorkoutLog({ messages: m }: { messages: Messages }) {
   const names = text
     .split("\n")
     .map((s) => s.trim())
-    .filter(Boolean)
+    .filter((line) => /[^\s\p{Default_Ignorable_Code_Point}]/u.test(line))
   const error =
     names.length > 10
       ? m.many
-      : names.some((n) => Array.from(n).length > 28)
+      : names.some((n) => /^.{29}/su.test(n))
         ? m.long
         : undefined
   const sheet = !error && (
@@ -164,13 +164,12 @@ export default function WorkoutLog({ messages: m }: { messages: Messages }) {
         <div className="workout-log-preview workout-log-sheet">{sheet}</div>
       )}
       {ready &&
-        sheet &&
         createPortal(
           <div
             className="workout-log-print workout-log-sheet"
             data-size={paper}
           >
-            {sheet}
+            {error ?? sheet}
           </div>,
           document.body
         )}

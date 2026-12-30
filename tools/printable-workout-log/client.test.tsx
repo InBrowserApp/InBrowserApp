@@ -43,12 +43,17 @@ it("does not silently print a partial list and recovers after edits", () => {
   render(<WorkoutLog messages={m} />)
   change(m.names, "Press\n".repeat(11))
   expect(screen.getByRole("alert").textContent).toBe(m.many)
-  expect(portal()).toBeNull()
+  expect(portal()?.textContent).toBe(m.many)
   expect(
     screen.getByRole<HTMLButtonElement>("button", { name: m.print }).disabled
   ).toBe(true)
   change(m.names, "a".repeat(29))
   expect(screen.getByRole("alert").textContent).toBe(m.long)
+  expect(portal()?.textContent).toBe(m.long)
+  change(m.names, "Press\n".repeat(9) + "A\u200dB\n \u200b ")
+  expect(portal()?.querySelector("tbody tr:last-child th")?.textContent).toBe(
+    "A\u200dB"
+  )
   const label = "🏋".repeat(28)
   change(m.names, ("\n  " + label + "  \n").repeat(10))
   expect(screen.queryByRole("alert")).toBeNull()
