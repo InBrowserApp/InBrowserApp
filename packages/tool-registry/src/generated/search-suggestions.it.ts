@@ -1244,6 +1244,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Convertitore di segnalibri Chrome in HTML",
+    slug: "chrome-bookmarks-to-html-converter",
+  },
+  {
+    category: "web",
     name: "Cronologia Chrome in CSV",
     slug: "chrome-history-to-csv-converter",
   },

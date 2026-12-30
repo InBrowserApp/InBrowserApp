@@ -22818,6 +22818,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "chrome-bookmarks-to-html-converter",
+    language: "ar",
+  },
+  {
+    slug: "chrome-bookmarks-to-html-converter",
+    language: "de",
+  },
+  {
+    slug: "chrome-bookmarks-to-html-converter",
+    language: "en",
+  },
+  {
+    slug: "chrome-bookmarks-to-html-converter",
+    language: "es",
+  },
+  {
+    slug: "chrome-bookmarks-to-html-converter",
+    language: "fr",
+  },
+  {
+    slug: "chrome-bookmarks-to-html-converter",
+    language: "he",
+  },
+  {
+    slug: "chrome-bookmarks-to-html-converter",
+    language: "hi",
+  },
+  {
+    slug: "chrome-bookmarks-to-html-converter",
+    language: "id",
+  },
+  {
+    slug: "chrome-bookmarks-to-html-converter",
+    language: "it",
+  },
+  {
+    slug: "chrome-bookmarks-to-html-converter",
+    language: "ja",
+  },
+  {
+    slug: "chrome-bookmarks-to-html-converter",
+    language: "ko",
+  },
+  {
+    slug: "chrome-bookmarks-to-html-converter",
+    language: "ms",
+  },
+  {
+    slug: "chrome-bookmarks-to-html-converter",
+    language: "nl",
+  },
+  {
+    slug: "chrome-bookmarks-to-html-converter",
+    language: "no",
+  },
+  {
+    slug: "chrome-bookmarks-to-html-converter",
+    language: "pl",
+  },
+  {
+    slug: "chrome-bookmarks-to-html-converter",
+    language: "pt",
+  },
+  {
+    slug: "chrome-bookmarks-to-html-converter",
+    language: "ru",
+  },
+  {
+    slug: "chrome-bookmarks-to-html-converter",
+    language: "sv",
+  },
+  {
+    slug: "chrome-bookmarks-to-html-converter",
+    language: "th",
+  },
+  {
+    slug: "chrome-bookmarks-to-html-converter",
+    language: "tr",
+  },
+  {
+    slug: "chrome-bookmarks-to-html-converter",
+    language: "vi",
+  },
+  {
+    slug: "chrome-bookmarks-to-html-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "chrome-bookmarks-to-html-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "chrome-history-to-csv-converter",
     language: "ar",
   },

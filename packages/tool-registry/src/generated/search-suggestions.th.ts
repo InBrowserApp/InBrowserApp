@@ -1244,6 +1244,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "แปลงบุ๊กมาร์ก Chrome เป็น HTML",
+    slug: "chrome-bookmarks-to-html-converter",
+  },
+  {
+    category: "web",
     name: "แปลงประวัติ Chrome เป็น CSV",
     slug: "chrome-history-to-csv-converter",
   },

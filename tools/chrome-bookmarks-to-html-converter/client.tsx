@@ -117,7 +117,13 @@ export default function ChromeBookmarksToHtml({
           </div>
           {data && (
             <>
-              <div className="max-h-96 overflow-auto rounded-lg border">
+              <div
+                // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- Allow keyboard scrolling through the preview.
+                tabIndex={0}
+                role="region"
+                aria-label={m.total}
+                className="max-h-96 overflow-auto rounded-lg border"
+              >
                 <table className="w-full table-fixed text-start text-sm">
                   <thead className="sticky top-0 bg-muted max-sm:sr-only">
                     <tr>
