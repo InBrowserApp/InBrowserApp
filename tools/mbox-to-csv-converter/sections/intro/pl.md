@@ -1,15 +1,15 @@
-## Eksport skrzynki do arkusza
+## Eksport skrzynki pocztowej do arkusza kalkulacyjnego
 
-Wybierz jeden plik MBOX, aby utworzyć przeszukiwalny indeks poczty. Podgląd pokazuje do dziesięciu wiadomości. Pobierz CSV, aby filtrować całą skrzynkę według nadawcy lub znaleźć odpowiedzi o określonym temacie. Każda wiadomość ma własny wiersz w kolejności pliku, także w tej samej rozmowie.
+Wybierz jeden plik MBOX, aby utworzyć przeszukiwalny wykaz wiadomości. Podgląd pokazuje do dziesięciu wiadomości. Pobierz CSV, aby filtrować całą skrzynkę według nadawcy lub znaleźć odpowiedzi o danym temacie. Każda wiadomość zajmuje osobny wiersz w kolejności z pliku, nawet w tym samym wątku.
 
-- **Gmail:** Rozpakuj archiwum Google Takeout i wybierz plik `.mbox` w folderze Mail.
-- **Thunderbird:** Dla folderu MBOX wybierz plik o nazwie na przykład `Inbox`. Odpowiadający mu `Inbox.msf` jest tylko indeksem.
-- **Apple Mail:** Otwórz wyeksportowany folder `.mbox` i wybierz plik `mbox`.
+- **Gmail** Rozpakuj archiwum Google Takeout i wybierz plik `.mbox` w folderze Mail.
+- **Thunderbird** Dla folderu MBOX wybierz plik o nazwie takiej jak `Inbox`. Odpowiadający mu plik `Inbox.msf` jest tylko indeksem.
+- **Apple Mail** Otwórz wyeksportowany folder `.mbox` i wybierz plik o nazwie `mbox`.
 
-## Co zawiera CSV
+## Co zawiera plik CSV?
 
-Pięć nazw kolumn pozostaje takich samych we wszystkich językach. `Date` zachowuje tekst nagłówka i strefę czasową. `From` i `To` zawierają nazwy i adresy. `Subject` zawiera odkodowany temat, a `Message-ID` pomaga rozpoznać kopie. Brakujące wartości pozostają puste. Na przykład dwóch odbiorców znajduje się w jednej komórce.
+Nazwy pięciu kolumn są takie same we wszystkich językach. `Date` zachowuje oryginalny zapis daty i strefę czasową z nagłówka. `From` i `To` zawierają nazwy i adresy. `Subject` zawiera zdekodowany temat, a `Message-ID` pomaga znaleźć kopie tej samej wiadomości. Brakujące wartości pozostają puste. Dwaj odbiorcy jednej wiadomości trafiają do tej samej komórki.
 
-Importuj plik jako UTF-8 z przecinkiem jako separatorem. Wybierz kolumny tekstowe, aby zachować zapis dat. Apostrof chroni tekst, który mógłby zostać odczytany jako formuła arkusza. CSV nadal może ujawniać prywatne adresy i tematy.
+Importuj plik w kodowaniu UTF-8 z przecinkiem jako separatorem. Ustaw kolumny jako tekstowe, aby zachować oryginalne daty. Początkowy apostrof chroni tekst, który mógłby zostać odczytany jako formuła. CSV nadal może ujawniać prywatne adresy i tematy.
 
-Treści wiadomości i załączniki są pomijane. Aby przeczytać cały e-mail, użyj [MBOX Viewer](../mbox-viewer/). Dla osobnych plików EML, EMLX lub MSG użyj [Email to CSV Converter](../email-to-csv-converter/).
+Eksport pomija treść i załączniki. Pełne wiadomości przeczytasz w [przeglądarce MBOX](../mbox-viewer/). Do pojedynczych plików EML, EMLX lub MSG użyj [konwertera e-maili na CSV](../email-to-csv-converter/).

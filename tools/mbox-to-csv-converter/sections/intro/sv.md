@@ -1,15 +1,15 @@
-## Exportera en brevlåda till ett kalkylark
+## Exportera en brevlåda till ett kalkylblad
 
-Välj en MBOX-fil för ett sökbart index över din e-post. Förhandsvisningen visar upp till tio meddelanden. Ladda ner CSV-filen för att filtrera hela brevlådan efter avsändare eller hitta svar med ett visst ämne. Varje meddelande får en egen rad i filordning, även inom samma konversation.
+Välj en MBOX-fil för att skapa ett sökbart register över din e-post. Förhandsgranskningen visar upp till tio meddelanden. Hämta CSV-filen för att filtrera hela brevlådan efter avsändare eller hitta svar med ett visst ämne. Varje meddelande får en egen rad i filens ordning, även inom samma konversation.
 
-- **Gmail:** Packa upp Google Takeout-arkivet och välj en `.mbox`-fil i mappen Mail.
-- **Thunderbird:** För en MBOX-mapp, välj filen som exempelvis heter `Inbox`. Motsvarande `Inbox.msf` är bara ett index.
-- **Apple Mail:** Öppna den exporterade `.mbox`-mappen och välj filen `mbox`.
+- **Gmail** Packa upp arkivet från Google Takeout och välj en `.mbox`-fil i mappen Mail.
+- **Thunderbird** För en MBOX-mapp väljer du filen som exempelvis heter `Inbox`. Den tillhörande filen `Inbox.msf` är bara ett index.
+- **Apple Mail** Öppna den exporterade `.mbox`-mappen och välj filen som heter `mbox`.
 
-## Vad CSV-filen innehåller
+## Vad innehåller CSV-filen?
 
-De fem kolumnnamnen är desamma på alla språk. `Date` behåller huvudtexten och dess tidszon. `From` och `To` innehåller namn och adresser. `Subject` innehåller avkodat ämne och `Message-ID` kan identifiera kopior. Saknade värden är tomma. Två mottagare hamnar exempelvis i samma cell.
+De fem kolumnnamnen är desamma på alla språk. `Date` behåller datumtext och tidszon från meddelandehuvudet. `From` och `To` innehåller namn och adresser. `Subject` innehåller det avkodade ämnet och `Message-ID` hjälper dig att hitta kopior av samma meddelande. Saknade värden lämnas tomma. Två mottagare visas i samma cell.
 
-Importera filen som UTF-8 med komma som avgränsare. Välj textkolumner för att bevara datumen som de skrevs. En apostrof skyddar text som kan tolkas som en kalkylbladsformel. CSV-filen kan fortfarande avslöja privata adresser och ämnen.
+Importera filen som UTF-8 med kommatecken som avgränsare. Välj textformat för att behålla datumens skrivsätt. En inledande apostrof skyddar text som kan tolkas som en formel. CSV-filen kan fortfarande röja privata adresser och ämnen.
 
-Meddelandetext och bilagor utelämnas. Använd [MBOX Viewer](../mbox-viewer/) för att läsa hela mejlet. För separata EML-, EMLX- eller MSG-filer, använd [Email to CSV Converter](../email-to-csv-converter/).
+Meddelandetext och bilagor utelämnas. Läs hela meddelandet i [MBOX-visaren](../mbox-viewer/). För enskilda EML-, EMLX- eller MSG-filer använder du [konverteraren för e-post till CSV](../email-to-csv-converter/).

@@ -1,15 +1,15 @@
-## Eksporter en postboks til et regneark
+## Eksporter en postkasse til et regneark
 
-Velg én MBOX-fil for å lage en søkbar indeks over e-posten. Forhåndsvisningen viser opptil ti meldinger. Last ned CSV-filen for å filtrere hele postboksen etter avsender eller finne svar med et bestemt emne. Hver melding får en egen rad i filrekkefølge, også når flere tilhører samme samtale.
+Velg én MBOX-fil for å lage en søkbar oversikt over e-posten. Forhåndsvisningen viser opptil ti meldinger. Last ned CSV-filen for å filtrere hele postkassen etter avsender eller finne svar med et bestemt emne. Hver melding får en egen rad i filens rekkefølge, også i samme samtale.
 
-- **Gmail:** Pakk ut Google Takeout-arkivet og velg en `.mbox`-fil i Mail-mappen.
-- **Thunderbird:** For en MBOX-mappe velger du filen med for eksempel navnet `Inbox`. Den tilhørende `Inbox.msf` er bare en indeks.
-- **Apple Mail:** Åpne den eksporterte `.mbox`-mappen og velg filen `mbox`.
+- **Gmail** Pakk ut arkivet fra Google Takeout og velg en `.mbox`-fil i mappen Mail.
+- **Thunderbird** For en MBOX-mappe velger du filen som for eksempel heter `Inbox`. Den tilhørende filen `Inbox.msf` er bare en indeks.
+- **Apple Mail** Åpne den eksporterte `.mbox`-mappen og velg filen som heter `mbox`.
 
-## Hva CSV-filen inneholder
+## Hva inneholder CSV-filen?
 
-De fem kolonnenavnene er like på alle språk. `Date` beholder hodeteksten og tidssonen. `From` og `To` inneholder navn og adresser. `Subject` inneholder dekodet emne, og `Message-ID` kan identifisere kopier. Manglende verdier er tomme. For eksempel står to mottakere i samme celle.
+De fem kolonnenavnene er like på alle språk. `Date` beholder datoteksten og tidssonen fra meldingshodet. `From` og `To` inneholder navn og adresser. `Subject` viser det dekodede emnet, og `Message-ID` kan hjelpe deg å finne kopier av samme e-post. Manglende verdier står tomme. To mottakere av samme melding står i én celle.
 
-Importer filen som UTF-8 med komma som skilletegn. Velg tekstkolonner for å bevare datoene som skrevet. En apostrof beskytter tekst som kan tolkes som en regnearkformel. CSV-filen kan fortsatt avsløre private adresser og emner.
+Importer filen som UTF-8 med komma som skilletegn. Velg tekstformat for å bevare datoene slik de er skrevet. En apostrof foran beskytter tekst som kan tolkes som en formel. CSV-filen kan fortsatt røpe private adresser og emner.
 
-Meldingstekst og vedlegg er utelatt. Bruk [MBOX Viewer](../mbox-viewer/) for å lese hele e-posten. For separate EML-, EMLX- eller MSG-filer, bruk [Email to CSV Converter](../email-to-csv-converter/).
+Meldingstekst og vedlegg tas ikke med. Les hele meldingen i [MBOX-visningen](../mbox-viewer/). For enkeltfiler i EML-, EMLX- eller MSG-format bruker du [e-post til CSV](../email-to-csv-converter/).
