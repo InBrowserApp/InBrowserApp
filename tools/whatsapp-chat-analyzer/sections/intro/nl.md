@@ -2,7 +2,7 @@
 
 Open in WhatsApp een individueel gesprek of groepsgesprek en kies **Chat exporteren** in de chatinformatie of het menu Meer. Kies **Zonder media** voor een klein bestand. Open de geëxporteerde TXT of ZIP hier. De chattekst mag maximaal 16 MiB zijn. Een QR-code of accountverbinding is niet nodig.
 
-De analyse gebeurt in je browser. Berichtteksten staan niet in de resultaten, maar namen of telefoonnummers van afzenders kunnen verschijnen. Controleer ze voordat je een screenshot deelt.
+De analyse gebeurt lokaal in je browser. Afzenderlabels kunnen namen of telefoonnummers tonen. Een melding of geplakte regel die op een berichtkop lijkt, kan als afzender worden gelezen. Controleer alle zichtbare tekst voordat je een screenshot deelt.
 
 ## Wat telt als bericht?
 

@@ -2,7 +2,7 @@
 
 Åpne en privat chat eller gruppechat i WhatsApp og velg **Eksporter chat** fra chatinformasjonen eller Mer-menyen. Velg **Uten medier** for en liten fil. Åpne eksportert TXT eller ZIP her. Chatteksten kan være opptil 16 MiB. Ingen QR-kode eller kontotilkobling trengs.
 
-Analysen skjer i nettleseren. Meldingstekst vises ikke i resultatene, men avsendernavn eller telefonnumre kan vises. Kontroller dem før du deler et skjermbilde.
+Analysen skjer lokalt i nettleseren. Avsenderetiketter kan vise navn eller telefonnumre. Et varsel eller en innlimt linje som ligner et meldingshode, kan leses som en avsender. Kontroller all synlig tekst før du deler et skjermbilde.
 
 ## Hva teller som en melding?
 

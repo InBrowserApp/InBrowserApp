@@ -2,7 +2,7 @@
 
 No WhatsApp, abra uma conversa individual ou em grupo e escolha **Exportar conversa** nas informações da conversa ou no menu Mais. Escolha **Sem mídia** para reduzir o arquivo. Abra aqui o TXT ou ZIP exportado. O texto pode ter até 16 MiB. Não é necessário código QR nem conexão à conta.
 
-A análise ocorre no navegador. O conteúdo das mensagens não aparece nos resultados, mas nomes ou números de telefone podem aparecer. Confira-os antes de compartilhar uma captura de tela.
+A análise ocorre localmente no navegador. As etiquetas de remetente podem mostrar nomes ou números de telefone. Um aviso ou uma linha colada que se pareça com o cabeçalho de uma mensagem pode ser interpretado como remetente. Confira todo o texto visível antes de compartilhar uma captura de tela.
 
 ## O que conta como mensagem?
 

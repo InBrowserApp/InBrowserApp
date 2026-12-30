@@ -2,7 +2,7 @@
 
 Dalam WhatsApp, buka sembang peribadi atau kumpulan dan pilih Eksport sembang daripada maklumat sembang atau menu Lagi. Pilih Tanpa media untuk mengecilkan fail. Buka fail TXT atau ZIP yang dieksport di sini. Teks sembang boleh mencapai 16 MiB. Kod QR atau sambungan akaun tidak diperlukan.
 
-Analisis dijalankan dalam pelayar anda. Kandungan mesej tidak dipaparkan dalam hasil, tetapi nama atau nombor telefon pengirim mungkin muncul. Semaknya sebelum berkongsi tangkapan skrin.
+Analisis dijalankan secara setempat dalam pelayar anda. Label pengirim mungkin memaparkan nama atau nombor telefon. Notis atau baris yang ditampal dan menyerupai pengepala mesej juga boleh dibaca sebagai pengirim. Semak semua teks yang kelihatan sebelum berkongsi tangkapan skrin.
 
 ## Apakah yang dikira sebagai mesej?
 

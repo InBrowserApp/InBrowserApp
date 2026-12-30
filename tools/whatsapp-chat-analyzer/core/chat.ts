@@ -24,7 +24,9 @@ export type Result =
     }
 
 function increment(map: Map<string, number>, key: string) {
-  map.set(key, (map.get(key) ?? 0) + 1)
+  const count = (map.get(key) ?? 0) + 1
+  map.set(key, count)
+  return count
 }
 
 export async function analyze({ file, order }: Request): Promise<Result> {
@@ -40,14 +42,14 @@ export async function analyze({ file, order }: Request): Promise<Result> {
   let total = 0
   let peak: Entry = ["", 0]
   for (const msg of chat.messages) {
-    if (!msg.sender) continue
+    const sender = msg.sender?.replace(/\p{Bidi_Control}/gu, "").trim()
+    if (!sender) continue
     total++
     const date = dateOf(msg, chat.dateOrder)
-    increment(senders, msg.sender)
-    increment(days, date)
+    increment(senders, sender)
+    const count = increment(days, date)
     increment(months, date.slice(0, 7))
     increment(hours, msg.time.slice(0, 2))
-    const count = days.get(date)!
     if (count > peak[1] || (count === peak[1] && date < peak[0]))
       peak = [date, count]
   }

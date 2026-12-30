@@ -211430,12 +211430,12 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       "zh-CN": {
         name: "WhatsApp 聊天记录分析器",
         description:
-          "在本地分析 WhatsApp TXT 或 ZIP 导出文件。按发送者、月份和小时比较消息数量，查看活跃天数和最繁忙日期，无需上传聊天记录。",
+          "在本地分析 WhatsApp TXT 或 ZIP 导出文件。按发送者、月份和小时比较消息数量，查看活跃天数和消息最多的日期，无需上传聊天记录。",
       },
       "zh-TW": {
         name: "WhatsApp 對話記錄分析器",
         description:
-          "在本機分析 WhatsApp TXT 或 ZIP 匯出檔。依傳送者、月份和小時比較訊息數，查看活躍天數及最繁忙日期，無須上傳對話。",
+          "在本機分析 WhatsApp TXT 或 ZIP 匯出檔。依傳送者、月份和小時比較訊息數，查看活躍天數及訊息最多的日期，無須上傳對話。",
       },
     },
   },

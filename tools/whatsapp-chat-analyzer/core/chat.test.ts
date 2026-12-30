@@ -52,3 +52,12 @@ test("handles notice-only and invalid exports", async () => {
     await run(new File([new Uint8Array(16 * 1024 * 1024 + 1)], "large.txt"))
   ).toEqual({ error: "large" })
 })
+
+test("groups names with directional marks and ignores empty sender labels", async () => {
+  const result = await run(
+    file(
+      "[14/05/2026, 09:00] Alex: hello\n[14/05/2026, 09:01] Alex\u200e: again\n[14/05/2026, 09:02] \u200e : joined"
+    )
+  )
+  expect(result).toMatchObject({ total: 2, notices: 1, senders: [["Alex", 2]] })
+})

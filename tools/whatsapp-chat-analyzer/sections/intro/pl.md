@@ -2,7 +2,7 @@
 
 W WhatsAppie otwórz czat indywidualny lub grupowy i wybierz **Eksportuj czat** w informacjach o czacie lub menu Więcej. Wybierz **Bez multimediów**, aby plik był mały. Otwórz tutaj eksport TXT lub ZIP. Tekst czatu może mieć do 16 MiB. Kod QR ani połączenie z kontem nie są potrzebne.
 
-Analiza odbywa się w przeglądarce. Treści wiadomości nie pojawiają się w wynikach, ale mogą pojawić się nazwy nadawców lub numery telefonów. Sprawdź je przed udostępnieniem zrzutu ekranu.
+Analiza odbywa się lokalnie w przeglądarce. Etykiety nadawców mogą zawierać nazwy lub numery telefonów. Powiadomienie lub wklejony wiersz przypominający nagłówek wiadomości może zostać odczytany jako nadawca. Przed udostępnieniem zrzutu sprawdź cały widoczny tekst.
 
 ## Co liczy się jako wiadomość?
 

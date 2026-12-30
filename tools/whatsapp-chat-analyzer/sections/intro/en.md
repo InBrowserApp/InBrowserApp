@@ -2,7 +2,7 @@
 
 In WhatsApp, open a personal or group chat and choose **Export chat** from the chat information or the More menu. Choose **Without media** to keep the file small. Open the exported TXT or ZIP here. The chat text can be up to 16 MiB. No QR code or account connection is needed.
 
-The analysis runs in your browser. Message bodies stay out of the results, but sender names or phone numbers may appear. Check them before sharing a screenshot.
+Analysis runs in your browser. Sender labels may show names or phone numbers. A notice or pasted line that looks like a message header can also appear as a sender. Check all visible text before sharing a screenshot.
 
 ## What counts as a message?
 

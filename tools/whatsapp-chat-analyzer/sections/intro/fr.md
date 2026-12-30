@@ -2,7 +2,7 @@
 
 Dans WhatsApp, ouvrez une discussion individuelle ou de groupe et choisissez **Exporter discussion** dans les informations de la discussion ou le menu Plus. Choisissez **Sans médias** pour limiter la taille. Ouvrez ici le TXT ou ZIP exporté. Le texte peut atteindre 16 MiB. Aucun code QR ni connexion à un compte n’est nécessaire.
 
-L’analyse s’exécute dans votre navigateur. Le contenu des messages ne figure pas dans les résultats, mais des noms ou numéros de téléphone peuvent apparaître. Vérifiez-les avant de partager une capture.
+L’analyse s’exécute localement dans votre navigateur. Les étiquettes d’expéditeur peuvent afficher des noms ou des numéros de téléphone. Une notification ou une ligne collée ressemblant à un en-tête de message peut être interprétée comme un expéditeur. Vérifiez tout le texte visible avant de partager une capture.
 
 ## Qu’est-ce qui compte comme message ?
 

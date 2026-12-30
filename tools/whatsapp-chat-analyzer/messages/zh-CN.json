@@ -7,7 +7,7 @@
   "clear": "清除",
   "busy": "正在读取消息…",
   "readError": "无法读取此导出文件。请尝试原始 WhatsApp TXT 文件。",
-  "noTranscript": "此 ZIP 中没有聊天文本文件。请不包含媒体重新导出聊天记录。",
+  "noTranscript": "此 ZIP 中没有聊天文本文件。请重新导出聊天记录，并选择不包含媒体文件。",
   "unrecognized": "未找到 WhatsApp 消息。请选择从 WhatsApp 导出的聊天记录。",
   "large": "聊天文本过大。请选择不超过 16 MiB 的聊天记录。",
   "total": "消息数",
@@ -16,12 +16,12 @@
   "monthFirst": "月 / 日 / 年",
   "senders": "发送者",
   "days": "活跃天数",
-  "peak": "最繁忙的一天",
-  "notices": "排除的通知",
-  "bySender": "主要发送者",
+  "peak": "消息最多的一天",
+  "notices": "已排除的通知",
+  "bySender": "发送者排名",
   "byMonth": "每月消息数",
-  "byHour": "每小时消息数",
+  "byHour": "各时段消息数",
   "onlyNotices": "未找到带发送者的消息。",
   "more": "显示更多",
-  "less": "显示更少"
+  "less": "收起"
 }

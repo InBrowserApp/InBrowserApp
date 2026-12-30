@@ -2,7 +2,7 @@
 
 WhatsApp'ta bireysel veya grup sohbetini açın ve sohbet bilgilerinden ya da Diğer menüsünden **Sohbeti dışa aktar** seçeneğini seçin. Dosyayı küçük tutmak için **Medya olmadan** seçeneğini seçin. Dışa aktarılan TXT veya ZIP dosyasını burada açın. Sohbet metni en fazla 16 MiB olabilir. QR kodu veya hesap bağlantısı gerekmez.
 
-Analiz tarayıcınızda çalışır. Mesaj içerikleri sonuçlarda yer almaz, ancak gönderen adları veya telefon numaraları görünebilir. Ekran görüntüsü paylaşmadan önce bunları kontrol edin.
+Analiz tarayıcınızda yerel olarak çalışır. Gönderen etiketlerinde adlar veya telefon numaraları görünebilir. Mesaj başlığına benzeyen bir bildirim veya yapıştırılmış satır, gönderen olarak okunabilir. Ekran görüntüsü paylaşmadan önce görünen tüm metni kontrol edin.
 
 ## Ne mesaj olarak sayılır?
 

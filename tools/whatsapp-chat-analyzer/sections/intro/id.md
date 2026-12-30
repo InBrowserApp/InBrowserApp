@@ -2,7 +2,7 @@
 
 Di WhatsApp, buka chat pribadi atau grup lalu pilih Ekspor chat dari info chat atau menu Lainnya. Pilih Tanpa media agar file lebih kecil. Buka file TXT atau ZIP hasil ekspor di sini. Ukuran teks chat dapat mencapai 16 MiB. Tidak perlu kode QR atau menghubungkan akun.
 
-Analisis berlangsung di browser Anda. Isi pesan tidak ditampilkan dalam hasil, tetapi nama atau nomor telepon pengirim mungkin muncul. Periksa sebelum membagikan tangkapan layar.
+Analisis dilakukan secara lokal di browser Anda. Label pengirim dapat menampilkan nama atau nomor telepon. Pemberitahuan atau baris yang ditempel dan menyerupai kepala pesan juga dapat dibaca sebagai pengirim. Periksa semua teks yang terlihat sebelum membagikan tangkapan layar.
 
 ## Apa yang dihitung sebagai pesan?
 

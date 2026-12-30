@@ -2,7 +2,7 @@
 
 Trong WhatsApp, mở cuộc trò chuyện cá nhân hoặc nhóm và chọn **Xuất cuộc trò chuyện** từ thông tin cuộc trò chuyện hoặc menu Khác. Chọn **Không kèm phương tiện** để giảm kích thước tệp. Mở tệp TXT hoặc ZIP đã xuất tại đây. Văn bản trò chuyện tối đa 16 MiB. Không cần mã QR hay kết nối tài khoản.
 
-Việc phân tích diễn ra trong trình duyệt. Nội dung tin nhắn không xuất hiện trong kết quả, nhưng tên hoặc số điện thoại người gửi có thể hiển thị. Hãy kiểm tra trước khi chia sẻ ảnh chụp màn hình.
+Việc phân tích diễn ra trong trình duyệt. Nhãn người gửi có thể hiển thị tên hoặc số điện thoại. Thông báo hoặc dòng được dán có dạng giống tiêu đề tin nhắn cũng có thể bị đọc thành người gửi. Hãy kiểm tra toàn bộ văn bản hiển thị trước khi chia sẻ ảnh chụp màn hình.
 
 ## Thế nào được tính là một tin nhắn?
 

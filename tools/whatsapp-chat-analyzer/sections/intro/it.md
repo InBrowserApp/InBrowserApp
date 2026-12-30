@@ -2,7 +2,7 @@
 
 In WhatsApp apri una chat individuale o di gruppo e scegli **Esporta chat** dalle informazioni della chat o dal menu Altro. Scegli **Senza media** per ridurre le dimensioni. Apri qui il TXT o ZIP esportato. Il testo può arrivare a 16 MiB. Non servono codici QR né collegamenti all’account.
 
-L’analisi avviene nel browser. Il contenuto dei messaggi non appare nei risultati, ma possono comparire nomi o numeri di telefono. Controllali prima di condividere uno screenshot.
+L’analisi avviene localmente nel browser. Le etichette dei mittenti possono mostrare nomi o numeri di telefono. Un avviso o una riga incollata simile all’intestazione di un messaggio può essere interpretata come mittente. Controlla tutto il testo visibile prima di condividere uno screenshot.
 
 ## Cosa conta come messaggio?
 

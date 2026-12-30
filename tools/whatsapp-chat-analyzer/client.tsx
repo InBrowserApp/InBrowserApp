@@ -109,22 +109,20 @@ export default function WhatsAppChatAnalyzer({
             ) : (
               <p role="status">{m.busy}</p>
             )}
-            <div className="flex flex-wrap gap-2">
-              <Button
-                className={action}
-                variant="ghost"
-                onClick={() => {
-                  cancel()
-                  setFile(undefined)
-                  setOrder(undefined)
-                  setResult(undefined)
-                  button.current?.focus()
-                }}
-              >
-                <Eraser />
-                {m.clear}
-              </Button>
-            </div>
+            <Button
+              className={action}
+              variant="ghost"
+              onClick={() => {
+                cancel()
+                setFile(undefined)
+                setOrder(undefined)
+                setResult(undefined)
+                button.current?.focus()
+              }}
+            >
+              <Eraser />
+              {m.clear}
+            </Button>
           </div>
           {data && (
             <>
@@ -215,13 +213,28 @@ function Bars({
         ))}
       </dl>
       {rows.length > 10 && (
-        <Button
-          className={action + " mt-2"}
-          variant="ghost"
-          onClick={() => setLimit(limit >= rows.length ? 10 : limit + 20)}
-        >
-          {limit >= rows.length ? m.less : m.more}
-        </Button>
+        <div className="mt-2 flex flex-wrap gap-1">
+          {limit < rows.length && (
+            <Button
+              className={action}
+              variant="ghost"
+              aria-label={m.more + " · " + title}
+              onClick={() => setLimit(limit + 20)}
+            >
+              {m.more}
+            </Button>
+          )}
+          {limit > 10 && (
+            <Button
+              className={action}
+              variant="ghost"
+              aria-label={m.less + " · " + title}
+              onClick={() => setLimit(10)}
+            >
+              {m.less}
+            </Button>
+          )}
+        </div>
       )}
     </section>
   )

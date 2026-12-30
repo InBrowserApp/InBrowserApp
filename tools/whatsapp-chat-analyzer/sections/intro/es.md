@@ -2,7 +2,7 @@
 
 En WhatsApp, abre un chat individual o de grupo y elige **Exportar chat** en la información del chat o en el menú Más. Elige **Sin archivos multimedia** para reducir el tamaño. Abre aquí el TXT o ZIP exportado. El texto puede ocupar hasta 16 MiB. No se necesita código QR ni conexión a una cuenta.
 
-El análisis se ejecuta en el navegador. El contenido de los mensajes no aparece en los resultados, pero sí pueden aparecer nombres o números de teléfono. Revísalos antes de compartir una captura.
+El análisis se ejecuta localmente en tu navegador. Las etiquetas de remitente pueden mostrar nombres o números de teléfono. Un aviso o una línea pegada que se parezca a un encabezado de mensaje puede interpretarse como remitente. Revisa todo el texto visible antes de compartir una captura.
 
 ## ¿Qué cuenta como mensaje?
 

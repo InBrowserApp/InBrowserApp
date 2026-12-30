@@ -2,7 +2,7 @@
 
 Öffne in WhatsApp einen Einzel- oder Gruppenchat und wähle **Chat exportieren** in den Chatinformationen oder im Menü Mehr. Wähle **Ohne Medien** für eine kleine Datei. Öffne den exportierten TXT- oder ZIP-Chat hier. Der Chattext darf bis 16 MiB groß sein. Ein QR-Code oder eine Kontoverbindung ist nicht nötig.
 
-Die Analyse läuft im Browser. Nachrichtentexte erscheinen nicht in den Ergebnissen, aber Absendernamen oder Telefonnummern können sichtbar sein. Prüfe sie vor dem Teilen eines Screenshots.
+Die Analyse läuft lokal im Browser. Absenderlabels können Namen oder Telefonnummern zeigen. Ein Hinweis oder eine eingefügte Zeile, die wie ein Nachrichtenkopf aussieht, kann als Absender gelesen werden. Prüfe vor dem Teilen eines Screenshots den gesamten sichtbaren Text.
 
 ## Was zählt als Nachricht?
 

@@ -26,7 +26,7 @@ test("updates ambiguous dates and removes stale statistics on replacement and cl
   })
   await screen.findByText("May 4, 2026 · 5")
   const data = Array.from(
-    { length: 11 },
+    { length: 31 },
     (_, i) => "2026-01-15, 15:00 - Person" + i + ": private"
   )
   fireEvent.change(container.querySelector("input")!, {
@@ -35,7 +35,11 @@ test("updates ambiguous dates and removes stale statistics on replacement and cl
   await screen.findByText("Person0")
   expect(screen.queryByText("Person10")).toBeNull()
   expect(container.textContent).not.toContain("private")
-  fireEvent.click(screen.getByText(m.more))
+  fireEvent.click(
+    screen.getByRole("button", { name: m.more + " · " + m.bySender })
+  )
+  expect(screen.queryByText("Person30")).toBeNull()
+  expect(screen.getByText(m.more)).toBeTruthy()
   expect(screen.getByText("Person10")).toBeTruthy()
   fireEvent.click(screen.getByText(m.less))
   expect(screen.queryByText("Person10")).toBeNull()

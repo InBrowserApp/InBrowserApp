@@ -2,7 +2,7 @@
 
 Öppna en enskild chatt eller gruppchatt i WhatsApp och välj **Exportera chatt** från chattinformationen eller menyn Mer. Välj **Utan media** för en liten fil. Öppna exporterad TXT eller ZIP här. Chatttexten får vara högst 16 MiB. Ingen QR-kod eller kontoanslutning behövs.
 
-Analysen sker i webbläsaren. Meddelandetext visas inte i resultaten, men avsändarnamn eller telefonnummer kan visas. Kontrollera dem innan du delar en skärmbild.
+Analysen sker lokalt i webbläsaren. Avsändaretiketter kan visa namn eller telefonnummer. En avisering eller inklistrad rad som liknar ett meddelandehuvud kan läsas som en avsändare. Kontrollera all synlig text innan du delar en skärmbild.
 
 ## Vad räknas som ett meddelande?
 
