@@ -31,13 +31,9 @@ export function calculate(
     const text = raw
       .replace(/[０-９Ｅｅ＋－．，]/g, (c) => c.normalize("NFKC"))
       .replaceAll("−", "-")
-    if (
-      key === editing &&
-      (/^[+-]?[.,٫．，]?$/.test(text) ||
-        /^[+-]?[\p{Nd}.,٫]+[eE][+-]?$/u.test(text))
-    )
-      return
-    const parsed = parseDecimalText(text, lang, {
+    if (key === editing && /^[+-]?[.,٫]?$/.test(text)) return
+    const partial = key === editing && /[eE][+-]?$/.test(text)
+    const parsed = parseDecimalText(partial ? text + "0" : text, lang, {
       allowGrouping: false,
       allowOutOfRange: true,
     })
@@ -45,7 +41,8 @@ export function calculate(
       errors[key] = "invalid"
       return
     }
-    const exponent = parsed.value.split(/[eE]/)[1]
+    if (partial) return
+    const exponent = parsed.value.split(/[Ee]/)[1]
     if (exponent && Math.abs(Number(exponent)) > 100) {
       errors[key] = "limit"
       return

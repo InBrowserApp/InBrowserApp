@@ -5,6 +5,7 @@ it.each([
   ["de", "5.972e24"],
   ["fr", "5,972e24"],
   ["ar", "٥٫٩٧٢e٢٤"],
+  ["hi", "५.९७२e२४"],
   ["ja", "５．９７２Ｅ＋２４"],
 ])(
   "accepts the Earth example in %s without interpreting grouping",
@@ -27,4 +28,14 @@ it("rejects grouping and out-of-bounds exponents before evaluating the power", (
     second: "limit",
     distance: "limit",
   })
+})
+
+it("keeps a partial exponent quiet only while editing a valid mantissa", () => {
+  const input = { first: "5.972e+", second: "1", distance: "1" }
+  expect(calculate(input, defaults, "de", "first")).toEqual({ errors: {} })
+  expect(calculate(input, defaults, "de").errors.first).toBe("invalid")
+  expect(
+    calculate({ ...input, first: "1,2,3e+" }, defaults, "en", "first").errors
+      .first
+  ).toBe("invalid")
 })
