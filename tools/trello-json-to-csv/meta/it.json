@@ -1,0 +1,4 @@
+{
+  "name": "Trello JSON in CSV",
+  "description": "Converti l’esportazione JSON di una bacheca Trello in CSV per Excel o Google Sheets. Ottieni una riga per scheda con liste, membri, etichette, scadenze e stato di archiviazione."
+}

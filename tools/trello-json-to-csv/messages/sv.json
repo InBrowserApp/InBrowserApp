@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Öppna Trello-JSON",
+  "changeFile": "Ersätt fil",
+  "dropHint": "Släpp JSON-exporten från en Trello-tavla här.",
+  "privacy": "Tavlan stannar i webbläsaren. Ingen Trello-inloggning behövs.",
+  "example": "Prova ett exempel",
+  "clear": "Rensa",
+  "download": "Ladda ner CSV",
+  "busy": "Konverterar kort…",
+  "error": "Välj en Trello-tavlefil i JSON med kort och listor.",
+  "large": "Tavlan är för stor eller komplex. Använd JSON på högst 32 MiB med högst 50 000 kort.",
+  "empty": "Inga läsbara kort hittades på tavlan.",
+  "total": "CSV-rader",
+  "skipped": "Utelämnade kort",
+  "preview": "De första 10 korten. CSV-filen innehåller även etiketter, beskrivningar, länkar och arkivstatus.",
+  "card": "Kort",
+  "list": "Lista",
+  "members": "Medlemmar",
+  "due": "Förfallodatum"
+}

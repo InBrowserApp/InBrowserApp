@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Buka JSON Trello",
+  "changeFile": "Gantikan fail",
+  "dropHint": "Lepaskan fail JSON yang dieksport daripada satu papan Trello di sini.",
+  "privacy": "Data papan anda kekal dalam pelayar ini. Anda tidak perlu log masuk ke Trello.",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "download": "Muat turun CSV",
+  "busy": "Menukar kad…",
+  "error": "Pilih fail JSON daripada satu papan Trello yang mengandungi kad dan senarai.",
+  "large": "Papan ini terlalu besar atau rumit. Gunakan fail JSON bersaiz maksimum 32 MiB dengan tidak lebih daripada 50,000 kad.",
+  "empty": "Tiada kad yang boleh dibaca pada papan ini.",
+  "total": "Baris CSV",
+  "skipped": "Kad yang dilangkau",
+  "preview": "Pratonton memaparkan 10 kad pertama. CSV turut mengandungi label, perihalan, pautan dan status arkib.",
+  "card": "Kad",
+  "list": "Senarai",
+  "members": "Ahli",
+  "due": "Tarikh akhir"
+}

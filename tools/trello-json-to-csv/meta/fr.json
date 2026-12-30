@@ -1,0 +1,4 @@
+{
+  "name": "Trello JSON en CSV",
+  "description": "Convertissez l’export JSON d’un tableau Trello en CSV pour Excel ou Google Sheets. Obtenez une ligne par carte avec listes, membres, étiquettes, échéances et état d’archivage."
+}

@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Abrir JSON de Trello",
+  "changeFile": "Reemplazar archivo",
+  "dropHint": "Arrastra aquí la exportación JSON de un tablero de Trello.",
+  "privacy": "Tu tablero permanece en este navegador. No necesitas iniciar sesión en Trello.",
+  "example": "Probar un ejemplo",
+  "clear": "Borrar",
+  "download": "Descargar CSV",
+  "busy": "Convirtiendo tarjetas…",
+  "error": "Elige un archivo JSON de un tablero de Trello que contenga tarjetas y listas.",
+  "large": "Este tablero es demasiado grande o complejo. Usa un JSON de hasta 32 MiB y 50.000 tarjetas.",
+  "empty": "No se encontraron tarjetas legibles en este tablero.",
+  "total": "Filas CSV",
+  "skipped": "Tarjetas omitidas",
+  "preview": "Primeras 10 tarjetas. El CSV también incluye etiquetas, descripciones, enlaces y estado de archivo.",
+  "card": "Tarjeta",
+  "list": "Lista",
+  "members": "Miembros",
+  "due": "Fecha de vencimiento"
+}

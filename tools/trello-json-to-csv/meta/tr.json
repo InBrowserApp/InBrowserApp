@@ -1,0 +1,4 @@
+{
+  "name": "Trello JSON CSV Dönüştürücü",
+  "description": "Trello panosu JSON dışa aktarımını Excel veya Google Sheets için CSV’ye dönüştürün. Liste, üye, etiket, bitiş tarihi ve arşiv durumu ile her kart için bir satır elde edin."
+}

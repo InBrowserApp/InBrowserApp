@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Apri JSON Trello",
+  "changeFile": "Sostituisci file",
+  "dropHint": "Trascina qui l’esportazione JSON di una bacheca Trello.",
+  "privacy": "La bacheca rimane in questo browser. Non serve accedere a Trello.",
+  "example": "Prova un esempio",
+  "clear": "Cancella",
+  "download": "Scarica CSV",
+  "busy": "Conversione delle schede…",
+  "error": "Scegli un file JSON di una bacheca Trello contenente schede e liste.",
+  "large": "La bacheca è troppo grande o complessa. Usa un JSON fino a 32 MiB e 50.000 schede.",
+  "empty": "Nessuna scheda leggibile trovata nella bacheca.",
+  "total": "Righe CSV",
+  "skipped": "Schede omesse",
+  "preview": "Prime 10 schede. Il CSV include anche etichette, descrizioni, link e stato di archiviazione.",
+  "card": "Scheda",
+  "list": "Lista",
+  "members": "Membri",
+  "due": "Scadenza"
+}

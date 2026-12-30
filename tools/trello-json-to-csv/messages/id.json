@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Buka JSON Trello",
+  "changeFile": "Ganti file",
+  "dropHint": "Letakkan file JSON hasil ekspor satu papan Trello di sini.",
+  "privacy": "Data papan Anda tetap di peramban ini. Anda tidak perlu masuk ke Trello.",
+  "example": "Coba contoh",
+  "clear": "Bersihkan",
+  "download": "Unduh CSV",
+  "busy": "Mengonversi kartu…",
+  "error": "Pilih file JSON dari satu papan Trello yang berisi kartu dan daftar.",
+  "large": "Papan ini terlalu besar atau rumit. Gunakan file JSON berukuran maksimal 32 MiB dengan paling banyak 50.000 kartu.",
+  "empty": "Tidak ada kartu yang dapat dibaca di papan ini.",
+  "total": "Baris CSV",
+  "skipped": "Kartu yang dilewati",
+  "preview": "Pratinjau menampilkan 10 kartu pertama. CSV juga memuat label, deskripsi, tautan, dan status arsip.",
+  "card": "Kartu",
+  "list": "Daftar",
+  "members": "Anggota",
+  "due": "Tanggal jatuh tempo"
+}

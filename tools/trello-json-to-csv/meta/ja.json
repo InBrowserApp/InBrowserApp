@@ -1,0 +1,4 @@
+{
+  "name": "Trello JSONをCSVに変換",
+  "description": "TrelloボードのJSONエクスポートをExcelやGoogleスプレッドシート用のCSVに変換。カードごとに1行で、リスト名、メンバー、ラベル、期限、アーカイブ状態を含みます。"
+}

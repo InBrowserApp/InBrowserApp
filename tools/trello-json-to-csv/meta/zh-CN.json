@@ -1,0 +1,4 @@
+{
+  "name": "Trello JSON 转 CSV",
+  "description": "将 Trello 看板 JSON 导出文件转换为适用于 Excel 或 Google 表格的 CSV。每张卡片一行，包含列表名称、成员、标签、截止日期和归档状态。"
+}

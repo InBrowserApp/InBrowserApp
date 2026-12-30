@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Trello JSON dosyasını aç",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": "Bir Trello panosunun JSON dışa aktarımını buraya bırakın.",
+  "privacy": "Panonuz bu tarayıcıda kalır. Trello’da oturum açmanız gerekmez.",
+  "example": "Örneği dene",
+  "clear": "Temizle",
+  "download": "CSV indir",
+  "busy": "Kartlar dönüştürülüyor…",
+  "error": "Kart ve listeler içeren bir Trello panosu JSON dosyası seçin.",
+  "large": "Bu pano çok büyük veya karmaşık. En fazla 32 MiB ve 50.000 kart içeren bir JSON kullanın.",
+  "empty": "Bu panoda okunabilir kart bulunamadı.",
+  "total": "CSV satırları",
+  "skipped": "Atlanan kartlar",
+  "preview": "İlk 10 kart. CSV ayrıca etiketleri, açıklamaları, bağlantıları ve arşiv durumunu içerir.",
+  "card": "Kart",
+  "list": "Liste",
+  "members": "Üyeler",
+  "due": "Bitiş tarihi"
+}

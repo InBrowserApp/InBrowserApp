@@ -1,0 +1,4 @@
+{
+  "name": "Trello JSON till CSV",
+  "description": "Konvertera en Trello-tavla i JSON till CSV med en rad per kort, listor, medlemmar och arkivstatus."
+}
