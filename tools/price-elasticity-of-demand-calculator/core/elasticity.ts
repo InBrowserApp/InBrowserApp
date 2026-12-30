@@ -21,13 +21,13 @@ export function calculate(input: Inputs, lang: string) {
     if (key === "p1" || key === "p2") {
       if (n.lte(0)) errors[key] = "positive"
     } else if (n.lt(0)) errors[key] = "negative"
-    return n
+    return errors[key] ? undefined : n
   }
   const p1 = read("p1"),
     q1 = read("q1"),
     p2 = read("p2"),
     q2 = read("q2")
-  if (!p1 || !p2 || !q1 || !q2 || Object.keys(errors).length) return { errors }
+  if (!p1 || !p2 || !q1 || !q2) return { errors }
   const dp = p2.minus(p1),
     dq = q2.minus(q1)
   if (dp.isZero()) return { errors, issue: "equal" as const }

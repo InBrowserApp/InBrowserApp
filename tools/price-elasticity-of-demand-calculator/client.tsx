@@ -40,13 +40,15 @@ export default function PriceElasticityCalculator({
     const money = key === "r1" || key === "r2" || key === "difference"
     const near =
       key === "elasticity" && classification !== "unit" && n.abs().toSD(8).eq(1)
+    const precision = money || near ? 21 : 8
     const format = new Intl.NumberFormat(lang, {
       style: percent ? "percent" : "decimal",
       signDisplay: percent || key === "difference" ? "exceptZero" : "auto",
       notation: n.e < -5 || n.e >= 15 ? "scientific" : "standard",
-      maximumSignificantDigits: money || near ? 21 : 8,
+      maximumSignificantDigits: precision,
     })
-    const approx = near && n.abs().toSD(21).eq(1)
+    const approx =
+      (money && n.sd() > precision) || (near && n.abs().toSD(precision).eq(1))
     return {
       key,
       text: (approx ? "≈ " : "") + format.format(n.toFixed() as `${number}`),
@@ -166,7 +168,16 @@ export default function PriceElasticityCalculator({
                     : "text-lg font-medium"
                 }
               >
-                <bdi dir="ltr">{text || "—"}</bdi>
+                <bdi
+                  dir="ltr"
+                  className={
+                    text.length > 16
+                      ? "text-sm tracking-tight lg:text-base"
+                      : undefined
+                  }
+                >
+                  {text || "—"}
+                </bdi>
                 {key === "elasticity" && result && (
                   <span className="block text-sm text-muted-foreground">
                     {m[classification]}
@@ -182,7 +193,6 @@ export default function PriceElasticityCalculator({
         )}
         <ToolCopyButton
           key={copy}
-          disabled={!ready}
           className={action + " justify-self-start"}
           value={copy}
           copyLabel={m.copy}
