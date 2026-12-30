@@ -119,6 +119,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "絕對濕度計算機",
+    slug: "absolute-humidity-calculator",
+  },
+  {
+    category: "science",
     name: "ABV 計算機",
     slug: "abv-calculator",
   },

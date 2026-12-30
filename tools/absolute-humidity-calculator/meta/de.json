@@ -1,0 +1,4 @@
+{
+  "name": "Absolute Luftfeuchtigkeit berechnen",
+  "description": "Berechne aus Temperatur und relativer Luftfeuchtigkeit, wie viel Gramm Wasserdampf ein Kubikmeter Luft enthält und wie viel Wasser bis zur gewünschten Raumluftfeuchte zu- oder abgeführt werden muss."
+}

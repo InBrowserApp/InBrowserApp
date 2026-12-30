@@ -119,6 +119,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "용적 절대습도 계산기",
+    slug: "absolute-humidity-calculator",
+  },
+  {
+    category: "science",
     name: "ABV 계산기",
     slug: "abv-calculator",
   },

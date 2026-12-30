@@ -119,6 +119,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Kalkulator Kelembapan Absolut",
+    slug: "absolute-humidity-calculator",
+  },
+  {
+    category: "science",
     name: "Kalkulator ABV",
     slug: "abv-calculator",
   },

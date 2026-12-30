@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de umidade absoluta",
+  "description": "Converta temperatura e umidade relativa em gramas de vapor de água por metro cúbico. Estime a umidade do ar de um cômodo e a variação necessária para uma meta."
+}

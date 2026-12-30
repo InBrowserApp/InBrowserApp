@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna absolut luftfuktighet",
+  "description": "Beräkna mängden vattenånga i gram per kubikmeter luft utifrån temperatur och relativ luftfuktighet. Uppskatta hur mycket fukt du behöver tillföra eller ta bort för att nå önskad luftfuktighet i rummet."
+}

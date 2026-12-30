@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator wilgotności bezwzględnej powietrza",
+  "description": "Oblicz, ile gramów pary wodnej zawiera metr sześcienny powietrza przy danej temperaturze i wilgotności względnej. Oszacuj, ile wody dodać lub usunąć, aby uzyskać żądaną wilgotność w pomieszczeniu."
+}

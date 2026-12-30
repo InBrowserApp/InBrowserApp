@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore di umidità assoluta",
+  "description": "Converti temperatura e umidità relativa in grammi di vapore acqueo per metro cubo. Stima l’umidità dell’aria di una stanza e la variazione per raggiungere un obiettivo."
+}

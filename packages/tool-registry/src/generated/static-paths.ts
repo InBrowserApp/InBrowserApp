@@ -2118,6 +2118,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "absolute-humidity-calculator",
+    language: "ar",
+  },
+  {
+    slug: "absolute-humidity-calculator",
+    language: "de",
+  },
+  {
+    slug: "absolute-humidity-calculator",
+    language: "en",
+  },
+  {
+    slug: "absolute-humidity-calculator",
+    language: "es",
+  },
+  {
+    slug: "absolute-humidity-calculator",
+    language: "fr",
+  },
+  {
+    slug: "absolute-humidity-calculator",
+    language: "he",
+  },
+  {
+    slug: "absolute-humidity-calculator",
+    language: "hi",
+  },
+  {
+    slug: "absolute-humidity-calculator",
+    language: "id",
+  },
+  {
+    slug: "absolute-humidity-calculator",
+    language: "it",
+  },
+  {
+    slug: "absolute-humidity-calculator",
+    language: "ja",
+  },
+  {
+    slug: "absolute-humidity-calculator",
+    language: "ko",
+  },
+  {
+    slug: "absolute-humidity-calculator",
+    language: "ms",
+  },
+  {
+    slug: "absolute-humidity-calculator",
+    language: "nl",
+  },
+  {
+    slug: "absolute-humidity-calculator",
+    language: "no",
+  },
+  {
+    slug: "absolute-humidity-calculator",
+    language: "pl",
+  },
+  {
+    slug: "absolute-humidity-calculator",
+    language: "pt",
+  },
+  {
+    slug: "absolute-humidity-calculator",
+    language: "ru",
+  },
+  {
+    slug: "absolute-humidity-calculator",
+    language: "sv",
+  },
+  {
+    slug: "absolute-humidity-calculator",
+    language: "th",
+  },
+  {
+    slug: "absolute-humidity-calculator",
+    language: "tr",
+  },
+  {
+    slug: "absolute-humidity-calculator",
+    language: "vi",
+  },
+  {
+    slug: "absolute-humidity-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "absolute-humidity-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "abv-calculator",
     language: "ar",
   },

@@ -119,6 +119,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Calculateur d’humidité absolue",
+    slug: "absolute-humidity-calculator",
+  },
+  {
+    category: "science",
     name: "Calculateur de taux d’alcool (ABV)",
     slug: "abv-calculator",
   },

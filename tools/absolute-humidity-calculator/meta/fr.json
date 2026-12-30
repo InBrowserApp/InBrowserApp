@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur d’humidité absolue",
+  "description": "Convertissez température et humidité relative en grammes de vapeur d’eau par mètre cube. Estimez l’humidité de l’air d’une pièce et la variation nécessaire pour une cible."
+}

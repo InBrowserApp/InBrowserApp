@@ -119,6 +119,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Absolute Luftfeuchtigkeit berechnen",
+    slug: "absolute-humidity-calculator",
+  },
+  {
+    category: "science",
     name: "Alkoholgehalt berechnen (ABV)",
     slug: "abv-calculator",
   },
