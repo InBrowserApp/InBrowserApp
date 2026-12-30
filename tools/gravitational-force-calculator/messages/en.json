@@ -1,0 +1,18 @@
+{
+  "first": "Mass of body 1",
+  "second": "Mass of body 2",
+  "distance": "Center-to-center distance",
+  "unit": "Unit for {field}",
+  "force": "Gravitational force",
+  "a1": "Acceleration of body 1",
+  "a2": "Acceleration of body 2",
+  "hint": "For scientific notation, enter 5.972e24 for Earth’s mass in kg.",
+  "model": "The forces are equal and opposite. Each body accelerates toward the other.",
+  "invalid": "Enter a positive number without thousands separators.",
+  "limit": "Use at most 48 characters and an exponent from −100 to 100.",
+  "example": "Load example",
+  "clear": "Clear all",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}
