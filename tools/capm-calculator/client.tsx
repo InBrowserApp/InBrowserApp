@@ -187,7 +187,16 @@ export default function CapmCalculator({
                     : "text-lg font-medium"
                 }
               >
-                <bdi dir="ltr">{text}</bdi>
+                <bdi
+                  dir="ltr"
+                  className={
+                    text.length > 16
+                      ? "block text-base tracking-tight break-all"
+                      : undefined
+                  }
+                >
+                  {text}
+                </bdi>
               </dd>
             </div>
           ))}

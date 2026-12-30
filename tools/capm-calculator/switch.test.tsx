@@ -1,7 +1,6 @@
 import { cleanup, fireEvent, render, screen } from "@testing-library/react"
 import { afterEach, expect, it } from "vitest"
 import Client from "./client"
-import { calculate, blank } from "./core/capm"
 import m from "./messages/en.json"
 
 afterEach(cleanup)
@@ -13,8 +12,11 @@ it("converts current rates both ways, even before beta is entered", () => {
     fireEvent.change(fields()[i]!, { target: { value } })
   const select = (name: string) =>
     fireEvent.click(screen.getByRole("radio", { name }))
-  change(0, "4 %")
   change(2, "11,5%")
+  select(m.premium)
+  change(0, "4 %")
+  select(m.market)
+  expect(fields()[2]!.value).toBe("11,5%")
   select(m.premium)
   expect(fields()[2]!.value).toBe("7,5")
   change(1, "1,2")
@@ -43,15 +45,6 @@ it("converts current rates both ways, even before beta is entered", () => {
   expect(fields()[2]!.value).toBe("9999999999999999")
 })
 
-it("accepts a single percent sign only for rates", () => {
-  const input = { ...blank, riskFree: "%4", beta: "1.2", market: "９％" }
-  expect(calculate(input, "market", "en").result?.cost.toFixed()).toBe("10")
-  expect(
-    calculate({ ...input, riskFree: "%4%", beta: "120%" }, "market", "en")
-      .errors
-  ).toEqual(["riskFree", "beta"])
-})
-
 it("clears stale results while typing and distinguishes a partial sign from an invalid rate", () => {
   render(<Client lang="he" messages={m} />)
   const click = (name: string) =>
@@ -76,6 +69,9 @@ it("clears stale results while typing and distinguishes a partial sign from an i
   click(m.clear)
   expect(document.activeElement).toBe(risk)
   expect(beta!.value).toBe("")
+  fireEvent.click(screen.getByRole("radio", { name: m.premium }))
+  click(m.example)
+  expect(screen.getAllByRole("definition")[0]!.textContent).toBe("10%")
 })
 
 it("keeps a missing risk-free rate from restoring a stale market return", () => {

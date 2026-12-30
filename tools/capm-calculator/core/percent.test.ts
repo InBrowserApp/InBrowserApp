@@ -1,5 +1,5 @@
 import { expect, test } from "vitest"
-import { calculate } from "./capm"
+import { calculate, blank } from "./capm"
 
 test("reads the signed percent prefix used in Turkish CAPM results", () => {
   const input = { riskFree: "-%2,5", market: "%4", beta: "1,2", premium: "" }
@@ -11,4 +11,13 @@ test("reads the signed percent prefix used in Turkish CAPM results", () => {
   expect(
     calculate({ ...input, market: "-%4%" }, "market", "tr").errors
   ).toContain("market")
+})
+
+test("accepts a single percent sign only for rates", () => {
+  const input = { ...blank, riskFree: "%4", beta: "1.2", market: "９％" }
+  expect(calculate(input, "market", "en").result?.cost.toFixed()).toBe("10")
+  expect(
+    calculate({ ...input, riskFree: "%4%", beta: "120%" }, "market", "en")
+      .errors
+  ).toEqual(["riskFree", "beta"])
 })
