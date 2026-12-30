@@ -6,7 +6,7 @@
   "gravity": "Fallbeschleunigung",
   "unit": "Einheit für {field}",
   "hint": "Für einen Anstieg eine positive, für ein Absinken eine negative Höhenänderung eingeben.",
-  "invalid": "Eine Dezimalzahl ohne Tausendertrennzeichen eingeben.",
+  "invalid": "Eine Dezimalzahl ohne Tausendertrennzeichen eingeben. Maximal 24 Zeichen.",
   "positive": "Masse und Fallbeschleunigung müssen größer als null sein.",
   "impossible": "Bei positiver Masse müssen Energie- und Höhenänderung dasselbe Vorzeichen haben und beide ungleich null sein.",
   "indeterminate": "Ohne Höhen- oder Energieänderung lässt sich die Masse nicht bestimmen.",

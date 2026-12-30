@@ -6,7 +6,7 @@
   "gravity": "Gia tốc trọng trường",
   "unit": "Đơn vị của {field}",
   "hint": "Dùng độ thay đổi độ cao dương khi đi lên và âm khi đi xuống.",
-  "invalid": "Nhập số thập phân không có dấu phân cách hàng nghìn.",
+  "invalid": "Nhập số thập phân không có dấu phân cách hàng nghìn. Tối đa 24 ký tự.",
   "positive": "Khối lượng và gia tốc trọng trường phải lớn hơn không.",
   "impossible": "Với khối lượng dương, độ biến thiên năng lượng và độ cao phải cùng dấu và đều khác không.",
   "indeterminate": "Không thể xác định khối lượng khi độ cao và năng lượng đều không đổi.",

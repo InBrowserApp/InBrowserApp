@@ -9,7 +9,7 @@
   "example": "Load example",
   "empty": "Fill in the known values to see the result.",
   "clear": "Reset",
-  "invalid": "Enter a decimal number without thousands separators.",
+  "invalid": "Enter a decimal number without thousands separators. Use up to 24 characters.",
   "positive": "Enter a number greater than zero.",
   "indeterminate": "Zero height change and zero energy change do not determine mass.",
   "impossible": "To find a positive mass, both changes must be nonzero and have the same sign.",

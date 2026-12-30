@@ -6,7 +6,7 @@
   "gravity": "Yer çekimi ivmesi",
   "unit": "{field} için birim",
   "hint": "Yükselme için pozitif, alçalma için negatif yükseklik değişimi kullanın.",
-  "invalid": "Binlik ayırıcı kullanmadan ondalık bir sayı girin.",
+  "invalid": "Binlik ayırıcı kullanmadan ondalık bir sayı girin. En fazla 24 karakter girin.",
   "positive": "Kütle ve yer çekimi ivmesi sıfırdan büyük olmalıdır.",
   "impossible": "Pozitif kütle için enerji ve yükseklik değişimleri aynı işaretli ve sıfırdan farklı olmalıdır.",
   "indeterminate": "Yükseklik ve enerji değişimi yoksa kütle belirlenemez.",

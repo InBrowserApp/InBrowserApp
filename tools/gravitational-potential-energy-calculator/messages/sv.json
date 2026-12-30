@@ -6,7 +6,7 @@
   "gravity": "Tyngdacceleration",
   "unit": "Enhet för {field}",
   "hint": "Ange en positiv höjdändring vid lyft och en negativ vid sänkning.",
-  "invalid": "Ange ett decimaltal utan tusentalsavgränsare.",
+  "invalid": "Ange ett decimaltal utan tusentalsavgränsare. Högst 24 tecken.",
   "positive": "Massa och tyngdacceleration måste vara större än noll.",
   "impossible": "För en positiv massa måste energi- och höjdändringen ha samma tecken och båda vara skilda från noll.",
   "indeterminate": "Utan ändring i höjd eller energi kan massan inte bestämmas.",

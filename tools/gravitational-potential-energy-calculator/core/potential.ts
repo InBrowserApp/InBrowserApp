@@ -34,10 +34,11 @@ export function calculate(
   const errors: Partial<Record<Field, "invalid" | "positive">> = {}
   const known: Partial<Record<Field, Decimal>> = {}
   for (const key of [...fields, "gravity"] as const) {
-    if (key === target || !values[key].trim()) continue
-    const text = values[key].length <= 24 && readCell(values[key], lang)
+    const raw = values[key].trim()
+    if (key === target || !raw) continue
+    const text = raw.length <= 24 && readCell(raw, lang)
     if (!text) {
-      if (key !== editing || !/^[+−-]?[.,٫]?$/.test(values[key]))
+      if (key !== editing || !/^[+−-]?[.,٫]?$/.test(raw))
         errors[key] = "invalid"
       continue
     }

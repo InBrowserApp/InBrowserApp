@@ -6,7 +6,7 @@
   "gravity": "Gravedad",
   "unit": "Unidad de {field}",
   "hint": "Usa un cambio de altura positivo para una subida y negativo para una bajada.",
-  "invalid": "Introduce un número decimal sin separadores de miles.",
+  "invalid": "Introduce un número decimal sin separadores de miles. Máximo 24 caracteres.",
   "positive": "La masa y la gravedad deben ser mayores que cero.",
   "impossible": "Para una masa positiva, los cambios de energía y altura deben tener el mismo signo y ser distintos de cero.",
   "indeterminate": "Sin cambio de altura ni de energía no se puede determinar la masa.",

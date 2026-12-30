@@ -117,6 +117,7 @@ export default function GravitationalPotentialEnergyCalculator({
                         mass: "2",
                         height: "5",
                         energy: number.format(98.0665),
+                        [target]: "",
                       }
                     : blank
                 )

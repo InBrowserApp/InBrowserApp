@@ -6,7 +6,7 @@
   "gravity": "Valversnelling",
   "unit": "Eenheid voor {field}",
   "hint": "Gebruik een positieve hoogteverandering bij stijgen en een negatieve bij dalen.",
-  "invalid": "Vul een decimaal getal zonder duizendtalscheiding in.",
+  "invalid": "Vul een decimaal getal zonder duizendtalscheiding in. Maximaal 24 tekens.",
   "positive": "Massa en valversnelling moeten groter zijn dan nul.",
   "impossible": "Bij een positieve massa moeten de energie- en hoogteverandering hetzelfde teken hebben en beide ongelijk zijn aan nul.",
   "indeterminate": "Zonder hoogte- of energieverandering kan de massa niet worden bepaald.",

@@ -6,7 +6,7 @@
   "gravity": "Percepatan gravitasi",
   "unit": "Satuan {field}",
   "hint": "Gunakan perubahan ketinggian positif untuk naik dan negatif untuk turun.",
-  "invalid": "Masukkan angka desimal tanpa pemisah ribuan.",
+  "invalid": "Masukkan angka desimal tanpa pemisah ribuan. Maksimal 24 karakter.",
   "positive": "Massa dan percepatan gravitasi harus lebih besar dari nol.",
   "impossible": "Untuk massa positif, perubahan energi dan ketinggian harus bertanda sama dan keduanya bukan nol.",
   "indeterminate": "Massa tidak dapat ditentukan jika ketinggian dan energi tidak berubah.",
