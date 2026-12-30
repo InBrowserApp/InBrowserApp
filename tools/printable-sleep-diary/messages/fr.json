@@ -1,0 +1,23 @@
+{
+  "start": "Date du premier matin",
+  "blank": "Laisser les dates en blanc",
+  "paper": "Format du papier",
+  "letter": "US Letter",
+  "print": "Imprimer ou enregistrer en PDF",
+  "invalid": "Choisissez une date permettant d’afficher sept matins consécutifs.",
+  "title": "Agenda du sommeil sur une semaine",
+  "hint": "Chaque matin, remplissez une colonne à la date de votre réveil.",
+  "date": "Date du réveil",
+  "bed": "Heure du coucher",
+  "attempt": "Heure où j’ai essayé de dormir",
+  "latency": "Délai d’endormissement (min)",
+  "count": "Nombre de réveils nocturnes",
+  "awake": "Éveil nocturne total (min)",
+  "wake": "Dernier réveil",
+  "rise": "Heure du lever",
+  "duration": "Sommeil total (h, min)",
+  "quality": "Qualité du sommeil",
+  "rest": "Sensation de repos",
+  "nap": "Siestes de la veille (heure, durée)",
+  "notes": "Notes sur la caféine, le sport ou autre"
+}

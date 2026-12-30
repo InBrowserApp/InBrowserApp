@@ -5918,6 +5918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-reading-log",
   },
   {
+    category: "document",
+    name: "יומן שינה להדפסה",
+    slug: "printable-sleep-diary",
+  },
+  {
     category: "pdf",
     name: "סרט מדידה להדפסה",
     slug: "printable-tape-measure",

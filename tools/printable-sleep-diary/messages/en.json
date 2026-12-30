@@ -1,0 +1,23 @@
+{
+  "start": "First wake-up date",
+  "blank": "Leave dates blank",
+  "paper": "Paper size",
+  "letter": "US Letter",
+  "print": "Print or save PDF",
+  "invalid": "Choose a wake-up date that allows seven consecutive days.",
+  "title": "Sleep diary",
+  "hint": "Use the morning you woke up as the date for each night.",
+  "date": "Wake-up date",
+  "bed": "Got into bed",
+  "attempt": "Tried to sleep",
+  "latency": "Time to fall asleep (min)",
+  "count": "Number of awakenings",
+  "awake": "Time awake during the night (min)",
+  "wake": "Final wake-up",
+  "rise": "Got out of bed",
+  "duration": "Total sleep (h, min)",
+  "quality": "Sleep quality",
+  "rest": "How rested I felt",
+  "nap": "Previous day’s naps (time, length)",
+  "notes": "Notes about caffeine, exercise or other factors"
+}

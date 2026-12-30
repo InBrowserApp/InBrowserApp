@@ -1,0 +1,23 @@
+{
+  "start": "Data pierwszego poranka",
+  "blank": "Pozostaw daty puste",
+  "paper": "Format papieru",
+  "letter": "US Letter",
+  "print": "Drukuj lub zapisz jako PDF",
+  "invalid": "Wybierz datę pozwalającą uwzględnić siedem kolejnych poranków.",
+  "title": "Tygodniowy dzienniczek snu",
+  "hint": "Codziennie rano wypełnij jedną kolumnę z datą pobudki.",
+  "date": "Data pobudki",
+  "bed": "Położenie się do łóżka",
+  "attempt": "Początek próby zaśnięcia",
+  "latency": "Czas zasypiania (min)",
+  "count": "Liczba wybudzeń",
+  "awake": "Czuwanie w nocy (min)",
+  "wake": "Ostatnia pobudka",
+  "rise": "Wstanie z łóżka",
+  "duration": "Łączny sen (godz., min)",
+  "quality": "Jakość snu",
+  "rest": "Poczucie wypoczęcia",
+  "nap": "Drzemki poprzedniego dnia (godzina, czas trwania)",
+  "notes": "Uwagi o kofeinie, ruchu i innych czynnikach"
+}

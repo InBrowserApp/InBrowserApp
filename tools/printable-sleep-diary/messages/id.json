@@ -1,0 +1,23 @@
+{
+  "start": "Tanggal bangun pertama",
+  "blank": "Kosongkan tanggal",
+  "paper": "Ukuran kertas",
+  "letter": "US Letter",
+  "print": "Cetak atau simpan PDF",
+  "invalid": "Pilih tanggal awal yang mencakup tujuh hari berturut-turut.",
+  "title": "Catatan tidur mingguan",
+  "hint": "Setiap pagi, isi satu kolom sesuai tanggal Anda bangun.",
+  "date": "Tanggal bangun",
+  "bed": "Naik ke tempat tidur",
+  "attempt": "Mulai mencoba tidur",
+  "latency": "Waktu hingga tidur (mnt)",
+  "count": "Berapa kali terbangun",
+  "awake": "Terjaga malam hari (mnt)",
+  "wake": "Terbangun terakhir",
+  "rise": "Beranjak dari tempat tidur",
+  "duration": "Total tidur (jam, mnt)",
+  "quality": "Kualitas tidur",
+  "rest": "Seberapa segar saat bangun",
+  "nap": "Tidur siang kemarin (jam, durasi)",
+  "notes": "Catatan kafein, olahraga, atau hal lain"
+}

@@ -1,0 +1,23 @@
+{
+  "start": "İlk sabahın tarihi",
+  "blank": "Tarihleri boş bırak",
+  "paper": "Kâğıt boyutu",
+  "letter": "US Letter",
+  "print": "Yazdır veya PDF olarak kaydet",
+  "invalid": "Art arda yedi günü gösteren bir başlangıç tarihi seçin.",
+  "title": "Haftalık uyku günlüğü",
+  "hint": "Her sabah uyandığınız tarihe ait sütunu doldurun.",
+  "date": "Uyanma tarihi",
+  "bed": "Yatağa giriş saati",
+  "attempt": "Uyumaya çalışma saati",
+  "latency": "Uykuya dalma süresi (dk.)",
+  "count": "Gece uyanma sayısı",
+  "awake": "Gece uyanık kalma (dk.)",
+  "wake": "Son uyanma saati",
+  "rise": "Yataktan kalkış",
+  "duration": "Toplam uyku (sa., dk.)",
+  "quality": "Uyku kalitesi",
+  "rest": "Ne kadar dinlendim?",
+  "nap": "Önceki günkü kısa uykular (saat, süre)",
+  "notes": "Kafein, egzersiz ve diğer notlar"
+}

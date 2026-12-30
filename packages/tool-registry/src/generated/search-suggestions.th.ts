@@ -5918,6 +5918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-reading-log",
   },
   {
+    category: "document",
+    name: "สมุดบันทึกการนอนหลับสำหรับพิมพ์",
+    slug: "printable-sleep-diary",
+  },
+  {
     category: "pdf",
     name: "แบบสายวัดกระดาษสำหรับพิมพ์",
     slug: "printable-tape-measure",

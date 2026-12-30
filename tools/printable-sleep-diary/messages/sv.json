@@ -1,0 +1,23 @@
+{
+  "start": "Datum för första morgonen",
+  "blank": "Lämna datumfälten tomma",
+  "paper": "Pappersformat",
+  "letter": "US Letter",
+  "print": "Skriv ut eller spara som PDF",
+  "invalid": "Välj ett datum som ger plats för sju morgnar i följd.",
+  "title": "Sömndagbok för en vecka",
+  "hint": "Fyll i en kolumn varje morgon. Använd datumet då du vaknade.",
+  "date": "Datum vid uppvaknande",
+  "bed": "Lade mig kl.",
+  "attempt": "Försökte somna kl.",
+  "latency": "Tid till insomning (min)",
+  "count": "Antal uppvaknanden",
+  "awake": "Vaken på natten (min)",
+  "wake": "Vaknade sista gången kl.",
+  "rise": "Steg upp kl.",
+  "duration": "Total sömn (h, min)",
+  "quality": "Sömnkvalitet",
+  "rest": "Hur utvilad var jag?",
+  "nap": "Tupplurar dagen före (tid, längd)",
+  "notes": "Noteringar om koffein, motion och annat"
+}
