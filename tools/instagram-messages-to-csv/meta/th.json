@@ -1,0 +1,4 @@
+{
+  "name": "แปลงข้อความ Instagram เป็น CSV",
+  "description": "แปลงไฟล์ส่งออก DM ของ Instagram จาก ZIP หรือ message_1.json เป็น CSV สำหรับ Excel รวมไฟล์แชทพร้อมผู้ส่ง เวลา UTC ข้อความ และเส้นทางสื่อในเครื่อง"
+}

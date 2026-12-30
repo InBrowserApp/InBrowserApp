@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Mở bản xuất Instagram",
+  "changeFile": "Thay tệp",
+  "dropHint": "Thả một ZIP Instagram hoặc chọn một hay nhiều tệp message_1.json, message_2.json và các tệp tương tự.",
+  "privacy": "Tin nhắn ở trong trình duyệt này. Liên kết và phương tiện không được mở.",
+  "example": "Dùng thử ví dụ",
+  "clear": "Xóa",
+  "download": "Tải CSV",
+  "busy": "Đang chuyển đổi tin nhắn…",
+  "error": "Chọn một ZIP Instagram đọc được có tin nhắn JSON hoặc chọn các tệp JSON tin nhắn cùng lúc.",
+  "large": "ZIP tối đa 512 MiB, mỗi JSON tối đa 16 MiB, tổng JSON tối đa 128 MiB và 250,000 bản ghi. Nếu đầu ra quá lớn, hãy chọn ít tệp hơn.",
+  "empty": "Không tìm thấy tin nhắn. Kiểm tra bản xuất có tin nhắn định dạng JSON.",
+  "total": "Tin nhắn",
+  "skipped": "Bản ghi bị bỏ qua",
+  "preview": "Tối đa 10 tin nhắn đầu tiên. CSV còn chứa liên kết chia sẻ, đường dẫn phương tiện và tệp nguồn.",
+  "time": "Thời gian (UTC)",
+  "chat": "Cuộc trò chuyện",
+  "sender": "Người gửi",
+  "content": "Tin nhắn",
+  "repair": "Sửa văn bản và biểu tượng cảm xúc bị lỗi"
+}

@@ -67898,6 +67898,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "instagram-messages-to-csv",
+    language: "ar",
+  },
+  {
+    slug: "instagram-messages-to-csv",
+    language: "de",
+  },
+  {
+    slug: "instagram-messages-to-csv",
+    language: "en",
+  },
+  {
+    slug: "instagram-messages-to-csv",
+    language: "es",
+  },
+  {
+    slug: "instagram-messages-to-csv",
+    language: "fr",
+  },
+  {
+    slug: "instagram-messages-to-csv",
+    language: "he",
+  },
+  {
+    slug: "instagram-messages-to-csv",
+    language: "hi",
+  },
+  {
+    slug: "instagram-messages-to-csv",
+    language: "id",
+  },
+  {
+    slug: "instagram-messages-to-csv",
+    language: "it",
+  },
+  {
+    slug: "instagram-messages-to-csv",
+    language: "ja",
+  },
+  {
+    slug: "instagram-messages-to-csv",
+    language: "ko",
+  },
+  {
+    slug: "instagram-messages-to-csv",
+    language: "ms",
+  },
+  {
+    slug: "instagram-messages-to-csv",
+    language: "nl",
+  },
+  {
+    slug: "instagram-messages-to-csv",
+    language: "no",
+  },
+  {
+    slug: "instagram-messages-to-csv",
+    language: "pl",
+  },
+  {
+    slug: "instagram-messages-to-csv",
+    language: "pt",
+  },
+  {
+    slug: "instagram-messages-to-csv",
+    language: "ru",
+  },
+  {
+    slug: "instagram-messages-to-csv",
+    language: "sv",
+  },
+  {
+    slug: "instagram-messages-to-csv",
+    language: "th",
+  },
+  {
+    slug: "instagram-messages-to-csv",
+    language: "tr",
+  },
+  {
+    slug: "instagram-messages-to-csv",
+    language: "vi",
+  },
+  {
+    slug: "instagram-messages-to-csv",
+    language: "zh-CN",
+  },
+  {
+    slug: "instagram-messages-to-csv",
+    language: "zh-TW",
+  },
+  {
     slug: "intel-hex-to-bin",
     language: "ar",
   },

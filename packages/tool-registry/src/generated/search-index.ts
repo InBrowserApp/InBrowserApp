@@ -96408,6 +96408,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "instagram-messages-to-csv",
+    category: "spreadsheet",
+    secondaryCategories: ["web"],
+    icon: "messages-square",
+    tags: [
+      "Instagram DM",
+      "Instagram direct messages",
+      "Instagram chat export",
+      "message_1.json",
+      "JSON to CSV",
+      "Excel",
+      "chat history",
+      "Instagram data download",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل رسائل Instagram إلى CSV",
+        description:
+          "حوّل رسائل Instagram الخاصة من ملف ZIP أو message_1.json إلى ملف CSV لبرنامج Excel. ادمج ملفات المحادثات محليًا مع أسماء المرسلين والتوقيت العالمي المنسق (UTC) والنصوص ومسارات الوسائط.",
+      },
+      de: {
+        name: "Instagram-Nachrichten in CSV",
+        description:
+          "Konvertiere Instagram-DM-Exporte aus ZIP oder message_1.json lokal in CSV für Excel.",
+      },
+      en: {
+        name: "Instagram Messages to CSV",
+        description:
+          "Convert Instagram DM exports from ZIP or message_1.json to CSV for Excel. Combine chat files with senders, UTC timestamps, text and media paths locally.",
+      },
+      es: {
+        name: "Mensajes de Instagram a CSV",
+        description:
+          "Convierte exportaciones de mensajes de Instagram en ZIP o message_1.json a CSV para Excel. Combina archivos con remitentes, fechas UTC, texto y rutas multimedia localmente.",
+      },
+      fr: {
+        name: "Messages Instagram en CSV",
+        description:
+          "Convertissez les exports de messages Instagram ZIP ou message_1.json en CSV pour Excel. Combinez localement les fichiers avec expéditeurs, horodatages UTC, texte et chemins des médias.",
+      },
+      he: {
+        name: "המרת הודעות אינסטגרם ל־CSV",
+        description:
+          "המירו הודעות פרטיות מאינסטגרם בקובץ ZIP או message_1.json לקובץ CSV עבור Excel. אחדו קובצי שיחות במכשיר שלכם עם שמות השולחים, חותמות זמן ב־UTC, טקסט ונתיבים לקובצי מדיה.",
+      },
+      hi: {
+        name: "Instagram मैसेज को CSV में बदलें",
+        description:
+          "Instagram से एक्सपोर्ट किए गए निजी मैसेज को ZIP या message_1.json से Excel के लिए CSV में बदलें। भेजने वाले के नाम, UTC टाइमस्टैम्प, टेक्स्ट और मीडिया के पाथ सहित चैट फ़ाइलें अपने डिवाइस पर जोड़ें।",
+      },
+      id: {
+        name: "Konversi Pesan Instagram ke CSV",
+        description:
+          "Ubah ekspor DM Instagram dari ZIP atau message_1.json menjadi CSV untuk Excel. Gabungkan file obrolan di perangkat Anda beserta pengirim, waktu dalam UTC, teks, dan lokasi file media.",
+      },
+      it: {
+        name: "Messaggi Instagram in CSV",
+        description:
+          "Converti esportazioni dei messaggi Instagram ZIP o message_1.json in CSV per Excel. Combina localmente i file con mittenti, timestamp UTC, testo e percorsi dei media.",
+      },
+      ja: {
+        name: "InstagramメッセージをCSVに変換",
+        description:
+          "InstagramのDMエクスポートのZIPやmessage_1.jsonをExcel用CSVに変換。送信者、UTC時刻、本文、メディアパスを含むチャットファイルをローカルでまとめます。",
+      },
+      ko: {
+        name: "Instagram 메시지를 CSV로 변환",
+        description:
+          "Instagram DM 내보내기 ZIP 또는 message_1.json을 Excel용 CSV로 변환합니다. 보낸 사람, UTC 타임스탬프, 텍스트와 미디어 경로가 있는 채팅 파일을 로컬에서 합칩니다.",
+      },
+      ms: {
+        name: "Tukar Mesej Instagram kepada CSV",
+        description:
+          "Tukar mesej langsung Instagram yang dieksport dalam ZIP atau message_1.json kepada CSV untuk Excel. Gabungkan fail sembang pada peranti anda bersama nama pengirim, cap masa UTC, teks dan laluan fail media.",
+      },
+      nl: {
+        name: "Instagram-berichten naar CSV",
+        description:
+          "Converteer Instagram-DM-exports uit ZIP of message_1.json lokaal naar CSV voor Excel.",
+      },
+      no: {
+        name: "Instagram-meldinger til CSV",
+        description:
+          "Konverter Instagram-DM-eksporter fra ZIP eller message_1.json lokalt til CSV for Excel.",
+      },
+      pl: {
+        name: "Wiadomości Instagram do CSV",
+        description:
+          "Konwertuj lokalnie eksport wiadomości Instagram z ZIP lub message_1.json do CSV dla Excela.",
+      },
+      pt: {
+        name: "Mensagens do Instagram para CSV",
+        description:
+          "Converta exportações de mensagens do Instagram em ZIP ou message_1.json para CSV no Excel. Combine arquivos com remetentes, horários UTC, texto e caminhos de mídia localmente.",
+      },
+      ru: {
+        name: "Сообщения Instagram в CSV",
+        description:
+          "Преобразуйте экспорт сообщений Instagram из ZIP или message_1.json в CSV для Excel локально.",
+      },
+      sv: {
+        name: "Instagram-meddelanden till CSV",
+        description:
+          "Konvertera Instagram-DM-exporter från ZIP eller message_1.json lokalt till CSV för Excel.",
+      },
+      th: {
+        name: "แปลงข้อความ Instagram เป็น CSV",
+        description:
+          "แปลงไฟล์ส่งออก DM ของ Instagram จาก ZIP หรือ message_1.json เป็น CSV สำหรับ Excel รวมไฟล์แชทพร้อมผู้ส่ง เวลา UTC ข้อความ และเส้นทางสื่อในเครื่อง",
+      },
+      tr: {
+        name: "Instagram Mesajlarını CSV’ye Dönüştür",
+        description:
+          "Instagram mesajlarının ZIP veya message_1.json dışa aktarımlarını Excel için CSV’ye dönüştürün. Sohbet dosyalarını gönderen, UTC zaman damgası, metin ve medya yollarıyla yerel olarak birleştirin.",
+      },
+      vi: {
+        name: "Chuyển tin nhắn Instagram sang CSV",
+        description:
+          "Chuyển bản xuất tin nhắn trực tiếp Instagram từ ZIP hoặc message_1.json sang CSV cho Excel. Gộp tệp trò chuyện cùng người gửi, dấu thời gian UTC, văn bản và đường dẫn phương tiện trên thiết bị.",
+      },
+      "zh-CN": {
+        name: "Instagram 消息转 CSV",
+        description:
+          "将 Instagram 私信 ZIP 或 message_1.json 导出文件转为适用于 Excel 的 CSV。在本地合并聊天文件，保留发送者、UTC 时间戳、文本和媒体路径。",
+      },
+      "zh-TW": {
+        name: "Instagram 訊息轉 CSV",
+        description:
+          "將 Instagram 私訊 ZIP 或 message_1.json 匯出檔轉為適用於 Excel 的 CSV。在本機合併聊天檔案，保留傳送者、UTC 時間戳記、文字和媒體路徑。",
+      },
+    },
+  },
+  {
     slug: "intel-hex-to-bin",
     category: "developer",
     icon: "cpu",

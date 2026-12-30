@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Åpne Instagram-eksport",
+  "changeFile": "Erstatt filer",
+  "dropHint": "Slipp én Instagram-ZIP eller velg én eller flere filer som message_1.json og message_2.json.",
+  "privacy": "Meldingene blir i nettleseren. Lenker og medier åpnes aldri.",
+  "example": "Prøv et eksempel",
+  "clear": "Tøm",
+  "download": "Last ned CSV",
+  "busy": "Konverterer meldinger…",
+  "error": "Velg én lesbar Instagram-ZIP med JSON-meldinger eller velg meldingsfiler i JSON samlet.",
+  "large": "Bruk ZIP på opptil 512 MiB, opptil 16 MiB per JSON, 128 MiB JSON totalt og 250 000 poster. Velg færre filer hvis resultatet blir for stort.",
+  "empty": "Fant ingen meldinger. Kontroller at eksporten inneholder meldinger i JSON-format.",
+  "total": "Meldinger",
+  "skipped": "Utelatte poster",
+  "preview": "Høyst de første 10 meldingene. CSV-filen inneholder også delte lenker, mediestier og kildefil.",
+  "time": "Tid (UTC)",
+  "chat": "Samtale",
+  "sender": "Avsender",
+  "content": "Melding",
+  "repair": "Reparer ødelagt tekst og emoji"
+}

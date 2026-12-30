@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển tin nhắn Instagram sang CSV",
+  "description": "Chuyển bản xuất tin nhắn trực tiếp Instagram từ ZIP hoặc message_1.json sang CSV cho Excel. Gộp tệp trò chuyện cùng người gửi, dấu thời gian UTC, văn bản và đường dẫn phương tiện trên thiết bị."
+}
