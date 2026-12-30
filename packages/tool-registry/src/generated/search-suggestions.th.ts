@@ -3153,6 +3153,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gravitational-force-calculator",
   },
   {
+    category: "science",
+    name: "เครื่องคำนวณพลังงานศักย์โน้มถ่วง",
+    slug: "gravitational-potential-energy-calculator",
+  },
+  {
     category: "finance",
     name: "คำนวณอัตรากำไรขั้นต้นและมาร์กอัป",
     slug: "gross-margin-markup-calculator",

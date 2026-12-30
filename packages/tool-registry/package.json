@@ -637,6 +637,7 @@
     "@tool/grass-seed-calculator": "workspace:*",
     "@tool/gravel-calculator": "workspace:*",
     "@tool/gravitational-force-calculator": "workspace:*",
+    "@tool/gravitational-potential-energy-calculator": "workspace:*",
     "@tool/gross-margin-markup-calculator": "workspace:*",
     "@tool/group-expense-calculator": "workspace:*",
     "@tool/grout-calculator": "workspace:*",

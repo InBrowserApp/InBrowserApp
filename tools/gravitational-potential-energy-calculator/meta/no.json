@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator for potensiell energi i tyngdefeltet",
+  "description": "Beregn endringen i potensiell energi i et tyngdefelt, massen eller høydeendringen med ΔU = mgΔh. Bruk tyngdeakselerasjonen på jorda eller oppgi en egen verdi."
+}

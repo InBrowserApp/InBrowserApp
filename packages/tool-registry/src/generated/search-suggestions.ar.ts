@@ -3153,6 +3153,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gravitational-force-calculator",
   },
   {
+    category: "science",
+    name: "حاسبة طاقة وضع الجاذبية",
+    slug: "gravitational-potential-energy-calculator",
+  },
+  {
     category: "finance",
     name: "حاسبة هامش الربح الإجمالي ونسبة الزيادة على التكلفة",
     slug: "gross-margin-markup-calculator",

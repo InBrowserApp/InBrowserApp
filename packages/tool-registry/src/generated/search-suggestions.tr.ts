@@ -3153,6 +3153,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gravitational-force-calculator",
   },
   {
+    category: "science",
+    name: "Yer Çekimi Potansiyel Enerjisi Hesaplayıcı",
+    slug: "gravitational-potential-energy-calculator",
+  },
+  {
     category: "finance",
     name: "Brüt Kâr Marjı ve Markup Hesaplayıcı",
     slug: "gross-margin-markup-calculator",

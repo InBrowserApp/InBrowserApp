@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna lägesenergi",
+  "description": "Beräkna förändringen i lägesenergi, massan eller höjdskillnaden med ΔU = mgΔh. Använd jordens tyngdacceleration eller ange ett eget värde."
+}

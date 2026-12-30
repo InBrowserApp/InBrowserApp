@@ -1,0 +1,20 @@
+{
+  "solve": "Gesucht",
+  "energy": "Änderung der Lageenergie",
+  "mass": "Masse",
+  "height": "Höhenänderung",
+  "gravity": "Fallbeschleunigung",
+  "unit": "Einheit für {field}",
+  "hint": "Für einen Anstieg eine positive, für ein Absinken eine negative Höhenänderung eingeben.",
+  "invalid": "Eine Dezimalzahl ohne Tausendertrennzeichen eingeben. Maximal 24 Zeichen.",
+  "positive": "Masse und Fallbeschleunigung müssen größer als null sein.",
+  "impossible": "Bei positiver Masse müssen Energie- und Höhenänderung dasselbe Vorzeichen haben und beide ungleich null sein.",
+  "indeterminate": "Sind Höhenänderung und Energieänderung beide null, lässt sich die Masse nicht bestimmen.",
+  "empty": "Bekannte Werte eingeben, um das Ergebnis zu sehen.",
+  "clear": "Löschen",
+  "example": "Beispiel ausprobieren",
+  "copy": "Berechnung kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "limit": "Verwende höchstens 24 Zeichen und einen Exponenten von −100 bis 100."
+}

@@ -1,0 +1,20 @@
+{
+  "solve": "Calcola",
+  "energy": "Variazione di energia potenziale",
+  "mass": "Massa",
+  "height": "Variazione di altezza",
+  "gravity": "Accelerazione di gravità",
+  "unit": "Unità per {field}",
+  "hint": "Usa una variazione di altezza positiva per una salita e negativa per una discesa.",
+  "invalid": "Inserisci un numero decimale senza separatori delle migliaia. Massimo 24 caratteri.",
+  "positive": "Massa e gravità devono essere maggiori di zero.",
+  "impossible": "Per una massa positiva, le variazioni di energia e altezza devono avere lo stesso segno ed essere entrambe diverse da zero.",
+  "indeterminate": "Se entrambe le variazioni sono nulle, non è possibile determinare la massa.",
+  "empty": "Inserisci i valori noti per vedere il risultato.",
+  "clear": "Cancella",
+  "example": "Prova un esempio",
+  "copy": "Copia il calcolo",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita",
+  "limit": "Usa al massimo 24 caratteri e un esponente compreso tra −100 e 100."
+}

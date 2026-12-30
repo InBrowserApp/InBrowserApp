@@ -85191,6 +85191,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "gravitational-potential-energy-calculator",
+    category: "science",
+    icon: "scale",
+    tags: [
+      "gravitational potential energy",
+      "mgh",
+      "potential energy change",
+      "vertical displacement",
+      "joules",
+      "lifting work",
+      "mass",
+      "physics",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة طاقة وضع الجاذبية",
+        description:
+          "احسب التغيّر في طاقة وضع الجاذبية أو الكتلة أو التغيّر في الارتفاع باستخدام ΔU = mgΔh. استخدم تسارع الجاذبية القياسي أو أدخل قيمة أخرى.",
+      },
+      de: {
+        name: "Rechner für potenzielle Energie",
+        description:
+          "Berechne die Änderung der potenziellen Energie mit ΔU = mgΔh oder bestimme Masse bzw. Höhenänderung. Nutze die Erdbeschleunigung oder einen eigenen Wert.",
+      },
+      en: {
+        name: "Gravitational Potential Energy Calculator",
+        description:
+          "Calculate the change in gravitational potential energy, mass or vertical height difference using mgh. Compare lifting and lowering with standard or custom gravity.",
+      },
+      es: {
+        name: "Calculadora de energía potencial gravitatoria",
+        description:
+          "Calcula el cambio de energía potencial gravitatoria con ΔU = mgΔh o despeja la masa o el cambio de altura. Usa la gravedad terrestre o introduce otro valor.",
+      },
+      fr: {
+        name: "Calculateur d’énergie potentielle de pesanteur",
+        description:
+          "Calculez la variation d’énergie potentielle de pesanteur avec ΔU = mgΔh, ou déterminez la masse ou la variation de hauteur. Utilisez la pesanteur terrestre ou une autre valeur.",
+      },
+      he: {
+        name: "מחשבון אנרגיית גובה",
+        description:
+          "חשבו את השינוי באנרגיה הפוטנציאלית הכבידתית, את המסה או את השינוי בגובה לפי ΔU = mgΔh. השתמשו בתאוצת הכובד התקנית או הזינו ערך אחר.",
+      },
+      hi: {
+        name: "गुरुत्वीय स्थितिज ऊर्जा कैलकुलेटर",
+        description:
+          "ΔU = mgΔh से गुरुत्वीय स्थितिज ऊर्जा में परिवर्तन, द्रव्यमान या ऊँचाई में परिवर्तन निकालें। पृथ्वी का गुरुत्वीय त्वरण लें या अपना मान दर्ज करें।",
+      },
+      id: {
+        name: "Kalkulator Energi Potensial Gravitasi",
+        description:
+          "Hitung perubahan energi potensial gravitasi dengan ΔU = mgΔh, atau cari massa maupun perubahan ketinggian. Gunakan gravitasi Bumi atau masukkan nilai sendiri.",
+      },
+      it: {
+        name: "Calcolatore dell’energia potenziale gravitazionale",
+        description:
+          "Calcola la variazione di energia potenziale gravitazionale con ΔU = mgΔh, oppure ricava la massa o la variazione di altezza. Usa la gravità terrestre o inserisci un altro valore.",
+      },
+      ja: {
+        name: "重力による位置エネルギー計算機",
+        description:
+          "ΔU = mgΔh で重力による位置エネルギーの変化を計算するほか、質量や高さの変化を求めます。地球の重力加速度または任意の値を使えます。",
+      },
+      ko: {
+        name: "중력 위치 에너지 계산기",
+        description:
+          "ΔU = mgΔh로 중력 위치 에너지의 변화를 계산하거나 질량 또는 높이 변화를 구합니다. 지구의 중력 가속도나 직접 입력한 값을 사용하세요.",
+      },
+      ms: {
+        name: "Kalkulator Tenaga Keupayaan Graviti",
+        description:
+          "Kira perubahan tenaga keupayaan graviti dengan ΔU = mgΔh, atau cari jisim atau perubahan ketinggian. Gunakan graviti Bumi atau masukkan nilai sendiri.",
+      },
+      nl: {
+        name: "Rekenmachine voor zwaarte-energie",
+        description:
+          "Bereken de verandering in zwaarte-energie met ΔU = mgΔh, of bepaal de massa of hoogteverandering. Gebruik de valversnelling op aarde of vul een eigen waarde in.",
+      },
+      no: {
+        name: "Kalkulator for potensiell energi i tyngdefeltet",
+        description:
+          "Beregn endringen i potensiell energi i et tyngdefelt, massen eller høydeendringen med ΔU = mgΔh. Bruk tyngdeakselerasjonen på jorda eller oppgi en egen verdi.",
+      },
+      pl: {
+        name: "Kalkulator grawitacyjnej energii potencjalnej",
+        description:
+          "Oblicz zmianę grawitacyjnej energii potencjalnej ze wzoru ΔU = mgΔh albo wyznacz masę lub zmianę wysokości. Użyj ziemskiego przyspieszenia grawitacyjnego lub podaj własną wartość.",
+      },
+      pt: {
+        name: "Calculadora de energia potencial gravitacional",
+        description:
+          "Calcule a variação da energia potencial gravitacional com ΔU = mgΔh ou determine a massa ou a variação de altura. Use a gravidade terrestre ou informe outro valor.",
+      },
+      ru: {
+        name: "Калькулятор потенциальной энергии в поле тяжести",
+        description:
+          "Рассчитайте изменение потенциальной энергии в поле тяжести, массу или изменение высоты по формуле ΔU = mgΔh. Используйте стандартное ускорение свободного падения или задайте своё.",
+      },
+      sv: {
+        name: "Beräkna lägesenergi",
+        description:
+          "Beräkna förändringen i lägesenergi, massan eller höjdskillnaden med ΔU = mgΔh. Använd jordens tyngdacceleration eller ange ett eget värde.",
+      },
+      th: {
+        name: "เครื่องคำนวณพลังงานศักย์โน้มถ่วง",
+        description:
+          "คำนวณการเปลี่ยนแปลงพลังงานศักย์โน้มถ่วง มวล หรือผลต่างของความสูงด้วยสูตร ΔU = mgΔh โดยใช้ความเร่งโน้มถ่วงมาตรฐานหรือป้อนค่าเอง",
+      },
+      tr: {
+        name: "Yer Çekimi Potansiyel Enerjisi Hesaplayıcı",
+        description:
+          "ΔU = mgΔh formülüyle yer çekimi potansiyel enerjisindeki değişimi, kütleyi veya yükseklik değişimini hesaplayın. Standart yer çekimi ivmesini kullanın veya kendi değerinizi girin.",
+      },
+      vi: {
+        name: "Máy tính thế năng trọng trường",
+        description:
+          "Tính độ biến thiên thế năng trọng trường, khối lượng hoặc độ chênh cao theo công thức ΔU = mgΔh. Dùng gia tốc trọng trường tiêu chuẩn hoặc nhập giá trị khác.",
+      },
+      "zh-CN": {
+        name: "重力势能计算器",
+        description:
+          "使用 ΔU = mgΔh 计算重力势能变化，或求质量、高度变化。可使用地球重力加速度或自行输入。",
+      },
+      "zh-TW": {
+        name: "重力位能計算機",
+        description:
+          "使用 ΔU = mgΔh 計算重力位能變化，或求質量、高度變化。可使用地球重力加速度或自行輸入。",
+      },
+    },
+    relatedGroups: ["unit-conversion"],
+    relatedTools: [
+      "kinetic-energy-calculator",
+      "work-and-power-calculator",
+      "free-fall-calculator",
+      "gravitational-force-calculator",
+    ],
+  },
+  {
     slug: "gross-margin-markup-calculator",
     category: "finance",
     icon: "chart-no-axes-column-increasing",
@@ -310174,6 +310313,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "free-fall-calculator",
       "centripetal-force-calculator",
       "acceleration-calculator",
+    ],
+  },
+  "gravitational-potential-energy-calculator": {
+    slug: "gravitational-potential-energy-calculator",
+    category: "science",
+    icon: "scale",
+    tags: [
+      "gravitational potential energy",
+      "mgh",
+      "potential energy change",
+      "vertical displacement",
+      "joules",
+      "lifting work",
+      "mass",
+      "physics",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة طاقة وضع الجاذبية",
+        description:
+          "احسب التغيّر في طاقة وضع الجاذبية أو الكتلة أو التغيّر في الارتفاع باستخدام ΔU = mgΔh. استخدم تسارع الجاذبية القياسي أو أدخل قيمة أخرى.",
+      },
+      de: {
+        name: "Rechner für potenzielle Energie",
+        description:
+          "Berechne die Änderung der potenziellen Energie mit ΔU = mgΔh oder bestimme Masse bzw. Höhenänderung. Nutze die Erdbeschleunigung oder einen eigenen Wert.",
+      },
+      en: {
+        name: "Gravitational Potential Energy Calculator",
+        description:
+          "Calculate the change in gravitational potential energy, mass or vertical height difference using mgh. Compare lifting and lowering with standard or custom gravity.",
+      },
+      es: {
+        name: "Calculadora de energía potencial gravitatoria",
+        description:
+          "Calcula el cambio de energía potencial gravitatoria con ΔU = mgΔh o despeja la masa o el cambio de altura. Usa la gravedad terrestre o introduce otro valor.",
+      },
+      fr: {
+        name: "Calculateur d’énergie potentielle de pesanteur",
+        description:
+          "Calculez la variation d’énergie potentielle de pesanteur avec ΔU = mgΔh, ou déterminez la masse ou la variation de hauteur. Utilisez la pesanteur terrestre ou une autre valeur.",
+      },
+      he: {
+        name: "מחשבון אנרגיית גובה",
+        description:
+          "חשבו את השינוי באנרגיה הפוטנציאלית הכבידתית, את המסה או את השינוי בגובה לפי ΔU = mgΔh. השתמשו בתאוצת הכובד התקנית או הזינו ערך אחר.",
+      },
+      hi: {
+        name: "गुरुत्वीय स्थितिज ऊर्जा कैलकुलेटर",
+        description:
+          "ΔU = mgΔh से गुरुत्वीय स्थितिज ऊर्जा में परिवर्तन, द्रव्यमान या ऊँचाई में परिवर्तन निकालें। पृथ्वी का गुरुत्वीय त्वरण लें या अपना मान दर्ज करें।",
+      },
+      id: {
+        name: "Kalkulator Energi Potensial Gravitasi",
+        description:
+          "Hitung perubahan energi potensial gravitasi dengan ΔU = mgΔh, atau cari massa maupun perubahan ketinggian. Gunakan gravitasi Bumi atau masukkan nilai sendiri.",
+      },
+      it: {
+        name: "Calcolatore dell’energia potenziale gravitazionale",
+        description:
+          "Calcola la variazione di energia potenziale gravitazionale con ΔU = mgΔh, oppure ricava la massa o la variazione di altezza. Usa la gravità terrestre o inserisci un altro valore.",
+      },
+      ja: {
+        name: "重力による位置エネルギー計算機",
+        description:
+          "ΔU = mgΔh で重力による位置エネルギーの変化を計算するほか、質量や高さの変化を求めます。地球の重力加速度または任意の値を使えます。",
+      },
+      ko: {
+        name: "중력 위치 에너지 계산기",
+        description:
+          "ΔU = mgΔh로 중력 위치 에너지의 변화를 계산하거나 질량 또는 높이 변화를 구합니다. 지구의 중력 가속도나 직접 입력한 값을 사용하세요.",
+      },
+      ms: {
+        name: "Kalkulator Tenaga Keupayaan Graviti",
+        description:
+          "Kira perubahan tenaga keupayaan graviti dengan ΔU = mgΔh, atau cari jisim atau perubahan ketinggian. Gunakan graviti Bumi atau masukkan nilai sendiri.",
+      },
+      nl: {
+        name: "Rekenmachine voor zwaarte-energie",
+        description:
+          "Bereken de verandering in zwaarte-energie met ΔU = mgΔh, of bepaal de massa of hoogteverandering. Gebruik de valversnelling op aarde of vul een eigen waarde in.",
+      },
+      no: {
+        name: "Kalkulator for potensiell energi i tyngdefeltet",
+        description:
+          "Beregn endringen i potensiell energi i et tyngdefelt, massen eller høydeendringen med ΔU = mgΔh. Bruk tyngdeakselerasjonen på jorda eller oppgi en egen verdi.",
+      },
+      pl: {
+        name: "Kalkulator grawitacyjnej energii potencjalnej",
+        description:
+          "Oblicz zmianę grawitacyjnej energii potencjalnej ze wzoru ΔU = mgΔh albo wyznacz masę lub zmianę wysokości. Użyj ziemskiego przyspieszenia grawitacyjnego lub podaj własną wartość.",
+      },
+      pt: {
+        name: "Calculadora de energia potencial gravitacional",
+        description:
+          "Calcule a variação da energia potencial gravitacional com ΔU = mgΔh ou determine a massa ou a variação de altura. Use a gravidade terrestre ou informe outro valor.",
+      },
+      ru: {
+        name: "Калькулятор потенциальной энергии в поле тяжести",
+        description:
+          "Рассчитайте изменение потенциальной энергии в поле тяжести, массу или изменение высоты по формуле ΔU = mgΔh. Используйте стандартное ускорение свободного падения или задайте своё.",
+      },
+      sv: {
+        name: "Beräkna lägesenergi",
+        description:
+          "Beräkna förändringen i lägesenergi, massan eller höjdskillnaden med ΔU = mgΔh. Använd jordens tyngdacceleration eller ange ett eget värde.",
+      },
+      th: {
+        name: "เครื่องคำนวณพลังงานศักย์โน้มถ่วง",
+        description:
+          "คำนวณการเปลี่ยนแปลงพลังงานศักย์โน้มถ่วง มวล หรือผลต่างของความสูงด้วยสูตร ΔU = mgΔh โดยใช้ความเร่งโน้มถ่วงมาตรฐานหรือป้อนค่าเอง",
+      },
+      tr: {
+        name: "Yer Çekimi Potansiyel Enerjisi Hesaplayıcı",
+        description:
+          "ΔU = mgΔh formülüyle yer çekimi potansiyel enerjisindeki değişimi, kütleyi veya yükseklik değişimini hesaplayın. Standart yer çekimi ivmesini kullanın veya kendi değerinizi girin.",
+      },
+      vi: {
+        name: "Máy tính thế năng trọng trường",
+        description:
+          "Tính độ biến thiên thế năng trọng trường, khối lượng hoặc độ chênh cao theo công thức ΔU = mgΔh. Dùng gia tốc trọng trường tiêu chuẩn hoặc nhập giá trị khác.",
+      },
+      "zh-CN": {
+        name: "重力势能计算器",
+        description:
+          "使用 ΔU = mgΔh 计算重力势能变化，或求质量、高度变化。可使用地球重力加速度或自行输入。",
+      },
+      "zh-TW": {
+        name: "重力位能計算機",
+        description:
+          "使用 ΔU = mgΔh 計算重力位能變化，或求質量、高度變化。可使用地球重力加速度或自行輸入。",
+      },
+    },
+    relatedGroups: ["unit-conversion"],
+    relatedTools: [
+      "kinetic-energy-calculator",
+      "work-and-power-calculator",
+      "free-fall-calculator",
+      "gravitational-force-calculator",
     ],
   },
   "gross-margin-markup-calculator": {

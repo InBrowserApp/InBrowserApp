@@ -57962,6 +57962,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "gravitational-potential-energy-calculator",
+    language: "ar",
+  },
+  {
+    slug: "gravitational-potential-energy-calculator",
+    language: "de",
+  },
+  {
+    slug: "gravitational-potential-energy-calculator",
+    language: "en",
+  },
+  {
+    slug: "gravitational-potential-energy-calculator",
+    language: "es",
+  },
+  {
+    slug: "gravitational-potential-energy-calculator",
+    language: "fr",
+  },
+  {
+    slug: "gravitational-potential-energy-calculator",
+    language: "he",
+  },
+  {
+    slug: "gravitational-potential-energy-calculator",
+    language: "hi",
+  },
+  {
+    slug: "gravitational-potential-energy-calculator",
+    language: "id",
+  },
+  {
+    slug: "gravitational-potential-energy-calculator",
+    language: "it",
+  },
+  {
+    slug: "gravitational-potential-energy-calculator",
+    language: "ja",
+  },
+  {
+    slug: "gravitational-potential-energy-calculator",
+    language: "ko",
+  },
+  {
+    slug: "gravitational-potential-energy-calculator",
+    language: "ms",
+  },
+  {
+    slug: "gravitational-potential-energy-calculator",
+    language: "nl",
+  },
+  {
+    slug: "gravitational-potential-energy-calculator",
+    language: "no",
+  },
+  {
+    slug: "gravitational-potential-energy-calculator",
+    language: "pl",
+  },
+  {
+    slug: "gravitational-potential-energy-calculator",
+    language: "pt",
+  },
+  {
+    slug: "gravitational-potential-energy-calculator",
+    language: "ru",
+  },
+  {
+    slug: "gravitational-potential-energy-calculator",
+    language: "sv",
+  },
+  {
+    slug: "gravitational-potential-energy-calculator",
+    language: "th",
+  },
+  {
+    slug: "gravitational-potential-energy-calculator",
+    language: "tr",
+  },
+  {
+    slug: "gravitational-potential-energy-calculator",
+    language: "vi",
+  },
+  {
+    slug: "gravitational-potential-energy-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "gravitational-potential-energy-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "gross-margin-markup-calculator",
     language: "ar",
   },

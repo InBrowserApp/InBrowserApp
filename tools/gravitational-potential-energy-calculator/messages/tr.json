@@ -1,0 +1,20 @@
+{
+  "solve": "Hesaplanacak",
+  "energy": "Potansiyel enerji değişimi",
+  "mass": "Kütle",
+  "height": "Yükseklik değişimi",
+  "gravity": "Yer çekimi ivmesi",
+  "unit": "{field} için birim",
+  "hint": "Yükselme için pozitif, alçalma için negatif yükseklik değişimi kullanın.",
+  "invalid": "Binlik ayırıcı kullanmadan ondalık bir sayı girin. En fazla 24 karakter girin.",
+  "positive": "Kütle ve yer çekimi ivmesi sıfırdan büyük olmalıdır.",
+  "impossible": "Pozitif kütle için enerji ve yükseklik değişimleri aynı işaretli ve sıfırdan farklı olmalıdır.",
+  "indeterminate": "Yükseklik ve enerji değişimi yoksa kütle belirlenemez.",
+  "empty": "Sonucu görmek için bilinen değerleri girin.",
+  "clear": "Temizle",
+  "example": "Örnek dene",
+  "copy": "Hesaplamayı kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız",
+  "limit": "En fazla 24 karakter kullanın. Üs −100 ile 100 arasında olmalıdır."
+}

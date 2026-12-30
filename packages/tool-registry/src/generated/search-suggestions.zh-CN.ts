@@ -3153,6 +3153,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gravitational-force-calculator",
   },
   {
+    category: "science",
+    name: "重力势能计算器",
+    slug: "gravitational-potential-energy-calculator",
+  },
+  {
     category: "finance",
     name: "毛利率与加价率计算器",
     slug: "gross-margin-markup-calculator",

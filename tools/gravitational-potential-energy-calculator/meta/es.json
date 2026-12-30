@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de energía potencial gravitatoria",
+  "description": "Calcula el cambio de energía potencial gravitatoria con ΔU = mgΔh o despeja la masa o el cambio de altura. Usa la gravedad terrestre o introduce otro valor."
+}

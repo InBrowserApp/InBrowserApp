@@ -3153,6 +3153,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gravitational-force-calculator",
   },
   {
+    category: "science",
+    name: "Калькулятор потенциальной энергии в поле тяжести",
+    slug: "gravitational-potential-energy-calculator",
+  },
+  {
     category: "finance",
     name: "Калькулятор валовой маржи и наценки",
     slug: "gross-margin-markup-calculator",

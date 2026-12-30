@@ -833,6 +833,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "gravel-calculator": () => import("@tool/gravel-calculator/page"),
   "gravitational-force-calculator": () =>
     import("@tool/gravitational-force-calculator/page"),
+  "gravitational-potential-energy-calculator": () =>
+    import("@tool/gravitational-potential-energy-calculator/page"),
   "gross-margin-markup-calculator": () =>
     import("@tool/gross-margin-markup-calculator/page"),
   "group-expense-calculator": () =>
