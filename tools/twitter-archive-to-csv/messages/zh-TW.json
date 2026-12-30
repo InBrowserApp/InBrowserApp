@@ -1,0 +1,20 @@
+{
+  "chooseFile": "開啟貼文檔案",
+  "changeFile": "更換檔案",
+  "dropHint": "請先解壓縮 X 封存檔 ZIP。拖入 tweets.js，或同時選擇 data 資料夾中的所有貼文檔案。",
+  "privacy": "檔案留在瀏覽器中。轉換器讀取資料時不會執行指令碼或開啟連結。",
+  "example": "試用範例",
+  "clear": "清除",
+  "download": "下載 CSV",
+  "busy": "正在轉換貼文…",
+  "error": "請選擇解壓縮後的 tweets.js、tweet.js 或 tweets-part 檔案，並檢查檔案是否完整。",
+  "large": "請選擇較少檔案。總計最多 128 MiB 和 100,000 筆記錄。過於複雜的檔案或過大的結果可能超出限制。",
+  "empty": "這些檔案中沒有可讀取的貼文。",
+  "total": "貼文數",
+  "skipped": "已省略的記錄",
+  "preview": "前 10 則貼文。在試算表中將 ID 欄匯入為文字，以保留所有數字。",
+  "time": "時間（UTC）",
+  "content": "貼文文字",
+  "likes": "喜歡",
+  "reposts": "轉發"
+}

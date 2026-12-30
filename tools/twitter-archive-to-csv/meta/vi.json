@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển kho lưu trữ Twitter sang CSV",
+  "description": "Chuyển tweets.js từ kho lưu trữ X (trước đây là Twitter) sang CSV cho Excel hoặc Google Sheets. Gộp tệp bài đăng cùng dấu thời gian, văn bản, ID, lượt thích, đăng lại và liên kết trên thiết bị."
+}

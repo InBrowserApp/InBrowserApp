@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Open post files",
+  "changeFile": "Replace files",
+  "dropHint": "Extract the X archive ZIP first. Drop tweets.js or select all post files from the data folder together.",
+  "privacy": "Files stay in your browser. The converter reads data without running scripts or opening links.",
+  "example": "Try an example",
+  "clear": "Clear",
+  "download": "Download CSV",
+  "busy": "Converting posts…",
+  "error": "Select tweets.js, tweet.js or tweets-part files from the extracted archive. Check that the files are complete.",
+  "large": "Select fewer files. Use up to 128 MiB and 100,000 records in total. Very complex files or large results may exceed the limit.",
+  "empty": "No readable posts found in these files.",
+  "total": "Posts",
+  "skipped": "Records omitted",
+  "preview": "First 10 posts. Import ID columns as text in your spreadsheet to keep every digit.",
+  "time": "Time (UTC)",
+  "content": "Post text",
+  "likes": "Likes",
+  "reposts": "Reposts"
+}

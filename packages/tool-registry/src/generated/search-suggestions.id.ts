@@ -7668,6 +7668,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tv-size-distance-calculator",
   },
   {
+    category: "spreadsheet",
+    name: "Konversi Arsip Twitter ke CSV",
+    slug: "twitter-archive-to-csv",
+  },
+  {
     category: "math",
     name: "Kalkulator Uji t Dua Sampel",
     slug: "two-sample-t-test-calculator",

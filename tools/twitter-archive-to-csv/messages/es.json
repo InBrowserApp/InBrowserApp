@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Abrir archivos de publicaciones",
+  "changeFile": "Reemplazar archivos",
+  "dropHint": "Extrae primero el ZIP del archivo de X. Arrastra tweets.js o selecciona juntos todos los archivos de publicaciones de la carpeta data.",
+  "privacy": "Los archivos permanecen en tu navegador. El conversor lee los datos sin ejecutar scripts ni abrir enlaces.",
+  "example": "Probar un ejemplo",
+  "clear": "Borrar",
+  "download": "Descargar CSV",
+  "busy": "Convirtiendo publicaciones…",
+  "error": "Selecciona tweets.js, tweet.js o archivos tweets-part del archivo extraído. Comprueba que estén completos.",
+  "large": "Selecciona menos archivos. Usa hasta 128 MiB y 100.000 registros en total. Los archivos muy complejos o resultados grandes pueden superar el límite.",
+  "empty": "No se encontraron publicaciones legibles en estos archivos.",
+  "total": "Publicaciones",
+  "skipped": "Registros omitidos",
+  "preview": "Primeras 10 publicaciones. Importa las columnas de ID como texto en la hoja de cálculo para conservar todos los dígitos.",
+  "time": "Hora (UTC)",
+  "content": "Texto de la publicación",
+  "likes": "Me gusta",
+  "reposts": "Republicaciones"
+}

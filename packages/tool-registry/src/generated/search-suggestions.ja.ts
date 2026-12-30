@@ -7668,6 +7668,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tv-size-distance-calculator",
   },
   {
+    category: "spreadsheet",
+    name: "TwitterアーカイブをCSVに変換",
+    slug: "twitter-archive-to-csv",
+  },
+  {
     category: "math",
     name: "2標本t検定計算機",
     slug: "two-sample-t-test-calculator",

@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Ouvrir les fichiers de posts",
+  "changeFile": "Remplacer les fichiers",
+  "dropHint": "Extrayez d’abord le ZIP des archives X. Déposez tweets.js ou sélectionnez ensemble tous les fichiers de posts du dossier data.",
+  "privacy": "Les fichiers restent dans votre navigateur. Le convertisseur lit les données sans exécuter de scripts ni ouvrir de liens.",
+  "example": "Essayer un exemple",
+  "clear": "Effacer",
+  "download": "Télécharger le CSV",
+  "busy": "Conversion des posts…",
+  "error": "Sélectionnez tweets.js, tweet.js ou les fichiers tweets-part de l’archive extraite. Vérifiez qu’ils sont complets.",
+  "large": "Sélectionnez moins de fichiers. Utilisez au maximum 128 MiB et 100 000 enregistrements au total. Des fichiers très complexes ou résultats volumineux peuvent dépasser la limite.",
+  "empty": "Aucun post lisible trouvé dans ces fichiers.",
+  "total": "Posts",
+  "skipped": "Enregistrements omis",
+  "preview": "10 premiers posts. Importez les colonnes d’ID comme texte dans le tableur pour conserver tous les chiffres.",
+  "time": "Heure (UTC)",
+  "content": "Texte du post",
+  "likes": "J’aime",
+  "reposts": "Reposts"
+}

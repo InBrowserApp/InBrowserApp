@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Otwórz pliki postów",
+  "changeFile": "Zastąp pliki",
+  "dropHint": "Najpierw rozpakuj ZIP archiwum X. Upuść tweets.js lub wybierz razem wszystkie pliki postów z folderu data.",
+  "privacy": "Pliki pozostają w przeglądarce. Konwerter odczytuje dane bez uruchamiania skryptów i otwierania linków.",
+  "example": "Wypróbuj przykład",
+  "clear": "Wyczyść",
+  "download": "Pobierz CSV",
+  "busy": "Konwertowanie postów…",
+  "error": "Wybierz tweets.js, tweet.js lub pliki tweets-part z rozpakowanego archiwum. Sprawdź, czy są kompletne.",
+  "large": "Wybierz mniej plików. Użyj maksymalnie 128 MiB i 100 000 rekordów łącznie. Bardzo złożone pliki lub duże wyniki mogą przekroczyć limit.",
+  "empty": "Nie znaleziono czytelnych postów.",
+  "total": "Posty",
+  "skipped": "Pominięte rekordy",
+  "preview": "Pierwsze 10 postów. Importuj kolumny ID jako tekst, aby zachować wszystkie cyfry.",
+  "time": "Czas (UTC)",
+  "content": "Tekst posta",
+  "likes": "Polubienia",
+  "reposts": "Ponowne publikacje"
+}

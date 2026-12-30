@@ -1,0 +1,4 @@
+{
+  "name": "Archivo de Twitter a CSV",
+  "description": "Convierte tweets.js de un archivo de X (Twitter) a CSV para Excel o Google Sheets. Combina archivos localmente con fechas, texto, ID, Me gusta, republicaciones y enlaces."
+}

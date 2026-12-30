@@ -1,0 +1,20 @@
+{
+  "chooseFile": "打开帖子文件",
+  "changeFile": "替换文件",
+  "dropHint": "请先解压 X 档案 ZIP。拖入 tweets.js，或同时选择 data 文件夹中的所有帖子文件。",
+  "privacy": "文件保留在浏览器中。转换器读取数据时不会运行脚本或打开链接。",
+  "example": "试用示例",
+  "clear": "清除",
+  "download": "下载 CSV",
+  "busy": "正在转换帖子…",
+  "error": "请选择解压后的 tweets.js、tweet.js 或 tweets-part 文件，并检查文件是否完整。",
+  "large": "请选择较少文件。总计最多 128 MiB 和 100,000 条记录。过于复杂的文件或过大的结果可能超出限制。",
+  "empty": "这些文件中没有可读取的帖子。",
+  "total": "帖子数",
+  "skipped": "已省略的记录",
+  "preview": "前 10 条帖子。在电子表格中将 ID 列作为文本导入，以保留所有数字。",
+  "time": "时间（UTC）",
+  "content": "帖子文本",
+  "likes": "点赞",
+  "reposts": "转发"
+}

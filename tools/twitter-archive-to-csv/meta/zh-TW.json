@@ -1,0 +1,4 @@
+{
+  "name": "Twitter 封存檔轉 CSV",
+  "description": "將 X（Twitter）封存檔中的 tweets.js 轉換為適用於 Excel 或 Google 試算表的 CSV。在本機合併貼文檔案，保留時間戳記、文字、ID、喜歡、轉發和連結。"
+}

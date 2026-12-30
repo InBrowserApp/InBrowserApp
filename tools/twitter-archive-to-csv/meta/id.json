@@ -1,0 +1,4 @@
+{
+  "name": "Konversi Arsip Twitter ke CSV",
+  "description": "Ubah tweets.js dari arsip X (Twitter) menjadi CSV untuk Excel atau Google Sheets. Gabungkan file postingan di perangkat Anda beserta stempel waktu, teks, ID, suka, postingan ulang, dan tautan."
+}

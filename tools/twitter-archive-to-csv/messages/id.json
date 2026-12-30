@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Buka file postingan",
+  "changeFile": "Ganti file",
+  "dropHint": "Ekstrak ZIP arsip X terlebih dahulu. Letakkan tweets.js di sini atau pilih semua file postingan di folder data sekaligus.",
+  "privacy": "File tetap di peramban Anda. Alat ini membaca data tanpa menjalankan skrip atau membuka tautan.",
+  "example": "Coba contoh",
+  "clear": "Bersihkan",
+  "download": "Unduh CSV",
+  "busy": "Mengonversi postingan…",
+  "error": "Pilih tweets.js, tweet.js, atau file tweets-part dari arsip yang sudah diekstrak. Pastikan file lengkap.",
+  "large": "Pilih lebih sedikit file. Batas totalnya 128 MiB dan 100.000 entri. File yang sangat rumit atau hasil yang besar juga dapat melampaui batas.",
+  "empty": "Tidak ada postingan yang dapat dibaca dalam file ini.",
+  "total": "Postingan",
+  "skipped": "Entri yang dilewati",
+  "preview": "Pratinjau menampilkan 10 postingan pertama. Impor kolom ID sebagai teks di lembar kerja agar semua digit tetap utuh.",
+  "time": "Waktu (UTC)",
+  "content": "Teks postingan",
+  "likes": "Suka",
+  "reposts": "Postingan ulang"
+}

@@ -7668,6 +7668,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tv-size-distance-calculator",
   },
   {
+    category: "spreadsheet",
+    name: "Twitter Archive to CSV",
+    slug: "twitter-archive-to-csv",
+  },
+  {
     category: "math",
     name: "Two-Sample t-Test Calculator",
     slug: "two-sample-t-test-calculator",

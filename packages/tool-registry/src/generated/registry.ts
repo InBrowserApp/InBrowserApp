@@ -206938,6 +206938,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "twitter-archive-to-csv",
+    category: "spreadsheet",
+    secondaryCategories: ["json"],
+    icon: "at-sign",
+    tags: [
+      "Twitter archive to CSV",
+      "X archive",
+      "tweets.js",
+      "tweet.js",
+      "export tweets",
+      "Twitter data",
+      "Excel",
+      "posts",
+      "tweet history",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل أرشيف تويتر إلى CSV",
+        description:
+          "حوّل ملف tweets.js من أرشيف X (تويتر) إلى CSV لبرنامج Excel أو جداول بيانات Google. ادمج ملفات المنشورات على جهازك مع الطوابع الزمنية والنصوص والمعرّفات والإعجابات وإعادات النشر والروابط.",
+      },
+      de: {
+        name: "Twitter-Archiv in CSV umwandeln",
+        description:
+          "Konvertiere tweets.js aus einem X-Archiv lokal in CSV für Excel oder Google Sheets mit Zeitstempeln, Text und IDs.",
+      },
+      en: {
+        name: "Twitter Archive to CSV",
+        description:
+          "Convert tweets.js from an X (Twitter) archive to CSV for Excel or Google Sheets. Combine post files locally with timestamps, text, IDs, likes, reposts and links.",
+      },
+      es: {
+        name: "Archivo de Twitter a CSV",
+        description:
+          "Convierte tweets.js de un archivo de X (Twitter) a CSV para Excel o Google Sheets. Combina archivos localmente con fechas, texto, ID, Me gusta, republicaciones y enlaces.",
+      },
+      fr: {
+        name: "Archives Twitter en CSV",
+        description:
+          "Convertissez tweets.js d’une archive X (Twitter) en CSV pour Excel ou Google Sheets. Combinez localement les fichiers avec dates, texte, ID, mentions J’aime, reposts et liens.",
+      },
+      he: {
+        name: "המרת ארכיון טוויטר ל־CSV",
+        description:
+          "המירו את tweets.js מארכיון X (טוויטר) ל־CSV עבור Excel או Google Sheets. אחדו קובצי פוסטים במכשיר שלכם עם חותמות זמן, טקסט, מזהים, לייקים, פרסומים חוזרים וקישורים.",
+      },
+      hi: {
+        name: "Twitter आर्काइव को CSV में बदलें",
+        description:
+          "X (Twitter) आर्काइव की tweets.js फ़ाइल को Excel या Google Sheets के लिए CSV में बदलें। टाइमस्टैम्प, टेक्स्ट, आईडी, लाइक, रीपोस्ट और लिंक के साथ पोस्ट की फ़ाइलें अपने डिवाइस पर जोड़ें।",
+      },
+      id: {
+        name: "Konversi Arsip Twitter ke CSV",
+        description:
+          "Ubah tweets.js dari arsip X (Twitter) menjadi CSV untuk Excel atau Google Sheets. Gabungkan file postingan di perangkat Anda beserta stempel waktu, teks, ID, suka, postingan ulang, dan tautan.",
+      },
+      it: {
+        name: "Archivio Twitter in CSV",
+        description:
+          "Converti tweets.js di un archivio X (Twitter) in CSV per Excel o Google Sheets. Combina localmente file con timestamp, testo, ID, Mi piace, repost e link.",
+      },
+      ja: {
+        name: "TwitterアーカイブをCSVに変換",
+        description:
+          "X（旧Twitter）のアーカイブのtweets.jsをExcelやGoogleスプレッドシート用CSVに変換。時刻、本文、ID、いいね、リポスト、リンクを含むファイルをローカルでまとめます。",
+      },
+      ko: {
+        name: "Twitter 아카이브를 CSV로 변환",
+        description:
+          "X(구 Twitter) 아카이브의 tweets.js를 Excel 또는 Google 스프레드시트용 CSV로 변환합니다. 타임스탬프, 텍스트, ID, 마음에 들어요, 재게시와 링크를 로컬에서 합칩니다.",
+      },
+      ms: {
+        name: "Tukar Arkib Twitter kepada CSV",
+        description:
+          "Tukar tweets.js daripada arkib X (Twitter) kepada CSV untuk Excel atau Google Sheets. Gabungkan fail hantaran pada peranti anda bersama cap masa, teks, ID, bilangan suka, hantaran semula dan pautan.",
+      },
+      nl: {
+        name: "Twitter-archief naar CSV",
+        description:
+          "Converteer tweets.js uit een X-archief lokaal naar CSV voor Excel of Google Sheets met tijdstempels, tekst en ID’s.",
+      },
+      no: {
+        name: "Twitter-arkiv til CSV",
+        description:
+          "Konverter tweets.js fra et X-arkiv lokalt til CSV for Excel eller Google Sheets med tidsstempler, tekst og ID-er.",
+      },
+      pl: {
+        name: "Archiwum Twittera do CSV",
+        description:
+          "Konwertuj lokalnie tweets.js z archiwum X do CSV dla Excela lub Arkuszy Google ze znacznikami czasu, tekstem i ID.",
+      },
+      pt: {
+        name: "Arquivo do Twitter para CSV",
+        description:
+          "Converta tweets.js de um arquivo do X (Twitter) para CSV no Excel ou Google Sheets. Combine arquivos localmente com datas, texto, IDs, curtidas, reposts e links.",
+      },
+      ru: {
+        name: "Архив Twitter в CSV",
+        description:
+          "Преобразуйте tweets.js из архива X в CSV для Excel или Google Sheets локально с временными метками, текстом и ID.",
+      },
+      sv: {
+        name: "Twitter-arkiv till CSV",
+        description:
+          "Konvertera tweets.js från ett X-arkiv lokalt till CSV för Excel eller Google Sheets med tidsstämplar, text och ID:n.",
+      },
+      th: {
+        name: "แปลงคลัง Twitter เป็น CSV",
+        description:
+          "แปลง tweets.js จากคลัง X (เดิมคือ Twitter) เป็น CSV สำหรับ Excel หรือ Google Sheets รวมไฟล์โพสต์พร้อมเวลา ข้อความ ID ยอดถูกใจ รีโพสต์ และลิงก์ในเครื่อง",
+      },
+      tr: {
+        name: "Twitter Arşivini CSV’ye Dönüştür",
+        description:
+          "X (Twitter) arşivindeki tweets.js dosyasını Excel veya Google Sheets için CSV’ye dönüştürün. Gönderi dosyalarını zaman damgaları, metin, kimlikler, beğeniler ve bağlantılarla yerel olarak birleştirin.",
+      },
+      vi: {
+        name: "Chuyển kho lưu trữ Twitter sang CSV",
+        description:
+          "Chuyển tweets.js từ kho lưu trữ X (trước đây là Twitter) sang CSV cho Excel hoặc Google Sheets. Gộp tệp bài đăng cùng dấu thời gian, văn bản, ID, lượt thích, đăng lại và liên kết trên thiết bị.",
+      },
+      "zh-CN": {
+        name: "Twitter 档案转 CSV",
+        description:
+          "将 X（Twitter）档案中的 tweets.js 转换为适用于 Excel 或 Google 表格的 CSV。在本地合并帖子文件，保留时间戳、文本、ID、点赞、转发和链接。",
+      },
+      "zh-TW": {
+        name: "Twitter 封存檔轉 CSV",
+        description:
+          "將 X（Twitter）封存檔中的 tweets.js 轉換為適用於 Excel 或 Google 試算表的 CSV。在本機合併貼文檔案，保留時間戳記、文字、ID、喜歡、轉發和連結。",
+      },
+    },
+    relatedTools: [
+      "csv-editor",
+      "csv-column-redactor",
+      "instagram-messages-to-csv",
+      "json-to-csv-converter",
+    ],
+  },
+  {
     slug: "two-sample-t-test-calculator",
     category: "math",
     icon: "chart-bar",
@@ -434556,6 +434696,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "projector-throw-distance-calculator",
       "room-layout-planner",
       "aspect-ratio-calculator",
+    ],
+  },
+  "twitter-archive-to-csv": {
+    slug: "twitter-archive-to-csv",
+    category: "spreadsheet",
+    secondaryCategories: ["json"],
+    icon: "at-sign",
+    tags: [
+      "Twitter archive to CSV",
+      "X archive",
+      "tweets.js",
+      "tweet.js",
+      "export tweets",
+      "Twitter data",
+      "Excel",
+      "posts",
+      "tweet history",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل أرشيف تويتر إلى CSV",
+        description:
+          "حوّل ملف tweets.js من أرشيف X (تويتر) إلى CSV لبرنامج Excel أو جداول بيانات Google. ادمج ملفات المنشورات على جهازك مع الطوابع الزمنية والنصوص والمعرّفات والإعجابات وإعادات النشر والروابط.",
+      },
+      de: {
+        name: "Twitter-Archiv in CSV umwandeln",
+        description:
+          "Konvertiere tweets.js aus einem X-Archiv lokal in CSV für Excel oder Google Sheets mit Zeitstempeln, Text und IDs.",
+      },
+      en: {
+        name: "Twitter Archive to CSV",
+        description:
+          "Convert tweets.js from an X (Twitter) archive to CSV for Excel or Google Sheets. Combine post files locally with timestamps, text, IDs, likes, reposts and links.",
+      },
+      es: {
+        name: "Archivo de Twitter a CSV",
+        description:
+          "Convierte tweets.js de un archivo de X (Twitter) a CSV para Excel o Google Sheets. Combina archivos localmente con fechas, texto, ID, Me gusta, republicaciones y enlaces.",
+      },
+      fr: {
+        name: "Archives Twitter en CSV",
+        description:
+          "Convertissez tweets.js d’une archive X (Twitter) en CSV pour Excel ou Google Sheets. Combinez localement les fichiers avec dates, texte, ID, mentions J’aime, reposts et liens.",
+      },
+      he: {
+        name: "המרת ארכיון טוויטר ל־CSV",
+        description:
+          "המירו את tweets.js מארכיון X (טוויטר) ל־CSV עבור Excel או Google Sheets. אחדו קובצי פוסטים במכשיר שלכם עם חותמות זמן, טקסט, מזהים, לייקים, פרסומים חוזרים וקישורים.",
+      },
+      hi: {
+        name: "Twitter आर्काइव को CSV में बदलें",
+        description:
+          "X (Twitter) आर्काइव की tweets.js फ़ाइल को Excel या Google Sheets के लिए CSV में बदलें। टाइमस्टैम्प, टेक्स्ट, आईडी, लाइक, रीपोस्ट और लिंक के साथ पोस्ट की फ़ाइलें अपने डिवाइस पर जोड़ें।",
+      },
+      id: {
+        name: "Konversi Arsip Twitter ke CSV",
+        description:
+          "Ubah tweets.js dari arsip X (Twitter) menjadi CSV untuk Excel atau Google Sheets. Gabungkan file postingan di perangkat Anda beserta stempel waktu, teks, ID, suka, postingan ulang, dan tautan.",
+      },
+      it: {
+        name: "Archivio Twitter in CSV",
+        description:
+          "Converti tweets.js di un archivio X (Twitter) in CSV per Excel o Google Sheets. Combina localmente file con timestamp, testo, ID, Mi piace, repost e link.",
+      },
+      ja: {
+        name: "TwitterアーカイブをCSVに変換",
+        description:
+          "X（旧Twitter）のアーカイブのtweets.jsをExcelやGoogleスプレッドシート用CSVに変換。時刻、本文、ID、いいね、リポスト、リンクを含むファイルをローカルでまとめます。",
+      },
+      ko: {
+        name: "Twitter 아카이브를 CSV로 변환",
+        description:
+          "X(구 Twitter) 아카이브의 tweets.js를 Excel 또는 Google 스프레드시트용 CSV로 변환합니다. 타임스탬프, 텍스트, ID, 마음에 들어요, 재게시와 링크를 로컬에서 합칩니다.",
+      },
+      ms: {
+        name: "Tukar Arkib Twitter kepada CSV",
+        description:
+          "Tukar tweets.js daripada arkib X (Twitter) kepada CSV untuk Excel atau Google Sheets. Gabungkan fail hantaran pada peranti anda bersama cap masa, teks, ID, bilangan suka, hantaran semula dan pautan.",
+      },
+      nl: {
+        name: "Twitter-archief naar CSV",
+        description:
+          "Converteer tweets.js uit een X-archief lokaal naar CSV voor Excel of Google Sheets met tijdstempels, tekst en ID’s.",
+      },
+      no: {
+        name: "Twitter-arkiv til CSV",
+        description:
+          "Konverter tweets.js fra et X-arkiv lokalt til CSV for Excel eller Google Sheets med tidsstempler, tekst og ID-er.",
+      },
+      pl: {
+        name: "Archiwum Twittera do CSV",
+        description:
+          "Konwertuj lokalnie tweets.js z archiwum X do CSV dla Excela lub Arkuszy Google ze znacznikami czasu, tekstem i ID.",
+      },
+      pt: {
+        name: "Arquivo do Twitter para CSV",
+        description:
+          "Converta tweets.js de um arquivo do X (Twitter) para CSV no Excel ou Google Sheets. Combine arquivos localmente com datas, texto, IDs, curtidas, reposts e links.",
+      },
+      ru: {
+        name: "Архив Twitter в CSV",
+        description:
+          "Преобразуйте tweets.js из архива X в CSV для Excel или Google Sheets локально с временными метками, текстом и ID.",
+      },
+      sv: {
+        name: "Twitter-arkiv till CSV",
+        description:
+          "Konvertera tweets.js från ett X-arkiv lokalt till CSV för Excel eller Google Sheets med tidsstämplar, text och ID:n.",
+      },
+      th: {
+        name: "แปลงคลัง Twitter เป็น CSV",
+        description:
+          "แปลง tweets.js จากคลัง X (เดิมคือ Twitter) เป็น CSV สำหรับ Excel หรือ Google Sheets รวมไฟล์โพสต์พร้อมเวลา ข้อความ ID ยอดถูกใจ รีโพสต์ และลิงก์ในเครื่อง",
+      },
+      tr: {
+        name: "Twitter Arşivini CSV’ye Dönüştür",
+        description:
+          "X (Twitter) arşivindeki tweets.js dosyasını Excel veya Google Sheets için CSV’ye dönüştürün. Gönderi dosyalarını zaman damgaları, metin, kimlikler, beğeniler ve bağlantılarla yerel olarak birleştirin.",
+      },
+      vi: {
+        name: "Chuyển kho lưu trữ Twitter sang CSV",
+        description:
+          "Chuyển tweets.js từ kho lưu trữ X (trước đây là Twitter) sang CSV cho Excel hoặc Google Sheets. Gộp tệp bài đăng cùng dấu thời gian, văn bản, ID, lượt thích, đăng lại và liên kết trên thiết bị.",
+      },
+      "zh-CN": {
+        name: "Twitter 档案转 CSV",
+        description:
+          "将 X（Twitter）档案中的 tweets.js 转换为适用于 Excel 或 Google 表格的 CSV。在本地合并帖子文件，保留时间戳、文本、ID、点赞、转发和链接。",
+      },
+      "zh-TW": {
+        name: "Twitter 封存檔轉 CSV",
+        description:
+          "將 X（Twitter）封存檔中的 tweets.js 轉換為適用於 Excel 或 Google 試算表的 CSV。在本機合併貼文檔案，保留時間戳記、文字、ID、喜歡、轉發和連結。",
+      },
+    },
+    relatedTools: [
+      "csv-editor",
+      "csv-column-redactor",
+      "instagram-messages-to-csv",
+      "json-to-csv-converter",
     ],
   },
   "two-sample-t-test-calculator": {

@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Mở tệp bài đăng",
+  "changeFile": "Thay tệp",
+  "dropHint": "Giải nén ZIP kho lưu trữ X trước. Thả tweets.js hoặc chọn cùng lúc tất cả tệp bài đăng trong thư mục data.",
+  "privacy": "Tệp ở trong trình duyệt. Công cụ đọc dữ liệu mà không chạy tập lệnh hay mở liên kết.",
+  "example": "Dùng thử ví dụ",
+  "clear": "Xóa",
+  "download": "Tải CSV",
+  "busy": "Đang chuyển đổi bài đăng…",
+  "error": "Chọn tweets.js, tweet.js hoặc các tệp tweets-part từ kho đã giải nén. Kiểm tra các tệp đầy đủ.",
+  "large": "Chọn ít tệp hơn. Dùng tổng cộng tối đa 128 MiB và 100,000 bản ghi. Tệp rất phức tạp hoặc kết quả lớn có thể vượt giới hạn.",
+  "empty": "Không tìm thấy bài đăng đọc được trong các tệp này.",
+  "total": "Bài đăng",
+  "skipped": "Bản ghi bị bỏ qua",
+  "preview": "10 bài đăng đầu tiên. Nhập các cột ID dưới dạng văn bản trong bảng tính để giữ mọi chữ số.",
+  "time": "Thời gian (UTC)",
+  "content": "Nội dung bài đăng",
+  "likes": "Lượt thích",
+  "reposts": "Lượt đăng lại"
+}

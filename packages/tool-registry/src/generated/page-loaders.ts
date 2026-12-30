@@ -2014,6 +2014,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/tuck-end-box-dieline-generator/page"),
   "tv-size-distance-calculator": () =>
     import("@tool/tv-size-distance-calculator/page"),
+  "twitter-archive-to-csv": () => import("@tool/twitter-archive-to-csv/page"),
   "two-sample-t-test-calculator": () =>
     import("@tool/two-sample-t-test-calculator/page"),
   "txt-to-docx-converter": () => import("@tool/txt-to-docx-converter/page"),

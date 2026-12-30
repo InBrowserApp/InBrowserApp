@@ -1,0 +1,4 @@
+{
+  "name": "Twitter 아카이브를 CSV로 변환",
+  "description": "X(구 Twitter) 아카이브의 tweets.js를 Excel 또는 Google 스프레드시트용 CSV로 변환합니다. 타임스탬프, 텍스트, ID, 마음에 들어요, 재게시와 링크를 로컬에서 합칩니다."
+}

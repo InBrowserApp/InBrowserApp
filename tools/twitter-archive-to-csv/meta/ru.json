@@ -1,0 +1,4 @@
+{
+  "name": "Архив Twitter в CSV",
+  "description": "Преобразуйте tweets.js из архива X в CSV для Excel или Google Sheets локально с временными метками, текстом и ID."
+}

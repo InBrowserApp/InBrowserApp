@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Postbestanden openen",
+  "changeFile": "Bestanden vervangen",
+  "dropHint": "Pak eerst de X-archief-ZIP uit. Sleep tweets.js hierheen of selecteer alle postbestanden uit de map data samen.",
+  "privacy": "Bestanden blijven in je browser. De converter leest gegevens zonder scripts uit te voeren of links te openen.",
+  "example": "Voorbeeld proberen",
+  "clear": "Wissen",
+  "download": "CSV downloaden",
+  "busy": "Posts converteren…",
+  "error": "Selecteer tweets.js, tweet.js of tweets-part-bestanden uit het uitgepakte archief. Controleer of ze volledig zijn.",
+  "large": "Selecteer minder bestanden. Gebruik maximaal 128 MiB en 100.000 records totaal. Zeer complexe bestanden of grote resultaten kunnen de limiet overschrijden.",
+  "empty": "Geen leesbare posts gevonden.",
+  "total": "Posts",
+  "skipped": "Overgeslagen records",
+  "preview": "Eerste 10 posts. Importeer ID-kolommen als tekst om alle cijfers te behouden.",
+  "time": "Tijd (UTC)",
+  "content": "Posttekst",
+  "likes": "Likes",
+  "reposts": "Reposts"
+}

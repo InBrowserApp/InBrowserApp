@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Buka fail hantaran",
+  "changeFile": "Gantikan fail",
+  "dropHint": "Ekstrak fail ZIP arkib X dahulu. Lepaskan tweets.js di sini atau pilih semua fail hantaran dalam folder data serentak.",
+  "privacy": "Fail kekal dalam pelayar anda. Alat ini membaca data tanpa menjalankan skrip atau membuka pautan.",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "download": "Muat turun CSV",
+  "busy": "Menukar hantaran…",
+  "error": "Pilih tweets.js, tweet.js atau fail tweets-part daripada arkib yang telah diekstrak. Pastikan fail lengkap.",
+  "large": "Pilih lebih sedikit fail. Had keseluruhan ialah 128 MiB dan 100,000 rekod. Fail yang sangat rumit atau hasil yang besar mungkin melebihi had.",
+  "empty": "Tiada hantaran yang boleh dibaca dalam fail ini.",
+  "total": "Hantaran",
+  "skipped": "Rekod yang dilangkau",
+  "preview": "Pratonton memaparkan 10 hantaran pertama. Import lajur ID sebagai teks dalam hamparan untuk mengekalkan semua digit.",
+  "time": "Masa (UTC)",
+  "content": "Teks hantaran",
+  "likes": "Suka",
+  "reposts": "Hantaran semula"
+}
