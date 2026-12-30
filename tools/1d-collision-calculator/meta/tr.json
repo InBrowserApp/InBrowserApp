@@ -1,0 +1,4 @@
+{
+  "name": "Tek Boyutlu Çarpışma Hesaplayıcı",
+  "description": "İki cismin son hızlarını, toplam momentumu ve kinetik enerji kaybını hesaplayın. Esnek veya tam esnek olmayan çarpışmayı seçin ya da geri verme katsayısını girin."
+}

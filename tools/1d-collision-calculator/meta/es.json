@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de colisiones en una dimensión",
+  "description": "Calcula ambas velocidades finales, el momento lineal total y la energía cinética perdida en un choque elástico o perfectamente inelástico, o indica el coeficiente de restitución."
+}

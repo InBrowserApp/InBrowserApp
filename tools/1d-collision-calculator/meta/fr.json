@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de collision à une dimension",
+  "description": "Calculez les deux vitesses finales, la quantité de mouvement totale et la perte d’énergie cinétique. Choisissez un choc élastique, un choc mou ou un coefficient de restitution."
+}

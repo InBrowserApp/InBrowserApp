@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore di urti unidimensionali",
+  "description": "Calcola le due velocità finali, la quantità di moto totale e l’energia cinetica persa. Scegli un urto elastico o completamente anelastico oppure imposta il coefficiente di restituzione."
+}
