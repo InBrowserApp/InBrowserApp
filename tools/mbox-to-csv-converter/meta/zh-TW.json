@@ -1,0 +1,4 @@
+{
+  "name": "MBOX 轉 CSV",
+  "description": "將透過 Google Takeout 匯出的 Gmail 郵件、Thunderbird 或 Apple Mail 信箱中的郵件標頭轉成 CSV。在本機預覽日期、寄件者、收件者、主旨和郵件 ID。"
+}

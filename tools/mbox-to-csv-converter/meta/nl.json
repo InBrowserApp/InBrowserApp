@@ -1,0 +1,4 @@
+{
+  "name": "MBOX naar CSV converteren",
+  "description": "Exporteer e-mailkoppen van Gmail via Google Takeout, Thunderbird of Apple Mail naar CSV. Bekijk datums, afzenders, ontvangers, onderwerpen en bericht-ID’s op je apparaat."
+}

@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Välj MBOX-fil",
+  "changeFile": "Välj en annan fil",
+  "dropHint": "eller släpp filen här",
+  "privacy": "Brevlådefilen stannar på din enhet.",
+  "sample": "Prova ett exempel",
+  "indexing": "Läser in brevlådan…",
+  "cancel": "Avbryt",
+  "messageCount": "Antal meddelanden",
+  "preview": "Förhandsgranskning",
+  "limited": "De första 10 meddelandena visas. CSV-filen innehåller alla meddelanden.",
+  "download": "Ladda ner CSV",
+  "date": "Datum",
+  "from": "Från",
+  "to": "Till",
+  "subject": "Ämne",
+  "messageId": "Meddelande-ID",
+  "invalid": "Inga MBOX-meddelanden hittades. Packa upp ZIP-filer först. För Thunderbird väljer du brevlådefilen utan filändelsen .msf.",
+  "failed": "Det gick inte att skapa CSV-filen. Prova med en mindre brevlåda eller stäng andra flikar och försök igen."
+}

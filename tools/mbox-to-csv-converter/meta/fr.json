@@ -1,0 +1,4 @@
+{
+  "name": "Convertisseur MBOX en CSV",
+  "description": "Exportez en CSV les en-têtes des e-mails de Gmail via Google Takeout, de Thunderbird ou d’Apple Mail. Vérifiez dates, expéditeurs, destinataires, objets et identifiants en local."
+}

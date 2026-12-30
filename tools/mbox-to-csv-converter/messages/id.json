@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Pilih file MBOX",
+  "changeFile": "Pilih file lain",
+  "dropHint": "atau seret file kotak surat ke sini",
+  "privacy": "Kotak surat Anda tetap di perangkat ini.",
+  "sample": "Coba file contoh",
+  "indexing": "Membaca kotak surat…",
+  "cancel": "Batal",
+  "messageCount": "Total pesan",
+  "preview": "Pratinjau",
+  "limited": "10 pesan pertama ditampilkan. CSV mencakup semua pesan.",
+  "download": "Unduh CSV",
+  "date": "Tanggal",
+  "from": "Dari",
+  "to": "Kepada",
+  "subject": "Subjek",
+  "messageId": "ID pesan",
+  "invalid": "Tidak ada pesan MBOX yang ditemukan. Ekstrak file ZIP terlebih dahulu. Untuk Thunderbird, pilih file kotak surat tanpa ekstensi .msf.",
+  "failed": "File CSV gagal dibuat. Coba gunakan file kotak surat yang lebih kecil atau tutup tab lain, lalu coba lagi."
+}

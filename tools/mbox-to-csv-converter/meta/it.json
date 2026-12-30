@@ -1,0 +1,4 @@
+{
+  "name": "Convertitore da MBOX a CSV",
+  "description": "Esporta in CSV le intestazioni delle email di Gmail da Google Takeout, Thunderbird o Apple Mail. Verifica date, mittenti, destinatari, oggetti e ID dei messaggi sul dispositivo."
+}

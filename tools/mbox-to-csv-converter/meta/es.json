@@ -1,0 +1,4 @@
+{
+  "name": "Convertidor de MBOX a CSV",
+  "description": "Exporta a CSV los encabezados de Gmail de Google Takeout, Thunderbird o Apple Mail. Revisa fechas, remitentes, destinatarios, asuntos e ID de mensaje en tu dispositivo."
+}

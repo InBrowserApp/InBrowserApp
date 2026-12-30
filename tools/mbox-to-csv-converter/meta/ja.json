@@ -1,0 +1,4 @@
+{
+  "name": "MBOXをCSVに変換",
+  "description": "Google Takeoutで取得したGmailや、Thunderbird、Apple MailのメールヘッダーをCSVに変換。日付、差出人、宛先、件名、メッセージIDを端末上で確認できます。"
+}

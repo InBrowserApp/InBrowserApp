@@ -1,0 +1,4 @@
+{
+  "name": "MBOX in CSV umwandeln",
+  "description": "Exportiere E-Mail-Kopfzeilen aus Gmail über Google Takeout, Thunderbird oder Apple Mail als CSV. Prüfe Datum, Absender, Empfänger, Betreff und Nachrichten-IDs lokal."
+}

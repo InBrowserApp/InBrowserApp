@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển MBOX sang CSV",
+  "description": "Xuất phần đầu thư Gmail từ Google Takeout, Thunderbird hoặc Apple Mail sang CSV. Xem trước ngày, người gửi, người nhận, chủ đề và ID thư ngay trên thiết bị."
+}

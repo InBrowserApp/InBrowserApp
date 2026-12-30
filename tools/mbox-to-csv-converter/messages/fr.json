@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Choisir un fichier MBOX",
+  "changeFile": "Choisir un autre fichier",
+  "dropHint": "ou déposez une boîte aux lettres ici",
+  "privacy": "Votre boîte aux lettres reste sur votre appareil.",
+  "sample": "Essayer un exemple",
+  "indexing": "Lecture de la boîte aux lettres…",
+  "cancel": "Annuler",
+  "messageCount": "Nombre de messages",
+  "preview": "Aperçu",
+  "limited": "Seuls les 10 premiers messages sont affichés. Le CSV les contient tous.",
+  "download": "Télécharger le CSV",
+  "date": "Date",
+  "from": "De",
+  "to": "À",
+  "subject": "Objet",
+  "messageId": "Identifiant du message",
+  "invalid": "Aucun message MBOX trouvé. Décompressez d’abord les fichiers ZIP. Pour Thunderbird, choisissez le fichier de boîte aux lettres sans l’extension .msf.",
+  "failed": "Impossible de créer le CSV. Essayez une boîte aux lettres plus petite ou fermez d’autres onglets avant de réessayer."
+}

@@ -1,0 +1,20 @@
+{
+  "chooseFile": "MBOX-Datei auswählen",
+  "changeFile": "Andere Datei auswählen",
+  "dropHint": "oder eine Postfachdatei hier ablegen",
+  "privacy": "Dein Postfach bleibt auf deinem Gerät.",
+  "sample": "Beispiel ausprobieren",
+  "indexing": "Postfach wird eingelesen …",
+  "cancel": "Abbrechen",
+  "messageCount": "Nachrichten insgesamt",
+  "preview": "Vorschau",
+  "limited": "Die ersten 10 Nachrichten werden angezeigt. Die CSV-Datei enthält alle Nachrichten.",
+  "download": "CSV herunterladen",
+  "date": "Datum",
+  "from": "Von",
+  "to": "An",
+  "subject": "Betreff",
+  "messageId": "Nachrichten-ID",
+  "invalid": "Keine MBOX-Nachrichten gefunden. Entpacke ZIP-Dateien zuerst. Wähle bei Thunderbird die Postfachdatei ohne die Endung .msf.",
+  "failed": "Die CSV-Datei konnte nicht erstellt werden. Versuche es mit einem kleineren Postfach oder schließe andere Tabs und versuche es erneut."
+}

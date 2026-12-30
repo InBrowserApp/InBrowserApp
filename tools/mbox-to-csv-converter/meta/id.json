@@ -1,0 +1,4 @@
+{
+  "name": "Konverter MBOX ke CSV",
+  "description": "Ekspor header email Gmail dari Google Takeout, Thunderbird, atau Apple Mail ke CSV. Tinjau tanggal, pengirim, penerima, subjek, dan ID pesan di perangkat Anda."
+}

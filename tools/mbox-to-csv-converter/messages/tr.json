@@ -1,0 +1,20 @@
+{
+  "chooseFile": "MBOX dosyası seç",
+  "changeFile": "Başka dosya seç",
+  "dropHint": "veya posta kutusu dosyasını buraya bırakın",
+  "privacy": "Posta kutunuz cihazınızda kalır.",
+  "sample": "Örnek dosyayı dene",
+  "indexing": "Posta kutusu okunuyor…",
+  "cancel": "İptal et",
+  "messageCount": "Toplam ileti",
+  "preview": "Önizleme",
+  "limited": "İlk 10 ileti gösteriliyor. CSV tüm iletileri içerir.",
+  "download": "CSV indir",
+  "date": "Tarih",
+  "from": "Gönderen",
+  "to": "Alıcı",
+  "subject": "Konu",
+  "messageId": "İleti kimliği",
+  "invalid": "MBOX iletisi bulunamadı. Önce ZIP dosyalarını çıkarın. Thunderbird için .msf uzantısı olmayan posta kutusu dosyasını seçin.",
+  "failed": "CSV dosyası oluşturulamadı. Daha küçük bir posta kutusu seçin veya diğer sekmeleri kapatıp yeniden deneyin."
+}

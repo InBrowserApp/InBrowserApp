@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Elegir archivo MBOX",
+  "changeFile": "Elegir otro archivo",
+  "dropHint": "o suelta aquí un buzón",
+  "privacy": "Tu buzón permanece en tu dispositivo.",
+  "sample": "Probar con un ejemplo",
+  "indexing": "Leyendo el buzón…",
+  "cancel": "Cancelar",
+  "messageCount": "Total de mensajes",
+  "preview": "Vista previa",
+  "limited": "Se muestran los primeros 10 mensajes. El CSV incluye todos los mensajes.",
+  "download": "Descargar CSV",
+  "date": "Fecha",
+  "from": "De",
+  "to": "Para",
+  "subject": "Asunto",
+  "messageId": "ID del mensaje",
+  "invalid": "No se encontraron mensajes MBOX. Descomprime primero los archivos ZIP. En Thunderbird, elige el archivo del buzón sin la extensión .msf.",
+  "failed": "No se pudo crear el CSV. Prueba con un buzón más pequeño o cierra otras pestañas y vuelve a intentarlo."
+}
