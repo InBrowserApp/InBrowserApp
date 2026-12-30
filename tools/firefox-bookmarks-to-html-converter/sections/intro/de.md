@@ -1,15 +1,15 @@
-## Firefox-Lesezeichensicherung finden
+## Firefox-Lesezeichen-Sicherung finden
 
-Öffne `about:support` in Firefox und suche den Profilordner. Öffne `bookmarkbackups` und kopiere eine datierte `.jsonlz4`-Datei von vor dem Verschwinden der Lesezeichen. Du kannst auch eine manuelle `.json`-Sicherung aus der Bibliothek verwenden. Eine Sitzungswiederherstellungsdatei enthält Tabs und ist hier nicht verwendbar.
+Öffne im vorhandenen Firefox-Profil `about:support` und den Profilordner. Suche in `bookmarkbackups` nach einer Datei wie `bookmarks-2026-04-15_120_example.jsonlz4` und kopiere sie vorab. Auch eine manuelle `.json`-Lesezeichen-Sicherung funktioniert. Sitzungsdateien wie `recovery.jsonlz4` enthalten Tabs und sind nicht geeignet.
 
-## HTML importieren ohne die gesamte Sicherung wiederherzustellen
+## Konvertieren und importieren
 
-Wähle die Sicherung, prüfe die Vorschau und lade HTML herunter. Öffne in Firefox Lesezeichen verwalten, dann Importieren und Sichern und Lesezeichen von HTML importieren. Der [HTML-Import](https://support.mozilla.org/en-US/kb/import-bookmarks-html-file) fügt Lesezeichen hinzu und kann Duplikate erzeugen. Das [Wiederherstellen einer Sicherung](https://support.mozilla.org/en-US/kb/restore-bookmarks-from-backup-or-move-them) ersetzt vorhandene Lesezeichen.
+Wähle die Sicherung aus oder lege sie ab, prüfe Anzahl und Vorschau und lade das HTML herunter. Die Vorschau zeigt höchstens 20 Links; alle unterstützten Links einschließlich Duplikaten und ihrer Ordnerhierarchie bleiben erhalten.
 
-## Was HTML enthält
+Öffne in Firefox **Lesezeichen verwalten → Importieren und Sichern → Lesezeichen von HTML importieren**. Der [HTML-Import](https://support.mozilla.org/de/kb/import-bookmarks-html-file) fügt Lesezeichen hinzu; [Wiederherstellen](https://support.mozilla.org/de/kb/restore-bookmarks-from-backup-or-move-them) ersetzt die aktuelle Sammlung. Zweimaliges Importieren kann Duplikate erzeugen. Auch Chrome und Edge können HTML importieren.
 
-Die Vorschau zeigt bis zu 20 Lesezeichen. Die HTML-Datei enthält auch die Titel und gültige Erstellungsdaten.
+## Inhalt und Datenschutz
 
-Der Konverter behält HTTP- und HTTPS-Links, Ordnerreihenfolge und Duplikate. Interne Abfragen und Links mit eingebetteten Zugangsdaten werden übersprungen. Schlagwörter, Symbole und Trennlinien werden nicht übertragen. Die Konvertierung läuft im Browser. URLs können private Informationen enthalten, bewahre beide Dateien sicher auf.
+Erhalten bleiben Ordnerreihenfolge, Titel, HTTP- und HTTPS-Adressen sowie gültige Erstellungsdaten. Trennlinien, interne Suchen, andere URL-Schemata und Links mit eingebetteten Zugangsdaten werden übersprungen; Schlagwörter, Schlüsselwörter und Symbole entfallen. Die Verarbeitung erfolgt lokal. Bewahre beide Dateien vertraulich auf: Adressen können persönliche Daten oder Zugriffstoken enthalten.
 
-Nutze den [Lesezeichen-zu-CSV-Konverter](../bookmarks-to-csv-converter/) für die Prüfung in einer Tabelle. Für Chromium-Profile nutze den [Chrome- und Edge-Konverter](../chrome-bookmarks-to-html-converter/).
+Für Tabellen nutze [Lesezeichen zu CSV](../bookmarks-to-csv-converter/) mit dem heruntergeladenen HTML. Für Chromium-Profildateien `Bookmarks` oder `Bookmarks.bak` nutze [Chrome-Lesezeichen zu HTML](../chrome-bookmarks-to-html-converter/).

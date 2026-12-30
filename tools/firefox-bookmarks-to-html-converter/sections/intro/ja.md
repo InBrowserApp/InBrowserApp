@@ -1,15 +1,13 @@
-## Firefoxのブックマークバックアップの場所
+## バックアップを探す
 
-Firefoxで `about:support` を開き、プロファイルフォルダーを探します。`bookmarkbackups` を開き、ブックマークが消える前の日付の `.jsonlz4` ファイルをコピーします。ライブラリーから手動作成した `.json` バックアップも使えます。セッション復元ファイルにはタブが含まれ、ここでは使えません。
+Firefox の `about:support` からプロファイルフォルダーを開き、`bookmarkbackups` 内の `bookmarks-2026-04-15_120_example.jsonlz4` のようなファイルを探します。作業前にコピーしてください。手動バックアップの `.json` も使用できます。`recovery.jsonlz4` はタブのセッションファイルなので使えません。
 
-## バックアップ全体を復元せずにHTMLをインポート
+## 変換とインポート
 
-バックアップを選択し、プレビューを確認してHTMLファイルをダウンロードします。Firefoxで「ブックマークを管理」を開き、「インポートとバックアップ」、続いて「HTML からインポート」を選びます。[HTMLのインポート](https://support.mozilla.org/en-US/kb/import-bookmarks-html-file)はブックマークを追加し、重複が生じる場合があります。[バックアップの復元](https://support.mozilla.org/en-US/kb/restore-bookmarks-from-backup-or-move-them)は既存のブックマークを置き換えます。
+バックアップを選択またはドロップし、件数とプレビューを確認して HTML をダウンロードします。プレビューは最大 20 件ですが、対応するリンクは重複も含め、フォルダー階層とともにすべて保持されます。Firefox の **ブックマークを管理 → インポートとバックアップ → HTML からブックマークをインポート**を選択します。[HTML のインポート](https://support.mozilla.org/ja/kb/import-bookmarks-html-file)は追加ですが、[復元](https://support.mozilla.org/ja/kb/restore-bookmarks-from-backup-or-move-them)は現在のブックマークを置き換えます。再インポートすると重複することがあります。Chrome や Edge にもインポートできます。
 
-## HTMLに含まれるもの
+## 保持される内容
 
-プレビューには最大20件のブックマークが表示されます。HTMLファイルにはタイトルと有効な登録日時も保存されます。
+フォルダー順、タイトル、HTTP・HTTPS アドレス、有効な Firefox 作成日時を保持します。区切り、内部検索、他の URL スキーム、認証情報を含むリンクは除外し、タグ、キーワード、アイコンは省略します。処理はローカルで行われます。アドレスに個人情報やアクセストークンが含まれる場合があるため、両ファイルを安全に保管してください。
 
-変換ツールはHTTPとHTTPSのリンク、フォルダーの順序、重複を保持します。内部クエリーと認証情報を含むリンクはスキップします。タグ、アイコン、区切り線は移されません。変換はこのブラウザー内で行われます。URLには個人情報が含まれる場合があるため、両方のファイルを安全に保管してください。
-
-書き出したリンクを表計算で確認するには[ブックマークをCSVに変換](../bookmarks-to-csv-converter/)を使えます。Chromiumプロファイルには [ChromeとEdgeの変換ツール](../chrome-bookmarks-to-html-converter/)を使ってください。
+表計算で確認するにはダウンロードした HTML を[ブックマークから CSV](../bookmarks-to-csv-converter/)に渡します。Chromium の `Bookmarks` または `Bookmarks.bak` には [Chrome ブックマークから HTML](../chrome-bookmarks-to-html-converter/)を使います。

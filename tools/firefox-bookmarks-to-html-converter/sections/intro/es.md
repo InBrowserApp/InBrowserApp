@@ -1,15 +1,15 @@
-## Dónde encontrar una copia de marcadores de Firefox
+## Encontrar una copia de marcadores de Firefox
 
-Abre `about:support` en Firefox y localiza la carpeta del perfil. Abre `bookmarkbackups` y copia un archivo `.jsonlz4` fechado antes de que desaparecieran los marcadores. También puedes usar una copia manual `.json` de la biblioteca. Un archivo de recuperación de sesión contiene pestañas y no sirve aquí.
+Si conservas el perfil de Firefox, abre `about:support` y la carpeta del perfil. Busca en `bookmarkbackups` un archivo como `bookmarks-2026-04-15_120_example.jsonlz4` y cópialo antes de empezar. También sirve una copia manual `.json`. Un archivo de sesión como `recovery.jsonlz4` contiene pestañas y no sirve aquí.
 
-## Importar HTML sin restaurar toda la copia
+## Convertir e importar
 
-Elige la copia, comprueba la vista previa y descarga el archivo HTML. En Firefox, abre Administrar marcadores, luego Importar y respaldar e Importar marcadores. [Importar HTML](https://support.mozilla.org/en-US/kb/import-bookmarks-html-file) añade marcadores y puede crear duplicados. [Restaurar una copia](https://support.mozilla.org/en-US/kb/restore-bookmarks-from-backup-or-move-them) sustituye los marcadores existentes.
+Selecciona o arrastra la copia, comprueba el número y la vista previa y descarga el HTML. La vista previa muestra hasta 20 enlaces; se incluyen todos los enlaces compatibles, duplicados y jerarquía de carpetas.
 
-## Qué contiene el HTML
+En Firefox, abre **Administrar marcadores → Importar y respaldar → Importar marcadores desde HTML**. [Importar HTML](https://support.mozilla.org/es/kb/import-bookmarks-html-file) añade marcadores; [Restaurar](https://support.mozilla.org/es/kb/restore-bookmarks-from-backup-or-move-them) reemplaza la colección actual. Importar dos veces puede crear duplicados. También puedes importar el HTML en Chrome o Edge.
 
-La vista previa muestra hasta 20 marcadores. El HTML incluye los títulos y las fechas de creación válidas.
+## Contenido y privacidad
 
-El conversor conserva los enlaces HTTP y HTTPS, el orden de las carpetas y los duplicados. Omite consultas internas y enlaces con credenciales integradas. No transfiere etiquetas, iconos ni separadores. La conversión se realiza en este navegador. Las URL pueden contener información privada, así que guarda ambos archivos de forma segura.
+Se conservan el orden de carpetas, los títulos, las direcciones HTTP y HTTPS y las fechas de creación válidas. Se omiten separadores, búsquedas internas, otros esquemas de URL y enlaces con credenciales incrustadas, así como etiquetas, palabras clave e iconos. El archivo se procesa localmente. Mantén ambos archivos privados: las direcciones pueden contener datos personales o tokens de acceso.
 
-Usa el [conversor de marcadores a CSV](../bookmarks-to-csv-converter/) para revisar los enlaces en una hoja de cálculo. Para perfiles Chromium usa el [conversor de Chrome y Edge](../chrome-bookmarks-to-html-converter/).
+Para una hoja de cálculo, usa [Marcadores a CSV](../bookmarks-to-csv-converter/) con el HTML descargado. Para archivos de perfil Chromium `Bookmarks` o `Bookmarks.bak`, usa [Marcadores de Chrome a HTML](../chrome-bookmarks-to-html-converter/).

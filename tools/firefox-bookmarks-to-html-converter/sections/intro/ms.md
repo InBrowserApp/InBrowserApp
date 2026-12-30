@@ -1,15 +1,13 @@
-## Di mana mencari sandaran penanda halaman Firefox
+## Cari sandaran
 
-Buka `about:support` dalam Firefox dan cari folder profil. Buka `bookmarkbackups` dan salin fail `.jsonlz4` bertarikh sebelum penanda halaman hilang. Anda juga boleh menggunakan sandaran `.json` manual daripada Perpustakaan. Fail pemulihan sesi mengandungi tab dan tidak boleh digunakan di sini.
+Buka folder profil Firefox melalui `about:support`, dan cari fail seperti `bookmarks-2026-04-15_120_example.jsonlz4` dalam `bookmarkbackups`. Salin sandaran sebelum bermula. Sandaran manual `.json` juga sesuai; `recovery.jsonlz4` ialah fail sesi yang mengandungi tab dan tidak boleh digunakan.
 
-## Import HTML tanpa memulihkan seluruh sandaran
+## Tukar dan import
 
-Pilih sandaran, semak pratonton dan muat turun HTML. Dalam Firefox, buka pengurus penanda halaman, kemudian import dan sandaran dan import penanda halaman daripada HTML. [Import HTML](https://support.mozilla.org/en-US/kb/import-bookmarks-html-file) menambah penanda halaman dan boleh menghasilkan pendua. [Memulihkan sandaran](https://support.mozilla.org/en-US/kb/restore-bookmarks-from-backup-or-move-them) menggantikan penanda halaman sedia ada.
+Pilih atau lepaskan sandaran, semak bilangan dan pratonton, kemudian muat turun HTML. Pratonton menunjukkan sehingga 20 pautan; semua pautan yang disokong termasuk pendua dan hierarki folder dikekalkan. Dalam Firefox pilih **Urus Penanda Halaman → Import dan Sandaran → Import Penanda Halaman daripada HTML**. [Import HTML](https://support.mozilla.org/ms/kb/import-bookmarks-html-file) menambah penanda halaman; [Pulihkan](https://support.mozilla.org/ms/kb/restore-bookmarks-from-backup-or-move-them) menggantikan koleksi semasa. Import dua kali boleh menghasilkan pendua. HTML juga boleh diimport dalam Chrome atau Edge.
 
-## Kandungan HTML
+## Kandungan yang dikekalkan
 
-Pratonton memaparkan sehingga 20 penanda halaman. Fail HTML turut menyimpan tajuk dan tarikh ditambah yang sah.
+Susunan folder, tajuk, alamat HTTP dan HTTPS serta tarikh penciptaan Firefox yang sah dikekalkan. Pemisah, carian dalaman, skema URL lain dan pautan dengan kelayakan dilangkau; tag, kata kunci dan ikon tidak disertakan. Pemprosesan setempat. Simpan kedua-dua fail secara peribadi kerana alamat mungkin mengandungi maklumat peribadi atau token akses.
 
-Penukar mengekalkan pautan HTTP dan HTTPS, susunan folder serta pendua. Ia melangkau pertanyaan dalaman dan pautan dengan bukti kelayakan terbenam. Tag, ikon dan pemisah tidak dipindahkan. Penukaran berlaku dalam pelayar ini. URL boleh mengandungi maklumat peribadi, jadi simpan kedua-dua fail dengan selamat.
-
-Gunakan [penukar penanda halaman ke CSV](../bookmarks-to-csv-converter/) untuk menyemak pautan dalam hamparan. Untuk profil Chromium gunakan [penukar Chrome dan Edge](../chrome-bookmarks-to-html-converter/).
+Gunakan HTML yang dimuat turun dengan [Penanda Halaman kepada CSV](../bookmarks-to-csv-converter/) untuk menyemak dalam hamparan. Untuk fail Chromium `Bookmarks` atau `Bookmarks.bak`, gunakan [Penanda Halaman Chrome kepada HTML](../chrome-bookmarks-to-html-converter/).

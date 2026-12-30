@@ -1,15 +1,15 @@
 ## Een Firefox-bladwijzerback-up vinden
 
-Open `about:support` in Firefox en zoek de profielmap. Open `bookmarkbackups` en kopieer een gedateerd `.jsonlz4`-bestand van vóór het verdwijnen van de bladwijzers. Je kunt ook een handmatige `.json`-back-up uit de bibliotheek gebruiken. Een sessieherstelbestand bevat tabbladen en is hier niet bruikbaar.
+Heb je het Firefox-profiel nog, open dan `about:support` en de profielmap. Zoek in `bookmarkbackups` naar een bestand zoals `bookmarks-2026-04-15_120_example.jsonlz4` en kopieer het vooraf. Een handmatige `.json`-bladwijzerback-up werkt ook. Een sessiebestand zoals `recovery.jsonlz4` bevat tabbladen en is niet geschikt.
 
-## HTML importeren zonder de hele back-up te herstellen
+## Converteren en importeren
 
-Kies de back-up, controleer het voorbeeld en download HTML. Open in Firefox Bladwijzers beheren, dan Importeren en reservekopie maken en Bladwijzers importeren vanuit HTML. [HTML importeren](https://support.mozilla.org/en-US/kb/import-bookmarks-html-file) voegt bladwijzers toe en kan duplicaten maken. [Een back-up herstellen](https://support.mozilla.org/en-US/kb/restore-bookmarks-from-backup-or-move-them) vervangt bestaande bladwijzers.
+Kies of sleep de back-up, controleer het aantal en de voorvertoning en download de HTML. De voorvertoning toont maximaal 20 links; alle ondersteunde links, duplicaten en de mapstructuur worden opgenomen.
 
-## Wat de HTML bevat
+Open in Firefox **Bladwijzers beheren → Importeren en reservekopie maken → Bladwijzers importeren uit HTML**. [HTML importeren](https://support.mozilla.org/nl/kb/import-bookmarks-html-file) voegt bladwijzers toe; [Terugzetten](https://support.mozilla.org/nl/kb/restore-bookmarks-from-backup-or-move-them) vervangt de huidige verzameling. Tweemaal importeren kan duplicaten opleveren. Je kunt HTML ook in Chrome of Edge importeren.
 
-Het voorbeeld toont maximaal 20 bladwijzers. Het HTML-bestand bevat ook de titels en geldige aanmaakdatums.
+## Inhoud en privacy
 
-De converter behoudt HTTP- en HTTPS-links, mapvolgorde en duplicaten. Interne zoekopdrachten en links met ingebedde aanmeldgegevens worden overgeslagen. Labels, pictogrammen en scheidingstekens worden niet overgezet. De conversie gebeurt in deze browser. URL’s kunnen privégegevens bevatten, bewaar beide bestanden veilig.
+Mapvolgorde, titels, HTTP- en HTTPS-adressen en geldige aanmaakdatums blijven behouden. Scheidingslijnen, interne zoekopdrachten, andere URL-schema’s en links met ingebedde inloggegevens worden overgeslagen; labels, trefwoorden en pictogrammen ontbreken. De verwerking gebeurt lokaal. Houd beide bestanden privé: adressen kunnen persoonsgegevens of toegangstokens bevatten.
 
-Gebruik de [bladwijzers-naar-CSV-converter](../bookmarks-to-csv-converter/) om links in een spreadsheet te bekijken. Gebruik voor Chromium-profielen de [Chrome- en Edge-converter](../chrome-bookmarks-to-html-converter/).
+Gebruik voor een spreadsheet [Bladwijzers naar CSV](../bookmarks-to-csv-converter/) met de gedownloade HTML. Gebruik voor een Chromium-profielbestand `Bookmarks` of `Bookmarks.bak` [Chrome-bladwijzers naar HTML](../chrome-bookmarks-to-html-converter/).

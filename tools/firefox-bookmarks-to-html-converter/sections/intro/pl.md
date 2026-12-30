@@ -1,15 +1,15 @@
-## Gdzie znaleźć kopię zakładek Firefox
+## Znajdź kopię zakładek Firefox
 
-Otwórz `about:support` w Firefox i znajdź folder profilu. Otwórz `bookmarkbackups` i skopiuj datowany plik `.jsonlz4` sprzed zniknięcia zakładek. Możesz też użyć ręcznej kopii `.json` z biblioteki. Plik odzyskiwania sesji zawiera karty i nie może być tutaj użyty.
+Jeśli masz profil Firefoksa, otwórz `about:support` i folder profilu. W `bookmarkbackups` znajdź plik taki jak `bookmarks-2026-04-15_120_example.jsonlz4` i skopiuj go przed rozpoczęciem. Zadziała też ręczna kopia zakładek `.json`. Plik sesji, np. `recovery.jsonlz4`, zawiera karty i nie nadaje się do tego celu.
 
-## Import HTML bez przywracania całej kopii
+## Konwertuj i importuj
 
-Wybierz kopię, sprawdź podgląd i pobierz HTML. W Firefox otwórz Zarządzaj zakładkami, następnie Importowanie i kopie zapasowe oraz Importuj zakładki z pliku HTML. [Import HTML](https://support.mozilla.org/en-US/kb/import-bookmarks-html-file) dodaje zakładki i może tworzyć duplikaty. [Przywrócenie kopii](https://support.mozilla.org/en-US/kb/restore-bookmarks-from-backup-or-move-them) zastępuje istniejące zakładki.
+Wybierz lub upuść kopię, sprawdź liczbę i podgląd, a następnie pobierz HTML. Podgląd pokazuje do 20 linków; plik zawiera wszystkie obsługiwane linki, duplikaty i hierarchię folderów.
 
-## Co zawiera HTML
+W Firefoksie otwórz **Zarządzaj zakładkami → Importowanie i kopie zapasowe → Importuj zakładki z pliku HTML**. [Import HTML](https://support.mozilla.org/pl/kb/import-bookmarks-html-file) dodaje zakładki; [Przywracanie](https://support.mozilla.org/pl/kb/restore-bookmarks-from-backup-or-move-them) zastępuje obecną kolekcję. Dwukrotny import może utworzyć duplikaty. HTML można też zaimportować w Chrome lub Edge.
 
-Podgląd pokazuje do 20 zakładek. Plik HTML zawiera także tytuły i prawidłowe daty dodania.
+## Zawartość i prywatność
 
-Konwerter zachowuje linki HTTP i HTTPS, kolejność folderów i duplikaty. Pomija wewnętrzne zapytania i linki z danymi logowania. Etykiety, ikony i separatory nie są przenoszone. Konwersja odbywa się w przeglądarce. Adresy URL mogą zawierać prywatne dane, więc przechowuj oba pliki bezpiecznie.
+Zachowane są kolejność folderów, tytuły, adresy HTTP i HTTPS oraz prawidłowe daty utworzenia. Pomijane są separatory, wyszukiwania wewnętrzne, inne schematy URL i linki z danymi logowania; etykiety, słowa kluczowe i ikony nie są uwzględniane. Przetwarzanie odbywa się lokalnie. Chroń oba pliki: adresy mogą zawierać dane osobowe lub tokeny dostępu.
 
-Użyj [konwertera zakładek do CSV](../bookmarks-to-csv-converter/), aby sprawdzić linki w arkuszu. Dla profili Chromium użyj [konwertera Chrome i Edge](../chrome-bookmarks-to-html-converter/).
+Do arkusza użyj [Zakładki do CSV](../bookmarks-to-csv-converter/) z pobranym HTML. Dla pliku profilu Chromium `Bookmarks` lub `Bookmarks.bak` użyj [Zakładki Chrome do HTML](../chrome-bookmarks-to-html-converter/).

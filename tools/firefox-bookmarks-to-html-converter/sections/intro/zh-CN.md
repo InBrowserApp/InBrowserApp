@@ -1,15 +1,13 @@
-## 在哪里找到 Firefox 书签备份
+## 查找备份
 
-在 Firefox 中打开 `about:support` 并找到配置文件夹。打开 `bookmarkbackups`，复制书签消失前日期的 `.jsonlz4` 文件。也可以使用书签库中手动创建的 `.json` 备份。会话恢复文件包含标签页，不能在此使用。
+打开 `about:support` 中的 Firefox 配置文件夹，在 `bookmarkbackups` 中查找 `bookmarks-2026-04-15_120_example.jsonlz4` 一类文件。先复制备份。手动备份的 `.json` 也可使用；`recovery.jsonlz4` 是标签页会话文件，不适用。
 
-## 不恢复整个备份即可导入 HTML
+## 转换与导入
 
-选择备份，检查预览并下载 HTML 文件。在 Firefox 中打开“管理书签”，然后选择“导入和备份”及“从 HTML 文件导入书签”。[导入 HTML](https://support.mozilla.org/en-US/kb/import-bookmarks-html-file)会添加书签，可能产生重复项。[恢复备份](https://support.mozilla.org/en-US/kb/restore-bookmarks-from-backup-or-move-them)则会替换现有书签。
+选择或拖入备份，检查数量和预览，下载 HTML。预览最多显示 20 个链接；所有支持的链接、重复项和文件夹层级均保留。在 Firefox 中选择 **管理书签 → 导入与备份 → 从 HTML 文件导入书签**。[导入 HTML](https://support.mozilla.org/zh-CN/kb/import-bookmarks-html-file)会添加书签；[恢复](https://support.mozilla.org/zh-CN/kb/restore-bookmarks-from-backup-or-move-them)会替换现有书签。重复导入可能产生重复项。Chrome 和 Edge 也可导入 HTML。
 
-## HTML 包含什么
+## 保留的内容
 
-预览最多显示 20 条书签。下载的 HTML 文件包含所有支持的链接、标题和有效的添加日期。
+保留文件夹顺序、标题、HTTP 和 HTTPS 地址及有效的 Firefox 创建日期。跳过分隔线、内部搜索、其他网址方案及含凭据的链接；不保留标签、关键字和图标。本地处理文件；地址可能含个人信息或访问令牌，请保护好两个文件。
 
-转换器保留 HTTP 和 HTTPS 链接、文件夹顺序及重复项，跳过内部查询和包含登录凭据的链接。不转移标签、图标和分隔线。转换在此浏览器中进行。网址可能包含私人信息，请妥善保管两个文件。
-
-使用[书签转 CSV 转换器](../bookmarks-to-csv-converter/)在电子表格中检查导出的链接。Chromium 配置文件请使用 [Chrome 和 Edge 转换器](../chrome-bookmarks-to-html-converter/)。
+使用下载的 HTML 在[书签转 CSV](../bookmarks-to-csv-converter/)中查看链接。Chromium 的 `Bookmarks` 或 `Bookmarks.bak` 文件请使用 [Chrome 书签转 HTML](../chrome-bookmarks-to-html-converter/)。

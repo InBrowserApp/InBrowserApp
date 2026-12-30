@@ -1,15 +1,15 @@
 ## Hitta en säkerhetskopia av Firefox-bokmärken
 
-Öppna `about:support` i Firefox och hitta profilmappen. Öppna `bookmarkbackups` och kopiera en daterad `.jsonlz4`-fil från innan bokmärkena försvann. Du kan också använda en manuell `.json`-kopia från biblioteket. En sessionsåterställningsfil innehåller flikar och kan inte användas här.
+Om du har kvar Firefox-profilen, öppna `about:support` och profilmappen. Leta i `bookmarkbackups` efter en fil som `bookmarks-2026-04-15_120_example.jsonlz4` och kopiera den innan du börjar. En manuell `.json`-bokmärkesbackup fungerar också. En sessionsfil som `recovery.jsonlz4` innehåller flikar och kan inte användas här.
 
-## Importera HTML utan att återställa hela kopian
+## Konvertera och importera
 
-Välj säkerhetskopian, granska förhandsvisningen och ladda ner HTML-filen. Öppna Hantera bokmärken i Firefox, sedan Importera och säkerhetskopiera och Importera bokmärken från HTML. [HTML-import](https://support.mozilla.org/en-US/kb/import-bookmarks-html-file) lägger till bokmärken och kan skapa dubbletter. [Återställning av en säkerhetskopia](https://support.mozilla.org/en-US/kb/restore-bookmarks-from-backup-or-move-them) ersätter befintliga bokmärken.
+Välj eller släpp säkerhetskopian, kontrollera antalet och förhandsvisningen och ladda ner HTML-filen. Förhandsvisningen visar upp till 20 länkar; alla länkar som stöds, dubbletter och mapphierarkin ingår.
 
-## Vad HTML-filen innehåller
+Öppna **Hantera bokmärken → Importera och säkerhetskopiera → Importera bokmärken från HTML** i Firefox. [HTML-import](https://support.mozilla.org/sv/kb/import-bookmarks-html-file) lägger till bokmärken; [Återställ](https://support.mozilla.org/sv/kb/restore-bookmarks-from-backup-or-move-them) ersätter den nuvarande samlingen. Två importer kan skapa dubbletter. HTML-filen kan även importeras i Chrome eller Edge.
 
-Förhandsvisningen visar högst 20 bokmärken. HTML-filen innehåller även titlar och giltiga datum för när bokmärkena lades till.
+## Innehåll och integritet
 
-Konverteraren behåller HTTP- och HTTPS-länkar, mappordning och dubbletter. Interna frågor och länkar med inbäddade inloggningsuppgifter hoppas över. Taggar, ikoner och avgränsare överförs inte. Konverteringen sker i webbläsaren. URL:er kan innehålla privat information, så förvara båda filerna säkert.
+Mappordning, titlar, HTTP- och HTTPS-adresser och giltiga datum då bokmärken skapades bevaras. Avskiljare, interna sökningar, andra URL-scheman och länkar med inbäddade inloggningsuppgifter hoppas över; etiketter, nyckelord och ikoner utelämnas. Bearbetningen sker lokalt. Håll båda filerna privata: adresser kan innehålla personuppgifter eller åtkomsttoken.
 
-Använd [bokmärken till CSV](../bookmarks-to-csv-converter/) för att granska länkar i ett kalkylark. För Chromium-profiler, använd [Chrome- och Edge-konverteraren](../chrome-bookmarks-to-html-converter/).
+För kalkylblad, använd [Bokmärken till CSV](../bookmarks-to-csv-converter/) med den nedladdade HTML-filen. För Chromium-profilfilerna `Bookmarks` eller `Bookmarks.bak`, använd [Chrome-bokmärken till HTML](../chrome-bookmarks-to-html-converter/).

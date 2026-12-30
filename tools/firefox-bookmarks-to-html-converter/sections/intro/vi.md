@@ -1,15 +1,13 @@
-## Tìm bản sao lưu dấu trang Firefox
+## Tìm bản sao lưu
 
-Mở `about:support` trong Firefox và tìm thư mục hồ sơ. Mở `bookmarkbackups` rồi sao chép tệp `.jsonlz4` có ngày trước khi dấu trang biến mất. Bạn cũng có thể dùng bản sao lưu `.json` tạo thủ công từ Thư viện. Tệp khôi phục phiên chứa các thẻ và không dùng được ở đây.
+Mở thư mục hồ sơ Firefox qua `about:support`, tìm trong `bookmarkbackups` tệp như `bookmarks-2026-04-15_120_example.jsonlz4`. Sao chép bản sao lưu trước khi bắt đầu. Bản sao lưu thủ công `.json` cũng dùng được; `recovery.jsonlz4` là tệp phiên chứa thẻ và không dùng được.
 
-## Nhập HTML mà không khôi phục toàn bộ bản sao lưu
+## Chuyển đổi và nhập
 
-Chọn bản sao lưu, kiểm tra bản xem trước và tải tệp HTML. Trong Firefox, mở “Quản lý dấu trang”, sau đó chọn Nhập và sao lưu rồi “Nhập dấu trang từ HTML”. [Nhập HTML](https://support.mozilla.org/en-US/kb/import-bookmarks-html-file) sẽ thêm dấu trang và có thể tạo mục trùng lặp. [Khôi phục bản sao lưu](https://support.mozilla.org/en-US/kb/restore-bookmarks-from-backup-or-move-them) sẽ thay thế dấu trang hiện có.
+Chọn hoặc thả bản sao lưu, kiểm tra số lượng và xem trước, rồi tải HTML. Bản xem trước hiển thị tối đa 20 liên kết; mọi liên kết được hỗ trợ, kể cả bản trùng và cấu trúc thư mục, đều được giữ. Trong Firefox chọn **Quản lý dấu trang → Nhập và sao lưu → Nhập dấu trang từ HTML**. [Nhập HTML](https://support.mozilla.org/vi/kb/import-bookmarks-html-file) thêm dấu trang, còn [Khôi phục](https://support.mozilla.org/vi/kb/restore-bookmarks-from-backup-or-move-them) thay thế bộ hiện tại. Nhập hai lần có thể tạo bản trùng. Chrome và Edge cũng nhập được HTML.
 
-## HTML chứa những gì
+## Nội dung được giữ
 
-Bản xem trước hiển thị tối đa 20 dấu trang. Tệp HTML cũng giữ lại tiêu đề và ngày thêm hợp lệ.
+Thứ tự thư mục, tiêu đề, địa chỉ HTTP và HTTPS cùng ngày tạo Firefox hợp lệ được giữ. Dấu phân cách, tìm kiếm nội bộ, lược đồ URL khác và liên kết chứa thông tin xác thực bị bỏ qua; thẻ, từ khóa và biểu tượng không được giữ. Tệp được xử lý cục bộ. Giữ riêng tư cả hai tệp vì địa chỉ có thể chứa thông tin cá nhân hoặc mã truy cập.
 
-Công cụ giữ liên kết HTTP và HTTPS, thứ tự thư mục và các mục trùng lặp. Các truy vấn nội bộ và liên kết chứa thông tin đăng nhập được bỏ qua. Thẻ, biểu tượng và dấu phân cách không được chuyển. Việc chuyển đổi diễn ra trong trình duyệt này. URL có thể chứa thông tin riêng tư, vì vậy hãy giữ an toàn cả hai tệp.
-
-Dùng [công cụ chuyển dấu trang sang CSV](../bookmarks-to-csv-converter/) để xem liên kết đã xuất trong bảng tính. Với hồ sơ Chromium, hãy dùng [công cụ chuyển đổi Chrome và Edge](../chrome-bookmarks-to-html-converter/).
+Dùng HTML đã tải với [Dấu trang sang CSV](../bookmarks-to-csv-converter/) để xem trong bảng tính. Với tệp Chromium `Bookmarks` hoặc `Bookmarks.bak`, dùng [Dấu trang Chrome sang HTML](../chrome-bookmarks-to-html-converter/).

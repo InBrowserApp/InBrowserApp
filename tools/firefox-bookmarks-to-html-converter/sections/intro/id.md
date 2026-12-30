@@ -1,15 +1,13 @@
-## Di mana menemukan cadangan markah Firefox
+## Temukan cadangan
 
-Buka `about:support` di Firefox dan cari folder profil. Buka `bookmarkbackups` dan salin berkas `.jsonlz4` bertanggal sebelum markah hilang. Anda juga dapat menggunakan cadangan `.json` manual dari Pustaka. Berkas pemulihan sesi berisi tab dan tidak dapat digunakan di sini.
+Buka folder profil Firefox melalui `about:support`, lalu cari berkas seperti `bookmarks-2026-04-15_120_example.jsonlz4` di `bookmarkbackups`. Salin cadangan sebelum memulai. Cadangan manual `.json` juga dapat digunakan; `recovery.jsonlz4` adalah berkas sesi berisi tab dan tidak dapat digunakan.
 
-## Impor HTML tanpa memulihkan seluruh cadangan
+## Konversi dan impor
 
-Pilih cadangan, periksa pratinjau, dan unduh HTML. Di Firefox, buka Kelola Markah, lalu Impor dan Cadangan dan Impor Markah dari HTML. [Impor HTML](https://support.mozilla.org/en-US/kb/import-bookmarks-html-file) menambah markah dan dapat membuat duplikat. [Memulihkan cadangan](https://support.mozilla.org/en-US/kb/restore-bookmarks-from-backup-or-move-them) mengganti markah yang ada.
+Pilih atau letakkan cadangan, periksa jumlah dan pratinjau, lalu unduh HTML. Pratinjau menampilkan hingga 20 tautan; semua tautan yang didukung, termasuk duplikat dan hierarki folder, dipertahankan. Di Firefox pilih **Atur markah → Impor dan cadangkan → Impor markah dari HTML**. [Impor HTML](https://support.mozilla.org/id/kb/import-bookmarks-html-file) menambahkan markah, sedangkan [Pulihkan](https://support.mozilla.org/id/kb/restore-bookmarks-from-backup-or-move-them) mengganti kumpulan saat ini. Impor dua kali dapat membuat duplikat. HTML juga dapat diimpor di Chrome atau Edge.
 
-## Isi HTML
+## Isi yang dipertahankan
 
-Pratinjau menampilkan hingga 20 markah. File HTML juga menyimpan judul dan tanggal penambahan yang valid.
+Urutan folder, judul, alamat HTTP dan HTTPS serta tanggal pembuatan Firefox yang valid dipertahankan. Pemisah, pencarian internal, skema URL lain dan tautan berisi kredensial dilewati; tag, kata kunci dan ikon tidak disertakan. Pemrosesan berlangsung secara lokal. Jaga privasi kedua berkas karena alamat mungkin berisi informasi pribadi atau token akses.
 
-Konverter mempertahankan tautan HTTP dan HTTPS, urutan folder, dan duplikat. Kueri internal dan tautan dengan kredensial tertanam dilewati. Tag, ikon, dan pemisah tidak dipindahkan. Konversi berlangsung di browser ini. URL dapat berisi informasi pribadi, jadi simpan kedua berkas dengan aman.
-
-Gunakan [konverter markah ke CSV](../bookmarks-to-csv-converter/) untuk meninjau tautan di spreadsheet. Untuk profil Chromium gunakan [konverter Chrome dan Edge](../chrome-bookmarks-to-html-converter/).
+Untuk meninjau di spreadsheet, gunakan HTML yang diunduh dengan [Markah ke CSV](../bookmarks-to-csv-converter/). Untuk berkas Chromium `Bookmarks` atau `Bookmarks.bak`, gunakan [Markah Chrome ke HTML](../chrome-bookmarks-to-html-converter/).

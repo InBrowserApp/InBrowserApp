@@ -1,15 +1,15 @@
-## Dove trovare un backup dei segnalibri Firefox
+## Trovare una copia dei segnalibri Firefox
 
-Apri `about:support` in Firefox e individua la cartella del profilo. Apri `bookmarkbackups` e copia un file `.jsonlz4` datato prima della scomparsa dei segnalibri. Puoi anche usare un backup manuale `.json` della Libreria. Un file di ripristino della sessione contiene schede e non può essere usato qui.
+Se hai ancora il profilo Firefox, apri `about:support` e la cartella del profilo. In `bookmarkbackups` cerca un file come `bookmarks-2026-04-15_120_example.jsonlz4` e copialo prima di iniziare. Funziona anche una copia manuale `.json`. Un file di sessione come `recovery.jsonlz4` contiene schede e non è utilizzabile qui.
 
-## Importare HTML senza ripristinare l’intero backup
+## Convertire e importare
 
-Scegli il backup, controlla l’anteprima e scarica il file HTML. In Firefox apri Gestisci segnalibri, quindi Importa e salva e Importa segnalibri da HTML. [Importare HTML](https://support.mozilla.org/en-US/kb/import-bookmarks-html-file) aggiunge segnalibri e può creare duplicati. [Ripristinare un backup](https://support.mozilla.org/en-US/kb/restore-bookmarks-from-backup-or-move-them) sostituisce i segnalibri esistenti.
+Scegli o trascina la copia, controlla il numero e l’anteprima e scarica l’HTML. L’anteprima mostra fino a 20 link; sono inclusi tutti i link supportati, i duplicati e la gerarchia delle cartelle.
 
-## Cosa contiene l’HTML
+In Firefox apri **Gestisci segnalibri → Importa e salva → Importa segnalibri da HTML**. L’[importazione HTML](https://support.mozilla.org/it/kb/import-bookmarks-html-file) aggiunge i segnalibri; [Ripristina](https://support.mozilla.org/it/kb/restore-bookmarks-from-backup-or-move-them) sostituisce la raccolta attuale. Importare due volte può creare duplicati. Puoi importare l’HTML anche in Chrome o Edge.
 
-L’anteprima mostra fino a 20 segnalibri. Il file HTML conserva anche i titoli e le date di aggiunta valide.
+## Contenuto e privacy
 
-Il convertitore conserva link HTTP e HTTPS, ordine delle cartelle e duplicati. Esclude query interne e link con credenziali incorporate. Etichette, icone e separatori non vengono trasferiti. La conversione avviene in questo browser. Gli URL possono contenere informazioni private: conserva entrambi i file al sicuro.
+Restano l’ordine delle cartelle, i titoli, gli indirizzi HTTP e HTTPS e le date di creazione valide. Sono saltati separatori, ricerche interne, altri schemi URL e link con credenziali incorporate; etichette, parole chiave e icone sono omesse. L’elaborazione è locale. Mantieni privati entrambi i file: gli indirizzi possono contenere dati personali o token di accesso.
 
-Usa il [convertitore di segnalibri in CSV](../bookmarks-to-csv-converter/) per esaminare i link in un foglio di calcolo. Per i profili Chromium usa il [convertitore Chrome ed Edge](../chrome-bookmarks-to-html-converter/).
+Per un foglio di calcolo usa [Segnalibri in CSV](../bookmarks-to-csv-converter/) con l’HTML scaricato. Per un file di profilo Chromium `Bookmarks` o `Bookmarks.bak`, usa [Segnalibri Chrome in HTML](../chrome-bookmarks-to-html-converter/).

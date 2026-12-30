@@ -1,15 +1,15 @@
 ## Trouver une sauvegarde de marque-pages Firefox
 
-Ouvrez `about:support` dans Firefox et repérez le dossier du profil. Ouvrez `bookmarkbackups` et copiez un fichier `.jsonlz4` daté d’avant la disparition des marque-pages. Vous pouvez aussi utiliser une sauvegarde manuelle `.json` de la bibliothèque. Un fichier de récupération de session contient des onglets et ne peut pas être utilisé ici.
+Si vous avez encore le profil Firefox, ouvrez `about:support`, puis le dossier du profil. Dans `bookmarkbackups`, cherchez un fichier tel que `bookmarks-2026-04-15_120_example.jsonlz4` et copiez-le avant de commencer. Une sauvegarde manuelle `.json` convient aussi. Un fichier de session comme `recovery.jsonlz4` contient des onglets et ne convient pas.
 
-## Importer le HTML sans restaurer toute la sauvegarde
+## Convertir et importer
 
-Choisissez la sauvegarde, vérifiez l’aperçu et téléchargez le fichier HTML. Dans Firefox, ouvrez Organiser les marque-pages, puis Importation et sauvegarde et Importer des marque-pages au format HTML. [Importer du HTML](https://support.mozilla.org/en-US/kb/import-bookmarks-html-file) ajoute des marque-pages et peut créer des doublons. [Restaurer une sauvegarde](https://support.mozilla.org/en-US/kb/restore-bookmarks-from-backup-or-move-them) remplace les marque-pages existants.
+Choisissez ou déposez la sauvegarde, vérifiez le nombre et l’aperçu, puis téléchargez le HTML. L’aperçu montre jusqu’à 20 liens ; tous les liens pris en charge, les doublons et la hiérarchie des dossiers sont inclus.
 
-## Contenu du HTML
+Dans Firefox, ouvrez **Gérer les marque-pages → Importation et sauvegarde → Importer des marque-pages au format HTML**. L’[importation HTML](https://support.mozilla.org/fr/kb/import-bookmarks-html-file) ajoute les marque-pages ; [Restaurer](https://support.mozilla.org/fr/kb/restore-bookmarks-from-backup-or-move-them) remplace la collection actuelle. Deux importations peuvent créer des doublons. Chrome et Edge peuvent aussi importer le HTML.
 
-L’aperçu affiche jusqu’à 20 marque-pages. Le fichier HTML reprend les titres et les dates d’ajout valides.
+## Contenu et confidentialité
 
-Le convertisseur conserve les liens HTTP et HTTPS, l’ordre des dossiers et les doublons. Il ignore les requêtes internes et les liens contenant des identifiants. Les étiquettes, icônes et séparateurs ne sont pas transférés. La conversion se fait dans ce navigateur. Les URL peuvent contenir des informations privées : conservez les deux fichiers en lieu sûr.
+L’ordre des dossiers, les titres, les adresses HTTP et HTTPS et les dates de création valides sont conservés. Les séparateurs, recherches internes, autres schémas d’URL et liens contenant des identifiants sont ignorés ; les étiquettes, mots-clés et icônes sont omis. Le traitement est local. Gardez les deux fichiers privés : les adresses peuvent contenir des données personnelles ou des jetons d’accès.
 
-Utilisez le [convertisseur de marque-pages en CSV](../bookmarks-to-csv-converter/) pour examiner les liens dans un tableur. Pour les profils Chromium, utilisez le [convertisseur Chrome et Edge](../chrome-bookmarks-to-html-converter/).
+Pour un tableur, utilisez [Marque-pages vers CSV](../bookmarks-to-csv-converter/) avec le HTML téléchargé. Pour un fichier de profil Chromium `Bookmarks` ou `Bookmarks.bak`, utilisez [Marque-pages Chrome vers HTML](../chrome-bookmarks-to-html-converter/).

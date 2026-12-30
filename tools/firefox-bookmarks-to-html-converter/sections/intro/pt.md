@@ -1,15 +1,15 @@
-## Onde encontrar um backup de favoritos do Firefox
+## Encontre um backup de favoritos do Firefox
 
-Abra `about:support` no Firefox e localize a pasta do perfil. Abra `bookmarkbackups` e copie um arquivo `.jsonlz4` com data anterior ao desaparecimento dos favoritos. Você também pode usar um backup manual `.json` da biblioteca. Um arquivo de recuperação de sessão contém abas e não pode ser usado aqui.
+Se você ainda tem o perfil do Firefox, abra `about:support` e a pasta do perfil. Procure em `bookmarkbackups` um arquivo como `bookmarks-2026-04-15_120_example.jsonlz4` e copie-o antes de começar. Um backup manual de favoritos `.json` também funciona. Um arquivo de sessão como `recovery.jsonlz4` contém abas e não serve aqui.
 
-## Importar HTML sem restaurar todo o backup
+## Converta e importe
 
-Escolha o backup, confira a prévia e baixe o arquivo HTML. No Firefox, abra Gerenciar favoritos, depois Importar e backup e Importar favoritos de HTML. [Importar HTML](https://support.mozilla.org/en-US/kb/import-bookmarks-html-file) adiciona favoritos e pode criar duplicatas. [Restaurar um backup](https://support.mozilla.org/en-US/kb/restore-bookmarks-from-backup-or-move-them) substitui os favoritos existentes.
+Escolha ou solte o backup, confira a contagem e a prévia e baixe o HTML. A prévia mostra até 20 links; todos os links compatíveis, duplicatas e a hierarquia de pastas são incluídos.
 
-## O que o HTML contém
+No Firefox, abra **Gerenciar favoritos → Importar e backup → Importar favoritos de HTML**. A [importação de HTML](https://support.mozilla.org/pt-BR/kb/import-bookmarks-html-file) adiciona favoritos; [Restaurar](https://support.mozilla.org/pt-BR/kb/restore-bookmarks-from-backup-or-move-them) substitui a coleção atual. Importar duas vezes pode criar duplicatas. Também é possível importar o HTML no Chrome ou Edge.
 
-A prévia mostra até 20 favoritos. O arquivo HTML mantém os títulos e as datas de criação válidas.
+## Conteúdo e privacidade
 
-O conversor mantém links HTTP e HTTPS, a ordem das pastas e duplicatas. Ele ignora consultas internas e links com credenciais incorporadas. Marcadores, ícones e separadores não são transferidos. A conversão ocorre neste navegador. URLs podem conter informações privadas, portanto mantenha os dois arquivos seguros.
+São preservados a ordem das pastas, títulos, endereços HTTP e HTTPS e datas válidas de criação. Separadores, pesquisas internas, outros esquemas de URL e links com credenciais incorporadas são ignorados; etiquetas, palavras-chave e ícones são omitidos. O processamento é local. Mantenha os dois arquivos privados: endereços podem conter dados pessoais ou tokens de acesso.
 
-Use o [conversor de favoritos para CSV](../bookmarks-to-csv-converter/) para revisar os links em uma planilha. Para perfis Chromium, use o [conversor de Chrome e Edge](../chrome-bookmarks-to-html-converter/).
+Para planilhas, use [Favoritos para CSV](../bookmarks-to-csv-converter/) com o HTML baixado. Para arquivos de perfil Chromium `Bookmarks` ou `Bookmarks.bak`, use [Favoritos do Chrome para HTML](../chrome-bookmarks-to-html-converter/).
