@@ -1,0 +1,4 @@
+{
+  "name": "Instagram Messages to CSV",
+  "description": "Convert Instagram DM exports from ZIP or message_1.json to CSV for Excel. Combine chat files with senders, UTC timestamps, text and media paths locally."
+}
