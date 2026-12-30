@@ -1,0 +1,4 @@
+{
+  "name": "CAPM Calculator",
+  "description": "Estimate the cost of equity with the capital asset pricing model. Enter the risk-free rate, beta and either an expected market return or a market risk premium."
+}
