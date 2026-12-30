@@ -55,6 +55,8 @@ export function writeBookmarks(
     if (++count > 100000) return false
     if (value && typeof value === "object") {
       const node = value as Record<string, unknown>
+      // Older Firefox backups repeat tagged links under a separate index.
+      if (firefox && node.root === "tagsFolder") return true
       const titleValue = firefox ? node.title : node.name
       const name =
         typeof titleValue === "string"

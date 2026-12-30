@@ -18,6 +18,7 @@ it("keeps order, dates and duplicates while skipping non-web entries", async () 
       root: "placesRoot",
       children: [
         folder,
+        { ...folder, root: "tagsFolder" },
         { type: "text/x-moz-place-container", title: "Empty" },
         { typeCode: 1, uri: "https://example.org" },
         { typeCode: 3 },
