@@ -1,0 +1,20 @@
+{
+  "start": "Start date",
+  "blank": "Leave dates blank",
+  "paper": "Paper size",
+  "letter": "US Letter",
+  "print": "Print or save PDF",
+  "invalid": "Choose a start date that allows seven consecutive days.",
+  "unit": "Glucose unit",
+  "title": "Blood sugar log",
+  "name": "Name",
+  "date": "Date",
+  "timing": "Timing",
+  "before": "Before",
+  "after": "After",
+  "breakfast": "Breakfast",
+  "lunch": "Lunch",
+  "dinner": "Dinner",
+  "bedtime": "Bedtime",
+  "notes": "Notes"
+}

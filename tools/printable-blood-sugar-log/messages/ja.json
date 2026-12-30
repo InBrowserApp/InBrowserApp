@@ -1,0 +1,20 @@
+{
+  "start": "開始日",
+  "blank": "日付を空欄にする",
+  "paper": "用紙サイズ",
+  "letter": "レター",
+  "print": "印刷・PDF保存",
+  "invalid": "連続する7日間を表示できる開始日を選んでください。",
+  "unit": "血糖値の単位",
+  "title": "血糖値記録表",
+  "name": "氏名",
+  "date": "日付",
+  "timing": "測定時点",
+  "before": "食前",
+  "after": "食後",
+  "breakfast": "朝食",
+  "lunch": "昼食",
+  "dinner": "夕食",
+  "bedtime": "就寝前",
+  "notes": "メモ"
+}

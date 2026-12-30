@@ -107274,6 +107274,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "printable-blood-sugar-log",
+    language: "ar",
+  },
+  {
+    slug: "printable-blood-sugar-log",
+    language: "de",
+  },
+  {
+    slug: "printable-blood-sugar-log",
+    language: "en",
+  },
+  {
+    slug: "printable-blood-sugar-log",
+    language: "es",
+  },
+  {
+    slug: "printable-blood-sugar-log",
+    language: "fr",
+  },
+  {
+    slug: "printable-blood-sugar-log",
+    language: "he",
+  },
+  {
+    slug: "printable-blood-sugar-log",
+    language: "hi",
+  },
+  {
+    slug: "printable-blood-sugar-log",
+    language: "id",
+  },
+  {
+    slug: "printable-blood-sugar-log",
+    language: "it",
+  },
+  {
+    slug: "printable-blood-sugar-log",
+    language: "ja",
+  },
+  {
+    slug: "printable-blood-sugar-log",
+    language: "ko",
+  },
+  {
+    slug: "printable-blood-sugar-log",
+    language: "ms",
+  },
+  {
+    slug: "printable-blood-sugar-log",
+    language: "nl",
+  },
+  {
+    slug: "printable-blood-sugar-log",
+    language: "no",
+  },
+  {
+    slug: "printable-blood-sugar-log",
+    language: "pl",
+  },
+  {
+    slug: "printable-blood-sugar-log",
+    language: "pt",
+  },
+  {
+    slug: "printable-blood-sugar-log",
+    language: "ru",
+  },
+  {
+    slug: "printable-blood-sugar-log",
+    language: "sv",
+  },
+  {
+    slug: "printable-blood-sugar-log",
+    language: "th",
+  },
+  {
+    slug: "printable-blood-sugar-log",
+    language: "tr",
+  },
+  {
+    slug: "printable-blood-sugar-log",
+    language: "vi",
+  },
+  {
+    slug: "printable-blood-sugar-log",
+    language: "zh-CN",
+  },
+  {
+    slug: "printable-blood-sugar-log",
+    language: "zh-TW",
+  },
+  {
     slug: "printable-checklist-maker",
     language: "ar",
   },

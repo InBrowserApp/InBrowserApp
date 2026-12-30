@@ -1,0 +1,20 @@
+{
+  "start": "Startdato",
+  "blank": "La datofeltene stå tomme",
+  "paper": "Papirformat",
+  "letter": "US Letter",
+  "print": "Skriv ut eller lagre som PDF",
+  "invalid": "Velg en startdato som gir plass til sju sammenhengende dager.",
+  "unit": "Blodsukkerenhet",
+  "title": "Blodsukkerdagbok",
+  "name": "Navn",
+  "date": "Dato",
+  "timing": "Tidspunkt",
+  "before": "Før",
+  "after": "Etter",
+  "breakfast": "Frokost",
+  "lunch": "Lunsj",
+  "dinner": "Middag",
+  "bedtime": "Ved sengetid",
+  "notes": "Notater"
+}

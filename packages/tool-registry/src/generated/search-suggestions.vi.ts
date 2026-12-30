@@ -5834,6 +5834,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Bảng theo dõi đường huyết để in",
+    slug: "printable-blood-sugar-log",
+  },
+  {
+    category: "document",
     name: "Công cụ tạo danh sách kiểm tra để in",
     slug: "printable-checklist-maker",
   },

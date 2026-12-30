@@ -1518,6 +1518,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "printable-3d-shape-nets": () => import("@tool/printable-3d-shape-nets/page"),
   "printable-blood-pressure-log": () =>
     import("@tool/printable-blood-pressure-log/page"),
+  "printable-blood-sugar-log": () =>
+    import("@tool/printable-blood-sugar-log/page"),
   "printable-checklist-maker": () =>
     import("@tool/printable-checklist-maker/page"),
   "printable-circle-templates": () =>

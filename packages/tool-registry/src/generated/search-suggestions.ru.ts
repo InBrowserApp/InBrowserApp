@@ -5834,6 +5834,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Дневник сахара в крови для печати",
+    slug: "printable-blood-sugar-log",
+  },
+  {
+    category: "document",
     name: "Создать чек-лист для печати",
     slug: "printable-checklist-maker",
   },

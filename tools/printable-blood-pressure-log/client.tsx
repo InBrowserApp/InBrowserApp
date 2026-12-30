@@ -1,14 +1,15 @@
 import { useEffect, useId, useState } from "react"
 import { createPortal } from "react-dom"
 import {
+  MAX_WEEK_START,
   MIN_ISO_DATE,
   toISODate,
   toLocalISODate,
+  weekStarting,
 } from "@workspace/calendar-date"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { Printer } from "@workspace/ui/icons"
-import { MAX_START, week } from "./core/week"
 import type english from "./messages/en.json"
 import "./print.css"
 export type Messages = typeof english
@@ -25,7 +26,7 @@ export default function BloodPressureLog({
   const [blank, setBlank] = useState(false)
   const [paper, setPaper] = useState("A4")
   const errorId = useId()
-  const days = blank ? Array<null>(7).fill(null) : week(date ?? "")
+  const days = blank ? Array<null>(7).fill(null) : weekStarting(date ?? "")
   const options = { calendar: "gregory", timeZone: "UTC" }
   const short = new Intl.DateTimeFormat(lang, {
     ...options,
@@ -115,7 +116,7 @@ export default function BloodPressureLog({
             className="h-11 font-normal md:text-base dark:scheme-dark"
             type="date"
             min={MIN_ISO_DATE}
-            max={MAX_START}
+            max={MAX_WEEK_START}
             value={date ?? ""}
             disabled={blank}
             onChange={(e) => setDate(e.target.value)}

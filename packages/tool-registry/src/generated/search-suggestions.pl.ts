@@ -5834,6 +5834,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Dzienniczek pomiarów glikemii do druku",
+    slug: "printable-blood-sugar-log",
+  },
+  {
+    category: "document",
     name: "Kreator list kontrolnych do druku",
     slug: "printable-checklist-maker",
   },

@@ -5834,6 +5834,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Blodsockerdagbok för utskrift",
+    slug: "printable-blood-sugar-log",
+  },
+  {
+    category: "document",
     name: "Skapa checklista att skriva ut",
     slug: "printable-checklist-maker",
   },

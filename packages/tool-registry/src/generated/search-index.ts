@@ -152159,6 +152159,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "printable-blood-sugar-log",
+    category: "document",
+    secondaryCategories: ["pdf"],
+    icon: "droplets",
+    tags: [
+      "blood sugar log",
+      "blood glucose monitoring chart",
+      "diabetes diary",
+      "weekly glucose record",
+      "before and after meals",
+      "mg/dL",
+      "mmol/L",
+      "printable PDF",
+    ],
+    locales: {
+      ar: {
+        name: "سجل سكر الدم للطباعة",
+        description:
+          "اطبع سجلًا أسبوعيًا لسكر الدم أو احفظه بصيغة PDF بوحدة mg/dL أو mmol/L. دوّن القراءات قبل الوجبات وبعدها وقبل النوم مع مساحة للملاحظات اليومية.",
+      },
+      de: {
+        name: "Blutzuckertagebuch zum Ausdrucken",
+        description:
+          "Drucke ein Blutzuckertagebuch für eine Woche oder speichere es als PDF. Trage Werte in mg/dL oder mmol/L vor und nach dem Essen sowie vor dem Schlafengehen und tägliche Notizen ein.",
+      },
+      en: {
+        name: "Printable Blood Sugar Log",
+        description:
+          "Print a weekly blood sugar log or save a PDF in mg/dL or mmol/L. Record glucose before and after meals and at bedtime, with space for daily notes.",
+      },
+      es: {
+        name: "Registro de glucosa para imprimir",
+        description:
+          "Imprime un registro semanal de glucosa en sangre en mg/dL o mmol/L o guárdalo en PDF. Anota los valores antes y después de las comidas y al acostarte, con espacio para notas diarias.",
+      },
+      fr: {
+        name: "Carnet de glycémie à imprimer",
+        description:
+          "Imprimez une semaine de suivi glycémique en mg/dL ou mmol/L ou enregistrez le carnet en PDF. Notez les valeurs avant et après les repas, au coucher et vos remarques du jour.",
+      },
+      he: {
+        name: "יומן סוכר בדם להדפסה",
+        description:
+          "הדפיסו יומן שבועי לרישום ערכי סוכר בדם ביחידות mg/dL או mmol/L או שמרו אותו כקובץ PDF. רשמו מדידות לפני ואחרי הארוחות ולפני השינה והוסיפו הערות יומיות.",
+      },
+      hi: {
+        name: "प्रिंट करने योग्य ब्लड शुगर चार्ट",
+        description:
+          "mg/dL या mmol/L में साप्ताहिक ब्लड शुगर चार्ट प्रिंट करें या PDF सहेजें। खाने से पहले और बाद में और सोने से पहले की रीडिंग लिखें। रोज़ के नोट के लिए भी जगह है।",
+      },
+      id: {
+        name: "Lembar Catatan Gula Darah Siap Cetak",
+        description:
+          "Cetak catatan gula darah mingguan dalam mg/dL atau mmol/L atau simpan sebagai PDF. Catat hasil sebelum dan sesudah makan serta sebelum tidur, lengkap dengan catatan harian.",
+      },
+      it: {
+        name: "Diario glicemico da stampare",
+        description:
+          "Stampa il diario glicemico settimanale in mg/dL o mmol/L o salvalo in PDF. Registra la glicemia prima e dopo i pasti e prima di dormire, con spazio per le note giornaliere.",
+      },
+      ja: {
+        name: "印刷用の血糖値記録表",
+        description:
+          "1週間分の血糖値記録表をmg/dLまたはmmol/Lで印刷したり、PDFで保存したりできます。毎食前・食後と就寝前の血糖値を記録でき、日ごとのメモ欄もあります。",
+      },
+      ko: {
+        name: "인쇄용 혈당 기록표",
+        description:
+          "일주일 분량의 혈당 기록표를 mg/dL 또는 mmol/L 단위로 인쇄하거나 PDF로 저장하세요. 매 끼니 식전과 식후, 취침 전 혈당을 기록하고 날짜별로 메모를 남길 수 있습니다.",
+      },
+      ms: {
+        name: "Jadual Rekod Gula Darah untuk Dicetak",
+        description:
+          "Cetak rekod gula darah mingguan dalam mg/dL atau mmol/L atau simpan sebagai PDF. Catat bacaan sebelum dan selepas makan serta sebelum tidur, dengan ruang untuk nota harian.",
+      },
+      nl: {
+        name: "Bloedsuikerdagboek om af te drukken",
+        description:
+          "Druk een weekoverzicht van je bloedsuiker af in mg/dL of mmol/L of sla het op als pdf. Noteer waarden voor en na de maaltijden en voor het slapengaan, met ruimte voor notities.",
+      },
+      no: {
+        name: "Blodsukkerdagbok til utskrift",
+        description:
+          "Skriv ut en ukesoversikt for blodsukker i mg/dL eller mmol/L, eller lagre som PDF. Før inn målinger før og etter måltidene og ved sengetid, med plass til daglige notater.",
+      },
+      pl: {
+        name: "Dzienniczek pomiarów glikemii do druku",
+        description:
+          "Wydrukuj tygodniowy dzienniczek pomiarów glikemii w mg/dL lub mmol/L albo zapisz PDF. Wpisuj wyniki przed i po posiłkach oraz przed snem. Dodawaj codzienne uwagi.",
+      },
+      pt: {
+        name: "Diário de glicemia para imprimir",
+        description:
+          "Imprima um diário semanal de glicemia em mg/dL ou mmol/L ou salve em PDF. Registre as medições antes e depois das refeições e ao deitar, com espaço para anotações diárias.",
+      },
+      ru: {
+        name: "Дневник сахара в крови для печати",
+        description:
+          "Распечатайте дневник уровня сахара в крови на неделю в mg/dL или mmol/L или сохраните PDF. Записывайте показания до и после еды и перед сном. Для каждого дня есть место для заметок.",
+      },
+      sv: {
+        name: "Blodsockerdagbok för utskrift",
+        description:
+          "Skriv ut en blodsockerdagbok för en vecka i mg/dL eller mmol/L eller spara som PDF. Notera värden före och efter måltider och vid läggdags. Det finns plats för dagliga anteckningar.",
+      },
+      th: {
+        name: "ตารางบันทึกน้ำตาลในเลือดสำหรับพิมพ์",
+        description:
+          "พิมพ์ตารางบันทึกน้ำตาลในเลือดรายสัปดาห์ในหน่วย mg/dL หรือ mmol/L หรือบันทึกเป็น PDF จดค่าก่อนและหลังอาหารแต่ละมื้อและก่อนนอน พร้อมช่องหมายเหตุรายวัน",
+      },
+      tr: {
+        name: "Yazdırılabilir Kan Şekeri Takip Çizelgesi",
+        description:
+          "Haftalık kan şekeri çizelgesini mg/dL veya mmol/L birimiyle yazdırın ya da PDF olarak kaydedin. Öğün öncesi, sonrası ve yatmadan önceki ölçümleri ve günlük notları kaydedin.",
+      },
+      vi: {
+        name: "Bảng theo dõi đường huyết để in",
+        description:
+          "In bảng theo dõi đường huyết hằng tuần theo mg/dL hoặc mmol/L hoặc lưu dưới dạng PDF. Ghi kết quả trước và sau mỗi bữa ăn, trước khi ngủ và thêm ghi chú từng ngày.",
+      },
+      "zh-CN": {
+        name: "可打印的血糖记录表",
+        description:
+          "打印一周的血糖记录表或保存为 PDF，支持 mg/dL 和 mmol/L。按天记录三餐前后及睡前的血糖值，每天都有备注栏。",
+      },
+      "zh-TW": {
+        name: "可列印的血糖紀錄表",
+        description:
+          "列印一週的血糖紀錄表或儲存為 PDF，可選用 mg/dL 或 mmol/L。記錄三餐前後及睡前的血糖值，每天都有備註欄。",
+      },
+    },
+  },
+  {
     slug: "printable-checklist-maker",
     category: "document",
     secondaryCategories: ["pdf"],

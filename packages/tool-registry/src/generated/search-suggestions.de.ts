@@ -5834,6 +5834,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Blutzuckertagebuch zum Ausdrucken",
+    slug: "printable-blood-sugar-log",
+  },
+  {
+    category: "document",
     name: "Checkliste zum Ausdrucken erstellen",
     slug: "printable-checklist-maker",
   },

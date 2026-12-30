@@ -5834,6 +5834,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Diario glicemico da stampare",
+    slug: "printable-blood-sugar-log",
+  },
+  {
+    category: "document",
     name: "Crea checklist da stampare",
     slug: "printable-checklist-maker",
   },

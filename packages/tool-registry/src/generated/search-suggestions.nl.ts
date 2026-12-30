@@ -5834,6 +5834,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Bloedsuikerdagboek om af te drukken",
+    slug: "printable-blood-sugar-log",
+  },
+  {
+    category: "document",
     name: "Checklist maken om af te drukken",
     slug: "printable-checklist-maker",
   },

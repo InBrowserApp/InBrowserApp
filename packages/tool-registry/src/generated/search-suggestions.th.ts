@@ -5834,6 +5834,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "ตารางบันทึกน้ำตาลในเลือดสำหรับพิมพ์",
+    slug: "printable-blood-sugar-log",
+  },
+  {
+    category: "document",
     name: "เครื่องมือสร้างเช็กลิสต์สำหรับพิมพ์",
     slug: "printable-checklist-maker",
   },

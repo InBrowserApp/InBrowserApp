@@ -1,0 +1,20 @@
+{
+  "start": "Startdatum",
+  "blank": "Datumsfelder leer lassen",
+  "paper": "Papierformat",
+  "letter": "US Letter",
+  "print": "Drucken oder als PDF speichern",
+  "invalid": "Wähle ein Startdatum, ab dem sieben aufeinanderfolgende Tage möglich sind.",
+  "unit": "Blutzuckereinheit",
+  "title": "Blutzuckertagebuch",
+  "name": "Name",
+  "date": "Datum",
+  "timing": "Messung",
+  "before": "Vorher",
+  "after": "Nachher",
+  "breakfast": "Frühstück",
+  "lunch": "Mittagessen",
+  "dinner": "Abendessen",
+  "bedtime": "Vor dem Schlafen",
+  "notes": "Notizen"
+}

@@ -5834,6 +5834,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Printable Blood Sugar Log",
+    slug: "printable-blood-sugar-log",
+  },
+  {
+    category: "document",
     name: "Printable Checklist Maker",
     slug: "printable-checklist-maker",
   },
