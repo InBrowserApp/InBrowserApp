@@ -1,0 +1,21 @@
+{
+  "solve": "Calcular",
+  "energy": "Energia armazenada",
+  "capacitance": "Capacitância",
+  "voltage": "Tensão",
+  "charge": "Carga por placa",
+  "unit": "Unidade de {field}",
+  "hint": "Use o módulo da tensão nos terminais do capacitor. A tensão nominal é um limite.",
+  "example": "Carregar exemplo",
+  "empty": "Insira os dois valores conhecidos para ver os resultados.",
+  "clear": "Redefinir",
+  "invalid": "Insira um número sem separadores de milhar.",
+  "positive": "Insira uma capacitância maior que zero.",
+  "nonnegative": "Insira zero ou um número positivo.",
+  "indeterminate": "Tensão e energia nulas não determinam a capacitância.",
+  "impossible": "Para uma capacitância positiva, tensão e energia devem ser ambas positivas ou ambas zero.",
+  "copy": "Copiar cálculo",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar",
+  "limit": "Use no máximo 24 caracteres e um expoente entre −100 e 100."
+}

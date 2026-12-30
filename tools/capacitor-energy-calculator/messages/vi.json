@@ -1,0 +1,21 @@
+{
+  "solve": "Tính",
+  "energy": "Năng lượng tích trữ",
+  "capacitance": "Điện dung",
+  "voltage": "Điện áp",
+  "charge": "Điện tích trên mỗi bản",
+  "unit": "Đơn vị của {field}",
+  "hint": "Dùng độ lớn điện áp hai đầu tụ điện. Điện áp định mức là giới hạn.",
+  "example": "Tải ví dụ",
+  "empty": "Nhập hai giá trị đã biết để xem kết quả.",
+  "clear": "Đặt lại",
+  "invalid": "Nhập số không có dấu phân cách hàng nghìn.",
+  "positive": "Nhập điện dung lớn hơn không.",
+  "nonnegative": "Nhập số không hoặc số dương.",
+  "indeterminate": "Điện áp và năng lượng cùng bằng không không xác định được điện dung.",
+  "impossible": "Với điện dung dương, điện áp và năng lượng phải cùng dương hoặc cùng bằng không.",
+  "copy": "Sao chép phép tính",
+  "copied": "Đã sao chép",
+  "failed": "Sao chép thất bại",
+  "limit": "Dùng tối đa 24 ký tự và số mũ từ −100 đến 100."
+}

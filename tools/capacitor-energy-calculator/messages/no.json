@@ -1,0 +1,21 @@
+{
+  "solve": "Beregn",
+  "energy": "Lagret energi",
+  "capacitance": "Kapasitans",
+  "voltage": "Spenning",
+  "charge": "Ladning per plate",
+  "unit": "Enhet for {field}",
+  "hint": "Bruk størrelsen på spenningen over kondensatoren. Merkespenningen er en grense.",
+  "example": "Last inn eksempel",
+  "empty": "Oppgi begge kjente verdier.",
+  "clear": "Tilbakestill",
+  "invalid": "Skriv inn et tall uten tusenskilletegn.",
+  "positive": "Oppgi en kapasitans større enn null.",
+  "nonnegative": "Skriv inn null eller et positivt tall.",
+  "indeterminate": "Null spenning og null energi bestemmer ikke kapasitansen.",
+  "impossible": "For positiv kapasitans må spenning og energi begge være positive eller begge null.",
+  "copy": "Kopier beregning",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes",
+  "limit": "Bruk høyst 24 tegn og en eksponent fra −100 til 100."
+}

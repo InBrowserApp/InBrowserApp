@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Energi Kapasitor",
+  "description": "Hitung energi tersimpan dalam joule atau watt-jam dan muatan dalam coulomb. Gunakan E = ½CV² untuk mencari kapasitansi atau tegangan yang diperlukan agar energi mencapai nilai tertentu."
+}

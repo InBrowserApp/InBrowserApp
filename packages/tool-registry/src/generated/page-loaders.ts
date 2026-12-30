@@ -277,6 +277,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "candle-wax-calculator": () => import("@tool/candle-wax-calculator/page"),
   "capacitor-code-calculator": () =>
     import("@tool/capacitor-code-calculator/page"),
+  "capacitor-energy-calculator": () =>
+    import("@tool/capacitor-energy-calculator/page"),
   "capm-calculator": () => import("@tool/capm-calculator/page"),
   "capo-chord-transposer": () => import("@tool/capo-chord-transposer/page"),
   "car-co2-emissions-calculator": () =>

@@ -1,0 +1,4 @@
+{
+  "name": "Kondansatör Enerjisi Hesaplayıcı",
+  "description": "Depolanan enerjiyi joule veya watt-saat, yükü coulomb cinsinden hesaplayın. Hedef enerji için gereken sığa veya gerilimi E = ½CV² ile bulun."
+}

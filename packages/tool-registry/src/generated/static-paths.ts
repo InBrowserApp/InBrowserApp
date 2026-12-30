@@ -18954,6 +18954,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "capacitor-energy-calculator",
+    language: "ar",
+  },
+  {
+    slug: "capacitor-energy-calculator",
+    language: "de",
+  },
+  {
+    slug: "capacitor-energy-calculator",
+    language: "en",
+  },
+  {
+    slug: "capacitor-energy-calculator",
+    language: "es",
+  },
+  {
+    slug: "capacitor-energy-calculator",
+    language: "fr",
+  },
+  {
+    slug: "capacitor-energy-calculator",
+    language: "he",
+  },
+  {
+    slug: "capacitor-energy-calculator",
+    language: "hi",
+  },
+  {
+    slug: "capacitor-energy-calculator",
+    language: "id",
+  },
+  {
+    slug: "capacitor-energy-calculator",
+    language: "it",
+  },
+  {
+    slug: "capacitor-energy-calculator",
+    language: "ja",
+  },
+  {
+    slug: "capacitor-energy-calculator",
+    language: "ko",
+  },
+  {
+    slug: "capacitor-energy-calculator",
+    language: "ms",
+  },
+  {
+    slug: "capacitor-energy-calculator",
+    language: "nl",
+  },
+  {
+    slug: "capacitor-energy-calculator",
+    language: "no",
+  },
+  {
+    slug: "capacitor-energy-calculator",
+    language: "pl",
+  },
+  {
+    slug: "capacitor-energy-calculator",
+    language: "pt",
+  },
+  {
+    slug: "capacitor-energy-calculator",
+    language: "ru",
+  },
+  {
+    slug: "capacitor-energy-calculator",
+    language: "sv",
+  },
+  {
+    slug: "capacitor-energy-calculator",
+    language: "th",
+  },
+  {
+    slug: "capacitor-energy-calculator",
+    language: "tr",
+  },
+  {
+    slug: "capacitor-energy-calculator",
+    language: "vi",
+  },
+  {
+    slug: "capacitor-energy-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "capacitor-energy-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "capm-calculator",
     language: "ar",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore di energia del condensatore",
+  "description": "Calcola l’energia immagazzinata in joule o wattora e la carica in coulomb. Trova la capacità o la tensione per un’energia desiderata con E = ½CV²."
+}

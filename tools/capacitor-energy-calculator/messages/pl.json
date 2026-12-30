@@ -1,0 +1,21 @@
+{
+  "solve": "Oblicz",
+  "energy": "Zgromadzona energia",
+  "capacitance": "Pojemność",
+  "voltage": "Napięcie",
+  "charge": "Ładunek na okładce",
+  "unit": "Jednostka dla {field}",
+  "hint": "Użyj wartości napięcia na kondensatorze. Napięcie znamionowe jest granicą.",
+  "example": "Wczytaj przykład",
+  "empty": "Wpisz obie znane wartości.",
+  "clear": "Resetuj",
+  "invalid": "Wpisz liczbę bez separatorów tysięcy.",
+  "positive": "Wpisz pojemność większą od zera.",
+  "nonnegative": "Wpisz zero lub liczbę dodatnią.",
+  "indeterminate": "Zerowe napięcie i energia nie wyznaczają pojemności.",
+  "impossible": "Dla dodatniej pojemności napięcie i energia muszą być obie dodatnie lub obie zerowe.",
+  "copy": "Kopiuj obliczenie",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "limit": "Użyj najwyżej 24 znaków i wykładnika od −100 do 100."
+}

@@ -1,0 +1,21 @@
+{
+  "solve": "Berechnen",
+  "energy": "Gespeicherte Energie",
+  "capacitance": "Kapazität",
+  "voltage": "Spannung",
+  "charge": "Ladung je Platte",
+  "unit": "Einheit für {field}",
+  "hint": "Verwende den Betrag der Spannung am Kondensator. Die Nennspannung ist ein Grenzwert.",
+  "example": "Beispiel laden",
+  "empty": "Gib beide bekannten Werte ein.",
+  "clear": "Zurücksetzen",
+  "invalid": "Gib eine Zahl ohne Tausendertrennzeichen ein.",
+  "positive": "Gib eine Kapazität größer als null ein.",
+  "nonnegative": "Gib null oder eine positive Zahl ein.",
+  "indeterminate": "Null Spannung und null Energie bestimmen die Kapazität nicht.",
+  "impossible": "Für positive Kapazität müssen Spannung und Energie beide positiv oder beide null sein.",
+  "copy": "Berechnung kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "limit": "Verwende höchstens 24 Zeichen und einen Exponenten von −100 bis 100."
+}

@@ -1,0 +1,21 @@
+{
+  "solve": "Calcola",
+  "energy": "Energia immagazzinata",
+  "capacitance": "Capacità",
+  "voltage": "Tensione",
+  "charge": "Carica per armatura",
+  "unit": "Unità per {field}",
+  "hint": "Usa il valore assoluto della tensione ai capi del condensatore. La tensione nominale è un limite.",
+  "example": "Carica esempio",
+  "empty": "Inserisci i due valori noti per vedere i risultati.",
+  "clear": "Reimposta",
+  "invalid": "Inserisci un numero senza separatori delle migliaia.",
+  "positive": "Inserisci una capacità maggiore di zero.",
+  "nonnegative": "Inserisci zero o un numero positivo.",
+  "indeterminate": "Tensione ed energia nulle non permettono di determinare la capacità.",
+  "impossible": "Per una capacità positiva, tensione ed energia devono essere entrambe positive o entrambe nulle.",
+  "copy": "Copia calcolo",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita",
+  "limit": "Usa al massimo 24 caratteri e un esponente tra −100 e 100."
+}

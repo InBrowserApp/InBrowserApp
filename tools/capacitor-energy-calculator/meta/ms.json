@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Tenaga Kapasitor",
+  "description": "Kira tenaga yang tersimpan dalam joule atau watt-jam dan cas dalam coulomb. Gunakan E = ½CV² untuk mencari kemuatan atau voltan yang diperlukan bagi menyimpan sejumlah tenaga tertentu."
+}
