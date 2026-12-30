@@ -1,0 +1,4 @@
+{
+  "name": "Capacitor Energy Calculator",
+  "description": "Calculate stored energy in joules or watt-hours and charge in coulombs. Find the capacitance or voltage needed for a target energy using E = ½CV²."
+}
