@@ -5,6 +5,7 @@ const link = {
   title: "猫 & <x>",
   uri: "https://example.org/cat",
   dateAdded: 1700000000999999,
+  lastModified: 1700000080111111,
 }
 const folder = {
   typeCode: 2,
@@ -17,7 +18,11 @@ it("keeps order, dates and duplicates while skipping non-web entries", async () 
     json({
       root: "placesRoot",
       children: [
-        folder,
+        {
+          ...folder,
+          dateAdded: 1650000000000000,
+          lastModified: 1710000000000001,
+        },
         { ...folder, root: "tagsFolder" },
         { type: "text/x-moz-place-container", title: "Empty" },
         { typeCode: 1, uri: "https://example.org" },
@@ -31,6 +36,10 @@ it("keeps order, dates and duplicates while skipping non-web entries", async () 
   expect(data.preview.map((row) => row[2])).toEqual(["News", "News", ""])
   const html = await data.file.text()
   expect(html.match(/ADD_DATE="1700000000"/g)).toHaveLength(2)
+  expect(html).toContain(
+    '<H3 ADD_DATE="1650000000" LAST_MODIFIED="1710000000">News</H3>'
+  )
+  expect(html).toContain('ADD_DATE="1700000000" LAST_MODIFIED="1700000080">猫')
   expect(html).toContain("猫 &amp; &lt;x&gt;")
   expect(html).toContain("<H3>Empty</H3>\n<DL><p>\n</DL><p>")
   expect(html).not.toContain("place:")
@@ -44,7 +53,11 @@ it("recognizes a raw Mozilla LZ4 block and rejects session data", async () => {
     new Uint8Array([size & 255, size >> 8, 0, 0, 240, 255, size - 270]),
     bytes,
   ])
-  expect(await convert(packed)).toMatchObject({ total: 2, skipped: 1 })
+  const plain = await convert(new Blob([text]))
+  const compressed = await convert(packed)
+  if ("error" in plain || "error" in compressed) throw Error("Invalid fixture")
+  expect(compressed).toMatchObject({ total: 2, skipped: 1 })
+  expect(await compressed.file.text()).toBe(await plain.file.text())
   for (const f of [
     json({ windows: [] }),
     json({ children: [] }),

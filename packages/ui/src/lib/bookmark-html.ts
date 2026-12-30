@@ -17,6 +17,14 @@ function escapeHtml(value: string) {
     .replaceAll('"', "&quot;")
 }
 
+function dateAttribute(key: string, micros: unknown) {
+  return typeof micros === "number" &&
+    Number.isSafeInteger(micros) &&
+    micros >= 1000000
+    ? ` ${key}="${Math.floor(micros / 1000000)}"`
+    : ""
+}
+
 function webAddress(value: unknown) {
   if (
     typeof value !== "string" ||
@@ -57,6 +65,10 @@ export function writeBookmarks(
       const node = value as Record<string, unknown>
       // Older Firefox backups repeat tagged links under a separate index.
       if (firefox && node.root === "tagsFolder") return true
+      const dates = firefox
+        ? dateAttribute("ADD_DATE", node.dateAdded) +
+          dateAttribute("LAST_MODIFIED", node.lastModified)
+        : ""
       const titleValue = firefox ? node.title : node.name
       const name =
         typeof titleValue === "string"
@@ -74,7 +86,7 @@ export function writeBookmarks(
       if (isFolder && Array.isArray(children)) {
         if (path.length >= 50) return false
         const folder = name ?? ""
-        lines.push(`<DT><H3>${escapeHtml(folder)}</H3>`, "<DL><p>")
+        lines.push(`<DT><H3${dates}>${escapeHtml(folder)}</H3>`, "<DL><p>")
         path.push(previewCell(folder))
         if (!children.every(visit)) return false
         path.pop()
@@ -84,16 +96,8 @@ export function writeBookmarks(
       const url = isLink && webAddress(firefox ? node.uri : node.url)
       if (url) {
         const title = name ?? url
-        const date = node.dateAdded
-        const added =
-          firefox &&
-          typeof date === "number" &&
-          Number.isSafeInteger(date) &&
-          date >= 1000000
-            ? ' ADD_DATE="' + Math.floor(date / 1000000) + '"'
-            : ""
         lines.push(
-          `<DT><A HREF="${escapeHtml(url)}"${added}>${escapeHtml(title)}</A>`
+          `<DT><A HREF="${escapeHtml(url)}"${dates}>${escapeHtml(title)}</A>`
         )
         total++
         if (preview.length < 20)
