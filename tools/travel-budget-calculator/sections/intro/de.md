@@ -14,6 +14,6 @@ Verwende eine Währung für alle Preise. Der Rechner nutzt deine Angebote und Sc
 
 Für vier Tage und drei bezahlte Nächte kosten Fahrten zu je 150 insgesamt 300. Unterkunft zu 100 pro Nacht ergibt 300. Essen zu 25 pro Person und Tag ergibt 200. Verkehr vor Ort zu 20 pro Tag, Aktivitäten zu je 40 und 40 gemeinsame Extras ergeben eine Zwischensumme von **1.000**.
 
-Ein Puffer von 10 % ergänzt 100 für Unerwartetes. Die Gesamtsumme beträgt **1.100**, also **550 pro Person** und **137,50 pro Person und Tag**. Bei 1.200 Gruppenbudget bleiben 100. Der Puffer wird vor Addition auf zwei Nachkommastellen gerundet. Beide Durchschnitte nutzen die Gesamtsumme einschließlich einmaliger Kosten.
+Ein Puffer von 10 % ergänzt 100 für Unerwartetes. Die Gesamtsumme beträgt **1.100**, also **550 pro Person** und **137,50 pro Person und Tag**. Bei 1200 Gruppenbudget bleiben 100. Der Puffer wird vor Addition auf zwei Nachkommastellen gerundet. Beide Durchschnitte nutzen die Gesamtsumme einschließlich einmaliger Kosten.
 
 Nutze den [Sparzielrechner](../savings-goal-calculator/) für Einzahlungen vor der Abreise. Nach der Reise hilft der [Gruppenausgabenrechner](../group-expense-calculator/) beim Ausgleich.

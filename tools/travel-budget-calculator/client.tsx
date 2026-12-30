@@ -29,7 +29,9 @@ export default function TravelBudgetCalculator({
   const first = useRef<HTMLInputElement>(null)
   const [input, setInput] = useState(initial)
   const { result, errors } = calculate(input, lang)
-  const empty = input === initial
+  const empty = Object.entries(initial).every(
+    ([key, value]) => input[key as Field].trim() === value
+  )
   function field(k: Field) {
     const error = errors[k]
     const hint = k in basis ? m[basis[k as keyof typeof basis]] : null

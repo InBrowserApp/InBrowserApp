@@ -14,6 +14,6 @@ Utilisez une seule devise pour tous les prix. Le calculateur utilise vos devis e
 
 Pour quatre jours et trois nuits payantes, les transports à 150 chacun coûtent 300. L’hébergement à 100 par nuit ajoute 300. Les repas à 25 par personne et par jour ajoutent 200. Le transport local à 20 par jour, les activités à 40 chacun et 40 de frais communs portent le sous-total à **1 000**.
 
-Une marge de 10% ajoute 100 pour les imprévus. Le total est de **1 100**, soit **550 par personne** et **137,50 par personne et par jour**. Un budget de groupe de 1 200 laisse 100. La marge est arrondie à deux décimales avant ajout. Les deux moyennes utilisent le total complet, frais ponctuels compris.
+Une marge de 10% ajoute 100 pour les imprévus. Le total est de **1 100**, soit **550 par personne** et **137,50 par personne et par jour**. Un budget de groupe de 1200 laisse 100. La marge est arrondie à deux décimales avant ajout. Les deux moyennes utilisent le total complet, frais ponctuels compris.
 
 Utilisez le [calculateur d’objectif d’épargne](../savings-goal-calculator/) pour prévoir les versements avant le départ. Après le voyage, utilisez le [calculateur de dépenses de groupe](../group-expense-calculator/) pour régler les dépenses partagées.

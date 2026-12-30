@@ -28,7 +28,7 @@
   "subtotal": "Subtotaal",
   "reserve": "Extra reserve",
   "empty": "Voer reisgegevens en minstens één kostenpost in.",
-  "positive": "Voer een geheel getal van 1 tot 9.999 in.",
+  "positive": "Voer een geheel getal van 1 tot 9999 in.",
   "nightError": "Voer een geheel getal van nul tot het aantal dagen in.",
   "noNights": "Zet betaalde nachten boven nul of verwijder verblijfskosten.",
   "invalid": "Voer een niet-negatief bedrag in met maximaal 12 cijfers vóór en twee na de komma zonder duizendtalscheiding.",

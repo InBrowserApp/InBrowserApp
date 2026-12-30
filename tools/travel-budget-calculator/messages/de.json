@@ -28,7 +28,7 @@
   "subtotal": "Zwischensumme",
   "reserve": "Zusätzlicher Puffer",
   "empty": "Gib Reisedaten und mindestens einen Kostenpunkt ein.",
-  "positive": "Gib eine ganze Zahl von 1 bis 9.999 ein.",
+  "positive": "Gib eine ganze Zahl von 1 bis 9999 ein.",
   "nightError": "Gib eine ganze Zahl von null bis zur Tageszahl ein.",
   "noNights": "Setze bezahlte Nächte über null oder entferne Unterkunftskosten.",
   "invalid": "Gib einen nichtnegativen Betrag mit höchstens 12 Vorkomma- und zwei Nachkommastellen ohne Tausendertrennzeichen ein.",

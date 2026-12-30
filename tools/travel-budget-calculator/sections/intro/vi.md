@@ -14,6 +14,6 @@ Dùng một loại tiền cho mọi mức giá. Công cụ dùng báo giá và �
 
 Với bốn ngày và ba đêm trả tiền, vé khứ hồi 150 mỗi người tốn 300. Lưu trú 100 mỗi đêm thêm 300. Ăn uống 25 mỗi người mỗi ngày thêm 200. Đi lại tại chỗ 20 mỗi ngày, hoạt động 40 mỗi người và chi phí chung khác 40 đưa tổng tạm tính lên **1.000**.
 
-Dự phòng 10% thêm 100 cho chi phí bất ngờ. Tổng là **1.100**, tức **550 mỗi người** và **137,50 mỗi người mỗi ngày**. Ngân sách nhóm 1.200 còn lại 100. Khoản dự phòng được làm tròn đến hai chữ số thập phân trước khi cộng. Cả hai mức bình quân dùng tổng đầy đủ, kể cả chi phí một lần.
+Dự phòng 10% thêm 100 cho chi phí bất ngờ. Tổng là **1.100**, tức **550 mỗi người** và **137,50 mỗi người mỗi ngày**. Ngân sách nhóm 1200 còn lại 100. Khoản dự phòng được làm tròn đến hai chữ số thập phân trước khi cộng. Cả hai mức bình quân dùng tổng đầy đủ, kể cả chi phí một lần.
 
 Dùng [máy tính mục tiêu tiết kiệm](../savings-goal-calculator/) để lên kế hoạch gửi tiền trước khi đi. Sau chuyến đi, dùng [máy tính chi phí nhóm](../group-expense-calculator/) để thanh toán các khoản chung.

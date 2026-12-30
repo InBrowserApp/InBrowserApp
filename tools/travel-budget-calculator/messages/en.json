@@ -28,7 +28,7 @@
   "subtotal": "Subtotal",
   "reserve": "Extra allowance",
   "empty": "Enter the trip details and at least one cost.",
-  "positive": "Enter a whole number from 1 to 9,999.",
+  "positive": "Enter a whole number from 1 to 9999.",
   "nightError": "Enter a whole number from zero up to the number of days.",
   "noNights": "Set paid nights above zero or remove the lodging cost.",
   "invalid": "Enter a nonnegative amount with up to 12 whole digits and two decimal places, without thousands separators.",

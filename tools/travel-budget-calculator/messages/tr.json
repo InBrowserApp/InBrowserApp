@@ -28,7 +28,7 @@
   "subtotal": "Ara toplam",
   "reserve": "Ek pay",
   "empty": "Seyahat bilgilerini ve en az bir gideri girin.",
-  "positive": "1 ile 9.999 arasında tam sayı girin.",
+  "positive": "1 ile 9999 arasında tam sayı girin.",
   "nightError": "Sıfır ile gün sayısı arasında tam sayı girin.",
   "noNights": "Ücretli gece sayısını sıfırdan büyük yapın veya konaklama giderini kaldırın.",
   "invalid": "Binlik ayırıcı olmadan en fazla 12 tam ve iki ondalık basamaklı negatif olmayan tutar girin.",

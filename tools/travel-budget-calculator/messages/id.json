@@ -28,7 +28,7 @@
   "subtotal": "Subtotal",
   "reserve": "Dana cadangan",
   "empty": "Masukkan detail perjalanan dan setidaknya satu biaya.",
-  "positive": "Masukkan bilangan bulat dari 1 hingga 9.999.",
+  "positive": "Masukkan bilangan bulat dari 1 hingga 9999.",
   "nightError": "Masukkan bilangan bulat dari nol hingga jumlah hari perjalanan.",
   "noNights": "Masukkan jumlah malam berbayar lebih dari nol atau hapus biaya penginapan.",
   "invalid": "Masukkan nilai nol atau positif dengan maksimal 12 digit sebelum koma dan dua digit setelahnya, tanpa pemisah ribuan.",

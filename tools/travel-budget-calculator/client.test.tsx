@@ -13,6 +13,9 @@ const edit = (label: string, value: string) =>
 it("updates the budget comparison and recovers from invalid input", () => {
   render(<Client lang="en" messages={m} />)
   screen.getByText(m.empty)
+  edit(m.fares, "75")
+  screen.getByText(m.clear)
+  edit(m.fares, "")
   press(m.example)
   screen.getByText("1,100.00")
   screen.getByText(m.left)

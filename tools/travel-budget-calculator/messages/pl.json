@@ -28,7 +28,7 @@
   "subtotal": "Suma częściowa",
   "reserve": "Dodatkowa rezerwa",
   "empty": "Wpisz dane podróży i co najmniej jeden koszt.",
-  "positive": "Wpisz liczbę całkowitą od 1 do 9 999.",
+  "positive": "Wpisz liczbę całkowitą od 1 do 9999.",
   "nightError": "Wpisz liczbę całkowitą od zera do liczby dni.",
   "noNights": "Ustaw płatne noce powyżej zera lub usuń koszt noclegu.",
   "invalid": "Wpisz nieujemną kwotę do 12 cyfr całkowitych i dwóch miejsc po przecinku bez separatorów tysięcy.",

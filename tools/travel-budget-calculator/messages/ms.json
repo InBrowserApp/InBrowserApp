@@ -28,7 +28,7 @@
   "subtotal": "Jumlah kecil",
   "reserve": "Peruntukan tambahan",
   "empty": "Masukkan butiran perjalanan dan sekurang-kurangnya satu kos.",
-  "positive": "Masukkan nombor bulat dari 1 hingga 9,999.",
+  "positive": "Masukkan nombor bulat dari 1 hingga 9999.",
   "nightError": "Masukkan nombor bulat dari sifar hingga bilangan hari perjalanan.",
   "noNights": "Masukkan bilangan malam berbayar yang melebihi sifar atau padamkan kos penginapan.",
   "invalid": "Masukkan sifar atau amaun positif dengan maksimum 12 digit sebelum titik perpuluhan dan dua digit selepasnya, tanpa pemisah ribu.",

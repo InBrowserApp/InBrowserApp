@@ -66,18 +66,13 @@ export function calculate(input: typeof initial, lang: string) {
     if (!input[k].trim()) return 0n
     const n = read(k, 2)
     if (n === null || n < 0n) errors[k] = k === "buffer" ? "percent" : "invalid"
+    else if (k === "stay" && nights === 0n && n > 0n) errors.stay = "noNights"
     return n ?? 0n
   }
   const buffer = amount("buffer")
   if (buffer > 10000n) errors.buffer = "percent"
   const limit = amount("limit")
-  const fares = amount("fares"),
-    stay = amount("stay"),
-    food = amount("food"),
-    local = amount("local"),
-    activities = amount("activities"),
-    other = amount("other")
-  if (nights === 0n && stay > 0n) errors.stay = "noNights"
+  const quotes = costs.map((key) => ({ key, value: amount(key) }))
   if (
     people === null ||
     days === null ||
@@ -86,18 +81,22 @@ export function calculate(input: typeof initial, lang: string) {
     !costs.some((k) => input[k].trim())
   )
     return { errors, result: null }
-  const amounts = {
-    fares: fares * people,
-    stay: stay * nights,
-    food: food * people * days,
-    local: local * days,
-    activities: activities * people,
-    other,
+  const multiplier = {
+    each: people,
+    night: nights,
+    daily: people * days,
+    sharedDaily: days,
+    shared: 1n,
   }
-  const subtotal = Object.values(amounts).reduce((a, b) => a + b)
+  const money = moneyFormatter(lang)
+  let subtotal = 0n
+  const breakdown = quotes.map(({ key, value }) => {
+    const cost = value * multiplier[basis[key]]
+    subtotal += cost
+    return { key, value: money(cost) }
+  })
   const reserve = rounded(subtotal * buffer, 10000n)
   const total = subtotal + reserve
-  const money = moneyFormatter(lang)
   const balance = input.limit.trim()
     ? {
         key: limit >= total ? ("left" as const) : ("over" as const),
@@ -112,7 +111,7 @@ export function calculate(input: typeof initial, lang: string) {
       average: money(rounded(total, people * days)),
       balance,
       breakdown: [
-        ...costs.map((key) => ({ key, value: money(amounts[key]) })),
+        ...breakdown,
         { key: "subtotal" as const, value: money(subtotal) },
         { key: "reserve" as const, value: money(reserve) },
       ],

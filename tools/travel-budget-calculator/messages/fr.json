@@ -28,7 +28,7 @@
   "subtotal": "Sous-total",
   "reserve": "Marge supplémentaire",
   "empty": "Saisissez les détails du voyage et au moins une dépense.",
-  "positive": "Saisissez un entier de 1 à 9 999.",
+  "positive": "Saisissez un entier de 1 à 9999.",
   "nightError": "Saisissez un entier de zéro au nombre de jours.",
   "noNights": "Indiquez plus de zéro nuit payante ou supprimez le coût d’hébergement.",
   "invalid": "Saisissez un montant positif ou nul de 12 chiffres entiers et deux décimales maximum, sans séparateur de milliers.",

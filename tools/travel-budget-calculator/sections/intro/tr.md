@@ -14,6 +14,6 @@ Tüm fiyatlar için tek para birimi kullanın. Hesaplayıcı sizin fiyat teklifl
 
 Dört gün ve üç ücretli gecede kişi başı 150 ulaşım ücreti toplam 300 tutar. Gecelik 100 konaklama 300 ekler. Kişi başına günlük 25 yemek 200 ekler. Günlük 20 yerel ulaşım, kişi başı 40 etkinlik ve 40 ortak ek gider ara toplamı **1.000** yapar.
 
-%10 ek pay, beklenmedik giderler için 100 ekler. Toplam **1.100**, yani **kişi başına 550** ve **kişi başına günlük 137,50** olur. 1.200 grup bütçesinden 100 kalır. Ek pay eklenmeden önce iki ondalık basamağa yuvarlanır. İki ortalama da tek seferlik giderler dahil tam toplamı kullanır.
+%10 ek pay, beklenmedik giderler için 100 ekler. Toplam **1.100**, yani **kişi başına 550** ve **kişi başına günlük 137,50** olur. 1200 grup bütçesinden 100 kalır. Ek pay eklenmeden önce iki ondalık basamağa yuvarlanır. İki ortalama da tek seferlik giderler dahil tam toplamı kullanır.
 
 Yola çıkmadan önce birikimleri planlamak için [birikim hedefi hesaplayıcısını](../savings-goal-calculator/) kullanın. Seyahatten sonra ortak ödemeleri hesaplaşmak için [grup giderleri hesaplayıcısını](../group-expense-calculator/) kullanın.

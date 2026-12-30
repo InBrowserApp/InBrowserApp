@@ -14,6 +14,6 @@ Use uma moeda para todos os preços. A calculadora usa suas cotações e estimat
 
 Para quatro dias e três noites pagas, passagens de 150 por pessoa custam 300. Hospedagem a 100 por noite soma 300. Refeições a 25 por pessoa por dia somam 200. Transporte local a 20 por dia, atividades a 40 por pessoa e 40 em extras compartilhados levam o subtotal a **1.000**.
 
-Uma margem de 10% adiciona 100 para imprevistos. O total é **1.100**, ou **550 por pessoa** e **137,50 por pessoa por dia**. Um orçamento de grupo de 1.200 deixa 100. A margem é arredondada para duas casas decimais antes de ser somada. Ambas as médias usam o total completo, incluindo custos pontuais.
+Uma margem de 10% adiciona 100 para imprevistos. O total é **1.100**, ou **550 por pessoa** e **137,50 por pessoa por dia**. Um orçamento de grupo de 1200 deixa 100. A margem é arredondada para duas casas decimais antes de ser somada. Ambas as médias usam o total completo, incluindo custos pontuais.
 
 Use a [calculadora de meta de economia](../savings-goal-calculator/) para planejar depósitos antes da partida. Após a viagem, use a [calculadora de despesas em grupo](../group-expense-calculator/) para acertar os pagamentos compartilhados.

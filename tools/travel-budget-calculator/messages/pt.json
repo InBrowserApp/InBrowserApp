@@ -28,7 +28,7 @@
   "subtotal": "Subtotal",
   "reserve": "Margem adicional",
   "empty": "Insira os detalhes da viagem e pelo menos um custo.",
-  "positive": "Insira um número inteiro de 1 a 9.999.",
+  "positive": "Insira um número inteiro de 1 a 9999.",
   "nightError": "Insira um número inteiro de zero até o número de dias.",
   "noNights": "Defina mais de zero noites pagas ou remova o custo de hospedagem.",
   "invalid": "Insira um valor não negativo com até 12 dígitos inteiros e duas casas decimais, sem separadores de milhar.",

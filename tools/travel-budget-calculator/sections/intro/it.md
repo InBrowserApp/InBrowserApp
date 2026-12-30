@@ -14,6 +14,6 @@ Usa una sola valuta per tutti i prezzi. Il calcolatore usa i tuoi preventivi e l
 
 Per quattro giorni e tre notti pagate, i trasporti a 150 ciascuno costano 300. L’alloggio a 100 a notte aggiunge 300. I pasti a 25 per persona al giorno aggiungono 200. Trasporto locale a 20 al giorno, attività a 40 ciascuno e 40 di extra condivisi portano il subtotale a **1.000**.
 
-Un margine del 10% aggiunge 100 per imprevisti. Il totale è **1.100**, ossia **550 per persona** e **137,50 per persona al giorno**. Un budget di gruppo di 1.200 lascia 100. Il margine viene arrotondato a due decimali prima di essere aggiunto. Entrambe le medie usano il totale completo, inclusi i costi una tantum.
+Un margine del 10% aggiunge 100 per imprevisti. Il totale è **1.100**, ossia **550 per persona** e **137,50 per persona al giorno**. Un budget di gruppo di 1200 lascia 100. Il margine viene arrotondato a due decimali prima di essere aggiunto. Entrambe le medie usano il totale completo, inclusi i costi una tantum.
 
 Usa il [calcolatore dell’obiettivo di risparmio](../savings-goal-calculator/) per pianificare i versamenti prima della partenza. Dopo il viaggio usa il [calcolatore delle spese di gruppo](../group-expense-calculator/) per regolare i pagamenti condivisi.

@@ -14,6 +14,6 @@ Gebruik één valuta voor alle prijzen. De calculator gebruikt je offertes en sc
 
 Voor vier dagen en drie betaalde nachten kost vervoer van 150 per persoon samen 300. Verblijf van 100 per nacht voegt 300 toe. Maaltijden van 25 per persoon per dag voegen 200 toe. Lokaal vervoer van 20 per dag, activiteiten van 40 per persoon en 40 gedeelde extra’s brengen het subtotaal op **1.000**.
 
-Een reserve van 10% voegt 100 toe voor onverwachte kosten. Het totaal is **1.100**, oftewel **550 per persoon** en **137,50 per persoon per dag**. Van een groepsbudget van 1.200 blijft 100 over. De reserve wordt vóór optelling op twee decimalen afgerond. Beide gemiddelden gebruiken het volledige totaal inclusief eenmalige kosten.
+Een reserve van 10% voegt 100 toe voor onverwachte kosten. Het totaal is **1.100**, oftewel **550 per persoon** en **137,50 per persoon per dag**. Van een groepsbudget van 1200 blijft 100 over. De reserve wordt vóór optelling op twee decimalen afgerond. Beide gemiddelden gebruiken het volledige totaal inclusief eenmalige kosten.
 
 Gebruik de [spaardoelcalculator](../savings-goal-calculator/) voor inleg vóór vertrek. Gebruik na de reis de [groepskostencalculator](../group-expense-calculator/) voor de verrekening.

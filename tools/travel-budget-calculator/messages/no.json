@@ -28,7 +28,7 @@
   "subtotal": "Delsum",
   "reserve": "Ekstra buffer",
   "empty": "Oppgi reiseopplysninger og minst én kostnad.",
-  "positive": "Oppgi et heltall fra 1 til 9 999.",
+  "positive": "Oppgi et heltall fra 1 til 9999.",
   "nightError": "Oppgi et heltall fra null til antall dager.",
   "noNights": "Sett betalte netter over null eller fjern overnattingskostnaden.",
   "invalid": "Oppgi et ikke-negativt beløp med høyst 12 heltallssifre og to desimaler uten tusenskilletegn.",
