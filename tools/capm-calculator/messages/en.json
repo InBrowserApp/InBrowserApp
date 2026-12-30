@@ -13,5 +13,7 @@
   "clear": "Clear",
   "copy": "Copy results",
   "copied": "Copied",
-  "failed": "Copy failed"
+  "failed": "Copy failed",
+  "marketHint": "Enter the full expected market return, including the risk-free rate.",
+  "premiumHint": "Enter the expected market return minus the risk-free rate."
 }

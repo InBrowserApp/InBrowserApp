@@ -13,5 +13,7 @@
   "clear": "Wissen",
   "copy": "Resultaten kopiëren",
   "copied": "Gekopieerd",
-  "failed": "Kopiëren mislukt"
+  "failed": "Kopiëren mislukt",
+  "marketHint": "Vul het volledige verwachte marktrendement in, inclusief de risicovrije rente.",
+  "premiumHint": "Vul het verwachte marktrendement min de risicovrije rente in."
 }

@@ -13,5 +13,7 @@
   "clear": "Cancella",
   "copy": "Copia risultati",
   "copied": "Copiato",
-  "failed": "Copia non riuscita"
+  "failed": "Copia non riuscita",
+  "marketHint": "Inserisci il rendimento atteso complessivo del mercato, compreso il tasso privo di rischio.",
+  "premiumHint": "Inserisci il rendimento atteso del mercato meno il tasso privo di rischio."
 }

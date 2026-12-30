@@ -1,17 +1,18 @@
-## Cara menghitung biaya ekuitas dengan CAPM
+## Apa yang diestimasi CAPM?
 
-Model penetapan harga aset modal (CAPM) memperkirakan imbal hasil yang disyaratkan investor untuk paparan risiko pasar. Masukkan tingkat sebagai persentase dengan mata uang dan periode yang sama. Beta adalah angka, bukan persentase.
-
-`Re = Rf + β × (Rm − Rf)`
+Capital Asset Pricing Model (CAPM) memperkirakan imbal hasil yang disyaratkan investor untuk menanggung risiko pasar. Bagi perusahaan, tingkat tersebut adalah **biaya ekuitas**. Imbal hasil saham yang terealisasi bisa berbeda.
 
 ## Imbal hasil pasar atau premi risiko pasar?
 
-Dengan tingkat bebas risiko 4% dan imbal hasil pasar yang diharapkan 9%, premi risiko pasar adalah 5 poin persentase. Jika premi sudah diketahui, masukkan 5 di kolom premi. Mengurangi tingkat bebas risiko lagi akan mengecilkan hasil.
+Gunakan tingkat tahunan dalam mata uang yang sama, semuanya nominal atau semuanya riil. Imbal hasil obligasi pemerintah dalam mata uang tersebut dengan tenor yang sesuai dengan periode valuasi sering digunakan sebagai acuan tingkat bebas risiko.
 
-Pada beta 1,2, premi saham adalah 1,2 × 5% = 6%. Tambahkan tingkat bebas risiko 4% untuk memperoleh imbal hasil yang disyaratkan **10%**. Dengan tingkat tahunan, gunakan perkiraan ini sebagai biaya ekuitas di [kalkulator WACC](../wacc-calculator/).
+- **Ekspektasi imbal hasil pasar** sudah mencakup tingkat bebas risiko. Kurangi dengan tingkat bebas risiko sekali saja untuk memperoleh premi.
+- **Premi risiko pasar** sudah merupakan kelebihan imbal hasil di atas tingkat bebas risiko. Masukkan langsung.
 
-## Apa arti beta?
+Rumus CAPM adalah `Re = Rf + β × (Rm − Rf)`. Jika tingkat bebas risiko 4% dan ekspektasi imbal hasil pasar 9%, premi risiko pasar adalah 5%. Dengan beta 1,2, premi saham menjadi 1,2 × 5% = 6%. Tambahkan 4% untuk memperoleh **biaya ekuitas 10% per tahun**.
 
-Beta mengukur sensitivitas imbal hasil saham terhadap pasar. Beta 1 memberikan imbal hasil pasar. Beta 0 memberikan tingkat bebas risiko meski saham tetap dapat memiliki risiko khusus perusahaan. Beta negatif menempatkan imbal hasil yang disyaratkan di bawah tingkat bebas risiko ketika premi pasar positif.
+## Bagaimana beta memengaruhi hasil?
 
-Beta bergantung pada acuan dan periode pengukuran. CAPM memperkirakan imbal hasil yang disyaratkan berdasarkan asumsi Anda. Model ini tidak dapat memprediksi hasil aktual.
+Beta mengukur kepekaan imbal hasil saham terhadap pasar. Nilainya bergantung pada indeks acuan dan periode estimasi. Dalam contoh ini, beta 0 menghasilkan 4%, beta 1 menghasilkan 9%, dan beta −0,5 menghasilkan 1,5%, di bawah tingkat bebas risiko.
+
+Gunakan hasilnya untuk mendiskontokan arus kas bagi pemegang saham atau sebagai biaya ekuitas di [Kalkulator WACC](../wacc-calculator/). Untuk arus kas bagi kreditur sekaligus pemegang saham di [Kalkulator DCF](../dcf-calculator/), gunakan biaya modal rata-rata tertimbang.

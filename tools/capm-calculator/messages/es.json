@@ -13,5 +13,7 @@
   "clear": "Borrar",
   "copy": "Copiar resultados",
   "copied": "Copiado",
-  "failed": "No se pudo copiar"
+  "failed": "No se pudo copiar",
+  "marketHint": "Introduce la rentabilidad total esperada del mercado, incluida la tasa libre de riesgo.",
+  "premiumHint": "Introduce la rentabilidad esperada del mercado menos la tasa libre de riesgo."
 }

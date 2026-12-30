@@ -13,5 +13,7 @@
   "clear": "Leeren",
   "copy": "Ergebnisse kopieren",
   "copied": "Kopiert",
-  "failed": "Kopieren fehlgeschlagen"
+  "failed": "Kopieren fehlgeschlagen",
+  "marketHint": "Gib die gesamte erwartete Marktrendite einschließlich des risikofreien Zinssatzes ein.",
+  "premiumHint": "Gib die erwartete Marktrendite abzüglich des risikofreien Zinssatzes ein."
 }

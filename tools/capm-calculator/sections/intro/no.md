@@ -1,17 +1,18 @@
-## Beregn egenkapitalkostnad med CAPM
+## Hva beregner CAPM?
 
-Kapitalverdimodellen (CAPM) anslår avkastningen investorer krever for markedsrisiko. Oppgi renter i prosent med samme valuta og periode. Beta er et tall, ikke en prosent.
+Kapitalverdimodellen (CAPM) anslår avkastningen investorene krever for å ta markedsrisiko. For selskapet er dette **egenkapitalkostnaden**. Faktisk avkastning kan avvike.
 
-`Re = Rf + β × (Rm − Rf)`
+## Markedsavkastning eller risikopremie?
 
-## Markedsavkastning eller markedsrisikopremie?
+Bruk årlige satser i samme valuta, enten bare nominelle eller bare reelle. Renten på en statsobligasjon i samme valuta med løpetid tilpasset verdsettelsen brukes ofte som anslag på risikofri rente.
 
-Med risikofri rente på 4 % og forventet markedsavkastning på 9 % er markedsrisikopremien 5 prosentpoeng. Kjenner du premien, oppgi 5 i premiefeltet. Å trekke fra risikofri rente en gang til ville undervurdere resultatet.
+- **Forventet markedsavkastning** inkluderer risikofri rente. Trekk den fra én gang for å finne premien.
+- **Markedets risikopremie** er allerede meravkastningen. Oppgi den direkte.
 
-Ved beta 1,2 er aksjepremien 1,2 × 5 % = 6 %. Legg til 4 % risikofri rente for et avkastningskrav på **10 %**. Med årsrenter kan anslaget brukes som egenkapitalkostnad i [WACC-kalkulatoren](../wacc-calculator/).
+Formelen er `Re = Rf + β × (Rm − Rf)`. Med 4 % risikofri rente og 9 % forventet markedsavkastning blir markedets risikopremie 5 %. Med beta 1,2 blir aksjens premie 1,2 × 5 % = 6 %. Legg til 4 % for å få en **årlig egenkapitalkostnad på 10 %**.
 
-## Hva beta forteller
+## Hvordan påvirker beta resultatet?
 
-Beta måler hvor følsom aksjens avkastning er for markedet. Beta 1 gir markedsavkastningen. Beta 0 gir risikofri rente selv om selskapsspesifikk risiko kan finnes. Negativ beta gir et avkastningskrav under risikofri rente når markedspremien er positiv.
+Beta måler følsomheten for markedet og avhenger av referanseindeks og måleperiode. I eksemplet gir beta 0 et avkastningskrav på 4 %, beta 1 gir 9 % og beta −0,5 gir 1,5 %, under risikofri rente.
 
-Beta avhenger av referanseindeks og måleperiode. CAPM anslår et avkastningskrav basert på dine forutsetninger. Modellen forutsier ikke hva du vil tjene.
+Bruk resultatet til å diskontere kontantstrømmer til aksjonærene eller som egenkapitalkostnad i [WACC-kalkulatoren](../wacc-calculator/). For kontantstrømmer til både långivere og aksjonærer bruker du vektet gjennomsnittlig kapitalkostnad i [DCF-kalkulatoren](../dcf-calculator/).

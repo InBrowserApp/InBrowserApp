@@ -1,17 +1,18 @@
-## Kosten van eigen vermogen met CAPM berekenen
+## Wat schat het CAPM?
 
-Het capital asset pricing model (CAPM) schat het rendement dat beleggers eisen voor marktrisico. Voer percentages in voor dezelfde valuta en periode. Bèta is een getal, geen percentage.
-
-`Re = Rf + β × (Rm − Rf)`
+Het Capital Asset Pricing Model (CAPM) schat het rendement dat beleggers eisen voor marktrisico. Voor de onderneming zijn dit de **kosten van het eigen vermogen**. Het werkelijke rendement kan afwijken.
 
 ## Marktrendement of marktrisicopremie?
 
-Bij 4% risicovrije rente en 9% verwacht marktrendement is de marktrisicopremie 5 procentpunten. Is de premie al bekend, voer dan 5 in het premieveld in. Nogmaals de risicovrije rente aftrekken zou de uitkomst onderschatten.
+Gebruik jaarpercentages in dezelfde valuta, allemaal nominaal of allemaal reëel. Het rendement op een staatsobligatie in die valuta met een passende looptijd dient vaak als benadering van de risicovrije rente.
 
-Bij bèta 1,2 is de aandelenpremie 1,2 × 5% = 6%. Tel 4% risicovrije rente erbij op voor een vereist rendement van **10%**. Bij jaarcijfers kun je dit als kosten van eigen vermogen gebruiken in de [WACC-calculator](../wacc-calculator/).
+- **Verwacht marktrendement** omvat de risicovrije rente. Trek die één keer af om de premie te vinden.
+- **Marktrisicopremie** is al het extra rendement. Vul dit percentage direct in.
 
-## Wat bèta aangeeft
+De formule is `Re = Rf + β × (Rm − Rf)`. Bij 4% risicovrije rente en 9% verwacht marktrendement is de marktrisicopremie 5%. Bij een bèta van 1,2 is de premie voor het aandeel 1,2 × 5% = 6%. Tel daar 4% bij op en de **kosten van het eigen vermogen zijn 10% per jaar**.
 
-Bèta meet de gevoeligheid van aandelenrendement voor de markt. Bèta 1 geeft het marktrendement. Bèta 0 geeft de risicovrije rente, hoewel bedrijfsspecifiek risico kan bestaan. Een negatieve bèta geeft bij een positieve marktpremie een vereist rendement onder de risicovrije rente.
+## Wat doet bèta?
 
-Bèta hangt af van de benchmark en meetperiode. CAPM schat een vereist rendement op basis van je aannames. Het voorspelt niet wat je zult verdienen.
+Bèta meet de gevoeligheid voor de markt en hangt af van de gekozen index en meetperiode. In dit voorbeeld geeft een bèta van 0 een rendementseis van 4%, een bèta van 1 geeft 9% en een bèta van −0,5 geeft 1,5%, minder dan de risicovrije rente.
+
+Gebruik de uitkomst om kasstromen voor aandeelhouders contant te maken of als kosten van het eigen vermogen in de [WACC-calculator](../wacc-calculator/). Gebruik voor kasstromen voor schuldeisers én aandeelhouders de gewogen gemiddelde vermogenskostenvoet in de [DCF-calculator](../dcf-calculator/).

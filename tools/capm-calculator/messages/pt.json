@@ -13,5 +13,7 @@
   "clear": "Limpar",
   "copy": "Copiar resultados",
   "copied": "Copiado",
-  "failed": "Falha ao copiar"
+  "failed": "Falha ao copiar",
+  "marketHint": "Informe o retorno total esperado do mercado, incluindo a taxa livre de risco.",
+  "premiumHint": "Informe o retorno esperado do mercado menos a taxa livre de risco."
 }

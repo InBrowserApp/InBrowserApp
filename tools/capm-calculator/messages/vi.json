@@ -13,5 +13,7 @@
   "clear": "Xóa",
   "copy": "Sao chép kết quả",
   "copied": "Đã sao chép",
-  "failed": "Sao chép thất bại"
+  "failed": "Sao chép thất bại",
+  "marketHint": "Nhập toàn bộ tỷ suất sinh lời kỳ vọng của thị trường, bao gồm lãi suất phi rủi ro.",
+  "premiumHint": "Nhập tỷ suất sinh lời kỳ vọng của thị trường trừ đi lãi suất phi rủi ro."
 }

@@ -13,5 +13,7 @@
   "clear": "Rensa",
   "copy": "Kopiera resultat",
   "copied": "Kopierat",
-  "failed": "Kopieringen misslyckades"
+  "failed": "Kopieringen misslyckades",
+  "marketHint": "Ange hela den förväntade marknadsavkastningen inklusive den riskfria räntan.",
+  "premiumHint": "Ange förväntad marknadsavkastning minus riskfri ränta."
 }

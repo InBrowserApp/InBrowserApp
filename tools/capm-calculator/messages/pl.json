@@ -13,5 +13,7 @@
   "clear": "Wyczyść",
   "copy": "Kopiuj wyniki",
   "copied": "Skopiowano",
-  "failed": "Nie udało się skopiować"
+  "failed": "Nie udało się skopiować",
+  "marketHint": "Podaj pełną oczekiwaną stopę zwrotu z rynku, w tym stopę wolną od ryzyka.",
+  "premiumHint": "Podaj oczekiwaną stopę zwrotu z rynku pomniejszoną o stopę wolną od ryzyka."
 }

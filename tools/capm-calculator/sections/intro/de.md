@@ -1,17 +1,18 @@
-## Eigenkapitalkosten mit CAPM berechnen
+## Was schätzt das CAPM?
 
-Das Capital Asset Pricing Model (CAPM) schätzt die für Marktrisiko geforderte Rendite. Gib Zinssätze als Prozentwerte in derselben Währung und für denselben Zeitraum ein. Beta ist eine Zahl, kein Prozentwert.
-
-`Re = Rf + β × (Rm − Rf)`
+Das Capital Asset Pricing Model (CAPM) schätzt die Rendite, die Anleger für das Marktrisiko verlangen. Für das Unternehmen entspricht sie den **Eigenkapitalkosten**. Die tatsächliche Aktienrendite kann davon abweichen.
 
 ## Marktrendite oder Marktrisikoprämie?
 
-Bei 4 % risikofreiem Zins und 9 % erwarteter Marktrendite beträgt die Marktrisikoprämie 5 Prozentpunkte. Ist die Prämie bereits bekannt, gib 5 im Prämienfeld ein. Ein erneuter Abzug des risikofreien Zinses würde das Ergebnis unterschätzen.
+Verwende Jahreswerte in derselben Währung, entweder alle nominal oder alle real. Als Näherung für den risikofreien Zins dient oft die Rendite einer Staatsanleihe in dieser Währung mit passender Laufzeit.
 
-Bei Beta 1,2 beträgt die Aktienprämie 1,2 × 5 % = 6 %. Mit 4 % risikofreiem Zins ergibt sich eine geforderte Rendite von **10 %**. Bei Jahreswerten kannst du dies als Eigenkapitalkosten im [WACC-Rechner](../wacc-calculator/) verwenden.
+- **Erwartete Marktrendite** enthält den risikofreien Zins. Ziehe ihn einmal ab, um die Prämie zu erhalten.
+- **Marktrisikoprämie** ist bereits die Überrendite. Gib sie direkt ein.
 
-## Was Beta aussagt
+Die Formel lautet `Re = Rf + β × (Rm − Rf)`. Bei 4 % risikofreiem Zins und 9 % erwarteter Marktrendite beträgt die Marktrisikoprämie 5 %. Mit einem Beta von 1,2 ergibt sich für die Aktie eine Prämie von 1,2 × 5 % = 6 %. Plus 4 % sind das **10 % Eigenkapitalkosten pro Jahr**.
 
-Beta misst die Empfindlichkeit der Aktienrendite gegenüber dem Markt. Beta 1 ergibt die Marktrendite. Beta 0 ergibt den risikofreien Zins, obwohl unternehmensspezifisches Risiko bestehen kann. Ein negatives Beta ergibt bei positiver Marktprämie eine geforderte Rendite unter dem risikofreien Zins.
+## Wie wirkt sich das Beta aus?
 
-Beta hängt von Benchmark und Messzeitraum ab. CAPM schätzt eine geforderte Rendite unter deinen Annahmen. Es sagt deine tatsächliche Rendite nicht voraus.
+Das Beta misst die Empfindlichkeit gegenüber dem Markt. Referenzindex und Schätzzeitraum beeinflussen den Wert. Im Beispiel ergibt ein Beta von 0 den risikofreien Zins von 4 %, ein Beta von 1 die Marktrendite von 9 % und ein Beta von −0,5 nur 1,5 %.
+
+Diskontiere damit die Zahlungsströme an die Eigenkapitalgeber oder übernimm den Wert als Eigenkapitalkosten im [WACC-Rechner](../wacc-calculator/). Für Zahlungsströme an Eigen- und Fremdkapitalgeber verwende im [DCF-Rechner](../dcf-calculator/) die gewichteten durchschnittlichen Kapitalkosten.

@@ -1,17 +1,18 @@
-## Cómo calcular el costo del patrimonio con CAPM
+## ¿Qué estima el CAPM?
 
-El modelo de valoración de activos de capital (CAPM) estima la rentabilidad que exigen los inversores por asumir riesgo de mercado. Introduce las tasas como porcentajes, usando la misma moneda y período para ambas. Beta es un número, no un porcentaje.
+El modelo de valoración de activos financieros (CAPM) estima la rentabilidad que exigen los inversores por asumir riesgo de mercado. Para la empresa es el **coste de los fondos propios**. La rentabilidad real de la acción puede ser distinta.
 
-`Costo del patrimonio = tasa libre de riesgo + beta × (rentabilidad esperada del mercado − tasa libre de riesgo)`
+## ¿Rentabilidad del mercado o prima de riesgo?
 
-## ¿Rentabilidad del mercado o prima de riesgo de mercado?
+Usa tasas anuales en la misma moneda, todas nominales o todas reales. La rentabilidad de un bono del Estado en esa moneda y con un plazo acorde con la valoración suele servir de referencia para la tasa libre de riesgo.
 
-Con una tasa libre de riesgo del 4% y una rentabilidad esperada del mercado del 9%, la prima de riesgo de mercado es de 5 puntos porcentuales. Si ya tienes la prima, introduce 5 en su campo. Restar de nuevo la tasa libre de riesgo daría un resultado demasiado bajo.
+- **Rentabilidad esperada del mercado** incluye la tasa libre de riesgo. Réstala una vez para hallar la prima.
+- **Prima de riesgo de mercado** ya expresa la rentabilidad adicional. Introduce el valor directamente.
 
-Con una beta de 1.2, la prima de la acción es 1.2 × 5% = 6%. Suma la tasa libre de riesgo del 4% para obtener una rentabilidad exigida del **10%**. Con tasas anuales puedes usar esta estimación como costo del patrimonio en la [calculadora WACC](../wacc-calculator/).
+La fórmula es `Re = Rf + β × (Rm − Rf)`. Con una tasa libre de riesgo del 4 % y una rentabilidad esperada del mercado del 9 %, la prima es del 5 %. Una beta de 1,2 da una prima para la acción de 1,2 × 5 % = 6 %. Al sumar el 4 %, el **coste de los fondos propios es del 10 % anual**.
 
-## Qué indica beta
+## ¿Cómo influye la beta?
 
-Beta mide la sensibilidad de la rentabilidad de una acción al mercado. Una beta de 1 da la rentabilidad del mercado. Una beta de 0 da la tasa libre de riesgo, aunque la acción aún pueda tener riesgo específico de la empresa. Con una prima de mercado positiva, una beta negativa sitúa la rentabilidad exigida por debajo de la tasa libre de riesgo.
+La beta mide la sensibilidad al mercado y depende del índice de referencia y del periodo de estimación. En el ejemplo, con una beta de 0 se obtiene el 4 %, con 1 el 9 % y con −0,5 el 1,5 %, por debajo de la tasa libre de riesgo.
 
-Beta depende del índice de referencia y del período de medición. CAPM estima una rentabilidad exigida según tus supuestos; no puede predecir lo que ganarás.
+Usa el resultado para descontar flujos para los accionistas o como coste de los fondos propios en la [Calculadora del WACC](../wacc-calculator/). Para flujos destinados a acreedores y accionistas, usa el coste medio ponderado del capital en la [Calculadora DCF](../dcf-calculator/).

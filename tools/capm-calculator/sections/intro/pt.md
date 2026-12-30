@@ -1,17 +1,18 @@
-## Como calcular o custo do capital próprio com o CAPM
+## O que o CAPM estima?
 
-O modelo de precificação de ativos financeiros (CAPM) estima o retorno exigido pelos investidores pela exposição ao risco de mercado. Insira as taxas como porcentagens, usando a mesma moeda e o mesmo período para ambas. Beta é um número, não uma porcentagem.
+O modelo de precificação de ativos financeiros (CAPM) estima o retorno exigido pelos investidores para assumir o risco de mercado. Para a empresa, esse é o **custo do capital próprio**. O retorno efetivo da ação pode ser diferente.
 
-`Custo do capital próprio = taxa livre de risco + beta × (retorno esperado do mercado − taxa livre de risco)`
+## Retorno do mercado ou prêmio de risco?
 
-## Retorno do mercado ou prêmio de risco de mercado?
+Use taxas anuais na mesma moeda, todas nominais ou todas reais. Para estimar a taxa livre de risco, costuma-se usar o rendimento de um título público nessa moeda com prazo compatível com o horizonte da avaliação.
 
-Com uma taxa livre de risco de 4% e retorno esperado do mercado de 9%, o prêmio de risco de mercado é de 5 pontos percentuais. Se você já tem o prêmio, insira 5 no campo correspondente. Subtrair novamente a taxa livre de risco subestimaria o resultado.
+- **Retorno esperado do mercado** inclui a taxa livre de risco. Subtraia essa taxa uma única vez para obter o prêmio.
+- **Prêmio de risco de mercado** já corresponde ao retorno excedente. Informe o valor diretamente.
 
-Com beta de 1.2, o prêmio da ação é 1.2 × 5% = 6%. Some a taxa livre de risco de 4% para obter um retorno exigido de **10%**. Com taxas anuais, use essa estimativa como custo do capital próprio na [calculadora WACC](../wacc-calculator/).
+A fórmula é `Re = Rf + β × (Rm − Rf)`. Com taxa livre de risco de 4% e retorno esperado do mercado de 9%, o prêmio de mercado é de 5%. Com beta de 1,2, o prêmio da ação é 1,2 × 5% = 6%. Somando os 4%, o **custo do capital próprio é de 10% ao ano**.
 
-## O que o beta indica
+## Como o beta afeta o resultado?
 
-O beta mede a sensibilidade dos retornos de uma ação ao mercado. Um beta de 1 fornece o retorno do mercado. Um beta de 0 fornece a taxa livre de risco, embora a ação ainda possa ter risco específico da empresa. Um beta negativo coloca o retorno exigido abaixo da taxa livre de risco quando o prêmio de mercado é positivo.
+O beta mede a sensibilidade ao mercado e varia conforme o índice de referência e o período de estimação. No exemplo, um beta de 0 resulta em 4%, um beta de 1 em 9% e um beta de −0,5 em 1,5%, abaixo da taxa livre de risco.
 
-O beta depende do índice de referência e do período de medição. O CAPM estima um retorno exigido conforme suas premissas; ele não prevê quanto você ganhará.
+Use o resultado para descontar os fluxos de caixa dos acionistas ou como custo do capital próprio na [Calculadora de WACC](../wacc-calculator/). Para fluxos disponíveis tanto a credores quanto a acionistas, use o custo médio ponderado de capital na [Calculadora DCF](../dcf-calculator/).

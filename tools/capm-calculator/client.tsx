@@ -26,6 +26,7 @@ export default function CapmCalculator({
   const [editing, setEditing] = useState<Field>()
   const { result, errors, other } = calculate(input, mode, lang, editing)
   const empty = Object.values(input).every((v) => !v.trim())
+  const needsRate = !input[mode].trim() && !errors.length
   const format = new Intl.NumberFormat(lang, {
     style: "percent",
     maximumSignificantDigits: 21,
@@ -90,7 +91,13 @@ export default function CapmCalculator({
             })
           }
           aria-invalid={error}
-          aria-describedby={error ? id + key + "error" : undefined}
+          aria-describedby={
+            error
+              ? id + key + "error"
+              : key === mode && needsRate
+                ? id + "tip"
+                : undefined
+          }
         />
         {error && (
           <p
@@ -120,7 +127,7 @@ export default function CapmCalculator({
               >
                 <input
                   type="radio"
-                  className="size-4 shrink-0"
+                  className="size-4 shrink-0 accent-primary"
                   name={id}
                   checked={mode === key}
                   onChange={() => switchMode(key)}
@@ -182,7 +189,9 @@ export default function CapmCalculator({
           ))}
         </dl>
         {!result && !errors.length && (
-          <p className="text-sm text-muted-foreground">{m.empty}</p>
+          <p className="text-sm text-muted-foreground" id={id + "tip"}>
+            {needsRate ? m[`${mode}Hint`] : m.empty}
+          </p>
         )}
         <ToolCopyButton
           key={copy}

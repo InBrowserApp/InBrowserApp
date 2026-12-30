@@ -1,17 +1,18 @@
-## CAPM ile öz sermaye maliyeti nasıl hesaplanır?
+## CAPM neyi tahmin eder?
 
-Sermaye varlıklarını fiyatlama modeli (CAPM), yatırımcıların piyasa riskine maruz kalmak için talep ettiği getiriyi tahmin eder. Oranları yüzde olarak, her ikisi için aynı para birimini ve dönemi kullanarak girin. Beta bir sayıdır, yüzde değildir.
-
-`Öz sermaye maliyeti = risksiz faiz oranı + beta × (beklenen piyasa getirisi − risksiz faiz oranı)`
+Finansal varlıkları fiyatlama modeli (CAPM), yatırımcıların piyasa riskini üstlenmek için talep ettiği getiriyi tahmin eder. Bu oran şirketin **öz kaynak maliyetidir**. Hissenin gerçekleşen getirisi farklı olabilir.
 
 ## Piyasa getirisi mi, piyasa risk primi mi?
 
-Risksiz faiz oranı %4 ve beklenen piyasa getirisi %9 olduğunda piyasa risk primi 5 yüzde puandır. Primi zaten biliyorsanız ilgili alana 5 girin. Risksiz faiz oranını tekrar çıkarmak sonucu olduğundan düşük gösterir.
+Aynı para biriminde yıllık oranlar kullanın. Hepsi nominal veya hepsi reel olsun. Risksiz faiz oranı için genellikle aynı para biriminde, değerleme süresine uygun vadeli bir devlet tahvilinin getirisi kullanılır.
 
-Beta 1.2 ise hisse senedinin primi 1.2 × 5% = 6% olur. Risksiz faiz oranı olan %4'ü ekleyerek **%10** gerekli getiri elde edilir. Yıllık oranlarla bu tahmini [WACC hesaplayıcısında](../wacc-calculator/) öz sermaye maliyeti olarak kullanabilirsiniz.
+- **Beklenen piyasa getirisi** risksiz faiz oranını içerir. Primi bulmak için bu oranı bir kez çıkarın.
+- **Piyasa risk primi** zaten risksiz faiz oranının üzerindeki getiridir. Doğrudan girin.
 
-## Beta neyi gösterir?
+Formül `Re = Rf + β × (Rm − Rf)` şeklindedir. Risksiz faiz oranı %4 ve beklenen piyasa getirisi %9 ise piyasa risk primi %5 olur. Beta 1,2 ise hisse risk primi 1,2 × %5 = %6 olur. %4 eklediğinizde **yıllık öz kaynak maliyeti %10** çıkar.
 
-Beta, bir hisse senedinin getirisinin piyasaya duyarlılığını ölçer. Beta 1 ise piyasa getirisi elde edilir. Beta 0 ise hisse senedi şirkete özgü risk taşıyabilse de risksiz faiz oranı elde edilir. Piyasa primi pozitifken negatif beta gerekli getiriyi risksiz faiz oranının altına düşürür.
+## Beta sonucu nasıl etkiler?
 
-Beta, karşılaştırma ölçütüne ve ölçüm dönemine bağlıdır. CAPM, varsayımlarınıza göre gerekli getiriyi tahmin eder; kazancınızı öngöremez.
+Beta, piyasa getirisine duyarlılığı ölçer. Seçilen endekse ve ölçüm dönemine göre değişebilir. Örnekte beta 0 ise sonuç %4, 1 ise %9, −0,5 ise risksiz faiz oranının altında, %1,5 olur.
+
+Sonucu hissedarlara ait nakit akışlarını iskonto etmek için veya [AOSM Hesaplayıcı](../wacc-calculator/) aracında öz kaynak maliyeti olarak kullanın. [DCF Hesaplayıcı](../dcf-calculator/) aracında hem borç verenlere hem hissedarlara ait nakit akışları için ağırlıklı ortalama sermaye maliyetini kullanın.

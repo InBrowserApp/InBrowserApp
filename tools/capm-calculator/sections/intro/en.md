@@ -13,6 +13,6 @@ The CAPM formula is `Re = Rf + β × (Rm − Rf)`. With a 4% risk-free rate and 
 
 ## How beta affects the result
 
-Beta measures sensitivity to the chosen market benchmark. At a beta of zero the model gives the risk-free rate. At one it gives the expected market return. A negative beta with a positive market premium puts the required return below the risk-free rate. Historical beta can change with the benchmark and estimation period.
+Beta measures sensitivity to the chosen market benchmark. At a beta of zero the model gives the risk-free rate. At one it gives the expected market return. With the same market assumptions, a beta of −0.5 gives 1.5%, below the risk-free rate. Historical beta can change with the benchmark and estimation period.
 
 Use the result for equity cash flows or enter it as the cost of equity in the [WACC calculator](../wacc-calculator/). For a [discounted cash flow valuation](../dcf-calculator/) using cash flows available to both lenders and shareholders, use a discount rate that includes both sources of financing.

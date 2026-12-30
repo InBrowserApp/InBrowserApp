@@ -1,17 +1,18 @@
-## Come calcolare il costo del capitale proprio con il CAPM
+## Che cosa stima il CAPM?
 
-Il Capital Asset Pricing Model (CAPM) stima il rendimento richiesto dagli investitori per l’esposizione al rischio di mercato. Inserisci i tassi come percentuali, usando la stessa valuta e lo stesso periodo per entrambi. Il beta è un numero, non una percentuale.
+Il Capital Asset Pricing Model (CAPM) stima il rendimento richiesto dagli investitori per assumere il rischio di mercato. Per l’impresa è il **costo del capitale proprio**. Il rendimento effettivo del titolo può essere diverso.
 
-`Costo del capitale proprio = tasso privo di rischio + beta × (rendimento atteso del mercato − tasso privo di rischio)`
+## Rendimento del mercato o premio per il rischio?
 
-## Rendimento del mercato o premio per il rischio di mercato?
+Usa tassi annui nella stessa valuta, tutti nominali o tutti reali. Per il tasso privo di rischio si usa spesso il rendimento di un titolo di Stato nella stessa valuta con scadenza coerente con l’orizzonte di valutazione.
 
-Con un tasso privo di rischio del 4% e un rendimento atteso del mercato del 9%, il premio per il rischio di mercato è di 5 punti percentuali. Se conosci già il premio, inserisci 5 nel relativo campo. Sottrarre di nuovo il tasso privo di rischio sottostimerebbe il risultato.
+- **Rendimento atteso del mercato** — Comprende il tasso privo di rischio. Sottrailo una sola volta per ottenere il premio.
+- **Premio per il rischio di mercato** — È già il rendimento in eccesso. Inseriscilo direttamente.
 
-Con un beta di 1.2, il premio del titolo è 1.2 × 5% = 6%. Aggiungi il tasso privo di rischio del 4% per ottenere un rendimento richiesto del **10%**. Con tassi annuali puoi usare questa stima come costo del capitale proprio nel [calcolatore WACC](../wacc-calculator/).
+La formula è `Re = Rf + β × (Rm − Rf)`. Con un tasso privo di rischio del 4% e un rendimento atteso del mercato del 9%, il premio di mercato è del 5%. Con un beta di 1,2 il premio dell’azione è 1,2 × 5% = 6%. Sommando il 4% si ottiene un **costo del capitale proprio del 10% annuo**.
 
-## Cosa indica il beta
+## Come incide il beta?
 
-Il beta misura la sensibilità dei rendimenti di un titolo al mercato. Un beta pari a 1 dà il rendimento del mercato. Un beta pari a 0 dà il tasso privo di rischio, anche se il titolo può avere un rischio specifico dell’impresa. Con un premio di mercato positivo, un beta negativo porta il rendimento richiesto sotto il tasso privo di rischio.
+Il beta misura la sensibilità al mercato e varia con l’indice di riferimento e il periodo di stima. Nell’esempio un beta di 0 dà il 4%, un beta di 1 il 9% e un beta di −0,5 l’1,5%, sotto il tasso privo di rischio.
 
-Il beta dipende dall’indice di riferimento e dal periodo di misurazione. Il CAPM stima un rendimento richiesto in base alle ipotesi scelte; non può prevedere il guadagno effettivo.
+Usa il risultato per attualizzare i flussi destinati agli azionisti o come costo del capitale proprio nel [Calcolatore del WACC](../wacc-calculator/). Per i flussi destinati sia ai creditori sia agli azionisti usa il costo medio ponderato del capitale nel [Calcolatore DCF](../dcf-calculator/).

@@ -13,5 +13,7 @@
   "clear": "Effacer",
   "copy": "Copier les résultats",
   "copied": "Copié",
-  "failed": "Échec de la copie"
+  "failed": "Échec de la copie",
+  "marketHint": "Saisissez le rendement total attendu du marché, taux sans risque compris.",
+  "premiumHint": "Saisissez le rendement attendu du marché diminué du taux sans risque."
 }

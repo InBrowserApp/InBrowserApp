@@ -13,5 +13,7 @@
   "clear": "Temizle",
   "copy": "Sonuçları kopyala",
   "copied": "Kopyalandı",
-  "failed": "Kopyalama başarısız"
+  "failed": "Kopyalama başarısız",
+  "marketHint": "Risksiz faiz oranı dâhil beklenen toplam piyasa getirisini girin.",
+  "premiumHint": "Beklenen piyasa getirisinden risksiz faiz oranını çıkarıp sonucu girin."
 }

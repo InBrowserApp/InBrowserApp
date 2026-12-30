@@ -13,5 +13,7 @@
   "clear": "Tøm",
   "copy": "Kopier resultater",
   "copied": "Kopiert",
-  "failed": "Kopiering mislyktes"
+  "failed": "Kopiering mislyktes",
+  "marketHint": "Oppgi hele den forventede markedsavkastningen, inkludert risikofri rente.",
+  "premiumHint": "Oppgi forventet markedsavkastning minus risikofri rente."
 }
