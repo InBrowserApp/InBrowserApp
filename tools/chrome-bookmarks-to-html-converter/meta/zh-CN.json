@@ -1,0 +1,4 @@
+{
+  "name": "Chrome 书签转 HTML",
+  "description": "将 Chrome 或 Edge 的 Bookmarks 或 Bookmarks.bak 文件转换为可导入浏览器的 HTML 文件。无需打开旧的浏览器配置文件，即可在本地预览链接和文件夹。"
+}

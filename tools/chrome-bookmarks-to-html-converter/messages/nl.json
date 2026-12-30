@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Back-up van bladwijzers kiezen",
+  "changeFile": "Bestand wijzigen",
+  "dropHint": "of sleep Bookmarks of Bookmarks.bak hierheen",
+  "privacy": "Je bestand blijft in deze browser. Links en pictogrammen worden nooit geopend.",
+  "example": "Voorbeeld proberen",
+  "clear": "Wissen",
+  "download": "HTML downloaden",
+  "busy": "Bladwijzers lezen…",
+  "error": "Kies het JSON-bestand Bookmarks of Bookmarks.bak uit een Chrome- of Edge-profiel. Een HTML-export kun je rechtstreeks importeren.",
+  "large": "Kies een kleinere back-up van maximaal 20 MiB met hoogstens 100.000 items en 50 mapniveaus.",
+  "empty": "Geen ondersteunde links gevonden. Kies een back-up met HTTP- of HTTPS-links zonder ingesloten inloggegevens.",
+  "total": "Bladwijzers",
+  "skipped": "Overgeslagen items",
+  "preview": "Je ziet de eerste 20 bladwijzers. Het HTML-bestand bevat alle ondersteunde links.",
+  "folder": "Map",
+  "title": "Titel",
+  "sampleFolder": "Lezen",
+  "sampleChild": "Webstandaarden"
+}

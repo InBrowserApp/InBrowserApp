@@ -1244,6 +1244,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "تحويل إشارات Chrome المرجعية إلى HTML",
+    slug: "chrome-bookmarks-to-html-converter",
+  },
+  {
+    category: "web",
     name: "محول سجل Chrome إلى CSV",
     slug: "chrome-history-to-csv-converter",
   },

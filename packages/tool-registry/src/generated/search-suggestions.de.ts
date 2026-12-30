@@ -1244,6 +1244,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Chrome-Lesezeichen in HTML umwandeln",
+    slug: "chrome-bookmarks-to-html-converter",
+  },
+  {
+    category: "web",
     name: "Chrome-Verlauf in CSV umwandeln",
     slug: "chrome-history-to-csv-converter",
   },

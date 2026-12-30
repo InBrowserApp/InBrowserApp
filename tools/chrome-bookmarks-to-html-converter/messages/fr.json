@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Choisir une sauvegarde de favoris",
+  "changeFile": "Changer de fichier",
+  "dropHint": "ou déposez ici Bookmarks ou Bookmarks.bak",
+  "privacy": "Le fichier reste dans votre navigateur. Aucun lien ni aucune icône ne sont chargés.",
+  "example": "Essayer un exemple",
+  "clear": "Effacer",
+  "download": "Télécharger le fichier HTML",
+  "busy": "Lecture des favoris…",
+  "error": "Sélectionnez le fichier JSON Bookmarks ou Bookmarks.bak d’un profil Chrome ou Edge. Un export HTML peut être importé directement.",
+  "large": "Choisissez une sauvegarde plus petite, limitée à 20 Mio, 100 000 éléments et 50 niveaux de dossiers.",
+  "empty": "Aucun lien compatible trouvé. Choisissez une sauvegarde contenant des liens HTTP ou HTTPS sans identifiants intégrés.",
+  "total": "Favoris",
+  "skipped": "Éléments ignorés",
+  "preview": "Les 20 premiers favoris sont affichés. Le fichier HTML contient tous les liens compatibles.",
+  "folder": "Dossier",
+  "title": "Titre",
+  "sampleFolder": "À lire",
+  "sampleChild": "Standards du Web"
+}

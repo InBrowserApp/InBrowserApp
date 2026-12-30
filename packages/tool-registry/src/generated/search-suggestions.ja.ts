@@ -1244,6 +1244,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "ChromeのブックマークをHTMLに変換",
+    slug: "chrome-bookmarks-to-html-converter",
+  },
+  {
+    category: "web",
     name: "Chrome履歴をCSVに変換",
     slug: "chrome-history-to-csv-converter",
   },

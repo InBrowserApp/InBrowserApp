@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Wybierz kopię zakładek",
+  "changeFile": "Zmień plik",
+  "dropHint": "lub upuść tutaj plik Bookmarks albo Bookmarks.bak",
+  "privacy": "Plik pozostaje w tej przeglądarce. Linki i ikony nie są otwierane.",
+  "example": "Wypróbuj przykład",
+  "clear": "Wyczyść",
+  "download": "Pobierz HTML",
+  "busy": "Odczytywanie zakładek…",
+  "error": "Wybierz plik JSON o nazwie Bookmarks lub Bookmarks.bak z profilu Chrome albo Edge. Eksport HTML możesz zaimportować bezpośrednio.",
+  "large": "Wybierz mniejszą kopię o rozmiarze do 20 MiB, zawierającą najwyżej 100 000 wpisów i 50 poziomów folderów.",
+  "empty": "Nie znaleziono obsługiwanych linków. Wybierz kopię zawierającą linki HTTP lub HTTPS bez osadzonych danych logowania.",
+  "total": "Zakładki",
+  "skipped": "Pominięte wpisy",
+  "preview": "Widać pierwszych 20 zakładek. Plik HTML zawiera wszystkie obsługiwane linki.",
+  "folder": "Folder",
+  "title": "Tytuł",
+  "sampleFolder": "Czytanie",
+  "sampleChild": "Standardy sieciowe"
+}

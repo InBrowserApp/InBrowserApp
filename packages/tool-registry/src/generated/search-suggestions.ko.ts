@@ -1244,6 +1244,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Chrome 북마크 HTML 변환기",
+    slug: "chrome-bookmarks-to-html-converter",
+  },
+  {
+    category: "web",
     name: "Chrome 방문 기록 CSV 변환기",
     slug: "chrome-history-to-csv-converter",
   },

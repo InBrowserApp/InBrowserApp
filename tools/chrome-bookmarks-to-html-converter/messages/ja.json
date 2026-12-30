@@ -1,0 +1,20 @@
+{
+  "chooseFile": "ブックマークのバックアップを選択",
+  "changeFile": "ファイルを変更",
+  "dropHint": "または Bookmarks か Bookmarks.bak をここにドロップ",
+  "privacy": "ファイルはこのブラウザー内に留まります。リンクやアイコンは開きません。",
+  "example": "例を試す",
+  "clear": "クリア",
+  "download": "HTMLをダウンロード",
+  "busy": "ブックマークを読み込み中…",
+  "error": "ChromeまたはEdgeのプロファイルから、Bookmarks か Bookmarks.bak という名前のJSONファイルを選んでください。HTMLで書き出したファイルは直接インポートできます。",
+  "large": "20 MiB以下、10万件以内、フォルダの深さが50階層以内の小さなバックアップを選んでください。",
+  "empty": "対応するリンクが見つかりません。ログイン情報を含まないHTTPまたはHTTPSリンクがあるバックアップを選んでください。",
+  "total": "ブックマーク",
+  "skipped": "スキップした項目",
+  "preview": "先頭の20件を表示しています。HTMLには対応するすべてのリンクが含まれます。",
+  "folder": "フォルダー",
+  "title": "タイトル",
+  "sampleFolder": "読書",
+  "sampleChild": "ウェブ標準"
+}

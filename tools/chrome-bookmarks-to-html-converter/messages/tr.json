@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Yer imi yedeği seç",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": "veya Bookmarks ya da Bookmarks.bak dosyasını buraya bırakın",
+  "privacy": "Dosyanız bu tarayıcıda kalır. Bağlantılar ve simgeler açılmaz.",
+  "example": "Örneği deneyin",
+  "clear": "Temizle",
+  "download": "HTML indir",
+  "busy": "Yer imleri okunuyor…",
+  "error": "Chrome veya Edge profilinden Bookmarks ya da Bookmarks.bak adlı JSON dosyasını seçin. HTML olarak dışa aktarılan dosyayı doğrudan içe aktarabilirsiniz.",
+  "large": "En fazla 20 MiB, 100.000 öğe ve 50 klasör düzeyi içeren daha küçük bir yedek seçin.",
+  "empty": "Desteklenen bağlantı bulunamadı. Gömülü oturum açma bilgileri içermeyen HTTP veya HTTPS bağlantılarına sahip bir yedek seçin.",
+  "total": "Yer imleri",
+  "skipped": "Atlanan öğeler",
+  "preview": "İlk 20 yer imi gösteriliyor. HTML dosyası desteklenen tüm bağlantıları içerir.",
+  "folder": "Klasör",
+  "title": "Başlık",
+  "sampleFolder": "Okuma",
+  "sampleChild": "Web standartları"
+}

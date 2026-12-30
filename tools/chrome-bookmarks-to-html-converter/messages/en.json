@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Choose a bookmarks backup",
+  "changeFile": "Change file",
+  "dropHint": "or drop Bookmarks or Bookmarks.bak here",
+  "privacy": "Your file stays in this browser. Links and icons are never opened.",
+  "example": "Try an example",
+  "clear": "Clear",
+  "download": "Download HTML",
+  "busy": "Reading bookmarks…",
+  "error": "Choose the Bookmarks or Bookmarks.bak JSON file from a Chrome or Edge profile. You can import an HTML export directly.",
+  "large": "Choose a smaller backup with at most 20 MiB, 100,000 entries and 50 folder levels.",
+  "empty": "No supported links found. Choose a backup containing HTTP or HTTPS links without embedded login details.",
+  "total": "Bookmarks",
+  "skipped": "Skipped entries",
+  "preview": "Showing the first 20 bookmarks. The HTML includes all supported links.",
+  "folder": "Folder",
+  "title": "Title",
+  "sampleFolder": "Reading",
+  "sampleChild": "Web standards"
+}

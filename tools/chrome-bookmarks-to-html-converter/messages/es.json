@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Elegir copia de marcadores",
+  "changeFile": "Cambiar archivo",
+  "dropHint": "o suelta aquí Bookmarks o Bookmarks.bak",
+  "privacy": "El archivo permanece en este navegador. Nunca se abren enlaces ni iconos.",
+  "example": "Probar un ejemplo",
+  "clear": "Borrar",
+  "download": "Descargar HTML",
+  "busy": "Leyendo marcadores…",
+  "error": "Elige el archivo JSON Bookmarks o Bookmarks.bak de un perfil de Chrome o Edge. Puedes importar directamente una exportación HTML.",
+  "large": "Elige una copia más pequeña de hasta 20 MiB, 100 000 entradas y 50 niveles de carpetas.",
+  "empty": "No se encontraron enlaces compatibles. Elige una copia con enlaces HTTP o HTTPS sin credenciales incrustadas.",
+  "total": "Marcadores",
+  "skipped": "Entradas omitidas",
+  "preview": "Se muestran los primeros 20 marcadores. El HTML incluye todos los enlaces compatibles.",
+  "folder": "Carpeta",
+  "title": "Título",
+  "sampleFolder": "Lectura",
+  "sampleChild": "Estándares web"
+}

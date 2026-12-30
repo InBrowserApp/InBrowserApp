@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Escolher backup de favoritos",
+  "changeFile": "Alterar arquivo",
+  "dropHint": "ou solte Bookmarks ou Bookmarks.bak aqui",
+  "privacy": "O arquivo permanece neste navegador. Links e ícones nunca são abertos.",
+  "example": "Experimentar um exemplo",
+  "clear": "Limpar",
+  "download": "Baixar HTML",
+  "busy": "Lendo favoritos…",
+  "error": "Escolha o arquivo JSON Bookmarks ou Bookmarks.bak de um perfil do Chrome ou Edge. Você pode importar diretamente um arquivo exportado em HTML.",
+  "large": "Escolha um backup menor, com até 20 MiB, 100.000 itens e 50 níveis de pastas.",
+  "empty": "Nenhum link compatível encontrado. Escolha um backup com links HTTP ou HTTPS sem dados de login incorporados.",
+  "total": "Favoritos",
+  "skipped": "Itens ignorados",
+  "preview": "A prévia mostra os primeiros 20 favoritos. O HTML inclui todos os links compatíveis.",
+  "folder": "Pasta",
+  "title": "Título",
+  "sampleFolder": "Leitura",
+  "sampleChild": "Padrões da web"
+}

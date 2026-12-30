@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Välj en säkerhetskopia av bokmärken",
+  "changeFile": "Byt fil",
+  "dropHint": "eller släpp Bookmarks eller Bookmarks.bak här",
+  "privacy": "Filen stannar i webbläsaren. Länkar och ikoner öppnas aldrig.",
+  "example": "Prova ett exempel",
+  "clear": "Rensa",
+  "download": "Ladda ner HTML",
+  "busy": "Läser bokmärken…",
+  "error": "Välj JSON-filen Bookmarks eller Bookmarks.bak från en Chrome- eller Edge-profil. En HTML-export kan importeras direkt.",
+  "large": "Välj en mindre säkerhetskopia på högst 20 MiB med upp till 100 000 poster och 50 mappnivåer.",
+  "empty": "Inga länkar som stöds hittades. Välj en säkerhetskopia med HTTP- eller HTTPS-länkar utan inbäddade inloggningsuppgifter.",
+  "total": "Bokmärken",
+  "skipped": "Överhoppade poster",
+  "preview": "De första 20 bokmärkena visas. HTML-filen innehåller alla länkar som stöds.",
+  "folder": "Mapp",
+  "title": "Titel",
+  "sampleFolder": "Läsning",
+  "sampleChild": "Webbstandarder"
+}

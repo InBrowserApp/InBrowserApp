@@ -1244,6 +1244,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Chrome Yer İmlerini HTML’ye Dönüştürme",
+    slug: "chrome-bookmarks-to-html-converter",
+  },
+  {
+    category: "web",
     name: "Chrome Geçmişini CSV’ye Dönüştür",
     slug: "chrome-history-to-csv-converter",
   },
