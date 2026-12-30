@@ -28,7 +28,8 @@ export function calculate(
   target: Target,
   values: Values,
   selected: Values,
-  lang: string
+  lang: string,
+  editing?: Field
 ) {
   const errors: Partial<Record<Field, "invalid" | "positive">> = {}
   const known: Partial<Record<Field, Decimal>> = {}
@@ -36,13 +37,14 @@ export function calculate(
     if (key === target || !values[key].trim()) continue
     const text = values[key].length <= 24 && readCell(values[key], lang)
     if (!text) {
-      errors[key] = "invalid"
+      if (key !== editing || !/^[+−-]?[.,٫]?$/.test(values[key]))
+        errors[key] = "invalid"
       continue
     }
     const v = new D(text).mul(units[key][selected[key]]!)
-    if ((key === "mass" || key === "gravity") && !v.gt(0))
-      errors[key] = "positive"
-    else known[key] = v
+    if ((key === "mass" || key === "gravity") && !v.gt(0)) {
+      if (key !== editing || !v.isZero()) errors[key] = "positive"
+    } else known[key] = v
   }
   const { energy, mass, height, gravity } = known
   if (!gravity || Object.keys(known).length !== 3) return { errors }

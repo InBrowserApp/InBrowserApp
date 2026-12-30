@@ -1,13 +1,18 @@
-## How to calculate gravitational potential energy
+## How much energy does lifting a load take?
 
-For a uniform gravitational field, the change in potential energy is `ΔU = m g Δh`. Multiply mass in kilograms by gravitational acceleration in m/s² and the vertical height change in meters to get joules. Standard gravity is `9.80665 m/s²`. Use a local value if you know it.
+Lifting a 2 kg bag from the floor to a shelf 1.5 m above it increases its gravitational potential energy by `2 × 9.80665 × 1.5 = 29.41995 J`. Lowering the same bag back to the floor gives **−29.41995 J**. The minus sign means the bag and Earth have lost that much potential energy.
 
-## Which height should I use?
+Select the quantity to find, then enter the other two values and their units. Changing an input unit keeps the typed number. Changing the result unit converts the answer. Standard gravity is 9.80665 m/s². For a problem near the Moon’s surface, try 1.62 m/s² instead.
 
-Subtract the starting height from the final height using the same reference level. Use vertical rise, not the length of a ramp. Lifting 2 kg by 5 m gives `98.0665 J`. Lowering it by 5 m gives `−98.0665 J`. Moving horizontally gives zero change for any mass.
+## Using ΔU = mgΔh
 
-## Solving for mass or height
+The vertical displacement Δh is the final height minus the initial height. If a load moves up a 10 m ramp and ends just 2 m higher, use **2 m**. You can choose any reference level because only the difference matters. With an initial height of zero, this is the familiar formula `U = mgh`.
 
-Divide the energy change by `m g` to find the height change. To recover a positive mass, divide by `g Δh`. The energy and height changes must be nonzero with the same sign.
+- To find height change, use `Δh = ΔU / (mg)`. For example, a 5 kg load gaining 98.0665 J rises 2 m under standard gravity.
+- To find mass, use `m = ΔU / (gΔh)`. The changes must be nonzero and have the same sign. When both are zero, any mass fits.
 
-For a lift at constant speed without losses, the work supplied equals the increase in potential energy. Real motors also need energy to overcome losses. See [work and power](../work-and-power-calculator/) and [kinetic energy](../kinetic-energy-calculator/). The constant-gravity approximation is unsuitable for large changes in distance from a planet.
+## When does this model apply?
+
+Gravity must be nearly constant over the height range. For distances comparable to a planet’s radius, [gravitational force](../gravitational-force-calculator/) varies substantially with distance.
+
+At constant speed with no losses the lifting work equals the increase in potential energy. To estimate ideal motor power, divide this work by time with the [work and power calculator](../work-and-power-calculator/). During [free fall](../free-fall-calculator/) without air resistance, the decrease in potential energy equals the gain in [kinetic energy](../kinetic-energy-calculator/).
