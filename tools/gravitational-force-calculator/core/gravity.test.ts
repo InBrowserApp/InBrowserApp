@@ -25,12 +25,16 @@ it("accepts localized and standard scientific notation with metric conversions",
     ["de", "5,972E+24"],
     ["ja", "５．９７２ｅ２４"],
     ["ar", "٥٫٩٧٢e٢٤"],
+    ["hi", "५.९७२e२४"],
+    ["fr", "5,972e24"],
+    ["ja", "５．９７２Ｅ＋２４"],
   ] as const) {
     const { a2, force } = calculate(
       { first, second: "1", distance: "6771" },
       { ...defaults, second: "t", distance: "km" },
       lang
     ).result!
+    expect(force.toFixed(3)).toBe("8694.005")
     expect(a2.toFixed(7)).toBe("8.6940052")
     expect(force.eq(a2.times(1000))).toBe(true)
   }
@@ -58,7 +62,20 @@ it("waits for partial input and validates exponents before calculation", () => {
     expect(read(raw).errors.first).toBe("limit")
   for (const raw of ["-1", "1e2e3", "1,234", "1 000", "NaN"])
     expect(read(raw).errors.first).toBe("invalid")
+  expect(read("1,2,3e+", true).errors.first).toBe("invalid")
   expect(read("")).toEqual({ errors: {} })
   expect(read("1e−100").result!.force.isPositive()).toBe(true)
   expect(read("1".repeat(48)).result).toBeDefined()
+})
+it("rejects grouping and out-of-bounds exponents before evaluating the power", () => {
+  const { errors } = calculate(
+    { first: "1.234", second: "1e10000", distance: "1e-101" },
+    defaults,
+    "de"
+  )
+  expect(errors).toEqual({
+    first: "invalid",
+    second: "limit",
+    distance: "limit",
+  })
 })
