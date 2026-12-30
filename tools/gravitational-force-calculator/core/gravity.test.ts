@@ -1,3 +1,4 @@
+/// <reference types="astro/client" />
 import { expect, it } from "vitest"
 import { calculate, defaults } from "./gravity"
 
@@ -89,3 +90,24 @@ it("reads powers copied from a textbook, with the same exponent bounds", () => {
   expect(read("10¹⁰¹").errors.first).toBe("limit")
   expect(read("2 × 10⁻").errors.first).toBe("invalid")
 })
+
+const examples = import.meta.glob<{ hint: string }>("../messages/*.json", {
+  eager: true,
+  import: "default",
+})
+it.each(Object.entries(examples))(
+  "accepts each prefix of the mass example in %s",
+  (path, { hint }) => {
+    const lang = path.split("/").pop()!.replace(".json", "")
+    const example = hint.match(/5[.,]972e24/)![0]
+    for (let i = 1; i <= example.length; i++) {
+      const first = example.slice(0, i)
+      expect(
+        calculate({ ...input, first }, defaults, lang, "first").errors
+      ).toEqual({})
+    }
+    expect(
+      calculate({ ...input, first: example }, defaults, lang).result
+    ).toEqual(calculate({ ...input, first: "5.972e24" }, defaults, "en").result)
+  }
+)
