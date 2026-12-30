@@ -1,0 +1,23 @@
+{
+  "hint": "Unzip your TikTok data and choose the JSON file that includes watch history. Your file stays in this browser.",
+  "example": "Try example",
+  "clear": "Clear",
+  "loading": "Analyzing history…",
+  "large": "Choose a file up to 64 MiB with at most 500,000 watch records.",
+  "error": "Couldn’t read the watch history. Choose the extracted TikTok JSON file that includes your activity.",
+  "empty": "No video links found in your TikTok watch history.",
+  "total": "Watch records",
+  "distinct": "Unique videos",
+  "repeats": "Repeat views",
+  "skipped": "Skipped entries without a recognized video link",
+  "missing": "Records excluded from the day ranking due to missing or invalid dates",
+  "days": "Busiest days",
+  "videos": "Most watched videos",
+  "counts": "Up to 10 per list, ranked by record count. The export does not show watch time.",
+  "failed": "Copy failed",
+  "copied": "Copied",
+  "copy": "Copy stats",
+  "chooseFile": "Choose TikTok JSON",
+  "changeFile": "Change file",
+  "dropHint": "Drop your TikTok JSON file here"
+}

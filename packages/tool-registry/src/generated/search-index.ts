@@ -196578,6 +196578,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "tiktok-watch-history-stats",
+    category: "video",
+    secondaryCategories: ["web"],
+    icon: "chart-bar",
+    tags: [
+      "TikTok watch history analyzer",
+      "TikTok Wrapped",
+      "TikTok data export",
+      "TikTok recap",
+      "most watched TikToks",
+      "video browsing history",
+      "user_data_tiktok.json",
+    ],
+    locales: {
+      ar: {
+        name: "إحصاءات سجل المشاهدة على TikTok",
+        description:
+          "اكتشف الفيديوهات التي شاهدتها أكثر من غيرها على TikTok والأيام التي سجّلت فيها أكبر عدد من المشاهدات. احسب عدد الفيديوهات المختلفة والمشاهدات المتكررة من ملف JSON المصدّر من TikTok في متصفحك.",
+      },
+      de: {
+        name: "Statistik zum TikTok-Wiedergabeverlauf",
+        description:
+          "Finde deine meistgesehenen TikTok-Videos und die Tage mit den meisten Aufrufen. Zähle unterschiedliche Videos und wiederholte Aufrufe direkt im Browser mit deinem JSON-Export von TikTok.",
+      },
+      en: {
+        name: "TikTok Watch History Stats",
+        description:
+          "Find your most watched TikTok videos and busiest days. Count unique videos and repeat views from your TikTok JSON export in your browser.",
+      },
+      es: {
+        name: "Estadísticas del historial de TikTok",
+        description:
+          "Encuentra tus vídeos más vistos y días más activos. Cuenta vídeos únicos y visualizaciones repetidas de tu exportación JSON de TikTok en el navegador.",
+      },
+      fr: {
+        name: "Statistiques de l’historique TikTok",
+        description:
+          "Retrouvez vos vidéos TikTok les plus regardées et vos jours les plus actifs. Comptez les vidéos uniques et les visionnages répétés de votre export JSON dans le navigateur.",
+      },
+      he: {
+        name: "נתוני היסטוריית הצפייה ב־TikTok",
+        description:
+          "גלו באילו סרטונים צפיתם הכי הרבה ב־TikTok ובאילו ימים נרשמו הכי הרבה צפיות. ספרו סרטונים שונים וצפיות חוזרות בדפדפן בעזרת קובץ JSON שייצאתם מ־TikTok.",
+      },
+      hi: {
+        name: "TikTok पर देखे गए वीडियो के आँकड़े",
+        description:
+          "जानें कि आपने TikTok पर कौन से वीडियो सबसे ज़्यादा देखे और किन दिनों में सबसे ज़्यादा बार वीडियो देखे। TikTok की JSON फ़ाइल से अपने ब्राउज़र में अलग-अलग वीडियो और दोबारा देखे जाने की संख्या निकालें।",
+      },
+      id: {
+        name: "Statistik Riwayat Tontonan TikTok",
+        description:
+          "Temukan video TikTok yang paling sering Anda tonton dan hari dengan jumlah tayangan tertinggi. Hitung video unik dan tayangan ulang dari file JSON ekspor TikTok di peramban Anda.",
+      },
+      it: {
+        name: "Statistiche cronologia TikTok",
+        description:
+          "Trova i video TikTok più visti e i giorni più attivi. Conta video unici e visualizzazioni ripetute dall’esportazione JSON nel browser.",
+      },
+      ja: {
+        name: "TikTok視聴履歴の統計",
+        description:
+          "TikTokで最も視聴した動画と視聴の多い日を確認。TikTokのJSONエクスポートから異なる動画と再視聴をブラウザー内で数えます。",
+      },
+      ko: {
+        name: "TikTok 시청 기록 통계",
+        description:
+          "가장 많이 본 TikTok 동영상과 활발한 날짜를 확인하세요. TikTok JSON 내보내기로 고유 동영상과 반복 시청을 브라우저에서 집계합니다.",
+      },
+      ms: {
+        name: "Statistik Sejarah Tontonan TikTok",
+        description:
+          "Ketahui video TikTok yang paling kerap anda tonton dan hari dengan tontonan terbanyak. Kira video unik dan tontonan berulang daripada fail JSON eksport TikTok dalam pelayar anda.",
+      },
+      nl: {
+        name: "Statistieken van je TikTok-kijkgeschiedenis",
+        description:
+          "Ontdek welke TikTok-video’s je het vaakst bekeek en op welke dagen je de meeste weergaven had. Tel unieke video’s en herhaalde weergaven in je browser met je JSON-export van TikTok.",
+      },
+      no: {
+        name: "Statistikk for seerloggen på TikTok",
+        description:
+          "Se hvilke TikTok-videoer du har sett flest ganger og hvilke dager du hadde flest visninger. Bruk JSON-filen fra TikTok til å telle ulike videoer og gjentatte visninger i nettleseren.",
+      },
+      pl: {
+        name: "Statystyki historii oglądania na TikToku",
+        description:
+          "Sprawdź, które filmy na TikToku oglądasz najczęściej i w które dni masz najwięcej odtworzeń. Policz w przeglądarce różne filmy i powtórne odtworzenia na podstawie pliku JSON z TikToka.",
+      },
+      pt: {
+        name: "Estatísticas do histórico do TikTok",
+        description:
+          "Encontre seus vídeos mais assistidos e dias mais movimentados. Conte vídeos únicos e visualizações repetidas da exportação JSON do TikTok no navegador.",
+      },
+      ru: {
+        name: "Статистика просмотров в TikTok",
+        description:
+          "Узнайте, какие видео в TikTok вы смотрели чаще всего и в какие дни было больше всего просмотров. Подсчитайте уникальные видео и повторные просмотры по JSON-файлу из TikTok прямо в браузере.",
+      },
+      sv: {
+        name: "Statistik för visningshistoriken på TikTok",
+        description:
+          "Se vilka TikTok-videor du har sett flest gånger och vilka dagar du hade flest visningar. Räkna unika videor och upprepade visningar direkt i webbläsaren med din JSON-fil från TikTok.",
+      },
+      th: {
+        name: "สถิติประวัติการรับชม TikTok",
+        description:
+          "ค้นหาวิดีโอ TikTok ที่ดูมากที่สุดและวันที่รับชมมากที่สุด นับวิดีโอไม่ซ้ำและการดูซ้ำจากไฟล์ส่งออก JSON ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "TikTok İzleme Geçmişi İstatistikleri",
+        description:
+          "En çok izlediğiniz TikTok videolarını ve en yoğun günlerinizi bulun. TikTok JSON dışa aktarımını tarayıcınızda kullanarak benzersiz videoları ve tekrar izlemeleri sayın.",
+      },
+      vi: {
+        name: "Thống kê lịch sử xem TikTok",
+        description:
+          "Tìm video TikTok xem nhiều nhất và ngày xem nhiều nhất. Đếm video riêng biệt và lượt xem lại từ bản xuất JSON TikTok ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "TikTok 观看历史统计",
+        description:
+          "查看观看次数最多的 TikTok 视频和最活跃的日期。在浏览器中根据 TikTok JSON 导出文件统计不同视频和重复观看次数。",
+      },
+      "zh-TW": {
+        name: "TikTok 觀看紀錄統計",
+        description:
+          "查看觀看次數最多的 TikTok 影片和最活躍的日期。在瀏覽器中根據 TikTok JSON 匯出檔統計不同影片及重複觀看次數。",
+      },
+    },
+  },
+  {
     slug: "tile-layout-planner",
     category: "3d-cad",
     secondaryCategories: ["diagram"],

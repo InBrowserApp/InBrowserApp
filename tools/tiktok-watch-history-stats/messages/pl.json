@@ -1,0 +1,23 @@
+{
+  "hint": "Rozpakuj dane z TikToka i wybierz plik JSON z historią oglądania. Plik pozostaje w tej przeglądarce.",
+  "example": "Wypróbuj przykład",
+  "clear": "Wyczyść",
+  "loading": "Analizowanie historii…",
+  "large": "Wybierz plik o rozmiarze do 64 MiB zawierający najwyżej 500 000 wpisów w historii oglądania.",
+  "error": "Nie udało się odczytać historii oglądania. Wybierz rozpakowany plik JSON z danymi o Twojej aktywności na TikToku.",
+  "empty": "W historii oglądania na TikToku nie znaleziono linków do filmów.",
+  "total": "Wpisy w historii oglądania",
+  "distinct": "Różne filmy",
+  "repeats": "Powtórne odtworzenia",
+  "skipped": "Pominięte wpisy bez rozpoznanego linku do filmu",
+  "missing": "Wpisy pominięte w rankingu dni z powodu braku daty lub błędnej daty",
+  "days": "Dni z największą liczbą odtworzeń",
+  "videos": "Najczęściej oglądane filmy",
+  "counts": "Każda lista zawiera do 10 wyników według liczby wpisów. Eksport nie zawiera informacji o czasie oglądania.",
+  "failed": "Nie udało się skopiować",
+  "copied": "Skopiowano",
+  "copy": "Kopiuj statystyki",
+  "chooseFile": "Wybierz plik JSON z TikToka",
+  "changeFile": "Zmień plik",
+  "dropHint": "Upuść tutaj plik JSON z TikToka"
+}

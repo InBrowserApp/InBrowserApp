@@ -1979,6 +1979,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "thin-lens-equation-calculator": () =>
     import("@tool/thin-lens-equation-calculator/page"),
   "tiff-merger-splitter": () => import("@tool/tiff-merger-splitter/page"),
+  "tiktok-watch-history-stats": () =>
+    import("@tool/tiktok-watch-history-stats/page"),
   "tile-layout-planner": () => import("@tool/tile-layout-planner/page"),
   "time-adder": () => import("@tool/time-adder/page"),
   "time-diff-calculator": () => import("@tool/time-diff-calculator/page"),

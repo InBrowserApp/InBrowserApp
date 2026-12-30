@@ -1,0 +1,23 @@
+{
+  "hint": "解壓縮 TikTok 資料，選擇包含觀看紀錄的 JSON 檔案。檔案留在此瀏覽器中。",
+  "example": "試用範例",
+  "clear": "清除",
+  "loading": "正在分析歷史紀錄…",
+  "large": "請選擇不超過 64 MiB、最多包含 500,000 筆觀看紀錄的檔案。",
+  "error": "無法讀取觀看紀錄。請選擇解壓縮後包含活動資料的 TikTok JSON 檔案。",
+  "empty": "TikTok 觀看紀錄中找不到影片連結。",
+  "total": "觀看紀錄",
+  "distinct": "不同影片",
+  "repeats": "重複觀看",
+  "skipped": "因影片連結無法辨識而略過的項目",
+  "missing": "因日期缺失或無效而未計入日期排名的紀錄",
+  "days": "最活躍的日期",
+  "videos": "觀看次數最多的影片",
+  "counts": "每個清單最多 10 項，依紀錄數排名。匯出資料不顯示觀看時長。",
+  "failed": "複製失敗",
+  "copied": "已複製",
+  "copy": "複製統計",
+  "chooseFile": "選擇 TikTok JSON",
+  "changeFile": "更換檔案",
+  "dropHint": "將 TikTok JSON 檔案拖曳至此"
+}

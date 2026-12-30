@@ -7528,6 +7528,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tiff-merger-splitter",
   },
   {
+    category: "video",
+    name: "Thống kê lịch sử xem TikTok",
+    slug: "tiktok-watch-history-stats",
+  },
+  {
     category: "3d-cad",
     name: "Công cụ lập sơ đồ ốp lát gạch",
     slug: "tile-layout-planner",

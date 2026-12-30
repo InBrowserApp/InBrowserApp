@@ -1,0 +1,23 @@
+{
+  "hint": "Decomprimi i dati TikTok e scegli il file JSON che include la cronologia di visualizzazione. Il file rimane in questo browser.",
+  "example": "Prova esempio",
+  "clear": "Cancella",
+  "loading": "Analisi della cronologia…",
+  "large": "Scegli un file fino a 64 MiB con massimo 500.000 registrazioni di visualizzazione.",
+  "error": "Impossibile leggere la cronologia. Scegli il file JSON TikTok estratto che include la tua attività.",
+  "empty": "Nessun link video trovato nella cronologia TikTok.",
+  "total": "Registrazioni di visualizzazione",
+  "distinct": "Video unici",
+  "repeats": "Visualizzazioni ripetute",
+  "skipped": "Voci ignorate senza un link video riconosciuto",
+  "missing": "Record esclusi dalla classifica giornaliera per date mancanti o non valide",
+  "days": "Giorni più attivi",
+  "videos": "Video più visti",
+  "counts": "Fino a 10 per lista, ordinati per numero di record. L’esportazione non mostra il tempo di visualizzazione.",
+  "failed": "Copia non riuscita",
+  "copied": "Copiato",
+  "copy": "Copia statistiche",
+  "chooseFile": "Scegli JSON TikTok",
+  "changeFile": "Cambia file",
+  "dropHint": "Trascina qui il file JSON TikTok"
+}

@@ -1,0 +1,23 @@
+{
+  "hint": "Pak je TikTok-gegevens uit en kies het JSON-bestand met je kijkgeschiedenis. Je bestand blijft in deze browser.",
+  "example": "Voorbeeld proberen",
+  "clear": "Wissen",
+  "loading": "Kijkgeschiedenis analyseren…",
+  "large": "Kies een bestand van maximaal 64 MiB met hoogstens 500.000 vermeldingen in de kijkgeschiedenis.",
+  "error": "De kijkgeschiedenis kon niet worden gelezen. Kies het uitgepakte JSON-bestand van TikTok met je activiteit.",
+  "empty": "Geen videolinks gevonden in je TikTok-kijkgeschiedenis.",
+  "total": "Vermeldingen in de kijkgeschiedenis",
+  "distinct": "Unieke video’s",
+  "repeats": "Herhaalde weergaven",
+  "skipped": "Overgeslagen vermeldingen zonder herkenbare videolink",
+  "missing": "Vermeldingen die door een ontbrekende of ongeldige datum niet meetellen voor de dagranglijst",
+  "days": "Dagen met de meeste weergaven",
+  "videos": "Meest bekeken video’s",
+  "counts": "Maximaal 10 resultaten per lijst, gerangschikt op aantal vermeldingen. De export bevat geen kijktijd.",
+  "failed": "Kopiëren mislukt",
+  "copied": "Gekopieerd",
+  "copy": "Statistieken kopiëren",
+  "chooseFile": "TikTok-JSON kiezen",
+  "changeFile": "Bestand wijzigen",
+  "dropHint": "Sleep je JSON-bestand van TikTok hierheen"
+}

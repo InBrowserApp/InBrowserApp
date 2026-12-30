@@ -1,0 +1,23 @@
+{
+  "hint": "Descompacte seus dados do TikTok e escolha o arquivo JSON que contém o histórico de visualização. O arquivo permanece neste navegador.",
+  "example": "Testar exemplo",
+  "clear": "Limpar",
+  "loading": "Analisando histórico…",
+  "large": "Escolha um arquivo de até 64 MiB com no máximo 500.000 registros de visualização.",
+  "error": "Não foi possível ler o histórico. Escolha o arquivo JSON extraído do TikTok que inclui sua atividade.",
+  "empty": "Nenhum link de vídeo encontrado no seu histórico do TikTok.",
+  "total": "Registros de visualização",
+  "distinct": "Vídeos únicos",
+  "repeats": "Visualizações repetidas",
+  "skipped": "Entradas ignoradas sem link de vídeo reconhecido",
+  "missing": "Registros excluídos da classificação diária por datas ausentes ou inválidas",
+  "days": "Dias mais movimentados",
+  "videos": "Vídeos mais assistidos",
+  "counts": "Até 10 por lista, classificados por número de registros. A exportação não mostra o tempo de visualização.",
+  "failed": "Falha ao copiar",
+  "copied": "Copiado",
+  "copy": "Copiar estatísticas",
+  "chooseFile": "Escolher JSON do TikTok",
+  "changeFile": "Trocar arquivo",
+  "dropHint": "Solte seu arquivo JSON do TikTok aqui"
+}

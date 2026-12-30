@@ -1,0 +1,23 @@
+{
+  "hint": "Giải nén dữ liệu TikTok và chọn tệp JSON có lịch sử xem. Tệp ở trong trình duyệt này.",
+  "example": "Dùng thử ví dụ",
+  "clear": "Xóa",
+  "loading": "Đang phân tích lịch sử…",
+  "large": "Chọn tệp tối đa 64 MiB và 500,000 bản ghi lượt xem.",
+  "error": "Không thể đọc lịch sử xem. Hãy chọn tệp JSON TikTok đã giải nén có hoạt động của bạn.",
+  "empty": "Không tìm thấy liên kết video trong lịch sử xem TikTok.",
+  "total": "Bản ghi lượt xem",
+  "distinct": "Video riêng biệt",
+  "repeats": "Lượt xem lại",
+  "skipped": "Mục bị bỏ qua do không có liên kết video được nhận diện",
+  "missing": "Bản ghi bị loại khỏi xếp hạng ngày do thiếu ngày hoặc ngày không hợp lệ",
+  "days": "Ngày xem nhiều nhất",
+  "videos": "Video xem nhiều nhất",
+  "counts": "Tối đa 10 mục mỗi danh sách, xếp theo số bản ghi. Bản xuất không cho biết thời gian xem.",
+  "failed": "Sao chép thất bại",
+  "copied": "Đã sao chép",
+  "copy": "Sao chép thống kê",
+  "chooseFile": "Chọn JSON TikTok",
+  "changeFile": "Đổi tệp",
+  "dropHint": "Thả tệp JSON TikTok vào đây"
+}
