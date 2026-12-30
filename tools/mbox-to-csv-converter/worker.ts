@@ -12,6 +12,9 @@ export type Reply =
 self.onmessage = async ({ data }: MessageEvent<File>) => {
   let reply: Reply
   try {
+    // A stored ZIP member can contain valid-looking messages after the first one.
+    const prefix = await data.slice(0, 512).text()
+    if (!/^(?:\r?\n)*From /.test(prefix)) throw new Error("invalid")
     const entries = await indexMbox(data, { threadHeaders: true })
     const parts: BlobPart[] = ["\uFEFFDate,From,To,Subject,Message-ID\r\n"]
     let preview: string[][] = []
