@@ -1388,6 +1388,7 @@
     "@tool/sitemap-compare": "workspace:*",
     "@tool/sitemap-xml-generator": "workspace:*",
     "@tool/sla-uptime-calculator": "workspace:*",
+    "@tool/slack-export-to-csv": "workspace:*",
     "@tool/sleep-calculator": "workspace:*",
     "@tool/slope-calculator": "workspace:*",
     "@tool/slug-generator": "workspace:*",

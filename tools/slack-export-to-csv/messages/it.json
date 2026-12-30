@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Apri esportazione Slack",
+  "changeFile": "Sostituisci file",
+  "dropHint": "Trascina uno ZIP Slack o seleziona insieme i file JSON giornalieri. Includi users.json per i nomi dei mittenti.",
+  "privacy": "I messaggi rimangono in questo browser. Link e contenuti multimediali non vengono mai aperti.",
+  "example": "Prova un esempio",
+  "clear": "Cancella",
+  "download": "Scarica CSV",
+  "busy": "Conversione dei messaggi…",
+  "error": "Scegli uno ZIP Slack o un insieme di array JSON leggibili dello stesso spazio di lavoro.",
+  "large": "Usa uno ZIP fino a 512 MiB, fino a 16 MiB per JSON, 128 MiB di JSON totali e 250.000 record. Se il risultato è troppo grande, seleziona meno file.",
+  "empty": "Nessun messaggio trovato. Cerca file JSON giornalieri come 2024-01-01.json.",
+  "total": "Messaggi",
+  "skipped": "Record omessi",
+  "preview": "Fino a 10 messaggi. Il CSV include anche ID, timestamp dei thread, nomi dei file e percorsi di origine.",
+  "time": "Ora (UTC)",
+  "chat": "Canale o ID",
+  "sender": "Mittente",
+  "content": "Messaggio"
+}

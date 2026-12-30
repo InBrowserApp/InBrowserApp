@@ -6908,6 +6908,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sla-uptime-calculator",
   },
   {
+    category: "spreadsheet",
+    name: "Slack 내보내기를 CSV로 변환",
+    slug: "slack-export-to-csv",
+  },
+  {
     category: "time",
     name: "수면 시간 계산기",
     slug: "sleep-calculator",

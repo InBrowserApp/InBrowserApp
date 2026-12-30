@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Buka eksport Slack",
+  "changeFile": "Gantikan fail",
+  "dropHint": "Lepaskan ZIP Slack di sini atau pilih beberapa fail JSON harian serentak. Sertakan users.json untuk memaparkan nama pengirim.",
+  "privacy": "Mesej anda kekal dalam pelayar ini. Alat ini tidak pernah membuka pautan atau media.",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "download": "Muat turun CSV",
+  "busy": "Menukar mesej…",
+  "error": "Pilih satu ZIP Slack atau sekumpulan tatasusunan JSON yang boleh dibaca daripada satu ruang kerja.",
+  "large": "Had saiz ialah 512 MiB untuk ZIP, 16 MiB bagi setiap fail JSON dan 128 MiB untuk semua fail JSON. Had bilangan rekod ialah 250,000. Jika hasilnya terlalu besar, pilih lebih sedikit fail.",
+  "empty": "Tiada mesej ditemukan. Semak sama ada terdapat fail JSON harian seperti 2024-01-01.json.",
+  "total": "Mesej",
+  "skipped": "Rekod yang dilangkau",
+  "preview": "Pratonton memaparkan sehingga 10 mesej. CSV turut menyertakan ID, cap masa bebenang, nama fail dan laluan fail sumber.",
+  "time": "Masa (UTC)",
+  "chat": "Saluran atau ID",
+  "sender": "Pengirim",
+  "content": "Mesej"
+}

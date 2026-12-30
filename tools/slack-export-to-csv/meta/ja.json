@@ -1,0 +1,4 @@
+{
+  "name": "SlackエクスポートをCSVに変換",
+  "description": "ワークスペースのZIPや日別JSONからSlackチャンネル履歴をExcel用CSVにまとめます。送信者名、本文、UTC時刻、スレッドのタイムスタンプを保持します。"
+}

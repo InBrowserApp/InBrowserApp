@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Slack-export openen",
+  "changeFile": "Bestanden vervangen",
+  "dropHint": "Sleep een Slack-ZIP hierheen of selecteer dagelijkse JSON-bestanden samen. Voeg users.json toe voor afzendernamen.",
+  "privacy": "Je berichten blijven in deze browser. Links en media worden nooit geopend.",
+  "example": "Voorbeeld proberen",
+  "clear": "Wissen",
+  "download": "CSV downloaden",
+  "busy": "Berichten converteren…",
+  "error": "Kies één Slack-ZIP of leesbare JSON-arrays uit één workspace.",
+  "large": "Gebruik een ZIP tot 512 MiB, maximaal 16 MiB per JSON, 128 MiB JSON totaal en 250.000 records. Selecteer minder bestanden als de uitvoer te groot is.",
+  "empty": "Geen berichten gevonden. Zoek dagelijkse JSON-bestanden zoals 2024-01-01.json.",
+  "total": "Berichten",
+  "skipped": "Overgeslagen records",
+  "preview": "Maximaal 10 berichten. De CSV bevat ook ID’s, threadtijdstempels, bestandsnamen en bronpaden.",
+  "time": "Tijd (UTC)",
+  "chat": "Kanaal of ID",
+  "sender": "Afzender",
+  "content": "Bericht"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Slack 내보내기를 CSV로 변환",
+  "description": "워크스페이스 ZIP 또는 일별 JSON 파일의 Slack 채널 기록을 Excel용 CSV 하나로 합칩니다. 보낸 사람 이름, 메시지 텍스트, UTC 시간과 스레드 타임스탬프를 유지합니다."
+}

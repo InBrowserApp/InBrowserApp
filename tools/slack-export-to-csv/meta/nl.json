@@ -1,0 +1,4 @@
+{
+  "name": "Slack-export naar CSV",
+  "description": "Combineer Slack-kanaalgeschiedenis uit een workspace-ZIP of dagelijkse JSON-bestanden in één CSV voor Excel."
+}

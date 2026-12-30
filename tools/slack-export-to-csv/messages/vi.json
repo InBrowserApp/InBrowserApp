@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Mở bản xuất Slack",
+  "changeFile": "Thay tệp",
+  "dropHint": "Thả ZIP Slack hoặc chọn các tệp JSON hàng ngày cùng lúc. Thêm users.json để có tên người gửi.",
+  "privacy": "Tin nhắn ở trong trình duyệt này. Liên kết và phương tiện không được mở.",
+  "example": "Dùng thử ví dụ",
+  "clear": "Xóa",
+  "download": "Tải CSV",
+  "busy": "Đang chuyển đổi tin nhắn…",
+  "error": "Chọn một ZIP Slack hoặc một nhóm mảng JSON đọc được từ cùng một không gian làm việc.",
+  "large": "ZIP tối đa 512 MiB, mỗi JSON tối đa 16 MiB, tổng JSON tối đa 128 MiB và 250,000 bản ghi. Nếu đầu ra quá lớn, hãy chọn ít tệp hơn.",
+  "empty": "Không tìm thấy tin nhắn. Hãy kiểm tra các tệp JSON hàng ngày như 2024-01-01.json.",
+  "total": "Tin nhắn",
+  "skipped": "Bản ghi bị bỏ qua",
+  "preview": "Tối đa 10 tin nhắn. CSV còn chứa ID, dấu thời gian luồng, tên tệp và đường dẫn nguồn.",
+  "time": "Thời gian (UTC)",
+  "chat": "Kênh hoặc ID",
+  "sender": "Người gửi",
+  "content": "Tin nhắn"
+}

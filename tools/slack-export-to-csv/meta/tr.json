@@ -1,0 +1,4 @@
+{
+  "name": "Slack Dışa Aktarımını CSV’ye Dönüştür",
+  "description": "Çalışma alanı ZIP dosyasından veya günlük JSON dosyalarından Slack kanal geçmişini Excel için tek CSV’de birleştirin. Gönderenleri, metni, UTC saatlerini ve ileti dizisi zaman damgalarını koruyun."
+}

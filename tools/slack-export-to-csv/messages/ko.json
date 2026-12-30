@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Slack 내보내기 열기",
+  "changeFile": "파일 바꾸기",
+  "dropHint": "Slack ZIP을 놓거나 일별 JSON 파일을 함께 선택하세요. 보낸 사람 이름을 보려면 users.json을 포함하세요.",
+  "privacy": "메시지는 이 브라우저에 남으며 링크와 미디어는 열지 않습니다.",
+  "example": "예시 사용",
+  "clear": "지우기",
+  "download": "CSV 다운로드",
+  "busy": "메시지를 변환하는 중…",
+  "error": "Slack ZIP 하나 또는 같은 워크스페이스의 읽을 수 있는 JSON 배열 파일들을 선택하세요.",
+  "large": "ZIP은 최대 512 MiB, JSON 파일당 16 MiB, JSON 합계 128 MiB, 레코드 250,000개까지입니다. 출력이 너무 크면 파일을 더 적게 선택하세요.",
+  "empty": "메시지를 찾지 못했습니다. 2024-01-01.json 같은 일별 JSON 파일이 있는지 확인하세요.",
+  "total": "메시지 수",
+  "skipped": "제외된 레코드",
+  "preview": "최대 10개 메시지입니다. CSV에는 ID, 스레드 타임스탬프, 파일 이름과 원본 경로도 포함됩니다.",
+  "time": "시간 (UTC)",
+  "chat": "채널 또는 ID",
+  "sender": "보낸 사람",
+  "content": "메시지"
+}

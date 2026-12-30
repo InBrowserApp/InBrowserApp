@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Slack-Export öffnen",
+  "changeFile": "Dateien ersetzen",
+  "dropHint": "Slack-ZIP ablegen oder tägliche JSON-Dateien zusammen auswählen. Für Absendernamen users.json hinzufügen.",
+  "privacy": "Deine Nachrichten bleiben im Browser. Links und Medien werden nie geöffnet.",
+  "example": "Beispiel testen",
+  "clear": "Leeren",
+  "download": "CSV herunterladen",
+  "busy": "Nachrichten werden umgewandelt…",
+  "error": "Wähle ein Slack-ZIP oder lesbare JSON-Arrays aus einem Workspace.",
+  "large": "Nutze ein ZIP bis 512 MiB, bis 16 MiB pro JSON, insgesamt 128 MiB JSON und 250.000 Datensätze. Wähle bei zu großer Ausgabe weniger Dateien.",
+  "empty": "Keine Nachrichten gefunden. Suche nach täglichen JSON-Dateien wie 2024-01-01.json.",
+  "total": "Nachrichten",
+  "skipped": "Ausgelassene Datensätze",
+  "preview": "Bis zu 10 Nachrichten. Die CSV enthält auch IDs, Thread-Zeitstempel, Dateinamen und Quellpfade.",
+  "time": "Zeit (UTC)",
+  "chat": "Channel oder ID",
+  "sender": "Absender",
+  "content": "Nachricht"
+}

@@ -6908,6 +6908,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "sla-uptime-calculator",
   },
   {
+    category: "spreadsheet",
+    name: "Slack एक्सपोर्ट को CSV में बदलें",
+    slug: "slack-export-to-csv",
+  },
+  {
     category: "time",
     name: "नींद कैलकुलेटर",
     slug: "sleep-calculator",

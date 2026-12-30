@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Åpne Slack-eksport",
+  "changeFile": "Erstatt filer",
+  "dropHint": "Slipp en Slack-ZIP eller velg daglige JSON-filer samlet. Ta med users.json for avsendernavn.",
+  "privacy": "Meldingene blir i nettleseren. Lenker og medier åpnes aldri.",
+  "example": "Prøv et eksempel",
+  "clear": "Tøm",
+  "download": "Last ned CSV",
+  "busy": "Konverterer meldinger…",
+  "error": "Velg én Slack-ZIP eller lesbare JSON-arrayer fra ett arbeidsområde.",
+  "large": "Bruk ZIP på opptil 512 MiB, opptil 16 MiB per JSON, 128 MiB JSON totalt og 250 000 poster. Velg færre filer hvis resultatet blir for stort.",
+  "empty": "Fant ingen meldinger. Se etter daglige JSON-filer som 2024-01-01.json.",
+  "total": "Meldinger",
+  "skipped": "Utelatte poster",
+  "preview": "Opptil 10 meldinger. CSV-filen inneholder også ID-er, trådtidsstempler, filnavn og kildestier.",
+  "time": "Tid (UTC)",
+  "chat": "Kanal eller ID",
+  "sender": "Avsender",
+  "content": "Melding"
+}
