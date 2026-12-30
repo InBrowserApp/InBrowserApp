@@ -1,6 +1,6 @@
 ## Cần bao nhiêu vật liệu phủ đất?
 
-Đo diện tích cần phủ hoặc nhập chiều dài và chiều rộng của luống hình chữ nhật. Với đường viền không đều, cộng diện tích các phần nhỏ bằng [máy tính diện tích](../area-calculator/). Loại trừ lối đi và chừa khoảng trống quanh thân cây.
+Đo diện tích cần phủ hoặc nhập chiều dài và chiều rộng của luống hình chữ nhật. Với đường viền không đều, tính diện tích từng phần bằng [máy tính diện tích](../area-calculator/) rồi cộng các kết quả. Loại trừ lối đi và chừa khoảng trống quanh thân cây.
 
 Nhập tổng độ dày mong muốn. Nếu bổ sung lớp phủ cũ, hãy đo lớp còn lại ở nhiều vị trí và nhập độ dày trung bình. Để trống nếu đất chưa phủ. Chọn độ dày phù hợp với cây và vật liệu, đồng thời giữ lớp phủ cách vỏ cây và thân cây.
 

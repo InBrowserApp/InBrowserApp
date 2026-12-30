@@ -1,6 +1,6 @@
 ## Quanta pacciamatura serve?
 
-Misura l’area da coprire o inserisci lunghezza e larghezza di un’aiuola rettangolare. Per una bordura irregolare, somma le aree di sezioni più piccole con il [calcolatore di area](../area-calculator/). Escludi i sentieri e lascia spazio intorno ai tronchi.
+Misura l’area da coprire o inserisci lunghezza e larghezza di un’aiuola rettangolare. Per una bordura irregolare, calcola l’area di ogni sezione con il [calcolatore di area](../area-calculator/) e somma i risultati. Escludi i sentieri e lascia spazio intorno ai tronchi.
 
 Inserisci lo spessore totale desiderato. Se rinnovi la vecchia pacciamatura, misura lo strato rimasto in più punti e inserisci lo spessore medio. Lascia vuoto per terreno nudo. Scegli uno spessore adatto alle piante e al materiale. Tieni la pacciamatura lontana da corteccia e fusti.
 

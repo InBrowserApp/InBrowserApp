@@ -1,6 +1,6 @@
 ## Hvor mye jorddekke trenger jeg?
 
-Mål arealet eller oppgi lengde og bredde på et rektangulært bed. For en uregelmessig rabatt summerer du delarealer med [arealkalkulatoren](../area-calculator/). Hold stier utenfor og la plass rundt trestammer.
+Mål arealet eller oppgi lengde og bredde på et rektangulært bed. For en uregelmessig rabatt beregner du hvert delareal med [arealkalkulatoren](../area-calculator/) og legger sammen resultatene. Hold stier utenfor og la plass rundt trestammer.
 
 Oppgi ønsket total tykkelse. Ved påfyll måler du gjenværende lag flere steder og oppgir gjennomsnittet. La feltet stå tomt for bar jord. Velg tykkelse som passer planter og materiale. Hold dekket unna bark og stengler.
 

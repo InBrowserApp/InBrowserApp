@@ -28,6 +28,11 @@ it("keeps metric and customary drafts separate and resets the current example", 
   press(m.clear)
   expect(document.activeElement).toBe(screen.getByLabelText("Length (ft)"))
   change(m.units, "m")
+  expect(screen.getByLabelText<HTMLSelectElement>(m.mode).value).toBe("area")
+  expect(screen.getByLabelText<HTMLInputElement>("Area (m²)").value).toBe("20")
+  change(m.mode, "rectangle")
+  expect(output()).toBe("—")
+  change(m.mode, "area")
   expect(output()).toBe("0.6 m³ · 600 L")
 })
 it("clears invalid measurements without hiding a valid volume for an invalid price", () => {

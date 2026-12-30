@@ -1,6 +1,6 @@
 ## Berapa banyak mulsa yang saya perlukan?
 
-Ukur luas lahan yang ingin Anda tutupi atau masukkan panjang dan lebar bedengan berbentuk persegi panjang. Jika bentuk bedengan tidak beraturan, bagi menjadi beberapa bagian kecil dan jumlahkan luasnya dengan [kalkulator luas](../area-calculator/). Jangan sertakan jalan setapak dan sisakan ruang di sekeliling batang pohon.
+Ukur luas lahan yang ingin Anda tutupi atau masukkan panjang dan lebar bedengan berbentuk persegi panjang. Jika bentuk bedengan tidak beraturan, bagi menjadi beberapa bagian kecil dan hitung luas setiap bagian dengan [kalkulator luas](../area-calculator/), lalu jumlahkan hasilnya. Jangan sertakan jalan setapak dan sisakan ruang di sekeliling batang pohon.
 
 Masukkan ketebalan total yang diinginkan. Jika Anda menambahkan mulsa di atas lapisan lama, ukur ketebalan lapisan yang tersisa di beberapa titik dan masukkan nilai rata-ratanya. Kosongkan kolom ketebalan saat ini jika tanah belum tertutup mulsa. Sesuaikan ketebalan dengan jenis tanaman dan bahan mulsa. Usahakan agar mulsa tidak menyentuh kulit pohon atau batang tanaman.
 

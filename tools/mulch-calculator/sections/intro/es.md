@@ -1,6 +1,6 @@
 ## ¿Cuánto acolchado necesito?
 
-Mide la superficie que quieres cubrir o introduce el largo y ancho de un parterre rectangular. Para un borde irregular, suma las áreas de secciones más pequeñas con la [calculadora de áreas](../area-calculator/). Excluye los caminos y deja espacio alrededor de los troncos.
+Mide la superficie que quieres cubrir o introduce el largo y ancho de un parterre rectangular. Para un borde irregular, calcula el área de cada sección con la [calculadora de áreas](../area-calculator/) y suma los resultados. Excluye los caminos y deja espacio alrededor de los troncos.
 
 Introduce el espesor total deseado. Si renuevas acolchado antiguo, mide la capa restante en varios puntos e introduce su espesor medio. Déjalo en blanco si el suelo está desnudo. Elige un espesor adecuado para tus plantas y el material. Mantén el acolchado alejado de la corteza y los tallos.
 

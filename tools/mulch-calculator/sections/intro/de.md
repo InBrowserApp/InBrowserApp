@@ -1,6 +1,6 @@
 ## Wie viel Mulch brauche ich?
 
-Miss die Fläche oder gib Länge und Breite eines rechteckigen Beets ein. Addiere bei unregelmäßigen Beeten Teilflächen mit dem [Flächenrechner](../area-calculator/). Spare Wege aus und lasse Platz um Baumstämme.
+Miss die Fläche oder gib Länge und Breite eines rechteckigen Beets ein. Berechne bei unregelmäßigen Beeten jede Teilfläche mit dem [Flächenrechner](../area-calculator/) und addiere die Ergebnisse. Spare Wege aus und lasse Platz um Baumstämme.
 
 Gib die gewünschte Gesamttiefe ein. Miss bei altem Mulch die verbleibende Schicht an mehreren Stellen und gib den Durchschnitt ein. Bei blankem Boden lasse das Feld leer. Wähle eine zu Pflanzen und Material passende Tiefe. Halte Mulch von Rinde und Stängeln fern.
 

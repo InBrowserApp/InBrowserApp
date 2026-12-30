@@ -1,6 +1,6 @@
 ## Ne kadar malç gerekir?
 
-Kaplamak istediğiniz alanı ölçün veya dikdörtgen bir yatağın uzunluğunu ve genişliğini girin. Düzensiz bir bordür için küçük bölümlerin alanlarını [alan hesaplayıcısıyla](../area-calculator/) toplayın. Yolları hariç tutun ve ağaç gövdelerinin çevresinde boşluk bırakın.
+Kaplamak istediğiniz alanı ölçün veya dikdörtgen bir yatağın uzunluğunu ve genişliğini girin. Düzensiz bir bordür için küçük bölümlerin alanlarını [alan hesaplayıcısıyla](../area-calculator/) hesaplayıp sonuçları toplayın. Yolları hariç tutun ve ağaç gövdelerinin çevresinde boşluk bırakın.
 
 İstenen toplam kalınlığı girin. Eski malçı yeniliyorsanız kalan katmanı birkaç noktada ölçüp ortalama kalınlığı girin. Çıplak toprak için boş bırakın. Bitkilere ve malzemeye uygun bir kalınlık seçin. Malçı ağaç kabuğundan ve gövdelerden uzak tutun.
 

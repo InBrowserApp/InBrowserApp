@@ -29,19 +29,19 @@ export default function MulchCalculator({
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const [unit, setUnit] = useState<Unit>("m")
-  const [mode, setMode] = useState<Mode>("area")
   const [plans, setPlans] = useState(() => ({
     m: initial("m"),
     ft: initial("ft"),
   }))
   const plan = plans[unit]
+  const { mode } = plan
   const metric = unit === "m"
   const depth = metric ? "cm" : "in",
     bag = metric ? "L" : "ft³",
     bulk = metric ? "m³" : "yd³"
-  const { errors, result: r } = estimate(plan, unit, mode, lang)
-  const base = initial(unit)
-  const pristine = (Object.keys(base) as Field[]).every(
+  const { errors, result: r } = estimate(plan, unit, lang)
+  const base = initial(unit, mode)
+  const pristine = (Object.keys(base) as (keyof typeof plan)[]).every(
     (k) => plan[k] === base[k]
   )
   function field(key: Field, suffix?: string) {
@@ -114,7 +114,7 @@ export default function MulchCalculator({
             variant="ghost"
             className="h-auto min-h-10 max-w-full whitespace-normal"
             onClick={() => {
-              setPlans({ ...plans, [unit]: initial(unit, pristine) })
+              setPlans({ ...plans, [unit]: initial(unit, mode, pristine) })
               document
                 .getElementById(id + (mode === "area" ? "area" : "length"))
                 ?.focus()
@@ -139,7 +139,12 @@ export default function MulchCalculator({
             className={select}
             id={id + "mode"}
             value={mode}
-            onChange={(e) => setMode(e.target.value as Mode)}
+            onChange={(e) =>
+              setPlans({
+                ...plans,
+                [unit]: { ...plan, mode: e.target.value as Mode },
+              })
+            }
           >
             <option value="area">{m.area}</option>
             <option value="rectangle">{m.rectangle}</option>

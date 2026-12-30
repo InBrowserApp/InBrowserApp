@@ -1,6 +1,6 @@
 ## Quanta cobertura morta é necessária?
 
-Meça a área que deseja cobrir ou insira o comprimento e a largura de um canteiro retangular. Para uma borda irregular, some as áreas de seções menores com a [calculadora de área](../area-calculator/). Exclua caminhos e deixe espaço ao redor dos troncos.
+Meça a área que deseja cobrir ou insira o comprimento e a largura de um canteiro retangular. Para uma borda irregular, calcule a área de cada seção com a [calculadora de área](../area-calculator/) e some os resultados. Exclua caminhos e deixe espaço ao redor dos troncos.
 
 Insira a espessura total desejada. Se estiver renovando uma cobertura antiga, meça a camada restante em vários pontos e insira a espessura média. Deixe em branco para solo descoberto. Escolha uma espessura adequada às plantas e ao material. Mantenha a cobertura afastada da casca e dos caules.
 

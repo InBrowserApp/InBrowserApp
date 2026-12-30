@@ -4,12 +4,13 @@ import { readCell } from "@workspace/localized-number/cells"
 
 export type Unit = "m" | "ft"
 export type Mode = "area" | "rectangle"
-export function initial(unit: Unit, example = false) {
+export function initial(unit: Unit, mode: Mode = "area", example = false) {
   const metric = unit === "m"
   return {
-    area: example ? (metric ? "20" : "108") : "",
-    length: example ? (metric ? "5" : "12") : "",
-    width: example ? (metric ? "4" : "9") : "",
+    mode,
+    area: example && mode === "area" ? (metric ? "20" : "108") : "",
+    length: example && mode === "rectangle" ? (metric ? "5" : "12") : "",
+    width: example && mode === "rectangle" ? (metric ? "4" : "9") : "",
     depth: metric ? "5" : "3",
     existing: example && metric ? "2" : "",
     bag: metric ? "50" : "2",
@@ -18,9 +19,9 @@ export function initial(unit: Unit, example = false) {
   }
 }
 type Plan = ReturnType<typeof initial>
-export type Field = keyof Plan
+export type Field = Exclude<keyof Plan, "mode">
 const D = Decimal.clone({ precision: 96 })
-export function estimate(plan: Plan, unit: Unit, mode: Mode, lang: string) {
+export function estimate(plan: Plan, unit: Unit, lang: string) {
   const errors: Partial<Record<Field, "invalid" | "positive" | "negative">> = {}
   function read(k: Field) {
     const raw = plan[k].trim()
@@ -46,7 +47,7 @@ export function estimate(plan: Plan, unit: Unit, mode: Mode, lang: string) {
       width = read("width")
     return length && width && length.mul(width)
   }
-  const area = mode === "area" ? read("area") : rectangle()
+  const area = plan.mode === "area" ? read("area") : rectangle()
   const depth = read("depth"),
     existing = read("existing"),
     bag = read("bag")
@@ -59,17 +60,18 @@ export function estimate(plan: Plan, unit: Unit, mode: Mode, lang: string) {
   const amount = area.mul(topup).mul(metric ? 10 : 1)
   const divisor = metric ? 1 : 12
   const volume = amount.div(divisor)
-  const bulkDivisor = metric ? 1000 : 324
+  const bulkDivisor = divisor * (metric ? 1000 : 27)
   const bags = amount.div(bag.mul(divisor)).ceil()
   const left = bags.mul(bag).mul(divisor).minus(amount).div(divisor)
-  const formatNumber = new Intl.NumberFormat(lang, {
-    maximumFractionDigits: 10,
-  })
-  const tiny = new Intl.NumberFormat(lang, { maximumSignificantDigits: 10 })
-  function format(n: Decimal) {
-    return (n.lt("1e-6") ? tiny : formatNumber).format(
-      n.toFixed() as `${number}`
+  const number = new Intl.NumberFormat(lang, { maximumFractionDigits: 20 })
+  const tiny = new Intl.NumberFormat(lang, { maximumSignificantDigits: 4 })
+  function format(n: Decimal, places = 4) {
+    const small = n.lt(places === 2 ? "0.01" : "0.0001")
+    const rounded = small ? n.toSignificantDigits(4) : n.toDecimalPlaces(places)
+    const value = (small ? tiny : number).format(
+      rounded.toFixed() as `${number}`
     )
+    return rounded.eq(n) ? value : "≈ " + value
   }
   return {
     errors,
@@ -80,8 +82,8 @@ export function estimate(plan: Plan, unit: Unit, mode: Mode, lang: string) {
       bulk: format(amount.div(bulkDivisor)),
       bags: format(bags),
       left: format(left),
-      bagCost: perBag && format(bags.mul(perBag)),
-      bulkCost: perBulk && format(amount.mul(perBulk).div(bulkDivisor)),
+      bagCost: perBag && format(bags.mul(perBag), 2),
+      bulkCost: perBulk && format(amount.mul(perBulk).div(bulkDivisor), 2),
     },
   }
 }

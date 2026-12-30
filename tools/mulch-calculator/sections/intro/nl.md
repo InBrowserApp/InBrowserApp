@@ -1,6 +1,6 @@
 ## Hoeveel mulch heb ik nodig?
 
-Meet de oppervlakte of voer lengte en breedte van een rechthoekig perk in. Tel bij een onregelmatige border deeloppervlakken op met de [oppervlaktecalculator](../area-calculator/). Laat paden en ruimte rond boomstammen vrij.
+Meet de oppervlakte of voer lengte en breedte van een rechthoekig perk in. Bereken bij een onregelmatige border elke deeloppervlakte met de [oppervlaktecalculator](../area-calculator/) en tel de uitkomsten op. Laat paden en ruimte rond boomstammen vrij.
 
 Voer de gewenste totale dikte in. Meet bij het verversen van oude mulch de resterende laag op meerdere plekken en voer het gemiddelde in. Laat leeg voor kale grond. Kies een dikte passend bij planten en materiaal. Houd mulch weg van schors en stengels.
 

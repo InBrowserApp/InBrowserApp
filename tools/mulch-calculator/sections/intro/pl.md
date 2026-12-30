@@ -1,6 +1,6 @@
 ## Ile ściółki potrzebuję?
 
-Zmierz powierzchnię lub wpisz długość i szerokość prostokątnej rabaty. Dla nieregularnej rabaty dodaj powierzchnie części za pomocą [kalkulatora powierzchni](../area-calculator/). Pomiń ścieżki i zostaw miejsce wokół pni.
+Zmierz powierzchnię lub wpisz długość i szerokość prostokątnej rabaty. Dla nieregularnej rabaty oblicz powierzchnię każdej części za pomocą [kalkulatora powierzchni](../area-calculator/) i dodaj wyniki. Pomiń ścieżki i zostaw miejsce wokół pni.
 
 Wpisz żądaną całkowitą grubość. Odświeżając starą ściółkę, zmierz pozostałą warstwę w kilku miejscach i wpisz średnią. Dla gołej ziemi zostaw pole puste. Dobierz grubość do roślin i materiału. Trzymaj ściółkę z dala od kory i łodyg.
 

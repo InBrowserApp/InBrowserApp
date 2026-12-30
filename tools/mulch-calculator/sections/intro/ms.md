@@ -1,6 +1,6 @@
 ## Berapa banyak sungkup yang saya perlukan?
 
-Ukur luas kawasan yang hendak ditutup atau masukkan panjang dan lebar batas berbentuk segi empat tepat. Jika bentuk batas tidak sekata, bahagikan batas kepada beberapa bahagian kecil dan jumlahkan luasnya menggunakan [kalkulator luas](../area-calculator/). Jangan masukkan laluan pejalan kaki dalam kiraan dan tinggalkan ruang di sekeliling pangkal pokok.
+Ukur luas kawasan yang hendak ditutup atau masukkan panjang dan lebar batas berbentuk segi empat tepat. Jika bentuk batas tidak sekata, bahagikan batas kepada beberapa bahagian kecil dan kira luas setiap bahagian menggunakan [kalkulator luas](../area-calculator/), kemudian jumlahkan hasilnya. Jangan masukkan laluan pejalan kaki dalam kiraan dan tinggalkan ruang di sekeliling pangkal pokok.
 
 Masukkan jumlah ketebalan yang dikehendaki. Jika anda menambah sungkup pada lapisan lama, ukur ketebalan lapisan yang tinggal di beberapa tempat dan masukkan purata ketebalannya. Biarkan ruangan ketebalan sedia ada kosong jika tanah belum disungkup. Pilih ketebalan yang sesuai dengan tanaman dan bahan sungkup. Pastikan sungkup tidak menyentuh kulit pokok atau batang tanaman.
 

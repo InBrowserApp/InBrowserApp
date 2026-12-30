@@ -1,6 +1,6 @@
 ## How much mulch do I need?
 
-Measure the area you want to cover or enter the length and width of a rectangular bed. For an irregular border, add the areas of smaller sections with the [area calculator](../area-calculator/). Exclude paths and leave space around tree trunks.
+Measure the area you want to cover or enter the length and width of a rectangular bed. For an irregular border, measure each section with the [area calculator](../area-calculator/) and add the results. Exclude paths and leave space around tree trunks.
 
 Enter the desired total depth. If you are refreshing old mulch, measure the remaining layer in several places and enter its average depth. Leave it blank for bare ground. Choose a depth suited to your plants and material. Keep mulch away from bark and stems.
 

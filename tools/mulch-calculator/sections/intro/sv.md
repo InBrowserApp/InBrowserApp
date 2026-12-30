@@ -1,6 +1,6 @@
 ## Hur mycket täckmaterial behövs?
 
-Mät ytan eller ange längd och bredd för en rektangulär rabatt. För en oregelbunden rabatt summerar du delytor med [areakalkylatorn](../area-calculator/). Undanta gångar och lämna utrymme runt trädstammar.
+Mät ytan eller ange längd och bredd för en rektangulär rabatt. För en oregelbunden rabatt beräknar du varje delyta med [areakalkylatorn](../area-calculator/) och summerar resultaten. Undanta gångar och lämna utrymme runt trädstammar.
 
 Ange önskad total tjocklek. När gammalt material fylls på, mät det kvarvarande lagret på flera ställen och ange medelvärdet. Lämna tomt för bar jord. Välj tjocklek efter växter och material. Håll materialet borta från bark och stjälkar.
 

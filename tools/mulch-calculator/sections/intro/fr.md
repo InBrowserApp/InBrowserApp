@@ -1,6 +1,6 @@
 ## Quelle quantité de paillis faut-il ?
 
-Mesurez la surface à couvrir ou saisissez la longueur et la largeur d’un massif rectangulaire. Pour une bordure irrégulière, additionnez les surfaces de sections plus petites avec le [calculateur de surface](../area-calculator/). Excluez les allées et laissez de l’espace autour des troncs.
+Mesurez la surface à couvrir ou saisissez la longueur et la largeur d’un massif rectangulaire. Pour une bordure irrégulière, mesurez chaque section avec le [calculateur de surface](../area-calculator/) puis additionnez les résultats. Excluez les allées et laissez de l’espace autour des troncs.
 
 Saisissez l’épaisseur totale souhaitée. Pour renouveler un ancien paillis, mesurez la couche restante à plusieurs endroits et indiquez son épaisseur moyenne. Laissez le champ vide pour un sol nu. Choisissez une épaisseur adaptée aux plantes et au matériau. Éloignez le paillis de l’écorce et des tiges.
 
