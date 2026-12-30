@@ -110,14 +110,24 @@
     --border: #777;
     --muted: white;
     font-size: 10pt;
+    padding: 3mm 1mm 0;
+  }
+  .timesheet-name {
+    margin-block: 8mm 6mm;
+  }
+  .timesheet-signatures > div {
+    margin-top: 20mm;
+  }
+  .timesheet-sheet tfoot th {
+    height: 15mm;
   }
   .timesheet-print[data-size="Letter"] {
     page: timesheet-letter;
   }
   .timesheet-sheet tbody tr {
-    height: 24mm;
+    height: 25mm;
   }
   .timesheet-print[data-size="Letter"] tbody tr {
-    height: 21mm;
+    height: 22mm;
   }
 }
