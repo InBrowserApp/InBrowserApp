@@ -2368,6 +2368,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "embroidery-file-viewer",
   },
   {
+    category: "document",
+    name: "Creador de tarjetas de contacto de emergencia",
+    slug: "emergency-contact-card-maker",
+  },
+  {
     category: "finance",
     name: "Calculadora de fondo de emergencia",
     slug: "emergency-fund-calculator",

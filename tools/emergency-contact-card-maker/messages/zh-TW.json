@@ -1,0 +1,23 @@
+{
+  "holder": "持卡人",
+  "first": "首選聯絡人",
+  "phone1": "首選聯絡人電話",
+  "second": "備用聯絡人",
+  "phone2": "備用聯絡人電話",
+  "meeting": "集合地點",
+  "title": "緊急聯絡人",
+  "call1": "聯絡人1",
+  "call2": "聯絡人2",
+  "phone": "電話",
+  "meet": "集合地點",
+  "name": "姓名",
+  "paper": "紙張大小",
+  "letter": "美式 Letter",
+  "preview": "卡片預覽",
+  "sample": "載入範例",
+  "clear": "清除",
+  "print": "列印或儲存 PDF",
+  "hint": "可留白後手寫。以 100% 列印可得到八張 85 × 54 mm 卡片。",
+  "long": "請縮短此列以符合卡片。",
+  "samplePlace": "圖書館入口"
+}

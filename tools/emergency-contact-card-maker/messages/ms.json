@@ -1,0 +1,23 @@
+{
+  "holder": "Nama pemegang kad",
+  "first": "Kenalan utama",
+  "phone1": "Nombor telefon kenalan utama",
+  "second": "Kenalan alternatif",
+  "phone2": "Nombor telefon kenalan alternatif",
+  "meeting": "Tempat pertemuan",
+  "title": "Kenalan kecemasan",
+  "call1": "Kenalan 1",
+  "call2": "Kenalan 2",
+  "phone": "Telefon",
+  "meet": "Jumpa di",
+  "name": "Nama",
+  "paper": "Saiz kertas",
+  "letter": "US Letter",
+  "preview": "Pratonton kad",
+  "sample": "Muatkan contoh",
+  "clear": "Kosongkan",
+  "print": "Cetak atau simpan PDF",
+  "hint": "Biarkan medan kosong untuk diisi dengan tulisan tangan. Cetak pada skala 100% untuk mendapatkan lapan kad berukuran 85 × 54 mm.",
+  "long": "Pendekkan baris ini supaya muat pada kad.",
+  "samplePlace": "Pintu masuk perpustakaan"
+}

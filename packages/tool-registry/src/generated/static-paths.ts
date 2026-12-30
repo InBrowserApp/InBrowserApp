@@ -43518,6 +43518,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "emergency-contact-card-maker",
+    language: "ar",
+  },
+  {
+    slug: "emergency-contact-card-maker",
+    language: "de",
+  },
+  {
+    slug: "emergency-contact-card-maker",
+    language: "en",
+  },
+  {
+    slug: "emergency-contact-card-maker",
+    language: "es",
+  },
+  {
+    slug: "emergency-contact-card-maker",
+    language: "fr",
+  },
+  {
+    slug: "emergency-contact-card-maker",
+    language: "he",
+  },
+  {
+    slug: "emergency-contact-card-maker",
+    language: "hi",
+  },
+  {
+    slug: "emergency-contact-card-maker",
+    language: "id",
+  },
+  {
+    slug: "emergency-contact-card-maker",
+    language: "it",
+  },
+  {
+    slug: "emergency-contact-card-maker",
+    language: "ja",
+  },
+  {
+    slug: "emergency-contact-card-maker",
+    language: "ko",
+  },
+  {
+    slug: "emergency-contact-card-maker",
+    language: "ms",
+  },
+  {
+    slug: "emergency-contact-card-maker",
+    language: "nl",
+  },
+  {
+    slug: "emergency-contact-card-maker",
+    language: "no",
+  },
+  {
+    slug: "emergency-contact-card-maker",
+    language: "pl",
+  },
+  {
+    slug: "emergency-contact-card-maker",
+    language: "pt",
+  },
+  {
+    slug: "emergency-contact-card-maker",
+    language: "ru",
+  },
+  {
+    slug: "emergency-contact-card-maker",
+    language: "sv",
+  },
+  {
+    slug: "emergency-contact-card-maker",
+    language: "th",
+  },
+  {
+    slug: "emergency-contact-card-maker",
+    language: "tr",
+  },
+  {
+    slug: "emergency-contact-card-maker",
+    language: "vi",
+  },
+  {
+    slug: "emergency-contact-card-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "emergency-contact-card-maker",
+    language: "zh-TW",
+  },
+  {
     slug: "emergency-fund-calculator",
     language: "ar",
   },

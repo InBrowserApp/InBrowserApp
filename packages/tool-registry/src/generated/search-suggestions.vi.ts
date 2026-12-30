@@ -2368,6 +2368,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "embroidery-file-viewer",
   },
   {
+    category: "document",
+    name: "Tạo thẻ liên hệ khẩn cấp",
+    slug: "emergency-contact-card-maker",
+  },
+  {
     category: "finance",
     name: "Máy tính quỹ dự phòng khẩn cấp",
     slug: "emergency-fund-calculator",

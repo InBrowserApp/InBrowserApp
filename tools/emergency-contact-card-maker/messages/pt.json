@@ -1,0 +1,23 @@
+{
+  "holder": "Titular do cartão",
+  "first": "Contato principal",
+  "phone1": "Telefone do contato principal",
+  "second": "Contato alternativo",
+  "phone2": "Telefone do contato alternativo",
+  "meeting": "Ponto de encontro",
+  "title": "Contatos de emergência",
+  "call1": "Contato 1",
+  "call2": "Contato 2",
+  "phone": "Telefone",
+  "meet": "Encontro",
+  "name": "Nome",
+  "paper": "Tamanho do papel",
+  "letter": "Carta EUA",
+  "preview": "Prévia do cartão",
+  "sample": "Carregar exemplo",
+  "clear": "Limpar",
+  "print": "Imprimir ou salvar PDF",
+  "hint": "Deixe os campos em branco para escrever à mão. Imprima em 100% para obter oito cartões de 85 × 54 mm.",
+  "long": "Encurte esta linha para caber no cartão.",
+  "samplePlace": "Entrada da biblioteca"
+}

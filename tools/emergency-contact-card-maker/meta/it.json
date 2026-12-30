@@ -1,0 +1,4 @@
+{
+  "name": "Crea tessere con contatti di emergenza",
+  "description": "Crea una tessera da portafoglio con due numeri di telefono e un punto d’incontro. Stampa otto tessere vuote o compilate su A4 o Letter USA oppure salva un PDF."
+}

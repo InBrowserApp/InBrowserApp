@@ -2368,6 +2368,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "embroidery-file-viewer",
   },
   {
+    category: "document",
+    name: "Noodcontactkaart maken",
+    slug: "emergency-contact-card-maker",
+  },
+  {
     category: "finance",
     name: "Noodbuffer calculator",
     slug: "emergency-fund-calculator",

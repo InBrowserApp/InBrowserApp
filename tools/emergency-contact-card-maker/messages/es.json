@@ -1,0 +1,23 @@
+{
+  "holder": "Titular de la tarjeta",
+  "first": "Contacto principal",
+  "phone1": "Teléfono del contacto principal",
+  "second": "Contacto de respaldo",
+  "phone2": "Teléfono del contacto de respaldo",
+  "meeting": "Punto de encuentro",
+  "title": "Contactos de emergencia",
+  "call1": "Contacto 1",
+  "call2": "Contacto 2",
+  "phone": "Teléfono",
+  "meet": "Encuentro",
+  "name": "Nombre",
+  "paper": "Tamaño de papel",
+  "letter": "Carta EE. UU.",
+  "preview": "Vista previa de la tarjeta",
+  "sample": "Cargar ejemplo",
+  "clear": "Borrar",
+  "print": "Imprimir o guardar PDF",
+  "hint": "Deja los campos en blanco para escribir a mano. Imprime al 100% para obtener ocho tarjetas de 85 × 54 mm.",
+  "long": "Acorta esta línea para que quepa en la tarjeta.",
+  "samplePlace": "Entrada de la biblioteca"
+}

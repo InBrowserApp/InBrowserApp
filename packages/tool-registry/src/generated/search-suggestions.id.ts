@@ -2368,6 +2368,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "embroidery-file-viewer",
   },
   {
+    category: "document",
+    name: "Pembuat Kartu Kontak Darurat",
+    slug: "emergency-contact-card-maker",
+  },
+  {
     category: "finance",
     name: "Kalkulator Dana Darurat",
     slug: "emergency-fund-calculator",

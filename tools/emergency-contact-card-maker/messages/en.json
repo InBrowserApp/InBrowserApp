@@ -1,0 +1,23 @@
+{
+  "holder": "Cardholder",
+  "first": "First contact",
+  "phone1": "First contact’s phone",
+  "second": "Backup contact",
+  "phone2": "Backup contact’s phone",
+  "meeting": "Meeting point",
+  "title": "Emergency contacts",
+  "call1": "Contact 1",
+  "call2": "Contact 2",
+  "phone": "Phone",
+  "meet": "Meet at",
+  "name": "Name",
+  "paper": "Paper size",
+  "letter": "US Letter",
+  "preview": "Card preview",
+  "sample": "Load example",
+  "clear": "Clear",
+  "print": "Print or save PDF",
+  "hint": "Leave fields blank to write by hand. Print at 100% for eight 85 × 54 mm cards.",
+  "long": "Shorten this line to fit the card.",
+  "samplePlace": "Library entrance"
+}

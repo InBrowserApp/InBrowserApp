@@ -636,6 +636,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "email-validator": () => import("@tool/email-validator/page"),
   "email-viewer": () => import("@tool/email-viewer/page"),
   "embroidery-file-viewer": () => import("@tool/embroidery-file-viewer/page"),
+  "emergency-contact-card-maker": () =>
+    import("@tool/emergency-contact-card-maker/page"),
   "emergency-fund-calculator": () =>
     import("@tool/emergency-fund-calculator/page"),
   "eml-to-mbox-converter": () => import("@tool/eml-to-mbox-converter/page"),

@@ -1,0 +1,23 @@
+{
+  "holder": "Nama pemegang kartu",
+  "first": "Kontak utama",
+  "phone1": "Nomor telepon kontak utama",
+  "second": "Kontak cadangan",
+  "phone2": "Nomor telepon kontak cadangan",
+  "meeting": "Titik temu",
+  "title": "Kontak darurat",
+  "call1": "Kontak 1",
+  "call2": "Kontak 2",
+  "phone": "Telepon",
+  "meet": "Titik temu",
+  "name": "Nama",
+  "paper": "Ukuran kertas",
+  "letter": "US Letter",
+  "preview": "Pratinjau kartu",
+  "sample": "Muat contoh",
+  "clear": "Bersihkan",
+  "print": "Cetak atau simpan PDF",
+  "hint": "Kosongkan isian jika ingin menulis tangan. Cetak dengan skala 100% untuk mendapatkan delapan kartu berukuran 85 × 54 mm.",
+  "long": "Persingkat baris ini agar muat di kartu.",
+  "samplePlace": "Pintu masuk perpustakaan"
+}

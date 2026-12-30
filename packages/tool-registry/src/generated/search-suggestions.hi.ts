@@ -2368,6 +2368,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "embroidery-file-viewer",
   },
   {
+    category: "document",
+    name: "आपातकालीन संपर्क कार्ड मेकर",
+    slug: "emergency-contact-card-maker",
+  },
+  {
     category: "finance",
     name: "आपातकालीन निधि कैलकुलेटर",
     slug: "emergency-fund-calculator",

@@ -1,0 +1,23 @@
+{
+  "holder": "Kortholder",
+  "first": "Første kontakt",
+  "phone1": "Telefon til første kontakt",
+  "second": "Reservekontakt",
+  "phone2": "Telefon til reservekontakt",
+  "meeting": "Møtested",
+  "title": "Nødkontakter",
+  "call1": "Kontakt 1",
+  "call2": "Kontakt 2",
+  "phone": "Telefon",
+  "meet": "Møtested",
+  "name": "Navn",
+  "paper": "Papirstørrelse",
+  "letter": "US Letter",
+  "preview": "Kortforhåndsvisning",
+  "sample": "Last inn eksempel",
+  "clear": "Tøm",
+  "print": "Skriv ut eller lagre PDF",
+  "hint": "La felt stå tomme for håndskrift. Skriv ut ved 100 % for åtte kort på 85 × 54 mm.",
+  "long": "Forkort denne linjen så den passer på kortet.",
+  "samplePlace": "Bibliotekets inngang"
+}

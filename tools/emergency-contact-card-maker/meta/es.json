@@ -1,0 +1,4 @@
+{
+  "name": "Creador de tarjetas de contacto de emergencia",
+  "description": "Crea una tarjeta de emergencia para la cartera con dos teléfonos y un punto de encuentro. Imprime ocho tarjetas vacías o completas en A4 o Carta EE. UU., o guarda un PDF."
+}

@@ -1,0 +1,23 @@
+{
+  "holder": "Người giữ thẻ",
+  "first": "Liên hệ chính",
+  "phone1": "Điện thoại liên hệ chính",
+  "second": "Liên hệ dự phòng",
+  "phone2": "Điện thoại liên hệ dự phòng",
+  "meeting": "Điểm hẹn",
+  "title": "Liên hệ khẩn cấp",
+  "call1": "Liên hệ 1",
+  "call2": "Liên hệ 2",
+  "phone": "Điện thoại",
+  "meet": "Điểm hẹn",
+  "name": "Họ tên",
+  "paper": "Khổ giấy",
+  "letter": "US Letter",
+  "preview": "Xem trước thẻ",
+  "sample": "Tải ví dụ",
+  "clear": "Xóa",
+  "print": "In hoặc lưu PDF",
+  "hint": "Để trống để viết tay. In ở 100% để có tám thẻ 85 × 54 mm.",
+  "long": "Rút ngắn dòng này để vừa thẻ.",
+  "samplePlace": "Lối vào thư viện"
+}

@@ -1,0 +1,23 @@
+{
+  "holder": "Titolare della tessera",
+  "first": "Contatto principale",
+  "phone1": "Telefono del contatto principale",
+  "second": "Contatto di riserva",
+  "phone2": "Telefono del contatto di riserva",
+  "meeting": "Punto d’incontro",
+  "title": "Contatti di emergenza",
+  "call1": "Contatto 1",
+  "call2": "Contatto 2",
+  "phone": "Telefono",
+  "meet": "Ritrovo",
+  "name": "Nome",
+  "paper": "Formato carta",
+  "letter": "Letter USA",
+  "preview": "Anteprima tessera",
+  "sample": "Carica esempio",
+  "clear": "Cancella",
+  "print": "Stampa o salva PDF",
+  "hint": "Lascia vuoti i campi per scrivere a mano. Stampa al 100% per ottenere otto tessere da 85 × 54 mm.",
+  "long": "Accorcia questa riga per adattarla alla tessera.",
+  "samplePlace": "Ingresso della biblioteca"
+}

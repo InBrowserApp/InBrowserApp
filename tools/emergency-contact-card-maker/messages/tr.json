@@ -1,0 +1,23 @@
+{
+  "holder": "Kart sahibi",
+  "first": "Birincil kişi",
+  "phone1": "Birincil kişinin telefonu",
+  "second": "Yedek kişi",
+  "phone2": "Yedek kişinin telefonu",
+  "meeting": "Buluşma noktası",
+  "title": "Acil durumda aranacaklar",
+  "call1": "Kişi 1",
+  "call2": "Kişi 2",
+  "phone": "Telefon",
+  "meet": "Buluşma",
+  "name": "Ad",
+  "paper": "Kağıt boyutu",
+  "letter": "ABD Letter",
+  "preview": "Kart önizlemesi",
+  "sample": "Örneği yükle",
+  "clear": "Temizle",
+  "print": "Yazdır veya PDF kaydet",
+  "hint": "Elle yazmak için alanları boş bırakın. 85 × 54 mm boyutunda sekiz kart için %100 ölçekte yazdırın.",
+  "long": "Karta sığması için bu satırı kısaltın.",
+  "samplePlace": "Kütüphane girişi"
+}
