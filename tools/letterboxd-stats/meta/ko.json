@@ -1,0 +1,4 @@
+{
+  "name": "Letterboxd 영화 감상 통계",
+  "description": "Letterboxd에서 내보낸 diary.csv를 열어 연도별·월별 감상 횟수와 감상 일수, 재관람 횟수, 평균 별점, 별점 분포를 확인하세요. 감상 기록은 기기에서만 처리됩니다."
+}

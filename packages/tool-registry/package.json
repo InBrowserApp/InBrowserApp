@@ -844,6 +844,7 @@
     "@tool/lcov-viewer": "workspace:*",
     "@tool/led-resistor-calculator": "workspace:*",
     "@tool/legacy-motorola-system-key-generator": "workspace:*",
+    "@tool/letterboxd-stats": "workspace:*",
     "@tool/lighting-diagram-editor": "workspace:*",
     "@tool/line-animated-sticker-checker": "workspace:*",
     "@tool/line-graph-maker": "workspace:*",

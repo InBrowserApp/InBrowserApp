@@ -4188,6 +4188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "legacy-motorola-system-key-generator",
   },
   {
+    category: "video",
+    name: "Statistik Letterboxd",
+    slug: "letterboxd-stats",
+  },
+  {
     category: "image",
     name: "Editor Denah Pencahayaan",
     slug: "lighting-diagram-editor",

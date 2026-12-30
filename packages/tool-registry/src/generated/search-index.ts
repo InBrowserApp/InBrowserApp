@@ -109184,6 +109184,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "letterboxd-stats",
+    category: "video",
+    secondaryCategories: ["spreadsheet"],
+    icon: "film",
+    tags: [
+      "Letterboxd Wrapped",
+      "Letterboxd diary stats",
+      "diary.csv",
+      "movie watching history",
+      "film ratings",
+      "rewatch",
+      "year in review",
+    ],
+    locales: {
+      ar: {
+        name: "إحصاءات Letterboxd",
+        description:
+          "افتح ملف diary.csv من Letterboxd لعرض المشاهدات حسب السنة والشهر وأيام المشاهدة ومرات إعادة المشاهدة ومتوسط التقييم وتوزيع النجوم. تبقى يومياتك على جهازك.",
+      },
+      de: {
+        name: "Letterboxd-Statistik",
+        description:
+          "Öffne deine diary.csv aus Letterboxd und sieh dir Filmsichtungen pro Jahr und Monat, Filmtage, erneute Sichtungen, Durchschnittsnote und Sterneverteilung an. Die Daten bleiben lokal.",
+      },
+      en: {
+        name: "Letterboxd Stats",
+        description:
+          "Open your Letterboxd diary.csv to see films logged by year and month, days watched, rewatches, average rating and star distribution. Your diary stays local.",
+      },
+      es: {
+        name: "Estadísticas de Letterboxd",
+        description:
+          "Abre el archivo diary.csv de Letterboxd para ver tus visionados por año y mes, días de cine, revisionados, nota media y distribución de estrellas. Tu diario se procesa en tu dispositivo.",
+      },
+      fr: {
+        name: "Statistiques Letterboxd",
+        description:
+          "Ouvrez le fichier diary.csv de Letterboxd pour voir vos séances par an et par mois, les jours de visionnage, les revisionnages, la note moyenne et la répartition des étoiles. Le journal reste sur votre appareil.",
+      },
+      he: {
+        name: "סטטיסטיקות Letterboxd",
+        description:
+          "פתחו את קובץ diary.csv של Letterboxd כדי לראות צפיות לפי שנה וחודש, ימי צפייה, צפיות חוזרות, דירוג ממוצע והתפלגות כוכבים. היומן נשאר במכשיר שלכם.",
+      },
+      hi: {
+        name: "Letterboxd फ़िल्म आँकड़े",
+        description:
+          "Letterboxd की diary.csv खोलें और साल और महीने के हिसाब से देखें कि आपने कितनी बार और कितने दिन फ़िल्में देखीं। दोबारा देखने की गिनती, औसत रेटिंग और हर स्टार रेटिंग का हिसाब डिवाइस पर ही देखें।",
+      },
+      id: {
+        name: "Statistik Letterboxd",
+        description:
+          "Buka diary.csv dari Letterboxd untuk melihat jumlah tontonan per tahun dan bulan, hari menonton, tontonan ulang, nilai rata-rata, dan sebaran bintang. Data tetap di perangkat Anda.",
+      },
+      it: {
+        name: "Statistiche di Letterboxd",
+        description:
+          "Apri il file diary.csv di Letterboxd per vedere le visioni per anno e mese, i giorni di visione, le visioni ripetute, il voto medio e la distribuzione delle stelle. Il diario resta sul dispositivo.",
+      },
+      ja: {
+        name: "Letterboxd 鑑賞記録の統計",
+        description:
+          "Letterboxd から書き出した diary.csv を開いて、年別・月別の鑑賞回数、鑑賞日数、再鑑賞回数、平均評価、星の分布を確認できます。データは端末内で処理されます。",
+      },
+      ko: {
+        name: "Letterboxd 영화 감상 통계",
+        description:
+          "Letterboxd에서 내보낸 diary.csv를 열어 연도별·월별 감상 횟수와 감상 일수, 재관람 횟수, 평균 별점, 별점 분포를 확인하세요. 감상 기록은 기기에서만 처리됩니다.",
+      },
+      ms: {
+        name: "Statistik Letterboxd",
+        description:
+          "Buka diary.csv daripada Letterboxd untuk melihat jumlah tontonan mengikut tahun dan bulan, hari menonton, tontonan semula, purata penilaian dan taburan bintang. Diari kekal pada peranti anda.",
+      },
+      nl: {
+        name: "Letterboxd-statistieken",
+        description:
+          "Open je diary.csv van Letterboxd en bekijk het aantal kijkbeurten per jaar en maand, je kijkdagen, herbekeken films, gemiddelde score en verdeling van sterren. Je dagboek blijft op je apparaat.",
+      },
+      no: {
+        name: "Letterboxd-statistikk",
+        description:
+          "Åpne diary.csv fra Letterboxd og se filmvisninger per år og måned, filmdager, gjensyn, snittkarakter og fordeling av stjerner. Dagboken blir på enheten din.",
+      },
+      pl: {
+        name: "Statystyki Letterboxd",
+        description:
+          "Otwórz plik diary.csv z Letterboxd i sprawdź liczbę seansów w kolejnych latach i miesiącach, dni z filmami, powtórki, średnią i rozkład ocen. Dziennik pozostaje na urządzeniu.",
+      },
+      pt: {
+        name: "Estatísticas do Letterboxd",
+        description:
+          "Abra o arquivo diary.csv do Letterboxd para ver sessões por ano e mês, dias em que assistiu a filmes, sessões repetidas, nota média e distribuição de estrelas. O diário fica no seu dispositivo.",
+      },
+      ru: {
+        name: "Статистика Letterboxd",
+        description:
+          "Откройте diary.csv из Letterboxd и узнайте число просмотров по годам и месяцам, сколько дней вы смотрели фильмы и как часто их пересматривали. Средняя оценка и распределение звёзд рассчитываются на устройстве.",
+      },
+      sv: {
+        name: "Letterboxd-statistik",
+        description:
+          "Öppna diary.csv från Letterboxd och se filmvisningar per år och månad, filmdagar, omtittningar, snittbetyg och betygsfördelning. Dagboken stannar på din enhet.",
+      },
+      th: {
+        name: "สถิติการดูหนังใน Letterboxd",
+        description:
+          "เปิด diary.csv จาก Letterboxd เพื่อดูจำนวนครั้งที่ดูหนังแยกตามปีและเดือน จำนวนวันที่ดู จำนวนครั้งที่ดูซ้ำ คะแนนเฉลี่ยและการกระจายของดาว ข้อมูลอยู่ในอุปกรณ์ของคุณ",
+      },
+      tr: {
+        name: "Letterboxd İstatistikleri",
+        description:
+          "Letterboxd’dan aldığınız diary.csv dosyasını açın. Yıla ve aya göre izleme sayılarını, film izlediğiniz günleri, tekrarları, ortalama puanı ve yıldız dağılımını görün. Günlüğünüz cihazınızda kalır.",
+      },
+      vi: {
+        name: "Thống kê Letterboxd",
+        description:
+          "Mở diary.csv từ Letterboxd để xem số lượt xem theo năm và tháng, số ngày xem phim, lượt xem lại, điểm trung bình và phân bố số sao. Nhật ký vẫn ở trên thiết bị của bạn.",
+      },
+      "zh-CN": {
+        name: "Letterboxd 观影统计",
+        description:
+          "打开 Letterboxd 导出的 diary.csv，按年、月查看观影次数，统计观影天数、重看次数、平均分和星级分布。观影日记仅在本地处理。",
+      },
+      "zh-TW": {
+        name: "Letterboxd 觀影統計",
+        description:
+          "開啟從 Letterboxd 匯出的 diary.csv，查看每年、每月的觀影次數、觀影天數、重看次數、平均評分與星等分布。觀影日誌只在本機處理。",
+      },
+    },
+  },
+  {
     slug: "lighting-diagram-editor",
     category: "image",
     secondaryCategories: ["diagram"],

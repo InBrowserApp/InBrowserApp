@@ -77006,6 +77006,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "letterboxd-stats",
+    language: "ar",
+  },
+  {
+    slug: "letterboxd-stats",
+    language: "de",
+  },
+  {
+    slug: "letterboxd-stats",
+    language: "en",
+  },
+  {
+    slug: "letterboxd-stats",
+    language: "es",
+  },
+  {
+    slug: "letterboxd-stats",
+    language: "fr",
+  },
+  {
+    slug: "letterboxd-stats",
+    language: "he",
+  },
+  {
+    slug: "letterboxd-stats",
+    language: "hi",
+  },
+  {
+    slug: "letterboxd-stats",
+    language: "id",
+  },
+  {
+    slug: "letterboxd-stats",
+    language: "it",
+  },
+  {
+    slug: "letterboxd-stats",
+    language: "ja",
+  },
+  {
+    slug: "letterboxd-stats",
+    language: "ko",
+  },
+  {
+    slug: "letterboxd-stats",
+    language: "ms",
+  },
+  {
+    slug: "letterboxd-stats",
+    language: "nl",
+  },
+  {
+    slug: "letterboxd-stats",
+    language: "no",
+  },
+  {
+    slug: "letterboxd-stats",
+    language: "pl",
+  },
+  {
+    slug: "letterboxd-stats",
+    language: "pt",
+  },
+  {
+    slug: "letterboxd-stats",
+    language: "ru",
+  },
+  {
+    slug: "letterboxd-stats",
+    language: "sv",
+  },
+  {
+    slug: "letterboxd-stats",
+    language: "th",
+  },
+  {
+    slug: "letterboxd-stats",
+    language: "tr",
+  },
+  {
+    slug: "letterboxd-stats",
+    language: "vi",
+  },
+  {
+    slug: "letterboxd-stats",
+    language: "zh-CN",
+  },
+  {
+    slug: "letterboxd-stats",
+    language: "zh-TW",
+  },
+  {
     slug: "lighting-diagram-editor",
     language: "ar",
   },

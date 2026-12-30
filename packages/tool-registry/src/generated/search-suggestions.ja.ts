@@ -4188,6 +4188,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "legacy-motorola-system-key-generator",
   },
   {
+    category: "video",
+    name: "Letterboxd 鑑賞記録の統計",
+    slug: "letterboxd-stats",
+  },
+  {
     category: "image",
     name: "ライティング図エディター",
     slug: "lighting-diagram-editor",
