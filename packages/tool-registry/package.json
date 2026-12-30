@@ -115,6 +115,7 @@
     "@tool/backpacking-weight-calculator": "workspace:*",
     "@tool/bakers-percentage-calculator": "workspace:*",
     "@tool/balance-transfer-calculator": "workspace:*",
+    "@tool/balloon-payment-calculator": "workspace:*",
     "@tool/baluster-spacing-calculator": "workspace:*",
     "@tool/bar-chart-maker": "workspace:*",
     "@tool/barbell-plate-calculator": "workspace:*",
