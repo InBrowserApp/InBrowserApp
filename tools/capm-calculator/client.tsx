@@ -29,6 +29,7 @@ export default function CapmCalculator({
   const needsRate = !input[mode].trim() && !errors.length
   const format = new Intl.NumberFormat(lang, {
     style: "percent",
+    useGrouping: false,
     maximumSignificantDigits: 21,
   })
   const rows = metrics.map((key) => {
@@ -79,16 +80,15 @@ export default function CapmCalculator({
           autoComplete="off"
           required
           dir="ltr"
-          inputMode="decimal"
           className="h-11 tabular-nums md:text-base"
           onFocus={() => setEditing(key)}
           onBlur={() => setEditing(undefined)}
           value={input[key]}
           onChange={(e) => {
             const value = e.target.value.replace(/\p{Bidi_Control}/gu, "")
-            // Editing an assumption invalidates the previous value in the other mode.
+            // Changing either rate invalidates the conversion in the other mode.
             const next = { ...input, [key]: value }
-            if (key === mode)
+            if (key !== "beta")
               next[mode === "market" ? "premium" : "market"] = ""
             setInput(next)
           }}
