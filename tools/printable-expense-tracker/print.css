@@ -64,7 +64,7 @@
     overflow-x: auto;
   }
   .expense-tracker-scroll table {
-    min-width: 640px;
+    min-width: 560px;
   }
 }
 @media print {

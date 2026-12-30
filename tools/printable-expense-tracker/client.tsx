@@ -6,8 +6,6 @@ import type english from "./messages/en.json"
 import "./print.css"
 
 export type Messages = typeof english
-const selectStyle =
-  "h-11 w-full min-w-0 rounded-lg border border-input bg-background px-2 text-base font-normal dark:scheme-dark"
 export default function ExpenseTracker({
   messages: m,
 }: {
@@ -71,7 +69,7 @@ export default function ExpenseTracker({
         <label className="grid min-w-0 gap-2 text-sm font-medium">
           {m.paper}
           <select
-            className={selectStyle}
+            className="h-11 w-full min-w-0 rounded-lg border border-input bg-background px-2 text-base font-normal dark:scheme-dark"
             value={paper}
             onChange={(e) => setPaper(e.target.value)}
           >
