@@ -37,7 +37,6 @@ export async function analyze({ file, order }: Request): Promise<Result> {
   const senders = new Map<string, number>()
   const months = new Map<string, number>()
   const hours = new Map<string, number>()
-  for (let h = 0; h < 24; h++) hours.set(String(h).padStart(2, "0"), 0)
   let total = 0
   let peak: Entry = ["", 0]
   for (const msg of chat.messages) {
@@ -61,6 +60,6 @@ export async function analyze({ file, order }: Request): Promise<Result> {
     peak,
     senders: [...senders].sort((a, b) => b[1] - a[1]),
     months: [...months].sort(([a], [b]) => b.localeCompare(a)),
-    hours: [...hours],
+    hours: [...hours].sort(([a, x], [b, y]) => y - x || a.localeCompare(b)),
   }
 }
