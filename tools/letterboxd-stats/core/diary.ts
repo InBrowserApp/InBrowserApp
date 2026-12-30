@@ -81,13 +81,27 @@ export function parse(source: string, order?: Order): Result {
       // Spreadsheet programs can rewrite the original ISO dates. Never guess the order.
       const parts = /^(\d{1,2})\/(\d{1,2})\/(\d{2}|\d{4})$/.exec(watched)
       if (parts) {
-        sample ||= watched
         const year = parts[3]!
         if (year.length === 2) shortYear = true
-        const month = parts[order === "mdy" ? 1 : 2]!.padStart(2, "0")
-        const day = parts[order === "mdy" ? 2 : 1]!.padStart(2, "0")
+        const first = parts[1]!.padStart(2, "0")
+        const second = parts[2]!.padStart(2, "0")
+        const yyyy = year.length === 2 ? "20" + year : year
+        if (!order) {
+          // Prefer a valid example like 2/29/24 over 3/4/24 for the prompt.
+          const [month, day] = [first, second].sort()
+          if (
+            !sample ||
+            (Number(day) > 12 &&
+              parseISODateInput(yyyy + "-" + month + "-" + day))
+          )
+            sample = watched
+          all.views++
+          return
+        }
         watched =
-          (year.length === 2 ? "20" + year : year) + "-" + month + "-" + day
+          yyyy +
+          "-" +
+          (order === "mdy" ? first + "-" + second : second + "-" + first)
       }
       const date = parseISODateInput(watched)
       const year = date ? watched.slice(0, 4) : "undated"

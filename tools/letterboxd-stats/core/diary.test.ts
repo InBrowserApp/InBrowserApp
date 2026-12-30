@@ -102,7 +102,15 @@ test("asks before interpreting spreadsheet dates and normalizes them with ISO da
     ",Film,,,,,,2/29/24",
     ",Film,,,,,,2024-02-29",
   ].join("\n")
-  expect(parse(rows)).toEqual({ sample: "03/04/2024", shortYear: true })
+  expect(parse(rows)).toEqual({ sample: "2/29/24", shortYear: true })
+  expect(parse(rows.replace("2/29/24", "29/2/24"))).toEqual({
+    sample: "29/2/24",
+    shortYear: true,
+  })
+  expect(parse(rows.replace("2/29/24", "11/12/2024"))).toEqual({
+    sample: "03/04/2024",
+    shortYear: false,
+  })
   const us = parse(rows, "mdy")
   const eu = parse(rows, "dmy")
   if (!(us instanceof Map && eu instanceof Map)) throw Error()
