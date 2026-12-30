@@ -129,18 +129,25 @@ it("rejects invalid dates, empty messages, unrelated files and mixed archives", 
   ])
     expect(await run(...files)).toEqual({ error: "error" })
 })
-it("limits input, expansion, message count and repeated columns", async () => {
-  const sized = (mib: number) =>
-    ({ name: "data.json", size: mib * 1024 * 1024 }) as File
-  for (const files of [
-    [sized(513)],
-    [sized(17)],
-    Array(9).fill(sized(16)),
-    [file({ messages: Array(250001).fill(null) })],
-    [file({ title: "a".repeat(320000), messages: Array(450).fill(msg) })],
-  ])
-    expect(await run(...files)).toEqual({ error: "large" })
-})
+it(
+  "limits input, expansion, message count and repeated columns",
+  { timeout: 30000 },
+  async () => {
+    const sized = (mib: number) =>
+      ({ name: "data.json", size: mib * 1024 * 1024 }) as File
+    for (const files of [
+      [sized(513)],
+      [sized(17)],
+      Array(9).fill(sized(16)),
+      [file({ messages: Array(250001).fill(null) })],
+      [new File(["[".repeat(129) + "]".repeat(129)], "deep.json")],
+      [new File(["[" + "{},".repeat(500000) + "0]"], "wide.json")],
+      [new File(["[" + "0,".repeat(1000001) + "0]"], "dense.json")],
+      [file({ title: '字"'.repeat(50000), messages: Array(540).fill(msg) })],
+    ])
+      expect(await run(...files)).toEqual({ error: "large" })
+  }
+)
 
 it("emits a complete final batch exactly once", async () => {
   const r = await run(file({ messages: Array(500).fill(msg) }))

@@ -1,3 +1,4 @@
+import { exceedsJsonLimits } from "@workspace/ui/lib/json-limits"
 import { openZipArchive } from "@workspace/archive/zip"
 import {
   csvPreview,
@@ -18,7 +19,9 @@ function text(value: unknown, repair = false) {
   if (!repair || !/[\x80-\xff]/.test(value) || /[\u0100-\uffff]/.test(value))
     return value
   try {
-    return decoder.decode(Uint8Array.from(value, (c) => c.charCodeAt(0)))
+    const bytes = new Uint8Array(value.length)
+    for (let i = 0; i < bytes.length; i++) bytes[i] = value.charCodeAt(i)
+    return decoder.decode(bytes)
   } catch {
     return value
   }
@@ -96,24 +99,31 @@ export async function convert({ files, repair }: Request): Promise<Result> {
       sources.reduce((sum, s) => sum + s.size, 0) > 128 * mib
     )
       return { error: "large" }
-    const chunks: BlobPart[] = [
+    const header = new Blob([
       "\uFEFFtimestamp_utc,conversation,sender,content,share_text,share_link,media_paths,source\r\n",
-    ]
+    ])
+    const chunks = [header]
     const preview: string[][] = []
     const batch: string[][] = []
     let total = 0,
       skipped = 0,
-      output = 0
+      batchLength = 0,
+      output = header.size
     function flush() {
       const rows = csvPreview(batch)
       for (const row of rows.preview.slice(0, 10 - preview.length))
         preview.push(row.slice(0, 4).map(previewCell))
-      chunks.push(new Blob([rows.csv, "\r\n"]))
+      const chunk = new Blob([rows.csv, "\r\n"])
+      chunks.push(chunk)
+      output += chunk.size
+      batchLength = 0
       batch.length = 0
     }
-    for (const source of sources) {
+    sourcesLoop: for (const source of sources) {
       const blob = await source.read()
-      const data = JSON.parse(decoder.decode(await blob.arrayBuffer()))
+      const json = decoder.decode(await blob.arrayBuffer())
+      if (exceedsJsonLimits(json, 1_000_000)) return { error: "large" }
+      const data = JSON.parse(json)
       if (!Array.isArray(data?.messages)) return { error: "error" }
       if (data.messages.length + total + skipped > 250000)
         return { error: "large" }
@@ -126,19 +136,21 @@ export async function convert({ files, repair }: Request): Promise<Result> {
           skipped++
           continue
         }
-        output +=
-          title.length + path.length + row.reduce((sum, c) => sum + c.length, 0)
-        if (output > 128 * mib) return { error: "large" }
         const cells = row.map(guardCsvDelimiters)
         cells.splice(1, 0, title)
         cells.push(path)
         batch.push(cells)
         total++
-        if (batch.length === 500) flush()
+        batchLength += cells.reduce((sum, c) => sum + c.length, 0)
+        if (batch.length === 500 || batchLength >= mib) {
+          flush()
+          if (output > 128 * mib) break sourcesLoop
+        }
       }
     }
     if (!total) return { error: "empty", skipped }
     if (batch.length) flush()
+    if (output > 128 * mib) return { error: "large" }
     return {
       total,
       skipped,
