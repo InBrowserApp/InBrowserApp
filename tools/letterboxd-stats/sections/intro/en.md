@@ -8,7 +8,7 @@ Select a year to see all twelve months, including months with no viewings. Copy 
 
 Each diary entry counts once. Logging two films on Saturday adds two viewings and one viewing day. Watching one of them again on Sunday brings the total to three viewings across two days. A row counts as a rewatch only when `Rewatch` says `Yes`.
 
-The charts use `Watched Date`. If you log a December 31 screening on January 2, it still belongs to December. `Date` is when you logged the entry and `Year` is the film’s release year. Entries without a valid viewing date count toward the overall total but do not add a viewing day.
+The charts use `Watched Date` in `YYYY-MM-DD` format. If a spreadsheet changed dates to values such as `03/04/21`, reopen the original CSV from the ZIP to avoid ambiguous months and days. If you log a December 31 screening on January 2, it still belongs to December. `Date` is when you logged the entry and `Year` is the film’s release year. Entries without a valid viewing date count toward the overall total but do not add a viewing day.
 
 ## How ratings are calculated
 

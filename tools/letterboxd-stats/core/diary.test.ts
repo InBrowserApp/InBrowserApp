@@ -90,3 +90,29 @@ test("reports decoding errors and oversized files in the worker", async () => {
     vi.unstubAllGlobals()
   }
 })
+
+test("keeps a spreadsheet-formatted date out of the timeline without losing its rating", () => {
+  const source = [
+    "\uFEFFName,Watched Date,Rewatch,Rating,Year,Tags,Date,Letterboxd URI",
+    '"Film, ""Part 2""",03/04/21,Yes,4.5,1999,"home, family",2021-04-03,',
+    '"Film, ""Part 2""",2020-12-31,,3,1999,,2021-01-03,',
+  ].join("\r\n")
+  const diary = parse(source)
+  if (!(diary instanceof Map)) throw Error(diary)
+  expect([...diary.keys()]).toEqual(["all", "2020", "undated"])
+  expect(diary.get("all")).toMatchObject({
+    views: 2,
+    days: 1,
+    rewatches: 1,
+    rated: 2,
+    stars: 7.5,
+  })
+  expect(diary.get("undated")).toMatchObject({
+    views: 1,
+    days: 0,
+    rewatches: 1,
+    rated: 1,
+    stars: 4.5,
+  })
+  expect(diary.get("2020")?.months[11]).toBe(1)
+})
