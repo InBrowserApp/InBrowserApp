@@ -1,6 +1,5 @@
-/// <reference lib="es2023.intl" />
 import Decimal from "decimal.js"
-import { readCell } from "@workspace/localized-number/cells"
+import { parseDecimalText } from "@workspace/localized-number"
 
 const D = Decimal.clone({ precision: 120 })
 const G = new D("6.67430e-11")
@@ -30,32 +29,28 @@ export function calculate(
       return
     }
     const text = raw
-      .replace(/[０-９Ｅｅ＋－]/g, (c) => c.normalize("NFKC"))
+      .replace(/[０-９Ｅｅ＋－．，]/g, (c) => c.normalize("NFKC"))
       .replaceAll("−", "-")
-    const [base, exponent, ...rest] = text.split(/[Ee]/)
-    const mantissa = readCell(base!, lang)
     if (
       key === editing &&
-      (/^[+-]?[.,٫]?$/.test(text) ||
-        (mantissa &&
-          !rest.length &&
-          exponent !== undefined &&
-          /^[+-]?$/.test(exponent)))
+      (/^[+-]?[.,٫．，]?$/.test(text) ||
+        /^[+-]?[\p{Nd}.,٫]+[eE][+-]?$/u.test(text))
     )
       return
-    if (
-      !mantissa ||
-      rest.length ||
-      (exponent !== undefined && !/^[+-]?\d+$/.test(exponent))
-    ) {
+    const parsed = parseDecimalText(text, lang, {
+      allowGrouping: false,
+      allowOutOfRange: true,
+    })
+    if (parsed.kind !== "valid") {
       errors[key] = "invalid"
       return
     }
+    const exponent = parsed.value.split(/[eE]/)[1]
     if (exponent && Math.abs(Number(exponent)) > 100) {
       errors[key] = "limit"
       return
     }
-    const value = new D(mantissa + "e" + (exponent ?? "0"))
+    const value = new D(parsed.value)
     if (value.gt(0)) return value.times(units[key][selected[key]]!)
     if (key !== editing || !value.isZero()) errors[key] = "invalid"
     return undefined
