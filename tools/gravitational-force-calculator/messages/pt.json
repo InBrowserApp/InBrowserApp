@@ -1,0 +1,18 @@
+{
+  "first": "Massa do corpo 1",
+  "second": "Massa do corpo 2",
+  "distance": "Distância entre os centros de massa",
+  "unit": "Unidade de {field}",
+  "force": "Força gravitacional",
+  "a1": "Aceleração do corpo 1",
+  "a2": "Aceleração do corpo 2",
+  "hint": "Em notação científica, digite 5.972e24 para a massa da Terra em kg.",
+  "model": "As forças têm a mesma intensidade e sentidos opostos. A aceleração de cada corpo aponta para o outro.",
+  "invalid": "Insira um número positivo sem separadores de milhar.",
+  "limit": "Use no máximo 48 caracteres e um expoente entre −100 e 100.",
+  "example": "Carregar exemplo",
+  "clear": "Limpar tudo",
+  "copy": "Copiar resultados",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

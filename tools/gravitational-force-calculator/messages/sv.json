@@ -1,0 +1,18 @@
+{
+  "first": "Massa för kropp 1",
+  "second": "Massa för kropp 2",
+  "distance": "Avstånd mellan masscentrumen",
+  "unit": "Enhet för {field}",
+  "force": "Gravitationskraft",
+  "a1": "Acceleration för kropp 1",
+  "a2": "Acceleration för kropp 2",
+  "hint": "Skriv 5.972e24 för jordens massa i kg i grundpotensform.",
+  "model": "Krafterna är lika stora och motsatt riktade. Varje kropp accelererar mot den andra.",
+  "invalid": "Ange ett positivt tal utan tusentalsavgränsare.",
+  "limit": "Använd högst 48 tecken och en exponent från −100 till 100.",
+  "example": "Ladda exempel",
+  "clear": "Rensa allt",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

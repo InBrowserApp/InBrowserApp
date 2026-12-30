@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de força gravitacional",
+  "description": "Calcule a força gravitacional entre dois corpos e a aceleração de cada um. Informe a distância entre os centros de massa e use notação científica para massas grandes."
+}
