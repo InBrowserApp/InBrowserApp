@@ -65381,6 +65381,147 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "envelope-template-generator",
+    category: "pdf",
+    secondaryCategories: ["document"],
+    icon: "mail",
+    tags: [
+      "printable envelope template",
+      "envelope maker",
+      "cut and fold",
+      "greeting card",
+      "invitation",
+      "paper craft",
+      "C6",
+      "A2",
+      "A7",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد قوالب الأظرف للطباعة",
+        description:
+          "صمّم قالب ظرف لبطاقة أو دعوة. اختر C6 أو US A2 أو US A7 أو مقاسًا مخصّصًا ونزّل ملف PDF بالحجم الفعلي مع علامات القص والطي واللصق.",
+      },
+      de: {
+        name: "Briefumschlag-Vorlage erstellen",
+        description:
+          "Erstelle eine druckbare Briefumschlagvorlage in C6, US A2, US A7 oder eigener Größe mit Schnitt-, Falz- und Klebehilfen.",
+      },
+      en: {
+        name: "Envelope Template Generator",
+        description:
+          "Make a printable envelope template for a card or invitation. Choose C6, US A2, US A7 or a custom size and download a full-size PDF with cut, fold and glue guides.",
+      },
+      es: {
+        name: "Generador de plantillas de sobres",
+        description:
+          "Crea una plantilla imprimible para una tarjeta o invitación. Elige C6, US A2, US A7 o un tamaño personalizado y descarga un PDF a tamaño real con guías de corte, doblez y pegado.",
+      },
+      fr: {
+        name: "Générateur de patrons d’enveloppe",
+        description:
+          "Créez un patron imprimable pour une carte ou invitation. Choisissez C6, US A2, US A7 ou un format personnalisé et téléchargez un PDF à taille réelle avec guides de découpe, pliage et collage.",
+      },
+      he: {
+        name: "מחולל תבניות למעטפות",
+        description:
+          "צרו תבנית להדפסת מעטפה לכרטיס או להזמנה. בחרו C6, ‏US A2, ‏US A7 או גודל מותאם אישית והורידו PDF בגודל מלא עם סימוני גזירה, קיפול והדבקה.",
+      },
+      hi: {
+        name: "लिफाफा टेम्पलेट जनरेटर",
+        description:
+          "कार्ड या निमंत्रण के लिए प्रिंट करने योग्य लिफाफे का टेम्पलेट बनाएँ। C6, US A2, US A7 या अपना आकार चुनें और काटने, मोड़ने और चिपकाने के निशानों वाली PDF वास्तविक आकार में डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Pola Amplop",
+        description:
+          "Buat pola amplop siap cetak untuk kartu atau undangan. Pilih C6, US A2, US A7, atau ukuran khusus dan unduh PDF ukuran asli dengan panduan memotong, melipat, dan mengelem.",
+      },
+      it: {
+        name: "Generatore di modelli per buste",
+        description:
+          "Crea un modello stampabile per un biglietto o invito. Scegli C6, US A2, US A7 o un formato personalizzato e scarica un PDF a grandezza naturale con guide di taglio, piega e incollaggio.",
+      },
+      ja: {
+        name: "封筒テンプレート作成ツール",
+        description:
+          "カードや招待状用の印刷可能な封筒テンプレートを作成。C6、米国A2、米国A7または任意のサイズを選び、切り取り・折り・のり付けの目印付き実寸PDFをダウンロードできます。",
+      },
+      ko: {
+        name: "봉투 도안 생성기",
+        description:
+          "카드나 초대장에 맞는 인쇄용 봉투 도안을 만듭니다. C6, 미국 A2, 미국 A7 또는 사용자 지정 크기를 선택하고 자르기, 접기, 풀칠 안내가 있는 실제 크기 PDF를 다운로드하세요.",
+      },
+      ms: {
+        name: "Penjana Templat Sampul Surat",
+        description:
+          "Buat templat sampul surat untuk kad atau jemputan. Pilih C6, US A2, US A7 atau saiz tersuai dan muat turun PDF bersaiz sebenar dengan panduan menggunting, melipat dan menyapu gam.",
+      },
+      nl: {
+        name: "Envelopsjabloon maken",
+        description:
+          "Maak een afdrukbaar envelopsjabloon in C6, US A2, US A7 of eigen formaat met snij-, vouw- en lijmhulp.",
+      },
+      no: {
+        name: "Lag konvoluttmal",
+        description:
+          "Lag en utskrivbar konvoluttmal i C6, US A2, US A7 eller egen størrelse med klippe-, brette- og limeanvisninger.",
+      },
+      pl: {
+        name: "Generator szablonu koperty",
+        description:
+          "Utwórz szablon koperty do druku C6, US A2, US A7 lub własny z liniami cięcia, zgięcia i klejenia.",
+      },
+      pt: {
+        name: "Gerador de molde de envelope",
+        description:
+          "Crie um molde imprimível para cartão ou convite. Escolha C6, US A2, US A7 ou tamanho personalizado e baixe um PDF em tamanho real com guias de corte, dobra e colagem.",
+      },
+      ru: {
+        name: "Генератор шаблона конверта",
+        description:
+          "Создайте шаблон конверта для печати C6, US A2, US A7 или своего размера с линиями разреза, сгиба и склейки.",
+      },
+      sv: {
+        name: "Skapa kuvertmall",
+        description:
+          "Skapa en utskrivbar kuvertmall i C6, US A2, US A7 eller egen storlek med klipp-, vik- och limmarkeringar.",
+      },
+      th: {
+        name: "เครื่องมือสร้างแม่แบบซองจดหมาย",
+        description:
+          "สร้างแม่แบบซองจดหมายสำหรับการ์ดหรือบัตรเชิญ เลือก C6, US A2, US A7 หรือขนาดกำหนดเอง แล้วดาวน์โหลด PDF ขนาดจริงพร้อมแนวตัด พับ และทากาว",
+      },
+      tr: {
+        name: "Zarf Şablonu Oluşturucu",
+        description:
+          "Kart veya davetiye için yazdırılabilir zarf şablonu oluşturun. C6, US A2, US A7 veya özel boyut seçin ve kesme, katlama ve yapıştırma kılavuzlu gerçek boyutlu PDF indirin.",
+      },
+      vi: {
+        name: "Công cụ tạo mẫu phong bì",
+        description:
+          "Tạo mẫu phong bì có thể in cho thiệp hoặc giấy mời. Chọn C6, US A2, US A7 hoặc kích thước tùy chỉnh và tải PDF đúng kích thước có đường cắt, gấp và dán keo.",
+      },
+      "zh-CN": {
+        name: "信封模板生成器",
+        description:
+          "为卡片或邀请函制作可打印信封模板。选择 C6、美式 A2、美式 A7 或自定义尺寸，下载带裁剪、折叠和涂胶指引的全尺寸 PDF。",
+      },
+      "zh-TW": {
+        name: "信封模板產生器",
+        description:
+          "為卡片或邀請函製作可列印信封模板。選擇 C6、美式 A2、美式 A7 或自訂尺寸，下載附裁剪、摺疊及塗膠指引的全尺寸 PDF。",
+      },
+    },
+    relatedTools: [
+      "envelope-printer",
+      "pdf-tiler",
+      "paper-size-comparison",
+      "tuck-end-box-dieline-generator",
+    ],
+  },
+  {
     slug: "eoq-calculator",
     category: "finance",
     icon: "layers",
@@ -292720,6 +292861,147 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "mailing-label-printer",
       "printer-test-page-generator",
       "business-card-maker",
+    ],
+  },
+  "envelope-template-generator": {
+    slug: "envelope-template-generator",
+    category: "pdf",
+    secondaryCategories: ["document"],
+    icon: "mail",
+    tags: [
+      "printable envelope template",
+      "envelope maker",
+      "cut and fold",
+      "greeting card",
+      "invitation",
+      "paper craft",
+      "C6",
+      "A2",
+      "A7",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "مولّد قوالب الأظرف للطباعة",
+        description:
+          "صمّم قالب ظرف لبطاقة أو دعوة. اختر C6 أو US A2 أو US A7 أو مقاسًا مخصّصًا ونزّل ملف PDF بالحجم الفعلي مع علامات القص والطي واللصق.",
+      },
+      de: {
+        name: "Briefumschlag-Vorlage erstellen",
+        description:
+          "Erstelle eine druckbare Briefumschlagvorlage in C6, US A2, US A7 oder eigener Größe mit Schnitt-, Falz- und Klebehilfen.",
+      },
+      en: {
+        name: "Envelope Template Generator",
+        description:
+          "Make a printable envelope template for a card or invitation. Choose C6, US A2, US A7 or a custom size and download a full-size PDF with cut, fold and glue guides.",
+      },
+      es: {
+        name: "Generador de plantillas de sobres",
+        description:
+          "Crea una plantilla imprimible para una tarjeta o invitación. Elige C6, US A2, US A7 o un tamaño personalizado y descarga un PDF a tamaño real con guías de corte, doblez y pegado.",
+      },
+      fr: {
+        name: "Générateur de patrons d’enveloppe",
+        description:
+          "Créez un patron imprimable pour une carte ou invitation. Choisissez C6, US A2, US A7 ou un format personnalisé et téléchargez un PDF à taille réelle avec guides de découpe, pliage et collage.",
+      },
+      he: {
+        name: "מחולל תבניות למעטפות",
+        description:
+          "צרו תבנית להדפסת מעטפה לכרטיס או להזמנה. בחרו C6, ‏US A2, ‏US A7 או גודל מותאם אישית והורידו PDF בגודל מלא עם סימוני גזירה, קיפול והדבקה.",
+      },
+      hi: {
+        name: "लिफाफा टेम्पलेट जनरेटर",
+        description:
+          "कार्ड या निमंत्रण के लिए प्रिंट करने योग्य लिफाफे का टेम्पलेट बनाएँ। C6, US A2, US A7 या अपना आकार चुनें और काटने, मोड़ने और चिपकाने के निशानों वाली PDF वास्तविक आकार में डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Pola Amplop",
+        description:
+          "Buat pola amplop siap cetak untuk kartu atau undangan. Pilih C6, US A2, US A7, atau ukuran khusus dan unduh PDF ukuran asli dengan panduan memotong, melipat, dan mengelem.",
+      },
+      it: {
+        name: "Generatore di modelli per buste",
+        description:
+          "Crea un modello stampabile per un biglietto o invito. Scegli C6, US A2, US A7 o un formato personalizzato e scarica un PDF a grandezza naturale con guide di taglio, piega e incollaggio.",
+      },
+      ja: {
+        name: "封筒テンプレート作成ツール",
+        description:
+          "カードや招待状用の印刷可能な封筒テンプレートを作成。C6、米国A2、米国A7または任意のサイズを選び、切り取り・折り・のり付けの目印付き実寸PDFをダウンロードできます。",
+      },
+      ko: {
+        name: "봉투 도안 생성기",
+        description:
+          "카드나 초대장에 맞는 인쇄용 봉투 도안을 만듭니다. C6, 미국 A2, 미국 A7 또는 사용자 지정 크기를 선택하고 자르기, 접기, 풀칠 안내가 있는 실제 크기 PDF를 다운로드하세요.",
+      },
+      ms: {
+        name: "Penjana Templat Sampul Surat",
+        description:
+          "Buat templat sampul surat untuk kad atau jemputan. Pilih C6, US A2, US A7 atau saiz tersuai dan muat turun PDF bersaiz sebenar dengan panduan menggunting, melipat dan menyapu gam.",
+      },
+      nl: {
+        name: "Envelopsjabloon maken",
+        description:
+          "Maak een afdrukbaar envelopsjabloon in C6, US A2, US A7 of eigen formaat met snij-, vouw- en lijmhulp.",
+      },
+      no: {
+        name: "Lag konvoluttmal",
+        description:
+          "Lag en utskrivbar konvoluttmal i C6, US A2, US A7 eller egen størrelse med klippe-, brette- og limeanvisninger.",
+      },
+      pl: {
+        name: "Generator szablonu koperty",
+        description:
+          "Utwórz szablon koperty do druku C6, US A2, US A7 lub własny z liniami cięcia, zgięcia i klejenia.",
+      },
+      pt: {
+        name: "Gerador de molde de envelope",
+        description:
+          "Crie um molde imprimível para cartão ou convite. Escolha C6, US A2, US A7 ou tamanho personalizado e baixe um PDF em tamanho real com guias de corte, dobra e colagem.",
+      },
+      ru: {
+        name: "Генератор шаблона конверта",
+        description:
+          "Создайте шаблон конверта для печати C6, US A2, US A7 или своего размера с линиями разреза, сгиба и склейки.",
+      },
+      sv: {
+        name: "Skapa kuvertmall",
+        description:
+          "Skapa en utskrivbar kuvertmall i C6, US A2, US A7 eller egen storlek med klipp-, vik- och limmarkeringar.",
+      },
+      th: {
+        name: "เครื่องมือสร้างแม่แบบซองจดหมาย",
+        description:
+          "สร้างแม่แบบซองจดหมายสำหรับการ์ดหรือบัตรเชิญ เลือก C6, US A2, US A7 หรือขนาดกำหนดเอง แล้วดาวน์โหลด PDF ขนาดจริงพร้อมแนวตัด พับ และทากาว",
+      },
+      tr: {
+        name: "Zarf Şablonu Oluşturucu",
+        description:
+          "Kart veya davetiye için yazdırılabilir zarf şablonu oluşturun. C6, US A2, US A7 veya özel boyut seçin ve kesme, katlama ve yapıştırma kılavuzlu gerçek boyutlu PDF indirin.",
+      },
+      vi: {
+        name: "Công cụ tạo mẫu phong bì",
+        description:
+          "Tạo mẫu phong bì có thể in cho thiệp hoặc giấy mời. Chọn C6, US A2, US A7 hoặc kích thước tùy chỉnh và tải PDF đúng kích thước có đường cắt, gấp và dán keo.",
+      },
+      "zh-CN": {
+        name: "信封模板生成器",
+        description:
+          "为卡片或邀请函制作可打印信封模板。选择 C6、美式 A2、美式 A7 或自定义尺寸，下载带裁剪、折叠和涂胶指引的全尺寸 PDF。",
+      },
+      "zh-TW": {
+        name: "信封模板產生器",
+        description:
+          "為卡片或邀請函製作可列印信封模板。選擇 C6、美式 A2、美式 A7 或自訂尺寸，下載附裁剪、摺疊及塗膠指引的全尺寸 PDF。",
+      },
+    },
+    relatedTools: [
+      "envelope-printer",
+      "pdf-tiler",
+      "paper-size-comparison",
+      "tuck-end-box-dieline-generator",
     ],
   },
   "eoq-calculator": {

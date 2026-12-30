@@ -490,6 +490,7 @@
     "@tool/env-converter": "workspace:*",
     "@tool/env-diff": "workspace:*",
     "@tool/envelope-printer": "workspace:*",
+    "@tool/envelope-template-generator": "workspace:*",
     "@tool/eoq-calculator": "workspace:*",
     "@tool/epoxy-resin-calculator": "workspace:*",
     "@tool/epsg-coordinate-transformer": "workspace:*",

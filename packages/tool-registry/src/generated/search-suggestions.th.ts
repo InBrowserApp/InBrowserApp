@@ -2418,6 +2418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "envelope-printer",
   },
   {
+    category: "pdf",
+    name: "เครื่องมือสร้างแม่แบบซองจดหมาย",
+    slug: "envelope-template-generator",
+  },
+  {
     category: "finance",
     name: "เครื่องคำนวณปริมาณสั่งซื้อประหยัด (EOQ)",
     slug: "eoq-calculator",

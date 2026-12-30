@@ -2418,6 +2418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "envelope-printer",
   },
   {
+    category: "pdf",
+    name: "Generatore di modelli per buste",
+    slug: "envelope-template-generator",
+  },
+  {
     category: "finance",
     name: "Calcolatore lotto economico di acquisto (EOQ)",
     slug: "eoq-calculator",

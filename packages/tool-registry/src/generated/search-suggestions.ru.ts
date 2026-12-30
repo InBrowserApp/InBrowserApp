@@ -2418,6 +2418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "envelope-printer",
   },
   {
+    category: "pdf",
+    name: "Генератор шаблона конверта",
+    slug: "envelope-template-generator",
+  },
+  {
     category: "finance",
     name: "Калькулятор экономичного размера заказа (EOQ)",
     slug: "eoq-calculator",

@@ -2418,6 +2418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "envelope-printer",
   },
   {
+    category: "pdf",
+    name: "Briefumschlag-Vorlage erstellen",
+    slug: "envelope-template-generator",
+  },
+  {
     category: "finance",
     name: "Optimale Bestellmenge (EOQ) berechnen",
     slug: "eoq-calculator",

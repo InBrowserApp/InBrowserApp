@@ -44438,6 +44438,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "envelope-template-generator",
+    language: "ar",
+  },
+  {
+    slug: "envelope-template-generator",
+    language: "de",
+  },
+  {
+    slug: "envelope-template-generator",
+    language: "en",
+  },
+  {
+    slug: "envelope-template-generator",
+    language: "es",
+  },
+  {
+    slug: "envelope-template-generator",
+    language: "fr",
+  },
+  {
+    slug: "envelope-template-generator",
+    language: "he",
+  },
+  {
+    slug: "envelope-template-generator",
+    language: "hi",
+  },
+  {
+    slug: "envelope-template-generator",
+    language: "id",
+  },
+  {
+    slug: "envelope-template-generator",
+    language: "it",
+  },
+  {
+    slug: "envelope-template-generator",
+    language: "ja",
+  },
+  {
+    slug: "envelope-template-generator",
+    language: "ko",
+  },
+  {
+    slug: "envelope-template-generator",
+    language: "ms",
+  },
+  {
+    slug: "envelope-template-generator",
+    language: "nl",
+  },
+  {
+    slug: "envelope-template-generator",
+    language: "no",
+  },
+  {
+    slug: "envelope-template-generator",
+    language: "pl",
+  },
+  {
+    slug: "envelope-template-generator",
+    language: "pt",
+  },
+  {
+    slug: "envelope-template-generator",
+    language: "ru",
+  },
+  {
+    slug: "envelope-template-generator",
+    language: "sv",
+  },
+  {
+    slug: "envelope-template-generator",
+    language: "th",
+  },
+  {
+    slug: "envelope-template-generator",
+    language: "tr",
+  },
+  {
+    slug: "envelope-template-generator",
+    language: "vi",
+  },
+  {
+    slug: "envelope-template-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "envelope-template-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "eoq-calculator",
     language: "ar",
   },

@@ -2418,6 +2418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "envelope-printer",
   },
   {
+    category: "pdf",
+    name: "مولّد قوالب الأظرف للطباعة",
+    slug: "envelope-template-generator",
+  },
+  {
     category: "finance",
     name: "حاسبة كمية الطلب الاقتصادية (EOQ)",
     slug: "eoq-calculator",
