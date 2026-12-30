@@ -1,0 +1,14 @@
+{
+  "paper": "Paper size",
+  "letter": "US Letter",
+  "print": "Print or save as PDF",
+  "title": "Expense tracker",
+  "period": "Period or project",
+  "currency": "Currency",
+  "date": "Date",
+  "item": "Item or merchant",
+  "category": "Category",
+  "method": "Payment method",
+  "amount": "Amount",
+  "total": "Page total"
+}

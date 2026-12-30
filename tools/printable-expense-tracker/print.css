@@ -1,0 +1,115 @@
+.expense-tracker-print {
+  display: none;
+}
+.expense-tracker-info,
+.expense-tracker-info > div {
+  display: flex;
+  align-items: baseline;
+  gap: 1em;
+}
+.expense-tracker-sheet h2 {
+  font-weight: 600;
+  font-size: 1.5em;
+}
+.expense-tracker-info {
+  margin-block: 1em;
+}
+.expense-tracker-info > div {
+  flex: 1;
+  gap: 0.6em;
+}
+.expense-tracker-info > div:after {
+  content: "";
+  flex: 1;
+  border-bottom: 1px solid currentColor;
+}
+.expense-tracker-sheet table {
+  border-collapse: collapse;
+  width: 100%;
+  table-layout: fixed;
+  text-align: center;
+  line-height: 1.22;
+}
+.expense-tracker-sheet thead th:first-child {
+  width: 14%;
+}
+.expense-tracker-sheet thead th:nth-child(2) {
+  width: 31%;
+}
+.expense-tracker-sheet thead th:last-child {
+  width: 18%;
+}
+.expense-tracker-sheet :is(th, td) {
+  border: 1px solid var(--border);
+}
+.expense-tracker-sheet th {
+  padding: 0.35em;
+  background: var(--muted);
+  font-weight: 600;
+}
+.expense-tracker-sheet td {
+  height: 2.8em;
+}
+.expense-tracker-sheet tfoot th {
+  text-align: end;
+  padding-inline: 1em;
+}
+@media screen {
+  .expense-tracker-preview {
+    min-width: 0;
+    border-radius: 0.75rem;
+    border: 1px solid var(--border);
+    padding: clamp(12px, 2vw, 24px);
+    font-size: clamp(12px, 1.4vw, 15px);
+  }
+  .expense-tracker-scroll {
+    overflow-x: auto;
+  }
+  .expense-tracker-scroll table {
+    min-width: 640px;
+  }
+  @media (max-width: 540px) {
+    .expense-tracker-info {
+      display: grid;
+      gap: 0.5em;
+    }
+  }
+}
+@media print {
+  @page expense-tracker-a4 {
+    size: A4 portrait;
+    margin: 12mm;
+  }
+  @page expense-tracker-letter {
+    size: letter portrait;
+    margin: 12mm;
+  }
+  body:has(> .expense-tracker-print) {
+    display: block !important;
+    margin: 0 !important;
+    background: white !important;
+  }
+  body:has(> .expense-tracker-print) > :not(.expense-tracker-print) {
+    display: none !important;
+  }
+  .expense-tracker-print {
+    display: block;
+    page: expense-tracker-a4;
+    color: #111;
+    background: white;
+    --border: #777;
+    --muted: white;
+    font-size: 10pt;
+    padding: 3mm 1mm 0;
+    overflow-wrap: anywhere;
+  }
+  .expense-tracker-print[data-size="Letter"] {
+    page: expense-tracker-letter;
+  }
+  .expense-tracker-sheet td {
+    height: 10.6mm;
+  }
+  .expense-tracker-print[data-size="Letter"] td {
+    height: 9.8mm;
+  }
+}

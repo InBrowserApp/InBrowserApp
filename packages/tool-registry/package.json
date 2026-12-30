@@ -1181,6 +1181,7 @@
     "@tool/printable-blood-sugar-log": "workspace:*",
     "@tool/printable-checklist-maker": "workspace:*",
     "@tool/printable-circle-templates": "workspace:*",
+    "@tool/printable-expense-tracker": "workspace:*",
     "@tool/printable-flashcard-maker": "workspace:*",
     "@tool/printable-fraction-strips": "workspace:*",
     "@tool/printable-hundreds-chart": "workspace:*",
