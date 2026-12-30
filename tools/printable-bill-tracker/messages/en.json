@@ -1,0 +1,18 @@
+{
+  "paper": "Paper size",
+  "letter": "US Letter",
+  "print": "Print or save as PDF",
+  "title": "Yearly bill tracker",
+  "year": "Year",
+  "names": "Bills (optional)",
+  "hint": "One bill per line, up to 12. Leave blank to write by hand.",
+  "example": "Load example",
+  "clear": "Clear list",
+  "sample": "Rent\nElectricity\nInternet\nCar insurance",
+  "long": "Use up to 24 characters per bill name.",
+  "many": "Enter up to 12 bills per sheet.",
+  "bill": "Bill",
+  "day": "Due day",
+  "amount": "Amount",
+  "legend": "On paper, check each month once paid. Use a dash when no payment is due."
+}
