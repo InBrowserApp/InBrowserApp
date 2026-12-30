@@ -43,7 +43,7 @@ export default function BalloonPaymentCalculator({
               {empty ? <BookOpen /> : <Eraser />}
               {empty ? m.example : m.clear}
             </Button>
-          )}{" "}
+          )}
         </div>
         <Input
           id={id + k}
@@ -117,9 +117,14 @@ export default function BalloonPaymentCalculator({
       </fieldset>
       <section className={panel + " bg-muted/30"}>
         <h2 className="font-medium">{m.results}</h2>
-        <div className="grid min-w-0 gap-4" aria-live="polite">
+        <div className="grid min-w-0 gap-4">
           {outputs.map((k) => (
-            <div key={k} className="grid min-w-0 gap-1 border-t pt-3">
+            <div
+              key={k}
+              aria-live={k === "final" ? "polite" : undefined}
+              aria-atomic={k === "final"}
+              className="grid min-w-0 gap-1 border-t pt-3"
+            >
               <span className="text-sm text-muted-foreground">{m[k]}</span>
               <bdi
                 dir="ltr"

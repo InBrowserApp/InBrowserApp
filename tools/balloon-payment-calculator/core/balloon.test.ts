@@ -56,3 +56,19 @@ it("checks bounds without showing errors for incomplete fields", () => {
     {}
   )
 })
+
+it("reduces principal by at least one cent in the first month", () => {
+  expect(
+    calculate({ ...example, amount: "1", rate: "12", due: "2" }, "en").result
+  ).toEqual({
+    monthly: "0.02",
+    extra: "0.98",
+    final: "1.00",
+    interest: "0.02",
+    total: "1.02",
+  })
+  expect(
+    calculate({ ...example, rate: "30", months: "600", due: "480" }, "en")
+      .result
+  ).toMatchObject({ monthly: "2,500.01", extra: "48,433.05" })
+})

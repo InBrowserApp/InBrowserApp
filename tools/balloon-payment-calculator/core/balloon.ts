@@ -39,13 +39,14 @@ export function calculate(input: Inputs, lang: string) {
     months: Number(months),
     method: "fixedPayment",
   })
-  const last = payments[Number(due) - 1]
+  const priorPayments = Number(due) - 1
+  const last = payments[priorPayments]
   if (!last || last.balance.isZero())
     return { errors, result: null, rounding: true }
   const monthly = payments[0]!.payment
   // The balance is measured immediately after the maturity month's installment.
   const final = last.payment.plus(last.balance)
-  const total = monthly.times(Number(due) - 1).plus(final)
+  const total = monthly.times(priorPayments).plus(final)
   const money = moneyFormatter(lang)
   const format = (n: typeof monthly) => money(BigInt(n.times(100).toFixed(0)))
   return {
