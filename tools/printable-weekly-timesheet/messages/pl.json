@@ -1,0 +1,19 @@
+{
+  "start": "Data początkowa",
+  "blank": "Pozostaw daty puste",
+  "paper": "Format papieru",
+  "letter": "US Letter",
+  "print": "Drukuj lub zapisz jako PDF",
+  "invalid": "Wybierz datę początkową, od której można wyświetlić siedem kolejnych dni.",
+  "title": "Tygodniowa karta czasu pracy",
+  "name": "Imię i nazwisko",
+  "date": "Data",
+  "in": "Od",
+  "out": "Do",
+  "break": "Niepłatna przerwa (min)",
+  "hours": "Czas pracy",
+  "notes": "Uwagi",
+  "total": "Razem w tygodniu",
+  "employee": "Podpis pracownika",
+  "supervisor": "Podpis przełożonego"
+}

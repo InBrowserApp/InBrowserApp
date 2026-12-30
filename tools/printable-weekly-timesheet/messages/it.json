@@ -1,0 +1,19 @@
+{
+  "start": "Data di inizio",
+  "blank": "Lascia vuote le date",
+  "paper": "Formato carta",
+  "letter": "US Letter",
+  "print": "Stampa o salva in PDF",
+  "invalid": "Scegli una data di inizio che consenta di includere sette giorni consecutivi.",
+  "title": "Foglio presenze settimanale",
+  "name": "Nome",
+  "date": "Data",
+  "in": "Entrata",
+  "out": "Uscita",
+  "break": "Pausa non retribuita (min)",
+  "hours": "Ore lavorate",
+  "notes": "Note",
+  "total": "Totale settimanale",
+  "employee": "Firma del dipendente",
+  "supervisor": "Firma del responsabile"
+}

@@ -1,0 +1,19 @@
+{
+  "start": "Date de début",
+  "blank": "Laisser les dates en blanc",
+  "paper": "Format du papier",
+  "letter": "US Letter",
+  "print": "Imprimer ou enregistrer en PDF",
+  "invalid": "Choisissez une date de début qui permet d’inclure sept jours consécutifs.",
+  "title": "Feuille d’heures hebdomadaire",
+  "name": "Nom",
+  "date": "Date",
+  "in": "Arrivée",
+  "out": "Départ",
+  "break": "Pause non payée (min)",
+  "hours": "Heures travaillées",
+  "notes": "Notes",
+  "total": "Total de la semaine",
+  "employee": "Signature du salarié",
+  "supervisor": "Signature du responsable"
+}

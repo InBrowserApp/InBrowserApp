@@ -1,0 +1,19 @@
+{
+  "start": "Başlangıç tarihi",
+  "blank": "Tarihleri boş bırak",
+  "paper": "Kâğıt boyutu",
+  "letter": "US Letter",
+  "print": "Yazdır veya PDF olarak kaydet",
+  "invalid": "Art arda yedi günün gösterilebileceği bir başlangıç tarihi seçin.",
+  "title": "Haftalık puantaj cetveli",
+  "name": "Ad soyad",
+  "date": "Tarih",
+  "in": "Giriş",
+  "out": "Çıkış",
+  "break": "Ücretsiz mola (dk.)",
+  "hours": "Çalışma süresi",
+  "notes": "Notlar",
+  "total": "Haftalık toplam",
+  "employee": "Çalışanın imzası",
+  "supervisor": "Yöneticinin imzası"
+}

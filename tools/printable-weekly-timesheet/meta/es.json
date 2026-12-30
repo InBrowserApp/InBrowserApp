@@ -1,0 +1,4 @@
+{
+  "name": "Registro horario semanal para imprimir",
+  "description": "Imprime una hoja semanal con entrada, salida, pausas no pagadas, horas trabajadas, notas y firmas. Elige la fecha de inicio o guarda un PDF en blanco en A4 o carta."
+}

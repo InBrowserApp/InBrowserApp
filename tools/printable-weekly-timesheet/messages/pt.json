@@ -1,0 +1,19 @@
+{
+  "start": "Data inicial",
+  "blank": "Deixar as datas em branco",
+  "paper": "Tamanho do papel",
+  "letter": "Carta dos EUA",
+  "print": "Imprimir ou salvar em PDF",
+  "invalid": "Escolha uma data inicial que permita incluir sete dias consecutivos.",
+  "title": "Folha de ponto semanal",
+  "name": "Nome",
+  "date": "Data",
+  "in": "Entrada",
+  "out": "Saída",
+  "break": "Pausa não paga (min)",
+  "hours": "Horas trabalhadas",
+  "notes": "Notas",
+  "total": "Total da semana",
+  "employee": "Assinatura do funcionário",
+  "supervisor": "Assinatura do supervisor"
+}

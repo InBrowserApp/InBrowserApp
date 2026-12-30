@@ -1,0 +1,19 @@
+{
+  "start": "Startdatum",
+  "blank": "Datumsfelder leer lassen",
+  "paper": "Papierformat",
+  "letter": "US Letter",
+  "print": "Drucken oder als PDF speichern",
+  "invalid": "Wähle ein Startdatum, ab dem sieben aufeinanderfolgende Tage möglich sind.",
+  "title": "Wochenstundenzettel",
+  "name": "Name",
+  "date": "Datum",
+  "in": "Beginn",
+  "out": "Ende",
+  "break": "Unbezahlte Pause (Min.)",
+  "hours": "Arbeitszeit",
+  "notes": "Notizen",
+  "total": "Wochensumme",
+  "employee": "Unterschrift Mitarbeiter/in",
+  "supervisor": "Unterschrift Führungskraft"
+}
