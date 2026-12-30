@@ -58521,6 +58521,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "duplicate-bookmark-remover",
+    category: "web",
+    icon: "bookmark",
+    tags: [
+      "duplicate bookmark remover",
+      "bookmark duplicates",
+      "deduplicate bookmarks",
+      "remove duplicate favorites",
+      "clean up bookmarks",
+      "Chrome bookmarks",
+      "Firefox bookmarks",
+      "Edge favorites",
+      "Netscape bookmarks HTML",
+    ],
+    locales: {
+      ar: {
+        name: "إزالة الإشارات المرجعية المكررة",
+        description:
+          "اعثر على عناوين URL المكررة في ملف HTML للإشارات المرجعية المصدّرة من Chrome أو Edge أو Firefox. قارن النسخ حسب المجلد ونزّل ملف HTML جاهزًا للاستيراد بعد إزالة التكرار.",
+      },
+      de: {
+        name: "Doppelte Lesezeichen entfernen",
+        description:
+          "Finde doppelte URLs in einem HTML-Export aus Chrome, Edge oder Firefox. Vergleiche Lesezeichen nach Ordnern und lade die bereinigte HTML-Datei zum Importieren herunter.",
+      },
+      en: {
+        name: "Duplicate Bookmark Remover",
+        description:
+          "Find repeated URLs in a bookmarks HTML export from Chrome, Edge or Firefox. Compare copies by folder and download a cleaned HTML file for import.",
+      },
+      es: {
+        name: "Eliminar marcadores duplicados",
+        description:
+          "Encuentra URL repetidas en un archivo HTML de marcadores de Chrome, Edge o Firefox. Compara copias por carpeta y descarga un HTML limpio para importar.",
+      },
+      fr: {
+        name: "Supprimer les marque-pages en double",
+        description:
+          "Trouvez les URL répétées dans un export HTML de marque-pages Chrome, Edge ou Firefox. Comparez les copies par dossier et téléchargez un HTML nettoyé à importer.",
+      },
+      he: {
+        name: "הסרת סימניות כפולות",
+        description:
+          "מצאו כתובות URL כפולות בקובץ סימניות HTML שיוצא מ־Chrome, מ־Edge או מ־Firefox. השוו עותקים לפי תיקייה והורידו קובץ HTML לייבוא לאחר הסרת הכפילויות.",
+      },
+      hi: {
+        name: "डुप्लिकेट बुकमार्क हटाएँ",
+        description:
+          "Chrome, Edge या Firefox से एक्सपोर्ट की गई बुकमार्क HTML फ़ाइल में दोहराए गए URL खोजें। फ़ोल्डर के हिसाब से कॉपियों की तुलना करें और डुप्लिकेट हटाकर नई HTML फ़ाइल इंपोर्ट के लिए डाउनलोड करें।",
+      },
+      id: {
+        name: "Penghapus Bookmark Duplikat",
+        description:
+          "Temukan URL ganda dalam file HTML bookmark yang diekspor dari Chrome, Edge, atau Firefox. Bandingkan salinan berdasarkan folder dan unduh HTML hasil pembersihan untuk diimpor.",
+      },
+      it: {
+        name: "Rimuovere segnalibri duplicati",
+        description:
+          "Trova URL ripetuti in un’esportazione HTML di segnalibri Chrome, Edge o Firefox. Confronta le copie per cartella e scarica un HTML pulito da importare.",
+      },
+      ja: {
+        name: "重複ブックマーク削除ツール",
+        description:
+          "Chrome、Edge、FirefoxのブックマークHTMLにある重複URLを検索。フォルダーごとに比較し、インポート用の整理済みHTMLをダウンロードできます。",
+      },
+      ko: {
+        name: "중복 북마크 제거기",
+        description:
+          "Chrome, Edge 또는 Firefox 북마크 HTML에서 중복 URL을 찾습니다. 폴더별로 비교하고 가져올 수 있는 정리된 HTML을 다운로드하세요.",
+      },
+      ms: {
+        name: "Pembuang Penanda Halaman Pendua",
+        description:
+          "Cari URL berulang dalam fail HTML penanda halaman yang dieksport daripada Chrome, Edge atau Firefox. Bandingkan salinan mengikut folder dan muat turun fail HTML yang telah dibersihkan untuk diimport.",
+      },
+      nl: {
+        name: "Dubbele bladwijzers verwijderen",
+        description:
+          "Vind dubbele URL’s in een HTML-export van Chrome, Edge of Firefox. Vergelijk bladwijzers per map en download het opgeschoonde HTML-bestand om te importeren.",
+      },
+      no: {
+        name: "Fjern dupliserte bokmerker",
+        description:
+          "Finn gjentatte nettadresser i en HTML-eksport fra Chrome, Edge eller Firefox. Sammenlign bokmerker mappe for mappe og last ned en ryddet HTML-fil for import.",
+      },
+      pl: {
+        name: "Usuwanie duplikatów zakładek",
+        description:
+          "Znajdź powtarzające się adresy URL w pliku HTML z Chrome, Edge lub Firefoksa. Porównaj zakładki w folderach i pobierz oczyszczony plik HTML do importu.",
+      },
+      pt: {
+        name: "Remover favoritos duplicados",
+        description:
+          "Encontre URLs repetidas em uma exportação HTML de favoritos do Chrome, Edge ou Firefox. Compare cópias por pasta e baixe um HTML limpo para importar.",
+      },
+      ru: {
+        name: "Удаление дубликатов закладок",
+        description:
+          "Найдите повторяющиеся URL в HTML-файле закладок из Chrome, Edge или Firefox. Сравните закладки по папкам и скачайте очищенный HTML-файл для импорта.",
+      },
+      sv: {
+        name: "Ta bort dubbletter av bokmärken",
+        description:
+          "Hitta upprepade webbadresser i en HTML-export från Chrome, Edge eller Firefox. Jämför bokmärken per mapp och ladda ner en rensad HTML-fil för import.",
+      },
+      th: {
+        name: "เครื่องมือลบที่คั่นหน้าซ้ำ",
+        description:
+          "ค้นหา URL ซ้ำในไฟล์ HTML ที่ส่งออกจาก Chrome, Edge หรือ Firefox เปรียบเทียบตามโฟลเดอร์และดาวน์โหลด HTML ที่ล้างแล้วเพื่อนำเข้า",
+      },
+      tr: {
+        name: "Yinelenen Yer İmlerini Kaldır",
+        description:
+          "Chrome, Edge veya Firefox yer imleri HTML dışa aktarımındaki yinelenen URL’leri bulun. Kopyaları klasöre göre karşılaştırın ve içe aktarmak için temizlenmiş HTML indirin.",
+      },
+      vi: {
+        name: "Công cụ xóa dấu trang trùng",
+        description:
+          "Tìm URL lặp lại trong bản xuất HTML dấu trang của Chrome, Edge hoặc Firefox. So sánh theo thư mục và tải HTML đã làm sạch để nhập.",
+      },
+      "zh-CN": {
+        name: "重复书签清理工具",
+        description:
+          "查找 Chrome、Edge 或 Firefox 书签 HTML 导出文件中的重复网址。按文件夹比较副本，并下载可导入的清理后 HTML。",
+      },
+      "zh-TW": {
+        name: "重複書籤清理工具",
+        description:
+          "尋找 Chrome、Edge 或 Firefox 書籤 HTML 匯出檔中的重複網址。依資料夾比較副本，並下載可匯入的清理後 HTML。",
+      },
+    },
+  },
+  {
     slug: "duplicate-file-finder",
     category: "developer",
     icon: "layers",

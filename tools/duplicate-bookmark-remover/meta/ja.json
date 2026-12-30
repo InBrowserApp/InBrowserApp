@@ -1,0 +1,4 @@
+{
+  "name": "重複ブックマーク削除ツール",
+  "description": "Chrome、Edge、FirefoxのブックマークHTMLにある重複URLを検索。フォルダーごとに比較し、インポート用の整理済みHTMLをダウンロードできます。"
+}

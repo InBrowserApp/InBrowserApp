@@ -1,0 +1,4 @@
+{
+  "name": "重複書籤清理工具",
+  "description": "尋找 Chrome、Edge 或 Firefox 書籤 HTML 匯出檔中的重複網址。依資料夾比較副本，並下載可匯入的清理後 HTML。"
+}

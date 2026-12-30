@@ -2238,6 +2238,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "duotone-image-generator",
   },
   {
+    category: "web",
+    name: "Rimuovere segnalibri duplicati",
+    slug: "duplicate-bookmark-remover",
+  },
+  {
     category: "developer",
     name: "Trova file duplicati",
     slug: "duplicate-file-finder",

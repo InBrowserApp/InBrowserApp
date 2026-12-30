@@ -2238,6 +2238,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "duotone-image-generator",
   },
   {
+    category: "web",
+    name: "Penghapus Bookmark Duplikat",
+    slug: "duplicate-bookmark-remover",
+  },
+  {
     category: "developer",
     name: "Pencari Berkas Duplikat",
     slug: "duplicate-file-finder",

@@ -1,0 +1,4 @@
+{
+  "name": "Remover favoritos duplicados",
+  "description": "Encontre URLs repetidas em uma exportação HTML de favoritos do Chrome, Edge ou Firefox. Compare cópias por pasta e baixe um HTML limpo para importar."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Supprimer les marque-pages en double",
+  "description": "Trouvez les URL répétées dans un export HTML de marque-pages Chrome, Edge ou Firefox. Comparez les copies par dossier et téléchargez un HTML nettoyé à importer."
+}
