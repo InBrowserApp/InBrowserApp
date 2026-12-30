@@ -4278,6 +4278,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "linear-system-solver",
   },
   {
+    category: "science",
+    name: "Lineaire thermische uitzetting berekenen",
+    slug: "linear-thermal-expansion-calculator",
+  },
+  {
     category: "pdf",
     name: "Lijntjespapier maken",
     slug: "lined-paper-generator",

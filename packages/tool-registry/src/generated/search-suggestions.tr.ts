@@ -4278,6 +4278,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "linear-system-solver",
   },
   {
+    category: "science",
+    name: "Doğrusal Isıl Genleşme Hesaplayıcı",
+    slug: "linear-thermal-expansion-calculator",
+  },
+  {
     category: "pdf",
     name: "Çizgili Kâğıt Oluşturucu",
     slug: "lined-paper-generator",

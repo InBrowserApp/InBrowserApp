@@ -4278,6 +4278,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "linear-system-solver",
   },
   {
+    category: "science",
+    name: "रैखिक तापीय प्रसार कैलकुलेटर",
+    slug: "linear-thermal-expansion-calculator",
+  },
+  {
     category: "pdf",
     name: "लाइनदार पेपर जनरेटर",
     slug: "lined-paper-generator",
