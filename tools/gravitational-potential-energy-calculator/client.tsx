@@ -30,20 +30,29 @@ export default function GravitationalPotentialEnergyCalculator({
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const number = new Intl.NumberFormat(lang, {
-    maximumFractionDigits: 5,
+    maximumFractionDigits: 10,
     useGrouping: false,
   })
-  const standard = number.format(9.80665)
-  const blank = { mass: "", height: "", energy: "", gravity: standard }
+  const blank: Record<Target, string> & { gravity?: string } = {
+    mass: "",
+    height: "",
+    energy: "",
+  }
   const [target, setTarget] = useState<Target>("energy")
-  const [input, setInput] = useState(blank)
+  const [draft, setDraft] = useState(blank)
   const [chosen, setChosen] = useState(defaults)
   const [output, setOutput] = useState(defaults)
   const [editing, setEditing] = useState<Field>()
   const selected = { ...chosen, [target]: output[target] }
+  const input = {
+    ...draft,
+    gravity:
+      draft.gravity ??
+      number.format(chosen.gravity === "m/s²" ? 9.80665 : 9.80665 / 0.3048),
+  }
   const known: Field[] = [...fields.filter((k) => k !== target), "gravity"]
   const empty =
-    fields.every((k) => !input[k].trim()) && input.gravity === standard
+    fields.every((k) => !input[k].trim()) && draft.gravity === undefined
   const {
     result: value,
     errors,
@@ -55,11 +64,21 @@ export default function GravitationalPotentialEnergyCalculator({
     maximumSignificantDigits: 10,
     notation: rounded.e < -5 || rounded.e >= 12 ? "scientific" : "standard",
   })
+  function line(k: Field, amount: string) {
+    const measurement = amount + " " + selected[k]
+    return (
+      m[k] +
+      " · " +
+      (lang === "ar" || lang === "he"
+        ? "\u2066" + measurement + "\u2069"
+        : measurement)
+    )
+  }
   const copy = result
     ? [
-        ...known.map((k) => m[k] + " · " + input[k].trim() + " " + selected[k]),
+        ...known.map((k) => line(k, input[k].trim())),
         formula[target],
-        m[target] + " · " + result + " " + selected[target],
+        line(target, result),
       ].join("\n")
     : ""
   function picker(k: Field) {
@@ -92,13 +111,12 @@ export default function GravitationalPotentialEnergyCalculator({
               variant="ghost"
               className="h-auto min-h-10 max-w-full whitespace-normal"
               onClick={() => {
-                setInput(
+                setDraft(
                   empty
                     ? {
                         mass: "2",
                         height: "5",
                         energy: number.format(98.0665),
-                        gravity: standard,
                       }
                     : blank
                 )
@@ -112,7 +130,7 @@ export default function GravitationalPotentialEnergyCalculator({
             </Button>
           </div>
           <select
-            className={select}
+            className={select + " max-[400px]:text-sm"}
             id={id}
             value={target}
             onChange={(e) => setTarget(e.target.value as Target)}
@@ -142,8 +160,8 @@ export default function GravitationalPotentialEnergyCalculator({
                   onFocus={() => setEditing(k)}
                   onBlur={() => setEditing(undefined)}
                   onChange={(e) =>
-                    setInput({
-                      ...input,
+                    setDraft({
+                      ...draft,
                       [k]: e.target.value.replace(/\p{Bidi_Control}/gu, ""),
                     })
                   }
