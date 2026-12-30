@@ -1,0 +1,20 @@
+{
+  "title": "Jadwal mingguan tugas rumah tangga",
+  "week": "Minggu mulai",
+  "first": "Hari pertama dalam seminggu",
+  "paper": "Ukuran kertas",
+  "letter": "US Letter",
+  "print": "Cetak atau simpan PDF",
+  "example": "Muat contoh",
+  "clear": "Kosongkan jadwal",
+  "chore": "Tugas",
+  "who": "Penanggung jawab",
+  "row": "Baris {n}",
+  "hint": "Pilih hari untuk setiap tugas. Centang kotak pada lembar cetak setelah tugas selesai. Tanda hubung berarti tugas tidak perlu dilakukan hari itu.",
+  "daily": "Cuci piring",
+  "twice": "Buang sampah",
+  "weekly": "Sedot debu",
+  "personA": "Rani",
+  "personB": "Budi",
+  "limits": "Gunakan maksimal 24 karakter per tugas dan 12 karakter per nama."
+}

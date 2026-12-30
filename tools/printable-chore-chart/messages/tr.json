@@ -1,0 +1,20 @@
+{
+  "title": "Haftalık ev işi çizelgesi",
+  "week": "Hafta başlangıcı",
+  "first": "Haftanın ilk günü",
+  "paper": "Kağıt boyutu",
+  "letter": "ABD Letter",
+  "print": "Yazdır veya PDF olarak kaydet",
+  "example": "Örneği yükle",
+  "clear": "Çizelgeyi temizle",
+  "chore": "Ev işi",
+  "who": "Sorumlu",
+  "row": "Satır {n}",
+  "hint": "Her işin yapılacağı günleri seçin. Kutu kağıtta işaretlenir. Çizgi boş günü gösterir.",
+  "daily": "Bulaşık yıka",
+  "twice": "Çöpü çıkar",
+  "weekly": "Süpürge yap",
+  "personA": "Alex",
+  "personB": "Sam",
+  "limits": "Her iş için en fazla 24, isim için 12 karakter kullanın."
+}

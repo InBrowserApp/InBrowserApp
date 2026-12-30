@@ -1,0 +1,20 @@
+{
+  "title": "每週家務表",
+  "week": "週起始日期",
+  "first": "每週第一天",
+  "paper": "紙張大小",
+  "letter": "美式 Letter",
+  "print": "列印或儲存為 PDF",
+  "example": "載入範例",
+  "clear": "清除表格",
+  "chore": "家務",
+  "who": "負責人",
+  "row": "第 {n} 列",
+  "hint": "選擇每項家務需要完成的日期。方框供在紙上勾選，橫線表示當天休息。",
+  "daily": "洗碗",
+  "twice": "倒垃圾",
+  "weekly": "吸塵",
+  "personA": "Alex",
+  "personB": "Sam",
+  "limits": "每項家務最多 24 個字元，每人姓名最多 12 個字元。"
+}

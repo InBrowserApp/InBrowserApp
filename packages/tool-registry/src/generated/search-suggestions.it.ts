@@ -5933,6 +5933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-checklist-maker",
   },
   {
+    category: "document",
+    name: "Tabella delle faccende da stampare",
+    slug: "printable-chore-chart",
+  },
+  {
     category: "pdf",
     name: "Sagome di cerchi da stampare",
     slug: "printable-circle-templates",

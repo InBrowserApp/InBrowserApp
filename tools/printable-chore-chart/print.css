@@ -1,0 +1,96 @@
+.chore-grid {
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  column-gap: 0.5rem;
+}
+@media (min-width: 768px) {
+  .chore-grid {
+    grid-template-columns: minmax(0, 4fr) minmax(0, 2.5fr) repeat(
+        7,
+        minmax(0, 1fr)
+      );
+  }
+}
+.chore-print {
+  display: none;
+}
+@media print {
+  @page chore-a4 {
+    size: A4 landscape;
+    margin: 12mm;
+  }
+  @page chore-letter {
+    size: letter landscape;
+    margin: 12mm;
+  }
+  body:has(> .chore-print) {
+    display: block !important;
+    margin: 0 !important;
+    background: white !important;
+  }
+  body:has(> .chore-print) > :not(.chore-print) {
+    display: none !important;
+  }
+  .chore-print {
+    display: block;
+    page: chore-a4;
+    color: #111;
+    background: white;
+    overflow-wrap: anywhere;
+    font-size: 10pt;
+    line-height: 1.25;
+    padding: 1mm;
+  }
+  .chore-print[data-size="Letter"] {
+    page: chore-letter;
+  }
+  .chore-print header {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 4mm;
+    margin-bottom: 5mm;
+  }
+  .chore-print h1 {
+    font-size: 18pt;
+    font-weight: 600;
+  }
+  .chore-print header span::after {
+    content: "";
+    display: inline-block;
+    width: 45mm;
+    margin-inline-start: 2mm;
+    border-bottom: 1px solid;
+  }
+  .chore-print table {
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+    text-align: center;
+  }
+  .chore-print :is(th, td) {
+    padding: 1.5mm;
+    border: 1px solid #777;
+  }
+  .chore-print th:first-child {
+    width: 32%;
+  }
+  .chore-print thead th:nth-child(2) {
+    width: 16%;
+  }
+  .chore-print tbody th,
+  .chore-print tbody td:nth-child(2) {
+    text-align: start;
+    font-weight: 400;
+  }
+  .chore-print tbody td {
+    height: 14.5mm;
+  }
+  .chore-print td span {
+    display: block;
+    width: 5mm;
+    height: 5mm;
+    margin: auto;
+    border: 1px solid;
+    border-radius: 0.6mm;
+  }
+}

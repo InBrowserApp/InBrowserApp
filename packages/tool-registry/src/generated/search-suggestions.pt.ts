@@ -5933,6 +5933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-checklist-maker",
   },
   {
+    category: "document",
+    name: "Quadro de tarefas domésticas para imprimir",
+    slug: "printable-chore-chart",
+  },
+  {
     category: "pdf",
     name: "Moldes de círculos para imprimir",
     slug: "printable-circle-templates",

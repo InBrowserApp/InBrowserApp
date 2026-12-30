@@ -1,0 +1,20 @@
+{
+  "title": "Quadro semanal de tarefas",
+  "week": "Semana de",
+  "first": "Primeiro dia da semana",
+  "paper": "Tamanho do papel",
+  "letter": "Carta EUA",
+  "print": "Imprimir ou salvar como PDF",
+  "example": "Carregar exemplo",
+  "clear": "Limpar quadro",
+  "chore": "Tarefa",
+  "who": "Responsável",
+  "row": "Linha {n}",
+  "hint": "Selecione os dias de cada tarefa. A caixa é marcada no papel. Um traço indica dia de folga.",
+  "daily": "Lavar a louça",
+  "twice": "Tirar o lixo",
+  "weekly": "Aspirar",
+  "personA": "Alex",
+  "personB": "Sam",
+  "limits": "Use até 24 caracteres por tarefa e 12 por nome."
+}

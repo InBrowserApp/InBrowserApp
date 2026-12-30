@@ -5933,6 +5933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-checklist-maker",
   },
   {
+    category: "document",
+    name: "Tableau des tâches ménagères à imprimer",
+    slug: "printable-chore-chart",
+  },
+  {
     category: "pdf",
     name: "Gabarits de cercles à imprimer",
     slug: "printable-circle-templates",

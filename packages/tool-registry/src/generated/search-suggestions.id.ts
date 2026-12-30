@@ -5933,6 +5933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-checklist-maker",
   },
   {
+    category: "document",
+    name: "Jadwal Pekerjaan Rumah Tangga Siap Cetak",
+    slug: "printable-chore-chart",
+  },
+  {
     category: "pdf",
     name: "Templat Lingkaran Siap Cetak",
     slug: "printable-circle-templates",

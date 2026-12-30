@@ -1193,6 +1193,7 @@
     "@tool/printable-blood-pressure-log": "workspace:*",
     "@tool/printable-blood-sugar-log": "workspace:*",
     "@tool/printable-checklist-maker": "workspace:*",
+    "@tool/printable-chore-chart": "workspace:*",
     "@tool/printable-circle-templates": "workspace:*",
     "@tool/printable-expense-tracker": "workspace:*",
     "@tool/printable-flashcard-maker": "workspace:*",

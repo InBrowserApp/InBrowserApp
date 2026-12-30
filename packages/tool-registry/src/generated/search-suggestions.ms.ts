@@ -5933,6 +5933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-checklist-maker",
   },
   {
+    category: "document",
+    name: "Jadual Kerja Rumah untuk Dicetak",
+    slug: "printable-chore-chart",
+  },
+  {
     category: "pdf",
     name: "Templat Bulatan Boleh Cetak",
     slug: "printable-circle-templates",

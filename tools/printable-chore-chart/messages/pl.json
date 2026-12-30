@@ -1,0 +1,20 @@
+{
+  "title": "Tygodniowy plan obowiązków domowych",
+  "week": "Tydzień od",
+  "first": "Pierwszy dzień tygodnia",
+  "paper": "Format papieru",
+  "letter": "US Letter",
+  "print": "Drukuj lub zapisz jako PDF",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść plan",
+  "chore": "Zadanie",
+  "who": "Kto",
+  "row": "Wiersz {n}",
+  "hint": "Wybierz dni wykonywania każdego zadania. W kratkach na wydruku zaznaczaj wykonane zadania. Kreska oznacza, że tego dnia zadanie nie jest zaplanowane.",
+  "daily": "Zmywanie naczyń",
+  "twice": "Wynoszenie śmieci",
+  "weekly": "Odkurzanie",
+  "personA": "Ola",
+  "personB": "Jan",
+  "limits": "Użyj maksymalnie 24 znaków na zadanie i 12 na imię."
+}

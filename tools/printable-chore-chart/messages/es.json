@@ -1,0 +1,20 @@
+{
+  "title": "Tabla semanal de tareas",
+  "week": "Semana del",
+  "first": "Primer día de la semana",
+  "paper": "Tamaño de papel",
+  "letter": "Carta EE. UU.",
+  "print": "Imprimir o guardar en PDF",
+  "example": "Cargar ejemplo",
+  "clear": "Borrar tabla",
+  "chore": "Tarea",
+  "who": "Asignada a",
+  "row": "Fila {n}",
+  "hint": "Selecciona los días en que debe hacerse cada tarea. La casilla se marca en papel. Un guion indica día libre.",
+  "daily": "Lavar platos",
+  "twice": "Sacar la basura",
+  "weekly": "Pasar la aspiradora",
+  "personA": "Álex",
+  "personB": "Sam",
+  "limits": "Usa hasta 24 caracteres por tarea y 12 por nombre."
+}
