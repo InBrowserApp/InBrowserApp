@@ -1,31 +1,36 @@
 import { indexMbox } from "@workspace/email/mbox"
-import { writeCsv } from "@workspace/record-csv"
+import {
+  csvPreview,
+  guardCsvDelimiters,
+  previewCell,
+} from "@workspace/record-csv/preview"
 
 export type Reply =
   | { kind: "ready"; count: number; preview: string[][]; csv: Blob }
   | { kind: "invalid" | "failed" }
 
-function guard(value: string) {
-  // Some spreadsheet apps also split fields on semicolons or tabs.
-  return value.replace(
-    /(^|[;\t\r\n])(?=[\p{Default_Ignorable_Code_Point}\p{Zs}]*[=+@\-＝＋＠－])/gu,
-    "$1'"
-  )
-}
-
 self.onmessage = async ({ data }: MessageEvent<File>) => {
   let reply: Reply
   try {
     const entries = await indexMbox(data, { threadHeaders: true })
-    const rows = entries.map(({ date, from, to, subject, messageId }) =>
-      [date, from, to, subject, messageId ?? ""].map(guard)
-    )
-    const text = writeCsv(["Date", "From", "To", "Subject", "Message-ID"], rows)
+    const parts: BlobPart[] = ["\uFEFFDate,From,To,Subject,Message-ID\r\n"]
+    let preview: string[][] = []
+    // Encode in batches to avoid a single string as large as the full export.
+    for (let i = 0; i < entries.length; i += 1000) {
+      const rows = entries
+        .slice(i, i + 1000)
+        .map(({ date, from, to, subject, messageId }) =>
+          [date, from, to, subject, messageId ?? ""].map(guardCsvDelimiters)
+        )
+      const batch = csvPreview(rows)
+      if (i === 0) preview = batch.preview.map((row) => row.map(previewCell))
+      parts.push(new Blob([batch.csv, "\r\n"]))
+    }
     reply = {
       kind: "ready",
-      count: rows.length,
-      preview: rows.slice(0, 10),
-      csv: new Blob(["\uFEFF", text], { type: "text/csv;charset=utf-8" }),
+      count: entries.length,
+      preview,
+      csv: new Blob(parts, { type: "text/csv;charset=utf-8" }),
     }
   } catch (error) {
     reply = {

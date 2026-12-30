@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react"
+import { useRef, useState } from "react"
 import { FileDropPicker } from "@workspace/ui/components/tool/file-drop-picker"
 import {
   ToolPanelCard,
@@ -8,6 +8,7 @@ import { Alert, AlertDescription } from "@workspace/ui/components/ui/alert"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Spinner } from "@workspace/ui/components/ui/spinner"
 import { Download, Mails } from "@workspace/ui/icons"
+import { useWorkerTask } from "@workspace/ui/lib/use-worker-task"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { sampleMailbox } from "./sample"
 import type messages from "./messages/en.json"
@@ -25,54 +26,59 @@ export default function Client({
   const [job, setJob] = useState<Job | null>(null)
   const labels = [m.date, m.from, m.to, m.subject, m.messageId]
   const busy = job?.kind === "indexing"
-  const busyFile = busy ? job.file : undefined
-  const busyLabel = busy ? m.indexing : ""
+  const picker = useRef<HTMLButtonElement>(null)
+  const { run, cancel } = useWorkerTask<File, Reply>(
+    () =>
+      new Worker(new URL("./worker.ts", import.meta.url), { type: "module" })
+  )
   const messageCount =
     job?.kind === "ready"
       ? `${m.messageCount} (${new Intl.NumberFormat(lang).format(job.count)})`
       : ""
   function choose(file: File) {
     setJob({ file, kind: "indexing" })
+    run(
+      file,
+      (reply) => setJob({ file, ...reply }),
+      () => setJob({ file, kind: "failed" })
+    )
   }
-
-  useEffect(() => {
-    if (!busyFile) return
-    const file = busyFile
-    const worker = new Worker(new URL("./worker.ts", import.meta.url), {
-      type: "module",
-    })
-    function update(reply: Reply) {
-      setJob((current) =>
-        current?.file === file ? { file, ...reply } : current
-      )
-    }
-    worker.onmessage = ({ data }: MessageEvent<Reply>) => update(data)
-    worker.onerror = () => update({ kind: "failed" })
-    worker.postMessage(file)
-    return () => worker.terminate()
-  }, [busyFile])
 
   return (
     <div className="grid min-w-0 gap-3 [overflow-wrap:anywhere]">
       <p role="status" className="sr-only">
-        {messageCount ? `${messageCount}` : busyLabel}
+        {busy ? m.indexing : messageCount}
       </p>
       <FileDropPicker
         name={job?.file.name ?? ""}
+        buttonRef={picker}
         accept=""
         formats=".mbox"
         icon={Mails}
         labels={m}
-        example={{ label: m.sample, onClick: () => choose(sampleMailbox()) }}
+        example={{
+          label: m.sample,
+          onClick: () => {
+            picker.current?.focus()
+            choose(sampleMailbox())
+          },
+        }}
         onFile={choose}
       />
       {busy ? (
         <div className="flex items-center justify-between gap-3">
           <p aria-hidden="true" className="flex items-center gap-2 text-sm">
             <Spinner aria-hidden="true" />
-            {busyLabel}
+            {m.indexing}
           </p>
-          <Button variant="outline" onClick={() => setJob(null)}>
+          <Button
+            variant="outline"
+            onClick={() => {
+              cancel()
+              setJob(null)
+              picker.current?.focus()
+            }}
+          >
             {m.cancel}
           </Button>
         </div>
