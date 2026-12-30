@@ -3153,6 +3153,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gravitational-force-calculator",
   },
   {
+    category: "science",
+    name: "Kalkulator for gravitasjonspotensiell energi",
+    slug: "gravitational-potential-energy-calculator",
+  },
+  {
     category: "finance",
     name: "Beregn bruttomargin og påslag",
     slug: "gross-margin-markup-calculator",

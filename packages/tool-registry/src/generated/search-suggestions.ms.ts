@@ -3153,6 +3153,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gravitational-force-calculator",
   },
   {
+    category: "science",
+    name: "Kalkulator Tenaga Keupayaan Graviti",
+    slug: "gravitational-potential-energy-calculator",
+  },
+  {
     category: "finance",
     name: "Kalkulator Margin Untung Kasar dan Tokokan",
     slug: "gross-margin-markup-calculator",

@@ -3153,6 +3153,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gravitational-force-calculator",
   },
   {
+    category: "science",
+    name: "गुरुत्वीय स्थितिज ऊर्जा कैलकुलेटर",
+    slug: "gravitational-potential-energy-calculator",
+  },
+  {
     category: "finance",
     name: "सकल लाभ मार्जिन और मार्कअप कैलकुलेटर",
     slug: "gross-margin-markup-calculator",

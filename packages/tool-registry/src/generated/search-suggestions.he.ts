@@ -3153,6 +3153,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gravitational-force-calculator",
   },
   {
+    category: "science",
+    name: "מחשבון אנרגיית גובה כבידתית",
+    slug: "gravitational-potential-energy-calculator",
+  },
+  {
     category: "finance",
     name: "מחשבון שיעור רווח גולמי ותוספת על העלות",
     slug: "gross-margin-markup-calculator",

@@ -3153,6 +3153,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "gravitational-force-calculator",
   },
   {
+    category: "science",
+    name: "Máy tính thế năng hấp dẫn",
+    slug: "gravitational-potential-energy-calculator",
+  },
+  {
     category: "finance",
     name: "Tính biên lợi nhuận gộp và tỷ lệ cộng giá",
     slug: "gross-margin-markup-calculator",
