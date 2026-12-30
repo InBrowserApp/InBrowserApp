@@ -1,0 +1,20 @@
+{
+  "title": "Weekly chore chart",
+  "week": "Week of",
+  "first": "First day of week",
+  "paper": "Paper size",
+  "letter": "US Letter",
+  "print": "Print or save as PDF",
+  "example": "Load example",
+  "clear": "Clear chart",
+  "chore": "Chore",
+  "who": "Assigned to",
+  "row": "Row {n}",
+  "hint": "Select the days each chore is due. A box is for checking off on paper. A dash means the day is off.",
+  "daily": "Wash dishes",
+  "twice": "Take out trash",
+  "weekly": "Vacuum",
+  "personA": "Alex",
+  "personB": "Sam",
+  "limits": "Use up to 24 characters per chore and 12 per name."
+}

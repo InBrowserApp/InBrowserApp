@@ -1553,6 +1553,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/printable-blood-sugar-log/page"),
   "printable-checklist-maker": () =>
     import("@tool/printable-checklist-maker/page"),
+  "printable-chore-chart": () => import("@tool/printable-chore-chart/page"),
   "printable-circle-templates": () =>
     import("@tool/printable-circle-templates/page"),
   "printable-expense-tracker": () =>

@@ -5933,6 +5933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-checklist-maker",
   },
   {
+    category: "document",
+    name: "Veckoschema för hushållssysslor att skriva ut",
+    slug: "printable-chore-chart",
+  },
+  {
     category: "pdf",
     name: "Cirkelmallar att skriva ut",
     slug: "printable-circle-templates",

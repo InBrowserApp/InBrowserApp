@@ -5933,6 +5933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-checklist-maker",
   },
   {
+    category: "document",
+    name: "Huishoudschema om af te drukken",
+    slug: "printable-chore-chart",
+  },
+  {
     category: "pdf",
     name: "Cirkelsjablonen om te printen",
     slug: "printable-circle-templates",

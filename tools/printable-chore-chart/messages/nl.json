@@ -1,0 +1,20 @@
+{
+  "title": "Weekrooster voor het huishouden",
+  "week": "Week van",
+  "first": "Eerste dag van de week",
+  "paper": "Papierformaat",
+  "letter": "US Letter",
+  "print": "Afdrukken of opslaan als pdf",
+  "example": "Voorbeeld laden",
+  "clear": "Schema wissen",
+  "chore": "Taak",
+  "who": "Wie",
+  "row": "Rij {n}",
+  "hint": "Kies per taak de dagen waarop die moet gebeuren. De vakjes vink je op papier af. Een streepje betekent dat de taak die dag vervalt.",
+  "daily": "Afwassen",
+  "twice": "Afval buitenzetten",
+  "weekly": "Stofzuigen",
+  "personA": "Alex",
+  "personB": "Sam",
+  "limits": "Gebruik maximaal 24 tekens per taak en 12 per naam."
+}

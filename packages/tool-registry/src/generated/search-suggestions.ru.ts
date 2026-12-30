@@ -5933,6 +5933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-checklist-maker",
   },
   {
+    category: "document",
+    name: "График домашних дел для печати",
+    slug: "printable-chore-chart",
+  },
+  {
     category: "pdf",
     name: "Шаблоны кругов для печати",
     slug: "printable-circle-templates",

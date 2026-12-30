@@ -1,0 +1,20 @@
+{
+  "title": "Veckoschema för hushållssysslor",
+  "week": "Vecka från",
+  "first": "Veckans första dag",
+  "paper": "Pappersstorlek",
+  "letter": "US Letter",
+  "print": "Skriv ut eller spara som PDF",
+  "example": "Ladda exempel",
+  "clear": "Rensa schemat",
+  "chore": "Syssla",
+  "who": "Ansvarig",
+  "row": "Rad {n}",
+  "hint": "Välj vilka dagar varje syssla ska göras. Kryssa i rutorna på papperet. Ett streck betyder att sysslan inte behöver göras den dagen.",
+  "daily": "Diska",
+  "twice": "Gå ut med soporna",
+  "weekly": "Dammsuga",
+  "personA": "Alex",
+  "personB": "Sam",
+  "limits": "Använd högst 24 tecken per syssla och 12 per namn."
+}

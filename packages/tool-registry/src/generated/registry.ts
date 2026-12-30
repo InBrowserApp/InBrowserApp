@@ -159927,6 +159927,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "printable-chore-chart",
+    category: "document",
+    secondaryCategories: ["pdf"],
+    icon: "house",
+    tags: [
+      "printable chore chart",
+      "weekly chore chart",
+      "chore chart maker",
+      "family chore chart",
+      "household chores",
+      "roommate cleaning schedule",
+      "chore checklist",
+      "blank chore chart",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "جدول الأعمال المنزلية للطباعة",
+        description:
+          "أنشئ جدولًا أسبوعيًا لتوزيع الأعمال المنزلية بين أفراد الأسرة أو زملاء السكن. أضف الأسماء وحدّد أيام كل مهمة واطبع الجدول على ورق A4 أو US Letter، أو احفظ جدولًا فارغًا بصيغة PDF.",
+      },
+      de: {
+        name: "Wochenplan für die Hausarbeit zum Ausdrucken",
+        description:
+          "Verteile die Hausarbeit für die Woche in deiner Familie oder WG. Trage Namen ein, wähle die Tage pro Aufgabe und drucke den Plan auf A4 oder US Letter. Speichere auch eine leere Vorlage als PDF.",
+      },
+      en: {
+        name: "Printable Chore Chart",
+        description:
+          "Make a weekly chore chart for your family or roommates. Add names, choose days for each task and print on A4 or US Letter, or save a blank chart as a PDF.",
+      },
+      es: {
+        name: "Tabla de tareas domésticas imprimible",
+        description:
+          "Crea una tabla semanal para la familia o compañeros de piso. Añade nombres, elige días para cada tarea e imprime en A4 o Carta EE. UU., o guarda una tabla vacía en PDF.",
+      },
+      fr: {
+        name: "Tableau des tâches ménagères à imprimer",
+        description:
+          "Créez un tableau hebdomadaire pour votre famille ou colocation. Ajoutez des noms, choisissez les jours de chaque tâche et imprimez sur A4 ou Lettre US, ou enregistrez un tableau vierge en PDF.",
+      },
+      he: {
+        name: "טבלת מטלות הבית להדפסה",
+        description:
+          "הכינו טבלת מטלות שבועית למשפחה או לשותפים לדירה. הוסיפו שמות, בחרו ימים לכל מטלה והדפיסו על דף A4 או US Letter, או שמרו טבלה ריקה כקובץ PDF.",
+      },
+      hi: {
+        name: "प्रिंट करने योग्य घरेलू कामों का चार्ट",
+        description:
+          "परिवार या रूममेट के लिए घर के कामों का साप्ताहिक चार्ट बनाएँ। नाम जोड़ें, हर काम के दिन चुनें और A4 या US Letter पर प्रिंट करें। खाली चार्ट को PDF में भी सहेज सकते हैं।",
+      },
+      id: {
+        name: "Jadwal Pekerjaan Rumah Tangga Siap Cetak",
+        description:
+          "Buat jadwal mingguan untuk membagi tugas rumah tangga bersama keluarga atau teman serumah. Tambahkan nama, pilih hari untuk setiap tugas, lalu cetak di kertas A4 atau US Letter atau simpan jadwal kosong sebagai PDF.",
+      },
+      it: {
+        name: "Tabella delle faccende da stampare",
+        description:
+          "Crea una tabella settimanale per famiglia o coinquilini. Aggiungi nomi, scegli i giorni di ogni faccenda e stampa su A4 o Letter USA, oppure salva una tabella vuota in PDF.",
+      },
+      ja: {
+        name: "印刷用家事分担表",
+        description:
+          "家族やルームメイトの週間家事表を作成。担当者と曜日を指定し、A4またはUSレターに印刷、または空白の表をPDFで保存できます。",
+      },
+      ko: {
+        name: "인쇄용 집안일 분담표",
+        description:
+          "가족이나 룸메이트를 위한 주간 집안일 표를 만드세요. 이름과 할 일을 할 요일을 정해 A4 또는 US 레터에 인쇄하거나 빈 표를 PDF로 저장합니다.",
+      },
+      ms: {
+        name: "Jadual Kerja Rumah untuk Dicetak",
+        description:
+          "Buat jadual tugasan mingguan untuk keluarga atau rakan serumah. Tambah nama, pilih hari bagi setiap tugas dan cetak pada kertas A4 atau US Letter, atau simpan jadual kosong sebagai PDF.",
+      },
+      nl: {
+        name: "Huishoudschema om af te drukken",
+        description:
+          "Maak een weekrooster voor de huishoudelijke taken van je gezin of huisgenoten. Vul namen in, kies de dagen per taak en druk af op A4 of US Letter. Je kunt ook een leeg schema opslaan als pdf.",
+      },
+      no: {
+        name: "Ukeplan for husarbeid til utskrift",
+        description:
+          "Fordel husarbeidet i familien eller kollektivet. Legg inn navn, velg dager for hver oppgave og skriv ut på A4 eller US Letter. Du kan også lagre en tom plan som PDF.",
+      },
+      pl: {
+        name: "Plan obowiązków domowych do druku",
+        description:
+          "Rozdziel obowiązki na tydzień między członków rodziny lub współlokatorów. Wpisz imiona, wybierz dni i wydrukuj plan na papierze A4 lub US Letter albo zapisz pusty plan jako PDF.",
+      },
+      pt: {
+        name: "Quadro de tarefas domésticas para imprimir",
+        description:
+          "Crie um quadro semanal para a família ou colegas de casa. Adicione nomes, escolha dias para cada tarefa e imprima em A4 ou Carta EUA, ou salve um quadro em branco em PDF.",
+      },
+      ru: {
+        name: "График домашних дел для печати",
+        description:
+          "Распределите домашние дела на неделю между членами семьи или соседями по квартире. Впишите имена, выберите дни и распечатайте график на A4 или US Letter либо сохраните пустой шаблон в PDF.",
+      },
+      sv: {
+        name: "Veckoschema för hushållssysslor att skriva ut",
+        description:
+          "Fördela veckans sysslor i familjen eller bland dem du bor med. Lägg till namn, välj dagar för varje syssla och skriv ut på A4 eller US Letter. Du kan också spara ett tomt schema som PDF.",
+      },
+      th: {
+        name: "ตารางงานบ้านสำหรับพิมพ์",
+        description:
+          "ทำตารางงานบ้านรายสัปดาห์สำหรับครอบครัวหรือเพื่อนร่วมห้อง เพิ่มชื่อ เลือกวันของแต่ละงาน แล้วพิมพ์บน A4 หรือ US Letter หรือบันทึกตารางเปล่าเป็น PDF",
+      },
+      tr: {
+        name: "Yazdırılabilir Ev İşi Çizelgesi",
+        description:
+          "Aileniz veya ev arkadaşlarınız için haftalık ev işi çizelgesi oluşturun. İsimleri ekleyin, her işin günlerini seçin ve A4 veya ABD Letter olarak yazdırın ya da boş çizelgeyi PDF kaydedin.",
+      },
+      vi: {
+        name: "Bảng phân công việc nhà có thể in",
+        description:
+          "Tạo bảng việc nhà hàng tuần cho gia đình hoặc bạn cùng phòng. Thêm tên, chọn ngày cho từng việc và in trên A4 hay US Letter, hoặc lưu bảng trống thành PDF.",
+      },
+      "zh-CN": {
+        name: "可打印家务分工表",
+        description:
+          "为家人或室友制作每周家务表。添加姓名、选择各项任务的日期，使用 A4 或美式 Letter 打印，或将空白表保存为 PDF。",
+      },
+      "zh-TW": {
+        name: "可列印家務分工表",
+        description:
+          "為家人或室友製作每週家務表。加入姓名、選擇各項任務的日期，使用 A4 或美式 Letter 列印，或將空白表儲存為 PDF。",
+      },
+    },
+    relatedTools: [
+      "printable-weekly-schedule",
+      "weekly-meal-planner",
+      "printable-checklist-maker",
+      "habit-tracker",
+    ],
+  },
+  {
     slug: "printable-circle-templates",
     category: "pdf",
     secondaryCategories: ["math"],
@@ -388236,6 +388376,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "online-to-do-list",
       "printable-weekly-schedule",
       "printable-monthly-calendar",
+    ],
+  },
+  "printable-chore-chart": {
+    slug: "printable-chore-chart",
+    category: "document",
+    secondaryCategories: ["pdf"],
+    icon: "house",
+    tags: [
+      "printable chore chart",
+      "weekly chore chart",
+      "chore chart maker",
+      "family chore chart",
+      "household chores",
+      "roommate cleaning schedule",
+      "chore checklist",
+      "blank chore chart",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "جدول الأعمال المنزلية للطباعة",
+        description:
+          "أنشئ جدولًا أسبوعيًا لتوزيع الأعمال المنزلية بين أفراد الأسرة أو زملاء السكن. أضف الأسماء وحدّد أيام كل مهمة واطبع الجدول على ورق A4 أو US Letter، أو احفظ جدولًا فارغًا بصيغة PDF.",
+      },
+      de: {
+        name: "Wochenplan für die Hausarbeit zum Ausdrucken",
+        description:
+          "Verteile die Hausarbeit für die Woche in deiner Familie oder WG. Trage Namen ein, wähle die Tage pro Aufgabe und drucke den Plan auf A4 oder US Letter. Speichere auch eine leere Vorlage als PDF.",
+      },
+      en: {
+        name: "Printable Chore Chart",
+        description:
+          "Make a weekly chore chart for your family or roommates. Add names, choose days for each task and print on A4 or US Letter, or save a blank chart as a PDF.",
+      },
+      es: {
+        name: "Tabla de tareas domésticas imprimible",
+        description:
+          "Crea una tabla semanal para la familia o compañeros de piso. Añade nombres, elige días para cada tarea e imprime en A4 o Carta EE. UU., o guarda una tabla vacía en PDF.",
+      },
+      fr: {
+        name: "Tableau des tâches ménagères à imprimer",
+        description:
+          "Créez un tableau hebdomadaire pour votre famille ou colocation. Ajoutez des noms, choisissez les jours de chaque tâche et imprimez sur A4 ou Lettre US, ou enregistrez un tableau vierge en PDF.",
+      },
+      he: {
+        name: "טבלת מטלות הבית להדפסה",
+        description:
+          "הכינו טבלת מטלות שבועית למשפחה או לשותפים לדירה. הוסיפו שמות, בחרו ימים לכל מטלה והדפיסו על דף A4 או US Letter, או שמרו טבלה ריקה כקובץ PDF.",
+      },
+      hi: {
+        name: "प्रिंट करने योग्य घरेलू कामों का चार्ट",
+        description:
+          "परिवार या रूममेट के लिए घर के कामों का साप्ताहिक चार्ट बनाएँ। नाम जोड़ें, हर काम के दिन चुनें और A4 या US Letter पर प्रिंट करें। खाली चार्ट को PDF में भी सहेज सकते हैं।",
+      },
+      id: {
+        name: "Jadwal Pekerjaan Rumah Tangga Siap Cetak",
+        description:
+          "Buat jadwal mingguan untuk membagi tugas rumah tangga bersama keluarga atau teman serumah. Tambahkan nama, pilih hari untuk setiap tugas, lalu cetak di kertas A4 atau US Letter atau simpan jadwal kosong sebagai PDF.",
+      },
+      it: {
+        name: "Tabella delle faccende da stampare",
+        description:
+          "Crea una tabella settimanale per famiglia o coinquilini. Aggiungi nomi, scegli i giorni di ogni faccenda e stampa su A4 o Letter USA, oppure salva una tabella vuota in PDF.",
+      },
+      ja: {
+        name: "印刷用家事分担表",
+        description:
+          "家族やルームメイトの週間家事表を作成。担当者と曜日を指定し、A4またはUSレターに印刷、または空白の表をPDFで保存できます。",
+      },
+      ko: {
+        name: "인쇄용 집안일 분담표",
+        description:
+          "가족이나 룸메이트를 위한 주간 집안일 표를 만드세요. 이름과 할 일을 할 요일을 정해 A4 또는 US 레터에 인쇄하거나 빈 표를 PDF로 저장합니다.",
+      },
+      ms: {
+        name: "Jadual Kerja Rumah untuk Dicetak",
+        description:
+          "Buat jadual tugasan mingguan untuk keluarga atau rakan serumah. Tambah nama, pilih hari bagi setiap tugas dan cetak pada kertas A4 atau US Letter, atau simpan jadual kosong sebagai PDF.",
+      },
+      nl: {
+        name: "Huishoudschema om af te drukken",
+        description:
+          "Maak een weekrooster voor de huishoudelijke taken van je gezin of huisgenoten. Vul namen in, kies de dagen per taak en druk af op A4 of US Letter. Je kunt ook een leeg schema opslaan als pdf.",
+      },
+      no: {
+        name: "Ukeplan for husarbeid til utskrift",
+        description:
+          "Fordel husarbeidet i familien eller kollektivet. Legg inn navn, velg dager for hver oppgave og skriv ut på A4 eller US Letter. Du kan også lagre en tom plan som PDF.",
+      },
+      pl: {
+        name: "Plan obowiązków domowych do druku",
+        description:
+          "Rozdziel obowiązki na tydzień między członków rodziny lub współlokatorów. Wpisz imiona, wybierz dni i wydrukuj plan na papierze A4 lub US Letter albo zapisz pusty plan jako PDF.",
+      },
+      pt: {
+        name: "Quadro de tarefas domésticas para imprimir",
+        description:
+          "Crie um quadro semanal para a família ou colegas de casa. Adicione nomes, escolha dias para cada tarefa e imprima em A4 ou Carta EUA, ou salve um quadro em branco em PDF.",
+      },
+      ru: {
+        name: "График домашних дел для печати",
+        description:
+          "Распределите домашние дела на неделю между членами семьи или соседями по квартире. Впишите имена, выберите дни и распечатайте график на A4 или US Letter либо сохраните пустой шаблон в PDF.",
+      },
+      sv: {
+        name: "Veckoschema för hushållssysslor att skriva ut",
+        description:
+          "Fördela veckans sysslor i familjen eller bland dem du bor med. Lägg till namn, välj dagar för varje syssla och skriv ut på A4 eller US Letter. Du kan också spara ett tomt schema som PDF.",
+      },
+      th: {
+        name: "ตารางงานบ้านสำหรับพิมพ์",
+        description:
+          "ทำตารางงานบ้านรายสัปดาห์สำหรับครอบครัวหรือเพื่อนร่วมห้อง เพิ่มชื่อ เลือกวันของแต่ละงาน แล้วพิมพ์บน A4 หรือ US Letter หรือบันทึกตารางเปล่าเป็น PDF",
+      },
+      tr: {
+        name: "Yazdırılabilir Ev İşi Çizelgesi",
+        description:
+          "Aileniz veya ev arkadaşlarınız için haftalık ev işi çizelgesi oluşturun. İsimleri ekleyin, her işin günlerini seçin ve A4 veya ABD Letter olarak yazdırın ya da boş çizelgeyi PDF kaydedin.",
+      },
+      vi: {
+        name: "Bảng phân công việc nhà có thể in",
+        description:
+          "Tạo bảng việc nhà hàng tuần cho gia đình hoặc bạn cùng phòng. Thêm tên, chọn ngày cho từng việc và in trên A4 hay US Letter, hoặc lưu bảng trống thành PDF.",
+      },
+      "zh-CN": {
+        name: "可打印家务分工表",
+        description:
+          "为家人或室友制作每周家务表。添加姓名、选择各项任务的日期，使用 A4 或美式 Letter 打印，或将空白表保存为 PDF。",
+      },
+      "zh-TW": {
+        name: "可列印家務分工表",
+        description:
+          "為家人或室友製作每週家務表。加入姓名、選擇各項任務的日期，使用 A4 或美式 Letter 列印，或將空白表儲存為 PDF。",
+      },
+    },
+    relatedTools: [
+      "printable-weekly-schedule",
+      "weekly-meal-planner",
+      "printable-checklist-maker",
+      "habit-tracker",
     ],
   },
   "printable-circle-templates": {

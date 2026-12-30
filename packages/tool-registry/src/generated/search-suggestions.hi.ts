@@ -5933,6 +5933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-checklist-maker",
   },
   {
+    category: "document",
+    name: "प्रिंट करने योग्य घरेलू कामों का चार्ट",
+    slug: "printable-chore-chart",
+  },
+  {
     category: "pdf",
     name: "प्रिंट करने योग्य गोल टेम्पलेट",
     slug: "printable-circle-templates",

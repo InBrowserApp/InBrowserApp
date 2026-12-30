@@ -1,0 +1,20 @@
+{
+  "title": "Tabella settimanale delle faccende",
+  "week": "Settimana del",
+  "first": "Primo giorno della settimana",
+  "paper": "Formato carta",
+  "letter": "Letter USA",
+  "print": "Stampa o salva come PDF",
+  "example": "Carica esempio",
+  "clear": "Cancella tabella",
+  "chore": "Faccenda",
+  "who": "Assegnata a",
+  "row": "Riga {n}",
+  "hint": "Seleziona i giorni previsti per ogni faccenda. La casella si spunta sulla carta. Un trattino indica un giorno libero.",
+  "daily": "Lavare i piatti",
+  "twice": "Portare fuori i rifiuti",
+  "weekly": "Passare l’aspirapolvere",
+  "personA": "Alex",
+  "personB": "Sam",
+  "limits": "Usa al massimo 24 caratteri per faccenda e 12 per nome."
+}

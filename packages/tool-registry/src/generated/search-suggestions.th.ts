@@ -5933,6 +5933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-checklist-maker",
   },
   {
+    category: "document",
+    name: "ตารางงานบ้านสำหรับพิมพ์",
+    slug: "printable-chore-chart",
+  },
+  {
     category: "pdf",
     name: "แม่แบบวงกลมสำหรับพิมพ์",
     slug: "printable-circle-templates",

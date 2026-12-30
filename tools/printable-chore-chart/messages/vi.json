@@ -1,0 +1,20 @@
+{
+  "title": "Bảng việc nhà hàng tuần",
+  "week": "Tuần bắt đầu",
+  "first": "Ngày đầu tuần",
+  "paper": "Khổ giấy",
+  "letter": "US Letter",
+  "print": "In hoặc lưu dưới dạng PDF",
+  "example": "Tải ví dụ",
+  "clear": "Xóa bảng",
+  "chore": "Việc nhà",
+  "who": "Người phụ trách",
+  "row": "Hàng {n}",
+  "hint": "Chọn các ngày cần làm mỗi việc. Ô vuông để đánh dấu trên giấy. Dấu gạch nghĩa là ngày nghỉ.",
+  "daily": "Rửa bát",
+  "twice": "Đổ rác",
+  "weekly": "Hút bụi",
+  "personA": "Alex",
+  "personB": "Sam",
+  "limits": "Mỗi việc tối đa 24 ký tự và mỗi tên tối đa 12 ký tự."
+}

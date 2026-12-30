@@ -1,0 +1,20 @@
+{
+  "title": "Ukeplan for husarbeid",
+  "week": "Uke fra",
+  "first": "Ukens første dag",
+  "paper": "Papirstørrelse",
+  "letter": "US Letter",
+  "print": "Skriv ut eller lagre som PDF",
+  "example": "Last inn eksempel",
+  "clear": "Tøm planen",
+  "chore": "Oppgave",
+  "who": "Ansvarlig",
+  "row": "Rad {n}",
+  "hint": "Velg hvilke dager hver oppgave skal gjøres. Kryss av i rutene på papiret. En strek betyr at oppgaven utgår den dagen.",
+  "daily": "Ta oppvasken",
+  "twice": "Gå ut med søpla",
+  "weekly": "Støvsuge",
+  "personA": "Alex",
+  "personB": "Sam",
+  "limits": "Bruk opptil 24 tegn per oppgave og 12 per navn."
+}

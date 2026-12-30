@@ -5933,6 +5933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-checklist-maker",
   },
   {
+    category: "document",
+    name: "Wochenplan für die Hausarbeit zum Ausdrucken",
+    slug: "printable-chore-chart",
+  },
+  {
     category: "pdf",
     name: "Kreisvorlagen zum Ausdrucken",
     slug: "printable-circle-templates",

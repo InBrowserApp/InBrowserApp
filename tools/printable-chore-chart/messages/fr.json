@@ -1,0 +1,20 @@
+{
+  "title": "Tableau hebdomadaire des tâches",
+  "week": "Semaine du",
+  "first": "Premier jour de la semaine",
+  "paper": "Format du papier",
+  "letter": "Lettre US",
+  "print": "Imprimer ou enregistrer en PDF",
+  "example": "Charger un exemple",
+  "clear": "Effacer le tableau",
+  "chore": "Tâche",
+  "who": "Attribuée à",
+  "row": "Ligne {n}",
+  "hint": "Sélectionnez les jours prévus pour chaque tâche. La case se coche sur papier. Un tiret indique un jour libre.",
+  "daily": "Faire la vaisselle",
+  "twice": "Sortir les poubelles",
+  "weekly": "Passer l’aspirateur",
+  "personA": "Alex",
+  "personB": "Sam",
+  "limits": "Utilisez 24 caractères maximum par tâche et 12 par nom."
+}

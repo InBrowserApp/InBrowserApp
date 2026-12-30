@@ -109114,6 +109114,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "printable-chore-chart",
+    language: "ar",
+  },
+  {
+    slug: "printable-chore-chart",
+    language: "de",
+  },
+  {
+    slug: "printable-chore-chart",
+    language: "en",
+  },
+  {
+    slug: "printable-chore-chart",
+    language: "es",
+  },
+  {
+    slug: "printable-chore-chart",
+    language: "fr",
+  },
+  {
+    slug: "printable-chore-chart",
+    language: "he",
+  },
+  {
+    slug: "printable-chore-chart",
+    language: "hi",
+  },
+  {
+    slug: "printable-chore-chart",
+    language: "id",
+  },
+  {
+    slug: "printable-chore-chart",
+    language: "it",
+  },
+  {
+    slug: "printable-chore-chart",
+    language: "ja",
+  },
+  {
+    slug: "printable-chore-chart",
+    language: "ko",
+  },
+  {
+    slug: "printable-chore-chart",
+    language: "ms",
+  },
+  {
+    slug: "printable-chore-chart",
+    language: "nl",
+  },
+  {
+    slug: "printable-chore-chart",
+    language: "no",
+  },
+  {
+    slug: "printable-chore-chart",
+    language: "pl",
+  },
+  {
+    slug: "printable-chore-chart",
+    language: "pt",
+  },
+  {
+    slug: "printable-chore-chart",
+    language: "ru",
+  },
+  {
+    slug: "printable-chore-chart",
+    language: "sv",
+  },
+  {
+    slug: "printable-chore-chart",
+    language: "th",
+  },
+  {
+    slug: "printable-chore-chart",
+    language: "tr",
+  },
+  {
+    slug: "printable-chore-chart",
+    language: "vi",
+  },
+  {
+    slug: "printable-chore-chart",
+    language: "zh-CN",
+  },
+  {
+    slug: "printable-chore-chart",
+    language: "zh-TW",
+  },
+  {
     slug: "printable-circle-templates",
     language: "ar",
   },

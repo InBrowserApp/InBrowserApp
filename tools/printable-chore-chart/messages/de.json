@@ -1,0 +1,20 @@
+{
+  "title": "Wochenplan für die Hausarbeit",
+  "week": "Woche ab",
+  "first": "Erster Wochentag",
+  "paper": "Papierformat",
+  "letter": "US Letter",
+  "print": "Drucken oder als PDF speichern",
+  "example": "Beispiel laden",
+  "clear": "Plan leeren",
+  "chore": "Aufgabe",
+  "who": "Zuständig",
+  "row": "Zeile {n}",
+  "hint": "Wähle für jede Aufgabe die Tage aus. Die Kästchen sind zum Abhaken auf Papier. Ein Strich bedeutet, dass die Aufgabe an diesem Tag entfällt.",
+  "daily": "Geschirr spülen",
+  "twice": "Müll rausbringen",
+  "weekly": "Staubsaugen",
+  "personA": "Alex",
+  "personB": "Sam",
+  "limits": "Verwende höchstens 24 Zeichen pro Aufgabe und 12 für jeden Namen."
+}
