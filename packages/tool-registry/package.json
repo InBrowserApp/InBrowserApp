@@ -1526,6 +1526,7 @@
     "@tool/transparent-image-trimmer": "workspace:*",
     "@tool/treadmill-elevation-gain-calculator": "workspace:*",
     "@tool/treemap-maker": "workspace:*",
+    "@tool/trello-json-to-csv": "workspace:*",
     "@tool/triangle-calculator": "workspace:*",
     "@tool/triathlon-time-calculator": "workspace:*",
     "@tool/truth-table-generator": "workspace:*",

@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Open Trello JSON",
+  "changeFile": "Replace file",
+  "dropHint": "Drop the JSON export of one Trello board here.",
+  "privacy": "Your board stays in this browser. No Trello sign-in needed.",
+  "example": "Try an example",
+  "clear": "Clear",
+  "download": "Download CSV",
+  "busy": "Converting cards…",
+  "error": "Choose one Trello board JSON file containing cards and lists.",
+  "large": "This board is too large or complex. Use a JSON file up to 32 MiB with at most 50,000 cards.",
+  "empty": "No readable cards found in this board.",
+  "total": "CSV rows",
+  "skipped": "Cards omitted",
+  "preview": "First 10 cards. The CSV also includes labels, descriptions, links and archive status.",
+  "card": "Card",
+  "list": "List",
+  "members": "Members",
+  "due": "Due date"
+}
