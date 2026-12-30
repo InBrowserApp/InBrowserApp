@@ -1,0 +1,20 @@
+{
+  "paper": "Tamanho do papel",
+  "letter": "Carta EUA",
+  "print": "Imprimir ou salvar como PDF",
+  "title": "Registro de treino",
+  "unit": "Unidade de peso",
+  "names": "Exercícios (opcional)",
+  "hint": "Um por linha, até 10 exercícios. Deixe em branco para escrever à mão.",
+  "example": "Carregar exemplo",
+  "clear": "Limpar lista",
+  "sample": "Agachamento\nSupino\nRemada com barra",
+  "long": "Limite cada nome a 28 caracteres.",
+  "many": "Insira até 10 exercícios por folha.",
+  "date": "Data",
+  "session": "Sessão",
+  "exercise": "Exercício",
+  "set": "Série {n}",
+  "legend": "Peso ({unit}) × repetições",
+  "notes": "Notas para a próxima vez"
+}

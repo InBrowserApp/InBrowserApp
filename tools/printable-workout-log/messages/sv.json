@@ -1,0 +1,20 @@
+{
+  "paper": "Pappersstorlek",
+  "letter": "US Letter",
+  "print": "Skriv ut eller spara PDF",
+  "title": "Träningslogg",
+  "unit": "Viktenhet",
+  "names": "Övningar (valfritt)",
+  "hint": "En per rad, högst 10 övningar. Lämna tomt för handskrift.",
+  "example": "Ladda exempel",
+  "clear": "Rensa listan",
+  "sample": "Knäböj\nBänkpress\nSkivstångsrodd",
+  "long": "Varje övningsnamn får ha högst 28 tecken.",
+  "many": "Ange högst 10 övningar per blad.",
+  "date": "Datum",
+  "session": "Pass",
+  "exercise": "Övning",
+  "set": "Set {n}",
+  "legend": "Vikt ({unit}) × reps",
+  "notes": "Anteckningar till nästa gång"
+}

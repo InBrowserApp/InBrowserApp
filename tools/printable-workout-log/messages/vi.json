@@ -1,0 +1,20 @@
+{
+  "paper": "Khổ giấy",
+  "letter": "US Letter",
+  "print": "In hoặc lưu dưới dạng PDF",
+  "title": "Nhật ký tập luyện",
+  "unit": "Đơn vị tạ",
+  "names": "Bài tập (không bắt buộc)",
+  "hint": "Mỗi dòng một bài, tối đa 10 bài. Để trống để viết tay.",
+  "example": "Tải ví dụ",
+  "clear": "Xóa danh sách",
+  "sample": "Squat\nĐẩy ngực\nChèo tạ đòn",
+  "long": "Tên mỗi bài tối đa 28 ký tự.",
+  "many": "Nhập tối đa 10 bài mỗi tờ.",
+  "date": "Ngày",
+  "session": "Buổi tập",
+  "exercise": "Bài tập",
+  "set": "Hiệp {n}",
+  "legend": "Tạ ({unit}) × số lần",
+  "notes": "Ghi chú lần sau"
+}

@@ -1,0 +1,20 @@
+{
+  "paper": "Saiz kertas",
+  "letter": "US Letter",
+  "print": "Cetak atau simpan PDF",
+  "title": "Rekod senaman",
+  "unit": "Unit berat",
+  "names": "Senaman (pilihan)",
+  "hint": "Masukkan satu senaman setiap baris, sehingga 10 senaman. Biarkan kosong jika anda mahu menulis dengan tangan.",
+  "example": "Muatkan contoh",
+  "clear": "Kosongkan senarai",
+  "sample": "Squat\nBench press\nBarbell row",
+  "long": "Hadkan nama setiap senaman kepada 28 aksara.",
+  "many": "Masukkan sehingga 10 senaman setiap helaian.",
+  "date": "Tarikh",
+  "session": "Sesi",
+  "exercise": "Senaman",
+  "set": "Set {n}",
+  "legend": "Beban ({unit}) × ulangan",
+  "notes": "Catatan untuk sesi seterusnya"
+}

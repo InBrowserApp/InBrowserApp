@@ -109574,6 +109574,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "printable-workout-log",
+    language: "ar",
+  },
+  {
+    slug: "printable-workout-log",
+    language: "de",
+  },
+  {
+    slug: "printable-workout-log",
+    language: "en",
+  },
+  {
+    slug: "printable-workout-log",
+    language: "es",
+  },
+  {
+    slug: "printable-workout-log",
+    language: "fr",
+  },
+  {
+    slug: "printable-workout-log",
+    language: "he",
+  },
+  {
+    slug: "printable-workout-log",
+    language: "hi",
+  },
+  {
+    slug: "printable-workout-log",
+    language: "id",
+  },
+  {
+    slug: "printable-workout-log",
+    language: "it",
+  },
+  {
+    slug: "printable-workout-log",
+    language: "ja",
+  },
+  {
+    slug: "printable-workout-log",
+    language: "ko",
+  },
+  {
+    slug: "printable-workout-log",
+    language: "ms",
+  },
+  {
+    slug: "printable-workout-log",
+    language: "nl",
+  },
+  {
+    slug: "printable-workout-log",
+    language: "no",
+  },
+  {
+    slug: "printable-workout-log",
+    language: "pl",
+  },
+  {
+    slug: "printable-workout-log",
+    language: "pt",
+  },
+  {
+    slug: "printable-workout-log",
+    language: "ru",
+  },
+  {
+    slug: "printable-workout-log",
+    language: "sv",
+  },
+  {
+    slug: "printable-workout-log",
+    language: "th",
+  },
+  {
+    slug: "printable-workout-log",
+    language: "tr",
+  },
+  {
+    slug: "printable-workout-log",
+    language: "vi",
+  },
+  {
+    slug: "printable-workout-log",
+    language: "zh-CN",
+  },
+  {
+    slug: "printable-workout-log",
+    language: "zh-TW",
+  },
+  {
     slug: "printable-yearly-calendar",
     language: "ar",
   },

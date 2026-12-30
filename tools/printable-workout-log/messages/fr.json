@@ -1,0 +1,20 @@
+{
+  "paper": "Format du papier",
+  "letter": "Lettre US",
+  "print": "Imprimer ou enregistrer en PDF",
+  "title": "Carnet d’entraînement",
+  "unit": "Unité de poids",
+  "names": "Exercices (facultatif)",
+  "hint": "Un par ligne, jusqu’à 10 exercices. Laissez vide pour écrire à la main.",
+  "example": "Charger un exemple",
+  "clear": "Effacer la liste",
+  "sample": "Squat\nDéveloppé couché\nRowing barre",
+  "long": "Limitez chaque nom à 28 caractères.",
+  "many": "Saisissez jusqu’à 10 exercices par feuille.",
+  "date": "Date",
+  "session": "Séance",
+  "exercise": "Exercice",
+  "set": "Série {n}",
+  "legend": "Poids ({unit}) × répétitions",
+  "notes": "Notes pour la prochaine fois"
+}

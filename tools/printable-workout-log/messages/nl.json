@@ -1,0 +1,20 @@
+{
+  "paper": "Papierformaat",
+  "letter": "US Letter",
+  "print": "Afdrukken of opslaan als pdf",
+  "title": "Trainingslogboek",
+  "unit": "Gewichtseenheid",
+  "names": "Oefeningen (optioneel)",
+  "hint": "Eén per regel, maximaal 10 oefeningen. Laat leeg om met de hand te schrijven.",
+  "example": "Voorbeeld laden",
+  "clear": "Lijst wissen",
+  "sample": "Squat\nBankdrukken\nBarbell row",
+  "long": "Houd elke oefennaam op maximaal 28 tekens.",
+  "many": "Voer maximaal 10 oefeningen per blad in.",
+  "date": "Datum",
+  "session": "Training",
+  "exercise": "Oefening",
+  "set": "Set {n}",
+  "legend": "Gewicht ({unit}) × herh.",
+  "notes": "Notities voor volgende keer"
+}

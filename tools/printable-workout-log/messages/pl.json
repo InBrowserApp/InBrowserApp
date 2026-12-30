@@ -1,0 +1,20 @@
+{
+  "paper": "Rozmiar papieru",
+  "letter": "US Letter",
+  "print": "Drukuj lub zapisz PDF",
+  "title": "Dziennik treningowy",
+  "unit": "Jednostka ciężaru",
+  "names": "Ćwiczenia (opcjonalnie)",
+  "hint": "Jedno w wierszu, do 10 ćwiczeń. Zostaw puste do wpisania ręcznie.",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść listę",
+  "sample": "Przysiad\nWyciskanie leżąc\nWiosłowanie sztangą",
+  "long": "Nazwa ćwiczenia może mieć najwyżej 28 znaków.",
+  "many": "Wpisz do 10 ćwiczeń na arkusz.",
+  "date": "Data",
+  "session": "Trening",
+  "exercise": "Ćwiczenie",
+  "set": "Seria {n}",
+  "legend": "Ciężar ({unit}) × powt.",
+  "notes": "Uwagi na następny raz"
+}

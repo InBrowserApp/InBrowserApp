@@ -1,0 +1,20 @@
+{
+  "paper": "Formato carta",
+  "letter": "Letter USA",
+  "print": "Stampa o salva come PDF",
+  "title": "Diario di allenamento",
+  "unit": "Unità di peso",
+  "names": "Esercizi (facoltativo)",
+  "hint": "Uno per riga, fino a 10 esercizi. Lascia vuoto per scrivere a mano.",
+  "example": "Carica esempio",
+  "clear": "Cancella elenco",
+  "sample": "Squat\nPanca piana\nRematore con bilanciere",
+  "long": "Limita ogni nome a 28 caratteri.",
+  "many": "Inserisci fino a 10 esercizi per foglio.",
+  "date": "Data",
+  "session": "Sessione",
+  "exercise": "Esercizio",
+  "set": "Serie {n}",
+  "legend": "Peso ({unit}) × ripetizioni",
+  "notes": "Note per la prossima volta"
+}

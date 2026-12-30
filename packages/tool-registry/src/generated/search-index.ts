@@ -155469,6 +155469,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "printable-workout-log",
+    category: "document",
+    secondaryCategories: ["games", "pdf"],
+    icon: "dumbbell",
+    tags: [
+      "printable workout log",
+      "strength training",
+      "gym log",
+      "sets and reps",
+      "weight lifting",
+      "exercise tracker",
+      "workout sheet",
+      "training journal",
+    ],
+    locales: {
+      ar: {
+        name: "سجل تمارين قابل للطباعة",
+        description:
+          "اطبع سجلًا لتمارين القوة يتسع لـ10 تمارين وخمس مجموعات لكل تمرين. أضف أسماء التمارين أو اتركها فارغة، واختر kg أو lb واحفظ ملف PDF بمقاس A4 أو US Letter.",
+      },
+      de: {
+        name: "Trainingsprotokoll zum Ausdrucken",
+        description:
+          "Drucke ein Krafttrainingsprotokoll für 10 Übungen mit je fünf Sätzen. Wähle kg oder lb und A4 oder US Letter.",
+      },
+      en: {
+        name: "Printable Workout Log",
+        description:
+          "Print a strength training log for 10 exercises and five sets each. Add exercise names or leave it blank, choose kg or lb and save an A4 or US Letter PDF.",
+      },
+      es: {
+        name: "Registro de entrenamiento imprimible",
+        description:
+          "Imprime un registro de fuerza para 10 ejercicios y cinco series cada uno. Añade nombres o deja la hoja en blanco, elige kg o lb y guarda un PDF A4 o Carta EE. UU.",
+      },
+      fr: {
+        name: "Carnet d’entraînement à imprimer",
+        description:
+          "Imprimez un carnet de musculation pour 10 exercices et cinq séries chacun. Ajoutez les noms ou laissez la feuille vide, choisissez kg ou lb et enregistrez un PDF A4 ou Lettre US.",
+      },
+      he: {
+        name: "יומן אימונים להדפסה",
+        description:
+          "הדפיסו יומן אימוני כוח עם מקום ל־10 תרגילים ולחמישה סטים לכל תרגיל. הזינו שמות תרגילים או השאירו את הרשימה ריקה, בחרו kg או lb ושמרו קובץ PDF בגודל A4 או US Letter.",
+      },
+      hi: {
+        name: "प्रिंट करने योग्य वर्कआउट लॉग",
+        description:
+          "स्ट्रेंथ ट्रेनिंग के लिए 10 व्यायामों का लॉग प्रिंट करें। हर व्यायाम के लिए पाँच सेट की जगह है। नाम भरें या खाली छोड़ें, kg या lb चुनें और A4 या US Letter आकार में PDF सहेजें।",
+      },
+      id: {
+        name: "Catatan Latihan Siap Cetak",
+        description:
+          "Cetak lembar latihan kekuatan untuk 10 gerakan dengan lima set per gerakan. Isi nama gerakan atau biarkan kosong, pilih kg atau lb, lalu simpan PDF berukuran A4 atau US Letter.",
+      },
+      it: {
+        name: "Diario di allenamento da stampare",
+        description:
+          "Stampa un diario di allenamento della forza per 10 esercizi e cinque serie ciascuno. Aggiungi i nomi o lascia vuoto, scegli kg o lb e salva un PDF A4 o Letter USA.",
+      },
+      ja: {
+        name: "印刷用トレーニング記録表",
+        description:
+          "10種目、各5セットを記録できる筋力トレーニング表。種目名を入力するか空欄にし、kgかlbを選んでA4またはUSレターのPDFに保存できます。",
+      },
+      ko: {
+        name: "인쇄용 운동 기록표",
+        description:
+          "운동 10개와 각 5세트를 기록하는 근력 운동표를 인쇄하세요. 운동 이름을 넣거나 비워 두고 kg 또는 lb를 선택해 A4나 US 레터 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Rekod Senaman untuk Dicetak",
+        description:
+          "Cetak rekod latihan kekuatan untuk 10 senaman dengan lima set setiap senaman. Isi nama senaman atau biarkan kosong, pilih kg atau lb dan simpan PDF bersaiz A4 atau US Letter.",
+      },
+      nl: {
+        name: "Trainingslogboek afdrukken",
+        description:
+          "Druk een krachttrainingslogboek af voor 10 oefeningen met elk vijf sets. Kies kg of lb en A4 of US Letter.",
+      },
+      no: {
+        name: "Treningslogg til utskrift",
+        description:
+          "Skriv ut en styrketreningslogg for 10 øvelser med fem sett hver. Velg kg eller lb og A4 eller US Letter.",
+      },
+      pl: {
+        name: "Dziennik treningowy do druku",
+        description:
+          "Wydrukuj dziennik treningu siłowego na 10 ćwiczeń po pięć serii. Wybierz kg lub lb oraz A4 albo US Letter.",
+      },
+      pt: {
+        name: "Registro de treino para imprimir",
+        description:
+          "Imprima um registro de treino de força para 10 exercícios e cinco séries cada. Adicione nomes ou deixe em branco, escolha kg ou lb e salve um PDF A4 ou Carta EUA.",
+      },
+      ru: {
+        name: "Тренировочный дневник для печати",
+        description:
+          "Распечатайте дневник силовых тренировок на 10 упражнений по пять подходов. Выберите kg или lb и A4 или US Letter.",
+      },
+      sv: {
+        name: "Träningslogg att skriva ut",
+        description:
+          "Skriv ut en styrketräningslogg för 10 övningar med fem set vardera. Välj kg eller lb och A4 eller US Letter.",
+      },
+      th: {
+        name: "บันทึกการฝึกสำหรับพิมพ์",
+        description:
+          "พิมพ์บันทึกฝึกความแข็งแรงสำหรับ 10 ท่า ท่าละห้าเซ็ต ใส่ชื่อท่าหรือเว้นว่าง เลือก kg หรือ lb และบันทึก PDF ขนาด A4 หรือ US Letter",
+      },
+      tr: {
+        name: "Yazdırılabilir Antrenman Günlüğü",
+        description:
+          "Her biri beş setli 10 egzersiz için kuvvet antrenmanı günlüğü yazdırın. Egzersiz adlarını ekleyin veya boş bırakın, kg ya da lb seçin ve A4 veya ABD Letter PDF kaydedin.",
+      },
+      vi: {
+        name: "Nhật ký tập luyện có thể in",
+        description:
+          "In bảng tập sức mạnh cho 10 bài, mỗi bài năm hiệp. Thêm tên bài hoặc để trống, chọn kg hay lb và lưu PDF khổ A4 hoặc US Letter.",
+      },
+      "zh-CN": {
+        name: "可打印训练记录表",
+        description:
+          "打印力量训练记录表，每张可记录 10 个动作、每个动作五组。输入动作名称或留空，选择 kg 或 lb，保存 A4 或美式 Letter PDF。",
+      },
+      "zh-TW": {
+        name: "可列印訓練紀錄表",
+        description:
+          "列印肌力訓練紀錄表，每張可記錄 10 個動作、每個動作五組。輸入動作名稱或留白，選擇 kg 或 lb，儲存 A4 或美式 Letter PDF。",
+      },
+    },
+  },
+  {
     slug: "printable-yearly-calendar",
     category: "time",
     secondaryCategories: ["pdf"],

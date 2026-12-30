@@ -1,0 +1,20 @@
+{
+  "paper": "Kağıt boyutu",
+  "letter": "ABD Letter",
+  "print": "Yazdır veya PDF olarak kaydet",
+  "title": "Antrenman günlüğü",
+  "unit": "Ağırlık birimi",
+  "names": "Egzersizler (isteğe bağlı)",
+  "hint": "Her satıra bir egzersiz, en fazla 10. Elle yazmak için boş bırakın.",
+  "example": "Örneği yükle",
+  "clear": "Listeyi temizle",
+  "sample": "Squat\nBench press\nBarbell row",
+  "long": "Her egzersiz adı en fazla 28 karakter olmalıdır.",
+  "many": "Sayfa başına en fazla 10 egzersiz girin.",
+  "date": "Tarih",
+  "session": "Seans",
+  "exercise": "Egzersiz",
+  "set": "Set {n}",
+  "legend": "Ağırlık ({unit}) × tekrar",
+  "notes": "Bir sonraki seans için notlar"
+}
