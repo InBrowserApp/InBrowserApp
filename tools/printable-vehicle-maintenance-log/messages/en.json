@@ -1,0 +1,20 @@
+{
+  "paper": "Paper size",
+  "letter": "US Letter",
+  "print": "Print or save as PDF",
+  "title": "Vehicle maintenance log",
+  "vehicle": "Vehicle",
+  "name": "Vehicle (optional)",
+  "hint": "Enter a model or nickname, or leave blank to write by hand.",
+  "long": "Use up to 32 characters for the vehicle.",
+  "unit": "Distance unit",
+  "km": "Kilometers",
+  "miles": "Miles",
+  "date": "Date",
+  "odometer": "Odometer",
+  "work": "Service, repairs and parts",
+  "shop": "Shop or receipt",
+  "cost": "Cost",
+  "due": "Next due",
+  "when": "Date or reading"
+}

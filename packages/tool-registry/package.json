@@ -1197,6 +1197,7 @@
     "@tool/printable-reading-log": "workspace:*",
     "@tool/printable-sleep-diary": "workspace:*",
     "@tool/printable-tape-measure": "workspace:*",
+    "@tool/printable-vehicle-maintenance-log": "workspace:*",
     "@tool/printable-weekly-schedule": "workspace:*",
     "@tool/printable-weekly-timesheet": "workspace:*",
     "@tool/printable-workout-log": "workspace:*",
