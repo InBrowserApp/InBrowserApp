@@ -5799,6 +5799,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "수요의 가격탄력성 계산기",
+    slug: "price-elasticity-of-demand-calculator",
+  },
+  {
+    category: "finance",
     name: "주가순자산비율(PBR) 계산기",
     slug: "price-to-book-ratio-calculator",
   },

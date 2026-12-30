@@ -5799,6 +5799,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "מחשבון גמישות הביקוש למחיר",
+    slug: "price-elasticity-of-demand-calculator",
+  },
+  {
+    category: "finance",
     name: "מחשבון מכפיל הון",
     slug: "price-to-book-ratio-calculator",
   },

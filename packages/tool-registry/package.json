@@ -1166,6 +1166,7 @@
     "@tool/prc-id-validator": "workspace:*",
     "@tool/pregnancy-due-date-calculator": "workspace:*",
     "@tool/prettier-code-formatter": "workspace:*",
+    "@tool/price-elasticity-of-demand-calculator": "workspace:*",
     "@tool/price-to-book-ratio-calculator": "workspace:*",
     "@tool/prime-factorization-calculator": "workspace:*",
     "@tool/print-size-calculator": "workspace:*",

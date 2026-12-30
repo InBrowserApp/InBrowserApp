@@ -1,0 +1,4 @@
+{
+  "name": "Kalkylator för efterfrågans priselasticitet",
+  "description": "Beräkna efterfrågans priselasticitet med mittpunktsmetoden. Jämför två priser och kvantiteter, klassificera efterfrågan och se hur den totala intäkten förändrades."
+}

@@ -5799,6 +5799,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Калькулятор ценовой эластичности спроса",
+    slug: "price-elasticity-of-demand-calculator",
+  },
+  {
+    category: "finance",
     name: "Калькулятор коэффициента P/B",
     slug: "price-to-book-ratio-calculator",
   },

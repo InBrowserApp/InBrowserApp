@@ -5799,6 +5799,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Máy tính độ co giãn của cầu theo giá",
+    slug: "price-elasticity-of-demand-calculator",
+  },
+  {
+    category: "finance",
     name: "Công cụ tính P/B",
     slug: "price-to-book-ratio-calculator",
   },

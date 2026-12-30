@@ -5799,6 +5799,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "حاسبة مرونة الطلب السعرية",
+    slug: "price-elasticity-of-demand-calculator",
+  },
+  {
+    category: "finance",
     name: "حاسبة نسبة السعر إلى القيمة الدفترية",
     slug: "price-to-book-ratio-calculator",
   },

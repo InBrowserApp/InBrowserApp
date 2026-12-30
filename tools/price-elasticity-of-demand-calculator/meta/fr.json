@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur d’élasticité-prix de la demande",
+  "description": "Calculez l’élasticité-prix de la demande avec la méthode du point milieu. Comparez deux prix et quantités, classez la demande et observez l’évolution du chiffre d’affaires."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore dell’elasticità della domanda rispetto al prezzo",
+  "description": "Calcola l’elasticità della domanda rispetto al prezzo con il metodo del punto medio. Confronta due prezzi e quantità, classifica la domanda e osserva la variazione del ricavo totale."
+}

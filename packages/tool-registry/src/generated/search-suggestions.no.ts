@@ -5799,6 +5799,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator for etterspørselens priselastisitet",
+    slug: "price-elasticity-of-demand-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator for pris/bokført verdi",
     slug: "price-to-book-ratio-calculator",
   },

@@ -5799,6 +5799,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "เครื่องคำนวณความยืดหยุ่นของอุปสงค์ต่อราคา",
+    slug: "price-elasticity-of-demand-calculator",
+  },
+  {
+    category: "finance",
     name: "เครื่องคำนวณอัตราส่วนราคาต่อมูลค่าทางบัญชี (P/BV)",
     slug: "price-to-book-ratio-calculator",
   },

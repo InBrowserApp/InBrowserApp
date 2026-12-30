@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator cenowej elastyczności popytu",
+  "description": "Oblicz cenową elastyczność popytu metodą punktu środkowego. Porównaj dwie ceny i ilości, określ rodzaj popytu i sprawdź zmianę całkowitego przychodu."
+}

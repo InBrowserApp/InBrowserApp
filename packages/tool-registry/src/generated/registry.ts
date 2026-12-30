@@ -156197,6 +156197,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["json-formatter", "code-screenshot-generator"],
   },
   {
+    slug: "price-elasticity-of-demand-calculator",
+    category: "finance",
+    icon: "chart-line",
+    tags: [
+      "price elasticity of demand",
+      "PED",
+      "midpoint method",
+      "arc elasticity",
+      "elastic demand",
+      "inelastic demand",
+      "microeconomics",
+      "total revenue",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مرونة الطلب السعرية",
+        description:
+          "احسب مرونة الطلب السعرية بطريقة نقطة المنتصف. قارن بين سعرين وكميتين، وصنّف الطلب، واطّلع على تغير الإيراد الكلي.",
+      },
+      de: {
+        name: "Preiselastizität der Nachfrage berechnen",
+        description:
+          "Berechnen Sie die Preiselastizität der Nachfrage mit der Mittelpunktmethode. Vergleichen Sie zwei Preise und Mengen, ordnen Sie die Nachfrage ein und sehen Sie, wie sich der Umsatz verändert hat.",
+      },
+      en: {
+        name: "Price Elasticity of Demand Calculator",
+        description:
+          "Calculate price elasticity of demand with the midpoint method. Compare two prices and quantities, classify demand and see how total revenue changed.",
+      },
+      es: {
+        name: "Calculadora de elasticidad precio de la demanda",
+        description:
+          "Calcula la elasticidad precio de la demanda con el método del punto medio. Compara dos precios y cantidades, clasifica la demanda y observa cómo cambian los ingresos totales.",
+      },
+      fr: {
+        name: "Calculateur d’élasticité-prix de la demande",
+        description:
+          "Calculez l’élasticité-prix de la demande avec la méthode du point milieu. Comparez deux prix et quantités, classez la demande et observez l’évolution du chiffre d’affaires.",
+      },
+      he: {
+        name: "מחשבון גמישות הביקוש למחיר",
+        description:
+          "חשבו את גמישות הביקוש למחיר בשיטת נקודת האמצע. השוו בין שני מחירים וכמויות, סווגו את הביקוש וראו את השינוי בפדיון הכולל.",
+      },
+      hi: {
+        name: "मांग की कीमत लोच कैलकुलेटर",
+        description:
+          "मध्यबिंदु विधि से मांग की कीमत लोच निकालें। दो कीमतों और मात्राओं की तुलना करें, मांग का वर्गीकरण करें और कुल राजस्व में बदलाव देखें।",
+      },
+      id: {
+        name: "Kalkulator Elastisitas Harga Permintaan",
+        description:
+          "Hitung elastisitas harga permintaan dengan metode titik tengah. Bandingkan dua harga dan jumlah, tentukan jenis elastisitas, dan lihat perubahan penerimaan total.",
+      },
+      it: {
+        name: "Calcolatore dell’elasticità della domanda rispetto al prezzo",
+        description:
+          "Calcola l’elasticità della domanda rispetto al prezzo con il metodo del punto medio. Confronta due prezzi e quantità, classifica la domanda e osserva la variazione del ricavo totale.",
+      },
+      ja: {
+        name: "需要の価格弾力性計算機",
+        description:
+          "中点法で需要の価格弾力性を計算します。2組の価格と数量を比較し、需要の弾力性と総収入の変化を確認できます。",
+      },
+      ko: {
+        name: "수요의 가격탄력성 계산기",
+        description:
+          "중점법으로 수요의 가격탄력성을 계산합니다. 두 가격과 수량을 비교해 수요의 탄력성과 총수입의 변화를 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Keanjalan Harga Permintaan",
+        description:
+          "Kira keanjalan harga permintaan menggunakan kaedah titik tengah. Bandingkan dua harga dan kuantiti, kelaskan permintaan dan lihat perubahan jumlah hasil.",
+      },
+      nl: {
+        name: "Calculator voor prijselasticiteit van de vraag",
+        description:
+          "Bereken de prijselasticiteit van de vraag met de middelpuntmethode. Vergelijk twee prijzen en hoeveelheden, classificeer de vraag en bekijk de verandering in de totale omzet.",
+      },
+      no: {
+        name: "Kalkulator for etterspørselens priselastisitet",
+        description:
+          "Beregn etterspørselens priselastisitet med midtpunktmetoden. Sammenlign to priser og mengder, klassifiser etterspørselen og se hvordan salgsinntekten endret seg.",
+      },
+      pl: {
+        name: "Kalkulator cenowej elastyczności popytu",
+        description:
+          "Oblicz cenową elastyczność popytu metodą punktu środkowego. Porównaj dwie ceny i ilości, określ rodzaj popytu i sprawdź zmianę całkowitego przychodu.",
+      },
+      pt: {
+        name: "Calculadora da elasticidade-preço da procura",
+        description:
+          "Calcule a elasticidade-preço da procura pelo método do ponto médio. Compare dois preços e quantidades, classifique a procura e veja como variou a receita total.",
+      },
+      ru: {
+        name: "Калькулятор ценовой эластичности спроса",
+        description:
+          "Рассчитайте ценовую эластичность спроса методом средней точки. Сравните две цены и объёмы спроса, определите тип спроса и узнайте, как изменилась выручка.",
+      },
+      sv: {
+        name: "Kalkylator för efterfrågans priselasticitet",
+        description:
+          "Beräkna efterfrågans priselasticitet med mittpunktsmetoden. Jämför två priser och kvantiteter, klassificera efterfrågan och se hur den totala intäkten förändrades.",
+      },
+      th: {
+        name: "เครื่องคำนวณความยืดหยุ่นของอุปสงค์ต่อราคา",
+        description:
+          "คำนวณความยืดหยุ่นของอุปสงค์ต่อราคาด้วยวิธีจุดกึ่งกลาง เปรียบเทียบราคาและปริมาณสองชุดเพื่อจำแนกอุปสงค์และดูการเปลี่ยนแปลงของรายรับรวม",
+      },
+      tr: {
+        name: "Talebin fiyat esnekliği hesaplayıcı",
+        description:
+          "Orta nokta yöntemiyle talebin fiyat esnekliğini hesaplayın. İki fiyatı ve miktarı karşılaştırın, talebi sınıflandırın ve toplam hasılatın nasıl değiştiğini görün.",
+      },
+      vi: {
+        name: "Máy tính độ co giãn của cầu theo giá",
+        description:
+          "Tính độ co giãn của cầu theo giá bằng phương pháp trung điểm. So sánh hai mức giá và lượng cầu, phân loại độ co giãn và xem tổng doanh thu thay đổi.",
+      },
+      "zh-CN": {
+        name: "需求价格弹性计算器",
+        description:
+          "使用中点法计算需求价格弹性。比较两组价格和数量，判断需求弹性并查看总收入的变化。",
+      },
+      "zh-TW": {
+        name: "需求價格彈性計算機",
+        description:
+          "使用中點法計算需求價格彈性。比較兩組價格與數量，判斷需求彈性並查看總收入的變化。",
+      },
+    },
+    relatedGroups: ["pricing-calculations"],
+    relatedTools: [
+      "percentage-change-calculator",
+      "gross-margin-markup-calculator",
+      "break-even-calculator",
+      "discount-calculator",
+    ],
+  },
+  {
     slug: "price-to-book-ratio-calculator",
     category: "finance",
     icon: "landmark",
@@ -379939,6 +380078,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["code-formatting"],
     relatedTools: ["json-formatter", "code-screenshot-generator"],
+  },
+  "price-elasticity-of-demand-calculator": {
+    slug: "price-elasticity-of-demand-calculator",
+    category: "finance",
+    icon: "chart-line",
+    tags: [
+      "price elasticity of demand",
+      "PED",
+      "midpoint method",
+      "arc elasticity",
+      "elastic demand",
+      "inelastic demand",
+      "microeconomics",
+      "total revenue",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مرونة الطلب السعرية",
+        description:
+          "احسب مرونة الطلب السعرية بطريقة نقطة المنتصف. قارن بين سعرين وكميتين، وصنّف الطلب، واطّلع على تغير الإيراد الكلي.",
+      },
+      de: {
+        name: "Preiselastizität der Nachfrage berechnen",
+        description:
+          "Berechnen Sie die Preiselastizität der Nachfrage mit der Mittelpunktmethode. Vergleichen Sie zwei Preise und Mengen, ordnen Sie die Nachfrage ein und sehen Sie, wie sich der Umsatz verändert hat.",
+      },
+      en: {
+        name: "Price Elasticity of Demand Calculator",
+        description:
+          "Calculate price elasticity of demand with the midpoint method. Compare two prices and quantities, classify demand and see how total revenue changed.",
+      },
+      es: {
+        name: "Calculadora de elasticidad precio de la demanda",
+        description:
+          "Calcula la elasticidad precio de la demanda con el método del punto medio. Compara dos precios y cantidades, clasifica la demanda y observa cómo cambian los ingresos totales.",
+      },
+      fr: {
+        name: "Calculateur d’élasticité-prix de la demande",
+        description:
+          "Calculez l’élasticité-prix de la demande avec la méthode du point milieu. Comparez deux prix et quantités, classez la demande et observez l’évolution du chiffre d’affaires.",
+      },
+      he: {
+        name: "מחשבון גמישות הביקוש למחיר",
+        description:
+          "חשבו את גמישות הביקוש למחיר בשיטת נקודת האמצע. השוו בין שני מחירים וכמויות, סווגו את הביקוש וראו את השינוי בפדיון הכולל.",
+      },
+      hi: {
+        name: "मांग की कीमत लोच कैलकुलेटर",
+        description:
+          "मध्यबिंदु विधि से मांग की कीमत लोच निकालें। दो कीमतों और मात्राओं की तुलना करें, मांग का वर्गीकरण करें और कुल राजस्व में बदलाव देखें।",
+      },
+      id: {
+        name: "Kalkulator Elastisitas Harga Permintaan",
+        description:
+          "Hitung elastisitas harga permintaan dengan metode titik tengah. Bandingkan dua harga dan jumlah, tentukan jenis elastisitas, dan lihat perubahan penerimaan total.",
+      },
+      it: {
+        name: "Calcolatore dell’elasticità della domanda rispetto al prezzo",
+        description:
+          "Calcola l’elasticità della domanda rispetto al prezzo con il metodo del punto medio. Confronta due prezzi e quantità, classifica la domanda e osserva la variazione del ricavo totale.",
+      },
+      ja: {
+        name: "需要の価格弾力性計算機",
+        description:
+          "中点法で需要の価格弾力性を計算します。2組の価格と数量を比較し、需要の弾力性と総収入の変化を確認できます。",
+      },
+      ko: {
+        name: "수요의 가격탄력성 계산기",
+        description:
+          "중점법으로 수요의 가격탄력성을 계산합니다. 두 가격과 수량을 비교해 수요의 탄력성과 총수입의 변화를 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Keanjalan Harga Permintaan",
+        description:
+          "Kira keanjalan harga permintaan menggunakan kaedah titik tengah. Bandingkan dua harga dan kuantiti, kelaskan permintaan dan lihat perubahan jumlah hasil.",
+      },
+      nl: {
+        name: "Calculator voor prijselasticiteit van de vraag",
+        description:
+          "Bereken de prijselasticiteit van de vraag met de middelpuntmethode. Vergelijk twee prijzen en hoeveelheden, classificeer de vraag en bekijk de verandering in de totale omzet.",
+      },
+      no: {
+        name: "Kalkulator for etterspørselens priselastisitet",
+        description:
+          "Beregn etterspørselens priselastisitet med midtpunktmetoden. Sammenlign to priser og mengder, klassifiser etterspørselen og se hvordan salgsinntekten endret seg.",
+      },
+      pl: {
+        name: "Kalkulator cenowej elastyczności popytu",
+        description:
+          "Oblicz cenową elastyczność popytu metodą punktu środkowego. Porównaj dwie ceny i ilości, określ rodzaj popytu i sprawdź zmianę całkowitego przychodu.",
+      },
+      pt: {
+        name: "Calculadora da elasticidade-preço da procura",
+        description:
+          "Calcule a elasticidade-preço da procura pelo método do ponto médio. Compare dois preços e quantidades, classifique a procura e veja como variou a receita total.",
+      },
+      ru: {
+        name: "Калькулятор ценовой эластичности спроса",
+        description:
+          "Рассчитайте ценовую эластичность спроса методом средней точки. Сравните две цены и объёмы спроса, определите тип спроса и узнайте, как изменилась выручка.",
+      },
+      sv: {
+        name: "Kalkylator för efterfrågans priselasticitet",
+        description:
+          "Beräkna efterfrågans priselasticitet med mittpunktsmetoden. Jämför två priser och kvantiteter, klassificera efterfrågan och se hur den totala intäkten förändrades.",
+      },
+      th: {
+        name: "เครื่องคำนวณความยืดหยุ่นของอุปสงค์ต่อราคา",
+        description:
+          "คำนวณความยืดหยุ่นของอุปสงค์ต่อราคาด้วยวิธีจุดกึ่งกลาง เปรียบเทียบราคาและปริมาณสองชุดเพื่อจำแนกอุปสงค์และดูการเปลี่ยนแปลงของรายรับรวม",
+      },
+      tr: {
+        name: "Talebin fiyat esnekliği hesaplayıcı",
+        description:
+          "Orta nokta yöntemiyle talebin fiyat esnekliğini hesaplayın. İki fiyatı ve miktarı karşılaştırın, talebi sınıflandırın ve toplam hasılatın nasıl değiştiğini görün.",
+      },
+      vi: {
+        name: "Máy tính độ co giãn của cầu theo giá",
+        description:
+          "Tính độ co giãn của cầu theo giá bằng phương pháp trung điểm. So sánh hai mức giá và lượng cầu, phân loại độ co giãn và xem tổng doanh thu thay đổi.",
+      },
+      "zh-CN": {
+        name: "需求价格弹性计算器",
+        description:
+          "使用中点法计算需求价格弹性。比较两组价格和数量，判断需求弹性并查看总收入的变化。",
+      },
+      "zh-TW": {
+        name: "需求價格彈性計算機",
+        description:
+          "使用中點法計算需求價格彈性。比較兩組價格與數量，判斷需求彈性並查看總收入的變化。",
+      },
+    },
+    relatedGroups: ["pricing-calculations"],
+    relatedTools: [
+      "percentage-change-calculator",
+      "gross-margin-markup-calculator",
+      "break-even-calculator",
+      "discount-calculator",
+    ],
   },
   "price-to-book-ratio-calculator": {
     slug: "price-to-book-ratio-calculator",

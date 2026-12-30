@@ -5799,6 +5799,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Talebin fiyat esnekliği hesaplayıcı",
+    slug: "price-elasticity-of-demand-calculator",
+  },
+  {
+    category: "finance",
     name: "Piyasa Değeri / Defter Değeri Oranı Hesaplama",
     slug: "price-to-book-ratio-calculator",
   },

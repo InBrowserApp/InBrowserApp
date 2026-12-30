@@ -5799,6 +5799,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calculator voor prijselasticiteit van de vraag",
+    slug: "price-elasticity-of-demand-calculator",
+  },
+  {
+    category: "finance",
     name: "Koers-boekwaardeverhouding berekenen",
     slug: "price-to-book-ratio-calculator",
   },

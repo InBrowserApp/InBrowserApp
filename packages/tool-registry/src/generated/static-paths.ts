@@ -106630,6 +106630,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "price-elasticity-of-demand-calculator",
+    language: "ar",
+  },
+  {
+    slug: "price-elasticity-of-demand-calculator",
+    language: "de",
+  },
+  {
+    slug: "price-elasticity-of-demand-calculator",
+    language: "en",
+  },
+  {
+    slug: "price-elasticity-of-demand-calculator",
+    language: "es",
+  },
+  {
+    slug: "price-elasticity-of-demand-calculator",
+    language: "fr",
+  },
+  {
+    slug: "price-elasticity-of-demand-calculator",
+    language: "he",
+  },
+  {
+    slug: "price-elasticity-of-demand-calculator",
+    language: "hi",
+  },
+  {
+    slug: "price-elasticity-of-demand-calculator",
+    language: "id",
+  },
+  {
+    slug: "price-elasticity-of-demand-calculator",
+    language: "it",
+  },
+  {
+    slug: "price-elasticity-of-demand-calculator",
+    language: "ja",
+  },
+  {
+    slug: "price-elasticity-of-demand-calculator",
+    language: "ko",
+  },
+  {
+    slug: "price-elasticity-of-demand-calculator",
+    language: "ms",
+  },
+  {
+    slug: "price-elasticity-of-demand-calculator",
+    language: "nl",
+  },
+  {
+    slug: "price-elasticity-of-demand-calculator",
+    language: "no",
+  },
+  {
+    slug: "price-elasticity-of-demand-calculator",
+    language: "pl",
+  },
+  {
+    slug: "price-elasticity-of-demand-calculator",
+    language: "pt",
+  },
+  {
+    slug: "price-elasticity-of-demand-calculator",
+    language: "ru",
+  },
+  {
+    slug: "price-elasticity-of-demand-calculator",
+    language: "sv",
+  },
+  {
+    slug: "price-elasticity-of-demand-calculator",
+    language: "th",
+  },
+  {
+    slug: "price-elasticity-of-demand-calculator",
+    language: "tr",
+  },
+  {
+    slug: "price-elasticity-of-demand-calculator",
+    language: "vi",
+  },
+  {
+    slug: "price-elasticity-of-demand-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "price-elasticity-of-demand-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "price-to-book-ratio-calculator",
     language: "ar",
   },

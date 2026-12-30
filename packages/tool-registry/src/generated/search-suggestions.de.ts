@@ -5799,6 +5799,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Preiselastizität der Nachfrage berechnen",
+    slug: "price-elasticity-of-demand-calculator",
+  },
+  {
+    category: "finance",
     name: "Kurs-Buchwert-Verhältnis berechnen",
     slug: "price-to-book-ratio-calculator",
   },
