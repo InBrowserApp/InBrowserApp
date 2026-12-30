@@ -12,4 +12,6 @@ Lima nama kolom tetap sama di semua bahasa. `Date` menyimpan teks header dan zon
 
 Impor berkas sebagai UTF-8 dengan pemisah koma. Pilih kolom teks agar tanggal tetap seperti tertulis. Apostrof melindungi teks yang dapat dibaca sebagai rumus spreadsheet. CSV masih dapat mengungkap alamat dan subjek pribadi.
 
+Bandingkan jumlahnya dengan jumlah pesan satu per satu di aplikasi email. Baris pemisah yang rusak dapat menyebabkan pesan terlewat. Alat ini membaca hingga 64 KiB header per pesan.
+
 Isi pesan dan lampiran tidak disertakan. Untuk membaca email lengkap, gunakan [penampil MBOX](../mbox-viewer/). Untuk berkas EML, EMLX, atau MSG terpisah, gunakan [konverter email ke CSV](../email-to-csv-converter/).

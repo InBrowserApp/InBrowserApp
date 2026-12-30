@@ -12,4 +12,6 @@ Lima nama lajur kekal sama dalam semua bahasa. `Date` mengekalkan teks pengepala
 
 Import fail sebagai UTF-8 dengan pemisah koma. Pilih lajur teks untuk mengekalkan tarikh seperti ditulis. Apostrof melindungi teks yang boleh dibaca sebagai formula hamparan. CSV masih boleh mendedahkan alamat dan subjek peribadi.
 
+Bandingkan jumlah ini dengan bilangan mesej individu dalam aplikasi e-mel. Baris pemisah yang rosak boleh menyebabkan mesej terlepas. Alat ini membaca sehingga 64 KiB pengepala bagi setiap mesej.
+
 Isi mesej dan lampiran tidak disertakan. Untuk membaca e-mel penuh, gunakan [pemapar MBOX](../mbox-viewer/). Untuk fail EML, EMLX atau MSG berasingan, gunakan [penukar e-mel ke CSV](../email-to-csv-converter/).

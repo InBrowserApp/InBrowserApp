@@ -12,4 +12,6 @@ Os cinco nomes de coluna permanecem iguais em todos os idiomas. `Date` mantém o
 
 Importe o arquivo como UTF-8 usando vírgula como separador. Escolha colunas de texto para preservar as datas como foram escritas. Um apóstrofo protege o texto que poderia ser interpretado como fórmula de planilha. O CSV ainda pode revelar endereços e assuntos privados.
 
+Compare a contagem com o número de mensagens individuais no aplicativo de e-mail. Separadores danificados podem ocultar mensagens. O conversor lê até 64 KiB de cabeçalhos por mensagem.
+
 Corpos de mensagens e anexos são excluídos. Para ler o e-mail completo, use o [visualizador de MBOX](../mbox-viewer/). Para arquivos EML, EMLX ou MSG separados, use o [conversor de e-mail para CSV](../email-to-csv-converter/).

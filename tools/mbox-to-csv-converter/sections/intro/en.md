@@ -12,4 +12,6 @@ The five column names stay the same across languages. `Date` keeps the header te
 
 Import the file as UTF-8 with a comma separator. Choose text columns to preserve dates as written. An apostrophe protects text that could be read as a spreadsheet formula. The CSV can still reveal private addresses and subjects.
 
+If the count looks low, compare it with individual messages in your mail app. Damaged message separators can hide a message. The converter reads up to 64 KiB of headers per message.
+
 Bodies and attachments are excluded. To read the full email, use the [MBOX Viewer](../mbox-viewer/). For separate EML, EMLX or MSG files, use the [Email to CSV Converter](../email-to-csv-converter/).

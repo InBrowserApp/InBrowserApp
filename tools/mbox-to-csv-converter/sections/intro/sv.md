@@ -12,4 +12,6 @@ De fem kolumnnamnen är desamma på alla språk. `Date` behåller datumtext och 
 
 Importera filen som UTF-8 med kommatecken som avgränsare. Välj textformat för att behålla datumens skrivsätt. En inledande apostrof skyddar text som kan tolkas som en formel. CSV-filen kan fortfarande röja privata adresser och ämnen.
 
+Jämför antalet med de enskilda meddelandena i e-postprogrammet. Skadade avgränsningsrader kan göra att meddelanden saknas. Verktyget läser upp till 64 KiB rubrikfält per meddelande.
+
 Meddelandetext och bilagor utelämnas. Läs hela meddelandet i [MBOX-visaren](../mbox-viewer/). För enskilda EML-, EMLX- eller MSG-filer använder du [konverteraren för e-post till CSV](../email-to-csv-converter/).

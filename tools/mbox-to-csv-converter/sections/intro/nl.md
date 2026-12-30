@@ -12,4 +12,6 @@ De vijf kolomnamen blijven in elke taal gelijk. `Date` behoudt de datumtekst en 
 
 Importeer als UTF-8 met een komma als scheidingsteken. Kies tekstkolommen om de datums ongewijzigd te laten. Een apostrof vooraan beschermt tekst die als formule kan worden gelezen. De CSV kan nog steeds privégegevens in adressen en onderwerpen bevatten.
 
+Vergelijk het aantal met de losse berichten in je mailprogramma. Door beschadigde scheidingsregels kunnen berichten ontbreken. Per bericht wordt maximaal 64 KiB aan berichtkoppen gelezen.
+
 De berichttekst en bijlagen worden weggelaten. Lees volledige berichten in de [MBOX-viewer](../mbox-viewer/). Gebruik voor losse EML-, EMLX- of MSG-bestanden de [converter van e-mail naar CSV](../email-to-csv-converter/).

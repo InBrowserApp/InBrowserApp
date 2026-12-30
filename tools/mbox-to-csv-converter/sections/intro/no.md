@@ -12,4 +12,6 @@ De fem kolonnenavnene er like på alle språk. `Date` beholder datoteksten og ti
 
 Importer filen som UTF-8 med komma som skilletegn. Velg tekstformat for å bevare datoene slik de er skrevet. En apostrof foran beskytter tekst som kan tolkes som en formel. CSV-filen kan fortsatt røpe private adresser og emner.
 
+Sammenlign antallet med enkeltmeldingene i e-postprogrammet. Skadde skillelinjer kan føre til at meldinger mangler. Verktøyet leser opptil 64 KiB med meldingshoder per melding.
+
 Meldingstekst og vedlegg tas ikke med. Les hele meldingen i [MBOX-visningen](../mbox-viewer/). For enkeltfiler i EML-, EMLX- eller MSG-format bruker du [e-post til CSV](../email-to-csv-converter/).

@@ -12,4 +12,6 @@ Năm tên cột giữ nguyên trong mọi ngôn ngữ. `Date` giữ văn bản t
 
 Nhập tệp dưới dạng UTF-8 với dấu phẩy làm dấu phân cách. Chọn cột văn bản để giữ nguyên cách viết ngày. Dấu nháy đơn bảo vệ văn bản có thể bị hiểu là công thức bảng tính. CSV vẫn có thể tiết lộ địa chỉ và chủ đề riêng tư.
 
+Đối chiếu số lượng với từng thư trong ứng dụng email. Dòng phân cách bị hỏng có thể khiến một số thư bị bỏ qua. Công cụ đọc tối đa 64 KiB ở phần đầu mỗi thư.
+
 Nội dung thư và tệp đính kèm không được đưa vào. Để đọc toàn bộ email, dùng [trình xem MBOX](../mbox-viewer/). Với các tệp EML, EMLX hoặc MSG riêng lẻ, dùng [công cụ chuyển email sang CSV](../email-to-csv-converter/).

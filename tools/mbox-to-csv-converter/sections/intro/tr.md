@@ -12,4 +12,6 @@ Beş sütun adı tüm dillerde aynı kalır. `Date`, başlık metnini ve saat di
 
 Dosyayı virgül ayırıcısıyla UTF-8 olarak içe aktarın. Tarihleri yazıldıkları gibi korumak için metin sütunlarını seçin. Kesme işareti, elektronik tablo formülü olarak yorumlanabilecek metni korur. CSV yine de özel adresleri ve konuları açığa çıkarabilir.
 
+Sayıyı e-posta uygulamanızdaki tek tek iletilerin sayısıyla karşılaştırın. Bozuk ayırıcılar bazı iletilerin atlanmasına neden olabilir. Her iletinin en fazla 64 KiB boyutundaki üst bilgileri okunur.
+
 İleti gövdeleri ve ekler dahil edilmez. E-postanın tamamını okumak için [MBOX görüntüleyiciyi](../mbox-viewer/) kullanın. Ayrı EML, EMLX veya MSG dosyaları için [e-postadan CSV'ye dönüştürücüyü](../email-to-csv-converter/) kullanın.

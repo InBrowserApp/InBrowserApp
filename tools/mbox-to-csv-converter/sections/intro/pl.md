@@ -12,4 +12,6 @@ Nazwy pięciu kolumn są takie same we wszystkich językach. `Date` zachowuje or
 
 Importuj plik w kodowaniu UTF-8 z przecinkiem jako separatorem. Ustaw kolumny jako tekstowe, aby zachować oryginalne daty. Początkowy apostrof chroni tekst, który mógłby zostać odczytany jako formuła. CSV nadal może ujawniać prywatne adresy i tematy.
 
+Porównaj wynik z liczbą pojedynczych wiadomości w programie pocztowym. Uszkodzone separatory mogą powodować pomijanie wiadomości. Konwerter odczytuje do 64 KiB nagłówków każdej wiadomości.
+
 Eksport pomija treść i załączniki. Pełne wiadomości przeczytasz w [przeglądarce MBOX](../mbox-viewer/). Do pojedynczych plików EML, EMLX lub MSG użyj [konwertera e-maili na CSV](../email-to-csv-converter/).

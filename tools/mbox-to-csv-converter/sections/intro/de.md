@@ -12,4 +12,6 @@ Die fünf Spaltennamen sind in allen Sprachen gleich. `Date` bewahrt den Datumst
 
 Importiere die Datei als UTF-8 mit Komma als Trennzeichen. Wähle das Textformat, damit Datumsangaben unverändert bleiben. Ein vorangestellter Apostroph schützt vor der Auswertung als Formel. Die CSV kann private Adressen und Betreffzeilen enthalten.
 
+Vergleiche die Anzahl mit den einzelnen Nachrichten im Mailprogramm. Bei beschädigten Trennzeilen können Nachrichten fehlen. Pro Nachricht werden bis zu 64 KiB Kopfzeilen gelesen.
+
 Nachrichtentexte und Anhänge fehlen im Export. Lies vollständige E-Mails im [MBOX-Viewer](../mbox-viewer/). Für einzelne EML-, EMLX- oder MSG-Dateien nutze den [E-Mail-zu-CSV-Konverter](../email-to-csv-converter/).

@@ -12,4 +12,6 @@ Les cinq noms de colonnes restent identiques dans toutes les langues. `Date` con
 
 Importez le fichier en UTF-8 avec une virgule comme séparateur. Choisissez des colonnes de texte pour conserver les dates telles qu’elles sont écrites. Une apostrophe protège le texte qui pourrait être interprété comme une formule de tableur. Le CSV peut révéler des adresses et objets privés.
 
+Comparez le nombre obtenu avec celui des messages individuels dans votre messagerie. Un séparateur endommagé peut masquer un message. La lecture des en-têtes est limitée à 64 Kio par message.
+
 Les corps des messages et les pièces jointes sont exclus. Pour lire l’e-mail complet, utilisez la [visionneuse MBOX](../mbox-viewer/). Pour des fichiers EML, EMLX ou MSG séparés, utilisez le [convertisseur d’e-mails en CSV](../email-to-csv-converter/).
