@@ -1244,6 +1244,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Penukar Penanda Halaman Chrome kepada HTML",
+    slug: "chrome-bookmarks-to-html-converter",
+  },
+  {
+    category: "web",
     name: "Penukar Sejarah Chrome kepada CSV",
     slug: "chrome-history-to-csv-converter",
   },

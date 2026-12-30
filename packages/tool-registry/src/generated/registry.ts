@@ -33545,6 +33545,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["metronome", "microphone-test"],
   },
   {
+    slug: "chrome-bookmarks-to-html-converter",
+    category: "web",
+    icon: "bookmark",
+    tags: [
+      "Chrome bookmarks recovery",
+      "Bookmarks.bak",
+      "JSON to HTML bookmarks",
+      "Edge favorites",
+      "Chromium",
+      "Netscape bookmarks",
+      "browser migration",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل إشارات Chrome المرجعية إلى HTML",
+        description:
+          "حوّل ملف Bookmarks أو Bookmarks.bak من Chrome أو Edge إلى ملف HTML قابل للاستيراد. عاين الروابط والمجلدات على جهازك دون فتح الملف الشخصي القديم.",
+      },
+      de: {
+        name: "Chrome-Lesezeichen in HTML umwandeln",
+        description:
+          "Wandle Bookmarks oder Bookmarks.bak aus Chrome oder Edge in eine importierbare HTML-Datei um. Prüfe Links und Ordner lokal, ohne das alte Browserprofil zu öffnen.",
+      },
+      en: {
+        name: "Chrome Bookmarks to HTML Converter",
+        description:
+          "Convert a Chrome or Edge Bookmarks or Bookmarks.bak file to importable HTML. Preview links and folders locally without opening the old browser profile.",
+      },
+      es: {
+        name: "Convertidor de marcadores de Chrome a HTML",
+        description:
+          "Convierte un archivo Bookmarks o Bookmarks.bak de Chrome o Edge en HTML para importarlo. Revisa enlaces y carpetas en tu dispositivo sin abrir el perfil anterior.",
+      },
+      fr: {
+        name: "Convertisseur de favoris Chrome en HTML",
+        description:
+          "Convertissez le fichier Bookmarks ou Bookmarks.bak de Chrome ou Edge en HTML prêt à importer. Vérifiez les liens et dossiers en local sans ouvrir l’ancien profil.",
+      },
+      he: {
+        name: "המרת סימניות Chrome ל־HTML",
+        description:
+          "המירו קובץ Bookmarks או Bookmarks.bak של Chrome או Edge לקובץ HTML שאפשר לייבא. בדקו קישורים ותיקיות במכשיר בלי לפתוח את פרופיל הדפדפן הישן.",
+      },
+      hi: {
+        name: "Chrome बुकमार्क से HTML कन्वर्टर",
+        description:
+          "Chrome या Edge की Bookmarks या Bookmarks.bak फ़ाइल को इंपोर्ट करने योग्य HTML में बदलें। पुरानी ब्राउज़र प्रोफ़ाइल खोले बिना डिवाइस पर लिंक और फ़ोल्डर देखें।",
+      },
+      id: {
+        name: "Konverter Bookmark Chrome ke HTML",
+        description:
+          "Ubah file Bookmarks atau Bookmarks.bak dari Chrome atau Edge menjadi HTML yang bisa diimpor. Tinjau tautan dan folder di perangkat tanpa membuka profil browser lama.",
+      },
+      it: {
+        name: "Convertitore di segnalibri Chrome in HTML",
+        description:
+          "Converti il file Bookmarks o Bookmarks.bak di Chrome o Edge in HTML da importare. Controlla link e cartelle in locale senza aprire il vecchio profilo del browser.",
+      },
+      ja: {
+        name: "ChromeのブックマークをHTMLに変換",
+        description:
+          "ChromeやEdgeのBookmarksまたはBookmarks.bakを、インポートできるHTMLに変換します。以前のブラウザプロファイルを開かずに、リンクとフォルダを端末上で確認できます。",
+      },
+      ko: {
+        name: "Chrome 북마크 HTML 변환기",
+        description:
+          "Chrome 또는 Edge의 Bookmarks나 Bookmarks.bak 파일을 가져올 수 있는 HTML로 변환하세요. 이전 브라우저 프로필을 열지 않고 기기에서 링크와 폴더를 미리 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar Penanda Halaman Chrome kepada HTML",
+        description:
+          "Tukar fail Bookmarks atau Bookmarks.bak daripada Chrome atau Edge kepada HTML untuk diimport. Semak pautan dan folder pada peranti tanpa membuka profil pelayar lama.",
+      },
+      nl: {
+        name: "Chrome-bladwijzers naar HTML converteren",
+        description:
+          "Zet Bookmarks of Bookmarks.bak uit Chrome of Edge om in een importeerbaar HTML-bestand. Bekijk links en mappen lokaal zonder het oude browserprofiel te openen.",
+      },
+      no: {
+        name: "Konverter Chrome-bokmerker til HTML",
+        description:
+          "Gjør Bookmarks eller Bookmarks.bak fra Chrome eller Edge om til en HTML-fil du kan importere. Se lenker og mapper lokalt uten å åpne den gamle nettleserprofilen.",
+      },
+      pl: {
+        name: "Konwerter zakładek Chrome na HTML",
+        description:
+          "Zamień plik Bookmarks lub Bookmarks.bak z Chrome albo Edge na HTML do importu. Sprawdź linki i foldery na urządzeniu bez otwierania starego profilu przeglądarki.",
+      },
+      pt: {
+        name: "Conversor de favoritos do Chrome para HTML",
+        description:
+          "Converta o arquivo Bookmarks ou Bookmarks.bak do Chrome ou Edge em HTML para importar. Veja links e pastas no dispositivo sem abrir o perfil antigo do navegador.",
+      },
+      ru: {
+        name: "Конвертер закладок Chrome в HTML",
+        description:
+          "Преобразуйте файл Bookmarks или Bookmarks.bak из Chrome или Edge в HTML для импорта. Проверьте ссылки и папки на устройстве, не открывая старый профиль браузера.",
+      },
+      sv: {
+        name: "Konvertera Chrome-bokmärken till HTML",
+        description:
+          "Gör om Bookmarks eller Bookmarks.bak från Chrome eller Edge till en HTML-fil för import. Granska länkar och mappar lokalt utan att öppna den gamla webbläsarprofilen.",
+      },
+      th: {
+        name: "แปลงบุ๊กมาร์ก Chrome เป็น HTML",
+        description:
+          "แปลงไฟล์ Bookmarks หรือ Bookmarks.bak จาก Chrome หรือ Edge เป็น HTML ที่นำเข้าได้ ดูตัวอย่างลิงก์และโฟลเดอร์บนอุปกรณ์โดยไม่ต้องเปิดโปรไฟล์เบราว์เซอร์เดิม",
+      },
+      tr: {
+        name: "Chrome Yer İmlerini HTML’ye Dönüştürme",
+        description:
+          "Chrome veya Edge’deki Bookmarks ya da Bookmarks.bak dosyasını içe aktarılabilir HTML’ye dönüştürün. Eski tarayıcı profilini açmadan bağlantıları ve klasörleri cihazınızda inceleyin.",
+      },
+      vi: {
+        name: "Chuyển dấu trang Chrome sang HTML",
+        description:
+          "Chuyển tệp Bookmarks hoặc Bookmarks.bak từ Chrome hay Edge sang HTML để nhập vào trình duyệt. Xem trước liên kết và thư mục trên thiết bị mà không cần mở hồ sơ cũ.",
+      },
+      "zh-CN": {
+        name: "Chrome 书签转 HTML",
+        description:
+          "将 Chrome 或 Edge 的 Bookmarks 或 Bookmarks.bak 文件转换为可导入浏览器的 HTML 文件。无需打开旧的浏览器配置文件，即可在本地预览链接和文件夹。",
+      },
+      "zh-TW": {
+        name: "Chrome 書籤轉 HTML",
+        description:
+          "將 Chrome 或 Edge 的 Bookmarks 或 Bookmarks.bak 檔案轉成可匯入瀏覽器的 HTML 檔。不必開啟舊的瀏覽器設定檔，就能在本機預覽連結和資料夾。",
+      },
+    },
+    relatedGroups: ["urls"],
+    relatedTools: [
+      "bookmarks-to-csv-converter",
+      "bookmarks-html-generator",
+      "chrome-history-to-csv-converter",
+    ],
+  },
+  {
     slug: "chrome-history-to-csv-converter",
     category: "web",
     secondaryCategories: ["spreadsheet"],
@@ -257426,6 +257563,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["music-practice"],
     relatedTools: ["metronome", "microphone-test"],
+  },
+  "chrome-bookmarks-to-html-converter": {
+    slug: "chrome-bookmarks-to-html-converter",
+    category: "web",
+    icon: "bookmark",
+    tags: [
+      "Chrome bookmarks recovery",
+      "Bookmarks.bak",
+      "JSON to HTML bookmarks",
+      "Edge favorites",
+      "Chromium",
+      "Netscape bookmarks",
+      "browser migration",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل إشارات Chrome المرجعية إلى HTML",
+        description:
+          "حوّل ملف Bookmarks أو Bookmarks.bak من Chrome أو Edge إلى ملف HTML قابل للاستيراد. عاين الروابط والمجلدات على جهازك دون فتح الملف الشخصي القديم.",
+      },
+      de: {
+        name: "Chrome-Lesezeichen in HTML umwandeln",
+        description:
+          "Wandle Bookmarks oder Bookmarks.bak aus Chrome oder Edge in eine importierbare HTML-Datei um. Prüfe Links und Ordner lokal, ohne das alte Browserprofil zu öffnen.",
+      },
+      en: {
+        name: "Chrome Bookmarks to HTML Converter",
+        description:
+          "Convert a Chrome or Edge Bookmarks or Bookmarks.bak file to importable HTML. Preview links and folders locally without opening the old browser profile.",
+      },
+      es: {
+        name: "Convertidor de marcadores de Chrome a HTML",
+        description:
+          "Convierte un archivo Bookmarks o Bookmarks.bak de Chrome o Edge en HTML para importarlo. Revisa enlaces y carpetas en tu dispositivo sin abrir el perfil anterior.",
+      },
+      fr: {
+        name: "Convertisseur de favoris Chrome en HTML",
+        description:
+          "Convertissez le fichier Bookmarks ou Bookmarks.bak de Chrome ou Edge en HTML prêt à importer. Vérifiez les liens et dossiers en local sans ouvrir l’ancien profil.",
+      },
+      he: {
+        name: "המרת סימניות Chrome ל־HTML",
+        description:
+          "המירו קובץ Bookmarks או Bookmarks.bak של Chrome או Edge לקובץ HTML שאפשר לייבא. בדקו קישורים ותיקיות במכשיר בלי לפתוח את פרופיל הדפדפן הישן.",
+      },
+      hi: {
+        name: "Chrome बुकमार्क से HTML कन्वर्टर",
+        description:
+          "Chrome या Edge की Bookmarks या Bookmarks.bak फ़ाइल को इंपोर्ट करने योग्य HTML में बदलें। पुरानी ब्राउज़र प्रोफ़ाइल खोले बिना डिवाइस पर लिंक और फ़ोल्डर देखें।",
+      },
+      id: {
+        name: "Konverter Bookmark Chrome ke HTML",
+        description:
+          "Ubah file Bookmarks atau Bookmarks.bak dari Chrome atau Edge menjadi HTML yang bisa diimpor. Tinjau tautan dan folder di perangkat tanpa membuka profil browser lama.",
+      },
+      it: {
+        name: "Convertitore di segnalibri Chrome in HTML",
+        description:
+          "Converti il file Bookmarks o Bookmarks.bak di Chrome o Edge in HTML da importare. Controlla link e cartelle in locale senza aprire il vecchio profilo del browser.",
+      },
+      ja: {
+        name: "ChromeのブックマークをHTMLに変換",
+        description:
+          "ChromeやEdgeのBookmarksまたはBookmarks.bakを、インポートできるHTMLに変換します。以前のブラウザプロファイルを開かずに、リンクとフォルダを端末上で確認できます。",
+      },
+      ko: {
+        name: "Chrome 북마크 HTML 변환기",
+        description:
+          "Chrome 또는 Edge의 Bookmarks나 Bookmarks.bak 파일을 가져올 수 있는 HTML로 변환하세요. 이전 브라우저 프로필을 열지 않고 기기에서 링크와 폴더를 미리 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar Penanda Halaman Chrome kepada HTML",
+        description:
+          "Tukar fail Bookmarks atau Bookmarks.bak daripada Chrome atau Edge kepada HTML untuk diimport. Semak pautan dan folder pada peranti tanpa membuka profil pelayar lama.",
+      },
+      nl: {
+        name: "Chrome-bladwijzers naar HTML converteren",
+        description:
+          "Zet Bookmarks of Bookmarks.bak uit Chrome of Edge om in een importeerbaar HTML-bestand. Bekijk links en mappen lokaal zonder het oude browserprofiel te openen.",
+      },
+      no: {
+        name: "Konverter Chrome-bokmerker til HTML",
+        description:
+          "Gjør Bookmarks eller Bookmarks.bak fra Chrome eller Edge om til en HTML-fil du kan importere. Se lenker og mapper lokalt uten å åpne den gamle nettleserprofilen.",
+      },
+      pl: {
+        name: "Konwerter zakładek Chrome na HTML",
+        description:
+          "Zamień plik Bookmarks lub Bookmarks.bak z Chrome albo Edge na HTML do importu. Sprawdź linki i foldery na urządzeniu bez otwierania starego profilu przeglądarki.",
+      },
+      pt: {
+        name: "Conversor de favoritos do Chrome para HTML",
+        description:
+          "Converta o arquivo Bookmarks ou Bookmarks.bak do Chrome ou Edge em HTML para importar. Veja links e pastas no dispositivo sem abrir o perfil antigo do navegador.",
+      },
+      ru: {
+        name: "Конвертер закладок Chrome в HTML",
+        description:
+          "Преобразуйте файл Bookmarks или Bookmarks.bak из Chrome или Edge в HTML для импорта. Проверьте ссылки и папки на устройстве, не открывая старый профиль браузера.",
+      },
+      sv: {
+        name: "Konvertera Chrome-bokmärken till HTML",
+        description:
+          "Gör om Bookmarks eller Bookmarks.bak från Chrome eller Edge till en HTML-fil för import. Granska länkar och mappar lokalt utan att öppna den gamla webbläsarprofilen.",
+      },
+      th: {
+        name: "แปลงบุ๊กมาร์ก Chrome เป็น HTML",
+        description:
+          "แปลงไฟล์ Bookmarks หรือ Bookmarks.bak จาก Chrome หรือ Edge เป็น HTML ที่นำเข้าได้ ดูตัวอย่างลิงก์และโฟลเดอร์บนอุปกรณ์โดยไม่ต้องเปิดโปรไฟล์เบราว์เซอร์เดิม",
+      },
+      tr: {
+        name: "Chrome Yer İmlerini HTML’ye Dönüştürme",
+        description:
+          "Chrome veya Edge’deki Bookmarks ya da Bookmarks.bak dosyasını içe aktarılabilir HTML’ye dönüştürün. Eski tarayıcı profilini açmadan bağlantıları ve klasörleri cihazınızda inceleyin.",
+      },
+      vi: {
+        name: "Chuyển dấu trang Chrome sang HTML",
+        description:
+          "Chuyển tệp Bookmarks hoặc Bookmarks.bak từ Chrome hay Edge sang HTML để nhập vào trình duyệt. Xem trước liên kết và thư mục trên thiết bị mà không cần mở hồ sơ cũ.",
+      },
+      "zh-CN": {
+        name: "Chrome 书签转 HTML",
+        description:
+          "将 Chrome 或 Edge 的 Bookmarks 或 Bookmarks.bak 文件转换为可导入浏览器的 HTML 文件。无需打开旧的浏览器配置文件，即可在本地预览链接和文件夹。",
+      },
+      "zh-TW": {
+        name: "Chrome 書籤轉 HTML",
+        description:
+          "將 Chrome 或 Edge 的 Bookmarks 或 Bookmarks.bak 檔案轉成可匯入瀏覽器的 HTML 檔。不必開啟舊的瀏覽器設定檔，就能在本機預覽連結和資料夾。",
+      },
+    },
+    relatedGroups: ["urls"],
+    relatedTools: [
+      "bookmarks-to-csv-converter",
+      "bookmarks-html-generator",
+      "chrome-history-to-csv-converter",
+    ],
   },
   "chrome-history-to-csv-converter": {
     slug: "chrome-history-to-csv-converter",

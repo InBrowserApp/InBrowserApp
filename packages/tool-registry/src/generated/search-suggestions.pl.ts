@@ -1244,6 +1244,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "Konwerter zakładek Chrome na HTML",
+    slug: "chrome-bookmarks-to-html-converter",
+  },
+  {
+    category: "web",
     name: "Konwerter historii Chrome na CSV",
     slug: "chrome-history-to-csv-converter",
   },

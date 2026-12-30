@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Chọn bản sao lưu dấu trang",
+  "changeFile": "Đổi tệp",
+  "dropHint": "hoặc thả Bookmarks hay Bookmarks.bak vào đây",
+  "privacy": "Tệp nằm trong trình duyệt này. Liên kết và biểu tượng không được mở.",
+  "example": "Dùng ví dụ",
+  "clear": "Xóa",
+  "download": "Tải HTML",
+  "busy": "Đang đọc dấu trang…",
+  "error": "Chọn tệp JSON tên Bookmarks hoặc Bookmarks.bak trong hồ sơ Chrome hay Edge. Bạn có thể nhập trực tiếp tệp đã xuất ở định dạng HTML.",
+  "large": "Chọn bản sao lưu nhỏ hơn, tối đa 20 MiB, 100.000 mục và 50 cấp thư mục.",
+  "empty": "Không tìm thấy liên kết được hỗ trợ. Chọn bản sao lưu có liên kết HTTP hoặc HTTPS không chứa thông tin đăng nhập.",
+  "total": "Dấu trang",
+  "skipped": "Mục bị bỏ qua",
+  "preview": "Hiển thị 20 dấu trang đầu tiên. Tệp HTML chứa tất cả liên kết được hỗ trợ.",
+  "folder": "Thư mục",
+  "title": "Tiêu đề",
+  "sampleFolder": "Đọc",
+  "sampleChild": "Tiêu chuẩn web"
+}

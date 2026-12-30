@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Pilih sandaran penanda halaman",
+  "changeFile": "Tukar fail",
+  "dropHint": "atau lepaskan Bookmarks atau Bookmarks.bak di sini",
+  "privacy": "Fail kekal dalam pelayar ini. Pautan dan ikon tidak dibuka.",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "download": "Muat turun HTML",
+  "busy": "Membaca penanda halaman…",
+  "error": "Pilih fail JSON Bookmarks atau Bookmarks.bak daripada profil Chrome atau Edge. Eksport HTML boleh diimport terus.",
+  "large": "Pilih sandaran yang lebih kecil dengan had 20 MiB, 100,000 entri dan 50 aras folder.",
+  "empty": "Tiada pautan yang disokong ditemui. Pilih sandaran dengan pautan HTTP atau HTTPS tanpa butiran log masuk terbenam.",
+  "total": "Penanda halaman",
+  "skipped": "Entri dilangkau",
+  "preview": "20 penanda halaman pertama dipaparkan. HTML merangkumi semua pautan yang disokong.",
+  "folder": "Folder",
+  "title": "Tajuk",
+  "sampleFolder": "Bacaan",
+  "sampleChild": "Piawaian web"
+}

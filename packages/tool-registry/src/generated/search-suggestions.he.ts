@@ -1244,6 +1244,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "web",
+    name: "המרת סימניות Chrome ל־HTML",
+    slug: "chrome-bookmarks-to-html-converter",
+  },
+  {
+    category: "web",
     name: "ממיר היסטוריית Chrome ל-CSV",
     slug: "chrome-history-to-csv-converter",
   },

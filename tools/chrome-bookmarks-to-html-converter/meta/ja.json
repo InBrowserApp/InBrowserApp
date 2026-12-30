@@ -1,0 +1,4 @@
+{
+  "name": "ChromeのブックマークをHTMLに変換",
+  "description": "ChromeやEdgeのBookmarksまたはBookmarks.bakを、インポートできるHTMLに変換します。以前のブラウザプロファイルを開かずに、リンクとフォルダを端末上で確認できます。"
+}
