@@ -151,7 +151,7 @@ export default function GravitationalForceCalculator({
           </Button>
           <Button
             className={action}
-            disabled={empty}
+            disabled={empty && fields.every((k) => unit[k] === defaults[k])}
             variant="ghost"
             onClick={() => reset(blank)}
           >

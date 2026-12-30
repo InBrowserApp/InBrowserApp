@@ -43,3 +43,31 @@ it("converts units, copies the result and removes stale output while editing", (
   expect(force()).toBe("—")
   expect(document.activeElement).toBe(screen.getByLabelText(m.first))
 })
+
+it("resets units even before entering masses", () => {
+  render(<Client messages={m} lang="en" />)
+  const distance = screen.getByLabelText<HTMLSelectElement>(
+    m.unit.replace("{field}", m.distance)
+  )
+  fireEvent.change(distance, { target: { value: "km" } })
+  fireEvent.click(screen.getByRole("button", { name: m.clear }))
+  expect(distance.value).toBe("m")
+})
+
+it("shows and copies forces beyond the native number range", () => {
+  const writeText = vi.fn().mockResolvedValue(undefined)
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<Client messages={m} lang="en" />)
+  for (const name of [m.first, m.second, m.distance]) {
+    fireEvent.change(screen.getByLabelText(name), {
+      target: { value: name === m.distance ? "1e-100" : "1e100" },
+    })
+  }
+  expect(screen.getAllByRole("definition")[0]!.textContent).toBe(
+    "6.6743 × 10³⁸⁹ N"
+  )
+  fireEvent.click(screen.getByRole("button", { name: m.copy }))
+  expect(writeText).toHaveBeenCalledWith(
+    expect.stringContaining("6.6743e389 N")
+  )
+})
