@@ -26682,6 +26682,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "concrete-steps-calculator",
+    language: "ar",
+  },
+  {
+    slug: "concrete-steps-calculator",
+    language: "de",
+  },
+  {
+    slug: "concrete-steps-calculator",
+    language: "en",
+  },
+  {
+    slug: "concrete-steps-calculator",
+    language: "es",
+  },
+  {
+    slug: "concrete-steps-calculator",
+    language: "fr",
+  },
+  {
+    slug: "concrete-steps-calculator",
+    language: "he",
+  },
+  {
+    slug: "concrete-steps-calculator",
+    language: "hi",
+  },
+  {
+    slug: "concrete-steps-calculator",
+    language: "id",
+  },
+  {
+    slug: "concrete-steps-calculator",
+    language: "it",
+  },
+  {
+    slug: "concrete-steps-calculator",
+    language: "ja",
+  },
+  {
+    slug: "concrete-steps-calculator",
+    language: "ko",
+  },
+  {
+    slug: "concrete-steps-calculator",
+    language: "ms",
+  },
+  {
+    slug: "concrete-steps-calculator",
+    language: "nl",
+  },
+  {
+    slug: "concrete-steps-calculator",
+    language: "no",
+  },
+  {
+    slug: "concrete-steps-calculator",
+    language: "pl",
+  },
+  {
+    slug: "concrete-steps-calculator",
+    language: "pt",
+  },
+  {
+    slug: "concrete-steps-calculator",
+    language: "ru",
+  },
+  {
+    slug: "concrete-steps-calculator",
+    language: "sv",
+  },
+  {
+    slug: "concrete-steps-calculator",
+    language: "th",
+  },
+  {
+    slug: "concrete-steps-calculator",
+    language: "tr",
+  },
+  {
+    slug: "concrete-steps-calculator",
+    language: "vi",
+  },
+  {
+    slug: "concrete-steps-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "concrete-steps-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "cone-template-generator",
     language: "ar",
   },

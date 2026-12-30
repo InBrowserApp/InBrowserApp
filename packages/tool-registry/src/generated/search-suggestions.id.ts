@@ -1453,6 +1453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "concrete-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator Beton untuk Tangga",
+    slug: "concrete-steps-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Pembuat Pola Kerucut",
     slug: "cone-template-generator",

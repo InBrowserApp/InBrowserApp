@@ -37973,6 +37973,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "concrete-steps-calculator",
+    category: "math",
+    secondaryCategories: ["3d-cad"],
+    icon: "door-stairwell",
+    tags: [
+      "concrete steps calculator",
+      "concrete stairs calculator",
+      "porch steps",
+      "landing",
+      "concrete volume",
+      "cubic yards",
+      "bags of concrete",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة كمية الخرسانة للدرج",
+        description:
+          "قدّر كمية الخرسانة اللازمة لدرج مصمت مع بسطة علوية. اعرف الحجم بالياردة والقدم والمتر المكعب مع بدل الهدر، وعدد الأكياس حسب حجم الخرسانة بعد الخلط.",
+      },
+      de: {
+        name: "Betonbedarf für Treppen berechnen",
+        description:
+          "Berechne den Betonbedarf für massive Stufen mit oder ohne oberes Podest in m³, yd³ und ft³. Plane einen Zuschlag für Verluste ein und ermittle die Sackzahl anhand der Ergiebigkeit.",
+      },
+      en: {
+        name: "Concrete Steps Calculator",
+        description:
+          "Estimate concrete for solid steps and a top landing. See cubic yards, cubic feet and cubic meters with extra for waste, plus bags based on mixed yield.",
+      },
+      es: {
+        name: "Calculadora de escalones de hormigón",
+        description:
+          "Estima el hormigón para escalones macizos y un rellano superior. Consulta yardas cúbicas, pies cúbicos y metros cúbicos con extra y bolsas según el rendimiento mezclado.",
+      },
+      fr: {
+        name: "Calculateur de marches en béton",
+        description:
+          "Estimez le béton pour des marches pleines et un palier supérieur. Obtenez verges cubes, pieds cubes et mètres cubes avec supplément et sacs selon le rendement mélangé.",
+      },
+      he: {
+        name: "מחשבון כמות בטון למדרגות",
+        description:
+          "העריכו כמה בטון דרוש למדרגות מלאות עם משטח עליון. חשבו נפח ביארדים, ברגליים ובמטרים מעוקבים כולל תוספת לפחת, ומספר שקים לפי נפח הבטון לאחר הערבוב.",
+      },
+      hi: {
+        name: "सीढ़ियों के लिए कंक्रीट कैलकुलेटर",
+        description:
+          "ठोस सीढ़ियों और ऊपरी लैंडिंग के लिए कंक्रीट की मात्रा निकालें। बर्बादी के लिए अतिरिक्त मात्रा सहित आयतन घन गज, घन फुट और घन मीटर में देखें और प्रति बैग तैयार कंक्रीट के हिसाब से बैग की संख्या जानें।",
+      },
+      id: {
+        name: "Kalkulator Beton untuk Tangga",
+        description:
+          "Hitung kebutuhan beton untuk tangga pejal dan bordes atas. Lihat volume dalam yard kubik, kaki kubik, dan meter kubik termasuk cadangan, serta jumlah kantong berdasarkan hasil adukan.",
+      },
+      it: {
+        name: "Calcolatore gradini in calcestruzzo",
+        description:
+          "Stima il calcestruzzo per gradini pieni e un pianerottolo superiore. Visualizza iarde, piedi e metri cubi con extra e sacchi in base alla resa impastata.",
+      },
+      ja: {
+        name: "コンクリート階段計算機",
+        description:
+          "中実の階段と最上部の踊り場に必要なコンクリートを見積もります。余分を含む立方ヤード、立方フィート、立方メートルと、練り上がり量に基づく袋数を確認できます。",
+      },
+      ko: {
+        name: "콘크리트 계단 계산기",
+        description:
+          "속이 찬 계단과 맨 위 계단참에 필요한 콘크리트를 추정합니다. 손실 여유를 포함한 세제곱야드, 세제곱피트, 세제곱미터와 혼합 후 부피에 따른 포대 수를 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Konkrit Tangga",
+        description:
+          "Anggarkan konkrit untuk tangga padu dan pelantar atas. Semak isi padu dalam ela padu, kaki padu dan meter padu termasuk lebihan serta bilangan beg berdasarkan hasil bancuhan.",
+      },
+      nl: {
+        name: "Beton voor een trap berekenen",
+        description:
+          "Bereken hoeveel beton je nodig hebt voor een massieve trap met of zonder bordes. Bekijk het volume inclusief verlies in m³, yd³ en ft³ en het aantal zakken op basis van de opbrengst per zak.",
+      },
+      no: {
+        name: "Beregn betongmengde til trapp",
+        description:
+          "Beregn hvor mye betong du trenger til en massiv trapp med eller uten repos på toppen. Se volumet med svinntillegg i m³, yd³ og ft³ og antall sekker ut fra ferdig volum per sekk.",
+      },
+      pl: {
+        name: "Kalkulator betonu na schody",
+        description:
+          "Oblicz ilość betonu na pełne schody z górnym spocznikiem lub bez niego. Sprawdź objętość z zapasem na straty w m³, yd³ i ft³ oraz liczbę worków na podstawie wydajności mieszanki.",
+      },
+      pt: {
+        name: "Calculadora de degraus de concreto",
+        description:
+          "Estime o concreto para degraus maciços e um patamar superior. Veja jardas, pés e metros cúbicos com extra e sacos conforme o rendimento misturado.",
+      },
+      ru: {
+        name: "Калькулятор бетона для лестницы",
+        description:
+          "Рассчитайте объём бетона для сплошных ступеней с верхней площадкой или без неё. Узнайте объём с запасом на потери в кубических метрах, ярдах и футах и число мешков по выходу готовой смеси.",
+      },
+      sv: {
+        name: "Beräkna betongåtgång för en trappa",
+        description:
+          "Beräkna mängden betong för en massiv trappa med eller utan vilplan upptill. Se volymen inklusive spill i m³, yd³ och ft³ samt antalet säckar utifrån mängden färdig betong per säck.",
+      },
+      th: {
+        name: "เครื่องคำนวณคอนกรีตขั้นบันได",
+        description:
+          "ประมาณคอนกรีตสำหรับขั้นบันไดตันและชานพักด้านบน ดูลูกบาศก์หลา ลูกบาศก์ฟุต และลูกบาศก์เมตรรวมส่วนเผื่อ พร้อมจำนวนถุงตามปริมาตรหลังผสม",
+      },
+      tr: {
+        name: "Beton Basamak Hesaplayıcı",
+        description:
+          "Dolu basamaklar ve üst sahanlık için beton miktarını tahmin edin. Ek paylı yarda küp, fit küp ve metreküp ile karışım verimine göre torba sayısını görün.",
+      },
+      vi: {
+        name: "Máy tính bê tông bậc thang",
+        description:
+          "Ước tính bê tông cho bậc đặc và chiếu nghỉ trên cùng. Xem yard khối, feet khối và mét khối có tính phần hao hụt, cùng số bao theo thể tích sau trộn.",
+      },
+      "zh-CN": {
+        name: "混凝土台阶计算器",
+        description:
+          "估算实心台阶及顶部平台所需的混凝土，查看含损耗预留的立方码、立方英尺和立方米，并根据拌合后产量计算袋数。",
+      },
+      "zh-TW": {
+        name: "混凝土階梯計算機",
+        description:
+          "估算實心階梯及頂部平台所需的混凝土，查看含損耗預留的立方碼、立方英尺和立方公尺，並根據拌合後產量計算袋數。",
+      },
+    },
+  },
+  {
     slug: "cone-template-generator",
     category: "3d-cad",
     secondaryCategories: ["pdf"],

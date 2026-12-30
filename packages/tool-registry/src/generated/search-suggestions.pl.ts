@@ -1453,6 +1453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "concrete-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator betonu na schody",
+    slug: "concrete-steps-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Generator szablonu stożka",
     slug: "cone-template-generator",

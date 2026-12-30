@@ -1453,6 +1453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "concrete-calculator",
   },
   {
+    category: "math",
+    name: "Calculadora de escalones de hormigón",
+    slug: "concrete-steps-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Generador de plantillas de cono",
     slug: "cone-template-generator",

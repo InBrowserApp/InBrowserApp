@@ -1453,6 +1453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "concrete-calculator",
   },
   {
+    category: "math",
+    name: "Máy tính bê tông bậc thang",
+    slug: "concrete-steps-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Tạo rập hình nón",
     slug: "cone-template-generator",

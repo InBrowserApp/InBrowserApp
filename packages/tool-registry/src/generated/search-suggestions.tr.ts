@@ -1453,6 +1453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "concrete-calculator",
   },
   {
+    category: "math",
+    name: "Beton Basamak Hesaplayıcı",
+    slug: "concrete-steps-calculator",
+  },
+  {
     category: "3d-cad",
     name: "Koni Şablonu Oluşturucu",
     slug: "cone-template-generator",
