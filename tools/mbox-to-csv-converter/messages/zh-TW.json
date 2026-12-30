@@ -1,0 +1,22 @@
+{
+  "chooseFile": "選擇 MBOX 檔案",
+  "changeFile": "選擇其他檔案",
+  "dropHint": "或將信箱檔案拖放至此",
+  "privacy": "信箱檔案會留在您的裝置上。",
+  "sample": "試用範例",
+  "indexing": "正在讀取信箱…",
+  "cancel": "取消",
+  "messageCount": "已辨識的郵件",
+  "preview": "預覽",
+  "limited": "僅預覽前 10 封已辨識的郵件。",
+  "download": "下載 CSV",
+  "date": "日期",
+  "from": "寄件者",
+  "to": "收件者",
+  "subject": "主旨",
+  "messageId": "郵件 ID",
+  "invalid": "找不到 MBOX 郵件。請先解壓縮 ZIP 檔案。使用 Thunderbird 時，請選擇沒有 .msf 副檔名的信箱檔案。",
+  "failed": "無法建立 CSV。請換用較小的信箱檔案，或關閉其他分頁後再試一次。",
+  "clear": "清除",
+  "headerLimit": "部分郵件標頭超過 64 KiB 的讀取上限，CSV 中可能缺少郵件或部分欄位。"
+}

@@ -82066,6 +82066,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "mbox-to-csv-converter",
+    language: "ar",
+  },
+  {
+    slug: "mbox-to-csv-converter",
+    language: "de",
+  },
+  {
+    slug: "mbox-to-csv-converter",
+    language: "en",
+  },
+  {
+    slug: "mbox-to-csv-converter",
+    language: "es",
+  },
+  {
+    slug: "mbox-to-csv-converter",
+    language: "fr",
+  },
+  {
+    slug: "mbox-to-csv-converter",
+    language: "he",
+  },
+  {
+    slug: "mbox-to-csv-converter",
+    language: "hi",
+  },
+  {
+    slug: "mbox-to-csv-converter",
+    language: "id",
+  },
+  {
+    slug: "mbox-to-csv-converter",
+    language: "it",
+  },
+  {
+    slug: "mbox-to-csv-converter",
+    language: "ja",
+  },
+  {
+    slug: "mbox-to-csv-converter",
+    language: "ko",
+  },
+  {
+    slug: "mbox-to-csv-converter",
+    language: "ms",
+  },
+  {
+    slug: "mbox-to-csv-converter",
+    language: "nl",
+  },
+  {
+    slug: "mbox-to-csv-converter",
+    language: "no",
+  },
+  {
+    slug: "mbox-to-csv-converter",
+    language: "pl",
+  },
+  {
+    slug: "mbox-to-csv-converter",
+    language: "pt",
+  },
+  {
+    slug: "mbox-to-csv-converter",
+    language: "ru",
+  },
+  {
+    slug: "mbox-to-csv-converter",
+    language: "sv",
+  },
+  {
+    slug: "mbox-to-csv-converter",
+    language: "th",
+  },
+  {
+    slug: "mbox-to-csv-converter",
+    language: "tr",
+  },
+  {
+    slug: "mbox-to-csv-converter",
+    language: "vi",
+  },
+  {
+    slug: "mbox-to-csv-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "mbox-to-csv-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "mbox-to-eml-converter",
     language: "ar",
   },

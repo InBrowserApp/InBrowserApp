@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Velg MBOX-fil",
+  "changeFile": "Velg en annen fil",
+  "dropHint": "eller slipp filen her",
+  "privacy": "Postkassefilen blir på enheten din.",
+  "sample": "Prøv et eksempel",
+  "indexing": "Leser inn postkassen…",
+  "cancel": "Avbryt",
+  "messageCount": "Gjenkjente meldinger",
+  "preview": "Forhåndsvisning",
+  "limited": "Forhåndsvisning av de 10 første gjenkjente meldingene.",
+  "download": "Last ned CSV",
+  "date": "Dato",
+  "from": "Fra",
+  "to": "Til",
+  "subject": "Emne",
+  "messageId": "Meldings-ID",
+  "invalid": "Fant ingen MBOX-meldinger. Pakk ut ZIP-filer først. For Thunderbird velger du postkassefilen uten filtypen .msf.",
+  "failed": "Kunne ikke lage CSV-filen. Prøv med en mindre postkasse, eller lukk andre faner og prøv igjen.",
+  "clear": "Tøm",
+  "headerLimit": "Noen meldingshoder overskrider lesegrensen på 64 KiB. Meldinger eller felt kan mangle i CSV-filen."
+}

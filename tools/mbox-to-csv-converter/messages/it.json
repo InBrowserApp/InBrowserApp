@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Scegli un file MBOX",
+  "changeFile": "Scegli un altro file",
+  "dropHint": "oppure trascina qui il file della casella di posta",
+  "privacy": "La casella di posta rimane sul tuo dispositivo.",
+  "sample": "Prova un esempio",
+  "indexing": "Lettura della casella di posta…",
+  "cancel": "Annulla",
+  "messageCount": "Messaggi riconosciuti",
+  "preview": "Anteprima",
+  "limited": "Anteprima dei primi 10 messaggi riconosciuti.",
+  "download": "Scarica CSV",
+  "date": "Data",
+  "from": "Da",
+  "to": "A",
+  "subject": "Oggetto",
+  "messageId": "ID messaggio",
+  "invalid": "Nessun messaggio MBOX trovato. Estrai prima i file ZIP. Per Thunderbird seleziona il file della casella di posta senza estensione .msf.",
+  "failed": "Impossibile creare il file CSV. Prova con un file MBOX più piccolo, oppure chiudi le altre schede e riprova.",
+  "clear": "Cancella",
+  "headerLimit": "Alcune intestazioni superano il limite di lettura di 64 KiB. Nel CSV potrebbero mancare messaggi o campi."
+}

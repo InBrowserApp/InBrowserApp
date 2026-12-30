@@ -899,6 +899,7 @@
     "@tool/math-worksheet-generator": "workspace:*",
     "@tool/matrix-calculator": "workspace:*",
     "@tool/maze-generator": "workspace:*",
+    "@tool/mbox-to-csv-converter": "workspace:*",
     "@tool/mbox-to-eml-converter": "workspace:*",
     "@tool/mbox-viewer": "workspace:*",
     "@tool/mbtiles-to-pmtiles-converter": "workspace:*",

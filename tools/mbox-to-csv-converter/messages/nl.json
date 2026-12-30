@@ -1,0 +1,22 @@
+{
+  "chooseFile": "MBOX-bestand kiezen",
+  "changeFile": "Ander bestand kiezen",
+  "dropHint": "of sleep een postvakbestand hierheen",
+  "privacy": "Je postvak blijft op je apparaat.",
+  "sample": "Voorbeeld proberen",
+  "indexing": "Postvak lezen…",
+  "cancel": "Annuleren",
+  "messageCount": "Herkende berichten",
+  "preview": "Voorbeeld",
+  "limited": "Voorbeeld van de eerste 10 herkende berichten.",
+  "download": "CSV downloaden",
+  "date": "Datum",
+  "from": "Van",
+  "to": "Aan",
+  "subject": "Onderwerp",
+  "messageId": "Bericht-ID",
+  "invalid": "Geen MBOX-berichten gevonden. Pak ZIP-bestanden eerst uit. Kies voor Thunderbird het postvakbestand zonder de extensie .msf.",
+  "failed": "Het CSV-bestand kon niet worden gemaakt. Probeer een kleiner postvakbestand of sluit andere tabbladen en probeer het opnieuw.",
+  "clear": "Wissen",
+  "headerLimit": "Sommige berichtkoppen zijn groter dan de leeslimiet van 64 KiB. Er kunnen berichten of velden ontbreken in het CSV-bestand."
+}

@@ -1,0 +1,22 @@
+{
+  "chooseFile": "选择 MBOX 文件",
+  "changeFile": "选择其他文件",
+  "dropHint": "或将邮箱文件拖放到此处",
+  "privacy": "您的邮箱文件始终保留在设备上。",
+  "sample": "试用示例",
+  "indexing": "正在读取邮箱…",
+  "cancel": "取消",
+  "messageCount": "已识别邮件",
+  "preview": "预览",
+  "limited": "仅预览前 10 封已识别的邮件。",
+  "download": "下载 CSV",
+  "date": "日期",
+  "from": "发件人",
+  "to": "收件人",
+  "subject": "主题",
+  "messageId": "邮件 ID",
+  "invalid": "未找到 MBOX 邮件。请先解压 ZIP 文件。如果使用 Thunderbird，请选择不带 .msf 扩展名的邮箱文件。",
+  "failed": "无法创建 CSV。请尝试使用较小的邮箱文件，或关闭其他标签页后重试。",
+  "clear": "清除",
+  "headerLimit": "部分邮件头超过了 64 KiB 的读取上限，CSV 中可能缺少邮件或部分字段。"
+}

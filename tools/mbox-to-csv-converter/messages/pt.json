@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Selecionar arquivo MBOX",
+  "changeFile": "Selecionar outro arquivo",
+  "dropHint": "ou arraste o arquivo para cá",
+  "privacy": "Sua caixa de correio fica no seu dispositivo.",
+  "sample": "Testar com um exemplo",
+  "indexing": "Lendo a caixa de correio…",
+  "cancel": "Cancelar",
+  "messageCount": "Mensagens identificadas",
+  "preview": "Prévia",
+  "limited": "Prévia das 10 primeiras mensagens identificadas.",
+  "download": "Baixar CSV",
+  "date": "Data",
+  "from": "De",
+  "to": "Para",
+  "subject": "Assunto",
+  "messageId": "ID da mensagem",
+  "invalid": "Nenhuma mensagem MBOX encontrada. Extraia os arquivos ZIP primeiro. Para o Thunderbird, escolha o arquivo da caixa de correio sem a extensão .msf.",
+  "failed": "Não foi possível criar o CSV. Tente usar uma caixa de correio menor ou feche outras abas e tente novamente.",
+  "clear": "Limpar",
+  "headerLimit": "Alguns cabeçalhos ultrapassam o limite de leitura de 64 KiB. O CSV pode não incluir algumas mensagens ou campos."
+}

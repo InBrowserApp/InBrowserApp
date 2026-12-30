@@ -120138,6 +120138,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "mbox-to-csv-converter",
+    category: "document",
+    secondaryCategories: ["spreadsheet"],
+    icon: "mails",
+    tags: [
+      "mbox to csv",
+      "email headers",
+      "mailbox",
+      "gmail",
+      "google takeout",
+      "thunderbird",
+      "apple mail",
+      "spreadsheet",
+      "excel",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل MBOX إلى CSV",
+        description:
+          "صدّر ترويسات رسائل Gmail من Google Takeout أو رسائل Thunderbird وApple Mail إلى CSV. عاين التواريخ والمرسلين والمستلمين والمواضيع ومعرّفات الرسائل على جهازك.",
+      },
+      de: {
+        name: "MBOX in CSV umwandeln",
+        description:
+          "Exportiere E-Mail-Kopfzeilen aus Gmail über Google Takeout, Thunderbird oder Apple Mail als CSV. Prüfe Datum, Absender, Empfänger, Betreff und Nachrichten-IDs lokal.",
+      },
+      en: {
+        name: "MBOX to CSV Converter",
+        description:
+          "Export email headers from Gmail Takeout, Thunderbird or Apple Mail to CSV. Preview dates, senders, recipients, subjects and message IDs locally.",
+      },
+      es: {
+        name: "Convertidor de MBOX a CSV",
+        description:
+          "Exporta a CSV los encabezados de Gmail de Google Takeout, Thunderbird o Apple Mail. Revisa fechas, remitentes, destinatarios, asuntos e ID de mensaje en tu dispositivo.",
+      },
+      fr: {
+        name: "Convertisseur MBOX en CSV",
+        description:
+          "Exportez en CSV les en-têtes des e-mails de Gmail via Google Takeout, de Thunderbird ou d’Apple Mail. Vérifiez dates, expéditeurs, destinataires, objets et identifiants en local.",
+      },
+      he: {
+        name: "המרת MBOX ל־CSV",
+        description:
+          "ייצאו ל־CSV כותרות של הודעות Gmail מ־Google Takeout או של הודעות Thunderbird ו־Apple Mail. בדקו תאריכים, שולחים, נמענים, נושאים ומזהי הודעות במכשיר שלכם.",
+      },
+      hi: {
+        name: "MBOX से CSV कन्वर्टर",
+        description:
+          "Google Takeout से मिले Gmail, Thunderbird या Apple Mail के ईमेल हेडर CSV में बदलें। तारीख, प्रेषक, प्राप्तकर्ता, विषय और मैसेज आईडी अपने डिवाइस पर देखें।",
+      },
+      id: {
+        name: "Konverter MBOX ke CSV",
+        description:
+          "Ekspor header email Gmail dari Google Takeout, Thunderbird, atau Apple Mail ke CSV. Tinjau tanggal, pengirim, penerima, subjek, dan ID pesan di perangkat Anda.",
+      },
+      it: {
+        name: "Convertitore da MBOX a CSV",
+        description:
+          "Esporta in CSV le intestazioni delle email di Gmail da Google Takeout, Thunderbird o Apple Mail. Verifica date, mittenti, destinatari, oggetti e ID dei messaggi sul dispositivo.",
+      },
+      ja: {
+        name: "MBOXをCSVに変換",
+        description:
+          "Google Takeoutで取得したGmailや、Thunderbird、Apple MailのメールヘッダーをCSVに変換。日付、差出人、宛先、件名、メッセージIDを端末上で確認できます。",
+      },
+      ko: {
+        name: "MBOX CSV 변환기",
+        description:
+          "Google Takeout으로 받은 Gmail이나 Thunderbird, Apple Mail의 이메일 헤더를 CSV로 내보내세요. 날짜, 보낸 사람, 받는 사람, 제목, 메시지 ID를 기기에서 미리 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar MBOX kepada CSV",
+        description:
+          "Eksport pengepala e-mel Gmail daripada Google Takeout, Thunderbird atau Apple Mail kepada CSV. Semak tarikh, pengirim, penerima, subjek dan ID mesej pada peranti anda.",
+      },
+      nl: {
+        name: "MBOX naar CSV converteren",
+        description:
+          "Exporteer e-mailkoppen van Gmail via Google Takeout, Thunderbird of Apple Mail naar CSV. Bekijk datums, afzenders, ontvangers, onderwerpen en bericht-ID’s op je apparaat.",
+      },
+      no: {
+        name: "Konverter MBOX til CSV",
+        description:
+          "Eksporter meldingshoder fra Gmail via Google Takeout, Thunderbird eller Apple Mail til CSV. Se datoer, avsendere, mottakere, emner og meldings-ID-er på enheten.",
+      },
+      pl: {
+        name: "Konwerter MBOX na CSV",
+        description:
+          "Eksportuj nagłówki wiadomości Gmail z Google Takeout, Thunderbirda lub Apple Mail do CSV. Sprawdź daty, nadawców, odbiorców, tematy i identyfikatory na swoim urządzeniu.",
+      },
+      pt: {
+        name: "Conversor de MBOX para CSV",
+        description:
+          "Exporte para CSV os cabeçalhos de e-mails do Gmail via Google Takeout, do Thunderbird ou do Apple Mail. Veja datas, remetentes, destinatários, assuntos e IDs no dispositivo.",
+      },
+      ru: {
+        name: "Конвертер MBOX в CSV",
+        description:
+          "Экспортируйте в CSV заголовки писем Gmail из Google Takeout, Thunderbird или Apple Mail. Проверьте на устройстве даты, отправителей, получателей, темы и идентификаторы писем.",
+      },
+      sv: {
+        name: "Konvertera MBOX till CSV",
+        description:
+          "Exportera meddelandehuvuden från Gmail via Google Takeout, Thunderbird eller Apple Mail till CSV. Granska datum, avsändare, mottagare, ämnen och meddelande-ID:n lokalt.",
+      },
+      th: {
+        name: "ตัวแปลง MBOX เป็น CSV",
+        description:
+          "ส่งออกส่วนหัวอีเมลจาก Gmail ผ่าน Google Takeout, Thunderbird หรือ Apple Mail เป็น CSV ตรวจสอบวันที่ ผู้ส่ง ผู้รับ หัวเรื่อง และรหัสข้อความบนอุปกรณ์ของคุณ",
+      },
+      tr: {
+        name: "MBOX’tan CSV’ye Dönüştürücü",
+        description:
+          "Google Takeout’tan alınan Gmail, Thunderbird veya Apple Mail ileti üst bilgilerini CSV’ye aktarın. Tarihleri, gönderenleri, alıcıları, konuları ve ileti kimliklerini cihazınızda inceleyin.",
+      },
+      vi: {
+        name: "Chuyển MBOX sang CSV",
+        description:
+          "Xuất phần đầu thư Gmail từ Google Takeout, Thunderbird hoặc Apple Mail sang CSV. Xem trước ngày, người gửi, người nhận, chủ đề và ID thư ngay trên thiết bị.",
+      },
+      "zh-CN": {
+        name: "MBOX 转 CSV",
+        description:
+          "将 Google Takeout 导出的 Gmail 邮件、Thunderbird 或 Apple Mail 邮箱中的邮件头转换为 CSV。在本地预览日期、发件人、收件人、主题和邮件 ID。",
+      },
+      "zh-TW": {
+        name: "MBOX 轉 CSV",
+        description:
+          "將透過 Google Takeout 匯出的 Gmail 郵件、Thunderbird 或 Apple Mail 信箱中的郵件標頭轉成 CSV。在本機預覽日期、寄件者、收件者、主旨和郵件 ID。",
+      },
+    },
+    relatedGroups: ["mailbox-files"],
+    relatedTools: [
+      "mbox-viewer",
+      "email-to-csv-converter",
+      "csv-to-xlsx-converter",
+    ],
+  },
+  {
     slug: "mbox-to-eml-converter",
     category: "document",
     icon: "split",
@@ -343739,6 +343879,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "word-search-maker",
       "bingo-card-generator",
       "graph-paper-generator",
+    ],
+  },
+  "mbox-to-csv-converter": {
+    slug: "mbox-to-csv-converter",
+    category: "document",
+    secondaryCategories: ["spreadsheet"],
+    icon: "mails",
+    tags: [
+      "mbox to csv",
+      "email headers",
+      "mailbox",
+      "gmail",
+      "google takeout",
+      "thunderbird",
+      "apple mail",
+      "spreadsheet",
+      "excel",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل MBOX إلى CSV",
+        description:
+          "صدّر ترويسات رسائل Gmail من Google Takeout أو رسائل Thunderbird وApple Mail إلى CSV. عاين التواريخ والمرسلين والمستلمين والمواضيع ومعرّفات الرسائل على جهازك.",
+      },
+      de: {
+        name: "MBOX in CSV umwandeln",
+        description:
+          "Exportiere E-Mail-Kopfzeilen aus Gmail über Google Takeout, Thunderbird oder Apple Mail als CSV. Prüfe Datum, Absender, Empfänger, Betreff und Nachrichten-IDs lokal.",
+      },
+      en: {
+        name: "MBOX to CSV Converter",
+        description:
+          "Export email headers from Gmail Takeout, Thunderbird or Apple Mail to CSV. Preview dates, senders, recipients, subjects and message IDs locally.",
+      },
+      es: {
+        name: "Convertidor de MBOX a CSV",
+        description:
+          "Exporta a CSV los encabezados de Gmail de Google Takeout, Thunderbird o Apple Mail. Revisa fechas, remitentes, destinatarios, asuntos e ID de mensaje en tu dispositivo.",
+      },
+      fr: {
+        name: "Convertisseur MBOX en CSV",
+        description:
+          "Exportez en CSV les en-têtes des e-mails de Gmail via Google Takeout, de Thunderbird ou d’Apple Mail. Vérifiez dates, expéditeurs, destinataires, objets et identifiants en local.",
+      },
+      he: {
+        name: "המרת MBOX ל־CSV",
+        description:
+          "ייצאו ל־CSV כותרות של הודעות Gmail מ־Google Takeout או של הודעות Thunderbird ו־Apple Mail. בדקו תאריכים, שולחים, נמענים, נושאים ומזהי הודעות במכשיר שלכם.",
+      },
+      hi: {
+        name: "MBOX से CSV कन्वर्टर",
+        description:
+          "Google Takeout से मिले Gmail, Thunderbird या Apple Mail के ईमेल हेडर CSV में बदलें। तारीख, प्रेषक, प्राप्तकर्ता, विषय और मैसेज आईडी अपने डिवाइस पर देखें।",
+      },
+      id: {
+        name: "Konverter MBOX ke CSV",
+        description:
+          "Ekspor header email Gmail dari Google Takeout, Thunderbird, atau Apple Mail ke CSV. Tinjau tanggal, pengirim, penerima, subjek, dan ID pesan di perangkat Anda.",
+      },
+      it: {
+        name: "Convertitore da MBOX a CSV",
+        description:
+          "Esporta in CSV le intestazioni delle email di Gmail da Google Takeout, Thunderbird o Apple Mail. Verifica date, mittenti, destinatari, oggetti e ID dei messaggi sul dispositivo.",
+      },
+      ja: {
+        name: "MBOXをCSVに変換",
+        description:
+          "Google Takeoutで取得したGmailや、Thunderbird、Apple MailのメールヘッダーをCSVに変換。日付、差出人、宛先、件名、メッセージIDを端末上で確認できます。",
+      },
+      ko: {
+        name: "MBOX CSV 변환기",
+        description:
+          "Google Takeout으로 받은 Gmail이나 Thunderbird, Apple Mail의 이메일 헤더를 CSV로 내보내세요. 날짜, 보낸 사람, 받는 사람, 제목, 메시지 ID를 기기에서 미리 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar MBOX kepada CSV",
+        description:
+          "Eksport pengepala e-mel Gmail daripada Google Takeout, Thunderbird atau Apple Mail kepada CSV. Semak tarikh, pengirim, penerima, subjek dan ID mesej pada peranti anda.",
+      },
+      nl: {
+        name: "MBOX naar CSV converteren",
+        description:
+          "Exporteer e-mailkoppen van Gmail via Google Takeout, Thunderbird of Apple Mail naar CSV. Bekijk datums, afzenders, ontvangers, onderwerpen en bericht-ID’s op je apparaat.",
+      },
+      no: {
+        name: "Konverter MBOX til CSV",
+        description:
+          "Eksporter meldingshoder fra Gmail via Google Takeout, Thunderbird eller Apple Mail til CSV. Se datoer, avsendere, mottakere, emner og meldings-ID-er på enheten.",
+      },
+      pl: {
+        name: "Konwerter MBOX na CSV",
+        description:
+          "Eksportuj nagłówki wiadomości Gmail z Google Takeout, Thunderbirda lub Apple Mail do CSV. Sprawdź daty, nadawców, odbiorców, tematy i identyfikatory na swoim urządzeniu.",
+      },
+      pt: {
+        name: "Conversor de MBOX para CSV",
+        description:
+          "Exporte para CSV os cabeçalhos de e-mails do Gmail via Google Takeout, do Thunderbird ou do Apple Mail. Veja datas, remetentes, destinatários, assuntos e IDs no dispositivo.",
+      },
+      ru: {
+        name: "Конвертер MBOX в CSV",
+        description:
+          "Экспортируйте в CSV заголовки писем Gmail из Google Takeout, Thunderbird или Apple Mail. Проверьте на устройстве даты, отправителей, получателей, темы и идентификаторы писем.",
+      },
+      sv: {
+        name: "Konvertera MBOX till CSV",
+        description:
+          "Exportera meddelandehuvuden från Gmail via Google Takeout, Thunderbird eller Apple Mail till CSV. Granska datum, avsändare, mottagare, ämnen och meddelande-ID:n lokalt.",
+      },
+      th: {
+        name: "ตัวแปลง MBOX เป็น CSV",
+        description:
+          "ส่งออกส่วนหัวอีเมลจาก Gmail ผ่าน Google Takeout, Thunderbird หรือ Apple Mail เป็น CSV ตรวจสอบวันที่ ผู้ส่ง ผู้รับ หัวเรื่อง และรหัสข้อความบนอุปกรณ์ของคุณ",
+      },
+      tr: {
+        name: "MBOX’tan CSV’ye Dönüştürücü",
+        description:
+          "Google Takeout’tan alınan Gmail, Thunderbird veya Apple Mail ileti üst bilgilerini CSV’ye aktarın. Tarihleri, gönderenleri, alıcıları, konuları ve ileti kimliklerini cihazınızda inceleyin.",
+      },
+      vi: {
+        name: "Chuyển MBOX sang CSV",
+        description:
+          "Xuất phần đầu thư Gmail từ Google Takeout, Thunderbird hoặc Apple Mail sang CSV. Xem trước ngày, người gửi, người nhận, chủ đề và ID thư ngay trên thiết bị.",
+      },
+      "zh-CN": {
+        name: "MBOX 转 CSV",
+        description:
+          "将 Google Takeout 导出的 Gmail 邮件、Thunderbird 或 Apple Mail 邮箱中的邮件头转换为 CSV。在本地预览日期、发件人、收件人、主题和邮件 ID。",
+      },
+      "zh-TW": {
+        name: "MBOX 轉 CSV",
+        description:
+          "將透過 Google Takeout 匯出的 Gmail 郵件、Thunderbird 或 Apple Mail 信箱中的郵件標頭轉成 CSV。在本機預覽日期、寄件者、收件者、主旨和郵件 ID。",
+      },
+    },
+    relatedGroups: ["mailbox-files"],
+    relatedTools: [
+      "mbox-viewer",
+      "email-to-csv-converter",
+      "csv-to-xlsx-converter",
     ],
   },
   "mbox-to-eml-converter": {

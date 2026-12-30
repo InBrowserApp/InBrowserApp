@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Pilih fail MBOX",
+  "changeFile": "Pilih fail lain",
+  "dropHint": "atau seret dan lepaskan fail peti mel di sini",
+  "privacy": "Peti mel kekal pada peranti anda.",
+  "sample": "Cuba fail contoh",
+  "indexing": "Membaca peti mel…",
+  "cancel": "Batal",
+  "messageCount": "Mesej yang dikenal pasti",
+  "preview": "Pratonton",
+  "limited": "Pratonton 10 mesej pertama yang dikenal pasti.",
+  "download": "Muat turun CSV",
+  "date": "Tarikh",
+  "from": "Daripada",
+  "to": "Kepada",
+  "subject": "Subjek",
+  "messageId": "ID mesej",
+  "invalid": "Tiada mesej MBOX ditemui. Ekstrak fail ZIP dahulu. Untuk Thunderbird, pilih fail peti mel tanpa sambungan .msf.",
+  "failed": "CSV tidak dapat dicipta. Cuba peti mel yang lebih kecil atau tutup tab lain dan cuba lagi.",
+  "clear": "Kosongkan",
+  "headerLimit": "Sesetengah pengepala melebihi had bacaan 64 KiB. Sesetengah mesej atau medan mungkin tiada dalam CSV."
+}

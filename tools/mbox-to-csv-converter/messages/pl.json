@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Wybierz plik MBOX",
+  "changeFile": "Wybierz inny plik",
+  "dropHint": "lub przeciągnij i upuść tutaj plik skrzynki",
+  "privacy": "Plik skrzynki pozostaje na Twoim urządzeniu.",
+  "sample": "Wypróbuj na przykładzie",
+  "indexing": "Odczytywanie skrzynki pocztowej…",
+  "cancel": "Anuluj",
+  "messageCount": "Rozpoznane wiadomości",
+  "preview": "Podgląd",
+  "limited": "Podgląd pierwszych 10 rozpoznanych wiadomości.",
+  "download": "Pobierz CSV",
+  "date": "Data",
+  "from": "Od",
+  "to": "Do",
+  "subject": "Temat",
+  "messageId": "ID wiadomości",
+  "invalid": "Nie znaleziono wiadomości MBOX. Najpierw rozpakuj pliki ZIP. W przypadku Thunderbirda wybierz plik skrzynki bez rozszerzenia .msf.",
+  "failed": "Nie udało się utworzyć pliku CSV. Wybierz mniejszy plik skrzynki lub zamknij inne karty i spróbuj ponownie.",
+  "clear": "Wyczyść",
+  "headerLimit": "Niektóre nagłówki przekraczają limit odczytu 64 KiB. W pliku CSV może brakować wiadomości lub pól."
+}

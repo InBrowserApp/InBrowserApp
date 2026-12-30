@@ -1,0 +1,4 @@
+{
+  "name": "ตัวแปลง MBOX เป็น CSV",
+  "description": "ส่งออกส่วนหัวอีเมลจาก Gmail ผ่าน Google Takeout, Thunderbird หรือ Apple Mail เป็น CSV ตรวจสอบวันที่ ผู้ส่ง ผู้รับ หัวเรื่อง และรหัสข้อความบนอุปกรณ์ของคุณ"
+}

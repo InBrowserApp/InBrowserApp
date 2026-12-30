@@ -1,0 +1,4 @@
+{
+  "name": "Konvertera MBOX till CSV",
+  "description": "Exportera meddelandehuvuden från Gmail via Google Takeout, Thunderbird eller Apple Mail till CSV. Granska datum, avsändare, mottagare, ämnen och meddelande-ID:n lokalt."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "MBOX CSV 변환기",
+  "description": "Google Takeout으로 받은 Gmail이나 Thunderbird, Apple Mail의 이메일 헤더를 CSV로 내보내세요. 날짜, 보낸 사람, 받는 사람, 제목, 메시지 ID를 기기에서 미리 확인할 수 있습니다."
+}
