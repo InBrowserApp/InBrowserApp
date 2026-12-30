@@ -4,9 +4,9 @@ function block(size: number, ...data: number[]) {
   return new Uint8Array([
     ...new TextEncoder().encode("mozLz40\0"),
     size,
-    0,
-    0,
-    0,
+    size >>> 8,
+    size >>> 16,
+    size >>> 24,
     ...data,
   ])
 }
@@ -34,4 +34,44 @@ it("rejects incomplete runs, invalid offsets and mismatched lengths", () => {
     block(20, 31, 65, 1, 0, 200, 0),
   ])
     expect(unpack(invalid, 100)).toBeNull()
+})
+
+it("decodes a native LZ4 block with repeated multibyte text and rejects truncation", () => {
+  // Raw liblz4 output for a JSON title containing 200 copies of 書.
+  const data = block(
+    612,
+    223,
+    123,
+    34,
+    116,
+    105,
+    116,
+    108,
+    101,
+    34,
+    58,
+    34,
+    230,
+    155,
+    184,
+    3,
+    0,
+    255,
+    255,
+    65,
+    80,
+    230,
+    155,
+    184,
+    34,
+    125
+  )
+  const expected = new TextEncoder().encode(
+    JSON.stringify({ title: "書".repeat(200) })
+  )
+  expect(unpack(data, 612)).toEqual(expected)
+  expect(unpack(data, 611)).toBe("large")
+  for (let end = 8; end < data.length; end++) {
+    expect(unpack(data.subarray(0, end), 612)).toBeNull()
+  }
 })
