@@ -6,6 +6,8 @@ import { Label } from "@workspace/ui/components/ui/label"
 import { BookOpen, Eraser } from "@workspace/ui/icons"
 import {
   calculate,
+  standardGravity,
+  type Draft,
   defaults,
   formula,
   fields,
@@ -33,7 +35,7 @@ export default function GravitationalPotentialEnergyCalculator({
     maximumFractionDigits: 10,
     useGrouping: false,
   })
-  const blank: Record<Target, string> & { gravity?: string } = {
+  const blank: Draft = {
     mass: "",
     height: "",
     energy: "",
@@ -48,7 +50,7 @@ export default function GravitationalPotentialEnergyCalculator({
     ...draft,
     gravity:
       draft.gravity ??
-      number.format(chosen.gravity === "m/s²" ? 9.80665 : 9.80665 / 0.3048),
+      number.format(standardGravity / Number(units.gravity[chosen.gravity])),
   }
   const known: Field[] = [...fields.filter((k) => k !== target), "gravity"]
   const empty =
@@ -57,7 +59,7 @@ export default function GravitationalPotentialEnergyCalculator({
     result: value,
     errors,
     issue: error,
-  } = calculate(target, input, selected, lang, editing)
+  } = calculate(target, draft, selected, lang, editing)
   const rounded = value?.toSignificantDigits(10)
   const result = rounded?.toNumber().toLocaleString(lang, {
     useGrouping: false,

@@ -5,6 +5,8 @@ const D = Decimal.clone({ precision: 90 })
 export const fields = ["energy", "mass", "height"] as const
 export type Target = (typeof fields)[number]
 export type Field = Target | "gravity"
+export const standardGravity = 9.80665
+export type Draft = Record<Target, string> & { gravity?: string }
 export type Values = Record<Field, string>
 export const units: Record<Field, Record<string, number | string>> = {
   energy: { J: 1, kJ: 1000, MJ: 1e6, Wh: 3600, ft·lbf: "1.3558179483314004" },
@@ -26,15 +28,17 @@ export const formula = {
 
 export function calculate(
   target: Target,
-  values: Values,
+  values: Draft,
   selected: Values,
   lang: string,
   editing?: Field
 ) {
   const errors: Partial<Record<Field, "invalid" | "positive">> = {}
   const known: Partial<Record<Field, Decimal>> = {}
+  // The displayed value in ft/s² is rounded. Keep standard gravity exact in SI.
+  if (values.gravity === undefined) known.gravity = new D(standardGravity)
   for (const key of [...fields, "gravity"] as const) {
-    const raw = values[key].trim()
+    const raw = values[key]?.trim()
     if (key === target || !raw) continue
     const text = raw.length <= 24 && readCell(raw, lang)
     if (!text) {

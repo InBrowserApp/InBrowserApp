@@ -85,3 +85,14 @@ it.each(["ar", "he"])(
     )
   }
 )
+
+it("keeps standard gravity exact at a rounding boundary and allows a blank value", () => {
+  render(<Client lang="en" messages={m} />)
+  change(m.mass, "10199")
+  change(m.height, "1")
+  expect(result()).toBe("100018.0234")
+  change("Unit for " + m.gravity, "ft/s²")
+  expect(result()).toBe("100018.0234")
+  change(m.gravity, "")
+  expect(result()).toBe("—")
+})
