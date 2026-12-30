@@ -1,0 +1,17 @@
+{
+  "riskFree": "Risikofri rente (%)",
+  "beta": "Aksjens beta (β)",
+  "mode": "Markedsdata",
+  "market": "Forventet markedsavkastning",
+  "premium": "Markedets risikopremie",
+  "hint": "Bruk årlige satser i samme valuta. Oppgi beta som et tall, ikke som prosent.",
+  "cost": "Egenkapitalkostnad (CAPM)",
+  "extra": "Aksjens risikopremie",
+  "empty": "Oppgi risikofri rente, beta og én markedsforutsetning.",
+  "invalid": "Oppgi et tall på opptil 16 tegn uten tusenskilletegn eller eksponenter.",
+  "example": "Last inn eksempel",
+  "clear": "Tøm",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kopiering mislyktes"
+}

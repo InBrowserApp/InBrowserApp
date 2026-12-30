@@ -1,0 +1,4 @@
+{
+  "name": "CAPM-kalkulator",
+  "description": "Beregn egenkapitalkostnaden med kapitalverdimodellen. Oppgi risikofri rente, aksjens beta og enten forventet markedsavkastning eller markedets risikopremie."
+}

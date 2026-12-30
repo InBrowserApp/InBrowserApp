@@ -1,0 +1,17 @@
+{
+  "riskFree": "Risksiz faiz oranı (%)",
+  "beta": "Hisse senedi betası (β)",
+  "mode": "Piyasa verisi",
+  "market": "Beklenen piyasa getirisi",
+  "premium": "Piyasa risk primi",
+  "hint": "Aynı para biriminde yıllık oranlar kullanın. Betayı yüzdeye çevirmeden sayı olarak girin.",
+  "cost": "Öz kaynak maliyeti (CAPM)",
+  "extra": "Hisse senedinin risk primi",
+  "empty": "Risksiz faiz oranını, betayı ve piyasa verilerinden birini girin.",
+  "invalid": "Binlik ayırıcı veya üstel gösterim kullanmadan en fazla 16 karakterlik bir sayı girin.",
+  "example": "Örneği yükle",
+  "clear": "Temizle",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız"
+}

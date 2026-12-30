@@ -1,0 +1,17 @@
+{
+  "riskFree": "Riskfri ränta (%)",
+  "beta": "Aktiens betavärde (β)",
+  "mode": "Marknadsdata",
+  "market": "Förväntad marknadsavkastning",
+  "premium": "Marknadens riskpremie",
+  "hint": "Använd årstakter i samma valuta. Ange beta som ett tal, inte i procent.",
+  "cost": "Kostnad för eget kapital (CAPM)",
+  "extra": "Aktiens riskpremie",
+  "empty": "Ange riskfri ränta, beta och ett av marknadsantagandena.",
+  "invalid": "Ange ett tal på högst 16 tecken utan tusentalsavgränsare eller exponenter.",
+  "example": "Ladda exempel",
+  "clear": "Rensa",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

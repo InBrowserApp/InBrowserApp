@@ -1,0 +1,17 @@
+{
+  "riskFree": "Taux sans risque (%)",
+  "beta": "Bêta de l’action (β)",
+  "mode": "Donnée de marché",
+  "market": "Rendement attendu du marché",
+  "premium": "Prime de risque du marché",
+  "hint": "Utilisez des taux annuels dans la même devise. Saisissez le bêta sous forme de nombre, sans le convertir en pourcentage.",
+  "cost": "Coût des fonds propres (CAPM)",
+  "extra": "Prime de risque de l’action",
+  "empty": "Saisissez le taux sans risque, le bêta et une donnée de marché.",
+  "invalid": "Saisissez un nombre de 16 caractères maximum, sans séparateur de milliers ni exposant.",
+  "example": "Charger un exemple",
+  "clear": "Effacer",
+  "copy": "Copier les résultats",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore CAPM",
+  "description": "Stima il costo del capitale proprio con il CAPM. Inserisci il tasso privo di rischio, il beta dell’azione e il rendimento atteso del mercato o il premio per il rischio di mercato."
+}

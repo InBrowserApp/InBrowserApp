@@ -1,0 +1,17 @@
+{
+  "riskFree": "Kadar bebas risiko (%)",
+  "beta": "Beta saham (β)",
+  "mode": "Data pasaran",
+  "market": "Jangkaan pulangan pasaran",
+  "premium": "Premium risiko pasaran",
+  "hint": "Gunakan kadar tahunan dalam mata wang yang sama. Masukkan beta sebagai nombor, bukan peratusan.",
+  "cost": "Kos ekuiti (CAPM)",
+  "extra": "Premium risiko saham ini",
+  "empty": "Masukkan kadar bebas risiko, beta dan satu andaian pasaran.",
+  "invalid": "Masukkan nombor sehingga 16 aksara tanpa pemisah ribu atau tatatanda eksponen.",
+  "example": "Muat contoh",
+  "clear": "Kosongkan",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

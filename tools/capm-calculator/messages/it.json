@@ -1,0 +1,17 @@
+{
+  "riskFree": "Tasso privo di rischio (%)",
+  "beta": "Beta dell’azione (β)",
+  "mode": "Dato di mercato",
+  "market": "Rendimento atteso del mercato",
+  "premium": "Premio per il rischio di mercato",
+  "hint": "Usa tassi annui nella stessa valuta. Inserisci il beta come numero, senza convertirlo in percentuale.",
+  "cost": "Costo del capitale proprio (CAPM)",
+  "extra": "Premio per il rischio dell’azione",
+  "empty": "Inserisci il tasso privo di rischio, il beta e un dato di mercato.",
+  "invalid": "Inserisci un numero di massimo 16 caratteri, senza separatori delle migliaia o esponenti.",
+  "example": "Carica esempio",
+  "clear": "Cancella",
+  "copy": "Copia risultati",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

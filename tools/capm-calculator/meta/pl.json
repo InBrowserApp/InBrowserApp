@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator CAPM",
+  "description": "Oszacuj koszt kapitału własnego metodą CAPM. Podaj stopę wolną od ryzyka, współczynnik beta akcji oraz oczekiwaną stopę zwrotu z rynku lub rynkową premię za ryzyko."
+}
