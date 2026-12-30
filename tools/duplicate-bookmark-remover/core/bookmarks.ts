@@ -16,7 +16,11 @@ type Link = {
   date: string
   key: string
 }
-type Pair = { kept: Link; removed: Link }
+type Preview = Pick<Link, "title" | "path">
+type Pair = { url: string; kept: Preview; removed: Preview }
+function previewLink({ title, path }: Link): Preview {
+  return { title: title.slice(0, 512), path }
+}
 export type Result =
   | { error: "large" | "error" | "empty" }
   | {
@@ -83,6 +87,11 @@ export async function convert({ file, scope, keep }: Input): Promise<Result> {
   } catch {
     return { error: "error" }
   }
+  // A typical bookmark has three tags. Bound dense inputs before allocating a tree.
+  let tags = 0
+  for (let i = source.indexOf("<"); i !== -1; i = source.indexOf("<", i + 1)) {
+    if (++tags > 150_000) return large
+  }
   const parts: (string | Link)[] = []
   const winners = new Map<string, Link>()
   let total = 0,
@@ -91,7 +100,8 @@ export async function convert({ file, scope, keep }: Input): Promise<Result> {
   function visit(
     parent: Nodes.ParentNode,
     depth: number,
-    folder?: Folder
+    folder?: Folder,
+    description = false
   ): boolean {
     if (depth > 128) return false
     for (const node of parent.childNodes) {
@@ -120,9 +130,9 @@ export async function convert({ file, scope, keep }: Input): Promise<Result> {
           .slice(0, 512)
         if (!visit(node, depth + 1, { path, id: ++serial })) return false
         parts.push("</DL><p>")
-      } else if (folder && node.tagName === "h3") {
+      } else if (!description && folder && node.tagName === "h3") {
         folder.pending = node
-      } else if (folder && node.tagName === "a") {
+      } else if (!description && folder && node.tagName === "a") {
         const url = attr(node, "href").trim()
         if (!web(url)) {
           skipped++
@@ -140,7 +150,10 @@ export async function convert({ file, scope, keep }: Input): Promise<Result> {
         if (keep === "last" || !winners.has(key)) winners.set(key, entry)
         parts.push(entry)
         total++
-      } else if (!visit(node, depth + 1, folder)) return false
+      } else if (
+        !visit(node, depth + 1, folder, description || node.tagName === "dd")
+      )
+        return false
     }
     return true
   }
@@ -168,7 +181,12 @@ export async function convert({ file, scope, keep }: Input): Promise<Result> {
             escape(part.title) +
             "</A>"
         )
-      else if (preview.length < 50) preview.push({ kept, removed: part })
+      else if (preview.length < 50)
+        preview.push({
+          url: kept.url.slice(0, 512),
+          kept: previewLink(kept),
+          removed: previewLink(part),
+        })
     }
   }
   lines.push("</DL><p>")

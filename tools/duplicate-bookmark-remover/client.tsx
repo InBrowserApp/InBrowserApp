@@ -33,6 +33,7 @@ export default function BookmarkRemover({
     check({ file, scope: "folder", keep: "first" })
   }
   function sample() {
+    button.current?.focus()
     open(
       new File(
         [
@@ -152,13 +153,13 @@ export default function BookmarkRemover({
                   <p className="text-sm text-muted-foreground">{m.limit}</p>
                 )}
                 <ul className="divide-y">
-                  {data.preview.map(({ kept, removed }, i) => (
+                  {data.preview.map(({ url, kept, removed }, i) => (
                     <li key={i} className="grid min-w-0 gap-3 py-4">
                       <bdi
                         dir="ltr"
                         className="line-clamp-3 text-start font-mono text-sm"
                       >
-                        {kept.url.slice(0, 512)}
+                        {url}
                       </bdi>
                       <div className="grid gap-3 sm:grid-cols-2">
                         {(
@@ -175,7 +176,7 @@ export default function BookmarkRemover({
                               {label}
                             </span>
                             <bdi className="line-clamp-2 font-medium">
-                              {entry.title.slice(0, 512) || "—"}
+                              {entry.title || "—"}
                             </bdi>
                             <bdi className="line-clamp-2 text-sm text-muted-foreground">
                               {entry.path || m.root}

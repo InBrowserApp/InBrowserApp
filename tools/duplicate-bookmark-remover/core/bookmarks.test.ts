@@ -81,3 +81,23 @@ it("handles excessive depth, file size, bad encoding and non-bookmark documents"
     preview: Array.from({ length: 50 }, () => ({})),
   })
 })
+it("ignores links in descriptions without dropping the nested folder", async () => {
+  const a = await read(
+    '<DL><DT><H3>Books</H3><DD><span><a href="https://unrelated.test/">details</a></span><DL>' +
+      link +
+      link +
+      "</DL></DL>"
+  )
+  expect(a).toMatchObject({
+    total: 2,
+    remaining: 1,
+    preview: [{ kept: { path: "Books" } }],
+  })
+})
+it("limits dense markup even below the file byte limit", async () => {
+  expect(
+    await read(
+      "<DL>" + '<DT><A HREF="https://a.test">x</A>'.repeat(50000) + "</DL>"
+    )
+  ).toEqual({ error: "large" })
+})
