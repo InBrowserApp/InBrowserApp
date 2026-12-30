@@ -3154,7 +3154,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "Kalkulator for gravitasjonspotensiell energi",
+    name: "Kalkulator for potensiell energi i tyngdefeltet",
     slug: "gravitational-potential-energy-calculator",
   },
   {

@@ -3154,7 +3154,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "Kalkylator för potentiell lägesenergi",
+    name: "Beräkna lägesenergi",
     slug: "gravitational-potential-energy-calculator",
   },
   {

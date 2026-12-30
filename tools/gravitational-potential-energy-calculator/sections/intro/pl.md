@@ -2,7 +2,7 @@
 
 Podniesienie torby o masie 2 kg z podłogi na półkę położoną 1,5 m wyżej zwiększa energię potencjalną o `2 × 9,80665 × 1,5 = 29,41995 J`. Przy opuszczeniu jej z powrotem zmiana wynosi **−29,41995 J**: torba i Ziemia tracą tę energię potencjalną.
 
-Wybierz szukaną wielkość i wpisz dwie pozostałe wartości wraz z jednostkami. Zmiana jednostki wejściowej zachowuje wpisaną liczbę; zmiana jednostki wyniku przelicza odpowiedź. Standardowe przyspieszenie grawitacyjne wynosi 9,80665 m/s². W pobliżu powierzchni Księżyca można użyć 1,62 m/s².
+Wybierz szukaną wielkość i wpisz pozostałe dwie wartości wraz z jednostkami. Po zmianie jednostki ręcznie wpisane liczby pozostają bez zmian. Domyślna wartość przyspieszenia grawitacyjnego i wynik są przeliczane automatycznie. Standardowe przyspieszenie ziemskie wynosi 9,80665 m/s². W pobliżu powierzchni Księżyca można przyjąć 1,62 m/s².
 
 ## Korzystanie ze wzoru ΔU = mgΔh
 

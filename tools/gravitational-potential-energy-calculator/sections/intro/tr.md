@@ -2,11 +2,11 @@
 
 2 kg’lık bir çantayı yerden 1,5 m yukarıdaki rafa kaldırmak potansiyel enerjiyi `2 × 9,80665 × 1,5 = 29,41995 J` artırır. Çanta tekrar yere indirildiğinde değişim **−29,41995 J** olur: Çanta ve Dünya bu kadar potansiyel enerji kaybeder.
 
-Bulmak istediğiniz büyüklüğü seçin, diğer iki değeri ve birimlerini girin. Girdi birimini değiştirmek yazılan sayıyı korur; sonuç birimini değiştirmek cevabı dönüştürür. Standart yer çekimi ivmesi 9,80665 m/s²’dir. Ay yüzeyi yakınında 1,62 m/s² deneyebilirsiniz.
+Bulmak istediğiniz büyüklüğü seçip diğer iki değeri birimleriyle birlikte girin. Birimi değiştirince elle girdiğiniz sayılar aynı kalır. Varsayılan yer çekimi ivmesi ve sonuç seçilen birime otomatik olarak dönüştürülür. Standart yer çekimi ivmesi 9,80665 m/s²’dir. Ay yüzeyi yakınında 1,62 m/s² kullanabilirsiniz.
 
 ## ΔU = mgΔh kullanımı
 
-Düşey yükseklik değişimi Δh, son yükseklik eksi ilk yüksekliktir. Bir yük 10 m’lik rampada ilerleyip yalnızca 2 m yükseliyorsa **2 m** kullanın. Yalnızca fark önemli olduğu için referans seviyesi serbestçe seçilebilir. İlk yükseklik sıfırsa `U = mgh` elde edilir.
+Düşey yer değiştirmeyi (Δh) bulmak için son yükseklikten ilk yüksekliği çıkarın. Bir yük 10 m’lik rampada ilerleyip yalnızca 2 m yükseliyorsa **2 m** kullanın. Yalnızca fark önemli olduğu için referans seviyesi serbestçe seçilebilir. İlk yükseklik sıfırsa `U = mgh` elde edilir.
 
 - Yükseklik değişimi: `Δh = ΔU / (mg)`. Standart yer çekiminde 98,0665 J kazanan 5 kg’lık yük 2 m yükselir.
 - Kütle: `m = ΔU / (gΔh)`. Değişimler sıfırdan farklı ve aynı işaretli olmalıdır. İkisi de sıfırsa her kütle uygundur.

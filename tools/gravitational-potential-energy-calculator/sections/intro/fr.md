@@ -2,7 +2,7 @@
 
 Soulever un sac de 2 kg du sol à une étagère située 1,5 m plus haut augmente son énergie potentielle de `2 × 9,80665 × 1,5 = 29,41995 J`. Le redescendre au sol donne une variation de **−29,41995 J** : le sac et la Terre perdent cette énergie potentielle.
 
-Choisissez la grandeur à trouver, puis saisissez les deux autres valeurs et leurs unités. Changer une unité d’entrée conserve le nombre saisi ; changer l’unité du résultat convertit celui-ci. La pesanteur normale vaut 9,80665 m/s². Près de la surface de la Lune, essayez 1,62 m/s².
+Choisissez la grandeur recherchée, puis saisissez les deux autres valeurs et leurs unités. Si vous changez d’unité, les nombres saisis restent inchangés. La valeur par défaut de l’accélération de la pesanteur et le résultat sont convertis automatiquement. La pesanteur normale vaut 9,80665 m/s². Près de la surface de la Lune, utilisez environ 1,62 m/s².
 
 ## Utiliser ΔU = mgΔh
 

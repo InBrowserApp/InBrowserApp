@@ -2,7 +2,7 @@
 
 Een tas van 2 kg vanaf de vloer op een plank 1,5 m hoger zetten verhoogt de zwaarte-energie met `2 × 9,80665 × 1,5 = 29,41995 J`. Bij het terugzetten is de verandering **−29,41995 J**: de tas en de aarde verliezen die potentiële energie.
 
-Kies de gezochte grootheid en vul de andere twee waarden met hun eenheden in. Bij een andere invoereenheid blijft het ingevoerde getal staan; een andere resultaateenheid rekent het antwoord om. De standaardvalversnelling is 9,80665 m/s². Dicht bij het maanoppervlak kun je 1,62 m/s² gebruiken.
+Kies de grootheid die je wilt berekenen en vul de andere twee waarden met hun eenheden in. Als je van eenheid wisselt, blijven zelf ingevoerde getallen gelijk. De standaardwaarde van de valversnelling en de uitkomst worden automatisch omgerekend. De standaardvalversnelling is 9,80665 m/s². Vlak bij het maanoppervlak kun je 1,62 m/s² gebruiken.
 
 ## ΔU = mgΔh gebruiken
 

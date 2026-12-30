@@ -3,7 +3,7 @@
   "energy": "Variation d’énergie potentielle",
   "mass": "Masse",
   "height": "Variation de hauteur",
-  "gravity": "Pesanteur",
+  "gravity": "Accélération de la pesanteur",
   "unit": "Unité de {field}",
   "hint": "Utilisez une variation de hauteur positive pour une montée et négative pour une descente.",
   "invalid": "Saisissez un nombre décimal sans séparateur de milliers. 24 caractères maximum.",

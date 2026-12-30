@@ -85206,9 +85206,9 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
     locales: {
       ar: {
-        name: "حاسبة طاقة الوضع الجاذبية",
+        name: "حاسبة طاقة وضع الجاذبية",
         description:
-          "احسب التغير في طاقة الوضع الجاذبية باستخدام ΔU = mgΔh، أو احسب الكتلة أو التغير في الارتفاع. استخدم تسارع جاذبية الأرض أو أدخل قيمة أخرى.",
+          "احسب التغيّر في طاقة وضع الجاذبية أو الكتلة أو التغيّر في الارتفاع باستخدام ΔU = mgΔh. استخدم تسارع الجاذبية القياسي أو أدخل قيمة أخرى.",
       },
       de: {
         name: "Rechner für potenzielle Energie",
@@ -85231,9 +85231,9 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "Calculez la variation d’énergie potentielle de pesanteur avec ΔU = mgΔh, ou déterminez la masse ou la variation de hauteur. Utilisez la pesanteur terrestre ou une autre valeur.",
       },
       he: {
-        name: "מחשבון אנרגיית גובה כבידתית",
+        name: "מחשבון אנרגיית גובה",
         description:
-          "חשבו את השינוי באנרגיית הגובה הכבידתית באמצעות ΔU = mgΔh, או מצאו את המסה או את השינוי בגובה. אפשר להשתמש בתאוצת הכובד של כדור הארץ או להזין ערך אחר.",
+          "חשבו את השינוי באנרגיה הפוטנציאלית הכבידתית, את המסה או את השינוי בגובה לפי ΔU = mgΔh. השתמשו בתאוצת הכובד התקנית או הזינו ערך אחר.",
       },
       hi: {
         name: "गुरुत्वीय स्थितिज ऊर्जा कैलकुलेटर",
@@ -85271,9 +85271,9 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "Bereken de verandering in zwaarte-energie met ΔU = mgΔh, of bepaal de massa of hoogteverandering. Gebruik de valversnelling op aarde of vul een eigen waarde in.",
       },
       no: {
-        name: "Kalkulator for gravitasjonspotensiell energi",
+        name: "Kalkulator for potensiell energi i tyngdefeltet",
         description:
-          "Beregn endringen i gravitasjonspotensiell energi med ΔU = mgΔh, eller finn masse eller høydeendring. Bruk tyngdeakselerasjonen på jorda eller angi en egen verdi.",
+          "Beregn endringen i potensiell energi i et tyngdefelt, massen eller høydeendringen med ΔU = mgΔh. Bruk tyngdeakselerasjonen på jorda eller oppgi en egen verdi.",
       },
       pl: {
         name: "Kalkulator grawitacyjnej energii potencjalnej",
@@ -85286,29 +85286,29 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "Calcule a variação da energia potencial gravitacional com ΔU = mgΔh ou determine a massa ou a variação de altura. Use a gravidade terrestre ou informe outro valor.",
       },
       ru: {
-        name: "Калькулятор потенциальной энергии тяжести",
+        name: "Калькулятор потенциальной энергии в поле тяжести",
         description:
-          "Рассчитайте изменение потенциальной энергии тяжести по формуле ΔU = mgΔh или найдите массу либо изменение высоты. Используйте земное ускорение свободного падения или задайте своё.",
+          "Рассчитайте изменение потенциальной энергии в поле тяжести, массу или изменение высоты по формуле ΔU = mgΔh. Используйте стандартное ускорение свободного падения или задайте своё.",
       },
       sv: {
-        name: "Kalkylator för potentiell lägesenergi",
+        name: "Beräkna lägesenergi",
         description:
-          "Beräkna ändringen i potentiell lägesenergi med ΔU = mgΔh, eller bestäm massa eller höjdändring. Använd jordens tyngdacceleration eller ange ett eget värde.",
+          "Beräkna förändringen i lägesenergi, massan eller höjdskillnaden med ΔU = mgΔh. Använd jordens tyngdacceleration eller ange ett eget värde.",
       },
       th: {
         name: "เครื่องคำนวณพลังงานศักย์โน้มถ่วง",
         description:
-          "คำนวณการเปลี่ยนแปลงพลังงานศักย์โน้มถ่วงด้วย ΔU = mgΔh หรือหามวลและการเปลี่ยนแปลงความสูง โดยใช้ความเร่งโน้มถ่วงของโลกหรือกำหนดเอง",
+          "คำนวณการเปลี่ยนแปลงพลังงานศักย์โน้มถ่วง มวล หรือผลต่างของความสูงด้วยสูตร ΔU = mgΔh โดยใช้ความเร่งโน้มถ่วงมาตรฐานหรือป้อนค่าเอง",
       },
       tr: {
-        name: "Kütle çekim potansiyel enerjisi hesaplayıcı",
+        name: "Yer Çekimi Potansiyel Enerjisi Hesaplayıcı",
         description:
-          "Kütle çekim potansiyel enerjisindeki değişimi ΔU = mgΔh ile hesaplayın veya kütleyi ya da yükseklik değişimini bulun. Dünya’nın yer çekimini kullanın veya kendi değerinizi girin.",
+          "ΔU = mgΔh formülüyle yer çekimi potansiyel enerjisindeki değişimi, kütleyi veya yükseklik değişimini hesaplayın. Standart yer çekimi ivmesini kullanın veya kendi değerinizi girin.",
       },
       vi: {
-        name: "Máy tính thế năng hấp dẫn",
+        name: "Máy tính thế năng trọng trường",
         description:
-          "Tính độ biến thiên thế năng hấp dẫn bằng ΔU = mgΔh, hoặc tìm khối lượng hay độ thay đổi độ cao. Dùng gia tốc trọng trường của Trái Đất hoặc tự nhập.",
+          "Tính độ biến thiên thế năng trọng trường, khối lượng hoặc độ chênh cao theo công thức ΔU = mgΔh. Dùng gia tốc trọng trường tiêu chuẩn hoặc nhập giá trị khác.",
       },
       "zh-CN": {
         name: "重力势能计算器",
@@ -310192,9 +310192,9 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     ],
     locales: {
       ar: {
-        name: "حاسبة طاقة الوضع الجاذبية",
+        name: "حاسبة طاقة وضع الجاذبية",
         description:
-          "احسب التغير في طاقة الوضع الجاذبية باستخدام ΔU = mgΔh، أو احسب الكتلة أو التغير في الارتفاع. استخدم تسارع جاذبية الأرض أو أدخل قيمة أخرى.",
+          "احسب التغيّر في طاقة وضع الجاذبية أو الكتلة أو التغيّر في الارتفاع باستخدام ΔU = mgΔh. استخدم تسارع الجاذبية القياسي أو أدخل قيمة أخرى.",
       },
       de: {
         name: "Rechner für potenzielle Energie",
@@ -310217,9 +310217,9 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "Calculez la variation d’énergie potentielle de pesanteur avec ΔU = mgΔh, ou déterminez la masse ou la variation de hauteur. Utilisez la pesanteur terrestre ou une autre valeur.",
       },
       he: {
-        name: "מחשבון אנרגיית גובה כבידתית",
+        name: "מחשבון אנרגיית גובה",
         description:
-          "חשבו את השינוי באנרגיית הגובה הכבידתית באמצעות ΔU = mgΔh, או מצאו את המסה או את השינוי בגובה. אפשר להשתמש בתאוצת הכובד של כדור הארץ או להזין ערך אחר.",
+          "חשבו את השינוי באנרגיה הפוטנציאלית הכבידתית, את המסה או את השינוי בגובה לפי ΔU = mgΔh. השתמשו בתאוצת הכובד התקנית או הזינו ערך אחר.",
       },
       hi: {
         name: "गुरुत्वीय स्थितिज ऊर्जा कैलकुलेटर",
@@ -310257,9 +310257,9 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "Bereken de verandering in zwaarte-energie met ΔU = mgΔh, of bepaal de massa of hoogteverandering. Gebruik de valversnelling op aarde of vul een eigen waarde in.",
       },
       no: {
-        name: "Kalkulator for gravitasjonspotensiell energi",
+        name: "Kalkulator for potensiell energi i tyngdefeltet",
         description:
-          "Beregn endringen i gravitasjonspotensiell energi med ΔU = mgΔh, eller finn masse eller høydeendring. Bruk tyngdeakselerasjonen på jorda eller angi en egen verdi.",
+          "Beregn endringen i potensiell energi i et tyngdefelt, massen eller høydeendringen med ΔU = mgΔh. Bruk tyngdeakselerasjonen på jorda eller oppgi en egen verdi.",
       },
       pl: {
         name: "Kalkulator grawitacyjnej energii potencjalnej",
@@ -310272,29 +310272,29 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "Calcule a variação da energia potencial gravitacional com ΔU = mgΔh ou determine a massa ou a variação de altura. Use a gravidade terrestre ou informe outro valor.",
       },
       ru: {
-        name: "Калькулятор потенциальной энергии тяжести",
+        name: "Калькулятор потенциальной энергии в поле тяжести",
         description:
-          "Рассчитайте изменение потенциальной энергии тяжести по формуле ΔU = mgΔh или найдите массу либо изменение высоты. Используйте земное ускорение свободного падения или задайте своё.",
+          "Рассчитайте изменение потенциальной энергии в поле тяжести, массу или изменение высоты по формуле ΔU = mgΔh. Используйте стандартное ускорение свободного падения или задайте своё.",
       },
       sv: {
-        name: "Kalkylator för potentiell lägesenergi",
+        name: "Beräkna lägesenergi",
         description:
-          "Beräkna ändringen i potentiell lägesenergi med ΔU = mgΔh, eller bestäm massa eller höjdändring. Använd jordens tyngdacceleration eller ange ett eget värde.",
+          "Beräkna förändringen i lägesenergi, massan eller höjdskillnaden med ΔU = mgΔh. Använd jordens tyngdacceleration eller ange ett eget värde.",
       },
       th: {
         name: "เครื่องคำนวณพลังงานศักย์โน้มถ่วง",
         description:
-          "คำนวณการเปลี่ยนแปลงพลังงานศักย์โน้มถ่วงด้วย ΔU = mgΔh หรือหามวลและการเปลี่ยนแปลงความสูง โดยใช้ความเร่งโน้มถ่วงของโลกหรือกำหนดเอง",
+          "คำนวณการเปลี่ยนแปลงพลังงานศักย์โน้มถ่วง มวล หรือผลต่างของความสูงด้วยสูตร ΔU = mgΔh โดยใช้ความเร่งโน้มถ่วงมาตรฐานหรือป้อนค่าเอง",
       },
       tr: {
-        name: "Kütle çekim potansiyel enerjisi hesaplayıcı",
+        name: "Yer Çekimi Potansiyel Enerjisi Hesaplayıcı",
         description:
-          "Kütle çekim potansiyel enerjisindeki değişimi ΔU = mgΔh ile hesaplayın veya kütleyi ya da yükseklik değişimini bulun. Dünya’nın yer çekimini kullanın veya kendi değerinizi girin.",
+          "ΔU = mgΔh formülüyle yer çekimi potansiyel enerjisindeki değişimi, kütleyi veya yükseklik değişimini hesaplayın. Standart yer çekimi ivmesini kullanın veya kendi değerinizi girin.",
       },
       vi: {
-        name: "Máy tính thế năng hấp dẫn",
+        name: "Máy tính thế năng trọng trường",
         description:
-          "Tính độ biến thiên thế năng hấp dẫn bằng ΔU = mgΔh, hoặc tìm khối lượng hay độ thay đổi độ cao. Dùng gia tốc trọng trường của Trái Đất hoặc tự nhập.",
+          "Tính độ biến thiên thế năng trọng trường, khối lượng hoặc độ chênh cao theo công thức ΔU = mgΔh. Dùng gia tốc trọng trường tiêu chuẩn hoặc nhập giá trị khác.",
       },
       "zh-CN": {
         name: "重力势能计算器",

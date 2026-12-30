@@ -2,7 +2,7 @@
 
 Mengangkat beg 2 kg dari lantai ke rak setinggi 1.5 m meningkatkan tenaga keupayaan gravitinya sebanyak `2 × 9.80665 × 1.5 = 29.41995 J`. Apabila diturunkan semula, perubahannya ialah **−29.41995 J**. Tanda negatif bermakna sistem beg dan Bumi kehilangan tenaga keupayaan.
 
-Pilih kuantiti yang hendak dicari, kemudian masukkan dua nilai lain dan unitnya. Menukar unit input mengekalkan nombor yang ditaip; menukar unit hasil menukarkan jawapan. Pecutan graviti piawai ialah 9.80665 m/s². Berhampiran permukaan Bulan, cuba 1.62 m/s².
+Pilih kuantiti yang hendak dicari, kemudian masukkan dua nilai yang lain berserta unitnya. Apabila unit ditukar, nombor yang anda taip kekal sama. Nilai lalai pecutan graviti dan hasil pengiraan ditukar secara automatik kepada unit yang dipilih. Pecutan graviti piawai ialah 9.80665 m/s². Berhampiran permukaan Bulan, gunakan kira-kira 1.62 m/s².
 
 ## Menggunakan ΔU = mgΔh
 

@@ -1,4 +1,4 @@
 {
-  "name": "Máy tính thế năng hấp dẫn",
-  "description": "Tính độ biến thiên thế năng hấp dẫn bằng ΔU = mgΔh, hoặc tìm khối lượng hay độ thay đổi độ cao. Dùng gia tốc trọng trường của Trái Đất hoặc tự nhập."
+  "name": "Máy tính thế năng trọng trường",
+  "description": "Tính độ biến thiên thế năng trọng trường, khối lượng hoặc độ chênh cao theo công thức ΔU = mgΔh. Dùng gia tốc trọng trường tiêu chuẩn hoặc nhập giá trị khác."
 }

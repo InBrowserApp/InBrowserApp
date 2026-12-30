@@ -1,4 +1,4 @@
 {
-  "name": "Kalkylator för potentiell lägesenergi",
-  "description": "Beräkna ändringen i potentiell lägesenergi med ΔU = mgΔh, eller bestäm massa eller höjdändring. Använd jordens tyngdacceleration eller ange ett eget värde."
+  "name": "Beräkna lägesenergi",
+  "description": "Beräkna förändringen i lägesenergi, massan eller höjdskillnaden med ΔU = mgΔh. Använd jordens tyngdacceleration eller ange ett eget värde."
 }

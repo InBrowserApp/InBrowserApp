@@ -3154,7 +3154,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "Калькулятор потенциальной энергии тяжести",
+    name: "Калькулятор потенциальной энергии в поле тяжести",
     slug: "gravitational-potential-energy-calculator",
   },
   {

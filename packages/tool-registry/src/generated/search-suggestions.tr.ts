@@ -3154,7 +3154,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "Kütle çekim potansiyel enerjisi hesaplayıcı",
+    name: "Yer Çekimi Potansiyel Enerjisi Hesaplayıcı",
     slug: "gravitational-potential-energy-calculator",
   },
   {

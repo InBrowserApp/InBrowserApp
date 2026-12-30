@@ -3154,7 +3154,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "Máy tính thế năng hấp dẫn",
+    name: "Máy tính thế năng trọng trường",
     slug: "gravitational-potential-energy-calculator",
   },
   {

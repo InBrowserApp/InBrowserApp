@@ -1,4 +1,4 @@
 {
-  "name": "Kalkulator for gravitasjonspotensiell energi",
-  "description": "Beregn endringen i gravitasjonspotensiell energi med ΔU = mgΔh, eller finn masse eller høydeendring. Bruk tyngdeakselerasjonen på jorda eller angi en egen verdi."
+  "name": "Kalkulator for potensiell energi i tyngdefeltet",
+  "description": "Beregn endringen i potensiell energi i et tyngdefelt, massen eller høydeendringen med ΔU = mgΔh. Bruk tyngdeakselerasjonen på jorda eller oppgi en egen verdi."
 }

@@ -2,7 +2,7 @@
 
 Når en bag på 2 kg løftes fra gulvet til en hylle 1,5 m høyere, øker den potensielle energien med `2 × 9,80665 × 1,5 = 29,41995 J`. Senkes den tilbake, er endringen **−29,41995 J**: Bagen og jorda mister denne potensielle energien.
 
-Velg størrelsen du vil finne, og skriv inn de to andre verdiene med enheter. Når du endrer en inngangsenhet, beholdes tallet du skrev; når du endrer resultatenheten, omregnes svaret. Standard tyngdeakselerasjon er 9,80665 m/s². Nær månens overflate kan du prøve 1,62 m/s².
+Velg størrelsen du vil finne, og skriv inn de to andre verdiene med enheter. Når du bytter enhet, beholdes tallene du har skrevet inn. Standardverdien for tyngdeakselerasjonen og resultatet regnes om automatisk. Standard tyngdeakselerasjon er 9,80665 m/s². Nær månens overflate kan du bruke 1,62 m/s².
 
 ## Bruk ΔU = mgΔh
 

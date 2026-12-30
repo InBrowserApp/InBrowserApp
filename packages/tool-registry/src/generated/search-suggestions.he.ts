@@ -3154,7 +3154,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "מחשבון אנרגיית גובה כבידתית",
+    name: "מחשבון אנרגיית גובה",
     slug: "gravitational-potential-energy-calculator",
   },
   {

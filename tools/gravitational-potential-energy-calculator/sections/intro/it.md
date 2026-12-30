@@ -2,7 +2,7 @@
 
 Sollevare una borsa di 2 kg dal pavimento a uno scaffale più alto di 1,5 m aumenta la sua energia potenziale di `2 × 9,80665 × 1,5 = 29,41995 J`. Riportandola a terra la variazione è **−29,41995 J**: la borsa e la Terra perdono questa energia potenziale.
 
-Scegli la grandezza da trovare e inserisci gli altri due valori con le rispettive unità. Cambiare un’unità di input mantiene il numero digitato; cambiare l’unità del risultato lo converte. La gravità standard è 9,80665 m/s²; vicino alla superficie lunare puoi usare 1,62 m/s².
+Scegli la grandezza da calcolare e inserisci gli altri due valori con le rispettive unità. Se cambi unità, i numeri digitati restano invariati. Il valore predefinito dell’accelerazione di gravità e il risultato vengono convertiti automaticamente. La gravità standard è 9,80665 m/s². Vicino alla superficie lunare puoi usare 1,62 m/s².
 
 ## Usare ΔU = mgΔh
 

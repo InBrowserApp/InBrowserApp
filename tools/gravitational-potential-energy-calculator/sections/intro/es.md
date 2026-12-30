@@ -2,7 +2,7 @@
 
 Al subir una bolsa de 2 kg del suelo a un estante 1,5 m más alto, su energía potencial aumenta `2 × 9,80665 × 1,5 = 29,41995 J`. Al bajarla de nuevo, el cambio es **−29,41995 J**: la bolsa y la Tierra pierden esa energía potencial.
 
-Elige la magnitud que quieres calcular e introduce las otras dos con sus unidades. Cambiar una unidad de entrada conserva el número escrito; cambiar la unidad del resultado lo convierte. La gravedad estándar es 9,80665 m/s²; cerca de la superficie lunar puedes usar 1,62 m/s².
+Elige la magnitud que quieres calcular e introduce las otras dos con sus unidades. Al cambiar de unidad, los números que hayas escrito se mantienen. El valor predeterminado de la aceleración de la gravedad y el resultado se convierten automáticamente. La gravedad estándar es de 9,80665 m/s². Cerca de la superficie lunar puedes usar 1,62 m/s².
 
 ## Uso de ΔU = mgΔh
 

@@ -3154,7 +3154,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
-    name: "حاسبة طاقة الوضع الجاذبية",
+    name: "حاسبة طاقة وضع الجاذبية",
     slug: "gravitational-potential-energy-calculator",
   },
   {

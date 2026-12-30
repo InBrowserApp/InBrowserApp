@@ -2,7 +2,7 @@
 
 Elevar uma bolsa de 2 kg do chão até uma prateleira 1,5 m acima aumenta sua energia potencial em `2 × 9,80665 × 1,5 = 29,41995 J`. Ao baixá-la de volta, a variação é **−29,41995 J**: a bolsa e a Terra perdem essa energia potencial.
 
-Escolha a grandeza a calcular e informe os outros dois valores com suas unidades. Mudar uma unidade de entrada mantém o número digitado; mudar a unidade do resultado converte a resposta. A gravidade padrão é 9,80665 m/s². Perto da superfície da Lua, experimente 1,62 m/s².
+Escolha a grandeza a calcular e informe os outros dois valores com suas unidades. Ao trocar de unidade, os números digitados permanecem iguais. O valor padrão da aceleração da gravidade e o resultado são convertidos automaticamente. A gravidade padrão é de 9,80665 m/s². Perto da superfície da Lua, você pode usar 1,62 m/s².
 
 ## Usando ΔU = mgΔh
 

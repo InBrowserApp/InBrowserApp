@@ -2,7 +2,7 @@
 
 Lifting a 2 kg bag from the floor to a shelf 1.5 m above it increases its gravitational potential energy by `2 × 9.80665 × 1.5 = 29.41995 J`. Lowering the same bag back to the floor gives **−29.41995 J**. The minus sign means the bag and Earth have lost that much potential energy.
 
-Select the quantity to find, then enter the other two values and their units. Changing an input unit keeps the typed number. Changing the result unit converts the answer. Standard gravity is 9.80665 m/s². For a problem near the Moon’s surface, try 1.62 m/s² instead.
+Select the quantity to find, then enter the other two values and their units. Changing units keeps any number you typed. The default gravity and the result convert automatically. Standard gravity is 9.80665 m/s². For a problem near the Moon’s surface, try 1.62 m/s² instead.
 
 ## Using ΔU = mgΔh
 

@@ -3,7 +3,7 @@
   "energy": "Cambio de energía potencial",
   "mass": "Masa",
   "height": "Cambio de altura",
-  "gravity": "Gravedad",
+  "gravity": "Aceleración de la gravedad",
   "unit": "Unidad de {field}",
   "hint": "Usa un cambio de altura positivo para una subida y negativo para una bajada.",
   "invalid": "Introduce un número decimal sin separadores de miles. Máximo 24 caracteres.",

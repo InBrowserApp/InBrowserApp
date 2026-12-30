@@ -1,4 +1,4 @@
 {
-  "name": "Kütle çekim potansiyel enerjisi hesaplayıcı",
-  "description": "Kütle çekim potansiyel enerjisindeki değişimi ΔU = mgΔh ile hesaplayın veya kütleyi ya da yükseklik değişimini bulun. Dünya’nın yer çekimini kullanın veya kendi değerinizi girin."
+  "name": "Yer Çekimi Potansiyel Enerjisi Hesaplayıcı",
+  "description": "ΔU = mgΔh formülüyle yer çekimi potansiyel enerjisindeki değişimi, kütleyi veya yükseklik değişimini hesaplayın. Standart yer çekimi ivmesini kullanın veya kendi değerinizi girin."
 }

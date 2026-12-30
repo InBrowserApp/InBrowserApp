@@ -2,7 +2,7 @@
 
 Mengangkat tas 2 kg dari lantai ke rak setinggi 1,5 m menaikkan energi potensial gravitasinya sebesar `2 × 9,80665 × 1,5 = 29,41995 J`. Saat tas diturunkan kembali, perubahannya **−29,41995 J**. Tanda negatif berarti sistem tas dan Bumi kehilangan energi potensial.
 
-Pilih besaran yang dicari, lalu masukkan dua nilai lainnya beserta satuannya. Mengubah satuan input mempertahankan angka yang diketik; mengubah satuan hasil mengonversi jawabannya. Percepatan gravitasi standar adalah 9,80665 m/s². Di dekat permukaan Bulan, coba 1,62 m/s².
+Pilih besaran yang dicari, lalu masukkan dua nilai lainnya beserta satuannya. Saat satuan berubah, angka yang Anda ketik tetap sama. Nilai bawaan percepatan gravitasi dan hasil perhitungan otomatis dikonversi ke satuan baru. Percepatan gravitasi standar adalah 9,80665 m/s². Di dekat permukaan Bulan, gunakan sekitar 1,62 m/s².
 
 ## Menggunakan ΔU = mgΔh
 
