@@ -1,8 +1,8 @@
 {
   "paper": "Pappersstorlek",
   "letter": "US Letter",
-  "print": "Skriv ut eller spara PDF",
-  "title": "Årlig räkningöversikt",
+  "print": "Skriv ut eller spara som PDF",
+  "title": "Årsöversikt över räkningar",
   "year": "År",
   "names": "Räkningar (valfritt)",
   "hint": "En räkning per rad, högst 12. Lämna tomt för handskrift.",

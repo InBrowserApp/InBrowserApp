@@ -77,7 +77,10 @@
       min-width: 810px;
     }
     .bill-tracker-scroll thead th:first-child {
-      width: 14%;
+      width: 13%;
+    }
+    .bill-tracker-scroll thead th:nth-child(2) {
+      width: 10%;
     }
   }
   .bill-tracker-preview thead th:nth-child(n + 4) {

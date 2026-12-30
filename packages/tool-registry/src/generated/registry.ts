@@ -158509,7 +158509,7 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
           "Отслеживайте регулярные счета на одной странице с днями оплаты и суммами на A4 или US Letter.",
       },
       sv: {
-        name: "Årlig räkningöversikt att skriva ut",
+        name: "Årsöversikt över räkningar för utskrift",
         description:
           "Håll koll på återkommande räkningar på en sida med förfallodagar och belopp på A4 eller US Letter.",
       },
@@ -385299,7 +385299,7 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
           "Отслеживайте регулярные счета на одной странице с днями оплаты и суммами на A4 или US Letter.",
       },
       sv: {
-        name: "Årlig räkningöversikt att skriva ut",
+        name: "Årsöversikt över räkningar för utskrift",
         description:
           "Håll koll på återkommande räkningar på en sida med förfallodagar och belopp på A4 eller US Letter.",
       },

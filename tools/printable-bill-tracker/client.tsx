@@ -115,7 +115,7 @@ export default function BillTracker({
             id={hint + "names"}
             ref={input}
             dir="auto"
-            rows={3}
+            rows={4}
             className="field-sizing-fixed min-h-24 md:text-base"
             value={text}
             onChange={(e) => setText(e.target.value)}

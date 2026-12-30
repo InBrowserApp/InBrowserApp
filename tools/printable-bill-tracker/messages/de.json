@@ -12,7 +12,7 @@
   "long": "Verwende höchstens 24 Zeichen pro Rechnungsname.",
   "many": "Gib höchstens 12 Rechnungen pro Blatt ein.",
   "bill": "Rechnung",
-  "day": "Fälligkeitstag",
+  "day": "Fällig am",
   "amount": "Betrag",
   "legend": "Hake auf Papier jeden bezahlten Monat ab. Setze einen Strich, wenn nichts fällig ist."
 }

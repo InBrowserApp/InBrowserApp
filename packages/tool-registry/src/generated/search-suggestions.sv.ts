@@ -5879,7 +5879,7 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
-    name: "Årlig räkningöversikt att skriva ut",
+    name: "Årsöversikt över räkningar för utskrift",
     slug: "printable-bill-tracker",
   },
   {

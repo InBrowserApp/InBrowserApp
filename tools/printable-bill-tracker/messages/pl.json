@@ -12,7 +12,7 @@
   "long": "Użyj do 24 znaków na nazwę rachunku.",
   "many": "Wpisz do 12 rachunków na arkusz.",
   "bill": "Rachunek",
-  "day": "Dzień terminu",
+  "day": "Dzień płatności",
   "amount": "Kwota",
   "legend": "Na papierze zaznaczaj każdy opłacony miesiąc. Wstaw kreskę, gdy płatność nie przypada."
 }
