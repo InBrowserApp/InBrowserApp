@@ -2238,6 +2238,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "duotone-image-generator",
   },
   {
+    category: "web",
+    name: "Supprimer les marque-pages en double",
+    slug: "duplicate-bookmark-remover",
+  },
+  {
     category: "developer",
     name: "Recherche de fichiers en double",
     slug: "duplicate-file-finder",

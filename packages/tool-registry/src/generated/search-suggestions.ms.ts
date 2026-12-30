@@ -2238,6 +2238,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "duotone-image-generator",
   },
   {
+    category: "web",
+    name: "Pembuang Penanda Halaman Pendua",
+    slug: "duplicate-bookmark-remover",
+  },
+  {
     category: "developer",
     name: "Pencari Fail Pendua",
     slug: "duplicate-file-finder",

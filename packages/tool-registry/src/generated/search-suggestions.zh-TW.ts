@@ -2238,6 +2238,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "duotone-image-generator",
   },
   {
+    category: "web",
+    name: "重複書籤清理工具",
+    slug: "duplicate-bookmark-remover",
+  },
+  {
     category: "developer",
     name: "重複檔案搜尋器",
     slug: "duplicate-file-finder",

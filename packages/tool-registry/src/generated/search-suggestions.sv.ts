@@ -2238,6 +2238,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "duotone-image-generator",
   },
   {
+    category: "web",
+    name: "Ta bort dubbletter av bokmärken",
+    slug: "duplicate-bookmark-remover",
+  },
+  {
     category: "developer",
     name: "Hitta dubblettfiler",
     slug: "duplicate-file-finder",

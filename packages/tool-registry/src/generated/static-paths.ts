@@ -41126,6 +41126,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "duplicate-bookmark-remover",
+    language: "ar",
+  },
+  {
+    slug: "duplicate-bookmark-remover",
+    language: "de",
+  },
+  {
+    slug: "duplicate-bookmark-remover",
+    language: "en",
+  },
+  {
+    slug: "duplicate-bookmark-remover",
+    language: "es",
+  },
+  {
+    slug: "duplicate-bookmark-remover",
+    language: "fr",
+  },
+  {
+    slug: "duplicate-bookmark-remover",
+    language: "he",
+  },
+  {
+    slug: "duplicate-bookmark-remover",
+    language: "hi",
+  },
+  {
+    slug: "duplicate-bookmark-remover",
+    language: "id",
+  },
+  {
+    slug: "duplicate-bookmark-remover",
+    language: "it",
+  },
+  {
+    slug: "duplicate-bookmark-remover",
+    language: "ja",
+  },
+  {
+    slug: "duplicate-bookmark-remover",
+    language: "ko",
+  },
+  {
+    slug: "duplicate-bookmark-remover",
+    language: "ms",
+  },
+  {
+    slug: "duplicate-bookmark-remover",
+    language: "nl",
+  },
+  {
+    slug: "duplicate-bookmark-remover",
+    language: "no",
+  },
+  {
+    slug: "duplicate-bookmark-remover",
+    language: "pl",
+  },
+  {
+    slug: "duplicate-bookmark-remover",
+    language: "pt",
+  },
+  {
+    slug: "duplicate-bookmark-remover",
+    language: "ru",
+  },
+  {
+    slug: "duplicate-bookmark-remover",
+    language: "sv",
+  },
+  {
+    slug: "duplicate-bookmark-remover",
+    language: "th",
+  },
+  {
+    slug: "duplicate-bookmark-remover",
+    language: "tr",
+  },
+  {
+    slug: "duplicate-bookmark-remover",
+    language: "vi",
+  },
+  {
+    slug: "duplicate-bookmark-remover",
+    language: "zh-CN",
+  },
+  {
+    slug: "duplicate-bookmark-remover",
+    language: "zh-TW",
+  },
+  {
     slug: "duplicate-file-finder",
     language: "ar",
   },

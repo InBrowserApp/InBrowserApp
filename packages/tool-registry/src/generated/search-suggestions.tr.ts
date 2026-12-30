@@ -2238,6 +2238,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "duotone-image-generator",
   },
   {
+    category: "web",
+    name: "Yinelenen Yer İmlerini Kaldır",
+    slug: "duplicate-bookmark-remover",
+  },
+  {
     category: "developer",
     name: "Yinelenen Dosya Bulucu",
     slug: "duplicate-file-finder",

@@ -2238,6 +2238,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "duotone-image-generator",
   },
   {
+    category: "web",
+    name: "הסרת סימניות כפולות",
+    slug: "duplicate-bookmark-remover",
+  },
+  {
     category: "developer",
     name: "איתור קבצים כפולים",
     slug: "duplicate-file-finder",

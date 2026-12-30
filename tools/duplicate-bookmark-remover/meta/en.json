@@ -1,0 +1,4 @@
+{
+  "name": "Duplicate Bookmark Remover",
+  "description": "Find repeated URLs in a bookmarks HTML export from Chrome, Edge or Firefox. Compare copies by folder and download a cleaned HTML file for import."
+}

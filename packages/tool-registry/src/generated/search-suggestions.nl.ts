@@ -2238,6 +2238,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "duotone-image-generator",
   },
   {
+    category: "web",
+    name: "Dubbele bladwijzers verwijderen",
+    slug: "duplicate-bookmark-remover",
+  },
+  {
     category: "developer",
     name: "Dubbele bestanden zoeken",
     slug: "duplicate-file-finder",

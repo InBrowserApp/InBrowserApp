@@ -1,0 +1,4 @@
+{
+  "name": "Rimuovere segnalibri duplicati",
+  "description": "Trova URL ripetuti in un’esportazione HTML di segnalibri Chrome, Edge o Firefox. Confronta le copie per cartella e scarica un HTML pulito da importare."
+}

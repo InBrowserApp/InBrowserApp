@@ -1,0 +1,4 @@
+{
+  "name": "重复书签清理工具",
+  "description": "查找 Chrome、Edge 或 Firefox 书签 HTML 导出文件中的重复网址。按文件夹比较副本，并下载可导入的清理后 HTML。"
+}
