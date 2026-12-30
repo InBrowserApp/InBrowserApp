@@ -146,6 +146,9 @@ export async function indexMbox(
     }
     if (!readingHeaders) return
     if (offset + length - start > headerLimit) {
+      // Keep an index row when the first field alone exceeds the budget.
+      // Only inspect the bounded prefix, just as for a line spanning chunks.
+      hasHeaders ||= field.test(latin1.decode(bytes.subarray(0, headerLimit)))
       onHeaderLimit?.()
       readingHeaders = false
       return

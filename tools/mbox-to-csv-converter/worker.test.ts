@@ -123,15 +123,20 @@ Body
   })
 })
 
-test("reports an oversized first header even when that record cannot be indexed", async () => {
-  const skipped =
+test("keeps a row for an oversized first field and resumes at the next message", async () => {
+  const oversized =
     "From - Mon Jun 15 10:00:00 2026\nX-Long: " +
     "x".repeat(65536) +
     "\nSubject: late\n\n"
-  const reply = await run(new Blob([sampleMailbox(), skipped, sampleMailbox()]))
+  const reply = await run(
+    new Blob([sampleMailbox(), oversized, sampleMailbox()])
+  )
   expect(reply).toMatchObject({
     kind: "ready",
-    count: 4,
+    count: 5,
     headersTruncated: true,
   })
+  if (reply.kind !== "ready") throw new Error(reply.kind)
+  expect(reply.preview[2]).toEqual(["", "", "", "", ""])
+  expect(reply.preview[3]![3]).toBe("Museum visit, June 20")
 })

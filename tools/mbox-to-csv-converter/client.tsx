@@ -9,6 +9,7 @@ import { Button } from "@workspace/ui/components/ui/button"
 import { Spinner } from "@workspace/ui/components/ui/spinner"
 import { Download, Eraser, Mails } from "@workspace/ui/icons"
 import { useWorkerTask } from "@workspace/ui/lib/use-worker-task"
+import { fitDownloadName } from "@workspace/ui/lib/fit-download-name"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { sampleMailbox } from "./sample"
 import type messages from "./messages/en.json"
@@ -100,7 +101,9 @@ export default function Client({
                   onClick={() =>
                     downloadBlob(
                       job.csv,
-                      `${job.name.replace(/\.mbox$/i, "") || "mailbox"}.csv`
+                      fitDownloadName(
+                        `${job.name.replace(/\.mbox$/i, "") || "mailbox"}.csv`
+                      )
                     )
                   }
                 >
