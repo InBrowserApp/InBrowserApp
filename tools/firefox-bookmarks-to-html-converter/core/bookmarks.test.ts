@@ -18,7 +18,7 @@ it("keeps order, dates and duplicates while skipping non-web entries", async () 
       root: "placesRoot",
       children: [
         folder,
-        { type: "text/x-moz-place-container", title: "Empty", children: [] },
+        { type: "text/x-moz-place-container", title: "Empty" },
         { typeCode: 1, uri: "https://example.org" },
         { typeCode: 3 },
       ],
@@ -31,6 +31,7 @@ it("keeps order, dates and duplicates while skipping non-web entries", async () 
   const html = await data.file.text()
   expect(html.match(/ADD_DATE="1700000000"/g)).toHaveLength(2)
   expect(html).toContain("猫 &amp; &lt;x&gt;")
+  expect(html).toContain("<H3>Empty</H3>\n<DL><p>\n</DL><p>")
   expect(html).not.toContain("place:")
 })
 it("recognizes a raw Mozilla LZ4 block and rejects session data", async () => {

@@ -66,12 +66,15 @@ export function writeBookmarks(
       const isLink = firefox
         ? node.type === "text/x-moz-place" || node.typeCode === 1
         : node.type === "url"
-      if (isFolder && Array.isArray(node.children)) {
+      // Firefox omits children on empty folders, including empty toolbar roots.
+      const children =
+        isFolder && firefox && node.children === undefined ? [] : node.children
+      if (isFolder && Array.isArray(children)) {
         if (path.length >= 50) return false
         const folder = name ?? ""
         lines.push(`<DT><H3>${escapeHtml(folder)}</H3>`, "<DL><p>")
         path.push(previewCell(folder))
-        if (!node.children.every(visit)) return false
+        if (!children.every(visit)) return false
         path.pop()
         lines.push("</DL><p>")
         return true
