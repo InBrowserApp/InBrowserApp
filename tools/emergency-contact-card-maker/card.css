@@ -1,0 +1,89 @@
+.ice-card {
+  container-type: inline-size;
+  aspect-ratio: 85 / 54;
+  display: grid;
+  grid-template-rows: repeat(7, minmax(0, 1fr));
+  padding-block: 3%;
+  font-family: Arial, sans-serif;
+  color: #171717;
+  background: white;
+  line-height: 1.15;
+  text-align: start;
+  box-sizing: border-box;
+}
+.ice-card strong {
+  margin-inline: 5%;
+  color: #9c2424;
+  font-size: 5.2cqw;
+  border-bottom: 0.55cqw solid currentColor;
+  white-space: nowrap;
+}
+.ice-card > div {
+  margin-inline: 5%;
+  display: grid;
+  grid-template-columns: 30% minmax(0, 1fr);
+  align-items: end;
+  border-bottom: 0.25cqw solid #999;
+  padding-bottom: 0.8cqw;
+}
+.ice-card span {
+  font-size: 3.55cqw;
+  font-weight: 600;
+}
+.ice-card [data-line] {
+  white-space: pre;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 4.4cqw;
+}
+.ice-card [data-line^="phone"] {
+  font-weight: bold;
+}
+.ice-sheet {
+  width: 170mm;
+  display: grid;
+  grid-template-columns: repeat(2, 85mm);
+  grid-template-rows: repeat(4, 54mm);
+  margin-inline: auto;
+}
+.ice-sheet > div {
+  outline: 0.2mm dashed #666;
+  overflow: hidden;
+}
+@media screen {
+  .ice-print {
+    position: fixed;
+    inset: 0;
+    width: 0;
+    height: 0;
+    overflow: hidden;
+    visibility: hidden;
+  }
+}
+@media print {
+  @page ice-a4 {
+    size: A4 portrait;
+    margin: 0;
+  }
+  @page ice-letter {
+    size: letter portrait;
+    margin: 0;
+  }
+  body:has(> .ice-print) {
+    display: block !important;
+    margin: 0 !important;
+    background: white !important;
+  }
+  body:has(> .ice-print) > :not(.ice-print),
+  .ice-print[data-invalid="true"] .ice-sheet {
+    display: none !important;
+  }
+  .ice-print {
+    page: ice-a4;
+    color: #111;
+    padding: 24mm 10mm 0;
+  }
+  .ice-print[data-paper="Letter"] {
+    page: ice-letter;
+  }
+}

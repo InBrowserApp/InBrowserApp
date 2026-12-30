@@ -1,0 +1,23 @@
+{
+  "holder": "Kaarthouder",
+  "first": "Eerste contact",
+  "phone1": "Telefoon eerste contact",
+  "second": "Reservecontact",
+  "phone2": "Telefoon reservecontact",
+  "meeting": "Ontmoetingsplek",
+  "title": "Noodcontacten",
+  "call1": "Contact 1",
+  "call2": "Contact 2",
+  "phone": "Telefoon",
+  "meet": "Ontmoeting",
+  "name": "Naam",
+  "paper": "Papierformaat",
+  "letter": "US Letter",
+  "preview": "Kaartvoorbeeld",
+  "sample": "Voorbeeld laden",
+  "clear": "Wissen",
+  "print": "Afdrukken of pdf opslaan",
+  "hint": "Laat velden leeg om met de hand te schrijven. Druk op 100% af voor acht kaarten van 85 × 54 mm.",
+  "long": "Maak deze regel korter voor de kaart.",
+  "samplePlace": "Ingang bibliotheek"
+}

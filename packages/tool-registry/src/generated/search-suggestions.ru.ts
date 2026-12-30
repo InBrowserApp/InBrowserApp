@@ -2368,6 +2368,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "embroidery-file-viewer",
   },
   {
+    category: "document",
+    name: "Карточка контактов на случай ЧС",
+    slug: "emergency-contact-card-maker",
+  },
+  {
     category: "finance",
     name: "Калькулятор финансовой подушки",
     slug: "emergency-fund-calculator",

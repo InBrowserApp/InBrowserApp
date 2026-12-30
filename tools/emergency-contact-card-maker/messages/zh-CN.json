@@ -1,0 +1,23 @@
+{
+  "holder": "持卡人",
+  "first": "首选联系人",
+  "phone1": "首选联系人电话",
+  "second": "备用联系人",
+  "phone2": "备用联系人电话",
+  "meeting": "集合地点",
+  "title": "紧急联系人",
+  "call1": "联系人1",
+  "call2": "联系人2",
+  "phone": "电话",
+  "meet": "集合地点",
+  "name": "姓名",
+  "paper": "纸张大小",
+  "letter": "美式 Letter",
+  "preview": "卡片预览",
+  "sample": "加载示例",
+  "clear": "清除",
+  "print": "打印或保存 PDF",
+  "hint": "可留空后手写。以 100% 打印可得到八张 85 × 54 mm 卡片。",
+  "long": "请缩短此行以适应卡片。",
+  "samplePlace": "图书馆入口"
+}

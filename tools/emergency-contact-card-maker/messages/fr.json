@@ -1,0 +1,23 @@
+{
+  "holder": "Titulaire de la carte",
+  "first": "Contact principal",
+  "phone1": "Téléphone du contact principal",
+  "second": "Contact de secours",
+  "phone2": "Téléphone du contact de secours",
+  "meeting": "Point de rendez-vous",
+  "title": "Contacts d’urgence",
+  "call1": "Contact 1",
+  "call2": "Contact 2",
+  "phone": "Téléphone",
+  "meet": "Rendez-vous",
+  "name": "Nom",
+  "paper": "Format du papier",
+  "letter": "Lettre US",
+  "preview": "Aperçu de la carte",
+  "sample": "Charger un exemple",
+  "clear": "Effacer",
+  "print": "Imprimer ou enregistrer en PDF",
+  "hint": "Laissez les champs vides pour écrire à la main. Imprimez à 100% pour obtenir huit cartes de 85 × 54 mm.",
+  "long": "Raccourcissez cette ligne pour qu’elle tienne sur la carte.",
+  "samplePlace": "Entrée de la bibliothèque"
+}

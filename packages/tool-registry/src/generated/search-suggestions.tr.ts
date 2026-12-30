@@ -2368,6 +2368,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "embroidery-file-viewer",
   },
   {
+    category: "document",
+    name: "Acil Durum İletişim Kartı Oluşturucu",
+    slug: "emergency-contact-card-maker",
+  },
+  {
     category: "finance",
     name: "Acil Durum Fonu Hesaplayıcı",
     slug: "emergency-fund-calculator",

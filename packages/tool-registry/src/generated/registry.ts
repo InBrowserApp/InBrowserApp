@@ -64030,6 +64030,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["image-viewer"],
   },
   {
+    slug: "emergency-contact-card-maker",
+    category: "document",
+    secondaryCategories: ["pdf"],
+    icon: "contact-round",
+    tags: [
+      "emergency contact card",
+      "wallet card",
+      "in case of emergency",
+      "ICE contacts",
+      "family meeting point",
+      "printable emergency contacts",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "أداة إنشاء بطاقة جهات اتصال للطوارئ",
+        description:
+          "أنشئ بطاقة طوارئ بحجم يناسب المحفظة تضم رقمَي هاتف ونقطة لقاء. اطبع ثماني بطاقات فارغة أو معبأة على ورق A4 أو US Letter، أو احفظها بصيغة PDF.",
+      },
+      de: {
+        name: "Notfallkontaktkarte erstellen",
+        description:
+          "Erstelle eine Notfallkontaktkarte im Geldbörsenformat mit zwei Telefonnummern und Treffpunkt. Drucke acht Karten auf A4 oder US Letter.",
+      },
+      en: {
+        name: "Emergency Contact Card Maker",
+        description:
+          "Make a wallet-size emergency contact card with two phone numbers and a meeting point. Print eight blank or filled cards on A4 or US Letter, or save a PDF.",
+      },
+      es: {
+        name: "Creador de tarjetas de contacto de emergencia",
+        description:
+          "Crea una tarjeta de emergencia para la cartera con dos teléfonos y un punto de encuentro. Imprime ocho tarjetas vacías o completas en A4 o Carta EE. UU., o guarda un PDF.",
+      },
+      fr: {
+        name: "Créateur de carte de contacts d’urgence",
+        description:
+          "Créez une carte de portefeuille avec deux numéros et un point de rendez-vous. Imprimez huit cartes vierges ou remplies sur A4 ou Lettre US, ou enregistrez un PDF.",
+      },
+      he: {
+        name: "יצירת כרטיס אנשי קשר לשעת חירום",
+        description:
+          "צרו כרטיס חירום לארנק עם שני מספרי טלפון ונקודת מפגש. הדפיסו שמונה כרטיסים ריקים או מלאים על דף A4 או US Letter, או שמרו אותם כקובץ PDF.",
+      },
+      hi: {
+        name: "आपातकालीन संपर्क कार्ड मेकर",
+        description:
+          "बटुए में रखने के लिए दो फ़ोन नंबर और मिलने की जगह वाला आपातकालीन संपर्क कार्ड बनाएँ। A4 या US Letter पर आठ खाली या भरे हुए कार्ड प्रिंट करें या PDF सहेजें।",
+      },
+      id: {
+        name: "Pembuat Kartu Kontak Darurat",
+        description:
+          "Buat kartu kontak darurat yang muat di dompet dengan dua nomor telepon dan titik temu. Cetak delapan kartu kosong atau terisi di kertas A4 atau US Letter, atau simpan sebagai PDF.",
+      },
+      it: {
+        name: "Crea tessere con contatti di emergenza",
+        description:
+          "Crea una tessera da portafoglio con due numeri di telefono e un punto d’incontro. Stampa otto tessere vuote o compilate su A4 o Letter USA oppure salva un PDF.",
+      },
+      ja: {
+        name: "緊急連絡先カード作成ツール",
+        description:
+          "2つの電話番号と集合場所を記した財布サイズの緊急連絡先カードを作成。空白または記入済みのカードをA4かUSレターに8枚印刷、またはPDFで保存できます。",
+      },
+      ko: {
+        name: "비상 연락처 카드 만들기",
+        description:
+          "전화번호 두 개와 만날 장소가 있는 지갑 크기 비상 연락처 카드를 만듭니다. 빈 카드 또는 내용을 채운 카드 8장을 A4나 US 레터에 인쇄하거나 PDF로 저장하세요.",
+      },
+      ms: {
+        name: "Pembuat Kad Kenalan Kecemasan",
+        description:
+          "Buat kad kenalan kecemasan untuk dompet dengan dua nombor telefon dan tempat pertemuan. Cetak lapan kad kosong atau lengkap pada kertas A4 atau US Letter, atau simpan sebagai PDF.",
+      },
+      nl: {
+        name: "Noodcontactkaart maken",
+        description:
+          "Maak een noodcontactkaart op portemonneeformaat met twee telefoonnummers en een ontmoetingsplek. Druk acht kaarten af.",
+      },
+      no: {
+        name: "Nødkontaktkort",
+        description:
+          "Lag et nødkontaktkort i lommebokformat med to telefonnumre og et møtested. Skriv ut åtte kort på A4 eller US Letter.",
+      },
+      pl: {
+        name: "Karta kontaktów alarmowych",
+        description:
+          "Utwórz kartę kontaktów do portfela z dwoma numerami i miejscem spotkania. Wydrukuj osiem kart na A4 lub US Letter.",
+      },
+      pt: {
+        name: "Criador de cartão de contatos de emergência",
+        description:
+          "Crie um cartão para carteira com dois telefones e um ponto de encontro. Imprima oito cartões em branco ou preenchidos em A4 ou Carta EUA, ou salve um PDF.",
+      },
+      ru: {
+        name: "Карточка контактов на случай ЧС",
+        description:
+          "Создайте карточку для кошелька с двумя телефонами и местом встречи. Распечатайте восемь карточек на A4 или US Letter.",
+      },
+      sv: {
+        name: "Nödkontaktkort",
+        description:
+          "Skapa ett nödkontaktkort i plånboksformat med två telefonnummer och en mötesplats. Skriv ut åtta kort på A4 eller US Letter.",
+      },
+      th: {
+        name: "เครื่องมือสร้างบัตรผู้ติดต่อฉุกเฉิน",
+        description:
+          "สร้างบัตรผู้ติดต่อฉุกเฉินขนาดพกในกระเป๋าสตางค์พร้อมโทรศัพท์สองหมายเลขและจุดนัดพบ พิมพ์บัตรเปล่าหรือกรอกแล้วแปดใบบน A4 หรือ US Letter หรือบันทึก PDF",
+      },
+      tr: {
+        name: "Acil Durum İletişim Kartı Oluşturucu",
+        description:
+          "İki telefon numarası ve buluşma noktası içeren cüzdan boyutunda kart oluşturun. A4 veya ABD Letter üzerine sekiz boş ya da doldurulmuş kart yazdırın veya PDF kaydedin.",
+      },
+      vi: {
+        name: "Tạo thẻ liên hệ khẩn cấp",
+        description:
+          "Tạo thẻ liên hệ khẩn cấp cỡ ví với hai số điện thoại và điểm hẹn. In tám thẻ trống hoặc đã điền trên A4 hay US Letter, hoặc lưu PDF.",
+      },
+      "zh-CN": {
+        name: "紧急联系人卡片制作工具",
+        description:
+          "制作钱包大小的紧急联系人卡片，包含两个电话号码和集合地点。在 A4 或美式 Letter 上打印八张空白或填写好的卡片，或保存为 PDF。",
+      },
+      "zh-TW": {
+        name: "緊急聯絡人卡片製作工具",
+        description:
+          "製作錢包大小的緊急聯絡人卡片，包含兩個電話號碼和集合地點。在 A4 或美式 Letter 上列印八張空白或填好的卡片，或儲存為 PDF。",
+      },
+    },
+    relatedTools: [
+      "vcard-generator",
+      "printable-name-tag-maker",
+      "business-card-maker",
+      "printable-checklist-maker",
+    ],
+  },
+  {
     slug: "emergency-fund-calculator",
     category: "finance",
     icon: "piggy-bank",
@@ -291093,6 +291231,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["embroidery"],
     relatedTools: ["image-viewer"],
+  },
+  "emergency-contact-card-maker": {
+    slug: "emergency-contact-card-maker",
+    category: "document",
+    secondaryCategories: ["pdf"],
+    icon: "contact-round",
+    tags: [
+      "emergency contact card",
+      "wallet card",
+      "in case of emergency",
+      "ICE contacts",
+      "family meeting point",
+      "printable emergency contacts",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "أداة إنشاء بطاقة جهات اتصال للطوارئ",
+        description:
+          "أنشئ بطاقة طوارئ بحجم يناسب المحفظة تضم رقمَي هاتف ونقطة لقاء. اطبع ثماني بطاقات فارغة أو معبأة على ورق A4 أو US Letter، أو احفظها بصيغة PDF.",
+      },
+      de: {
+        name: "Notfallkontaktkarte erstellen",
+        description:
+          "Erstelle eine Notfallkontaktkarte im Geldbörsenformat mit zwei Telefonnummern und Treffpunkt. Drucke acht Karten auf A4 oder US Letter.",
+      },
+      en: {
+        name: "Emergency Contact Card Maker",
+        description:
+          "Make a wallet-size emergency contact card with two phone numbers and a meeting point. Print eight blank or filled cards on A4 or US Letter, or save a PDF.",
+      },
+      es: {
+        name: "Creador de tarjetas de contacto de emergencia",
+        description:
+          "Crea una tarjeta de emergencia para la cartera con dos teléfonos y un punto de encuentro. Imprime ocho tarjetas vacías o completas en A4 o Carta EE. UU., o guarda un PDF.",
+      },
+      fr: {
+        name: "Créateur de carte de contacts d’urgence",
+        description:
+          "Créez une carte de portefeuille avec deux numéros et un point de rendez-vous. Imprimez huit cartes vierges ou remplies sur A4 ou Lettre US, ou enregistrez un PDF.",
+      },
+      he: {
+        name: "יצירת כרטיס אנשי קשר לשעת חירום",
+        description:
+          "צרו כרטיס חירום לארנק עם שני מספרי טלפון ונקודת מפגש. הדפיסו שמונה כרטיסים ריקים או מלאים על דף A4 או US Letter, או שמרו אותם כקובץ PDF.",
+      },
+      hi: {
+        name: "आपातकालीन संपर्क कार्ड मेकर",
+        description:
+          "बटुए में रखने के लिए दो फ़ोन नंबर और मिलने की जगह वाला आपातकालीन संपर्क कार्ड बनाएँ। A4 या US Letter पर आठ खाली या भरे हुए कार्ड प्रिंट करें या PDF सहेजें।",
+      },
+      id: {
+        name: "Pembuat Kartu Kontak Darurat",
+        description:
+          "Buat kartu kontak darurat yang muat di dompet dengan dua nomor telepon dan titik temu. Cetak delapan kartu kosong atau terisi di kertas A4 atau US Letter, atau simpan sebagai PDF.",
+      },
+      it: {
+        name: "Crea tessere con contatti di emergenza",
+        description:
+          "Crea una tessera da portafoglio con due numeri di telefono e un punto d’incontro. Stampa otto tessere vuote o compilate su A4 o Letter USA oppure salva un PDF.",
+      },
+      ja: {
+        name: "緊急連絡先カード作成ツール",
+        description:
+          "2つの電話番号と集合場所を記した財布サイズの緊急連絡先カードを作成。空白または記入済みのカードをA4かUSレターに8枚印刷、またはPDFで保存できます。",
+      },
+      ko: {
+        name: "비상 연락처 카드 만들기",
+        description:
+          "전화번호 두 개와 만날 장소가 있는 지갑 크기 비상 연락처 카드를 만듭니다. 빈 카드 또는 내용을 채운 카드 8장을 A4나 US 레터에 인쇄하거나 PDF로 저장하세요.",
+      },
+      ms: {
+        name: "Pembuat Kad Kenalan Kecemasan",
+        description:
+          "Buat kad kenalan kecemasan untuk dompet dengan dua nombor telefon dan tempat pertemuan. Cetak lapan kad kosong atau lengkap pada kertas A4 atau US Letter, atau simpan sebagai PDF.",
+      },
+      nl: {
+        name: "Noodcontactkaart maken",
+        description:
+          "Maak een noodcontactkaart op portemonneeformaat met twee telefoonnummers en een ontmoetingsplek. Druk acht kaarten af.",
+      },
+      no: {
+        name: "Nødkontaktkort",
+        description:
+          "Lag et nødkontaktkort i lommebokformat med to telefonnumre og et møtested. Skriv ut åtte kort på A4 eller US Letter.",
+      },
+      pl: {
+        name: "Karta kontaktów alarmowych",
+        description:
+          "Utwórz kartę kontaktów do portfela z dwoma numerami i miejscem spotkania. Wydrukuj osiem kart na A4 lub US Letter.",
+      },
+      pt: {
+        name: "Criador de cartão de contatos de emergência",
+        description:
+          "Crie um cartão para carteira com dois telefones e um ponto de encontro. Imprima oito cartões em branco ou preenchidos em A4 ou Carta EUA, ou salve um PDF.",
+      },
+      ru: {
+        name: "Карточка контактов на случай ЧС",
+        description:
+          "Создайте карточку для кошелька с двумя телефонами и местом встречи. Распечатайте восемь карточек на A4 или US Letter.",
+      },
+      sv: {
+        name: "Nödkontaktkort",
+        description:
+          "Skapa ett nödkontaktkort i plånboksformat med två telefonnummer och en mötesplats. Skriv ut åtta kort på A4 eller US Letter.",
+      },
+      th: {
+        name: "เครื่องมือสร้างบัตรผู้ติดต่อฉุกเฉิน",
+        description:
+          "สร้างบัตรผู้ติดต่อฉุกเฉินขนาดพกในกระเป๋าสตางค์พร้อมโทรศัพท์สองหมายเลขและจุดนัดพบ พิมพ์บัตรเปล่าหรือกรอกแล้วแปดใบบน A4 หรือ US Letter หรือบันทึก PDF",
+      },
+      tr: {
+        name: "Acil Durum İletişim Kartı Oluşturucu",
+        description:
+          "İki telefon numarası ve buluşma noktası içeren cüzdan boyutunda kart oluşturun. A4 veya ABD Letter üzerine sekiz boş ya da doldurulmuş kart yazdırın veya PDF kaydedin.",
+      },
+      vi: {
+        name: "Tạo thẻ liên hệ khẩn cấp",
+        description:
+          "Tạo thẻ liên hệ khẩn cấp cỡ ví với hai số điện thoại và điểm hẹn. In tám thẻ trống hoặc đã điền trên A4 hay US Letter, hoặc lưu PDF.",
+      },
+      "zh-CN": {
+        name: "紧急联系人卡片制作工具",
+        description:
+          "制作钱包大小的紧急联系人卡片，包含两个电话号码和集合地点。在 A4 或美式 Letter 上打印八张空白或填写好的卡片，或保存为 PDF。",
+      },
+      "zh-TW": {
+        name: "緊急聯絡人卡片製作工具",
+        description:
+          "製作錢包大小的緊急聯絡人卡片，包含兩個電話號碼和集合地點。在 A4 或美式 Letter 上列印八張空白或填好的卡片，或儲存為 PDF。",
+      },
+    },
+    relatedTools: [
+      "vcard-generator",
+      "printable-name-tag-maker",
+      "business-card-maker",
+      "printable-checklist-maker",
+    ],
   },
   "emergency-fund-calculator": {
     slug: "emergency-fund-calculator",

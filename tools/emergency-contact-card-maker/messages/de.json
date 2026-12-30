@@ -1,0 +1,23 @@
+{
+  "holder": "Karteninhaber",
+  "first": "Erster Kontakt",
+  "phone1": "Telefon des ersten Kontakts",
+  "second": "Ersatzkontakt",
+  "phone2": "Telefon des Ersatzkontakts",
+  "meeting": "Treffpunkt",
+  "title": "Notfallkontakte",
+  "call1": "Kontakt 1",
+  "call2": "Kontakt 2",
+  "phone": "Telefon",
+  "meet": "Treffpunkt",
+  "name": "Name",
+  "paper": "Papierformat",
+  "letter": "US Letter",
+  "preview": "Kartenvorschau",
+  "sample": "Beispiel laden",
+  "clear": "Leeren",
+  "print": "Drucken oder PDF speichern",
+  "hint": "Felder für handschriftliche Einträge leer lassen. Bei 100 % für acht Karten à 85 × 54 mm drucken.",
+  "long": "Kürze diese Zeile für die Karte.",
+  "samplePlace": "Bibliothekseingang"
+}

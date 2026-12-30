@@ -2368,6 +2368,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "embroidery-file-viewer",
   },
   {
+    category: "document",
+    name: "비상 연락처 카드 만들기",
+    slug: "emergency-contact-card-maker",
+  },
+  {
     category: "finance",
     name: "비상금 계산기",
     slug: "emergency-fund-calculator",
