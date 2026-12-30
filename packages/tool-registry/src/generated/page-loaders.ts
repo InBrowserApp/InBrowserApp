@@ -147,6 +147,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/bakers-percentage-calculator/page"),
   "balance-transfer-calculator": () =>
     import("@tool/balance-transfer-calculator/page"),
+  "balloon-payment-calculator": () =>
+    import("@tool/balloon-payment-calculator/page"),
   "baluster-spacing-calculator": () =>
     import("@tool/baluster-spacing-calculator/page"),
   "bar-chart-maker": () => import("@tool/bar-chart-maker/page"),

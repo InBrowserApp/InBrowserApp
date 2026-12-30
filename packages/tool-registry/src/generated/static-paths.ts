@@ -9938,6 +9938,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "balloon-payment-calculator",
+    language: "ar",
+  },
+  {
+    slug: "balloon-payment-calculator",
+    language: "de",
+  },
+  {
+    slug: "balloon-payment-calculator",
+    language: "en",
+  },
+  {
+    slug: "balloon-payment-calculator",
+    language: "es",
+  },
+  {
+    slug: "balloon-payment-calculator",
+    language: "fr",
+  },
+  {
+    slug: "balloon-payment-calculator",
+    language: "he",
+  },
+  {
+    slug: "balloon-payment-calculator",
+    language: "hi",
+  },
+  {
+    slug: "balloon-payment-calculator",
+    language: "id",
+  },
+  {
+    slug: "balloon-payment-calculator",
+    language: "it",
+  },
+  {
+    slug: "balloon-payment-calculator",
+    language: "ja",
+  },
+  {
+    slug: "balloon-payment-calculator",
+    language: "ko",
+  },
+  {
+    slug: "balloon-payment-calculator",
+    language: "ms",
+  },
+  {
+    slug: "balloon-payment-calculator",
+    language: "nl",
+  },
+  {
+    slug: "balloon-payment-calculator",
+    language: "no",
+  },
+  {
+    slug: "balloon-payment-calculator",
+    language: "pl",
+  },
+  {
+    slug: "balloon-payment-calculator",
+    language: "pt",
+  },
+  {
+    slug: "balloon-payment-calculator",
+    language: "ru",
+  },
+  {
+    slug: "balloon-payment-calculator",
+    language: "sv",
+  },
+  {
+    slug: "balloon-payment-calculator",
+    language: "th",
+  },
+  {
+    slug: "balloon-payment-calculator",
+    language: "tr",
+  },
+  {
+    slug: "balloon-payment-calculator",
+    language: "vi",
+  },
+  {
+    slug: "balloon-payment-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "balloon-payment-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "baluster-spacing-calculator",
     language: "ar",
   },

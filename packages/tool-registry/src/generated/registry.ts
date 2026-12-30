@@ -14632,6 +14632,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "balloon-payment-calculator",
+    category: "finance",
+    icon: "landmark",
+    tags: [
+      "balloon payment calculator",
+      "balloon loan",
+      "balloon mortgage",
+      "final payment",
+      "loan maturity",
+      "remaining balance",
+      "amortization",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الدفعة الأخيرة الكبيرة للقرض",
+        description:
+          "احسب الدفعة الأخيرة الكبيرة لقرض بفائدة ثابتة. اعرف القسط الشهري والمتبقي من أصل القرض وإجمالي الفائدة إذا حلّ موعد السداد قبل نهاية فترة التقسيط.",
+      },
+      de: {
+        name: "Schlussraten-Rechner",
+        description:
+          "Berechne die Schlussrate eines Festzinsdarlehens sowie Monatsrate, Restschuld und Gesamtzinsen bei früher Fälligkeit.",
+      },
+      en: {
+        name: "Balloon Payment Calculator",
+        description:
+          "Calculate the final balloon payment on a fixed-rate loan. See your monthly installment, remaining principal and total interest when the loan matures early.",
+      },
+      es: {
+        name: "Calculadora de pago global",
+        description:
+          "Calcula el pago global final de un préstamo a tasa fija. Consulta la cuota mensual, el capital pendiente y el interés total cuando el préstamo vence anticipadamente.",
+      },
+      fr: {
+        name: "Calculateur de paiement ballon",
+        description:
+          "Calculez le paiement ballon final d’un prêt à taux fixe. Consultez la mensualité, le capital restant et les intérêts totaux à l’échéance anticipée du prêt.",
+      },
+      he: {
+        name: "מחשבון תשלום בלון",
+        description:
+          "חשבו את תשלום הבלון האחרון בהלוואה בריבית קבועה. בדקו את ההחזר החודשי, יתרת הקרן וסך הריבית כשמועד הפירעון חל לפני סוף תקופת הפריסה.",
+      },
+      hi: {
+        name: "बलून पेमेंट कैलकुलेटर",
+        description:
+          "तय ब्याज दर वाले लोन की बड़ी अंतिम किस्त निकालें। अगर लोन किस्तों की गणना में ली गई अवधि से पहले देय है, तो मासिक किस्त, बकाया मूलधन और कुल ब्याज देखें।",
+      },
+      id: {
+        name: "Kalkulator Pembayaran Balon",
+        description:
+          "Hitung angsuran terakhir yang lebih besar pada pinjaman berbunga tetap. Lihat angsuran bulanan, sisa pokok, dan total bunga saat pinjaman jatuh tempo sebelum masa amortisasi berakhir.",
+      },
+      it: {
+        name: "Calcolo della maxi rata finale",
+        description:
+          "Calcola la maxi rata finale di un prestito a tasso fisso. Visualizza la rata mensile, il capitale residuo e gli interessi totali alla scadenza anticipata.",
+      },
+      ja: {
+        name: "バルーン返済計算機",
+        description:
+          "固定金利ローンの満期時のバルーン返済額を計算。早期満期時の毎月返済額、元本残高、利息合計を確認できます。",
+      },
+      ko: {
+        name: "벌룬 상환 계산기",
+        description:
+          "고정금리 대출의 만기 일시상환액을 계산합니다. 대출이 조기 만기될 때 월 납입액, 남은 원금과 총 이자를 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Bayaran Belon",
+        description:
+          "Kira bayaran akhir yang besar bagi pinjaman berkadar tetap. Semak ansuran bulanan, baki pokok dan jumlah faedah jika pinjaman matang sebelum tempoh amortisasi berakhir.",
+      },
+      nl: {
+        name: "Slottermijn lening berekenen",
+        description:
+          "Bereken de slottermijn van een lening met vaste rente, de maandtermijn, restschuld en totale rente.",
+      },
+      no: {
+        name: "Kalkulator for stort sluttbeløp",
+        description:
+          "Beregn sluttbetalingen på et lån med fast rente, månedlig terminbeløp, restgjeld og renter.",
+      },
+      pl: {
+        name: "Kalkulator raty balonowej",
+        description:
+          "Oblicz końcową ratę balonową kredytu o stałym oprocentowaniu, ratę miesięczną, saldo i odsetki.",
+      },
+      pt: {
+        name: "Calculadora de parcela balão",
+        description:
+          "Calcule a parcela balão final de um empréstimo a taxa fixa. Veja a parcela mensal, o saldo devedor e os juros totais no vencimento antecipado.",
+      },
+      ru: {
+        name: "Калькулятор крупного последнего платежа",
+        description:
+          "Рассчитайте последний платёж по кредиту с фиксированной ставкой, ежемесячный платёж, остаток долга и проценты.",
+      },
+      sv: {
+        name: "Kalkylator för stor slutbetalning",
+        description:
+          "Beräkna slutbetalning på ett lån med fast ränta samt månadsbelopp, restskuld och total ränta.",
+      },
+      th: {
+        name: "เครื่องคำนวณเงินกู้แบบบอลลูน",
+        description:
+          "คำนวณยอดชำระก้อนสุดท้ายของเงินกู้อัตราคงที่ ดูค่างวดรายเดือน เงินต้นคงเหลือ และดอกเบี้ยรวมเมื่อเงินกู้ครบกำหนดก่อนระยะเวลาคำนวณค่างวด",
+      },
+      tr: {
+        name: "Balon Ödeme Hesaplayıcı",
+        description:
+          "Sabit faizli kredinin son balon ödemesini hesaplayın. Aylık taksiti, vade sonunda kalan anaparayı ve toplam faizi görün.",
+      },
+      vi: {
+        name: "Máy tính khoản thanh toán cuối lớn",
+        description:
+          "Tính khoản thanh toán cuối lớn của khoản vay lãi suất cố định. Xem khoản trả hàng tháng, dư nợ gốc và tổng lãi khi khoản vay đáo hạn sớm.",
+      },
+      "zh-CN": {
+        name: "贷款尾款计算器",
+        description:
+          "计算固定利率贷款到期时的大额尾款，查看月供、剩余本金和提前到期时的利息总额。",
+      },
+      "zh-TW": {
+        name: "貸款尾款計算機",
+        description:
+          "計算固定利率貸款到期時的大額尾款，查看月付額、剩餘本金及提前到期時的利息總額。",
+      },
+    },
+    relatedGroups: ["interest-calculations"],
+    relatedTools: [
+      "loan-amortization-calculator",
+      "refinance-calculator",
+      "loan-payoff-calculator",
+      "loan-comparison-calculator",
+    ],
+  },
+  {
     slug: "baluster-spacing-calculator",
     category: "math",
     secondaryCategories: ["3d-cad"],
@@ -241143,6 +241281,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "debt-payoff-calculator",
       "loan-payoff-calculator",
       "monthly-budget-calculator",
+    ],
+  },
+  "balloon-payment-calculator": {
+    slug: "balloon-payment-calculator",
+    category: "finance",
+    icon: "landmark",
+    tags: [
+      "balloon payment calculator",
+      "balloon loan",
+      "balloon mortgage",
+      "final payment",
+      "loan maturity",
+      "remaining balance",
+      "amortization",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الدفعة الأخيرة الكبيرة للقرض",
+        description:
+          "احسب الدفعة الأخيرة الكبيرة لقرض بفائدة ثابتة. اعرف القسط الشهري والمتبقي من أصل القرض وإجمالي الفائدة إذا حلّ موعد السداد قبل نهاية فترة التقسيط.",
+      },
+      de: {
+        name: "Schlussraten-Rechner",
+        description:
+          "Berechne die Schlussrate eines Festzinsdarlehens sowie Monatsrate, Restschuld und Gesamtzinsen bei früher Fälligkeit.",
+      },
+      en: {
+        name: "Balloon Payment Calculator",
+        description:
+          "Calculate the final balloon payment on a fixed-rate loan. See your monthly installment, remaining principal and total interest when the loan matures early.",
+      },
+      es: {
+        name: "Calculadora de pago global",
+        description:
+          "Calcula el pago global final de un préstamo a tasa fija. Consulta la cuota mensual, el capital pendiente y el interés total cuando el préstamo vence anticipadamente.",
+      },
+      fr: {
+        name: "Calculateur de paiement ballon",
+        description:
+          "Calculez le paiement ballon final d’un prêt à taux fixe. Consultez la mensualité, le capital restant et les intérêts totaux à l’échéance anticipée du prêt.",
+      },
+      he: {
+        name: "מחשבון תשלום בלון",
+        description:
+          "חשבו את תשלום הבלון האחרון בהלוואה בריבית קבועה. בדקו את ההחזר החודשי, יתרת הקרן וסך הריבית כשמועד הפירעון חל לפני סוף תקופת הפריסה.",
+      },
+      hi: {
+        name: "बलून पेमेंट कैलकुलेटर",
+        description:
+          "तय ब्याज दर वाले लोन की बड़ी अंतिम किस्त निकालें। अगर लोन किस्तों की गणना में ली गई अवधि से पहले देय है, तो मासिक किस्त, बकाया मूलधन और कुल ब्याज देखें।",
+      },
+      id: {
+        name: "Kalkulator Pembayaran Balon",
+        description:
+          "Hitung angsuran terakhir yang lebih besar pada pinjaman berbunga tetap. Lihat angsuran bulanan, sisa pokok, dan total bunga saat pinjaman jatuh tempo sebelum masa amortisasi berakhir.",
+      },
+      it: {
+        name: "Calcolo della maxi rata finale",
+        description:
+          "Calcola la maxi rata finale di un prestito a tasso fisso. Visualizza la rata mensile, il capitale residuo e gli interessi totali alla scadenza anticipata.",
+      },
+      ja: {
+        name: "バルーン返済計算機",
+        description:
+          "固定金利ローンの満期時のバルーン返済額を計算。早期満期時の毎月返済額、元本残高、利息合計を確認できます。",
+      },
+      ko: {
+        name: "벌룬 상환 계산기",
+        description:
+          "고정금리 대출의 만기 일시상환액을 계산합니다. 대출이 조기 만기될 때 월 납입액, 남은 원금과 총 이자를 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Bayaran Belon",
+        description:
+          "Kira bayaran akhir yang besar bagi pinjaman berkadar tetap. Semak ansuran bulanan, baki pokok dan jumlah faedah jika pinjaman matang sebelum tempoh amortisasi berakhir.",
+      },
+      nl: {
+        name: "Slottermijn lening berekenen",
+        description:
+          "Bereken de slottermijn van een lening met vaste rente, de maandtermijn, restschuld en totale rente.",
+      },
+      no: {
+        name: "Kalkulator for stort sluttbeløp",
+        description:
+          "Beregn sluttbetalingen på et lån med fast rente, månedlig terminbeløp, restgjeld og renter.",
+      },
+      pl: {
+        name: "Kalkulator raty balonowej",
+        description:
+          "Oblicz końcową ratę balonową kredytu o stałym oprocentowaniu, ratę miesięczną, saldo i odsetki.",
+      },
+      pt: {
+        name: "Calculadora de parcela balão",
+        description:
+          "Calcule a parcela balão final de um empréstimo a taxa fixa. Veja a parcela mensal, o saldo devedor e os juros totais no vencimento antecipado.",
+      },
+      ru: {
+        name: "Калькулятор крупного последнего платежа",
+        description:
+          "Рассчитайте последний платёж по кредиту с фиксированной ставкой, ежемесячный платёж, остаток долга и проценты.",
+      },
+      sv: {
+        name: "Kalkylator för stor slutbetalning",
+        description:
+          "Beräkna slutbetalning på ett lån med fast ränta samt månadsbelopp, restskuld och total ränta.",
+      },
+      th: {
+        name: "เครื่องคำนวณเงินกู้แบบบอลลูน",
+        description:
+          "คำนวณยอดชำระก้อนสุดท้ายของเงินกู้อัตราคงที่ ดูค่างวดรายเดือน เงินต้นคงเหลือ และดอกเบี้ยรวมเมื่อเงินกู้ครบกำหนดก่อนระยะเวลาคำนวณค่างวด",
+      },
+      tr: {
+        name: "Balon Ödeme Hesaplayıcı",
+        description:
+          "Sabit faizli kredinin son balon ödemesini hesaplayın. Aylık taksiti, vade sonunda kalan anaparayı ve toplam faizi görün.",
+      },
+      vi: {
+        name: "Máy tính khoản thanh toán cuối lớn",
+        description:
+          "Tính khoản thanh toán cuối lớn của khoản vay lãi suất cố định. Xem khoản trả hàng tháng, dư nợ gốc và tổng lãi khi khoản vay đáo hạn sớm.",
+      },
+      "zh-CN": {
+        name: "贷款尾款计算器",
+        description:
+          "计算固定利率贷款到期时的大额尾款，查看月供、剩余本金和提前到期时的利息总额。",
+      },
+      "zh-TW": {
+        name: "貸款尾款計算機",
+        description:
+          "計算固定利率貸款到期時的大額尾款，查看月付額、剩餘本金及提前到期時的利息總額。",
+      },
+    },
+    relatedGroups: ["interest-calculations"],
+    relatedTools: [
+      "loan-amortization-calculator",
+      "refinance-calculator",
+      "loan-payoff-calculator",
+      "loan-comparison-calculator",
     ],
   },
   "baluster-spacing-calculator": {

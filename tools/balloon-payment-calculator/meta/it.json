@@ -1,0 +1,4 @@
+{
+  "name": "Calcolo della maxi rata finale",
+  "description": "Calcola la maxi rata finale di un prestito a tasso fisso. Visualizza la rata mensile, il capitale residuo e gli interessi totali alla scadenza anticipata."
+}

@@ -543,6 +543,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "balance-transfer-calculator",
   },
   {
+    category: "finance",
+    name: "Balon Ödeme Hesaplayıcı",
+    slug: "balloon-payment-calculator",
+  },
+  {
     category: "math",
     name: "Korkuluk dikmesi aralığı hesaplama",
     slug: "baluster-spacing-calculator",

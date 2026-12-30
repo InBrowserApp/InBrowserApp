@@ -543,6 +543,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "balance-transfer-calculator",
   },
   {
+    category: "finance",
+    name: "벌룬 상환 계산기",
+    slug: "balloon-payment-calculator",
+  },
+  {
     category: "math",
     name: "난간동자 간격 계산기",
     slug: "baluster-spacing-calculator",

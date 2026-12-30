@@ -543,6 +543,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "balance-transfer-calculator",
   },
   {
+    category: "finance",
+    name: "Kalkylator för stor slutbetalning",
+    slug: "balloon-payment-calculator",
+  },
+  {
     category: "math",
     name: "Beräkna avstånd mellan räckesspjälor",
     slug: "baluster-spacing-calculator",

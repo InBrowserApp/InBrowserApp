@@ -543,6 +543,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "balance-transfer-calculator",
   },
   {
+    category: "finance",
+    name: "Schlussraten-Rechner",
+    slug: "balloon-payment-calculator",
+  },
+  {
     category: "math",
     name: "Abstand der Geländerstäbe berechnen",
     slug: "baluster-spacing-calculator",

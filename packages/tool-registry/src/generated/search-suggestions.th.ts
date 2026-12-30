@@ -543,6 +543,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "balance-transfer-calculator",
   },
   {
+    category: "finance",
+    name: "เครื่องคำนวณเงินกู้แบบบอลลูน",
+    slug: "balloon-payment-calculator",
+  },
+  {
     category: "math",
     name: "เครื่องคำนวณระยะห่างลูกกรง",
     slug: "baluster-spacing-calculator",
