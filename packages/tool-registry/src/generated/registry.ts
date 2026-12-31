@@ -158689,6 +158689,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "presentation-timer",
+    category: "time",
+    icon: "presentation",
+    tags: [
+      "presentation timer",
+      "speaker timer",
+      "speech timer",
+      "stage timer",
+      "talk timer",
+      "fullscreen countdown",
+      "overtime",
+      "wrap up warning",
+    ],
+    locales: {
+      ar: {
+        name: "مؤقّت العروض التقديمية",
+        description:
+          "اضبط وقت خطابك أو عرضك التقديمي بعدّ تنازلي صامت بملء الشاشة. حدّد متى يظهر تنبيه الختام وتابع مقدار تجاوزك للوقت المخصّص.",
+      },
+      de: {
+        name: "Präsentationstimer",
+        description:
+          "Behalte bei Reden und Präsentationen die Zeit mit einem lautlosen Vollbild-Countdown im Blick. Stelle einen Hinweis zum Abschluss ein und sieh, wie lange du überziehst.",
+      },
+      en: {
+        name: "Presentation Timer",
+        description:
+          "Time a speech or presentation with a silent fullscreen countdown. Set a wrap-up warning and see how far you run over your time limit.",
+      },
+      es: {
+        name: "Temporizador para presentaciones",
+        description:
+          "Controla el tiempo de un discurso o una presentación con una cuenta atrás silenciosa a pantalla completa. Configura un aviso para ir terminando y comprueba cuánto te pasas del tiempo previsto.",
+      },
+      fr: {
+        name: "Minuteur de présentation",
+        description:
+          "Chronométrez un discours ou une présentation avec un compte à rebours silencieux en plein écran. Réglez un rappel pour conclure et voyez de combien vous dépassez le temps imparti.",
+      },
+      he: {
+        name: "טיימר למצגות והרצאות",
+        description:
+          "עקבו אחר משך ההרצאה או המצגת בספירה שקטה לאחור במסך מלא. הגדירו מתי תופיע תזכורת לסיום וראו בכמה חרגתם מהזמן שהוקצב לכם.",
+      },
+      hi: {
+        name: "प्रेज़ेंटेशन टाइमर",
+        description:
+          "फ़ुल स्क्रीन पर बिना आवाज़ के काउंटडाउन से भाषण या प्रेज़ेंटेशन का समय देखें। बात समेटने का संकेत सेट करें और जानें कि तय समय से कितना ज़्यादा समय लगा।",
+      },
+      id: {
+        name: "Timer Presentasi",
+        description:
+          "Pantau durasi pidato atau presentasi dengan hitung mundur tanpa suara dalam layar penuh. Atur pengingat untuk mengakhiri presentasi dan lihat berapa lama Anda melewati batas waktu.",
+      },
+      it: {
+        name: "Timer per presentazioni",
+        description:
+          "Tieni sotto controllo la durata di un discorso o di una presentazione con un conto alla rovescia silenzioso a schermo intero. Imposta un avviso per concludere e verifica di quanto superi il tempo a disposizione.",
+      },
+      ja: {
+        name: "プレゼンタイマー",
+        description:
+          "スピーチや発表の残り時間を音を出さずに全画面で表示します。まとめに入るタイミングを設定でき、持ち時間を過ぎると超過時間がわかります。",
+      },
+      ko: {
+        name: "발표 타이머",
+        description:
+          "연설이나 발표의 남은 시간을 소리 없이 전체 화면에 표시합니다. 마무리 안내를 표시할 시점을 설정하고 제한 시간을 얼마나 넘겼는지 확인하세요.",
+      },
+      ms: {
+        name: "Pemasa Pembentangan",
+        description:
+          "Pantau tempoh ucapan atau pembentangan dengan kira detik tanpa bunyi pada skrin penuh. Tetapkan peringatan untuk mengakhiri ucapan dan lihat berapa lama anda melebihi masa yang diperuntukkan.",
+      },
+      nl: {
+        name: "Presentatietimer",
+        description:
+          "Houd de tijd bij tijdens een toespraak of presentatie met een stille aftelklok op volledig scherm. Stel een seintje in om af te ronden en zie hoeveel je uitloopt.",
+      },
+      no: {
+        name: "Presentasjonstimer",
+        description:
+          "Hold tiden under taler og presentasjoner med lydløs nedtelling i fullskjerm. Velg når du vil få beskjed om å runde av, og se hvor langt du går over tiden.",
+      },
+      pl: {
+        name: "Minutnik do prezentacji",
+        description:
+          "Kontroluj czas wystąpienia lub prezentacji dzięki cichemu odliczaniu na pełnym ekranie. Ustaw przypomnienie o zakończeniu i sprawdź, o ile przekraczasz limit czasu.",
+      },
+      pt: {
+        name: "Temporizador para apresentações",
+        description:
+          "Controle o tempo de uma palestra ou apresentação com uma contagem regressiva silenciosa em tela cheia. Defina um aviso para concluir e veja quanto tempo passou do limite.",
+      },
+      ru: {
+        name: "Таймер для выступлений",
+        description:
+          "Следите за временем выступления или презентации с помощью бесшумного обратного отсчёта на весь экран. Настройте напоминание о завершении и узнайте, на сколько вы вышли за лимит.",
+      },
+      sv: {
+        name: "Presentationstimer",
+        description:
+          "Håll tiden under tal och presentationer med en tyst nedräkning i helskärmsläge. Välj när du vill få en påminnelse om att avrunda och se hur mycket du går över tiden.",
+      },
+      th: {
+        name: "ตัวจับเวลานำเสนอ",
+        description:
+          "จับเวลาพูดหรือนำเสนอด้วยการนับถอยหลังแบบเต็มหน้าจอโดยไม่มีเสียง ตั้งเวลาเตือนให้สรุปและดูว่าพูดเกินเวลาไปเท่าไร",
+      },
+      tr: {
+        name: "Sunum Zamanlayıcısı",
+        description:
+          "Sessiz, tam ekran geri sayımla konuşma veya sunum sürenizi takip edin. Konuşmayı toparlamak için bir uyarı ayarlayın ve süreyi ne kadar aştığınızı görün.",
+      },
+      vi: {
+        name: "Đồng hồ bấm giờ thuyết trình",
+        description:
+          "Theo dõi thời gian phát biểu hoặc thuyết trình với đồng hồ đếm ngược toàn màn hình không phát âm thanh. Đặt lời nhắc kết thúc và xem bạn đã nói quá giờ bao lâu.",
+      },
+      "zh-CN": {
+        name: "演讲计时器",
+        description:
+          "用静音全屏倒计时为演讲或汇报计时。设置收尾提醒，超过时限后还能看到超时多久。",
+      },
+      "zh-TW": {
+        name: "簡報計時器",
+        description:
+          "用靜音全螢幕倒數為演講或簡報計時。設定收尾提醒，超過時限後還能查看超時多久。",
+      },
+    },
+    relatedGroups: ["timers"],
+    relatedTools: [
+      "online-teleprompter",
+      "timer",
+      "stopwatch",
+      "interval-timer",
+    ],
+  },
+  {
     slug: "prettier-code-formatter",
     category: "developer",
     icon: "braces",
@@ -387977,6 +388116,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "date-age-calculator",
       "countdown-to-date",
       "printable-monthly-calendar",
+    ],
+  },
+  "presentation-timer": {
+    slug: "presentation-timer",
+    category: "time",
+    icon: "presentation",
+    tags: [
+      "presentation timer",
+      "speaker timer",
+      "speech timer",
+      "stage timer",
+      "talk timer",
+      "fullscreen countdown",
+      "overtime",
+      "wrap up warning",
+    ],
+    locales: {
+      ar: {
+        name: "مؤقّت العروض التقديمية",
+        description:
+          "اضبط وقت خطابك أو عرضك التقديمي بعدّ تنازلي صامت بملء الشاشة. حدّد متى يظهر تنبيه الختام وتابع مقدار تجاوزك للوقت المخصّص.",
+      },
+      de: {
+        name: "Präsentationstimer",
+        description:
+          "Behalte bei Reden und Präsentationen die Zeit mit einem lautlosen Vollbild-Countdown im Blick. Stelle einen Hinweis zum Abschluss ein und sieh, wie lange du überziehst.",
+      },
+      en: {
+        name: "Presentation Timer",
+        description:
+          "Time a speech or presentation with a silent fullscreen countdown. Set a wrap-up warning and see how far you run over your time limit.",
+      },
+      es: {
+        name: "Temporizador para presentaciones",
+        description:
+          "Controla el tiempo de un discurso o una presentación con una cuenta atrás silenciosa a pantalla completa. Configura un aviso para ir terminando y comprueba cuánto te pasas del tiempo previsto.",
+      },
+      fr: {
+        name: "Minuteur de présentation",
+        description:
+          "Chronométrez un discours ou une présentation avec un compte à rebours silencieux en plein écran. Réglez un rappel pour conclure et voyez de combien vous dépassez le temps imparti.",
+      },
+      he: {
+        name: "טיימר למצגות והרצאות",
+        description:
+          "עקבו אחר משך ההרצאה או המצגת בספירה שקטה לאחור במסך מלא. הגדירו מתי תופיע תזכורת לסיום וראו בכמה חרגתם מהזמן שהוקצב לכם.",
+      },
+      hi: {
+        name: "प्रेज़ेंटेशन टाइमर",
+        description:
+          "फ़ुल स्क्रीन पर बिना आवाज़ के काउंटडाउन से भाषण या प्रेज़ेंटेशन का समय देखें। बात समेटने का संकेत सेट करें और जानें कि तय समय से कितना ज़्यादा समय लगा।",
+      },
+      id: {
+        name: "Timer Presentasi",
+        description:
+          "Pantau durasi pidato atau presentasi dengan hitung mundur tanpa suara dalam layar penuh. Atur pengingat untuk mengakhiri presentasi dan lihat berapa lama Anda melewati batas waktu.",
+      },
+      it: {
+        name: "Timer per presentazioni",
+        description:
+          "Tieni sotto controllo la durata di un discorso o di una presentazione con un conto alla rovescia silenzioso a schermo intero. Imposta un avviso per concludere e verifica di quanto superi il tempo a disposizione.",
+      },
+      ja: {
+        name: "プレゼンタイマー",
+        description:
+          "スピーチや発表の残り時間を音を出さずに全画面で表示します。まとめに入るタイミングを設定でき、持ち時間を過ぎると超過時間がわかります。",
+      },
+      ko: {
+        name: "발표 타이머",
+        description:
+          "연설이나 발표의 남은 시간을 소리 없이 전체 화면에 표시합니다. 마무리 안내를 표시할 시점을 설정하고 제한 시간을 얼마나 넘겼는지 확인하세요.",
+      },
+      ms: {
+        name: "Pemasa Pembentangan",
+        description:
+          "Pantau tempoh ucapan atau pembentangan dengan kira detik tanpa bunyi pada skrin penuh. Tetapkan peringatan untuk mengakhiri ucapan dan lihat berapa lama anda melebihi masa yang diperuntukkan.",
+      },
+      nl: {
+        name: "Presentatietimer",
+        description:
+          "Houd de tijd bij tijdens een toespraak of presentatie met een stille aftelklok op volledig scherm. Stel een seintje in om af te ronden en zie hoeveel je uitloopt.",
+      },
+      no: {
+        name: "Presentasjonstimer",
+        description:
+          "Hold tiden under taler og presentasjoner med lydløs nedtelling i fullskjerm. Velg når du vil få beskjed om å runde av, og se hvor langt du går over tiden.",
+      },
+      pl: {
+        name: "Minutnik do prezentacji",
+        description:
+          "Kontroluj czas wystąpienia lub prezentacji dzięki cichemu odliczaniu na pełnym ekranie. Ustaw przypomnienie o zakończeniu i sprawdź, o ile przekraczasz limit czasu.",
+      },
+      pt: {
+        name: "Temporizador para apresentações",
+        description:
+          "Controle o tempo de uma palestra ou apresentação com uma contagem regressiva silenciosa em tela cheia. Defina um aviso para concluir e veja quanto tempo passou do limite.",
+      },
+      ru: {
+        name: "Таймер для выступлений",
+        description:
+          "Следите за временем выступления или презентации с помощью бесшумного обратного отсчёта на весь экран. Настройте напоминание о завершении и узнайте, на сколько вы вышли за лимит.",
+      },
+      sv: {
+        name: "Presentationstimer",
+        description:
+          "Håll tiden under tal och presentationer med en tyst nedräkning i helskärmsläge. Välj när du vill få en påminnelse om att avrunda och se hur mycket du går över tiden.",
+      },
+      th: {
+        name: "ตัวจับเวลานำเสนอ",
+        description:
+          "จับเวลาพูดหรือนำเสนอด้วยการนับถอยหลังแบบเต็มหน้าจอโดยไม่มีเสียง ตั้งเวลาเตือนให้สรุปและดูว่าพูดเกินเวลาไปเท่าไร",
+      },
+      tr: {
+        name: "Sunum Zamanlayıcısı",
+        description:
+          "Sessiz, tam ekran geri sayımla konuşma veya sunum sürenizi takip edin. Konuşmayı toparlamak için bir uyarı ayarlayın ve süreyi ne kadar aştığınızı görün.",
+      },
+      vi: {
+        name: "Đồng hồ bấm giờ thuyết trình",
+        description:
+          "Theo dõi thời gian phát biểu hoặc thuyết trình với đồng hồ đếm ngược toàn màn hình không phát âm thanh. Đặt lời nhắc kết thúc và xem bạn đã nói quá giờ bao lâu.",
+      },
+      "zh-CN": {
+        name: "演讲计时器",
+        description:
+          "用静音全屏倒计时为演讲或汇报计时。设置收尾提醒，超过时限后还能看到超时多久。",
+      },
+      "zh-TW": {
+        name: "簡報計時器",
+        description:
+          "用靜音全螢幕倒數為演講或簡報計時。設定收尾提醒，超過時限後還能查看超時多久。",
+      },
+    },
+    relatedGroups: ["timers"],
+    relatedTools: [
+      "online-teleprompter",
+      "timer",
+      "stopwatch",
+      "interval-timer",
     ],
   },
   "prettier-code-formatter": {

@@ -1,0 +1,22 @@
+{
+  "minutes": "Minuter",
+  "seconds": "Sekunder",
+  "warning": "Påminnelse om att avrunda (sekunder före slutet)",
+  "minutesError": "Ange ett helt antal minuter från 0 till 180.",
+  "secondsError": "Ange ett helt antal sekunder från 0 till 59.",
+  "durationError": "Välj en tid från 1 sekund till 180 minuter.",
+  "warningError": "Ange ett helt antal sekunder som är kortare än taltiden. Ange 0 för att stänga av påminnelsen.",
+  "preset": "{n} min",
+  "remaining": "Tid kvar",
+  "wrap": "Avrunda",
+  "over": "Över tiden",
+  "paused": "Pausad",
+  "start": "Starta",
+  "pause": "Pausa",
+  "resume": "Fortsätt",
+  "reset": "Återställ",
+  "fullscreen": "Helskärm",
+  "exit": "Avsluta helskärmsläge",
+  "edit": "Återställ timern för att ändra tiderna.",
+  "hint": "Ange 0 för att stänga av påminnelsen."
+}

@@ -1184,6 +1184,7 @@
     "@tool/pptx-viewer": "workspace:*",
     "@tool/prc-id-validator": "workspace:*",
     "@tool/pregnancy-due-date-calculator": "workspace:*",
+    "@tool/presentation-timer": "workspace:*",
     "@tool/prettier-code-formatter": "workspace:*",
     "@tool/price-elasticity-of-demand-calculator": "workspace:*",
     "@tool/price-to-book-ratio-calculator": "workspace:*",

@@ -1,0 +1,22 @@
+{
+  "minutes": "Minutos",
+  "seconds": "Segundos",
+  "warning": "Aviso de cierre (segundos restantes)",
+  "minutesError": "Introduce un número entero de minutos entre 0 y 180.",
+  "secondsError": "Introduce un número entero de segundos entre 0 y 59.",
+  "durationError": "Elige una duración de entre 1 segundo y 180 minutos.",
+  "warningError": "Introduce un número entero de segundos inferior a la duración de la charla. Usa 0 para desactivar el aviso.",
+  "preset": "{n} min",
+  "remaining": "Tiempo restante",
+  "wrap": "Ve terminando",
+  "over": "Tiempo excedido",
+  "paused": "En pausa",
+  "start": "Iniciar",
+  "pause": "Pausar",
+  "resume": "Reanudar",
+  "reset": "Restablecer",
+  "fullscreen": "Pantalla completa",
+  "exit": "Salir de pantalla completa",
+  "edit": "Restablece el temporizador para ajustar los tiempos.",
+  "hint": "Pon el aviso en 0 para desactivarlo."
+}

@@ -1,0 +1,22 @@
+{
+  "minutes": "Minuti",
+  "seconds": "Secondi",
+  "warning": "Avviso per concludere (secondi rimasti)",
+  "minutesError": "Inserisci un numero intero di minuti da 0 a 180.",
+  "secondsError": "Inserisci un numero intero di secondi da 0 a 59.",
+  "durationError": "Imposta una durata da 1 secondo a 180 minuti.",
+  "warningError": "Inserisci un numero intero di secondi inferiore alla durata dell’intervento. Usa 0 per disattivare l’avviso.",
+  "preset": "{n} min",
+  "remaining": "Tempo rimasto",
+  "wrap": "Concludi",
+  "over": "Fuori tempo",
+  "paused": "In pausa",
+  "start": "Avvia",
+  "pause": "Pausa",
+  "resume": "Riprendi",
+  "reset": "Reimposta",
+  "fullscreen": "Schermo intero",
+  "exit": "Esci da schermo intero",
+  "edit": "Reimposta il timer per modificare i tempi.",
+  "hint": "Imposta l’avviso su 0 per disattivarlo."
+}

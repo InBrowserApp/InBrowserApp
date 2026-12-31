@@ -1,0 +1,22 @@
+{
+  "minutes": "Minutos",
+  "seconds": "Segundos",
+  "warning": "Aviso para concluir (segundos restantes)",
+  "minutesError": "Informe um número inteiro de minutos de 0 a 180.",
+  "secondsError": "Informe um número inteiro de segundos de 0 a 59.",
+  "durationError": "Defina uma duração de 1 segundo a 180 minutos.",
+  "warningError": "Informe um número inteiro de segundos menor que a duração da apresentação. Use 0 para desativar o aviso.",
+  "preset": "{n} min",
+  "remaining": "Tempo restante",
+  "wrap": "Vá concluindo",
+  "over": "Tempo excedido",
+  "paused": "Em pausa",
+  "start": "Iniciar",
+  "pause": "Pausar",
+  "resume": "Retomar",
+  "reset": "Redefinir",
+  "fullscreen": "Tela cheia",
+  "exit": "Sair da tela cheia",
+  "edit": "Redefina o temporizador para ajustar os tempos.",
+  "hint": "Defina o aviso como 0 para desativá-lo."
+}

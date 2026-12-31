@@ -1,0 +1,22 @@
+{
+  "minutes": "Menit",
+  "seconds": "Detik",
+  "warning": "Pengingat untuk mengakhiri presentasi (sisa detik)",
+  "minutesError": "Masukkan bilangan bulat dari 0 hingga 180 untuk menit.",
+  "secondsError": "Masukkan bilangan bulat dari 0 hingga 59 untuk detik.",
+  "durationError": "Atur durasi dari 1 detik hingga 180 menit.",
+  "warningError": "Masukkan jumlah detik dalam bilangan bulat yang lebih kecil dari durasi presentasi. Masukkan 0 untuk menonaktifkan pengingat.",
+  "preset": "{n} mnt",
+  "remaining": "Sisa waktu",
+  "wrap": "Segera akhiri",
+  "over": "Lewat waktu",
+  "paused": "Dijeda",
+  "start": "Mulai",
+  "pause": "Jeda",
+  "resume": "Lanjutkan",
+  "reset": "Atur ulang",
+  "fullscreen": "Layar penuh",
+  "exit": "Keluar dari layar penuh",
+  "edit": "Atur ulang timer untuk mengubah pengaturan waktu.",
+  "hint": "Atur pengingat ke 0 untuk menonaktifkannya."
+}

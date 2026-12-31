@@ -1,0 +1,22 @@
+{
+  "minutes": "Minuten",
+  "seconds": "Sekunden",
+  "warning": "Hinweis zum Abschluss (Sekunden vor Ende)",
+  "minutesError": "Gib eine ganze Zahl von 0 bis 180 für die Minuten ein.",
+  "secondsError": "Gib eine ganze Zahl von 0 bis 59 für die Sekunden ein.",
+  "durationError": "Wähle eine Dauer von 1 Sekunde bis 180 Minuten.",
+  "warningError": "Gib die Vorwarnzeit in ganzen Sekunden an. Sie muss kürzer als der Vortrag sein. Mit 0 schaltest du den Hinweis aus.",
+  "preset": "{n} Min.",
+  "remaining": "Restzeit",
+  "wrap": "Abschließen",
+  "over": "Zeit überzogen",
+  "paused": "Pausiert",
+  "start": "Start",
+  "pause": "Pause",
+  "resume": "Fortsetzen",
+  "reset": "Zurücksetzen",
+  "fullscreen": "Vollbild",
+  "exit": "Vollbild verlassen",
+  "edit": "Setze den Timer zurück, um die Zeiten zu ändern.",
+  "hint": "Mit 0 schaltest du den Hinweis aus."
+}

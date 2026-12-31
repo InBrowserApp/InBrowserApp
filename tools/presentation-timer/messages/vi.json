@@ -1,0 +1,22 @@
+{
+  "minutes": "Phút",
+  "seconds": "Giây",
+  "warning": "Nhắc kết thúc khi còn (giây)",
+  "minutesError": "Nhập số phút là số nguyên từ 0 đến 180.",
+  "secondsError": "Nhập số giây là số nguyên từ 0 đến 59.",
+  "durationError": "Đặt thời lượng từ 1 giây đến 180 phút.",
+  "warningError": "Nhập số giây nguyên nhỏ hơn tổng thời lượng bài nói. Nhập 0 để tắt lời nhắc.",
+  "preset": "{n} phút",
+  "remaining": "Còn lại",
+  "wrap": "Sắp hết giờ",
+  "over": "Quá giờ",
+  "paused": "Đã tạm dừng",
+  "start": "Bắt đầu",
+  "pause": "Tạm dừng",
+  "resume": "Tiếp tục",
+  "reset": "Đặt lại",
+  "fullscreen": "Toàn màn hình",
+  "exit": "Thoát toàn màn hình",
+  "edit": "Đặt lại để thay đổi thời gian.",
+  "hint": "Đặt thời gian nhắc về 0 để tắt lời nhắc."
+}
