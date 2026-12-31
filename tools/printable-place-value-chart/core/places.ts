@@ -20,7 +20,9 @@ export function chart(
   const fmt = new Intl.NumberFormat(lang === "ar" ? "ar-EG" : lang, {
     useGrouping: false,
   })
-  const mark = fmt.format(1.1).charAt(1)
+  const mark = fmt
+    .formatToParts(1.1)
+    .find((part) => part.type === "decimal")!.value
   // Work with strings so zeros on either side survive unchanged.
   const value = raw
     .trim()
@@ -50,5 +52,5 @@ export function chart(
       digit: !error && digit ? fmt.format(Number(digit)) : "",
     }
   })
-  return { columns, error, mark } as const
+  return { columns, error, mark, example: fmt.format(305.07) } as const
 }

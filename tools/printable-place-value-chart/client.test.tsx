@@ -95,3 +95,13 @@ test("prints just the six-row chart and keeps the paper size when clearing the e
   expect(sheet.getAttribute("data-size")).toBe("Letter")
   expect(sheet.querySelectorAll("td")).toHaveLength(36)
 })
+test("loads localized digits without shrinking a wider chart", () => {
+  render(<PlaceValueChart lang="ar" messages={m} />)
+  const [whole, fraction] = screen.getAllByRole("combobox")
+  fireEvent.change(whole!, { target: { value: "7" } })
+  fireEvent.change(fraction!, { target: { value: "3" } })
+  fireEvent.click(screen.getByRole("button", { name: m.example }))
+  screen.getByDisplayValue("٣٠٥٫٠٧")
+  expect(whole).toHaveProperty("value", "7")
+  expect(fraction).toHaveProperty("value", "3")
+})

@@ -26,14 +26,14 @@ export default function PlaceValueChart({
   const [value, setValue] = useState("")
   const first = useRef<HTMLInputElement>(null)
   const id = useId()
-  const { columns, mark, error } = chart(value, whole, fraction, lang)
+  const { columns, mark, error, example } = chart(value, whole, fraction, lang)
   const message = m[error ?? "hint"].replace("{mark}", mark)
   function toggle() {
     if (value) setValue("")
     else {
-      setWhole(3)
-      setFraction(2)
-      setValue("305" + mark + "07")
+      setWhole(Math.max(whole, 3))
+      setFraction(Math.max(fraction, 2))
+      setValue(example)
     }
     first.current?.focus()
   }
