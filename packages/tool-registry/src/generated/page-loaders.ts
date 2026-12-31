@@ -832,6 +832,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "gltf-to-glb-converter": () => import("@tool/gltf-to-glb-converter/page"),
   "gltf-viewer": () => import("@tool/gltf-viewer/page"),
   "go-sgf-editor": () => import("@tool/go-sgf-editor/page"),
+  "golf-scorecard": () => import("@tool/golf-scorecard/page"),
   "goodreads-reading-stats": () => import("@tool/goodreads-reading-stats/page"),
   "google-keep-to-markdown": () => import("@tool/google-keep-to-markdown/page"),
   "google-maps-timeline-to-gpx-converter": () =>

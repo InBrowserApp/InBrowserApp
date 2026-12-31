@@ -630,6 +630,7 @@
     "@tool/gltf-to-glb-converter": "workspace:*",
     "@tool/gltf-viewer": "workspace:*",
     "@tool/go-sgf-editor": "workspace:*",
+    "@tool/golf-scorecard": "workspace:*",
     "@tool/goodreads-reading-stats": "workspace:*",
     "@tool/google-keep-to-markdown": "workspace:*",
     "@tool/google-maps-timeline-to-gpx-converter": "workspace:*",

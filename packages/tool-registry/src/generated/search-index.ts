@@ -81528,6 +81528,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "golf-scorecard",
+    category: "games",
+    icon: "flag",
+    tags: [
+      "golf scorecard",
+      "online golf score keeper",
+      "golf score calculator",
+      "stroke play",
+      "golf scoring",
+      "9 hole",
+      "18 hole",
+      "par",
+      "birdie",
+      "bogey",
+    ],
+    locales: {
+      ar: {
+        name: "بطاقة تسجيل نتائج الغولف عبر الإنترنت",
+        description:
+          "سجّل نتائج ما يصل إلى أربعة لاعبين على 9 أو 18 حفرة. أدخل البار وعدد الضربات لعرض المجموع والحفر المكتملة والفارق عن البار. انسخ البطاقة لمشاركة النتائج.",
+      },
+      de: {
+        name: "Golf-Scorekarte online",
+        description:
+          "Erfasse Par und Schläge für bis zu vier Spieler auf 9 oder 18 Löchern. Vergleiche gespielte Löcher, Gesamtzahl der Schläge und Scores zu Par. Kopiere die Runde zum Teilen.",
+      },
+      en: {
+        name: "Online Golf Scorecard",
+        description:
+          "Keep score for up to four players over 9 or 18 holes. Enter par and strokes to see totals, holes played and scores relative to par. Copy the round to share.",
+      },
+      es: {
+        name: "Tarjeta de resultados de golf online",
+        description:
+          "Anota el par y los golpes de hasta cuatro jugadores en 9 o 18 hoyos. Consulta los totales, los hoyos jugados y el resultado respecto al par. Copia la tarjeta para compartirla.",
+      },
+      fr: {
+        name: "Carte de score de golf en ligne",
+        description:
+          "Notez le par et les coups de quatre joueurs maximum sur 9 ou 18 trous. Consultez les totaux, les trous joués et l’écart au par. Copiez la carte pour la partager.",
+      },
+      he: {
+        name: "כרטיס ניקוד גולף אונליין",
+        description:
+          "עקבו אחר התוצאות של עד ארבעה שחקנים ב־9 או ב־18 גומות. הזינו פאר ומספר חבטות כדי לראות סיכומים, גומות שהושלמו והפרש מהפאר. העתיקו את הכרטיס לשיתוף.",
+      },
+      hi: {
+        name: "ऑनलाइन गोल्फ़ स्कोरकार्ड",
+        description:
+          "9 या 18 होल पर चार खिलाड़ियों तक का स्कोर दर्ज करें। पार और स्ट्रोक भरकर कुल स्ट्रोक, पूरे किए गए होल और पार से अंतर देखें। नतीजे शेयर करने के लिए स्कोरकार्ड कॉपी करें।",
+      },
+      id: {
+        name: "Kartu Skor Golf Online",
+        description:
+          "Catat skor hingga empat pemain untuk 9 atau 18 hole. Masukkan par dan jumlah pukulan untuk melihat total, hole yang selesai, dan selisih dari par. Salin kartu skor untuk dibagikan.",
+      },
+      it: {
+        name: "Segnapunti per il golf online",
+        description:
+          "Registra par e colpi di un massimo di quattro giocatori su 9 o 18 buche. Controlla i totali, le buche giocate e il punteggio rispetto al par. Copia lo score per condividerlo.",
+      },
+      ja: {
+        name: "オンラインゴルフスコアカード",
+        description:
+          "9ホールまたは18ホールのスコアを最大4人分記録。各ホールのパーと打数を入力すると、合計打数、終了ホール数、パーとの差がわかります。ラウンド結果をコピーして共有できます。",
+      },
+      ko: {
+        name: "온라인 골프 스코어카드",
+        description:
+          "최대 4명의 9홀 또는 18홀 골프 스코어를 기록하세요. 홀별 파와 타수를 입력하면 총타수, 완료한 홀 수, 파 대비 스코어를 확인하고 라운드 결과를 복사해 공유할 수 있습니다.",
+      },
+      ms: {
+        name: "Kad Skor Golf Dalam Talian",
+        description:
+          "Catat skor sehingga empat pemain bagi 9 atau 18 lubang. Masukkan par dan bilangan pukulan untuk melihat jumlah, lubang yang selesai dan beza daripada par. Salin kad skor untuk dikongsi.",
+      },
+      nl: {
+        name: "Online golfscorekaart",
+        description:
+          "Vul par en slagen in voor maximaal vier spelers op 9 of 18 holes. Bekijk gespeelde holes, totalen en scores ten opzichte van par. Kopieer en deel de scorekaart.",
+      },
+      no: {
+        name: "Scorekort for golf på nett",
+        description:
+          "Før score for opptil fire spillere på 9 eller 18 hull. Legg inn par og slag, se antall spilte hull, totalt antall slag og score mot par. Kopier og del scorekortet.",
+      },
+      pl: {
+        name: "Karta wyników golfa online",
+        description:
+          "Zapisuj par i uderzenia dla maksymalnie czterech graczy na 9 lub 18 dołkach. Sprawdź liczbę dołków, sumę uderzeń i wynik względem par. Skopiuj i udostępnij kartę.",
+      },
+      pt: {
+        name: "Cartão de resultados de golfe online",
+        description:
+          "Anote o par e as tacadas de até quatro jogadores em 9 ou 18 buracos. Confira os totais, os buracos jogados e a diferença em relação ao par. Copie o cartão para compartilhar.",
+      },
+      ru: {
+        name: "Счётная карточка для гольфа онлайн",
+        description:
+          "Введите пар и удары на 9 или 18 лунках для группы до четырёх игроков. Сравните число пройденных лунок, сумму ударов и счёт относительно пара. Скопируйте и отправьте итоги.",
+      },
+      sv: {
+        name: "Scorekort för golf online",
+        description:
+          "Håll koll på resultatet för upp till fyra spelare på 9 eller 18 hål. Ange par och slag, se spelade hål, totalslag och resultat mot par. Kopiera och dela scorekortet.",
+      },
+      th: {
+        name: "สกอร์การ์ดกอล์ฟออนไลน์",
+        description:
+          "จดสกอร์กอล์ฟ 9 หรือ 18 หลุมสำหรับผู้เล่นสูงสุด 4 คน กรอกพาร์และจำนวนสโตรกเพื่อดูยอดรวม จำนวนหลุมที่เล่นจบ และสกอร์เทียบพาร์ คัดลอกผลทั้งรอบเพื่อแชร์ได้",
+      },
+      tr: {
+        name: "Çevrimiçi Golf Skor Kartı",
+        description:
+          "9 veya 18 çukurda en fazla dört oyuncunun skorunu tutun. Par ve vuruş sayılarını girip toplamları, oynanan çukur sayısını ve par farkını görün. Kartı kopyalayıp paylaşın.",
+      },
+      vi: {
+        name: "Bảng điểm golf trực tuyến",
+        description:
+          "Ghi điểm golf 9 hoặc 18 hố cho tối đa 4 người. Nhập par và số gậy để xem tổng số gậy, số hố đã chơi xong và điểm so với par. Sao chép kết quả cả vòng để chia sẻ.",
+      },
+      "zh-CN": {
+        name: "在线高尔夫记分卡",
+        description:
+          "记录 9 洞或 18 洞高尔夫成绩，最多支持 4 名球员。输入标准杆和实际杆数，查看总杆数、已打洞数和相对标准杆成绩，复制整轮记分卡即可分享。",
+      },
+      "zh-TW": {
+        name: "線上高爾夫計分卡",
+        description:
+          "記錄 9 洞或 18 洞的高爾夫成績，最多可供 4 位球員使用。輸入標準桿和實際桿數，查看總桿數、已打洞數和相對標準桿的成績，還能複製整回合的計分卡分享。",
+      },
+    },
+  },
+  {
     slug: "goodreads-reading-stats",
     category: "ebook",
     secondaryCategories: ["spreadsheet"],

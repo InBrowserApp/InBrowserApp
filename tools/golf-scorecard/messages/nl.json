@@ -1,0 +1,22 @@
+{
+  "holes": "Holes",
+  "players": "Spelers",
+  "player": "Speler",
+  "name": "Speler {n}",
+  "played": "Holes",
+  "total": "Slagen",
+  "relative": "± par",
+  "hole": "Hole",
+  "par": "Par",
+  "front": "Holes 1–9",
+  "back": "Holes 10–18",
+  "scores": "Per hole",
+  "hint": "Stel de par per hole in en vul de slagen inclusief strafslagen in. Laat ongespeelde holes leeg.",
+  "invalid": "Vul hele getallen van 1 tot en met 99 in of laat het scorevak leeg.",
+  "copy": "Scorekaart kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "clear": "Alle scores wissen",
+  "undo": "Wissen ongedaan maken",
+  "storage": "Deze ronde kon niet worden opgeslagen in dit tabblad. Kopieer de scorekaart voordat je de pagina opnieuw laadt."
+}

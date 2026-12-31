@@ -1,0 +1,22 @@
+{
+  "holes": "Số hố",
+  "players": "Số người chơi",
+  "player": "Người chơi",
+  "name": "Người chơi {n}",
+  "played": "Hố đã chơi",
+  "total": "Số gậy",
+  "relative": "So với par",
+  "hole": "Hố",
+  "par": "Par",
+  "front": "Hố 1–9",
+  "back": "Hố 10–18",
+  "scores": "Điểm từng hố",
+  "hint": "Đặt par cho từng hố rồi nhập số gậy, kể cả gậy phạt. Để trống những hố chưa chơi xong.",
+  "invalid": "Nhập số nguyên từ 1 đến 99 hoặc để trống ô điểm.",
+  "copy": "Sao chép bảng điểm",
+  "copied": "Đã sao chép",
+  "failed": "Không sao chép được",
+  "clear": "Xóa toàn bộ điểm",
+  "undo": "Hoàn tác xóa",
+  "storage": "Không thể lưu vòng golf trong thẻ này. Hãy sao chép bảng điểm trước khi tải lại trang."
+}

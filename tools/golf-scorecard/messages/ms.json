@@ -1,0 +1,22 @@
+{
+  "holes": "Bilangan lubang",
+  "players": "Bilangan pemain",
+  "player": "Pemain",
+  "name": "Pemain {n}",
+  "played": "Selesai",
+  "total": "Pukulan",
+  "relative": "± Par",
+  "hole": "Lubang",
+  "par": "Par",
+  "front": "Lubang 1–9",
+  "back": "Lubang 10–18",
+  "scores": "Skor setiap lubang",
+  "hint": "Tetapkan par setiap lubang dan masukkan bilangan pukulan termasuk pukulan penalti. Biarkan skor kosong bagi lubang yang belum dimainkan.",
+  "invalid": "Masukkan nombor bulat daripada 1 hingga 99 atau biarkan ruang skor kosong.",
+  "copy": "Salin kad skor",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "clear": "Padam semua skor",
+  "undo": "Pulihkan skor",
+  "storage": "Pusingan ini tidak dapat disimpan dalam tab ini. Salin kad skor sebelum memuat semula halaman."
+}

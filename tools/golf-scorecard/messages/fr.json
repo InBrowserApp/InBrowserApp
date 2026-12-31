@@ -1,0 +1,22 @@
+{
+  "holes": "Trous",
+  "players": "Joueurs",
+  "player": "Joueur",
+  "name": "Joueur {n}",
+  "played": "Trous",
+  "total": "Coups",
+  "relative": "± par",
+  "hole": "Trou",
+  "par": "Par",
+  "front": "Trous 1–9",
+  "back": "Trous 10–18",
+  "scores": "Trou par trou",
+  "hint": "Réglez le par de chaque trou et saisissez les coups, pénalités comprises. Laissez vides les cases des trous non joués.",
+  "invalid": "Saisissez un nombre entier de 1 à 99 ou laissez la case vide.",
+  "copy": "Copier la carte",
+  "copied": "Carte copiée",
+  "failed": "Échec de la copie",
+  "clear": "Effacer tous les scores",
+  "undo": "Annuler l’effacement",
+  "storage": "Impossible d’enregistrer la partie dans cet onglet. Copiez la carte avant de recharger la page."
+}

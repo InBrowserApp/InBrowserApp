@@ -1,0 +1,22 @@
+{
+  "holes": "Hull",
+  "players": "Spillere",
+  "player": "Spiller",
+  "name": "Spiller {n}",
+  "played": "Spilt",
+  "total": "Slag",
+  "relative": "Mot par",
+  "hole": "Hull",
+  "par": "Par",
+  "front": "Hull 1–9",
+  "back": "Hull 10–18",
+  "scores": "Hull for hull",
+  "hint": "Angi par for hvert hull og før inn alle slag, også straffeslag. La uspilte hull stå tomme.",
+  "invalid": "Oppgi heltall fra 1 til 99 eller la scorefeltet stå tomt.",
+  "copy": "Kopier scorekort",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke kopiere",
+  "clear": "Slett alle scorer",
+  "undo": "Angre sletting",
+  "storage": "Runden kunne ikke lagres i denne fanen. Kopier scorekortet før du laster siden på nytt."
+}

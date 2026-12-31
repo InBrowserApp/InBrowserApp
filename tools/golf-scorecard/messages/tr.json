@@ -1,0 +1,22 @@
+{
+  "holes": "Çukur sayısı",
+  "players": "Oyuncu sayısı",
+  "player": "Oyuncu",
+  "name": "Oyuncu {n}",
+  "played": "Çukur",
+  "total": "Vuruş",
+  "relative": "± par",
+  "hole": "Çukur",
+  "par": "Par",
+  "front": "1–9. çukurlar",
+  "back": "10–18. çukurlar",
+  "scores": "Çukur bazında skorlar",
+  "hint": "Her çukurun par değerini ayarlayın ve ceza vuruşları dahil tüm vuruşları girin. Oynanmayan çukurları boş bırakın.",
+  "invalid": "1 ile 99 arasında bir tam sayı girin veya skor alanını boş bırakın.",
+  "copy": "Skor kartını kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı",
+  "clear": "Tüm skorları sil",
+  "undo": "Silmeyi geri al",
+  "storage": "Bu tur bu sekmeye kaydedilemedi. Sayfayı yenilemeden önce skor kartını kopyalayın."
+}

@@ -3118,6 +3118,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "go-sgf-editor",
   },
   {
+    category: "games",
+    name: "온라인 골프 스코어카드",
+    slug: "golf-scorecard",
+  },
+  {
     category: "ebook",
     name: "Goodreads 독서 통계",
     slug: "goodreads-reading-stats",

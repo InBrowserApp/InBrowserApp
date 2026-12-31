@@ -57318,6 +57318,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "golf-scorecard",
+    language: "ar",
+  },
+  {
+    slug: "golf-scorecard",
+    language: "de",
+  },
+  {
+    slug: "golf-scorecard",
+    language: "en",
+  },
+  {
+    slug: "golf-scorecard",
+    language: "es",
+  },
+  {
+    slug: "golf-scorecard",
+    language: "fr",
+  },
+  {
+    slug: "golf-scorecard",
+    language: "he",
+  },
+  {
+    slug: "golf-scorecard",
+    language: "hi",
+  },
+  {
+    slug: "golf-scorecard",
+    language: "id",
+  },
+  {
+    slug: "golf-scorecard",
+    language: "it",
+  },
+  {
+    slug: "golf-scorecard",
+    language: "ja",
+  },
+  {
+    slug: "golf-scorecard",
+    language: "ko",
+  },
+  {
+    slug: "golf-scorecard",
+    language: "ms",
+  },
+  {
+    slug: "golf-scorecard",
+    language: "nl",
+  },
+  {
+    slug: "golf-scorecard",
+    language: "no",
+  },
+  {
+    slug: "golf-scorecard",
+    language: "pl",
+  },
+  {
+    slug: "golf-scorecard",
+    language: "pt",
+  },
+  {
+    slug: "golf-scorecard",
+    language: "ru",
+  },
+  {
+    slug: "golf-scorecard",
+    language: "sv",
+  },
+  {
+    slug: "golf-scorecard",
+    language: "th",
+  },
+  {
+    slug: "golf-scorecard",
+    language: "tr",
+  },
+  {
+    slug: "golf-scorecard",
+    language: "vi",
+  },
+  {
+    slug: "golf-scorecard",
+    language: "zh-CN",
+  },
+  {
+    slug: "golf-scorecard",
+    language: "zh-TW",
+  },
+  {
     slug: "goodreads-reading-stats",
     language: "ar",
   },

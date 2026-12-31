@@ -1,0 +1,22 @@
+{
+  "holes": "Holes",
+  "players": "Players",
+  "player": "Player",
+  "name": "Player {n}",
+  "played": "Played",
+  "total": "Strokes",
+  "relative": "To par",
+  "hole": "Hole",
+  "par": "Par",
+  "front": "Holes 1–9",
+  "back": "Holes 10–18",
+  "scores": "Hole by hole",
+  "hint": "Set each hole’s par and enter strokes including penalties. Leave unplayed holes blank.",
+  "invalid": "Enter whole numbers from 1 to 99 or leave the score blank.",
+  "copy": "Copy scorecard",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "clear": "Clear all scores",
+  "undo": "Undo clear",
+  "storage": "This round could not be saved in this tab. Copy the scorecard before reloading."
+}

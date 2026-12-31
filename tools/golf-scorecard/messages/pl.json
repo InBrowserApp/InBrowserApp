@@ -1,0 +1,22 @@
+{
+  "holes": "Dołki",
+  "players": "Gracze",
+  "player": "Gracz",
+  "name": "Gracz {n}",
+  "played": "Dołki",
+  "total": "Uderz.",
+  "relative": "Do par",
+  "hole": "Dołek",
+  "par": "Par",
+  "front": "Dołki 1–9",
+  "back": "Dołki 10–18",
+  "scores": "Dołek po dołku",
+  "hint": "Ustaw par każdego dołka i wpisz liczbę uderzeń łącznie z karnymi. Pola nierozegranych dołków zostaw puste.",
+  "invalid": "Wpisz liczby całkowite od 1 do 99 lub pozostaw pole wyniku puste.",
+  "copy": "Kopiuj kartę wyników",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "clear": "Wyczyść wszystkie wyniki",
+  "undo": "Cofnij czyszczenie",
+  "storage": "Nie udało się zapisać rundy w tej karcie. Skopiuj kartę wyników przed odświeżeniem strony."
+}

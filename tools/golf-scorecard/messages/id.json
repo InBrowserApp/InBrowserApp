@@ -1,0 +1,22 @@
+{
+  "holes": "Jumlah hole",
+  "players": "Jumlah pemain",
+  "player": "Pemain",
+  "name": "Pemain {n}",
+  "played": "Selesai",
+  "total": "Pukulan",
+  "relative": "± Par",
+  "hole": "Hole",
+  "par": "Par",
+  "front": "Hole 1–9",
+  "back": "Hole 10–18",
+  "scores": "Skor per hole",
+  "hint": "Atur par tiap hole dan masukkan jumlah pukulan termasuk penalti. Kosongkan skor untuk hole yang belum dimainkan.",
+  "invalid": "Masukkan bilangan bulat dari 1 hingga 99 atau biarkan skor kosong.",
+  "copy": "Salin kartu skor",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "clear": "Hapus semua skor",
+  "undo": "Urungkan penghapusan",
+  "storage": "Ronde ini tidak dapat disimpan di tab ini. Salin kartu skor sebelum memuat ulang halaman."
+}
