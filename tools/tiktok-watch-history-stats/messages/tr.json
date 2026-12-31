@@ -3,7 +3,7 @@
   "example": "Örneği dene",
   "clear": "Temizle",
   "loading": "Geçmiş analiz ediliyor…",
-  "large": "En fazla 64 MiB ve 500.000 izleme kaydı içeren bir dosya seçin.",
+  "large": "Dosya çok büyük veya yapısı çok karmaşık. En fazla 64 MiB ve 500.000 izleme kaydı içeren bir dosya seçin.",
   "error": "İzleme geçmişi okunamadı. Etkinliğinizi içeren çıkarılmış TikTok JSON dosyasını seçin.",
   "empty": "TikTok izleme geçmişinizde video bağlantısı bulunamadı.",
   "total": "İzleme kayıtları",

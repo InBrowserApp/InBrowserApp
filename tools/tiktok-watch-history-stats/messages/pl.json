@@ -3,7 +3,7 @@
   "example": "Wypróbuj przykład",
   "clear": "Wyczyść",
   "loading": "Analizowanie historii…",
-  "large": "Wybierz plik o rozmiarze do 64 MiB zawierający najwyżej 500 000 wpisów w historii oglądania.",
+  "large": "Plik jest zbyt duży lub ma zbyt złożoną strukturę. Wybierz plik o rozmiarze do 64 MiB zawierający najwyżej 500 000 wpisów w historii oglądania.",
   "error": "Nie udało się odczytać historii oglądania. Wybierz rozpakowany plik JSON z danymi o Twojej aktywności na TikToku.",
   "empty": "W historii oglądania na TikToku nie znaleziono linków do filmów.",
   "total": "Wpisy w historii oglądania",

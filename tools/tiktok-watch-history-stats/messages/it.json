@@ -3,7 +3,7 @@
   "example": "Prova esempio",
   "clear": "Cancella",
   "loading": "Analisi della cronologia…",
-  "large": "Scegli un file fino a 64 MiB con massimo 500.000 registrazioni di visualizzazione.",
+  "large": "Il file è troppo grande o complesso. Scegli un file fino a 64 MiB con massimo 500.000 registrazioni di visualizzazione.",
   "error": "Impossibile leggere la cronologia. Scegli il file JSON TikTok estratto che include la tua attività.",
   "empty": "Nessun link video trovato nella cronologia TikTok.",
   "total": "Registrazioni di visualizzazione",

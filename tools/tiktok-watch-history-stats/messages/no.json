@@ -3,7 +3,7 @@
   "example": "Prøv et eksempel",
   "clear": "Tøm",
   "loading": "Analyserer seerloggen…",
-  "large": "Velg en fil på opptil 64 MiB med høyst 500 000 oppføringer i seerloggen.",
+  "large": "Filen er for stor eller for kompleks. Velg en fil på opptil 64 MiB med høyst 500 000 oppføringer i seerloggen.",
   "error": "Kunne ikke lese seerloggen. Velg den utpakkede JSON-filen fra TikTok med aktiviteten din.",
   "empty": "Fant ingen videolenker i seerloggen din på TikTok.",
   "total": "Oppføringer i seerloggen",

@@ -3,7 +3,7 @@
   "example": "Dùng thử ví dụ",
   "clear": "Xóa",
   "loading": "Đang phân tích lịch sử…",
-  "large": "Chọn tệp tối đa 64 MiB và 500,000 bản ghi lượt xem.",
+  "large": "Tệp quá lớn hoặc có cấu trúc quá phức tạp. Chọn tệp tối đa 64 MiB và 500,000 bản ghi lượt xem.",
   "error": "Không thể đọc lịch sử xem. Hãy chọn tệp JSON TikTok đã giải nén có hoạt động của bạn.",
   "empty": "Không tìm thấy liên kết video trong lịch sử xem TikTok.",
   "total": "Bản ghi lượt xem",

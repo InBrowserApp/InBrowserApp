@@ -3,7 +3,7 @@
   "example": "Testar exemplo",
   "clear": "Limpar",
   "loading": "Analisando histórico…",
-  "large": "Escolha um arquivo de até 64 MiB com no máximo 500.000 registros de visualização.",
+  "large": "O arquivo é muito grande ou complexo. Escolha um arquivo de até 64 MiB com no máximo 500.000 registros de visualização.",
   "error": "Não foi possível ler o histórico. Escolha o arquivo JSON extraído do TikTok que inclui sua atividade.",
   "empty": "Nenhum link de vídeo encontrado no seu histórico do TikTok.",
   "total": "Registros de visualização",

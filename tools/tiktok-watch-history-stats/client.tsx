@@ -101,10 +101,7 @@ function Report({
       ...lists.map((k) =>
         [
           m[k],
-          ...data[k].map(
-            ({ label, count }) =>
-              format(count) + " — " + label.replace(/\s+/g, " ")
-          ),
+          ...data[k].map(({ label, count }) => format(count) + " — " + label),
         ].join("\n")
       ),
     ].join("\n\n")

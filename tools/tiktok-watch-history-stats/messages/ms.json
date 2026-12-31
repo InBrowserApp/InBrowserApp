@@ -3,7 +3,7 @@
   "example": "Cuba contoh",
   "clear": "Kosongkan",
   "loading": "Menganalisis sejarah tontonan…",
-  "large": "Pilih fail bersaiz maksimum 64 MiB dengan tidak lebih daripada 500,000 rekod tontonan.",
+  "large": "Fail terlalu besar atau terlalu rumit. Pilih fail bersaiz maksimum 64 MiB dengan tidak lebih daripada 500,000 rekod tontonan.",
   "error": "Sejarah tontonan tidak dapat dibaca. Pilih fail JSON yang telah diekstrak daripada data TikTok dan mengandungi aktiviti anda.",
   "empty": "Tiada pautan video ditemukan dalam sejarah tontonan TikTok anda.",
   "total": "Rekod tontonan",

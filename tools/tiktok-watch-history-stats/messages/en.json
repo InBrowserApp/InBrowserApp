@@ -3,7 +3,7 @@
   "example": "Try example",
   "clear": "Clear",
   "loading": "Analyzing history…",
-  "large": "Choose a file up to 64 MiB with at most 500,000 watch records.",
+  "large": "The file is too large or too complex. Choose a file up to 64 MiB with at most 500,000 watch records.",
   "error": "Couldn’t read the watch history. Choose the extracted TikTok JSON file that includes your activity.",
   "empty": "No video links found in your TikTok watch history.",
   "total": "Watch records",

@@ -1,16 +1,16 @@
+import { exceedsJsonLimits } from "@workspace/ui/lib/json-limits"
+
 const videoLink =
   /^https?:\/\/(?:(?:www|m)\.)?tiktokv?\.com\/(?:share\/video|@[\w.-]+\/video|video|player\/v1)\/(\d{15,20})\/?(?:[?#]|$)/i
 
 function calendarDay(raw: unknown) {
   if (typeof raw !== "string") return
   const day = /^20\d\d-\d\d-\d\d(?=[ T]|$)/.exec(raw)?.[0]
-  if (
-    day &&
-    Number.isFinite(Date.parse(day)) &&
-    new Date(day).toISOString().startsWith(day)
-  )
-    return day
-  return undefined
+  if (!day) return
+  const date = new Date(day)
+  return Number.isFinite(date.getTime()) && date.toISOString().startsWith(day)
+    ? day
+    : undefined
 }
 
 function top(counts: Map<string, number>) {
@@ -23,14 +23,19 @@ function top(counts: Map<string, number>) {
 export async function analyze(file: File) {
   if (file.size > 64 * 1024 * 1024) return "large"
   try {
-    const data = JSON.parse(
-      new TextDecoder("utf-8", { fatal: true }).decode(await file.arrayBuffer())
+    const json = new TextDecoder("utf-8", { fatal: true }).decode(
+      await file.arrayBuffer()
     )
-    const activity = data?.["Your Activity"] ?? data?.Activity
-    const rows =
-      activity?.["Watch History"]?.VideoList ??
-      activity?.["Video Browsing History"]?.VideoList
-    if (!Array.isArray(rows)) return "error"
+    // Allow room for activity metadata alongside 500,000 watch records.
+    if (exceedsJsonLimits(json, 2_000_000, 600_000)) return "large"
+    const data = JSON.parse(json)
+    const rows = [data?.["Your Activity"], data?.Activity]
+      .flatMap((activity) => [
+        activity?.["Watch History"]?.VideoList,
+        activity?.["Video Browsing History"]?.VideoList,
+      ])
+      .find(Array.isArray)
+    if (!rows) return "error"
     if (rows.length > 500_000) return "large"
 
     const videos = new Map<string, number>()

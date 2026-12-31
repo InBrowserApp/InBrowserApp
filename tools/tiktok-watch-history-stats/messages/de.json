@@ -3,7 +3,7 @@
   "example": "Beispiel ausprobieren",
   "clear": "Leeren",
   "loading": "Verlauf wird analysiert…",
-  "large": "Wähle eine Datei mit höchstens 64 MiB und maximal 500.000 Einträgen im Wiedergabeverlauf.",
+  "large": "Die Datei ist zu groß oder zu komplex. Wähle eine Datei mit höchstens 64 MiB und maximal 500.000 Einträgen im Wiedergabeverlauf.",
   "error": "Der Wiedergabeverlauf konnte nicht gelesen werden. Wähle die entpackte JSON-Datei von TikTok mit deinen Aktivitäten.",
   "empty": "In deinem TikTok-Wiedergabeverlauf wurden keine Videolinks gefunden.",
   "total": "Einträge im Wiedergabeverlauf",

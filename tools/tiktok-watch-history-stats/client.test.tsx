@@ -52,6 +52,7 @@ test("groups exact IDs, keeps calendar dates and ignores unrelated activity", as
     await analyze(
       file(
         JSON.stringify({
+          "Your Activity": {},
           Activity: {
             "Video Browsing History": { VideoList },
             "Like List": { VideoList: [row] },
@@ -146,4 +147,23 @@ test("worker returns file errors", async () => {
   await import("./worker")
   await worker.onmessage({ data: file("{") })
   expect(worker.postMessage).toHaveBeenCalledWith("error")
+})
+
+test("bounds dense and deeply nested metadata before parsing", async () => {
+  for (const other of [
+    "[".repeat(129) + "]".repeat(129),
+    "[" + "{},".repeat(600000) + "{}]",
+    "[" + "0,".repeat(2000001) + "0]",
+  ]) {
+    const raw = '{"ignored":' + other + "," + history([row]).slice(1)
+    expect(await analyze(file(raw))).toBe("large")
+  }
+})
+test("keeps videos with non-calendar dates out of the day ranking only", async () => {
+  expect(
+    await read([
+      { Link, Date: "yesterday" },
+      { Link, Date: "2025-13-01" },
+    ])
+  ).toMatchObject({ total: 2, distinct: 1, repeats: 1, missing: 2, days: [] })
 })

@@ -3,7 +3,7 @@
   "example": "Voorbeeld proberen",
   "clear": "Wissen",
   "loading": "Kijkgeschiedenis analyseren…",
-  "large": "Kies een bestand van maximaal 64 MiB met hoogstens 500.000 vermeldingen in de kijkgeschiedenis.",
+  "large": "Het bestand is te groot of te complex. Kies een bestand van maximaal 64 MiB met hoogstens 500.000 vermeldingen in de kijkgeschiedenis.",
   "error": "De kijkgeschiedenis kon niet worden gelezen. Kies het uitgepakte JSON-bestand van TikTok met je activiteit.",
   "empty": "Geen videolinks gevonden in je TikTok-kijkgeschiedenis.",
   "total": "Vermeldingen in de kijkgeschiedenis",
