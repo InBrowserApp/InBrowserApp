@@ -147,8 +147,11 @@
     padding-inline: 5mm;
     font-size: 8.5pt;
   }
-  .ancestry-column:nth-child(3):last-child .ancestry-box {
+  .ancestry-tree[data-generations="3"] .ancestry-box {
     height: 30mm;
+  }
+  .ancestry-tree[data-generations="3"] .ancestry-box bdi:empty {
+    height: 10mm;
   }
   .ancestry-box span {
     position: absolute;

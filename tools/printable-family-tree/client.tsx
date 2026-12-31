@@ -11,8 +11,19 @@ const action = "h-auto min-h-11 max-w-full whitespace-normal"
 const label = "grid min-w-0 gap-2 text-sm font-medium"
 const select =
   "h-11 min-w-0 w-full rounded-lg border border-input bg-background px-2 text-base font-normal dark:scheme-dark"
-const invalid = (p: (typeof blank)[number]) =>
-  /^.{25}/su.test(p.name) || /^.{13}/su.test(p.detail)
+const tooLong = { name: /^.{25}/su, detail: /^.{13}/su }
+function entry(person: (typeof blank)[number]) {
+  const name = person.name.trim()
+  const detail = person.detail.trim()
+  const nameError = tooLong.name.test(name)
+  const detailError = tooLong.detail.test(detail)
+  return {
+    name: nameError ? "" : name,
+    detail: detailError ? "" : detail,
+    nameError,
+    detailError,
+  }
+}
 export default function FamilyTree({
   messages: m,
   lang,
@@ -28,11 +39,12 @@ export default function FamilyTree({
   const [previous, setPrevious] = useState<typeof blank>()
   const [selected, setSelected] = useState(0)
   const name = useRef<HTMLInputElement>(null)
+  const detail = useRef<HTMLInputElement>(null)
   const id = useId()
   const active = people[selected]!
-  const visible = people.slice(0, 2 ** generations - 1)
-  const error = visible.findIndex(invalid)
-  const empty = people.every((p) => !p.name && !p.detail)
+  const visible = people.slice(0, 2 ** generations - 1).map(entry)
+  const error = visible.findIndex((p) => p.nameError || p.detailError)
+  const empty = people.every((p) => !p.name.trim() && !p.detail.trim())
   const num = new Intl.NumberFormat(lang).format
   function position(i: number) {
     return (
@@ -41,25 +53,25 @@ export default function FamilyTree({
       (i === 0 ? m.root : m.parent.replace("{n}", num(Math.floor((i + 1) / 2))))
     )
   }
-  function choose(i: number) {
+  function choose(i: number, field = name) {
     setSelected(i)
-    name.current?.focus()
+    field.current?.focus()
   }
   function chart(print: boolean) {
     return (
-      <div className="ancestry-tree">
+      <div className="ancestry-tree" data-generations={generations}>
         {Array.from({ length: generations }, (_, g) => {
           const count = 2 ** g
           return (
             <div key={g} className="ancestry-column">
-              {people.slice(count - 1, 2 * count - 1).map((person, j) => {
+              {visible.slice(count - 1, 2 * count - 1).map((person, j) => {
                 const i = count - 1 + j
-                const bad = invalid(person)
+                const bad = person.nameError || person.detailError
                 const body = (
                   <>
                     <span>{num(i + 1)}</span>
-                    <bdi>{bad ? "" : person.name}</bdi>
-                    <bdi>{bad ? "" : person.detail}</bdi>
+                    <bdi>{person.name}</bdi>
+                    <bdi>{person.detail}</bdi>
                   </>
                 )
                 return (
@@ -70,11 +82,7 @@ export default function FamilyTree({
                       <button
                         type="button"
                         className="ancestry-box"
-                        aria-label={[
-                          position(i),
-                          !bad && person.name,
-                          !bad && person.detail,
-                        ]
+                        aria-label={[position(i), person.name, person.detail]
                           .filter(Boolean)
                           .join(" · ")}
                         aria-pressed={selected === i}
@@ -186,12 +194,12 @@ export default function FamilyTree({
           </select>
         </label>
         {(["name", "detail"] as const).map((key) => {
-          const bad = invalid({ ...blank[0]!, [key]: active[key] })
+          const bad = visible[selected]![`${key}Error`]
           return (
             <label key={key} className={label}>
               {m[key]}
               <Input
-                ref={key === "name" ? name : undefined}
+                ref={key === "name" ? name : detail}
                 className="h-11 min-w-0 md:text-base"
                 autoComplete="off"
                 dir="auto"
@@ -211,19 +219,17 @@ export default function FamilyTree({
           )
         })}
         {error >= 0 && (
-          <div
-            role="alert"
-            id={id}
-            className="text-sm text-destructive sm:col-span-3"
-          >
+          <div role="alert" className="text-sm text-destructive sm:col-span-3">
             <button
               type="button"
               className="cursor-pointer underline"
-              onClick={() => choose(error)}
+              onClick={() =>
+                choose(error, visible[error]!.nameError ? name : detail)
+              }
             >
               {position(error)}
             </button>{" "}
-            · {m.limits}
+            · <span id={id}>{m.limits}</span>
           </div>
         )}
       </div>
