@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Pilih file VCF",
+  "changeFile": "Ganti file",
+  "dropHint": "Letakkan file kontak vCard di sini",
+  "hint": "Ekspor kontak Anda ke file .vcf. Buku alamat tetap di peramban ini.",
+  "example": "Coba contoh",
+  "clear": "Bersihkan",
+  "reading": "Membaca kontak…",
+  "saving": "Membuat kalender…",
+  "invalid": "File ini tidak dapat dibaca. Pilih file ekspor vCard yang lengkap dengan pengodean UTF-8.",
+  "empty": "Tidak ditemukan ulang tahun. Pastikan kontak memiliki nama dan tanggal lahir di kolom BDAY.",
+  "large": "Pilih file VCF berukuran maksimal 8 MiB dengan paling banyak 10.000 kontak.",
+  "failed": "Gagal membuat kalender. Coba lagi.",
+  "birthdays": "Ulang tahun",
+  "event": "Ulang tahun · {name}",
+  "skipped": "Kontak yang dilewati karena tidak memiliki nama atau tanggal lahir yang didukung",
+  "selected": "Dipilih",
+  "all": "Pilih semua",
+  "none": "Batalkan semua pilihan",
+  "download": "Unduh ICS",
+  "note": "Hanya nama tampilan serta bulan dan tanggal lahir yang disertakan. Ulang tahun pada 29 Februari hanya berulang pada tahun kabisat."
+}

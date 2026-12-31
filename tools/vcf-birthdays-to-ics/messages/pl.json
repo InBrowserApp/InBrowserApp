@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Wybierz plik VCF",
+  "changeFile": "Zmień plik",
+  "dropHint": "Upuść tutaj plik vCard z kontaktami",
+  "hint": "Wyeksportuj kontakty do pliku .vcf. Książka adresowa pozostaje w tej przeglądarce.",
+  "example": "Wypróbuj przykład",
+  "clear": "Wyczyść",
+  "reading": "Wczytywanie kontaktów…",
+  "saving": "Tworzenie kalendarza…",
+  "invalid": "Nie udało się odczytać pliku. Wybierz pełny eksport kontaktów w formacie vCard z kodowaniem UTF-8.",
+  "empty": "Nie znaleziono urodzin. Sprawdź, czy kontakty mają nazwę i datę urodzenia w polu BDAY.",
+  "large": "Wybierz plik VCF o rozmiarze do 8 MiB zawierający maksymalnie 10 000 kontaktów.",
+  "failed": "Nie udało się utworzyć kalendarza. Spróbuj ponownie.",
+  "birthdays": "Urodziny",
+  "event": "Urodziny · {name}",
+  "skipped": "Pominięte kontakty bez nazwy lub prawidłowej daty urodzenia",
+  "selected": "Zaznaczono",
+  "all": "Zaznacz wszystko",
+  "none": "Odznacz wszystko",
+  "download": "Pobierz ICS",
+  "note": "Kalendarz zawiera tylko nazwę wyświetlaną oraz dzień i miesiąc urodzenia. Urodziny 29 lutego pojawiają się tylko w latach przestępnych."
+}

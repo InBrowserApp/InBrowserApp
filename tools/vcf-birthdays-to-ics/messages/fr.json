@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Choisir un fichier VCF",
+  "changeFile": "Changer de fichier",
+  "dropHint": "Déposez ici vos contacts au format vCard",
+  "hint": "Exportez vos contacts dans un fichier .vcf. Votre carnet d’adresses reste dans ce navigateur.",
+  "example": "Essayer l’exemple",
+  "clear": "Effacer",
+  "reading": "Lecture des contacts…",
+  "saving": "Création du calendrier…",
+  "invalid": "Impossible de lire ce fichier. Choisissez un fichier vCard complet exporté en UTF-8.",
+  "empty": "Aucun anniversaire trouvé. Vérifiez que les contacts ont un nom et une date dans le champ BDAY.",
+  "large": "Choisissez un fichier VCF de 8 Mio maximum contenant au plus 10 000 contacts.",
+  "failed": "Impossible de créer le calendrier. Réessayez.",
+  "birthdays": "Anniversaires",
+  "event": "Anniversaire · {name}",
+  "skipped": "Contacts ignorés faute de nom ou de date de naissance reconnue",
+  "selected": "Sélectionnés",
+  "all": "Tout sélectionner",
+  "none": "Tout désélectionner",
+  "download": "Télécharger le fichier ICS",
+  "note": "Seuls le nom affiché, le jour et le mois de naissance sont inclus. Le 29 février ne revient que les années bissextiles."
+}

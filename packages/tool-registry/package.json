@@ -1593,6 +1593,7 @@
     "@tool/validate-pdfa": "workspace:*",
     "@tool/vcard-csv-converter": "workspace:*",
     "@tool/vcard-generator": "workspace:*",
+    "@tool/vcf-birthdays-to-ics": "workspace:*",
     "@tool/vcf-merger": "workspace:*",
     "@tool/vcf-splitter": "workspace:*",
     "@tool/vector-calculator": "workspace:*",

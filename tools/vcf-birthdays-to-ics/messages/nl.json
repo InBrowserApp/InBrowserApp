@@ -1,0 +1,22 @@
+{
+  "chooseFile": "VCF-bestand kiezen",
+  "changeFile": "Ander bestand kiezen",
+  "dropHint": "Sleep je vCard-bestand hierheen",
+  "hint": "Exporteer je contacten als .vcf-bestand. Je adresboek blijft in deze browser.",
+  "example": "Voorbeeld proberen",
+  "clear": "Wissen",
+  "reading": "Contacten lezen…",
+  "saving": "Agenda maken…",
+  "invalid": "Kan dit bestand niet lezen. Kies een volledige vCard-export in UTF-8.",
+  "empty": "Geen verjaardagen gevonden. Controleer of je contacten een naam en een geboortedatum in het veld BDAY hebben.",
+  "large": "Kies een VCF-bestand van maximaal 8 MiB met hoogstens 10.000 contacten.",
+  "failed": "Kan de agenda niet maken. Probeer het opnieuw.",
+  "birthdays": "Verjaardagen",
+  "event": "Verjaardag · {name}",
+  "skipped": "Overgeslagen contacten zonder naam of geldige geboortedatum",
+  "selected": "Geselecteerd",
+  "all": "Alles selecteren",
+  "none": "Selectie wissen",
+  "download": "ICS downloaden",
+  "note": "Alleen de weergavenaam en de dag en maand van de verjaardag worden opgenomen. 29 februari komt alleen in schrikkeljaren voor."
+}

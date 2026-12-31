@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Velg VCF-fil",
+  "changeFile": "Bytt fil",
+  "dropHint": "Slipp vCard-filen her",
+  "hint": "Eksporter kontaktene dine som en .vcf-fil. Adresseboken blir i denne nettleseren.",
+  "example": "Prøv et eksempel",
+  "clear": "Tøm",
+  "reading": "Leser kontakter…",
+  "saving": "Oppretter kalender…",
+  "invalid": "Kunne ikke lese filen. Velg en fullstendig vCard-eksport i UTF-8.",
+  "empty": "Fant ingen fødselsdager. Sjekk at kontaktene har navn og fødselsdato i BDAY-feltet.",
+  "large": "Velg en VCF-fil på opptil 8 MiB med høyst 10 000 kontakter.",
+  "failed": "Kunne ikke opprette kalenderen. Prøv igjen.",
+  "birthdays": "Fødselsdager",
+  "event": "Fødselsdag · {name}",
+  "skipped": "Utelatte kontakter uten navn eller gyldig fødselsdato",
+  "selected": "Valgt",
+  "all": "Velg alle",
+  "none": "Fjern alle valg",
+  "download": "Last ned ICS",
+  "note": "Bare visningsnavnet og dagen og måneden for fødselsdagen tas med. 29. februar vises bare i skuddår."
+}

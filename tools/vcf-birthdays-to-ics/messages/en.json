@@ -1,0 +1,22 @@
+{
+  "chooseFile": "Choose VCF file",
+  "changeFile": "Change file",
+  "dropHint": "Drop your vCard contacts here",
+  "hint": "Export your contacts as a .vcf file. Your address book stays in this browser.",
+  "example": "Try example",
+  "clear": "Clear",
+  "reading": "Reading contacts…",
+  "saving": "Creating calendar…",
+  "invalid": "Couldn’t read this file. Choose a complete UTF-8 vCard export.",
+  "empty": "No birthdays found. Check that the contacts include names and BDAY dates.",
+  "large": "Choose a VCF up to 8 MiB with at most 10,000 contacts.",
+  "failed": "Couldn’t create the calendar. Try again.",
+  "birthdays": "Birthdays",
+  "event": "Birthday · {name}",
+  "skipped": "Skipped contacts without a name or a supported birthday",
+  "selected": "Selected",
+  "all": "Select all",
+  "none": "Deselect all",
+  "download": "Download ICS",
+  "note": "Only the display name and birthday month and day are included. February 29 repeats in leap years only."
+}

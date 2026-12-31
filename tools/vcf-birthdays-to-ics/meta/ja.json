@@ -1,0 +1,4 @@
+{
+  "name": "VCF の誕生日を ICS に変換",
+  "description": "vCard の連絡先から誕生日を選び、毎年繰り返す終日の予定を ICS ファイルでダウンロードできます。Google カレンダー、Apple のカレンダー、Outlook に読み込めます。"
+}

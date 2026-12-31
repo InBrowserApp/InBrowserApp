@@ -214053,6 +214053,147 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["vcard-csv-converter", "vcf-merger"],
   },
   {
+    slug: "vcf-birthdays-to-ics",
+    category: "time",
+    secondaryCategories: ["document"],
+    icon: "cake-slice",
+    tags: [
+      "VCF to ICS",
+      "birthday calendar",
+      "vCard birthdays",
+      "contacts to calendar",
+      "BDAY",
+      "iCalendar",
+      "Google Calendar",
+      "Apple Calendar",
+      "recurring birthdays",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل أعياد الميلاد من VCF إلى ICS",
+        description:
+          "أنشئ تقويمًا لأعياد الميلاد من جهات اتصال vCard. اختر من تريد إضافته ونزّل أحداثًا سنوية تستمر طوال اليوم لتقويم Google أو تقويم Apple أو Outlook.",
+      },
+      de: {
+        name: "Geburtstage aus VCF als ICS",
+        description:
+          "Erstellen Sie aus Ihren vCard-Kontakten einen Geburtstagskalender. Wählen Sie die Geburtstage aus und laden Sie sie als jährlich wiederkehrende Ganztagstermine für Google Kalender, Apple Kalender oder Outlook herunter.",
+      },
+      en: {
+        name: "VCF Birthdays to ICS",
+        description:
+          "Turn birthdays from vCard contacts into a calendar. Choose who to include and download yearly all-day events for Google Calendar, Apple Calendar or Outlook.",
+      },
+      es: {
+        name: "Cumpleaños de VCF a ICS",
+        description:
+          "Crea un calendario de cumpleaños a partir de tus contactos vCard. Elige a quién incluir y descarga eventos anuales de día completo para Google Calendar, Calendario de Apple u Outlook.",
+      },
+      fr: {
+        name: "Anniversaires de VCF en ICS",
+        description:
+          "Créez un calendrier des anniversaires à partir de vos contacts vCard. Choisissez les contacts à inclure et téléchargez des événements annuels sur toute la journée pour Google Agenda, Calendrier d’Apple ou Outlook.",
+      },
+      he: {
+        name: "המרת ימי הולדת מ־VCF ל־ICS",
+        description:
+          "צרו לוח ימי הולדת מאנשי קשר בפורמט vCard. בחרו את מי לכלול והורידו אירועים שנתיים של יום שלם ליומן Google, ללוח השנה של Apple או ל־Outlook.",
+      },
+      hi: {
+        name: "VCF से ICS जन्मदिन कैलेंडर बनाएँ",
+        description:
+          "vCard संपर्कों से जन्मदिन का कैलेंडर बनाएँ। संपर्क चुनें और Google Calendar, Apple Calendar या Outlook के लिए हर साल पूरे दिन चलने वाले इवेंट डाउनलोड करें।",
+      },
+      id: {
+        name: "Konversi Ulang Tahun dari VCF ke ICS",
+        description:
+          "Buat kalender ulang tahun dari kontak vCard. Pilih kontak lalu unduh acara sepanjang hari yang berulang setiap tahun untuk Google Kalender, Kalender Apple, atau Outlook.",
+      },
+      it: {
+        name: "Compleanni da VCF a ICS",
+        description:
+          "Crea un calendario dei compleanni dai contatti vCard. Scegli chi includere e scarica eventi annuali di un’intera giornata per Google Calendar, Calendario di Apple o Outlook.",
+      },
+      ja: {
+        name: "VCF の誕生日を ICS に変換",
+        description:
+          "vCard の連絡先から誕生日を選び、毎年繰り返す終日の予定を ICS ファイルでダウンロードできます。Google カレンダー、Apple のカレンダー、Outlook に読み込めます。",
+      },
+      ko: {
+        name: "VCF 생일을 ICS로 변환",
+        description:
+          "vCard 연락처에서 생일을 선택해 매년 반복되는 종일 일정으로 다운로드하세요. ICS 파일을 Google 캘린더, Apple 캘린더 또는 Outlook으로 가져올 수 있습니다.",
+      },
+      ms: {
+        name: "Tukar Hari Lahir daripada VCF kepada ICS",
+        description:
+          "Buat kalendar hari lahir daripada kenalan vCard. Pilih kenalan dan muat turun acara sepanjang hari yang berulang setiap tahun untuk Google Calendar, Kalendar Apple atau Outlook.",
+      },
+      nl: {
+        name: "Verjaardagen van VCF naar ICS",
+        description:
+          "Maak een verjaardagskalender van je vCard-contacten. Kies welke verjaardagen je wilt downloaden als jaarlijks terugkerende activiteiten van een hele dag voor Google Agenda, Apple Agenda of Outlook.",
+      },
+      no: {
+        name: "Fødselsdager fra VCF til ICS",
+        description:
+          "Lag en fødselsdagskalender fra vCard-kontaktene dine. Velg fødselsdager og last dem ned som årlige heldagshendelser for Google Kalender, Apple Kalender eller Outlook.",
+      },
+      pl: {
+        name: "Urodziny z VCF do ICS",
+        description:
+          "Utwórz kalendarz urodzin z kontaktów vCard. Wybierz osoby i pobierz ich urodziny jako coroczne wydarzenia całodniowe do Kalendarza Google, Kalendarza Apple lub Outlooka.",
+      },
+      pt: {
+        name: "Aniversários de VCF para ICS",
+        description:
+          "Crie um calendário de aniversários com seus contatos vCard. Escolha quem incluir e baixe eventos anuais de dia inteiro para o Google Agenda, o Calendário da Apple ou o Outlook.",
+      },
+      ru: {
+        name: "Дни рождения из VCF в ICS",
+        description:
+          "Создайте календарь дней рождения из контактов vCard. Выберите контакты и скачайте ежегодные события на весь день для Google Календаря, Календаря Apple или Outlook.",
+      },
+      sv: {
+        name: "Födelsedagar från VCF till ICS",
+        description:
+          "Skapa en födelsedagskalender från dina vCard-kontakter. Välj födelsedagar och ladda ner dem som årliga heldagshändelser för Google Kalender, Apple Kalender eller Outlook.",
+      },
+      th: {
+        name: "แปลงวันเกิดจาก VCF เป็น ICS",
+        description:
+          "เลือกวันเกิดจากรายชื่อติดต่อ vCard แล้วดาวน์โหลดเป็นไฟล์ ICS ที่มีกิจกรรมแบบเต็มวันซ้ำทุกปี เพื่อนำเข้า Google ปฏิทิน, ปฏิทินของ Apple หรือ Outlook",
+      },
+      tr: {
+        name: "VCF’den ICS’ye doğum günleri",
+        description:
+          "vCard kişilerinizden bir doğum günü takvimi oluşturun. Kimleri ekleyeceğinizi seçin ve Google Takvim, Apple Takvim veya Outlook için her yıl tekrarlanan tüm gün etkinliklerini indirin.",
+      },
+      vi: {
+        name: "Chuyển ngày sinh từ VCF sang lịch ICS",
+        description:
+          "Chọn người trong danh bạ vCard để tạo lịch sinh nhật. Tải tệp ICS gồm các sự kiện cả ngày lặp lại hằng năm để nhập vào Lịch Google, Lịch Apple hoặc Outlook.",
+      },
+      "zh-CN": {
+        name: "VCF 生日转 ICS 日历",
+        description:
+          "将 vCard 联系人中的生日转换为日历。选择联系人，将每年重复的全天日程下载为 ICS 文件，再导入 Google 日历、Apple 日历或 Outlook。",
+      },
+      "zh-TW": {
+        name: "VCF 生日轉 ICS 行事曆",
+        description:
+          "將 vCard 聯絡人的生日轉成行事曆。挑選聯絡人，將每年重複的全天行程下載為 ICS 檔案，再匯入 Google 日曆、Apple 行事曆或 Outlook。",
+      },
+    },
+    relatedGroups: ["calendar-files", "vcard-contacts"],
+    relatedTools: [
+      "ics-calendar-viewer",
+      "vcf-merger",
+      "vcard-csv-converter",
+      "ics-merger",
+    ],
+  },
+  {
     slug: "vcf-merger",
     category: "document",
     icon: "contact-round",
@@ -442922,6 +443063,147 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["vcard-contacts"],
     relatedTools: ["vcard-csv-converter", "vcf-merger"],
+  },
+  "vcf-birthdays-to-ics": {
+    slug: "vcf-birthdays-to-ics",
+    category: "time",
+    secondaryCategories: ["document"],
+    icon: "cake-slice",
+    tags: [
+      "VCF to ICS",
+      "birthday calendar",
+      "vCard birthdays",
+      "contacts to calendar",
+      "BDAY",
+      "iCalendar",
+      "Google Calendar",
+      "Apple Calendar",
+      "recurring birthdays",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل أعياد الميلاد من VCF إلى ICS",
+        description:
+          "أنشئ تقويمًا لأعياد الميلاد من جهات اتصال vCard. اختر من تريد إضافته ونزّل أحداثًا سنوية تستمر طوال اليوم لتقويم Google أو تقويم Apple أو Outlook.",
+      },
+      de: {
+        name: "Geburtstage aus VCF als ICS",
+        description:
+          "Erstellen Sie aus Ihren vCard-Kontakten einen Geburtstagskalender. Wählen Sie die Geburtstage aus und laden Sie sie als jährlich wiederkehrende Ganztagstermine für Google Kalender, Apple Kalender oder Outlook herunter.",
+      },
+      en: {
+        name: "VCF Birthdays to ICS",
+        description:
+          "Turn birthdays from vCard contacts into a calendar. Choose who to include and download yearly all-day events for Google Calendar, Apple Calendar or Outlook.",
+      },
+      es: {
+        name: "Cumpleaños de VCF a ICS",
+        description:
+          "Crea un calendario de cumpleaños a partir de tus contactos vCard. Elige a quién incluir y descarga eventos anuales de día completo para Google Calendar, Calendario de Apple u Outlook.",
+      },
+      fr: {
+        name: "Anniversaires de VCF en ICS",
+        description:
+          "Créez un calendrier des anniversaires à partir de vos contacts vCard. Choisissez les contacts à inclure et téléchargez des événements annuels sur toute la journée pour Google Agenda, Calendrier d’Apple ou Outlook.",
+      },
+      he: {
+        name: "המרת ימי הולדת מ־VCF ל־ICS",
+        description:
+          "צרו לוח ימי הולדת מאנשי קשר בפורמט vCard. בחרו את מי לכלול והורידו אירועים שנתיים של יום שלם ליומן Google, ללוח השנה של Apple או ל־Outlook.",
+      },
+      hi: {
+        name: "VCF से ICS जन्मदिन कैलेंडर बनाएँ",
+        description:
+          "vCard संपर्कों से जन्मदिन का कैलेंडर बनाएँ। संपर्क चुनें और Google Calendar, Apple Calendar या Outlook के लिए हर साल पूरे दिन चलने वाले इवेंट डाउनलोड करें।",
+      },
+      id: {
+        name: "Konversi Ulang Tahun dari VCF ke ICS",
+        description:
+          "Buat kalender ulang tahun dari kontak vCard. Pilih kontak lalu unduh acara sepanjang hari yang berulang setiap tahun untuk Google Kalender, Kalender Apple, atau Outlook.",
+      },
+      it: {
+        name: "Compleanni da VCF a ICS",
+        description:
+          "Crea un calendario dei compleanni dai contatti vCard. Scegli chi includere e scarica eventi annuali di un’intera giornata per Google Calendar, Calendario di Apple o Outlook.",
+      },
+      ja: {
+        name: "VCF の誕生日を ICS に変換",
+        description:
+          "vCard の連絡先から誕生日を選び、毎年繰り返す終日の予定を ICS ファイルでダウンロードできます。Google カレンダー、Apple のカレンダー、Outlook に読み込めます。",
+      },
+      ko: {
+        name: "VCF 생일을 ICS로 변환",
+        description:
+          "vCard 연락처에서 생일을 선택해 매년 반복되는 종일 일정으로 다운로드하세요. ICS 파일을 Google 캘린더, Apple 캘린더 또는 Outlook으로 가져올 수 있습니다.",
+      },
+      ms: {
+        name: "Tukar Hari Lahir daripada VCF kepada ICS",
+        description:
+          "Buat kalendar hari lahir daripada kenalan vCard. Pilih kenalan dan muat turun acara sepanjang hari yang berulang setiap tahun untuk Google Calendar, Kalendar Apple atau Outlook.",
+      },
+      nl: {
+        name: "Verjaardagen van VCF naar ICS",
+        description:
+          "Maak een verjaardagskalender van je vCard-contacten. Kies welke verjaardagen je wilt downloaden als jaarlijks terugkerende activiteiten van een hele dag voor Google Agenda, Apple Agenda of Outlook.",
+      },
+      no: {
+        name: "Fødselsdager fra VCF til ICS",
+        description:
+          "Lag en fødselsdagskalender fra vCard-kontaktene dine. Velg fødselsdager og last dem ned som årlige heldagshendelser for Google Kalender, Apple Kalender eller Outlook.",
+      },
+      pl: {
+        name: "Urodziny z VCF do ICS",
+        description:
+          "Utwórz kalendarz urodzin z kontaktów vCard. Wybierz osoby i pobierz ich urodziny jako coroczne wydarzenia całodniowe do Kalendarza Google, Kalendarza Apple lub Outlooka.",
+      },
+      pt: {
+        name: "Aniversários de VCF para ICS",
+        description:
+          "Crie um calendário de aniversários com seus contatos vCard. Escolha quem incluir e baixe eventos anuais de dia inteiro para o Google Agenda, o Calendário da Apple ou o Outlook.",
+      },
+      ru: {
+        name: "Дни рождения из VCF в ICS",
+        description:
+          "Создайте календарь дней рождения из контактов vCard. Выберите контакты и скачайте ежегодные события на весь день для Google Календаря, Календаря Apple или Outlook.",
+      },
+      sv: {
+        name: "Födelsedagar från VCF till ICS",
+        description:
+          "Skapa en födelsedagskalender från dina vCard-kontakter. Välj födelsedagar och ladda ner dem som årliga heldagshändelser för Google Kalender, Apple Kalender eller Outlook.",
+      },
+      th: {
+        name: "แปลงวันเกิดจาก VCF เป็น ICS",
+        description:
+          "เลือกวันเกิดจากรายชื่อติดต่อ vCard แล้วดาวน์โหลดเป็นไฟล์ ICS ที่มีกิจกรรมแบบเต็มวันซ้ำทุกปี เพื่อนำเข้า Google ปฏิทิน, ปฏิทินของ Apple หรือ Outlook",
+      },
+      tr: {
+        name: "VCF’den ICS’ye doğum günleri",
+        description:
+          "vCard kişilerinizden bir doğum günü takvimi oluşturun. Kimleri ekleyeceğinizi seçin ve Google Takvim, Apple Takvim veya Outlook için her yıl tekrarlanan tüm gün etkinliklerini indirin.",
+      },
+      vi: {
+        name: "Chuyển ngày sinh từ VCF sang lịch ICS",
+        description:
+          "Chọn người trong danh bạ vCard để tạo lịch sinh nhật. Tải tệp ICS gồm các sự kiện cả ngày lặp lại hằng năm để nhập vào Lịch Google, Lịch Apple hoặc Outlook.",
+      },
+      "zh-CN": {
+        name: "VCF 生日转 ICS 日历",
+        description:
+          "将 vCard 联系人中的生日转换为日历。选择联系人，将每年重复的全天日程下载为 ICS 文件，再导入 Google 日历、Apple 日历或 Outlook。",
+      },
+      "zh-TW": {
+        name: "VCF 生日轉 ICS 行事曆",
+        description:
+          "將 vCard 聯絡人的生日轉成行事曆。挑選聯絡人，將每年重複的全天行程下載為 ICS 檔案，再匯入 Google 日曆、Apple 行事曆或 Outlook。",
+      },
+    },
+    relatedGroups: ["calendar-files", "vcard-contacts"],
+    relatedTools: [
+      "ics-calendar-viewer",
+      "vcf-merger",
+      "vcard-csv-converter",
+      "ics-merger",
+    ],
   },
   "vcf-merger": {
     slug: "vcf-merger",

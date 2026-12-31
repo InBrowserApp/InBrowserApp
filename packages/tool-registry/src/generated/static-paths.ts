@@ -145914,6 +145914,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "vcf-birthdays-to-ics",
+    language: "ar",
+  },
+  {
+    slug: "vcf-birthdays-to-ics",
+    language: "de",
+  },
+  {
+    slug: "vcf-birthdays-to-ics",
+    language: "en",
+  },
+  {
+    slug: "vcf-birthdays-to-ics",
+    language: "es",
+  },
+  {
+    slug: "vcf-birthdays-to-ics",
+    language: "fr",
+  },
+  {
+    slug: "vcf-birthdays-to-ics",
+    language: "he",
+  },
+  {
+    slug: "vcf-birthdays-to-ics",
+    language: "hi",
+  },
+  {
+    slug: "vcf-birthdays-to-ics",
+    language: "id",
+  },
+  {
+    slug: "vcf-birthdays-to-ics",
+    language: "it",
+  },
+  {
+    slug: "vcf-birthdays-to-ics",
+    language: "ja",
+  },
+  {
+    slug: "vcf-birthdays-to-ics",
+    language: "ko",
+  },
+  {
+    slug: "vcf-birthdays-to-ics",
+    language: "ms",
+  },
+  {
+    slug: "vcf-birthdays-to-ics",
+    language: "nl",
+  },
+  {
+    slug: "vcf-birthdays-to-ics",
+    language: "no",
+  },
+  {
+    slug: "vcf-birthdays-to-ics",
+    language: "pl",
+  },
+  {
+    slug: "vcf-birthdays-to-ics",
+    language: "pt",
+  },
+  {
+    slug: "vcf-birthdays-to-ics",
+    language: "ru",
+  },
+  {
+    slug: "vcf-birthdays-to-ics",
+    language: "sv",
+  },
+  {
+    slug: "vcf-birthdays-to-ics",
+    language: "th",
+  },
+  {
+    slug: "vcf-birthdays-to-ics",
+    language: "tr",
+  },
+  {
+    slug: "vcf-birthdays-to-ics",
+    language: "vi",
+  },
+  {
+    slug: "vcf-birthdays-to-ics",
+    language: "zh-CN",
+  },
+  {
+    slug: "vcf-birthdays-to-ics",
+    language: "zh-TW",
+  },
+  {
     slug: "vcf-merger",
     language: "ar",
   },
