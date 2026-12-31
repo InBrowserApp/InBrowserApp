@@ -1538,6 +1538,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "prc-id-validator": () => import("@tool/prc-id-validator/page"),
   "pregnancy-due-date-calculator": () =>
     import("@tool/pregnancy-due-date-calculator/page"),
+  "presentation-timer": () => import("@tool/presentation-timer/page"),
   "prettier-code-formatter": () => import("@tool/prettier-code-formatter/page"),
   "price-elasticity-of-demand-calculator": () =>
     import("@tool/price-elasticity-of-demand-calculator/page"),

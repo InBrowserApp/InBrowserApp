@@ -1,0 +1,22 @@
+{
+  "minutes": "分鐘",
+  "seconds": "秒",
+  "warning": "收尾提醒（剩餘秒數）",
+  "minutesError": "請輸入 0 到 180 之間的整數分鐘數。",
+  "secondsError": "請輸入 0 到 59 之間的整數秒數。",
+  "durationError": "請將計時長度設為 1 秒到 180 分鐘。",
+  "warningError": "請輸入小於簡報總長度的整數秒數。輸入 0 即可關閉提醒。",
+  "preset": "{n} 分鐘",
+  "remaining": "剩餘時間",
+  "wrap": "請收尾",
+  "over": "已超時",
+  "paused": "已暫停",
+  "start": "開始",
+  "pause": "暫停",
+  "resume": "繼續",
+  "reset": "重設",
+  "fullscreen": "全螢幕",
+  "exit": "離開全螢幕",
+  "edit": "重設後即可修改計時設定。",
+  "hint": "將提醒秒數設為 0 即可關閉提醒。"
+}

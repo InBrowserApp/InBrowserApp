@@ -1,0 +1,22 @@
+{
+  "minutes": "Minuty",
+  "seconds": "Sekundy",
+  "warning": "Przypomnienie (sekundy do końca)",
+  "minutesError": "Podaj całkowitą liczbę minut od 0 do 180.",
+  "secondsError": "Podaj całkowitą liczbę sekund od 0 do 59.",
+  "durationError": "Ustaw czas od 1 sekundy do 180 minut.",
+  "warningError": "Podaj całkowitą liczbę sekund mniejszą niż czas wystąpienia w sekundach. Wpisz 0, aby wyłączyć przypomnienie.",
+  "preset": "{n} min",
+  "remaining": "Pozostały czas",
+  "wrap": "Czas kończyć",
+  "over": "Po czasie",
+  "paused": "Wstrzymano",
+  "start": "Start",
+  "pause": "Pauza",
+  "resume": "Wznów",
+  "reset": "Resetuj",
+  "fullscreen": "Pełny ekran",
+  "exit": "Wyjdź z pełnego ekranu",
+  "edit": "Zresetuj minutnik, aby zmienić ustawienia czasu.",
+  "hint": "Wpisz 0, aby wyłączyć przypomnienie."
+}

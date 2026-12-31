@@ -1,0 +1,22 @@
+{
+  "minutes": "Minit",
+  "seconds": "Saat",
+  "warning": "Peringatan untuk mengakhiri ucapan (baki saat)",
+  "minutesError": "Masukkan bilangan minit dalam nombor bulat dari 0 hingga 180.",
+  "secondsError": "Masukkan bilangan saat dalam nombor bulat dari 0 hingga 59.",
+  "durationError": "Tetapkan tempoh dari 1 saat hingga 180 minit.",
+  "warningError": "Masukkan nombor bulat yang kurang daripada tempoh ucapan dalam saat. Masukkan 0 untuk mematikan peringatan.",
+  "preset": "{n} min",
+  "remaining": "Baki masa",
+  "wrap": "Masa hampir tamat",
+  "over": "Melebihi masa",
+  "paused": "Dijeda",
+  "start": "Mula",
+  "pause": "Jeda",
+  "resume": "Sambung",
+  "reset": "Tetapkan semula",
+  "fullscreen": "Skrin penuh",
+  "exit": "Keluar daripada skrin penuh",
+  "edit": "Tetapkan semula pemasa untuk mengubah tetapan masa.",
+  "hint": "Tetapkan peringatan kepada 0 untuk mematikannya."
+}

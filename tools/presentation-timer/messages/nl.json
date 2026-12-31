@@ -1,0 +1,22 @@
+{
+  "minutes": "Minuten",
+  "seconds": "Seconden",
+  "warning": "Seintje om af te ronden (seconden voor het einde)",
+  "minutesError": "Vul voor de minuten een geheel getal van 0 tot en met 180 in.",
+  "secondsError": "Vul voor de seconden een geheel getal van 0 tot en met 59 in.",
+  "durationError": "Stel een duur in van 1 seconde tot en met 180 minuten.",
+  "warningError": "Vul een heel aantal seconden in dat korter is dan de spreektijd. Met 0 zet je het seintje uit.",
+  "preset": "{n} min",
+  "remaining": "Resterende tijd",
+  "wrap": "Afronden",
+  "over": "Uitloop",
+  "paused": "Gepauzeerd",
+  "start": "Start",
+  "pause": "Pauze",
+  "resume": "Hervatten",
+  "reset": "Reset",
+  "fullscreen": "Volledig scherm",
+  "exit": "Volledig scherm verlaten",
+  "edit": "Reset de timer om de tijden aan te passen.",
+  "hint": "Vul 0 in om het seintje uit te zetten."
+}

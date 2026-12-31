@@ -1,0 +1,22 @@
+{
+  "minutes": "分钟",
+  "seconds": "秒",
+  "warning": "收尾提醒（剩余秒数）",
+  "minutesError": "请输入 0 到 180 之间的整数分钟数。",
+  "secondsError": "请输入 0 到 59 之间的整数秒数。",
+  "durationError": "请将时长设为 1 秒到 180 分钟。",
+  "warningError": "请输入小于演讲总时长的整数秒数。输入 0 可关闭提醒。",
+  "preset": "{n} 分钟",
+  "remaining": "剩余时间",
+  "wrap": "请收尾",
+  "over": "已超时",
+  "paused": "已暂停",
+  "start": "开始",
+  "pause": "暂停",
+  "resume": "继续",
+  "reset": "重置",
+  "fullscreen": "全屏",
+  "exit": "退出全屏",
+  "edit": "重置后即可修改计时设置。",
+  "hint": "将提醒秒数设为 0 即可关闭提醒。"
+}

@@ -1,0 +1,22 @@
+{
+  "minutes": "Minutes",
+  "seconds": "Secondes",
+  "warning": "Rappel pour conclure (secondes restantes)",
+  "minutesError": "Saisissez un nombre entier de minutes entre 0 et 180.",
+  "secondsError": "Saisissez un nombre entier de secondes entre 0 et 59.",
+  "durationError": "Choisissez une durée comprise entre 1 seconde et 180 minutes.",
+  "warningError": "Saisissez un nombre entier de secondes inférieur à la durée de l’intervention. Indiquez 0 pour désactiver le rappel.",
+  "preset": "{n} min",
+  "remaining": "Temps restant",
+  "wrap": "Concluez",
+  "over": "Temps dépassé",
+  "paused": "En pause",
+  "start": "Démarrer",
+  "pause": "Pause",
+  "resume": "Reprendre",
+  "reset": "Réinitialiser",
+  "fullscreen": "Plein écran",
+  "exit": "Quitter le plein écran",
+  "edit": "Réinitialisez le minuteur pour modifier les durées.",
+  "hint": "Réglez le rappel sur 0 pour le désactiver."
+}

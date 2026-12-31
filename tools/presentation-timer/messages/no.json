@@ -1,0 +1,22 @@
+{
+  "minutes": "Minutter",
+  "seconds": "Sekunder",
+  "warning": "Varsel om å runde av (sekunder før slutt)",
+  "minutesError": "Oppgi et helt antall minutter fra 0 til 180.",
+  "secondsError": "Oppgi et helt antall sekunder fra 0 til 59.",
+  "durationError": "Velg en varighet fra 1 sekund til 180 minutter.",
+  "warningError": "Oppgi et helt antall sekunder som er kortere enn taletiden. Bruk 0 for å slå av varselet.",
+  "preset": "{n} min",
+  "remaining": "Tid igjen",
+  "wrap": "Rund av",
+  "over": "På overtid",
+  "paused": "Satt på pause",
+  "start": "Start",
+  "pause": "Pause",
+  "resume": "Fortsett",
+  "reset": "Tilbakestill",
+  "fullscreen": "Fullskjerm",
+  "exit": "Avslutt fullskjerm",
+  "edit": "Tilbakestill timeren for å endre tidene.",
+  "hint": "Sett varselet til 0 for å slå det av."
+}

@@ -5888,6 +5888,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "pregnancy-due-date-calculator",
   },
   {
+    category: "time",
+    name: "مؤقّت العروض التقديمية",
+    slug: "presentation-timer",
+  },
+  {
     category: "developer",
     name: "منسق كود Prettier",
     slug: "prettier-code-formatter",

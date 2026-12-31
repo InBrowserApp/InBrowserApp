@@ -108286,6 +108286,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "presentation-timer",
+    language: "ar",
+  },
+  {
+    slug: "presentation-timer",
+    language: "de",
+  },
+  {
+    slug: "presentation-timer",
+    language: "en",
+  },
+  {
+    slug: "presentation-timer",
+    language: "es",
+  },
+  {
+    slug: "presentation-timer",
+    language: "fr",
+  },
+  {
+    slug: "presentation-timer",
+    language: "he",
+  },
+  {
+    slug: "presentation-timer",
+    language: "hi",
+  },
+  {
+    slug: "presentation-timer",
+    language: "id",
+  },
+  {
+    slug: "presentation-timer",
+    language: "it",
+  },
+  {
+    slug: "presentation-timer",
+    language: "ja",
+  },
+  {
+    slug: "presentation-timer",
+    language: "ko",
+  },
+  {
+    slug: "presentation-timer",
+    language: "ms",
+  },
+  {
+    slug: "presentation-timer",
+    language: "nl",
+  },
+  {
+    slug: "presentation-timer",
+    language: "no",
+  },
+  {
+    slug: "presentation-timer",
+    language: "pl",
+  },
+  {
+    slug: "presentation-timer",
+    language: "pt",
+  },
+  {
+    slug: "presentation-timer",
+    language: "ru",
+  },
+  {
+    slug: "presentation-timer",
+    language: "sv",
+  },
+  {
+    slug: "presentation-timer",
+    language: "th",
+  },
+  {
+    slug: "presentation-timer",
+    language: "tr",
+  },
+  {
+    slug: "presentation-timer",
+    language: "vi",
+  },
+  {
+    slug: "presentation-timer",
+    language: "zh-CN",
+  },
+  {
+    slug: "presentation-timer",
+    language: "zh-TW",
+  },
+  {
     slug: "prettier-code-formatter",
     language: "ar",
   },

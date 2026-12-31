@@ -1,0 +1,22 @@
+{
+  "minutes": "Dakika",
+  "seconds": "Saniye",
+  "warning": "Toparlama uyarısı (kalan saniye)",
+  "minutesError": "Dakika için 0 ile 180 arasında bir tam sayı girin.",
+  "secondsError": "Saniye için 0 ile 59 arasında bir tam sayı girin.",
+  "durationError": "1 saniye ile 180 dakika arasında bir süre belirleyin.",
+  "warningError": "Konuşma süresinden kısa bir süreyi saniye cinsinden tam sayı olarak girin. Uyarıyı kapatmak için 0 girin.",
+  "preset": "{n} dk",
+  "remaining": "Kalan süre",
+  "wrap": "Toparlayın",
+  "over": "Süre aşıldı",
+  "paused": "Duraklatıldı",
+  "start": "Başlat",
+  "pause": "Duraklat",
+  "resume": "Devam et",
+  "reset": "Sıfırla",
+  "fullscreen": "Tam ekran",
+  "exit": "Tam ekrandan çık",
+  "edit": "Süreleri değiştirmek için zamanlayıcıyı sıfırlayın.",
+  "hint": "Uyarıyı kapatmak için 0 girin."
+}

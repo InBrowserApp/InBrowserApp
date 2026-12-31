@@ -1,0 +1,22 @@
+{
+  "minutes": "Minutes",
+  "seconds": "Seconds",
+  "warning": "Wrap-up warning (seconds left)",
+  "minutesError": "Enter whole minutes from 0 to 180.",
+  "secondsError": "Enter whole seconds from 0 to 59.",
+  "durationError": "Set a duration from 1 second to 180 minutes.",
+  "warningError": "Enter whole seconds below the talk length. Use 0 to turn the warning off.",
+  "preset": "{n} min",
+  "remaining": "Time left",
+  "wrap": "Wrap up",
+  "over": "Overtime",
+  "paused": "Paused",
+  "start": "Start",
+  "pause": "Pause",
+  "resume": "Resume",
+  "reset": "Reset",
+  "fullscreen": "Fullscreen",
+  "exit": "Exit fullscreen",
+  "edit": "Reset to edit the timing.",
+  "hint": "Set the warning to 0 to turn it off."
+}
