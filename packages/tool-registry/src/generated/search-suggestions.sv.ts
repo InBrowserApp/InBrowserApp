@@ -734,6 +734,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Beräkna kedjelängd för cykel",
+    slug: "bike-chain-length-calculator",
+  },
+  {
+    category: "science",
     name: "Cykelväxelräknare",
     slug: "bike-gear-calculator",
   },

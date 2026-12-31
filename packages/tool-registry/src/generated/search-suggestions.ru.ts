@@ -734,6 +734,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Калькулятор длины велосипедной цепи",
+    slug: "bike-chain-length-calculator",
+  },
+  {
+    category: "science",
     name: "Калькулятор передач велосипеда",
     slug: "bike-gear-calculator",
   },

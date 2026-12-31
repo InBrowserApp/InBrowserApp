@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore della lunghezza della catena della bici",
+  "description": "Stima quante maglie servono per la catena nuova in base alla lunghezza del fodero basso e ai denti di corona e pignone. Confronta il risultato con le maglie indicate sulla confezione."
+}

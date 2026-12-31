@@ -734,6 +734,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "מחשבון אורך שרשרת לאופניים",
+    slug: "bike-chain-length-calculator",
+  },
+  {
+    category: "science",
     name: "מחשבון הילוכי אופניים",
     slug: "bike-gear-calculator",
   },

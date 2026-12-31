@@ -734,6 +734,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Kettinglengte berekenen voor je fiets",
+    slug: "bike-chain-length-calculator",
+  },
+  {
+    category: "science",
     name: "Fietsversnelling calculator",
     slug: "bike-gear-calculator",
   },

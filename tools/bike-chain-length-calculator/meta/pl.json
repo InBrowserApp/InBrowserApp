@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator długości łańcucha rowerowego",
+  "description": "Oszacuj liczbę ogniw nowego łańcucha na podstawie długości dolnej rurki tylnego trójkąta i liczby zębów. Porównaj wynik z informacją na opakowaniu."
+}

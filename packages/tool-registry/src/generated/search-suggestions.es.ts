@@ -734,6 +734,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Calculadora de longitud de cadena de bicicleta",
+    slug: "bike-chain-length-calculator",
+  },
+  {
+    category: "science",
     name: "Calculadora de desarrollos de bicicleta",
     slug: "bike-gear-calculator",
   },

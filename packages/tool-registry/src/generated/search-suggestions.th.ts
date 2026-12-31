@@ -734,6 +734,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "เครื่องคำนวณความยาวโซ่จักรยาน",
+    slug: "bike-chain-length-calculator",
+  },
+  {
+    category: "science",
     name: "เครื่องคำนวณเกียร์จักรยาน",
     slug: "bike-gear-calculator",
   },

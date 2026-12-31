@@ -734,6 +734,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Kalkulator Panjang Rantai Sepeda",
+    slug: "bike-chain-length-calculator",
+  },
+  {
+    category: "science",
     name: "Kalkulator Gigi Sepeda",
     slug: "bike-gear-calculator",
   },

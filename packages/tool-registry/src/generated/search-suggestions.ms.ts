@@ -734,6 +734,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Kalkulator Panjang Rantai Basikal",
+    slug: "bike-chain-length-calculator",
+  },
+  {
+    category: "science",
     name: "Kalkulator Gear Basikal",
     slug: "bike-gear-calculator",
   },

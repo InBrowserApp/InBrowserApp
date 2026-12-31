@@ -13434,6 +13434,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "bike-chain-length-calculator",
+    language: "ar",
+  },
+  {
+    slug: "bike-chain-length-calculator",
+    language: "de",
+  },
+  {
+    slug: "bike-chain-length-calculator",
+    language: "en",
+  },
+  {
+    slug: "bike-chain-length-calculator",
+    language: "es",
+  },
+  {
+    slug: "bike-chain-length-calculator",
+    language: "fr",
+  },
+  {
+    slug: "bike-chain-length-calculator",
+    language: "he",
+  },
+  {
+    slug: "bike-chain-length-calculator",
+    language: "hi",
+  },
+  {
+    slug: "bike-chain-length-calculator",
+    language: "id",
+  },
+  {
+    slug: "bike-chain-length-calculator",
+    language: "it",
+  },
+  {
+    slug: "bike-chain-length-calculator",
+    language: "ja",
+  },
+  {
+    slug: "bike-chain-length-calculator",
+    language: "ko",
+  },
+  {
+    slug: "bike-chain-length-calculator",
+    language: "ms",
+  },
+  {
+    slug: "bike-chain-length-calculator",
+    language: "nl",
+  },
+  {
+    slug: "bike-chain-length-calculator",
+    language: "no",
+  },
+  {
+    slug: "bike-chain-length-calculator",
+    language: "pl",
+  },
+  {
+    slug: "bike-chain-length-calculator",
+    language: "pt",
+  },
+  {
+    slug: "bike-chain-length-calculator",
+    language: "ru",
+  },
+  {
+    slug: "bike-chain-length-calculator",
+    language: "sv",
+  },
+  {
+    slug: "bike-chain-length-calculator",
+    language: "th",
+  },
+  {
+    slug: "bike-chain-length-calculator",
+    language: "tr",
+  },
+  {
+    slug: "bike-chain-length-calculator",
+    language: "vi",
+  },
+  {
+    slug: "bike-chain-length-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "bike-chain-length-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "bike-gear-calculator",
     language: "ar",
   },

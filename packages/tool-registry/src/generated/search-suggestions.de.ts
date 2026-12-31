@@ -734,6 +734,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Kettenlängenrechner fürs Fahrrad",
+    slug: "bike-chain-length-calculator",
+  },
+  {
+    category: "science",
     name: "Fahrrad-Übersetzungsrechner",
     slug: "bike-gear-calculator",
   },

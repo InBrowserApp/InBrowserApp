@@ -734,6 +734,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "自転車のチェーン長計算機",
+    slug: "bike-chain-length-calculator",
+  },
+  {
+    category: "science",
     name: "自転車ギア計算機",
     slug: "bike-gear-calculator",
   },

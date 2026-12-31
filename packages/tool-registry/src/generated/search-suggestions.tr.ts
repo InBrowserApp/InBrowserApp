@@ -734,6 +734,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Bisiklet Zinciri Uzunluğu Hesaplama",
+    slug: "bike-chain-length-calculator",
+  },
+  {
+    category: "science",
     name: "Bisiklet Vites Hesaplayıcı",
     slug: "bike-gear-calculator",
   },
