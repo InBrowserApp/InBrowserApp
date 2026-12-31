@@ -1,0 +1,4 @@
+{
+  "name": "Bảng thử thách tiết kiệm 52 tuần để in",
+  "description": "Tạo bảng tiết kiệm 52 tuần với ngày gửi, số tiền mỗi tuần và tổng tích lũy. Chọn mức tăng hoặc giảm, đảo thứ tự gửi rồi in hoặc lưu dưới dạng PDF."
+}

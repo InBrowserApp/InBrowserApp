@@ -68,6 +68,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "401k-match-calculator",
   },
   {
+    category: "finance",
+    name: "52 हफ़्तों की बचत चुनौती का प्रिंट करने योग्य चार्ट",
+    slug: "52-week-money-challenge",
+  },
+  {
     category: "science",
     name: "555 टाइमर कैलकुलेटर",
     slug: "555-timer-calculator",

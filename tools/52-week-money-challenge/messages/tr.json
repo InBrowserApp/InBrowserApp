@@ -1,0 +1,20 @@
+{
+  "step": "Haftalık fark",
+  "order": "Tutar sıralaması",
+  "up": "Küçükten büyüğe",
+  "down": "Büyükten küçüğe",
+  "start": "İlk para yatırma tarihi (isteğe bağlı)",
+  "paper": "Kâğıt boyutu",
+  "letter": "ABD Mektup",
+  "print": "Yazdır veya PDF olarak kaydet",
+  "hint": "Tek bir para birimi kullanın. Her hafta o haftanın tutarını ayırdıktan sonra kâğıttaki kutuyu işaretleyin.",
+  "error": "0,01 ile 100000 arasında, en fazla iki ondalık basamaklı bir tutar girin. Binlik ayırıcı kullanmayın.",
+  "dateError": "Yılı 1000 ile 9998 arasında olan eksiksiz bir tarih girin.",
+  "title": "52 haftalık para biriktirme planı",
+  "goal": "52 hafta sonunda toplam",
+  "week": "Hafta",
+  "date": "Tarih",
+  "amount": "Tutar",
+  "total": "Birikim",
+  "done": "Tamam"
+}

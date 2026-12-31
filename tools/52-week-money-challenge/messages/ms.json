@@ -1,0 +1,20 @@
+{
+  "step": "Beza amaun mingguan",
+  "order": "Urutan simpanan",
+  "up": "Paling kecil dahulu",
+  "down": "Paling besar dahulu",
+  "start": "Tarikh simpanan pertama (pilihan)",
+  "paper": "Saiz kertas",
+  "letter": "US Letter",
+  "print": "Cetak atau simpan PDF",
+  "hint": "Gunakan satu mata wang. Tandakan kotak pada helaian bercetak selepas menyimpan amaun minggu itu.",
+  "error": "Masukkan beza amaun dari 0.01 hingga 100000 dengan maksimum dua tempat perpuluhan tanpa pemisah ribu.",
+  "dateError": "Masukkan tarikh lengkap dengan tahun dari 1000 hingga 9998.",
+  "title": "Cabaran menabung 52 minggu",
+  "goal": "Jumlah selepas 52 minggu",
+  "week": "Minggu",
+  "date": "Tarikh",
+  "amount": "Simpanan",
+  "total": "Terkumpul",
+  "done": "Selesai"
+}

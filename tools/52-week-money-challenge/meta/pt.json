@@ -1,0 +1,4 @@
+{
+  "name": "Desafio das 52 semanas para imprimir",
+  "description": "Monte uma tabela de economia de 52 semanas com depósitos semanais, datas e totais acumulados. Escolha o valor, inverta a ordem e imprima ou salve em PDF."
+}

@@ -1198,6 +1198,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "52-week-money-challenge",
+    language: "ar",
+  },
+  {
+    slug: "52-week-money-challenge",
+    language: "de",
+  },
+  {
+    slug: "52-week-money-challenge",
+    language: "en",
+  },
+  {
+    slug: "52-week-money-challenge",
+    language: "es",
+  },
+  {
+    slug: "52-week-money-challenge",
+    language: "fr",
+  },
+  {
+    slug: "52-week-money-challenge",
+    language: "he",
+  },
+  {
+    slug: "52-week-money-challenge",
+    language: "hi",
+  },
+  {
+    slug: "52-week-money-challenge",
+    language: "id",
+  },
+  {
+    slug: "52-week-money-challenge",
+    language: "it",
+  },
+  {
+    slug: "52-week-money-challenge",
+    language: "ja",
+  },
+  {
+    slug: "52-week-money-challenge",
+    language: "ko",
+  },
+  {
+    slug: "52-week-money-challenge",
+    language: "ms",
+  },
+  {
+    slug: "52-week-money-challenge",
+    language: "nl",
+  },
+  {
+    slug: "52-week-money-challenge",
+    language: "no",
+  },
+  {
+    slug: "52-week-money-challenge",
+    language: "pl",
+  },
+  {
+    slug: "52-week-money-challenge",
+    language: "pt",
+  },
+  {
+    slug: "52-week-money-challenge",
+    language: "ru",
+  },
+  {
+    slug: "52-week-money-challenge",
+    language: "sv",
+  },
+  {
+    slug: "52-week-money-challenge",
+    language: "th",
+  },
+  {
+    slug: "52-week-money-challenge",
+    language: "tr",
+  },
+  {
+    slug: "52-week-money-challenge",
+    language: "vi",
+  },
+  {
+    slug: "52-week-money-challenge",
+    language: "zh-CN",
+  },
+  {
+    slug: "52-week-money-challenge",
+    language: "zh-TW",
+  },
+  {
     slug: "555-timer-calculator",
     language: "ar",
   },

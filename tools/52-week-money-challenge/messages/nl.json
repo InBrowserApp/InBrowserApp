@@ -1,0 +1,20 @@
+{
+  "step": "Verschil per week",
+  "order": "Volgorde van de inleg",
+  "up": "Laagste bedrag eerst",
+  "down": "Hoogste bedrag eerst",
+  "start": "Datum eerste inleg (optioneel)",
+  "paper": "Papierformaat",
+  "letter": "US Letter",
+  "print": "Afdrukken of opslaan als pdf",
+  "hint": "Gebruik één valuta. Vink elke week op papier af zodra je het bedrag opzij hebt gezet.",
+  "error": "Vul een bedrag van 0,01 tot en met 100000 in met maximaal twee decimalen en zonder scheidingstekens voor duizendtallen.",
+  "dateError": "Vul een volledige datum in met een jaartal van 1000 tot en met 9998.",
+  "title": "Spaarchallenge van 52 weken",
+  "goal": "Totaal na 52 weken",
+  "week": "Week",
+  "date": "Datum",
+  "amount": "Inleg",
+  "total": "Gespaard",
+  "done": "Klaar"
+}

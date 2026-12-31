@@ -1,0 +1,20 @@
+{
+  "step": "Weekly step",
+  "order": "Deposit order",
+  "up": "Smallest first",
+  "down": "Largest first",
+  "start": "First deposit date (optional)",
+  "paper": "Paper size",
+  "letter": "US Letter",
+  "print": "Print or save PDF",
+  "hint": "Use one currency. Tick each box on paper after saving that week’s amount.",
+  "error": "Enter a step from 0.01 to 100000 with up to two decimal places and no thousands separators.",
+  "dateError": "Enter a complete date with a year from 1000 to 9998.",
+  "title": "52-week savings challenge",
+  "goal": "Total after 52 weeks",
+  "week": "Week",
+  "date": "Date",
+  "amount": "Deposit",
+  "total": "Saved so far",
+  "done": "Done"
+}

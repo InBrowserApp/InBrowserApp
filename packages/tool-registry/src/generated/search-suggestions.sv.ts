@@ -68,6 +68,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "401k-match-calculator",
   },
   {
+    category: "finance",
+    name: "Sparutmaning i 52 veckor att skriva ut",
+    slug: "52-week-money-challenge",
+  },
+  {
     category: "science",
     name: "555-timerkalkylator",
     slug: "555-timer-calculator",

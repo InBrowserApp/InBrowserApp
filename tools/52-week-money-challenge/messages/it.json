@@ -1,0 +1,20 @@
+{
+  "step": "Variazione settimanale",
+  "order": "Ordine dei versamenti",
+  "up": "Dal più basso al più alto",
+  "down": "Dal più alto al più basso",
+  "start": "Data del primo versamento (facoltativa)",
+  "paper": "Formato carta",
+  "letter": "Lettera USA",
+  "print": "Stampa o salva in PDF",
+  "hint": "Usa una sola valuta. Spunta la casella sul foglio dopo aver messo da parte l’importo della settimana.",
+  "error": "Inserisci un importo tra 0,01 e 100000 con al massimo due decimali e senza separatori delle migliaia.",
+  "dateError": "Inserisci una data completa con un anno compreso tra 1000 e 9998.",
+  "title": "Sfida di risparmio delle 52 settimane",
+  "goal": "Totale dopo 52 settimane",
+  "week": "Settimana",
+  "date": "Data",
+  "amount": "Versamento",
+  "total": "Totale",
+  "done": "Fatto"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Reto de ahorro de 52 semanas para imprimir",
+  "description": "Crea una tabla de ahorro de 52 semanas con importes semanales, fechas y ahorro acumulado. Elige el importe, invierte el orden e imprime la tabla o guárdala en PDF."
+}

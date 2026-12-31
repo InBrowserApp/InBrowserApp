@@ -68,6 +68,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "401k-match-calculator",
   },
   {
+    category: "finance",
+    name: "Reto de ahorro de 52 semanas para imprimir",
+    slug: "52-week-money-challenge",
+  },
+  {
     category: "science",
     name: "Calculadora del temporizador 555",
     slug: "555-timer-calculator",

@@ -68,6 +68,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "401k-match-calculator",
   },
   {
+    category: "finance",
+    name: "جدول تحدي الادخار لمدة ٥٢ أسبوعًا للطباعة",
+    slug: "52-week-money-challenge",
+  },
+  {
     category: "science",
     name: "حاسبة المؤقت 555",
     slug: "555-timer-calculator",

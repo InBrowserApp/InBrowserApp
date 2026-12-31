@@ -68,6 +68,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "401k-match-calculator",
   },
   {
+    category: "finance",
+    name: "Tabel Tantangan Menabung 52 Minggu Siap Cetak",
+    slug: "52-week-money-challenge",
+  },
+  {
     category: "science",
     name: "Kalkulator Timer 555",
     slug: "555-timer-calculator",
