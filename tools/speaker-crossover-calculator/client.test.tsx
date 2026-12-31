@@ -62,3 +62,19 @@ test("switches the diagram and values, disables invalid copies and restores defa
   fireEvent.click(button(m.reset))
   expect(screen.getByText("7.503 µF")).toBeTruthy()
 })
+
+test("handles space-grouped crossover values without stripping invalid separators", () => {
+  for (const lang of ["no", "pl", "ru", "sv", "es", "fr"]) {
+    for (const frequency of ["2 500", "2\u00a0500", "2\u202f500"])
+      expect(calculate({ ...example, frequency }, "bw", lang).result).toEqual(
+        calculate(example, "bw", lang).result
+      )
+    expect(
+      calculate({ ...example, frequency: "40 000" }, "first", lang).result
+    ).toBeDefined()
+    expect(
+      calculate({ ...example, frequency: "2 50" }, "first", lang).errors
+        .frequency
+    ).toBe("badFrequency")
+  }
+})

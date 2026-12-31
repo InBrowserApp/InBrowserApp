@@ -80,12 +80,13 @@ export default function SpeakerCrossoverCalculator({
   const [filter, setFilter] = useState<Filter>("bw")
   const { result, errors } = calculate(input, filter, lang)
   const second = filter !== "first"
-  const branches = [
-    { title: m.low, parts: ["seriesL", "shuntC"] },
-    { title: m.high, parts: ["seriesC", "shuntL"] },
-  ] as const
+  type Part = keyof NonNullable<typeof result>
+  const branches: { title: string; parts: Part[] }[] = [
+    { title: m.low, parts: second ? ["seriesL", "shuntC"] : ["seriesL"] },
+    { title: m.high, parts: second ? ["seriesC", "shuntL"] : ["seriesC"] },
+  ]
   const fmt = new Intl.NumberFormat(lang, { maximumSignificantDigits: 4 })
-  function value(key: keyof NonNullable<typeof result>) {
+  function value(key: Part) {
     const n = result?.[key]
     return n === undefined
       ? "—"
@@ -96,12 +97,18 @@ export default function SpeakerCrossoverCalculator({
     ? [
         m[filter],
         ...fields.map(
-          (k) => m[k] + " · \u2066" + input[k].trim() + " " + unit(k) + "\u2069"
+          (k) =>
+            m[k] +
+            " · \u2066" +
+            input[k].replace(/\p{Bidi_Control}/gu, "").trim() +
+            " " +
+            unit(k) +
+            "\u2069"
         ),
         ...branches.flatMap(({ title, parts }) => [
           title,
           ...parts
-            .filter((k) => result[k] !== undefined)
+
             .map((k) => m[k] + " · \u2066" + value(k) + "\u2069"),
         ]),
         m.note,
@@ -188,7 +195,7 @@ export default function SpeakerCrossoverCalculator({
             <h2 className="font-medium">{title}</h2>
             <Circuit low={i === 0} second={second} />
             <dl className="grid gap-3">
-              {parts.slice(0, second ? 2 : 1).map((k) => (
+              {parts.map((k) => (
                 <div
                   key={k}
                   className="flex flex-wrap items-center justify-between gap-2 border-t pt-3"

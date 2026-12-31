@@ -5,12 +5,15 @@ export type Filter = (typeof filters)[number]
 export type Field = keyof typeof example
 export function calculate(input: typeof example, filter: Filter, lang: string) {
   const errors: Partial<Record<Field, "badFrequency" | "badLoad">> = {}
+  const group = new Intl.NumberFormat(lang)
+    .formatToParts(40000)
+    .find((part) => part.type === "group")!.value
   function read(key: Field) {
     const raw = input[key]
       .trim()
       .replace(/[０-９．，]/g, (c) => c.normalize("NFKC"))
     if (!raw) return
-    const parsed = parseNumber(raw, lang)
+    const parsed = parseNumber(raw.replace(/[ \u00a0\u202f]/g, group), lang)
     const hz = key === "frequency"
     if (
       parsed.kind !== "valid" ||
