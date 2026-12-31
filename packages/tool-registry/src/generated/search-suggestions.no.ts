@@ -4453,6 +4453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lossless-audio-converter",
   },
   {
+    category: "document",
+    name: "Lag en savnetplakat for kjæledyr",
+    slug: "lost-pet-flyer-maker",
+  },
+  {
     category: "developer",
     name: "Viser for bølgeformer i LTspice RAW-format",
     slug: "ltspice-raw-viewer",

@@ -3,6 +3,7 @@ import {
   ContactRound,
   IndentIncrease,
   MessageSquareX,
+  PawPrint,
   Printer,
   Ticket,
 } from "@workspace/ui/icons"
@@ -12,6 +13,7 @@ export const documentIcons = {
   "contact-round": ContactRound,
   "indent-increase": IndentIncrease,
   "message-square-x": MessageSquareX,
+  "paw-print": PawPrint,
   printer: Printer,
   ticket: Ticket,
 }

@@ -897,6 +897,7 @@
     "@tool/long-division-calculator": "workspace:*",
     "@tool/lorem-ipsum-generator": "workspace:*",
     "@tool/lossless-audio-converter": "workspace:*",
+    "@tool/lost-pet-flyer-maker": "workspace:*",
     "@tool/ltspice-raw-viewer": "workspace:*",
     "@tool/lut-preview": "workspace:*",
     "@tool/m3u-path-converter": "workspace:*",

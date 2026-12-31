@@ -4453,6 +4453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lossless-audio-converter",
   },
   {
+    category: "document",
+    name: "खोए हुए पालतू जानवर का पोस्टर बनाएँ",
+    slug: "lost-pet-flyer-maker",
+  },
+  {
     category: "developer",
     name: "LTspice RAW वेवफ़ॉर्म व्यूअर",
     slug: "ltspice-raw-viewer",

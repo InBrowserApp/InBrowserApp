@@ -1,0 +1,24 @@
+.pet-flyer-print {
+  display: none;
+}
+@media print {
+  @page pet-flyer {
+    size: portrait;
+    margin: 12mm;
+  }
+  body:has(> .pet-flyer-print[data-ready="true"]) {
+    display: block !important;
+    margin: 0 !important;
+    background: white !important;
+  }
+  body:has(> .pet-flyer-print[data-ready="true"]) > :not(.pet-flyer-print) {
+    display: none !important;
+  }
+  .pet-flyer-print[data-ready="true"] {
+    page: pet-flyer;
+    display: block;
+    margin: 0 auto;
+    width: min(180mm, 100%);
+    height: auto;
+  }
+}

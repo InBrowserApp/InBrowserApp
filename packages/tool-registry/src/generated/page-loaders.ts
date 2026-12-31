@@ -1175,6 +1175,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "lorem-ipsum-generator": () => import("@tool/lorem-ipsum-generator/page"),
   "lossless-audio-converter": () =>
     import("@tool/lossless-audio-converter/page"),
+  "lost-pet-flyer-maker": () => import("@tool/lost-pet-flyer-maker/page"),
   "ltspice-raw-viewer": () => import("@tool/ltspice-raw-viewer/page"),
   "lut-preview": () => import("@tool/lut-preview/page"),
   "m3u-path-converter": () => import("@tool/m3u-path-converter/page"),

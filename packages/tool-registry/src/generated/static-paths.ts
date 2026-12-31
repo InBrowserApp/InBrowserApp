@@ -81882,6 +81882,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "lost-pet-flyer-maker",
+    language: "ar",
+  },
+  {
+    slug: "lost-pet-flyer-maker",
+    language: "de",
+  },
+  {
+    slug: "lost-pet-flyer-maker",
+    language: "en",
+  },
+  {
+    slug: "lost-pet-flyer-maker",
+    language: "es",
+  },
+  {
+    slug: "lost-pet-flyer-maker",
+    language: "fr",
+  },
+  {
+    slug: "lost-pet-flyer-maker",
+    language: "he",
+  },
+  {
+    slug: "lost-pet-flyer-maker",
+    language: "hi",
+  },
+  {
+    slug: "lost-pet-flyer-maker",
+    language: "id",
+  },
+  {
+    slug: "lost-pet-flyer-maker",
+    language: "it",
+  },
+  {
+    slug: "lost-pet-flyer-maker",
+    language: "ja",
+  },
+  {
+    slug: "lost-pet-flyer-maker",
+    language: "ko",
+  },
+  {
+    slug: "lost-pet-flyer-maker",
+    language: "ms",
+  },
+  {
+    slug: "lost-pet-flyer-maker",
+    language: "nl",
+  },
+  {
+    slug: "lost-pet-flyer-maker",
+    language: "no",
+  },
+  {
+    slug: "lost-pet-flyer-maker",
+    language: "pl",
+  },
+  {
+    slug: "lost-pet-flyer-maker",
+    language: "pt",
+  },
+  {
+    slug: "lost-pet-flyer-maker",
+    language: "ru",
+  },
+  {
+    slug: "lost-pet-flyer-maker",
+    language: "sv",
+  },
+  {
+    slug: "lost-pet-flyer-maker",
+    language: "th",
+  },
+  {
+    slug: "lost-pet-flyer-maker",
+    language: "tr",
+  },
+  {
+    slug: "lost-pet-flyer-maker",
+    language: "vi",
+  },
+  {
+    slug: "lost-pet-flyer-maker",
+    language: "zh-CN",
+  },
+  {
+    slug: "lost-pet-flyer-maker",
+    language: "zh-TW",
+  },
+  {
     slug: "ltspice-raw-viewer",
     language: "ar",
   },

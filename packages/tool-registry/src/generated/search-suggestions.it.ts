@@ -4453,6 +4453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lossless-audio-converter",
   },
   {
+    category: "document",
+    name: "Crea volantini per animali smarriti",
+    slug: "lost-pet-flyer-maker",
+  },
+  {
     category: "developer",
     name: "Visualizzatore di forme d’onda LTspice RAW",
     slug: "ltspice-raw-viewer",

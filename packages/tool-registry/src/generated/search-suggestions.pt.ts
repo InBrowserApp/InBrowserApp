@@ -4453,6 +4453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lossless-audio-converter",
   },
   {
+    category: "document",
+    name: "Criador de cartaz de animal perdido",
+    slug: "lost-pet-flyer-maker",
+  },
+  {
     category: "developer",
     name: "Visualizador de formas de onda LTspice RAW",
     slug: "ltspice-raw-viewer",
