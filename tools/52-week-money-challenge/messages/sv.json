@@ -1,0 +1,20 @@
+{
+  "step": "Ändring per vecka",
+  "order": "Ordning på insättningarna",
+  "up": "Minsta beloppet först",
+  "down": "Största beloppet först",
+  "start": "Första insättningsdatum (valfritt)",
+  "paper": "Pappersformat",
+  "letter": "US Letter",
+  "print": "Skriv ut eller spara som PDF",
+  "hint": "Använd en och samma valuta. Kryssa i rutan på papperet när du har lagt undan veckans belopp.",
+  "error": "Ange ett belopp från 0,01 till 100000 med högst två decimaler och utan tusentalsavgränsare.",
+  "dateError": "Ange ett fullständigt datum med årtal från 1000 till 9998.",
+  "title": "Sparutmaning i 52 veckor",
+  "goal": "Totalt efter 52 veckor",
+  "week": "Vecka",
+  "date": "Datum",
+  "amount": "Insättning",
+  "total": "Sparat",
+  "done": "Klart"
+}

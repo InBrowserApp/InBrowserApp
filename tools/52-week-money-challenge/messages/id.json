@@ -1,0 +1,20 @@
+{
+  "step": "Selisih tiap minggu",
+  "order": "Urutan setoran",
+  "up": "Terkecil dahulu",
+  "down": "Terbesar dahulu",
+  "start": "Tanggal setoran pertama (opsional)",
+  "paper": "Ukuran kertas",
+  "letter": "US Letter",
+  "print": "Cetak atau simpan PDF",
+  "hint": "Gunakan satu mata uang. Centang kotak di lembar cetak setelah menyisihkan uang untuk minggu tersebut.",
+  "error": "Masukkan selisih dari 0,01 hingga 100000 dengan maksimal dua angka di belakang koma tanpa pemisah ribuan.",
+  "dateError": "Masukkan tanggal lengkap dengan tahun antara 1000 dan 9998.",
+  "title": "Tantangan menabung 52 minggu",
+  "goal": "Total setelah 52 minggu",
+  "week": "Minggu",
+  "date": "Tanggal",
+  "amount": "Setoran",
+  "total": "Total",
+  "done": "Selesai"
+}

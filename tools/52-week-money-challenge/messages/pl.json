@@ -1,0 +1,20 @@
+{
+  "step": "Zmiana kwoty co tydzień",
+  "order": "Kolejność wpłat",
+  "up": "Od najmniejszej",
+  "down": "Od największej",
+  "start": "Data pierwszej wpłaty (opcjonalnie)",
+  "paper": "Format papieru",
+  "letter": "US Letter",
+  "print": "Drukuj lub zapisz jako PDF",
+  "hint": "Używaj jednej waluty. Po odłożeniu kwoty na dany tydzień zaznacz pole na wydruku.",
+  "error": "Podaj kwotę od 0,01 do 100000 z maksymalnie dwoma miejscami po przecinku, bez separatorów tysięcy.",
+  "dateError": "Podaj pełną datę z rokiem od 1000 do 9998.",
+  "title": "Wyzwanie oszczędnościowe na 52 tygodnie",
+  "goal": "Suma po 52 tygodniach",
+  "week": "Tydzień",
+  "date": "Data",
+  "amount": "Wpłata",
+  "total": "Suma",
+  "done": "Gotowe"
+}

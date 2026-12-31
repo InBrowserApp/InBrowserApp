@@ -1,0 +1,20 @@
+{
+  "step": "Mức tăng hoặc giảm mỗi tuần",
+  "order": "Thứ tự gửi tiền",
+  "up": "Ít nhất trước",
+  "down": "Nhiều nhất trước",
+  "start": "Ngày gửi đầu tiên (không bắt buộc)",
+  "paper": "Khổ giấy",
+  "letter": "US Letter",
+  "print": "In hoặc lưu PDF",
+  "hint": "Dùng cùng một loại tiền tệ. Sau khi tiết kiệm đủ số tiền mỗi tuần, hãy đánh dấu vào ô trên bản in.",
+  "error": "Nhập mức tăng hoặc giảm từ 0,01 đến 100000 với tối đa hai chữ số sau dấu phẩy và không dùng dấu phân cách hàng nghìn.",
+  "dateError": "Nhập đủ ngày, tháng và năm trong khoảng từ năm 1000 đến năm 9998.",
+  "title": "Thử thách tiết kiệm 52 tuần",
+  "goal": "Tổng sau 52 tuần",
+  "week": "Tuần",
+  "date": "Ngày",
+  "amount": "Tiền gửi",
+  "total": "Tích lũy",
+  "done": "Đã gửi"
+}

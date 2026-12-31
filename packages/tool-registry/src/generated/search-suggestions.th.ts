@@ -68,6 +68,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "401k-match-calculator",
   },
   {
+    category: "finance",
+    name: "ตารางออมเงิน 52 สัปดาห์สำหรับพิมพ์",
+    slug: "52-week-money-challenge",
+  },
+  {
     category: "science",
     name: "เครื่องคำนวณไทเมอร์ 555",
     slug: "555-timer-calculator",

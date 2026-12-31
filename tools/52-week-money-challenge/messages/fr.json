@@ -1,0 +1,20 @@
+{
+  "step": "Écart hebdomadaire",
+  "order": "Ordre des versements",
+  "up": "Du plus petit au plus grand",
+  "down": "Du plus grand au plus petit",
+  "start": "Date du premier versement (facultatif)",
+  "paper": "Format du papier",
+  "letter": "Lettre US",
+  "print": "Imprimer ou enregistrer en PDF",
+  "hint": "Utilisez une seule devise. Cochez la case sur papier après avoir mis de côté le montant de la semaine.",
+  "error": "Saisissez un montant entre 0,01 et 100000 avec deux décimales au maximum et sans séparateur de milliers.",
+  "dateError": "Saisissez une date complète avec une année comprise entre 1000 et 9998.",
+  "title": "Défi d’épargne sur 52 semaines",
+  "goal": "Total au bout de 52 semaines",
+  "week": "Semaine",
+  "date": "Date",
+  "amount": "Versement",
+  "total": "Cumul",
+  "done": "Fait"
+}

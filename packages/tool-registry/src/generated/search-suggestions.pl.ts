@@ -68,6 +68,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "401k-match-calculator",
   },
   {
+    category: "finance",
+    name: "Wyzwanie oszczędnościowe na 52 tygodnie do druku",
+    slug: "52-week-money-challenge",
+  },
+  {
     category: "science",
     name: "Kalkulator układu 555",
     slug: "555-timer-calculator",

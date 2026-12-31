@@ -1,0 +1,20 @@
+{
+  "step": "Endring per uke",
+  "order": "Rekkefølge på innskuddene",
+  "up": "Minste beløp først",
+  "down": "Største beløp først",
+  "start": "Dato for første innskudd (valgfritt)",
+  "paper": "Papirstørrelse",
+  "letter": "US Letter",
+  "print": "Skriv ut eller lagre som PDF",
+  "hint": "Bruk én valuta. Kryss av på arket hver uke når du har satt av ukens beløp.",
+  "error": "Oppgi et beløp fra 0,01 til 100000 med opptil to desimaler og uten tusenskilletegn.",
+  "dateError": "Oppgi en fullstendig dato med årstall fra 1000 til 9998.",
+  "title": "Spareutfordring på 52 uker",
+  "goal": "Totalt etter 52 uker",
+  "week": "Uke",
+  "date": "Dato",
+  "amount": "Innskudd",
+  "total": "Spart",
+  "done": "Utført"
+}

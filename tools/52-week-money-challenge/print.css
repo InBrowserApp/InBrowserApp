@@ -1,0 +1,125 @@
+.challenge-print {
+  display: none;
+}
+.challenge-sheet {
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+.challenge-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.4em 1em;
+  margin-block-end: 1em;
+}
+.challenge-heading h2,
+.challenge-heading strong {
+  font-size: 1.25em;
+  font-weight: 600;
+}
+.challenge-heading strong {
+  margin-inline-start: 0.4em;
+}
+.challenge-halves {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 350px), 1fr));
+  gap: 1em;
+  font-size: clamp(12px, 1.5vw, 14px);
+}
+.challenge-sheet table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+  line-height: 1.25;
+}
+.challenge-sheet :is(th, td) {
+  border: 1px solid var(--border);
+  padding: 0.5em 0.2em;
+}
+.challenge-sheet thead th {
+  font-weight: 600;
+  background: var(--muted);
+}
+.challenge-sheet tbody th {
+  font-weight: 400;
+}
+.challenge-sheet tbody td {
+  white-space: nowrap;
+}
+.challenge-sheet tbody td:has(bdi) {
+  text-align: end;
+  padding-inline-end: 0.5em;
+}
+.challenge-sheet tr:nth-child(13n) {
+  background: var(--muted);
+  font-weight: 600;
+}
+.challenge-box {
+  display: block;
+  width: 1.05em;
+  height: 1.05em;
+  border: 1px solid currentColor;
+  border-radius: 2px;
+  margin: auto;
+}
+@media screen {
+  .challenge-sheet thead {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    box-shadow: 0 1px var(--border);
+  }
+}
+@media print {
+  @page challenge-a4 {
+    size: A4 portrait;
+    margin: 12mm;
+  }
+  @page challenge-letter {
+    size: letter portrait;
+    margin: 12mm;
+  }
+  body:has(> .challenge-print) {
+    display: block !important;
+    margin: 0 !important;
+    background: white !important;
+  }
+  body:has(> .challenge-print) > :not(.challenge-print) {
+    display: none !important;
+  }
+  .challenge-print {
+    display: block;
+    page: challenge-a4;
+    background: white;
+    color: #111;
+    --border: #777;
+    --muted: white;
+    padding: 1mm;
+    font-size: 11pt;
+    line-height: 1.25;
+  }
+  .challenge-print[data-size="Letter"] {
+    page: challenge-letter;
+  }
+  .challenge-halves {
+    grid-template-columns: 1fr 1fr;
+    gap: 4mm;
+    font-size: 9pt;
+  }
+  .challenge-sheet :is(th, td) {
+    height: 8mm;
+    padding: 0.45mm;
+  }
+  .challenge-sheet thead th {
+    font-size: 8pt;
+  }
+  .challenge-box {
+    width: 4mm;
+    height: 4mm;
+  }
+  .challenge-sheet tr:nth-child(13n) td {
+    border-block-end: 1.5px solid;
+  }
+}

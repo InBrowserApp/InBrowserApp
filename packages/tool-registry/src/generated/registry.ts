@@ -1759,6 +1759,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "52-week-money-challenge",
+    category: "finance",
+    secondaryCategories: ["document", "pdf"],
+    icon: "piggy-bank",
+    tags: [
+      "52 week money challenge",
+      "52 week savings challenge",
+      "printable savings tracker",
+      "reverse savings challenge",
+      "weekly savings chart",
+      "1378 savings plan",
+      "savings challenge PDF",
+    ],
+    locales: {
+      ar: {
+        name: "جدول تحدي الادخار لمدة ٥٢ أسبوعًا للطباعة",
+        description:
+          "أنشئ جدول ادخار لمدة ٥٢ أسبوعًا يعرض مبالغ الإيداع الأسبوعية وتواريخها والمجموع التراكمي. حدّد المبلغ واعكس الترتيب إن شئت، ثم اطبع الجدول أو احفظه بصيغة PDF.",
+      },
+      de: {
+        name: "52-Wochen-Spar-Challenge zum Ausdrucken",
+        description:
+          "Erstelle einen Sparplan für 52 Wochen mit Sparbeträgen, Terminen und Zwischensummen. Wähle Betrag und Reihenfolge und drucke den Plan aus oder speichere ihn als PDF.",
+      },
+      en: {
+        name: "Printable 52-Week Money Challenge",
+        description:
+          "Make a 52-week savings chart with weekly deposits, dates and running totals. Choose the amount, reverse the order and print or save as PDF.",
+      },
+      es: {
+        name: "Reto de ahorro de 52 semanas para imprimir",
+        description:
+          "Crea una tabla de ahorro de 52 semanas con importes semanales, fechas y ahorro acumulado. Elige el importe, invierte el orden e imprime la tabla o guárdala en PDF.",
+      },
+      fr: {
+        name: "Défi des 52 semaines à imprimer",
+        description:
+          "Créez un tableau d’épargne sur 52 semaines avec les versements, les dates et le cumul. Choisissez le montant, inversez l’ordre et imprimez le tableau ou enregistrez-le en PDF.",
+      },
+      he: {
+        name: "טבלת אתגר החיסכון ל־52 שבועות להדפסה",
+        description:
+          "הכינו טבלת חיסכון ל־52 שבועות עם הפקדות שבועיות, תאריכים וסכומים מצטברים. בחרו סכום וסדר הפקדות, הדפיסו או שמרו כקובץ PDF.",
+      },
+      hi: {
+        name: "52 हफ़्तों की बचत चुनौती का प्रिंट करने योग्य चार्ट",
+        description:
+          "52 हफ़्तों का बचत चार्ट बनाएँ। हर हफ़्ते की जमा राशि, तारीख और अब तक की कुल बचत देखें। राशि चुनें, चाहें तो क्रम उलटें और चार्ट प्रिंट करें या PDF में सेव करें।",
+      },
+      id: {
+        name: "Tabel Tantangan Menabung 52 Minggu Siap Cetak",
+        description:
+          "Buat tabel tabungan 52 minggu berisi setoran mingguan, tanggal, dan total tabungan berjalan. Tentukan nominal, balik urutannya jika perlu, lalu cetak atau simpan sebagai PDF.",
+      },
+      it: {
+        name: "Sfida di risparmio delle 52 settimane da stampare",
+        description:
+          "Crea una tabella di risparmio di 52 settimane con versamenti, date e totali progressivi. Scegli l’importo, inverti l’ordine e stampa la tabella o salvala in PDF.",
+      },
+      ja: {
+        name: "印刷用52週間貯金チャレンジ表",
+        description:
+          "毎週の貯金額と日付、累計額がわかる52週間の貯金表を作れます。金額や貯める順番を選び、印刷したりPDFで保存したりできます。",
+      },
+      ko: {
+        name: "인쇄용 52주 저축 챌린지 표",
+        description:
+          "매주 저축할 금액과 날짜, 누적 저축액을 보여 주는 52주 저축표를 만드세요. 금액과 저축 순서를 정하고 인쇄하거나 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Carta Cabaran Menabung 52 Minggu untuk Dicetak",
+        description:
+          "Buat carta simpanan 52 minggu dengan amaun mingguan, tarikh dan jumlah terkumpul. Tetapkan amaun, terbalikkan urutan jika perlu, kemudian cetak atau simpan sebagai PDF.",
+      },
+      nl: {
+        name: "Spaarchallenge van 52 weken om af te drukken",
+        description:
+          "Maak een spaarschema voor 52 weken met datums, inleg en tussenstanden. Kies het bedrag, keer de volgorde om en print het schema of sla het op als pdf.",
+      },
+      no: {
+        name: "Spareutfordring på 52 uker til utskrift",
+        description:
+          "Lag en spareplan for 52 uker med datoer, ukebeløp og samlet sparing. Velg beløp og rekkefølge, og skriv ut planen eller lagre den som PDF.",
+      },
+      pl: {
+        name: "Wyzwanie oszczędnościowe na 52 tygodnie do druku",
+        description:
+          "Utwórz plan oszczędzania na 52 tygodnie z datami, kwotami wpłat i sumą oszczędności po każdym tygodniu. Wybierz kwotę i kolejność, wydrukuj plan lub zapisz go jako PDF.",
+      },
+      pt: {
+        name: "Desafio das 52 semanas para imprimir",
+        description:
+          "Monte uma tabela de economia de 52 semanas com depósitos semanais, datas e totais acumulados. Escolha o valor, inverta a ordem e imprima ou salve em PDF.",
+      },
+      ru: {
+        name: "Копилка «52 недели» — таблица для печати",
+        description:
+          "Составьте план накоплений на 52 недели с датами, взносами и суммой на конец каждой недели. Выберите шаг и порядок взносов, распечатайте таблицу или сохраните в PDF.",
+      },
+      sv: {
+        name: "Sparutmaning i 52 veckor att skriva ut",
+        description:
+          "Gör en sparplan för 52 veckor med datum, veckobelopp och sparat belopp hittills. Välj belopp, vänd på ordningen och skriv ut planen eller spara som PDF.",
+      },
+      th: {
+        name: "ตารางออมเงิน 52 สัปดาห์สำหรับพิมพ์",
+        description:
+          "สร้างตารางออมเงิน 52 สัปดาห์พร้อมยอดออมแต่ละสัปดาห์ วันที่ และยอดสะสม กำหนดจำนวนเงิน เลือกออมจากน้อยไปมากหรือมากไปน้อย แล้วพิมพ์หรือบันทึกเป็น PDF",
+      },
+      tr: {
+        name: "Yazdırılabilir 52 Haftalık Para Biriktirme Tablosu",
+        description:
+          "Haftalık tutarları, tarihleri ve biriken parayı gösteren 52 haftalık bir tablo hazırlayın. Tutarı seçin, sıralamayı tersine çevirin ve tabloyu yazdırın veya PDF olarak kaydedin.",
+      },
+      vi: {
+        name: "Bảng thử thách tiết kiệm 52 tuần để in",
+        description:
+          "Tạo bảng tiết kiệm 52 tuần với ngày gửi, số tiền mỗi tuần và tổng tích lũy. Chọn mức tăng hoặc giảm, đảo thứ tự gửi rồi in hoặc lưu dưới dạng PDF.",
+      },
+      "zh-CN": {
+        name: "可打印的 52 周存钱挑战表",
+        description:
+          "制作 52 周存钱计划表，查看每周存款金额、日期和累计存款。可自定每周增减额，选择正序或倒序，打印或保存为 PDF。",
+      },
+      "zh-TW": {
+        name: "可列印的 52 週存錢挑戰表",
+        description:
+          "製作 52 週存錢表，查看每週存款金額、日期和累計存款。可自訂每週增減金額，選擇順存或倒存，再列印或儲存為 PDF。",
+      },
+    },
+    relatedTools: [
+      "savings-goal-calculator",
+      "time-to-save-calculator",
+      "monthly-budget-calculator",
+      "printable-expense-tracker",
+    ],
+  },
+  {
     slug: "555-timer-calculator",
     category: "science",
     secondaryCategories: ["developer"],
@@ -231609,6 +231747,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "job-offer-comparison-calculator",
       "compound-interest-calculator",
       "monthly-budget-calculator",
+    ],
+  },
+  "52-week-money-challenge": {
+    slug: "52-week-money-challenge",
+    category: "finance",
+    secondaryCategories: ["document", "pdf"],
+    icon: "piggy-bank",
+    tags: [
+      "52 week money challenge",
+      "52 week savings challenge",
+      "printable savings tracker",
+      "reverse savings challenge",
+      "weekly savings chart",
+      "1378 savings plan",
+      "savings challenge PDF",
+    ],
+    locales: {
+      ar: {
+        name: "جدول تحدي الادخار لمدة ٥٢ أسبوعًا للطباعة",
+        description:
+          "أنشئ جدول ادخار لمدة ٥٢ أسبوعًا يعرض مبالغ الإيداع الأسبوعية وتواريخها والمجموع التراكمي. حدّد المبلغ واعكس الترتيب إن شئت، ثم اطبع الجدول أو احفظه بصيغة PDF.",
+      },
+      de: {
+        name: "52-Wochen-Spar-Challenge zum Ausdrucken",
+        description:
+          "Erstelle einen Sparplan für 52 Wochen mit Sparbeträgen, Terminen und Zwischensummen. Wähle Betrag und Reihenfolge und drucke den Plan aus oder speichere ihn als PDF.",
+      },
+      en: {
+        name: "Printable 52-Week Money Challenge",
+        description:
+          "Make a 52-week savings chart with weekly deposits, dates and running totals. Choose the amount, reverse the order and print or save as PDF.",
+      },
+      es: {
+        name: "Reto de ahorro de 52 semanas para imprimir",
+        description:
+          "Crea una tabla de ahorro de 52 semanas con importes semanales, fechas y ahorro acumulado. Elige el importe, invierte el orden e imprime la tabla o guárdala en PDF.",
+      },
+      fr: {
+        name: "Défi des 52 semaines à imprimer",
+        description:
+          "Créez un tableau d’épargne sur 52 semaines avec les versements, les dates et le cumul. Choisissez le montant, inversez l’ordre et imprimez le tableau ou enregistrez-le en PDF.",
+      },
+      he: {
+        name: "טבלת אתגר החיסכון ל־52 שבועות להדפסה",
+        description:
+          "הכינו טבלת חיסכון ל־52 שבועות עם הפקדות שבועיות, תאריכים וסכומים מצטברים. בחרו סכום וסדר הפקדות, הדפיסו או שמרו כקובץ PDF.",
+      },
+      hi: {
+        name: "52 हफ़्तों की बचत चुनौती का प्रिंट करने योग्य चार्ट",
+        description:
+          "52 हफ़्तों का बचत चार्ट बनाएँ। हर हफ़्ते की जमा राशि, तारीख और अब तक की कुल बचत देखें। राशि चुनें, चाहें तो क्रम उलटें और चार्ट प्रिंट करें या PDF में सेव करें।",
+      },
+      id: {
+        name: "Tabel Tantangan Menabung 52 Minggu Siap Cetak",
+        description:
+          "Buat tabel tabungan 52 minggu berisi setoran mingguan, tanggal, dan total tabungan berjalan. Tentukan nominal, balik urutannya jika perlu, lalu cetak atau simpan sebagai PDF.",
+      },
+      it: {
+        name: "Sfida di risparmio delle 52 settimane da stampare",
+        description:
+          "Crea una tabella di risparmio di 52 settimane con versamenti, date e totali progressivi. Scegli l’importo, inverti l’ordine e stampa la tabella o salvala in PDF.",
+      },
+      ja: {
+        name: "印刷用52週間貯金チャレンジ表",
+        description:
+          "毎週の貯金額と日付、累計額がわかる52週間の貯金表を作れます。金額や貯める順番を選び、印刷したりPDFで保存したりできます。",
+      },
+      ko: {
+        name: "인쇄용 52주 저축 챌린지 표",
+        description:
+          "매주 저축할 금액과 날짜, 누적 저축액을 보여 주는 52주 저축표를 만드세요. 금액과 저축 순서를 정하고 인쇄하거나 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Carta Cabaran Menabung 52 Minggu untuk Dicetak",
+        description:
+          "Buat carta simpanan 52 minggu dengan amaun mingguan, tarikh dan jumlah terkumpul. Tetapkan amaun, terbalikkan urutan jika perlu, kemudian cetak atau simpan sebagai PDF.",
+      },
+      nl: {
+        name: "Spaarchallenge van 52 weken om af te drukken",
+        description:
+          "Maak een spaarschema voor 52 weken met datums, inleg en tussenstanden. Kies het bedrag, keer de volgorde om en print het schema of sla het op als pdf.",
+      },
+      no: {
+        name: "Spareutfordring på 52 uker til utskrift",
+        description:
+          "Lag en spareplan for 52 uker med datoer, ukebeløp og samlet sparing. Velg beløp og rekkefølge, og skriv ut planen eller lagre den som PDF.",
+      },
+      pl: {
+        name: "Wyzwanie oszczędnościowe na 52 tygodnie do druku",
+        description:
+          "Utwórz plan oszczędzania na 52 tygodnie z datami, kwotami wpłat i sumą oszczędności po każdym tygodniu. Wybierz kwotę i kolejność, wydrukuj plan lub zapisz go jako PDF.",
+      },
+      pt: {
+        name: "Desafio das 52 semanas para imprimir",
+        description:
+          "Monte uma tabela de economia de 52 semanas com depósitos semanais, datas e totais acumulados. Escolha o valor, inverta a ordem e imprima ou salve em PDF.",
+      },
+      ru: {
+        name: "Копилка «52 недели» — таблица для печати",
+        description:
+          "Составьте план накоплений на 52 недели с датами, взносами и суммой на конец каждой недели. Выберите шаг и порядок взносов, распечатайте таблицу или сохраните в PDF.",
+      },
+      sv: {
+        name: "Sparutmaning i 52 veckor att skriva ut",
+        description:
+          "Gör en sparplan för 52 veckor med datum, veckobelopp och sparat belopp hittills. Välj belopp, vänd på ordningen och skriv ut planen eller spara som PDF.",
+      },
+      th: {
+        name: "ตารางออมเงิน 52 สัปดาห์สำหรับพิมพ์",
+        description:
+          "สร้างตารางออมเงิน 52 สัปดาห์พร้อมยอดออมแต่ละสัปดาห์ วันที่ และยอดสะสม กำหนดจำนวนเงิน เลือกออมจากน้อยไปมากหรือมากไปน้อย แล้วพิมพ์หรือบันทึกเป็น PDF",
+      },
+      tr: {
+        name: "Yazdırılabilir 52 Haftalık Para Biriktirme Tablosu",
+        description:
+          "Haftalık tutarları, tarihleri ve biriken parayı gösteren 52 haftalık bir tablo hazırlayın. Tutarı seçin, sıralamayı tersine çevirin ve tabloyu yazdırın veya PDF olarak kaydedin.",
+      },
+      vi: {
+        name: "Bảng thử thách tiết kiệm 52 tuần để in",
+        description:
+          "Tạo bảng tiết kiệm 52 tuần với ngày gửi, số tiền mỗi tuần và tổng tích lũy. Chọn mức tăng hoặc giảm, đảo thứ tự gửi rồi in hoặc lưu dưới dạng PDF.",
+      },
+      "zh-CN": {
+        name: "可打印的 52 周存钱挑战表",
+        description:
+          "制作 52 周存钱计划表，查看每周存款金额、日期和累计存款。可自定每周增减额，选择正序或倒序，打印或保存为 PDF。",
+      },
+      "zh-TW": {
+        name: "可列印的 52 週存錢挑戰表",
+        description:
+          "製作 52 週存錢表，查看每週存款金額、日期和累計存款。可自訂每週增減金額，選擇順存或倒存，再列印或儲存為 PDF。",
+      },
+    },
+    relatedTools: [
+      "savings-goal-calculator",
+      "time-to-save-calculator",
+      "monthly-budget-calculator",
+      "printable-expense-tracker",
     ],
   },
   "555-timer-calculator": {

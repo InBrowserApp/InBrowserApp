@@ -20,6 +20,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "3mf-viewer": () => import("@tool/3mf-viewer/page"),
   "4-20ma-calculator": () => import("@tool/4-20ma-calculator/page"),
   "401k-match-calculator": () => import("@tool/401k-match-calculator/page"),
+  "52-week-money-challenge": () => import("@tool/52-week-money-challenge/page"),
   "555-timer-calculator": () => import("@tool/555-timer-calculator/page"),
   "7z-to-zip-converter": () => import("@tool/7z-to-zip-converter/page"),
   "ab-test-sample-size-calculator": () =>

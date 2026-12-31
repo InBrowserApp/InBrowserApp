@@ -1,0 +1,20 @@
+{
+  "step": "Variação semanal",
+  "order": "Ordem dos depósitos",
+  "up": "Do menor para o maior",
+  "down": "Do maior para o menor",
+  "start": "Data do primeiro depósito (opcional)",
+  "paper": "Tamanho do papel",
+  "letter": "Carta (EUA)",
+  "print": "Imprimir ou salvar em PDF",
+  "hint": "Use uma única moeda. Marque a caixa no papel depois de guardar o valor da semana.",
+  "error": "Informe um valor entre 0,01 e 100000 com até duas casas decimais e sem separadores de milhar.",
+  "dateError": "Informe uma data completa com o ano entre 1000 e 9998.",
+  "title": "Desafio das 52 semanas para economizar",
+  "goal": "Total após 52 semanas",
+  "week": "Semana",
+  "date": "Data",
+  "amount": "Depósito",
+  "total": "Acumulado",
+  "done": "Feito"
+}

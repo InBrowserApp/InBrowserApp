@@ -68,6 +68,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "401k-match-calculator",
   },
   {
+    category: "finance",
+    name: "Défi des 52 semaines à imprimer",
+    slug: "52-week-money-challenge",
+  },
+  {
     category: "science",
     name: "Calculateur NE555",
     slug: "555-timer-calculator",

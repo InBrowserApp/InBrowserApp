@@ -1,0 +1,20 @@
+{
+  "step": "Variación semanal",
+  "order": "Orden de las aportaciones",
+  "up": "De menor a mayor",
+  "down": "De mayor a menor",
+  "start": "Fecha de la primera aportación (opcional)",
+  "paper": "Tamaño del papel",
+  "letter": "Carta (EE. UU.)",
+  "print": "Imprimir o guardar en PDF",
+  "hint": "Usa una sola moneda. Marca la casilla en el papel después de ahorrar el importe de cada semana.",
+  "error": "Introduce un importe entre 0,01 y 100000 con un máximo de dos decimales y sin separadores de millares.",
+  "dateError": "Introduce una fecha completa con un año entre 1000 y 9998.",
+  "title": "Reto de ahorro de 52 semanas",
+  "goal": "Total al cabo de 52 semanas",
+  "week": "Semana",
+  "date": "Fecha",
+  "amount": "Aportación",
+  "total": "Acumulado",
+  "done": "Hecho"
+}

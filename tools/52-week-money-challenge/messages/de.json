@@ -1,0 +1,20 @@
+{
+  "step": "Änderung pro Woche",
+  "order": "Reihenfolge der Sparbeträge",
+  "up": "Kleinster Betrag zuerst",
+  "down": "Größter Betrag zuerst",
+  "start": "Erster Spartermin (optional)",
+  "paper": "Papierformat",
+  "letter": "US Letter",
+  "print": "Drucken oder als PDF speichern",
+  "hint": "Verwende nur eine Währung. Hake jede Woche auf dem Ausdruck ab, sobald du den Betrag zurückgelegt hast.",
+  "error": "Gib einen Betrag von 0,01 bis 100000 mit höchstens zwei Nachkommastellen und ohne Tausendertrennzeichen ein.",
+  "dateError": "Gib ein vollständiges Datum mit einer Jahreszahl von 1000 bis 9998 ein.",
+  "title": "52-Wochen-Spar-Challenge",
+  "goal": "Summe nach 52 Wochen",
+  "week": "Woche",
+  "date": "Datum",
+  "amount": "Betrag",
+  "total": "Gespart",
+  "done": "Erledigt"
+}
