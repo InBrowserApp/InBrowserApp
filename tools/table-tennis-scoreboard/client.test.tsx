@@ -70,7 +70,7 @@ test("switches ends once at five in the decider and undoes match point", () => {
     m.first
   )
   seedMatch(split + deuce + "11")
-  expect(summary()).toContain("Game 3 · 10–12\nWinner · Player 2")
+  expect(summary()).toContain("Winner · Player 2\nGames won · 1–2")
   expect(button("Games won · Player 2 · 2")).toHaveProperty("disabled", true)
   click(m.undo)
   expect(summary()).toContain("10–11")
@@ -131,7 +131,8 @@ test("ignores damaged sessions and reloads the latest saved match on return", ()
   fireEvent(window, new Event("pageshow"))
   expect(summary()).toContain("Game 1 · 0–0")
   fireEvent(window, Object.assign(new Event("pageshow"), { persisted: true }))
-  expect(summary()).toContain("Game 1 · 11–0")
+  expect(summary()).toContain("Game 2 · Change ends")
+  expect(summary()).not.toContain("Game 1")
 })
 test.each(["getItem", "setItem"])(
   "remains usable when storage %s fails",
@@ -157,4 +158,14 @@ test("keeps names and scores in matching order in RTL summaries", () => {
   expect(copy).toContain("\u2066\u2068Alex\u2069 – \u2068سامي\u2069\u2069")
   expect(copy).toContain("\u206611–0\u2069")
   expect(copy).toContain("\u20660–1\u2069")
+})
+
+test("uses visible labels and includes the format and past games only in the copied result", () => {
+  const result = scoreDisplay(
+    { ...initial, names: ["\u200b", "👩‍🔧"], history: sweep },
+    m
+  )
+  expect(result.summary).toContain("Best of 5\nPlayer 1 – 👩‍🔧")
+  expect(result.summary).toContain("Game 1 · 11–0")
+  expect(result.announcement).not.toContain("Game 1")
 })

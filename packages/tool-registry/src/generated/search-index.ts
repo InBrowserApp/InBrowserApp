@@ -194526,7 +194526,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       de: {
         name: "Tischtennis-Anzeigetafel",
         description:
-          "Zähle die Punkte im Tischtennis-Einzel. Die Tafel zeigt Aufschlag, Satzstand und Seitenwechsel an. Nimm Punkte zurück, kopiere Ergebnisse oder nutze den Vollbildmodus.",
+          "Zähle die Punkte im Tischtennis-Einzel. Verfolge Aufschlag, Satzstand und Seitenwechsel. Nimm Punkte zurück, kopiere Ergebnisse oder nutze das Vollbild.",
       },
       en: {
         name: "Table Tennis Scoreboard",
@@ -194581,12 +194581,12 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       nl: {
         name: "Scorebord voor tafeltennis",
         description:
-          "Houd de stand bij in het enkelspel. Het scorebord houdt automatisch de service, games en kantwissels bij. Herstel punten, kopieer de stand of speel op volledig scherm.",
+          "Tel de punten bij tafeltennis in het enkelspel. Volg de service, games en kantwissels. Neem punten terug, kopieer de stand of bekijk het bord op volledig scherm.",
       },
       no: {
         name: "Resultattavle for bordtennis",
         description:
-          "Tell poeng i single i bordtennis. Tavla holder styr på serve, sett og sidebytter automatisk. Angre poeng, kopier resultatet eller bruk fullskjerm.",
+          "Tell poeng i en singlekamp i bordtennis. Tavla holder styr på serve, sett og sidebytter automatisk. Angre poeng, kopier resultatet eller bruk fullskjerm.",
       },
       pl: {
         name: "Tablica wyników do tenisa stołowego",
@@ -194601,7 +194601,7 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
       ru: {
         name: "Табло для настольного тенниса",
         description:
-          "Ведите счёт в одиночном матче. Табло считает партии, показывает, кто подаёт и когда меняться сторонами. Можно отменить очко, скопировать счёт или развернуть табло на весь экран.",
+          "Ведите счёт в одиночном матче. Табло следит за партиями, подачей и сменой сторон. Отменяйте очки, копируйте счёт или откройте табло на весь экран.",
       },
       sv: {
         name: "Resultattavla för bordtennis",

@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react"
+import { useMatchSession } from "./use-match-session"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
@@ -12,48 +12,19 @@ import {
   RotateCcw,
   Undo2,
 } from "@workspace/ui/icons"
-import { initial, restore, other, type Player, type Match } from "./core/match"
+import { initial, other, type Player, type Match } from "./core/match"
 import { scoreDisplay } from "./score-display"
 import type english from "./messages/en.json"
 
 export type Messages = typeof english
-const storageKey = "tools:table-tennis-scoreboard"
+
 export default function TableTennisScoreboard({
   messages: m,
 }: {
   messages: Messages
 }) {
-  const [state, set] = useState<Match | null>(null)
-  const [previous, remember] = useState<Match | null>(null)
-  const [unavailable, setUnavailable] = useState(false)
+  const { state, set, previous, remember, unavailable } = useMatchSession()
   const full = useFullscreenDialog()
-  useEffect(() => {
-    if (unavailable) return
-    function load() {
-      try {
-        set(restore(sessionStorage.getItem(storageKey)))
-        remember(null)
-      } catch {
-        setUnavailable(true)
-        set((current) => current ?? initial)
-      }
-    }
-    load()
-    function resume(event: PageTransitionEvent) {
-      if (event.persisted) load()
-    }
-    window.addEventListener("pageshow", resume)
-    return () => window.removeEventListener("pageshow", resume)
-  }, [unavailable])
-  useEffect(() => {
-    if (!state || unavailable) return
-    try {
-      sessionStorage.setItem(storageKey, JSON.stringify(state))
-    } catch {
-      setUnavailable(true)
-    }
-  }, [state, unavailable])
-
   const board = state ?? initial
   const { history, first } = board
   const {
@@ -69,6 +40,8 @@ export default function TableTennisScoreboard({
     fallback,
     name,
     status,
+    names,
+    announcement,
     summary,
   } = scoreDisplay(board, m)
   const colors = [
@@ -138,11 +111,11 @@ export default function TableTennisScoreboard({
                     autoComplete="off"
                     placeholder={fallback[i]}
                     className="h-11 text-center font-semibold placeholder:text-current md:text-xl"
-                    value={board.names[i]}
+                    value={names[i]}
                     onChange={(e) => {
-                      const names: Match["names"] = [...board.names]
-                      names[i] = e.target.value.trimStart()
-                      set({ ...board, names })
+                      const updated: Match["names"] = [...board.names]
+                      updated[i] = e.target.value.trimStart()
+                      set({ ...board, names: updated })
                     }}
                   />
                 )}
@@ -207,7 +180,7 @@ export default function TableTennisScoreboard({
           </div>
         )}
         <span className="sr-only" role="status">
-          {summary}
+          {announcement}
         </span>
         <div
           className={`items-stretch justify-center gap-2 ${expanded ? "flex flex-wrap" : "grid grid-cols-2 sm:flex sm:flex-wrap"} [&_button]:h-auto [&_button]:min-h-11 [&_button]:max-w-full [&_button]:whitespace-normal`}

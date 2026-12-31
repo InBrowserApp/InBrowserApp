@@ -5,7 +5,10 @@ export function scoreDisplay(board: Match, m: typeof english) {
     score(board)
   const finished = winner !== null
   const fallback = [m.first, m.second]
-  const name = (i: Player) => board.names[i].trim() || fallback[i]!
+  const names = board.names.map((s) =>
+    /[^\s\u2800\p{Cc}\p{Default_Ignorable_Code_Point}]/u.test(s) ? s : ""
+  )
+  const name = (i: Player) => names[i]!.trim() || fallback[i]!
   const game = (n: number) => m.game.replace("{n}", String(n))
   const status = finished
     ? m.winner + " · " + name(winner)
@@ -19,16 +22,18 @@ export function scoreDisplay(board: Match, m: typeof english) {
   )
   const pair = (value: string) => (rtl ? `\u2066${value}\u2069` : value)
   const player = (i: Player) => (rtl ? `\u2068${name(i)}\u2069` : name(i))
+  const players = pair(player(0) + " – " + player(1))
+  const gamesWon = m.gamesWon + " · " + pair(won.join("–"))
+  const live = finished
+    ? [status, gamesWon]
+    : [status + " · " + pair(points.join("–")), m.server + " · " + name(server)]
+  const announcement = [players, ...live].join("\n")
   const summary = [
-    pair(player(0) + " – " + player(1)),
-    m.gamesWon + " · " + pair(won.join("–")),
+    format,
+    players,
+    gamesWon,
     ...games.map((g, n) => game(n + 1) + " · " + pair(g.join("–"))),
-    ...(finished
-      ? [status]
-      : [
-          status + " · " + pair(points.join("–")),
-          m.server + " · " + name(server),
-        ]),
+    ...(finished ? [status] : live),
   ].join("\n")
   return {
     games,
@@ -40,6 +45,8 @@ export function scoreDisplay(board: Match, m: typeof english) {
     fallback,
     name,
     status,
+    names,
+    announcement,
     summary,
     swapped,
     format,
