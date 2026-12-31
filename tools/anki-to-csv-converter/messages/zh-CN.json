@@ -1,0 +1,19 @@
+{
+  "chooseFile": "选择 Anki 牌组",
+  "changeFile": "更换文件",
+  "dropHint": "将 .apkg 文件拖放到这里",
+  "privacy": "牌组只在当前浏览器中处理，不会提取媒体文件。",
+  "example": "试用示例",
+  "clear": "清空",
+  "busy": "正在读取笔记…",
+  "error": "无法读取牌组。请选择从 Anki 完整导出的 .apkg 文件。",
+  "empty": "这个牌组中没有笔记。",
+  "large": "牌组过大。请从 Anki 导出较小的牌组，导出时不要包含媒体文件。",
+  "total": "笔记数",
+  "fields": "每条笔记的最大字段数",
+  "html": "保留原始 HTML",
+  "preview": "仅预览前 10 条笔记。过长的内容只在预览中截短。",
+  "field": "字段 {n}",
+  "tags": "标签",
+  "download": "下载 CSV"
+}

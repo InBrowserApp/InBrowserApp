@@ -1,0 +1,4 @@
+{
+  "name": "Anki से CSV कन्वर्टर",
+  "description": "Anki डेक (.apkg) को Excel या Google Sheets के लिए CSV में बदलें। नोट के फ़ील्ड और टैग देखें, फिर सादे टेक्स्ट के साथ CSV डाउनलोड करें या मूल HTML बनाए रखें।"
+}

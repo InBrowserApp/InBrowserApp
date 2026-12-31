@@ -1,0 +1,4 @@
+{
+  "name": "Conversor de Anki para CSV",
+  "description": "Converta um baralho do Anki (.apkg) em CSV para o Excel ou o Planilhas Google. Confira os campos e as etiquetas das notas e baixe o CSV com texto simples ou com o HTML original."
+}

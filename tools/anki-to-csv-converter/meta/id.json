@@ -1,0 +1,4 @@
+{
+  "name": "Konverter Anki ke CSV",
+  "description": "Ubah dek Anki (.apkg) menjadi CSV untuk Excel atau Google Sheets. Tinjau kolom catatan dan tag, lalu unduh CSV berisi teks biasa atau pertahankan HTML asli."
+}

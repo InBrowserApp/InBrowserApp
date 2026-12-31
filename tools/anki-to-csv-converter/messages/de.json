@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Anki-Stapel auswählen",
+  "changeFile": "Datei wechseln",
+  "dropHint": ".apkg-Datei hier ablegen",
+  "privacy": "Dein Stapel bleibt in diesem Browser. Mediendateien werden nicht entpackt.",
+  "example": "Beispiel ausprobieren",
+  "clear": "Leeren",
+  "busy": "Notizen werden gelesen…",
+  "error": "Der Stapel konnte nicht gelesen werden. Wähle einen vollständigen .apkg-Export aus Anki.",
+  "empty": "Dieser Stapel enthält keine Notizen.",
+  "large": "Dieser Stapel ist zu groß. Exportiere aus Anki einen kleineren Stapel ohne Medien.",
+  "total": "Notizen",
+  "fields": "Maximale Feldanzahl pro Notiz",
+  "html": "Original-HTML beibehalten",
+  "preview": "Vorschau der ersten 10 Notizen. Lange Werte werden nur hier gekürzt.",
+  "field": "Feld {n}",
+  "tags": "Schlagwörter",
+  "download": "CSV herunterladen"
+}

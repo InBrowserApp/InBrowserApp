@@ -72,6 +72,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/animated-webp-to-gif-converter/page"),
   "animation-frame-extractor": () =>
     import("@tool/animation-frame-extractor/page"),
+  "anki-to-csv-converter": () => import("@tool/anki-to-csv-converter/page"),
   "annotate-pdf": () => import("@tool/annotate-pdf/page"),
   "annuity-calculator": () => import("@tool/annuity-calculator/page"),
   "answer-sheet-generator": () => import("@tool/answer-sheet-generator/page"),

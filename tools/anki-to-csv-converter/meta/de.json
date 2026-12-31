@@ -1,0 +1,4 @@
+{
+  "name": "Anki in CSV umwandeln",
+  "description": "Wandle einen Anki-Stapel (.apkg) in eine CSV-Datei für Excel oder Google Tabellen um. Prüfe Notizfelder und Schlagwörter und wähle zwischen reinem Text und Original-HTML."
+}

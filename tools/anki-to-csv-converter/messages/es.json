@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Elegir mazo de Anki",
+  "changeFile": "Cambiar archivo",
+  "dropHint": "Suelta aquí un archivo .apkg",
+  "privacy": "Tu mazo no sale de este navegador. No se extraen los archivos multimedia.",
+  "example": "Probar ejemplo",
+  "clear": "Borrar",
+  "busy": "Leyendo notas…",
+  "error": "No se ha podido leer el mazo. Elige un archivo .apkg completo exportado desde Anki.",
+  "empty": "Este mazo no contiene notas.",
+  "large": "Este mazo es demasiado grande. Exporta desde Anki un mazo más pequeño sin archivos multimedia.",
+  "total": "Notas",
+  "fields": "Máximo de campos por nota",
+  "html": "Conservar el HTML original",
+  "preview": "Vista previa de las primeras 10 notas. Los valores largos solo se acortan en esta vista.",
+  "field": "Campo {n}",
+  "tags": "Etiquetas",
+  "download": "Descargar CSV"
+}

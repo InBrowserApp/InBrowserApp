@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Choisir un paquet Anki",
+  "changeFile": "Changer de fichier",
+  "dropHint": "Déposez un fichier .apkg ici",
+  "privacy": "Votre paquet reste dans ce navigateur. Les fichiers multimédias ne sont pas extraits.",
+  "example": "Essayer l’exemple",
+  "clear": "Effacer",
+  "busy": "Lecture des notes…",
+  "error": "Impossible de lire le paquet. Choisissez un fichier .apkg complet exporté depuis Anki.",
+  "empty": "Ce paquet ne contient aucune note.",
+  "large": "Ce paquet est trop volumineux. Depuis Anki, exportez un paquet plus petit sans les fichiers multimédias.",
+  "total": "Notes",
+  "fields": "Nombre maximal de champs par note",
+  "html": "Conserver le HTML d’origine",
+  "preview": "Aperçu des 10 premières notes. Les valeurs longues sont abrégées uniquement dans cet aperçu.",
+  "field": "Champ {n}",
+  "tags": "Étiquettes",
+  "download": "Télécharger le CSV"
+}

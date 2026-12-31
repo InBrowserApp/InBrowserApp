@@ -1,0 +1,4 @@
+{
+  "name": "Anki naar CSV omzetten",
+  "description": "Zet een Anki-deck (.apkg) om naar CSV voor Excel of Google Spreadsheets. Bekijk de velden en tags van je aantekeningen en kies voor platte tekst of de oorspronkelijke HTML."
+}

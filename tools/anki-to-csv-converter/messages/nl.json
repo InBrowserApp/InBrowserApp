@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Anki-deck kiezen",
+  "changeFile": "Ander bestand kiezen",
+  "dropHint": "Sleep een .apkg-bestand hierheen",
+  "privacy": "Je deck blijft in deze browser. Mediabestanden worden niet uitgepakt.",
+  "example": "Voorbeeld proberen",
+  "clear": "Wissen",
+  "busy": "Aantekeningen lezen…",
+  "error": "Kan het deck niet lezen. Kies een volledige .apkg-export uit Anki.",
+  "empty": "Dit deck bevat geen aantekeningen.",
+  "large": "Dit deck is te groot. Exporteer vanuit Anki een kleiner deck zonder media.",
+  "total": "Aantekeningen",
+  "fields": "Maximaal aantal velden per aantekening",
+  "html": "Oorspronkelijke HTML behouden",
+  "preview": "Voorbeeld van de eerste 10 aantekeningen. Lange waarden worden alleen hier ingekort.",
+  "field": "Veld {n}",
+  "tags": "Tags",
+  "download": "CSV downloaden"
+}

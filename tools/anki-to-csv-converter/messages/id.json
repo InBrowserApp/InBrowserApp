@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Pilih dek Anki",
+  "changeFile": "Ganti berkas",
+  "dropHint": "Letakkan berkas .apkg di sini",
+  "privacy": "Dek Anda tetap di peramban ini. Berkas media tidak diekstrak.",
+  "example": "Coba contoh",
+  "clear": "Bersihkan",
+  "busy": "Membaca catatan…",
+  "error": "Dek tidak dapat dibaca. Pilih berkas .apkg lengkap hasil ekspor dari Anki.",
+  "empty": "Dek ini tidak berisi catatan.",
+  "large": "Dek ini terlalu besar. Ekspor dek yang lebih kecil dari Anki tanpa menyertakan media.",
+  "total": "Catatan",
+  "fields": "Jumlah kolom maksimum per catatan",
+  "html": "Pertahankan HTML asli",
+  "preview": "Pratinjau 10 catatan pertama. Nilai yang panjang hanya disingkat di sini.",
+  "field": "Kolom {n}",
+  "tags": "Tag",
+  "download": "Unduh CSV"
+}

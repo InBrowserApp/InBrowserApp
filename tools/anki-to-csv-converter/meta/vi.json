@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển Anki sang CSV",
+  "description": "Chuyển bộ thẻ Anki (.apkg) sang CSV để dùng trong Excel hoặc Google Trang tính. Xem trước các trường tin và nhãn của phiếu, rồi chọn xuất văn bản thuần túy hoặc giữ nguyên HTML."
+}

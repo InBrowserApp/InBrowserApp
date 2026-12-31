@@ -1,0 +1,4 @@
+{
+  "name": "Anki to CSV Converter",
+  "description": "Convert an Anki deck (.apkg) to CSV for Excel or Google Sheets. Preview note fields and tags, then download plain text or keep the original HTML."
+}

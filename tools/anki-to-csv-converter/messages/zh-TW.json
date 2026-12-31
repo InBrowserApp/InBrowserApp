@@ -1,0 +1,19 @@
+{
+  "chooseFile": "選擇 Anki 牌組",
+  "changeFile": "更換檔案",
+  "dropHint": "將 .apkg 檔案拖放到這裡",
+  "privacy": "牌組只會在目前的瀏覽器中處理，不會解壓縮媒體檔案。",
+  "example": "試用範例",
+  "clear": "清除",
+  "busy": "正在讀取筆記…",
+  "error": "無法讀取牌組。請選擇從 Anki 完整匯出的 .apkg 檔案。",
+  "empty": "這個牌組中沒有筆記。",
+  "large": "牌組過大。請從 Anki 匯出較小的牌組，匯出時不要包含媒體檔案。",
+  "total": "筆記數",
+  "fields": "每則筆記的最大欄位數",
+  "html": "保留原始 HTML",
+  "preview": "預覽前 10 則筆記。過長的內容只會在預覽中縮短顯示。",
+  "field": "欄位 {n}",
+  "tags": "標籤",
+  "download": "下載 CSV"
+}

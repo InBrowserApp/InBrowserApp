@@ -248,6 +248,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "animation-frame-extractor",
   },
   {
+    category: "spreadsheet",
+    name: "Anki를 CSV로 변환",
+    slug: "anki-to-csv-converter",
+  },
+  {
     category: "pdf",
     name: "PDF에 주석 달기",
     slug: "annotate-pdf",

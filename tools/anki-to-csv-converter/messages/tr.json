@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Anki destesi seç",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": ".apkg dosyasını buraya bırakın",
+  "privacy": "Desteniz bu tarayıcıda kalır. Medya dosyaları paketten çıkarılmaz.",
+  "example": "Örneği dene",
+  "clear": "Temizle",
+  "busy": "Notlar okunuyor…",
+  "error": "Deste okunamadı. Anki’den dışa aktarılmış eksiksiz bir .apkg dosyası seçin.",
+  "empty": "Bu destede not yok.",
+  "large": "Bu deste çok büyük. Anki’den medya dosyalarını dahil etmeden daha küçük bir deste dışa aktarın.",
+  "total": "Notlar",
+  "fields": "Not başına en fazla alan sayısı",
+  "html": "Özgün HTML’yi koru",
+  "preview": "İlk 10 notun önizlemesi. Uzun değerler yalnızca burada kısaltılır.",
+  "field": "Alan {n}",
+  "tags": "Etiketler",
+  "download": "CSV’yi indir"
+}

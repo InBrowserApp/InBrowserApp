@@ -1,0 +1,19 @@
+{
+  "chooseFile": "Pilih dek Anki",
+  "changeFile": "Tukar fail",
+  "dropHint": "Lepaskan fail .apkg di sini",
+  "privacy": "Dek anda kekal dalam pelayar ini. Fail media tidak diekstrak.",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "busy": "Sedang membaca nota…",
+  "error": "Dek tidak dapat dibaca. Pilih fail .apkg lengkap yang dieksport daripada Anki.",
+  "empty": "Dek ini tidak mengandungi nota.",
+  "large": "Dek ini terlalu besar. Eksport dek yang lebih kecil daripada Anki tanpa media.",
+  "total": "Nota",
+  "fields": "Bilangan maksimum medan bagi setiap nota",
+  "html": "Kekalkan HTML asal",
+  "preview": "Pratonton 10 nota pertama. Nilai yang panjang dipendekkan dalam pratonton sahaja.",
+  "field": "Medan {n}",
+  "tags": "Tag",
+  "download": "Muat turun CSV"
+}

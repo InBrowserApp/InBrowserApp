@@ -1,0 +1,4 @@
+{
+  "name": "Convertisseur Anki vers CSV",
+  "description": "Convertissez un paquet Anki (.apkg) en CSV pour Excel ou Google Sheets. Vérifiez les champs et les étiquettes des notes, puis téléchargez le CSV en texte brut ou avec le HTML d’origine."
+}

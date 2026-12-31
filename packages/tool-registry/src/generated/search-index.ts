@@ -6426,6 +6426,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "anki-to-csv-converter",
+    category: "spreadsheet",
+    secondaryCategories: ["text"],
+    icon: "layers",
+    tags: [
+      "APKG to CSV",
+      "Anki to CSV",
+      "Anki deck export",
+      "Anki to Excel",
+      "flashcards",
+      "vocabulary list",
+      "Anki notes",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل رزمة Anki إلى CSV",
+        description:
+          "حوّل رزمة Anki بامتداد ‎.apkg‎ إلى ملف CSV لفتحه في Excel أو جداول بيانات Google. عاين حقول الملحوظات والوسوم ثم نزّل البيانات كنص عادي أو احتفظ بتنسيق HTML الأصلي.",
+      },
+      de: {
+        name: "Anki in CSV umwandeln",
+        description:
+          "Wandle einen Anki-Stapel (.apkg) in eine CSV-Datei für Excel oder Google Tabellen um. Prüfe Notizfelder und Schlagwörter und wähle zwischen reinem Text und Original-HTML.",
+      },
+      en: {
+        name: "Anki to CSV Converter",
+        description:
+          "Convert an Anki deck (.apkg) to CSV for Excel or Google Sheets. Preview note fields and tags, then download plain text or keep the original HTML.",
+      },
+      es: {
+        name: "Convertidor de Anki a CSV",
+        description:
+          "Convierte un mazo de Anki (.apkg) a CSV para Excel o Hojas de cálculo de Google. Revisa los campos y las etiquetas de las notas y descarga el CSV con texto sin formato o con el HTML original.",
+      },
+      fr: {
+        name: "Convertisseur Anki vers CSV",
+        description:
+          "Convertissez un paquet Anki (.apkg) en CSV pour Excel ou Google Sheets. Vérifiez les champs et les étiquettes des notes, puis téléchargez le CSV en texte brut ou avec le HTML d’origine.",
+      },
+      he: {
+        name: "המרת חפיסת Anki ל־CSV",
+        description:
+          "המירו חפיסת Anki ‏(‎.apkg) לקובץ CSV עבור Excel או Google Sheets. בדקו את שדות הרשומות והתגיות והורידו את הנתונים כטקסט פשוט או עם קוד ה־HTML המקורי.",
+      },
+      hi: {
+        name: "Anki से CSV कन्वर्टर",
+        description:
+          "Anki डेक (.apkg) को Excel या Google Sheets के लिए CSV में बदलें। नोट के फ़ील्ड और टैग देखें, फिर सादे टेक्स्ट के साथ CSV डाउनलोड करें या मूल HTML बनाए रखें।",
+      },
+      id: {
+        name: "Konverter Anki ke CSV",
+        description:
+          "Ubah dek Anki (.apkg) menjadi CSV untuk Excel atau Google Sheets. Tinjau kolom catatan dan tag, lalu unduh CSV berisi teks biasa atau pertahankan HTML asli.",
+      },
+      it: {
+        name: "Convertitore da Anki a CSV",
+        description:
+          "Converti un mazzo Anki (.apkg) in CSV per Excel o Fogli Google. Controlla i campi e le etichette delle note, poi scarica il CSV con testo semplice o con l’HTML originale.",
+      },
+      ja: {
+        name: "AnkiからCSVへの変換",
+        description:
+          "Ankiデッキ（.apkg）をExcelやGoogle スプレッドシート用のCSVに変換します。ノートのフィールドとタグを確認し、プレーンテキストにするか元のHTMLを保持するかを選んでダウンロードできます。",
+      },
+      ko: {
+        name: "Anki를 CSV로 변환",
+        description:
+          "Anki 덱(.apkg)을 Excel이나 Google 스프레드시트에서 사용할 CSV로 변환하세요. 노트의 필드와 태그를 미리 보고 일반 텍스트로 변환하거나 원본 HTML을 유지해 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar Anki ke CSV",
+        description:
+          "Tukar dek Anki (.apkg) kepada CSV untuk Excel atau Google Sheets. Semak medan nota dan tag, kemudian muat turun CSV dengan teks biasa atau kekalkan HTML asal.",
+      },
+      nl: {
+        name: "Anki naar CSV omzetten",
+        description:
+          "Zet een Anki-deck (.apkg) om naar CSV voor Excel of Google Spreadsheets. Bekijk de velden en tags van je aantekeningen en kies voor platte tekst of de oorspronkelijke HTML.",
+      },
+      no: {
+        name: "Anki til CSV",
+        description:
+          "Gjør en Anki-kortstokk (.apkg) om til CSV for Excel eller Google Regneark. Se gjennom feltene og etikettene i notatene, og velg ren tekst eller opprinnelig HTML.",
+      },
+      pl: {
+        name: "Konwerter Anki na CSV",
+        description:
+          "Zamień talię Anki (.apkg) na plik CSV do Excela lub Arkuszy Google. Sprawdź pola i tagi notatek, a następnie wybierz zwykły tekst lub oryginalny kod HTML.",
+      },
+      pt: {
+        name: "Conversor de Anki para CSV",
+        description:
+          "Converta um baralho do Anki (.apkg) em CSV para o Excel ou o Planilhas Google. Confira os campos e as etiquetas das notas e baixe o CSV com texto simples ou com o HTML original.",
+      },
+      ru: {
+        name: "Конвертер Anki в CSV",
+        description:
+          "Преобразуйте колоду Anki (.apkg) в CSV для Excel или Google Таблиц. Просмотрите поля и метки записей и выберите обычный текст или исходный HTML.",
+      },
+      sv: {
+        name: "Anki till CSV",
+        description:
+          "Gör om en Anki-kortlek (.apkg) till CSV för Excel eller Google Kalkylark. Granska noternas fält och etiketter och välj mellan ren text och ursprunglig HTML.",
+      },
+      th: {
+        name: "แปลง Anki เป็น CSV",
+        description:
+          "แปลงสำรับ Anki (.apkg) เป็น CSV สำหรับ Excel หรือ Google ชีต ดูตัวอย่างช่องข้อมูลและแท็กของโน้ต แล้วเลือกดาวน์โหลดเป็นข้อความล้วนหรือเก็บ HTML ต้นฉบับไว้",
+      },
+      tr: {
+        name: "Anki’den CSV’ye Dönüştürücü",
+        description:
+          "Anki destenizi (.apkg) Excel veya Google E-Tablolar için CSV’ye dönüştürün. Notların alanlarını ve etiketlerini inceleyin, ardından CSV’yi düz metinle veya özgün HTML’yi koruyarak indirin.",
+      },
+      vi: {
+        name: "Chuyển Anki sang CSV",
+        description:
+          "Chuyển bộ thẻ Anki (.apkg) sang CSV để dùng trong Excel hoặc Google Trang tính. Xem trước các trường tin và nhãn của phiếu, rồi chọn xuất văn bản thuần túy hoặc giữ nguyên HTML.",
+      },
+      "zh-CN": {
+        name: "Anki 转 CSV 转换器",
+        description:
+          "将 Anki 牌组（.apkg）转换为适用于 Excel 或 Google 表格的 CSV 文件。预览笔记字段和标签，选择导出纯文本或保留原始 HTML。",
+      },
+      "zh-TW": {
+        name: "Anki 轉 CSV 轉換器",
+        description:
+          "將 Anki 牌組（.apkg）轉成可在 Excel 或 Google 試算表使用的 CSV 檔案。預覽筆記欄位與標籤，再選擇匯出純文字或保留原始 HTML。",
+      },
+    },
+  },
+  {
     slug: "annotate-pdf",
     category: "pdf",
     icon: "highlighter",
