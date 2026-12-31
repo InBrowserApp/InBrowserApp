@@ -7243,6 +7243,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "stock-profit-calculator",
   },
   {
+    category: "finance",
+    name: "주식 보상 베스팅 계산기",
+    slug: "stock-vesting-calculator",
+  },
+  {
     category: "science",
     name: "자동차 정지거리 계산기",
     slug: "stopping-distance-calculator",

@@ -1907,6 +1907,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "stock-position-size-calculator": () =>
     import("@tool/stock-position-size-calculator/page"),
   "stock-profit-calculator": () => import("@tool/stock-profit-calculator/page"),
+  "stock-vesting-calculator": () =>
+    import("@tool/stock-vesting-calculator/page"),
   "stopping-distance-calculator": () =>
     import("@tool/stopping-distance-calculator/page"),
   stopwatch: () => import("@tool/stopwatch/page"),

@@ -7243,6 +7243,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "stock-profit-calculator",
   },
   {
+    category: "finance",
+    name: "株式報酬の権利確定計算ツール",
+    slug: "stock-vesting-calculator",
+  },
+  {
     category: "science",
     name: "自動車の停止距離計算機",
     slug: "stopping-distance-calculator",

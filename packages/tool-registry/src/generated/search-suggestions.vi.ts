@@ -7243,6 +7243,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "stock-profit-calculator",
   },
   {
+    category: "finance",
+    name: "Công cụ tính lịch trao quyền cổ phiếu",
+    slug: "stock-vesting-calculator",
+  },
+  {
     category: "science",
     name: "Công cụ tính quãng đường dừng xe",
     slug: "stopping-distance-calculator",

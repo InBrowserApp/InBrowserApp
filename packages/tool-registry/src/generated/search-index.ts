@@ -189131,6 +189131,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "stock-vesting-calculator",
+    category: "finance",
+    secondaryCategories: ["time"],
+    icon: "chart-gantt",
+    tags: [
+      "stock vesting calculator",
+      "vesting schedule",
+      "RSU vesting",
+      "stock options",
+      "equity grant",
+      "one year cliff",
+      "vested shares",
+      "monthly vesting",
+      "quarterly vesting",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة استحقاق الأسهم",
+        description:
+          "احسب عدد وحدات الأسهم المقيدة (RSU) أو خيارات الأسهم التي تستحقها حتى تاريخ محدد. اعرف موعد الاستحقاق التالي ونزّل جدول الاستحقاق الشهري أو ربع السنوي أو السنوي.",
+      },
+      de: {
+        name: "Vesting-Rechner für RSUs und Aktienoptionen",
+        description:
+          "Berechne, wie viele RSUs oder Aktienoptionen dir bis zu einem Stichtag zustehen. Prüfe den nächsten Vesting-Termin und lade den monatlichen, vierteljährlichen oder jährlichen Vesting-Plan herunter.",
+      },
+      en: {
+        name: "Stock Vesting Calculator",
+        description:
+          "Calculate how many RSUs or stock options vest by a chosen date. See your next vesting date and download a monthly, quarterly or annual vesting schedule.",
+      },
+      es: {
+        name: "Calculadora de adquisición de derechos sobre acciones",
+        description:
+          "Calcula cuántas RSU u opciones habrás consolidado en la fecha elegida. Consulta la próxima fecha de adquisición de derechos y descarga el calendario mensual, trimestral o anual.",
+      },
+      fr: {
+        name: "Calculateur d’acquisition de droits sur actions",
+        description:
+          "Estimez combien de RSU ou d’options sont acquises à une date donnée. Consultez la prochaine échéance et téléchargez le calendrier d’acquisition.",
+      },
+      he: {
+        name: "מחשבון הבשלת מניות ואופציות",
+        description:
+          "חשבו כמה יחידות מניה חסומות (RSU) או אופציות למניות יבשילו עד תאריך לבחירתכם. בדקו את מועד ההבשלה הבא והורידו לוח הבשלה חודשי, רבעוני או שנתי.",
+      },
+      hi: {
+        name: "स्टॉक वेस्टिंग कैलकुलेटर",
+        description:
+          "जानें कि चुनी गई तारीख तक कितनी RSU या कितने स्टॉक ऑप्शन वेस्ट होंगे। अगली वेस्टिंग की तारीख देखें और मासिक, तिमाही या वार्षिक वेस्टिंग शेड्यूल डाउनलोड करें।",
+      },
+      id: {
+        name: "Kalkulator Vesting Saham",
+        description:
+          "Hitung jumlah RSU atau opsi saham yang menjadi hak Anda hingga tanggal tertentu. Lihat tanggal vesting berikutnya dan unduh jadwal vesting bulanan, triwulanan, atau tahunan.",
+      },
+      it: {
+        name: "Calcolatore della maturazione di RSU e opzioni",
+        description:
+          "Calcola quante RSU o opzioni maturano entro una data. Consulta la prossima scadenza e scarica il piano di maturazione mensile, trimestrale o annuale.",
+      },
+      ja: {
+        name: "株式報酬の権利確定計算ツール",
+        description:
+          "指定日までに権利が確定する RSU やストックオプションの数を計算します。次の権利確定日を確認し、毎月・四半期ごと・毎年の権利確定スケジュールをダウンロードできます。",
+      },
+      ko: {
+        name: "주식 보상 베스팅 계산기",
+        description:
+          "지정한 날짜까지 권리가 확정되는 RSU 또는 스톡옵션 수량을 계산하세요. 다음 베스팅 날짜를 확인하고 월별, 분기별 또는 연도별 베스팅 일정을 내려받을 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Peletakhakan Saham",
+        description:
+          "Kira bilangan RSU atau opsyen saham yang menjadi hak anda sehingga tarikh pilihan. Semak tarikh peletakhakan seterusnya dan muat turun jadual bulanan, suku tahunan atau tahunan.",
+      },
+      nl: {
+        name: "Vesting van RSU’s en aandelenopties berekenen",
+        description:
+          "Bereken hoeveel RSU’s of aandelenopties op een gekozen datum zijn vrijgevallen. Bekijk de volgende vestingdatum en download het schema per maand, kwartaal of jaar.",
+      },
+      no: {
+        name: "Beregn opptjening av RSU-er og aksjeopsjoner",
+        description:
+          "Beregn hvor mange RSU-er eller aksjeopsjoner du har opptjent på en valgt dato. Se neste opptjeningsdato og last ned en månedlig, kvartalsvis eller årlig opptjeningsplan.",
+      },
+      pl: {
+        name: "Kalkulator vestingu RSU i opcji na akcje",
+        description:
+          "Oblicz, do ilu jednostek RSU lub opcji na akcje nabędziesz prawa do wybranego dnia. Sprawdź kolejny termin i pobierz miesięczny, kwartalny lub roczny harmonogram vestingu.",
+      },
+      pt: {
+        name: "Calculadora de aquisição de direitos sobre ações",
+        description:
+          "Calcule quantas RSUs ou opções já tiveram seus direitos adquiridos na data escolhida. Veja a próxima data de vesting e baixe o cronograma completo.",
+      },
+      ru: {
+        name: "Калькулятор вестинга RSU и опционов на акции",
+        description:
+          "Узнайте, на сколько RSU или опционов на акции вы получите права к выбранной дате. Проверьте следующую дату вестинга и скачайте график по месяцам, кварталам или годам.",
+      },
+      sv: {
+        name: "Beräkna intjäning av RSU:er och aktieoptioner",
+        description:
+          "Beräkna hur många RSU:er eller aktieoptioner du har tjänat in på ett visst datum. Se nästa intjäningsdatum och ladda ner en intjäningsplan per månad, kvartal eller år.",
+      },
+      th: {
+        name: "เครื่องคำนวณการได้รับสิทธิ์ในหุ้น",
+        description:
+          "คำนวณจำนวน RSU หรือสิทธิซื้อหุ้นที่ได้รับสิทธิ์แล้ว ณ วันที่เลือก ดูวันที่จะได้รับสิทธิ์ครั้งถัดไป และดาวน์โหลดตารางการได้รับสิทธิ์รายเดือน รายไตรมาส หรือรายปี",
+      },
+      tr: {
+        name: "Hisse Hak Ediş Hesaplayıcı",
+        description:
+          "Seçilen tarihe kadar kaç RSU veya opsiyonun hak edildiğini hesaplayın. Sonraki tarihi görün ve aylık, üç aylık veya yıllık hak ediş takvimini indirin.",
+      },
+      vi: {
+        name: "Công cụ tính lịch trao quyền cổ phiếu",
+        description:
+          "Tính số RSU hoặc quyền chọn mua cổ phiếu đã được trao quyền tính đến ngày bạn chọn. Xem ngày trao quyền tiếp theo và tải lịch trao quyền theo tháng, quý hoặc năm.",
+      },
+      "zh-CN": {
+        name: "股权归属计算器",
+        description:
+          "估算截至指定日期已归属的限制性股票单位（RSU）或股票期权数量，查看下次归属日期，并下载按月、按季度或按年归属的明细表。",
+      },
+      "zh-TW": {
+        name: "股權既得計算機",
+        description:
+          "估算截至指定日期已取得多少限制型股票單位（RSU）或員工認股權，查看下次既得日期，並下載按月、按季或按年列出的股權既得時程表。",
+      },
+    },
+  },
+  {
     slug: "stopping-distance-calculator",
     category: "science",
     icon: "car",

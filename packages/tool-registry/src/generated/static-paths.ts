@@ -133218,6 +133218,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "stock-vesting-calculator",
+    language: "ar",
+  },
+  {
+    slug: "stock-vesting-calculator",
+    language: "de",
+  },
+  {
+    slug: "stock-vesting-calculator",
+    language: "en",
+  },
+  {
+    slug: "stock-vesting-calculator",
+    language: "es",
+  },
+  {
+    slug: "stock-vesting-calculator",
+    language: "fr",
+  },
+  {
+    slug: "stock-vesting-calculator",
+    language: "he",
+  },
+  {
+    slug: "stock-vesting-calculator",
+    language: "hi",
+  },
+  {
+    slug: "stock-vesting-calculator",
+    language: "id",
+  },
+  {
+    slug: "stock-vesting-calculator",
+    language: "it",
+  },
+  {
+    slug: "stock-vesting-calculator",
+    language: "ja",
+  },
+  {
+    slug: "stock-vesting-calculator",
+    language: "ko",
+  },
+  {
+    slug: "stock-vesting-calculator",
+    language: "ms",
+  },
+  {
+    slug: "stock-vesting-calculator",
+    language: "nl",
+  },
+  {
+    slug: "stock-vesting-calculator",
+    language: "no",
+  },
+  {
+    slug: "stock-vesting-calculator",
+    language: "pl",
+  },
+  {
+    slug: "stock-vesting-calculator",
+    language: "pt",
+  },
+  {
+    slug: "stock-vesting-calculator",
+    language: "ru",
+  },
+  {
+    slug: "stock-vesting-calculator",
+    language: "sv",
+  },
+  {
+    slug: "stock-vesting-calculator",
+    language: "th",
+  },
+  {
+    slug: "stock-vesting-calculator",
+    language: "tr",
+  },
+  {
+    slug: "stock-vesting-calculator",
+    language: "vi",
+  },
+  {
+    slug: "stock-vesting-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "stock-vesting-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "stopping-distance-calculator",
     language: "ar",
   },

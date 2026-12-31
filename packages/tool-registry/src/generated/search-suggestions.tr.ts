@@ -7243,6 +7243,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "stock-profit-calculator",
   },
   {
+    category: "finance",
+    name: "Hisse Hak Ediş Hesaplayıcı",
+    slug: "stock-vesting-calculator",
+  },
+  {
     category: "science",
     name: "Durma Mesafesi Hesaplayıcı",
     slug: "stopping-distance-calculator",
