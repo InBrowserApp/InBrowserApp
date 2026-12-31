@@ -225,6 +225,7 @@
     "@tool/capo-chord-transposer": "workspace:*",
     "@tool/car-co2-emissions-calculator": "workspace:*",
     "@tool/car-lease-calculator": "workspace:*",
+    "@tool/car-ownership-cost-calculator": "workspace:*",
     "@tool/case-converter": "workspace:*",
     "@tool/cash-conversion-cycle-calculator": "workspace:*",
     "@tool/cash-counter": "workspace:*",

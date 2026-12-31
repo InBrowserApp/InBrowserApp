@@ -1093,6 +1093,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "car-lease-calculator",
   },
   {
+    category: "finance",
+    name: "Bilkostnadskalkyl – vad kostar det att äga bil?",
+    slug: "car-ownership-cost-calculator",
+  },
+  {
     category: "text",
     name: "Konvertera skiftläge",
     slug: "case-converter",

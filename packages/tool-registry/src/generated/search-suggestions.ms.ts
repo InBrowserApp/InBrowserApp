@@ -1093,6 +1093,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "car-lease-calculator",
   },
   {
+    category: "finance",
+    name: "Kalkulator Kos Pemilikan Kereta",
+    slug: "car-ownership-cost-calculator",
+  },
+  {
     category: "text",
     name: "Penukar Kes Huruf",
     slug: "case-converter",

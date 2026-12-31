@@ -1093,6 +1093,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "car-lease-calculator",
   },
   {
+    category: "finance",
+    name: "Autokostenrechner – Kosten pro Monat, Jahr und Kilometer",
+    slug: "car-ownership-cost-calculator",
+  },
+  {
     category: "text",
     name: "Schreibweisenkonverter",
     slug: "case-converter",

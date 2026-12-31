@@ -1093,6 +1093,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "car-lease-calculator",
   },
   {
+    category: "finance",
+    name: "Autokosten berekenen per maand, jaar en kilometer",
+    slug: "car-ownership-cost-calculator",
+  },
+  {
     category: "text",
     name: "Hoofdletterconverter",
     slug: "case-converter",

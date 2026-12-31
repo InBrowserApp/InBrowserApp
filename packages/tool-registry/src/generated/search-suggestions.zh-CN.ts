@@ -1093,6 +1093,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "car-lease-calculator",
   },
   {
+    category: "finance",
+    name: "养车成本计算器",
+    slug: "car-ownership-cost-calculator",
+  },
+  {
     category: "text",
     name: "大小写转换器",
     slug: "case-converter",

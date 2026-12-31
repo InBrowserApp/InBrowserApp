@@ -20058,6 +20058,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "car-ownership-cost-calculator",
+    language: "ar",
+  },
+  {
+    slug: "car-ownership-cost-calculator",
+    language: "de",
+  },
+  {
+    slug: "car-ownership-cost-calculator",
+    language: "en",
+  },
+  {
+    slug: "car-ownership-cost-calculator",
+    language: "es",
+  },
+  {
+    slug: "car-ownership-cost-calculator",
+    language: "fr",
+  },
+  {
+    slug: "car-ownership-cost-calculator",
+    language: "he",
+  },
+  {
+    slug: "car-ownership-cost-calculator",
+    language: "hi",
+  },
+  {
+    slug: "car-ownership-cost-calculator",
+    language: "id",
+  },
+  {
+    slug: "car-ownership-cost-calculator",
+    language: "it",
+  },
+  {
+    slug: "car-ownership-cost-calculator",
+    language: "ja",
+  },
+  {
+    slug: "car-ownership-cost-calculator",
+    language: "ko",
+  },
+  {
+    slug: "car-ownership-cost-calculator",
+    language: "ms",
+  },
+  {
+    slug: "car-ownership-cost-calculator",
+    language: "nl",
+  },
+  {
+    slug: "car-ownership-cost-calculator",
+    language: "no",
+  },
+  {
+    slug: "car-ownership-cost-calculator",
+    language: "pl",
+  },
+  {
+    slug: "car-ownership-cost-calculator",
+    language: "pt",
+  },
+  {
+    slug: "car-ownership-cost-calculator",
+    language: "ru",
+  },
+  {
+    slug: "car-ownership-cost-calculator",
+    language: "sv",
+  },
+  {
+    slug: "car-ownership-cost-calculator",
+    language: "th",
+  },
+  {
+    slug: "car-ownership-cost-calculator",
+    language: "tr",
+  },
+  {
+    slug: "car-ownership-cost-calculator",
+    language: "vi",
+  },
+  {
+    slug: "car-ownership-cost-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "car-ownership-cost-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "case-converter",
     language: "ar",
   },
