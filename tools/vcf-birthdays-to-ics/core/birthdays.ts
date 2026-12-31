@@ -50,9 +50,8 @@ export async function convert(
     let skipped = 0
     for (const card of readBirthdays(source)) {
       if (birthdays.length + skipped >= 10000) return "large"
-      const name = card.name.replace(/[\s\p{Cc}]+/gu, " ").trim()
-      const day = monthDay(card.birthday)
-      if (name && day) birthdays.push({ name, day })
+      const day = card && monthDay(card.birthday)
+      if (card && day) birthdays.push({ name: card.name, day })
       else skipped++
     }
     birthdays.sort((a, b) => a.day.localeCompare(b.day))

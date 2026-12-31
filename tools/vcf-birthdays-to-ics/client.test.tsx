@@ -111,10 +111,13 @@ test("selects individual contacts and clears replacement errors", async () => {
     fireEvent.change(container.querySelector("input[type=file]")!, {
       target: { files: [file(text)] },
     })
-  load(card("FN:Name\nBDAY:--0101").repeat(51))
-  await screen.findByText(m.more)
-  click(m.more)
-  expect(screen.getAllByRole("checkbox")).toHaveLength(51)
+  load(card("FN:Name\nBDAY:--0101").repeat(101))
+  const range = await screen.findByRole("combobox")
+  fireEvent.click(screen.getAllByRole("checkbox")[0]!)
+  fireEvent.change(range, { target: { value: "100" } })
+  expect(screen.getAllByRole("checkbox")).toHaveLength(1)
+  expect(screen.getByRole<HTMLInputElement>("checkbox").checked).toBe(true)
+  expect(screen.getByText("100 / 101")).toBeTruthy()
   const originalWorker = Worker
   vi.stubGlobal("Worker", undefined)
   click(m.download)
@@ -146,4 +149,31 @@ test("worker handles both invalid input and failed serialization", async () => {
     data: { selected: [{ name: "A", day: "02-28" }], title: m.event },
   })
   expect(worker.postMessage).toHaveBeenCalledWith("failed")
+})
+test("isolates unreadable names and ignores folded photos and unused fields", async () => {
+  const bad = ";ENCODING=QUOTED-PRINTABLE;CHARSET=unknown:X"
+  const raw =
+    card(
+      "FN:A\nN" +
+        bad +
+        "\nBDAY:--0102\nPHOTO;ENCODING=b:\n" +
+        " " +
+        "a".repeat(74) +
+        "\n" +
+        " b".repeat(32) +
+        "="
+    ) +
+    card("FN:\u200b\nN:Hill;Lee\nBDAY:--0101") +
+    card("FN" + bad + "\nBDAY:--0101") +
+    card("FN:\u200b\nBDAY:--0101") +
+    card("FN:" + "a".repeat(16385)) +
+    card("FN;ENCODING=QUOTED-PRINTABLE:=4A=\n=6F=\n=65\nBDAY:--0103")
+  expect(await convert(file(raw))).toEqual({
+    birthdays: [
+      { name: "Lee Hill", day: "01-01" },
+      { name: "A", day: "01-02" },
+      { name: "Joe", day: "01-03" },
+    ],
+    skipped: 3,
+  })
 })

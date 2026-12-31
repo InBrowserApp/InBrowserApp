@@ -17,7 +17,7 @@ const sample = [
   .map((fields) => "BEGIN:VCARD\nVERSION:4.0\n" + fields + "\nEND:VCARD")
   .join("\n")
 const button = "h-auto min-h-10 max-w-full whitespace-normal"
-const batch = 50
+const batch = 100
 
 export default function BirthdayCalendar({
   messages: m,
@@ -33,7 +33,7 @@ export default function BirthdayCalendar({
     "reading" | "saving" | "failed" | "empty" | "large" | "invalid"
   >()
   const [selected, setSelected] = useState<Set<number>>(new Set())
-  const [limit, setLimit] = useState(batch)
+  const [offset, setOffset] = useState(0)
   const { run, cancel } = useWorkerTask<Request, Result | "failed">(
     () =>
       new Worker(new URL("./worker.ts", import.meta.url), { type: "module" })
@@ -43,7 +43,7 @@ export default function BirthdayCalendar({
     if (!saving) {
       setFileName(input.name)
       setList(undefined)
-      setLimit(batch)
+      setOffset(0)
     }
     setStatus(saving ? "saving" : "reading")
     run(
@@ -66,6 +66,7 @@ export default function BirthdayCalendar({
     calendar: "gregory",
     timeZone: "UTC",
   })
+  const asDate = (day: string) => new Date("2000-" + day)
   const busy = status === "saving" || status === "reading"
   const clear = (
     <Button
@@ -117,9 +118,7 @@ export default function BirthdayCalendar({
         <section className="grid grid-cols-1 gap-3 rounded-xl border bg-card p-4 sm:p-5">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <h2 className="text-lg font-semibold">{m.birthdays}</h2>
-            {clear}
-          </div>
-          <div className="flex flex-wrap items-center justify-between gap-2">
+
             <p role="status" className="text-sm font-medium">
               {m.selected}{" "}
               <bdi>
@@ -137,39 +136,63 @@ export default function BirthdayCalendar({
               {all ? m.none : m.all}
             </Button>
           </div>
-          <div className="max-h-96 divide-y overflow-y-auto rounded-lg border">
-            {list.birthdays.slice(0, limit).map(({ name, day }, i) => (
-              <label
-                key={i}
-                className="flex min-h-12 cursor-pointer items-center gap-3 px-3 py-2 text-sm hover:bg-muted/60"
-              >
-                <input
-                  type="checkbox"
-                  className="size-4 shrink-0 accent-primary"
-                  checked={selected.has(i)}
-                  disabled={busy}
-                  onChange={() => {
-                    const next = new Set(selected)
-                    if (next.has(i)) next.delete(i)
-                    else next.add(i)
-                    setSelected(next)
-                  }}
-                />
-                <bdi className="flex-1 font-medium">{name}</bdi>
-                <span className="max-w-1/2 text-end text-muted-foreground">
-                  {date.format(new Date("2000-" + day))}
-                </span>
-              </label>
-            ))}
-            {list.birthdays.length > limit && (
-              <Button
-                variant="ghost"
-                className="w-full"
-                onClick={() => setLimit(limit + batch)}
-              >
-                {m.more}
-              </Button>
-            )}
+          {list.birthdays.length > batch && (
+            <select
+              value={offset}
+              aria-label={m.birthdays}
+              onChange={(e) => setOffset(Number(e.target.value))}
+              className="h-11 w-full min-w-0 rounded-lg border border-input bg-background px-2 text-base dark:scheme-dark"
+            >
+              {Array.from(
+                { length: Math.ceil(list.birthdays.length / batch) },
+                (_, i) => {
+                  const start = i * batch
+                  const end = Math.min(start + batch, list.birthdays.length)
+                  return (
+                    <option key={start} value={start}>
+                      {start + 1}–{end} ·{" "}
+                      {date.formatRange(
+                        asDate(list.birthdays[start]!.day),
+                        asDate(list.birthdays[end - 1]!.day)
+                      )}
+                    </option>
+                  )
+                }
+              )}
+            </select>
+          )}
+          <div
+            key={offset}
+            className="max-h-96 divide-y overflow-y-auto rounded-lg border"
+          >
+            {list.birthdays
+              .slice(offset, offset + batch)
+              .map(({ name, day }, index) => {
+                const i = offset + index
+                return (
+                  <label
+                    key={i}
+                    className="flex min-h-12 cursor-pointer items-center gap-3 px-3 py-2 text-sm hover:bg-muted/60"
+                  >
+                    <input
+                      type="checkbox"
+                      className="size-4 shrink-0 accent-primary"
+                      checked={selected.has(i)}
+                      disabled={busy}
+                      onChange={() => {
+                        const next = new Set(selected)
+                        if (next.has(i)) next.delete(i)
+                        else next.add(i)
+                        setSelected(next)
+                      }}
+                    />
+                    <bdi className="flex-1 font-medium">{name}</bdi>
+                    <span className="max-w-1/2 text-end text-muted-foreground">
+                      {date.format(asDate(day))}
+                    </span>
+                  </label>
+                )
+              })}
           </div>
           {list.skipped > 0 && (
             <p className="text-sm text-muted-foreground">
@@ -180,6 +203,7 @@ export default function BirthdayCalendar({
             <p className="flex-1 basis-64 text-sm text-muted-foreground">
               {m.note}
             </p>
+            {clear}
             <Button
               className={button}
               disabled={busy || !selected.size}

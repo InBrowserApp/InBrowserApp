@@ -34,6 +34,7 @@ function structured(field: Field): string[] {
 function* unfold(source: string) {
   let current: string | undefined
   let softWrap = false
+  let encoded: boolean | undefined
   for (const match of source
     .replace(/^\uFEFF/, "")
     .matchAll(/([^\r\n]*)(?:\r\n?|\n|$)/g)) {
@@ -44,10 +45,13 @@ function* unfold(source: string) {
     } else {
       if (current !== undefined) yield current
       current = line
+      encoded = undefined
     }
-    softWrap =
-      current.endsWith("=") &&
-      (softWrap || quotedPrintable.test(contentLine.exec(current)?.[2] ?? ""))
+    // Avoid inspecting the accumulated PHOTO on each continuation line.
+    if (line.endsWith("=")) {
+      encoded ??= quotedPrintable.test(contentLine.exec(current)?.[2] ?? "")
+      softWrap = encoded
+    } else softWrap = false
   }
   if (current !== undefined) yield current
 }
@@ -58,14 +62,18 @@ function contactFields(fields: Map<string, Field>) {
     const field = get(name)
     return decode(field.value, field.charset)
   }
-  const [lastName = "", firstName = ""] = structured(get("N"))
-  return { get, text, name: { firstName, lastName, fullName: text("FN") } }
+  function structuredName() {
+    const [lastName = "", firstName = ""] = structured(get("N"))
+    return { firstName, lastName }
+  }
+  return { get, text, structuredName }
 }
 
 function readContact(fields: Map<string, Field>): Contact {
-  const { get, text, name } = contactFields(fields)
+  const { get, text, structuredName } = contactFields(fields)
   const contact = {
-    ...name,
+    ...structuredName(),
+    fullName: text("FN"),
     email: text("EMAIL"),
     phone: text("TEL").replace(/^tel:/i, ""),
     company: structured(get("ORG")).filter(Boolean).join(" / "),
@@ -117,13 +125,28 @@ export function readVcards(source: string): Contact[] {
   return Array.from(readCards(source), readContact)
 }
 
-export function* readBirthdays(source: string) {
-  for (const fields of readCards(source)) {
-    for (const key of ["FN", "N", "BDAY"]) {
-      if ((fields.get(key)?.value.length ?? 0) > 16384)
-        throw new Error("Invalid birthday field")
-    }
-    const { name, text } = contactFields(fields)
-    yield { name: contactName(name), birthday: text("BDAY") }
+function readBirthday(fields: Map<string, Field>) {
+  const { get, text, structuredName } = contactFields(fields)
+  // Bound decoding and structured-name splitting without rejecting other cards.
+  function usable(key: string) {
+    const length = get(key).value.length
+    return length > 0 && length <= 16384
   }
+  if (!usable("BDAY")) return undefined
+  try {
+    const birthday = text("BDAY")
+    let name = usable("FN") ? text("FN") : ""
+    const visible = /[^\s\p{Cc}\p{Cf}]/u
+    if (!visible.test(name) && usable("N")) name = contactName(structuredName())
+    if (visible.test(name))
+      return { name: name.replace(/[\s\p{Cc}]+/gu, " ").trim(), birthday }
+  } catch (error) {
+    // An unsupported quoted-printable charset affects only this contact.
+    if (!(error instanceof RangeError)) throw error
+  }
+  return undefined
+}
+
+export function* readBirthdays(source: string) {
+  for (const fields of readCards(source)) yield readBirthday(fields)
 }
