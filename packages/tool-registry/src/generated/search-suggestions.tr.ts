@@ -2844,6 +2844,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "Futbol Puan Durumu Hesaplama",
+    slug: "football-league-table-calculator",
+  },
+  {
+    category: "games",
     name: "Futbol Taktik Tahtası",
     slug: "football-tactics-board",
   },

@@ -2844,6 +2844,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "फ़ुटबॉल लीग अंक तालिका कैलकुलेटर",
+    slug: "football-league-table-calculator",
+  },
+  {
+    category: "games",
     name: "फ़ुटबॉल टैक्टिक्स बोर्ड",
     slug: "football-tactics-board",
   },

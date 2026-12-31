@@ -1,0 +1,4 @@
+{
+  "name": "Simulador de classificação de futebol",
+  "description": "Insira os placares para classificar de 2 a 12 times por pontos, saldo de gols e gols marcados. Simule a fase de grupos e baixe a tabela de classificação em CSV."
+}

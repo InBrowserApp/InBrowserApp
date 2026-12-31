@@ -1,0 +1,4 @@
+{
+  "name": "Simulatore di classifica di calcio",
+  "description": "Inserisci i risultati e classifica da 2 a 12 squadre per punti, differenza reti e gol fatti. Simula la fase a gironi e scarica la classifica in CSV."
+}

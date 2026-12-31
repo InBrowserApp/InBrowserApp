@@ -2844,6 +2844,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "Voetbalstand berekenen",
+    slug: "football-league-table-calculator",
+  },
+  {
+    category: "games",
     name: "Tactiekbord voor voetbal",
     slug: "football-tactics-board",
   },

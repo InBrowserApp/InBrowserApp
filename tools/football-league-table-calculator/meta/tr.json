@@ -1,0 +1,4 @@
+{
+  "name": "Futbol Puan Durumu Hesaplama",
+  "description": "Maç sonuçlarını girerek 2 ila 12 takımı puan, averaj ve atılan gol sayısına göre sıralayın. Grup aşamasında farklı sonuçları deneyin ve puan tablosunu CSV olarak indirin."
+}

@@ -2844,6 +2844,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "Simulador de classificação de futebol",
+    slug: "football-league-table-calculator",
+  },
+  {
+    category: "games",
     name: "Quadro tático de futebol",
     slug: "football-tactics-board",
   },

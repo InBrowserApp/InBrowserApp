@@ -2844,6 +2844,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "サッカーリーグ順位表シミュレーター",
+    slug: "football-league-table-calculator",
+  },
+  {
+    category: "games",
     name: "サッカー戦術ボード",
     slug: "football-tactics-board",
   },

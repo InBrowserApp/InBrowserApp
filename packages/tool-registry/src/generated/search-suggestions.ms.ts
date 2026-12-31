@@ -2844,6 +2844,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "Kalkulator Kedudukan Liga Bola Sepak",
+    slug: "football-league-table-calculator",
+  },
+  {
+    category: "games",
     name: "Papan Taktik Bola Sepak",
     slug: "football-tactics-board",
   },

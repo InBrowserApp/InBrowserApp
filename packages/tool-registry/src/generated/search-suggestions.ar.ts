@@ -2844,6 +2844,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "حاسبة ترتيب دوري كرة القدم",
+    slug: "football-league-table-calculator",
+  },
+  {
+    category: "games",
     name: "لوحة تكتيكية لكرة القدم",
     slug: "football-tactics-board",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de clasificación de fútbol",
+  "description": "Introduce los resultados y clasifica de 2 a 12 equipos por puntos, diferencia de goles y goles a favor. Simula la fase de grupos y descarga la clasificación en CSV."
+}

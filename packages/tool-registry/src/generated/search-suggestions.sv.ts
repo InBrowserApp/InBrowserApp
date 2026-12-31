@@ -2844,6 +2844,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "Tabellräknare för fotboll",
+    slug: "football-league-table-calculator",
+  },
+  {
+    category: "games",
     name: "Taktiktavla för fotboll",
     slug: "football-tactics-board",
   },
