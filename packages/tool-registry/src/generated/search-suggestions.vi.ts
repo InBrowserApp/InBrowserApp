@@ -8543,6 +8543,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "yarn-calculator",
   },
   {
+    category: "math",
+    name: "Công cụ quy đổi lượng men nở làm bánh",
+    slug: "yeast-converter",
+  },
+  {
     category: "web",
     name: "Chuyển danh sách kênh YouTube đã đăng ký sang OPML",
     slug: "youtube-subscriptions-to-opml",

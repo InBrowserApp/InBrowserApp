@@ -8543,6 +8543,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "yarn-calculator",
   },
   {
+    category: "math",
+    name: "Jästkalkylator – räkna om färsk jäst och torrjäst",
+    slug: "yeast-converter",
+  },
+  {
     category: "web",
     name: "YouTube-prenumerationer till OPML",
     slug: "youtube-subscriptions-to-opml",

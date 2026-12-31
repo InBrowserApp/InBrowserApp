@@ -8543,6 +8543,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "yarn-calculator",
   },
   {
+    category: "math",
+    name: "Conversor de fermento biológico fresco e seco",
+    slug: "yeast-converter",
+  },
+  {
     category: "web",
     name: "Converter inscrições do YouTube em OPML",
     slug: "youtube-subscriptions-to-opml",

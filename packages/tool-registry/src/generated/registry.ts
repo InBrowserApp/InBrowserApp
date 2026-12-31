@@ -230694,6 +230694,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "yeast-converter",
+    category: "math",
+    icon: "wheat",
+    tags: [
+      "yeast conversion calculator",
+      "fresh yeast to dry yeast",
+      "active dry yeast",
+      "instant yeast",
+      "cake yeast",
+      "yeast teaspoons to grams",
+      "yeast packets",
+      "baking",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تحويل مقادير الخميرة",
+        description:
+          "حوّل بين الخميرة الطازجة والجافة النشطة والفورية حسب الوزن. قارن المقادير بالغرام والأونصة، وللخميرة الجافة بالملاعق الصغيرة والأكياس بوزن 7 غرامات.",
+      },
+      de: {
+        name: "Hefe umrechnen – Frischhefe, Trockenhefe und Instanthefe",
+        description:
+          "Rechne Frischhefe, aktive Trockenhefe und Instanthefe nach Gewicht um. Vergleiche Gramm und Unzen sowie bei Trockenhefe Teelöffel und 7-g-Päckchen.",
+      },
+      en: {
+        name: "Yeast Converter",
+        description:
+          "Convert fresh yeast, active dry yeast and instant yeast by weight. See grams and ounces side by side, plus teaspoons and 7 g packets for dry yeast.",
+      },
+      es: {
+        name: "Conversor de levadura fresca y seca",
+        description:
+          "Convierte por peso entre levadura fresca, seca activa e instantánea. Compara gramos y onzas y consulta las equivalencias de levadura seca en cucharaditas y sobres de 7 g.",
+      },
+      fr: {
+        name: "Convertisseur de levure fraîche et sèche",
+        description:
+          "Calculez les équivalences entre levure fraîche, sèche active et instantanée. Comparez les poids en grammes et en onces et les quantités de levure sèche en cuillères à café et en sachets de 7 g.",
+      },
+      he: {
+        name: "מחשבון המרת שמרים",
+        description:
+          "המירו לפי משקל בין שמרים טריים, שמרים יבשים פעילים ושמרי אינסטנט. השוו כמויות בגרמים ובאונקיות, ולשמרים יבשים גם בכפיות ובשקיות של 7 גרם.",
+      },
+      hi: {
+        name: "यीस्ट की मात्रा बदलने का कैलकुलेटर",
+        description:
+          "वज़न के हिसाब से ताज़ा यीस्ट, एक्टिव ड्राई यीस्ट और इंस्टेंट यीस्ट की बराबर मात्राएँ निकालें। ग्राम और औंस के साथ सूखे यीस्ट के लिए छोटी चम्मच और 7 ग्राम के पैकेट में भी मात्रा देखें।",
+      },
+      id: {
+        name: "Kalkulator Konversi Ragi",
+        description:
+          "Konversikan takaran ragi segar, ragi kering aktif, dan ragi instan berdasarkan berat. Bandingkan gram dan ounce (oz), serta sendok teh dan saset 7 g untuk ragi kering.",
+      },
+      it: {
+        name: "Convertitore di lievito di birra fresco e secco",
+        description:
+          "Calcola le equivalenze tra lievito di birra fresco, secco attivo e secco istantaneo. Confronta grammi e once e, per il lievito secco, cucchiaini e bustine da 7 g.",
+      },
+      ja: {
+        name: "パン用イーストの分量換算ツール",
+        description:
+          "生イースト、アクティブドライイースト、インスタントドライイーストの分量を重さで換算。グラムとオンスを並べて表示し、乾燥タイプは小さじの杯数と7 g入りの袋数も確認できます。",
+      },
+      ko: {
+        name: "제빵용 이스트 분량 환산기",
+        description:
+          "생이스트, 액티브 드라이이스트, 인스턴트 드라이이스트의 분량을 무게로 환산하세요. 그램과 온스를 나란히 보고 건조 이스트는 티스푼과 7 g짜리 봉지 단위로도 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Penukaran Sukatan Yis",
+        description:
+          "Tukar sukatan antara yis segar, yis kering aktif dan yis segera mengikut berat. Bandingkan gram dan auns serta sukatan sudu teh dan paket 7 g untuk yis kering.",
+      },
+      nl: {
+        name: "Gist omrekenen – verse gist, droge gist en instantgist",
+        description:
+          "Reken verse gist, actieve droge gist en instantgist om op gewicht. Vergelijk gram en ounces en bekijk voor droge gist ook theelepels en zakjes van 7 g.",
+      },
+      no: {
+        name: "Gjærkalkulator – regn om fersk gjær og tørrgjær",
+        description:
+          "Regn om mellom fersk gjær, aktiv tørrgjær og instantgjær etter vekt. Se gram og unser side om side, og for tørrgjær også teskjeer og poser på 7 g.",
+      },
+      pl: {
+        name: "Przelicznik drożdży świeżych, suchych i instant",
+        description:
+          "Przelicz wagę drożdży świeżych, aktywnych suchych i instant. Porównaj gramy i uncje, a dla drożdży suszonych także łyżeczki i saszetki po 7 g.",
+      },
+      pt: {
+        name: "Conversor de fermento biológico fresco e seco",
+        description:
+          "Converta o peso entre fermento biológico fresco, seco ativo e seco instantâneo. Compare gramas e onças e veja as medidas do fermento seco em colheres de chá e sachês de 7 g.",
+      },
+      ru: {
+        name: "Калькулятор замены свежих и сухих дрожжей",
+        description:
+          "Пересчитайте вес свежих, сухих активных и быстродействующих дрожжей. Сравните граммы и унции, а для сухих дрожжей ещё и чайные ложки и пакетики по 7 г.",
+      },
+      sv: {
+        name: "Jästkalkylator – räkna om färsk jäst och torrjäst",
+        description:
+          "Räkna om mellan färsk jäst, aktiv torrjäst och instantjäst efter vikt. Se gram och uns sida vid sida och för torrjäst även teskedar och påsar om 7 g.",
+      },
+      th: {
+        name: "เครื่องคำนวณปริมาณยีสต์ทดแทน",
+        description:
+          "แปลงปริมาณยีสต์สด ยีสต์แห้งแอคทีฟ และยีสต์อินสแตนท์ตามน้ำหนัก ดูผลเป็นกรัมและออนซ์เทียบกัน สำหรับยีสต์แห้งยังดูเป็นช้อนชาและจำนวนซองขนาด 7 กรัมได้ด้วย",
+      },
+      tr: {
+        name: "Yaş Maya ve Kuru Maya Dönüştürücü",
+        description:
+          "Yaş maya, aktif kuru maya ve instant maya miktarlarını ağırlığa göre dönüştürün. Gram ve ons değerlerini, kuru maya için çay kaşığı ve 7 g’lık paket karşılıklarını görün.",
+      },
+      vi: {
+        name: "Công cụ quy đổi lượng men nở làm bánh",
+        description:
+          "Quy đổi men tươi, men khô hoạt tính và men instant theo khối lượng. Xem kết quả bằng gam và ounce cạnh nhau. Với men khô, bạn còn có thể xem số thìa cà phê và số gói 7 g.",
+      },
+      "zh-CN": {
+        name: "烘焙酵母用量换算器",
+        description:
+          "按重量换算鲜酵母、活性干酵母和即发干酵母的用量，同时查看克数和盎司数。干酵母还可换算成茶匙数或每包 7 克的包数。",
+      },
+      "zh-TW": {
+        name: "烘焙酵母用量換算器",
+        description:
+          "依重量換算新鮮酵母、活性乾酵母和速發乾酵母的用量，同時查看公克數和盎司數。乾酵母還可換算成茶匙數或每包 7 公克的包數。",
+      },
+    },
+    relatedGroups: ["numeric-calculations"],
+    relatedTools: [
+      "bakers-percentage-calculator",
+      "pizza-dough-calculator",
+      "cups-to-grams-converter",
+      "recipe-scaler",
+    ],
+  },
+  {
     slug: "youtube-subscriptions-to-opml",
     category: "web",
     secondaryCategories: ["spreadsheet"],
@@ -462347,6 +462486,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "knitting-gauge-calculator",
       "knitting-crochet-chart-maker",
       "unit-converter",
+    ],
+  },
+  "yeast-converter": {
+    slug: "yeast-converter",
+    category: "math",
+    icon: "wheat",
+    tags: [
+      "yeast conversion calculator",
+      "fresh yeast to dry yeast",
+      "active dry yeast",
+      "instant yeast",
+      "cake yeast",
+      "yeast teaspoons to grams",
+      "yeast packets",
+      "baking",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تحويل مقادير الخميرة",
+        description:
+          "حوّل بين الخميرة الطازجة والجافة النشطة والفورية حسب الوزن. قارن المقادير بالغرام والأونصة، وللخميرة الجافة بالملاعق الصغيرة والأكياس بوزن 7 غرامات.",
+      },
+      de: {
+        name: "Hefe umrechnen – Frischhefe, Trockenhefe und Instanthefe",
+        description:
+          "Rechne Frischhefe, aktive Trockenhefe und Instanthefe nach Gewicht um. Vergleiche Gramm und Unzen sowie bei Trockenhefe Teelöffel und 7-g-Päckchen.",
+      },
+      en: {
+        name: "Yeast Converter",
+        description:
+          "Convert fresh yeast, active dry yeast and instant yeast by weight. See grams and ounces side by side, plus teaspoons and 7 g packets for dry yeast.",
+      },
+      es: {
+        name: "Conversor de levadura fresca y seca",
+        description:
+          "Convierte por peso entre levadura fresca, seca activa e instantánea. Compara gramos y onzas y consulta las equivalencias de levadura seca en cucharaditas y sobres de 7 g.",
+      },
+      fr: {
+        name: "Convertisseur de levure fraîche et sèche",
+        description:
+          "Calculez les équivalences entre levure fraîche, sèche active et instantanée. Comparez les poids en grammes et en onces et les quantités de levure sèche en cuillères à café et en sachets de 7 g.",
+      },
+      he: {
+        name: "מחשבון המרת שמרים",
+        description:
+          "המירו לפי משקל בין שמרים טריים, שמרים יבשים פעילים ושמרי אינסטנט. השוו כמויות בגרמים ובאונקיות, ולשמרים יבשים גם בכפיות ובשקיות של 7 גרם.",
+      },
+      hi: {
+        name: "यीस्ट की मात्रा बदलने का कैलकुलेटर",
+        description:
+          "वज़न के हिसाब से ताज़ा यीस्ट, एक्टिव ड्राई यीस्ट और इंस्टेंट यीस्ट की बराबर मात्राएँ निकालें। ग्राम और औंस के साथ सूखे यीस्ट के लिए छोटी चम्मच और 7 ग्राम के पैकेट में भी मात्रा देखें।",
+      },
+      id: {
+        name: "Kalkulator Konversi Ragi",
+        description:
+          "Konversikan takaran ragi segar, ragi kering aktif, dan ragi instan berdasarkan berat. Bandingkan gram dan ounce (oz), serta sendok teh dan saset 7 g untuk ragi kering.",
+      },
+      it: {
+        name: "Convertitore di lievito di birra fresco e secco",
+        description:
+          "Calcola le equivalenze tra lievito di birra fresco, secco attivo e secco istantaneo. Confronta grammi e once e, per il lievito secco, cucchiaini e bustine da 7 g.",
+      },
+      ja: {
+        name: "パン用イーストの分量換算ツール",
+        description:
+          "生イースト、アクティブドライイースト、インスタントドライイーストの分量を重さで換算。グラムとオンスを並べて表示し、乾燥タイプは小さじの杯数と7 g入りの袋数も確認できます。",
+      },
+      ko: {
+        name: "제빵용 이스트 분량 환산기",
+        description:
+          "생이스트, 액티브 드라이이스트, 인스턴트 드라이이스트의 분량을 무게로 환산하세요. 그램과 온스를 나란히 보고 건조 이스트는 티스푼과 7 g짜리 봉지 단위로도 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Penukaran Sukatan Yis",
+        description:
+          "Tukar sukatan antara yis segar, yis kering aktif dan yis segera mengikut berat. Bandingkan gram dan auns serta sukatan sudu teh dan paket 7 g untuk yis kering.",
+      },
+      nl: {
+        name: "Gist omrekenen – verse gist, droge gist en instantgist",
+        description:
+          "Reken verse gist, actieve droge gist en instantgist om op gewicht. Vergelijk gram en ounces en bekijk voor droge gist ook theelepels en zakjes van 7 g.",
+      },
+      no: {
+        name: "Gjærkalkulator – regn om fersk gjær og tørrgjær",
+        description:
+          "Regn om mellom fersk gjær, aktiv tørrgjær og instantgjær etter vekt. Se gram og unser side om side, og for tørrgjær også teskjeer og poser på 7 g.",
+      },
+      pl: {
+        name: "Przelicznik drożdży świeżych, suchych i instant",
+        description:
+          "Przelicz wagę drożdży świeżych, aktywnych suchych i instant. Porównaj gramy i uncje, a dla drożdży suszonych także łyżeczki i saszetki po 7 g.",
+      },
+      pt: {
+        name: "Conversor de fermento biológico fresco e seco",
+        description:
+          "Converta o peso entre fermento biológico fresco, seco ativo e seco instantâneo. Compare gramas e onças e veja as medidas do fermento seco em colheres de chá e sachês de 7 g.",
+      },
+      ru: {
+        name: "Калькулятор замены свежих и сухих дрожжей",
+        description:
+          "Пересчитайте вес свежих, сухих активных и быстродействующих дрожжей. Сравните граммы и унции, а для сухих дрожжей ещё и чайные ложки и пакетики по 7 г.",
+      },
+      sv: {
+        name: "Jästkalkylator – räkna om färsk jäst och torrjäst",
+        description:
+          "Räkna om mellan färsk jäst, aktiv torrjäst och instantjäst efter vikt. Se gram och uns sida vid sida och för torrjäst även teskedar och påsar om 7 g.",
+      },
+      th: {
+        name: "เครื่องคำนวณปริมาณยีสต์ทดแทน",
+        description:
+          "แปลงปริมาณยีสต์สด ยีสต์แห้งแอคทีฟ และยีสต์อินสแตนท์ตามน้ำหนัก ดูผลเป็นกรัมและออนซ์เทียบกัน สำหรับยีสต์แห้งยังดูเป็นช้อนชาและจำนวนซองขนาด 7 กรัมได้ด้วย",
+      },
+      tr: {
+        name: "Yaş Maya ve Kuru Maya Dönüştürücü",
+        description:
+          "Yaş maya, aktif kuru maya ve instant maya miktarlarını ağırlığa göre dönüştürün. Gram ve ons değerlerini, kuru maya için çay kaşığı ve 7 g’lık paket karşılıklarını görün.",
+      },
+      vi: {
+        name: "Công cụ quy đổi lượng men nở làm bánh",
+        description:
+          "Quy đổi men tươi, men khô hoạt tính và men instant theo khối lượng. Xem kết quả bằng gam và ounce cạnh nhau. Với men khô, bạn còn có thể xem số thìa cà phê và số gói 7 g.",
+      },
+      "zh-CN": {
+        name: "烘焙酵母用量换算器",
+        description:
+          "按重量换算鲜酵母、活性干酵母和即发干酵母的用量，同时查看克数和盎司数。干酵母还可换算成茶匙数或每包 7 克的包数。",
+      },
+      "zh-TW": {
+        name: "烘焙酵母用量換算器",
+        description:
+          "依重量換算新鮮酵母、活性乾酵母和速發乾酵母的用量，同時查看公克數和盎司數。乾酵母還可換算成茶匙數或每包 7 公克的包數。",
+      },
+    },
+    relatedGroups: ["numeric-calculations"],
+    relatedTools: [
+      "bakers-percentage-calculator",
+      "pizza-dough-calculator",
+      "cups-to-grams-converter",
+      "recipe-scaler",
     ],
   },
   "youtube-subscriptions-to-opml": {

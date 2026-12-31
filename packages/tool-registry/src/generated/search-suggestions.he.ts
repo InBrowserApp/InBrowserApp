@@ -8543,6 +8543,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "yarn-calculator",
   },
   {
+    category: "math",
+    name: "מחשבון המרת שמרים",
+    slug: "yeast-converter",
+  },
+  {
     category: "web",
     name: "המרת הרשמות לערוצי YouTube ל־OPML",
     slug: "youtube-subscriptions-to-opml",
