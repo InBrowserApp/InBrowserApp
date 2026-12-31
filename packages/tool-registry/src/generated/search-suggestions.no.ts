@@ -8518,6 +8518,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "yarn-calculator",
   },
   {
+    category: "web",
+    name: "YouTube-abonnementer til OPML",
+    slug: "youtube-subscriptions-to-opml",
+  },
+  {
     category: "video",
     name: "Statistikk for YouTube-seerloggen",
     slug: "youtube-watch-history-stats",

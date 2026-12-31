@@ -1,0 +1,4 @@
+{
+  "name": "تحويل اشتراكات YouTube إلى OPML",
+  "description": "حوّل ملف subscriptions.csv من Google Takeout إلى OPML لقارئ خلاصات RSS. حدّد قنوات YouTube وأزل التكرارات وانسخ روابط الخلاصات في متصفحك."
+}

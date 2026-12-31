@@ -1,0 +1,4 @@
+{
+  "name": "Convertire le iscrizioni YouTube in OPML",
+  "description": "Converti il file subscriptions.csv di Google Takeout in OPML per il tuo lettore RSS. Seleziona i canali YouTube, elimina i duplicati e copia gli URL dei feed nel browser."
+}

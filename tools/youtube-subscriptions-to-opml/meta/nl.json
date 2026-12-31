@@ -1,0 +1,4 @@
+{
+  "name": "YouTube-abonnementen naar OPML",
+  "description": "Zet subscriptions.csv uit Google Takeout om naar OPML voor je RSS-lezer. Kies YouTube-kanalen, verwijder dubbele vermeldingen en kopieer feed-URL’s in je browser."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển danh sách kênh YouTube đã đăng ký sang OPML",
+  "description": "Chuyển subscriptions.csv từ Google Takeout sang OPML để nhập vào trình đọc RSS. Chọn kênh YouTube, loại bỏ mục trùng lặp và sao chép URL nguồn cấp ngay trong trình duyệt."
+}

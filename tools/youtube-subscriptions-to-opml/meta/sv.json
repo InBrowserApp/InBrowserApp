@@ -1,0 +1,4 @@
+{
+  "name": "YouTube-prenumerationer till OPML",
+  "description": "Gör om subscriptions.csv från Google Takeout till OPML för din RSS-läsare. Välj YouTube-kanaler, ta bort dubbletter och kopiera flödesadresser i webbläsaren."
+}

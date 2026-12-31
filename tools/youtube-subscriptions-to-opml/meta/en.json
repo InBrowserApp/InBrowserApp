@@ -1,0 +1,4 @@
+{
+  "name": "YouTube Subscriptions to OPML",
+  "description": "Convert subscriptions.csv from Google Takeout to OPML for your RSS reader. Select YouTube channels, remove duplicates and copy feed URLs in your browser."
+}

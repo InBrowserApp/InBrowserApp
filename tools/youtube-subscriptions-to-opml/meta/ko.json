@@ -1,0 +1,4 @@
+{
+  "name": "YouTube 구독 목록을 OPML로 변환",
+  "description": "Google Takeout의 subscriptions.csv를 RSS 리더용 OPML로 변환하세요. 브라우저에서 YouTube 채널을 선택하고 중복을 제거한 뒤 피드 URL을 복사할 수 있습니다."
+}
