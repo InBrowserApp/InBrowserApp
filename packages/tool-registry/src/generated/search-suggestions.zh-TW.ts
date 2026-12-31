@@ -3128,6 +3128,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "google-shopping-feed-validator",
   },
   {
+    category: "spreadsheet",
+    name: "Google Tasks 轉 CSV",
+    slug: "google-tasks-to-csv",
+  },
+  {
     category: "finance",
     name: "戈登成長模型計算機",
     slug: "gordon-growth-model-calculator",

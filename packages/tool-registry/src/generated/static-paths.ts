@@ -57502,6 +57502,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "google-tasks-to-csv",
+    language: "ar",
+  },
+  {
+    slug: "google-tasks-to-csv",
+    language: "de",
+  },
+  {
+    slug: "google-tasks-to-csv",
+    language: "en",
+  },
+  {
+    slug: "google-tasks-to-csv",
+    language: "es",
+  },
+  {
+    slug: "google-tasks-to-csv",
+    language: "fr",
+  },
+  {
+    slug: "google-tasks-to-csv",
+    language: "he",
+  },
+  {
+    slug: "google-tasks-to-csv",
+    language: "hi",
+  },
+  {
+    slug: "google-tasks-to-csv",
+    language: "id",
+  },
+  {
+    slug: "google-tasks-to-csv",
+    language: "it",
+  },
+  {
+    slug: "google-tasks-to-csv",
+    language: "ja",
+  },
+  {
+    slug: "google-tasks-to-csv",
+    language: "ko",
+  },
+  {
+    slug: "google-tasks-to-csv",
+    language: "ms",
+  },
+  {
+    slug: "google-tasks-to-csv",
+    language: "nl",
+  },
+  {
+    slug: "google-tasks-to-csv",
+    language: "no",
+  },
+  {
+    slug: "google-tasks-to-csv",
+    language: "pl",
+  },
+  {
+    slug: "google-tasks-to-csv",
+    language: "pt",
+  },
+  {
+    slug: "google-tasks-to-csv",
+    language: "ru",
+  },
+  {
+    slug: "google-tasks-to-csv",
+    language: "sv",
+  },
+  {
+    slug: "google-tasks-to-csv",
+    language: "th",
+  },
+  {
+    slug: "google-tasks-to-csv",
+    language: "tr",
+  },
+  {
+    slug: "google-tasks-to-csv",
+    language: "vi",
+  },
+  {
+    slug: "google-tasks-to-csv",
+    language: "zh-CN",
+  },
+  {
+    slug: "google-tasks-to-csv",
+    language: "zh-TW",
+  },
+  {
     slug: "gordon-growth-model-calculator",
     language: "ar",
   },

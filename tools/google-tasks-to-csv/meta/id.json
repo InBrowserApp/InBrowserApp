@@ -1,0 +1,4 @@
+{
+  "name": "Konverter Google Tasks ke CSV",
+  "description": "Ubah Tasks.json dari Google Takeout menjadi CSV untuk Excel atau Google Sheets. Pertahankan daftar tugas, tugas induk, catatan, status penyelesaian, tenggat, dan jadwal mulai."
+}

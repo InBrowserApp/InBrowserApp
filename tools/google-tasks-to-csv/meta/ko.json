@@ -1,0 +1,4 @@
+{
+  "name": "Google Tasks를 CSV로 변환",
+  "description": "Google 테이크아웃의 Tasks.json을 Excel이나 Google Sheets용 CSV로 변환하세요. 할 일 목록, 상위 할 일, 메모, 완료 상태, 기한, 시작 예정 시간을 유지합니다."
+}

@@ -81785,6 +81785,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "google-tasks-to-csv",
+    category: "spreadsheet",
+    secondaryCategories: ["json"],
+    icon: "list-todo",
+    tags: [
+      "Google Tasks to CSV",
+      "Google Takeout",
+      "Tasks.json",
+      "export tasks to Excel",
+      "task lists",
+      "subtasks",
+      "Google Sheets",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل مهام Google إلى CSV",
+        description:
+          "حوّل ملف Tasks.json من Google Takeout إلى CSV لفتحه في Excel أو جداول بيانات Google. احتفظ بقوائم المهام والمهام الرئيسية والملاحظات وحالة الإنجاز وتواريخ الاستحقاق ومواعيد البدء المجدولة.",
+      },
+      de: {
+        name: "Google Tasks als CSV exportieren",
+        description:
+          "Wandle Tasks.json aus Google Datenexport in eine CSV für Excel oder Google Tabellen um. Listen, übergeordnete Aufgaben, Notizen, Status, Fristen und Startzeiten bleiben erhalten.",
+      },
+      en: {
+        name: "Google Tasks to CSV",
+        description:
+          "Convert Tasks.json from Google Takeout to CSV for Excel or Google Sheets. Keep task lists, parent tasks, notes, completion status, due dates and scheduled starts.",
+      },
+      es: {
+        name: "Convertir Google Tasks a CSV",
+        description:
+          "Convierte Tasks.json de Google Takeout a CSV para Excel u Hojas de cálculo de Google. Conserva listas, tareas principales, notas, estados, fechas de vencimiento e inicios programados.",
+      },
+      fr: {
+        name: "Convertir Google Tasks en CSV",
+        description:
+          "Convertissez Tasks.json de Google Takeout en CSV pour Excel ou Google Sheets. Conservez les listes, les tâches parentes, les notes, les états d’avancement, les échéances et les débuts prévus.",
+      },
+      he: {
+        name: "המרת Google Tasks ל־CSV",
+        description:
+          "המירו את Tasks.json מ־Google Takeout לקובץ CSV עבור Excel או Google Sheets. שמרו על רשימות המשימות, משימות האב, ההערות, סטטוס ההשלמה, תאריכי היעד ומועדי ההתחלה המתוכננים.",
+      },
+      hi: {
+        name: "Google Tasks से CSV कन्वर्टर",
+        description:
+          "Google Takeout की Tasks.json फ़ाइल को Excel या Google Sheets के लिए CSV में बदलें। टास्क की सूचियाँ, मुख्य टास्क, नोट, काम पूरा होने की स्थिति, आखिरी तारीखें और शुरू करने का तय समय बनाए रखें।",
+      },
+      id: {
+        name: "Konverter Google Tasks ke CSV",
+        description:
+          "Ubah Tasks.json dari Google Takeout menjadi CSV untuk Excel atau Google Sheets. Pertahankan daftar tugas, tugas induk, catatan, status penyelesaian, tenggat, dan jadwal mulai.",
+      },
+      it: {
+        name: "Convertire Google Tasks in CSV",
+        description:
+          "Converti Tasks.json di Google Takeout in CSV per Excel o Fogli Google. Mantieni elenchi, attività principali, note, stato di completamento, scadenze e orari di inizio programmati.",
+      },
+      ja: {
+        name: "Google ToDo リストをCSVに変換",
+        description:
+          "Google データ エクスポートの Tasks.json をExcelやGoogle スプレッドシート用のCSVに変換。リスト、親タスク、メモ、完了状況、期限、開始予定日時を保持します。",
+      },
+      ko: {
+        name: "Google Tasks를 CSV로 변환",
+        description:
+          "Google 테이크아웃의 Tasks.json을 Excel이나 Google Sheets용 CSV로 변환하세요. 할 일 목록, 상위 할 일, 메모, 완료 상태, 기한, 시작 예정 시간을 유지합니다.",
+      },
+      ms: {
+        name: "Penukar Google Tasks kepada CSV",
+        description:
+          "Tukar Tasks.json daripada Google Takeout kepada CSV untuk Excel atau Google Sheets. Kekalkan senarai tugasan, tugasan induk, nota, status penyelesaian, tarikh akhir dan waktu mula yang dijadualkan.",
+      },
+      nl: {
+        name: "Google Tasks exporteren naar CSV",
+        description:
+          "Zet Tasks.json uit Google Takeout om naar CSV voor Excel of Google Spreadsheets. Behoud lijsten, hoofdtaken, notities, status, deadlines en geplande starttijden.",
+      },
+      no: {
+        name: "Eksporter Google Huskeliste til CSV",
+        description:
+          "Gjør om Tasks.json fra Google Takeout til CSV for Excel eller Google Regneark. Behold lister, overordnede gjøremål, notater, status, frister og planlagte starttider.",
+      },
+      pl: {
+        name: "Eksport Listy zadań Google do CSV",
+        description:
+          "Zamień Tasks.json z Google Takeout na CSV do Excela lub Arkuszy Google. Zachowaj listy, zadania nadrzędne, notatki, stan realizacji, terminy i planowane daty rozpoczęcia.",
+      },
+      pt: {
+        name: "Converter Google Tarefas em CSV",
+        description:
+          "Converta o arquivo Tasks.json do Google Takeout em CSV para Excel ou Planilhas Google. Mantenha listas, tarefas principais, notas, status de conclusão, prazos e horários de início agendados.",
+      },
+      ru: {
+        name: "Экспорт Google Задач в CSV",
+        description:
+          "Преобразуйте Tasks.json из Google Архиватора в CSV для Excel или Google Таблиц. Сохраните списки, родительские задачи, заметки, статус, сроки и время начала.",
+      },
+      sv: {
+        name: "Exportera Google Tasks till CSV",
+        description:
+          "Konvertera Tasks.json från Google Takeout till CSV för Excel eller Google Kalkylark. Behåll listor, huvuduppgifter, anteckningar, status, förfallodatum och planerade starttider.",
+      },
+      th: {
+        name: "แปลง Google Tasks เป็น CSV",
+        description:
+          "แปลง Tasks.json จาก Google Takeout เป็น CSV สำหรับ Excel หรือ Google ชีต โดยเก็บรายการงาน งานหลัก โน้ต สถานะงาน วันครบกำหนด และเวลาเริ่มตามแผน",
+      },
+      tr: {
+        name: "Google Görevler’i CSV’ye Dönüştür",
+        description:
+          "Google Takeout’tan aldığınız Tasks.json dosyasını Excel veya Google E-Tablolar için CSV’ye dönüştürün. Listeleri, üst görevleri, notları, tamamlanma durumunu, son tarihleri ve planlanan başlangıçları koruyun.",
+      },
+      vi: {
+        name: "Chuyển Google Tasks sang CSV",
+        description:
+          "Chuyển Tasks.json từ Google Takeout sang CSV cho Excel hoặc Google Trang tính. Giữ lại danh sách việc cần làm, việc chính, ghi chú, trạng thái hoàn thành, hạn chót và thời gian dự kiến bắt đầu.",
+      },
+      "zh-CN": {
+        name: "Google Tasks 转 CSV",
+        description:
+          "将 Google 导出（Takeout）中的 Tasks.json 转为可在 Excel 或 Google 表格中打开的 CSV，保留任务列表、父任务、备注、完成状态、截止日期和计划开始时间。",
+      },
+      "zh-TW": {
+        name: "Google Tasks 轉 CSV",
+        description:
+          "將 Google 匯出（Takeout）中的 Tasks.json 轉成 Excel 或 Google 試算表可開啟的 CSV，保留工作清單、上層工作、備註、完成狀態、截止日期和預定開始時間。",
+      },
+    },
+  },
+  {
     slug: "gordon-growth-model-calculator",
     category: "finance",
     icon: "chart-line",

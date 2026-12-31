@@ -1,0 +1,4 @@
+{
+  "name": "Exportera Google Tasks till CSV",
+  "description": "Konvertera Tasks.json från Google Takeout till CSV för Excel eller Google Kalkylark. Behåll listor, huvuduppgifter, anteckningar, status, förfallodatum och planerade starttider."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Google Tasks als CSV exportieren",
+  "description": "Wandle Tasks.json aus Google Datenexport in eine CSV für Excel oder Google Tabellen um. Listen, übergeordnete Aufgaben, Notizen, Status, Fristen und Startzeiten bleiben erhalten."
+}

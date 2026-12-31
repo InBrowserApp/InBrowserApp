@@ -1,0 +1,4 @@
+{
+  "name": "แปลง Google Tasks เป็น CSV",
+  "description": "แปลง Tasks.json จาก Google Takeout เป็น CSV สำหรับ Excel หรือ Google ชีต โดยเก็บรายการงาน งานหลัก โน้ต สถานะงาน วันครบกำหนด และเวลาเริ่มตามแผน"
+}
