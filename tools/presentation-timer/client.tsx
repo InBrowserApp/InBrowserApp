@@ -57,7 +57,10 @@ export default function PresentationTimer({
       setElapsed(elapsed ?? 0)
     }
   }
-  const current = valid ? display(total, warning, elapsed ?? 0) : null
+  const current =
+    errors.minutes || errors.seconds
+      ? null
+      : display(total, errors.warning ? 0 : warning, elapsed ?? 0)
   const clock = current?.clock ?? "––:––"
   const phase = current?.phase ?? "remaining"
   function board(expanded: boolean) {
@@ -91,7 +94,7 @@ export default function PresentationTimer({
             role="timer"
             dir="ltr"
             aria-label={m[phase]}
-            className="font-mono leading-none font-semibold tracking-tight tabular-nums"
+            className="grid h-[min(29cqw,42dvh)] place-items-center font-mono leading-none font-semibold tracking-tight tabular-nums"
             style={{ fontSize: "min(" + 145 / clock.length + "cqw, 42dvh)" }}
           >
             {clock}
@@ -210,9 +213,11 @@ export default function PresentationTimer({
           {field("seconds")}
         </div>
         {field("warning")}
-        <p className="text-sm text-muted-foreground">
-          {active ? m.edit : m.hint}
-        </p>
+        {!errors.warning && (
+          <p className="text-sm text-muted-foreground">
+            {active ? m.edit : m.hint}
+          </p>
+        )}
       </fieldset>
       <dialog
         ref={full.dialog}
