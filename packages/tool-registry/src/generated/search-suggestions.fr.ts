@@ -7288,6 +7288,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "storyboard-editor",
   },
   {
+    category: "spreadsheet",
+    name: "Statistiques des activités Strava",
+    slug: "strava-activity-stats",
+  },
+  {
     category: "finance",
     name: "Rapprochement des virements Stripe",
     slug: "stripe-payout-reconciliation",

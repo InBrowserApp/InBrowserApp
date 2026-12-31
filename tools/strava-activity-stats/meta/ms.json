@@ -1,0 +1,4 @@
+{
+  "name": "Statistik Aktiviti Strava",
+  "description": "Analisis fail activities.csv Strava mengikut tahun dan jenis sukan. Bandingkan jarak, masa bergerak dan jumlah pendakian tanpa memautkan akaun. Pilih kilometer atau batu."
+}

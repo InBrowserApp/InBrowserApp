@@ -1,0 +1,4 @@
+{
+  "name": "Statistiques des activités Strava",
+  "description": "Analysez votre fichier activities.csv de Strava par année et par sport. Comparez distance, durée de déplacement et dénivelé positif en unités métriques ou impériales sans connecter votre compte."
+}

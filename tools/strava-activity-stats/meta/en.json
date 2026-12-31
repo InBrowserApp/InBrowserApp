@@ -1,0 +1,4 @@
+{
+  "name": "Strava Activity Stats",
+  "description": "Analyze your Strava activities.csv by year and sport. Compare distance, moving time and elevation gain in kilometers or miles without connecting your account."
+}
