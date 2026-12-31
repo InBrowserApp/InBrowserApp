@@ -1362,6 +1362,7 @@
     "@tool/screenshot-redactor": "workspace:*",
     "@tool/screenshot-stitcher": "workspace:*",
     "@tool/scrypt-key-derivation": "workspace:*",
+    "@tool/sealant-calculator": "workspace:*",
     "@tool/seamless-texture-maker": "workspace:*",
     "@tool/secret-santa-generator": "workspace:*",
     "@tool/seed-starting-calculator": "workspace:*",

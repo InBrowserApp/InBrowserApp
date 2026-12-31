@@ -6778,6 +6778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scrypt-key-derivation",
   },
   {
+    category: "math",
+    name: "Kalkulator Keperluan Bahan Pengedap dan Silikon",
+    slug: "sealant-calculator",
+  },
+  {
     category: "image",
     name: "Pembuat Tekstur Lancar",
     slug: "seamless-texture-maker",

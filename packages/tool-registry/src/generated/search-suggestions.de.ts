@@ -6778,6 +6778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scrypt-key-derivation",
   },
   {
+    category: "math",
+    name: "Silikon- und Dichtstoffbedarf berechnen",
+    slug: "sealant-calculator",
+  },
+  {
     category: "image",
     name: "Nahtlose Textur erstellen",
     slug: "seamless-texture-maker",

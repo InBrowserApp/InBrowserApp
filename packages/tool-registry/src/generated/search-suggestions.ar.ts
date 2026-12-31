@@ -6778,6 +6778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scrypt-key-derivation",
   },
   {
+    category: "math",
+    name: "حاسبة كمية السيليكون ومانع التسرب",
+    slug: "sealant-calculator",
+  },
+  {
     category: "image",
     name: "مولّد خامات بلا فواصل",
     slug: "seamless-texture-maker",

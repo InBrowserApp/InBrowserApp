@@ -6778,6 +6778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scrypt-key-derivation",
   },
   {
+    category: "math",
+    name: "Kitverbruik berekenen",
+    slug: "sealant-calculator",
+  },
+  {
     category: "image",
     name: "Naadloze textuur maken",
     slug: "seamless-texture-maker",

@@ -6778,6 +6778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scrypt-key-derivation",
   },
   {
+    category: "math",
+    name: "Công cụ tính lượng keo trám khe",
+    slug: "sealant-calculator",
+  },
+  {
     category: "image",
     name: "Công cụ tạo họa tiết liền mạch",
     slug: "seamless-texture-maker",

@@ -6778,6 +6778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scrypt-key-derivation",
   },
   {
+    category: "math",
+    name: "Beregn forbruk av silikon og fugemasse",
+    slug: "sealant-calculator",
+  },
+  {
     category: "image",
     name: "Lag sømløs tekstur",
     slug: "seamless-texture-maker",
