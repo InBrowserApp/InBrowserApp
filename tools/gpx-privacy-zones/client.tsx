@@ -1,5 +1,9 @@
 import { useMemo, useRef, useState } from "react"
-import { writeGpxTracks, type GpxPoint } from "@workspace/geospatial/gpx"
+import {
+  readGpxFile,
+  writeGpxTracks,
+  type GpxPoint,
+} from "@workspace/geospatial/gpx"
 import { FileDropPicker } from "@workspace/ui/components/tool/file-drop-picker"
 import { OfflineMap } from "@workspace/ui/components/tool/offline-map"
 import { Button } from "@workspace/ui/components/ui/button"
@@ -16,10 +20,18 @@ type Source = { tracks: Track[]; name: string; key: number }
 
 function Editor({ messages: m, lang, tracks }: Props & { tracks: Track[] }) {
   const [active, setActive] = useState(0)
-  const [radius, setRadius] = useState(200)
-  const [extra, setExtra] = useState<GpxPoint>()
-  const [picking, setPicking] = useState(false)
-  const [preview, setPreview] = useState(false)
+  const [settings, setSettings] = useState<
+    Record<number, { radius: number; extra?: GpxPoint }>
+  >({})
+  const { radius, extra } = settings[active] ?? { radius: 200 }
+  function update(radius: number, extra?: GpxPoint) {
+    setSettings({ ...settings, [active]: { radius, extra } })
+  }
+  const [mode, setMode] = useState<"original" | "preview" | "picking">(
+    "original"
+  )
+  const preview = mode === "preview"
+  const picking = mode === "picking"
   const track = tracks[active]!
   const result = useMemo(
     () => redact(track, radius, extra),
@@ -52,9 +64,7 @@ function Editor({ messages: m, lang, tracks }: Props & { tracks: Track[] }) {
                 value={active}
                 onChange={(event) => {
                   setActive(Number(event.target.value))
-                  setExtra(undefined)
-                  setPicking(false)
-                  setPreview(false)
+                  setMode("original")
                 }}
               >
                 {tracks.map((_, i) => (
@@ -80,7 +90,7 @@ function Editor({ messages: m, lang, tracks }: Props & { tracks: Track[] }) {
               max={2000}
               step={25}
               value={radius}
-              onChange={(event) => setRadius(event.target.valueAsNumber)}
+              onChange={(event) => update(event.target.valueAsNumber, extra)}
             />
           </label>
           <p className="text-muted-foreground">{m.hint}</p>
@@ -88,11 +98,8 @@ function Editor({ messages: m, lang, tracks }: Props & { tracks: Track[] }) {
             variant="outline"
             className="h-auto min-h-11 whitespace-normal"
             onClick={() => {
-              if (extra) setExtra(undefined)
-              else {
-                setPicking(!picking)
-                setPreview(false)
-              }
+              if (extra) update(radius)
+              else setMode(picking ? "original" : "picking")
             }}
           >
             {extra ? m.remove : picking ? m.cancel : m.add}
@@ -111,7 +118,7 @@ function Editor({ messages: m, lang, tracks }: Props & { tracks: Track[] }) {
                 disabled={picking}
                 variant={selected ? "outline" : "ghost"}
                 className="h-auto min-h-10 whitespace-normal"
-                onClick={() => setPreview(key === "preview")}
+                onClick={() => setMode(key)}
               >
                 {m[key]}
               </Button>
@@ -133,8 +140,8 @@ function Editor({ messages: m, lang, tracks }: Props & { tracks: Track[] }) {
             onPosition={
               picking
                 ? ([lon, lat]) => {
-                    setExtra({ lon, lat })
-                    setPicking(false)
+                    update(radius, { lon, lat })
+                    setMode("original")
                   }
                 : undefined
             }
@@ -185,7 +192,7 @@ export default function Client({ messages, lang }: Props) {
       return
     }
     try {
-      const text = typeof input === "string" ? input : await input.text()
+      const text = typeof input === "string" ? input : await readGpxFile(input)
       if (key !== readId.current) return
       const tracks = readTracks(text)
       if (tracks.length)

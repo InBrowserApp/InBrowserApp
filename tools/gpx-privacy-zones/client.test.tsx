@@ -20,7 +20,10 @@ vi.mock("@workspace/ui/components/tool/offline-map", () => ({
   ),
 }))
 vi.mock("@workspace/ui/lib/download-blob", () => ({ downloadBlob: vi.fn() }))
-afterEach(cleanup)
+afterEach(() => {
+  cleanup()
+  vi.clearAllMocks()
+})
 const click = (name: string) =>
   fireEvent.click(screen.getByRole("button", { name }))
 it("picks a zone and exports only the retained segments", async () => {
@@ -71,10 +74,48 @@ it("accepts multiple tracks and prevents stale downloads on replacement", async 
   expect(screen.getByRole("alert").textContent).toBe(messages.large)
   await act(async () => {
     const stale = file("old")
-    vi.spyOn(stale, "text").mockRejectedValue(new Error("stale"))
+    vi.spyOn(stale, "arrayBuffer").mockRejectedValue(new Error("stale"))
     choose(stale)
     choose(file("bad"))
     click(messages.example)
   })
   expect(screen.getByRole("slider")).toBeTruthy()
+})
+
+it("restores each track's privacy settings until the file changes", async () => {
+  const { container } = render(<Client messages={messages} lang="en" />)
+  const points = [2.29, 2.3, 2.31, 2.325, 2.34, 2.35, 2.36]
+    .map((lon) => `<trkpt lat="48.85" lon="${lon}"/>`)
+    .join("")
+  const track = `<trk><trkseg>${points}</trkseg></trk>`
+  const xml = `﻿<gpx>${track}${track}</gpx>`
+  const choose = () =>
+    fireEvent.change(container.querySelector("input")!, {
+      target: {
+        files: [
+          new File([Uint16Array.from(xml, (c) => c.charCodeAt(0))], "ride.gpx"),
+        ],
+      },
+    })
+  choose()
+  const selector = await screen.findByRole("combobox")
+  const slider = screen.getByRole("slider")
+  fireEvent.change(slider, { target: { value: "300" } })
+  click(messages.add)
+  fireEvent.click(screen.getByTestId("map"))
+  click(messages.download)
+  fireEvent.change(selector, { target: { value: "1" } })
+  expect(slider).toHaveProperty("value", "200")
+  expect(screen.getByTestId("map").textContent).toBe("3")
+  fireEvent.change(selector, { target: { value: "0" } })
+  expect(slider).toHaveProperty("value", "300")
+  click(messages.download)
+  const [before, after] = await Promise.all(
+    vi.mocked(downloadBlob).mock.calls.map(([file]) => file.text())
+  )
+  expect(before).not.toContain('lon="2.325"')
+  expect(after).toBe(before)
+  choose()
+  expect(await screen.findByRole("slider")).toHaveProperty("value", "200")
+  expect(screen.getByTestId("map").textContent).toBe("3")
 })
