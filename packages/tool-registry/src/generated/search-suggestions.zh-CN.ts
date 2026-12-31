@@ -6533,6 +6533,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "robots-txt-tester",
   },
   {
+    category: "math",
+    name: "Rockport 一英里步行测试计算器",
+    slug: "rockport-walk-test-calculator",
+  },
+  {
     category: "finance",
     name: "净资产收益率与资产收益率计算器",
     slug: "roe-roa-calculator",

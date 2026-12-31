@@ -176243,6 +176243,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "rockport-walk-test-calculator",
+    category: "math",
+    secondaryCategories: ["games"],
+    icon: "footprints",
+    tags: [
+      "Rockport walk test",
+      "Rockport fitness walking test",
+      "one mile walk",
+      "1 mile walk test",
+      "VO2 max calculator",
+      "VO₂ max",
+      "aerobic fitness",
+      "walking",
+      "heart rate",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة اختبار روكبورت للمشي",
+        description:
+          "قدّر أقصى استهلاك للأكسجين (VO₂ max) من زمن مشي ميل واحد ونبضك عند الوصول وعمرك وجنسك ووزنك. أدخل الوزن بالكيلوغرام أو الرطل واعرف وتيرة المشي لكل كيلومتر.",
+      },
+      de: {
+        name: "Rockport-Gehtest-Rechner",
+        description:
+          "Schätze deine VO₂max anhand von Gehzeit über eine Meile, Zielpuls, Alter, Geschlecht und Gewicht. Gib kg oder lb ein und prüfe dein Gehtempo pro Kilometer.",
+      },
+      en: {
+        name: "Rockport Walk Test Calculator",
+        description:
+          "Estimate VO₂ max from your one-mile walk time, finish heart rate, age, sex and weight. Enter kg or lb and check your walking pace per kilometer.",
+      },
+      es: {
+        name: "Calculadora del test de Rockport",
+        description:
+          "Estima tu VO₂ máx. a partir del tiempo que tardas en caminar una milla, tu pulso al terminar, edad, sexo y peso. Introduce el peso en kg o lb y consulta tu ritmo por kilómetro.",
+      },
+      fr: {
+        name: "Calculateur du test de marche de Rockport",
+        description:
+          "Estimez votre VO₂ max à partir de votre temps de marche sur un mile, de votre pouls à l’arrivée, de votre âge, de votre sexe et de votre poids. Saisissez votre poids en kg ou en lb et consultez votre allure au kilomètre.",
+      },
+      he: {
+        name: "מחשבון מבחן ההליכה של רוקפורט",
+        description:
+          "קבלו הערכה של צריכת החמצן המרבית (VO₂ max) לפי זמן הליכה של מייל, דופק בסיום, גיל, מין ומשקל. הזינו משקל בק״ג או בליברות ובדקו את קצב ההליכה לקילומטר.",
+      },
+      hi: {
+        name: "रॉकपोर्ट वॉक टेस्ट कैलकुलेटर",
+        description:
+          "एक मील चलने में लगे समय, अंत की हृदय गति, उम्र, लिंग और वज़न से VO₂ max का अनुमान लगाएँ। वज़न किलो या पाउंड में दर्ज करें और प्रति किलोमीटर चलने का समय देखें।",
+      },
+      id: {
+        name: "Kalkulator Tes Jalan Rockport",
+        description:
+          "Perkirakan VO₂ maks dari waktu jalan satu mil, denyut jantung saat finis, usia, jenis kelamin, dan berat badan. Masukkan berat dalam kg atau lb dan lihat pace per kilometer.",
+      },
+      it: {
+        name: "Calcolatore del test di camminata Rockport",
+        description:
+          "Stima il VO₂ max in base al tempo di camminata su un miglio, alla frequenza cardiaca all’arrivo, all’età, al sesso e al peso. Inserisci il peso in kg o lb e verifica il passo al chilometro.",
+      },
+      ja: {
+        name: "ロックポート歩行テスト計算機",
+        description:
+          "1マイルの歩行時間、ゴール時の心拍数、年齢、性別、体重から最大酸素摂取量（VO₂ max）を推定します。体重はkgまたはlbで入力でき、1kmあたりの歩行ペースも確認できます。",
+      },
+      ko: {
+        name: "록포트 걷기 테스트 계산기",
+        description:
+          "1마일을 걸은 시간과 도착 직후 심박수, 나이, 성별, 체중으로 최대 산소 섭취량(VO₂ max)을 추정하세요. 체중은 kg 또는 lb로 입력하고 1km당 걷기 페이스도 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Ujian Berjalan Rockport",
+        description:
+          "Anggarkan VO₂ maksimum berdasarkan masa berjalan satu batu, kadar denyutan jantung di garisan penamat, umur, jantina dan berat badan. Masukkan berat dalam kg atau lb dan semak rentak setiap kilometer.",
+      },
+      nl: {
+        name: "Rockport-wandeltestcalculator",
+        description:
+          "Schat je VO₂ max met je wandeltijd over één mijl, hartslag bij de finish, leeftijd, geslacht en gewicht. Vul kg of lb in en bekijk je wandeltempo per kilometer.",
+      },
+      no: {
+        name: "Kalkulator for Rockports gangtest",
+        description:
+          "Få et anslag for VO₂ maks ut fra tiden på én engelsk mil, sluttpuls, alder, kjønn og vekt. Oppgi vekten i kg eller lb og se gangtempoet per kilometer.",
+      },
+      pl: {
+        name: "Kalkulator testu marszowego Rockport",
+        description:
+          "Oszacuj VO₂ max na podstawie czasu marszu na milę, tętna na mecie, wieku, płci i masy ciała. Podaj masę w kg lub lb i sprawdź tempo marszu na kilometr.",
+      },
+      pt: {
+        name: "Calculadora do teste de caminhada de Rockport",
+        description:
+          "Estime seu VO₂ máx. com o tempo de caminhada de uma milha, a frequência cardíaca ao final, a idade, o sexo e o peso. Informe o peso em kg ou lb e confira o ritmo por quilômetro.",
+      },
+      ru: {
+        name: "Калькулятор теста ходьбы Рокпорта",
+        description:
+          "Оцените VO₂ max по времени ходьбы на одну милю, пульсу на финише, возрасту, полу и весу. Укажите вес в кг или фунтах и узнайте темп ходьбы на километр.",
+      },
+      sv: {
+        name: "Kalkylator för Rockports gångtest",
+        description:
+          "Uppskatta ditt VO₂ max utifrån gångtid för en engelsk mil, slutpuls, ålder, kön och vikt. Ange vikten i kg eller lb och se ditt gångtempo per kilometer.",
+      },
+      th: {
+        name: "เครื่องคำนวณผลทดสอบการเดิน Rockport",
+        description:
+          "ประเมินค่า VO₂ สูงสุดจากเวลาเดิน 1 ไมล์ อัตราการเต้นของหัวใจเมื่อถึงเส้นชัย อายุ เพศ และน้ำหนัก กรอกน้ำหนักเป็นกิโลกรัมหรือปอนด์แล้วดูเพซการเดินต่อกิโลเมตร",
+      },
+      tr: {
+        name: "Rockport Yürüyüş Testi Hesaplayıcı",
+        description:
+          "Bir mili yürüme süreniz, bitiş nabzınız, yaşınız, cinsiyetiniz ve kilonuzla VO₂ max değerinizi tahmin edin. Kilonuzu kg veya lb olarak girip kilometre başına temponuzu görün.",
+      },
+      vi: {
+        name: "Công cụ tính VO₂ tối đa từ bài đi bộ Rockport",
+        description:
+          "Ước tính VO₂ tối đa từ thời gian đi bộ 1 dặm, nhịp tim khi về đích, tuổi, giới tính và cân nặng. Nhập cân nặng theo kg hoặc lb và xem thời gian đi bộ trung bình mỗi km.",
+      },
+      "zh-CN": {
+        name: "Rockport 一英里步行测试计算器",
+        description:
+          "根据快走一英里的用时、终点心率、年龄、性别和体重估算最大摄氧量（VO₂ max）。体重可用千克或磅输入，还能查看每公里配速。",
+      },
+      "zh-TW": {
+        name: "Rockport 一英里健走測驗計算機",
+        description:
+          "根據健走一英里的時間、終點心率、年齡、性別與體重，估算最大攝氧量（VO₂ max）。體重可用公斤或磅輸入，也能查看每公里配速。",
+      },
+    },
+    relatedTools: [
+      "cooper-test-calculator",
+      "heart-rate-zone-calculator",
+      "running-pace-calculator",
+      "stopwatch",
+    ],
+  },
+  {
     slug: "roe-roa-calculator",
     category: "finance",
     icon: "chart-no-axes-column-increasing",
@@ -405670,6 +405810,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "sitemap-xml-generator",
       "hreflang-checker",
       "url-parser-builder",
+    ],
+  },
+  "rockport-walk-test-calculator": {
+    slug: "rockport-walk-test-calculator",
+    category: "math",
+    secondaryCategories: ["games"],
+    icon: "footprints",
+    tags: [
+      "Rockport walk test",
+      "Rockport fitness walking test",
+      "one mile walk",
+      "1 mile walk test",
+      "VO2 max calculator",
+      "VO₂ max",
+      "aerobic fitness",
+      "walking",
+      "heart rate",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة اختبار روكبورت للمشي",
+        description:
+          "قدّر أقصى استهلاك للأكسجين (VO₂ max) من زمن مشي ميل واحد ونبضك عند الوصول وعمرك وجنسك ووزنك. أدخل الوزن بالكيلوغرام أو الرطل واعرف وتيرة المشي لكل كيلومتر.",
+      },
+      de: {
+        name: "Rockport-Gehtest-Rechner",
+        description:
+          "Schätze deine VO₂max anhand von Gehzeit über eine Meile, Zielpuls, Alter, Geschlecht und Gewicht. Gib kg oder lb ein und prüfe dein Gehtempo pro Kilometer.",
+      },
+      en: {
+        name: "Rockport Walk Test Calculator",
+        description:
+          "Estimate VO₂ max from your one-mile walk time, finish heart rate, age, sex and weight. Enter kg or lb and check your walking pace per kilometer.",
+      },
+      es: {
+        name: "Calculadora del test de Rockport",
+        description:
+          "Estima tu VO₂ máx. a partir del tiempo que tardas en caminar una milla, tu pulso al terminar, edad, sexo y peso. Introduce el peso en kg o lb y consulta tu ritmo por kilómetro.",
+      },
+      fr: {
+        name: "Calculateur du test de marche de Rockport",
+        description:
+          "Estimez votre VO₂ max à partir de votre temps de marche sur un mile, de votre pouls à l’arrivée, de votre âge, de votre sexe et de votre poids. Saisissez votre poids en kg ou en lb et consultez votre allure au kilomètre.",
+      },
+      he: {
+        name: "מחשבון מבחן ההליכה של רוקפורט",
+        description:
+          "קבלו הערכה של צריכת החמצן המרבית (VO₂ max) לפי זמן הליכה של מייל, דופק בסיום, גיל, מין ומשקל. הזינו משקל בק״ג או בליברות ובדקו את קצב ההליכה לקילומטר.",
+      },
+      hi: {
+        name: "रॉकपोर्ट वॉक टेस्ट कैलकुलेटर",
+        description:
+          "एक मील चलने में लगे समय, अंत की हृदय गति, उम्र, लिंग और वज़न से VO₂ max का अनुमान लगाएँ। वज़न किलो या पाउंड में दर्ज करें और प्रति किलोमीटर चलने का समय देखें।",
+      },
+      id: {
+        name: "Kalkulator Tes Jalan Rockport",
+        description:
+          "Perkirakan VO₂ maks dari waktu jalan satu mil, denyut jantung saat finis, usia, jenis kelamin, dan berat badan. Masukkan berat dalam kg atau lb dan lihat pace per kilometer.",
+      },
+      it: {
+        name: "Calcolatore del test di camminata Rockport",
+        description:
+          "Stima il VO₂ max in base al tempo di camminata su un miglio, alla frequenza cardiaca all’arrivo, all’età, al sesso e al peso. Inserisci il peso in kg o lb e verifica il passo al chilometro.",
+      },
+      ja: {
+        name: "ロックポート歩行テスト計算機",
+        description:
+          "1マイルの歩行時間、ゴール時の心拍数、年齢、性別、体重から最大酸素摂取量（VO₂ max）を推定します。体重はkgまたはlbで入力でき、1kmあたりの歩行ペースも確認できます。",
+      },
+      ko: {
+        name: "록포트 걷기 테스트 계산기",
+        description:
+          "1마일을 걸은 시간과 도착 직후 심박수, 나이, 성별, 체중으로 최대 산소 섭취량(VO₂ max)을 추정하세요. 체중은 kg 또는 lb로 입력하고 1km당 걷기 페이스도 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Ujian Berjalan Rockport",
+        description:
+          "Anggarkan VO₂ maksimum berdasarkan masa berjalan satu batu, kadar denyutan jantung di garisan penamat, umur, jantina dan berat badan. Masukkan berat dalam kg atau lb dan semak rentak setiap kilometer.",
+      },
+      nl: {
+        name: "Rockport-wandeltestcalculator",
+        description:
+          "Schat je VO₂ max met je wandeltijd over één mijl, hartslag bij de finish, leeftijd, geslacht en gewicht. Vul kg of lb in en bekijk je wandeltempo per kilometer.",
+      },
+      no: {
+        name: "Kalkulator for Rockports gangtest",
+        description:
+          "Få et anslag for VO₂ maks ut fra tiden på én engelsk mil, sluttpuls, alder, kjønn og vekt. Oppgi vekten i kg eller lb og se gangtempoet per kilometer.",
+      },
+      pl: {
+        name: "Kalkulator testu marszowego Rockport",
+        description:
+          "Oszacuj VO₂ max na podstawie czasu marszu na milę, tętna na mecie, wieku, płci i masy ciała. Podaj masę w kg lub lb i sprawdź tempo marszu na kilometr.",
+      },
+      pt: {
+        name: "Calculadora do teste de caminhada de Rockport",
+        description:
+          "Estime seu VO₂ máx. com o tempo de caminhada de uma milha, a frequência cardíaca ao final, a idade, o sexo e o peso. Informe o peso em kg ou lb e confira o ritmo por quilômetro.",
+      },
+      ru: {
+        name: "Калькулятор теста ходьбы Рокпорта",
+        description:
+          "Оцените VO₂ max по времени ходьбы на одну милю, пульсу на финише, возрасту, полу и весу. Укажите вес в кг или фунтах и узнайте темп ходьбы на километр.",
+      },
+      sv: {
+        name: "Kalkylator för Rockports gångtest",
+        description:
+          "Uppskatta ditt VO₂ max utifrån gångtid för en engelsk mil, slutpuls, ålder, kön och vikt. Ange vikten i kg eller lb och se ditt gångtempo per kilometer.",
+      },
+      th: {
+        name: "เครื่องคำนวณผลทดสอบการเดิน Rockport",
+        description:
+          "ประเมินค่า VO₂ สูงสุดจากเวลาเดิน 1 ไมล์ อัตราการเต้นของหัวใจเมื่อถึงเส้นชัย อายุ เพศ และน้ำหนัก กรอกน้ำหนักเป็นกิโลกรัมหรือปอนด์แล้วดูเพซการเดินต่อกิโลเมตร",
+      },
+      tr: {
+        name: "Rockport Yürüyüş Testi Hesaplayıcı",
+        description:
+          "Bir mili yürüme süreniz, bitiş nabzınız, yaşınız, cinsiyetiniz ve kilonuzla VO₂ max değerinizi tahmin edin. Kilonuzu kg veya lb olarak girip kilometre başına temponuzu görün.",
+      },
+      vi: {
+        name: "Công cụ tính VO₂ tối đa từ bài đi bộ Rockport",
+        description:
+          "Ước tính VO₂ tối đa từ thời gian đi bộ 1 dặm, nhịp tim khi về đích, tuổi, giới tính và cân nặng. Nhập cân nặng theo kg hoặc lb và xem thời gian đi bộ trung bình mỗi km.",
+      },
+      "zh-CN": {
+        name: "Rockport 一英里步行测试计算器",
+        description:
+          "根据快走一英里的用时、终点心率、年龄、性别和体重估算最大摄氧量（VO₂ max）。体重可用千克或磅输入，还能查看每公里配速。",
+      },
+      "zh-TW": {
+        name: "Rockport 一英里健走測驗計算機",
+        description:
+          "根據健走一英里的時間、終點心率、年齡、性別與體重，估算最大攝氧量（VO₂ max）。體重可用公斤或磅輸入，也能查看每公里配速。",
+      },
+    },
+    relatedTools: [
+      "cooper-test-calculator",
+      "heart-rate-zone-calculator",
+      "running-pace-calculator",
+      "stopwatch",
     ],
   },
   "roe-roa-calculator": {

@@ -1313,6 +1313,7 @@
     "@tool/roas-calculator": "workspace:*",
     "@tool/robots-txt-generator": "workspace:*",
     "@tool/robots-txt-tester": "workspace:*",
+    "@tool/rockport-walk-test-calculator": "workspace:*",
     "@tool/roe-roa-calculator": "workspace:*",
     "@tool/roi-calculator": "workspace:*",
     "@tool/roic-calculator": "workspace:*",

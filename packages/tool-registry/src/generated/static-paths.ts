@@ -120154,6 +120154,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "rockport-walk-test-calculator",
+    language: "ar",
+  },
+  {
+    slug: "rockport-walk-test-calculator",
+    language: "de",
+  },
+  {
+    slug: "rockport-walk-test-calculator",
+    language: "en",
+  },
+  {
+    slug: "rockport-walk-test-calculator",
+    language: "es",
+  },
+  {
+    slug: "rockport-walk-test-calculator",
+    language: "fr",
+  },
+  {
+    slug: "rockport-walk-test-calculator",
+    language: "he",
+  },
+  {
+    slug: "rockport-walk-test-calculator",
+    language: "hi",
+  },
+  {
+    slug: "rockport-walk-test-calculator",
+    language: "id",
+  },
+  {
+    slug: "rockport-walk-test-calculator",
+    language: "it",
+  },
+  {
+    slug: "rockport-walk-test-calculator",
+    language: "ja",
+  },
+  {
+    slug: "rockport-walk-test-calculator",
+    language: "ko",
+  },
+  {
+    slug: "rockport-walk-test-calculator",
+    language: "ms",
+  },
+  {
+    slug: "rockport-walk-test-calculator",
+    language: "nl",
+  },
+  {
+    slug: "rockport-walk-test-calculator",
+    language: "no",
+  },
+  {
+    slug: "rockport-walk-test-calculator",
+    language: "pl",
+  },
+  {
+    slug: "rockport-walk-test-calculator",
+    language: "pt",
+  },
+  {
+    slug: "rockport-walk-test-calculator",
+    language: "ru",
+  },
+  {
+    slug: "rockport-walk-test-calculator",
+    language: "sv",
+  },
+  {
+    slug: "rockport-walk-test-calculator",
+    language: "th",
+  },
+  {
+    slug: "rockport-walk-test-calculator",
+    language: "tr",
+  },
+  {
+    slug: "rockport-walk-test-calculator",
+    language: "vi",
+  },
+  {
+    slug: "rockport-walk-test-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "rockport-walk-test-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "roe-roa-calculator",
     language: "ar",
   },

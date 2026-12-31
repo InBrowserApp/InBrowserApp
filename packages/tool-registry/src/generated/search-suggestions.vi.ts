@@ -6533,6 +6533,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "robots-txt-tester",
   },
   {
+    category: "math",
+    name: "Công cụ tính VO₂ tối đa từ bài đi bộ Rockport",
+    slug: "rockport-walk-test-calculator",
+  },
+  {
     category: "finance",
     name: "Máy tính ROE và ROA",
     slug: "roe-roa-calculator",

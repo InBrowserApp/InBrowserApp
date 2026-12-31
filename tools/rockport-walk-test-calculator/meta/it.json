@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del test di camminata Rockport",
+  "description": "Stima il VO₂ max in base al tempo di camminata su un miglio, alla frequenza cardiaca all’arrivo, all’età, al sesso e al peso. Inserisci il peso in kg o lb e verifica il passo al chilometro."
+}
