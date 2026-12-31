@@ -39,10 +39,10 @@ function duration(seconds: Decimal, lang: string) {
     new Intl.NumberFormat(lang, { style: "unit", unit }).format(
       value.toFixed() as `${number}`
     )
-  const total = seconds.round()
-  if (total.isZero())
+  let rest = seconds.round()
+  if (rest.isZero())
     return seconds.isZero()
-      ? unit(total, "minute")
+      ? unit(rest, "minute")
       : "< " + unit(new D(1), "second")
   const parts = []
   for (const [name, size] of [
@@ -50,11 +50,23 @@ function duration(seconds: Decimal, lang: string) {
     ["minute", 60],
     ["second", 1],
   ] as const) {
-    const count = total.divToInt(size)
-    const value = size === 3600 ? count : count.mod(60)
+    const value = rest.divToInt(size)
+    rest = rest.mod(size)
     if (!value.isZero()) parts.push(unit(value, name))
   }
   return parts.join(" ")
+}
+
+function formatLevel(level: Decimal, lang: string) {
+  const formatter = new Intl.NumberFormat(lang, {
+    style: "percent",
+    maximumFractionDigits: 2,
+  })
+  const percent = (n: Decimal) =>
+    formatter.format(n.div(100).toFixed() as `${number}`)
+  if (level.gt(0) && level.lt("0.005")) return "< " + percent(new D("0.01"))
+  const almostFull = level.gte("99.995") && level.lt(100)
+  return (almostFull ? "< " : "") + percent(level)
 }
 
 export function calculate(input: InputValues, lang: string) {
@@ -103,35 +115,23 @@ export function calculate(input: InputValues, lang: string) {
     .div(input.rateUnit === "mA" ? 1000 : 1)
     .times(power ? 1 : voltage)
     .times(efficiency)
-  const perPoint = base.times(60)
-  const elapsed = (change: Decimal) =>
-    duration(change.times(perPoint).times(60).div(net), lang)
-  const remaining = new D(100).minus(start)
-  const points = timed
-    ? goal.minus(start)
-    : D.min(remaining, goal.times(net).div(perPoint))
-  const added = points.times(capacity).div(100)
-  const level = start.plus(points)
+    .div(100)
+  // Keep the gain in amp-minutes or watt-minutes until the final division.
+  const perPoint = base.times(60).div(100)
+  const full = new D(100).minus(start).times(perPoint)
+  const gain = timed
+    ? goal.minus(start).times(perPoint)
+    : D.min(full, goal.times(net))
+  const elapsed = (amount: Decimal) => duration(amount.times(60).div(net), lang)
+  const added = gain.times(capacity).div(base.times(60))
   const fmt = (n: Decimal, options: Intl.NumberFormatOptions) =>
     new Intl.NumberFormat(lang, options).format(n.toFixed() as `${number}`)
-  const levelText = fmt(level.div(100), {
-    style: "percent",
-    maximumFractionDigits: 2,
-  })
   return {
     ...state,
     result: {
       answer: timed
-        ? elapsed(points)
-        : level.lt(100) && level.gte("99.995")
-          ? "< " + levelText
-          : level.gt(0) && level.lt("0.005")
-            ? "< " +
-              fmt(new D("0.0001"), {
-                style: "percent",
-                maximumFractionDigits: 2,
-              })
-            : levelText,
+        ? elapsed(gain)
+        : formatLevel(start.plus(gain.div(perPoint)), lang),
       added:
         fmt(
           added,
@@ -141,7 +141,7 @@ export function calculate(input: InputValues, lang: string) {
         ) +
         " " +
         input.capacityUnit,
-      full: elapsed(remaining),
+      full: elapsed(full),
     },
   }
 }

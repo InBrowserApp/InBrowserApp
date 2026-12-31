@@ -59,6 +59,11 @@ test("matches charge or energy and uses nominal voltage only across domains", ()
     "24"
   )
 })
+test("preserves a half-milliamp-hour tie even when the charge percentage repeats", () => {
+  expect(
+    run({ ...level, capacity: "3", rate: "0.33", minutes: "1" }).result
+  ).toMatchObject({ added: "0.006 Ah", answer: "20.18%" })
+})
 test("rounds seconds only once, preserves small values and avoids premature 100%", () => {
   const tiny = { capacity: "0.0001", start: "0", target: "100" }
   expect(run(tiny).result?.answer).toBe("< 1 sec")

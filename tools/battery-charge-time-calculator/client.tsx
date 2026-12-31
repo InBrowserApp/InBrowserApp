@@ -33,12 +33,13 @@ export default function BatteryChargeTimeCalculator({
   const id = useId()
   const { errors, needsVoltage, result } = calculate(input, lang)
   const timed = input.mode === "timeMode"
+  const goalKey = timed ? "target" : "minutes"
   const fields: Field[] = [
     "capacity",
     "rate",
     ...(needsVoltage ? ["voltage" as const] : []),
     "start",
-    timed ? "target" : "minutes",
+    goalKey,
     "efficiency",
   ]
   const empty = fields.every((key) => !input[key].trim())
@@ -198,7 +199,7 @@ export default function BatteryChargeTimeCalculator({
         {needsVoltage && field("voltage")}
         <div className="grid gap-4 sm:grid-cols-2">
           {field("start")}
-          {field(timed ? "target" : "minutes")}
+          {field(goalKey)}
         </div>
         {field("efficiency")}
       </fieldset>
@@ -208,7 +209,7 @@ export default function BatteryChargeTimeCalculator({
           <ToolCopyButton
             key={copy}
             value={copy}
-            disabled={!ready || !result}
+            disabled={!ready}
             copyLabel={m.copy}
             copiedLabel={m.copied}
             failedLabel={m.failed}
