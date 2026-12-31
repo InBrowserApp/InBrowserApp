@@ -26,8 +26,15 @@ export default function MoneyChallenge({
   const [start, setStart] = useState("")
   const [invalidDate, setInvalidDate] = useState(false)
   const [paper, setPaper] = useState("A4")
+  // Editing a partial date can change validity while the input value stays empty.
+  function syncDate({ currentTarget }: React.SyntheticEvent<HTMLInputElement>) {
+    setStart(currentTarget.value)
+    setInvalidDate(!currentTarget.validity.valid)
+  }
   const cents = stepCents(step, lang)
-  const error = !cents ? m.error : invalidDate ? m.dateError : undefined
+  const error =
+    [!cents && m.error, invalidDate && m.dateError].filter(Boolean).join(" ") ||
+    undefined
   const rows = cents && !invalidDate ? schedule(cents, reverse, start) : []
   const numbers = new Intl.NumberFormat(lang, {
     minimumFractionDigits: cents && cents % 100 ? 2 : 0,
@@ -39,19 +46,20 @@ export default function MoneyChallenge({
     timeZone: "UTC",
     calendar: "gregory",
   })
+  const firstDate = rows[0]?.date
   const last = rows.at(-1)
   const sheet = last && (
     <>
       <div className="challenge-heading">
         <div>
           <h2>{m.title}</h2>
-          {last.date !== undefined && (
+          {firstDate !== undefined && last.date !== undefined && (
             <p>
               {new Intl.DateTimeFormat(lang, {
                 dateStyle: "medium",
                 timeZone: "UTC",
                 calendar: "gregory",
-              }).formatRange(Date.parse(start), last.date)}
+              }).formatRange(firstDate, last.date)}
             </p>
           )}
         </div>
@@ -132,12 +140,11 @@ export default function MoneyChallenge({
             min="1000-01-01"
             max="9998-12-31"
             className="h-11 min-w-0 md:text-base dark:scheme-dark"
-            onChange={(e) => {
-              setStart(e.target.value)
-              setInvalidDate(!e.target.validity.valid)
-            }}
+            onChange={syncDate}
+            onKeyUp={syncDate}
+            onBlur={syncDate}
             aria-invalid={invalidDate}
-            aria-describedby={invalidDate && cents ? id : undefined}
+            aria-describedby={invalidDate ? id : undefined}
           />
         </label>
         <label className={label}>

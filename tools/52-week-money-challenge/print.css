@@ -64,6 +64,14 @@
   border-radius: 2px;
   margin: auto;
 }
+@media screen {
+  .challenge-sheet thead {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    box-shadow: 0 1px var(--border);
+  }
+}
 @media print {
   @page challenge-a4 {
     size: A4 portrait;
