@@ -19788,6 +19788,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedGroups: ["bank-identifiers"],
   },
   {
+    slug: "bike-chain-length-calculator",
+    category: "science",
+    icon: "bike",
+    tags: [
+      "bike chain length calculator",
+      "bicycle chain size",
+      "chain link count",
+      "chainstay length",
+      "chainring",
+      "cassette",
+      "derailleur",
+      "quick link",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة طول سلسلة الدراجة الهوائية",
+        description:
+          "قدّر عدد وصلات السلسلة البديلة من طول دعامة السلسلة وعدد أسنان التروس. قارن التقدير بعدد الوصلات المدوّن على العبوة قبل الشراء.",
+      },
+      de: {
+        name: "Kettenlängenrechner fürs Fahrrad",
+        description:
+          "Schätze anhand von Kettenstrebenlänge und Zähnezahlen, wie viele Glieder deine neue Fahrradkette braucht. Vergleiche das Ergebnis mit der Packungsangabe.",
+      },
+      en: {
+        name: "Bike Chain Length Calculator",
+        description:
+          "Estimate how many links a replacement bicycle chain needs from chainstay length and sprocket teeth. Compare the result with the link count on the package.",
+      },
+      es: {
+        name: "Calculadora de longitud de cadena de bicicleta",
+        description:
+          "Estima cuántos eslabones necesita tu cadena nueva según la longitud de la vaina y los dientes del plato y del piñón. Compara el resultado con el número de eslabones del envase.",
+      },
+      fr: {
+        name: "Calculateur de longueur de chaîne de vélo",
+        description:
+          "Estimez le nombre de maillons de votre nouvelle chaîne selon la longueur des bases et la denture du plateau et du pignon. Comparez le résultat au nombre de maillons indiqué sur l’emballage.",
+      },
+      he: {
+        name: "מחשבון אורך שרשרת לאופניים",
+        description:
+          "העריכו כמה חוליות דרושות בשרשרת חלופית לפי אורך תומכת השרשרת ומספר השיניים בגלגלי השיניים. השוו את התוצאה למספר החוליות שעל האריזה.",
+      },
+      hi: {
+        name: "साइकिल चेन की लंबाई का कैलकुलेटर",
+        description:
+          "चेनस्टे की लंबाई और गियर के दाँतों की संख्या से अनुमान लगाएँ कि नई चेन में कितने लिंक चाहिए। नतीजे की तुलना पैकेट पर लिखी लिंक की संख्या से करें।",
+      },
+      id: {
+        name: "Kalkulator Panjang Rantai Sepeda",
+        description:
+          "Perkirakan jumlah mata rantai pengganti dari panjang chainstay dan jumlah gigi gir. Bandingkan hasilnya dengan jumlah mata rantai pada kemasan.",
+      },
+      it: {
+        name: "Calcolatore della lunghezza della catena della bici",
+        description:
+          "Stima quante maglie servono per la catena nuova in base alla lunghezza del fodero basso e ai denti di corona e pignone. Confronta il risultato con le maglie indicate sulla confezione.",
+      },
+      ja: {
+        name: "自転車のチェーン長計算機",
+        description:
+          "チェーンステー長と前後のギアの歯数から、交換用チェーンに必要なリンク数を見積もり、パッケージの表示と比較できます。",
+      },
+      ko: {
+        name: "자전거 체인 길이 계산기",
+        description:
+          "체인스테이 길이와 앞뒤 기어의 톱니 수로 교체용 자전거 체인에 필요한 링크 수를 추정하고 제품 포장에 표시된 링크 수와 비교하세요.",
+      },
+      ms: {
+        name: "Kalkulator Panjang Rantai Basikal",
+        description:
+          "Anggarkan bilangan mata rantai gantian berdasarkan panjang chainstay dan bilangan gigi gear. Bandingkan hasilnya dengan bilangan mata rantai pada bungkusan.",
+      },
+      nl: {
+        name: "Kettinglengte berekenen voor je fiets",
+        description:
+          "Schat hoeveel schakels je nieuwe fietsketting nodig heeft op basis van de lengte van de achtervork en het aantal tanden. Vergelijk dit met de verpakking.",
+      },
+      no: {
+        name: "Kjedelengdekalkulator for sykkel",
+        description:
+          "Anslå hvor mange ledd det nye sykkelkjedet trenger ut fra lengden på kjedestaget og antall tenner på drevene. Sammenlign med antall ledd på pakken.",
+      },
+      pl: {
+        name: "Kalkulator długości łańcucha rowerowego",
+        description:
+          "Oszacuj liczbę ogniw nowego łańcucha na podstawie długości dolnej rurki tylnego trójkąta i liczby zębów. Porównaj wynik z informacją na opakowaniu.",
+      },
+      pt: {
+        name: "Calculadora de comprimento de corrente de bicicleta",
+        description:
+          "Estime quantos elos a corrente nova precisa ter com base no comprimento da escora inferior e nos dentes da coroa e do pinhão. Compare o resultado com o número de elos da embalagem.",
+      },
+      ru: {
+        name: "Калькулятор длины велосипедной цепи",
+        description:
+          "Оцените, сколько звеньев нужно для новой цепи, по длине нижнего пера и числу зубьев звёзд. Сравните результат с количеством звеньев на упаковке.",
+      },
+      sv: {
+        name: "Beräkna kedjelängd för cykel",
+        description:
+          "Uppskatta hur många länkar din nya cykelkedja behöver utifrån kedjestagets längd och antalet tänder på dreven. Jämför med antalet länkar på förpackningen.",
+      },
+      th: {
+        name: "เครื่องคำนวณความยาวโซ่จักรยาน",
+        description:
+          "ประมาณจำนวนข้อโซ่ที่ต้องใช้เมื่อเปลี่ยนโซ่จักรยานจากความยาวตะเกียบโซ่และจำนวนฟันจานหน้ากับเฟืองหลัง แล้วเทียบกับจำนวนข้อที่ระบุบนกล่อง",
+      },
+      tr: {
+        name: "Bisiklet Zinciri Uzunluğu Hesaplama",
+        description:
+          "Arka çatal alt borusunun uzunluğuna ve diş sayılarına göre yeni bisiklet zinciriniz için gereken bakla sayısını tahmin edin. Sonucu ambalajdaki bakla sayısıyla karşılaştırın.",
+      },
+      vi: {
+        name: "Công cụ tính chiều dài xích xe đạp",
+        description:
+          "Ước tính số mắt xích cần mua khi thay xích xe đạp dựa vào chiều dài gióng sau dưới và số răng đĩa, líp. So sánh kết quả với số mắt ghi trên bao bì.",
+      },
+      "zh-CN": {
+        name: "自行车链条长度计算器",
+        description:
+          "根据后下叉长度、牙盘和飞轮齿数，估算更换自行车链条需要多少节，再与新链条包装上标注的节数对比。",
+      },
+      "zh-TW": {
+        name: "自行車鏈條長度計算機",
+        description:
+          "依後下叉長度、前齒盤和飛輪齒數，估算更換自行車鏈條需要幾節，並與新鏈條包裝標示的節數比對。",
+      },
+    },
+    relatedTools: [
+      "bike-gear-calculator",
+      "spoke-length-calculator",
+      "belt-length-calculator",
+      "unit-converter",
+    ],
+  },
+  {
     slug: "bike-gear-calculator",
     category: "science",
     icon: "bike",
@@ -251032,6 +251170,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["bank-identifiers"],
+  },
+  "bike-chain-length-calculator": {
+    slug: "bike-chain-length-calculator",
+    category: "science",
+    icon: "bike",
+    tags: [
+      "bike chain length calculator",
+      "bicycle chain size",
+      "chain link count",
+      "chainstay length",
+      "chainring",
+      "cassette",
+      "derailleur",
+      "quick link",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة طول سلسلة الدراجة الهوائية",
+        description:
+          "قدّر عدد وصلات السلسلة البديلة من طول دعامة السلسلة وعدد أسنان التروس. قارن التقدير بعدد الوصلات المدوّن على العبوة قبل الشراء.",
+      },
+      de: {
+        name: "Kettenlängenrechner fürs Fahrrad",
+        description:
+          "Schätze anhand von Kettenstrebenlänge und Zähnezahlen, wie viele Glieder deine neue Fahrradkette braucht. Vergleiche das Ergebnis mit der Packungsangabe.",
+      },
+      en: {
+        name: "Bike Chain Length Calculator",
+        description:
+          "Estimate how many links a replacement bicycle chain needs from chainstay length and sprocket teeth. Compare the result with the link count on the package.",
+      },
+      es: {
+        name: "Calculadora de longitud de cadena de bicicleta",
+        description:
+          "Estima cuántos eslabones necesita tu cadena nueva según la longitud de la vaina y los dientes del plato y del piñón. Compara el resultado con el número de eslabones del envase.",
+      },
+      fr: {
+        name: "Calculateur de longueur de chaîne de vélo",
+        description:
+          "Estimez le nombre de maillons de votre nouvelle chaîne selon la longueur des bases et la denture du plateau et du pignon. Comparez le résultat au nombre de maillons indiqué sur l’emballage.",
+      },
+      he: {
+        name: "מחשבון אורך שרשרת לאופניים",
+        description:
+          "העריכו כמה חוליות דרושות בשרשרת חלופית לפי אורך תומכת השרשרת ומספר השיניים בגלגלי השיניים. השוו את התוצאה למספר החוליות שעל האריזה.",
+      },
+      hi: {
+        name: "साइकिल चेन की लंबाई का कैलकुलेटर",
+        description:
+          "चेनस्टे की लंबाई और गियर के दाँतों की संख्या से अनुमान लगाएँ कि नई चेन में कितने लिंक चाहिए। नतीजे की तुलना पैकेट पर लिखी लिंक की संख्या से करें।",
+      },
+      id: {
+        name: "Kalkulator Panjang Rantai Sepeda",
+        description:
+          "Perkirakan jumlah mata rantai pengganti dari panjang chainstay dan jumlah gigi gir. Bandingkan hasilnya dengan jumlah mata rantai pada kemasan.",
+      },
+      it: {
+        name: "Calcolatore della lunghezza della catena della bici",
+        description:
+          "Stima quante maglie servono per la catena nuova in base alla lunghezza del fodero basso e ai denti di corona e pignone. Confronta il risultato con le maglie indicate sulla confezione.",
+      },
+      ja: {
+        name: "自転車のチェーン長計算機",
+        description:
+          "チェーンステー長と前後のギアの歯数から、交換用チェーンに必要なリンク数を見積もり、パッケージの表示と比較できます。",
+      },
+      ko: {
+        name: "자전거 체인 길이 계산기",
+        description:
+          "체인스테이 길이와 앞뒤 기어의 톱니 수로 교체용 자전거 체인에 필요한 링크 수를 추정하고 제품 포장에 표시된 링크 수와 비교하세요.",
+      },
+      ms: {
+        name: "Kalkulator Panjang Rantai Basikal",
+        description:
+          "Anggarkan bilangan mata rantai gantian berdasarkan panjang chainstay dan bilangan gigi gear. Bandingkan hasilnya dengan bilangan mata rantai pada bungkusan.",
+      },
+      nl: {
+        name: "Kettinglengte berekenen voor je fiets",
+        description:
+          "Schat hoeveel schakels je nieuwe fietsketting nodig heeft op basis van de lengte van de achtervork en het aantal tanden. Vergelijk dit met de verpakking.",
+      },
+      no: {
+        name: "Kjedelengdekalkulator for sykkel",
+        description:
+          "Anslå hvor mange ledd det nye sykkelkjedet trenger ut fra lengden på kjedestaget og antall tenner på drevene. Sammenlign med antall ledd på pakken.",
+      },
+      pl: {
+        name: "Kalkulator długości łańcucha rowerowego",
+        description:
+          "Oszacuj liczbę ogniw nowego łańcucha na podstawie długości dolnej rurki tylnego trójkąta i liczby zębów. Porównaj wynik z informacją na opakowaniu.",
+      },
+      pt: {
+        name: "Calculadora de comprimento de corrente de bicicleta",
+        description:
+          "Estime quantos elos a corrente nova precisa ter com base no comprimento da escora inferior e nos dentes da coroa e do pinhão. Compare o resultado com o número de elos da embalagem.",
+      },
+      ru: {
+        name: "Калькулятор длины велосипедной цепи",
+        description:
+          "Оцените, сколько звеньев нужно для новой цепи, по длине нижнего пера и числу зубьев звёзд. Сравните результат с количеством звеньев на упаковке.",
+      },
+      sv: {
+        name: "Beräkna kedjelängd för cykel",
+        description:
+          "Uppskatta hur många länkar din nya cykelkedja behöver utifrån kedjestagets längd och antalet tänder på dreven. Jämför med antalet länkar på förpackningen.",
+      },
+      th: {
+        name: "เครื่องคำนวณความยาวโซ่จักรยาน",
+        description:
+          "ประมาณจำนวนข้อโซ่ที่ต้องใช้เมื่อเปลี่ยนโซ่จักรยานจากความยาวตะเกียบโซ่และจำนวนฟันจานหน้ากับเฟืองหลัง แล้วเทียบกับจำนวนข้อที่ระบุบนกล่อง",
+      },
+      tr: {
+        name: "Bisiklet Zinciri Uzunluğu Hesaplama",
+        description:
+          "Arka çatal alt borusunun uzunluğuna ve diş sayılarına göre yeni bisiklet zinciriniz için gereken bakla sayısını tahmin edin. Sonucu ambalajdaki bakla sayısıyla karşılaştırın.",
+      },
+      vi: {
+        name: "Công cụ tính chiều dài xích xe đạp",
+        description:
+          "Ước tính số mắt xích cần mua khi thay xích xe đạp dựa vào chiều dài gióng sau dưới và số răng đĩa, líp. So sánh kết quả với số mắt ghi trên bao bì.",
+      },
+      "zh-CN": {
+        name: "自行车链条长度计算器",
+        description:
+          "根据后下叉长度、牙盘和飞轮齿数，估算更换自行车链条需要多少节，再与新链条包装上标注的节数对比。",
+      },
+      "zh-TW": {
+        name: "自行車鏈條長度計算機",
+        description:
+          "依後下叉長度、前齒盤和飛輪齒數，估算更換自行車鏈條需要幾節，並與新鏈條包裝標示的節數比對。",
+      },
+    },
+    relatedTools: [
+      "bike-gear-calculator",
+      "spoke-length-calculator",
+      "belt-length-calculator",
+      "unit-converter",
+    ],
   },
   "bike-gear-calculator": {
     slug: "bike-gear-calculator",

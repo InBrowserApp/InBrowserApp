@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de comprimento de corrente de bicicleta",
+  "description": "Estime quantos elos a corrente nova precisa ter com base no comprimento da escora inferior e nos dentes da coroa e do pinhão. Compare o resultado com o número de elos da embalagem."
+}

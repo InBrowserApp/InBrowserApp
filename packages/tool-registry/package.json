@@ -153,6 +153,7 @@
     "@tool/bibliography-converter": "workspace:*",
     "@tool/bibtex-to-csv-converter": "workspace:*",
     "@tool/bic-swift-validator": "workspace:*",
+    "@tool/bike-chain-length-calculator": "workspace:*",
     "@tool/bike-gear-calculator": "workspace:*",
     "@tool/bilingual-subtitle-merger": "workspace:*",
     "@tool/bill-splitter": "workspace:*",

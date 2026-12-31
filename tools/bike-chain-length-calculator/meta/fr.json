@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de longueur de chaîne de vélo",
+  "description": "Estimez le nombre de maillons de votre nouvelle chaîne selon la longueur des bases et la denture du plateau et du pignon. Comparez le résultat au nombre de maillons indiqué sur l’emballage."
+}

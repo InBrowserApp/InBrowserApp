@@ -734,6 +734,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "حاسبة طول سلسلة الدراجة الهوائية",
+    slug: "bike-chain-length-calculator",
+  },
+  {
+    category: "science",
     name: "حاسبة تروس الدراجة",
     slug: "bike-gear-calculator",
   },

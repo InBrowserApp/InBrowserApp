@@ -734,6 +734,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "साइकिल चेन की लंबाई का कैलकुलेटर",
+    slug: "bike-chain-length-calculator",
+  },
+  {
+    category: "science",
     name: "साइकिल गियर कैलकुलेटर",
     slug: "bike-gear-calculator",
   },

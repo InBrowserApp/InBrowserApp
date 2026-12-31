@@ -734,6 +734,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Công cụ tính chiều dài xích xe đạp",
+    slug: "bike-chain-length-calculator",
+  },
+  {
+    category: "science",
     name: "Máy tính tỷ số truyền xe đạp",
     slug: "bike-gear-calculator",
   },

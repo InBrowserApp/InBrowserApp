@@ -734,6 +734,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Calculadora de comprimento de corrente de bicicleta",
+    slug: "bike-chain-length-calculator",
+  },
+  {
+    category: "science",
     name: "Calculadora de marchas de bicicleta",
     slug: "bike-gear-calculator",
   },

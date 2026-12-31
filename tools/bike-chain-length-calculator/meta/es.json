@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de longitud de cadena de bicicleta",
+  "description": "Estima cuántos eslabones necesita tu cadena nueva según la longitud de la vaina y los dientes del plato y del piñón. Compara el resultado con el número de eslabones del envase."
+}

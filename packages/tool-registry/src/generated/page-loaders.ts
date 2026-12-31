@@ -198,6 +198,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "bibliography-converter": () => import("@tool/bibliography-converter/page"),
   "bibtex-to-csv-converter": () => import("@tool/bibtex-to-csv-converter/page"),
   "bic-swift-validator": () => import("@tool/bic-swift-validator/page"),
+  "bike-chain-length-calculator": () =>
+    import("@tool/bike-chain-length-calculator/page"),
   "bike-gear-calculator": () => import("@tool/bike-gear-calculator/page"),
   "bilingual-subtitle-merger": () =>
     import("@tool/bilingual-subtitle-merger/page"),
