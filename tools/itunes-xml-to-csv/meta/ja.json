@@ -1,0 +1,4 @@
+{
+  "name": "iTunes XMLからCSVへの変換ツール",
+  "description": "iTunesやApple MusicのライブラリXMLをブラウザーでCSVに変換。すべての曲または1つのプレイリストを、曲名、アーティスト、アルバム、再生回数、評価とともに書き出せます。"
+}

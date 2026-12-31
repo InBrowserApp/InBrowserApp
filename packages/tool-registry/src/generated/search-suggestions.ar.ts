@@ -3928,6 +3928,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "isz-to-iso-converter",
   },
   {
+    category: "spreadsheet",
+    name: "تحويل iTunes XML إلى CSV",
+    slug: "itunes-xml-to-csv",
+  },
+  {
     category: "json",
     name: "مختبر JMESPath",
     slug: "jmespath-tester",
