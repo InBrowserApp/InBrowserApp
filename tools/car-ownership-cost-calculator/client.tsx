@@ -3,25 +3,20 @@ import { Input } from "@workspace/ui/components/ui/input"
 import { Button } from "@workspace/ui/components/ui/button"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { BookOpen, Eraser } from "@workspace/ui/icons"
-import { example, required, annual, calculate, type Field } from "./core/cost"
+import {
+  blank,
+  example,
+  required,
+  annual,
+  calculate,
+  type Field,
+} from "./core/cost"
 import type english from "./messages/en.json"
 export type Messages = typeof english
 
 const panel = "grid min-w-0 gap-4 rounded-xl border bg-card p-4 sm:p-5"
 const action = "h-auto min-h-11 whitespace-normal max-w-full"
 const bar = "flex flex-wrap items-center justify-between gap-2"
-const blank = {
-  price: "",
-  resale: "",
-  years: "",
-  distance: "",
-  interest: "",
-  energy: "",
-  insurance: "",
-  repairs: "",
-  taxes: "",
-  other: "",
-}
 export default function CarOwnershipCostCalculator({
   messages: m,
   lang,
@@ -63,7 +58,7 @@ export default function CarOwnershipCostCalculator({
     : ""
   function field(key: Field) {
     const error = errors[key]
-    const optional = key === "interest" || annual.some((k) => k === key)
+    const optional = !required.some((k) => k === key)
     return (
       <div
         key={key}

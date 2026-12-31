@@ -6,9 +6,9 @@ Legg inn rentene på billånet for de årene du planlegger å ha bilen. La felte
 
 ## Eksempel over fem år
 
-Kjøper du en bil for 30 000 og selger den for 15 000, blir verditapet 15 000. I tillegg kommer 1 000 i renter. Hvert år betaler du 1 500 for drivstoff, 1 200 for forsikring, 600 for vedlikehold, 300 for registrering og avgifter og 400 for parkering. Det blir til sammen 4 000 i året.
+Kjøper du en bil for 30000 og selger den for 15000, blir verditapet 15000. I tillegg kommer 1000 i renter. Hvert år betaler du 1500 for drivstoff, 1200 for forsikring, 600 for vedlikehold, 300 for registrering og avgifter og 400 for parkering. Det blir til sammen 4000 i året.
 
-Over fem år blir summen 15 000 + 1 000 + 5 × 4 000 = 36 000. Det er i gjennomsnitt 7 200 per år eller 600 per måned. Med 15 000 km i året kjører du totalt 75 000 km, og kostnaden blir 0,48 per km. Bruker du engelske mil, velger du mi og oppgir årlig kjørelengde i engelske mil. Tallet du har skrevet inn, endres ikke når du bytter enhet.
+Over fem år blir summen 15000 + 1000 + 5 × 4000 = 36000. Det er i gjennomsnitt 7200 per år eller 600 per måned. Med 15000 km i året kjører du totalt 75000 km, og kostnaden blir 0,48 per km. Bruker du engelske mil, velger du mi og oppgir årlig kjørelengde i engelske mil. Tallet du har skrevet inn, endres ikke når du bytter enhet.
 
 ## Slik sammenligner du to biler
 

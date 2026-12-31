@@ -42,6 +42,11 @@ test("counts depreciation and interest once and annual costs once per year", () 
     month: "-33.33",
   })
 })
+test("distinguishes free travel from an undefined rate at zero distance", () => {
+  const free = { ...cash, price: "15000" }
+  expect(run(free).result?.per).toBe("0.00")
+  expect(run({ ...free, distance: "0" }).result?.per).toBeUndefined()
+})
 test("uses full precision for small rates and half-cent averages", () => {
   expect(
     run({ ...cash, price: "0.06", resale: "0", years: "1", distance: "1000" })

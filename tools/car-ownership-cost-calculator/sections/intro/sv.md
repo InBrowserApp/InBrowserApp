@@ -6,9 +6,9 @@ Lägg till räntekostnaden för de år du tänker behålla bilen. Lämna fältet
 
 ## Exempel över fem år
 
-En bil som du köper för 30 000 och säljer för 15 000 minskar i värde med 15 000. Dessutom tillkommer 1 000 i ränta. Varje år betalar du 1 500 för bränsle, 1 200 för försäkring, 600 för underhåll, 300 för registrering och skatt samt 400 för parkering. Det blir totalt 4 000 om året.
+En bil som du köper för 30000 och säljer för 15000 minskar i värde med 15000. Dessutom tillkommer 1000 i ränta. Varje år betalar du 1500 för bränsle, 1200 för försäkring, 600 för underhåll, 300 för registrering och skatt samt 400 för parkering. Det blir totalt 4000 om året.
 
-På fem år blir kostnaden 15 000 + 1 000 + 5 × 4 000 = 36 000. Det motsvarar i snitt 7 200 per år eller 600 per månad. Kör du 15 000 km om året blir den totala körsträckan 75 000 km och kostnaden 0,48 per km. Om du räknar i engelska mil väljer du mi och anger den årliga körsträckan i engelska mil. När du byter enhet behålls talet du skrev in.
+På fem år blir kostnaden 15000 + 1000 + 5 × 4000 = 36000. Det motsvarar i snitt 7200 per år eller 600 per månad. Kör du 15000 km om året blir den totala körsträckan 75000 km och kostnaden 0,48 per km. Om du räknar i engelska mil väljer du mi och anger den årliga körsträckan i engelska mil. När du byter enhet behålls talet du skrev in.
 
 ## Så jämför du två bilar
 

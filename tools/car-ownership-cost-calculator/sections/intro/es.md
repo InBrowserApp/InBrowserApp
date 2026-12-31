@@ -6,9 +6,9 @@ Suma los intereses del préstamo de los años que piensas conservar el coche. Si
 
 ## Ejemplo a cinco años
 
-Un coche comprado por 30 000 y vendido por 15 000 pierde 15 000 de valor. Suma 1000 de intereses. Los gastos anuales de 1500 en combustible, 1200 en seguro, 600 en mantenimiento, 300 en matriculación e impuestos y 400 en aparcamiento suman 4000.
+Un coche comprado por 30000 y vendido por 15000 pierde 15000 de valor. Suma 1000 de intereses. Los gastos anuales de 1500 en combustible, 1200 en seguro, 600 en mantenimiento, 300 en matriculación e impuestos y 400 en aparcamiento suman 4000.
 
-El coste total en cinco años es 15 000 + 1000 + 5 × 4000 = 36 000. La media es de 7200 al año o 600 al mes. Con 15 000 km al año, el coche recorre 75 000 km y cuesta 0,48 por km. Si usas millas, elige mi e introduce la distancia anual en millas. Al cambiar de unidad se conserva el número introducido.
+El coste total en cinco años es 15000 + 1000 + 5 × 4000 = 36000. La media es de 7200 al año o 600 al mes. Con 15000 km al año, el coche recorre 75000 km y cuesta 0,48 por km. Si usas millas, elige mi e introduce la distancia anual en millas. Al cambiar de unidad se conserva el número introducido.
 
 ## Cómo comparar dos coches
 

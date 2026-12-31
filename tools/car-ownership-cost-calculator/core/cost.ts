@@ -14,6 +14,18 @@ export const example = {
   taxes: "300",
   other: "400",
 }
+export const blank = {
+  price: "",
+  resale: "",
+  years: "",
+  distance: "",
+  interest: "",
+  energy: "",
+  insurance: "",
+  repairs: "",
+  taxes: "",
+  other: "",
+}
 export type Field = keyof typeof example
 export const required = ["price", "resale", "years", "distance"] as const
 export const annual = [
@@ -29,13 +41,10 @@ export function calculate(input: typeof example, lang: string) {
   const errors: Partial<
     Record<Field, "amountError" | "yearsError" | "distanceError">
   > = {}
-  const values = { ...input }
+  const values = { ...blank }
   for (const key of [...required, "interest", ...annual] as const) {
     const raw = input[key].trim()
-    if (!raw) {
-      values[key] = ""
-      continue
-    }
+    if (!raw) continue
     const parsed = raw.length <= 18 ? parseDecimalText(raw, lang) : null
     const text = parsed?.kind === "valid" ? parsed.value : ""
     if (key === "years") {
@@ -73,7 +82,7 @@ export function calculate(input: typeof example, lang: string) {
           ? undefined
           : new Intl.NumberFormat(
               lang,
-              per.abs().lt("0.001")
+              !per.isZero() && per.abs().lt("0.001")
                 ? { maximumSignificantDigits: 3 }
                 : { minimumFractionDigits: 2, maximumFractionDigits: 4 }
             ).format(per.toFixed() as `${number}`),
