@@ -5998,6 +5998,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-pace-band",
   },
   {
+    category: "math",
+    name: "Tabella del valore posizionale da stampare",
+    slug: "printable-place-value-chart",
+  },
+  {
     category: "pdf",
     name: "Goniometro da stampare",
     slug: "printable-protractor",

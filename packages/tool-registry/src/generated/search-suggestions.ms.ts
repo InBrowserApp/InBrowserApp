@@ -5998,6 +5998,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-pace-band",
   },
   {
+    category: "math",
+    name: "Carta Nilai Tempat untuk Dicetak",
+    slug: "printable-place-value-chart",
+  },
+  {
     category: "pdf",
     name: "Templat Jangka Sudut Boleh Cetak",
     slug: "printable-protractor",

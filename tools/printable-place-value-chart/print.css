@@ -1,0 +1,123 @@
+.place-table {
+  width: 100%;
+  table-layout: fixed;
+  overflow-wrap: anywhere;
+  border-collapse: collapse;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+.place-table th:not(.place-mark) {
+  min-width: 3rem;
+  vertical-align: bottom;
+}
+.place-table th {
+  background: var(--muted);
+  padding: 0.75rem 0.25rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+.place-table bdi {
+  display: block;
+  font-weight: 400;
+  margin-top: 0.25rem;
+}
+.place-table td {
+  height: 3rem;
+  font-size: 1.5rem;
+}
+.place-table :is(th, td) + * {
+  border-left: 1px solid var(--border);
+}
+.place-table td {
+  border-top: 1px solid var(--border);
+}
+.place-table .place-mark {
+  width: 2rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+  background: var(--muted);
+}
+.place-print {
+  display: none;
+}
+@media screen and (width < 64rem) {
+  .place-table {
+    table-layout: auto;
+    overflow-wrap: normal;
+  }
+}
+@media print {
+  @page place-a4 {
+    size: A4 landscape;
+    margin: 12mm;
+  }
+  @page place-letter {
+    size: letter landscape;
+    margin: 12mm;
+  }
+  body:has(> .place-print) {
+    display: block !important;
+    margin: 0 !important;
+    background: white !important;
+  }
+  body:has(> .place-print) > :not(.place-print) {
+    display: none !important;
+  }
+  .place-print {
+    display: block;
+    page: place-a4;
+    color: #111;
+    background: white;
+    overflow-wrap: anywhere;
+    font-size: 10pt;
+    line-height: 1.25;
+    padding: 1mm;
+  }
+  .place-print[data-size="Letter"] {
+    page: place-letter;
+  }
+  .place-print header {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 4mm;
+    margin-bottom: 5mm;
+  }
+  .place-print h1 {
+    font-size: 18pt;
+    font-weight: 600;
+  }
+  .place-print header span::after {
+    content: "";
+    display: inline-block;
+    width: 45mm;
+    margin-inline-start: 2mm;
+    border-bottom: 1px solid;
+  }
+
+  .place-table :is(th, td) {
+    border: 1px solid #555;
+    padding: 1mm;
+    background: white;
+  }
+  .place-table th {
+    height: 27mm;
+    padding-bottom: 4mm;
+    font-size: 11pt;
+  }
+  .place-table:has(th:nth-child(10)) th:not(.place-mark) {
+    font-size: 9pt;
+    padding-inline: 0.5mm;
+  }
+  .place-table bdi {
+    font-size: 10pt;
+  }
+  .place-table td {
+    height: 21mm;
+    font-size: 24pt;
+  }
+  .place-table .place-mark {
+    width: 9mm;
+    font-size: 21pt;
+  }
+}

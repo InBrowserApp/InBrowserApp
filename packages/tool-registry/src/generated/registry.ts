@@ -161731,6 +161731,149 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "printable-place-value-chart",
+    category: "math",
+    secondaryCategories: ["pdf"],
+    icon: "table-2",
+    tags: [
+      "place value chart",
+      "place value table",
+      "printable place value chart",
+      "decimal place value chart",
+      "blank place value chart",
+      "ones tens hundreds",
+      "thousands",
+      "tenths",
+      "hundredths",
+      "thousandths",
+      "base ten",
+      "math worksheet",
+    ],
+    locales: {
+      ar: {
+        name: "جدول القيمة المنزلية للطباعة",
+        description:
+          "أنشئ جدول قيمة منزلية فارغًا أو وزّع أرقام عدد على المنازل من الملايين إلى أجزاء الألف. اطبع الجدول على ورق A4 أو US Letter أو احفظه بصيغة PDF.",
+      },
+      de: {
+        name: "Stellenwerttafel zum Ausdrucken",
+        description:
+          "Erstelle eine leere Stellenwerttafel oder ordne Ziffern von Millionen bis Tausendstel ein. Drucke die Tafel auf A4 oder US Letter oder speichere sie als PDF.",
+      },
+      en: {
+        name: "Printable Place Value Chart",
+        description:
+          "Make a blank place value chart or line up the digits of a number from millions to thousandths. Print on A4 or US Letter, or save as a PDF.",
+      },
+      es: {
+        name: "Tabla de valor posicional para imprimir",
+        description:
+          "Crea una tabla de valor posicional en blanco o coloca las cifras de un número desde los millones hasta las milésimas. Imprime en A4 o carta o guarda la tabla en PDF.",
+      },
+      fr: {
+        name: "Tableau de numération à imprimer",
+        description:
+          "Créez un tableau de numération vierge ou placez les chiffres d’un nombre des millions aux millièmes. Imprimez au format A4 ou Lettre US ou enregistrez le tableau en PDF.",
+      },
+      he: {
+        name: "טבלת ערך המקום להדפסה",
+        description:
+          "צרו טבלת ערך מקום ריקה או סדרו את ספרות המספר לפי מקומן, ממיליונים ועד אלפיות. הדפיסו על דף A4 או US Letter או שמרו כקובץ PDF.",
+      },
+      hi: {
+        name: "प्रिंट करने योग्य स्थानीय मान चार्ट",
+        description:
+          "खाली स्थानीय मान चार्ट बनाएँ या किसी संख्या के अंक दस लाख से लेकर हज़ारवें हिस्से तक सही स्थान पर रखें। A4 या US Letter पर प्रिंट करें या PDF के रूप में सेव करें।",
+      },
+      id: {
+        name: "Tabel Nilai Tempat Siap Cetak",
+        description:
+          "Buat tabel nilai tempat kosong atau susun tiap angka pada kolom yang sesuai, dari jutaan hingga perseribuan. Cetak pada kertas A4 atau US Letter, atau simpan sebagai PDF.",
+      },
+      it: {
+        name: "Tabella del valore posizionale da stampare",
+        description:
+          "Crea una tabella vuota o disponi le cifre di un numero dai milioni ai millesimi. Stampa in formato A4 o Lettera USA oppure salva la tabella in PDF.",
+      },
+      ja: {
+        name: "印刷用の位取り表",
+        description:
+          "白紙の位取り表を作ったり、入力した数を百万の位から小数第3位まで位ごとに並べたりできます。A4や米国レターサイズで印刷でき、PDFにも保存できます。",
+      },
+      ko: {
+        name: "인쇄용 자릿값 표",
+        description:
+          "빈 자릿값 표를 만들거나 입력한 수의 각 숫자를 백만의 자리부터 소수 셋째 자리까지 맞춰 보세요. A4나 미국 레터 용지에 인쇄하거나 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Carta Nilai Tempat untuk Dicetak",
+        description:
+          "Sediakan carta nilai tempat kosong atau susun digit nombor mengikut nilai tempat dari juta hingga perseribu. Cetak pada kertas A4 atau US Letter, atau simpan sebagai PDF.",
+      },
+      nl: {
+        name: "Positietabel om af te drukken",
+        description:
+          "Maak een lege positietabel of zet de cijfers van een getal op de juiste plek, van miljoenen tot duizendsten. Print op A4 of US Letter of sla op als pdf.",
+      },
+      no: {
+        name: "Plassverditabell til utskrift",
+        description:
+          "Lag en tom plassverditabell eller sett sifrene i et tall på riktig plass fra millioner til tusendeler. Skriv ut på A4 eller US Letter, eller lagre som PDF.",
+      },
+      pl: {
+        name: "Tabela wartości pozycyjnej cyfr do druku",
+        description:
+          "Przygotuj pustą tabelę lub rozmieść cyfry liczby w kolumnach od milionów do części tysięcznych. Wydrukuj na papierze A4 lub US Letter albo zapisz jako PDF.",
+      },
+      pt: {
+        name: "Quadro de valor posicional para imprimir",
+        description:
+          "Crie um quadro de valor posicional em branco ou distribua os algarismos de um número dos milhões aos milésimos. Imprima em A4 ou Carta ou salve em PDF.",
+      },
+      ru: {
+        name: "Таблица разрядов чисел для печати",
+        description:
+          "Создайте пустую таблицу или разложите цифры числа по разрядам от миллионов до тысячных. Распечатайте на листе A4 или US Letter либо сохраните в PDF.",
+      },
+      sv: {
+        name: "Positionstabell att skriva ut",
+        description:
+          "Skapa en tom positionstabell eller placera siffrorna i ett tal från miljoner till tusendelar. Skriv ut på A4 eller US Letter eller spara som PDF.",
+      },
+      th: {
+        name: "ตารางค่าประจำหลักสำหรับพิมพ์",
+        description:
+          "สร้างตารางค่าประจำหลักเปล่าหรือใส่ตัวเลขให้ตรงกับแต่ละหลัก ตั้งแต่หลักล้านถึงทศนิยมตำแหน่งที่สาม พิมพ์บนกระดาษ A4 หรือ US Letter หรือบันทึกเป็น PDF",
+      },
+      tr: {
+        name: "Yazdırılabilir Basamak Değeri Tablosu",
+        description:
+          "Boş bir basamak değeri tablosu hazırlayın veya bir sayının rakamlarını milyonlardan binde birlere kadar yerleştirin. A4 ya da ABD Mektup boyutunda yazdırın veya PDF olarak kaydedin.",
+      },
+      vi: {
+        name: "Bảng giá trị theo hàng để in",
+        description:
+          "Tạo bảng trống hoặc xếp từng chữ số vào đúng hàng từ hàng triệu đến hàng phần nghìn. In trên giấy A4, US Letter hoặc lưu dưới dạng PDF.",
+      },
+      "zh-CN": {
+        name: "可打印的数位顺序表",
+        description:
+          "制作空白数位顺序表，或输入一个数，让各位数字从百万位到千分位对齐。支持用 A4 或美式信纸打印，也可保存为 PDF。",
+      },
+      "zh-TW": {
+        name: "可列印的位值表",
+        description:
+          "製作空白位值表，或輸入一個數，讓各位數字從百萬位到千分位依序對齊。可用 A4 或美式信紙列印，也能儲存為 PDF。",
+      },
+    },
+    relatedTools: [
+      "printable-hundreds-chart",
+      "number-line-generator",
+      "printable-fraction-strips",
+      "math-worksheet-generator",
+    ],
+  },
+  {
     slug: "printable-protractor",
     category: "pdf",
     secondaryCategories: ["math"],
@@ -391298,6 +391441,149 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "race-time-predictor",
       "run-walk-pace-calculator",
       "stopwatch",
+    ],
+  },
+  "printable-place-value-chart": {
+    slug: "printable-place-value-chart",
+    category: "math",
+    secondaryCategories: ["pdf"],
+    icon: "table-2",
+    tags: [
+      "place value chart",
+      "place value table",
+      "printable place value chart",
+      "decimal place value chart",
+      "blank place value chart",
+      "ones tens hundreds",
+      "thousands",
+      "tenths",
+      "hundredths",
+      "thousandths",
+      "base ten",
+      "math worksheet",
+    ],
+    locales: {
+      ar: {
+        name: "جدول القيمة المنزلية للطباعة",
+        description:
+          "أنشئ جدول قيمة منزلية فارغًا أو وزّع أرقام عدد على المنازل من الملايين إلى أجزاء الألف. اطبع الجدول على ورق A4 أو US Letter أو احفظه بصيغة PDF.",
+      },
+      de: {
+        name: "Stellenwerttafel zum Ausdrucken",
+        description:
+          "Erstelle eine leere Stellenwerttafel oder ordne Ziffern von Millionen bis Tausendstel ein. Drucke die Tafel auf A4 oder US Letter oder speichere sie als PDF.",
+      },
+      en: {
+        name: "Printable Place Value Chart",
+        description:
+          "Make a blank place value chart or line up the digits of a number from millions to thousandths. Print on A4 or US Letter, or save as a PDF.",
+      },
+      es: {
+        name: "Tabla de valor posicional para imprimir",
+        description:
+          "Crea una tabla de valor posicional en blanco o coloca las cifras de un número desde los millones hasta las milésimas. Imprime en A4 o carta o guarda la tabla en PDF.",
+      },
+      fr: {
+        name: "Tableau de numération à imprimer",
+        description:
+          "Créez un tableau de numération vierge ou placez les chiffres d’un nombre des millions aux millièmes. Imprimez au format A4 ou Lettre US ou enregistrez le tableau en PDF.",
+      },
+      he: {
+        name: "טבלת ערך המקום להדפסה",
+        description:
+          "צרו טבלת ערך מקום ריקה או סדרו את ספרות המספר לפי מקומן, ממיליונים ועד אלפיות. הדפיסו על דף A4 או US Letter או שמרו כקובץ PDF.",
+      },
+      hi: {
+        name: "प्रिंट करने योग्य स्थानीय मान चार्ट",
+        description:
+          "खाली स्थानीय मान चार्ट बनाएँ या किसी संख्या के अंक दस लाख से लेकर हज़ारवें हिस्से तक सही स्थान पर रखें। A4 या US Letter पर प्रिंट करें या PDF के रूप में सेव करें।",
+      },
+      id: {
+        name: "Tabel Nilai Tempat Siap Cetak",
+        description:
+          "Buat tabel nilai tempat kosong atau susun tiap angka pada kolom yang sesuai, dari jutaan hingga perseribuan. Cetak pada kertas A4 atau US Letter, atau simpan sebagai PDF.",
+      },
+      it: {
+        name: "Tabella del valore posizionale da stampare",
+        description:
+          "Crea una tabella vuota o disponi le cifre di un numero dai milioni ai millesimi. Stampa in formato A4 o Lettera USA oppure salva la tabella in PDF.",
+      },
+      ja: {
+        name: "印刷用の位取り表",
+        description:
+          "白紙の位取り表を作ったり、入力した数を百万の位から小数第3位まで位ごとに並べたりできます。A4や米国レターサイズで印刷でき、PDFにも保存できます。",
+      },
+      ko: {
+        name: "인쇄용 자릿값 표",
+        description:
+          "빈 자릿값 표를 만들거나 입력한 수의 각 숫자를 백만의 자리부터 소수 셋째 자리까지 맞춰 보세요. A4나 미국 레터 용지에 인쇄하거나 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Carta Nilai Tempat untuk Dicetak",
+        description:
+          "Sediakan carta nilai tempat kosong atau susun digit nombor mengikut nilai tempat dari juta hingga perseribu. Cetak pada kertas A4 atau US Letter, atau simpan sebagai PDF.",
+      },
+      nl: {
+        name: "Positietabel om af te drukken",
+        description:
+          "Maak een lege positietabel of zet de cijfers van een getal op de juiste plek, van miljoenen tot duizendsten. Print op A4 of US Letter of sla op als pdf.",
+      },
+      no: {
+        name: "Plassverditabell til utskrift",
+        description:
+          "Lag en tom plassverditabell eller sett sifrene i et tall på riktig plass fra millioner til tusendeler. Skriv ut på A4 eller US Letter, eller lagre som PDF.",
+      },
+      pl: {
+        name: "Tabela wartości pozycyjnej cyfr do druku",
+        description:
+          "Przygotuj pustą tabelę lub rozmieść cyfry liczby w kolumnach od milionów do części tysięcznych. Wydrukuj na papierze A4 lub US Letter albo zapisz jako PDF.",
+      },
+      pt: {
+        name: "Quadro de valor posicional para imprimir",
+        description:
+          "Crie um quadro de valor posicional em branco ou distribua os algarismos de um número dos milhões aos milésimos. Imprima em A4 ou Carta ou salve em PDF.",
+      },
+      ru: {
+        name: "Таблица разрядов чисел для печати",
+        description:
+          "Создайте пустую таблицу или разложите цифры числа по разрядам от миллионов до тысячных. Распечатайте на листе A4 или US Letter либо сохраните в PDF.",
+      },
+      sv: {
+        name: "Positionstabell att skriva ut",
+        description:
+          "Skapa en tom positionstabell eller placera siffrorna i ett tal från miljoner till tusendelar. Skriv ut på A4 eller US Letter eller spara som PDF.",
+      },
+      th: {
+        name: "ตารางค่าประจำหลักสำหรับพิมพ์",
+        description:
+          "สร้างตารางค่าประจำหลักเปล่าหรือใส่ตัวเลขให้ตรงกับแต่ละหลัก ตั้งแต่หลักล้านถึงทศนิยมตำแหน่งที่สาม พิมพ์บนกระดาษ A4 หรือ US Letter หรือบันทึกเป็น PDF",
+      },
+      tr: {
+        name: "Yazdırılabilir Basamak Değeri Tablosu",
+        description:
+          "Boş bir basamak değeri tablosu hazırlayın veya bir sayının rakamlarını milyonlardan binde birlere kadar yerleştirin. A4 ya da ABD Mektup boyutunda yazdırın veya PDF olarak kaydedin.",
+      },
+      vi: {
+        name: "Bảng giá trị theo hàng để in",
+        description:
+          "Tạo bảng trống hoặc xếp từng chữ số vào đúng hàng từ hàng triệu đến hàng phần nghìn. In trên giấy A4, US Letter hoặc lưu dưới dạng PDF.",
+      },
+      "zh-CN": {
+        name: "可打印的数位顺序表",
+        description:
+          "制作空白数位顺序表，或输入一个数，让各位数字从百万位到千分位对齐。支持用 A4 或美式信纸打印，也可保存为 PDF。",
+      },
+      "zh-TW": {
+        name: "可列印的位值表",
+        description:
+          "製作空白位值表，或輸入一個數，讓各位數字從百萬位到千分位依序對齊。可用 A4 或美式信紙列印，也能儲存為 PDF。",
+      },
+    },
+    relatedTools: [
+      "printable-hundreds-chart",
+      "number-line-generator",
+      "printable-fraction-strips",
+      "math-worksheet-generator",
     ],
   },
   "printable-protractor": {

@@ -5998,6 +5998,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-pace-band",
   },
   {
+    category: "math",
+    name: "ตารางค่าประจำหลักสำหรับพิมพ์",
+    slug: "printable-place-value-chart",
+  },
+  {
     category: "pdf",
     name: "แบบไม้โปรแทรกเตอร์สำหรับพิมพ์",
     slug: "printable-protractor",

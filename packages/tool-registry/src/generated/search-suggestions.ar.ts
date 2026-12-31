@@ -5998,6 +5998,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-pace-band",
   },
   {
+    category: "math",
+    name: "جدول القيمة المنزلية للطباعة",
+    slug: "printable-place-value-chart",
+  },
+  {
     category: "pdf",
     name: "منقلة قابلة للطباعة",
     slug: "printable-protractor",

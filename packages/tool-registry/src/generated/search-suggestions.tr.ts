@@ -5998,6 +5998,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-pace-band",
   },
   {
+    category: "math",
+    name: "Yazdırılabilir Basamak Değeri Tablosu",
+    slug: "printable-place-value-chart",
+  },
+  {
     category: "pdf",
     name: "Yazdırılabilir açıölçer (iletki)",
     slug: "printable-protractor",

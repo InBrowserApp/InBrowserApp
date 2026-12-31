@@ -5998,6 +5998,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-pace-band",
   },
   {
+    category: "math",
+    name: "Tabela wartości pozycyjnej cyfr do druku",
+    slug: "printable-place-value-chart",
+  },
+  {
     category: "pdf",
     name: "Kątomierz do wydruku",
     slug: "printable-protractor",
