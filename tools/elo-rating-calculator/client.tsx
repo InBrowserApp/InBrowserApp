@@ -122,9 +122,13 @@ export default function EloRatingCalculator({
         </div>
       </div>
       <div className={panel + " bg-muted/30 tabular-nums"}>
-        <div className="grid min-w-0 gap-3" aria-live="polite">
+        <div className="grid min-w-0 gap-3">
           <h2 className="font-medium">{m.expected}</h2>
-          <div className="grid grid-cols-2 gap-2">
+          <div
+            className="grid grid-cols-2 gap-2"
+            aria-live="polite"
+            aria-atomic="true"
+          >
             {players.map((p) => (
               <div key={p} className="grid gap-1 last:text-end">
                 <span className="text-sm text-muted-foreground">{m[p]}</span>
@@ -146,7 +150,9 @@ export default function EloRatingCalculator({
             )}
           </div>
           <p className="text-sm text-muted-foreground">
-            {result ? m.hint : m.empty}
+            {players.some((p) => fields.some((k) => !input[p][k].trim()))
+              ? m.empty
+              : m.hint}
           </p>
           <table className="w-full table-fixed text-start">
             <caption className="py-2 text-start font-medium">
