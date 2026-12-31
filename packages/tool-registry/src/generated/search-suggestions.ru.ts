@@ -2844,6 +2844,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "Калькулятор турнирной таблицы по футболу",
+    slug: "football-league-table-calculator",
+  },
+  {
+    category: "games",
     name: "Футбольная тактическая доска",
     slug: "football-tactics-board",
   },

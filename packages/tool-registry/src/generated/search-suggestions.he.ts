@@ -2844,6 +2844,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "מחשבון טבלת ליגת כדורגל",
+    slug: "football-league-table-calculator",
+  },
+  {
+    category: "games",
     name: "לוח טקטי לכדורגל",
     slug: "football-tactics-board",
   },

@@ -2844,6 +2844,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "足球聯賽積分榜計算機",
+    slug: "football-league-table-calculator",
+  },
+  {
+    category: "games",
     name: "足球戰術板",
     slug: "football-tactics-board",
   },

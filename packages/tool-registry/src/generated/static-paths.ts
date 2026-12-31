@@ -52258,6 +52258,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "football-league-table-calculator",
+    language: "ar",
+  },
+  {
+    slug: "football-league-table-calculator",
+    language: "de",
+  },
+  {
+    slug: "football-league-table-calculator",
+    language: "en",
+  },
+  {
+    slug: "football-league-table-calculator",
+    language: "es",
+  },
+  {
+    slug: "football-league-table-calculator",
+    language: "fr",
+  },
+  {
+    slug: "football-league-table-calculator",
+    language: "he",
+  },
+  {
+    slug: "football-league-table-calculator",
+    language: "hi",
+  },
+  {
+    slug: "football-league-table-calculator",
+    language: "id",
+  },
+  {
+    slug: "football-league-table-calculator",
+    language: "it",
+  },
+  {
+    slug: "football-league-table-calculator",
+    language: "ja",
+  },
+  {
+    slug: "football-league-table-calculator",
+    language: "ko",
+  },
+  {
+    slug: "football-league-table-calculator",
+    language: "ms",
+  },
+  {
+    slug: "football-league-table-calculator",
+    language: "nl",
+  },
+  {
+    slug: "football-league-table-calculator",
+    language: "no",
+  },
+  {
+    slug: "football-league-table-calculator",
+    language: "pl",
+  },
+  {
+    slug: "football-league-table-calculator",
+    language: "pt",
+  },
+  {
+    slug: "football-league-table-calculator",
+    language: "ru",
+  },
+  {
+    slug: "football-league-table-calculator",
+    language: "sv",
+  },
+  {
+    slug: "football-league-table-calculator",
+    language: "th",
+  },
+  {
+    slug: "football-league-table-calculator",
+    language: "tr",
+  },
+  {
+    slug: "football-league-table-calculator",
+    language: "vi",
+  },
+  {
+    slug: "football-league-table-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "football-league-table-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "football-tactics-board",
     language: "ar",
   },

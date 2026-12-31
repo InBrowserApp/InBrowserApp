@@ -2844,6 +2844,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "축구 리그 순위 계산기",
+    slug: "football-league-table-calculator",
+  },
+  {
+    category: "games",
     name: "축구 전술판",
     slug: "football-tactics-board",
   },

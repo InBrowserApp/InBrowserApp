@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ tính bảng xếp hạng bóng đá",
+  "description": "Nhập tỷ số để xếp hạng 2–12 đội theo điểm, hiệu số bàn thắng bại và số bàn thắng. Mô phỏng các kịch bản vòng bảng và tải bảng xếp hạng dưới dạng CSV."
+}

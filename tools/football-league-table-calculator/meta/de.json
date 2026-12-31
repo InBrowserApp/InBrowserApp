@@ -1,0 +1,4 @@
+{
+  "name": "Tabellenrechner für Fußball",
+  "description": "Gib Ergebnisse für 2–12 Teams ein und berechne die Tabelle nach Punkten, Tordifferenz und erzielten Toren. Spiele die Gruppenphase durch und lade die Tabelle als CSV herunter."
+}

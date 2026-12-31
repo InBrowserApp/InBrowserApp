@@ -2844,6 +2844,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "เครื่องคำนวณตารางคะแนนฟุตบอลลีก",
+    slug: "football-league-table-calculator",
+  },
+  {
+    category: "games",
     name: "กระดานแทคติกฟุตบอล",
     slug: "football-tactics-board",
   },

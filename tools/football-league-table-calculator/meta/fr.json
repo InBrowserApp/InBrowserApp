@@ -1,0 +1,4 @@
+{
+  "name": "Simulateur de classement de football",
+  "description": "Saisissez les scores pour classer de 2 à 12 équipes selon les points, la différence de buts et les buts marqués. Simulez la phase de groupes et téléchargez le classement en CSV."
+}

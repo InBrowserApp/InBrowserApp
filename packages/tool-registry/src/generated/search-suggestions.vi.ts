@@ -2844,6 +2844,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "games",
+    name: "Công cụ tính bảng xếp hạng bóng đá",
+    slug: "football-league-table-calculator",
+  },
+  {
+    category: "games",
     name: "Bảng chiến thuật bóng đá",
     slug: "football-tactics-board",
   },

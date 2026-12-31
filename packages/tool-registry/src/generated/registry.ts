@@ -76860,6 +76860,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["font-subset-generator", "local-font-book"],
   },
   {
+    slug: "football-league-table-calculator",
+    category: "games",
+    icon: "list-ordered",
+    tags: [
+      "football league table calculator",
+      "soccer standings",
+      "group stage calculator",
+      "round robin standings",
+      "points table",
+      "goal difference",
+      "football results",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة ترتيب دوري كرة القدم",
+        description:
+          "أدخل نتائج مباريات كرة القدم لترتيب ما بين 2 و12 فريقًا حسب النقاط وفارق الأهداف والأهداف المسجّلة. جرّب سيناريوهات دور المجموعات ونزّل جدول الترتيب بصيغة CSV.",
+      },
+      de: {
+        name: "Tabellenrechner für Fußball",
+        description:
+          "Gib Ergebnisse für 2–12 Teams ein und berechne die Tabelle nach Punkten, Tordifferenz und erzielten Toren. Spiele die Gruppenphase durch und lade die Tabelle als CSV herunter.",
+      },
+      en: {
+        name: "Football League Table Calculator",
+        description:
+          "Enter football scores to rank 2–12 teams by points, goal difference and goals scored. Try group stage scenarios and download the soccer standings as CSV.",
+      },
+      es: {
+        name: "Calculadora de clasificación de fútbol",
+        description:
+          "Introduce los resultados y clasifica de 2 a 12 equipos por puntos, diferencia de goles y goles a favor. Simula la fase de grupos y descarga la clasificación en CSV.",
+      },
+      fr: {
+        name: "Simulateur de classement de football",
+        description:
+          "Saisissez les scores pour classer de 2 à 12 équipes selon les points, la différence de buts et les buts marqués. Simulez la phase de groupes et téléchargez le classement en CSV.",
+      },
+      he: {
+        name: "מחשבון טבלת ליגת כדורגל",
+        description:
+          "הזינו תוצאות משחקי כדורגל כדי לדרג 2 עד 12 קבוצות לפי נקודות, הפרש שערים ושערי זכות. בדקו תרחישים בשלב הבתים והורידו את הטבלה כקובץ CSV.",
+      },
+      hi: {
+        name: "फ़ुटबॉल लीग अंक तालिका कैलकुलेटर",
+        description:
+          "मैच के स्कोर दर्ज करके 2 से 12 टीमों की रैंकिंग अंक, गोल अंतर और किए गए गोल के आधार पर देखें। ग्रुप चरण के संभावित नतीजे आज़माएँ और अंक तालिका CSV में डाउनलोड करें।",
+      },
+      id: {
+        name: "Kalkulator Klasemen Liga Sepak Bola",
+        description:
+          "Masukkan skor pertandingan untuk menentukan peringkat 2–12 tim berdasarkan poin, selisih gol, dan gol yang dicetak. Coba skenario fase grup dan unduh klasemen dalam format CSV.",
+      },
+      it: {
+        name: "Simulatore di classifica di calcio",
+        description:
+          "Inserisci i risultati e classifica da 2 a 12 squadre per punti, differenza reti e gol fatti. Simula la fase a gironi e scarica la classifica in CSV.",
+      },
+      ja: {
+        name: "サッカーリーグ順位表シミュレーター",
+        description:
+          "試合のスコアを入力して、2〜12チームの順位を勝点、得失点差、総得点の順に計算。グループステージの結果をシミュレーションし、順位表をCSVでダウンロードできます。",
+      },
+      ko: {
+        name: "축구 리그 순위 계산기",
+        description:
+          "축구 경기 결과를 입력하면 2~12개 팀의 순위를 승점, 골득실, 다득점 순으로 계산합니다. 조별리그 경우의 수를 따져 보고 순위표를 CSV로 내려받으세요.",
+      },
+      ms: {
+        name: "Kalkulator Kedudukan Liga Bola Sepak",
+        description:
+          "Masukkan keputusan perlawanan untuk menyusun kedudukan 2 hingga 12 pasukan mengikut mata, perbezaan gol dan jaringan gol. Cuba pelbagai keputusan peringkat kumpulan dan muat turun jadual dalam format CSV.",
+      },
+      nl: {
+        name: "Voetbalstand berekenen",
+        description:
+          "Vul uitslagen in voor 2–12 teams en bereken de stand op punten, doelsaldo en doelpunten voor. Speel de poulefase door en download de stand als CSV.",
+      },
+      no: {
+        name: "Tabellkalkulator for fotball",
+        description:
+          "Legg inn resultater for 2–12 lag og beregn tabellen etter poeng, målforskjell og scorede mål. Prøv ulike utfall i gruppespillet og last ned tabellen som CSV.",
+      },
+      pl: {
+        name: "Kalkulator tabeli piłkarskiej",
+        description:
+          "Wpisz wyniki meczów dla 2–12 drużyn. O kolejności decydują punkty, bilans bramek i zdobyte bramki. Sprawdź scenariusze fazy grupowej i pobierz tabelę w CSV.",
+      },
+      pt: {
+        name: "Simulador de classificação de futebol",
+        description:
+          "Insira os placares para classificar de 2 a 12 times por pontos, saldo de gols e gols marcados. Simule a fase de grupos e baixe a tabela de classificação em CSV.",
+      },
+      ru: {
+        name: "Калькулятор турнирной таблицы по футболу",
+        description:
+          "Введите результаты матчей для 2–12 команд. Места определяются по очкам, разнице мячей и числу забитых голов. Проверьте варианты исхода группового этапа и скачайте таблицу в CSV.",
+      },
+      sv: {
+        name: "Tabellräknare för fotboll",
+        description:
+          "Ange resultat för 2–12 lag och beräkna tabellen utifrån poäng, målskillnad och gjorda mål. Testa olika utfall i gruppspelet och ladda ned tabellen som CSV.",
+      },
+      th: {
+        name: "เครื่องคำนวณตารางคะแนนฟุตบอลลีก",
+        description:
+          "กรอกสกอร์ฟุตบอลเพื่อจัดอันดับ 2–12 ทีมตามคะแนน ผลต่างประตูได้เสีย และจำนวนประตูที่ยิงได้ ลองจำลองผลรอบแบ่งกลุ่มแล้วดาวน์โหลดตารางคะแนนเป็น CSV",
+      },
+      tr: {
+        name: "Futbol Puan Durumu Hesaplama",
+        description:
+          "Maç sonuçlarını girerek 2 ila 12 takımı puan, averaj ve atılan gol sayısına göre sıralayın. Grup aşamasında farklı sonuçları deneyin ve puan tablosunu CSV olarak indirin.",
+      },
+      vi: {
+        name: "Công cụ tính bảng xếp hạng bóng đá",
+        description:
+          "Nhập tỷ số để xếp hạng 2–12 đội theo điểm, hiệu số bàn thắng bại và số bàn thắng. Mô phỏng các kịch bản vòng bảng và tải bảng xếp hạng dưới dạng CSV.",
+      },
+      "zh-CN": {
+        name: "足球联赛积分榜计算器",
+        description:
+          "输入足球比分，按积分、净胜球和进球数为 2–12 支球队排名。模拟小组赛不同赛果，下载 CSV 格式的积分榜。",
+      },
+      "zh-TW": {
+        name: "足球聯賽積分榜計算機",
+        description:
+          "輸入足球比數，依積分、得失球差和進球數為 2–12 支球隊排名。模擬分組賽的不同賽果，下載 CSV 格式的積分榜。",
+      },
+    },
+    relatedTools: [
+      "tournament-bracket-scheduler",
+      "online-scoreboard",
+      "football-tactics-board",
+      "elo-rating-calculator",
+    ],
+  },
+  {
     slug: "football-tactics-board",
     category: "games",
     icon: "goal",
@@ -308377,6 +308514,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["web-fonts"],
     relatedTools: ["font-subset-generator", "local-font-book"],
+  },
+  "football-league-table-calculator": {
+    slug: "football-league-table-calculator",
+    category: "games",
+    icon: "list-ordered",
+    tags: [
+      "football league table calculator",
+      "soccer standings",
+      "group stage calculator",
+      "round robin standings",
+      "points table",
+      "goal difference",
+      "football results",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة ترتيب دوري كرة القدم",
+        description:
+          "أدخل نتائج مباريات كرة القدم لترتيب ما بين 2 و12 فريقًا حسب النقاط وفارق الأهداف والأهداف المسجّلة. جرّب سيناريوهات دور المجموعات ونزّل جدول الترتيب بصيغة CSV.",
+      },
+      de: {
+        name: "Tabellenrechner für Fußball",
+        description:
+          "Gib Ergebnisse für 2–12 Teams ein und berechne die Tabelle nach Punkten, Tordifferenz und erzielten Toren. Spiele die Gruppenphase durch und lade die Tabelle als CSV herunter.",
+      },
+      en: {
+        name: "Football League Table Calculator",
+        description:
+          "Enter football scores to rank 2–12 teams by points, goal difference and goals scored. Try group stage scenarios and download the soccer standings as CSV.",
+      },
+      es: {
+        name: "Calculadora de clasificación de fútbol",
+        description:
+          "Introduce los resultados y clasifica de 2 a 12 equipos por puntos, diferencia de goles y goles a favor. Simula la fase de grupos y descarga la clasificación en CSV.",
+      },
+      fr: {
+        name: "Simulateur de classement de football",
+        description:
+          "Saisissez les scores pour classer de 2 à 12 équipes selon les points, la différence de buts et les buts marqués. Simulez la phase de groupes et téléchargez le classement en CSV.",
+      },
+      he: {
+        name: "מחשבון טבלת ליגת כדורגל",
+        description:
+          "הזינו תוצאות משחקי כדורגל כדי לדרג 2 עד 12 קבוצות לפי נקודות, הפרש שערים ושערי זכות. בדקו תרחישים בשלב הבתים והורידו את הטבלה כקובץ CSV.",
+      },
+      hi: {
+        name: "फ़ुटबॉल लीग अंक तालिका कैलकुलेटर",
+        description:
+          "मैच के स्कोर दर्ज करके 2 से 12 टीमों की रैंकिंग अंक, गोल अंतर और किए गए गोल के आधार पर देखें। ग्रुप चरण के संभावित नतीजे आज़माएँ और अंक तालिका CSV में डाउनलोड करें।",
+      },
+      id: {
+        name: "Kalkulator Klasemen Liga Sepak Bola",
+        description:
+          "Masukkan skor pertandingan untuk menentukan peringkat 2–12 tim berdasarkan poin, selisih gol, dan gol yang dicetak. Coba skenario fase grup dan unduh klasemen dalam format CSV.",
+      },
+      it: {
+        name: "Simulatore di classifica di calcio",
+        description:
+          "Inserisci i risultati e classifica da 2 a 12 squadre per punti, differenza reti e gol fatti. Simula la fase a gironi e scarica la classifica in CSV.",
+      },
+      ja: {
+        name: "サッカーリーグ順位表シミュレーター",
+        description:
+          "試合のスコアを入力して、2〜12チームの順位を勝点、得失点差、総得点の順に計算。グループステージの結果をシミュレーションし、順位表をCSVでダウンロードできます。",
+      },
+      ko: {
+        name: "축구 리그 순위 계산기",
+        description:
+          "축구 경기 결과를 입력하면 2~12개 팀의 순위를 승점, 골득실, 다득점 순으로 계산합니다. 조별리그 경우의 수를 따져 보고 순위표를 CSV로 내려받으세요.",
+      },
+      ms: {
+        name: "Kalkulator Kedudukan Liga Bola Sepak",
+        description:
+          "Masukkan keputusan perlawanan untuk menyusun kedudukan 2 hingga 12 pasukan mengikut mata, perbezaan gol dan jaringan gol. Cuba pelbagai keputusan peringkat kumpulan dan muat turun jadual dalam format CSV.",
+      },
+      nl: {
+        name: "Voetbalstand berekenen",
+        description:
+          "Vul uitslagen in voor 2–12 teams en bereken de stand op punten, doelsaldo en doelpunten voor. Speel de poulefase door en download de stand als CSV.",
+      },
+      no: {
+        name: "Tabellkalkulator for fotball",
+        description:
+          "Legg inn resultater for 2–12 lag og beregn tabellen etter poeng, målforskjell og scorede mål. Prøv ulike utfall i gruppespillet og last ned tabellen som CSV.",
+      },
+      pl: {
+        name: "Kalkulator tabeli piłkarskiej",
+        description:
+          "Wpisz wyniki meczów dla 2–12 drużyn. O kolejności decydują punkty, bilans bramek i zdobyte bramki. Sprawdź scenariusze fazy grupowej i pobierz tabelę w CSV.",
+      },
+      pt: {
+        name: "Simulador de classificação de futebol",
+        description:
+          "Insira os placares para classificar de 2 a 12 times por pontos, saldo de gols e gols marcados. Simule a fase de grupos e baixe a tabela de classificação em CSV.",
+      },
+      ru: {
+        name: "Калькулятор турнирной таблицы по футболу",
+        description:
+          "Введите результаты матчей для 2–12 команд. Места определяются по очкам, разнице мячей и числу забитых голов. Проверьте варианты исхода группового этапа и скачайте таблицу в CSV.",
+      },
+      sv: {
+        name: "Tabellräknare för fotboll",
+        description:
+          "Ange resultat för 2–12 lag och beräkna tabellen utifrån poäng, målskillnad och gjorda mål. Testa olika utfall i gruppspelet och ladda ned tabellen som CSV.",
+      },
+      th: {
+        name: "เครื่องคำนวณตารางคะแนนฟุตบอลลีก",
+        description:
+          "กรอกสกอร์ฟุตบอลเพื่อจัดอันดับ 2–12 ทีมตามคะแนน ผลต่างประตูได้เสีย และจำนวนประตูที่ยิงได้ ลองจำลองผลรอบแบ่งกลุ่มแล้วดาวน์โหลดตารางคะแนนเป็น CSV",
+      },
+      tr: {
+        name: "Futbol Puan Durumu Hesaplama",
+        description:
+          "Maç sonuçlarını girerek 2 ila 12 takımı puan, averaj ve atılan gol sayısına göre sıralayın. Grup aşamasında farklı sonuçları deneyin ve puan tablosunu CSV olarak indirin.",
+      },
+      vi: {
+        name: "Công cụ tính bảng xếp hạng bóng đá",
+        description:
+          "Nhập tỷ số để xếp hạng 2–12 đội theo điểm, hiệu số bàn thắng bại và số bàn thắng. Mô phỏng các kịch bản vòng bảng và tải bảng xếp hạng dưới dạng CSV.",
+      },
+      "zh-CN": {
+        name: "足球联赛积分榜计算器",
+        description:
+          "输入足球比分，按积分、净胜球和进球数为 2–12 支球队排名。模拟小组赛不同赛果，下载 CSV 格式的积分榜。",
+      },
+      "zh-TW": {
+        name: "足球聯賽積分榜計算機",
+        description:
+          "輸入足球比數，依積分、得失球差和進球數為 2–12 支球隊排名。模擬分組賽的不同賽果，下載 CSV 格式的積分榜。",
+      },
+    },
+    relatedTools: [
+      "tournament-bracket-scheduler",
+      "online-scoreboard",
+      "football-tactics-board",
+      "elo-rating-calculator",
+    ],
   },
   "football-tactics-board": {
     slug: "football-tactics-board",

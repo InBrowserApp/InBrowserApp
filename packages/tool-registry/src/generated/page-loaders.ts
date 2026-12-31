@@ -764,6 +764,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "font-glyph-checker": () => import("@tool/font-glyph-checker/page"),
   "font-subset-generator": () => import("@tool/font-subset-generator/page"),
   "font-to-woff2": () => import("@tool/font-to-woff2/page"),
+  "football-league-table-calculator": () =>
+    import("@tool/football-league-table-calculator/page"),
   "football-tactics-board": () => import("@tool/football-tactics-board/page"),
   "force-calculator": () => import("@tool/force-calculator/page"),
   "fourier-waveform-synthesizer": () =>
