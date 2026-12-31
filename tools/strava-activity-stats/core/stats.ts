@@ -3,9 +3,9 @@ import Papa from "papaparse"
 function totals() {
   return {
     count: 0,
-    distance: 0,
-    moving: 0,
-    gain: 0,
+    distanceMm: 0,
+    movingMs: 0,
+    gainMm: 0,
     withDistance: 0,
     withTime: 0,
     withGain: 0,
@@ -22,7 +22,9 @@ function measurement(raw: string) {
   const s = raw.trim()
   if (!/^\d+(?:[.,]\d+)?$/.test(s)) return
   const n = Number(s.replace(",", "."))
-  return n <= 1e9 ? n : undefined
+  // Integer millimeters and milliseconds keep totals independent of row order.
+  // Even at 100,000 rows the sum stays below Number.MAX_SAFE_INTEGER.
+  return n <= 80_000_000 ? Math.round(n * 1000) : undefined
 }
 
 // Strava's export repeats the display headings in the raw measurement block.
@@ -98,15 +100,15 @@ export function parse(text: string): Result {
       const moving = measurement(data[d - 1]!)
       const gain = measurement(data[d + 3]!)
       if (distance !== undefined) {
-        stats.distance += distance
+        stats.distanceMm += distance
         stats.withDistance++
       }
       if (moving !== undefined) {
-        stats.moving += moving
+        stats.movingMs += moving
         stats.withTime++
       }
       if (gain !== undefined) {
-        stats.gain += gain
+        stats.gainMm += gain
         stats.withGain++
       }
     },

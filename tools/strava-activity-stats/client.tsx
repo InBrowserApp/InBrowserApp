@@ -93,7 +93,7 @@ function Report({
   const number = new Intl.NumberFormat(lang, { maximumFractionDigits: 2 })
     .format
   function values(s: Stats) {
-    const seconds = Math.round(s.moving)
+    const seconds = Math.round(s.movingMs / 1000)
     const duration = [
       Math.floor(seconds / 3600),
       Math.floor(seconds / 60) % 60,
@@ -101,16 +101,25 @@ function Report({
     ]
       .map((n) => String(n).padStart(2, "0"))
       .join(":")
+    function measured(value: string, count: number) {
+      if (!count) return "—"
+      return count === s.count
+        ? value
+        : value + " (" + number(count) + "/" + number(s.count) + ")"
+    }
     return [
       number(s.count),
-      s.withDistance
-        ? number(s.distance / (imperial ? 1609.344 : 1000)) +
-          (imperial ? " mi" : " km")
-        : "—",
-      s.withTime ? duration : "—",
-      s.withGain
-        ? number(s.gain / (imperial ? 0.3048 : 1)) + (imperial ? " ft" : " m")
-        : "—",
+      measured(
+        number(s.distanceMm / (imperial ? 1_609_344 : 1_000_000)) +
+          (imperial ? " mi" : " km"),
+        s.withDistance
+      ),
+      measured(duration, s.withTime),
+      measured(
+        number(s.gainMm / (imperial ? 304.8 : 1000)) +
+          (imperial ? " ft" : " m"),
+        s.withGain
+      ),
     ]
   }
   const labels = [m.count, m.distance, m.moving, m.gain]
@@ -123,15 +132,17 @@ function Report({
       ? [m.partial]
       : []),
   ]
-  const lists: [string, [string, Stats][]][] = []
-  if (!year && byYear.length > 1) lists.push([m.years, byYear])
-  if (!sport && bySport.length > 1) lists.push([m.sports, bySport])
+  const lists: { title: string; label: string; rows: [string, Stats][] }[] = []
+  if (!year && byYear.length > 1)
+    lists.push({ title: m.years, label: m.year, rows: byYear })
+  if (!sport && bySport.length > 1)
+    lists.push({ title: m.sports, label: m.sport, rows: bySport })
   function copy() {
     return [
       [year || m.allYears, sport || m.allSports].join(" · "),
       ...labels.map((label, i) => label + " — " + fields[i]),
       ...notes,
-      ...lists.flatMap(([title, rows]) => [
+      ...lists.flatMap(({ title, rows }) => [
         "",
         title,
         ...rows.map(([key, s]) => "• " + [key, ...values(s)].join(" · ")),
@@ -225,7 +236,7 @@ function Report({
           {children}
         </div>
       </section>
-      {lists.map(([title, rows]) => (
+      {lists.map(({ title, label: column, rows }) => (
         <section className={panel} key={title}>
           <h2 className="font-medium">{title}</h2>
           <div className="max-h-96 overflow-auto">
@@ -233,7 +244,7 @@ function Report({
               <thead className="sticky top-0 bg-card text-muted-foreground max-md:sr-only">
                 <tr>
                   <th className="pb-2 text-start font-normal" scope="col">
-                    {title === m.years ? m.year : m.sport}
+                    {column}
                   </th>
                   {labels.map((l) => (
                     <th

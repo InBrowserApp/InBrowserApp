@@ -34,9 +34,9 @@ test("aggregates by exported year and type and reads raw units after duplicate t
   if (typeof data === "string") throw Error(data)
   expect(report(data, "2024", "Carrera").total).toEqual({
     count: 2,
-    distance: 10002.24,
-    moving: 247,
-    gain: 25,
+    distanceMm: 10_002_240,
+    movingMs: 247000,
+    gainMm: 25000,
     withDistance: 2,
     withGain: 2,
     withTime: 2,
@@ -44,7 +44,7 @@ test("aggregates by exported year and type and reads raw units after duplicate t
   const sample = parse(example)
   if (typeof sample === "string") throw Error(sample)
   const rides = report(sample, "", "Ride")
-  expect(rides.total.distance).toBe(50000)
+  expect(rides.total.distanceMm).toBe(50_000_000)
   expect(rides.byYear.map(([y]) => y)).toEqual(["2025", "2024"])
   expect(report(sample, "2025", "").bySport).toHaveLength(2)
 })
@@ -66,7 +66,7 @@ test("skips malformed identities and keeps missing data separate from zero", () 
     withTime: 0,
     withDistance: 0,
     withGain: 1,
-    gain: 0,
+    gainMm: 0,
   })
 })
 test("rejects ambiguous columns, malformed CSV and excessive input", () => {
@@ -143,6 +143,14 @@ test("filters, resets incompatible selections, copies and replaces a result", as
   )
   await screen.findByText(m.partial)
   expect(screen.getAllByText("—")).toHaveLength(3)
+  load(
+    [
+      header,
+      row("Walk"),
+      row("Walk").replace("123.5,5001.12,,,12.5", ",,,,"),
+    ].join("\n")
+  )
+  await screen.findByText("5 km (1/2)")
   load("bad")
   await screen.findByText(m.invalid)
   expect(screen.queryByText(m.copy)).toBeNull()
@@ -157,4 +165,20 @@ test("allows clearing an error when the worker cannot start", () => {
   expect(screen.getByRole("alert").textContent).toBe(m.invalid)
   fireEvent.click(screen.getByText(m.clear))
   expect(screen.queryByRole("alert")).toBeNull()
+})
+
+test("keeps the 2.015 km rounding boundary independent of row order and grouping", () => {
+  const samples = ["502.4", "502.4", "502.4", "507.8"]
+  for (const split of ["year", "sport", "none"]) {
+    const rows = samples.map((n, i) =>
+      row(split === "sport" && i === 0 ? "Ride" : "Run")
+        .replace("5001.12", n)
+        .replace("2024", split === "year" && i === 0 ? "2023" : "2024")
+    )
+    for (const order of [rows, [...rows].reverse()]) {
+      const data = parse([header, ...order].join("\n"))
+      if (typeof data === "string") throw Error(data)
+      expect(report(data, "", "").total.distanceMm).toBe(2015000)
+    }
+  }
 })
