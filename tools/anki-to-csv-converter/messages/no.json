@@ -11,9 +11,10 @@
   "large": "Kortstokken er for stor. Eksporter en mindre kortstokk uten mediefiler fra Anki.",
   "total": "Notater",
   "fields": "Flest felt i ett notat",
-  "html": "Behold opprinnelig HTML",
+  "html": "Behold HTML-koder",
   "preview": "Forhåndsvisning av de første 10 notatene. Lange verdier forkortes bare her.",
   "field": "Felt {n}",
   "tags": "Etiketter",
-  "download": "Last ned CSV"
+  "download": "Last ned CSV",
+  "protected": "Det er satt inn en apostrof foran mulige formler, også etter skilletegn i felt."
 }

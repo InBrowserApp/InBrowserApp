@@ -2,7 +2,7 @@
 
 Pilih **dek Anki (.apkg)** untuk meninjau catatannya. Unduh berkas CSV, lalu impor ke Excel, Google Sheets, atau LibreOffice Calc dengan pengodean UTF-8 dan pemisah koma. Saat mengimpor, atur format kolom menjadi teks agar angka nol di awal tetap ada dan nilai tidak otomatis diubah menjadi tanggal.
 
-Secara bawaan, konverter mengambil teks yang dapat dibaca dari HTML. Misalnya, `<b>Paris</b>` menjadi **Paris**. Pilih **Pertahankan HTML asli** untuk menyimpan kode HTML apa adanya. Dalam kedua mode, konverter tidak membuka tautan eksternal atau mengunduh gambar.
+Secara bawaan, konverter mengambil teks yang dapat dibaca dari HTML. Misalnya, `<b>Paris</b>` menjadi **Paris**. Pilih **Pertahankan tag HTML** untuk menyimpan kode HTML apa adanya. Dalam kedua mode, konverter tidak membuka tautan eksternal atau mengunduh gambar.
 
 ## Mengapa jumlah baris bisa lebih sedikit daripada jumlah kartu?
 

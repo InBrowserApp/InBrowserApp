@@ -11,9 +11,10 @@
   "large": "Bu deste çok büyük. Anki’den medya dosyalarını dahil etmeden daha küçük bir deste dışa aktarın.",
   "total": "Notlar",
   "fields": "Not başına en fazla alan sayısı",
-  "html": "Özgün HTML’yi koru",
+  "html": "HTML etiketlerini koru",
   "preview": "İlk 10 notun önizlemesi. Uzun değerler yalnızca burada kısaltılır.",
   "field": "Alan {n}",
   "tags": "Etiketler",
-  "download": "CSV’yi indir"
+  "download": "CSV’yi indir",
+  "protected": "Alan içindeki ayırıcılardan sonra da olası formüllerin başına tek tırnak eklendi."
 }

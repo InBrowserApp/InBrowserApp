@@ -2,7 +2,7 @@
 
 Choisissez un **paquet Anki (.apkg)** pour afficher un aperçu de ses notes. Téléchargez le fichier CSV et importez-le dans Excel, Google Sheets ou LibreOffice Calc en choisissant l’encodage UTF-8 et la virgule comme séparateur. À l’importation, sélectionnez le format texte pour les colonnes afin de conserver les zéros en début de valeur et d’éviter la conversion automatique en dates.
 
-Par défaut, le convertisseur extrait le texte du HTML. Ainsi, `<b>Paris</b>` devient **Paris**. Sélectionnez **Conserver le HTML d’origine** pour garder le balisage enregistré. Aucun des deux modes n’ouvre de liens externes ni ne télécharge d’images.
+Par défaut, le convertisseur extrait le texte du HTML. Ainsi, `<b>Paris</b>` devient **Paris**. Sélectionnez **Conserver les balises HTML** pour garder le balisage enregistré. Aucun des deux modes n’ouvre de liens externes ni ne télécharge d’images.
 
 ## Pourquoi peut-il y avoir moins de lignes que de cartes ?
 

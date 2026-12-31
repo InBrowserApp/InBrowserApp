@@ -11,9 +11,10 @@
   "large": "This deck is too large. Export a smaller deck from Anki, without media.",
   "total": "Notes",
   "fields": "Fields per note (maximum)",
-  "html": "Keep original HTML",
+  "html": "Keep HTML markup",
   "preview": "Preview of the first 10 notes. Long values are shortened here only.",
   "field": "Field {n}",
   "tags": "Tags",
-  "download": "Download CSV"
+  "download": "Download CSV",
+  "protected": "An apostrophe was added before possible formulas, including after separators within fields."
 }

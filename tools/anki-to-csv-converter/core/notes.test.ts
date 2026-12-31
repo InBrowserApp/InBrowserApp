@@ -1,6 +1,6 @@
 // @vitest-environment node
 import { expect, test, vi } from "vitest"
-import { zstdCompressSync } from "node:zlib"
+import { constants, zstdCompressSync } from "node:zlib"
 import { createZip } from "@workspace/archive/write-zip"
 import { openZipArchive } from "@workspace/archive/zip"
 import { readCsvRows } from "@workspace/record-csv"
@@ -81,6 +81,8 @@ test("protects spreadsheet formulas and keeps long values after preview and batc
   rows[0] = ["文".repeat(600), "a"]
   const result = exportNotes(rows, false)
   if ("error" in result) throw new Error(result.error)
+  expect(result.protected).toBe(true)
+  expect(exportNotes([["A;=B", ""]], true)).toMatchObject({ protected: true })
   expect(result.preview).toHaveLength(10)
   expect(result.preview[0]![0]).toHaveLength(512)
   const csv = readCsvRows(await result.file.text())
@@ -123,7 +125,8 @@ test("returns errors for damaged decks, missing tables, malformed or oversized n
     await read(
       await archive({
         "collection.anki21b": zstdCompressSync(
-          new Uint8Array(32 * 1024 ** 2 + 1)
+          new Uint8Array(32 * 1024 ** 2 + 1),
+          { params: { [constants.ZSTD_c_contentSizeFlag]: 0 } }
         ),
       })
     )
@@ -144,4 +147,19 @@ test("rejects duplicate collection entries and checks the size before extraction
     })
     expect(dispose).toHaveBeenCalled()
   }
+})
+test("bounds declared Zstandard sizes before decoding and rejects trailing frames", async () => {
+  const magic = [40, 181, 47, 253]
+  const cases: [number[], string][] = [
+    [[0, 0, 0, 0], "error"],
+    [[...magic, 160, 1, 0, 0, 2], "large"],
+    [[...magic, 0, 121], "large"],
+    [[...magic, 224, 0, 0, 0, 0, 1, 0, 0, 0], "large"],
+    [[...magic, 0, 88, 3, 0, 0, 0, 0], "error"],
+    [[...magic, 0, 88, 1, 0, 0], "error"],
+  ]
+  for (const [bytes, error] of cases)
+    expect(
+      await read(await archive({ "collection.anki21b": new Uint8Array(bytes) }))
+    ).toEqual({ error })
 })

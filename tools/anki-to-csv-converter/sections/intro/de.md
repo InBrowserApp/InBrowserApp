@@ -2,7 +2,7 @@
 
 Wähle einen **Anki-Stapel (.apkg)** aus, um eine Vorschau der Notizen zu sehen. Lade die CSV-Datei herunter und importiere sie mit UTF-8 als Zeichencodierung und einem Komma als Trennzeichen in Excel, Google Tabellen oder LibreOffice Calc. Lege beim Import das Spaltenformat „Text“ fest, damit führende Nullen erhalten bleiben und Werte nicht automatisch in Datumsangaben umgewandelt werden.
 
-Standardmäßig wandelt der Konverter HTML in lesbaren Text um. So wird aus `<b>Paris</b>` einfach **Paris**. Wähle **Original-HTML beibehalten**, um den gespeicherten HTML-Code zu übernehmen. In beiden Fällen bleiben externe Links ungeöffnet und Bilder werden nicht heruntergeladen.
+Standardmäßig wandelt der Konverter HTML in lesbaren Text um. So wird aus `<b>Paris</b>` einfach **Paris**. Wähle **HTML-Tags beibehalten**, um den gespeicherten HTML-Code zu übernehmen. In beiden Fällen bleiben externe Links ungeöffnet und Bilder werden nicht heruntergeladen.
 
 ## Warum kann es weniger Zeilen als Karten geben?
 

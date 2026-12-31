@@ -2,7 +2,7 @@
 
 Escolha um **baralho do Anki (.apkg)** para conferir as notas. Baixe o arquivo CSV e importe-o no Excel, no Planilhas Google ou no LibreOffice Calc com codificação UTF-8 e vírgula como separador. Na importação, defina o formato das colunas como texto para manter os zeros à esquerda e evitar a conversão automática em datas.
 
-Por padrão, o conversor extrai o texto do HTML. Por exemplo, `<b>Paris</b>` vira **Paris**. Selecione **Manter o HTML original** para preservar a marcação salva. Nenhum dos dois modos abre links externos ou baixa imagens.
+Por padrão, o conversor extrai o texto do HTML. Por exemplo, `<b>Paris</b>` vira **Paris**. Selecione **Manter as tags HTML** para preservar a marcação salva. Nenhum dos dois modos abre links externos ou baixa imagens.
 
 ## Por que pode haver menos linhas do que cartões?
 

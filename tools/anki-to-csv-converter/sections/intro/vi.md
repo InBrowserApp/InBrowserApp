@@ -2,7 +2,7 @@
 
 Chọn **bộ thẻ Anki (.apkg)** để xem trước các phiếu. Tải tệp CSV rồi nhập vào Excel, Google Trang tính hoặc LibreOffice Calc. Chọn bảng mã UTF-8 và dùng dấu phẩy để phân cách các trường. Khi nhập, hãy đặt định dạng cột là văn bản để giữ các số 0 ở đầu và tránh tự động chuyển dữ liệu thành ngày tháng.
 
-Theo mặc định, công cụ trích xuất phần văn bản hiển thị trong HTML, nên `<b>Paris</b>` sẽ trở thành **Paris**. Chọn **Giữ nguyên HTML** để giữ lại các thẻ đánh dấu đã lưu. Cả hai chế độ đều không mở liên kết bên ngoài hay tải hình ảnh xuống.
+Theo mặc định, công cụ trích xuất phần văn bản hiển thị trong HTML, nên `<b>Paris</b>` sẽ trở thành **Paris**. Chọn **Giữ thẻ HTML** để giữ lại các thẻ đánh dấu đã lưu. Cả hai chế độ đều không mở liên kết bên ngoài hay tải hình ảnh xuống.
 
 ## Vì sao số hàng có thể ít hơn số thẻ?
 

@@ -11,9 +11,10 @@
   "large": "Ce paquet est trop volumineux. Depuis Anki, exportez un paquet plus petit sans les fichiers multimédias.",
   "total": "Notes",
   "fields": "Nombre maximal de champs par note",
-  "html": "Conserver le HTML d’origine",
+  "html": "Conserver les balises HTML",
   "preview": "Aperçu des 10 premières notes. Les valeurs longues sont abrégées uniquement dans cet aperçu.",
   "field": "Champ {n}",
   "tags": "Étiquettes",
-  "download": "Télécharger le CSV"
+  "download": "Télécharger le CSV",
+  "protected": "Une apostrophe a été ajoutée devant les formules potentielles, y compris après les séparateurs dans les champs."
 }

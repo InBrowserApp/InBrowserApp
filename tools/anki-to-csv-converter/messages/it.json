@@ -11,9 +11,10 @@
   "large": "Il mazzo è troppo grande. Esporta da Anki un mazzo più piccolo senza file multimediali.",
   "total": "Note",
   "fields": "Numero massimo di campi per nota",
-  "html": "Mantieni l’HTML originale",
+  "html": "Mantieni i tag HTML",
   "preview": "Anteprima delle prime 10 note. I valori lunghi vengono abbreviati solo nell’anteprima.",
   "field": "Campo {n}",
   "tags": "Etichette",
-  "download": "Scarica CSV"
+  "download": "Scarica CSV",
+  "protected": "È stato aggiunto un apostrofo prima delle possibili formule, anche dopo i separatori nei campi."
 }

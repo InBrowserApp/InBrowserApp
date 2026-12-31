@@ -15,7 +15,8 @@ export default function AnkiToCsvConverter({
   lang: string
   messages: Messages
 }) {
-  const [input, setInput] = useState<Request>()
+  const [file, setFile] = useState<File | null>()
+  const [html, setHtml] = useState(false)
   const [result, setResult] = useState<Result>()
   const previewId = useId()
   const button = useRef<HTMLButtonElement>(null)
@@ -25,10 +26,12 @@ export default function AnkiToCsvConverter({
         type: "module",
       })
   )
-  function open(request: Request) {
-    setInput(request)
+  function open(file: File | null, keepHtml = html) {
+    setFile(file)
     setResult(undefined)
-    run(request, setResult, () => setResult({ error: "error" }))
+    run({ file, html: keepHtml }, setResult, () =>
+      setResult({ error: "error" })
+    )
   }
   const data = result && "preview" in result ? result : undefined
   const num = new Intl.NumberFormat(lang).format
@@ -43,22 +46,36 @@ export default function AnkiToCsvConverter({
   return (
     <div className="grid min-w-0 grid-cols-1 gap-4">
       <FileDropPicker
-        name={input ? (input.file?.name ?? "example.apkg") : ""}
+        name={file !== undefined ? (file?.name ?? "example.apkg") : ""}
         compactName
-        labels={{ ...m, privacy: input ? undefined : m.privacy }}
+        labels={{ ...m, privacy: file !== undefined ? undefined : m.privacy }}
         buttonRef={button}
         accept=".apkg"
         formats="APKG · 200 MiB"
-        onFile={(file) => open({ file, html: false })}
+        onFile={open}
         example={{
           label: m.example,
           onClick: () => {
             button.current?.focus()
-            open({ file: null, html: false })
+            open(null)
           },
         }}
       />
-      {input && (
+      {(!result || data) && (
+        <label className="flex min-h-10 cursor-pointer items-center gap-2 text-sm">
+          <input
+            type="checkbox"
+            checked={html}
+            className="size-4 accent-primary"
+            onChange={(e) => {
+              setHtml(e.target.checked)
+              if (file !== undefined) open(file, e.target.checked)
+            }}
+          />
+          {m.html}
+        </label>
+      )}
+      {file !== undefined && (
         <section className="grid min-w-0 grid-cols-1 gap-3 rounded-xl border bg-card p-4 sm:p-5">
           <div className="flex flex-wrap items-center justify-between gap-3">
             {data ? (
@@ -83,7 +100,8 @@ export default function AnkiToCsvConverter({
                 variant="ghost"
                 onClick={() => {
                   cancel()
-                  setInput(undefined)
+                  setFile(undefined)
+                  setHtml(false)
                   setResult(undefined)
                   button.current?.focus()
                 }}
@@ -102,19 +120,9 @@ export default function AnkiToCsvConverter({
               )}
             </div>
           </div>
-          {(!result || data) && (
-            <label className="flex min-h-10 cursor-pointer items-center gap-2 text-sm">
-              <input
-                type="checkbox"
-                checked={input.html}
-                className="size-4 accent-primary"
-                onChange={(e) => open({ ...input, html: e.target.checked })}
-              />
-              {m.html}
-            </label>
-          )}
           {data && (
             <>
+              {data.protected && <p className="text-sm">{m.protected}</p>}
               <p id={previewId} className="text-sm text-muted-foreground">
                 {m.preview}
               </p>

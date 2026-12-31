@@ -2,7 +2,7 @@
 
 Välj en **Anki-kortlek (.apkg)** för att förhandsgranska noterna. Ladda ner CSV-filen och importera den i Excel, Google Kalkylark eller LibreOffice Calc. Välj UTF-8 som teckenkodning och kommatecken som avgränsare. Välj textformat för kolumnerna vid importen så att inledande nollor bevaras och värden inte automatiskt omvandlas till datum.
 
-Som standard hämtar verktyget läsbar text ur HTML-koden. Till exempel blir `<b>Paris</b>` bara **Paris**. Välj **Behåll ursprunglig HTML** för att behålla den sparade HTML-koden. Oavsett vilket alternativ du väljer öppnar verktyget inga externa länkar och laddar inte ner några bilder.
+Som standard hämtar verktyget läsbar text ur HTML-koden. Till exempel blir `<b>Paris</b>` bara **Paris**. Välj **Behåll HTML-taggar** för att behålla den sparade HTML-koden. Oavsett vilket alternativ du väljer öppnar verktyget inga externa länkar och laddar inte ner några bilder.
 
 ## Varför kan det finnas färre rader än kort?
 

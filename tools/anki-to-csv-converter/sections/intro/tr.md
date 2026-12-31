@@ -2,7 +2,7 @@
 
 Notları önizlemek için bir **Anki destesi (.apkg)** seçin. CSV dosyasını indirip Excel, Google E-Tablolar veya LibreOffice Calc’ta içe aktarın. Karakter kodlaması olarak UTF-8’i, ayırıcı olarak virgülü seçin. Baştaki sıfırları korumak ve değerlerin otomatik olarak tarihe dönüştürülmesini önlemek için içe aktarırken sütun biçimini metin olarak ayarlayın.
 
-Dönüştürücü varsayılan olarak HTML’den okunabilir metni çıkarır. Örneğin `<b>Paris</b>` ifadesi **Paris** olur. Kayıtlı HTML kodunu saklamak için **Özgün HTML’yi koru** seçeneğini işaretleyin. Her iki modda da dış bağlantılar açılmaz ve görseller indirilmez.
+Dönüştürücü varsayılan olarak HTML’den okunabilir metni çıkarır. Örneğin `<b>Paris</b>` ifadesi **Paris** olur. Kayıtlı HTML kodunu saklamak için **HTML etiketlerini koru** seçeneğini işaretleyin. Her iki modda da dış bağlantılar açılmaz ve görseller indirilmez.
 
 ## Satır sayısı neden kart sayısından az olabilir?
 

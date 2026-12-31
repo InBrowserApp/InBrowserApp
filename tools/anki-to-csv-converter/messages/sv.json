@@ -11,9 +11,10 @@
   "large": "Kortleken är för stor. Exportera en mindre kortlek utan mediefiler från Anki.",
   "total": "Noter",
   "fields": "Högsta antal fält per not",
-  "html": "Behåll ursprunglig HTML",
+  "html": "Behåll HTML-taggar",
   "preview": "Förhandsvisning av de första 10 noterna. Långa värden förkortas bara här.",
   "field": "Fält {n}",
   "tags": "Etiketter",
-  "download": "Ladda ner CSV"
+  "download": "Ladda ner CSV",
+  "protected": "En apostrof har lagts till före möjliga formler, även efter avgränsare i fälten."
 }

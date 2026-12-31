@@ -11,9 +11,10 @@
   "large": "Dek ini terlalu besar. Ekspor dek yang lebih kecil dari Anki tanpa menyertakan media.",
   "total": "Catatan",
   "fields": "Jumlah kolom maksimum per catatan",
-  "html": "Pertahankan HTML asli",
+  "html": "Pertahankan tag HTML",
   "preview": "Pratinjau 10 catatan pertama. Nilai yang panjang hanya disingkat di sini.",
   "field": "Kolom {n}",
   "tags": "Tag",
-  "download": "Unduh CSV"
+  "download": "Unduh CSV",
+  "protected": "Tanda petik tunggal ditambahkan sebelum teks yang menyerupai rumus, termasuk setelah pemisah di dalam bidang."
 }

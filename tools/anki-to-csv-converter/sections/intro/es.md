@@ -2,7 +2,7 @@
 
 Elige un **mazo de Anki (.apkg)** para ver sus notas. Descarga el archivo CSV e impórtalo en Excel, Hojas de cálculo de Google o LibreOffice Calc con codificación UTF-8 y la coma como separador. Al importar, elige el formato de texto para las columnas para conservar los ceros iniciales y evitar la conversión automática a fechas.
 
-De forma predeterminada, el convertidor extrae el texto del HTML. Por ejemplo, `<b>Paris</b>` se convierte en **Paris**. Selecciona **Conservar el HTML original** para mantener el código guardado. Ninguna de las dos opciones abre enlaces externos ni descarga imágenes.
+De forma predeterminada, el convertidor extrae el texto del HTML. Por ejemplo, `<b>Paris</b>` se convierte en **Paris**. Selecciona **Conservar las etiquetas HTML** para mantener el código guardado. Ninguna de las dos opciones abre enlaces externos ni descarga imágenes.
 
 ## ¿Por qué puede haber menos filas que tarjetas?
 

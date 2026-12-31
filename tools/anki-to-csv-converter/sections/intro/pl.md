@@ -2,7 +2,7 @@
 
 Wybierz **talię Anki (.apkg)**, aby zobaczyć podgląd notatek. Pobierz plik CSV i zaimportuj go do Excela, Arkuszy Google lub LibreOffice Calc. Wybierz kodowanie UTF-8 i przecinek jako separator. Przy imporcie ustaw format kolumn na tekstowy, aby zachować zera na początku wartości i uniknąć automatycznej zamiany danych na daty.
 
-Domyślnie konwerter wyodrębnia z kodu HTML sam tekst. Na przykład z `<b>Paris</b>` zostanie **Paris**. Wybierz **Zachowaj oryginalny kod HTML**, aby pozostawić zapisane znaczniki. W żadnym z tych trybów konwerter nie otwiera linków zewnętrznych ani nie pobiera obrazów.
+Domyślnie konwerter wyodrębnia z kodu HTML sam tekst. Na przykład z `<b>Paris</b>` zostanie **Paris**. Wybierz **Zachowaj znaczniki HTML**, aby pozostawić zapisane znaczniki. W żadnym z tych trybów konwerter nie otwiera linków zewnętrznych ani nie pobiera obrazów.
 
 ## Dlaczego wierszy może być mniej niż kart?
 

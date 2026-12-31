@@ -21,16 +21,20 @@ test("switches preview and download together, replaces and clears the file", asy
         const data: Result = input.file
           ? { error: "empty" }
           : await convert(input)
+        if ("file" in data) data.protected = input.html
         this.onmessage(new MessageEvent("message", { data }))
       }
       terminate() {}
     }
   )
   const { container } = render(<Client lang="en" messages={m} />)
+  fireEvent.click(screen.getByRole("checkbox"))
+  fireEvent.click(screen.getByRole("checkbox"))
   fireEvent.click(screen.getByText(m.example))
   await screen.findByText("Paris")
   fireEvent.click(screen.getByRole("checkbox"))
   await screen.findByText("<b>Paris</b>")
+  expect(screen.getByText(m.protected)).toBeTruthy()
   fireEvent.click(screen.getByText(m.download))
   const [blob, name] = vi.mocked(downloadBlob).mock.calls[0]!
   expect(name).toBe("anki-notes.csv")

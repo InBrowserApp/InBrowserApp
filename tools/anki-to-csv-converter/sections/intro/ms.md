@@ -2,7 +2,7 @@
 
 Pilih **dek Anki (.apkg)** untuk melihat pratonton nota. Muat turun fail CSV dan import fail itu ke dalam Excel, Google Sheets atau LibreOffice Calc menggunakan pengekodan UTF-8 dengan koma sebagai pemisah. Semasa mengimport, tetapkan format lajur kepada teks supaya angka sifar di hadapan dikekalkan dan nilai tidak ditukar kepada tarikh secara automatik.
 
-Secara lalai, penukar mengekstrak teks yang boleh dibaca daripada HTML. Contohnya, `<b>Paris</b>` menjadi **Paris**. Pilih **Kekalkan HTML asal** untuk mengekalkan kod HTML seperti yang disimpan. Dalam kedua-dua mod, penukar tidak membuka pautan luar atau memuat turun imej.
+Secara lalai, penukar mengekstrak teks yang boleh dibaca daripada HTML. Contohnya, `<b>Paris</b>` menjadi **Paris**. Pilih **Kekalkan tag HTML** untuk mengekalkan kod HTML seperti yang disimpan. Dalam kedua-dua mod, penukar tidak membuka pautan luar atau memuat turun imej.
 
 ## Mengapa bilangan baris boleh kurang daripada bilangan kad?
 

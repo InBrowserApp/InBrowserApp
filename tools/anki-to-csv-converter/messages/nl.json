@@ -11,9 +11,10 @@
   "large": "Dit deck is te groot. Exporteer vanuit Anki een kleiner deck zonder media.",
   "total": "Aantekeningen",
   "fields": "Maximaal aantal velden per aantekening",
-  "html": "Oorspronkelijke HTML behouden",
+  "html": "HTML-tags behouden",
   "preview": "Voorbeeld van de eerste 10 aantekeningen. Lange waarden worden alleen hier ingekort.",
   "field": "Veld {n}",
   "tags": "Tags",
-  "download": "CSV downloaden"
+  "download": "CSV downloaden",
+  "protected": "Voor mogelijke formules is een apostrof toegevoegd, ook na scheidingstekens binnen velden."
 }

@@ -2,7 +2,7 @@
 
 Kies een **Anki-deck (.apkg)** om een voorbeeld van de aantekeningen te bekijken. Download het CSV-bestand en importeer het in Excel, Google Spreadsheets of LibreOffice Calc. Kies UTF-8 als tekencodering en een komma als scheidingsteken. Stel de kolommen bij het importeren in als tekst om voorloopnullen te behouden en te voorkomen dat waarden automatisch in datums veranderen.
 
-Standaard haalt de converter leesbare tekst uit de HTML. Zo wordt `<b>Paris</b>` gewoon **Paris**. Kies **Oorspronkelijke HTML behouden** om de opgeslagen HTML-code te bewaren. Bij beide opties blijven externe links ongeopend en worden er geen afbeeldingen gedownload.
+Standaard haalt de converter leesbare tekst uit de HTML. Zo wordt `<b>Paris</b>` gewoon **Paris**. Kies **HTML-tags behouden** om de opgeslagen HTML-code te bewaren. Bij beide opties blijven externe links ongeopend en worden er geen afbeeldingen gedownload.
 
 ## Waarom zijn er soms minder rijen dan kaarten?
 

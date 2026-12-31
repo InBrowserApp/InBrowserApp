@@ -2,7 +2,7 @@
 
 Velg en **Anki-kortstokk (.apkg)** for å forhåndsvise notatene. Last ned CSV-filen og importer den i Excel, Google Regneark eller LibreOffice Calc. Velg UTF-8 som tegnkoding og komma som skilletegn. Velg tekstformat for kolonnene under importen for å beholde innledende nuller og unngå at verdier automatisk gjøres om til datoer.
 
-Som standard henter verktøyet ut lesbar tekst fra HTML. For eksempel blir `<b>Paris</b>` til **Paris**. Velg **Behold opprinnelig HTML** for å ta vare på den lagrede HTML-koden. Uansett hva du velger, åpner ikke verktøyet eksterne lenker eller laster ned bilder.
+Som standard henter verktøyet ut lesbar tekst fra HTML. For eksempel blir `<b>Paris</b>` til **Paris**. Velg **Behold HTML-koder** for å ta vare på den lagrede HTML-koden. Uansett hva du velger, åpner ikke verktøyet eksterne lenker eller laster ned bilder.
 
 ## Hvorfor kan det være færre rader enn kort?
 

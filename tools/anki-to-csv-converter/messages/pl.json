@@ -11,9 +11,10 @@
   "large": "Talia jest za duża. Wyeksportuj z Anki mniejszą talię bez multimediów.",
   "total": "Notatki",
   "fields": "Maksymalna liczba pól w notatce",
-  "html": "Zachowaj oryginalny kod HTML",
+  "html": "Zachowaj znaczniki HTML",
   "preview": "Podgląd pierwszych 10 notatek. Długie wartości są skracane tylko w podglądzie.",
   "field": "Pole {n}",
   "tags": "Tagi",
-  "download": "Pobierz CSV"
+  "download": "Pobierz CSV",
+  "protected": "Przed potencjalnymi formułami dodano apostrof, również po separatorach wewnątrz pól."
 }

@@ -11,9 +11,10 @@
   "large": "Dieser Stapel ist zu groß. Exportiere aus Anki einen kleineren Stapel ohne Medien.",
   "total": "Notizen",
   "fields": "Maximale Feldanzahl pro Notiz",
-  "html": "Original-HTML beibehalten",
+  "html": "HTML-Tags beibehalten",
   "preview": "Vorschau der ersten 10 Notizen. Lange Werte werden nur hier gekürzt.",
   "field": "Feld {n}",
   "tags": "Schlagwörter",
-  "download": "CSV herunterladen"
+  "download": "CSV herunterladen",
+  "protected": "Vor möglichen Formeln wurde ein Apostroph eingefügt, auch nach Trennzeichen innerhalb der Felder."
 }

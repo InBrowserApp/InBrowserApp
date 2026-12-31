@@ -2,7 +2,7 @@
 
 Scegli un **mazzo Anki (.apkg)** per visualizzare un’anteprima delle note. Scarica il file CSV e importalo in Excel, Fogli Google o LibreOffice Calc scegliendo la codifica UTF-8 e la virgola come separatore. Durante l’importazione imposta il formato delle colonne su testo per conservare gli zeri iniziali ed evitare la conversione automatica in date.
 
-Per impostazione predefinita, il convertitore estrae il testo dall’HTML. Ad esempio, `<b>Paris</b>` diventa **Paris**. Seleziona **Mantieni l’HTML originale** per conservare il codice salvato. Nessuna delle due modalità apre collegamenti esterni o scarica immagini.
+Per impostazione predefinita, il convertitore estrae il testo dall’HTML. Ad esempio, `<b>Paris</b>` diventa **Paris**. Seleziona **Mantieni i tag HTML** per conservare il codice salvato. Nessuna delle due modalità apre collegamenti esterni o scarica immagini.
 
 ## Perché le righe possono essere meno delle carte?
 

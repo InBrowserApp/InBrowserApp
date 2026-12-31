@@ -8,7 +8,13 @@ import {
 export type Request = { file: File | null; html: boolean }
 export type Result =
   | { error: "error" | "large" | "empty" }
-  | { total: number; fields: number; preview: string[][]; file: Blob }
+  | {
+      total: number
+      fields: number
+      protected: boolean
+      preview: string[][]
+      file: Blob
+    }
 
 function text(value: string) {
   if (!/[<&]/.test(value)) return value
@@ -60,23 +66,40 @@ export function exportNotes(rows: Iterable<unknown[]>, html: boolean): Result {
   header.push("Tags")
   const preview: string[][] = []
   const chunks: BlobPart[] = ["\uFEFF"]
+  let escaped = false
   let batch: string[][] = []
+  let characters = 0
   chunks.push(csvPreview([header]).csv, "\r\n")
   for (const row of notes) {
     const tags = row.pop()!
     while (row.length < fields) row.push("")
     row.push(tags)
-    batch.push(row.map(guardCsvDelimiters))
-    if (batch.length >= 500 || row === notes.at(-1)) {
-      const { csv, preview: sample } = csvPreview(batch)
-      if (!preview.length)
-        preview.push(...sample.map((r) => r.map(previewCell)))
+    batch.push(
+      row.map((value) => {
+        const safe = guardCsvDelimiters(value)
+        characters += safe.length
+        if (safe !== value) escaped = true
+        return safe
+      })
+    )
+    if (
+      batch.length >= 500 ||
+      characters >= 1024 * 1024 ||
+      row === notes.at(-1)
+    ) {
+      const { csv, preview: sample, protected: guarded } = csvPreview(batch)
+      escaped ||= guarded
+      preview.push(
+        ...sample.slice(0, 10 - preview.length).map((r) => r.map(previewCell))
+      )
       chunks.push(new Blob([csv, "\r\n"]))
+      characters = 0
       batch = []
     }
   }
   return {
     total: notes.length,
+    protected: escaped,
     fields,
     preview,
     file: new Blob(chunks, { type: "text/csv;charset=utf-8" }),

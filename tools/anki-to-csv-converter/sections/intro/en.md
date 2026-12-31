@@ -2,7 +2,7 @@
 
 Choose an **Anki deck (.apkg)** to preview its notes. Download the CSV file and import it into Excel, Google Sheets or LibreOffice Calc as UTF-8 with a comma separator. Set columns to text when importing to preserve leading zeros and avoid automatic date conversion.
 
-By default, the converter extracts readable text from HTML, so `<b>Paris</b>` becomes **Paris**. Select **Keep original HTML** to retain the stored markup. Neither mode opens external links or downloads images.
+By default, the converter extracts readable text from HTML, so `<b>Paris</b>` becomes **Paris**. Select **Keep HTML markup** to retain the stored markup. Neither mode opens external links or downloads images.
 
 ## Why can there be fewer rows than cards?
 
