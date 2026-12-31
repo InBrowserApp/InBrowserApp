@@ -79,6 +79,7 @@ it("updates the schedule, handles export errors and downloads all events", async
   expect(screen.getByRole("status").textContent).toContain("1,500")
   change(m.cliff, "49")
   screen.getByRole("alert")
+  expect(screen.queryByText(m.hint)).toBeNull()
   change(m.cliff, "12")
   change(m.frequency, "quarterly")
   change(m.asOf, "2029-01-31")
@@ -97,4 +98,25 @@ it("updates the schedule, handles export errors and downloads all events", async
   expect(rows.at(-1)).toBe("2029-01-31,300,4800")
   click(m.reset)
   screen.getByText(m.hint)
+})
+
+it("accepts copied examples with localized spacing and checks the group sizes", () => {
+  for (const lang of ["fr", "no", "pl", "ru", "sv"]) {
+    for (const space of [" ", "\u00a0", "\u202f"]) {
+      expect(
+        calculate({ ...example, units: "4" + space + "800" }, lang).plan?.vested
+      ).toBe(1500)
+      expect(
+        calculate(
+          { ...example, units: ["1", "000", "000", "000"].join(space) },
+          lang
+        ).plan?.units
+      ).toBe(1_000_000_000)
+    }
+    expect(calculate({ ...example, units: "48 00" }, lang).errors.units).toBe(
+      "unitError"
+    )
+  }
+  expect(schedule({ asOf: " 2026-01-31 " }).vested).toBe(1200)
+  expect(schedule({ units: "0".repeat(5000) + "1" })).toBeUndefined()
 })

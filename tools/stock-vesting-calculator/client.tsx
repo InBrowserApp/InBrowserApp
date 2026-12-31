@@ -91,7 +91,7 @@ export default function StockVestingCalculator({
             }
             className="h-11 w-full min-w-0 rounded-lg border border-input bg-background px-2 text-base font-normal dark:scheme-dark"
           >
-            {(["monthly", "quarterly", "annually"] as const).map((k) => (
+            {(Object.keys(intervals) as (keyof typeof intervals)[]).map((k) => (
               <option key={k} value={k}>
                 {m[k]}
               </option>
@@ -118,116 +118,118 @@ export default function StockVestingCalculator({
           </Button>
         </div>
       </fieldset>
-      <section className="grid min-w-0 grid-cols-1 gap-4 rounded-xl border bg-card p-3 sm:p-5">
-        <h2 className="font-medium">{m.schedule}</h2>
-        {!plan ? (
-          <p className={hint}>{m.hint}</p>
-        ) : (
-          <>
-            <div role="status" className="grid min-w-0 gap-3 tabular-nums">
-              <div className="flex flex-wrap gap-x-3 gap-y-2">
-                {(["vested", "remaining"] as const).map((k) => (
-                  <div key={k} className="min-w-fit flex-1">
-                    <p className={hint}>{m[k]}</p>
-                    <p className="text-xl font-semibold whitespace-nowrap sm:text-2xl">
-                      {number(plan[k])}
+      {(!ready || !Object.keys(errors).length) && (
+        <section className="grid min-w-0 grid-cols-1 gap-4 rounded-xl border bg-card p-3 sm:p-5">
+          <h2 className="font-medium">{m.schedule}</h2>
+          {!plan ? (
+            <p className={hint}>{m.hint}</p>
+          ) : (
+            <>
+              <div role="status" className="grid min-w-0 gap-3 tabular-nums">
+                <div className="flex flex-wrap gap-x-3 gap-y-2">
+                  {(["vested", "remaining"] as const).map((k) => (
+                    <div key={k} className="min-w-fit flex-1">
+                      <p className={hint}>{m[k]}</p>
+                      <p className="text-xl font-semibold whitespace-nowrap sm:text-2xl">
+                        {number(plan[k])}
+                      </p>
+                    </div>
+                  ))}
+                </div>
+                <div className="h-2 overflow-hidden rounded-full bg-muted">
+                  <div
+                    className="h-full bg-primary"
+                    style={{ width: (plan.vested / plan.units) * 100 + "%" }}
+                  />
+                </div>
+                {plan.next ? (
+                  <div>
+                    <p className={hint}>{m.next}</p>
+                    <p className="font-medium">
+                      {display(plan.next.date)} ·{" "}
+                      <bdi>+{number(plan.next.amount)}</bdi>
                     </p>
                   </div>
-                ))}
+                ) : (
+                  <p className="font-medium">{m.complete}</p>
+                )}
               </div>
-              <div className="h-2 overflow-hidden rounded-full bg-muted">
-                <div
-                  className="h-full bg-primary"
-                  style={{ width: (plan.vested / plan.units) * 100 + "%" }}
-                />
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <p className={hint + " min-w-0 flex-1 basis-48"}>{m.note}</p>
+                <Button
+                  className={action}
+                  onClick={() => {
+                    setFailed(false)
+                    try {
+                      const csv = writeCsv(
+                        [m.date, m.amount, m.total],
+                        plan.rows.map((r) => [r.date, r.amount, r.total])
+                      )
+                      downloadBlob(
+                        new Blob(["\uFEFF", csv], {
+                          type: "text/csv;charset=utf-8",
+                        }),
+                        "vesting-schedule.csv"
+                      )
+                    } catch {
+                      setFailed(true)
+                    }
+                  }}
+                >
+                  <Download />
+                  {m.csv}
+                </Button>
               </div>
-              {plan.next ? (
-                <div>
-                  <p className={hint}>{m.next}</p>
-                  <p className="font-medium">
-                    {display(plan.next.date)} ·{" "}
-                    <bdi>+{number(plan.next.amount)}</bdi>
-                  </p>
-                </div>
-              ) : (
-                <p className="font-medium">{m.complete}</p>
+              {failed && (
+                <p role="alert" className="text-sm text-destructive">
+                  {m.failed}
+                </p>
               )}
-            </div>
-            <div className="flex flex-wrap items-center justify-between gap-2">
-              <p className={hint + " min-w-0 flex-1 basis-48"}>{m.note}</p>
-              <Button
-                className={action}
-                onClick={() => {
-                  setFailed(false)
-                  try {
-                    const csv = writeCsv(
-                      [m.date, m.amount, m.total],
-                      plan.rows.map((r) => [r.date, r.amount, r.total])
-                    )
-                    downloadBlob(
-                      new Blob(["\uFEFF", csv], {
-                        type: "text/csv;charset=utf-8",
-                      }),
-                      "vesting-schedule.csv"
-                    )
-                  } catch {
-                    setFailed(true)
-                  }
-                }}
+              <div
+                tabIndex={0}
+                role="region"
+                aria-label={m.schedule}
+                className="max-h-80 overflow-auto rounded-lg border focus-visible:ring-2 focus-visible:ring-ring"
               >
-                <Download />
-                {m.csv}
-              </Button>
-            </div>
-            {failed && (
-              <p role="alert" className="text-sm text-destructive">
-                {m.failed}
-              </p>
-            )}
-            <div
-              tabIndex={0}
-              role="region"
-              aria-label={m.schedule}
-              className="max-h-80 overflow-auto rounded-lg border focus-visible:ring-2 focus-visible:ring-ring"
-            >
-              <table className="w-full text-end text-xs tabular-nums sm:text-sm">
-                <thead className="sticky top-0 bg-muted">
-                  <tr>
-                    {(["date", "amount", "total"] as const).map((k) => (
-                      <th
-                        key={k}
-                        className="px-1 py-2 text-end font-medium first:min-w-16 first:text-start sm:px-2"
-                      >
-                        {m[k]}
-                      </th>
-                    ))}
-                  </tr>
-                </thead>
-                <tbody className="divide-y">
-                  {plan.rows.map((r) => (
-                    <tr
-                      key={r.date}
-                      className={
-                        r === plan.next ? "bg-muted font-semibold" : undefined
-                      }
-                    >
-                      <td className="px-1 py-2 text-start [overflow-wrap:normal] sm:px-2">
-                        {display(r.date)}
-                      </td>
-                      <td className="px-1 py-2 whitespace-nowrap sm:px-2">
-                        {number(r.amount)}
-                      </td>
-                      <td className="px-1 py-2 whitespace-nowrap sm:px-2">
-                        {number(r.total)}
-                      </td>
+                <table className="w-full text-end text-xs tabular-nums sm:text-sm">
+                  <thead className="sticky top-0 bg-muted">
+                    <tr>
+                      {(["date", "amount", "total"] as const).map((k) => (
+                        <th
+                          key={k}
+                          className="px-1 py-2 text-end font-medium first:min-w-16 first:text-start sm:px-2"
+                        >
+                          {m[k]}
+                        </th>
+                      ))}
                     </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          </>
-        )}
-      </section>
+                  </thead>
+                  <tbody className="divide-y">
+                    {plan.rows.map((r) => (
+                      <tr
+                        key={r.date}
+                        className={
+                          r === plan.next ? "bg-muted font-semibold" : undefined
+                        }
+                      >
+                        <td className="px-1 py-2 text-start [overflow-wrap:normal] sm:px-2">
+                          {display(r.date)}
+                        </td>
+                        <td className="px-1 py-2 whitespace-nowrap sm:px-2">
+                          {number(r.amount)}
+                        </td>
+                        <td className="px-1 py-2 whitespace-nowrap sm:px-2">
+                          {number(r.total)}
+                        </td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </>
+          )}
+        </section>
+      )}
     </div>
   )
 }

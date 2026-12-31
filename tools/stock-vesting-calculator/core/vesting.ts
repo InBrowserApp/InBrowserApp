@@ -22,16 +22,6 @@ type Errors = Partial<
   Record<keyof Input, "unitError" | "dateError" | "termError" | "cliffError">
 >
 
-function whole(text: string, lang: string) {
-  const parsed = parseDecimalText(
-    text.replace(/[０-９，．]/g, (c) => c.normalize("NFKC")),
-    lang
-  )
-  return parsed.kind === "valid" && /^\d+$/.test(parsed.value)
-    ? Number(parsed.value)
-    : NaN
-}
-
 function anniversary(start: Date, months: number) {
   const date = new Date(start)
   date.setUTCMonth(start.getUTCMonth() + months + 1, 0)
@@ -40,9 +30,25 @@ function anniversary(start: Date, months: number) {
 }
 
 export function calculate(input: Input, lang: string) {
-  const units = whole(input.units, lang)
-  const term = whole(input.term, lang)
-  const cliff = whole(input.cliff, lang)
+  const group = new Intl.NumberFormat(lang)
+    .formatToParts(100000)
+    .find((part) => part.type === "group")!.value
+  function whole(raw: string) {
+    const text = raw.trim()
+    if (text.length > 32) return NaN
+    const normalized = text.replace(/[０-９，．]/g, (c) => c.normalize("NFKC"))
+    const parsed = parseDecimalText(
+      group.trim() ? normalized : normalized.replace(/[ \u00a0\u202f]/g, group),
+      lang
+    )
+    return parsed.kind === "valid" && /^\d+$/.test(parsed.value)
+      ? Number(parsed.value)
+      : NaN
+  }
+  const asOf = input.asOf.trim()
+  const units = whole(input.units)
+  const term = whole(input.term)
+  const cliff = whole(input.cliff)
   const start = parseISODateInput(input.start)
   const step = intervals[input.frequency]
   const errors: Errors = {}
@@ -57,7 +63,7 @@ export function calculate(input: Input, lang: string) {
       (!errors.term && anniversary(start, term).getUTCFullYear() > 9999))
   )
     errors.start = "dateError"
-  if (!parseISODateInput(input.asOf)) errors.asOf = "dateError"
+  if (!parseISODateInput(asOf)) errors.asOf = "dateError"
   if (!start || !units || Object.keys(errors).length) return { errors }
   const rows: Row[] = []
   let previous = 0,
@@ -71,7 +77,7 @@ export function calculate(input: Input, lang: string) {
     if (total > previous) {
       const date = toISODate(anniversary(start, month))
       rows.push({ date, amount: total - previous, total })
-      if (date <= input.asOf) vested = total
+      if (date <= asOf) vested = total
       previous = total
     }
     if (month === term) break
@@ -83,7 +89,7 @@ export function calculate(input: Input, lang: string) {
       vested,
       remaining: units - vested,
       rows,
-      next: rows.find((row) => row.date > input.asOf),
+      next: rows.find((row) => row.date > asOf),
     },
   }
 }
