@@ -5983,6 +5983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-name-tag-maker",
   },
   {
+    category: "games",
+    name: "Tempobandje voor hardlopen om te printen",
+    slug: "printable-pace-band",
+  },
+  {
     category: "pdf",
     name: "Gradenboog om te printen",
     slug: "printable-protractor",

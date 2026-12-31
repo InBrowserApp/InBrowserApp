@@ -1,0 +1,22 @@
+{
+  "race": "Løpsdistanse",
+  "five": "5 km",
+  "ten": "10 km",
+  "half": "Halvmaraton",
+  "full": "Maraton",
+  "time": "Ønsket sluttid",
+  "hours": "Timer",
+  "minutes": "Minutter",
+  "seconds": "Sekunder",
+  "unit": "Avstandsmerker",
+  "km": "Hver kilometer",
+  "mi": "Hver engelske mil",
+  "paper": "Papirstørrelse",
+  "letter": "US Letter",
+  "print": "Skriv ut eller lagre som PDF",
+  "invalid": "Oppgi en tid fra 0:01:00 til 23:59:59. Bruk hele tall. Minutter og sekunder må være under 60.",
+  "preview": "Forhåndsvisning av armbåndet",
+  "elapsed": "Tidene viser hvor lang tid det har gått siden start. Les nedover i første kolonne og deretter i den andre hvis den finnes.",
+  "finish": "Mål",
+  "instructions": "Skriv ut i 100 % størrelse. Klipp langs ytterkanten, legg båndet løst rundt håndleddet og teip den blanke enden fast under delen med trykk."
+}

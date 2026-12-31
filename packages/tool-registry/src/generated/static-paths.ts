@@ -110034,6 +110034,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "printable-pace-band",
+    language: "ar",
+  },
+  {
+    slug: "printable-pace-band",
+    language: "de",
+  },
+  {
+    slug: "printable-pace-band",
+    language: "en",
+  },
+  {
+    slug: "printable-pace-band",
+    language: "es",
+  },
+  {
+    slug: "printable-pace-band",
+    language: "fr",
+  },
+  {
+    slug: "printable-pace-band",
+    language: "he",
+  },
+  {
+    slug: "printable-pace-band",
+    language: "hi",
+  },
+  {
+    slug: "printable-pace-band",
+    language: "id",
+  },
+  {
+    slug: "printable-pace-band",
+    language: "it",
+  },
+  {
+    slug: "printable-pace-band",
+    language: "ja",
+  },
+  {
+    slug: "printable-pace-band",
+    language: "ko",
+  },
+  {
+    slug: "printable-pace-band",
+    language: "ms",
+  },
+  {
+    slug: "printable-pace-band",
+    language: "nl",
+  },
+  {
+    slug: "printable-pace-band",
+    language: "no",
+  },
+  {
+    slug: "printable-pace-band",
+    language: "pl",
+  },
+  {
+    slug: "printable-pace-band",
+    language: "pt",
+  },
+  {
+    slug: "printable-pace-band",
+    language: "ru",
+  },
+  {
+    slug: "printable-pace-band",
+    language: "sv",
+  },
+  {
+    slug: "printable-pace-band",
+    language: "th",
+  },
+  {
+    slug: "printable-pace-band",
+    language: "tr",
+  },
+  {
+    slug: "printable-pace-band",
+    language: "vi",
+  },
+  {
+    slug: "printable-pace-band",
+    language: "zh-CN",
+  },
+  {
+    slug: "printable-pace-band",
+    language: "zh-TW",
+  },
+  {
     slug: "printable-protractor",
     language: "ar",
   },

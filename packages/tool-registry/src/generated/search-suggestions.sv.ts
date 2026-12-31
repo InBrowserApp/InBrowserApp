@@ -5983,6 +5983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-name-tag-maker",
   },
   {
+    category: "games",
+    name: "Armband med mellantider att skriva ut",
+    slug: "printable-pace-band",
+  },
+  {
     category: "pdf",
     name: "Gradskiva att skriva ut",
     slug: "printable-protractor",

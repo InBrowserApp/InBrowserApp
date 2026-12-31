@@ -5983,6 +5983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-name-tag-maker",
   },
   {
+    category: "games",
+    name: "印刷用ペースバンド",
+    slug: "printable-pace-band",
+  },
+  {
     category: "pdf",
     name: "印刷用分度器テンプレート",
     slug: "printable-protractor",

@@ -5983,6 +5983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-name-tag-maker",
   },
   {
+    category: "games",
+    name: "Pace-Armband zum Ausdrucken",
+    slug: "printable-pace-band",
+  },
+  {
     category: "pdf",
     name: "Winkelmesser zum Ausdrucken",
     slug: "printable-protractor",

@@ -1,0 +1,22 @@
+{
+  "race": "Tävlingsdistans",
+  "five": "5 km",
+  "ten": "10 km",
+  "half": "Halvmaraton",
+  "full": "Maraton",
+  "time": "Önskad sluttid",
+  "hours": "Timmar",
+  "minutes": "Minuter",
+  "seconds": "Sekunder",
+  "unit": "Avståndsmarkeringar",
+  "km": "Varje kilometer",
+  "mi": "Varje engelsk mil",
+  "paper": "Pappersstorlek",
+  "letter": "US Letter",
+  "print": "Skriv ut eller spara som PDF",
+  "invalid": "Ange en tid från 0:01:00 till 23:59:59. Använd heltal. Minuter och sekunder måste vara under 60.",
+  "preview": "Förhandsvisning av armbandet",
+  "elapsed": "Tiderna räknas från start. Läs först den första kolumnen uppifrån och ner och sedan den andra om det finns två.",
+  "finish": "Mål",
+  "instructions": "Skriv ut i 100 % skala. Klipp längs ytterkanten, lägg bandet löst runt handleden och tejpa fast den tomma änden under den tryckta delen."
+}

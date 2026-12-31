@@ -1,0 +1,22 @@
+{
+  "race": "Jarak lomba",
+  "five": "5K",
+  "ten": "10K",
+  "half": "Half marathon",
+  "full": "Maraton",
+  "time": "Target waktu finis",
+  "hours": "Jam",
+  "minutes": "Menit",
+  "seconds": "Detik",
+  "unit": "Penanda jarak",
+  "km": "Setiap kilometer",
+  "mi": "Setiap mil",
+  "paper": "Ukuran kertas",
+  "letter": "US Letter",
+  "print": "Cetak atau simpan PDF",
+  "invalid": "Masukkan waktu dari 0:01:00 hingga 23:59:59. Gunakan bilangan bulat dan pastikan menit serta detik masing-masing kurang dari 60.",
+  "preview": "Pratinjau gelang pace",
+  "elapsed": "Waktu dihitung secara kumulatif sejak start. Baca kolom pertama dari atas ke bawah, lalu kolom kedua jika ada.",
+  "finish": "Finis",
+  "instructions": "Cetak dengan skala 100%. Gunting mengikuti garis tepi luar, lingkarkan gelang secara longgar di pergelangan tangan, lalu rekatkan ujung kosong di bawah gelang dengan selotip."
+}

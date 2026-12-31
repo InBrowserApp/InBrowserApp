@@ -5983,6 +5983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-name-tag-maker",
   },
   {
+    category: "games",
+    name: "سوار وتيرة الجري للطباعة",
+    slug: "printable-pace-band",
+  },
+  {
     category: "pdf",
     name: "منقلة قابلة للطباعة",
     slug: "printable-protractor",

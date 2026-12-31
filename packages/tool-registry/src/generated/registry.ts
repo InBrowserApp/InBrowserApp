@@ -161312,6 +161312,147 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "printable-pace-band",
+    category: "games",
+    secondaryCategories: ["time", "pdf"],
+    icon: "footprints",
+    tags: [
+      "pace band generator",
+      "running pace wristband",
+      "marathon pace band",
+      "half marathon splits",
+      "5K",
+      "10K",
+      "race pace bracelet",
+      "kilometer splits",
+      "mile splits",
+      "printable PDF",
+    ],
+    locales: {
+      ar: {
+        name: "سوار وتيرة الجري للطباعة",
+        description:
+          "صمّم سوارًا لضبط وتيرة الجري في سباق 5 أو 10 كيلومترات أو نصف ماراثون أو ماراثون. اطبع أزمنة المرور المستهدفة عند كل كيلومتر أو ميل وارتدِ السوار على معصمك.",
+      },
+      de: {
+        name: "Pace-Armband zum Ausdrucken",
+        description:
+          "Erstelle ein Pace-Armband für 5 km, 10 km, Halbmarathon oder Marathon. Drucke deine geplanten Zwischenzeiten für jeden Kilometer oder jede Meile aus und trage sie am Handgelenk.",
+      },
+      en: {
+        name: "Printable Pace Band",
+        description:
+          "Make a running pace band for a 5K, 10K, half marathon or marathon. Print your target times at each kilometer or mile and wear them on your wrist.",
+      },
+      es: {
+        name: "Pulsera de ritmo imprimible",
+        description:
+          "Crea una pulsera de ritmo para 5K, 10K, media maratón o maratón. Imprime los tiempos objetivo en cada kilómetro o milla y llévalos en la muñeca.",
+      },
+      fr: {
+        name: "Bracelet d’allure à imprimer",
+        description:
+          "Créez un bracelet d’allure pour un 5 km, 10 km, semi-marathon ou marathon. Imprimez les temps cibles à chaque kilomètre ou mile et portez-les au poignet.",
+      },
+      he: {
+        name: "צמיד קצב ריצה להדפסה",
+        description:
+          "הכינו צמיד קצב למרוץ 5 או 10 ק״מ, לחצי מרתון או למרתון. הדפיסו את זמני היעד לכל קילומטר או מייל וענדו את הצמיד על פרק כף היד.",
+      },
+      hi: {
+        name: "प्रिंट करने योग्य रनिंग पेस बैंड",
+        description:
+          "5 किमी, 10 किमी, हाफ मैराथन या मैराथन के लिए पेस बैंड बनाएँ। हर किलोमीटर या मील पर पहुँचने का लक्ष्य समय प्रिंट करें और बैंड को कलाई पर बाँधें।",
+      },
+      id: {
+        name: "Gelang Pace Lari Siap Cetak",
+        description:
+          "Buat gelang pace untuk lari 5K, 10K, half marathon, atau maraton. Cetak target waktu di setiap kilometer atau mil dan kenakan gelang di pergelangan tangan.",
+      },
+      it: {
+        name: "Braccialetto dei tempi da stampare",
+        description:
+          "Crea un braccialetto dei tempi per 5 km, 10 km, mezza maratona o maratona. Stampa i tempi obiettivo a ogni chilometro o miglio e indossali al polso.",
+      },
+      ja: {
+        name: "印刷用ペースバンド",
+        description:
+          "5K、10K、ハーフマラソン、マラソン用のペースバンドを作成。1 kmまたは1マイルごとの目標通過時刻を印刷し、手首に巻けます。",
+      },
+      ko: {
+        name: "인쇄용 페이스 밴드",
+        description:
+          "5K, 10K, 하프 마라톤 또는 마라톤용 러닝 페이스 밴드를 만드세요. 킬로미터 또는 마일마다 목표 시간을 인쇄해 손목에 착용합니다.",
+      },
+      ms: {
+        name: "Gelang Pace Larian untuk Dicetak",
+        description:
+          "Buat gelang pace untuk larian 5 km, 10 km, separuh maraton atau maraton. Cetak masa sasaran bagi setiap kilometer atau batu dan pakai gelang pada pergelangan tangan.",
+      },
+      nl: {
+        name: "Tempobandje voor hardlopen om te printen",
+        description:
+          "Maak een tempobandje voor de 5 km, 10 km, halve marathon of marathon. Print je geplande tussentijden per kilometer of mijl en draag ze om je pols.",
+      },
+      no: {
+        name: "Armbånd med passeringstider til utskrift",
+        description:
+          "Lag et armbånd med passeringstider for 5 km, 10 km, halvmaraton eller maraton. Skriv ut planlagte tider for hver kilometer eller engelske mil og ha dem rundt håndleddet.",
+      },
+      pl: {
+        name: "Opaska z międzyczasami do druku",
+        description:
+          "Przygotuj opaskę na bieg na 5 km, 10 km, półmaraton lub maraton. Wydrukuj planowane międzyczasy na każdy kilometr lub milę i załóż opaskę na nadgarstek.",
+      },
+      pt: {
+        name: "Pulseira de ritmo para imprimir",
+        description:
+          "Crie uma pulseira de ritmo para 5 km, 10 km, meia maratona ou maratona. Imprima os tempos-alvo em cada quilômetro ou milha e use no pulso.",
+      },
+      ru: {
+        name: "Беговой браслет с отсечками для печати",
+        description:
+          "Составьте график бега на 5 км, 10 км, полумарафон или марафон. Распечатайте браслет с плановым временем на каждом километре или каждой миле и наденьте на запястье.",
+      },
+      sv: {
+        name: "Armband med mellantider att skriva ut",
+        description:
+          "Gör ett armband för 5 km, 10 km, halvmaraton eller maraton. Skriv ut dina planerade mellantider för varje kilometer eller engelsk mil och bär dem runt handleden.",
+      },
+      th: {
+        name: "สายรัดเพซสำหรับพิมพ์",
+        description:
+          "สร้างสายรัดเพซวิ่งสำหรับ 5K, 10K, ฮาล์ฟมาราธอน หรือมาราธอน พิมพ์เวลาเป้าหมายทุกกิโลเมตรหรือไมล์แล้วสวมที่ข้อมือ",
+      },
+      tr: {
+        name: "Yazdırılabilir Tempo Bilekliği",
+        description:
+          "5K, 10K, yarı maraton veya maraton için tempo bilekliği oluşturun. Her kilometre veya mildeki hedef süreleri yazdırıp bileğinizde taşıyın.",
+      },
+      vi: {
+        name: "Băng đeo tốc độ chạy có thể in",
+        description:
+          "Tạo băng đeo tốc độ cho cự ly 5K, 10K, bán marathon hoặc marathon. In thời gian mục tiêu tại mỗi kilômét hoặc dặm để đeo trên cổ tay.",
+      },
+      "zh-CN": {
+        name: "可打印配速腕带",
+        description:
+          "为 5K、10K、半程马拉松或马拉松制作跑步配速腕带。打印每公里或每英里的目标时间，佩戴在手腕上。",
+      },
+      "zh-TW": {
+        name: "可列印配速腕帶",
+        description:
+          "為 5K、10K、半程馬拉松或馬拉松製作跑步配速腕帶。列印每公里或每英里的目標時間，佩戴在手腕上。",
+      },
+    },
+    relatedTools: [
+      "running-pace-calculator",
+      "race-time-predictor",
+      "run-walk-pace-calculator",
+      "stopwatch",
+    ],
+  },
+  {
     slug: "printable-protractor",
     category: "pdf",
     secondaryCategories: ["math"],
@@ -389899,6 +390040,147 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "sign-in-sheet-generator",
       "place-card-maker",
       "business-card-maker",
+    ],
+  },
+  "printable-pace-band": {
+    slug: "printable-pace-band",
+    category: "games",
+    secondaryCategories: ["time", "pdf"],
+    icon: "footprints",
+    tags: [
+      "pace band generator",
+      "running pace wristband",
+      "marathon pace band",
+      "half marathon splits",
+      "5K",
+      "10K",
+      "race pace bracelet",
+      "kilometer splits",
+      "mile splits",
+      "printable PDF",
+    ],
+    locales: {
+      ar: {
+        name: "سوار وتيرة الجري للطباعة",
+        description:
+          "صمّم سوارًا لضبط وتيرة الجري في سباق 5 أو 10 كيلومترات أو نصف ماراثون أو ماراثون. اطبع أزمنة المرور المستهدفة عند كل كيلومتر أو ميل وارتدِ السوار على معصمك.",
+      },
+      de: {
+        name: "Pace-Armband zum Ausdrucken",
+        description:
+          "Erstelle ein Pace-Armband für 5 km, 10 km, Halbmarathon oder Marathon. Drucke deine geplanten Zwischenzeiten für jeden Kilometer oder jede Meile aus und trage sie am Handgelenk.",
+      },
+      en: {
+        name: "Printable Pace Band",
+        description:
+          "Make a running pace band for a 5K, 10K, half marathon or marathon. Print your target times at each kilometer or mile and wear them on your wrist.",
+      },
+      es: {
+        name: "Pulsera de ritmo imprimible",
+        description:
+          "Crea una pulsera de ritmo para 5K, 10K, media maratón o maratón. Imprime los tiempos objetivo en cada kilómetro o milla y llévalos en la muñeca.",
+      },
+      fr: {
+        name: "Bracelet d’allure à imprimer",
+        description:
+          "Créez un bracelet d’allure pour un 5 km, 10 km, semi-marathon ou marathon. Imprimez les temps cibles à chaque kilomètre ou mile et portez-les au poignet.",
+      },
+      he: {
+        name: "צמיד קצב ריצה להדפסה",
+        description:
+          "הכינו צמיד קצב למרוץ 5 או 10 ק״מ, לחצי מרתון או למרתון. הדפיסו את זמני היעד לכל קילומטר או מייל וענדו את הצמיד על פרק כף היד.",
+      },
+      hi: {
+        name: "प्रिंट करने योग्य रनिंग पेस बैंड",
+        description:
+          "5 किमी, 10 किमी, हाफ मैराथन या मैराथन के लिए पेस बैंड बनाएँ। हर किलोमीटर या मील पर पहुँचने का लक्ष्य समय प्रिंट करें और बैंड को कलाई पर बाँधें।",
+      },
+      id: {
+        name: "Gelang Pace Lari Siap Cetak",
+        description:
+          "Buat gelang pace untuk lari 5K, 10K, half marathon, atau maraton. Cetak target waktu di setiap kilometer atau mil dan kenakan gelang di pergelangan tangan.",
+      },
+      it: {
+        name: "Braccialetto dei tempi da stampare",
+        description:
+          "Crea un braccialetto dei tempi per 5 km, 10 km, mezza maratona o maratona. Stampa i tempi obiettivo a ogni chilometro o miglio e indossali al polso.",
+      },
+      ja: {
+        name: "印刷用ペースバンド",
+        description:
+          "5K、10K、ハーフマラソン、マラソン用のペースバンドを作成。1 kmまたは1マイルごとの目標通過時刻を印刷し、手首に巻けます。",
+      },
+      ko: {
+        name: "인쇄용 페이스 밴드",
+        description:
+          "5K, 10K, 하프 마라톤 또는 마라톤용 러닝 페이스 밴드를 만드세요. 킬로미터 또는 마일마다 목표 시간을 인쇄해 손목에 착용합니다.",
+      },
+      ms: {
+        name: "Gelang Pace Larian untuk Dicetak",
+        description:
+          "Buat gelang pace untuk larian 5 km, 10 km, separuh maraton atau maraton. Cetak masa sasaran bagi setiap kilometer atau batu dan pakai gelang pada pergelangan tangan.",
+      },
+      nl: {
+        name: "Tempobandje voor hardlopen om te printen",
+        description:
+          "Maak een tempobandje voor de 5 km, 10 km, halve marathon of marathon. Print je geplande tussentijden per kilometer of mijl en draag ze om je pols.",
+      },
+      no: {
+        name: "Armbånd med passeringstider til utskrift",
+        description:
+          "Lag et armbånd med passeringstider for 5 km, 10 km, halvmaraton eller maraton. Skriv ut planlagte tider for hver kilometer eller engelske mil og ha dem rundt håndleddet.",
+      },
+      pl: {
+        name: "Opaska z międzyczasami do druku",
+        description:
+          "Przygotuj opaskę na bieg na 5 km, 10 km, półmaraton lub maraton. Wydrukuj planowane międzyczasy na każdy kilometr lub milę i załóż opaskę na nadgarstek.",
+      },
+      pt: {
+        name: "Pulseira de ritmo para imprimir",
+        description:
+          "Crie uma pulseira de ritmo para 5 km, 10 km, meia maratona ou maratona. Imprima os tempos-alvo em cada quilômetro ou milha e use no pulso.",
+      },
+      ru: {
+        name: "Беговой браслет с отсечками для печати",
+        description:
+          "Составьте график бега на 5 км, 10 км, полумарафон или марафон. Распечатайте браслет с плановым временем на каждом километре или каждой миле и наденьте на запястье.",
+      },
+      sv: {
+        name: "Armband med mellantider att skriva ut",
+        description:
+          "Gör ett armband för 5 km, 10 km, halvmaraton eller maraton. Skriv ut dina planerade mellantider för varje kilometer eller engelsk mil och bär dem runt handleden.",
+      },
+      th: {
+        name: "สายรัดเพซสำหรับพิมพ์",
+        description:
+          "สร้างสายรัดเพซวิ่งสำหรับ 5K, 10K, ฮาล์ฟมาราธอน หรือมาราธอน พิมพ์เวลาเป้าหมายทุกกิโลเมตรหรือไมล์แล้วสวมที่ข้อมือ",
+      },
+      tr: {
+        name: "Yazdırılabilir Tempo Bilekliği",
+        description:
+          "5K, 10K, yarı maraton veya maraton için tempo bilekliği oluşturun. Her kilometre veya mildeki hedef süreleri yazdırıp bileğinizde taşıyın.",
+      },
+      vi: {
+        name: "Băng đeo tốc độ chạy có thể in",
+        description:
+          "Tạo băng đeo tốc độ cho cự ly 5K, 10K, bán marathon hoặc marathon. In thời gian mục tiêu tại mỗi kilômét hoặc dặm để đeo trên cổ tay.",
+      },
+      "zh-CN": {
+        name: "可打印配速腕带",
+        description:
+          "为 5K、10K、半程马拉松或马拉松制作跑步配速腕带。打印每公里或每英里的目标时间，佩戴在手腕上。",
+      },
+      "zh-TW": {
+        name: "可列印配速腕帶",
+        description:
+          "為 5K、10K、半程馬拉松或馬拉松製作跑步配速腕帶。列印每公里或每英里的目標時間，佩戴在手腕上。",
+      },
+    },
+    relatedTools: [
+      "running-pace-calculator",
+      "race-time-predictor",
+      "run-walk-pace-calculator",
+      "stopwatch",
     ],
   },
   "printable-protractor": {

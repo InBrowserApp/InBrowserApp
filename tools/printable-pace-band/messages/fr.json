@@ -1,0 +1,22 @@
+{
+  "race": "Distance de course",
+  "five": "5 km",
+  "ten": "10 km",
+  "half": "Semi-marathon",
+  "full": "Marathon",
+  "time": "Temps d’arrivée visé",
+  "hours": "Heures",
+  "minutes": "Minutes",
+  "seconds": "Secondes",
+  "unit": "Repères de distance",
+  "km": "Chaque kilomètre",
+  "mi": "Chaque mile",
+  "paper": "Format du papier",
+  "letter": "Lettre US",
+  "print": "Imprimer ou enregistrer en PDF",
+  "invalid": "Saisissez un temps de 0:01:00 à 23:59:59. Utilisez des entiers et gardez les minutes et secondes sous 60.",
+  "preview": "Aperçu du bracelet",
+  "elapsed": "Les temps sont cumulés depuis le départ. Lisez la première colonne de haut en bas, puis la seconde si présente.",
+  "finish": "Arrivée",
+  "instructions": "Imprimez à 100%. Découpez le contour, enroulez sans serrer autour du poignet et collez l’extrémité vide dessous."
+}

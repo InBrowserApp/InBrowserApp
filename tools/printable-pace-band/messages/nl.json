@@ -1,0 +1,22 @@
+{
+  "race": "Wedstrijdafstand",
+  "five": "5 km",
+  "ten": "10 km",
+  "half": "Halve marathon",
+  "full": "Marathon",
+  "time": "Gewenste eindtijd",
+  "hours": "Uren",
+  "minutes": "Minuten",
+  "seconds": "Seconden",
+  "unit": "Afstandsmarkeringen",
+  "km": "Elke kilometer",
+  "mi": "Elke mijl",
+  "paper": "Papierformaat",
+  "letter": "US Letter",
+  "print": "Afdrukken of opslaan als pdf",
+  "invalid": "Vul een tijd in van 0:01:00 tot en met 23:59:59. Gebruik hele getallen en houd de minuten en seconden onder de 60.",
+  "preview": "Voorbeeld van het tempobandje",
+  "elapsed": "De tijden lopen op vanaf de start. Lees eerst de eerste kolom van boven naar beneden en daarna de tweede, als die er is.",
+  "finish": "Finish",
+  "instructions": "Druk af op 100%. Knip langs de buitenrand, wikkel het bandje losjes om je pols en plak het lege uiteinde met plakband onder het bedrukte deel vast."
+}

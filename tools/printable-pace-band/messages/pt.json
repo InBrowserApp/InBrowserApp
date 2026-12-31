@@ -1,0 +1,22 @@
+{
+  "race": "Distância da prova",
+  "five": "5 km",
+  "ten": "10 km",
+  "half": "Meia maratona",
+  "full": "Maratona",
+  "time": "Tempo final desejado",
+  "hours": "Horas",
+  "minutes": "Minutos",
+  "seconds": "Segundos",
+  "unit": "Marcações de distância",
+  "km": "A cada quilômetro",
+  "mi": "A cada milha",
+  "paper": "Tamanho do papel",
+  "letter": "Carta EUA",
+  "print": "Imprimir ou salvar como PDF",
+  "invalid": "Insira um tempo de 0:01:00 a 23:59:59. Use números inteiros e mantenha minutos e segundos abaixo de 60.",
+  "preview": "Prévia da pulseira",
+  "elapsed": "Os tempos são acumulados desde a largada. Leia a primeira coluna de cima para baixo e depois a segunda, se houver.",
+  "finish": "Chegada",
+  "instructions": "Imprima em 100%. Recorte a borda externa, envolva o pulso sem apertar e prenda a ponta em branco por baixo com fita."
+}

@@ -1,0 +1,22 @@
+{
+  "race": "Cự ly cuộc đua",
+  "five": "5K",
+  "ten": "10K",
+  "half": "Bán marathon",
+  "full": "Marathon",
+  "time": "Thời gian về đích mục tiêu",
+  "hours": "Giờ",
+  "minutes": "Phút",
+  "seconds": "Giây",
+  "unit": "Mốc cự ly",
+  "km": "Mỗi kilômét",
+  "mi": "Mỗi dặm",
+  "paper": "Khổ giấy",
+  "letter": "US Letter",
+  "print": "In hoặc lưu dưới dạng PDF",
+  "invalid": "Nhập thời gian từ 0:01:00 đến 23:59:59. Dùng số nguyên, phút và giây nhỏ hơn 60.",
+  "preview": "Xem trước băng đeo tốc độ",
+  "elapsed": "Thời gian được cộng dồn từ lúc xuất phát. Đọc từ trên xuống ở cột đầu, rồi đến cột thứ hai nếu có.",
+  "finish": "Về đích",
+  "instructions": "In ở tỷ lệ 100%. Cắt theo viền ngoài, quấn lỏng quanh cổ tay và dán đầu trống ở bên dưới."
+}

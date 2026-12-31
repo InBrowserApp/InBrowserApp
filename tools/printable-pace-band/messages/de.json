@@ -1,0 +1,22 @@
+{
+  "race": "Wettkampfdistanz",
+  "five": "5 km",
+  "ten": "10 km",
+  "half": "Halbmarathon",
+  "full": "Marathon",
+  "time": "Zielzeit",
+  "hours": "Stunden",
+  "minutes": "Minuten",
+  "seconds": "Sekunden",
+  "unit": "Streckenmarkierungen",
+  "km": "Jeden Kilometer",
+  "mi": "Jede Meile",
+  "paper": "Papierformat",
+  "letter": "US Letter",
+  "print": "Drucken oder als PDF speichern",
+  "invalid": "Gib eine Zeit von 0:01:00 bis 23:59:59 ein. Verwende ganze Zahlen. Minuten und Sekunden müssen jeweils unter 60 liegen.",
+  "preview": "Vorschau des Pace-Armbands",
+  "elapsed": "Die Zeiten gelten ab dem Start. Lies zuerst die erste Spalte von oben nach unten, dann gegebenenfalls die zweite.",
+  "finish": "Ziel",
+  "instructions": "Drucke mit 100 % Skalierung. Schneide am äußeren Rand entlang, lege das Band locker ums Handgelenk und befestige das leere Ende mit Klebeband unter dem bedruckten Teil."
+}

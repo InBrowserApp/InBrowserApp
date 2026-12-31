@@ -5983,6 +5983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-name-tag-maker",
   },
   {
+    category: "games",
+    name: "Yazdırılabilir Tempo Bilekliği",
+    slug: "printable-pace-band",
+  },
+  {
     category: "pdf",
     name: "Yazdırılabilir açıölçer (iletki)",
     slug: "printable-protractor",

@@ -5983,6 +5983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-name-tag-maker",
   },
   {
+    category: "games",
+    name: "Băng đeo tốc độ chạy có thể in",
+    slug: "printable-pace-band",
+  },
+  {
     category: "pdf",
     name: "Mẫu thước đo góc để in",
     slug: "printable-protractor",

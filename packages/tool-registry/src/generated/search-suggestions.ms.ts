@@ -5983,6 +5983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-name-tag-maker",
   },
   {
+    category: "games",
+    name: "Gelang Pace Larian untuk Dicetak",
+    slug: "printable-pace-band",
+  },
+  {
     category: "pdf",
     name: "Templat Jangka Sudut Boleh Cetak",
     slug: "printable-protractor",
