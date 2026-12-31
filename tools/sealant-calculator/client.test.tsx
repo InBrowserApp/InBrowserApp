@@ -9,10 +9,9 @@ function calc(
   shape: Shape = "rectangle"
 ) {
   return estimate(
-    { ...example("metric", "en"), ...patch },
+    { ...example("metric", "en"), ...patch, shape },
     "metric",
-    "en",
-    shape
+    "en"
   )
 }
 test("computes volume, coverage and packages from the selected cross section", () => {
@@ -54,6 +53,9 @@ test("computes volume, coverage and packages from the selected cross section", (
   })
 })
 test("keeps exact cartridge boundaries and marks totals that would round across a boundary", () => {
+  expect(
+    calc({ size: "287.9998", waste: "0.00001", length: "11.99999" }).result
+  ).toMatchObject({ order: "1", base: "≤ 287.9998", total: "≤ 287.9998" })
   expect(calc({ size: "316.8" }).result?.order).toBe("1")
   expect(calc({ size: "316.8", length: "12.000000001" }).result).toMatchObject({
     order: "2",
@@ -75,7 +77,7 @@ test("keeps exact cartridge boundaries and marks totals that would round across 
 })
 test("uses US fluid ounces and decimal inches, including locale decimals", () => {
   const plan = example("us", "de")
-  expect(estimate(plan, "us", "de", "rectangle").result).toEqual({
+  expect(estimate(plan, "us", "de").result).toEqual({
     order: "1",
     size: "10,1",
     base: "8,312",
@@ -86,8 +88,7 @@ test("uses US fluid ounces and decimal inches, including locale decimals", () =>
     estimate(
       { ...plan, width: "０，２５", length: "38,5", size: "8", waste: "0" },
       "us",
-      "de",
-      "rectangle"
+      "de"
     ).result?.order
   ).toBe("1")
 })
@@ -107,6 +108,7 @@ test("switches shapes and units without using stale or hidden fields", () => {
   screen.getByText(m.positive)
   click(m.us)
   screen.getByText("1 × 10.1 US fl oz")
+  click(m.reset)
   click(m.metric)
   expect(screen.getByLabelText(/Vertical leg/)).toHaveProperty("value", "-1")
   click(m.reset)
@@ -116,4 +118,11 @@ test("switches shapes and units without using stale or hidden fields", () => {
 test("isolates metric amounts in RTL reports", () => {
   const { container } = render(<Client lang="ar" messages={m} />)
   expect(container.querySelectorAll('dd[dir="ltr"]')).toHaveLength(4)
+})
+test("displayed coverage fits a single cartridge when re-entered without waste", () => {
+  const joint = { depth: "3", waste: "0" }
+  const length = calc(joint).result!.coverage
+  expect(length).toBe("16.666")
+  expect(calc({ ...joint, length }).result?.order).toBe("1")
+  expect(calc({ ...joint, length: "16.667" }).result?.order).toBe("2")
 })

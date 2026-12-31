@@ -9,7 +9,6 @@ import {
   type Field,
   type System,
   shapes,
-  type Shape,
 } from "./core/sealant"
 import type english from "./messages/en.json"
 
@@ -29,17 +28,17 @@ export default function SealantCalculator({
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const [system, setSystem] = useState<System>("metric")
-  const [shape, setShape] = useState<Shape>("rectangle")
   const [plans, setPlans] = useState(() => ({
     metric: example("metric", lang),
     us: example("us", lang),
   }))
   const plan = plans[system]
+  const { shape } = plan
   const metric = system === "metric"
   const run = metric ? "m" : "ft"
   const unit = metric ? "mm" : "in"
   const volume = metric ? "mL" : "US fl oz"
-  const { result, errors } = estimate(plan, system, lang, shape)
+  const { result, errors } = estimate(plan, system, lang)
   const rows = [
     [m.order, result && result.order + " × " + result.size + " " + volume],
     [m.total, result && result.total + " " + volume],
@@ -128,7 +127,9 @@ export default function SealantCalculator({
               key={k}
               type="button"
               aria-pressed={shape === k}
-              onClick={() => setShape(k)}
+              onClick={() =>
+                setPlans({ ...plans, [system]: { ...plan, shape: k } })
+              }
               className="flex min-h-11 min-w-0 items-center gap-2 rounded-lg border px-2 py-1 text-start text-sm hover:bg-muted focus-visible:ring-2 focus-visible:ring-ring aria-pressed:border-primary aria-pressed:bg-muted aria-pressed:font-semibold @md:flex-col @md:py-2 @md:text-center"
             >
               <svg
@@ -176,7 +177,6 @@ export default function SealantCalculator({
           variant="outline"
           className={action + " justify-self-start"}
           onClick={() => {
-            setShape("rectangle")
             setPlans({ ...plans, [system]: example(system, lang) })
           }}
         >
@@ -219,7 +219,7 @@ export default function SealantCalculator({
           failedLabel={m.failed}
         />
         <p className="text-sm text-muted-foreground">
-          {result || Object.keys(errors).length ? m.note : m.prompt}
+          {result ? m.note : m.prompt}
         </p>
       </div>
     </div>
