@@ -4978,6 +4978,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nd-filter-calculator",
   },
   {
+    category: "finance",
+    name: "优惠后月均租金计算器",
+    slug: "net-effective-rent-calculator",
+  },
+  {
     category: "math",
     name: "净推荐值（NPS）计算器",
     slug: "net-promoter-score-calculator",

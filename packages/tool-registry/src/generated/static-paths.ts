@@ -91542,6 +91542,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "net-effective-rent-calculator",
+    language: "ar",
+  },
+  {
+    slug: "net-effective-rent-calculator",
+    language: "de",
+  },
+  {
+    slug: "net-effective-rent-calculator",
+    language: "en",
+  },
+  {
+    slug: "net-effective-rent-calculator",
+    language: "es",
+  },
+  {
+    slug: "net-effective-rent-calculator",
+    language: "fr",
+  },
+  {
+    slug: "net-effective-rent-calculator",
+    language: "he",
+  },
+  {
+    slug: "net-effective-rent-calculator",
+    language: "hi",
+  },
+  {
+    slug: "net-effective-rent-calculator",
+    language: "id",
+  },
+  {
+    slug: "net-effective-rent-calculator",
+    language: "it",
+  },
+  {
+    slug: "net-effective-rent-calculator",
+    language: "ja",
+  },
+  {
+    slug: "net-effective-rent-calculator",
+    language: "ko",
+  },
+  {
+    slug: "net-effective-rent-calculator",
+    language: "ms",
+  },
+  {
+    slug: "net-effective-rent-calculator",
+    language: "nl",
+  },
+  {
+    slug: "net-effective-rent-calculator",
+    language: "no",
+  },
+  {
+    slug: "net-effective-rent-calculator",
+    language: "pl",
+  },
+  {
+    slug: "net-effective-rent-calculator",
+    language: "pt",
+  },
+  {
+    slug: "net-effective-rent-calculator",
+    language: "ru",
+  },
+  {
+    slug: "net-effective-rent-calculator",
+    language: "sv",
+  },
+  {
+    slug: "net-effective-rent-calculator",
+    language: "th",
+  },
+  {
+    slug: "net-effective-rent-calculator",
+    language: "tr",
+  },
+  {
+    slug: "net-effective-rent-calculator",
+    language: "vi",
+  },
+  {
+    slug: "net-effective-rent-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "net-effective-rent-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "net-promoter-score-calculator",
     language: "ar",
   },

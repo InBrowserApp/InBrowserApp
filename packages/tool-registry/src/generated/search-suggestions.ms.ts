@@ -4978,6 +4978,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nd-filter-calculator",
   },
   {
+    category: "finance",
+    name: "Kalkulator Sewa Efektif Selepas Diskaun",
+    slug: "net-effective-rent-calculator",
+  },
+  {
     category: "math",
     name: "Kalkulator Net Promoter Score (NPS)",
     slug: "net-promoter-score-calculator",

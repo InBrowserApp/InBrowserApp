@@ -4978,6 +4978,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nd-filter-calculator",
   },
   {
+    category: "finance",
+    name: "Beregn gjennomsnittlig husleie etter rabatt",
+    slug: "net-effective-rent-calculator",
+  },
+  {
     category: "math",
     name: "Beregn Net Promoter Score (NPS)",
     slug: "net-promoter-score-calculator",

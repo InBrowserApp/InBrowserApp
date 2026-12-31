@@ -134075,6 +134075,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "net-effective-rent-calculator",
+    category: "finance",
+    icon: "building-2",
+    tags: [
+      "net effective rent calculator",
+      "gross rent",
+      "free rent",
+      "rent concessions",
+      "lease incentives",
+      "rent discounts",
+      "apartment fees",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة صافي الإيجار الشهري بعد الخصومات",
+        description:
+          "احسب متوسط الإيجار الشهري بعد الأشهر المجانية والخصومات، أو استخرج الإيجار الأساسي من المتوسط المعلن. قارن تكاليف الإيجار شاملة الرسوم.",
+      },
+      de: {
+        name: "Effektive Monatsmiete berechnen",
+        description:
+          "Berechne die durchschnittliche Miete nach mietfreien Monaten und Gutschriften oder ermittle aus dem beworbenen Durchschnitt die reguläre Miete. Vergleiche die Kosten mit Gebühren.",
+      },
+      en: {
+        name: "Net Effective Rent Calculator",
+        description:
+          "Calculate average monthly rent after free months and credits, or work back to the regular rent from an advertised average. Compare costs with fees included.",
+      },
+      es: {
+        name: "Calculadora de alquiler efectivo",
+        description:
+          "Calcula el alquiler medio mensual con meses gratis y descuentos o averigua la renta habitual a partir de la media anunciada. Compara costes con gastos incluidos.",
+      },
+      fr: {
+        name: "Calculateur de loyer effectif",
+        description:
+          "Calculez le loyer mensuel moyen après les mois offerts et les remises, ou retrouvez le loyer de base à partir de la moyenne annoncée. Comparez les coûts frais inclus.",
+      },
+      he: {
+        name: "מחשבון שכר דירה אפקטיבי לאחר הנחות",
+        description:
+          "חשבו את שכר הדירה החודשי הממוצע לאחר חודשים חינם וזיכויים, או מצאו את שכר הדירה הרגיל לפי הממוצע שבמודעה. השוו עלויות כולל תשלומים נוספים.",
+      },
+      hi: {
+        name: "छूट के बाद औसत किराया कैलकुलेटर",
+        description:
+          "किराया माफ़ होने वाले महीनों और एकमुश्त छूट के बाद औसत मासिक किराया निकालें। विज्ञापन में दिए औसत से मूल किराया पता करें और अतिरिक्त शुल्क समेत खर्च की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Sewa Efektif Setelah Diskon",
+        description:
+          "Hitung rata-rata sewa bulanan setelah masa bebas sewa dan potongan tambahan, atau cari harga sewa normal dari rata-rata di iklan. Bandingkan total termasuk biaya tambahan.",
+      },
+      it: {
+        name: "Calcolatore dell’affitto effettivo",
+        description:
+          "Calcola l’affitto medio mensile dopo mesi gratuiti e sconti o risali al canone ordinario dalla media indicata nell’annuncio. Confronta i costi con le spese incluse.",
+      },
+      ja: {
+        name: "フリーレントの実質家賃計算ツール",
+        description:
+          "家賃無料期間や割引を反映した月平均の実質家賃を計算します。広告の実質家賃から通常の家賃を逆算し、諸費用を含めて物件を比較できます。",
+      },
+      ko: {
+        name: "실질 월세 계산기",
+        description:
+          "월세 면제 기간과 추가 할인을 반영해 월평균 임대료를 계산하세요. 광고에 나온 실질 월세로 원래 월세를 역산하고 부대비용을 포함한 지출도 비교할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Sewa Efektif Selepas Diskaun",
+        description:
+          "Kira purata sewa bulanan selepas tempoh sewa percuma dan rebat atau dapatkan kadar sewa biasa daripada purata dalam iklan. Bandingkan kos termasuk caj tambahan.",
+      },
+      nl: {
+        name: "Gemiddelde huur na korting berekenen",
+        description:
+          "Bereken de gemiddelde maandhuur na huurvrije maanden en eenmalige korting of reken vanuit de advertentie terug naar de normale huur. Vergelijk de huur inclusief extra kosten.",
+      },
+      no: {
+        name: "Beregn gjennomsnittlig husleie etter rabatt",
+        description:
+          "Beregn månedsleien i snitt etter leiefrie måneder og engangsrabatt, eller finn ordinær leie ut fra snittet i annonsen. Sammenlign kostnader med gebyrer.",
+      },
+      pl: {
+        name: "Kalkulator kosztu najmu po rabatach",
+        description:
+          "Oblicz średni miesięczny czynsz najmu po uwzględnieniu darmowych miesięcy i rabatu lub ustal zwykłą stawkę na podstawie średniej z ogłoszenia. Porównaj koszty z opłatami.",
+      },
+      pt: {
+        name: "Calculadora de aluguel efetivo",
+        description:
+          "Calcule o aluguel médio mensal com meses grátis e descontos ou descubra o aluguel sem desconto a partir da média anunciada. Compare os custos com as taxas incluídas.",
+      },
+      ru: {
+        name: "Калькулятор аренды квартиры с учётом скидок",
+        description:
+          "Рассчитайте среднюю плату за месяц с учётом арендных каникул и скидок или узнайте обычную ставку по средней цене из объявления. Сравните расходы с учётом сборов.",
+      },
+      sv: {
+        name: "Beräkna snitthyran efter rabatt",
+        description:
+          "Beräkna snitthyran per månad efter hyresfria månader och engångsrabatt eller räkna ut ordinarie hyra från snittet i annonsen. Jämför kostnader inklusive avgifter.",
+      },
+      th: {
+        name: "เครื่องคำนวณค่าเช่าเฉลี่ยหลังหักส่วนลด",
+        description:
+          "คำนวณค่าเช่าเฉลี่ยต่อเดือนหลังหักเดือนที่อยู่ฟรีและส่วนลดค่าเช่า หรือคำนวณย้อนกลับจากค่าเฉลี่ยในประกาศเพื่อหาค่าเช่าปกติ พร้อมเปรียบเทียบค่าใช้จ่ายรวมค่าธรรมเนียม",
+      },
+      tr: {
+        name: "Efektif Kira Hesaplama",
+        description:
+          "Kira alınmayan ayları ve indirimleri hesaba katarak aylık ortalama kirayı veya ilandaki ortalamadan indirimsiz kirayı hesaplayın. Ek giderler dahil maliyetleri karşılaştırın.",
+      },
+      vi: {
+        name: "Công cụ tính tiền thuê nhà sau ưu đãi",
+        description:
+          "Tính tiền thuê trung bình mỗi tháng sau khi trừ các tháng miễn tiền thuê và khoản giảm thêm. Từ giá trung bình trong tin đăng, bạn cũng có thể tính ngược giá gốc và so sánh chi phí gồm cả phí phụ thu.",
+      },
+      "zh-CN": {
+        name: "优惠后月均租金计算器",
+        description:
+          "扣除免租期和一次性租金抵扣后，算出平均月租。也可根据房源广告中的月均租金反推原价，并比较含附加费用的租房成本。",
+      },
+      "zh-TW": {
+        name: "優惠後平均月租計算機",
+        description:
+          "扣除免租期與一次性租金折抵後，算出平均月租。也可從租屋廣告的平均月租回推原月租，並比較含額外費用的租屋支出。",
+      },
+    },
+    relatedTools: [
+      "rent-affordability-calculator",
+      "prorated-rent-calculator",
+      "rent-split-calculator",
+      "monthly-budget-calculator",
+    ],
+  },
+  {
     slug: "net-promoter-score-calculator",
     category: "math",
     icon: "messages-square",
@@ -364343,6 +364480,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "exposure-triangle-practice",
       "time-lapse-calculator",
       "timer",
+    ],
+  },
+  "net-effective-rent-calculator": {
+    slug: "net-effective-rent-calculator",
+    category: "finance",
+    icon: "building-2",
+    tags: [
+      "net effective rent calculator",
+      "gross rent",
+      "free rent",
+      "rent concessions",
+      "lease incentives",
+      "rent discounts",
+      "apartment fees",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة صافي الإيجار الشهري بعد الخصومات",
+        description:
+          "احسب متوسط الإيجار الشهري بعد الأشهر المجانية والخصومات، أو استخرج الإيجار الأساسي من المتوسط المعلن. قارن تكاليف الإيجار شاملة الرسوم.",
+      },
+      de: {
+        name: "Effektive Monatsmiete berechnen",
+        description:
+          "Berechne die durchschnittliche Miete nach mietfreien Monaten und Gutschriften oder ermittle aus dem beworbenen Durchschnitt die reguläre Miete. Vergleiche die Kosten mit Gebühren.",
+      },
+      en: {
+        name: "Net Effective Rent Calculator",
+        description:
+          "Calculate average monthly rent after free months and credits, or work back to the regular rent from an advertised average. Compare costs with fees included.",
+      },
+      es: {
+        name: "Calculadora de alquiler efectivo",
+        description:
+          "Calcula el alquiler medio mensual con meses gratis y descuentos o averigua la renta habitual a partir de la media anunciada. Compara costes con gastos incluidos.",
+      },
+      fr: {
+        name: "Calculateur de loyer effectif",
+        description:
+          "Calculez le loyer mensuel moyen après les mois offerts et les remises, ou retrouvez le loyer de base à partir de la moyenne annoncée. Comparez les coûts frais inclus.",
+      },
+      he: {
+        name: "מחשבון שכר דירה אפקטיבי לאחר הנחות",
+        description:
+          "חשבו את שכר הדירה החודשי הממוצע לאחר חודשים חינם וזיכויים, או מצאו את שכר הדירה הרגיל לפי הממוצע שבמודעה. השוו עלויות כולל תשלומים נוספים.",
+      },
+      hi: {
+        name: "छूट के बाद औसत किराया कैलकुलेटर",
+        description:
+          "किराया माफ़ होने वाले महीनों और एकमुश्त छूट के बाद औसत मासिक किराया निकालें। विज्ञापन में दिए औसत से मूल किराया पता करें और अतिरिक्त शुल्क समेत खर्च की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Sewa Efektif Setelah Diskon",
+        description:
+          "Hitung rata-rata sewa bulanan setelah masa bebas sewa dan potongan tambahan, atau cari harga sewa normal dari rata-rata di iklan. Bandingkan total termasuk biaya tambahan.",
+      },
+      it: {
+        name: "Calcolatore dell’affitto effettivo",
+        description:
+          "Calcola l’affitto medio mensile dopo mesi gratuiti e sconti o risali al canone ordinario dalla media indicata nell’annuncio. Confronta i costi con le spese incluse.",
+      },
+      ja: {
+        name: "フリーレントの実質家賃計算ツール",
+        description:
+          "家賃無料期間や割引を反映した月平均の実質家賃を計算します。広告の実質家賃から通常の家賃を逆算し、諸費用を含めて物件を比較できます。",
+      },
+      ko: {
+        name: "실질 월세 계산기",
+        description:
+          "월세 면제 기간과 추가 할인을 반영해 월평균 임대료를 계산하세요. 광고에 나온 실질 월세로 원래 월세를 역산하고 부대비용을 포함한 지출도 비교할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Sewa Efektif Selepas Diskaun",
+        description:
+          "Kira purata sewa bulanan selepas tempoh sewa percuma dan rebat atau dapatkan kadar sewa biasa daripada purata dalam iklan. Bandingkan kos termasuk caj tambahan.",
+      },
+      nl: {
+        name: "Gemiddelde huur na korting berekenen",
+        description:
+          "Bereken de gemiddelde maandhuur na huurvrije maanden en eenmalige korting of reken vanuit de advertentie terug naar de normale huur. Vergelijk de huur inclusief extra kosten.",
+      },
+      no: {
+        name: "Beregn gjennomsnittlig husleie etter rabatt",
+        description:
+          "Beregn månedsleien i snitt etter leiefrie måneder og engangsrabatt, eller finn ordinær leie ut fra snittet i annonsen. Sammenlign kostnader med gebyrer.",
+      },
+      pl: {
+        name: "Kalkulator kosztu najmu po rabatach",
+        description:
+          "Oblicz średni miesięczny czynsz najmu po uwzględnieniu darmowych miesięcy i rabatu lub ustal zwykłą stawkę na podstawie średniej z ogłoszenia. Porównaj koszty z opłatami.",
+      },
+      pt: {
+        name: "Calculadora de aluguel efetivo",
+        description:
+          "Calcule o aluguel médio mensal com meses grátis e descontos ou descubra o aluguel sem desconto a partir da média anunciada. Compare os custos com as taxas incluídas.",
+      },
+      ru: {
+        name: "Калькулятор аренды квартиры с учётом скидок",
+        description:
+          "Рассчитайте среднюю плату за месяц с учётом арендных каникул и скидок или узнайте обычную ставку по средней цене из объявления. Сравните расходы с учётом сборов.",
+      },
+      sv: {
+        name: "Beräkna snitthyran efter rabatt",
+        description:
+          "Beräkna snitthyran per månad efter hyresfria månader och engångsrabatt eller räkna ut ordinarie hyra från snittet i annonsen. Jämför kostnader inklusive avgifter.",
+      },
+      th: {
+        name: "เครื่องคำนวณค่าเช่าเฉลี่ยหลังหักส่วนลด",
+        description:
+          "คำนวณค่าเช่าเฉลี่ยต่อเดือนหลังหักเดือนที่อยู่ฟรีและส่วนลดค่าเช่า หรือคำนวณย้อนกลับจากค่าเฉลี่ยในประกาศเพื่อหาค่าเช่าปกติ พร้อมเปรียบเทียบค่าใช้จ่ายรวมค่าธรรมเนียม",
+      },
+      tr: {
+        name: "Efektif Kira Hesaplama",
+        description:
+          "Kira alınmayan ayları ve indirimleri hesaba katarak aylık ortalama kirayı veya ilandaki ortalamadan indirimsiz kirayı hesaplayın. Ek giderler dahil maliyetleri karşılaştırın.",
+      },
+      vi: {
+        name: "Công cụ tính tiền thuê nhà sau ưu đãi",
+        description:
+          "Tính tiền thuê trung bình mỗi tháng sau khi trừ các tháng miễn tiền thuê và khoản giảm thêm. Từ giá trung bình trong tin đăng, bạn cũng có thể tính ngược giá gốc và so sánh chi phí gồm cả phí phụ thu.",
+      },
+      "zh-CN": {
+        name: "优惠后月均租金计算器",
+        description:
+          "扣除免租期和一次性租金抵扣后，算出平均月租。也可根据房源广告中的月均租金反推原价，并比较含附加费用的租房成本。",
+      },
+      "zh-TW": {
+        name: "優惠後平均月租計算機",
+        description:
+          "扣除免租期與一次性租金折抵後，算出平均月租。也可從租屋廣告的平均月租回推原月租，並比較含額外費用的租屋支出。",
+      },
+    },
+    relatedTools: [
+      "rent-affordability-calculator",
+      "prorated-rent-calculator",
+      "rent-split-calculator",
+      "monthly-budget-calculator",
     ],
   },
   "net-promoter-score-calculator": {

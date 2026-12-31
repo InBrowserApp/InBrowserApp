@@ -4978,6 +4978,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nd-filter-calculator",
   },
   {
+    category: "finance",
+    name: "حاسبة صافي الإيجار الشهري بعد الخصومات",
+    slug: "net-effective-rent-calculator",
+  },
+  {
     category: "math",
     name: "حاسبة صافي نقاط الترويج (NPS)",
     slug: "net-promoter-score-calculator",

@@ -4978,6 +4978,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nd-filter-calculator",
   },
   {
+    category: "finance",
+    name: "Калькулятор аренды квартиры с учётом скидок",
+    slug: "net-effective-rent-calculator",
+  },
+  {
     category: "math",
     name: "Калькулятор индекса лояльности (NPS)",
     slug: "net-promoter-score-calculator",

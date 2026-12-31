@@ -4978,6 +4978,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nd-filter-calculator",
   },
   {
+    category: "finance",
+    name: "Gemiddelde huur na korting berekenen",
+    slug: "net-effective-rent-calculator",
+  },
+  {
     category: "math",
     name: "Net Promoter Score (NPS) berekenen",
     slug: "net-promoter-score-calculator",
