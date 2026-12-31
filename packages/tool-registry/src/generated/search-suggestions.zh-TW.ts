@@ -5938,6 +5938,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-bill-tracker",
   },
   {
+    category: "time",
+    name: "可列印的生日行事曆",
+    slug: "printable-birthday-calendar",
+  },
+  {
     category: "document",
     name: "可列印的居家血壓紀錄表",
     slug: "printable-blood-pressure-log",

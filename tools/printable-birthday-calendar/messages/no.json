@@ -1,0 +1,18 @@
+{
+  "title": "Bursdager",
+  "paper": "Papirstørrelse",
+  "letter": "US Letter",
+  "print": "Skriv ut / lagre PDF",
+  "example": "Last inn eksempel",
+  "clear": "Fjern navn",
+  "hint": "Skriv én bursdag per linje med dagen først. Skriv ut et tomt ark eller fyll ut opptil seks linjer per måned. På utskriften står bursdagene i datorekkefølge.",
+  "sample": "8 Ingrid",
+  "second": "23 Sindre",
+  "leap": "29 Oda",
+  "format": "Skriv dagen og navnet med et mellomrom imellom.",
+  "day": "Sjekk at dagen finnes i denne måneden.",
+  "length": "Bruk opptil 16 tegn per navn.",
+  "limit": "Legg inn høyst seks bursdager per måned.",
+  "line": "Linje {n}",
+  "fix": "Sjekk de markerte linjene før du skriver ut."
+}

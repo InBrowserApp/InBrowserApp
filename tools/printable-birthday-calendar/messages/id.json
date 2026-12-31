@@ -1,0 +1,18 @@
+{
+  "title": "Ulang tahun",
+  "paper": "Ukuran kertas",
+  "letter": "US Letter",
+  "print": "Cetak atau simpan PDF",
+  "example": "Muat contoh",
+  "clear": "Hapus nama",
+  "hint": "Tulis satu ulang tahun per baris, diawali tanggal. Cetak lembar kosong atau isi hingga enam baris per bulan. Daftar akan dicetak sesuai urutan tanggal.",
+  "sample": "8 Rani",
+  "second": "23 Budi",
+  "leap": "29 Sari",
+  "format": "Masukkan tanggal dan nama, dipisahkan dengan spasi.",
+  "day": "Periksa apakah tanggal tersebut ada pada bulan ini.",
+  "length": "Gunakan maksimal 16 karakter per nama.",
+  "limit": "Masukkan maksimal enam ulang tahun per bulan.",
+  "line": "Baris {n}",
+  "fix": "Periksa entri yang disorot sebelum mencetak."
+}

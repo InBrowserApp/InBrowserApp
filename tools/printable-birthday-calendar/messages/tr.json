@@ -1,0 +1,18 @@
+{
+  "title": "Doğum günleri",
+  "paper": "Kâğıt boyutu",
+  "letter": "ABD Mektup",
+  "print": "Yazdır / PDF olarak kaydet",
+  "example": "Örneği yükle",
+  "clear": "Adları temizle",
+  "hint": "Her satıra önce günü, sonra adı yazın. Boş bir sayfa yazdırabilir veya her ay için en fazla altı satır doldurabilirsiniz. Doğum günleri tarih sırasıyla yazdırılır.",
+  "sample": "8 Elif",
+  "second": "23 Eren",
+  "leap": "29 İpek",
+  "format": "Gün ile ad arasına bir boşluk koyun.",
+  "day": "Günün bu ay için geçerli olup olmadığını kontrol edin.",
+  "length": "Her ad için en fazla 16 karakter kullanın.",
+  "limit": "Her ay için en fazla altı doğum günü girin.",
+  "line": "Satır {n}",
+  "fix": "Yazdırmadan önce vurgulanan satırları kontrol edin."
+}

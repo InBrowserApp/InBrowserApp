@@ -5938,6 +5938,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-bill-tracker",
   },
   {
+    category: "time",
+    name: "Calendario dei compleanni da stampare",
+    slug: "printable-birthday-calendar",
+  },
+  {
     category: "document",
     name: "Diario della pressione arteriosa da stampare",
     slug: "printable-blood-pressure-log",

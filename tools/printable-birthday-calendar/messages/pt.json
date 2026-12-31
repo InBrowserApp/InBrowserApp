@@ -1,0 +1,18 @@
+{
+  "title": "Aniversários",
+  "paper": "Tamanho do papel",
+  "letter": "Carta (EUA)",
+  "print": "Imprimir / Salvar em PDF",
+  "example": "Carregar exemplo",
+  "clear": "Limpar nomes",
+  "hint": "Digite um aniversário por linha, começando pelo dia. Imprima a folha em branco ou preencha até seis linhas por mês. Na impressão, os aniversários ficam em ordem de data.",
+  "sample": "8 Júlia",
+  "second": "23 Caio",
+  "leap": "29 João",
+  "format": "Digite o dia e o nome separados por um espaço.",
+  "day": "Confira se o dia é válido para este mês.",
+  "length": "Use até 16 caracteres por nome.",
+  "limit": "Inclua no máximo seis aniversários por mês.",
+  "line": "Linha {n}",
+  "fix": "Confira os dados destacados antes de imprimir."
+}

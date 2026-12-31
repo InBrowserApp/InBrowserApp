@@ -1,0 +1,18 @@
+{
+  "title": "Geburtstage",
+  "paper": "Papierformat",
+  "letter": "US Letter",
+  "print": "Drucken / PDF speichern",
+  "example": "Beispiel laden",
+  "clear": "Namen löschen",
+  "hint": "Pro Zeile ein Geburtstag, zuerst der Tag. Drucke die Vorlage leer aus oder nutze bis zu sechs Zeilen pro Monat. Beim Drucken werden die Geburtstage nach Tagen sortiert.",
+  "sample": "8 Lena",
+  "second": "23 Jonas",
+  "leap": "29 Mia",
+  "format": "Gib den Tag und den Namen mit einem Leerzeichen dazwischen ein.",
+  "day": "Prüfe, ob es diesen Tag im gewählten Monat gibt.",
+  "length": "Verwende höchstens 16 Zeichen pro Name.",
+  "limit": "Trage höchstens sechs Geburtstage pro Monat ein.",
+  "line": "Zeile {n}",
+  "fix": "Prüfe vor dem Drucken die markierten Einträge."
+}

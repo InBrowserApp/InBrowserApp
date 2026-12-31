@@ -5938,6 +5938,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-bill-tracker",
   },
   {
+    category: "time",
+    name: "לוח ימי הולדת להדפסה",
+    slug: "printable-birthday-calendar",
+  },
+  {
     category: "document",
     name: "טבלת מעקב לחץ דם להדפסה",
     slug: "printable-blood-pressure-log",

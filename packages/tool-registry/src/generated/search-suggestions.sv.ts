@@ -5938,6 +5938,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-bill-tracker",
   },
   {
+    category: "time",
+    name: "Födelsedagskalender att skriva ut",
+    slug: "printable-birthday-calendar",
+  },
+  {
     category: "document",
     name: "Blodtrycksdagbok att skriva ut",
     slug: "printable-blood-pressure-log",
