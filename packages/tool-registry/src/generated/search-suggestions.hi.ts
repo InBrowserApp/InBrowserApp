@@ -6778,6 +6778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scrypt-key-derivation",
   },
   {
+    category: "math",
+    name: "सिलिकॉन और सीलेंट कैलकुलेटर",
+    slug: "sealant-calculator",
+  },
+  {
     category: "image",
     name: "सीमलेस टेक्सचर मेकर",
     slug: "seamless-texture-maker",

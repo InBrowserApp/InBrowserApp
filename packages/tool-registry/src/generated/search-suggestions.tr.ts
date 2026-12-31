@@ -6778,6 +6778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scrypt-key-derivation",
   },
   {
+    category: "math",
+    name: "Silikon ve Mastik Hesaplayıcı",
+    slug: "sealant-calculator",
+  },
+  {
     category: "image",
     name: "Dikişsiz Doku Oluşturucu",
     slug: "seamless-texture-maker",

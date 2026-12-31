@@ -6778,6 +6778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scrypt-key-derivation",
   },
   {
+    category: "math",
+    name: "Calculadora de silicona y sellador de juntas",
+    slug: "sealant-calculator",
+  },
+  {
     category: "image",
     name: "Creador de texturas sin costuras",
     slug: "seamless-texture-maker",

@@ -124662,6 +124662,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "sealant-calculator",
+    language: "ar",
+  },
+  {
+    slug: "sealant-calculator",
+    language: "de",
+  },
+  {
+    slug: "sealant-calculator",
+    language: "en",
+  },
+  {
+    slug: "sealant-calculator",
+    language: "es",
+  },
+  {
+    slug: "sealant-calculator",
+    language: "fr",
+  },
+  {
+    slug: "sealant-calculator",
+    language: "he",
+  },
+  {
+    slug: "sealant-calculator",
+    language: "hi",
+  },
+  {
+    slug: "sealant-calculator",
+    language: "id",
+  },
+  {
+    slug: "sealant-calculator",
+    language: "it",
+  },
+  {
+    slug: "sealant-calculator",
+    language: "ja",
+  },
+  {
+    slug: "sealant-calculator",
+    language: "ko",
+  },
+  {
+    slug: "sealant-calculator",
+    language: "ms",
+  },
+  {
+    slug: "sealant-calculator",
+    language: "nl",
+  },
+  {
+    slug: "sealant-calculator",
+    language: "no",
+  },
+  {
+    slug: "sealant-calculator",
+    language: "pl",
+  },
+  {
+    slug: "sealant-calculator",
+    language: "pt",
+  },
+  {
+    slug: "sealant-calculator",
+    language: "ru",
+  },
+  {
+    slug: "sealant-calculator",
+    language: "sv",
+  },
+  {
+    slug: "sealant-calculator",
+    language: "th",
+  },
+  {
+    slug: "sealant-calculator",
+    language: "tr",
+  },
+  {
+    slug: "sealant-calculator",
+    language: "vi",
+  },
+  {
+    slug: "sealant-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "sealant-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "seamless-texture-maker",
     language: "ar",
   },

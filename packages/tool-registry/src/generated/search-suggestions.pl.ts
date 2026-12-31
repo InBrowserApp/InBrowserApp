@@ -6778,6 +6778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scrypt-key-derivation",
   },
   {
+    category: "math",
+    name: "Kalkulator zużycia silikonu i uszczelniacza",
+    slug: "sealant-calculator",
+  },
+  {
     category: "image",
     name: "Generator tekstur bez szwów",
     slug: "seamless-texture-maker",

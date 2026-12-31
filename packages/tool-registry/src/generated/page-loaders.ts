@@ -1777,6 +1777,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "screenshot-redactor": () => import("@tool/screenshot-redactor/page"),
   "screenshot-stitcher": () => import("@tool/screenshot-stitcher/page"),
   "scrypt-key-derivation": () => import("@tool/scrypt-key-derivation/page"),
+  "sealant-calculator": () => import("@tool/sealant-calculator/page"),
   "seamless-texture-maker": () => import("@tool/seamless-texture-maker/page"),
   "secret-santa-generator": () => import("@tool/secret-santa-generator/page"),
   "seed-starting-calculator": () =>

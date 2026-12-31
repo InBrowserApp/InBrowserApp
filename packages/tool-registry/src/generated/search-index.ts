@@ -176960,6 +176960,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "sealant-calculator",
+    category: "math",
+    secondaryCategories: ["3d-cad"],
+    icon: "cylinder",
+    tags: [
+      "caulk calculator",
+      "sealant calculator",
+      "silicone sealant",
+      "cartridge coverage",
+      "joint sealant",
+      "caulking tubes",
+      "bead diameter",
+      "caulk coverage",
+      "sealant consumption",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة كمية السيليكون ومانع التسرب",
+        description:
+          "قدّر عدد عبوات السيليكون أو معجون سدّ الفواصل اللازمة. احسب طول التغطية لكل عبوة وأضف هامشًا للهدر للفواصل المستطيلة والزوايا المثلثة والشرائط الدائرية المقطع.",
+      },
+      de: {
+        name: "Silikon- und Dichtstoffbedarf berechnen",
+        description:
+          "Berechne, wie viele Kartuschen Silikon oder Acryl du brauchst. Prüfe die Reichweite pro Kartusche für Rechteckfugen, Dreiecksfugen und Rundraupen und plane eine Reserve ein.",
+      },
+      en: {
+        name: "Caulk and Sealant Calculator",
+        description:
+          "Estimate how many tubes of caulk or silicone sealant to buy. Check coverage per cartridge and add waste for rectangular joints, corner fillets or round beads.",
+      },
+      es: {
+        name: "Calculadora de silicona y sellador de juntas",
+        description:
+          "Calcula cuántos cartuchos de silicona o sellador necesitas. Consulta el rendimiento por cartucho y añade un margen de merma para juntas rectangulares, esquinas y cordones redondos.",
+      },
+      fr: {
+        name: "Calculateur de mastic et de silicone",
+        description:
+          "Estimez le nombre de cartouches de mastic ou de silicone à acheter. Vérifiez le rendement par cartouche et prévoyez les pertes pour les joints rectangulaires, d’angle ou les cordons ronds.",
+      },
+      he: {
+        name: "מחשבון כמות סיליקון וחומרי איטום",
+        description:
+          "חשבו כמה תרמילי סיליקון או חומר איטום לקנות. בדקו כמה מטרים מכסה כל תרמיל והוסיפו פחת לתפר מלבני, למילוי משולש בפינה או לפס עגול.",
+      },
+      hi: {
+        name: "सिलिकॉन और सीलेंट कैलकुलेटर",
+        description:
+          "अनुमान लगाएँ कि जोड़ सील करने के लिए कितने कार्ट्रिज खरीदने होंगे। आयताकार जोड़, कोने की तिकोनी भराई या गोल बीड के लिए प्रति कार्ट्रिज कवरेज देखें और बर्बादी का हिस्सा जोड़ें।",
+      },
+      id: {
+        name: "Kalkulator Kebutuhan Sealant Silikon",
+        description:
+          "Perkirakan jumlah tabung sealant yang perlu dibeli. Hitung panjang yang bisa ditutup tiap tabung dan tambahkan cadangan untuk celah persegi panjang, isian sudut segitiga, atau jalur bulat.",
+      },
+      it: {
+        name: "Calcolo del consumo di silicone e sigillante",
+        description:
+          "Stima quante cartucce di silicone o sigillante acquistare. Verifica la resa per cartuccia e aggiungi un margine per lo scarto per giunti rettangolari e cordoni triangolari o tondi.",
+      },
+      ja: {
+        name: "コーキング材・シーリング材の必要量計算機",
+        description:
+          "シリコーンなどのシーリング材が何本必要かを見積もります。長方形の目地、三角打ち、丸ビードに対応し、1本あたりの施工長さやロスを含む必要量を計算できます。",
+      },
+      ko: {
+        name: "실리콘 실란트 소요량 계산기",
+        description:
+          "코킹 작업에 필요한 실란트가 몇 통인지 계산하세요. 직사각형 이음부, 삼각형 모서리 코킹, 원형 비드의 카트리지당 시공 길이를 확인하고 손실분도 반영할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Keperluan Bahan Pengedap dan Silikon",
+        description:
+          "Anggarkan bilangan kartrij pengedap yang perlu dibeli. Semak liputan setiap kartrij dan tambah lebihan untuk sambungan segi empat tepat, isian sudut segi tiga atau jalur bulat.",
+      },
+      nl: {
+        name: "Kitverbruik berekenen",
+        description:
+          "Bereken hoeveel kokers siliconenkit of andere kit je nodig hebt. Bekijk hoeveel meter je per koker kunt kitten en reken extra voor verlies bij rechthoekige voegen, hoekvoegen en ronde kitrillen.",
+      },
+      no: {
+        name: "Beregn forbruk av silikon og fugemasse",
+        description:
+          "Beregn hvor mange patroner silikon eller annen fugemasse du trenger. Se hvor langt hver patron rekker til rektangulære fuger, hjørnefuger og runde strenger, og legg til svinn.",
+      },
+      pl: {
+        name: "Kalkulator zużycia silikonu i uszczelniacza",
+        description:
+          "Oblicz, ile kartuszy silikonu lub innego uszczelniacza kupić. Sprawdź wydajność kartusza dla spoin prostokątnych i narożnych oraz okrągłych wałków. Dodaj zapas na straty.",
+      },
+      pt: {
+        name: "Calculadora de consumo de silicone e selante",
+        description:
+          "Estime quantos cartuchos de silicone ou selante comprar. Confira o rendimento por cartucho e inclua uma margem para perdas em juntas retangulares e cordões triangulares ou redondos.",
+      },
+      ru: {
+        name: "Калькулятор расхода герметика",
+        description:
+          "Рассчитайте, сколько картриджей силиконового или другого герметика купить. Узнайте длину шва на картридж для прямоугольного, треугольного или круглого сечения и добавьте запас.",
+      },
+      sv: {
+        name: "Beräkna åtgång av silikon och fogmassa",
+        description:
+          "Beräkna hur många patroner silikon eller annan fogmassa du behöver. Se hur långt en patron räcker till rektangulära fogar, hörnfogar och runda strängar och lägg till spill.",
+      },
+      th: {
+        name: "เครื่องคำนวณปริมาณซิลิโคนและวัสดุอุดรอยต่อ",
+        description:
+          "คำนวณจำนวนหลอดซิลิโคนหรือวัสดุอุดรอยต่อที่ต้องซื้อ ดูระยะที่ใช้ได้ต่อหลอดและเผื่อการสูญเสียสำหรับร่องสี่เหลี่ยม แนวมุมสามเหลี่ยม หรือแนวกาวกลม",
+      },
+      tr: {
+        name: "Silikon ve Mastik Hesaplayıcı",
+        description:
+          "Kaç kartuş silikon veya mastik almanız gerektiğini hesaplayın. Dikdörtgen, üçgen ve dairesel kesitler için bir kartuşun kaç metreye yeteceğini görün ve fire payı ekleyin.",
+      },
+      vi: {
+        name: "Công cụ tính lượng keo trám khe",
+        description:
+          "Ước tính số tuýp keo trám khe hoặc keo silicone cần mua. Xem chiều dài thi công mỗi tuýp và tính hao hụt cho khe chữ nhật, đường keo góc tam giác hoặc đường keo tròn.",
+      },
+      "zh-CN": {
+        name: "密封胶用量计算器",
+        description:
+          "估算需要购买多少支填缝胶或硅酮密封胶。根据矩形接缝、三角形角缝或圆形胶条计算每支可打胶的长度，并预留损耗。",
+      },
+      "zh-TW": {
+        name: "矽利康與填縫膠用量計算機",
+        description:
+          "估算需要購買幾支矽利康或填縫膠。依矩形接縫、三角形角縫或圓形膠條計算每支可施作的長度，並預留耗損。",
+      },
+    },
+  },
+  {
     slug: "seamless-texture-maker",
     category: "image",
     secondaryCategories: ["3d-cad"],

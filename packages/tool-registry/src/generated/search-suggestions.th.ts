@@ -6778,6 +6778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scrypt-key-derivation",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณปริมาณซิลิโคนและวัสดุอุดรอยต่อ",
+    slug: "sealant-calculator",
+  },
+  {
     category: "image",
     name: "เครื่องมือสร้างพื้นผิวไร้รอยต่อ",
     slug: "seamless-texture-maker",

@@ -6778,6 +6778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scrypt-key-derivation",
   },
   {
+    category: "math",
+    name: "密封胶用量计算器",
+    slug: "sealant-calculator",
+  },
+  {
     category: "image",
     name: "无缝纹理制作工具",
     slug: "seamless-texture-maker",

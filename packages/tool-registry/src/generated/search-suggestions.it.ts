@@ -6778,6 +6778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scrypt-key-derivation",
   },
   {
+    category: "math",
+    name: "Calcolo del consumo di silicone e sigillante",
+    slug: "sealant-calculator",
+  },
+  {
     category: "image",
     name: "Crea texture senza giunzioni",
     slug: "seamless-texture-maker",

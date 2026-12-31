@@ -6778,6 +6778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scrypt-key-derivation",
   },
   {
+    category: "math",
+    name: "실리콘 실란트 소요량 계산기",
+    slug: "sealant-calculator",
+  },
+  {
     category: "image",
     name: "이음새 없는 텍스처 만들기",
     slug: "seamless-texture-maker",

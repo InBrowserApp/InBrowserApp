@@ -6778,6 +6778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scrypt-key-derivation",
   },
   {
+    category: "math",
+    name: "Caulk and Sealant Calculator",
+    slug: "sealant-calculator",
+  },
+  {
     category: "image",
     name: "Seamless Texture Maker",
     slug: "seamless-texture-maker",

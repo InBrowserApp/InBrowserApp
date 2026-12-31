@@ -6778,6 +6778,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "scrypt-key-derivation",
   },
   {
+    category: "math",
+    name: "コーキング材・シーリング材の必要量計算機",
+    slug: "sealant-calculator",
+  },
+  {
     category: "image",
     name: "シームレステクスチャ作成",
     slug: "seamless-texture-maker",
