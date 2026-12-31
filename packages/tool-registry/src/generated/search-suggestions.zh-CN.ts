@@ -6004,6 +6004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "可打印的家谱图模板",
+    slug: "printable-family-tree",
+  },
+  {
+    category: "document",
     name: "可打印闪卡制作工具",
     slug: "printable-flashcard-maker",
   },

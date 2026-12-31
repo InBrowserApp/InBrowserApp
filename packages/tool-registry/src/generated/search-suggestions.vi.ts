@@ -6004,6 +6004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Mẫu sơ đồ gia phả để in",
+    slug: "printable-family-tree",
+  },
+  {
+    category: "document",
     name: "Công cụ tạo thẻ ghi nhớ để in",
     slug: "printable-flashcard-maker",
   },

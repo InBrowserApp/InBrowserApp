@@ -1,0 +1,22 @@
+{
+  "title": "Stammbaum",
+  "generations": "Generationen",
+  "three": "3 Generationen · 7 Personen",
+  "four": "4 Generationen · 15 Personen",
+  "paper": "Papierformat",
+  "letter": "US Letter",
+  "print": "Drucken / PDF speichern",
+  "example": "Beispiel laden",
+  "clear": "Alles löschen",
+  "undo": "Löschen rückgängig machen",
+  "hint": "Wähle ein Feld zum Bearbeiten oder drucke die leere Vorlage. Die Namen bleiben auf dieser Seite und verschwinden beim Neuladen.",
+  "person": "Person",
+  "root": "Ausgangsperson",
+  "parent": "Elternteil von Person {n}",
+  "name": "Name",
+  "detail": "Daten oder Notiz",
+  "limits": "Für den Namen sind bis zu 24 Zeichen möglich, für Daten oder eine Notiz bis zu 12.",
+  "sampleA": "Mia Lind",
+  "sampleB": "Jonas Lind",
+  "sampleC": "Ina Berg"
+}

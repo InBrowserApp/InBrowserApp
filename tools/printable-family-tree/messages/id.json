@@ -1,0 +1,22 @@
+{
+  "title": "Pohon keluarga",
+  "generations": "Jumlah generasi",
+  "three": "3 generasi · 7 orang",
+  "four": "4 generasi · 15 orang",
+  "paper": "Ukuran kertas",
+  "letter": "US Letter",
+  "print": "Cetak / Simpan PDF",
+  "example": "Muat contoh",
+  "clear": "Hapus semua",
+  "undo": "Urungkan penghapusan",
+  "hint": "Pilih kotak untuk mengeditnya atau cetak bagan kosong. Nama hanya tersimpan di halaman ini dan akan hilang saat halaman dimuat ulang.",
+  "person": "Anggota keluarga",
+  "root": "Orang pertama",
+  "parent": "Orang tua dari nomor {n}",
+  "name": "Nama",
+  "detail": "Tanggal atau catatan",
+  "limits": "Gunakan maksimal 24 karakter untuk nama dan 12 karakter untuk tanggal atau catatan.",
+  "sampleA": "Ayu Lestari",
+  "sampleB": "Budi Utomo",
+  "sampleC": "Rina Dewi"
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Slektstre",
+  "generations": "Generasjoner",
+  "three": "3 generasjoner · 7 personer",
+  "four": "4 generasjoner · 15 personer",
+  "paper": "Papirstørrelse",
+  "letter": "US Letter",
+  "print": "Skriv ut / lagre PDF",
+  "example": "Last inn eksempel",
+  "clear": "Tøm alt",
+  "undo": "Angre tømming",
+  "hint": "Velg et felt for å redigere det, eller skriv ut den tomme malen. Navnene blir på denne siden og forsvinner når du laster den på nytt.",
+  "person": "Person",
+  "root": "Utgangspunkt",
+  "parent": "Forelder til person {n}",
+  "name": "Navn",
+  "detail": "Datoer eller notat",
+  "limits": "Bruk opptil 24 tegn til navnet og 12 til datoer eller et notat.",
+  "sampleA": "Live Moen",
+  "sampleB": "Eirik Moen",
+  "sampleC": "Anne Vik"
+}

@@ -6004,6 +6004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Шаблон генеалогического древа для печати",
+    slug: "printable-family-tree",
+  },
+  {
+    category: "document",
     name: "Создание карточек для печати",
     slug: "printable-flashcard-maker",
   },

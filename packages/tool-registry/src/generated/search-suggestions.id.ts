@@ -6004,6 +6004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Templat Pohon Keluarga Siap Cetak",
+    slug: "printable-family-tree",
+  },
+  {
+    category: "document",
     name: "Pembuat Kartu Belajar Siap Cetak",
     slug: "printable-flashcard-maker",
   },

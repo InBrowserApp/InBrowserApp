@@ -6004,6 +6004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Modelo de árvore genealógica para imprimir",
+    slug: "printable-family-tree",
+  },
+  {
+    category: "document",
     name: "Criador de flashcards para imprimir",
     slug: "printable-flashcard-maker",
   },

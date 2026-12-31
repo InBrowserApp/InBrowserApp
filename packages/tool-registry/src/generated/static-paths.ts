@@ -110402,6 +110402,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "printable-family-tree",
+    language: "ar",
+  },
+  {
+    slug: "printable-family-tree",
+    language: "de",
+  },
+  {
+    slug: "printable-family-tree",
+    language: "en",
+  },
+  {
+    slug: "printable-family-tree",
+    language: "es",
+  },
+  {
+    slug: "printable-family-tree",
+    language: "fr",
+  },
+  {
+    slug: "printable-family-tree",
+    language: "he",
+  },
+  {
+    slug: "printable-family-tree",
+    language: "hi",
+  },
+  {
+    slug: "printable-family-tree",
+    language: "id",
+  },
+  {
+    slug: "printable-family-tree",
+    language: "it",
+  },
+  {
+    slug: "printable-family-tree",
+    language: "ja",
+  },
+  {
+    slug: "printable-family-tree",
+    language: "ko",
+  },
+  {
+    slug: "printable-family-tree",
+    language: "ms",
+  },
+  {
+    slug: "printable-family-tree",
+    language: "nl",
+  },
+  {
+    slug: "printable-family-tree",
+    language: "no",
+  },
+  {
+    slug: "printable-family-tree",
+    language: "pl",
+  },
+  {
+    slug: "printable-family-tree",
+    language: "pt",
+  },
+  {
+    slug: "printable-family-tree",
+    language: "ru",
+  },
+  {
+    slug: "printable-family-tree",
+    language: "sv",
+  },
+  {
+    slug: "printable-family-tree",
+    language: "th",
+  },
+  {
+    slug: "printable-family-tree",
+    language: "tr",
+  },
+  {
+    slug: "printable-family-tree",
+    language: "vi",
+  },
+  {
+    slug: "printable-family-tree",
+    language: "zh-CN",
+  },
+  {
+    slug: "printable-family-tree",
+    language: "zh-TW",
+  },
+  {
     slug: "printable-flashcard-maker",
     language: "ar",
   },

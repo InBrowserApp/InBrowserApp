@@ -1,0 +1,22 @@
+{
+  "title": "Släktträd",
+  "generations": "Generationer",
+  "three": "3 generationer · 7 personer",
+  "four": "4 generationer · 15 personer",
+  "paper": "Pappersstorlek",
+  "letter": "US Letter",
+  "print": "Skriv ut / spara PDF",
+  "example": "Ladda exempel",
+  "clear": "Rensa allt",
+  "undo": "Ångra rensning",
+  "hint": "Välj en ruta för att redigera den eller skriv ut den tomma mallen. Namnen stannar på den här sidan och försvinner när du laddar om den.",
+  "person": "Person",
+  "root": "Utgångsperson",
+  "parent": "Förälder till person {n}",
+  "name": "Namn",
+  "detail": "Datum eller anteckning",
+  "limits": "Använd högst 24 tecken för namnet och 12 för datum eller en anteckning.",
+  "sampleA": "Elsa Holm",
+  "sampleB": "Erik Holm",
+  "sampleC": "Sara Lund"
+}

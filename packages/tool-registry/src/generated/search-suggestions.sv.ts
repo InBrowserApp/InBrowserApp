@@ -6004,6 +6004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Mall för släktträd att skriva ut",
+    slug: "printable-family-tree",
+  },
+  {
+    category: "document",
     name: "Skapa utskrivbara flashkort",
     slug: "printable-flashcard-maker",
   },

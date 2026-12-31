@@ -6004,6 +6004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "인쇄용 가계도 양식",
+    slug: "printable-family-tree",
+  },
+  {
+    category: "document",
     name: "인쇄용 플래시카드 만들기",
     slug: "printable-flashcard-maker",
   },

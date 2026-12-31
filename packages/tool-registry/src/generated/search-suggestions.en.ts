@@ -6004,6 +6004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Printable Family Tree Template",
+    slug: "printable-family-tree",
+  },
+  {
+    category: "document",
     name: "Printable Flashcard Maker",
     slug: "printable-flashcard-maker",
   },

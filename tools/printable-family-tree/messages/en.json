@@ -1,0 +1,22 @@
+{
+  "title": "Family tree",
+  "generations": "Generations",
+  "three": "3 generations · 7 people",
+  "four": "4 generations · 15 people",
+  "paper": "Paper size",
+  "letter": "US Letter",
+  "print": "Print / Save PDF",
+  "example": "Load example",
+  "clear": "Clear all",
+  "undo": "Undo clear",
+  "hint": "Select a box to edit it or print the blank chart. Names stay on this page and disappear when you reload.",
+  "person": "Person",
+  "root": "Starting person",
+  "parent": "Parent of {n}",
+  "name": "Name",
+  "detail": "Dates or note",
+  "limits": "Use up to 24 characters for the name and 12 for dates or a note.",
+  "sampleA": "Alex Reed",
+  "sampleB": "Sam Reed",
+  "sampleC": "Jo Park"
+}

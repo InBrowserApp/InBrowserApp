@@ -6004,6 +6004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Templat Salasilah Keluarga untuk Dicetak",
+    slug: "printable-family-tree",
+  },
+  {
+    category: "document",
     name: "Penjana Kad Imbas Boleh Cetak",
     slug: "printable-flashcard-maker",
   },

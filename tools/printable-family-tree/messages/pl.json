@@ -1,0 +1,22 @@
+{
+  "title": "Drzewo genealogiczne",
+  "generations": "Pokolenia",
+  "three": "3 pokolenia · 7 osób",
+  "four": "4 pokolenia · 15 osób",
+  "paper": "Format papieru",
+  "letter": "US Letter",
+  "print": "Drukuj / zapisz PDF",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść wszystko",
+  "undo": "Cofnij czyszczenie",
+  "hint": "Wybierz pole do edycji lub wydrukuj pusty szablon. Wpisane dane pozostają na tej stronie i znikają po jej odświeżeniu.",
+  "person": "Osoba",
+  "root": "Osoba początkowa",
+  "parent": "Rodzic osoby nr {n}",
+  "name": "Imię i nazwisko",
+  "detail": "Daty lub notatka",
+  "limits": "Na imię i nazwisko masz do 24 znaków, a na daty lub notatkę do 12.",
+  "sampleA": "Iga Lis",
+  "sampleB": "Adam Lis",
+  "sampleC": "Ewa Król"
+}

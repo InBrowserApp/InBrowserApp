@@ -156660,6 +156660,141 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "printable-family-tree",
+    category: "document",
+    secondaryCategories: ["pdf"],
+    icon: "network",
+    tags: [
+      "printable family tree",
+      "family tree template",
+      "family tree maker",
+      "ancestor chart",
+      "genealogy",
+      "pedigree chart",
+      "blank family tree",
+      "3 generation",
+      "4 generation",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "نموذج شجرة عائلة جاهز للطباعة",
+        description:
+          "أنشئ شجرة عائلة من ثلاثة أو أربعة أجيال بالأسماء والتواريخ. اطبع نموذجًا فارغًا أو احفظ الشجرة بعد تعبئتها في ملف PDF من صفحة واحدة بمقاس A4 أو US Letter.",
+      },
+      de: {
+        name: "Stammbaum-Vorlage zum Ausdrucken",
+        description:
+          "Erstelle einen Stammbaum für drei oder vier Generationen mit Namen und Daten. Drucke die leere Ahnentafel oder speichere sie ausgefüllt als einseitige PDF in A4 oder US Letter.",
+      },
+      en: {
+        name: "Printable Family Tree Template",
+        description:
+          "Make a three- or four-generation family tree with names and dates. Print a blank ancestor chart or save a filled one as a one-page A4 or US Letter PDF.",
+      },
+      es: {
+        name: "Plantilla de árbol genealógico para imprimir",
+        description:
+          "Crea un árbol genealógico de tres o cuatro generaciones con nombres y fechas. Imprime la plantilla en blanco o guarda el árbol completo en un PDF de una página en A4 o carta.",
+      },
+      fr: {
+        name: "Modèle d’arbre généalogique à imprimer",
+        description:
+          "Créez un arbre généalogique sur trois ou quatre générations avec noms et dates. Imprimez le modèle vierge ou enregistrez l’arbre rempli en PDF sur une page A4 ou Lettre US.",
+      },
+      he: {
+        name: "תבנית עץ משפחה להדפסה",
+        description:
+          "צרו עץ משפחה של שלושה או ארבעה דורות עם שמות ותאריכים. הדפיסו אילן יוחסין ריק או שמרו את העץ המלא כקובץ PDF בעמוד אחד בגודל A4 או US Letter.",
+      },
+      hi: {
+        name: "प्रिंट करने योग्य वंशावली चार्ट",
+        description:
+          "नाम और तारीखें जोड़कर तीन या चार पीढ़ियों का फैमिली ट्री बनाएँ। खाली चार्ट प्रिंट करें या भरा हुआ चार्ट A4 या US Letter आकार की एक पेज की PDF में सेव करें।",
+      },
+      id: {
+        name: "Templat Pohon Keluarga Siap Cetak",
+        description:
+          "Buat silsilah keluarga tiga atau empat generasi lengkap dengan nama dan tanggal. Cetak bagan kosong atau simpan bagan yang sudah diisi sebagai PDF satu halaman berukuran A4 atau US Letter.",
+      },
+      it: {
+        name: "Modello di albero genealogico da stampare",
+        description:
+          "Crea un albero genealogico di tre o quattro generazioni con nomi e date. Stampa il modello vuoto o salva quello compilato in un PDF di una pagina in formato A4 o Lettera USA.",
+      },
+      ja: {
+        name: "印刷用の家系図テンプレート",
+        description:
+          "名前や日付を入力して3世代または4世代の家系図を作成。空欄のまま印刷したり、記入した家系図をA4または米国レターサイズの1ページのPDFに保存したりできます。",
+      },
+      ko: {
+        name: "인쇄용 가계도 양식",
+        description:
+          "이름과 날짜를 입력해 3대 또는 4대 가계도를 만드세요. 빈 양식을 인쇄하거나 작성한 가계도를 A4 또는 미국 레터 크기의 한 페이지짜리 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Templat Salasilah Keluarga untuk Dicetak",
+        description:
+          "Bina salasilah keluarga tiga atau empat generasi dengan nama dan tarikh. Cetak carta kosong atau simpan carta yang lengkap sebagai PDF satu halaman bersaiz A4 atau US Letter.",
+      },
+      nl: {
+        name: "Stamboom maken en afdrukken",
+        description:
+          "Maak een stamboom met namen en datums voor drie of vier generaties. Druk de lege kwartierstaat af of bewaar de ingevulde versie als pdf op één pagina in A4 of US Letter.",
+      },
+      no: {
+        name: "Mal for slektstre til utskrift",
+        description:
+          "Lag et slektstre med navn og datoer for tre eller fire generasjoner. Skriv ut en tom anetavle eller lagre den utfylte som PDF på én side i A4 eller US Letter.",
+      },
+      pl: {
+        name: "Drzewo genealogiczne – szablon do druku",
+        description:
+          "Stwórz drzewo genealogiczne na trzy lub cztery pokolenia z imionami i datami. Wydrukuj pusty szablon lub zapisz wypełniony jako jednostronicowy PDF w formacie A4 lub US Letter.",
+      },
+      pt: {
+        name: "Modelo de árvore genealógica para imprimir",
+        description:
+          "Crie uma árvore genealógica de três ou quatro gerações com nomes e datas. Imprima o modelo em branco ou salve a árvore preenchida em PDF de uma página no formato A4 ou Carta.",
+      },
+      ru: {
+        name: "Шаблон генеалогического древа для печати",
+        description:
+          "Составьте семейное древо на три или четыре поколения с именами и датами. Распечатайте пустую схему или сохраните заполненную в PDF на одной странице A4 или US Letter.",
+      },
+      sv: {
+        name: "Mall för släktträd att skriva ut",
+        description:
+          "Skapa ett släktträd för tre eller fyra generationer med namn och datum. Skriv ut en tom antavla eller spara den ifyllda som PDF på en sida i A4 eller US Letter.",
+      },
+      th: {
+        name: "แม่แบบแผนผังครอบครัวสำหรับพิมพ์",
+        description:
+          "สร้างแผนผังครอบครัว 3 หรือ 4 รุ่นพร้อมชื่อและวันที่ พิมพ์ผังบรรพบุรุษเปล่า หรือบันทึกผังที่กรอกแล้วเป็น PDF หน้าเดียวขนาด A4 หรือ US Letter",
+      },
+      tr: {
+        name: "Yazdırılabilir Soy Ağacı Şablonu",
+        description:
+          "Adlar ve tarihlerle üç veya dört kuşaklık bir soy ağacı oluşturun. Boş şablonu yazdırın ya da doldurduğunuz soy ağacını A4 veya ABD Mektup boyutunda tek sayfalık PDF olarak kaydedin.",
+      },
+      vi: {
+        name: "Mẫu sơ đồ gia phả để in",
+        description:
+          "Tạo cây gia phả 3 hoặc 4 thế hệ có tên và ngày tháng. In mẫu trống hoặc lưu sơ đồ đã điền thành tệp PDF một trang khổ A4 hoặc US Letter.",
+      },
+      "zh-CN": {
+        name: "可打印的家谱图模板",
+        description:
+          "填写姓名和日期，制作三代或四代家谱图。可打印空白家谱，也可将填好的祖先图保存为单页 A4 或 US Letter 尺寸的 PDF。",
+      },
+      "zh-TW": {
+        name: "可列印的家族樹範本",
+        description:
+          "填入姓名和日期，製作三代或四代家族樹。可列印空白家譜圖，也可將填好的家族樹存成單頁 A4 或 US Letter 尺寸的 PDF。",
+      },
+    },
+  },
+  {
     slug: "printable-flashcard-maker",
     category: "document",
     secondaryCategories: ["pdf"],

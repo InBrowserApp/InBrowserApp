@@ -6004,6 +6004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "แม่แบบแผนผังครอบครัวสำหรับพิมพ์",
+    slug: "printable-family-tree",
+  },
+  {
+    category: "document",
     name: "เครื่องมือสร้างแฟลชการ์ดสำหรับพิมพ์",
     slug: "printable-flashcard-maker",
   },

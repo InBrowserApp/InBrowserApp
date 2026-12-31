@@ -1207,6 +1207,7 @@
     "@tool/printable-chore-chart": "workspace:*",
     "@tool/printable-circle-templates": "workspace:*",
     "@tool/printable-expense-tracker": "workspace:*",
+    "@tool/printable-family-tree": "workspace:*",
     "@tool/printable-flashcard-maker": "workspace:*",
     "@tool/printable-fraction-strips": "workspace:*",
     "@tool/printable-hundreds-chart": "workspace:*",

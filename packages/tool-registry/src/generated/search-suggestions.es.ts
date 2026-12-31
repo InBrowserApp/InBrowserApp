@@ -6004,6 +6004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Plantilla de árbol genealógico para imprimir",
+    slug: "printable-family-tree",
+  },
+  {
+    category: "document",
     name: "Creador de fichas de estudio para imprimir",
     slug: "printable-flashcard-maker",
   },

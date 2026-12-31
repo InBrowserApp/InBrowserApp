@@ -1,0 +1,175 @@
+.ancestry-tree {
+  display: flex;
+  min-width: 0;
+  --branch: var(--muted-foreground);
+}
+.ancestry-column {
+  display: grid;
+  grid-auto-rows: 1fr;
+  min-width: 0;
+  flex: 1;
+}
+.ancestry-slot {
+  position: relative;
+  display: grid;
+  align-items: center;
+  padding: 4px 6%;
+  min-height: 64px;
+}
+.ancestry-column:not(:first-child) .ancestry-slot::before,
+.ancestry-column:not(:last-child) .ancestry-slot::after {
+  content: "";
+  position: absolute;
+  width: 6%;
+  border-color: var(--branch);
+  pointer-events: none;
+}
+.ancestry-column:not(:last-child) .ancestry-slot::after {
+  inset-inline-end: 0;
+  top: 50%;
+  border-top-width: 1px;
+}
+.ancestry-column:not(:first-child) .ancestry-slot::before {
+  inset-inline-start: 0;
+  height: calc(50% + 1px);
+  border-inline-start-width: 1px;
+}
+.ancestry-slot:nth-child(odd)::before {
+  top: 50%;
+  border-top-width: 1px;
+}
+.ancestry-slot:nth-child(even)::before {
+  bottom: calc(50% - 1px);
+  border-bottom-width: 1px;
+}
+.ancestry-box {
+  position: relative;
+  display: grid;
+  align-content: center;
+  gap: 2px;
+  min-width: 0;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 4px 6px;
+  height: 56px;
+  text-align: center;
+  background: var(--card);
+  font-size: 14px;
+  line-height: 1.2;
+  cursor: pointer;
+}
+.ancestry-box span {
+  color: var(--muted-foreground);
+  font-size: 12px;
+}
+.ancestry-box bdi {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font-weight: 600;
+}
+.ancestry-box bdi:last-child {
+  font-size: 12px;
+  font-weight: 400;
+}
+.ancestry-box bdi:empty {
+  display: none;
+}
+.ancestry-box:hover,
+.ancestry-box[aria-pressed="true"] {
+  background: var(--muted);
+  border-color: var(--foreground);
+}
+.ancestry-box[aria-pressed="true"] {
+  box-shadow: inset 0 0 0 1px var(--foreground);
+}
+.ancestry-box[data-invalid="true"] {
+  border-color: var(--destructive);
+}
+.ancestry-box:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 1px;
+}
+.ancestry-print {
+  display: none;
+}
+@media print {
+  @page ancestry-a4 {
+    size: A4 landscape;
+    margin: 12mm;
+  }
+  @page ancestry-letter {
+    size: letter landscape;
+    margin: 12mm;
+  }
+  body:has(> .ancestry-print) {
+    display: block !important;
+    margin: 0 !important;
+    background: white !important;
+  }
+  body:has(> .ancestry-print) > :not(.ancestry-print) {
+    display: none !important;
+  }
+  .ancestry-print {
+    display: block;
+    page: ancestry-a4;
+    color: #111;
+    background: white;
+  }
+  .ancestry-print[data-paper="Letter"] {
+    page: ancestry-letter;
+  }
+  .ancestry-print h1 {
+    font-size: 17pt;
+    line-height: 10mm;
+    text-align: center;
+    font-weight: 600;
+  }
+  .ancestry-tree {
+    height: 172mm;
+    --branch: #555;
+  }
+  .ancestry-slot {
+    min-height: 0;
+    padding-block: 0;
+  }
+  .ancestry-box {
+    height: 19mm;
+    border-radius: 2mm;
+    background: white;
+    border-color: #555;
+    padding: 1mm 1.5mm;
+    font-size: 9pt;
+    line-height: 1.22;
+    gap: 0.6mm;
+  }
+  .ancestry-box:has(bdi:not(:empty)) {
+    padding-inline: 5mm;
+    font-size: 8.5pt;
+  }
+  .ancestry-column:nth-child(3):last-child .ancestry-box {
+    height: 30mm;
+  }
+  .ancestry-box span {
+    position: absolute;
+    inset-inline-start: 1mm;
+    top: 0.6mm;
+    color: #555;
+    font-size: 7pt;
+  }
+  .ancestry-box bdi,
+  .ancestry-box bdi:empty {
+    display: block;
+    overflow: visible;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  .ancestry-box bdi:empty {
+    border-bottom: 0.2mm solid #bbb;
+    height: 6mm;
+    margin-inline: 3mm;
+  }
+  .ancestry-box bdi:last-child {
+    font-size: 8pt;
+  }
+}
