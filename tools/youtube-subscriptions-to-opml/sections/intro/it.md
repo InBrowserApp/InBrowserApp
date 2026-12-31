@@ -1,6 +1,6 @@
 ## Come esportare le iscrizioni YouTube in un lettore RSS
 
-In Google Takeout seleziona YouTube e YouTube Music. Nell’elenco dei dati inclusi scegli le iscrizioni. Crea l’esportazione, scarica l’archivio e decomprimilo. Apri qui il file `subscriptions.csv` della cartella principale. I nomi dei file e delle cartelle possono variare in base alla lingua del tuo account.
+In Google Takeout seleziona YouTube e YouTube Music. Nell’elenco dei dati inclusi scegli le iscrizioni. Crea l’esportazione, scarica l’archivio e decomprimilo. Apri qui il file `subscriptions.csv`. I nomi dei file e delle cartelle possono variare in base alla lingua del tuo account.
 
 Usa il CSV originale con le colonne ID, URL e titolo del canale, in quest’ordine. Lo strumento legge il file estratto direttamente nel browser. Non accede al tuo account, non carica l’elenco su un server e non richiede le pagine dei canali.
 

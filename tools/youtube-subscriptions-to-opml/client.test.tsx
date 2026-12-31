@@ -26,7 +26,7 @@ test("handles translated headings, quoted CSV, duplicate IDs and blank titles", 
       id + ',https://invalid.example,"A, ""B"" & <x>\nC"',
       id + ",,repeat",
       "bad,,skip",
-      other + ",,",
+      other + ",,\u200b",
     ].join("\n")
   )
   if (typeof result === "string") throw Error(result)
@@ -76,6 +76,9 @@ test("selects matches across pages without changing unrelated channels or reusin
   expect(screen.getAllByRole("checkbox")).toHaveLength(4)
   const search = (s: string) =>
     fireEvent.change(screen.getByRole("searchbox"), { target: { value: s } })
+  search(id)
+  expect(screen.getAllByRole("checkbox")).toHaveLength(1)
+  search("")
   click(m.deselect)
   search("nasa")
   click(m.select)
@@ -109,6 +112,7 @@ test("selects matches across pages without changing unrelated channels or reusin
   await screen.findByText(/Show more/)
   fireEvent.click(screen.getByText(/Show more/))
   expect(screen.getAllByRole("checkbox")).toHaveLength(64)
+  expect(document.activeElement).toBe(screen.getAllByRole("checkbox")[50])
   click(m.clear)
   expect(screen.queryByText(m.download)).toBeNull()
   load("broken")

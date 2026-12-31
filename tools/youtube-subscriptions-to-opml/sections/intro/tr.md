@@ -1,6 +1,6 @@
 ## YouTube abonelikleri RSS okuyucuya nasıl aktarılır?
 
-Google Takeout’ta YouTube ve YouTube Music’i seçin. Dahil edilen veriler listesinden abonelikleri seçin. Dışa aktarma işlemini başlatın, arşivi indirin ve dosyaları çıkarın. Ana klasördeki `subscriptions.csv` dosyasını burada açın. Dosya ve klasör adları hesabınızın diline göre değişebilir.
+Google Takeout’ta YouTube ve YouTube Music’i seçin. Dahil edilen veriler listesinden abonelikleri seçin. Dışa aktarma işlemini başlatın, arşivi indirin ve dosyaları çıkarın. `subscriptions.csv` dosyasını burada açın. Dosya ve klasör adları hesabınızın diline göre değişebilir.
 
 Sütunları sırasıyla kanal kimliği, kanal URL’si ve kanal başlığı olan özgün CSV dosyasını kullanın. Araç, arşivden çıkardığınız dosyayı tarayıcınızda okur. Hesabınızda oturum açmaz, listenizi bir sunucuya yüklemez ve kanal sayfalarına istek göndermez.
 

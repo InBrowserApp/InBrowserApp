@@ -1,6 +1,6 @@
 ## Comment exporter vos abonnements YouTube vers un lecteur RSS ?
 
-Dans Google Takeout, sélectionnez YouTube et YouTube Music. Dans la liste des données incluses, choisissez les abonnements. Créez l’exportation, téléchargez l’archive et décompressez-la. Ouvrez ici le fichier `subscriptions.csv` du dossier principal. Les noms des fichiers et des dossiers peuvent varier selon la langue de votre compte.
+Dans Google Takeout, sélectionnez YouTube et YouTube Music. Dans la liste des données incluses, choisissez les abonnements. Créez l’exportation, téléchargez l’archive et décompressez-la. Ouvrez ici le fichier `subscriptions.csv`. Les noms des fichiers et des dossiers peuvent varier selon la langue de votre compte.
 
 Utilisez le CSV d’origine avec les colonnes identifiant, URL et titre de la chaîne, dans cet ordre. L’outil lit le fichier extrait dans votre navigateur. Il ne se connecte pas à votre compte, ne transmet pas votre liste et ne consulte pas les pages des chaînes.
 

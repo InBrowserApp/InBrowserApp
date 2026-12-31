@@ -3,7 +3,8 @@ type Channel = { id: string; title: string }
 export type List = { channels: Channel[]; skipped: number; duplicates: number }
 export type Result = List | "invalid" | "empty" | "limit"
 
-const channelId = /^UC[A-Za-z0-9_-]{22}$/
+const visible = /[^\s\u2800\p{Default_Ignorable_Code_Point}]/u
+export const channelId = /^UC[A-Za-z0-9_-]{22}$/
 export function parse(text: string): Result {
   const channels: Channel[] = []
   const seen = new Set<string>()
@@ -39,7 +40,7 @@ export function parse(text: string): Result {
         .replace(/\s+/g, " ")
         .replace(/[\p{Cc}\uFFFE\uFFFF]/gu, "")
         .trim()
-      channels.push({ id, title: title || id })
+      channels.push({ id, title: visible.test(title) ? title : id })
     },
   })
   return (
