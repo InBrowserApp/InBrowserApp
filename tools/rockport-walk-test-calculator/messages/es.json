@@ -11,7 +11,7 @@
   "seconds": "Segundos",
   "pulse": "Frecuencia cardíaca al terminar (lpm)",
   "ageError": "Introduce la edad en años cumplidos, de 30 a 69, el intervalo del estudio.",
-  "weightError": "Introduce un peso equivalente a 20–350 kg (aprox. 44–772 lb).",
+  "weightError": "Introduce un peso equivalente a 20–350 kg (aprox. 44,093–771,617 lb).",
   "minutesError": "Introduce un número entero de minutos entre 5 y 59.",
   "secondsError": "Introduce un número entero de segundos entre 0 y 59.",
   "pulseError": "Introduce un número entero entre 30 y 250 lpm.",

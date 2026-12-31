@@ -11,7 +11,7 @@
   "seconds": "Sekunden",
   "pulse": "Puls im Ziel (Schläge/min)",
   "ageError": "Gib dein Alter in ganzen Jahren an. In der Studie lag es zwischen 30 und 69 Jahren.",
-  "weightError": "Gib ein Gewicht von 20–350 kg ein (etwa 44–772 lb).",
+  "weightError": "Gib ein Gewicht von 20–350 kg ein (etwa 44,093–771,617 lb).",
   "minutesError": "Gib 5 bis 59 ganze Minuten ein.",
   "secondsError": "Gib 0 bis 59 ganze Sekunden ein.",
   "pulseError": "Gib eine ganze Zahl von 30 bis 250 Schlägen pro Minute ein.",

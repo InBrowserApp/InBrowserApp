@@ -11,7 +11,7 @@
   "seconds": "Sekundy",
   "pulse": "Tętno na mecie (uderzenia/min)",
   "ageError": "Podaj wiek w pełnych latach od 30 do 69, zgodnie z zakresem wieku uczestników badania.",
-  "weightError": "Podaj masę ciała w zakresie 20–350 kg (około 44–772 lb).",
+  "weightError": "Podaj masę ciała w zakresie 20–350 kg (około 44,093–771,617 lb).",
   "minutesError": "Podaj liczbę pełnych minut od 5 do 59.",
   "secondsError": "Podaj liczbę pełnych sekund od 0 do 59.",
   "pulseError": "Podaj całkowitą liczbę uderzeń na minutę od 30 do 250.",

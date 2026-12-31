@@ -11,7 +11,7 @@
   "seconds": "Saat",
   "pulse": "Kadar denyutan jantung di garisan penamat (bpm)",
   "ageError": "Masukkan umur dalam tahun penuh dari 30 hingga 69, iaitu julat umur dalam kajian.",
-  "weightError": "Masukkan berat yang bersamaan dengan 20–350 kg (kira-kira 44–772 lb).",
+  "weightError": "Masukkan berat yang bersamaan dengan 20–350 kg (kira-kira 44.093–771.617 lb).",
   "minutesError": "Masukkan bilangan minit dalam nombor bulat dari 5 hingga 59.",
   "secondsError": "Masukkan bilangan saat dalam nombor bulat dari 0 hingga 59.",
   "pulseError": "Masukkan nombor bulat dari 30 hingga 250 bpm.",

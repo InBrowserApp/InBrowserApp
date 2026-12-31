@@ -168,7 +168,7 @@ export default function RockportWalkTestCalculator({
                   : "text-sm text-muted-foreground"
               }
             >
-              {invalid ? m.invalid : m.empty}
+              {invalid ? m.invalid : Object.keys(errors).length ? "—" : m.empty}
             </span>
           )}
         </p>

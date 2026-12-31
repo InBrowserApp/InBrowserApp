@@ -11,7 +11,7 @@
   "seconds": "Saniye",
   "pulse": "Bitiş nabzı (atım/dk)",
   "ageError": "Yaşınızı araştırma kapsamındaki 30–69 yaş aralığında bir tam sayı olarak girin.",
-  "weightError": "20–350 kg (yaklaşık 44–772 lb) aralığında bir ağırlık girin.",
+  "weightError": "20–350 kg (yaklaşık 44,093–771,617 lb) aralığında bir ağırlık girin.",
   "minutesError": "Dakika için 5 ile 59 arasında bir tam sayı girin.",
   "secondsError": "Saniye için 0 ile 59 arasında bir tam sayı girin.",
   "pulseError": "Nabız için 30 ile 250 atım/dk arasında bir tam sayı girin.",

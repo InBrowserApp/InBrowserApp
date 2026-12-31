@@ -11,7 +11,7 @@
   "seconds": "Seconds",
   "pulse": "Heart rate at the finish (bpm)",
   "ageError": "Enter a whole age from 30 to 69, the range studied.",
-  "weightError": "Enter a weight equivalent to 20–350 kg (about 44–772 lb).",
+  "weightError": "Enter a weight equivalent to 20–350 kg (about 44.093–771.617 lb).",
   "minutesError": "Enter 5 to 59 whole minutes.",
   "secondsError": "Enter 0 to 59 whole seconds.",
   "pulseError": "Enter a whole number from 30 to 250 bpm.",

@@ -11,7 +11,7 @@
   "seconds": "Secondi",
   "pulse": "Frequenza cardiaca all’arrivo (bpm)",
   "ageError": "Inserisci l’età in anni compiuti, da 30 a 69, la fascia di età studiata.",
-  "weightError": "Inserisci un peso compreso tra 20 e 350 kg (circa 44–772 lb).",
+  "weightError": "Inserisci un peso compreso tra 20 e 350 kg (circa 44,093–771,617 lb).",
   "minutesError": "Inserisci un numero intero di minuti da 5 a 59.",
   "secondsError": "Inserisci un numero intero di secondi da 0 a 59.",
   "pulseError": "Inserisci un numero intero tra 30 e 250 bpm.",

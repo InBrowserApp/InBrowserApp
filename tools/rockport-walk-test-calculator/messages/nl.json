@@ -11,7 +11,7 @@
   "seconds": "Seconden",
   "pulse": "Hartslag bij de finish (slagen/min)",
   "ageError": "Vul je leeftijd in hele jaren in. De onderzochte leeftijdsgroep was 30 tot en met 69 jaar.",
-  "weightError": "Vul een gewicht in van 20–350 kg (ongeveer 44–772 lb).",
+  "weightError": "Vul een gewicht in van 20–350 kg (ongeveer 44,093–771,617 lb).",
   "minutesError": "Vul 5 tot en met 59 hele minuten in.",
   "secondsError": "Vul 0 tot en met 59 hele seconden in.",
   "pulseError": "Vul een geheel aantal slagen per minuut in van 30 tot en met 250.",

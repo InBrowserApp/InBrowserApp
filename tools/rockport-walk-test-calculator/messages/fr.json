@@ -11,7 +11,7 @@
   "seconds": "Secondes",
   "pulse": "Fréquence cardiaque à l’arrivée (bpm)",
   "ageError": "Saisissez votre âge en années entières, entre 30 et 69 ans, la tranche d’âge étudiée.",
-  "weightError": "Saisissez un poids compris entre 20 et 350 kg (environ 44 à 772 lb).",
+  "weightError": "Saisissez un poids compris entre 20 et 350 kg (environ 44,093 à 771,617 lb).",
   "minutesError": "Saisissez un nombre entier de minutes entre 5 et 59.",
   "secondsError": "Saisissez un nombre entier de secondes entre 0 et 59.",
   "pulseError": "Saisissez un nombre entier entre 30 et 250 bpm.",

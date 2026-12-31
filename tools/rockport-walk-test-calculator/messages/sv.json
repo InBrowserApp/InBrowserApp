@@ -11,7 +11,7 @@
   "seconds": "Sekunder",
   "pulse": "Puls vid målgång (slag/min)",
   "ageError": "Ange din ålder i hela år. Deltagarna i studien var mellan 30 och 69 år.",
-  "weightError": "Ange en vikt på 20–350 kg (cirka 44–772 lb).",
+  "weightError": "Ange en vikt på 20–350 kg (cirka 44,093–771,617 lb).",
   "minutesError": "Ange 5 till 59 hela minuter.",
   "secondsError": "Ange 0 till 59 hela sekunder.",
   "pulseError": "Ange ett heltal från 30 till 250 slag per minut.",

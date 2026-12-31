@@ -11,7 +11,7 @@
   "seconds": "Detik",
   "pulse": "Denyut jantung saat finis (bpm)",
   "ageError": "Masukkan usia dalam tahun penuh dari 30 hingga 69, sesuai rentang usia dalam penelitian.",
-  "weightError": "Masukkan berat yang setara dengan 20–350 kg (sekitar 44–772 lb).",
+  "weightError": "Masukkan berat yang setara dengan 20–350 kg (sekitar 44,093–771,617 lb).",
   "minutesError": "Masukkan jumlah menit berupa bilangan bulat dari 5 hingga 59.",
   "secondsError": "Masukkan jumlah detik berupa bilangan bulat dari 0 hingga 59.",
   "pulseError": "Masukkan bilangan bulat dari 30 hingga 250 bpm.",

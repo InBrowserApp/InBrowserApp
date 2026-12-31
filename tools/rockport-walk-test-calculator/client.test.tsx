@@ -88,3 +88,21 @@ test("reports unsupported results and renders RTL", () => {
   edit(m.minutes, "50")
   screen.getByText(m.invalid)
 })
+test("re-entering the displayed weight preserves validation at either limit", () => {
+  for (const [unit, weight, shown, valid] of [
+    ["kg", "20", "44.093", true],
+    ["kg", "350", "771.617", true],
+    ["lb", "44.092", "19.999", false],
+    ["lb", "771.618", "350.001", false],
+    ["lb", "44.093", "20", true],
+    ["lb", "771.617", "350", true],
+  ] as const) {
+    const target = unit === "kg" ? "lb" : "kg"
+    const value = displayWeight({ ...example, weight, unit }, target, "en")
+    expect(value).toBe(shown)
+    expect(
+      !calculate({ ...example, weight: value, unit: target }, "en").errors
+        .weight
+    ).toBe(valid)
+  }
+})

@@ -11,7 +11,7 @@
   "seconds": "Segundos",
   "pulse": "Frequência cardíaca ao final (bpm)",
   "ageError": "Informe a idade em anos completos, de 30 a 69, a faixa etária estudada.",
-  "weightError": "Informe um peso entre 20 e 350 kg (cerca de 44 a 772 lb).",
+  "weightError": "Informe um peso entre 20 e 350 kg (cerca de 44,093 a 771,617 lb).",
   "minutesError": "Informe um número inteiro de minutos de 5 a 59.",
   "secondsError": "Informe um número inteiro de segundos de 0 a 59.",
   "pulseError": "Informe um número inteiro de 30 a 250 bpm.",

@@ -31,11 +31,25 @@ function read(text: string, lang: string) {
     : null
 }
 
+function weightRange(value: Decimal, unit: Unit) {
+  const kg = unit === "kg" ? value : value.times(kgPerLb)
+  return kg.lt(20) ? -1 : kg.gt(350) ? 1 : 0
+}
+
 export function displayWeight(input: typeof example, unit: Unit, lang: string) {
+  if (unit === input.unit) return input.weight
   const value = read(input.weight, lang)
-  if (!value || unit === input.unit) return input.weight
+  if (!value) return input.weight
   const converted = unit === "kg" ? value.times(kgPerLb) : value.div(kgPerLb)
-  return converted
+  // Round toward the original side of a limit so retyping stays valid or invalid.
+  let rounded = converted.toDecimalPlaces(3)
+  if (weightRange(rounded, unit) !== weightRange(value, input.unit)) {
+    rounded = converted.toDecimalPlaces(
+      3,
+      converted.lt(rounded) ? Decimal.ROUND_FLOOR : Decimal.ROUND_CEIL
+    )
+  }
+  return rounded
     .toNumber()
     .toLocaleString(lang, { useGrouping: false, maximumFractionDigits: 3 })
 }
@@ -60,8 +74,7 @@ export function calculate(input: typeof example, lang: string) {
   const minutes = integer("minutes")
   const seconds = integer("seconds")
   const weight = read(input.weight, lang)
-  const kg = input.unit === "kg" ? weight : weight?.times(kgPerLb)
-  if (input.weight.trim() && (!kg || kg.lt(20) || kg.gt(350)))
+  if (input.weight.trim() && (!weight || weightRange(weight, input.unit) !== 0))
     errors.weight = true
   if (
     !weight ||
