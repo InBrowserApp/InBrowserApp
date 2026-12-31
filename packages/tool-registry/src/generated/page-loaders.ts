@@ -632,6 +632,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "edpi-calculator": () => import("@tool/edpi-calculator/page"),
   "electricity-cost-calculator": () =>
     import("@tool/electricity-cost-calculator/page"),
+  "elo-rating-calculator": () => import("@tool/elo-rating-calculator/page"),
   "email-attachment-extractor": () =>
     import("@tool/email-attachment-extractor/page"),
   "email-content-export": () => import("@tool/email-content-export/page"),

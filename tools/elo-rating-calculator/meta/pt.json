@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de rating Elo",
+  "description": "Compare as mudanças no rating Elo em caso de vitória, empate ou derrota. Veja a pontuação esperada e o novo rating dos dois jogadores com um fator K para cada um."
+}

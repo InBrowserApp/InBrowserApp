@@ -1,0 +1,22 @@
+{
+  "a": "Gracz A",
+  "b": "Gracz B",
+  "rating": "Ranking",
+  "k": "Współczynnik K",
+  "swap": "Zamień graczy miejscami",
+  "reset": "Przywróć przykład",
+  "expected": "Oczekiwany wynik",
+  "hint": "Remis daje pół punktu, więc oczekiwany wynik nie jest prawdopodobieństwem wygranej.",
+  "results": "Nowe rankingi i zmiany",
+  "outcome": "Wynik",
+  "win": "A wygrywa",
+  "draw": "Remis",
+  "loss": "B wygrywa",
+  "copy": "Kopiuj porównanie",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "ratingError": "Podaj liczbę całkowitą od 0 do 5000.",
+  "kError": "Podaj liczbę całkowitą od 1 do 100.",
+  "empty": "Podaj ranking i współczynnik K obu graczy.",
+  "note": "To oszacowanie według standardowego wzoru Elo dla jednej partii. Oficjalne rankingi mogą podlegać innym zasadom."
+}

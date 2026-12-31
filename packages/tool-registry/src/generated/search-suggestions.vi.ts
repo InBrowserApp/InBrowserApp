@@ -2343,6 +2343,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "electricity-cost-calculator",
   },
   {
+    category: "games",
+    name: "Công cụ tính điểm Elo",
+    slug: "elo-rating-calculator",
+  },
+  {
     category: "document",
     name: "Trình trích xuất tệp đính kèm email",
     slug: "email-attachment-extractor",

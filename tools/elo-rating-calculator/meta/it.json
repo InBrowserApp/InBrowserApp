@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del punteggio Elo",
+  "description": "Confronta le variazioni del punteggio Elo in caso di vittoria, patta o sconfitta. Scopri il punteggio atteso e il nuovo Elo di entrambi i giocatori con un fattore K per ciascuno."
+}

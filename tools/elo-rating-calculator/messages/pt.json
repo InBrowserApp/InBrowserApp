@@ -1,0 +1,22 @@
+{
+  "a": "Jogador A",
+  "b": "Jogador B",
+  "rating": "Rating",
+  "k": "Fator K",
+  "swap": "Inverter jogadores",
+  "reset": "Restaurar exemplo",
+  "expected": "Pontuação esperada",
+  "hint": "Um empate vale meio ponto. Por isso, a pontuação esperada não equivale à chance de vitória.",
+  "results": "Novo rating e variação",
+  "outcome": "Resultado",
+  "win": "A vence",
+  "draw": "Empate",
+  "loss": "B vence",
+  "copy": "Copiar comparação",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar",
+  "ratingError": "Informe um número inteiro de 0 a 5.000.",
+  "kError": "Informe um número inteiro de 1 a 100.",
+  "empty": "Informe o rating e o fator K dos dois jogadores.",
+  "note": "Esta estimativa usa o sistema Elo padrão para uma partida. Os ratings oficiais podem seguir outras regras."
+}

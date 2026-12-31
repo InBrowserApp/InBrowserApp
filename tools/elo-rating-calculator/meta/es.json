@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de Elo de ajedrez",
+  "description": "Compara cómo cambia el Elo tras una victoria, unas tablas o una derrota. Consulta la puntuación esperada y el nuevo Elo de ambos jugadores con un factor K para cada uno."
+}

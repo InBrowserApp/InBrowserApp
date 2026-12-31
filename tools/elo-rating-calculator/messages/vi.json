@@ -1,0 +1,22 @@
+{
+  "a": "Kỳ thủ A",
+  "b": "Kỳ thủ B",
+  "rating": "Điểm Elo",
+  "k": "Hệ số K",
+  "swap": "Đổi chỗ hai kỳ thủ",
+  "reset": "Khôi phục ví dụ",
+  "expected": "Điểm kỳ vọng",
+  "hint": "Một ván hòa được nửa điểm, nên điểm kỳ vọng khác với xác suất thắng.",
+  "results": "Điểm Elo mới và mức thay đổi",
+  "outcome": "Kết quả",
+  "win": "A thắng",
+  "draw": "Hòa",
+  "loss": "B thắng",
+  "copy": "Sao chép bảng so sánh",
+  "copied": "Đã sao chép",
+  "failed": "Không sao chép được",
+  "ratingError": "Nhập số nguyên từ 0 đến 5000.",
+  "kError": "Nhập số nguyên từ 1 đến 100.",
+  "empty": "Nhập điểm Elo và hệ số K của cả hai kỳ thủ.",
+  "note": "Kết quả ước tính theo công thức Elo chuẩn cho một ván. Cách tính điểm chính thức có thể áp dụng quy tắc khác."
+}

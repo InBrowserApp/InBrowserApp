@@ -1,0 +1,22 @@
+{
+  "a": "Player A",
+  "b": "Player B",
+  "rating": "Rating",
+  "k": "K-factor",
+  "swap": "Swap players",
+  "reset": "Reset example",
+  "expected": "Expected score",
+  "hint": "A draw is worth half a point, so expected score is not the chance of winning.",
+  "results": "New ratings and changes",
+  "outcome": "Result",
+  "win": "A wins",
+  "draw": "Draw",
+  "loss": "B wins",
+  "copy": "Copy comparison",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "ratingError": "Enter a whole number from 0 to 5000.",
+  "kError": "Enter a whole number from 1 to 100.",
+  "empty": "Enter both ratings and K-factors.",
+  "note": "This estimate uses standard Elo for one game. Official ratings may follow different rules."
+}

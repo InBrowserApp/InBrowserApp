@@ -1,0 +1,22 @@
+{
+  "a": "Joueur A",
+  "b": "Joueur B",
+  "rating": "Elo",
+  "k": "Coefficient K",
+  "swap": "Permuter les joueurs",
+  "reset": "Rétablir l’exemple",
+  "expected": "Score attendu",
+  "hint": "Une nulle vaut un demi-point. Le score attendu ne correspond donc pas à la probabilité de victoire.",
+  "results": "Nouvel Elo et variation",
+  "outcome": "Résultat",
+  "win": "A gagne",
+  "draw": "Nulle",
+  "loss": "B gagne",
+  "copy": "Copier la comparaison",
+  "copied": "Copié",
+  "failed": "Échec de la copie",
+  "ratingError": "Saisissez un nombre entier entre 0 et 5 000.",
+  "kError": "Saisissez un nombre entier entre 1 et 100.",
+  "empty": "Saisissez le classement Elo et le coefficient K de chaque joueur.",
+  "note": "Cette estimation applique le système Elo standard à une seule partie. Les classements officiels peuvent suivre d’autres règles."
+}

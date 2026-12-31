@@ -1,0 +1,22 @@
+{
+  "a": "Oyuncu A",
+  "b": "Oyuncu B",
+  "rating": "Elo puanı",
+  "k": "K katsayısı",
+  "swap": "Oyuncuları değiştir",
+  "reset": "Örneği geri yükle",
+  "expected": "Beklenen puan",
+  "hint": "Beraberlik yarım puan değerindedir. Bu yüzden beklenen puan kazanma olasılığına eşit değildir.",
+  "results": "Yeni Elo puanları ve değişimler",
+  "outcome": "Sonuç",
+  "win": "A kazanır",
+  "draw": "Beraberlik",
+  "loss": "B kazanır",
+  "copy": "Karşılaştırmayı kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalama başarısız oldu",
+  "ratingError": "0 ile 5.000 arasında bir tam sayı girin.",
+  "kError": "1 ile 100 arasında bir tam sayı girin.",
+  "empty": "Her iki oyuncunun Elo puanını ve K katsayısını girin.",
+  "note": "Bu tahmin tek bir oyun için standart Elo sistemini kullanır. Resmî puanlar farklı kurallara göre hesaplanabilir."
+}

@@ -1,0 +1,22 @@
+{
+  "a": "Spiller A",
+  "b": "Spiller B",
+  "rating": "Rating",
+  "k": "K-faktor",
+  "swap": "Bytt om spillerne",
+  "reset": "Tilbakestill eksemplet",
+  "expected": "Forventet poengsum",
+  "hint": "Remis gir et halvt poeng. Forventet poengsum er derfor ikke det samme som vinnersannsynligheten.",
+  "results": "Nye ratingtall og endringer",
+  "outcome": "Resultat",
+  "win": "A vinner",
+  "draw": "Remis",
+  "loss": "B vinner",
+  "copy": "Kopier sammenligningen",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke kopiere",
+  "ratingError": "Oppgi et heltall fra 0 til 5000.",
+  "kError": "Oppgi et heltall fra 1 til 100.",
+  "empty": "Oppgi rating og K-faktor for begge spillerne.",
+  "note": "Anslaget bygger på den vanlige Elo-formelen for ett parti. Offisielle ratingtall kan følge andre regler."
+}

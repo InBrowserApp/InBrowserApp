@@ -1,0 +1,4 @@
+{
+  "name": "Elo Rating Calculator",
+  "description": "Compare Elo rating changes for a win, draw or loss. See both players’ expected scores and new ratings with a separate K-factor for each player."
+}

@@ -1,0 +1,22 @@
+{
+  "a": "Spelare A",
+  "b": "Spelare B",
+  "rating": "Rating",
+  "k": "K-faktor",
+  "swap": "Byt plats på spelarna",
+  "reset": "Återställ exemplet",
+  "expected": "Förväntad poäng",
+  "hint": "Remi ger en halv poäng. Den förväntade poängen är därför inte densamma som vinstchansen.",
+  "results": "Ny rating och förändring",
+  "outcome": "Resultat",
+  "win": "A vinner",
+  "draw": "Remi",
+  "loss": "B vinner",
+  "copy": "Kopiera jämförelsen",
+  "copied": "Kopierat",
+  "failed": "Det gick inte att kopiera",
+  "ratingError": "Ange ett heltal från 0 till 5000.",
+  "kError": "Ange ett heltal från 1 till 100.",
+  "empty": "Ange rating och K-faktor för båda spelarna.",
+  "note": "Beräkningen bygger på den vanliga Elo-formeln för ett parti. För officiella ratingtal kan andra regler gälla."
+}

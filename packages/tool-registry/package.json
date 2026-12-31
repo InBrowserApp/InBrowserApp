@@ -475,6 +475,7 @@
     "@tool/edit-list-to-csv": "workspace:*",
     "@tool/edpi-calculator": "workspace:*",
     "@tool/electricity-cost-calculator": "workspace:*",
+    "@tool/elo-rating-calculator": "workspace:*",
     "@tool/email-attachment-extractor": "workspace:*",
     "@tool/email-content-export": "workspace:*",
     "@tool/email-extractor": "workspace:*",

@@ -1,0 +1,4 @@
+{
+  "name": "Satranç Elo Puanı Hesaplama",
+  "description": "Galibiyet, beraberlik ve yenilgi durumunda Elo puanlarının nasıl değiştiğini karşılaştırın. Her oyuncu için ayrı bir K katsayısı seçip beklenen puanları ve yeni Elo puanlarını görün."
+}
