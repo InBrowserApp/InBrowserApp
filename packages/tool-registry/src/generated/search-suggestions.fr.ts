@@ -674,6 +674,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Calculateur de temps de charge de batterie",
+    slug: "battery-charge-time-calculator",
+  },
+  {
+    category: "science",
     name: "Calculateur de pack batterie",
     slug: "battery-pack-calculator",
   },

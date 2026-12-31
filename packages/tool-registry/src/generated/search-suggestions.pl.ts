@@ -674,6 +674,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Kalkulator czasu ładowania akumulatora",
+    slug: "battery-charge-time-calculator",
+  },
+  {
+    category: "science",
     name: "Kalkulator pakietu akumulatorów",
     slug: "battery-pack-calculator",
   },

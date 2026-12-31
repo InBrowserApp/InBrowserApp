@@ -674,6 +674,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Laddtidskalkylator för batterier",
+    slug: "battery-charge-time-calculator",
+  },
+  {
+    category: "science",
     name: "Batteripaketkalkylator",
     slug: "battery-pack-calculator",
   },

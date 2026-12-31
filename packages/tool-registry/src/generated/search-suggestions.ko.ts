@@ -674,6 +674,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "배터리 충전 시간 계산기",
+    slug: "battery-charge-time-calculator",
+  },
+  {
+    category: "science",
     name: "배터리 팩 계산기",
     slug: "battery-pack-calculator",
   },

@@ -12330,6 +12330,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "battery-charge-time-calculator",
+    language: "ar",
+  },
+  {
+    slug: "battery-charge-time-calculator",
+    language: "de",
+  },
+  {
+    slug: "battery-charge-time-calculator",
+    language: "en",
+  },
+  {
+    slug: "battery-charge-time-calculator",
+    language: "es",
+  },
+  {
+    slug: "battery-charge-time-calculator",
+    language: "fr",
+  },
+  {
+    slug: "battery-charge-time-calculator",
+    language: "he",
+  },
+  {
+    slug: "battery-charge-time-calculator",
+    language: "hi",
+  },
+  {
+    slug: "battery-charge-time-calculator",
+    language: "id",
+  },
+  {
+    slug: "battery-charge-time-calculator",
+    language: "it",
+  },
+  {
+    slug: "battery-charge-time-calculator",
+    language: "ja",
+  },
+  {
+    slug: "battery-charge-time-calculator",
+    language: "ko",
+  },
+  {
+    slug: "battery-charge-time-calculator",
+    language: "ms",
+  },
+  {
+    slug: "battery-charge-time-calculator",
+    language: "nl",
+  },
+  {
+    slug: "battery-charge-time-calculator",
+    language: "no",
+  },
+  {
+    slug: "battery-charge-time-calculator",
+    language: "pl",
+  },
+  {
+    slug: "battery-charge-time-calculator",
+    language: "pt",
+  },
+  {
+    slug: "battery-charge-time-calculator",
+    language: "ru",
+  },
+  {
+    slug: "battery-charge-time-calculator",
+    language: "sv",
+  },
+  {
+    slug: "battery-charge-time-calculator",
+    language: "th",
+  },
+  {
+    slug: "battery-charge-time-calculator",
+    language: "tr",
+  },
+  {
+    slug: "battery-charge-time-calculator",
+    language: "vi",
+  },
+  {
+    slug: "battery-charge-time-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "battery-charge-time-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "battery-pack-calculator",
     language: "ar",
   },

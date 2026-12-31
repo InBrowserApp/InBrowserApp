@@ -181,6 +181,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/basketball-tactics-board/page"),
   "batch-file-renamer": () => import("@tool/batch-file-renamer/page"),
   "batch-image-converter": () => import("@tool/batch-image-converter/page"),
+  "battery-charge-time-calculator": () =>
+    import("@tool/battery-charge-time-calculator/page"),
   "battery-pack-calculator": () => import("@tool/battery-pack-calculator/page"),
   "battery-runtime-calculator": () =>
     import("@tool/battery-runtime-calculator/page"),

@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de temps de charge de batterie",
+  "description": "Estimez le temps de charge d’une batterie ou le niveau atteint après une durée donnée. Utilisez les mAh, Ah ou Wh avec le courant ou la puissance de charge moyenne."
+}

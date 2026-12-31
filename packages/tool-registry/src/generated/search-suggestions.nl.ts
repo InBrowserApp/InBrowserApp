@@ -674,6 +674,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Laadtijd van een accu berekenen",
+    slug: "battery-charge-time-calculator",
+  },
+  {
+    category: "science",
     name: "Accupakketcalculator",
     slug: "battery-pack-calculator",
   },

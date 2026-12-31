@@ -674,6 +674,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Pil Şarj Süresi Hesaplayıcı",
+    slug: "battery-charge-time-calculator",
+  },
+  {
+    category: "science",
     name: "Batarya Paketi Hesaplayıcı",
     slug: "battery-pack-calculator",
   },

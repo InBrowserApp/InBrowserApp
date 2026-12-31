@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del tempo di ricarica della batteria",
+  "description": "Stima il tempo di ricarica della batteria o il livello raggiunto in un tempo prestabilito. Usa mAh, Ah o Wh con la corrente o la potenza media di ricarica."
+}
