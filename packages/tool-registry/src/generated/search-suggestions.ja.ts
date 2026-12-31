@@ -7918,6 +7918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "username-generator",
   },
   {
+    category: "finance",
+    name: "水道光熱費の日割り・割り勘計算ツール",
+    slug: "utility-bill-splitter",
+  },
+  {
     category: "web",
     name: "UTM リンク生成ツール",
     slug: "utm-link-builder",

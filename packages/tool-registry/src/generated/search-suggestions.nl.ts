@@ -7918,6 +7918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "username-generator",
   },
   {
+    category: "finance",
+    name: "Gas, water en licht verdelen onder huisgenoten",
+    slug: "utility-bill-splitter",
+  },
+  {
     category: "web",
     name: "UTM-linkgenerator",
     slug: "utm-link-builder",

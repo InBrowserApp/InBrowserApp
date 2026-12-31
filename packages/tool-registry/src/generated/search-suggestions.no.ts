@@ -7918,6 +7918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "username-generator",
   },
   {
+    category: "finance",
+    name: "Del strømregningen i kollektivet",
+    slug: "utility-bill-splitter",
+  },
+  {
     category: "web",
     name: "UTM-lenkebygger",
     slug: "utm-link-builder",

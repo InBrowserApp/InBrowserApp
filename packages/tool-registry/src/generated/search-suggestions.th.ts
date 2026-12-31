@@ -7918,6 +7918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "username-generator",
   },
   {
+    category: "finance",
+    name: "เครื่องคำนวณหารค่าน้ำค่าไฟตามวันเข้าพัก",
+    slug: "utility-bill-splitter",
+  },
+  {
     category: "web",
     name: "เครื่องมือสร้างลิงก์ UTM",
     slug: "utm-link-builder",

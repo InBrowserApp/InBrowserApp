@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora para repartir facturas entre compañeros de piso",
+  "description": "Reparte la factura de luz, agua o gas según las fechas de entrada y salida. Consulta cuánto paga cada persona, revisa los días sin asignar y copia el desglose."
+}

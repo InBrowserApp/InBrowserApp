@@ -7918,6 +7918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "username-generator",
   },
   {
+    category: "finance",
+    name: "룸메이트 공과금 정산 계산기",
+    slug: "utility-bill-splitter",
+  },
+  {
     category: "web",
     name: "UTM 링크 생성기",
     slug: "utm-link-builder",

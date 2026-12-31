@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore per dividere le bollette tra coinquilini",
+  "description": "Dividi le bollette di luce, acqua e gas in base alle date di ingresso e di uscita. Verifica la quota di ciascuno e i giorni senza occupanti, poi copia il riepilogo."
+}

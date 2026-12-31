@@ -145638,6 +145638,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "utility-bill-splitter",
+    language: "ar",
+  },
+  {
+    slug: "utility-bill-splitter",
+    language: "de",
+  },
+  {
+    slug: "utility-bill-splitter",
+    language: "en",
+  },
+  {
+    slug: "utility-bill-splitter",
+    language: "es",
+  },
+  {
+    slug: "utility-bill-splitter",
+    language: "fr",
+  },
+  {
+    slug: "utility-bill-splitter",
+    language: "he",
+  },
+  {
+    slug: "utility-bill-splitter",
+    language: "hi",
+  },
+  {
+    slug: "utility-bill-splitter",
+    language: "id",
+  },
+  {
+    slug: "utility-bill-splitter",
+    language: "it",
+  },
+  {
+    slug: "utility-bill-splitter",
+    language: "ja",
+  },
+  {
+    slug: "utility-bill-splitter",
+    language: "ko",
+  },
+  {
+    slug: "utility-bill-splitter",
+    language: "ms",
+  },
+  {
+    slug: "utility-bill-splitter",
+    language: "nl",
+  },
+  {
+    slug: "utility-bill-splitter",
+    language: "no",
+  },
+  {
+    slug: "utility-bill-splitter",
+    language: "pl",
+  },
+  {
+    slug: "utility-bill-splitter",
+    language: "pt",
+  },
+  {
+    slug: "utility-bill-splitter",
+    language: "ru",
+  },
+  {
+    slug: "utility-bill-splitter",
+    language: "sv",
+  },
+  {
+    slug: "utility-bill-splitter",
+    language: "th",
+  },
+  {
+    slug: "utility-bill-splitter",
+    language: "tr",
+  },
+  {
+    slug: "utility-bill-splitter",
+    language: "vi",
+  },
+  {
+    slug: "utility-bill-splitter",
+    language: "zh-CN",
+  },
+  {
+    slug: "utility-bill-splitter",
+    language: "zh-TW",
+  },
+  {
     slug: "utm-link-builder",
     language: "ar",
   },

@@ -213755,6 +213755,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "utility-bill-splitter",
+    category: "finance",
+    icon: "receipt-text",
+    tags: [
+      "utility bill splitter",
+      "split utilities by days",
+      "roommate bills",
+      "electricity bill",
+      "water bill",
+      "prorate utilities",
+      "move in",
+      "move out",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تقسيم فواتير الكهرباء والماء والغاز",
+        description:
+          "قسّم فاتورة الكهرباء أو الماء أو الغاز حسب تواريخ السكن والمغادرة. اعرف حصة كل ساكن وتحقّق من الأيام التي لم تُوزَّع تكلفتها وانسخ تفاصيل التقسيم.",
+      },
+      de: {
+        name: "Strom, Wasser und Gas in der WG aufteilen",
+        description:
+          "Teile die Rechnung nach Ein- und Auszugsdatum auf. Sieh nach, wer wie viel zahlt und für welche Tage niemand eingetragen ist. Kopiere die Aufstellung.",
+      },
+      en: {
+        name: "Utility Bill Splitter",
+        description:
+          "Split electricity, water or gas bills by move-in and move-out dates. See each roommate’s share, check uncovered days and copy a breakdown.",
+      },
+      es: {
+        name: "Calculadora para repartir facturas entre compañeros de piso",
+        description:
+          "Reparte la factura de luz, agua o gas según las fechas de entrada y salida. Consulta cuánto paga cada persona, revisa los días sin asignar y copia el desglose.",
+      },
+      fr: {
+        name: "Calculateur de partage des factures en colocation",
+        description:
+          "Répartissez les factures d’électricité, d’eau ou de gaz selon les dates d’arrivée et de départ. Consultez la part de chacun, vérifiez les jours sans occupant et copiez le détail.",
+      },
+      he: {
+        name: "מחשבון חלוקת חשבונות בין שותפים לדירה",
+        description:
+          "חלקו חשבונות חשמל, מים או גז לפי תאריכי הכניסה והעזיבה. בדקו כמה כל שותף צריך לשלם, מצאו ימים שהעלות שלהם לא חולקה והעתיקו את הפירוט.",
+      },
+      hi: {
+        name: "बिजली, पानी और गैस का बिल बाँटने का कैलकुलेटर",
+        description:
+          "घर में आने और घर छोड़ने की तारीखों के हिसाब से बिजली, पानी या गैस का बिल बाँटें। हर रूममेट का हिस्सा और जिन दिनों का खर्च नहीं बँटा है, वे देखें और हिसाब कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Patungan Tagihan Listrik, Air, dan Gas",
+        description:
+          "Bagi tagihan listrik, air, atau gas sesuai tanggal masuk dan pindah keluar. Lihat bagian tiap penghuni, periksa hari yang biayanya belum terbagi, lalu salin rinciannya.",
+      },
+      it: {
+        name: "Calcolatore per dividere le bollette tra coinquilini",
+        description:
+          "Dividi le bollette di luce, acqua e gas in base alle date di ingresso e di uscita. Verifica la quota di ciascuno e i giorni senza occupanti, poi copia il riepilogo.",
+      },
+      ja: {
+        name: "水道光熱費の日割り・割り勘計算ツール",
+        description:
+          "入居日と退去日に合わせて電気代・水道代・ガス代を日割りで分担。ルームメイトごとの負担額と未割り当ての日を確認し、内訳をコピーできます。",
+      },
+      ko: {
+        name: "룸메이트 공과금 정산 계산기",
+        description:
+          "입주일과 퇴거일에 따라 전기·수도·가스 요금을 나눠 보세요. 각자 낼 금액과 부담할 사람이 없는 날짜를 확인하고 정산 내역을 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Pembahagian Bil Utiliti",
+        description:
+          "Bahagikan bil elektrik, air atau gas mengikut tarikh masuk dan keluar rumah. Semak bahagian setiap penghuni dan hari yang kosnya belum dibahagikan, kemudian salin pecahan bil.",
+      },
+      nl: {
+        name: "Gas, water en licht verdelen onder huisgenoten",
+        description:
+          "Verdeel de rekening op basis van verhuisdatums. Bekijk wat iedere huisgenoot betaalt en voor welke dagen niemand is ingevuld. Kopieer het overzicht.",
+      },
+      no: {
+        name: "Del strømregningen i kollektivet",
+        description:
+          "Fordel regningen for strøm, vann eller gass etter inn- og utflyttingsdato. Se hva hver person skal betale, sjekk dager uten beboere og kopier oversikten.",
+      },
+      pl: {
+        name: "Kalkulator podziału rachunków za media",
+        description:
+          "Podziel rachunek za prąd, wodę lub gaz według dat wprowadzenia się i wyprowadzki. Sprawdź kwoty dla współlokatorów i dni bez lokatorów. Skopiuj rozliczenie.",
+      },
+      pt: {
+        name: "Calculadora para dividir contas da casa",
+        description:
+          "Divida as contas de luz, água ou gás pelas datas de entrada e saída dos moradores. Veja a parte de cada um, confira os dias sem moradores e copie o resumo.",
+      },
+      ru: {
+        name: "Калькулятор разделения коммунальных платежей",
+        description:
+          "Разделите плату за свет, воду или газ по датам въезда и выезда. Узнайте долю каждого жильца, проверьте дни без жильцов и скопируйте расчёт.",
+      },
+      sv: {
+        name: "Dela elräkningen efter antal boende per dag",
+        description:
+          "Fördela kostnaden för el, vatten eller gas efter in- och utflyttningsdatum. Se vad var och en ska betala, hitta dagar utan boende och kopiera sammanställningen.",
+      },
+      th: {
+        name: "เครื่องคำนวณหารค่าน้ำค่าไฟตามวันเข้าพัก",
+        description:
+          "หารค่าไฟ ค่าน้ำ หรือค่าแก๊สตามวันย้ายเข้าและย้ายออก ดูยอดที่รูมเมตแต่ละคนต้องจ่าย ตรวจสอบวันที่ไม่มีคนรับผิดชอบค่าใช้จ่าย แล้วคัดลอกรายละเอียดได้",
+      },
+      tr: {
+        name: "Ev Arkadaşları İçin Fatura Bölüştürme",
+        description:
+          "Elektrik, su veya doğal gaz faturasını eve giriş ve çıkış tarihlerine göre bölüştürün. Herkesin payını görün, evin boş kaldığı günleri kontrol edin ve dökümü kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ chia tiền điện nước theo ngày ở",
+        description:
+          "Chia tiền điện, nước hoặc gas theo ngày chuyển vào và chuyển đi. Xem số tiền từng người ở ghép phải trả, kiểm tra những ngày chưa có người trả và sao chép bảng chi tiết.",
+      },
+      "zh-CN": {
+        name: "合租水电费分摊计算器",
+        description:
+          "按入住和搬出日期分摊电费、水费或燃气费。查看每位室友应付的金额，找出无人分摊的日期，一键复制明细。",
+      },
+      "zh-TW": {
+        name: "合租水電費分攤計算機",
+        description:
+          "依入住和搬出日期分攤電費、水費或瓦斯費。查看每位室友的應付金額，找出沒人分攤的日期，還能複製明細。",
+      },
+    },
+    relatedTools: [
+      "bill-splitter",
+      "rent-split-calculator",
+      "prorated-rent-calculator",
+      "electricity-cost-calculator",
+    ],
+  },
+  {
     slug: "utm-link-builder",
     category: "web",
     icon: "link-2",
@@ -444860,6 +444998,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "random-name-generator",
       "fancy-text-generator",
       "random-password-generator",
+    ],
+  },
+  "utility-bill-splitter": {
+    slug: "utility-bill-splitter",
+    category: "finance",
+    icon: "receipt-text",
+    tags: [
+      "utility bill splitter",
+      "split utilities by days",
+      "roommate bills",
+      "electricity bill",
+      "water bill",
+      "prorate utilities",
+      "move in",
+      "move out",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تقسيم فواتير الكهرباء والماء والغاز",
+        description:
+          "قسّم فاتورة الكهرباء أو الماء أو الغاز حسب تواريخ السكن والمغادرة. اعرف حصة كل ساكن وتحقّق من الأيام التي لم تُوزَّع تكلفتها وانسخ تفاصيل التقسيم.",
+      },
+      de: {
+        name: "Strom, Wasser und Gas in der WG aufteilen",
+        description:
+          "Teile die Rechnung nach Ein- und Auszugsdatum auf. Sieh nach, wer wie viel zahlt und für welche Tage niemand eingetragen ist. Kopiere die Aufstellung.",
+      },
+      en: {
+        name: "Utility Bill Splitter",
+        description:
+          "Split electricity, water or gas bills by move-in and move-out dates. See each roommate’s share, check uncovered days and copy a breakdown.",
+      },
+      es: {
+        name: "Calculadora para repartir facturas entre compañeros de piso",
+        description:
+          "Reparte la factura de luz, agua o gas según las fechas de entrada y salida. Consulta cuánto paga cada persona, revisa los días sin asignar y copia el desglose.",
+      },
+      fr: {
+        name: "Calculateur de partage des factures en colocation",
+        description:
+          "Répartissez les factures d’électricité, d’eau ou de gaz selon les dates d’arrivée et de départ. Consultez la part de chacun, vérifiez les jours sans occupant et copiez le détail.",
+      },
+      he: {
+        name: "מחשבון חלוקת חשבונות בין שותפים לדירה",
+        description:
+          "חלקו חשבונות חשמל, מים או גז לפי תאריכי הכניסה והעזיבה. בדקו כמה כל שותף צריך לשלם, מצאו ימים שהעלות שלהם לא חולקה והעתיקו את הפירוט.",
+      },
+      hi: {
+        name: "बिजली, पानी और गैस का बिल बाँटने का कैलकुलेटर",
+        description:
+          "घर में आने और घर छोड़ने की तारीखों के हिसाब से बिजली, पानी या गैस का बिल बाँटें। हर रूममेट का हिस्सा और जिन दिनों का खर्च नहीं बँटा है, वे देखें और हिसाब कॉपी करें।",
+      },
+      id: {
+        name: "Kalkulator Patungan Tagihan Listrik, Air, dan Gas",
+        description:
+          "Bagi tagihan listrik, air, atau gas sesuai tanggal masuk dan pindah keluar. Lihat bagian tiap penghuni, periksa hari yang biayanya belum terbagi, lalu salin rinciannya.",
+      },
+      it: {
+        name: "Calcolatore per dividere le bollette tra coinquilini",
+        description:
+          "Dividi le bollette di luce, acqua e gas in base alle date di ingresso e di uscita. Verifica la quota di ciascuno e i giorni senza occupanti, poi copia il riepilogo.",
+      },
+      ja: {
+        name: "水道光熱費の日割り・割り勘計算ツール",
+        description:
+          "入居日と退去日に合わせて電気代・水道代・ガス代を日割りで分担。ルームメイトごとの負担額と未割り当ての日を確認し、内訳をコピーできます。",
+      },
+      ko: {
+        name: "룸메이트 공과금 정산 계산기",
+        description:
+          "입주일과 퇴거일에 따라 전기·수도·가스 요금을 나눠 보세요. 각자 낼 금액과 부담할 사람이 없는 날짜를 확인하고 정산 내역을 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Pembahagian Bil Utiliti",
+        description:
+          "Bahagikan bil elektrik, air atau gas mengikut tarikh masuk dan keluar rumah. Semak bahagian setiap penghuni dan hari yang kosnya belum dibahagikan, kemudian salin pecahan bil.",
+      },
+      nl: {
+        name: "Gas, water en licht verdelen onder huisgenoten",
+        description:
+          "Verdeel de rekening op basis van verhuisdatums. Bekijk wat iedere huisgenoot betaalt en voor welke dagen niemand is ingevuld. Kopieer het overzicht.",
+      },
+      no: {
+        name: "Del strømregningen i kollektivet",
+        description:
+          "Fordel regningen for strøm, vann eller gass etter inn- og utflyttingsdato. Se hva hver person skal betale, sjekk dager uten beboere og kopier oversikten.",
+      },
+      pl: {
+        name: "Kalkulator podziału rachunków za media",
+        description:
+          "Podziel rachunek za prąd, wodę lub gaz według dat wprowadzenia się i wyprowadzki. Sprawdź kwoty dla współlokatorów i dni bez lokatorów. Skopiuj rozliczenie.",
+      },
+      pt: {
+        name: "Calculadora para dividir contas da casa",
+        description:
+          "Divida as contas de luz, água ou gás pelas datas de entrada e saída dos moradores. Veja a parte de cada um, confira os dias sem moradores e copie o resumo.",
+      },
+      ru: {
+        name: "Калькулятор разделения коммунальных платежей",
+        description:
+          "Разделите плату за свет, воду или газ по датам въезда и выезда. Узнайте долю каждого жильца, проверьте дни без жильцов и скопируйте расчёт.",
+      },
+      sv: {
+        name: "Dela elräkningen efter antal boende per dag",
+        description:
+          "Fördela kostnaden för el, vatten eller gas efter in- och utflyttningsdatum. Se vad var och en ska betala, hitta dagar utan boende och kopiera sammanställningen.",
+      },
+      th: {
+        name: "เครื่องคำนวณหารค่าน้ำค่าไฟตามวันเข้าพัก",
+        description:
+          "หารค่าไฟ ค่าน้ำ หรือค่าแก๊สตามวันย้ายเข้าและย้ายออก ดูยอดที่รูมเมตแต่ละคนต้องจ่าย ตรวจสอบวันที่ไม่มีคนรับผิดชอบค่าใช้จ่าย แล้วคัดลอกรายละเอียดได้",
+      },
+      tr: {
+        name: "Ev Arkadaşları İçin Fatura Bölüştürme",
+        description:
+          "Elektrik, su veya doğal gaz faturasını eve giriş ve çıkış tarihlerine göre bölüştürün. Herkesin payını görün, evin boş kaldığı günleri kontrol edin ve dökümü kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ chia tiền điện nước theo ngày ở",
+        description:
+          "Chia tiền điện, nước hoặc gas theo ngày chuyển vào và chuyển đi. Xem số tiền từng người ở ghép phải trả, kiểm tra những ngày chưa có người trả và sao chép bảng chi tiết.",
+      },
+      "zh-CN": {
+        name: "合租水电费分摊计算器",
+        description:
+          "按入住和搬出日期分摊电费、水费或燃气费。查看每位室友应付的金额，找出无人分摊的日期，一键复制明细。",
+      },
+      "zh-TW": {
+        name: "合租水電費分攤計算機",
+        description:
+          "依入住和搬出日期分攤電費、水費或瓦斯費。查看每位室友的應付金額，找出沒人分攤的日期，還能複製明細。",
+      },
+    },
+    relatedTools: [
+      "bill-splitter",
+      "rent-split-calculator",
+      "prorated-rent-calculator",
+      "electricity-cost-calculator",
     ],
   },
   "utm-link-builder": {

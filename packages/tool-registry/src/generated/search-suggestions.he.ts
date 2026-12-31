@@ -7918,6 +7918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "username-generator",
   },
   {
+    category: "finance",
+    name: "מחשבון חלוקת חשבונות בין שותפים לדירה",
+    slug: "utility-bill-splitter",
+  },
+  {
     category: "web",
     name: "מחולל קישורי UTM",
     slug: "utm-link-builder",

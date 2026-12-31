@@ -7918,6 +7918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "username-generator",
   },
   {
+    category: "finance",
+    name: "Công cụ chia tiền điện nước theo ngày ở",
+    slug: "utility-bill-splitter",
+  },
+  {
     category: "web",
     name: "Công cụ tạo liên kết UTM",
     slug: "utm-link-builder",
