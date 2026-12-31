@@ -14,5 +14,6 @@
   "length": "Gunakan maksimal 16 karakter per nama.",
   "limit": "Masukkan maksimal enam ulang tahun per bulan.",
   "line": "Baris {n}",
-  "fix": "Periksa entri yang disorot sebelum mencetak."
+  "fix": "Periksa entri yang disorot sebelum mencetak.",
+  "undo": "Urungkan penghapusan"
 }

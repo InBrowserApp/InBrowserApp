@@ -14,5 +14,6 @@
   "length": "Använd högst 16 tecken per namn.",
   "limit": "Ange högst sex födelsedagar per månad.",
   "line": "Rad {n}",
-  "fix": "Kontrollera de markerade raderna före utskrift."
+  "fix": "Kontrollera de markerade raderna före utskrift.",
+  "undo": "Ångra rensning"
 }

@@ -14,5 +14,6 @@
   "length": "Her ad için en fazla 16 karakter kullanın.",
   "limit": "Her ay için en fazla altı doğum günü girin.",
   "line": "Satır {n}",
-  "fix": "Yazdırmadan önce vurgulanan satırları kontrol edin."
+  "fix": "Yazdırmadan önce vurgulanan satırları kontrol edin.",
+  "undo": "Silmeyi geri al"
 }

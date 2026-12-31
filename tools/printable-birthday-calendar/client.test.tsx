@@ -25,11 +25,19 @@ test("orders birthdays without losing ties, leap days or native digits", () => {
   })
 })
 test("reports the first invalid line including blank lines and rejects overflow", () => {
-  for (const line of ["8", "Alex", "8/5 Alex", "12 "])
+  for (const line of [
+    "8",
+    "Alex",
+    "8/5 Alex",
+    "12 ",
+    "8 \u200b\u200d",
+    "8 \u2800",
+  ])
     expect(parseMonth("\n" + line, 31).issue).toEqual({
       line: 2,
       reason: "format",
     })
+  expect(parseMonth("8 A\u200dB", 31).entries[0]?.name).toBe("A\u200dB")
   expect(parseMonth("00 Alex", 31).issue?.reason).toBe("day")
   expect(parseMonth("3 " + "李".repeat(17), 31).issue?.reason).toBe("length")
   expect(
@@ -62,4 +70,9 @@ test("prints a blank or sorted sheet and points to the invalid month", () => {
   expect(document.activeElement).toBe(box)
   click(m.clear)
   expect(sheet.querySelector("bdi")?.textContent).toBe("")
+  click(m.undo)
+  expect((box as HTMLTextAreaElement).value).toBe("30 Lee")
+  click(m.clear)
+  fireEvent.change(box, { target: { value: "28 Kim" } })
+  expect(screen.queryByRole("button", { name: m.undo })).toBeNull()
 })

@@ -1,6 +1,9 @@
+export const linesPerMonth = 6
 export const days = [31, 29, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31]
 type Entry = { day: number; name: string }
 type Issue = { line: number; reason: "format" | "day" | "length" | "limit" }
+
+const visible = /[^\s\u2800\p{Cc}\p{Default_Ignorable_Code_Point}]/u
 
 function digit(s: string) {
   const value = s.charCodeAt(0)
@@ -18,10 +21,11 @@ export function parseMonth(
     const line = index + 1
     const trimmed = raw.trim()
     if (!trimmed) continue
-    if (entries.length === 6)
+    if (entries.length === linesPerMonth)
       return { entries, issue: { line, reason: "limit" } }
     const match = /^(\p{Nd}{1,2})\s+(.+)$/u.exec(trimmed)
-    if (!match) return { entries, issue: { line, reason: "format" } }
+    if (!match || !visible.test(match[2]!))
+      return { entries, issue: { line, reason: "format" } }
     const day = Number(match[1]!.replace(/\p{Nd}/gu, digit))
     if (!day || day > lastDay)
       return { entries, issue: { line, reason: "day" } }

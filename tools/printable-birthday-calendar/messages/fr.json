@@ -14,5 +14,6 @@
   "length": "Limitez chaque nom à 16 caractères.",
   "limit": "Saisissez six anniversaires au maximum par mois.",
   "line": "Ligne {n}",
-  "fix": "Vérifiez les saisies en surbrillance avant d’imprimer."
+  "fix": "Vérifiez les saisies en surbrillance avant d’imprimer.",
+  "undo": "Annuler l’effacement"
 }

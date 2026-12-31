@@ -14,5 +14,6 @@
   "length": "Usa un máximo de 16 caracteres por nombre.",
   "limit": "Añade como máximo seis cumpleaños por mes.",
   "line": "Línea {n}",
-  "fix": "Revisa las entradas resaltadas antes de imprimir."
+  "fix": "Revisa las entradas resaltadas antes de imprimir.",
+  "undo": "Deshacer borrado"
 }

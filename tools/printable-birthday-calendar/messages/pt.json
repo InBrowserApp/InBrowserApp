@@ -14,5 +14,6 @@
   "length": "Use até 16 caracteres por nome.",
   "limit": "Inclua no máximo seis aniversários por mês.",
   "line": "Linha {n}",
-  "fix": "Confira os dados destacados antes de imprimir."
+  "fix": "Confira os dados destacados antes de imprimir.",
+  "undo": "Desfazer limpeza"
 }

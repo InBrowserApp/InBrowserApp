@@ -14,5 +14,6 @@
   "length": "Gunakan maksimum 16 aksara bagi setiap nama.",
   "limit": "Masukkan sehingga enam hari lahir bagi setiap bulan.",
   "line": "Baris {n}",
-  "fix": "Semak entri yang diserlahkan sebelum mencetak."
+  "fix": "Semak entri yang diserlahkan sebelum mencetak.",
+  "undo": "Buat asal pemadaman"
 }

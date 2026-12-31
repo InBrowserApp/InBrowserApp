@@ -14,5 +14,6 @@
   "length": "Tên dài tối đa 16 ký tự.",
   "limit": "Mỗi tháng nhập tối đa 6 người.",
   "line": "Dòng {n}",
-  "fix": "Kiểm tra các mục được tô sáng trước khi in."
+  "fix": "Kiểm tra các mục được tô sáng trước khi in.",
+  "undo": "Hoàn tác xóa"
 }

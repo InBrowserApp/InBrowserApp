@@ -2,8 +2,8 @@ import { useEffect, useId, useMemo, useState } from "react"
 import { createPortal } from "react-dom"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Textarea } from "@workspace/ui/components/ui/textarea"
-import { Printer, BookOpen, Eraser } from "@workspace/ui/icons"
-import { days, parseMonth } from "./core/birthdays"
+import { Printer, BookOpen, Eraser, Undo2 } from "@workspace/ui/icons"
+import { days, linesPerMonth, parseMonth } from "./core/birthdays"
 import type english from "./messages/en.json"
 import "./print.css"
 export type Messages = typeof english
@@ -22,6 +22,7 @@ export default function BirthdayCalendar({
   useEffect(() => setReady(true), [])
   const id = useId()
   const [values, setValues] = useState(blank)
+  const [cleared, setCleared] = useState<string[]>()
   const [paper, setPaper] = useState("A4")
   const months = useMemo(() => {
     const fmt = new Intl.DateTimeFormat(lang, {
@@ -58,6 +59,7 @@ export default function BirthdayCalendar({
           variant="outline"
           className={action}
           onClick={() => {
+            setCleared(empty ? undefined : values)
             setValues(
               empty
                 ? [m.second + "\n" + m.sample, m.leap, ...blank.slice(2)]
@@ -78,6 +80,20 @@ export default function BirthdayCalendar({
           {m.print}
         </Button>
       </div>
+      {cleared && (
+        <Button
+          variant="outline"
+          className={action + " justify-self-start"}
+          onClick={() => {
+            setValues(cleared)
+            setCleared(undefined)
+            focus(0)
+          }}
+        >
+          <Undo2 />
+          {m.undo}
+        </Button>
+      )}
       {invalid === -1 ? (
         <p className="text-sm text-muted-foreground">{m.hint}</p>
       ) : (
@@ -107,11 +123,12 @@ export default function BirthdayCalendar({
                 className="min-h-28 resize-y leading-6 md:text-base"
                 aria-invalid={!!issue}
                 aria-describedby={issue ? name + "error" : undefined}
-                onChange={(e) =>
+                onChange={(e) => {
+                  setCleared(undefined)
                   setValues(
                     values.map((v, j) => (i === j ? e.target.value : v))
                   )
-                }
+                }}
               />
               {issue && (
                 <p
@@ -137,7 +154,7 @@ export default function BirthdayCalendar({
                   {months.map((month, i) => (
                     <section key={i}>
                       <h2>{month}</h2>
-                      {Array.from({ length: 6 }, (_, j) => {
+                      {Array.from({ length: linesPerMonth }, (_, j) => {
                         const entry = lists[i]!.entries[j]
                         return (
                           <div key={j}>

@@ -14,5 +14,6 @@
   "length": "Imię może mieć maksymalnie 16 znaków.",
   "limit": "W każdym miesiącu możesz wpisać maksymalnie sześć osób.",
   "line": "Wiersz {n}",
-  "fix": "Przed wydrukiem sprawdź zaznaczone wpisy."
+  "fix": "Przed wydrukiem sprawdź zaznaczone wpisy.",
+  "undo": "Cofnij usunięcie"
 }

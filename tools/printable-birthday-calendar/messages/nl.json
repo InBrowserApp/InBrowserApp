@@ -14,5 +14,6 @@
   "length": "Gebruik maximaal 16 tekens per naam.",
   "limit": "Vul maximaal zes verjaardagen per maand in.",
   "line": "Regel {n}",
-  "fix": "Controleer de gemarkeerde regels voordat je afdrukt."
+  "fix": "Controleer de gemarkeerde regels voordat je afdrukt.",
+  "undo": "Wissen ongedaan maken"
 }

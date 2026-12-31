@@ -14,5 +14,6 @@
   "length": "Bruk opptil 16 tegn per navn.",
   "limit": "Legg inn høyst seks bursdager per måned.",
   "line": "Linje {n}",
-  "fix": "Sjekk de markerte linjene før du skriver ut."
+  "fix": "Sjekk de markerte linjene før du skriver ut.",
+  "undo": "Angre sletting"
 }

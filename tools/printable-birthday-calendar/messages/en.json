@@ -14,5 +14,6 @@
   "length": "Use up to 16 characters for the name.",
   "limit": "Use at most six birthdays per month.",
   "line": "Line {n}",
-  "fix": "Check the highlighted entries before printing."
+  "fix": "Check the highlighted entries before printing.",
+  "undo": "Undo clear"
 }

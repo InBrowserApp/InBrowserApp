@@ -14,5 +14,6 @@
   "length": "Verwende höchstens 16 Zeichen pro Name.",
   "limit": "Trage höchstens sechs Geburtstage pro Monat ein.",
   "line": "Zeile {n}",
-  "fix": "Prüfe vor dem Drucken die markierten Einträge."
+  "fix": "Prüfe vor dem Drucken die markierten Einträge.",
+  "undo": "Löschen rückgängig machen"
 }

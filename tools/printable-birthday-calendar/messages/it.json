@@ -14,5 +14,6 @@
   "length": "Usa al massimo 16 caratteri per nome.",
   "limit": "Inserisci al massimo sei compleanni per mese.",
   "line": "Riga {n}",
-  "fix": "Controlla le voci evidenziate prima di stampare."
+  "fix": "Controlla le voci evidenziate prima di stampare.",
+  "undo": "Annulla cancellazione"
 }
