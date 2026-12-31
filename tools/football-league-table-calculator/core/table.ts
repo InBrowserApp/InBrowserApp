@@ -1,5 +1,6 @@
 import { parseDecimalText } from "@workspace/localized-number"
 import { writeCsv } from "@workspace/record-csv"
+import { guardCsvDelimiters } from "@workspace/record-csv/preview"
 import type english from "../messages/en.json"
 
 export type Scores = Record<string, [string, string]>
@@ -22,6 +23,7 @@ type Match = {
   a: number
   b: number
   score: [string, string]
+  invalid?: [boolean, boolean]
   issue?: "invalid" | "partial"
 }
 
@@ -79,9 +81,14 @@ export function standings(count: number, scores: Scores, lang: string) {
       matches.push(match)
       const x = goals(match.score[0], lang)
       const y = goals(match.score[1], lang)
-      if (Number.isNaN(x) || Number.isNaN(y)) match.issue = "invalid"
-      else if (x === null || y === null) {
-        if (x !== y) match.issue = "partial"
+      if (Number.isNaN(x) || Number.isNaN(y)) {
+        match.issue = "invalid"
+        match.invalid = [Number.isNaN(x), Number.isNaN(y)]
+      } else if (x === null || y === null) {
+        if (x !== y) {
+          match.issue = "partial"
+          match.invalid = [x === null, y === null]
+        }
       } else {
         record(rows[a]!, x, y)
         record(rows[b]!, y, x)
@@ -102,9 +109,9 @@ export function csv(rows: Row[], names: string[], m: typeof english) {
     [m.rank, m.team, ...columns.map((key) => m[key])],
     rows.map((row) => [
       row.rank,
-      names[row.index]!,
+      guardCsvDelimiters(names[row.index]!),
       ...columns.map((key) => row[key]),
     ]),
-    /^[=+@\-\t\r\n]/
+    /^[\s\p{Default_Ignorable_Code_Point}]*[=+@\-＝＋＠－]/u
   )
 }

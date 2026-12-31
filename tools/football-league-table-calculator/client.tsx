@@ -33,15 +33,29 @@ export default function LeagueTable({
   const defaults = Array.from({ length: count }, (_, i) =>
     m.defaultName.replace("{number}", number.format(i + 1))
   )
-  const teams = defaults.map((name, i) => names[i]?.trim() || name)
+  const teams = defaults.map((name, i) => {
+    const input = names[i]?.trim() ?? ""
+    return /[^\s\u2800\p{Cc}\p{Default_Ignorable_Code_Point}]/u.test(input)
+      ? input
+      : name
+  })
   const normalized = teams.map((name) =>
-    name.normalize().toLocaleLowerCase(lang)
+    name
+      .replace(/[\u2800\p{Cc}\p{Default_Ignorable_Code_Point}]/gu, "")
+      .trim()
+      .normalize()
+      .toLocaleLowerCase(lang)
   )
   const duplicate = new Set(normalized).size < count
   const { rows, matches, done } = standings(count, scores, lang)
   const pending = matches.some((match) => match.issue)
-  const entered = matches.some((match) => match.score.some(Boolean))
+  const visibleCount = matches.filter(({ key }) => scores[key]).length
   const total = matches.length
+  const backToTable = count > 4 && (
+    <a className="text-sm underline lg:hidden" href={"#" + id + "table"}>
+      {m.table} ↑
+    </a>
+  )
   function download() {
     downloadBlob(
       new Blob(["\uFEFF", csv(rows, teams, m)], {
@@ -82,7 +96,7 @@ export default function LeagueTable({
             >
               {m.undo}
             </Button>
-          ) : entered ? (
+          ) : visibleCount > 0 ? (
             <Button
               variant="outline"
               className={action}
@@ -132,8 +146,7 @@ export default function LeagueTable({
             {m.duplicate}
           </p>
         )}
-        {Object.keys(scores).length >
-          matches.filter((match) => scores[match.key]).length && (
+        {Object.keys(scores).length > visibleCount && (
           <p className="text-sm text-muted-foreground">{m.resize}</p>
         )}
       </div>
@@ -144,17 +157,10 @@ export default function LeagueTable({
         >
           <div className="flex items-center justify-between gap-2">
             <h2 className="font-semibold">{m.matches}</h2>
-            {count > 4 && (
-              <a
-                className="text-sm underline lg:hidden"
-                href={"#" + id + "table"}
-              >
-                {m.table} ↑
-              </a>
-            )}
+            {backToTable}
           </div>
           <div className="grid gap-3">
-            {matches.map(({ a, b, key, score, issue }) => {
+            {matches.map(({ a, b, key, score, issue, invalid }) => {
               function field(side: 0 | 1) {
                 const team = teams[side === 0 ? a : b]!
                 const opponent = teams[side === 0 ? b : a]!
@@ -166,14 +172,16 @@ export default function LeagueTable({
                     aria-label={m.score
                       .replace("{team}", () => team)
                       .replace("{opponent}", () => opponent)}
-                    aria-invalid={!!issue}
-                    aria-describedby={issue ? id + key : undefined}
+                    aria-invalid={invalid?.[side]}
+                    aria-describedby={invalid?.[side] ? id + key : undefined}
                     placeholder="–"
                     value={score[side]}
                     onChange={(event) => {
                       const next: [string, string] = [...score]
                       next[side] = event.target.value
-                      setScores({ ...scores, [key]: next })
+                      const updated = { ...scores, [key]: next }
+                      if (!next.some(Boolean)) delete updated[key]
+                      setScores(updated)
                       setUndo(undefined)
                     }}
                   />
@@ -200,6 +208,7 @@ export default function LeagueTable({
               )
             })}
           </div>
+          {backToTable}
         </section>
         <section
           id={id + "table"}

@@ -1,16 +1,15 @@
 import { columns, type Row } from "./core/table"
 import type english from "./messages/en.json"
-const short = [
-  "pShort",
-  "wShort",
-  "dShort",
-  "lShort",
-  "gfShort",
-  "gaShort",
-  "gdShort",
-  "ptsShort",
-] as const
-
+const short = {
+  played: "pShort",
+  wins: "wShort",
+  draws: "dShort",
+  losses: "lShort",
+  gf: "gfShort",
+  ga: "gaShort",
+  gd: "gdShort",
+  points: "ptsShort",
+} as const
 export function StandingsTable({
   rows,
   teams,
@@ -36,14 +35,14 @@ export function StandingsTable({
               #
             </th>
             <th className="w-full px-2 py-2 text-start">{m.team}</th>
-            {columns.map((key, i) => (
+            {columns.map((key) => (
               <th
                 key={key}
                 className="px-1 py-2 whitespace-nowrap sm:px-2"
                 aria-label={m[key]}
               >
                 <abbr className="no-underline" title={m[key]}>
-                  {m[short[i]!]}
+                  {m[short[key]]}
                 </abbr>
               </th>
             ))}
@@ -64,7 +63,7 @@ export function StandingsTable({
               >
                 <bdi>{teams[row.index]}</bdi>
               </th>
-              {columns.map((key, i) => (
+              {columns.map((key) => (
                 <td
                   key={key}
                   className="px-1 py-2 whitespace-nowrap last:bg-muted last:font-bold max-[440px]:px-0 max-[440px]:py-1 max-[440px]:last:col-span-2 max-[440px]:last:col-start-6 max-[440px]:last:row-start-1 max-[440px]:last:rounded sm:px-2"
@@ -77,7 +76,7 @@ export function StandingsTable({
                         : "block text-muted-foreground min-[440px]:hidden"
                     }
                   >
-                    {key === "points" ? m.points : m[short[i]!]}
+                    {key === "points" ? m.points : m[short[key]]}
                   </span>
                   <bdi dir="ltr">
                     {key === "gd" && row.gd > 0 ? "+" : ""}
