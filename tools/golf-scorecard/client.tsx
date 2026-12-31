@@ -13,6 +13,10 @@ const control =
 const action = "min-h-11 h-auto max-w-full whitespace-normal"
 const bar = "flex flex-wrap items-center justify-between gap-2"
 
+function replaceAt<T>(items: T[], index: number, value: T) {
+  return items.map((v, i) => (i === index ? value : v))
+}
+
 export default function GolfScorecard({
   lang,
   messages: m,
@@ -127,27 +131,25 @@ export default function GolfScorecard({
             </tr>
           </thead>
           <tbody aria-live="polite">
-            {players.map((p, i) => (
+            {totals.map((values, i) => (
               <tr key={i} className="border-t">
                 <th scope="row" className="py-2 font-normal">
                   <Input
                     className="h-11 min-w-0 px-2 md:text-base"
                     aria-label={label(i)}
-                    placeholder={label(i)}
+                    placeholder={"#" + num(i + 1)}
                     autoComplete="off"
                     maxLength={32}
-                    dir="auto"
+                    dir={round.names[i] ? "auto" : "ltr"}
                     value={round.names[i]}
                     onChange={(e) =>
                       edit({
-                        names: round.names.map((v, j) =>
-                          i === j ? e.target.value : v
-                        ),
+                        names: replaceAt(round.names, i, e.target.value),
                       })
                     }
                   />
                 </th>
-                {totals[i]!.map((v, j) => (
+                {values.map((v, j) => (
                   <td
                     key={j}
                     className={j === 0 ? "" : "text-base font-semibold"}
@@ -166,7 +168,18 @@ export default function GolfScorecard({
       </div>
       {invalid && (
         <p className="text-destructive" id={error} role="alert">
-          {m.invalid}
+          <button
+            type="button"
+            className="text-start underline underline-offset-4"
+            onClick={(e) =>
+              e.currentTarget
+                .closest("fieldset")
+                ?.querySelector<HTMLInputElement>('input[aria-invalid="true"]')
+                ?.focus()
+            }
+          >
+            {m.invalid}
+          </button>
         </p>
       )}
       <div className="rounded-xl border">
@@ -192,7 +205,16 @@ export default function GolfScorecard({
                   className="px-1 font-medium last:rounded-se-xl"
                 >
                   <div className="line-clamp-2" title={v}>
-                    <bdi>{v}</bdi>
+                    {v === label(i) ? (
+                      <>
+                        <bdi className="sm:hidden" dir="ltr">
+                          #{num(i + 1)}
+                        </bdi>
+                        <span className="sr-only sm:not-sr-only">{v}</span>
+                      </>
+                    ) : (
+                      <bdi>{v}</bdi>
+                    )}
                   </div>
                 </th>
               ))}
@@ -215,8 +237,10 @@ export default function GolfScorecard({
                         value={round.pars[i]}
                         onChange={(e) =>
                           edit({
-                            pars: round.pars.map((n, k) =>
-                              i === k ? Number(e.target.value) : n
+                            pars: replaceAt(
+                              round.pars,
+                              i,
+                              Number(e.target.value)
                             ),
                           })
                         }
@@ -242,12 +266,10 @@ export default function GolfScorecard({
                           value={round.scores[i]![j]}
                           onChange={(e) =>
                             edit({
-                              scores: round.scores.map((r, k) =>
-                                i === k
-                                  ? r.map((a, l) =>
-                                      l === j ? e.target.value : a
-                                    )
-                                  : r
+                              scores: replaceAt(
+                                round.scores,
+                                i,
+                                replaceAt(round.scores[i]!, j, e.target.value)
                               ),
                             })
                           }

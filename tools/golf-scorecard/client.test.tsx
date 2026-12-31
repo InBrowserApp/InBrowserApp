@@ -25,15 +25,15 @@ test("compares only played holes with each player's par and separates nines", ()
     ["3/18", "12", "0"],
     ["2/18", "5", "-4"],
   ])
-  expect(result.copy).toContain("Holes 10–18 ·  · 4 · 2")
+  expect(result.copy).toContain("Holes 10–18 · — · 4 · 2")
   expect(scorecard({ ...round, holes: 9 }, "en", m).totals[0]).toEqual([
     "2/9",
     "8",
     "+1",
   ])
   round.scores[10]![0] = "100"
-  expect(summarize(round, "en").invalid).toBe(true)
-  expect(summarize({ ...round, holes: 9 }, "en").invalid).toBe(false)
+  expect(summarize(round).invalid).toBe(true)
+  expect(summarize({ ...round, holes: 9 }).invalid).toBe(false)
 })
 test("limits saved data to a valid card shape", () => {
   for (const invalid of [
@@ -69,6 +69,8 @@ test("copies a partial card, handles corrections and restores hidden scores on r
     "disabled",
     true
   )
+  click(m.invalid)
+  expect(document.activeElement).toBe(screen.getByLabelText("Hole 2 · Jo"))
   change("Hole 2 · Jo", "")
   click(m.clear)
   expect(screen.getByLabelText("Hole 1 · Jo")).toHaveProperty("value", "")
@@ -99,3 +101,26 @@ test.each(["getItem", "setItem"])(
     expect(screen.getByText("-1")).toBeTruthy()
   }
 )
+
+test("keeps native strokes across languages and isolates mixed-direction clipboard cells", () => {
+  const round = structuredClone(initial)
+  round.players = 4
+  round.scores[0] = ["٥", "४", "๓", "۴"]
+  round.names = ["Sam", "Jo", "Ari", "Max"]
+  const saved = restore(JSON.stringify(round))
+  expect(scorecard(saved, "en", m).players.map((p) => p.total)).toEqual([
+    5, 4, 3, 4,
+  ])
+  saved.names[1] = "يوسف"
+  expect(scorecard(saved, "en", m).copy).toContain("\u2066\u2068Sam\u2069")
+  const card = scorecard(saved, "ar", m)
+  expect(card.copy).toContain("\u2067\u2068Sam\u2069 · ")
+  expect(card.copy).toContain("\u2068+" + card.num(1) + "\u2069\u2069")
+  saved.names = ["\u200b", "Sam", "Sam", "\u202eJo"]
+  expect(scorecard(saved, "en", m).names).toEqual([
+    "#1 Player 1",
+    "#2 Sam",
+    "#3 Sam",
+    "#4 Jo",
+  ])
+})

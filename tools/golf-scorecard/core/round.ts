@@ -1,5 +1,4 @@
 import type english from "../messages/en.json"
-import { parseDecimalText } from "@workspace/localized-number"
 
 export const initial = {
   holes: 18,
@@ -40,26 +39,19 @@ export function restore(raw: string | null): Round {
   }
   return initial
 }
-function strokes(raw: string, lang: string) {
-  const value = parseDecimalText(
-    raw.replace(/[０-９]/g, (c) => c.normalize("NFKC")),
-    lang,
-    { allowGrouping: false }
-  )
-  if (value.kind === "empty") return null
-  if (
-    value.kind === "valid" &&
-    /^\d+$/.test(value.value) &&
-    Number(value.value) >= 1 &&
-    Number(value.value) <= 99
-  )
-    return Number(value.value)
-  return NaN
+// Scores in this tab stay readable even if the player switches languages.
+function strokes(raw: string) {
+  const digits = raw
+    .trim()
+    .replace(/[０-９٠-٩۰-۹๐-๙]/g, (d) => String(d.charCodeAt(0) & 15))
+    .replace(/[०-९]/g, (d) => String(d.charCodeAt(0) - 0x966))
+  if (!digits) return null
+  return /^0*[1-9]\d?$/.test(digits) ? Number(digits) : NaN
 }
-export function summarize(round: Round, lang: string) {
+export function summarize(round: Round) {
   const rows = round.scores
     .slice(0, round.holes)
-    .map((row) => row.slice(0, round.players).map((raw) => strokes(raw, lang)))
+    .map((row) => row.slice(0, round.players).map(strokes))
   const players = round.names.slice(0, round.players).map((name, j) => {
     let played = 0,
       par = 0,
@@ -75,7 +67,7 @@ export function summarize(round: Round, lang: string) {
     })
     const total = front + back
     return {
-      name: name.trim(),
+      name: name.replace(/[\p{Cc}\p{Bidi_Control}\u2028\u2029]/gu, "").trim(),
       played,
       front,
       back,
@@ -87,10 +79,26 @@ export function summarize(round: Round, lang: string) {
 }
 
 export function scorecard(round: Round, lang: string, m: typeof english) {
-  const { players, rows, invalid } = summarize(round, lang)
+  const { players, rows, invalid } = summarize(round)
   const num = new Intl.NumberFormat(lang, { useGrouping: false }).format
   const label = (i: number) => m.name.replace("{n}", num(i + 1))
-  const names = players.map((p, i) => p.name || label(i))
+  const names = players.map(({ name }, i) =>
+    /[^\s\u2800\p{Default_Ignorable_Code_Point}]/u.test(name) ? name : label(i)
+  )
+  const duplicate = new Set(names).size !== names.length
+  if (duplicate)
+    names.forEach((v, i) => {
+      names[i] = "#" + num(i + 1) + " " + v
+    })
+  // Keep player columns and signs aligned when pasted into a bidi paragraph.
+  const rtl = lang === "ar" || lang === "he"
+  const isolate =
+    rtl || /[\p{Script=Arabic}\p{Script=Hebrew}]/u.test(names.join(""))
+  function line(row: string[]) {
+    if (!isolate) return row.join(" · ")
+    const cells = row.map((v) => "\u2068" + v + "\u2069")
+    return (rtl ? "\u2067" : "\u2066") + cells.join(" · ") + "\u2069"
+  }
   const value = (n: number) => (n ? num(n) : "—")
   const totals = players.map((p) => [
     Number.isNaN(p.total) ? "—" : num(p.played) + "/" + num(round.holes),
@@ -106,7 +114,7 @@ export function scorecard(round: Round, lang: string, m: typeof english) {
       ? ""
       : [
           [m.player, m.played, m.total, m.relative],
-          ...totals.map((t, i) => [names[i], ...t]),
+          ...totals.map((t, i) => [names[i]!, ...t]),
           ...halves.flatMap((half, k) => [
             [m.hole, m.par, ...names],
             ...rows
@@ -116,10 +124,10 @@ export function scorecard(round: Round, lang: string, m: typeof english) {
                 num(round.pars[k * 9 + j]!),
                 ...row.map((n) => (n === null ? "—" : num(n))),
               ]),
-            [m[half], "", ...players.map((p) => value(p[half]))],
+            [m[half], "—", ...players.map((p) => value(p[half]))],
           ]),
         ]
-          .map((row) => row.join(" · "))
+          .map(line)
           .join("\n")
   return { players, rows, invalid, num, label, names, value, totals, copy }
 }
