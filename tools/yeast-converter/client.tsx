@@ -39,21 +39,21 @@ export default function YeastConverter({
   const { kind, text, unit, chart } = recipe
   const input = useRef<HTMLInputElement>(null)
   const id = useId()
-  const result = convert(text, kind, unit, chart, lang)
-  const invalid = !!text.trim() && !result
-  const formatted = result?.map(({ type, amounts }) => ({
+  const equivalent = convert(text, kind, unit, chart, lang)
+  const invalid = !!text.trim() && !equivalent
+  const rows = kinds.map((type) => ({
     type,
-    amounts: amounts.map(({ key, value }) => ({
+    amounts: units(type).map((key) => ({
       key,
-      label: display(value, key, lang),
+      label: equivalent ? display(equivalent(type, key), key, lang) : "–",
     })),
   }))
   const note = chart === "weight" ? m.weightNote : m.brandNote
-  const copy = formatted
+  const copy = equivalent
     ? [
         m[chart],
         note,
-        ...formatted.map(
+        ...rows.map(
           ({ type, amounts }) =>
             m[type] +
             " — " +
@@ -177,7 +177,7 @@ export default function YeastConverter({
         />
       </div>
       <div aria-live="polite" className="grid min-w-0 gap-3 md:grid-cols-3">
-        {kinds.map((type, i) => (
+        {rows.map(({ type, amounts }) => (
           <section
             key={type}
             className={
@@ -194,7 +194,7 @@ export default function YeastConverter({
               )}
             </h3>
             <dl className="grid gap-2 text-sm">
-              {units(type).map((key, j) => (
+              {amounts.map(({ key, label }) => (
                 <div
                   key={key}
                   className="flex flex-wrap items-baseline justify-between gap-1 first:mb-1 first:border-b first:pb-2"
@@ -207,9 +207,7 @@ export default function YeastConverter({
                         : "font-medium tabular-nums"
                     }
                   >
-                    <bdi dir="ltr">
-                      {formatted?.[i]!.amounts[j]!.label ?? "–"}
-                    </bdi>
+                    <bdi dir="ltr">{label}</bdi>
                   </dd>
                 </div>
               ))}

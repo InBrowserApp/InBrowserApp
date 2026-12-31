@@ -3,6 +3,8 @@ import { afterEach, expect, test } from "vitest"
 import Client from "./client"
 import {
   convert,
+  kinds,
+  units,
   display,
   type Kind,
   type Unit,
@@ -18,10 +20,20 @@ function values(
   chart: Chart = "weight",
   lang = "en"
 ) {
-  return convert(text, kind, unit, chart, lang)?.map((row) =>
-    row.amounts.map(({ key, value }) => display(value, key, lang))
+  const equivalent = convert(text, kind, unit, chart, lang)
+  return (
+    equivalent &&
+    kinds.map((type) =>
+      units(type).map((key) => display(equivalent(type, key), key, lang))
+    )
   )
 }
+test("preserves large weights and rounds decimal ties without binary conversion", () => {
+  expect(values("9007199254740993.005", "fresh", "grams")?.[0]?.[0]).toBe(
+    "9007199254740993.01"
+  )
+  expect(values("0.001005", "instant", "grams")?.[2]?.[0]).toBe("0.00101")
+})
 test("converts in either direction without rounding intermediate weights", () => {
   const rows = values("21", "fresh", "grams")
   expect(rows).toEqual([

@@ -1,3 +1,4 @@
+/// <reference lib="es2023.intl" />
 import {
   divideFractions as divide,
   fraction,
@@ -48,16 +49,8 @@ export function convert(
   if (!amount) return
   const weights = equivalents[chart]
   const scale = divide(multiply(amount, grams[unit]), weights[kind])
-  return kinds.map((type) => {
-    const mass = multiply(scale, weights[type])
-    return {
-      type,
-      amounts: units(type).map((key) => ({
-        key,
-        value: divide(mass, grams[key]),
-      })),
-    }
-  })
+  return (type: Kind, key: Unit) =>
+    divide(multiply(scale, weights[type]), grams[key])
 }
 
 export function display(value: Fraction, unit: Unit, lang: string) {
@@ -66,9 +59,18 @@ export function display(value: Fraction, unit: Unit, lang: string) {
     [2n, 3n, 4n, 8n].includes(value.denominator)
   )
     return formatRecipeQuantity(value)
-  const n = Number(value.numerator) / Number(value.denominator)
-  return n.toLocaleString(lang, {
+  // Keep one extra digit for Intl rounding without converting through binary floats.
+  const { numerator, denominator } = value
+  let scaled = numerator * 1000n
+  let places = 3
+  while (scaled > 0n && scaled < 1000n * denominator) {
+    scaled *= 10n
+    places++
+  }
+  return new Intl.NumberFormat(lang, {
     useGrouping: false,
-    ...(n < 1 ? { maximumSignificantDigits: 3 } : { maximumFractionDigits: 2 }),
-  })
+    ...(places > 3
+      ? { maximumSignificantDigits: 3 }
+      : { maximumFractionDigits: 2 }),
+  }).format(`${scaled / denominator}e-${places}` as `${number}`)
 }
