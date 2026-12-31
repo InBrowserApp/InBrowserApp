@@ -8518,6 +8518,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "yarn-calculator",
   },
   {
+    category: "web",
+    name: "YouTube-Abos als OPML exportieren",
+    slug: "youtube-subscriptions-to-opml",
+  },
+  {
     category: "video",
     name: "Statistik zum YouTube-Wiedergabeverlauf",
     slug: "youtube-watch-history-stats",

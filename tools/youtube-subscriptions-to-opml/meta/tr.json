@@ -1,0 +1,4 @@
+{
+  "name": "YouTube Aboneliklerini OPML’ye Dönüştür",
+  "description": "Google Takeout’tan aldığınız subscriptions.csv dosyasını RSS okuyucunuz için OPML’ye dönüştürün. Tarayıcıda YouTube kanallarını seçin, tekrarları kaldırın ve akış adreslerini kopyalayın."
+}

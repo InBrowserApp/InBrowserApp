@@ -1,0 +1,4 @@
+{
+  "name": "YouTube-Abos als OPML exportieren",
+  "description": "Wandle subscriptions.csv aus Google Takeout in OPML für deinen RSS-Reader um. Wähle YouTube-Kanäle aus, entferne Duplikate und kopiere Feed-URLs direkt im Browser."
+}

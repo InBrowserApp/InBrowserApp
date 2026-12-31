@@ -2230,6 +2230,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "yaml-to-json-converter": () => import("@tool/yaml-to-json-converter/page"),
   "yaml-to-toml-converter": () => import("@tool/yaml-to-toml-converter/page"),
   "yarn-calculator": () => import("@tool/yarn-calculator/page"),
+  "youtube-subscriptions-to-opml": () =>
+    import("@tool/youtube-subscriptions-to-opml/page"),
   "youtube-watch-history-stats": () =>
     import("@tool/youtube-watch-history-stats/page"),
   "youtube-watch-history-to-csv": () =>

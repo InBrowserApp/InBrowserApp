@@ -1,0 +1,4 @@
+{
+  "name": "Экспорт подписок YouTube в OPML",
+  "description": "Преобразуйте subscriptions.csv из Google Takeout в OPML для чтения RSS. Выберите каналы YouTube, удалите дубликаты и скопируйте адреса лент прямо в браузере."
+}

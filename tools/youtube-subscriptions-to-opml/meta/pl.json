@@ -1,0 +1,4 @@
+{
+  "name": "Eksport subskrypcji YouTube do OPML",
+  "description": "Zamień plik subscriptions.csv z Google Takeout na OPML do czytnika RSS. Wybierz kanały YouTube, usuń duplikaty i skopiuj adresy źródeł w przeglądarce."
+}

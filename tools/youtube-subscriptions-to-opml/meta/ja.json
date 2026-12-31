@@ -1,0 +1,4 @@
+{
+  "name": "YouTubeの登録チャンネルをOPMLに変換",
+  "description": "Google Takeoutのsubscriptions.csvをRSSリーダー用のOPMLに変換します。ブラウザー上でYouTubeのチャンネルを選び、重複を除いてフィードURLをコピーできます。"
+}

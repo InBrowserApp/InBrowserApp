@@ -1,0 +1,4 @@
+{
+  "name": "YouTube 订阅转 OPML",
+  "description": "将 Google Takeout 导出的 subscriptions.csv 转换为 RSS 阅读器可导入的 OPML 文件。在浏览器中选择 YouTube 频道、删除重复项并复制订阅源网址。"
+}

@@ -156678,6 +156678,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "youtube-subscriptions-to-opml",
+    language: "ar",
+  },
+  {
+    slug: "youtube-subscriptions-to-opml",
+    language: "de",
+  },
+  {
+    slug: "youtube-subscriptions-to-opml",
+    language: "en",
+  },
+  {
+    slug: "youtube-subscriptions-to-opml",
+    language: "es",
+  },
+  {
+    slug: "youtube-subscriptions-to-opml",
+    language: "fr",
+  },
+  {
+    slug: "youtube-subscriptions-to-opml",
+    language: "he",
+  },
+  {
+    slug: "youtube-subscriptions-to-opml",
+    language: "hi",
+  },
+  {
+    slug: "youtube-subscriptions-to-opml",
+    language: "id",
+  },
+  {
+    slug: "youtube-subscriptions-to-opml",
+    language: "it",
+  },
+  {
+    slug: "youtube-subscriptions-to-opml",
+    language: "ja",
+  },
+  {
+    slug: "youtube-subscriptions-to-opml",
+    language: "ko",
+  },
+  {
+    slug: "youtube-subscriptions-to-opml",
+    language: "ms",
+  },
+  {
+    slug: "youtube-subscriptions-to-opml",
+    language: "nl",
+  },
+  {
+    slug: "youtube-subscriptions-to-opml",
+    language: "no",
+  },
+  {
+    slug: "youtube-subscriptions-to-opml",
+    language: "pl",
+  },
+  {
+    slug: "youtube-subscriptions-to-opml",
+    language: "pt",
+  },
+  {
+    slug: "youtube-subscriptions-to-opml",
+    language: "ru",
+  },
+  {
+    slug: "youtube-subscriptions-to-opml",
+    language: "sv",
+  },
+  {
+    slug: "youtube-subscriptions-to-opml",
+    language: "th",
+  },
+  {
+    slug: "youtube-subscriptions-to-opml",
+    language: "tr",
+  },
+  {
+    slug: "youtube-subscriptions-to-opml",
+    language: "vi",
+  },
+  {
+    slug: "youtube-subscriptions-to-opml",
+    language: "zh-CN",
+  },
+  {
+    slug: "youtube-subscriptions-to-opml",
+    language: "zh-TW",
+  },
+  {
     slug: "youtube-watch-history-stats",
     language: "ar",
   },

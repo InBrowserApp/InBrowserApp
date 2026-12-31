@@ -1,0 +1,4 @@
+{
+  "name": "Konversi Langganan YouTube ke OPML",
+  "description": "Ubah subscriptions.csv dari Google Takeout menjadi OPML untuk pembaca RSS. Pilih channel YouTube, hapus duplikat, dan salin URL feed di browser."
+}

@@ -222496,6 +222496,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "youtube-subscriptions-to-opml",
+    category: "web",
+    secondaryCategories: ["spreadsheet"],
+    icon: "list-tree",
+    tags: [
+      "YouTube subscriptions to OPML",
+      "Google Takeout",
+      "subscriptions.csv",
+      "YouTube RSS feeds",
+      "Atom feeds",
+      "RSS reader",
+      "CSV to OPML",
+      "channel subscriptions",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل اشتراكات YouTube إلى OPML",
+        description:
+          "حوّل ملف subscriptions.csv من Google Takeout إلى OPML لقارئ خلاصات RSS. حدّد قنوات YouTube وأزل التكرارات وانسخ روابط الخلاصات في متصفحك.",
+      },
+      de: {
+        name: "YouTube-Abos als OPML exportieren",
+        description:
+          "Wandle subscriptions.csv aus Google Takeout in OPML für deinen RSS-Reader um. Wähle YouTube-Kanäle aus, entferne Duplikate und kopiere Feed-URLs direkt im Browser.",
+      },
+      en: {
+        name: "YouTube Subscriptions to OPML",
+        description:
+          "Convert subscriptions.csv from Google Takeout to OPML for your RSS reader. Select YouTube channels, remove duplicates and copy feed URLs in your browser.",
+      },
+      es: {
+        name: "Convertir suscripciones de YouTube a OPML",
+        description:
+          "Convierte el archivo subscriptions.csv de Google Takeout a OPML para tu lector RSS. Selecciona canales de YouTube, elimina duplicados y copia las URL de las fuentes RSS en el navegador.",
+      },
+      fr: {
+        name: "Convertir les abonnements YouTube en OPML",
+        description:
+          "Convertissez le fichier subscriptions.csv de Google Takeout en OPML pour votre lecteur RSS. Sélectionnez les chaînes YouTube, éliminez les doublons et copiez les URL des flux dans votre navigateur.",
+      },
+      he: {
+        name: "המרת הרשמות לערוצי YouTube ל־OPML",
+        description:
+          "המירו את הקובץ subscriptions.csv מ־Google Takeout לקובץ OPML לקורא ה־RSS שלכם. בחרו ערוצי YouTube, הסירו כפילויות והעתיקו כתובות פידים בדפדפן.",
+      },
+      hi: {
+        name: "YouTube सदस्यताओं को OPML में बदलें",
+        description:
+          "Google Takeout की subscriptions.csv फ़ाइल को अपने RSS रीडर के लिए OPML में बदलें। ब्राउज़र में YouTube चैनल चुनें, डुप्लिकेट हटाएँ और फ़ीड के URL कॉपी करें।",
+      },
+      id: {
+        name: "Konversi Langganan YouTube ke OPML",
+        description:
+          "Ubah subscriptions.csv dari Google Takeout menjadi OPML untuk pembaca RSS. Pilih channel YouTube, hapus duplikat, dan salin URL feed di browser.",
+      },
+      it: {
+        name: "Convertire le iscrizioni YouTube in OPML",
+        description:
+          "Converti il file subscriptions.csv di Google Takeout in OPML per il tuo lettore RSS. Seleziona i canali YouTube, elimina i duplicati e copia gli URL dei feed nel browser.",
+      },
+      ja: {
+        name: "YouTubeの登録チャンネルをOPMLに変換",
+        description:
+          "Google Takeoutのsubscriptions.csvをRSSリーダー用のOPMLに変換します。ブラウザー上でYouTubeのチャンネルを選び、重複を除いてフィードURLをコピーできます。",
+      },
+      ko: {
+        name: "YouTube 구독 목록을 OPML로 변환",
+        description:
+          "Google Takeout의 subscriptions.csv를 RSS 리더용 OPML로 변환하세요. 브라우저에서 YouTube 채널을 선택하고 중복을 제거한 뒤 피드 URL을 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Tukar Langganan YouTube kepada OPML",
+        description:
+          "Tukar subscriptions.csv daripada Google Takeout kepada OPML untuk pembaca RSS anda. Pilih saluran YouTube, buang pendua dan salin URL suapan dalam pelayar.",
+      },
+      nl: {
+        name: "YouTube-abonnementen naar OPML",
+        description:
+          "Zet subscriptions.csv uit Google Takeout om naar OPML voor je RSS-lezer. Kies YouTube-kanalen, verwijder dubbele vermeldingen en kopieer feed-URL’s in je browser.",
+      },
+      no: {
+        name: "YouTube-abonnementer til OPML",
+        description:
+          "Gjør subscriptions.csv fra Google Takeout om til OPML for RSS-leseren din. Velg YouTube-kanaler, fjern duplikater og kopier adresser til nyhetsstrømmer i nettleseren.",
+      },
+      pl: {
+        name: "Eksport subskrypcji YouTube do OPML",
+        description:
+          "Zamień plik subscriptions.csv z Google Takeout na OPML do czytnika RSS. Wybierz kanały YouTube, usuń duplikaty i skopiuj adresy źródeł w przeglądarce.",
+      },
+      pt: {
+        name: "Converter inscrições do YouTube em OPML",
+        description:
+          "Converta o arquivo subscriptions.csv do Google Takeout em OPML para seu leitor de RSS. Selecione canais do YouTube, remova duplicatas e copie as URLs dos feeds no navegador.",
+      },
+      ru: {
+        name: "Экспорт подписок YouTube в OPML",
+        description:
+          "Преобразуйте subscriptions.csv из Google Takeout в OPML для чтения RSS. Выберите каналы YouTube, удалите дубликаты и скопируйте адреса лент прямо в браузере.",
+      },
+      sv: {
+        name: "YouTube-prenumerationer till OPML",
+        description:
+          "Gör om subscriptions.csv från Google Takeout till OPML för din RSS-läsare. Välj YouTube-kanaler, ta bort dubbletter och kopiera flödesadresser i webbläsaren.",
+      },
+      th: {
+        name: "แปลงรายชื่อช่องที่ติดตามบน YouTube เป็น OPML",
+        description:
+          "แปลงไฟล์ subscriptions.csv จาก Google Takeout เป็น OPML สำหรับโปรแกรมอ่าน RSS เลือกช่อง YouTube ลบรายการซ้ำ และคัดลอก URL ฟีดได้ในเบราว์เซอร์",
+      },
+      tr: {
+        name: "YouTube Aboneliklerini OPML’ye Dönüştür",
+        description:
+          "Google Takeout’tan aldığınız subscriptions.csv dosyasını RSS okuyucunuz için OPML’ye dönüştürün. Tarayıcıda YouTube kanallarını seçin, tekrarları kaldırın ve akış adreslerini kopyalayın.",
+      },
+      vi: {
+        name: "Chuyển danh sách kênh YouTube đã đăng ký sang OPML",
+        description:
+          "Chuyển subscriptions.csv từ Google Takeout sang OPML để nhập vào trình đọc RSS. Chọn kênh YouTube, loại bỏ mục trùng lặp và sao chép URL nguồn cấp ngay trong trình duyệt.",
+      },
+      "zh-CN": {
+        name: "YouTube 订阅转 OPML",
+        description:
+          "将 Google Takeout 导出的 subscriptions.csv 转换为 RSS 阅读器可导入的 OPML 文件。在浏览器中选择 YouTube 频道、删除重复项并复制订阅源网址。",
+      },
+      "zh-TW": {
+        name: "YouTube 訂閱清單轉 OPML",
+        description:
+          "將 Google Takeout 匯出的 subscriptions.csv 轉為 RSS 閱讀器可匯入的 OPML 檔案。在瀏覽器中選擇 YouTube 頻道、移除重複項目並複製訂閱來源網址。",
+      },
+    },
+  },
+  {
     slug: "youtube-watch-history-stats",
     category: "video",
     secondaryCategories: ["web"],

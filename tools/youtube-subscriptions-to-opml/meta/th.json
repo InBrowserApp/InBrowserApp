@@ -1,0 +1,4 @@
+{
+  "name": "แปลงรายชื่อช่องที่ติดตามบน YouTube เป็น OPML",
+  "description": "แปลงไฟล์ subscriptions.csv จาก Google Takeout เป็น OPML สำหรับโปรแกรมอ่าน RSS เลือกช่อง YouTube ลบรายการซ้ำ และคัดลอก URL ฟีดได้ในเบราว์เซอร์"
+}
