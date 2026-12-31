@@ -7568,6 +7568,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "time-to-decimal-converter",
   },
   {
+    category: "finance",
+    name: "เครื่องคำนวณระยะเวลาออมเงิน",
+    slug: "time-to-save-calculator",
+  },
+  {
     category: "time",
     name: "ตัวแปลงเขตเวลา",
     slug: "time-zone-converter",

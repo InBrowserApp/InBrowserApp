@@ -139198,6 +139198,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "time-to-save-calculator",
+    language: "ar",
+  },
+  {
+    slug: "time-to-save-calculator",
+    language: "de",
+  },
+  {
+    slug: "time-to-save-calculator",
+    language: "en",
+  },
+  {
+    slug: "time-to-save-calculator",
+    language: "es",
+  },
+  {
+    slug: "time-to-save-calculator",
+    language: "fr",
+  },
+  {
+    slug: "time-to-save-calculator",
+    language: "he",
+  },
+  {
+    slug: "time-to-save-calculator",
+    language: "hi",
+  },
+  {
+    slug: "time-to-save-calculator",
+    language: "id",
+  },
+  {
+    slug: "time-to-save-calculator",
+    language: "it",
+  },
+  {
+    slug: "time-to-save-calculator",
+    language: "ja",
+  },
+  {
+    slug: "time-to-save-calculator",
+    language: "ko",
+  },
+  {
+    slug: "time-to-save-calculator",
+    language: "ms",
+  },
+  {
+    slug: "time-to-save-calculator",
+    language: "nl",
+  },
+  {
+    slug: "time-to-save-calculator",
+    language: "no",
+  },
+  {
+    slug: "time-to-save-calculator",
+    language: "pl",
+  },
+  {
+    slug: "time-to-save-calculator",
+    language: "pt",
+  },
+  {
+    slug: "time-to-save-calculator",
+    language: "ru",
+  },
+  {
+    slug: "time-to-save-calculator",
+    language: "sv",
+  },
+  {
+    slug: "time-to-save-calculator",
+    language: "th",
+  },
+  {
+    slug: "time-to-save-calculator",
+    language: "tr",
+  },
+  {
+    slug: "time-to-save-calculator",
+    language: "vi",
+  },
+  {
+    slug: "time-to-save-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "time-to-save-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "time-zone-converter",
     language: "ar",
   },

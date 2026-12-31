@@ -7568,6 +7568,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "time-to-decimal-converter",
   },
   {
+    category: "finance",
+    name: "Kalkulator Tempoh Simpanan",
+    slug: "time-to-save-calculator",
+  },
+  {
     category: "time",
     name: "Penukar Zon Masa",
     slug: "time-zone-converter",

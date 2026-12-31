@@ -1990,6 +1990,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "time-lapse-calculator": () => import("@tool/time-lapse-calculator/page"),
   "time-to-decimal-converter": () =>
     import("@tool/time-to-decimal-converter/page"),
+  "time-to-save-calculator": () => import("@tool/time-to-save-calculator/page"),
   "time-zone-converter": () => import("@tool/time-zone-converter/page"),
   "timecode-calculator": () => import("@tool/timecode-calculator/page"),
   timer: () => import("@tool/timer/page"),

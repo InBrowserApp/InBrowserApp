@@ -197624,6 +197624,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "time-to-save-calculator",
+    category: "finance",
+    secondaryCategories: ["time"],
+    icon: "calendar-clock",
+    tags: [
+      "how long to save",
+      "savings timeline",
+      "savings target date",
+      "time to save money",
+      "weekly savings",
+      "biweekly deposits",
+      "monthly savings",
+      "savings interest",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مدة الادخار",
+        description:
+          "احسب المدة اللازمة لبلوغ هدفك الادخاري وتعرّف على تاريخ تحقيقه والفائدة ومبلغ الإيداع الأخير عند الادخار أسبوعيًا أو كل أسبوعين أو شهريًا.",
+      },
+      de: {
+        name: "Spardauer berechnen",
+        description:
+          "Berechne, wann du dein Sparziel erreichst, wie viele Zinsen du erhältst und wie hoch die letzte Rate ist. Wähle wöchentliche, zweiwöchentliche oder monatliche Einzahlungen.",
+      },
+      en: {
+        name: "Time to Save Calculator",
+        description:
+          "Find out how long it will take to save for a goal. See the target date, interest and final deposit for weekly, biweekly or monthly savings.",
+      },
+      es: {
+        name: "Calculadora de plazo de ahorro",
+        description:
+          "Calcula cuánto tardarás en alcanzar tu objetivo de ahorro. Consulta la fecha prevista, los intereses y el último depósito si ahorras cada semana, cada dos semanas o cada mes.",
+      },
+      fr: {
+        name: "Calculateur de durée d’épargne",
+        description:
+          "Estimez le temps nécessaire pour atteindre votre objectif d’épargne. Consultez la date prévue, les intérêts et le dernier versement selon que vous épargnez chaque semaine, toutes les deux semaines ou chaque mois.",
+      },
+      he: {
+        name: "מחשבון זמן להגעה ליעד החיסכון",
+        description:
+          "חשבו כמה זמן יידרש כדי להגיע ליעד החיסכון. בדקו את תאריך היעד, הריבית וסכום ההפקדה האחרונה בהפקדה מדי שבוע, שבועיים או חודש.",
+      },
+      hi: {
+        name: "बचत अवधि कैलकुलेटर",
+        description:
+          "जानें कि बचत का लक्ष्य पूरा करने में कितना समय लगेगा। हर हफ़्ते, हर दो हफ़्ते या हर महीने बचत करने पर लक्ष्य की तारीख, ब्याज और आखिरी जमा राशि देखें।",
+      },
+      id: {
+        name: "Kalkulator Lama Menabung",
+        description:
+          "Hitung berapa lama waktu yang dibutuhkan untuk mencapai target tabungan. Lihat tanggal pencapaian, bunga, dan setoran terakhir jika menabung tiap minggu, dua minggu, atau bulan.",
+      },
+      it: {
+        name: "Calcolo del tempo per risparmiare",
+        description:
+          "Scopri quanto tempo ti serve per raggiungere il tuo obiettivo di risparmio. Verifica la data prevista, gli interessi e l’ultimo versamento se risparmi ogni settimana, ogni due settimane o ogni mese.",
+      },
+      ja: {
+        name: "貯蓄期間シミュレーター",
+        description:
+          "目標額まで貯めるのにどれくらいかかるかを試算します。毎週、2 週間ごと、毎月の積立で、目標達成日、利息、最終回の積立額を確認できます。",
+      },
+      ko: {
+        name: "저축 기간 계산기",
+        description:
+          "목표 금액을 모으는 데 얼마나 걸리는지 계산하세요. 매주, 2주마다 또는 매월 저축할 때의 목표 달성일과 이자, 마지막 납입액을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Tempoh Simpanan",
+        description:
+          "Kira berapa lama masa yang diperlukan untuk mencapai sasaran simpanan. Lihat tarikh sasaran, faedah dan deposit terakhir jika anda menabung setiap minggu, dua minggu atau bulan.",
+      },
+      nl: {
+        name: "Spaartijd berekenen",
+        description:
+          "Bereken wanneer je je spaardoel bereikt, hoeveel rente je krijgt en hoeveel je de laatste keer inlegt als je wekelijks, om de twee weken of maandelijks spaart.",
+      },
+      no: {
+        name: "Beregn sparetiden",
+        description:
+          "Finn ut når du kan nå sparemålet, hvor mye du får i renter og hvor stort det siste innskuddet blir når du sparer hver uke, annenhver uke eller hver måned.",
+      },
+      pl: {
+        name: "Kalkulator czasu oszczędzania",
+        description:
+          "Sprawdź, kiedy uzbierasz potrzebną kwotę, ile zyskasz na odsetkach i ile wyniesie ostatnia wpłata przy oszczędzaniu co tydzień, co dwa tygodnie lub co miesiąc.",
+      },
+      pt: {
+        name: "Calculadora de prazo para economizar",
+        description:
+          "Descubra quanto tempo você vai levar para atingir sua meta de economia. Veja a data prevista, os juros e o último depósito se guardar dinheiro toda semana, a cada duas semanas ou todo mês.",
+      },
+      ru: {
+        name: "Калькулятор срока накопления",
+        description:
+          "Узнайте, когда вы накопите нужную сумму, сколько получите процентов и каким будет последний взнос, если откладывать деньги раз в неделю, раз в две недели или раз в месяц.",
+      },
+      sv: {
+        name: "Beräkna spartiden",
+        description:
+          "Se när du når ditt sparmål, hur mycket ränta du får och hur stor den sista insättningen blir om du sparar varje vecka, varannan vecka eller varje månad.",
+      },
+      th: {
+        name: "เครื่องคำนวณระยะเวลาออมเงิน",
+        description:
+          "คำนวณว่าต้องออมนานแค่ไหนจึงจะถึงเป้าหมาย ดูวันที่คาดว่าจะถึงเป้าหมาย ดอกเบี้ย และยอดฝากงวดสุดท้ายเมื่อออมทุกสัปดาห์ ทุก 2 สัปดาห์ หรือทุกเดือน",
+      },
+      tr: {
+        name: "Birikim Süresi Hesaplayıcı",
+        description:
+          "Birikim hedefinize ne kadar sürede ulaşacağınızı hesaplayın. Haftada bir, iki haftada bir veya ayda bir para yatırdığınızda hedefe ulaşacağınız tarihi, faiz getirisini ve son yatıracağınız tutarı görün.",
+      },
+      vi: {
+        name: "Công cụ tính thời gian tiết kiệm",
+        description:
+          "Tính xem bạn cần tiết kiệm bao lâu để đạt mục tiêu. Xem ngày dự kiến đạt mục tiêu, tiền lãi và số tiền gửi kỳ cuối khi gửi hằng tuần, hai tuần một lần hoặc hằng tháng.",
+      },
+      "zh-CN": {
+        name: "储蓄达标时间计算器",
+        description:
+          "算一算多久能存够目标金额。选择每周、每两周或每月存款，查看预计达标日期、利息和最后一期需要存入的金额。",
+      },
+      "zh-TW": {
+        name: "儲蓄達標時間計算機",
+        description:
+          "試算多久能存到目標金額。選擇每週、每兩週或每月存款，查看預計達標日期、累計利息及最後一期要存的金額。",
+      },
+    },
+  },
+  {
     slug: "time-zone-converter",
     category: "time",
     icon: "globe",

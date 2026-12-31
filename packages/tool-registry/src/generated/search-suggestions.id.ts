@@ -7568,6 +7568,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "time-to-decimal-converter",
   },
   {
+    category: "finance",
+    name: "Kalkulator Lama Menabung",
+    slug: "time-to-save-calculator",
+  },
+  {
     category: "time",
     name: "Konverter Zona Waktu",
     slug: "time-zone-converter",
