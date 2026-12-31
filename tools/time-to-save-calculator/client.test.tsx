@@ -47,8 +47,10 @@ test("rounds half cents before deposits and preserves interest over the goal", (
 test("limits time and dates without rolling past the supported year", () => {
   expect(run({ goal: "1200", start: "", amount: "1" }).plan?.periods).toBe(1200)
   expect(run({ goal: "1200.01", start: "", amount: "1" }).warning).toBe("limit")
-  expect(run({ date: "9999-12-31" }).warning).toBe("limit")
-  expect(run({ date: "9999-12-31", frequency: "weekly" }).warning).toBe("limit")
+  expect(run({ date: "9999-12-31" }).warning).toBe("dateLimit")
+  expect(run({ date: "9999-12-31", frequency: "weekly" }).warning).toBe(
+    "dateLimit"
+  )
 })
 test("accepts local separators and rejects ambiguous amounts and rates", () => {
   expect(run({ goal: "2.300,00", rate: "0,00" }, "de")).toEqual(run())
@@ -94,6 +96,13 @@ test("recalculates, removes stale dates and resets", () => {
   expect(screen.getByText("Jun 30, 2027")).toBeTruthy()
   change(m.frequency, "biweekly")
   expect(screen.getByText("10 weeks")).toBeTruthy()
+  expect(screen.getByText(m.periods)).toBeTruthy()
+  change(m.rate, "12")
+  change(m.goal, "1001")
+  expect(screen.queryByText(m.note)).toBeNull()
+  expect(screen.getByText(m.gap)).toBeTruthy()
+  change(m.rate, "")
+  change(m.goal, "2300")
   change(m.amount, "-1")
   expect(screen.getByRole("alert").textContent).toBe(m.moneyError)
   expect(screen.queryByRole("status")).toBeNull()

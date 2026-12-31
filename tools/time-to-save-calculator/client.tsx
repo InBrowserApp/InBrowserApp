@@ -31,9 +31,10 @@ export default function TimeToSaveCalculator({
   }
   const { errors, plan, warning } = calculate(input, lang)
   const number = new Intl.NumberFormat(lang).format
+  const { unit, step } = intervals[input.frequency]
   const duration = new Intl.NumberFormat(lang, {
     style: "unit",
-    unit: input.frequency === "monthly" ? "month" : "week",
+    unit,
     unitDisplay: "long",
   }).format
   const date = new Intl.DateTimeFormat(lang, {
@@ -128,57 +129,60 @@ export default function TimeToSaveCalculator({
         </div>
       </fieldset>
       {(!ready || !Object.keys(errors).length) && (
-        <section
-          role="status"
-          className="grid min-w-0 grid-cols-1 gap-4 rounded-xl border bg-card p-4 tabular-nums sm:p-5"
-        >
+        <section className="grid min-w-0 grid-cols-1 gap-4 rounded-xl border bg-card p-4 tabular-nums sm:p-5">
           <h2 className="font-medium">{m.target}</h2>
-          {!plan ? (
-            <p className={hint}>{m[warning ?? "prompt"]}</p>
-          ) : (
-            <>
-              <time
-                dateTime={plan.date}
-                className="text-3xl font-semibold tracking-tight"
-              >
-                {display(plan.date)}
-              </time>
-              {!plan.periods ? (
-                <p>{m.reached}</p>
-              ) : (
-                <>
+          <div role="status" className="grid gap-2">
+            {!plan ? (
+              <p className={hint}>{m[warning ?? "prompt"]}</p>
+            ) : (
+              <>
+                <time
+                  dateTime={plan.date}
+                  className="text-3xl font-semibold tracking-tight"
+                >
+                  {display(plan.date)}
+                </time>
+                {!plan.periods ? (
+                  <p>{m.reached}</p>
+                ) : (
                   <p className="text-lg font-medium">
-                    {duration(
-                      plan.periods * (input.frequency === "biweekly" ? 2 : 1)
-                    )}
+                    {duration(plan.periods * step)}
                   </p>
-                  <dl className="grid grid-cols-1 gap-3">
-                    {(
-                      [
-                        "periods",
-                        "gap",
-                        "total",
-                        "interest",
-                        "last",
-                        "balance",
-                      ] as const
-                    ).map((key) => (
-                      <div
-                        key={key}
-                        className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 border-b pb-3"
-                      >
-                        <dt className={hint}>{m[key]}</dt>
-                        <dd className="font-semibold">
-                          {key === "periods"
-                            ? number(plan.periods)
-                            : money(Number(plan[key]) / 100)}
-                        </dd>
-                      </div>
-                    ))}
-                  </dl>
-                  <p className={hint}>{m.note}</p>
-                </>
-              )}
+                )}
+              </>
+            )}
+          </div>
+          {plan && plan.periods > 0 && (
+            <>
+              <dl className="grid grid-cols-1 gap-3">
+                {(
+                  [
+                    "periods",
+                    "gap",
+                    "total",
+                    "interest",
+                    "last",
+                    "balance",
+                  ] as const
+                ).map((key) => {
+                  if (key === "periods" && step === 1) return null
+                  if (key === "gap" && !plan.interest) return null
+                  return (
+                    <div
+                      key={key}
+                      className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 border-b pb-3"
+                    >
+                      <dt className={hint}>{m[key]}</dt>
+                      <dd className="font-semibold">
+                        {key === "periods"
+                          ? number(plan.periods)
+                          : money(Number(plan[key]) / 100)}
+                      </dd>
+                    </div>
+                  )
+                })}
+              </dl>
+              {plan.total > 0n && <p className={hint}>{m.note}</p>}
             </>
           )}
         </section>

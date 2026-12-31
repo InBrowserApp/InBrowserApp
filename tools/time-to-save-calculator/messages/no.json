@@ -17,7 +17,7 @@
   "prompt": "Oppgi sparemålet og det faste sparebeløpet for å se når du kan nå målet.",
   "target": "Dato for nådd sparemål",
   "reached": "Du har allerede spart nok på startdatoen.",
-  "stalled": "Saldoen øker ikke. Legg inn et fast sparebeløp eller øk renten.",
+  "stalled": "Saldoen øker ikke. Legg inn et fast sparebeløp.",
   "limit": "Du når målet først etter beregningsperioden. Øk sparebeløpet eller senk sparemålet.",
   "periods": "Antall spareperioder totalt",
   "gap": "Gjenstår å spare ved start",
@@ -25,5 +25,6 @@
   "interest": "Opptjente renter",
   "last": "Siste innskudd",
   "balance": "Sluttsaldo",
-  "note": "Rentene legges til før hvert innskudd. Første innskudd skjer én spareperiode etter startdatoen."
+  "note": "Rentene legges til før hvert innskudd. Første innskudd skjer én spareperiode etter startdatoen.",
+  "dateLimit": "Målet nås etter år 9999. Velg en tidligere startdato."
 }

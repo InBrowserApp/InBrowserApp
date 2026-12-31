@@ -17,7 +17,7 @@
   "prompt": "Informe sua meta e o valor do depósito regular para ver quando você poderá atingir a meta.",
   "target": "Data prevista",
   "reached": "Você já tem o valor necessário na data de início.",
-  "stalled": "Seu saldo não vai crescer. Inclua um depósito regular ou aumente a taxa de juros.",
+  "stalled": "Seu saldo não vai crescer. Inclua um depósito regular.",
   "limit": "O prazo necessário ultrapassa o limite da projeção. Aumente o depósito ou reduza a meta.",
   "periods": "Total de períodos de economia",
   "gap": "Quanto faltava no início",
@@ -25,5 +25,6 @@
   "interest": "Juros recebidos",
   "last": "Último depósito",
   "balance": "Saldo final",
-  "note": "Os juros são creditados antes de cada depósito. O primeiro depósito ocorre um período após a data de início."
+  "note": "Os juros são creditados antes de cada depósito. O primeiro depósito ocorre um período após a data de início.",
+  "dateLimit": "A data prevista ultrapassa o ano 9999. Escolha uma data de início anterior."
 }

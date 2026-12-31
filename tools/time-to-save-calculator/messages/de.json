@@ -17,7 +17,7 @@
   "prompt": "Gib dein Sparziel und deine Sparrate ein, um zu sehen, wann du dein Ziel erreichen könntest.",
   "target": "Zieldatum",
   "reached": "Schon am Startdatum hast du genug gespart.",
-  "stalled": "Dein Guthaben wächst nicht. Gib eine Sparrate ein oder erhöhe den Zinssatz.",
+  "stalled": "Dein Guthaben wächst nicht. Gib eine Sparrate ein.",
   "limit": "Du erreichst dein Ziel erst nach dem Berechnungszeitraum. Erhöhe die Sparrate oder senke das Sparziel.",
   "periods": "Sparperioden insgesamt",
   "gap": "Zu Beginn noch zu sparen",
@@ -25,5 +25,6 @@
   "interest": "Zinsertrag",
   "last": "Letzte Einzahlung",
   "balance": "Endguthaben",
-  "note": "Die Zinsen werden vor jeder Einzahlung gutgeschrieben. Die erste Einzahlung erfolgt eine Sparperiode nach dem Startdatum."
+  "note": "Die Zinsen werden vor jeder Einzahlung gutgeschrieben. Die erste Einzahlung erfolgt eine Sparperiode nach dem Startdatum.",
+  "dateLimit": "Das Zieldatum liegt nach dem Jahr 9999. Wähle ein früheres Startdatum."
 }

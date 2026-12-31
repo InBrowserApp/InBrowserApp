@@ -5,7 +5,11 @@ import {
   toISODate,
 } from "@workspace/calendar-date"
 
-export const intervals = { monthly: 12, biweekly: 26, weekly: 52 }
+export const intervals = {
+  monthly: { perYear: 12, unit: "month", step: 1 },
+  biweekly: { perYear: 26, unit: "week", step: 2 },
+  weekly: { perYear: 52, unit: "week", step: 1 },
+}
 export const initial = {
   goal: "",
   start: "",
@@ -27,8 +31,8 @@ type Errors = Partial<
 >
 
 function due(start: Date, frequency: Input["frequency"], periods: number) {
-  if (frequency !== "monthly")
-    return shiftCalendarDays(start, periods * (frequency === "weekly" ? 7 : 14))
+  const { unit, step } = intervals[frequency]
+  if (unit === "week") return shiftCalendarDays(start, periods * step * 7)
   const end = new Date(start)
   end.setUTCMonth(start.getUTCMonth() + periods + 1, 0)
   end.setUTCDate(Math.min(start.getUTCDate(), end.getUTCDate()))
@@ -81,7 +85,7 @@ export function calculate(input: Input, lang: string) {
   )
     return { errors }
 
-  const perYear = intervals[input.frequency]
+  const { perYear } = intervals[input.frequency]
   // One percent is 10,000 rate units. Round each credit to the nearest cent.
   const scale = BigInt(perYear) * 1_000_000n
   let balance = start,
@@ -100,7 +104,7 @@ export function calculate(input: Input, lang: string) {
     periods++
   }
   const end = due(date, input.frequency, periods)
-  if (!end) return { errors, warning: "limit" as const }
+  if (!end) return { errors, warning: "dateLimit" as const }
   return {
     errors,
     plan: {

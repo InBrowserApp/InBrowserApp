@@ -17,7 +17,7 @@
   "prompt": "Masukkan sasaran dan deposit berkala untuk mengetahui bila anda boleh mencapai sasaran.",
   "target": "Tarikh sasaran dicapai",
   "reached": "Simpanan anda sudah mencukupi pada tarikh mula.",
-  "stalled": "Baki anda tidak akan bertambah. Masukkan deposit berkala atau naikkan kadar faedah.",
+  "stalled": "Baki anda tidak akan bertambah. Masukkan deposit berkala.",
   "limit": "Masa yang diperlukan melebihi tempoh unjuran. Tambah amaun deposit atau kurangkan sasaran.",
   "periods": "Bilangan tempoh simpanan",
   "gap": "Baki yang perlu disimpan pada awalnya",
@@ -25,5 +25,6 @@
   "interest": "Faedah diperoleh",
   "last": "Deposit terakhir",
   "balance": "Baki akhir",
-  "note": "Faedah dikreditkan sebelum setiap deposit. Deposit pertama dibuat selepas satu tempoh dari tarikh mula."
+  "note": "Faedah dikreditkan sebelum setiap deposit. Deposit pertama dibuat selepas satu tempoh dari tarikh mula.",
+  "dateLimit": "Tarikh sasaran melepasi tahun 9999. Pilih tarikh mula yang lebih awal."
 }

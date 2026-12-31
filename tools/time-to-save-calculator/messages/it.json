@@ -17,7 +17,7 @@
   "prompt": "Indica l’obiettivo e il versamento periodico per scoprire quando potresti raggiungere la somma desiderata.",
   "target": "Data prevista",
   "reached": "Alla data di inizio hai già la somma necessaria.",
-  "stalled": "Il saldo non aumenterà. Aggiungi un versamento periodico o aumenta il tasso di interesse.",
+  "stalled": "Il saldo non aumenterà. Aggiungi un versamento periodico.",
   "limit": "Il tempo necessario supera il limite della simulazione. Aumenta il versamento o riduci l’obiettivo.",
   "periods": "Numero totale di periodi di risparmio",
   "gap": "Somma mancante all’inizio",
@@ -25,5 +25,6 @@
   "interest": "Interessi maturati",
   "last": "Ultimo versamento",
   "balance": "Saldo finale",
-  "note": "Gli interessi vengono accreditati prima di ogni versamento. Il primo versamento avviene un periodo dopo la data di inizio."
+  "note": "Gli interessi vengono accreditati prima di ogni versamento. Il primo versamento avviene un periodo dopo la data di inizio.",
+  "dateLimit": "La data prevista supera l’anno 9999. Anticipa la data di inizio."
 }

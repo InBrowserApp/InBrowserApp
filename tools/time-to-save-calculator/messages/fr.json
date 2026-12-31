@@ -17,7 +17,7 @@
   "prompt": "Indiquez votre objectif et le montant de vos versements réguliers pour savoir quand vous pourriez l’atteindre.",
   "target": "Date prévue",
   "reached": "Vous disposez déjà de la somme nécessaire à la date de début.",
-  "stalled": "Votre solde ne progressera pas. Ajoutez un versement régulier ou augmentez le taux d’intérêt.",
+  "stalled": "Votre solde ne progressera pas. Ajoutez un versement régulier.",
   "limit": "La durée nécessaire dépasse la période de calcul. Augmentez le versement ou réduisez l’objectif.",
   "periods": "Nombre total de périodes d’épargne",
   "gap": "Montant à épargner au départ",
@@ -25,5 +25,6 @@
   "interest": "Intérêts perçus",
   "last": "Dernier versement",
   "balance": "Solde final",
-  "note": "Les intérêts sont crédités avant chaque versement. Le premier versement a lieu une période après la date de début."
+  "note": "Les intérêts sont crédités avant chaque versement. Le premier versement a lieu une période après la date de début.",
+  "dateLimit": "La date prévue dépasse l’année 9999. Choisissez une date de début plus tôt."
 }

@@ -17,7 +17,7 @@
   "prompt": "Hedefinize ne zaman ulaşabileceğinizi görmek için hedef tutarı ve düzenli olarak yatıracağınız tutarı girin.",
   "target": "Hedefe ulaşma tarihi",
   "reached": "Başlangıç tarihinde zaten yeterli birikiminiz var.",
-  "stalled": "Bakiyeniz artmayacak. Düzenli olarak yatıracağınız bir tutar girin veya faiz oranını artırın.",
+  "stalled": "Bakiyeniz artmayacak. Düzenli olarak yatıracağınız bir tutar girin.",
   "limit": "Hedefe ulaşmak için gereken süre hesaplama sınırını aşıyor. Yatıracağınız tutarı artırın veya hedef tutarı düşürün.",
   "periods": "Toplam birikim dönemi sayısı",
   "gap": "Başlangıçta eksik olan tutar",
@@ -25,5 +25,6 @@
   "interest": "Faiz getirisi",
   "last": "Son yatırılacak tutar",
   "balance": "Son bakiye",
-  "note": "Faiz her para yatırma işleminden önce hesaba eklenir. İlk para yatırma işlemi başlangıç tarihinden bir dönem sonra yapılır."
+  "note": "Faiz her para yatırma işleminden önce hesaba eklenir. İlk para yatırma işlemi başlangıç tarihinden bir dönem sonra yapılır.",
+  "dateLimit": "Hedef tarihi 9999 yılını aşıyor. Daha erken bir başlangıç tarihi seçin."
 }

@@ -17,7 +17,7 @@
   "prompt": "Masukkan target dan setoran rutin untuk melihat kapan Anda bisa mencapai target.",
   "target": "Tanggal target tercapai",
   "reached": "Saldo Anda sudah cukup pada tanggal mulai.",
-  "stalled": "Saldo Anda tidak akan bertambah. Tambahkan setoran rutin atau naikkan suku bunga.",
+  "stalled": "Saldo Anda tidak akan bertambah. Tambahkan setoran rutin.",
   "limit": "Waktu yang diperlukan melebihi periode proyeksi. Naikkan setoran atau turunkan target.",
   "periods": "Jumlah periode menabung",
   "gap": "Kekurangan dana saat mulai",
@@ -25,5 +25,6 @@
   "interest": "Bunga yang diperoleh",
   "last": "Setoran terakhir",
   "balance": "Saldo akhir",
-  "note": "Bunga ditambahkan sebelum setiap setoran. Setoran pertama dilakukan satu periode setelah tanggal mulai."
+  "note": "Bunga ditambahkan sebelum setiap setoran. Setoran pertama dilakukan satu periode setelah tanggal mulai.",
+  "dateLimit": "Target baru tercapai setelah tahun 9999. Pilih tanggal mulai yang lebih awal."
 }

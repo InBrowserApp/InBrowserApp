@@ -17,7 +17,7 @@
   "prompt": "Podaj kwotę docelową i wysokość stałej wpłaty, aby sprawdzić, kiedy możesz osiągnąć cel.",
   "target": "Data osiągnięcia celu",
   "reached": "Już w dniu rozpoczęcia masz wystarczającą kwotę.",
-  "stalled": "Saldo nie rośnie. Podaj kwotę stałej wpłaty lub zwiększ oprocentowanie.",
+  "stalled": "Saldo nie rośnie. Podaj kwotę stałej wpłaty.",
   "limit": "Cel wykracza poza okres prognozy. Zwiększ wpłatę lub zmniejsz kwotę docelową.",
   "periods": "Łączna liczba okresów oszczędzania",
   "gap": "Do odłożenia na początku",
@@ -25,5 +25,6 @@
   "interest": "Uzyskane odsetki",
   "last": "Ostatnia wpłata",
   "balance": "Saldo końcowe",
-  "note": "Odsetki są doliczane przed każdą wpłatą. Pierwsza wpłata przypada po upływie jednego okresu od daty rozpoczęcia."
+  "note": "Odsetki są doliczane przed każdą wpłatą. Pierwsza wpłata przypada po upływie jednego okresu od daty rozpoczęcia.",
+  "dateLimit": "Cel osiągniesz po roku 9999. Wybierz wcześniejszą datę rozpoczęcia."
 }

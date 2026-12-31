@@ -17,7 +17,7 @@
   "prompt": "Ange ditt sparmål och ditt fasta sparbelopp för att se när du kan nå målet.",
   "target": "Datum då du når målet",
   "reached": "Du har redan sparat tillräckligt på startdatumet.",
-  "stalled": "Saldot ökar inte. Ange ett fast sparbelopp eller höj räntan.",
+  "stalled": "Saldot ökar inte. Ange ett fast sparbelopp.",
   "limit": "Du når målet först efter beräkningsperioden. Höj sparbeloppet eller sänk sparmålet.",
   "periods": "Totalt antal sparperioder",
   "gap": "Kvar att spara vid start",
@@ -25,5 +25,6 @@
   "interest": "Intjänad ränta",
   "last": "Sista insättning",
   "balance": "Slutsaldo",
-  "note": "Räntan läggs till före varje insättning. Den första insättningen görs en sparperiod efter startdatumet."
+  "note": "Räntan läggs till före varje insättning. Den första insättningen görs en sparperiod efter startdatumet.",
+  "dateLimit": "Målet nås efter år 9999. Välj ett tidigare startdatum."
 }

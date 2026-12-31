@@ -17,7 +17,7 @@
   "prompt": "Vul je spaardoel en vaste inleg in om te zien wanneer je je doel kunt bereiken.",
   "target": "Verwachte einddatum",
   "reached": "Op de startdatum heb je al genoeg gespaard.",
-  "stalled": "Je saldo groeit niet. Vul een vaste inleg in of verhoog de rente.",
+  "stalled": "Je saldo groeit niet. Vul een vaste inleg in.",
   "limit": "Je bereikt je doel pas na de berekeningsperiode. Verhoog je inleg of verlaag je spaardoel.",
   "periods": "Totaal aantal spaarperioden",
   "gap": "Nog te sparen bij de start",
@@ -25,5 +25,6 @@
   "interest": "Ontvangen rente",
   "last": "Laatste inleg",
   "balance": "Eindsaldo",
-  "note": "De rente wordt vóór elke inleg bijgeschreven. Je legt voor het eerst geld in als er sinds de startdatum één spaarperiode is verstreken."
+  "note": "De rente wordt vóór elke inleg bijgeschreven. Je legt voor het eerst geld in als er sinds de startdatum één spaarperiode is verstreken.",
+  "dateLimit": "De doeldatum valt na het jaar 9999. Kies een eerdere startdatum."
 }

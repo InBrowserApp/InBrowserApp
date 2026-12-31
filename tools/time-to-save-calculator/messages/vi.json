@@ -17,7 +17,7 @@
   "prompt": "Nhập mục tiêu và số tiền gửi mỗi kỳ để xem khi nào bạn có thể đạt mục tiêu.",
   "target": "Ngày dự kiến đạt mục tiêu",
   "reached": "Bạn đã có đủ tiền ngay từ ngày bắt đầu.",
-  "stalled": "Số dư sẽ không tăng. Hãy nhập số tiền gửi mỗi kỳ hoặc tăng lãi suất.",
+  "stalled": "Số dư sẽ không tăng. Hãy nhập số tiền gửi mỗi kỳ.",
   "limit": "Thời gian cần để đạt mục tiêu vượt quá phạm vi dự tính. Hãy tăng số tiền gửi mỗi kỳ hoặc giảm số tiền mục tiêu.",
   "periods": "Tổng số kỳ tiết kiệm",
   "gap": "Số tiền còn thiếu lúc bắt đầu",
@@ -25,5 +25,6 @@
   "interest": "Tiền lãi nhận được",
   "last": "Số tiền gửi kỳ cuối",
   "balance": "Số dư cuối kỳ",
-  "note": "Tiền lãi được cộng vào số dư trước mỗi lần gửi tiền. Lần gửi đầu tiên là sau một kỳ kể từ ngày bắt đầu."
+  "note": "Tiền lãi được cộng vào số dư trước mỗi lần gửi tiền. Lần gửi đầu tiên là sau một kỳ kể từ ngày bắt đầu.",
+  "dateLimit": "Ngày đạt mục tiêu nằm sau năm 9999. Hãy chọn ngày bắt đầu sớm hơn."
 }

@@ -17,7 +17,7 @@
   "prompt": "Enter your goal and regular deposit to see when you could reach it.",
   "target": "Goal date",
   "reached": "You already have enough on the start date.",
-  "stalled": "Your balance won’t grow. Add a regular deposit or increase the interest rate.",
+  "stalled": "Your balance won’t grow. Add a regular deposit.",
   "limit": "The goal is beyond the projection window. Increase the deposit or reduce the target.",
   "periods": "Saving periods",
   "gap": "Left to save at the start",
@@ -25,5 +25,6 @@
   "interest": "Interest earned",
   "last": "Final deposit",
   "balance": "Ending balance",
-  "note": "Interest is credited before each deposit. The first deposit is one period after the start date."
+  "note": "Interest is credited before each deposit. The first deposit is one period after the start date.",
+  "dateLimit": "The goal date is after the year 9999. Choose an earlier start date."
 }
