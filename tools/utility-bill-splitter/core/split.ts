@@ -15,9 +15,21 @@ export function readAmount(raw: string, lang: string) {
   return value.kind === "valid" ? parseDecimal(value.value, 2) : null
 }
 export function dateError({ start, end }: Period, bill?: Period) {
-  if (!parseISODateInput(start) || !parseISODateInput(end)) return "missing"
-  if (start > end) return "orderError"
-  if (bill && (start < bill.start || end > bill.end)) return "rangeError"
+  const missingStart = !parseISODateInput(start)
+  const missingEnd = !parseISODateInput(end)
+  if (missingStart || missingEnd)
+    return { code: "missing" as const, start: missingStart, end: missingEnd }
+  if (start > end)
+    return { code: "orderError" as const, start: true, end: true }
+  if (bill) {
+    const outside = (date: string) => date < bill.start || date > bill.end
+    if (outside(start) || outside(end))
+      return {
+        code: "rangeError" as const,
+        start: outside(start),
+        end: outside(end),
+      }
+  }
   return null
 }
 

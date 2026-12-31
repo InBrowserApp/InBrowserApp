@@ -15,6 +15,7 @@ import {
   type Stay,
   type Period,
 } from "./core/split"
+import { breakdown } from "./breakdown"
 import type english from "./messages/en.json"
 export type Messages = typeof english
 
@@ -56,18 +57,15 @@ export default function UtilityBillSplitter({
   const invalid = !!raw.trim() && !cents
   const error = defaults && dateError(bill)
   const stays = people.map((p) => ({ ...bill, ...p }))
-  const errors = stays.map((s) => defaults && !error && dateError(s, bill))
+  const errors = stays.map((s) =>
+    defaults && !error ? dateError(s, bill) : null
+  )
   const result =
     cents && defaults && !error && !errors.some(Boolean)
       ? split(cents, bill, stays)
       : null
   const number = new Intl.NumberFormat(lang).format
   const person = (i: number) => m.person.replace("{n}", number(i + 1))
-  const money = new Intl.NumberFormat(lang, {
-    minimumFractionDigits: 2,
-    maximumFractionDigits: 2,
-  })
-  const format = (n: bigint) => money.format(Number(n) / 100)
   function update(i: number, patch: Partial<Stay>) {
     setPeople(people.map((p, j) => (j === i ? { ...p, ...patch } : p)))
   }
@@ -86,8 +84,8 @@ export default function UtilityBillSplitter({
               max={global ? MAX_ISO_DATE : bill.end}
               value={period[k]}
               className={input}
-              aria-invalid={!!problem}
-              aria-describedby={problem ? key : undefined}
+              aria-invalid={!!problem?.[k]}
+              aria-describedby={problem?.[k] ? key : undefined}
               onChange={(e) => {
                 const value = e.target.value
                 if (global) setBill({ ...bill, [k]: value })
@@ -98,48 +96,25 @@ export default function UtilityBillSplitter({
         ))}
         {problem && (
           <p className={issue + " col-span-full"} role="alert" id={key}>
-            {m[problem]}
+            {m[problem.code]}
           </p>
         )}
       </div>
     )
   }
-  const rows = result
-    ? stays.map((s, i) => ({
-        name: /[^\s\u2800\p{Default_Ignorable_Code_Point}]/u.test(s.name)
-          ? s.name.trim()
-          : person(i),
-        days: result.counts[i]!,
-        amount: result.shares[i]!,
-        dates: s.start + " – " + s.end,
-      }))
-    : []
-  if (result?.vacant)
-    rows.push({
-      name: m.gap,
-      days: result.vacant,
-      amount: result.shares.at(-1)!,
-      dates: "",
-    })
-  const copy =
-    result && cents
-      ? [
-          m.total + " · " + format(cents),
-          bill.start + " – " + bill.end,
-          m.hint,
-          ...rows.map((r) =>
-            [r.name, r.dates, m.days + " · " + number(r.days), format(r.amount)]
-              .filter(Boolean)
-              .join(" | ")
-          ),
-        ].join("\n")
-      : ""
+  const report =
+    result && cents ? breakdown(result, bill, stays, cents, lang, m) : null
+  const copy = report?.copy
   function focus(i: number) {
     requestAnimationFrame(() =>
       document.getElementById(id + "person" + i)?.focus()
     )
   }
-  const clear = !!raw || people !== initial || (!!defaults && bill !== defaults)
+  const clear =
+    !!raw ||
+    stays.length !== 2 ||
+    stays.some((s) => s.name || s.start !== bill.start || s.end !== bill.end) ||
+    (!!defaults && (bill.start !== defaults.start || bill.end !== defaults.end))
   return (
     <div className="grid min-w-0 items-start gap-4 lg:grid-cols-2">
       <section className={panel}>
@@ -244,30 +219,36 @@ export default function UtilityBillSplitter({
       <section className={panel}>
         <h2 className="font-medium">{m.results}</h2>
         <div role="status" className="grid min-w-0 grid-cols-1 gap-4">
-          {result && cents ? (
+          {report && result && cents ? (
             <>
               <div className="flex flex-wrap items-baseline justify-between gap-2">
                 <span>
                   {m.days} · {number(result.days)}
                 </span>
                 <bdi className="text-2xl font-semibold tabular-nums">
-                  {format(cents)}
+                  {report.format(cents)}
                 </bdi>
               </div>
-              {rows.map((r, i) => (
+              {report.rows.map((r, i) => (
                 <div
                   key={i}
-                  className="flex flex-wrap items-center justify-between gap-2 border-t pt-3"
+                  className="grid min-w-0 grid-cols-1 gap-1 border-t pt-3"
                 >
-                  <div className="grid min-w-0 gap-1">
+                  <div className="flex flex-wrap items-baseline justify-between gap-2">
                     <bdi className="font-medium">{r.name}</bdi>
-                    <span className="text-sm text-muted-foreground">
-                      {m.days} · {number(r.days)}
-                    </span>
+                    <bdi className="text-xl font-semibold tabular-nums">
+                      {report.format(r.amount)}
+                    </bdi>
                   </div>
-                  <bdi className="text-xl font-semibold tabular-nums">
-                    {format(r.amount)}
-                  </bdi>
+                  <span className="text-sm text-muted-foreground">
+                    {m.days} · {number(r.days)}
+                    {r.dates && (
+                      <>
+                        {" "}
+                        · <bdi dir="ltr">{r.dates}</bdi>
+                      </>
+                    )}
+                  </span>
                 </div>
               ))}
               {result.vacant > 0 && (

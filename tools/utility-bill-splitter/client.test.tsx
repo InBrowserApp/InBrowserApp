@@ -28,7 +28,7 @@ test("splits each day among its residents before rounding", () => {
     33n,
     0n,
   ])
-  expect(dateError({ ...bill, start: "2023-02-29" })).toBe("missing")
+  expect(dateError({ ...bill, start: "2023-02-29" })?.code).toBe("missing")
   expect(readAmount("١٢٫٣٤", "ar")).toBe(1234n)
   expect(readAmount("１．２３４，５０", "de")).toBe(123450n)
   expect(readAmount("0.001", "en")).toBeNull()
@@ -88,4 +88,22 @@ test("rejects reversed dates, missing dates and stays outside the bill without s
   edit(screen.getByLabelText(m.end), "2024-12-31")
   screen.getByText(m.orderError)
   expect(screen.queryByText(m.copy)).toBeNull()
+})
+test("isolates dates, cleans names and marks only a bad endpoint", () => {
+  render(<Client lang="ar" messages={m} />)
+  const change = (node: HTMLElement, value: string) =>
+    fireEvent.change(node, { target: { value } })
+  const first = screen.getByPlaceholderText("Person 1")
+  change(first, "Alex")
+  change(first, "")
+  fireEvent.click(screen.getByText(m.example))
+  change(first, "Alex\u202e\u2028Lee")
+  screen.getByText("Alex Lee")
+  const start = screen.getAllByLabelText(m.from)[0]!
+  change(start, "2026-04-05")
+  change(start, "2026-03-31")
+  expect(start.getAttribute("aria-invalid")).toBe("true")
+  expect(
+    screen.getAllByLabelText(m.through)[0]!.getAttribute("aria-invalid")
+  ).toBe("false")
 })
