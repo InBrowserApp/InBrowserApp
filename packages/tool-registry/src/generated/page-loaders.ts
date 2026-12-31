@@ -295,6 +295,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "car-co2-emissions-calculator": () =>
     import("@tool/car-co2-emissions-calculator/page"),
   "car-lease-calculator": () => import("@tool/car-lease-calculator/page"),
+  "car-ownership-cost-calculator": () =>
+    import("@tool/car-ownership-cost-calculator/page"),
   "case-converter": () => import("@tool/case-converter/page"),
   "cash-conversion-cycle-calculator": () =>
     import("@tool/cash-conversion-cycle-calculator/page"),

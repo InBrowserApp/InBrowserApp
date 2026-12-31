@@ -29582,6 +29582,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "car-ownership-cost-calculator",
+    category: "finance",
+    icon: "car",
+    tags: [
+      "car ownership cost calculator",
+      "total cost of ownership",
+      "TCO",
+      "car running costs",
+      "vehicle expenses",
+      "cost per mile",
+      "cost per kilometer",
+      "car depreciation",
+      "monthly car cost",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تكلفة امتلاك سيارة",
+        description:
+          "قدّر التكلفة الإجمالية لامتلاك سيارة ومتوسطها شهريًا وسنويًا ولكل كيلومتر أو ميل، مع احتساب انخفاض القيمة والفوائد والتأمين والوقود أو الشحن والإصلاحات والضرائب.",
+      },
+      de: {
+        name: "Autokostenrechner – Kosten pro Monat, Jahr und Kilometer",
+        description:
+          "Berechne die Gesamtkosten deines Autos und die Kosten je Monat, Jahr, Meile oder km mit Wertverlust, Zinsen, Versicherung, Sprit oder Strom, Reparaturen und Steuern.",
+      },
+      en: {
+        name: "Car Ownership Cost Calculator",
+        description:
+          "Estimate the total cost of owning a car, per month, per year and per mile or km. Include depreciation, interest, insurance, fuel or charging, repairs and taxes.",
+      },
+      es: {
+        name: "Calculadora del coste de tener un coche",
+        description:
+          "Calcula el coste total de tener un coche, por mes, año, kilómetro o milla. Incluye depreciación, intereses, seguro, combustible o recarga, reparaciones e impuestos.",
+      },
+      fr: {
+        name: "Calculateur du coût de revient d’une voiture",
+        description:
+          "Estimez le coût total de votre voiture, par mois, par an, par kilomètre ou par mile. Incluez décote, intérêts, assurance, carburant ou recharge, réparations et taxes.",
+      },
+      he: {
+        name: "מחשבון עלות אחזקת רכב",
+        description:
+          "חשבו את העלות הכוללת של החזקת רכב ואת הממוצע לחודש, לשנה ולקילומטר או למייל. החישוב כולל ירידת ערך, ריבית, ביטוח, דלק או טעינה, תיקונים ומסים.",
+      },
+      hi: {
+        name: "कार रखने की कुल लागत का कैलकुलेटर",
+        description:
+          "कार रखने की कुल लागत और हर महीने, हर साल व प्रति किलोमीटर या मील का खर्च जानें। इसमें कार की कीमत में गिरावट, ब्याज, बीमा, ईंधन या चार्जिंग, मरम्मत और टैक्स शामिल हैं।",
+      },
+      id: {
+        name: "Kalkulator Biaya Kepemilikan Mobil",
+        description:
+          "Hitung total biaya memiliki mobil dan rata-rata per bulan, tahun, kilometer, atau mil. Sertakan penyusutan, bunga, asuransi, BBM atau pengisian daya, perbaikan, dan pajak.",
+      },
+      it: {
+        name: "Calcolatore del costo di possesso di un’auto",
+        description:
+          "Stima il costo totale dell’auto al mese, all’anno, al chilometro o al miglio. Includi svalutazione, interessi, assicurazione, carburante o ricarica, riparazioni e tasse.",
+      },
+      ja: {
+        name: "車の維持費・総保有コスト計算機",
+        description:
+          "車の購入から売却までの総費用と、月額・年額・1 kmまたは1マイルあたりの費用を試算。車の値下がり分、ローン利息、保険料、燃料代や充電代、修理費、税金を含めて計算できます。",
+      },
+      ko: {
+        name: "자동차 유지비 및 총소유비용 계산기",
+        description:
+          "차량 감가상각비, 대출 이자, 보험료, 주유비 또는 충전비, 수리비와 세금을 합산해 자동차 총소유비용과 월평균, 연평균, km당 또는 마일당 비용을 계산하세요.",
+      },
+      ms: {
+        name: "Kalkulator Kos Pemilikan Kereta",
+        description:
+          "Anggarkan jumlah kos memiliki kereta dan purata kos sebulan, setahun, bagi setiap kilometer atau batu. Ambil kira susut nilai, faedah, insurans, bahan api atau pengecasan, pembaikan dan cukai.",
+      },
+      nl: {
+        name: "Autokosten berekenen per maand, jaar en kilometer",
+        description:
+          "Bereken je totale autokosten en de kosten per maand, jaar, mijl of km met afschrijving, rente, verzekering, brandstof of laden, reparaties en belastingen.",
+      },
+      no: {
+        name: "Bilkostnadskalkulator – hva koster det å eie bil?",
+        description:
+          "Beregn totale bilkostnader og kostnad per måned, år, km eller engelsk mil. Ta med verditap, renter, forsikring, drivstoff eller lading, reparasjoner og avgifter.",
+      },
+      pl: {
+        name: "Kalkulator kosztów utrzymania samochodu",
+        description:
+          "Oblicz całkowity koszt posiadania auta oraz koszt miesięczny, roczny i na km lub milę. Uwzględnij utratę wartości, odsetki, ubezpieczenie, paliwo lub ładowanie, naprawy i podatki.",
+      },
+      pt: {
+        name: "Calculadora de custo total do carro",
+        description:
+          "Estime o custo total de ter um carro por mês, ano, quilômetro ou milha. Inclua depreciação, juros, seguro, combustível ou recarga, reparos e impostos.",
+      },
+      ru: {
+        name: "Калькулятор стоимости владения автомобилем",
+        description:
+          "Рассчитайте общие затраты на авто, расходы за месяц, год, милю или км с учётом потери стоимости, процентов, страховки, топлива или зарядки, ремонта и налогов.",
+      },
+      sv: {
+        name: "Bilkostnadskalkyl – vad kostar det att äga bil?",
+        description:
+          "Beräkna bilens totala kostnad och kostnaden per månad, år, km eller engelsk mil. Ta med värdeminskning, ränta, försäkring, bränsle eller laddning, reparationer och skatt.",
+      },
+      th: {
+        name: "เครื่องคำนวณค่าใช้จ่ายในการมีรถยนต์",
+        description:
+          "ประเมินต้นทุนรวมในการเป็นเจ้าของรถ ค่าใช้จ่ายเฉลี่ยต่อเดือน ต่อปี และต่อกิโลเมตรหรือไมล์ รวมค่าเสื่อมราคา ดอกเบี้ย ประกันภัย ค่าน้ำมันหรือค่าชาร์จ ค่าซ่อมและภาษี",
+      },
+      tr: {
+        name: "Araç Sahip Olma Maliyeti Hesaplama",
+        description:
+          "Değer kaybı, kredi faizi, sigorta, yakıt veya şarj, onarım ve vergileri dahil ederek aracın toplam, aylık, yıllık ve km ya da mil başına maliyetini hesaplayın.",
+      },
+      vi: {
+        name: "Công cụ tính chi phí sở hữu ô tô",
+        description:
+          "Ước tính tổng chi phí sở hữu ô tô và chi phí trung bình mỗi tháng, mỗi năm, mỗi km hoặc dặm. Tính cả khấu hao, lãi vay, bảo hiểm, nhiên liệu hoặc tiền sạc, sửa chữa và thuế.",
+      },
+      "zh-CN": {
+        name: "养车成本计算器",
+        description:
+          "估算汽车持有总成本和每月、每年、每公里或每英里的平均费用。计入车辆折旧、车贷利息、保险、油费或充电费、维修保养和税费。",
+      },
+      "zh-TW": {
+        name: "養車費用計算機",
+        description:
+          "試算汽車持有總成本，以及每月、每年、每公里或每英里的平均費用。納入車輛折舊、車貸利息、保險、油費或充電費、保養維修和稅費。",
+      },
+    },
+    relatedTools: [
+      "auto-loan-calculator",
+      "fuel-cost-calculator",
+      "ev-vs-gas-cost-calculator",
+      "monthly-budget-calculator",
+    ],
+  },
+  {
     slug: "case-converter",
     category: "text",
     icon: "case-sensitive",
@@ -261796,6 +261935,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     relatedTools: [
       "auto-loan-calculator",
       "fuel-cost-calculator",
+      "monthly-budget-calculator",
+    ],
+  },
+  "car-ownership-cost-calculator": {
+    slug: "car-ownership-cost-calculator",
+    category: "finance",
+    icon: "car",
+    tags: [
+      "car ownership cost calculator",
+      "total cost of ownership",
+      "TCO",
+      "car running costs",
+      "vehicle expenses",
+      "cost per mile",
+      "cost per kilometer",
+      "car depreciation",
+      "monthly car cost",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تكلفة امتلاك سيارة",
+        description:
+          "قدّر التكلفة الإجمالية لامتلاك سيارة ومتوسطها شهريًا وسنويًا ولكل كيلومتر أو ميل، مع احتساب انخفاض القيمة والفوائد والتأمين والوقود أو الشحن والإصلاحات والضرائب.",
+      },
+      de: {
+        name: "Autokostenrechner – Kosten pro Monat, Jahr und Kilometer",
+        description:
+          "Berechne die Gesamtkosten deines Autos und die Kosten je Monat, Jahr, Meile oder km mit Wertverlust, Zinsen, Versicherung, Sprit oder Strom, Reparaturen und Steuern.",
+      },
+      en: {
+        name: "Car Ownership Cost Calculator",
+        description:
+          "Estimate the total cost of owning a car, per month, per year and per mile or km. Include depreciation, interest, insurance, fuel or charging, repairs and taxes.",
+      },
+      es: {
+        name: "Calculadora del coste de tener un coche",
+        description:
+          "Calcula el coste total de tener un coche, por mes, año, kilómetro o milla. Incluye depreciación, intereses, seguro, combustible o recarga, reparaciones e impuestos.",
+      },
+      fr: {
+        name: "Calculateur du coût de revient d’une voiture",
+        description:
+          "Estimez le coût total de votre voiture, par mois, par an, par kilomètre ou par mile. Incluez décote, intérêts, assurance, carburant ou recharge, réparations et taxes.",
+      },
+      he: {
+        name: "מחשבון עלות אחזקת רכב",
+        description:
+          "חשבו את העלות הכוללת של החזקת רכב ואת הממוצע לחודש, לשנה ולקילומטר או למייל. החישוב כולל ירידת ערך, ריבית, ביטוח, דלק או טעינה, תיקונים ומסים.",
+      },
+      hi: {
+        name: "कार रखने की कुल लागत का कैलकुलेटर",
+        description:
+          "कार रखने की कुल लागत और हर महीने, हर साल व प्रति किलोमीटर या मील का खर्च जानें। इसमें कार की कीमत में गिरावट, ब्याज, बीमा, ईंधन या चार्जिंग, मरम्मत और टैक्स शामिल हैं।",
+      },
+      id: {
+        name: "Kalkulator Biaya Kepemilikan Mobil",
+        description:
+          "Hitung total biaya memiliki mobil dan rata-rata per bulan, tahun, kilometer, atau mil. Sertakan penyusutan, bunga, asuransi, BBM atau pengisian daya, perbaikan, dan pajak.",
+      },
+      it: {
+        name: "Calcolatore del costo di possesso di un’auto",
+        description:
+          "Stima il costo totale dell’auto al mese, all’anno, al chilometro o al miglio. Includi svalutazione, interessi, assicurazione, carburante o ricarica, riparazioni e tasse.",
+      },
+      ja: {
+        name: "車の維持費・総保有コスト計算機",
+        description:
+          "車の購入から売却までの総費用と、月額・年額・1 kmまたは1マイルあたりの費用を試算。車の値下がり分、ローン利息、保険料、燃料代や充電代、修理費、税金を含めて計算できます。",
+      },
+      ko: {
+        name: "자동차 유지비 및 총소유비용 계산기",
+        description:
+          "차량 감가상각비, 대출 이자, 보험료, 주유비 또는 충전비, 수리비와 세금을 합산해 자동차 총소유비용과 월평균, 연평균, km당 또는 마일당 비용을 계산하세요.",
+      },
+      ms: {
+        name: "Kalkulator Kos Pemilikan Kereta",
+        description:
+          "Anggarkan jumlah kos memiliki kereta dan purata kos sebulan, setahun, bagi setiap kilometer atau batu. Ambil kira susut nilai, faedah, insurans, bahan api atau pengecasan, pembaikan dan cukai.",
+      },
+      nl: {
+        name: "Autokosten berekenen per maand, jaar en kilometer",
+        description:
+          "Bereken je totale autokosten en de kosten per maand, jaar, mijl of km met afschrijving, rente, verzekering, brandstof of laden, reparaties en belastingen.",
+      },
+      no: {
+        name: "Bilkostnadskalkulator – hva koster det å eie bil?",
+        description:
+          "Beregn totale bilkostnader og kostnad per måned, år, km eller engelsk mil. Ta med verditap, renter, forsikring, drivstoff eller lading, reparasjoner og avgifter.",
+      },
+      pl: {
+        name: "Kalkulator kosztów utrzymania samochodu",
+        description:
+          "Oblicz całkowity koszt posiadania auta oraz koszt miesięczny, roczny i na km lub milę. Uwzględnij utratę wartości, odsetki, ubezpieczenie, paliwo lub ładowanie, naprawy i podatki.",
+      },
+      pt: {
+        name: "Calculadora de custo total do carro",
+        description:
+          "Estime o custo total de ter um carro por mês, ano, quilômetro ou milha. Inclua depreciação, juros, seguro, combustível ou recarga, reparos e impostos.",
+      },
+      ru: {
+        name: "Калькулятор стоимости владения автомобилем",
+        description:
+          "Рассчитайте общие затраты на авто, расходы за месяц, год, милю или км с учётом потери стоимости, процентов, страховки, топлива или зарядки, ремонта и налогов.",
+      },
+      sv: {
+        name: "Bilkostnadskalkyl – vad kostar det att äga bil?",
+        description:
+          "Beräkna bilens totala kostnad och kostnaden per månad, år, km eller engelsk mil. Ta med värdeminskning, ränta, försäkring, bränsle eller laddning, reparationer och skatt.",
+      },
+      th: {
+        name: "เครื่องคำนวณค่าใช้จ่ายในการมีรถยนต์",
+        description:
+          "ประเมินต้นทุนรวมในการเป็นเจ้าของรถ ค่าใช้จ่ายเฉลี่ยต่อเดือน ต่อปี และต่อกิโลเมตรหรือไมล์ รวมค่าเสื่อมราคา ดอกเบี้ย ประกันภัย ค่าน้ำมันหรือค่าชาร์จ ค่าซ่อมและภาษี",
+      },
+      tr: {
+        name: "Araç Sahip Olma Maliyeti Hesaplama",
+        description:
+          "Değer kaybı, kredi faizi, sigorta, yakıt veya şarj, onarım ve vergileri dahil ederek aracın toplam, aylık, yıllık ve km ya da mil başına maliyetini hesaplayın.",
+      },
+      vi: {
+        name: "Công cụ tính chi phí sở hữu ô tô",
+        description:
+          "Ước tính tổng chi phí sở hữu ô tô và chi phí trung bình mỗi tháng, mỗi năm, mỗi km hoặc dặm. Tính cả khấu hao, lãi vay, bảo hiểm, nhiên liệu hoặc tiền sạc, sửa chữa và thuế.",
+      },
+      "zh-CN": {
+        name: "养车成本计算器",
+        description:
+          "估算汽车持有总成本和每月、每年、每公里或每英里的平均费用。计入车辆折旧、车贷利息、保险、油费或充电费、维修保养和税费。",
+      },
+      "zh-TW": {
+        name: "養車費用計算機",
+        description:
+          "試算汽車持有總成本，以及每月、每年、每公里或每英里的平均費用。納入車輛折舊、車貸利息、保險、油費或充電費、保養維修和稅費。",
+      },
+    },
+    relatedTools: [
+      "auto-loan-calculator",
+      "fuel-cost-calculator",
+      "ev-vs-gas-cost-calculator",
       "monthly-budget-calculator",
     ],
   },

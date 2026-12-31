@@ -1093,6 +1093,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "car-lease-calculator",
   },
   {
+    category: "finance",
+    name: "車の維持費・総保有コスト計算機",
+    slug: "car-ownership-cost-calculator",
+  },
+  {
     category: "text",
     name: "ケースコンバーター",
     slug: "case-converter",

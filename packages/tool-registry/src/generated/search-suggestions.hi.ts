@@ -1093,6 +1093,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "car-lease-calculator",
   },
   {
+    category: "finance",
+    name: "कार रखने की कुल लागत का कैलकुलेटर",
+    slug: "car-ownership-cost-calculator",
+  },
+  {
     category: "text",
     name: "केस कन्वर्टर",
     slug: "case-converter",

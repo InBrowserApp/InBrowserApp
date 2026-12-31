@@ -1093,6 +1093,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "car-lease-calculator",
   },
   {
+    category: "finance",
+    name: "자동차 유지비 및 총소유비용 계산기",
+    slug: "car-ownership-cost-calculator",
+  },
+  {
     category: "text",
     name: "대소문자 변환기",
     slug: "case-converter",
