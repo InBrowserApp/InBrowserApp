@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Åpne Tasks.json",
+  "changeFile": "Bytt fil",
+  "dropHint": "Slipp den utpakkede JSON-filen fra Google Huskeliste her.",
+  "privacy": "Gjøremålene blir i denne nettleseren. Du trenger ikke å logge på.",
+  "example": "Prøv et eksempel",
+  "clear": "Tøm",
+  "download": "Last ned CSV",
+  "busy": "Konverterer gjøremål…",
+  "error": "Åpne én JSON-fil fra Google Huskeliste. Pakk først ut Tasks.json fra Google Takeout-arkivet.",
+  "large": "Eksporten er for stor eller kompleks. Bruk en JSON-fil på opptil 32 MiB med høyst 50 000 gjøremål.",
+  "empty": "Fant ingen lesbare gjøremål i eksporten.",
+  "total": "CSV-rader",
+  "skipped": "Utelatte gjøremål",
+  "preview": "De første 10 gjøremålene. CSV-filen inneholder også notater, datoer og ID-er.",
+  "task": "Gjøremål",
+  "list": "Liste",
+  "parent": "Overordnet gjøremål",
+  "status": "Status",
+  "done": "Fullført",
+  "open": "Åpent",
+  "deleted": "Slettet"
+}

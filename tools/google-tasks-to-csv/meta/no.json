@@ -1,0 +1,4 @@
+{
+  "name": "Eksporter Google Huskeliste til CSV",
+  "description": "Gjør om Tasks.json fra Google Takeout til CSV for Excel eller Google Regneark. Behold lister, overordnede gjøremål, notater, status, frister og planlagte starttider."
+}

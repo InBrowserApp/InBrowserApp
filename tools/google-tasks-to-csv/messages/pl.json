@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Otwórz Tasks.json",
+  "changeFile": "Zmień plik",
+  "dropHint": "Upuść tutaj rozpakowany plik JSON z Listy zadań Google.",
+  "privacy": "Zadania pozostają w tej przeglądarce. Logowanie nie jest wymagane.",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść",
+  "download": "Pobierz CSV",
+  "busy": "Konwertowanie zadań…",
+  "error": "Otwórz jeden plik JSON z Listy zadań Google. Najpierw wypakuj Tasks.json z archiwum Google Takeout.",
+  "large": "Eksport jest zbyt duży lub złożony. Użyj pliku JSON o rozmiarze do 32 MiB zawierającego najwyżej 50 000 zadań.",
+  "empty": "W eksporcie nie znaleziono zadań, które można odczytać.",
+  "total": "Wiersze CSV",
+  "skipped": "Pominięte zadania",
+  "preview": "Pierwsze 10 zadań. Plik CSV zawiera również notatki, daty i identyfikatory.",
+  "task": "Zadanie",
+  "list": "Lista",
+  "parent": "Zadanie nadrzędne",
+  "status": "Stan",
+  "done": "Ukończone",
+  "open": "Otwarte",
+  "deleted": "Usunięte"
+}

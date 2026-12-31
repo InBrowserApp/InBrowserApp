@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Buka Tasks.json",
+  "changeFile": "Gantikan fail",
+  "dropHint": "Lepaskan fail JSON Google Tasks yang telah diekstrak di sini.",
+  "privacy": "Tugasan anda kekal dalam pelayar ini. Anda tidak perlu log masuk.",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "download": "Muat turun CSV",
+  "busy": "Sedang menukar tugasan…",
+  "error": "Buka satu fail JSON yang dieksport daripada Google Tasks. Ekstrak Tasks.json daripada arkib Google Takeout terlebih dahulu.",
+  "large": "Fail eksport terlalu besar atau rumit. Gunakan fail JSON bersaiz maksimum 32 MiB dengan tidak lebih daripada 50,000 tugasan.",
+  "empty": "Tiada tugasan yang boleh dibaca dalam fail eksport ini.",
+  "total": "Baris CSV",
+  "skipped": "Tugasan dilangkau",
+  "preview": "10 tugasan pertama. CSV turut mengandungi nota, tarikh dan ID.",
+  "task": "Tugasan",
+  "list": "Senarai",
+  "parent": "Tugasan induk",
+  "status": "Status",
+  "done": "Selesai",
+  "open": "Belum selesai",
+  "deleted": "Dipadam"
+}

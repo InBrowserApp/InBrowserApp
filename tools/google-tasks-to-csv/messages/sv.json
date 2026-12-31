@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Öppna Tasks.json",
+  "changeFile": "Byt fil",
+  "dropHint": "Släpp den uppackade JSON-filen från Google Tasks här.",
+  "privacy": "Dina uppgifter stannar i den här webbläsaren. Du behöver inte logga in.",
+  "example": "Prova ett exempel",
+  "clear": "Rensa",
+  "download": "Ladda ned CSV",
+  "busy": "Konverterar uppgifter…",
+  "error": "Öppna en enda JSON-fil från Google Tasks. Packa först upp Tasks.json ur arkivet från Google Takeout.",
+  "large": "Exporten är för stor eller komplex. Använd en JSON-fil på högst 32 MiB med högst 50 000 uppgifter.",
+  "empty": "Inga läsbara uppgifter hittades i exporten.",
+  "total": "CSV-rader",
+  "skipped": "Överhoppade uppgifter",
+  "preview": "De första 10 uppgifterna. CSV-filen innehåller även anteckningar, datum och id:n.",
+  "task": "Uppgift",
+  "list": "Lista",
+  "parent": "Huvuduppgift",
+  "status": "Status",
+  "done": "Slutförd",
+  "open": "Öppen",
+  "deleted": "Borttagen"
+}

@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Buka Tasks.json",
+  "changeFile": "Ganti file",
+  "dropHint": "Letakkan file JSON Google Tasks yang sudah diekstrak di sini.",
+  "privacy": "Tugas Anda tetap di browser ini. Tidak perlu login.",
+  "example": "Coba contoh",
+  "clear": "Bersihkan",
+  "download": "Unduh CSV",
+  "busy": "Mengonversi tugas…",
+  "error": "Buka satu file JSON hasil ekspor Google Tasks. Ekstrak Tasks.json dari arsip Google Takeout terlebih dahulu.",
+  "large": "File ekspor terlalu besar atau rumit. Gunakan file JSON berukuran maksimal 32 MiB dengan paling banyak 50.000 tugas.",
+  "empty": "Tidak ada tugas yang dapat dibaca dalam file ekspor ini.",
+  "total": "Baris CSV",
+  "skipped": "Tugas yang dilewati",
+  "preview": "10 tugas pertama. CSV juga memuat catatan, tanggal, dan ID.",
+  "task": "Tugas",
+  "list": "Daftar",
+  "parent": "Tugas induk",
+  "status": "Status",
+  "done": "Selesai",
+  "open": "Belum selesai",
+  "deleted": "Dihapus"
+}

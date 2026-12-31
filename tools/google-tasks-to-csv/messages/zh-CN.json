@@ -1,0 +1,23 @@
+{
+  "chooseFile": "打开 Tasks.json",
+  "changeFile": "更换文件",
+  "dropHint": "将解压后的 Google Tasks JSON 文件拖到这里。",
+  "privacy": "任务数据仅在当前浏览器中处理，无需登录。",
+  "example": "试用示例",
+  "clear": "清空",
+  "download": "下载 CSV",
+  "busy": "正在转换任务…",
+  "error": "请先解压 Google 导出（Takeout）的归档文件，再打开一个 Google Tasks 导出的 Tasks.json 文件。",
+  "large": "导出内容过大或过于复杂。请选择不超过 32 MiB 且最多包含 50,000 个任务的 JSON 文件。",
+  "empty": "导出文件中没有可读取的任务。",
+  "total": "CSV 数据行数",
+  "skipped": "已跳过的任务数",
+  "preview": "预览前 10 个任务。CSV 还包含备注、日期和 ID。",
+  "task": "任务",
+  "list": "列表",
+  "parent": "父任务",
+  "status": "状态",
+  "done": "已完成",
+  "open": "未完成",
+  "deleted": "已删除"
+}

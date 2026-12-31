@@ -1,0 +1,4 @@
+{
+  "name": "Google Tasks exporteren naar CSV",
+  "description": "Zet Tasks.json uit Google Takeout om naar CSV voor Excel of Google Spreadsheets. Behoud lijsten, hoofdtaken, notities, status, deadlines en geplande starttijden."
+}

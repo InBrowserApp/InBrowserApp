@@ -1,0 +1,4 @@
+{
+  "name": "Google ToDo リストをCSVに変換",
+  "description": "Google データ エクスポートの Tasks.json をExcelやGoogle スプレッドシート用のCSVに変換。リスト、親タスク、メモ、完了状況、期限、開始予定日時を保持します。"
+}

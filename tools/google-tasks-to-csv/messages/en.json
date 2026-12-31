@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Open Tasks.json",
+  "changeFile": "Replace file",
+  "dropHint": "Drop the extracted Google Tasks JSON file here.",
+  "privacy": "Your tasks stay in this browser. No sign-in required.",
+  "example": "Try an example",
+  "clear": "Clear",
+  "download": "Download CSV",
+  "busy": "Converting tasks…",
+  "error": "Open one Google Tasks JSON export. Extract Tasks.json from the Google Takeout archive first.",
+  "large": "This export is too large or complex. Use a JSON file up to 32 MiB with at most 50,000 tasks.",
+  "empty": "No readable tasks found in this export.",
+  "total": "CSV rows",
+  "skipped": "Tasks skipped",
+  "preview": "First 10 tasks. The CSV also includes notes, dates and IDs.",
+  "task": "Task",
+  "list": "List",
+  "parent": "Parent task",
+  "status": "Status",
+  "done": "Completed",
+  "open": "Open",
+  "deleted": "Deleted"
+}

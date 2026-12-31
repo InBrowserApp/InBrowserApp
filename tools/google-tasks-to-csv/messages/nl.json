@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Tasks.json openen",
+  "changeFile": "Bestand vervangen",
+  "dropHint": "Sleep het uitgepakte JSON-bestand van Google Tasks hierheen.",
+  "privacy": "Je taken blijven in deze browser. Inloggen is niet nodig.",
+  "example": "Voorbeeld proberen",
+  "clear": "Wissen",
+  "download": "CSV downloaden",
+  "busy": "Taken worden omgezet…",
+  "error": "Open één JSON-export van Google Tasks. Pak eerst Tasks.json uit het Google Takeout-archief.",
+  "large": "Deze export is te groot of te complex. Gebruik een JSON-bestand van maximaal 32 MiB met hoogstens 50.000 taken.",
+  "empty": "Geen leesbare taken gevonden in deze export.",
+  "total": "CSV-rijen",
+  "skipped": "Overgeslagen taken",
+  "preview": "De eerste 10 taken. De CSV bevat ook notities, datums en ID’s.",
+  "task": "Taak",
+  "list": "Lijst",
+  "parent": "Hoofdtaak",
+  "status": "Status",
+  "done": "Voltooid",
+  "open": "Open",
+  "deleted": "Verwijderd"
+}

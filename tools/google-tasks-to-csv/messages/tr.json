@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Tasks.json dosyasını aç",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": "Arşivden çıkardığınız Google Görevler JSON dosyasını buraya bırakın.",
+  "privacy": "Görevleriniz bu tarayıcıda kalır. Oturum açmanız gerekmez.",
+  "example": "Örneği dene",
+  "clear": "Temizle",
+  "download": "CSV’yi indir",
+  "busy": "Görevler dönüştürülüyor…",
+  "error": "Google Görevler’den dışa aktarılan tek bir JSON dosyası açın. Önce Google Takeout arşivinden Tasks.json dosyasını çıkarın.",
+  "large": "Dışa aktarılan veriler çok büyük veya karmaşık. 32 MiB veya daha küçük, en fazla 50.000 görev içeren bir JSON dosyası kullanın.",
+  "empty": "Bu dosyada okunabilir görev bulunamadı.",
+  "total": "CSV satırları",
+  "skipped": "Atlanan görevler",
+  "preview": "İlk 10 görev gösteriliyor. CSV’de notlar, tarihler ve kimlikler de yer alır.",
+  "task": "Görev",
+  "list": "Liste",
+  "parent": "Üst görev",
+  "status": "Durum",
+  "done": "Tamamlandı",
+  "open": "Açık",
+  "deleted": "Silindi"
+}

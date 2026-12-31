@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển Google Tasks sang CSV",
+  "description": "Chuyển Tasks.json từ Google Takeout sang CSV cho Excel hoặc Google Trang tính. Giữ lại danh sách việc cần làm, việc chính, ghi chú, trạng thái hoàn thành, hạn chót và thời gian dự kiến bắt đầu."
+}

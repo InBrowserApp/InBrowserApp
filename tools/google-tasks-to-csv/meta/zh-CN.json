@@ -1,0 +1,4 @@
+{
+  "name": "Google Tasks 转 CSV",
+  "description": "将 Google 导出（Takeout）中的 Tasks.json 转为可在 Excel 或 Google 表格中打开的 CSV，保留任务列表、父任务、备注、完成状态、截止日期和计划开始时间。"
+}

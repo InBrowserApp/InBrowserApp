@@ -1,0 +1,4 @@
+{
+  "name": "Eksport Listy zadań Google do CSV",
+  "description": "Zamień Tasks.json z Google Takeout na CSV do Excela lub Arkuszy Google. Zachowaj listy, zadania nadrzędne, notatki, stan realizacji, terminy i planowane daty rozpoczęcia."
+}

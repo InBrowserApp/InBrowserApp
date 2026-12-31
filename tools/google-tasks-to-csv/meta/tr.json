@@ -1,0 +1,4 @@
+{
+  "name": "Google Görevler’i CSV’ye Dönüştür",
+  "description": "Google Takeout’tan aldığınız Tasks.json dosyasını Excel veya Google E-Tablolar için CSV’ye dönüştürün. Listeleri, üst görevleri, notları, tamamlanma durumunu, son tarihleri ve planlanan başlangıçları koruyun."
+}
