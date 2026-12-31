@@ -7448,6 +7448,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "syntax-tree-generator",
   },
   {
+    category: "games",
+    name: "Placar de tênis de mesa",
+    slug: "table-tennis-scoreboard",
+  },
+  {
     category: "text",
     name: "Converter tabulações em espaços",
     slug: "tabs-to-spaces-converter",

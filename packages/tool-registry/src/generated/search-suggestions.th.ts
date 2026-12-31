@@ -7448,6 +7448,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "syntax-tree-generator",
   },
   {
+    category: "games",
+    name: "กระดานคะแนนปิงปองออนไลน์",
+    slug: "table-tennis-scoreboard",
+  },
+  {
     category: "text",
     name: "แปลงแท็บเป็นช่องว่าง",
     slug: "tabs-to-spaces-converter",

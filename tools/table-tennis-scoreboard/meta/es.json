@@ -1,0 +1,4 @@
+{
+  "name": "Marcador de tenis de mesa",
+  "description": "Lleva el tanteo de un partido individual de ping-pong. El marcador indica a quién le toca sacar, cuenta los juegos y cambia de lado automáticamente. Deshaz puntos, copia el resultado o usa la pantalla completa."
+}

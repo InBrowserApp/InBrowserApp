@@ -276,3 +276,4 @@ export {
 
 export { GitHub } from "./github"
 export { TennisBall } from "./tennis-ball"
+export { TableTennis } from "./table-tennis"

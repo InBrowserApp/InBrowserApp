@@ -7448,6 +7448,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "syntax-tree-generator",
   },
   {
+    category: "games",
+    name: "Masa Tenisi Skor Tablosu",
+    slug: "table-tennis-scoreboard",
+  },
+  {
     category: "text",
     name: "Sekmeleri Boşluğa Dönüştürme",
     slug: "tabs-to-spaces-converter",

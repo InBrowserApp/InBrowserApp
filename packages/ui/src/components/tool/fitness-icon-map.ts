@@ -5,6 +5,7 @@ import {
   Dumbbell,
   Pill,
   Scale,
+  TableTennis,
   WavesLadder,
 } from "@workspace/ui/icons"
 
@@ -15,5 +16,6 @@ export const fitnessIcons = {
   dumbbell: Dumbbell,
   pill: Pill,
   scale: Scale,
+  "table-tennis": TableTennis,
   "waves-ladder": WavesLadder,
 }

@@ -7448,6 +7448,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "syntax-tree-generator",
   },
   {
+    category: "games",
+    name: "Bảng điểm bóng bàn trực tuyến",
+    slug: "table-tennis-scoreboard",
+  },
+  {
     category: "text",
     name: "Chuyển tab thành dấu cách",
     slug: "tabs-to-spaces-converter",

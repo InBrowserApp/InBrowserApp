@@ -7448,6 +7448,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "syntax-tree-generator",
   },
   {
+    category: "games",
+    name: "Papan Skor Tenis Meja",
+    slug: "table-tennis-scoreboard",
+  },
+  {
     category: "text",
     name: "Konverter Tab ke Spasi",
     slug: "tabs-to-spaces-converter",

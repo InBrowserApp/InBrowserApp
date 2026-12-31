@@ -7448,6 +7448,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "syntax-tree-generator",
   },
   {
+    category: "games",
+    name: "卓球スコアボード",
+    slug: "table-tennis-scoreboard",
+  },
+  {
     category: "text",
     name: "タブ・スペース変換ツール",
     slug: "tabs-to-spaces-converter",

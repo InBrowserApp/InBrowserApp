@@ -7448,6 +7448,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "syntax-tree-generator",
   },
   {
+    category: "games",
+    name: "Табло для настольного тенниса",
+    slug: "table-tennis-scoreboard",
+  },
+  {
     category: "text",
     name: "Замена табуляции пробелами",
     slug: "tabs-to-spaces-converter",

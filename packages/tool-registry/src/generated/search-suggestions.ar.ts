@@ -7448,6 +7448,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "syntax-tree-generator",
   },
   {
+    category: "games",
+    name: "لوحة نتائج تنس الطاولة",
+    slug: "table-tennis-scoreboard",
+  },
+  {
     category: "text",
     name: "تحويل علامات الجدولة إلى مسافات",
     slug: "tabs-to-spaces-converter",
