@@ -7064,6 +7064,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Calculadora de filtros de cruce para altavoces",
+    slug: "speaker-crossover-calculator",
+  },
+  {
+    category: "audio",
     name: "Calculadora SPL para altavoces",
     slug: "speaker-spl-calculator",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna delningsfilter för högtalare",
+  "description": "Beräkna värden för spolar och kondensatorer i ett passivt tvåvägsfilter. Se kopplingsscheman för lågpass och högpass med olika impedanser för bas och diskant."
+}

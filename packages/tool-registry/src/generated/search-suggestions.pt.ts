@@ -7064,6 +7064,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Calculadora de crossover passivo para alto-falantes",
+    slug: "speaker-crossover-calculator",
+  },
+  {
+    category: "audio",
     name: "Calculadora SPL para alto-falantes",
     slug: "speaker-spl-calculator",
   },

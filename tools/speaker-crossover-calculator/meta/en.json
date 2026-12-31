@@ -1,0 +1,4 @@
+{
+  "name": "Speaker Crossover Calculator",
+  "description": "Calculate capacitor and inductor values for a passive two-way speaker crossover. See low-pass and high-pass diagrams for different woofer and tweeter impedances."
+}

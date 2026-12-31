@@ -7064,6 +7064,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Hoparlör Crossover Hesaplayıcı",
+    slug: "speaker-crossover-calculator",
+  },
+  {
+    category: "audio",
     name: "Hoparlör SPL Hesaplayıcı",
     slug: "speaker-spl-calculator",
   },

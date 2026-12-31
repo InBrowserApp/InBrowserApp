@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore di crossover passivi per diffusori",
+  "description": "Calcola i valori di condensatori e induttori per un crossover passivo a due vie. Consulta gli schemi passa-basso e passa-alto per diverse impedenze di woofer e tweeter."
+}

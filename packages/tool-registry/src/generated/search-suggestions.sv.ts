@@ -7064,6 +7064,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Beräkna delningsfilter för högtalare",
+    slug: "speaker-crossover-calculator",
+  },
+  {
+    category: "audio",
     name: "SPL-kalkylator för högtalare",
     slug: "speaker-spl-calculator",
   },

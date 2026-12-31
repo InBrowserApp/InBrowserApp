@@ -7064,6 +7064,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "حاسبة كروس أوفر السماعات",
+    slug: "speaker-crossover-calculator",
+  },
+  {
+    category: "audio",
     name: "حاسبة مستوى ضغط صوت السماعة",
     slug: "speaker-spl-calculator",
   },

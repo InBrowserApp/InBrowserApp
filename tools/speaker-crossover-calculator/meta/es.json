@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de filtros de cruce para altavoces",
+  "description": "Calcula las bobinas y los condensadores de un filtro pasivo de dos vías. Consulta los esquemas de paso bajo y paso alto para distintas impedancias del woofer y del tweeter."
+}

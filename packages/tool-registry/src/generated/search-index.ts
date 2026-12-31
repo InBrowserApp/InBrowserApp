@@ -184405,6 +184405,142 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "speaker-crossover-calculator",
+    category: "audio",
+    secondaryCategories: ["science"],
+    icon: "volume-2",
+    tags: [
+      "speaker crossover calculator",
+      "2-way crossover",
+      "passive crossover",
+      "woofer",
+      "tweeter",
+      "Butterworth",
+      "Linkwitz-Riley",
+      "low-pass filter",
+      "high-pass filter",
+      "inductor",
+      "capacitor",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة كروس أوفر السماعات",
+        description:
+          "احسب قيم المكثفات والملفات لدائرة تقسيم تردد سلبية ثنائية المسار. اعرض مخططات مرشّحي التمرير المنخفض والعالي لمعاوقات مختلفة للوُوفر والتويتر.",
+      },
+      de: {
+        name: "Frequenzweichen-Rechner für Lautsprecher",
+        description:
+          "Berechne Spulen und Kondensatoren für eine passive Zweiwegeweiche. Sieh dir die Schaltbilder für Tiefpass und Hochpass mit unterschiedlichen Impedanzen von Tief- und Hochtöner an.",
+      },
+      en: {
+        name: "Speaker Crossover Calculator",
+        description:
+          "Calculate capacitor and inductor values for a passive two-way speaker crossover. See low-pass and high-pass diagrams for different woofer and tweeter impedances.",
+      },
+      es: {
+        name: "Calculadora de filtros de cruce para altavoces",
+        description:
+          "Calcula las bobinas y los condensadores de un filtro pasivo de dos vías. Consulta los esquemas de paso bajo y paso alto para distintas impedancias del woofer y del tweeter.",
+      },
+      fr: {
+        name: "Calculateur de filtre passif pour enceinte",
+        description:
+          "Calculez les valeurs des condensateurs et des bobines d’un filtre passif à deux voies. Consultez les schémas passe-bas et passe-haut selon les impédances du woofer et du tweeter.",
+      },
+      he: {
+        name: "מחשבון קרוסאובר לרמקולים",
+        description:
+          "חשבו ערכי קבלים וסלילים לקרוסאובר פסיבי דו־דרכי. צפו בתרשימי מסננים למעבר תדרים נמוכים וגבוהים לפי העכבות של הוופר והטוויטר.",
+      },
+      hi: {
+        name: "स्पीकर क्रॉसओवर कैलकुलेटर",
+        description:
+          "पैसिव टू-वे स्पीकर क्रॉसओवर के लिए कैपेसिटर और इंडक्टर के मान निकालें। वूफ़र और ट्वीटर की अलग-अलग प्रतिबाधाओं के लिए लो-पास और हाई-पास सर्किट देखें।",
+      },
+      id: {
+        name: "Kalkulator Crossover Speaker",
+        description:
+          "Hitung nilai kapasitor dan induktor untuk crossover pasif speaker dua jalur. Lihat diagram low-pass dan high-pass sesuai impedansi woofer dan tweeter.",
+      },
+      it: {
+        name: "Calcolatore di crossover passivi per diffusori",
+        description:
+          "Calcola i valori di condensatori e induttori per un crossover passivo a due vie. Consulta gli schemi passa-basso e passa-alto per diverse impedenze di woofer e tweeter.",
+      },
+      ja: {
+        name: "スピーカー用クロスオーバー計算機",
+        description:
+          "2ウェイスピーカーのパッシブネットワークに必要なコンデンサーとコイルの値を計算します。ウーファーとツイーターのインピーダンスを個別に設定し、ローパスとハイパスの回路図を確認できます。",
+      },
+      ko: {
+        name: "스피커 크로스오버 계산기",
+        description:
+          "2웨이 스피커용 패시브 크로스오버에 필요한 커패시터와 인덕터 값을 계산하세요. 우퍼와 트위터의 임피던스를 각각 입력하고 저역 통과 및 고역 통과 회로도를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Crossover Pembesar Suara",
+        description:
+          "Kira nilai kapasitor dan induktor untuk crossover pasif dua hala. Lihat rajah penapis lulus rendah dan lulus tinggi mengikut impedans woofer dan tweeter.",
+      },
+      nl: {
+        name: "Scheidingsfilter voor luidsprekers berekenen",
+        description:
+          "Bereken spoel- en condensatorwaarden voor een passief tweewegfilter. Bekijk de schema’s van het laag- en hoogdoorlaatfilter voor verschillende impedanties van woofer en tweeter.",
+      },
+      no: {
+        name: "Delefilterkalkulator for høyttalere",
+        description:
+          "Beregn verdiene for spoler og kondensatorer i et passivt toveis delefilter. Se koblingsskjemaer for lavpass og høypass med ulik impedans i bass- og diskantelementet.",
+      },
+      pl: {
+        name: "Kalkulator zwrotnicy głośnikowej",
+        description:
+          "Oblicz indukcyjność cewek i pojemność kondensatorów do pasywnej zwrotnicy dwudrożnej. Zobacz schematy filtrów dla różnych impedancji głośników nisko- i wysokotonowego.",
+      },
+      pt: {
+        name: "Calculadora de crossover passivo para alto-falantes",
+        description:
+          "Calcule os valores de capacitores e indutores de um divisor de frequência passivo de duas vias. Veja os esquemas passa-baixas e passa-altas para diferentes impedâncias do woofer e do tweeter.",
+      },
+      ru: {
+        name: "Калькулятор кроссовера для акустики",
+        description:
+          "Рассчитайте номиналы катушек и конденсаторов для пассивного двухполосного кроссовера. Посмотрите схемы ФНЧ и ФВЧ для разных импедансов НЧ- и ВЧ-динамиков.",
+      },
+      sv: {
+        name: "Beräkna delningsfilter för högtalare",
+        description:
+          "Beräkna värden för spolar och kondensatorer i ett passivt tvåvägsfilter. Se kopplingsscheman för lågpass och högpass med olika impedanser för bas och diskant.",
+      },
+      th: {
+        name: "เครื่องคำนวณครอสโอเวอร์ลำโพง",
+        description:
+          "คำนวณค่าตัวเก็บประจุและตัวเหนี่ยวนำสำหรับครอสโอเวอร์แบบพาสซีฟของลำโพง 2 ทาง กำหนดอิมพีแดนซ์ของวูฟเฟอร์และทวีตเตอร์แยกกัน แล้วดูผังวงจรกรองความถี่ต่ำผ่านและสูงผ่าน",
+      },
+      tr: {
+        name: "Hoparlör Crossover Hesaplayıcı",
+        description:
+          "İki yollu pasif hoparlör filtresi için kondansatör ve bobin değerlerini hesaplayın. Farklı woofer ve tweeter empedanslarına göre alçak ve yüksek geçiren filtre şemalarını inceleyin.",
+      },
+      vi: {
+        name: "Công cụ tính mạch phân tần loa",
+        description:
+          "Tính điện dung và độ tự cảm cho mạch phân tần thụ động của loa hai đường tiếng. Nhập riêng trở kháng loa trầm và loa treble để xem sơ đồ mạch lọc thông thấp và thông cao.",
+      },
+      "zh-CN": {
+        name: "扬声器分频器计算器",
+        description:
+          "计算无源二分频音箱所需的电容值和电感值。分别输入低音和高音单元的阻抗，查看低通与高通电路图。",
+      },
+      "zh-TW": {
+        name: "喇叭分音器計算機",
+        description:
+          "計算被動式二音路喇叭分音器所需的電容值與電感值。分別輸入低音和高音單體的阻抗，查看低通與高通電路圖。",
+      },
+    },
+  },
+  {
     slug: "speaker-spl-calculator",
     category: "audio",
     secondaryCategories: ["science"],

@@ -7064,6 +7064,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Scheidingsfilter voor luidsprekers berekenen",
+    slug: "speaker-crossover-calculator",
+  },
+  {
+    category: "audio",
     name: "Luidspreker-SPL berekenen",
     slug: "speaker-spl-calculator",
   },

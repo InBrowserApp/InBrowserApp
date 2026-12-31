@@ -7064,6 +7064,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "스피커 크로스오버 계산기",
+    slug: "speaker-crossover-calculator",
+  },
+  {
+    category: "audio",
     name: "스피커 음압 레벨 계산기",
     slug: "speaker-spl-calculator",
   },

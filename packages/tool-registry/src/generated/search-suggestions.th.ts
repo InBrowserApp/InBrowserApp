@@ -7064,6 +7064,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "เครื่องคำนวณครอสโอเวอร์ลำโพง",
+    slug: "speaker-crossover-calculator",
+  },
+  {
+    category: "audio",
     name: "เครื่องคำนวณ SPL ลำโพง",
     slug: "speaker-spl-calculator",
   },

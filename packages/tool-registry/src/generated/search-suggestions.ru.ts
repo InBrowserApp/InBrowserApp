@@ -7064,6 +7064,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Калькулятор кроссовера для акустики",
+    slug: "speaker-crossover-calculator",
+  },
+  {
+    category: "audio",
     name: "Калькулятор звукового давления динамика",
     slug: "speaker-spl-calculator",
   },

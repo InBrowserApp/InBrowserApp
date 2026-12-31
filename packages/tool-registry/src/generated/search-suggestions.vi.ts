@@ -7064,6 +7064,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Công cụ tính mạch phân tần loa",
+    slug: "speaker-crossover-calculator",
+  },
+  {
+    category: "audio",
     name: "Công cụ tính SPL loa",
     slug: "speaker-spl-calculator",
   },

@@ -7064,6 +7064,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Speaker Crossover Calculator",
+    slug: "speaker-crossover-calculator",
+  },
+  {
+    category: "audio",
     name: "Speaker SPL Calculator",
     slug: "speaker-spl-calculator",
   },

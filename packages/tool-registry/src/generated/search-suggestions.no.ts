@@ -7064,6 +7064,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Delefilterkalkulator for høyttalere",
+    slug: "speaker-crossover-calculator",
+  },
+  {
+    category: "audio",
     name: "SPL-kalkulator for høyttalere",
     slug: "speaker-spl-calculator",
   },

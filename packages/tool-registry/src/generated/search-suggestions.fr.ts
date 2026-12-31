@@ -7064,6 +7064,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Calculateur de filtre passif pour enceinte",
+    slug: "speaker-crossover-calculator",
+  },
+  {
+    category: "audio",
     name: "Calculateur SPL pour enceinte",
     slug: "speaker-spl-calculator",
   },

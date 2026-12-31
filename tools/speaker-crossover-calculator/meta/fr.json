@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de filtre passif pour enceinte",
+  "description": "Calculez les valeurs des condensateurs et des bobines d’un filtre passif à deux voies. Consultez les schémas passe-bas et passe-haut selon les impédances du woofer et du tweeter."
+}

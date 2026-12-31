@@ -7064,6 +7064,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Frequenzweichen-Rechner für Lautsprecher",
+    slug: "speaker-crossover-calculator",
+  },
+  {
+    category: "audio",
     name: "Lautsprecher-Schalldruckrechner",
     slug: "speaker-spl-calculator",
   },

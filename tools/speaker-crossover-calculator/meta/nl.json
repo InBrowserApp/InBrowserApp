@@ -1,0 +1,4 @@
+{
+  "name": "Scheidingsfilter voor luidsprekers berekenen",
+  "description": "Bereken spoel- en condensatorwaarden voor een passief tweewegfilter. Bekijk de schema’s van het laag- en hoogdoorlaatfilter voor verschillende impedanties van woofer en tweeter."
+}
