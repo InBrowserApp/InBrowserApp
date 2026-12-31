@@ -4978,6 +4978,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nd-filter-calculator",
   },
   {
+    category: "finance",
+    name: "Efektif Kira Hesaplama",
+    slug: "net-effective-rent-calculator",
+  },
+  {
     category: "math",
     name: "Net Tavsiye Skoru (NPS) Hesaplayıcı",
     slug: "net-promoter-score-calculator",

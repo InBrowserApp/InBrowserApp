@@ -4978,6 +4978,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nd-filter-calculator",
   },
   {
+    category: "finance",
+    name: "フリーレントの実質家賃計算ツール",
+    slug: "net-effective-rent-calculator",
+  },
+  {
     category: "math",
     name: "ネットプロモータースコア（NPS）計算ツール",
     slug: "net-promoter-score-calculator",

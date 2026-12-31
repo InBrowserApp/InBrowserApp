@@ -4978,6 +4978,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nd-filter-calculator",
   },
   {
+    category: "finance",
+    name: "Beräkna snitthyran efter rabatt",
+    slug: "net-effective-rent-calculator",
+  },
+  {
     category: "math",
     name: "Beräkna Net Promoter Score (NPS)",
     slug: "net-promoter-score-calculator",

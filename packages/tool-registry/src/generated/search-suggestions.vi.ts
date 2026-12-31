@@ -4978,6 +4978,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nd-filter-calculator",
   },
   {
+    category: "finance",
+    name: "Công cụ tính tiền thuê nhà sau ưu đãi",
+    slug: "net-effective-rent-calculator",
+  },
+  {
     category: "math",
     name: "Công cụ tính Net Promoter Score (NPS)",
     slug: "net-promoter-score-calculator",

@@ -4978,6 +4978,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nd-filter-calculator",
   },
   {
+    category: "finance",
+    name: "Calculadora de aluguel efetivo",
+    slug: "net-effective-rent-calculator",
+  },
+  {
     category: "math",
     name: "Calculadora de Net Promoter Score (NPS)",
     slug: "net-promoter-score-calculator",

@@ -4978,6 +4978,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nd-filter-calculator",
   },
   {
+    category: "finance",
+    name: "Effektive Monatsmiete berechnen",
+    slug: "net-effective-rent-calculator",
+  },
+  {
     category: "math",
     name: "Net Promoter Score (NPS) berechnen",
     slug: "net-promoter-score-calculator",

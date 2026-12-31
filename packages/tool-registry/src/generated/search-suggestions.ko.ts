@@ -4978,6 +4978,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nd-filter-calculator",
   },
   {
+    category: "finance",
+    name: "실질 월세 계산기",
+    slug: "net-effective-rent-calculator",
+  },
+  {
     category: "math",
     name: "순추천고객지수(NPS) 계산기",
     slug: "net-promoter-score-calculator",

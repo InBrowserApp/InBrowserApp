@@ -4978,6 +4978,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nd-filter-calculator",
   },
   {
+    category: "finance",
+    name: "מחשבון שכר דירה אפקטיבי לאחר הנחות",
+    slug: "net-effective-rent-calculator",
+  },
+  {
     category: "math",
     name: "מחשבון מדד הממליצים (NPS)",
     slug: "net-promoter-score-calculator",

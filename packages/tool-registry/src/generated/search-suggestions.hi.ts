@@ -4978,6 +4978,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nd-filter-calculator",
   },
   {
+    category: "finance",
+    name: "छूट के बाद औसत किराया कैलकुलेटर",
+    slug: "net-effective-rent-calculator",
+  },
+  {
     category: "math",
     name: "नेट प्रमोटर स्कोर (NPS) कैलकुलेटर",
     slug: "net-promoter-score-calculator",

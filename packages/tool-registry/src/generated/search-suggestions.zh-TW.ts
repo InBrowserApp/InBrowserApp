@@ -4978,6 +4978,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "nd-filter-calculator",
   },
   {
+    category: "finance",
+    name: "優惠後平均月租計算機",
+    slug: "net-effective-rent-calculator",
+  },
+  {
     category: "math",
     name: "淨推薦分數（NPS）計算機",
     slug: "net-promoter-score-calculator",
