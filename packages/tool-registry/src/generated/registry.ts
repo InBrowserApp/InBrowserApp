@@ -84958,6 +84958,141 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["gpx-viewer", "kml-geojson-converter", "gpx-track-trimmer"],
   },
   {
+    slug: "gpx-privacy-zones",
+    category: "geo",
+    icon: "eye-off",
+    tags: [
+      "gpx",
+      "gps",
+      "track",
+      "privacy",
+      "zones",
+      "redact",
+      "location",
+      "running",
+      "cycling",
+    ],
+    locales: {
+      ar: {
+        name: "مناطق الخصوصية لمسارات GPX",
+        description:
+          "أخفِ كل مرور قرب بداية مسار GPX أو نهايته أو موقع خاص آخر. عاين الفجوات دون اتصال بالإنترنت ونزّل نسخة لا تحتوي إلا على إحداثيات GPS.",
+      },
+      de: {
+        name: "Privatzonen für GPX-Tracks",
+        description:
+          "Blende alle Passagen nahe Start, Ziel oder einem weiteren privaten Ort aus. Prüfe die Lücken offline und lade eine GPX-Kopie mit reinen GPS-Koordinaten herunter.",
+      },
+      en: {
+        name: "GPX Privacy Zones",
+        description:
+          "Hide every visit near the start, finish or another private location in a GPX track. Preview the gaps offline and download a copy with only GPS coordinates.",
+      },
+      es: {
+        name: "Zonas de privacidad para trayectos GPX",
+        description:
+          "Oculta cada paso cerca del inicio, el final u otro lugar privado de un trayecto GPX. Revisa los cortes sin conexión y descarga una copia solo con coordenadas GPS.",
+      },
+      fr: {
+        name: "Zones de confidentialité pour traces GPX",
+        description:
+          "Masquez chaque passage près du départ, de l’arrivée ou d’un autre lieu privé sur une trace GPX. Vérifiez les coupures hors ligne et téléchargez une copie limitée aux coordonnées GPS.",
+      },
+      he: {
+        name: "אזורי פרטיות במסלולי GPX",
+        description:
+          "הסתירו כל מעבר ליד תחילת מסלול GPX, סופו או מקום פרטי נוסף. בדקו את הפערים במסלול ללא חיבור לאינטרנט והורידו עותק עם קואורדינטות GPS בלבד.",
+      },
+      hi: {
+        name: "GPX ट्रैक के लिए प्राइवेसी ज़ोन",
+        description:
+          "GPX ट्रैक की शुरुआत, अंत या किसी अन्य निजी जगह के पास से हर बार गुज़रने का रिकॉर्ड छिपाएँ। ऑफ़लाइन देखें कि कहाँ-कहाँ ट्रैक टूटेगा और सिर्फ़ GPS निर्देशांक वाली कॉपी डाउनलोड करें।",
+      },
+      id: {
+        name: "Zona Privasi Trek GPX",
+        description:
+          "Sembunyikan setiap bagian trek GPX yang melewati area dekat titik awal, akhir, atau lokasi pribadi lainnya. Tinjau celah secara offline dan unduh salinan berisi koordinat GPS saja.",
+      },
+      it: {
+        name: "Zone di privacy per tracce GPX",
+        description:
+          "Nascondi ogni passaggio vicino alla partenza, all’arrivo o a un altro luogo privato in una traccia GPX. Verifica le interruzioni offline e scarica una copia con le sole coordinate GPS.",
+      },
+      ja: {
+        name: "GPXトラックのプライバシーゾーン設定",
+        description:
+          "GPXトラックからスタート地点やゴール地点、指定した場所の周辺を通る区間をすべて非表示にします。途切れる箇所をオフラインで確認し、GPS座標だけのコピーをダウンロードできます。",
+      },
+      ko: {
+        name: "GPX 트랙 비공개 구역 설정",
+        description:
+          "GPX 트랙에서 출발지, 도착지 또는 지정한 장소 주변을 지날 때마다 해당 구간을 숨기세요. 트랙이 끊기는 지점을 오프라인에서 확인하고 GPS 좌표만 담은 사본을 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Zon Privasi Trek GPX",
+        description:
+          "Sembunyikan setiap bahagian trek GPX yang melalui kawasan berhampiran titik mula, titik akhir atau lokasi peribadi lain. Semak jurang di luar talian dan muat turun salinan yang hanya mengandungi koordinat GPS.",
+      },
+      nl: {
+        name: "Privacyzones voor GPX-tracks",
+        description:
+          "Verberg alle passages bij de start, de finish of een andere privéplek. Bekijk de onderbrekingen offline en download een GPX-kopie met alleen gps-coördinaten.",
+      },
+      no: {
+        name: "Personvernsoner for GPX-spor",
+        description:
+          "Skjul alle passeringer nær start, mål eller et annet privat sted. Se bruddene i sporet uten nett og last ned en GPX-kopi med bare GPS-koordinater.",
+      },
+      pl: {
+        name: "Strefy prywatności na śladzie GPX",
+        description:
+          "Ukryj wszystkie przejścia i przejazdy w pobliżu startu, mety lub innego prywatnego miejsca. Sprawdź przerwy offline i pobierz kopię GPX z samymi współrzędnymi GPS.",
+      },
+      pt: {
+        name: "Zonas de privacidade para trilhas GPX",
+        description:
+          "Oculte cada passagem perto do início, do fim ou de outro local privado em uma trilha GPX. Confira os cortes offline e baixe uma cópia apenas com as coordenadas GPS.",
+      },
+      ru: {
+        name: "Приватные зоны в GPX-треке",
+        description:
+          "Скройте все участки трека рядом со стартом, финишем или в другой выбранной зоне. Проверьте разрывы офлайн и скачайте копию GPX только с GPS-координатами.",
+      },
+      sv: {
+        name: "Integritetszoner för GPX-spår",
+        description:
+          "Dölj alla passager nära start, mål eller en annan privat plats. Granska avbrotten offline och ladda ned en GPX-kopia med enbart GPS-koordinater.",
+      },
+      th: {
+        name: "ตั้งค่าโซนส่วนตัวในแทร็ก GPX",
+        description:
+          "ซ่อนช่วงที่ผ่านใกล้จุดเริ่มต้น จุดสิ้นสุด หรือสถานที่ส่วนตัวทุกครั้งในแทร็ก GPX ดูตัวอย่างช่วงที่ขาดหายแบบออฟไลน์ แล้วดาวน์โหลดสำเนาที่มีเฉพาะพิกัด GPS",
+      },
+      tr: {
+        name: "GPX İzleri İçin Gizlilik Bölgeleri",
+        description:
+          "GPX izinde başlangıç, bitiş veya özel bir konum yakınındaki tüm geçişleri gizleyin. Boşlukları çevrimdışı inceleyip yalnızca GPS koordinatlarını içeren bir kopya indirin.",
+      },
+      vi: {
+        name: "Thiết lập vùng riêng tư cho hành trình GPX",
+        description:
+          "Ẩn mọi đoạn đi qua gần điểm đầu, điểm cuối hoặc địa điểm riêng tư khác trên hành trình GPX. Xem trước các khoảng trống khi ngoại tuyến và tải bản sao chỉ chứa tọa độ GPS.",
+      },
+      "zh-CN": {
+        name: "GPX 轨迹隐私区域设置",
+        description:
+          "隐藏 GPX 轨迹中每次经过起点、终点或其他私人地点附近的路段。离线预览轨迹断开的位置，下载仅含 GPS 坐标的副本。",
+      },
+      "zh-TW": {
+        name: "GPX 航跡隱私區域設定",
+        description:
+          "隱藏 GPX 航跡中每次經過起點、終點或其他私人地點附近的路段。離線預覽航跡中斷的位置，下載只含 GPS 座標的副本。",
+      },
+    },
+    relatedGroups: ["gpx-track-editing"],
+    relatedTools: ["gpx-viewer", "gpx-track-trimmer"],
+  },
+  {
     slug: "gpx-time-shifter",
     category: "geo",
     secondaryCategories: ["time"],
@@ -316340,6 +316475,141 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["geospatial-conversion", "gpx-track-editing"],
     relatedTools: ["gpx-viewer", "kml-geojson-converter", "gpx-track-trimmer"],
+  },
+  "gpx-privacy-zones": {
+    slug: "gpx-privacy-zones",
+    category: "geo",
+    icon: "eye-off",
+    tags: [
+      "gpx",
+      "gps",
+      "track",
+      "privacy",
+      "zones",
+      "redact",
+      "location",
+      "running",
+      "cycling",
+    ],
+    locales: {
+      ar: {
+        name: "مناطق الخصوصية لمسارات GPX",
+        description:
+          "أخفِ كل مرور قرب بداية مسار GPX أو نهايته أو موقع خاص آخر. عاين الفجوات دون اتصال بالإنترنت ونزّل نسخة لا تحتوي إلا على إحداثيات GPS.",
+      },
+      de: {
+        name: "Privatzonen für GPX-Tracks",
+        description:
+          "Blende alle Passagen nahe Start, Ziel oder einem weiteren privaten Ort aus. Prüfe die Lücken offline und lade eine GPX-Kopie mit reinen GPS-Koordinaten herunter.",
+      },
+      en: {
+        name: "GPX Privacy Zones",
+        description:
+          "Hide every visit near the start, finish or another private location in a GPX track. Preview the gaps offline and download a copy with only GPS coordinates.",
+      },
+      es: {
+        name: "Zonas de privacidad para trayectos GPX",
+        description:
+          "Oculta cada paso cerca del inicio, el final u otro lugar privado de un trayecto GPX. Revisa los cortes sin conexión y descarga una copia solo con coordenadas GPS.",
+      },
+      fr: {
+        name: "Zones de confidentialité pour traces GPX",
+        description:
+          "Masquez chaque passage près du départ, de l’arrivée ou d’un autre lieu privé sur une trace GPX. Vérifiez les coupures hors ligne et téléchargez une copie limitée aux coordonnées GPS.",
+      },
+      he: {
+        name: "אזורי פרטיות במסלולי GPX",
+        description:
+          "הסתירו כל מעבר ליד תחילת מסלול GPX, סופו או מקום פרטי נוסף. בדקו את הפערים במסלול ללא חיבור לאינטרנט והורידו עותק עם קואורדינטות GPS בלבד.",
+      },
+      hi: {
+        name: "GPX ट्रैक के लिए प्राइवेसी ज़ोन",
+        description:
+          "GPX ट्रैक की शुरुआत, अंत या किसी अन्य निजी जगह के पास से हर बार गुज़रने का रिकॉर्ड छिपाएँ। ऑफ़लाइन देखें कि कहाँ-कहाँ ट्रैक टूटेगा और सिर्फ़ GPS निर्देशांक वाली कॉपी डाउनलोड करें।",
+      },
+      id: {
+        name: "Zona Privasi Trek GPX",
+        description:
+          "Sembunyikan setiap bagian trek GPX yang melewati area dekat titik awal, akhir, atau lokasi pribadi lainnya. Tinjau celah secara offline dan unduh salinan berisi koordinat GPS saja.",
+      },
+      it: {
+        name: "Zone di privacy per tracce GPX",
+        description:
+          "Nascondi ogni passaggio vicino alla partenza, all’arrivo o a un altro luogo privato in una traccia GPX. Verifica le interruzioni offline e scarica una copia con le sole coordinate GPS.",
+      },
+      ja: {
+        name: "GPXトラックのプライバシーゾーン設定",
+        description:
+          "GPXトラックからスタート地点やゴール地点、指定した場所の周辺を通る区間をすべて非表示にします。途切れる箇所をオフラインで確認し、GPS座標だけのコピーをダウンロードできます。",
+      },
+      ko: {
+        name: "GPX 트랙 비공개 구역 설정",
+        description:
+          "GPX 트랙에서 출발지, 도착지 또는 지정한 장소 주변을 지날 때마다 해당 구간을 숨기세요. 트랙이 끊기는 지점을 오프라인에서 확인하고 GPS 좌표만 담은 사본을 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Zon Privasi Trek GPX",
+        description:
+          "Sembunyikan setiap bahagian trek GPX yang melalui kawasan berhampiran titik mula, titik akhir atau lokasi peribadi lain. Semak jurang di luar talian dan muat turun salinan yang hanya mengandungi koordinat GPS.",
+      },
+      nl: {
+        name: "Privacyzones voor GPX-tracks",
+        description:
+          "Verberg alle passages bij de start, de finish of een andere privéplek. Bekijk de onderbrekingen offline en download een GPX-kopie met alleen gps-coördinaten.",
+      },
+      no: {
+        name: "Personvernsoner for GPX-spor",
+        description:
+          "Skjul alle passeringer nær start, mål eller et annet privat sted. Se bruddene i sporet uten nett og last ned en GPX-kopi med bare GPS-koordinater.",
+      },
+      pl: {
+        name: "Strefy prywatności na śladzie GPX",
+        description:
+          "Ukryj wszystkie przejścia i przejazdy w pobliżu startu, mety lub innego prywatnego miejsca. Sprawdź przerwy offline i pobierz kopię GPX z samymi współrzędnymi GPS.",
+      },
+      pt: {
+        name: "Zonas de privacidade para trilhas GPX",
+        description:
+          "Oculte cada passagem perto do início, do fim ou de outro local privado em uma trilha GPX. Confira os cortes offline e baixe uma cópia apenas com as coordenadas GPS.",
+      },
+      ru: {
+        name: "Приватные зоны в GPX-треке",
+        description:
+          "Скройте все участки трека рядом со стартом, финишем или в другой выбранной зоне. Проверьте разрывы офлайн и скачайте копию GPX только с GPS-координатами.",
+      },
+      sv: {
+        name: "Integritetszoner för GPX-spår",
+        description:
+          "Dölj alla passager nära start, mål eller en annan privat plats. Granska avbrotten offline och ladda ned en GPX-kopia med enbart GPS-koordinater.",
+      },
+      th: {
+        name: "ตั้งค่าโซนส่วนตัวในแทร็ก GPX",
+        description:
+          "ซ่อนช่วงที่ผ่านใกล้จุดเริ่มต้น จุดสิ้นสุด หรือสถานที่ส่วนตัวทุกครั้งในแทร็ก GPX ดูตัวอย่างช่วงที่ขาดหายแบบออฟไลน์ แล้วดาวน์โหลดสำเนาที่มีเฉพาะพิกัด GPS",
+      },
+      tr: {
+        name: "GPX İzleri İçin Gizlilik Bölgeleri",
+        description:
+          "GPX izinde başlangıç, bitiş veya özel bir konum yakınındaki tüm geçişleri gizleyin. Boşlukları çevrimdışı inceleyip yalnızca GPS koordinatlarını içeren bir kopya indirin.",
+      },
+      vi: {
+        name: "Thiết lập vùng riêng tư cho hành trình GPX",
+        description:
+          "Ẩn mọi đoạn đi qua gần điểm đầu, điểm cuối hoặc địa điểm riêng tư khác trên hành trình GPX. Xem trước các khoảng trống khi ngoại tuyến và tải bản sao chỉ chứa tọa độ GPS.",
+      },
+      "zh-CN": {
+        name: "GPX 轨迹隐私区域设置",
+        description:
+          "隐藏 GPX 轨迹中每次经过起点、终点或其他私人地点附近的路段。离线预览轨迹断开的位置，下载仅含 GPS 坐标的副本。",
+      },
+      "zh-TW": {
+        name: "GPX 航跡隱私區域設定",
+        description:
+          "隱藏 GPX 航跡中每次經過起點、終點或其他私人地點附近的路段。離線預覽航跡中斷的位置，下載只含 GPS 座標的副本。",
+      },
+    },
+    relatedGroups: ["gpx-track-editing"],
+    relatedTools: ["gpx-viewer", "gpx-track-trimmer"],
   },
   "gpx-time-shifter": {
     slug: "gpx-time-shifter",

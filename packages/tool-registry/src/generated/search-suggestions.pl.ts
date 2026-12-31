@@ -3144,6 +3144,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Strefy prywatności na śladzie GPX",
+    slug: "gpx-privacy-zones",
+  },
+  {
+    category: "geo",
     name: "Korekta znaczników czasu GPX",
     slug: "gpx-time-shifter",
   },

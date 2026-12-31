@@ -1,0 +1,4 @@
+{
+  "name": "Thiết lập vùng riêng tư cho hành trình GPX",
+  "description": "Ẩn mọi đoạn đi qua gần điểm đầu, điểm cuối hoặc địa điểm riêng tư khác trên hành trình GPX. Xem trước các khoảng trống khi ngoại tuyến và tải bản sao chỉ chứa tọa độ GPS."
+}

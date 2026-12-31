@@ -3144,6 +3144,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "ตั้งค่าโซนส่วนตัวในแทร็ก GPX",
+    slug: "gpx-privacy-zones",
+  },
+  {
+    category: "geo",
     name: "ปรับเวลาแทร็ก GPX",
     slug: "gpx-time-shifter",
   },

@@ -3144,6 +3144,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "GPXトラックのプライバシーゾーン設定",
+    slug: "gpx-privacy-zones",
+  },
+  {
+    category: "geo",
     name: "GPX トラックの時刻補正",
     slug: "gpx-time-shifter",
   },

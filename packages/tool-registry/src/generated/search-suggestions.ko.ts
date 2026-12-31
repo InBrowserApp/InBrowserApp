@@ -3144,6 +3144,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "GPX 트랙 비공개 구역 설정",
+    slug: "gpx-privacy-zones",
+  },
+  {
+    category: "geo",
     name: "GPX 트랙 시간 보정",
     slug: "gpx-time-shifter",
   },

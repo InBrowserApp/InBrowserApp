@@ -3144,6 +3144,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "אזורי פרטיות במסלולי GPX",
+    slug: "gpx-privacy-zones",
+  },
+  {
+    category: "geo",
     name: "תיקון זמני מסלול GPX",
     slug: "gpx-time-shifter",
   },

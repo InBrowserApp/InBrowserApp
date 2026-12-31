@@ -3144,6 +3144,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "GPX Privacy Zones",
+    slug: "gpx-privacy-zones",
+  },
+  {
+    category: "geo",
     name: "GPX Time Shifter",
     slug: "gpx-time-shifter",
   },

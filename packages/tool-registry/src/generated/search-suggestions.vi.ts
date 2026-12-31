@@ -3144,6 +3144,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Thiết lập vùng riêng tư cho hành trình GPX",
+    slug: "gpx-privacy-zones",
+  },
+  {
+    category: "geo",
     name: "Điều chỉnh thời gian vệt đường GPX",
     slug: "gpx-time-shifter",
   },

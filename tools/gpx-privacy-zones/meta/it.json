@@ -1,0 +1,4 @@
+{
+  "name": "Zone di privacy per tracce GPX",
+  "description": "Nascondi ogni passaggio vicino alla partenza, all’arrivo o a un altro luogo privato in una traccia GPX. Verifica le interruzioni offline e scarica una copia con le sole coordinate GPS."
+}

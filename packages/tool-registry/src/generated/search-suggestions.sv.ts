@@ -3144,6 +3144,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Integritetszoner för GPX-spår",
+    slug: "gpx-privacy-zones",
+  },
+  {
+    category: "geo",
     name: "Korrigera GPX-tidsstämplar",
     slug: "gpx-time-shifter",
   },

@@ -3144,6 +3144,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "GPX İzleri İçin Gizlilik Bölgeleri",
+    slug: "gpx-privacy-zones",
+  },
+  {
+    category: "geo",
     name: "GPX Zaman Düzeltici",
     slug: "gpx-time-shifter",
   },
