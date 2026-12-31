@@ -21,7 +21,7 @@
   "stayError": "Oppgi en lengde over null og høyst {max}.",
   "teethError": "Oppgi et heltall fra 6 til 120.",
   "overlap": "Drevene overlapper hverandre. Sjekk lengden og antall tenner.",
-  "stockError": "Oppgi et heltall fra 1 til 1 000.",
+  "stockError": "Oppgi et heltall fra 1 til 1000.",
   "copy": "Kopier anslag",
   "copied": "Kopiert",
   "failed": "Kunne ikke kopiere"

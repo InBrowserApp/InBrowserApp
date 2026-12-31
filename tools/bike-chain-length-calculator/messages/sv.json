@@ -21,7 +21,7 @@
   "stayError": "Ange en längd större än noll och högst {max}.",
   "teethError": "Ange ett heltal från 6 till 120.",
   "overlap": "Dreven överlappar varandra. Kontrollera längden och antalet tänder.",
-  "stockError": "Ange ett heltal från 1 till 1 000.",
+  "stockError": "Ange ett heltal från 1 till 1000.",
   "copy": "Kopiera uppskattning",
   "copied": "Kopierat",
   "failed": "Det gick inte att kopiera"

@@ -58,7 +58,7 @@ export function calculate(
       ? input.stay
       : converted.toLocaleString(lang, {
           useGrouping: false,
-          maximumSignificantDigits: 10,
+          maximumSignificantDigits: 12,
         })
   let path
   if (stay && front && rear) {

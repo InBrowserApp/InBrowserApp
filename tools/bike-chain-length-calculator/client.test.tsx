@@ -41,7 +41,7 @@ test("compares the packaged length after adding the selected allowance and copie
   click("in")
   const inches = m.stay + " (in)"
   expect((screen.getByLabelText(inches) as HTMLInputElement).value).toBe(
-    "16.53543307"
+    "16.5354330709"
   )
   click("mm")
   screen.getByDisplayValue("420")
@@ -74,4 +74,26 @@ test("compares the packaged length after adding the selected allowance and copie
   click(m.reset)
   screen.getByText("112 links")
   expect(screen.queryByRole("alert")).toBeNull()
+})
+test("preserves a measurement just above a pair boundary when switching units and copying", async () => {
+  const writeText = vi.fn().mockResolvedValue(undefined)
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<Client lang="en" messages={m} />)
+  const change = (name: string, value: string) =>
+    fireEvent.change(screen.getByLabelText(name), { target: { value } })
+  change(m.stay + " (mm)", "419.10000001")
+  change(m.front, "40")
+  change(m.rear, "40")
+  fireEvent.click(screen.getByRole("button", { name: "in" }))
+  screen.getByText("110 links")
+  screen.getByText("108 links")
+  const shown = (screen.getByLabelText(m.stay + " (in)") as HTMLInputElement)
+    .value
+  expect(Number(shown)).toBeGreaterThan(16.5)
+  fireEvent.click(screen.getByText(m.copy))
+  await waitFor(() =>
+    expect(writeText).toHaveBeenCalledWith(
+      expect.stringContaining("419.10000001 mm")
+    )
+  )
 })

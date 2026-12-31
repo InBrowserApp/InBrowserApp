@@ -36,6 +36,7 @@ export default function BikeChainLengthCalculator({
   const number = (n: number) =>
     n.toLocaleString(lang, { maximumFractionDigits: 2 })
   const count = (n: number) => m.links.replace("{n}", number(n))
+  const pairedLinks = path ? count(path.paired) : ""
   const total = path ? path.paired + extra : 0
   const difference = stock - total
   const comparison = !stock
@@ -48,10 +49,10 @@ export default function BikeChainLengthCalculator({
   const length = number(total * pitch) + " mm · " + number(total / 2) + " in"
   const copy = path
     ? [
-        m.stay + " · " + display + " " + unit,
+        m.stay + " · " + input.stay.trim() + " " + source,
         m.front + " · " + number(path.front),
         m.rear + " · " + number(path.rear),
-        m.loop + " · " + number(path.paired),
+        m.loop + " · " + pairedLinks,
         m.extra + " · " + number(extra),
         m.result + " · " + count(total),
         length,
@@ -184,7 +185,7 @@ export default function BikeChainLengthCalculator({
               <Diagram {...path} />
               <div className={bar}>
                 <span>{m.loop}</span>
-                <bdi className="font-medium">{number(path.paired)}</bdi>
+                <bdi className="font-medium">{pairedLinks}</bdi>
               </div>
               <div className={bar}>
                 <span>{m.extra}</span>
