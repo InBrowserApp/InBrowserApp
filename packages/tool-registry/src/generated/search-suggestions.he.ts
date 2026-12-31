@@ -2343,6 +2343,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "electricity-cost-calculator",
   },
   {
+    category: "games",
+    name: "מחשבון דירוג Elo לשחמט",
+    slug: "elo-rating-calculator",
+  },
+  {
     category: "document",
     name: "מחלץ קבצים מצורפים לדוא״ל",
     slug: "email-attachment-extractor",

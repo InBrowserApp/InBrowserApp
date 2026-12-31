@@ -1,0 +1,22 @@
+{
+  "a": "Pemain A",
+  "b": "Pemain B",
+  "rating": "Rating",
+  "k": "Faktor K",
+  "swap": "Tukar pemain",
+  "reset": "Atur ulang contoh",
+  "expected": "Skor harapan",
+  "hint": "Remis bernilai setengah poin, jadi skor harapan tidak sama dengan peluang menang.",
+  "results": "Rating baru dan perubahan",
+  "outcome": "Hasil",
+  "win": "A menang",
+  "draw": "Remis",
+  "loss": "B menang",
+  "copy": "Salin perbandingan",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "ratingError": "Masukkan bilangan bulat dari 0 hingga 5000.",
+  "kError": "Masukkan bilangan bulat dari 1 hingga 100.",
+  "empty": "Masukkan rating dan faktor K kedua pemain.",
+  "note": "Perkiraan ini menggunakan sistem Elo standar untuk satu pertandingan. Rating resmi bisa mengikuti aturan lain."
+}

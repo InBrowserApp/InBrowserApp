@@ -43058,6 +43058,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "elo-rating-calculator",
+    language: "ar",
+  },
+  {
+    slug: "elo-rating-calculator",
+    language: "de",
+  },
+  {
+    slug: "elo-rating-calculator",
+    language: "en",
+  },
+  {
+    slug: "elo-rating-calculator",
+    language: "es",
+  },
+  {
+    slug: "elo-rating-calculator",
+    language: "fr",
+  },
+  {
+    slug: "elo-rating-calculator",
+    language: "he",
+  },
+  {
+    slug: "elo-rating-calculator",
+    language: "hi",
+  },
+  {
+    slug: "elo-rating-calculator",
+    language: "id",
+  },
+  {
+    slug: "elo-rating-calculator",
+    language: "it",
+  },
+  {
+    slug: "elo-rating-calculator",
+    language: "ja",
+  },
+  {
+    slug: "elo-rating-calculator",
+    language: "ko",
+  },
+  {
+    slug: "elo-rating-calculator",
+    language: "ms",
+  },
+  {
+    slug: "elo-rating-calculator",
+    language: "nl",
+  },
+  {
+    slug: "elo-rating-calculator",
+    language: "no",
+  },
+  {
+    slug: "elo-rating-calculator",
+    language: "pl",
+  },
+  {
+    slug: "elo-rating-calculator",
+    language: "pt",
+  },
+  {
+    slug: "elo-rating-calculator",
+    language: "ru",
+  },
+  {
+    slug: "elo-rating-calculator",
+    language: "sv",
+  },
+  {
+    slug: "elo-rating-calculator",
+    language: "th",
+  },
+  {
+    slug: "elo-rating-calculator",
+    language: "tr",
+  },
+  {
+    slug: "elo-rating-calculator",
+    language: "vi",
+  },
+  {
+    slug: "elo-rating-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "elo-rating-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "email-attachment-extractor",
     language: "ar",
   },

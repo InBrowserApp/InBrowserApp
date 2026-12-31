@@ -1,0 +1,22 @@
+{
+  "a": "Jugador A",
+  "b": "Jugador B",
+  "rating": "Elo",
+  "k": "Factor K",
+  "swap": "Intercambiar jugadores",
+  "reset": "Restaurar ejemplo",
+  "expected": "Puntuación esperada",
+  "hint": "Las tablas valen medio punto, así que la puntuación esperada no equivale a la probabilidad de ganar.",
+  "results": "Nuevo Elo y variación",
+  "outcome": "Resultado",
+  "win": "Gana A",
+  "draw": "Tablas",
+  "loss": "Gana B",
+  "copy": "Copiar comparación",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar",
+  "ratingError": "Introduce un número entero entre 0 y 5000.",
+  "kError": "Introduce un número entero entre 1 y 100.",
+  "empty": "Introduce el Elo y el factor K de ambos jugadores.",
+  "note": "Esta estimación usa el sistema Elo estándar para una partida. Las clasificaciones oficiales pueden seguir otras reglas."
+}

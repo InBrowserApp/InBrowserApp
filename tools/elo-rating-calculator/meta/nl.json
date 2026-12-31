@@ -1,0 +1,4 @@
+{
+  "name": "Elo-rating berekenen",
+  "description": "Vergelijk de verandering van je Elo-rating bij winst, remise of verlies. Kies per speler een K-factor en bekijk voor beiden de verwachte score en de nieuwe rating."
+}

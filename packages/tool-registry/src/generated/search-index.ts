@@ -61273,6 +61273,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "elo-rating-calculator",
+    category: "games",
+    secondaryCategories: ["math"],
+    icon: "chart-no-axes-column-increasing",
+    tags: [
+      "Elo rating calculator",
+      "Elo change",
+      "expected score",
+      "K-factor",
+      "chess rating",
+      "rating gain",
+      "Elo points",
+      "match prediction",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تصنيف إيلو (Elo)",
+        description:
+          "قارن تغيّر تصنيف إيلو عند الفوز أو التعادل أو الخسارة. حدّد معامل K لكل لاعب على حدة واعرف النقاط المتوقعة والتصنيف الجديد لكل منهما.",
+      },
+      de: {
+        name: "Elo-Rechner",
+        description:
+          "Vergleiche die Elo-Änderungen bei Sieg, Remis und Niederlage. Lege für beide Spieler eigene K-Faktoren fest und sieh ihre erwarteten Ergebnisse und neuen Elo-Zahlen.",
+      },
+      en: {
+        name: "Elo Rating Calculator",
+        description:
+          "Compare Elo rating changes for a win, draw or loss. See both players’ expected scores and new ratings with a separate K-factor for each player.",
+      },
+      es: {
+        name: "Calculadora de Elo de ajedrez",
+        description:
+          "Compara cómo cambia el Elo tras una victoria, unas tablas o una derrota. Consulta la puntuación esperada y el nuevo Elo de ambos jugadores con un factor K para cada uno.",
+      },
+      fr: {
+        name: "Calculateur de classement Elo",
+        description:
+          "Comparez les variations du classement Elo après une victoire, une nulle ou une défaite. Consultez le score attendu et le nouvel Elo des deux joueurs avec un coefficient K propre à chacun.",
+      },
+      he: {
+        name: "מחשבון דירוג Elo לשחמט",
+        description:
+          "השוו את השינוי בדירוג Elo בניצחון, בתיקו ובהפסד. קבעו מקדם K נפרד לכל שחקן ובדקו את הניקוד הצפוי ואת הדירוג החדש של שניהם.",
+      },
+      hi: {
+        name: "एलो रेटिंग कैलकुलेटर",
+        description:
+          "जीत, ड्रॉ या हार पर Elo रेटिंग में होने वाले बदलाव की तुलना करें। दोनों खिलाड़ियों के लिए अलग-अलग K-फ़ैक्टर चुनें और उनका अपेक्षित स्कोर और नई रेटिंग देखें।",
+      },
+      id: {
+        name: "Kalkulator Rating Elo",
+        description:
+          "Bandingkan perubahan rating Elo saat menang, remis, atau kalah. Atur faktor K untuk tiap pemain dan lihat skor yang diharapkan serta rating baru keduanya.",
+      },
+      it: {
+        name: "Calcolatore del punteggio Elo",
+        description:
+          "Confronta le variazioni del punteggio Elo in caso di vittoria, patta o sconfitta. Scopri il punteggio atteso e il nuovo Elo di entrambi i giocatori con un fattore K per ciascuno.",
+      },
+      ja: {
+        name: "Eloレーティング計算機",
+        description:
+          "勝ち・引き分け・負けでEloレーティングがどう変わるか比較できます。対局者ごとにK係数を設定して、双方の期待得点と対局後のレーティングを確認できます。",
+      },
+      ko: {
+        name: "Elo 레이팅 계산기",
+        description:
+          "승리, 무승부, 패배에 따른 Elo 레이팅 변화를 비교하세요. 두 선수의 K 계수를 각각 설정하고 양쪽의 기대 점수와 대국 후 레이팅을 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Penarafan Elo",
+        description:
+          "Bandingkan perubahan penarafan Elo jika menang, seri atau kalah. Tetapkan faktor K bagi setiap pemain untuk melihat skor jangkaan dan penarafan baharu kedua-duanya.",
+      },
+      nl: {
+        name: "Elo-rating berekenen",
+        description:
+          "Vergelijk de verandering van je Elo-rating bij winst, remise of verlies. Kies per speler een K-factor en bekijk voor beiden de verwachte score en de nieuwe rating.",
+      },
+      no: {
+        name: "Elo-kalkulator",
+        description:
+          "Sammenlign endringen i Elo-rating ved seier, remis eller tap. Velg en egen K-faktor for hver spiller og se forventet poengsum og ny rating for begge.",
+      },
+      pl: {
+        name: "Kalkulator rankingu Elo",
+        description:
+          "Porównaj zmiany rankingu Elo po wygranej, remisie lub przegranej. Ustaw osobny współczynnik K dla każdego gracza i sprawdź oczekiwane wyniki oraz nowe rankingi.",
+      },
+      pt: {
+        name: "Calculadora de rating Elo",
+        description:
+          "Compare as mudanças no rating Elo em caso de vitória, empate ou derrota. Veja a pontuação esperada e o novo rating dos dois jogadores com um fator K para cada um.",
+      },
+      ru: {
+        name: "Калькулятор рейтинга Эло",
+        description:
+          "Сравните изменения рейтинга Эло при победе, ничьей и поражении. Задайте коэффициент K для каждого игрока и узнайте ожидаемый результат и новый рейтинг обоих игроков.",
+      },
+      sv: {
+        name: "Elo-kalkylator",
+        description:
+          "Jämför hur Elo-ratingen ändras vid vinst, remi eller förlust. Välj en K-faktor för varje spelare och se bådas förväntade poäng och nya rating.",
+      },
+      th: {
+        name: "เครื่องคำนวณคะแนน Elo",
+        description:
+          "เปรียบเทียบคะแนน Elo ที่เพิ่มหรือลดเมื่อชนะ เสมอ หรือแพ้ กำหนดค่า K ของผู้เล่นแต่ละคนแยกกัน แล้วดูคะแนนคาดหมายและคะแนน Elo หลังจบเกมของทั้งคู่",
+      },
+      tr: {
+        name: "Satranç Elo Puanı Hesaplama",
+        description:
+          "Galibiyet, beraberlik ve yenilgi durumunda Elo puanlarının nasıl değiştiğini karşılaştırın. Her oyuncu için ayrı bir K katsayısı seçip beklenen puanları ve yeni Elo puanlarını görün.",
+      },
+      vi: {
+        name: "Công cụ tính điểm Elo",
+        description:
+          "So sánh mức thay đổi điểm Elo khi thắng, hòa hoặc thua. Đặt hệ số K riêng cho từng kỳ thủ để xem điểm kỳ vọng và điểm Elo mới của cả hai.",
+      },
+      "zh-CN": {
+        name: "Elo 等级分计算器",
+        description:
+          "比较胜、和、负三种结果下的 Elo 等级分变化。可为两位棋手分别设置 K 系数，查看双方的预期得分和赛后等级分。",
+      },
+      "zh-TW": {
+        name: "Elo 等級分計算機",
+        description:
+          "比較獲勝、和棋或落敗時的 Elo 等級分變化。可為兩位棋手分別設定 K 係數，查看雙方的預期得分和賽後等級分。",
+      },
+    },
+  },
+  {
     slug: "email-attachment-extractor",
     category: "document",
     icon: "mail",

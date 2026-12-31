@@ -1,0 +1,22 @@
+{
+  "a": "Pemain A",
+  "b": "Pemain B",
+  "rating": "Penarafan",
+  "k": "Faktor K",
+  "swap": "Tukar kedudukan pemain",
+  "reset": "Tetapkan semula contoh",
+  "expected": "Skor jangkaan",
+  "hint": "Keputusan seri memberi setengah mata, jadi skor jangkaan tidak sama dengan kebarangkalian menang.",
+  "results": "Penarafan baharu dan perubahan",
+  "outcome": "Keputusan",
+  "win": "A menang",
+  "draw": "Seri",
+  "loss": "B menang",
+  "copy": "Salin perbandingan",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "ratingError": "Masukkan nombor bulat dari 0 hingga 5000.",
+  "kError": "Masukkan nombor bulat dari 1 hingga 100.",
+  "empty": "Masukkan penarafan dan faktor K bagi kedua-dua pemain.",
+  "note": "Anggaran ini menggunakan sistem Elo standard bagi satu permainan. Penarafan rasmi mungkin mengikut peraturan yang berbeza."
+}

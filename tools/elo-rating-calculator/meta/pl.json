@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator rankingu Elo",
+  "description": "Porównaj zmiany rankingu Elo po wygranej, remisie lub przegranej. Ustaw osobny współczynnik K dla każdego gracza i sprawdź oczekiwane wyniki oraz nowe rankingi."
+}

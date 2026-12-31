@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ tính điểm Elo",
+  "description": "So sánh mức thay đổi điểm Elo khi thắng, hòa hoặc thua. Đặt hệ số K riêng cho từng kỳ thủ để xem điểm kỳ vọng và điểm Elo mới của cả hai."
+}

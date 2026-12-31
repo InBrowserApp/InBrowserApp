@@ -1,0 +1,22 @@
+{
+  "a": "Spieler A",
+  "b": "Spieler B",
+  "rating": "Elo-Zahl",
+  "k": "K-Faktor",
+  "swap": "Spieler tauschen",
+  "reset": "Beispiel zurücksetzen",
+  "expected": "Erwartungswert",
+  "hint": "Ein Remis zählt einen halben Punkt. Der Erwartungswert ist daher nicht mit der Gewinnwahrscheinlichkeit gleichzusetzen.",
+  "results": "Neue Elo-Zahlen und Änderungen",
+  "outcome": "Ergebnis",
+  "win": "A gewinnt",
+  "draw": "Remis",
+  "loss": "B gewinnt",
+  "copy": "Vergleich kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "ratingError": "Gib eine ganze Zahl von 0 bis 5000 ein.",
+  "kError": "Gib eine ganze Zahl von 1 bis 100 ein.",
+  "empty": "Gib beide Elo-Zahlen und K-Faktoren ein.",
+  "note": "Die Schätzung verwendet die Standardformel für eine einzelne Partie. Für offizielle Elo-Zahlen können andere Regeln gelten."
+}

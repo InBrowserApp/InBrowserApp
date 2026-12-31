@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Rating Elo",
+  "description": "Bandingkan perubahan rating Elo saat menang, remis, atau kalah. Atur faktor K untuk tiap pemain dan lihat skor yang diharapkan serta rating baru keduanya."
+}

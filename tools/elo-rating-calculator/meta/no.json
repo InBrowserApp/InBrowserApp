@@ -1,0 +1,4 @@
+{
+  "name": "Elo-kalkulator",
+  "description": "Sammenlign endringen i Elo-rating ved seier, remis eller tap. Velg en egen K-faktor for hver spiller og se forventet poengsum og ny rating for begge."
+}

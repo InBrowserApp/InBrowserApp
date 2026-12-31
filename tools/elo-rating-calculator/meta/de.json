@@ -1,0 +1,4 @@
+{
+  "name": "Elo-Rechner",
+  "description": "Vergleiche die Elo-Änderungen bei Sieg, Remis und Niederlage. Lege für beide Spieler eigene K-Faktoren fest und sieh ihre erwarteten Ergebnisse und neuen Elo-Zahlen."
+}

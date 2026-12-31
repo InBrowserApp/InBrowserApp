@@ -1,0 +1,22 @@
+{
+  "a": "Speler A",
+  "b": "Speler B",
+  "rating": "Rating",
+  "k": "K-factor",
+  "swap": "Spelers omwisselen",
+  "reset": "Voorbeeld herstellen",
+  "expected": "Verwachte score",
+  "hint": "Een remise levert een half punt op. De verwachte score is dus niet hetzelfde als de winstkans.",
+  "results": "Nieuwe ratings en wijzigingen",
+  "outcome": "Uitslag",
+  "win": "A wint",
+  "draw": "Remise",
+  "loss": "B wint",
+  "copy": "Vergelijking kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "ratingError": "Vul een geheel getal van 0 tot en met 5000 in.",
+  "kError": "Vul een geheel getal van 1 tot en met 100 in.",
+  "empty": "Vul beide ratings en K-factoren in.",
+  "note": "Deze schatting gebruikt de standaard Elo-formule voor één partij. Voor officiële ratings kunnen andere regels gelden."
+}

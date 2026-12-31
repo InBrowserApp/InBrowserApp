@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de classement Elo",
+  "description": "Comparez les variations du classement Elo après une victoire, une nulle ou une défaite. Consultez le score attendu et le nouvel Elo des deux joueurs avec un coefficient K propre à chacun."
+}
