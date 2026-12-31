@@ -1,0 +1,19 @@
+{
+  "title": "Compleanni",
+  "paper": "Formato carta",
+  "letter": "Lettera USA",
+  "print": "Stampa / Salva in PDF",
+  "example": "Carica esempio",
+  "clear": "Cancella nomi",
+  "hint": "Scrivi un compleanno per riga, iniziando dal giorno. Stampa il foglio vuoto o compila fino a sei righe per mese. In stampa i compleanni sono ordinati per giorno.",
+  "sample": "8 Giulia",
+  "second": "23 Luca",
+  "leap": "29 Chiara",
+  "format": "Inserisci il giorno e il nome separati da uno spazio.",
+  "day": "Verifica che il giorno sia valido per questo mese.",
+  "length": "Usa al massimo 16 caratteri per nome.",
+  "limit": "Inserisci al massimo sei compleanni per mese.",
+  "line": "Riga {n}",
+  "fix": "Controlla le voci evidenziate prima di stampare.",
+  "undo": "Annulla cancellazione"
+}

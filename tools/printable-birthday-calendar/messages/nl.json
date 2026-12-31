@@ -1,0 +1,19 @@
+{
+  "title": "Verjaardagen",
+  "paper": "Papierformaat",
+  "letter": "US Letter",
+  "print": "Afdrukken / pdf opslaan",
+  "example": "Voorbeeld laden",
+  "clear": "Namen wissen",
+  "hint": "Zet één verjaardag per regel, met de dag vooraan. Print een leeg blad of vul maximaal zes regels per maand in. Op de afdruk staan de verjaardagen op volgorde van datum.",
+  "sample": "8 Lotte",
+  "second": "23 Daan",
+  "leap": "29 Noor",
+  "format": "Vul de dag en de naam in met een spatie ertussen.",
+  "day": "Controleer of deze dag in de gekozen maand valt.",
+  "length": "Gebruik maximaal 16 tekens per naam.",
+  "limit": "Vul maximaal zes verjaardagen per maand in.",
+  "line": "Regel {n}",
+  "fix": "Controleer de gemarkeerde regels voordat je afdrukt.",
+  "undo": "Wissen ongedaan maken"
+}

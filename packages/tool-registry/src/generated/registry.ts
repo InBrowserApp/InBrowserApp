@@ -160067,6 +160067,147 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "printable-birthday-calendar",
+    category: "time",
+    secondaryCategories: ["pdf"],
+    icon: "cake-slice",
+    tags: [
+      "printable birthday calendar",
+      "birthday list",
+      "birthday tracker",
+      "perpetual calendar",
+      "birthday chart",
+      "birthday calendar template",
+      "classroom birthdays",
+      "A4",
+      "US Letter",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "تقويم أعياد الميلاد للطباعة",
+        description:
+          "أنشئ تقويمًا لأعياد الميلاد من صفحة واحدة تستخدمه كل عام. اطبع نموذجًا فارغًا أو أضف الأسماء حسب الشهر واحفظ القائمة مرتبة حسب التاريخ بصيغة PDF بمقاس A4 أو US Letter.",
+      },
+      de: {
+        name: "Geburtstagskalender zum Ausdrucken",
+        description:
+          "Erstelle einen Geburtstagskalender für jedes Jahr auf einer Seite. Drucke die leere Vorlage aus oder trage Namen nach Monaten ein und speichere die sortierte Liste als PDF in A4 oder US Letter.",
+      },
+      en: {
+        name: "Printable Birthday Calendar",
+        description:
+          "Make a reusable one-page birthday calendar. Print a blank template or add names by month and save a sorted birthday list as a PDF on A4 or US Letter.",
+      },
+      es: {
+        name: "Calendario de cumpleaños para imprimir",
+        description:
+          "Crea un calendario de cumpleaños de una página para usar cada año. Imprime la plantilla en blanco o añade nombres por mes y guarda la lista ordenada en PDF en formato A4 o carta.",
+      },
+      fr: {
+        name: "Calendrier des anniversaires à imprimer",
+        description:
+          "Créez un calendrier des anniversaires sur une page, réutilisable chaque année. Imprimez le modèle vierge ou ajoutez les prénoms par mois et enregistrez la liste triée en PDF au format A4 ou Lettre US.",
+      },
+      he: {
+        name: "לוח ימי הולדת להדפסה",
+        description:
+          "צרו לוח ימי הולדת בעמוד אחד לשימוש חוזר מדי שנה. הדפיסו תבנית ריקה או הוסיפו שמות לפי חודש ושמרו רשימה ממוינת לפי תאריך כקובץ PDF בגודל A4 או US Letter.",
+      },
+      hi: {
+        name: "प्रिंट करने योग्य जन्मदिन कैलेंडर",
+        description:
+          "एक पेज पर ऐसा जन्मदिन कैलेंडर बनाएँ जिसे हर साल इस्तेमाल कर सकें। खाली टेम्पलेट प्रिंट करें या महीने के हिसाब से नाम भरकर तारीख के क्रम में सूची को A4 या US Letter आकार की PDF में सेव करें।",
+      },
+      id: {
+        name: "Kalender Ulang Tahun Siap Cetak",
+        description:
+          "Buat kalender ulang tahun satu halaman yang bisa dipakai setiap tahun. Cetak templat kosong atau isi nama per bulan dan simpan daftar yang diurutkan menurut tanggal sebagai PDF ukuran A4 atau US Letter.",
+      },
+      it: {
+        name: "Calendario dei compleanni da stampare",
+        description:
+          "Crea un calendario dei compleanni su una pagina da riutilizzare ogni anno. Stampa il modello vuoto o aggiungi i nomi mese per mese e salva l’elenco ordinato in PDF in formato A4 o Lettera USA.",
+      },
+      ja: {
+        name: "印刷用誕生日カレンダー",
+        description:
+          "毎年使える1枚の誕生日カレンダーを作れます。空欄のテンプレートを印刷したり、月ごとに名前を入れて日付順の一覧をA4や米国レターサイズのPDFに保存したりできます。",
+      },
+      ko: {
+        name: "인쇄용 생일 달력",
+        description:
+          "매년 쓸 수 있는 한 장짜리 생일 달력을 만드세요. 빈 양식을 인쇄하거나 월별로 이름을 입력해 날짜순으로 정렬된 생일 목록을 A4나 미국 레터 크기의 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalendar Hari Lahir untuk Dicetak",
+        description:
+          "Buat kalendar hari lahir satu halaman yang boleh digunakan setiap tahun. Cetak templat kosong atau isi nama mengikut bulan dan simpan senarai mengikut turutan tarikh sebagai PDF bersaiz A4 atau US Letter.",
+      },
+      nl: {
+        name: "Verjaardagskalender om af te drukken",
+        description:
+          "Maak een verjaardagskalender op één pagina die je elk jaar kunt gebruiken. Print een leeg sjabloon of vul per maand namen in en bewaar de gesorteerde lijst als pdf op A4 of US Letter.",
+      },
+      no: {
+        name: "Bursdagskalender til utskrift",
+        description:
+          "Lag en bursdagskalender på én side som du kan bruke hvert år. Skriv ut en tom mal eller legg inn navn per måned og lagre den sorterte listen som PDF i A4 eller US Letter.",
+      },
+      pl: {
+        name: "Kalendarz urodzin do druku",
+        description:
+          "Stwórz jednostronicowy kalendarz urodzin bez oznaczenia roku. Wydrukuj pusty szablon lub wpisz imiona i zapisz listę według dat jako PDF w formacie A4 lub US Letter.",
+      },
+      pt: {
+        name: "Calendário de aniversários para imprimir",
+        description:
+          "Crie um calendário de aniversários de uma página para usar todo ano. Imprima o modelo em branco ou adicione nomes por mês e salve a lista em ordem de data em PDF no formato A4 ou Carta.",
+      },
+      ru: {
+        name: "Календарь дней рождения для печати",
+        description:
+          "Создайте календарь дней рождения на одной странице для любого года. Распечатайте пустой шаблон или впишите имена по месяцам и сохраните отсортированный по датам список в PDF на листе A4 или US Letter.",
+      },
+      sv: {
+        name: "Födelsedagskalender att skriva ut",
+        description:
+          "Gör en födelsedagskalender på en sida som du kan använda varje år. Skriv ut en tom mall eller fyll i namn per månad och spara den sorterade listan som PDF i A4 eller US Letter.",
+      },
+      th: {
+        name: "ปฏิทินวันเกิดสำหรับพิมพ์",
+        description:
+          "สร้างปฏิทินวันเกิดหน้าเดียวที่ใช้ซ้ำได้ทุกปี พิมพ์แบบฟอร์มเปล่าหรือใส่ชื่อแยกตามเดือนแล้วบันทึกรายชื่อที่เรียงตามวันที่เป็น PDF ขนาด A4 หรือ US Letter",
+      },
+      tr: {
+        name: "Yazdırılabilir Doğum Günü Takvimi",
+        description:
+          "Her yıl kullanabileceğiniz tek sayfalık bir doğum günü takvimi hazırlayın. Boş şablonu yazdırın veya adları aylara göre girip tarih sıralı listeyi A4 ya da ABD Mektup boyutunda PDF olarak kaydedin.",
+      },
+      vi: {
+        name: "Mẫu lịch sinh nhật để in",
+        description:
+          "Tạo lịch sinh nhật một trang dùng được mỗi năm. In mẫu trống hoặc nhập tên theo tháng rồi lưu danh sách sinh nhật xếp theo ngày dưới dạng PDF khổ A4 hoặc US Letter.",
+      },
+      "zh-CN": {
+        name: "可打印的生日日历",
+        description:
+          "制作一页就能记下全年生日的日历，每年都能用。可打印空白模板，也可按月填写姓名，将按日期排序的生日表保存为 A4 或美式信纸大小的 PDF。",
+      },
+      "zh-TW": {
+        name: "可列印的生日行事曆",
+        description:
+          "用一張紙記下全年的生日，每年都能重複使用。可列印空白範本，或按月份輸入姓名，將依日期排序的生日表存成 A4 或美式信紙大小的 PDF。",
+      },
+    },
+    relatedTools: [
+      "printable-yearly-calendar",
+      "printable-monthly-calendar",
+      "vcf-birthdays-to-ics",
+      "printable-checklist-maker",
+    ],
+  },
+  {
     slug: "printable-blood-pressure-log",
     category: "document",
     secondaryCategories: ["pdf"],
@@ -390472,6 +390613,147 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "printable-expense-tracker",
       "payday-calendar-generator",
       "printable-yearly-calendar",
+    ],
+  },
+  "printable-birthday-calendar": {
+    slug: "printable-birthday-calendar",
+    category: "time",
+    secondaryCategories: ["pdf"],
+    icon: "cake-slice",
+    tags: [
+      "printable birthday calendar",
+      "birthday list",
+      "birthday tracker",
+      "perpetual calendar",
+      "birthday chart",
+      "birthday calendar template",
+      "classroom birthdays",
+      "A4",
+      "US Letter",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "تقويم أعياد الميلاد للطباعة",
+        description:
+          "أنشئ تقويمًا لأعياد الميلاد من صفحة واحدة تستخدمه كل عام. اطبع نموذجًا فارغًا أو أضف الأسماء حسب الشهر واحفظ القائمة مرتبة حسب التاريخ بصيغة PDF بمقاس A4 أو US Letter.",
+      },
+      de: {
+        name: "Geburtstagskalender zum Ausdrucken",
+        description:
+          "Erstelle einen Geburtstagskalender für jedes Jahr auf einer Seite. Drucke die leere Vorlage aus oder trage Namen nach Monaten ein und speichere die sortierte Liste als PDF in A4 oder US Letter.",
+      },
+      en: {
+        name: "Printable Birthday Calendar",
+        description:
+          "Make a reusable one-page birthday calendar. Print a blank template or add names by month and save a sorted birthday list as a PDF on A4 or US Letter.",
+      },
+      es: {
+        name: "Calendario de cumpleaños para imprimir",
+        description:
+          "Crea un calendario de cumpleaños de una página para usar cada año. Imprime la plantilla en blanco o añade nombres por mes y guarda la lista ordenada en PDF en formato A4 o carta.",
+      },
+      fr: {
+        name: "Calendrier des anniversaires à imprimer",
+        description:
+          "Créez un calendrier des anniversaires sur une page, réutilisable chaque année. Imprimez le modèle vierge ou ajoutez les prénoms par mois et enregistrez la liste triée en PDF au format A4 ou Lettre US.",
+      },
+      he: {
+        name: "לוח ימי הולדת להדפסה",
+        description:
+          "צרו לוח ימי הולדת בעמוד אחד לשימוש חוזר מדי שנה. הדפיסו תבנית ריקה או הוסיפו שמות לפי חודש ושמרו רשימה ממוינת לפי תאריך כקובץ PDF בגודל A4 או US Letter.",
+      },
+      hi: {
+        name: "प्रिंट करने योग्य जन्मदिन कैलेंडर",
+        description:
+          "एक पेज पर ऐसा जन्मदिन कैलेंडर बनाएँ जिसे हर साल इस्तेमाल कर सकें। खाली टेम्पलेट प्रिंट करें या महीने के हिसाब से नाम भरकर तारीख के क्रम में सूची को A4 या US Letter आकार की PDF में सेव करें।",
+      },
+      id: {
+        name: "Kalender Ulang Tahun Siap Cetak",
+        description:
+          "Buat kalender ulang tahun satu halaman yang bisa dipakai setiap tahun. Cetak templat kosong atau isi nama per bulan dan simpan daftar yang diurutkan menurut tanggal sebagai PDF ukuran A4 atau US Letter.",
+      },
+      it: {
+        name: "Calendario dei compleanni da stampare",
+        description:
+          "Crea un calendario dei compleanni su una pagina da riutilizzare ogni anno. Stampa il modello vuoto o aggiungi i nomi mese per mese e salva l’elenco ordinato in PDF in formato A4 o Lettera USA.",
+      },
+      ja: {
+        name: "印刷用誕生日カレンダー",
+        description:
+          "毎年使える1枚の誕生日カレンダーを作れます。空欄のテンプレートを印刷したり、月ごとに名前を入れて日付順の一覧をA4や米国レターサイズのPDFに保存したりできます。",
+      },
+      ko: {
+        name: "인쇄용 생일 달력",
+        description:
+          "매년 쓸 수 있는 한 장짜리 생일 달력을 만드세요. 빈 양식을 인쇄하거나 월별로 이름을 입력해 날짜순으로 정렬된 생일 목록을 A4나 미국 레터 크기의 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalendar Hari Lahir untuk Dicetak",
+        description:
+          "Buat kalendar hari lahir satu halaman yang boleh digunakan setiap tahun. Cetak templat kosong atau isi nama mengikut bulan dan simpan senarai mengikut turutan tarikh sebagai PDF bersaiz A4 atau US Letter.",
+      },
+      nl: {
+        name: "Verjaardagskalender om af te drukken",
+        description:
+          "Maak een verjaardagskalender op één pagina die je elk jaar kunt gebruiken. Print een leeg sjabloon of vul per maand namen in en bewaar de gesorteerde lijst als pdf op A4 of US Letter.",
+      },
+      no: {
+        name: "Bursdagskalender til utskrift",
+        description:
+          "Lag en bursdagskalender på én side som du kan bruke hvert år. Skriv ut en tom mal eller legg inn navn per måned og lagre den sorterte listen som PDF i A4 eller US Letter.",
+      },
+      pl: {
+        name: "Kalendarz urodzin do druku",
+        description:
+          "Stwórz jednostronicowy kalendarz urodzin bez oznaczenia roku. Wydrukuj pusty szablon lub wpisz imiona i zapisz listę według dat jako PDF w formacie A4 lub US Letter.",
+      },
+      pt: {
+        name: "Calendário de aniversários para imprimir",
+        description:
+          "Crie um calendário de aniversários de uma página para usar todo ano. Imprima o modelo em branco ou adicione nomes por mês e salve a lista em ordem de data em PDF no formato A4 ou Carta.",
+      },
+      ru: {
+        name: "Календарь дней рождения для печати",
+        description:
+          "Создайте календарь дней рождения на одной странице для любого года. Распечатайте пустой шаблон или впишите имена по месяцам и сохраните отсортированный по датам список в PDF на листе A4 или US Letter.",
+      },
+      sv: {
+        name: "Födelsedagskalender att skriva ut",
+        description:
+          "Gör en födelsedagskalender på en sida som du kan använda varje år. Skriv ut en tom mall eller fyll i namn per månad och spara den sorterade listan som PDF i A4 eller US Letter.",
+      },
+      th: {
+        name: "ปฏิทินวันเกิดสำหรับพิมพ์",
+        description:
+          "สร้างปฏิทินวันเกิดหน้าเดียวที่ใช้ซ้ำได้ทุกปี พิมพ์แบบฟอร์มเปล่าหรือใส่ชื่อแยกตามเดือนแล้วบันทึกรายชื่อที่เรียงตามวันที่เป็น PDF ขนาด A4 หรือ US Letter",
+      },
+      tr: {
+        name: "Yazdırılabilir Doğum Günü Takvimi",
+        description:
+          "Her yıl kullanabileceğiniz tek sayfalık bir doğum günü takvimi hazırlayın. Boş şablonu yazdırın veya adları aylara göre girip tarih sıralı listeyi A4 ya da ABD Mektup boyutunda PDF olarak kaydedin.",
+      },
+      vi: {
+        name: "Mẫu lịch sinh nhật để in",
+        description:
+          "Tạo lịch sinh nhật một trang dùng được mỗi năm. In mẫu trống hoặc nhập tên theo tháng rồi lưu danh sách sinh nhật xếp theo ngày dưới dạng PDF khổ A4 hoặc US Letter.",
+      },
+      "zh-CN": {
+        name: "可打印的生日日历",
+        description:
+          "制作一页就能记下全年生日的日历，每年都能用。可打印空白模板，也可按月填写姓名，将按日期排序的生日表保存为 A4 或美式信纸大小的 PDF。",
+      },
+      "zh-TW": {
+        name: "可列印的生日行事曆",
+        description:
+          "用一張紙記下全年的生日，每年都能重複使用。可列印空白範本，或按月份輸入姓名，將依日期排序的生日表存成 A4 或美式信紙大小的 PDF。",
+      },
+    },
+    relatedTools: [
+      "printable-yearly-calendar",
+      "printable-monthly-calendar",
+      "vcf-birthdays-to-ics",
+      "printable-checklist-maker",
     ],
   },
   "printable-blood-pressure-log": {

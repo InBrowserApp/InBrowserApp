@@ -1,0 +1,65 @@
+.birthday-print {
+  display: none;
+}
+@media print {
+  @page birthday-a4 {
+    size: A4 portrait;
+    margin: 12mm;
+  }
+  @page birthday-letter {
+    size: letter portrait;
+    margin: 12mm;
+  }
+  body:has(> .birthday-print) {
+    display: block !important;
+    margin: 0 !important;
+    background: white !important;
+  }
+  body:has(> .birthday-print) > :not(.birthday-print) {
+    display: none !important;
+  }
+  .birthday-print {
+    display: block;
+    page: birthday-a4;
+    background: white;
+    color: #111;
+  }
+  .birthday-print[data-size="Letter"] {
+    page: birthday-letter;
+  }
+  .birthday-print h1 {
+    text-align: center;
+    font-size: 18pt;
+    line-height: 12mm;
+    font-weight: 600;
+    margin-bottom: 4mm;
+  }
+  .birthday-print > div {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 5mm;
+  }
+  .birthday-print h2 {
+    border-top: 1.5pt solid;
+    font-weight: 600;
+    font-size: 11pt;
+    line-height: 8mm;
+  }
+  .birthday-print section > div {
+    display: grid;
+    grid-template-columns: 8mm minmax(0, 1fr);
+    align-items: center;
+    gap: 1.5mm;
+    height: 7.5mm;
+    border-bottom: 0.5pt solid #aaa;
+    font-size: 8.5pt;
+    line-height: 3.5mm;
+    overflow-wrap: anywhere;
+  }
+  .birthday-print strong {
+    min-height: 4mm;
+    text-align: center;
+    border-inline-end: 0.5pt solid #aaa;
+    font-variant-numeric: tabular-nums;
+  }
+}

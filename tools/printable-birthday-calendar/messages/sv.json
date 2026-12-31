@@ -1,0 +1,19 @@
+{
+  "title": "Födelsedagar",
+  "paper": "Pappersformat",
+  "letter": "US Letter",
+  "print": "Skriv ut / spara PDF",
+  "example": "Läs in exempel",
+  "clear": "Rensa namn",
+  "hint": "Skriv en födelsedag per rad med dagen först. Skriv ut en tom mall eller fyll i upp till sex rader per månad. Vid utskrift sorteras födelsedagarna i datumordning.",
+  "sample": "8 Astrid",
+  "second": "23 Nils",
+  "leap": "29 Elin",
+  "format": "Ange dagen och namnet med ett mellanslag emellan.",
+  "day": "Kontrollera att dagen finns i den här månaden.",
+  "length": "Använd högst 16 tecken per namn.",
+  "limit": "Ange högst sex födelsedagar per månad.",
+  "line": "Rad {n}",
+  "fix": "Kontrollera de markerade raderna före utskrift.",
+  "undo": "Ångra rensning"
+}

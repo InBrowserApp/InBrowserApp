@@ -1,0 +1,19 @@
+{
+  "title": "Cumpleaños",
+  "paper": "Tamaño del papel",
+  "letter": "Carta (EE. UU.)",
+  "print": "Imprimir / Guardar en PDF",
+  "example": "Cargar ejemplo",
+  "clear": "Borrar nombres",
+  "hint": "Escribe un cumpleaños por línea, empezando por el día. Imprime la hoja en blanco o rellena hasta seis líneas por mes. Los cumpleaños se imprimen ordenados por día.",
+  "sample": "8 Lucía",
+  "second": "23 Pablo",
+  "leap": "29 Inés",
+  "format": "Escribe el día y el nombre separados por un espacio.",
+  "day": "Comprueba que el día sea válido para este mes.",
+  "length": "Usa un máximo de 16 caracteres por nombre.",
+  "limit": "Añade como máximo seis cumpleaños por mes.",
+  "line": "Línea {n}",
+  "fix": "Revisa las entradas resaltadas antes de imprimir.",
+  "undo": "Deshacer borrado"
+}

@@ -1,0 +1,19 @@
+{
+  "title": "Birthdays",
+  "paper": "Paper size",
+  "letter": "US Letter",
+  "print": "Print / Save PDF",
+  "example": "Load example",
+  "clear": "Clear names",
+  "hint": "Write one birthday per line, day first. Print a blank sheet or fill up to six lines per month. The printout sorts birthdays by day.",
+  "sample": "8 Alex",
+  "second": "23 Sam",
+  "leap": "29 Lee",
+  "format": "Enter the day and a name separated by a space.",
+  "day": "Check the day for this month.",
+  "length": "Use up to 16 characters for the name.",
+  "limit": "Use at most six birthdays per month.",
+  "line": "Line {n}",
+  "fix": "Check the highlighted entries before printing.",
+  "undo": "Undo clear"
+}

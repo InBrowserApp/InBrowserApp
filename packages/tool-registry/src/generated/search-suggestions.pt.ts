@@ -5938,6 +5938,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-bill-tracker",
   },
   {
+    category: "time",
+    name: "Calendário de aniversários para imprimir",
+    slug: "printable-birthday-calendar",
+  },
+  {
     category: "document",
     name: "Tabela de pressão arterial para imprimir",
     slug: "printable-blood-pressure-log",

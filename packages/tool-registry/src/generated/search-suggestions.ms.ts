@@ -5938,6 +5938,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-bill-tracker",
   },
   {
+    category: "time",
+    name: "Kalendar Hari Lahir untuk Dicetak",
+    slug: "printable-birthday-calendar",
+  },
+  {
     category: "document",
     name: "Jadual rekod tekanan darah untuk dicetak",
     slug: "printable-blood-pressure-log",

@@ -1,0 +1,19 @@
+{
+  "title": "Lịch sinh nhật",
+  "paper": "Khổ giấy",
+  "letter": "US Letter",
+  "print": "In hoặc lưu PDF",
+  "example": "Tải ví dụ",
+  "clear": "Xóa tên",
+  "hint": "Nhập mỗi người một dòng, ghi ngày trước tên. Bạn có thể in mẫu trống hoặc điền tối đa 6 dòng mỗi tháng. Bản in sẽ xếp sinh nhật theo ngày.",
+  "sample": "8 Mai",
+  "second": "23 Minh",
+  "leap": "29 Lan",
+  "format": "Nhập ngày và tên, ngăn cách bằng một dấu cách.",
+  "day": "Kiểm tra xem ngày này có trong tháng đã chọn không.",
+  "length": "Tên dài tối đa 16 ký tự.",
+  "limit": "Mỗi tháng nhập tối đa 6 người.",
+  "line": "Dòng {n}",
+  "fix": "Kiểm tra các mục được tô sáng trước khi in.",
+  "undo": "Hoàn tác xóa"
+}

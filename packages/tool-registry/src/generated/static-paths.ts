@@ -109206,6 +109206,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "printable-birthday-calendar",
+    language: "ar",
+  },
+  {
+    slug: "printable-birthday-calendar",
+    language: "de",
+  },
+  {
+    slug: "printable-birthday-calendar",
+    language: "en",
+  },
+  {
+    slug: "printable-birthday-calendar",
+    language: "es",
+  },
+  {
+    slug: "printable-birthday-calendar",
+    language: "fr",
+  },
+  {
+    slug: "printable-birthday-calendar",
+    language: "he",
+  },
+  {
+    slug: "printable-birthday-calendar",
+    language: "hi",
+  },
+  {
+    slug: "printable-birthday-calendar",
+    language: "id",
+  },
+  {
+    slug: "printable-birthday-calendar",
+    language: "it",
+  },
+  {
+    slug: "printable-birthday-calendar",
+    language: "ja",
+  },
+  {
+    slug: "printable-birthday-calendar",
+    language: "ko",
+  },
+  {
+    slug: "printable-birthday-calendar",
+    language: "ms",
+  },
+  {
+    slug: "printable-birthday-calendar",
+    language: "nl",
+  },
+  {
+    slug: "printable-birthday-calendar",
+    language: "no",
+  },
+  {
+    slug: "printable-birthday-calendar",
+    language: "pl",
+  },
+  {
+    slug: "printable-birthday-calendar",
+    language: "pt",
+  },
+  {
+    slug: "printable-birthday-calendar",
+    language: "ru",
+  },
+  {
+    slug: "printable-birthday-calendar",
+    language: "sv",
+  },
+  {
+    slug: "printable-birthday-calendar",
+    language: "th",
+  },
+  {
+    slug: "printable-birthday-calendar",
+    language: "tr",
+  },
+  {
+    slug: "printable-birthday-calendar",
+    language: "vi",
+  },
+  {
+    slug: "printable-birthday-calendar",
+    language: "zh-CN",
+  },
+  {
+    slug: "printable-birthday-calendar",
+    language: "zh-TW",
+  },
+  {
     slug: "printable-blood-pressure-log",
     language: "ar",
   },

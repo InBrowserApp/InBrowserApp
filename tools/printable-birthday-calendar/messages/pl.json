@@ -1,0 +1,19 @@
+{
+  "title": "Urodziny",
+  "paper": "Format papieru",
+  "letter": "US Letter",
+  "print": "Drukuj / zapisz jako PDF",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść imiona",
+  "hint": "Wpisuj po jednej osobie w wierszu, zaczynając od dnia miesiąca. Wydrukuj pusty szablon lub wypełnij do sześciu wierszy w każdym miesiącu. Na wydruku urodziny będą ułożone według dat.",
+  "sample": "8 Zosia",
+  "second": "23 Kuba",
+  "leap": "29 Ania",
+  "format": "Wpisz dzień miesiąca i imię, oddzielając je spacją.",
+  "day": "Sprawdź, czy ten dzień występuje w wybranym miesiącu.",
+  "length": "Imię może mieć maksymalnie 16 znaków.",
+  "limit": "W każdym miesiącu możesz wpisać maksymalnie sześć osób.",
+  "line": "Wiersz {n}",
+  "fix": "Przed wydrukiem sprawdź zaznaczone wpisy.",
+  "undo": "Cofnij usunięcie"
+}
