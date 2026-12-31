@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Chọn bộ thẻ Anki",
+  "changeFile": "Đổi tệp",
+  "dropHint": "Thả tệp .apkg vào đây",
+  "privacy": "Bộ thẻ chỉ được xử lý trong trình duyệt này. Công cụ không trích xuất tệp đa phương tiện.",
+  "example": "Thử ví dụ",
+  "clear": "Xóa",
+  "busy": "Đang đọc phiếu…",
+  "error": "Không đọc được bộ thẻ. Hãy chọn tệp .apkg đã xuất đầy đủ từ Anki.",
+  "empty": "Bộ thẻ này không có phiếu nào.",
+  "large": "Bộ thẻ này quá lớn. Hãy xuất một bộ thẻ nhỏ hơn từ Anki và không kèm tệp đa phương tiện.",
+  "total": "Số phiếu",
+  "fields": "Số trường tin tối đa mỗi phiếu",
+  "html": "Giữ thẻ HTML",
+  "preview": "Xem trước 10 phiếu đầu tiên. Các giá trị dài chỉ bị rút gọn trong bản xem trước.",
+  "field": "Trường tin {n}",
+  "tags": "Nhãn",
+  "download": "Tải tệp CSV",
+  "protected": "Đã thêm dấu nháy đơn trước nội dung có thể là công thức, kể cả sau dấu phân cách trong trường."
+}

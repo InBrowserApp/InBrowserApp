@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Choose Anki deck",
+  "changeFile": "Change file",
+  "dropHint": "Drop an .apkg file here",
+  "privacy": "Your deck stays in this browser. Media files are not extracted.",
+  "example": "Try example",
+  "clear": "Clear",
+  "busy": "Reading notes…",
+  "error": "Couldn’t read the deck. Choose a complete .apkg export from Anki.",
+  "empty": "This deck contains no notes.",
+  "large": "This deck is too large. Export a smaller deck from Anki, without media.",
+  "total": "Notes",
+  "fields": "Fields per note (maximum)",
+  "html": "Keep HTML markup",
+  "preview": "Preview of the first 10 notes. Long values are shortened here only.",
+  "field": "Field {n}",
+  "tags": "Tags",
+  "download": "Download CSV",
+  "protected": "An apostrophe was added before possible formulas, including after separators within fields."
+}

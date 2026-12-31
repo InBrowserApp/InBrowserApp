@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Välj Anki-kortlek",
+  "changeFile": "Byt fil",
+  "dropHint": "Släpp en .apkg-fil här",
+  "privacy": "Kortleken stannar i den här webbläsaren. Mediefiler packas inte upp.",
+  "example": "Prova ett exempel",
+  "clear": "Rensa",
+  "busy": "Läser in noter…",
+  "error": "Det gick inte att läsa kortleken. Välj en fullständig .apkg-export från Anki.",
+  "empty": "Kortleken innehåller inga noter.",
+  "large": "Kortleken är för stor. Exportera en mindre kortlek utan mediefiler från Anki.",
+  "total": "Noter",
+  "fields": "Högsta antal fält per not",
+  "html": "Behåll HTML-taggar",
+  "preview": "Förhandsvisning av de första 10 noterna. Långa värden förkortas bara här.",
+  "field": "Fält {n}",
+  "tags": "Etiketter",
+  "download": "Ladda ner CSV",
+  "protected": "En apostrof har lagts till före möjliga formler, även efter avgränsare i fälten."
+}

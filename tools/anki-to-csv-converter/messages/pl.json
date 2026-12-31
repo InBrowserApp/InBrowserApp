@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Wybierz talię Anki",
+  "changeFile": "Zmień plik",
+  "dropHint": "Upuść tutaj plik .apkg",
+  "privacy": "Talia pozostaje w tej przeglądarce. Pliki multimedialne nie są rozpakowywane.",
+  "example": "Wypróbuj przykład",
+  "clear": "Wyczyść",
+  "busy": "Wczytywanie notatek…",
+  "error": "Nie udało się odczytać talii. Wybierz kompletny plik .apkg wyeksportowany z Anki.",
+  "empty": "Ta talia nie zawiera notatek.",
+  "large": "Talia jest za duża. Wyeksportuj z Anki mniejszą talię bez multimediów.",
+  "total": "Notatki",
+  "fields": "Maksymalna liczba pól w notatce",
+  "html": "Zachowaj znaczniki HTML",
+  "preview": "Podgląd pierwszych 10 notatek. Długie wartości są skracane tylko w podglądzie.",
+  "field": "Pole {n}",
+  "tags": "Tagi",
+  "download": "Pobierz CSV",
+  "protected": "Przed potencjalnymi formułami dodano apostrof, również po separatorach wewnątrz pól."
+}

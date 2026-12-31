@@ -1,0 +1,4 @@
+{
+  "name": "Anki 轉 CSV 轉換器",
+  "description": "將 Anki 牌組（.apkg）轉成可在 Excel 或 Google 試算表使用的 CSV 檔案。預覽筆記欄位與標籤，再選擇匯出純文字或保留原始 HTML。"
+}

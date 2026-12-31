@@ -1,0 +1,4 @@
+{
+  "name": "Anki를 CSV로 변환",
+  "description": "Anki 덱(.apkg)을 Excel이나 Google 스프레드시트에서 사용할 CSV로 변환하세요. 노트의 필드와 태그를 미리 보고 일반 텍스트로 변환하거나 원본 HTML을 유지해 다운로드할 수 있습니다."
+}

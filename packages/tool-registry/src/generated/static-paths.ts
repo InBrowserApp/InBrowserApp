@@ -4510,6 +4510,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "anki-to-csv-converter",
+    language: "ar",
+  },
+  {
+    slug: "anki-to-csv-converter",
+    language: "de",
+  },
+  {
+    slug: "anki-to-csv-converter",
+    language: "en",
+  },
+  {
+    slug: "anki-to-csv-converter",
+    language: "es",
+  },
+  {
+    slug: "anki-to-csv-converter",
+    language: "fr",
+  },
+  {
+    slug: "anki-to-csv-converter",
+    language: "he",
+  },
+  {
+    slug: "anki-to-csv-converter",
+    language: "hi",
+  },
+  {
+    slug: "anki-to-csv-converter",
+    language: "id",
+  },
+  {
+    slug: "anki-to-csv-converter",
+    language: "it",
+  },
+  {
+    slug: "anki-to-csv-converter",
+    language: "ja",
+  },
+  {
+    slug: "anki-to-csv-converter",
+    language: "ko",
+  },
+  {
+    slug: "anki-to-csv-converter",
+    language: "ms",
+  },
+  {
+    slug: "anki-to-csv-converter",
+    language: "nl",
+  },
+  {
+    slug: "anki-to-csv-converter",
+    language: "no",
+  },
+  {
+    slug: "anki-to-csv-converter",
+    language: "pl",
+  },
+  {
+    slug: "anki-to-csv-converter",
+    language: "pt",
+  },
+  {
+    slug: "anki-to-csv-converter",
+    language: "ru",
+  },
+  {
+    slug: "anki-to-csv-converter",
+    language: "sv",
+  },
+  {
+    slug: "anki-to-csv-converter",
+    language: "th",
+  },
+  {
+    slug: "anki-to-csv-converter",
+    language: "tr",
+  },
+  {
+    slug: "anki-to-csv-converter",
+    language: "vi",
+  },
+  {
+    slug: "anki-to-csv-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "anki-to-csv-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "annotate-pdf",
     language: "ar",
   },

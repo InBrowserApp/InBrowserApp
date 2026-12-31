@@ -1,0 +1,4 @@
+{
+  "name": "Anki till CSV",
+  "description": "Gör om en Anki-kortlek (.apkg) till CSV för Excel eller Google Kalkylark. Granska noternas fält och etiketter och välj mellan ren text och ursprunglig HTML."
+}

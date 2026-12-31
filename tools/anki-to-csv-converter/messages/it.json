@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Scegli un mazzo Anki",
+  "changeFile": "Cambia file",
+  "dropHint": "Trascina qui un file .apkg",
+  "privacy": "Il mazzo rimane in questo browser. I file multimediali non vengono estratti.",
+  "example": "Prova l’esempio",
+  "clear": "Cancella",
+  "busy": "Lettura delle note…",
+  "error": "Impossibile leggere il mazzo. Scegli un file .apkg completo esportato da Anki.",
+  "empty": "Questo mazzo non contiene note.",
+  "large": "Il mazzo è troppo grande. Esporta da Anki un mazzo più piccolo senza file multimediali.",
+  "total": "Note",
+  "fields": "Numero massimo di campi per nota",
+  "html": "Mantieni i tag HTML",
+  "preview": "Anteprima delle prime 10 note. I valori lunghi vengono abbreviati solo nell’anteprima.",
+  "field": "Campo {n}",
+  "tags": "Etichette",
+  "download": "Scarica CSV",
+  "protected": "È stato aggiunto un apostrofo prima delle possibili formule, anche dopo i separatori nei campi."
+}

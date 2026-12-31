@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Escolher baralho do Anki",
+  "changeFile": "Trocar arquivo",
+  "dropHint": "Solte um arquivo .apkg aqui",
+  "privacy": "Seu baralho fica neste navegador. Os arquivos de mídia não são extraídos.",
+  "example": "Testar exemplo",
+  "clear": "Limpar",
+  "busy": "Lendo notas…",
+  "error": "Não foi possível ler o baralho. Escolha um arquivo .apkg completo exportado do Anki.",
+  "empty": "Este baralho não contém notas.",
+  "large": "Este baralho é grande demais. Exporte um baralho menor do Anki sem os arquivos de mídia.",
+  "total": "Notas",
+  "fields": "Máximo de campos por nota",
+  "html": "Manter as tags HTML",
+  "preview": "Prévia das primeiras 10 notas. Os valores longos só são abreviados na prévia.",
+  "field": "Campo {n}",
+  "tags": "Etiquetas",
+  "download": "Baixar CSV",
+  "protected": "Foi adicionado um apóstrofo antes de possíveis fórmulas, inclusive após separadores dentro dos campos."
+}

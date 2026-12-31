@@ -1,0 +1,4 @@
+{
+  "name": "Penukar Anki ke CSV",
+  "description": "Tukar dek Anki (.apkg) kepada CSV untuk Excel atau Google Sheets. Semak medan nota dan tag, kemudian muat turun CSV dengan teks biasa atau kekalkan HTML asal."
+}

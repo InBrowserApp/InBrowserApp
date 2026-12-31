@@ -1,0 +1,20 @@
+{
+  "chooseFile": "Velg Anki-kortstokk",
+  "changeFile": "Bytt fil",
+  "dropHint": "Slipp en .apkg-fil her",
+  "privacy": "Kortstokken blir i denne nettleseren. Mediefiler pakkes ikke ut.",
+  "example": "Prøv et eksempel",
+  "clear": "Tøm",
+  "busy": "Leser notater…",
+  "error": "Kunne ikke lese kortstokken. Velg en fullstendig .apkg-eksport fra Anki.",
+  "empty": "Denne kortstokken inneholder ingen notater.",
+  "large": "Kortstokken er for stor. Eksporter en mindre kortstokk uten mediefiler fra Anki.",
+  "total": "Notater",
+  "fields": "Flest felt i ett notat",
+  "html": "Behold HTML-koder",
+  "preview": "Forhåndsvisning av de første 10 notatene. Lange verdier forkortes bare her.",
+  "field": "Felt {n}",
+  "tags": "Etiketter",
+  "download": "Last ned CSV",
+  "protected": "Det er satt inn en apostrof foran mulige formler, også etter skilletegn i felt."
+}
