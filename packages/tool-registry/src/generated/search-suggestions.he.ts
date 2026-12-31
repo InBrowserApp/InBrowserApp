@@ -7933,6 +7933,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "vcard-generator",
   },
   {
+    category: "time",
+    name: "המרת ימי הולדת מ־VCF ל־ICS",
+    slug: "vcf-birthdays-to-ics",
+  },
+  {
     category: "document",
     name: "מיזוג קובצי VCF",
     slug: "vcf-merger",

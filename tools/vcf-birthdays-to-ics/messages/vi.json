@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Chọn tệp VCF",
+  "changeFile": "Đổi tệp",
+  "dropHint": "Thả tệp danh bạ vCard vào đây",
+  "hint": "Xuất danh bạ dưới dạng tệp .vcf. Danh bạ chỉ được xử lý trong trình duyệt này.",
+  "example": "Thử ví dụ",
+  "clear": "Xóa",
+  "reading": "Đang đọc danh bạ…",
+  "saving": "Đang tạo lịch…",
+  "invalid": "Không đọc được tệp này. Hãy chọn tệp vCard đã được xuất đầy đủ với bảng mã UTF-8.",
+  "empty": "Không tìm thấy ngày sinh. Hãy kiểm tra xem các liên hệ có tên và có ngày trong trường BDAY hay không.",
+  "large": "Chọn tệp VCF có dung lượng tối đa 8 MiB và không quá 10.000 liên hệ.",
+  "failed": "Không tạo được lịch. Hãy thử lại.",
+  "birthdays": "Sinh nhật",
+  "event": "Sinh nhật của {name}",
+  "skipped": "Liên hệ bị bỏ qua do thiếu tên hoặc ngày sinh hợp lệ",
+  "selected": "Đã chọn",
+  "all": "Chọn tất cả",
+  "none": "Bỏ chọn tất cả",
+  "more": "Hiện thêm",
+  "download": "Tải tệp ICS",
+  "note": "Tệp chỉ chứa tên hiển thị cùng ngày và tháng sinh. Sinh nhật ngày 29 tháng 2 chỉ xuất hiện vào năm nhuận."
+}

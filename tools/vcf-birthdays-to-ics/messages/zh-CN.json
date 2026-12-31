@@ -1,0 +1,23 @@
+{
+  "chooseFile": "选择 VCF 文件",
+  "changeFile": "更换文件",
+  "dropHint": "将 vCard 联系人文件拖放到这里",
+  "hint": "请将联系人导出为 .vcf 文件。通讯录只在当前浏览器中处理。",
+  "example": "试用示例",
+  "clear": "清空",
+  "reading": "正在读取联系人…",
+  "saving": "正在创建日历…",
+  "invalid": "无法读取此文件。请选择完整导出的 UTF-8 编码 vCard 文件。",
+  "empty": "未找到生日。请检查联系人是否有姓名，且 BDAY 字段中是否有日期。",
+  "large": "请选择不超过 8 MiB 且最多包含 10,000 位联系人的 VCF 文件。",
+  "failed": "无法创建日历，请重试。",
+  "birthdays": "生日",
+  "event": "{name}的生日",
+  "skipped": "已跳过缺少姓名或没有有效生日的联系人",
+  "selected": "已选择",
+  "all": "全选",
+  "none": "取消全选",
+  "more": "显示更多",
+  "download": "下载 ICS",
+  "note": "仅包含显示名称和生日的月、日。2 月 29 日的生日仅在闰年出现。"
+}

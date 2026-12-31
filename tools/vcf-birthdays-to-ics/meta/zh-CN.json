@@ -1,0 +1,4 @@
+{
+  "name": "VCF 生日转 ICS 日历",
+  "description": "将 vCard 联系人中的生日转换为日历。选择联系人，将每年重复的全天日程下载为 ICS 文件，再导入 Google 日历、Apple 日历或 Outlook。"
+}

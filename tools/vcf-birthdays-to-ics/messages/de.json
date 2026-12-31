@@ -1,0 +1,23 @@
+{
+  "chooseFile": "VCF-Datei auswählen",
+  "changeFile": "Datei wechseln",
+  "dropHint": "vCard-Datei hier ablegen",
+  "hint": "Exportieren Sie Ihre Kontakte als .vcf-Datei. Ihr Adressbuch bleibt in diesem Browser.",
+  "example": "Beispiel ausprobieren",
+  "clear": "Leeren",
+  "reading": "Kontakte werden gelesen…",
+  "saving": "Kalender wird erstellt…",
+  "invalid": "Die Datei konnte nicht gelesen werden. Wählen Sie einen vollständigen vCard-Export in UTF-8.",
+  "empty": "Keine Geburtstage gefunden. Prüfen Sie, ob die Kontakte Namen und ein Geburtsdatum im Feld BDAY enthalten.",
+  "large": "Wählen Sie eine VCF-Datei mit maximal 8 MiB und höchstens 10.000 Kontakten.",
+  "failed": "Der Kalender konnte nicht erstellt werden. Versuchen Sie es erneut.",
+  "birthdays": "Geburtstage",
+  "event": "Geburtstag · {name}",
+  "skipped": "Übersprungene Kontakte ohne Namen oder gültiges Geburtsdatum",
+  "selected": "Ausgewählt",
+  "all": "Alle auswählen",
+  "none": "Auswahl aufheben",
+  "more": "Mehr anzeigen",
+  "download": "ICS herunterladen",
+  "note": "Nur der Anzeigename sowie Tag und Monat der Geburt werden übernommen. Der 29. Februar erscheint nur in Schaltjahren."
+}

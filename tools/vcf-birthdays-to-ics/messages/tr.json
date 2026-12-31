@@ -1,0 +1,23 @@
+{
+  "chooseFile": "VCF dosyası seç",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": "vCard dosyanızı buraya bırakın",
+  "hint": "Kişilerinizi .vcf dosyası olarak dışa aktarın. Rehberiniz bu tarayıcıda kalır.",
+  "example": "Örneği dene",
+  "clear": "Temizle",
+  "reading": "Kişiler okunuyor…",
+  "saving": "Takvim oluşturuluyor…",
+  "invalid": "Dosya okunamadı. UTF-8 kodlamasıyla dışa aktarılmış eksiksiz bir vCard dosyası seçin.",
+  "empty": "Doğum günü bulunamadı. Kişilerin adlarının ve BDAY alanında doğum tarihlerinin bulunduğundan emin olun.",
+  "large": "En fazla 10.000 kişi içeren, 8 MiB veya daha küçük bir VCF dosyası seçin.",
+  "failed": "Takvim oluşturulamadı. Tekrar deneyin.",
+  "birthdays": "Doğum günleri",
+  "event": "Doğum günü · {name}",
+  "skipped": "Adı olmayan veya doğum tarihi tanınmayan kişiler atlandı",
+  "selected": "Seçilenler",
+  "all": "Tümünü seç",
+  "none": "Seçimi kaldır",
+  "more": "Daha fazla göster",
+  "download": "ICS dosyasını indir",
+  "note": "Yalnızca görünen ad ile doğum tarihinin gün ve ay bilgileri eklenir. 29 Şubat yalnızca artık yıllarda tekrarlanır."
+}

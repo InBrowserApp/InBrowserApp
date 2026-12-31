@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Elegir archivo VCF",
+  "changeFile": "Cambiar archivo",
+  "dropHint": "Suelta aquí tus contactos en formato vCard",
+  "hint": "Exporta tus contactos a un archivo .vcf. Tu agenda de contactos no sale de este navegador.",
+  "example": "Probar ejemplo",
+  "clear": "Borrar",
+  "reading": "Leyendo contactos…",
+  "saving": "Creando calendario…",
+  "invalid": "No se ha podido leer el archivo. Elige un archivo vCard completo exportado en UTF-8.",
+  "empty": "No se han encontrado cumpleaños. Comprueba que los contactos tengan nombre y una fecha en el campo BDAY.",
+  "large": "Elige un archivo VCF de hasta 8 MiB con un máximo de 10 000 contactos.",
+  "failed": "No se ha podido crear el calendario. Vuelve a intentarlo.",
+  "birthdays": "Cumpleaños",
+  "event": "Cumpleaños · {name}",
+  "skipped": "Contactos omitidos por falta de nombre o de una fecha de nacimiento válida",
+  "selected": "Seleccionados",
+  "all": "Seleccionar todo",
+  "none": "Deseleccionar todo",
+  "more": "Mostrar más",
+  "download": "Descargar ICS",
+  "note": "Solo se incluyen el nombre que se muestra y el día y el mes del cumpleaños. El 29 de febrero solo se repite en años bisiestos."
+}

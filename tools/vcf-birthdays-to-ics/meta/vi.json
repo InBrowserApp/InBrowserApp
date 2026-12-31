@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển ngày sinh từ VCF sang lịch ICS",
+  "description": "Chọn người trong danh bạ vCard để tạo lịch sinh nhật. Tải tệp ICS gồm các sự kiện cả ngày lặp lại hằng năm để nhập vào Lịch Google, Lịch Apple hoặc Outlook."
+}

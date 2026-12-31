@@ -1,0 +1,23 @@
+{
+  "chooseFile": "Välj VCF-fil",
+  "changeFile": "Byt fil",
+  "dropHint": "Släpp din vCard-fil här",
+  "hint": "Exportera dina kontakter som en .vcf-fil. Adressboken stannar i den här webbläsaren.",
+  "example": "Prova ett exempel",
+  "clear": "Rensa",
+  "reading": "Läser in kontakter…",
+  "saving": "Skapar kalender…",
+  "invalid": "Det gick inte att läsa filen. Välj en fullständig vCard-export i UTF-8.",
+  "empty": "Inga födelsedagar hittades. Kontrollera att kontakterna har namn och födelsedatum i fältet BDAY.",
+  "large": "Välj en VCF-fil på högst 8 MiB med högst 10 000 kontakter.",
+  "failed": "Det gick inte att skapa kalendern. Försök igen.",
+  "birthdays": "Födelsedagar",
+  "event": "Födelsedag · {name}",
+  "skipped": "Överhoppade kontakter utan namn eller giltigt födelsedatum",
+  "selected": "Markerade",
+  "all": "Markera alla",
+  "none": "Avmarkera alla",
+  "more": "Visa fler",
+  "download": "Ladda ner ICS",
+  "note": "Bara visningsnamn, födelsedag och födelsemånad tas med. Den 29 februari visas bara under skottår."
+}

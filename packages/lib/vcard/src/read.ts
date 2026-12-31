@@ -1,4 +1,4 @@
-import type { Contact } from "./index"
+import { contactName, type Contact } from "./index"
 
 type Field = { value: string; charset?: string }
 
@@ -31,37 +31,41 @@ function structured(field: Field): string[] {
   return parts.map((part) => decode(part, field.charset))
 }
 
-function unfold(source: string): string[] {
-  const lines: string[] = []
+function* unfold(source: string) {
+  let current: string | undefined
   let softWrap = false
-  for (const line of source.replace(/^\uFEFF/, "").split(/\r\n?|\n/)) {
-    const previous = lines.at(-1)
-    if (previous !== undefined && (softWrap || /^[ \t]/.test(line))) {
-      lines[lines.length - 1] =
-        (softWrap ? previous.slice(0, -1) : previous) +
-        line.replace(/^[ \t]/, "")
+  for (const match of source
+    .replace(/^\uFEFF/, "")
+    .matchAll(/([^\r\n]*)(?:\r\n?|\n|$)/g)) {
+    const line = match[1]!
+    if (current !== undefined && (softWrap || /^[ \t]/.test(line))) {
+      current =
+        (softWrap ? current.slice(0, -1) : current) + line.replace(/^[ \t]/, "")
     } else {
-      lines.push(line)
+      if (current !== undefined) yield current
+      current = line
     }
-    const current = lines.at(-1)!
     softWrap =
       current.endsWith("=") &&
-      quotedPrintable.test(contentLine.exec(current)?.[2] ?? "")
+      (softWrap || quotedPrintable.test(contentLine.exec(current)?.[2] ?? ""))
   }
-  return lines
+  if (current !== undefined) yield current
 }
 
-function readContact(fields: Map<string, Field>): Contact {
+function contactFields(fields: Map<string, Field>) {
   const get = (name: string) => fields.get(name) ?? { value: "" }
   const text = (name: string) => {
     const field = get(name)
     return decode(field.value, field.charset)
   }
   const [lastName = "", firstName = ""] = structured(get("N"))
+  return { get, text, name: { firstName, lastName, fullName: text("FN") } }
+}
+
+function readContact(fields: Map<string, Field>): Contact {
+  const { get, text, name } = contactFields(fields)
   const contact = {
-    firstName,
-    lastName,
-    fullName: text("FN"),
+    ...name,
     email: text("EMAIL"),
     phone: text("TEL").replace(/^tel:/i, ""),
     company: structured(get("ORG")).filter(Boolean).join(" / "),
@@ -76,8 +80,8 @@ function readContact(fields: Map<string, Field>): Contact {
   return contact
 }
 
-export function readVcards(source: string): Contact[] {
-  const cards: Contact[] = []
+function* readCards(source: string) {
+  let found = false
   let fields: Map<string, Field> | undefined
   for (const line of unfold(source)) {
     const boundary = line.trim().toUpperCase()
@@ -86,7 +90,8 @@ export function readVcards(source: string): Contact[] {
       fields = new Map()
     } else if (boundary === "END:VCARD") {
       if (!fields) throw new Error("Expected a vCard beginning")
-      cards.push(readContact(fields))
+      found = true
+      yield fields
       fields = undefined
     } else if (fields) {
       const match = contentLine.exec(line)
@@ -105,6 +110,20 @@ export function readVcards(source: string): Contact[] {
       }
     }
   }
-  if (!cards.length || fields) throw new Error("Expected a complete vCard")
-  return cards
+  if (!found || fields) throw new Error("Expected a complete vCard")
+}
+
+export function readVcards(source: string): Contact[] {
+  return Array.from(readCards(source), readContact)
+}
+
+export function* readBirthdays(source: string) {
+  for (const fields of readCards(source)) {
+    for (const key of ["FN", "N", "BDAY"]) {
+      if ((fields.get(key)?.value.length ?? 0) > 16384)
+        throw new Error("Invalid birthday field")
+    }
+    const { name, text } = contactFields(fields)
+    yield { name: contactName(name), birthday: text("BDAY") }
+  }
 }
