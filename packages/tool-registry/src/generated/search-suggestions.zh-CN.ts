@@ -7064,6 +7064,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "扬声器分频器计算器",
+    slug: "speaker-crossover-calculator",
+  },
+  {
+    category: "audio",
     name: "扬声器声压级计算器",
     slug: "speaker-spl-calculator",
   },

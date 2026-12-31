@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de crossover passivo para alto-falantes",
+  "description": "Calcule os valores de capacitores e indutores de um divisor de frequência passivo de duas vias. Veja os esquemas passa-baixas e passa-altas para diferentes impedâncias do woofer e do tweeter."
+}

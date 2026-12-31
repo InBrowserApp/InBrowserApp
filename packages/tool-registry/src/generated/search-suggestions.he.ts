@@ -7064,6 +7064,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "מחשבון קרוסאובר לרמקולים",
+    slug: "speaker-crossover-calculator",
+  },
+  {
+    category: "audio",
     name: "מחשבון SPL לרמקול",
     slug: "speaker-spl-calculator",
   },

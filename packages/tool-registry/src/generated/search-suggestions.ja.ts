@@ -7064,6 +7064,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "スピーカー用クロスオーバー計算機",
+    slug: "speaker-crossover-calculator",
+  },
+  {
+    category: "audio",
     name: "スピーカー音圧レベル計算ツール",
     slug: "speaker-spl-calculator",
   },

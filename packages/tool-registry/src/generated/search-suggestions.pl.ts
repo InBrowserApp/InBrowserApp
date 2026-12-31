@@ -7064,6 +7064,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Kalkulator zwrotnicy głośnikowej",
+    slug: "speaker-crossover-calculator",
+  },
+  {
+    category: "audio",
     name: "Kalkulator SPL głośnika",
     slug: "speaker-spl-calculator",
   },

@@ -129906,6 +129906,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "speaker-crossover-calculator",
+    language: "ar",
+  },
+  {
+    slug: "speaker-crossover-calculator",
+    language: "de",
+  },
+  {
+    slug: "speaker-crossover-calculator",
+    language: "en",
+  },
+  {
+    slug: "speaker-crossover-calculator",
+    language: "es",
+  },
+  {
+    slug: "speaker-crossover-calculator",
+    language: "fr",
+  },
+  {
+    slug: "speaker-crossover-calculator",
+    language: "he",
+  },
+  {
+    slug: "speaker-crossover-calculator",
+    language: "hi",
+  },
+  {
+    slug: "speaker-crossover-calculator",
+    language: "id",
+  },
+  {
+    slug: "speaker-crossover-calculator",
+    language: "it",
+  },
+  {
+    slug: "speaker-crossover-calculator",
+    language: "ja",
+  },
+  {
+    slug: "speaker-crossover-calculator",
+    language: "ko",
+  },
+  {
+    slug: "speaker-crossover-calculator",
+    language: "ms",
+  },
+  {
+    slug: "speaker-crossover-calculator",
+    language: "nl",
+  },
+  {
+    slug: "speaker-crossover-calculator",
+    language: "no",
+  },
+  {
+    slug: "speaker-crossover-calculator",
+    language: "pl",
+  },
+  {
+    slug: "speaker-crossover-calculator",
+    language: "pt",
+  },
+  {
+    slug: "speaker-crossover-calculator",
+    language: "ru",
+  },
+  {
+    slug: "speaker-crossover-calculator",
+    language: "sv",
+  },
+  {
+    slug: "speaker-crossover-calculator",
+    language: "th",
+  },
+  {
+    slug: "speaker-crossover-calculator",
+    language: "tr",
+  },
+  {
+    slug: "speaker-crossover-calculator",
+    language: "vi",
+  },
+  {
+    slug: "speaker-crossover-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "speaker-crossover-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "speaker-spl-calculator",
     language: "ar",
   },
