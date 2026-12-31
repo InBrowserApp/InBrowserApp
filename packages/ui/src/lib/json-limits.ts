@@ -1,6 +1,10 @@
 // Check structure before JSON.parse allocates arrays and objects, even in
 // ignored metadata. Skip escaped quotes and punctuation inside strings.
-export function exceedsJsonLimits(text: string, maxSeparators = Infinity) {
+export function exceedsJsonLimits(
+  text: string,
+  maxSeparators = Infinity,
+  maxContainers = 500_000
+) {
   let depth = 0
   let containers = 0
   let separators = 0
@@ -11,7 +15,7 @@ export function exceedsJsonLimits(text: string, maxSeparators = Infinity) {
     else if (quoted) {
       if (c === "\\") i++
     } else if (c === "[" || c === "{") {
-      if (++depth > 128 || ++containers > 500_000) return true
+      if (++depth > 128 || ++containers > maxContainers) return true
     } else if (c === "]" || c === "}") depth--
     else if (c === "," && ++separators > maxSeparators) return true
   }

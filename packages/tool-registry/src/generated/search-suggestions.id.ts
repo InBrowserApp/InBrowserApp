@@ -7528,6 +7528,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "tiff-merger-splitter",
   },
   {
+    category: "video",
+    name: "Statistik Riwayat Tontonan TikTok",
+    slug: "tiktok-watch-history-stats",
+  },
+  {
     category: "3d-cad",
     name: "Perencana Tata Letak Ubin",
     slug: "tile-layout-planner",

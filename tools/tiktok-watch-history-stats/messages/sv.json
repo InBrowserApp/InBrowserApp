@@ -1,0 +1,23 @@
+{
+  "hint": "Packa upp dina TikTok-data och välj JSON-filen med din visningshistorik. Filen stannar i den här webbläsaren.",
+  "example": "Prova ett exempel",
+  "clear": "Rensa",
+  "loading": "Analyserar visningshistoriken…",
+  "large": "Filen är för stor eller för komplex. Välj en fil på högst 64 MiB med högst 500 000 poster i visningshistoriken.",
+  "error": "Det gick inte att läsa visningshistoriken. Välj den uppackade JSON-filen från TikTok med din aktivitet.",
+  "empty": "Inga videolänkar hittades i din visningshistorik på TikTok.",
+  "total": "Poster i visningshistoriken",
+  "distinct": "Unika videor",
+  "repeats": "Upprepade visningar",
+  "skipped": "Överhoppade poster utan igenkännbar videolänk",
+  "missing": "Poster som saknar giltigt datum och därför inte räknas med i topplistan över dagar",
+  "days": "Dagar med flest visningar",
+  "videos": "Mest sedda videor",
+  "counts": "Upp till 10 resultat per lista, sorterade efter antal poster. Exporten visar ingen visningstid.",
+  "failed": "Det gick inte att kopiera",
+  "copied": "Kopierat",
+  "copy": "Kopiera statistik",
+  "chooseFile": "Välj JSON-fil från TikTok",
+  "changeFile": "Byt fil",
+  "dropHint": "Släpp din JSON-fil från TikTok här"
+}

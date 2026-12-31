@@ -138462,6 +138462,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "tiktok-watch-history-stats",
+    language: "ar",
+  },
+  {
+    slug: "tiktok-watch-history-stats",
+    language: "de",
+  },
+  {
+    slug: "tiktok-watch-history-stats",
+    language: "en",
+  },
+  {
+    slug: "tiktok-watch-history-stats",
+    language: "es",
+  },
+  {
+    slug: "tiktok-watch-history-stats",
+    language: "fr",
+  },
+  {
+    slug: "tiktok-watch-history-stats",
+    language: "he",
+  },
+  {
+    slug: "tiktok-watch-history-stats",
+    language: "hi",
+  },
+  {
+    slug: "tiktok-watch-history-stats",
+    language: "id",
+  },
+  {
+    slug: "tiktok-watch-history-stats",
+    language: "it",
+  },
+  {
+    slug: "tiktok-watch-history-stats",
+    language: "ja",
+  },
+  {
+    slug: "tiktok-watch-history-stats",
+    language: "ko",
+  },
+  {
+    slug: "tiktok-watch-history-stats",
+    language: "ms",
+  },
+  {
+    slug: "tiktok-watch-history-stats",
+    language: "nl",
+  },
+  {
+    slug: "tiktok-watch-history-stats",
+    language: "no",
+  },
+  {
+    slug: "tiktok-watch-history-stats",
+    language: "pl",
+  },
+  {
+    slug: "tiktok-watch-history-stats",
+    language: "pt",
+  },
+  {
+    slug: "tiktok-watch-history-stats",
+    language: "ru",
+  },
+  {
+    slug: "tiktok-watch-history-stats",
+    language: "sv",
+  },
+  {
+    slug: "tiktok-watch-history-stats",
+    language: "th",
+  },
+  {
+    slug: "tiktok-watch-history-stats",
+    language: "tr",
+  },
+  {
+    slug: "tiktok-watch-history-stats",
+    language: "vi",
+  },
+  {
+    slug: "tiktok-watch-history-stats",
+    language: "zh-CN",
+  },
+  {
+    slug: "tiktok-watch-history-stats",
+    language: "zh-TW",
+  },
+  {
     slug: "tile-layout-planner",
     language: "ar",
   },

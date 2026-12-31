@@ -1,0 +1,23 @@
+{
+  "hint": "Ekstrak data TikTok Anda, lalu pilih file JSON yang memuat riwayat tontonan. File tetap di peramban ini.",
+  "example": "Coba contoh",
+  "clear": "Bersihkan",
+  "loading": "Menganalisis riwayat tontonan…",
+  "large": "File terlalu besar atau terlalu rumit. Pilih file berukuran maksimal 64 MiB dengan paling banyak 500.000 catatan tontonan.",
+  "error": "Riwayat tontonan tidak dapat dibaca. Pilih file JSON hasil ekstraksi data TikTok yang memuat aktivitas Anda.",
+  "empty": "Tidak ditemukan tautan video dalam riwayat tontonan TikTok Anda.",
+  "total": "Catatan tontonan",
+  "distinct": "Video unik",
+  "repeats": "Tayangan ulang",
+  "skipped": "Entri yang dilewati karena tautan video tidak dikenali",
+  "missing": "Catatan yang dikecualikan dari peringkat hari karena tanggalnya tidak ada atau tidak valid",
+  "days": "Hari dengan tayangan terbanyak",
+  "videos": "Video yang paling sering ditonton",
+  "counts": "Setiap daftar memuat hingga 10 hasil berdasarkan jumlah catatan. Ekspor tidak memuat durasi menonton.",
+  "failed": "Gagal menyalin",
+  "copied": "Disalin",
+  "copy": "Salin statistik",
+  "chooseFile": "Pilih JSON TikTok",
+  "changeFile": "Ganti file",
+  "dropHint": "Letakkan file JSON TikTok Anda di sini"
+}

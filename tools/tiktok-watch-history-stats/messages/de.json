@@ -1,0 +1,23 @@
+{
+  "hint": "Entpacke deine TikTok-Daten und wähle die JSON-Datei mit deinem Wiedergabeverlauf. Die Datei bleibt in diesem Browser.",
+  "example": "Beispiel ausprobieren",
+  "clear": "Leeren",
+  "loading": "Verlauf wird analysiert…",
+  "large": "Die Datei ist zu groß oder zu komplex. Wähle eine Datei mit höchstens 64 MiB und maximal 500.000 Einträgen im Wiedergabeverlauf.",
+  "error": "Der Wiedergabeverlauf konnte nicht gelesen werden. Wähle die entpackte JSON-Datei von TikTok mit deinen Aktivitäten.",
+  "empty": "In deinem TikTok-Wiedergabeverlauf wurden keine Videolinks gefunden.",
+  "total": "Einträge im Wiedergabeverlauf",
+  "distinct": "Unterschiedliche Videos",
+  "repeats": "Wiederholte Aufrufe",
+  "skipped": "Übersprungene Einträge ohne erkannten Videolink",
+  "missing": "Einträge ohne gültiges Datum, die in der Tagesrangliste fehlen",
+  "days": "Tage mit den meisten Aufrufen",
+  "videos": "Meistgesehene Videos",
+  "counts": "Jede Liste zeigt bis zu 10 Ergebnisse, sortiert nach der Anzahl der Einträge. Der Export enthält keine Wiedergabedauer.",
+  "failed": "Kopieren fehlgeschlagen",
+  "copied": "Kopiert",
+  "copy": "Statistik kopieren",
+  "chooseFile": "TikTok-JSON auswählen",
+  "changeFile": "Datei wechseln",
+  "dropHint": "JSON-Datei von TikTok hier ablegen"
+}

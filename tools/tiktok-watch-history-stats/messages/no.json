@@ -1,0 +1,23 @@
+{
+  "hint": "Pakk ut TikTok-dataene og velg JSON-filen som inneholder seerloggen. Filen blir i denne nettleseren.",
+  "example": "Prøv et eksempel",
+  "clear": "Tøm",
+  "loading": "Analyserer seerloggen…",
+  "large": "Filen er for stor eller for kompleks. Velg en fil på opptil 64 MiB med høyst 500 000 oppføringer i seerloggen.",
+  "error": "Kunne ikke lese seerloggen. Velg den utpakkede JSON-filen fra TikTok med aktiviteten din.",
+  "empty": "Fant ingen videolenker i seerloggen din på TikTok.",
+  "total": "Oppføringer i seerloggen",
+  "distinct": "Ulike videoer",
+  "repeats": "Gjentatte visninger",
+  "skipped": "Oppføringer som ble hoppet over fordi videolenken ikke ble gjenkjent",
+  "missing": "Oppføringer utelatt fra dagsrangeringen på grunn av manglende eller ugyldig dato",
+  "days": "Dager med flest visninger",
+  "videos": "Mest sette videoer",
+  "counts": "Opptil 10 resultater per liste, rangert etter antall oppføringer. Eksporten viser ikke seertid.",
+  "failed": "Kunne ikke kopiere",
+  "copied": "Kopiert",
+  "copy": "Kopier statistikk",
+  "chooseFile": "Velg JSON-fil fra TikTok",
+  "changeFile": "Bytt fil",
+  "dropHint": "Slipp JSON-filen fra TikTok her"
+}

@@ -1,0 +1,23 @@
+{
+  "hint": "Décompressez vos données TikTok et choisissez le fichier JSON contenant l’historique de visionnage. Votre fichier reste dans ce navigateur.",
+  "example": "Essayer l’exemple",
+  "clear": "Effacer",
+  "loading": "Analyse de l’historique…",
+  "large": "Le fichier est trop volumineux ou trop complexe. Choisissez un fichier de 64 MiB et 500 000 enregistrements de visionnage maximum.",
+  "error": "Impossible de lire l’historique. Choisissez le fichier JSON TikTok extrait contenant votre activité.",
+  "empty": "Aucun lien vidéo trouvé dans votre historique TikTok.",
+  "total": "Enregistrements de visionnage",
+  "distinct": "Vidéos uniques",
+  "repeats": "Visionnages répétés",
+  "skipped": "Entrées ignorées sans lien vidéo reconnu",
+  "missing": "Enregistrements exclus du classement par jour faute de date valide",
+  "days": "Jours les plus actifs",
+  "videos": "Vidéos les plus regardées",
+  "counts": "10 maximum par liste, classés par nombre d’enregistrements. L’export ne montre pas la durée de visionnage.",
+  "failed": "Échec de la copie",
+  "copied": "Copié",
+  "copy": "Copier les statistiques",
+  "chooseFile": "Choisir le JSON TikTok",
+  "changeFile": "Changer de fichier",
+  "dropHint": "Déposez votre fichier JSON TikTok ici"
+}

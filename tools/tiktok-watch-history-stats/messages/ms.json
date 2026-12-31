@@ -1,0 +1,23 @@
+{
+  "hint": "Ekstrak data TikTok anda dan pilih fail JSON yang mengandungi sejarah tontonan. Fail kekal dalam pelayar ini.",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "loading": "Menganalisis sejarah tontonan…",
+  "large": "Fail terlalu besar atau terlalu rumit. Pilih fail bersaiz maksimum 64 MiB dengan tidak lebih daripada 500,000 rekod tontonan.",
+  "error": "Sejarah tontonan tidak dapat dibaca. Pilih fail JSON yang telah diekstrak daripada data TikTok dan mengandungi aktiviti anda.",
+  "empty": "Tiada pautan video ditemukan dalam sejarah tontonan TikTok anda.",
+  "total": "Rekod tontonan",
+  "distinct": "Video unik",
+  "repeats": "Tontonan berulang",
+  "skipped": "Entri yang dilangkau kerana tiada pautan video yang dikenali",
+  "missing": "Rekod yang dikecualikan daripada kedudukan harian kerana tarikh tiada atau tidak sah",
+  "days": "Hari dengan tontonan terbanyak",
+  "videos": "Video paling kerap ditonton",
+  "counts": "Setiap senarai memaparkan sehingga 10 hasil mengikut bilangan rekod. Eksport tidak menunjukkan tempoh tontonan.",
+  "failed": "Gagal menyalin",
+  "copied": "Disalin",
+  "copy": "Salin statistik",
+  "chooseFile": "Pilih JSON TikTok",
+  "changeFile": "Tukar fail",
+  "dropHint": "Lepaskan fail JSON TikTok anda di sini"
+}

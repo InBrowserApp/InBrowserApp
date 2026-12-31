@@ -1,0 +1,23 @@
+{
+  "hint": "解压 TikTok 数据，选择包含观看历史的 JSON 文件。文件保留在此浏览器中。",
+  "example": "试用示例",
+  "clear": "清除",
+  "loading": "正在分析历史记录…",
+  "large": "文件过大或结构过于复杂。请选择不超过 64 MiB、最多包含 500,000 条观看记录的文件。",
+  "error": "无法读取观看历史。请选择解压后包含活动数据的 TikTok JSON 文件。",
+  "empty": "TikTok 观看历史中未找到视频链接。",
+  "total": "观看记录",
+  "distinct": "不同视频",
+  "repeats": "重复观看",
+  "skipped": "因视频链接无法识别而跳过的条目",
+  "missing": "因日期缺失或无效而未计入日期排名的记录",
+  "days": "最活跃的日期",
+  "videos": "观看次数最多的视频",
+  "counts": "每个列表最多 10 项，按记录数排名。导出数据不显示观看时长。",
+  "failed": "复制失败",
+  "copied": "已复制",
+  "copy": "复制统计",
+  "chooseFile": "选择 TikTok JSON",
+  "changeFile": "更换文件",
+  "dropHint": "将 TikTok JSON 文件拖到这里"
+}

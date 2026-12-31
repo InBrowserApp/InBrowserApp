@@ -1,0 +1,4 @@
+{
+  "name": "Statistikk for seerloggen på TikTok",
+  "description": "Se hvilke TikTok-videoer du har sett flest ganger og hvilke dager du hadde flest visninger. Bruk JSON-filen fra TikTok til å telle ulike videoer og gjentatte visninger i nettleseren."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "TikTok 观看历史统计",
+  "description": "查看观看次数最多的 TikTok 视频和最活跃的日期。在浏览器中根据 TikTok JSON 导出文件统计不同视频和重复观看次数。"
+}

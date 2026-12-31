@@ -1,0 +1,23 @@
+{
+  "hint": "TikTok verilerinizi çıkarın ve izleme geçmişini içeren JSON dosyasını seçin. Dosyanız bu tarayıcıda kalır.",
+  "example": "Örneği dene",
+  "clear": "Temizle",
+  "loading": "Geçmiş analiz ediliyor…",
+  "large": "Dosya çok büyük veya yapısı çok karmaşık. En fazla 64 MiB ve 500.000 izleme kaydı içeren bir dosya seçin.",
+  "error": "İzleme geçmişi okunamadı. Etkinliğinizi içeren çıkarılmış TikTok JSON dosyasını seçin.",
+  "empty": "TikTok izleme geçmişinizde video bağlantısı bulunamadı.",
+  "total": "İzleme kayıtları",
+  "distinct": "Benzersiz videolar",
+  "repeats": "Tekrar izlemeler",
+  "skipped": "Tanınan video bağlantısı olmayan atlanan kayıtlar",
+  "missing": "Eksik veya geçersiz tarih nedeniyle gün sıralamasından çıkarılan kayıtlar",
+  "days": "En yoğun günler",
+  "videos": "En çok izlenen videolar",
+  "counts": "Liste başına en fazla 10, kayıt sayısına göre sıralanır. Dışa aktarım izleme süresini göstermez.",
+  "failed": "Kopyalama başarısız",
+  "copied": "Kopyalandı",
+  "copy": "İstatistikleri kopyala",
+  "chooseFile": "TikTok JSON seç",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": "TikTok JSON dosyanızı buraya bırakın"
+}
