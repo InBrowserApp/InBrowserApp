@@ -5983,6 +5983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-name-tag-maker",
   },
   {
+    category: "games",
+    name: "可列印配速腕帶",
+    slug: "printable-pace-band",
+  },
+  {
     category: "pdf",
     name: "可列印的量角器範本",
     slug: "printable-protractor",

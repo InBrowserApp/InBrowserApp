@@ -5983,6 +5983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-name-tag-maker",
   },
   {
+    category: "games",
+    name: "Opaska z międzyczasami do druku",
+    slug: "printable-pace-band",
+  },
+  {
     category: "pdf",
     name: "Kątomierz do wydruku",
     slug: "printable-protractor",

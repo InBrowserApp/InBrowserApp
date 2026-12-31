@@ -5983,6 +5983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-name-tag-maker",
   },
   {
+    category: "games",
+    name: "प्रिंट करने योग्य रनिंग पेस बैंड",
+    slug: "printable-pace-band",
+  },
+  {
     category: "pdf",
     name: "प्रिंट करने योग्य चाँदा (कोणमापक)",
     slug: "printable-protractor",

@@ -5983,6 +5983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-name-tag-maker",
   },
   {
+    category: "games",
+    name: "Braccialetto dei tempi da stampare",
+    slug: "printable-pace-band",
+  },
+  {
     category: "pdf",
     name: "Goniometro da stampare",
     slug: "printable-protractor",

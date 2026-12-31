@@ -1,0 +1,22 @@
+{
+  "race": "Jarak perlumbaan",
+  "five": "5 km",
+  "ten": "10 km",
+  "half": "Separuh maraton",
+  "full": "Maraton",
+  "time": "Masa tamat sasaran",
+  "hours": "Jam",
+  "minutes": "Minit",
+  "seconds": "Saat",
+  "unit": "Penanda jarak",
+  "km": "Setiap kilometer",
+  "mi": "Setiap batu",
+  "paper": "Saiz kertas",
+  "letter": "US Letter",
+  "print": "Cetak atau simpan PDF",
+  "invalid": "Masukkan masa dari 0:01:00 hingga 23:59:59. Gunakan nombor bulat dan pastikan nilai minit dan saat masing-masing kurang daripada 60.",
+  "preview": "Pratonton gelang pace",
+  "elapsed": "Masa dikira secara terkumpul dari permulaan larian. Baca lajur pertama dari atas ke bawah, kemudian lajur kedua jika ada.",
+  "finish": "Tamat",
+  "instructions": "Cetak pada skala 100%. Gunting mengikut garisan luar, lilitkan gelang dengan longgar pada pergelangan tangan dan lekatkan hujung kosong di bawah gelang dengan pita pelekat."
+}

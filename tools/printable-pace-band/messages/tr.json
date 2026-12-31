@@ -1,0 +1,22 @@
+{
+  "race": "Yarış mesafesi",
+  "five": "5K",
+  "ten": "10K",
+  "half": "Yarı maraton",
+  "full": "Maraton",
+  "time": "Hedef bitiş süresi",
+  "hours": "Saat",
+  "minutes": "Dakika",
+  "seconds": "Saniye",
+  "unit": "Mesafe işaretleri",
+  "km": "Her kilometrede",
+  "mi": "Her milde",
+  "paper": "Kağıt boyutu",
+  "letter": "ABD Letter",
+  "print": "Yazdır veya PDF olarak kaydet",
+  "invalid": "0:01:00 ile 23:59:59 arasında süre girin. Tam sayılar kullanın; dakika ve saniyeyi 60 altında tutun.",
+  "preview": "Tempo bilekliği önizlemesi",
+  "elapsed": "Süreler başlangıçtan itibaren birikimlidir. Önce ilk sütunu aşağı doğru, varsa sonra ikinci sütunu okuyun.",
+  "finish": "Bitiş",
+  "instructions": "%100 ölçekte yazdırın. Dış kenardan kesin, bileğinize gevşekçe sarın ve boş ucu alttan bantlayın."
+}

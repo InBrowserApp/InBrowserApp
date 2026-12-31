@@ -1,0 +1,22 @@
+{
+  "race": "Race distance",
+  "five": "5K",
+  "ten": "10K",
+  "half": "Half marathon",
+  "full": "Marathon",
+  "time": "Goal finish time",
+  "hours": "Hours",
+  "minutes": "Minutes",
+  "seconds": "Seconds",
+  "unit": "Distance markers",
+  "km": "Every kilometer",
+  "mi": "Every mile",
+  "paper": "Paper size",
+  "letter": "US Letter",
+  "print": "Print or save as PDF",
+  "invalid": "Enter a time from 0:01:00 to 23:59:59. Use whole numbers and keep minutes and seconds below 60.",
+  "preview": "Pace band preview",
+  "elapsed": "Times are cumulative from the start. Read down the first column, then the second if present.",
+  "finish": "Finish",
+  "instructions": "Print at 100% scale. Cut around the outer border, wrap the band loosely around your wrist and tape the blank end underneath."
+}

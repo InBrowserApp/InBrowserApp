@@ -1,0 +1,22 @@
+{
+  "race": "Distanza di gara",
+  "five": "5 km",
+  "ten": "10 km",
+  "half": "Mezza maratona",
+  "full": "Maratona",
+  "time": "Tempo finale obiettivo",
+  "hours": "Ore",
+  "minutes": "Minuti",
+  "seconds": "Secondi",
+  "unit": "Indicatori di distanza",
+  "km": "Ogni chilometro",
+  "mi": "Ogni miglio",
+  "paper": "Formato carta",
+  "letter": "Letter USA",
+  "print": "Stampa o salva come PDF",
+  "invalid": "Inserisci un tempo da 0:01:00 a 23:59:59. Usa numeri interi e mantieni minuti e secondi sotto 60.",
+  "preview": "Anteprima del braccialetto",
+  "elapsed": "I tempi sono cumulativi dalla partenza. Leggi la prima colonna dall’alto, poi la seconda se presente.",
+  "finish": "Arrivo",
+  "instructions": "Stampa al 100%. Ritaglia il bordo esterno, avvolgi senza stringere il polso e fissa sotto l’estremità vuota con nastro."
+}

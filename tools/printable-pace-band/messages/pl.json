@@ -1,0 +1,22 @@
+{
+  "race": "Dystans biegu",
+  "five": "5 km",
+  "ten": "10 km",
+  "half": "Półmaraton",
+  "full": "Maraton",
+  "time": "Planowany czas na mecie",
+  "hours": "Godziny",
+  "minutes": "Minuty",
+  "seconds": "Sekundy",
+  "unit": "Oznaczenia na trasie",
+  "km": "Co kilometr",
+  "mi": "Co milę",
+  "paper": "Format papieru",
+  "letter": "US Letter",
+  "print": "Drukuj lub zapisz jako PDF",
+  "invalid": "Podaj czas od 0:01:00 do 23:59:59. Użyj liczb całkowitych. Minuty i sekundy muszą być mniejsze niż 60.",
+  "preview": "Podgląd opaski",
+  "elapsed": "Czasy są liczone od startu. Czytaj od góry do dołu, najpierw pierwszą kolumnę, potem drugą, jeśli jest widoczna.",
+  "finish": "Meta",
+  "instructions": "Wydrukuj w skali 100%. Wytnij opaskę wzdłuż zewnętrznej krawędzi, owiń luźno wokół nadgarstka i przyklej pusty koniec taśmą pod zadrukowaną częścią."
+}

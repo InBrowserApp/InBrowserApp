@@ -5983,6 +5983,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-name-tag-maker",
   },
   {
+    category: "games",
+    name: "Bracelet d’allure à imprimer",
+    slug: "printable-pace-band",
+  },
+  {
     category: "pdf",
     name: "Rapporteur à imprimer",
     slug: "printable-protractor",
