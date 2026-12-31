@@ -8,6 +8,9 @@ export const height = 2000
 const ink = "#12161c"
 const red = "#ae1726"
 
+export function visible(s: string) {
+  return /[^\s\p{Cc}\p{Default_Ignorable_Code_Point}\u2800]/u.test(s)
+}
 export function draw(
   canvas: HTMLCanvasElement,
   photo: LoadedImageSource | undefined,
@@ -23,7 +26,7 @@ export function draw(
   ctx.textBaseline = "middle"
   function line(field: Field, y: number, max: number, min: number) {
     let value = text[field].trim()
-    if (!value) return
+    if (!visible(value)) return
     if (field === "seen") value = seenLabel + " · " + value
     ctx.direction = rtl && field !== "contact" ? "rtl" : "ltr"
     const font = (size: number) => "bold " + size + "px sans-serif"
@@ -46,7 +49,7 @@ export function draw(
   ctx.fillRect(45, 1708, 1410, 14)
   let bottom = 1685
   for (const field of ["seen", "details", "name"] as const) {
-    if (!text[field].trim()) continue
+    if (!visible(text[field])) continue
     const name = field === "name"
     const space = name ? 190 : 140
     line(field, bottom - space / 2, name ? 116 : 76, name ? 48 : 38)

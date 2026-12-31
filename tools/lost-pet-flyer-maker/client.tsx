@@ -10,16 +10,21 @@ import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { PawPrint, Printer, Eraser, Undo2, Download } from "@workspace/ui/icons"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
-import { keys, draw, width, height, type Field, type Text } from "./flyer"
+import {
+  keys,
+  visible,
+  draw,
+  width,
+  height,
+  type Field,
+  type Text,
+} from "./flyer"
 import type english from "./messages/en.json"
 import "./flyer.css"
 export type Messages = typeof english
 type Photo = { source: LoadedImageSource; name: string }
 type Draft = { text: Text; photo?: Photo }
 const action = "min-h-11 h-auto max-w-full whitespace-normal"
-function visible(s: string) {
-  return /[^\s\p{Cc}\p{Default_Ignorable_Code_Point}\u2800]/u.test(s)
-}
 export default function LostPetFlyer({
   messages: m,
   lang,
@@ -43,7 +48,9 @@ export default function LostPetFlyer({
   const [failed, fail] = useState<"render" | "download">()
   const [errors, mark] = useState<Field[]>([])
   const [saving, save] = useState(false)
-  const latest = useRef<File>(undefined)
+  const latest = useRef(0)
+  const [mounted, mount] = useState(false)
+  const pristine = !photo && keys.every((k) => text[k] === blank[k])
   const current = photo ?? previous?.photo
   const canvas = useRef<HTMLCanvasElement>(null)
   const paper = useRef<HTMLCanvasElement>(null)
@@ -51,12 +58,12 @@ export default function LostPetFlyer({
   const id = useId()
   const rtl = lang === "ar" || lang === "he"
   useEffect(() => () => current?.source.cleanup?.(), [current])
-  useEffect(
-    () => () => {
-      latest.current = undefined
-    },
-    []
-  )
+  useEffect(() => {
+    mount(true)
+    return () => {
+      latest.current = 0
+    }
+  }, [])
   useLayoutEffect(() => {
     try {
       const bad = draw(canvas.current!, photo?.source, text, m.seen, rtl)
@@ -69,7 +76,7 @@ export default function LostPetFlyer({
     }
   }, [photo, text, m.seen, rtl])
   async function open(file: File) {
-    latest.current = file
+    const request = ++latest.current
     setStatus("loading")
     try {
       if (file.size > 20 * 1024 ** 2) throw RangeError()
@@ -78,7 +85,7 @@ export default function LostPetFlyer({
         undefined,
         (s) => s.width * s.height <= 40000000
       )
-      if (latest.current !== file) {
+      if (latest.current !== request) {
         source.cleanup?.()
         return
       }
@@ -86,8 +93,18 @@ export default function LostPetFlyer({
       setDraft((d) => ({ ...d, photo: { name: file.name, source } }))
       setStatus("idle")
     } catch {
-      if (latest.current === file) setStatus("photoError")
+      if (latest.current === request) setStatus("photoError")
     }
+  }
+  function edit(k: Field, value: string) {
+    // Arabic-Indic digit groups can reverse order in the canvas even in LTR.
+    if (k === "contact") {
+      value = value.replace(/\p{Bidi_Control}/gu, "")
+      if (!value.includes("@"))
+        value = value.replace(/[٠-٩۰-۹]/g, (d) => String(d.charCodeAt(0) & 15))
+    }
+    remember(undefined)
+    setDraft({ ...draft, text: { ...text, [k]: value } })
   }
   async function download() {
     fail(undefined)
@@ -143,10 +160,7 @@ export default function LostPetFlyer({
               placeholder={k === "headline" ? m.defaultTitle : m[`${k}Hint`]}
               aria-invalid={errors.includes(k)}
               aria-describedby={errors.includes(k) ? id + k : undefined}
-              onChange={(e) => {
-                remember(undefined)
-                setDraft({ ...draft, text: { ...text, [k]: e.target.value } })
-              }}
+              onChange={(e) => edit(k, e.target.value)}
             />
             {errors.includes(k) && (
               <span id={id + k} role="alert" className="text-destructive">
@@ -192,16 +206,11 @@ export default function LostPetFlyer({
           <Button
             className={action}
             variant="ghost"
-            disabled={
-              !previous &&
-              !photo &&
-              status === "idle" &&
-              keys.every((k) => text[k] === blank[k])
-            }
+            disabled={!previous && pristine && status === "idle"}
             onClick={() => {
-              latest.current = undefined
+              latest.current++
               setStatus("idle")
-              remember(previous ? undefined : draft)
+              remember(previous || pristine ? undefined : draft)
               setDraft(previous ?? { text: blank })
               picker.current?.focus()
             }}
@@ -216,16 +225,19 @@ export default function LostPetFlyer({
           </p>
         )}
       </div>
-      {photo &&
+      {mounted &&
         createPortal(
-          <canvas
-            ref={paper}
-            width={width}
-            height={height}
-            className="pet-flyer-print"
-            data-ready={!!ready}
-            aria-hidden="true"
-          />,
+          <div className="pet-flyer-print" aria-hidden="true">
+            {!ready && <p>{errors.length ? m.tooLong : m.hint}</p>}
+            {photo && (
+              <canvas
+                ref={paper}
+                width={width}
+                height={height}
+                hidden={!ready}
+              />
+            )}
+          </div>,
           document.body
         )}
     </div>

@@ -6,19 +6,24 @@
     size: portrait;
     margin: 12mm;
   }
-  body:has(> .pet-flyer-print[data-ready="true"]) {
+  body:has(> .pet-flyer-print) {
     display: block !important;
     margin: 0 !important;
     background: white !important;
   }
-  body:has(> .pet-flyer-print[data-ready="true"]) > :not(.pet-flyer-print) {
+  body:has(> .pet-flyer-print) > :not(.pet-flyer-print) {
     display: none !important;
   }
-  .pet-flyer-print[data-ready="true"] {
+  .pet-flyer-print {
     page: pet-flyer;
     display: block;
     margin: 0 auto;
     width: min(180mm, 100%);
+    color: black;
+  }
+  .pet-flyer-print canvas:not([hidden]) {
+    display: block;
+    width: 100%;
     height: auto;
   }
 }

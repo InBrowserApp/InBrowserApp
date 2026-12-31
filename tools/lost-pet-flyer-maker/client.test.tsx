@@ -72,7 +72,7 @@ test("fits the full photo and uses more space for the photo when details are bla
   draw(
     canvas,
     photo,
-    { ...fields, name: "", seen: "", details: "" },
+    { ...fields, name: "", seen: "\u200b", details: "" },
     m.seen,
     false
   )
@@ -156,4 +156,23 @@ test("drops stale decodes and recovers from render failures", async () => {
   expect(button(m.download).disabled).toBe(true)
   type(m.name, "Cat")
   expect(button(m.download).disabled).toBe(false)
+})
+
+test("prints only guidance until ready and keeps international digit groups in order", async () => {
+  setup()
+  const sheet = document.querySelector(".pet-flyer-print")!
+  type(m.contact, "private@example.org")
+  expect(sheet.textContent).toBe(m.hint)
+  type(m.contact, "")
+  await load({ size: 22 * 1024 ** 2 } as File)
+  fireEvent.click(button(m.clear))
+  expect(button(m.clear).disabled).toBe(true)
+  await load()
+  type(m.contact, "\u200f+١ ٢٠٢ ۵۵۵ ٠١٤٨")
+  expect(screen.getByDisplayValue("+1 202 555 0148")).toBeTruthy()
+  expect(ctx.fillText).toHaveBeenCalledWith("+1 202 555 0148", 750, 1850)
+  expect(sheet.querySelector("canvas")!.hidden).toBe(false)
+  type(m.name, "W".repeat(120))
+  expect(sheet.textContent).toBe(m.tooLong)
+  expect(sheet.querySelector("canvas")!.hidden).toBe(true)
 })
