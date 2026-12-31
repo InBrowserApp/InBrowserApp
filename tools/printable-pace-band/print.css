@@ -17,6 +17,8 @@
 .pace-finish {
   font-weight: 600;
   background: var(--muted);
+}
+.pace-top {
   border-block-end: 2px solid;
 }
 .pace-finish {

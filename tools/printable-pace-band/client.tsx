@@ -23,7 +23,7 @@ export default function PaceBand({ messages: m }: { messages: Messages }) {
     seconds: "00",
   })
   const [paper, setPaper] = useState("A4")
-  const band = plan(race, unit, fields)
+  const { band, invalid } = plan(race, unit, fields)
   const count = band?.splits.length ?? 0
   const rows = count > 21 ? Math.ceil(count / 2) : count
   const strip = band && (
@@ -73,7 +73,10 @@ export default function PaceBand({ messages: m }: { messages: Messages }) {
             ))}
           </select>
         </label>
-        <fieldset className="min-w-0">
+        <fieldset
+          className="min-w-0"
+          aria-describedby={band ? undefined : errorId}
+        >
           <legend className="mb-2 font-medium">{m.time}</legend>
           <div className="grid grid-cols-3 gap-2">
             {(["hours", "minutes", "seconds"] as const).map((key) => (
@@ -88,8 +91,7 @@ export default function PaceBand({ messages: m }: { messages: Messages }) {
                   inputMode="numeric"
                   placeholder="0"
                   value={fields[key]}
-                  aria-invalid={!band}
-                  aria-describedby={band ? undefined : errorId}
+                  aria-invalid={invalid[key]}
                   onChange={(e) =>
                     setFields({ ...fields, [key]: e.target.value })
                   }

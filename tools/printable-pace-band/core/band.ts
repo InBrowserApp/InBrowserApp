@@ -1,5 +1,5 @@
 export const races = { five: 5, ten: 10, half: 21.0975, full: 42.195 }
-export type Fields = { hours: string; minutes: string; seconds: string }
+type Fields = { hours: string; minutes: string; seconds: string }
 
 function whole(text: string) {
   const digits = text
@@ -28,7 +28,9 @@ export function plan(
     m = whole(fields.minutes),
     s = whole(fields.seconds)
   const total = h * 3600 + m * 60 + s
-  if (!(h < 24 && m < 60 && s < 60 && total >= 60)) return null
+  const invalid = { hours: !(h < 24), minutes: !(m < 60), seconds: !(s < 60) }
+  if (Object.values(invalid).some(Boolean) || total < 60)
+    return { invalid, band: null }
   // Integer millimeters keep half-second ties exact, including mile markers.
   const course = Math.round(races[race] * 1_000_000)
   const step = unit === "km" ? 1_000_000 : 1_609_344
@@ -36,5 +38,8 @@ export function plan(
   const splits = []
   for (let i = 1; i * step < course; i++)
     splits.push({ mark: i, time: clock(at(i)) })
-  return { splits, pace: clock(at(1), true), finish: clock(total) }
+  return {
+    invalid,
+    band: { splits, pace: clock(at(1), true), finish: clock(total) },
+  }
 }
