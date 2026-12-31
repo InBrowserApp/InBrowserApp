@@ -7568,6 +7568,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "time-to-decimal-converter",
   },
   {
+    category: "finance",
+    name: "Birikim Süresi Hesaplayıcı",
+    slug: "time-to-save-calculator",
+  },
+  {
     category: "time",
     name: "Saat Dilimi Dönüştürücü",
     slug: "time-zone-converter",

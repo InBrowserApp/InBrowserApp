@@ -7568,6 +7568,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "time-to-decimal-converter",
   },
   {
+    category: "finance",
+    name: "저축 기간 계산기",
+    slug: "time-to-save-calculator",
+  },
+  {
     category: "time",
     name: "시간대 변환기",
     slug: "time-zone-converter",
