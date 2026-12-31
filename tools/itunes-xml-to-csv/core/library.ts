@@ -25,7 +25,10 @@ const columns = [
 const header = columns
   .map((key) => (key === "Total Time" ? "Duration (ms)" : key))
   .join(",")
-type Track = { line: string; preview: string[] }
+const encoder = new TextEncoder()
+const prefix = encoder.encode("\uFEFF" + header + "\r\n")
+const maxBytes = 128 * 1024 ** 2
+type Track = { line: Uint8Array; preview: string[] }
 type Playlist = { name: string; ids: string[] }
 type Group = {
   name: string
@@ -53,7 +56,7 @@ async function read(file: File) {
   const lists: Playlist[] = []
   const parser = new SaxesParser()
   const stack: { tag: string; key?: string; role?: string }[] = []
-  let fields = new Map<string, string>()
+  const fields = new Map<string, string>()
   let playlist: Playlist
   let root = false
   let found = false
@@ -70,33 +73,34 @@ async function read(file: File) {
       check(tag === "dict" && !root)
       root = true
       role = "root"
+    } else if (tag === "key") {
+      check(parent.tag === "dict" && key === undefined)
     } else {
-      check(parent.tag === "dict" || parent.tag === "array")
-      if (parent.tag === "dict") check((key === undefined) === (tag === "key"))
-      if (tag !== "key") {
-        if (parent.role === "root" && key === "Tracks") {
-          check(tag === "dict" && !found)
-          found = true
-          role = "tracks"
-        } else if (parent.role === "tracks") {
-          check(tag === "dict" && /^\d+$/.test(key!))
-          fields = new Map()
-          role = "track"
-        } else if (parent.role === "root" && key === "Playlists") {
-          check(tag === "array")
-          role = "lists"
-        } else if (parent.role === "lists") {
-          check(tag === "dict")
-          playlist = { name: "", ids: [] }
-          role = "list"
-        } else if (parent.role === "list" && key === "Playlist Items") {
-          check(tag === "array")
-          role = "items"
-        } else if (parent.role === "items") {
-          check(tag === "dict")
-          role = "item"
-          itemId = ""
-        }
+      check(
+        parent.tag === "array" || (parent.tag === "dict" && key !== undefined)
+      )
+      if (parent.role === "root" && key === "Tracks") {
+        check(tag === "dict" && !found)
+        found = true
+        role = "tracks"
+      } else if (parent.role === "tracks") {
+        check(tag === "dict" && /^\d+$/.test(key!))
+        fields.clear()
+        role = "track"
+      } else if (parent.role === "root" && key === "Playlists") {
+        check(tag === "array")
+        role = "lists"
+      } else if (parent.role === "lists") {
+        check(tag === "dict")
+        playlist = { name: "", ids: [] }
+        role = "list"
+      } else if (parent.role === "list" && key === "Playlist Items") {
+        check(tag === "array")
+        role = "items"
+      } else if (parent.role === "items") {
+        check(tag === "dict")
+        role = "item"
+        itemId = ""
       }
     }
     check(stack.length < 32)
@@ -104,7 +108,9 @@ async function read(file: File) {
     text = ""
   })
   const append = (s: string) => {
-    text += s
+    const tag = stack.at(-1)?.tag
+    if (tag === "dict" || tag === "array" || tag === "plist") check(!s.trim())
+    else text += s
   }
   parser.on("text", append)
   parser.on("cdata", append)
@@ -128,7 +134,10 @@ async function read(file: File) {
           [],
           /^[\s\p{Default_Ignorable_Code_Point}]*[=+@\-\t\r\n＝＋－＠]/u
         )
-        tracks.set(field, { line, preview: row.slice(0, 4).map(previewCell) })
+        tracks.set(field, {
+          line: encoder.encode(line),
+          preview: row.slice(0, 4).map(previewCell),
+        })
       } else if (role === "list" && playlist.ids.length) {
         limit(lists.length + 1, 5000)
         lists.push(playlist)
@@ -163,7 +172,7 @@ async function read(file: File) {
 }
 
 export async function convert(file: File): Promise<Result> {
-  if (file.size > 128 * 1024 ** 2) return { error: "large" }
+  if (file.size > maxBytes) return { error: "large" }
   try {
     const { tracks, lists } = await read(file)
     if (!tracks.size) return { error: "empty" }
@@ -172,24 +181,33 @@ export async function convert(file: File): Promise<Result> {
     function group(name: string, ids: Iterable<string>): Group {
       let missing = 0
       const preview: string[][] = []
-      const lines: string[] = []
+      const lines: Uint8Array[] = []
+      let size = prefix.length
       for (const id of ids) {
         const track = tracks.get(id)
         if (!track) {
           missing++
           continue
         }
-        expanded += track.line.length
-        limit(expanded, 128 * 1024 ** 2)
+        size += track.line.byteLength
         if (preview.length < 10) preview.push(track.preview)
         lines.push(track.line)
+      }
+      expanded += size
+      limit(expanded, maxBytes)
+      const bytes = new Uint8Array(size)
+      bytes.set(prefix)
+      let offset = prefix.length
+      for (const line of lines) {
+        bytes.set(line, offset)
+        offset += line.byteLength
       }
       return {
         name,
         missing,
         preview,
         total: lines.length,
-        file: new Blob(["\uFEFF", header, "\r\n", lines.join("")], {
+        file: new Blob([bytes], {
           type: "text/csv;charset=utf-8",
         }),
       }
@@ -201,6 +219,7 @@ export async function convert(file: File): Promise<Result> {
       ],
     }
   } catch (e) {
+    if (e instanceof DOMException) return { error: "error" }
     return { error: e instanceof RangeError ? "large" : "invalid" }
   }
 }

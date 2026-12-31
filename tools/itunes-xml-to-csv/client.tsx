@@ -1,4 +1,4 @@
-import { useRef, useState } from "react"
+import { useId, useRef, useState } from "react"
 import { FileDropPicker } from "@workspace/ui/components/tool/file-drop-picker"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Download, Eraser, ListMusic } from "@workspace/ui/icons"
@@ -19,6 +19,7 @@ export default function ItunesXmlToCsv({
   const [name, setName] = useState("")
   const [result, setResult] = useState<Result>()
   const [index, select] = useState(0)
+  const previewId = useId()
   const button = useRef<HTMLButtonElement>(null)
   const { run, cancel } = useWorkerTask<File, Result>(
     () =>
@@ -50,7 +51,10 @@ export default function ItunesXmlToCsv({
         onFile={open}
         example={{
           label: m.example,
-          onClick: () => open(new File([example], "Library.xml")),
+          onClick: () => {
+            button.current?.focus()
+            open(new File([example], "Library.xml"))
+          },
         }}
       />
       {name && (
@@ -58,7 +62,7 @@ export default function ItunesXmlToCsv({
           <div className="flex flex-wrap items-center justify-between gap-3">
             {group ? (
               <div role="status" className="flex flex-wrap gap-3">
-                <h2 className="font-semibold">
+                <h2 id={previewId} className="font-semibold">
                   {m.total} <bdi>{num(total)}</bdi>
                 </h2>
               </div>
@@ -127,11 +131,15 @@ export default function ItunesXmlToCsv({
               {total > 0 && (
                 <>
                   <p className="text-sm text-muted-foreground">
-                    {m.note} {total > 10 && m.preview}
+                    {m.note} {total > group.preview.length && m.preview}
                   </p>
                   <div
                     key={index}
-                    className="max-h-96 overflow-auto rounded-lg border"
+                    role="region"
+                    aria-labelledby={previewId}
+                    // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- Allow keyboard scrolling through the preview.
+                    tabIndex={0}
+                    className="max-h-96 overflow-auto rounded-lg border focus-visible:outline-2 focus-visible:outline-ring"
                   >
                     <table className="w-full table-fixed text-start text-sm">
                       <thead className="sticky top-0 bg-muted max-sm:sr-only">

@@ -59,6 +59,11 @@ test("reports missing items including entries with no ID and ignores folders", a
 test("rejects incomplete, inconsistent, unrelated or oversized XML", async () => {
   for (const bad of [
     "<other/>",
+    wrap("unexpected" + track(1)),
+    example.replace(
+      "<key>Playlists</key><array>",
+      "<key>Playlists</key><array><key>bad</key>"
+    ),
     "<plist/>",
     wrap("<key>1</key>"),
     wrap(track(1) + track(1)),
@@ -79,7 +84,7 @@ test("rejects incomplete, inconsistent, unrelated or oversized XML", async () =>
     error: "large",
   })
   const repeated = example
-    .replace("Window Seat", "a".repeat(150000))
+    .replace("Window Seat", "京".repeat(55000))
     .replace(
       "<key>Playlist Items</key><array>",
       "<key>Playlist Items</key><array>" +
@@ -139,6 +144,13 @@ test("switches between all tracks and a playlist with repeats, replaces and clea
   await screen.findByText(m.invalid)
   fireEvent.click(screen.getByText(m.clear))
   expect(screen.getByText(m.chooseFile)).toBeTruthy()
+})
+test("distinguishes inaccessible files from malformed XML", async () => {
+  const xml = file(example)
+  vi.spyOn(xml, "slice").mockImplementation(() => {
+    throw new DOMException("Unavailable", "NotReadableError")
+  })
+  expect(await convert(xml)).toEqual({ error: "error" })
 })
 test("reports worker startup failure", () => {
   vi.stubGlobal("Worker", undefined)
