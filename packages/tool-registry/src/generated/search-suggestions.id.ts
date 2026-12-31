@@ -674,6 +674,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Kalkulator Waktu Pengisian Daya Baterai",
+    slug: "battery-charge-time-calculator",
+  },
+  {
+    category: "science",
     name: "Kalkulator Paket Baterai",
     slug: "battery-pack-calculator",
   },

@@ -674,6 +674,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Калькулятор времени зарядки аккумулятора",
+    slug: "battery-charge-time-calculator",
+  },
+  {
+    category: "science",
     name: "Калькулятор аккумуляторной сборки",
     slug: "battery-pack-calculator",
   },

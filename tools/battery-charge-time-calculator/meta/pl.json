@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator czasu ładowania akumulatora",
+  "description": "Oblicz czas ładowania lub poziom naładowania po określonym czasie. Podaj pojemność w mAh, Ah lub Wh oraz średni prąd lub moc ładowania."
+}

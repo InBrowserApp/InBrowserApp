@@ -1,0 +1,4 @@
+{
+  "name": "Akku-Ladezeitrechner",
+  "description": "Berechne die Ladezeit oder den Ladestand nach einer bestimmten Zeit. Nutze mAh, Ah oder Wh und den mittleren Ladestrom oder die mittlere Ladeleistung."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de tempo de carregamento da bateria",
+  "description": "Estime quanto tempo a bateria leva para carregar ou qual nível atinge em um intervalo de tempo. Use mAh, Ah ou Wh com a corrente ou a potência média de carregamento."
+}

@@ -18149,6 +18149,149 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["image-to-webp-converter", "image-to-jpg-converter"],
   },
   {
+    slug: "battery-charge-time-calculator",
+    category: "science",
+    secondaryCategories: ["time"],
+    icon: "battery-charging",
+    tags: [
+      "battery charge time calculator",
+      "battery charging time",
+      "charging current",
+      "charging speed",
+      "state of charge",
+      "time to full",
+      "mAh",
+      "Ah",
+      "Wh",
+      "amps",
+      "watts",
+      "power bank",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة وقت شحن البطارية",
+        description:
+          "قدّر الوقت اللازم لشحن البطارية أو مقدار الشحن الذي ستضيفه في مدة محددة. أدخل السعة بوحدة mAh أو Ah أو Wh ومتوسط تيار الشحن أو قدرته.",
+      },
+      de: {
+        name: "Akku-Ladezeitrechner",
+        description:
+          "Berechne die Ladezeit oder den Ladestand nach einer bestimmten Zeit. Nutze mAh, Ah oder Wh und den mittleren Ladestrom oder die mittlere Ladeleistung.",
+      },
+      en: {
+        name: "Battery Charge Time Calculator",
+        description:
+          "Estimate how long a battery takes to charge or how much charge you can add in a set time. Use mAh, Ah or Wh with average charging current or power.",
+      },
+      es: {
+        name: "Calculadora de tiempo de carga de baterías",
+        description:
+          "Calcula cuánto tarda en cargarse una batería o qué nivel alcanzará en un tiempo determinado. Usa mAh, Ah o Wh con la corriente o la potencia media de carga.",
+      },
+      fr: {
+        name: "Calculateur de temps de charge de batterie",
+        description:
+          "Estimez le temps de charge d’une batterie ou le niveau atteint après une durée donnée. Utilisez les mAh, Ah ou Wh avec le courant ou la puissance de charge moyenne.",
+      },
+      he: {
+        name: "מחשבון זמן טעינת סוללה",
+        description:
+          "העריכו כמה זמן ייקח לטעון סוללה או כמה אחוזים יתווספו בזמן נתון. הזינו קיבולת ביחידות mAh, Ah או Wh וזרם טעינה ממוצע או הספק טעינה ממוצע.",
+      },
+      hi: {
+        name: "बैटरी चार्जिंग टाइम कैलकुलेटर",
+        description:
+          "जानें कि बैटरी को चार्ज होने में कितना समय लगेगा या तय समय में कितनी चार्जिंग होगी। क्षमता mAh, Ah या Wh में डालें और औसत चार्जिंग करंट या पावर बताएं।",
+      },
+      id: {
+        name: "Kalkulator Waktu Pengisian Daya Baterai",
+        description:
+          "Perkirakan waktu pengisian baterai atau kenaikan persentase baterai dalam waktu tertentu. Masukkan kapasitas dalam mAh, Ah, atau Wh serta arus atau daya pengisian rata-rata.",
+      },
+      it: {
+        name: "Calcolatore del tempo di ricarica della batteria",
+        description:
+          "Stima il tempo di ricarica della batteria o il livello raggiunto in un tempo prestabilito. Usa mAh, Ah o Wh con la corrente o la potenza media di ricarica.",
+      },
+      ja: {
+        name: "バッテリー充電時間計算機",
+        description:
+          "バッテリー容量（mAh、Ah、Wh）と平均充電電流または平均入力電力から、目標残量までの充電時間や指定時間内に充電できる量を計算します。",
+      },
+      ko: {
+        name: "배터리 충전 시간 계산기",
+        description:
+          "배터리 용량(mAh, Ah, Wh)과 평균 충전 전류 또는 전력을 입력해 목표 잔량까지 걸리는 시간이나 주어진 시간 동안 충전할 수 있는 양을 계산하세요.",
+      },
+      ms: {
+        name: "Kalkulator Masa Pengecasan Bateri",
+        description:
+          "Anggarkan masa untuk mengecas bateri atau jumlah cas yang boleh ditambah dalam tempoh tertentu. Gunakan kapasiti dalam mAh, Ah atau Wh dengan purata arus atau kuasa pengecasan.",
+      },
+      nl: {
+        name: "Laadtijd van een accu berekenen",
+        description:
+          "Bereken de laadtijd of het laadniveau na een bepaalde tijd. Gebruik mAh, Ah of Wh met de gemiddelde laadstroom of het gemiddelde laadvermogen.",
+      },
+      no: {
+        name: "Ladetidskalkulator for batterier",
+        description:
+          "Beregn ladetiden eller batterinivået etter en viss tid. Bruk mAh, Ah eller Wh sammen med gjennomsnittlig ladestrøm eller ladeeffekt.",
+      },
+      pl: {
+        name: "Kalkulator czasu ładowania akumulatora",
+        description:
+          "Oblicz czas ładowania lub poziom naładowania po określonym czasie. Podaj pojemność w mAh, Ah lub Wh oraz średni prąd lub moc ładowania.",
+      },
+      pt: {
+        name: "Calculadora de tempo de carregamento da bateria",
+        description:
+          "Estime quanto tempo a bateria leva para carregar ou qual nível atinge em um intervalo de tempo. Use mAh, Ah ou Wh com a corrente ou a potência média de carregamento.",
+      },
+      ru: {
+        name: "Калькулятор времени зарядки аккумулятора",
+        description:
+          "Рассчитайте время зарядки или уровень заряда через заданное время. Укажите ёмкость в mAh, Ah или Wh и средний ток или мощность зарядки.",
+      },
+      sv: {
+        name: "Laddtidskalkylator för batterier",
+        description:
+          "Beräkna laddtiden eller batterinivån efter en viss tid. Använd mAh, Ah eller Wh tillsammans med genomsnittlig laddström eller laddeffekt.",
+      },
+      th: {
+        name: "เครื่องคำนวณเวลาชาร์จแบตเตอรี่",
+        description:
+          "คำนวณเวลาชาร์จจนถึงระดับที่ต้องการ หรือประมาณว่าจะชาร์จได้เท่าไรในเวลาที่กำหนด ใช้ความจุหน่วย mAh, Ah หรือ Wh ร่วมกับกระแสหรือกำลังไฟเฉลี่ยขณะชาร์จ",
+      },
+      tr: {
+        name: "Pil Şarj Süresi Hesaplayıcı",
+        description:
+          "Pilin ne kadar sürede şarj olacağını veya belirli bir sürede hangi seviyeye ulaşacağını tahmin edin. mAh, Ah veya Wh cinsinden kapasiteyle ortalama şarj akımını ya da gücünü kullanın.",
+      },
+      vi: {
+        name: "Máy tính thời gian sạc pin",
+        description:
+          "Ước tính thời gian sạc đến mức pin mong muốn hoặc lượng pin sạc thêm trong thời gian cho trước. Nhập dung lượng theo mAh, Ah hoặc Wh cùng dòng điện hoặc công suất sạc trung bình.",
+      },
+      "zh-CN": {
+        name: "电池充电时间计算器",
+        description:
+          "根据电池容量（mAh、Ah 或 Wh）和平均充电电流或功率，估算充到目标电量需要多久，或在指定时间内能充进多少电。",
+      },
+      "zh-TW": {
+        name: "電池充電時間計算機",
+        description:
+          "依電池容量（mAh、Ah 或 Wh）和平均充電電流或功率，估算充到目標電量要多久，或在指定時間內能充進多少電。",
+      },
+    },
+    relatedTools: [
+      "battery-runtime-calculator",
+      "power-bank-calculator",
+      "battery-pack-calculator",
+      "ev-charging-time-calculator",
+    ],
+  },
+  {
     slug: "battery-pack-calculator",
     category: "science",
     icon: "battery-medium",
@@ -250081,6 +250224,149 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["still-image-conversion"],
     relatedTools: ["image-to-webp-converter", "image-to-jpg-converter"],
+  },
+  "battery-charge-time-calculator": {
+    slug: "battery-charge-time-calculator",
+    category: "science",
+    secondaryCategories: ["time"],
+    icon: "battery-charging",
+    tags: [
+      "battery charge time calculator",
+      "battery charging time",
+      "charging current",
+      "charging speed",
+      "state of charge",
+      "time to full",
+      "mAh",
+      "Ah",
+      "Wh",
+      "amps",
+      "watts",
+      "power bank",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة وقت شحن البطارية",
+        description:
+          "قدّر الوقت اللازم لشحن البطارية أو مقدار الشحن الذي ستضيفه في مدة محددة. أدخل السعة بوحدة mAh أو Ah أو Wh ومتوسط تيار الشحن أو قدرته.",
+      },
+      de: {
+        name: "Akku-Ladezeitrechner",
+        description:
+          "Berechne die Ladezeit oder den Ladestand nach einer bestimmten Zeit. Nutze mAh, Ah oder Wh und den mittleren Ladestrom oder die mittlere Ladeleistung.",
+      },
+      en: {
+        name: "Battery Charge Time Calculator",
+        description:
+          "Estimate how long a battery takes to charge or how much charge you can add in a set time. Use mAh, Ah or Wh with average charging current or power.",
+      },
+      es: {
+        name: "Calculadora de tiempo de carga de baterías",
+        description:
+          "Calcula cuánto tarda en cargarse una batería o qué nivel alcanzará en un tiempo determinado. Usa mAh, Ah o Wh con la corriente o la potencia media de carga.",
+      },
+      fr: {
+        name: "Calculateur de temps de charge de batterie",
+        description:
+          "Estimez le temps de charge d’une batterie ou le niveau atteint après une durée donnée. Utilisez les mAh, Ah ou Wh avec le courant ou la puissance de charge moyenne.",
+      },
+      he: {
+        name: "מחשבון זמן טעינת סוללה",
+        description:
+          "העריכו כמה זמן ייקח לטעון סוללה או כמה אחוזים יתווספו בזמן נתון. הזינו קיבולת ביחידות mAh, Ah או Wh וזרם טעינה ממוצע או הספק טעינה ממוצע.",
+      },
+      hi: {
+        name: "बैटरी चार्जिंग टाइम कैलकुलेटर",
+        description:
+          "जानें कि बैटरी को चार्ज होने में कितना समय लगेगा या तय समय में कितनी चार्जिंग होगी। क्षमता mAh, Ah या Wh में डालें और औसत चार्जिंग करंट या पावर बताएं।",
+      },
+      id: {
+        name: "Kalkulator Waktu Pengisian Daya Baterai",
+        description:
+          "Perkirakan waktu pengisian baterai atau kenaikan persentase baterai dalam waktu tertentu. Masukkan kapasitas dalam mAh, Ah, atau Wh serta arus atau daya pengisian rata-rata.",
+      },
+      it: {
+        name: "Calcolatore del tempo di ricarica della batteria",
+        description:
+          "Stima il tempo di ricarica della batteria o il livello raggiunto in un tempo prestabilito. Usa mAh, Ah o Wh con la corrente o la potenza media di ricarica.",
+      },
+      ja: {
+        name: "バッテリー充電時間計算機",
+        description:
+          "バッテリー容量（mAh、Ah、Wh）と平均充電電流または平均入力電力から、目標残量までの充電時間や指定時間内に充電できる量を計算します。",
+      },
+      ko: {
+        name: "배터리 충전 시간 계산기",
+        description:
+          "배터리 용량(mAh, Ah, Wh)과 평균 충전 전류 또는 전력을 입력해 목표 잔량까지 걸리는 시간이나 주어진 시간 동안 충전할 수 있는 양을 계산하세요.",
+      },
+      ms: {
+        name: "Kalkulator Masa Pengecasan Bateri",
+        description:
+          "Anggarkan masa untuk mengecas bateri atau jumlah cas yang boleh ditambah dalam tempoh tertentu. Gunakan kapasiti dalam mAh, Ah atau Wh dengan purata arus atau kuasa pengecasan.",
+      },
+      nl: {
+        name: "Laadtijd van een accu berekenen",
+        description:
+          "Bereken de laadtijd of het laadniveau na een bepaalde tijd. Gebruik mAh, Ah of Wh met de gemiddelde laadstroom of het gemiddelde laadvermogen.",
+      },
+      no: {
+        name: "Ladetidskalkulator for batterier",
+        description:
+          "Beregn ladetiden eller batterinivået etter en viss tid. Bruk mAh, Ah eller Wh sammen med gjennomsnittlig ladestrøm eller ladeeffekt.",
+      },
+      pl: {
+        name: "Kalkulator czasu ładowania akumulatora",
+        description:
+          "Oblicz czas ładowania lub poziom naładowania po określonym czasie. Podaj pojemność w mAh, Ah lub Wh oraz średni prąd lub moc ładowania.",
+      },
+      pt: {
+        name: "Calculadora de tempo de carregamento da bateria",
+        description:
+          "Estime quanto tempo a bateria leva para carregar ou qual nível atinge em um intervalo de tempo. Use mAh, Ah ou Wh com a corrente ou a potência média de carregamento.",
+      },
+      ru: {
+        name: "Калькулятор времени зарядки аккумулятора",
+        description:
+          "Рассчитайте время зарядки или уровень заряда через заданное время. Укажите ёмкость в mAh, Ah или Wh и средний ток или мощность зарядки.",
+      },
+      sv: {
+        name: "Laddtidskalkylator för batterier",
+        description:
+          "Beräkna laddtiden eller batterinivån efter en viss tid. Använd mAh, Ah eller Wh tillsammans med genomsnittlig laddström eller laddeffekt.",
+      },
+      th: {
+        name: "เครื่องคำนวณเวลาชาร์จแบตเตอรี่",
+        description:
+          "คำนวณเวลาชาร์จจนถึงระดับที่ต้องการ หรือประมาณว่าจะชาร์จได้เท่าไรในเวลาที่กำหนด ใช้ความจุหน่วย mAh, Ah หรือ Wh ร่วมกับกระแสหรือกำลังไฟเฉลี่ยขณะชาร์จ",
+      },
+      tr: {
+        name: "Pil Şarj Süresi Hesaplayıcı",
+        description:
+          "Pilin ne kadar sürede şarj olacağını veya belirli bir sürede hangi seviyeye ulaşacağını tahmin edin. mAh, Ah veya Wh cinsinden kapasiteyle ortalama şarj akımını ya da gücünü kullanın.",
+      },
+      vi: {
+        name: "Máy tính thời gian sạc pin",
+        description:
+          "Ước tính thời gian sạc đến mức pin mong muốn hoặc lượng pin sạc thêm trong thời gian cho trước. Nhập dung lượng theo mAh, Ah hoặc Wh cùng dòng điện hoặc công suất sạc trung bình.",
+      },
+      "zh-CN": {
+        name: "电池充电时间计算器",
+        description:
+          "根据电池容量（mAh、Ah 或 Wh）和平均充电电流或功率，估算充到目标电量需要多久，或在指定时间内能充进多少电。",
+      },
+      "zh-TW": {
+        name: "電池充電時間計算機",
+        description:
+          "依電池容量（mAh、Ah 或 Wh）和平均充電電流或功率，估算充到目標電量要多久，或在指定時間內能充進多少電。",
+      },
+    },
+    relatedTools: [
+      "battery-runtime-calculator",
+      "power-bank-calculator",
+      "battery-pack-calculator",
+      "ev-charging-time-calculator",
+    ],
   },
   "battery-pack-calculator": {
     slug: "battery-pack-calculator",

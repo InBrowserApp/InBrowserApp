@@ -674,6 +674,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "מחשבון זמן טעינת סוללה",
+    slug: "battery-charge-time-calculator",
+  },
+  {
+    category: "science",
     name: "מחשבון מארז סוללה",
     slug: "battery-pack-calculator",
   },

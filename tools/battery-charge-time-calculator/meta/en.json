@@ -1,0 +1,4 @@
+{
+  "name": "Battery Charge Time Calculator",
+  "description": "Estimate how long a battery takes to charge or how much charge you can add in a set time. Use mAh, Ah or Wh with average charging current or power."
+}

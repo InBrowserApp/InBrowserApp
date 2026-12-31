@@ -1,0 +1,4 @@
+{
+  "name": "Laadtijd van een accu berekenen",
+  "description": "Bereken de laadtijd of het laadniveau na een bepaalde tijd. Gebruik mAh, Ah of Wh met de gemiddelde laadstroom of het gemiddelde laadvermogen."
+}

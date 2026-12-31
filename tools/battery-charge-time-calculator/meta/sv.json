@@ -1,0 +1,4 @@
+{
+  "name": "Laddtidskalkylator för batterier",
+  "description": "Beräkna laddtiden eller batterinivån efter en viss tid. Använd mAh, Ah eller Wh tillsammans med genomsnittlig laddström eller laddeffekt."
+}

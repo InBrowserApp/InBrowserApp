@@ -1,0 +1,4 @@
+{
+  "name": "Ladetidskalkulator for batterier",
+  "description": "Beregn ladetiden eller batterinivået etter en viss tid. Bruk mAh, Ah eller Wh sammen med gjennomsnittlig ladestrøm eller ladeeffekt."
+}

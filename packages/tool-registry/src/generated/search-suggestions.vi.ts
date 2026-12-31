@@ -674,6 +674,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Máy tính thời gian sạc pin",
+    slug: "battery-charge-time-calculator",
+  },
+  {
+    category: "science",
     name: "Công cụ tính bộ pin",
     slug: "battery-pack-calculator",
   },

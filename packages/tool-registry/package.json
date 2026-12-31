@@ -141,6 +141,7 @@
     "@tool/basketball-tactics-board": "workspace:*",
     "@tool/batch-file-renamer": "workspace:*",
     "@tool/batch-image-converter": "workspace:*",
+    "@tool/battery-charge-time-calculator": "workspace:*",
     "@tool/battery-pack-calculator": "workspace:*",
     "@tool/battery-runtime-calculator": "workspace:*",
     "@tool/bayes-theorem-calculator": "workspace:*",

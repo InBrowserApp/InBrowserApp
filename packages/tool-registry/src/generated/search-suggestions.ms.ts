@@ -674,6 +674,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "Kalkulator Masa Pengecasan Bateri",
+    slug: "battery-charge-time-calculator",
+  },
+  {
+    category: "science",
     name: "Kalkulator Pek Bateri",
     slug: "battery-pack-calculator",
   },

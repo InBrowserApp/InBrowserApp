@@ -674,6 +674,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "science",
+    name: "เครื่องคำนวณเวลาชาร์จแบตเตอรี่",
+    slug: "battery-charge-time-calculator",
+  },
+  {
+    category: "science",
     name: "เครื่องคำนวณชุดแบตเตอรี่",
     slug: "battery-pack-calculator",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Waktu Pengisian Daya Baterai",
+  "description": "Perkirakan waktu pengisian baterai atau kenaikan persentase baterai dalam waktu tertentu. Masukkan kapasitas dalam mAh, Ah, atau Wh serta arus atau daya pengisian rata-rata."
+}
