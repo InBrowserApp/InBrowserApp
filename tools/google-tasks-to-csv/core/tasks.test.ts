@@ -86,18 +86,23 @@ it("resolves parents within a list, keeps both dates and protects CSV cells", as
   }
 })
 
-it("bounds file size, nesting, total task count and expansion of repeated values", async () => {
+it("bounds file size, nesting and total task count", async () => {
   for (const large of [
     { size: 33554433, name: "a.json" } as File,
     file(JSON.parse("[".repeat(130) + "0" + "]".repeat(130))),
     file({ items: [{ items: Array(50000).fill(null) }, { items: [{}] }] }),
-    file({
-      items: [
-        { title: "x".repeat(20000), items: Array(1000).fill({ title: "x" }) },
-      ],
-    }),
   ])
     expect(await convert([large])).toEqual({ error: "large" })
+})
+
+it("reports oversized expanded rows even for small input files", async () => {
+  const list = {
+    title: "x".repeat(20000),
+    items: Array(1000).fill({ title: "x" }),
+  }
+  expect(await convert([file({ items: [list] })])).toEqual({
+    error: "expanded",
+  })
 })
 
 it("distinguishes empty lists from unrelated JSON", async () => {

@@ -6,7 +6,7 @@ import {
 import { exceedsJsonLimits } from "@workspace/ui/lib/json-limits"
 
 export type Result =
-  | { error: "error" | "large" }
+  | { error: "error" | "large" | "expanded" }
   | { error: "empty"; skipped: number }
   | { total: number; skipped: number; preview: string[][]; file: Blob }
 
@@ -95,7 +95,7 @@ export async function convert(files: File[]): Promise<Result> {
       ]
       // Repeated list or parent names can expand a compact input dramatically.
       for (const cell of row) remaining -= cell.length + 2
-      if (remaining < 0) return { error: "large" }
+      if (remaining < 0) return { error: "expanded" }
       rows.push(row.map(guardCsvDelimiters))
     }
   }
@@ -107,7 +107,9 @@ export async function convert(files: File[]): Promise<Result> {
     skipped,
     preview: result.preview.map((row) => [
       ...row.slice(0, 3).map(previewCell),
-      row[12] === "true" ? "deleted" : previewCell(row[3]!),
+      row[header.indexOf("Deleted")] === "true"
+        ? "deleted"
+        : previewCell(row[3]!),
     ]),
     file: new Blob(["\uFEFF", header.join(","), "\r\n", result.csv, "\r\n"], {
       type: "text/csv;charset=utf-8",

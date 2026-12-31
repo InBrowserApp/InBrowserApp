@@ -174,27 +174,25 @@ export default function GoogleTasksToCsv({
                         key={i}
                         className="max-sm:grid max-sm:gap-1 max-sm:p-3"
                       >
-                        {row.map((cell, j) => (
-                          <td
-                            key={j}
-                            className="min-w-0 align-top [overflow-wrap:anywhere] sm:p-2"
-                          >
-                            <span
-                              aria-hidden="true"
-                              className="text-xs text-muted-foreground sm:hidden"
+                        {row.map((cell, j) => {
+                          const label = j === 3 ? status(cell) : cell
+                          return (
+                            <td
+                              key={j}
+                              className="min-w-0 align-top [overflow-wrap:anywhere] sm:p-2"
                             >
-                              {headers[j]}
-                            </span>
-                            <div
-                              className="line-clamp-3"
-                              title={j === 3 ? status(cell) : cell}
-                            >
-                              <bdi>
-                                {(j === 3 ? status(cell) : cell) || "—"}
-                              </bdi>
-                            </div>
-                          </td>
-                        ))}
+                              <span
+                                aria-hidden="true"
+                                className="text-xs text-muted-foreground sm:hidden"
+                              >
+                                {headers[j]}
+                              </span>
+                              <div className="line-clamp-3" title={label}>
+                                <bdi>{label || "—"}</bdi>
+                              </div>
+                            </td>
+                          )
+                        })}
                       </tr>
                     ))}
                   </tbody>
