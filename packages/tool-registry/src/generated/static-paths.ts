@@ -157138,6 +157138,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "yeast-converter",
+    language: "ar",
+  },
+  {
+    slug: "yeast-converter",
+    language: "de",
+  },
+  {
+    slug: "yeast-converter",
+    language: "en",
+  },
+  {
+    slug: "yeast-converter",
+    language: "es",
+  },
+  {
+    slug: "yeast-converter",
+    language: "fr",
+  },
+  {
+    slug: "yeast-converter",
+    language: "he",
+  },
+  {
+    slug: "yeast-converter",
+    language: "hi",
+  },
+  {
+    slug: "yeast-converter",
+    language: "id",
+  },
+  {
+    slug: "yeast-converter",
+    language: "it",
+  },
+  {
+    slug: "yeast-converter",
+    language: "ja",
+  },
+  {
+    slug: "yeast-converter",
+    language: "ko",
+  },
+  {
+    slug: "yeast-converter",
+    language: "ms",
+  },
+  {
+    slug: "yeast-converter",
+    language: "nl",
+  },
+  {
+    slug: "yeast-converter",
+    language: "no",
+  },
+  {
+    slug: "yeast-converter",
+    language: "pl",
+  },
+  {
+    slug: "yeast-converter",
+    language: "pt",
+  },
+  {
+    slug: "yeast-converter",
+    language: "ru",
+  },
+  {
+    slug: "yeast-converter",
+    language: "sv",
+  },
+  {
+    slug: "yeast-converter",
+    language: "th",
+  },
+  {
+    slug: "yeast-converter",
+    language: "tr",
+  },
+  {
+    slug: "yeast-converter",
+    language: "vi",
+  },
+  {
+    slug: "yeast-converter",
+    language: "zh-CN",
+  },
+  {
+    slug: "yeast-converter",
+    language: "zh-TW",
+  },
+  {
     slug: "youtube-subscriptions-to-opml",
     language: "ar",
   },

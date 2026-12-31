@@ -8543,6 +8543,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "yarn-calculator",
   },
   {
+    category: "math",
+    name: "제빵용 이스트 분량 환산기",
+    slug: "yeast-converter",
+  },
+  {
     category: "web",
     name: "YouTube 구독 목록을 OPML로 변환",
     slug: "youtube-subscriptions-to-opml",

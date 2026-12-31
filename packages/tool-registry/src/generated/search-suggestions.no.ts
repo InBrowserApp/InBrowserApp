@@ -8543,6 +8543,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "yarn-calculator",
   },
   {
+    category: "math",
+    name: "Gjærkalkulator – regn om fersk gjær og tørrgjær",
+    slug: "yeast-converter",
+  },
+  {
     category: "web",
     name: "YouTube-abonnementer til OPML",
     slug: "youtube-subscriptions-to-opml",

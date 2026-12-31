@@ -8543,6 +8543,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "yarn-calculator",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณปริมาณยีสต์ทดแทน",
+    slug: "yeast-converter",
+  },
+  {
     category: "web",
     name: "แปลงรายชื่อช่องที่ติดตามบน YouTube เป็น OPML",
     slug: "youtube-subscriptions-to-opml",

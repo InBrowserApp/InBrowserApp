@@ -8543,6 +8543,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "yarn-calculator",
   },
   {
+    category: "math",
+    name: "Przelicznik drożdży świeżych, suchych i instant",
+    slug: "yeast-converter",
+  },
+  {
     category: "web",
     name: "Eksport subskrypcji YouTube do OPML",
     slug: "youtube-subscriptions-to-opml",

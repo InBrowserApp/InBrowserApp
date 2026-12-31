@@ -8543,6 +8543,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "yarn-calculator",
   },
   {
+    category: "math",
+    name: "यीस्ट की मात्रा बदलने का कैलकुलेटर",
+    slug: "yeast-converter",
+  },
+  {
     category: "web",
     name: "YouTube सदस्यताओं को OPML में बदलें",
     slug: "youtube-subscriptions-to-opml",

@@ -8543,6 +8543,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "yarn-calculator",
   },
   {
+    category: "math",
+    name: "Conversor de levadura fresca y seca",
+    slug: "yeast-converter",
+  },
+  {
     category: "web",
     name: "Convertir suscripciones de YouTube a OPML",
     slug: "youtube-subscriptions-to-opml",

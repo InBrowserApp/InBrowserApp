@@ -8543,6 +8543,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "yarn-calculator",
   },
   {
+    category: "math",
+    name: "Gist omrekenen – verse gist, droge gist en instantgist",
+    slug: "yeast-converter",
+  },
+  {
     category: "web",
     name: "YouTube-abonnementen naar OPML",
     slug: "youtube-subscriptions-to-opml",

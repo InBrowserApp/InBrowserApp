@@ -8543,6 +8543,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "yarn-calculator",
   },
   {
+    category: "math",
+    name: "パン用イーストの分量換算ツール",
+    slug: "yeast-converter",
+  },
+  {
     category: "web",
     name: "YouTubeの登録チャンネルをOPMLに変換",
     slug: "youtube-subscriptions-to-opml",

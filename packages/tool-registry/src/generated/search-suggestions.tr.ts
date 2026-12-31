@@ -8543,6 +8543,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "yarn-calculator",
   },
   {
+    category: "math",
+    name: "Yaş Maya ve Kuru Maya Dönüştürücü",
+    slug: "yeast-converter",
+  },
+  {
     category: "web",
     name: "YouTube Aboneliklerini OPML’ye Dönüştür",
     slug: "youtube-subscriptions-to-opml",

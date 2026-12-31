@@ -8543,6 +8543,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "yarn-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator Penukaran Sukatan Yis",
+    slug: "yeast-converter",
+  },
+  {
     category: "web",
     name: "Tukar Langganan YouTube kepada OPML",
     slug: "youtube-subscriptions-to-opml",

@@ -8543,6 +8543,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "yarn-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator Konversi Ragi",
+    slug: "yeast-converter",
+  },
+  {
     category: "web",
     name: "Konversi Langganan YouTube ke OPML",
     slug: "youtube-subscriptions-to-opml",

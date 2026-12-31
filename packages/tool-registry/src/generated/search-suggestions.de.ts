@@ -8543,6 +8543,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "yarn-calculator",
   },
   {
+    category: "math",
+    name: "Hefe umrechnen – Frischhefe, Trockenhefe und Instanthefe",
+    slug: "yeast-converter",
+  },
+  {
     category: "web",
     name: "YouTube-Abos als OPML exportieren",
     slug: "youtube-subscriptions-to-opml",
