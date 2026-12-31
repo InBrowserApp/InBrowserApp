@@ -7243,6 +7243,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "stock-profit-calculator",
   },
   {
+    category: "finance",
+    name: "Beräkna intjäning av RSU:er och aktieoptioner",
+    slug: "stock-vesting-calculator",
+  },
+  {
     category: "science",
     name: "Kalkylator för stoppsträcka",
     slug: "stopping-distance-calculator",

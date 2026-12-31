@@ -7243,6 +7243,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "stock-profit-calculator",
   },
   {
+    category: "finance",
+    name: "Kalkulator Vesting Saham",
+    slug: "stock-vesting-calculator",
+  },
+  {
     category: "science",
     name: "Kalkulator Jarak Berhenti",
     slug: "stopping-distance-calculator",

@@ -7243,6 +7243,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "stock-profit-calculator",
   },
   {
+    category: "finance",
+    name: "Kalkulator vestingu RSU i opcji na akcje",
+    slug: "stock-vesting-calculator",
+  },
+  {
     category: "science",
     name: "Kalkulator drogi zatrzymania",
     slug: "stopping-distance-calculator",

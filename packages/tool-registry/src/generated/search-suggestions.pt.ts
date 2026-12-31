@@ -7243,6 +7243,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "stock-profit-calculator",
   },
   {
+    category: "finance",
+    name: "Calculadora de aquisição de direitos sobre ações",
+    slug: "stock-vesting-calculator",
+  },
+  {
     category: "science",
     name: "Calculadora de distância de parada",
     slug: "stopping-distance-calculator",

@@ -7243,6 +7243,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "stock-profit-calculator",
   },
   {
+    category: "finance",
+    name: "Calcolatore della maturazione di RSU e opzioni",
+    slug: "stock-vesting-calculator",
+  },
+  {
     category: "science",
     name: "Calcolatore dello spazio di arresto",
     slug: "stopping-distance-calculator",

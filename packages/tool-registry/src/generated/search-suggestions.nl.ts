@@ -7243,6 +7243,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "stock-profit-calculator",
   },
   {
+    category: "finance",
+    name: "Vesting van RSU’s en aandelenopties berekenen",
+    slug: "stock-vesting-calculator",
+  },
+  {
     category: "science",
     name: "Stopafstandcalculator",
     slug: "stopping-distance-calculator",

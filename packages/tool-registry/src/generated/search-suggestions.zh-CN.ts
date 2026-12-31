@@ -7243,6 +7243,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "stock-profit-calculator",
   },
   {
+    category: "finance",
+    name: "股权归属计算器",
+    slug: "stock-vesting-calculator",
+  },
+  {
     category: "science",
     name: "停车距离计算器",
     slug: "stopping-distance-calculator",
