@@ -24,7 +24,9 @@ export function calculate(offer: typeof example, known: Known, lang: string) {
       .replace(/[０-９．，]/g, (c) => c.normalize("NFKC"))
     if (!raw)
       return key === "term" || key === "amount" ? undefined : new Decimal(0)
-    const parsed = parseDecimalText(raw, lang, { allowGrouping: false })
+    const parsed = parseDecimalText(raw, lang, {
+      allowGrouping: key !== "term" && key !== "free",
+    })
     const text = parsed.kind === "valid" ? parsed.value : ""
     if (key === "term") {
       if (!/^\d+$/.test(text) || Number(text) < 1 || Number(text) > 600) {

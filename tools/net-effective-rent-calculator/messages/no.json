@@ -20,7 +20,7 @@
   "copy": "Kopier oversikten",
   "note": "Gjennomsnittet kan avvike fra beløpet du skal betale hver måned. Sjekk betalingsplanen i leiekontrakten.",
   "reverse": "Hvis snittet i annonsen er avrundet, er den ordinære leien et anslag.",
-  "amountError": "Oppgi et beløp fra 0 til 1 milliard med opptil to desimaler og uten tusenskilletegn.",
+  "amountError": "Oppgi et beløp fra 0 til 1 milliard med opptil to desimaler.",
   "termError": "Oppgi et heltall fra 1 til 600.",
   "freeError": "Antall leiefrie måneder må være lavere enn antall måneder i leieperioden. Oppgi 0 eller mer med opptil to desimaler.",
   "creditError": "Engangsrabatten er større enn husleien for månedene du betaler for.",

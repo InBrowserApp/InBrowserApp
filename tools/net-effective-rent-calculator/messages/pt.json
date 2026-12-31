@@ -20,7 +20,7 @@
   "copy": "Copiar detalhamento",
   "note": "A média pode ser diferente do valor devido a cada mês. Confira o calendário de pagamentos do contrato.",
   "reverse": "Se a média anunciada foi arredondada, o aluguel sem desconto é uma estimativa.",
-  "amountError": "Informe um valor entre 0 e 1.000.000.000 com até duas casas decimais e sem separadores de milhar.",
+  "amountError": "Informe um valor entre 0 e 1.000.000.000 com até duas casas decimais.",
   "termError": "Informe um número inteiro de 1 a 600.",
   "freeError": "O número de meses grátis deve ser menor que a duração do contrato. Informe 0 ou um número positivo com até duas casas decimais.",
   "creditError": "O desconto único supera o total do aluguel dos meses pagos.",

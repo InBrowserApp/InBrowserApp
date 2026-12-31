@@ -20,7 +20,7 @@
   "copy": "Kopiuj zestawienie",
   "note": "Średnia może się różnić od kwoty należnej w danym miesiącu. Sprawdź harmonogram płatności w umowie najmu.",
   "reverse": "Jeśli średnia w ogłoszeniu jest zaokrąglona, wyliczony zwykły czynsz jest przybliżony.",
-  "amountError": "Podaj kwotę od 0 do 1 miliarda z maksymalnie dwoma miejscami po przecinku, bez separatorów tysięcy.",
+  "amountError": "Podaj kwotę od 0 do 1 miliarda z maksymalnie dwoma miejscami po przecinku.",
   "termError": "Podaj liczbę całkowitą od 1 do 600.",
   "freeError": "Liczba miesięcy bez czynszu musi być mniejsza niż liczba miesięcy najmu. Podaj 0 lub więcej, z maksymalnie dwoma miejscami po przecinku.",
   "creditError": "Rabat przekracza sumę czynszu za płatne miesiące.",

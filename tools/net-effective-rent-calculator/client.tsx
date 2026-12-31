@@ -45,6 +45,7 @@ export default function NetEffectiveRentCalculator({
     : ""
   function pair(first: Field, second: Field) {
     const keys = [first, second]
+    const messages = new Set(keys.map((key) => errors[key]))
     return (
       <div className={pairs}>
         {keys.map((key) => {
@@ -66,27 +67,26 @@ export default function NetEffectiveRentCalculator({
                   key === "term" || key === "amount" ? undefined : "0"
                 }
                 aria-invalid={!!error}
-                aria-describedby={error ? name + "error" : undefined}
+                aria-describedby={error ? id + first + error : undefined}
                 onChange={(e) => setOffer({ ...offer, [key]: e.target.value })}
               />
             </div>
           )
         })}
-        {keys.map((key) => {
-          const error = errors[key]
-          return (
+        {Array.from(
+          messages,
+          (error) =>
             error && (
               <p
-                key={key}
+                key={error}
                 role="alert"
-                id={id + key + "error"}
+                id={id + first + error}
                 className="col-span-full text-sm text-destructive"
               >
                 {m[error]}
               </p>
             )
-          )
-        })}
+        )}
       </div>
     )
   }
@@ -170,7 +170,8 @@ export default function NetEffectiveRentCalculator({
           failedLabel={m.failed}
         />
         <p className="text-sm text-muted-foreground">
-          {result ? m.note : m.empty} {result && reverse && m.reverse}
+          {result ? m.note : Object.keys(errors).length ? null : m.empty}{" "}
+          {result && reverse && m.reverse}
         </p>
       </section>
     </div>

@@ -20,7 +20,7 @@
   "copy": "Copiar desglose",
   "note": "La media puede diferir de lo que debes pagar cada mes. Consulta el calendario de pagos del contrato.",
   "reverse": "Si la media anunciada está redondeada, el alquiler sin descuentos es una estimación.",
-  "amountError": "Introduce un importe entre 0 y 1 000 000 000 con un máximo de dos decimales y sin separadores de millares.",
+  "amountError": "Introduce un importe entre 0 y 1000 millones con un máximo de dos decimales.",
   "termError": "Introduce un número entero entre 1 y 600.",
   "freeError": "Los meses gratis deben ser menos que los meses del contrato. Introduce 0 o un valor positivo con un máximo de dos decimales.",
   "creditError": "El descuento único supera el alquiler de los meses de pago.",

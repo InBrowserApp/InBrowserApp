@@ -20,7 +20,7 @@
   "copy": "Salin rincian",
   "note": "Rata-rata bisa berbeda dari jumlah yang harus dibayar tiap bulan. Periksa jadwal pembayaran dalam perjanjian sewa.",
   "reverse": "Jika rata-rata di iklan dibulatkan, harga sewa normal yang dihitung hanya perkiraan.",
-  "amountError": "Masukkan jumlah dari 0 hingga 1000000000 dengan maksimal dua angka di belakang koma tanpa pemisah ribuan.",
+  "amountError": "Masukkan jumlah dari 0 hingga 1000000000 dengan maksimal dua angka di belakang koma.",
   "termError": "Masukkan bilangan bulat dari 1 hingga 600.",
   "freeError": "Jumlah bulan bebas sewa harus lebih kecil dari masa sewa. Masukkan 0 atau lebih dengan maksimal dua angka di belakang koma.",
   "creditError": "Potongan melebihi total sewa untuk bulan yang harus dibayar.",

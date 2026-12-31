@@ -88,3 +88,28 @@ test("updates the known rent, hides stale results and resets the offer", () => {
   expect(screen.getByText("2,400.00")).toBeTruthy()
   expect(screen.getByLabelText(m.regular)).toBeTruthy()
 })
+test("reuses a displayed rent in reverse and checks grouping against the locale", () => {
+  for (const file of Object.keys(import.meta.glob("./messages/*.json"))) {
+    const lang = file.split("/").pop()!.split(".")[0]!
+    const { regular, average } = calc({}, false, lang).result!
+    expect(calc({ amount: average }, true, lang).result?.regular).toBe(regular)
+  }
+  expect(calc({ amount: "2,15,0" }).errors.amount).toBe("amountError")
+  expect(calc({ amount: "2.15.0" }, true, "de").errors.amount).toBe(
+    "amountError"
+  )
+})
+test("shows a single shared fee error and only prompts for missing data on an incomplete offer", () => {
+  render(<Client lang="en" messages={m} />)
+  fireEvent.change(screen.getByLabelText(m.regular), { target: { value: "" } })
+  expect(screen.getByText(m.empty)).toBeTruthy()
+  for (const label of [m.monthly, m.upfront])
+    fireEvent.change(screen.getByLabelText(label), { target: { value: "-2" } })
+  expect(screen.queryByText(m.empty)).toBeNull()
+  const alert = screen.getByRole("alert")
+  expect(alert.textContent).toBe(m.amountError)
+  for (const label of [m.monthly, m.upfront])
+    expect(screen.getByLabelText(label).getAttribute("aria-describedby")).toBe(
+      alert.id
+    )
+})

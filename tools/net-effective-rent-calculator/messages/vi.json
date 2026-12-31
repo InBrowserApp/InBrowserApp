@@ -20,7 +20,7 @@
   "copy": "Sao chép bảng chi tiết",
   "note": "Số tiền trung bình có thể khác số tiền phải trả từng tháng. Hãy kiểm tra lịch thanh toán trong hợp đồng thuê.",
   "reverse": "Nếu giá trung bình trong tin đăng đã được làm tròn, giá thuê gốc tính ngược chỉ là ước tính.",
-  "amountError": "Nhập số tiền từ 0 đến 1 tỷ với tối đa hai chữ số sau dấu phẩy và không dùng dấu phân cách hàng nghìn.",
+  "amountError": "Nhập số tiền từ 0 đến 1 tỷ với tối đa hai chữ số sau dấu phẩy.",
   "termError": "Nhập số nguyên từ 1 đến 600.",
   "freeError": "Số tháng miễn tiền thuê phải từ 0 trở lên và nhỏ hơn thời hạn thuê. Nhập tối đa hai chữ số sau dấu phẩy.",
   "creditError": "Khoản giảm thêm vượt quá tổng tiền thuê của các tháng phải trả.",

@@ -20,7 +20,7 @@
   "copy": "Aufschlüsselung kopieren",
   "note": "Der Durchschnitt kann vom monatlich fälligen Betrag abweichen. Prüfe den Zahlungsplan im Mietvertrag.",
   "reverse": "Ist der Durchschnitt in der Anzeige gerundet, lässt sich die reguläre Miete nur schätzen.",
-  "amountError": "Gib einen Betrag von 0 bis 1 Milliarde mit höchstens zwei Nachkommastellen und ohne Tausendertrennzeichen ein.",
+  "amountError": "Gib einen Betrag von 0 bis 1 Milliarde mit höchstens zwei Nachkommastellen ein.",
   "termError": "Gib eine ganze Zahl von 1 bis 600 ein.",
   "freeError": "Die Zahl der mietfreien Monate muss kleiner als die Mietdauer sein. Gib mindestens 0 und höchstens zwei Nachkommastellen an.",
   "creditError": "Die Gutschrift übersteigt die Miete für die kostenpflichtigen Monate.",

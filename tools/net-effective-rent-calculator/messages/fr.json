@@ -20,7 +20,7 @@
   "copy": "Copier le détail",
   "note": "La moyenne peut différer de la somme due chaque mois. Consultez l’échéancier de votre bail.",
   "reverse": "Si la moyenne annoncée a été arrondie, le loyer de base est une estimation.",
-  "amountError": "Saisissez un montant entre 0 et 1 000 000 000 avec deux décimales au maximum et sans séparateur de milliers.",
+  "amountError": "Saisissez un montant entre 0 et 1 000 000 000 avec deux décimales au maximum.",
   "termError": "Saisissez un nombre entier entre 1 et 600.",
   "freeError": "Le nombre de mois offerts doit être inférieur à la durée du bail. Saisissez 0 ou un nombre positif avec deux décimales au maximum.",
   "creditError": "La remise ponctuelle dépasse le loyer total des mois payants.",

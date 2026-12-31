@@ -20,7 +20,7 @@
   "copy": "Dökümü kopyala",
   "note": "Aylık ortalama, her ay ödemeniz gereken tutardan farklı olabilir. Sözleşmenizdeki ödeme planını kontrol edin.",
   "reverse": "İlandaki ortalama yuvarlanmışsa indirimsiz kira tutarı tahminidir.",
-  "amountError": "0 ile 1.000.000.000 arasında, en fazla iki ondalık basamaklı bir tutar girin. Binlik ayırıcı kullanmayın.",
+  "amountError": "0 ile 1.000.000.000 arasında, en fazla iki ondalık basamaklı bir tutar girin.",
   "termError": "1 ile 600 arasında bir tam sayı girin.",
   "freeError": "Kira alınmayan ay sayısı sözleşme süresinden az olmalıdır. 0 veya en fazla iki ondalık basamaklı pozitif bir sayı girin.",
   "creditError": "Tek seferlik indirim, kira ödenen ayların toplam kirasını aşıyor.",

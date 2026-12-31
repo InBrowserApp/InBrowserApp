@@ -20,7 +20,7 @@
   "copy": "Overzicht kopiëren",
   "note": "Het gemiddelde kan afwijken van wat je per maand moet betalen. Bekijk het betaalschema in je huurcontract.",
   "reverse": "Als het gemiddelde in de advertentie is afgerond, is de normale huurprijs een schatting.",
-  "amountError": "Vul een bedrag in van 0 tot en met 1 miljard met maximaal twee decimalen en zonder scheidingstekens voor duizendtallen.",
+  "amountError": "Vul een bedrag in van 0 tot en met 1 miljard met maximaal twee decimalen.",
   "termError": "Vul een geheel getal van 1 tot en met 600 in.",
   "freeError": "Het aantal huurvrije maanden moet kleiner zijn dan de huurperiode. Vul 0 of meer in met maximaal twee decimalen.",
   "creditError": "De eenmalige korting is hoger dan de huur over de maanden waarvoor je betaalt.",

@@ -20,7 +20,7 @@
   "copy": "Salin pecahan kos",
   "note": "Purata mungkin berbeza daripada amaun yang perlu dibayar setiap bulan. Semak jadual bayaran dalam perjanjian sewa.",
   "reverse": "Jika purata dalam iklan dibundarkan, kadar sewa biasa yang dikira hanyalah anggaran.",
-  "amountError": "Masukkan amaun dari 0 hingga 1000000000 dengan maksimum dua tempat perpuluhan tanpa pemisah ribu.",
+  "amountError": "Masukkan amaun dari 0 hingga 1000000000 dengan maksimum dua tempat perpuluhan.",
   "termError": "Masukkan nombor bulat dari 1 hingga 600.",
   "freeError": "Bilangan bulan sewa percuma mestilah kurang daripada tempoh sewaan. Masukkan 0 atau lebih dengan maksimum dua tempat perpuluhan.",
   "creditError": "Rebat melebihi jumlah sewa bagi bulan yang perlu dibayar.",

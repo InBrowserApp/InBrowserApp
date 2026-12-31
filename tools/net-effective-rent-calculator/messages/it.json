@@ -20,7 +20,7 @@
   "copy": "Copia dettaglio",
   "note": "La media può differire dall’importo dovuto ogni mese. Controlla le scadenze e gli importi indicati nel contratto.",
   "reverse": "Se la media pubblicizzata è arrotondata, il canone ordinario è una stima.",
-  "amountError": "Inserisci un importo tra 0 e 1.000.000.000 con al massimo due decimali e senza separatori delle migliaia.",
+  "amountError": "Inserisci un importo tra 0 e 1.000.000.000 con al massimo due decimali.",
   "termError": "Inserisci un numero intero tra 1 e 600.",
   "freeError": "I mesi gratuiti devono essere meno dei mesi di contratto. Inserisci 0 o un numero positivo con al massimo due decimali.",
   "creditError": "Lo sconto una tantum supera il canone totale dei mesi a pagamento.",
