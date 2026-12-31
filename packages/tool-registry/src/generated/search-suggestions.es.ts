@@ -7918,6 +7918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "username-generator",
   },
   {
+    category: "finance",
+    name: "Calculadora para repartir facturas entre compañeros de piso",
+    slug: "utility-bill-splitter",
+  },
+  {
     category: "web",
     name: "Generador de enlaces UTM",
     slug: "utm-link-builder",

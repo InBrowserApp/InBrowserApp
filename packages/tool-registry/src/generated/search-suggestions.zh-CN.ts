@@ -7918,6 +7918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "username-generator",
   },
   {
+    category: "finance",
+    name: "合租水电费分摊计算器",
+    slug: "utility-bill-splitter",
+  },
+  {
     category: "web",
     name: "UTM 链接生成器",
     slug: "utm-link-builder",

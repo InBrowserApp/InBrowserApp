@@ -7918,6 +7918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "username-generator",
   },
   {
+    category: "finance",
+    name: "Kalkulator Patungan Tagihan Listrik, Air, dan Gas",
+    slug: "utility-bill-splitter",
+  },
+  {
     category: "web",
     name: "Pembuat Tautan UTM",
     slug: "utm-link-builder",

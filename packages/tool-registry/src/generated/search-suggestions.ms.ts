@@ -7918,6 +7918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "username-generator",
   },
   {
+    category: "finance",
+    name: "Kalkulator Pembahagian Bil Utiliti",
+    slug: "utility-bill-splitter",
+  },
+  {
     category: "web",
     name: "Penjana Pautan UTM",
     slug: "utm-link-builder",

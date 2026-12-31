@@ -1590,6 +1590,7 @@
     "@tool/usdz-viewer": "workspace:*",
     "@tool/user-agent-parser": "workspace:*",
     "@tool/username-generator": "workspace:*",
+    "@tool/utility-bill-splitter": "workspace:*",
     "@tool/utm-link-builder": "workspace:*",
     "@tool/uuid-base64-hex-decimal-octal-binary-converter": "workspace:*",
     "@tool/uuid-decoder": "workspace:*",

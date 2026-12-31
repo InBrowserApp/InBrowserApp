@@ -7918,6 +7918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "username-generator",
   },
   {
+    category: "finance",
+    name: "Calculateur de partage des factures en colocation",
+    slug: "utility-bill-splitter",
+  },
+  {
     category: "web",
     name: "Générateur de liens UTM",
     slug: "utm-link-builder",

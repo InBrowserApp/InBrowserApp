@@ -7918,6 +7918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "username-generator",
   },
   {
+    category: "finance",
+    name: "حاسبة تقسيم فواتير الكهرباء والماء والغاز",
+    slug: "utility-bill-splitter",
+  },
+  {
     category: "web",
     name: "مولّد روابط UTM",
     slug: "utm-link-builder",

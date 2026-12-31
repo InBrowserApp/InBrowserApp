@@ -7918,6 +7918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "username-generator",
   },
   {
+    category: "finance",
+    name: "Calcolatore per dividere le bollette tra coinquilini",
+    slug: "utility-bill-splitter",
+  },
+  {
     category: "web",
     name: "Generatore di link UTM",
     slug: "utm-link-builder",

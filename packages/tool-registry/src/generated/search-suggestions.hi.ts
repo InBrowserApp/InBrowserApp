@@ -7918,6 +7918,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "username-generator",
   },
   {
+    category: "finance",
+    name: "बिजली, पानी और गैस का बिल बाँटने का कैलकुलेटर",
+    slug: "utility-bill-splitter",
+  },
+  {
     category: "web",
     name: "UTM लिंक जनरेटर",
     slug: "utm-link-builder",
