@@ -7288,6 +7288,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "stripe-payout-reconciliation",
   },
   {
+    category: "finance",
+    name: "Abonelik Gideri Hesaplayıcı",
+    slug: "subscription-cost-calculator",
+  },
+  {
     category: "video",
     name: "Altyazı Kalite Kontrolü",
     slug: "subtitle-checker",

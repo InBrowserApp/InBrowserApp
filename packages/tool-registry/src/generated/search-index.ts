@@ -190309,6 +190309,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "subscription-cost-calculator",
+    category: "finance",
+    icon: "receipt-text",
+    tags: [
+      "subscription cost calculator",
+      "subscription calculator",
+      "monthly subscriptions",
+      "annual subscription cost",
+      "recurring expenses",
+      "subscription savings",
+      "billing cycles",
+      "cancel subscriptions",
+      "streaming costs",
+      "SaaS budget",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تكلفة الاشتراكات",
+        description:
+          "أدخل رسوم اشتراكاتك المتكررة لمعرفة متوسط التكلفة الشهرية والإجمالي السنوي. حدّد الاشتراكات التي تفكّر في إلغائها لمعرفة كم يمكنك توفيره.",
+      },
+      de: {
+        name: "Abo-Kosten berechnen",
+        description:
+          "Berechne, was deine Abos im Monatsdurchschnitt und im Jahr kosten. Wähle einzelne Abos aus und sieh, wie viel du durch eine Kündigung sparen könntest.",
+      },
+      en: {
+        name: "Subscription Cost Calculator",
+        description:
+          "Add recurring charges to see your monthly average and yearly subscription costs. Select plans to see how much you could save by cancelling them.",
+      },
+      es: {
+        name: "Calculadora de gastos en suscripciones",
+        description:
+          "Suma tus pagos recurrentes para conocer el gasto medio mensual y el total anual de tus suscripciones. Selecciona las que podrías cancelar y calcula cuánto ahorrarías.",
+      },
+      fr: {
+        name: "Calculateur du coût des abonnements",
+        description:
+          "Additionnez vos paiements récurrents pour connaître le coût mensuel moyen et le total annuel de vos abonnements. Sélectionnez ceux que vous envisagez de résilier pour estimer vos économies.",
+      },
+      he: {
+        name: "מחשבון עלות מינויים",
+        description:
+          "הזינו את החיובים הקבועים כדי לחשב את העלות החודשית הממוצעת ואת העלות השנתית של המינויים שלכם. סמנו מינויים כדי לראות כמה תוכלו לחסוך אם תבטלו אותם.",
+      },
+      hi: {
+        name: "सदस्यता खर्च कैलकुलेटर",
+        description:
+          "हर सदस्यता की फ़ीस और भुगतान का अंतराल दर्ज करके औसत मासिक खर्च और कुल सालाना खर्च जानें। सदस्यताएँ चुनकर देखें कि उन्हें रद्द करने पर कितनी बचत हो सकती है।",
+      },
+      id: {
+        name: "Kalkulator Biaya Langganan",
+        description:
+          "Masukkan tagihan rutin untuk menghitung rata-rata biaya langganan per bulan dan total per tahun. Pilih langganan untuk melihat berapa yang bisa dihemat jika Anda berhenti berlangganan.",
+      },
+      it: {
+        name: "Calcolatore del costo degli abbonamenti",
+        description:
+          "Somma i pagamenti ricorrenti per conoscere il costo medio mensile e il totale annuo degli abbonamenti. Seleziona quelli che pensi di disdire per vedere quanto risparmieresti.",
+      },
+      ja: {
+        name: "サブスク料金計算ツール",
+        description:
+          "定期的に支払う料金を入力して、サブスクの月平均額と年間総額を計算できます。解約を検討中のサービスを選ぶと、節約できる金額がわかります。",
+      },
+      ko: {
+        name: "구독료 계산기",
+        description:
+          "정기 결제 금액과 주기를 입력해 월평균 구독료와 연간 총액을 확인하세요. 해지를 고려 중인 구독을 선택하면 얼마나 절약할 수 있는지 계산할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Kos Langganan",
+        description:
+          "Masukkan caj berulang untuk mengira purata kos langganan bulanan dan jumlah kos tahunan. Pilih langganan untuk melihat berapa banyak yang boleh dijimatkan jika anda membatalkannya.",
+      },
+      nl: {
+        name: "Abonnementskosten berekenen",
+        description:
+          "Bereken wat je abonnementen gemiddeld per maand en in totaal per jaar kosten. Kies abonnementen om te zien hoeveel je zou besparen als je ze opzegt.",
+      },
+      no: {
+        name: "Beregn hva abonnementene koster",
+        description:
+          "Se hva abonnementene dine koster i snitt per måned og totalt per år. Velg abonnementer for å se hvor mye du kan spare hvis du sier dem opp.",
+      },
+      pl: {
+        name: "Kalkulator kosztów subskrypcji",
+        description:
+          "Sprawdź, ile średnio miesięcznie i łącznie w ciągu roku płacisz za subskrypcje. Zaznacz wybrane usługi, aby zobaczyć, ile możesz zaoszczędzić po rezygnacji.",
+      },
+      pt: {
+        name: "Calculadora de gastos com assinaturas",
+        description:
+          "Some os pagamentos recorrentes para ver a média mensal e o total anual dos gastos com assinaturas. Selecione os planos que pensa em cancelar e veja quanto poderia economizar.",
+      },
+      ru: {
+        name: "Калькулятор расходов на подписки",
+        description:
+          "Узнайте, сколько вы тратите на подписки в среднем за месяц и за весь год. Отметьте подписки, чтобы оценить, сколько можно сэкономить при их отмене.",
+      },
+      sv: {
+        name: "Beräkna kostnaden för abonnemang",
+        description:
+          "Se vad dina abonnemang kostar i snitt per månad och totalt per år. Markera abonnemang för att se hur mycket du skulle spara om du sa upp dem.",
+      },
+      th: {
+        name: "เครื่องคำนวณค่าสมาชิก",
+        description:
+          "กรอกค่าใช้จ่ายที่จ่ายเป็นประจำเพื่อดูค่าสมาชิกเฉลี่ยต่อเดือนและยอดรวมต่อปี เลือกรายการที่คิดจะยกเลิกเพื่อดูว่าจะประหยัดได้เท่าไร",
+      },
+      tr: {
+        name: "Abonelik Gideri Hesaplayıcı",
+        description:
+          "Düzenli ödemelerinizi girerek aboneliklerinize ayda ortalama ve yılda toplam ne kadar harcadığınızı görün. İptal etmeyi düşündüğünüz abonelikleri seçip olası tasarrufunuzu hesaplayın.",
+      },
+      vi: {
+        name: "Công cụ tính chi phí đăng ký dịch vụ",
+        description:
+          "Nhập các khoản thanh toán định kỳ để xem chi phí đăng ký trung bình mỗi tháng và tổng chi phí cả năm. Chọn các gói để ước tính số tiền có thể tiết kiệm nếu hủy.",
+      },
+      "zh-CN": {
+        name: "订阅费用计算器",
+        description:
+          "添加各项定期扣款，查看每月平均订阅费用和全年总开支。勾选考虑取消的订阅，估算能省多少钱。",
+      },
+      "zh-TW": {
+        name: "訂閱費用計算機",
+        description:
+          "加入各筆定期扣款，查看平均每月訂閱費與全年總支出。勾選考慮取消的訂閱項目，試算可以省下多少錢。",
+      },
+    },
+  },
+  {
     slug: "subtitle-checker",
     category: "video",
     secondaryCategories: ["text"],

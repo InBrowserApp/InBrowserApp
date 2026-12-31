@@ -7288,6 +7288,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "stripe-payout-reconciliation",
   },
   {
+    category: "finance",
+    name: "Kalkulator Biaya Langganan",
+    slug: "subscription-cost-calculator",
+  },
+  {
     category: "video",
     name: "Pemeriksa Kualitas Subtitle",
     slug: "subtitle-checker",

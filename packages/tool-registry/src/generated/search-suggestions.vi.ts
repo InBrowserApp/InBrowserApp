@@ -7288,6 +7288,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "stripe-payout-reconciliation",
   },
   {
+    category: "finance",
+    name: "Công cụ tính chi phí đăng ký dịch vụ",
+    slug: "subscription-cost-calculator",
+  },
+  {
     category: "video",
     name: "Kiểm tra chất lượng phụ đề",
     slug: "subtitle-checker",
