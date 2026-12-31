@@ -7448,6 +7448,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "syntax-tree-generator",
   },
   {
+    category: "games",
+    name: "Resultattavle for bordtennis",
+    slug: "table-tennis-scoreboard",
+  },
+  {
     category: "text",
     name: "Gjør om tabulatorer til mellomrom",
     slug: "tabs-to-spaces-converter",

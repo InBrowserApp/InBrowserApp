@@ -136990,6 +136990,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "table-tennis-scoreboard",
+    language: "ar",
+  },
+  {
+    slug: "table-tennis-scoreboard",
+    language: "de",
+  },
+  {
+    slug: "table-tennis-scoreboard",
+    language: "en",
+  },
+  {
+    slug: "table-tennis-scoreboard",
+    language: "es",
+  },
+  {
+    slug: "table-tennis-scoreboard",
+    language: "fr",
+  },
+  {
+    slug: "table-tennis-scoreboard",
+    language: "he",
+  },
+  {
+    slug: "table-tennis-scoreboard",
+    language: "hi",
+  },
+  {
+    slug: "table-tennis-scoreboard",
+    language: "id",
+  },
+  {
+    slug: "table-tennis-scoreboard",
+    language: "it",
+  },
+  {
+    slug: "table-tennis-scoreboard",
+    language: "ja",
+  },
+  {
+    slug: "table-tennis-scoreboard",
+    language: "ko",
+  },
+  {
+    slug: "table-tennis-scoreboard",
+    language: "ms",
+  },
+  {
+    slug: "table-tennis-scoreboard",
+    language: "nl",
+  },
+  {
+    slug: "table-tennis-scoreboard",
+    language: "no",
+  },
+  {
+    slug: "table-tennis-scoreboard",
+    language: "pl",
+  },
+  {
+    slug: "table-tennis-scoreboard",
+    language: "pt",
+  },
+  {
+    slug: "table-tennis-scoreboard",
+    language: "ru",
+  },
+  {
+    slug: "table-tennis-scoreboard",
+    language: "sv",
+  },
+  {
+    slug: "table-tennis-scoreboard",
+    language: "th",
+  },
+  {
+    slug: "table-tennis-scoreboard",
+    language: "tr",
+  },
+  {
+    slug: "table-tennis-scoreboard",
+    language: "vi",
+  },
+  {
+    slug: "table-tennis-scoreboard",
+    language: "zh-CN",
+  },
+  {
+    slug: "table-tennis-scoreboard",
+    language: "zh-TW",
+  },
+  {
     slug: "tabs-to-spaces-converter",
     language: "ar",
   },

@@ -7448,6 +7448,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "syntax-tree-generator",
   },
   {
+    category: "games",
+    name: "Tischtennis-Anzeigetafel",
+    slug: "table-tennis-scoreboard",
+  },
+  {
     category: "text",
     name: "Tabulatoren in Leerzeichen umwandeln",
     slug: "tabs-to-spaces-converter",

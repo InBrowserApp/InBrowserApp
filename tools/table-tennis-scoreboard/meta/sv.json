@@ -1,0 +1,4 @@
+{
+  "name": "Resultattavla för bordtennis",
+  "description": "Räkna poäng i en singelmatch i bordtennis. Tavlan håller automatiskt reda på serve, set och sidbyten. Ångra poäng, kopiera resultatet eller använd helskärmsläget."
+}

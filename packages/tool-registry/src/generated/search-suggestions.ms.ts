@@ -7448,6 +7448,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "syntax-tree-generator",
   },
   {
+    category: "games",
+    name: "Papan Skor Ping Pong",
+    slug: "table-tennis-scoreboard",
+  },
+  {
     category: "text",
     name: "Penukar Tab kepada Ruang",
     slug: "tabs-to-spaces-converter",

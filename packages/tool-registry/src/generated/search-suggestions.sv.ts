@@ -7448,6 +7448,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "syntax-tree-generator",
   },
   {
+    category: "games",
+    name: "Resultattavla för bordtennis",
+    slug: "table-tennis-scoreboard",
+  },
+  {
     category: "text",
     name: "Omvandla tabbar till mellanslag",
     slug: "tabs-to-spaces-converter",

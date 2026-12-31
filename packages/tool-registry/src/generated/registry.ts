@@ -201065,6 +201065,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedGroups: ["linguistics-diagrams", "text-diagram-preview"],
   },
   {
+    slug: "table-tennis-scoreboard",
+    category: "games",
+    icon: "table-tennis",
+    tags: [
+      "table tennis scoreboard",
+      "ping pong score keeper",
+      "table tennis scoring",
+      "ping pong counter",
+      "deuce",
+      "service rotation",
+      "singles",
+    ],
+    locales: {
+      ar: {
+        name: "لوحة نتائج تنس الطاولة",
+        description:
+          "سجّل نقاط مباراة فردية في تنس الطاولة. تتبّع اللوحة تلقائيًا دور الإرسال والأشواط وتبديل الجانبين. تراجع عن نقطة أو انسخ النتيجة أو اعرضها بملء الشاشة.",
+      },
+      de: {
+        name: "Tischtennis-Anzeigetafel",
+        description:
+          "Zähle die Punkte im Tischtennis-Einzel. Die Tafel zeigt Aufschlag, Satzstand und Seitenwechsel an. Nimm Punkte zurück, kopiere Ergebnisse oder nutze den Vollbildmodus.",
+      },
+      en: {
+        name: "Table Tennis Scoreboard",
+        description:
+          "Keep score in a singles ping pong match. Track the next server, games and end changes automatically. Undo points, copy results or use full screen.",
+      },
+      es: {
+        name: "Marcador de tenis de mesa",
+        description:
+          "Lleva el tanteo de un partido individual de ping-pong. El marcador indica a quién le toca sacar, cuenta los juegos y cambia de lado automáticamente. Deshaz puntos, copia el resultado o usa la pantalla completa.",
+      },
+      fr: {
+        name: "Tableau de score de tennis de table",
+        description:
+          "Comptez les points d’un match de ping-pong en simple. Suivez automatiquement le service, les manches et les changements de côté. Annulez un point, copiez le score ou passez en plein écran.",
+      },
+      he: {
+        name: "לוח תוצאות לטניס שולחן",
+        description:
+          "נהלו ניקוד במשחק פינג פונג ליחידים. הלוח עוקב אוטומטית אחר תור ההגשה, המערכות והחלפת הצדדים. אפשר לבטל נקודה, להעתיק תוצאות או לעבור למסך מלא.",
+      },
+      hi: {
+        name: "टेबल टेनिस स्कोरबोर्ड",
+        description:
+          "टेबल टेनिस के सिंगल्स मैच का स्कोर रखें। अगली सर्विस, जीते गए गेम और छोर बदलने का हिसाब अपने आप रहता है। अंक वापस लें, नतीजे कॉपी करें या फ़ुल स्क्रीन में देखें।",
+      },
+      id: {
+        name: "Papan Skor Tenis Meja",
+        description:
+          "Catat skor pertandingan tunggal tenis meja. Papan skor otomatis melacak giliran servis, gim, dan pergantian sisi. Batalkan poin, salin hasil, atau gunakan layar penuh.",
+      },
+      it: {
+        name: "Segnapunti per il tennistavolo",
+        description:
+          "Tieni il punteggio di una partita di ping pong in singolo. Il tabellone segue automaticamente i turni di servizio, i set e i cambi di campo. Annulla un punto, copia il risultato o usa lo schermo intero.",
+      },
+      ja: {
+        name: "卓球スコアボード",
+        description:
+          "卓球のシングルスの得点をオンラインで記録。次のサーバーと獲得ゲーム数を自動で表示し、チェンジエンドに合わせて左右を切り替えます。得点の取り消しやスコアのコピー、全画面表示もできます。",
+      },
+      ko: {
+        name: "온라인 탁구 점수판",
+        description:
+          "탁구 단식 경기의 점수를 기록하세요. 다음 서브를 넣을 선수와 게임별 결과, 코트 교대 시점을 자동으로 표시합니다. 득점 취소, 점수 복사, 전체 화면을 지원합니다.",
+      },
+      ms: {
+        name: "Papan Skor Ping Pong",
+        description:
+          "Catat skor perlawanan perseorangan ping pong. Papan skor menjejak giliran servis, set dan pertukaran tempat secara automatik. Batalkan mata, salin keputusan atau gunakan skrin penuh.",
+      },
+      nl: {
+        name: "Scorebord voor tafeltennis",
+        description:
+          "Houd de stand bij in het enkelspel. Het scorebord houdt automatisch de service, games en kantwissels bij. Herstel punten, kopieer de stand of speel op volledig scherm.",
+      },
+      no: {
+        name: "Resultattavle for bordtennis",
+        description:
+          "Tell poeng i single i bordtennis. Tavla holder styr på serve, sett og sidebytter automatisk. Angre poeng, kopier resultatet eller bruk fullskjerm.",
+      },
+      pl: {
+        name: "Tablica wyników do tenisa stołowego",
+        description:
+          "Licz punkty w grze pojedynczej. Tablica zlicza sety i wskazuje, kto serwuje i kiedy zmienić strony. Cofaj punkty, kopiuj wynik lub włącz pełny ekran.",
+      },
+      pt: {
+        name: "Placar de tênis de mesa",
+        description:
+          "Marque os pontos de uma partida individual de pingue-pongue. Acompanhe automaticamente os saques, os sets e as trocas de lado. Desfaça pontos, copie o placar ou use a tela cheia.",
+      },
+      ru: {
+        name: "Табло для настольного тенниса",
+        description:
+          "Ведите счёт в одиночном матче. Табло считает партии, показывает, кто подаёт и когда меняться сторонами. Можно отменить очко, скопировать счёт или развернуть табло на весь экран.",
+      },
+      sv: {
+        name: "Resultattavla för bordtennis",
+        description:
+          "Räkna poäng i en singelmatch i bordtennis. Tavlan håller automatiskt reda på serve, set och sidbyten. Ångra poäng, kopiera resultatet eller använd helskärmsläget.",
+      },
+      th: {
+        name: "กระดานคะแนนปิงปองออนไลน์",
+        description:
+          "นับคะแนนปิงปองประเภทเดี่ยว ดูว่าใครเสิร์ฟลูกถัดไป ชนะกี่เกม และถึงเวลาเปลี่ยนแดนเมื่อไรได้อัตโนมัติ ย้อนคะแนน คัดลอกผล หรือเปิดเต็มหน้าจอได้",
+      },
+      tr: {
+        name: "Masa Tenisi Skor Tablosu",
+        description:
+          "Tekler masa tenisi maçında skor tutun. Servis sırasını, setleri ve saha değişimlerini otomatik takip edin. Sayıyı geri alın, skoru kopyalayın veya tam ekranı kullanın.",
+      },
+      vi: {
+        name: "Bảng điểm bóng bàn trực tuyến",
+        description:
+          "Ghi điểm bóng bàn đơn. Bảng tự động hiển thị người giao bóng tiếp theo, số ván thắng và thời điểm đổi bên. Có thể hoàn tác điểm, sao chép kết quả hoặc xem toàn màn hình.",
+      },
+      "zh-CN": {
+        name: "乒乓球在线计分板",
+        description:
+          "为乒乓球单打比赛计分，自动显示下一球由谁发球、双方胜局数和换边提示。可撤销得分、复制比分或全屏显示。",
+      },
+      "zh-TW": {
+        name: "桌球線上計分板",
+        description:
+          "為桌球單打比賽計分，自動顯示下一球的發球方、雙方勝局數和換邊提示。可復原得分、複製比數或切換全螢幕。",
+      },
+    },
+    relatedTools: [
+      "online-scoreboard",
+      "tennis-scoreboard",
+      "tournament-bracket-scheduler",
+      "elo-rating-calculator",
+    ],
+  },
+  {
     slug: "tabs-to-spaces-converter",
     category: "text",
     secondaryCategories: ["developer"],
@@ -432034,6 +432171,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["linguistics-diagrams", "text-diagram-preview"],
+  },
+  "table-tennis-scoreboard": {
+    slug: "table-tennis-scoreboard",
+    category: "games",
+    icon: "table-tennis",
+    tags: [
+      "table tennis scoreboard",
+      "ping pong score keeper",
+      "table tennis scoring",
+      "ping pong counter",
+      "deuce",
+      "service rotation",
+      "singles",
+    ],
+    locales: {
+      ar: {
+        name: "لوحة نتائج تنس الطاولة",
+        description:
+          "سجّل نقاط مباراة فردية في تنس الطاولة. تتبّع اللوحة تلقائيًا دور الإرسال والأشواط وتبديل الجانبين. تراجع عن نقطة أو انسخ النتيجة أو اعرضها بملء الشاشة.",
+      },
+      de: {
+        name: "Tischtennis-Anzeigetafel",
+        description:
+          "Zähle die Punkte im Tischtennis-Einzel. Die Tafel zeigt Aufschlag, Satzstand und Seitenwechsel an. Nimm Punkte zurück, kopiere Ergebnisse oder nutze den Vollbildmodus.",
+      },
+      en: {
+        name: "Table Tennis Scoreboard",
+        description:
+          "Keep score in a singles ping pong match. Track the next server, games and end changes automatically. Undo points, copy results or use full screen.",
+      },
+      es: {
+        name: "Marcador de tenis de mesa",
+        description:
+          "Lleva el tanteo de un partido individual de ping-pong. El marcador indica a quién le toca sacar, cuenta los juegos y cambia de lado automáticamente. Deshaz puntos, copia el resultado o usa la pantalla completa.",
+      },
+      fr: {
+        name: "Tableau de score de tennis de table",
+        description:
+          "Comptez les points d’un match de ping-pong en simple. Suivez automatiquement le service, les manches et les changements de côté. Annulez un point, copiez le score ou passez en plein écran.",
+      },
+      he: {
+        name: "לוח תוצאות לטניס שולחן",
+        description:
+          "נהלו ניקוד במשחק פינג פונג ליחידים. הלוח עוקב אוטומטית אחר תור ההגשה, המערכות והחלפת הצדדים. אפשר לבטל נקודה, להעתיק תוצאות או לעבור למסך מלא.",
+      },
+      hi: {
+        name: "टेबल टेनिस स्कोरबोर्ड",
+        description:
+          "टेबल टेनिस के सिंगल्स मैच का स्कोर रखें। अगली सर्विस, जीते गए गेम और छोर बदलने का हिसाब अपने आप रहता है। अंक वापस लें, नतीजे कॉपी करें या फ़ुल स्क्रीन में देखें।",
+      },
+      id: {
+        name: "Papan Skor Tenis Meja",
+        description:
+          "Catat skor pertandingan tunggal tenis meja. Papan skor otomatis melacak giliran servis, gim, dan pergantian sisi. Batalkan poin, salin hasil, atau gunakan layar penuh.",
+      },
+      it: {
+        name: "Segnapunti per il tennistavolo",
+        description:
+          "Tieni il punteggio di una partita di ping pong in singolo. Il tabellone segue automaticamente i turni di servizio, i set e i cambi di campo. Annulla un punto, copia il risultato o usa lo schermo intero.",
+      },
+      ja: {
+        name: "卓球スコアボード",
+        description:
+          "卓球のシングルスの得点をオンラインで記録。次のサーバーと獲得ゲーム数を自動で表示し、チェンジエンドに合わせて左右を切り替えます。得点の取り消しやスコアのコピー、全画面表示もできます。",
+      },
+      ko: {
+        name: "온라인 탁구 점수판",
+        description:
+          "탁구 단식 경기의 점수를 기록하세요. 다음 서브를 넣을 선수와 게임별 결과, 코트 교대 시점을 자동으로 표시합니다. 득점 취소, 점수 복사, 전체 화면을 지원합니다.",
+      },
+      ms: {
+        name: "Papan Skor Ping Pong",
+        description:
+          "Catat skor perlawanan perseorangan ping pong. Papan skor menjejak giliran servis, set dan pertukaran tempat secara automatik. Batalkan mata, salin keputusan atau gunakan skrin penuh.",
+      },
+      nl: {
+        name: "Scorebord voor tafeltennis",
+        description:
+          "Houd de stand bij in het enkelspel. Het scorebord houdt automatisch de service, games en kantwissels bij. Herstel punten, kopieer de stand of speel op volledig scherm.",
+      },
+      no: {
+        name: "Resultattavle for bordtennis",
+        description:
+          "Tell poeng i single i bordtennis. Tavla holder styr på serve, sett og sidebytter automatisk. Angre poeng, kopier resultatet eller bruk fullskjerm.",
+      },
+      pl: {
+        name: "Tablica wyników do tenisa stołowego",
+        description:
+          "Licz punkty w grze pojedynczej. Tablica zlicza sety i wskazuje, kto serwuje i kiedy zmienić strony. Cofaj punkty, kopiuj wynik lub włącz pełny ekran.",
+      },
+      pt: {
+        name: "Placar de tênis de mesa",
+        description:
+          "Marque os pontos de uma partida individual de pingue-pongue. Acompanhe automaticamente os saques, os sets e as trocas de lado. Desfaça pontos, copie o placar ou use a tela cheia.",
+      },
+      ru: {
+        name: "Табло для настольного тенниса",
+        description:
+          "Ведите счёт в одиночном матче. Табло считает партии, показывает, кто подаёт и когда меняться сторонами. Можно отменить очко, скопировать счёт или развернуть табло на весь экран.",
+      },
+      sv: {
+        name: "Resultattavla för bordtennis",
+        description:
+          "Räkna poäng i en singelmatch i bordtennis. Tavlan håller automatiskt reda på serve, set och sidbyten. Ångra poäng, kopiera resultatet eller använd helskärmsläget.",
+      },
+      th: {
+        name: "กระดานคะแนนปิงปองออนไลน์",
+        description:
+          "นับคะแนนปิงปองประเภทเดี่ยว ดูว่าใครเสิร์ฟลูกถัดไป ชนะกี่เกม และถึงเวลาเปลี่ยนแดนเมื่อไรได้อัตโนมัติ ย้อนคะแนน คัดลอกผล หรือเปิดเต็มหน้าจอได้",
+      },
+      tr: {
+        name: "Masa Tenisi Skor Tablosu",
+        description:
+          "Tekler masa tenisi maçında skor tutun. Servis sırasını, setleri ve saha değişimlerini otomatik takip edin. Sayıyı geri alın, skoru kopyalayın veya tam ekranı kullanın.",
+      },
+      vi: {
+        name: "Bảng điểm bóng bàn trực tuyến",
+        description:
+          "Ghi điểm bóng bàn đơn. Bảng tự động hiển thị người giao bóng tiếp theo, số ván thắng và thời điểm đổi bên. Có thể hoàn tác điểm, sao chép kết quả hoặc xem toàn màn hình.",
+      },
+      "zh-CN": {
+        name: "乒乓球在线计分板",
+        description:
+          "为乒乓球单打比赛计分，自动显示下一球由谁发球、双方胜局数和换边提示。可撤销得分、复制比分或全屏显示。",
+      },
+      "zh-TW": {
+        name: "桌球線上計分板",
+        description:
+          "為桌球單打比賽計分，自動顯示下一球的發球方、雙方勝局數和換邊提示。可復原得分、複製比數或切換全螢幕。",
+      },
+    },
+    relatedTools: [
+      "online-scoreboard",
+      "tennis-scoreboard",
+      "tournament-bracket-scheduler",
+      "elo-rating-calculator",
+    ],
   },
   "tabs-to-spaces-converter": {
     slug: "tabs-to-spaces-converter",
