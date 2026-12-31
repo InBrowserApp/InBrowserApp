@@ -7288,6 +7288,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "stripe-payout-reconciliation",
   },
   {
+    category: "finance",
+    name: "Калькулятор расходов на подписки",
+    slug: "subscription-cost-calculator",
+  },
+  {
     category: "video",
     name: "Проверка качества субтитров",
     slug: "subtitle-checker",

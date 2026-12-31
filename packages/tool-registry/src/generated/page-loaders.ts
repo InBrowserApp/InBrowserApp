@@ -1921,6 +1921,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "storyboard-editor": () => import("@tool/storyboard-editor/page"),
   "stripe-payout-reconciliation": () =>
     import("@tool/stripe-payout-reconciliation/page"),
+  "subscription-cost-calculator": () =>
+    import("@tool/subscription-cost-calculator/page"),
   "subtitle-checker": () => import("@tool/subtitle-checker/page"),
   "subtitle-converter": () => import("@tool/subtitle-converter/page"),
   "subtitle-drift-fixer": () => import("@tool/subtitle-drift-fixer/page"),

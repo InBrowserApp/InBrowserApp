@@ -134046,6 +134046,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "subscription-cost-calculator",
+    language: "ar",
+  },
+  {
+    slug: "subscription-cost-calculator",
+    language: "de",
+  },
+  {
+    slug: "subscription-cost-calculator",
+    language: "en",
+  },
+  {
+    slug: "subscription-cost-calculator",
+    language: "es",
+  },
+  {
+    slug: "subscription-cost-calculator",
+    language: "fr",
+  },
+  {
+    slug: "subscription-cost-calculator",
+    language: "he",
+  },
+  {
+    slug: "subscription-cost-calculator",
+    language: "hi",
+  },
+  {
+    slug: "subscription-cost-calculator",
+    language: "id",
+  },
+  {
+    slug: "subscription-cost-calculator",
+    language: "it",
+  },
+  {
+    slug: "subscription-cost-calculator",
+    language: "ja",
+  },
+  {
+    slug: "subscription-cost-calculator",
+    language: "ko",
+  },
+  {
+    slug: "subscription-cost-calculator",
+    language: "ms",
+  },
+  {
+    slug: "subscription-cost-calculator",
+    language: "nl",
+  },
+  {
+    slug: "subscription-cost-calculator",
+    language: "no",
+  },
+  {
+    slug: "subscription-cost-calculator",
+    language: "pl",
+  },
+  {
+    slug: "subscription-cost-calculator",
+    language: "pt",
+  },
+  {
+    slug: "subscription-cost-calculator",
+    language: "ru",
+  },
+  {
+    slug: "subscription-cost-calculator",
+    language: "sv",
+  },
+  {
+    slug: "subscription-cost-calculator",
+    language: "th",
+  },
+  {
+    slug: "subscription-cost-calculator",
+    language: "tr",
+  },
+  {
+    slug: "subscription-cost-calculator",
+    language: "vi",
+  },
+  {
+    slug: "subscription-cost-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "subscription-cost-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "subtitle-checker",
     language: "ar",
   },
