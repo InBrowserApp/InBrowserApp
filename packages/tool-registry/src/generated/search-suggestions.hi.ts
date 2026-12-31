@@ -3144,6 +3144,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "GPX ट्रैक के लिए प्राइवेसी ज़ोन",
+    slug: "gpx-privacy-zones",
+  },
+  {
+    category: "geo",
     name: "GPX ट्रैक का समय सुधारें",
     slug: "gpx-time-shifter",
   },

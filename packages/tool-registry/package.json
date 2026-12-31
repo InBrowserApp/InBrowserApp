@@ -635,6 +635,7 @@
     "@tool/gpa-calculator": "workspace:*",
     "@tool/gpu-information": "workspace:*",
     "@tool/gpx-kml-converter": "workspace:*",
+    "@tool/gpx-privacy-zones": "workspace:*",
     "@tool/gpx-time-shifter": "workspace:*",
     "@tool/gpx-timestamp-generator": "workspace:*",
     "@tool/gpx-to-csv-converter": "workspace:*",

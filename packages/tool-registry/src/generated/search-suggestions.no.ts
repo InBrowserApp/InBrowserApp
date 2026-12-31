@@ -3144,6 +3144,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Personvernsoner for GPX-spor",
+    slug: "gpx-privacy-zones",
+  },
+  {
+    category: "geo",
     name: "Korriger tidsstempler i GPX",
     slug: "gpx-time-shifter",
   },

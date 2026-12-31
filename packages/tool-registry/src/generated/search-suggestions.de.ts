@@ -3144,6 +3144,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Privatzonen für GPX-Tracks",
+    slug: "gpx-privacy-zones",
+  },
+  {
+    category: "geo",
     name: "GPX-Zeitstempel korrigieren",
     slug: "gpx-time-shifter",
   },

@@ -837,6 +837,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "gpa-calculator": () => import("@tool/gpa-calculator/page"),
   "gpu-information": () => import("@tool/gpu-information/page"),
   "gpx-kml-converter": () => import("@tool/gpx-kml-converter/page"),
+  "gpx-privacy-zones": () => import("@tool/gpx-privacy-zones/page"),
   "gpx-time-shifter": () => import("@tool/gpx-time-shifter/page"),
   "gpx-timestamp-generator": () => import("@tool/gpx-timestamp-generator/page"),
   "gpx-to-csv-converter": () => import("@tool/gpx-to-csv-converter/page"),

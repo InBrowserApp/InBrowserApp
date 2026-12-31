@@ -1,0 +1,4 @@
+{
+  "name": "Zonas de privacidad para trayectos GPX",
+  "description": "Oculta cada paso cerca del inicio, el final u otro lugar privado de un trayecto GPX. Revisa los cortes sin conexión y descarga una copia solo con coordenadas GPS."
+}

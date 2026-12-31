@@ -3144,6 +3144,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "Zon Privasi Trek GPX",
+    slug: "gpx-privacy-zones",
+  },
+  {
+    category: "geo",
     name: "Pengalih Masa Trek GPX",
     slug: "gpx-time-shifter",
   },

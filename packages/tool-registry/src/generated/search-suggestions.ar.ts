@@ -3144,6 +3144,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "geo",
+    name: "مناطق الخصوصية لمسارات GPX",
+    slug: "gpx-privacy-zones",
+  },
+  {
+    category: "geo",
     name: "تصحيح توقيت مسارات GPX",
     slug: "gpx-time-shifter",
   },

@@ -57778,6 +57778,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "gpx-privacy-zones",
+    language: "ar",
+  },
+  {
+    slug: "gpx-privacy-zones",
+    language: "de",
+  },
+  {
+    slug: "gpx-privacy-zones",
+    language: "en",
+  },
+  {
+    slug: "gpx-privacy-zones",
+    language: "es",
+  },
+  {
+    slug: "gpx-privacy-zones",
+    language: "fr",
+  },
+  {
+    slug: "gpx-privacy-zones",
+    language: "he",
+  },
+  {
+    slug: "gpx-privacy-zones",
+    language: "hi",
+  },
+  {
+    slug: "gpx-privacy-zones",
+    language: "id",
+  },
+  {
+    slug: "gpx-privacy-zones",
+    language: "it",
+  },
+  {
+    slug: "gpx-privacy-zones",
+    language: "ja",
+  },
+  {
+    slug: "gpx-privacy-zones",
+    language: "ko",
+  },
+  {
+    slug: "gpx-privacy-zones",
+    language: "ms",
+  },
+  {
+    slug: "gpx-privacy-zones",
+    language: "nl",
+  },
+  {
+    slug: "gpx-privacy-zones",
+    language: "no",
+  },
+  {
+    slug: "gpx-privacy-zones",
+    language: "pl",
+  },
+  {
+    slug: "gpx-privacy-zones",
+    language: "pt",
+  },
+  {
+    slug: "gpx-privacy-zones",
+    language: "ru",
+  },
+  {
+    slug: "gpx-privacy-zones",
+    language: "sv",
+  },
+  {
+    slug: "gpx-privacy-zones",
+    language: "th",
+  },
+  {
+    slug: "gpx-privacy-zones",
+    language: "tr",
+  },
+  {
+    slug: "gpx-privacy-zones",
+    language: "vi",
+  },
+  {
+    slug: "gpx-privacy-zones",
+    language: "zh-CN",
+  },
+  {
+    slug: "gpx-privacy-zones",
+    language: "zh-TW",
+  },
+  {
     slug: "gpx-time-shifter",
     language: "ar",
   },
