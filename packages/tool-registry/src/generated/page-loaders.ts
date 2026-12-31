@@ -1717,6 +1717,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "roas-calculator": () => import("@tool/roas-calculator/page"),
   "robots-txt-generator": () => import("@tool/robots-txt-generator/page"),
   "robots-txt-tester": () => import("@tool/robots-txt-tester/page"),
+  "rockport-walk-test-calculator": () =>
+    import("@tool/rockport-walk-test-calculator/page"),
   "roe-roa-calculator": () => import("@tool/roe-roa-calculator/page"),
   "roi-calculator": () => import("@tool/roi-calculator/page"),
   "roic-calculator": () => import("@tool/roic-calculator/page"),
