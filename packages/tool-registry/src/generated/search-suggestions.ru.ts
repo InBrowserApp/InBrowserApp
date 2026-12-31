@@ -5998,6 +5998,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-pace-band",
   },
   {
+    category: "math",
+    name: "Таблица разрядов чисел для печати",
+    slug: "printable-place-value-chart",
+  },
+  {
     category: "pdf",
     name: "Транспортир для печати",
     slug: "printable-protractor",

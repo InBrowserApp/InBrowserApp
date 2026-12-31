@@ -5998,6 +5998,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-pace-band",
   },
   {
+    category: "math",
+    name: "प्रिंट करने योग्य स्थानीय मान चार्ट",
+    slug: "printable-place-value-chart",
+  },
+  {
     category: "pdf",
     name: "प्रिंट करने योग्य चाँदा (कोणमापक)",
     slug: "printable-protractor",

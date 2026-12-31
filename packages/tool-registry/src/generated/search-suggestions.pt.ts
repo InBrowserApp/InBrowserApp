@@ -5998,6 +5998,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-pace-band",
   },
   {
+    category: "math",
+    name: "Quadro de valor posicional para imprimir",
+    slug: "printable-place-value-chart",
+  },
+  {
     category: "pdf",
     name: "Transferidor para imprimir",
     slug: "printable-protractor",

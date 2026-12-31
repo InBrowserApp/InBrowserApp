@@ -5998,6 +5998,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-pace-band",
   },
   {
+    category: "math",
+    name: "인쇄용 자릿값 표",
+    slug: "printable-place-value-chart",
+  },
+  {
     category: "pdf",
     name: "인쇄용 각도기 도안",
     slug: "printable-protractor",

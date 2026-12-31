@@ -5998,6 +5998,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-pace-band",
   },
   {
+    category: "math",
+    name: "Stellenwerttafel zum Ausdrucken",
+    slug: "printable-place-value-chart",
+  },
+  {
     category: "pdf",
     name: "Winkelmesser zum Ausdrucken",
     slug: "printable-protractor",

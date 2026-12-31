@@ -5998,6 +5998,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-pace-band",
   },
   {
+    category: "math",
+    name: "Positietabel om af te drukken",
+    slug: "printable-place-value-chart",
+  },
+  {
     category: "pdf",
     name: "Gradenboog om te printen",
     slug: "printable-protractor",

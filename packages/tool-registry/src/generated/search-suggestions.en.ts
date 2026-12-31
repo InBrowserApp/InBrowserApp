@@ -5998,6 +5998,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-pace-band",
   },
   {
+    category: "math",
+    name: "Printable Place Value Chart",
+    slug: "printable-place-value-chart",
+  },
+  {
     category: "pdf",
     name: "Printable Protractor",
     slug: "printable-protractor",

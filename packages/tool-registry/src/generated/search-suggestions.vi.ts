@@ -5998,6 +5998,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-pace-band",
   },
   {
+    category: "math",
+    name: "Bảng giá trị theo hàng để in",
+    slug: "printable-place-value-chart",
+  },
+  {
     category: "pdf",
     name: "Mẫu thước đo góc để in",
     slug: "printable-protractor",

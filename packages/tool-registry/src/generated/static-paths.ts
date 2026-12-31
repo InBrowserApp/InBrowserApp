@@ -110310,6 +110310,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "printable-place-value-chart",
+    language: "ar",
+  },
+  {
+    slug: "printable-place-value-chart",
+    language: "de",
+  },
+  {
+    slug: "printable-place-value-chart",
+    language: "en",
+  },
+  {
+    slug: "printable-place-value-chart",
+    language: "es",
+  },
+  {
+    slug: "printable-place-value-chart",
+    language: "fr",
+  },
+  {
+    slug: "printable-place-value-chart",
+    language: "he",
+  },
+  {
+    slug: "printable-place-value-chart",
+    language: "hi",
+  },
+  {
+    slug: "printable-place-value-chart",
+    language: "id",
+  },
+  {
+    slug: "printable-place-value-chart",
+    language: "it",
+  },
+  {
+    slug: "printable-place-value-chart",
+    language: "ja",
+  },
+  {
+    slug: "printable-place-value-chart",
+    language: "ko",
+  },
+  {
+    slug: "printable-place-value-chart",
+    language: "ms",
+  },
+  {
+    slug: "printable-place-value-chart",
+    language: "nl",
+  },
+  {
+    slug: "printable-place-value-chart",
+    language: "no",
+  },
+  {
+    slug: "printable-place-value-chart",
+    language: "pl",
+  },
+  {
+    slug: "printable-place-value-chart",
+    language: "pt",
+  },
+  {
+    slug: "printable-place-value-chart",
+    language: "ru",
+  },
+  {
+    slug: "printable-place-value-chart",
+    language: "sv",
+  },
+  {
+    slug: "printable-place-value-chart",
+    language: "th",
+  },
+  {
+    slug: "printable-place-value-chart",
+    language: "tr",
+  },
+  {
+    slug: "printable-place-value-chart",
+    language: "vi",
+  },
+  {
+    slug: "printable-place-value-chart",
+    language: "zh-CN",
+  },
+  {
+    slug: "printable-place-value-chart",
+    language: "zh-TW",
+  },
+  {
     slug: "printable-protractor",
     language: "ar",
   },

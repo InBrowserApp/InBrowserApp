@@ -1206,6 +1206,7 @@
     "@tool/printable-monthly-calendar": "workspace:*",
     "@tool/printable-name-tag-maker": "workspace:*",
     "@tool/printable-pace-band": "workspace:*",
+    "@tool/printable-place-value-chart": "workspace:*",
     "@tool/printable-protractor": "workspace:*",
     "@tool/printable-reading-log": "workspace:*",
     "@tool/printable-sleep-diary": "workspace:*",

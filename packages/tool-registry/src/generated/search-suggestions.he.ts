@@ -5998,6 +5998,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-pace-band",
   },
   {
+    category: "math",
+    name: "טבלת ערך המקום להדפסה",
+    slug: "printable-place-value-chart",
+  },
+  {
     category: "pdf",
     name: "מד זווית להדפסה",
     slug: "printable-protractor",
