@@ -1,0 +1,22 @@
+{
+  "title": "Salasilah keluarga",
+  "generations": "Bilangan generasi",
+  "three": "3 generasi · 7 orang",
+  "four": "4 generasi · 15 orang",
+  "paper": "Saiz kertas",
+  "letter": "US Letter",
+  "print": "Cetak / Simpan PDF",
+  "example": "Muatkan contoh",
+  "clear": "Kosongkan semua",
+  "undo": "Buat asal pengosongan",
+  "hint": "Pilih kotak untuk mengeditnya atau cetak carta kosong. Nama hanya disimpan pada halaman ini dan akan hilang apabila halaman dimuat semula.",
+  "person": "Ahli keluarga",
+  "root": "Individu pertama",
+  "parent": "Ibu atau bapa individu {n}",
+  "name": "Nama",
+  "detail": "Tarikh atau nota",
+  "limits": "Gunakan maksimum 24 aksara untuk nama dan 12 aksara untuk tarikh atau nota.",
+  "sampleA": "Nur Hana",
+  "sampleB": "Amir Hakim",
+  "sampleC": "Aina Sofea"
+}

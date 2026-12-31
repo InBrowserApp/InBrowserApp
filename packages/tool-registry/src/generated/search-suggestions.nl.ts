@@ -6004,6 +6004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Stamboom maken en afdrukken",
+    slug: "printable-family-tree",
+  },
+  {
+    category: "document",
     name: "Afdrukbare flashcards maken",
     slug: "printable-flashcard-maker",
   },

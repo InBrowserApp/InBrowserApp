@@ -6004,6 +6004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "תבנית עץ משפחה להדפסה",
+    slug: "printable-family-tree",
+  },
+  {
+    category: "document",
     name: "יצירת כרטיסיות לימוד להדפסה",
     slug: "printable-flashcard-maker",
   },

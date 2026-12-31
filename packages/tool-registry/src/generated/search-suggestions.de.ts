@@ -6004,6 +6004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Stammbaum-Vorlage zum Ausdrucken",
+    slug: "printable-family-tree",
+  },
+  {
+    category: "document",
     name: "Karteikarten zum Ausdrucken erstellen",
     slug: "printable-flashcard-maker",
   },

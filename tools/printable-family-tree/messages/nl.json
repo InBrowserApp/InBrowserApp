@@ -1,0 +1,22 @@
+{
+  "title": "Stamboom",
+  "generations": "Generaties",
+  "three": "3 generaties · 7 personen",
+  "four": "4 generaties · 15 personen",
+  "paper": "Papierformaat",
+  "letter": "US Letter",
+  "print": "Afdrukken / pdf opslaan",
+  "example": "Voorbeeld laden",
+  "clear": "Alles wissen",
+  "undo": "Wissen ongedaan maken",
+  "hint": "Kies een vak om het te bewerken of druk de lege stamboom af. Namen blijven op deze pagina en verdwijnen zodra je de pagina opnieuw laadt.",
+  "person": "Persoon",
+  "root": "Startpersoon",
+  "parent": "Ouder van persoon {n}",
+  "name": "Naam",
+  "detail": "Datums of notitie",
+  "limits": "Gebruik maximaal 24 tekens voor de naam en 12 voor datums of een notitie.",
+  "sampleA": "Noor Visser",
+  "sampleB": "Bram Visser",
+  "sampleC": "Eva de Wit"
+}

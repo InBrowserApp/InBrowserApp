@@ -6004,6 +6004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "نموذج شجرة عائلة جاهز للطباعة",
+    slug: "printable-family-tree",
+  },
+  {
+    category: "document",
     name: "إنشاء بطاقات تعليمية قابلة للطباعة",
     slug: "printable-flashcard-maker",
   },

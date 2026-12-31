@@ -1,0 +1,22 @@
+{
+  "title": "Albero genealogico",
+  "generations": "Generazioni",
+  "three": "3 generazioni · 7 persone",
+  "four": "4 generazioni · 15 persone",
+  "paper": "Formato carta",
+  "letter": "Lettera USA",
+  "print": "Stampa / Salva in PDF",
+  "example": "Carica esempio",
+  "clear": "Cancella tutto",
+  "undo": "Annulla cancellazione",
+  "hint": "Seleziona una casella per modificarla o stampa l’albero vuoto. I nomi restano solo su questa pagina e si perdono se la ricarichi.",
+  "person": "Persona",
+  "root": "Persona di partenza",
+  "parent": "Genitore della persona {n}",
+  "name": "Nome",
+  "detail": "Date o nota",
+  "limits": "Usa al massimo 24 caratteri per il nome e 12 per le date o una nota.",
+  "sampleA": "Lia Riva",
+  "sampleB": "Marco Riva",
+  "sampleC": "Elena Neri"
+}

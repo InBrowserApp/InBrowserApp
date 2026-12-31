@@ -6004,6 +6004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Modèle d’arbre généalogique à imprimer",
+    slug: "printable-family-tree",
+  },
+  {
+    category: "document",
     name: "Créateur de cartes mémo à imprimer",
     slug: "printable-flashcard-maker",
   },

@@ -1,0 +1,22 @@
+{
+  "title": "Arbre généalogique",
+  "generations": "Générations",
+  "three": "3 générations · 7 personnes",
+  "four": "4 générations · 15 personnes",
+  "paper": "Format du papier",
+  "letter": "Lettre US",
+  "print": "Imprimer / Enregistrer en PDF",
+  "example": "Charger l’exemple",
+  "clear": "Tout effacer",
+  "undo": "Annuler l’effacement",
+  "hint": "Sélectionnez une case pour la modifier ou imprimez l’arbre vierge. Les noms restent sur cette page et disparaissent si vous la rechargez.",
+  "person": "Personne",
+  "root": "Personne de départ",
+  "parent": "Parent de la personne {n}",
+  "name": "Nom",
+  "detail": "Dates ou note",
+  "limits": "Utilisez au maximum 24 caractères pour le nom et 12 pour les dates ou une note.",
+  "sampleA": "Léa Morel",
+  "sampleB": "Camille Morel",
+  "sampleC": "Lou Martin"
+}

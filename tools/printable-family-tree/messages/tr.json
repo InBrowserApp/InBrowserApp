@@ -1,0 +1,22 @@
+{
+  "title": "Soy ağacı",
+  "generations": "Kuşak sayısı",
+  "three": "3 kuşak · 7 kişi",
+  "four": "4 kuşak · 15 kişi",
+  "paper": "Kâğıt boyutu",
+  "letter": "ABD Mektup",
+  "print": "Yazdır / PDF olarak kaydet",
+  "example": "Örneği yükle",
+  "clear": "Tümünü temizle",
+  "undo": "Temizlemeyi geri al",
+  "hint": "Düzenlemek için bir kutu seçin veya boş şablonu yazdırın. Adlar yalnızca bu sayfada kalır ve sayfayı yenilediğinizde silinir.",
+  "person": "Kişi",
+  "root": "Başlangıç kişisi",
+  "parent": "{n} numaralı kişinin ebeveyni",
+  "name": "Ad",
+  "detail": "Tarihler veya not",
+  "limits": "Ad için en fazla 24, tarihler veya not için en fazla 12 karakter kullanın.",
+  "sampleA": "Deniz Kaya",
+  "sampleB": "Ece Kaya",
+  "sampleC": "Can Aydın"
+}

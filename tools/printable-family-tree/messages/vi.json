@@ -1,0 +1,22 @@
+{
+  "title": "Cây gia phả",
+  "generations": "Số thế hệ",
+  "three": "3 thế hệ · 7 người",
+  "four": "4 thế hệ · 15 người",
+  "paper": "Khổ giấy",
+  "letter": "US Letter",
+  "print": "In hoặc lưu PDF",
+  "example": "Tải ví dụ",
+  "clear": "Xóa tất cả",
+  "undo": "Hoàn tác xóa",
+  "hint": "Chọn một ô để chỉnh sửa hoặc in sơ đồ trống. Tên chỉ được giữ trên trang này và sẽ mất khi bạn tải lại trang.",
+  "person": "Thành viên",
+  "root": "Người bắt đầu",
+  "parent": "Cha hoặc mẹ của người số {n}",
+  "name": "Họ tên",
+  "detail": "Ngày tháng hoặc ghi chú",
+  "limits": "Nhập tối đa 24 ký tự cho họ tên và 12 ký tự cho ngày tháng hoặc ghi chú.",
+  "sampleA": "Lê Minh An",
+  "sampleB": "Lê Duy Khánh",
+  "sampleC": "Trần Ngọc Diệp"
+}

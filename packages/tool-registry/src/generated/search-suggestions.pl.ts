@@ -6004,6 +6004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Drzewo genealogiczne – szablon do druku",
+    slug: "printable-family-tree",
+  },
+  {
+    category: "document",
     name: "Generator fiszek do druku",
     slug: "printable-flashcard-maker",
   },

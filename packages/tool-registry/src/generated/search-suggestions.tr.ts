@@ -6004,6 +6004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Yazdırılabilir Soy Ağacı Şablonu",
+    slug: "printable-family-tree",
+  },
+  {
+    category: "document",
     name: "Yazdırılabilir Çalışma Kartı Oluşturucu",
     slug: "printable-flashcard-maker",
   },

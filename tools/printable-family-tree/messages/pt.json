@@ -1,0 +1,22 @@
+{
+  "title": "Árvore genealógica",
+  "generations": "Gerações",
+  "three": "3 gerações · 7 pessoas",
+  "four": "4 gerações · 15 pessoas",
+  "paper": "Tamanho do papel",
+  "letter": "Carta (EUA)",
+  "print": "Imprimir / Salvar em PDF",
+  "example": "Carregar exemplo",
+  "clear": "Limpar tudo",
+  "undo": "Desfazer limpeza",
+  "hint": "Selecione um campo para editá-lo ou imprima a árvore em branco. Os nomes ficam apenas nesta página e se perdem se você recarregá-la.",
+  "person": "Pessoa",
+  "root": "Pessoa inicial",
+  "parent": "Um dos pais da pessoa {n}",
+  "name": "Nome",
+  "detail": "Datas ou nota",
+  "limits": "Use até 24 caracteres para o nome e 12 para as datas ou uma nota.",
+  "sampleA": "Lia Prado",
+  "sampleB": "Rui Prado",
+  "sampleC": "Ana Luz"
+}

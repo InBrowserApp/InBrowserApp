@@ -6004,6 +6004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "印刷用の家系図テンプレート",
+    slug: "printable-family-tree",
+  },
+  {
+    category: "document",
     name: "印刷用フラッシュカード作成ツール",
     slug: "printable-flashcard-maker",
   },
