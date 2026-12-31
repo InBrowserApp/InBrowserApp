@@ -7288,6 +7288,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "storyboard-editor",
   },
   {
+    category: "spreadsheet",
+    name: "Thống kê hoạt động Strava",
+    slug: "strava-activity-stats",
+  },
+  {
     category: "finance",
     name: "Đối soát khoản chi trả Stripe",
     slug: "stripe-payout-reconciliation",

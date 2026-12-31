@@ -1920,6 +1920,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/stopping-distance-calculator/page"),
   stopwatch: () => import("@tool/stopwatch/page"),
   "storyboard-editor": () => import("@tool/storyboard-editor/page"),
+  "strava-activity-stats": () => import("@tool/strava-activity-stats/page"),
   "stripe-payout-reconciliation": () =>
     import("@tool/stripe-payout-reconciliation/page"),
   "subscription-cost-calculator": () =>

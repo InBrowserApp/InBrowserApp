@@ -134046,6 +134046,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "strava-activity-stats",
+    language: "ar",
+  },
+  {
+    slug: "strava-activity-stats",
+    language: "de",
+  },
+  {
+    slug: "strava-activity-stats",
+    language: "en",
+  },
+  {
+    slug: "strava-activity-stats",
+    language: "es",
+  },
+  {
+    slug: "strava-activity-stats",
+    language: "fr",
+  },
+  {
+    slug: "strava-activity-stats",
+    language: "he",
+  },
+  {
+    slug: "strava-activity-stats",
+    language: "hi",
+  },
+  {
+    slug: "strava-activity-stats",
+    language: "id",
+  },
+  {
+    slug: "strava-activity-stats",
+    language: "it",
+  },
+  {
+    slug: "strava-activity-stats",
+    language: "ja",
+  },
+  {
+    slug: "strava-activity-stats",
+    language: "ko",
+  },
+  {
+    slug: "strava-activity-stats",
+    language: "ms",
+  },
+  {
+    slug: "strava-activity-stats",
+    language: "nl",
+  },
+  {
+    slug: "strava-activity-stats",
+    language: "no",
+  },
+  {
+    slug: "strava-activity-stats",
+    language: "pl",
+  },
+  {
+    slug: "strava-activity-stats",
+    language: "pt",
+  },
+  {
+    slug: "strava-activity-stats",
+    language: "ru",
+  },
+  {
+    slug: "strava-activity-stats",
+    language: "sv",
+  },
+  {
+    slug: "strava-activity-stats",
+    language: "th",
+  },
+  {
+    slug: "strava-activity-stats",
+    language: "tr",
+  },
+  {
+    slug: "strava-activity-stats",
+    language: "vi",
+  },
+  {
+    slug: "strava-activity-stats",
+    language: "zh-CN",
+  },
+  {
+    slug: "strava-activity-stats",
+    language: "zh-TW",
+  },
+  {
     slug: "stripe-payout-reconciliation",
     language: "ar",
   },

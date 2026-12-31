@@ -190311,6 +190311,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "strava-activity-stats",
+    category: "spreadsheet",
+    icon: "activity",
+    tags: [
+      "Strava stats",
+      "Strava activities.csv",
+      "Strava year in sport",
+      "Strava wrapped",
+      "Strava export analysis",
+      "yearly mileage",
+      "running distance",
+      "cycling statistics",
+      "elevation gain",
+    ],
+    locales: {
+      ar: {
+        name: "إحصاءات أنشطة Strava",
+        description:
+          "حلّل ملف activities.csv من Strava حسب السنة والرياضة. قارن المسافة ووقت الحركة وإجمالي الصعود، واختر الكيلومترات أو الأميال من دون ربط حسابك.",
+      },
+      de: {
+        name: "Strava-Aktivitätsstatistik",
+        description:
+          "Analysiere activities.csv aus Strava nach Jahr und Sportart, ohne dein Konto zu verknüpfen. Vergleiche Distanz, Bewegungszeit und Höhenmeter. Wähle Kilometer oder Meilen.",
+      },
+      en: {
+        name: "Strava Activity Stats",
+        description:
+          "Analyze your Strava activities.csv by year and sport. Compare distance, moving time and elevation gain in kilometers or miles without connecting your account.",
+      },
+      es: {
+        name: "Estadísticas de actividades de Strava",
+        description:
+          "Analiza el archivo activities.csv de Strava por año y deporte. Compara distancia, tiempo en movimiento y desnivel positivo en unidades métricas o imperiales sin conectar tu cuenta.",
+      },
+      fr: {
+        name: "Statistiques des activités Strava",
+        description:
+          "Analysez votre fichier activities.csv de Strava par année et par sport. Comparez distance, durée de déplacement et dénivelé positif en unités métriques ou impériales sans connecter votre compte.",
+      },
+      he: {
+        name: "סטטיסטיקת פעילויות Strava",
+        description:
+          "נתחו את קובץ activities.csv של Strava לפי שנה וענף ספורט. השוו מרחק, זמן בתנועה וטיפוס מצטבר ובחרו בין קילומטרים למיילים בלי לחבר את החשבון.",
+      },
+      hi: {
+        name: "Strava गतिविधियों के आँकड़े",
+        description:
+          "Strava की activities.csv फ़ाइल का विश्लेषण साल और खेल के अनुसार करें। खाता जोड़े बिना दूरी, सक्रिय समय और कुल चढ़ाई की तुलना करें। किलोमीटर या मील चुनें।",
+      },
+      id: {
+        name: "Statistik Aktivitas Strava",
+        description:
+          "Analisis berkas activities.csv dari Strava per tahun dan jenis olahraga. Bandingkan jarak, waktu bergerak, dan total elevasi naik tanpa menghubungkan akun. Pilih kilometer atau mil.",
+      },
+      it: {
+        name: "Statistiche delle attività Strava",
+        description:
+          "Analizza il file activities.csv di Strava per anno e sport. Confronta distanza, tempo in movimento e dislivello positivo in unità metriche o imperiali senza collegare il tuo account.",
+      },
+      ja: {
+        name: "Stravaアクティビティ集計ツール",
+        description:
+          "Stravaのactivities.csvを年別・種目別に分析し、距離、移動時間、獲得標高を比較できます。キロとマイルを切り替えられ、アカウント連携は不要です。",
+      },
+      ko: {
+        name: "Strava 활동 통계",
+        description:
+          "Strava의 activities.csv 파일을 연도별, 운동 종목별로 분석하세요. 계정을 연결하지 않고도 킬로미터와 마일 단위를 바꿔 가며 거리, 이동 시간, 누적 상승 고도를 비교할 수 있습니다.",
+      },
+      ms: {
+        name: "Statistik Aktiviti Strava",
+        description:
+          "Analisis fail activities.csv Strava mengikut tahun dan jenis sukan. Bandingkan jarak, masa bergerak dan jumlah pendakian tanpa memautkan akaun. Pilih kilometer atau batu.",
+      },
+      nl: {
+        name: "Strava-activiteitsstatistieken",
+        description:
+          "Analyseer je Strava-bestand activities.csv per jaar en sport zonder je account te koppelen. Vergelijk afstand, beweegtijd en hoogtemeters en kies kilometers of mijlen.",
+      },
+      no: {
+        name: "Aktivitetsstatistikk for Strava",
+        description:
+          "Analyser activities.csv fra Strava etter år og idrett uten å koble til kontoen din. Sammenlign distanse, bevegelsestid og stigning. Velg kilometer eller engelske mil.",
+      },
+      pl: {
+        name: "Statystyki aktywności w Stravie",
+        description:
+          "Analizuj plik activities.csv ze Stravy według roku i dyscypliny bez łączenia konta. Porównaj dystans, czas ruchu i sumę przewyższeń. Wybierz kilometry lub mile.",
+      },
+      pt: {
+        name: "Estatísticas de atividades do Strava",
+        description:
+          "Analise o arquivo activities.csv do Strava por ano e esporte. Compare distância, tempo em movimento e ganho de elevação em unidades métricas ou imperiais sem conectar sua conta.",
+      },
+      ru: {
+        name: "Статистика тренировок Strava",
+        description:
+          "Анализируйте файл activities.csv из Strava по годам и видам спорта без подключения аккаунта. Сравните дистанцию, время в движении и набор высоты. Выберите километры или мили.",
+      },
+      sv: {
+        name: "Aktivitetsstatistik för Strava",
+        description:
+          "Analysera activities.csv från Strava per år och idrott utan att ansluta ditt konto. Jämför distans, tid i rörelse och stigning. Välj kilometer eller engelska mil.",
+      },
+      th: {
+        name: "สถิติกิจกรรม Strava",
+        description:
+          "วิเคราะห์ไฟล์ activities.csv ของ Strava แยกตามปีและประเภทกีฬา เปรียบเทียบระยะทาง เวลาเคลื่อนที่ และความสูงสะสม เลือกใช้กิโลเมตรหรือไมล์ได้โดยไม่ต้องเชื่อมต่อบัญชี",
+      },
+      tr: {
+        name: "Strava Aktivite İstatistikleri",
+        description:
+          "Strava activities.csv dosyanızı yıla ve spora göre analiz edin. Hesabınızı bağlamadan mesafeyi, hareket süresini ve irtifa kazanımını karşılaştırın. Kilometre veya mil seçin.",
+      },
+      vi: {
+        name: "Thống kê hoạt động Strava",
+        description:
+          "Phân tích tệp activities.csv của Strava theo năm và môn thể thao. So sánh quãng đường, thời gian di chuyển và độ cao tăng, chọn đơn vị km hoặc dặm mà không cần kết nối tài khoản.",
+      },
+      "zh-CN": {
+        name: "Strava 活动统计",
+        description:
+          "按年份和运动类型分析 Strava 的 activities.csv 文件，比较距离、移动时间和累计爬升。可切换公里和英里，无需关联账户。",
+      },
+      "zh-TW": {
+        name: "Strava 活動統計",
+        description:
+          "依年份與運動類型分析 Strava 的 activities.csv，比較距離、移動時間和累計爬升。可切換公里與英里，無須連結帳戶。",
+      },
+    },
+  },
+  {
     slug: "stripe-payout-reconciliation",
     category: "finance",
     icon: "landmark",

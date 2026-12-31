@@ -1,0 +1,4 @@
+{
+  "name": "Statistik Aktivitas Strava",
+  "description": "Analisis berkas activities.csv dari Strava per tahun dan jenis olahraga. Bandingkan jarak, waktu bergerak, dan total elevasi naik tanpa menghubungkan akun. Pilih kilometer atau mil."
+}

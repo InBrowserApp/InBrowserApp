@@ -1464,6 +1464,7 @@
     "@tool/stopping-distance-calculator": "workspace:*",
     "@tool/stopwatch": "workspace:*",
     "@tool/storyboard-editor": "workspace:*",
+    "@tool/strava-activity-stats": "workspace:*",
     "@tool/stripe-payout-reconciliation": "workspace:*",
     "@tool/subscription-cost-calculator": "workspace:*",
     "@tool/subtitle-checker": "workspace:*",

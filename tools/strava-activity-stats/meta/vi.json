@@ -1,0 +1,4 @@
+{
+  "name": "Thống kê hoạt động Strava",
+  "description": "Phân tích tệp activities.csv của Strava theo năm và môn thể thao. So sánh quãng đường, thời gian di chuyển và độ cao tăng, chọn đơn vị km hoặc dặm mà không cần kết nối tài khoản."
+}

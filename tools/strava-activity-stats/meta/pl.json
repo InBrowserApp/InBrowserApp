@@ -1,0 +1,4 @@
+{
+  "name": "Statystyki aktywności w Stravie",
+  "description": "Analizuj plik activities.csv ze Stravy według roku i dyscypliny bez łączenia konta. Porównaj dystans, czas ruchu i sumę przewyższeń. Wybierz kilometry lub mile."
+}

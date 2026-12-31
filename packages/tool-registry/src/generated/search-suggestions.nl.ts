@@ -7288,6 +7288,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "storyboard-editor",
   },
   {
+    category: "spreadsheet",
+    name: "Strava-activiteitsstatistieken",
+    slug: "strava-activity-stats",
+  },
+  {
     category: "finance",
     name: "Stripe-uitbetalingen afstemmen",
     slug: "stripe-payout-reconciliation",

@@ -1,0 +1,4 @@
+{
+  "name": "Strava-Aktivitätsstatistik",
+  "description": "Analysiere activities.csv aus Strava nach Jahr und Sportart, ohne dein Konto zu verknüpfen. Vergleiche Distanz, Bewegungszeit und Höhenmeter. Wähle Kilometer oder Meilen."
+}

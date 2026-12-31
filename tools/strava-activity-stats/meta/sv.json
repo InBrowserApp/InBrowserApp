@@ -1,0 +1,4 @@
+{
+  "name": "Aktivitetsstatistik för Strava",
+  "description": "Analysera activities.csv från Strava per år och idrott utan att ansluta ditt konto. Jämför distans, tid i rörelse och stigning. Välj kilometer eller engelska mil."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Strava 活动统计",
+  "description": "按年份和运动类型分析 Strava 的 activities.csv 文件，比较距离、移动时间和累计爬升。可切换公里和英里，无需关联账户。"
+}
