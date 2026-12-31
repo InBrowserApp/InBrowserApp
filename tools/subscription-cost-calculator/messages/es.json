@@ -17,7 +17,7 @@
   "example": "Cargar ejemplo",
   "clear": "Borrar todo",
   "hint": "Usa una sola moneda. Selecciona suscripciones para ver cuánto podrías ahorrar. No se cancelará ninguna.",
-  "error": "Introduce un importe entre 0 y 1 000 000 000 con un máximo de dos decimales y sin separadores de millares.",
+  "error": "Introduce un importe entre 0 y 1000000000 con un máximo de dos decimales y sin separadores de millares.",
   "empty": "Introduce el coste de una suscripción para comparar gastos.",
   "summary": "Comparación de gastos",
   "month": "Media mensual",

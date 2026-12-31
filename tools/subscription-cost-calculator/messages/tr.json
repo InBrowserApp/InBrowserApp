@@ -17,7 +17,7 @@
   "example": "Örneği yükle",
   "clear": "Tümünü temizle",
   "hint": "Tek bir para birimi kullanın. Ne kadar tasarruf edebileceğinizi görmek için abonelikleri seçin. Hiçbir abonelik iptal edilmez.",
-  "error": "0 ile 1.000.000.000 arasında, en fazla iki ondalık basamaklı bir tutar girin. Binlik ayırıcı kullanmayın.",
+  "error": "0 ile 1000000000 arasında, en fazla iki ondalık basamaklı bir tutar girin. Binlik ayırıcı kullanmayın.",
   "empty": "Giderleri karşılaştırmak için bir abonelik ücreti girin.",
   "summary": "Gider karşılaştırması",
   "month": "Aylık ortalama",

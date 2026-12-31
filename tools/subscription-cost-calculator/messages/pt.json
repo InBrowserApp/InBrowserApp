@@ -17,7 +17,7 @@
   "example": "Carregar exemplo",
   "clear": "Limpar tudo",
   "hint": "Use uma única moeda. Selecione os planos para ver quanto poderia economizar. Nenhuma assinatura será cancelada.",
-  "error": "Informe um valor entre 0 e 1.000.000.000 com até duas casas decimais e sem separadores de milhar.",
+  "error": "Informe um valor entre 0 e 1000000000 com até duas casas decimais e sem separadores de milhar.",
   "empty": "Informe o valor de uma assinatura para comparar os gastos.",
   "summary": "Comparação de gastos",
   "month": "Média mensal",

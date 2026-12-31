@@ -60,7 +60,10 @@ test("compares cancellation scenarios, removes rows, clears and restores the exa
     fireEvent.click(screen.getByRole("button", { name }))
   const edit = (el: HTMLElement, value: string) =>
     fireEvent.change(el, { target: { value } })
-  const summary = () => screen.getAllByRole("cell").map((el) => el.textContent)
+  const summary = () =>
+    screen
+      .getAllByRole("cell")
+      .map((el) => el.querySelector("bdi")?.textContent ?? "")
   expect(summary()).toEqual([
     "",
     "38.67",
@@ -77,6 +80,8 @@ test("compares cancellation scenarios, removes rows, clears and restores the exa
   click(m.clear)
   screen.getByText(m.empty)
   const group = within(screen.getByRole("group"))
+  edit(group.getByLabelText(m.name), " ")
+  screen.getByText(m.empty)
   edit(group.getByLabelText(m.name), "Music")
   screen.getByRole("alert")
   expect(screen.getByRole("button", { name: m.copy })).toHaveProperty(

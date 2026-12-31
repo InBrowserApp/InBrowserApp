@@ -17,7 +17,7 @@
   "example": "Carica esempio",
   "clear": "Cancella tutto",
   "hint": "Usa una sola valuta. Seleziona gli abbonamenti per stimare il risparmio. Nessun abbonamento verrà disdetto.",
-  "error": "Inserisci un importo tra 0 e 1.000.000.000 con al massimo due decimali e senza separatori delle migliaia.",
+  "error": "Inserisci un importo tra 0 e 1000000000 con al massimo due decimali e senza separatori delle migliaia.",
   "empty": "Inserisci il costo di un abbonamento per confrontare le spese.",
   "summary": "Confronto dei costi",
   "month": "Media mensile",

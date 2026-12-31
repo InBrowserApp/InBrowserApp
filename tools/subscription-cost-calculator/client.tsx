@@ -13,6 +13,7 @@ import {
 import type english from "./messages/en.json"
 export type Messages = typeof english
 const rows = ["current", "savings", "remaining"] as const
+const periods = ["month", "year"] as const
 const action = "h-auto min-h-11 max-w-full whitespace-normal"
 const line =
   "min-w-0 grid-cols-[minmax(0,1fr)_auto] items-center gap-2 md:grid-cols-[1fr_1fr_1fr_1fr_auto]"
@@ -31,13 +32,13 @@ export default function SubscriptionCostCalculator({
   ]
   const [plans, setPlans] = useState(example)
   const { errors, result } = compare(plans, lang)
-  const empty = plans.every((p) => !p.name && !p.amount && !p.drop)
+  const empty = !result && !errors.size
   function edit(i: number, patch: Partial<Plan>) {
     setPlans(plans.map((p, j) => (j === i ? { ...p, ...patch } : p)))
   }
   function focus(i: number) {
     requestAnimationFrame(() =>
-      document.getElementById(id + "name" + i)?.focus()
+      document.getElementById(id + "amount" + i)?.focus()
     )
   }
   const copy = result
@@ -45,8 +46,7 @@ export default function SubscriptionCostCalculator({
         .map((k) =>
           [
             m[k],
-            m.month + " — " + result[k].month,
-            m.year + " — " + result[k].year,
+            ...periods.map((period) => m[period] + " — " + result[k][period]),
           ].join("\n")
         )
         .join("\n\n")
@@ -66,40 +66,51 @@ export default function SubscriptionCostCalculator({
           />
         </div>
         <div role="status" className="min-w-0 overflow-x-auto">
-          <table className="w-full text-end text-sm tabular-nums sm:text-base">
-            <thead className="text-muted-foreground">
+          <table className="w-full text-end text-sm tabular-nums max-sm:block sm:text-base">
+            <thead className="text-muted-foreground max-sm:sr-only">
               <tr>
                 <td />
-                <th className="ps-3 pb-2 text-end font-medium" scope="col">
-                  {m.month}
-                </th>
-                <th className="ps-3 pb-2 text-end font-medium" scope="col">
-                  {m.year}
-                </th>
+                {periods.map((period) => (
+                  <th
+                    key={period}
+                    className="ps-3 pb-2 text-end font-medium"
+                    scope="col"
+                  >
+                    {m[period]}
+                  </th>
+                ))}
               </tr>
             </thead>
-            <tbody>
+            <tbody className="max-sm:block">
               {rows.map((k) => (
                 <tr
                   key={k}
                   className={
-                    k === "savings"
+                    "max-sm:grid max-sm:gap-1 max-sm:py-2 " +
+                    (k === "savings"
                       ? "border-y font-semibold text-emerald-800 dark:text-emerald-300"
-                      : ""
+                      : "")
                   }
                 >
-                  <th
-                    scope="row"
-                    className="min-w-24 py-2 text-start font-medium"
-                  >
+                  <th scope="row" className="text-start font-medium sm:py-2">
                     {m[k]}
                   </th>
-                  <td className="ps-3 whitespace-nowrap">
-                    <bdi dir="ltr">{result?.[k].month ?? "—"}</bdi>
-                  </td>
-                  <td className="ps-3 whitespace-nowrap">
-                    <bdi dir="ltr">{result?.[k].year ?? "—"}</bdi>
-                  </td>
+                  {periods.map((period) => (
+                    <td
+                      key={period}
+                      className="max-sm:flex max-sm:flex-wrap max-sm:justify-end max-sm:gap-x-2 sm:ps-3"
+                    >
+                      <span
+                        aria-hidden="true"
+                        className="me-auto text-start font-normal text-muted-foreground sm:hidden"
+                      >
+                        {m[period]}
+                      </span>
+                      <bdi className="whitespace-nowrap" dir="ltr">
+                        {result?.[k][period] ?? "—"}
+                      </bdi>
+                    </td>
+                  ))}
                 </tr>
               ))}
             </tbody>
@@ -130,8 +141,8 @@ export default function SubscriptionCostCalculator({
             className={line + " hidden pb-2 text-sm font-medium md:grid"}
             aria-hidden="true"
           >
-            <span>{m.name}</span>
             <span>{m.amount}</span>
+            <span>{m.name}</span>
             <span>{m.cycle}</span>
             <span />
             <span className="w-11" />
@@ -143,19 +154,9 @@ export default function SubscriptionCostCalculator({
               <fieldset key={i} className={line + " grid py-3"}>
                 <legend className="sr-only">{plan}</legend>
                 <label className="col-span-2 grid min-w-0 gap-1 text-sm md:col-span-1">
-                  <span className="md:sr-only">{m.name}</span>
-                  <Input
-                    id={id + "name" + i}
-                    dir="auto"
-                    className="h-11 min-w-0 md:text-base"
-                    value={p.name}
-                    autoComplete="off"
-                    onChange={(e) => edit(i, { name: e.target.value })}
-                  />
-                </label>
-                <label className="col-span-2 grid min-w-0 gap-1 text-sm md:col-span-1">
                   <span className="md:sr-only">{m.amount}</span>
                   <Input
+                    id={id + "amount" + i}
                     dir="ltr"
                     className="h-11 min-w-0 tabular-nums md:text-base"
                     inputMode="decimal"
@@ -164,6 +165,16 @@ export default function SubscriptionCostCalculator({
                     onChange={(e) => edit(i, { amount: e.target.value })}
                     aria-invalid={error}
                     aria-describedby={error ? id + "error" + i : undefined}
+                  />
+                </label>
+                <label className="col-span-2 grid min-w-0 gap-1 text-sm md:col-span-1">
+                  <span className="md:sr-only">{m.name}</span>
+                  <Input
+                    dir="auto"
+                    className="h-11 min-w-0 md:text-base"
+                    value={p.name}
+                    autoComplete="off"
+                    onChange={(e) => edit(i, { name: e.target.value })}
                   />
                 </label>
                 <label className="col-span-2 grid min-w-0 gap-1 text-sm md:col-span-1">

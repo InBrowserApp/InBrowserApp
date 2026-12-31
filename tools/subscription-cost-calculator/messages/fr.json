@@ -17,7 +17,7 @@
   "example": "Charger l’exemple",
   "clear": "Tout effacer",
   "hint": "Utilisez une seule devise. Sélectionnez des abonnements pour estimer vos économies. Aucun abonnement ne sera résilié.",
-  "error": "Saisissez un montant entre 0 et 1 000 000 000, avec deux décimales au maximum et sans séparateur de milliers.",
+  "error": "Saisissez un montant entre 0 et 1000000000, avec deux décimales au maximum et sans séparateur de milliers.",
   "empty": "Saisissez le coût d’un abonnement pour comparer vos dépenses.",
   "summary": "Comparaison des coûts",
   "month": "Moyenne mensuelle",
