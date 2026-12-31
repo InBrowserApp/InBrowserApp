@@ -97,12 +97,6 @@ export default function LostPetFlyer({
     }
   }
   function edit(k: Field, value: string) {
-    // Arabic-Indic digit groups can reverse order in the canvas even in LTR.
-    if (k === "contact") {
-      value = value.replace(/\p{Bidi_Control}/gu, "")
-      if (!value.includes("@"))
-        value = value.replace(/[٠-٩۰-۹]/g, (d) => String(d.charCodeAt(0) & 15))
-    }
     remember(undefined)
     setDraft({ ...draft, text: { ...text, [k]: value } })
   }
@@ -156,6 +150,11 @@ export default function LostPetFlyer({
               className="h-11 min-w-0 font-normal md:text-base"
               autoComplete="off"
               dir={k === "contact" ? "ltr" : "auto"}
+              style={
+                k === "contact" && !text.contact.includes("@")
+                  ? { unicodeBidi: "bidi-override" }
+                  : undefined
+              }
               value={text[k]}
               placeholder={k === "headline" ? m.defaultTitle : m[`${k}Hint`]}
               aria-invalid={errors.includes(k)}

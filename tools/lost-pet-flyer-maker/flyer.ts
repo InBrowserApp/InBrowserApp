@@ -27,6 +27,12 @@ export function draw(
   function line(field: Field, y: number, max: number, min: number) {
     let value = text[field].trim()
     if (!visible(value)) return
+    // Arabic-Indic digit groups can reverse order in the canvas even in LTR.
+    if (field === "contact") {
+      value = value.replace(/\p{Bidi_Control}/gu, "")
+      if (!value.includes("@"))
+        value = value.replace(/[٠-٩۰-۹]/g, (d) => String(d.charCodeAt(0) & 15))
+    }
     if (field === "seen") value = seenLabel + " · " + value
     ctx.direction = rtl && field !== "contact" ? "rtl" : "ltr"
     const font = (size: number) => "bold " + size + "px sans-serif"

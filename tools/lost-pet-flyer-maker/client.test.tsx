@@ -169,10 +169,19 @@ test("prints only guidance until ready and keeps international digit groups in o
   expect(button(m.clear).disabled).toBe(true)
   await load()
   type(m.contact, "\u200f+١ ٢٠٢ ۵۵۵ ٠١٤٨")
-  expect(screen.getByDisplayValue("+1 202 555 0148")).toBeTruthy()
+  expect(screen.getByDisplayValue("\u200f+١ ٢٠٢ ۵۵۵ ٠١٤٨")).toBeTruthy()
   expect(ctx.fillText).toHaveBeenCalledWith("+1 202 555 0148", 750, 1850)
   expect(sheet.querySelector("canvas")!.hidden).toBe(false)
   type(m.name, "W".repeat(120))
   expect(sheet.textContent).toBe(m.tooLong)
   expect(sheet.querySelector("canvas")!.hidden).toBe(true)
+})
+
+test("preserves native digits in an email address as it is typed", () => {
+  setup()
+  type(m.contact, "milo١")
+  const input = screen.getByLabelText(m.contact) as HTMLInputElement
+  type(m.contact, input.value + "@example.org")
+  expect(input.value).toBe("milo١@example.org")
+  expect(ctx.fillText).toHaveBeenCalledWith("milo١@example.org", 750, 1850)
 })
