@@ -72222,6 +72222,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "itunes-xml-to-csv",
+    language: "ar",
+  },
+  {
+    slug: "itunes-xml-to-csv",
+    language: "de",
+  },
+  {
+    slug: "itunes-xml-to-csv",
+    language: "en",
+  },
+  {
+    slug: "itunes-xml-to-csv",
+    language: "es",
+  },
+  {
+    slug: "itunes-xml-to-csv",
+    language: "fr",
+  },
+  {
+    slug: "itunes-xml-to-csv",
+    language: "he",
+  },
+  {
+    slug: "itunes-xml-to-csv",
+    language: "hi",
+  },
+  {
+    slug: "itunes-xml-to-csv",
+    language: "id",
+  },
+  {
+    slug: "itunes-xml-to-csv",
+    language: "it",
+  },
+  {
+    slug: "itunes-xml-to-csv",
+    language: "ja",
+  },
+  {
+    slug: "itunes-xml-to-csv",
+    language: "ko",
+  },
+  {
+    slug: "itunes-xml-to-csv",
+    language: "ms",
+  },
+  {
+    slug: "itunes-xml-to-csv",
+    language: "nl",
+  },
+  {
+    slug: "itunes-xml-to-csv",
+    language: "no",
+  },
+  {
+    slug: "itunes-xml-to-csv",
+    language: "pl",
+  },
+  {
+    slug: "itunes-xml-to-csv",
+    language: "pt",
+  },
+  {
+    slug: "itunes-xml-to-csv",
+    language: "ru",
+  },
+  {
+    slug: "itunes-xml-to-csv",
+    language: "sv",
+  },
+  {
+    slug: "itunes-xml-to-csv",
+    language: "th",
+  },
+  {
+    slug: "itunes-xml-to-csv",
+    language: "tr",
+  },
+  {
+    slug: "itunes-xml-to-csv",
+    language: "vi",
+  },
+  {
+    slug: "itunes-xml-to-csv",
+    language: "zh-CN",
+  },
+  {
+    slug: "itunes-xml-to-csv",
+    language: "zh-TW",
+  },
+  {
     slug: "jmespath-tester",
     language: "ar",
   },

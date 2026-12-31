@@ -1,0 +1,4 @@
+{
+  "name": "iTunes XML 轉 CSV 轉換器",
+  "description": "在瀏覽器中將 iTunes 或 Apple Music 資料庫的 XML 檔轉為 CSV。可匯出所有曲目或單一播放列表，保留曲名、藝人、專輯、播放次數和評分。"
+}

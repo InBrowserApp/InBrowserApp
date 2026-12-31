@@ -102518,6 +102518,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "itunes-xml-to-csv",
+    category: "spreadsheet",
+    secondaryCategories: ["audio", "music"],
+    icon: "list-music",
+    tags: [
+      "iTunes Library XML",
+      "Apple Music playlist",
+      "XML to CSV",
+      "iTunes to Excel",
+      "playlist export",
+      "track metadata",
+      "play count",
+      "Library.xml",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل iTunes XML إلى CSV",
+        description:
+          "حوّل ملف XML لمكتبة iTunes أو Apple Music إلى CSV في متصفحك. صدّر كل المقاطع أو قائمة تشغيل واحدة مع العناوين والفنانين والألبومات وعدد مرات التشغيل والتقييمات.",
+      },
+      de: {
+        name: "iTunes XML in CSV umwandeln",
+        description:
+          "Wandle die XML-Mediathek aus iTunes oder Apple Music im Browser in CSV um. Exportiere alle Titel oder eine Playlist mit Interpret, Album, Wiedergaben und Bewertung.",
+      },
+      en: {
+        name: "iTunes XML to CSV Converter",
+        description:
+          "Convert an iTunes or Apple Music library XML file to CSV. Export all tracks or one playlist with titles, artists, albums, play counts and ratings in your browser.",
+      },
+      es: {
+        name: "Convertidor de XML de iTunes a CSV",
+        description:
+          "Convierte el XML de iTunes o Apple Music a CSV en tu navegador. Exporta toda la biblioteca o una playlist con títulos, artistas, álbumes, reproducciones y valoraciones.",
+      },
+      fr: {
+        name: "Convertisseur XML iTunes en CSV",
+        description:
+          "Convertissez le XML d’iTunes ou d’Apple Music en CSV dans votre navigateur. Exportez toute la bibliothèque ou une playlist avec titres, artistes, albums, écoutes et notes.",
+      },
+      he: {
+        name: "המרת iTunes XML ל־CSV",
+        description:
+          "המירו קובץ XML מספריית iTunes או Apple Music ל־CSV בדפדפן. ייצאו את כל השירים או פלייליסט אחד עם שמות השירים, האמנים, האלבומים, מספר ההשמעות והדירוגים.",
+      },
+      hi: {
+        name: "iTunes XML से CSV कन्वर्टर",
+        description:
+          "iTunes या Apple Music की लाइब्रेरी की XML फ़ाइल को ब्राउज़र में CSV में बदलें। सभी ट्रैक या एक प्लेलिस्ट को शीर्षक, कलाकार, ऐल्बम, प्ले काउंट और रेटिंग के साथ एक्सपोर्ट करें।",
+      },
+      id: {
+        name: "Konverter iTunes XML ke CSV",
+        description:
+          "Ubah file XML perpustakaan iTunes atau Apple Music menjadi CSV di browser. Ekspor semua lagu atau satu daftar putar beserta judul, artis, album, jumlah pemutaran, dan penilaian.",
+      },
+      it: {
+        name: "Convertitore da XML di iTunes a CSV",
+        description:
+          "Converti il file XML di iTunes o Apple Music in CSV nel browser. Esporta tutta la libreria o una playlist con titoli, artisti, album, numero di ascolti e valutazioni.",
+      },
+      ja: {
+        name: "iTunes XMLからCSVへの変換ツール",
+        description:
+          "iTunesやApple MusicのライブラリXMLをブラウザーでCSVに変換。すべての曲または1つのプレイリストを、曲名、アーティスト、アルバム、再生回数、評価とともに書き出せます。",
+      },
+      ko: {
+        name: "iTunes XML CSV 변환기",
+        description:
+          "iTunes 또는 Apple Music 보관함의 XML 파일을 브라우저에서 CSV로 변환하세요. 전체 곡이나 플레이리스트 하나를 제목, 아티스트, 앨범, 재생 횟수, 별점과 함께 내보낼 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar iTunes XML kepada CSV",
+        description:
+          "Tukar fail XML pustaka iTunes atau Apple Music kepada CSV dalam pelayar. Eksport semua lagu atau satu senarai main berserta tajuk, artis, album, kekerapan lagu dimainkan dan penilaian.",
+      },
+      nl: {
+        name: "iTunes XML naar CSV omzetten",
+        description:
+          "Zet een XML-bibliotheek uit iTunes of Apple Music in je browser om naar CSV. Exporteer alle nummers of één afspeellijst met titels, artiesten, albums, afspeelaantallen en beoordelingen.",
+      },
+      no: {
+        name: "Konverter iTunes XML til CSV",
+        description:
+          "Konverter XML-filen fra iTunes eller Apple Music til CSV i nettleseren. Eksporter alle sanger eller én spilleliste med titler, artister, album, avspillinger og vurderinger.",
+      },
+      pl: {
+        name: "Konwerter iTunes XML na CSV",
+        description:
+          "Zamień plik XML z biblioteki iTunes lub Apple Music na CSV w przeglądarce. Eksportuj wszystkie utwory lub jedną playlistę z tytułami, wykonawcami, albumami, liczbą odtworzeń i ocenami.",
+      },
+      pt: {
+        name: "Conversor de XML do iTunes para CSV",
+        description:
+          "Converta o XML do iTunes ou Apple Music em CSV no navegador. Exporte a biblioteca inteira ou uma playlist com títulos, artistas, álbuns, reproduções e avaliações.",
+      },
+      ru: {
+        name: "Конвертер iTunes XML в CSV",
+        description:
+          "Преобразуйте XML медиатеки iTunes или Apple Music в CSV в браузере. Выгрузите все треки или один плейлист с названиями, исполнителями, альбомами, числом воспроизведений и оценками.",
+      },
+      sv: {
+        name: "Konvertera iTunes XML till CSV",
+        description:
+          "Gör om en XML-fil från iTunes eller Apple Music till CSV i webbläsaren. Exportera alla låtar eller en spellista med titlar, artister, album, antal spelningar och betyg.",
+      },
+      th: {
+        name: "แปลง iTunes XML เป็น CSV",
+        description:
+          "แปลงไฟล์ XML ของคลัง iTunes หรือ Apple Music เป็น CSV ในเบราว์เซอร์ ส่งออกทุกเพลงหรือเลือกเพลย์ลิสต์เดียว พร้อมชื่อเพลง ศิลปิน อัลบั้ม จำนวนครั้งที่เล่น และคะแนน",
+      },
+      tr: {
+        name: "iTunes XML’den CSV’ye Dönüştürücü",
+        description:
+          "iTunes veya Apple Music XML dosyasını tarayıcıda CSV’ye dönüştürün. Tüm arşivi veya bir listeyi parça adı, sanatçı, albüm, çalma sayısı ve puanlarla dışa aktarın.",
+      },
+      vi: {
+        name: "Chuyển iTunes XML sang CSV",
+        description:
+          "Chuyển tệp XML của thư viện iTunes hoặc Apple Music sang CSV trong trình duyệt. Xuất tất cả bài hát hoặc một playlist với tên bài hát, nghệ sĩ, album, số lượt phát và xếp hạng.",
+      },
+      "zh-CN": {
+        name: "iTunes XML 转 CSV 转换器",
+        description:
+          "在浏览器中将 iTunes 或 Apple Music 资料库 XML 文件转为 CSV。导出全部曲目或单个播放列表，保留曲名、艺人、专辑、播放次数和评分。",
+      },
+      "zh-TW": {
+        name: "iTunes XML 轉 CSV 轉換器",
+        description:
+          "在瀏覽器中將 iTunes 或 Apple Music 資料庫的 XML 檔轉為 CSV。可匯出所有曲目或單一播放列表，保留曲名、藝人、專輯、播放次數和評分。",
+      },
+    },
+  },
+  {
     slug: "jmespath-tester",
     category: "json",
     icon: "search",

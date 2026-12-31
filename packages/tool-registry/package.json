@@ -792,6 +792,7 @@
     "@tool/iso-week-number-calculator": "workspace:*",
     "@tool/isometric-paper-generator": "workspace:*",
     "@tool/isz-to-iso-converter": "workspace:*",
+    "@tool/itunes-xml-to-csv": "workspace:*",
     "@tool/jmespath-tester": "workspace:*",
     "@tool/job-offer-comparison-calculator": "workspace:*",
     "@tool/join-csv-files": "workspace:*",

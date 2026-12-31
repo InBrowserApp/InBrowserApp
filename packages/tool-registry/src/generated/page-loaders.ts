@@ -1035,6 +1035,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "isometric-paper-generator": () =>
     import("@tool/isometric-paper-generator/page"),
   "isz-to-iso-converter": () => import("@tool/isz-to-iso-converter/page"),
+  "itunes-xml-to-csv": () => import("@tool/itunes-xml-to-csv/page"),
   "jmespath-tester": () => import("@tool/jmespath-tester/page"),
   "job-offer-comparison-calculator": () =>
     import("@tool/job-offer-comparison-calculator/page"),
