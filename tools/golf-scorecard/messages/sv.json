@@ -1,0 +1,22 @@
+{
+  "holes": "Hål",
+  "players": "Spelare",
+  "player": "Spelare",
+  "name": "Spelare {n}",
+  "played": "Hål",
+  "total": "Slag",
+  "relative": "Mot par",
+  "hole": "Hål",
+  "par": "Par",
+  "front": "Hål 1–9",
+  "back": "Hål 10–18",
+  "scores": "Hål för hål",
+  "hint": "Ange par för varje hål och fyll i alla slag inklusive pliktslag. Lämna ospelade hål tomma.",
+  "invalid": "Ange heltal från 1 till 99 eller lämna resultatfältet tomt.",
+  "copy": "Kopiera scorekort",
+  "copied": "Kopierat",
+  "failed": "Det gick inte att kopiera",
+  "clear": "Rensa alla resultat",
+  "undo": "Ångra rensning",
+  "storage": "Ronden kunde inte sparas i den här fliken. Kopiera scorekortet innan du laddar om sidan."
+}

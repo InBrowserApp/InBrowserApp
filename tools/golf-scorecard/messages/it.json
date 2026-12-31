@@ -1,0 +1,22 @@
+{
+  "holes": "Buche",
+  "players": "Giocatori",
+  "player": "Giocatore",
+  "name": "Giocatore {n}",
+  "played": "Buche",
+  "total": "Colpi",
+  "relative": "± par",
+  "hole": "Buca",
+  "par": "Par",
+  "front": "Buche 1–9",
+  "back": "Buche 10–18",
+  "scores": "Buca per buca",
+  "hint": "Imposta il par di ogni buca e inserisci i colpi, comprese le penalità. Lascia vuote le caselle delle buche ancora da giocare.",
+  "invalid": "Inserisci un numero intero da 1 a 99 o lascia vuota la casella.",
+  "copy": "Copia lo score",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita",
+  "clear": "Cancella tutti i punteggi",
+  "undo": "Annulla cancellazione",
+  "storage": "Impossibile salvare il giro in questa scheda. Copia lo score prima di ricaricare la pagina."
+}

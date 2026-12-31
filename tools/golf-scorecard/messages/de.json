@@ -1,0 +1,22 @@
+{
+  "holes": "Löcher",
+  "players": "Spieler",
+  "player": "Spieler",
+  "name": "Spieler {n}",
+  "played": "Löcher",
+  "total": "Schläge",
+  "relative": "Zu Par",
+  "hole": "Loch",
+  "par": "Par",
+  "front": "Löcher 1–9",
+  "back": "Löcher 10–18",
+  "scores": "Loch für Loch",
+  "hint": "Lege das Par je Loch fest und trage alle Schläge einschließlich Strafschlägen ein. Lass ungespielte Löcher leer.",
+  "invalid": "Gib ganze Zahlen von 1 bis 99 ein oder lass das Ergebnisfeld leer.",
+  "copy": "Scorekarte kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "clear": "Alle Ergebnisse löschen",
+  "undo": "Löschen rückgängig machen",
+  "storage": "Die Runde konnte in diesem Tab nicht gespeichert werden. Kopiere die Scorekarte vor dem Neuladen."
+}

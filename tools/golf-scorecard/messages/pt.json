@@ -1,0 +1,22 @@
+{
+  "holes": "Buracos",
+  "players": "Jogadores",
+  "player": "Jogador",
+  "name": "Jogador {n}",
+  "played": "Buracos",
+  "total": "Tacadas",
+  "relative": "± par",
+  "hole": "Buraco",
+  "par": "Par",
+  "front": "Buracos 1–9",
+  "back": "Buracos 10–18",
+  "scores": "Buraco a buraco",
+  "hint": "Ajuste o par de cada buraco e informe as tacadas, incluindo as de penalidade. Deixe em branco os buracos ainda não jogados.",
+  "invalid": "Digite um número inteiro de 1 a 99 ou deixe o campo em branco.",
+  "copy": "Copiar cartão",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar",
+  "clear": "Apagar todos os resultados",
+  "undo": "Desfazer exclusão",
+  "storage": "Não foi possível salvar a rodada nesta aba. Copie o cartão antes de recarregar a página."
+}

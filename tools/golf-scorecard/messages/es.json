@@ -1,0 +1,22 @@
+{
+  "holes": "Hoyos",
+  "players": "Jugadores",
+  "player": "Jugador",
+  "name": "Jugador {n}",
+  "played": "Hoyos",
+  "total": "Golpes",
+  "relative": "± par",
+  "hole": "Hoyo",
+  "par": "Par",
+  "front": "Hoyos 1–9",
+  "back": "Hoyos 10–18",
+  "scores": "Hoyo a hoyo",
+  "hint": "Ajusta el par de cada hoyo y anota los golpes, incluidos los de penalización. Deja en blanco los hoyos pendientes.",
+  "invalid": "Introduce un número entero del 1 al 99 o deja la casilla en blanco.",
+  "copy": "Copiar tarjeta",
+  "copied": "Copiada",
+  "failed": "No se pudo copiar",
+  "clear": "Borrar todos los resultados",
+  "undo": "Deshacer borrado",
+  "storage": "No se ha podido guardar la vuelta en esta pestaña. Copia la tarjeta antes de recargar la página."
+}
