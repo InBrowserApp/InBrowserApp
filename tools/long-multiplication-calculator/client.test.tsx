@@ -10,7 +10,15 @@ function solve(a: string, b: string, lang = "en") {
 test("preserves decimal places and rejects grouping, negatives and exponents", () => {
   expect(read("００３．４０", "ja")).toEqual({ digits: "340", places: 2 })
   expect(read("٣٤٧", "ar")?.digits).toBe("347")
-  for (const n of ["", "1e3", "-3", "abc", "1,000", "1234567890123"])
+  for (const n of [
+    "",
+    "1e3",
+    "-3",
+    "abc",
+    "1,000",
+    "1234567890123",
+    "１".repeat(1000),
+  ])
     expect(read(n, "en")).toBeNull()
   expect(solve("3,47", "2,6", "fr").answer).toBe("9,022")
   expect(solve(".000000000001", "10").answer).toBe("0.00000000001")
@@ -37,11 +45,13 @@ test("explores rows, resets on edits, swaps, clears and restores", () => {
   const edit = (label: string, value: string) =>
     fireEvent.change(screen.getByLabelText(label), { target: { value } })
   expect(screen.getByText("Write 8, carry 2")).toBeTruthy()
-  fireEvent.click(button("347 × 20 = 6940"))
+  fireEvent.click(button("347 × 20 = 6940, Places to shift left · 1"))
   expect(screen.getByText("694 × 10 = 6940")).toBeTruthy()
-  edit(m.second, "206")
-  fireEvent.click(button("347 × 0 = 0"))
+  edit(m.second, "2006")
+  fireEvent.click(button("347 × 0 = 0, Places to shift left · 1"))
   expect(screen.getByText("0 × 10 = 0")).toBeTruthy()
+  fireEvent.click(button("347 × 0 = 0, Places to shift left · 2"))
+  expect(screen.getByText("0 × 100 = 0")).toBeTruthy()
   edit(m.second, "2.6")
   edit(m.first, "3.47")
   expect(screen.getByText("9.022")).toBeTruthy()
@@ -52,7 +62,7 @@ test("explores rows, resets on edits, swaps, clears and restores", () => {
   expect(screen.getByRole("alert").textContent).toBe(m.invalid)
   expect(screen.queryByText("9.022")).toBeNull()
   edit(m.second, "-1")
-  expect(screen.getAllByRole("alert")).toHaveLength(2)
+  expect(screen.getAllByRole("alert")).toHaveLength(1)
   fireEvent.click(button(m.clear))
   expect(document.activeElement).toBe(screen.getByLabelText(m.first))
   fireEvent.click(button(m.example))

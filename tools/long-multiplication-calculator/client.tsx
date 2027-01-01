@@ -19,63 +19,47 @@ export default function LongMultiplicationCalculator({
   const id = useId()
   const input = useRef<HTMLInputElement>(null)
   const [form, setForm] = useState(sample)
-  const [active, select] = useState(0)
-  function update(next: typeof form) {
-    setForm(next)
-    select(0)
-  }
   const first = read(form.first, lang)
   const second = read(form.second, lang)
   const result = first && second && multiply(first, second, lang)
-  const blank = !form.first && !form.second
+  const blank = !form.first.trim() && !form.second.trim()
+  const errors = {
+    first: !first && !!form.first.trim(),
+    second: !second && !!form.second.trim(),
+  }
   return (
     <div className="grid min-w-0 grid-cols-1 gap-4">
       <div className="grid min-w-0 grid-cols-1 gap-4 rounded-xl border bg-card p-4 sm:p-5 md:grid-cols-2">
         <div className="grid min-w-0 gap-3">
-          <div className="grid grid-cols-2 gap-x-3 gap-y-1.5">
-            {(["first", "second"] as const).map((key) => {
-              const error =
-                !!form[key].trim() && !(key === "first" ? first : second)
-              return (
-                <div
-                  key={key}
-                  className="row-span-2 grid min-w-0 grid-rows-subgrid"
-                >
-                  <label className="flex flex-col justify-between gap-2 text-sm font-medium">
-                    {m[key]}
-                    <Input
-                      ref={key === "first" ? input : undefined}
-                      dir="ltr"
-                      inputMode="decimal"
-                      autoComplete="off"
-                      className="h-11 font-mono text-base"
-                      value={form[key]}
-                      onChange={(e) =>
-                        update({ ...form, [key]: e.target.value })
-                      }
-                      aria-invalid={error}
-                      aria-describedby={error ? id + key : undefined}
-                    />
-                  </label>
-                  {error && (
-                    <p
-                      role="alert"
-                      id={id + key}
-                      className="text-sm text-destructive"
-                    >
-                      {m.invalid}
-                    </p>
-                  )}
-                </div>
-              )
-            })}
+          <div className="grid grid-cols-2 gap-3">
+            {(["first", "second"] as const).map((key) => (
+              <label
+                key={key}
+                className="flex h-full min-w-0 flex-col justify-between gap-2 text-sm font-medium"
+              >
+                {m[key]}
+                <Input
+                  ref={key === "first" ? input : undefined}
+                  dir="ltr"
+                  inputMode="decimal"
+                  autoComplete="off"
+                  className="h-11 font-mono text-base"
+                  value={form[key]}
+                  onChange={(e) => setForm({ ...form, [key]: e.target.value })}
+                  aria-invalid={errors[key]}
+                  aria-describedby={errors[key] ? id : undefined}
+                />
+              </label>
+            ))}
           </div>
           <div className="flex flex-wrap gap-2">
             <Button
               className={action}
               variant="outline"
               disabled={blank}
-              onClick={() => update({ first: form.second, second: form.first })}
+              onClick={() =>
+                setForm({ first: form.second, second: form.first })
+              }
             >
               <ArrowLeftRight />
               {m.swap}
@@ -84,7 +68,7 @@ export default function LongMultiplicationCalculator({
               className={action}
               variant="outline"
               onClick={() => {
-                update(blank ? sample : { first: "", second: "" })
+                setForm(blank ? sample : { first: "", second: "" })
                 input.current!.focus()
               }}
             >
@@ -108,6 +92,10 @@ export default function LongMultiplicationCalculator({
                   {result.answer}
                 </strong>
               </>
+            ) : errors.first || errors.second ? (
+              <p role="alert" id={id} className="text-destructive">
+                {m.invalid}
+              </p>
             ) : (
               m.empty
             )}
@@ -124,7 +112,9 @@ export default function LongMultiplicationCalculator({
           )}
         </div>
       </div>
-      {result && <Work result={result} active={active} select={select} m={m} />}
+      {result && (
+        <Work key={form.first + ":" + form.second} result={result} m={m} />
+      )}
     </div>
   )
 }

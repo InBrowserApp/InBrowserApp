@@ -1,19 +1,18 @@
+import { useState } from "react"
 import type { Messages } from "./client"
 import type { multiply } from "./core/multiply"
 const panel =
   "grid min-w-0 grid-cols-1 content-start gap-3 rounded-xl border bg-card p-4 sm:p-5"
 export function Work({
   result,
-  active,
-  select,
   m,
 }: {
   result: ReturnType<typeof multiply>
-  active: number
-  select: (index: number) => void
   m: Messages
 }) {
   const { first, second, rows, whole, places, answer } = result
+  const [active, select] = useState(0)
+  const shiftLabel = (n: number) => m.shift.replace("{places}", String(n))
   const index = second.digits.length - active - 1
   const row = rows[active]!
   const width =
@@ -50,7 +49,7 @@ export function Work({
                 key={i}
                 type="button"
                 aria-pressed={active === i}
-                aria-label={`${first.digits} × ${r.digit ? r.digit + r.zeros : 0} = ${r.value}`}
+                aria-label={`${first.digits} × ${r.digit ? r.digit + r.zeros : 0} = ${r.value}${i ? ", " + shiftLabel(i) : ""}`}
                 onClick={() => select(i)}
                 className="flex min-h-11 w-full cursor-pointer items-center justify-between rounded-md px-[0.5ch] hover:bg-muted focus-visible:outline-2 focus-visible:outline-ring aria-pressed:bg-primary/10 aria-pressed:inset-ring-1 aria-pressed:inset-ring-primary"
               >
@@ -105,7 +104,7 @@ export function Work({
         </ol>
         {active > 0 && (
           <div className="grid gap-1 rounded-lg bg-muted/50 p-3 text-sm">
-            {m.shift.replace("{places}", String(active))}
+            {shiftLabel(active)}
             <bdi dir="ltr" className="font-mono">
               {row.subtotal} × 1{row.zeros} = {row.value}
             </bdi>

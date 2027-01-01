@@ -1,6 +1,7 @@
 import { parseDecimalText } from "@workspace/localized-number"
 
 export function read(raw: string, lang: string) {
+  if (raw.trim().length > 32) return null
   const parsed = parseDecimalText(
     raw.replace(/[０-９．，]/g, (c) => c.normalize("NFKC")),
     lang,
@@ -18,25 +19,24 @@ export function read(raw: string, lang: string) {
 
 type Factor = NonNullable<ReturnType<typeof read>>
 export function multiply(first: Factor, second: Factor, lang: string) {
+  const multiplicand = Array.from(first.digits).reverse()
   const rows = Array.from(second.digits)
     .reverse()
     .map((d, shift) => {
       const digit = Number(d)
       let carry = 0
-      const steps = Array.from(first.digits)
-        .reverse()
-        .map((x, i) => {
-          const incoming = carry
-          const total = Number(x) * digit + incoming
-          carry = i === first.digits.length - 1 ? 0 : Math.floor(total / 10)
-          return {
-            x,
-            incoming,
-            total,
-            carry,
-            write: carry ? total % 10 : total,
-          }
-        })
+      const steps = multiplicand.map((x, i) => {
+        const incoming = carry
+        const total = Number(x) * digit + incoming
+        carry = i === first.digits.length - 1 ? 0 : Math.floor(total / 10)
+        return {
+          x,
+          incoming,
+          total,
+          carry,
+          write: carry ? total % 10 : total,
+        }
+      })
       const subtotal = String(Number(first.digits) * digit)
       const zeros = "0".repeat(shift)
       return {
