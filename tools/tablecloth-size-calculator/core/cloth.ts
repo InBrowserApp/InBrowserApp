@@ -33,7 +33,7 @@ export function calculate(
     const value = n / scale[unit]
     return value.toLocaleString(lang, {
       useGrouping: false,
-      ...(value > 0 && value < 0.001
+      ...(digits < 7 && value > 0 && value < 0.001
         ? { maximumSignificantDigits: 3 }
         : { maximumFractionDigits: digits }),
     })
@@ -86,6 +86,20 @@ export function calculate(
           sides: (clothWidth - width) / 2,
         }
       : null
-  return { result, format, single, display, errors }
+  // Keep distinct measurements visible when the rounded conversion would hide a gap.
+  const coincides = (a: number, b: number) => a !== b && format(a) === format(b)
+  const digits =
+    result &&
+    (coincides(result.length, result.clothLength) ||
+      coincides(result.width, result.clothWidth))
+      ? 7
+      : 4
+  if (result && digits === 7) {
+    for (const k of ["length", "width", "clothLength", "clothWidth"] as const) {
+      if (display[k] !== undefined && input[k].unit !== unit)
+        display[k] = format(result[k], digits)
+    }
+  }
+  return { result, format, digits, single, display, errors }
 }
 export type Fit = NonNullable<ReturnType<typeof calculate>["result"]>

@@ -65,3 +65,15 @@ test("shows overhang and uncovered amounts for each axis, changes shapes and res
   fireEvent.click(btn(m.find))
   expect(screen.getByDisplayValue("25")).toBeTruthy()
 })
+test("distinguishes converted dimensions when rounding would mask a shortfall", () => {
+  const input = measurements(true)
+  input.clothLength = { unit: "in", text: "70.8661" }
+  const checked = calculate(input, "round", true, "in", "en")
+  expect(checked.display.length).toBe("70.8661417")
+  expect(checked.display.clothLength).toBe("70.8661")
+  expect(checked.result!.ends).toBeLessThan(0)
+  input.clothWidth.text = "90.0001"
+  input.width.text = "90"
+  const rect = calculate(input, "rectangle", true, "in", "en")
+  expect(rect.display.width).not.toBe(rect.display.clothWidth)
+})

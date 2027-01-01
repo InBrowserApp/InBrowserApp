@@ -33,11 +33,13 @@ export default function TableclothSizeCalculator({
   useEffect(() => setReady(true), [])
   const [unit, setUnit] = useState<Unit>("cm")
   const [shape, setShape] = useState<Shape>("rectangle")
-  const [check, setCheck] = useState(false)
+  const [mode, setMode] = useState<"find" | "check">("find")
+  const check = mode === "check"
   const [input, setInput] = useState(() => measurements(true))
   const {
     result: r,
     format,
+    digits,
     single,
     display,
     errors,
@@ -74,7 +76,17 @@ export default function TableclothSizeCalculator({
     )
   }
   const size = (l: number, w: number) =>
-    (single ? format(l) : format(l) + " × " + format(w)) + " " + unit
+    (single
+      ? format(l, digits)
+      : format(l, digits) + " × " + format(w, digits)) +
+    " " +
+    unit
+  const sizes = r
+    ? {
+        table: size(r.length, r.width),
+        cloth: size(r.clothLength, r.clothWidth),
+      }
+    : null
   const margin = (n: number) =>
     n === 0
       ? m.flush
@@ -90,11 +102,11 @@ export default function TableclothSizeCalculator({
         ...(single ? [] : [{ label: m.sides, n: r.sides }]),
       ]
     : []
-  const copy = r
+  const copy = sizes
     ? [
         m[shape],
-        m.table + " · \u2066" + size(r.length, r.width) + "\u2069",
-        m.cloth + " · \u2066" + size(r.clothLength, r.clothWidth) + "\u2069",
+        m.table + " · \u2066" + sizes.table + "\u2069",
+        m.cloth + " · \u2066" + sizes.cloth + "\u2069",
         ...edges.map(({ label, n }) => label + " · " + margin(n)),
       ].join("\n")
     : ""
@@ -102,15 +114,15 @@ export default function TableclothSizeCalculator({
     <div className="grid min-w-0 grid-cols-1 items-start gap-4 md:grid-cols-2">
       <fieldset className={panel} disabled={!ready}>
         <div className="grid grid-cols-2 gap-2">
-          {(["find", "check"] as const).map((mode) => (
+          {(["find", "check"] as const).map((key) => (
             <Button
-              key={mode}
-              variant={check === (mode === "check") ? "default" : "outline"}
-              aria-pressed={check === (mode === "check")}
+              key={key}
+              variant={mode === key ? "default" : "outline"}
+              aria-pressed={mode === key}
               className={action}
-              onClick={() => setCheck(mode === "check")}
+              onClick={() => setMode(key)}
             >
-              {m[mode]}
+              {m[key]}
             </Button>
           ))}
         </div>
@@ -193,7 +205,7 @@ export default function TableclothSizeCalculator({
           aria-live="polite"
           className="grid min-w-0 gap-2 rounded-lg bg-muted/60 p-4"
         >
-          {r ? (
+          {sizes ? (
             check ? (
               edges.map(({ label, n }) => (
                 <div key={label} className={line}>
@@ -205,14 +217,14 @@ export default function TableclothSizeCalculator({
               ))
             ) : (
               <strong dir="ltr" className="text-center text-2xl tabular-nums">
-                {size(r.clothLength, r.clothWidth)}
+                {sizes.cloth}
               </strong>
             )
           ) : (
             m.empty
           )}
         </div>
-        {r && (
+        {r && sizes && (
           <>
             <Diagram shape={shape} fit={r} label={m.diagram} />
             <dl className="grid gap-1.5 text-sm">
@@ -229,15 +241,11 @@ export default function TableclothSizeCalculator({
                     />
                     {m[k]}
                   </dt>
-                  <dd dir="ltr">
-                    {k === "table"
-                      ? size(r.length, r.width)
-                      : size(r.clothLength, r.clothWidth)}
-                  </dd>
+                  <dd dir="ltr">{sizes[k]}</dd>
                 </div>
               ))}
             </dl>
-            {!single && (
+            {shape !== "round" && (
               <p className="text-sm text-muted-foreground">{m.note}</p>
             )}
           </>
