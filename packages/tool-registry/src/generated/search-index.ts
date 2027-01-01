@@ -116162,6 +116162,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "lost-pet-flyer-maker",
+    category: "document",
+    secondaryCategories: ["image"],
+    icon: "paw-print",
+    tags: [
+      "lost dog flyer",
+      "missing cat poster",
+      "lost pet poster",
+      "missing pet flyer template",
+      "printable lost dog sign",
+      "found pet",
+      "JPG",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "تصميم إعلان عن حيوان أليف مفقود",
+        description:
+          "أنشئ إعلانًا عن كلب ضائع أو قطة مفقودة أو أي حيوان أليف مع صورة وتفاصيل آخر مشاهدة ورقم للتواصل. اطبعه على صفحة واحدة أو نزّله بصيغة JPG دون تسجيل أو رفع الصورة.",
+      },
+      de: {
+        name: "Suchplakat für vermisste Haustiere erstellen",
+        description:
+          "Erstelle ein Suchplakat für Hund, Katze oder ein anderes Haustier mit Foto, letztem Sichtungsort, Uhrzeit und Telefonnummer. Eine Seite drucken oder JPG speichern. Ohne Anmeldung oder Upload.",
+      },
+      en: {
+        name: "Lost Pet Flyer Maker",
+        description:
+          "Create a lost dog, missing cat or other pet flyer with a photo, last seen details and contact number. Print one page or download a JPG. No signup or upload.",
+      },
+      es: {
+        name: "Creador de carteles de mascotas perdidas",
+        description:
+          "Crea un cartel para un perro, gato u otra mascota perdida con foto, lugar del último avistamiento y teléfono. Imprime una página o descarga un JPG sin registrarte ni subir la foto.",
+      },
+      fr: {
+        name: "Créateur d’affiches pour animaux perdus",
+        description:
+          "Créez une affiche pour un chien, un chat ou un autre animal perdu avec photo, lieu du dernier signalement et téléphone. Imprimez une page ou téléchargez un JPG sans inscription ni envoi de photo.",
+      },
+      he: {
+        name: "יצירת מודעה על חיית מחמד שאבדה",
+        description:
+          "צרו מודעה על כלב שאבד, חתול שנעלם או חיית מחמד אחרת עם תמונה, מקום ושעת התצפית האחרונה ומספר טלפון. הדפיסו בעמוד אחד או הורידו JPG ללא הרשמה או העלאה לשרת.",
+      },
+      hi: {
+        name: "खोए हुए पालतू जानवर का पोस्टर बनाएँ",
+        description:
+          "लापता कुत्ते, बिल्ली या किसी और पालतू जानवर की फ़ोटो, आखिरी बार दिखने की जानकारी और फ़ोन नंबर से पोस्टर बनाएँ। बिना साइन अप या अपलोड के एक पेज पर प्रिंट करें या JPG डाउनलोड करें।",
+      },
+      id: {
+        name: "Pembuat Poster Hewan Hilang",
+        description:
+          "Buat poster anjing, kucing, atau hewan peliharaan lain yang hilang dengan foto, info terakhir terlihat, dan nomor kontak. Cetak satu halaman atau unduh JPG tanpa mendaftar atau mengunggah foto.",
+      },
+      it: {
+        name: "Crea volantini per animali smarriti",
+        description:
+          "Crea un volantino per un cane, un gatto o un altro animale smarrito con foto, ultimo avvistamento e telefono. Stampa una pagina o scarica un JPG senza registrarti né inviare la foto.",
+      },
+      ja: {
+        name: "迷子ペットのチラシ作成ツール",
+        description:
+          "迷子犬や迷子猫などの捜索チラシを写真、最後に見かけた場所と日時、連絡先から作成。1枚に印刷したりJPGで保存したりできます。登録も写真のアップロードも不要です。",
+      },
+      ko: {
+        name: "실종 반려동물 전단지 만들기",
+        description:
+          "잃어버린 강아지나 고양이 등 반려동물의 사진과 마지막 목격 장소 및 시간, 연락처를 넣어 전단지를 만드세요. 가입이나 사진 업로드 없이 한 장으로 인쇄하거나 JPG로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Pembuat Poster Haiwan Hilang",
+        description:
+          "Buat poster kehilangan anjing, kucing atau haiwan peliharaan lain dengan gambar, lokasi dan masa terakhir dilihat serta nombor telefon. Cetak satu halaman atau muat turun JPG tanpa mendaftar atau memuat naik gambar.",
+      },
+      nl: {
+        name: "Vermistposter maken voor je huisdier",
+        description:
+          "Maak een poster voor een vermiste hond, kat of ander huisdier met foto, laatste locatie, tijd en telefoonnummer. Print één pagina of download een JPG. Zonder account of upload.",
+      },
+      no: {
+        name: "Lag en savnetplakat for kjæledyr",
+        description:
+          "Lag en plakat for en savnet hund, katt eller et annet kjæledyr med bilde, siste observasjon og telefonnummer. Skriv ut én side eller last ned JPG uten registrering eller opplasting.",
+      },
+      pl: {
+        name: "Kreator ogłoszeń o zaginięciu zwierzęcia",
+        description:
+          "Stwórz plakat o zaginięciu psa, kota lub innego zwierzęcia. Dodaj zdjęcie, miejsce i czas ostatniej obserwacji oraz telefon. Wydrukuj stronę lub pobierz JPG bez rejestracji i przesyłania zdjęcia.",
+      },
+      pt: {
+        name: "Criador de cartaz de animal perdido",
+        description:
+          "Faça um cartaz de cachorro, gato ou outro animal perdido com foto, local e horário em que foi visto e telefone. Imprima uma página ou baixe um JPG sem cadastro nem envio da foto.",
+      },
+      ru: {
+        name: "Создать объявление о пропаже питомца",
+        description:
+          "Сделайте объявление о пропаже собаки, кошки или другого питомца с фото, местом и временем пропажи и телефоном. Распечатайте лист или скачайте JPG без регистрации и отправки фото на сервер.",
+      },
+      sv: {
+        name: "Gör en efterlysningsaffisch för ett saknat husdjur",
+        description:
+          "Gör en affisch för en saknad hund, katt eller ett annat husdjur med foto, senaste observation och telefonnummer. Skriv ut en sida eller ladda ned JPG utan konto eller uppladdning.",
+      },
+      th: {
+        name: "ทำใบประกาศตามหาสัตว์เลี้ยงหาย",
+        description:
+          "ทำใบประกาศตามหาสุนัข แมว หรือสัตว์เลี้ยงอื่นที่หาย ใส่รูป สถานที่และเวลาที่พบล่าสุด พร้อมเบอร์ติดต่อ พิมพ์หน้าเดียวหรือดาวน์โหลด JPG ได้โดยไม่ต้องสมัครหรืออัปโหลดรูป",
+      },
+      tr: {
+        name: "Kayıp Hayvan İlanı Hazırlama",
+        description:
+          "Kayıp kedi, köpek veya başka bir evcil hayvan için fotoğraf, son görüldüğü yer ve saat ile telefon numarasını içeren bir ilan hazırlayın. Üye olmadan ve fotoğrafı sunucuya yüklemeden tek sayfa yazdırın veya JPG indirin.",
+      },
+      vi: {
+        name: "Tạo tờ rơi tìm thú cưng đi lạc",
+        description:
+          "Làm tờ rơi tìm chó, mèo hoặc thú cưng khác đi lạc với ảnh, địa điểm, thời gian nhìn thấy lần cuối và số liên hệ. In một trang hoặc tải JPG xuống mà không cần đăng ký hay tải ảnh lên.",
+      },
+      "zh-CN": {
+        name: "寻宠启事制作工具",
+        description:
+          "用宠物照片、最后出现的时间地点和联系电话制作寻狗启事、寻猫启事或其他寻宠海报。可单页打印或下载 JPG，无需注册或上传。",
+      },
+      "zh-TW": {
+        name: "寵物協尋海報製作工具",
+        description:
+          "用寵物照片、最後出現的時間地點和聯絡電話，製作尋狗、尋貓或其他寵物走失協尋海報。可單頁列印或下載 JPG，免註冊、免上傳。",
+      },
+    },
+  },
+  {
     slug: "ltspice-raw-viewer",
     category: "developer",
     icon: "activity",

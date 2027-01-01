@@ -4453,6 +4453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lossless-audio-converter",
   },
   {
+    category: "document",
+    name: "寵物協尋海報製作工具",
+    slug: "lost-pet-flyer-maker",
+  },
+  {
     category: "developer",
     name: "LTspice RAW 波形檢視器",
     slug: "ltspice-raw-viewer",

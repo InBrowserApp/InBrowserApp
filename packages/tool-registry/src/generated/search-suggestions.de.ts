@@ -4453,6 +4453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lossless-audio-converter",
   },
   {
+    category: "document",
+    name: "Suchplakat für vermisste Haustiere erstellen",
+    slug: "lost-pet-flyer-maker",
+  },
+  {
     category: "developer",
     name: "LTspice-RAW-Betrachter für Signalverläufe",
     slug: "ltspice-raw-viewer",

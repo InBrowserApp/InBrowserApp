@@ -4453,6 +4453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lossless-audio-converter",
   },
   {
+    category: "document",
+    name: "Lost Pet Flyer Maker",
+    slug: "lost-pet-flyer-maker",
+  },
+  {
     category: "developer",
     name: "LTspice RAW Waveform Viewer",
     slug: "ltspice-raw-viewer",
