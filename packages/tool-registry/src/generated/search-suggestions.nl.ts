@@ -1554,6 +1554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Creditcardrente berekenen",
+    slug: "credit-card-interest-calculator",
+  },
+  {
+    category: "finance",
     name: "Minimumbetaling creditcard berekenen",
     slug: "credit-card-minimum-payment-calculator",
   },

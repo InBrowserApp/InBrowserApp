@@ -1,0 +1,4 @@
+{
+  "name": "Kreditkartenzinsen berechnen",
+  "description": "Schätze die Zinsen für einen Abrechnungszeitraum anhand von Jahreszins, Anfangssaldo und Buchungen. Sieh, wie frühere Rückzahlungen den durchschnittlichen Tagessaldo senken."
+}

@@ -1554,6 +1554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Beräkna ränta på kreditkort",
+    slug: "credit-card-interest-calculator",
+  },
+  {
+    category: "finance",
     name: "Beräkna minimibetalning på kreditkort",
     slug: "credit-card-minimum-payment-calculator",
   },

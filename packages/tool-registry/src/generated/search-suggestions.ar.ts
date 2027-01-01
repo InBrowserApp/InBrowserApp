@@ -1554,6 +1554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "حاسبة فوائد بطاقة الائتمان",
+    slug: "credit-card-interest-calculator",
+  },
+  {
+    category: "finance",
     name: "حاسبة الحد الأدنى لسداد بطاقة الائتمان",
     slug: "credit-card-minimum-payment-calculator",
   },

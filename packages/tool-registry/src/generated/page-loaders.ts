@@ -420,6 +420,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "cpm-calculator": () => import("@tool/cpm-calculator/page"),
   "crc-checksum-calculator": () => import("@tool/crc-checksum-calculator/page"),
   "create-fillable-pdf": () => import("@tool/create-fillable-pdf/page"),
+  "credit-card-interest-calculator": () =>
+    import("@tool/credit-card-interest-calculator/page"),
   "credit-card-minimum-payment-calculator": () =>
     import("@tool/credit-card-minimum-payment-calculator/page"),
   "credit-card-validator": () => import("@tool/credit-card-validator/page"),

@@ -1554,6 +1554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "クレジットカード利息計算機",
+    slug: "credit-card-interest-calculator",
+  },
+  {
+    category: "finance",
     name: "クレジットカード最低返済額計算機",
     slug: "credit-card-minimum-payment-calculator",
   },

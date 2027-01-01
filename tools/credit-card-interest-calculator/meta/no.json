@@ -1,0 +1,4 @@
+{
+  "name": "Beregn renter på kredittkort",
+  "description": "Anslå rentene for én fakturaperiode ut fra årsrente, startsaldo, bokførte kjøp og innbetalinger. Se hvordan tidligere innbetaling påvirker gjennomsnittlig daglig saldo."
+}

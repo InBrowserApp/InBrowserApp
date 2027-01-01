@@ -40619,6 +40619,136 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "credit-card-interest-calculator",
+    category: "finance",
+    icon: "credit-card",
+    tags: [
+      "credit card interest calculator",
+      "average daily balance",
+      "APR",
+      "finance charge",
+      "billing cycle",
+      "daily periodic rate",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة فوائد بطاقة الائتمان",
+        description:
+          "قدّر فائدة دورة فوترة واحدة من معدل الفائدة السنوي والرصيد الافتتاحي والمشتريات والدفعات المقيّدة في الحساب. تعرّف على أثر السداد المبكر في متوسط الرصيد اليومي.",
+      },
+      de: {
+        name: "Kreditkartenzinsen berechnen",
+        description:
+          "Schätze die Zinsen für einen Abrechnungszeitraum anhand von Jahreszins, Anfangssaldo und Buchungen. Sieh, wie frühere Rückzahlungen den durchschnittlichen Tagessaldo senken.",
+      },
+      en: {
+        name: "Credit Card Interest Calculator",
+        description:
+          "Estimate interest for one billing cycle using your APR, opening balance and posted purchases and payments. See how paying earlier changes your average daily balance.",
+      },
+      es: {
+        name: "Calculadora de intereses de tarjeta de crédito",
+        description:
+          "Estima los intereses de un ciclo de facturación con la tasa anual, el saldo inicial, las compras y los pagos registrados. Descubre cómo cambia el saldo promedio diario si pagas antes.",
+      },
+      fr: {
+        name: "Calculateur d’intérêts de carte de crédit",
+        description:
+          "Estimez les intérêts d’un cycle de facturation selon le taux annuel, le solde initial, les achats et les paiements comptabilisés. Voyez comment un paiement anticipé modifie le solde quotidien moyen.",
+      },
+      he: {
+        name: "מחשבון ריבית בכרטיס אשראי",
+        description:
+          "העריכו את הריבית למחזור חיוב אחד לפי הריבית השנתית, יתרת הפתיחה והרכישות והתשלומים שנרשמו בחשבון. בדקו איך תשלום מוקדם משפיע על היתרה היומית הממוצעת.",
+      },
+      hi: {
+        name: "क्रेडिट कार्ड ब्याज कैलकुलेटर",
+        description:
+          "सालाना ब्याज दर, शुरुआती बकाया और खाते में दर्ज खरीदारी व भुगतान से एक बिलिंग साइकल का ब्याज निकालें। जानें कि जल्दी भुगतान करने से औसत दैनिक बकाया कैसे बदलता है।",
+      },
+      id: {
+        name: "Kalkulator Bunga Kartu Kredit",
+        description:
+          "Perkirakan bunga satu siklus tagihan dari suku bunga tahunan, saldo awal, serta pembelian dan pembayaran yang dibukukan. Lihat pengaruh membayar lebih awal terhadap saldo harian rata-rata.",
+      },
+      it: {
+        name: "Calcolatore degli interessi sulla carta di credito",
+        description:
+          "Stima gli interessi di un periodo di fatturazione in base a tasso annuo, saldo iniziale, acquisti e pagamenti contabilizzati. Scopri come cambia il saldo medio giornaliero se paghi prima.",
+      },
+      ja: {
+        name: "クレジットカード利息計算機",
+        description:
+          "年率（APR）、期首残高、利用額と返済額の計上日から、請求期間1回分の利息を試算。返済を早めると1日あたりの平均残高がどう変わるか確認できます。",
+      },
+      ko: {
+        name: "신용카드 이자 계산기",
+        description:
+          "연이율(APR), 기초 잔액, 카드 이용액과 상환액이 반영된 날짜로 한 청구 기간의 이자를 계산하세요. 미리 갚으면 일평균 잔액이 얼마나 줄어드는지 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Faedah Kad Kredit",
+        description:
+          "Anggarkan faedah satu kitaran bil berdasarkan kadar tahunan, baki awal serta pembelian dan bayaran yang dicatatkan dalam akaun. Lihat kesan bayaran awal terhadap purata baki harian.",
+      },
+      nl: {
+        name: "Creditcardrente berekenen",
+        description:
+          "Schat de rente voor één afrekenperiode op basis van de jaarrente, het beginsaldo en geboekte aankopen en aflossingen. Bekijk hoe eerder aflossen het gemiddelde dagsaldo beïnvloedt.",
+      },
+      no: {
+        name: "Beregn renter på kredittkort",
+        description:
+          "Anslå rentene for én fakturaperiode ut fra årsrente, startsaldo, bokførte kjøp og innbetalinger. Se hvordan tidligere innbetaling påvirker gjennomsnittlig daglig saldo.",
+      },
+      pl: {
+        name: "Kalkulator odsetek od karty kredytowej",
+        description:
+          "Oszacuj odsetki za jeden cykl na podstawie oprocentowania rocznego, salda początkowego oraz zaksięgowanych zakupów i spłat. Sprawdź wpływ wcześniejszej spłaty na średnie dzienne saldo.",
+      },
+      pt: {
+        name: "Calculadora de juros do cartão de crédito",
+        description:
+          "Estime os juros de uma fatura com base na taxa anual, no saldo inicial e nas compras e pagamentos lançados. Veja como antecipar o pagamento altera o saldo médio diário.",
+      },
+      ru: {
+        name: "Калькулятор процентов по кредитной карте",
+        description:
+          "Рассчитайте проценты за расчётный период по годовой ставке, начальному долгу, покупкам и платежам. Узнайте, как досрочная оплата влияет на среднедневную задолженность.",
+      },
+      sv: {
+        name: "Beräkna ränta på kreditkort",
+        description:
+          "Uppskatta räntan för en fakturaperiod utifrån årsränta, startsaldo, bokförda köp och inbetalningar. Se hur en tidigare inbetalning påverkar det genomsnittliga dagssaldot.",
+      },
+      th: {
+        name: "เครื่องคำนวณดอกเบี้ยบัตรเครดิต",
+        description:
+          "ประเมินดอกเบี้ยบัตรเครดิตหนึ่งรอบบิลจากอัตราดอกเบี้ยต่อปี (APR) ยอดยกมา และรายการซื้อกับยอดชำระที่บันทึกแล้ว ดูว่าการจ่ายเร็วขึ้นช่วยลดยอดหนี้เฉลี่ยรายวันได้เท่าไร",
+      },
+      tr: {
+        name: "Kredi Kartı Faiz Hesaplama",
+        description:
+          "Yıllık faiz oranı, başlangıç borcu, hesaba yansıyan alışveriş ve ödemelerle bir ekstre döneminin faizini hesaplayın. Erken ödemenin günlük ortalama bakiyeye etkisini görün.",
+      },
+      vi: {
+        name: "Công cụ tính lãi thẻ tín dụng",
+        description:
+          "Ước tính tiền lãi trong một kỳ sao kê từ lãi suất năm (APR), dư nợ đầu kỳ và các khoản mua hàng, trả nợ đã hạch toán. Xem việc trả nợ sớm ảnh hưởng thế nào đến dư nợ bình quân ngày.",
+      },
+      "zh-CN": {
+        name: "信用卡利息计算器",
+        description:
+          "根据年利率（APR）、期初欠款和已入账的消费及还款，估算一个账单周期的信用卡利息。查看提前还款对日均欠款余额的影响。",
+      },
+      "zh-TW": {
+        name: "信用卡循環利息計算機",
+        description:
+          "依年利率（APR）、期初欠款和已入帳的消費及繳款，試算一期信用卡利息，了解提早繳款對平均每日欠款餘額的影響。",
+      },
+    },
+  },
+  {
     slug: "credit-card-minimum-payment-calculator",
     category: "finance",
     icon: "credit-card",

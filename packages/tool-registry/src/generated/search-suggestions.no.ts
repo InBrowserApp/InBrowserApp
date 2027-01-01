@@ -1554,6 +1554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Beregn renter på kredittkort",
+    slug: "credit-card-interest-calculator",
+  },
+  {
+    category: "finance",
     name: "Beregn minstebetaling på kredittkort",
     slug: "credit-card-minimum-payment-calculator",
   },

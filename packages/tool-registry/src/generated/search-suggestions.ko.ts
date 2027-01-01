@@ -1554,6 +1554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "신용카드 이자 계산기",
+    slug: "credit-card-interest-calculator",
+  },
+  {
+    category: "finance",
     name: "신용카드 최소 결제금액 계산기",
     slug: "credit-card-minimum-payment-calculator",
   },

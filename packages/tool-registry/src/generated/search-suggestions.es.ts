@@ -1554,6 +1554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calculadora de intereses de tarjeta de crédito",
+    slug: "credit-card-interest-calculator",
+  },
+  {
+    category: "finance",
     name: "Calculadora de pago mínimo de tarjeta de crédito",
     slug: "credit-card-minimum-payment-calculator",
   },

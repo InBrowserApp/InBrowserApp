@@ -28522,6 +28522,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "credit-card-interest-calculator",
+    language: "ar",
+  },
+  {
+    slug: "credit-card-interest-calculator",
+    language: "de",
+  },
+  {
+    slug: "credit-card-interest-calculator",
+    language: "en",
+  },
+  {
+    slug: "credit-card-interest-calculator",
+    language: "es",
+  },
+  {
+    slug: "credit-card-interest-calculator",
+    language: "fr",
+  },
+  {
+    slug: "credit-card-interest-calculator",
+    language: "he",
+  },
+  {
+    slug: "credit-card-interest-calculator",
+    language: "hi",
+  },
+  {
+    slug: "credit-card-interest-calculator",
+    language: "id",
+  },
+  {
+    slug: "credit-card-interest-calculator",
+    language: "it",
+  },
+  {
+    slug: "credit-card-interest-calculator",
+    language: "ja",
+  },
+  {
+    slug: "credit-card-interest-calculator",
+    language: "ko",
+  },
+  {
+    slug: "credit-card-interest-calculator",
+    language: "ms",
+  },
+  {
+    slug: "credit-card-interest-calculator",
+    language: "nl",
+  },
+  {
+    slug: "credit-card-interest-calculator",
+    language: "no",
+  },
+  {
+    slug: "credit-card-interest-calculator",
+    language: "pl",
+  },
+  {
+    slug: "credit-card-interest-calculator",
+    language: "pt",
+  },
+  {
+    slug: "credit-card-interest-calculator",
+    language: "ru",
+  },
+  {
+    slug: "credit-card-interest-calculator",
+    language: "sv",
+  },
+  {
+    slug: "credit-card-interest-calculator",
+    language: "th",
+  },
+  {
+    slug: "credit-card-interest-calculator",
+    language: "tr",
+  },
+  {
+    slug: "credit-card-interest-calculator",
+    language: "vi",
+  },
+  {
+    slug: "credit-card-interest-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "credit-card-interest-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "credit-card-minimum-payment-calculator",
     language: "ar",
   },

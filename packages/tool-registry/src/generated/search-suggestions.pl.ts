@@ -1554,6 +1554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator odsetek od karty kredytowej",
+    slug: "credit-card-interest-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator minimalnej spłaty karty kredytowej",
     slug: "credit-card-minimum-payment-calculator",
   },

@@ -1554,6 +1554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kredi Kartı Faiz Hesaplama",
+    slug: "credit-card-interest-calculator",
+  },
+  {
+    category: "finance",
     name: "Kredi Kartı Asgari Ödeme Hesaplama",
     slug: "credit-card-minimum-payment-calculator",
   },
