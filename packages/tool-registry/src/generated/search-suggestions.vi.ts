@@ -5698,6 +5698,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "permutation-combination-calculator",
   },
   {
+    category: "science",
+    name: "Công cụ tính dinh dưỡng thức ăn chó mèo theo chất khô",
+    slug: "pet-food-dry-matter-calculator",
+  },
+  {
     category: "network",
     name: "Trình tạo khóa PGP",
     slug: "pgp-key-generator",

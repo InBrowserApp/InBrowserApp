@@ -5698,6 +5698,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "permutation-combination-calculator",
   },
   {
+    category: "science",
+    name: "Beräkna torrsubstans i hund- och kattmat",
+    slug: "pet-food-dry-matter-calculator",
+  },
+  {
     category: "network",
     name: "PGP-nyckelgenerator",
     slug: "pgp-key-generator",

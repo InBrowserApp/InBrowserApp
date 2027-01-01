@@ -5698,6 +5698,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "permutation-combination-calculator",
   },
   {
+    category: "science",
+    name: "Pet Food Dry Matter Calculator",
+    slug: "pet-food-dry-matter-calculator",
+  },
+  {
     category: "network",
     name: "PGP Key Generator",
     slug: "pgp-key-generator",

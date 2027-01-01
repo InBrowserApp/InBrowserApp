@@ -148635,6 +148635,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "pet-food-dry-matter-calculator",
+    category: "science",
+    icon: "paw-print",
+    tags: [
+      "pet food dry matter calculator",
+      "dry matter basis",
+      "as fed to dry matter",
+      "dog food comparison",
+      "cat food comparison",
+      "guaranteed analysis",
+      "wet food",
+      "kibble",
+      "crude protein",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة المادة الجافة في طعام القطط والكلاب",
+        description:
+          "قارن الطعام الرطب والجاف للقطط والكلاب على أساس المادة الجافة. استخدم رطوبة الطعام المدوّنة على العبوة لتحويل نسب البروتين والدهون والألياف والرماد والكالسيوم والفوسفور.",
+      },
+      de: {
+        name: "Trockenmasse bei Hunde- und Katzenfutter berechnen",
+        description:
+          "Vergleiche Nass- und Trockenfutter für Hunde oder Katzen. Rechne Protein, Fett, Fasern, Asche, Calcium und Phosphor mit dem Feuchtegehalt auf die Trockenmasse um.",
+      },
+      en: {
+        name: "Pet Food Dry Matter Calculator",
+        description:
+          "Compare wet and dry dog or cat food on a dry matter basis. Convert as-fed protein, fat, fiber, ash, calcium and phosphorus percentages using label moisture.",
+      },
+      es: {
+        name: "Calculadora de materia seca de alimentos para mascotas",
+        description:
+          "Compara alimentos húmedos y secos para perros o gatos. Usa la humedad de la etiqueta para calcular los porcentajes de proteína, grasa, fibra, cenizas, calcio y fósforo sobre materia seca.",
+      },
+      fr: {
+        name: "Calculateur de matière sèche des aliments pour animaux",
+        description:
+          "Comparez pâtées et croquettes sur matière sèche. Utilisez le taux d’humidité indiqué pour convertir les pourcentages de protéines, lipides, fibres, cendres, calcium et phosphore.",
+      },
+      he: {
+        name: "מחשבון חומר יבש במזון לכלבים ולחתולים",
+        description:
+          "השוו מזון רטוב ויבש לכלבים ולחתולים על בסיס חומר יבש. המירו את אחוזי החלבון, השומן, הסיבים, האפר, הסידן והזרחן לפי אחוז הלחות שעל התווית.",
+      },
+      hi: {
+        name: "पालतू पशु आहार का ड्राई मैटर कैलकुलेटर",
+        description:
+          "कुत्तों और बिल्लियों के गीले और सूखे आहार की तुलना शुष्क पदार्थ के आधार पर करें। लेबल पर दी नमी से प्रोटीन, वसा, फ़ाइबर, राख, कैल्शियम और फ़ॉस्फ़ोरस के प्रतिशत बदलें।",
+      },
+      id: {
+        name: "Kalkulator Bahan Kering Makanan Kucing dan Anjing",
+        description:
+          "Bandingkan makanan basah dan kering untuk kucing atau anjing berdasarkan bahan kering. Gunakan kadar air pada label untuk mengonversi persentase protein, lemak, serat, abu, kalsium, dan fosfor.",
+      },
+      it: {
+        name: "Calcolatore della sostanza secca negli alimenti per animali",
+        description:
+          "Confronta alimenti umidi e secchi per cani e gatti. Usa l’umidità in etichetta per convertire le percentuali di proteine, grassi, fibre, ceneri, calcio e fosforo sulla sostanza secca.",
+      },
+      ja: {
+        name: "ペットフードの乾物換算計算機",
+        description:
+          "犬・猫用のウェットフードとドライフードを乾物ベースで比較。表示された水分量から、たんぱく質、脂肪、繊維、灰分、カルシウム、リンの割合を乾物換算します。",
+      },
+      ko: {
+        name: "반려동물 사료 건물 기준 계산기",
+        description:
+          "강아지와 고양이의 습식·건식 사료를 건물 기준으로 비교하세요. 포장에 표시된 수분 함량으로 단백질, 지방, 섬유, 회분, 칼슘, 인의 비율을 수분을 뺀 기준으로 환산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Bahan Kering Makanan Kucing dan Anjing",
+        description:
+          "Bandingkan makanan basah dan kering untuk kucing atau anjing berdasarkan bahan kering. Gunakan kelembapan pada label untuk menukar peratus protein, lemak, serat, abu, kalsium dan fosforus.",
+      },
+      nl: {
+        name: "Droge stof in honden- en kattenvoer berekenen",
+        description:
+          "Vergelijk natvoer en droogvoer voor honden of katten op basis van droge stof. Reken eiwit, vet, vezels, as, calcium en fosfor om met het vochtgehalte op het etiket.",
+      },
+      no: {
+        name: "Beregn tørrstoff i hunde- og kattemat",
+        description:
+          "Sammenlign våtfôr og tørrfôr til hund eller katt på tørrstoffbasis. Regn om protein, fett, fiber, aske, kalsium og fosfor med vanninnholdet på etiketten.",
+      },
+      pl: {
+        name: "Kalkulator suchej masy karmy dla psa i kota",
+        description:
+          "Porównaj mokrą i suchą karmę w przeliczeniu na suchą masę. Użyj wilgotności z etykiety, aby przeliczyć zawartość białka, tłuszczu, włókna, popiołu, wapnia i fosforu.",
+      },
+      pt: {
+        name: "Calculadora de matéria seca da ração",
+        description:
+          "Compare rações úmidas e secas para cães e gatos. Use a umidade do rótulo para calcular os percentuais de proteína, gordura, fibra, cinzas, cálcio e fósforo na matéria seca.",
+      },
+      ru: {
+        name: "Калькулятор сухого вещества корма для собак и кошек",
+        description:
+          "Сравните влажный и сухой корм в пересчёте на сухое вещество. По влажности на упаковке пересчитайте доли белка, жира, клетчатки, золы, кальция и фосфора.",
+      },
+      sv: {
+        name: "Beräkna torrsubstans i hund- och kattmat",
+        description:
+          "Jämför våtfoder och torrfoder för hund eller katt utifrån torrsubstansen. Räkna om protein, fett, fibrer, aska, kalcium och fosfor med vattenhalten på etiketten.",
+      },
+      th: {
+        name: "เครื่องคำนวณสารอาหารสัตว์เลี้ยงบนฐานวัตถุแห้ง",
+        description:
+          "เปรียบเทียบอาหารสุนัขหรือแมวแบบเปียกกับแบบแห้ง ใช้ค่าความชื้นบนฉลากเพื่อแปลงเปอร์เซ็นต์โปรตีน ไขมัน เยื่อใย เถ้า แคลเซียม และฟอสฟอรัสเป็นค่าบนฐานวัตถุแห้ง",
+      },
+      tr: {
+        name: "Kedi ve Köpek Maması Kuru Madde Hesaplayıcı",
+        description:
+          "Yaş ve kuru mamaları kuru madde üzerinden karşılaştırın. Etiketteki nem oranıyla protein, yağ, lif, kül, kalsiyum ve fosfor yüzdelerini kuru maddeye göre hesaplayın.",
+      },
+      vi: {
+        name: "Công cụ tính dinh dưỡng thức ăn chó mèo theo chất khô",
+        description:
+          "So sánh thức ăn ướt và khô cho chó mèo. Dùng độ ẩm trên nhãn để quy đổi tỷ lệ protein, chất béo, chất xơ, tro, canxi và phốt pho sang tỷ lệ theo chất khô.",
+      },
+      "zh-CN": {
+        name: "宠物食品干物质换算器",
+        description:
+          "按干物质基准比较猫粮或狗粮的湿粮和干粮。根据标签上的水分含量，将含水原样中的蛋白质、脂肪、纤维、灰分、钙和磷换算为干物质百分比。",
+      },
+      "zh-TW": {
+        name: "寵物食品乾物質計算機",
+        description:
+          "以乾物質為基準，比較貓狗乾糧與濕食。依包裝標示的水分含量，將含水狀態下的蛋白質、脂肪、纖維、灰分、鈣和磷換算成占乾物質的百分比。",
+      },
+    },
+  },
+  {
     slug: "pgp-key-generator",
     category: "network",
     secondaryCategories: ["crypto"],
