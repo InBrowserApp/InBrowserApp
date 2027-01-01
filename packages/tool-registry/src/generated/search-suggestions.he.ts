@@ -6434,6 +6434,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "מחשבון מצולע משוכלל",
+    slug: "regular-polygon-calculator",
+  },
+  {
+    category: "math",
     name: "מחשבון סיכון יחסי ויחס סיכויים",
     slug: "relative-risk-calculator",
   },

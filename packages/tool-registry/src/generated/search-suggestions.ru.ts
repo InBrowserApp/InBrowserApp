@@ -6434,6 +6434,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Калькулятор правильного многоугольника",
+    slug: "regular-polygon-calculator",
+  },
+  {
+    category: "math",
     name: "Калькулятор относительного риска и отношения шансов",
     slug: "relative-risk-calculator",
   },

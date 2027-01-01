@@ -6434,6 +6434,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "정다각형 계산기",
+    slug: "regular-polygon-calculator",
+  },
+  {
+    category: "math",
     name: "상대위험도 및 오즈비 계산기",
     slug: "relative-risk-calculator",
   },

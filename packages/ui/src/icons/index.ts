@@ -13,6 +13,7 @@ export {
   RotateCw,
   Dot,
   DraftingCompass,
+  Hexagon,
   Grid2X2,
   MoveUpRight,
   Triangle,

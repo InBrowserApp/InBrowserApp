@@ -6434,6 +6434,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "เครื่องคำนวณรูปหลายเหลี่ยมด้านเท่ามุมเท่า",
+    slug: "regular-polygon-calculator",
+  },
+  {
+    category: "math",
     name: "เครื่องคำนวณความเสี่ยงสัมพัทธ์และอัตราส่วนออดส์",
     slug: "relative-risk-calculator",
   },

@@ -6434,6 +6434,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator Segi Banyak Beraturan",
+    slug: "regular-polygon-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator Risiko Relatif dan Rasio Odds",
     slug: "relative-risk-calculator",
   },

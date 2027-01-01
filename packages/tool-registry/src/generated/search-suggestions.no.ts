@@ -6434,6 +6434,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator for regulære mangekanter",
+    slug: "regular-polygon-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator for relativ risiko og oddsratio",
     slug: "relative-risk-calculator",
   },

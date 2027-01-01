@@ -6434,6 +6434,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calculadora de polígonos regulares",
+    slug: "regular-polygon-calculator",
+  },
+  {
+    category: "math",
     name: "Calculadora de risco relativo e odds ratio",
     slug: "relative-risk-calculator",
   },

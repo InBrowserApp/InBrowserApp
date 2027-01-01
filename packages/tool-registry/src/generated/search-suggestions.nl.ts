@@ -6434,6 +6434,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Regelmatige veelhoek berekenen",
+    slug: "regular-polygon-calculator",
+  },
+  {
+    category: "math",
     name: "Calculator voor relatief risico en oddsratio",
     slug: "relative-risk-calculator",
   },

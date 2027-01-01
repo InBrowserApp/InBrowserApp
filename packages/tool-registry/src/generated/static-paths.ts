@@ -118314,6 +118314,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "regular-polygon-calculator",
+    language: "ar",
+  },
+  {
+    slug: "regular-polygon-calculator",
+    language: "de",
+  },
+  {
+    slug: "regular-polygon-calculator",
+    language: "en",
+  },
+  {
+    slug: "regular-polygon-calculator",
+    language: "es",
+  },
+  {
+    slug: "regular-polygon-calculator",
+    language: "fr",
+  },
+  {
+    slug: "regular-polygon-calculator",
+    language: "he",
+  },
+  {
+    slug: "regular-polygon-calculator",
+    language: "hi",
+  },
+  {
+    slug: "regular-polygon-calculator",
+    language: "id",
+  },
+  {
+    slug: "regular-polygon-calculator",
+    language: "it",
+  },
+  {
+    slug: "regular-polygon-calculator",
+    language: "ja",
+  },
+  {
+    slug: "regular-polygon-calculator",
+    language: "ko",
+  },
+  {
+    slug: "regular-polygon-calculator",
+    language: "ms",
+  },
+  {
+    slug: "regular-polygon-calculator",
+    language: "nl",
+  },
+  {
+    slug: "regular-polygon-calculator",
+    language: "no",
+  },
+  {
+    slug: "regular-polygon-calculator",
+    language: "pl",
+  },
+  {
+    slug: "regular-polygon-calculator",
+    language: "pt",
+  },
+  {
+    slug: "regular-polygon-calculator",
+    language: "ru",
+  },
+  {
+    slug: "regular-polygon-calculator",
+    language: "sv",
+  },
+  {
+    slug: "regular-polygon-calculator",
+    language: "th",
+  },
+  {
+    slug: "regular-polygon-calculator",
+    language: "tr",
+  },
+  {
+    slug: "regular-polygon-calculator",
+    language: "vi",
+  },
+  {
+    slug: "regular-polygon-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "regular-polygon-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "relative-risk-calculator",
     language: "ar",
   },

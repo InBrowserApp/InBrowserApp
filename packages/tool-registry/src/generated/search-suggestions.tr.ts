@@ -6434,6 +6434,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Düzgün Çokgen Hesaplama",
+    slug: "regular-polygon-calculator",
+  },
+  {
+    category: "math",
     name: "Göreli Risk ve Odds Oranı Hesaplayıcı",
     slug: "relative-risk-calculator",
   },

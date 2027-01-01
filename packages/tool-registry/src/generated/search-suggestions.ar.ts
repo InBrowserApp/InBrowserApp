@@ -6434,6 +6434,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "حاسبة المضلّع المنتظم",
+    slug: "regular-polygon-calculator",
+  },
+  {
+    category: "math",
     name: "حاسبة الخطر النسبي ونسبة الأرجحية",
     slug: "relative-risk-calculator",
   },

@@ -173554,6 +173554,147 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedTools: ["text-diff", "text-line-sorter"],
   },
   {
+    slug: "regular-polygon-calculator",
+    category: "math",
+    icon: "hexagon",
+    tags: [
+      "regular polygon calculator",
+      "hexagon",
+      "pentagon",
+      "octagon",
+      "apothem",
+      "circumradius",
+      "area",
+      "perimeter",
+      "interior angle",
+      "miter angle",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة المضلّع المنتظم",
+        description:
+          "احسب مساحة المضلّع المنتظم ومحيطه وطول ضلعه ونصفَي قطر الدائرتين الداخلية والمحيطة من قياس واحد. اعرض الرسم والزوايا الداخلية وزاوية ضبط المنشار.",
+      },
+      de: {
+        name: "Regelmäßiges Vieleck berechnen",
+        description:
+          "Berechne Fläche, Umfang, Seitenlänge, Inkreis- und Umkreisradius eines regelmäßigen Vielecks aus einem Maß. Mit Zeichnung, Innenwinkel und Gehrungswinkel.",
+      },
+      en: {
+        name: "Regular Polygon Calculator",
+        description:
+          "Find the area, perimeter, side length, apothem and circumradius of a regular polygon from one measurement. See a diagram, interior angles and miter settings.",
+      },
+      es: {
+        name: "Calculadora de polígonos regulares",
+        description:
+          "Calcula el área, el perímetro, el lado, la apotema y el radio circunscrito a partir de una medida. Consulta el dibujo, los ángulos interiores y el ajuste de la ingletadora.",
+      },
+      fr: {
+        name: "Calculateur de polygone régulier",
+        description:
+          "Calculez l’aire, le périmètre, le côté, l’apothème et le rayon du cercle circonscrit à partir d’une mesure. Consultez le schéma, les angles intérieurs et le réglage de la scie à onglet.",
+      },
+      he: {
+        name: "מחשבון מצולע משוכלל",
+        description:
+          "חשבו שטח, היקף, אורך צלע ורדיוס של המעגל החסום והמעגל החוסם במצולע משוכלל לפי מידה אחת. צפו בתרשים, בזוויות הפנימיות ובזווית לכיוון המסור.",
+      },
+      hi: {
+        name: "समबहुभुज कैलकुलेटर",
+        description:
+          "एक माप से समबहुभुज का क्षेत्रफल, परिमाप, भुजा की लंबाई, अंतःत्रिज्या और परित्रिज्या निकालें। चित्र, आंतरिक कोण और माइटर आरी की सेटिंग देखें।",
+      },
+      id: {
+        name: "Kalkulator Segi Banyak Beraturan",
+        description:
+          "Hitung luas, keliling, panjang sisi, apotema, dan jari-jari lingkaran luar poligon beraturan dari satu ukuran. Lihat gambar, sudut dalam, dan setelan sudut gergaji.",
+      },
+      it: {
+        name: "Calcolatore per poligoni regolari",
+        description:
+          "Calcola area, perimetro, lato, apotema e raggio della circonferenza circoscritta da una sola misura. Consulta il disegno, gli angoli interni e la regolazione della troncatrice.",
+      },
+      ja: {
+        name: "正多角形計算機",
+        description:
+          "辺の数と既知の寸法を1つ入力して、正多角形の面積、周長、辺の長さ、内接円と外接円の半径を計算。図とともに内角や留め切りの設定角度も確認できます。",
+      },
+      ko: {
+        name: "정다각형 계산기",
+        description:
+          "변의 개수와 알고 있는 값 하나로 정다각형의 넓이, 둘레, 한 변의 길이, 내접원과 외접원의 반지름을 계산하세요. 도형과 함께 내각과 연귀절단 각도도 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Poligon Sekata",
+        description:
+          "Kira luas, perimeter, panjang sisi, apotem dan jejari bulatan luar poligon sekata daripada satu ukuran. Lihat rajah, sudut pedalaman dan tetapan sudut gergaji.",
+      },
+      nl: {
+        name: "Regelmatige veelhoek berekenen",
+        description:
+          "Bereken de oppervlakte, omtrek, zijde, apothema en straal van de omgeschreven cirkel van een regelmatige veelhoek uit één maat. Bekijk de figuur, binnenhoek en verstekhoek.",
+      },
+      no: {
+        name: "Kalkulator for regulære mangekanter",
+        description:
+          "Beregn areal, omkrets, sidelengde og radiene til innskrevet og omskrevet sirkel ut fra ett mål i en regulær mangekant. Se figur, innvendig vinkel og gjæringsvinkel.",
+      },
+      pl: {
+        name: "Kalkulator wielokąta foremnego",
+        description:
+          "Oblicz pole, obwód, długość boku i promienie okręgów wpisanego i opisanego na podstawie jednego wymiaru. Zobacz rysunek, kąt wewnętrzny i ustawienie ukośnicy.",
+      },
+      pt: {
+        name: "Calculadora de polígonos regulares",
+        description:
+          "Calcule área, perímetro, lado, apótema e raio da circunferência circunscrita a partir de uma medida. Veja o desenho, os ângulos internos e o ajuste da serra de esquadria.",
+      },
+      ru: {
+        name: "Калькулятор правильного многоугольника",
+        description:
+          "Рассчитайте площадь, периметр, сторону, апофему и радиус описанной окружности по одному размеру. На странице есть чертёж, внутренний угол и угол поворота пилы.",
+      },
+      sv: {
+        name: "Beräkna en regelbunden månghörning",
+        description:
+          "Beräkna area, omkrets, sidlängd, inradie och omskriven cirkels radie för en regelbunden polygon utifrån ett mått. Se figur, innervinkel och geringsvinkel.",
+      },
+      th: {
+        name: "เครื่องคำนวณรูปหลายเหลี่ยมด้านเท่ามุมเท่า",
+        description:
+          "ระบุจำนวนด้านและค่าที่ทราบหนึ่งค่าเพื่อหาพื้นที่ ความยาวรอบรูป ความยาวด้าน รัศมีวงกลมแนบในและวงกลมล้อมรอบ พร้อมดูแผนภาพ มุมภายใน และมุมตั้งเลื่อยตัดกรอบ",
+      },
+      tr: {
+        name: "Düzgün Çokgen Hesaplama",
+        description:
+          "Tek bir ölçüyle düzgün çokgenin alanını, çevresini, kenar uzunluğunu, iç teğet ve çevrel çember yarıçaplarını hesaplayın. Şekli, iç açıları ve gönye kesim ayarını inceleyin.",
+      },
+      vi: {
+        name: "Công cụ tính đa giác đều",
+        description:
+          "Nhập số cạnh và một số đo để tính diện tích, chu vi, độ dài cạnh, bán kính đường tròn nội tiếp và ngoại tiếp của đa giác đều. Xem hình minh họa, góc trong và góc chỉnh máy cưa.",
+      },
+      "zh-CN": {
+        name: "正多边形计算器",
+        description:
+          "输入边数和一个已知量，计算正多边形的面积、周长、边长、边心距和外接圆半径。查看几何示意图、内角和锯台斜切角。",
+      },
+      "zh-TW": {
+        name: "正多邊形計算機",
+        description:
+          "輸入邊數和一項已知數值，計算正多邊形的面積、周長、邊長、邊心距和外接圓半徑。查看幾何示意圖、內角和鋸台斜切角。",
+      },
+    },
+    relatedGroups: ["numeric-calculations"],
+    relatedTools: [
+      "circle-calculator",
+      "triangle-calculator",
+      "dynamic-geometry",
+      "polygon-area-perimeter-calculator",
+    ],
+  },
+  {
     slug: "relative-risk-calculator",
     category: "math",
     icon: "table-2",
@@ -406604,6 +406745,147 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
     },
     relatedGroups: ["text-cleanup"],
     relatedTools: ["text-diff", "text-line-sorter"],
+  },
+  "regular-polygon-calculator": {
+    slug: "regular-polygon-calculator",
+    category: "math",
+    icon: "hexagon",
+    tags: [
+      "regular polygon calculator",
+      "hexagon",
+      "pentagon",
+      "octagon",
+      "apothem",
+      "circumradius",
+      "area",
+      "perimeter",
+      "interior angle",
+      "miter angle",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة المضلّع المنتظم",
+        description:
+          "احسب مساحة المضلّع المنتظم ومحيطه وطول ضلعه ونصفَي قطر الدائرتين الداخلية والمحيطة من قياس واحد. اعرض الرسم والزوايا الداخلية وزاوية ضبط المنشار.",
+      },
+      de: {
+        name: "Regelmäßiges Vieleck berechnen",
+        description:
+          "Berechne Fläche, Umfang, Seitenlänge, Inkreis- und Umkreisradius eines regelmäßigen Vielecks aus einem Maß. Mit Zeichnung, Innenwinkel und Gehrungswinkel.",
+      },
+      en: {
+        name: "Regular Polygon Calculator",
+        description:
+          "Find the area, perimeter, side length, apothem and circumradius of a regular polygon from one measurement. See a diagram, interior angles and miter settings.",
+      },
+      es: {
+        name: "Calculadora de polígonos regulares",
+        description:
+          "Calcula el área, el perímetro, el lado, la apotema y el radio circunscrito a partir de una medida. Consulta el dibujo, los ángulos interiores y el ajuste de la ingletadora.",
+      },
+      fr: {
+        name: "Calculateur de polygone régulier",
+        description:
+          "Calculez l’aire, le périmètre, le côté, l’apothème et le rayon du cercle circonscrit à partir d’une mesure. Consultez le schéma, les angles intérieurs et le réglage de la scie à onglet.",
+      },
+      he: {
+        name: "מחשבון מצולע משוכלל",
+        description:
+          "חשבו שטח, היקף, אורך צלע ורדיוס של המעגל החסום והמעגל החוסם במצולע משוכלל לפי מידה אחת. צפו בתרשים, בזוויות הפנימיות ובזווית לכיוון המסור.",
+      },
+      hi: {
+        name: "समबहुभुज कैलकुलेटर",
+        description:
+          "एक माप से समबहुभुज का क्षेत्रफल, परिमाप, भुजा की लंबाई, अंतःत्रिज्या और परित्रिज्या निकालें। चित्र, आंतरिक कोण और माइटर आरी की सेटिंग देखें।",
+      },
+      id: {
+        name: "Kalkulator Segi Banyak Beraturan",
+        description:
+          "Hitung luas, keliling, panjang sisi, apotema, dan jari-jari lingkaran luar poligon beraturan dari satu ukuran. Lihat gambar, sudut dalam, dan setelan sudut gergaji.",
+      },
+      it: {
+        name: "Calcolatore per poligoni regolari",
+        description:
+          "Calcola area, perimetro, lato, apotema e raggio della circonferenza circoscritta da una sola misura. Consulta il disegno, gli angoli interni e la regolazione della troncatrice.",
+      },
+      ja: {
+        name: "正多角形計算機",
+        description:
+          "辺の数と既知の寸法を1つ入力して、正多角形の面積、周長、辺の長さ、内接円と外接円の半径を計算。図とともに内角や留め切りの設定角度も確認できます。",
+      },
+      ko: {
+        name: "정다각형 계산기",
+        description:
+          "변의 개수와 알고 있는 값 하나로 정다각형의 넓이, 둘레, 한 변의 길이, 내접원과 외접원의 반지름을 계산하세요. 도형과 함께 내각과 연귀절단 각도도 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Poligon Sekata",
+        description:
+          "Kira luas, perimeter, panjang sisi, apotem dan jejari bulatan luar poligon sekata daripada satu ukuran. Lihat rajah, sudut pedalaman dan tetapan sudut gergaji.",
+      },
+      nl: {
+        name: "Regelmatige veelhoek berekenen",
+        description:
+          "Bereken de oppervlakte, omtrek, zijde, apothema en straal van de omgeschreven cirkel van een regelmatige veelhoek uit één maat. Bekijk de figuur, binnenhoek en verstekhoek.",
+      },
+      no: {
+        name: "Kalkulator for regulære mangekanter",
+        description:
+          "Beregn areal, omkrets, sidelengde og radiene til innskrevet og omskrevet sirkel ut fra ett mål i en regulær mangekant. Se figur, innvendig vinkel og gjæringsvinkel.",
+      },
+      pl: {
+        name: "Kalkulator wielokąta foremnego",
+        description:
+          "Oblicz pole, obwód, długość boku i promienie okręgów wpisanego i opisanego na podstawie jednego wymiaru. Zobacz rysunek, kąt wewnętrzny i ustawienie ukośnicy.",
+      },
+      pt: {
+        name: "Calculadora de polígonos regulares",
+        description:
+          "Calcule área, perímetro, lado, apótema e raio da circunferência circunscrita a partir de uma medida. Veja o desenho, os ângulos internos e o ajuste da serra de esquadria.",
+      },
+      ru: {
+        name: "Калькулятор правильного многоугольника",
+        description:
+          "Рассчитайте площадь, периметр, сторону, апофему и радиус описанной окружности по одному размеру. На странице есть чертёж, внутренний угол и угол поворота пилы.",
+      },
+      sv: {
+        name: "Beräkna en regelbunden månghörning",
+        description:
+          "Beräkna area, omkrets, sidlängd, inradie och omskriven cirkels radie för en regelbunden polygon utifrån ett mått. Se figur, innervinkel och geringsvinkel.",
+      },
+      th: {
+        name: "เครื่องคำนวณรูปหลายเหลี่ยมด้านเท่ามุมเท่า",
+        description:
+          "ระบุจำนวนด้านและค่าที่ทราบหนึ่งค่าเพื่อหาพื้นที่ ความยาวรอบรูป ความยาวด้าน รัศมีวงกลมแนบในและวงกลมล้อมรอบ พร้อมดูแผนภาพ มุมภายใน และมุมตั้งเลื่อยตัดกรอบ",
+      },
+      tr: {
+        name: "Düzgün Çokgen Hesaplama",
+        description:
+          "Tek bir ölçüyle düzgün çokgenin alanını, çevresini, kenar uzunluğunu, iç teğet ve çevrel çember yarıçaplarını hesaplayın. Şekli, iç açıları ve gönye kesim ayarını inceleyin.",
+      },
+      vi: {
+        name: "Công cụ tính đa giác đều",
+        description:
+          "Nhập số cạnh và một số đo để tính diện tích, chu vi, độ dài cạnh, bán kính đường tròn nội tiếp và ngoại tiếp của đa giác đều. Xem hình minh họa, góc trong và góc chỉnh máy cưa.",
+      },
+      "zh-CN": {
+        name: "正多边形计算器",
+        description:
+          "输入边数和一个已知量，计算正多边形的面积、周长、边长、边心距和外接圆半径。查看几何示意图、内角和锯台斜切角。",
+      },
+      "zh-TW": {
+        name: "正多邊形計算機",
+        description:
+          "輸入邊數和一項已知數值，計算正多邊形的面積、周長、邊長、邊心距和外接圓半徑。查看幾何示意圖、內角和鋸台斜切角。",
+      },
+    },
+    relatedGroups: ["numeric-calculations"],
+    relatedTools: [
+      "circle-calculator",
+      "triangle-calculator",
+      "dynamic-geometry",
+      "polygon-area-perimeter-calculator",
+    ],
   },
   "relative-risk-calculator": {
     slug: "relative-risk-calculator",

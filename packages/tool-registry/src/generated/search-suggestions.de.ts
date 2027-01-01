@@ -6434,6 +6434,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Regelmäßiges Vieleck berechnen",
+    slug: "regular-polygon-calculator",
+  },
+  {
+    category: "math",
     name: "Rechner für relatives Risiko und Odds Ratio",
     slug: "relative-risk-calculator",
   },
