@@ -1910,6 +1910,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/speed-distance-time-calculator/page"),
   "speed-of-sound-calculator": () =>
     import("@tool/speed-of-sound-calculator/page"),
+  "spelling-worksheet-generator": () =>
+    import("@tool/spelling-worksheet-generator/page"),
   "spf-record-validator": () => import("@tool/spf-record-validator/page"),
   "split-excel-by-column": () => import("@tool/split-excel-by-column/page"),
   "split-pdf-pages-in-half": () => import("@tool/split-pdf-pages-in-half/page"),

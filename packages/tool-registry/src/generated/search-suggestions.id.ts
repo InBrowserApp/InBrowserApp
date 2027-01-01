@@ -7208,6 +7208,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "speed-of-sound-calculator",
   },
   {
+    category: "document",
+    name: "Pembuat Lembar Latihan Ejaan dan Dikte",
+    slug: "spelling-worksheet-generator",
+  },
+  {
     category: "network",
     name: "Pemeriksa Sintaks Record SPF",
     slug: "spf-record-validator",

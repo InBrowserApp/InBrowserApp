@@ -7208,6 +7208,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "speed-of-sound-calculator",
   },
   {
+    category: "document",
+    name: "वर्तनी अभ्यास और श्रुतलेख की वर्कशीट बनाएँ",
+    slug: "spelling-worksheet-generator",
+  },
+  {
     category: "network",
     name: "SPF रिकॉर्ड सिंटैक्स चेकर",
     slug: "spf-record-validator",
