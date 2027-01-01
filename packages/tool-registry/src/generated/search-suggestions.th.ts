@@ -7538,6 +7538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "table-tennis-scoreboard",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณขนาดผ้าปูโต๊ะ",
+    slug: "tablecloth-size-calculator",
+  },
+  {
     category: "text",
     name: "แปลงแท็บเป็นช่องว่าง",
     slug: "tabs-to-spaces-converter",

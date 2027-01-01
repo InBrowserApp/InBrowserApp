@@ -7538,6 +7538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "table-tennis-scoreboard",
   },
   {
+    category: "math",
+    name: "Beregn størrelsen på duken",
+    slug: "tablecloth-size-calculator",
+  },
+  {
     category: "text",
     name: "Gjør om tabulatorer til mellomrom",
     slug: "tabs-to-spaces-converter",

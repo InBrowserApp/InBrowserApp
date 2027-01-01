@@ -7538,6 +7538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "table-tennis-scoreboard",
   },
   {
+    category: "math",
+    name: "मेज़पोश का साइज़ कैलकुलेटर",
+    slug: "tablecloth-size-calculator",
+  },
+  {
     category: "text",
     name: "टैब और स्पेस कनवर्टर",
     slug: "tabs-to-spaces-converter",

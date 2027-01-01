@@ -7538,6 +7538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "table-tennis-scoreboard",
   },
   {
+    category: "math",
+    name: "Calculateur de taille de nappe",
+    slug: "tablecloth-size-calculator",
+  },
+  {
     category: "text",
     name: "Convertir les tabulations en espaces",
     slug: "tabs-to-spaces-converter",

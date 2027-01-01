@@ -7538,6 +7538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "table-tennis-scoreboard",
   },
   {
+    category: "math",
+    name: "Masa Örtüsü Ölçüsü Hesaplama",
+    slug: "tablecloth-size-calculator",
+  },
+  {
     category: "text",
     name: "Sekmeleri Boşluğa Dönüştürme",
     slug: "tabs-to-spaces-converter",

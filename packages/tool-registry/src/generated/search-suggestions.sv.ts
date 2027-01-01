@@ -7538,6 +7538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "table-tennis-scoreboard",
   },
   {
+    category: "math",
+    name: "Beräkna storlek på bordsduk",
+    slug: "tablecloth-size-calculator",
+  },
+  {
     category: "text",
     name: "Omvandla tabbar till mellanslag",
     slug: "tabs-to-spaces-converter",

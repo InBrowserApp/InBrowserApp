@@ -7538,6 +7538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "table-tennis-scoreboard",
   },
   {
+    category: "math",
+    name: "Maat van je tafelkleed berekenen",
+    slug: "tablecloth-size-calculator",
+  },
+  {
     category: "text",
     name: "Tabs naar spaties omzetten",
     slug: "tabs-to-spaces-converter",

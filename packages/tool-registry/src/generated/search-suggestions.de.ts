@@ -7538,6 +7538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "table-tennis-scoreboard",
   },
   {
+    category: "math",
+    name: "Tischdeckengröße berechnen",
+    slug: "tablecloth-size-calculator",
+  },
+  {
     category: "text",
     name: "Tabulatoren in Leerzeichen umwandeln",
     slug: "tabs-to-spaces-converter",

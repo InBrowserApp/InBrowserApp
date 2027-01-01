@@ -7538,6 +7538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "table-tennis-scoreboard",
   },
   {
+    category: "math",
+    name: "Kalkulator rozmiaru obrusu",
+    slug: "tablecloth-size-calculator",
+  },
+  {
     category: "text",
     name: "Zamiana tabulatorów na spacje",
     slug: "tabs-to-spaces-converter",

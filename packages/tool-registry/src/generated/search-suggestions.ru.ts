@@ -7538,6 +7538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "table-tennis-scoreboard",
   },
   {
+    category: "math",
+    name: "Калькулятор размера скатерти",
+    slug: "tablecloth-size-calculator",
+  },
+  {
     category: "text",
     name: "Замена табуляции пробелами",
     slug: "tabs-to-spaces-converter",
