@@ -5738,6 +5738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "piano-chord-finder",
   },
   {
+    category: "games",
+    name: "Papan Skor Pickleball",
+    slug: "pickleball-scoreboard",
+  },
+  {
     category: "math",
     name: "Kalkulator Mat Bingkai Gambar",
     slug: "picture-frame-mat-calculator",

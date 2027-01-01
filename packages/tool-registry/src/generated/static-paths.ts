@@ -105526,6 +105526,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "pickleball-scoreboard",
+    language: "ar",
+  },
+  {
+    slug: "pickleball-scoreboard",
+    language: "de",
+  },
+  {
+    slug: "pickleball-scoreboard",
+    language: "en",
+  },
+  {
+    slug: "pickleball-scoreboard",
+    language: "es",
+  },
+  {
+    slug: "pickleball-scoreboard",
+    language: "fr",
+  },
+  {
+    slug: "pickleball-scoreboard",
+    language: "he",
+  },
+  {
+    slug: "pickleball-scoreboard",
+    language: "hi",
+  },
+  {
+    slug: "pickleball-scoreboard",
+    language: "id",
+  },
+  {
+    slug: "pickleball-scoreboard",
+    language: "it",
+  },
+  {
+    slug: "pickleball-scoreboard",
+    language: "ja",
+  },
+  {
+    slug: "pickleball-scoreboard",
+    language: "ko",
+  },
+  {
+    slug: "pickleball-scoreboard",
+    language: "ms",
+  },
+  {
+    slug: "pickleball-scoreboard",
+    language: "nl",
+  },
+  {
+    slug: "pickleball-scoreboard",
+    language: "no",
+  },
+  {
+    slug: "pickleball-scoreboard",
+    language: "pl",
+  },
+  {
+    slug: "pickleball-scoreboard",
+    language: "pt",
+  },
+  {
+    slug: "pickleball-scoreboard",
+    language: "ru",
+  },
+  {
+    slug: "pickleball-scoreboard",
+    language: "sv",
+  },
+  {
+    slug: "pickleball-scoreboard",
+    language: "th",
+  },
+  {
+    slug: "pickleball-scoreboard",
+    language: "tr",
+  },
+  {
+    slug: "pickleball-scoreboard",
+    language: "vi",
+  },
+  {
+    slug: "pickleball-scoreboard",
+    language: "zh-CN",
+  },
+  {
+    slug: "pickleball-scoreboard",
+    language: "zh-TW",
+  },
+  {
     slug: "picture-frame-mat-calculator",
     language: "ar",
   },

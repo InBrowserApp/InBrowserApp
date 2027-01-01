@@ -1500,6 +1500,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "phrase-frequency-counter": () =>
     import("@tool/phrase-frequency-counter/page"),
   "piano-chord-finder": () => import("@tool/piano-chord-finder/page"),
+  "pickleball-scoreboard": () => import("@tool/pickleball-scoreboard/page"),
   "picture-frame-mat-calculator": () =>
     import("@tool/picture-frame-mat-calculator/page"),
   "picture-spacing-calculator": () =>

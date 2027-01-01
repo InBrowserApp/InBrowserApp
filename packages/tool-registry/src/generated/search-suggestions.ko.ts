@@ -5738,6 +5738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "piano-chord-finder",
   },
   {
+    category: "games",
+    name: "피클볼 점수판",
+    slug: "pickleball-scoreboard",
+  },
+  {
     category: "math",
     name: "액자 매트 치수 계산기",
     slug: "picture-frame-mat-calculator",

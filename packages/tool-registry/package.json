@@ -1154,6 +1154,7 @@
     "@tool/photon-energy-calculator": "workspace:*",
     "@tool/phrase-frequency-counter": "workspace:*",
     "@tool/piano-chord-finder": "workspace:*",
+    "@tool/pickleball-scoreboard": "workspace:*",
     "@tool/picture-frame-mat-calculator": "workspace:*",
     "@tool/picture-spacing-calculator": "workspace:*",
     "@tool/pie-chart-maker": "workspace:*",
