@@ -5884,6 +5884,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "حاسبة مدة تشغيل مضخة المسبح",
+    slug: "pool-pump-run-time-calculator",
+  },
+  {
+    category: "math",
     name: "حاسبة ملح المسبح",
     slug: "pool-salt-calculator",
   },

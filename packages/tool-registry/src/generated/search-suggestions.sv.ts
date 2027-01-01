@@ -5884,6 +5884,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Beräkna poolpumpens drifttid",
+    slug: "pool-pump-run-time-calculator",
+  },
+  {
+    category: "math",
     name: "Saltkalkylator för pool",
     slug: "pool-salt-calculator",
   },

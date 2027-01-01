@@ -5884,6 +5884,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "泳池水泵运行时间计算器",
+    slug: "pool-pump-run-time-calculator",
+  },
+  {
+    category: "math",
     name: "泳池加盐量计算器",
     slug: "pool-salt-calculator",
   },

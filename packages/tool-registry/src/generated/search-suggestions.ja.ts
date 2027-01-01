@@ -5884,6 +5884,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "プール循環ポンプの運転時間計算機",
+    slug: "pool-pump-run-time-calculator",
+  },
+  {
+    category: "math",
     name: "プールの塩投入量計算機",
     slug: "pool-salt-calculator",
   },

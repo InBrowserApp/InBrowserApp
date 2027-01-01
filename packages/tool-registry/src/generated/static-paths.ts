@@ -108194,6 +108194,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "pool-pump-run-time-calculator",
+    language: "ar",
+  },
+  {
+    slug: "pool-pump-run-time-calculator",
+    language: "de",
+  },
+  {
+    slug: "pool-pump-run-time-calculator",
+    language: "en",
+  },
+  {
+    slug: "pool-pump-run-time-calculator",
+    language: "es",
+  },
+  {
+    slug: "pool-pump-run-time-calculator",
+    language: "fr",
+  },
+  {
+    slug: "pool-pump-run-time-calculator",
+    language: "he",
+  },
+  {
+    slug: "pool-pump-run-time-calculator",
+    language: "hi",
+  },
+  {
+    slug: "pool-pump-run-time-calculator",
+    language: "id",
+  },
+  {
+    slug: "pool-pump-run-time-calculator",
+    language: "it",
+  },
+  {
+    slug: "pool-pump-run-time-calculator",
+    language: "ja",
+  },
+  {
+    slug: "pool-pump-run-time-calculator",
+    language: "ko",
+  },
+  {
+    slug: "pool-pump-run-time-calculator",
+    language: "ms",
+  },
+  {
+    slug: "pool-pump-run-time-calculator",
+    language: "nl",
+  },
+  {
+    slug: "pool-pump-run-time-calculator",
+    language: "no",
+  },
+  {
+    slug: "pool-pump-run-time-calculator",
+    language: "pl",
+  },
+  {
+    slug: "pool-pump-run-time-calculator",
+    language: "pt",
+  },
+  {
+    slug: "pool-pump-run-time-calculator",
+    language: "ru",
+  },
+  {
+    slug: "pool-pump-run-time-calculator",
+    language: "sv",
+  },
+  {
+    slug: "pool-pump-run-time-calculator",
+    language: "th",
+  },
+  {
+    slug: "pool-pump-run-time-calculator",
+    language: "tr",
+  },
+  {
+    slug: "pool-pump-run-time-calculator",
+    language: "vi",
+  },
+  {
+    slug: "pool-pump-run-time-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "pool-pump-run-time-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "pool-salt-calculator",
     language: "ar",
   },

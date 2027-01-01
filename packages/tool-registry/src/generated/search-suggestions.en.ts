@@ -5884,6 +5884,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Pool Pump Run Time Calculator",
+    slug: "pool-pump-run-time-calculator",
+  },
+  {
+    category: "math",
     name: "Pool Salt Calculator",
     slug: "pool-salt-calculator",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ tính thời gian chạy máy bơm hồ bơi",
+  "description": "Tính thời gian tuần hoàn một vòng từ thể tích nước trong hồ và lưu lượng bơm đo được. Tính cả thời gian đã lên lịch ở tốc độ khác để biết cần chạy thêm bao nhiêu giờ, phút."
+}

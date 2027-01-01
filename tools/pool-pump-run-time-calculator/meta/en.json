@@ -1,0 +1,4 @@
+{
+  "name": "Pool Pump Run Time Calculator",
+  "description": "Calculate pool turnover time from pool volume and measured pump flow. Include a fixed run at another speed and see how many hours and minutes remain."
+}

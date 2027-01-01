@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator czasu pracy pompy basenowej",
+  "description": "Oblicz czas jednego obiegu wody na podstawie objętości basenu i zmierzonego przepływu. Uwzględnij pracę na innych obrotach i sprawdź, ile godzin i minut pozostało."
+}

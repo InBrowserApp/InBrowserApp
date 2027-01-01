@@ -5884,6 +5884,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "מחשבון זמן הפעלת משאבת בריכה",
+    slug: "pool-pump-run-time-calculator",
+  },
+  {
+    category: "math",
     name: "מחשבון מלח לבריכה",
     slug: "pool-salt-calculator",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator Waktu Operasi Pompa Kolam Renang",
+  "description": "Hitung waktu satu siklus sirkulasi dari volume kolam dan debit pompa terukur. Sertakan jadwal tetap pada kecepatan lain untuk melihat sisa waktu dalam jam dan menit."
+}

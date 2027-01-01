@@ -1,0 +1,4 @@
+{
+  "name": "Beregn driftstid for bassengpumpen",
+  "description": "Beregn sirkulasjonstiden ut fra bassengvolum og målt vannføring. Ta med en fast driftsperiode ved et annet turtall og se hvor mange timer og minutter som gjenstår."
+}

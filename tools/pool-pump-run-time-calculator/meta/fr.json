@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de temps de filtration de piscine",
+  "description": "Calculez la durée d’un cycle de filtration selon le volume du bassin et le débit mesuré. Ajoutez une plage fixe à une autre vitesse pour obtenir le temps restant en heures et minutes."
+}
