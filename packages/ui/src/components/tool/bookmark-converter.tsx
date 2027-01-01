@@ -19,7 +19,7 @@ type BookmarkMessages = Required<FileDropPickerLabels> & {
   folder: string
   title: string
 }
-const action = "h-auto min-h-10 whitespace-normal"
+const action = "h-auto min-h-10 max-w-full whitespace-normal wrap-anywhere"
 export function BookmarkConverter({
   lang,
   messages: m,
@@ -85,7 +85,7 @@ export function BookmarkConverter({
             ) : (
               <p role="status">{m.busy}</p>
             )}
-            <div className="flex flex-wrap gap-2">
+            <div className="flex min-w-0 flex-wrap gap-2">
               <Button
                 className={action}
                 variant="ghost"

@@ -1,0 +1,4 @@
+{
+  "name": "Hämta flikar från en Firefox-session",
+  "description": "Ta fram adresser till öppna flikar ur en säkerhetskopia som recovery.jsonlz4. Granska sidor per fönster och ladda ner bokmärken som HTML utan att ersätta din Firefox-session."
+}

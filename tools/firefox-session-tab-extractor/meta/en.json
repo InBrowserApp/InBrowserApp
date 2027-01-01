@@ -1,0 +1,4 @@
+{
+  "name": "Firefox Session Tab Extractor",
+  "description": "Recover open tab URLs from a Firefox session backup such as recovery.jsonlz4. Preview pages by window and download HTML bookmarks without replacing your session."
+}

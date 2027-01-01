@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Choisir un fichier de session Firefox",
+  "changeFile": "Changer de fichier",
+  "dropHint": "ou déposez une sauvegarde de session ici",
+  "privacy": "Le fichier reste dans ce navigateur. L’outil n’ouvre aucun onglet et ne charge aucune icône.",
+  "example": "Essayer un exemple",
+  "clear": "Effacer",
+  "download": "Télécharger les marque-pages en HTML",
+  "busy": "Lecture des onglets…",
+  "error": "Choisissez une sauvegarde de session Firefox comme recovery.jsonlz4. Les sauvegardes de marque-pages ne sont pas prises en charge ici.",
+  "large": "Essayez une session plus petite. La limite de 32 MiB s’applique avant et après décompression. Les fichiers très complexes peuvent aussi dépasser la limite.",
+  "empty": "Aucun onglet ouvert compatible trouvé. Essayez une session contenant des pages HTTP ou HTTPS.",
+  "total": "Onglets récupérés",
+  "skipped": "Onglets ignorés",
+  "preview": "Les 20 premiers onglets sont affichés. Le fichier HTML contient tous les onglets ouverts compatibles.",
+  "folder": "Fenêtre",
+  "title": "Titre de la page"
+}

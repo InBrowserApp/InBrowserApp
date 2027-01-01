@@ -1,0 +1,4 @@
+{
+  "name": "Firefox Oturumundan Sekme Adreslerini Çıkarma",
+  "description": "recovery.jsonlz4 gibi bir Firefox oturum yedeğinden açık sekmelerin adreslerini alın. Bağlantıları pencere bazında inceleyin ve oturumunuzu değiştirmeden yer imlerini HTML olarak indirin."
+}

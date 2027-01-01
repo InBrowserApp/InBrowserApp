@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Firefox oturum dosyası seç",
+  "changeFile": "Dosyayı değiştir",
+  "dropHint": "veya bir oturum yedeğini buraya bırakın",
+  "privacy": "Dosyanız bu tarayıcıda kalır. Araç sekme açmaz ve simge yüklemez.",
+  "example": "Örneği dene",
+  "clear": "Temizle",
+  "download": "Yer imlerini HTML olarak indir",
+  "busy": "Sekmeler okunuyor…",
+  "error": "recovery.jsonlz4 gibi bir Firefox oturum yedeği seçin. Yer imi yedekleri burada kullanılamaz.",
+  "large": "Daha küçük bir oturum deneyin. Dosya boyutu hem sıkıştırılmış hem de açılmış hâlde en fazla 32 MiB olabilir. Çok karmaşık dosyalar da sınırı aşabilir.",
+  "empty": "Desteklenen açık sekme bulunamadı. HTTP veya HTTPS sayfaları içeren bir oturum deneyin.",
+  "total": "Kurtarılan sekmeler",
+  "skipped": "Atlanan sekmeler",
+  "preview": "İlk 20 sekme gösteriliyor. HTML dosyası desteklenen tüm açık sekmeleri içerir.",
+  "folder": "Pencere",
+  "title": "Sayfa başlığı"
+}

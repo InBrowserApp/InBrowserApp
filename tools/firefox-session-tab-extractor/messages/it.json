@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Scegli un file di sessione Firefox",
+  "changeFile": "Cambia file",
+  "dropHint": "oppure trascina qui un backup della sessione",
+  "privacy": "Il file rimane in questo browser. Lo strumento non apre schede né carica icone.",
+  "example": "Prova un esempio",
+  "clear": "Cancella",
+  "download": "Scarica segnalibri in HTML",
+  "busy": "Lettura delle schede…",
+  "error": "Scegli un backup della sessione Firefox come recovery.jsonlz4. I backup dei segnalibri non sono compatibili.",
+  "large": "Prova con una sessione più piccola. Il limite di 32 MiB vale sia prima sia dopo la decompressione. Anche i file molto complessi possono superare il limite.",
+  "empty": "Nessuna scheda aperta compatibile. Prova con una sessione che contenga pagine HTTP o HTTPS.",
+  "total": "Schede recuperate",
+  "skipped": "Schede ignorate",
+  "preview": "Sono visibili le prime 20 schede. Il file HTML include tutte le schede aperte compatibili.",
+  "folder": "Finestra",
+  "title": "Titolo della pagina"
+}

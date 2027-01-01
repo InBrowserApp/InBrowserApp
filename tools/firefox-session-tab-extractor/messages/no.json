@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Velg øktfil fra Firefox",
+  "changeFile": "Bytt fil",
+  "dropHint": "eller slipp en sikkerhetskopi av økten her",
+  "privacy": "Filen blir i denne nettleseren. Verktøyet åpner ingen faner og laster ikke inn ikoner.",
+  "example": "Prøv et eksempel",
+  "clear": "Tøm",
+  "download": "Last ned bokmerker som HTML",
+  "busy": "Leser faner…",
+  "error": "Velg en sikkerhetskopi av en Firefox-økt, for eksempel recovery.jsonlz4. En sikkerhetskopi av bokmerker fungerer ikke her.",
+  "large": "Prøv en mindre økt. Grensen er 32 MiB både før og etter utpakking. Svært komplekse filer kan også overskride grensen.",
+  "empty": "Fant ingen åpne faner som støttes. Prøv en økt med HTTP- eller HTTPS-sider.",
+  "total": "Faner hentet ut",
+  "skipped": "Faner hoppet over",
+  "preview": "De første 20 fanene vises. HTML-filen inneholder alle åpne faner som støttes.",
+  "folder": "Vindu",
+  "title": "Sidetittel"
+}

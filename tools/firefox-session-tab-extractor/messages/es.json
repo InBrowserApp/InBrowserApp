@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Elegir archivo de sesión de Firefox",
+  "changeFile": "Cambiar archivo",
+  "dropHint": "o suelta aquí una copia de seguridad de la sesión",
+  "privacy": "El archivo se queda en este navegador. La herramienta no abre pestañas ni carga iconos.",
+  "example": "Probar un ejemplo",
+  "clear": "Borrar",
+  "download": "Descargar marcadores en HTML",
+  "busy": "Leyendo pestañas…",
+  "error": "Elige una copia de sesión de Firefox como recovery.jsonlz4. Las copias de marcadores no sirven aquí.",
+  "large": "Prueba con una sesión más pequeña. El límite es de 32 MiB tanto antes como después de la descompresión. Los archivos muy complejos también pueden superar el límite.",
+  "empty": "No se han encontrado pestañas abiertas compatibles. Prueba con una sesión que contenga páginas HTTP o HTTPS.",
+  "total": "Pestañas recuperadas",
+  "skipped": "Pestañas omitidas",
+  "preview": "Se muestran las primeras 20 pestañas. El HTML incluye todas las pestañas abiertas compatibles.",
+  "folder": "Ventana",
+  "title": "Título de la página"
+}

@@ -2773,6 +2773,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "firefox-bookmarks-to-html-converter",
   },
   {
+    category: "web",
+    name: "חילוץ קישורי לשוניות מהפעלה של Firefox",
+    slug: "firefox-session-tab-extractor",
+  },
+  {
     category: "math",
     name: "מחשבון קורד לעצי הסקה",
     slug: "firewood-cord-calculator",

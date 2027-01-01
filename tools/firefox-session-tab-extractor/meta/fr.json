@@ -1,0 +1,4 @@
+{
+  "name": "Extracteur d’onglets de session Firefox",
+  "description": "Retrouvez les URL des onglets ouverts dans une sauvegarde de session Firefox comme recovery.jsonlz4. Consultez-les par fenêtre et téléchargez les marque-pages en HTML sans remplacer la session en cours."
+}

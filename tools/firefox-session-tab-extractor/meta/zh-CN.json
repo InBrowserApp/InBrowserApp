@@ -1,0 +1,4 @@
+{
+  "name": "Firefox 会话标签页提取器",
+  "description": "从 recovery.jsonlz4 等 Firefox 会话备份中找回当时打开的标签页网址。按窗口预览页面并下载 HTML 书签，无需替换当前会话。"
+}

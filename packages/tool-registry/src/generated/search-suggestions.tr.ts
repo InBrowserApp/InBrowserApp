@@ -2773,6 +2773,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "firefox-bookmarks-to-html-converter",
   },
   {
+    category: "web",
+    name: "Firefox Oturumundan Sekme Adreslerini Çıkarma",
+    slug: "firefox-session-tab-extractor",
+  },
+  {
     category: "math",
     name: "Yakacak Odun Hacmi Hesaplama",
     slug: "firewood-cord-calculator",

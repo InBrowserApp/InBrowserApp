@@ -4,7 +4,7 @@ import {
   type Result,
 } from "@workspace/ui/lib/bookmark-html"
 export type { Result }
-import { unpack } from "./moz-lz4"
+import { unpack } from "@workspace/ui/lib/moz-lz4"
 const maxSize = 20 * 1024 * 1024
 export async function convert(file: Blob): Promise<Result> {
   if (file.size > maxSize) return { error: "large" }

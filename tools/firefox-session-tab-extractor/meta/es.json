@@ -1,0 +1,4 @@
+{
+  "name": "Extractor de pestañas de sesiones de Firefox",
+  "description": "Recupera las URL de las pestañas abiertas desde una copia de sesión de Firefox como recovery.jsonlz4. Revísalas por ventana y descarga los marcadores en HTML sin sustituir tu sesión."
+}

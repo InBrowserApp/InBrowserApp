@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Välj en sessionsfil från Firefox",
+  "changeFile": "Byt fil",
+  "dropHint": "eller släpp en säkerhetskopia av sessionen här",
+  "privacy": "Filen stannar i den här webbläsaren. Verktyget öppnar inga flikar och hämtar inga ikoner.",
+  "example": "Prova ett exempel",
+  "clear": "Rensa",
+  "download": "Ladda ner bokmärken som HTML",
+  "busy": "Läser flikar…",
+  "error": "Välj en säkerhetskopia av en Firefox-session, till exempel recovery.jsonlz4. En säkerhetskopia av bokmärken fungerar inte här.",
+  "large": "Prova en mindre session. Gränsen är 32 MiB både före och efter uppackning. Även mycket komplexa filer kan överskrida gränsen.",
+  "empty": "Hittade inga öppna flikar som stöds. Prova en session med HTTP- eller HTTPS-sidor.",
+  "total": "Hittade flikar",
+  "skipped": "Överhoppade flikar",
+  "preview": "De första 20 flikarna visas. HTML-filen innehåller alla öppna flikar som stöds.",
+  "folder": "Fönster",
+  "title": "Sidtitel"
+}

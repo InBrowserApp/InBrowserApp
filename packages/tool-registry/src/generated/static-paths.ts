@@ -50970,6 +50970,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "firefox-session-tab-extractor",
+    language: "ar",
+  },
+  {
+    slug: "firefox-session-tab-extractor",
+    language: "de",
+  },
+  {
+    slug: "firefox-session-tab-extractor",
+    language: "en",
+  },
+  {
+    slug: "firefox-session-tab-extractor",
+    language: "es",
+  },
+  {
+    slug: "firefox-session-tab-extractor",
+    language: "fr",
+  },
+  {
+    slug: "firefox-session-tab-extractor",
+    language: "he",
+  },
+  {
+    slug: "firefox-session-tab-extractor",
+    language: "hi",
+  },
+  {
+    slug: "firefox-session-tab-extractor",
+    language: "id",
+  },
+  {
+    slug: "firefox-session-tab-extractor",
+    language: "it",
+  },
+  {
+    slug: "firefox-session-tab-extractor",
+    language: "ja",
+  },
+  {
+    slug: "firefox-session-tab-extractor",
+    language: "ko",
+  },
+  {
+    slug: "firefox-session-tab-extractor",
+    language: "ms",
+  },
+  {
+    slug: "firefox-session-tab-extractor",
+    language: "nl",
+  },
+  {
+    slug: "firefox-session-tab-extractor",
+    language: "no",
+  },
+  {
+    slug: "firefox-session-tab-extractor",
+    language: "pl",
+  },
+  {
+    slug: "firefox-session-tab-extractor",
+    language: "pt",
+  },
+  {
+    slug: "firefox-session-tab-extractor",
+    language: "ru",
+  },
+  {
+    slug: "firefox-session-tab-extractor",
+    language: "sv",
+  },
+  {
+    slug: "firefox-session-tab-extractor",
+    language: "th",
+  },
+  {
+    slug: "firefox-session-tab-extractor",
+    language: "tr",
+  },
+  {
+    slug: "firefox-session-tab-extractor",
+    language: "vi",
+  },
+  {
+    slug: "firefox-session-tab-extractor",
+    language: "zh-CN",
+  },
+  {
+    slug: "firefox-session-tab-extractor",
+    language: "zh-TW",
+  },
+  {
     slug: "firewood-cord-calculator",
     language: "ar",
   },

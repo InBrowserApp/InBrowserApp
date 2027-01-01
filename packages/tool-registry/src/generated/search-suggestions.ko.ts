@@ -2773,6 +2773,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "firefox-bookmarks-to-html-converter",
   },
   {
+    category: "web",
+    name: "Firefox 세션 탭 주소 추출기",
+    slug: "firefox-session-tab-extractor",
+  },
+  {
     category: "math",
     name: "장작 부피 계산기",
     slug: "firewood-cord-calculator",

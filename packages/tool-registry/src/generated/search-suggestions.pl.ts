@@ -2773,6 +2773,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "firefox-bookmarks-to-html-converter",
   },
   {
+    category: "web",
+    name: "Odzyskiwanie adresów kart z sesji Firefoksa",
+    slug: "firefox-session-tab-extractor",
+  },
+  {
     category: "math",
     name: "Kalkulator objętości drewna opałowego",
     slug: "firewood-cord-calculator",

@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Chọn tệp phiên Firefox",
+  "changeFile": "Đổi tệp",
+  "dropHint": "hoặc thả bản sao lưu phiên vào đây",
+  "privacy": "Tệp chỉ được xử lý trong trình duyệt này. Công cụ không mở thẻ hay tải biểu tượng.",
+  "example": "Thử ví dụ",
+  "clear": "Xóa",
+  "download": "Tải dấu trang HTML",
+  "busy": "Đang đọc các thẻ…",
+  "error": "Chọn bản sao lưu phiên Firefox như recovery.jsonlz4. Công cụ này không hỗ trợ bản sao lưu dấu trang.",
+  "large": "Hãy thử tệp phiên nhỏ hơn. Dung lượng trước và sau khi giải nén đều không được vượt quá 32 MiB. Tệp có cấu trúc quá phức tạp cũng có thể vượt giới hạn xử lý.",
+  "empty": "Không tìm thấy thẻ đang mở nào được hỗ trợ. Hãy thử phiên có trang HTTP hoặc HTTPS.",
+  "total": "Thẻ đã trích xuất",
+  "skipped": "Thẻ đã bỏ qua",
+  "preview": "Chỉ xem trước 20 thẻ đầu tiên. Tệp HTML chứa tất cả các thẻ đang mở được hỗ trợ.",
+  "folder": "Cửa sổ",
+  "title": "Tiêu đề trang"
+}

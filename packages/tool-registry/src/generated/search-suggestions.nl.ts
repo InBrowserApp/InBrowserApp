@@ -2773,6 +2773,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "firefox-bookmarks-to-html-converter",
   },
   {
+    category: "web",
+    name: "Tabbladen uit een Firefox-sessie halen",
+    slug: "firefox-session-tab-extractor",
+  },
+  {
     category: "math",
     name: "Volume van haardhout berekenen",
     slug: "firewood-cord-calculator",

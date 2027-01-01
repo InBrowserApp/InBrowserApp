@@ -2773,6 +2773,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "firefox-bookmarks-to-html-converter",
   },
   {
+    category: "web",
+    name: "เครื่องมือดึง URL ของแท็บจากเซสชัน Firefox",
+    slug: "firefox-session-tab-extractor",
+  },
+  {
     category: "math",
     name: "เครื่องคำนวณคอร์ดฟืน",
     slug: "firewood-cord-calculator",

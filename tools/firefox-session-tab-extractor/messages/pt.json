@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Escolher arquivo de sessão do Firefox",
+  "changeFile": "Trocar arquivo",
+  "dropHint": "ou solte aqui um backup da sessão",
+  "privacy": "O arquivo fica neste navegador. A ferramenta não abre abas nem carrega ícones.",
+  "example": "Testar um exemplo",
+  "clear": "Limpar",
+  "download": "Baixar favoritos em HTML",
+  "busy": "Lendo abas…",
+  "error": "Escolha um backup de sessão do Firefox como recovery.jsonlz4. Backups de favoritos não funcionam aqui.",
+  "large": "Tente uma sessão menor. O limite de 32 MiB vale antes e depois da descompactação. Arquivos muito complexos também podem ultrapassar o limite.",
+  "empty": "Nenhuma aba aberta compatível encontrada. Tente uma sessão com páginas HTTP ou HTTPS.",
+  "total": "Abas recuperadas",
+  "skipped": "Abas ignoradas",
+  "preview": "A prévia mostra as primeiras 20 abas. O HTML inclui todas as abas abertas compatíveis.",
+  "folder": "Janela",
+  "title": "Título da página"
+}

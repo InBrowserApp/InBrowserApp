@@ -1,0 +1,4 @@
+{
+  "name": "Tabbladen uit een Firefox-sessie halen",
+  "description": "Haal URL’s van open tabbladen uit een kopie van een Firefox-sessie zoals recovery.jsonlz4. Bekijk de pagina’s per venster en download HTML-bladwijzers zonder je sessie te vervangen."
+}
