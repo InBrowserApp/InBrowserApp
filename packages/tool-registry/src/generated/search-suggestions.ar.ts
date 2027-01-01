@@ -5738,6 +5738,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "piano-chord-finder",
   },
   {
+    category: "games",
+    name: "لوحة نتائج البيكل بول",
+    slug: "pickleball-scoreboard",
+  },
+  {
     category: "math",
     name: "حاسبة باسبارتو الإطار",
     slug: "picture-frame-mat-calculator",

@@ -1,10 +1,11 @@
 import { useEffect, useState } from "react"
-import { initial, restore, type Match } from "./core/match"
-
-const storageKey = "tools:table-tennis-scoreboard"
-export function useMatchSession() {
-  const [state, set] = useState<Match | null>(null)
-  const [previous, remember] = useState<Match | null>(null)
+export function useMatchSession<T extends object>(
+  storageKey: string,
+  initial: T,
+  restore: (raw: string | null) => T
+) {
+  const [state, set] = useState<T | null>(null)
+  const [previous, remember] = useState<T | null>(null)
   const [unavailable, setUnavailable] = useState(false)
   useEffect(() => {
     if (unavailable) return
@@ -23,7 +24,7 @@ export function useMatchSession() {
     }
     window.addEventListener("pageshow", resume)
     return () => window.removeEventListener("pageshow", resume)
-  }, [unavailable])
+  }, [storageKey, initial, restore, unavailable])
   useEffect(() => {
     if (!state || unavailable) return
     try {
@@ -31,7 +32,7 @@ export function useMatchSession() {
     } catch {
       setUnavailable(true)
     }
-  }, [state, unavailable])
+  }, [storageKey, state, unavailable])
 
   return { state, set, previous, remember, unavailable }
 }

@@ -149696,6 +149696,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "pickleball-scoreboard",
+    category: "games",
+    icon: "pickleball",
+    tags: [
+      "pickleball scoreboard",
+      "pickleball score keeper",
+      "side-out scoring",
+      "pickleball doubles",
+      "pickleball singles",
+      "server number",
+      "service rotation",
+    ],
+    locales: {
+      ar: {
+        name: "لوحة نتائج البيكل بول",
+        description:
+          "تابع نتيجة الفردي أو الزوجي بالنظام التقليدي الذي يمنح النقاط للمرسل فقط. اضغط على الفائز بكل تبادل لمعرفة المرسل التالي وجهة الإرسال والنتيجة التي تُعلَن.",
+      },
+      de: {
+        name: "Pickleball-Anzeigetafel",
+        description:
+          "Zähle im Einzel oder Doppel nach der klassischen Side-out-Regel. Tippe an, wer den Ballwechsel gewinnt. Du siehst, wer von wo aufschlägt und welchen Spielstand du ansagst.",
+      },
+      en: {
+        name: "Pickleball Scoreboard",
+        description:
+          "Keep score in singles or doubles with traditional side-out scoring. Tap the rally winner to see who serves next, which side to serve from and the score to call.",
+      },
+      es: {
+        name: "Marcador de pickleball",
+        description:
+          "Lleva el marcador de individuales o dobles con puntuación tradicional. Toca a quien gane el rally para ver quién saca, desde qué lado y qué marcador anunciar.",
+      },
+      fr: {
+        name: "Tableau de score de pickleball",
+        description:
+          "Comptez les points en simple ou en double avec le décompte traditionnel. Touchez le gagnant de l’échange pour voir qui sert, de quel côté et quel score annoncer.",
+      },
+      he: {
+        name: "לוח תוצאות פיקלבול",
+        description:
+          "עקבו אחר התוצאה ביחידים או בזוגות בשיטת הניקוד המסורתית שבה רק הצד המגיש צובר נקודות. לחצו על המנצח בכל מהלך כדי לראות מי מגיש, מאיזה צד ומה התוצאה להכרזה.",
+      },
+      hi: {
+        name: "पिकलबॉल स्कोरबोर्ड",
+        description:
+          "पारंपरिक साइड-आउट नियम से सिंगल्स या डबल्स का स्कोर रखें। हर रैली के विजेता पर टैप करके देखें कि अगली सर्विस कौन और कहाँ से करेगा और क्या स्कोर बोलना है।",
+      },
+      id: {
+        name: "Papan Skor Pickleball",
+        description:
+          "Catat skor tunggal atau ganda dengan sistem side-out tradisional. Ketuk pemenang reli untuk melihat siapa yang melakukan servis berikutnya, dari sisi mana, dan skor yang harus disebutkan.",
+      },
+      it: {
+        name: "Segnapunti per il pickleball",
+        description:
+          "Tieni il punteggio tradizionale in singolo o in doppio. Tocca chi vince lo scambio per vedere chi serve, da quale lato e quale punteggio annunciare.",
+      },
+      ja: {
+        name: "ピックルボールのスコアボード",
+        description:
+          "シングルスとダブルスに対応し、従来のサイドアウト方式で得点を記録。ラリーに勝った側をタップすると、次のサーバー、サーブ位置、コールするスコアを確認できます。",
+      },
+      ko: {
+        name: "피클볼 점수판",
+        description:
+          "단식과 복식 점수를 전통적인 사이드아웃 방식으로 기록하세요. 랠리에서 이긴 쪽을 누르면 다음 서버와 서브 위치, 불러야 할 점수를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Papan Skor Pickleball",
+        description:
+          "Catat skor perseorangan atau beregu dengan sistem side-out tradisional. Ketik pemenang rali untuk melihat siapa yang akan membuat servis, dari sebelah mana dan skor yang perlu disebut.",
+      },
+      nl: {
+        name: "Pickleballscorebord",
+        description:
+          "Houd de stand bij in het enkel- of dubbelspel met de klassieke side-outtelling. Tik de winnaar van de rally aan en zie wie waar serveert en welke stand je omroept.",
+      },
+      no: {
+        name: "Resultattavle for pickleball",
+        description:
+          "Hold styr på stillingen i single eller double med tradisjonell poengtelling. Trykk på vinneren av ballvekslingen og se hvem som server, fra hvilken side og hva du skal rope ut.",
+      },
+      pl: {
+        name: "Tablica wyników do pickleballu",
+        description:
+          "Licz punkty w singlu lub deblu według tradycyjnych zasad. Wskaż zwycięzcę wymiany i sprawdź, kto serwuje, z której strony oraz jaki wynik podać przed serwisem.",
+      },
+      pt: {
+        name: "Placar de pickleball",
+        description:
+          "Marque os pontos em simples ou duplas com a pontuação tradicional. Toque em quem venceu o rali para ver quem saca, de que lado e qual placar anunciar.",
+      },
+      ru: {
+        name: "Табло для пиклбола",
+        description:
+          "Ведите счёт в одиночной или парной игре по классическим правилам. Нажмите на победителя розыгрыша, чтобы узнать, кто и откуда подаёт и какой счёт объявить.",
+      },
+      sv: {
+        name: "Resultattavla för pickleball",
+        description:
+          "Håll koll på ställningen i singel eller dubbel med traditionell poängräkning. Tryck på den som vinner bollen och se vem som servar, från vilken sida och vad du ska ropa ut.",
+      },
+      th: {
+        name: "กระดานคะแนนพิคเคิลบอล",
+        description:
+          "นับคะแนนพิคเคิลบอลประเภทเดี่ยวหรือคู่แบบไซด์เอาต์ แตะฝั่งที่ชนะแต่ละแรลลีเพื่อดูว่าใครเสิร์ฟต่อ เสิร์ฟจากฝั่งไหน และต้องขานคะแนนอย่างไร",
+      },
+      tr: {
+        name: "Pickleball Skor Tablosu",
+        description:
+          "Teklerde veya çiftlerde geleneksel yöntemle skor tutun. Ralliyi kazanana dokunarak sırada kimin hangi taraftan servis atacağını ve okunacak skoru görün.",
+      },
+      vi: {
+        name: "Bảng điểm pickleball",
+        description:
+          "Ghi điểm pickleball đơn hoặc đôi theo luật truyền thống, chỉ bên giao bóng mới ghi điểm. Chạm vào bên thắng mỗi pha bóng để xem ai sẽ giao bóng, vị trí giao bóng và cách hô điểm.",
+      },
+      "zh-CN": {
+        name: "匹克球计分板",
+        description:
+          "按传统发球得分制为匹克球单打或双打计分。点选每回合的胜方，即可查看接下来由谁发球、从哪一侧发球以及该怎么报分。",
+      },
+      "zh-TW": {
+        name: "匹克球計分板",
+        description:
+          "採用傳統發球得分制，適用於匹克球單打和雙打。每球點選贏球的一方，就能查看下一球由誰發球、從哪一區發球，以及如何報分。",
+      },
+    },
+  },
+  {
     slug: "picture-frame-mat-calculator",
     category: "math",
     icon: "crop",
