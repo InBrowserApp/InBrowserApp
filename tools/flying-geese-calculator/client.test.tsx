@@ -28,6 +28,11 @@ test("adds seams to both dimensions and rounds up matching sets of four", () => 
     small: 31,
     batches: 5,
   })
+  expect(plan("2-½”", "4")).toEqual(plan("2,5", "4"))
+  expect(
+    calculate({ finished: "٢\u200f ١/٢", needed: "٤" }, "ar").result?.height
+  ).toBe(20)
+  expect(plan("2--½", "4")).toBeUndefined()
   expect(plan("2,125", "8")).toEqual(plan("2⅛", "8"))
   expect(plan("2 1/8", "8")).toMatchObject({
     trimHeight: 21,
@@ -64,6 +69,10 @@ test("copies counts and cuts for the selected method and hides stale results", a
     expect(write.mock.calls[1]![0]).toContain(line)
   const edit = (name: string, value: string) =>
     fireEvent.change(screen.getByLabelText(name), { target: { value } })
+  edit(m.needed, "21")
+  expect(screen.getByRole("status").textContent).toContain(
+    "Units made 24. Spare units 3."
+  )
   edit(m.finished, "1/3")
   edit(m.needed, "-1")
   expect(screen.getAllByRole("alert")).toHaveLength(2)

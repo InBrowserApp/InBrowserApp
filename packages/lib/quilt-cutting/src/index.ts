@@ -17,14 +17,13 @@ function integer(text: string, lang: string) {
 // Preserve the boundary in 3⅜ before expanding the fraction glyph to 3/8.
 function readSide(text: string, lang: string) {
   const raw = text
-    .replace(/["″]$/, "")
+    .replace(/["″”]$/, "")
     .replace(/[⅛¼⅜½⅝¾⅞]/g, (c) => " " + c.normalize("NFKC"))
     .replace(/⁄/g, "/")
     .trim()
   if (raw.includes("/")) {
-    const match = /^(?:(\p{Nd}+)(?:\s+|-))?(\p{Nd}+)\s*\/\s*(\p{Nd}+)$/u.exec(
-      raw
-    )
+    const match =
+      /^(?:(\p{Nd}+)(?:\s+|-\s*))?(\p{Nd}+)\s*\/\s*(\p{Nd}+)$/u.exec(raw)
     if (!match) return NaN
     const whole = integer(match[1] ?? "0", lang)
     const top = integer(match[2]!, lang)
@@ -45,7 +44,7 @@ export function readCuttingInput(
 ) {
   const clean = (s: string) =>
     s
-      .replace(/[\u2066-\u2069]/g, "")
+      .replace(/[\u061c\u200e\u200f\u2066-\u2069]/g, "")
       .trim()
       .replace(/[０-９．，／]/g, (c) => c.normalize("NFKC"))
   const finished = readSide(clean(input.finished), lang)

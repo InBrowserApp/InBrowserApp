@@ -21,7 +21,6 @@ export default function FlyingGeeseCalculator({
   const [ready, setReady] = useState(false)
   useEffect(() => setReady(true), [])
   const fmt = new Intl.NumberFormat(lang, { useGrouping: false }).format
-  const size = (n: number) => inches(n, fmt)
   const example = { finished: fmt(3), needed: fmt(17) }
   const [input, setInput] = useState(example)
   const { errors, result } = calculate(input, lang)
@@ -42,7 +41,6 @@ export default function FlyingGeeseCalculator({
                 dir="ltr"
                 className="h-11 tabular-nums md:text-base"
                 value={input[key]}
-                placeholder={example[key]}
                 autoComplete="off"
                 inputMode={key === "finished" ? "text" : "numeric"}
                 onChange={(e) => setInput({ ...input, [key]: e.target.value })}
@@ -105,7 +103,6 @@ export default function FlyingGeeseCalculator({
           result={result}
           messages={m}
           fmt={fmt}
-          size={size}
           rtl={lang === "ar" || lang === "he"}
         />
       )}
@@ -117,13 +114,11 @@ function Results({
   result,
   messages: m,
   fmt,
-  size,
   rtl,
 }: {
   result: NonNullable<ReturnType<typeof calculate>["result"]>
   messages: Messages
   fmt: (n: number) => string
-  size: (n: number) => string
   rtl: boolean
 }) {
   const {
@@ -136,6 +131,7 @@ function Results({
     large,
     small,
   } = result
+  const size = (n: number) => inches(n, fmt)
   const finished = size(height) + " × " + size(width)
   const trim = size(trimHeight) + " × " + size(trimWidth)
   const plans = [
@@ -198,6 +194,14 @@ function Results({
             </div>
           ))}
         </div>
+        <span className="sr-only">
+          {plans
+            .map(
+              ({ title, made }) =>
+                `${title}. ${m.made} ${fmt(made)}. ${m.spare} ${fmt(made - needed)}.`
+            )
+            .join(" ")}
+        </span>
       </div>
       <div className="grid min-w-0 gap-4 md:grid-cols-2">
         {plans.map(({ title, center, cut, background, made, guide }) => {
