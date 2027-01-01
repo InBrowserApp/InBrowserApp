@@ -243,12 +243,16 @@ export default function SpellingWorksheetGenerator({
           <div className="rounded-lg border bg-muted p-3">{sheet(index)}</div>
         )}
       </div>
-      {words &&
+      {ready &&
         createPortal(
           <div className="spw-print" aria-hidden="true" data-paper={paper}>
-            {Array.from({ length: pages }, (_, i) => (
-              <div key={i}>{sheet(i)}</div>
-            ))}
+            {error ? (
+              <p className="p-[15mm] text-black">{error}</p>
+            ) : (
+              Array.from({ length: pages }, (_, i) => (
+                <div key={i}>{sheet(i)}</div>
+              ))
+            )}
           </div>,
           document.body
         )}

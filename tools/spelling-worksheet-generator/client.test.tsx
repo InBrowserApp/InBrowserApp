@@ -68,3 +68,15 @@ test("prints all pages, removes models for dictation, and recovers from invalid 
   click(m.clear)
   expect(lines()).toHaveLength(20)
 })
+
+test("keeps the print view free of answers even when the list is invalid", () => {
+  render(<Maker messages={m} />)
+  fireEvent.change(screen.getByLabelText(m.layout), {
+    target: { value: "test" },
+  })
+  fireEvent.change(screen.getByLabelText(m.list), {
+    target: { value: "private\n".repeat(101) },
+  })
+  expect(document.querySelector(".spw-print")?.textContent).toBe(m.limit)
+  expect(sheets()).toHaveLength(0)
+})
