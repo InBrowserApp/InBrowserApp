@@ -21,7 +21,7 @@ export default function PetFoodDryMatterCalculator({
   lang: string
   messages: Messages
 }) {
-  const [data, set] = useState(example)
+  const [data, set] = useState<typeof example>(blank)
   const id = useId()
   const first = useRef<HTMLInputElement>(null)
   const [ready, setReady] = useState(false)
@@ -35,25 +35,28 @@ export default function PetFoodDryMatterCalculator({
   function format(n: number | undefined) {
     return n === undefined ? "—" : formatter.format(n / 100)
   }
-  const keys = (["dry", ...nutrients] as const).filter((k) =>
+  const activeFoods = foods.filter((f) => results[f].values.dry !== undefined)
+  const visibleNutrients = nutrients.filter((k) =>
     foods.some((f) => results[f].values[k] !== undefined)
   )
   const warnings = foods
     .filter((f) => results[f].warning)
     .map((f) => m[f] + " · " + m.sum)
   const copy =
-    keys.length > 0 &&
+    activeFoods.length > 0 &&
     foods.every((f) => !Object.keys(results[f].errors).length)
       ? [
           m.results,
-          ...foods
-            .filter((f) => results[f].values.dry !== undefined)
-            .map((f) =>
-              [
-                m[f],
-                ...keys.map((k) => m[k] + " · " + format(results[f].values[k])),
-              ].join("\n")
-            ),
+          ...activeFoods.map((f) =>
+            [
+              m[f],
+              m.dry + " · " + format(results[f].values.dry),
+              ...(visibleNutrients.length ? [m.basis] : []),
+              ...visibleNutrients.map(
+                (k) => m[k] + " · " + format(results[f].values[k])
+              ),
+            ].join("\n")
+          ),
           ...warnings,
           m.note,
         ].join("\n\n")
@@ -139,7 +142,7 @@ export default function PetFoodDryMatterCalculator({
           />
         </div>
         <div aria-live="polite" className="grid min-w-0 gap-3">
-          {keys.length > 0 ? (
+          {activeFoods.length > 0 ? (
             <>
               <table
                 aria-label={m.results}
@@ -169,7 +172,7 @@ export default function PetFoodDryMatterCalculator({
                       </td>
                     ))}
                   </tr>
-                  {keys.length > 1 && (
+                  {visibleNutrients.length > 0 && (
                     <tr>
                       <td
                         colSpan={3}
@@ -179,7 +182,7 @@ export default function PetFoodDryMatterCalculator({
                       </td>
                     </tr>
                   )}
-                  {keys.slice(1).map((k) => (
+                  {visibleNutrients.map((k) => (
                     <tr key={k} className="border-b last:border-0">
                       <th scope="row" className="py-3 text-start font-normal">
                         {m[k]}
@@ -200,7 +203,9 @@ export default function PetFoodDryMatterCalculator({
               ))}
             </>
           ) : (
-            <p className="rounded-lg bg-muted p-4 text-sm">{m.empty}</p>
+            <p className="rounded-lg bg-muted p-4 text-sm">
+              {empty ? m.empty : "—"}
+            </p>
           )}
         </div>
         <p className="text-sm leading-relaxed text-muted-foreground">
