@@ -111506,6 +111506,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "printable-fraction-circles",
+    language: "ar",
+  },
+  {
+    slug: "printable-fraction-circles",
+    language: "de",
+  },
+  {
+    slug: "printable-fraction-circles",
+    language: "en",
+  },
+  {
+    slug: "printable-fraction-circles",
+    language: "es",
+  },
+  {
+    slug: "printable-fraction-circles",
+    language: "fr",
+  },
+  {
+    slug: "printable-fraction-circles",
+    language: "he",
+  },
+  {
+    slug: "printable-fraction-circles",
+    language: "hi",
+  },
+  {
+    slug: "printable-fraction-circles",
+    language: "id",
+  },
+  {
+    slug: "printable-fraction-circles",
+    language: "it",
+  },
+  {
+    slug: "printable-fraction-circles",
+    language: "ja",
+  },
+  {
+    slug: "printable-fraction-circles",
+    language: "ko",
+  },
+  {
+    slug: "printable-fraction-circles",
+    language: "ms",
+  },
+  {
+    slug: "printable-fraction-circles",
+    language: "nl",
+  },
+  {
+    slug: "printable-fraction-circles",
+    language: "no",
+  },
+  {
+    slug: "printable-fraction-circles",
+    language: "pl",
+  },
+  {
+    slug: "printable-fraction-circles",
+    language: "pt",
+  },
+  {
+    slug: "printable-fraction-circles",
+    language: "ru",
+  },
+  {
+    slug: "printable-fraction-circles",
+    language: "sv",
+  },
+  {
+    slug: "printable-fraction-circles",
+    language: "th",
+  },
+  {
+    slug: "printable-fraction-circles",
+    language: "tr",
+  },
+  {
+    slug: "printable-fraction-circles",
+    language: "vi",
+  },
+  {
+    slug: "printable-fraction-circles",
+    language: "zh-CN",
+  },
+  {
+    slug: "printable-fraction-circles",
+    language: "zh-TW",
+  },
+  {
     slug: "printable-fraction-strips",
     language: "ar",
   },

@@ -1,0 +1,19 @@
+{
+  "parts": "Partes iguales por círculo",
+  "hint": "Elige 1 para un círculo entero o 4 para dividirlo en cuartos.",
+  "common": "Fracciones habituales",
+  "all": "Seleccionar todo",
+  "clear": "Borrar",
+  "labels": "Mostrar la fracción en cada pieza",
+  "color": "Usar color",
+  "repeat": "Rellenar huecos con copias",
+  "paper": "Tamaño del papel",
+  "letter": "Carta (EE. UU.)",
+  "download": "Descargar PDF",
+  "failed": "No se pudo crear el PDF. Vuelve a intentarlo.",
+  "preview": "Vista previa de impresión",
+  "scale": "Imprime al 100 % para obtener círculos de 8 cm de diámetro.",
+  "empty": "Elige al menos un círculo.",
+  "circle": "Círculo con {n} partes iguales",
+  "whole": "Un entero"
+}

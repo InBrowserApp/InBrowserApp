@@ -1,0 +1,19 @@
+{
+  "parts": "Gleich große Teile pro Kreis",
+  "hint": "Wähle 1 für einen ganzen Kreis oder 4 für Viertel.",
+  "common": "Häufige Brüche",
+  "all": "Alle auswählen",
+  "clear": "Auswahl löschen",
+  "labels": "Teile beschriften",
+  "color": "Farbe verwenden",
+  "repeat": "Freie Plätze mit Kopien füllen",
+  "paper": "Papierformat",
+  "letter": "US Letter",
+  "download": "PDF herunterladen",
+  "failed": "Das PDF konnte nicht erstellt werden. Versuche es erneut.",
+  "preview": "Druckvorschau",
+  "scale": "Drucke bei 100 % für Kreise mit 8 cm Durchmesser.",
+  "empty": "Wähle mindestens einen Kreis aus.",
+  "circle": "Kreis mit {n} gleich großen Teilen",
+  "whole": "Ein Ganzes"
+}

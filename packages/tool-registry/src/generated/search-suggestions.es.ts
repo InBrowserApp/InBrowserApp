@@ -6064,6 +6064,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Círculos de fracciones para imprimir",
+    slug: "printable-fraction-circles",
+  },
+  {
+    category: "math",
     name: "Tiras de fracciones para imprimir",
     slug: "printable-fraction-strips",
   },

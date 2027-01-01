@@ -1,0 +1,19 @@
+{
+  "parts": "Liczba równych części koła",
+  "hint": "Wybierz 1 dla całego koła lub 4 dla ćwiartek.",
+  "common": "Popularne ułamki",
+  "all": "Zaznacz wszystkie",
+  "clear": "Wyczyść wybór",
+  "labels": "Podpisz każdą część",
+  "color": "Użyj kolorów",
+  "repeat": "Wypełnij wolne miejsca kopiami",
+  "paper": "Format papieru",
+  "letter": "US Letter",
+  "download": "Pobierz PDF",
+  "failed": "Nie udało się utworzyć pliku PDF. Spróbuj ponownie.",
+  "preview": "Podgląd wydruku",
+  "scale": "Drukuj w skali 100%, aby koła miały średnicę 8 cm.",
+  "empty": "Wybierz co najmniej jedno koło.",
+  "circle": "Koło podzielone na równe części · {n}",
+  "whole": "Jedna całość"
+}

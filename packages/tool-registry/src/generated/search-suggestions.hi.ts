@@ -6064,6 +6064,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "प्रिंट करने योग्य भिन्न चक्र",
+    slug: "printable-fraction-circles",
+  },
+  {
+    category: "math",
     name: "प्रिंट करने योग्य भिन्न पट्टियाँ",
     slug: "printable-fraction-strips",
   },

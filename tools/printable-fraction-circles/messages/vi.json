@@ -1,0 +1,19 @@
+{
+  "parts": "Số phần bằng nhau trên mỗi hình tròn",
+  "hint": "Chọn 1 để giữ nguyên hình tròn hoặc 4 để chia thành bốn phần bằng nhau.",
+  "common": "Phân số thường dùng",
+  "all": "Chọn tất cả",
+  "clear": "Bỏ chọn",
+  "labels": "Ghi phân số trên từng mảnh",
+  "color": "Dùng màu",
+  "repeat": "Lặp lại để lấp chỗ trống",
+  "paper": "Khổ giấy",
+  "letter": "US Letter",
+  "download": "Tải PDF",
+  "failed": "Không tạo được PDF. Vui lòng thử lại.",
+  "preview": "Xem trước khi in",
+  "scale": "In ở tỷ lệ 100% để mỗi hình tròn có đường kính 8 cm.",
+  "empty": "Chọn ít nhất một hình tròn.",
+  "circle": "Hình tròn chia thành {n} phần bằng nhau",
+  "whole": "Một hình tròn nguyên"
+}

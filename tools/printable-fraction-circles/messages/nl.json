@@ -1,0 +1,19 @@
+{
+  "parts": "Gelijke delen per cirkel",
+  "hint": "Kies 1 voor een hele cirkel of 4 voor kwarten.",
+  "common": "Veelgebruikte breuken",
+  "all": "Alles selecteren",
+  "clear": "Selectie wissen",
+  "labels": "Breuk op elk stuk",
+  "color": "Kleur gebruiken",
+  "repeat": "Lege plekken opvullen met kopieën",
+  "paper": "Papierformaat",
+  "letter": "US Letter",
+  "download": "Pdf downloaden",
+  "failed": "De pdf kon niet worden gemaakt. Probeer het opnieuw.",
+  "preview": "Afdrukvoorbeeld",
+  "scale": "Print op 100% voor cirkels met een diameter van 8 cm.",
+  "empty": "Kies minstens één cirkel.",
+  "circle": "Cirkel met {n} gelijke delen",
+  "whole": "Eén geheel"
+}

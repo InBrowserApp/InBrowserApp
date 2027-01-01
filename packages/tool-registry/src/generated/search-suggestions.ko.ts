@@ -6064,6 +6064,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "인쇄용 분수 원판",
+    slug: "printable-fraction-circles",
+  },
+  {
+    category: "math",
     name: "인쇄용 분수 막대",
     slug: "printable-fraction-strips",
   },

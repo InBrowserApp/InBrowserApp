@@ -1,0 +1,19 @@
+{
+  "parts": "Daire başına eş parça sayısı",
+  "hint": "Bir bütün için 1, çeyrekler için 4 seçin.",
+  "common": "Yaygın kesirler",
+  "all": "Tümünü seç",
+  "clear": "Temizle",
+  "labels": "Her parçaya kesrini yaz",
+  "color": "Renk kullan",
+  "repeat": "Boş yerleri kopyalarla doldur",
+  "paper": "Kâğıt boyutu",
+  "letter": "ABD Letter",
+  "download": "PDF indir",
+  "failed": "PDF oluşturulamadı. Tekrar deneyin.",
+  "preview": "Baskı önizlemesi",
+  "scale": "Çapı 8 cm olan daireler için %100 ölçekte yazdırın.",
+  "empty": "En az bir daire seçin.",
+  "circle": "{n} eş parçalı daire",
+  "whole": "Bir bütün"
+}

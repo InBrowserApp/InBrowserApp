@@ -6064,6 +6064,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "可打印分数圆片",
+    slug: "printable-fraction-circles",
+  },
+  {
+    category: "math",
     name: "可打印分数条",
     slug: "printable-fraction-strips",
   },

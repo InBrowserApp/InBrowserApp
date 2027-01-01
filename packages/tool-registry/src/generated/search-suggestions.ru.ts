@@ -6064,6 +6064,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Круги с дробями для печати",
+    slug: "printable-fraction-circles",
+  },
+  {
+    category: "math",
     name: "Дробные полоски для печати",
     slug: "printable-fraction-strips",
   },

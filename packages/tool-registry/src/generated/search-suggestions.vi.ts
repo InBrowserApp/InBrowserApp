@@ -6064,6 +6064,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Mẫu hình tròn phân số để in",
+    slug: "printable-fraction-circles",
+  },
+  {
+    category: "math",
     name: "Thanh phân số để in",
     slug: "printable-fraction-strips",
   },

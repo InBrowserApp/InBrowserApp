@@ -1,0 +1,19 @@
+{
+  "parts": "Parti uguali per cerchio",
+  "hint": "Scegli 1 per un cerchio intero o 4 per dividerlo in quarti.",
+  "common": "Frazioni comuni",
+  "all": "Seleziona tutto",
+  "clear": "Cancella",
+  "labels": "Scrivi la frazione su ogni pezzo",
+  "color": "Usa i colori",
+  "repeat": "Riempi gli spazi vuoti con copie",
+  "paper": "Formato carta",
+  "letter": "Lettera USA",
+  "download": "Scarica PDF",
+  "failed": "Impossibile creare il PDF. Riprova.",
+  "preview": "Anteprima di stampa",
+  "scale": "Stampa al 100% per ottenere cerchi di 8 cm di diametro.",
+  "empty": "Scegli almeno un cerchio.",
+  "circle": "Cerchio in {n} parti uguali",
+  "whole": "Un intero"
+}

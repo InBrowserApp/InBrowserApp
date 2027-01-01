@@ -6064,6 +6064,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Printable Fraction Circles",
+    slug: "printable-fraction-circles",
+  },
+  {
+    category: "math",
     name: "Printable Fraction Strips",
     slug: "printable-fraction-strips",
   },

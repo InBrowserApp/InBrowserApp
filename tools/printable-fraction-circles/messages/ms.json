@@ -1,0 +1,19 @@
+{
+  "parts": "Bilangan bahagian sama besar bagi setiap bulatan",
+  "hint": "Pilih 1 untuk satu bulatan penuh atau 4 untuk bahagian suku.",
+  "common": "Pecahan lazim",
+  "all": "Pilih semua",
+  "clear": "Kosongkan pilihan",
+  "labels": "Labelkan setiap bahagian",
+  "color": "Gunakan warna",
+  "repeat": "Ulang bulatan untuk mengisi ruang kosong",
+  "paper": "Saiz kertas",
+  "letter": "US Letter",
+  "download": "Muat turun PDF",
+  "failed": "PDF tidak dapat dihasilkan. Cuba lagi.",
+  "preview": "Pratonton cetakan",
+  "scale": "Cetak pada skala 100% untuk bulatan berdiameter 8 cm.",
+  "empty": "Pilih sekurang-kurangnya satu bulatan.",
+  "circle": "Bulatan dengan {n} bahagian sama besar",
+  "whole": "Satu keseluruhan"
+}

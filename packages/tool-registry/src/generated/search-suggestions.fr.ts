@@ -6064,6 +6064,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Disques de fractions à imprimer",
+    slug: "printable-fraction-circles",
+  },
+  {
+    category: "math",
     name: "Bandes de fractions à imprimer",
     slug: "printable-fraction-strips",
   },

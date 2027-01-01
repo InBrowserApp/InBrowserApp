@@ -6064,6 +6064,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Bulatan Pecahan untuk Dicetak",
+    slug: "printable-fraction-circles",
+  },
+  {
+    category: "math",
     name: "Jalur Pecahan untuk Dicetak",
     slug: "printable-fraction-strips",
   },

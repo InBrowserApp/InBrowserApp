@@ -6064,6 +6064,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "印刷して使える円形の分数パズル",
+    slug: "printable-fraction-circles",
+  },
+  {
+    category: "math",
     name: "印刷できる分数ストリップ",
     slug: "printable-fraction-strips",
   },

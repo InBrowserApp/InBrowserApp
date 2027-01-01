@@ -1592,6 +1592,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "printable-family-tree": () => import("@tool/printable-family-tree/page"),
   "printable-flashcard-maker": () =>
     import("@tool/printable-flashcard-maker/page"),
+  "printable-fraction-circles": () =>
+    import("@tool/printable-fraction-circles/page"),
   "printable-fraction-strips": () =>
     import("@tool/printable-fraction-strips/page"),
   "printable-hundreds-chart": () =>
