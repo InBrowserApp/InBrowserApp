@@ -1,0 +1,4 @@
+{
+  "name": "Spotify 播放清單轉 CSV",
+  "description": "從 Spotify 帳戶資料的 ZIP 或 JSON 檔匯出單一或全部播放清單，轉成 CSV 並保留曲目順序、藝人、專輯和加入日期。轉換時不必登入。"
+}

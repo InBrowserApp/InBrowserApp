@@ -1,0 +1,4 @@
+{
+  "name": "Spotify Playlist to CSV Converter",
+  "description": "Export one or all Spotify playlists to CSV from your account data ZIP or JSON files. Keep track order, artists, albums and dates added without signing in."
+}

@@ -7243,6 +7243,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spotify-listening-stats",
   },
   {
+    category: "audio",
+    name: "Spotify 歌单转 CSV",
+    slug: "spotify-playlist-to-csv",
+  },
+  {
     category: "spreadsheet",
     name: "Excel 和 Apple Numbers 数据导出器",
     slug: "spreadsheet-data-export",

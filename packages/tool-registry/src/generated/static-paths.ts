@@ -133218,6 +133218,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "spotify-playlist-to-csv",
+    language: "ar",
+  },
+  {
+    slug: "spotify-playlist-to-csv",
+    language: "de",
+  },
+  {
+    slug: "spotify-playlist-to-csv",
+    language: "en",
+  },
+  {
+    slug: "spotify-playlist-to-csv",
+    language: "es",
+  },
+  {
+    slug: "spotify-playlist-to-csv",
+    language: "fr",
+  },
+  {
+    slug: "spotify-playlist-to-csv",
+    language: "he",
+  },
+  {
+    slug: "spotify-playlist-to-csv",
+    language: "hi",
+  },
+  {
+    slug: "spotify-playlist-to-csv",
+    language: "id",
+  },
+  {
+    slug: "spotify-playlist-to-csv",
+    language: "it",
+  },
+  {
+    slug: "spotify-playlist-to-csv",
+    language: "ja",
+  },
+  {
+    slug: "spotify-playlist-to-csv",
+    language: "ko",
+  },
+  {
+    slug: "spotify-playlist-to-csv",
+    language: "ms",
+  },
+  {
+    slug: "spotify-playlist-to-csv",
+    language: "nl",
+  },
+  {
+    slug: "spotify-playlist-to-csv",
+    language: "no",
+  },
+  {
+    slug: "spotify-playlist-to-csv",
+    language: "pl",
+  },
+  {
+    slug: "spotify-playlist-to-csv",
+    language: "pt",
+  },
+  {
+    slug: "spotify-playlist-to-csv",
+    language: "ru",
+  },
+  {
+    slug: "spotify-playlist-to-csv",
+    language: "sv",
+  },
+  {
+    slug: "spotify-playlist-to-csv",
+    language: "th",
+  },
+  {
+    slug: "spotify-playlist-to-csv",
+    language: "tr",
+  },
+  {
+    slug: "spotify-playlist-to-csv",
+    language: "vi",
+  },
+  {
+    slug: "spotify-playlist-to-csv",
+    language: "zh-CN",
+  },
+  {
+    slug: "spotify-playlist-to-csv",
+    language: "zh-TW",
+  },
+  {
     slug: "spreadsheet-data-export",
     language: "ar",
   },

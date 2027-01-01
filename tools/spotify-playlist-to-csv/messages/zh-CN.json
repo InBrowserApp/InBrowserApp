@@ -1,0 +1,21 @@
+{
+  "chooseFile": "打开 Spotify 歌单",
+  "changeFile": "更换文件",
+  "dropHint": "拖入一个 Spotify 账户数据 ZIP 压缩包，或选择同一次导出的 Playlist JSON 文件。",
+  "privacy": "文件只在当前浏览器中处理。在这里无需登录 Spotify。",
+  "example": "试用示例",
+  "clear": "清空",
+  "download": "下载 CSV",
+  "busy": "正在读取歌单…",
+  "error": "无法读取导出数据。请选择一个账户数据 ZIP 压缩包，或解压后的 Playlist JSON 文件。",
+  "large": "ZIP 不得超过 512 MiB，歌单 JSON 合计不得超过 64 MiB，最多支持 5,000 个歌单和 250,000 个条目。数据较多时，请分批选择较少的 JSON 文件。",
+  "empty": "未找到歌单条目。请确认选择的 Spotify 账户数据包含歌单。",
+  "total": "CSV 行数",
+  "select": "导出范围",
+  "all": "全部歌单",
+  "preview": "最多预览前 10 行。CSV 还会列出歌单编号、条目类型，以及可用的专辑、添加日期和 Spotify URI。",
+  "playlist": "歌单",
+  "position": "序号",
+  "title": "标题",
+  "creator": "艺人或节目"
+}

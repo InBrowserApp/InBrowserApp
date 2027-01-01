@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Öppna Spotify-spellistor",
+  "changeFile": "Byt filer",
+  "dropHint": "Släpp en ZIP-fil med kontodata från Spotify här eller välj JSON-filerna med namn som börjar med Playlist från samma export.",
+  "privacy": "Filerna stannar i den här webbläsaren. Du behöver inte logga in på Spotify här.",
+  "example": "Prova ett exempel",
+  "clear": "Rensa",
+  "download": "Ladda ned CSV",
+  "busy": "Läser spellistor…",
+  "error": "Det gick inte att läsa exporten. Välj en ZIP-fil med kontodata eller de uppackade JSON-filerna med spellistor.",
+  "large": "Använd en ZIP-fil på högst 512 MiB med sammanlagt högst 64 MiB spellistedata i JSON, 5 000 spellistor och 250 000 poster. Välj färre JSON-filer åt gången vid större exporter.",
+  "empty": "Inga poster hittades i spellistorna. Kontrollera att du valt kontodata från Spotify som innehåller spellistor.",
+  "total": "CSV-rader",
+  "select": "Exportera",
+  "all": "Alla spellistor",
+  "preview": "Visar högst de första 10 raderna. CSV-filen innehåller även spellistans nummer, typ av post, album, datum då posten lades till och Spotify-URI när uppgifterna finns.",
+  "playlist": "Spellista",
+  "position": "Position",
+  "title": "Titel",
+  "creator": "Artist eller podd"
+}

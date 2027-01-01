@@ -1455,6 +1455,7 @@
     "@tool/spoke-length-calculator": "workspace:*",
     "@tool/spotify-history-to-csv": "workspace:*",
     "@tool/spotify-listening-stats": "workspace:*",
+    "@tool/spotify-playlist-to-csv": "workspace:*",
     "@tool/spreadsheet-data-export": "workspace:*",
     "@tool/spring-mass-calculator": "workspace:*",
     "@tool/sprinkler-run-time-calculator": "workspace:*",

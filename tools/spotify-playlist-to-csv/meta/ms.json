@@ -1,0 +1,4 @@
+{
+  "name": "Penukar Playlist Spotify kepada CSV",
+  "description": "Eksport satu atau semua playlist Spotify kepada CSV daripada fail ZIP atau JSON data akaun. Kekalkan urutan lagu, artis, album dan tarikh ditambahkan tanpa log masuk di sini."
+}

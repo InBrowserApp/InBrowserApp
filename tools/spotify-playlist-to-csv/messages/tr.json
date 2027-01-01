@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Spotify çalma listelerini aç",
+  "changeFile": "Dosyaları değiştir",
+  "dropHint": "Spotify hesap verilerinizi içeren tek bir ZIP dosyasını buraya bırakın veya aynı dışa aktarıma ait Playlist JSON dosyalarını seçin.",
+  "privacy": "Dosyalarınız bu tarayıcıda kalır. Burada Spotify hesabınıza giriş yapmanız gerekmez.",
+  "example": "Örneği dene",
+  "clear": "Temizle",
+  "download": "CSV indir",
+  "busy": "Çalma listeleri okunuyor…",
+  "error": "Dışa aktarılan veriler okunamadı. Hesap verilerinizi içeren tek bir ZIP dosyası veya arşivden çıkardığınız Playlist JSON dosyalarını seçin.",
+  "large": "En fazla 512 MiB boyutunda bir ZIP kullanın. Çalma listelerinin JSON dosyaları toplam 64 MiB, liste sayısı 5.000 ve öğe sayısı 250.000 ile sınırlıdır. Daha büyük arşivler için her seferinde daha az JSON dosyası seçin.",
+  "empty": "Çalma listelerinde öğe bulunamadı. Seçtiğiniz Spotify hesap verilerinin çalma listelerini içerdiğinden emin olun.",
+  "total": "CSV satır sayısı",
+  "select": "Dışa aktar",
+  "all": "Tüm çalma listeleri",
+  "preview": "Önizlemede en fazla ilk 10 satır görünür. CSV dosyasında varsa liste numarası, öğe türü, albüm, eklenme tarihi ve Spotify URI’si de yer alır.",
+  "playlist": "Çalma listesi",
+  "position": "Sıra",
+  "title": "Başlık",
+  "creator": "Sanatçı veya program"
+}

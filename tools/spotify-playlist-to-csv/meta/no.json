@@ -1,0 +1,4 @@
+{
+  "name": "Eksporter Spotify-spillelister til CSV",
+  "description": "Gjør én eller alle Spotify-spillelistene i kontodataene dine (ZIP eller JSON) om til CSV uten å logge på her. Behold rekkefølge, artister, album og datoer for når sporene ble lagt til."
+}

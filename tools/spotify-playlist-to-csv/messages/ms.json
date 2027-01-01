@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Buka playlist Spotify",
+  "changeFile": "Gantikan fail",
+  "dropHint": "Lepaskan satu fail ZIP data akaun Spotify di sini atau pilih fail JSON Playlist daripada eksport yang sama.",
+  "privacy": "Fail kekal dalam pelayar ini. Anda tidak perlu log masuk ke Spotify di sini.",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "download": "Muat turun CSV",
+  "busy": "Membaca playlist…",
+  "error": "Data eksport tidak dapat dibaca. Pilih satu fail ZIP data akaun atau fail JSON Playlist yang telah diekstrak.",
+  "large": "Had saiz ZIP ialah 512 MiB dan jumlah saiz fail JSON playlist ialah 64 MiB, dengan maksimum 5,000 playlist dan 250,000 item. Untuk eksport yang lebih besar, pilih lebih sedikit fail JSON pada satu masa.",
+  "empty": "Tiada item playlist ditemukan. Pastikan data akaun Spotify yang dipilih mengandungi playlist.",
+  "total": "Baris CSV",
+  "select": "Eksport",
+  "all": "Semua playlist",
+  "preview": "Pratonton memaparkan sehingga 10 baris pertama. CSV turut mengandungi nombor playlist, jenis item, album, tarikh ditambahkan dan URI Spotify jika tersedia.",
+  "playlist": "Playlist",
+  "position": "Kedudukan",
+  "title": "Tajuk",
+  "creator": "Artis atau rancangan"
+}

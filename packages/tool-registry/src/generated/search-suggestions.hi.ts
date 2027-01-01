@@ -7243,6 +7243,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spotify-listening-stats",
   },
   {
+    category: "audio",
+    name: "Spotify प्लेलिस्ट को CSV में बदलें",
+    slug: "spotify-playlist-to-csv",
+  },
+  {
     category: "spreadsheet",
     name: "Excel और Apple Numbers डेटा एक्सपोर्टर",
     slug: "spreadsheet-data-export",

@@ -189183,6 +189183,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "spotify-playlist-to-csv",
+    category: "audio",
+    secondaryCategories: ["spreadsheet", "json"],
+    icon: "list-music",
+    tags: [
+      "Spotify playlist to CSV",
+      "export Spotify playlists",
+      "Spotify Account Data",
+      "Playlist1.json",
+      "playlist backup",
+      "Excel",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل قوائم أغاني Spotify إلى CSV",
+        description:
+          "صدّر قائمة واحدة أو كل قوائم أغاني Spotify إلى CSV من ملف ZIP لبيانات حسابك أو ملفات JSON. احتفظ بترتيب المقاطع والفنانين والألبومات وتواريخ الإضافة دون تسجيل الدخول هنا.",
+      },
+      de: {
+        name: "Spotify-Playlists als CSV exportieren",
+        description:
+          "Exportiere eine oder alle Spotify-Playlists aus deinen Kontodaten als CSV. Reihenfolge, Künstler, Alben und Datum des Hinzufügens bleiben erhalten. Hier genügt ZIP oder JSON ohne Anmeldung.",
+      },
+      en: {
+        name: "Spotify Playlist to CSV Converter",
+        description:
+          "Export one or all Spotify playlists to CSV from your account data ZIP or JSON files. Keep track order, artists, albums and dates added without signing in.",
+      },
+      es: {
+        name: "Conversor de playlists de Spotify a CSV",
+        description:
+          "Exporta una o todas tus listas de Spotify a CSV desde el ZIP o los JSON de tu cuenta. Conserva el orden, los artistas, los álbumes y las fechas de incorporación sin iniciar sesión aquí.",
+      },
+      fr: {
+        name: "Convertisseur de playlists Spotify en CSV",
+        description:
+          "Exportez une ou toutes vos playlists Spotify en CSV depuis le ZIP ou les fichiers JSON de votre compte. Conservez l’ordre, les artistes, les albums et les dates d’ajout sans vous connecter ici.",
+      },
+      he: {
+        name: "המרת פלייליסטים של Spotify ל־CSV",
+        description:
+          "ייצאו פלייליסט אחד או את כל הפלייליסטים של Spotify ל־CSV מקובץ ZIP של נתוני החשבון או מקובצי JSON. שמרו על סדר השירים, האמנים, האלבומים ותאריכי ההוספה בלי להתחבר כאן.",
+      },
+      hi: {
+        name: "Spotify प्लेलिस्ट को CSV में बदलें",
+        description:
+          "Spotify खाते की ZIP या JSON फ़ाइलों से एक या सभी प्लेलिस्ट को CSV में एक्सपोर्ट करें। यहाँ लॉग इन किए बिना गानों का क्रम, कलाकार, ऐल्बम और जोड़े जाने की तारीखें सेव करें।",
+      },
+      id: {
+        name: "Konverter Playlist Spotify ke CSV",
+        description:
+          "Ekspor satu atau semua playlist Spotify ke CSV dari file ZIP atau JSON data akun. Simpan urutan lagu, artis, album, dan tanggal penambahan tanpa login di sini.",
+      },
+      it: {
+        name: "Convertitore di playlist Spotify in CSV",
+        description:
+          "Esporta una o tutte le playlist Spotify in CSV dallo ZIP o dai file JSON del tuo account. Conserva l’ordine dei brani, gli artisti, gli album e le date di aggiunta senza accedere qui a Spotify.",
+      },
+      ja: {
+        name: "Spotify プレイリストを CSV に変換",
+        description:
+          "Spotify のアカウントデータの ZIP や JSON から、プレイリストを1つまたはすべて CSV に書き出せます。変換時のログインは不要で、曲順、アーティスト、アルバム、追加日を保持します。",
+      },
+      ko: {
+        name: "Spotify 플레이리스트 CSV 변환기",
+        description:
+          "Spotify 계정 데이터 ZIP 또는 JSON 파일에서 플레이리스트 하나 또는 전체를 CSV로 내보내세요. 변환할 때는 로그인 없이 곡 순서, 아티스트, 앨범, 추가 날짜를 유지할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar Playlist Spotify kepada CSV",
+        description:
+          "Eksport satu atau semua playlist Spotify kepada CSV daripada fail ZIP atau JSON data akaun. Kekalkan urutan lagu, artis, album dan tarikh ditambahkan tanpa log masuk di sini.",
+      },
+      nl: {
+        name: "Spotify-playlists naar CSV exporteren",
+        description:
+          "Zet één of alle Spotify-playlists uit je accountgegevens (ZIP of JSON) om naar CSV. Behoud volgorde, artiesten, albums en datums van toevoeging zonder hier in te loggen.",
+      },
+      no: {
+        name: "Eksporter Spotify-spillelister til CSV",
+        description:
+          "Gjør én eller alle Spotify-spillelistene i kontodataene dine (ZIP eller JSON) om til CSV uten å logge på her. Behold rekkefølge, artister, album og datoer for når sporene ble lagt til.",
+      },
+      pl: {
+        name: "Eksport playlist Spotify do CSV",
+        description:
+          "Zamień jedną lub wszystkie playlisty Spotify z danych konta w ZIP lub JSON na CSV bez logowania w tym narzędziu. Zachowaj kolejność utworów, wykonawców, albumy i daty dodania.",
+      },
+      pt: {
+        name: "Conversor de playlists do Spotify para CSV",
+        description:
+          "Exporte uma ou todas as playlists do Spotify para CSV usando o ZIP ou os arquivos JSON da sua conta. Preserve a ordem, os artistas, os álbuns e as datas de inclusão sem fazer login aqui.",
+      },
+      ru: {
+        name: "Экспорт плейлистов Spotify в CSV",
+        description:
+          "Преобразуйте один или все плейлисты из данных аккаунта Spotify в ZIP или JSON в таблицу CSV. Сохраните порядок треков, исполнителей, альбомы и даты добавления без входа на этом сайте.",
+      },
+      sv: {
+        name: "Exportera Spotify-spellistor till CSV",
+        description:
+          "Gör om en eller alla Spotify-spellistor från dina kontodata i ZIP eller JSON till CSV utan att logga in här. Behåll ordning, artister, album och datum då låtarna lades till.",
+      },
+      th: {
+        name: "แปลงเพลย์ลิสต์ Spotify เป็น CSV",
+        description:
+          "ส่งออกเพลย์ลิสต์ Spotify รายการเดียวหรือทั้งหมดเป็น CSV จากไฟล์ ZIP หรือ JSON ข้อมูลบัญชี เก็บลำดับเพลง ศิลปิน อัลบั้ม และวันที่เพิ่มไว้โดยไม่ต้องเข้าสู่ระบบตอนแปลงไฟล์",
+      },
+      tr: {
+        name: "Spotify Çalma Listelerini CSV’ye Dönüştür",
+        description:
+          "Spotify hesap verilerinizdeki ZIP veya JSON dosyalarından tek bir çalma listesini ya da tümünü CSV’ye aktarın. Parça sırasını, sanatçıları, albümleri ve eklenme tarihlerini koruyun.",
+      },
+      vi: {
+        name: "Chuyển danh sách phát Spotify sang CSV",
+        description:
+          "Xuất một hoặc tất cả danh sách phát Spotify sang CSV từ tệp ZIP hoặc JSON chứa dữ liệu tài khoản. Giữ thứ tự bài hát, nghệ sĩ, album và ngày thêm mà không cần đăng nhập khi chuyển đổi.",
+      },
+      "zh-CN": {
+        name: "Spotify 歌单转 CSV",
+        description:
+          "用 Spotify 账户数据 ZIP 或 JSON 文件，将一个或全部歌单导出为 CSV。保留曲目顺序、艺人、专辑和添加日期，转换时无需登录。",
+      },
+      "zh-TW": {
+        name: "Spotify 播放清單轉 CSV",
+        description:
+          "從 Spotify 帳戶資料的 ZIP 或 JSON 檔匯出單一或全部播放清單，轉成 CSV 並保留曲目順序、藝人、專輯和加入日期。轉換時不必登入。",
+      },
+    },
+  },
+  {
     slug: "spreadsheet-data-export",
     category: "spreadsheet",
     secondaryCategories: ["json"],

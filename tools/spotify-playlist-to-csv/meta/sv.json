@@ -1,0 +1,4 @@
+{
+  "name": "Exportera Spotify-spellistor till CSV",
+  "description": "Gör om en eller alla Spotify-spellistor från dina kontodata i ZIP eller JSON till CSV utan att logga in här. Behåll ordning, artister, album och datum då låtarna lades till."
+}

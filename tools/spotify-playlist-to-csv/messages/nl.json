@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Spotify-playlists openen",
+  "changeFile": "Bestanden vervangen",
+  "dropHint": "Sleep hier één ZIP-bestand met Spotify-accountgegevens naartoe of kies de Playlist-JSON-bestanden uit één export.",
+  "privacy": "Je bestanden blijven in deze browser. Je hoeft hier niet in te loggen bij Spotify.",
+  "example": "Voorbeeld proberen",
+  "clear": "Wissen",
+  "download": "CSV downloaden",
+  "busy": "Playlists worden gelezen…",
+  "error": "Kan deze export niet lezen. Kies één ZIP-bestand met accountgegevens of de uitgepakte Playlist-JSON-bestanden.",
+  "large": "Gebruik een ZIP-bestand van maximaal 512 MiB met in totaal maximaal 64 MiB aan playlistgegevens in JSON, 5.000 playlists en 250.000 items. Kies bij grotere exports minder JSON-bestanden tegelijk.",
+  "empty": "Geen items in playlists gevonden. Controleer of je Spotify-accountgegevens met playlists hebt geselecteerd.",
+  "total": "CSV-rijen",
+  "select": "Exporteren",
+  "all": "Alle playlists",
+  "preview": "Je ziet maximaal de eerste 10 rijen. De CSV bevat ook het playlistnummer, het type item, het album, de datum van toevoeging en de Spotify-URI voor zover beschikbaar.",
+  "playlist": "Playlist",
+  "position": "Positie",
+  "title": "Titel",
+  "creator": "Artiest of show"
+}

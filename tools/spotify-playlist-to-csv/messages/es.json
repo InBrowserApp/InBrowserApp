@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Abrir listas de Spotify",
+  "changeFile": "Cambiar archivos",
+  "dropHint": "Suelta aquí un ZIP con los datos de tu cuenta de Spotify o selecciona los archivos JSON de Playlist de una misma exportación.",
+  "privacy": "Tus archivos se quedan en este navegador. Aquí no necesitas iniciar sesión en Spotify.",
+  "example": "Probar un ejemplo",
+  "clear": "Borrar",
+  "download": "Descargar CSV",
+  "busy": "Leyendo listas…",
+  "error": "No se ha podido leer la exportación. Elige un ZIP con los datos de tu cuenta o los archivos JSON de Playlist ya extraídos.",
+  "large": "Usa un ZIP de hasta 512 MiB con un máximo de 64 MiB de JSON de listas, 5000 listas y 250.000 elementos. Para exportaciones mayores, selecciona menos archivos JSON cada vez.",
+  "empty": "No se han encontrado elementos en las listas. Comprueba que los datos de tu cuenta de Spotify incluyan listas de reproducción.",
+  "total": "Filas del CSV",
+  "select": "Exportar",
+  "all": "Todas las listas",
+  "preview": "Se muestran hasta 10 filas. El CSV también incluye el número de lista, el tipo de elemento, el álbum, la fecha de incorporación y el URI de Spotify cuando están disponibles.",
+  "playlist": "Lista",
+  "position": "Posición",
+  "title": "Título",
+  "creator": "Artista o programa"
+}

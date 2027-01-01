@@ -1,0 +1,4 @@
+{
+  "name": "Spotify 歌单转 CSV",
+  "description": "用 Spotify 账户数据 ZIP 或 JSON 文件，将一个或全部歌单导出为 CSV。保留曲目顺序、艺人、专辑和添加日期，转换时无需登录。"
+}

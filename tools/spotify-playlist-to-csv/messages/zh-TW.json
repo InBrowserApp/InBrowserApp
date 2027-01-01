@@ -1,0 +1,21 @@
+{
+  "chooseFile": "開啟 Spotify 播放清單",
+  "changeFile": "更換檔案",
+  "dropHint": "拖入一個 Spotify 帳戶資料 ZIP 壓縮檔，或選取同一次匯出的 Playlist JSON 檔案。",
+  "privacy": "檔案只在此瀏覽器中處理。在這裡不必登入 Spotify。",
+  "example": "試用範例",
+  "clear": "清除",
+  "download": "下載 CSV",
+  "busy": "正在讀取播放清單…",
+  "error": "無法讀取匯出資料。請選取一個帳戶資料 ZIP 壓縮檔，或解壓縮後的 Playlist JSON 檔。",
+  "large": "ZIP 上限為 512 MiB，播放清單 JSON 合計上限為 64 MiB，最多支援 5,000 份播放清單和 250,000 個項目。資料量較大時，請分批選取較少的 JSON 檔。",
+  "empty": "找不到播放清單項目。請確認所選的 Spotify 帳戶資料包含播放清單。",
+  "total": "CSV 列數",
+  "select": "匯出範圍",
+  "all": "所有播放清單",
+  "preview": "最多預覽前 10 列。CSV 也會列出播放清單編號、項目類型，以及可取得的專輯、加入日期和 Spotify URI。",
+  "playlist": "播放清單",
+  "position": "順序",
+  "title": "標題",
+  "creator": "藝人或節目"
+}

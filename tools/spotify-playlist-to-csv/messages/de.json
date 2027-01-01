@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Spotify-Playlists öffnen",
+  "changeFile": "Dateien ersetzen",
+  "dropHint": "Lege hier eine ZIP-Datei mit Spotify-Kontodaten ab oder wähle die Playlist-JSON-Dateien eines Exports aus.",
+  "privacy": "Deine Dateien bleiben in diesem Browser. Hier musst du dich nicht bei Spotify anmelden.",
+  "example": "Beispiel testen",
+  "clear": "Leeren",
+  "download": "CSV herunterladen",
+  "busy": "Playlists werden gelesen…",
+  "error": "Der Export konnte nicht gelesen werden. Wähle eine ZIP-Datei mit Kontodaten oder die entpackten Playlist-JSON-Dateien.",
+  "large": "Die ZIP-Datei darf bis zu 512 MiB groß sein. Für die Playlists gelten insgesamt 64 MiB JSON, 5.000 Playlists und 250.000 Einträge als Obergrenzen. Wähle bei größeren Exporten weniger JSON-Dateien auf einmal aus.",
+  "empty": "Keine Playlist-Einträge gefunden. Prüfe, ob du Spotify-Kontodaten mit Playlists ausgewählt hast.",
+  "total": "CSV-Zeilen",
+  "select": "Exportieren",
+  "all": "Alle Playlists",
+  "preview": "Die Vorschau zeigt höchstens die ersten 10 Zeilen. Die CSV enthält zusätzlich Playlist-Nummer, Eintragstyp, Album, Datum des Hinzufügens und Spotify-URI, soweit vorhanden.",
+  "playlist": "Playlist",
+  "position": "Position",
+  "title": "Titel",
+  "creator": "Künstler oder Show"
+}
