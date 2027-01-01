@@ -196895,6 +196895,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "tablecloth-size-calculator",
+    category: "math",
+    icon: "ruler",
+    tags: [
+      "tablecloth size calculator",
+      "table linen",
+      "tablecloth drop",
+      "round table",
+      "oval table",
+      "banquet tables",
+      "overhang",
+      "wedding linens",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مقاس مفرش الطاولة",
+        description:
+          "حدّد مقاس المفرش لطاولة مستديرة أو مستطيلة أو مربعة أو بيضاوية. احسب طول تدلّي المفرش من كل حافة أو مقدار النقص بالسنتيمتر أو البوصة.",
+      },
+      de: {
+        name: "Tischdeckengröße berechnen",
+        description:
+          "Finde die passende Tischdecke für einen runden, rechteckigen, quadratischen oder ovalen Tisch. Prüfe in Zentimetern oder Zoll, wie viel an jeder Kante überhängt oder fehlt.",
+      },
+      en: {
+        name: "Tablecloth Size Calculator",
+        description:
+          "Find the tablecloth size for a round, rectangular, square or oval table. Check how far a cloth hangs over each edge or falls short in inches or centimeters.",
+      },
+      es: {
+        name: "Calculadora de medidas de manteles",
+        description:
+          "Calcula el tamaño del mantel para una mesa redonda, rectangular, cuadrada u ovalada. Comprueba en centímetros o pulgadas cuánto cuelga o cuánto falta en cada borde.",
+      },
+      fr: {
+        name: "Calculateur de taille de nappe",
+        description:
+          "Calculez les dimensions d’une nappe pour une table ronde, rectangulaire, carrée ou ovale. Vérifiez en centimètres ou en pouces la retombée ou la longueur manquante de chaque côté.",
+      },
+      he: {
+        name: "מחשבון מידות למפת שולחן",
+        description:
+          "מצאו את מידת המפה לשולחן עגול, מלבני, מרובע או אליפטי. בדקו בסנטימטרים או באינצ׳ים כמה בד משתפל מכל קצה או כמה חסר לכיסוי השולחן.",
+      },
+      hi: {
+        name: "मेज़पोश का साइज़ कैलकुलेटर",
+        description:
+          "गोल, आयताकार, वर्गाकार या अंडाकार मेज़ के लिए सही मेज़पोश चुनें। इंच या सेंटीमीटर में देखें कि कपड़ा हर किनारे से कितना लटकेगा या कितना कम पड़ेगा।",
+      },
+      id: {
+        name: "Kalkulator Ukuran Taplak Meja",
+        description:
+          "Cari ukuran taplak untuk meja bulat, persegi panjang, persegi, atau oval. Periksa panjang kain yang menjuntai atau kurang di tiap tepi dalam inci atau sentimeter.",
+      },
+      it: {
+        name: "Calcolatore delle misure della tovaglia",
+        description:
+          "Calcola le misure della tovaglia per un tavolo rotondo, rettangolare, quadrato o ovale. Verifica in centimetri o pollici la caduta o quanto manca per coprire ogni lato.",
+      },
+      ja: {
+        name: "テーブルクロスのサイズ計算機",
+        description:
+          "丸・長方形・正方形・楕円のテーブルに合うクロスのサイズを計算。各辺から垂れる長さや、天板の端までどれだけ足りないかをセンチまたはインチで確認できます。",
+      },
+      ko: {
+        name: "식탁보 사이즈 계산기",
+        description:
+          "원형, 직사각형, 정사각형, 타원형 식탁에 맞는 식탁보 크기를 계산하세요. 가장자리마다 식탁보가 얼마나 내려오거나 모자라는지 센티미터나 인치로 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Saiz Alas Meja",
+        description:
+          "Cari saiz alas untuk meja bulat, segi empat tepat, segi empat sama atau bujur. Semak labuh kain atau kekurangan kain pada setiap tepi dalam inci atau sentimeter.",
+      },
+      nl: {
+        name: "Maat van je tafelkleed berekenen",
+        description:
+          "Bereken de maat van een tafelkleed voor een ronde, rechthoekige, vierkante of ovale tafel. Bekijk per rand hoeveel het kleed overhangt of tekortkomt in centimeters of inches.",
+      },
+      no: {
+        name: "Beregn størrelsen på duken",
+        description:
+          "Finn riktig dukstørrelse til runde, rektangulære, kvadratiske og ovale bord. Se hvor mye duken henger ned eller mangler ved hver kant i centimeter eller tommer.",
+      },
+      pl: {
+        name: "Kalkulator rozmiaru obrusu",
+        description:
+          "Dobierz obrus na stół okrągły, prostokątny, kwadratowy lub owalny. Sprawdź w centymetrach lub calach, ile materiału zwisa lub brakuje przy każdej krawędzi.",
+      },
+      pt: {
+        name: "Calculadora de tamanho de toalha de mesa",
+        description:
+          "Calcule o tamanho da toalha para mesa redonda, retangular, quadrada ou oval. Veja em centímetros ou polegadas quanto sobra ou falta para cobrir cada borda.",
+      },
+      ru: {
+        name: "Калькулятор размера скатерти",
+        description:
+          "Подберите скатерть для круглого, прямоугольного, квадратного или овального стола. Узнайте, на сколько сантиметров или дюймов она свисает или не доходит до каждого края.",
+      },
+      sv: {
+        name: "Beräkna storlek på bordsduk",
+        description:
+          "Hitta rätt dukstorlek till runda, rektangulära, kvadratiska och ovala bord. Se i centimeter eller tum hur långt duken hänger ned eller hur mycket som saknas vid varje kant.",
+      },
+      th: {
+        name: "เครื่องคำนวณขนาดผ้าปูโต๊ะ",
+        description:
+          "หาขนาดผ้าปูโต๊ะสำหรับโต๊ะกลม สี่เหลี่ยมผืนผ้า สี่เหลี่ยมจัตุรัส หรือวงรี ตรวจดูว่าชายผ้าห้อยลงมาหรือขาดไปเท่าไรในแต่ละด้านเป็นนิ้วหรือเซนติเมตร",
+      },
+      tr: {
+        name: "Masa Örtüsü Ölçüsü Hesaplama",
+        description:
+          "Yuvarlak, dikdörtgen, kare veya oval masa için örtü ölçüsünü hesaplayın. Her kenarda örtünün ne kadar sarktığını veya kısa kaldığını santimetre ya da inç olarak görün.",
+      },
+      vi: {
+        name: "Công cụ tính kích thước khăn trải bàn",
+        description:
+          "Tính kích thước khăn cho bàn tròn, chữ nhật, vuông hoặc bầu dục. Kiểm tra khăn rủ xuống bao nhiêu hay còn thiếu bao nhiêu ở mỗi mép bàn theo cm hoặc inch.",
+      },
+      "zh-CN": {
+        name: "桌布尺寸计算器",
+        description:
+          "根据圆桌、长方桌、方桌或椭圆桌的尺寸计算桌布大小。用厘米或英寸查看桌布每边垂下多长，或还差多少才能盖住桌面。",
+      },
+      "zh-TW": {
+        name: "桌巾尺寸計算機",
+        description:
+          "依圓桌、長方桌、方桌或橢圓桌的尺寸試算桌巾大小。用公分或英吋查看桌巾每邊垂下多長，或還差多少才能蓋住桌面。",
+      },
+    },
+  },
+  {
     slug: "tabs-to-spaces-converter",
     category: "text",
     secondaryCategories: ["developer"],

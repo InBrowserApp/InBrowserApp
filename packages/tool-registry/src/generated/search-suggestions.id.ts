@@ -7538,6 +7538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "table-tennis-scoreboard",
   },
   {
+    category: "math",
+    name: "Kalkulator Ukuran Taplak Meja",
+    slug: "tablecloth-size-calculator",
+  },
+  {
     category: "text",
     name: "Konverter Tab ke Spasi",
     slug: "tabs-to-spaces-converter",

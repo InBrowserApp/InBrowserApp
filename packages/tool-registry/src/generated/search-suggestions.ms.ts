@@ -7538,6 +7538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "table-tennis-scoreboard",
   },
   {
+    category: "math",
+    name: "Kalkulator Saiz Alas Meja",
+    slug: "tablecloth-size-calculator",
+  },
+  {
     category: "text",
     name: "Penukar Tab kepada Ruang",
     slug: "tabs-to-spaces-converter",

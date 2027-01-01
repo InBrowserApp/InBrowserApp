@@ -7538,6 +7538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "table-tennis-scoreboard",
   },
   {
+    category: "math",
+    name: "Calcolatore delle misure della tovaglia",
+    slug: "tablecloth-size-calculator",
+  },
+  {
     category: "text",
     name: "Convertire tabulazioni in spazi",
     slug: "tabs-to-spaces-converter",

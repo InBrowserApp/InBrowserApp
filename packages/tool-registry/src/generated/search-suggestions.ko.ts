@@ -7538,6 +7538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "table-tennis-scoreboard",
   },
   {
+    category: "math",
+    name: "식탁보 사이즈 계산기",
+    slug: "tablecloth-size-calculator",
+  },
+  {
     category: "text",
     name: "탭과 공백 변환기",
     slug: "tabs-to-spaces-converter",

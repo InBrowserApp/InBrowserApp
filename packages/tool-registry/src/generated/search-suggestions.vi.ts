@@ -7538,6 +7538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "table-tennis-scoreboard",
   },
   {
+    category: "math",
+    name: "Công cụ tính kích thước khăn trải bàn",
+    slug: "tablecloth-size-calculator",
+  },
+  {
     category: "text",
     name: "Chuyển tab thành dấu cách",
     slug: "tabs-to-spaces-converter",

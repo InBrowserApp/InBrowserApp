@@ -138646,6 +138646,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "tablecloth-size-calculator",
+    language: "ar",
+  },
+  {
+    slug: "tablecloth-size-calculator",
+    language: "de",
+  },
+  {
+    slug: "tablecloth-size-calculator",
+    language: "en",
+  },
+  {
+    slug: "tablecloth-size-calculator",
+    language: "es",
+  },
+  {
+    slug: "tablecloth-size-calculator",
+    language: "fr",
+  },
+  {
+    slug: "tablecloth-size-calculator",
+    language: "he",
+  },
+  {
+    slug: "tablecloth-size-calculator",
+    language: "hi",
+  },
+  {
+    slug: "tablecloth-size-calculator",
+    language: "id",
+  },
+  {
+    slug: "tablecloth-size-calculator",
+    language: "it",
+  },
+  {
+    slug: "tablecloth-size-calculator",
+    language: "ja",
+  },
+  {
+    slug: "tablecloth-size-calculator",
+    language: "ko",
+  },
+  {
+    slug: "tablecloth-size-calculator",
+    language: "ms",
+  },
+  {
+    slug: "tablecloth-size-calculator",
+    language: "nl",
+  },
+  {
+    slug: "tablecloth-size-calculator",
+    language: "no",
+  },
+  {
+    slug: "tablecloth-size-calculator",
+    language: "pl",
+  },
+  {
+    slug: "tablecloth-size-calculator",
+    language: "pt",
+  },
+  {
+    slug: "tablecloth-size-calculator",
+    language: "ru",
+  },
+  {
+    slug: "tablecloth-size-calculator",
+    language: "sv",
+  },
+  {
+    slug: "tablecloth-size-calculator",
+    language: "th",
+  },
+  {
+    slug: "tablecloth-size-calculator",
+    language: "tr",
+  },
+  {
+    slug: "tablecloth-size-calculator",
+    language: "vi",
+  },
+  {
+    slug: "tablecloth-size-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "tablecloth-size-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "tabs-to-spaces-converter",
     language: "ar",
   },

@@ -7538,6 +7538,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "table-tennis-scoreboard",
   },
   {
+    category: "math",
+    name: "Calculadora de medidas de manteles",
+    slug: "tablecloth-size-calculator",
+  },
+  {
     category: "text",
     name: "Convertir tabulaciones en espacios",
     slug: "tabs-to-spaces-converter",
