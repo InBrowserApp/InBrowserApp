@@ -2858,6 +2858,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "floppy-disk-image-viewer",
   },
   {
+    category: "math",
+    name: "플라잉 기스 퀼트 재단 계산기",
+    slug: "flying-geese-calculator",
+  },
+  {
     category: "image",
     name: "초점 거리와 화각 시뮬레이터",
     slug: "focal-length-simulator",

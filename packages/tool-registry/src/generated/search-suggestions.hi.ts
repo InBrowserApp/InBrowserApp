@@ -2858,6 +2858,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "floppy-disk-image-viewer",
   },
   {
+    category: "math",
+    name: "फ्लाइंग गीज़ क्विल्ट ब्लॉक कैलकुलेटर",
+    slug: "flying-geese-calculator",
+  },
+  {
     category: "image",
     name: "फ़ोकल लेंथ और फ़ील्ड ऑफ़ व्यू सिम्युलेटर",
     slug: "focal-length-simulator",

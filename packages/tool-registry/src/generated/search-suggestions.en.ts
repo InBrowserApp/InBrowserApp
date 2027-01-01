@@ -2858,6 +2858,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "floppy-disk-image-viewer",
   },
   {
+    category: "math",
+    name: "Flying Geese Calculator",
+    slug: "flying-geese-calculator",
+  },
+  {
     category: "image",
     name: "Focal Length & Field of View Simulator",
     slug: "focal-length-simulator",

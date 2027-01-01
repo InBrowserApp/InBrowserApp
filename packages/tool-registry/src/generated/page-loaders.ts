@@ -773,6 +773,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "flooring-calculator": () => import("@tool/flooring-calculator/page"),
   "floppy-disk-image-viewer": () =>
     import("@tool/floppy-disk-image-viewer/page"),
+  "flying-geese-calculator": () => import("@tool/flying-geese-calculator/page"),
   "focal-length-simulator": () => import("@tool/focal-length-simulator/page"),
   "folder-compare": () => import("@tool/folder-compare/page"),
   "font-file-viewer": () => import("@tool/font-file-viewer/page"),

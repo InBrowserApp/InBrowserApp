@@ -74742,6 +74742,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "flying-geese-calculator",
+    category: "math",
+    icon: "scissors",
+    tags: [
+      "flying geese calculator",
+      "quilting",
+      "no waste flying geese",
+      "four at a time",
+      "stitch and flip",
+      "patchwork",
+      "cutting chart",
+      "seam allowance",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مقاسات باتشورك الإوز الطائر (Flying Geese)",
+        description:
+          "احسب مقاسات القص وعدد قطع القماش لوحدات الإوز الطائر. قارن طريقة الخياطة والقلب بطريقة صنع أربع وحدات معًا، واعرف مقاس التشذيب وعدد الوحدات الزائدة.",
+      },
+      de: {
+        name: "Flying Geese – Zuschnittrechner",
+        description:
+          "Berechne Zuschnittmaße und Stückzahlen für Flying Geese. Vergleiche Stitch and Flip mit der Methode für vier Blöcke ohne Verschnitt, inklusive Trimmmaßen und Reserve.",
+      },
+      en: {
+        name: "Flying Geese Calculator",
+        description:
+          "Calculate Flying Geese quilt cutting sizes and fabric piece counts. Compare stitch and flip with four at a time, including trim dimensions and spare units.",
+      },
+      es: {
+        name: "Calculadora de bloques Flying Geese para patchwork",
+        description:
+          "Calcula las medidas de corte y la cantidad de piezas para bloques Flying Geese. Compara el método de coser y voltear con el de cuatro a la vez, con medidas de escuadrado y bloques sobrantes.",
+      },
+      fr: {
+        name: "Calculateur de vol d’oies (Flying Geese) en patchwork",
+        description:
+          "Calculez les dimensions de coupe et le nombre de pièces pour un vol d’oies. Comparez la méthode bloc par bloc et celle par quatre, avec les dimensions de recoupe et les blocs en surplus.",
+      },
+      he: {
+        name: "מחשבון לחיתוך יחידות טלאים Flying Geese",
+        description:
+          "חשבו את מידות הגזירה ומספר חלקי הבד ליחידות Flying Geese. השוו בין תפירה והיפוך להכנת ארבע יחידות בבת אחת ובדקו את המידות ליישור הקצוות ואת מספר היחידות העודפות.",
+      },
+      hi: {
+        name: "फ्लाइंग गीज़ क्विल्ट ब्लॉक कैलकुलेटर",
+        description:
+          "फ्लाइंग गीज़ ब्लॉक के लिए कपड़े की कटाई का माप और टुकड़ों की संख्या निकालें। सिलकर पलटने और एक साथ चार ब्लॉक बनाने के तरीकों की तुलना करें। छँटाई का माप और बचे हुए ब्लॉक देखें।",
+      },
+      id: {
+        name: "Kalkulator Blok Flying Geese",
+        description:
+          "Hitung ukuran dan jumlah potongan kain untuk blok quilt Flying Geese. Bandingkan teknik jahit dan balik dengan cara membuat empat blok sekaligus, termasuk ukuran setelah dirapikan dan sisa blok.",
+      },
+      it: {
+        name: "Calcolatore per blocchi Flying Geese nel patchwork",
+        description:
+          "Calcola misure di taglio e numero di pezzi per i blocchi Flying Geese. Confronta la tecnica cuci e ribalta con il metodo da quattro blocchi, incluse le misure di rifilatura e i blocchi in più.",
+      },
+      ja: {
+        name: "フライングギースの裁断サイズ計算機",
+        description:
+          "パッチワークのフライングギースに必要な布の寸法と枚数を計算。縫って返す方法と、無駄なく4枚ずつ作る方法で、切りそろえる寸法や余る枚数を比較できます。",
+      },
+      ko: {
+        name: "플라잉 기스 퀼트 재단 계산기",
+        description:
+          "플라잉 기스 블록에 필요한 원단의 재단 치수와 조각 수를 계산하세요. 한 개씩 박아 뒤집는 방법과 자투리 없이 네 개씩 만드는 방법의 정리 치수와 남는 수량을 비교할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Blok Kuilt Flying Geese",
+        description:
+          "Kira saiz dan bilangan potongan kain untuk blok Flying Geese. Bandingkan teknik jahit dan balik dengan cara membuat empat blok sekali gus. Semak saiz selepas dikemas dan baki blok.",
+      },
+      nl: {
+        name: "Snijmaten voor Flying Geese berekenen",
+        description:
+          "Bereken de snijmaten en aantallen stofdelen voor Flying Geese. Vergelijk stitch and flip met vier tegelijk zonder stofverlies en zie de bijsnijmaten en het aantal extra blokken.",
+      },
+      no: {
+        name: "Flying Geese-kalkulator",
+        description:
+          "Beregn skjæremål og antall stoffbiter til Flying Geese. Sammenlign én blokk om gangen med fire uten svinn, og se mål for renskjæring og antall blokker til overs.",
+      },
+      pl: {
+        name: "Kalkulator bloków Flying Geese",
+        description:
+          "Oblicz wymiary i liczbę elementów do wycięcia na patchworkowe bloki Flying Geese. Porównaj szycie pojedynczo i po cztery bez odpadów. Sprawdź wymiary po przycięciu i liczbę zapasowych bloków.",
+      },
+      pt: {
+        name: "Calculadora de blocos Flying Geese para patchwork",
+        description:
+          "Calcule as medidas de corte e a quantidade de peças para blocos Flying Geese. Compare os métodos de um e de quatro blocos por vez e confira as medidas de refilo e os blocos extras.",
+      },
+      ru: {
+        name: "Калькулятор раскроя блока «Летящие гуси»",
+        description:
+          "Рассчитайте размеры и количество деталей для лоскутных блоков «Летящие гуси». Сравните пошив по одному и по четыре без отходов. Узнайте размеры для подрезки и число запасных блоков.",
+      },
+      sv: {
+        name: "Beräkna skärmått för flygande gäss",
+        description:
+          "Beräkna skärmått och antal tygbitar till Flying Geese. Jämför ett block i taget med fyra åt gången utan spill. Se mått för renskärning och hur många block som blir över.",
+      },
+      th: {
+        name: "เครื่องคำนวณขนาดผ้าสำหรับบล็อก Flying Geese",
+        description:
+          "คำนวณขนาดตัดและจำนวนชิ้นผ้าสำหรับบล็อกควิลต์ Flying Geese เปรียบเทียบวิธีเย็บแล้วพลิกกับวิธีทำครั้งละสี่บล็อกโดยไม่เหลือเศษ พร้อมดูขนาดหลังเล็มขอบและจำนวนบล็อกที่เหลือ",
+      },
+      tr: {
+        name: "Flying Geese kırkyama bloğu hesaplama",
+        description:
+          "Flying Geese blokları için kesim ölçülerini ve kumaş parçası sayılarını hesaplayın. Tek tek ve dörderli dikim yöntemlerini, düzeltme ölçülerini ve artan blokları karşılaştırın.",
+      },
+      vi: {
+        name: "Tính kích thước cắt vải ghép khối Flying Geese",
+        description:
+          "Tính kích thước và số mảnh vải cần cắt cho khối Flying Geese. So sánh cách may rồi lật với cách may bốn khối một lần, xem kích thước sau khi xén và số khối dư.",
+      },
+      "zh-CN": {
+        name: "飞雁拼布（Flying Geese）裁剪计算器",
+        description:
+          "计算飞雁拼块的裁布尺寸和布片数量，对比逐块缝翻法和一次做四块的无废料法，查看修边尺寸和多余块数。",
+      },
+      "zh-TW": {
+        name: "飛雁拼布（Flying Geese）裁剪計算機",
+        description:
+          "計算飛雁布塊的裁布尺寸與片數，比較逐塊車縫翻折和一次做四塊的零耗損做法，查看修邊尺寸與多出的塊數。",
+      },
+    },
+  },
+  {
     slug: "focal-length-simulator",
     category: "image",
     icon: "camera",

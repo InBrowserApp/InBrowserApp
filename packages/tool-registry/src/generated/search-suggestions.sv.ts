@@ -2858,6 +2858,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "floppy-disk-image-viewer",
   },
   {
+    category: "math",
+    name: "Beräkna skärmått för flygande gäss",
+    slug: "flying-geese-calculator",
+  },
+  {
     category: "image",
     name: "Simulator för brännvidd och bildvinkel",
     slug: "focal-length-simulator",

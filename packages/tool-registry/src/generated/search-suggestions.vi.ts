@@ -2858,6 +2858,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "floppy-disk-image-viewer",
   },
   {
+    category: "math",
+    name: "Tính kích thước cắt vải ghép khối Flying Geese",
+    slug: "flying-geese-calculator",
+  },
+  {
     category: "image",
     name: "Mô phỏng tiêu cự và góc nhìn",
     slug: "focal-length-simulator",

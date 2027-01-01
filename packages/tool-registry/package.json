@@ -578,6 +578,7 @@
     "@tool/floor-plan-measurement": "workspace:*",
     "@tool/flooring-calculator": "workspace:*",
     "@tool/floppy-disk-image-viewer": "workspace:*",
+    "@tool/flying-geese-calculator": "workspace:*",
     "@tool/focal-length-simulator": "workspace:*",
     "@tool/folder-compare": "workspace:*",
     "@tool/font-file-viewer": "workspace:*",

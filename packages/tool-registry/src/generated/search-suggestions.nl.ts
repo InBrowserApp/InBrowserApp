@@ -2858,6 +2858,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "floppy-disk-image-viewer",
   },
   {
+    category: "math",
+    name: "Snijmaten voor Flying Geese berekenen",
+    slug: "flying-geese-calculator",
+  },
+  {
     category: "image",
     name: "Simulator voor brandpuntsafstand en beeldhoek",
     slug: "focal-length-simulator",

@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de vol d’oies (Flying Geese) en patchwork",
+  "description": "Calculez les dimensions de coupe et le nombre de pièces pour un vol d’oies. Comparez la méthode bloc par bloc et celle par quatre, avec les dimensions de recoupe et les blocs en surplus."
+}

@@ -52534,6 +52534,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "flying-geese-calculator",
+    language: "ar",
+  },
+  {
+    slug: "flying-geese-calculator",
+    language: "de",
+  },
+  {
+    slug: "flying-geese-calculator",
+    language: "en",
+  },
+  {
+    slug: "flying-geese-calculator",
+    language: "es",
+  },
+  {
+    slug: "flying-geese-calculator",
+    language: "fr",
+  },
+  {
+    slug: "flying-geese-calculator",
+    language: "he",
+  },
+  {
+    slug: "flying-geese-calculator",
+    language: "hi",
+  },
+  {
+    slug: "flying-geese-calculator",
+    language: "id",
+  },
+  {
+    slug: "flying-geese-calculator",
+    language: "it",
+  },
+  {
+    slug: "flying-geese-calculator",
+    language: "ja",
+  },
+  {
+    slug: "flying-geese-calculator",
+    language: "ko",
+  },
+  {
+    slug: "flying-geese-calculator",
+    language: "ms",
+  },
+  {
+    slug: "flying-geese-calculator",
+    language: "nl",
+  },
+  {
+    slug: "flying-geese-calculator",
+    language: "no",
+  },
+  {
+    slug: "flying-geese-calculator",
+    language: "pl",
+  },
+  {
+    slug: "flying-geese-calculator",
+    language: "pt",
+  },
+  {
+    slug: "flying-geese-calculator",
+    language: "ru",
+  },
+  {
+    slug: "flying-geese-calculator",
+    language: "sv",
+  },
+  {
+    slug: "flying-geese-calculator",
+    language: "th",
+  },
+  {
+    slug: "flying-geese-calculator",
+    language: "tr",
+  },
+  {
+    slug: "flying-geese-calculator",
+    language: "vi",
+  },
+  {
+    slug: "flying-geese-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "flying-geese-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "focal-length-simulator",
     language: "ar",
   },

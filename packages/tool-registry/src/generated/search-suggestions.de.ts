@@ -2858,6 +2858,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "floppy-disk-image-viewer",
   },
   {
+    category: "math",
+    name: "Flying Geese – Zuschnittrechner",
+    slug: "flying-geese-calculator",
+  },
+  {
     category: "image",
     name: "Simulator für Brennweite und Bildwinkel",
     slug: "focal-length-simulator",
