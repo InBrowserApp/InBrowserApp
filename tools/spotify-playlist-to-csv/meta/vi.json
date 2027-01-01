@@ -1,0 +1,4 @@
+{
+  "name": "Chuyển danh sách phát Spotify sang CSV",
+  "description": "Xuất một hoặc tất cả danh sách phát Spotify sang CSV từ tệp ZIP hoặc JSON chứa dữ liệu tài khoản. Giữ thứ tự bài hát, nghệ sĩ, album và ngày thêm mà không cần đăng nhập khi chuyển đổi."
+}

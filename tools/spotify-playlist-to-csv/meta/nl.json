@@ -1,0 +1,4 @@
+{
+  "name": "Spotify-playlists naar CSV exporteren",
+  "description": "Zet één of alle Spotify-playlists uit je accountgegevens (ZIP of JSON) om naar CSV. Behoud volgorde, artiesten, albums en datums van toevoeging zonder hier in te loggen."
+}

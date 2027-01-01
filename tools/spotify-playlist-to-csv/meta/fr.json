@@ -1,0 +1,4 @@
+{
+  "name": "Convertisseur de playlists Spotify en CSV",
+  "description": "Exportez une ou toutes vos playlists Spotify en CSV depuis le ZIP ou les fichiers JSON de votre compte. Conservez l’ordre, les artistes, les albums et les dates d’ajout sans vous connecter ici."
+}

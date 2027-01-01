@@ -7243,6 +7243,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "spotify-listening-stats",
   },
   {
+    category: "audio",
+    name: "Spotify-Playlists als CSV exportieren",
+    slug: "spotify-playlist-to-csv",
+  },
+  {
     category: "spreadsheet",
     name: "Daten aus Excel und Apple Numbers exportieren",
     slug: "spreadsheet-data-export",

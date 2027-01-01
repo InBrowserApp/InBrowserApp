@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Spotify 플레이리스트 열기",
+  "changeFile": "파일 교체",
+  "dropHint": "Spotify 계정 데이터 ZIP 파일 하나를 여기에 놓거나 한 번에 내보낸 Playlist JSON 파일들을 선택하세요.",
+  "privacy": "파일은 이 브라우저에서만 처리합니다. 여기서는 Spotify에 로그인할 필요가 없습니다.",
+  "example": "예시 보기",
+  "clear": "지우기",
+  "download": "CSV 다운로드",
+  "busy": "플레이리스트 읽는 중…",
+  "error": "내보낸 데이터를 읽지 못했습니다. 계정 데이터 ZIP 파일 하나 또는 압축을 푼 Playlist JSON 파일들을 선택하세요.",
+  "large": "ZIP은 최대 512 MiB, 플레이리스트 JSON은 합계 64 MiB, 플레이리스트는 5,000개, 항목은 250,000개까지 지원합니다. 한도를 넘으면 한 번에 선택하는 JSON 파일 수를 줄이세요.",
+  "empty": "플레이리스트 항목이 없습니다. 선택한 Spotify 계정 데이터에 플레이리스트가 포함되어 있는지 확인하세요.",
+  "total": "CSV 행 수",
+  "select": "내보낼 목록",
+  "all": "모든 플레이리스트",
+  "preview": "처음 10행까지 표시합니다. CSV에는 플레이리스트 번호와 항목 유형이 포함되며, 정보가 있으면 앨범, 추가 날짜, Spotify URI도 포함됩니다.",
+  "playlist": "플레이리스트",
+  "position": "순서",
+  "title": "제목",
+  "creator": "아티스트 또는 프로그램"
+}

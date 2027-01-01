@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Open Spotify playlists",
+  "changeFile": "Replace files",
+  "dropHint": "Drop one Spotify account data ZIP or select the Playlist JSON files from one export.",
+  "privacy": "Your files stay in this browser. No Spotify sign-in needed.",
+  "example": "Try an example",
+  "clear": "Clear",
+  "download": "Download CSV",
+  "busy": "Reading playlists…",
+  "error": "Could not read this export. Choose one account data ZIP or the extracted Playlist JSON files.",
+  "large": "Use a ZIP up to 512 MiB with up to 64 MiB of playlist JSON, 5,000 playlists and 250,000 items. For larger exports, select fewer JSON files at a time.",
+  "empty": "No playlist items found. Check that you selected Spotify account data with playlists.",
+  "total": "CSV rows",
+  "select": "Export",
+  "all": "All playlists",
+  "preview": "First 10 rows at most. The CSV also includes playlist number, item type, album, date added and Spotify URI when available.",
+  "playlist": "Playlist",
+  "position": "Position",
+  "title": "Title",
+  "creator": "Artist or show"
+}

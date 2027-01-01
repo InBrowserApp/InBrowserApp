@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Åpne Spotify-spillelister",
+  "changeFile": "Bytt filer",
+  "dropHint": "Slipp én ZIP-fil med kontodata fra Spotify her, eller velg JSON-filene med navn som starter med Playlist fra samme eksport.",
+  "privacy": "Filene blir i denne nettleseren. Du trenger ikke logge på Spotify her.",
+  "example": "Prøv et eksempel",
+  "clear": "Tøm",
+  "download": "Last ned CSV",
+  "busy": "Leser spillelister…",
+  "error": "Kunne ikke lese eksporten. Velg én ZIP-fil med kontodata eller de utpakkede JSON-filene for spillelistene.",
+  "large": "Bruk en ZIP-fil på opptil 512 MiB med til sammen høyst 64 MiB spillelistedata i JSON, 5 000 spillelister og 250 000 oppføringer. Velg færre JSON-filer om gangen ved større eksporter.",
+  "empty": "Fant ingen oppføringer i spillelistene. Sjekk at du har valgt kontodata fra Spotify med spillelister.",
+  "total": "CSV-rader",
+  "select": "Eksporter",
+  "all": "Alle spillelister",
+  "preview": "Viser opptil de første 10 radene. CSV-filen inneholder også spillelistenummer, type, album, dato lagt til og Spotify-URI når de er tilgjengelige.",
+  "playlist": "Spilleliste",
+  "position": "Plassering",
+  "title": "Tittel",
+  "creator": "Artist eller podkast"
+}

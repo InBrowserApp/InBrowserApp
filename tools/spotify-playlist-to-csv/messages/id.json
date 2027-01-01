@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Buka playlist Spotify",
+  "changeFile": "Ganti file",
+  "dropHint": "Letakkan satu file ZIP data akun Spotify di sini atau pilih file JSON Playlist dari satu ekspor.",
+  "privacy": "File tetap di browser ini. Anda tidak perlu login ke Spotify di sini.",
+  "example": "Coba contoh",
+  "clear": "Hapus",
+  "download": "Unduh CSV",
+  "busy": "Membaca playlist…",
+  "error": "Data ekspor tidak dapat dibaca. Pilih satu file ZIP data akun atau file JSON Playlist yang sudah diekstrak.",
+  "large": "Batas ukuran ZIP 512 MiB dan total file JSON playlist 64 MiB, dengan maksimal 5.000 playlist dan 250.000 item. Untuk ekspor yang lebih besar, pilih lebih sedikit file JSON setiap kali.",
+  "empty": "Tidak ada item playlist yang ditemukan. Pastikan data akun Spotify yang dipilih berisi playlist.",
+  "total": "Baris CSV",
+  "select": "Ekspor",
+  "all": "Semua playlist",
+  "preview": "Pratinjau menampilkan hingga 10 baris pertama. CSV juga memuat nomor playlist, jenis item, album, tanggal ditambahkan, dan URI Spotify jika tersedia.",
+  "playlist": "Playlist",
+  "position": "Posisi",
+  "title": "Judul",
+  "creator": "Artis atau acara"
+}

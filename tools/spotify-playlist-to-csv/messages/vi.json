@@ -1,0 +1,21 @@
+{
+  "chooseFile": "Mở danh sách phát Spotify",
+  "changeFile": "Đổi tệp",
+  "dropHint": "Thả một tệp ZIP dữ liệu tài khoản Spotify hoặc chọn các tệp Playlist định dạng JSON từ cùng một lần xuất.",
+  "privacy": "Tệp chỉ được xử lý trong trình duyệt này. Bạn không cần đăng nhập Spotify tại đây.",
+  "example": "Thử ví dụ",
+  "clear": "Xóa",
+  "download": "Tải CSV xuống",
+  "busy": "Đang đọc danh sách phát…",
+  "error": "Không đọc được dữ liệu đã xuất. Hãy chọn một tệp ZIP dữ liệu tài khoản hoặc các tệp Playlist định dạng JSON đã giải nén.",
+  "large": "Tệp ZIP tối đa 512 MiB, tổng dung lượng JSON của các danh sách phát tối đa 64 MiB, không quá 5.000 danh sách và 250.000 mục. Nếu vượt giới hạn, hãy chọn ít tệp JSON hơn mỗi lần.",
+  "empty": "Không tìm thấy mục nào trong danh sách phát. Hãy kiểm tra xem dữ liệu tài khoản Spotify đã chọn có chứa danh sách phát không.",
+  "total": "Số hàng CSV",
+  "select": "Xuất",
+  "all": "Tất cả danh sách phát",
+  "preview": "Xem trước tối đa 10 hàng đầu tiên. CSV còn chứa số thứ tự danh sách phát, loại mục và các thông tin như album, ngày thêm, Spotify URI nếu có.",
+  "playlist": "Danh sách phát",
+  "position": "Vị trí",
+  "title": "Tiêu đề",
+  "creator": "Nghệ sĩ hoặc chương trình"
+}

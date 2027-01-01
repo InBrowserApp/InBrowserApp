@@ -1,0 +1,4 @@
+{
+  "name": "Spotify Çalma Listelerini CSV’ye Dönüştür",
+  "description": "Spotify hesap verilerinizdeki ZIP veya JSON dosyalarından tek bir çalma listesini ya da tümünü CSV’ye aktarın. Parça sırasını, sanatçıları, albümleri ve eklenme tarihlerini koruyun."
+}
