@@ -23,5 +23,6 @@
   "example": "載入範例",
   "copy": "複製結果",
   "copied": "已複製",
-  "failed": "無法複製"
+  "failed": "無法複製",
+  "outside": "超出模型適用範圍"
 }

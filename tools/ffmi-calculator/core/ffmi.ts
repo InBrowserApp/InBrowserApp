@@ -39,7 +39,7 @@ export function calculate(input: Measurements, percent: string, lang: string) {
     percentError,
     result: {
       value: format(ffmi),
-      normalized: format(normalized) + " kg/m²",
+      normalized: normalized.gt(0) ? format(normalized) + " kg/m²" : null,
       ffm: mass(lean),
       fm: mass(fat),
       fmi: format(fat.div(square)) + " kg/m²",

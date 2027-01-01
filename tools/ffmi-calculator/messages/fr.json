@@ -23,5 +23,6 @@
   "example": "Charger un exemple",
   "copy": "Copier le résultat",
   "copied": "Copié",
-  "failed": "Impossible de copier"
+  "failed": "Impossible de copier",
+  "outside": "Hors du domaine de validité du modèle"
 }

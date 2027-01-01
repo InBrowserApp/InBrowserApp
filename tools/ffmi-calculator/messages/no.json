@@ -23,5 +23,6 @@
   "example": "Last eksempel",
   "copy": "Kopier resultat",
   "copied": "Kopiert",
-  "failed": "Kunne ikke kopiere"
+  "failed": "Kunne ikke kopiere",
+  "outside": "Utenfor modellens gyldighetsområde"
 }

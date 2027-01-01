@@ -23,5 +23,6 @@
   "example": "Ladda exempel",
   "copy": "Kopiera resultat",
   "copied": "Kopierat",
-  "failed": "Kunde inte kopiera"
+  "failed": "Kunde inte kopiera",
+  "outside": "Utanför modellens giltighetsområde"
 }

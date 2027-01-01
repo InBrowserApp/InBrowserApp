@@ -26,10 +26,19 @@ export default function FfmiCalculator({
   const { result, percentError } = measurements
   const empty = !input.height && !input.inches && !input.weight && !percent
   const rows = ["normalized", "ffm", "fm", "fmi"] as const
+  const invalid = percentError || Object.keys(measurements.errors).length > 0
+  function copyLine(label: string, value: string | null) {
+    if (value === null) return label + " " + m.outside
+    return (
+      label +
+      " " +
+      (lang === "ar" || lang === "he" ? "\u2066" + value + "\u2069" : value)
+    )
+  }
   const copy = result
     ? [
-        m.result + " \u2066" + result.value + " kg/m²\u2069",
-        ...rows.map((key) => m[key] + " \u2066" + result[key] + "\u2069"),
+        copyLine(m.result, result.value + " kg/m²"),
+        ...rows.map((key) => copyLine(m[key], result[key])),
         m.note,
       ].join("\n")
     : ""
@@ -106,7 +115,9 @@ export default function FfmiCalculator({
                 {result.value} <span className="text-base">kg/m²</span>
               </bdi>
             ) : (
-              <p className="text-sm text-muted-foreground">{m.empty}</p>
+              <p className="text-sm text-muted-foreground">
+                {invalid ? "—" : m.empty}
+              </p>
             )}
           </div>
           {result && (
@@ -117,8 +128,11 @@ export default function FfmiCalculator({
                   className="flex flex-wrap items-baseline justify-between gap-x-2 gap-y-1 py-2"
                 >
                   <dt className="text-muted-foreground">{m[key]}</dt>
-                  <dd dir="ltr" className="font-medium tabular-nums">
-                    {result[key]}
+                  <dd
+                    dir={result[key] === null ? undefined : "ltr"}
+                    className="font-medium tabular-nums"
+                  >
+                    {result[key] ?? m.outside}
                   </dd>
                 </div>
               ))}

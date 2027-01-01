@@ -23,5 +23,6 @@
   "example": "Tải ví dụ",
   "copy": "Sao chép kết quả",
   "copied": "Đã sao chép",
-  "failed": "Không thể sao chép"
+  "failed": "Không thể sao chép",
+  "outside": "Ngoài phạm vi áp dụng của mô hình"
 }

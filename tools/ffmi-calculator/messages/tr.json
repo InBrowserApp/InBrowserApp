@@ -23,5 +23,6 @@
   "example": "Örnek yükle",
   "copy": "Sonucu kopyala",
   "copied": "Kopyalandı",
-  "failed": "Kopyalanamadı"
+  "failed": "Kopyalanamadı",
+  "outside": "Modelin geçerlilik aralığı dışında"
 }

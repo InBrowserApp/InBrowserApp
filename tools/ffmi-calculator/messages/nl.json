@@ -23,5 +23,6 @@
   "example": "Voorbeeld laden",
   "copy": "Resultaat kopiëren",
   "copied": "Gekopieerd",
-  "failed": "Kopiëren mislukt"
+  "failed": "Kopiëren mislukt",
+  "outside": "Buiten het bereik van het model"
 }

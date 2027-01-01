@@ -4,6 +4,7 @@ import { blank } from "@workspace/body-measurements"
 import { calculate } from "./core/ffmi"
 import Calculator from "./client"
 import m from "./messages/en.json"
+import he from "./messages/he.json"
 afterEach(cleanup)
 
 const sample = { ...blank, height: "175", weight: "75" }
@@ -63,9 +64,22 @@ test("loads the example, removes stale results and clears all measurements", () 
   fireEvent.change(percent, { target: { value: "100" } })
   expect(screen.getByRole("alert").textContent).toBe(m.percentError)
   expect(screen.queryByText("19.91 kg/m²")).toBeNull()
+  expect(screen.queryByText(m.empty)).toBeNull()
+  fireEvent.change(screen.getByLabelText(/Height \(cm/), {
+    target: { value: "220" },
+  })
+  fireEvent.change(percent, { target: { value: "90" } })
+  expect(screen.getByText(m.outside)).toBeTruthy()
+  expect(screen.getByText("1.55")).toBeTruthy()
   fireEvent.change(percent, { target: { value: "10" } })
   expect(button(m.copy).hasAttribute("disabled")).toBe(false)
   fireEvent.click(button(m.clear))
   expect((percent as HTMLInputElement).value).toBe("")
   expect(screen.getByText(m.empty)).toBeTruthy()
+})
+
+test("keeps the Hebrew example readable with left-to-right quantities", () => {
+  render(<Calculator lang="he" messages={he} />)
+  fireEvent.click(screen.getByRole("button", { name: he.example }))
+  expect(screen.getByText("60 kg / 132.28 lb").dir).toBe("ltr")
 })

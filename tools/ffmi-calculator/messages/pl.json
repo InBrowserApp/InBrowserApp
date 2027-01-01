@@ -23,5 +23,6 @@
   "example": "Wczytaj przykład",
   "copy": "Kopiuj wynik",
   "copied": "Skopiowano",
-  "failed": "Nie udało się skopiować"
+  "failed": "Nie udało się skopiować",
+  "outside": "Poza zakresem modelu"
 }

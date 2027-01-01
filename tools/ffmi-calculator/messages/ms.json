@@ -23,5 +23,6 @@
   "example": "Muatkan contoh",
   "copy": "Salin hasil",
   "copied": "Disalin",
-  "failed": "Tidak dapat menyalin"
+  "failed": "Tidak dapat menyalin",
+  "outside": "Di luar julat model"
 }

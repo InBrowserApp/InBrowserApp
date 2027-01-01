@@ -23,5 +23,6 @@
   "example": "Load example",
   "copy": "Copy result",
   "copied": "Copied",
-  "failed": "Could not copy"
+  "failed": "Could not copy",
+  "outside": "Outside the model’s range"
 }
