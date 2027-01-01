@@ -1,0 +1,4 @@
+{
+  "name": "WordPress-Export in Markdown umwandeln",
+  "description": "Wandle einen WordPress-XML-Export (WXR) in Markdown-Dateien mit YAML-Kopf um. Sieh dir veröffentlichte Beiträge und Seiten lokal an und lade sie als ZIP herunter."
+}

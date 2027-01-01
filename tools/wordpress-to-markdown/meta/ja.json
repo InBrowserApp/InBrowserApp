@@ -1,0 +1,4 @@
+{
+  "name": "WordPress から Markdown への変換ツール",
+  "description": "WordPress のエクスポートファイル（WXR 形式の XML）を YAML フロントマター付きの Markdown に変換。公開済みの投稿と固定ページをブラウザーでプレビューし、ZIP にまとめてダウンロードできます。"
+}

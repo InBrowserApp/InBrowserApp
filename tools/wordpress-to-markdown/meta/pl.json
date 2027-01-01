@@ -1,0 +1,4 @@
+{
+  "name": "Konwerter eksportu WordPressa do Markdown",
+  "description": "Zamień eksport XML z WordPressa (WXR) na pliki Markdown z nagłówkiem YAML. Przejrzyj lokalnie opublikowane wpisy i strony, a następnie pobierz je w archiwum ZIP."
+}

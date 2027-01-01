@@ -8483,6 +8483,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "word-tracked-changes-extractor",
   },
   {
+    category: "document",
+    name: "WordPress से Markdown कन्वर्टर",
+    slug: "wordpress-to-markdown",
+  },
+  {
     category: "science",
     name: "कार्य और शक्ति कैलकुलेटर",
     slug: "work-and-power-calculator",

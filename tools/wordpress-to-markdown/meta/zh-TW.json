@@ -1,0 +1,4 @@
+{
+  "name": "WordPress 轉 Markdown 轉換器",
+  "description": "將 WordPress 匯出的 XML 檔（WXR）轉成含 YAML 檔頭的 Markdown 檔案。在本機預覽已發佈的文章與頁面，再打包成 ZIP 下載。"
+}

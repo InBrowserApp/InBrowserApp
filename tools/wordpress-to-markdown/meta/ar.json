@@ -1,0 +1,4 @@
+{
+  "name": "محوّل WordPress إلى Markdown",
+  "description": "حوّل ملف XML المصدّر من WordPress بصيغة WXR إلى ملفات Markdown مع بيانات YAML في بدايتها. عاين المقالات والصفحات المنشورة محليًا ونزّلها معًا في ملف ZIP."
+}

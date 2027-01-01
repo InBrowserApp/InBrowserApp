@@ -156034,6 +156034,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "wordpress-to-markdown",
+    language: "ar",
+  },
+  {
+    slug: "wordpress-to-markdown",
+    language: "de",
+  },
+  {
+    slug: "wordpress-to-markdown",
+    language: "en",
+  },
+  {
+    slug: "wordpress-to-markdown",
+    language: "es",
+  },
+  {
+    slug: "wordpress-to-markdown",
+    language: "fr",
+  },
+  {
+    slug: "wordpress-to-markdown",
+    language: "he",
+  },
+  {
+    slug: "wordpress-to-markdown",
+    language: "hi",
+  },
+  {
+    slug: "wordpress-to-markdown",
+    language: "id",
+  },
+  {
+    slug: "wordpress-to-markdown",
+    language: "it",
+  },
+  {
+    slug: "wordpress-to-markdown",
+    language: "ja",
+  },
+  {
+    slug: "wordpress-to-markdown",
+    language: "ko",
+  },
+  {
+    slug: "wordpress-to-markdown",
+    language: "ms",
+  },
+  {
+    slug: "wordpress-to-markdown",
+    language: "nl",
+  },
+  {
+    slug: "wordpress-to-markdown",
+    language: "no",
+  },
+  {
+    slug: "wordpress-to-markdown",
+    language: "pl",
+  },
+  {
+    slug: "wordpress-to-markdown",
+    language: "pt",
+  },
+  {
+    slug: "wordpress-to-markdown",
+    language: "ru",
+  },
+  {
+    slug: "wordpress-to-markdown",
+    language: "sv",
+  },
+  {
+    slug: "wordpress-to-markdown",
+    language: "th",
+  },
+  {
+    slug: "wordpress-to-markdown",
+    language: "tr",
+  },
+  {
+    slug: "wordpress-to-markdown",
+    language: "vi",
+  },
+  {
+    slug: "wordpress-to-markdown",
+    language: "zh-CN",
+  },
+  {
+    slug: "wordpress-to-markdown",
+    language: "zh-TW",
+  },
+  {
     slug: "work-and-power-calculator",
     language: "ar",
   },
