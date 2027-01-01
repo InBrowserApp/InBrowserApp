@@ -5713,6 +5713,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "permutation-combination-calculator",
   },
   {
+    category: "finance",
+    name: "Futterkosten für Hunde und Katzen berechnen",
+    slug: "pet-food-cost-calculator",
+  },
+  {
     category: "science",
     name: "Trockenmasse bei Hunde- und Katzenfutter berechnen",
     slug: "pet-food-dry-matter-calculator",

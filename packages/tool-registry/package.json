@@ -1149,6 +1149,7 @@
     "@tool/period-calculator": "workspace:*",
     "@tool/periodic-table": "workspace:*",
     "@tool/permutation-combination-calculator": "workspace:*",
+    "@tool/pet-food-cost-calculator": "workspace:*",
     "@tool/pet-food-dry-matter-calculator": "workspace:*",
     "@tool/pgp-key-generator": "workspace:*",
     "@tool/phone-number-extractor": "workspace:*",

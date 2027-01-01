@@ -5713,6 +5713,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "permutation-combination-calculator",
   },
   {
+    category: "finance",
+    name: "Kedi ve köpek maması maliyeti hesaplama",
+    slug: "pet-food-cost-calculator",
+  },
+  {
     category: "science",
     name: "Kedi ve Köpek Maması Kuru Madde Hesaplayıcı",
     slug: "pet-food-dry-matter-calculator",
