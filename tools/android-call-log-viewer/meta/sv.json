@@ -1,0 +1,4 @@
+{
+  "name": "Visa samtalshistorik från Android och exportera till CSV",
+  "description": "Öppna samtalsloggen i XML-format från SMS Backup & Restore. Sök på namn eller nummer, filtrera missade samtal, se total samtalstid och exportera träffarna till CSV."
+}

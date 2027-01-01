@@ -218,6 +218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "android-app-bundle-viewer",
   },
   {
+    category: "spreadsheet",
+    name: "Просмотр журнала звонков Android и экспорт в CSV",
+    slug: "android-call-log-viewer",
+  },
+  {
     category: "developer",
     name: "Восстановление стека вызовов Android R8",
     slug: "android-r8-retrace",

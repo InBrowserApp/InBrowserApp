@@ -3958,6 +3958,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "android-call-log-viewer",
+    language: "ar",
+  },
+  {
+    slug: "android-call-log-viewer",
+    language: "de",
+  },
+  {
+    slug: "android-call-log-viewer",
+    language: "en",
+  },
+  {
+    slug: "android-call-log-viewer",
+    language: "es",
+  },
+  {
+    slug: "android-call-log-viewer",
+    language: "fr",
+  },
+  {
+    slug: "android-call-log-viewer",
+    language: "he",
+  },
+  {
+    slug: "android-call-log-viewer",
+    language: "hi",
+  },
+  {
+    slug: "android-call-log-viewer",
+    language: "id",
+  },
+  {
+    slug: "android-call-log-viewer",
+    language: "it",
+  },
+  {
+    slug: "android-call-log-viewer",
+    language: "ja",
+  },
+  {
+    slug: "android-call-log-viewer",
+    language: "ko",
+  },
+  {
+    slug: "android-call-log-viewer",
+    language: "ms",
+  },
+  {
+    slug: "android-call-log-viewer",
+    language: "nl",
+  },
+  {
+    slug: "android-call-log-viewer",
+    language: "no",
+  },
+  {
+    slug: "android-call-log-viewer",
+    language: "pl",
+  },
+  {
+    slug: "android-call-log-viewer",
+    language: "pt",
+  },
+  {
+    slug: "android-call-log-viewer",
+    language: "ru",
+  },
+  {
+    slug: "android-call-log-viewer",
+    language: "sv",
+  },
+  {
+    slug: "android-call-log-viewer",
+    language: "th",
+  },
+  {
+    slug: "android-call-log-viewer",
+    language: "tr",
+  },
+  {
+    slug: "android-call-log-viewer",
+    language: "vi",
+  },
+  {
+    slug: "android-call-log-viewer",
+    language: "zh-CN",
+  },
+  {
+    slug: "android-call-log-viewer",
+    language: "zh-TW",
+  },
+  {
     slug: "android-r8-retrace",
     language: "ar",
   },

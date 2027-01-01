@@ -63,6 +63,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/air-conditioner-btu-calculator/page"),
   "android-app-bundle-viewer": () =>
     import("@tool/android-app-bundle-viewer/page"),
+  "android-call-log-viewer": () => import("@tool/android-call-log-viewer/page"),
   "android-r8-retrace": () => import("@tool/android-r8-retrace/page"),
   "animated-avif-converter": () => import("@tool/animated-avif-converter/page"),
   "animated-image-to-mp4": () => import("@tool/animated-image-to-mp4/page"),

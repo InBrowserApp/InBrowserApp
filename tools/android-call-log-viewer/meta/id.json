@@ -1,0 +1,4 @@
+{
+  "name": "Penampil Riwayat Panggilan Android",
+  "description": "Buka file XML log panggilan dari SMS Backup & Restore. Cari berdasarkan nama atau nomor, filter panggilan tak terjawab, lihat total durasi, dan ekspor hasil ke CSV."
+}

@@ -5844,6 +5844,146 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "android-call-log-viewer",
+    category: "spreadsheet",
+    secondaryCategories: ["text"],
+    icon: "phone",
+    tags: [
+      "Android call history",
+      "call log viewer",
+      "calls.xml",
+      "SMS Backup & Restore",
+      "SyncTech",
+      "call log to CSV",
+      "missed calls",
+      "call duration",
+      "Excel",
+    ],
+    locales: {
+      ar: {
+        name: "عارض سجلّ مكالمات Android",
+        description:
+          "افتح ملف XML لسجلّ المكالمات من SMS Backup & Restore. ابحث بالاسم أو الرقم، واعرض المكالمات الفائتة وإجمالي المدة وصدّر المكالمات المطابقة إلى CSV.",
+      },
+      de: {
+        name: "Android-Anrufliste anzeigen und als CSV exportieren",
+        description:
+          "Öffne die XML-Anrufliste aus SMS Backup & Restore. Suche nach Namen oder Nummern, filtere entgangene Anrufe, prüfe die Gesamtdauer und exportiere Treffer als CSV.",
+      },
+      en: {
+        name: "Android Call Log Viewer",
+        description:
+          "Open a call history XML file from SMS Backup & Restore. Search by contact or number, filter missed calls, check total duration and export matching calls to CSV.",
+      },
+      es: {
+        name: "Visor del historial de llamadas de Android",
+        description:
+          "Abre el XML de llamadas de SMS Backup & Restore. Busca por contacto o número, filtra las llamadas perdidas, consulta la duración total y exporta los resultados a CSV.",
+      },
+      fr: {
+        name: "Visionneuse du journal d’appels Android",
+        description:
+          "Ouvrez le fichier XML de SMS Backup & Restore. Recherchez un contact ou un numéro, filtrez les appels manqués, consultez la durée totale et exportez les résultats en CSV.",
+      },
+      he: {
+        name: "מציג יומן השיחות של Android",
+        description:
+          "פתחו קובץ XML של היסטוריית השיחות מ־SMS Backup & Restore. חפשו לפי שם או מספר, סננו שיחות שלא נענו, בדקו את משך השיחות הכולל וייצאו את התוצאות ל־CSV.",
+      },
+      hi: {
+        name: "Android कॉल लॉग व्यूअर",
+        description:
+          "SMS Backup & Restore की कॉल हिस्ट्री की XML फ़ाइल खोलें। नाम या नंबर से खोजें, मिस्ड कॉल फ़िल्टर करें, कुल अवधि देखें और मिलती हुई कॉल CSV में एक्सपोर्ट करें।",
+      },
+      id: {
+        name: "Penampil Riwayat Panggilan Android",
+        description:
+          "Buka file XML log panggilan dari SMS Backup & Restore. Cari berdasarkan nama atau nomor, filter panggilan tak terjawab, lihat total durasi, dan ekspor hasil ke CSV.",
+      },
+      it: {
+        name: "Visualizzatore del registro chiamate Android",
+        description:
+          "Apri il file XML di SMS Backup & Restore. Cerca per contatto o numero, filtra le chiamate perse, controlla la durata totale ed esporta i risultati in CSV.",
+      },
+      ja: {
+        name: "Android通話履歴ビューアー",
+        description:
+          "SMS Backup & Restoreの通話履歴XMLを開き、連絡先や電話番号で検索。不在着信の絞り込みや合計通話時間の確認ができ、該当する履歴をCSVに書き出せます。",
+      },
+      ko: {
+        name: "Android 통화 기록 뷰어",
+        description:
+          "SMS Backup & Restore로 백업한 통화 기록 XML 파일을 열어 연락처나 전화번호로 검색하세요. 부재중 전화를 필터링하고 총 통화 시간을 확인한 뒤 검색 결과를 CSV로 내보낼 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar Log Panggilan Android",
+        description:
+          "Buka fail XML sejarah panggilan daripada SMS Backup & Restore. Cari mengikut nama atau nombor, tapis panggilan terlepas, semak jumlah tempoh dan eksport hasil ke CSV.",
+      },
+      nl: {
+        name: "Android-gespreksgeschiedenis bekijken en exporteren naar CSV",
+        description:
+          "Open het XML-bestand met oproepen uit SMS Backup & Restore. Zoek op naam of nummer, filter gemiste oproepen, bekijk de totale duur en exporteer de resultaten naar CSV.",
+      },
+      no: {
+        name: "Vis anropsloggen fra Android og eksporter til CSV",
+        description:
+          "Åpne anropsloggen i XML-format fra SMS Backup & Restore. Søk på navn eller nummer, filtrer tapte anrop, se samlet varighet og eksporter treffene til CSV.",
+      },
+      pl: {
+        name: "Przeglądarka historii połączeń z Androida",
+        description:
+          "Otwórz historię połączeń w XML z SMS Backup & Restore. Szukaj po nazwie lub numerze, filtruj nieodebrane połączenia, sprawdź łączny czas i wyeksportuj wyniki do CSV.",
+      },
+      pt: {
+        name: "Visualizador do histórico de chamadas do Android",
+        description:
+          "Abra o XML de chamadas do SMS Backup & Restore. Busque por contato ou número, filtre chamadas perdidas, veja a duração total e exporte os resultados para CSV.",
+      },
+      ru: {
+        name: "Просмотр журнала звонков Android и экспорт в CSV",
+        description:
+          "Откройте XML-файл журнала звонков из SMS Backup & Restore. Ищите по имени или номеру, отберите пропущенные звонки, узнайте общую длительность и сохраните результаты в CSV.",
+      },
+      sv: {
+        name: "Visa samtalshistorik från Android och exportera till CSV",
+        description:
+          "Öppna samtalsloggen i XML-format från SMS Backup & Restore. Sök på namn eller nummer, filtrera missade samtal, se total samtalstid och exportera träffarna till CSV.",
+      },
+      th: {
+        name: "เครื่องมือดูประวัติการโทร Android",
+        description:
+          "เปิดไฟล์ XML ประวัติการโทรจาก SMS Backup & Restore ค้นหาด้วยชื่อหรือเบอร์โทร กรองสายที่ไม่ได้รับ ดูเวลาโทรรวม และส่งออกรายการที่ตรงเงื่อนไขเป็น CSV",
+      },
+      tr: {
+        name: "Android Çağrı Geçmişi Görüntüleyici",
+        description:
+          "SMS Backup & Restore çağrı geçmişi XML dosyasını açın. Kişi veya numaraya göre arayın, cevapsız çağrıları filtreleyin, toplam süreyi görün ve sonuçları CSV’ye aktarın.",
+      },
+      vi: {
+        name: "Trình xem nhật ký cuộc gọi Android",
+        description:
+          "Mở tệp XML lưu nhật ký cuộc gọi từ SMS Backup & Restore. Tìm theo tên hoặc số điện thoại, lọc cuộc gọi nhỡ, xem tổng thời lượng và xuất kết quả ra CSV.",
+      },
+      "zh-CN": {
+        name: "Android 通话记录查看器",
+        description:
+          "打开 SMS Backup & Restore 备份的通话记录 XML 文件，按联系人或号码搜索，筛选未接电话，查看总通话时长，并将符合条件的记录导出为 CSV。",
+      },
+      "zh-TW": {
+        name: "Android 通話記錄檢視器",
+        description:
+          "開啟 SMS Backup & Restore 備份的通話記錄 XML 檔，依聯絡人或號碼搜尋、篩選未接來電、查看通話總時間，並將符合條件的記錄匯出為 CSV。",
+      },
+    },
+    relatedTools: [
+      "sms-backup-to-csv-converter",
+      "csv-editor",
+      "csv-to-xlsx-converter",
+      "csv-column-redactor",
+    ],
+  },
+  {
     slug: "android-r8-retrace",
     category: "developer",
     icon: "terminal",
@@ -239034,6 +239174,146 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "apk-manifest-viewer",
       "apk-permission-comparison",
       "archive-viewer",
+    ],
+  },
+  "android-call-log-viewer": {
+    slug: "android-call-log-viewer",
+    category: "spreadsheet",
+    secondaryCategories: ["text"],
+    icon: "phone",
+    tags: [
+      "Android call history",
+      "call log viewer",
+      "calls.xml",
+      "SMS Backup & Restore",
+      "SyncTech",
+      "call log to CSV",
+      "missed calls",
+      "call duration",
+      "Excel",
+    ],
+    locales: {
+      ar: {
+        name: "عارض سجلّ مكالمات Android",
+        description:
+          "افتح ملف XML لسجلّ المكالمات من SMS Backup & Restore. ابحث بالاسم أو الرقم، واعرض المكالمات الفائتة وإجمالي المدة وصدّر المكالمات المطابقة إلى CSV.",
+      },
+      de: {
+        name: "Android-Anrufliste anzeigen und als CSV exportieren",
+        description:
+          "Öffne die XML-Anrufliste aus SMS Backup & Restore. Suche nach Namen oder Nummern, filtere entgangene Anrufe, prüfe die Gesamtdauer und exportiere Treffer als CSV.",
+      },
+      en: {
+        name: "Android Call Log Viewer",
+        description:
+          "Open a call history XML file from SMS Backup & Restore. Search by contact or number, filter missed calls, check total duration and export matching calls to CSV.",
+      },
+      es: {
+        name: "Visor del historial de llamadas de Android",
+        description:
+          "Abre el XML de llamadas de SMS Backup & Restore. Busca por contacto o número, filtra las llamadas perdidas, consulta la duración total y exporta los resultados a CSV.",
+      },
+      fr: {
+        name: "Visionneuse du journal d’appels Android",
+        description:
+          "Ouvrez le fichier XML de SMS Backup & Restore. Recherchez un contact ou un numéro, filtrez les appels manqués, consultez la durée totale et exportez les résultats en CSV.",
+      },
+      he: {
+        name: "מציג יומן השיחות של Android",
+        description:
+          "פתחו קובץ XML של היסטוריית השיחות מ־SMS Backup & Restore. חפשו לפי שם או מספר, סננו שיחות שלא נענו, בדקו את משך השיחות הכולל וייצאו את התוצאות ל־CSV.",
+      },
+      hi: {
+        name: "Android कॉल लॉग व्यूअर",
+        description:
+          "SMS Backup & Restore की कॉल हिस्ट्री की XML फ़ाइल खोलें। नाम या नंबर से खोजें, मिस्ड कॉल फ़िल्टर करें, कुल अवधि देखें और मिलती हुई कॉल CSV में एक्सपोर्ट करें।",
+      },
+      id: {
+        name: "Penampil Riwayat Panggilan Android",
+        description:
+          "Buka file XML log panggilan dari SMS Backup & Restore. Cari berdasarkan nama atau nomor, filter panggilan tak terjawab, lihat total durasi, dan ekspor hasil ke CSV.",
+      },
+      it: {
+        name: "Visualizzatore del registro chiamate Android",
+        description:
+          "Apri il file XML di SMS Backup & Restore. Cerca per contatto o numero, filtra le chiamate perse, controlla la durata totale ed esporta i risultati in CSV.",
+      },
+      ja: {
+        name: "Android通話履歴ビューアー",
+        description:
+          "SMS Backup & Restoreの通話履歴XMLを開き、連絡先や電話番号で検索。不在着信の絞り込みや合計通話時間の確認ができ、該当する履歴をCSVに書き出せます。",
+      },
+      ko: {
+        name: "Android 통화 기록 뷰어",
+        description:
+          "SMS Backup & Restore로 백업한 통화 기록 XML 파일을 열어 연락처나 전화번호로 검색하세요. 부재중 전화를 필터링하고 총 통화 시간을 확인한 뒤 검색 결과를 CSV로 내보낼 수 있습니다.",
+      },
+      ms: {
+        name: "Pemapar Log Panggilan Android",
+        description:
+          "Buka fail XML sejarah panggilan daripada SMS Backup & Restore. Cari mengikut nama atau nombor, tapis panggilan terlepas, semak jumlah tempoh dan eksport hasil ke CSV.",
+      },
+      nl: {
+        name: "Android-gespreksgeschiedenis bekijken en exporteren naar CSV",
+        description:
+          "Open het XML-bestand met oproepen uit SMS Backup & Restore. Zoek op naam of nummer, filter gemiste oproepen, bekijk de totale duur en exporteer de resultaten naar CSV.",
+      },
+      no: {
+        name: "Vis anropsloggen fra Android og eksporter til CSV",
+        description:
+          "Åpne anropsloggen i XML-format fra SMS Backup & Restore. Søk på navn eller nummer, filtrer tapte anrop, se samlet varighet og eksporter treffene til CSV.",
+      },
+      pl: {
+        name: "Przeglądarka historii połączeń z Androida",
+        description:
+          "Otwórz historię połączeń w XML z SMS Backup & Restore. Szukaj po nazwie lub numerze, filtruj nieodebrane połączenia, sprawdź łączny czas i wyeksportuj wyniki do CSV.",
+      },
+      pt: {
+        name: "Visualizador do histórico de chamadas do Android",
+        description:
+          "Abra o XML de chamadas do SMS Backup & Restore. Busque por contato ou número, filtre chamadas perdidas, veja a duração total e exporte os resultados para CSV.",
+      },
+      ru: {
+        name: "Просмотр журнала звонков Android и экспорт в CSV",
+        description:
+          "Откройте XML-файл журнала звонков из SMS Backup & Restore. Ищите по имени или номеру, отберите пропущенные звонки, узнайте общую длительность и сохраните результаты в CSV.",
+      },
+      sv: {
+        name: "Visa samtalshistorik från Android och exportera till CSV",
+        description:
+          "Öppna samtalsloggen i XML-format från SMS Backup & Restore. Sök på namn eller nummer, filtrera missade samtal, se total samtalstid och exportera träffarna till CSV.",
+      },
+      th: {
+        name: "เครื่องมือดูประวัติการโทร Android",
+        description:
+          "เปิดไฟล์ XML ประวัติการโทรจาก SMS Backup & Restore ค้นหาด้วยชื่อหรือเบอร์โทร กรองสายที่ไม่ได้รับ ดูเวลาโทรรวม และส่งออกรายการที่ตรงเงื่อนไขเป็น CSV",
+      },
+      tr: {
+        name: "Android Çağrı Geçmişi Görüntüleyici",
+        description:
+          "SMS Backup & Restore çağrı geçmişi XML dosyasını açın. Kişi veya numaraya göre arayın, cevapsız çağrıları filtreleyin, toplam süreyi görün ve sonuçları CSV’ye aktarın.",
+      },
+      vi: {
+        name: "Trình xem nhật ký cuộc gọi Android",
+        description:
+          "Mở tệp XML lưu nhật ký cuộc gọi từ SMS Backup & Restore. Tìm theo tên hoặc số điện thoại, lọc cuộc gọi nhỡ, xem tổng thời lượng và xuất kết quả ra CSV.",
+      },
+      "zh-CN": {
+        name: "Android 通话记录查看器",
+        description:
+          "打开 SMS Backup & Restore 备份的通话记录 XML 文件，按联系人或号码搜索，筛选未接电话，查看总通话时长，并将符合条件的记录导出为 CSV。",
+      },
+      "zh-TW": {
+        name: "Android 通話記錄檢視器",
+        description:
+          "開啟 SMS Backup & Restore 備份的通話記錄 XML 檔，依聯絡人或號碼搜尋、篩選未接來電、查看通話總時間，並將符合條件的記錄匯出為 CSV。",
+      },
+    },
+    relatedTools: [
+      "sms-backup-to-csv-converter",
+      "csv-editor",
+      "csv-to-xlsx-converter",
+      "csv-column-redactor",
     ],
   },
   "android-r8-retrace": {

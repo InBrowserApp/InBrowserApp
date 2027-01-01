@@ -218,6 +218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "android-app-bundle-viewer",
   },
   {
+    category: "spreadsheet",
+    name: "מציג יומן השיחות של Android",
+    slug: "android-call-log-viewer",
+  },
+  {
     category: "developer",
     name: "שחזור מעקב מחסנית ב‑Android עם R8",
     slug: "android-r8-retrace",

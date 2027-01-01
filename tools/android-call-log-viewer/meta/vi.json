@@ -1,0 +1,4 @@
+{
+  "name": "Trình xem nhật ký cuộc gọi Android",
+  "description": "Mở tệp XML lưu nhật ký cuộc gọi từ SMS Backup & Restore. Tìm theo tên hoặc số điện thoại, lọc cuộc gọi nhỡ, xem tổng thời lượng và xuất kết quả ra CSV."
+}

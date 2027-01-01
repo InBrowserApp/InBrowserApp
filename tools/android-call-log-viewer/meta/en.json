@@ -1,0 +1,4 @@
+{
+  "name": "Android Call Log Viewer",
+  "description": "Open a call history XML file from SMS Backup & Restore. Search by contact or number, filter missed calls, check total duration and export matching calls to CSV."
+}
