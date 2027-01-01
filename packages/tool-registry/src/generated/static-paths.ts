@@ -81882,6 +81882,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "long-multiplication-calculator",
+    language: "ar",
+  },
+  {
+    slug: "long-multiplication-calculator",
+    language: "de",
+  },
+  {
+    slug: "long-multiplication-calculator",
+    language: "en",
+  },
+  {
+    slug: "long-multiplication-calculator",
+    language: "es",
+  },
+  {
+    slug: "long-multiplication-calculator",
+    language: "fr",
+  },
+  {
+    slug: "long-multiplication-calculator",
+    language: "he",
+  },
+  {
+    slug: "long-multiplication-calculator",
+    language: "hi",
+  },
+  {
+    slug: "long-multiplication-calculator",
+    language: "id",
+  },
+  {
+    slug: "long-multiplication-calculator",
+    language: "it",
+  },
+  {
+    slug: "long-multiplication-calculator",
+    language: "ja",
+  },
+  {
+    slug: "long-multiplication-calculator",
+    language: "ko",
+  },
+  {
+    slug: "long-multiplication-calculator",
+    language: "ms",
+  },
+  {
+    slug: "long-multiplication-calculator",
+    language: "nl",
+  },
+  {
+    slug: "long-multiplication-calculator",
+    language: "no",
+  },
+  {
+    slug: "long-multiplication-calculator",
+    language: "pl",
+  },
+  {
+    slug: "long-multiplication-calculator",
+    language: "pt",
+  },
+  {
+    slug: "long-multiplication-calculator",
+    language: "ru",
+  },
+  {
+    slug: "long-multiplication-calculator",
+    language: "sv",
+  },
+  {
+    slug: "long-multiplication-calculator",
+    language: "th",
+  },
+  {
+    slug: "long-multiplication-calculator",
+    language: "tr",
+  },
+  {
+    slug: "long-multiplication-calculator",
+    language: "vi",
+  },
+  {
+    slug: "long-multiplication-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "long-multiplication-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "lorem-ipsum-generator",
     language: "ar",
   },

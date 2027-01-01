@@ -4453,6 +4453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "long-division-calculator",
   },
   {
+    category: "math",
+    name: "حاسبة الضرب العمودي",
+    slug: "long-multiplication-calculator",
+  },
+  {
     category: "text",
     name: "مولد Lorem Ipsum",
     slug: "lorem-ipsum-generator",

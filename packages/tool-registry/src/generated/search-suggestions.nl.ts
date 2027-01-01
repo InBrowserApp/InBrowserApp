@@ -4453,6 +4453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "long-division-calculator",
   },
   {
+    category: "math",
+    name: "Cijferend vermenigvuldigen met uitwerking",
+    slug: "long-multiplication-calculator",
+  },
+  {
     category: "text",
     name: "Lorem Ipsum-generator",
     slug: "lorem-ipsum-generator",

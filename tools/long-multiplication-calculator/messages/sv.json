@@ -1,0 +1,21 @@
+{
+  "first": "Första faktorn",
+  "second": "Andra faktorn",
+  "swap": "Byt plats",
+  "clear": "Rensa",
+  "example": "Visa exempel",
+  "invalid": "Ange noll eller ett positivt tal med högst 12 siffror utan tusentalsavgränsare.",
+  "empty": "Ange båda faktorerna för att se uträkningen.",
+  "product": "Produkt",
+  "work": "Multiplikation med uppställning",
+  "select": "Välj en delprodukt för att se hur den räknas ut.",
+  "steps": "Siffra för siffra",
+  "write": "Skriv {digit}",
+  "carry": "Skriv {digit}, håll {carry} i minnet",
+  "shift": "Steg åt vänster · {places}",
+  "scale": "Antal decimaler i båda faktorerna tillsammans",
+  "whole": "Multiplicera först utan kommatecken.",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kunde inte kopiera"
+}

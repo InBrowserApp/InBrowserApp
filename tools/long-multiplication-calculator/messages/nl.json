@@ -1,0 +1,21 @@
+{
+  "first": "Eerste factor",
+  "second": "Tweede factor",
+  "swap": "Factoren wisselen",
+  "clear": "Wissen",
+  "example": "Voorbeeld laden",
+  "invalid": "Vul nul of een positief getal in met maximaal 12 cijfers, zonder scheidingstekens voor duizendtallen.",
+  "empty": "Vul beide factoren in om de stappen te zien.",
+  "product": "Product",
+  "work": "Cijferend vermenigvuldigen",
+  "select": "Kies een deelproduct om te zien hoe je het berekent.",
+  "steps": "Cijfer voor cijfer",
+  "write": "Schrijf {digit} op",
+  "carry": "Schrijf {digit} op, onthoud {carry}",
+  "shift": "Plaatsen naar links · {places}",
+  "scale": "Aantal decimalen in beide factoren samen",
+  "whole": "Vermenigvuldig eerst zonder komma’s.",
+  "copy": "Uitkomst kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

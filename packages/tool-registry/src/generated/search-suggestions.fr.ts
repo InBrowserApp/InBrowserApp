@@ -4453,6 +4453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "long-division-calculator",
   },
   {
+    category: "math",
+    name: "Calculatrice de multiplication posée",
+    slug: "long-multiplication-calculator",
+  },
+  {
     category: "text",
     name: "Générateur Lorem Ipsum",
     slug: "lorem-ipsum-generator",

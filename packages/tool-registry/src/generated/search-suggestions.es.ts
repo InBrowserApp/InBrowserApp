@@ -4453,6 +4453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "long-division-calculator",
   },
   {
+    category: "math",
+    name: "Calculadora de multiplicaciones en columna",
+    slug: "long-multiplication-calculator",
+  },
+  {
     category: "text",
     name: "Generador de Lorem Ipsum",
     slug: "lorem-ipsum-generator",

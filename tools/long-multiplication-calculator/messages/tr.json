@@ -1,0 +1,21 @@
+{
+  "first": "Birinci çarpan",
+  "second": "İkinci çarpan",
+  "swap": "Yer değiştir",
+  "clear": "Temizle",
+  "example": "Örneği yükle",
+  "invalid": "En fazla 12 basamaklı, sıfır veya sıfırdan büyük bir sayı girin. Binlik ayırıcı kullanmayın.",
+  "empty": "Adımları görmek için iki çarpanı da girin.",
+  "product": "Çarpım",
+  "work": "Alt alta çarpma",
+  "select": "Nasıl hesaplandığını görmek için bir ara çarpım seçin.",
+  "steps": "Basamak basamak",
+  "write": "{digit} yaz",
+  "carry": "{digit} yaz, elde {carry}",
+  "shift": "Sola kaydırılacak basamak sayısı · {places}",
+  "scale": "İki çarpandaki toplam ondalık basamak sayısı",
+  "whole": "Önce virgülleri yok sayarak çarpın.",
+  "copy": "Sonucu kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}

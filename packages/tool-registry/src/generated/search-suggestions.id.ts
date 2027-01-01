@@ -4453,6 +4453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "long-division-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator Perkalian Bersusun",
+    slug: "long-multiplication-calculator",
+  },
+  {
     category: "text",
     name: "Generator Lorem Ipsum",
     slug: "lorem-ipsum-generator",
