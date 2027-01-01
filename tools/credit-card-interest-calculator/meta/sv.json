@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna ränta på kreditkort",
+  "description": "Uppskatta räntan för en fakturaperiod utifrån årsränta, startsaldo, bokförda köp och inbetalningar. Se hur en tidigare inbetalning påverkar det genomsnittliga dagssaldot."
+}

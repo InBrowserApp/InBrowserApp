@@ -1554,6 +1554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator Faedah Kad Kredit",
+    slug: "credit-card-interest-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator Bayaran Minimum Kad Kredit",
     slug: "credit-card-minimum-payment-calculator",
   },

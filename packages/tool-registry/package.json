@@ -317,6 +317,7 @@
     "@tool/cpm-calculator": "workspace:*",
     "@tool/crc-checksum-calculator": "workspace:*",
     "@tool/create-fillable-pdf": "workspace:*",
+    "@tool/credit-card-interest-calculator": "workspace:*",
     "@tool/credit-card-minimum-payment-calculator": "workspace:*",
     "@tool/credit-card-validator": "workspace:*",
     "@tool/credit-utilization-calculator": "workspace:*",

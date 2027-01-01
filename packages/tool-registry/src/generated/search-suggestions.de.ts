@@ -1554,6 +1554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kreditkartenzinsen berechnen",
+    slug: "credit-card-interest-calculator",
+  },
+  {
+    category: "finance",
     name: "Kreditkarten-Mindestzahlung berechnen",
     slug: "credit-card-minimum-payment-calculator",
   },

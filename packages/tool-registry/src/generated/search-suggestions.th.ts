@@ -1554,6 +1554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "เครื่องคำนวณดอกเบี้ยบัตรเครดิต",
+    slug: "credit-card-interest-calculator",
+  },
+  {
+    category: "finance",
     name: "เครื่องคำนวณยอดชำระขั้นต่ำบัตรเครดิต",
     slug: "credit-card-minimum-payment-calculator",
   },

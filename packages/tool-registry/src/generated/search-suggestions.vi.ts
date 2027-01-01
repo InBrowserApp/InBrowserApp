@@ -1554,6 +1554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Công cụ tính lãi thẻ tín dụng",
+    slug: "credit-card-interest-calculator",
+  },
+  {
+    category: "finance",
     name: "Công cụ tính khoản thanh toán tối thiểu thẻ tín dụng",
     slug: "credit-card-minimum-payment-calculator",
   },

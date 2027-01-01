@@ -1554,6 +1554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Калькулятор процентов по кредитной карте",
+    slug: "credit-card-interest-calculator",
+  },
+  {
+    category: "finance",
     name: "Калькулятор минимального платежа по кредитной карте",
     slug: "credit-card-minimum-payment-calculator",
   },

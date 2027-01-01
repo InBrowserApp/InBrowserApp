@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator odsetek od karty kredytowej",
+  "description": "Oszacuj odsetki za jeden cykl na podstawie oprocentowania rocznego, salda początkowego oraz zaksięgowanych zakupów i spłat. Sprawdź wpływ wcześniejszej spłaty na średnie dzienne saldo."
+}

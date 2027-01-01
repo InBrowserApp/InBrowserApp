@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de intereses de tarjeta de crédito",
+  "description": "Estima los intereses de un ciclo de facturación con la tasa anual, el saldo inicial, las compras y los pagos registrados. Descubre cómo cambia el saldo promedio diario si pagas antes."
+}

@@ -1554,6 +1554,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "क्रेडिट कार्ड ब्याज कैलकुलेटर",
+    slug: "credit-card-interest-calculator",
+  },
+  {
+    category: "finance",
     name: "क्रेडिट कार्ड न्यूनतम भुगतान कैलकुलेटर",
     slug: "credit-card-minimum-payment-calculator",
   },
