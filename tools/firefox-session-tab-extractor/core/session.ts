@@ -18,7 +18,8 @@ function activePage(tab: Tab | null) {
   if (!Number.isInteger(position) || position < 1 || position > entries.length)
     return null
   const entry = entries[position - 1]
-  return { type: "url", url: entry?.url, name: entry?.title || undefined }
+  const title = typeof entry?.title === "string" ? entry.title.trim() : ""
+  return { type: "url", url: entry?.url, name: title || undefined }
 }
 
 export async function convert(file: Blob): Promise<Result> {

@@ -27,7 +27,7 @@ export default function Client({
           type: "module",
         })
       }
-      accept=".jsonlz4,.baklz4,.json"
+      accept=""
       formats="JSONLZ4 · BAKLZ4 · JSON · 32 MiB"
     />
   )

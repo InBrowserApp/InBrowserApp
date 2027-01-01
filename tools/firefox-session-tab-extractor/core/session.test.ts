@@ -65,3 +65,9 @@ it("distinguishes unsupported files from empty sessions and checks size before u
     error: "large",
   })
 })
+it("uses the web address when the stored title contains only spaces", async () => {
+  const result = await read([
+    { tabs: [{ entries: [{ ...page, title: "   " }] }] },
+  ])
+  expect(result).toMatchObject({ preview: [[page.url, page.url, "Firefox 1"]] })
+})
