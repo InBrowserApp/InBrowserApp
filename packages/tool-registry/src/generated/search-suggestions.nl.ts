@@ -7788,6 +7788,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "time-to-save-calculator",
   },
   {
+    category: "finance",
+    name: "Tijdgewogen rendement berekenen",
+    slug: "time-weighted-return-calculator",
+  },
+  {
     category: "time",
     name: "Tijdzoneconverter",
     slug: "time-zone-converter",

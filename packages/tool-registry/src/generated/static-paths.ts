@@ -143246,6 +143246,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "time-weighted-return-calculator",
+    language: "ar",
+  },
+  {
+    slug: "time-weighted-return-calculator",
+    language: "de",
+  },
+  {
+    slug: "time-weighted-return-calculator",
+    language: "en",
+  },
+  {
+    slug: "time-weighted-return-calculator",
+    language: "es",
+  },
+  {
+    slug: "time-weighted-return-calculator",
+    language: "fr",
+  },
+  {
+    slug: "time-weighted-return-calculator",
+    language: "he",
+  },
+  {
+    slug: "time-weighted-return-calculator",
+    language: "hi",
+  },
+  {
+    slug: "time-weighted-return-calculator",
+    language: "id",
+  },
+  {
+    slug: "time-weighted-return-calculator",
+    language: "it",
+  },
+  {
+    slug: "time-weighted-return-calculator",
+    language: "ja",
+  },
+  {
+    slug: "time-weighted-return-calculator",
+    language: "ko",
+  },
+  {
+    slug: "time-weighted-return-calculator",
+    language: "ms",
+  },
+  {
+    slug: "time-weighted-return-calculator",
+    language: "nl",
+  },
+  {
+    slug: "time-weighted-return-calculator",
+    language: "no",
+  },
+  {
+    slug: "time-weighted-return-calculator",
+    language: "pl",
+  },
+  {
+    slug: "time-weighted-return-calculator",
+    language: "pt",
+  },
+  {
+    slug: "time-weighted-return-calculator",
+    language: "ru",
+  },
+  {
+    slug: "time-weighted-return-calculator",
+    language: "sv",
+  },
+  {
+    slug: "time-weighted-return-calculator",
+    language: "th",
+  },
+  {
+    slug: "time-weighted-return-calculator",
+    language: "tr",
+  },
+  {
+    slug: "time-weighted-return-calculator",
+    language: "vi",
+  },
+  {
+    slug: "time-weighted-return-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "time-weighted-return-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "time-zone-converter",
     language: "ar",
   },

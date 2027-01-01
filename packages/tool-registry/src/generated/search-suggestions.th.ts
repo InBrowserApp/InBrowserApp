@@ -7788,6 +7788,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "time-to-save-calculator",
   },
   {
+    category: "finance",
+    name: "เครื่องคำนวณผลตอบแทนแบบถ่วงน้ำหนักด้วยเวลา",
+    slug: "time-weighted-return-calculator",
+  },
+  {
     category: "time",
     name: "ตัวแปลงเขตเวลา",
     slug: "time-zone-converter",

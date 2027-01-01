@@ -1,0 +1,4 @@
+{
+  "name": "Zeitgewichtete Rendite berechnen",
+  "description": "Berechne die kumulierte zeitgewichtete Rendite (TWR) aus Depotwerten, Einzahlungen und Auszahlungen. Prüfe die Rendite je Zeitraum und den Gewinn oder Verlust deiner Anlage."
+}

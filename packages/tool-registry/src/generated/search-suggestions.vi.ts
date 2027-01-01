@@ -7788,6 +7788,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "time-to-save-calculator",
   },
   {
+    category: "finance",
+    name: "Máy tính tỷ suất sinh lời theo trọng số thời gian",
+    slug: "time-weighted-return-calculator",
+  },
+  {
     category: "time",
     name: "Bộ chuyển đổi múi giờ",
     slug: "time-zone-converter",

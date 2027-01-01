@@ -7788,6 +7788,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "time-to-save-calculator",
   },
   {
+    category: "finance",
+    name: "Calculateur de rendement pondéré dans le temps (TWR)",
+    slug: "time-weighted-return-calculator",
+  },
+  {
     category: "time",
     name: "Convertisseur de fuseau horaire",
     slug: "time-zone-converter",

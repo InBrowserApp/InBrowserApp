@@ -7788,6 +7788,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "time-to-save-calculator",
   },
   {
+    category: "finance",
+    name: "Kalkulator Pulangan Berwajaran Masa (TWR)",
+    slug: "time-weighted-return-calculator",
+  },
+  {
     category: "time",
     name: "Penukar Zon Masa",
     slug: "time-zone-converter",

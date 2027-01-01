@@ -7788,6 +7788,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "time-to-save-calculator",
   },
   {
+    category: "finance",
+    name: "टाइम-वेटेड रिटर्न कैलकुलेटर (TWR)",
+    slug: "time-weighted-return-calculator",
+  },
+  {
     category: "time",
     name: "समय क्षेत्र परिवर्तक",
     slug: "time-zone-converter",

@@ -7788,6 +7788,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "time-to-save-calculator",
   },
   {
+    category: "finance",
+    name: "Zeitgewichtete Rendite berechnen",
+    slug: "time-weighted-return-calculator",
+  },
+  {
     category: "time",
     name: "Zeitzonen-Konverter",
     slug: "time-zone-converter",

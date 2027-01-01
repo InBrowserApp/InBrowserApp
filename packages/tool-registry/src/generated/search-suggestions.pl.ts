@@ -7788,6 +7788,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "time-to-save-calculator",
   },
   {
+    category: "finance",
+    name: "Kalkulator stopy zwrotu ważonej czasem",
+    slug: "time-weighted-return-calculator",
+  },
+  {
     category: "time",
     name: "Konwerter stref czasowych",
     slug: "time-zone-converter",
