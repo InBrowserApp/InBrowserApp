@@ -35,6 +35,14 @@ function issue(key: Field, n: Decimal | null): ErrorKey | undefined {
 }
 
 export function calculate(input: Inputs, lang: string) {
+  const amount = new Intl.NumberFormat(lang, {
+    minimumFractionDigits: 2,
+    maximumFractionDigits: 2,
+    trailingZeroDisplay: "stripIfInteger",
+  })
+  const group = amount
+    .formatToParts(100000)
+    .find((part) => part.type === "group")!.value
   const errors: Partial<Record<Field, ErrorKey>> = {}
   const values: Partial<Record<Field, Decimal>> = {}
   for (const key of fields) {
@@ -48,8 +56,10 @@ export function calculate(input: Inputs, lang: string) {
       raw.length > 32
         ? null
         : parseDecimalText(
-            isRate ? raw.replace(/^([+-]?)[%٪]\s*|[%٪]$/, "$1") : raw,
-            lang === "th" ? "th-u-nu-thai" : lang,
+            isRate
+              ? raw.replace(/^([+-]?)[%٪]\s*|[%٪]$/, "$1")
+              : raw.replace(/[ \u00a0\u202f]/g, group),
+            lang,
             { allowGrouping: !isRate && key !== "years" }
           )
     const n =
@@ -81,11 +91,16 @@ export function calculate(input: Inputs, lang: string) {
     // Ignore the residual from taking the twelfth root on exact boundaries.
     if (stop === null && full.minus(target).toDecimalPlaces(24).gte(0)) stop = i
   }
-  const amount = new Intl.NumberFormat(lang, { maximumFractionDigits: 2 })
   function show(n: Decimal, rounding: Decimal.Rounding = D.ROUND_HALF_UP) {
     return amount.format(
       n.toDecimalPlaces(24).toFixed(2, rounding) as `${number}`
     )
+  }
+  // When rounding would reverse the funding decision, round away from the boundary.
+  function balance(value: Decimal, funded: boolean) {
+    const rounded = value.toDecimalPlaces(24).toDecimalPlaces(2)
+    if (rounded.gte(target) === funded) return show(rounded)
+    return show(value, funded ? D.ROUND_CEIL : D.ROUND_FLOOR)
   }
   return {
     errors,
@@ -101,8 +116,8 @@ export function calculate(input: Inputs, lang: string) {
       target: show(target, D.ROUND_CEIL),
       coast: show(coast, D.ROUND_CEIL),
       gap: show(D.max(0, coast.minus(saved)), D.ROUND_CEIL),
-      projected: show(projected),
-      full: show(full),
+      projected: balance(projected, stop === 0),
+      full: balance(full, stop !== null),
     } as const,
   }
 }

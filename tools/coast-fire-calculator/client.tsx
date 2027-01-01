@@ -16,12 +16,11 @@ const initial: Inputs = {
   withdrawal: "4",
 }
 const example: Inputs = {
+  ...initial,
   spending: "3000",
   years: "20",
   saved: "300000",
   deposit: "1000",
-  rate: "5",
-  withdrawal: "4",
 }
 
 function duration(months: number, lang: string) {

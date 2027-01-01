@@ -87,3 +87,41 @@ it("loads a plan, updates the horizon and clears back to the starting assumption
   fireEvent.click(screen.getByText(m.example))
   expect(screen.getByText(m.coast)).toBeTruthy()
 })
+
+it("keeps displayed balances on the correct side of the goal at sub-cent boundaries", () => {
+  expect(
+    solve({ saved: "13326.67", rate: "0.05", withdrawal: "9", deposit: "0" })
+  ).toMatchObject({
+    months: "now",
+    target: "13,333.34",
+    projected: "13,333.34",
+    full: "13,333.34",
+  })
+  expect(solve({ saved: "1199.88", rate: "0.01", deposit: "0" })).toMatchObject(
+    {
+      months: "short",
+      target: "1,200",
+      projected: "1,199.99",
+      full: "1,199.99",
+    }
+  )
+})
+
+it.each(["ru", "pl", "sv", "no", "fr"])(
+  "reads spaced amounts from the %s guide",
+  (lang) => {
+    const input = {
+      ...sample,
+      years: "20",
+      spending: "3 000",
+      saved: "339 200,54",
+      deposit: "1 000",
+      rate: "5",
+      withdrawal: "4",
+    }
+    expect(calculate(input, lang).result?.months).toBe("now")
+    expect(
+      calculate({ ...input, saved: "33 9200,54" }, lang).errors.saved
+    ).toBe("amountError")
+  }
+)
