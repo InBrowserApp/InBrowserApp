@@ -1,4 +1,5 @@
-import { useMatchSession } from "./use-match-session"
+import { useState } from "react"
+import { useMatchSession } from "@workspace/ui/lib/use-match-session"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
@@ -11,7 +12,14 @@ import {
   RotateCcw,
   Undo2,
 } from "@workspace/ui/icons"
-import { initial, targets, other, type Player, type Match } from "./core/match"
+import {
+  initial,
+  restore,
+  targets,
+  other,
+  type Player,
+  type Match,
+} from "./core/match"
 import { scoreDisplay } from "./score-display"
 import type english from "./messages/en.json"
 
@@ -22,8 +30,13 @@ export default function PickleballScoreboard({
 }: {
   messages: Messages
 }) {
-  const { state, set, previous, remember, unavailable } = useMatchSession()
+  const { state, set, previous, remember, unavailable } = useMatchSession(
+    "tools:pickleball-scoreboard",
+    initial,
+    restore
+  )
   const full = useFullscreenDialog()
+  const [editing, setEditing] = useState(false)
   const board = state ?? initial
   const { history, first, swapped, doubles, target } = board
   const {
@@ -62,9 +75,7 @@ export default function PickleballScoreboard({
       >
         <div className="flex flex-wrap items-center justify-between gap-2 text-sm">
           {history ? (
-            <span className="text-muted-foreground">
-              {format} · {m.target} {target}
-            </span>
+            <span className="text-muted-foreground">{format}</span>
           ) : (
             <>
               <div
@@ -130,6 +141,8 @@ export default function PickleballScoreboard({
                 ) : (
                   <Input
                     maxLength={32}
+                    onFocus={() => setEditing(true)}
+                    onBlur={() => setEditing(false)}
                     dir="auto"
                     aria-label={fallback[i]}
                     autoComplete="off"
@@ -187,7 +200,7 @@ export default function PickleballScoreboard({
           })}
         </div>
         <span className="sr-only" role="status">
-          {summary}
+          {editing ? "" : summary}
         </span>
         <div
           className={`items-stretch justify-center gap-2 ${expanded ? "flex flex-wrap" : "grid grid-cols-2 sm:flex sm:flex-wrap"} [&_button]:h-auto [&_button]:min-h-11 [&_button]:max-w-full [&_button]:whitespace-normal`}

@@ -48,6 +48,15 @@ test("uses singles parity on side-out and requires a two-point lead", () => {
   })
   expect(score({ ...initial, target: 15, history: sweep }).winner).toBeNull()
 })
+test("announces an edited name once focus leaves the input", () => {
+  mount()
+  const input = screen.getByRole("textbox", { name: m.teamA })
+  fireEvent.focus(input)
+  fireEvent.change(input, { target: { value: "Nova" } })
+  expect(summary()).toBe("")
+  fireEvent.blur(input)
+  expect(summary()).toContain("Nova")
+})
 test("changes format and target before play", () => {
   mount()
   click(m.singles)

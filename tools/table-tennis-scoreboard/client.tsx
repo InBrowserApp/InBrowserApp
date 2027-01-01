@@ -1,4 +1,4 @@
-import { useMatchSession } from "./use-match-session"
+import { useMatchSession } from "@workspace/ui/lib/use-match-session"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
@@ -12,7 +12,7 @@ import {
   RotateCcw,
   Undo2,
 } from "@workspace/ui/icons"
-import { initial, other, type Player, type Match } from "./core/match"
+import { initial, restore, other, type Player, type Match } from "./core/match"
 import { scoreDisplay } from "./score-display"
 import type english from "./messages/en.json"
 
@@ -23,7 +23,11 @@ export default function TableTennisScoreboard({
 }: {
   messages: Messages
 }) {
-  const { state, set, previous, remember, unavailable } = useMatchSession()
+  const { state, set, previous, remember, unavailable } = useMatchSession(
+    "tools:table-tennis-scoreboard",
+    initial,
+    restore
+  )
   const full = useFullscreenDialog()
   const board = state ?? initial
   const { history, first } = board
