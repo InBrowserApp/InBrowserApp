@@ -43,27 +43,46 @@ export default function PetFoodCostCalculator({
     a: calculate(data.a, lang, daily.value),
     b: calculate(data.b, lang, daily.value),
   }
-  const active = foods.filter((f) => fields.some((k) => data[f][k]))
-  const empty = !data.daily && !active.length
+  const active = foods.filter((f) => fields.some((k) => data[f][k].trim()))
+  const empty = !data.daily.trim() && !active.length
   const complete = foods.filter((f) => results[f].values)
   const visible = daily.value ? rows : rows.slice(0, 2)
   const normal = new Intl.NumberFormat(lang, { maximumFractionDigits: 2 })
   const small = new Intl.NumberFormat(lang, { maximumSignificantDigits: 3 })
   function format(f: (typeof foods)[number], k: (typeof rows)[number]) {
-    const value = results[f].values?.[k]
-    return value
-      ? (value.lt(0.01) ? small : normal).format(value.toFixed() as `${number}`)
-      : "—"
+    const values = results[f].values
+    const value = values?.[k]
+    if (!value) return "—"
+    const tiny = value.lt(0.01)
+    const text = (tiny ? small : normal).format(value.toFixed() as `${number}`)
+    if (k === "days" && values.packs) {
+      // Show which side of the purchase boundary the actual duration falls on.
+      const shown = tiny
+        ? value.toSignificantDigits(3)
+        : value.toDecimalPlaces(2)
+      if (shown.times(values.packs.minus(1)).gte(30)) return "< " + text
+      if (shown.times(values.packs).lt(30)) return "> " + text
+    }
+    return text
   }
+  const isolate = (s: string) =>
+    lang === "ar" || lang === "he" ? "\u2066" + s + "\u2069" : s
   const copy =
     complete.length && complete.length === active.length && !daily.error
       ? [
           m.results,
-          ...(daily.value ? [m.daily + " · " + data.daily] : []),
+          ...(daily.value
+            ? [
+                m.daily +
+                  " · " +
+                  isolate(data.daily.replace(/\p{Bidi_Control}/gu, "").trim()),
+              ]
+            : []),
           ...complete.map((f) =>
-            [m[f], ...visible.map((k) => m[k] + " · " + format(f, k))].join(
-              "\n"
-            )
+            [
+              m[f],
+              ...visible.map((k) => m[k] + " · " + isolate(format(f, k))),
+            ].join("\n")
           ),
           ...(daily.value ? [m.note] : []),
         ].join("\n\n")
@@ -249,7 +268,7 @@ export default function PetFoodCostCalculator({
                       </th>
                       {foods.map((f) => (
                         <td key={f} className="px-1 text-center">
-                          <bdi>{format(f, k)}</bdi>
+                          <bdi dir="ltr">{format(f, k)}</bdi>
                         </td>
                       ))}
                     </tr>

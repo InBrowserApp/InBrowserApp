@@ -19,8 +19,17 @@ export const example: typeof blank = {
 }
 
 export function read(raw: string, lang: string, whole = false) {
-  const text = raw.trim().replace(/[０-９，．]/g, (c) => c.normalize("NFKC"))
+  let text = raw
+    .replace(/\p{Bidi_Control}/gu, "")
+    .trim()
+    .replace(/[０-９，．]/g, (c) => c.normalize("NFKC"))
   if (!text) return {}
+  if (/[ \u00a0\u202f]/.test(text)) {
+    const group = new Intl.NumberFormat(lang)
+      .formatToParts(10000)
+      .find((p) => p.type === "group")?.value
+    if (group?.trim() === "") text = text.replace(/[ \u00a0\u202f]/g, group)
+  }
   const parsed = text.length <= 20 ? parseDecimalText(text, lang) : null
   if (parsed?.kind === "valid" && /^\d+(?:\.\d{0,4})?$/.test(parsed.value)) {
     const value = new D(parsed.value)
@@ -30,9 +39,8 @@ export function read(raw: string, lang: string, whole = false) {
 }
 
 export function calculate(food: Food, lang: string, daily?: Decimal) {
-  const items = food.unit === "items"
   const price = read(food.price, lang)
-  const size = read(food.size, lang, items)
+  const size = read(food.size, lang, food.unit === "items")
   const energy = read(food.energy, lang)
   const errors = { price: price.error, size: size.error, energy: energy.error }
   if (!price.value || !size.value || !energy.value) return { errors }
@@ -43,16 +51,16 @@ export function calculate(food: Food, lang: string, daily?: Decimal) {
   const total = amount.times(energy.value)
   const cost = (kcal: Decimal | number) => price.value!.times(kcal).div(total)
   const per = cost(1000)
-  const day = daily && cost(daily)
+  const monthly = daily?.times(30)
   // Round only the final purchase count, never the displayed days per pack.
-  const packs = daily && daily.times(30).div(total).ceil()
+  const packs = monthly?.div(total).ceil()
   return {
     errors,
     values: {
       per,
       total,
-      day,
-      month: daily && cost(daily.times(30)),
+      day: daily && cost(daily),
+      month: monthly && cost(monthly),
       days: daily && total.div(daily),
       packs,
       spend: packs?.times(price.value),
