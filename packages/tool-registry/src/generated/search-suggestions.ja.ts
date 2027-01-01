@@ -2708,6 +2708,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fertilizer-calculator",
   },
   {
+    category: "math",
+    name: "FFMI計算機（除脂肪量指数）",
+    slug: "ffmi-calculator",
+  },
+  {
     category: "crypto",
     name: "ファイルチェックサム検証",
     slug: "file-checksum-verifier",

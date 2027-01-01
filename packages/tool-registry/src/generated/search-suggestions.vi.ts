@@ -2708,6 +2708,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fertilizer-calculator",
   },
   {
+    category: "math",
+    name: "Máy tính FFMI (chỉ số khối nạc)",
+    slug: "ffmi-calculator",
+  },
+  {
     category: "crypto",
     name: "Xác minh mã kiểm tra tệp",
     slug: "file-checksum-verifier",

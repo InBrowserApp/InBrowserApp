@@ -2708,6 +2708,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fertilizer-calculator",
   },
   {
+    category: "math",
+    name: "מחשבון FFMI למדד מסת הגוף ללא שומן",
+    slug: "ffmi-calculator",
+  },
+  {
     category: "crypto",
     name: "אימות סכום ביקורת של קובץ",
     slug: "file-checksum-verifier",

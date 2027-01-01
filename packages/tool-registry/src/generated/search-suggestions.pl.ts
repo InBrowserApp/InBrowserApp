@@ -2708,6 +2708,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fertilizer-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator FFMI",
+    slug: "ffmi-calculator",
+  },
+  {
     category: "crypto",
     name: "Weryfikator sum kontrolnych plików",
     slug: "file-checksum-verifier",
