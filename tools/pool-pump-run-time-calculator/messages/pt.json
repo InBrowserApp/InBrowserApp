@@ -21,6 +21,7 @@
   "failed": "Falha ao copiar",
   "timer": "Tempo diário de funcionamento",
   "remaining": "Tempo adicional",
+  "check": "Confira estes campos",
   "empty": "Informe o volume, a vazão e a meta para ver o tempo de funcionamento.",
   "one": "Um ciclo na vazão principal",
   "goal": "Volume desejado",

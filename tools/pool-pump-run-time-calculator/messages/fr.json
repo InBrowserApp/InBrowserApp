@@ -21,6 +21,7 @@
   "failed": "Échec de la copie",
   "timer": "Durée quotidienne de fonctionnement",
   "remaining": "Durée supplémentaire",
+  "check": "Vérifiez les champs suivants",
   "empty": "Indiquez le volume, le débit et l’objectif pour connaître la durée de fonctionnement.",
   "one": "Un cycle au débit principal",
   "goal": "Volume cible",

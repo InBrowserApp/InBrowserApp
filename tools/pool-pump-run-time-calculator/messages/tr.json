@@ -21,6 +21,7 @@
   "failed": "Kopyalanamadı",
   "timer": "Günlük çalışma süresi",
   "remaining": "Ek çalışma süresi",
+  "check": "Şu alanları kontrol edin",
   "empty": "Çalışma süresini görmek için hacmi, debiyi ve hedefi girin.",
   "one": "Ana debide bir çevrim",
   "goal": "Hedef hacim",

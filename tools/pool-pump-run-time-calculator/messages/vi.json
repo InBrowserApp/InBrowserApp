@@ -21,6 +21,7 @@
   "failed": "Không thể sao chép",
   "timer": "Thời gian chạy mỗi ngày",
   "remaining": "Thời gian cần chạy thêm",
+  "check": "Kiểm tra các trường sau",
   "empty": "Nhập thể tích, lưu lượng và số vòng mục tiêu để xem thời gian chạy.",
   "one": "Thời gian một vòng ở lưu lượng chính",
   "goal": "Thể tích tuần hoàn mục tiêu",

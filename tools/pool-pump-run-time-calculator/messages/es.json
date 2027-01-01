@@ -21,6 +21,7 @@
   "failed": "No se pudo copiar",
   "timer": "Tiempo diario de funcionamiento",
   "remaining": "Tiempo adicional",
+  "check": "Revisa estos campos",
   "empty": "Introduce el volumen, el caudal y el objetivo para ver el tiempo de funcionamiento.",
   "one": "Un ciclo al caudal principal",
   "goal": "Volumen objetivo",

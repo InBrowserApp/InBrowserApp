@@ -21,6 +21,7 @@
   "failed": "Copia non riuscita",
   "timer": "Tempo di funzionamento giornaliero",
   "remaining": "Tempo aggiuntivo",
+  "check": "Controlla questi campi",
   "empty": "Inserisci volume, portata e obiettivo per vedere il tempo di funzionamento.",
   "one": "Un ciclo alla portata principale",
   "goal": "Volume previsto",

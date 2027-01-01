@@ -63,8 +63,16 @@ export function calculate(s: Settings, lang: string) {
   let fixed = 0
   if (s.fixed) {
     fixed = Number(read("hours") ?? 0) * 60 + Number(read("minutes") ?? 0)
-    if (fixed > 1440 || (!fixed && (s.hours.trim() || s.minutes.trim())))
+    if (
+      fixed > 1440 ||
+      (!fixed &&
+        !errors.has("hours") &&
+        !errors.has("minutes") &&
+        (s.hours.trim() || s.minutes.trim()))
+    ) {
       errors.add("hours")
+      errors.add("minutes")
+    }
   }
   if (
     !volume ||

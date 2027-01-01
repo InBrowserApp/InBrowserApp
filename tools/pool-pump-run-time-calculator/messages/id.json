@@ -21,6 +21,7 @@
   "failed": "Gagal menyalin",
   "timer": "Waktu operasi harian",
   "remaining": "Waktu operasi tambahan",
+  "check": "Periksa isian berikut",
   "empty": "Masukkan volume, debit, dan target untuk melihat waktu operasi.",
   "one": "Satu siklus pada debit utama",
   "goal": "Target volume",

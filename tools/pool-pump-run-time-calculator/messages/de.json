@@ -21,6 +21,7 @@
   "failed": "Kopieren fehlgeschlagen",
   "timer": "Tägliche Laufzeit",
   "remaining": "Zusätzliche Laufzeit",
+  "check": "Bitte prüfe diese Angaben",
   "empty": "Gib Volumen, Durchfluss und Ziel ein, um die Laufzeit zu sehen.",
   "one": "Eine Umwälzung bei Hauptdrehzahl",
   "goal": "Zielvolumen",

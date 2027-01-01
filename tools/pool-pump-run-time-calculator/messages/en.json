@@ -21,6 +21,7 @@
   "failed": "Copy failed",
   "timer": "Daily run time",
   "remaining": "Additional run time",
+  "check": "Check these inputs",
   "empty": "Enter the volume, flow and target to see the run time.",
   "one": "One turnover at the main flow",
   "goal": "Target volume",

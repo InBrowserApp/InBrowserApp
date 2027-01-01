@@ -21,6 +21,7 @@
   "failed": "Kopieringen misslyckades",
   "timer": "Drifttid per dygn",
   "remaining": "Extra drifttid",
+  "check": "Kontrollera följande fält",
   "empty": "Ange volym, flöde och mål för att se drifttiden.",
   "one": "En omsättning vid ordinarie flöde",
   "goal": "Målvolym",

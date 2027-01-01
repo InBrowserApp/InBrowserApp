@@ -1,3 +1,4 @@
+/// <reference lib="es2023.intl" />
 import { useId, useRef, useState, useEffect } from "react"
 import type Decimal from "decimal.js"
 import { Button } from "@workspace/ui/components/ui/button"
@@ -53,7 +54,7 @@ export default function PoolPumpRunTimeCalculator({
     const timer = k === "hours" || k === "minutes"
     const key =
       k === "volume" || k === "flow" || k === "second" ? units[k] : null
-    const error = timer ? timeError : errors.has(k)
+    const error = errors.has(k)
     return (
       <div key={k} className="grid min-w-0 grid-cols-1 content-start gap-1.5">
         <label htmlFor={id + k} className="text-sm font-medium">
@@ -69,7 +70,12 @@ export default function PoolPumpRunTimeCalculator({
             className="h-11 min-w-0 text-base tabular-nums"
             inputMode={timer ? "numeric" : "decimal"}
             value={s[k]}
-            onChange={(e) => set({ ...s, [k]: e.currentTarget.value })}
+            onChange={(e) =>
+              set({
+                ...s,
+                [k]: e.currentTarget.value.replace(/\p{Bidi_Control}/gu, ""),
+              })
+            }
             aria-invalid={error}
             aria-describedby={
               error ? id + (timer ? "time" : k) + "error" : undefined
@@ -109,20 +115,23 @@ export default function PoolPumpRunTimeCalculator({
   const isolate = (text: string) =>
     lang === "ar" || lang === "he" ? "\u2066" + text + "\u2069" : text
   function amount(n: Decimal) {
-    const value = n.toNumber()
-    return isolate(
-      value.toLocaleString(
-        lang,
-        value > 0 && value < 0.001
-          ? { maximumSignificantDigits: 3 }
-          : { maximumFractionDigits: 4 }
-      ) +
-        " " +
-        s.volumeUnit
+    const options =
+      n.gt(0) && n.lt("0.001")
+        ? { maximumSignificantDigits: 3 }
+        : { maximumFractionDigits: 4 }
+    const value = new Intl.NumberFormat(lang, options).format(
+      n.toFixed() as `${number}`
     )
+    return isolate(value + " " + s.volumeUnit)
+  }
+  const needs = (k: Field) => errors.has(k) || !s[k].trim()
+  const pending = primary.filter(needs).map((k) => m[k])
+  if (s.fixed) {
+    if (needs("second")) pending.push(m.second)
+    if (timeError || !(s.hours + s.minutes).trim()) pending.push(m.scheduled)
   }
   const title = s.fixed ? m.remaining : m.timer
-  const warning = r?.over ? m.over : r?.met ? m.met : ""
+  const warning = r?.over ? m.over : r?.met ? m.met : m.rounded
   const rows = r
     ? [
         [m.main, isolate(s.flow + " " + s.flowUnit)],
@@ -151,7 +160,7 @@ export default function PoolPumpRunTimeCalculator({
         ...rows,
       ]
         .map((row) => row.join(" · "))
-        .concat(warning || m.rounded, m.note)
+        .concat(warning, m.note)
         .join("\n")
     : ""
   return (
@@ -229,11 +238,16 @@ export default function PoolPumpRunTimeCalculator({
                     : "text-sm text-muted-foreground"
                 }
               >
-                {warning || m.rounded}
+                {warning}
               </p>
             </>
-          ) : (
+          ) : empty ? (
             m.empty
+          ) : (
+            <>
+              <span>{m.check}</span>
+              <span>{pending.join(" · ")}</span>
+            </>
           )}
         </div>
         {r && (

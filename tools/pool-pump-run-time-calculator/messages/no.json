@@ -21,6 +21,7 @@
   "failed": "Kunne ikke kopiere",
   "timer": "Driftstid per døgn",
   "remaining": "Ekstra driftstid",
+  "check": "Sjekk disse feltene",
   "empty": "Oppgi volum, vannføring og mål for å se driftstiden.",
   "one": "Én sirkulasjon ved valgt hovedturtall",
   "goal": "Målvolum",
