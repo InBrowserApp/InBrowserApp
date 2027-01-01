@@ -25,34 +25,31 @@ export function calculate(values: typeof example, mode: Mode, lang: string) {
     if (!raw) return
     const parsed = parseDecimalText(raw, lang, { allowGrouping: false })
     const [min, max, error] = limits[key]
-    if (
-      parsed.kind !== "valid" ||
-      Number(parsed.value) < min ||
-      Number(parsed.value) > max
-    ) {
-      errors[key] = error
-      return
-    }
-    return Number(parsed.value)
+    const n = parsed.kind === "valid" ? Number(parsed.value) : NaN
+    if (n >= min && n <= max) return n
+    errors[key] = error
+    return
   }
   const load = read("load")
   const power = read("power")
-  let series, shunt
+  let series, shunt, input, parallel, loss
   if (mode === "design") {
-    const loss = read("loss")
+    loss = read("loss")
     if (!load || !loss) return { errors }
     const k = 10 ** (-loss / 20)
+    input = load
+    parallel = load * k
     series = load * (1 - k)
-    shunt = (load * k) / (1 - k)
+    shunt = parallel / (1 - k)
   } else {
     series = read("series")
     shunt = read("shunt")
     if (!load || !series || !shunt) return { errors }
+    parallel = (load * shunt) / (load + shunt)
+    input = series + parallel
+    loss = (20 / Math.LN10) * Math.log1p(series / parallel)
   }
   if (!power) return { errors }
-  const parallel = (load * shunt) / (load + shunt)
-  const input = series + parallel
-  const loss = (20 / Math.LN10) * Math.log1p(series / parallel)
   // Both parallel branches see the same squared output voltage.
   const currentSquared = power / input
   const voltageSquared = currentSquared * parallel ** 2

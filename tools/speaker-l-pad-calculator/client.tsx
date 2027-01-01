@@ -77,15 +77,21 @@ export default function SpeakerLPadCalculator({
     maximumSignificantDigits: 4,
     useGrouping: false,
   })
+  // Remove floating-point noise at decimal midpoints before display rounding.
   const format = (v: number | undefined, unit: string) =>
-    v === undefined ? "—" : fmt.format(v) + " " + unit
-  function label(k: Field | "input" | "driver") {
+    v === undefined ? "—" : fmt.format(Number(v.toPrecision(14))) + " " + unit
+  type LabelKey = Field | "input" | "driver"
+  function label(k: LabelKey) {
     return k === "series" || k === "shunt" || k === "driver"
       ? m[k] + " (" + symbols[k] + ")"
       : m[k]
   }
   const heat = ["series", "shunt", "driver"] as const
-  function copyLine(k: Parameters<typeof label>[0], value: string) {
+  const circuitRows = outputs.map(
+    (k) => [k, format(result?.[k], units[k])] as const
+  )
+  const heatRows = heat.map((k) => [k, format(result?.heat[k], "W")] as const)
+  function copyLine(k: LabelKey, value: string) {
     return label(k) + " · \u2066" + value + "\u2069"
   }
   const copy = result
@@ -97,13 +103,13 @@ export default function SpeakerLPadCalculator({
             values[k].trim().replace(/\p{Bidi_Control}/gu, "") + " " + units[k]
           )
         ),
-        ...outputs.map((k) => copyLine(k, format(result[k], units[k]))),
+        ...circuitRows.map(([k, v]) => copyLine(k, v)),
         m.heat,
-        ...heat.map((k) => copyLine(k, format(result.heat[k], "W"))),
+        ...heatRows.map(([k, v]) => copyLine(k, v)),
         m.note,
       ].join("\n")
     : ""
-  function row(k: Parameters<typeof label>[0], value: string) {
+  function row(k: LabelKey, value: string) {
     return (
       <div
         key={k}
@@ -178,13 +184,13 @@ export default function SpeakerLPadCalculator({
         <section className="grid min-w-0 content-start gap-2 rounded-xl border bg-muted/30 p-4">
           <h2 className="font-medium">{m.circuit}</h2>
           <Circuit />
-          <dl>{outputs.map((k) => row(k, format(result?.[k], units[k])))}</dl>
+          <dl>{circuitRows.map(([k, v]) => row(k, v))}</dl>
         </section>
         <section className="grid min-w-0 content-start gap-3 rounded-xl border bg-muted/30 p-4">
           <h2 className="font-medium">{m.heat}</h2>
-          <dl>{heat.map((k) => row(k, format(result?.heat[k], "W")))}</dl>
+          <dl>{heatRows.map(([k, v]) => row(k, v))}</dl>
           <p className="text-sm text-muted-foreground">
-            {result ? m.note : m.empty}
+            {fields.some((k) => !values[k].trim()) ? m.empty : m.note}
           </p>
         </section>
       </div>
