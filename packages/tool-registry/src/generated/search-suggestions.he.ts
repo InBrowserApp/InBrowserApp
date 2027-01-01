@@ -7818,6 +7818,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "torque-calculator",
   },
   {
+    category: "science",
+    name: "מחשבון לכיוון מפתח מומנט עם מאריך",
+    slug: "torque-wrench-extension-calculator",
+  },
+  {
     category: "network",
     name: "הורדת קבצים מטורנט",
     slug: "torrent-downloader",

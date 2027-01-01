@@ -7818,6 +7818,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "torque-calculator",
   },
   {
+    category: "science",
+    name: "เครื่องคำนวณค่าแรงบิดเมื่อต่อหัวประแจปอนด์",
+    slug: "torque-wrench-extension-calculator",
+  },
+  {
     category: "network",
     name: "โปรแกรมดาวน์โหลด Torrent",
     slug: "torrent-downloader",

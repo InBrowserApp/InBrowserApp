@@ -1,0 +1,22 @@
+{
+  "torque": "Torque de aperto especificado",
+  "unit": "Unidade de torque (sem conversão)",
+  "length": "Comprimento do torquímetro L",
+  "offset": "Comprimento do adaptador A",
+  "angle": "Ângulo do adaptador (°)",
+  "measure": "Meça L da marca na empunhadura até o centro do encaixe quadrado e A desse centro até o centro da porca ou do parafuso. Use a mesma unidade de comprimento.",
+  "direction": "A 0° o adaptador prolonga o cabo para a frente. A 90° o ajuste não muda. A 180° o adaptador aponta para a empunhadura.",
+  "example": "Ver exemplo",
+  "clear": "Limpar",
+  "setting": "Ajuste do torquímetro",
+  "factor": "Fator de correção",
+  "effective": "Comprimento efetivo",
+  "empty": "Informe o torque especificado, os dois comprimentos e o ângulo.",
+  "limit": "Puxe na marca da empunhadura, perpendicularmente ao cabo reto. Confira as instruções do fabricante e a faixa nominal de torque antes do uso.",
+  "numberError": "Digite um número positivo com até 9 dígitos antes da vírgula e 4 casas decimais.",
+  "angleError": "Digite um ângulo de 0 a 180 graus com até 4 casas decimais.",
+  "geometry": "O comprimento efetivo deve ser positivo. Confira os comprimentos e o ângulo.",
+  "copy": "Copiar resultado",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

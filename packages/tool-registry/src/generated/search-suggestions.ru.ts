@@ -7818,6 +7818,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "torque-calculator",
   },
   {
+    category: "science",
+    name: "Расчёт момента затяжки с удлинителем",
+    slug: "torque-wrench-extension-calculator",
+  },
+  {
     category: "network",
     name: "Загрузка торрентов",
     slug: "torrent-downloader",

@@ -7818,6 +7818,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "torque-calculator",
   },
   {
+    category: "science",
+    name: "Kalkulator nastawy klucza dynamometrycznego z adapterem",
+    slug: "torque-wrench-extension-calculator",
+  },
+  {
     category: "network",
     name: "Program do pobierania torrentów",
     slug: "torrent-downloader",

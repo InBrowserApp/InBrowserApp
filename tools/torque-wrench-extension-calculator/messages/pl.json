@@ -1,0 +1,22 @@
+{
+  "torque": "Wymagany moment dokręcania",
+  "unit": "Jednostka (bez przeliczania)",
+  "length": "Długość klucza L",
+  "offset": "Długość adaptera A",
+  "angle": "Kąt adaptera (°)",
+  "measure": "Zmierz L od znacznika na rękojeści do środka kwadratu napędowego, a A od tego miejsca do środka śruby lub nakrętki. Użyj tej samej jednostki długości.",
+  "direction": "Przy 0° adapter jest skierowany od rękojeści. Przy 90° nastawa się nie zmienia. Przy 180° adapter jest skierowany z powrotem ku rękojeści.",
+  "example": "Wczytaj przykład",
+  "clear": "Wyczyść",
+  "setting": "Nastawa klucza dynamometrycznego",
+  "factor": "Współczynnik korekcyjny",
+  "effective": "Długość efektywna",
+  "empty": "Podaj wymagany moment, obie długości i kąt.",
+  "limit": "Ciągnij prostopadle do prostej rękojeści w oznaczonym miejscu. Przed użyciem sprawdź instrukcję producenta i dopuszczalny zakres momentu.",
+  "numberError": "Wpisz liczbę dodatnią z maksymalnie 9 cyframi przed przecinkiem i 4 po nim.",
+  "angleError": "Wpisz kąt od 0 do 180 stopni z maksymalnie 4 miejscami po przecinku.",
+  "geometry": "Długość efektywna musi być dodatnia. Sprawdź długości i kąt.",
+  "copy": "Kopiuj wynik",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

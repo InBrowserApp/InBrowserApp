@@ -1,0 +1,22 @@
+{
+  "torque": "Tork pengetatan yang diperlukan",
+  "unit": "Unit tork (tanpa penukaran nilai)",
+  "length": "Panjang sepana L",
+  "offset": "Panjang penyesuai A",
+  "angle": "Sudut penyesuai (°)",
+  "measure": "Ukur L dari tanda genggaman ke pusat pemacu dan A dari pusat pemacu ke pusat nat atau bolt. Gunakan unit panjang yang sama.",
+  "direction": "Pada 0° penyesuai menghala jauh daripada pemegang. Pada 90° tetapan kekal sama. Pada 180° penyesuai menghala semula ke pemegang.",
+  "example": "Muatkan contoh",
+  "clear": "Kosongkan",
+  "setting": "Tetapan sepana tork",
+  "factor": "Faktor pembetulan",
+  "effective": "Panjang berkesan",
+  "empty": "Masukkan tork yang ditetapkan, kedua-dua ukuran panjang dan sudut.",
+  "limit": "Tarik pada tanda genggaman dalam arah serenjang dengan pemegang lurus. Semak arahan pengilang dan julat tork terkadar sebelum digunakan.",
+  "numberError": "Masukkan nombor positif dengan maksimum 9 digit sebelum titik perpuluhan dan 4 digit selepasnya.",
+  "angleError": "Masukkan sudut antara 0 hingga 180 darjah dengan maksimum 4 tempat perpuluhan.",
+  "geometry": "Panjang berkesan mesti melebihi sifar. Semak kedua-dua ukuran panjang dan sudut.",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

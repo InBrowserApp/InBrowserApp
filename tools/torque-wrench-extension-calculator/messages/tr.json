@@ -1,0 +1,22 @@
+{
+  "torque": "Gerekli sıkma torku",
+  "unit": "Tork birimi (değer değişmez)",
+  "length": "Anahtar uzunluğu L",
+  "offset": "Adaptör uzunluğu A",
+  "angle": "Adaptör açısı (°)",
+  "measure": "L için tutma işaretinden kare sürücünün merkezine, A için bu merkezden somun veya cıvatanın merkezine kadar ölçün. Aynı uzunluk birimini kullanın.",
+  "direction": "0° konumunda adaptör saptan uzağa doğru uzanır. 90° konumunda ayar değişmez. 180° konumunda adaptör sapa doğru bakar.",
+  "example": "Örneği yükle",
+  "clear": "Temizle",
+  "setting": "Tork anahtarı ayarı",
+  "factor": "Düzeltme katsayısı",
+  "effective": "Etkin uzunluk",
+  "empty": "Belirtilen torku, her iki uzunluğu ve açıyı girin.",
+  "limit": "Tutma işaretinden düz sapa dik yönde çekin. Kullanımdan önce üreticinin talimatlarını ve nominal tork aralığını kontrol edin.",
+  "numberError": "Virgülden önce en fazla 9, sonra en fazla 4 basamak içeren pozitif bir sayı girin.",
+  "angleError": "0 ile 180 derece arasında bir açı girin. Virgülden sonra en fazla 4 basamak kullanın.",
+  "geometry": "Etkin uzunluk pozitif olmalıdır. Uzunlukları ve açıyı kontrol edin.",
+  "copy": "Sonucu kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı"
+}

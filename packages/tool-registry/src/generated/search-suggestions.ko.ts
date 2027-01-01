@@ -7818,6 +7818,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "torque-calculator",
   },
   {
+    category: "science",
+    name: "토크 렌치 연장 어댑터 보정 계산기",
+    slug: "torque-wrench-extension-calculator",
+  },
+  {
     category: "network",
     name: "토렌트 다운로더",
     slug: "torrent-downloader",

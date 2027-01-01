@@ -7818,6 +7818,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "torque-calculator",
   },
   {
+    category: "science",
+    name: "Momentsleutel met verlengstuk berekenen",
+    slug: "torque-wrench-extension-calculator",
+  },
+  {
     category: "network",
     name: "Torrentdownloader",
     slug: "torrent-downloader",

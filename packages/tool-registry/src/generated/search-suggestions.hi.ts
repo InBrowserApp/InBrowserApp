@@ -7818,6 +7818,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "torque-calculator",
   },
   {
+    category: "science",
+    name: "टॉर्क रिंच एक्सटेंशन कैलकुलेटर",
+    slug: "torque-wrench-extension-calculator",
+  },
+  {
     category: "network",
     name: "टोरेंट डाउनलोडर",
     slug: "torrent-downloader",

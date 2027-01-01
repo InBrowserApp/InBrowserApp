@@ -7818,6 +7818,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "torque-calculator",
   },
   {
+    category: "science",
+    name: "Công cụ tính mô-men siết khi nối dài cờ lê lực",
+    slug: "torque-wrench-extension-calculator",
+  },
+  {
     category: "network",
     name: "Trình tải torrent",
     slug: "torrent-downloader",

@@ -211139,6 +211139,141 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "torque-wrench-extension-calculator",
+    category: "science",
+    icon: "wrench",
+    tags: [
+      "torque wrench extension calculator",
+      "crowfoot torque calculator",
+      "crow's foot adapter",
+      "offset wrench",
+      "torque correction factor",
+      "torque wrench setting",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة ضبط مفتاح العزم مع وصلة إطالة",
+        description:
+          "احسب قيمة ضبط مفتاح العزم عند استخدام رأس مفتوح أو وصلة مزاحة بأي زاوية. تعرف على أثر تدوير الوصلة في الطول الفعلي ومعامل التصحيح.",
+      },
+      de: {
+        name: "Drehmomentschlüssel mit Verlängerung berechnen",
+        description:
+          "Berechne den Einstellwert für einen Drehmomentschlüssel mit Krähenfuß oder versetztem Adapter. Prüfe, wie der Winkel die wirksame Länge und den Korrekturfaktor verändert.",
+      },
+      en: {
+        name: "Torque Wrench Extension Calculator",
+        description:
+          "Find the torque wrench setting for a crowfoot or offset adapter at any angle. See how the effective length and correction factor change as you rotate the adapter.",
+      },
+      es: {
+        name: "Calculadora de corrección para llave dinamométrica",
+        description:
+          "Calcula el ajuste de la llave dinamométrica con una boca de pata de cuervo o un adaptador desplazado a cualquier ángulo. Consulta la longitud efectiva y el factor de corrección.",
+      },
+      fr: {
+        name: "Calculateur de correction pour clé dynamométrique",
+        description:
+          "Calculez le réglage de la clé pour un embout à fourche ou un adaptateur déporté à tout angle. Voyez comment la longueur effective et le facteur de correction varient avec l’angle.",
+      },
+      he: {
+        name: "מחשבון לכיוון מפתח מומנט עם מאריך",
+        description:
+          "חשבו לאיזה מומנט לכוון את המפתח עם ראש פתוח או מתאם מוסט בכל זווית. בדקו איך סיבוב המתאם משנה את האורך האפקטיבי ואת מקדם התיקון.",
+      },
+      hi: {
+        name: "टॉर्क रिंच एक्सटेंशन कैलकुलेटर",
+        description:
+          "किसी भी कोण पर लगे क्रोफुट या ऑफ़सेट अडैप्टर के लिए टॉर्क रिंच की सेटिंग निकालें। देखें कि अडैप्टर घुमाने पर प्रभावी लंबाई और सुधार गुणांक कैसे बदलते हैं।",
+      },
+      id: {
+        name: "Kalkulator Setelan Kunci Torsi dengan Adaptor",
+        description:
+          "Hitung setelan kunci torsi untuk adaptor crowfoot atau offset pada berbagai sudut. Lihat perubahan panjang efektif dan faktor koreksi saat adaptor diputar.",
+      },
+      it: {
+        name: "Calcolo della coppia con prolunga per chiave dinamometrica",
+        description:
+          "Calcola la regolazione della chiave dinamometrica con una testa a forchetta o un adattatore disassato. Verifica come cambiano lunghezza efficace e fattore di correzione al variare dell’angolo.",
+      },
+      ja: {
+        name: "トルクレンチ延長時の補正計算機",
+        description:
+          "クローフットレンチやオフセットアダプターを使うときの設定トルクを角度に応じて計算します。アダプターの向きを変えたときの有効長と補正係数を確認できます。",
+      },
+      ko: {
+        name: "토크 렌치 연장 어댑터 보정 계산기",
+        description:
+          "크로풋 렌치나 오프셋 어댑터의 장착 각도에 맞는 토크 렌치 설정값을 계산하세요. 어댑터를 돌릴 때 유효 길이와 보정 계수가 어떻게 달라지는지 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Tetapan Sepana Tork dengan Penyesuai",
+        description:
+          "Kira tetapan sepana tork untuk penyesuai crowfoot atau ofset pada sebarang sudut. Lihat perubahan panjang berkesan dan faktor pembetulan apabila penyesuai diputar.",
+      },
+      nl: {
+        name: "Momentsleutel met verlengstuk berekenen",
+        description:
+          "Bereken de instelling van een momentsleutel met een kraaienpoot of versprongen adapter. Bekijk hoe de hoek de effectieve lengte en correctiefactor beïnvloedt.",
+      },
+      no: {
+        name: "Beregn innstilling på momentnøkkel med forlenger",
+        description:
+          "Finn riktig innstilling på momentnøkkelen med kråkefot eller forskjøvet adapter. Se hvordan vinkelen påvirker effektiv lengde og korreksjonsfaktor.",
+      },
+      pl: {
+        name: "Kalkulator nastawy klucza dynamometrycznego z adapterem",
+        description:
+          "Oblicz nastawę klucza dynamometrycznego z nasadką typu crowfoot lub adapterem z przesunięciem. Sprawdź, jak kąt wpływa na długość efektywną i współczynnik korekcyjny.",
+      },
+      pt: {
+        name: "Calculadora de ajuste do torquímetro com adaptador",
+        description:
+          "Calcule o ajuste do torquímetro com uma chave pé de galinha ou um adaptador deslocado em qualquer ângulo. Veja como o comprimento efetivo e o fator de correção variam com a rotação.",
+      },
+      ru: {
+        name: "Расчёт момента затяжки с удлинителем",
+        description:
+          "Рассчитайте настройку динамометрического ключа с рожковой насадкой или переходником со смещением. Узнайте, как угол влияет на длину плеча и поправочный коэффициент.",
+      },
+      sv: {
+        name: "Beräkna inställning för momentnyckel med förlängare",
+        description:
+          "Beräkna hur du ska ställa in momentnyckeln med en tuppfotsnyckel eller förskjuten adapter. Se hur vinkeln påverkar effektiv längd och korrektionsfaktor.",
+      },
+      th: {
+        name: "เครื่องคำนวณค่าแรงบิดเมื่อต่อหัวประแจปอนด์",
+        description:
+          "คำนวณค่าที่ต้องตั้งบนประแจปอนด์เมื่อใช้หัวประแจปากตายแบบตีนกาหรือหัวต่อเยื้องศูนย์ ปรับมุมหัวต่อเพื่อดูความยาวใช้งานและตัวคูณแก้ไขที่เปลี่ยนไป",
+      },
+      tr: {
+        name: "Adaptörlü Tork Anahtarı Ayar Hesaplayıcı",
+        description:
+          "Kaz ayağı anahtar ucu veya ofset adaptör için her açıda tork anahtarı ayarını hesaplayın. Adaptör döndükçe etkin uzunluğun ve düzeltme katsayısının nasıl değiştiğini görün.",
+      },
+      vi: {
+        name: "Công cụ tính mô-men siết khi nối dài cờ lê lực",
+        description:
+          "Tính mức đặt trên cờ lê lực khi dùng đầu chân quạ hoặc đầu nối lệch tâm ở các góc khác nhau. Xoay đầu nối để xem chiều dài hiệu dụng và hệ số hiệu chỉnh thay đổi thế nào.",
+      },
+      "zh-CN": {
+        name: "扭矩扳手加长接头修正计算器",
+        description:
+          "计算扭矩扳手安装鸦脚扳手头或偏置接头后所需的扭矩设定值。调整接头角度，查看有效长度和修正系数的变化。",
+      },
+      "zh-TW": {
+        name: "扭力扳手延長接頭修正計算機",
+        description:
+          "計算扭力扳手裝上鴉腳扳手頭或偏移接頭後的扭力設定值。調整接頭角度，查看有效長度與修正係數如何變化。",
+      },
+    },
+    relatedTools: [
+      "torque-calculator",
+      "force-calculator",
+      "gear-ratio-calculator",
+    ],
+  },
+  {
     slug: "torrent-downloader",
     category: "network",
     icon: "download",
@@ -445988,6 +446123,141 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "force-calculator",
       "gear-ratio-calculator",
       "vector-calculator",
+    ],
+  },
+  "torque-wrench-extension-calculator": {
+    slug: "torque-wrench-extension-calculator",
+    category: "science",
+    icon: "wrench",
+    tags: [
+      "torque wrench extension calculator",
+      "crowfoot torque calculator",
+      "crow's foot adapter",
+      "offset wrench",
+      "torque correction factor",
+      "torque wrench setting",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة ضبط مفتاح العزم مع وصلة إطالة",
+        description:
+          "احسب قيمة ضبط مفتاح العزم عند استخدام رأس مفتوح أو وصلة مزاحة بأي زاوية. تعرف على أثر تدوير الوصلة في الطول الفعلي ومعامل التصحيح.",
+      },
+      de: {
+        name: "Drehmomentschlüssel mit Verlängerung berechnen",
+        description:
+          "Berechne den Einstellwert für einen Drehmomentschlüssel mit Krähenfuß oder versetztem Adapter. Prüfe, wie der Winkel die wirksame Länge und den Korrekturfaktor verändert.",
+      },
+      en: {
+        name: "Torque Wrench Extension Calculator",
+        description:
+          "Find the torque wrench setting for a crowfoot or offset adapter at any angle. See how the effective length and correction factor change as you rotate the adapter.",
+      },
+      es: {
+        name: "Calculadora de corrección para llave dinamométrica",
+        description:
+          "Calcula el ajuste de la llave dinamométrica con una boca de pata de cuervo o un adaptador desplazado a cualquier ángulo. Consulta la longitud efectiva y el factor de corrección.",
+      },
+      fr: {
+        name: "Calculateur de correction pour clé dynamométrique",
+        description:
+          "Calculez le réglage de la clé pour un embout à fourche ou un adaptateur déporté à tout angle. Voyez comment la longueur effective et le facteur de correction varient avec l’angle.",
+      },
+      he: {
+        name: "מחשבון לכיוון מפתח מומנט עם מאריך",
+        description:
+          "חשבו לאיזה מומנט לכוון את המפתח עם ראש פתוח או מתאם מוסט בכל זווית. בדקו איך סיבוב המתאם משנה את האורך האפקטיבי ואת מקדם התיקון.",
+      },
+      hi: {
+        name: "टॉर्क रिंच एक्सटेंशन कैलकुलेटर",
+        description:
+          "किसी भी कोण पर लगे क्रोफुट या ऑफ़सेट अडैप्टर के लिए टॉर्क रिंच की सेटिंग निकालें। देखें कि अडैप्टर घुमाने पर प्रभावी लंबाई और सुधार गुणांक कैसे बदलते हैं।",
+      },
+      id: {
+        name: "Kalkulator Setelan Kunci Torsi dengan Adaptor",
+        description:
+          "Hitung setelan kunci torsi untuk adaptor crowfoot atau offset pada berbagai sudut. Lihat perubahan panjang efektif dan faktor koreksi saat adaptor diputar.",
+      },
+      it: {
+        name: "Calcolo della coppia con prolunga per chiave dinamometrica",
+        description:
+          "Calcola la regolazione della chiave dinamometrica con una testa a forchetta o un adattatore disassato. Verifica come cambiano lunghezza efficace e fattore di correzione al variare dell’angolo.",
+      },
+      ja: {
+        name: "トルクレンチ延長時の補正計算機",
+        description:
+          "クローフットレンチやオフセットアダプターを使うときの設定トルクを角度に応じて計算します。アダプターの向きを変えたときの有効長と補正係数を確認できます。",
+      },
+      ko: {
+        name: "토크 렌치 연장 어댑터 보정 계산기",
+        description:
+          "크로풋 렌치나 오프셋 어댑터의 장착 각도에 맞는 토크 렌치 설정값을 계산하세요. 어댑터를 돌릴 때 유효 길이와 보정 계수가 어떻게 달라지는지 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Tetapan Sepana Tork dengan Penyesuai",
+        description:
+          "Kira tetapan sepana tork untuk penyesuai crowfoot atau ofset pada sebarang sudut. Lihat perubahan panjang berkesan dan faktor pembetulan apabila penyesuai diputar.",
+      },
+      nl: {
+        name: "Momentsleutel met verlengstuk berekenen",
+        description:
+          "Bereken de instelling van een momentsleutel met een kraaienpoot of versprongen adapter. Bekijk hoe de hoek de effectieve lengte en correctiefactor beïnvloedt.",
+      },
+      no: {
+        name: "Beregn innstilling på momentnøkkel med forlenger",
+        description:
+          "Finn riktig innstilling på momentnøkkelen med kråkefot eller forskjøvet adapter. Se hvordan vinkelen påvirker effektiv lengde og korreksjonsfaktor.",
+      },
+      pl: {
+        name: "Kalkulator nastawy klucza dynamometrycznego z adapterem",
+        description:
+          "Oblicz nastawę klucza dynamometrycznego z nasadką typu crowfoot lub adapterem z przesunięciem. Sprawdź, jak kąt wpływa na długość efektywną i współczynnik korekcyjny.",
+      },
+      pt: {
+        name: "Calculadora de ajuste do torquímetro com adaptador",
+        description:
+          "Calcule o ajuste do torquímetro com uma chave pé de galinha ou um adaptador deslocado em qualquer ângulo. Veja como o comprimento efetivo e o fator de correção variam com a rotação.",
+      },
+      ru: {
+        name: "Расчёт момента затяжки с удлинителем",
+        description:
+          "Рассчитайте настройку динамометрического ключа с рожковой насадкой или переходником со смещением. Узнайте, как угол влияет на длину плеча и поправочный коэффициент.",
+      },
+      sv: {
+        name: "Beräkna inställning för momentnyckel med förlängare",
+        description:
+          "Beräkna hur du ska ställa in momentnyckeln med en tuppfotsnyckel eller förskjuten adapter. Se hur vinkeln påverkar effektiv längd och korrektionsfaktor.",
+      },
+      th: {
+        name: "เครื่องคำนวณค่าแรงบิดเมื่อต่อหัวประแจปอนด์",
+        description:
+          "คำนวณค่าที่ต้องตั้งบนประแจปอนด์เมื่อใช้หัวประแจปากตายแบบตีนกาหรือหัวต่อเยื้องศูนย์ ปรับมุมหัวต่อเพื่อดูความยาวใช้งานและตัวคูณแก้ไขที่เปลี่ยนไป",
+      },
+      tr: {
+        name: "Adaptörlü Tork Anahtarı Ayar Hesaplayıcı",
+        description:
+          "Kaz ayağı anahtar ucu veya ofset adaptör için her açıda tork anahtarı ayarını hesaplayın. Adaptör döndükçe etkin uzunluğun ve düzeltme katsayısının nasıl değiştiğini görün.",
+      },
+      vi: {
+        name: "Công cụ tính mô-men siết khi nối dài cờ lê lực",
+        description:
+          "Tính mức đặt trên cờ lê lực khi dùng đầu chân quạ hoặc đầu nối lệch tâm ở các góc khác nhau. Xoay đầu nối để xem chiều dài hiệu dụng và hệ số hiệu chỉnh thay đổi thế nào.",
+      },
+      "zh-CN": {
+        name: "扭矩扳手加长接头修正计算器",
+        description:
+          "计算扭矩扳手安装鸦脚扳手头或偏置接头后所需的扭矩设定值。调整接头角度，查看有效长度和修正系数的变化。",
+      },
+      "zh-TW": {
+        name: "扭力扳手延長接頭修正計算機",
+        description:
+          "計算扭力扳手裝上鴉腳扳手頭或偏移接頭後的扭力設定值。調整接頭角度，查看有效長度與修正係數如何變化。",
+      },
+    },
+    relatedTools: [
+      "torque-calculator",
+      "force-calculator",
+      "gear-ratio-calculator",
     ],
   },
   "torrent-downloader": {

@@ -1,0 +1,22 @@
+{
+  "torque": "Coppia di serraggio prescritta",
+  "unit": "Unità di coppia (senza conversione)",
+  "length": "Lunghezza chiave L",
+  "offset": "Lunghezza adattatore A",
+  "angle": "Angolo adattatore (°)",
+  "measure": "Misura L dal riferimento sull’impugnatura al centro dell’attacco quadro e A da quel centro al centro del dado o del bullone. Usa la stessa unità di lunghezza.",
+  "direction": "A 0° l’adattatore prolunga la chiave in avanti. A 90° la regolazione resta invariata. A 180° l’adattatore punta verso l’impugnatura.",
+  "example": "Vedi esempio",
+  "clear": "Cancella",
+  "setting": "Regolazione della chiave",
+  "factor": "Fattore di correzione",
+  "effective": "Lunghezza efficace",
+  "empty": "Inserisci la coppia prescritta, le due lunghezze e l’angolo.",
+  "limit": "Tira in corrispondenza del riferimento sull’impugnatura, perpendicolarmente al manico diritto. Prima dell’uso verifica le istruzioni del produttore e il campo di coppia nominale.",
+  "numberError": "Inserisci un numero positivo con al massimo 9 cifre intere e 4 decimali.",
+  "angleError": "Inserisci un angolo da 0 a 180 gradi con al massimo 4 decimali.",
+  "geometry": "La lunghezza efficace deve essere positiva. Controlla le lunghezze e l’angolo.",
+  "copy": "Copia risultato",
+  "copied": "Copiato",
+  "failed": "Copia non riuscita"
+}

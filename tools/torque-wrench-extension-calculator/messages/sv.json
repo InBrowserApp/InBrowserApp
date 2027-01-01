@@ -1,0 +1,22 @@
+{
+  "torque": "Föreskrivet åtdragningsmoment",
+  "unit": "Enhet (utan omräkning)",
+  "length": "Nyckellängd L",
+  "offset": "Adapterlängd A",
+  "angle": "Adaptervinkel (°)",
+  "measure": "Mät L från markeringen på greppet till drivfyrkantens mitt och A därifrån till skruvens eller mutterns mitt. Använd samma längdenhet.",
+  "direction": "Vid 0° pekar adaptern bort från greppet. Vid 90° är inställningen oförändrad. Vid 180° pekar adaptern tillbaka mot greppet.",
+  "example": "Visa exempel",
+  "clear": "Rensa",
+  "setting": "Inställning på momentnyckeln",
+  "factor": "Korrektionsfaktor",
+  "effective": "Effektiv längd",
+  "empty": "Ange föreskrivet moment, båda längderna och vinkeln.",
+  "limit": "Dra vinkelrätt mot det raka handtaget vid markeringen på greppet. Kontrollera tillverkarens anvisningar och nyckelns momentområde före användning.",
+  "numberError": "Ange ett positivt tal med högst 9 siffror före och 4 efter kommatecknet.",
+  "angleError": "Ange en vinkel från 0 till 180 grader med högst 4 decimaler.",
+  "geometry": "Den effektiva längden måste vara positiv. Kontrollera längderna och vinkeln.",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Kopieringen misslyckades"
+}

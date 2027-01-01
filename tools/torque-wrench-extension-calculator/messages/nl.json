@@ -1,0 +1,22 @@
+{
+  "torque": "Voorgeschreven aanhaalmoment",
+  "unit": "Eenheid (zonder omrekening)",
+  "length": "Sleutellengte L",
+  "offset": "Adapterlengte A",
+  "angle": "Hoek van de adapter (°)",
+  "measure": "Meet L van de markering op de greep tot het midden van het aandrijfvierkant en A van daar tot het midden van de bout of moer. Gebruik dezelfde lengte-eenheid.",
+  "direction": "Bij 0° wijst de adapter van de greep af. Bij 90° blijft de instelling gelijk. Bij 180° wijst de adapter terug naar de greep.",
+  "example": "Voorbeeld laden",
+  "clear": "Wissen",
+  "setting": "Instelling momentsleutel",
+  "factor": "Correctiefactor",
+  "effective": "Effectieve lengte",
+  "empty": "Vul het voorgeschreven moment, beide lengtes en de hoek in.",
+  "limit": "Trek bij de markering haaks op de rechte handgreep. Controleer vooraf de aanwijzingen van de fabrikant en het toegestane instelbereik.",
+  "numberError": "Vul een positief getal in met maximaal 9 cijfers voor en 4 cijfers na de komma.",
+  "angleError": "Vul een hoek van 0 tot en met 180 graden in met maximaal 4 decimalen.",
+  "geometry": "De effectieve lengte moet positief zijn. Controleer de lengtes en de hoek.",
+  "copy": "Resultaat kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

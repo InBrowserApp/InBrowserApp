@@ -1,0 +1,22 @@
+{
+  "torque": "Vorgegebenes Anzugsdrehmoment",
+  "unit": "Einheit (ohne Umrechnung)",
+  "length": "Schlüssellänge L",
+  "offset": "Adapterlänge A",
+  "angle": "Adapterwinkel (°)",
+  "measure": "Miss L von der Griffmarkierung bis zur Mitte des Antriebsvierkants und A von dort bis zur Mitte der Verschraubung. Verwende dieselbe Längeneinheit.",
+  "direction": "Bei 0° zeigt der Adapter vom Griff weg, bei 90° bleibt der Einstellwert gleich und bei 180° zeigt der Adapter zurück zum Griff.",
+  "example": "Beispiel laden",
+  "clear": "Leeren",
+  "setting": "Einstellwert am Drehmomentschlüssel",
+  "factor": "Korrekturfaktor",
+  "effective": "Wirksame Länge",
+  "empty": "Gib das vorgegebene Drehmoment, beide Längen und den Winkel ein.",
+  "limit": "Ziehe an der Griffmarkierung rechtwinklig zum geraden Griff. Prüfe vorher die Herstellerangaben und den zulässigen Drehmomentbereich.",
+  "numberError": "Gib eine positive Zahl mit höchstens 9 Stellen vor und 4 Stellen nach dem Komma ein.",
+  "angleError": "Gib einen Winkel von 0 bis 180 Grad mit höchstens 4 Nachkommastellen ein.",
+  "geometry": "Die wirksame Länge muss positiv sein. Prüfe die Längen und den Winkel.",
+  "copy": "Ergebnis kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

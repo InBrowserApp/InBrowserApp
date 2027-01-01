@@ -1,0 +1,22 @@
+{
+  "torque": "Foreskrevet tiltrekkingsmoment",
+  "unit": "Enhet (uten omregning)",
+  "length": "Nøkkellengde L",
+  "offset": "Adapterlengde A",
+  "angle": "Adaptervinkel (°)",
+  "measure": "Mål L fra merket på grepet til midten av drivfirkanten og A derfra til midten av bolten eller mutteren. Bruk samme lengdeenhet.",
+  "direction": "Ved 0° peker adapteren bort fra grepet. Ved 90° er innstillingen uendret. Ved 180° peker adapteren tilbake mot grepet.",
+  "example": "Vis eksempel",
+  "clear": "Tøm",
+  "setting": "Innstilling på momentnøkkelen",
+  "factor": "Korreksjonsfaktor",
+  "effective": "Effektiv lengde",
+  "empty": "Oppgi foreskrevet moment, begge lengdene og vinkelen.",
+  "limit": "Trekk vinkelrett på det rette håndtaket ved merket på grepet. Sjekk produsentens anvisninger og nøkkelens momentområde før bruk.",
+  "numberError": "Oppgi et positivt tall med høyst 9 sifre før og 4 etter kommaet.",
+  "angleError": "Oppgi en vinkel fra 0 til 180 grader med høyst 4 desimaler.",
+  "geometry": "Effektiv lengde må være positiv. Sjekk lengdene og vinkelen.",
+  "copy": "Kopier resultat",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke kopiere"
+}
