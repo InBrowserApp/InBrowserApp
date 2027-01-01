@@ -1,0 +1,33 @@
+{
+  "input": "Lista de capítulos",
+  "example": "Cargar ejemplo",
+  "clear": "Borrar",
+  "titles": [
+    "Introducción",
+    "Ajustes de la cámara",
+    "Iluminación",
+    "Toma final"
+  ],
+  "hint": "Una marca de tiempo y un título por línea. Usa M:SS o H:MM:SS.",
+  "duration": "Duración del vídeo (opcional)",
+  "shift": "Desplazar los capítulos desde el segundo (s)",
+  "shiftHint": "Usa +5 para sumar cinco segundos o −5 para restarlos. La primera marca de tiempo y la duración del vídeo no cambian.",
+  "output": "Descripción del vídeo",
+  "empty": "Pega los capítulos para comprobar las marcas de tiempo.",
+  "unchecked": "Añade la duración del vídeo para comprobar el último capítulo.",
+  "valid": "Todos los capítulos cumplen las reglas de tiempo.",
+  "fix": "Revisa estas entradas",
+  "line": "Línea {line}",
+  "format": "Empieza con una marca de tiempo como 0:30.",
+  "title": "Añade un título al capítulo.",
+  "zero": "Inicia el primer capítulo en 00:00.",
+  "order": "Usa una marca posterior a la del capítulo anterior.",
+  "short": "Deja al menos 10 segundos desde el inicio del capítulo anterior.",
+  "last": "El último capítulo debe empezar al menos 10 segundos antes de que termine el vídeo.",
+  "count": "Incluye al menos tres capítulos.",
+  "invalidDuration": "Introduce la duración final del vídeo en M:SS o H:MM:SS.",
+  "invalidShift": "Usa un número entero de segundos, como +5 o −5.",
+  "copy": "Copiar capítulos",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

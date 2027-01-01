@@ -1,0 +1,4 @@
+{
+  "name": "Kontrollera YouTube-kapitel",
+  "description": "Kontrollera att tidsstämplarna börjar vid 00:00, står i stigande ordning och har minst 10 sekunders mellanrum. Flytta dem när du ändrat introt och kopiera listan till videobeskrivningen."
+}

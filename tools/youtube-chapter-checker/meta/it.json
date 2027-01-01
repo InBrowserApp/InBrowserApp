@@ -1,0 +1,4 @@
+{
+  "name": "Verifica dei capitoli di YouTube",
+  "description": "Controlla che i timestamp siano in ordine, inizino da 00:00 e distino almeno 10 secondi l’uno dall’altro. Spostali dopo aver modificato l’introduzione e copia l’elenco per la descrizione."
+}

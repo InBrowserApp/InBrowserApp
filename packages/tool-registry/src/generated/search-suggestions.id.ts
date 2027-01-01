@@ -8683,6 +8683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "yeast-converter",
   },
   {
+    category: "video",
+    name: "Pemeriksa Segmen Video YouTube",
+    slug: "youtube-chapter-checker",
+  },
+  {
     category: "web",
     name: "Konversi Langganan YouTube ke OPML",
     slug: "youtube-subscriptions-to-opml",

@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ kiểm tra phân cảnh YouTube",
+  "description": "Kiểm tra xem các dấu thời gian trên YouTube có bắt đầu từ 00:00, đúng thứ tự và mỗi phân cảnh có dài ít nhất 10 giây không. Điều chỉnh thời gian sau khi sửa phần mở đầu rồi sao chép danh sách vào phần mô tả video."
+}

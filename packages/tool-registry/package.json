@@ -1743,6 +1743,7 @@
     "@tool/yaml-to-toml-converter": "workspace:*",
     "@tool/yarn-calculator": "workspace:*",
     "@tool/yeast-converter": "workspace:*",
+    "@tool/youtube-chapter-checker": "workspace:*",
     "@tool/youtube-subscriptions-to-opml": "workspace:*",
     "@tool/youtube-watch-history-stats": "workspace:*",
     "@tool/youtube-watch-history-to-csv": "workspace:*",

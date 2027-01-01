@@ -1,0 +1,4 @@
+{
+  "name": "YouTube video bölümü denetleyicisi",
+  "description": "Zaman damgalarının sırasını, 00:00 başlangıcını ve en az 10 saniyelik aralıkları kontrol edin. Girişi düzenledikten sonra zamanları kaydırıp listeyi video açıklamasına kopyalayın."
+}

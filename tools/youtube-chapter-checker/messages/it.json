@@ -1,0 +1,33 @@
+{
+  "input": "Elenco dei capitoli",
+  "example": "Carica esempio",
+  "clear": "Cancella",
+  "titles": [
+    "Introduzione",
+    "Impostazioni della videocamera",
+    "Illuminazione",
+    "Ripresa finale"
+  ],
+  "hint": "Un timestamp e un titolo per riga. Usa M:SS o H:MM:SS.",
+  "duration": "Durata del video (facoltativa)",
+  "shift": "Spostamento dal secondo capitolo in poi (s)",
+  "shiftHint": "Usa +5 per aggiungere cinque secondi o −5 per sottrarli. Il primo timestamp e la durata del video rimangono invariati.",
+  "output": "Descrizione del video",
+  "empty": "Incolla i capitoli per controllare i timestamp.",
+  "unchecked": "Indica la durata del video per verificare l’ultimo capitolo.",
+  "valid": "Tutti i capitoli rispettano le regole sui tempi.",
+  "fix": "Voci da controllare",
+  "line": "Riga {line}",
+  "format": "Inizia con un timestamp come 0:30.",
+  "title": "Aggiungi un titolo al capitolo.",
+  "zero": "Fai iniziare il primo capitolo a 00:00.",
+  "order": "Usa un timestamp successivo a quello del capitolo precedente.",
+  "short": "Lascia almeno 10 secondi dall’inizio del capitolo precedente.",
+  "last": "L’ultimo capitolo deve iniziare almeno 10 secondi prima della fine del video.",
+  "count": "Inserisci almeno tre capitoli.",
+  "invalidDuration": "Inserisci la durata finale del video in formato M:SS o H:MM:SS.",
+  "invalidShift": "Usa un numero intero di secondi, come +5 o −5.",
+  "copy": "Copia capitoli",
+  "copied": "Copiato",
+  "failed": "Impossibile copiare"
+}

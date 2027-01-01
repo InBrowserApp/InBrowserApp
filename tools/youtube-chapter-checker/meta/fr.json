@@ -1,0 +1,4 @@
+{
+  "name": "Vérificateur de chapitres YouTube",
+  "description": "Vérifiez l’ordre des codes temporels, le début à 00:00 et la durée minimale de 10 secondes par chapitre. Décalez les chapitres après un montage et copiez la liste pour la description."
+}

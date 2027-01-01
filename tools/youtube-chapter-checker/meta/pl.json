@@ -1,0 +1,4 @@
+{
+  "name": "Sprawdzanie rozdziałów filmu na YouTube",
+  "description": "Sprawdź kolejność sygnatur czasowych, początek o 00:00 i odstępy co najmniej 10 sekund. Przesuń sygnatury po zmianie wstępu i skopiuj listę do opisu filmu."
+}

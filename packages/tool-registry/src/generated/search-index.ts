@@ -226864,6 +226864,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "youtube-chapter-checker",
+    category: "video",
+    secondaryCategories: ["text"],
+    icon: "list-ordered",
+    tags: [
+      "YouTube chapters",
+      "timestamp validator",
+      "video description",
+      "chapter markers",
+      "shift timestamps",
+      "YouTube chapter formatter",
+    ],
+    locales: {
+      ar: {
+        name: "أداة فحص فصول فيديو YouTube",
+        description:
+          "تحقّق من ترتيب الطوابع الزمنية لفصول YouTube وبدئها عند 00:00 ووجود 10 ثوانٍ على الأقل بين كل طابعين. عدّل التوقيت بعد تغيير المقدمة وانسخ القائمة إلى وصف الفيديو.",
+      },
+      de: {
+        name: "YouTube-Kapitel prüfen",
+        description:
+          "Prüfe, ob die Zeitstempel bei 00:00 beginnen, in der richtigen Reihenfolge stehen und mindestens 10 Sekunden auseinanderliegen. Verschiebe sie nach Änderungen am Intro und kopiere die Liste für die Videobeschreibung.",
+      },
+      en: {
+        name: "YouTube Chapter Checker",
+        description:
+          "Check YouTube chapter timestamps for order, a 00:00 start and 10-second gaps. Shift times after an intro edit and copy the list for your video description.",
+      },
+      es: {
+        name: "Verificador de capítulos de YouTube",
+        description:
+          "Comprueba que las marcas de tiempo estén en orden, empiecen en 00:00 y dejen al menos 10 segundos por capítulo. Ajusta los tiempos tras editar la introducción y copia la lista para la descripción.",
+      },
+      fr: {
+        name: "Vérificateur de chapitres YouTube",
+        description:
+          "Vérifiez l’ordre des codes temporels, le début à 00:00 et la durée minimale de 10 secondes par chapitre. Décalez les chapitres après un montage et copiez la liste pour la description.",
+      },
+      he: {
+        name: "בדיקת פרקים בסרטוני YouTube",
+        description:
+          "בדקו שחותמות הזמן של פרקי הסרטון מתחילות ב־00:00 ומסודרות בסדר עולה במרווחים של 10 שניות לפחות. הזיזו את הזמנים לאחר עריכת הפתיח והעתיקו את הרשימה לתיאור הסרטון.",
+      },
+      hi: {
+        name: "YouTube वीडियो चैप्टर चेकर",
+        description:
+          "जाँचें कि YouTube चैप्टर के टाइमस्टैंप सही क्रम में हैं, 00:00 से शुरू होते हैं और उनके बीच कम से कम 10 सेकंड हैं। इंट्रो बदलने के बाद समय एडजस्ट करें और वीडियो के ब्यौरे के लिए सूची कॉपी करें।",
+      },
+      id: {
+        name: "Pemeriksa Segmen Video YouTube",
+        description:
+          "Periksa urutan stempel waktu segmen YouTube, waktu mulai 00:00, dan jarak minimal 10 detik. Geser waktu setelah mengedit intro lalu salin daftar ke deskripsi video.",
+      },
+      it: {
+        name: "Verifica dei capitoli di YouTube",
+        description:
+          "Controlla che i timestamp siano in ordine, inizino da 00:00 e distino almeno 10 secondi l’uno dall’altro. Spostali dopo aver modificato l’introduzione e copia l’elenco per la descrizione.",
+      },
+      ja: {
+        name: "YouTubeチャプターチェッカー",
+        description:
+          "YouTubeのチャプターが00:00から始まり、時刻順に並び、各10秒以上あるか確認できます。冒頭の編集後にタイムスタンプをまとめて調整し、動画の説明欄にコピーできます。",
+      },
+      ko: {
+        name: "YouTube 챕터 타임스탬프 검사기",
+        description:
+          "YouTube 챕터가 00:00부터 시간순으로 나열되고 각 챕터가 10초 이상인지 확인하세요. 도입부를 편집한 뒤 타임스탬프를 한꺼번에 조정해 동영상 설명에 복사할 수 있습니다.",
+      },
+      ms: {
+        name: "Penyemak Bab Video YouTube",
+        description:
+          "Semak susunan cap masa bab YouTube, masa mula 00:00 dan sela minimum 10 saat. Laraskan cap masa selepas menyunting pengenalan dan salin senarai ke perihalan video.",
+      },
+      nl: {
+        name: "YouTube-hoofdstukken controleren",
+        description:
+          "Controleer of de tijdstempels bij 00:00 beginnen, in de juiste volgorde staan en minstens 10 seconden uit elkaar liggen. Verschuif ze na een wijziging aan de intro en kopieer de lijst voor je videobeschrijving.",
+      },
+      no: {
+        name: "Sjekk YouTube-kapitler",
+        description:
+          "Sjekk at tidsstemplene starter på 00:00, står i stigende rekkefølge og har minst 10 sekunders mellomrom. Flytt dem etter endringer i introen og kopier listen til videobeskrivelsen.",
+      },
+      pl: {
+        name: "Sprawdzanie rozdziałów filmu na YouTube",
+        description:
+          "Sprawdź kolejność sygnatur czasowych, początek o 00:00 i odstępy co najmniej 10 sekund. Przesuń sygnatury po zmianie wstępu i skopiuj listę do opisu filmu.",
+      },
+      pt: {
+        name: "Verificador de capítulos do YouTube",
+        description:
+          "Confira a ordem das marcações de tempo, o início em 00:00 e o mínimo de 10 segundos por capítulo. Ajuste os tempos após editar a introdução e copie a lista para a descrição.",
+      },
+      ru: {
+        name: "Проверка таймкодов YouTube",
+        description:
+          "Проверьте порядок таймкодов, начало в 00:00 и интервалы не менее 10 секунд. Сдвиньте метки после изменения вступления и скопируйте список эпизодов для описания видео.",
+      },
+      sv: {
+        name: "Kontrollera YouTube-kapitel",
+        description:
+          "Kontrollera att tidsstämplarna börjar vid 00:00, står i stigande ordning och har minst 10 sekunders mellanrum. Flytta dem när du ändrat introt och kopiera listan till videobeskrivningen.",
+      },
+      th: {
+        name: "เครื่องมือตรวจสอบไทม์สแตมป์ YouTube",
+        description:
+          "ตรวจว่าไทม์สแตมป์แบ่งส่วนเนื้อหาในวิดีโอ YouTube เริ่มที่ 00:00 เรียงตามเวลา และแต่ละส่วนยาวอย่างน้อย 10 วินาที เลื่อนเวลาหลังตัดต่อช่วงเปิดคลิปแล้วคัดลอกไปใส่คำอธิบายวิดีโอ",
+      },
+      tr: {
+        name: "YouTube video bölümü denetleyicisi",
+        description:
+          "Zaman damgalarının sırasını, 00:00 başlangıcını ve en az 10 saniyelik aralıkları kontrol edin. Girişi düzenledikten sonra zamanları kaydırıp listeyi video açıklamasına kopyalayın.",
+      },
+      vi: {
+        name: "Công cụ kiểm tra phân cảnh YouTube",
+        description:
+          "Kiểm tra xem các dấu thời gian trên YouTube có bắt đầu từ 00:00, đúng thứ tự và mỗi phân cảnh có dài ít nhất 10 giây không. Điều chỉnh thời gian sau khi sửa phần mở đầu rồi sao chép danh sách vào phần mô tả video.",
+      },
+      "zh-CN": {
+        name: "YouTube 章节时间戳检查器",
+        description:
+          "检查 YouTube 视频章节是否从 00:00 开始、按时间顺序排列且每章至少 10 秒。剪辑片头后可批量调整时间戳，复制章节列表到视频说明。",
+      },
+      "zh-TW": {
+        name: "YouTube 章節時間戳記檢查工具",
+        description:
+          "檢查 YouTube 影片章節是否從 00:00 開始、依時間排序且每章至少 10 秒。剪輯片頭後可一次調整多筆時間戳記，將章節清單複製到影片說明。",
+      },
+    },
+  },
+  {
     slug: "youtube-subscriptions-to-opml",
     category: "web",
     secondaryCategories: ["spreadsheet"],

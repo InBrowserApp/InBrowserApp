@@ -1,0 +1,33 @@
+{
+  "input": "Hoofdstukkenlijst",
+  "example": "Voorbeeld laden",
+  "clear": "Wissen",
+  "titles": [
+    "Inleiding",
+    "Camera-instellingen",
+    "Belichting",
+    "Laatste opname"
+  ],
+  "hint": "Zet op elke regel een tijdstempel en een titel. Gebruik M:SS of H:MM:SS.",
+  "duration": "Videoduur (optioneel)",
+  "shift": "Verschuiving vanaf hoofdstuk twee (seconden)",
+  "shiftHint": "Met +5 tel je er vijf seconden bij op, met −5 trek je er vijf af. Het eerste tijdstempel en de videoduur blijven gelijk.",
+  "output": "Videobeschrijving",
+  "empty": "Plak je hoofdstukken om de tijdstempels te controleren.",
+  "unchecked": "Vul de videoduur in om het laatste hoofdstuk te controleren.",
+  "valid": "Alle hoofdstukken voldoen aan de tijdsvereisten.",
+  "fix": "Controleer de volgende regels",
+  "line": "Regel {line}",
+  "format": "Begin met een tijdstempel zoals 0:30.",
+  "title": "Voeg een hoofdstuktitel toe.",
+  "zero": "Laat het eerste hoofdstuk beginnen bij 00:00.",
+  "order": "Kies een later tijdstip dan het begin van het vorige hoofdstuk.",
+  "short": "Laat minstens 10 seconden tussen de begintijden van de hoofdstukken.",
+  "last": "Laat het laatste hoofdstuk minstens 10 seconden voor het einde van de video beginnen.",
+  "count": "Voeg minstens drie hoofdstukken toe.",
+  "invalidDuration": "Vul de definitieve videoduur in als M:SS of H:MM:SS.",
+  "invalidShift": "Gebruik hele seconden, bijvoorbeeld +5 of −5.",
+  "copy": "Hoofdstukken kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt"
+}

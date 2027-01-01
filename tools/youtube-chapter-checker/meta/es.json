@@ -1,0 +1,4 @@
+{
+  "name": "Verificador de capítulos de YouTube",
+  "description": "Comprueba que las marcas de tiempo estén en orden, empiecen en 00:00 y dejen al menos 10 segundos por capítulo. Ajusta los tiempos tras editar la introducción y copia la lista para la descripción."
+}

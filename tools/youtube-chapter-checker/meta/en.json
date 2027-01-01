@@ -1,0 +1,4 @@
+{
+  "name": "YouTube Chapter Checker",
+  "description": "Check YouTube chapter timestamps for order, a 00:00 start and 10-second gaps. Shift times after an intro edit and copy the list for your video description."
+}

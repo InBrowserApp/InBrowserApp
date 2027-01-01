@@ -1,0 +1,33 @@
+{
+  "input": "Kapitelliste",
+  "example": "Beispiel laden",
+  "clear": "Leeren",
+  "titles": [
+    "Einleitung",
+    "Kameraeinstellungen",
+    "Beleuchtung",
+    "Letzte Aufnahme"
+  ],
+  "hint": "Pro Zeile ein Zeitstempel mit Titel. Verwende M:SS oder H:MM:SS.",
+  "duration": "Videolänge (optional)",
+  "shift": "Kapitel ab dem zweiten verschieben (Sekunden)",
+  "shiftHint": "Mit +5 addierst du fünf Sekunden, mit −5 ziehst du sie ab. Der erste Zeitstempel und die Videolänge bleiben unverändert.",
+  "output": "Videobeschreibung",
+  "empty": "Füge deine Kapitel ein, um die Zeitstempel zu prüfen.",
+  "unchecked": "Gib die Videolänge ein, um das letzte Kapitel zu prüfen.",
+  "valid": "Alle Kapitel erfüllen die Zeitvorgaben.",
+  "fix": "Prüfe die folgenden Einträge",
+  "line": "Zeile {line}",
+  "format": "Beginne mit einem Zeitstempel wie 0:30.",
+  "title": "Füge einen Kapiteltitel hinzu.",
+  "zero": "Starte das erste Kapitel bei 00:00.",
+  "order": "Wähle einen späteren Zeitpunkt als beim vorherigen Kapitel.",
+  "short": "Lass zwischen den Kapitelanfängen mindestens 10 Sekunden Abstand.",
+  "last": "Starte das letzte Kapitel mindestens 10 Sekunden vor Videoende.",
+  "count": "Gib mindestens drei Kapitel an.",
+  "invalidDuration": "Gib die endgültige Videolänge im Format M:SS oder H:MM:SS ein.",
+  "invalidShift": "Gib ganze Sekunden ein, etwa +5 oder −5.",
+  "copy": "Kapitel kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}
