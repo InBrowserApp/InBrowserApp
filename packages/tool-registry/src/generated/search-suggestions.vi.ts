@@ -5713,6 +5713,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "permutation-combination-calculator",
   },
   {
+    category: "finance",
+    name: "Máy tính chi phí thức ăn cho chó mèo",
+    slug: "pet-food-cost-calculator",
+  },
+  {
     category: "science",
     name: "Công cụ tính dinh dưỡng thức ăn chó mèo theo chất khô",
     slug: "pet-food-dry-matter-calculator",

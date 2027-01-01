@@ -149028,6 +149028,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "pet-food-cost-calculator",
+    category: "finance",
+    icon: "paw-print",
+    tags: [
+      "pet food cost calculator",
+      "dog food cost per day",
+      "cat food budget",
+      "cost per 1000 kcal",
+      "wet food",
+      "kibble",
+      "pet food price comparison",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة تكلفة طعام القطط والكلاب",
+        description:
+          "قارن أسعار طعام القطط والكلاب حسب تكلفة كل 1,000 سعرة حرارية. قدّر تكلفة اليوم و30 يومًا ومدة كفاية كل عبوة والمبلغ اللازم لشراء أكياس أو صناديق كاملة.",
+      },
+      de: {
+        name: "Futterkosten für Hunde und Katzen berechnen",
+        description:
+          "Vergleiche Hunde- oder Katzenfutter nach Kosten pro 1.000 kcal. Berechne die Kosten pro Tag und für 30 Tage, die Reichweite einer Packung und den Einkaufspreis für ganze Säcke oder Kartons.",
+      },
+      en: {
+        name: "Pet Food Cost Calculator",
+        description:
+          "Compare dog or cat foods by cost per 1,000 kcal. Estimate daily and 30-day costs, how long each pack lasts and what you’ll pay for whole bags or cases.",
+      },
+      es: {
+        name: "Calculadora del coste de la comida para perros y gatos",
+        description:
+          "Compara el coste por 1000 kcal de alimentos para perros y gatos. Estima el gasto diario y a 30 días, cuánto dura cada envase y cuánto pagarás por sacos o cajas completos.",
+      },
+      fr: {
+        name: "Calcul du budget alimentaire pour chien ou chat",
+        description:
+          "Comparez les aliments pour chiens ou chats selon leur coût pour 1 000 kcal. Estimez le coût par jour et sur 30 jours, la durée de chaque paquet et le prix des sacs ou cartons entiers.",
+      },
+      he: {
+        name: "מחשבון עלות מזון לכלבים ולחתולים",
+        description:
+          "השוו מזון לכלבים ולחתולים לפי עלות ל־1,000 קלוריות. חשבו עלות יומית ועלות ל־30 יום, לכמה זמן תספיק כל אריזה וכמה תשלמו על שקים או מארזים שלמים.",
+      },
+      hi: {
+        name: "कुत्ते और बिल्ली के खाने का खर्च कैलकुलेटर",
+        description:
+          "कुत्ते या बिल्ली के अलग-अलग आहार की प्रति 1,000 kcal लागत की तुलना करें। जानें कि एक पैक कितने दिन चलेगा, रोज़ और 30 दिनों में कितना खर्च होगा और पूरे बैग या बॉक्स कितने में आएँगे।",
+      },
+      id: {
+        name: "Kalkulator Biaya Makanan Kucing dan Anjing",
+        description:
+          "Bandingkan makanan kucing atau anjing berdasarkan biaya per 1.000 kkal. Hitung biaya harian dan 30 hari, berapa lama tiap kemasan cukup, serta total belanja untuk kantong atau dus utuh.",
+      },
+      it: {
+        name: "Calcolatore del costo del cibo per cani e gatti",
+        description:
+          "Confronta il costo per 1.000 kcal degli alimenti per cani o gatti. Stima la spesa giornaliera e su 30 giorni, la durata di ogni confezione e il prezzo di sacchi o cartoni interi.",
+      },
+      ja: {
+        name: "犬・猫のフード代計算機",
+        description:
+          "ドッグフードやキャットフードを1,000 kcalあたりの費用で比較。1日分と30日分の食費、1袋で何日もつか、袋単位や箱単位での購入総額を見積もります。",
+      },
+      ko: {
+        name: "강아지·고양이 사료비 계산기",
+        description:
+          "강아지나 고양이 사료의 1,000 kcal당 비용을 비교하세요. 하루와 30일간의 사료비, 한 포대나 한 상자로 먹일 수 있는 일수, 실제 구매 금액을 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Kos Makanan Kucing dan Anjing",
+        description:
+          "Bandingkan makanan kucing atau anjing mengikut kos bagi setiap 1,000 kcal. Anggarkan kos harian dan kos 30 hari, tempoh bekalan setiap pek serta jumlah bayaran untuk beg atau kotak penuh.",
+      },
+      nl: {
+        name: "Voerkosten voor hond of kat berekenen",
+        description:
+          "Vergelijk hondenvoer of kattenvoer op kosten per 1.000 kcal. Bereken de kosten per dag en per 30 dagen, hoelang een verpakking meegaat en wat je voor hele zakken of dozen betaalt.",
+      },
+      no: {
+        name: "Beregn fôrkostnader for hund og katt",
+        description:
+          "Sammenlign hundefôr eller kattefôr etter pris per 1 000 kcal. Beregn kostnaden per dag og for 30 dager, hvor lenge en pakke varer og hva du må betale for hele sekker eller kartonger.",
+      },
+      pl: {
+        name: "Kalkulator kosztów karmy dla psa i kota",
+        description:
+          "Porównaj karmy dla psów lub kotów według ceny za 1000 kcal. Oblicz koszt dzienny i koszt na 30 dni. Sprawdź, na ile wystarczy opakowanie i ile zapłacisz za całe worki lub kartony.",
+      },
+      pt: {
+        name: "Calculadora de gastos com ração para cães e gatos",
+        description:
+          "Compare alimentos para cães ou gatos pelo custo por 1.000 kcal. Estime o gasto diário e em 30 dias, quanto dura cada embalagem e quanto você vai pagar por sacos ou caixas inteiras.",
+      },
+      ru: {
+        name: "Калькулятор расходов на корм для собак и кошек",
+        description:
+          "Сравните корма для собак или кошек по цене за 1 000 ккал. Рассчитайте расходы на день и на 30 дней. Узнайте, на сколько хватит упаковки и сколько придётся заплатить за целые мешки или коробки.",
+      },
+      sv: {
+        name: "Beräkna foderkostnaden för hund och katt",
+        description:
+          "Jämför hundfoder eller kattfoder efter pris per 1 000 kcal. Beräkna kostnaden per dag och för 30 dagar, hur länge en förpackning räcker och vad du betalar för hela säckar eller kartonger.",
+      },
+      th: {
+        name: "เครื่องคำนวณค่าอาหารสุนัขและแมว",
+        description:
+          "เปรียบเทียบราคาอาหารสุนัขหรือแมวต่อ 1,000 kcal ประเมินค่าอาหารต่อวันและต่อ 30 วัน ดูว่าแต่ละแพ็กกินได้กี่วันและต้องจ่ายเท่าไรเมื่อซื้อเป็นถุงหรือเป็นลัง",
+      },
+      tr: {
+        name: "Kedi ve köpek maması maliyeti hesaplama",
+        description:
+          "Kedi veya köpek mamalarını 1.000 kcal başına maliyete göre karşılaştırın. Günlük ve 30 günlük gideri, bir paketin kaç gün yeteceğini ve tam paketler için ödeyeceğiniz tutarı hesaplayın.",
+      },
+      vi: {
+        name: "Máy tính chi phí thức ăn cho chó mèo",
+        description:
+          "So sánh giá thức ăn cho chó hoặc mèo trên mỗi 1.000 kcal. Ước tính chi phí mỗi ngày và trong 30 ngày, số ngày dùng hết một gói và tổng tiền mua nguyên bao hoặc nguyên thùng.",
+      },
+      "zh-CN": {
+        name: "猫粮狗粮费用计算器",
+        description:
+          "按每 1,000 千卡的费用比较猫粮或狗粮，估算每天和 30 天的伙食费、每包能吃几天，以及整袋或整箱购买的实际花费。",
+      },
+      "zh-TW": {
+        name: "犬貓飼料費用計算機",
+        description:
+          "比較狗飼料或貓飼料每 1,000 大卡的費用，估算每天和 30 天的伙食費、每包能吃幾天，以及整包或整箱購買的實付金額。",
+      },
+    },
+  },
+  {
     slug: "pet-food-dry-matter-calculator",
     category: "science",
     icon: "paw-print",

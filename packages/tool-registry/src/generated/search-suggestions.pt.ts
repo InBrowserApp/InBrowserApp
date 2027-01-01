@@ -5713,6 +5713,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "permutation-combination-calculator",
   },
   {
+    category: "finance",
+    name: "Calculadora de gastos com ração para cães e gatos",
+    slug: "pet-food-cost-calculator",
+  },
+  {
     category: "science",
     name: "Calculadora de matéria seca da ração",
     slug: "pet-food-dry-matter-calculator",

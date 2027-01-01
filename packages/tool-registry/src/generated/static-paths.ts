@@ -105066,6 +105066,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "pet-food-cost-calculator",
+    language: "ar",
+  },
+  {
+    slug: "pet-food-cost-calculator",
+    language: "de",
+  },
+  {
+    slug: "pet-food-cost-calculator",
+    language: "en",
+  },
+  {
+    slug: "pet-food-cost-calculator",
+    language: "es",
+  },
+  {
+    slug: "pet-food-cost-calculator",
+    language: "fr",
+  },
+  {
+    slug: "pet-food-cost-calculator",
+    language: "he",
+  },
+  {
+    slug: "pet-food-cost-calculator",
+    language: "hi",
+  },
+  {
+    slug: "pet-food-cost-calculator",
+    language: "id",
+  },
+  {
+    slug: "pet-food-cost-calculator",
+    language: "it",
+  },
+  {
+    slug: "pet-food-cost-calculator",
+    language: "ja",
+  },
+  {
+    slug: "pet-food-cost-calculator",
+    language: "ko",
+  },
+  {
+    slug: "pet-food-cost-calculator",
+    language: "ms",
+  },
+  {
+    slug: "pet-food-cost-calculator",
+    language: "nl",
+  },
+  {
+    slug: "pet-food-cost-calculator",
+    language: "no",
+  },
+  {
+    slug: "pet-food-cost-calculator",
+    language: "pl",
+  },
+  {
+    slug: "pet-food-cost-calculator",
+    language: "pt",
+  },
+  {
+    slug: "pet-food-cost-calculator",
+    language: "ru",
+  },
+  {
+    slug: "pet-food-cost-calculator",
+    language: "sv",
+  },
+  {
+    slug: "pet-food-cost-calculator",
+    language: "th",
+  },
+  {
+    slug: "pet-food-cost-calculator",
+    language: "tr",
+  },
+  {
+    slug: "pet-food-cost-calculator",
+    language: "vi",
+  },
+  {
+    slug: "pet-food-cost-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "pet-food-cost-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "pet-food-dry-matter-calculator",
     language: "ar",
   },

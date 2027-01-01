@@ -5713,6 +5713,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "permutation-combination-calculator",
   },
   {
+    category: "finance",
+    name: "حاسبة تكلفة طعام القطط والكلاب",
+    slug: "pet-food-cost-calculator",
+  },
+  {
     category: "science",
     name: "حاسبة المادة الجافة في طعام القطط والكلاب",
     slug: "pet-food-dry-matter-calculator",

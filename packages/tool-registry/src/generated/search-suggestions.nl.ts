@@ -5713,6 +5713,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "permutation-combination-calculator",
   },
   {
+    category: "finance",
+    name: "Voerkosten voor hond of kat berekenen",
+    slug: "pet-food-cost-calculator",
+  },
+  {
     category: "science",
     name: "Droge stof in honden- en kattenvoer berekenen",
     slug: "pet-food-dry-matter-calculator",

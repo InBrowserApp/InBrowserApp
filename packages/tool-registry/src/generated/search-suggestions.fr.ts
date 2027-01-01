@@ -5713,6 +5713,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "permutation-combination-calculator",
   },
   {
+    category: "finance",
+    name: "Calcul du budget alimentaire pour chien ou chat",
+    slug: "pet-food-cost-calculator",
+  },
+  {
     category: "science",
     name: "Calculateur de matière sèche des aliments pour animaux",
     slug: "pet-food-dry-matter-calculator",

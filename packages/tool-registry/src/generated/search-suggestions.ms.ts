@@ -5713,6 +5713,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "permutation-combination-calculator",
   },
   {
+    category: "finance",
+    name: "Kalkulator Kos Makanan Kucing dan Anjing",
+    slug: "pet-food-cost-calculator",
+  },
+  {
     category: "science",
     name: "Kalkulator Bahan Kering Makanan Kucing dan Anjing",
     slug: "pet-food-dry-matter-calculator",

@@ -5713,6 +5713,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "permutation-combination-calculator",
   },
   {
+    category: "finance",
+    name: "Pet Food Cost Calculator",
+    slug: "pet-food-cost-calculator",
+  },
+  {
     category: "science",
     name: "Pet Food Dry Matter Calculator",
     slug: "pet-food-dry-matter-calculator",

@@ -5713,6 +5713,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "permutation-combination-calculator",
   },
   {
+    category: "finance",
+    name: "कुत्ते और बिल्ली के खाने का खर्च कैलकुलेटर",
+    slug: "pet-food-cost-calculator",
+  },
+  {
     category: "science",
     name: "पालतू पशु आहार का ड्राई मैटर कैलकुलेटर",
     slug: "pet-food-dry-matter-calculator",

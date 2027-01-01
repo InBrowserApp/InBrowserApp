@@ -5713,6 +5713,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "permutation-combination-calculator",
   },
   {
+    category: "finance",
+    name: "Beräkna foderkostnaden för hund och katt",
+    slug: "pet-food-cost-calculator",
+  },
+  {
     category: "science",
     name: "Beräkna torrsubstans i hund- och kattmat",
     slug: "pet-food-dry-matter-calculator",
