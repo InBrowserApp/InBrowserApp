@@ -71,6 +71,9 @@ test("moves a payment, copies results and hides stale totals on invalid input", 
   const edit = (el: HTMLElement, value: string) =>
     fireEvent.change(el, { target: { value } })
   const status = () => screen.getByRole("status").textContent
+  edit(screen.getByLabelText(m.opening), "1,000")
+  expect(status()).toContain("1,000.00")
+  edit(screen.getByLabelText(m.opening), "")
   click(m.example)
 
   expect(status()).toContain("11.59")
@@ -96,6 +99,7 @@ test("moves a payment, copies results and hides stale totals on invalid input", 
   edit(screen.getByLabelText(m.apr), "18")
   edit(screen.getByRole("combobox"), "360")
   click(m.addPurchase)
+  expect(screen.getByText(m.amountError)).toBeTruthy()
   await waitFor(() =>
     expect(document.activeElement).toBe(screen.getByLabelText(m.amount))
   )
@@ -109,4 +113,22 @@ test("moves a payment, copies results and hides stale totals on invalid input", 
   expect(status()).toContain("-10.00")
   click(m.remove + " " + m.payment + " 1")
   expect(status()).toContain("10.00")
+})
+test("isolates date ranges and credits in right-to-left clipboard text", async () => {
+  const writeText = vi.fn().mockResolvedValue(undefined)
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  render(<Client lang="he" messages={m} />)
+  fireEvent.click(screen.getByText(m.example))
+  fireEvent.change(screen.getAllByLabelText(m.amount)[0]!, {
+    target: { value: "1200" },
+  })
+  fireEvent.click(screen.getByText(m.copy))
+  await waitFor(() =>
+    expect(writeText).toHaveBeenCalledWith(
+      expect.stringContaining("\u20662026-04-01 – 2026-04-30\u2069")
+    )
+  )
+  expect(writeText.mock.calls[0]![0].replaceAll("\u200e", "")).toContain(
+    "\u20662026-04-11 | 10 | -200.00\u2069"
+  )
 })

@@ -25,16 +25,24 @@ export default function Report({
     [m.closing, money(result.closing)],
     [m.days, number(result.days)],
   ]
+  const headers = [m.from, m.days, m.balance]
+  const rows = result?.rows.map(
+    (r) => [r.from, number(r.days), money(r.balance)] as const
+  )
+  const isolate = (value: string) =>
+    lang === "ar" || lang === "he" ? "\u2066" + value + "\u2069" : value
   const copy =
-    result &&
     summary &&
+    rows &&
     [
-      cycle.start + " – " + cycle.end,
-      ...summary.map((row) => row.join(" · ")),
-      [m.from, m.days, m.balance].join(" | "),
-      ...result.rows.map((r) =>
-        [r.from, number(r.days), money(r.balance)].join(" | ")
-      ),
+      isolate(cycle.start + " – " + cycle.end),
+      ...[
+        [m.apr, cycle.apr.trim()],
+        [m.basis, number(cycle.basis)],
+        ...summary,
+      ].map(([label, value]) => label + " · " + isolate(value!)),
+      headers.join(" | "),
+      ...rows.map((row) => isolate(row.join(" | "))),
     ].join("\n")
   return (
     <>
@@ -58,7 +66,7 @@ export default function Report({
                       : "text-3xl font-semibold tabular-nums"
                   }
                 >
-                  <bdi>{value}</bdi>
+                  <bdi dir="ltr">{value}</bdi>
                 </dd>
               </div>
             ))}
@@ -72,14 +80,14 @@ export default function Report({
           </>
         )}
       </div>
-      {result && (
+      {rows && (
         <table className="w-full table-fixed text-end text-sm tabular-nums">
           <caption className="pb-2 text-start font-medium">
             {m.breakdown}
           </caption>
           <thead>
             <tr>
-              {[m.from, m.days, m.balance].map((v, i) => (
+              {headers.map((v, i) => (
                 <th
                   scope="col"
                   key={v}
@@ -93,14 +101,14 @@ export default function Report({
             </tr>
           </thead>
           <tbody>
-            {result.rows.map((r) => (
-              <tr key={r.from} className="border-t">
+            {rows.map(([from, days, balance]) => (
+              <tr key={from} className="border-t">
                 <td className="py-2 text-start">
-                  <bdi dir="ltr">{r.from}</bdi>
+                  <bdi dir="ltr">{from}</bdi>
                 </td>
-                <td>{number(r.days)}</td>
+                <td>{days}</td>
                 <td>
-                  <bdi>{money(r.balance)}</bdi>
+                  <bdi dir="ltr">{balance}</bdi>
                 </td>
               </tr>
             ))}

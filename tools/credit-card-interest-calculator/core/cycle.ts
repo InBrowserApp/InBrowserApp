@@ -22,7 +22,7 @@ function scaled(raw: string, lang: string, precision: number) {
   const parsed = parseDecimalText(
     raw.replace(/[０-９．，]/g, (c) => c.normalize("NFKC")),
     lang,
-    { allowGrouping: false }
+    { allowGrouping: precision === 2 }
   )
   if (parsed.kind !== "valid") return null
   const [whole, fraction = ""] = parsed.value.split(".")
@@ -46,31 +46,32 @@ export function calculate(c: Cycle, lang: string) {
     start && end && start <= end ? calendarDayDifference(start, end) + 1 : 0
   const opening = scaled(c.opening, lang, 2)
   const rate = scaled(c.apr, lang, 4)
+  const changes = new Map([[c.start, 0n]])
   const errors = {
     range: !days || days > 62,
     opening: opening === null && !!c.opening.trim(),
     apr: rate === null || rate > 1000000n,
-    entries: c.entries.map((e) => ({
-      date: !parseISODateInput(e.date) || e.date < c.start || e.date > c.end,
-      amount: scaled(e.amount, lang, 2),
-    })),
+    entries: c.entries.map(({ kind, date, amount: raw }) => {
+      const amount = scaled(raw, lang, 2)
+      if (amount)
+        changes.set(
+          date,
+          (changes.get(date) ?? 0n) + (kind === "payment" ? -amount : amount)
+        )
+      return {
+        date: !parseISODateInput(date) || date < c.start || date > c.end,
+        amount: !amount,
+      }
+    }),
   }
   if (
     errors.range ||
     opening === null ||
     rate === null ||
     errors.apr ||
-    errors.entries.some((e) => e.date || !e.amount)
+    errors.entries.some((e) => e.date || e.amount)
   )
     return { errors }
-  const changes = new Map([[c.start, 0n]])
-  c.entries.forEach(({ date, kind }, i) => {
-    const amount = errors.entries[i]!.amount!
-    changes.set(
-      date,
-      (changes.get(date) ?? 0n) + (kind === "payment" ? -amount : amount)
-    )
-  })
   const dates = [...changes.keys()].sort()
   let balance = opening
   let total = 0n

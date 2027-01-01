@@ -62,7 +62,13 @@ export default function CreditCardInterestCalculator({
     setDefaults(current)
   }, [])
   const { errors, result } = calculate(cycle, lang)
-  const clear = cycle !== defaults
+  const clear =
+    cycle.entries.length > 0 ||
+    cycle.opening !== "" ||
+    cycle.apr !== defaults.apr ||
+    cycle.basis !== defaults.basis ||
+    cycle.start !== defaults.start ||
+    cycle.end !== defaults.end
   function patch(update: Partial<Cycle>) {
     setCycle({ ...cycle, ...update })
   }
@@ -191,7 +197,7 @@ export default function CreditCardInterestCalculator({
         {cycle.entries.map((entry, i) => {
           const name = m[entry.kind] + " " + number(i + 1)
           const invalidDate = !range && errors.entries[i]!.date
-          const invalidAmount = !errors.entries[i]!.amount
+          const invalidAmount = errors.entries[i]!.amount
           return (
             <fieldset key={i} className="min-w-0">
               <legend className="sr-only">{name}</legend>
@@ -234,9 +240,7 @@ export default function CreditCardInterestCalculator({
                   m.amount,
                   entry.amount,
                   (v) => edit(i, { amount: v }),
-                  invalidAmount && entry.amount.trim()
-                    ? m.amountError
-                    : undefined
+                  invalidAmount ? m.amountError : undefined
                 )}
               </div>
             </fieldset>
