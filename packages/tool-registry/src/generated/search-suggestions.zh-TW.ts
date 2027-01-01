@@ -1094,6 +1094,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "汽車租賃期滿買回試算",
+    slug: "car-lease-buyout-calculator",
+  },
+  {
+    category: "finance",
     name: "汽車租賃月付金計算機",
     slug: "car-lease-calculator",
   },

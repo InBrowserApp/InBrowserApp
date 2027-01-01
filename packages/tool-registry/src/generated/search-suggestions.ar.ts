@@ -1094,6 +1094,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "حاسبة شراء السيارة عند انتهاء عقد التأجير",
+    slug: "car-lease-buyout-calculator",
+  },
+  {
+    category: "finance",
     name: "حاسبة تأجير السيارات التمويلي",
     slug: "car-lease-calculator",
   },

@@ -1094,6 +1094,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calculadora de compra do carro no fim do leasing",
+    slug: "car-lease-buyout-calculator",
+  },
+  {
+    category: "finance",
     name: "Calculadora de leasing de carro",
     slug: "car-lease-calculator",
   },

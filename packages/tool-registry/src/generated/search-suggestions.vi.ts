@@ -1094,6 +1094,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Công cụ so sánh mua lại hay trả ô tô khi hết hạn thuê",
+    slug: "car-lease-buyout-calculator",
+  },
+  {
+    category: "finance",
     name: "Công cụ tính tiền thuê ô tô hằng tháng",
     slug: "car-lease-calculator",
   },

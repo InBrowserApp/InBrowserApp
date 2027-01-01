@@ -1094,6 +1094,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "汽车租赁到期买断计算器",
+    slug: "car-lease-buyout-calculator",
+  },
+  {
+    category: "finance",
     name: "汽车租赁月供计算器",
     slug: "car-lease-calculator",
   },

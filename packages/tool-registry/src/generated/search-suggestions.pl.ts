@@ -1094,6 +1094,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator wykupu auta z leasingu – wykup czy zwrot?",
+    slug: "car-lease-buyout-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator leasingu samochodu",
     slug: "car-lease-calculator",
   },

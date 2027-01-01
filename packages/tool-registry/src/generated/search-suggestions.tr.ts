@@ -1094,6 +1094,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kiralama Sonunda Araç Satın Alma Hesaplayıcı",
+    slug: "car-lease-buyout-calculator",
+  },
+  {
+    category: "finance",
     name: "Araç Leasing Hesaplayıcı",
     slug: "car-lease-calculator",
   },

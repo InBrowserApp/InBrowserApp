@@ -1094,6 +1094,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Simulateur de rachat de voiture en fin de LOA",
+    slug: "car-lease-buyout-calculator",
+  },
+  {
+    category: "finance",
     name: "Calculateur de leasing automobile",
     slug: "car-lease-calculator",
   },

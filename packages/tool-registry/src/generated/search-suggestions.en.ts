@@ -1094,6 +1094,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Car Lease Buyout Calculator",
+    slug: "car-lease-buyout-calculator",
+  },
+  {
+    category: "finance",
     name: "Car Lease Calculator",
     slug: "car-lease-calculator",
   },

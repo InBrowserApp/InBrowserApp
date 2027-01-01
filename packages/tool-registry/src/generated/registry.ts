@@ -29587,6 +29587,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "car-lease-buyout-calculator",
+    category: "finance",
+    icon: "car",
+    tags: [
+      "car lease buyout calculator",
+      "lease end",
+      "buy or return leased car",
+      "residual value",
+      "lease equity",
+      "disposition fee",
+      "excess mileage",
+      "wear and tear",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة شراء السيارة عند انتهاء عقد التأجير",
+        description:
+          "قارن بين شراء السيارة وإعادتها عند انتهاء عقد التأجير. أضف الضرائب والرسوم وتكاليف تجاوز المسافة والتلف الزائد لمعرفة قيمة السيارة التي يتساوى عندها الخياران.",
+      },
+      de: {
+        name: "Leasingauto kaufen oder zurückgeben? Rechner zum Leasingende",
+        description:
+          "Vergleiche Kauf und Rückgabe am Leasingende. Berechne mit Steuern, Gebühren, Mehrkilometern und Verschleiß, ab welchem Fahrzeugwert sich der Kauf lohnt.",
+      },
+      en: {
+        name: "Car Lease Buyout Calculator",
+        description:
+          "Compare buying your car at lease end with returning it. Include taxes, fees, excess mileage and wear to find the vehicle value at which both options break even.",
+      },
+      es: {
+        name: "Calculadora de compra al final del leasing",
+        description:
+          "Compara comprar el coche al final del leasing con devolverlo. Incluye impuestos, gastos y cargos por exceso de kilometraje y desgaste para hallar el valor de equilibrio.",
+      },
+      fr: {
+        name: "Simulateur de rachat de voiture en fin de LOA",
+        description:
+          "Comparez le rachat et la restitution en fin de LOA. Intégrez les taxes, les frais, le kilométrage excédentaire et l’usure pour trouver la valeur d’équilibre du véhicule.",
+      },
+      he: {
+        name: "מחשבון רכישת רכב בסוף הליסינג",
+        description:
+          "השוו בין רכישת הרכב להחזרתו בסוף תקופת הליסינג. כללו מסים, עמלות, חריגה ממכסת הקילומטרים ובלאי חריג כדי למצוא את שווי הרכב שבו שתי האפשרויות משתוות.",
+      },
+      hi: {
+        name: "लीज़ के अंत में कार खरीदने की लागत का कैलकुलेटर",
+        description:
+          "लीज़ खत्म होने पर कार खरीदने और लौटाने की तुलना करें। टैक्स, फ़ीस, तय सीमा से ज़्यादा दूरी और असामान्य घिसावट के शुल्क जोड़कर जानें कि कार की किस कीमत पर दोनों विकल्प बराबर हैं।",
+      },
+      id: {
+        name: "Kalkulator Beli Mobil di Akhir Masa Sewa",
+        description:
+          "Bandingkan membeli dan mengembalikan mobil saat masa sewa berakhir. Hitung pajak, biaya, kelebihan jarak tempuh, dan keausan berlebih untuk mencari nilai mobil pada titik impas.",
+      },
+      it: {
+        name: "Calcolatore del riscatto auto a fine leasing",
+        description:
+          "Confronta riscatto e restituzione a fine leasing. Includi imposte, spese, chilometri in eccesso e usura per trovare il valore dell’auto che rende le due opzioni equivalenti.",
+      },
+      ja: {
+        name: "カーリース満了時の買い取り・返却比較シミュレーター",
+        description:
+          "リース満了時に車を買い取るか返却するかを比較。税金や手数料、走行距離の超過料金、傷や摩耗の精算費用を含め、どちらを選んでも損得が同じになる車両価格を計算します。",
+      },
+      ko: {
+        name: "자동차 리스 만기 인수·반납 계산기",
+        description:
+          "리스 만기에 자동차를 인수할 때와 반납할 때의 비용을 비교하세요. 세금과 수수료, 주행거리 초과 요금과 과도한 마모 비용을 반영해 두 선택의 손익이 같아지는 차량 시세를 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Pembelian Kereta pada Akhir Pajakan",
+        description:
+          "Bandingkan kos membeli dan memulangkan kereta apabila pajakan tamat. Ambil kira cukai, fi, caj lebihan jarak dan kehausan berlebihan untuk mencari nilai kereta pada titik pulang modal.",
+      },
+      nl: {
+        name: "Leaseauto overnemen of inleveren? Bereken het verschil",
+        description:
+          "Vergelijk overnemen en inleveren aan het einde van je leasecontract. Bereken met belasting, kosten, meerkilometers en slijtage bij welke autowaarde je quitte speelt.",
+      },
+      no: {
+        name: "Kjøpe ut eller levere tilbake leasingbilen? Beregn forskjellen",
+        description:
+          "Sammenlign utkjøp og tilbakelevering ved leasingslutt. Ta med avgifter, gebyrer, overkjørte kilometer og slitasje for å se når det lønner seg å kjøpe bilen.",
+      },
+      pl: {
+        name: "Kalkulator wykupu auta z leasingu – wykup czy zwrot?",
+        description:
+          "Porównaj wykup i zwrot auta po zakończeniu leasingu. Uwzględnij podatek, opłaty, nadprzebieg i zużycie, aby sprawdzić, od jakiej wartości auta opłaca się wykup.",
+      },
+      pt: {
+        name: "Calculadora de compra do carro no fim do leasing",
+        description:
+          "Compare comprar ou devolver o carro no fim do leasing. Inclua impostos, taxas, quilometragem excedente e desgaste para achar o valor do carro em que as duas opções se equivalem.",
+      },
+      ru: {
+        name: "Калькулятор выкупа автомобиля из лизинга",
+        description:
+          "Сравните выкуп и возврат автомобиля в конце срока лизинга. Узнайте, при какой стоимости машины выгоден выкуп с учётом налога, сборов, перепробега и износа.",
+      },
+      sv: {
+        name: "Köpa loss eller lämna tillbaka leasingbilen? Räkna på skillnaden",
+        description:
+          "Jämför köp och återlämning när leasingavtalet löper ut. Räkna med skatt, avgifter, övermil och slitage för att se vid vilket bilvärde det lönar sig att köpa loss bilen.",
+      },
+      th: {
+        name: "คำนวณซื้อรถต่อหรือคืนรถเมื่อหมดสัญญาเช่า",
+        description:
+          "เปรียบเทียบว่าซื้อรถต่อหรือคืนรถเมื่อครบสัญญาเช่าแบบไหนคุ้มกว่า รวมภาษี ค่าธรรมเนียม ค่าระยะทางส่วนเกิน และค่าสึกหรอเกินปกติ เพื่อหาราคารถที่ทำให้ทั้งสองทางเลือกคุ้มค่าเท่ากัน",
+      },
+      tr: {
+        name: "Kiralama Sonunda Araç Satın Alma Hesaplayıcı",
+        description:
+          "Kiralama sonunda aracı satın almakla iade etmeyi karşılaştırın. Vergi, masraf, kilometre aşımı ve yıpranma ücretleriyle iki seçeneğin eşitlendiği araç değerini bulun.",
+      },
+      vi: {
+        name: "Công cụ so sánh mua lại hay trả ô tô khi hết hạn thuê",
+        description:
+          "So sánh mua lại và trả ô tô khi hết hạn thuê. Tính cả thuế, phí, tiền vượt số km và phí hao mòn quá mức để tìm giá trị xe tại điểm hòa vốn.",
+      },
+      "zh-CN": {
+        name: "汽车租赁到期买断计算器",
+        description:
+          "租期结束时，买断还是还车更划算？计入购车税费、还车费、超里程费和过度磨损费，算出两种方案成本相当时的车辆市值。",
+      },
+      "zh-TW": {
+        name: "汽車租賃期滿買回試算",
+        description:
+          "租約到期，買回還是還車划算？計入購車稅費、還車費、超里程費及超額磨損費，試算兩種方案損益兩平時的車輛市值。",
+      },
+    },
+    relatedTools: [
+      "car-lease-calculator",
+      "auto-loan-calculator",
+      "car-ownership-cost-calculator",
+    ],
+  },
+  {
     slug: "car-lease-calculator",
     category: "finance",
     icon: "car",
@@ -263193,6 +263330,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "fuel-economy-calculator",
       "fuel-cost-calculator",
       "ev-vs-gas-cost-calculator",
+    ],
+  },
+  "car-lease-buyout-calculator": {
+    slug: "car-lease-buyout-calculator",
+    category: "finance",
+    icon: "car",
+    tags: [
+      "car lease buyout calculator",
+      "lease end",
+      "buy or return leased car",
+      "residual value",
+      "lease equity",
+      "disposition fee",
+      "excess mileage",
+      "wear and tear",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة شراء السيارة عند انتهاء عقد التأجير",
+        description:
+          "قارن بين شراء السيارة وإعادتها عند انتهاء عقد التأجير. أضف الضرائب والرسوم وتكاليف تجاوز المسافة والتلف الزائد لمعرفة قيمة السيارة التي يتساوى عندها الخياران.",
+      },
+      de: {
+        name: "Leasingauto kaufen oder zurückgeben? Rechner zum Leasingende",
+        description:
+          "Vergleiche Kauf und Rückgabe am Leasingende. Berechne mit Steuern, Gebühren, Mehrkilometern und Verschleiß, ab welchem Fahrzeugwert sich der Kauf lohnt.",
+      },
+      en: {
+        name: "Car Lease Buyout Calculator",
+        description:
+          "Compare buying your car at lease end with returning it. Include taxes, fees, excess mileage and wear to find the vehicle value at which both options break even.",
+      },
+      es: {
+        name: "Calculadora de compra al final del leasing",
+        description:
+          "Compara comprar el coche al final del leasing con devolverlo. Incluye impuestos, gastos y cargos por exceso de kilometraje y desgaste para hallar el valor de equilibrio.",
+      },
+      fr: {
+        name: "Simulateur de rachat de voiture en fin de LOA",
+        description:
+          "Comparez le rachat et la restitution en fin de LOA. Intégrez les taxes, les frais, le kilométrage excédentaire et l’usure pour trouver la valeur d’équilibre du véhicule.",
+      },
+      he: {
+        name: "מחשבון רכישת רכב בסוף הליסינג",
+        description:
+          "השוו בין רכישת הרכב להחזרתו בסוף תקופת הליסינג. כללו מסים, עמלות, חריגה ממכסת הקילומטרים ובלאי חריג כדי למצוא את שווי הרכב שבו שתי האפשרויות משתוות.",
+      },
+      hi: {
+        name: "लीज़ के अंत में कार खरीदने की लागत का कैलकुलेटर",
+        description:
+          "लीज़ खत्म होने पर कार खरीदने और लौटाने की तुलना करें। टैक्स, फ़ीस, तय सीमा से ज़्यादा दूरी और असामान्य घिसावट के शुल्क जोड़कर जानें कि कार की किस कीमत पर दोनों विकल्प बराबर हैं।",
+      },
+      id: {
+        name: "Kalkulator Beli Mobil di Akhir Masa Sewa",
+        description:
+          "Bandingkan membeli dan mengembalikan mobil saat masa sewa berakhir. Hitung pajak, biaya, kelebihan jarak tempuh, dan keausan berlebih untuk mencari nilai mobil pada titik impas.",
+      },
+      it: {
+        name: "Calcolatore del riscatto auto a fine leasing",
+        description:
+          "Confronta riscatto e restituzione a fine leasing. Includi imposte, spese, chilometri in eccesso e usura per trovare il valore dell’auto che rende le due opzioni equivalenti.",
+      },
+      ja: {
+        name: "カーリース満了時の買い取り・返却比較シミュレーター",
+        description:
+          "リース満了時に車を買い取るか返却するかを比較。税金や手数料、走行距離の超過料金、傷や摩耗の精算費用を含め、どちらを選んでも損得が同じになる車両価格を計算します。",
+      },
+      ko: {
+        name: "자동차 리스 만기 인수·반납 계산기",
+        description:
+          "리스 만기에 자동차를 인수할 때와 반납할 때의 비용을 비교하세요. 세금과 수수료, 주행거리 초과 요금과 과도한 마모 비용을 반영해 두 선택의 손익이 같아지는 차량 시세를 계산합니다.",
+      },
+      ms: {
+        name: "Kalkulator Pembelian Kereta pada Akhir Pajakan",
+        description:
+          "Bandingkan kos membeli dan memulangkan kereta apabila pajakan tamat. Ambil kira cukai, fi, caj lebihan jarak dan kehausan berlebihan untuk mencari nilai kereta pada titik pulang modal.",
+      },
+      nl: {
+        name: "Leaseauto overnemen of inleveren? Bereken het verschil",
+        description:
+          "Vergelijk overnemen en inleveren aan het einde van je leasecontract. Bereken met belasting, kosten, meerkilometers en slijtage bij welke autowaarde je quitte speelt.",
+      },
+      no: {
+        name: "Kjøpe ut eller levere tilbake leasingbilen? Beregn forskjellen",
+        description:
+          "Sammenlign utkjøp og tilbakelevering ved leasingslutt. Ta med avgifter, gebyrer, overkjørte kilometer og slitasje for å se når det lønner seg å kjøpe bilen.",
+      },
+      pl: {
+        name: "Kalkulator wykupu auta z leasingu – wykup czy zwrot?",
+        description:
+          "Porównaj wykup i zwrot auta po zakończeniu leasingu. Uwzględnij podatek, opłaty, nadprzebieg i zużycie, aby sprawdzić, od jakiej wartości auta opłaca się wykup.",
+      },
+      pt: {
+        name: "Calculadora de compra do carro no fim do leasing",
+        description:
+          "Compare comprar ou devolver o carro no fim do leasing. Inclua impostos, taxas, quilometragem excedente e desgaste para achar o valor do carro em que as duas opções se equivalem.",
+      },
+      ru: {
+        name: "Калькулятор выкупа автомобиля из лизинга",
+        description:
+          "Сравните выкуп и возврат автомобиля в конце срока лизинга. Узнайте, при какой стоимости машины выгоден выкуп с учётом налога, сборов, перепробега и износа.",
+      },
+      sv: {
+        name: "Köpa loss eller lämna tillbaka leasingbilen? Räkna på skillnaden",
+        description:
+          "Jämför köp och återlämning när leasingavtalet löper ut. Räkna med skatt, avgifter, övermil och slitage för att se vid vilket bilvärde det lönar sig att köpa loss bilen.",
+      },
+      th: {
+        name: "คำนวณซื้อรถต่อหรือคืนรถเมื่อหมดสัญญาเช่า",
+        description:
+          "เปรียบเทียบว่าซื้อรถต่อหรือคืนรถเมื่อครบสัญญาเช่าแบบไหนคุ้มกว่า รวมภาษี ค่าธรรมเนียม ค่าระยะทางส่วนเกิน และค่าสึกหรอเกินปกติ เพื่อหาราคารถที่ทำให้ทั้งสองทางเลือกคุ้มค่าเท่ากัน",
+      },
+      tr: {
+        name: "Kiralama Sonunda Araç Satın Alma Hesaplayıcı",
+        description:
+          "Kiralama sonunda aracı satın almakla iade etmeyi karşılaştırın. Vergi, masraf, kilometre aşımı ve yıpranma ücretleriyle iki seçeneğin eşitlendiği araç değerini bulun.",
+      },
+      vi: {
+        name: "Công cụ so sánh mua lại hay trả ô tô khi hết hạn thuê",
+        description:
+          "So sánh mua lại và trả ô tô khi hết hạn thuê. Tính cả thuế, phí, tiền vượt số km và phí hao mòn quá mức để tìm giá trị xe tại điểm hòa vốn.",
+      },
+      "zh-CN": {
+        name: "汽车租赁到期买断计算器",
+        description:
+          "租期结束时，买断还是还车更划算？计入购车税费、还车费、超里程费和过度磨损费，算出两种方案成本相当时的车辆市值。",
+      },
+      "zh-TW": {
+        name: "汽車租賃期滿買回試算",
+        description:
+          "租約到期，買回還是還車划算？計入購車稅費、還車費、超里程費及超額磨損費，試算兩種方案損益兩平時的車輛市值。",
+      },
+    },
+    relatedTools: [
+      "car-lease-calculator",
+      "auto-loan-calculator",
+      "car-ownership-cost-calculator",
     ],
   },
   "car-lease-calculator": {

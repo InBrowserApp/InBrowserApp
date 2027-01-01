@@ -1094,6 +1094,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator Beli Mobil di Akhir Masa Sewa",
+    slug: "car-lease-buyout-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator Leasing Mobil",
     slug: "car-lease-calculator",
   },

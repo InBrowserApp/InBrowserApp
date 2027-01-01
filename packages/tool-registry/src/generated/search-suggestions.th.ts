@@ -1094,6 +1094,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "คำนวณซื้อรถต่อหรือคืนรถเมื่อหมดสัญญาเช่า",
+    slug: "car-lease-buyout-calculator",
+  },
+  {
+    category: "finance",
     name: "เครื่องคำนวณลีสซิ่งรถยนต์",
     slug: "car-lease-calculator",
   },
