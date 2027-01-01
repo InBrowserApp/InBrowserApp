@@ -5698,6 +5698,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "permutation-combination-calculator",
   },
   {
+    category: "science",
+    name: "पालतू पशु आहार का ड्राई मैटर कैलकुलेटर",
+    slug: "pet-food-dry-matter-calculator",
+  },
+  {
     category: "network",
     name: "PGP कुंजी जनरेटर",
     slug: "pgp-key-generator",

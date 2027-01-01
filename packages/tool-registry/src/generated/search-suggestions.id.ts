@@ -5698,6 +5698,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "permutation-combination-calculator",
   },
   {
+    category: "science",
+    name: "Kalkulator Bahan Kering Makanan Kucing dan Anjing",
+    slug: "pet-food-dry-matter-calculator",
+  },
+  {
     category: "network",
     name: "Pembuat Kunci PGP",
     slug: "pgp-key-generator",

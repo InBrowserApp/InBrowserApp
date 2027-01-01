@@ -5698,6 +5698,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "permutation-combination-calculator",
   },
   {
+    category: "science",
+    name: "Kalkulator suchej masy karmy dla psa i kota",
+    slug: "pet-food-dry-matter-calculator",
+  },
+  {
     category: "network",
     name: "Generator kluczy PGP",
     slug: "pgp-key-generator",

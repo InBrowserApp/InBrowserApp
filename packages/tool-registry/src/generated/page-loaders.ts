@@ -1492,6 +1492,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "periodic-table": () => import("@tool/periodic-table/page"),
   "permutation-combination-calculator": () =>
     import("@tool/permutation-combination-calculator/page"),
+  "pet-food-dry-matter-calculator": () =>
+    import("@tool/pet-food-dry-matter-calculator/page"),
   "pgp-key-generator": () => import("@tool/pgp-key-generator/page"),
   "phone-number-extractor": () => import("@tool/phone-number-extractor/page"),
   "phone-number-validator": () => import("@tool/phone-number-validator/page"),

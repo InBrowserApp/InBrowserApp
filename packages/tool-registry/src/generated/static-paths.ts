@@ -104790,6 +104790,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "pet-food-dry-matter-calculator",
+    language: "ar",
+  },
+  {
+    slug: "pet-food-dry-matter-calculator",
+    language: "de",
+  },
+  {
+    slug: "pet-food-dry-matter-calculator",
+    language: "en",
+  },
+  {
+    slug: "pet-food-dry-matter-calculator",
+    language: "es",
+  },
+  {
+    slug: "pet-food-dry-matter-calculator",
+    language: "fr",
+  },
+  {
+    slug: "pet-food-dry-matter-calculator",
+    language: "he",
+  },
+  {
+    slug: "pet-food-dry-matter-calculator",
+    language: "hi",
+  },
+  {
+    slug: "pet-food-dry-matter-calculator",
+    language: "id",
+  },
+  {
+    slug: "pet-food-dry-matter-calculator",
+    language: "it",
+  },
+  {
+    slug: "pet-food-dry-matter-calculator",
+    language: "ja",
+  },
+  {
+    slug: "pet-food-dry-matter-calculator",
+    language: "ko",
+  },
+  {
+    slug: "pet-food-dry-matter-calculator",
+    language: "ms",
+  },
+  {
+    slug: "pet-food-dry-matter-calculator",
+    language: "nl",
+  },
+  {
+    slug: "pet-food-dry-matter-calculator",
+    language: "no",
+  },
+  {
+    slug: "pet-food-dry-matter-calculator",
+    language: "pl",
+  },
+  {
+    slug: "pet-food-dry-matter-calculator",
+    language: "pt",
+  },
+  {
+    slug: "pet-food-dry-matter-calculator",
+    language: "ru",
+  },
+  {
+    slug: "pet-food-dry-matter-calculator",
+    language: "sv",
+  },
+  {
+    slug: "pet-food-dry-matter-calculator",
+    language: "th",
+  },
+  {
+    slug: "pet-food-dry-matter-calculator",
+    language: "tr",
+  },
+  {
+    slug: "pet-food-dry-matter-calculator",
+    language: "vi",
+  },
+  {
+    slug: "pet-food-dry-matter-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "pet-food-dry-matter-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "pgp-key-generator",
     language: "ar",
   },
