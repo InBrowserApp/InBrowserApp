@@ -154441,6 +154441,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "pond-liner-calculator",
+    category: "math",
+    icon: "droplets",
+    tags: [
+      "pond liner calculator",
+      "garden pond",
+      "EPDM liner",
+      "pond liner size",
+      "roll width",
+      "liner overlap",
+      "pond underlay",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مقاس بطانة بركة الحديقة",
+        description:
+          "احسب أبعاد بطانة بركة الحديقة ومساحتها مع احتساب العمق والامتداد خارج الحواف. أدخل عرض اللفة لمعرفة أقصر طول يكفي لقص البطانة قطعة واحدة.",
+      },
+      de: {
+        name: "Teichfolienrechner",
+        description:
+          "Berechne Maße und Fläche der Folie für deinen Gartenteich mit Tiefe und Randzugabe. Prüfe die Rollenbreite und finde die kürzeste Länge für einen Zuschnitt am Stück.",
+      },
+      en: {
+        name: "Pond Liner Calculator",
+        description:
+          "Find the sheet size and area for a garden pond liner. Allow for depth and edge overlap, check a roll width and get the shortest cut for a single piece.",
+      },
+      es: {
+        name: "Calculadora de lona para estanques",
+        description:
+          "Calcula las dimensiones y la superficie de la lona para tu estanque de jardín. Incluye la profundidad y el margen de los bordes y busca el corte más corto posible en una sola pieza según el ancho del rollo.",
+      },
+      fr: {
+        name: "Calculateur de bâche pour bassin de jardin",
+        description:
+          "Calculez les dimensions et la surface de la bâche en tenant compte de la profondeur et du débord. Vérifiez la largeur du rouleau et trouvez la longueur minimale à couper en une seule pièce.",
+      },
+      he: {
+        name: "מחשבון יריעה לבריכת נוי",
+        description:
+          "חשבו את מידות היריעה ואת שטחה לפי עומק הבריכה ותוספת השוליים. הזינו את רוחב הגליל כדי למצוא את אורך החיתוך הקצר ביותר ליריעה אחת.",
+      },
+      hi: {
+        name: "पॉन्ड लाइनर कैलकुलेटर",
+        description:
+          "बगीचे के तालाब की गहराई और किनारों पर अतिरिक्त जगह के हिसाब से लाइनर शीट का माप और क्षेत्रफल निकालें। रोल की चौड़ाई डालकर बिना जोड़ वाली शीट की न्यूनतम कटाई लंबाई जानें।",
+      },
+      id: {
+        name: "Kalkulator Ukuran Pelapis Kolam",
+        description:
+          "Hitung ukuran dan luas lembaran pelapis kolam taman dengan memperhitungkan kedalaman serta lebihan di tiap tepi. Masukkan lebar gulungan untuk mencari potongan terpendek tanpa sambungan.",
+      },
+      it: {
+        name: "Calcolatore del telo per laghetto",
+        description:
+          "Calcola le dimensioni e la superficie del telo per il laghetto da giardino. Considera profondità e margini e trova il taglio più corto in un unico pezzo in base alla larghezza del rotolo.",
+      },
+      ja: {
+        name: "池用防水シートのサイズ計算機",
+        description:
+          "庭池の深さと池の縁に残す余裕を含めて、防水シートの寸法と面積を計算します。ロール幅を入力すると、1枚で敷けるかどうかと最短の切り売り長さがわかります。",
+      },
+      ko: {
+        name: "연못 방수포 크기 계산기",
+        description:
+          "정원 연못의 깊이와 가장자리 여유분을 포함해 방수포 크기와 면적을 계산하세요. 롤 폭을 입력하면 한 장으로 깔 수 있는지와 필요한 최소 재단 길이를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Saiz Pelapik Kolam",
+        description:
+          "Kira saiz dan luas pelapik kolam taman dengan mengambil kira kedalaman serta lebihan di setiap tepi. Semak lebar gulungan untuk mendapatkan potongan terpendek tanpa sambungan.",
+      },
+      nl: {
+        name: "Vijverfolie berekenen",
+        description:
+          "Bereken de afmetingen en het oppervlak van je vijverfolie inclusief diepte en randtoeslag. Controleer de rolbreedte en bepaal de kortste lengte voor folie uit één stuk.",
+      },
+      no: {
+        name: "Beregn damfolie til hagedammen",
+        description:
+          "Beregn mål og areal for damfolie med tillegg for dybde og kanter. Sjekk rullbredden og finn den korteste lengden du kan kjøpe for å få folien i ett stykke.",
+      },
+      pl: {
+        name: "Kalkulator folii do oczka wodnego",
+        description:
+          "Oblicz wymiary i powierzchnię folii do oczka wodnego z uwzględnieniem głębokości i zapasu na brzegach. Sprawdź szerokość rolki i minimalną długość folii w jednym kawałku.",
+      },
+      pt: {
+        name: "Calculadora de lona para lago ornamental",
+        description:
+          "Calcule as dimensões e a área da lona para o lago do jardim. Considere a profundidade e a sobra nas bordas e veja o menor comprimento de corte em peça única para a largura do rolo.",
+      },
+      ru: {
+        name: "Калькулятор плёнки для пруда",
+        description:
+          "Рассчитайте размеры и площадь плёнки для садового пруда с учётом глубины и запаса на берегах. Проверьте ширину рулона и найдите минимальную длину отреза для цельного полотна.",
+      },
+      sv: {
+        name: "Beräkna dammduk till trädgårdsdammen",
+        description:
+          "Beräkna dammdukens mått och yta med hänsyn till djup och överhäng. Kontrollera rullbredden och hitta den kortaste längden för en duk i ett stycke.",
+      },
+      th: {
+        name: "เครื่องคำนวณขนาดผ้าปูบ่อปลา",
+        description:
+          "คำนวณขนาดและพื้นที่ผ้าปูบ่อในสวนโดยรวมความลึกและระยะเผื่อขอบ ระบุหน้ากว้างของม้วนเพื่อตรวจว่าปูได้เต็มบ่อด้วยผืนเดียวหรือไม่และต้องตัดสั้นที่สุดเท่าไร",
+      },
+      tr: {
+        name: "Gölet membranı hesaplama",
+        description:
+          "Bahçe göleti için membran ölçülerini ve alanını hesaplayın. Derinlik ve kenar payını dahil ederek rulo enine göre tek parça için gereken en kısa kesim boyunu bulun.",
+      },
+      vi: {
+        name: "Máy tính kích thước bạt lót hồ cá",
+        description:
+          "Tính kích thước và diện tích bạt lót hồ sân vườn, kể cả độ sâu và phần chừa ở mỗi mép. Nhập khổ cuộn để kiểm tra xem có thể lót bằng một tấm và cần cắt ngắn nhất bao nhiêu.",
+      },
+      "zh-CN": {
+        name: "池塘防渗膜用量计算器",
+        description:
+          "根据池塘深度和池边预留量计算庭院水池防渗膜的尺寸和面积。输入卷材宽度，查看能否整张铺设，以及最短需要裁多长。",
+      },
+      "zh-TW": {
+        name: "池塘防水布尺寸計算機",
+        description:
+          "依池深及池邊預留量，計算庭園水池防水布的尺寸和面積。輸入布卷幅寬，確認能否整片鋪設，並算出最短裁切長度。",
+      },
+    },
+  },
+  {
     slug: "pool-pump-run-time-calculator",
     category: "math",
     icon: "waves-ladder",

@@ -5919,6 +5919,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Beregn damfolie til hagedammen",
+    slug: "pond-liner-calculator",
+  },
+  {
+    category: "math",
     name: "Beregn driftstid for bassengpumpen",
     slug: "pool-pump-run-time-calculator",
   },

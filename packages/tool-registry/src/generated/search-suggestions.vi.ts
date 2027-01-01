@@ -5919,6 +5919,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Máy tính kích thước bạt lót hồ cá",
+    slug: "pond-liner-calculator",
+  },
+  {
+    category: "math",
     name: "Công cụ tính thời gian chạy máy bơm hồ bơi",
     slug: "pool-pump-run-time-calculator",
   },

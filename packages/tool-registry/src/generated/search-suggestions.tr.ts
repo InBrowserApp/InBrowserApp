@@ -5919,6 +5919,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Gölet membranı hesaplama",
+    slug: "pond-liner-calculator",
+  },
+  {
+    category: "math",
     name: "Havuz Pompası Çalışma Süresi Hesaplama",
     slug: "pool-pump-run-time-calculator",
   },

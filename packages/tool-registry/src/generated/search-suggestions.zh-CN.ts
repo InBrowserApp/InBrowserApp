@@ -5919,6 +5919,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "池塘防渗膜用量计算器",
+    slug: "pond-liner-calculator",
+  },
+  {
+    category: "math",
     name: "泳池水泵运行时间计算器",
     slug: "pool-pump-run-time-calculator",
   },

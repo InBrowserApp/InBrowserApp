@@ -5919,6 +5919,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "पॉन्ड लाइनर कैलकुलेटर",
+    slug: "pond-liner-calculator",
+  },
+  {
+    category: "math",
     name: "स्विमिंग पूल पंप रन टाइम कैलकुलेटर",
     slug: "pool-pump-run-time-calculator",
   },

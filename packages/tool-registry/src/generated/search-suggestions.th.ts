@@ -5919,6 +5919,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "เครื่องคำนวณขนาดผ้าปูบ่อปลา",
+    slug: "pond-liner-calculator",
+  },
+  {
+    category: "math",
     name: "เครื่องคำนวณเวลาเปิดปั๊มสระว่ายน้ำ",
     slug: "pool-pump-run-time-calculator",
   },

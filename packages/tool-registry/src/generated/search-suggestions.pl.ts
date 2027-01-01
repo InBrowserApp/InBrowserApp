@@ -5919,6 +5919,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator folii do oczka wodnego",
+    slug: "pond-liner-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator czasu pracy pompy basenowej",
     slug: "pool-pump-run-time-calculator",
   },

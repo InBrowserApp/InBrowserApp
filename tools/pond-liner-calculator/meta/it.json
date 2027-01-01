@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del telo per laghetto",
+  "description": "Calcola le dimensioni e la superficie del telo per il laghetto da giardino. Considera profondità e margini e trova il taglio più corto in un unico pezzo in base alla larghezza del rotolo."
+}

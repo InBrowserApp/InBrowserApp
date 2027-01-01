@@ -5919,6 +5919,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "池用防水シートのサイズ計算機",
+    slug: "pond-liner-calculator",
+  },
+  {
+    category: "math",
     name: "プール循環ポンプの運転時間計算機",
     slug: "pool-pump-run-time-calculator",
   },

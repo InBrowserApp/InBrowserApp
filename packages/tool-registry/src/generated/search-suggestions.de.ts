@@ -5919,6 +5919,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Teichfolienrechner",
+    slug: "pond-liner-calculator",
+  },
+  {
+    category: "math",
     name: "Laufzeit der Poolpumpe berechnen",
     slug: "pool-pump-run-time-calculator",
   },

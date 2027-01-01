@@ -5919,6 +5919,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "מחשבון יריעה לבריכת נוי",
+    slug: "pond-liner-calculator",
+  },
+  {
+    category: "math",
     name: "מחשבון זמן הפעלת משאבת בריכה",
     slug: "pool-pump-run-time-calculator",
   },

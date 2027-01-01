@@ -108838,6 +108838,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "pond-liner-calculator",
+    language: "ar",
+  },
+  {
+    slug: "pond-liner-calculator",
+    language: "de",
+  },
+  {
+    slug: "pond-liner-calculator",
+    language: "en",
+  },
+  {
+    slug: "pond-liner-calculator",
+    language: "es",
+  },
+  {
+    slug: "pond-liner-calculator",
+    language: "fr",
+  },
+  {
+    slug: "pond-liner-calculator",
+    language: "he",
+  },
+  {
+    slug: "pond-liner-calculator",
+    language: "hi",
+  },
+  {
+    slug: "pond-liner-calculator",
+    language: "id",
+  },
+  {
+    slug: "pond-liner-calculator",
+    language: "it",
+  },
+  {
+    slug: "pond-liner-calculator",
+    language: "ja",
+  },
+  {
+    slug: "pond-liner-calculator",
+    language: "ko",
+  },
+  {
+    slug: "pond-liner-calculator",
+    language: "ms",
+  },
+  {
+    slug: "pond-liner-calculator",
+    language: "nl",
+  },
+  {
+    slug: "pond-liner-calculator",
+    language: "no",
+  },
+  {
+    slug: "pond-liner-calculator",
+    language: "pl",
+  },
+  {
+    slug: "pond-liner-calculator",
+    language: "pt",
+  },
+  {
+    slug: "pond-liner-calculator",
+    language: "ru",
+  },
+  {
+    slug: "pond-liner-calculator",
+    language: "sv",
+  },
+  {
+    slug: "pond-liner-calculator",
+    language: "th",
+  },
+  {
+    slug: "pond-liner-calculator",
+    language: "tr",
+  },
+  {
+    slug: "pond-liner-calculator",
+    language: "vi",
+  },
+  {
+    slug: "pond-liner-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "pond-liner-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "pool-pump-run-time-calculator",
     language: "ar",
   },

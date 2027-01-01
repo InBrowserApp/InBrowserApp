@@ -5919,6 +5919,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calculateur de bâche pour bassin de jardin",
+    slug: "pond-liner-calculator",
+  },
+  {
+    category: "math",
     name: "Calculateur de temps de filtration de piscine",
     slug: "pool-pump-run-time-calculator",
   },
