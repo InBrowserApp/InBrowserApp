@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Firefox-Sitzungsdatei wählen",
+  "changeFile": "Datei wechseln",
+  "dropHint": "oder eine Sitzungssicherung hier ablegen",
+  "privacy": "Deine Datei bleibt in diesem Browser. Das Tool öffnet keine Tabs und lädt keine Symbole.",
+  "example": "Beispiel testen",
+  "clear": "Leeren",
+  "download": "HTML herunterladen",
+  "busy": "Tabs werden ausgelesen…",
+  "error": "Wähle eine Firefox-Sitzungssicherung wie recovery.jsonlz4. Eine Lesezeichensicherung eignet sich dafür nicht.",
+  "large": "Versuche es mit einer kleineren Sitzung. Vor und nach dem Entpacken gilt eine Grenze von 32 MiB. Auch sehr komplexe Dateien können das Limit überschreiten.",
+  "empty": "Keine unterstützten offenen Tabs gefunden. Versuche es mit einer Sitzung mit HTTP- oder HTTPS-Seiten.",
+  "total": "Ausgelesene Tabs",
+  "skipped": "Übersprungene Tabs",
+  "preview": "Die Vorschau zeigt die ersten 20 Tabs. Die HTML-Datei enthält alle unterstützten offenen Tabs.",
+  "folder": "Fenster",
+  "title": "Seitentitel"
+}

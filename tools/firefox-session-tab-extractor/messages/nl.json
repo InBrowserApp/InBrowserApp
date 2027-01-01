@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Firefox-sessiebestand kiezen",
+  "changeFile": "Bestand wijzigen",
+  "dropHint": "of sleep hier een reservekopie van een sessie naartoe",
+  "privacy": "Je bestand blijft in deze browser. De tool opent geen tabbladen en laadt geen pictogrammen.",
+  "example": "Voorbeeld proberen",
+  "clear": "Wissen",
+  "download": "Bladwijzers als HTML downloaden",
+  "busy": "Tabbladen worden gelezen…",
+  "error": "Kies een reservekopie van een Firefox-sessie zoals recovery.jsonlz4. Een reservekopie van bladwijzers werkt hier niet.",
+  "large": "Probeer een kleinere sessie. De limiet is 32 MiB, zowel voor als na het uitpakken. Ook zeer complexe bestanden kunnen de limiet overschrijden.",
+  "empty": "Geen ondersteunde open tabbladen gevonden. Probeer een sessie met HTTP- of HTTPS-pagina’s.",
+  "total": "Teruggevonden tabbladen",
+  "skipped": "Overgeslagen tabbladen",
+  "preview": "Je ziet de eerste 20 tabbladen. Het HTML-bestand bevat alle ondersteunde open tabbladen.",
+  "folder": "Venster",
+  "title": "Paginatitel"
+}

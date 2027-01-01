@@ -1,0 +1,4 @@
+{
+  "name": "Trích xuất URL các thẻ từ phiên Firefox",
+  "description": "Lấy lại URL các thẻ đang mở từ bản sao lưu phiên Firefox như recovery.jsonlz4. Xem trước theo từng cửa sổ và tải dấu trang dạng HTML mà không thay thế phiên hiện tại."
+}

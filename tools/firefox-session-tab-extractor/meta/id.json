@@ -1,0 +1,4 @@
+{
+  "name": "Ekstraktor Tab Sesi Firefox",
+  "description": "Ambil URL tab yang terbuka dari cadangan sesi Firefox seperti recovery.jsonlz4. Tinjau halaman per jendela dan unduh markah dalam format HTML tanpa mengganti sesi saat ini."
+}

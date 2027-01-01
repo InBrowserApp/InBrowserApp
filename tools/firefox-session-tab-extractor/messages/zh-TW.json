@@ -1,0 +1,18 @@
+{
+  "chooseFile": "選擇 Firefox 瀏覽狀態檔",
+  "changeFile": "更換檔案",
+  "dropHint": "或將瀏覽狀態備份拖曳到這裡",
+  "privacy": "檔案只在此瀏覽器中處理。工具不會開啟分頁或載入圖示。",
+  "example": "試用範例",
+  "clear": "清除",
+  "download": "下載 HTML 書籤",
+  "busy": "正在讀取分頁…",
+  "error": "請選擇 recovery.jsonlz4 等 Firefox 瀏覽狀態備份。此工具不支援書籤備份。",
+  "large": "請改用較小的檔案。解壓縮前後都不得超過 32 MiB。檔案結構過於複雜也可能超出處理限制。",
+  "empty": "找不到支援的已開啟分頁。請試試含有 HTTP 或 HTTPS 網頁的瀏覽狀態檔。",
+  "total": "已擷取的分頁",
+  "skipped": "已略過的分頁",
+  "preview": "僅預覽前 20 個分頁。HTML 檔包含所有支援的已開啟分頁。",
+  "folder": "視窗",
+  "title": "網頁標題"
+}

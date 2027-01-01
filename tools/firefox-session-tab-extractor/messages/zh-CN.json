@@ -1,0 +1,18 @@
+{
+  "chooseFile": "选择 Firefox 会话文件",
+  "changeFile": "更换文件",
+  "dropHint": "或将会话备份拖到这里",
+  "privacy": "文件只在当前浏览器中处理。工具不会打开标签页或加载图标。",
+  "example": "试用示例",
+  "clear": "清空",
+  "download": "下载 HTML 书签",
+  "busy": "正在读取标签页…",
+  "error": "请选择 recovery.jsonlz4 等 Firefox 会话备份。此处不支持书签备份。",
+  "large": "请换用较小的会话文件。解压前后均不得超过 32 MiB。结构过于复杂的文件也可能超出处理限制。",
+  "empty": "未找到支持的已打开标签页。请试试包含 HTTP 或 HTTPS 网页的会话文件。",
+  "total": "已提取的标签页",
+  "skipped": "已跳过的标签页",
+  "preview": "仅预览前 20 个标签页。HTML 文件包含所有支持的已打开标签页。",
+  "folder": "窗口",
+  "title": "网页标题"
+}

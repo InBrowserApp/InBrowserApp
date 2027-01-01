@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Choose a Firefox session file",
+  "changeFile": "Change file",
+  "dropHint": "or drop a session backup here",
+  "privacy": "Your file stays in this browser. The tool never opens tabs or loads icons.",
+  "example": "Try an example",
+  "clear": "Clear",
+  "download": "Download bookmarks HTML",
+  "busy": "Reading tabs…",
+  "error": "Choose a Firefox session backup such as recovery.jsonlz4. A bookmark backup won’t work here.",
+  "large": "Try a smaller session. The limit is 32 MiB before and after decompression. Very complex files may also exceed the limit.",
+  "empty": "No supported open tabs found. Try a session with HTTP or HTTPS pages.",
+  "total": "Tabs recovered",
+  "skipped": "Tabs skipped",
+  "preview": "Showing the first 20 tabs. The HTML includes all supported open tabs.",
+  "folder": "Window",
+  "title": "Page title"
+}

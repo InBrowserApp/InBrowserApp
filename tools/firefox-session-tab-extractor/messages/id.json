@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Pilih file sesi Firefox",
+  "changeFile": "Ganti file",
+  "dropHint": "atau letakkan cadangan sesi di sini",
+  "privacy": "File tetap di browser ini. Alat ini tidak membuka tab atau memuat ikon.",
+  "example": "Coba contoh",
+  "clear": "Bersihkan",
+  "download": "Unduh markah HTML",
+  "busy": "Membaca tab…",
+  "error": "Pilih cadangan sesi Firefox seperti recovery.jsonlz4. Cadangan markah tidak bisa digunakan di sini.",
+  "large": "Coba sesi yang lebih kecil. Batas ukuran sebelum dan sesudah dekompresi adalah 32 MiB. File yang sangat kompleks juga bisa melampaui batas.",
+  "empty": "Tidak ditemukan tab terbuka yang didukung. Coba sesi berisi halaman HTTP atau HTTPS.",
+  "total": "Tab yang ditemukan",
+  "skipped": "Tab yang dilewati",
+  "preview": "Pratinjau menampilkan 20 tab pertama. HTML mencakup semua tab terbuka yang didukung.",
+  "folder": "Jendela",
+  "title": "Judul halaman"
+}

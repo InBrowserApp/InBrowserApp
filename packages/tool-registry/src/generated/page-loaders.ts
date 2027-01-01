@@ -749,6 +749,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "fire-calculator": () => import("@tool/fire-calculator/page"),
   "firefox-bookmarks-to-html-converter": () =>
     import("@tool/firefox-bookmarks-to-html-converter/page"),
+  "firefox-session-tab-extractor": () =>
+    import("@tool/firefox-session-tab-extractor/page"),
   "firewood-cord-calculator": () =>
     import("@tool/firewood-cord-calculator/page"),
   "fishers-exact-test-calculator": () =>

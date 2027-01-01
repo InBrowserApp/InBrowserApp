@@ -2773,6 +2773,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "firefox-bookmarks-to-html-converter",
   },
   {
+    category: "web",
+    name: "Hent ut faner fra en Firefox-økt",
+    slug: "firefox-session-tab-extractor",
+  },
+  {
     category: "math",
     name: "Beregn vedvolum",
     slug: "firewood-cord-calculator",

@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Pilih fail sesi Firefox",
+  "changeFile": "Tukar fail",
+  "dropHint": "atau lepaskan sandaran sesi di sini",
+  "privacy": "Fail kekal dalam pelayar ini. Alat ini tidak membuka tab atau memuatkan ikon.",
+  "example": "Cuba contoh",
+  "clear": "Kosongkan",
+  "download": "Muat turun penanda halaman HTML",
+  "busy": "Membaca tab…",
+  "error": "Pilih sandaran sesi Firefox seperti recovery.jsonlz4. Sandaran penanda halaman tidak boleh digunakan di sini.",
+  "large": "Cuba sesi yang lebih kecil. Had saiz ialah 32 MiB sebelum dan selepas penyahmampatan. Fail yang sangat rumit juga boleh melebihi had.",
+  "empty": "Tiada tab terbuka yang disokong ditemukan. Cuba sesi dengan halaman HTTP atau HTTPS.",
+  "total": "Tab yang diekstrak",
+  "skipped": "Tab yang dilangkau",
+  "preview": "Pratonton memaparkan 20 tab pertama. HTML merangkumi semua tab terbuka yang disokong.",
+  "folder": "Tetingkap",
+  "title": "Tajuk halaman"
+}

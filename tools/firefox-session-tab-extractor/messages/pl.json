@@ -1,0 +1,18 @@
+{
+  "chooseFile": "Wybierz plik sesji Firefoksa",
+  "changeFile": "Zmień plik",
+  "dropHint": "lub upuść tutaj kopię zapasową sesji",
+  "privacy": "Plik pozostaje w tej przeglądarce. Narzędzie nie otwiera kart ani nie pobiera ikon.",
+  "example": "Wypróbuj przykład",
+  "clear": "Wyczyść",
+  "download": "Pobierz zakładki w HTML",
+  "busy": "Odczytywanie kart…",
+  "error": "Wybierz kopię sesji Firefoksa, np. recovery.jsonlz4. Kopia zapasowa zakładek tutaj nie zadziała.",
+  "large": "Spróbuj użyć mniejszej sesji. Limit wynosi 32 MiB zarówno przed rozpakowaniem, jak i po nim. Mogą go też przekroczyć pliki o bardzo złożonej strukturze.",
+  "empty": "Nie znaleziono obsługiwanych otwartych kart. Wybierz sesję ze stronami HTTP lub HTTPS.",
+  "total": "Odzyskane karty",
+  "skipped": "Pominięte karty",
+  "preview": "Podgląd pokazuje pierwszych 20 kart. Plik HTML zawiera wszystkie obsługiwane otwarte karty.",
+  "folder": "Okno",
+  "title": "Tytuł strony"
+}

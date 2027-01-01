@@ -1,0 +1,4 @@
+{
+  "name": "Extrator de abas de sessões do Firefox",
+  "description": "Recupere as URLs das abas abertas em um backup de sessão do Firefox como recovery.jsonlz4. Confira os links por janela e baixe os favoritos em HTML sem substituir a sessão atual."
+}

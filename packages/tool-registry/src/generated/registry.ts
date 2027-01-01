@@ -74991,6 +74991,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "firefox-session-tab-extractor",
+    category: "web",
+    icon: "layers",
+    tags: [
+      "Firefox session recovery",
+      "extract Firefox tabs",
+      "sessionstore.jsonlz4",
+      "recovery.jsonlz4",
+      "previous.jsonlz4",
+      "baklz4",
+      "Firefox session to bookmarks",
+      "sessionstore backups",
+    ],
+    locales: {
+      ar: {
+        name: "استخراج روابط الألسنة من جلسة Firefox",
+        description:
+          "استخرج روابط الألسنة المفتوحة من نسخة احتياطية لجلسة Firefox مثل recovery.jsonlz4. عاين الصفحات حسب النافذة ونزّل العلامات بصيغة HTML دون استبدال جلستك الحالية.",
+      },
+      de: {
+        name: "Tabs aus einer Firefox-Sitzung auslesen",
+        description:
+          "Lies die URLs offener Tabs aus einer Firefox-Sicherung wie recovery.jsonlz4 aus. Prüfe die Seiten nach Fenster und lade HTML-Lesezeichen herunter, ohne die Sitzung zu ersetzen.",
+      },
+      en: {
+        name: "Firefox Session Tab Extractor",
+        description:
+          "Recover open tab URLs from a Firefox session backup such as recovery.jsonlz4. Preview pages by window and download HTML bookmarks without replacing your session.",
+      },
+      es: {
+        name: "Extractor de pestañas de sesiones de Firefox",
+        description:
+          "Recupera las URL de las pestañas abiertas desde una copia de sesión de Firefox como recovery.jsonlz4. Revísalas por ventana y descarga los marcadores en HTML sin sustituir tu sesión.",
+      },
+      fr: {
+        name: "Extracteur d’onglets de session Firefox",
+        description:
+          "Retrouvez les URL des onglets ouverts dans une sauvegarde de session Firefox comme recovery.jsonlz4. Consultez-les par fenêtre et téléchargez les marque-pages en HTML sans remplacer la session en cours.",
+      },
+      he: {
+        name: "חילוץ קישורי לשוניות מהפעלה של Firefox",
+        description:
+          "חלצו כתובות של לשוניות פתוחות מגיבוי הפעלה של Firefox כמו recovery.jsonlz4. צפו ברשימת הדפים לפי חלון והורידו סימניות בקובץ HTML בלי להחליף את ההפעלה הנוכחית.",
+      },
+      hi: {
+        name: "Firefox सत्र से टैब के लिंक निकालें",
+        description:
+          "recovery.jsonlz4 जैसे Firefox सत्र के बैकअप से खुले टैब के URL निकालें। हर विंडो के पेज देखें और मौजूदा सत्र बदले बिना बुकमार्क HTML में डाउनलोड करें।",
+      },
+      id: {
+        name: "Ekstraktor Tab Sesi Firefox",
+        description:
+          "Ambil URL tab yang terbuka dari cadangan sesi Firefox seperti recovery.jsonlz4. Tinjau halaman per jendela dan unduh markah dalam format HTML tanpa mengganti sesi saat ini.",
+      },
+      it: {
+        name: "Estrattore di schede dalle sessioni Firefox",
+        description:
+          "Recupera gli URL delle schede aperte da un backup di sessione Firefox come recovery.jsonlz4. Controllali per finestra e scarica i segnalibri in HTML senza sostituire la sessione attuale.",
+      },
+      ja: {
+        name: "Firefox セッションのタブ URL 抽出ツール",
+        description:
+          "recovery.jsonlz4 などの Firefox セッションのバックアップから、開いていたタブの URL を抽出。現在のセッションを置き換えずに、ウィンドウごとにページを確認し、ブックマークを HTML でダウンロードできます。",
+      },
+      ko: {
+        name: "Firefox 세션 탭 주소 추출기",
+        description:
+          "recovery.jsonlz4 같은 Firefox 세션 백업에서 열려 있던 탭의 URL을 추출하세요. 현재 세션을 유지하면서 창별로 페이지를 확인하고 북마크를 HTML 파일로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Pengekstrak Tab Sesi Firefox",
+        description:
+          "Ekstrak URL tab terbuka daripada sandaran sesi Firefox seperti recovery.jsonlz4. Semak halaman mengikut tetingkap dan muat turun penanda halaman dalam format HTML tanpa menggantikan sesi semasa.",
+      },
+      nl: {
+        name: "Tabbladen uit een Firefox-sessie halen",
+        description:
+          "Haal URL’s van open tabbladen uit een kopie van een Firefox-sessie zoals recovery.jsonlz4. Bekijk de pagina’s per venster en download HTML-bladwijzers zonder je sessie te vervangen.",
+      },
+      no: {
+        name: "Hent ut faner fra en Firefox-økt",
+        description:
+          "Hent nettadressene til åpne faner fra en sikkerhetskopi av en Firefox-økt, som recovery.jsonlz4. Se sidene per vindu og last ned bokmerker i HTML uten å erstatte økten.",
+      },
+      pl: {
+        name: "Odzyskiwanie adresów kart z sesji Firefoksa",
+        description:
+          "Odzyskaj adresy otwartych kart z kopii sesji Firefoksa, np. recovery.jsonlz4. Przejrzyj strony według okien i pobierz zakładki w HTML bez zastępowania bieżącej sesji.",
+      },
+      pt: {
+        name: "Extrator de abas de sessões do Firefox",
+        description:
+          "Recupere as URLs das abas abertas em um backup de sessão do Firefox como recovery.jsonlz4. Confira os links por janela e baixe os favoritos em HTML sem substituir a sessão atual.",
+      },
+      ru: {
+        name: "Извлечение адресов вкладок из сессии Firefox",
+        description:
+          "Извлеките адреса открытых вкладок из резервной копии сессии Firefox, например recovery.jsonlz4. Просмотрите страницы по окнам и скачайте закладки в HTML без замены текущей сессии.",
+      },
+      sv: {
+        name: "Hämta flikar från en Firefox-session",
+        description:
+          "Ta fram adresser till öppna flikar ur en säkerhetskopia som recovery.jsonlz4. Granska sidor per fönster och ladda ner bokmärken som HTML utan att ersätta din Firefox-session.",
+      },
+      th: {
+        name: "เครื่องมือดึง URL ของแท็บจากเซสชัน Firefox",
+        description:
+          "ดึง URL ของแท็บที่เปิดไว้จากไฟล์สำรองเซสชัน Firefox เช่น recovery.jsonlz4 ดูรายการหน้าเว็บแยกตามหน้าต่างและดาวน์โหลดที่คั่นหน้าเป็น HTML โดยไม่แทนที่เซสชันปัจจุบัน",
+      },
+      tr: {
+        name: "Firefox Oturumundan Sekme Adreslerini Çıkarma",
+        description:
+          "recovery.jsonlz4 gibi bir Firefox oturum yedeğinden açık sekmelerin adreslerini alın. Bağlantıları pencere bazında inceleyin ve oturumunuzu değiştirmeden yer imlerini HTML olarak indirin.",
+      },
+      vi: {
+        name: "Trích xuất URL các thẻ từ phiên Firefox",
+        description:
+          "Lấy lại URL các thẻ đang mở từ bản sao lưu phiên Firefox như recovery.jsonlz4. Xem trước theo từng cửa sổ và tải dấu trang dạng HTML mà không thay thế phiên hiện tại.",
+      },
+      "zh-CN": {
+        name: "Firefox 会话标签页提取器",
+        description:
+          "从 recovery.jsonlz4 等 Firefox 会话备份中找回当时打开的标签页网址。按窗口预览页面并下载 HTML 书签，无需替换当前会话。",
+      },
+      "zh-TW": {
+        name: "Firefox 分頁網址擷取工具",
+        description:
+          "從 recovery.jsonlz4 等 Firefox 瀏覽狀態備份中找回當時開啟的分頁網址。依視窗預覽網頁並下載 HTML 書籤，保留目前的瀏覽狀態。",
+      },
+    },
+    relatedGroups: ["urls"],
+    relatedTools: [
+      "firefox-bookmarks-to-html-converter",
+      "bookmarks-to-csv-converter",
+      "duplicate-bookmark-remover",
+    ],
+  },
+  {
     slug: "firewood-cord-calculator",
     category: "math",
     icon: "layers",
@@ -309288,6 +309426,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "bookmarks-to-csv-converter",
       "bookmarks-html-generator",
       "chrome-bookmarks-to-html-converter",
+    ],
+  },
+  "firefox-session-tab-extractor": {
+    slug: "firefox-session-tab-extractor",
+    category: "web",
+    icon: "layers",
+    tags: [
+      "Firefox session recovery",
+      "extract Firefox tabs",
+      "sessionstore.jsonlz4",
+      "recovery.jsonlz4",
+      "previous.jsonlz4",
+      "baklz4",
+      "Firefox session to bookmarks",
+      "sessionstore backups",
+    ],
+    locales: {
+      ar: {
+        name: "استخراج روابط الألسنة من جلسة Firefox",
+        description:
+          "استخرج روابط الألسنة المفتوحة من نسخة احتياطية لجلسة Firefox مثل recovery.jsonlz4. عاين الصفحات حسب النافذة ونزّل العلامات بصيغة HTML دون استبدال جلستك الحالية.",
+      },
+      de: {
+        name: "Tabs aus einer Firefox-Sitzung auslesen",
+        description:
+          "Lies die URLs offener Tabs aus einer Firefox-Sicherung wie recovery.jsonlz4 aus. Prüfe die Seiten nach Fenster und lade HTML-Lesezeichen herunter, ohne die Sitzung zu ersetzen.",
+      },
+      en: {
+        name: "Firefox Session Tab Extractor",
+        description:
+          "Recover open tab URLs from a Firefox session backup such as recovery.jsonlz4. Preview pages by window and download HTML bookmarks without replacing your session.",
+      },
+      es: {
+        name: "Extractor de pestañas de sesiones de Firefox",
+        description:
+          "Recupera las URL de las pestañas abiertas desde una copia de sesión de Firefox como recovery.jsonlz4. Revísalas por ventana y descarga los marcadores en HTML sin sustituir tu sesión.",
+      },
+      fr: {
+        name: "Extracteur d’onglets de session Firefox",
+        description:
+          "Retrouvez les URL des onglets ouverts dans une sauvegarde de session Firefox comme recovery.jsonlz4. Consultez-les par fenêtre et téléchargez les marque-pages en HTML sans remplacer la session en cours.",
+      },
+      he: {
+        name: "חילוץ קישורי לשוניות מהפעלה של Firefox",
+        description:
+          "חלצו כתובות של לשוניות פתוחות מגיבוי הפעלה של Firefox כמו recovery.jsonlz4. צפו ברשימת הדפים לפי חלון והורידו סימניות בקובץ HTML בלי להחליף את ההפעלה הנוכחית.",
+      },
+      hi: {
+        name: "Firefox सत्र से टैब के लिंक निकालें",
+        description:
+          "recovery.jsonlz4 जैसे Firefox सत्र के बैकअप से खुले टैब के URL निकालें। हर विंडो के पेज देखें और मौजूदा सत्र बदले बिना बुकमार्क HTML में डाउनलोड करें।",
+      },
+      id: {
+        name: "Ekstraktor Tab Sesi Firefox",
+        description:
+          "Ambil URL tab yang terbuka dari cadangan sesi Firefox seperti recovery.jsonlz4. Tinjau halaman per jendela dan unduh markah dalam format HTML tanpa mengganti sesi saat ini.",
+      },
+      it: {
+        name: "Estrattore di schede dalle sessioni Firefox",
+        description:
+          "Recupera gli URL delle schede aperte da un backup di sessione Firefox come recovery.jsonlz4. Controllali per finestra e scarica i segnalibri in HTML senza sostituire la sessione attuale.",
+      },
+      ja: {
+        name: "Firefox セッションのタブ URL 抽出ツール",
+        description:
+          "recovery.jsonlz4 などの Firefox セッションのバックアップから、開いていたタブの URL を抽出。現在のセッションを置き換えずに、ウィンドウごとにページを確認し、ブックマークを HTML でダウンロードできます。",
+      },
+      ko: {
+        name: "Firefox 세션 탭 주소 추출기",
+        description:
+          "recovery.jsonlz4 같은 Firefox 세션 백업에서 열려 있던 탭의 URL을 추출하세요. 현재 세션을 유지하면서 창별로 페이지를 확인하고 북마크를 HTML 파일로 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Pengekstrak Tab Sesi Firefox",
+        description:
+          "Ekstrak URL tab terbuka daripada sandaran sesi Firefox seperti recovery.jsonlz4. Semak halaman mengikut tetingkap dan muat turun penanda halaman dalam format HTML tanpa menggantikan sesi semasa.",
+      },
+      nl: {
+        name: "Tabbladen uit een Firefox-sessie halen",
+        description:
+          "Haal URL’s van open tabbladen uit een kopie van een Firefox-sessie zoals recovery.jsonlz4. Bekijk de pagina’s per venster en download HTML-bladwijzers zonder je sessie te vervangen.",
+      },
+      no: {
+        name: "Hent ut faner fra en Firefox-økt",
+        description:
+          "Hent nettadressene til åpne faner fra en sikkerhetskopi av en Firefox-økt, som recovery.jsonlz4. Se sidene per vindu og last ned bokmerker i HTML uten å erstatte økten.",
+      },
+      pl: {
+        name: "Odzyskiwanie adresów kart z sesji Firefoksa",
+        description:
+          "Odzyskaj adresy otwartych kart z kopii sesji Firefoksa, np. recovery.jsonlz4. Przejrzyj strony według okien i pobierz zakładki w HTML bez zastępowania bieżącej sesji.",
+      },
+      pt: {
+        name: "Extrator de abas de sessões do Firefox",
+        description:
+          "Recupere as URLs das abas abertas em um backup de sessão do Firefox como recovery.jsonlz4. Confira os links por janela e baixe os favoritos em HTML sem substituir a sessão atual.",
+      },
+      ru: {
+        name: "Извлечение адресов вкладок из сессии Firefox",
+        description:
+          "Извлеките адреса открытых вкладок из резервной копии сессии Firefox, например recovery.jsonlz4. Просмотрите страницы по окнам и скачайте закладки в HTML без замены текущей сессии.",
+      },
+      sv: {
+        name: "Hämta flikar från en Firefox-session",
+        description:
+          "Ta fram adresser till öppna flikar ur en säkerhetskopia som recovery.jsonlz4. Granska sidor per fönster och ladda ner bokmärken som HTML utan att ersätta din Firefox-session.",
+      },
+      th: {
+        name: "เครื่องมือดึง URL ของแท็บจากเซสชัน Firefox",
+        description:
+          "ดึง URL ของแท็บที่เปิดไว้จากไฟล์สำรองเซสชัน Firefox เช่น recovery.jsonlz4 ดูรายการหน้าเว็บแยกตามหน้าต่างและดาวน์โหลดที่คั่นหน้าเป็น HTML โดยไม่แทนที่เซสชันปัจจุบัน",
+      },
+      tr: {
+        name: "Firefox Oturumundan Sekme Adreslerini Çıkarma",
+        description:
+          "recovery.jsonlz4 gibi bir Firefox oturum yedeğinden açık sekmelerin adreslerini alın. Bağlantıları pencere bazında inceleyin ve oturumunuzu değiştirmeden yer imlerini HTML olarak indirin.",
+      },
+      vi: {
+        name: "Trích xuất URL các thẻ từ phiên Firefox",
+        description:
+          "Lấy lại URL các thẻ đang mở từ bản sao lưu phiên Firefox như recovery.jsonlz4. Xem trước theo từng cửa sổ và tải dấu trang dạng HTML mà không thay thế phiên hiện tại.",
+      },
+      "zh-CN": {
+        name: "Firefox 会话标签页提取器",
+        description:
+          "从 recovery.jsonlz4 等 Firefox 会话备份中找回当时打开的标签页网址。按窗口预览页面并下载 HTML 书签，无需替换当前会话。",
+      },
+      "zh-TW": {
+        name: "Firefox 分頁網址擷取工具",
+        description:
+          "從 recovery.jsonlz4 等 Firefox 瀏覽狀態備份中找回當時開啟的分頁網址。依視窗預覽網頁並下載 HTML 書籤，保留目前的瀏覽狀態。",
+      },
+    },
+    relatedGroups: ["urls"],
+    relatedTools: [
+      "firefox-bookmarks-to-html-converter",
+      "bookmarks-to-csv-converter",
+      "duplicate-bookmark-remover",
     ],
   },
   "firewood-cord-calculator": {

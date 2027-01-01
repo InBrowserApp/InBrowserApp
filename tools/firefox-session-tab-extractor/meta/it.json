@@ -1,0 +1,4 @@
+{
+  "name": "Estrattore di schede dalle sessioni Firefox",
+  "description": "Recupera gli URL delle schede aperte da un backup di sessione Firefox come recovery.jsonlz4. Controllali per finestra e scarica i segnalibri in HTML senza sostituire la sessione attuale."
+}

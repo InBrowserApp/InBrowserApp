@@ -2773,6 +2773,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "firefox-bookmarks-to-html-converter",
   },
   {
+    category: "web",
+    name: "Firefox सत्र से टैब के लिंक निकालें",
+    slug: "firefox-session-tab-extractor",
+  },
+  {
     category: "math",
     name: "जलाऊ लकड़ी का आयतन कैलकुलेटर",
     slug: "firewood-cord-calculator",

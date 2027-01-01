@@ -1,0 +1,4 @@
+{
+  "name": "Pengekstrak Tab Sesi Firefox",
+  "description": "Ekstrak URL tab terbuka daripada sandaran sesi Firefox seperti recovery.jsonlz4. Semak halaman mengikut tetingkap dan muat turun penanda halaman dalam format HTML tanpa menggantikan sesi semasa."
+}

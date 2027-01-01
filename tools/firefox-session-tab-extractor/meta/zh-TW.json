@@ -1,0 +1,4 @@
+{
+  "name": "Firefox 分頁網址擷取工具",
+  "description": "從 recovery.jsonlz4 等 Firefox 瀏覽狀態備份中找回當時開啟的分頁網址。依視窗預覽網頁並下載 HTML 書籤，保留目前的瀏覽狀態。"
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Odzyskiwanie adresów kart z sesji Firefoksa",
+  "description": "Odzyskaj adresy otwartych kart z kopii sesji Firefoksa, np. recovery.jsonlz4. Przejrzyj strony według okien i pobierz zakładki w HTML bez zastępowania bieżącej sesji."
+}

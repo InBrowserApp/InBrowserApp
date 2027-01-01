@@ -1,0 +1,4 @@
+{
+  "name": "Tabs aus einer Firefox-Sitzung auslesen",
+  "description": "Lies die URLs offener Tabs aus einer Firefox-Sicherung wie recovery.jsonlz4 aus. Prüfe die Seiten nach Fenster und lade HTML-Lesezeichen herunter, ohne die Sitzung zu ersetzen."
+}
