@@ -1,0 +1,4 @@
+{
+  "name": "WordPress to Markdown Converter",
+  "description": "Convert a WordPress XML export (WXR) into Markdown files with YAML front matter. Preview published posts and pages locally and download them together as a ZIP."
+}

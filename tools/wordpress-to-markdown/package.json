@@ -1,0 +1,27 @@
+{
+  "name": "@tool/wordpress-to-markdown",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./manifest": "./manifest.ts",
+    "./page": "./index.astro"
+  },
+  "dependencies": {
+    "turndown": "catalog:",
+    "saxes": "catalog:",
+    "@workspace/tool-sdk": "workspace:*",
+    "@workspace/ui": "workspace:*",
+    "@workspace/archive": "workspace:*"
+  },
+  "peerDependencies": {
+    "astro": "catalog:",
+    "react": "catalog:",
+    "react-dom": "catalog:"
+  },
+  "devDependencies": {
+    "@types/turndown": "catalog:",
+    "@testing-library/react": "catalog:",
+    "vitest": "catalog:"
+  }
+}

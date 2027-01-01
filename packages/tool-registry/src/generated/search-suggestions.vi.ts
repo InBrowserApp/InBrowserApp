@@ -8483,6 +8483,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "word-tracked-changes-extractor",
   },
   {
+    category: "document",
+    name: "Trình chuyển WordPress sang Markdown",
+    slug: "wordpress-to-markdown",
+  },
+  {
     category: "science",
     name: "Máy tính công và công suất",
     slug: "work-and-power-calculator",

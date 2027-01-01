@@ -1,0 +1,4 @@
+{
+  "name": "WordPress 转 Markdown 转换器",
+  "description": "将 WordPress 导出的 XML 文件（WXR）转换为带 YAML 文件头的 Markdown 文件。在本地预览已发布的文章和页面，打包下载 ZIP。"
+}

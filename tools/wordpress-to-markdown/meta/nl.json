@@ -1,0 +1,4 @@
+{
+  "name": "WordPress-export omzetten naar Markdown",
+  "description": "Zet een XML-export van WordPress (WXR) om in Markdown-bestanden met YAML-frontmatter. Bekijk gepubliceerde berichten en pagina’s lokaal en download ze samen als ZIP."
+}

@@ -221650,6 +221650,140 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "wordpress-to-markdown",
+    category: "document",
+    secondaryCategories: ["text"],
+    icon: "file-text",
+    tags: [
+      "WordPress to Markdown",
+      "WordPress export",
+      "WXR",
+      "XML to Markdown",
+      "blog migration",
+      "Obsidian",
+      "static site",
+      "YAML front matter",
+      "Gutenberg",
+    ],
+    locales: {
+      ar: {
+        name: "محوّل WordPress إلى Markdown",
+        description:
+          "حوّل ملف XML المصدّر من WordPress بصيغة WXR إلى ملفات Markdown مع بيانات YAML في بدايتها. عاين المقالات والصفحات المنشورة محليًا ونزّلها معًا في ملف ZIP.",
+      },
+      de: {
+        name: "WordPress-Export in Markdown umwandeln",
+        description:
+          "Wandle einen WordPress-XML-Export (WXR) in Markdown-Dateien mit YAML-Kopf um. Sieh dir veröffentlichte Beiträge und Seiten lokal an und lade sie als ZIP herunter.",
+      },
+      en: {
+        name: "WordPress to Markdown Converter",
+        description:
+          "Convert a WordPress XML export (WXR) into Markdown files with YAML front matter. Preview published posts and pages locally and download them together as a ZIP.",
+      },
+      es: {
+        name: "Conversor de WordPress a Markdown",
+        description:
+          "Convierte una exportación XML de WordPress (WXR) en archivos Markdown con cabecera YAML. Revisa las entradas y páginas publicadas en tu navegador y descárgalas en un ZIP.",
+      },
+      fr: {
+        name: "Convertisseur WordPress vers Markdown",
+        description:
+          "Convertissez un export XML WordPress (WXR) en fichiers Markdown avec en-tête YAML. Prévisualisez localement les articles et pages publiés et téléchargez-les dans une archive ZIP.",
+      },
+      he: {
+        name: "ממיר WordPress ל־Markdown",
+        description:
+          "המירו קובץ XML שיוצא מ־WordPress בפורמט WXR לקובצי Markdown עם מטא־נתונים ב־YAML בראש הקובץ. צפו מקומית בפוסטים ובעמודים שפורסמו והורידו אותם יחד בקובץ ZIP.",
+      },
+      hi: {
+        name: "WordPress से Markdown कन्वर्टर",
+        description:
+          "WordPress से निर्यात की गई XML फ़ाइल (WXR) को YAML फ़्रंट मैटर वाली Markdown फ़ाइलों में बदलें। प्रकाशित पोस्ट और पृष्ठ अपने डिवाइस पर देखें और एक साथ ZIP में डाउनलोड करें।",
+      },
+      id: {
+        name: "Konverter WordPress ke Markdown",
+        description:
+          "Ubah file XML hasil ekspor WordPress (WXR) menjadi file Markdown dengan metadata YAML di awal. Pratinjau pos dan laman yang telah terbit di perangkat Anda, lalu unduh semuanya dalam satu ZIP.",
+      },
+      it: {
+        name: "Convertitore da WordPress a Markdown",
+        description:
+          "Converti un’esportazione XML di WordPress (WXR) in file Markdown con intestazione YAML. Controlla nel browser gli articoli e le pagine pubblicati e scaricali in uno ZIP.",
+      },
+      ja: {
+        name: "WordPress から Markdown への変換ツール",
+        description:
+          "WordPress のエクスポートファイル（WXR 形式の XML）を YAML フロントマター付きの Markdown に変換。公開済みの投稿と固定ページをブラウザーでプレビューし、ZIP にまとめてダウンロードできます。",
+      },
+      ko: {
+        name: "워드프레스 마크다운 변환기",
+        description:
+          "워드프레스에서 내보낸 XML 파일(WXR)을 YAML 프런트 매터가 포함된 마크다운 파일로 변환하세요. 발행한 글과 페이지를 브라우저에서 미리 보고 ZIP으로 한 번에 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "Penukar WordPress kepada Markdown",
+        description:
+          "Tukar fail XML eksport WordPress (WXR) kepada fail Markdown dengan metadata YAML di bahagian awal. Pratonton kiriman dan halaman yang diterbitkan pada peranti anda dan muat turun semuanya dalam satu ZIP.",
+      },
+      nl: {
+        name: "WordPress-export omzetten naar Markdown",
+        description:
+          "Zet een XML-export van WordPress (WXR) om in Markdown-bestanden met YAML-frontmatter. Bekijk gepubliceerde berichten en pagina’s lokaal en download ze samen als ZIP.",
+      },
+      no: {
+        name: "Konverter WordPress-eksport til Markdown",
+        description:
+          "Gjør en XML-eksport fra WordPress (WXR) om til Markdown-filer med YAML-metadata. Forhåndsvis publiserte innlegg og sider lokalt og last dem ned samlet som ZIP.",
+      },
+      pl: {
+        name: "Konwerter eksportu WordPressa do Markdown",
+        description:
+          "Zamień eksport XML z WordPressa (WXR) na pliki Markdown z nagłówkiem YAML. Przejrzyj lokalnie opublikowane wpisy i strony, a następnie pobierz je w archiwum ZIP.",
+      },
+      pt: {
+        name: "Conversor de WordPress para Markdown",
+        description:
+          "Converta uma exportação XML do WordPress (WXR) em arquivos Markdown com cabeçalho YAML. Veja no navegador a prévia dos posts e páginas publicados e baixe tudo em um ZIP.",
+      },
+      ru: {
+        name: "Конвертер WordPress в Markdown",
+        description:
+          "Преобразуйте XML-экспорт WordPress (WXR) в файлы Markdown с заголовком YAML. Просмотрите опубликованные записи и страницы в браузере и скачайте их одним ZIP-архивом.",
+      },
+      sv: {
+        name: "Konvertera WordPress-export till Markdown",
+        description:
+          "Gör om en XML-export från WordPress (WXR) till Markdown-filer med YAML-metadata. Förhandsgranska publicerade inlägg och sidor lokalt och ladda ner dem som en ZIP-fil.",
+      },
+      th: {
+        name: "ตัวแปลง WordPress เป็น Markdown",
+        description:
+          "แปลงไฟล์ XML ที่ส่งออกจาก WordPress (WXR) เป็นไฟล์ Markdown พร้อมส่วนหัว YAML ดูตัวอย่างเรื่องและหน้าที่เผยแพร่แล้วในเบราว์เซอร์ แล้วดาวน์โหลดรวมเป็น ZIP",
+      },
+      tr: {
+        name: "WordPress’ten Markdown’a Dönüştürücü",
+        description:
+          "WordPress XML (WXR) dışa aktarımını YAML üst bilgili Markdown dosyalarına dönüştürün. Yayımlanmış yazı ve sayfaları tarayıcıda önizleyip tek bir ZIP olarak indirin.",
+      },
+      vi: {
+        name: "Trình chuyển WordPress sang Markdown",
+        description:
+          "Chuyển tệp XML xuất từ WordPress (WXR) thành các tệp Markdown có phần đầu YAML. Xem trước bài viết và trang đã xuất bản ngay trong trình duyệt rồi tải tất cả dưới dạng ZIP.",
+      },
+      "zh-CN": {
+        name: "WordPress 转 Markdown 转换器",
+        description:
+          "将 WordPress 导出的 XML 文件（WXR）转换为带 YAML 文件头的 Markdown 文件。在本地预览已发布的文章和页面，打包下载 ZIP。",
+      },
+      "zh-TW": {
+        name: "WordPress 轉 Markdown 轉換器",
+        description:
+          "將 WordPress 匯出的 XML 檔（WXR）轉成含 YAML 檔頭的 Markdown 檔案。在本機預覽已發佈的文章與頁面，再打包成 ZIP 下載。",
+      },
+    },
+  },
+  {
     slug: "work-and-power-calculator",
     category: "science",
     icon: "axis-3d",

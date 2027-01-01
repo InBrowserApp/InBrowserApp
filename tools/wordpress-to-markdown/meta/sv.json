@@ -1,0 +1,4 @@
+{
+  "name": "Konvertera WordPress-export till Markdown",
+  "description": "Gör om en XML-export från WordPress (WXR) till Markdown-filer med YAML-metadata. Förhandsgranska publicerade inlägg och sidor lokalt och ladda ner dem som en ZIP-fil."
+}
