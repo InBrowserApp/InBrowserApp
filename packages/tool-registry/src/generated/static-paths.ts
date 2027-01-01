@@ -25394,6 +25394,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "coast-fire-calculator",
+    language: "ar",
+  },
+  {
+    slug: "coast-fire-calculator",
+    language: "de",
+  },
+  {
+    slug: "coast-fire-calculator",
+    language: "en",
+  },
+  {
+    slug: "coast-fire-calculator",
+    language: "es",
+  },
+  {
+    slug: "coast-fire-calculator",
+    language: "fr",
+  },
+  {
+    slug: "coast-fire-calculator",
+    language: "he",
+  },
+  {
+    slug: "coast-fire-calculator",
+    language: "hi",
+  },
+  {
+    slug: "coast-fire-calculator",
+    language: "id",
+  },
+  {
+    slug: "coast-fire-calculator",
+    language: "it",
+  },
+  {
+    slug: "coast-fire-calculator",
+    language: "ja",
+  },
+  {
+    slug: "coast-fire-calculator",
+    language: "ko",
+  },
+  {
+    slug: "coast-fire-calculator",
+    language: "ms",
+  },
+  {
+    slug: "coast-fire-calculator",
+    language: "nl",
+  },
+  {
+    slug: "coast-fire-calculator",
+    language: "no",
+  },
+  {
+    slug: "coast-fire-calculator",
+    language: "pl",
+  },
+  {
+    slug: "coast-fire-calculator",
+    language: "pt",
+  },
+  {
+    slug: "coast-fire-calculator",
+    language: "ru",
+  },
+  {
+    slug: "coast-fire-calculator",
+    language: "sv",
+  },
+  {
+    slug: "coast-fire-calculator",
+    language: "th",
+  },
+  {
+    slug: "coast-fire-calculator",
+    language: "tr",
+  },
+  {
+    slug: "coast-fire-calculator",
+    language: "vi",
+  },
+  {
+    slug: "coast-fire-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "coast-fire-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "code-minifier",
     language: "ar",
   },

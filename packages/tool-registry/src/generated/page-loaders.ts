@@ -376,6 +376,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "clear-notebook-outputs": () => import("@tool/clear-notebook-outputs/page"),
   "click-speed-test": () => import("@tool/click-speed-test/page"),
   "clock-out-calculator": () => import("@tool/clock-out-calculator/page"),
+  "coast-fire-calculator": () => import("@tool/coast-fire-calculator/page"),
   "code-minifier": () => import("@tool/code-minifier/page"),
   "code-screenshot-generator": () =>
     import("@tool/code-screenshot-generator/page"),

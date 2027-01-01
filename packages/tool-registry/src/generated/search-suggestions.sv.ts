@@ -1383,6 +1383,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "clock-out-calculator",
   },
   {
+    category: "finance",
+    name: "Coast FIRE-kalkylator",
+    slug: "coast-fire-calculator",
+  },
+  {
     category: "developer",
     name: "Minifierare för HTML, CSS och JavaScript",
     slug: "code-minifier",
