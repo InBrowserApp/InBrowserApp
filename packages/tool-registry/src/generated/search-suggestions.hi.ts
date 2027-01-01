@@ -2708,6 +2708,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fertilizer-calculator",
   },
   {
+    category: "math",
+    name: "FFMI कैलकुलेटर – वसा रहित द्रव्यमान सूचकांक",
+    slug: "ffmi-calculator",
+  },
+  {
     category: "crypto",
     name: "फ़ाइल चेकसम सत्यापन",
     slug: "file-checksum-verifier",

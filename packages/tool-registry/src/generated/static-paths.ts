@@ -49774,6 +49774,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "ffmi-calculator",
+    language: "ar",
+  },
+  {
+    slug: "ffmi-calculator",
+    language: "de",
+  },
+  {
+    slug: "ffmi-calculator",
+    language: "en",
+  },
+  {
+    slug: "ffmi-calculator",
+    language: "es",
+  },
+  {
+    slug: "ffmi-calculator",
+    language: "fr",
+  },
+  {
+    slug: "ffmi-calculator",
+    language: "he",
+  },
+  {
+    slug: "ffmi-calculator",
+    language: "hi",
+  },
+  {
+    slug: "ffmi-calculator",
+    language: "id",
+  },
+  {
+    slug: "ffmi-calculator",
+    language: "it",
+  },
+  {
+    slug: "ffmi-calculator",
+    language: "ja",
+  },
+  {
+    slug: "ffmi-calculator",
+    language: "ko",
+  },
+  {
+    slug: "ffmi-calculator",
+    language: "ms",
+  },
+  {
+    slug: "ffmi-calculator",
+    language: "nl",
+  },
+  {
+    slug: "ffmi-calculator",
+    language: "no",
+  },
+  {
+    slug: "ffmi-calculator",
+    language: "pl",
+  },
+  {
+    slug: "ffmi-calculator",
+    language: "pt",
+  },
+  {
+    slug: "ffmi-calculator",
+    language: "ru",
+  },
+  {
+    slug: "ffmi-calculator",
+    language: "sv",
+  },
+  {
+    slug: "ffmi-calculator",
+    language: "th",
+  },
+  {
+    slug: "ffmi-calculator",
+    language: "tr",
+  },
+  {
+    slug: "ffmi-calculator",
+    language: "vi",
+  },
+  {
+    slug: "ffmi-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "ffmi-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "file-checksum-verifier",
     language: "ar",
   },

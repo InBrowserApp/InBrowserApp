@@ -70822,6 +70822,136 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "ffmi-calculator",
+    category: "math",
+    icon: "scale",
+    tags: [
+      "FFMI calculator",
+      "fat-free mass index",
+      "normalized FFMI",
+      "fat mass index",
+      "body composition",
+      "fat-free mass",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مؤشر كتلة الجسم الخالية من الدهون (FFMI)",
+        description:
+          "احسب مؤشر كتلة الجسم الخالية من الدهون (FFMI) وقيمته المعدّلة حسب الطول وكتلة الدهون والكتلة الخالية من الدهون من طولك ووزنك ونسبة الدهون في جسمك بالوحدات المترية أو الأمريكية.",
+      },
+      de: {
+        name: "FFMI-Rechner",
+        description:
+          "Berechne den Fettfreie-Masse-Index (FFMI), den normalisierten FFMI, die Fettmasse und die fettfreie Masse aus Größe, Gewicht und Körperfettanteil. Mit metrischen oder US-Einheiten.",
+      },
+      en: {
+        name: "FFMI Calculator",
+        description:
+          "Calculate fat-free mass index (FFMI), normalized FFMI, fat mass and fat-free mass from height, weight and body fat percentage. Use metric or US units.",
+      },
+      es: {
+        name: "Calculadora de FFMI (índice de masa libre de grasa)",
+        description:
+          "Calcula el FFMI, el FFMI normalizado, la masa grasa y la masa libre de grasa a partir de tu estatura, peso y porcentaje de grasa corporal. Usa unidades métricas o estadounidenses.",
+      },
+      fr: {
+        name: "Calcul du FFMI (indice de masse maigre)",
+        description:
+          "Calculez votre FFMI, votre FFMI normalisé, votre masse grasse et votre masse maigre à partir de votre taille, de votre poids et de votre taux de masse grasse, en unités métriques ou américaines.",
+      },
+      he: {
+        name: "מחשבון FFMI למדד מסת הגוף ללא שומן",
+        description:
+          "חשבו את מדד מסת הגוף ללא שומן (FFMI), את ערכו המתוקנן לגובה, את מסת השומן ואת המסה ללא שומן לפי גובה, משקל ואחוז שומן ביחידות מטריות או אמריקאיות.",
+      },
+      hi: {
+        name: "FFMI कैलकुलेटर – वसा रहित द्रव्यमान सूचकांक",
+        description:
+          "लंबाई, वजन और शरीर में वसा के प्रतिशत से FFMI, लंबाई के अनुसार समायोजित FFMI, वसा का द्रव्यमान और वसा रहित द्रव्यमान निकालें। मीट्रिक या अमेरिकी इकाइयाँ चुनें।",
+      },
+      id: {
+        name: "Kalkulator FFMI (Indeks Massa Bebas Lemak)",
+        description:
+          "Hitung indeks massa bebas lemak (FFMI), FFMI yang dinormalisasi, massa lemak, dan massa bebas lemak dari tinggi, berat, dan persentase lemak tubuh. Gunakan satuan metrik atau AS.",
+      },
+      it: {
+        name: "Calcolatore FFMI (indice di massa magra)",
+        description:
+          "Calcola FFMI, FFMI normalizzato, massa grassa e massa magra in base ad altezza, peso e percentuale di grasso corporeo. Puoi usare unità metriche o statunitensi.",
+      },
+      ja: {
+        name: "FFMI計算機（除脂肪量指数）",
+        description:
+          "身長・体重・体脂肪率から除脂肪量指数（FFMI）、身長補正後のFFMI、体脂肪量、除脂肪量を計算します。メートル法と米国式の単位に対応しています。",
+      },
+      ko: {
+        name: "FFMI 계산기 (제지방량 지수)",
+        description:
+          "키, 체중, 체지방률로 제지방량 지수(FFMI), 키를 보정한 FFMI, 체지방량과 제지방량을 계산하세요. 미터법과 미국식 단위를 지원합니다.",
+      },
+      ms: {
+        name: "Kalkulator FFMI (Indeks Jisim Bebas Lemak)",
+        description:
+          "Kira indeks jisim bebas lemak (FFMI), FFMI terlaras, jisim lemak dan jisim bebas lemak daripada tinggi, berat dan peratusan lemak badan. Pilih unit metrik atau AS.",
+      },
+      nl: {
+        name: "FFMI berekenen",
+        description:
+          "Bereken je vetvrije-massa-index (FFMI), genormaliseerde FFMI, vetmassa en vetvrije massa met je lengte, gewicht en vetpercentage. Kies metrische of Amerikaanse eenheden.",
+      },
+      no: {
+        name: "FFMI-kalkulator",
+        description:
+          "Beregn indeks for fettfri masse (FFMI), normalisert FFMI, fettmasse og fettfri masse ut fra høyde, vekt og fettprosent. Velg metriske eller amerikanske måleenheter.",
+      },
+      pl: {
+        name: "Kalkulator FFMI",
+        description:
+          "Oblicz wskaźnik beztłuszczowej masy ciała (FFMI), znormalizowany FFMI, masę tłuszczową i beztłuszczową na podstawie wzrostu, masy ciała i procentowej zawartości tłuszczu. Wybierz jednostki metryczne lub amerykańskie.",
+      },
+      pt: {
+        name: "Calculadora de FFMI (índice de massa livre de gordura)",
+        description:
+          "Calcule o FFMI, o FFMI normalizado, a massa gorda e a massa livre de gordura com base na altura, no peso e no percentual de gordura corporal. Use unidades métricas ou americanas.",
+      },
+      ru: {
+        name: "Калькулятор FFMI",
+        description:
+          "Рассчитайте индекс безжировой массы тела (FFMI), нормализованный FFMI, жировую и безжировую массу по росту, весу и проценту жира. Доступны метрические и американские единицы измерения.",
+      },
+      sv: {
+        name: "FFMI-kalkylator",
+        description:
+          "Beräkna index för fettfri massa (FFMI), normaliserat FFMI, fettmassa och fettfri massa utifrån längd, vikt och andel kroppsfett. Välj metriska eller amerikanska enheter.",
+      },
+      th: {
+        name: "เครื่องคำนวณ FFMI ดัชนีมวลปลอดไขมัน",
+        description:
+          "คำนวณดัชนีมวลปลอดไขมัน (FFMI) ค่า FFMI ที่ปรับตามส่วนสูง มวลไขมัน และมวลปลอดไขมันจากส่วนสูง น้ำหนัก และเปอร์เซ็นต์ไขมันในร่างกาย รองรับระบบเมตริกและหน่วยแบบสหรัฐฯ",
+      },
+      tr: {
+        name: "FFMI hesaplama (yağsız vücut kütlesi indeksi)",
+        description:
+          "Boy, kilo ve vücut yağ oranıyla FFMI, boya göre düzeltilmiş FFMI, yağ kütlesi ve yağsız vücut kütlesini hesaplayın. Metrik veya ABD ölçü birimlerini kullanabilirsiniz.",
+      },
+      vi: {
+        name: "Máy tính FFMI (chỉ số khối nạc)",
+        description:
+          "Tính chỉ số khối nạc (FFMI), FFMI chuẩn hóa, khối lượng mỡ và khối lượng nạc từ chiều cao, cân nặng và tỷ lệ mỡ cơ thể. Hỗ trợ hệ mét và hệ đo lường Mỹ.",
+      },
+      "zh-CN": {
+        name: "FFMI 去脂体重指数计算器",
+        description:
+          "输入身高、体重和体脂率，计算去脂体重指数（FFMI）、身高校正后的 FFMI、脂肪量和去脂体重。支持公制和美制单位。",
+      },
+      "zh-TW": {
+        name: "FFMI 去脂體重指數計算機",
+        description:
+          "輸入身高、體重及體脂率，計算去脂體重指數（FFMI）、經身高校正的 FFMI、脂肪量和去脂體重。支援公制與美制單位。",
+      },
+    },
+  },
+  {
     slug: "file-checksum-verifier",
     category: "crypto",
     icon: "file-check",

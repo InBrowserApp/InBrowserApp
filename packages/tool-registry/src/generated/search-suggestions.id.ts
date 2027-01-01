@@ -2708,6 +2708,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fertilizer-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator FFMI (Indeks Massa Bebas Lemak)",
+    slug: "ffmi-calculator",
+  },
+  {
     category: "crypto",
     name: "Verifikasi Checksum Berkas",
     slug: "file-checksum-verifier",

@@ -2708,6 +2708,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fertilizer-calculator",
   },
   {
+    category: "math",
+    name: "Calculadora de FFMI (índice de masa libre de grasa)",
+    slug: "ffmi-calculator",
+  },
+  {
     category: "crypto",
     name: "Verificador de sumas de comprobación de archivos",
     slug: "file-checksum-verifier",

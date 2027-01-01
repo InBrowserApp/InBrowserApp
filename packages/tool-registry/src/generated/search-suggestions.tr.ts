@@ -2708,6 +2708,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "fertilizer-calculator",
   },
   {
+    category: "math",
+    name: "FFMI hesaplama (yağsız vücut kütlesi indeksi)",
+    slug: "ffmi-calculator",
+  },
+  {
     category: "crypto",
     name: "Dosya Sağlama Toplamı Doğrulayıcı",
     slug: "file-checksum-verifier",

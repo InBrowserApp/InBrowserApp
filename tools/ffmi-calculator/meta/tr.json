@@ -1,0 +1,4 @@
+{
+  "name": "FFMI hesaplama (yağsız vücut kütlesi indeksi)",
+  "description": "Boy, kilo ve vücut yağ oranıyla FFMI, boya göre düzeltilmiş FFMI, yağ kütlesi ve yağsız vücut kütlesini hesaplayın. Metrik veya ABD ölçü birimlerini kullanabilirsiniz."
+}
