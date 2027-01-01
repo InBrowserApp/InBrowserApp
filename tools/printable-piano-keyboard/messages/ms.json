@@ -1,0 +1,19 @@
+{
+  "settings": "Tetapan lembaran latihan",
+  "octaves": "Oktaf setiap rajah",
+  "labels": "Nama not",
+  "blank": "Kosong",
+  "white": "Kekunci putih sahaja",
+  "sharps": "Semua kekunci dengan syap",
+  "flats": "Semua kekunci dengan flet",
+  "first": "Labelkan rajah pertama sahaja",
+  "outline": "Paparkan garis luar kekunci hitam sahaja untuk menjimatkan dakwat",
+  "paper": "Saiz kertas",
+  "letter": "US Letter",
+  "count": "Rajah setiap halaman",
+  "download": "Muat turun PDF",
+  "preparing": "Menyediakan PDF…",
+  "failed": "PDF tidak dapat dijana. Cuba lagi.",
+  "preview": "Pratonton halaman",
+  "guide": "Setiap rajah bermula dan berakhir dengan C. Not rendah di sebelah kiri. Tulis nama latihan pada garisan di atas papan kekunci."
+}

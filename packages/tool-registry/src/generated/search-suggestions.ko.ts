@@ -6133,6 +6133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-pace-band",
   },
   {
+    category: "music",
+    name: "인쇄용 피아노 건반 그림",
+    slug: "printable-piano-keyboard",
+  },
+  {
     category: "math",
     name: "인쇄용 자릿값 표",
     slug: "printable-place-value-chart",

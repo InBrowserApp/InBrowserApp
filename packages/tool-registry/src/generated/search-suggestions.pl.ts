@@ -6133,6 +6133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-pace-band",
   },
   {
+    category: "music",
+    name: "Klawiatura pianina do wydruku",
+    slug: "printable-piano-keyboard",
+  },
+  {
     category: "math",
     name: "Tabela wartości pozycyjnej cyfr do druku",
     slug: "printable-place-value-chart",

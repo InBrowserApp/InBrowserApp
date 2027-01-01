@@ -1,0 +1,19 @@
+{
+  "settings": "练习纸设置",
+  "octaves": "每幅图的八度数",
+  "labels": "音名标注",
+  "blank": "留空",
+  "white": "仅标白键",
+  "sharps": "标注所有琴键（用升号）",
+  "flats": "标注所有琴键（用降号）",
+  "first": "仅在第一幅图标注音名",
+  "outline": "黑键只画轮廓以节省墨水",
+  "paper": "纸张大小",
+  "letter": "美式 Letter",
+  "count": "每页图数",
+  "download": "下载 PDF",
+  "preparing": "正在准备 PDF…",
+  "failed": "无法生成 PDF，请重试。",
+  "preview": "页面预览",
+  "guide": "每幅键盘图都从 C 到 C，低音在左侧。可在上方横线上写练习名称。"
+}

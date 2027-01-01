@@ -1,0 +1,19 @@
+{
+  "settings": "Impostazioni del foglio",
+  "octaves": "Ottave per diagramma",
+  "labels": "Nomi delle note",
+  "blank": "Nessun nome",
+  "white": "Solo tasti bianchi",
+  "sharps": "Tutti i tasti con i diesis",
+  "flats": "Tutti i tasti con i bemolli",
+  "first": "Mostra le note solo sul primo diagramma",
+  "outline": "Disegna solo il contorno dei tasti neri per risparmiare inchiostro",
+  "paper": "Formato carta",
+  "letter": "US Letter",
+  "count": "Diagrammi per pagina",
+  "download": "Scarica PDF",
+  "preparing": "Preparazione del PDF…",
+  "failed": "Impossibile creare il PDF. Riprova.",
+  "preview": "Anteprima di pagina",
+  "guide": "Ogni tastiera va da do a do (C), con le note gravi a sinistra. Scrivi il nome dell’esercizio sulla riga in alto."
+}

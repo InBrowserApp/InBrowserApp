@@ -6133,6 +6133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-pace-band",
   },
   {
+    category: "music",
+    name: "Rajah Papan Kekunci Piano untuk Dicetak",
+    slug: "printable-piano-keyboard",
+  },
+  {
     category: "math",
     name: "Carta Nilai Tempat untuk Dicetak",
     slug: "printable-place-value-chart",

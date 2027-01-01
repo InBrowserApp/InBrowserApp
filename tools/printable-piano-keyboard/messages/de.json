@@ -1,0 +1,19 @@
+{
+  "settings": "Arbeitsblatt einrichten",
+  "octaves": "Oktaven pro Diagramm",
+  "labels": "Notennamen",
+  "blank": "Ohne Beschriftung",
+  "white": "Nur weiße Tasten",
+  "sharps": "Alle Tasten mit Kreuzvorzeichen",
+  "flats": "Alle Tasten mit B-Vorzeichen",
+  "first": "Nur das erste Diagramm beschriften",
+  "outline": "Schwarze Tasten nur umranden, um Tinte zu sparen",
+  "paper": "Papierformat",
+  "letter": "US Letter",
+  "count": "Diagramme pro Seite",
+  "download": "PDF herunterladen",
+  "preparing": "PDF wird erstellt…",
+  "failed": "Das PDF konnte nicht erstellt werden. Versuche es erneut.",
+  "preview": "Seitenvorschau",
+  "guide": "Jede Tastatur reicht von C bis C. Die tiefen Töne liegen links. Schreibe den Namen der Übung auf die Linie darüber."
+}

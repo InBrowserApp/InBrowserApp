@@ -1,0 +1,19 @@
+{
+  "settings": "Pengaturan lembar latihan",
+  "octaves": "Oktaf per diagram",
+  "labels": "Nama nada",
+  "blank": "Kosong",
+  "white": "Tuts putih saja",
+  "sharps": "Semua tuts dengan kres",
+  "flats": "Semua tuts dengan mol",
+  "first": "Tampilkan nama hanya pada diagram pertama",
+  "outline": "Tampilkan garis tepi tuts hitam saja agar hemat tinta",
+  "paper": "Ukuran kertas",
+  "letter": "US Letter",
+  "count": "Diagram per halaman",
+  "download": "Unduh PDF",
+  "preparing": "Menyiapkan PDF…",
+  "failed": "PDF gagal dibuat. Coba lagi.",
+  "preview": "Pratinjau halaman",
+  "guide": "Setiap diagram dimulai dan diakhiri dengan C. Nada rendah berada di kiri. Tulis nama latihan pada garis di atas tuts."
+}

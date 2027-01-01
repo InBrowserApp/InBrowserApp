@@ -6133,6 +6133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-pace-band",
   },
   {
+    category: "music",
+    name: "مخطط مفاتيح البيانو للطباعة",
+    slug: "printable-piano-keyboard",
+  },
+  {
     category: "math",
     name: "جدول القيمة المنزلية للطباعة",
     slug: "printable-place-value-chart",

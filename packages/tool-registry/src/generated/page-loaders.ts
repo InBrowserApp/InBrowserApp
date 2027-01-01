@@ -1616,6 +1616,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "printable-name-tag-maker": () =>
     import("@tool/printable-name-tag-maker/page"),
   "printable-pace-band": () => import("@tool/printable-pace-band/page"),
+  "printable-piano-keyboard": () =>
+    import("@tool/printable-piano-keyboard/page"),
   "printable-place-value-chart": () =>
     import("@tool/printable-place-value-chart/page"),
   "printable-protractor": () => import("@tool/printable-protractor/page"),

@@ -6133,6 +6133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-pace-band",
   },
   {
+    category: "music",
+    name: "Yazdırılabilir piyano klavyesi (PDF)",
+    slug: "printable-piano-keyboard",
+  },
+  {
     category: "math",
     name: "Yazdırılabilir Basamak Değeri Tablosu",
     slug: "printable-place-value-chart",

@@ -6133,6 +6133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-pace-band",
   },
   {
+    category: "music",
+    name: "प्रिंट करने योग्य पियानो कीबोर्ड चार्ट",
+    slug: "printable-piano-keyboard",
+  },
+  {
     category: "math",
     name: "प्रिंट करने योग्य स्थानीय मान चार्ट",
     slug: "printable-place-value-chart",
