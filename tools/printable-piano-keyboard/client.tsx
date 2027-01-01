@@ -20,6 +20,7 @@ export default function PrintablePianoKeyboard({
   useEffect(() => setStatus("ready"), [])
   const [settings, set] = useState(initial)
   const { paper, octaves, labels, first, outline } = settings
+  const firstOnly = first && labels !== "blank"
   const page = layout(settings)
   const busy = status === "busy"
   type Choice = "paper" | "octaves" | "labels"
@@ -27,19 +28,16 @@ export default function PrintablePianoKeyboard({
     if (typeof v === "number") return v
     return v === "a4" ? "A4" : m[v]
   }
-  function select<K extends Choice>(
-    key: K,
-    value: Settings[K],
-    options: Settings[K][]
-  ) {
+  function select<K extends Choice>(key: K, options: Settings[K][]) {
     return (
       <div className="grid min-w-0 content-end gap-2">
         <Label className="leading-snug" htmlFor={id + key}>
           {m[key]}
         </Label>
         <select
+          disabled={busy}
           id={id + key}
-          value={value}
+          value={settings[key]}
           className="min-h-11 w-full min-w-0 rounded-lg border border-input bg-background px-3 text-base focus-visible:outline-2 focus-visible:outline-ring sm:text-sm dark:scheme-dark"
           onChange={(event) => {
             const next = options[event.currentTarget.selectedIndex]!
@@ -57,13 +55,14 @@ export default function PrintablePianoKeyboard({
     )
   }
   async function download() {
+    if (busy) return
     setStatus("busy")
     try {
       const { createWorksheet } = await import("./core/pdf")
       const bytes = await createWorksheet(page, title)
       downloadBlob(
         new Blob([bytes], { type: "application/pdf" }),
-        `piano-${octaves}oct-${labels}${labels !== "blank" && first ? "-first" : ""}${outline ? "-outline" : ""}-${paper}.pdf`
+        `piano-${octaves}oct-${labels}${firstOnly ? "-first" : ""}${outline ? "-outline" : ""}-${paper}.pdf`
       )
       setStatus("ready")
     } catch {
@@ -73,13 +72,13 @@ export default function PrintablePianoKeyboard({
   return (
     <div className="grid min-w-0 items-start gap-4 [overflow-wrap:anywhere] md:grid-cols-[minmax(16rem,2fr)_3fr]">
       <fieldset
-        disabled={busy || status === "loading"}
+        disabled={status === "loading"}
         className="grid min-w-0 gap-4 rounded-xl border bg-card p-4 sm:p-5"
       >
         <h2 className="font-medium">{m.settings}</h2>
-        {select("octaves", octaves, [1, 2, 3])}
-        {select("labels", labels, ["blank", "white", "sharps", "flats"])}
-        {select("paper", paper, ["a4", "letter"])}
+        {select("octaves", [1, 2, 3])}
+        {select("labels", ["blank", "white", "sharps", "flats"])}
+        {select("paper", ["a4", "letter"])}
         <div>
           {(["first", "outline"] as const).map((key) => (
             <label
@@ -88,10 +87,8 @@ export default function PrintablePianoKeyboard({
             >
               <input
                 type="checkbox"
-                disabled={key === "first" && labels === "blank"}
-                checked={
-                  settings[key] && (key !== "first" || labels !== "blank")
-                }
+                disabled={busy || (key === "first" && labels === "blank")}
+                checked={key === "first" ? firstOnly : outline}
                 className="size-4 shrink-0 accent-primary"
                 onChange={(e) => {
                   set({ ...settings, [key]: e.currentTarget.checked })
@@ -111,6 +108,7 @@ export default function PrintablePianoKeyboard({
         </div>
         <Button
           className="h-auto min-h-11 w-full whitespace-normal"
+          aria-disabled={busy}
           onClick={download}
         >
           <Download />
@@ -129,7 +127,7 @@ export default function PrintablePianoKeyboard({
           aria-label={m.preview}
           direction="ltr"
           viewBox={`0 0 ${page.width} ${page.height}`}
-          className="max-h-[34rem] max-w-full bg-white shadow-sm"
+          className="max-h-[40rem] max-w-full bg-white shadow-sm"
         >
           {page.lines.map(({ x1, x2, y }, i) => (
             <line

@@ -71,7 +71,8 @@ test("previews the first reference or every diagram, then exports Letter", async
   expect(image.textContent).toBe("CDEFGABCDbEbGbAbBb".repeat(8))
   select(m.paper, "letter")
   fireEvent.click(button(m.download))
-  expect(button(m.preparing).closest("fieldset")?.disabled).toBe(true)
+  expect(button(m.preparing).getAttribute("aria-disabled")).toBe("true")
+  fireEvent.click(button(m.preparing))
   await waitFor(() => expect(downloadBlob).toHaveBeenCalledTimes(1))
   const [blob, name] = vi.mocked(downloadBlob).mock.calls[0]!
   expect(name).toBe("piano-1oct-flats-outline-letter.pdf")
