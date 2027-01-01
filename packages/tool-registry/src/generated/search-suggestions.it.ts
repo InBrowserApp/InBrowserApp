@@ -5919,6 +5919,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calcolatore del telo per laghetto",
+    slug: "pond-liner-calculator",
+  },
+  {
+    category: "math",
     name: "Calcolatore del tempo di filtrazione della piscina",
     slug: "pool-pump-run-time-calculator",
   },

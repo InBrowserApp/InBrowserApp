@@ -5919,6 +5919,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "حاسبة مقاس بطانة بركة الحديقة",
+    slug: "pond-liner-calculator",
+  },
+  {
+    category: "math",
     name: "حاسبة مدة تشغيل مضخة المسبح",
     slug: "pool-pump-run-time-calculator",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Gölet membranı hesaplama",
+  "description": "Bahçe göleti için membran ölçülerini ve alanını hesaplayın. Derinlik ve kenar payını dahil ederek rulo enine göre tek parça için gereken en kısa kesim boyunu bulun."
+}

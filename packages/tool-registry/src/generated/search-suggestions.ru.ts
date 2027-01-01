@@ -5919,6 +5919,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Калькулятор плёнки для пруда",
+    slug: "pond-liner-calculator",
+  },
+  {
+    category: "math",
     name: "Калькулятор времени работы насоса бассейна",
     slug: "pool-pump-run-time-calculator",
   },

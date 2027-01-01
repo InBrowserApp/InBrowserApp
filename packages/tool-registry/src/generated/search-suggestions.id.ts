@@ -5919,6 +5919,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator Ukuran Pelapis Kolam",
+    slug: "pond-liner-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator Waktu Operasi Pompa Kolam Renang",
     slug: "pool-pump-run-time-calculator",
   },

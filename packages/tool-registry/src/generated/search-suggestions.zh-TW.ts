@@ -5919,6 +5919,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "池塘防水布尺寸計算機",
+    slug: "pond-liner-calculator",
+  },
+  {
+    category: "math",
     name: "泳池循環泵浦運轉時間計算機",
     slug: "pool-pump-run-time-calculator",
   },

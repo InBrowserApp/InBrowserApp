@@ -1553,6 +1553,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "polyline-encoder-decoder": () =>
     import("@tool/polyline-encoder-decoder/page"),
   "pomodoro-timer": () => import("@tool/pomodoro-timer/page"),
+  "pond-liner-calculator": () => import("@tool/pond-liner-calculator/page"),
   "pool-pump-run-time-calculator": () =>
     import("@tool/pool-pump-run-time-calculator/page"),
   "pool-salt-calculator": () => import("@tool/pool-salt-calculator/page"),

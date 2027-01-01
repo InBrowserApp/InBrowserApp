@@ -5919,6 +5919,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator Saiz Pelapik Kolam",
+    slug: "pond-liner-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator Tempoh Operasi Pam Kolam Renang",
     slug: "pool-pump-run-time-calculator",
   },

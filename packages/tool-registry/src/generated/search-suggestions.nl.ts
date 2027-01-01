@@ -5919,6 +5919,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Vijverfolie berekenen",
+    slug: "pond-liner-calculator",
+  },
+  {
+    category: "math",
     name: "Draaitijd van je zwembadpomp berekenen",
     slug: "pool-pump-run-time-calculator",
   },
