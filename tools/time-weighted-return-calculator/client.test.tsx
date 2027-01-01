@@ -12,6 +12,13 @@ test("links unrounded factors and separates final withdrawals from investment pe
   expect(result.ending).toBe("0.00")
   expect(result.gain).toBe("150.00")
   expect(result.periods.map((p) => p.return)).toEqual(["10%", "-5%", "10%"])
+  expect(
+    calculate(
+      "１０００．００",
+      "１１００；＋９００\n１９００　－４００\n１６５０ ０",
+      "ja"
+    ).result?.rate
+  ).toBe("14.95%")
   expect(calc("3", "4 0\n3 0").result?.rate).toBe("0%")
   expect(calc("100", "0 0").result?.rate).toBe("-100%")
   expect(calculate("1,25", "2,50 ; +1,50\r\n2,00\t−1", "de").result?.gain).toBe(
@@ -28,6 +35,7 @@ test("rejects malformed or unfunded periods", () => {
   for (const row of [
     "1",
     "1,000 0",
+    "１，０００ ０",
     "0 invalid",
     "1 0 2",
     "-2 0",
@@ -57,6 +65,15 @@ test("clears both fields, removes stale output and reloads the example", () => {
   expect(screen.getByRole("alert").textContent).toBe(
     m.overdrawn.replace("{line}", "2")
   )
+  const rows = screen.getByLabelText<HTMLTextAreaElement>(m.rows)
+  fireEvent.click(button(m.overdrawn.replace("{line}", "2")))
+  expect(document.activeElement).toBe(rows)
+  expect(rows.value.slice(rows.selectionStart, rows.selectionEnd)).toBe("1 -2")
+  change(m.rows, "1 -2")
+  fireEvent.click(button(m.overdrawn.replace("{line}", "1")))
+  expect(rows.selectionStart).toBe(0)
+  change(m.rows, "10 0\n".repeat(501))
+  expect(screen.getByRole("alert").textContent).toBe(m.limit)
   expect(screen.queryByRole("table")).toBeNull()
   expect(button(m.copy).hasAttribute("disabled")).toBe(true)
   change(m.opening, "0")

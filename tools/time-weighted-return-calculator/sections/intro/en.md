@@ -6,7 +6,7 @@ Enter the opening balance separately. Paste two columns in chronological order w
 
 ## Example with a deposit and a withdrawal
 
-Start with **1,000** in one currency and enter these rows.
+Start with **1000** in one currency and enter these rows.
 
 ```text
 1100 900

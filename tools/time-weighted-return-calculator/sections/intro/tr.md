@@ -6,7 +6,7 @@ Başlangıç bakiyesini ayrı girin. İki sütunu zaman sırasına göre, başl�
 
 ## Para yatırma ve çekme örneği
 
-**1.000** ile başlayın ve aynı para birimini kullanarak aşağıdaki satırları girin.
+**1000** ile başlayın ve aynı para birimini kullanarak aşağıdaki satırları girin.
 
 ```text
 1100 900

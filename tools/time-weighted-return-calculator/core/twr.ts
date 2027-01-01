@@ -19,26 +19,29 @@ type Result = {
   periods: Period[]
 }
 
+function halfWidth(text: string) {
+  return text.replace(/[０-９．，＋－；　]+/g, (part) => part.normalize("NFKC"))
+}
+
 export function calculate(
   opening: string,
   rows: string,
   lang: string
 ): { openingError?: boolean; problem?: Problem; result?: Result } {
-  const initial = fixed(opening, lang, 2)
+  const initial = fixed(halfWidth(opening), lang, 2)
   if (!initial || initial < 0n) return { openingError: !!opening.trim() }
   if (!rows.trim()) return {}
   const lines = rows.length <= 20000 ? rows.trimEnd().split(/\r\n?|\n/) : null
   if (!lines || lines.length > 500)
     return { problem: { kind: "limit", line: 0 } }
   const money = moneyFormatter(lang)
-  const percent = new Intl.NumberFormat(lang, {
+  const pct = new Intl.NumberFormat(lang, {
     style: "percent",
     maximumFractionDigits: 4,
-  })
+  }).format
   function rate(end: bigint, start: bigint) {
     const change = end - start
     const r = rounded(change * 1000000n, start)
-    const pct = (v: number) => percent.format(v)
     if (r > 10000000000n) return "> " + pct(10000)
     if (r === -1000000n && end) return "> " + pct(-1)
     if (!r && change)
@@ -54,7 +57,9 @@ export function calculate(
   const periods: Period[] = []
   for (const [i, row] of lines.entries()) {
     const line = i + 1
-    const match = /^([^;\s]+)(?:[ \t]*;[ \t]*|[ \t]+)(\S+)$/.exec(row.trim())
+    const match = /^([^;\s]+)(?:[ \t]*;[ \t]*|[ \t]+)(\S+)$/.exec(
+      halfWidth(row.trim())
+    )
     const value = match && fixed(match[1]!, lang, 2)
     const flow = match && fixed(match[2]!, lang, 2)
     if (value === null || value < 0n || flow === null)

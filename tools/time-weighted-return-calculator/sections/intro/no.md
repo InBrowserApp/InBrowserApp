@@ -6,7 +6,7 @@ Oppgi startverdien separat. Lim inn to kolonner i kronologisk rekkefølge uten o
 
 ## Eksempel med et innskudd og et uttak
 
-Start med **1 000** og skriv inn disse linjene. Bruk samme valuta hele veien.
+Start med **1000** og skriv inn disse linjene. Bruk samme valuta hele veien.
 
 ```text
 1100 900

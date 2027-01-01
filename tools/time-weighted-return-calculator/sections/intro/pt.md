@@ -6,7 +6,7 @@ Informe o saldo inicial separadamente. Cole duas colunas em ordem cronológica, 
 
 ## Exemplo com um aporte e uma retirada
 
-Comece com **1.000** e digite as linhas abaixo usando a mesma moeda.
+Comece com **1000** e digite as linhas abaixo usando a mesma moeda.
 
 ```text
 1100 900

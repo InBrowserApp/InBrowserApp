@@ -6,7 +6,7 @@ Gib den Anfangswert separat ein. Füge zwei Spalten in zeitlicher Reihenfolge oh
 
 ## Beispiel mit einer Einzahlung und einer Auszahlung
 
-Starte mit **1.000** und gib die folgenden Zeilen ein. Verwende durchgehend dieselbe Währung.
+Starte mit **1000** und gib die folgenden Zeilen ein. Verwende durchgehend dieselbe Währung.
 
 ```text
 1100 900

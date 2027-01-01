@@ -6,7 +6,7 @@ Saisissez le solde initial séparément. Collez deux colonnes dans l’ordre chr
 
 ## Exemple avec un versement et un retrait
 
-Partez de **1 000** et saisissez les lignes suivantes dans une seule devise.
+Partez de **1000** et saisissez les lignes suivantes dans une seule devise.
 
 ```text
 1100 900

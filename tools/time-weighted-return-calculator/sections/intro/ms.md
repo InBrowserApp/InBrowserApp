@@ -6,7 +6,7 @@ Masukkan baki awal secara berasingan. Tampal dua lajur mengikut urutan masa tanp
 
 ## Contoh deposit dan pengeluaran
 
-Mulakan dengan **1,000** dalam satu mata wang dan masukkan baris berikut.
+Mulakan dengan **1000** dalam satu mata wang dan masukkan baris berikut.
 
 ```text
 1100 900

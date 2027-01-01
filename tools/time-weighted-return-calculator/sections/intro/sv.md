@@ -6,7 +6,7 @@ Ange startvärdet separat. Klistra in två kolumner i tidsordning utan rubriker 
 
 ## Exempel med en insättning och ett uttag
 
-Börja med **1 000** och ange följande rader. Använd samma valuta genomgående.
+Börja med **1000** och ange följande rader. Använd samma valuta genomgående.
 
 ```text
 1100 900

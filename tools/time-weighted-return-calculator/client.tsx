@@ -31,6 +31,17 @@ export default function TimeWeightedReturnCalculator({
     m[problem.kind].replace("{line}", problem.line.toLocaleString(lang))
   const id = useId()
   const first = useRef<HTMLInputElement>(null)
+  const entries = useRef<HTMLTextAreaElement>(null)
+  function selectLine(line: number) {
+    const field = entries.current!
+    const lines = field.value.split("\n")
+    const start = lines.slice(0, line - 1).join("\n").length + Number(line > 1)
+    field.focus()
+    field.setSelectionRange(start, start + lines[line - 1]!.length)
+    const height = parseFloat(getComputedStyle(field).lineHeight)
+    field.scrollTop = (line - 0.5) * height - field.clientHeight / 2
+    field.scrollLeft = 0
+  }
   const copy = result
     ? [
         ...(["rate", ...details] as const).map((k) => m[k] + "\t" + result[k]),
@@ -85,6 +96,8 @@ export default function TimeWeightedReturnCalculator({
           {m.rows}
         </label>
         <Textarea
+          ref={entries}
+          wrap="off"
           id={id}
           dir="ltr"
           className="field-sizing-fixed h-32 font-mono text-base leading-7"
@@ -95,13 +108,23 @@ export default function TimeWeightedReturnCalculator({
           aria-invalid={!!error}
           aria-describedby={id + (error ? "error" : "hint")}
         />
-        {error && (
+        {problem && (
           <p
             id={id + "error"}
             role="alert"
             className="text-sm text-destructive"
           >
-            {error}
+            {problem.line ? (
+              <button
+                type="button"
+                className="min-h-11 cursor-pointer text-start underline underline-offset-4"
+                onClick={() => selectLine(problem.line)}
+              >
+                {error}
+              </button>
+            ) : (
+              error
+            )}
           </p>
         )}
         <p id={id + "hint"} className="text-sm text-muted-foreground">

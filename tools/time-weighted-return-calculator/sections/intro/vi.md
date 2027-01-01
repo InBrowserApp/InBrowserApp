@@ -6,7 +6,7 @@ Nhập riêng số dư ban đầu. Dán hai cột dữ liệu theo thứ tự th
 
 ## Ví dụ có cả nộp và rút tiền
 
-Bắt đầu với số dư 1.000 và nhập các dòng sau, dùng cùng một loại tiền tệ.
+Bắt đầu với số dư 1000 và nhập các dòng sau, dùng cùng một loại tiền tệ.
 
 ```text
 1100 900

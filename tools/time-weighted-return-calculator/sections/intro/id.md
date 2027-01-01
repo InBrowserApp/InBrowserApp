@@ -6,7 +6,7 @@ Masukkan saldo awal secara terpisah. Tempel dua kolom secara kronologis tanpa ju
 
 ## Contoh setoran dan penarikan
 
-Mulai dengan **1.000** dalam satu mata uang dan masukkan baris berikut.
+Mulai dengan **1000** dalam satu mata uang dan masukkan baris berikut.
 
 ```text
 1100 900

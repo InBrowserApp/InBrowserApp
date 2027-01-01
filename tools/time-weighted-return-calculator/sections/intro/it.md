@@ -6,7 +6,7 @@ Inserisci il saldo iniziale a parte. Incolla due colonne in ordine cronologico s
 
 ## Esempio con un versamento e un prelievo
 
-Parti da **1.000** e inserisci queste righe usando sempre la stessa valuta.
+Parti da **1000** e inserisci queste righe usando sempre la stessa valuta.
 
 ```text
 1100 900

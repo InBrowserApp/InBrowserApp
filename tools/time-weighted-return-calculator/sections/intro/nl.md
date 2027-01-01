@@ -6,7 +6,7 @@ Vul de beginwaarde apart in. Plak twee kolommen in chronologische volgorde zonde
 
 ## Voorbeeld met een storting en een opname
 
-Begin met **1.000** en voer deze regels in. Gebruik steeds dezelfde valuta.
+Begin met **1000** en voer deze regels in. Gebruik steeds dezelfde valuta.
 
 ```text
 1100 900
