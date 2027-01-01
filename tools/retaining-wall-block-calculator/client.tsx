@@ -48,6 +48,7 @@ export default function RetainingWallBlockCalculator({
               ? "\u2066" + value + "\u2069"
               : value)
         )
+        .concat(m.note)
         .join("\n")
     : ""
   function field(key: Field, suffix: string) {

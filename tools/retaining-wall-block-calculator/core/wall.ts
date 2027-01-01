@@ -28,7 +28,7 @@ export function estimate(plan: Plan, system: System, lang: string) {
       .trim()
       .replace(/[０-９．，％]/g, (c) => c.normalize("NFKC"))
     if (!raw) return key === "waste" || key === "cap" ? new D(0) : undefined
-    const text = key === "waste" ? raw.replace(/^%\s*|[%٪]$/, "") : raw
+    const text = key === "waste" ? raw.replace(/^[%٪]\s*|[%٪]$/, "") : raw
     const parsed =
       text.length > 12 || /[eE]/.test(text)
         ? null
@@ -56,8 +56,13 @@ export function estimate(plan: Plan, system: System, lang: string) {
   const per = run.div(width).ceil()
   const courses = height.plus(depth).div(rise).ceil()
   const bare = per.times(courses)
-  const format = new Intl.NumberFormat(lang, { maximumFractionDigits: 12 })
-  const show = (n: Decimal) => format.format(n.toFixed() as `${number}`)
+  const format = new Intl.NumberFormat(lang)
+  const dimension = new Intl.NumberFormat(lang, {
+    useGrouping: false,
+    maximumFractionDigits: 12,
+  })
+  const show = (n: Decimal, formatter = format) =>
+    formatter.format(n.toFixed() as `${number}`)
   const order = (n: Decimal) => show(n.times(waste.plus(100)).div(100).ceil())
   return {
     errors,
@@ -67,7 +72,7 @@ export function estimate(plan: Plan, system: System, lang: string) {
       per: show(per),
       courses: show(courses),
       bare: show(bare),
-      actual: show(courses.times(rise).minus(depth)),
+      actual: show(courses.times(rise).minus(depth), dimension),
     },
   }
 }

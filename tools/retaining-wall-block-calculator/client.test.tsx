@@ -88,3 +88,21 @@ test("keeps plans separate and drops stale quantities after editing", () => {
   render(<Client lang="ar" messages={m} />)
   expect(screen.getByText(m.order)).toBeTruthy()
 })
+
+test.each(["de", "fr", "en", "ar"])(
+  "accepts the displayed height as input in %s",
+  (lang) => {
+    const plan = {
+      ...example("metric", lang),
+      height: "1200",
+      waste: lang === "ar" ? "٪٥" : "5",
+    }
+    const before = estimate(plan, "metric", lang).result!
+    expect(before.actual).toBe(
+      new Intl.NumberFormat(lang, { useGrouping: false }).format(1250)
+    )
+    expect(
+      estimate({ ...plan, height: before.actual }, "metric", lang).result
+    ).toEqual(before)
+  }
+)
