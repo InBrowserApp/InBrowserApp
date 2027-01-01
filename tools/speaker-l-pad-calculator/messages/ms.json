@@ -1,0 +1,23 @@
+{
+  "design": "Kira nilai perintang",
+  "check": "Semak perintang",
+  "load": "Impedans pemacu",
+  "loss": "Pengecilan isyarat",
+  "power": "Kuasa masuk ke L-pad",
+  "series": "Perintang siri",
+  "shunt": "Perintang selari dengan pemacu",
+  "input": "Impedans masukan",
+  "driver": "Pemacu",
+  "heat": "Agihan kuasa",
+  "circuit": "Pendawaian L-pad",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "reset": "Tetapkan semula contoh",
+  "badLoad": "Masukkan impedans antara 1 hingga 100 Ω.",
+  "badLoss": "Masukkan nilai pengecilan positif antara 0.1 hingga 60 dB.",
+  "badPower": "Masukkan kuasa yang sampai ke L-pad antara 0.01 hingga 10000 W.",
+  "badResistor": "Masukkan rintangan antara 0.001 hingga 10000 Ω.",
+  "empty": "Isi semua medan untuk mengira nilai litar.",
+  "note": "Gunakan kuasa yang masuk ke litar ini, bukan kadaran kuasa penuh penguat. Nilai dalam watt bagi setiap perintang menunjukkan kuasa yang dilesapkan sebagai haba. Sediakan margin keselamatan semasa memilih kadaran kuasa perintang."
+}

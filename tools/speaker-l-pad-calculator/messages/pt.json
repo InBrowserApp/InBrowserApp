@@ -1,0 +1,23 @@
+{
+  "design": "Calcular resistores",
+  "check": "Verificar resistores",
+  "load": "Impedância do alto-falante",
+  "loss": "Atenuação",
+  "power": "Potência na entrada do L-pad",
+  "series": "Resistor em série",
+  "shunt": "Resistor em paralelo",
+  "input": "Impedância de entrada",
+  "driver": "Alto-falante",
+  "heat": "Distribuição de potência",
+  "circuit": "Ligação do L-pad",
+  "copy": "Copiar resultados",
+  "copied": "Resultados copiados",
+  "failed": "Falha ao copiar",
+  "reset": "Restaurar exemplo",
+  "badLoad": "Informe uma impedância de 1 a 100 Ω.",
+  "badLoss": "Informe uma atenuação positiva de 0,1 a 60 dB.",
+  "badPower": "Informe a potência que chega ao L-pad, de 0,01 a 10000 W.",
+  "badResistor": "Informe uma resistência de 0,001 a 10000 Ω.",
+  "empty": "Preencha todos os campos para calcular os valores do circuito.",
+  "note": "Use a potência que chega ao L-pad em vez da potência nominal total do amplificador. Os valores em watts de cada resistor indicam a potência dissipada em forma de calor. Deixe uma margem de segurança ao escolher a potência nominal."
+}

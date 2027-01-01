@@ -1,0 +1,23 @@
+{
+  "design": "Dirençleri hesapla",
+  "check": "Dirençleri kontrol et",
+  "load": "Sürücü empedansı",
+  "loss": "Zayıflama",
+  "power": "L-pad giriş gücü",
+  "series": "Seri direnç",
+  "shunt": "Sürücüye paralel direnç",
+  "input": "Giriş empedansı",
+  "driver": "Sürücü",
+  "heat": "Güç dağılımı",
+  "circuit": "L-pad bağlantı şeması",
+  "copy": "Sonuçları kopyala",
+  "copied": "Kopyalandı",
+  "failed": "Kopyalanamadı",
+  "reset": "Örneği sıfırla",
+  "badLoad": "1 ile 100 Ω arasında bir empedans girin.",
+  "badLoss": "0,1 ile 60 dB arasında pozitif bir zayıflama değeri girin.",
+  "badPower": "L-pad girişine ulaşan gücü 0,01 ile 10000 W arasında bir değer olarak girin.",
+  "badResistor": "0,001 ile 10000 Ω arasında bir direnç değeri girin.",
+  "empty": "Devreyi hesaplamak için tüm alanları doldurun.",
+  "note": "Amplifikatörün toplam anma gücü yerine L-pad girişine ulaşan gücü kullanın. Dirençler için watt cinsinden gösterilen değerler ısıya dönüşen gücü belirtir. Dirençlerin anma gücünü seçerken güvenlik payı bırakın."
+}

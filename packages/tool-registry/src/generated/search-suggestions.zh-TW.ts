@@ -7124,6 +7124,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "喇叭 L 型衰減器計算機（L-Pad）",
+    slug: "speaker-l-pad-calculator",
+  },
+  {
+    category: "audio",
     name: "喇叭聲壓級計算機",
     slug: "speaker-spl-calculator",
   },

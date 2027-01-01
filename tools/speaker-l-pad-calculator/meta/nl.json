@@ -1,0 +1,4 @@
+{
+  "name": "L-pad berekenen voor luidsprekers",
+  "description": "Bereken de serie- en parallelweerstand voor een L-pad bij een luidsprekerunit of tweeter. Controleer demping in dB, ingangsimpedantie en vermogensverlies met eigen weerstanden."
+}

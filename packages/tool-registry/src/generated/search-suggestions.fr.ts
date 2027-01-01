@@ -7124,6 +7124,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Calculateur d’atténuateur L-pad pour haut-parleur",
+    slug: "speaker-l-pad-calculator",
+  },
+  {
+    category: "audio",
     name: "Calculateur SPL pour enceinte",
     slug: "speaker-spl-calculator",
   },

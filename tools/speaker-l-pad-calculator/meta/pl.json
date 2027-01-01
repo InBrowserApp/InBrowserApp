@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator tłumika L-pad do głośnika",
+  "description": "Oblicz wartości rezystorów szeregowego i równoległego w tłumiku L-pad do głośnika wysokotonowego. Sprawdź tłumienie w dB, impedancję wejściową i straty mocy dla własnych rezystorów."
+}

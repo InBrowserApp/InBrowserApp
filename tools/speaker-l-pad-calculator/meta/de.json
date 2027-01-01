@@ -1,0 +1,4 @@
+{
+  "name": "L-Pad-Rechner für Lautsprecherchassis",
+  "description": "Berechne Reihen- und Parallelwiderstand für ein L-Pad am Hochtöner. Prüfe Dämpfung in dB, Eingangsimpedanz und Verlustleistung mit eigenen Widerstandswerten."
+}

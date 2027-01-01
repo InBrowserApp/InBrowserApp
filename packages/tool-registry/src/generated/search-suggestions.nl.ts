@@ -7124,6 +7124,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "L-pad berekenen voor luidsprekers",
+    slug: "speaker-l-pad-calculator",
+  },
+  {
+    category: "audio",
     name: "Luidspreker-SPL berekenen",
     slug: "speaker-spl-calculator",
   },

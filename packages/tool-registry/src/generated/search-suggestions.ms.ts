@@ -7124,6 +7124,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Kalkulator L-Pad Pembesar Suara",
+    slug: "speaker-l-pad-calculator",
+  },
+  {
+    category: "audio",
     name: "Kalkulator SPL Pembesar Suara",
     slug: "speaker-spl-calculator",
   },

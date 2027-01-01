@@ -1,0 +1,23 @@
+{
+  "design": "Widerstände berechnen",
+  "check": "Widerstände prüfen",
+  "load": "Impedanz des Chassis",
+  "loss": "Dämpfung",
+  "power": "Eingangsleistung am L-Pad",
+  "series": "Reihenwiderstand",
+  "shunt": "Widerstand parallel zum Chassis",
+  "input": "Eingangsimpedanz",
+  "driver": "Chassis",
+  "heat": "Leistungsverteilung",
+  "circuit": "L-Pad-Schaltbild",
+  "copy": "Ergebnisse kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen",
+  "reset": "Beispiel zurücksetzen",
+  "badLoad": "Gib eine Impedanz von 1 bis 100 Ω ein.",
+  "badLoss": "Gib die Dämpfung als positiven Wert von 0,1 bis 60 dB ein.",
+  "badPower": "Gib die Leistung am Eingang des L-Pads von 0,01 bis 10000 W ein.",
+  "badResistor": "Gib einen Widerstand von 0,001 bis 10000 Ω ein.",
+  "empty": "Fülle alle Felder aus, um die Schaltung zu berechnen.",
+  "note": "Gib die Leistung an, die tatsächlich am L-Pad ankommt. Die volle Nennleistung des Verstärkers kann davon abweichen. Die Wattangaben der Widerstände zeigen die Wärmeverluste. Wähle die Belastbarkeit mit Sicherheitsreserve."
+}

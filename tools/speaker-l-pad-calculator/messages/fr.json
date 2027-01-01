@@ -1,0 +1,23 @@
+{
+  "design": "Calculer les résistances",
+  "check": "Vérifier les résistances",
+  "load": "Impédance du haut-parleur",
+  "loss": "Atténuation",
+  "power": "Puissance à l’entrée du L-pad",
+  "series": "Résistance en série",
+  "shunt": "Résistance en parallèle",
+  "input": "Impédance d’entrée",
+  "driver": "Haut-parleur",
+  "heat": "Répartition de la puissance",
+  "circuit": "Câblage du L-pad",
+  "copy": "Copier les résultats",
+  "copied": "Résultats copiés",
+  "failed": "Échec de la copie",
+  "reset": "Rétablir l’exemple",
+  "badLoad": "Saisissez une impédance de 1 à 100 Ω.",
+  "badLoss": "Saisissez une atténuation positive de 0,1 à 60 dB.",
+  "badPower": "Saisissez la puissance à l’entrée du L-pad, de 0,01 à 10000 W.",
+  "badResistor": "Saisissez une résistance de 0,001 à 10000 Ω.",
+  "empty": "Remplissez tous les champs pour calculer les valeurs du circuit.",
+  "note": "Utilisez la puissance qui arrive au L-pad plutôt que la puissance nominale totale de l’amplificateur. Les watts affichés pour chaque résistance indiquent la puissance dissipée en chaleur. Prévoyez une marge de sécurité pour choisir la puissance nominale."
+}

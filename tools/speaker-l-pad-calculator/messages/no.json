@@ -1,0 +1,23 @@
+{
+  "design": "Beregn motstander",
+  "check": "Sjekk motstander",
+  "load": "Elementets impedans",
+  "loss": "Demping",
+  "power": "Effekt inn på L-leddet",
+  "series": "Seriemotstand",
+  "shunt": "Motstand parallelt med elementet",
+  "input": "Inngangsimpedans",
+  "driver": "Element",
+  "heat": "Effektfordeling",
+  "circuit": "Koblingsskjema for L-ledd",
+  "copy": "Kopier resultater",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke kopiere",
+  "reset": "Tilbakestill eksempelet",
+  "badLoad": "Oppgi en impedans fra 1 til 100 Ω.",
+  "badLoss": "Oppgi dempingen som en positiv verdi fra 0,1 til 60 dB.",
+  "badPower": "Oppgi effekten inn på L-leddet, fra 0,01 til 10000 W.",
+  "badResistor": "Oppgi en motstand fra 0,001 til 10000 Ω.",
+  "empty": "Fyll ut alle feltene for å beregne kretsen.",
+  "note": "Bruk effekten som når L-leddet. Den kan avvike fra forsterkerens fulle merkeeffekt. Wattverdiene for motstandene viser hvor mye effekt som blir til varme. Velg motstander som tåler mer enn beregnet effekttap."
+}

@@ -131010,6 +131010,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "speaker-l-pad-calculator",
+    language: "ar",
+  },
+  {
+    slug: "speaker-l-pad-calculator",
+    language: "de",
+  },
+  {
+    slug: "speaker-l-pad-calculator",
+    language: "en",
+  },
+  {
+    slug: "speaker-l-pad-calculator",
+    language: "es",
+  },
+  {
+    slug: "speaker-l-pad-calculator",
+    language: "fr",
+  },
+  {
+    slug: "speaker-l-pad-calculator",
+    language: "he",
+  },
+  {
+    slug: "speaker-l-pad-calculator",
+    language: "hi",
+  },
+  {
+    slug: "speaker-l-pad-calculator",
+    language: "id",
+  },
+  {
+    slug: "speaker-l-pad-calculator",
+    language: "it",
+  },
+  {
+    slug: "speaker-l-pad-calculator",
+    language: "ja",
+  },
+  {
+    slug: "speaker-l-pad-calculator",
+    language: "ko",
+  },
+  {
+    slug: "speaker-l-pad-calculator",
+    language: "ms",
+  },
+  {
+    slug: "speaker-l-pad-calculator",
+    language: "nl",
+  },
+  {
+    slug: "speaker-l-pad-calculator",
+    language: "no",
+  },
+  {
+    slug: "speaker-l-pad-calculator",
+    language: "pl",
+  },
+  {
+    slug: "speaker-l-pad-calculator",
+    language: "pt",
+  },
+  {
+    slug: "speaker-l-pad-calculator",
+    language: "ru",
+  },
+  {
+    slug: "speaker-l-pad-calculator",
+    language: "sv",
+  },
+  {
+    slug: "speaker-l-pad-calculator",
+    language: "th",
+  },
+  {
+    slug: "speaker-l-pad-calculator",
+    language: "tr",
+  },
+  {
+    slug: "speaker-l-pad-calculator",
+    language: "vi",
+  },
+  {
+    slug: "speaker-l-pad-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "speaker-l-pad-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "speaker-spl-calculator",
     language: "ar",
   },

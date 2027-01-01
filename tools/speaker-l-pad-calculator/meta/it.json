@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore di attenuatori L-pad per altoparlanti",
+  "description": "Calcola le resistenze in serie e in parallelo di un L-pad per altoparlanti o tweeter. Verifica l’attenuazione in dB, l’impedenza d’ingresso e la potenza dissipata con i tuoi valori."
+}

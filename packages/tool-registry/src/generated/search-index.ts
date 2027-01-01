@@ -186007,6 +186007,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "speaker-l-pad-calculator",
+    category: "audio",
+    secondaryCategories: ["science"],
+    icon: "volume-2",
+    tags: [
+      "L-pad calculator",
+      "L pad attenuator",
+      "speaker attenuation",
+      "tweeter resistor",
+      "impedance",
+      "power dissipation",
+      "dB",
+      "passive crossover",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مخفّض L-Pad للسماعات",
+        description:
+          "احسب قيمتي مقاومتي التوالي والتوازي لمخفّض L-Pad للسماعة أو التويتر. أدخل قيم المقاومات لديك للتحقق من التوهين بالديسيبل ومعاوقة الدخل والقدرة المبدّدة.",
+      },
+      de: {
+        name: "L-Pad-Rechner für Lautsprecherchassis",
+        description:
+          "Berechne Reihen- und Parallelwiderstand für ein L-Pad am Hochtöner. Prüfe Dämpfung in dB, Eingangsimpedanz und Verlustleistung mit eigenen Widerstandswerten.",
+      },
+      en: {
+        name: "Speaker L-Pad Calculator",
+        description:
+          "Calculate series and parallel resistors for a speaker or tweeter L-pad. Check attenuation in dB, input impedance and power dissipation with your own resistor values.",
+      },
+      es: {
+        name: "Calculadora de atenuador L-pad para altavoces",
+        description:
+          "Calcula las resistencias en serie y en paralelo de un L-pad para altavoces o tweeters. Comprueba la atenuación en dB, la impedancia de entrada y la potencia disipada con tus propios valores.",
+      },
+      fr: {
+        name: "Calculateur d’atténuateur L-pad pour haut-parleur",
+        description:
+          "Calculez les résistances en série et en parallèle d’un L-pad pour haut-parleur ou tweeter. Vérifiez l’atténuation en dB, l’impédance d’entrée et la puissance dissipée avec vos propres valeurs.",
+      },
+      he: {
+        name: "מחשבון L-Pad לרמקולים",
+        description:
+          "חשבו את ערכי הנגד הטורי והנגד המקביל במנחת L-Pad לרמקול או לטוויטר. הזינו ערכי נגדים משלכם כדי לבדוק הנחתה בדציבלים, עכבת כניסה ופיזור הספק.",
+      },
+      hi: {
+        name: "स्पीकर L-Pad कैलकुलेटर",
+        description:
+          "स्पीकर या ट्वीटर के L-Pad के लिए सीरीज़ और पैरेलल रेज़िस्टर के मान निकालें। अपने रेज़िस्टर के मान डालकर dB में एटेन्यूएशन, इनपुट प्रतिबाधा और ऊष्मा के रूप में खर्च होने वाली पावर जाँचें।",
+      },
+      id: {
+        name: "Kalkulator L-Pad Speaker",
+        description:
+          "Hitung nilai resistor seri dan paralel untuk L-pad speaker atau tweeter. Periksa redaman dalam dB, impedansi masukan, dan disipasi daya dengan nilai resistor Anda sendiri.",
+      },
+      it: {
+        name: "Calcolatore di attenuatori L-pad per altoparlanti",
+        description:
+          "Calcola le resistenze in serie e in parallelo di un L-pad per altoparlanti o tweeter. Verifica l’attenuazione in dB, l’impedenza d’ingresso e la potenza dissipata con i tuoi valori.",
+      },
+      ja: {
+        name: "スピーカー用L型アッテネーター計算機",
+        description:
+          "ツイーターなどのスピーカーユニット用にLパッドの直列・並列抵抗値を計算。手持ちの抵抗値から減衰量（dB）、入力インピーダンス、抵抗の消費電力も確認できます。",
+      },
+      ko: {
+        name: "스피커 L패드 감쇠기 계산기",
+        description:
+          "트위터 등 스피커 유닛에 쓰는 L패드의 직렬 및 병렬 저항값을 계산하세요. 보유한 저항값을 입력해 감쇠량(dB), 입력 임피던스, 저항의 소비 전력도 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator L-Pad Pembesar Suara",
+        description:
+          "Kira nilai perintang siri dan selari bagi L-pad pembesar suara atau tweeter. Semak pengecilan isyarat dalam dB, impedans masukan dan pelesapan kuasa dengan nilai perintang anda sendiri.",
+      },
+      nl: {
+        name: "L-pad berekenen voor luidsprekers",
+        description:
+          "Bereken de serie- en parallelweerstand voor een L-pad bij een luidsprekerunit of tweeter. Controleer demping in dB, ingangsimpedantie en vermogensverlies met eigen weerstanden.",
+      },
+      no: {
+        name: "L-pad-kalkulator for høyttalerelementer",
+        description:
+          "Beregn serie- og parallellmotstand for et L-ledd til et diskantelement. Sjekk demping i dB, inngangsimpedans og effekttap med egne motstandsverdier.",
+      },
+      pl: {
+        name: "Kalkulator tłumika L-pad do głośnika",
+        description:
+          "Oblicz wartości rezystorów szeregowego i równoległego w tłumiku L-pad do głośnika wysokotonowego. Sprawdź tłumienie w dB, impedancję wejściową i straty mocy dla własnych rezystorów.",
+      },
+      pt: {
+        name: "Calculadora de atenuador L-pad para alto-falantes",
+        description:
+          "Calcule os resistores em série e em paralelo de um L-pad para alto-falantes ou tweeters. Confira a atenuação em dB, a impedância de entrada e a potência dissipada com seus próprios valores.",
+      },
+      ru: {
+        name: "Калькулятор L-аттенюатора для динамика",
+        description:
+          "Рассчитайте последовательный и параллельный резисторы L-pad для динамика или твитера. Проверьте ослабление в дБ, входной импеданс и рассеиваемую мощность для своих номиналов.",
+      },
+      sv: {
+        name: "L-pad-kalkylator för högtalarelement",
+        description:
+          "Beräkna serie- och parallellmotstånd för en L-pad till ett diskantelement. Kontrollera dämpning i dB, ingångsimpedans och effektförlust med egna motståndsvärden.",
+      },
+      th: {
+        name: "เครื่องคำนวณวงจรลดทอน L-Pad สำหรับลำโพง",
+        description:
+          "คำนวณค่าตัวต้านทานอนุกรมและขนานในวงจร L-Pad สำหรับทวีตเตอร์หรือดอกลำโพงอื่น ๆ ใช้ค่าตัวต้านทานที่มีเพื่อตรวจสอบการลดทอนเป็น dB อิมพีแดนซ์ขาเข้า และกำลังไฟที่สูญเสียเป็นความร้อน",
+      },
+      tr: {
+        name: "Hoparlör L-Pad Hesaplayıcı",
+        description:
+          "Hoparlör sürücüsü veya tweeter için L-pad devresinin seri ve paralel dirençlerini hesaplayın. Kendi direnç değerlerinizle zayıflamayı (dB), giriş empedansını ve güç kaybını kontrol edin.",
+      },
+      vi: {
+        name: "Công cụ tính mạch giảm âm L-Pad cho loa",
+        description:
+          "Tính điện trở nối tiếp và song song cho mạch L-Pad của loa treble hoặc củ loa khác. Nhập giá trị điện trở có sẵn để kiểm tra độ suy hao theo dB, trở kháng đầu vào và công suất tiêu tán.",
+      },
+      "zh-CN": {
+        name: "扬声器 L 型衰减器计算器（L-Pad）",
+        description:
+          "计算高音等扬声器单元所需的 L 型衰减器串联和并联电阻值。也可输入已有电阻的阻值，核算衰减量（dB）、输入阻抗和电阻耗散功率。",
+      },
+      "zh-TW": {
+        name: "喇叭 L 型衰減器計算機（L-Pad）",
+        description:
+          "計算高音等喇叭單體的 L 型衰減器所需的串聯與並聯電阻值。也可輸入手邊的電阻值，檢查衰減量（dB）、輸入阻抗及電阻消耗功率。",
+      },
+    },
+  },
+  {
     slug: "speaker-spl-calculator",
     category: "audio",
     secondaryCategories: ["science"],

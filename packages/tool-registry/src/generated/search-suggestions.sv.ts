@@ -7124,6 +7124,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "L-pad-kalkylator för högtalarelement",
+    slug: "speaker-l-pad-calculator",
+  },
+  {
+    category: "audio",
     name: "SPL-kalkylator för högtalare",
     slug: "speaker-spl-calculator",
   },

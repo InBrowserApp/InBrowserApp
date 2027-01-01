@@ -7124,6 +7124,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "L-Pad-Rechner für Lautsprecherchassis",
+    slug: "speaker-l-pad-calculator",
+  },
+  {
+    category: "audio",
     name: "Lautsprecher-Schalldruckrechner",
     slug: "speaker-spl-calculator",
   },

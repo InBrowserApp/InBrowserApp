@@ -1431,6 +1431,7 @@
     "@tool/sourdough-starter-calculator": "workspace:*",
     "@tool/spaced-repetition-schedule-generator": "workspace:*",
     "@tool/speaker-crossover-calculator": "workspace:*",
+    "@tool/speaker-l-pad-calculator": "workspace:*",
     "@tool/speaker-spl-calculator": "workspace:*",
     "@tool/specific-heat-calculator": "workspace:*",
     "@tool/speed-distance-time-calculator": "workspace:*",

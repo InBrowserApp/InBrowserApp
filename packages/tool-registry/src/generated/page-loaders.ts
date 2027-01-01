@@ -1880,6 +1880,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/spaced-repetition-schedule-generator/page"),
   "speaker-crossover-calculator": () =>
     import("@tool/speaker-crossover-calculator/page"),
+  "speaker-l-pad-calculator": () =>
+    import("@tool/speaker-l-pad-calculator/page"),
   "speaker-spl-calculator": () => import("@tool/speaker-spl-calculator/page"),
   "specific-heat-calculator": () =>
     import("@tool/specific-heat-calculator/page"),
