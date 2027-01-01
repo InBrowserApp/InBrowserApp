@@ -5884,6 +5884,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator Waktu Operasi Pompa Kolam Renang",
+    slug: "pool-pump-run-time-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator Garam Kolam Renang",
     slug: "pool-salt-calculator",
   },

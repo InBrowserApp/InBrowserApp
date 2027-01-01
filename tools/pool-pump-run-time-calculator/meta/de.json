@@ -1,0 +1,4 @@
+{
+  "name": "Laufzeit der Poolpumpe berechnen",
+  "description": "Berechne die Umwälzzeit aus Poolvolumen und gemessenem Durchfluss. Plane eine feste Laufzeit bei anderer Drehzahl ein und sieh, wie viele Stunden und Minuten noch fehlen."
+}

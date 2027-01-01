@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del tempo di filtrazione della piscina",
+  "description": "Calcola il tempo di ricircolo dal volume della piscina e dalla portata misurata. Includi un intervallo fisso a un’altra velocità per sapere quante ore e minuti restano."
+}

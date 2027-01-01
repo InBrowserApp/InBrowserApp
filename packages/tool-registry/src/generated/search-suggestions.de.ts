@@ -5884,6 +5884,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Laufzeit der Poolpumpe berechnen",
+    slug: "pool-pump-run-time-calculator",
+  },
+  {
+    category: "math",
     name: "Pool-Salzrechner",
     slug: "pool-salt-calculator",
   },

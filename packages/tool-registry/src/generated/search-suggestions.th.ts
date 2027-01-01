@@ -5884,6 +5884,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "เครื่องคำนวณเวลาเปิดปั๊มสระว่ายน้ำ",
+    slug: "pool-pump-run-time-calculator",
+  },
+  {
+    category: "math",
     name: "เครื่องคำนวณปริมาณเกลือสระว่ายน้ำ",
     slug: "pool-salt-calculator",
   },

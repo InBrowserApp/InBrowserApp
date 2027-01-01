@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de horas de filtración de la piscina",
+  "description": "Calcula el tiempo de recirculación según el volumen de la piscina y el caudal medido. Incluye un periodo fijo a otra velocidad y consulta cuántas horas y minutos faltan."
+}

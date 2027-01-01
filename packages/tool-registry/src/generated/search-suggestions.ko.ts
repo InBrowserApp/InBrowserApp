@@ -5884,6 +5884,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "수영장 순환 펌프 가동 시간 계산기",
+    slug: "pool-pump-run-time-calculator",
+  },
+  {
+    category: "math",
     name: "수영장 소금 투입량 계산기",
     slug: "pool-salt-calculator",
   },

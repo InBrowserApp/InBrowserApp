@@ -5884,6 +5884,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator czasu pracy pompy basenowej",
+    slug: "pool-pump-run-time-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator soli do basenu",
     slug: "pool-salt-calculator",
   },

@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna poolpumpens drifttid",
+  "description": "Beräkna omsättningstiden utifrån poolvolym och uppmätt flöde. Räkna med en fast körning vid ett annat varvtal och se hur många timmar och minuter som återstår."
+}

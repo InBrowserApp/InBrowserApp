@@ -5884,6 +5884,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Beregn driftstid for bassengpumpen",
+    slug: "pool-pump-run-time-calculator",
+  },
+  {
+    category: "math",
     name: "Saltkalkulator for basseng",
     slug: "pool-salt-calculator",
   },

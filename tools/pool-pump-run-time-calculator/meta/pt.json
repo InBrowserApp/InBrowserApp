@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de tempo de filtragem da piscina",
+  "description": "Calcule o tempo de circulação pelo volume da piscina e pela vazão medida da bomba. Inclua um período fixo em outra velocidade e veja quantas horas e minutos faltam."
+}

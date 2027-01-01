@@ -5884,6 +5884,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Draaitijd van je zwembadpomp berekenen",
+    slug: "pool-pump-run-time-calculator",
+  },
+  {
+    category: "math",
     name: "Zwembadzout berekenen",
     slug: "pool-salt-calculator",
   },

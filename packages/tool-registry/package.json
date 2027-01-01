@@ -1183,6 +1183,7 @@
     "@tool/polygon-area-perimeter-calculator": "workspace:*",
     "@tool/polyline-encoder-decoder": "workspace:*",
     "@tool/pomodoro-timer": "workspace:*",
+    "@tool/pool-pump-run-time-calculator": "workspace:*",
     "@tool/pool-salt-calculator": "workspace:*",
     "@tool/pool-volume-calculator": "workspace:*",
     "@tool/port-number-lookup": "workspace:*",

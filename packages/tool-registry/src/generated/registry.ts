@@ -158629,6 +158629,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "pool-pump-run-time-calculator",
+    category: "math",
+    icon: "waves-ladder",
+    tags: [
+      "pool pump run time calculator",
+      "pool turnover time",
+      "pool pump runtime",
+      "swimming pool circulation",
+      "variable speed pump",
+      "filtration time",
+      "GPM",
+      "pool timer",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مدة تشغيل مضخة المسبح",
+        description:
+          "احسب زمن دورة ترشيح مياه المسبح من حجم الماء ومعدل التدفق المقاس. أضف فترة تشغيل محددة بسرعة أخرى لمعرفة الوقت المتبقي بالساعات والدقائق.",
+      },
+      de: {
+        name: "Laufzeit der Poolpumpe berechnen",
+        description:
+          "Berechne die Umwälzzeit aus Poolvolumen und gemessenem Durchfluss. Plane eine feste Laufzeit bei anderer Drehzahl ein und sieh, wie viele Stunden und Minuten noch fehlen.",
+      },
+      en: {
+        name: "Pool Pump Run Time Calculator",
+        description:
+          "Calculate pool turnover time from pool volume and measured pump flow. Include a fixed run at another speed and see how many hours and minutes remain.",
+      },
+      es: {
+        name: "Calculadora de horas de filtración de la piscina",
+        description:
+          "Calcula el tiempo de recirculación según el volumen de la piscina y el caudal medido. Incluye un periodo fijo a otra velocidad y consulta cuántas horas y minutos faltan.",
+      },
+      fr: {
+        name: "Calculateur de temps de filtration de piscine",
+        description:
+          "Calculez la durée d’un cycle de filtration selon le volume du bassin et le débit mesuré. Ajoutez une plage fixe à une autre vitesse pour obtenir le temps restant en heures et minutes.",
+      },
+      he: {
+        name: "מחשבון זמן הפעלת משאבת בריכה",
+        description:
+          "חשבו את משך מחזור הסחרור לפי נפח המים בבריכה וספיקת המשאבה שנמדדה. כללו זמן הפעלה קבוע במהירות אחרת ובדקו כמה שעות ודקות נותרו.",
+      },
+      hi: {
+        name: "स्विमिंग पूल पंप रन टाइम कैलकुलेटर",
+        description:
+          "पूल में पानी के आयतन और पंप की मापी गई प्रवाह दर से एक चक्र का समय निकालें। दूसरी गति पर पंप चलाने का तय समय जोड़कर देखें कि कितने घंटे और मिनट बाकी हैं।",
+      },
+      id: {
+        name: "Kalkulator Waktu Operasi Pompa Kolam Renang",
+        description:
+          "Hitung waktu satu siklus sirkulasi dari volume kolam dan debit pompa terukur. Sertakan jadwal tetap pada kecepatan lain untuk melihat sisa waktu dalam jam dan menit.",
+      },
+      it: {
+        name: "Calcolatore del tempo di filtrazione della piscina",
+        description:
+          "Calcola il tempo di ricircolo dal volume della piscina e dalla portata misurata. Includi un intervallo fisso a un’altra velocità per sapere quante ore e minuti restano.",
+      },
+      ja: {
+        name: "プール循環ポンプの運転時間計算機",
+        description:
+          "プールの水量とポンプの実測流量から、1回の循環にかかる時間を計算。別の回転数で運転する予定時間を含めて、あと何時間何分必要かを確認できます。",
+      },
+      ko: {
+        name: "수영장 순환 펌프 가동 시간 계산기",
+        description:
+          "수영장 물의 양과 펌프의 실측 유량으로 1회 순환 시간을 계산하세요. 다른 회전 속도로 가동할 시간을 반영해 몇 시간 몇 분 더 가동해야 하는지 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Tempoh Operasi Pam Kolam Renang",
+        description:
+          "Kira masa satu kitaran peredaran air berdasarkan isi padu kolam dan kadar aliran pam yang diukur. Sertakan tempoh tetap pada kelajuan lain untuk melihat baki jam dan minit.",
+      },
+      nl: {
+        name: "Draaitijd van je zwembadpomp berekenen",
+        description:
+          "Bereken met de zwembadinhoud en het gemeten debiet hoe lang één circulatie duurt. Plan een vaste draaitijd op een ander toerental en bekijk hoeveel uur en minuten nog nodig zijn.",
+      },
+      no: {
+        name: "Beregn driftstid for bassengpumpen",
+        description:
+          "Beregn sirkulasjonstiden ut fra bassengvolum og målt vannføring. Ta med en fast driftsperiode ved et annet turtall og se hvor mange timer og minutter som gjenstår.",
+      },
+      pl: {
+        name: "Kalkulator czasu pracy pompy basenowej",
+        description:
+          "Oblicz czas jednego obiegu wody na podstawie objętości basenu i zmierzonego przepływu. Uwzględnij pracę na innych obrotach i sprawdź, ile godzin i minut pozostało.",
+      },
+      pt: {
+        name: "Calculadora de tempo de filtragem da piscina",
+        description:
+          "Calcule o tempo de circulação pelo volume da piscina e pela vazão medida da bomba. Inclua um período fixo em outra velocidade e veja quantas horas e minutos faltam.",
+      },
+      ru: {
+        name: "Калькулятор времени работы насоса бассейна",
+        description:
+          "Рассчитайте время одного цикла циркуляции по объёму бассейна и измеренному расходу воды. Учтите работу на другой скорости и узнайте, сколько часов и минут осталось.",
+      },
+      sv: {
+        name: "Beräkna poolpumpens drifttid",
+        description:
+          "Beräkna omsättningstiden utifrån poolvolym och uppmätt flöde. Räkna med en fast körning vid ett annat varvtal och se hur många timmar och minuter som återstår.",
+      },
+      th: {
+        name: "เครื่องคำนวณเวลาเปิดปั๊มสระว่ายน้ำ",
+        description:
+          "คำนวณเวลาหมุนเวียนน้ำหนึ่งรอบจากปริมาตรน้ำในสระและอัตราการไหลที่วัดได้ รวมช่วงที่ตั้งเวลาให้ปั๊มทำงานที่ความเร็วอื่น เพื่อดูว่าต้องเปิดเพิ่มอีกกี่ชั่วโมงกี่นาที",
+      },
+      tr: {
+        name: "Havuz Pompası Çalışma Süresi Hesaplama",
+        description:
+          "Havuz hacmi ve ölçülen pompa debisiyle sirkülasyon süresini hesaplayın. Başka bir hızda planlanan sabit süreyi ekleyip kaç saat ve dakika kaldığını görün.",
+      },
+      vi: {
+        name: "Công cụ tính thời gian chạy máy bơm hồ bơi",
+        description:
+          "Tính thời gian tuần hoàn một vòng từ thể tích nước trong hồ và lưu lượng bơm đo được. Tính cả thời gian đã lên lịch ở tốc độ khác để biết cần chạy thêm bao nhiêu giờ, phút.",
+      },
+      "zh-CN": {
+        name: "泳池水泵运行时间计算器",
+        description:
+          "根据泳池水量和水泵实测流量计算循环一次所需的时间。计入同一台泵在另一转速下的固定运行时段，查看每天还需运行几小时几分钟。",
+      },
+      "zh-TW": {
+        name: "泳池循環泵浦運轉時間計算機",
+        description:
+          "依泳池水量和泵浦實測流量，計算池水循環一次所需的時間。計入同一台泵浦以另一轉速固定運轉的時段，看看每天還要開幾小時幾分鐘。",
+      },
+    },
+    relatedTools: [
+      "pool-volume-calculator",
+      "electricity-cost-calculator",
+      "pipe-flow-rate-calculator",
+      "pool-salt-calculator",
+    ],
+  },
+  {
     slug: "pool-salt-calculator",
     category: "math",
     icon: "waves-ladder",
@@ -392650,6 +392788,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "stopwatch",
       "work-hours-calculator",
       "duration-calculator",
+    ],
+  },
+  "pool-pump-run-time-calculator": {
+    slug: "pool-pump-run-time-calculator",
+    category: "math",
+    icon: "waves-ladder",
+    tags: [
+      "pool pump run time calculator",
+      "pool turnover time",
+      "pool pump runtime",
+      "swimming pool circulation",
+      "variable speed pump",
+      "filtration time",
+      "GPM",
+      "pool timer",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة مدة تشغيل مضخة المسبح",
+        description:
+          "احسب زمن دورة ترشيح مياه المسبح من حجم الماء ومعدل التدفق المقاس. أضف فترة تشغيل محددة بسرعة أخرى لمعرفة الوقت المتبقي بالساعات والدقائق.",
+      },
+      de: {
+        name: "Laufzeit der Poolpumpe berechnen",
+        description:
+          "Berechne die Umwälzzeit aus Poolvolumen und gemessenem Durchfluss. Plane eine feste Laufzeit bei anderer Drehzahl ein und sieh, wie viele Stunden und Minuten noch fehlen.",
+      },
+      en: {
+        name: "Pool Pump Run Time Calculator",
+        description:
+          "Calculate pool turnover time from pool volume and measured pump flow. Include a fixed run at another speed and see how many hours and minutes remain.",
+      },
+      es: {
+        name: "Calculadora de horas de filtración de la piscina",
+        description:
+          "Calcula el tiempo de recirculación según el volumen de la piscina y el caudal medido. Incluye un periodo fijo a otra velocidad y consulta cuántas horas y minutos faltan.",
+      },
+      fr: {
+        name: "Calculateur de temps de filtration de piscine",
+        description:
+          "Calculez la durée d’un cycle de filtration selon le volume du bassin et le débit mesuré. Ajoutez une plage fixe à une autre vitesse pour obtenir le temps restant en heures et minutes.",
+      },
+      he: {
+        name: "מחשבון זמן הפעלת משאבת בריכה",
+        description:
+          "חשבו את משך מחזור הסחרור לפי נפח המים בבריכה וספיקת המשאבה שנמדדה. כללו זמן הפעלה קבוע במהירות אחרת ובדקו כמה שעות ודקות נותרו.",
+      },
+      hi: {
+        name: "स्विमिंग पूल पंप रन टाइम कैलकुलेटर",
+        description:
+          "पूल में पानी के आयतन और पंप की मापी गई प्रवाह दर से एक चक्र का समय निकालें। दूसरी गति पर पंप चलाने का तय समय जोड़कर देखें कि कितने घंटे और मिनट बाकी हैं।",
+      },
+      id: {
+        name: "Kalkulator Waktu Operasi Pompa Kolam Renang",
+        description:
+          "Hitung waktu satu siklus sirkulasi dari volume kolam dan debit pompa terukur. Sertakan jadwal tetap pada kecepatan lain untuk melihat sisa waktu dalam jam dan menit.",
+      },
+      it: {
+        name: "Calcolatore del tempo di filtrazione della piscina",
+        description:
+          "Calcola il tempo di ricircolo dal volume della piscina e dalla portata misurata. Includi un intervallo fisso a un’altra velocità per sapere quante ore e minuti restano.",
+      },
+      ja: {
+        name: "プール循環ポンプの運転時間計算機",
+        description:
+          "プールの水量とポンプの実測流量から、1回の循環にかかる時間を計算。別の回転数で運転する予定時間を含めて、あと何時間何分必要かを確認できます。",
+      },
+      ko: {
+        name: "수영장 순환 펌프 가동 시간 계산기",
+        description:
+          "수영장 물의 양과 펌프의 실측 유량으로 1회 순환 시간을 계산하세요. 다른 회전 속도로 가동할 시간을 반영해 몇 시간 몇 분 더 가동해야 하는지 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Tempoh Operasi Pam Kolam Renang",
+        description:
+          "Kira masa satu kitaran peredaran air berdasarkan isi padu kolam dan kadar aliran pam yang diukur. Sertakan tempoh tetap pada kelajuan lain untuk melihat baki jam dan minit.",
+      },
+      nl: {
+        name: "Draaitijd van je zwembadpomp berekenen",
+        description:
+          "Bereken met de zwembadinhoud en het gemeten debiet hoe lang één circulatie duurt. Plan een vaste draaitijd op een ander toerental en bekijk hoeveel uur en minuten nog nodig zijn.",
+      },
+      no: {
+        name: "Beregn driftstid for bassengpumpen",
+        description:
+          "Beregn sirkulasjonstiden ut fra bassengvolum og målt vannføring. Ta med en fast driftsperiode ved et annet turtall og se hvor mange timer og minutter som gjenstår.",
+      },
+      pl: {
+        name: "Kalkulator czasu pracy pompy basenowej",
+        description:
+          "Oblicz czas jednego obiegu wody na podstawie objętości basenu i zmierzonego przepływu. Uwzględnij pracę na innych obrotach i sprawdź, ile godzin i minut pozostało.",
+      },
+      pt: {
+        name: "Calculadora de tempo de filtragem da piscina",
+        description:
+          "Calcule o tempo de circulação pelo volume da piscina e pela vazão medida da bomba. Inclua um período fixo em outra velocidade e veja quantas horas e minutos faltam.",
+      },
+      ru: {
+        name: "Калькулятор времени работы насоса бассейна",
+        description:
+          "Рассчитайте время одного цикла циркуляции по объёму бассейна и измеренному расходу воды. Учтите работу на другой скорости и узнайте, сколько часов и минут осталось.",
+      },
+      sv: {
+        name: "Beräkna poolpumpens drifttid",
+        description:
+          "Beräkna omsättningstiden utifrån poolvolym och uppmätt flöde. Räkna med en fast körning vid ett annat varvtal och se hur många timmar och minuter som återstår.",
+      },
+      th: {
+        name: "เครื่องคำนวณเวลาเปิดปั๊มสระว่ายน้ำ",
+        description:
+          "คำนวณเวลาหมุนเวียนน้ำหนึ่งรอบจากปริมาตรน้ำในสระและอัตราการไหลที่วัดได้ รวมช่วงที่ตั้งเวลาให้ปั๊มทำงานที่ความเร็วอื่น เพื่อดูว่าต้องเปิดเพิ่มอีกกี่ชั่วโมงกี่นาที",
+      },
+      tr: {
+        name: "Havuz Pompası Çalışma Süresi Hesaplama",
+        description:
+          "Havuz hacmi ve ölçülen pompa debisiyle sirkülasyon süresini hesaplayın. Başka bir hızda planlanan sabit süreyi ekleyip kaç saat ve dakika kaldığını görün.",
+      },
+      vi: {
+        name: "Công cụ tính thời gian chạy máy bơm hồ bơi",
+        description:
+          "Tính thời gian tuần hoàn một vòng từ thể tích nước trong hồ và lưu lượng bơm đo được. Tính cả thời gian đã lên lịch ở tốc độ khác để biết cần chạy thêm bao nhiêu giờ, phút.",
+      },
+      "zh-CN": {
+        name: "泳池水泵运行时间计算器",
+        description:
+          "根据泳池水量和水泵实测流量计算循环一次所需的时间。计入同一台泵在另一转速下的固定运行时段，查看每天还需运行几小时几分钟。",
+      },
+      "zh-TW": {
+        name: "泳池循環泵浦運轉時間計算機",
+        description:
+          "依泳池水量和泵浦實測流量，計算池水循環一次所需的時間。計入同一台泵浦以另一轉速固定運轉的時段，看看每天還要開幾小時幾分鐘。",
+      },
+    },
+    relatedTools: [
+      "pool-volume-calculator",
+      "electricity-cost-calculator",
+      "pipe-flow-rate-calculator",
+      "pool-salt-calculator",
     ],
   },
   "pool-salt-calculator": {

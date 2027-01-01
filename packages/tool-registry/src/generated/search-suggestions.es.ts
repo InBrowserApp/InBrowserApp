@@ -5884,6 +5884,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Calculadora de horas de filtración de la piscina",
+    slug: "pool-pump-run-time-calculator",
+  },
+  {
+    category: "math",
     name: "Calculadora de sal para piscina",
     slug: "pool-salt-calculator",
   },

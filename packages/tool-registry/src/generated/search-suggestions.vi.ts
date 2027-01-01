@@ -5884,6 +5884,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Công cụ tính thời gian chạy máy bơm hồ bơi",
+    slug: "pool-pump-run-time-calculator",
+  },
+  {
+    category: "math",
     name: "Công cụ tính lượng muối hồ bơi",
     slug: "pool-salt-calculator",
   },

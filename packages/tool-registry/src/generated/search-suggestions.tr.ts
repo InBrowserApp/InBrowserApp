@@ -5884,6 +5884,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Havuz Pompası Çalışma Süresi Hesaplama",
+    slug: "pool-pump-run-time-calculator",
+  },
+  {
+    category: "math",
     name: "Havuz Tuzu Hesaplayıcı",
     slug: "pool-salt-calculator",
   },

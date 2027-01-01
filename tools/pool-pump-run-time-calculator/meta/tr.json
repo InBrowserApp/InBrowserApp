@@ -1,0 +1,4 @@
+{
+  "name": "Havuz Pompası Çalışma Süresi Hesaplama",
+  "description": "Havuz hacmi ve ölçülen pompa debisiyle sirkülasyon süresini hesaplayın. Başka bir hızda planlanan sabit süreyi ekleyip kaç saat ve dakika kaldığını görün."
+}
