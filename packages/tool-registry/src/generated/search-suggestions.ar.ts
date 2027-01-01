@@ -2858,6 +2858,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "floppy-disk-image-viewer",
   },
   {
+    category: "math",
+    name: "حاسبة مقاسات باتشورك الإوز الطائر (Flying Geese)",
+    slug: "flying-geese-calculator",
+  },
+  {
     category: "image",
     name: "محاكي البعد البؤري وزاوية الرؤية",
     slug: "focal-length-simulator",

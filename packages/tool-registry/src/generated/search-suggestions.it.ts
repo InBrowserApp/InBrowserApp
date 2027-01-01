@@ -2858,6 +2858,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "floppy-disk-image-viewer",
   },
   {
+    category: "math",
+    name: "Calcolatore per blocchi Flying Geese nel patchwork",
+    slug: "flying-geese-calculator",
+  },
+  {
     category: "image",
     name: "Simulatore di lunghezza focale e angolo di campo",
     slug: "focal-length-simulator",

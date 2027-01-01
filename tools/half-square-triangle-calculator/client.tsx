@@ -1,9 +1,10 @@
+import { inches } from "@workspace/quilt-cutting"
 import { useEffect, useId, useState } from "react"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { Label } from "@workspace/ui/components/ui/label"
-import { calculate, inches, type Method } from "./cutting"
+import { calculate, type Method } from "./cutting"
 import type english from "./messages/en.json"
 
 export type Messages = typeof english

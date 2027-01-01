@@ -2858,6 +2858,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "floppy-disk-image-viewer",
   },
   {
+    category: "math",
+    name: "Calculateur de vol d’oies (Flying Geese) en patchwork",
+    slug: "flying-geese-calculator",
+  },
+  {
     category: "image",
     name: "Simulateur de focale et d’angle de champ",
     slug: "focal-length-simulator",

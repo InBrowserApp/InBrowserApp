@@ -2858,6 +2858,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "floppy-disk-image-viewer",
   },
   {
+    category: "math",
+    name: "飞雁拼布（Flying Geese）裁剪计算器",
+    slug: "flying-geese-calculator",
+  },
+  {
     category: "image",
     name: "焦距与视角模拟器",
     slug: "focal-length-simulator",

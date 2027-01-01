@@ -2858,6 +2858,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "floppy-disk-image-viewer",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณขนาดผ้าสำหรับบล็อก Flying Geese",
+    slug: "flying-geese-calculator",
+  },
+  {
     category: "image",
     name: "เครื่องมือจำลองทางยาวโฟกัสและมุมรับภาพ",
     slug: "focal-length-simulator",

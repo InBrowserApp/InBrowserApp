@@ -2858,6 +2858,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "floppy-disk-image-viewer",
   },
   {
+    category: "math",
+    name: "Kalkulator bloków Flying Geese",
+    slug: "flying-geese-calculator",
+  },
+  {
     category: "image",
     name: "Symulator ogniskowej i kąta widzenia",
     slug: "focal-length-simulator",

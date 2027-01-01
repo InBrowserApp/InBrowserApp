@@ -2858,6 +2858,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "floppy-disk-image-viewer",
   },
   {
+    category: "math",
+    name: "Калькулятор раскроя блока «Летящие гуси»",
+    slug: "flying-geese-calculator",
+  },
+  {
     category: "image",
     name: "Симулятор фокусного расстояния и угла обзора",
     slug: "focal-length-simulator",

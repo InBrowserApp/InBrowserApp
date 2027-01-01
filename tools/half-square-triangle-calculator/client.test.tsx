@@ -1,7 +1,8 @@
+import { inches } from "@workspace/quilt-cutting"
 import { cleanup, fireEvent, render, screen } from "@testing-library/react"
 import { afterEach, expect, test, vi } from "vitest"
 import Calculator from "./client"
-import { calculate, inches } from "./cutting"
+import { calculate } from "./cutting"
 import m from "./messages/en.json"
 
 afterEach(() => {
