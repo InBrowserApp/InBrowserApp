@@ -84,7 +84,7 @@ it("reads only playlist files from ZIPs and rejects ambiguous paths", async () =
     return new File([zip], "Data.zip")
   }
   expect(await convert([await archive("StreamingHistory.json")])).toMatchObject(
-    { groups: [{ total: 3 }, { total: 3 }] }
+    { groups: [{ total: 3 }] }
   )
   expect(await convert([await archive("./Data/Playlist1.json")])).toEqual({
     error: "error",
@@ -101,7 +101,7 @@ it("allows only complete exports within resource limits", async () => {
     file(Array(5001).fill(null)),
     file([{ items: Array(250001).fill(null) }]),
     file([{ items: [null], name: "x".repeat(1025) }]),
-    file([{ items: Array(40000).fill(null), name: "x".repeat(1024) }]),
+    file([{ items: Array(40000).fill(null), name: "歌".repeat(1024) }]),
     ...["Data.zip", "Playlist.json"].map((n) =>
       Object.defineProperty(new File([], n), "size", {
         value: 600 * 1024 * 1024,
@@ -134,5 +134,20 @@ it("returns a generic worker error for unreadable data", async () => {
     )
   } finally {
     vi.unstubAllGlobals()
+  }
+})
+
+it("rejects dense ignored metadata before allocating the parsed tree", async () => {
+  const dense = new File(
+    ['{"playlists":[],"metadata":[', "[],".repeat(600000), "0]}"],
+    "Playlist1.json"
+  )
+  const parse = vi.spyOn(JSON, "parse")
+  try {
+    const result = await convert([dense])
+    expect(parse).not.toHaveBeenCalled()
+    expect(result).toEqual({ error: "large" })
+  } finally {
+    parse.mockRestore()
   }
 })

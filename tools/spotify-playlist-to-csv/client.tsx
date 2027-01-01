@@ -73,6 +73,22 @@ export default function SpotifyPlaylistToCsv({
       />
       {name && (
         <section className="grid min-w-0 grid-cols-1 gap-3 rounded-xl border bg-card p-4 sm:p-5">
+          {groups.length > 1 && (
+            <label className="grid gap-1.5 text-sm font-medium">
+              {m.select}
+              <select
+                className="h-11 w-full min-w-0 rounded-lg border border-input bg-background px-2 text-base dark:scheme-dark"
+                value={index}
+                onChange={(e) => select(Number(e.target.value))}
+              >
+                {groups.map((g, i) => (
+                  <option key={i} value={i}>
+                    {i ? num(i) + " · " + g.name : m.all} ({num(g.total)})
+                  </option>
+                ))}
+              </select>
+            </label>
+          )}
           <div className="flex flex-wrap items-center justify-between gap-3">
             {data ? (
               <div role="status" className="flex flex-wrap gap-3">
@@ -121,22 +137,6 @@ export default function SpotifyPlaylistToCsv({
           </div>
           {data && (
             <>
-              {groups.length > 2 && (
-                <label className="grid gap-1.5 text-sm font-medium">
-                  {m.select}
-                  <select
-                    className="h-11 w-full min-w-0 rounded-lg border border-input bg-background px-2 text-base dark:scheme-dark"
-                    value={index}
-                    onChange={(e) => select(Number(e.target.value))}
-                  >
-                    {groups.map((g, i) => (
-                      <option key={i} value={i}>
-                        {i ? num(i) + " · " + g.name : m.all} ({num(g.total)})
-                      </option>
-                    ))}
-                  </select>
-                </label>
-              )}
               <p id={previewId} className="text-sm text-muted-foreground">
                 {m.preview}
               </p>

@@ -1,3 +1,4 @@
+import { exceedsJsonLimits } from "@workspace/ui/lib/json-limits"
 import { openZipArchive } from "@workspace/archive/zip"
 import { writeCsv } from "@workspace/record-csv"
 import { guardCsvDelimiters, previewCell } from "@workspace/record-csv/preview"
@@ -66,10 +67,12 @@ export async function convert(files: File[]): Promise<Result> {
     const decoder = new TextDecoder("utf-8", { fatal: true })
     let total = 0,
       lists = 0,
-      output = 0
+      nameBytes = 0
     for (const source of sources) {
       const file = await source.read()
-      const data: unknown = JSON.parse(decoder.decode(await file.arrayBuffer()))
+      const raw = decoder.decode(await file.arrayBuffer())
+      if (exceedsJsonLimits(raw, 3_000_000, 600_000)) return { error: "large" }
+      const data: unknown = JSON.parse(raw)
       if (!record(data) || !Array.isArray(data.playlists))
         return { error: "error" }
       lists += data.playlists.length
@@ -81,9 +84,10 @@ export async function convert(files: File[]): Promise<Result> {
         total += list.items.length
         const name = guardCsvDelimiters(text(list.name))
         // The playlist name is repeated on every row. Bound the expanded output.
-        output += name.length * list.items.length
-        if (total > 250000 || name.length > 1024 || output > 32 * mib)
-          return { error: "large" }
+        if (total > 250000 || name.length > 1024) return { error: "large" }
+        const encodedName = new Blob([writeCsv([name], [], formula)])
+        nameBytes += encodedName.size * list.items.length
+        if (nameBytes > 64 * mib) return { error: "large" }
         const index = String(groups.length + 1)
         const rows: string[][] = []
         const parts: Blob[] = []
@@ -115,6 +119,7 @@ export async function convert(files: File[]): Promise<Result> {
       }
     }
     if (!total) return { error: "empty" }
+    if (groups.length === 1) return { groups }
     groups.unshift({
       name: "",
       total,
