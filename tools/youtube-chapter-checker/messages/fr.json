@@ -1,0 +1,33 @@
+{
+  "input": "Liste des chapitres",
+  "example": "Charger un exemple",
+  "clear": "Effacer",
+  "titles": [
+    "Introduction",
+    "Réglages de la caméra",
+    "Éclairage",
+    "Plan final"
+  ],
+  "hint": "Un code temporel et un titre par ligne. Utilisez M:SS ou H:MM:SS.",
+  "duration": "Durée de la vidéo (facultatif)",
+  "shift": "Décalage à partir du deuxième chapitre (s)",
+  "shiftHint": "Saisissez +5 pour ajouter cinq secondes ou −5 pour les retirer. Le premier code temporel et la durée de la vidéo restent inchangés.",
+  "output": "Description de la vidéo",
+  "empty": "Collez vos chapitres pour vérifier les codes temporels.",
+  "unchecked": "Indiquez la durée de la vidéo pour vérifier le dernier chapitre.",
+  "valid": "Tous les chapitres respectent les règles de minutage.",
+  "fix": "Éléments à vérifier",
+  "line": "Ligne {line}",
+  "format": "Commencez par un code temporel comme 0:30.",
+  "title": "Ajoutez un titre au chapitre.",
+  "zero": "Faites commencer le premier chapitre à 00:00.",
+  "order": "Indiquez un début postérieur à celui du chapitre précédent.",
+  "short": "Laissez au moins 10 secondes depuis le début du chapitre précédent.",
+  "last": "Le dernier chapitre doit commencer au moins 10 secondes avant la fin de la vidéo.",
+  "count": "Ajoutez au moins trois chapitres.",
+  "invalidDuration": "Saisissez la durée finale de la vidéo au format M:SS ou H:MM:SS.",
+  "invalidShift": "Indiquez un nombre entier de secondes, par exemple +5 ou −5.",
+  "copy": "Copier les chapitres",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

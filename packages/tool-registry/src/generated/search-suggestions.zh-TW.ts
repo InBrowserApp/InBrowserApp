@@ -8683,6 +8683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "yeast-converter",
   },
   {
+    category: "video",
+    name: "YouTube 章節時間戳記檢查工具",
+    slug: "youtube-chapter-checker",
+  },
+  {
     category: "web",
     name: "YouTube 訂閱清單轉 OPML",
     slug: "youtube-subscriptions-to-opml",

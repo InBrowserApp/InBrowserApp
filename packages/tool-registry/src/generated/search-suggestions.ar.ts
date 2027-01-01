@@ -8683,6 +8683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "yeast-converter",
   },
   {
+    category: "video",
+    name: "أداة فحص فصول فيديو YouTube",
+    slug: "youtube-chapter-checker",
+  },
+  {
     category: "web",
     name: "تحويل اشتراكات YouTube إلى OPML",
     slug: "youtube-subscriptions-to-opml",

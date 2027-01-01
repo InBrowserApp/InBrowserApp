@@ -8683,6 +8683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "yeast-converter",
   },
   {
+    category: "video",
+    name: "Sprawdzanie rozdziałów filmu na YouTube",
+    slug: "youtube-chapter-checker",
+  },
+  {
     category: "web",
     name: "Eksport subskrypcji YouTube do OPML",
     slug: "youtube-subscriptions-to-opml",

@@ -1,0 +1,4 @@
+{
+  "name": "YouTube-Kapitel prüfen",
+  "description": "Prüfe, ob die Zeitstempel bei 00:00 beginnen, in der richtigen Reihenfolge stehen und mindestens 10 Sekunden auseinanderliegen. Verschiebe sie nach Änderungen am Intro und kopiere die Liste für die Videobeschreibung."
+}

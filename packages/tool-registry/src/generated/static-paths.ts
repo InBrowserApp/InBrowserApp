@@ -159714,6 +159714,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "youtube-chapter-checker",
+    language: "ar",
+  },
+  {
+    slug: "youtube-chapter-checker",
+    language: "de",
+  },
+  {
+    slug: "youtube-chapter-checker",
+    language: "en",
+  },
+  {
+    slug: "youtube-chapter-checker",
+    language: "es",
+  },
+  {
+    slug: "youtube-chapter-checker",
+    language: "fr",
+  },
+  {
+    slug: "youtube-chapter-checker",
+    language: "he",
+  },
+  {
+    slug: "youtube-chapter-checker",
+    language: "hi",
+  },
+  {
+    slug: "youtube-chapter-checker",
+    language: "id",
+  },
+  {
+    slug: "youtube-chapter-checker",
+    language: "it",
+  },
+  {
+    slug: "youtube-chapter-checker",
+    language: "ja",
+  },
+  {
+    slug: "youtube-chapter-checker",
+    language: "ko",
+  },
+  {
+    slug: "youtube-chapter-checker",
+    language: "ms",
+  },
+  {
+    slug: "youtube-chapter-checker",
+    language: "nl",
+  },
+  {
+    slug: "youtube-chapter-checker",
+    language: "no",
+  },
+  {
+    slug: "youtube-chapter-checker",
+    language: "pl",
+  },
+  {
+    slug: "youtube-chapter-checker",
+    language: "pt",
+  },
+  {
+    slug: "youtube-chapter-checker",
+    language: "ru",
+  },
+  {
+    slug: "youtube-chapter-checker",
+    language: "sv",
+  },
+  {
+    slug: "youtube-chapter-checker",
+    language: "th",
+  },
+  {
+    slug: "youtube-chapter-checker",
+    language: "tr",
+  },
+  {
+    slug: "youtube-chapter-checker",
+    language: "vi",
+  },
+  {
+    slug: "youtube-chapter-checker",
+    language: "zh-CN",
+  },
+  {
+    slug: "youtube-chapter-checker",
+    language: "zh-TW",
+  },
+  {
     slug: "youtube-subscriptions-to-opml",
     language: "ar",
   },

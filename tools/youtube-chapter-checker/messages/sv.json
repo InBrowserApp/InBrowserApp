@@ -1,0 +1,33 @@
+{
+  "input": "Kapitellista",
+  "example": "Läs in exempel",
+  "clear": "Rensa",
+  "titles": [
+    "Inledning",
+    "Kamerainställningar",
+    "Ljussättning",
+    "Sista tagningen"
+  ],
+  "hint": "En tidsstämpel och en titel per rad. Använd M:SS eller H:MM:SS.",
+  "duration": "Videolängd (valfritt)",
+  "shift": "Flytta kapitlen från och med det andra (sekunder)",
+  "shiftHint": "Ange +5 för att lägga till fem sekunder eller −5 för att dra av dem. Den första tidsstämpeln och videolängden ändras inte.",
+  "output": "Videobeskrivning",
+  "empty": "Klistra in kapitlen för att kontrollera tidsstämplarna.",
+  "unchecked": "Ange videolängden för att kontrollera det sista kapitlet.",
+  "valid": "Alla kapitel uppfyller tidskraven.",
+  "fix": "Kontrollera följande rader",
+  "line": "Rad {line}",
+  "format": "Börja med en tidsstämpel, till exempel 0:30.",
+  "title": "Lägg till en kapitelrubrik.",
+  "zero": "Börja det första kapitlet vid 00:00.",
+  "order": "Välj en senare tid än föregående kapitels starttid.",
+  "short": "Låt det gå minst 10 sekunder mellan kapitelstarterna.",
+  "last": "Starta det sista kapitlet minst 10 sekunder innan videon slutar.",
+  "count": "Ange minst tre kapitel.",
+  "invalidDuration": "Ange den färdiga videons längd i formatet M:SS eller H:MM:SS.",
+  "invalidShift": "Ange hela sekunder, till exempel +5 eller −5.",
+  "copy": "Kopiera kapitel",
+  "copied": "Kopierat",
+  "failed": "Det gick inte att kopiera"
+}

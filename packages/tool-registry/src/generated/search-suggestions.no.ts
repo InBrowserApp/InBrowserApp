@@ -8683,6 +8683,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "yeast-converter",
   },
   {
+    category: "video",
+    name: "Sjekk YouTube-kapitler",
+    slug: "youtube-chapter-checker",
+  },
+  {
     category: "web",
     name: "YouTube-abonnementer til OPML",
     slug: "youtube-subscriptions-to-opml",

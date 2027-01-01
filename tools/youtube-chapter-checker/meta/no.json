@@ -1,0 +1,4 @@
+{
+  "name": "Sjekk YouTube-kapitler",
+  "description": "Sjekk at tidsstemplene starter på 00:00, står i stigende rekkefølge og har minst 10 sekunders mellomrom. Flytt dem etter endringer i introen og kopier listen til videobeskrivelsen."
+}
