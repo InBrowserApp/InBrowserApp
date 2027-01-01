@@ -1,4 +1,5 @@
-export default function Diagram({ n, label }: { n: number; label: string }) {
+import { memo } from "react"
+function Diagram({ n, label }: { n: number; label: string }) {
   // Center one side below the origin so the apothem is vertical.
   const angle = Math.PI / n
   const vertices = Array.from({ length: n }, (_, i) => {
@@ -66,3 +67,5 @@ export default function Diagram({ n, label }: { n: number; label: string }) {
     </svg>
   )
 }
+
+export default memo(Diagram)

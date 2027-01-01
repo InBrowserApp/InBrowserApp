@@ -6,7 +6,7 @@ import {
   waitFor,
 } from "@testing-library/react"
 import { afterEach, expect, test, vi } from "vitest"
-import { fields, calculate, read } from "./core/polygon"
+import { fields, angles, calculate, read } from "./core/polygon"
 import Client from "./client"
 import m from "./messages/en.json"
 
@@ -27,7 +27,7 @@ test("solves a square from each measurement and distinguishes the saw setting", 
     miter: 45,
   }
   for (const field of fields) {
-    const result = calculate(4, field, square[field])
+    const result = { ...calculate(4, field, square[field]), ...angles(4) }
     for (const key of [...fields, "interior", "exterior", "miter"] as const)
       expect(result[key]).toBeCloseTo(square[key], 10)
   }
@@ -51,6 +51,12 @@ test("changes the known dimension, redraws and copies a unitless result", async 
     fireEvent.change(el!, { target: { value: v } })
   }
   expect(screen.getByText("259.8076211 cm²")).toBeTruthy()
+  change(field, "radius")
+  change(value, "12345.678915")
+  expect(screen.getAllByText("12345.67892 cm")).toHaveLength(2)
+  fireEvent.click(screen.getByText(m.clear))
+  expect(screen.getByText("30°")).toBeTruthy()
+  expect(screen.queryByText(m.copy)).toBeNull()
   change(field, "area")
   change(count, "4")
   change(value, "64")

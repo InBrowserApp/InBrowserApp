@@ -23,8 +23,9 @@ export function read(raw: string, lang: string, sides = false) {
 
 export function calculate(n: number, field: Field, value: number) {
   const half = Math.PI / n
-  const tan = Math.tan(half)
-  const sin = Math.sin(half)
+  // Preserve exact square and hexagon ratios at display rounding boundaries.
+  const tan = n === 4 ? 1 : Math.tan(half)
+  const sin = n === 6 ? 0.5 : Math.sin(half)
   const side = {
     side: value,
     perimeter: value / n,
@@ -41,8 +42,10 @@ export function calculate(n: number, field: Field, value: number) {
     inradius,
     radius: side / (2 * sin),
     [field]: value,
-    interior: 180 - 360 / n,
-    exterior: 360 / n,
-    miter: 180 / n,
   }
+}
+
+export function angles(n: number) {
+  const exterior = 360 / n
+  return { interior: 180 - exterior, exterior, miter: exterior / 2 }
 }

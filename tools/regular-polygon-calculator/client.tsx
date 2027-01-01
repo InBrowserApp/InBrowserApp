@@ -3,7 +3,7 @@ import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { BookOpen, Eraser } from "@workspace/ui/icons"
-import { fields, read, calculate, type Field } from "./core/polygon"
+import { fields, read, angles, calculate, type Field } from "./core/polygon"
 import Diagram from "./diagram"
 import type english from "./messages/en.json"
 
@@ -22,7 +22,7 @@ const fieldClass = "grid min-w-0 gap-2 text-sm font-medium"
 const select =
   "h-11 w-full min-w-0 rounded-md border border-input bg-background px-2 font-normal"
 const action = "h-auto min-h-11 max-w-full whitespace-normal"
-const keys = [...fields, "interior", "exterior", "miter"] as const
+const angleKeys = ["interior", "exterior", "miter"] as const
 export default function RegularPolygonCalculator({
   lang,
   messages: m,
@@ -44,16 +44,22 @@ export default function RegularPolygonCalculator({
     maximumSignificantDigits: 10,
     useGrouping: false,
   }).format
-  const rows = keys.map((key) => {
-    const length = key in symbols
-    const suffix = length
-      ? unit
-        ? " " + unit + (key === "area" ? "²" : "")
-        : ""
-      : "°"
-    const text = result ? number(result[key]) + suffix : "—"
-    return { key, text }
-  })
+  const unitFor = (key: Field) => unit && unit + (key === "area" ? "²" : "")
+  const degrees = n && angles(n)
+  const rows = [
+    ...fields.map((key) => ({
+      key,
+      symbol: symbols[key],
+      text: result
+        ? number(result[key]) + (unit ? " " + unitFor(key) : "")
+        : "—",
+    })),
+    ...angleKeys.map((key) => ({
+      key,
+      symbol: "",
+      text: degrees ? number(degrees[key]) + "°" : "—",
+    })),
+  ]
   const isolate = (s: string) =>
     lang === "ar" || lang === "he" ? "\u2066" + s + "\u2069" : s
   const copy =
@@ -124,7 +130,7 @@ export default function RegularPolygonCalculator({
               {m[field]}{" "}
               <bdi dir="ltr">
                 ({symbols[field]}
-                {unit ? ", " + unit + (field === "area" ? "²" : "") : ""})
+                {unit ? ", " + unitFor(field) : ""})
               </bdi>
             </span>
             <Input
@@ -168,16 +174,16 @@ export default function RegularPolygonCalculator({
         <h2 className="font-medium">{m.results}</h2>
         <div role="status">
           <dl className="grid divide-y">
-            {rows.map(({ key, text }) => (
+            {rows.map(({ key, text, symbol }) => (
               <div
                 key={key}
                 className="flex flex-wrap items-baseline justify-between gap-2 py-3"
               >
                 <dt>
                   {m[key]}{" "}
-                  {key in symbols && (
+                  {symbol && (
                     <bdi dir="ltr" className="text-muted-foreground">
-                      ({symbols[key as Field]})
+                      ({symbol})
                     </bdi>
                   )}
                 </dt>
