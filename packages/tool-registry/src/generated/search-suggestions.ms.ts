@@ -1094,6 +1094,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator Pembelian Kereta pada Akhir Pajakan",
+    slug: "car-lease-buyout-calculator",
+  },
+  {
+    category: "finance",
     name: "Kalkulator Pajakan Kereta",
     slug: "car-lease-calculator",
   },

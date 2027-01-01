@@ -1094,6 +1094,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Köpa loss eller lämna tillbaka leasingbilen? Räkna på skillnaden",
+    slug: "car-lease-buyout-calculator",
+  },
+  {
+    category: "finance",
     name: "Billeasingkalkylator",
     slug: "car-lease-calculator",
   },

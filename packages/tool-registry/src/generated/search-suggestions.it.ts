@@ -1094,6 +1094,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Calcolatore del riscatto auto a fine leasing",
+    slug: "car-lease-buyout-calculator",
+  },
+  {
+    category: "finance",
     name: "Calcolatore leasing auto",
     slug: "car-lease-calculator",
   },

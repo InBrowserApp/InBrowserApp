@@ -1094,6 +1094,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Leasingauto kaufen oder zurückgeben? Rechner zum Leasingende",
+    slug: "car-lease-buyout-calculator",
+  },
+  {
+    category: "finance",
     name: "Autoleasing-Rechner",
     slug: "car-lease-calculator",
   },

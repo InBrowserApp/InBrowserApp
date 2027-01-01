@@ -1094,6 +1094,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Калькулятор выкупа автомобиля из лизинга",
+    slug: "car-lease-buyout-calculator",
+  },
+  {
+    category: "finance",
     name: "Калькулятор лизинга автомобиля",
     slug: "car-lease-calculator",
   },

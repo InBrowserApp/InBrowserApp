@@ -1094,6 +1094,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Leaseauto overnemen of inleveren? Bereken het verschil",
+    slug: "car-lease-buyout-calculator",
+  },
+  {
+    category: "finance",
     name: "Autoleasecalculator",
     slug: "car-lease-calculator",
   },

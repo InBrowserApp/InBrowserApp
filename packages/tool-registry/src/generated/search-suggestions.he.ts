@@ -1094,6 +1094,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "מחשבון רכישת רכב בסוף הליסינג",
+    slug: "car-lease-buyout-calculator",
+  },
+  {
+    category: "finance",
     name: "מחשבון ליסינג לרכב",
     slug: "car-lease-calculator",
   },

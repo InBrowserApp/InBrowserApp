@@ -1094,6 +1094,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "カーリース満了時の買い取り・返却比較シミュレーター",
+    slug: "car-lease-buyout-calculator",
+  },
+  {
+    category: "finance",
     name: "カーリース計算機",
     slug: "car-lease-calculator",
   },

@@ -20058,6 +20058,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "car-lease-buyout-calculator",
+    language: "ar",
+  },
+  {
+    slug: "car-lease-buyout-calculator",
+    language: "de",
+  },
+  {
+    slug: "car-lease-buyout-calculator",
+    language: "en",
+  },
+  {
+    slug: "car-lease-buyout-calculator",
+    language: "es",
+  },
+  {
+    slug: "car-lease-buyout-calculator",
+    language: "fr",
+  },
+  {
+    slug: "car-lease-buyout-calculator",
+    language: "he",
+  },
+  {
+    slug: "car-lease-buyout-calculator",
+    language: "hi",
+  },
+  {
+    slug: "car-lease-buyout-calculator",
+    language: "id",
+  },
+  {
+    slug: "car-lease-buyout-calculator",
+    language: "it",
+  },
+  {
+    slug: "car-lease-buyout-calculator",
+    language: "ja",
+  },
+  {
+    slug: "car-lease-buyout-calculator",
+    language: "ko",
+  },
+  {
+    slug: "car-lease-buyout-calculator",
+    language: "ms",
+  },
+  {
+    slug: "car-lease-buyout-calculator",
+    language: "nl",
+  },
+  {
+    slug: "car-lease-buyout-calculator",
+    language: "no",
+  },
+  {
+    slug: "car-lease-buyout-calculator",
+    language: "pl",
+  },
+  {
+    slug: "car-lease-buyout-calculator",
+    language: "pt",
+  },
+  {
+    slug: "car-lease-buyout-calculator",
+    language: "ru",
+  },
+  {
+    slug: "car-lease-buyout-calculator",
+    language: "sv",
+  },
+  {
+    slug: "car-lease-buyout-calculator",
+    language: "th",
+  },
+  {
+    slug: "car-lease-buyout-calculator",
+    language: "tr",
+  },
+  {
+    slug: "car-lease-buyout-calculator",
+    language: "vi",
+  },
+  {
+    slug: "car-lease-buyout-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "car-lease-buyout-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "car-lease-calculator",
     language: "ar",
   },

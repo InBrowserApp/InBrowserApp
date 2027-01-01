@@ -1094,6 +1094,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "लीज़ के अंत में कार खरीदने की लागत का कैलकुलेटर",
+    slug: "car-lease-buyout-calculator",
+  },
+  {
+    category: "finance",
     name: "कार लीज़ कैलकुलेटर",
     slug: "car-lease-calculator",
   },

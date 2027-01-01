@@ -1094,6 +1094,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "자동차 리스 만기 인수·반납 계산기",
+    slug: "car-lease-buyout-calculator",
+  },
+  {
+    category: "finance",
     name: "자동차 리스 계산기",
     slug: "car-lease-calculator",
   },
