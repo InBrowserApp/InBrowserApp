@@ -109,6 +109,7 @@ export default function Client({
     }
   }
   function example() {
+    picker.current?.focus()
     const items = [
       [m.sampleTitle, m.sampleBody, "post", "river-walk"],
       [m.samplePage, m.sampleAbout, "page", "about"],
@@ -246,7 +247,7 @@ export default function Client({
                   )}
                 </div>
               )}
-              {current && <Preview note={current} m={m} />}
+              {current && <Preview key={current.name} note={current} m={m} />}
             </>
           )}
         </div>

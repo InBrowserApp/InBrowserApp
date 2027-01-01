@@ -147,3 +147,17 @@ test("replacement and clear ignore late reads, saves and failures", async () => 
     expect(downloadBlob).not.toHaveBeenCalled()
   }
 })
+test("keeps inline paragraphs separate and fences preformatted lines safely", async () => {
+  const data = await open(
+    wxr(
+      post(
+        '<strong>First</strong>\n\n<em>Second</em><pre>one<br>  ```\ntwo</pre><pre><code class="language-js">let i<br>i = 1</code></pre>'
+      )
+    )
+  )
+  if (typeof data === "string") throw Error(data)
+  const text = data.notes[0]!.text
+  expect(text).toContain("**First**\n\n_Second_")
+  expect(text).toContain("````\none\n  ```\ntwo\n````")
+  expect(text).toContain("```js\nlet i\ni = 1\n```")
+})
