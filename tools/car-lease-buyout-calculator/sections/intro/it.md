@@ -6,9 +6,9 @@ Per il valore dell’auto usa un’offerta realistica che tenga conto delle cond
 
 ### Perché il solo valore di mercato può trarre in inganno
 
-Supponiamo che il prezzo di riscatto sia 18.000, l’imposta 1260 e le spese di riscatto 240. Il riscatto costa **19.500** per un’auto che vale **19.000**, con una differenza di 500. Restituendola paghi 350 di spese di restituzione, 450 per i chilometri in eccesso e 100 per l’usura, per un totale di **900**.
+Supponiamo che il prezzo di riscatto sia 18000, l’imposta 1260 e le spese di riscatto 240. Il riscatto costa **19500** per un’auto che vale **19000**, con una differenza di 500. Restituendola paghi 350 di spese di restituzione, 450 per i chilometri in eccesso e 100 per l’usura, per un totale di **900**.
 
-Il riscatto offre un vantaggio netto di **400** perché eviti quei 900 di spese. Per riscattare l’auto devi comunque versare 19.500. Non ricevi un pagamento di 400.
+Il riscatto offre un vantaggio netto di **400** perché eviti quei 900 di spese. Per riscattare l’auto devi comunque versare 19500. Non ricevi un pagamento di 400.
 
 ### Come trovare il valore di pareggio
 

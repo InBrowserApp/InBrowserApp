@@ -6,9 +6,9 @@ Przyjmij kwotę, którą ktoś realnie oferuje za auto w obecnym stanie. Sprawd�
 
 ### Dlaczego sama wartość rynkowa może być myląca?
 
-Załóżmy, że proponowana kwota wykupu wynosi 18 000, podatek 1260, a opłaty 240. Wykup kosztuje **19 500**, a auto jest warte **19 000**. Różnica wynosi 500. Przy zwrocie zapłacisz 350 za sam zwrot, 450 za nadprzebieg i 100 za zużycie, czyli łącznie **900**.
+Załóżmy, że proponowana kwota wykupu wynosi 18000, podatek 1260, a opłaty 240. Wykup kosztuje **19500**, a auto jest warte **19000**. Różnica wynosi 500. Przy zwrocie zapłacisz 350 za sam zwrot, 450 za nadprzebieg i 100 za zużycie, czyli łącznie **900**.
 
-Przy wykupie oszczędzasz na opłatach 900, więc korzyść netto wynosi **400**. Na wykup nadal potrzebujesz 19 500. Nie otrzymasz wypłaty w wysokości 400.
+Przy wykupie oszczędzasz na opłatach 900, więc korzyść netto wynosi **400**. Na wykup nadal potrzebujesz 19500. Nie otrzymasz wypłaty w wysokości 400.
 
 ### Przy jakiej wartości auta obie opcje są równie korzystne?
 

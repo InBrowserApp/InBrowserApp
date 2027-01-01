@@ -6,9 +6,9 @@ Utgå från ett realistiskt bud på bilen i det skick den är i nu. Kontrollera 
 
 ### Därför kan marknadsvärdet ge en missvisande bild
 
-Anta att lösenpriset är 18 000, skatten 1 260 och avgifterna 240. Du betalar **19 500** för en bil som är värd **19 000**, en skillnad på 500. Lämnar du tillbaka bilen betalar du 350 i återlämningsavgift, 450 för övermil och 100 för slitage, totalt **900**.
+Anta att lösenpriset är 18000, skatten 1260 och avgifterna 240. Du betalar **19500** för en bil som är värd **19000**, en skillnad på 500. Lämnar du tillbaka bilen betalar du 350 i återlämningsavgift, 450 för övermil och 100 för slitage, totalt **900**.
 
-Eftersom du slipper betala dessa 900 tjänar du netto **400** på att köpa loss bilen. Du behöver fortfarande 19 500 för att köpa den. Du får inte 400 utbetalt.
+Eftersom du slipper betala dessa 900 tjänar du netto **400** på att köpa loss bilen. Du behöver fortfarande 19500 för att köpa den. Du får inte 400 utbetalt.
 
 ### Vid vilket bilvärde går alternativen jämnt upp?
 

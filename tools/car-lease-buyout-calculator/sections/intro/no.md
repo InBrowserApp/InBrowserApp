@@ -6,9 +6,9 @@ Bruk et realistisk bud på bilen i den standen den er i nå. Sjekk hva du faktis
 
 ### Hvorfor markedsverdien alene kan være misvisende
 
-Anta at utkjøpsprisen er 18 000, avgiftene 1 260 og gebyrene 240. Du betaler **19 500** for en bil som er verdt **19 000**. Forskjellen er 500. Ved tilbakelevering betaler du 350 i gebyr, 450 for overkjørte kilometer og 100 for slitasje, totalt **900**.
+Anta at utkjøpsprisen er 18000, avgiftene 1260 og gebyrene 240. Du betaler **19500** for en bil som er verdt **19000**. Forskjellen er 500. Ved tilbakelevering betaler du 350 i gebyr, 450 for overkjørte kilometer og 100 for slitasje, totalt **900**.
 
-Siden du slipper disse 900, kommer du netto **400** bedre ut ved å kjøpe bilen. Du trenger fortsatt 19 500 for å kjøpe den. Du får ikke utbetalt 400.
+Siden du slipper disse 900, kommer du netto **400** bedre ut ved å kjøpe bilen. Du trenger fortsatt 19500 for å kjøpe den. Du får ikke utbetalt 400.
 
 ### Ved hvilken bilverdi kommer alternativene likt ut?
 

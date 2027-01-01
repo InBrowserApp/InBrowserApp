@@ -6,9 +6,9 @@ Khi hợp đồng thuê kết thúc đúng hạn, hãy yêu cầu bên cho thuê
 
 ### Vì sao chỉ nhìn vào giá thị trường có thể dẫn đến quyết định sai?
 
-Giả sử giá mua lại là 18.000, thuế là 1.260 và phí mua xe là 240. Tổng chi phí mua lại là 19.500, cao hơn giá trị xe 19.000 một khoản 500. Nếu trả xe, bạn phải trả phí trả xe 350, phí vượt số km 450 và phí hao mòn 100, tổng cộng 900.
+Giả sử giá mua lại là 18000, thuế là 1260 và phí mua xe là 240. Tổng chi phí mua lại là 19500, cao hơn giá trị xe 19000 một khoản 500. Nếu trả xe, bạn phải trả phí trả xe 350, phí vượt số km 450 và phí hao mòn 100, tổng cộng 900.
 
-Mua lại xe giúp bạn tránh được khoản phí trả xe 900 nên xét về giá trị ròng, bạn có lợi hơn 400. Bạn vẫn cần trả 19.500 để mua xe và không nhận được 400 bằng tiền mặt.
+Mua lại xe giúp bạn tránh được khoản phí trả xe 900 nên xét về giá trị ròng, bạn có lợi hơn 400. Bạn vẫn cần trả 19500 để mua xe và không nhận được 400 bằng tiền mặt.
 
 ### Cách tìm giá trị xe tại điểm hòa vốn
 

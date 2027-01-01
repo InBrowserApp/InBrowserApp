@@ -19,27 +19,23 @@ export function calculate(input: Entries, lang: string) {
             lang,
             { allowGrouping: false }
           )
-    if (parsed?.kind !== "valid" || /[eE]/.test(parsed.value)) {
+    if (parsed?.kind !== "valid" || !/^\d+(?:\.\d{0,2})?$/.test(parsed.value)) {
       errors[k] = "invalid"
       return new Decimal(0)
     }
     const amount = new Decimal(parsed.value)
-    if (amount.lt(0) || amount.gt(1e12) || amount.dp() > 2)
-      errors[k] = "invalid"
+    if (amount.gt(1e12)) errors[k] = "invalid"
     else if (k === "price" && amount.isZero()) errors[k] = "positive"
-    return amount.abs()
+    return amount
   }
   const price = read("price"),
     value = read("value"),
     tax = read("tax"),
     fees = read("fees")
-  const disposition = read("disposition"),
-    mileage = read("mileage"),
-    wear = read("wear")
+  const returnCash = Decimal.sum(...charges.map(read))
   if (!input.price.trim() || !input.value.trim() || Object.keys(errors).length)
     return { errors, result: null }
   const buyCash = price.plus(tax).plus(fees)
-  const returnCash = disposition.plus(mileage).plus(wear)
   const equity = value.minus(buyCash)
   const threshold = buyCash.minus(returnCash)
   const difference = value.minus(threshold)

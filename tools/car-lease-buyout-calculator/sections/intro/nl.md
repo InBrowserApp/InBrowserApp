@@ -6,9 +6,9 @@ Gebruik voor de autowaarde een realistisch bod op de auto in de huidige staat. G
 
 ### Waarom alleen de marktwaarde een vertekend beeld kan geven
 
-Stel dat de overnameprijs 18.000 is, de belasting 1.260 en de bijkomende aankoopkosten 240. Je betaalt **19.500** voor een auto die **19.000** waard is, een verschil van 500. Bij inlevering betaal je 350 aan inleverkosten, 450 voor meerkilometers en 100 voor slijtage, samen **900**.
+Stel dat de overnameprijs 18000 is, de belasting 1260 en de bijkomende aankoopkosten 240. Je betaalt **19500** voor een auto die **19000** waard is, een verschil van 500. Bij inlevering betaal je 350 aan inleverkosten, 450 voor meerkilometers en 100 voor slijtage, samen **900**.
 
-Doordat je die 900 bespaart, levert overnemen een nettovoordeel van **400** op. Je hebt nog steeds 19.500 nodig voor de overname. Je krijgt die 400 niet uitbetaald.
+Doordat je die 900 bespaart, levert overnemen een nettovoordeel van **400** op. Je hebt nog steeds 19500 nodig voor de overname. Je krijgt die 400 niet uitbetaald.
 
 ### Bij welke autowaarde speel je quitte?
 

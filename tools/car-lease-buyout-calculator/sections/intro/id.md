@@ -6,9 +6,9 @@ Untuk menentukan nilai mobil, gunakan penawaran yang realistis sesuai kondisinya
 
 ### Mengapa nilai pasar saja bisa menyesatkan?
 
-Misalkan harga yang ditawarkan 18.000, pajak 1.260, dan biaya pembelian lainnya 240. Total biaya beli **19.500** untuk mobil senilai **19.000**, sehingga selisihnya 500. Jika mobil dikembalikan, Anda membayar 350 untuk pengembalian, 450 untuk kelebihan jarak tempuh, dan 100 untuk keausan berlebih. Totalnya **900**.
+Misalkan harga yang ditawarkan 18000, pajak 1260, dan biaya pembelian lainnya 240. Total biaya beli **19500** untuk mobil senilai **19000**, sehingga selisihnya 500. Jika mobil dikembalikan, Anda membayar 350 untuk pengembalian, 450 untuk kelebihan jarak tempuh, dan 100 untuk keausan berlebih. Totalnya **900**.
 
-Membeli mobil lebih menguntungkan sebesar **400** secara bersih karena Anda menghemat biaya pengembalian sebesar 900. Anda tetap perlu menyiapkan 19.500 untuk membeli mobil. Selisih 400 itu tidak dibayarkan kepada Anda secara tunai.
+Membeli mobil lebih menguntungkan sebesar **400** secara bersih karena Anda menghemat biaya pengembalian sebesar 900. Anda tetap perlu menyiapkan 19500 untuk membeli mobil. Selisih 400 itu tidak dibayarkan kepada Anda secara tunai.
 
 ### Cara mencari nilai mobil pada titik impas
 

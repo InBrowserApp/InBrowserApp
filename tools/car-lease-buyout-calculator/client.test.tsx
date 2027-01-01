@@ -46,12 +46,16 @@ test("compares the car retained with costs avoided, down to the cent", () => {
 test("requires the quote and value and never ignores an invalid optional amount", () => {
   expect(calculate({ ...base, value: "" }, "en").result).toBeNull()
   expect(calculate({ ...base, price: "0" }, "en").errors.price).toBe("positive")
+  expect(calculate({ ...base, price: "18,000" }, "de").errors.price).toBe(
+    "invalid"
+  )
   for (const tax of [
     "abc",
     "1e3",
     "-3",
     "1,000",
     "0.001",
+    "18.000",
     "1000000000001",
     "1".repeat(40),
   ]) {

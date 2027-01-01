@@ -6,9 +6,9 @@ Setze für den Fahrzeugwert ein realistisches Angebot für das Auto in seinem je
 
 ### Warum der Marktwert allein täuschen kann
 
-Angenommen, der angebotene Kaufpreis beträgt 18.000. Dazu kommen 1.260 Steuern und 240 Gebühren. Der Kauf kostet **19.500**, das Auto ist **19.000** wert. Die Differenz beträgt 500. Bei Rückgabe zahlst du 350 Rückgabegebühr, 450 für Mehrkilometer und 100 für Verschleiß, insgesamt **900**.
+Angenommen, der angebotene Kaufpreis beträgt 18000. Dazu kommen 1260 Steuern und 240 Gebühren. Der Kauf kostet **19500**, das Auto ist **19000** wert. Die Differenz beträgt 500. Bei Rückgabe zahlst du 350 Rückgabegebühr, 450 für Mehrkilometer und 100 für Verschleiß, insgesamt **900**.
 
-Da du diese 900 sparst, hast du beim Kauf einen Nettovorteil von **400**. Für den Kauf musst du trotzdem 19.500 aufbringen. Die 400 werden dir nicht ausgezahlt.
+Da du diese 900 sparst, hast du beim Kauf einen Nettovorteil von **400**. Für den Kauf musst du trotzdem 19500 aufbringen. Die 400 werden dir nicht ausgezahlt.
 
 ### Ab welchem Fahrzeugwert lohnt sich der Kauf?
 

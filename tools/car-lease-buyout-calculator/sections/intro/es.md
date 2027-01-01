@@ -6,9 +6,9 @@ Para valorar el coche, usa una oferta realista que tenga en cuenta su estado act
 
 ### Por qué el valor de mercado puede llevar a engaño
 
-Supón que el precio ofertado es de 18.000, el impuesto de 1260 y los gastos de compra de 240. Comprar el coche cuesta **19.500** y su valor es de **19.000**, una diferencia de 500. Si lo devuelves, pagas 350 de comisión, 450 por exceso de kilometraje y 100 por desgaste, en total **900**.
+Supón que el precio ofertado es de 18000, el impuesto de 1260 y los gastos de compra de 240. Comprar el coche cuesta **19500** y su valor es de **19000**, una diferencia de 500. Si lo devuelves, pagas 350 de comisión, 450 por exceso de kilometraje y 100 por desgaste, en total **900**.
 
-Comprar supone una ventaja neta de **400** porque evitas esos 900 en cargos. Aun así, necesitas 19.500 para comprar el coche. Los 400 no son un pago que vayas a recibir.
+Comprar supone una ventaja neta de **400** porque evitas esos 900 en cargos. Aun así, necesitas 19500 para comprar el coche. Los 400 no son un pago que vayas a recibir.
 
 ### Cómo calcular el valor de equilibrio
 

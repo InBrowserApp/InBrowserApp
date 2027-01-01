@@ -6,9 +6,9 @@ Untuk menentukan nilai kereta, gunakan tawaran yang munasabah berdasarkan keadaa
 
 ### Mengapakah nilai pasaran sahaja boleh mengelirukan?
 
-Katakan harga belian yang ditawarkan ialah 18,000, cukai 1,260 dan fi pembelian 240. Kos membeli kereta ialah **19,500** sedangkan nilai kereta ialah **19,000**, iaitu perbezaan sebanyak 500. Jika anda memulangkan kereta, anda perlu membayar fi pemulangan 350, caj lebihan jarak 450 dan caj kehausan berlebihan 100. Jumlahnya **900**.
+Katakan harga belian yang ditawarkan ialah 18000, cukai 1260 dan fi pembelian 240. Kos membeli kereta ialah **19500** sedangkan nilai kereta ialah **19000**, iaitu perbezaan sebanyak 500. Jika anda memulangkan kereta, anda perlu membayar fi pemulangan 350, caj lebihan jarak 450 dan caj kehausan berlebihan 100. Jumlahnya **900**.
 
-Membeli kereta memberikan kelebihan bersih sebanyak **400** kerana anda menjimatkan caj pemulangan sebanyak 900. Anda masih memerlukan 19,500 untuk membeli kereta. Anda tidak akan menerima 400 secara tunai.
+Membeli kereta memberikan kelebihan bersih sebanyak **400** kerana anda menjimatkan caj pemulangan sebanyak 900. Anda masih memerlukan 19500 untuk membeli kereta. Anda tidak akan menerima 400 secara tunai.
 
 ### Cara mencari nilai kereta pada titik pulang modal
 

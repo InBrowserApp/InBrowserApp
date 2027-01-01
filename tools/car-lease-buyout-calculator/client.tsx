@@ -47,13 +47,14 @@ export default function CarLeaseBuyoutCalculator({
     label +
     " — " +
     (lang === "ar" || lang === "he" ? "\u2066" + value + "\u2069" : value)
+  const explanation = result?.negative ? m.below : m.explain
   const copy = result
     ? [
         m.title,
         ...fields.map((k) => line(m[k], input[k].trim() || "0")),
         ...rows.map((k) => line(m[k], result[k])),
         line(m[result.outcome], result.amount),
-        m.explain,
+        explanation,
       ].join("\n")
     : ""
   function field(key: Field) {
@@ -129,7 +130,6 @@ export default function CarLeaseBuyoutCalculator({
           <ToolCopyButton
             value={copy}
             key={copy}
-            disabled={!result}
             className={action}
             copyLabel={m.copy}
             copiedLabel={m.copied}
@@ -173,7 +173,7 @@ export default function CarLeaseBuyoutCalculator({
           </dl>
         )}
         <p className="text-sm leading-relaxed text-muted-foreground">
-          {result?.negative ? m.below : m.explain}
+          {explanation}
         </p>
       </section>
     </div>

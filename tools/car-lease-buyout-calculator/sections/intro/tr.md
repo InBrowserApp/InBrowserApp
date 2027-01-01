@@ -6,9 +6,9 @@ Aracın güncel değerini belirlemek için mevcut durumuna uygun, gerçekçi bir
 
 ### Piyasa değeri tek başına neden yanıltıcı olabilir?
 
-Teklif edilen fiyatın 18.000, verginin 1.260 ve satın alma masraflarının 240 olduğunu varsayalım. Satın alma maliyeti **19.500**, aracın değeri ise **19.000** olur. Aradaki fark 500’dür. Aracı iade ederseniz iade ücreti olarak 350, kilometre aşımı için 450 ve yıpranma için 100 olmak üzere toplam **900** ödersiniz.
+Teklif edilen fiyatın 18000, verginin 1260 ve satın alma masraflarının 240 olduğunu varsayalım. Satın alma maliyeti **19500**, aracın değeri ise **19000** olur. Aradaki fark 500’dür. Aracı iade ederseniz iade ücreti olarak 350, kilometre aşımı için 450 ve yıpranma için 100 olmak üzere toplam **900** ödersiniz.
 
-Satın almanın net avantajı **400** olur çünkü 900 tutarındaki iade masrafından kurtulursunuz. Aracı satın almak için yine de 19.500 ödemeniz gerekir. Aradaki 400 size nakit olarak ödenmez.
+Satın almanın net avantajı **400** olur çünkü 900 tutarındaki iade masrafından kurtulursunuz. Aracı satın almak için yine de 19500 ödemeniz gerekir. Aradaki 400 size nakit olarak ödenmez.
 
 ### Başabaş noktası nasıl hesaplanır?
 

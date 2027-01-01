@@ -6,9 +6,9 @@ Use a realistic offer for the car in its current condition. For each return char
 
 ### Why the market value alone can be misleading
 
-Suppose the quote is 18,000, tax is 1,260 and purchase fees are 240. Buying costs **19,500** for a car worth **19,000**, a gap of 500. Returning it costs 350 in return fees, 450 for excess mileage and 100 for wear, or **900** in total.
+Suppose the quote is 18000, tax is 1260 and purchase fees are 240. Buying costs **19500** for a car worth **19000**, a gap of 500. Returning it costs 350 in return fees, 450 for excess mileage and 100 for wear, or **900** in total.
 
-Buying comes out ahead by **400** in net value because you avoid those 900 in charges. You still need 19,500 to buy the car. The 400 is not a cash payout.
+Buying comes out ahead by **400** in net value because you avoid those 900 in charges. You still need 19500 to buy the car. The 400 is not a cash payout.
 
 ### Find the break-even value
 

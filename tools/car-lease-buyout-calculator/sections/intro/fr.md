@@ -6,9 +6,9 @@ Pour estimer la valeur de la voiture, retenez une offre réaliste pour le véhic
 
 ### Pourquoi la valeur de marché peut être trompeuse
 
-Supposons un prix de rachat de 18 000, une taxe de 1 260 et des frais de rachat de 240. Vous payez **19 500** pour une voiture qui vaut **19 000**, soit un écart de 500. Si vous la rendez, vous payez 350 de frais de restitution, 450 de dépassement kilométrique et 100 pour l’usure, soit **900** au total.
+Supposons un prix de rachat de 18000, une taxe de 1260 et des frais de rachat de 240. Vous payez **19500** pour une voiture qui vaut **19000**, soit un écart de 500. Si vous la rendez, vous payez 350 de frais de restitution, 450 de dépassement kilométrique et 100 pour l’usure, soit **900** au total.
 
-Le rachat offre un avantage net de **400** grâce aux 900 de frais évités. Vous devez tout de même débourser 19 500 pour racheter la voiture. Vous ne recevez aucun versement de 400.
+Le rachat offre un avantage net de **400** grâce aux 900 de frais évités. Vous devez tout de même débourser 19500 pour racheter la voiture. Vous ne recevez aucun versement de 400.
 
 ### Calculer la valeur d’équilibre
 

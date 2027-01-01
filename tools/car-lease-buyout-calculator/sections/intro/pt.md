@@ -6,9 +6,9 @@ Use uma oferta realista pelo carro no estado em que ele se encontra. Para cada c
 
 ### Por que o valor de mercado pode enganar
 
-Suponha que o preço cotado seja 18.000, o imposto seja 1.260 e as taxas de compra somem 240. A compra custa **19.500** por um carro que vale **19.000**, uma diferença de 500. Na devolução, você paga 350 de taxa, 450 pela quilometragem excedente e 100 pelo desgaste, num total de **900**.
+Suponha que o preço cotado seja 18000, o imposto seja 1260 e as taxas de compra somem 240. A compra custa **19500** por um carro que vale **19000**, uma diferença de 500. Na devolução, você paga 350 de taxa, 450 pela quilometragem excedente e 100 pelo desgaste, num total de **900**.
 
-A compra traz uma vantagem líquida de **400** porque você evita os 900 em cobranças. Ainda precisa desembolsar 19.500 para comprar o carro. Você não recebe esses 400 em dinheiro.
+A compra traz uma vantagem líquida de **400** porque você evita os 900 em cobranças. Ainda precisa desembolsar 19500 para comprar o carro. Você não recebe esses 400 em dinheiro.
 
 ### Como calcular o ponto de equilíbrio
 
