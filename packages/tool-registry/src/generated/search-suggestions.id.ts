@@ -6578,6 +6578,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "resize-pdf-pages",
   },
   {
+    category: "math",
+    name: "Kalkulator Blok Dinding Penahan Tanah",
+    slug: "retaining-wall-block-calculator",
+  },
+  {
     category: "finance",
     name: "Kalkulator Dana Pensiun",
     slug: "retirement-calculator",

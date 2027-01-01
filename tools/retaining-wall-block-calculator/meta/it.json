@@ -1,0 +1,4 @@
+{
+  "name": "Calcolo dei blocchi per muri di contenimento",
+  "description": "Stima quanti blocchi e copertine ordinare per un muro rettilineo. Il calcolo include la parte interrata, arrotonda per eccesso i blocchi di ogni corso e aggiunge lo sfrido."
+}

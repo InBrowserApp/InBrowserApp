@@ -1,0 +1,4 @@
+{
+  "name": "Steinbedarf für eine Stützmauer berechnen",
+  "description": "Berechne Mauersteine und Abdecksteine für eine gerade Stützmauer. Der Rechner berücksichtigt die Einbindetiefe, rundet je Lage auf und weist beide Bestellmengen mit Zuschlag aus."
+}

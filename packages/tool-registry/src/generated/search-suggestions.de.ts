@@ -6578,6 +6578,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "resize-pdf-pages",
   },
   {
+    category: "math",
+    name: "Steinbedarf für eine Stützmauer berechnen",
+    slug: "retaining-wall-block-calculator",
+  },
+  {
     category: "finance",
     name: "Ruhestandsrechner",
     slug: "retirement-calculator",

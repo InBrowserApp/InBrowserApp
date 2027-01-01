@@ -6578,6 +6578,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "resize-pdf-pages",
   },
   {
+    category: "math",
+    name: "حاسبة بلوك الجدار الساند",
+    slug: "retaining-wall-block-calculator",
+  },
+  {
     category: "finance",
     name: "حاسبة التقاعد",
     slug: "retirement-calculator",

@@ -1,0 +1,4 @@
+{
+  "name": "İstinat duvarı blok sayısı hesaplama",
+  "description": "Düz bir istinat duvarı için gereken blok ve harpuşta sayısını hesaplayın. Hesaplama gömülü kısmı da içerir, her sıradaki blok sayısını yukarı yuvarlar ve fire payı ekler."
+}

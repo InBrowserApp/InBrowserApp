@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de blocos para muro de arrimo",
+  "description": "Calcule quantos blocos e chapins comprar para um muro reto. A estimativa inclui a parte enterrada, arredonda os blocos por fiada para cima e acrescenta uma margem para perdas."
+}

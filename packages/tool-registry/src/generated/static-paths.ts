@@ -120982,6 +120982,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "retaining-wall-block-calculator",
+    language: "ar",
+  },
+  {
+    slug: "retaining-wall-block-calculator",
+    language: "de",
+  },
+  {
+    slug: "retaining-wall-block-calculator",
+    language: "en",
+  },
+  {
+    slug: "retaining-wall-block-calculator",
+    language: "es",
+  },
+  {
+    slug: "retaining-wall-block-calculator",
+    language: "fr",
+  },
+  {
+    slug: "retaining-wall-block-calculator",
+    language: "he",
+  },
+  {
+    slug: "retaining-wall-block-calculator",
+    language: "hi",
+  },
+  {
+    slug: "retaining-wall-block-calculator",
+    language: "id",
+  },
+  {
+    slug: "retaining-wall-block-calculator",
+    language: "it",
+  },
+  {
+    slug: "retaining-wall-block-calculator",
+    language: "ja",
+  },
+  {
+    slug: "retaining-wall-block-calculator",
+    language: "ko",
+  },
+  {
+    slug: "retaining-wall-block-calculator",
+    language: "ms",
+  },
+  {
+    slug: "retaining-wall-block-calculator",
+    language: "nl",
+  },
+  {
+    slug: "retaining-wall-block-calculator",
+    language: "no",
+  },
+  {
+    slug: "retaining-wall-block-calculator",
+    language: "pl",
+  },
+  {
+    slug: "retaining-wall-block-calculator",
+    language: "pt",
+  },
+  {
+    slug: "retaining-wall-block-calculator",
+    language: "ru",
+  },
+  {
+    slug: "retaining-wall-block-calculator",
+    language: "sv",
+  },
+  {
+    slug: "retaining-wall-block-calculator",
+    language: "th",
+  },
+  {
+    slug: "retaining-wall-block-calculator",
+    language: "tr",
+  },
+  {
+    slug: "retaining-wall-block-calculator",
+    language: "vi",
+  },
+  {
+    slug: "retaining-wall-block-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "retaining-wall-block-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "retirement-calculator",
     language: "ar",
   },

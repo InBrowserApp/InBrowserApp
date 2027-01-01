@@ -6578,6 +6578,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "resize-pdf-pages",
   },
   {
+    category: "math",
+    name: "Kalkulator bloczków na mur oporowy",
+    slug: "retaining-wall-block-calculator",
+  },
+  {
     category: "finance",
     name: "Kalkulator oszczędności emerytalnych",
     slug: "retirement-calculator",

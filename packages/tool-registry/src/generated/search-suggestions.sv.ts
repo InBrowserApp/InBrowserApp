@@ -6578,6 +6578,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "resize-pdf-pages",
   },
   {
+    category: "math",
+    name: "Beräkna antal murstenar till stödmur",
+    slug: "retaining-wall-block-calculator",
+  },
+  {
     category: "finance",
     name: "Kalkylator för pensionssparande",
     slug: "retirement-calculator",

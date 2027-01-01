@@ -6578,6 +6578,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "resize-pdf-pages",
   },
   {
+    category: "math",
+    name: "Stapelblokken voor een keermuur berekenen",
+    slug: "retaining-wall-block-calculator",
+  },
+  {
     category: "finance",
     name: "Pensioensparen berekenen",
     slug: "retirement-calculator",

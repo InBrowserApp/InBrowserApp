@@ -6578,6 +6578,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "resize-pdf-pages",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณจำนวนบล็อกกำแพงกันดิน",
+    slug: "retaining-wall-block-calculator",
+  },
+  {
     category: "finance",
     name: "เครื่องคำนวณเงินเกษียณ",
     slug: "retirement-calculator",

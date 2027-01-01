@@ -6578,6 +6578,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "resize-pdf-pages",
   },
   {
+    category: "math",
+    name: "Calculadora de blocos para muro de arrimo",
+    slug: "retaining-wall-block-calculator",
+  },
+  {
     category: "finance",
     name: "Calculadora de aposentadoria",
     slug: "retirement-calculator",

@@ -171762,6 +171762,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "retaining-wall-block-calculator",
+    category: "math",
+    secondaryCategories: ["3d-cad"],
+    icon: "blocks",
+    tags: [
+      "retaining wall block calculator",
+      "landscape blocks",
+      "cap blocks",
+      "capstones",
+      "segmental retaining wall",
+      "blocks per course",
+      "embedment",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة بلوك الجدار الساند",
+        description:
+          "قدّر عدد البلوكات وأغطية الجدار الساند المستقيم. احسب الجزء المدفون وقرّب عدد البلوكات في كل صف إلى الأعلى ثم أضف نسبة الهدر لتحديد كمية الطلب لكل نوع.",
+      },
+      de: {
+        name: "Steinbedarf für eine Stützmauer berechnen",
+        description:
+          "Berechne Mauersteine und Abdecksteine für eine gerade Stützmauer. Der Rechner berücksichtigt die Einbindetiefe, rundet je Lage auf und weist beide Bestellmengen mit Zuschlag aus.",
+      },
+      en: {
+        name: "Retaining Wall Block Calculator",
+        description:
+          "Estimate blocks and caps for a straight retaining wall. Include buried depth, round up each course and add waste to get separate order quantities.",
+      },
+      es: {
+        name: "Calculadora de bloques para muros de contención",
+        description:
+          "Calcula los bloques y las piezas de coronación para un muro recto. Incluye la profundidad enterrada, redondea cada hilada al alza y añade un margen por pérdidas.",
+      },
+      fr: {
+        name: "Calcul du nombre de blocs pour un mur de soutènement",
+        description:
+          "Estimez les blocs et les chaperons à commander pour un mur droit. Le calcul tient compte de la hauteur enterrée, des blocs entiers par rang et des pertes.",
+      },
+      he: {
+        name: "מחשבון בלוקים לקיר תומך",
+        description:
+          "חשבו כמה בלוקים ואבני קופינג להזמין לקיר תומך ישר. החישוב כולל את עומק ההטמנה, עיגול כל שורה כלפי מעלה ותוספת פחת, ומציג כמויות נפרדות להזמנה.",
+      },
+      hi: {
+        name: "रिटेनिंग वॉल ब्लॉक कैलकुलेटर",
+        description:
+          "मिट्टी रोकने वाली सीधी दीवार के लिए ब्लॉक और कैप की संख्या अलग-अलग निकालें। ज़मीन में दबे हिस्से, हर कतार में पूरे ब्लॉक और कटाई व टूट-फूट के लिए अतिरिक्त मात्रा को हिसाब में लें।",
+      },
+      id: {
+        name: "Kalkulator Blok Dinding Penahan Tanah",
+        description:
+          "Hitung kebutuhan blok dan penutup untuk dinding penahan tanah yang lurus. Perhitungkan kedalaman tanam, pembulatan ke atas per baris, dan cadangan untuk memesan keduanya secara terpisah.",
+      },
+      it: {
+        name: "Calcolo dei blocchi per muri di contenimento",
+        description:
+          "Stima quanti blocchi e copertine ordinare per un muro rettilineo. Il calcolo include la parte interrata, arrotonda per eccesso i blocchi di ogni corso e aggiunge lo sfrido.",
+      },
+      ja: {
+        name: "土留めブロックの必要数計算機",
+        description:
+          "直線の擁壁に必要な土留めブロックと笠木ブロックの数を見積もります。根入れ深さを含め、各段の個数を切り上げ、切断や破損の予備を加えて発注数を別々に計算します。",
+      },
+      ko: {
+        name: "옹벽 블록 수량 계산기",
+        description:
+          "직선 옹벽에 필요한 블록과 상단 마감 블록 수를 계산합니다. 근입 깊이를 반영하고 한 단에 필요한 수량을 올림한 뒤 절단과 파손에 대비한 여유분을 더해 각각의 주문량을 구합니다.",
+      },
+      ms: {
+        name: "Kalkulator Blok Tembok Penahan Tanah",
+        description:
+          "Anggarkan bilangan blok dan penutup bagi tembok penahan tanah yang lurus. Ambil kira kedalaman bahagian tertanam, pembundaran ke atas bagi setiap lapisan dan lebihan untuk pesanan berasingan.",
+      },
+      nl: {
+        name: "Stapelblokken voor een keermuur berekenen",
+        description:
+          "Bereken hoeveel stapelblokken en muurafdekkers je nodig hebt voor een rechte keermuur. Neem de ingraafdiepte mee, rond per laag af naar boven en tel snijverlies en breuk mee.",
+      },
+      no: {
+        name: "Beregn antall blokker til støttemur",
+        description:
+          "Beregn blokker og toppstein til en rett støttemur. Ta med dybden under bakken, rund opp per skift og legg til svinn for å få separate bestillingsmengder.",
+      },
+      pl: {
+        name: "Kalkulator bloczków na mur oporowy",
+        description:
+          "Oblicz liczbę bloczków i daszków na prosty mur oporowy. Uwzględnij zagłębienie, zaokrąglenie w górę w każdej warstwie i zapas dla obu pozycji zamówienia.",
+      },
+      pt: {
+        name: "Calculadora de blocos para muro de arrimo",
+        description:
+          "Calcule quantos blocos e chapins comprar para um muro reto. A estimativa inclui a parte enterrada, arredonda os blocos por fiada para cima e acrescenta uma margem para perdas.",
+      },
+      ru: {
+        name: "Калькулятор блоков для подпорной стенки",
+        description:
+          "Рассчитайте отдельно количество блоков и накрывных плит для прямой подпорной стенки. Учтите заглубление, округление вверх в каждом ряду и запас на подрезку и бой.",
+      },
+      sv: {
+        name: "Beräkna antal murstenar till stödmur",
+        description:
+          "Beräkna murstenar och toppstenar till en rak stödmur. Ta med djupet under mark, avrunda uppåt per skift och lägg till spill för att få separata beställningsantal.",
+      },
+      th: {
+        name: "เครื่องคำนวณจำนวนบล็อกกำแพงกันดิน",
+        description:
+          "ประมาณจำนวนบล็อกก่อกำแพงกันดินแนวตรงและบล็อกครอบหัวกำแพงแยกกัน โดยรวมความลึกที่ฝังดิน ปัดจำนวนบล็อกต่อชั้นขึ้น และเผื่อการตัดและแตกหักก่อนสั่งซื้อ",
+      },
+      tr: {
+        name: "İstinat duvarı blok sayısı hesaplama",
+        description:
+          "Düz bir istinat duvarı için gereken blok ve harpuşta sayısını hesaplayın. Hesaplama gömülü kısmı da içerir, her sıradaki blok sayısını yukarı yuvarlar ve fire payı ekler.",
+      },
+      vi: {
+        name: "Công cụ tính số gạch block xây tường chắn đất",
+        description:
+          "Ước tính riêng số gạch block và số viên đậy đỉnh tường cho đoạn tường chắn đất thẳng. Tính cả phần chôn dưới đất, làm tròn lên số viên mỗi hàng và cộng phần hao hụt.",
+      },
+      "zh-CN": {
+        name: "挡土墙砌块用量计算器",
+        description:
+          "估算直线挡土墙的墙体砌块和压顶块用量。计入埋深，按每层整块数计算，再加上损耗余量，分别得出两种砌块的订购数量。",
+      },
+      "zh-TW": {
+        name: "擋土牆砌塊用量計算機",
+        description:
+          "估算直線擋土牆的牆身砌塊和壓頂磚用量。計入埋設深度，逐層以整塊計算，再加上損耗預留量，分別算出訂購數量。",
+      },
+    },
+  },
+  {
     slug: "retirement-calculator",
     category: "finance",
     icon: "piggy-bank",

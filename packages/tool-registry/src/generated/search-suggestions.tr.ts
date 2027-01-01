@@ -6578,6 +6578,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "resize-pdf-pages",
   },
   {
+    category: "math",
+    name: "İstinat duvarı blok sayısı hesaplama",
+    slug: "retaining-wall-block-calculator",
+  },
+  {
     category: "finance",
     name: "Emeklilik Birikimi Hesaplama",
     slug: "retirement-calculator",
