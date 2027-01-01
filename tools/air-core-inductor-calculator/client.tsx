@@ -84,12 +84,13 @@ export default function AirCoreInductorCalculator({
       notation: n < 0.0001 || n >= 1e9 ? "scientific" : "standard",
     })
   const title = inverse ? m.ideal : m.estimate
-  const value = r
+  const display = r
     ? number(
         r.value,
         inverse ? Math.max(6, Math.floor(Math.log10(r.value)) + 3) : 6
       ) + (inverse ? "" : " " + s.unit)
     : ""
+  const value = r?.low && display === number(1) ? "< " + number(1) : display
   const rows =
     r?.options.map((o) => [
       number(o.turns, 15),
@@ -98,13 +99,20 @@ export default function AirCoreInductorCalculator({
         s.unit,
     ]) ?? []
   const warnings = [r?.short && m.short, r?.low && m.low].filter(Boolean)
+  function line(label: string, expression: string) {
+    const text =
+      lang === "ar" || lang === "he"
+        ? "\u2066" + expression + "\u2069"
+        : expression
+    return label + " · " + text
+  }
   const copy = r
     ? [
-        m.diameter + " · " + s.diameter + " " + s.dimensions,
-        m.length + " · " + s.length + " " + s.dimensions,
-        m[known] + " · " + s[known] + (inverse ? " " + s.unit : ""),
-        title + " · " + value,
-        ...rows.map(([n, l]) => m.turns + " · " + n + " → " + l),
+        line(m.diameter, s.diameter.trim() + " " + s.dimensions),
+        line(m.length, s.length.trim() + " " + s.dimensions),
+        line(m[known], s[known].trim() + (inverse ? " " + s.unit : "")),
+        line(title, value),
+        ...rows.map(([n, l]) => line(m.turns, n + " → " + l)),
         ...warnings,
         m.note,
       ].join("\n")
@@ -200,6 +208,8 @@ export default function AirCoreInductorCalculator({
               <strong className="text-2xl tabular-nums" dir="ltr">
                 {value}
               </strong>
+            ) : errors.size ? (
+              "—"
             ) : (
               m.empty
             )}

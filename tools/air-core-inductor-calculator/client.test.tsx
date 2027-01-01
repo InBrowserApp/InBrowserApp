@@ -1,5 +1,5 @@
 import { cleanup, render, fireEvent, screen } from "@testing-library/react"
-import { afterEach, it, expect } from "vitest"
+import { afterEach, it, expect, vi } from "vitest"
 import Client from "./client"
 import m from "./messages/en.json"
 import { calculate, example, type Settings } from "./core/coil"
@@ -56,6 +56,10 @@ it("updates modes, shows limits and restores the example", () => {
   expect(screen.getByText("9.93103 µH")).toBeTruthy()
   change(select[2]!, "nH")
   expect(screen.getByText(m.low)).toBeTruthy()
+  change(input()[0]!, "58")
+  change(input()[1]!, "58")
+  change(input()[2]!, "999.9999")
+  expect(screen.getByText("< 1")).toBeTruthy()
   change(input()[1]!, "0.2")
   expect(screen.getByText(m.short)).toBeTruthy()
   change(input()[1]!, "-1")
@@ -64,4 +68,21 @@ it("updates modes, shows limits and restores the example", () => {
   expect(screen.getByText(m.empty)).toBeTruthy()
   fireEvent.click(screen.getByText(m.example))
   expect(screen.getByText("24.0832")).toBeTruthy()
+})
+it("keeps complete numeric expressions in RTL copies", async () => {
+  const writeText = vi.fn().mockResolvedValue(undefined)
+  vi.stubGlobal("navigator", { clipboard: { writeText } })
+  try {
+    render(<Client lang="he" messages={m} />)
+    fireEvent.change(screen.getAllByRole("combobox")[0]!, {
+      target: { value: "turns" },
+    })
+    fireEvent.click(screen.getByText(m.copy))
+    expect(await screen.findByText(m.copied)).toBeTruthy()
+    expect(writeText).toHaveBeenCalledWith(
+      expect.stringContaining("\u206624 → 9.93103 µH\u2069")
+    )
+  } finally {
+    vi.unstubAllGlobals()
+  }
 })

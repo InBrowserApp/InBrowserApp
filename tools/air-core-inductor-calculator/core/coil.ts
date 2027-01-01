@@ -54,13 +54,12 @@ export function calculate(s: Settings, lang: string) {
   const inductance = (n: Decimal) => n.mul(n).mul(square).div(denominator)
   const turns = inverse ? known.mul(denominator).div(square).sqrt() : known
   const lower = turns.floor()
+  const upper = turns.ceil()
   const options = inverse
-    ? [lower, turns.ceil()]
-        .filter((n, i) => n.gt(0) && (!i || !n.eq(lower)))
-        .map((n) => ({
-          turns: n.toNumber(),
-          inductance: inductance(n).toNumber(),
-        }))
+    ? (lower.gt(0) && !lower.eq(upper) ? [lower, upper] : [upper]).map((n) => ({
+        turns: n.toNumber(),
+        inductance: inductance(n).toNumber(),
+      }))
     : []
   return {
     errors,
