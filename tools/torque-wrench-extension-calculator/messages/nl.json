@@ -1,6 +1,6 @@
 {
   "torque": "Voorgeschreven aanhaalmoment",
-  "unit": "Eenheid van moment",
+  "unit": "Eenheid (zonder omrekening)",
   "length": "Sleutellengte L",
   "offset": "Adapterlengte A",
   "angle": "Hoek van de adapter (°)",

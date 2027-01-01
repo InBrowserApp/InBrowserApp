@@ -1,6 +1,6 @@
 {
   "torque": "Couple de serrage prescrit",
-  "unit": "Unité de couple",
+  "unit": "Unité de couple (sans conversion)",
   "length": "Longueur de la clé L",
   "offset": "Longueur de l’adaptateur A",
   "angle": "Angle de l’adaptateur (°)",

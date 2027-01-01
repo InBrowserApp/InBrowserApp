@@ -68,3 +68,12 @@ it("changes the setting, angle and units, recovers from errors and clears", () =
   click(m.example)
   expect(screen.getByText(m.factor)).toBeTruthy()
 })
+
+it("preserves all input digits at a right angle", () => {
+  const value = "999999999.9999"
+  expect(solve({ torque: value, length: value, angle: "90" }).result).toEqual({
+    setting: "999,999,999.9999",
+    effective: "999,999,999.9999",
+    factor: "1",
+  })
+})

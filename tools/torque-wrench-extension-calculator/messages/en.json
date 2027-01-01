@@ -1,6 +1,6 @@
 {
   "torque": "Required fastener torque",
-  "unit": "Torque unit",
+  "unit": "Torque unit (no conversion)",
   "length": "Wrench length L",
   "offset": "Adapter length A",
   "angle": "Adapter angle (°)",

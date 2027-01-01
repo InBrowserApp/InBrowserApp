@@ -1,6 +1,6 @@
 {
   "torque": "Gerekli sıkma torku",
-  "unit": "Tork birimi",
+  "unit": "Tork birimi (değer değişmez)",
   "length": "Anahtar uzunluğu L",
   "offset": "Adaptör uzunluğu A",
   "angle": "Adaptör açısı (°)",

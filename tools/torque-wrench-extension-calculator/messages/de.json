@@ -1,6 +1,6 @@
 {
   "torque": "Vorgegebenes Anzugsdrehmoment",
-  "unit": "Drehmomenteinheit",
+  "unit": "Einheit (ohne Umrechnung)",
   "length": "Schlüssellänge L",
   "offset": "Adapterlänge A",
   "angle": "Adapterwinkel (°)",

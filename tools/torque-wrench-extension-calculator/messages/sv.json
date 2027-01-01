@@ -1,6 +1,6 @@
 {
   "torque": "Föreskrivet åtdragningsmoment",
-  "unit": "Enhet för vridmoment",
+  "unit": "Enhet (utan omräkning)",
   "length": "Nyckellängd L",
   "offset": "Adapterlängd A",
   "angle": "Adaptervinkel (°)",

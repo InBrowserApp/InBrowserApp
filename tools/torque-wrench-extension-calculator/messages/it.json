@@ -1,6 +1,6 @@
 {
   "torque": "Coppia di serraggio prescritta",
-  "unit": "Unità di coppia",
+  "unit": "Unità di coppia (senza conversione)",
   "length": "Lunghezza chiave L",
   "offset": "Lunghezza adattatore A",
   "angle": "Angolo adattatore (°)",

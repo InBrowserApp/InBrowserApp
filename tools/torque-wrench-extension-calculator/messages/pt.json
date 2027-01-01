@@ -1,6 +1,6 @@
 {
   "torque": "Torque de aperto especificado",
-  "unit": "Unidade de torque",
+  "unit": "Unidade de torque (sem conversão)",
   "length": "Comprimento do torquímetro L",
   "offset": "Comprimento do adaptador A",
   "angle": "Ângulo do adaptador (°)",

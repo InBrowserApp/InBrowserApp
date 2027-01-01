@@ -1,6 +1,6 @@
 {
   "torque": "Mô-men siết yêu cầu",
-  "unit": "Đơn vị mô-men",
+  "unit": "Đơn vị mô-men (không quy đổi)",
   "length": "Chiều dài cờ lê L",
   "offset": "Chiều dài đầu nối A",
   "angle": "Góc đầu nối (°)",

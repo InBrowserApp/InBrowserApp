@@ -1,6 +1,6 @@
 {
   "torque": "Torsi pengencangan yang diperlukan",
-  "unit": "Satuan torsi",
+  "unit": "Satuan torsi (tanpa konversi)",
   "length": "Panjang kunci L",
   "offset": "Panjang adaptor A",
   "angle": "Sudut adaptor (°)",

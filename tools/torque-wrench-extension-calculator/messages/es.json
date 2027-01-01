@@ -1,6 +1,6 @@
 {
   "torque": "Par de apriete especificado",
-  "unit": "Unidad de par",
+  "unit": "Unidad de par (sin conversión)",
   "length": "Longitud de la llave L",
   "offset": "Longitud del adaptador A",
   "angle": "Ángulo del adaptador (°)",

@@ -1,6 +1,6 @@
 {
   "torque": "Foreskrevet tiltrekkingsmoment",
-  "unit": "Enhet for dreiemoment",
+  "unit": "Enhet (uten omregning)",
   "length": "Nøkkellengde L",
   "offset": "Adapterlengde A",
   "angle": "Adaptervinkel (°)",

@@ -57,7 +57,12 @@ export function calculate(input: Inputs, lang: string) {
   if (effective.lte(0)) errors.angle = "geometry"
   if (!torque || errors.angle) return { errors, degrees }
   const factor = length.div(effective)
-  const show = (n: Decimal) => format.format(n.toFixed() as `${number}`)
+  // At a right angle the input torque and length pass through unchanged.
+  const output =
+    degrees === 90
+      ? new Intl.NumberFormat(lang, { maximumFractionDigits: 4 })
+      : format
+  const show = (n: Decimal) => output.format(n.toFixed() as `${number}`)
   return {
     errors,
     degrees,

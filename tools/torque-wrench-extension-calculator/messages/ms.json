@@ -1,6 +1,6 @@
 {
   "torque": "Tork pengetatan yang diperlukan",
-  "unit": "Unit tork",
+  "unit": "Unit tork (tanpa penukaran nilai)",
   "length": "Panjang sepana L",
   "offset": "Panjang penyesuai A",
   "angle": "Sudut penyesuai (°)",

@@ -1,6 +1,6 @@
 {
   "torque": "Wymagany moment dokręcania",
-  "unit": "Jednostka momentu",
+  "unit": "Jednostka (bez przeliczania)",
   "length": "Długość klucza L",
   "offset": "Długość adaptera A",
   "angle": "Kąt adaptera (°)",
