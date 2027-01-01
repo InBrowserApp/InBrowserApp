@@ -57,11 +57,14 @@ test("keeps separate drafts, reports narrow rolls and clears stale results", asy
     fireEvent.change(screen.getByLabelText(label + " (m)"), {
       target: { value },
     })
-  edit(m.roll, "4")
+  edit(m.roll, "0")
+  expect(screen.queryByText(m.empty)).toBeNull()
+  edit(m.roll, "\u202E4")
   expect(screen.getByText(m.narrow)).toBeTruthy()
   fireEvent.click(btn(m.copy))
   expect(await screen.findByText(m.copied)).toBeTruthy()
   expect(write.mock.calls[0]![0]).toContain(m.narrow)
+  expect(write.mock.calls[0]![0]).not.toContain("\u202E")
   edit(m.roll, "")
   expect(screen.queryByText(m.cut)).toBeNull()
   edit(m.length, "0")

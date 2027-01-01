@@ -38,7 +38,8 @@ export default function PondLinerCalculator({
   }
   const { errors, result: r } = calculate(plan, method, lang)
   const u = unit === "metric" ? "m" : "ft"
-  const num = new Intl.NumberFormat(lang, { maximumFractionDigits: 6 }).format
+  const num = new Intl.NumberFormat(lang, { useGrouping: false }).format
+  const area = new Intl.NumberFormat(lang, { maximumFractionDigits: 6 }).format
   const estimate = method === "estimate"
   const fields: Field[] = estimate
     ? ["length", "width", "depth", "edge", "roll"]
@@ -47,13 +48,13 @@ export default function PondLinerCalculator({
   if (r) {
     rows.push(
       [m.sheet, num(r.length) + " × " + num(r.width) + " " + u],
-      [m.area, num(r.area) + " " + u + "²"],
+      [m.area, area(r.area) + " " + u + "²"],
       [m.minimum, num(r.minimum) + " " + u]
     )
     if (r.cut && r.order)
       rows.push(
         [m.cut, num(r.cut) + " " + u],
-        [m.order, num(r.order) + " " + u + "²"]
+        [m.order, area(r.order) + " " + u + "²"]
       )
   }
   const inputs = fields
@@ -113,7 +114,7 @@ export default function PondLinerCalculator({
               key={k}
               className={
                 "row-span-3 grid min-w-0 grid-rows-subgrid " +
-                (k === "roll" ? "col-span-full" : "")
+                (k === "roll" && estimate ? "col-span-full" : "")
               }
             >
               <label className="self-end text-sm font-medium" htmlFor={id + k}>
@@ -127,7 +128,12 @@ export default function PondLinerCalculator({
                 ref={i === 0 ? first : undefined}
                 className="h-11 tabular-nums md:text-base"
                 value={plan[k]}
-                onChange={(e) => update({ ...plan, [k]: e.target.value })}
+                onChange={(e) =>
+                  update({
+                    ...plan,
+                    [k]: e.target.value.replace(/\p{Bidi_Control}/gu, ""),
+                  })
+                }
                 aria-invalid={errors.has(k)}
                 aria-describedby={errors.has(k) ? id + k + "error" : undefined}
               />
@@ -200,9 +206,11 @@ export default function PondLinerCalculator({
           {r?.narrow && (
             <p className="font-medium text-destructive">{m.narrow}</p>
           )}
-          <p className="text-sm text-muted-foreground">
-            {r ? m.note : m.empty}
-          </p>
+          {!errors.size && (
+            <p className="text-sm text-muted-foreground">
+              {r ? m.note : m.empty}
+            </p>
+          )}
         </div>
       </section>
     </div>
