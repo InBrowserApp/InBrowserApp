@@ -203463,6 +203463,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "time-weighted-return-calculator",
+    category: "finance",
+    icon: "chart-line",
+    tags: [
+      "time-weighted return calculator",
+      "TWR",
+      "TWRR",
+      "portfolio performance",
+      "geometric linking",
+      "investment return",
+      "cash flows",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة العائد المرجّح بالزمن (TWR)",
+        description:
+          "احسب العائد التراكمي المرجّح بالزمن من قيم المحفظة والإيداعات والسحوبات. راجع عائد كل فترة وصافي ربح الاستثمار.",
+      },
+      de: {
+        name: "Zeitgewichtete Rendite berechnen",
+        description:
+          "Berechne die kumulierte zeitgewichtete Rendite (TWR) aus Depotwerten, Einzahlungen und Auszahlungen. Prüfe die Rendite je Zeitraum und den Gewinn oder Verlust deiner Anlage.",
+      },
+      en: {
+        name: "Time-Weighted Return Calculator",
+        description:
+          "Calculate cumulative time-weighted return (TWR) from portfolio values, deposits and withdrawals. Check each period’s return and your net investment gain.",
+      },
+      es: {
+        name: "Calculadora de rentabilidad ponderada por tiempo (TWR)",
+        description:
+          "Calcula la rentabilidad acumulada ponderada por tiempo a partir del valor de la cartera, las aportaciones y las retiradas. Consulta la rentabilidad de cada periodo y la ganancia neta.",
+      },
+      fr: {
+        name: "Calculateur de rendement pondéré dans le temps (TWR)",
+        description:
+          "Calculez le rendement cumulé pondéré dans le temps à partir des valeurs du portefeuille, des versements et des retraits. Vérifiez le rendement par période et le gain net.",
+      },
+      he: {
+        name: "מחשבון תשואה משוקללת זמן (TWR)",
+        description:
+          "חשבו את התשואה המצטברת המשוקללת לפי זמן על סמך שווי התיק, ההפקדות והמשיכות. בדקו את התשואה בכל תקופה ואת הרווח הנקי מההשקעה.",
+      },
+      hi: {
+        name: "टाइम-वेटेड रिटर्न कैलकुलेटर (TWR)",
+        description:
+          "पोर्टफ़ोलियो के मूल्य, जमा और निकासी से कुल समय-भारित रिटर्न निकालें। हर अवधि का रिटर्न और निवेश पर शुद्ध लाभ देखें।",
+      },
+      id: {
+        name: "Kalkulator Imbal Hasil Tertimbang Waktu (TWR)",
+        description:
+          "Hitung imbal hasil kumulatif tertimbang waktu dari nilai portofolio, setoran, dan penarikan. Periksa imbal hasil tiap periode dan keuntungan bersih investasi Anda.",
+      },
+      it: {
+        name: "Calcolatore del rendimento ponderato per il tempo (TWR)",
+        description:
+          "Calcola il rendimento cumulato ponderato per il tempo dai valori del portafoglio, dai versamenti e dai prelievi. Verifica il rendimento di ogni periodo e il guadagno netto.",
+      },
+      ja: {
+        name: "時間加重収益率計算機",
+        description:
+          "ポートフォリオの評価額と入出金額から累計の時間加重収益率（TWR）を計算します。区間ごとの収益率と運用損益も確認できます。",
+      },
+      ko: {
+        name: "시간가중수익률 계산기",
+        description:
+          "포트폴리오 평가액과 입출금 내역으로 누적 시간가중수익률(TWR)을 계산하세요. 구간별 수익률과 투자 손익도 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Pulangan Berwajaran Masa (TWR)",
+        description:
+          "Kira pulangan terkumpul berwajaran masa berdasarkan nilai portfolio, deposit dan pengeluaran. Semak pulangan setiap tempoh serta keuntungan bersih pelaburan anda.",
+      },
+      nl: {
+        name: "Tijdgewogen rendement berekenen",
+        description:
+          "Bereken het cumulatieve tijdgewogen rendement (TWR) uit portefeuillewaarden, stortingen en opnames. Bekijk het rendement per periode en je netto beleggingsresultaat.",
+      },
+      no: {
+        name: "Beregn tidsvektet avkastning",
+        description:
+          "Beregn samlet tidsvektet avkastning (TWR) ut fra porteføljeverdier, innskudd og uttak. Se avkastningen for hver periode og netto gevinst eller tap.",
+      },
+      pl: {
+        name: "Kalkulator stopy zwrotu ważonej czasem",
+        description:
+          "Oblicz skumulowaną stopę zwrotu ważoną czasem (TWR) na podstawie wartości portfela, wpłat i wypłat. Sprawdź zwrot w każdym okresie oraz zysk lub stratę z inwestycji.",
+      },
+      pt: {
+        name: "Calculadora de rentabilidade ponderada pelo tempo (TWR)",
+        description:
+          "Calcule a rentabilidade acumulada ponderada pelo tempo com base nos valores da carteira, nos aportes e nas retiradas. Confira o retorno de cada período e o ganho líquido.",
+      },
+      ru: {
+        name: "Калькулятор доходности, взвешенной по времени",
+        description:
+          "Рассчитайте накопленную доходность, взвешенную по времени (TWR), по стоимости портфеля, пополнениям и снятиям. Проверьте доходность каждого периода и итоговую прибыль или убыток.",
+      },
+      sv: {
+        name: "Beräkna tidsviktad avkastning",
+        description:
+          "Beräkna den sammanlagda tidsviktade avkastningen (TWR) utifrån portföljvärden, insättningar och uttag. Se avkastningen per period och din nettovinst eller förlust.",
+      },
+      th: {
+        name: "เครื่องคำนวณผลตอบแทนแบบถ่วงน้ำหนักด้วยเวลา",
+        description:
+          "คำนวณอัตราผลตอบแทนสะสมแบบถ่วงน้ำหนักด้วยเวลา (TWR) จากมูลค่าพอร์ตและยอดฝากถอน ตรวจสอบผลตอบแทนแต่ละช่วงและกำไรหรือขาดทุนสุทธิจากการลงทุน",
+      },
+      tr: {
+        name: "Zaman ağırlıklı getiri hesaplama (TWR)",
+        description:
+          "Portföy değerleriyle yatırılan ve çekilen tutarlardan zaman ağırlıklı kümülatif getiriyi hesaplayın. Her dönemin getirisini ve net yatırım kazancınızı inceleyin.",
+      },
+      vi: {
+        name: "Máy tính tỷ suất sinh lời theo trọng số thời gian",
+        description:
+          "Tính tỷ suất sinh lời lũy kế theo trọng số thời gian (TWR) từ giá trị danh mục và các khoản nộp, rút tiền. Xem tỷ suất sinh lời từng kỳ và lãi lỗ ròng từ đầu tư.",
+      },
+      "zh-CN": {
+        name: "时间加权收益率计算器",
+        description:
+          "根据投资组合估值和资金存取记录，计算累计时间加权收益率（TWR），查看各期收益率和投资净损益。",
+      },
+      "zh-TW": {
+        name: "時間加權報酬率計算機",
+        description:
+          "依投資組合市值及資金存取紀錄，計算累計時間加權報酬率（TWR），查看各期報酬率及投資淨損益。",
+      },
+    },
+  },
+  {
     slug: "time-zone-converter",
     category: "time",
     icon: "globe",

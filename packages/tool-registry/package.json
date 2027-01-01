@@ -1564,6 +1564,7 @@
     "@tool/time-lapse-calculator": "workspace:*",
     "@tool/time-to-decimal-converter": "workspace:*",
     "@tool/time-to-save-calculator": "workspace:*",
+    "@tool/time-weighted-return-calculator": "workspace:*",
     "@tool/time-zone-converter": "workspace:*",
     "@tool/timecode-calculator": "workspace:*",
     "@tool/timer": "workspace:*",

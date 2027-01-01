@@ -7788,6 +7788,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "time-to-save-calculator",
   },
   {
+    category: "finance",
+    name: "Калькулятор доходности, взвешенной по времени",
+    slug: "time-weighted-return-calculator",
+  },
+  {
     category: "time",
     name: "Конвертер часовых поясов",
     slug: "time-zone-converter",

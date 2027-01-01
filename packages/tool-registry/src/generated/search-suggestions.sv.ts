@@ -7788,6 +7788,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "time-to-save-calculator",
   },
   {
+    category: "finance",
+    name: "Beräkna tidsviktad avkastning",
+    slug: "time-weighted-return-calculator",
+  },
+  {
     category: "time",
     name: "Tidszonskonverterare",
     slug: "time-zone-converter",

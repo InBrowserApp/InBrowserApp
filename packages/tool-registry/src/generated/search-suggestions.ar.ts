@@ -7788,6 +7788,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "time-to-save-calculator",
   },
   {
+    category: "finance",
+    name: "حاسبة العائد المرجّح بالزمن (TWR)",
+    slug: "time-weighted-return-calculator",
+  },
+  {
     category: "time",
     name: "محول المناطق الزمنية",
     slug: "time-zone-converter",

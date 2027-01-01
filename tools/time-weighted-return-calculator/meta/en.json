@@ -1,0 +1,4 @@
+{
+  "name": "Time-Weighted Return Calculator",
+  "description": "Calculate cumulative time-weighted return (TWR) from portfolio values, deposits and withdrawals. Check each period’s return and your net investment gain."
+}

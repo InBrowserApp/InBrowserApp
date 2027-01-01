@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del rendimento ponderato per il tempo (TWR)",
+  "description": "Calcola il rendimento cumulato ponderato per il tempo dai valori del portafoglio, dai versamenti e dai prelievi. Verifica il rendimento di ogni periodo e il guadagno netto."
+}

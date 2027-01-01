@@ -7788,6 +7788,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "time-to-save-calculator",
   },
   {
+    category: "finance",
+    name: "시간가중수익률 계산기",
+    slug: "time-weighted-return-calculator",
+  },
+  {
     category: "time",
     name: "시간대 변환기",
     slug: "time-zone-converter",
