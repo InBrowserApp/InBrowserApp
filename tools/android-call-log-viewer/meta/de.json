@@ -1,0 +1,4 @@
+{
+  "name": "Android-Anrufliste anzeigen und als CSV exportieren",
+  "description": "Öffne die XML-Anrufliste aus SMS Backup & Restore. Suche nach Namen oder Nummern, filtere entgangene Anrufe, prüfe die Gesamtdauer und exportiere Treffer als CSV."
+}

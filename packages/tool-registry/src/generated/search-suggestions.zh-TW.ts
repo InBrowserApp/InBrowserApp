@@ -218,6 +218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "android-app-bundle-viewer",
   },
   {
+    category: "spreadsheet",
+    name: "Android 通話記錄檢視器",
+    slug: "android-call-log-viewer",
+  },
+  {
     category: "developer",
     name: "Android R8 堆疊還原",
     slug: "android-r8-retrace",

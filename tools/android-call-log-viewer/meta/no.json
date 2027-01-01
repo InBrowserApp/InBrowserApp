@@ -1,0 +1,4 @@
+{
+  "name": "Vis anropsloggen fra Android og eksporter til CSV",
+  "description": "Åpne anropsloggen i XML-format fra SMS Backup & Restore. Søk på navn eller nummer, filtrer tapte anrop, se samlet varighet og eksporter treffene til CSV."
+}

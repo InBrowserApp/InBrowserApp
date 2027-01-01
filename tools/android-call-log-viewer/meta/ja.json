@@ -1,0 +1,4 @@
+{
+  "name": "Android通話履歴ビューアー",
+  "description": "SMS Backup & Restoreの通話履歴XMLを開き、連絡先や電話番号で検索。不在着信の絞り込みや合計通話時間の確認ができ、該当する履歴をCSVに書き出せます。"
+}

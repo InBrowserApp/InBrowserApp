@@ -1,0 +1,4 @@
+{
+  "name": "Visor del historial de llamadas de Android",
+  "description": "Abre el XML de llamadas de SMS Backup & Restore. Busca por contacto o número, filtra las llamadas perdidas, consulta la duración total y exporta los resultados a CSV."
+}

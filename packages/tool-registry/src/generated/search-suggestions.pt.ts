@@ -218,6 +218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "android-app-bundle-viewer",
   },
   {
+    category: "spreadsheet",
+    name: "Visualizador do histórico de chamadas do Android",
+    slug: "android-call-log-viewer",
+  },
+  {
     category: "developer",
     name: "Retrace do R8 para Android",
     slug: "android-r8-retrace",

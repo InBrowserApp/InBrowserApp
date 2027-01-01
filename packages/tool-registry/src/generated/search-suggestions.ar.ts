@@ -218,6 +218,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "android-app-bundle-viewer",
   },
   {
+    category: "spreadsheet",
+    name: "عارض سجلّ مكالمات Android",
+    slug: "android-call-log-viewer",
+  },
+  {
     category: "developer",
     name: "استعادة تتبّع مكدس Android باستخدام R8",
     slug: "android-r8-retrace",

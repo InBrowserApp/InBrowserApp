@@ -1,0 +1,4 @@
+{
+  "name": "Android 通話記錄檢視器",
+  "description": "開啟 SMS Backup & Restore 備份的通話記錄 XML 檔，依聯絡人或號碼搜尋、篩選未接來電、查看通話總時間，並將符合條件的記錄匯出為 CSV。"
+}

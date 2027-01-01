@@ -1,0 +1,4 @@
+{
+  "name": "Android-gespreksgeschiedenis bekijken en exporteren naar CSV",
+  "description": "Open het XML-bestand met oproepen uit SMS Backup & Restore. Zoek op naam of nummer, filter gemiste oproepen, bekijk de totale duur en exporteer de resultaten naar CSV."
+}
