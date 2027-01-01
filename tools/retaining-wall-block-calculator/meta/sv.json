@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna antal murstenar till stödmur",
+  "description": "Beräkna murstenar och toppstenar till en rak stödmur. Ta med djupet under mark, avrunda uppåt per skift och lägg till spill för att få separata beställningsantal."
+}

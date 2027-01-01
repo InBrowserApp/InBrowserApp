@@ -6578,6 +6578,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "resize-pdf-pages",
   },
   {
+    category: "math",
+    name: "옹벽 블록 수량 계산기",
+    slug: "retaining-wall-block-calculator",
+  },
+  {
     category: "finance",
     name: "은퇴자금 계산기",
     slug: "retirement-calculator",

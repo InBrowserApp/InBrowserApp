@@ -1322,6 +1322,7 @@
     "@tool/resistor-color-code-calculator": "workspace:*",
     "@tool/resistor-combination-calculator": "workspace:*",
     "@tool/resize-pdf-pages": "workspace:*",
+    "@tool/retaining-wall-block-calculator": "workspace:*",
     "@tool/retirement-calculator": "workspace:*",
     "@tool/revenue-retention-calculator": "workspace:*",
     "@tool/reverberation-time-calculator": "workspace:*",

@@ -6578,6 +6578,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "resize-pdf-pages",
   },
   {
+    category: "math",
+    name: "Calcul du nombre de blocs pour un mur de soutènement",
+    slug: "retaining-wall-block-calculator",
+  },
+  {
     category: "finance",
     name: "Calculateur d’épargne retraite",
     slug: "retirement-calculator",

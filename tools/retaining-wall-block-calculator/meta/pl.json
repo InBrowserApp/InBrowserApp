@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator bloczków na mur oporowy",
+  "description": "Oblicz liczbę bloczków i daszków na prosty mur oporowy. Uwzględnij zagłębienie, zaokrąglenie w górę w każdej warstwie i zapas dla obu pozycji zamówienia."
+}

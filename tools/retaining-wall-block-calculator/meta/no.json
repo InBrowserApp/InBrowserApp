@@ -1,0 +1,4 @@
+{
+  "name": "Beregn antall blokker til støttemur",
+  "description": "Beregn blokker og toppstein til en rett støttemur. Ta med dybden under bakken, rund opp per skift og legg til svinn for å få separate bestillingsmengder."
+}

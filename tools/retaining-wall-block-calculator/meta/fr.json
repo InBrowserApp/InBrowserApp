@@ -1,0 +1,4 @@
+{
+  "name": "Calcul du nombre de blocs pour un mur de soutènement",
+  "description": "Estimez les blocs et les chaperons à commander pour un mur droit. Le calcul tient compte de la hauteur enterrée, des blocs entiers par rang et des pertes."
+}

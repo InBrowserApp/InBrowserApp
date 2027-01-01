@@ -6578,6 +6578,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "resize-pdf-pages",
   },
   {
+    category: "math",
+    name: "Công cụ tính số gạch block xây tường chắn đất",
+    slug: "retaining-wall-block-calculator",
+  },
+  {
     category: "finance",
     name: "Công cụ tính tiền nghỉ hưu",
     slug: "retirement-calculator",

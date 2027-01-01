@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de bloques para muros de contención",
+  "description": "Calcula los bloques y las piezas de coronación para un muro recto. Incluye la profundidad enterrada, redondea cada hilada al alza y añade un margen por pérdidas."
+}

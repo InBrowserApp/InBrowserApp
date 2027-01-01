@@ -6578,6 +6578,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "resize-pdf-pages",
   },
   {
+    category: "math",
+    name: "Calcolo dei blocchi per muri di contenimento",
+    slug: "retaining-wall-block-calculator",
+  },
+  {
     category: "finance",
     name: "Calcolatore del risparmio per la pensione",
     slug: "retirement-calculator",
