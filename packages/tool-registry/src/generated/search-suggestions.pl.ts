@@ -213,6 +213,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "air-conditioner-btu-calculator",
   },
   {
+    category: "science",
+    name: "Kalkulator cewki powietrznej",
+    slug: "air-core-inductor-calculator",
+  },
+  {
     category: "developer",
     name: "Przeglądarka Android App Bundle",
     slug: "android-app-bundle-viewer",

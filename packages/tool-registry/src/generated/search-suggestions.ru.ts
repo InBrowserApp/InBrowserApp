@@ -213,6 +213,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "air-conditioner-btu-calculator",
   },
   {
+    category: "science",
+    name: "Калькулятор однослойной катушки без сердечника",
+    slug: "air-core-inductor-calculator",
+  },
+  {
     category: "developer",
     name: "Просмотр Android App Bundle",
     slug: "android-app-bundle-viewer",

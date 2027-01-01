@@ -213,6 +213,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "air-conditioner-btu-calculator",
   },
   {
+    category: "science",
+    name: "Hava Nüveli Bobin Hesaplayıcı",
+    slug: "air-core-inductor-calculator",
+  },
+  {
     category: "developer",
     name: "Android App Bundle Görüntüleyici",
     slug: "android-app-bundle-viewer",

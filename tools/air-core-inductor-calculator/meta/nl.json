@@ -1,0 +1,4 @@
+{
+  "name": "Luchtspoel berekenen",
+  "description": "Schat de zelfinductie of het aantal windingen van een enkellaagse luchtspoel met de formule van Wheeler. Vergelijk hele windingen bij dezelfde gemiddelde diameter en wikkellengte."
+}

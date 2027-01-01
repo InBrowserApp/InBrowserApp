@@ -213,6 +213,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "air-conditioner-btu-calculator",
   },
   {
+    category: "science",
+    name: "Luchtspoel berekenen",
+    slug: "air-core-inductor-calculator",
+  },
+  {
     category: "developer",
     name: "Android App Bundle-viewer",
     slug: "android-app-bundle-viewer",

@@ -213,6 +213,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "air-conditioner-btu-calculator",
   },
   {
+    category: "science",
+    name: "空心線圈電感計算機",
+    slug: "air-core-inductor-calculator",
+  },
+  {
     category: "developer",
     name: "Android AAB 檢視器",
     slug: "android-app-bundle-viewer",

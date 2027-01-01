@@ -5526,6 +5526,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "air-core-inductor-calculator",
+    category: "science",
+    icon: "magnet",
+    tags: [
+      "air core inductor",
+      "coil inductance calculator",
+      "coil turns calculator",
+      "single layer solenoid",
+      "Wheeler formula",
+      "air wound coil",
+      "microhenry",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة محاثة الملف الهوائي",
+        description:
+          "قدّر المحاثة أو عدد لفات ملف ذي قلب هوائي وطبقة واحدة بمعادلة ويلر. استخدم القطر المتوسط وطول اللف لمقارنة النتائج لأعداد صحيحة من اللفات.",
+      },
+      de: {
+        name: "Luftspulenrechner für Induktivität und Windungszahl",
+        description:
+          "Schätze Induktivität oder Windungszahl einer einlagigen Luftspule mit der Wheeler-Formel. Vergleiche ganze Windungszahlen bei gleichem mittleren Durchmesser und gleicher Wicklungslänge.",
+      },
+      en: {
+        name: "Air Core Inductor Calculator",
+        description:
+          "Estimate inductance or turns for a single-layer air core coil with Wheeler’s formula. Compare whole turns using the mean diameter and winding length.",
+      },
+      es: {
+        name: "Calculadora de bobinas con núcleo de aire",
+        description:
+          "Estima la inductancia o las espiras de una bobina de aire de una capa con la fórmula de Wheeler. Compara números enteros de espiras con el diámetro medio y la longitud del bobinado.",
+      },
+      fr: {
+        name: "Calculateur de bobine à air",
+        description:
+          "Estimez l’inductance ou le nombre de spires d’une bobine à air monocouche avec la formule de Wheeler. Comparez des nombres entiers de spires à partir du diamètre moyen et de la longueur du bobinage.",
+      },
+      he: {
+        name: "מחשבון סליל עם ליבת אוויר",
+        description:
+          "העריכו השראות או מספר ליפופים בסליל חד־שכבתי עם ליבת אוויר לפי נוסחת וילר. השוו מספרי ליפופים שלמים לפי הקוטר הממוצע ואורך הליפוף.",
+      },
+      hi: {
+        name: "एयर कोर इंडक्टर कैलकुलेटर",
+        description:
+          "व्हीलर के सूत्र से एक परत वाली एयर कोर कॉइल का प्रेरकत्व या फेरों की संख्या निकालें। औसत व्यास और वाइंडिंग की लंबाई के आधार पर पूरे फेरों के नतीजे मिलाएँ।",
+      },
+      id: {
+        name: "Kalkulator Induktor Inti Udara",
+        description:
+          "Perkirakan induktansi atau jumlah lilitan kumparan inti udara satu lapis dengan rumus Wheeler. Bandingkan lilitan penuh berdasarkan diameter rata-rata dan panjang gulungan.",
+      },
+      it: {
+        name: "Calcolatore per bobine in aria",
+        description:
+          "Stima l’induttanza o il numero di spire di una bobina in aria a strato singolo con la formula di Wheeler. Confronta numeri interi di spire usando diametro medio e lunghezza dell’avvolgimento.",
+      },
+      ja: {
+        name: "空芯コイルのインダクタンス計算機",
+        description:
+          "Wheelerの式で単層空芯コイルのインダクタンスや巻数を概算。平均直径と巻線長から、巻数を整数にした場合のインダクタンスを比較できます。",
+      },
+      ko: {
+        name: "공심 코일 인덕턴스 계산기",
+        description:
+          "휠러(Wheeler) 공식으로 단층 공심 코일의 인덕턴스 또는 권선 수를 추정하세요. 평균 지름과 권선 길이를 기준으로 정수 권선 수에 따른 인덕턴스를 비교할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Induktor Teras Udara",
+        description:
+          "Anggarkan induktans atau bilangan lilitan gegelung teras udara selapis dengan formula Wheeler. Bandingkan lilitan penuh berdasarkan diameter purata dan panjang belitan.",
+      },
+      nl: {
+        name: "Luchtspoel berekenen",
+        description:
+          "Schat de zelfinductie of het aantal windingen van een enkellaagse luchtspoel met de formule van Wheeler. Vergelijk hele windingen bij dezelfde gemiddelde diameter en wikkellengte.",
+      },
+      no: {
+        name: "Kalkulator for spoler med luftkjerne",
+        description:
+          "Bruk Wheelers formel til å anslå induktans eller antall vindinger i en ettlags spole med luftkjerne. Sammenlign hele vindinger ved samme middeldiameter og viklingslengde.",
+      },
+      pl: {
+        name: "Kalkulator cewki powietrznej",
+        description:
+          "Oszacuj indukcyjność lub liczbę zwojów jednowarstwowej cewki powietrznej ze wzoru Wheelera. Porównaj całkowite liczby zwojów przy tej samej średniej średnicy i długości uzwojenia.",
+      },
+      pt: {
+        name: "Calculadora de bobina com núcleo de ar",
+        description:
+          "Estime a indutância ou o número de espiras de uma bobina de camada única com núcleo de ar pela fórmula de Wheeler. Compare espiras inteiras com o mesmo diâmetro médio e comprimento do enrolamento.",
+      },
+      ru: {
+        name: "Калькулятор однослойной катушки без сердечника",
+        description:
+          "Оцените индуктивность или число витков однослойной катушки без сердечника по формуле Уилера. Сравните целые числа витков при заданных среднем диаметре и длине намотки.",
+      },
+      sv: {
+        name: "Beräkna induktans och antal varv för en luftspole",
+        description:
+          "Uppskatta induktansen eller antalet varv för en enlagrig luftspole med Wheelers formel. Jämför hela varv vid samma medeldiameter och lindningslängd.",
+      },
+      th: {
+        name: "เครื่องคำนวณขดลวดแกนอากาศ",
+        description:
+          "ประมาณค่าความเหนี่ยวนำหรือจำนวนรอบของขดลวดแกนอากาศชั้นเดียวด้วยสูตรของ Wheeler ใช้เส้นผ่านศูนย์กลางเฉลี่ยและความยาวขดลวดเพื่อเปรียบเทียบค่าที่ได้เมื่อพันเต็มรอบ",
+      },
+      tr: {
+        name: "Hava Nüveli Bobin Hesaplayıcı",
+        description:
+          "Wheeler formülüyle tek katlı hava nüveli bobinin endüktansını veya sarım sayısını hesaplayın. Ortalama çapı ve sarım uzunluğunu sabit tutarak tam sarım sayılarını karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính cuộn cảm lõi không khí",
+        description:
+          "Ước tính độ tự cảm hoặc số vòng dây của cuộn cảm lõi không khí quấn một lớp bằng công thức Wheeler. Dùng đường kính trung bình và chiều dài cuộn dây để so sánh các phương án có số vòng nguyên.",
+      },
+      "zh-CN": {
+        name: "空心线圈电感计算器",
+        description:
+          "用惠勒（Wheeler）公式估算单层空心线圈的电感量或匝数。输入平均直径和绕组长度，比较相邻整数匝数对应的电感量。",
+      },
+      "zh-TW": {
+        name: "空心線圈電感計算機",
+        description:
+          "用惠勒（Wheeler）公式估算單層空心線圈的電感值或匝數。輸入平均直徑和繞組長度，比較相鄰整數匝數對應的電感值。",
+      },
+    },
+  },
+  {
     slug: "android-app-bundle-viewer",
     category: "developer",
     icon: "box",

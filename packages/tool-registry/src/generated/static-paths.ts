@@ -3866,6 +3866,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "air-core-inductor-calculator",
+    language: "ar",
+  },
+  {
+    slug: "air-core-inductor-calculator",
+    language: "de",
+  },
+  {
+    slug: "air-core-inductor-calculator",
+    language: "en",
+  },
+  {
+    slug: "air-core-inductor-calculator",
+    language: "es",
+  },
+  {
+    slug: "air-core-inductor-calculator",
+    language: "fr",
+  },
+  {
+    slug: "air-core-inductor-calculator",
+    language: "he",
+  },
+  {
+    slug: "air-core-inductor-calculator",
+    language: "hi",
+  },
+  {
+    slug: "air-core-inductor-calculator",
+    language: "id",
+  },
+  {
+    slug: "air-core-inductor-calculator",
+    language: "it",
+  },
+  {
+    slug: "air-core-inductor-calculator",
+    language: "ja",
+  },
+  {
+    slug: "air-core-inductor-calculator",
+    language: "ko",
+  },
+  {
+    slug: "air-core-inductor-calculator",
+    language: "ms",
+  },
+  {
+    slug: "air-core-inductor-calculator",
+    language: "nl",
+  },
+  {
+    slug: "air-core-inductor-calculator",
+    language: "no",
+  },
+  {
+    slug: "air-core-inductor-calculator",
+    language: "pl",
+  },
+  {
+    slug: "air-core-inductor-calculator",
+    language: "pt",
+  },
+  {
+    slug: "air-core-inductor-calculator",
+    language: "ru",
+  },
+  {
+    slug: "air-core-inductor-calculator",
+    language: "sv",
+  },
+  {
+    slug: "air-core-inductor-calculator",
+    language: "th",
+  },
+  {
+    slug: "air-core-inductor-calculator",
+    language: "tr",
+  },
+  {
+    slug: "air-core-inductor-calculator",
+    language: "vi",
+  },
+  {
+    slug: "air-core-inductor-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "air-core-inductor-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "android-app-bundle-viewer",
     language: "ar",
   },

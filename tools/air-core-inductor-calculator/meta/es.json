@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de bobinas con núcleo de aire",
+  "description": "Estima la inductancia o las espiras de una bobina de aire de una capa con la fórmula de Wheeler. Compara números enteros de espiras con el diámetro medio y la longitud del bobinado."
+}

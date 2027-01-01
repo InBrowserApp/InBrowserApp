@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore per bobine in aria",
+  "description": "Stima l’induttanza o il numero di spire di una bobina in aria a strato singolo con la formula di Wheeler. Confronta numeri interi di spire usando diametro medio e lunghezza dell’avvolgimento."
+}
