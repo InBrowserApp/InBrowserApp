@@ -64,3 +64,14 @@ test("selects the problem line and withdraws stale output when timing changes", 
   expect(source.selectionStart).toBe(0)
   expect(screen.getByText(m.count)).toBeTruthy()
 })
+test("accepts decimal digits and visible titles without rewriting title text", () => {
+  expect(
+    check("０：００ Intro\n०:१० 👩‍💻\n๐:๒๐ پایان", "०:३५", "＋๕").output
+  ).toBe("00:00 Intro\n00:15 👩‍💻\n00:25 پایان")
+  expect(
+    check("00:00 Intro\n0:¹⁰ A\n0:20 \u200f\u200b", "", "").problems
+  ).toEqual([
+    { line: 2, kind: "format" },
+    { line: 3, kind: "title" },
+  ])
+})

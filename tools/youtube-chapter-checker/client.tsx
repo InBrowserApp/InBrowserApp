@@ -29,6 +29,9 @@ export default function YouTubeChapterChecker({
     duration,
     shift
   )
+  const example = ["00:00", "00:15", "00:35", "00:50"]
+    .map((time, i) => time + " " + m.titles[i])
+    .join("\n")
   const empty = !source && !duration && !shift
   function selectLine(line: number) {
     const field = input.current!
@@ -51,13 +54,7 @@ export default function YouTubeChapterChecker({
               size="sm"
               className="h-auto min-h-10 max-w-full whitespace-normal"
               onClick={() => {
-                setSource(
-                  empty
-                    ? ["00:00", "00:15", "00:35", "00:50"]
-                        .map((t, i) => t + " " + m.titles[i])
-                        .join("\n")
-                    : ""
-                )
+                setSource(empty ? example : "")
                 setDuration(empty ? "01:00" : "")
                 setShift("")
                 input.current?.focus()
@@ -79,20 +76,13 @@ export default function YouTubeChapterChecker({
             spellCheck={false}
             aria-describedby={id + "hint"}
             aria-invalid={!!problems.length}
-            placeholder={
-              "00:00 " +
-              m.titles[0] +
-              "\n00:15 " +
-              m.titles[1] +
-              "\n00:50 " +
-              m.titles[3]
-            }
+            placeholder={example}
           />
           <p id={id + "hint"} className="text-sm text-muted-foreground">
             {m.hint}
           </p>
           <div className="grid gap-3 sm:grid-cols-2">
-            <div className="grid grid-rows-[1fr_auto] gap-2">
+            <div className="grid gap-2 sm:row-span-3 sm:grid-rows-subgrid">
               <FieldLabel htmlFor={id + "duration"}>{m.duration}</FieldLabel>
               <Input
                 id={id + "duration"}
@@ -106,8 +96,17 @@ export default function YouTubeChapterChecker({
                   invalidDuration ? id + "durationError" : undefined
                 }
               />
+              {invalidDuration && (
+                <p
+                  id={id + "durationError"}
+                  role="alert"
+                  className="text-sm text-destructive"
+                >
+                  {m.invalidDuration}
+                </p>
+              )}
             </div>
-            <div className="grid grid-rows-[1fr_auto] gap-2">
+            <div className="grid gap-2 sm:row-span-3 sm:grid-rows-subgrid">
               <FieldLabel htmlFor={id + "shift"}>{m.shift}</FieldLabel>
               <Input
                 id={id + "shift"}
@@ -121,26 +120,18 @@ export default function YouTubeChapterChecker({
                   invalidShift ? id + "shiftError" : id + "shiftHint"
                 }
               />
+              {invalidShift && (
+                <p
+                  id={id + "shiftError"}
+                  role="alert"
+                  className="text-sm text-destructive"
+                >
+                  {m.invalidShift}
+                </p>
+              )}
             </div>
           </div>
-          {invalidDuration && (
-            <p
-              id={id + "durationError"}
-              role="alert"
-              className="text-sm text-destructive"
-            >
-              {m.invalidDuration}
-            </p>
-          )}
-          {invalidShift && (
-            <p
-              id={id + "shiftError"}
-              role="alert"
-              className="text-sm text-destructive"
-            >
-              {m.invalidShift}
-            </p>
-          )}
+
           <p id={id + "shiftHint"} className="text-sm text-muted-foreground">
             {m.shiftHint}
           </p>

@@ -1,9 +1,10 @@
 function digits(value: string) {
   return value
     .trim()
-    .normalize("NFKC")
+    .replace(/[０-９：＋－]/g, (c) => c.normalize("NFKC"))
     .replace(/\p{Bidi_Control}/gu, "")
-    .replace(/[٠-٩۰-۹]/g, (c) => String(c.charCodeAt(0) % 16))
+    .replace(/[٠-٩۰-۹๐-๙]/g, (c) => String(c.charCodeAt(0) % 16))
+    .replace(/[०-९]/g, (c) => String(c.charCodeAt(0) - 0x966))
 }
 
 function time(value: string) {
@@ -36,8 +37,9 @@ export function check(source: string, duration: string, shift: string) {
   const end = time(duration)
   const invalidDuration = !!duration.trim() && end === undefined
   const offset = digits(shift).replace(/^−/, "-") || "0"
+  const seconds = Number(offset)
   const invalidShift =
-    !/^[+-]?\d+$/.test(offset) || !Number.isSafeInteger(Number(offset))
+    !/^[+-]?\d+$/.test(offset) || !Number.isSafeInteger(seconds)
   const rows = source
     .split(/\r\n?|\n/)
     .map((raw, i) => ({ text: raw.trim(), line: i + 1 }))
@@ -55,11 +57,11 @@ export function check(source: string, duration: string, shift: string) {
       problems.push({ line, kind: "format" })
       continue
     }
-    if (!title) {
+    if (!title || !/[^\s\p{Default_Ignorable_Code_Point}\p{Cc}]/u.test(title)) {
       problems.push({ line, kind: "title" })
       continue
     }
-    const shifted = start + (i && !invalidShift ? Number(offset) : 0)
+    const shifted = start + (i && !invalidShift ? seconds : 0)
     if (!Number.isSafeInteger(shifted))
       return {
         invalidShift: true,
