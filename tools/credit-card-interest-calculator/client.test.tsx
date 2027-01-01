@@ -128,6 +128,9 @@ test("isolates date ranges and credits in right-to-left clipboard text", async (
       expect.stringContaining("\u20662026-04-01 – 2026-04-30\u2069")
     )
   )
+  expect(writeText.mock.calls[0]![0]).toContain(
+    "\u2066\u2066From\u2069 | \u2066Days\u2069 | \u2066Balance\u2069\u2069"
+  )
   expect(writeText.mock.calls[0]![0].replaceAll("\u200e", "")).toContain(
     "\u20662026-04-11 | 10 | -200.00\u2069"
   )

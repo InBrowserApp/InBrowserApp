@@ -41,7 +41,7 @@ export default function Report({
         [m.basis, number(cycle.basis)],
         ...summary,
       ].map(([label, value]) => label + " · " + isolate(value!)),
-      headers.join(" | "),
+      isolate(headers.map(isolate).join(" | ")),
       ...rows.map((row) => isolate(row.join(" | "))),
     ].join("\n")
   return (
