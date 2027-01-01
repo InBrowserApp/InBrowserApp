@@ -283,6 +283,7 @@
     "@tool/clear-notebook-outputs": "workspace:*",
     "@tool/click-speed-test": "workspace:*",
     "@tool/clock-out-calculator": "workspace:*",
+    "@tool/coast-fire-calculator": "workspace:*",
     "@tool/code-minifier": "workspace:*",
     "@tool/code-screenshot-generator": "workspace:*",
     "@tool/coffee-extraction-yield-calculator": "workspace:*",

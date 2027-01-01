@@ -36185,6 +36185,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "coast-fire-calculator",
+    category: "finance",
+    icon: "sprout",
+    tags: [
+      "Coast FIRE calculator",
+      "Coast FI number",
+      "financial independence",
+      "stop saving for retirement",
+      "retirement contributions",
+      "coasting to retirement",
+      "real return",
+      "withdrawal rate",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة Coast FIRE للتقاعد",
+        description:
+          "احسب مبلغ Coast FIRE وقدّر متى يمكنك التوقف عن الادخار للتقاعد. اعرف إلى أي مبلغ قد تنمو استثماراتك الحالية دون مساهمات إضافية.",
+      },
+      de: {
+        name: "Coast FIRE Rechner",
+        description:
+          "Berechne dein Coast-FIRE-Ziel und schätze, wann du mit dem Sparen fürs Alter aufhören könntest. Sieh, wie sich deine Anlagen ohne weitere Einzahlungen entwickeln könnten.",
+      },
+      en: {
+        name: "Coast FIRE Calculator",
+        description:
+          "Find your Coast FIRE number and estimate when you could stop saving for retirement. See how much your current investments could grow without new contributions.",
+      },
+      es: {
+        name: "Calculadora Coast FIRE",
+        description:
+          "Calcula tu objetivo Coast FIRE y cuándo podrías dejar de aportar para la jubilación. Estima cuánto podrían crecer tus inversiones actuales sin nuevas aportaciones.",
+      },
+      fr: {
+        name: "Calculateur Coast FIRE",
+        description:
+          "Calculez votre seuil Coast FIRE et estimez quand vous pourriez arrêter les versements pour la retraite. Voyez combien vos placements actuels pourraient valoir sans nouvel apport.",
+      },
+      he: {
+        name: "מחשבון Coast FIRE",
+        description:
+          "חשבו את הסכום הדרוש ל־Coast FIRE והעריכו מתי תוכלו להפסיק להפקיד לחיסכון לפרישה. בדקו כמה ההשקעות הנוכחיות עשויות לצמוח בלי הפקדות נוספות.",
+      },
+      hi: {
+        name: "Coast FIRE कैलकुलेटर",
+        description:
+          "अपना Coast FIRE लक्ष्य निकालें और जानें कि रिटायरमेंट के लिए नई बचत कब रोक सकते हैं। देखें कि बिना अतिरिक्त योगदान के आपका मौजूदा निवेश कितना बढ़ सकता है।",
+      },
+      id: {
+        name: "Kalkulator Coast FIRE",
+        description:
+          "Hitung target Coast FIRE dan perkirakan kapan Anda bisa berhenti menyetor dana pensiun. Lihat potensi pertumbuhan investasi saat ini tanpa setoran tambahan.",
+      },
+      it: {
+        name: "Calcolatore Coast FIRE",
+        description:
+          "Calcola la soglia Coast FIRE e stima quando potresti interrompere i versamenti per la pensione. Scopri quanto potrebbero crescere gli investimenti attuali senza nuovi apporti.",
+      },
+      ja: {
+        name: "Coast FIRE（コーストFIRE）計算機",
+        description:
+          "Coast FIREに必要な資産額と、老後のための積み立てをいつやめられるかを試算します。今から追加投資をしない場合に、現在の資産が退職時にいくらになるかも確認できます。",
+      },
+      ko: {
+        name: "Coast FIRE 계산기",
+        description:
+          "코스트 파이어(Coast FIRE)에 필요한 자산과 은퇴를 위한 추가 투자를 언제 멈출 수 있을지 계산하세요. 지금부터 추가로 투자하지 않아도 은퇴 시점까지 자산이 얼마나 늘어날지 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Coast FIRE",
+        description:
+          "Kira sasaran Coast FIRE dan anggarkan bila anda boleh berhenti mencarum untuk persaraan. Lihat potensi pertumbuhan pelaburan semasa tanpa caruman tambahan.",
+      },
+      nl: {
+        name: "Coast FIRE berekenen",
+        description:
+          "Bereken je Coast FIRE-bedrag en schat wanneer je zou kunnen stoppen met inleggen voor je pensioen. Bekijk hoe je beleggingen kunnen groeien zonder extra inleg.",
+      },
+      no: {
+        name: "Coast FIRE-kalkulator",
+        description:
+          "Beregn hvor mye du trenger for å nå Coast FIRE, og når du kan slutte å spare til pensjon. Se hvor mye investeringene dine kan vokse uten nye innskudd.",
+      },
+      pl: {
+        name: "Kalkulator Coast FIRE",
+        description:
+          "Oblicz kwotę potrzebną do osiągnięcia Coast FIRE i sprawdź, kiedy możesz zakończyć wpłaty na emeryturę. Zobacz, jak może rosnąć kapitał bez kolejnych wpłat.",
+      },
+      pt: {
+        name: "Calculadora Coast FIRE",
+        description:
+          "Calcule quanto precisa ter investido hoje para atingir o Coast FIRE e quando poderia parar de fazer aportes para a aposentadoria. Veja quanto seu patrimônio pode crescer sem novos aportes.",
+      },
+      ru: {
+        name: "Калькулятор Coast FIRE",
+        description:
+          "Рассчитайте сумму для Coast FIRE и узнайте, когда можно будет перестать откладывать на пенсию. Оцените, насколько вырастут ваши инвестиции без новых пополнений.",
+      },
+      sv: {
+        name: "Coast FIRE-kalkylator",
+        description:
+          "Beräkna ditt Coast FIRE-belopp och uppskatta när du kan sluta sätta av pengar till pensionen. Se hur mycket dina placeringar kan växa utan nya insättningar.",
+      },
+      th: {
+        name: "เครื่องคำนวณ Coast FIRE",
+        description:
+          "คำนวณเงินลงทุนที่ต้องมีเพื่อถึง Coast FIRE ประเมินว่าเมื่อไรจะหยุดออมเพิ่มเพื่อเกษียณได้ และดูว่าเงินลงทุนปัจจุบันอาจเติบโตได้เท่าไรหากไม่ลงทุนเพิ่ม",
+      },
+      tr: {
+        name: "Coast FIRE Hesaplama",
+        description:
+          "Coast FIRE için gereken birikimi ve emeklilik için ne zaman para ayırmayı bırakabileceğinizi hesaplayın. Yeni katkı yapmadan yatırımlarınızın ne kadar büyüyebileceğini görün.",
+      },
+      vi: {
+        name: "Công cụ tính Coast FIRE",
+        description:
+          "Tính số tiền cần có để đạt Coast FIRE và ước tính khi nào bạn có thể ngừng đầu tư thêm cho tuổi nghỉ hưu. Xem khoản đầu tư hiện tại có thể tăng lên bao nhiêu nếu không góp thêm tiền.",
+      },
+      "zh-CN": {
+        name: "Coast FIRE 计算器",
+        description:
+          "计算达到 Coast FIRE 需要多少投资，估算何时可以停止为退休追加投入，并查看从现在起不再投入时，现有投资到退休时可能增长到多少。",
+      },
+      "zh-TW": {
+        name: "Coast FIRE 計算機",
+        description:
+          "試算達到 Coast FIRE 所需的資產，估計何時能停止為退休追加投資，並查看從現在起不再投入時，現有投資到退休時可能累積到多少。",
+      },
+    },
+  },
+  {
     slug: "code-minifier",
     category: "developer",
     icon: "minimize-2",
