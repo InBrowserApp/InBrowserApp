@@ -13,6 +13,7 @@ import {
 } from "./core/circles"
 import type english from "./messages/en.json"
 
+const presets = { common, all: denominators, clear: [] }
 const action = "h-auto min-h-11 whitespace-normal"
 
 export default function PrintableFractionCircles({
@@ -90,27 +91,16 @@ export default function PrintableFractionCircles({
               })}
             </div>
             <div className="flex flex-wrap gap-2">
-              <Button
-                variant="outline"
-                className={action}
-                onClick={() => update({ selected: common })}
-              >
-                {m.common}
-              </Button>
-              <Button
-                variant="outline"
-                className={action}
-                onClick={() => update({ selected: denominators })}
-              >
-                {m.all}
-              </Button>
-              <Button
-                variant="outline"
-                className={action}
-                onClick={() => update({ selected: [] })}
-              >
-                {m.clear}
-              </Button>
+              {(["common", "all", "clear"] as const).map((key) => (
+                <Button
+                  key={key}
+                  variant="outline"
+                  className={action}
+                  onClick={() => update({ selected: presets[key] })}
+                >
+                  {m[key]}
+                </Button>
+              ))}
             </div>
             {!selected.length && (
               <p role="alert" className="text-sm text-destructive">
@@ -170,55 +160,63 @@ export default function PrintableFractionCircles({
           aria-label={m.preview}
           className="grid min-w-0 gap-3 rounded-xl border bg-muted/30 p-3 sm:p-5"
         >
-          <h2 className="text-sm font-medium">{m.preview}</h2>
           {sheet.pages.map((page, index) => (
-            <svg
-              key={index}
-              role="img"
-              aria-label={page
-                .map(({ n }) =>
-                  n === 1 ? m.whole : m.circle.replace("{n}", String(n))
-                )
-                .join(", ")}
-              direction="ltr"
-              className="mx-auto block w-full max-w-96 bg-white shadow-sm"
-              viewBox={`0 0 ${sheet.width} ${sheet.height}`}
-            >
-              {page.map(({ x, y, lines, texts, fill }, i) => (
-                <g key={i}>
-                  <g stroke="black" strokeWidth={stroke}>
-                    <circle
-                      cx={x}
-                      cy={y}
-                      r={radius}
-                      fill={fill ? `rgb(${fill.join(",")})` : "none"}
-                    />
-                    {/* Normalize trigonometric rounding across server and browser SVG output. */}
-                    {lines.map(([x1, y1, x2, y2], j) => (
-                      <line
-                        key={j}
-                        x1={x1.toFixed(4)}
-                        x2={x2.toFixed(4)}
-                        y1={y1.toFixed(4)}
-                        y2={y2.toFixed(4)}
+            <div key={index} className="grid gap-2">
+              <h2 className="flex items-center justify-between gap-2 text-sm font-medium">
+                {m.preview}
+                {sheet.pages.length > 1 && (
+                  <span dir="ltr">
+                    {index + 1} / {sheet.pages.length}
+                  </span>
+                )}
+              </h2>
+              <svg
+                role="img"
+                aria-label={page
+                  .map(({ n }) =>
+                    n === 1 ? m.whole : m.circle.replace("{n}", String(n))
+                  )
+                  .join(", ")}
+                direction="ltr"
+                className="mx-auto block w-full max-w-96 bg-white shadow-sm"
+                viewBox={`0 0 ${sheet.width} ${sheet.height}`}
+              >
+                {page.map(({ x, y, lines, texts, fill }, i) => (
+                  <g key={i}>
+                    <g stroke="black" strokeWidth={stroke}>
+                      <circle
+                        cx={x}
+                        cy={y}
+                        r={radius}
+                        fill={fill ? `rgb(${fill.join(",")})` : "none"}
                       />
-                    ))}
+                      {/* Normalize trigonometric rounding across server and browser SVG output. */}
+                      {lines.map(([x1, y1, x2, y2], j) => (
+                        <line
+                          key={j}
+                          x1={x1.toFixed(4)}
+                          x2={x2.toFixed(4)}
+                          y1={y1.toFixed(4)}
+                          y2={y2.toFixed(4)}
+                        />
+                      ))}
+                    </g>
+                    <g
+                      fill="black"
+                      fontFamily="Arial, sans-serif"
+                      fontSize={fontSize}
+                      textAnchor="middle"
+                    >
+                      {texts.map((t, j) => (
+                        <text key={j} x={t.x.toFixed(4)} y={t.y.toFixed(4)}>
+                          {t.text}
+                        </text>
+                      ))}
+                    </g>
                   </g>
-                  <g
-                    fill="black"
-                    fontFamily="Arial, sans-serif"
-                    fontSize={fontSize}
-                    textAnchor="middle"
-                  >
-                    {texts.map((t, j) => (
-                      <text key={j} x={t.x.toFixed(4)} y={t.y.toFixed(4)}>
-                        {t.text}
-                      </text>
-                    ))}
-                  </g>
-                </g>
-              ))}
-            </svg>
+                ))}
+              </svg>
+            </div>
           ))}
         </section>
       )}

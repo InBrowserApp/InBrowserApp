@@ -77,6 +77,7 @@ it("switches presets, blocks an empty selection and recovers from a failed downl
   const image = screen.getByRole("img")
   expect(image.querySelectorAll("circle")).toHaveLength(6)
   click(m.all)
+  expect(screen.getByText("1 / 2")).toBeTruthy()
   expect(screen.getAllByRole("img")).toHaveLength(2)
   click(m.common)
   click("8")
