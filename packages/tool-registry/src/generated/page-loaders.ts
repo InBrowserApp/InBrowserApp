@@ -61,6 +61,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
     import("@tool/air-changes-per-hour-calculator/page"),
   "air-conditioner-btu-calculator": () =>
     import("@tool/air-conditioner-btu-calculator/page"),
+  "air-core-inductor-calculator": () =>
+    import("@tool/air-core-inductor-calculator/page"),
   "android-app-bundle-viewer": () =>
     import("@tool/android-app-bundle-viewer/page"),
   "android-call-log-viewer": () => import("@tool/android-call-log-viewer/page"),

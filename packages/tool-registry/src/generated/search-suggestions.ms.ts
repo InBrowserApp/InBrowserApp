@@ -213,6 +213,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "air-conditioner-btu-calculator",
   },
   {
+    category: "science",
+    name: "Kalkulator Induktor Teras Udara",
+    slug: "air-core-inductor-calculator",
+  },
+  {
     category: "developer",
     name: "Pemapar Android App Bundle",
     slug: "android-app-bundle-viewer",

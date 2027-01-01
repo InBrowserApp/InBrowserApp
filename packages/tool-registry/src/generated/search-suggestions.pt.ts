@@ -213,6 +213,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "air-conditioner-btu-calculator",
   },
   {
+    category: "science",
+    name: "Calculadora de bobina com núcleo de ar",
+    slug: "air-core-inductor-calculator",
+  },
+  {
     category: "developer",
     name: "Visualizador de Android App Bundle",
     slug: "android-app-bundle-viewer",

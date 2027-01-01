@@ -1,0 +1,4 @@
+{
+  "name": "Calculateur de bobine à air",
+  "description": "Estimez l’inductance ou le nombre de spires d’une bobine à air monocouche avec la formule de Wheeler. Comparez des nombres entiers de spires à partir du diamètre moyen et de la longueur du bobinage."
+}

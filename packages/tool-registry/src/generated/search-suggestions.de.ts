@@ -213,6 +213,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "air-conditioner-btu-calculator",
   },
   {
+    category: "science",
+    name: "Luftspulenrechner für Induktivität und Windungszahl",
+    slug: "air-core-inductor-calculator",
+  },
+  {
     category: "developer",
     name: "Android-App-Bundle-Betrachter",
     slug: "android-app-bundle-viewer",

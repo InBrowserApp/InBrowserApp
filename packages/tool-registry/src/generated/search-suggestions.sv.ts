@@ -213,6 +213,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "air-conditioner-btu-calculator",
   },
   {
+    category: "science",
+    name: "Beräkna induktans och antal varv för en luftspole",
+    slug: "air-core-inductor-calculator",
+  },
+  {
     category: "developer",
     name: "Android App Bundle-visare",
     slug: "android-app-bundle-viewer",

@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna induktans och antal varv för en luftspole",
+  "description": "Uppskatta induktansen eller antalet varv för en enlagrig luftspole med Wheelers formel. Jämför hela varv vid samma medeldiameter och lindningslängd."
+}

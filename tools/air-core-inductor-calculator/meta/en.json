@@ -1,0 +1,4 @@
+{
+  "name": "Air Core Inductor Calculator",
+  "description": "Estimate inductance or turns for a single-layer air core coil with Wheeler’s formula. Compare whole turns using the mean diameter and winding length."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Luftspulenrechner für Induktivität und Windungszahl",
+  "description": "Schätze Induktivität oder Windungszahl einer einlagigen Luftspule mit der Wheeler-Formel. Vergleiche ganze Windungszahlen bei gleichem mittleren Durchmesser und gleicher Wicklungslänge."
+}

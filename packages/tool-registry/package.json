@@ -49,6 +49,7 @@
     "@tool/ai-image-upscaler": "workspace:*",
     "@tool/air-changes-per-hour-calculator": "workspace:*",
     "@tool/air-conditioner-btu-calculator": "workspace:*",
+    "@tool/air-core-inductor-calculator": "workspace:*",
     "@tool/android-app-bundle-viewer": "workspace:*",
     "@tool/android-call-log-viewer": "workspace:*",
     "@tool/android-r8-retrace": "workspace:*",

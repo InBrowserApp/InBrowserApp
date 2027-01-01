@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de bobina com núcleo de ar",
+  "description": "Estime a indutância ou o número de espiras de uma bobina de camada única com núcleo de ar pela fórmula de Wheeler. Compare espiras inteiras com o mesmo diâmetro médio e comprimento do enrolamento."
+}
