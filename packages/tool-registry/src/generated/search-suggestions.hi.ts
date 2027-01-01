@@ -7124,6 +7124,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "स्पीकर L-Pad कैलकुलेटर",
+    slug: "speaker-l-pad-calculator",
+  },
+  {
+    category: "audio",
     name: "स्पीकर SPL कैलकुलेटर",
     slug: "speaker-spl-calculator",
   },

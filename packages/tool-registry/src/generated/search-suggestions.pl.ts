@@ -7124,6 +7124,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Kalkulator tłumika L-pad do głośnika",
+    slug: "speaker-l-pad-calculator",
+  },
+  {
+    category: "audio",
     name: "Kalkulator SPL głośnika",
     slug: "speaker-spl-calculator",
   },

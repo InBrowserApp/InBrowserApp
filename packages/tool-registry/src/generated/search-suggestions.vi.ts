@@ -7124,6 +7124,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Công cụ tính mạch giảm âm L-Pad cho loa",
+    slug: "speaker-l-pad-calculator",
+  },
+  {
+    category: "audio",
     name: "Công cụ tính SPL loa",
     slug: "speaker-spl-calculator",
   },

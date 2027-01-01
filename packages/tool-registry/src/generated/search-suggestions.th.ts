@@ -7124,6 +7124,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "เครื่องคำนวณวงจรลดทอน L-Pad สำหรับลำโพง",
+    slug: "speaker-l-pad-calculator",
+  },
+  {
+    category: "audio",
     name: "เครื่องคำนวณ SPL ลำโพง",
     slug: "speaker-spl-calculator",
   },

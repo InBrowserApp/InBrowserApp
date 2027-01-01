@@ -7124,6 +7124,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Hoparlör L-Pad Hesaplayıcı",
+    slug: "speaker-l-pad-calculator",
+  },
+  {
+    category: "audio",
     name: "Hoparlör SPL Hesaplayıcı",
     slug: "speaker-spl-calculator",
   },

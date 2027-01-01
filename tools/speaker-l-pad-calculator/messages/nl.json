@@ -1,0 +1,23 @@
+{
+  "design": "Weerstanden berekenen",
+  "check": "Weerstanden controleren",
+  "load": "Impedantie van de unit",
+  "loss": "Demping",
+  "power": "Ingangsvermogen L-pad",
+  "series": "Serieweerstand",
+  "shunt": "Weerstand parallel aan de unit",
+  "input": "Ingangsimpedantie",
+  "driver": "Luidsprekerunit",
+  "heat": "Vermogensverdeling",
+  "circuit": "Aansluitschema L-pad",
+  "copy": "Resultaten kopiëren",
+  "copied": "Gekopieerd",
+  "failed": "Kopiëren mislukt",
+  "reset": "Voorbeeld herstellen",
+  "badLoad": "Vul een impedantie van 1 tot en met 100 Ω in.",
+  "badLoss": "Vul de demping in als een positieve waarde van 0,1 tot en met 60 dB.",
+  "badPower": "Vul het vermogen aan de ingang van de L-pad in, van 0,01 tot en met 10000 W.",
+  "badResistor": "Vul een weerstand van 0,001 tot en met 10000 Ω in.",
+  "empty": "Vul alle velden in om de schakeling te berekenen.",
+  "note": "Gebruik het vermogen dat de L-pad bereikt. Dat kan afwijken van het volledige nominale versterkervermogen. De wattages bij de weerstanden geven aan hoeveel vermogen als warmte vrijkomt. Kies weerstanden met voldoende vermogensreserve."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "L-pad-kalkylator för högtalarelement",
+  "description": "Beräkna serie- och parallellmotstånd för en L-pad till ett diskantelement. Kontrollera dämpning i dB, ingångsimpedans och effektförlust med egna motståndsvärden."
+}

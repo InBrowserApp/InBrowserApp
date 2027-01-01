@@ -1,0 +1,23 @@
+{
+  "design": "Hitung nilai resistor",
+  "check": "Periksa resistor",
+  "load": "Impedansi driver",
+  "loss": "Redaman",
+  "power": "Daya masuk ke L-pad",
+  "series": "Resistor seri",
+  "shunt": "Resistor paralel dengan driver",
+  "input": "Impedansi masukan",
+  "driver": "Driver",
+  "heat": "Pembagian daya",
+  "circuit": "Skema L-pad",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin",
+  "reset": "Atur ulang contoh",
+  "badLoad": "Masukkan impedansi dari 1 hingga 100 Ω.",
+  "badLoss": "Masukkan redaman positif dari 0,1 hingga 60 dB.",
+  "badPower": "Masukkan daya yang mencapai L-pad dari 0,01 hingga 10000 W.",
+  "badResistor": "Masukkan resistansi dari 0,001 hingga 10000 Ω.",
+  "empty": "Isi semua kolom untuk menghitung nilai rangkaian.",
+  "note": "Gunakan daya yang masuk ke rangkaian ini, bukan daya nominal penuh amplifier. Nilai dalam watt untuk tiap resistor menunjukkan daya yang dilepas sebagai panas. Sisakan margin keamanan saat memilih daya nominal resistor."
+}

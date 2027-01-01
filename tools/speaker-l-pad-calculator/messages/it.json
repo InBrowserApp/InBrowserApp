@@ -1,0 +1,23 @@
+{
+  "design": "Calcola le resistenze",
+  "check": "Verifica le resistenze",
+  "load": "Impedenza dell’altoparlante",
+  "loss": "Attenuazione",
+  "power": "Potenza in ingresso al circuito L-pad",
+  "series": "Resistenza in serie",
+  "shunt": "Resistenza in parallelo",
+  "input": "Impedenza d’ingresso",
+  "driver": "Altoparlante",
+  "heat": "Ripartizione della potenza",
+  "circuit": "Collegamento del circuito L-pad",
+  "copy": "Copia risultati",
+  "copied": "Risultati copiati",
+  "failed": "Copia non riuscita",
+  "reset": "Ripristina esempio",
+  "badLoad": "Inserisci un’impedenza da 1 a 100 Ω.",
+  "badLoss": "Inserisci un’attenuazione positiva da 0,1 a 60 dB.",
+  "badPower": "Inserisci la potenza in ingresso al circuito L-pad, da 0,01 a 10000 W.",
+  "badResistor": "Inserisci una resistenza da 0,001 a 10000 Ω.",
+  "empty": "Compila tutti i campi per calcolare i valori del circuito.",
+  "note": "Usa la potenza che arriva al circuito L-pad anziché la potenza nominale totale dell’amplificatore. I watt indicati per ciascun resistore rappresentano la potenza dissipata in calore. Prevedi un margine di sicurezza nella scelta della potenza nominale."
+}

@@ -7124,6 +7124,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "Калькулятор L-аттенюатора для динамика",
+    slug: "speaker-l-pad-calculator",
+  },
+  {
+    category: "audio",
     name: "Калькулятор звукового давления динамика",
     slug: "speaker-spl-calculator",
   },

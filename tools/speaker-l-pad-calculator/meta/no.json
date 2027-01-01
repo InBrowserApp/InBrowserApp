@@ -1,0 +1,4 @@
+{
+  "name": "L-pad-kalkulator for høyttalerelementer",
+  "description": "Beregn serie- og parallellmotstand for et L-ledd til et diskantelement. Sjekk demping i dB, inngangsimpedans og effekttap med egne motstandsverdier."
+}

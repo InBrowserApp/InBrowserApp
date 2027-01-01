@@ -7124,6 +7124,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "スピーカー用L型アッテネーター計算機",
+    slug: "speaker-l-pad-calculator",
+  },
+  {
+    category: "audio",
     name: "スピーカー音圧レベル計算ツール",
     slug: "speaker-spl-calculator",
   },

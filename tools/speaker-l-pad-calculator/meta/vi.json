@@ -1,0 +1,4 @@
+{
+  "name": "Công cụ tính mạch giảm âm L-Pad cho loa",
+  "description": "Tính điện trở nối tiếp và song song cho mạch L-Pad của loa treble hoặc củ loa khác. Nhập giá trị điện trở có sẵn để kiểm tra độ suy hao theo dB, trở kháng đầu vào và công suất tiêu tán."
+}

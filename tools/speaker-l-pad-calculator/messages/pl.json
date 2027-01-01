@@ -1,0 +1,23 @@
+{
+  "design": "Dobierz rezystory",
+  "check": "Sprawdź rezystory",
+  "load": "Impedancja przetwornika",
+  "loss": "Tłumienie",
+  "power": "Moc na wejściu tłumika",
+  "series": "Rezystor szeregowy",
+  "shunt": "Rezystor równoległy do przetwornika",
+  "input": "Impedancja wejściowa",
+  "driver": "Przetwornik",
+  "heat": "Rozkład mocy",
+  "circuit": "Schemat tłumika L-pad",
+  "copy": "Kopiuj wyniki",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować",
+  "reset": "Przywróć przykład",
+  "badLoad": "Podaj impedancję od 1 do 100 Ω.",
+  "badLoss": "Podaj tłumienie jako wartość dodatnią od 0,1 do 60 dB.",
+  "badPower": "Podaj moc na wejściu tłumika od 0,01 do 10000 W.",
+  "badResistor": "Podaj rezystancję od 0,001 do 10000 Ω.",
+  "empty": "Wypełnij wszystkie pola, aby obliczyć parametry układu.",
+  "note": "Podaj moc docierającą do tłumika. Może się ona różnić od pełnej mocy znamionowej wzmacniacza. Wartości w watach przy rezystorach oznaczają moc wydzielaną w postaci ciepła. Dobierz moc znamionową z zapasem."
+}

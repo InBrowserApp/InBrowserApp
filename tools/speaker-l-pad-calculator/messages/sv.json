@@ -1,0 +1,23 @@
+{
+  "design": "Beräkna motstånd",
+  "check": "Kontrollera motstånd",
+  "load": "Elementets impedans",
+  "loss": "Dämpning",
+  "power": "Ineffekt till L-pad",
+  "series": "Seriemotstånd",
+  "shunt": "Motstånd parallellt med elementet",
+  "input": "Ingångsimpedans",
+  "driver": "Element",
+  "heat": "Effektfördelning",
+  "circuit": "Kopplingsschema för L-pad",
+  "copy": "Kopiera resultat",
+  "copied": "Kopierat",
+  "failed": "Det gick inte att kopiera",
+  "reset": "Återställ exemplet",
+  "badLoad": "Ange en impedans från 1 till 100 Ω.",
+  "badLoss": "Ange dämpningen som ett positivt värde från 0,1 till 60 dB.",
+  "badPower": "Ange effekten som når dämpsatsen, från 0,01 till 10000 W.",
+  "badResistor": "Ange en resistans från 0,001 till 10000 Ω.",
+  "empty": "Fyll i alla fält för att beräkna kretsen.",
+  "note": "Använd effekten som når dämpsatsen. Den kan skilja sig från förstärkarens fulla märkeffekt. Wattvärdena för motstånden visar hur mycket effekt som omvandlas till värme. Välj märkeffekt med säkerhetsmarginal."
+}

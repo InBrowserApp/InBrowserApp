@@ -1,0 +1,23 @@
+{
+  "design": "Calcular resistencias",
+  "check": "Comprobar resistencias",
+  "load": "Impedancia del altavoz",
+  "loss": "Atenuación",
+  "power": "Potencia de entrada al L-pad",
+  "series": "Resistencia en serie",
+  "shunt": "Resistencia en paralelo",
+  "input": "Impedancia de entrada",
+  "driver": "Altavoz",
+  "heat": "Reparto de potencia",
+  "circuit": "Conexión del L-pad",
+  "copy": "Copiar resultados",
+  "copied": "Copiados",
+  "failed": "No se pudo copiar",
+  "reset": "Restablecer ejemplo",
+  "badLoad": "Introduce una impedancia de 1 a 100 Ω.",
+  "badLoss": "Introduce una atenuación positiva de 0,1 a 60 dB.",
+  "badPower": "Introduce la potencia que llega al L-pad, de 0,01 a 10000 W.",
+  "badResistor": "Introduce una resistencia de 0,001 a 10000 Ω.",
+  "empty": "Rellena todos los campos para calcular el circuito.",
+  "note": "Usa la potencia que llega al L-pad en lugar de la potencia nominal total del amplificador. Los vatios indicados para cada resistencia son la potencia que disipa en forma de calor. Deja un margen de seguridad al elegir su potencia nominal."
+}

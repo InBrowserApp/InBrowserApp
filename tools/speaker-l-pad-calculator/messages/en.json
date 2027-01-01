@@ -1,0 +1,23 @@
+{
+  "design": "Find resistor values",
+  "check": "Check resistors",
+  "load": "Driver impedance",
+  "loss": "Attenuation",
+  "power": "Power into the L-pad",
+  "series": "Series resistor",
+  "shunt": "Resistor across the driver",
+  "input": "Input impedance",
+  "driver": "Driver",
+  "heat": "Power distribution",
+  "circuit": "L-pad wiring",
+  "copy": "Copy results",
+  "copied": "Copied",
+  "failed": "Copy failed",
+  "reset": "Reset example",
+  "badLoad": "Enter an impedance from 1 to 100 Ω.",
+  "badLoss": "Enter a positive loss from 0.1 to 60 dB.",
+  "badPower": "Enter the power reaching the L-pad, from 0.01 to 10000 W.",
+  "badResistor": "Enter a resistance from 0.001 to 10000 Ω.",
+  "empty": "Fill in all the fields to calculate the circuit.",
+  "note": "Use the power entering this network, not the amplifier’s full rating. The resistor values in watts show heat dissipation. Allow a safety margin when choosing power ratings."
+}

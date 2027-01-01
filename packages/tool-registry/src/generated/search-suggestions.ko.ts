@@ -7124,6 +7124,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "스피커 L패드 감쇠기 계산기",
+    slug: "speaker-l-pad-calculator",
+  },
+  {
+    category: "audio",
     name: "스피커 음압 레벨 계산기",
     slug: "speaker-spl-calculator",
   },

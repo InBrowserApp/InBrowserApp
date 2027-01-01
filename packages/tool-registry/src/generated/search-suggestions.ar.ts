@@ -7124,6 +7124,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "audio",
+    name: "حاسبة مخفّض L-Pad للسماعات",
+    slug: "speaker-l-pad-calculator",
+  },
+  {
+    category: "audio",
     name: "حاسبة مستوى ضغط صوت السماعة",
     slug: "speaker-spl-calculator",
   },

@@ -1,0 +1,23 @@
+{
+  "design": "Tính điện trở",
+  "check": "Kiểm tra điện trở",
+  "load": "Trở kháng củ loa",
+  "loss": "Độ suy hao",
+  "power": "Công suất vào L-Pad",
+  "series": "Điện trở nối tiếp",
+  "shunt": "Điện trở song song với củ loa",
+  "input": "Trở kháng đầu vào",
+  "driver": "Củ loa",
+  "heat": "Phân bổ công suất",
+  "circuit": "Sơ đồ đấu L-Pad",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Không sao chép được",
+  "reset": "Khôi phục ví dụ",
+  "badLoad": "Nhập trở kháng từ 1 đến 100 Ω.",
+  "badLoss": "Nhập độ suy hao là số dương từ 0,1 đến 60 dB.",
+  "badPower": "Nhập công suất đưa vào L-Pad từ 0,01 đến 10000 W.",
+  "badResistor": "Nhập điện trở từ 0,001 đến 10000 Ω.",
+  "empty": "Điền đủ các trường để tính toán mạch.",
+  "note": "Dùng công suất thực tế đưa vào mạch, tránh lấy toàn bộ công suất định mức của ampli. Số watt hiển thị cho mỗi điện trở là công suất tỏa nhiệt. Hãy chọn công suất định mức có dự phòng an toàn."
+}

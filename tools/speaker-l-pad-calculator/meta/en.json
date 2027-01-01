@@ -1,0 +1,4 @@
+{
+  "name": "Speaker L-Pad Calculator",
+  "description": "Calculate series and parallel resistors for a speaker or tweeter L-pad. Check attenuation in dB, input impedance and power dissipation with your own resistor values."
+}
