@@ -6434,6 +6434,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Công cụ tính đa giác đều",
+    slug: "regular-polygon-calculator",
+  },
+  {
+    category: "math",
     name: "Máy tính nguy cơ tương đối và tỷ số odds",
     slug: "relative-risk-calculator",
   },

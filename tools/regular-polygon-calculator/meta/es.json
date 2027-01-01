@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de polígonos regulares",
+  "description": "Calcula el área, el perímetro, el lado, la apotema y el radio circunscrito a partir de una medida. Consulta el dibujo, los ángulos interiores y el ajuste de la ingletadora."
+}

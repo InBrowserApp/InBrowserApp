@@ -6434,6 +6434,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "正多边形计算器",
+    slug: "regular-polygon-calculator",
+  },
+  {
+    category: "math",
     name: "相对风险与比值比计算器",
     slug: "relative-risk-calculator",
   },

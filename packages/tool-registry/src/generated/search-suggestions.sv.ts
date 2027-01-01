@@ -6434,6 +6434,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Beräkna en regelbunden månghörning",
+    slug: "regular-polygon-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkylator för relativ risk och oddskvot",
     slug: "relative-risk-calculator",
   },

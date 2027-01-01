@@ -6434,6 +6434,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator wielokąta foremnego",
+    slug: "regular-polygon-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator ryzyka względnego i ilorazu szans",
     slug: "relative-risk-calculator",
   },

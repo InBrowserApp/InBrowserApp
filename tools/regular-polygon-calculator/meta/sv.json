@@ -1,0 +1,4 @@
+{
+  "name": "Beräkna en regelbunden månghörning",
+  "description": "Beräkna area, omkrets, sidlängd, inradie och omskriven cirkels radie för en regelbunden polygon utifrån ett mått. Se figur, innervinkel och geringsvinkel."
+}

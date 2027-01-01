@@ -6434,6 +6434,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Kalkulator Poligon Sekata",
+    slug: "regular-polygon-calculator",
+  },
+  {
+    category: "math",
     name: "Kalkulator Risiko Relatif dan Nisbah Odds",
     slug: "relative-risk-calculator",
   },

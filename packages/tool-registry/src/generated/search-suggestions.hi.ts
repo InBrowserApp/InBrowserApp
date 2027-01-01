@@ -6434,6 +6434,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "समबहुभुज कैलकुलेटर",
+    slug: "regular-polygon-calculator",
+  },
+  {
+    category: "math",
     name: "सापेक्ष जोखिम और ऑड्स अनुपात कैलकुलेटर",
     slug: "relative-risk-calculator",
   },
