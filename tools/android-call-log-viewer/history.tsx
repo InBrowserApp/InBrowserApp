@@ -24,21 +24,25 @@ export default function History({
   const table = useRef<HTMLDivElement>(null)
   const num = new Intl.NumberFormat(lang).format
   const { matches, duration } = useMemo(() => {
-    const text = query.trim().toLowerCase()
+    const text = query.trim().toLocaleLowerCase(lang)
     const digits = compact(text)
+    // Older backups use negative caller ID codes, not phone digits.
+    const code = /^-\d+$/.test(text)
     const matches = calls.filter(
       (c) =>
         (!type || c.kind === type) &&
-        (!text ||
-          c.contact.toLowerCase().includes(text) ||
-          c.number.toLowerCase().includes(text) ||
-          (digits && compact(c.number).includes(digits)))
+        (code
+          ? c.number === text
+          : !text ||
+            c.contact.toLocaleLowerCase(lang).includes(text) ||
+            c.number.toLocaleLowerCase(lang).includes(text) ||
+            (digits && compact(c.number).includes(digits)))
     )
     return {
       matches,
       duration: matches.reduce((sum, c) => sum + c.duration, 0),
     }
-  }, [calls, query, type])
+  }, [calls, query, type, lang])
   const pages = Math.ceil(matches.length / pageSize)
   function go(index: number) {
     setPage(index)
@@ -100,7 +104,14 @@ export default function History({
           {m.download}
         </Button>
       </div>
-      <div ref={table} className="max-h-96 overflow-auto rounded-lg border">
+      <div
+        ref={table}
+        role="region"
+        aria-label={m.total}
+        // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- Allow keyboard scrolling through the call history.
+        tabIndex={0}
+        className="max-h-96 overflow-auto rounded-lg border focus-visible:ring-2 focus-visible:ring-ring"
+      >
         {!matches.length ? (
           <p role="status" className="p-4 text-sm">
             {m.noMatches}

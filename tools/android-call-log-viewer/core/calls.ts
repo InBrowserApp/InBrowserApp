@@ -2,6 +2,7 @@ import { SaxesParser } from "saxes"
 import { writeCsv } from "@workspace/record-csv"
 import { guardCsvDelimiters } from "@workspace/record-csv/preview"
 
+const maxCalls = 100000
 export const types = [
   "other",
   "incoming",
@@ -75,7 +76,7 @@ export async function convert(file: File): Promise<Result> {
       presentation,
       kind: types[Number(type)] ?? "other",
     })
-    if (calls.length > 100000) invalid()
+    if (calls.length > maxCalls) invalid()
   })
   parser.on("closetag", () => {
     depth--
@@ -93,8 +94,9 @@ export async function convert(file: File): Promise<Result> {
       (!/^\d+$/.test(count) || Number(count) !== calls.length)
     )
       invalid()
-  } catch {
-    return { error: calls.length > 100000 ? "large" : "invalid" }
+  } catch (error) {
+    if (error instanceof DOMException) return { error: "error" }
+    return { error: calls.length > maxCalls ? "large" : "invalid" }
   }
   if (!calls.length) return { error: "empty" }
   return { calls: calls.sort((a, b) => Number(b.date) - Number(a.date)) }

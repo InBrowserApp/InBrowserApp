@@ -49,6 +49,7 @@ export default function AndroidCallLogViewer({
     <div className="grid min-w-0 grid-cols-1 gap-4">
       <FileDropPicker
         name={name}
+        compactName
         labels={m}
         buttonRef={button}
         icon={Phone}

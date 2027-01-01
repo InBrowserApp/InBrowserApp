@@ -2,6 +2,7 @@ import { render, screen, fireEvent, cleanup } from "@testing-library/react"
 import { afterEach, expect, test, vi } from "vitest"
 import { downloadBlob } from "@workspace/ui/lib/download-blob"
 import { convert, type Result } from "./core/calls"
+import History from "./history"
 import Client from "./client"
 import m from "./messages/en.json"
 vi.mock("@workspace/ui/lib/download-blob", () => ({ downloadBlob: vi.fn() }))
@@ -39,6 +40,11 @@ test("rejects damaged, unrelated, incomplete and oversized call logs", async () 
   ]) {
     expect(await convert(file(xml))).toEqual({ error: "invalid" })
   }
+  const unreadable = file("<calls/>")
+  vi.spyOn(unreadable, "slice").mockImplementation(() => {
+    throw new DOMException("Unavailable")
+  })
+  expect(await convert(unreadable)).toEqual({ error: "error" })
   expect(await convert(file("<calls/>"))).toEqual({ error: "empty" })
   expect(await convert({ size: 33 * 1024 * 1024 } as File)).toEqual({
     error: "large",
@@ -108,4 +114,22 @@ test("filters across pages and downloads all matches with protected fields", asy
   expect(screen.queryByText(m.download)).toBeNull()
   fireEvent.click(screen.getByText(m.clear))
   expect(screen.getByText(m.chooseFile)).toBeTruthy()
+})
+test("matches legacy caller codes exactly and respects Turkish casing", async () => {
+  const result = await convert(
+    file(`<calls>
+ <call number="-1" type="3" date="0" duration="0"/>
+ <call number="-10" type="3" date="0" duration="0"/>
+ <call number="+1202" type="1" date="0" duration="0" contact_name="İpek Işık"/>
+ </calls>`)
+  )
+  if ("error" in result) throw Error(result.error)
+  render(<History calls={result.calls} m={m} lang="tr" />)
+  const search = (value: string) =>
+    fireEvent.change(screen.getByRole("searchbox"), { target: { value } })
+  search("-1")
+  expect(screen.getByText("-1")).toBeTruthy()
+  expect(screen.getAllByRole("row")).toHaveLength(2)
+  search("ipek ışık")
+  expect(screen.getByText("+1202")).toBeTruthy()
 })
