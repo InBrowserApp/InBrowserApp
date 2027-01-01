@@ -112794,6 +112794,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "printable-piano-keyboard",
+    language: "ar",
+  },
+  {
+    slug: "printable-piano-keyboard",
+    language: "de",
+  },
+  {
+    slug: "printable-piano-keyboard",
+    language: "en",
+  },
+  {
+    slug: "printable-piano-keyboard",
+    language: "es",
+  },
+  {
+    slug: "printable-piano-keyboard",
+    language: "fr",
+  },
+  {
+    slug: "printable-piano-keyboard",
+    language: "he",
+  },
+  {
+    slug: "printable-piano-keyboard",
+    language: "hi",
+  },
+  {
+    slug: "printable-piano-keyboard",
+    language: "id",
+  },
+  {
+    slug: "printable-piano-keyboard",
+    language: "it",
+  },
+  {
+    slug: "printable-piano-keyboard",
+    language: "ja",
+  },
+  {
+    slug: "printable-piano-keyboard",
+    language: "ko",
+  },
+  {
+    slug: "printable-piano-keyboard",
+    language: "ms",
+  },
+  {
+    slug: "printable-piano-keyboard",
+    language: "nl",
+  },
+  {
+    slug: "printable-piano-keyboard",
+    language: "no",
+  },
+  {
+    slug: "printable-piano-keyboard",
+    language: "pl",
+  },
+  {
+    slug: "printable-piano-keyboard",
+    language: "pt",
+  },
+  {
+    slug: "printable-piano-keyboard",
+    language: "ru",
+  },
+  {
+    slug: "printable-piano-keyboard",
+    language: "sv",
+  },
+  {
+    slug: "printable-piano-keyboard",
+    language: "th",
+  },
+  {
+    slug: "printable-piano-keyboard",
+    language: "tr",
+  },
+  {
+    slug: "printable-piano-keyboard",
+    language: "vi",
+  },
+  {
+    slug: "printable-piano-keyboard",
+    language: "zh-CN",
+  },
+  {
+    slug: "printable-piano-keyboard",
+    language: "zh-TW",
+  },
+  {
     slug: "printable-place-value-chart",
     language: "ar",
   },

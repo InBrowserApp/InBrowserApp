@@ -1,0 +1,19 @@
+{
+  "settings": "Inställningar för övningsbladet",
+  "octaves": "Oktaver per diagram",
+  "labels": "Tonnamn",
+  "blank": "Utan namn",
+  "white": "Bara vita tangenter",
+  "sharps": "Alla tangenter med korsförtecken",
+  "flats": "Alla tangenter med b-förtecken",
+  "first": "Visa tonnamn bara på det första diagrammet",
+  "outline": "Visa bara konturerna av svarta tangenter för att spara bläck",
+  "paper": "Pappersformat",
+  "letter": "US Letter",
+  "count": "Diagram per sida",
+  "download": "Ladda ner PDF",
+  "preparing": "Förbereder PDF…",
+  "failed": "Det gick inte att skapa PDF-filen. Försök igen.",
+  "preview": "Förhandsvisning",
+  "guide": "Varje klaviatur går från C till C med de låga tonerna till vänster. Skriv övningens namn på raden ovanför."
+}

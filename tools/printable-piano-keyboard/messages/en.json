@@ -1,0 +1,19 @@
+{
+  "settings": "Worksheet settings",
+  "octaves": "Octaves per diagram",
+  "labels": "Note names",
+  "blank": "Blank",
+  "white": "White keys only",
+  "sharps": "All keys with sharps",
+  "flats": "All keys with flats",
+  "first": "Label only the first diagram",
+  "outline": "Outline black keys to save ink",
+  "paper": "Paper size",
+  "letter": "US Letter",
+  "count": "Diagrams per page",
+  "download": "Download PDF",
+  "preparing": "Preparing PDF…",
+  "failed": "Could not create the PDF. Try again.",
+  "preview": "Page preview",
+  "guide": "Each keyboard runs from C to C, with low notes on the left. Use the line above it to name the exercise."
+}

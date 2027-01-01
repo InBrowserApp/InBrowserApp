@@ -1,0 +1,19 @@
+{
+  "settings": "Thiết lập phiếu luyện tập",
+  "octaves": "Số quãng tám mỗi sơ đồ",
+  "labels": "Tên nốt",
+  "blank": "Để trống",
+  "white": "Chỉ ghi trên phím trắng",
+  "sharps": "Tất cả các phím, dùng dấu thăng",
+  "flats": "Tất cả các phím, dùng dấu giáng",
+  "first": "Chỉ ghi tên nốt trên sơ đồ đầu tiên",
+  "outline": "Chỉ in viền phím đen để tiết kiệm mực",
+  "paper": "Khổ giấy",
+  "letter": "US Letter",
+  "count": "Số sơ đồ mỗi trang",
+  "download": "Tải PDF",
+  "preparing": "Đang chuẩn bị PDF…",
+  "failed": "Không thể tạo PDF. Vui lòng thử lại.",
+  "preview": "Xem trước trang",
+  "guide": "Mỗi sơ đồ bắt đầu và kết thúc ở nốt Đô (C), các nốt trầm ở bên trái. Viết tên bài tập trên dòng kẻ phía trên bàn phím."
+}

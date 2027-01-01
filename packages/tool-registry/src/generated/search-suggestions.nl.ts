@@ -6133,6 +6133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-pace-band",
   },
   {
+    category: "music",
+    name: "Pianoklavier om te printen",
+    slug: "printable-piano-keyboard",
+  },
+  {
     category: "math",
     name: "Positietabel om af te drukken",
     slug: "printable-place-value-chart",

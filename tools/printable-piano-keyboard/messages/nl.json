@@ -1,0 +1,19 @@
+{
+  "settings": "Werkblad instellen",
+  "octaves": "Octaven per diagram",
+  "labels": "Nootnamen",
+  "blank": "Zonder namen",
+  "white": "Alleen witte toetsen",
+  "sharps": "Alle toetsen met kruisen",
+  "flats": "Alle toetsen met mollen",
+  "first": "Alleen het eerste diagram van namen voorzien",
+  "outline": "Alleen de omtrek van zwarte toetsen om inkt te besparen",
+  "paper": "Papierformaat",
+  "letter": "US Letter",
+  "count": "Diagrammen per pagina",
+  "download": "PDF downloaden",
+  "preparing": "PDF voorbereiden…",
+  "failed": "Kan de PDF niet maken. Probeer het opnieuw.",
+  "preview": "Paginavoorbeeld",
+  "guide": "Elk klavier loopt van C tot C, met de lage tonen links. Schrijf de naam van de oefening op de lijn erboven."
+}

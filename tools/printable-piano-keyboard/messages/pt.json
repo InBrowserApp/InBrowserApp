@@ -1,0 +1,19 @@
+{
+  "settings": "Configurações da folha",
+  "octaves": "Oitavas por diagrama",
+  "labels": "Nomes das notas",
+  "blank": "Em branco",
+  "white": "Apenas teclas brancas",
+  "sharps": "Todas as teclas com sustenidos",
+  "flats": "Todas as teclas com bemóis",
+  "first": "Mostrar as notas apenas no primeiro diagrama",
+  "outline": "Imprimir só o contorno das teclas pretas para economizar tinta",
+  "paper": "Tamanho do papel",
+  "letter": "Carta (EUA)",
+  "count": "Diagramas por página",
+  "download": "Baixar PDF",
+  "preparing": "Preparando o PDF…",
+  "failed": "Não foi possível criar o PDF. Tente novamente.",
+  "preview": "Prévia da página",
+  "guide": "Cada teclado vai de dó a dó (C), com as notas graves à esquerda. Use a linha acima do teclado para escrever o nome do exercício."
+}

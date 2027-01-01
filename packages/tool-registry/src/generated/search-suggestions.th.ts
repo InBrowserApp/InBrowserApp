@@ -6133,6 +6133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-pace-band",
   },
   {
+    category: "music",
+    name: "แผนผังคีย์เปียโนสำหรับพิมพ์",
+    slug: "printable-piano-keyboard",
+  },
+  {
     category: "math",
     name: "ตารางค่าประจำหลักสำหรับพิมพ์",
     slug: "printable-place-value-chart",

@@ -6133,6 +6133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-pace-band",
   },
   {
+    category: "music",
+    name: "Tastiera del pianoforte da stampare in PDF",
+    slug: "printable-piano-keyboard",
+  },
+  {
     category: "math",
     name: "Tabella del valore posizionale da stampare",
     slug: "printable-place-value-chart",

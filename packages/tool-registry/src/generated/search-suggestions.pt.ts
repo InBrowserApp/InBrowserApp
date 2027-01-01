@@ -6133,6 +6133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-pace-band",
   },
   {
+    category: "music",
+    name: "Teclado de piano para imprimir em PDF",
+    slug: "printable-piano-keyboard",
+  },
+  {
     category: "math",
     name: "Quadro de valor posicional para imprimir",
     slug: "printable-place-value-chart",

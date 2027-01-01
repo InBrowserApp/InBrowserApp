@@ -1,0 +1,19 @@
+{
+  "settings": "Innstillinger for øvingsarket",
+  "octaves": "Oktaver per diagram",
+  "labels": "Tonenavn",
+  "blank": "Uten navn",
+  "white": "Bare hvite tangenter",
+  "sharps": "Alle tangenter med kryss",
+  "flats": "Alle tangenter med b",
+  "first": "Vis tonenavn bare på det første diagrammet",
+  "outline": "Vis bare omrisset av svarte tangenter for å spare blekk",
+  "paper": "Papirformat",
+  "letter": "US Letter",
+  "count": "Diagrammer per side",
+  "download": "Last ned PDF",
+  "preparing": "Klargjør PDF…",
+  "failed": "Kunne ikke lage PDF-filen. Prøv igjen.",
+  "preview": "Forhåndsvisning",
+  "guide": "Hvert klaviatur går fra C til C med de dype tonene til venstre. Skriv navnet på øvelsen på linjen over."
+}

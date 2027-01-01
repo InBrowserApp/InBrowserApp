@@ -165466,6 +165466,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "printable-piano-keyboard",
+    category: "music",
+    secondaryCategories: ["pdf"],
+    icon: "piano",
+    tags: [
+      "printable piano keyboard",
+      "blank piano keyboard",
+      "piano keyboard diagram",
+      "piano keys chart",
+      "labeled piano keys",
+      "note names",
+      "piano worksheet",
+    ],
+    locales: {
+      ar: {
+        name: "مخطط مفاتيح البيانو للطباعة",
+        description:
+          "نزّل مخططات مفاتيح البيانو بصيغة PDF مع أسماء النغمات أو بدونها. اختر من أوكتاف واحد إلى ثلاثة، والدييز أو البيمول، وأضف مخططًا مرجعيًا اختياريًا على ورق A4 أو US Letter.",
+      },
+      de: {
+        name: "Klaviertastatur zum Ausdrucken",
+        description:
+          "Lade Klaviertastaturen mit oder ohne Notennamen als PDF herunter. Wähle eine bis drei Oktaven, Kreuz- oder B-Vorzeichen und auf Wunsch eine Vorlage auf A4 oder US Letter.",
+      },
+      en: {
+        name: "Printable Piano Keyboard",
+        description:
+          "Download blank or labeled piano keyboard diagrams as a PDF. Choose one to three octaves, sharps or flats, and an optional reference diagram on A4 or US Letter.",
+      },
+      es: {
+        name: "Teclado de piano para imprimir en PDF",
+        description:
+          "Descarga diagramas del teclado de piano con o sin notas. Elige de una a tres octavas, sostenidos o bemoles y un primer diagrama de referencia opcional en A4 o Carta.",
+      },
+      fr: {
+        name: "Clavier de piano à imprimer en PDF",
+        description:
+          "Téléchargez des schémas de clavier de piano avec ou sans le nom des notes. Choisissez une à trois octaves, des dièses ou des bémols et, si besoin, un modèle en haut de page au format A4 ou US Letter.",
+      },
+      he: {
+        name: "תרשים קלידי פסנתר להדפסה",
+        description:
+          "הורידו קובץ PDF עם תרשימי קלידי פסנתר ריקים או עם שמות התווים. בחרו בין אוקטבה אחת לשלוש, דיאזים או במולים, והוסיפו תרשים לדוגמה על דף A4 או US Letter לפי הצורך.",
+      },
+      hi: {
+        name: "प्रिंट करने योग्य पियानो कीबोर्ड चार्ट",
+        description:
+          "पियानो कीबोर्ड के खाली या नोट के नाम वाले चार्ट PDF में डाउनलोड करें। एक से तीन सप्तक, शार्प या फ़्लैट और A4 या US Letter आकार चुनें। चाहें तो पहला चार्ट नमूने के तौर पर रखें।",
+      },
+      id: {
+        name: "Diagram Tuts Piano Siap Cetak",
+        description:
+          "Unduh PDF diagram tuts piano kosong atau dengan nama nada. Pilih satu hingga tiga oktaf, tanda kres atau mol, serta ukuran A4 atau US Letter. Tambahkan diagram acuan jika perlu.",
+      },
+      it: {
+        name: "Tastiera del pianoforte da stampare in PDF",
+        description:
+          "Scarica schemi della tastiera del pianoforte con o senza i nomi delle note. Scegli da una a tre ottave, diesis o bemolli e un primo schema di riferimento facoltativo in formato A4 o US Letter.",
+      },
+      ja: {
+        name: "印刷用ピアノ鍵盤図",
+        description:
+          "音名なし・音名付きのピアノ鍵盤図をPDFでダウンロード。1〜3オクターブの範囲で、黒鍵の表記はシャープかフラットを選べます。A4・米国レターに対応し、最初の図だけを見本にできます。",
+      },
+      ko: {
+        name: "인쇄용 피아노 건반 그림",
+        description:
+          "빈 피아노 건반 그림이나 음이름이 표시된 그림을 PDF로 다운로드하세요. 1~3옥타브, 올림표 또는 내림표, A4 또는 미국 레터 용지를 선택하고 첫 그림만 예시로 쓸 수 있습니다.",
+      },
+      ms: {
+        name: "Rajah Papan Kekunci Piano untuk Dicetak",
+        description:
+          "Muat turun PDF rajah papan kekunci piano kosong atau berlabel. Pilih satu hingga tiga oktaf, tanda syap atau flet dan saiz A4 atau US Letter. Sertakan rajah rujukan jika perlu.",
+      },
+      nl: {
+        name: "Pianoklavier om te printen",
+        description:
+          "Download een pdf met pianoklavieren met of zonder nootnamen. Kies één tot drie octaven, kruisen of mollen en eventueel een ingevuld voorbeeld op A4 of US Letter.",
+      },
+      no: {
+        name: "Pianotangenter til utskrift",
+        description:
+          "Last ned en PDF med pianoklaviaturer med eller uten tonenavn. Velg én til tre oktaver, kryss eller b og eventuelt et utfylt eksempel på A4 eller US Letter.",
+      },
+      pl: {
+        name: "Klawiatura pianina do wydruku",
+        description:
+          "Pobierz PDF ze schematami klawiatury pianina z nazwami dźwięków lub bez nich. Wybierz od jednej do trzech oktaw, krzyżyki lub bemole i opcjonalny wzór na arkuszu A4 lub US Letter.",
+      },
+      pt: {
+        name: "Teclado de piano para imprimir em PDF",
+        description:
+          "Baixe diagramas de teclado de piano com ou sem os nomes das notas. Escolha de uma a três oitavas, sustenidos ou bemóis e, se quiser, um diagrama de referência em papel A4 ou Carta.",
+      },
+      ru: {
+        name: "Клавиатура пианино для печати",
+        description:
+          "Скачайте PDF со схемами клавиатуры пианино с названиями нот или без них. Выберите от одной до трёх октав, диезы или бемоли и при желании добавьте образец на лист A4 или US Letter.",
+      },
+      sv: {
+        name: "Pianotangenter att skriva ut",
+        description:
+          "Ladda ner ett övningsblad med pianoklaviaturer med eller utan tonnamn som PDF. Välj en till tre oktaver, kors eller b och ett valfritt exempel på A4 eller US Letter.",
+      },
+      th: {
+        name: "แผนผังคีย์เปียโนสำหรับพิมพ์",
+        description:
+          "ดาวน์โหลด PDF แผนผังคีย์เปียโนแบบเปล่าหรือแบบมีชื่อโน้ต เลือกช่วง 1 ถึง 3 อ็อกเทฟ ใช้ชาร์ปหรือแฟลต และใส่รูปตัวอย่างไว้ด้านบนได้ รองรับกระดาษ A4 และ US Letter",
+      },
+      tr: {
+        name: "Yazdırılabilir piyano klavyesi (PDF)",
+        description:
+          "Piyano klavyesi şemalarını boş veya nota adlarıyla indirin. A4 ya da US Letter kâğıt için bir ila üç oktav, diyez veya bemol seçin. İlk şemayı örnek olarak kullanabilirsiniz.",
+      },
+      vi: {
+        name: "Sơ đồ bàn phím piano để in",
+        description:
+          "Tải sơ đồ bàn phím piano dạng PDF, có hoặc không có tên nốt. Chọn từ một đến ba quãng tám, dùng dấu thăng hoặc dấu giáng và thêm sơ đồ mẫu trên giấy A4 hoặc US Letter.",
+      },
+      "zh-CN": {
+        name: "可打印的钢琴键盘图",
+        description:
+          "下载空白或标有音名的钢琴键盘图 PDF。每幅图可选一至三个八度，黑键可用升号或降号标注。支持 A4 和美式 Letter 纸，可在页首保留一幅参考图。",
+      },
+      "zh-TW": {
+        name: "可列印的鋼琴鍵盤圖",
+        description:
+          "下載空白或標有音名的鋼琴鍵盤圖 PDF。每張圖可選一到三個八度，黑鍵可用升記號或降記號標示。支援 A4 和美規 Letter 紙張，可保留第一張圖作為對照。",
+      },
+    },
+    relatedGroups: ["music-practice"],
+    relatedTools: [
+      "online-piano",
+      "piano-chord-finder",
+      "staff-paper-generator",
+      "blank-guitar-diagrams",
+    ],
+  },
+  {
     slug: "printable-place-value-chart",
     category: "math",
     secondaryCategories: ["pdf"],
@@ -401273,6 +401412,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "race-time-predictor",
       "run-walk-pace-calculator",
       "stopwatch",
+    ],
+  },
+  "printable-piano-keyboard": {
+    slug: "printable-piano-keyboard",
+    category: "music",
+    secondaryCategories: ["pdf"],
+    icon: "piano",
+    tags: [
+      "printable piano keyboard",
+      "blank piano keyboard",
+      "piano keyboard diagram",
+      "piano keys chart",
+      "labeled piano keys",
+      "note names",
+      "piano worksheet",
+    ],
+    locales: {
+      ar: {
+        name: "مخطط مفاتيح البيانو للطباعة",
+        description:
+          "نزّل مخططات مفاتيح البيانو بصيغة PDF مع أسماء النغمات أو بدونها. اختر من أوكتاف واحد إلى ثلاثة، والدييز أو البيمول، وأضف مخططًا مرجعيًا اختياريًا على ورق A4 أو US Letter.",
+      },
+      de: {
+        name: "Klaviertastatur zum Ausdrucken",
+        description:
+          "Lade Klaviertastaturen mit oder ohne Notennamen als PDF herunter. Wähle eine bis drei Oktaven, Kreuz- oder B-Vorzeichen und auf Wunsch eine Vorlage auf A4 oder US Letter.",
+      },
+      en: {
+        name: "Printable Piano Keyboard",
+        description:
+          "Download blank or labeled piano keyboard diagrams as a PDF. Choose one to three octaves, sharps or flats, and an optional reference diagram on A4 or US Letter.",
+      },
+      es: {
+        name: "Teclado de piano para imprimir en PDF",
+        description:
+          "Descarga diagramas del teclado de piano con o sin notas. Elige de una a tres octavas, sostenidos o bemoles y un primer diagrama de referencia opcional en A4 o Carta.",
+      },
+      fr: {
+        name: "Clavier de piano à imprimer en PDF",
+        description:
+          "Téléchargez des schémas de clavier de piano avec ou sans le nom des notes. Choisissez une à trois octaves, des dièses ou des bémols et, si besoin, un modèle en haut de page au format A4 ou US Letter.",
+      },
+      he: {
+        name: "תרשים קלידי פסנתר להדפסה",
+        description:
+          "הורידו קובץ PDF עם תרשימי קלידי פסנתר ריקים או עם שמות התווים. בחרו בין אוקטבה אחת לשלוש, דיאזים או במולים, והוסיפו תרשים לדוגמה על דף A4 או US Letter לפי הצורך.",
+      },
+      hi: {
+        name: "प्रिंट करने योग्य पियानो कीबोर्ड चार्ट",
+        description:
+          "पियानो कीबोर्ड के खाली या नोट के नाम वाले चार्ट PDF में डाउनलोड करें। एक से तीन सप्तक, शार्प या फ़्लैट और A4 या US Letter आकार चुनें। चाहें तो पहला चार्ट नमूने के तौर पर रखें।",
+      },
+      id: {
+        name: "Diagram Tuts Piano Siap Cetak",
+        description:
+          "Unduh PDF diagram tuts piano kosong atau dengan nama nada. Pilih satu hingga tiga oktaf, tanda kres atau mol, serta ukuran A4 atau US Letter. Tambahkan diagram acuan jika perlu.",
+      },
+      it: {
+        name: "Tastiera del pianoforte da stampare in PDF",
+        description:
+          "Scarica schemi della tastiera del pianoforte con o senza i nomi delle note. Scegli da una a tre ottave, diesis o bemolli e un primo schema di riferimento facoltativo in formato A4 o US Letter.",
+      },
+      ja: {
+        name: "印刷用ピアノ鍵盤図",
+        description:
+          "音名なし・音名付きのピアノ鍵盤図をPDFでダウンロード。1〜3オクターブの範囲で、黒鍵の表記はシャープかフラットを選べます。A4・米国レターに対応し、最初の図だけを見本にできます。",
+      },
+      ko: {
+        name: "인쇄용 피아노 건반 그림",
+        description:
+          "빈 피아노 건반 그림이나 음이름이 표시된 그림을 PDF로 다운로드하세요. 1~3옥타브, 올림표 또는 내림표, A4 또는 미국 레터 용지를 선택하고 첫 그림만 예시로 쓸 수 있습니다.",
+      },
+      ms: {
+        name: "Rajah Papan Kekunci Piano untuk Dicetak",
+        description:
+          "Muat turun PDF rajah papan kekunci piano kosong atau berlabel. Pilih satu hingga tiga oktaf, tanda syap atau flet dan saiz A4 atau US Letter. Sertakan rajah rujukan jika perlu.",
+      },
+      nl: {
+        name: "Pianoklavier om te printen",
+        description:
+          "Download een pdf met pianoklavieren met of zonder nootnamen. Kies één tot drie octaven, kruisen of mollen en eventueel een ingevuld voorbeeld op A4 of US Letter.",
+      },
+      no: {
+        name: "Pianotangenter til utskrift",
+        description:
+          "Last ned en PDF med pianoklaviaturer med eller uten tonenavn. Velg én til tre oktaver, kryss eller b og eventuelt et utfylt eksempel på A4 eller US Letter.",
+      },
+      pl: {
+        name: "Klawiatura pianina do wydruku",
+        description:
+          "Pobierz PDF ze schematami klawiatury pianina z nazwami dźwięków lub bez nich. Wybierz od jednej do trzech oktaw, krzyżyki lub bemole i opcjonalny wzór na arkuszu A4 lub US Letter.",
+      },
+      pt: {
+        name: "Teclado de piano para imprimir em PDF",
+        description:
+          "Baixe diagramas de teclado de piano com ou sem os nomes das notas. Escolha de uma a três oitavas, sustenidos ou bemóis e, se quiser, um diagrama de referência em papel A4 ou Carta.",
+      },
+      ru: {
+        name: "Клавиатура пианино для печати",
+        description:
+          "Скачайте PDF со схемами клавиатуры пианино с названиями нот или без них. Выберите от одной до трёх октав, диезы или бемоли и при желании добавьте образец на лист A4 или US Letter.",
+      },
+      sv: {
+        name: "Pianotangenter att skriva ut",
+        description:
+          "Ladda ner ett övningsblad med pianoklaviaturer med eller utan tonnamn som PDF. Välj en till tre oktaver, kors eller b och ett valfritt exempel på A4 eller US Letter.",
+      },
+      th: {
+        name: "แผนผังคีย์เปียโนสำหรับพิมพ์",
+        description:
+          "ดาวน์โหลด PDF แผนผังคีย์เปียโนแบบเปล่าหรือแบบมีชื่อโน้ต เลือกช่วง 1 ถึง 3 อ็อกเทฟ ใช้ชาร์ปหรือแฟลต และใส่รูปตัวอย่างไว้ด้านบนได้ รองรับกระดาษ A4 และ US Letter",
+      },
+      tr: {
+        name: "Yazdırılabilir piyano klavyesi (PDF)",
+        description:
+          "Piyano klavyesi şemalarını boş veya nota adlarıyla indirin. A4 ya da US Letter kâğıt için bir ila üç oktav, diyez veya bemol seçin. İlk şemayı örnek olarak kullanabilirsiniz.",
+      },
+      vi: {
+        name: "Sơ đồ bàn phím piano để in",
+        description:
+          "Tải sơ đồ bàn phím piano dạng PDF, có hoặc không có tên nốt. Chọn từ một đến ba quãng tám, dùng dấu thăng hoặc dấu giáng và thêm sơ đồ mẫu trên giấy A4 hoặc US Letter.",
+      },
+      "zh-CN": {
+        name: "可打印的钢琴键盘图",
+        description:
+          "下载空白或标有音名的钢琴键盘图 PDF。每幅图可选一至三个八度，黑键可用升号或降号标注。支持 A4 和美式 Letter 纸，可在页首保留一幅参考图。",
+      },
+      "zh-TW": {
+        name: "可列印的鋼琴鍵盤圖",
+        description:
+          "下載空白或標有音名的鋼琴鍵盤圖 PDF。每張圖可選一到三個八度，黑鍵可用升記號或降記號標示。支援 A4 和美規 Letter 紙張，可保留第一張圖作為對照。",
+      },
+    },
+    relatedGroups: ["music-practice"],
+    relatedTools: [
+      "online-piano",
+      "piano-chord-finder",
+      "staff-paper-generator",
+      "blank-guitar-diagrams",
     ],
   },
   "printable-place-value-chart": {

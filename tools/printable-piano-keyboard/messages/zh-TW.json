@@ -1,0 +1,19 @@
+{
+  "settings": "練習紙設定",
+  "octaves": "每張圖的八度數",
+  "labels": "音名標示",
+  "blank": "留白",
+  "white": "只標白鍵",
+  "sharps": "標示所有琴鍵（用升記號）",
+  "flats": "標示所有琴鍵（用降記號）",
+  "first": "只在第一張圖標示音名",
+  "outline": "黑鍵只印外框以節省墨水",
+  "paper": "紙張大小",
+  "letter": "美規 Letter",
+  "count": "每頁圖數",
+  "download": "下載 PDF",
+  "preparing": "正在準備 PDF…",
+  "failed": "無法建立 PDF，請再試一次。",
+  "preview": "頁面預覽",
+  "guide": "每張鍵盤圖都從 C 到 C，低音在左側。可在上方橫線寫下練習名稱。"
+}

@@ -1,0 +1,19 @@
+{
+  "settings": "Réglages de la fiche",
+  "octaves": "Octaves par diagramme",
+  "labels": "Nom des notes",
+  "blank": "Sans noms",
+  "white": "Touches blanches uniquement",
+  "sharps": "Toutes les touches avec dièses",
+  "flats": "Toutes les touches avec bémols",
+  "first": "Indiquer les notes sur le premier diagramme uniquement",
+  "outline": "Tracer le contour des touches noires pour économiser l’encre",
+  "paper": "Format du papier",
+  "letter": "US Letter",
+  "count": "Diagrammes par page",
+  "download": "Télécharger le PDF",
+  "preparing": "Préparation du PDF…",
+  "failed": "Impossible de créer le PDF. Réessayez.",
+  "preview": "Aperçu de la page",
+  "guide": "Chaque clavier va de do à do (C), avec les graves à gauche. Inscrivez le nom de l’exercice sur la ligne du dessus."
+}

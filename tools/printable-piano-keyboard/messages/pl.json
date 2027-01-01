@@ -1,0 +1,19 @@
+{
+  "settings": "Ustawienia arkusza",
+  "octaves": "Oktawy na diagramie",
+  "labels": "Nazwy dźwięków",
+  "blank": "Bez nazw",
+  "white": "Tylko białe klawisze",
+  "sharps": "Wszystkie klawisze z krzyżykami",
+  "flats": "Wszystkie klawisze z bemolami",
+  "first": "Pokaż nazwy tylko na pierwszym diagramie",
+  "outline": "Pokaż tylko kontury czarnych klawiszy, aby oszczędzić tusz",
+  "paper": "Format papieru",
+  "letter": "US Letter",
+  "count": "Diagramy na stronie",
+  "download": "Pobierz PDF",
+  "preparing": "Przygotowywanie PDF…",
+  "failed": "Nie udało się utworzyć pliku PDF. Spróbuj ponownie.",
+  "preview": "Podgląd strony",
+  "guide": "Każda klawiatura zaczyna się i kończy na C. Niskie dźwięki są po lewej stronie. Na linii powyżej wpisz nazwę ćwiczenia."
+}

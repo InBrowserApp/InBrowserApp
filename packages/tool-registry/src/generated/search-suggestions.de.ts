@@ -6133,6 +6133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-pace-band",
   },
   {
+    category: "music",
+    name: "Klaviertastatur zum Ausdrucken",
+    slug: "printable-piano-keyboard",
+  },
+  {
     category: "math",
     name: "Stellenwerttafel zum Ausdrucken",
     slug: "printable-place-value-chart",

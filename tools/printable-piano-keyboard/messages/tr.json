@@ -1,0 +1,19 @@
+{
+  "settings": "Çalışma sayfası ayarları",
+  "octaves": "Şema başına oktav sayısı",
+  "labels": "Nota adları",
+  "blank": "Boş",
+  "white": "Yalnızca beyaz tuşlar",
+  "sharps": "Tüm tuşlar, diyezli",
+  "flats": "Tüm tuşlar, bemollü",
+  "first": "Nota adlarını yalnızca ilk şemada göster",
+  "outline": "Mürekkep tasarrufu için siyah tuşların yalnızca dış çizgilerini yazdır",
+  "paper": "Kâğıt boyutu",
+  "letter": "US Letter",
+  "count": "Sayfa başına şema sayısı",
+  "download": "PDF indir",
+  "preparing": "PDF hazırlanıyor…",
+  "failed": "PDF oluşturulamadı. Tekrar deneyin.",
+  "preview": "Sayfa önizlemesi",
+  "guide": "Her klavye do (C) ile başlar ve do ile biter. Kalın sesler soldadır. Alıştırmanın adını üstteki çizgiye yazın."
+}

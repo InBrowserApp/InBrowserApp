@@ -6133,6 +6133,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-pace-band",
   },
   {
+    category: "music",
+    name: "Diagram Tuts Piano Siap Cetak",
+    slug: "printable-piano-keyboard",
+  },
+  {
     category: "math",
     name: "Tabel Nilai Tempat Siap Cetak",
     slug: "printable-place-value-chart",
