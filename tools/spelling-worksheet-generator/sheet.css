@@ -1,0 +1,131 @@
+.spw-sheet {
+  container-type: inline-size;
+  display: flex;
+  flex-direction: column;
+  aspect-ratio: 180/267;
+  background: white;
+  color: #16273b;
+  font:
+    1rem/1.25 Arial,
+    sans-serif;
+  print-color-adjust: exact;
+}
+.spw-sheet[data-paper="letter"] {
+  aspect-ratio: 185/248;
+}
+.spw-top,
+.spw-details,
+.spw-line {
+  display: flex;
+  align-items: center;
+  font-size: 2.5cqw;
+}
+.spw-top {
+  justify-content: space-between;
+  gap: 2cqw;
+  border-bottom: 0.45cqw solid #176760;
+  padding: 2cqw 1cqw;
+  color: #176760;
+}
+.spw-top strong {
+  font-size: 4cqw;
+}
+.spw-top span {
+  flex: none;
+}
+.spw-details {
+  gap: 6cqw;
+  padding: 4cqw 1cqw;
+}
+.spw-details span {
+  flex: 1;
+  display: flex;
+  gap: 2cqw;
+}
+.spw-details span:first-child {
+  flex: 1.6;
+}
+.spw-details span::after {
+  content: "";
+  flex: 1;
+  border-bottom: 0.18cqw solid #536372;
+}
+.spw-head {
+  font-weight: bold;
+  color: #176760;
+  padding-block: 1cqw;
+  border-bottom: 0.24cqw solid;
+}
+.spw-body {
+  display: grid;
+  min-height: 0;
+  flex: 1;
+}
+.spw-line span:first-child {
+  flex: 0 0 6%;
+  text-align: center;
+  color: #536372;
+}
+.spw-line b {
+  flex: 0 0 25%;
+  padding-inline: 1cqw;
+}
+.spw-line bdi {
+  font-weight: 400;
+  white-space: pre;
+}
+.spw-line span:not(:first-child) {
+  flex: 1;
+  text-align: center;
+}
+.spw-body .spw-line {
+  border-bottom: 0.17cqw solid #84939e;
+}
+.spw-body .spw-line span:not(:first-child) {
+  align-self: stretch;
+  border-inline-start: 0.2cqw dashed #84939e;
+}
+.spw-print {
+  display: none;
+}
+@media print {
+  @page spw-a4 {
+    size: A4 portrait;
+    margin: 0;
+  }
+  @page spw-letter {
+    size: letter portrait;
+    margin: 0;
+  }
+  body:has(> .spw-print) {
+    display: block !important;
+    margin: 0 !important;
+    background: white !important;
+  }
+  body:has(> .spw-print) > :not(.spw-print) {
+    display: none !important;
+  }
+  .spw-print {
+    display: block;
+    page: spw-a4;
+  }
+  .spw-print[data-paper="letter"] {
+    page: spw-letter;
+  }
+  .spw-print > div {
+    padding-top: 15mm;
+    break-inside: avoid;
+  }
+  .spw-print > div + div {
+    break-before: page;
+  }
+  .spw-sheet {
+    width: 180mm;
+    height: 267mm;
+    margin-inline: auto;
+  }
+  .spw-sheet[data-paper="letter"] {
+    width: 185mm;
+    height: 248mm;
+  }
+}

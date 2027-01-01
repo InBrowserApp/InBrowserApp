@@ -132574,6 +132574,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "spelling-worksheet-generator",
+    language: "ar",
+  },
+  {
+    slug: "spelling-worksheet-generator",
+    language: "de",
+  },
+  {
+    slug: "spelling-worksheet-generator",
+    language: "en",
+  },
+  {
+    slug: "spelling-worksheet-generator",
+    language: "es",
+  },
+  {
+    slug: "spelling-worksheet-generator",
+    language: "fr",
+  },
+  {
+    slug: "spelling-worksheet-generator",
+    language: "he",
+  },
+  {
+    slug: "spelling-worksheet-generator",
+    language: "hi",
+  },
+  {
+    slug: "spelling-worksheet-generator",
+    language: "id",
+  },
+  {
+    slug: "spelling-worksheet-generator",
+    language: "it",
+  },
+  {
+    slug: "spelling-worksheet-generator",
+    language: "ja",
+  },
+  {
+    slug: "spelling-worksheet-generator",
+    language: "ko",
+  },
+  {
+    slug: "spelling-worksheet-generator",
+    language: "ms",
+  },
+  {
+    slug: "spelling-worksheet-generator",
+    language: "nl",
+  },
+  {
+    slug: "spelling-worksheet-generator",
+    language: "no",
+  },
+  {
+    slug: "spelling-worksheet-generator",
+    language: "pl",
+  },
+  {
+    slug: "spelling-worksheet-generator",
+    language: "pt",
+  },
+  {
+    slug: "spelling-worksheet-generator",
+    language: "ru",
+  },
+  {
+    slug: "spelling-worksheet-generator",
+    language: "sv",
+  },
+  {
+    slug: "spelling-worksheet-generator",
+    language: "th",
+  },
+  {
+    slug: "spelling-worksheet-generator",
+    language: "tr",
+  },
+  {
+    slug: "spelling-worksheet-generator",
+    language: "vi",
+  },
+  {
+    slug: "spelling-worksheet-generator",
+    language: "zh-CN",
+  },
+  {
+    slug: "spelling-worksheet-generator",
+    language: "zh-TW",
+  },
+  {
     slug: "spf-record-validator",
     language: "ar",
   },

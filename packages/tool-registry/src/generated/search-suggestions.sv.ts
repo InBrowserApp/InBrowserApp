@@ -7208,6 +7208,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "speed-of-sound-calculator",
   },
   {
+    category: "document",
+    name: "Skapa arbetsblad för stavning",
+    slug: "spelling-worksheet-generator",
+  },
+  {
     category: "network",
     name: "Syntaxkontroll för SPF-poster",
     slug: "spf-record-validator",

@@ -7208,6 +7208,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "speed-of-sound-calculator",
   },
   {
+    category: "document",
+    name: "Générateur de fiches d’orthographe",
+    slug: "spelling-worksheet-generator",
+  },
+  {
     category: "network",
     name: "Vérificateur de syntaxe SPF",
     slug: "spf-record-validator",

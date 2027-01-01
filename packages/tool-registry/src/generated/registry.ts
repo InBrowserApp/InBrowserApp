@@ -194662,6 +194662,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "spelling-worksheet-generator",
+    category: "document",
+    secondaryCategories: ["pdf"],
+    icon: "file-pen-line",
+    tags: [
+      "spelling worksheet generator",
+      "look cover write check",
+      "weekly spelling words",
+      "dictation",
+      "printable spelling test",
+      "vocabulary practice",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء أوراق عمل للإملاء",
+        description:
+          "حوّل قائمة كلماتك إلى ورقة تدريب بأعمدة للكتابة أو اختبار إملاء بأسطر مرقمة. عاين الورقة واطبعها أو احفظها بصيغة PDF بمقاس A4 أو US Letter.",
+      },
+      de: {
+        name: "Arbeitsblätter für die Rechtschreibung erstellen",
+        description:
+          "Erstelle aus deinen Lernwörtern ein Übungsblatt mit Schreibspalten oder ein nummeriertes Wortdiktat. Prüfe die Vorschau und drucke oder speichere das Blatt als PDF in A4 oder US Letter.",
+      },
+      en: {
+        name: "Spelling Worksheet Generator",
+        description:
+          "Turn your word list into a printable spelling worksheet with practice columns or a numbered spelling test. Preview and print or save a PDF on A4 or US Letter.",
+      },
+      es: {
+        name: "Generador de fichas de ortografía",
+        description:
+          "Convierte tu lista de palabras en una ficha de ortografía con columnas de práctica o un dictado numerado. Revisa la vista previa e imprime o guarda el PDF en A4 o carta.",
+      },
+      fr: {
+        name: "Générateur de fiches d’orthographe",
+        description:
+          "Créez une fiche d’orthographe avec des colonnes d’entraînement ou une dictée numérotée à partir de votre liste de mots. Vérifiez l’aperçu, imprimez ou enregistrez en PDF au format A4 ou Lettre US.",
+      },
+      he: {
+        name: "יצירת דפי עבודה לתרגול כתיב ולהכתבה",
+        description:
+          "הכינו מרשימת המילים שלכם דף עם טורי תרגול או דף הכתבה עם שורות ממוספרות. צפו בתצוגה מקדימה, הדפיסו או שמרו קובץ PDF בגודל A4 או US Letter.",
+      },
+      hi: {
+        name: "वर्तनी अभ्यास और श्रुतलेख की वर्कशीट बनाएँ",
+        description:
+          "अपनी शब्द सूची से अभ्यास के लिए कॉलम वाली वर्कशीट या श्रुतलेख के लिए क्रमांकित पंक्तियों वाला पन्ना बनाएँ। प्रिंट से पहले देखें और A4 या US Letter आकार में प्रिंट करें या PDF सहेजें।",
+      },
+      id: {
+        name: "Pembuat Lembar Latihan Ejaan dan Dikte",
+        description:
+          "Ubah daftar kata menjadi lembar latihan ejaan dengan kolom menulis atau lembar tes dikte bernomor. Lihat pratinjau, lalu cetak atau simpan sebagai PDF ukuran A4 atau US Letter.",
+      },
+      it: {
+        name: "Generatore di schede di ortografia",
+        description:
+          "Trasforma la tua lista di parole in una scheda con colonne per esercitarsi o in un dettato numerato. Controlla l’anteprima, stampa o salva il PDF in formato A4 o Lettera USA.",
+      },
+      ja: {
+        name: "書き取り練習プリント作成ツール",
+        description:
+          "自分で用意した言葉のリストから、繰り返し書ける練習プリントや番号付きの書き取りテストを作成。プレビューを確認してA4またはUS Letterで印刷したり、PDFで保存したりできます。",
+      },
+      ko: {
+        name: "받아쓰기 학습지 만들기",
+        description:
+          "낱말 목록으로 여러 칸에 반복해서 쓰는 연습지나 번호가 매겨진 받아쓰기 시험지를 만드세요. 미리 보고 A4 또는 US Letter 용지에 인쇄하거나 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Lembaran Kerja Ejaan",
+        description:
+          "Tukar senarai perkataan kepada lembaran ejaan dengan lajur latihan atau ujian ejaan dengan baris bernombor. Lihat pratonton, kemudian cetak atau simpan sebagai PDF bersaiz A4 atau US Letter.",
+      },
+      nl: {
+        name: "Werkblad voor spelling maken",
+        description:
+          "Maak van je woordenlijst een werkblad met oefenkolommen of een genummerd dictee. Bekijk het afdrukvoorbeeld en print of bewaar als pdf op A4 of US Letter.",
+      },
+      no: {
+        name: "Lag øveark for rettskriving",
+        description:
+          "Gjør ordlisten din om til et øveark med skrivekolonner eller diktat med nummererte linjer. Se forhåndsvisningen og skriv ut eller lagre som PDF i A4 eller US Letter.",
+      },
+      pl: {
+        name: "Generator kart pracy z ortografii",
+        description:
+          "Z własnej listy słów przygotuj kartę pracy z kolumnami do ćwiczeń lub dyktando z numerowanymi liniami. Sprawdź podgląd i wydrukuj lub zapisz PDF w formacie A4 albo US Letter.",
+      },
+      pt: {
+        name: "Gerador de atividades de ortografia",
+        description:
+          "Transforme sua lista de palavras em uma atividade com colunas para praticar ou em um ditado numerado. Confira a prévia e imprima ou salve o PDF em A4 ou Carta.",
+      },
+      ru: {
+        name: "Генератор рабочих листов по орфографии",
+        description:
+          "Создайте по своему списку слов лист с колонками для тренировки или словарный диктант с нумерацией строк. Проверьте макет и распечатайте или сохраните PDF в формате A4 или US Letter.",
+      },
+      sv: {
+        name: "Skapa arbetsblad för stavning",
+        description:
+          "Gör ett övningsblad med skrivkolumner eller ett numrerat stavningsprov av din ordlista. Förhandsgranska och skriv ut eller spara som PDF i A4 eller US Letter.",
+      },
+      th: {
+        name: "เครื่องมือสร้างใบงานเขียนตามคำบอก",
+        description:
+          "นำรายการคำมาทำใบงานฝึกเขียนสะกดคำแบบหลายช่องหรือแบบทดสอบเขียนตามคำบอกพร้อมเลขข้อ ดูตัวอย่างแล้วพิมพ์บนกระดาษ A4 หรือ US Letter หรือบันทึกเป็น PDF",
+      },
+      tr: {
+        name: "Dikte Çalışma Sayfası Oluşturucu",
+        description:
+          "Kelime listenizden yazma alıştırması veya numaralı dikte sınavı hazırlayın. Önizlemeyi kontrol edip A4 veya ABD Letter boyutunda yazdırın ya da PDF olarak kaydedin.",
+      },
+      vi: {
+        name: "Tạo phiếu luyện viết chính tả",
+        description:
+          "Tạo phiếu luyện chính tả có cột viết lại hoặc bài kiểm tra đánh số từ danh sách từ của bạn. Xem trước rồi in trên giấy A4 hoặc US Letter hay lưu thành PDF.",
+      },
+      "zh-CN": {
+        name: "词语听写练习纸生成器",
+        description:
+          "把自己的词表做成可打印的词语练习纸，选择多栏默写或带编号的听写测验。可预览后用 A4 或美式 Letter 纸打印，也可另存为 PDF。",
+      },
+      "zh-TW": {
+        name: "語詞聽寫練習單產生器",
+        description:
+          "用自己的語詞表製作可列印的練習單，選擇多欄默寫或附題號的聽寫測驗。預覽後可用 A4 或美式 Letter 紙張列印，或另存為 PDF。",
+      },
+    },
+    relatedTools: [
+      "word-scramble-maker",
+      "name-tracing-worksheet-generator",
+      "printable-flashcard-maker",
+      "lined-paper-generator",
+    ],
+  },
+  {
     slug: "spf-record-validator",
     category: "network",
     icon: "mail",
@@ -429646,6 +429784,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "room-mode-calculator",
       "reverberation-time-calculator",
       "speed-distance-time-calculator",
+    ],
+  },
+  "spelling-worksheet-generator": {
+    slug: "spelling-worksheet-generator",
+    category: "document",
+    secondaryCategories: ["pdf"],
+    icon: "file-pen-line",
+    tags: [
+      "spelling worksheet generator",
+      "look cover write check",
+      "weekly spelling words",
+      "dictation",
+      "printable spelling test",
+      "vocabulary practice",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "إنشاء أوراق عمل للإملاء",
+        description:
+          "حوّل قائمة كلماتك إلى ورقة تدريب بأعمدة للكتابة أو اختبار إملاء بأسطر مرقمة. عاين الورقة واطبعها أو احفظها بصيغة PDF بمقاس A4 أو US Letter.",
+      },
+      de: {
+        name: "Arbeitsblätter für die Rechtschreibung erstellen",
+        description:
+          "Erstelle aus deinen Lernwörtern ein Übungsblatt mit Schreibspalten oder ein nummeriertes Wortdiktat. Prüfe die Vorschau und drucke oder speichere das Blatt als PDF in A4 oder US Letter.",
+      },
+      en: {
+        name: "Spelling Worksheet Generator",
+        description:
+          "Turn your word list into a printable spelling worksheet with practice columns or a numbered spelling test. Preview and print or save a PDF on A4 or US Letter.",
+      },
+      es: {
+        name: "Generador de fichas de ortografía",
+        description:
+          "Convierte tu lista de palabras en una ficha de ortografía con columnas de práctica o un dictado numerado. Revisa la vista previa e imprime o guarda el PDF en A4 o carta.",
+      },
+      fr: {
+        name: "Générateur de fiches d’orthographe",
+        description:
+          "Créez une fiche d’orthographe avec des colonnes d’entraînement ou une dictée numérotée à partir de votre liste de mots. Vérifiez l’aperçu, imprimez ou enregistrez en PDF au format A4 ou Lettre US.",
+      },
+      he: {
+        name: "יצירת דפי עבודה לתרגול כתיב ולהכתבה",
+        description:
+          "הכינו מרשימת המילים שלכם דף עם טורי תרגול או דף הכתבה עם שורות ממוספרות. צפו בתצוגה מקדימה, הדפיסו או שמרו קובץ PDF בגודל A4 או US Letter.",
+      },
+      hi: {
+        name: "वर्तनी अभ्यास और श्रुतलेख की वर्कशीट बनाएँ",
+        description:
+          "अपनी शब्द सूची से अभ्यास के लिए कॉलम वाली वर्कशीट या श्रुतलेख के लिए क्रमांकित पंक्तियों वाला पन्ना बनाएँ। प्रिंट से पहले देखें और A4 या US Letter आकार में प्रिंट करें या PDF सहेजें।",
+      },
+      id: {
+        name: "Pembuat Lembar Latihan Ejaan dan Dikte",
+        description:
+          "Ubah daftar kata menjadi lembar latihan ejaan dengan kolom menulis atau lembar tes dikte bernomor. Lihat pratinjau, lalu cetak atau simpan sebagai PDF ukuran A4 atau US Letter.",
+      },
+      it: {
+        name: "Generatore di schede di ortografia",
+        description:
+          "Trasforma la tua lista di parole in una scheda con colonne per esercitarsi o in un dettato numerato. Controlla l’anteprima, stampa o salva il PDF in formato A4 o Lettera USA.",
+      },
+      ja: {
+        name: "書き取り練習プリント作成ツール",
+        description:
+          "自分で用意した言葉のリストから、繰り返し書ける練習プリントや番号付きの書き取りテストを作成。プレビューを確認してA4またはUS Letterで印刷したり、PDFで保存したりできます。",
+      },
+      ko: {
+        name: "받아쓰기 학습지 만들기",
+        description:
+          "낱말 목록으로 여러 칸에 반복해서 쓰는 연습지나 번호가 매겨진 받아쓰기 시험지를 만드세요. 미리 보고 A4 또는 US Letter 용지에 인쇄하거나 PDF로 저장할 수 있습니다.",
+      },
+      ms: {
+        name: "Penjana Lembaran Kerja Ejaan",
+        description:
+          "Tukar senarai perkataan kepada lembaran ejaan dengan lajur latihan atau ujian ejaan dengan baris bernombor. Lihat pratonton, kemudian cetak atau simpan sebagai PDF bersaiz A4 atau US Letter.",
+      },
+      nl: {
+        name: "Werkblad voor spelling maken",
+        description:
+          "Maak van je woordenlijst een werkblad met oefenkolommen of een genummerd dictee. Bekijk het afdrukvoorbeeld en print of bewaar als pdf op A4 of US Letter.",
+      },
+      no: {
+        name: "Lag øveark for rettskriving",
+        description:
+          "Gjør ordlisten din om til et øveark med skrivekolonner eller diktat med nummererte linjer. Se forhåndsvisningen og skriv ut eller lagre som PDF i A4 eller US Letter.",
+      },
+      pl: {
+        name: "Generator kart pracy z ortografii",
+        description:
+          "Z własnej listy słów przygotuj kartę pracy z kolumnami do ćwiczeń lub dyktando z numerowanymi liniami. Sprawdź podgląd i wydrukuj lub zapisz PDF w formacie A4 albo US Letter.",
+      },
+      pt: {
+        name: "Gerador de atividades de ortografia",
+        description:
+          "Transforme sua lista de palavras em uma atividade com colunas para praticar ou em um ditado numerado. Confira a prévia e imprima ou salve o PDF em A4 ou Carta.",
+      },
+      ru: {
+        name: "Генератор рабочих листов по орфографии",
+        description:
+          "Создайте по своему списку слов лист с колонками для тренировки или словарный диктант с нумерацией строк. Проверьте макет и распечатайте или сохраните PDF в формате A4 или US Letter.",
+      },
+      sv: {
+        name: "Skapa arbetsblad för stavning",
+        description:
+          "Gör ett övningsblad med skrivkolumner eller ett numrerat stavningsprov av din ordlista. Förhandsgranska och skriv ut eller spara som PDF i A4 eller US Letter.",
+      },
+      th: {
+        name: "เครื่องมือสร้างใบงานเขียนตามคำบอก",
+        description:
+          "นำรายการคำมาทำใบงานฝึกเขียนสะกดคำแบบหลายช่องหรือแบบทดสอบเขียนตามคำบอกพร้อมเลขข้อ ดูตัวอย่างแล้วพิมพ์บนกระดาษ A4 หรือ US Letter หรือบันทึกเป็น PDF",
+      },
+      tr: {
+        name: "Dikte Çalışma Sayfası Oluşturucu",
+        description:
+          "Kelime listenizden yazma alıştırması veya numaralı dikte sınavı hazırlayın. Önizlemeyi kontrol edip A4 veya ABD Letter boyutunda yazdırın ya da PDF olarak kaydedin.",
+      },
+      vi: {
+        name: "Tạo phiếu luyện viết chính tả",
+        description:
+          "Tạo phiếu luyện chính tả có cột viết lại hoặc bài kiểm tra đánh số từ danh sách từ của bạn. Xem trước rồi in trên giấy A4 hoặc US Letter hay lưu thành PDF.",
+      },
+      "zh-CN": {
+        name: "词语听写练习纸生成器",
+        description:
+          "把自己的词表做成可打印的词语练习纸，选择多栏默写或带编号的听写测验。可预览后用 A4 或美式 Letter 纸打印，也可另存为 PDF。",
+      },
+      "zh-TW": {
+        name: "語詞聽寫練習單產生器",
+        description:
+          "用自己的語詞表製作可列印的練習單，選擇多欄默寫或附題號的聽寫測驗。預覽後可用 A4 或美式 Letter 紙張列印，或另存為 PDF。",
+      },
+    },
+    relatedTools: [
+      "word-scramble-maker",
+      "name-tracing-worksheet-generator",
+      "printable-flashcard-maker",
+      "lined-paper-generator",
     ],
   },
   "spf-record-validator": {

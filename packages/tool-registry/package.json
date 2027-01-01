@@ -1448,6 +1448,7 @@
     "@tool/specific-heat-calculator": "workspace:*",
     "@tool/speed-distance-time-calculator": "workspace:*",
     "@tool/speed-of-sound-calculator": "workspace:*",
+    "@tool/spelling-worksheet-generator": "workspace:*",
     "@tool/spf-record-validator": "workspace:*",
     "@tool/split-excel-by-column": "workspace:*",
     "@tool/split-pdf-pages-in-half": "workspace:*",
