@@ -7818,6 +7818,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "torque-calculator",
   },
   {
+    category: "science",
+    name: "Calcolo della coppia con prolunga per chiave dinamometrica",
+    slug: "torque-wrench-extension-calculator",
+  },
+  {
     category: "network",
     name: "Download torrent",
     slug: "torrent-downloader",

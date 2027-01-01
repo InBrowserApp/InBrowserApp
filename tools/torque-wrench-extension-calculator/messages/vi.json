@@ -1,0 +1,22 @@
+{
+  "torque": "Mô-men siết yêu cầu",
+  "unit": "Đơn vị mô-men",
+  "length": "Chiều dài cờ lê L",
+  "offset": "Chiều dài đầu nối A",
+  "angle": "Góc đầu nối (°)",
+  "measure": "Đo L từ vạch cầm tay đến tâm đầu vuông và A từ tâm đầu vuông đến tâm bu lông hoặc đai ốc. Dùng cùng đơn vị đo chiều dài.",
+  "direction": "Ở 0°, đầu nối hướng thẳng ra xa tay cầm. Ở 90°, mức đặt không đổi. Ở 180°, đầu nối quay ngược về phía tay cầm.",
+  "example": "Dùng ví dụ",
+  "clear": "Xóa",
+  "setting": "Mức đặt trên cờ lê lực",
+  "factor": "Hệ số hiệu chỉnh",
+  "effective": "Chiều dài hiệu dụng",
+  "empty": "Nhập mô-men siết yêu cầu, hai chiều dài và góc đầu nối.",
+  "limit": "Kéo tại vạch cầm tay theo hướng vuông góc với cán thẳng. Kiểm tra hướng dẫn của nhà sản xuất và dải mô-men định mức trước khi dùng.",
+  "numberError": "Nhập số dương có tối đa 9 chữ số phần nguyên và 4 chữ số thập phân.",
+  "angleError": "Nhập góc từ 0 đến 180 độ, tối đa 4 chữ số thập phân.",
+  "geometry": "Chiều dài hiệu dụng phải lớn hơn 0. Hãy kiểm tra các chiều dài và góc.",
+  "copy": "Sao chép kết quả",
+  "copied": "Đã sao chép",
+  "failed": "Không thể sao chép"
+}

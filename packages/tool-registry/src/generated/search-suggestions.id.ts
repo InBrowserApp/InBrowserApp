@@ -7818,6 +7818,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "torque-calculator",
   },
   {
+    category: "science",
+    name: "Kalkulator Setelan Kunci Torsi dengan Adaptor",
+    slug: "torque-wrench-extension-calculator",
+  },
+  {
     category: "network",
     name: "Pengunduh Torrent",
     slug: "torrent-downloader",

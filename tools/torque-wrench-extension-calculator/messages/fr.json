@@ -1,0 +1,22 @@
+{
+  "torque": "Couple de serrage prescrit",
+  "unit": "Unité de couple",
+  "length": "Longueur de la clé L",
+  "offset": "Longueur de l’adaptateur A",
+  "angle": "Angle de l’adaptateur (°)",
+  "measure": "Mesurez L du repère de la poignée au centre du carré d’entraînement et A de ce centre à celui de l’écrou ou de la vis. Gardez la même unité de longueur.",
+  "direction": "À 0°, l’adaptateur prolonge la clé vers l’avant. À 90°, le réglage reste identique. À 180°, l’adaptateur pointe vers la poignée.",
+  "example": "Voir l’exemple",
+  "clear": "Effacer",
+  "setting": "Réglage de la clé",
+  "factor": "Facteur de correction",
+  "effective": "Longueur effective",
+  "empty": "Saisissez le couple prescrit, les deux longueurs et l’angle.",
+  "limit": "Tirez au niveau du repère de la poignée, perpendiculairement au manche droit. Vérifiez les instructions du fabricant et la plage nominale avant utilisation.",
+  "numberError": "Saisissez un nombre strictement positif avec au plus 9 chiffres avant la virgule et 4 après.",
+  "angleError": "Saisissez un angle de 0 à 180 degrés avec au plus 4 décimales.",
+  "geometry": "La longueur effective doit être positive. Vérifiez les longueurs et l’angle.",
+  "copy": "Copier le résultat",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

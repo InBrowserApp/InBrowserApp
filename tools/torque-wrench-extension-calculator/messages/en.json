@@ -1,0 +1,22 @@
+{
+  "torque": "Required fastener torque",
+  "unit": "Torque unit",
+  "length": "Wrench length L",
+  "offset": "Adapter length A",
+  "angle": "Adapter angle (°)",
+  "measure": "Measure L from the grip mark to the drive center and A from the drive center to the fastener center. Use the same length unit.",
+  "direction": "0° points away from the grip. At 90° the setting stays the same. At 180° the adapter points back toward the grip.",
+  "example": "Load example",
+  "clear": "Clear",
+  "setting": "Torque wrench setting",
+  "factor": "Correction factor",
+  "effective": "Effective length",
+  "empty": "Enter the specified torque, both lengths and the angle.",
+  "limit": "Pull perpendicular to the straight handle at the grip mark. Check the manufacturer’s instructions and the rated range before use.",
+  "numberError": "Enter a positive number with up to 9 whole digits and 4 decimal places.",
+  "angleError": "Enter 0 to 180 degrees with up to 4 decimal places.",
+  "geometry": "The effective length must be positive. Check the lengths and angle.",
+  "copy": "Copy result",
+  "copied": "Copied",
+  "failed": "Copy failed"
+}

@@ -1570,6 +1570,7 @@
     "@tool/toml-to-yaml-converter": "workspace:*",
     "@tool/topojson-geojson-converter": "workspace:*",
     "@tool/torque-calculator": "workspace:*",
+    "@tool/torque-wrench-extension-calculator": "workspace:*",
     "@tool/torrent-downloader": "workspace:*",
     "@tool/torrent-file-viewer": "workspace:*",
     "@tool/touchstone-viewer": "workspace:*",

@@ -7818,6 +7818,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "torque-calculator",
   },
   {
+    category: "science",
+    name: "Calculadora de ajuste do torquímetro com adaptador",
+    slug: "torque-wrench-extension-calculator",
+  },
+  {
     category: "network",
     name: "Baixador de torrents",
     slug: "torrent-downloader",

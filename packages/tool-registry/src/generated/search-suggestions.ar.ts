@@ -7818,6 +7818,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "torque-calculator",
   },
   {
+    category: "science",
+    name: "حاسبة ضبط مفتاح العزم مع وصلة إطالة",
+    slug: "torque-wrench-extension-calculator",
+  },
+  {
     category: "network",
     name: "تنزيل ملفات التورنت",
     slug: "torrent-downloader",

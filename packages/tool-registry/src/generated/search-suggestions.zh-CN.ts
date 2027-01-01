@@ -7818,6 +7818,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "torque-calculator",
   },
   {
+    category: "science",
+    name: "扭矩扳手加长接头修正计算器",
+    slug: "torque-wrench-extension-calculator",
+  },
+  {
     category: "network",
     name: "BT 种子下载器",
     slug: "torrent-downloader",

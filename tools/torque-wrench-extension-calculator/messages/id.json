@@ -1,0 +1,22 @@
+{
+  "torque": "Torsi pengencangan yang diperlukan",
+  "unit": "Satuan torsi",
+  "length": "Panjang kunci L",
+  "offset": "Panjang adaptor A",
+  "angle": "Sudut adaptor (°)",
+  "measure": "Ukur L dari tanda pegangan ke pusat penggerak dan A dari pusat penggerak ke pusat mur atau baut. Gunakan satuan panjang yang sama.",
+  "direction": "Pada 0° adaptor menjauhi pegangan. Pada 90° setelan tetap. Pada 180° adaptor mengarah kembali ke pegangan.",
+  "example": "Muat contoh",
+  "clear": "Hapus",
+  "setting": "Setelan kunci torsi",
+  "factor": "Faktor koreksi",
+  "effective": "Panjang efektif",
+  "empty": "Masukkan torsi yang ditentukan, kedua panjang, dan sudut.",
+  "limit": "Tarik pada tanda pegangan dengan arah tegak lurus terhadap gagang lurus. Periksa petunjuk produsen dan rentang kerja alat sebelum digunakan.",
+  "numberError": "Masukkan bilangan positif dengan maksimal 9 digit sebelum koma dan 4 digit setelah koma.",
+  "angleError": "Masukkan sudut 0 hingga 180 derajat dengan maksimal 4 angka di belakang koma.",
+  "geometry": "Panjang efektif harus lebih dari nol. Periksa kedua panjang dan sudut.",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

@@ -7818,6 +7818,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "torque-calculator",
   },
   {
+    category: "science",
+    name: "Calculateur de correction pour clé dynamométrique",
+    slug: "torque-wrench-extension-calculator",
+  },
+  {
     category: "network",
     name: "Téléchargeur de torrents",
     slug: "torrent-downloader",

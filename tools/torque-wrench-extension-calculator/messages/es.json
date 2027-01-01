@@ -1,0 +1,22 @@
+{
+  "torque": "Par de apriete especificado",
+  "unit": "Unidad de par",
+  "length": "Longitud de la llave L",
+  "offset": "Longitud del adaptador A",
+  "angle": "Ángulo del adaptador (°)",
+  "measure": "Mide L desde la marca de la empuñadura hasta el centro del cuadradillo y A desde ese centro hasta el centro de la tuerca o el tornillo. Usa la misma unidad de longitud.",
+  "direction": "A 0° el adaptador prolonga la llave hacia delante. A 90° el ajuste no cambia. A 180° apunta hacia la empuñadura.",
+  "example": "Ver ejemplo",
+  "clear": "Borrar",
+  "setting": "Ajuste de la llave dinamométrica",
+  "factor": "Factor de corrección",
+  "effective": "Longitud efectiva",
+  "empty": "Introduce el par especificado, las dos longitudes y el ángulo.",
+  "limit": "Tira de la empuñadura por la marca, perpendicularmente al mango recto. Comprueba las instrucciones del fabricante y el rango nominal antes de usar la llave.",
+  "numberError": "Introduce un número positivo con hasta 9 cifras enteras y 4 decimales.",
+  "angleError": "Introduce un ángulo de 0 a 180 grados con hasta 4 decimales.",
+  "geometry": "La longitud efectiva debe ser positiva. Comprueba las longitudes y el ángulo.",
+  "copy": "Copiar resultado",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

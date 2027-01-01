@@ -143798,6 +143798,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "torque-wrench-extension-calculator",
+    language: "ar",
+  },
+  {
+    slug: "torque-wrench-extension-calculator",
+    language: "de",
+  },
+  {
+    slug: "torque-wrench-extension-calculator",
+    language: "en",
+  },
+  {
+    slug: "torque-wrench-extension-calculator",
+    language: "es",
+  },
+  {
+    slug: "torque-wrench-extension-calculator",
+    language: "fr",
+  },
+  {
+    slug: "torque-wrench-extension-calculator",
+    language: "he",
+  },
+  {
+    slug: "torque-wrench-extension-calculator",
+    language: "hi",
+  },
+  {
+    slug: "torque-wrench-extension-calculator",
+    language: "id",
+  },
+  {
+    slug: "torque-wrench-extension-calculator",
+    language: "it",
+  },
+  {
+    slug: "torque-wrench-extension-calculator",
+    language: "ja",
+  },
+  {
+    slug: "torque-wrench-extension-calculator",
+    language: "ko",
+  },
+  {
+    slug: "torque-wrench-extension-calculator",
+    language: "ms",
+  },
+  {
+    slug: "torque-wrench-extension-calculator",
+    language: "nl",
+  },
+  {
+    slug: "torque-wrench-extension-calculator",
+    language: "no",
+  },
+  {
+    slug: "torque-wrench-extension-calculator",
+    language: "pl",
+  },
+  {
+    slug: "torque-wrench-extension-calculator",
+    language: "pt",
+  },
+  {
+    slug: "torque-wrench-extension-calculator",
+    language: "ru",
+  },
+  {
+    slug: "torque-wrench-extension-calculator",
+    language: "sv",
+  },
+  {
+    slug: "torque-wrench-extension-calculator",
+    language: "th",
+  },
+  {
+    slug: "torque-wrench-extension-calculator",
+    language: "tr",
+  },
+  {
+    slug: "torque-wrench-extension-calculator",
+    language: "vi",
+  },
+  {
+    slug: "torque-wrench-extension-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "torque-wrench-extension-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "torrent-downloader",
     language: "ar",
   },
