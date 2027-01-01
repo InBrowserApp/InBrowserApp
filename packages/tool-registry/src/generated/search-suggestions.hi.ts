@@ -4453,6 +4453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "long-division-calculator",
   },
   {
+    category: "math",
+    name: "लंबी गुणा विधि कैलकुलेटर",
+    slug: "long-multiplication-calculator",
+  },
+  {
     category: "text",
     name: "Lorem Ipsum जनरेटर",
     slug: "lorem-ipsum-generator",

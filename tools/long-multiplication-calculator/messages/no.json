@@ -1,0 +1,21 @@
+{
+  "first": "Første faktor",
+  "second": "Andre faktor",
+  "swap": "Bytt faktorer",
+  "clear": "Tøm",
+  "example": "Vis eksempel",
+  "invalid": "Skriv inn null eller et positivt tall med opptil 12 sifre uten tusenskilletegn.",
+  "empty": "Skriv inn begge faktorene for å se utregningen.",
+  "product": "Produkt",
+  "work": "Multiplikasjon med oppstilling",
+  "select": "Velg et delprodukt for å se hvordan det regnes ut.",
+  "steps": "Siffer for siffer",
+  "write": "Skriv {digit}",
+  "carry": "Skriv {digit}, ha {carry} i mente",
+  "shift": "Plasser mot venstre · {places}",
+  "scale": "Antall desimaler i begge faktorene til sammen",
+  "whole": "Gang først uten komma.",
+  "copy": "Kopier resultat",
+  "copied": "Kopiert",
+  "failed": "Kunne ikke kopiere"
+}

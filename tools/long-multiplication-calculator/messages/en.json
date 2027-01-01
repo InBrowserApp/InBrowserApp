@@ -1,0 +1,21 @@
+{
+  "first": "First factor",
+  "second": "Second factor",
+  "swap": "Swap factors",
+  "clear": "Clear",
+  "example": "Load example",
+  "invalid": "Enter a nonnegative number with up to 12 digits and no thousands separators.",
+  "empty": "Enter both factors to see the steps.",
+  "product": "Product",
+  "work": "Long multiplication",
+  "select": "Select a partial product to see how it was calculated.",
+  "steps": "Digit by digit",
+  "write": "Write {digit}",
+  "carry": "Write {digit}, carry {carry}",
+  "shift": "Places to shift left · {places}",
+  "scale": "Decimal places in the two factors",
+  "whole": "First multiply without decimal points.",
+  "copy": "Copy result",
+  "copied": "Copied",
+  "failed": "Couldn’t copy"
+}

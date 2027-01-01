@@ -1,0 +1,21 @@
+{
+  "first": "Premier facteur",
+  "second": "Deuxième facteur",
+  "swap": "Permuter",
+  "clear": "Effacer",
+  "example": "Voir l’exemple",
+  "invalid": "Saisissez un nombre positif ou nul de 12 chiffres maximum, sans séparateur de milliers.",
+  "empty": "Saisissez les deux facteurs pour voir les étapes.",
+  "product": "Produit",
+  "work": "Multiplication posée",
+  "select": "Sélectionnez un produit partiel pour voir le détail du calcul.",
+  "steps": "Chiffre par chiffre",
+  "write": "Écrivez {digit}",
+  "carry": "Écrivez {digit} et retenez {carry}",
+  "shift": "Rangs à décaler vers la gauche · {places}",
+  "scale": "Nombre total de décimales des deux facteurs",
+  "whole": "Multipliez d’abord sans les virgules.",
+  "copy": "Copier le résultat",
+  "copied": "Copié",
+  "failed": "Échec de la copie"
+}

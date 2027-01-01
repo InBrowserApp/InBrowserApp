@@ -897,6 +897,7 @@
     "@tool/local-network-file-transfer": "workspace:*",
     "@tool/logic-circuit-simulator": "workspace:*",
     "@tool/long-division-calculator": "workspace:*",
+    "@tool/long-multiplication-calculator": "workspace:*",
     "@tool/lorem-ipsum-generator": "workspace:*",
     "@tool/lossless-audio-converter": "workspace:*",
     "@tool/lost-pet-flyer-maker": "workspace:*",

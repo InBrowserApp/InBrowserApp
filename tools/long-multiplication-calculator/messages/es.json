@@ -1,0 +1,21 @@
+{
+  "first": "Primer factor",
+  "second": "Segundo factor",
+  "swap": "Intercambiar",
+  "clear": "Borrar",
+  "example": "Ver ejemplo",
+  "invalid": "Introduce un número mayor o igual que cero con un máximo de 12 cifras y sin separadores de miles.",
+  "empty": "Introduce los dos factores para ver los pasos.",
+  "product": "Producto",
+  "work": "Multiplicación en columna",
+  "select": "Elige un producto parcial para ver cómo se ha calculado.",
+  "steps": "Cifra a cifra",
+  "write": "Escribe {digit}",
+  "carry": "Escribe {digit} y lleva {carry}",
+  "shift": "Posiciones a la izquierda · {places}",
+  "scale": "Decimales entre los dos factores",
+  "whole": "Primero multiplica sin las comas.",
+  "copy": "Copiar resultado",
+  "copied": "Copiado",
+  "failed": "No se pudo copiar"
+}

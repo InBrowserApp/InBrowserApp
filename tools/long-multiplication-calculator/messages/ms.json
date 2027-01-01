@@ -1,0 +1,21 @@
+{
+  "first": "Faktor pertama",
+  "second": "Faktor kedua",
+  "swap": "Tukar turutan",
+  "clear": "Kosongkan",
+  "example": "Muatkan contoh",
+  "invalid": "Masukkan sifar atau nombor positif sehingga 12 digit tanpa pemisah ribu.",
+  "empty": "Masukkan kedua-dua faktor untuk melihat langkah pengiraan.",
+  "product": "Hasil darab",
+  "work": "Darab bentuk lazim",
+  "select": "Pilih hasil darab separa untuk melihat cara mengiranya.",
+  "steps": "Digit demi digit",
+  "write": "Tulis {digit}",
+  "carry": "Tulis {digit}, bawa {carry}",
+  "shift": "Anjak ke kiri · {places} tempat",
+  "scale": "Jumlah tempat perpuluhan dalam kedua-dua faktor",
+  "whole": "Darab dahulu tanpa titik perpuluhan.",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

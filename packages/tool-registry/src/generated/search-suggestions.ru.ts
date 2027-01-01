@@ -4453,6 +4453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "long-division-calculator",
   },
   {
+    category: "math",
+    name: "Калькулятор умножения в столбик",
+    slug: "long-multiplication-calculator",
+  },
+  {
     category: "text",
     name: "Генератор Lorem Ipsum",
     slug: "lorem-ipsum-generator",

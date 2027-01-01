@@ -4453,6 +4453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "long-division-calculator",
   },
   {
+    category: "math",
+    name: "곱셈 세로셈 계산기",
+    slug: "long-multiplication-calculator",
+  },
+  {
     category: "text",
     name: "Lorem Ipsum 생성기",
     slug: "lorem-ipsum-generator",

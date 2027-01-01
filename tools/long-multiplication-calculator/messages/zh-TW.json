@@ -1,0 +1,21 @@
+{
+  "first": "被乘數",
+  "second": "乘數",
+  "swap": "交換兩數",
+  "clear": "清除",
+  "example": "載入範例",
+  "invalid": "請輸入最多 12 位的非負數，不要加千分位符號。",
+  "empty": "輸入被乘數和乘數即可查看計算步驟。",
+  "product": "積",
+  "work": "直式乘法",
+  "select": "選取一列部分積，看看這一列是怎麼算出來的。",
+  "steps": "逐位計算",
+  "write": "寫下 {digit}",
+  "carry": "寫 {digit}，進 {carry}",
+  "shift": "向左移 {places} 位",
+  "scale": "兩數的小數位數總和",
+  "whole": "先忽略小數點，當作整數來乘。",
+  "copy": "複製結果",
+  "copied": "已複製",
+  "failed": "複製失敗"
+}

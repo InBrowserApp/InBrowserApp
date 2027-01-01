@@ -1,0 +1,21 @@
+{
+  "first": "Erster Faktor",
+  "second": "Zweiter Faktor",
+  "swap": "Faktoren tauschen",
+  "clear": "Leeren",
+  "example": "Beispiel laden",
+  "invalid": "Gib eine nicht negative Zahl mit höchstens 12 Ziffern ohne Tausendertrennzeichen ein.",
+  "empty": "Gib beide Faktoren ein, um die Rechenschritte zu sehen.",
+  "product": "Produkt",
+  "work": "Schriftliche Multiplikation",
+  "select": "Wähle ein Teilprodukt, um den Rechenweg zu sehen.",
+  "steps": "Ziffer für Ziffer",
+  "write": "Schreibe {digit}",
+  "carry": "Schreibe {digit}, merke dir {carry}",
+  "shift": "Stellen nach links · {places}",
+  "scale": "Nachkommastellen beider Faktoren zusammen",
+  "whole": "Rechne zuerst ohne Komma.",
+  "copy": "Ergebnis kopieren",
+  "copied": "Kopiert",
+  "failed": "Kopieren fehlgeschlagen"
+}

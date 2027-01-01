@@ -120032,6 +120032,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "long-multiplication-calculator",
+    category: "math",
+    icon: "calculator",
+    tags: [
+      "long multiplication calculator",
+      "multiplication with steps",
+      "partial products",
+      "column multiplication",
+      "carry",
+      "multiply decimals",
+      "multiplicand",
+      "multiplier",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الضرب العمودي",
+        description:
+          "اضرب الأعداد الصحيحة والعشرية بالطريقة العمودية. اختر ناتجًا جزئيًا لتتبع ضرب كل رقم والحمل والإزاحة حسب المنزلة، ثم تحقّق من موضع الفاصلة العشرية.",
+      },
+      de: {
+        name: "Rechner für schriftliche Multiplikation",
+        description:
+          "Multipliziere ganze Zahlen und Kommazahlen schriftlich. Wähle ein Teilprodukt und verfolge Ziffer für Ziffer die Überträge, die Verschiebung und die Position des Kommas.",
+      },
+      en: {
+        name: "Long Multiplication Calculator",
+        description:
+          "Multiply whole numbers and decimals with a written calculation. Select a partial product to follow each digit, carry and place value shift, then check the decimal point.",
+      },
+      es: {
+        name: "Calculadora de multiplicaciones en columna",
+        description:
+          "Multiplica enteros y decimales paso a paso. Elige un producto parcial para seguir cada cifra, las llevadas y el desplazamiento de las filas. Comprueba dónde va la coma.",
+      },
+      fr: {
+        name: "Calculatrice de multiplication posée",
+        description:
+          "Posez une multiplication avec des nombres entiers ou décimaux. Sélectionnez un produit partiel pour suivre les chiffres, les retenues et les décalages, puis vérifiez la place de la virgule.",
+      },
+      he: {
+        name: "מחשבון כפל במאונך",
+        description:
+          "הכפילו מספרים שלמים ועשרוניים במאונך. בחרו מכפלה חלקית כדי לעקוב אחר הכפל בכל ספרה, ההעברה לטור הבא וההזזה לפי ערך המקום. בדקו היכן למקם את הנקודה העשרונית.",
+      },
+      hi: {
+        name: "लंबी गुणा विधि कैलकुलेटर",
+        description:
+          "पूर्ण संख्याओं और दशमलव संख्याओं का गुणा खड़े रूप में करें। कोई आंशिक गुणनफल चुनकर हर अंक का गुणा, हासिल और स्थान के अनुसार खिसकाव देखें। फिर दशमलव बिंदु की जगह जाँचें।",
+      },
+      id: {
+        name: "Kalkulator Perkalian Bersusun",
+        description:
+          "Kalikan bilangan bulat dan desimal dengan cara bersusun. Pilih hasil kali parsial untuk melihat perkalian tiap angka, angka simpanan, dan pergeseran nilai tempat, lalu periksa letak koma.",
+      },
+      it: {
+        name: "Calcolatrice per moltiplicazioni in colonna",
+        description:
+          "Moltiplica numeri interi e decimali in colonna. Seleziona un prodotto parziale per seguire il calcolo cifra per cifra, i riporti e gli spostamenti, poi verifica la posizione della virgola.",
+      },
+      ja: {
+        name: "掛け算の筆算計算機",
+        description:
+          "整数や小数の掛け算を筆算で表示します。各段の積を選ぶと、1桁ずつの計算や繰り上がり、桁をずらす仕組み、答えの小数点の位置を確認できます。",
+      },
+      ko: {
+        name: "곱셈 세로셈 계산기",
+        description:
+          "정수와 소수의 곱셈을 세로셈으로 풀어 보세요. 부분곱을 선택하면 각 자리의 계산 과정과 받아올림, 자릿수를 옮기는 방법을 살펴보고 소수점 위치를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Darab Bentuk Lazim",
+        description:
+          "Darab nombor bulat dan perpuluhan dalam bentuk lazim. Pilih hasil darab separa untuk melihat cara mendarab setiap digit, mengumpul semula dan mengalih mengikut nilai tempat. Semak kedudukan titik perpuluhan.",
+      },
+      nl: {
+        name: "Cijferend vermenigvuldigen met uitwerking",
+        description:
+          "Vermenigvuldig hele getallen en kommagetallen onder elkaar. Kies een deelproduct en bekijk per cijfer wat je onthoudt, hoe de rij opschuift en waar de komma komt.",
+      },
+      no: {
+        name: "Kalkulator for skriftlig multiplikasjon",
+        description:
+          "Gang hele tall og desimaltall med oppstilling. Velg et delprodukt og se siffer for siffer hva du har i mente, hvordan raden flyttes og hvor kommaet skal stå.",
+      },
+      pl: {
+        name: "Kalkulator mnożenia pisemnego",
+        description:
+          "Pomnóż pisemnie liczby całkowite i ułamki dziesiętne. Wybierz iloczyn częściowy i sprawdź, jak przenosić cyfry, przesuwać wiersze i gdzie wstawić przecinek.",
+      },
+      pt: {
+        name: "Calculadora de multiplicação armada",
+        description:
+          "Multiplique números inteiros e decimais com a conta armada. Selecione um produto parcial para acompanhar cada algarismo, as reservas e os deslocamentos. Confira a posição da vírgula.",
+      },
+      ru: {
+        name: "Калькулятор умножения в столбик",
+        description:
+          "Умножайте целые числа и десятичные дроби в столбик. Выберите неполное произведение и проследите за переносом цифр, сдвигом строки и постановкой запятой.",
+      },
+      sv: {
+        name: "Kalkylator för multiplikation med uppställning",
+        description:
+          "Multiplicera heltal och decimaltal med uppställning. Välj en delprodukt och följ varje siffra, se minnessiffrorna, hur raden flyttas och var kommatecknet hamnar.",
+      },
+      th: {
+        name: "เครื่องคิดเลขคูณแบบตั้งคูณ",
+        description:
+          "แสดงวิธีตั้งคูณจำนวนเต็มและทศนิยม เลือกผลคูณย่อยเพื่อดูวิธีคูณทีละหลัก การทด และการเลื่อนหลัก แล้วตรวจตำแหน่งจุดทศนิยม",
+      },
+      tr: {
+        name: "Alt Alta Çarpma Hesaplayıcı",
+        description:
+          "Tam sayıları ve ondalık sayıları alt alta çarpın. Bir ara çarpım seçerek basamakları, eldeleri ve sola kaydırmayı adım adım izleyin. Virgülün yerini kontrol edin.",
+      },
+      vi: {
+        name: "Máy tính nhân theo cột dọc",
+        description:
+          "Xem cách đặt tính nhân số tự nhiên và số thập phân. Chọn một tích riêng để theo dõi cách nhân từng chữ số, nhớ sang hàng tiếp theo, dịch hàng và đặt dấu phẩy.",
+      },
+      "zh-CN": {
+        name: "乘法竖式计算器",
+        description:
+          "用竖式计算整数和小数乘法。点选任意一行部分积，逐位查看乘法、进位和数位对齐的过程，再核对积的小数点位置。",
+      },
+      "zh-TW": {
+        name: "直式乘法計算機",
+        description:
+          "用直式計算整數和小數乘法。點選任一列部分積，逐位查看怎麼乘、怎麼進位和對齊位數，再確認小數點的位置。",
+      },
+    },
+    relatedGroups: ["numeric-calculations"],
+    relatedTools: [
+      "long-division-calculator",
+      "multiplication-chart",
+      "math-worksheet-generator",
+      "printable-place-value-chart",
+    ],
+  },
+  {
     slug: "lorem-ipsum-generator",
     category: "text",
     icon: "file-text",
@@ -353499,6 +353638,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "fraction-calculator",
       "multiplication-chart",
       "math-worksheet-generator",
+    ],
+  },
+  "long-multiplication-calculator": {
+    slug: "long-multiplication-calculator",
+    category: "math",
+    icon: "calculator",
+    tags: [
+      "long multiplication calculator",
+      "multiplication with steps",
+      "partial products",
+      "column multiplication",
+      "carry",
+      "multiply decimals",
+      "multiplicand",
+      "multiplier",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة الضرب العمودي",
+        description:
+          "اضرب الأعداد الصحيحة والعشرية بالطريقة العمودية. اختر ناتجًا جزئيًا لتتبع ضرب كل رقم والحمل والإزاحة حسب المنزلة، ثم تحقّق من موضع الفاصلة العشرية.",
+      },
+      de: {
+        name: "Rechner für schriftliche Multiplikation",
+        description:
+          "Multipliziere ganze Zahlen und Kommazahlen schriftlich. Wähle ein Teilprodukt und verfolge Ziffer für Ziffer die Überträge, die Verschiebung und die Position des Kommas.",
+      },
+      en: {
+        name: "Long Multiplication Calculator",
+        description:
+          "Multiply whole numbers and decimals with a written calculation. Select a partial product to follow each digit, carry and place value shift, then check the decimal point.",
+      },
+      es: {
+        name: "Calculadora de multiplicaciones en columna",
+        description:
+          "Multiplica enteros y decimales paso a paso. Elige un producto parcial para seguir cada cifra, las llevadas y el desplazamiento de las filas. Comprueba dónde va la coma.",
+      },
+      fr: {
+        name: "Calculatrice de multiplication posée",
+        description:
+          "Posez une multiplication avec des nombres entiers ou décimaux. Sélectionnez un produit partiel pour suivre les chiffres, les retenues et les décalages, puis vérifiez la place de la virgule.",
+      },
+      he: {
+        name: "מחשבון כפל במאונך",
+        description:
+          "הכפילו מספרים שלמים ועשרוניים במאונך. בחרו מכפלה חלקית כדי לעקוב אחר הכפל בכל ספרה, ההעברה לטור הבא וההזזה לפי ערך המקום. בדקו היכן למקם את הנקודה העשרונית.",
+      },
+      hi: {
+        name: "लंबी गुणा विधि कैलकुलेटर",
+        description:
+          "पूर्ण संख्याओं और दशमलव संख्याओं का गुणा खड़े रूप में करें। कोई आंशिक गुणनफल चुनकर हर अंक का गुणा, हासिल और स्थान के अनुसार खिसकाव देखें। फिर दशमलव बिंदु की जगह जाँचें।",
+      },
+      id: {
+        name: "Kalkulator Perkalian Bersusun",
+        description:
+          "Kalikan bilangan bulat dan desimal dengan cara bersusun. Pilih hasil kali parsial untuk melihat perkalian tiap angka, angka simpanan, dan pergeseran nilai tempat, lalu periksa letak koma.",
+      },
+      it: {
+        name: "Calcolatrice per moltiplicazioni in colonna",
+        description:
+          "Moltiplica numeri interi e decimali in colonna. Seleziona un prodotto parziale per seguire il calcolo cifra per cifra, i riporti e gli spostamenti, poi verifica la posizione della virgola.",
+      },
+      ja: {
+        name: "掛け算の筆算計算機",
+        description:
+          "整数や小数の掛け算を筆算で表示します。各段の積を選ぶと、1桁ずつの計算や繰り上がり、桁をずらす仕組み、答えの小数点の位置を確認できます。",
+      },
+      ko: {
+        name: "곱셈 세로셈 계산기",
+        description:
+          "정수와 소수의 곱셈을 세로셈으로 풀어 보세요. 부분곱을 선택하면 각 자리의 계산 과정과 받아올림, 자릿수를 옮기는 방법을 살펴보고 소수점 위치를 확인할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Darab Bentuk Lazim",
+        description:
+          "Darab nombor bulat dan perpuluhan dalam bentuk lazim. Pilih hasil darab separa untuk melihat cara mendarab setiap digit, mengumpul semula dan mengalih mengikut nilai tempat. Semak kedudukan titik perpuluhan.",
+      },
+      nl: {
+        name: "Cijferend vermenigvuldigen met uitwerking",
+        description:
+          "Vermenigvuldig hele getallen en kommagetallen onder elkaar. Kies een deelproduct en bekijk per cijfer wat je onthoudt, hoe de rij opschuift en waar de komma komt.",
+      },
+      no: {
+        name: "Kalkulator for skriftlig multiplikasjon",
+        description:
+          "Gang hele tall og desimaltall med oppstilling. Velg et delprodukt og se siffer for siffer hva du har i mente, hvordan raden flyttes og hvor kommaet skal stå.",
+      },
+      pl: {
+        name: "Kalkulator mnożenia pisemnego",
+        description:
+          "Pomnóż pisemnie liczby całkowite i ułamki dziesiętne. Wybierz iloczyn częściowy i sprawdź, jak przenosić cyfry, przesuwać wiersze i gdzie wstawić przecinek.",
+      },
+      pt: {
+        name: "Calculadora de multiplicação armada",
+        description:
+          "Multiplique números inteiros e decimais com a conta armada. Selecione um produto parcial para acompanhar cada algarismo, as reservas e os deslocamentos. Confira a posição da vírgula.",
+      },
+      ru: {
+        name: "Калькулятор умножения в столбик",
+        description:
+          "Умножайте целые числа и десятичные дроби в столбик. Выберите неполное произведение и проследите за переносом цифр, сдвигом строки и постановкой запятой.",
+      },
+      sv: {
+        name: "Kalkylator för multiplikation med uppställning",
+        description:
+          "Multiplicera heltal och decimaltal med uppställning. Välj en delprodukt och följ varje siffra, se minnessiffrorna, hur raden flyttas och var kommatecknet hamnar.",
+      },
+      th: {
+        name: "เครื่องคิดเลขคูณแบบตั้งคูณ",
+        description:
+          "แสดงวิธีตั้งคูณจำนวนเต็มและทศนิยม เลือกผลคูณย่อยเพื่อดูวิธีคูณทีละหลัก การทด และการเลื่อนหลัก แล้วตรวจตำแหน่งจุดทศนิยม",
+      },
+      tr: {
+        name: "Alt Alta Çarpma Hesaplayıcı",
+        description:
+          "Tam sayıları ve ondalık sayıları alt alta çarpın. Bir ara çarpım seçerek basamakları, eldeleri ve sola kaydırmayı adım adım izleyin. Virgülün yerini kontrol edin.",
+      },
+      vi: {
+        name: "Máy tính nhân theo cột dọc",
+        description:
+          "Xem cách đặt tính nhân số tự nhiên và số thập phân. Chọn một tích riêng để theo dõi cách nhân từng chữ số, nhớ sang hàng tiếp theo, dịch hàng và đặt dấu phẩy.",
+      },
+      "zh-CN": {
+        name: "乘法竖式计算器",
+        description:
+          "用竖式计算整数和小数乘法。点选任意一行部分积，逐位查看乘法、进位和数位对齐的过程，再核对积的小数点位置。",
+      },
+      "zh-TW": {
+        name: "直式乘法計算機",
+        description:
+          "用直式計算整數和小數乘法。點選任一列部分積，逐位查看怎麼乘、怎麼進位和對齊位數，再確認小數點的位置。",
+      },
+    },
+    relatedGroups: ["numeric-calculations"],
+    relatedTools: [
+      "long-division-calculator",
+      "multiplication-chart",
+      "math-worksheet-generator",
+      "printable-place-value-chart",
     ],
   },
   "lorem-ipsum-generator": {

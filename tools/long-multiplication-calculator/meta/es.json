@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de multiplicaciones en columna",
+  "description": "Multiplica enteros y decimales paso a paso. Elige un producto parcial para seguir cada cifra, las llevadas y el desplazamiento de las filas. Comprueba dónde va la coma."
+}

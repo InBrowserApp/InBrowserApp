@@ -1,0 +1,21 @@
+{
+  "first": "Pierwszy czynnik",
+  "second": "Drugi czynnik",
+  "swap": "Zamień miejscami",
+  "clear": "Wyczyść",
+  "example": "Wczytaj przykład",
+  "invalid": "Wpisz liczbę nieujemną złożoną z maksymalnie 12 cyfr, bez separatorów tysięcy.",
+  "empty": "Wpisz oba czynniki, aby zobaczyć obliczenia.",
+  "product": "Iloczyn",
+  "work": "Mnożenie pisemne",
+  "select": "Wybierz iloczyn częściowy, aby zobaczyć, jak go obliczyć.",
+  "steps": "Cyfra po cyfrze",
+  "write": "Zapisz {digit}",
+  "carry": "Zapisz {digit}, przenieś {carry}",
+  "shift": "Miejsca w lewo · {places}",
+  "scale": "Łączna liczba miejsc po przecinku w obu czynnikach",
+  "whole": "Najpierw pomnóż liczby bez przecinków.",
+  "copy": "Kopiuj wynik",
+  "copied": "Skopiowano",
+  "failed": "Nie udało się skopiować"
+}

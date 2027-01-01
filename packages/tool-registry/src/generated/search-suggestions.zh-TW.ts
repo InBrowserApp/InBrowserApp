@@ -4453,6 +4453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "long-division-calculator",
   },
   {
+    category: "math",
+    name: "直式乘法計算機",
+    slug: "long-multiplication-calculator",
+  },
+  {
     category: "text",
     name: "Lorem Ipsum 產生器",
     slug: "lorem-ipsum-generator",

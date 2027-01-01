@@ -1,0 +1,21 @@
+{
+  "first": "Faktor pertama",
+  "second": "Faktor kedua",
+  "swap": "Tukar faktor",
+  "clear": "Kosongkan",
+  "example": "Muat contoh",
+  "invalid": "Masukkan bilangan nol atau positif dengan maksimal 12 digit tanpa pemisah ribuan.",
+  "empty": "Masukkan kedua faktor untuk melihat langkahnya.",
+  "product": "Hasil kali",
+  "work": "Perkalian bersusun",
+  "select": "Pilih hasil kali parsial untuk melihat cara menghitungnya.",
+  "steps": "Angka demi angka",
+  "write": "Tulis {digit}",
+  "carry": "Tulis {digit}, simpan {carry}",
+  "shift": "Geser ke kiri · {places} tempat",
+  "scale": "Jumlah angka di belakang koma pada kedua faktor",
+  "whole": "Kalikan dulu tanpa tanda koma.",
+  "copy": "Salin hasil",
+  "copied": "Disalin",
+  "failed": "Gagal menyalin"
+}

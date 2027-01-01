@@ -4453,6 +4453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "long-division-calculator",
   },
   {
+    category: "math",
+    name: "เครื่องคิดเลขคูณแบบตั้งคูณ",
+    slug: "long-multiplication-calculator",
+  },
+  {
     category: "text",
     name: "ตัวสร้าง Lorem Ipsum",
     slug: "lorem-ipsum-generator",

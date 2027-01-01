@@ -4453,6 +4453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "long-division-calculator",
   },
   {
+    category: "math",
+    name: "מחשבון כפל במאונך",
+    slug: "long-multiplication-calculator",
+  },
+  {
     category: "text",
     name: "מחולל Lorem Ipsum",
     slug: "lorem-ipsum-generator",

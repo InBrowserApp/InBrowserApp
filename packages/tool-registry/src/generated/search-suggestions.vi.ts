@@ -4453,6 +4453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "long-division-calculator",
   },
   {
+    category: "math",
+    name: "Máy tính nhân theo cột dọc",
+    slug: "long-multiplication-calculator",
+  },
+  {
     category: "text",
     name: "Trình tạo Lorem Ipsum",
     slug: "lorem-ipsum-generator",

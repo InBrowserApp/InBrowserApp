@@ -1,0 +1,21 @@
+{
+  "first": "Primeiro fator",
+  "second": "Segundo fator",
+  "swap": "Trocar",
+  "clear": "Limpar",
+  "example": "Ver exemplo",
+  "invalid": "Digite um número maior ou igual a zero com até 12 algarismos e sem separadores de milhar.",
+  "empty": "Digite os dois fatores para ver as etapas.",
+  "product": "Produto",
+  "work": "Multiplicação armada",
+  "select": "Selecione um produto parcial para ver como foi calculado.",
+  "steps": "Algarismo por algarismo",
+  "write": "Escreva {digit}",
+  "carry": "Escreva {digit} e leve {carry}",
+  "shift": "Casas para a esquerda · {places}",
+  "scale": "Total de casas decimais dos dois fatores",
+  "whole": "Primeiro, multiplique sem as vírgulas.",
+  "copy": "Copiar resultado",
+  "copied": "Copiado",
+  "failed": "Falha ao copiar"
+}

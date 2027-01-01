@@ -4453,6 +4453,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "long-division-calculator",
   },
   {
+    category: "math",
+    name: "Kalkulator Darab Bentuk Lazim",
+    slug: "long-multiplication-calculator",
+  },
+  {
     category: "text",
     name: "Penjana Lorem Ipsum",
     slug: "lorem-ipsum-generator",
