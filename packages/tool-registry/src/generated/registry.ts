@@ -163533,6 +163533,144 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "printable-fraction-circles",
+    category: "math",
+    secondaryCategories: ["pdf"],
+    icon: "chart-pie",
+    tags: [
+      "printable fraction circles",
+      "fraction pies",
+      "fraction wheels",
+      "fraction circle cutouts",
+      "fraction manipulatives",
+      "blank fraction circles",
+      "equivalent fractions",
+      "unit fractions",
+    ],
+    locales: {
+      ar: {
+        name: "دوائر الكسور للطباعة والقصّ",
+        description:
+          "أنشئ دوائر كسور من الواحد الصحيح إلى أجزاء من اثني عشر. نزّل ملف PDF بحجم A4 أو US Letter بالألوان أو بالأبيض والأسود، مع كتابة الكسور على القطع أو تركها فارغة.",
+      },
+      de: {
+        name: "Bruchkreise zum Ausdrucken",
+        description:
+          "Erstelle Bruchkreise zum Ausschneiden vom Ganzen bis zu Zwölfteln. Lade ein PDF in A4 oder US Letter herunter, mit oder ohne Beschriftung, in Farbe oder Schwarz-Weiß.",
+      },
+      en: {
+        name: "Printable Fraction Circles",
+        description:
+          "Make fraction circles from one whole to twelfths. Download an A4 or US Letter PDF with labeled or blank pieces, in color or black and white.",
+      },
+      es: {
+        name: "Círculos de fracciones para imprimir",
+        description:
+          "Crea círculos de fracciones para recortar, desde la unidad hasta los doceavos. Descarga un PDF en A4 o carta, con o sin fracciones escritas, en color o en blanco y negro.",
+      },
+      fr: {
+        name: "Disques de fractions à imprimer",
+        description:
+          "Créez des disques de fractions à découper, de l’unité aux douzièmes. Téléchargez un PDF A4 ou Lettre US, avec ou sans fractions écrites, en couleur ou en noir et blanc.",
+      },
+      he: {
+        name: "עיגולי שברים להדפסה ולגזירה",
+        description:
+          "הכינו עיגולי שברים משלם אחד ועד חלקי שנים עשר. הורידו PDF בגודל A4 או US Letter בצבע או בשחור־לבן, עם שברים כתובים על החלקים או בלעדיהם.",
+      },
+      hi: {
+        name: "प्रिंट करने योग्य भिन्न चक्र",
+        description:
+          "एक पूरे से लेकर बारहवें हिस्से तक के भिन्न चक्र बनाएँ। काटने के लिए भिन्न लिखे हुए या खाली टुकड़ों की रंगीन या ब्लैक एंड व्हाइट PDF, A4 या US Letter आकार में डाउनलोड करें।",
+      },
+      id: {
+        name: "Lingkaran Pecahan Siap Cetak",
+        description:
+          "Buat lingkaran pecahan dari satu utuh hingga seperdua belas. Unduh PDF ukuran A4 atau US Letter berwarna atau hitam putih, dengan atau tanpa label pecahan pada tiap potongan.",
+      },
+      it: {
+        name: "Cerchi delle frazioni da stampare",
+        description:
+          "Crea cerchi delle frazioni da ritagliare, dall’intero ai dodicesimi. Scarica un PDF in formato A4 o Lettera USA, con o senza frazioni scritte, a colori o in bianco e nero.",
+      },
+      ja: {
+        name: "印刷して使える円形の分数パズル",
+        description:
+          "分けていない円から12等分した円まで、切り取って使える分数パズルを作成。分数の表示の有無とカラーか白黒かを選び、A4またはUS LetterのPDFをダウンロードできます。",
+      },
+      ko: {
+        name: "인쇄용 분수 원판",
+        description:
+          "통째로 쓰는 원부터 12등분한 원까지 오려 쓰는 분수 원판을 만드세요. 분수 표시 여부와 컬러 또는 흑백을 선택하고 A4 또는 US Letter PDF를 다운로드하세요.",
+      },
+      ms: {
+        name: "Bulatan Pecahan untuk Dicetak",
+        description:
+          "Hasilkan bulatan pecahan daripada satu keseluruhan hingga satu per dua belas. Muat turun PDF bersaiz A4 atau US Letter dalam warna atau hitam putih, dengan atau tanpa label pecahan.",
+      },
+      nl: {
+        name: "Breukencirkels om te printen en uit te knippen",
+        description:
+          "Maak breukencirkels van één geheel tot twaalfden. Download een pdf op A4 of US Letter, met of zonder breuken op de stukken, in kleur of zwart-wit.",
+      },
+      no: {
+        name: "Brøksirkler til utskrift",
+        description:
+          "Lag brøksirkler fra én hel til tolvdeler og klipp dem ut. Last ned en PDF i A4 eller US Letter med eller uten brøker på bitene, i farger eller svart-hvitt.",
+      },
+      pl: {
+        name: "Koła ułamkowe do wydruku",
+        description:
+          "Przygotuj koła ułamkowe do wycięcia od całości po dwunaste części. Pobierz PDF w formacie A4 lub US Letter, z podpisami lub bez, w kolorze lub czerni i bieli.",
+      },
+      pt: {
+        name: "Círculos de frações para imprimir",
+        description:
+          "Crie círculos de frações para recortar, do inteiro aos doze avos. Baixe o PDF em A4 ou Carta, com ou sem frações escritas, em cores ou em preto e branco.",
+      },
+      ru: {
+        name: "Круги с дробями для печати",
+        description:
+          "Подготовьте круги для вырезания от целого до двенадцатых долей. Скачайте цветной или чёрно-белый PDF формата A4 или US Letter с подписями на частях или без них.",
+      },
+      sv: {
+        name: "Bråkcirklar att skriva ut",
+        description:
+          "Gör bråkcirklar från en hel till tolftedelar att klippa ut. Ladda ner en PDF i A4 eller US Letter, med eller utan bråk på bitarna, i färg eller svartvitt.",
+      },
+      th: {
+        name: "วงกลมเศษส่วนสำหรับพิมพ์",
+        description:
+          "สร้างวงกลมเศษส่วนสำหรับตัดเป็นชิ้น ตั้งแต่วงกลมเต็มวงจนถึงวงกลมแบ่ง 12 ส่วนเท่า ๆ กัน เลือกแบบมีเศษส่วนกำกับหรือเว้นว่าง แบบสีหรือขาวดำ แล้วดาวน์โหลด PDF ขนาด A4 หรือ US Letter",
+      },
+      tr: {
+        name: "Yazdırılabilir Kesir Daireleri",
+        description:
+          "Bir bütünden on ikide bire kadar kesir daireleri hazırlayıp kesin. A4 veya ABD Letter boyutunda, kesirler yazılı ya da boş, renkli veya siyah beyaz PDF indirin.",
+      },
+      vi: {
+        name: "Mẫu hình tròn phân số để in",
+        description:
+          "Tạo hình tròn phân số để in và cắt, từ hình tròn nguyên đến hình chia 12 phần bằng nhau. Chọn ghi phân số hoặc để trống, in màu hoặc đen trắng rồi tải PDF khổ A4 hoặc US Letter.",
+      },
+      "zh-CN": {
+        name: "可打印分数圆片",
+        description:
+          "制作从整圆到十二等分的分数圆片，打印后可剪下来拼摆。可选带分数标注或空白、彩色或黑白，下载 A4 或美式 Letter 纸张的 PDF。",
+      },
+      "zh-TW": {
+        name: "可列印分數圓形板",
+        description:
+          "製作從完整圓形到十二等分的分數圓形板，列印後可剪下來拼排。可選擇標示分數或留白、彩色或黑白，再下載 A4 或美式 Letter 紙張的 PDF。",
+      },
+    },
+    relatedTools: [
+      "printable-fraction-strips",
+      "fraction-calculator",
+      "printable-circle-templates",
+    ],
+  },
+  {
     slug: "printable-fraction-strips",
     category: "math",
     secondaryCategories: ["pdf"],
@@ -397692,6 +397830,144 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "kana-flashcard-generator",
       "math-worksheet-generator",
       "word-search-maker",
+    ],
+  },
+  "printable-fraction-circles": {
+    slug: "printable-fraction-circles",
+    category: "math",
+    secondaryCategories: ["pdf"],
+    icon: "chart-pie",
+    tags: [
+      "printable fraction circles",
+      "fraction pies",
+      "fraction wheels",
+      "fraction circle cutouts",
+      "fraction manipulatives",
+      "blank fraction circles",
+      "equivalent fractions",
+      "unit fractions",
+    ],
+    locales: {
+      ar: {
+        name: "دوائر الكسور للطباعة والقصّ",
+        description:
+          "أنشئ دوائر كسور من الواحد الصحيح إلى أجزاء من اثني عشر. نزّل ملف PDF بحجم A4 أو US Letter بالألوان أو بالأبيض والأسود، مع كتابة الكسور على القطع أو تركها فارغة.",
+      },
+      de: {
+        name: "Bruchkreise zum Ausdrucken",
+        description:
+          "Erstelle Bruchkreise zum Ausschneiden vom Ganzen bis zu Zwölfteln. Lade ein PDF in A4 oder US Letter herunter, mit oder ohne Beschriftung, in Farbe oder Schwarz-Weiß.",
+      },
+      en: {
+        name: "Printable Fraction Circles",
+        description:
+          "Make fraction circles from one whole to twelfths. Download an A4 or US Letter PDF with labeled or blank pieces, in color or black and white.",
+      },
+      es: {
+        name: "Círculos de fracciones para imprimir",
+        description:
+          "Crea círculos de fracciones para recortar, desde la unidad hasta los doceavos. Descarga un PDF en A4 o carta, con o sin fracciones escritas, en color o en blanco y negro.",
+      },
+      fr: {
+        name: "Disques de fractions à imprimer",
+        description:
+          "Créez des disques de fractions à découper, de l’unité aux douzièmes. Téléchargez un PDF A4 ou Lettre US, avec ou sans fractions écrites, en couleur ou en noir et blanc.",
+      },
+      he: {
+        name: "עיגולי שברים להדפסה ולגזירה",
+        description:
+          "הכינו עיגולי שברים משלם אחד ועד חלקי שנים עשר. הורידו PDF בגודל A4 או US Letter בצבע או בשחור־לבן, עם שברים כתובים על החלקים או בלעדיהם.",
+      },
+      hi: {
+        name: "प्रिंट करने योग्य भिन्न चक्र",
+        description:
+          "एक पूरे से लेकर बारहवें हिस्से तक के भिन्न चक्र बनाएँ। काटने के लिए भिन्न लिखे हुए या खाली टुकड़ों की रंगीन या ब्लैक एंड व्हाइट PDF, A4 या US Letter आकार में डाउनलोड करें।",
+      },
+      id: {
+        name: "Lingkaran Pecahan Siap Cetak",
+        description:
+          "Buat lingkaran pecahan dari satu utuh hingga seperdua belas. Unduh PDF ukuran A4 atau US Letter berwarna atau hitam putih, dengan atau tanpa label pecahan pada tiap potongan.",
+      },
+      it: {
+        name: "Cerchi delle frazioni da stampare",
+        description:
+          "Crea cerchi delle frazioni da ritagliare, dall’intero ai dodicesimi. Scarica un PDF in formato A4 o Lettera USA, con o senza frazioni scritte, a colori o in bianco e nero.",
+      },
+      ja: {
+        name: "印刷して使える円形の分数パズル",
+        description:
+          "分けていない円から12等分した円まで、切り取って使える分数パズルを作成。分数の表示の有無とカラーか白黒かを選び、A4またはUS LetterのPDFをダウンロードできます。",
+      },
+      ko: {
+        name: "인쇄용 분수 원판",
+        description:
+          "통째로 쓰는 원부터 12등분한 원까지 오려 쓰는 분수 원판을 만드세요. 분수 표시 여부와 컬러 또는 흑백을 선택하고 A4 또는 US Letter PDF를 다운로드하세요.",
+      },
+      ms: {
+        name: "Bulatan Pecahan untuk Dicetak",
+        description:
+          "Hasilkan bulatan pecahan daripada satu keseluruhan hingga satu per dua belas. Muat turun PDF bersaiz A4 atau US Letter dalam warna atau hitam putih, dengan atau tanpa label pecahan.",
+      },
+      nl: {
+        name: "Breukencirkels om te printen en uit te knippen",
+        description:
+          "Maak breukencirkels van één geheel tot twaalfden. Download een pdf op A4 of US Letter, met of zonder breuken op de stukken, in kleur of zwart-wit.",
+      },
+      no: {
+        name: "Brøksirkler til utskrift",
+        description:
+          "Lag brøksirkler fra én hel til tolvdeler og klipp dem ut. Last ned en PDF i A4 eller US Letter med eller uten brøker på bitene, i farger eller svart-hvitt.",
+      },
+      pl: {
+        name: "Koła ułamkowe do wydruku",
+        description:
+          "Przygotuj koła ułamkowe do wycięcia od całości po dwunaste części. Pobierz PDF w formacie A4 lub US Letter, z podpisami lub bez, w kolorze lub czerni i bieli.",
+      },
+      pt: {
+        name: "Círculos de frações para imprimir",
+        description:
+          "Crie círculos de frações para recortar, do inteiro aos doze avos. Baixe o PDF em A4 ou Carta, com ou sem frações escritas, em cores ou em preto e branco.",
+      },
+      ru: {
+        name: "Круги с дробями для печати",
+        description:
+          "Подготовьте круги для вырезания от целого до двенадцатых долей. Скачайте цветной или чёрно-белый PDF формата A4 или US Letter с подписями на частях или без них.",
+      },
+      sv: {
+        name: "Bråkcirklar att skriva ut",
+        description:
+          "Gör bråkcirklar från en hel till tolftedelar att klippa ut. Ladda ner en PDF i A4 eller US Letter, med eller utan bråk på bitarna, i färg eller svartvitt.",
+      },
+      th: {
+        name: "วงกลมเศษส่วนสำหรับพิมพ์",
+        description:
+          "สร้างวงกลมเศษส่วนสำหรับตัดเป็นชิ้น ตั้งแต่วงกลมเต็มวงจนถึงวงกลมแบ่ง 12 ส่วนเท่า ๆ กัน เลือกแบบมีเศษส่วนกำกับหรือเว้นว่าง แบบสีหรือขาวดำ แล้วดาวน์โหลด PDF ขนาด A4 หรือ US Letter",
+      },
+      tr: {
+        name: "Yazdırılabilir Kesir Daireleri",
+        description:
+          "Bir bütünden on ikide bire kadar kesir daireleri hazırlayıp kesin. A4 veya ABD Letter boyutunda, kesirler yazılı ya da boş, renkli veya siyah beyaz PDF indirin.",
+      },
+      vi: {
+        name: "Mẫu hình tròn phân số để in",
+        description:
+          "Tạo hình tròn phân số để in và cắt, từ hình tròn nguyên đến hình chia 12 phần bằng nhau. Chọn ghi phân số hoặc để trống, in màu hoặc đen trắng rồi tải PDF khổ A4 hoặc US Letter.",
+      },
+      "zh-CN": {
+        name: "可打印分数圆片",
+        description:
+          "制作从整圆到十二等分的分数圆片，打印后可剪下来拼摆。可选带分数标注或空白、彩色或黑白，下载 A4 或美式 Letter 纸张的 PDF。",
+      },
+      "zh-TW": {
+        name: "可列印分數圓形板",
+        description:
+          "製作從完整圓形到十二等分的分數圓形板，列印後可剪下來拼排。可選擇標示分數或留白、彩色或黑白，再下載 A4 或美式 Letter 紙張的 PDF。",
+      },
+    },
+    relatedTools: [
+      "printable-fraction-strips",
+      "fraction-calculator",
+      "printable-circle-templates",
     ],
   },
   "printable-fraction-strips": {

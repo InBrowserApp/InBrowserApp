@@ -6064,6 +6064,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "עיגולי שברים להדפסה ולגזירה",
+    slug: "printable-fraction-circles",
+  },
+  {
+    category: "math",
     name: "רצועות שברים להדפסה",
     slug: "printable-fraction-strips",
   },

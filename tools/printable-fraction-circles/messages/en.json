@@ -1,0 +1,19 @@
+{
+  "parts": "Equal parts per circle",
+  "hint": "Choose 1 for a whole circle or 4 for quarters.",
+  "common": "Common fractions",
+  "all": "Select all",
+  "clear": "Clear",
+  "labels": "Label each piece",
+  "color": "Use color",
+  "repeat": "Fill empty spaces with repeats",
+  "paper": "Paper size",
+  "letter": "US Letter",
+  "download": "Download PDF",
+  "failed": "Couldn’t create the PDF. Please try again.",
+  "preview": "Print preview",
+  "scale": "Print at 100% for circles 8 cm across.",
+  "empty": "Choose at least one circle.",
+  "circle": "Circle with {n} equal parts",
+  "whole": "One whole"
+}

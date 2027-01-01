@@ -6064,6 +6064,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Koła ułamkowe do wydruku",
+    slug: "printable-fraction-circles",
+  },
+  {
+    category: "math",
     name: "Paski ułamkowe do wydruku",
     slug: "printable-fraction-strips",
   },

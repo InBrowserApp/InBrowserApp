@@ -6064,6 +6064,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "دوائر الكسور للطباعة والقصّ",
+    slug: "printable-fraction-circles",
+  },
+  {
+    category: "math",
     name: "شرائط الكسور القابلة للطباعة",
     slug: "printable-fraction-strips",
   },

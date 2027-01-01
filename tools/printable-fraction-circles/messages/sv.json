@@ -1,0 +1,19 @@
+{
+  "parts": "Lika stora delar per cirkel",
+  "hint": "Välj 1 för en hel cirkel eller 4 för fjärdedelar.",
+  "common": "Vanliga bråk",
+  "all": "Välj alla",
+  "clear": "Rensa val",
+  "labels": "Visa bråket på varje bit",
+  "color": "Använd färg",
+  "repeat": "Fyll tomma platser med kopior",
+  "paper": "Pappersstorlek",
+  "letter": "US Letter",
+  "download": "Ladda ner PDF",
+  "failed": "Det gick inte att skapa PDF-filen. Försök igen.",
+  "preview": "Förhandsgranskning",
+  "scale": "Skriv ut i 100 % för att få cirklar med 8 cm i diameter.",
+  "empty": "Välj minst en cirkel.",
+  "circle": "Cirkel med {n} lika stora delar",
+  "whole": "En hel"
+}

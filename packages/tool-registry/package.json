@@ -1219,6 +1219,7 @@
     "@tool/printable-expense-tracker": "workspace:*",
     "@tool/printable-family-tree": "workspace:*",
     "@tool/printable-flashcard-maker": "workspace:*",
+    "@tool/printable-fraction-circles": "workspace:*",
     "@tool/printable-fraction-strips": "workspace:*",
     "@tool/printable-hundreds-chart": "workspace:*",
     "@tool/printable-medication-tracker": "workspace:*",

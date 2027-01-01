@@ -1,0 +1,19 @@
+{
+  "parts": "Like store deler per sirkel",
+  "hint": "Velg 1 for en hel sirkel eller 4 for firedeler.",
+  "common": "Vanlige brøker",
+  "all": "Velg alle",
+  "clear": "Fjern alle valg",
+  "labels": "Vis brøken på hver bit",
+  "color": "Bruk farger",
+  "repeat": "Fyll ledige plasser med kopier",
+  "paper": "Papirstørrelse",
+  "letter": "US Letter",
+  "download": "Last ned PDF",
+  "failed": "Kunne ikke lage PDF-filen. Prøv igjen.",
+  "preview": "Forhåndsvisning",
+  "scale": "Skriv ut i 100 % for å få sirkler med 8 cm i diameter.",
+  "empty": "Velg minst én sirkel.",
+  "circle": "Sirkel med {n} like store deler",
+  "whole": "En hel"
+}

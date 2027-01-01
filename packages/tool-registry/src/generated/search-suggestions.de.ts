@@ -6064,6 +6064,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Bruchkreise zum Ausdrucken",
+    slug: "printable-fraction-circles",
+  },
+  {
+    category: "math",
     name: "Bruchstreifen zum Ausdrucken",
     slug: "printable-fraction-strips",
   },

@@ -1,0 +1,19 @@
+{
+  "parts": "Parts égales par disque",
+  "hint": "Choisissez 1 pour un disque entier ou 4 pour des quarts.",
+  "common": "Fractions courantes",
+  "all": "Tout sélectionner",
+  "clear": "Effacer",
+  "labels": "Inscrire la fraction sur chaque pièce",
+  "color": "Utiliser la couleur",
+  "repeat": "Remplir les espaces vides avec des copies",
+  "paper": "Format du papier",
+  "letter": "Lettre US",
+  "download": "Télécharger le PDF",
+  "failed": "Impossible de créer le PDF. Réessayez.",
+  "preview": "Aperçu avant impression",
+  "scale": "Imprimez à 100 % pour obtenir des disques de 8 cm de diamètre.",
+  "empty": "Choisissez au moins un disque.",
+  "circle": "Disque en {n} parts égales",
+  "whole": "Un entier"
+}

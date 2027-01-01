@@ -6064,6 +6064,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Yazdırılabilir Kesir Daireleri",
+    slug: "printable-fraction-circles",
+  },
+  {
+    category: "math",
     name: "Yazdırılabilir Kesir Şeritleri",
     slug: "printable-fraction-strips",
   },

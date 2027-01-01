@@ -1,0 +1,19 @@
+{
+  "parts": "Jumlah bagian sama besar per lingkaran",
+  "hint": "Pilih 1 untuk lingkaran utuh atau 4 untuk potongan seperempat.",
+  "common": "Pecahan umum",
+  "all": "Pilih semua",
+  "clear": "Hapus pilihan",
+  "labels": "Beri label pada tiap potongan",
+  "color": "Gunakan warna",
+  "repeat": "Isi ruang kosong dengan salinan lingkaran",
+  "paper": "Ukuran kertas",
+  "letter": "US Letter",
+  "download": "Unduh PDF",
+  "failed": "PDF tidak dapat dibuat. Coba lagi.",
+  "preview": "Pratinjau cetak",
+  "scale": "Cetak pada skala 100% untuk lingkaran berdiameter 8 cm.",
+  "empty": "Pilih setidaknya satu lingkaran.",
+  "circle": "Lingkaran dengan {n} bagian sama besar",
+  "whole": "Satu utuh"
+}

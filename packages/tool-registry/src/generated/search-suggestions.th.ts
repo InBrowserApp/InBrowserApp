@@ -6064,6 +6064,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "วงกลมเศษส่วนสำหรับพิมพ์",
+    slug: "printable-fraction-circles",
+  },
+  {
+    category: "math",
     name: "แถบเศษส่วนสำหรับพิมพ์",
     slug: "printable-fraction-strips",
   },

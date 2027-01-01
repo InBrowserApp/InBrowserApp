@@ -6064,6 +6064,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Breukencirkels om te printen en uit te knippen",
+    slug: "printable-fraction-circles",
+  },
+  {
+    category: "math",
     name: "Breukenstroken om af te drukken",
     slug: "printable-fraction-strips",
   },

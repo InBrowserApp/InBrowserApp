@@ -6064,6 +6064,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Brøksirkler til utskrift",
+    slug: "printable-fraction-circles",
+  },
+  {
+    category: "math",
     name: "Brøkstrimler til utskrift",
     slug: "printable-fraction-strips",
   },

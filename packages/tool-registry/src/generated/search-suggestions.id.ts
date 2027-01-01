@@ -6064,6 +6064,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "math",
+    name: "Lingkaran Pecahan Siap Cetak",
+    slug: "printable-fraction-circles",
+  },
+  {
+    category: "math",
     name: "Potongan Pecahan Siap Cetak",
     slug: "printable-fraction-strips",
   },
