@@ -45,9 +45,14 @@ export function TeamPanel({
           value={board.names[i]}
           onChange={(e) => {
             const names: Match["names"] = [...board.names]
-            names[i] = e.target.value
+            const value = e.target.value
               .trimStart()
               .replace(/[\p{Bidi_Control}\u200b\u2800]/gu, "")
+            names[i] = /[^\s\p{Cc}\p{Default_Ignorable_Code_Point}]/u.test(
+              value
+            )
+              ? value
+              : ""
             set({ ...board, names })
           }}
         />
@@ -73,6 +78,7 @@ export function TeamPanel({
       </div>
       <button
         type="button"
+        data-team={i}
         disabled={finished}
         className={`flex w-full flex-1 touch-manipulation flex-col items-center justify-center gap-2 rounded-xl font-semibold focus-visible:outline-2 focus-visible:outline-current enabled:hover:bg-background/40 enabled:active:bg-background/70 ${expanded ? "[container-type:size] min-h-28" : "[container-type:inline-size] min-h-36 sm:min-h-48"}`}
         aria-label={action + " · " + name + " · " + value}

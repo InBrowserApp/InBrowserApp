@@ -51,6 +51,7 @@ test("the rally winner serves, but the opening serve alternates independently", 
 test("a new toss precedes the deciding set and undo can cross that boundary", () => {
   mount(split)
   expect(summary()).toContain(m.toss)
+  expect(summary()).toContain("Set 4 · 0–25\nSets won · 2–2")
   click("Serve first · Team B · 0")
   expect(summary()).toContain("Serving · Team B")
   click(m.switchServer)
@@ -88,6 +89,8 @@ test("changes courts once at eight, keeps service and allows correcting match po
   fireEvent(window, Object.assign(new Event("pageshow"), { persisted: true }))
   click("Add point · Team B · 15")
   expect(button("Sets won · Team B · 3")).toHaveProperty("disabled", true)
+  expect(summary()).toContain("Set 5 · 14–16\nSets won · 2–3")
+  await vi.waitFor(() => expect(document.activeElement).toBe(button(m.undo)))
   click(m.copy)
   expect(await screen.findByText(m.copied)).toBeTruthy()
   expect(write.mock.calls[0]![0]).toContain("Set 5 · 14–16\nWinner · Team B")
@@ -106,7 +109,7 @@ test("keeps names, scores and service through a manual swap, reset and full scre
   expect(fireEvent.keyDown(add, { key: "Enter", repeat: true })).toBe(false)
   expect(fireEvent.keyDown(add, { key: " ", repeat: true })).toBe(false)
   expect(fireEvent.keyDown(add, { key: "Tab", repeat: true })).toBe(true)
-  fireEvent.click(add)
+  fireEvent.click(add, { detail: 1 })
   click(m.swap)
   click(m.reset)
   click(m.restore)
@@ -145,4 +148,17 @@ test("ignores broken sessions and remains usable when storage is blocked", () =>
   expect(screen.getByRole("alert").textContent).toBe(m.noStorage)
   click("Add point · Team B · 0")
   expect(summary()).toContain("0–1")
+})
+
+test("returns keyboard focus to the team after undoing the only point", async () => {
+  mount()
+  const input = screen.getByRole("textbox", { name: m.second })
+  fireEvent.change(input, { target: { value: "\u200d\u00ad\u3164" } })
+  click("Add point · Team B · 0")
+  click(m.undo)
+  await vi.waitFor(() =>
+    expect(document.activeElement).toBe(button("Add point · Team B · 0"))
+  )
+  fireEvent.change(input, { target: { value: "👩‍🔧" } })
+  expect(summary()).toContain("👩‍🔧")
 })

@@ -62,13 +62,10 @@ export default function VolleyballScoreboard({
       result(points) +
       "\n" +
       (server === null ? m.toss : m.server + " · " + name(server))
-  const summary = [
-    format,
-    pair(name(0), name(1)),
-    m.setsWon + " · " + result(won),
-    ...sets.map((s, n) => setName(n) + " · " + result(s)),
-    live,
-  ].join("\n")
+  const totals = m.setsWon + " · " + result(won)
+  const scores = sets.map((s, n) => setName(n) + " · " + result(s))
+  const teams = pair(name(0), name(1))
+  const summary = [format, teams, totals, ...scores, live].join("\n")
   function add(i: Team) {
     remember(null)
     if (server === null) set({ ...board, decider: i })
@@ -81,6 +78,22 @@ export default function VolleyballScoreboard({
         className={
           expanded ? "flex h-full min-w-0 flex-col gap-2" : "grid min-w-0 gap-3"
         }
+        onClickCapture={(e) => {
+          const button = e.target
+          if (e.detail !== 0 || !(button instanceof HTMLButtonElement)) return
+          const area = e.currentTarget
+          // A winning point disables the score button. Undoing the only point removes Undo.
+          requestAnimationFrame(() => {
+            if (button.disabled)
+              area.querySelector<HTMLButtonElement>("[data-undo]")?.focus()
+            else if (!button.isConnected && button.hasAttribute("data-undo"))
+              area
+                .querySelector<HTMLButtonElement>(
+                  `[data-team="${history.at(-1)}"]`
+                )
+                ?.focus()
+          })
+        }}
         onKeyDownCapture={(e) => {
           if (
             e.repeat &&
@@ -150,7 +163,10 @@ export default function VolleyballScoreboard({
           </div>
         )}
         <span className="sr-only" role="status">
-          {pair(name(0), name(1))}
+          {teams}
+          {sets.length > 0 && (finished || opening)
+            ? "\n" + scores.at(-1) + "\n" + totals
+            : ""}
           {"\n"}
           {live}
           {change ? "\n" + m.ends : ""}
@@ -160,6 +176,7 @@ export default function VolleyballScoreboard({
         >
           {history && (
             <Button
+              data-undo
               variant="outline"
               onClick={() =>
                 set({
