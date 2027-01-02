@@ -28,6 +28,7 @@ export {
   ArrowRight,
   AudioLines,
   Award,
+  Baby,
   Backpack,
   BadgeCheck,
   BadgePercent,

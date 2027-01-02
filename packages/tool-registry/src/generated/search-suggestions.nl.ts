@@ -6074,6 +6074,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Voedings- en luierlogboek om te printen",
+    slug: "printable-baby-feeding-and-diaper-log",
+  },
+  {
+    category: "document",
     name: "Jaaroverzicht rekeningen afdrukken",
     slug: "printable-bill-tracker",
   },

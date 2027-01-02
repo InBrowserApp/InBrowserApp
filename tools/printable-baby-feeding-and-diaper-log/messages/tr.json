@@ -1,0 +1,21 @@
+{
+  "date": "Tarih",
+  "blank": "Tarihi boş bırak",
+  "unit": "Biberon ölçü birimi",
+  "paper": "Kâğıt boyutu",
+  "letter": "US Letter",
+  "print": "Yazdır veya PDF olarak kaydet",
+  "invalid": "Geçerli bir tarih seçin veya tarih alanını boş bırakın.",
+  "title": "Beslenme ve bez takip çizelgesi",
+  "name": "Bebeğin adı",
+  "feeds": "Beslenme",
+  "changes": "Bez değişimleri",
+  "time": "Saat",
+  "left": "Sol (dk.)",
+  "right": "Sağ (dk.)",
+  "bottle": "Biberon",
+  "wet": "İdrar",
+  "stool": "Kaka",
+  "notes": "Notlar",
+  "handoff": "Bebeğin bakımını devralacak kişi için notlar"
+}

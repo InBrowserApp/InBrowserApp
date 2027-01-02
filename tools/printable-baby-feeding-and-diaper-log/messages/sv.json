@@ -1,0 +1,21 @@
+{
+  "date": "Datum",
+  "blank": "Lämna datumet tomt",
+  "unit": "Enhet för flaskmatning",
+  "paper": "Pappersformat",
+  "letter": "US Letter",
+  "print": "Skriv ut eller spara som PDF",
+  "invalid": "Välj ett giltigt datum eller lämna fältet tomt.",
+  "title": "Mat- och blöjlogg",
+  "name": "Barnets namn",
+  "feeds": "Matningar",
+  "changes": "Blöjbyten",
+  "time": "Tid",
+  "left": "Vänster (min)",
+  "right": "Höger (min)",
+  "bottle": "Flaska",
+  "wet": "Kiss",
+  "stool": "Bajs",
+  "notes": "Anteckningar",
+  "handoff": "Meddelande till den som tar över"
+}

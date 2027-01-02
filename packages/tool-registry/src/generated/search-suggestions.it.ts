@@ -6074,6 +6074,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Diario delle poppate e dei cambi da stampare",
+    slug: "printable-baby-feeding-and-diaper-log",
+  },
+  {
+    category: "document",
     name: "Registro delle spese ricorrenti da stampare",
     slug: "printable-bill-tracker",
   },

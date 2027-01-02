@@ -6074,6 +6074,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "शिशु की फ़ीडिंग और डायपर का प्रिंट करने योग्य चार्ट",
+    slug: "printable-baby-feeding-and-diaper-log",
+  },
+  {
+    category: "document",
     name: "प्रिंट करने योग्य बिल ट्रैकर",
     slug: "printable-bill-tracker",
   },

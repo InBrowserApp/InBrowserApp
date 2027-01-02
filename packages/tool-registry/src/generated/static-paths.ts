@@ -111690,6 +111690,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "printable-baby-feeding-and-diaper-log",
+    language: "ar",
+  },
+  {
+    slug: "printable-baby-feeding-and-diaper-log",
+    language: "de",
+  },
+  {
+    slug: "printable-baby-feeding-and-diaper-log",
+    language: "en",
+  },
+  {
+    slug: "printable-baby-feeding-and-diaper-log",
+    language: "es",
+  },
+  {
+    slug: "printable-baby-feeding-and-diaper-log",
+    language: "fr",
+  },
+  {
+    slug: "printable-baby-feeding-and-diaper-log",
+    language: "he",
+  },
+  {
+    slug: "printable-baby-feeding-and-diaper-log",
+    language: "hi",
+  },
+  {
+    slug: "printable-baby-feeding-and-diaper-log",
+    language: "id",
+  },
+  {
+    slug: "printable-baby-feeding-and-diaper-log",
+    language: "it",
+  },
+  {
+    slug: "printable-baby-feeding-and-diaper-log",
+    language: "ja",
+  },
+  {
+    slug: "printable-baby-feeding-and-diaper-log",
+    language: "ko",
+  },
+  {
+    slug: "printable-baby-feeding-and-diaper-log",
+    language: "ms",
+  },
+  {
+    slug: "printable-baby-feeding-and-diaper-log",
+    language: "nl",
+  },
+  {
+    slug: "printable-baby-feeding-and-diaper-log",
+    language: "no",
+  },
+  {
+    slug: "printable-baby-feeding-and-diaper-log",
+    language: "pl",
+  },
+  {
+    slug: "printable-baby-feeding-and-diaper-log",
+    language: "pt",
+  },
+  {
+    slug: "printable-baby-feeding-and-diaper-log",
+    language: "ru",
+  },
+  {
+    slug: "printable-baby-feeding-and-diaper-log",
+    language: "sv",
+  },
+  {
+    slug: "printable-baby-feeding-and-diaper-log",
+    language: "th",
+  },
+  {
+    slug: "printable-baby-feeding-and-diaper-log",
+    language: "tr",
+  },
+  {
+    slug: "printable-baby-feeding-and-diaper-log",
+    language: "vi",
+  },
+  {
+    slug: "printable-baby-feeding-and-diaper-log",
+    language: "zh-CN",
+  },
+  {
+    slug: "printable-baby-feeding-and-diaper-log",
+    language: "zh-TW",
+  },
+  {
     slug: "printable-bill-tracker",
     language: "ar",
   },

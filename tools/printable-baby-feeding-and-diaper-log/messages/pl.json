@@ -1,0 +1,21 @@
+{
+  "date": "Data",
+  "blank": "Pozostaw pole daty puste",
+  "unit": "Jednostka na butelce",
+  "paper": "Format papieru",
+  "letter": "US Letter",
+  "print": "Drukuj lub zapisz jako PDF",
+  "invalid": "Wybierz prawidłową datę lub zostaw pole puste.",
+  "title": "Karmienia i zmiany pieluch",
+  "name": "Imię dziecka",
+  "feeds": "Karmienia",
+  "changes": "Zmiany pieluch",
+  "time": "Godzina",
+  "left": "Lewa (min)",
+  "right": "Prawa (min)",
+  "bottle": "Butelka",
+  "wet": "Mocz",
+  "stool": "Stolec",
+  "notes": "Uwagi",
+  "handoff": "Uwagi dla osoby przejmującej opiekę"
+}

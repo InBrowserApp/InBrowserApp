@@ -6074,6 +6074,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "可列印的寶寶餵奶與換尿布紀錄表",
+    slug: "printable-baby-feeding-and-diaper-log",
+  },
+  {
+    category: "document",
     name: "可列印帳單紀錄表",
     slug: "printable-bill-tracker",
   },

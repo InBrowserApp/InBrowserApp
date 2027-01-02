@@ -1,0 +1,21 @@
+{
+  "date": "Data",
+  "blank": "Deixar a data em branco",
+  "unit": "Unidade da mamadeira",
+  "paper": "Tamanho do papel",
+  "letter": "Carta (EUA)",
+  "print": "Imprimir ou salvar como PDF",
+  "invalid": "Escolha uma data válida ou deixe o campo em branco.",
+  "title": "Registro de mamadas e fraldas",
+  "name": "Nome do bebê",
+  "feeds": "Mamadas",
+  "changes": "Trocas de fralda",
+  "time": "Hora",
+  "left": "Esq. (min)",
+  "right": "Dir. (min)",
+  "bottle": "Mamadeira",
+  "wet": "Xixi",
+  "stool": "Cocô",
+  "notes": "Notas",
+  "handoff": "Recados para quem vai cuidar do bebê"
+}

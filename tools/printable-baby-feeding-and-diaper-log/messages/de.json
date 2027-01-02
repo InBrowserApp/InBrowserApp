@@ -1,0 +1,21 @@
+{
+  "date": "Datum",
+  "blank": "Datum frei lassen",
+  "unit": "Einheit für die Flasche",
+  "paper": "Papierformat",
+  "letter": "US Letter",
+  "print": "Drucken oder als PDF speichern",
+  "invalid": "Wähle ein gültiges Datum oder lass das Feld leer.",
+  "title": "Still- und Wickelprotokoll",
+  "name": "Name des Babys",
+  "feeds": "Mahlzeiten",
+  "changes": "Windelwechsel",
+  "time": "Uhrzeit",
+  "left": "Links (min)",
+  "right": "Rechts (min)",
+  "bottle": "Flasche",
+  "wet": "Urin",
+  "stool": "Stuhl",
+  "notes": "Notizen",
+  "handoff": "Hinweise für die nächste Betreuungsperson"
+}

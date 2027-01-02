@@ -1,0 +1,21 @@
+{
+  "date": "Datum",
+  "blank": "Datum leeg laten",
+  "unit": "Eenheid voor de fles",
+  "paper": "Papierformaat",
+  "letter": "US Letter",
+  "print": "Afdrukken of opslaan als pdf",
+  "invalid": "Kies een geldige datum of laat het veld leeg.",
+  "title": "Voedings- en luierlogboek",
+  "name": "Naam van de baby",
+  "feeds": "Voedingen",
+  "changes": "Luierwissels",
+  "time": "Tijd",
+  "left": "Links (min)",
+  "right": "Rechts (min)",
+  "bottle": "Fles",
+  "wet": "Plas",
+  "stool": "Poep",
+  "notes": "Notities",
+  "handoff": "Notities voor wie de zorg overneemt"
+}

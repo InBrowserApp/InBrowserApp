@@ -1,5 +1,6 @@
 import {
   Award,
+  Baby,
   ContactRound,
   IndentIncrease,
   MessageSquareX,
@@ -10,6 +11,7 @@ import {
 
 export const documentIcons = {
   award: Award,
+  baby: Baby,
   "contact-round": ContactRound,
   "indent-increase": IndentIncrease,
   "message-square-x": MessageSquareX,

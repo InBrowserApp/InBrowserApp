@@ -1,0 +1,21 @@
+{
+  "date": "Fecha",
+  "blank": "Dejar la fecha en blanco",
+  "unit": "Unidad del biberón",
+  "paper": "Tamaño del papel",
+  "letter": "Carta (EE. UU.)",
+  "print": "Imprimir o guardar como PDF",
+  "invalid": "Elige una fecha válida o déjala en blanco.",
+  "title": "Registro de tomas y pañales",
+  "name": "Nombre del bebé",
+  "feeds": "Tomas",
+  "changes": "Cambios de pañal",
+  "time": "Hora",
+  "left": "Izq. (min)",
+  "right": "Der. (min)",
+  "bottle": "Biberón",
+  "wet": "Orina",
+  "stool": "Heces",
+  "notes": "Notas",
+  "handoff": "Notas para quien cuide al bebé después"
+}

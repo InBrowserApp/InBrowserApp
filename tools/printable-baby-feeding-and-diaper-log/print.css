@@ -1,0 +1,140 @@
+.baby-log-print {
+  display: none;
+}
+.baby-log-sheet {
+  display: grid;
+  gap: 1em;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.baby-log-sheet h2 {
+  font-size: 1.5em;
+  font-weight: 600;
+  line-height: 1.2;
+}
+.baby-log-info,
+.baby-log-tables {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5em;
+}
+.baby-log-info > div {
+  display: flex;
+  gap: 0.65em;
+  align-items: baseline;
+}
+.baby-log-info > div:not(:has(time))::after {
+  content: "";
+  flex: 1;
+  border-bottom: 1px solid currentColor;
+}
+.baby-log-sheet table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  text-align: center;
+  line-height: 1.2;
+}
+.baby-log-sheet caption {
+  text-align: start;
+  font-weight: 600;
+  font-size: 1.12em;
+  padding-bottom: 0.5em;
+}
+.baby-log-sheet :is(th, td) {
+  border: 1px solid var(--border);
+}
+.baby-log-sheet th {
+  padding: 0.4em 0.2em;
+  font-weight: 600;
+  background: var(--muted);
+  hyphens: auto;
+  height: 3.6em;
+}
+.baby-log-sheet bdi {
+  white-space: nowrap;
+}
+.baby-log-sheet td {
+  height: 2.3em;
+}
+.baby-log-sheet table:last-child th:is(:nth-child(2), :nth-child(3)) {
+  width: 19%;
+}
+.baby-log-sheet table:last-child th:first-child {
+  width: 24%;
+}
+.baby-log-sheet td span {
+  display: block;
+  margin: auto;
+  width: 1.1em;
+  height: 1.1em;
+  border: 1px solid currentColor;
+  border-radius: 2px;
+}
+.baby-log-notes div {
+  height: 2em;
+  border-bottom: 1px solid var(--border);
+}
+@media screen {
+  .baby-log-sheet {
+    font-size: clamp(13px, 1.25vw, 15px);
+    border: 1px solid var(--border);
+    padding: clamp(12px, 2vw, 24px);
+    border-radius: 0.75rem;
+  }
+  @media (max-width: 760px) {
+    .baby-log-info,
+    .baby-log-tables {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 1em;
+    }
+  }
+}
+@media print {
+  @page baby-log-a4 {
+    size: A4 portrait;
+    margin: 12mm;
+  }
+  @page baby-log-letter {
+    size: letter portrait;
+    margin: 12mm;
+  }
+  body:has(> .baby-log-print) {
+    display: block !important;
+    margin: 0 !important;
+    background: white !important;
+  }
+  body:has(> .baby-log-print) > :not(.baby-log-print) {
+    display: none !important;
+  }
+  .baby-log-print {
+    display: block;
+    page: baby-log-a4;
+    color: #111;
+    background: white;
+    --border: #777;
+    --muted: white;
+    font-size: 10pt;
+    padding: 2mm 1mm;
+  }
+  .baby-log-print[data-size="Letter"] {
+    page: baby-log-letter;
+  }
+  .baby-log-sheet th {
+    font-size: 9pt;
+    height: 13mm;
+  }
+  .baby-log-sheet td {
+    height: 11mm;
+  }
+  .baby-log-print[data-size="Letter"] td {
+    height: 10mm;
+  }
+  .baby-log-sheet td span {
+    width: 4mm;
+    height: 4mm;
+  }
+  .baby-log-notes div {
+    height: 9mm;
+  }
+}

@@ -6074,6 +6074,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Дневник кормлений и смены подгузников для печати",
+    slug: "printable-baby-feeding-and-diaper-log",
+  },
+  {
+    category: "document",
     name: "Годовой список счетов для печати",
     slug: "printable-bill-tracker",
   },

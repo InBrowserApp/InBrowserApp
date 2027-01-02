@@ -1,0 +1,21 @@
+{
+  "date": "Date",
+  "blank": "Leave date blank",
+  "unit": "Bottle unit",
+  "paper": "Paper size",
+  "letter": "US Letter",
+  "print": "Print or save PDF",
+  "invalid": "Choose a valid date or leave the date blank.",
+  "title": "Feeding and diaper log",
+  "name": "Baby’s name",
+  "feeds": "Feedings",
+  "changes": "Diaper changes",
+  "time": "Time",
+  "left": "Left (min)",
+  "right": "Right (min)",
+  "bottle": "Bottle",
+  "wet": "Wet",
+  "stool": "Stool",
+  "notes": "Notes",
+  "handoff": "Notes for the next caregiver"
+}
