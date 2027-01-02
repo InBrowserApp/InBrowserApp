@@ -7628,6 +7628,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-viewer",
   },
   {
+    category: "math",
+    name: "Kalkulator tempa pocenia się",
+    slug: "sweat-rate-calculator",
+  },
+  {
     category: "time",
     name: "Kalkulator tempa pływania",
     slug: "swim-pace-calculator",

@@ -199266,6 +199266,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "sweat-rate-calculator",
+    category: "math",
+    icon: "droplets",
+    tags: [
+      "sweat rate calculator",
+      "sweat loss",
+      "sweat test",
+      "exercise",
+      "running",
+      "cycling",
+      "fluid intake",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة معدل التعرّق",
+        description:
+          "قدّر كمية العرق ومعدل التعرّق في الساعة باللتر (L/h) والأونصة السائلة الأمريكية (US fl oz/h) من وزنك قبل التمرين وبعده ومدته وكمية السوائل التي شربتها وحجم البول.",
+      },
+      de: {
+        name: "Schweißrate berechnen",
+        description:
+          "Schätze deinen Schweißverlust und die Schweißrate in L/h und US fl oz/h anhand von Gewicht vor und nach dem Sport, Trainingsdauer, Trinkmenge und Urinmenge.",
+      },
+      en: {
+        name: "Sweat Rate Calculator",
+        description:
+          "Estimate sweat loss and hourly sweat rate in L/h and US fl oz/h from your weight before and after exercise, workout duration, fluid intake and urine output.",
+      },
+      es: {
+        name: "Calculadora de tasa de sudoración",
+        description:
+          "Estima cuánto sudor pierdes y tu tasa de sudoración en L/h y US fl oz/h a partir del peso antes y después de entrenar, la duración, los líquidos ingeridos y el volumen de orina.",
+      },
+      fr: {
+        name: "Calculateur du taux de sudation",
+        description:
+          "Estimez la perte de sueur et le taux de sudation en L/h et US fl oz/h à partir du poids avant et après l’effort, de la durée, du volume bu et du volume d’urine.",
+      },
+      he: {
+        name: "מחשבון קצב הזעה",
+        description:
+          "העריכו את כמות הזיעה ואת קצב ההזעה בליטרים לשעה (L/h) ובאונקיות נוזל אמריקאיות לשעה (US fl oz/h) לפי המשקל לפני האימון ואחריו, משך האימון, כמות השתייה ונפח השתן.",
+      },
+      hi: {
+        name: "पसीने की दर कैलकुलेटर",
+        description:
+          "व्यायाम से पहले और बाद के वज़न, अवधि, पिए गए तरल और पेशाब की मात्रा से कुल पसीने और प्रति घंटे पसीने की दर का अनुमान L/h और US fl oz/h में लगाएँ।",
+      },
+      id: {
+        name: "Kalkulator Laju Keringat",
+        description:
+          "Perkirakan jumlah keringat dan laju keringat dalam L/h dan US fl oz/h dari berat badan sebelum dan sesudah olahraga, durasi latihan, asupan cairan, dan volume urine.",
+      },
+      it: {
+        name: "Calcolatore del tasso di sudorazione",
+        description:
+          "Stima la perdita di sudore e il tasso di sudorazione in L/h e US fl oz/h in base al peso prima e dopo l’allenamento, alla durata, ai liquidi bevuti e al volume di urina.",
+      },
+      ja: {
+        name: "発汗量計算ツール",
+        description:
+          "運動前後の体重、運動時間、水分摂取量、尿量から総発汗量と発汗率を推定。1時間あたりの発汗量をリットル（L/h）と米液量オンス（US fl oz/h）で表示します。",
+      },
+      ko: {
+        name: "운동 중 발한량 계산기",
+        description:
+          "운동 전후 체중과 운동 시간, 수분 섭취량, 소변량으로 총 발한량을 추정합니다. 시간당 땀 배출량을 리터(L/h)와 미국 액량 온스(US fl oz/h)로 확인하세요.",
+      },
+      ms: {
+        name: "Kalkulator Kadar Peluh",
+        description:
+          "Anggarkan jumlah peluh dan kadar peluh dalam L/h dan US fl oz/h berdasarkan berat badan sebelum dan selepas bersenam, tempoh senaman, pengambilan cecair dan isi padu air kencing.",
+      },
+      nl: {
+        name: "Zweetverlies berekenen",
+        description:
+          "Schat je totale zweetverlies en je zweetsnelheid in L/h en US fl oz/h met je gewicht voor en na het sporten, de trainingsduur, hoeveel je drinkt en hoeveel je plast.",
+      },
+      no: {
+        name: "Beregn svettetap",
+        description:
+          "Anslå totalt svettetap og svetterate i L/h og US fl oz/h ut fra vekt før og etter trening, varighet, væskeinntak og urinmengde.",
+      },
+      pl: {
+        name: "Kalkulator tempa pocenia się",
+        description:
+          "Oszacuj ilość wydzielonego potu i tempo pocenia się w L/h i US fl oz/h na podstawie masy ciała przed i po treningu, czasu wysiłku, ilości wypitych płynów i oddanego moczu.",
+      },
+      pt: {
+        name: "Calculadora de taxa de sudorese",
+        description:
+          "Estime a perda de suor e a taxa de sudorese em L/h e US fl oz/h com base no peso antes e depois do treino, na duração, no consumo de líquidos e no volume de urina.",
+      },
+      ru: {
+        name: "Калькулятор скорости потоотделения",
+        description:
+          "Оцените объём пота и скорость потоотделения в L/h и US fl oz/h по весу до и после тренировки, её длительности, объёму выпитой жидкости и выделенной мочи.",
+      },
+      sv: {
+        name: "Beräkna svettförlust",
+        description:
+          "Uppskatta din totala svettförlust och svetthastighet i L/h och US fl oz/h utifrån vikten före och efter träning, passets längd, vätskeintag och urinmängd.",
+      },
+      th: {
+        name: "เครื่องคำนวณอัตราการเสียเหงื่อ",
+        description:
+          "ประเมินปริมาณเหงื่อทั้งหมดและอัตราการเสียเหงื่อเป็นลิตรต่อชั่วโมง (L/h) และฟลูอิดออนซ์สหรัฐต่อชั่วโมง (US fl oz/h) จากน้ำหนักก่อนและหลังออกกำลังกาย ระยะเวลา ปริมาณน้ำที่ดื่ม และปริมาณปัสสาวะ",
+      },
+      tr: {
+        name: "Terleme hızı hesaplama",
+        description:
+          "Antrenman öncesi ve sonrası kilonuz, egzersiz süresi, içtiğiniz sıvı ve idrar miktarıyla ter kaybınızı ve saatlik terleme hızınızı L/h ve US fl oz/h cinsinden tahmin edin.",
+      },
+      vi: {
+        name: "Tính tốc độ ra mồ hôi",
+        description:
+          "Ước tính tổng lượng mồ hôi và tốc độ ra mồ hôi theo L/h và US fl oz/h dựa trên cân nặng trước và sau buổi tập, thời gian tập, lượng nước đã uống và lượng nước tiểu.",
+      },
+      "zh-CN": {
+        name: "运动出汗率计算器",
+        description:
+          "根据运动前后体重、运动时长、饮水量和排尿量，估算总出汗量和每小时出汗量，结果以升/小时（L/h）和美制液盎司/小时（US fl oz/h）显示。",
+      },
+      "zh-TW": {
+        name: "運動流汗率計算機",
+        description:
+          "輸入運動前後體重、運動時間、飲水量和排尿量，估算總流汗量及每小時流汗量，並以公升/小時（L/h）和美制液量盎司/小時（US fl oz/h）顯示。",
+      },
+    },
+  },
+  {
     slug: "swim-pace-calculator",
     category: "time",
     secondaryCategories: ["games"],

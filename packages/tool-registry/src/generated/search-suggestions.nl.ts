@@ -7628,6 +7628,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-viewer",
   },
   {
+    category: "math",
+    name: "Zweetverlies berekenen",
+    slug: "sweat-rate-calculator",
+  },
+  {
     category: "time",
     name: "Zwemtempo calculator",
     slug: "swim-pace-calculator",

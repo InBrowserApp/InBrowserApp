@@ -7628,6 +7628,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-viewer",
   },
   {
+    category: "math",
+    name: "Calculadora de taxa de sudorese",
+    slug: "sweat-rate-calculator",
+  },
+  {
     category: "time",
     name: "Calculadora de ritmo de natação",
     slug: "swim-pace-calculator",

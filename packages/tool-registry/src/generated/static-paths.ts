@@ -140302,6 +140302,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "sweat-rate-calculator",
+    language: "ar",
+  },
+  {
+    slug: "sweat-rate-calculator",
+    language: "de",
+  },
+  {
+    slug: "sweat-rate-calculator",
+    language: "en",
+  },
+  {
+    slug: "sweat-rate-calculator",
+    language: "es",
+  },
+  {
+    slug: "sweat-rate-calculator",
+    language: "fr",
+  },
+  {
+    slug: "sweat-rate-calculator",
+    language: "he",
+  },
+  {
+    slug: "sweat-rate-calculator",
+    language: "hi",
+  },
+  {
+    slug: "sweat-rate-calculator",
+    language: "id",
+  },
+  {
+    slug: "sweat-rate-calculator",
+    language: "it",
+  },
+  {
+    slug: "sweat-rate-calculator",
+    language: "ja",
+  },
+  {
+    slug: "sweat-rate-calculator",
+    language: "ko",
+  },
+  {
+    slug: "sweat-rate-calculator",
+    language: "ms",
+  },
+  {
+    slug: "sweat-rate-calculator",
+    language: "nl",
+  },
+  {
+    slug: "sweat-rate-calculator",
+    language: "no",
+  },
+  {
+    slug: "sweat-rate-calculator",
+    language: "pl",
+  },
+  {
+    slug: "sweat-rate-calculator",
+    language: "pt",
+  },
+  {
+    slug: "sweat-rate-calculator",
+    language: "ru",
+  },
+  {
+    slug: "sweat-rate-calculator",
+    language: "sv",
+  },
+  {
+    slug: "sweat-rate-calculator",
+    language: "th",
+  },
+  {
+    slug: "sweat-rate-calculator",
+    language: "tr",
+  },
+  {
+    slug: "sweat-rate-calculator",
+    language: "vi",
+  },
+  {
+    slug: "sweat-rate-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "sweat-rate-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "swim-pace-calculator",
     language: "ar",
   },

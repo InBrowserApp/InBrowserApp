@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore del tasso di sudorazione",
+  "description": "Stima la perdita di sudore e il tasso di sudorazione in L/h e US fl oz/h in base al peso prima e dopo l’allenamento, alla durata, ai liquidi bevuti e al volume di urina."
+}

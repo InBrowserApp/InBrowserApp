@@ -7628,6 +7628,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "svg-viewer",
   },
   {
+    category: "math",
+    name: "Beräkna svettförlust",
+    slug: "sweat-rate-calculator",
+  },
+  {
     category: "time",
     name: "Kalkylator för simtempo",
     slug: "swim-pace-calculator",
