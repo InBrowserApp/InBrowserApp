@@ -1,6 +1,6 @@
 {
   "name": "inbrowser-app",
-  "version": "2.25.0",
+  "version": "2.26.0",
   "private": true,
   "scripts": {
     "build": "pnpm tool-registry:generate && pnpm --filter web build",
