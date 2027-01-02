@@ -18,7 +18,7 @@
   "equal": "Overgangstemperaturen er på grensen. Det er ingen margin.",
   "above": "Anslått overgangstemperatur er over grensen.",
   "empty": "Oppgi de fem obligatoriske verdiene.",
-  "positive": "Oppgi et tall større enn 0 og høyst 10000 med opptil fire desimaler.",
+  "positive": "Oppgi et tall større enn 0 og høyst {max} med opptil {digits} desimaler.",
   "resistance": "Oppgi et tall fra 0 til 10000 med opptil fire desimaler.",
   "temperature": "Oppgi en temperatur fra −273,15 til 1000 °C med opptil fire desimaler.",
   "example": "Eksempel",

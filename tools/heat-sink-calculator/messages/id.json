@@ -18,7 +18,7 @@
   "equal": "Suhu junction tepat di batas tanpa sisa margin.",
   "above": "Perkiraan suhu junction melebihi batas.",
   "empty": "Masukkan kelima nilai wajib.",
-  "positive": "Masukkan angka lebih dari 0 hingga 10000 dengan maksimal empat angka di belakang koma.",
+  "positive": "Masukkan angka lebih dari 0 hingga {max} dengan maksimal {digits} angka di belakang koma.",
   "resistance": "Masukkan angka dari 0 hingga 10000 dengan maksimal empat angka di belakang koma.",
   "temperature": "Masukkan suhu dari −273,15 hingga 1000 °C dengan maksimal empat angka di belakang koma.",
   "example": "Muat contoh",

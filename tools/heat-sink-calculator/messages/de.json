@@ -18,7 +18,7 @@
   "equal": "Die Sperrschicht erreicht den Grenzwert. Es bleibt keine Reserve.",
   "above": "Die geschätzte Sperrschichttemperatur überschreitet den Grenzwert.",
   "empty": "Gib die fünf erforderlichen Werte ein.",
-  "positive": "Gib eine Zahl größer als 0 und höchstens 10000 mit bis zu vier Nachkommastellen ein.",
+  "positive": "Gib eine Zahl größer als 0 und höchstens {max} mit bis zu {digits} Nachkommastellen ein.",
   "resistance": "Gib eine Zahl von 0 bis 10000 mit bis zu vier Nachkommastellen ein.",
   "temperature": "Gib eine Temperatur von −273,15 bis 1000 °C mit bis zu vier Nachkommastellen ein.",
   "example": "Beispiel",

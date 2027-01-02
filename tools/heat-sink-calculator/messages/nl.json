@@ -18,7 +18,7 @@
   "equal": "De junctietemperatuur ligt op de grenswaarde. Er is geen marge.",
   "above": "De geschatte junctietemperatuur overschrijdt de grenswaarde.",
   "empty": "Vul de vijf vereiste waarden in.",
-  "positive": "Vul een getal groter dan 0 en maximaal 10000 in met hoogstens vier decimalen.",
+  "positive": "Vul een getal groter dan 0 en maximaal {max} in met hoogstens {digits} decimalen.",
   "resistance": "Vul een getal van 0 tot en met 10000 in met maximaal vier decimalen.",
   "temperature": "Vul een temperatuur van −273,15 tot en met 1000 °C in met maximaal vier decimalen.",
   "example": "Voorbeeld",

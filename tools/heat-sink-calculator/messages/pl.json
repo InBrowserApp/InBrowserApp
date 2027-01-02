@@ -18,7 +18,7 @@
   "equal": "Temperatura złącza osiąga granicę. Nie ma zapasu.",
   "above": "Szacowana temperatura złącza przekracza wartość graniczną.",
   "empty": "Podaj pięć wymaganych wartości.",
-  "positive": "Wpisz liczbę większą od 0 i nie większą niż 10000, z maksymalnie czterema miejscami po przecinku.",
+  "positive": "Wpisz liczbę większą od 0 i nie większą niż {max}, z maksymalnie {digits} miejscami po przecinku.",
   "resistance": "Wpisz liczbę od 0 do 10000 z maksymalnie czterema miejscami po przecinku.",
   "temperature": "Wpisz temperaturę od −273,15 do 1000 °C z maksymalnie czterema miejscami po przecinku.",
   "example": "Przykład",

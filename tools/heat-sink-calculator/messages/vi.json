@@ -18,7 +18,7 @@
   "equal": "Nhiệt độ mối nối đã chạm giới hạn, không còn khoảng dự phòng.",
   "above": "Nhiệt độ mối nối ước tính vượt giới hạn.",
   "empty": "Nhập đủ 5 giá trị bắt buộc.",
-  "positive": "Nhập số lớn hơn 0 và không quá 10000, tối đa 4 chữ số thập phân.",
+  "positive": "Nhập số lớn hơn 0 và không quá {max}, tối đa {digits} chữ số thập phân.",
   "resistance": "Nhập số từ 0 đến 10000, tối đa 4 chữ số thập phân.",
   "temperature": "Nhập nhiệt độ từ −273,15 đến 1000 °C, tối đa 4 chữ số thập phân.",
   "example": "Tải ví dụ",

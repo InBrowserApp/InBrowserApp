@@ -14,7 +14,7 @@ test("estimates each interface temperature, allowing a blank candidate", () => {
   expect(run({})).toMatchObject({
     maximum: 4,
     status: "below",
-    temperatures: { junction: 90, case: 75, sink: 70, margin: 10 },
+    temperatures: { junction: "90", case: "75", sink: "70", margin: "10" },
   })
   expect(run({ sa: " " })).toEqual({ maximum: 4, errors: {} })
   expect(run({ sa: "4" }).status).toBe("equal")
@@ -56,7 +56,7 @@ test("validates the optional rating separately and accepts local inputs", () => 
   expect(
     run({
       power: "0",
-      sa: "10001",
+      sa: "20000001",
       limit: "1001",
       ambient: "-273.16",
       jc: "-1",
@@ -89,7 +89,9 @@ test("updates and copies the estimate, removes stale values and resets", async (
   edit("4")
   expect(screen.getByText(m.equal)).toBeTruthy()
   edit("0")
-  expect(screen.getByRole("alert").textContent).toBe(m.positive)
+  expect(screen.getByRole("alert").textContent).toBe(
+    m.positive.replace("{max}", "20000000").replace("{digits}", "18")
+  )
   expect(screen.queryByText(m.junction)).toBeNull()
   edit("")
   expect(screen.getByText("4 °C/W")).toBeTruthy()
@@ -104,6 +106,11 @@ test("updates and copies the estimate, removes stale values and resets", async (
   expect(screen.getByText(m.empty)).toBeTruthy()
   click(m.example)
   expect(screen.getByText(m.below)).toBeTruthy()
+  fireEvent.change(screen.getByLabelText(/Power dissipation/), {
+    target: { value: "0" },
+  })
+  expect(screen.queryByText(m.empty)).toBeNull()
+  expect(screen.getByRole("alert").textContent).toContain("10000")
 })
 test("isolates signed results in right to left output", async () => {
   const write = vi.spyOn(navigator.clipboard, "writeText").mockResolvedValue()
@@ -116,4 +123,25 @@ test("isolates signed results in right to left output", async () => {
   expect(write.mock.calls[0]![0].replaceAll("\u200e", "")).toContain(
     "\u2066-10 °C\u2069"
   )
+})
+
+test("can check the displayed maximum without rounding up or losing a tiny margin", () => {
+  for (const power of ["9", "0.0001"]) {
+    const sa = String(run({ power }).maximum)
+    expect(run({ power, sa }).status).toBe(power === "9" ? "below" : "equal")
+  }
+  expect(
+    run({
+      ambient: "99.9999",
+      limit: "100",
+      power: "0.0001",
+      jc: "0",
+      cs: "0",
+      sa: "1.000000000000000001",
+    })
+  ).toMatchObject({
+    status: "above",
+    temperatures: { margin: "-0.0000000000000000000001" },
+  })
+  expect(run({ sa: "0.0000000000000000001" }).errors.sa).toBe("positive")
 })

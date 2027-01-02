@@ -18,7 +18,7 @@
   "equal": "Övergångstemperaturen ligger på gränsen utan marginal.",
   "above": "Den uppskattade övergångstemperaturen överstiger gränsen.",
   "empty": "Ange de fem obligatoriska värdena.",
-  "positive": "Ange ett tal större än 0 och högst 10000 med upp till fyra decimaler.",
+  "positive": "Ange ett tal större än 0 och högst {max} med upp till {digits} decimaler.",
   "resistance": "Ange ett tal från 0 till 10000 med högst fyra decimaler.",
   "temperature": "Ange en temperatur från −273,15 till 1000 °C med högst fyra decimaler.",
   "example": "Exempel",

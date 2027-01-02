@@ -1,6 +1,10 @@
 import { parseDecimalText } from "@workspace/localized-number"
 import Decimal from "decimal.js"
 
+const D = Decimal.clone({ precision: 40 })
+// Include all possible positive six-significant-digit results, even for tiny budgets.
+export const candidateMax = 20000000
+export const candidatePlaces = 18
 export const fields = ["power", "ambient", "limit", "jc", "cs", "sa"] as const
 type Field = (typeof fields)[number]
 type Values = Record<Field, string>
@@ -36,17 +40,21 @@ export function calculate(input: Values, lang: string) {
         : k === "power" || k === "sa"
           ? "positive"
           : "resistance"
-    if (
-      parsed.kind === "valid" &&
-      /^[+-]?(?:\d+(?:\.\d{0,4})?|\.\d{1,4})$/.test(parsed.value)
-    ) {
-      const value = new Decimal(parsed.value)
-      if (
-        rule === "temperature"
-          ? value.gte(-273.15) && value.lte(1000)
-          : value.lte(10000) && value.gte(rule === "positive" ? 0.0001 : 0)
-      )
-        return value
+    if (parsed.kind === "valid" && /^[+-]?\d+(?:\.\d*)?$/.test(parsed.value)) {
+      const value = new D(parsed.value)
+      const places = parsed.value.split(".")[1]?.length ?? 0
+      if (places <= (k === "sa" ? candidatePlaces : 4)) {
+        if (rule === "temperature" && value.gte(-273.15) && value.lte(1000))
+          return value
+        if (rule === "resistance" && value.gte(0) && value.lte(10000))
+          return value
+        if (
+          rule === "positive" &&
+          value.gt(0) &&
+          value.lte(k === "sa" ? candidateMax : 10000)
+        )
+          return value
+      }
     }
     errors[k] = rule
     return undefined
@@ -64,24 +72,26 @@ export function calculate(input: Values, lang: string) {
     ? budget.div(power).toSignificantDigits(6, Decimal.ROUND_DOWN).toNumber()
     : null
   if (!sa) return { errors, maximum }
-  const sink = ambient.plus(power.mul(sa))
+  const rise = power.mul(sa)
+  const sink = ambient.plus(rise)
   const caseTemp = sink.plus(power.mul(cs))
   const junction = caseTemp.plus(power.mul(jc))
-  const margin = limit.minus(junction)
+  const margin = budget.minus(rise)
   const status: "below" | "equal" | "above" = margin.eq(0)
     ? "equal"
     : margin.gt(0)
       ? "below"
       : "above"
+  const exact = (n: Decimal) => n.toFixed() as `${number}`
   return {
     errors,
     maximum,
     status,
     temperatures: {
-      sink: sink.toNumber(),
-      case: caseTemp.toNumber(),
-      junction: junction.toNumber(),
-      margin: margin.toNumber(),
+      sink: exact(sink),
+      case: exact(caseTemp),
+      junction: exact(junction),
+      margin: exact(margin),
     },
   }
 }

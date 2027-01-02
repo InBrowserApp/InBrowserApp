@@ -18,7 +18,7 @@
   "equal": "La unión está en el límite, sin margen.",
   "above": "La temperatura de unión estimada supera el límite.",
   "empty": "Introduce los cinco valores obligatorios.",
-  "positive": "Introduce un número mayor que 0 y menor o igual que 10000, con un máximo de cuatro decimales.",
+  "positive": "Introduce un número mayor que 0 y menor o igual que {max}, con un máximo de {digits} decimales.",
   "resistance": "Introduce un número entre 0 y 10000 con un máximo de cuatro decimales.",
   "temperature": "Introduce una temperatura entre −273,15 y 1000 °C con un máximo de cuatro decimales.",
   "example": "Cargar ejemplo",

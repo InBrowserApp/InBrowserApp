@@ -1,9 +1,16 @@
+/// <reference lib="es2023.intl" />
 import { useId, useRef, useState } from "react"
 import { ToolCopyButton } from "@workspace/ui/components/tool/tool-copy-button"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
 import { BookOpen, Eraser } from "@workspace/ui/icons"
-import { calculate, example, fields } from "./core/heat"
+import {
+  calculate,
+  example,
+  fields,
+  candidateMax,
+  candidatePlaces,
+} from "./core/heat"
 import type english from "./messages/en.json"
 export type Messages = typeof english
 const units = {
@@ -31,11 +38,18 @@ export default function HeatSinkCalculator({
   const id = useId()
   const { errors, maximum, status, temperatures } = calculate(input, lang)
   const format = new Intl.NumberFormat(lang, {
-    maximumFractionDigits: 18,
+    maximumFractionDigits: candidatePlaces + 4,
     useGrouping: false,
   }).format
   const rating = maximum ? format(maximum) + " °C/W" : "—"
-  const note = maximum === null ? m.impossible : maximum ? m.lower : m.empty
+  const note =
+    maximum === null
+      ? m.impossible
+      : maximum
+        ? m.lower
+        : Object.keys(errors).length
+          ? ""
+          : m.empty
   const rows = temperatures
     ? (["sink", "case", "junction", "margin"] as const).map((k) => ({
         k,
@@ -79,7 +93,10 @@ export default function HeatSinkCalculator({
                 (k === "power" || k === "sa" ? "col-span-full" : "")
               }
             >
-              <label htmlFor={id + k} className="self-end text-sm font-medium">
+              <label
+                htmlFor={id + k}
+                className="self-end text-sm font-medium hyphens-auto"
+              >
                 {m[k]}{" "}
                 <bdi dir="ltr" className="inline-block text-muted-foreground">
                   ({units[k]})
@@ -116,7 +133,12 @@ export default function HeatSinkCalculator({
                   id={id + k + "error"}
                   className="text-sm text-destructive"
                 >
-                  {m[errors[k]]}
+                  {m[errors[k]]
+                    .replace("{max}", format(k === "sa" ? candidateMax : 10000))
+                    .replace(
+                      "{digits}",
+                      format(k === "sa" ? candidatePlaces : 4)
+                    )}
                 </p>
               ) : (
                 k === "sa" && (
