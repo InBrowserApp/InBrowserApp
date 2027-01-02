@@ -8184,6 +8184,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Finn dupliserte kontakter i en VCF-fil",
+    slug: "vcf-duplicate-contact-finder",
+  },
+  {
+    category: "document",
     name: "Slå sammen VCF-filer",
     slug: "vcf-merger",
   },

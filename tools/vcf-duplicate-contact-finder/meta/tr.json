@@ -1,0 +1,4 @@
+{
+  "name": "VCF dosyasında yinelenen kişileri bulma",
+  "description": "VCF dosyasında aynı e-posta adresini veya telefon numarasını kullanan kişileri bulun. vCard kayıtlarını karşılaştırın, çıkarılacakları seçin ve kopyayı cihazınıza indirin."
+}

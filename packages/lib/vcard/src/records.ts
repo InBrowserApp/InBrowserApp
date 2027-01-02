@@ -1,14 +1,14 @@
-const vcardStart = /^BEGIN[ \t]*:[ \t]*VCARD[ \t]*$/i
-const vcardEnd = /^END[ \t]*:[ \t]*VCARD[ \t]*$/i
+export const vcardStart = /^BEGIN[ \t]*:[ \t]*VCARD[ \t]*$/i
+export const vcardEnd = /^END[ \t]*:[ \t]*VCARD[ \t]*$/i
 const vcardVersion = /^VERSION[ \t]*:[ \t]*(2\.1|3\.0|4\.0)[ \t]*$/i
-const agentField =
+export const agentField =
   /^(?:[\w-]+\.)?AGENT(?:;[^:]*)?[ \t]*:[ \t]*(BEGIN[ \t]*:[ \t]*VCARD)?[ \t]*$/i
 const quotedPrintable =
   /^[\w.-]+(?:;(?:[^:;"]|"[^"]*")*)*;ENCODING=(?:"QUOTED-PRINTABLE"|QUOTED-PRINTABLE)(?:[;:])/i
 
 export async function readRecords<T>(
   file: Blob,
-  project: (bytes: Blob, text: string, version: string) => T,
+  project: (bytes: Blob, text: string, version: string, raw: Uint8Array) => T,
   maxCards = Infinity
 ): Promise<T[]> {
   const bytes = new Uint8Array(await file.arrayBuffer())
@@ -59,7 +59,8 @@ export async function readRecords<T>(
         project(
           end === contentEnd ? new Blob([record, "\r\n"]) : record,
           source.slice(start, contentEnd),
-          version
+          version,
+          bytes.subarray(start, contentEnd)
         )
       )
       start = -1

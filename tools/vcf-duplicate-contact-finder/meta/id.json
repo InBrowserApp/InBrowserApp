@@ -1,0 +1,4 @@
+{
+  "name": "Pencari Kontak Duplikat dalam File VCF",
+  "description": "Temukan kontak dengan alamat email atau nomor telepon yang sama dalam file VCF. Bandingkan vCard di perangkat Anda, pilih kartu yang ingin dikecualikan, lalu unduh salinan baru."
+}

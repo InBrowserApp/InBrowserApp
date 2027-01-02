@@ -1,0 +1,4 @@
+{
+  "name": "Tìm liên hệ trùng lặp trong tệp VCF",
+  "description": "Tìm các liên hệ có cùng email hoặc số điện thoại trong tệp VCF. So sánh các thẻ vCard, chọn thẻ cần loại và tải bản sao danh bạ đã lọc ngay trên thiết bị."
+}

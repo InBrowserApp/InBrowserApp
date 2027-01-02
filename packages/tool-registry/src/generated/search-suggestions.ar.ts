@@ -8184,6 +8184,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "البحث عن جهات الاتصال المكررة في ملف VCF",
+    slug: "vcf-duplicate-contact-finder",
+  },
+  {
+    category: "document",
     name: "دمج ملفات VCF",
     slug: "vcf-merger",
   },

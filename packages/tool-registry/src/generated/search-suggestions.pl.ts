@@ -8184,6 +8184,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Wyszukiwanie duplikatów kontaktów w pliku VCF",
+    slug: "vcf-duplicate-contact-finder",
+  },
+  {
+    category: "document",
     name: "Scalanie plików VCF",
     slug: "vcf-merger",
   },

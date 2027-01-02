@@ -8184,6 +8184,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "Détecteur de contacts en double dans un fichier VCF",
+    slug: "vcf-duplicate-contact-finder",
+  },
+  {
+    category: "document",
     name: "Fusion de fichiers VCF",
     slug: "vcf-merger",
   },

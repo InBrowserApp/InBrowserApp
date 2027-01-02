@@ -1,3 +1,4 @@
+import { vcardStart, vcardEnd, agentField } from "./records"
 import { contactName, type Contact } from "./index"
 
 type Field = { value: string; charset?: string }
@@ -88,15 +89,33 @@ function readContact(fields: Map<string, Field>): Contact {
   return contact
 }
 
-function* readCards(source: string) {
+function* readCards(
+  source: string,
+  channel?: (key: "TEL" | "EMAIL", field: Field) => void
+) {
   let found = false
+  let nested = 0
   let fields: Map<string, Field> | undefined
   for (const line of unfold(source)) {
-    const boundary = line.trim().toUpperCase()
-    if (boundary === "BEGIN:VCARD") {
+    const boundary = line.trim()
+    // A prevalidated record can contain an embedded AGENT card. Its
+    // contact channels belong to the agent, not the enclosing person.
+    if (
+      channel &&
+      fields &&
+      (vcardStart.test(boundary) || agentField.exec(line)?.[1])
+    ) {
+      nested++
+      continue
+    }
+    if (nested) {
+      if (vcardEnd.test(boundary)) nested--
+      continue
+    }
+    if (vcardStart.test(boundary)) {
       if (fields) throw new Error("Unexpected nested vCard")
       fields = new Map()
-    } else if (boundary === "END:VCARD") {
+    } else if (vcardEnd.test(boundary)) {
       if (!fields) throw new Error("Expected a vCard beginning")
       found = true
       yield fields
@@ -106,16 +125,15 @@ function* readCards(source: string) {
       if (!match) continue
       const [, name, parameters, value] = match
       const field = name!.toUpperCase()
-      if (fields.has(field)) continue
+      const repeated = field === "TEL" || field === "EMAIL"
+      if (fields.has(field) && !(channel && repeated)) continue
+      const entry: Field = { value: value! }
       if (quotedPrintable.test(parameters!)) {
         const encoding = charset.exec(parameters!)
-        fields.set(field, {
-          value: value!,
-          charset: encoding?.[1] ?? encoding?.[2] ?? "utf-8",
-        })
-      } else {
-        fields.set(field, { value: value! })
+        entry.charset = encoding?.[1] ?? encoding?.[2] ?? "utf-8"
       }
+      if (repeated) channel?.(field, entry)
+      if (!fields.has(field)) fields.set(field, entry)
     }
   }
   if (!found || fields) throw new Error("Expected a complete vCard")
@@ -149,4 +167,31 @@ function readBirthday(fields: Map<string, Field>) {
 
 export function* readBirthdays(source: string) {
   for (const fields of readCards(source)) yield readBirthday(fields)
+}
+
+// Read one bounded record, including secondary phone numbers and addresses.
+export function readContactDetails(source: string) {
+  const emails = new Set<string>(),
+    phones = new Set<string>()
+  const [fields] = Array.from(
+    readCards(source, (key, field) => {
+      if (field.value.length > 16384) return
+      const value = decode(field.value, field.charset)
+        .trim()
+        .replace(key === "TEL" ? /^tel:/i : /^mailto:/i, "")
+        .trim()
+      if (value) (key === "TEL" ? phones : emails).add(value)
+    })
+  )
+  if (!fields) throw new Error("Expected a vCard")
+  for (const key of ["N", "FN", "ORG"]) {
+    if ((fields.get(key)?.value.length ?? 0) > 16384) fields.delete(key)
+  }
+  const { get, text, structuredName } = contactFields(fields)
+  return {
+    name: text("FN").trim() || contactName(structuredName()),
+    company: structured(get("ORG")).filter(Boolean).join(" / "),
+    emails: [...emails],
+    phones: [...phones],
+  }
 }

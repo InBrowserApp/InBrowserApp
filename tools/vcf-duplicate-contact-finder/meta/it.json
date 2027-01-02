@@ -1,0 +1,4 @@
+{
+  "name": "Trova contatti duplicati nei file VCF",
+  "description": "Trova i contatti con la stessa email o lo stesso numero di telefono in un file VCF. Confronta le schede vCard, scegli quali escludere e scarica una copia senza inviare dati al server."
+}

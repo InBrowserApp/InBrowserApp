@@ -8184,6 +8184,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "document",
+    name: "VCF फ़ाइल में डुप्लीकेट संपर्क खोजें",
+    slug: "vcf-duplicate-contact-finder",
+  },
+  {
+    category: "document",
     name: "VCF मर्जर",
     slug: "vcf-merger",
   },
