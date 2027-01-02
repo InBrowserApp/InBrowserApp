@@ -72330,6 +72330,143 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "fabric-yardage-calculator",
+    category: "math",
+    icon: "scissors",
+    tags: [
+      "fabric yardage calculator",
+      "fabric length",
+      "sewing",
+      "rectangular cuts",
+      "width of fabric",
+      "shrinkage",
+      "cutting layout",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة كمية القماش",
+        description:
+          "احسب طول القماش اللازم لقص مستطيلات متطابقة. قارن عدد القطع بعرض القماش وعدد الصفوف وطول القماش المطلوب شراؤه بالياردة أو المتر مع مراعاة الانكماش.",
+      },
+      de: {
+        name: "Stoffbedarf berechnen",
+        description:
+          "Berechne den Stoffbedarf für gleich große Rechtecke. Vergleiche Teile pro Reihe, Reihenanzahl und Kaufmenge in Metern oder Yards mit einberechnetem Einlaufen.",
+      },
+      en: {
+        name: "Fabric Yardage Calculator",
+        description:
+          "Estimate how much fabric to buy for identical rectangles. Compare cuts across the bolt, rows and purchase length in yards or meters after allowing for shrinkage.",
+      },
+      es: {
+        name: "Calculadora de tela para costura",
+        description:
+          "Calcula cuánta tela comprar para cortar rectángulos iguales. Compara las piezas que caben a lo ancho, las filas y el largo en yardas o metros teniendo en cuenta el encogimiento.",
+      },
+      fr: {
+        name: "Calculateur de métrage de tissu",
+        description:
+          "Estimez le métrage à acheter pour des rectangles identiques. Comparez le nombre de pièces dans la largeur, les rangées et la longueur en yards ou en mètres en tenant compte du rétrécissement.",
+      },
+      he: {
+        name: "מחשבון כמות בד לתפירה",
+        description:
+          "חשבו כמה בד לקנות לגזירת מלבנים זהים. השוו את מספר החלקים לרוחב הבד, מספר השורות והאורך לקנייה ביארדים או במטרים בהתחשב בהתכווצות.",
+      },
+      hi: {
+        name: "कपड़े की ज़रूरत का कैलकुलेटर",
+        description:
+          "एक ही नाप के आयताकार टुकड़ों के लिए कितना कपड़ा खरीदें, इसका अनुमान लगाएँ। सिकुड़न को ध्यान में रखते हुए चौड़ाई में आने वाले टुकड़ों, कतारों और यार्ड या मीटर में कुल लंबाई की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Kebutuhan Kain",
+        description:
+          "Hitung panjang kain untuk potongan persegi panjang berukuran sama. Bandingkan jumlah potongan per baris, jumlah baris, dan panjang kain yang perlu dibeli dalam yard atau meter setelah memperhitungkan penyusutan.",
+      },
+      it: {
+        name: "Calcolatore del metraggio di tessuto",
+        description:
+          "Stima quanto tessuto acquistare per rettangoli uguali. Confronta i pezzi per fila, il numero di file e la lunghezza in iarde o metri tenendo conto del restringimento.",
+      },
+      ja: {
+        name: "生地の用尺計算ツール",
+        description:
+          "同じ大きさの長方形を裁断するのに必要な生地の長さを計算。生地の縮みを考慮し、裁断方向ごとに横に並ぶ枚数と段数、購入する長さをヤードまたはメートルで比較できます。",
+      },
+      ko: {
+        name: "원단 소요량 계산기",
+        description:
+          "같은 크기의 직사각형을 재단할 때 필요한 원단 길이를 계산하세요. 수축률을 반영해 재단 방향에 따른 한 줄당 장수와 줄 수, 구매 길이를 야드나 미터로 비교할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Keperluan Kain",
+        description:
+          "Anggarkan panjang kain untuk potongan segi empat tepat yang sama saiz. Bandingkan bilangan potongan sebaris, bilangan baris dan panjang kain yang perlu dibeli dalam ela atau meter dengan mengambil kira pengecutan.",
+      },
+      nl: {
+        name: "Stofverbruik berekenen",
+        description:
+          "Bereken hoeveel stof je nodig hebt voor gelijke rechthoeken. Vergelijk het aantal delen per rij, het aantal rijen en de koopmaat in meter of yard inclusief krimp.",
+      },
+      no: {
+        name: "Beregn stofforbruk",
+        description:
+          "Finn ut hvor mye stoff du trenger til like rektangler. Sammenlign antall deler per rad, antall rader og innkjøpslengde i meter eller yard med tillegg for krymping.",
+      },
+      pl: {
+        name: "Kalkulator zużycia tkaniny",
+        description:
+          "Oblicz, ile tkaniny kupić na jednakowe prostokąty. Porównaj liczbę elementów w rzędzie, liczbę rzędów i długość w metrach lub jardach z zapasem na skurcz.",
+      },
+      pt: {
+        name: "Calculadora de metragem de tecido",
+        description:
+          "Calcule quanto tecido comprar para cortar retângulos iguais. Compare a quantidade de peças na largura, o número de fileiras e o comprimento em jardas ou metros, considerando o encolhimento.",
+      },
+      ru: {
+        name: "Калькулятор расхода ткани",
+        description:
+          "Рассчитайте, сколько ткани купить для одинаковых прямоугольников. Сравните число деталей в ряду, количество рядов и длину отреза в метрах или ярдах с учётом усадки.",
+      },
+      sv: {
+        name: "Beräkna tygåtgång",
+        description:
+          "Se hur mycket tyg du behöver till lika stora rektanglar. Jämför antal delar per rad, antal rader och inköpslängd i meter eller yard med hänsyn till krympning.",
+      },
+      th: {
+        name: "เครื่องคำนวณปริมาณผ้า",
+        description:
+          "คำนวณว่าต้องซื้อผ้ากี่หลาหรือกี่เมตรเพื่อตัดชิ้นสี่เหลี่ยมขนาดเท่ากัน เปรียบเทียบจำนวนชิ้นต่อแถว จำนวนแถว และความยาวผ้าที่ต้องซื้อเมื่อเผื่อผ้าหดแล้ว",
+      },
+      tr: {
+        name: "Kumaş metrajı hesaplama",
+        description:
+          "Eş dikdörtgen parçalar için ne kadar kumaş almanız gerektiğini hesaplayın. Çekme payını da hesaba katarak ene sığan parça sayısını, sıra sayısını ve yarda veya metre cinsinden kumaş boyunu karşılaştırın.",
+      },
+      vi: {
+        name: "Tính lượng vải cần mua",
+        description:
+          "Ước tính số mét hoặc yard vải cần mua để cắt các miếng hình chữ nhật bằng nhau. So sánh số miếng mỗi hàng, số hàng và chiều dài vải sau khi tính phần hao hụt do co vải.",
+      },
+      "zh-CN": {
+        name: "布料用量计算器",
+        description:
+          "裁剪同样大小的矩形布片要买多少布？输入可用门幅、裁片尺寸和缩水率，比较不同排料方向下每排的片数、总排数和购布长度（码或米）。",
+      },
+      "zh-TW": {
+        name: "布料用量計算機",
+        description:
+          "裁相同尺寸的長方形布片要買多少布？輸入可用布幅、裁片尺寸與縮水率，比較不同排版方向的每排片數、總排數及購布長度（碼或公尺）。",
+      },
+    },
+    relatedTools: [
+      "quilt-backing-calculator",
+      "curtain-fabric-calculator",
+      "cut-list-optimizer",
+      "tablecloth-size-calculator",
+    ],
+  },
+  {
     slug: "fancy-text-generator",
     category: "text",
     icon: "sparkles",
@@ -309935,6 +310072,143 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "3d-printing-flow-rate-calculator",
       "remaining-filament-calculator",
       "gcode-viewer",
+    ],
+  },
+  "fabric-yardage-calculator": {
+    slug: "fabric-yardage-calculator",
+    category: "math",
+    icon: "scissors",
+    tags: [
+      "fabric yardage calculator",
+      "fabric length",
+      "sewing",
+      "rectangular cuts",
+      "width of fabric",
+      "shrinkage",
+      "cutting layout",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة كمية القماش",
+        description:
+          "احسب طول القماش اللازم لقص مستطيلات متطابقة. قارن عدد القطع بعرض القماش وعدد الصفوف وطول القماش المطلوب شراؤه بالياردة أو المتر مع مراعاة الانكماش.",
+      },
+      de: {
+        name: "Stoffbedarf berechnen",
+        description:
+          "Berechne den Stoffbedarf für gleich große Rechtecke. Vergleiche Teile pro Reihe, Reihenanzahl und Kaufmenge in Metern oder Yards mit einberechnetem Einlaufen.",
+      },
+      en: {
+        name: "Fabric Yardage Calculator",
+        description:
+          "Estimate how much fabric to buy for identical rectangles. Compare cuts across the bolt, rows and purchase length in yards or meters after allowing for shrinkage.",
+      },
+      es: {
+        name: "Calculadora de tela para costura",
+        description:
+          "Calcula cuánta tela comprar para cortar rectángulos iguales. Compara las piezas que caben a lo ancho, las filas y el largo en yardas o metros teniendo en cuenta el encogimiento.",
+      },
+      fr: {
+        name: "Calculateur de métrage de tissu",
+        description:
+          "Estimez le métrage à acheter pour des rectangles identiques. Comparez le nombre de pièces dans la largeur, les rangées et la longueur en yards ou en mètres en tenant compte du rétrécissement.",
+      },
+      he: {
+        name: "מחשבון כמות בד לתפירה",
+        description:
+          "חשבו כמה בד לקנות לגזירת מלבנים זהים. השוו את מספר החלקים לרוחב הבד, מספר השורות והאורך לקנייה ביארדים או במטרים בהתחשב בהתכווצות.",
+      },
+      hi: {
+        name: "कपड़े की ज़रूरत का कैलकुलेटर",
+        description:
+          "एक ही नाप के आयताकार टुकड़ों के लिए कितना कपड़ा खरीदें, इसका अनुमान लगाएँ। सिकुड़न को ध्यान में रखते हुए चौड़ाई में आने वाले टुकड़ों, कतारों और यार्ड या मीटर में कुल लंबाई की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator Kebutuhan Kain",
+        description:
+          "Hitung panjang kain untuk potongan persegi panjang berukuran sama. Bandingkan jumlah potongan per baris, jumlah baris, dan panjang kain yang perlu dibeli dalam yard atau meter setelah memperhitungkan penyusutan.",
+      },
+      it: {
+        name: "Calcolatore del metraggio di tessuto",
+        description:
+          "Stima quanto tessuto acquistare per rettangoli uguali. Confronta i pezzi per fila, il numero di file e la lunghezza in iarde o metri tenendo conto del restringimento.",
+      },
+      ja: {
+        name: "生地の用尺計算ツール",
+        description:
+          "同じ大きさの長方形を裁断するのに必要な生地の長さを計算。生地の縮みを考慮し、裁断方向ごとに横に並ぶ枚数と段数、購入する長さをヤードまたはメートルで比較できます。",
+      },
+      ko: {
+        name: "원단 소요량 계산기",
+        description:
+          "같은 크기의 직사각형을 재단할 때 필요한 원단 길이를 계산하세요. 수축률을 반영해 재단 방향에 따른 한 줄당 장수와 줄 수, 구매 길이를 야드나 미터로 비교할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Keperluan Kain",
+        description:
+          "Anggarkan panjang kain untuk potongan segi empat tepat yang sama saiz. Bandingkan bilangan potongan sebaris, bilangan baris dan panjang kain yang perlu dibeli dalam ela atau meter dengan mengambil kira pengecutan.",
+      },
+      nl: {
+        name: "Stofverbruik berekenen",
+        description:
+          "Bereken hoeveel stof je nodig hebt voor gelijke rechthoeken. Vergelijk het aantal delen per rij, het aantal rijen en de koopmaat in meter of yard inclusief krimp.",
+      },
+      no: {
+        name: "Beregn stofforbruk",
+        description:
+          "Finn ut hvor mye stoff du trenger til like rektangler. Sammenlign antall deler per rad, antall rader og innkjøpslengde i meter eller yard med tillegg for krymping.",
+      },
+      pl: {
+        name: "Kalkulator zużycia tkaniny",
+        description:
+          "Oblicz, ile tkaniny kupić na jednakowe prostokąty. Porównaj liczbę elementów w rzędzie, liczbę rzędów i długość w metrach lub jardach z zapasem na skurcz.",
+      },
+      pt: {
+        name: "Calculadora de metragem de tecido",
+        description:
+          "Calcule quanto tecido comprar para cortar retângulos iguais. Compare a quantidade de peças na largura, o número de fileiras e o comprimento em jardas ou metros, considerando o encolhimento.",
+      },
+      ru: {
+        name: "Калькулятор расхода ткани",
+        description:
+          "Рассчитайте, сколько ткани купить для одинаковых прямоугольников. Сравните число деталей в ряду, количество рядов и длину отреза в метрах или ярдах с учётом усадки.",
+      },
+      sv: {
+        name: "Beräkna tygåtgång",
+        description:
+          "Se hur mycket tyg du behöver till lika stora rektanglar. Jämför antal delar per rad, antal rader och inköpslängd i meter eller yard med hänsyn till krympning.",
+      },
+      th: {
+        name: "เครื่องคำนวณปริมาณผ้า",
+        description:
+          "คำนวณว่าต้องซื้อผ้ากี่หลาหรือกี่เมตรเพื่อตัดชิ้นสี่เหลี่ยมขนาดเท่ากัน เปรียบเทียบจำนวนชิ้นต่อแถว จำนวนแถว และความยาวผ้าที่ต้องซื้อเมื่อเผื่อผ้าหดแล้ว",
+      },
+      tr: {
+        name: "Kumaş metrajı hesaplama",
+        description:
+          "Eş dikdörtgen parçalar için ne kadar kumaş almanız gerektiğini hesaplayın. Çekme payını da hesaba katarak ene sığan parça sayısını, sıra sayısını ve yarda veya metre cinsinden kumaş boyunu karşılaştırın.",
+      },
+      vi: {
+        name: "Tính lượng vải cần mua",
+        description:
+          "Ước tính số mét hoặc yard vải cần mua để cắt các miếng hình chữ nhật bằng nhau. So sánh số miếng mỗi hàng, số hàng và chiều dài vải sau khi tính phần hao hụt do co vải.",
+      },
+      "zh-CN": {
+        name: "布料用量计算器",
+        description:
+          "裁剪同样大小的矩形布片要买多少布？输入可用门幅、裁片尺寸和缩水率，比较不同排料方向下每排的片数、总排数和购布长度（码或米）。",
+      },
+      "zh-TW": {
+        name: "布料用量計算機",
+        description:
+          "裁相同尺寸的長方形布片要買多少布？輸入可用布幅、裁片尺寸與縮水率，比較不同排版方向的每排片數、總排數及購布長度（碼或公尺）。",
+      },
+    },
+    relatedTools: [
+      "quilt-backing-calculator",
+      "curtain-fabric-calculator",
+      "cut-list-optimizer",
+      "tablecloth-size-calculator",
     ],
   },
   "fancy-text-generator": {

@@ -13,7 +13,14 @@ export function example(unit: Unit): Input {
 }
 
 // Dimensions are thousandths of the selected unit. Retention is in per mille.
-export function layout(bolt: number, width: number, length: number, count: number, retained: number, unit: Unit) {
+export function layout(
+  bolt: number,
+  width: number,
+  length: number,
+  count: number,
+  retained: number,
+  unit: Unit
+) {
   const across = Math.floor((bolt * retained) / (width * 1000))
   if (!across) return null
   const rows = Math.ceil(count / across)
@@ -57,6 +64,12 @@ export function calculate(input: Input, unit: Unit, lang: string) {
   return {
     errors,
     result: {
+      size: {
+        bolt: (bolt * retained) / 1000000,
+        width: width / 1000,
+        length: length / 1000,
+        count,
+      },
       straight: layout(bolt, width, length, count, retained, unit),
       rotated: layout(bolt, length, width, count, retained, unit),
     },

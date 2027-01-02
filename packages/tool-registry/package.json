@@ -541,6 +541,7 @@
     "@tool/extract-pdf-attachments": "workspace:*",
     "@tool/extract-pdf-tables": "workspace:*",
     "@tool/extruder-calibration-calculator": "workspace:*",
+    "@tool/fabric-yardage-calculator": "workspace:*",
     "@tool/fancy-text-generator": "workspace:*",
     "@tool/fatturapa-xml-viewer": "workspace:*",
     "@tool/favicon-assets-generator": "workspace:*",

@@ -725,6 +725,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "extract-pdf-tables": () => import("@tool/extract-pdf-tables/page"),
   "extruder-calibration-calculator": () =>
     import("@tool/extruder-calibration-calculator/page"),
+  "fabric-yardage-calculator": () =>
+    import("@tool/fabric-yardage-calculator/page"),
   "fancy-text-generator": () => import("@tool/fancy-text-generator/page"),
   "fatturapa-xml-viewer": () => import("@tool/fatturapa-xml-viewer/page"),
   "favicon-assets-generator": () =>
