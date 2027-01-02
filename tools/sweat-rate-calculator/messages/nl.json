@@ -10,6 +10,7 @@
   "drink": "Gedronken vocht",
   "urine": "Hoeveelheid urine (optioneel)",
   "hint": "Weeg jezelf beide keren droog. Vul 0 in als je niets hebt gedronken. Laat de hoeveelheid urine alleen leeg als je niet hebt geplast.",
+  "units": "Schakel terug naar de vorige eenheid om je eerdere invoer te zien. De duur blijft gelijk.",
   "weightError": "Vul een gewicht boven 0 tot en met {max} in met maximaal twee decimalen.",
   "fluidError": "Vul een volume van 0 tot en met {max} in met maximaal twee decimalen.",
   "timeError": "Vul 1 tot en met 1440 hele minuten in.",

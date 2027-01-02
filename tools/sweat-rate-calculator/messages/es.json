@@ -10,6 +10,7 @@
   "drink": "Líquido ingerido",
   "urine": "Volumen de orina (opcional)",
   "hint": "Pésate en seco. Introduce 0 si no bebiste nada. Deja la orina en blanco solo si no orinaste.",
+  "units": "Vuelve a la unidad anterior para ver los valores que introdujiste antes. La duración no cambia.",
   "weightError": "Introduce un peso mayor que 0 y de hasta {max}, con un máximo de dos decimales.",
   "fluidError": "Introduce un volumen de 0 a {max} con un máximo de dos decimales.",
   "timeError": "Introduce un número entero de minutos entre 1 y 1440.",

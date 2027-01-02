@@ -10,6 +10,7 @@
   "drink": "İçilen sıvı miktarı",
   "urine": "İdrar miktarı (isteğe bağlı)",
   "hint": "Kurulandıktan sonra tartılın. Hiçbir şey içmediyseniz 0 girin. İdrar miktarını yalnızca idrara çıkmadıysanız boş bırakın.",
+  "units": "Daha önce girdiğiniz değerleri görmek için önceki birime dönün. Süre değişmez.",
   "weightError": "0’dan büyük ve en fazla {max} olan bir ağırlık girin. Virgülden sonra en fazla iki basamak kullanın.",
   "fluidError": "0 ile {max} arasında bir hacim girin. Virgülden sonra en fazla iki basamak kullanın.",
   "timeError": "Dakika sayısını 1 ile 1440 arasında bir tam sayı olarak girin.",

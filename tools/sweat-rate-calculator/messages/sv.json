@@ -10,6 +10,7 @@
   "drink": "Vätskeintag",
   "urine": "Urinmängd (valfritt)",
   "hint": "Väg dig torr båda gångerna. Ange 0 om du inte drack något. Lämna bara urinfältet tomt om du inte kissade.",
+  "units": "Byt tillbaka till föregående enhet för att se dina tidigare värden. Tiden är oförändrad.",
   "weightError": "Ange en vikt över 0 och högst {max} med högst två decimaler.",
   "fluidError": "Ange en volym från 0 till {max} med högst två decimaler.",
   "timeError": "Ange 1 till 1440 hela minuter.",

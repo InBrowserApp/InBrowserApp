@@ -10,6 +10,7 @@
   "drink": "Væskeinntak",
   "urine": "Urinmengde (valgfritt)",
   "hint": "Vei deg tørr begge ganger. Skriv 0 hvis du ikke drakk noe. La feltet for urin stå tomt bare hvis du ikke tisset.",
+  "units": "Bytt tilbake til den forrige enheten for å se det du skrev inn tidligere. Varigheten er uendret.",
   "weightError": "Angi en vekt over 0 og opptil {max} med høyst to desimaler.",
   "fluidError": "Angi et volum fra 0 til {max} med høyst to desimaler.",
   "timeError": "Angi 1 til 1440 hele minutter.",

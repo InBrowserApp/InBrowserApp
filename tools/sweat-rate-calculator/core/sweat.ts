@@ -1,15 +1,14 @@
 import { parseDecimalText } from "@workspace/localized-number"
 import Decimal from "decimal.js"
 
-const blank = { before: "", after: "", minutes: "", drink: "", urine: "" }
-export type Field = keyof typeof blank
+export type Field = "before" | "after" | "minutes" | "drink" | "urine"
 export type Weight = "kg" | "lb"
 export type Fluid = "mL" | "US fl oz"
 export const limits = { kg: 300, lb: 700, mL: 20000, "US fl oz": 700 }
 const mlPerOunce = "29.5735295625"
 
 export function calculate(
-  input: typeof blank,
+  input: Record<Field, string>,
   weight: Weight,
   fluid: Fluid,
   lang: string
@@ -20,14 +19,17 @@ export function calculate(
   function read(k: Field) {
     const raw = input[k].trim()
     if (!raw) return k === "urine" ? new Decimal(0) : undefined
-    const parsed = parseDecimalText(
-      raw.replace(/[０-９．，＋－]/g, (c) => c.normalize("NFKC")),
-      lang,
-      { allowGrouping: false }
-    )
+    const parsed =
+      raw.length > 32
+        ? null
+        : parseDecimalText(
+            raw.replace(/[０-９．，＋－]/g, (c) => c.normalize("NFKC")),
+            lang,
+            { allowGrouping: false }
+          )
     const mass = k === "before" || k === "after"
     if (
-      parsed.kind === "valid" &&
+      parsed?.kind === "valid" &&
       /^\+?\d+(?:\.\d{0,2})?$/.test(parsed.value)
     ) {
       const value = new Decimal(parsed.value)

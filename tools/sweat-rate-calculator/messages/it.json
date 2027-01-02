@@ -10,6 +10,7 @@
   "drink": "Liquidi bevuti",
   "urine": "Volume di urina (facoltativo)",
   "hint": "Asciugati prima di pesarti. Inserisci 0 se non hai bevuto. Lascia vuoto il campo dell’urina solo se non hai urinato.",
+  "units": "Torna all’unità precedente per rivedere i valori già inseriti. La durata resta invariata.",
   "weightError": "Inserisci un peso maggiore di 0 e non superiore a {max}, con al massimo due decimali.",
   "fluidError": "Inserisci un volume da 0 a {max} con al massimo due decimali.",
   "timeError": "Inserisci un numero intero di minuti da 1 a 1440.",

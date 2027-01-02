@@ -10,6 +10,7 @@
   "drink": "Ilość wypitych płynów",
   "urine": "Ilość moczu (opcjonalnie)",
   "hint": "Przed każdym ważeniem osusz ciało. Wpisz 0, jeśli nic nie pijesz podczas treningu. Pozostaw pole moczu puste tylko wtedy, gdy nie oddajesz moczu.",
+  "units": "Wróć do poprzedniej jednostki, aby zobaczyć wcześniej wpisane wartości. Czas trwania pozostaje bez zmian.",
   "weightError": "Podaj masę większą od 0 i nie większą niż {max}, z maksymalnie dwoma miejscami po przecinku.",
   "fluidError": "Podaj objętość od 0 do {max}, z maksymalnie dwoma miejscami po przecinku.",
   "timeError": "Podaj całkowitą liczbę minut od 1 do 1440.",

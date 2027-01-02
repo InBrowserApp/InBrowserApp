@@ -10,6 +10,7 @@
   "drink": "Líquidos ingeridos",
   "urine": "Volume de urina (opcional)",
   "hint": "Seque-se antes de se pesar. Digite 0 se não bebeu nada. Deixe o volume de urina em branco apenas se não urinou.",
+  "units": "Volte à unidade anterior para ver os valores que você já informou. A duração não muda.",
   "weightError": "Informe um peso maior que 0 e de até {max}, com no máximo duas casas decimais.",
   "fluidError": "Informe um volume de 0 a {max} com até duas casas decimais.",
   "timeError": "Informe um número inteiro de minutos de 1 a 1440.",

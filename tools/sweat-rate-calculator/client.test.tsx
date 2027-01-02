@@ -69,7 +69,7 @@ test("rejects out-of-range, ambiguous and incomplete measurements", () => {
   expect(Object.keys(calculate(invalid, "kg", "mL", "en").errors)).toHaveLength(
     5
   )
-  for (const drink of ["", "1e3", "1,000", "20001", "NaN"]) {
+  for (const drink of ["", "1e3", "1,000", "20001", "NaN", "０".repeat(1000)]) {
     expect(
       calculate({ ...sample, drink }, "kg", "mL", "en").result
     ).toBeUndefined()
@@ -87,7 +87,7 @@ test("keeps separate unit entries, hides stale results and resets all drafts", (
   click(m.example)
   expect(status.textContent).toContain("0.67 L/h")
   change(weight!, "lb")
-  expect(status.textContent).toContain(m.empty)
+  expect(status.textContent).toContain(m.units)
   change(inputs[0]!, "155")
   change(weight!, "kg")
   change(volume!, "US fl oz")
@@ -97,7 +97,9 @@ test("keeps separate unit entries, hides stale results and resets all drafts", (
   expect(status.textContent).toContain(m.negative)
   change(inputs[2]!, "0")
   expect(screen.getByRole("alert").textContent).toBe(m.timeError)
+  expect(status.textContent).toBe("—")
   click(m.clear)
+  expect(status.textContent).toBe(m.empty)
   change(weight!, "lb")
   change(volume!, "mL")
   expect(inputs.every((el) => (el as HTMLInputElement).value === "")).toBe(true)

@@ -42,6 +42,10 @@ export default function SweatRateCalculator({
   const [fluid, setFluid] = useState<Fluid>("mL")
   const [draft, set] = useState(empty)
   const input = { ...draft[weight], ...draft[fluid], minutes: draft.minutes }
+  const hidden = {
+    ...draft[weight === "kg" ? "lb" : "kg"],
+    ...draft[fluid === "mL" ? "US fl oz" : "mL"],
+  }
   const { errors, result, negative } = calculate(input, weight, fluid, lang)
   const format = new Intl.NumberFormat(lang, { useGrouping: false }).format
   const rate = result && formatVolume(result.rate, lang, true)
@@ -241,7 +245,13 @@ export default function SweatRateCalculator({
           ) : negative ? (
             <p className="text-sm text-destructive">{m.negative}</p>
           ) : (
-            <p className="text-sm text-muted-foreground">{m.empty}</p>
+            <p className="text-sm text-muted-foreground">
+              {Object.keys(errors).length
+                ? "—"
+                : Object.values(hidden).some(Boolean)
+                  ? m.units
+                  : m.empty}
+            </p>
           )}
         </div>
       </section>

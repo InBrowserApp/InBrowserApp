@@ -10,6 +10,7 @@
   "drink": "Cairan yang diminum",
   "urine": "Volume urine (opsional)",
   "hint": "Timbang badan dalam keadaan kering. Masukkan 0 jika tidak minum. Kosongkan volume urine hanya jika tidak buang air kecil.",
+  "units": "Kembali ke satuan sebelumnya untuk melihat nilai yang Anda masukkan tadi. Durasi tetap sama.",
   "weightError": "Masukkan berat lebih dari 0 hingga {max} dengan maksimal dua angka desimal.",
   "fluidError": "Masukkan volume dari 0 hingga {max} dengan maksimal dua angka desimal.",
   "timeError": "Masukkan jumlah menit berupa bilangan bulat dari 1 hingga 1440.",

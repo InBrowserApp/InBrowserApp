@@ -10,6 +10,7 @@
   "drink": "Lượng nước đã uống",
   "urine": "Lượng nước tiểu (tùy chọn)",
   "hint": "Lau khô người và cởi đồ ướt trước khi cân. Nhập 0 nếu không uống gì. Chỉ để trống lượng nước tiểu nếu bạn không đi tiểu.",
+  "units": "Chuyển về đơn vị trước đó để xem các giá trị đã nhập. Thời gian tập vẫn giữ nguyên.",
   "weightError": "Nhập cân nặng lớn hơn 0 và không quá {max}, tối đa hai chữ số thập phân.",
   "fluidError": "Nhập thể tích từ 0 đến {max}, tối đa hai chữ số thập phân.",
   "timeError": "Nhập số phút nguyên từ 1 đến 1440.",

@@ -10,6 +10,7 @@
   "drink": "Jumlah cecair yang diminum",
   "urine": "Isi padu air kencing (pilihan)",
   "hint": "Timbang badan dalam keadaan kering. Masukkan 0 jika tidak minum. Biarkan ruangan air kencing kosong hanya jika anda tidak membuang air kecil.",
+  "units": "Tukar semula kepada unit sebelumnya untuk melihat nilai yang anda masukkan tadi. Tempoh kekal sama.",
   "weightError": "Masukkan berat melebihi 0 hingga {max} dengan maksimum dua tempat perpuluhan.",
   "fluidError": "Masukkan isi padu dari 0 hingga {max} dengan maksimum dua tempat perpuluhan.",
   "timeError": "Masukkan bilangan minit dalam nombor bulat dari 1 hingga 1440.",
