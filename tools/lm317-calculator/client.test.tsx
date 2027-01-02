@@ -84,3 +84,25 @@ test("isolates values in RTL summaries", async () => {
   expect(await screen.findByText(m.copied)).toBeTruthy()
   expect(write.mock.calls[0]![0]).toContain("\u2066680 Ω\u2069")
 })
+test("accepts the displayed R2 and preserves the side of a rounded voltage boundary", () => {
+  render(<Calculator lang="de" messages={m} />)
+  const edit = (index: number, value: string) =>
+    fireEvent.change(screen.getAllByRole("textbox")[index]!, {
+      target: { value },
+    })
+  edit(0, "１，５")
+  expect(screen.getByText("47,544 Ω")).toBeTruthy()
+  edit(0, "1,35")
+  edit(1, "125,001")
+  edit(2, "0")
+  expect(screen.getByText("< 1,35 V")).toBeTruthy()
+  edit(1, "124,999")
+  expect(screen.getByText("> 1,35 V")).toBeTruthy()
+  fireEvent.click(screen.getByText(m.findV))
+  edit(0, "47,544")
+  expect(screen.queryByRole("alert")).toBeNull()
+  edit(1, "1000")
+  edit(0, "28600,001")
+  expect(screen.getByText("> 37 V")).toBeTruthy()
+  expect(screen.getByText(m.outside)).toBeTruthy()
+})

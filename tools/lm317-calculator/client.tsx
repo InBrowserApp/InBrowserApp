@@ -31,29 +31,36 @@ export default function LM317Calculator({
     useGrouping: false,
   }).format
   const format = (n: Decimal, unit: string) => number(n.toNumber()) + " " + unit
+  const resistance = new Intl.NumberFormat(lang, {
+    maximumFractionDigits: 3,
+    useGrouping: false,
+  }).format
+  function voltage(output: Decimal, delta?: Decimal) {
+    const text = format(output, "V")
+    if (output.gt(37) && text === number(37) + " V") return "> " + text
+    if (delta && !delta.isZero() && text === format(output.minus(delta), "V"))
+      return (delta.isPositive() ? "> " : "< ") + text
+    return text
+  }
   const heading = mode === "findR" ? m.ideal : m.output
   const primary = r
     ? r.ideal
-      ? format(r.ideal, "Ω")
-      : format(r.output, "V")
+      ? resistance(r.ideal.toNumber()) + " Ω"
+      : voltage(r.output)
     : "—"
   const rows = r
     ? [
         ...(r.part && r.delta
           ? ([
               [m.part, format(r.part, "Ω")],
-              [m.actual, format(r.output, "V")],
+              [m.actual, voltage(r.output, r.delta)],
               [m.delta, format(r.delta, "V")],
             ] as const)
           : []),
         [m.current, format(r.current, "mA")] as const,
       ]
     : []
-  const notes = [
-    r?.short && m.short,
-    r?.outside && m.outside,
-    r?.load && m.load,
-  ].filter(Boolean)
+  const notes = (["short", "outside", "load"] as const).filter((k) => r?.[k])
   const line = (label: string, value: string) =>
     label +
     " · " +
@@ -63,7 +70,7 @@ export default function LM317Calculator({
         ...fields.map((k) => line(m[k], input[k].trim() + " " + units[k])),
         line(heading, primary),
         ...rows.map(([label, value]) => line(label, value)),
-        ...notes,
+        ...notes.map((k) => m[k]),
       ].join("\n")
     : ""
   return (
@@ -173,14 +180,14 @@ export default function LM317Calculator({
               </dl>
               {notes.map((note) => (
                 <p
-                  key={String(note)}
+                  key={m[note]}
                   className={
-                    note === m.outside
+                    note === "outside"
                       ? "text-sm text-destructive"
                       : "text-sm text-muted-foreground"
                   }
                 >
-                  {note}
+                  {m[note]}
                 </p>
               ))}
             </>

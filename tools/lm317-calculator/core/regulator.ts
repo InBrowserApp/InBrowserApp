@@ -34,7 +34,11 @@ export function calculate(values: Values, mode: Mode, lang: string) {
     if (!raw) return
     const parsed =
       raw.length <= 32
-        ? parseDecimalText(raw, lang, { allowGrouping: false })
+        ? parseDecimalText(
+            raw.replace(/[０-９．，＋－]/g, (c) => c.normalize("NFKC")),
+            lang,
+            { allowGrouping: false }
+          )
         : null
     if (
       parsed?.kind !== "valid" ||
