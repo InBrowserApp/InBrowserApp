@@ -2004,6 +2004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "채무통합 대출 계산기",
+    slug: "debt-consolidation-calculator",
+  },
+  {
+    category: "finance",
     name: "부채 눈덩이·눈사태 상환 계산기",
     slug: "debt-payoff-calculator",
   },

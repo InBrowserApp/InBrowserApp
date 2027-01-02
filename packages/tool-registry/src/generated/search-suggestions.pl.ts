@@ -2004,6 +2004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator kredytu konsolidacyjnego",
+    slug: "debt-consolidation-calculator",
+  },
+  {
+    category: "finance",
     name: "Spłata długów: kula śnieżna czy lawina",
     slug: "debt-payoff-calculator",
   },

@@ -544,6 +544,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "dcp-package-checker": () => import("@tool/dcp-package-checker/page"),
   "dds-ktx2-viewer": () => import("@tool/dds-ktx2-viewer/page"),
   "dead-pixel-test": () => import("@tool/dead-pixel-test/page"),
+  "debt-consolidation-calculator": () =>
+    import("@tool/debt-consolidation-calculator/page"),
   "debt-payoff-calculator": () => import("@tool/debt-payoff-calculator/page"),
   "debt-to-equity-ratio-calculator": () =>
     import("@tool/debt-to-equity-ratio-calculator/page"),

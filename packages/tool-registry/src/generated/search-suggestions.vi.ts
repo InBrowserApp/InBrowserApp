@@ -2004,6 +2004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Máy tính hợp nhất nợ",
+    slug: "debt-consolidation-calculator",
+  },
+  {
+    category: "finance",
     name: "Máy tính trả nợ quả cầu tuyết và tuyết lở",
     slug: "debt-payoff-calculator",
   },

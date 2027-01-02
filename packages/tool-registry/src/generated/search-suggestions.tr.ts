@@ -2004,6 +2004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Borç kapatma kredisi hesaplama",
+    slug: "debt-consolidation-calculator",
+  },
+  {
+    category: "finance",
     name: "Borç Ödeme: Kartopu ve Çığ Hesaplama",
     slug: "debt-payoff-calculator",
   },

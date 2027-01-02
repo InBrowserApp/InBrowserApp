@@ -2004,6 +2004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kredite zusammenlegen",
+    slug: "debt-consolidation-calculator",
+  },
+  {
+    category: "finance",
     name: "Schulden tilgen: Schneeball oder Lawine",
     slug: "debt-payoff-calculator",
   },

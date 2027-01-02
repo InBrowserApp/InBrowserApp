@@ -2004,6 +2004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "เครื่องคำนวณสินเชื่อรวมหนี้",
+    slug: "debt-consolidation-calculator",
+  },
+  {
+    category: "finance",
     name: "เครื่องคำนวณชำระหนี้แบบสโนว์บอลและอวาลานช์",
     slug: "debt-payoff-calculator",
   },

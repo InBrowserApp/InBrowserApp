@@ -2004,6 +2004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Simulador de consolidação de dívidas",
+    slug: "debt-consolidation-calculator",
+  },
+  {
+    category: "finance",
     name: "Calculadora de dívidas: bola de neve ou avalanche",
     slug: "debt-payoff-calculator",
   },

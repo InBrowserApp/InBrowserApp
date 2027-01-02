@@ -2004,6 +2004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "डेट कंसोलिडेशन कैलकुलेटर",
+    slug: "debt-consolidation-calculator",
+  },
+  {
+    category: "finance",
     name: "कर्ज चुकौती कैलकुलेटर: स्नोबॉल और एवलांच",
     slug: "debt-payoff-calculator",
   },

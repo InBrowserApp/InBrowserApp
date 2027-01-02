@@ -2004,6 +2004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Kalkulator for å samle lån",
+    slug: "debt-consolidation-calculator",
+  },
+  {
+    category: "finance",
     name: "Nedbetaling: snøball eller skred",
     slug: "debt-payoff-calculator",
   },

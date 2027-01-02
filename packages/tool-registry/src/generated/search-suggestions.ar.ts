@@ -2004,6 +2004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "حاسبة توحيد الديون",
+    slug: "debt-consolidation-calculator",
+  },
+  {
+    category: "finance",
     name: "حاسبة سداد الديون: كرة الثلج والانهيار",
     slug: "debt-payoff-calculator",
   },

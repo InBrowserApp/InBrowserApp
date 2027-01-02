@@ -2004,6 +2004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "債務整合貸款計算機",
+    slug: "debt-consolidation-calculator",
+  },
+  {
+    category: "finance",
     name: "債務雪球法與雪崩法計算機",
     slug: "debt-payoff-calculator",
   },

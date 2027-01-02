@@ -2004,6 +2004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Leningen samenvoegen en je besparing berekenen",
+    slug: "debt-consolidation-calculator",
+  },
+  {
+    category: "finance",
     name: "Schulden aflossen: sneeuwbal of lawine",
     slug: "debt-payoff-calculator",
   },

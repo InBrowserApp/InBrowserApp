@@ -2004,6 +2004,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
   },
   {
     category: "finance",
+    name: "Калькулятор рефинансирования кредитов",
+    slug: "debt-consolidation-calculator",
+  },
+  {
+    category: "finance",
     name: "Погашение долгов: снежный ком или лавина",
     slug: "debt-payoff-calculator",
   },
