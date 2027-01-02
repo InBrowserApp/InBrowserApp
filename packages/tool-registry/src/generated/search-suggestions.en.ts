@@ -8333,6 +8333,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "volleyball-rotation-diagram",
   },
   {
+    category: "games",
+    name: "Volleyball Scoreboard",
+    slug: "volleyball-scoreboard",
+  },
+  {
     category: "science",
     name: "Voltage Divider Calculator",
     slug: "voltage-divider-calculator",

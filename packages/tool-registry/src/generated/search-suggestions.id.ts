@@ -8333,6 +8333,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "volleyball-rotation-diagram",
   },
   {
+    category: "games",
+    name: "Papan Skor Bola Voli Online",
+    slug: "volleyball-scoreboard",
+  },
+  {
     category: "science",
     name: "Kalkulator Pembagi Tegangan",
     slug: "voltage-divider-calculator",
