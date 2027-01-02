@@ -2058,6 +2058,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "depth-of-field-simulator",
   },
   {
+    category: "math",
+    name: "Watertemperatuur voor de gewenste deegtemperatuur berekenen",
+    slug: "desired-dough-temperature-calculator",
+  },
+  {
     category: "geo",
     name: "Doelcoördinaten berekenen",
     slug: "destination-point-calculator",

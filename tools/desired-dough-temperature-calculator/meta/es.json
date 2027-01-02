@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de temperatura final de la masa",
+  "description": "Calcula la temperatura del agua para hacer pan o pizza en °C o °F. Incluye un prefermento o usa una masa anterior para estimar el factor de fricción de la amasadora."
+}

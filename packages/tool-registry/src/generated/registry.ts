@@ -55688,6 +55688,145 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     relatedGroups: ["photography-planning"],
   },
   {
+    slug: "desired-dough-temperature-calculator",
+    category: "math",
+    icon: "wheat",
+    tags: [
+      "desired dough temperature calculator",
+      "DDT",
+      "mixing water temperature",
+      "friction factor",
+      "final dough temperature",
+      "preferment",
+      "bread baking",
+      "sourdough",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة درجة حرارة العجين المستهدفة (DDT)",
+        description:
+          "احسب درجة حرارة ماء العجن للخبز أو البيتزا بوحدة °C أو °F. أضف حرارة العجين المخمّر مسبقًا أو استخدم قياسات دفعة سابقة لتقدير معامل احتكاك العجّانة.",
+      },
+      de: {
+        name: "Wassertemperatur für Teig berechnen",
+        description:
+          "Berechne die Schüttwassertemperatur für Brot- oder Pizzateig in °C oder °F. Berücksichtige einen Vorteig oder bestimme den Reibungsfaktor deiner Knetmaschine anhand eines früheren Teigs.",
+      },
+      en: {
+        name: "Desired Dough Temperature Calculator",
+        description:
+          "Calculate mixing water temperature for bread or pizza dough in °C or °F. Include a preferment or use a previous batch to estimate your mixer’s friction factor.",
+      },
+      es: {
+        name: "Calculadora de temperatura final de la masa",
+        description:
+          "Calcula la temperatura del agua para hacer pan o pizza en °C o °F. Incluye un prefermento o usa una masa anterior para estimar el factor de fricción de la amasadora.",
+      },
+      fr: {
+        name: "Calculateur de température de pâte en fin de pétrissage",
+        description:
+          "Calculez la température de l’eau de coulage pour le pain ou la pizza en °C ou °F. Tenez compte du préferment ou estimez le facteur de friction du pétrin à partir d’une pétrissée précédente.",
+      },
+      he: {
+        name: "מחשבון טמפרטורת בצק רצויה (DDT)",
+        description:
+          "חשבו את טמפרטורת המים ללישת בצק ללחם או לפיצה ב־°C או ב־°F. אפשר לכלול בצק מקדים או להיעזר בנתונים מלישה קודמת להערכת מקדם החיכוך של המיקסר.",
+      },
+      hi: {
+        name: "आटे के वांछित तापमान का कैलकुलेटर (DDT)",
+        description:
+          "ब्रेड या पिज़्ज़ा का आटा गूँथने के लिए पानी का तापमान °C या °F में निकालें। प्रीफ़रमेंट को भी हिसाब में लें या पिछले बैच से मिक्सर का घर्षण फ़ैक्टर जानें।",
+      },
+      id: {
+        name: "Kalkulator Suhu Akhir Adonan (DDT)",
+        description:
+          "Hitung suhu air untuk menguleni adonan roti atau pizza dalam °C atau °F. Sertakan suhu biang atau perkirakan faktor gesekan mikser dari adonan sebelumnya.",
+      },
+      it: {
+        name: "Calcolatore della temperatura finale dell’impasto",
+        description:
+          "Calcola la temperatura dell’acqua per l’impasto di pane o pizza in °C o °F. Includi un preimpasto o usa i dati di un impasto precedente per stimare il fattore di attrito dell’impastatrice.",
+      },
+      ja: {
+        name: "パン生地のこね上げ温度と仕込み水温の計算機",
+        description:
+          "パンやピザ生地の目標こね上げ温度（DDT）から仕込み水の温度を°Cまたは°Fで計算。発酵種の温度を加味したり、前回の実測値からミキサーの摩擦係数を推定したりできます。",
+      },
+      ko: {
+        name: "목표 반죽 온도와 반죽물 온도 계산기",
+        description:
+          "빵이나 피자 반죽의 목표 온도(DDT)에 맞춰 물 온도를 °C 또는 °F로 계산하세요. 사전 발효종 온도를 반영하거나 이전 반죽의 실측값으로 반죽기 마찰계수를 추정할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Suhu Doh Sasaran (DDT)",
+        description:
+          "Kira suhu air untuk menguli doh roti atau piza dalam °C atau °F. Sertakan suhu doh prafermentasi atau anggarkan faktor geseran pengadun berdasarkan bancuhan terdahulu.",
+      },
+      nl: {
+        name: "Watertemperatuur voor de gewenste deegtemperatuur berekenen",
+        description:
+          "Bereken de watertemperatuur voor brood- of pizzadeeg in °C of °F. Houd rekening met voordeeg of schat de wrijvingsfactor van je kneder op basis van een eerder deeg.",
+      },
+      no: {
+        name: "Beregn vanntemperatur for ønsket deigtemperatur",
+        description:
+          "Beregn vanntemperaturen til brøddeig eller pizzadeig i °C eller °F. Ta med en fordeig eller anslå friksjonsfaktoren til eltemaskinen ut fra en tidligere deig.",
+      },
+      pl: {
+        name: "Kalkulator temperatury wody do ciasta",
+        description:
+          "Oblicz temperaturę wody do ciasta na chleb lub pizzę w °C lub °F. Uwzględnij zaczyn lub oszacuj współczynnik tarcia miksera na podstawie wcześniejszego wyrabiania ciasta.",
+      },
+      pt: {
+        name: "Calculadora de temperatura final da massa",
+        description:
+          "Calcule a temperatura da água para massas de pão ou pizza em °C ou °F. Inclua um pré-fermento ou use dados de uma massa anterior para estimar o fator de atrito da amassadeira.",
+      },
+      ru: {
+        name: "Калькулятор температуры воды для замеса теста",
+        description:
+          "Рассчитайте температуру воды для хлеба или пиццы в °C или °F с учётом опары. Оцените коэффициент трения тестомеса по данным предыдущего замеса.",
+      },
+      sv: {
+        name: "Beräkna vattentemperatur för önskad degtemperatur",
+        description:
+          "Beräkna vattentemperaturen för bröddeg eller pizzadeg i °C eller °F. Ta med en fördeg eller uppskatta maskinens friktionsfaktor utifrån ett tidigare bak.",
+      },
+      th: {
+        name: "เครื่องคำนวณอุณหภูมิน้ำตามอุณหภูมิโดว์เป้าหมาย (DDT)",
+        description:
+          "คำนวณอุณหภูมิน้ำสำหรับนวดแป้งขนมปังหรือพิซซ่าเป็น °C หรือ °F ระบุอุณหภูมิแป้งหมักล่วงหน้าได้ หรือใช้ค่าจากรอบก่อนเพื่อประมาณค่าแรงเสียดทานของเครื่องนวด",
+      },
+      tr: {
+        name: "Hedef hamur sıcaklığı hesaplama",
+        description:
+          "Ekmek veya pizza hamuru için su sıcaklığını °C ya da °F cinsinden hesaplayın. Ön mayayı hesaba katın veya önceki hamurun ölçümleriyle yoğurma makinesinin sürtünme faktörünü tahmin edin.",
+      },
+      vi: {
+        name: "Máy tính nhiệt độ nước trộn bột theo nhiệt độ bột mục tiêu (DDT)",
+        description:
+          "Tính nhiệt độ nước trộn bột bánh mì hoặc pizza theo °C hoặc °F. Bạn có thể tính cả nhiệt độ bột lên men trước hoặc dùng số đo của mẻ trước để ước tính hệ số ma sát của máy trộn.",
+      },
+      "zh-CN": {
+        name: "面团出缸温度与和面水温计算器（DDT）",
+        description:
+          "根据面包或披萨面团的目标出缸温度，用 °C 或 °F 计算和面水温。可计入酵种温度，或用上一批的实测数据估算和面机的摩擦升温值。",
+      },
+      "zh-TW": {
+        name: "麵團終溫與攪拌水溫計算機（DDT）",
+        description:
+          "依麵包或披薩麵團的目標終溫，以 °C 或 °F 計算攪拌用水溫度。可納入酵種溫度，或用上一批的實測資料估算攪拌機的摩擦升溫值。",
+      },
+    },
+    relatedGroups: ["numeric-calculations"],
+    relatedTools: [
+      "bakers-percentage-calculator",
+      "sourdough-starter-calculator",
+      "pizza-dough-calculator",
+      "yeast-converter",
+    ],
+  },
+  {
     slug: "destination-point-calculator",
     category: "geo",
     icon: "compass",
@@ -292188,6 +292327,145 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       },
     },
     relatedGroups: ["photography-planning"],
+  },
+  "desired-dough-temperature-calculator": {
+    slug: "desired-dough-temperature-calculator",
+    category: "math",
+    icon: "wheat",
+    tags: [
+      "desired dough temperature calculator",
+      "DDT",
+      "mixing water temperature",
+      "friction factor",
+      "final dough temperature",
+      "preferment",
+      "bread baking",
+      "sourdough",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة درجة حرارة العجين المستهدفة (DDT)",
+        description:
+          "احسب درجة حرارة ماء العجن للخبز أو البيتزا بوحدة °C أو °F. أضف حرارة العجين المخمّر مسبقًا أو استخدم قياسات دفعة سابقة لتقدير معامل احتكاك العجّانة.",
+      },
+      de: {
+        name: "Wassertemperatur für Teig berechnen",
+        description:
+          "Berechne die Schüttwassertemperatur für Brot- oder Pizzateig in °C oder °F. Berücksichtige einen Vorteig oder bestimme den Reibungsfaktor deiner Knetmaschine anhand eines früheren Teigs.",
+      },
+      en: {
+        name: "Desired Dough Temperature Calculator",
+        description:
+          "Calculate mixing water temperature for bread or pizza dough in °C or °F. Include a preferment or use a previous batch to estimate your mixer’s friction factor.",
+      },
+      es: {
+        name: "Calculadora de temperatura final de la masa",
+        description:
+          "Calcula la temperatura del agua para hacer pan o pizza en °C o °F. Incluye un prefermento o usa una masa anterior para estimar el factor de fricción de la amasadora.",
+      },
+      fr: {
+        name: "Calculateur de température de pâte en fin de pétrissage",
+        description:
+          "Calculez la température de l’eau de coulage pour le pain ou la pizza en °C ou °F. Tenez compte du préferment ou estimez le facteur de friction du pétrin à partir d’une pétrissée précédente.",
+      },
+      he: {
+        name: "מחשבון טמפרטורת בצק רצויה (DDT)",
+        description:
+          "חשבו את טמפרטורת המים ללישת בצק ללחם או לפיצה ב־°C או ב־°F. אפשר לכלול בצק מקדים או להיעזר בנתונים מלישה קודמת להערכת מקדם החיכוך של המיקסר.",
+      },
+      hi: {
+        name: "आटे के वांछित तापमान का कैलकुलेटर (DDT)",
+        description:
+          "ब्रेड या पिज़्ज़ा का आटा गूँथने के लिए पानी का तापमान °C या °F में निकालें। प्रीफ़रमेंट को भी हिसाब में लें या पिछले बैच से मिक्सर का घर्षण फ़ैक्टर जानें।",
+      },
+      id: {
+        name: "Kalkulator Suhu Akhir Adonan (DDT)",
+        description:
+          "Hitung suhu air untuk menguleni adonan roti atau pizza dalam °C atau °F. Sertakan suhu biang atau perkirakan faktor gesekan mikser dari adonan sebelumnya.",
+      },
+      it: {
+        name: "Calcolatore della temperatura finale dell’impasto",
+        description:
+          "Calcola la temperatura dell’acqua per l’impasto di pane o pizza in °C o °F. Includi un preimpasto o usa i dati di un impasto precedente per stimare il fattore di attrito dell’impastatrice.",
+      },
+      ja: {
+        name: "パン生地のこね上げ温度と仕込み水温の計算機",
+        description:
+          "パンやピザ生地の目標こね上げ温度（DDT）から仕込み水の温度を°Cまたは°Fで計算。発酵種の温度を加味したり、前回の実測値からミキサーの摩擦係数を推定したりできます。",
+      },
+      ko: {
+        name: "목표 반죽 온도와 반죽물 온도 계산기",
+        description:
+          "빵이나 피자 반죽의 목표 온도(DDT)에 맞춰 물 온도를 °C 또는 °F로 계산하세요. 사전 발효종 온도를 반영하거나 이전 반죽의 실측값으로 반죽기 마찰계수를 추정할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator Suhu Doh Sasaran (DDT)",
+        description:
+          "Kira suhu air untuk menguli doh roti atau piza dalam °C atau °F. Sertakan suhu doh prafermentasi atau anggarkan faktor geseran pengadun berdasarkan bancuhan terdahulu.",
+      },
+      nl: {
+        name: "Watertemperatuur voor de gewenste deegtemperatuur berekenen",
+        description:
+          "Bereken de watertemperatuur voor brood- of pizzadeeg in °C of °F. Houd rekening met voordeeg of schat de wrijvingsfactor van je kneder op basis van een eerder deeg.",
+      },
+      no: {
+        name: "Beregn vanntemperatur for ønsket deigtemperatur",
+        description:
+          "Beregn vanntemperaturen til brøddeig eller pizzadeig i °C eller °F. Ta med en fordeig eller anslå friksjonsfaktoren til eltemaskinen ut fra en tidligere deig.",
+      },
+      pl: {
+        name: "Kalkulator temperatury wody do ciasta",
+        description:
+          "Oblicz temperaturę wody do ciasta na chleb lub pizzę w °C lub °F. Uwzględnij zaczyn lub oszacuj współczynnik tarcia miksera na podstawie wcześniejszego wyrabiania ciasta.",
+      },
+      pt: {
+        name: "Calculadora de temperatura final da massa",
+        description:
+          "Calcule a temperatura da água para massas de pão ou pizza em °C ou °F. Inclua um pré-fermento ou use dados de uma massa anterior para estimar o fator de atrito da amassadeira.",
+      },
+      ru: {
+        name: "Калькулятор температуры воды для замеса теста",
+        description:
+          "Рассчитайте температуру воды для хлеба или пиццы в °C или °F с учётом опары. Оцените коэффициент трения тестомеса по данным предыдущего замеса.",
+      },
+      sv: {
+        name: "Beräkna vattentemperatur för önskad degtemperatur",
+        description:
+          "Beräkna vattentemperaturen för bröddeg eller pizzadeg i °C eller °F. Ta med en fördeg eller uppskatta maskinens friktionsfaktor utifrån ett tidigare bak.",
+      },
+      th: {
+        name: "เครื่องคำนวณอุณหภูมิน้ำตามอุณหภูมิโดว์เป้าหมาย (DDT)",
+        description:
+          "คำนวณอุณหภูมิน้ำสำหรับนวดแป้งขนมปังหรือพิซซ่าเป็น °C หรือ °F ระบุอุณหภูมิแป้งหมักล่วงหน้าได้ หรือใช้ค่าจากรอบก่อนเพื่อประมาณค่าแรงเสียดทานของเครื่องนวด",
+      },
+      tr: {
+        name: "Hedef hamur sıcaklığı hesaplama",
+        description:
+          "Ekmek veya pizza hamuru için su sıcaklığını °C ya da °F cinsinden hesaplayın. Ön mayayı hesaba katın veya önceki hamurun ölçümleriyle yoğurma makinesinin sürtünme faktörünü tahmin edin.",
+      },
+      vi: {
+        name: "Máy tính nhiệt độ nước trộn bột theo nhiệt độ bột mục tiêu (DDT)",
+        description:
+          "Tính nhiệt độ nước trộn bột bánh mì hoặc pizza theo °C hoặc °F. Bạn có thể tính cả nhiệt độ bột lên men trước hoặc dùng số đo của mẻ trước để ước tính hệ số ma sát của máy trộn.",
+      },
+      "zh-CN": {
+        name: "面团出缸温度与和面水温计算器（DDT）",
+        description:
+          "根据面包或披萨面团的目标出缸温度，用 °C 或 °F 计算和面水温。可计入酵种温度，或用上一批的实测数据估算和面机的摩擦升温值。",
+      },
+      "zh-TW": {
+        name: "麵團終溫與攪拌水溫計算機（DDT）",
+        description:
+          "依麵包或披薩麵團的目標終溫，以 °C 或 °F 計算攪拌用水溫度。可納入酵種溫度，或用上一批的實測資料估算攪拌機的摩擦升溫值。",
+      },
+    },
+    relatedGroups: ["numeric-calculations"],
+    relatedTools: [
+      "bakers-percentage-calculator",
+      "sourdough-starter-calculator",
+      "pizza-dough-calculator",
+      "yeast-converter",
+    ],
   },
   "destination-point-calculator": {
     slug: "destination-point-calculator",

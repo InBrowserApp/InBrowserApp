@@ -2058,6 +2058,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "depth-of-field-simulator",
   },
   {
+    category: "math",
+    name: "Calcolatore della temperatura finale dell’impasto",
+    slug: "desired-dough-temperature-calculator",
+  },
+  {
     category: "geo",
     name: "Calcolo delle coordinate di destinazione",
     slug: "destination-point-calculator",

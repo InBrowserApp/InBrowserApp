@@ -2058,6 +2058,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "depth-of-field-simulator",
   },
   {
+    category: "math",
+    name: "Kalkulator Suhu Doh Sasaran (DDT)",
+    slug: "desired-dough-temperature-calculator",
+  },
+  {
     category: "geo",
     name: "Kalkulator Titik Destinasi",
     slug: "destination-point-calculator",

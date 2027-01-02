@@ -2058,6 +2058,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "depth-of-field-simulator",
   },
   {
+    category: "math",
+    name: "面团出缸温度与和面水温计算器（DDT）",
+    slug: "desired-dough-temperature-calculator",
+  },
+  {
     category: "geo",
     name: "目的地坐标计算器",
     slug: "destination-point-calculator",

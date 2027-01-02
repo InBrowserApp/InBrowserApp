@@ -2058,6 +2058,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "depth-of-field-simulator",
   },
   {
+    category: "math",
+    name: "Beräkna vattentemperatur för önskad degtemperatur",
+    slug: "desired-dough-temperature-calculator",
+  },
+  {
     category: "geo",
     name: "Beräkna destinationspunkt",
     slug: "destination-point-calculator",

@@ -2058,6 +2058,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "depth-of-field-simulator",
   },
   {
+    category: "math",
+    name: "Kalkulator temperatury wody do ciasta",
+    slug: "desired-dough-temperature-calculator",
+  },
+  {
     category: "geo",
     name: "Kalkulator punktu docelowego",
     slug: "destination-point-calculator",

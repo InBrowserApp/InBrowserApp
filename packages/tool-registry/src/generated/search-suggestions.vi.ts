@@ -2058,6 +2058,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "depth-of-field-simulator",
   },
   {
+    category: "math",
+    name: "Máy tính nhiệt độ nước trộn bột theo nhiệt độ bột mục tiêu (DDT)",
+    slug: "desired-dough-temperature-calculator",
+  },
+  {
     category: "geo",
     name: "Máy tính tọa độ điểm đến",
     slug: "destination-point-calculator",

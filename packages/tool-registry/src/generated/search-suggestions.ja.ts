@@ -2058,6 +2058,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "depth-of-field-simulator",
   },
   {
+    category: "math",
+    name: "パン生地のこね上げ温度と仕込み水温の計算機",
+    slug: "desired-dough-temperature-calculator",
+  },
+  {
     category: "geo",
     name: "目的地座標計算機",
     slug: "destination-point-calculator",

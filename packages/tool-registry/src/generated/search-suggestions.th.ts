@@ -2058,6 +2058,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "depth-of-field-simulator",
   },
   {
+    category: "math",
+    name: "เครื่องคำนวณอุณหภูมิน้ำตามอุณหภูมิโดว์เป้าหมาย (DDT)",
+    slug: "desired-dough-temperature-calculator",
+  },
+  {
     category: "geo",
     name: "เครื่องคำนวณพิกัดจุดหมาย",
     slug: "destination-point-calculator",

@@ -558,6 +558,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "depreciation-calculator": () => import("@tool/depreciation-calculator/page"),
   "depth-of-field-simulator": () =>
     import("@tool/depth-of-field-simulator/page"),
+  "desired-dough-temperature-calculator": () =>
+    import("@tool/desired-dough-temperature-calculator/page"),
   "destination-point-calculator": () =>
     import("@tool/destination-point-calculator/page"),
   "device-information": () => import("@tool/device-information/page"),

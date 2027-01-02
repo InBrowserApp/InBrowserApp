@@ -1,0 +1,4 @@
+{
+  "name": "Wassertemperatur für Teig berechnen",
+  "description": "Berechne die Schüttwassertemperatur für Brot- oder Pizzateig in °C oder °F. Berücksichtige einen Vorteig oder bestimme den Reibungsfaktor deiner Knetmaschine anhand eines früheren Teigs."
+}

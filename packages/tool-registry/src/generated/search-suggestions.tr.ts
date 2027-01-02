@@ -2058,6 +2058,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "depth-of-field-simulator",
   },
   {
+    category: "math",
+    name: "Hedef hamur sıcaklığı hesaplama",
+    slug: "desired-dough-temperature-calculator",
+  },
+  {
     category: "geo",
     name: "Varış Noktası Hesaplayıcı",
     slug: "destination-point-calculator",

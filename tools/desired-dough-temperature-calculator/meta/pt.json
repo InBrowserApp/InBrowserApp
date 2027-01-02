@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora de temperatura final da massa",
+  "description": "Calcule a temperatura da água para massas de pão ou pizza em °C ou °F. Inclua um pré-fermento ou use dados de uma massa anterior para estimar o fator de atrito da amassadeira."
+}

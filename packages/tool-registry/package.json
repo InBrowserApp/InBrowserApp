@@ -418,6 +418,7 @@
     "@tool/dependency-tree-editor": "workspace:*",
     "@tool/depreciation-calculator": "workspace:*",
     "@tool/depth-of-field-simulator": "workspace:*",
+    "@tool/desired-dough-temperature-calculator": "workspace:*",
     "@tool/destination-point-calculator": "workspace:*",
     "@tool/device-information": "workspace:*",
     "@tool/dew-point-calculator": "workspace:*",

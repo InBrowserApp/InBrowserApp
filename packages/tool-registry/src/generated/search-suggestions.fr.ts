@@ -2058,6 +2058,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "depth-of-field-simulator",
   },
   {
+    category: "math",
+    name: "Calculateur de température de pâte en fin de pétrissage",
+    slug: "desired-dough-temperature-calculator",
+  },
+  {
     category: "geo",
     name: "Calcul du point de destination",
     slug: "destination-point-calculator",

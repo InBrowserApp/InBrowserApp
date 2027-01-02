@@ -1,0 +1,4 @@
+{
+  "name": "Beregn vanntemperatur for ønsket deigtemperatur",
+  "description": "Beregn vanntemperaturen til brøddeig eller pizzadeig i °C eller °F. Ta med en fordeig eller anslå friksjonsfaktoren til eltemaskinen ut fra en tidligere deig."
+}
