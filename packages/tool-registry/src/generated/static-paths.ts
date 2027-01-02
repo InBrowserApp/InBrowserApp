@@ -112978,6 +112978,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "printable-music-practice-log",
+    language: "ar",
+  },
+  {
+    slug: "printable-music-practice-log",
+    language: "de",
+  },
+  {
+    slug: "printable-music-practice-log",
+    language: "en",
+  },
+  {
+    slug: "printable-music-practice-log",
+    language: "es",
+  },
+  {
+    slug: "printable-music-practice-log",
+    language: "fr",
+  },
+  {
+    slug: "printable-music-practice-log",
+    language: "he",
+  },
+  {
+    slug: "printable-music-practice-log",
+    language: "hi",
+  },
+  {
+    slug: "printable-music-practice-log",
+    language: "id",
+  },
+  {
+    slug: "printable-music-practice-log",
+    language: "it",
+  },
+  {
+    slug: "printable-music-practice-log",
+    language: "ja",
+  },
+  {
+    slug: "printable-music-practice-log",
+    language: "ko",
+  },
+  {
+    slug: "printable-music-practice-log",
+    language: "ms",
+  },
+  {
+    slug: "printable-music-practice-log",
+    language: "nl",
+  },
+  {
+    slug: "printable-music-practice-log",
+    language: "no",
+  },
+  {
+    slug: "printable-music-practice-log",
+    language: "pl",
+  },
+  {
+    slug: "printable-music-practice-log",
+    language: "pt",
+  },
+  {
+    slug: "printable-music-practice-log",
+    language: "ru",
+  },
+  {
+    slug: "printable-music-practice-log",
+    language: "sv",
+  },
+  {
+    slug: "printable-music-practice-log",
+    language: "th",
+  },
+  {
+    slug: "printable-music-practice-log",
+    language: "tr",
+  },
+  {
+    slug: "printable-music-practice-log",
+    language: "vi",
+  },
+  {
+    slug: "printable-music-practice-log",
+    language: "zh-CN",
+  },
+  {
+    slug: "printable-music-practice-log",
+    language: "zh-TW",
+  },
+  {
     slug: "printable-name-tag-maker",
     language: "ar",
   },

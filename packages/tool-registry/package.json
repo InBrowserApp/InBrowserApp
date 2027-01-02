@@ -1235,6 +1235,7 @@
     "@tool/printable-medication-tracker": "workspace:*",
     "@tool/printable-mileage-log": "workspace:*",
     "@tool/printable-monthly-calendar": "workspace:*",
+    "@tool/printable-music-practice-log": "workspace:*",
     "@tool/printable-name-tag-maker": "workspace:*",
     "@tool/printable-pace-band": "workspace:*",
     "@tool/printable-piano-keyboard": "workspace:*",

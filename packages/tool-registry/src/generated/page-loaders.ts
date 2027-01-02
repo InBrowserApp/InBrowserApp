@@ -1618,6 +1618,8 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "printable-mileage-log": () => import("@tool/printable-mileage-log/page"),
   "printable-monthly-calendar": () =>
     import("@tool/printable-monthly-calendar/page"),
+  "printable-music-practice-log": () =>
+    import("@tool/printable-music-practice-log/page"),
   "printable-name-tag-maker": () =>
     import("@tool/printable-name-tag-maker/page"),
   "printable-pace-band": () => import("@tool/printable-pace-band/page"),

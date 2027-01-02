@@ -6143,6 +6143,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-monthly-calendar",
   },
   {
+    category: "music",
+    name: "可列印的每週音樂練習紀錄表",
+    slug: "printable-music-practice-log",
+  },
+  {
     category: "document",
     name: "可列印姓名牌製作工具",
     slug: "printable-name-tag-maker",

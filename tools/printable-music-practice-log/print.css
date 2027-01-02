@@ -1,0 +1,154 @@
+.music-practice-print {
+  display: none;
+}
+.music-practice-sheet h2 {
+  font-weight: 600;
+  font-size: 1.5em;
+}
+.music-practice-info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18em), 1fr));
+  gap: 0.5em 1em;
+  margin-block: 1em;
+}
+.music-practice-info > div {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6em;
+}
+.music-practice-info > div:after {
+  content: "";
+  flex: 1;
+  border-bottom: 1px solid currentColor;
+}
+.music-practice-sheet table {
+  border-collapse: collapse;
+  width: 100%;
+  table-layout: fixed;
+  text-align: center;
+  line-height: 1.22;
+}
+.music-practice-sheet thead th:first-child {
+  width: 28%;
+}
+.music-practice-sheet thead th:nth-child(2) {
+  width: 13%;
+}
+.music-practice-sheet tfoot td {
+  height: 2.5em;
+}
+.music-practice-sheet :is(th, td) {
+  border: 1px solid var(--border);
+}
+.music-practice-sheet th {
+  padding: 0.35em;
+  background: var(--muted);
+  font-weight: 600;
+}
+.music-practice-sheet td {
+  height: 3.5em;
+}
+.music-practice-heading {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.4em;
+}
+.music-practice-sheet tbody th {
+  font-weight: 400;
+  background: var(--background);
+  text-align: start;
+  padding-inline: 0.6em;
+}
+.music-practice-notes {
+  margin-top: 1em;
+}
+.music-practice-notes div {
+  height: 2.1em;
+  border-bottom: 1px solid var(--border);
+}
+@media screen {
+  .music-practice-preview {
+    min-width: 0;
+    border-radius: 0.75rem;
+    border: 1px solid var(--border);
+    padding: clamp(12px, 2vw, 24px);
+    font-size: clamp(12px, 1.4vw, 15px);
+  }
+  .music-practice-scroll {
+    overflow-x: auto;
+  }
+  .music-practice-scroll table {
+    min-width: 550px;
+  }
+
+  @media (max-width: 640px) {
+    .music-practice-sheet thead th:first-child {
+      width: 20%;
+    }
+    .music-practice-sheet thead th:nth-child(2) {
+      width: 12%;
+    }
+  }
+  .music-practice-sheet tr th:first-child {
+    position: sticky;
+    inset-inline-start: 0;
+    box-shadow: inset 0 0 0 0.5px var(--border);
+  }
+}
+@media print {
+  @page music-practice-a4 {
+    size: A4 portrait;
+    margin: 12mm;
+  }
+  @page music-practice-letter {
+    size: letter portrait;
+    margin: 12mm;
+  }
+  body:has(> .music-practice-print) {
+    display: block !important;
+    margin: 0 !important;
+    background: white !important;
+  }
+  body:has(> .music-practice-print) > :not(.music-practice-print) {
+    display: none !important;
+  }
+  .music-practice-print {
+    display: block;
+    page: music-practice-a4;
+    color: #111;
+    background: white;
+    --border: #777;
+    --muted: white;
+    --background: white;
+    font-size: 10pt;
+    padding: 3mm 1mm 0;
+    overflow-wrap: anywhere;
+  }
+  .music-practice-print[data-size="Letter"] {
+    page: music-practice-letter;
+  }
+  .music-practice-sheet td {
+    height: 21mm;
+  }
+  .music-practice-print[data-size="Letter"] tbody td {
+    height: 19mm;
+  }
+  .music-practice-info {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+  .music-practice-sheet tfoot td {
+    height: 12mm;
+  }
+  .music-practice-print thead th {
+    font-size: 9pt;
+    padding: 0.25em;
+  }
+  .music-practice-print tbody th {
+    font-size: 9pt;
+  }
+  .music-practice-notes div {
+    height: 9mm;
+  }
+}

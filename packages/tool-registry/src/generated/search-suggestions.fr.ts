@@ -6143,6 +6143,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-monthly-calendar",
   },
   {
+    category: "music",
+    name: "Carnet de pratique musicale à imprimer",
+    slug: "printable-music-practice-log",
+  },
+  {
     category: "document",
     name: "Créer des badges nominatifs à imprimer",
     slug: "printable-name-tag-maker",
