@@ -6,7 +6,7 @@ Enter the fixed annual interest rate, term in months and fees you will pay separ
 
 ## How can a lower payment cost more?
 
-Suppose you owe 3,000 at 18% and pay 150 a month, plus 2,000 at 12% and pay 100 a month. The first payments total 250. Keeping those payments separate clears both balances in 24 months for a total of **5,836.21**.
+Suppose you owe 3000 at 18% and pay 150 a month, plus 2000 at 12% and pay 100 a month. The first payments total 250. Keeping those payments separate clears both balances in 24 months for a total of **5,836.21**.
 
 A 36-month loan at 10% cuts the first monthly payment to **161.34**. With a 150 upfront fee, you pay **5,958.08** in total, or **121.87 more**. Try 24 months instead. The first payment rises to 230.72, but you save 148.79 overall compared with keeping the debts.
 

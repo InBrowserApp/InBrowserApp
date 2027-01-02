@@ -19782,12 +19782,12 @@ importers:
 
   tools/debt-consolidation-calculator:
     dependencies:
+      '@workspace/cash-flows':
+        specifier: workspace:*
+        version: link:../../packages/lib/cash-flows
       '@workspace/loan-amortization':
         specifier: workspace:*
         version: link:../../packages/lib/loan-amortization
-      '@workspace/localized-number':
-        specifier: workspace:*
-        version: link:../../packages/lib/localized-number
       '@workspace/tool-sdk':
         specifier: workspace:*
         version: link:../../packages/tool-sdk

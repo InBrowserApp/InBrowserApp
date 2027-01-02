@@ -6,7 +6,7 @@ Inserisci il tasso di interesse annuo fisso, la durata in mesi e le spese che pa
 
 ## Come può una rata più bassa costare di più?
 
-Supponi di dover rimborsare 3.000 al 18% con una rata mensile di 150 e altri 2.000 al 12% con una rata di 100 al mese. Le prime rate ammontano a 250. Mantenendo i pagamenti separati, estingui entrambi i debiti in 24 mesi pagando in totale **5.836,21**.
+Supponi di dover rimborsare 3000 al 18% con una rata mensile di 150 e altri 2000 al 12% con una rata di 100 al mese. Le prime rate ammontano a 250. Mantenendo i pagamenti separati, estingui entrambi i debiti in 24 mesi pagando in totale **5.836,21**.
 
 Un prestito di 36 mesi al 10% riduce la prima rata mensile a **161,34**. Con spese iniziali di 150, paghi in totale **5.958,08**, cioè **121,87 in più**. Prova con 24 mesi. La prima rata sale a 230,72, ma risparmi complessivamente 148,79 rispetto ai debiti attuali.
 

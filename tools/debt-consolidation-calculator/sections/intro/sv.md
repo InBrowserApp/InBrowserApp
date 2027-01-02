@@ -6,7 +6,7 @@ Ange den fasta nominella årsräntan, löptiden i månader och de avgifter du be
 
 ## Hur kan en lägre månadsbetalning bli dyrare?
 
-Anta att du är skyldig 3 000 till 18 % ränta och betalar 150 i månaden. Dessutom har du en skuld på 2 000 till 12 % ränta och betalar 100 i månaden. Första månaden betalar du totalt 250. Om du fortsätter med de separata betalningarna är båda skulderna betalda efter 24 månader. Totalt betalar du **5 836,21**.
+Anta att du är skyldig 3000 till 18 % ränta och betalar 150 i månaden. Dessutom har du en skuld på 2000 till 12 % ränta och betalar 100 i månaden. Första månaden betalar du totalt 250. Om du fortsätter med de separata betalningarna är båda skulderna betalda efter 24 månader. Totalt betalar du **5 836,21**.
 
 Med ett lån på 36 månader till 10 % ränta sjunker den första månadsbetalningen till **161,34**. Med en uppläggningsavgift på 150 betalar du totalt **5 958,08**, alltså **121,87 mer**. Prova en löptid på 24 månader. Den första betalningen ökar till 230,72, men du sparar totalt 148,79 jämfört med att behålla de nuvarande skulderna.
 

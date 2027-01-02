@@ -6,7 +6,7 @@ Sabit yıllık faiz oranını, ay cinsinden vadeyi ve başlangıçta ayrıca öd
 
 ## Daha düşük bir taksit nasıl daha pahalıya gelebilir?
 
-%18 faizli 3.000 tutarındaki borcunuz için ayda 150, %12 faizli 2.000 tutarındaki diğer borcunuz için ayda 100 ödediğinizi varsayalım. İlk ayki ödemelerin toplamı 250 olur. Bu ödemeleri ayrı ayrı sürdürürseniz iki borcu da 24 ayda toplam **5.836,21** ödeyerek kapatırsınız.
+%18 faizli 3000 tutarındaki borcunuz için ayda 150, %12 faizli 2000 tutarındaki diğer borcunuz için ayda 100 ödediğinizi varsayalım. İlk ayki ödemelerin toplamı 250 olur. Bu ödemeleri ayrı ayrı sürdürürseniz iki borcu da 24 ayda toplam **5.836,21** ödeyerek kapatırsınız.
 
 %10 faizli, 36 ay vadeli bir kredi ilk ayın ödemesini **161,34** düzeyine indirir. Peşin ödenen 150 tutarındaki masrafla birlikte toplam **5.958,08** ödersiniz. Bu tutar **121,87 daha fazladır**. Bir de 24 aylık vadeyi deneyin. İlk ödeme 230,72 olur ancak mevcut borçları ayrı ayrı ödemeye kıyasla toplam 148,79 tasarruf edersiniz.
 

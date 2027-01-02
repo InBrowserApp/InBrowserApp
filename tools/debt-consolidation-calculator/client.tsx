@@ -1,4 +1,4 @@
-/// <reference lib="es2023.intl" />
+import { moneyFormatter } from "@workspace/cash-flows"
 import { useId, useState } from "react"
 import { Button } from "@workspace/ui/components/ui/button"
 import { Input } from "@workspace/ui/components/ui/input"
@@ -32,15 +32,19 @@ export default function DebtConsolidationCalculator({
   const [debts, setDebts] = useState<Debt[]>(example.debts)
   const [offer, setOffer] = useState<Offer>(example.offer)
   const { accounts, errors, result: r } = compare(debts, offer, lang)
-  const format = new Intl.NumberFormat(lang, {
-    minimumFractionDigits: 2,
-    maximumFractionDigits: 2,
-  }).format
+  const format = moneyFormatter(lang)
   const number = new Intl.NumberFormat(lang).format
   const amount = (v: bigint | number) =>
-    typeof v === "number" ? number(v) : format(`${v}e-2` as `${number}`)
+    typeof v === "number" ? number(v) : format(v)
   const isolate = (v: string) =>
     lang === "ar" || lang === "he" ? "\u2066" + v + "\u2069" : v
+  const early =
+    r && r.newLoan.months < r.term
+      ? m.early.replace("{n}", isolate(number(r.term)))
+      : ""
+  const wide =
+    r &&
+    Math.max(format(r.current.total).length, format(r.newLoan.total).length) > 9
   const copy = r
     ? [
         m.principal + " · " + isolate(amount(r.principal)),
@@ -52,6 +56,7 @@ export default function DebtConsolidationCalculator({
         ),
         m[r.status] + " · " + isolate(amount(r.difference)),
         ...(r.warning ? [m.warning] : []),
+        ...(early ? [early] : []),
         m.note,
       ].join("\n\n")
     : ""
@@ -208,16 +213,15 @@ export default function DebtConsolidationCalculator({
                 {amount(r.principal)}
               </bdi>
             </div>
-            <div
-              className="min-w-0 overflow-x-auto"
-              role="region"
-              aria-label={m.comparison}
-              // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- Allow keyboard scrolling for long amounts.
-              tabIndex={0}
-            >
+            <div className="@container">
               <table
                 aria-label={m.comparison}
-                className="w-full text-end text-sm tabular-nums [&_td]:whitespace-nowrap"
+                className={
+                  "w-full text-end text-sm tabular-nums [&_td]:whitespace-nowrap " +
+                  (wide
+                    ? "@max-[28rem]:[&_span]:inline @max-[28rem]:[&_td]:flex @max-[28rem]:[&_td]:justify-between @max-[28rem]:[&_thead]:sr-only @max-[28rem]:[&_tr]:grid"
+                    : "")
+                }
               >
                 <thead>
                   <tr>
@@ -245,17 +249,23 @@ export default function DebtConsolidationCalculator({
                       >
                         {m[k]}
                       </th>
-                      <td className="p-1 text-end">
-                        <bdi dir="ltr">{amount(r.current[k])}</bdi>
-                      </td>
-                      <td className="p-1 text-end">
-                        <bdi dir="ltr">{amount(r.newLoan[k])}</bdi>
-                      </td>
+                      {(["current", "newLoan"] as const).map((plan) => (
+                        <td key={plan} className="p-1 text-end">
+                          <span
+                            aria-hidden="true"
+                            className="hidden pe-2 text-start whitespace-normal"
+                          >
+                            {m[plan]}
+                          </span>
+                          <bdi dir="ltr">{amount(r[plan][k])}</bdi>
+                        </td>
+                      ))}
                     </tr>
                   ))}
                 </tbody>
               </table>
             </div>
+            {early && <p className="text-sm">{early}</p>}
             <p className="text-sm text-muted-foreground">{m.note}</p>
           </>
         ) : (

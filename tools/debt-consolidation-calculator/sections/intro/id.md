@@ -6,7 +6,7 @@ Masukkan suku bunga tahunan tetap, tenor dalam bulan, dan biaya yang dibayar ter
 
 ## Mengapa cicilan lebih rendah bisa membuat total pembayaran lebih tinggi?
 
-Misalnya, Anda punya utang 3.000 dengan bunga 18% dan cicilan 150 per bulan, serta utang 2.000 dengan bunga 12% dan cicilan 100 per bulan. Total cicilan bulan pertama adalah 250. Jika tetap dibayar secara terpisah, kedua utang lunas dalam 24 bulan dengan total pembayaran **5.836,21**.
+Misalnya, Anda punya utang 3000 dengan bunga 18% dan cicilan 150 per bulan, serta utang 2000 dengan bunga 12% dan cicilan 100 per bulan. Total cicilan bulan pertama adalah 250. Jika tetap dibayar secara terpisah, kedua utang lunas dalam 24 bulan dengan total pembayaran **5.836,21**.
 
 Pinjaman selama 36 bulan dengan bunga 10% menurunkan cicilan bulan pertama menjadi **161,34**. Dengan biaya di muka sebesar 150, total pembayaran menjadi **5.958,08**, atau **lebih mahal 121,87**. Coba tenor 24 bulan. Cicilan pertama naik menjadi 230,72, tetapi Anda menghemat 148,79 secara keseluruhan dibandingkan dengan tetap membayar utang lama.
 

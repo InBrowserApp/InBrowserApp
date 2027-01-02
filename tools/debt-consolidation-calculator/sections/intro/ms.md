@@ -6,7 +6,7 @@ Masukkan kadar faedah tahunan tetap, tempoh dalam bulan dan fi yang akan dibayar
 
 ## Mengapa ansuran lebih rendah boleh meningkatkan jumlah kos?
 
-Katakan anda mempunyai hutang sebanyak 3,000 pada kadar faedah 18% dengan ansuran bulanan 150 serta hutang sebanyak 2,000 pada kadar 12% dengan ansuran bulanan 100. Jumlah ansuran bulan pertama ialah 250. Jika anda terus membayar ansuran secara berasingan, kedua-dua hutang selesai dalam 24 bulan dengan jumlah bayaran **5,836.21**.
+Katakan anda mempunyai hutang sebanyak 3000 pada kadar faedah 18% dengan ansuran bulanan 150 serta hutang sebanyak 2000 pada kadar 12% dengan ansuran bulanan 100. Jumlah ansuran bulan pertama ialah 250. Jika anda terus membayar ansuran secara berasingan, kedua-dua hutang selesai dalam 24 bulan dengan jumlah bayaran **5,836.21**.
 
 Pinjaman selama 36 bulan pada kadar 10% mengurangkan ansuran bulan pertama kepada **161.34**. Selepas mengambil kira fi pendahuluan sebanyak 150, jumlah bayaran ialah **5,958.08**, iaitu **tambahan 121.87**. Cuba tempoh 24 bulan pula. Ansuran pertama meningkat kepada 230.72, tetapi anda menjimatkan 148.79 secara keseluruhan berbanding dengan meneruskan bayaran hutang semasa.
 

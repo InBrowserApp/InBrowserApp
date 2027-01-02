@@ -6,7 +6,7 @@ Indiquez le taux d’intérêt annuel fixe, la durée en mois et les frais que v
 
 ## Pourquoi une mensualité plus faible peut-elle coûter plus cher ?
 
-Supposons que vous deviez 3 000 à 18 % et versiez 150 par mois, plus 2 000 à 12 % avec une mensualité de 100. Les premières mensualités totalisent 250. En conservant ces remboursements séparés, vous soldez les deux dettes en 24 mois pour un total de **5 836,21**.
+Supposons que vous deviez 3000 à 18 % et versiez 150 par mois, plus 2000 à 12 % avec une mensualité de 100. Les premières mensualités totalisent 250. En conservant ces remboursements séparés, vous soldez les deux dettes en 24 mois pour un total de **5 836,21**.
 
 Un prêt sur 36 mois à 10 % ramène la première mensualité à **161,34**. Avec 150 de frais initiaux, vous payez **5 958,08** au total, soit **121,87 de plus**. Essayez une durée de 24 mois. La première mensualité passe à 230,72, mais vous économisez au total 148,79 par rapport aux dettes actuelles.
 

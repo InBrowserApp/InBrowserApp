@@ -1,5 +1,8 @@
 import { amortizeLoan } from "@workspace/loan-amortization"
-import { parseDecimalText } from "@workspace/localized-number"
+import { fixed, rounded } from "@workspace/cash-flows"
+import type { Decimal } from "decimal.js"
+
+const cents = (value: Decimal) => BigInt(value.times(100).toFixed(0))
 
 export const fields = ["balance", "rate", "payment"] as const
 export const terms = ["rate", "term", "fee"] as const
@@ -27,21 +30,11 @@ type Errors = Partial<Record<Key, Problem>>
 function read(text: string, key: Key, errors: Errors, lang: string) {
   const raw = text.trim()
   if (!raw) return key === "fee" ? 0n : undefined
-  const parsed =
-    raw.length <= 32
-      ? parseDecimalText(raw, lang, { allowGrouping: false })
-      : null
   const places = key === "rate" ? 4 : key === "term" ? 0 : 2
-  if (parsed?.kind === "valid" && /^\+?\d+(\.\d*)?$/.test(parsed.value)) {
-    const [whole, fraction = ""] = parsed.value.split(".")
-    const max =
-      key === "rate" ? 1000000n : key === "term" ? 600n : 100000000000n
-    if (fraction.length <= places) {
-      const value = BigInt(whole! + fraction.padEnd(places, "0"))
-      if (value <= max && (value > 0n || key === "rate" || key === "fee"))
-        return value
-    }
-  }
+  const value = fixed(raw, lang, places)
+  const min = key === "rate" || key === "fee" ? 0n : 1n
+  const max = key === "rate" ? 1000000n : key === "term" ? 600n : 100000000000n
+  if (value !== null && value >= min && value <= max) return value
   errors[key] =
     key === "fee"
       ? "feeError"
@@ -61,7 +54,7 @@ function payoff(row: Debt, lang: string) {
   let left = balance
   let interest = 0n
   for (let months = 1; months <= 600; months++) {
-    const charge = (left * rate + 6000000n) / 12000000n
+    const charge = rounded(left * rate, 12000000n)
     if (payment <= charge) {
       errors.payment = "tooLow"
       return { errors }
@@ -113,17 +106,18 @@ export function compare(debts: Debt[], offer: Offer, lang: string) {
     months: Number(term),
     method: "fixedPayment",
   })
-  const newInterest = BigInt(loan.totalInterest.times(100).toFixed(0))
+  const newInterest = cents(loan.totalInterest)
   const savings = interest - newInterest - fee
   const status: "extra" | "saved" | "same" =
     savings < 0n ? "extra" : savings > 0n ? "saved" : "same"
   const payments = loan.payments
-  const newFirst = BigInt(payments[0]!.payment.times(100).toFixed(0))
+  const newFirst = cents(payments[0]!.payment)
   return {
     accounts,
     errors,
     result: {
       principal,
+      term: Number(term),
       status,
       difference: savings < 0n ? -savings : savings,
       warning: savings < 0n && newFirst < first,
@@ -138,7 +132,7 @@ export function compare(debts: Debt[], offer: Offer, lang: string) {
       newLoan: {
         first: newFirst,
         months: payments.length,
-        last: BigInt(payments.at(-1)!.payment.times(100).toFixed(0)),
+        last: cents(payments.at(-1)!.payment),
         interest: newInterest,
         fee,
         total: principal + newInterest + fee,

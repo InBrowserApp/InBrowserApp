@@ -6,7 +6,7 @@ Gib den festen jährlichen Sollzins, die Laufzeit in Monaten und die Gebühren e
 
 ## Warum kann eine niedrigere Rate insgesamt teurer sein?
 
-Angenommen, du schuldest 3.000 zu 18 % und zahlst monatlich 150. Für weitere 2.000 zu 12 % zahlst du monatlich 100. Im ersten Monat zahlst du zusammen 250. Behältst du die getrennten Raten bei, sind beide Schulden nach 24 Monaten getilgt. Insgesamt zahlst du **5.836,21**.
+Angenommen, du schuldest 3000 zu 18 % und zahlst monatlich 150. Für weitere 2000 zu 12 % zahlst du monatlich 100. Im ersten Monat zahlst du zusammen 250. Behältst du die getrennten Raten bei, sind beide Schulden nach 24 Monaten getilgt. Insgesamt zahlst du **5.836,21**.
 
 Ein Kredit über 36 Monate zu 10 % senkt die erste Monatsrate auf **161,34**. Mit einer einmaligen Gebühr von 150 zahlst du insgesamt **5.958,08**, also **121,87 mehr**. Probiere eine Laufzeit von 24 Monaten aus. Die erste Rate steigt auf 230,72, dafür sparst du gegenüber der getrennten Rückzahlung insgesamt 148,79.
 

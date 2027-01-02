@@ -6,7 +6,7 @@ Oppgi fast nominell årsrente, løpetid i måneder og gebyrer du betaler separat
 
 ## Hvordan kan et lavere månedsbeløp koste mer?
 
-Du skylder for eksempel 3 000 med 18 % rente og betaler 150 i måneden. I tillegg skylder du 2 000 med 12 % rente og betaler 100 i måneden. Første måned betaler du til sammen 250. Med separate innbetalinger er begge gjeldspostene nedbetalt etter 24 måneder. Totalt betaler du **5 836,21**.
+Du skylder for eksempel 3000 med 18 % rente og betaler 150 i måneden. I tillegg skylder du 2000 med 12 % rente og betaler 100 i måneden. Første måned betaler du til sammen 250. Med separate innbetalinger er begge gjeldspostene nedbetalt etter 24 måneder. Totalt betaler du **5 836,21**.
 
 Et lån over 36 måneder med 10 % rente reduserer det første månedsbeløpet til **161,34**. Med et etableringsgebyr på 150 betaler du totalt **5 958,08**, altså **121,87 mer**. Prøv en løpetid på 24 måneder. Første månedsbeløp øker til 230,72, men du sparer totalt 148,79 sammenlignet med å beholde gjelden som den er.
 

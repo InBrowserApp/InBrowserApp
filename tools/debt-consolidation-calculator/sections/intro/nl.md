@@ -6,7 +6,7 @@ Vul de vaste jaarrente, de looptijd in maanden en de kosten in die je vooraf apa
 
 ## Hoe kan een lager maandbedrag duurder uitvallen?
 
-Stel dat je 3.000 schuldig bent tegen 18% rente en 150 per maand betaalt. Daarnaast betaal je voor een schuld van 2.000 tegen 12% rente elke maand 100. De eerste maand betaal je in totaal 250. Als je beide bedragen apart blijft betalen, zijn de schulden na 24 maanden afgelost en heb je in totaal **5.836,21** betaald.
+Stel dat je 3000 schuldig bent tegen 18% rente en 150 per maand betaalt. Daarnaast betaal je voor een schuld van 2000 tegen 12% rente elke maand 100. De eerste maand betaal je in totaal 250. Als je beide bedragen apart blijft betalen, zijn de schulden na 24 maanden afgelost en heb je in totaal **5.836,21** betaald.
 
 Met een lening van 36 maanden tegen 10% daalt het eerste maandbedrag naar **161,34**. Met 150 aan kosten vooraf betaal je in totaal **5.958,08**, dus **121,87 meer**. Probeer nu een looptijd van 24 maanden. Het eerste maandbedrag stijgt naar 230,72, maar je bespaart in totaal 148,79 ten opzichte van de afzonderlijke leningen.
 

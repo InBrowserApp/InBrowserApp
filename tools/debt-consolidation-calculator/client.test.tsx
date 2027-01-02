@@ -12,6 +12,7 @@ test("separates payment relief from savings including upfront fees", () => {
   const { debts, offer } = example
   expect(compare(debts, offer, "en").result).toEqual({
     principal: 500000n,
+    term: 36,
     status: "extra",
     difference: 12187n,
     warning: true,
@@ -110,4 +111,20 @@ test("keeps RTL numbers in reading order", async () => {
   fireEvent.click(screen.getByText(m.copy))
   expect(await screen.findByText(m.copied)).toBeTruthy()
   expect(write.mock.calls[0]![0]).toContain("\u2066121.87\u2069")
+})
+test("explains and copies an earlier payoff caused by cent rounding", async () => {
+  const write = vi.spyOn(navigator.clipboard, "writeText").mockResolvedValue()
+  render(<Calculator lang="en" messages={m} />)
+  const inputs = screen.getAllByRole("textbox")
+  fireEvent.change(inputs[6]!, { target: { value: "100" } })
+  fireEvent.change(inputs[7]!, { target: { value: "600" } })
+  const note = m.early.replace("{n}", "600")
+  expect(screen.getByText(note)).toBeTruthy()
+  expect(screen.getByText("130")).toBeTruthy()
+  fireEvent.click(screen.getByText(m.copy))
+  expect(await screen.findByText(m.copied)).toBeTruthy()
+  expect(write.mock.calls[0]![0]).toContain(note)
+  fireEvent.change(inputs[0]!, { target: { value: "1000000000" } })
+  fireEvent.change(inputs[2]!, { target: { value: "1000000000" } })
+  expect(screen.getByText("1,000,002,000.00")).toBeTruthy()
 })

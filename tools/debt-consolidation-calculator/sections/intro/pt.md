@@ -6,7 +6,7 @@ Informe a taxa de juros anual fixa, o prazo em meses e as tarifas que pagará à
 
 ## Como uma parcela menor pode sair mais cara?
 
-Imagine que você deva 3.000 a 18% e pague 150 por mês, além de outra dívida de 2.000 a 12% com parcela mensal de 100. As primeiras parcelas somam 250. Mantendo esses pagamentos separados, você quita as duas dívidas em 24 meses e paga **5.836,21** no total.
+Imagine que você deva 3000 a 18% e pague 150 por mês, além de outra dívida de 2000 a 12% com parcela mensal de 100. As primeiras parcelas somam 250. Mantendo esses pagamentos separados, você quita as duas dívidas em 24 meses e paga **5.836,21** no total.
 
 Um empréstimo de 36 meses a 10% reduz a primeira parcela mensal para **161,34**. Com uma tarifa inicial de 150, você paga **5.958,08** no total, ou seja, **121,87 a mais**. Experimente um prazo de 24 meses. A primeira parcela sobe para 230,72, mas a economia total é de 148,79 em relação às dívidas atuais.
 

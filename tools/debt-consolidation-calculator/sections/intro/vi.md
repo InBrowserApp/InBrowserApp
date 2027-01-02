@@ -6,7 +6,7 @@ Nhập lãi suất cố định theo năm, kỳ hạn tính bằng tháng và c�
 
 ## Vì sao trả ít hơn mỗi tháng nhưng tổng chi phí lại cao hơn?
 
-Giả sử bạn nợ 3.000 với lãi suất 18% một năm, trả 150 mỗi tháng và nợ thêm 2.000 với lãi suất 12% một năm, trả 100 mỗi tháng. Tổng số tiền trả tháng đầu là 250. Nếu giữ nguyên mức trả riêng cho từng khoản, bạn sẽ trả hết cả hai sau 24 tháng với tổng số tiền là 5.836,21.
+Giả sử bạn nợ 3000 với lãi suất 18% một năm, trả 150 mỗi tháng và nợ thêm 2000 với lãi suất 12% một năm, trả 100 mỗi tháng. Tổng số tiền trả tháng đầu là 250. Nếu giữ nguyên mức trả riêng cho từng khoản, bạn sẽ trả hết cả hai sau 24 tháng với tổng số tiền là 5.836,21.
 
 Khoản vay mới kỳ hạn 36 tháng với lãi suất 10% một năm giúp giảm số tiền trả tháng đầu xuống 161,34. Tính cả phí trả trước 150, tổng số tiền phải trả là 5.958,08, cao hơn 121,87. Hãy thử đổi kỳ hạn thành 24 tháng. Số tiền trả tháng đầu tăng lên 230,72 nhưng bạn tiết kiệm được tổng cộng 148,79 so với việc tiếp tục trả riêng từng khoản nợ.
 

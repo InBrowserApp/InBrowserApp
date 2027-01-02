@@ -8,8 +8,8 @@
     "./page": "./index.astro"
   },
   "dependencies": {
+    "@workspace/cash-flows": "workspace:*",
     "@workspace/loan-amortization": "workspace:*",
-    "@workspace/localized-number": "workspace:*",
     "@workspace/tool-sdk": "workspace:*",
     "@workspace/ui": "workspace:*",
     "decimal.js": "catalog:"
