@@ -8,7 +8,9 @@ export type Book = {
   matches: number
 }
 
-export async function inspect(file: Blob): Promise<Book | "large" | "invalid"> {
+export async function inspect(
+  file: Blob
+): Promise<Book | "large" | "invalid" | "none"> {
   if (file.size > 16 * 1024 * 1024) return "large"
   const decoder = new TextDecoder("utf-8", { fatal: true })
   const groups = new Map<string, Group>()
@@ -27,17 +29,17 @@ export async function inspect(file: Blob): Promise<Book | "large" | "invalid"> {
         if (!group) groups.set(value, { kind, value, ids: [id] })
         else if (group.ids.at(-1) !== id) group.ids.push(id)
       }
-      for (const email of emails) {
-        const address = email.replace(/^mailto:/i, "").trim()
+      for (const address of emails) {
         if (/^[^@\s]+@[^@\s]+$/.test(address))
           add("email", address.toLowerCase())
       }
       for (const phone of phones) {
-        const number = phone.replace(/^tel:/i, "").replace(/[\s().-]/g, "")
+        const number = phone.replace(/[\s().-]/g, "")
         if (/^\+?\d{7,}$/.test(number)) add("phone", number)
       }
     })
     const shared = [...groups.values()].filter((g) => g.ids.length > 1)
+    if (!shared.length) return "none"
     return {
       cards,
       groups: shared,

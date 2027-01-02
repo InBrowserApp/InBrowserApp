@@ -1,3 +1,4 @@
+import { vcardStart, vcardEnd, agentField } from "./records"
 import { contactName, type Contact } from "./index"
 
 type Field = { value: string; charset?: string }
@@ -93,13 +94,28 @@ function* readCards(
   channel?: (key: "TEL" | "EMAIL", field: Field) => void
 ) {
   let found = false
+  let nested = 0
   let fields: Map<string, Field> | undefined
   for (const line of unfold(source)) {
-    const boundary = line.trim().toUpperCase()
-    if (boundary === "BEGIN:VCARD") {
+    const boundary = line.trim()
+    // A prevalidated record can contain an embedded AGENT card. Its
+    // contact channels belong to the agent, not the enclosing person.
+    if (
+      channel &&
+      fields &&
+      (vcardStart.test(boundary) || agentField.exec(line)?.[1])
+    ) {
+      nested++
+      continue
+    }
+    if (nested) {
+      if (vcardEnd.test(boundary)) nested--
+      continue
+    }
+    if (vcardStart.test(boundary)) {
       if (fields) throw new Error("Unexpected nested vCard")
       fields = new Map()
-    } else if (boundary === "END:VCARD") {
+    } else if (vcardEnd.test(boundary)) {
       if (!fields) throw new Error("Expected a vCard beginning")
       found = true
       yield fields
@@ -155,19 +171,27 @@ export function* readBirthdays(source: string) {
 
 // Read one bounded record, including secondary phone numbers and addresses.
 export function readContactDetails(source: string) {
-  const emails: string[] = [],
-    phones: string[] = []
+  const emails = new Set<string>(),
+    phones = new Set<string>()
   const [fields] = Array.from(
     readCards(source, (key, field) => {
-      const value = decode(field.value, field.charset).trim()
-      if (value) (key === "TEL" ? phones : emails).push(value)
+      if (field.value.length > 16384) return
+      const value = decode(field.value, field.charset)
+        .trim()
+        .replace(key === "TEL" ? /^tel:/i : /^mailto:/i, "")
+        .trim()
+      if (value) (key === "TEL" ? phones : emails).add(value)
     })
   )
-  const { get, text, structuredName } = contactFields(fields!)
+  if (!fields) throw new Error("Expected a vCard")
+  for (const key of ["N", "FN", "ORG"]) {
+    if ((fields.get(key)?.value.length ?? 0) > 16384) fields.delete(key)
+  }
+  const { get, text, structuredName } = contactFields(fields)
   return {
     name: text("FN").trim() || contactName(structuredName()),
     company: structured(get("ORG")).filter(Boolean).join(" / "),
-    emails,
-    phones,
+    emails: [...emails],
+    phones: [...phones],
   }
 }

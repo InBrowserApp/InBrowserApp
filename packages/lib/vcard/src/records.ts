@@ -1,7 +1,7 @@
-const vcardStart = /^BEGIN[ \t]*:[ \t]*VCARD[ \t]*$/i
-const vcardEnd = /^END[ \t]*:[ \t]*VCARD[ \t]*$/i
+export const vcardStart = /^BEGIN[ \t]*:[ \t]*VCARD[ \t]*$/i
+export const vcardEnd = /^END[ \t]*:[ \t]*VCARD[ \t]*$/i
 const vcardVersion = /^VERSION[ \t]*:[ \t]*(2\.1|3\.0|4\.0)[ \t]*$/i
-const agentField =
+export const agentField =
   /^(?:[\w-]+\.)?AGENT(?:;[^:]*)?[ \t]*:[ \t]*(BEGIN[ \t]*:[ \t]*VCARD)?[ \t]*$/i
 const quotedPrintable =
   /^[\w.-]+(?:;(?:[^:;"]|"[^"]*")*)*;ENCODING=(?:"QUOTED-PRINTABLE"|QUOTED-PRINTABLE)(?:[;:])/i

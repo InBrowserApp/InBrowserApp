@@ -18,7 +18,7 @@ const sample = [
 const action = "h-auto min-h-11 max-w-full whitespace-normal"
 const line = "flex flex-wrap items-center justify-between gap-2"
 const batch = 40
-type Failure = "invalid" | "large"
+type Status = "invalid" | "large" | "none"
 export default function DuplicateContacts({
   lang,
   messages: m,
@@ -28,9 +28,9 @@ export default function DuplicateContacts({
 }) {
   const open = useRef<HTMLButtonElement>(null)
   const [name, setName] = useState("")
-  const [status, setStatus] = useState<Failure | "reading">()
+  const [status, setStatus] = useState<Status | "reading">()
   const [book, setBook] = useState<Book>()
-  const { run, cancel } = useWorkerTask<File, Book | Failure>(
+  const { run, cancel } = useWorkerTask<File, Book | Status>(
     () =>
       new Worker(new URL("./worker.ts", import.meta.url), { type: "module" })
   )
@@ -53,6 +53,7 @@ export default function DuplicateContacts({
       () => setStatus("invalid")
     )
   }
+  const error = status === "invalid" || status === "large"
   return (
     <div className="grid grid-cols-1 gap-4 wrap-anywhere">
       <FileDropPicker
@@ -71,28 +72,22 @@ export default function DuplicateContacts({
       />
       {name && (
         <div className={line}>
-          {status ? (
-            <p
-              role={status === "reading" ? "status" : "alert"}
-              className={
-                status === "reading" ? "text-sm" : "text-sm text-destructive"
-              }
-            >
-              {m[status]}
-            </p>
-          ) : (
-            <span className="text-sm text-muted-foreground" role="status">
-              {book && !book.groups.length ? m.none : m.hint}
-            </span>
-          )}
+          <p
+            role={error ? "alert" : "status"}
+            className={
+              error
+                ? "text-sm text-destructive"
+                : "text-sm text-muted-foreground"
+            }
+          >
+            {status ? m[status] : m.hint}
+          </p>
           <Button className={action} variant="ghost" onClick={() => load()}>
             {m.clear}
           </Button>
         </div>
       )}
-      {book && book.groups.length > 0 && (
-        <Review book={book} m={m} lang={lang} />
-      )}
+      {book && <Review book={book} m={m} lang={lang} />}
     </div>
   )
 }
@@ -161,6 +156,7 @@ function Review({ book, m, lang }: { book: Book; m: Messages; lang: string }) {
         <div className="grid gap-3 md:grid-cols-2">
           {group.ids.slice(0, limit).map((id) => {
             const card = book.cards[id]!
+            const values = [...card.emails, ...card.phones]
             const label = m.card.replace("{number}", n(id + 1))
             const removed = excluded.has(id)
             return (
@@ -177,11 +173,21 @@ function Review({ book, m, lang }: { book: Book; m: Messages; lang: string }) {
                 </h3>
                 <div className="grid min-w-0 content-start gap-1 text-sm">
                   {card.company && <bdi>{card.company}</bdi>}
-                  {[...card.emails, ...card.phones].map((value, i) => (
+                  {values.slice(0, 6).map((value, i) => (
                     <bdi dir="ltr" key={i}>
                       {value}
                     </bdi>
                   ))}
+                  {values.length > 6 && (
+                    <details>
+                      <summary className="cursor-pointer py-2 font-medium">
+                        +{n(values.length - 6)}
+                      </summary>
+                      <bdi dir="ltr" className="block whitespace-pre-wrap">
+                        {values.slice(6).join("\n")}
+                      </bdi>
+                    </details>
+                  )}
                 </div>
                 <label className="flex min-h-11 cursor-pointer items-center gap-2 border-t pt-2 text-sm font-medium">
                   <input

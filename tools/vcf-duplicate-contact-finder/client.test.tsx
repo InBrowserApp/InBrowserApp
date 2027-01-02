@@ -82,6 +82,14 @@ test("applies reversible exclusions across groups, restores and replaces files",
   expect(screen.getByText(m.empty)).toBeTruthy()
   click(m.restore)
   expect(boxes()[0]!.checked).toBe(false)
+  load(
+    card(
+      "EMAIL:same@b\n".repeat(10000) +
+        Array.from({ length: 8 }, (_, i) => "EMAIL:a" + i + "@b").join("\n")
+    ) + card("EMAIL:same@b")
+  )
+  await screen.findByText("+3")
+  expect(screen.getAllByText("same@b")).toHaveLength(3)
   load(card("FN:One"))
   await screen.findByText(m.none)
   load("broken")
@@ -111,5 +119,50 @@ test("ignores invalid addresses and same-card repeats without merging by name", 
       ) + card("FN:Jo\nEMAIL:unavailable")
     )
   )
-  expect(book).toMatchObject({ matches: 0, groups: [] })
+  expect(book).toBe("none")
+})
+
+test.each(["AGENT:", "AGENT:\r\n"])(
+  "keeps legacy %s data but skips the agent's phone",
+  async (agent) => {
+    const owner = [
+      "BEGIN: VCARD",
+      "VERSION: 2.1",
+      "FN:Owner",
+      agent + "BEGIN:VCARD",
+      "VERSION:2.1",
+      "FN:Agent",
+      "TEL:1234567",
+      "END:VCARD",
+      "EMAIL:owner@example.org",
+      "END: VCARD",
+      "",
+    ].join("\r\n")
+    const book = await inspect(
+      file(owner + card("TEL:1234567\nEMAIL:owner@example.org"))
+    )
+    if (typeof book === "string") throw Error(book)
+    expect(book.groups).toEqual([
+      { kind: "email", value: "owner@example.org", ids: [0, 1] },
+    ])
+    expect(await exportBook(book, new Set([1])).text()).toBe(owner)
+  }
+)
+
+test("bounds display fields while keeping the underlying vCard", async () => {
+  const a = card(
+    "ORG:" +
+      ";".repeat(250000) +
+      "\nN:" +
+      ";".repeat(18000) +
+      "\nEMAIL:mailto:info@example.org"
+  )
+  const book = await inspect(file(a + card("EMAIL:info@example.org")))
+  if (typeof book === "string") throw Error(book)
+  expect(book.cards[0]).toMatchObject({
+    name: "",
+    company: "",
+    emails: ["info@example.org"],
+  })
+  expect(await book.cards[0]!.bytes.text()).toEqual(a)
 })
