@@ -47,3 +47,14 @@ test("limits diagram complexity and isolates RTL clipboard values", async () => 
   expect(await screen.findByText(m.copied)).toBeTruthy()
   expect(write.mock.calls[0]![0]).toContain("\u206644 in\u2069")
 })
+test("copies localized decimals for Arabic mixed fractions and only one percent sign", async () => {
+  const write = vi.spyOn(navigator.clipboard, "writeText").mockResolvedValue()
+  render(<Calculator lang="ar" messages={m} />)
+  edit(1, "١٢ ١/٢")
+  edit(4, "٥ ٪")
+  click(m.copy)
+  expect(await screen.findByText(m.copied)).toBeTruthy()
+  const text = write.mock.calls[0]![0]
+  expect(text).toContain("\u2066" + (12.5).toLocaleString("ar") + " in\u2069")
+  expect(text).toContain("\u2066" + (5).toLocaleString("ar") + " %\u2069")
+})

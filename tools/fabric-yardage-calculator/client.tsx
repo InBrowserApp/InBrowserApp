@@ -48,7 +48,8 @@ export default function FabricYardageCalculator({
       const plan = result[k]
       const title = m[k]
       if (!plan) return { title, lines: [] }
-      const { bolt, width, length, count } = result.size
+      const { width, length, count } = result.size
+      const bolt = result.usable
       const w = k === "straight" ? width : length
       const h = k === "straight" ? length : width
       const scale = Math.min(300 / bolt, 160 / plan.used)
@@ -87,22 +88,23 @@ export default function FabricYardageCalculator({
       ] as const
       return { title, lines, diagram }
     })
-  const copy = output?.some((p) => p.lines.length)
-    ? [
-        ...fields.map((k) =>
-          line(m[k], (input[k].trim() || fmt(0)) + " " + symbols[k])
-        ),
-        ...output.map(({ title, lines }) =>
-          [
-            title,
-            ...(lines.length
-              ? lines.map(([label, value]) => line(label, value))
-              : [m.narrow]),
-          ].join("\n")
-        ),
-        ...(rotate ? [m.grain] : []),
-      ].join("\n")
-    : ""
+  const copy =
+    result && output?.some((p) => p.lines.length)
+      ? [
+          ...fields.map((k) =>
+            line(m[k], (fmt(result.size[k]) + " " + symbols[k]).trimEnd())
+          ),
+          ...output.map(({ title, lines }) =>
+            [
+              title,
+              ...(lines.length
+                ? lines.map(([label, value]) => line(label, value))
+                : [m.narrow]),
+            ].join("\n")
+          ),
+          ...(rotate ? [m.grain] : []),
+        ].join("\n")
+      : ""
   return (
     <div className="grid min-w-0 items-start gap-4 [overflow-wrap:anywhere] lg:grid-cols-2">
       <section className={card}>

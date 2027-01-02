@@ -61,3 +61,12 @@ test("distinguishes incomplete fields from invalid measurements", () => {
     calculate({ ...input, bolt: "1".repeat(33) }, "cm", "en").errors.bolt
   ).toBe("dimension")
 })
+test("allows the percent sign on either side of a shrinkage rate", () => {
+  for (const shrink of ["%5", "5 %", "5％", "5"])
+    expect(
+      calculate({ ...example("cm"), shrink }, "cm", "tr").result?.size.shrink
+    ).toBe(5)
+  expect(
+    calculate({ ...example("in"), shrink: "%" }, "in", "en").errors.shrink
+  ).toBe("percent")
+})

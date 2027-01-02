@@ -13,7 +13,7 @@ export function example(unit: Unit): Input {
 }
 
 // Dimensions are thousandths of the selected unit. Retention is in per mille.
-export function layout(
+function layout(
   bolt: number,
   width: number,
   length: number,
@@ -41,7 +41,9 @@ export function calculate(input: Input, unit: Unit, lang: string) {
   function read(key: Field, scale: bigint, max: number, problem: Problem) {
     const raw = input[key].trim()
     if (!raw) return key === "shrink" ? 0 : undefined
-    const parsed = raw.length <= 32 ? parseUnsignedQuantity(raw, lang) : null
+    const text =
+      key === "shrink" ? raw.replace(/^[%٪％]\s*|\s*[%٪％]$/, "") : raw
+    const parsed = raw.length <= 32 ? parseUnsignedQuantity(text, lang) : null
     if (parsed?.kind === "valid") {
       const { numerator, denominator } = parsed.value
       const scaled = numerator * scale
@@ -65,11 +67,13 @@ export function calculate(input: Input, unit: Unit, lang: string) {
     errors,
     result: {
       size: {
-        bolt: (bolt * retained) / 1000000,
+        bolt: bolt / 1000,
+        shrink: shrink / 10,
         width: width / 1000,
         length: length / 1000,
         count,
       },
+      usable: (bolt * retained) / 1000000,
       straight: layout(bolt, width, length, count, retained, unit),
       rotated: layout(bolt, length, width, count, retained, unit),
     },
