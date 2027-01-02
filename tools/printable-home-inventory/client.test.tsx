@@ -61,3 +61,20 @@ test("never prints stale or truncated rooms and recovers at both limits", () => 
   expect(output.querySelectorAll("table")).toHaveLength(20)
   expect(print.hasAttribute("disabled")).toBe(false)
 })
+test("skips invisible pasted lines without removing joiners within names", () => {
+  const { input, output } = setup()
+  change(input, "Hall\u2028\u200b\n\u200f\u2029👩‍🔧\u0085\u202aGarage\u202c")
+  expect(
+    Array.from(output.querySelectorAll("bdi"), (el) => el.textContent)
+  ).toEqual(["Hall", "👩‍🔧", "Garage"])
+})
+test("keeps the selected preview during edits and clamps it when pages disappear", () => {
+  const { input, preview, container } = setup()
+  change(input, "Hall\nBedroom\nOffice")
+  change(preview, "2")
+  change(input, "Hall\nBedroom\nOffice 2")
+  expect(container.querySelector("bdi")?.textContent).toBe("Office 2")
+  change(input, "Hall\nBedroom")
+  expect(container.querySelector("bdi")?.textContent).toBe("Bedroom")
+  expect((preview as HTMLSelectElement).value).toBe("1")
+})

@@ -71,16 +71,14 @@ export default function HomeInventory({ messages: m }: { messages: Messages }) {
   const [page, setPage] = useState(0)
   const id = useId()
   const rooms = text
-    .split("\n")
+    .replace(/\p{Bidi_Control}/gu, "")
+    .split(/[\r\n\u0085\u2028\u2029]/u)
     .map((s) => s.trim())
-    .filter(Boolean)
+    .filter((name) => /[^\s\p{Cc}\p{Default_Ignorable_Code_Point}]/u.test(name))
   if (!rooms.length) rooms.push("")
   const invalid =
     rooms.length > 20 || rooms.some((name) => /^.{33}/su.test(name))
-  function change(value: string) {
-    setText(value)
-    setPage(0)
-  }
+  const index = invalid ? 0 : Math.min(page, rooms.length - 1)
   return (
     <fieldset disabled={!ready} className="grid min-w-0 gap-5">
       <div className="grid min-w-0 gap-4 md:grid-cols-2 md:gap-6">
@@ -93,7 +91,10 @@ export default function HomeInventory({ messages: m }: { messages: Messages }) {
               size="sm"
               variant="ghost"
               className="h-auto min-h-10 max-w-full whitespace-normal"
-              onClick={() => change(text ? "" : m.sample)}
+              onClick={() => {
+                setText(text ? "" : m.sample)
+                setPage(0)
+              }}
             >
               {text ? (
                 <>
@@ -118,7 +119,7 @@ export default function HomeInventory({ messages: m }: { messages: Messages }) {
             aria-describedby={id + "hint"}
             aria-invalid={invalid}
             value={text}
-            onChange={(e) => change(e.target.value)}
+            onChange={(e) => setText(e.target.value)}
           />
           <p
             id={id + "hint"}
@@ -150,7 +151,7 @@ export default function HomeInventory({ messages: m }: { messages: Messages }) {
               className={select}
               dir="ltr"
               disabled={invalid || rooms.length === 1}
-              value={page}
+              value={index}
               onChange={(e) => setPage(Number(e.target.value))}
             >
               {invalid ? (
@@ -174,7 +175,7 @@ export default function HomeInventory({ messages: m }: { messages: Messages }) {
           </Button>
         </div>
       </div>
-      {!invalid && <Sheet room={rooms[page]!} m={m} />}
+      {!invalid && <Sheet room={rooms[index]!} m={m} />}
       {ready &&
         createPortal(
           <div className="inventory-print" data-size={paper}>
