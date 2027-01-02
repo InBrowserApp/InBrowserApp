@@ -1,0 +1,4 @@
+{
+  "name": "LM317-kalkulator",
+  "description": "Beregn R2 for ønsket utgangsspenning fra LM317 eller finn spenningen ut fra R1 og R2. Ta med strømmen fra ADJ og sammenlign med nærmeste E24-motstand."
+}

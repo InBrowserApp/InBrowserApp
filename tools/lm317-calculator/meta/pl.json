@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator LM317",
+  "description": "Dobierz R2 do żądanego napięcia wyjściowego stabilizatora LM317 lub oblicz napięcie na podstawie R1 i R2. Uwzględnij prąd wyprowadzenia ADJ i porównaj najbliższą wartość z szeregu E24."
+}

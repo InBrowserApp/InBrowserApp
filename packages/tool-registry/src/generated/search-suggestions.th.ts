@@ -4443,6 +4443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lithophane-maker",
   },
   {
+    category: "science",
+    name: "เครื่องคำนวณตัวต้านทาน LM317",
+    slug: "lm317-calculator",
+  },
+  {
     category: "math",
     name: "เครื่องคำนวณ Loading Meter (LDM)",
     slug: "loading-meter-calculator",

@@ -1,0 +1,4 @@
+{
+  "name": "Calculadora do LM317",
+  "description": "Encontre R2 para a tensão de saída desejada do LM317 ou calcule a tensão a partir de R1 e R2. Inclua a corrente de ajuste e compare o resistor E24 mais próximo."
+}

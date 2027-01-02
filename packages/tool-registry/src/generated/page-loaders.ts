@@ -1171,6 +1171,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "list-randomizer": () => import("@tool/list-randomizer/page"),
   "list-to-regex": () => import("@tool/list-to-regex/page"),
   "lithophane-maker": () => import("@tool/lithophane-maker/page"),
+  "lm317-calculator": () => import("@tool/lm317-calculator/page"),
   "loading-meter-calculator": () =>
     import("@tool/loading-meter-calculator/page"),
   "loan-amortization-calculator": () =>

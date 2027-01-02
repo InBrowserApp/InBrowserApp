@@ -1,0 +1,4 @@
+{
+  "name": "LM317 hesaplama",
+  "description": "LM317 için hedef çıkış gerilimine göre R2 değerini veya R1 ve R2 ile çıkış gerilimini hesaplayın. Ayar akımını hesaba katın ve en yakın E24 direnciyle sonucu karşılaştırın."
+}

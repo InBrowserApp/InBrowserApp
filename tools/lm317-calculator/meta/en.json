@@ -1,0 +1,4 @@
+{
+  "name": "LM317 Calculator",
+  "description": "Find R2 for a target LM317 output or check the voltage from R1 and R2. Include adjustment current and compare the nearest standard E24 resistor."
+}
