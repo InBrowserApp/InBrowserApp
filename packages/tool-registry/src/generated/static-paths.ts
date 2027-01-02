@@ -49130,6 +49130,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "fabric-yardage-calculator",
+    language: "ar",
+  },
+  {
+    slug: "fabric-yardage-calculator",
+    language: "de",
+  },
+  {
+    slug: "fabric-yardage-calculator",
+    language: "en",
+  },
+  {
+    slug: "fabric-yardage-calculator",
+    language: "es",
+  },
+  {
+    slug: "fabric-yardage-calculator",
+    language: "fr",
+  },
+  {
+    slug: "fabric-yardage-calculator",
+    language: "he",
+  },
+  {
+    slug: "fabric-yardage-calculator",
+    language: "hi",
+  },
+  {
+    slug: "fabric-yardage-calculator",
+    language: "id",
+  },
+  {
+    slug: "fabric-yardage-calculator",
+    language: "it",
+  },
+  {
+    slug: "fabric-yardage-calculator",
+    language: "ja",
+  },
+  {
+    slug: "fabric-yardage-calculator",
+    language: "ko",
+  },
+  {
+    slug: "fabric-yardage-calculator",
+    language: "ms",
+  },
+  {
+    slug: "fabric-yardage-calculator",
+    language: "nl",
+  },
+  {
+    slug: "fabric-yardage-calculator",
+    language: "no",
+  },
+  {
+    slug: "fabric-yardage-calculator",
+    language: "pl",
+  },
+  {
+    slug: "fabric-yardage-calculator",
+    language: "pt",
+  },
+  {
+    slug: "fabric-yardage-calculator",
+    language: "ru",
+  },
+  {
+    slug: "fabric-yardage-calculator",
+    language: "sv",
+  },
+  {
+    slug: "fabric-yardage-calculator",
+    language: "th",
+  },
+  {
+    slug: "fabric-yardage-calculator",
+    language: "tr",
+  },
+  {
+    slug: "fabric-yardage-calculator",
+    language: "vi",
+  },
+  {
+    slug: "fabric-yardage-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "fabric-yardage-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "fancy-text-generator",
     language: "ar",
   },

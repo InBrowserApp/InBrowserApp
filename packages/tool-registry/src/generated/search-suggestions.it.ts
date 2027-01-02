@@ -2673,6 +2673,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "extruder-calibration-calculator",
   },
   {
+    category: "math",
+    name: "Calcolatore del metraggio di tessuto",
+    slug: "fabric-yardage-calculator",
+  },
+  {
     category: "text",
     name: "Generatore di scritte particolari",
     slug: "fancy-text-generator",

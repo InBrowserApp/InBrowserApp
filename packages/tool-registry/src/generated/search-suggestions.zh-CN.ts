@@ -2673,6 +2673,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "extruder-calibration-calculator",
   },
   {
+    category: "math",
+    name: "布料用量计算器",
+    slug: "fabric-yardage-calculator",
+  },
+  {
     category: "text",
     name: "花体字生成器",
     slug: "fancy-text-generator",
