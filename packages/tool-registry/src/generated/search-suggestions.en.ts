@@ -2058,6 +2058,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "depth-of-field-simulator",
   },
   {
+    category: "math",
+    name: "Desired Dough Temperature Calculator",
+    slug: "desired-dough-temperature-calculator",
+  },
+  {
     category: "geo",
     name: "Destination Point Calculator",
     slug: "destination-point-calculator",

@@ -37814,6 +37814,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "desired-dough-temperature-calculator",
+    language: "ar",
+  },
+  {
+    slug: "desired-dough-temperature-calculator",
+    language: "de",
+  },
+  {
+    slug: "desired-dough-temperature-calculator",
+    language: "en",
+  },
+  {
+    slug: "desired-dough-temperature-calculator",
+    language: "es",
+  },
+  {
+    slug: "desired-dough-temperature-calculator",
+    language: "fr",
+  },
+  {
+    slug: "desired-dough-temperature-calculator",
+    language: "he",
+  },
+  {
+    slug: "desired-dough-temperature-calculator",
+    language: "hi",
+  },
+  {
+    slug: "desired-dough-temperature-calculator",
+    language: "id",
+  },
+  {
+    slug: "desired-dough-temperature-calculator",
+    language: "it",
+  },
+  {
+    slug: "desired-dough-temperature-calculator",
+    language: "ja",
+  },
+  {
+    slug: "desired-dough-temperature-calculator",
+    language: "ko",
+  },
+  {
+    slug: "desired-dough-temperature-calculator",
+    language: "ms",
+  },
+  {
+    slug: "desired-dough-temperature-calculator",
+    language: "nl",
+  },
+  {
+    slug: "desired-dough-temperature-calculator",
+    language: "no",
+  },
+  {
+    slug: "desired-dough-temperature-calculator",
+    language: "pl",
+  },
+  {
+    slug: "desired-dough-temperature-calculator",
+    language: "pt",
+  },
+  {
+    slug: "desired-dough-temperature-calculator",
+    language: "ru",
+  },
+  {
+    slug: "desired-dough-temperature-calculator",
+    language: "sv",
+  },
+  {
+    slug: "desired-dough-temperature-calculator",
+    language: "th",
+  },
+  {
+    slug: "desired-dough-temperature-calculator",
+    language: "tr",
+  },
+  {
+    slug: "desired-dough-temperature-calculator",
+    language: "vi",
+  },
+  {
+    slug: "desired-dough-temperature-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "desired-dough-temperature-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "destination-point-calculator",
     language: "ar",
   },

@@ -2058,6 +2058,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "depth-of-field-simulator",
   },
   {
+    category: "math",
+    name: "आटे के वांछित तापमान का कैलकुलेटर (DDT)",
+    slug: "desired-dough-temperature-calculator",
+  },
+  {
     category: "geo",
     name: "गंतव्य बिंदु कैलकुलेटर",
     slug: "destination-point-calculator",

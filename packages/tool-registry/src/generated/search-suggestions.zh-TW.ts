@@ -2058,6 +2058,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "depth-of-field-simulator",
   },
   {
+    category: "math",
+    name: "麵團終溫與攪拌水溫計算機（DDT）",
+    slug: "desired-dough-temperature-calculator",
+  },
+  {
     category: "geo",
     name: "目的地座標計算機",
     slug: "destination-point-calculator",

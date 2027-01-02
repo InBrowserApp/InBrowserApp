@@ -2058,6 +2058,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "depth-of-field-simulator",
   },
   {
+    category: "math",
+    name: "Beregn vanntemperatur for ønsket deigtemperatur",
+    slug: "desired-dough-temperature-calculator",
+  },
+  {
     category: "geo",
     name: "Beregn destinasjonspunkt",
     slug: "destination-point-calculator",

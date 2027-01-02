@@ -2058,6 +2058,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "depth-of-field-simulator",
   },
   {
+    category: "math",
+    name: "목표 반죽 온도와 반죽물 온도 계산기",
+    slug: "desired-dough-temperature-calculator",
+  },
+  {
     category: "geo",
     name: "목적지 좌표 계산기",
     slug: "destination-point-calculator",

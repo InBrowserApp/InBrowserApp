@@ -2058,6 +2058,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "depth-of-field-simulator",
   },
   {
+    category: "math",
+    name: "Калькулятор температуры воды для замеса теста",
+    slug: "desired-dough-temperature-calculator",
+  },
+  {
     category: "geo",
     name: "Калькулятор точки назначения",
     slug: "destination-point-calculator",

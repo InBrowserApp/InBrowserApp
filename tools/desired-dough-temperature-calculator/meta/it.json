@@ -1,0 +1,4 @@
+{
+  "name": "Calcolatore della temperatura finale dell’impasto",
+  "description": "Calcola la temperatura dell’acqua per l’impasto di pane o pizza in °C o °F. Includi un preimpasto o usa i dati di un impasto precedente per stimare il fattore di attrito dell’impastatrice."
+}

@@ -1,0 +1,4 @@
+{
+  "name": "Desired Dough Temperature Calculator",
+  "description": "Calculate mixing water temperature for bread or pizza dough in °C or °F. Include a preferment or use a previous batch to estimate your mixer’s friction factor."
+}
