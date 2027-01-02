@@ -4443,6 +4443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lithophane-maker",
   },
   {
+    category: "science",
+    name: "LM317 저항 계산기",
+    slug: "lm317-calculator",
+  },
+  {
     category: "math",
     name: "로딩 미터 계산기 (LDM)",
     slug: "loading-meter-calculator",

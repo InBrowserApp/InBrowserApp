@@ -1,0 +1,4 @@
+{
+  "name": "LM317-Rechner",
+  "description": "Berechne R2 für die gewünschte Ausgangsspannung des LM317 oder bestimme die Spannung aus R1 und R2. Berücksichtige den Strom am ADJ-Pin und vergleiche den nächsten E24-Wert."
+}

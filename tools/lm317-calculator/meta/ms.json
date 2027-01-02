@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator LM317",
+  "description": "Cari nilai R2 untuk voltan keluaran LM317 yang dikehendaki atau kira voltan daripada R1 dan R2. Ambil kira arus pelarasan dan bandingkan dengan perintang E24 terdekat."
+}

@@ -115906,6 +115906,138 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "lm317-calculator",
+    category: "science",
+    icon: "cpu",
+    tags: [
+      "LM317 calculator",
+      "LM317 resistor calculator",
+      "adjustable voltage regulator",
+      "feedback resistor",
+      "output voltage",
+      "E24",
+      "Iadj",
+      "electronics",
+    ],
+    locales: {
+      ar: {
+        name: "حاسبة منظّم الجهد ⁦LM317⁩",
+        description:
+          "احسب ⁦R2⁩ لجهد الخرج المطلوب من ⁦LM317⁩ أو احسب الجهد من ⁦R1⁩ و⁦R2⁩. خذ تيار الضبط في الحسبان وقارن النتيجة بأقرب مقاومة قياسية من سلسلة ⁦E24⁩.",
+      },
+      de: {
+        name: "LM317-Rechner",
+        description:
+          "Berechne R2 für die gewünschte Ausgangsspannung des LM317 oder bestimme die Spannung aus R1 und R2. Berücksichtige den Strom am ADJ-Pin und vergleiche den nächsten E24-Wert.",
+      },
+      en: {
+        name: "LM317 Calculator",
+        description:
+          "Find R2 for a target LM317 output or check the voltage from R1 and R2. Include adjustment current and compare the nearest standard E24 resistor.",
+      },
+      es: {
+        name: "Calculadora del LM317",
+        description:
+          "Calcula R2 para la tensión de salida deseada del LM317 o comprueba la tensión con R1 y R2. Incluye la corriente de ajuste y compara la resistencia E24 más cercana.",
+      },
+      fr: {
+        name: "Calculateur LM317",
+        description:
+          "Calculez R2 pour la tension de sortie souhaitée du LM317 ou vérifiez la tension à partir de R1 et R2. Tenez compte du courant de réglage et comparez la résistance E24 la plus proche.",
+      },
+      he: {
+        name: "מחשבון מייצב מתח ⁦LM317⁩",
+        description:
+          "חשבו את ⁦R2⁩ למתח היציאה הרצוי של ⁦LM317⁩ או בדקו את מתח היציאה לפי ⁦R1⁩ ו־⁦R2⁩. הביאו בחשבון את זרם הכוונון והשוו לנגד התקני הקרוב ביותר מסדרת ⁦E24⁩.",
+      },
+      hi: {
+        name: "LM317 वोल्टेज रेगुलेटर कैलकुलेटर",
+        description:
+          "LM317 के वांछित आउटपुट के लिए R2 निकालें या R1 और R2 से वोल्टेज जाँचें। एडजस्टमेंट करंट को शामिल करें और निकटतम मानक E24 प्रतिरोधक से मिलने वाले आउटपुट की तुलना करें।",
+      },
+      id: {
+        name: "Kalkulator LM317",
+        description:
+          "Hitung R2 untuk tegangan keluaran target LM317 atau periksa tegangan dari R1 dan R2. Perhitungkan arus penyetelan dan bandingkan hasil dengan resistor standar E24 terdekat.",
+      },
+      it: {
+        name: "Calcolatore LM317",
+        description:
+          "Trova R2 per la tensione di uscita desiderata del LM317 o calcola la tensione da R1 e R2. Includi la corrente di regolazione e confronta il resistore E24 più vicino.",
+      },
+      ja: {
+        name: "LM317の抵抗値計算機",
+        description:
+          "LM317の目標出力電圧からR2を求めるか、R1とR2から出力電圧を計算します。調整端子電流を考慮し、最も近いE24系列の抵抗を使った場合の出力と比較できます。",
+      },
+      ko: {
+        name: "LM317 저항 계산기",
+        description:
+          "LM317 목표 출력 전압에 필요한 R2를 구하거나 R1과 R2로 출력 전압을 계산하세요. 조정 핀 전류를 반영하고 가장 가까운 E24 표준 저항을 쓸 때의 출력과 비교할 수 있습니다.",
+      },
+      ms: {
+        name: "Kalkulator LM317",
+        description:
+          "Cari nilai R2 untuk voltan keluaran LM317 yang dikehendaki atau kira voltan daripada R1 dan R2. Ambil kira arus pelarasan dan bandingkan dengan perintang E24 terdekat.",
+      },
+      nl: {
+        name: "LM317-calculator",
+        description:
+          "Bereken R2 voor de gewenste uitgangsspanning van de LM317 of bepaal de spanning uit R1 en R2. Houd rekening met de stroom uit ADJ en vergelijk de dichtstbijzijnde E24-waarde.",
+      },
+      no: {
+        name: "LM317-kalkulator",
+        description:
+          "Beregn R2 for ønsket utgangsspenning fra LM317 eller finn spenningen ut fra R1 og R2. Ta med strømmen fra ADJ og sammenlign med nærmeste E24-motstand.",
+      },
+      pl: {
+        name: "Kalkulator LM317",
+        description:
+          "Dobierz R2 do żądanego napięcia wyjściowego stabilizatora LM317 lub oblicz napięcie na podstawie R1 i R2. Uwzględnij prąd wyprowadzenia ADJ i porównaj najbliższą wartość z szeregu E24.",
+      },
+      pt: {
+        name: "Calculadora do LM317",
+        description:
+          "Encontre R2 para a tensão de saída desejada do LM317 ou calcule a tensão a partir de R1 e R2. Inclua a corrente de ajuste e compare o resistor E24 mais próximo.",
+      },
+      ru: {
+        name: "Калькулятор LM317",
+        description:
+          "Подберите R2 для нужного выходного напряжения LM317 или рассчитайте напряжение по R1 и R2. Учтите ток вывода ADJ и сравните результат с ближайшим номиналом E24.",
+      },
+      sv: {
+        name: "LM317-kalkylator",
+        description:
+          "Beräkna R2 för önskad utspänning från LM317 eller bestäm spänningen utifrån R1 och R2. Ta med strömmen från ADJ och jämför med närmaste E24-motstånd.",
+      },
+      th: {
+        name: "เครื่องคำนวณตัวต้านทาน LM317",
+        description:
+          "หา R2 ตามแรงดันเอาต์พุตเป้าหมายของ LM317 หรือคำนวณแรงดันจาก R1 และ R2 โดยรวมกระแสขา ADJ และเปรียบเทียบกับค่าตัวต้านทานมาตรฐาน E24 ที่ใกล้ที่สุด",
+      },
+      tr: {
+        name: "LM317 hesaplama",
+        description:
+          "LM317 için hedef çıkış gerilimine göre R2 değerini veya R1 ve R2 ile çıkış gerilimini hesaplayın. Ayar akımını hesaba katın ve en yakın E24 direnciyle sonucu karşılaştırın.",
+      },
+      vi: {
+        name: "Máy tính điện trở LM317",
+        description:
+          "Tìm R2 theo điện áp đầu ra mong muốn của LM317 hoặc tính điện áp từ R1 và R2. Tính cả dòng điện chân ADJ và so sánh với điện trở chuẩn E24 gần nhất.",
+      },
+      "zh-CN": {
+        name: "LM317 稳压器电阻计算器",
+        description:
+          "根据 LM317 的目标输出电压求 R2，或用 R1 和 R2 计算输出电压。可计入调整端电流，并比较采用最接近的 E24 标准阻值时的输出。",
+      },
+      "zh-TW": {
+        name: "LM317 穩壓器電阻計算機",
+        description:
+          "依 LM317 的目標輸出電壓求出 R2，或用 R1 和 R2 計算輸出電壓。可納入調整腳電流，並比較採用最接近的 E24 標準阻值時的輸出。",
+      },
+    },
+  },
+  {
     slug: "loading-meter-calculator",
     category: "math",
     icon: "layers",

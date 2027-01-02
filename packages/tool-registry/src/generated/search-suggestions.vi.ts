@@ -4443,6 +4443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lithophane-maker",
   },
   {
+    category: "science",
+    name: "Máy tính điện trở LM317",
+    slug: "lm317-calculator",
+  },
+  {
     category: "math",
     name: "Công cụ tính mét xếp hàng (LDM)",
     slug: "loading-meter-calculator",

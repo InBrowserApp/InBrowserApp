@@ -1,0 +1,4 @@
+{
+  "name": "Kalkulator LM317",
+  "description": "Hitung R2 untuk tegangan keluaran target LM317 atau periksa tegangan dari R1 dan R2. Perhitungkan arus penyetelan dan bandingkan hasil dengan resistor standar E24 terdekat."
+}

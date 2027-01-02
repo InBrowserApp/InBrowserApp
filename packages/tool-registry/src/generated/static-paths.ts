@@ -81698,6 +81698,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "lm317-calculator",
+    language: "ar",
+  },
+  {
+    slug: "lm317-calculator",
+    language: "de",
+  },
+  {
+    slug: "lm317-calculator",
+    language: "en",
+  },
+  {
+    slug: "lm317-calculator",
+    language: "es",
+  },
+  {
+    slug: "lm317-calculator",
+    language: "fr",
+  },
+  {
+    slug: "lm317-calculator",
+    language: "he",
+  },
+  {
+    slug: "lm317-calculator",
+    language: "hi",
+  },
+  {
+    slug: "lm317-calculator",
+    language: "id",
+  },
+  {
+    slug: "lm317-calculator",
+    language: "it",
+  },
+  {
+    slug: "lm317-calculator",
+    language: "ja",
+  },
+  {
+    slug: "lm317-calculator",
+    language: "ko",
+  },
+  {
+    slug: "lm317-calculator",
+    language: "ms",
+  },
+  {
+    slug: "lm317-calculator",
+    language: "nl",
+  },
+  {
+    slug: "lm317-calculator",
+    language: "no",
+  },
+  {
+    slug: "lm317-calculator",
+    language: "pl",
+  },
+  {
+    slug: "lm317-calculator",
+    language: "pt",
+  },
+  {
+    slug: "lm317-calculator",
+    language: "ru",
+  },
+  {
+    slug: "lm317-calculator",
+    language: "sv",
+  },
+  {
+    slug: "lm317-calculator",
+    language: "th",
+  },
+  {
+    slug: "lm317-calculator",
+    language: "tr",
+  },
+  {
+    slug: "lm317-calculator",
+    language: "vi",
+  },
+  {
+    slug: "lm317-calculator",
+    language: "zh-CN",
+  },
+  {
+    slug: "lm317-calculator",
+    language: "zh-TW",
+  },
+  {
     slug: "loading-meter-calculator",
     language: "ar",
   },

@@ -895,6 +895,7 @@
     "@tool/list-randomizer": "workspace:*",
     "@tool/list-to-regex": "workspace:*",
     "@tool/lithophane-maker": "workspace:*",
+    "@tool/lm317-calculator": "workspace:*",
     "@tool/loading-meter-calculator": "workspace:*",
     "@tool/loan-amortization-calculator": "workspace:*",
     "@tool/loan-apr-calculator": "workspace:*",

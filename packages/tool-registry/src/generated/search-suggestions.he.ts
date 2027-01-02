@@ -4443,6 +4443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lithophane-maker",
   },
   {
+    category: "science",
+    name: "מחשבון מייצב מתח ⁦LM317⁩",
+    slug: "lm317-calculator",
+  },
+  {
     category: "math",
     name: "מחשבון מטרי העמסה (LDM)",
     slug: "loading-meter-calculator",

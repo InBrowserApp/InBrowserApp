@@ -4443,6 +4443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lithophane-maker",
   },
   {
+    category: "science",
+    name: "Calculadora do LM317",
+    slug: "lm317-calculator",
+  },
+  {
     category: "math",
     name: "Calculadora de metros de carga (LDM)",
     slug: "loading-meter-calculator",

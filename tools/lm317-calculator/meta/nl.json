@@ -1,0 +1,4 @@
+{
+  "name": "LM317-calculator",
+  "description": "Bereken R2 voor de gewenste uitgangsspanning van de LM317 of bepaal de spanning uit R1 en R2. Houd rekening met de stroom uit ADJ en vergelijk de dichtstbijzijnde E24-waarde."
+}

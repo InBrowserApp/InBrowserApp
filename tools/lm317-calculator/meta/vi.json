@@ -1,0 +1,4 @@
+{
+  "name": "Máy tính điện trở LM317",
+  "description": "Tìm R2 theo điện áp đầu ra mong muốn của LM317 hoặc tính điện áp từ R1 và R2. Tính cả dòng điện chân ADJ và so sánh với điện trở chuẩn E24 gần nhất."
+}

@@ -4443,6 +4443,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "lithophane-maker",
   },
   {
+    category: "science",
+    name: "LM317 वोल्टेज रेगुलेटर कैलकुलेटर",
+    slug: "lm317-calculator",
+  },
+  {
     category: "math",
     name: "लोडिंग मीटर कैलकुलेटर (LDM)",
     slug: "loading-meter-calculator",
