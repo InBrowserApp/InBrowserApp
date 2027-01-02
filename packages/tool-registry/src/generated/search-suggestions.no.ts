@@ -3418,6 +3418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "heat-index-calculator",
   },
   {
+    category: "science",
+    name: "Beregn kjøleribbe",
+    slug: "heat-sink-calculator",
+  },
+  {
     category: "diagram",
     name: "Lag varmekart",
     slug: "heatmap-maker",

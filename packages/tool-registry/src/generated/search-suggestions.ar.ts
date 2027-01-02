@@ -3418,6 +3418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "heat-index-calculator",
   },
   {
+    category: "science",
+    name: "حاسبة المقاومة الحرارية للمشتت الحراري",
+    slug: "heat-sink-calculator",
+  },
+  {
     category: "diagram",
     name: "إنشاء خريطة حرارية",
     slug: "heatmap-maker",

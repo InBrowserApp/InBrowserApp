@@ -3418,6 +3418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "heat-index-calculator",
   },
   {
+    category: "science",
+    name: "Soğutucu ısıl direnci hesaplama",
+    slug: "heat-sink-calculator",
+  },
+  {
     category: "diagram",
     name: "Isı Haritası Oluşturucu",
     slug: "heatmap-maker",

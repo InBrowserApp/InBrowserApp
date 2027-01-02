@@ -1,0 +1,4 @@
+{
+  "name": "Kühlkörper berechnen",
+  "description": "Berechne den maximalen Wärmewiderstand eines Kühlkörpers in °C/W für einen Leistungshalbleiter. Schätze die Sperrschichttemperatur und die Temperaturreserve bei konstanter Last."
+}

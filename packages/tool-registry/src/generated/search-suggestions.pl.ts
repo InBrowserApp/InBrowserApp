@@ -3418,6 +3418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "heat-index-calculator",
   },
   {
+    category: "science",
+    name: "Kalkulator doboru radiatora",
+    slug: "heat-sink-calculator",
+  },
+  {
     category: "diagram",
     name: "Generator map cieplnych",
     slug: "heatmap-maker",

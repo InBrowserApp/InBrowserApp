@@ -3418,6 +3418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "heat-index-calculator",
   },
   {
+    category: "science",
+    name: "散熱器熱阻計算機",
+    slug: "heat-sink-calculator",
+  },
+  {
     category: "diagram",
     name: "熱圖產生器",
     slug: "heatmap-maker",

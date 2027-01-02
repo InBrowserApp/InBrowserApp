@@ -3418,6 +3418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "heat-index-calculator",
   },
   {
+    category: "science",
+    name: "Calcolatore per dissipatori di calore",
+    slug: "heat-sink-calculator",
+  },
+  {
     category: "diagram",
     name: "Generatore di mappe di calore",
     slug: "heatmap-maker",

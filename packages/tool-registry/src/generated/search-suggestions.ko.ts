@@ -3418,6 +3418,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "heat-index-calculator",
   },
   {
+    category: "science",
+    name: "방열판 열저항 계산기",
+    slug: "heat-sink-calculator",
+  },
+  {
     category: "diagram",
     name: "히트맵 만들기",
     slug: "heatmap-maker",

@@ -1,0 +1,4 @@
+{
+  "name": "Heat Sink Calculator",
+  "description": "Find the maximum heat sink thermal resistance in °C/W for a power device. Estimate junction temperature and margin with a candidate heat sink under steady load."
+}

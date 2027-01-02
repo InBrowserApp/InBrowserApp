@@ -1,0 +1,4 @@
+{
+  "name": "Beregn kjøleribbe",
+  "description": "Beregn høyeste tillatte termiske motstand i °C/W for en kjøleribbe til en effekthalvleder. Anslå overgangstemperatur og margin ved konstant belastning for en valgt kjøleribbe."
+}
