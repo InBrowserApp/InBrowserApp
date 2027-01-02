@@ -5657,6 +5657,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "amazon-order-history-analyzer",
+    category: "spreadsheet",
+    secondaryCategories: ["finance"],
+    icon: "receipt-text",
+    tags: [
+      "Amazon order history analyzer",
+      "Amazon spending calculator",
+      "Amazon purchases",
+      "Retail.OrderHistory.1.csv",
+      "Order History.csv",
+      "monthly spending",
+      "yearly spending",
+      "Total Owed",
+    ],
+    locales: {
+      ar: {
+        name: "تحليل سجل طلبات أمازون",
+        description:
+          "اعرف قيمة طلباتك من أمازون حسب السنة والشهر. افتح ملف CSV على جهازك لمقارنة إجمالي قيمة الطلبات وعددها وأكبر طلب بكل عملة.",
+      },
+      de: {
+        name: "Amazon-Bestellverlauf auswerten",
+        description:
+          "Prüfe deine Amazon-Ausgaben nach Jahr und Monat. Vergleiche Bestellwert vor Erstattungen, Anzahl und größte Bestellung je Währung direkt im Browser mit deiner CSV-Datei.",
+      },
+      en: {
+        name: "Amazon Order History Analyzer",
+        description:
+          "See how much you ordered on Amazon by year and month. Import a retail order CSV locally to compare gross spending, order counts and largest orders by currency.",
+      },
+      es: {
+        name: "Analizador del historial de pedidos de Amazon",
+        description:
+          "Consulta el importe de tus pedidos de Amazon por año y mes. Analiza el CSV en tu navegador y compara el importe bruto, el número de pedidos y el pedido de mayor importe por moneda.",
+      },
+      fr: {
+        name: "Analyse de l’historique des commandes Amazon",
+        description:
+          "Consultez vos achats Amazon par année et par mois. Analysez le CSV dans votre navigateur pour comparer le montant brut, le nombre de commandes et la plus grosse commande par devise.",
+      },
+      he: {
+        name: "ניתוח היסטוריית ההזמנות באמזון",
+        description:
+          "בדקו כמה הזמנתם באמזון בכל שנה וחודש. פתחו קובץ CSV במכשיר שלכם והשוו את שווי ההזמנות הכולל, מספר ההזמנות וההזמנה הגדולה ביותר בכל מטבע.",
+      },
+      hi: {
+        name: "Amazon ऑर्डर हिस्ट्री का विश्लेषण",
+        description:
+          "देखें कि आपने हर साल और महीने Amazon पर कितने के ऑर्डर किए। अपने डिवाइस पर CSV खोलें और हर मुद्रा में ऑर्डर की कुल रकम, संख्या और सबसे बड़े ऑर्डर की तुलना करें।",
+      },
+      id: {
+        name: "Analisis Riwayat Pesanan Amazon",
+        description:
+          "Lihat nilai pesanan Amazon per tahun dan bulan. Buka CSV pesanan ritel di perangkat Anda untuk membandingkan total nilai pesanan, jumlah pesanan, dan pesanan terbesar per mata uang.",
+      },
+      it: {
+        name: "Analisi della cronologia ordini Amazon",
+        description:
+          "Consulta la spesa su Amazon per anno e mese. Analizza il CSV nel browser e confronta l’importo lordo, il numero di ordini e l’ordine di maggior valore per valuta.",
+      },
+      ja: {
+        name: "Amazon注文履歴分析ツール",
+        description:
+          "Amazonでいくら使ったかを年別・月別に確認。商品注文履歴のCSVを端末内で読み込み、個別の返金を差し引く前の注文総額、注文件数、1件あたりの最高額を通貨別に比較できます。",
+      },
+      ko: {
+        name: "아마존 주문 내역 분석기",
+        description:
+          "아마존 주문 금액을 연도별, 월별로 확인하세요. 기기에서 상품 주문 내역 CSV를 불러와 별도 환불을 차감하기 전의 총주문액, 주문 건수, 최대 주문 금액을 통화별로 비교할 수 있습니다.",
+      },
+      ms: {
+        name: "Analisis Sejarah Pesanan Amazon",
+        description:
+          "Semak nilai pesanan Amazon mengikut tahun dan bulan. Buka CSV pesanan runcit pada peranti anda untuk membandingkan nilai kasar, bilangan pesanan dan pesanan terbesar bagi setiap mata wang.",
+      },
+      nl: {
+        name: "Amazon-bestelgeschiedenis analyseren",
+        description:
+          "Bekijk je Amazon-uitgaven per jaar en maand. Lees je bestelgegevens lokaal in als CSV en vergelijk per valuta de brutowaarde, het aantal bestellingen en de grootste bestelling.",
+      },
+      no: {
+        name: "Analyser Amazon-bestillinger",
+        description:
+          "Se hvor mye du har bestilt for på Amazon per år og måned. Les inn en CSV-fil lokalt og sammenlign brutto bestillingsverdi, antall bestillinger og største bestilling per valuta.",
+      },
+      pl: {
+        name: "Analiza historii zamówień Amazon",
+        description:
+          "Sprawdź wydatki na Amazonie według lat i miesięcy. Wczytaj lokalnie plik CSV i porównaj wartość zamówień przed zwrotami, liczbę zamówień i największe zamówienie w każdej walucie.",
+      },
+      pt: {
+        name: "Analisador do histórico de pedidos da Amazon",
+        description:
+          "Veja quanto você gastou na Amazon por ano e mês. Analise o CSV no navegador e compare o valor bruto, a quantidade de pedidos e o maior pedido em cada moeda.",
+      },
+      ru: {
+        name: "Анализ истории заказов Amazon",
+        description:
+          "Посмотрите расходы на Amazon по годам и месяцам. Загрузите CSV в браузере и сравните по каждой валюте сумму до возвратов, число заказов и самый крупный заказ.",
+      },
+      sv: {
+        name: "Analysera Amazon-beställningar",
+        description:
+          "Se hur mycket du har beställt för på Amazon per år och månad. Läs in en CSV-fil lokalt och jämför totalt ordervärde före återbetalningar, antal beställningar och största beställning per valuta.",
+      },
+      th: {
+        name: "วิเคราะห์ประวัติคำสั่งซื้อ Amazon",
+        description:
+          "ดูยอดสั่งซื้อบน Amazon รายปีและรายเดือน เปิดไฟล์ CSV ในเบราว์เซอร์เพื่อเปรียบเทียบยอดรวมก่อนหักเงินคืน จำนวนคำสั่งซื้อ และยอดสั่งซื้อสูงสุดแยกตามสกุลเงิน",
+      },
+      tr: {
+        name: "Amazon sipariş geçmişi analizi",
+        description:
+          "Amazon harcamalarınızı yıl ve ay bazında inceleyin. Sipariş CSV dosyasını tarayıcınızda analiz ederek brüt tutarı, sipariş sayısını ve en yüksek sipariş tutarını para birimine göre karşılaştırın.",
+      },
+      vi: {
+        name: "Phân tích lịch sử đơn hàng Amazon",
+        description:
+          "Xem số tiền đã đặt hàng trên Amazon theo năm và tháng. Mở tệp CSV ngay trong trình duyệt để so sánh tổng giá trị trước hoàn tiền, số đơn và giá trị đơn lớn nhất theo từng loại tiền.",
+      },
+      "zh-CN": {
+        name: "亚马逊订单记录分析工具",
+        description:
+          "按年、按月查看 Amazon 购物金额。在本地导入零售订单 CSV 文件，分币种比较未扣除单独退款的订单总额、订单数和最大单笔金额。",
+      },
+      "zh-TW": {
+        name: "Amazon 訂單紀錄分析工具",
+        description:
+          "依年、月查看 Amazon 購物金額。在裝置上匯入零售訂單 CSV 檔，依幣別比較尚未扣除個別退款的訂單總額、訂單筆數及最高單筆金額。",
+      },
+    },
+  },
+  {
     slug: "android-app-bundle-viewer",
     category: "developer",
     icon: "box",

@@ -1,0 +1,4 @@
+{
+  "name": "Amazon sipariş geçmişi analizi",
+  "description": "Amazon harcamalarınızı yıl ve ay bazında inceleyin. Sipariş CSV dosyasını tarayıcınızda analiz ederek brüt tutarı, sipariş sayısını ve en yüksek sipariş tutarını para birimine göre karşılaştırın."
+}

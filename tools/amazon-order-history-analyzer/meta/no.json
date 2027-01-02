@@ -1,0 +1,4 @@
+{
+  "name": "Analyser Amazon-bestillinger",
+  "description": "Se hvor mye du har bestilt for på Amazon per år og måned. Les inn en CSV-fil lokalt og sammenlign brutto bestillingsverdi, antall bestillinger og største bestilling per valuta."
+}

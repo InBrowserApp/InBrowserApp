@@ -1,0 +1,4 @@
+{
+  "name": "Analisi della cronologia ordini Amazon",
+  "description": "Consulta la spesa su Amazon per anno e mese. Analizza il CSV nel browser e confronta l’importo lordo, il numero di ordini e l’ordine di maggior valore per valuta."
+}

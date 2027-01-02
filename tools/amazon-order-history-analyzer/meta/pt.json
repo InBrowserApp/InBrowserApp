@@ -1,0 +1,4 @@
+{
+  "name": "Analisador do histórico de pedidos da Amazon",
+  "description": "Veja quanto você gastou na Amazon por ano e mês. Analise o CSV no navegador e compare o valor bruto, a quantidade de pedidos e o maior pedido em cada moeda."
+}

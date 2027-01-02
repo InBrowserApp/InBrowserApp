@@ -1,0 +1,4 @@
+{
+  "name": "Analizador del historial de pedidos de Amazon",
+  "description": "Consulta el importe de tus pedidos de Amazon por año y mes. Analiza el CSV en tu navegador y compara el importe bruto, el número de pedidos y el pedido de mayor importe por moneda."
+}
