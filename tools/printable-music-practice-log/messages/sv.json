@@ -1,6 +1,6 @@
 {
   "items": "Stycken och övningar (valfritt)",
-  "hint": "En uppgift per rad. Lämna fältet tomt för att fylla i för hand.",
+  "hint": "Högst 6 rader med upp till 28 tecken per rad. Lämna fältet tomt för att fylla i för hand.",
   "many": "Fyll i högst sex rader.",
   "long": "Använd högst 28 tecken per uppgift.",
   "example": "Läs in exempel",

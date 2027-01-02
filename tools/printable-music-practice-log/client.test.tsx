@@ -65,3 +65,16 @@ it("renders a keyboard-scrollable preview before hydration", () => {
   expect(html).toContain('tabindex="0"')
   expect(html).not.toContain("music-practice-print")
 })
+
+it("keeps bar ranges in reading order after editing RTL assignments", () => {
+  const sample = "تمرين\nالموازير \u20669–16\u2069"
+  const view = render(
+    <MusicPracticeLog lang="ar" messages={{ ...m, sample }} />
+  )
+  click(m.example)
+  change(m.items, "تمرين جديد\nالموازير 9–16\nتدريب ٣ - ٥")
+  for (const sheet of [view.container, portal()!]) {
+    expect(sheet.textContent).toContain("\u20669–16\u2069")
+    expect(sheet.textContent).toContain("\u2066٣ - ٥\u2069")
+  }
+})

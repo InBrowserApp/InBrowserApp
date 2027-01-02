@@ -1,6 +1,6 @@
 {
   "items": "Stücke und Übungen (optional)",
-  "hint": "Ein Eintrag pro Zeile. Lass das Feld leer, wenn du die Liste von Hand ausfüllen möchtest.",
+  "hint": "Bis zu 6 Zeilen mit je 28 Zeichen. Zum Ausfüllen von Hand leer lassen.",
   "many": "Fülle höchstens sechs Zeilen aus.",
   "long": "Verwende höchstens 28 Zeichen pro Eintrag.",
   "example": "Beispiel laden",

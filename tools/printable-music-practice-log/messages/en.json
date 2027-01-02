@@ -1,6 +1,6 @@
 {
   "items": "Pieces and exercises (optional)",
-  "hint": "One item per line. Leave blank to fill in by hand.",
+  "hint": "Up to 6 lines of 28 characters each. Leave blank to fill in by hand.",
   "many": "Use up to six nonempty lines.",
   "long": "Use no more than 28 characters per item.",
   "example": "Load example",

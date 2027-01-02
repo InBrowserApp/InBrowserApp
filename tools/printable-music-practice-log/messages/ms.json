@@ -1,6 +1,6 @@
 {
   "items": "Lagu dan latihan (pilihan)",
-  "hint": "Masukkan satu perkara setiap baris. Biarkan kosong untuk diisi dengan tulisan tangan.",
+  "hint": "Maksimum 6 baris dengan 28 aksara setiap baris. Biarkan kosong untuk diisi dengan tulisan tangan.",
   "many": "Isi sehingga enam baris. Baris kosong tidak dikira.",
   "long": "Gunakan maksimum 28 aksara bagi setiap perkara.",
   "example": "Muatkan contoh",

@@ -1,6 +1,6 @@
 {
   "items": "Brani ed esercizi (facoltativi)",
-  "hint": "Una voce per riga. Lascia vuoto l’elenco per compilarlo a mano.",
+  "hint": "Fino a 6 righe di 28 caratteri ciascuna. Lascia vuoto l’elenco per compilarlo a mano.",
   "many": "Inserisci al massimo sei righe non vuote.",
   "long": "Usa al massimo 28 caratteri per voce.",
   "example": "Carica esempio",

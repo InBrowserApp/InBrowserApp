@@ -1,6 +1,6 @@
 {
   "items": "Parçalar ve alıştırmalar (isteğe bağlı)",
-  "hint": "Her satıra bir öğe yazın. Elle doldurmak için listeyi boş bırakın.",
+  "hint": "En fazla 6 satır ve satır başına 28 karakter. Elle doldurmak için listeyi boş bırakın.",
   "many": "En fazla altı satırı doldurun.",
   "long": "Her satırda en fazla 28 karakter kullanın.",
   "example": "Örnek yükle",

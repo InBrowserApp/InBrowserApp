@@ -1,6 +1,6 @@
 {
   "items": "Piezas y ejercicios (opcional)",
-  "hint": "Una entrada por línea. Deja la lista en blanco para rellenarla a mano.",
+  "hint": "Hasta 6 líneas de 28 caracteres cada una. Deja la lista en blanco para rellenarla a mano.",
   "many": "Usa hasta seis líneas con contenido.",
   "long": "Usa un máximo de 28 caracteres por entrada.",
   "example": "Cargar ejemplo",

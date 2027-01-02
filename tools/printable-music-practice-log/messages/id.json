@@ -1,6 +1,6 @@
 {
   "items": "Lagu dan latihan (opsional)",
-  "hint": "Satu materi per baris. Kosongkan untuk diisi dengan tangan.",
+  "hint": "Maksimal 6 baris, masing-masing hingga 28 karakter. Kosongkan untuk diisi dengan tangan.",
   "many": "Isi maksimal enam baris. Baris kosong tidak dihitung.",
   "long": "Gunakan maksimal 28 karakter per materi.",
   "example": "Muat contoh",

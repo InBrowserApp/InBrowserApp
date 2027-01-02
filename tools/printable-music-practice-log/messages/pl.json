@@ -1,6 +1,6 @@
 {
   "items": "Utwory i ćwiczenia (opcjonalnie)",
-  "hint": "Wpisz jedno zadanie w każdym wierszu. Zostaw puste pole, aby uzupełnić tabelę ręcznie.",
+  "hint": "Do 6 wierszy po maksymalnie 28 znaków. Zostaw puste pole, aby uzupełnić tabelę ręcznie.",
   "many": "Wypełnij najwyżej sześć wierszy.",
   "long": "Każdy wpis może mieć najwyżej 28 znaków.",
   "example": "Wczytaj przykład",

@@ -1,6 +1,6 @@
 {
   "items": "Stukken en oefeningen (optioneel)",
-  "hint": "Eén onderdeel per regel. Laat het veld leeg om het schema met de hand in te vullen.",
+  "hint": "Maximaal 6 regels van elk 28 tekens. Laat het veld leeg om het schema met de hand in te vullen.",
   "many": "Vul maximaal zes regels in.",
   "long": "Gebruik maximaal 28 tekens per onderdeel.",
   "example": "Voorbeeld laden",

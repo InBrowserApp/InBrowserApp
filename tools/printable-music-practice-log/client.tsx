@@ -10,6 +10,7 @@ export type Messages = typeof english
 const select =
   "h-11 w-full min-w-0 rounded-lg border border-input bg-background px-2 text-base font-normal dark:scheme-dark"
 
+const days = Array.from({ length: 7 }, (_, i) => Date.UTC(2024, 0, 1 + i))
 export default function MusicPracticeLog({
   lang,
   messages: m,
@@ -26,11 +27,12 @@ export default function MusicPracticeLog({
     new Intl.DateTimeFormat(lang, { weekday, timeZone: "UTC" }).format
   const short = day("short")
   const long = day("long")
-  const days = Array.from({ length: 7 }, (_, i) => Date.UTC(2024, 0, 1 + i))
+  const week = [...days.slice(first), ...days.slice(0, first)]
   const [text, setText] = useState("")
   const input = useRef<HTMLTextAreaElement>(null)
   const hint = useId()
   const names = text
+    .replace(/\p{Bidi_Control}/gu, "")
     .split("\n")
     .map((s) => s.trim())
     .filter((line) => /[^\s\p{Default_Ignorable_Code_Point}]/u.test(line))
@@ -64,8 +66,7 @@ export default function MusicPracticeLog({
             <tr>
               <th scope="col">{m.item}</th>
               <th scope="col">{m.tempo}</th>
-              {days.map((_, i) => {
-                const date = days[(first + i) % 7]!
+              {week.map((date) => {
                 return (
                   <th scope="col" key={date} aria-label={long(date)}>
                     {short(date)}
@@ -78,7 +79,12 @@ export default function MusicPracticeLog({
             {Array.from({ length: 6 }, (_, i) => (
               <tr key={i}>
                 <th scope="row">
-                  <bdi>{names[i]}</bdi>
+                  <bdi>
+                    {names[i]?.replace(
+                      /\p{Nd}+ *[–—-] *\p{Nd}+/gu,
+                      "\u2066$&\u2069"
+                    )}
+                  </bdi>
                 </th>
                 <td />
                 {days.map((d) => (
@@ -138,9 +144,7 @@ export default function MusicPracticeLog({
             rows={4}
             className="field-sizing-fixed min-h-24 md:text-base"
             value={text}
-            onChange={(e) =>
-              setText(e.target.value.replace(/\p{Bidi_Control}/gu, ""))
-            }
+            onChange={(e) => setText(e.target.value)}
             aria-invalid={!!error}
             aria-describedby={hint}
           />

@@ -1,6 +1,6 @@
 {
   "items": "Stykker og øvelser (valgfritt)",
-  "hint": "Én oppgave per linje. La feltet stå tomt for å fylle ut for hånd.",
+  "hint": "Opptil 6 linjer med maks 28 tegn per linje. La feltet stå tomt for å fylle ut for hånd.",
   "many": "Fyll ut høyst seks linjer.",
   "long": "Bruk høyst 28 tegn per oppgave.",
   "example": "Last inn eksempel",

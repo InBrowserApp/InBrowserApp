@@ -1,6 +1,6 @@
 {
   "items": "Tác phẩm và bài tập (không bắt buộc)",
-  "hint": "Mỗi dòng một mục. Để trống nếu muốn viết tay.",
+  "hint": "Tối đa 6 dòng, mỗi dòng không quá 28 ký tự. Để trống nếu muốn viết tay.",
   "many": "Nhập tối đa 6 dòng, không tính dòng trống.",
   "long": "Mỗi mục tối đa 28 ký tự.",
   "example": "Tải ví dụ",

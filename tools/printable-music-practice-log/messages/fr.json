@@ -1,6 +1,6 @@
 {
   "items": "Morceaux et exercices (facultatif)",
-  "hint": "Une entrée par ligne. Laissez la liste vide pour la remplir à la main.",
+  "hint": "Jusqu’à 6 lignes de 28 caractères chacune. Laissez la liste vide pour la remplir à la main.",
   "many": "Utilisez au maximum six lignes non vides.",
   "long": "Limitez chaque entrée à 28 caractères.",
   "example": "Charger l’exemple",
