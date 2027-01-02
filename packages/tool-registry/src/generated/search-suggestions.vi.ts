@@ -2038,6 +2038,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "deck-board-calculator",
   },
   {
+    category: "document",
+    name: "Chuyển hội thoại DeepSeek sang Markdown",
+    slug: "deepseek-to-markdown",
+  },
+  {
     category: "web",
     name: "Tính độ lệch màu Delta E 2000 hàng loạt",
     slug: "delta-e-2000-calculator",

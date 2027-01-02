@@ -1,0 +1,4 @@
+{
+  "name": "DeepSeek to Markdown",
+  "description": "Convert your DeepSeek chat history ZIP or JSON to Markdown locally. Search by title, copy a conversation or download all readable chats as individual .md files."
+}

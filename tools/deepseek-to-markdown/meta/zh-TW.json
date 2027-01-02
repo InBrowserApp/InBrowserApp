@@ -1,0 +1,4 @@
+{
+  "name": "DeepSeek 對話轉 Markdown",
+  "description": "在本機將 DeepSeek 匯出的 ZIP 或 JSON 聊天記錄轉成 Markdown。依標題搜尋、複製單筆對話，或一次下載所有可讀取的對話，每筆各存成一個 .md 檔。"
+}

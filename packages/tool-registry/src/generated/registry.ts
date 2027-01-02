@@ -55154,6 +55154,148 @@ export const toolRegistry: readonly ToolRegistryEntry[] = [
     ],
   },
   {
+    slug: "deepseek-to-markdown",
+    category: "document",
+    secondaryCategories: ["text"],
+    icon: "messages-square",
+    tags: [
+      "DeepSeek to Markdown",
+      "DeepSeek export",
+      "conversations.json",
+      "chat history",
+      "Obsidian",
+      "deepseek chat_sessions",
+      "ZIP",
+      "transcript",
+      "MD",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل محادثات DeepSeek إلى Markdown",
+        description:
+          "حوّل سجل محادثات DeepSeek من ZIP أو JSON إلى Markdown على جهازك. ابحث بالعنوان وانسخ محادثة أو نزّل كل المحادثات المقروءة في ملفات .md منفصلة.",
+      },
+      de: {
+        name: "DeepSeek in Markdown umwandeln",
+        description:
+          "Wandle deinen DeepSeek-Chatverlauf aus ZIP oder JSON lokal in Markdown um. Suche nach Titeln, kopiere einen Chat oder lade alle lesbaren Chats als einzelne .md-Dateien herunter.",
+      },
+      en: {
+        name: "DeepSeek to Markdown",
+        description:
+          "Convert your DeepSeek chat history ZIP or JSON to Markdown locally. Search by title, copy a conversation or download all readable chats as individual .md files.",
+      },
+      es: {
+        name: "Conversaciones de DeepSeek a Markdown",
+        description:
+          "Convierte tu historial de DeepSeek en ZIP o JSON a Markdown en tu navegador. Busca por título, copia una conversación o descarga cada conversación legible en un archivo .md.",
+      },
+      fr: {
+        name: "Convertir les conversations DeepSeek en Markdown",
+        description:
+          "Convertissez votre historique DeepSeek (ZIP ou JSON) en Markdown dans votre navigateur. Recherchez par titre, copiez une conversation ou téléchargez un fichier .md par conversation lisible.",
+      },
+      he: {
+        name: "המרת שיחות DeepSeek ל־Markdown",
+        description:
+          "המירו את היסטוריית השיחות של DeepSeek מקובץ ZIP או JSON ל־Markdown במכשיר שלכם. חפשו לפי כותרת, העתיקו שיחה או הורידו את כל השיחות הקריאות כקובצי .md נפרדים.",
+      },
+      hi: {
+        name: "DeepSeek चैट से Markdown",
+        description:
+          "अपने डिवाइस पर DeepSeek चैट हिस्ट्री की ZIP या JSON फ़ाइल को Markdown में बदलें। शीर्षक से खोजें, एक बातचीत कॉपी करें या सभी पढ़ने योग्य बातचीत अलग-अलग .md फ़ाइलों में डाउनलोड करें।",
+      },
+      id: {
+        name: "DeepSeek ke Markdown",
+        description:
+          "Ubah riwayat percakapan DeepSeek dari ZIP atau JSON ke Markdown di perangkat Anda. Cari berdasarkan judul, salin percakapan, atau unduh semua percakapan yang terbaca sebagai file .md terpisah.",
+      },
+      it: {
+        name: "Da DeepSeek a Markdown",
+        description:
+          "Converti la cronologia di DeepSeek da ZIP o JSON a Markdown nel browser. Cerca per titolo, copia una conversazione o scarica un file .md per ogni conversazione leggibile.",
+      },
+      ja: {
+        name: "DeepSeek の会話を Markdown に変換",
+        description:
+          "DeepSeek のチャット履歴を ZIP または JSON から端末内で Markdown に変換。タイトルで検索して会話をコピーしたり、読み取れる全ての会話を個別の .md ファイルとしてまとめてダウンロードしたりできます。",
+      },
+      ko: {
+        name: "DeepSeek 대화를 Markdown으로 변환",
+        description:
+          "DeepSeek 채팅 기록 ZIP 또는 JSON을 기기에서 Markdown으로 변환하세요. 제목으로 검색해 대화를 복사하거나 읽을 수 있는 모든 대화를 각각의 .md 파일로 한꺼번에 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "DeepSeek ke Markdown",
+        description:
+          "Tukar sejarah perbualan DeepSeek daripada ZIP atau JSON kepada Markdown pada peranti anda. Cari mengikut tajuk, salin perbualan atau muat turun semua perbualan yang boleh dibaca sebagai fail .md berasingan.",
+      },
+      nl: {
+        name: "DeepSeek naar Markdown",
+        description:
+          "Zet je DeepSeek-chatgeschiedenis uit een ZIP- of JSON-bestand lokaal om naar Markdown. Zoek op titel, kopieer een gesprek of download alle leesbare chats als losse .md-bestanden.",
+      },
+      no: {
+        name: "DeepSeek til Markdown",
+        description:
+          "Gjør om DeepSeek-loggen fra ZIP eller JSON til Markdown lokalt. Søk etter tittel, kopier en samtale eller last ned alle lesbare samtaler som separate .md-filer.",
+      },
+      pl: {
+        name: "DeepSeek do Markdown",
+        description:
+          "Przekonwertuj lokalnie historię rozmów z DeepSeek z pliku ZIP lub JSON na Markdown. Szukaj po tytule, skopiuj rozmowę lub pobierz wszystkie czytelne rozmowy jako osobne pliki .md.",
+      },
+      pt: {
+        name: "Conversas do DeepSeek em Markdown",
+        description:
+          "Converta seu histórico do DeepSeek de ZIP ou JSON para Markdown no navegador. Pesquise por título, copie uma conversa ou baixe um arquivo .md por conversa legível.",
+      },
+      ru: {
+        name: "Из DeepSeek в Markdown",
+        description:
+          "Преобразуйте историю чатов DeepSeek из ZIP или JSON в Markdown прямо в браузере. Ищите по заголовку, копируйте беседу или скачайте все доступные для чтения чаты отдельными файлами .md.",
+      },
+      sv: {
+        name: "DeepSeek till Markdown",
+        description:
+          "Konvertera din chatthistorik från DeepSeek i ZIP- eller JSON-format till Markdown lokalt. Sök på titel, kopiera en konversation eller ladda ner alla läsbara chattar som separata .md-filer.",
+      },
+      th: {
+        name: "แปลงแชท DeepSeek เป็น Markdown",
+        description:
+          "แปลงประวัติแชท DeepSeek จาก ZIP หรือ JSON เป็น Markdown บนอุปกรณ์ของคุณ ค้นหาตามชื่อ คัดลอกบทสนทนา หรือดาวน์โหลดทุกบทสนทนาที่อ่านได้เป็นไฟล์ .md แยกกัน",
+      },
+      tr: {
+        name: "DeepSeek konuşmalarını Markdown’a dönüştürme",
+        description:
+          "ZIP veya JSON biçimindeki DeepSeek geçmişinizi tarayıcıda Markdown’a dönüştürün. Başlığa göre arayın, bir konuşmayı kopyalayın veya her okunabilir konuşmayı ayrı bir .md dosyası olarak indirin.",
+      },
+      vi: {
+        name: "Chuyển hội thoại DeepSeek sang Markdown",
+        description:
+          "Chuyển lịch sử trò chuyện DeepSeek từ ZIP hoặc JSON sang Markdown ngay trên thiết bị. Tìm theo tiêu đề, sao chép một hội thoại hoặc tải tất cả hội thoại đọc được về dưới dạng các tệp .md riêng.",
+      },
+      "zh-CN": {
+        name: "DeepSeek 对话转 Markdown",
+        description:
+          "在本地将 DeepSeek 导出的 ZIP 或 JSON 聊天记录转换为 Markdown。按标题搜索，复制单段对话，或批量下载所有可读取的对话，每段保存为一个 .md 文件。",
+      },
+      "zh-TW": {
+        name: "DeepSeek 對話轉 Markdown",
+        description:
+          "在本機將 DeepSeek 匯出的 ZIP 或 JSON 聊天記錄轉成 Markdown。依標題搜尋、複製單筆對話，或一次下載所有可讀取的對話，每筆各存成一個 .md 檔。",
+      },
+    },
+    relatedGroups: ["chat-transcripts"],
+    relatedTools: [
+      "chatgpt-to-markdown",
+      "claude-to-markdown",
+      "markdown-previewer",
+      "markdown-to-pdf-converter",
+      "archive-viewer",
+    ],
+  },
+  {
     slug: "delta-e-2000-calculator",
     category: "web",
     icon: "gauge",
@@ -293168,6 +293310,148 @@ export const toolRegistryBySlug: Record<string, ToolRegistryEntry> = {
       "board-foot-calculator",
       "baluster-spacing-calculator",
       "feet-and-inches-calculator",
+    ],
+  },
+  "deepseek-to-markdown": {
+    slug: "deepseek-to-markdown",
+    category: "document",
+    secondaryCategories: ["text"],
+    icon: "messages-square",
+    tags: [
+      "DeepSeek to Markdown",
+      "DeepSeek export",
+      "conversations.json",
+      "chat history",
+      "Obsidian",
+      "deepseek chat_sessions",
+      "ZIP",
+      "transcript",
+      "MD",
+    ],
+    locales: {
+      ar: {
+        name: "تحويل محادثات DeepSeek إلى Markdown",
+        description:
+          "حوّل سجل محادثات DeepSeek من ZIP أو JSON إلى Markdown على جهازك. ابحث بالعنوان وانسخ محادثة أو نزّل كل المحادثات المقروءة في ملفات .md منفصلة.",
+      },
+      de: {
+        name: "DeepSeek in Markdown umwandeln",
+        description:
+          "Wandle deinen DeepSeek-Chatverlauf aus ZIP oder JSON lokal in Markdown um. Suche nach Titeln, kopiere einen Chat oder lade alle lesbaren Chats als einzelne .md-Dateien herunter.",
+      },
+      en: {
+        name: "DeepSeek to Markdown",
+        description:
+          "Convert your DeepSeek chat history ZIP or JSON to Markdown locally. Search by title, copy a conversation or download all readable chats as individual .md files.",
+      },
+      es: {
+        name: "Conversaciones de DeepSeek a Markdown",
+        description:
+          "Convierte tu historial de DeepSeek en ZIP o JSON a Markdown en tu navegador. Busca por título, copia una conversación o descarga cada conversación legible en un archivo .md.",
+      },
+      fr: {
+        name: "Convertir les conversations DeepSeek en Markdown",
+        description:
+          "Convertissez votre historique DeepSeek (ZIP ou JSON) en Markdown dans votre navigateur. Recherchez par titre, copiez une conversation ou téléchargez un fichier .md par conversation lisible.",
+      },
+      he: {
+        name: "המרת שיחות DeepSeek ל־Markdown",
+        description:
+          "המירו את היסטוריית השיחות של DeepSeek מקובץ ZIP או JSON ל־Markdown במכשיר שלכם. חפשו לפי כותרת, העתיקו שיחה או הורידו את כל השיחות הקריאות כקובצי .md נפרדים.",
+      },
+      hi: {
+        name: "DeepSeek चैट से Markdown",
+        description:
+          "अपने डिवाइस पर DeepSeek चैट हिस्ट्री की ZIP या JSON फ़ाइल को Markdown में बदलें। शीर्षक से खोजें, एक बातचीत कॉपी करें या सभी पढ़ने योग्य बातचीत अलग-अलग .md फ़ाइलों में डाउनलोड करें।",
+      },
+      id: {
+        name: "DeepSeek ke Markdown",
+        description:
+          "Ubah riwayat percakapan DeepSeek dari ZIP atau JSON ke Markdown di perangkat Anda. Cari berdasarkan judul, salin percakapan, atau unduh semua percakapan yang terbaca sebagai file .md terpisah.",
+      },
+      it: {
+        name: "Da DeepSeek a Markdown",
+        description:
+          "Converti la cronologia di DeepSeek da ZIP o JSON a Markdown nel browser. Cerca per titolo, copia una conversazione o scarica un file .md per ogni conversazione leggibile.",
+      },
+      ja: {
+        name: "DeepSeek の会話を Markdown に変換",
+        description:
+          "DeepSeek のチャット履歴を ZIP または JSON から端末内で Markdown に変換。タイトルで検索して会話をコピーしたり、読み取れる全ての会話を個別の .md ファイルとしてまとめてダウンロードしたりできます。",
+      },
+      ko: {
+        name: "DeepSeek 대화를 Markdown으로 변환",
+        description:
+          "DeepSeek 채팅 기록 ZIP 또는 JSON을 기기에서 Markdown으로 변환하세요. 제목으로 검색해 대화를 복사하거나 읽을 수 있는 모든 대화를 각각의 .md 파일로 한꺼번에 다운로드할 수 있습니다.",
+      },
+      ms: {
+        name: "DeepSeek ke Markdown",
+        description:
+          "Tukar sejarah perbualan DeepSeek daripada ZIP atau JSON kepada Markdown pada peranti anda. Cari mengikut tajuk, salin perbualan atau muat turun semua perbualan yang boleh dibaca sebagai fail .md berasingan.",
+      },
+      nl: {
+        name: "DeepSeek naar Markdown",
+        description:
+          "Zet je DeepSeek-chatgeschiedenis uit een ZIP- of JSON-bestand lokaal om naar Markdown. Zoek op titel, kopieer een gesprek of download alle leesbare chats als losse .md-bestanden.",
+      },
+      no: {
+        name: "DeepSeek til Markdown",
+        description:
+          "Gjør om DeepSeek-loggen fra ZIP eller JSON til Markdown lokalt. Søk etter tittel, kopier en samtale eller last ned alle lesbare samtaler som separate .md-filer.",
+      },
+      pl: {
+        name: "DeepSeek do Markdown",
+        description:
+          "Przekonwertuj lokalnie historię rozmów z DeepSeek z pliku ZIP lub JSON na Markdown. Szukaj po tytule, skopiuj rozmowę lub pobierz wszystkie czytelne rozmowy jako osobne pliki .md.",
+      },
+      pt: {
+        name: "Conversas do DeepSeek em Markdown",
+        description:
+          "Converta seu histórico do DeepSeek de ZIP ou JSON para Markdown no navegador. Pesquise por título, copie uma conversa ou baixe um arquivo .md por conversa legível.",
+      },
+      ru: {
+        name: "Из DeepSeek в Markdown",
+        description:
+          "Преобразуйте историю чатов DeepSeek из ZIP или JSON в Markdown прямо в браузере. Ищите по заголовку, копируйте беседу или скачайте все доступные для чтения чаты отдельными файлами .md.",
+      },
+      sv: {
+        name: "DeepSeek till Markdown",
+        description:
+          "Konvertera din chatthistorik från DeepSeek i ZIP- eller JSON-format till Markdown lokalt. Sök på titel, kopiera en konversation eller ladda ner alla läsbara chattar som separata .md-filer.",
+      },
+      th: {
+        name: "แปลงแชท DeepSeek เป็น Markdown",
+        description:
+          "แปลงประวัติแชท DeepSeek จาก ZIP หรือ JSON เป็น Markdown บนอุปกรณ์ของคุณ ค้นหาตามชื่อ คัดลอกบทสนทนา หรือดาวน์โหลดทุกบทสนทนาที่อ่านได้เป็นไฟล์ .md แยกกัน",
+      },
+      tr: {
+        name: "DeepSeek konuşmalarını Markdown’a dönüştürme",
+        description:
+          "ZIP veya JSON biçimindeki DeepSeek geçmişinizi tarayıcıda Markdown’a dönüştürün. Başlığa göre arayın, bir konuşmayı kopyalayın veya her okunabilir konuşmayı ayrı bir .md dosyası olarak indirin.",
+      },
+      vi: {
+        name: "Chuyển hội thoại DeepSeek sang Markdown",
+        description:
+          "Chuyển lịch sử trò chuyện DeepSeek từ ZIP hoặc JSON sang Markdown ngay trên thiết bị. Tìm theo tiêu đề, sao chép một hội thoại hoặc tải tất cả hội thoại đọc được về dưới dạng các tệp .md riêng.",
+      },
+      "zh-CN": {
+        name: "DeepSeek 对话转 Markdown",
+        description:
+          "在本地将 DeepSeek 导出的 ZIP 或 JSON 聊天记录转换为 Markdown。按标题搜索，复制单段对话，或批量下载所有可读取的对话，每段保存为一个 .md 文件。",
+      },
+      "zh-TW": {
+        name: "DeepSeek 對話轉 Markdown",
+        description:
+          "在本機將 DeepSeek 匯出的 ZIP 或 JSON 聊天記錄轉成 Markdown。依標題搜尋、複製單筆對話，或一次下載所有可讀取的對話，每筆各存成一個 .md 檔。",
+      },
+    },
+    relatedGroups: ["chat-transcripts"],
+    relatedTools: [
+      "chatgpt-to-markdown",
+      "claude-to-markdown",
+      "markdown-previewer",
+      "markdown-to-pdf-converter",
+      "archive-viewer",
     ],
   },
   "delta-e-2000-calculator": {
