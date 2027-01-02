@@ -160367,6 +160367,139 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "printable-music-practice-log",
+    category: "music",
+    secondaryCategories: ["document", "pdf"],
+    icon: "file-music",
+    tags: [
+      "printable music practice log",
+      "weekly practice chart",
+      "piano practice sheet",
+      "instrument practice journal",
+      "band practice record",
+      "practice minutes",
+      "tempo goals",
+      "PDF",
+    ],
+    locales: {
+      ar: {
+        name: "سجل أسبوعي للتدريب الموسيقي للطباعة",
+        description:
+          "أنشئ جدولًا أسبوعيًا للتدريب على البيانو أو مع الفرقة أو على أي آلة موسيقية. أضف التمارين واطبع صفحة PDF واحدة تتضمن السرعة المستهدفة ودقائق التدريب اليومية وملاحظات الدرس.",
+      },
+      de: {
+        name: "Übetagebuch für Musik zum Ausdrucken",
+        description:
+          "Erstelle einen Wochenplan fürs Üben am Klavier, in der Band oder an jedem anderen Instrument. Drucke deine Übungen, Zieltempi, täglichen Übezeiten und Unterrichtsnotizen als einseitiges PDF aus.",
+      },
+      en: {
+        name: "Printable Music Practice Log",
+        description:
+          "Make a weekly music practice chart for piano, band or any instrument. Add exercises and print a one-page PDF with tempo goals, daily minutes and lesson notes.",
+      },
+      es: {
+        name: "Registro de práctica musical para imprimir",
+        description:
+          "Crea una tabla semanal para practicar piano, preparar ensayos de banda o estudiar cualquier instrumento. Añade ejercicios e imprime un PDF de una página con el tempo objetivo, los minutos diarios y las notas de clase.",
+      },
+      fr: {
+        name: "Carnet de pratique musicale à imprimer",
+        description:
+          "Créez un tableau hebdomadaire pour le piano, l’orchestre ou tout autre instrument. Ajoutez vos exercices et imprimez une fiche PDF d’une page avec les tempos visés, les minutes par jour et les notes de cours.",
+      },
+      he: {
+        name: "יומן אימוני נגינה שבועי להדפסה",
+        description:
+          "הכינו טבלת אימונים שבועית לפסנתר, לתזמורת או לכל כלי נגינה. הוסיפו תרגילים והדפיסו עמוד PDF אחד עם יעדי מהירות, דקות אימון יומיות והערות לשיעור.",
+      },
+      hi: {
+        name: "प्रिंट करने योग्य साप्ताहिक संगीत अभ्यास डायरी",
+        description:
+          "पियानो, बैंड या किसी भी वाद्य के लिए साप्ताहिक रियाज़ चार्ट बनाएँ। अभ्यास जोड़ें और लक्ष्य गति, रोज़ के मिनट और क्लास के नोट्स के लिए एक पन्ने की PDF प्रिंट करें।",
+      },
+      id: {
+        name: "Jurnal Latihan Musik Siap Cetak",
+        description:
+          "Buat tabel latihan mingguan untuk piano, band, atau alat musik apa pun. Tambahkan materi latihan dan cetak PDF satu halaman berisi target tempo, durasi harian, dan catatan les.",
+      },
+      it: {
+        name: "Diario di studio musicale da stampare",
+        description:
+          "Crea una scheda settimanale per il pianoforte, la banda o qualsiasi strumento. Aggiungi gli esercizi e stampa un PDF di una pagina con i tempi da raggiungere, i minuti giornalieri e gli appunti delle lezioni.",
+      },
+      ja: {
+        name: "印刷用の音楽練習記録表",
+        description:
+          "ピアノや吹奏楽など、楽器を問わず使える週間練習表を作成。曲や課題を入力し、目標テンポ、毎日の練習時間、レッスンのメモを記録できる1ページのPDFを印刷できます。",
+      },
+      ko: {
+        name: "인쇄용 주간 음악 연습 일지",
+        description:
+          "피아노 레슨, 합주, 악기별 개인 연습에 쓸 주간 연습표를 만드세요. 연습 과제를 추가하고 목표 템포, 매일 연습한 시간, 레슨 메모를 기록할 수 있는 한 페이지짜리 PDF를 인쇄하세요.",
+      },
+      ms: {
+        name: "Rekod Latihan Muzik Mingguan untuk Dicetak",
+        description:
+          "Sediakan jadual latihan mingguan untuk piano, pancaragam atau sebarang alat muzik. Tambah latihan dan cetak PDF satu halaman dengan sasaran tempo, minit latihan harian dan catatan kelas.",
+      },
+      nl: {
+        name: "Oefenschema voor muziek om te printen",
+        description:
+          "Maak een wekelijks oefenschema voor pianoles, je band of een ander instrument. Voeg oefeningen toe en print een pdf van één pagina met streeftempo’s, oefenminuten per dag en lesnotities.",
+      },
+      no: {
+        name: "Øvingslogg for musikk til utskrift",
+        description:
+          "Lag en ukentlig øvingsplan for piano, korps eller et annet instrument. Legg inn øvelser og skriv ut en PDF på én side med tempomål, daglig øvingstid og notater til timen.",
+      },
+      pl: {
+        name: "Dzienniczek ćwiczeń muzycznych do druku",
+        description:
+          "Ułóż tygodniowy plan ćwiczeń na fortepian, próby zespołu lub grę na dowolnym instrumencie. Wydrukuj jednostronicowy PDF z ćwiczeniami, docelowym tempem, czasem gry i notatkami z lekcji.",
+      },
+      pt: {
+        name: "Diário de prática musical para imprimir",
+        description:
+          "Crie uma tabela semanal para piano, banda ou qualquer instrumento. Adicione exercícios e imprima um PDF de uma página com metas de andamento, minutos por dia e anotações das aulas.",
+      },
+      ru: {
+        name: "Дневник музыкальных занятий для печати",
+        description:
+          "Составьте план занятий на неделю для фортепиано, ансамбля или любого инструмента. Добавьте упражнения и распечатайте одностраничный PDF с целевым темпом, временем по дням и заметками к уроку.",
+      },
+      sv: {
+        name: "Övningsdagbok för musik att skriva ut",
+        description:
+          "Gör ett övningsschema för veckan för piano, ensemble eller valfritt instrument. Lägg till övningar och skriv ut en PDF på en sida med tempomål, minuter per dag och lektionsanteckningar.",
+      },
+      th: {
+        name: "ตารางบันทึกการซ้อมดนตรีรายสัปดาห์สำหรับพิมพ์",
+        description:
+          "สร้างตารางซ้อมเปียโน ซ้อมวง หรือฝึกเครื่องดนตรีชนิดต่าง ๆ เพิ่มแบบฝึกแล้วพิมพ์ PDF หน้าเดียวสำหรับบันทึกความเร็วเป้าหมาย เวลาซ้อมแต่ละวัน และโน้ตจากชั่วโมงเรียน",
+      },
+      tr: {
+        name: "Yazdırılabilir müzik çalışma çizelgesi",
+        description:
+          "Piyano, bando veya herhangi bir çalgı için haftalık çalışma çizelgesi hazırlayın. Alıştırmaları ekleyip hedef tempoları, günlük süreleri ve ders notlarını içeren tek sayfalık PDF’yi yazdırın.",
+      },
+      vi: {
+        name: "Mẫu nhật ký luyện nhạc hằng tuần để in",
+        description:
+          "Tạo bảng luyện tập hằng tuần cho piano, ban nhạc hoặc bất kỳ nhạc cụ nào. Thêm bài tập rồi in PDF một trang để ghi tốc độ mục tiêu, số phút tập mỗi ngày và ghi chú buổi học.",
+      },
+      "zh-CN": {
+        name: "可打印的每周音乐练习记录表",
+        description:
+          "为钢琴课、乐队排练或其他乐器练习制作每周记录表。添加曲目和练习项目，打印单页 PDF，记录目标速度、每日练习时长和课堂笔记。",
+      },
+      "zh-TW": {
+        name: "可列印的每週音樂練習紀錄表",
+        description:
+          "為鋼琴課、樂團或各種樂器製作每週練習表。加入曲目和練習項目，列印單頁 PDF，記錄目標速度、每日練習時間及上課筆記。",
+      },
+    },
+  },
+  {
     slug: "printable-name-tag-maker",
     category: "document",
     secondaryCategories: ["pdf"],

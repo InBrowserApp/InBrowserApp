@@ -6143,6 +6143,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-monthly-calendar",
   },
   {
+    category: "music",
+    name: "Mẫu nhật ký luyện nhạc hằng tuần để in",
+    slug: "printable-music-practice-log",
+  },
+  {
     category: "document",
     name: "Công cụ tạo thẻ tên để in",
     slug: "printable-name-tag-maker",

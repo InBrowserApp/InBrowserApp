@@ -6143,6 +6143,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-monthly-calendar",
   },
   {
+    category: "music",
+    name: "سجل أسبوعي للتدريب الموسيقي للطباعة",
+    slug: "printable-music-practice-log",
+  },
+  {
     category: "document",
     name: "أداة إنشاء بطاقات أسماء للطباعة",
     slug: "printable-name-tag-maker",

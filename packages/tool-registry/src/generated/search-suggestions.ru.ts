@@ -6143,6 +6143,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "printable-monthly-calendar",
   },
   {
+    category: "music",
+    name: "Дневник музыкальных занятий для печати",
+    slug: "printable-music-practice-log",
+  },
+  {
     category: "document",
     name: "Создание бейджей для печати",
     slug: "printable-name-tag-maker",
