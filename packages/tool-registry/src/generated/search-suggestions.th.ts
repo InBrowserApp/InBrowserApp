@@ -2038,6 +2038,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "deck-board-calculator",
   },
   {
+    category: "document",
+    name: "แปลงแชท DeepSeek เป็น Markdown",
+    slug: "deepseek-to-markdown",
+  },
+  {
     category: "web",
     name: "คำนวณความต่างสี Delta E 2000 หลายตัวอย่าง",
     slug: "delta-e-2000-calculator",

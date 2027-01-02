@@ -2038,6 +2038,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "deck-board-calculator",
   },
   {
+    category: "document",
+    name: "DeepSeek konuşmalarını Markdown’a dönüştürme",
+    slug: "deepseek-to-markdown",
+  },
+  {
     category: "web",
     name: "Toplu Delta E 2000 Hesaplama",
     slug: "delta-e-2000-calculator",

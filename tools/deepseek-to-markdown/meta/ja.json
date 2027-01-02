@@ -1,0 +1,4 @@
+{
+  "name": "DeepSeek の会話を Markdown に変換",
+  "description": "DeepSeek のチャット履歴を ZIP または JSON から端末内で Markdown に変換。タイトルで検索して会話をコピーしたり、読み取れる全ての会話を個別の .md ファイルとしてまとめてダウンロードしたりできます。"
+}

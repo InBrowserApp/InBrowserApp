@@ -2038,6 +2038,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "deck-board-calculator",
   },
   {
+    category: "document",
+    name: "DeepSeek in Markdown umwandeln",
+    slug: "deepseek-to-markdown",
+  },
+  {
     category: "web",
     name: "Delta E 2000 für mehrere Farbproben berechnen",
     slug: "delta-e-2000-calculator",

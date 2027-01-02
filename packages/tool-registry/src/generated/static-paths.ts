@@ -37446,6 +37446,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "deepseek-to-markdown",
+    language: "ar",
+  },
+  {
+    slug: "deepseek-to-markdown",
+    language: "de",
+  },
+  {
+    slug: "deepseek-to-markdown",
+    language: "en",
+  },
+  {
+    slug: "deepseek-to-markdown",
+    language: "es",
+  },
+  {
+    slug: "deepseek-to-markdown",
+    language: "fr",
+  },
+  {
+    slug: "deepseek-to-markdown",
+    language: "he",
+  },
+  {
+    slug: "deepseek-to-markdown",
+    language: "hi",
+  },
+  {
+    slug: "deepseek-to-markdown",
+    language: "id",
+  },
+  {
+    slug: "deepseek-to-markdown",
+    language: "it",
+  },
+  {
+    slug: "deepseek-to-markdown",
+    language: "ja",
+  },
+  {
+    slug: "deepseek-to-markdown",
+    language: "ko",
+  },
+  {
+    slug: "deepseek-to-markdown",
+    language: "ms",
+  },
+  {
+    slug: "deepseek-to-markdown",
+    language: "nl",
+  },
+  {
+    slug: "deepseek-to-markdown",
+    language: "no",
+  },
+  {
+    slug: "deepseek-to-markdown",
+    language: "pl",
+  },
+  {
+    slug: "deepseek-to-markdown",
+    language: "pt",
+  },
+  {
+    slug: "deepseek-to-markdown",
+    language: "ru",
+  },
+  {
+    slug: "deepseek-to-markdown",
+    language: "sv",
+  },
+  {
+    slug: "deepseek-to-markdown",
+    language: "th",
+  },
+  {
+    slug: "deepseek-to-markdown",
+    language: "tr",
+  },
+  {
+    slug: "deepseek-to-markdown",
+    language: "vi",
+  },
+  {
+    slug: "deepseek-to-markdown",
+    language: "zh-CN",
+  },
+  {
+    slug: "deepseek-to-markdown",
+    language: "zh-TW",
+  },
+  {
     slug: "delta-e-2000-calculator",
     language: "ar",
   },
