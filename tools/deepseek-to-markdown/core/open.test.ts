@@ -257,3 +257,55 @@ it("rejects over 10000 session files before extraction", async () => {
     open.mockRestore()
   }
 })
+it("preserves split code fences and whitespace with one heading per turn", async () => {
+  const fragments = ["~~~js", "\n", "  abc()\n~~~"].map((content) => ({
+    type: "RESPONSE",
+    content,
+  }))
+  const data = await openFiles(
+    [file({ messages: [ask, { ...reply, fragments }] })],
+    labels
+  )
+  if (typeof data === "string") throw Error(data)
+  expect(await data.notes[0]!.file.text()).toBe(
+    "# Untitled\n\n## You\n\nQuestion\n\n## DeepSeek\n\n~~~js\n  abc()\n~~~\n"
+  )
+})
+it("recognizes a classic archive from a sibling without exporting it or coercing roles", async () => {
+  const mapping = {
+    root: { parent: null, message: null },
+    a: { parent: "root", message: { role: "assistant", content: "Answer" } },
+    b: {
+      parent: "root",
+      message: {
+        role: "assistant",
+        reasoning_content: "Private",
+        content: "Other",
+      },
+    },
+  }
+  const malformed = (role: unknown) => ({ messages: [{ ...ask, role }] })
+  const data = await openFiles(
+    [
+      file([
+        malformed(["user"]),
+        malformed({ toString: "x" }),
+        { mapping, current_node: "a" },
+      ]),
+    ],
+    labels
+  )
+  if (typeof data === "string") throw Error(data)
+  expect(data.skipped).toBe(2)
+  expect(await data.notes[0]!.file.text()).toBe(
+    "# Untitled\n\n## DeepSeek\n\nAnswer\n"
+  )
+})
+it("bounds dense JSON before materializing the object tree", async () => {
+  expect(
+    await openFiles(
+      [new File(["[" + "{},".repeat(500000) + "{}]"], "data.json")],
+      labels
+    )
+  ).toBe("large")
+})

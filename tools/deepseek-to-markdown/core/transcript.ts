@@ -45,29 +45,30 @@ function path(nodes: Map<string, Node>, selected: unknown) {
 function visible(message: unknown, user: string) {
   if (!record(message)) return []
   const role = record(message.author) ? message.author.role : message.role
-  if (
-    role != null &&
-    !["USER", "ASSISTANT", "user", "assistant"].includes(String(role))
-  )
+  const isUser = role === "user" || role === "USER"
+  if (role != null && !isUser && role !== "ASSISTANT" && role !== "assistant")
     return []
   const { fragments, content, metadata } = message
   if (record(metadata) && metadata.is_visually_hidden_from_conversation)
     return []
   if (Array.isArray(fragments)) {
-    const lines: string[] = []
+    const turns: { speaker: string; text: string }[] = []
     for (const part of fragments) {
-      if (
-        !record(part) ||
-        typeof part.content !== "string" ||
-        !part.content.trim()
-      )
-        continue
-      if (part.type === "REQUEST")
-        lines.push("## " + user + "\n\n" + part.content)
-      if (part.type === "RESPONSE" || part.type === "TEMPLATE_RESPONSE")
-        lines.push("## DeepSeek\n\n" + part.content)
+      if (!record(part) || typeof part.content !== "string") continue
+      const speaker =
+        part.type === "REQUEST"
+          ? user
+          : part.type === "RESPONSE" || part.type === "TEMPLATE_RESPONSE"
+            ? "DeepSeek"
+            : null
+      if (!speaker) continue
+      const last = turns.at(-1)
+      if (last?.speaker === speaker) last.text += part.content
+      else turns.push({ speaker, text: part.content })
     }
-    return lines
+    return turns
+      .filter((t) => t.text.trim())
+      .map((t) => "## " + t.speaker + "\n\n" + t.text)
   }
   // Some classic exports use role + plain content instead of fragments.
   if (!role) return []
@@ -78,12 +79,7 @@ function visible(message: unknown, user: string) {
         ? content.parts.filter((v) => typeof v === "string").join("")
         : ""
   return text.trim()
-    ? [
-        "## " +
-          (role === "user" || role === "USER" ? user : "DeepSeek") +
-          "\n\n" +
-          text,
-      ]
+    ? ["## " + (isUser ? user : "DeepSeek") + "\n\n" + text]
     : []
 }
 
@@ -110,10 +106,9 @@ export function note(
       nodes.set(key, { parent: node.parent, message: node.message })
     }
   } else return
-  const chain = path(nodes, selected)
   if (
-    !chain?.some(
-      (m) =>
+    ![...nodes.values()].some(
+      ({ message: m }) =>
         record(m) &&
         (Array.isArray(m.fragments) ||
           "reasoning_content" in m ||
@@ -121,6 +116,8 @@ export function note(
     )
   )
     return
+  const chain = path(nodes, selected)
+  if (!chain) return
   const parts = chain.flatMap((m) => visible(m, labels.user))
   if (!parts.length) return
   const title =

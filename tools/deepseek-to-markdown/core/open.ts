@@ -1,3 +1,4 @@
+import { exceedsJsonLimits } from "@workspace/ui/lib/json-limits"
 import { openZipArchive } from "@workspace/archive/zip"
 import { note, type Labels, type Note } from "./transcript"
 
@@ -11,9 +12,11 @@ export async function openFiles([file]: File[], labels: Labels) {
   async function append(blob: Blob) {
     if (!fits(blob.size)) return false
     total += blob.size
-    const data: unknown = JSON.parse(
-      new TextDecoder("utf-8", { fatal: true }).decode(await blob.arrayBuffer())
+    const raw = new TextDecoder("utf-8", { fatal: true }).decode(
+      await blob.arrayBuffer()
     )
+    if (exceedsJsonLimits(raw, 1_000_000)) return false
+    const data: unknown = JSON.parse(raw)
     const chats: unknown[] = Array.isArray(data) ? data : [data]
     count += chats.length
     if (count > 10000) return false
