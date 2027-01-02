@@ -19,6 +19,12 @@ function add(stats: Stats, amount: bigint, count = 1, largest = amount) {
 }
 
 export function parse(text: string): Result {
+  // Bound field-array allocation before Papa parses a malformed, delimiter-heavy line.
+  let start = 0
+  for (let i = 0; i < text.length; i++) {
+    if (text[i] === "\n" || text[i] === "\r") start = i + 1
+    else if (i - start >= 65536) return "invalid"
+  }
   const orders = new Map<
     string,
     Map<string, { date: string; amount: bigint }>
@@ -37,6 +43,7 @@ export function parse(text: string): Result {
   Papa.parse<string[]>(text, {
     delimiter: ",",
     skipEmptyLines: true,
+    fastMode: false,
     step({ data, errors }, parser) {
       function stop(reason: "invalid" | "limit") {
         error = reason
@@ -46,6 +53,7 @@ export function parse(text: string): Result {
         return stop("invalid")
       if (!width) {
         width = data.length
+        if (width > 256) return stop("invalid")
         const h = data.map((k) => k.trim().toLowerCase())
         const column = (key: string) => h.indexOf(key)
         id = column("order id")
@@ -74,12 +82,12 @@ export function parse(text: string): Result {
         return
       }
       const key = data[id]!.trim()
-      const code = data[currency]!.trim().toUpperCase()
+      const rawCode = data[currency]!.trim()
       const day = data[date]!.trim().split(/[T ]/, 1)[0]!
       const raw = data[amount]!.trim()
       if (
         !key ||
-        !/^[A-Z]{3}$/.test(code) ||
+        !/^[A-Za-z]{3}$/.test(rawCode) ||
         !parseISODateInput(day) ||
         !/^\d{1,16}(?:\.\d{1,4})?$/.test(raw)
       ) {
@@ -88,6 +96,7 @@ export function parse(text: string): Result {
       }
       const [whole, fraction = ""] = raw.split(".")
       const value = BigInt(whole! + fraction.padEnd(4, "0"))
+      const code = rawCode.toUpperCase()
       const group =
         orders.get(code) ?? new Map<string, { date: string; amount: bigint }>()
       orders.set(code, group)

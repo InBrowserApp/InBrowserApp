@@ -143,3 +143,12 @@ test("allows clearing an error when the worker cannot start", () => {
   fireEvent.click(screen.getByText(m.clear))
   expect(screen.queryByRole("alert")).toBeNull()
 })
+test("bounds malformed CSV width and checks ASCII currency codes before uppercasing", () => {
+  expect(parse(",".repeat(65537))).toBe("invalid")
+  expect(parse(h + ",".repeat(256))).toBe("invalid")
+  const data = read(
+    [h, row, row.replace("usd", "uſd"), row.replace("usd", "uß")].join("\n")
+  )
+  expect(data.skipped).toBe(2)
+  expect(report(data.currencies.get("USD")!, "").total.total).toBe(1n)
+})

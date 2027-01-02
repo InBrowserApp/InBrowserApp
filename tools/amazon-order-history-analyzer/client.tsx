@@ -204,14 +204,20 @@ function Report({
           {children}
         </div>
       </section>
-      <section className={panel} key={title}>
+      <section className={panel} key={currency + year}>
         <h2 className="font-medium">{title}</h2>
-        <div className="max-h-96 overflow-auto">
+        <div
+          role="region"
+          aria-label={title}
+          // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- Allow keyboard scrolling in long reports.
+          tabIndex={0}
+          className="max-h-96 overflow-auto focus-visible:outline-2 focus-visible:outline-ring"
+        >
           <table className="w-full text-end text-sm tabular-nums max-md:block">
             <thead className="sticky top-0 bg-card text-muted-foreground max-md:sr-only">
               <tr>
                 <th className="pb-2 text-start font-normal" scope="col">
-                  {title}
+                  <span className="sr-only">{title}</span>
                 </th>
                 {labels.map((l) => (
                   <th
