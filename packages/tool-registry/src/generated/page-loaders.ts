@@ -2192,6 +2192,7 @@ export const toolPageLoaders: Readonly<Record<string, ToolPageLoader>> = {
   "vlsm-calculator": () => import("@tool/vlsm-calculator/page"),
   "volleyball-rotation-diagram": () =>
     import("@tool/volleyball-rotation-diagram/page"),
+  "volleyball-scoreboard": () => import("@tool/volleyball-scoreboard/page"),
   "voltage-divider-calculator": () =>
     import("@tool/voltage-divider-calculator/page"),
   "volume-calculator": () => import("@tool/volume-calculator/page"),

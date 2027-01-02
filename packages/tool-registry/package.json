@@ -1673,6 +1673,7 @@
     "@tool/violin-plot-maker": "workspace:*",
     "@tool/vlsm-calculator": "workspace:*",
     "@tool/volleyball-rotation-diagram": "workspace:*",
+    "@tool/volleyball-scoreboard": "workspace:*",
     "@tool/voltage-divider-calculator": "workspace:*",
     "@tool/volume-calculator": "workspace:*",
     "@tool/vpd-calculator": "workspace:*",

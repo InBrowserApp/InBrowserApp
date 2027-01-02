@@ -153274,6 +153274,98 @@ export const toolStaticPaths: readonly ToolStaticPathEntry[] = [
     language: "zh-TW",
   },
   {
+    slug: "volleyball-scoreboard",
+    language: "ar",
+  },
+  {
+    slug: "volleyball-scoreboard",
+    language: "de",
+  },
+  {
+    slug: "volleyball-scoreboard",
+    language: "en",
+  },
+  {
+    slug: "volleyball-scoreboard",
+    language: "es",
+  },
+  {
+    slug: "volleyball-scoreboard",
+    language: "fr",
+  },
+  {
+    slug: "volleyball-scoreboard",
+    language: "he",
+  },
+  {
+    slug: "volleyball-scoreboard",
+    language: "hi",
+  },
+  {
+    slug: "volleyball-scoreboard",
+    language: "id",
+  },
+  {
+    slug: "volleyball-scoreboard",
+    language: "it",
+  },
+  {
+    slug: "volleyball-scoreboard",
+    language: "ja",
+  },
+  {
+    slug: "volleyball-scoreboard",
+    language: "ko",
+  },
+  {
+    slug: "volleyball-scoreboard",
+    language: "ms",
+  },
+  {
+    slug: "volleyball-scoreboard",
+    language: "nl",
+  },
+  {
+    slug: "volleyball-scoreboard",
+    language: "no",
+  },
+  {
+    slug: "volleyball-scoreboard",
+    language: "pl",
+  },
+  {
+    slug: "volleyball-scoreboard",
+    language: "pt",
+  },
+  {
+    slug: "volleyball-scoreboard",
+    language: "ru",
+  },
+  {
+    slug: "volleyball-scoreboard",
+    language: "sv",
+  },
+  {
+    slug: "volleyball-scoreboard",
+    language: "th",
+  },
+  {
+    slug: "volleyball-scoreboard",
+    language: "tr",
+  },
+  {
+    slug: "volleyball-scoreboard",
+    language: "vi",
+  },
+  {
+    slug: "volleyball-scoreboard",
+    language: "zh-CN",
+  },
+  {
+    slug: "volleyball-scoreboard",
+    language: "zh-TW",
+  },
+  {
     slug: "voltage-divider-calculator",
     language: "ar",
   },

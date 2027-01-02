@@ -217684,6 +217684,137 @@ export const toolSearchIndex: readonly ToolSearchIndexEntry[] = [
     },
   },
   {
+    slug: "volleyball-scoreboard",
+    category: "games",
+    icon: "volleyball",
+    tags: [
+      "volleyball scoreboard",
+      "volleyball score keeper",
+      "indoor volleyball",
+      "rally scoring",
+      "volleyball sets",
+      "deciding set",
+      "volleyball counter",
+    ],
+    locales: {
+      ar: {
+        name: "لوحة نتائج الكرة الطائرة",
+        description:
+          "سجّل نتائج مباريات الكرة الطائرة داخل الصالات عبر الإنترنت. اضغط على نتيجة الفريق الفائز بكل تداول للكرة لتتبّع النقاط والأشواط والإرسال وتبديل الملعبين. يمكنك التراجع عن نقطة أو ملء الشاشة أو نسخ النتيجة.",
+      },
+      de: {
+        name: "Volleyball-Anzeigetafel",
+        description:
+          "Zähle beim Hallenvolleyball online Punkte und Sätze. Tippe nach jedem Ballwechsel auf das Siegerteam. Die Tafel zeigt Aufschlag und Seitenwechsel an. Nimm Punkte zurück, nutze den Vollbildmodus oder kopiere den Spielstand.",
+      },
+      en: {
+        name: "Volleyball Scoreboard",
+        description:
+          "Keep score for indoor volleyball online. Tap the rally winner to track points, sets, service and court changes. Undo a point, go full screen or copy the result.",
+      },
+      es: {
+        name: "Marcador de voleibol en línea",
+        description:
+          "Lleva el marcador de voleibol en pista cubierta. Toca el equipo que gana cada jugada para registrar puntos, sets, saque y cambios de campo. Deshaz puntos, usa la pantalla completa o copia el resultado.",
+      },
+      fr: {
+        name: "Tableau de score de volley-ball en ligne",
+        description:
+          "Suivez les points, les sets, le service et les changements de camp en volley-ball en salle. Touchez le score de l’équipe qui gagne l’échange, annulez un point, passez en plein écran ou copiez le score.",
+      },
+      he: {
+        name: "לוח תוצאות לכדורעף",
+        description:
+          "נהלו תוצאה של משחק כדורעף באולם ישירות בדפדפן. לחצו על הניקוד של הקבוצה שזכתה במהלך כדי לעקוב אחר הנקודות, המערכות, ההגשות והחלפת הצדדים. אפשר לבטל נקודה, לעבור למסך מלא או להעתיק את התוצאה.",
+      },
+      hi: {
+        name: "वॉलीबॉल स्कोरबोर्ड",
+        description:
+          "इनडोर वॉलीबॉल मैच का स्कोर ऑनलाइन रखें। हर रैली जीतने वाली टीम के स्कोर पर टैप करके अंक, सेट, सर्विस और छोर बदलने का हिसाब रखें। अंक वापस लें, फ़ुल स्क्रीन खोलें या स्कोर कॉपी करें।",
+      },
+      id: {
+        name: "Papan Skor Bola Voli Online",
+        description:
+          "Catat skor voli dalam ruangan secara online. Ketuk skor tim pemenang reli untuk mencatat poin, set, giliran servis, dan perpindahan sisi lapangan. Batalkan poin, buka layar penuh, atau salin skor.",
+      },
+      it: {
+        name: "Segnapunti per pallavolo online",
+        description:
+          "Tieni il punteggio della pallavolo indoor. Tocca il punteggio di chi vince lo scambio per seguire punti, set, servizio e cambi di campo. Annulla un punto, passa a schermo intero o copia il risultato.",
+      },
+      ja: {
+        name: "バレーボール用オンラインスコアボード",
+        description:
+          "室内バレーボールの試合をオンラインで得点管理。ラリーを制したチームの得点をタップすると、点数、セット数、サーブ権、コートチェンジを記録できます。得点の取り消し、全画面表示、スコアのコピーにも対応。",
+      },
+      ko: {
+        name: "온라인 배구 점수판",
+        description:
+          "실내 배구 경기에서 랠리를 이긴 팀의 점수를 누르면 득점, 세트 스코어, 서브권과 코트 교대를 자동으로 관리합니다. 득점 취소, 전체 화면, 점수 복사를 지원합니다.",
+      },
+      ms: {
+        name: "Papan Skor Bola Tampar Dalam Talian",
+        description:
+          "Catat skor bola tampar dalam dewan. Ketik skor pasukan yang memenangi rali untuk menjejaki mata, set, giliran servis dan pertukaran gelanggang. Batalkan mata, buka skrin penuh atau salin skor.",
+      },
+      nl: {
+        name: "Scorebord voor volleybal",
+        description:
+          "Houd online de stand bij voor zaalvolleybal. Tik op de winnaar van elke rally om punten, sets, service en veldwissels bij te houden. Neem een punt terug, gebruik het volledige scherm of kopieer de stand.",
+      },
+      no: {
+        name: "Resultattavle for volleyball",
+        description:
+          "Hold orden på poeng, sett, serve og sidebytter i innendørsvolleyball. Trykk på laget som vinner ballvekslingen. Angre et poeng, bruk fullskjerm eller kopier stillingen.",
+      },
+      pl: {
+        name: "Tablica wyników do siatkówki",
+        description:
+          "Prowadź wynik meczu siatkówki halowej online. Wskazuj zwycięzcę każdej akcji, aby śledzić punkty, sety, zagrywkę i zmiany stron. Cofaj punkty, włącz pełny ekran lub skopiuj wynik.",
+      },
+      pt: {
+        name: "Placar de vôlei online",
+        description:
+          "Marque os pontos do vôlei de quadra. Toque no placar de quem venceu o rali para acompanhar pontos, sets, saque e trocas de quadra. Desfaça um ponto, abra a tela cheia ou copie o placar.",
+      },
+      ru: {
+        name: "Волейбольное табло онлайн",
+        description:
+          "Ведите счёт в классическом волейболе. Нажимайте на счёт победителя розыгрыша, чтобы отслеживать очки, партии, подачу и смену сторон. Отменяйте очки, открывайте табло на весь экран или копируйте счёт.",
+      },
+      sv: {
+        name: "Resultattavla för volleyboll",
+        description:
+          "Håll koll på poäng, set, serve och sidbyten i inomhusvolleyboll. Tryck på laget som vinner varje boll. Ångra en poäng, visa tavlan i helskärm eller kopiera ställningen.",
+      },
+      th: {
+        name: "กระดานคะแนนวอลเลย์บอลออนไลน์",
+        description:
+          "นับคะแนนวอลเลย์บอลในร่มด้วยการแตะคะแนนของทีมที่ชนะแต่ละแรลลี ติดตามแต้ม จำนวนเซต สิทธิ์เสิร์ฟ และการเปลี่ยนแดน ยกเลิกแต้มล่าสุด เปิดเต็มหน้าจอ หรือคัดลอกคะแนนได้",
+      },
+      tr: {
+        name: "Çevrim içi voleybol skor tahtası",
+        description:
+          "Salon voleybolunda ralliyi kazanan takımın skoruna dokunarak sayıları, setleri, servisi ve saha değişimlerini takip edin. Sayıyı geri alın, tam ekrana geçin veya skoru kopyalayın.",
+      },
+      vi: {
+        name: "Bảng điểm bóng chuyền trực tuyến",
+        description:
+          "Ghi điểm bóng chuyền trong nhà bằng cách chạm vào điểm của đội thắng mỗi pha bóng. Theo dõi điểm, số hiệp thắng, quyền giao bóng và đổi sân. Có thể hoàn tác điểm, mở toàn màn hình và sao chép tỉ số.",
+      },
+      "zh-CN": {
+        name: "在线排球计分板",
+        description:
+          "为室内排球比赛在线计分。每球结束后点击得分队的比分，跟踪分数、局数、发球权和场地交换。支持撤销得分、全屏显示和复制比分。",
+      },
+      "zh-TW": {
+        name: "線上排球計分板",
+        description:
+          "為室內排球比賽線上計分。每球結束後點選得分隊的比數，追蹤得分、局數、發球權及換場。支援復原上一分、全螢幕顯示和複製比數。",
+      },
+    },
+  },
+  {
     slug: "voltage-divider-calculator",
     category: "science",
     secondaryCategories: ["developer"],

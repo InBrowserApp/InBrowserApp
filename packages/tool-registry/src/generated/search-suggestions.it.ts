@@ -8333,6 +8333,11 @@ const entries: readonly ToolSearchSuggestionEntry[] = [
     slug: "volleyball-rotation-diagram",
   },
   {
+    category: "games",
+    name: "Segnapunti per pallavolo online",
+    slug: "volleyball-scoreboard",
+  },
+  {
     category: "science",
     name: "Calcolatore del partitore di tensione",
     slug: "voltage-divider-calculator",
